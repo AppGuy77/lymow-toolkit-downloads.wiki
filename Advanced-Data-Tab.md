@@ -13,7 +13,7 @@ Your completed mows and the running totals: area cut, time spent, mows completed
 - **Motor and blade** — drive and blade problems the mower reports, in plain English:
   overheat, jam/resistance, over-current, stuck, lift/tilt. Motor temperature and current draw
   are here too; high current means the motor is fighting something.
-- **RTK / GPS** — fix quality (No fix / Float / RTK fixed), horizontal accuracy in meters,
+- **RTK / GPS** — fix quality (No fix / Float / RTK fixed), horizontal precision in meters,
   satellites tracked per band, signal-to-noise, and the age of the correction data from the
   base (lower is fresher and better).
 - **Network / cellular** — which link the mower is on, Wi-Fi name and signal, LTE signal, SIM
@@ -45,7 +45,7 @@ a [bug report](Reporting-Bugs-and-Security).
 
 For tracking down LoRa radio or GPS navigation problems.
 
-- A live **bits-per-second** and **accuracy** readout in the header.
+- A live **bits-per-second** and **precision** readout in the header.
 - An optional **recorder** that logs GPS and LoRa data together, **one row per heartbeat**. It
   keeps recording **with no browser open**.
 - Sort it, filter by GPS or LoRa, **📋 copy** it, or **export to CSV or TXT**.

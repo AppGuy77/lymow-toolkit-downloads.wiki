@@ -50,14 +50,14 @@ resumes right away**, retrying every few seconds — you set how many tries, or 
 
 Pauses the mower when it's fighting to free itself, rather than letting it grind away.
 
-## 🛰 RTK accuracy guard
+## 🛰 RTK precision guard
 
 Pauses the mow when **position quality degrades** — bad sky view, drifting fix — and resumes
 when it recovers, so it isn't cutting while it's unsure where it is.
 
 You choose the triggers:
 
-- a **"worse than" accuracy** slider
+- a **"worse than" precision** slider
 - **pause on Float** fix
 - **pause on No-fix**
 
@@ -66,7 +66,7 @@ with a **grace radius around the dock** where the check is skipped (the fix is n
 right at the dock, and without the grace the mower could never leave). See
 **[RTK and Link Heat Maps](RTK-and-Link-Heat-Maps)**.
 
-Every pause and resume is **logged with the location and the accuracy** at the time.
+Every pause and resume is **logged with the location and the precision** at the time.
 
 ## 📡 RTK link guard
 
@@ -79,8 +79,18 @@ and it's a different problem from a poor satellite fix — which is why it's a d
 - It **pauses in place**, waits, and **auto-resumes** once the link is stably back.
 - It deliberately **won't auto-dock**, because docking needs the link too.
 - Optional: *also pause when the link is only weak*, not just fully dropped.
+- **Per zone and per channel:** LoRa dead spots follow the terrain, and in many of them the mower
+  tracks fine on its camera — so each zone or channel can be set to **pause as normal**, **only on
+  a full drop** (ignore a weak link there), or **never pause here**. Strictest wins where they
+  overlap, and a per-zone setting can only ever be looser than your global one.
+- **Skip near the dock:** a dock in a garage or barn is a permanent dead spot; you can tell the
+  guard to leave the mower alone within a set distance of it, so it stops getting stranded in the
+  one place it must be able to drive out of.
 
-Run it alongside the accuracy guard, either alone, or neither — they cooperate, so they never
+Both are set in the map's 📡 **Link heat ⚙️** — see
+**[RTK and Link Heat Maps](RTK-and-Link-Heat-Maps)**.
+
+Run it alongside the precision guard, either alone, or neither — they cooperate, so they never
 fight each other over when to resume. Every pause and resume is logged with the location and
 the link values.
 
@@ -107,8 +117,8 @@ error/warning stream off.
 | Bumper jam (E44) auto-clear | **On** — it's nearly always a false alarm |
 | Any-fault auto-recovery | **On**, with a modest **Max restart tries** (a handful, not unlimited) |
 | Blade resistance | **On** |
-| RTK accuracy guard | **On**, loose globally, strict on zones near roads or drop-offs |
-| RTK link guard | **On** if you've ever had the mower go offline mid-mow |
+| RTK precision guard | **On**, loose globally, strict on zones near roads or drop-offs |
+| RTK link guard | **On** if you've ever had the mower go offline mid-mow — then exempt the specific dead spots you've confirmed on the Link heat map |
 | Low battery → dock | **On** |
 
 Start conservative, then look at the **Event log** after a week. If a guard is pausing

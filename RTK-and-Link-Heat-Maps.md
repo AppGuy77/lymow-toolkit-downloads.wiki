@@ -13,13 +13,13 @@ stream from your **RTK base station**, sent over a **LoRa radio link**. Both hav
 
 | Overlay | Question it answers | Typical cause of a bad patch |
 |---|---|---|
-| 🛰 **Accuracy heat** | *Can the mower see the sky well enough here?* | Trees, buildings, fences, signal bouncing off walls |
+| 🛰 **Precision heat** | *Can the mower see the sky well enough here?* | Trees, buildings, fences, signal bouncing off walls |
 | 📡 **Link heat** | *Can the mower still hear the base station here?* | Distance, terrain, a wall or slope between base and mower |
 
-**A mower that wanders out of bounds is usually a Link problem, not an Accuracy problem.** When
+**A mower that wanders out of bounds is usually a Link problem, not an Precision problem.** When
 the radio link drops, corrections stop arriving and the position drifts.
 
-## 🛰 Accuracy heat
+## 🛰 Precision heat
 
 A colored grid showing how good the **satellite (RTK) position fix** is across your property —
 sharp / degraded / poor.
@@ -67,7 +67,7 @@ screen waiting for it**. Read it in the **Link heat ⚙️**.
 This is the single most useful thing to attach when reporting a "my mower keeps going offline"
 problem.
 
-## 🛰 Per-zone RTK accuracy limits 🧰
+## 🛰 Per-zone RTK precision limits 🧰
 
 You can set **how precise the GPS fix must be before the toolkit pauses the mower** — and set it
 **separately for each zone or channel**.
@@ -85,10 +85,58 @@ So:
   poor right at the dock — without that grace zone, the guard would stop the mower from ever
   leaving.
 
-These controls live in the map's **Accuracy heat (🛰)** and **Link heat (📡)** settings, where
-you can see and select the zones you're setting them for.
+**How to set one:** select the zones or channels on the map **first**, then open the ⚙️, set the
+value, and press **Save limit to selected**. Saved entries show a 📍 badge when you hover them on
+the map. **Clear override on selected** puts them back on the global limit. With nothing selected,
+the value you set *is* the global limit.
 
-The guards that act on these limits — pausing and resuming the mow — are on the
+### Setting the numbers
+
+The limit and the dock radius use **▼ ▲ buttons with a box you can type in**, not a slider. Hold a
+button to move quickly; the step size gets finer the smaller the number, so 0.05 m is as easy to
+land on as 87 m — which a slider spanning the whole range could never do, especially with a thumb.
+
+**Both go up to 100 m.** That sounds absurd for a lawn, and for a lawn it is. It exists for docks
+inside a garage, a barn, or tucked behind the house, where the mower can report *tens of meters* of
+uncertainty until it backs out into the open. Setting a limit that high is effectively saying
+"don't guard here" — which is exactly right in a spot the mower navigates on its camera anyway.
+
+> **If you've set a loose limit somewhere and it still pauses**, make sure you're on v1.39 or
+> newer. Before that, a very poor reading made the toolkit consider most of your property at once
+> and then apply the strictest limit it found anywhere — so the loose limit you set for that exact
+> spot could never take effect. The limit for the place the mower is actually in now wins.
+
+## 📡 Per-zone link (LoRa) pausing 🧰
+
+The same idea, applied to the **radio link** — and for most people this is the more useful one.
+
+LoRa dead spots follow the **terrain**, not your lawn. Behind a shed, down a slope, past a stone
+wall: the link drops there every single time, and in plenty of those places the mower keeps
+tracking perfectly well on its camera. Stopping the mow there isn't safety, it's just an
+interruption. But two zones over, next to a road, a dropped link genuinely is a reason to stop.
+
+So each zone and channel can be set to one of three behaviors:
+
+| Behavior | What happens there |
+|---|---|
+| **Pause as normal** (default) | Uses your global link-guard setting |
+| **Only on a full drop** | A real dropout still pauses; a merely *weak* link is ignored **here** |
+| **Never pause here** | The link guard is off for that spot entirely |
+
+- Select zones/channels on the map, open the 📡 **Link heat ⚙️**, choose the behavior, press
+  **Save behavior to selected**. Saved spots show a 📡 badge on hover.
+- Where the mower could be in more than one at once, the **strictest** choice applies — an
+  exemption never overrides a stricter neighbor.
+- A per-zone setting can only ever be *looser* than your global one, never stricter.
+- **Skip near the dock** works here too, for the same reason as the precision guard: a dock in a
+  building is a permanent dead spot, and pausing there strands the mower in the one place it has
+  to be able to drive out of.
+
+> **Start narrow.** Exempt the specific dead spot you've confirmed on the Link heat map — not a
+> whole half of the property. The guard exists because a mower that loses corrections can drift out
+> of bounds, and every exemption is a place that can't happen.
+
+The guards that act on all of this — pausing and resuming the mow — are on the
 **[Safety Guards and Auto-Recovery](Safety-Guards-and-Auto-Recovery)** page.
 
 ## A practical workflow
@@ -96,12 +144,15 @@ The guards that act on these limits — pausing and resuming the mow — are on 
 1. **Mow normally for a week or two.** Let both heat maps fill in.
 2. **Look at Link heat first.** Any consistently bad area is a base-placement or terrain
    problem — fix that before tuning anything else.
-3. **Then look at Accuracy heat.** Persistent poor patches under trees or beside the house are
+3. **Then look at Precision heat.** Persistent poor patches under trees or beside the house are
    physics; plan around them.
-4. **Set per-zone limits** — strict where a mistake is expensive, loose where it isn't.
-5. **Turn on the guards** in **[Settings](Settings-Tab)** so the mower actually pauses instead
+4. **Set per-zone precision limits** — strict where a mistake is expensive, loose where it isn't.
+5. **Exempt the confirmed LoRa dead spots** — the ones Link heat shows red every time, where you
+   know the mower carries on fine. Use *Only on a full drop* first; reach for *Never pause here*
+   only where even a full drop doesn't cause trouble.
+6. **Turn on the guards** in **[Settings](Settings-Tab)** so the mower actually pauses instead
    of cutting blind.
-6. **Check the drop log** after any "it went offline again" incident.
+7. **Check the drop log** after any "it went offline again" incident.
 
 ## Related
 

@@ -154,6 +154,25 @@ account). If it's still clearly wrong, that's worth
 
 ---
 
+## ⏸️ The mower keeps pausing (or never pauses)
+
+**It pauses constantly in one spot.** That spot is telling you something real — check
+**[Link heat and Precision heat](RTK-and-Link-Heat-Maps)** for it. If the mower genuinely tracks
+fine there on its camera, set that zone or channel to **Only on a full drop** or **Never pause
+here** (link guard), or give it a looser precision limit. Set it for *that spot*, not globally.
+
+**It won't leave the dock.** If the dock sits in a garage, barn, or tight against the house, the
+fix and the radio link are both poor right there. Turn up **Skip near the dock** — both guards have
+one, up to 100 m.
+
+**I set a loose limit and it still pauses.** On versions before v1.39, a very poor reading made the
+toolkit weigh most of the property at once and apply the strictest limit it found anywhere, so a
+loose limit set for that exact spot could never take effect. Update. Also check nothing *overlapping*
+that spot has a stricter setting — strictest always wins.
+
+**It never pauses.** Confirm the guard's master switch is on in the ⚙️ window, and that the toolkit
+is actually running — guards only work while it is.
+
 ## ⚙️ A setting won't stick
 
 - **Map settings require an idle mower.** Cut angle, spacing, mow order, perimeter laps and

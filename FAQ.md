@@ -72,7 +72,7 @@ arriving**, enforced by the toolkit itself. Lose the video and the blades stop. 
 autonomous mowing is unaffected.
 
 **Can it stop the mower if the GPS goes bad?**
-Yes — that's the **RTK accuracy guard**, with a separate **link guard** for when the radio
+Yes — that's the **RTK precision guard**, with a separate **link guard** for when the radio
 connection to the base station drops. See
 **[Safety Guards](Safety-Guards-and-Auto-Recovery)**.
 
@@ -90,6 +90,29 @@ Showing names is honest. The *measured* RPM is in
 There's no cloud command for it — in the official app that control is Bluetooth-only. Mowing
 speed applies at the **start** of a mow. The toolkit doesn't show a slider that would do
 nothing.
+
+**Why does it say "precision" and not "accuracy"?**
+Because they're different things, and the number the mower reports is the first one. **Precision**
+is how tightly the mower believes it knows its position — the ±0.02 m figure. **Accuracy** is how
+close that position actually is to where the machine really is. You can be extremely precise and
+completely wrong: a confident fix that's three feet off is precise and inaccurate. The toolkit only
+ever sees the mower's own precision estimate, so that's what it calls it.
+
+**Can I set the guards differently in different parts of my yard?**
+Yes — both of them, per zone and per channel. Precision limits can be looser in the open and
+stricter by a road; the link guard can be told to ignore weak links, or not to pause at all, in a
+confirmed LoRa dead spot where the mower tracks fine on its camera. Where zones overlap, the
+strictest setting wins. See **[RTK and Link Heat Maps](RTK-and-Link-Heat-Maps)**.
+
+**My dock is inside a garage and the mower won't leave. What do I set?**
+Turn up **Skip near the dock** — available for both the precision guard and the link guard, up to
+100 m. Inside that radius the guards stay quiet, which is correct: Lymow's own docking and
+departure use the camera, not the satellite fix.
+
+**I opened a settings window just to look and now my settings changed.**
+Use **Cancel** instead of Done — every settings window has one, and it puts everything back exactly
+as you found it, including map colors and overlay switches. (These windows apply changes live so
+the map preview updates as you drag, which is why Cancel exists.)
 
 **Why does a zone stay red in Freshness even though I mowed it?**
 Freshness only credits zones that a **completed** mow actually reported cutting. It never

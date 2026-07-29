@@ -35,6 +35,15 @@ Home Assistant users don't download anything by hand — the
 
 Highlights by version. The **release page for each version** has the full detail.
 
+### v1.39 — Per-zone link pausing, wider limits, center on mower
+The link (LoRa) pause guard became settable **per zone and per channel** — pause as normal, only on
+a full drop, or never pause here — with a "skip near the dock" distance of its own, so a dock in a
+garage stops stranding the mower. The precision limit and both dock distances now reach **100 m**
+(they stopped at 20 m and 15 m), and the limit set for the spot the mower is actually in now wins
+over a stricter one elsewhere. Those limits are typed or stepped rather than dragged on a slider. A
+new **🎯 center on the mower** map button, **Cancel** on every settings window, and "accuracy"
+renamed to the correct term, **precision**, throughout.
+
 ### v1.38 — Live 4G camera
 The camera works over cellular as well as Wi-Fi, switching automatically and always telling
 you which one you're on. Later v1.38.x releases fixed the camera light toggle, added honest
@@ -46,7 +55,7 @@ and Ubuntu installers.
 ### v1.37 — Google sign-in and a permanent phone link
 "Sign in with Google" works on every platform, including when you open the dashboard from a
 phone. The away-from-home address became **permanent** instead of changing on every restart —
-which is what used to make saved QR codes stop working. Also added per-zone RTK accuracy
+which is what used to make saved QR codes stop working. Also added per-zone RTK precision
 limits, per-zone blade speed, and the RTK logs recorder.
 
 ### v1.36 — Home Assistant add-on

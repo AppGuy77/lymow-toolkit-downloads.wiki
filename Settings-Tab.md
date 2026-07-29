@@ -3,6 +3,11 @@
 Everything you configure. Every control here has a **?** hover next to it explaining, in plain
 English, exactly what it does — if a value can be changed, it has help.
 
+> **Settings apply as you make them**, so the map preview updates while you drag. That means you
+> don't hunt for a Save button — but it also means opening a window just to look would change
+> things. Every settings window therefore has a **Cancel** button that puts everything back exactly
+> as you found it, including map colors and overlay switches. **Done** keeps what you changed.
+
 ## 🛟 Safety auto-pause and error correction 🧰
 
 The big one, and the reason a lot of people install the toolkit. It watches the mower's status
@@ -47,7 +52,7 @@ official app sees it too.
 
 ## 📏 Units ✅
 
-**Imperial or Metric** for everything displayed — accuracy in yards vs meters, area, cut
+**Imperial or Metric** for everything displayed — precision in yards vs meters, area, cut
 height, and so on.
 
 ## 🌧️ Mow in rain ✅
@@ -73,11 +78,12 @@ security, and how to turn it off.
 How many days before a zone turns orange, and how many before it turns red. Covered in
 **[Calendar and Scheduling](Calendar-and-Scheduling)**.
 
-## 🛰 RTK accuracy limits 🧰
+## 🛰 RTK precision and link limits 🧰
 
-How precise the GPS fix must be before the toolkit pauses the mower — settable **per zone or
-channel**, not just globally. These controls live in the map's **Accuracy heat (🛰)** and
-**Link heat (📡)** settings, where you can see and select the zones.
+How precise the GPS fix must be before the toolkit pauses the mower, and what a dropped radio link
+does — both settable **per zone or channel**, not just globally, plus a "skip near the dock"
+distance for each. These controls live in the map's **Precision heat (🛰)** and **Link heat (📡)**
+settings, where you can see and select the zones.
 
 👉 **[RTK and Link Heat Maps](RTK-and-Link-Heat-Maps)**
 

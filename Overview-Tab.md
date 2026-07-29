@@ -12,7 +12,7 @@ Your main screen: live status, the map, and the controls that actually move the 
 
 A compact bar across the top, which also overlays the fullscreen camera and the map:
 
-- **RTK accuracy pin** — green = Fixed (centimeter accuracy), orange = Float (approximate),
+- **RTK precision pin** — green = Fixed (centimeter precision), orange = Float (approximate),
   red = no fix — with the live number, e.g. ±0.02 m.
 - **Battery** gauge and percentage.
 - **Status** word — Mowing, Paused, Returning to dock, Charging, Error, and so on.
@@ -38,6 +38,11 @@ Your real RTK zones, drawn over satellite or street imagery.
   wide) and stay correctly sized as you zoom. The mower glides smoothly between GPS updates
   instead of jumping.
 - **📷 Camera icon** (upper right) opens the live view without leaving the map.
+- **🎯 Center on the mower** (just below the camera icon) jumps the map to the mower and zooms in
+  on it — for when you've panned off looking at the whole property, or you're zoomed into a zone
+  and can't find the machine. It only moves the map: the mower isn't touched, and your overlays and
+  imagery alignment stay as they were. It zooms **in** only, so tapping it while you're already
+  close re-centers without yanking you back out, and it doesn't keep following afterward.
 
 ### Map overlays
 
@@ -46,11 +51,11 @@ A row of toggles controls what's painted on top. Each one remembers whether you 
 | Overlay | What it shows |
 |---|---|
 | **Mowed** | The area actually cut, as a mower-width swath following the real path |
-| **🛰 Accuracy heat** | How good the GPS/RTK fix is across your property |
+| **🛰 Precision heat** | How good the GPS/RTK fix is across your property |
 | **📡 Link heat** | How healthy the RTK base ↔ mower radio link is at each spot |
 | **🌱 Freshness** | Each zone colored by how long since it was last fully mowed |
 
-**Accuracy heat** and **Link heat** get their own page:
+**Precision heat** and **Link heat** get their own page:
 **[RTK and Link Heat Maps](RTK-and-Link-Heat-Maps)**. **Freshness** is covered in
 **[Calendar and Scheduling](Calendar-and-Scheduling)**.
 
