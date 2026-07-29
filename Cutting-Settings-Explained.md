@@ -1,0 +1,147 @@
+# Cutting Settings Explained
+
+Open **Cutting parameters** from the map on the **[Overview tab](Overview-Tab)**. Everything is
+sliders (easy on a phone), with a **live cut-angle preview** drawing the mowing stripes on your
+zones as you drag.
+
+One **Save all settings** button saves **both** groups below together, and your choices are
+**remembered** — they don't bounce back to old values, and they survive a fresh browser.
+
+---
+
+## 🔑 The one rule that decides where a setting goes
+
+> **Zones selected on the map → every setting in the panel saves to THOSE ZONES.**
+> **Nothing selected → the setting is GLOBAL, for all zones.**
+
+That's it. It covers height, speed, angle, pattern, cross-cut, spacing, perimeter, and
+obstacle settings.
+
+When zones have different settings, the toolkit **mows them in sequence** so each one gets its
+own — and your global configuration is **restored after the mow**.
+
+Per-zone settings are 🧰 **toolkit-only** (the mower has no per-zone memory for most of this),
+which means they're applied by the toolkit at mow time. If the toolkit isn't running, the
+mower falls back to its global settings.
+
+---
+
+## Group 1 — Live settings ✅ *(apply instantly, even mid-mow)*
+
+These are real mower settings, so the official Lymow app sees them too.
+
+| Setting | Notes |
+|---|---|
+| **Cut height** | The deck height. Changes apply immediately, even while mowing. |
+| **Mowing speed** | How fast it drives while cutting. Applied at the **start of a mow** — see the note below. |
+| **Blade speed** | **Eco · Standard · Power · Turbo** — see below. |
+| **Channel-crossing height** | Deck height used while traveling through a channel. |
+| **Channel obstacle mode** | Obstacle behavior in channels; default **Smart**. |
+
+The **channel-travel settings** (obstacle detection, deck height, wheel-lift) are saved by the
+toolkit and **re-applied at every mow start**, so they can't quietly revert to the mower's
+defaults.
+
+> **About mowing speed:** there is no cloud command that changes drive speed *during* a mow —
+> in the official app that's a Bluetooth-only control. So mowing speed takes effect at the
+> **start** of each mow. The toolkit doesn't show a live slider that would do nothing.
+
+### Blade speed is a level, not an RPM
+
+The mower accepts **four blade levels**:
+
+| Level | |
+|---|---|
+| 1 | **Eco** |
+| 2 | **Standard** |
+| 3 | **Power** |
+| 4 | **Turbo** |
+
+The toolkit shows the names only, on purpose. Earlier versions offered an RPM number (3000–6000),
+which the mower clamped to its maximum — meaning the blade ran at **Turbo all the time**
+regardless of what you set. That's fixed; if you set an RPM in an old version, it's migrated to
+the matching level.
+
+(The **measured** RPM the blade is actually turning at is a separate, real reading — it's in
+**[Advanced Data](Advanced-Data-Tab)** diagnostics.)
+
+### Per-zone blade speed 🧰
+
+You can set a blade level **per zone**. Because the mower itself has no per-zone blade setting,
+the toolkit **switches it live when the mower enters the zone** and puts your normal level back
+when it leaves. Like all per-zone settings, this needs the toolkit running.
+
+---
+
+## Group 2 — Map settings ✅ *(saved into the map when no zones are selected)*
+
+These are written into the map itself, the same careful way the official app does it:
+
+> **The mower must be idle**, and **only what you changed is written** (read-merge-write) — so
+> saving one setting can't accidentally reset the others.
+
+| Setting | Options |
+|---|---|
+| **Cut angle** | **Optimized**, or a fixed angle 0–180° |
+| **Cross-cut angle** | The crossing angle used by Chess Board |
+| **Path spacing** | **25 / 30 / 35 cm** (the values the mower accepts) |
+| **Mow order** | **Interior first**, **Perimeter first**, or **Interior only** |
+| **Perimeter laps** | How many edge laps |
+| **Perimeter direction** | **Clockwise**, **Counter-clockwise**, or **Random** |
+| **No-go border laps** | Laps around no-go areas |
+| **Obstacle avoidance** | On/off |
+| **Perimeter obstacle detection** | On/off |
+| **Edge following** | **Precise** or **Offset** |
+| **Outer discharge** | On/off |
+
+**Every one of these is confirmed on the mower after it's written** — including settings set to
+their "off" or zero value. That matters: those used to be silently dropped on the way to the
+mower, so choosing "Perimeter first" (or turning something off) appeared to save but never
+actually applied. If a write doesn't confirm, the toolkit tells you instead of claiming success.
+
+---
+
+## 🎨 Mow pattern ✅
+
+| Pattern | What it does |
+|---|---|
+| **Zigzag** | The standard back-and-forth. |
+| **Chess Board** | Cross-cut / checkered — two crossing passes, at your chosen crossing angle. |
+| **Adaptive Zigzag** | Zigzag that adapts to the zone shape. |
+
+The checkered pattern is sent with the exact combination of settings the mower needs to lay
+down both crossing passes correctly — verified on a real machine. If Chess Board never seemed
+to work for you before, this is why.
+
+---
+
+## ⧉ Multi-pass (catch-up) mow 🧰
+
+For tall or overgrown grass — mow the same zones several times in one run, each pass at its own
+cut height, bringing the grass down gradually instead of scalping it. Full detail on the
+**[Overview tab](Overview-Tab)** page.
+
+---
+
+## Practical recipes
+
+**"My grass got away from me."**
+Multi-pass, 3 passes, heights stepping down (e.g. high → middle → your normal height), tick
+*Cut each pass at a different angle*, Perimeter = *Last pass only*.
+
+**"I want stripes that don't wear a pattern into the lawn."**
+Set a fixed cut angle, then in the **[scheduler](Calendar-and-Scheduling)** turn on **Rotate
+the cut angle +30° each run**.
+
+**"One zone is rough and one is a showpiece."**
+Select the rough zone → set a higher cut height, Power blade, wider spacing → Save. Select
+nothing → set your normal settings as the global default → Save. The toolkit sequences them at
+mow time.
+
+**"It scalps near the edge."**
+Try **Edge following: Offset** and fewer perimeter laps, and check the cut height in that zone
+specifically.
+
+**"The checkered look isn't showing."**
+Pattern = **Chess Board**, and set a **cross-cut angle** clearly different from the main cut
+angle (45–90° apart reads best).

@@ -1,0 +1,106 @@
+# First Run and Sign-In
+
+There are **two separate logins**, and mixing them up is the most common first-run confusion:
+
+1. **A dashboard password** — you invent this on first launch. It protects the toolkit's own
+   web page, because the page is reachable from your network.
+2. **Your Lymow account** — the same email and password (or Google account) you use in the
+   official Lymow app. This is what lets the toolkit see and control your mower.
+
+## Step 1 — Open the dashboard
+
+| Where you installed it | Address |
+|---|---|
+| Windows | `http://localhost:8787` (or the desktop shortcut) |
+| macOS | `http://127.0.0.1:8787` |
+| Linux | `http://127.0.0.1:8787`, or the link `install.sh` printed |
+| Docker | `http://localhost:8787` |
+| Home Assistant | **Open Web UI** on the add-on page |
+
+From a phone or another computer, use `http://<that-computer's-IP>:8787`.
+
+## Step 2 — Set your dashboard password
+
+On first launch it asks you to create a password. Pick a **strong** one — this is the only
+thing standing between your mower and anyone else who can reach that address, and it's also
+what protects the away-from-home link if you turn that on later.
+
+You stay signed in on that browser afterward; you're not typing it constantly.
+
+## Step 3 — Sign in with your Lymow account
+
+Pick your **region** and sign in. The region has to match the one your Lymow account was
+created in:
+
+- **US**
+- **Europe**
+- **Sydney**
+- **Hong Kong**
+
+> **Mower not showing up?** Nine times out of ten it's the wrong region. Use **Log out** in
+> the header and sign in again with a different one.
+
+### Email and password
+
+Works everywhere with no extra steps. Simplest option, especially on a headless server.
+
+### Sign in with Google
+
+Supported on Windows, macOS, Linux, Docker, and the Home Assistant add-on. How it completes
+depends on where you're sitting:
+
+- **At the computer that runs the toolkit** — a sign-in window opens, you pick your Google
+  account, and it finishes on its own. The window may **close by itself** the moment Google
+  hands control back; that's normal. Return to the toolkit tab and you're signed in.
+- **Viewing from your phone or another computer** — the sign-in browser runs **on the toolkit
+  computer** and is streamed into the dashboard. Two things to expect:
+  - Your phone's **password manager won't autofill**, because the browser isn't on your
+    phone. Have your Google password ready to type once.
+  - Everything else finishes on its own — nothing to copy or paste.
+
+Platform specifics are in each install guide: **[Windows](Install-Windows)** ·
+**[macOS](Install-macOS)** · **[Linux](Install-Linux)** · **[Docker](Install-Docker)** ·
+**[Home Assistant](Install-Home-Assistant)**.
+
+## Step 4 — Pick your mower
+
+If your account has more than one mower, choose it in the header.
+
+> **Multi-mower safety:** when you switch mowers, the toolkit shows *"Loading this mower's
+> current map…"* until that mower's own live map has arrived. That's deliberate — it makes it
+> impossible to send a command against the wrong mower's map, which could make a robot lose
+> its position.
+
+## Step 5 — Let it warm up
+
+The **Calendar** and **Freshness** map read your *real* mow history from the Lymow cloud, page
+by page, plus the per-mow detail for each cut. The toolkit starts warming both the moment you
+connect, so they're usually ready by the time you open them — but on a first open, or over a
+slow connection, expect a short spinner. After that it's cached, and leaving the toolkit
+running keeps it warm.
+
+## Step 6 — Set it up for real use
+
+A sensible first pass:
+
+1. **[Settings](Settings-Tab)** → set your units (Imperial/Metric) and time zone.
+2. **[Settings](Settings-Tab)** → turn on the **[safety guards](Safety-Guards-and-Auto-Recovery)**
+   you want. This is the feature most people install the toolkit for.
+3. **[Overview](Overview-Tab)** → open **Cutting parameters** and check your
+   **[cutting settings](Cutting-Settings-Explained)**.
+4. **[Calendar](Calendar-and-Scheduling)** → set up a schedule.
+5. **[Remote Access and Your Phone](Remote-Access-and-Phone)** → scan the QR and add it to
+   your home screen.
+
+## The one rule to remember
+
+**The toolkit only works while it's running.** Scheduling, safety auto-pause and error
+recovery, the heat maps, and history capture all happen on *your computer*, not on the mower.
+The browser tab does **not** need to be open — but the program does need to be running. On
+Windows and Linux the installers set that up as an always-on background service; on macOS
+you leave `./lymow` running; with Docker and Home Assistant the container handles it.
+
+## Stuck?
+
+**[Troubleshooting](Troubleshooting)** covers can't-reach-the-page, wrong region, mower not
+listed, and the "another app is using this account" message.

@@ -1,0 +1,83 @@
+# Release History
+
+**Current release:** see the
+**[latest release page](https://github.com/AppGuy77/lymow-toolkit-downloads/releases/latest)** —
+it always points at the newest version, with the full plain-English changelog and all
+downloads.
+
+**[All releases](https://github.com/AppGuy77/lymow-toolkit-downloads/releases)** ·
+**[How to update](Updating)**
+
+Same download link every time — when you see a new version, just re-download. Your login,
+maps, settings, history, and heat maps are always kept.
+
+---
+
+## What's in each release
+
+Every release ships the same **six** files. Pick the one for your platform:
+
+| File | For |
+|---|---|
+| `LymowToolkitSetup-vX.Y.Z.msi` | **Windows — recommended** |
+| `LymowToolkitSetup-vX.Y.Z.exe` | Windows alternative (unsigned; may trip Defender) |
+| `lymow-mac-vX.Y.Z.tar.gz` | macOS (Intel + Apple Silicon) |
+| `lymow-ubuntu-vX.Y.Z.tar.gz` | Linux / Ubuntu / Raspberry Pi |
+| `lymow-docker-vX.Y.Z.tar.gz` | Docker (any OS, NAS, Pi) |
+| `lymow-ha-addon-vX.Y.Z.tar.gz` | Home Assistant add-on content |
+
+Home Assistant users don't download anything by hand — the
+**[add-on](Install-Home-Assistant)** updates itself from the store.
+
+---
+
+## The story so far
+
+Highlights by version. The **release page for each version** has the full detail.
+
+### v1.38 — Live 4G camera
+The camera works over cellular as well as Wi-Fi, switching automatically and always telling
+you which one you're on. Later v1.38.x releases fixed the camera light toggle, added honest
+reporting when another app takes your account's connection, corrected blade speed to the
+mower's real Eco/Standard/Power/Turbo levels, made the mowed-area paint a proper overlay with
+its own toggle and a permanent clear, kept overlays aligned while zooming, and fixed the Mac
+and Ubuntu installers.
+
+### v1.37 — Google sign-in and a permanent phone link
+"Sign in with Google" works on every platform, including when you open the dashboard from a
+phone. The away-from-home address became **permanent** instead of changing on every restart —
+which is what used to make saved QR codes stop working. Also added per-zone RTK accuracy
+limits, per-zone blade speed, and the RTK logs recorder.
+
+### v1.36 — Home Assistant add-on
+The toolkit became installable as a Home Assistant add-on, from the same repository you're
+reading this in.
+
+### v1.35 — Coverage paint, per-zone settings, self-recovery
+The mowed-area paint became true-to-life (mower-width swath following the real path, live zone
+fills, correct behavior around channels and no-go areas), per-zone cutting settings arrived,
+map-setting writes started being confirmed on the mower — including "off"/zero values that had
+been silently dropped — and fault self-recovery was substantially reworked.
+
+### v1.34 — The big one
+Scheduler, mow-history calendar, freshness overlay, both heat maps, and the safety guards.
+
+### v1.19 – v1.33
+The foundations: live map and telemetry, remote control and camera, diagnostics, map backups,
+multi-map mowing, multi-pass catch-up mowing, and steady protocol accuracy work.
+
+---
+
+## Version numbers, briefly
+
+`MAJOR.MINOR.PATCH` — the middle number moves for **new features**, the last for **fixes and
+improvements**. Releases labeled with an `-incN` suffix are internal test builds and are never
+published here; every version you can download is an official release.
+
+---
+
+## Reporting a problem with a release
+
+Include your **version** (shown in the dashboard header) and a **📋 Copy** of the **Event log**
+from **[Advanced Data](Advanced-Data-Tab)**. Details:
+**[Reporting Bugs and Security Issues](Reporting-Bugs-and-Security)**.

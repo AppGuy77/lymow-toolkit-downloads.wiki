@@ -1,0 +1,168 @@
+# 📊 Overview Tab
+
+Your main screen: live status, the map, and the controls that actually move the mower.
+
+> **Two tags used throughout this wiki**
+> ✅ **Also in the official app** — it changes a real setting on the mower or your account, so
+> the official Lymow app sees it too.
+> 🧰 **Toolkit-only** — the official app can't do this. It still acts on your real mower, but
+> only while the toolkit is running.
+
+## Status bar 🧰
+
+A compact bar across the top, which also overlays the fullscreen camera and the map:
+
+- **RTK accuracy pin** — green = Fixed (centimeter accuracy), orange = Float (approximate),
+  red = no fix — with the live number, e.g. ±0.02 m.
+- **Battery** gauge and percentage.
+- **Status** word — Mowing, Paused, Returning to dock, Charging, Error, and so on.
+- **Wi-Fi** and **4G** icons — which link the mower is actually using.
+- **Progress %** of the current mow.
+- **📡 link rate** — live bits-per-second on the RTK radio link.
+
+If the connection to the Lymow cloud is unhappy, the header says so honestly —
+"reconnecting…", or "another app is using this account" when something else has taken the
+single connection your account is allowed (see **[Troubleshooting](Troubleshooting)**).
+
+## The map 🧰
+
+Your real RTK zones, drawn over satellite or street imagery.
+
+- **Satellite** and **Street map** toggle independently. Turn **both off** to hide the
+  background entirely and show just your zones — fully offline, and much cleaner on a slow
+  connection. The same choice applies to the mini-map in the camera views.
+- **🔓 Lock / align imagery** — satellite photos are usually a few feet out of place. Unlock,
+  **drag the photo** until it lines up with your real zones, then lock it again. **Your zones
+  never move — only the background image does**, and the alignment is remembered.
+- The mower, dock, and RTK base are drawn at **true real-world size** (the mower is 22 inches
+  wide) and stay correctly sized as you zoom. The mower glides smoothly between GPS updates
+  instead of jumping.
+- **📷 Camera icon** (upper right) opens the live view without leaving the map.
+
+### Map overlays
+
+A row of toggles controls what's painted on top. Each one remembers whether you left it on.
+
+| Overlay | What it shows |
+|---|---|
+| **Mowed** | The area actually cut, as a mower-width swath following the real path |
+| **🛰 Accuracy heat** | How good the GPS/RTK fix is across your property |
+| **📡 Link heat** | How healthy the RTK base ↔ mower radio link is at each spot |
+| **🌱 Freshness** | Each zone colored by how long since it was last fully mowed |
+
+**Accuracy heat** and **Link heat** get their own page:
+**[RTK and Link Heat Maps](RTK-and-Link-Heat-Maps)**. **Freshness** is covered in
+**[Calendar and Scheduling](Calendar-and-Scheduling)**.
+
+### The Mowed overlay in detail
+
+This is the one that shows you **missed strips and overlap**.
+
+- It paints a **continuous, mower-width swath that follows the mower's actual path** — not a
+  guess. Only where the mower really mows (inside your zones), **blue** where it's traveling
+  through a channel, and **never** inside no-go areas or across open ground.
+- **Finished zones fill in solid** — zone by zone while the mow is still running, and for
+  mows you weren't watching (the paint rebuilds from the mower's own recorded path when you
+  open the app).
+- It shows the **current mow session**. It **wipes automatically when a new mow starts** —
+  whether that mow came from the toolkit, the official app, or a schedule — and it survives
+  pauses and mid-mow recharges.
+- The **color swatch** beside the toggle is the live square showing your chosen paint color;
+  click it to change it. Your choice is saved across browsers.
+- The **🗑️ button** erases the paint by hand. That erase is **permanent** — it won't
+  reappear later, and it survives restarts — until you mow again.
+- Turning the toggle **off only hides** the paint. Recording carries on in the background.
+- Kept **per mower**, and survives panning, zooming, reconnects, app restarts, and switching
+  mowers.
+
+### Cut-angle preview ✔️
+
+When you select several zones at once, the cut-angle and cross-cut previews draw **each
+zone's own angle** rather than forcing one shared angle across all of them — so a multi-zone
+checkered preview is actually accurate.
+
+### Selecting zones to mow ✅
+
+Tap zones on the map to select them.
+
+- **No artificial limits.** The toolkit lets you select and mow **any** zone — including zones
+  across more than one map, and zones you just merged in the official app that don't have a
+  name yet. It does not gray out or block zones as "unreachable." A zone is mowable whenever
+  the **mower** has it enabled, which is the same rule the official app uses. If the mower
+  genuinely can't get somewhere, *it* reports "Zone not reachable" — that call belongs to the
+  Lymow firmware, not the toolkit.
+- **Rename a zone — no Bluetooth needed.** Select one zone and press **Rename…**. The new name
+  goes to the mower over the cloud (the same channel the official app uses), and the toolkit
+  **reads the map back** to confirm it applied before saying done. Handy for naming a freshly
+  merged zone. The rename shows in the official app too.
+
+More: **[Maps, Zones and Backups](Maps-Zones-and-Backups)**.
+
+## Floating control bar 🧰 — this moves the real mower
+
+Three big buttons pinned to the bottom of the screen, so they stay put while you scroll:
+
+- **Mow / Pause / Resume** — one button that follows the mower's state.
+- **🏠 Dock** — sends it home, offering *recharge & resume* or *dock & cancel*. It
+  automatically becomes **⚠ Clear Fault** when the mower has an error, so you can clear it
+  from the same spot.
+- **Cancel Task** — stops the mow where it is, without docking.
+
+Every action that matters (Start, Cancel, Dock) asks for a quick confirmation first, and
+confirmations appear in the **center of the screen** so they can't hide behind anything.
+
+## Cutting parameters ✂️
+
+The **Cutting parameters** button on the map opens everything about *how* it cuts — height,
+speed, blade speed, pattern, angle, spacing, mow order, perimeter laps, obstacle behavior —
+with a live preview of the mowing stripes as you drag the sliders.
+
+There's one rule that decides whether a setting saves to specific zones or to everything, and
+it's worth understanding before you change anything:
+
+👉 **[Cutting Settings Explained](Cutting-Settings-Explained)**
+
+## Multi-pass (catch-up) mow ⧉ 🧰
+
+For tall or overgrown grass: mow the selected zones **several times in one run**, each pass at
+its **own cut height**, so you bring the grass down gradually instead of scalping it.
+
+- Turn on **⧉ Multi-pass (catch-up)** under the map controls.
+- Drag **Number of passes** (1–9) — that many cut-height bars appear, one per pass.
+- Optionally tick **Cut each pass at a different angle** for a cleaner cross-hatched finish.
+- **Perimeter (edge)** controls when the edge gets mowed: **Every pass** (default),
+  **First pass only**, or **Last pass only**.
+- Press **Start mow**. It runs **on your computer** — you can close the page. The progress
+  card shows **Pass X/N** and the overall percentage.
+- Your saved cut height and angle are **put back automatically** when the run finishes or is
+  canceled.
+
+## Use Multiple Maps 🧩 🧰
+
+Lay another saved map's zones over the current one, tap zones across **both** maps in the
+order you want, and mow them all in one run. Both maps must use the same dock and RTK base so
+they line up. The official app can't mow across maps at all.
+See **[Maps, Zones and Backups](Maps-Zones-and-Backups)**.
+
+## Multi-mower safety 🔒 🧰
+
+If you have more than one mower, each mower's map is kept isolated. Switching mowers shows
+**"Loading this mower's current map…"** until that mower's own live map has arrived, so a
+command can never be sent against another mower's map — which could make a robot lose its
+position.
+
+## Completion, history, and notifications 🧰
+
+- **Accurate completion.** When a mow ends, the toolkit reads the mower's **own end-of-task
+  report** — so you get the exact completion percentage and whether it **Completed** or was
+  **Canceled**, not an estimate. Each finished mow (percentage, area, run time) is saved to
+  your history.
+- **Notifications** the moment the mower starts mowing, pauses, resumes, heads back to the
+  dock, or starts charging — plus the mower's own alerts, like rain detected → returning to
+  dock, charging trouble, and new firmware available.
+
+## Live diagnostics 🧰
+
+Below the map: **motor and blade status** (overheat, jam/resistance, over-current, stuck,
+lift/tilt) in plain English, plus **RTK/GPS** and **network/cellular** read-outs. The full set
+lives in **[Advanced Data](Advanced-Data-Tab)**.

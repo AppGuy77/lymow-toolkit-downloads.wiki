@@ -1,0 +1,193 @@
+# Troubleshooting
+
+Start here. Most problems fall into one of these buckets.
+
+---
+
+## 🌐 I can't open the dashboard at all
+
+**1. Is it actually running?**
+
+| Platform | Check |
+|---|---|
+| Windows | `Get-Service LymowToolkit` in PowerShell — or use the **Lymow Tray** icon |
+| Linux | `sudo systemctl status lymow` |
+| macOS | is the `./lymow` Terminal window still open? |
+| Docker | `docker compose ps` and `docker compose logs --tail 50` |
+| Home Assistant | the add-on page must say **Started** |
+
+**2. Can the host itself reach it?**
+
+```bash
+curl -v http://localhost:8787
+```
+
+- **Works locally, fails from other devices** → firewall or wrong IP → section below.
+- **Fails locally too** → check the logs:
+  - Windows: `C:\ProgramData\Lymow\logs\service.log`
+  - Linux: `sudo journalctl -u lymow -n 50`
+  - Docker / HA: `docker compose logs --tail 50` / the add-on **Log** tab
+  - Look for `Uvicorn running on http://0.0.0.0:8787` — if that line is missing, it never
+    started, and the error above it says why.
+
+**3. Using Docker and it works on `localhost` but is refused from your phone?**
+You're almost certainly using the wrong compose file. Linux/NAS/Pi use `docker-compose.yml`;
+macOS/Windows Docker Desktop use `docker-compose.desktop.yml`. See
+**[Install with Docker](Install-Docker)**.
+
+---
+
+## 📱 Works on the computer, not from my phone
+
+1. **Right address?** Use the computer's **LAN IP**, not `localhost`:
+   `ipconfig` (Windows) · `hostname -I` (Linux) · System Settings → Wi-Fi → Details (macOS).
+2. **Same Wi-Fi?** Phones love silently switching to cellular, or to a guest network that's
+   isolated from the rest of the LAN.
+3. **Firewall** — the usual culprit:
+   - **Linux:** `sudo ufw status verbose`; if 8787 isn't allowed:
+     `sudo ufw allow 8787/tcp && sudo ufw reload`
+   - **Windows:** accept the Docker/Windows prompt, or in an elevated PowerShell:
+     `New-NetFirewallRule -DisplayName "Lymow 8787" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 8787`
+     (The `.msi` installer adds this rule for you — if you removed it, this puts it back.)
+   - **macOS:** System Settings → Network → Firewall → allow incoming connections.
+
+---
+
+## 🔑 Sign-in problems
+
+**My mower doesn't show up in the list.**
+Nine times out of ten it's the **wrong region**. Use **Log out** in the header, then sign in
+again choosing **US**, **Europe**, **Sydney**, or **Hong Kong** — whichever your Lymow account
+was created in.
+
+**Sign in with Google doesn't finish.**
+- Viewing from a **phone or another computer**? The sign-in browser runs on the **toolkit
+  computer**, so your phone's password manager can't autofill — type the password once.
+- The sign-in window **closing by itself** is normal. Go back to the toolkit tab; you're
+  usually already signed in.
+- On a **headless Linux server**, sign-in uses an on-box Chromium. If it couldn't be installed,
+  use **email/password** instead — it needs none of this.
+- See **[First Run and Sign-In](First-Run-and-Sign-In)**.
+
+**I forgot my dashboard password.**
+That's the password protecting the web page, stored on your own machine. Delete the toolkit's
+access configuration in its data folder and it will ask you to set a new one on next start.
+Data folder locations are in **[Maps, Zones and Backups](Maps-Zones-and-Backups)**.
+
+---
+
+## 🔌 "Another app is using this account" / it keeps disconnecting
+
+**The Lymow cloud allows one connection per account.** If the official phone app, a second
+toolkit install (say a NAS *and* a Home Assistant add-on), or another integration is signed in
+at the same time, they take turns kicking each other offline.
+
+The toolkit detects this and handles it gracefully — it says so in the header, eases off
+instead of fighting for the connection, and records every drop in the **Event log**. Commands
+like the light toggle ride out a brief drop instead of failing.
+
+**The fix:** run **one** toolkit instance, and close the official Lymow app when you're not
+actively using it.
+
+The header also distinguishes **"reconnecting…"** from a healthy idle connection, so you can
+tell the difference between a real problem and a quiet one.
+
+---
+
+## 📷 The camera won't start
+
+1. **Is the mower awake?** A docked, sleeping mower can't power the camera. Wake it, and try
+   with the mower **off the dock**.
+2. **Wi-Fi vs 4G.** The free Wi-Fi camera path only works when the **toolkit is on the same
+   network as the mower**. Installed elsewhere, the camera always uses **4G — cellular data**.
+   The status line tells you which one you're on.
+3. **Forcing it.** The **Camera link** control (Auto / Wi-Fi / 4G) lets you pick. If your
+   mower only ever runs on cellular, set **4G**.
+4. **It retries once by itself** on 4G, then says plainly that it couldn't start rather than
+   spinning forever. A feed that drops mid-stream says **"connection lost"**.
+
+See **[Remote Tab](Remote-Tab)**.
+
+---
+
+## 🗓️ A scheduled mow didn't run
+
+In order of likelihood:
+
+1. **The toolkit wasn't running** — computer off, asleep, service stopped, container down.
+   Schedules fire from *your computer*. This is the number-one cause.
+2. **Time zone** — set it in **[Settings](Settings-Tab)**; schedules fire at that local time.
+3. **The mower couldn't start** — docked with a fault, low battery, or rain with "mow in rain"
+   off.
+4. **A chained same-day task** was still waiting on the previous mow to finish.
+5. **Connection contention** — see the section above.
+
+The **Event log** in **[Advanced Data](Advanced-Data-Tab)** says which one it was.
+
+---
+
+## 🌱 Freshness / Calendar looks wrong or slow
+
+**It takes a while on first open.** It's reading your **real** mow history from the Lymow
+cloud, page by page. It warms up as soon as you connect and caches afterward. Leaving the
+toolkit running keeps it warm.
+
+**A zone I mowed is still red.** Freshness only credits zones that a **completed** mow actually
+reported cutting — it never guesses. An interrupted mow, or a mow that reported no zone list,
+colors nothing. This is deliberate: an over-optimistic green is worse than a stale red.
+
+**Everything is green / everything is red.** Check your day thresholds in
+**[Settings](Settings-Tab)**, and try toggling **Advanced** (which folds in every mower on the
+account). If it's still clearly wrong, that's worth
+[reporting](Reporting-Bugs-and-Security).
+
+---
+
+## 🖌️ The mowed-area paint looks wrong
+
+- It shows the **current mow session** and **wipes automatically when a new mow starts** —
+  from the toolkit, the official app, or a schedule.
+- The **🗑️ button** erases it permanently until you mow again; that erase survives restarts.
+- Turning the **Mowed** toggle off only **hides** it — recording continues.
+- Painting only happens where the mower actually mows, so channels show blue and no-go areas
+  stay empty. That's correct, not a bug.
+
+---
+
+## ⚙️ A setting won't stick
+
+- **Map settings require an idle mower.** Cut angle, spacing, mow order, perimeter laps and
+  friends are written into the map, and the mower must not be mowing.
+- **Check the per-zone rule.** Zones selected = the setting saved to **those zones**. Nothing
+  selected = **global**. If a setting seems to "revert", you may be looking at a different
+  scope than you saved. See **[Cutting Settings](Cutting-Settings-Explained)**.
+- **Per-zone settings need the toolkit running** at mow time — they're applied by the toolkit,
+  not stored on the mower.
+- Every map write is **read back and confirmed**. If it didn't apply, the toolkit tells you
+  instead of claiming success.
+
+---
+
+## 🪟 Windows Defender flagged the installer
+
+The unsigned **`.exe`** can trigger a false positive (often `Trojan:Script/Wacatac.H!ml`). It's
+a known machine-learning quirk affecting unsigned installers industry-wide. **Use the `.msi`**
+— that's exactly why it's the default. See **[Install on Windows](Install-Windows)**.
+
+---
+
+## The version shows 0.0.0
+
+Something went wrong with the install or the container build. Reinstall from the
+[latest release](https://github.com/AppGuy77/lymow-toolkit-downloads/releases/latest), and if
+it persists, [report it](Reporting-Bugs-and-Security).
+
+---
+
+## Still stuck?
+
+1. Grab your **version** (header) and a **📋 Copy** of the **Event log** from
+   **[Advanced Data](Advanced-Data-Tab)**.
+2. Ask in the [Facebook group](https://www.facebook.com/share/g/1Jc7YfPStf/), or open an
+   [issue](https://github.com/AppGuy77/lymow-toolkit-downloads/issues/new/choose).
+3. **Don't paste** your account login or raw map/GPS data anywhere public.

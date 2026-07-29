@@ -1,0 +1,76 @@
+# 📜 Advanced Data Tab
+
+Everything advanced in one place, in collapsible sections. Nothing here is required for
+day-to-day mowing — but this is where you look when something went wrong, and it's what makes
+a good bug report.
+
+## Mow history and lifetime totals 🧰
+
+Your completed mows and the running totals: area cut, time spent, mows completed.
+
+## Live diagnostics 🧰
+
+- **Motor and blade** — drive and blade problems the mower reports, in plain English:
+  overheat, jam/resistance, over-current, stuck, lift/tilt. Motor temperature and current draw
+  are here too; high current means the motor is fighting something.
+- **RTK / GPS** — fix quality (No fix / Float / RTK fixed), horizontal accuracy in meters,
+  satellites tracked per band, signal-to-noise, and the age of the correction data from the
+  base (lower is fresher and better).
+- **Network / cellular** — which link the mower is on, Wi-Fi name and signal, LTE signal, SIM
+  status.
+- **"Everything"** — every value the mower sends, raw. Useful when someone asks you to check
+  something specific.
+
+Hover the **?** next to any value for a plain-English explanation of what it means.
+
+## Event log 🧰
+
+A timestamped history of everything that mattered:
+
+- Every **safety pause, auto-resume, and retry** — with the location and the readings that
+  triggered it.
+- Every **error and warning the mower reports, translated into plain English** — "Blade
+  Over-Current", "Mower Stuck", "Weak RTK Signal", and so on.
+- **Connection events** — link drops, reconnects, and account contention ("another app is
+  using this account").
+
+You can turn the error/warning stream on or off; **safety actions are always logged**.
+Transient codes that flap during start-up (like "Location service init timeout") are logged
+sparingly so they don't flood the list.
+
+**📋 Copy** grabs the whole log in one tap — that's the single most useful thing to attach to
+a [bug report](Reporting-Bugs-and-Security).
+
+## RTK logs 🧰
+
+For tracking down LoRa radio or GPS navigation problems.
+
+- A live **bits-per-second** and **accuracy** readout in the header.
+- An optional **recorder** that logs GPS and LoRa data together, **one row per heartbeat**. It
+  keeps recording **with no browser open**.
+- Sort it, filter by GPS or LoRa, **📋 copy** it, or **export to CSV or TXT**.
+
+If your mower randomly drops its RTK link and wanders, turn the recorder on and let it run —
+then export the window around the incident. Also see the automatic **drop log** in
+**[RTK and Link Heat Maps](RTK-and-Link-Heat-Maps)**, which captures drops on its own without
+you watching.
+
+## Telemetry history and field scanners 🧰
+
+A rolling history of the mower's data, plus research tools that scan the live data for new or
+unknown fields — this is how the toolkit keeps growing as the mower's firmware changes.
+**📋 Copy** grabs the full scan output.
+
+These are read-only observation tools. They're safe to run and they don't change anything on
+the mower.
+
+## What to send with a bug report
+
+1. Your **version** (shown in the header).
+2. The **Event log** copy, covering the time it went wrong.
+3. What you expected vs what happened, and the time it happened.
+4. If it's RTK/link related: an **RTK log export**.
+
+> ⚠️ **Before pasting anywhere public:** these exports can contain your **GPS coordinates**,
+> which are your property's location. Don't paste raw map or position data into a public
+> issue. See **[Reporting Bugs and Security Issues](Reporting-Bugs-and-Security)**.

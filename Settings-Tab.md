@@ -1,0 +1,100 @@
+# ⚙️ Settings Tab
+
+Everything you configure. Every control here has a **?** hover next to it explaining, in plain
+English, exactly what it does — if a value can be changed, it has help.
+
+## 🛟 Safety auto-pause and error correction 🧰
+
+The big one, and the reason a lot of people install the toolkit. It watches the mower's status
+*and* its error codes in the background and steps in automatically — clearing faults, pausing
+on bad GPS, resuming when things recover.
+
+It only works while the toolkit is running, which is why the always-on service matters.
+
+👉 Full detail, every option, and what it deliberately won't do:
+**[Safety Guards and Auto-Recovery](Safety-Guards-and-Auto-Recovery)**
+
+## 💾 Maps — back up and restore ✅
+
+Back up your current map, **name** your backups, **restore** a saved map, and **copy a map
+between two mowers** that share the same RTK base. **Download all your maps to this PC** saves
+them to your browser's Downloads folder as a `.zip` (desktop browsers only).
+
+👉 **[Maps, Zones and Backups](Maps-Zones-and-Backups)**
+
+## 🌍 Account ✅
+
+Sign in from **any region** — US, Europe, Sydney, Hong Kong — and there's a **Log out** button
+in the header to switch region or account. If your mower doesn't appear in the list, the
+region is almost always why. See **[First Run and Sign-In](First-Run-and-Sign-In)**.
+
+## 🌙 Drive at night with lights 🧰
+
+Set a **From/To** time and a time zone. The lights come on automatically — **but only while
+the mower is actually mowing or driving** inside that window — and turn off otherwise. So it
+won't sit on the dock burning its lights all night.
+
+The time zone you choose here also controls how **log timestamps** are displayed, and it's the
+time zone your **[schedules](Calendar-and-Scheduling)** fire in. Worth setting correctly early.
+
+A **manual** tap of the light in the **[Remote tab](Remote-Tab)** wins over this schedule for
+15 minutes, so the automation can't instantly undo what you just did.
+
+## 🔋 Auto-recharge ✅
+
+Dock at a low battery, then resume the mow when charged. This is a real mower setting, so the
+official app sees it too.
+
+## 📏 Units ✅
+
+**Imperial or Metric** for everything displayed — accuracy in yards vs meters, area, cut
+height, and so on.
+
+## 🌧️ Mow in rain ✅
+
+Whether the mower will mow in the rain. When it's off and rain is detected, the mower returns
+to the dock and you get a notification — and a schedule that fires during rain won't start a
+mow.
+
+## 📱 Phone and remote access 🧰
+
+A free secure link to reach the toolkit from anywhere — **no account to create, no router
+setup, no port forwarding** — plus a **QR code** to add it to your phone's home screen like
+an app.
+
+The address is **permanent**: it stays the same after the mower or the toolkit restarts, and
+it's **verified to actually connect before the QR is shown**, so you never scan a dead link.
+
+👉 **[Remote Access and Your Phone](Remote-Access-and-Phone)** — including what it means for
+security, and how to turn it off.
+
+## 🌱 Freshness thresholds 🧰
+
+How many days before a zone turns orange, and how many before it turns red. Covered in
+**[Calendar and Scheduling](Calendar-and-Scheduling)**.
+
+## 🛰 RTK accuracy limits 🧰
+
+How precise the GPS fix must be before the toolkit pauses the mower — settable **per zone or
+channel**, not just globally. These controls live in the map's **Accuracy heat (🛰)** and
+**Link heat (📡)** settings, where you can see and select the zones.
+
+👉 **[RTK and Link Heat Maps](RTK-and-Link-Heat-Maps)**
+
+## 🔑 Dashboard password
+
+The password protecting the web page itself — separate from your Lymow account. It's what
+stops anyone else on your network (or on the internet, if you enabled the remote link) from
+driving your mower. Pick a strong one.
+
+## Not finding a setting?
+
+Some things live where you use them rather than in Settings:
+
+| Looking for | It's here |
+|---|---|
+| Cut height, speed, pattern, angle, spacing, mow order | **Cutting parameters** on the map — **[Cutting Settings](Cutting-Settings-Explained)** |
+| Per-zone blade speed, per-zone RTK limits | Map overlay settings — **[RTK Heat Maps](RTK-and-Link-Heat-Maps)** |
+| Mowed-paint color and clear | The overlay row on the map — **[Overview](Overview-Tab)** |
+| Camera Wi-Fi/4G choice | **[Remote tab](Remote-Tab)** |
+| Schedules | **[Calendar](Calendar-and-Scheduling)** |

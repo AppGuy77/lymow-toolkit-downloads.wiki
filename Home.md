@@ -1,1 +1,98 @@
-Welcome to the lymow-toolkit-downloads wiki!
+# Lymow Toolkit Wiki
+
+A free companion dashboard for the **Lymow One** robotic mower. You run it on your own
+computer, sign in with **your own Lymow account**, and it controls your real mower — plus it
+does a pile of things the official app can't: a real scheduler, a mow-history calendar, a
+per-zone freshness map, RTK and radio-link heat maps, and safety guards that pause and
+recover the mower on their own.
+
+> **Independent community project — not affiliated with, endorsed by, or supported by Lymow.**
+> "Lymow" and "Lymow One" are used only to describe what it works with.
+
+**[⬇️ Download the latest release](https://github.com/AppGuy77/lymow-toolkit-downloads/releases/latest)**
+
+---
+
+## ⚠️ Before you start
+
+This software controls a **real machine with spinning blades**, and it is provided with **no
+warranty**. Please read **[Safety and Disclaimer](Safety-and-Disclaimer)** — it's short.
+
+---
+
+## Get it running in 5 minutes
+
+1. **Install it** — pick your platform below.
+2. **Open the dashboard** in a browser, usually `http://localhost:8787` (or
+   `http://<that-computer's-IP>:8787` from your phone).
+3. **Set a dashboard password**, then **sign in with your Lymow account** — the same email and
+   password (or Google account) you use in the official Lymow app.
+4. **Leave it running.** Scheduling, the safety guards, and history capture all run *from your
+   computer*. The browser tab does **not** need to stay open — but the program does need to be
+   running. Every installer can set it up as an always-on background service.
+
+Full walkthrough: **[First Run and Sign-In](First-Run-and-Sign-In)**
+
+---
+
+## Install guides
+
+| Platform | Guide | What you download |
+|---|---|---|
+| 🪟 **Windows 10/11** | **[Install on Windows](Install-Windows)** | `LymowToolkitSetup-vX.Y.Z.msi` |
+| 🍏 **macOS** (Intel or Apple Silicon) | **[Install on macOS](Install-macOS)** | `lymow-mac-vX.Y.Z.tar.gz` |
+| 🐧 **Linux / Ubuntu / Raspberry Pi** | **[Install on Linux](Install-Linux)** | `lymow-ubuntu-vX.Y.Z.tar.gz` |
+| 🐳 **Docker** (any OS, NAS, Pi) | **[Install with Docker](Install-Docker)** | `lymow-docker-vX.Y.Z.tar.gz` |
+| 🏠 **Home Assistant** | **[Install the HA Add-on](Install-Home-Assistant)** | Add-on store repository |
+
+Also: **[Updating](Updating)** · **[Uninstalling](Uninstalling)**
+
+---
+
+## Using it — the five tabs
+
+The dashboard has five tabs. Each has its own page here:
+
+| Tab | What's on it |
+|---|---|
+| 📊 **[Overview](Overview-Tab)** | Live status, the map, overlays, and the Mow / Pause / Dock controls |
+| 📷 **[Remote](Remote-Tab)** | Live camera, drive it yourself, blade spin, LED, 4G on/off |
+| 🗓️ **[Calendar and Scheduling](Calendar-and-Scheduling)** | Mow history calendar, freshness, and the scheduler |
+| 📜 **[Advanced Data](Advanced-Data-Tab)** | Event log, diagnostics, RTK logs, exports |
+| ⚙️ **[Settings](Settings-Tab)** | Safety guards, map backups, account, night lights, units, remote access |
+
+## Go deeper
+
+- **[Cutting Settings Explained](Cutting-Settings-Explained)** — height, speed, pattern, mow
+  order, spacing, and the one rule that decides whether a setting is per-zone or global.
+- **[Maps, Zones and Backups](Maps-Zones-and-Backups)** — rename zones, mow across two maps,
+  back up and restore, copy a map to a second mower.
+- **[RTK and Link Heat Maps](RTK-and-Link-Heat-Maps)** — find dead spots, site your RTK base,
+  and catch random dropouts automatically.
+- **[Safety Guards and Auto-Recovery](Safety-Guards-and-Auto-Recovery)** — what pauses the
+  mower, what clears faults for you, and what it deliberately won't do.
+- **[Remote Access and Your Phone](Remote-Access-and-Phone)** — the permanent link, the QR
+  code, and how to add it to your home screen like an app.
+
+## When something's wrong
+
+- **[Troubleshooting](Troubleshooting)** — start here.
+- **[FAQ](FAQ)** — the questions that come up most.
+- **[Reporting Bugs and Security Issues](Reporting-Bugs-and-Security)** — how to report, and
+  what never to paste in public.
+- **[Release History](Release-History)** — what changed, newest first.
+
+---
+
+## Community
+
+👉 **Facebook group:** https://www.facebook.com/share/g/1Jc7YfPStf/
+
+Questions, feature ideas, and "did this happen to you too?" all belong there. Bug reports are
+better as [issues](https://github.com/AppGuy77/lymow-toolkit-downloads/issues/new/choose).
+
+## Thanks
+
+**[d3dfantasy99/Lymow-HA](https://github.com/d3dfantasy99/Lymow-HA)** — the Home Assistant
+integration for the Lymow One, and the authoritative reference for the device protocol this
+project is built on. Huge thanks to that project and its authors.
