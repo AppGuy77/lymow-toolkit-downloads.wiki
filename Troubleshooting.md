@@ -70,9 +70,11 @@ was created in.
 - See **[First Run and Sign-In](First-Run-and-Sign-In)**.
 
 **I forgot my dashboard password.**
-That's the password protecting the web page, stored on your own machine. Delete the toolkit's
-access configuration in its data folder and it will ask you to set a new one on next start.
-Data folder locations are in **[Maps, Zones and Backups](Maps-Zones-and-Backups)**.
+Use **Forgot password?** on the lock screen. It clears the password so you can set a new one, and for
+safety it also signs the toolkit out of your Lymow account — so nobody can reach your mower with just
+a new password. You sign in to Lymow again afterwards; your maps, backups and settings are kept.
+
+Until you sign back in to Lymow, scheduled mows and the safety guards are stopped.
 
 ---
 

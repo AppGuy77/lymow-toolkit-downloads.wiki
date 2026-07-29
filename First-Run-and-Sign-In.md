@@ -64,7 +64,8 @@ Platform specifics are in each install guide: **[Windows](Install-Windows)** ·
 
 ## Step 4 — Pick your mower
 
-If your account has more than one mower, choose it in the header.
+If your account has only **one** mower, the toolkit connects to it automatically. With more than one,
+choose it in the header — and next time it opens on **the mower you used last**.
 
 > **Multi-mower safety:** when you switch mowers, the toolkit shows *"Loading this mower's
 > current map…"* until that mower's own live map has arrived. That's deliberate — it makes it

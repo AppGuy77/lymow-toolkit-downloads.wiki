@@ -35,6 +35,16 @@ Home Assistant users don't download anything by hand — the
 
 Highlights by version. The **release page for each version** has the full detail.
 
+### v1.40 — Catch-up mowing upgrades, deck rescue, settings fixes
+Every pass of a catch-up mow now has its own cut height, **mowing speed and blade speed**, and you can
+**cross-cut any pass** — set directly in the Multi-pass panel, with "Last pass only" the usual pick.
+New **raise the deck to get unstuck**: on a blade jam, stuck mower or wheel slip it lifts the deck,
+resumes and returns to your height, with a cap on attempts. **Save all settings** no longer touches
+the mower (it applies at your next mow; "Apply to mower" is the only button that sends now), which
+also fixed saving global map settings putting the mower into remote control. Plus a **Forgot
+password?** reset that signs out of Lymow for safety, and the toolkit now **opens on the mower you
+used last**.
+
 ### v1.39 — Per-zone link pausing, wider limits, center on mower
 The link (LoRa) pause guard became settable **per zone and per channel** — pause as normal, only on
 a full drop, or never pause here — with a "skip near the dock" distance of its own, so a dock in a

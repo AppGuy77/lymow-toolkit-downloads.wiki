@@ -16,6 +16,9 @@ on bad GPS, resuming when things recover.
 
 It only works while the toolkit is running, which is why the always-on service matters.
 
+This is also where **🛟 Raise the deck to get unstuck** lives — on a blade jam, stuck mower or wheel
+slip it lifts the deck, resumes, and returns to your height after a clean run, with a cap on attempts.
+
 👉 Full detail, every option, and what it deliberately won't do:
 **[Safety Guards and Auto-Recovery](Safety-Guards-and-Auto-Recovery)**
 

@@ -117,11 +117,38 @@ to work for you before, this is why.
 
 ## ⧉ Multi-pass (catch-up) mow 🧰
 
-For tall or overgrown grass — mow the same zones several times in one run, each pass at its own
-cut height, bringing the grass down gradually instead of scalping it. Full detail on the
-**[Overview tab](Overview-Tab)** page.
+For tall or overgrown grass — mow the same zones several times in one run, bringing the grass down
+gradually instead of scalping it. Full detail on the **[Overview tab](Overview-Tab)** page.
 
----
+**Each pass carries its own three settings:**
+
+| Per pass | |
+|---|---|
+| **Cut height** | how low that pass goes |
+| **Mowing speed** | slower cuts better in thick grass and is gentler on the blade motor |
+| **Blade speed** | Eco / Standard / Power / Turbo for that pass |
+
+So a two-pass run can crawl through the first pass at Turbo and 4", then finish quicker and quieter
+at 2". Your normal settings are put back automatically when the run ends.
+
+### Cross-cut a pass
+
+Set it **in the multi-pass panel itself**, under Perimeter (edge) — tick **Add a cross-cut
+(checkered) pass** and choose:
+
+- **Last pass only** — the usual choice. Regular passes bring the grass down; the finish pass is
+  cross-cut at your final height.
+- **First pass only**
+- **Every pass**
+
+The crossing angle is set right there too. A cross-cut pass is switched to the **Optimized** cut
+angle automatically, because the checkered pattern needs it on this mower — a fixed angle makes it
+mow one pass and dock. Your normal pattern is restored when the run finishes.
+
+**Regular-pass cut angle** lets the non-cross passes use a fixed angle even while you're
+cross-cutting, and **Cut each pass at a different angle** fans the passes out *from* your angle (not
+from 0°). That box is unavailable only when there's nothing to rotate from — an Optimized angle with
+no cross-cut pass.
 
 ## Practical recipes
 

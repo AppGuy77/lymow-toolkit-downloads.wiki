@@ -34,6 +34,32 @@ How it protects you from an infinite loop:
 Alerts name the **actual fault** — e.g. *"Camera signal lost (#32)"* — and tell you that
 recovery is coming, so you're never guessing what it's doing.
 
+## 🛟 Raise the deck to get unstuck
+
+A mower bogged down in heavy grass usually reports a **blade jam**; one grounded out on terrain
+reports **stuck** or a **wheel slip**. In both cases lifting the cutting deck is normally all it takes
+to let it drive out.
+
+With this on, recovery becomes: **clear the error → raise the deck to its highest setting → resume**.
+It then returns to your normal height once the mower has been cutting **cleanly** for the time you
+set — any new fault restarts that clock, so the deck is never lowered straight back into the patch
+that jammed it.
+
+| Setting | |
+|---|---|
+| **Raise the deck to get unstuck** | On/off — **off by default**, since it changes the cut height on your lawn |
+| **Deck-raise attempts** | 1–5, default **2** |
+| **Return to normal height after** | Seconds of clean mowing, default **90** |
+
+- Used **only** for jam / stuck / slip faults. A bumper, battery, GPS or camera fault never raises the
+  deck — a higher deck fixes none of those.
+- **Capped on purpose.** Once your attempts are used up the toolkit stops, leaves the mower paused and
+  alerts you. A blade that is genuinely jammed, or a mower truly stuck even at maximum height, must
+  not be retried forever.
+- The height is **always put back** — including if the mow ends, you cancel, or the toolkit restarts
+  mid-rescue. It is never left raised.
+- Every raise and return lands in the **Event log** with the heights and the attempt number.
+
 ## Blade resistance — jam, stuck, over-current, over-temperature
 
 Catches a struggling or stopped blade **even when the mower still reports that it's "Mowing"**.
@@ -120,6 +146,7 @@ error/warning stream off.
 | RTK precision guard | **On**, loose globally, strict on zones near roads or drop-offs |
 | RTK link guard | **On** if you've ever had the mower go offline mid-mow — then exempt the specific dead spots you've confirmed on the Link heat map |
 | Low battery → dock | **On** |
+| Raise the deck to get unstuck | **On** if you mow tall or uneven ground — 2 attempts, 90 s return |
 
 Start conservative, then look at the **Event log** after a week. If a guard is pausing
 constantly, the guard isn't the problem — it's telling you something real about that spot.
