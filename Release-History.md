@@ -35,6 +35,14 @@ Home Assistant users don't download anything by hand — the
 
 Highlights by version. The **release page for each version** has the full detail.
 
+### v1.41 — Copy settings between mowers, glossary, RTK log columns
+**Copy settings to other mowers** — set one machine up and copy it to one mower or all of them,
+choosing what moves. A **📖 glossary** beside the version defining every term by tab, every
+abbreviation and all 113 error and warning codes. **More RTK log data** — satellites and
+signal-to-noise per band, interference and receiver gain per channel, with exports matching the tab.
+**Path spacing per pass** in catch-up mowing. Fixed: "Skip near the dock" doing nothing and resetting
+itself, leaving remote control cancelling the mow, and the RTK log recording switch resetting.
+
 ### v1.40 — Catch-up mowing upgrades, deck rescue, settings fixes
 Every pass of a catch-up mow now has its own cut height, **mowing speed and blade speed**, and you can
 **cross-cut any pass** — set directly in the Multi-pass panel, with "Last pass only" the usual pick.

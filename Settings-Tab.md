@@ -8,6 +8,27 @@ English, exactly what it does — if a value can be changed, it has help.
 > things. Every settings window therefore has a **Cancel** button that puts everything back exactly
 > as you found it, including map colors and overlay switches. **Done** keeps what you changed.
 
+## 🚜 Copy settings to other mowers 🧰
+
+Copies this mower's toolkit settings to **one other mower or all of them at once** — for running
+several machines on the same map, so you set one up and copy it rather than repeating the work.
+
+Tick what moves:
+
+| | |
+|---|---|
+| **Zone & cut settings** | per-zone precision limits, link-guard modes, and cut settings (height, mowing speed, blade, pattern, spacing, perimeter), plus your global cut settings |
+| **Safety, guards, heat bands & freshness** | the whole Safety panel, plus heat-map band thresholds and freshness day thresholds |
+| **Channel travel settings** | obstacle mode, channel deck height, wheel lift |
+| **Satellite image alignment** | the imagery offset you dragged into place |
+
+**Check what will copy** shows the plan before you commit. Nothing is sent to any mower — a mower
+that isn't connected picks the settings up next time it connects. The dock, remote link, sign-in,
+mow history and coverage are never copied, and neither is recorded heat or mowed paint: those are
+what each machine actually measured.
+
+Zone settings match by zone, so the mowers need to be on the same map.
+
 ## 🛟 Safety auto-pause and error correction 🧰
 
 The big one, and the reason a lot of people install the toolkit. It watches the mower's status

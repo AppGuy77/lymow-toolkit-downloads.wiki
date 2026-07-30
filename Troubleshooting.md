@@ -163,6 +163,11 @@ account). If it's still clearly wrong, that's worth
 fine there on its camera, set that zone or channel to **Only on a full drop** or **Never pause
 here** (link guard), or give it a looser precision limit. Set it for *that spot*, not globally.
 
+**It pauses the moment a mow starts, even with "Skip near the dock" set.** Fixed in v1.41. Two
+separate faults: the setting was never applied at the dock, and the precision guard's value was never
+saved so it reset to 0 on every reconnect and restart. Update, then re-check the value is still there
+after a restart.
+
 **It won't leave the dock.** If the dock sits in a garage, barn, or tight against the house, the
 fix and the radio link are both poor right there. Turn up **Skip near the dock** — both guards have
 one, up to 100 m.
@@ -174,6 +179,11 @@ that spot has a stricter setting — strictest always wins.
 
 **It never pauses.** Confirm the guard's master switch is on in the ⚙️ window, and that the toolkit
 is actually running — guards only work while it is.
+
+## 🎮 Remote control ended my mow
+
+Fixed in v1.41. Leaving manual control used to cancel the mow and discard its progress. It now
+**pauses** the mow instead, so you press **Resume** and it carries on.
 
 ## ⚙️ A setting won't stick
 

@@ -127,6 +127,7 @@ gradually instead of scalping it. Full detail on the **[Overview tab](Overview-T
 | **Cut height** | how low that pass goes |
 | **Mowing speed** | slower cuts better in thick grass and is gentler on the blade motor |
 | **Blade speed** | Eco / Standard / Power / Turbo for that pass |
+| **Path spacing** | how far apart that pass lays its lines (25/30/35 cm) — run wider early to clear the bulk, tighter on the finish |
 
 So a two-pass run can crawl through the first pass at Turbo and 4", then finish quicker and quieter
 at 2". Your normal settings are put back automatically when the run ends.

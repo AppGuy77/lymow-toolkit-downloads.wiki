@@ -74,6 +74,12 @@ The dashboard has five tabs. Each has its own page here:
 - **[Remote Access and Your Phone](Remote-Access-and-Phone)** — the permanent link, the QR
   code, and how to add it to your home screen like an app.
 
+## 📖 Built-in glossary
+
+Every term in the app is defined **inside the app** — tap **📖** beside the version. It's grouped by
+tab, searchable, spells out every abbreviation, explains what each setting's options do, and covers
+all 113 mower error and warning codes. It opens on whichever tab you're already looking at.
+
 ## When something's wrong
 
 - **[Troubleshooting](Troubleshooting)** — start here.

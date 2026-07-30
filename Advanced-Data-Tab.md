@@ -48,7 +48,15 @@ For tracking down LoRa radio or GPS navigation problems.
 - A live **bits-per-second** and **precision** readout in the header.
 - An optional **recorder** that logs GPS and LoRa data together, **one row per heartbeat**. It
   keeps recording **with no browser open**.
-- Sort it, filter by GPS or LoRa, **📋 copy** it, or **export to CSV or TXT**.
+- Sort it, filter by GPS or LoRa, **📋 copy** it, or **export to CSV or TXT** — the download matches
+  whichever tab you're on.
+- Each row names **which mower** produced it, so logs from several machines stay identifiable.
+- Columns include fix quality and precision, correction age, LoRa throughput per channel, base
+  status and error rate, **total satellites and counts per band (L1/L2/L5)**, **signal-to-noise per
+  band**, **radio interference (CW)** and **receiver gain (PAG)** per channel, and position.
+
+> Not sure what a column means? The **📖 glossary** (beside the version in the header) defines every
+> one of them, spells out every abbreviation, and explains all 113 mower error and warning codes.
 
 If your mower randomly drops its RTK link and wanders, turn the recorder on and let it run —
 then export the window around the incident. Also see the automatic **drop log** in
