@@ -39,7 +39,8 @@ Highlights by version. The **release page for each version** has the full detail
 **Copy settings to other mowers** — set one machine up and copy it to one mower or all of them,
 choosing what moves. A **📖 glossary** beside the version defining every term by tab, every
 abbreviation and all 113 error and warning codes. **More RTK log data** — satellites and
-signal-to-noise per band, interference and receiver gain per channel, with exports matching the tab.
+signal-to-noise per band, interference and receiver gain per channel, with exports matching the tab;
+every row now opens with the **mower's name and its status** at that moment, in the downloads too.
 **Path spacing per pass** in catch-up mowing. Fixed: "Skip near the dock" doing nothing and resetting
 itself, leaving remote control cancelling the mow, and the RTK log recording switch resetting.
 

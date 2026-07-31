@@ -50,10 +50,18 @@ For tracking down LoRa radio or GPS navigation problems.
   keeps recording **with no browser open**.
 - Sort it, filter by GPS or LoRa, **📋 copy** it, or **export to CSV or TXT** — the download matches
   whichever tab you're on.
-- Each row names **which mower** produced it, so logs from several machines stay identifiable.
-- Columns include fix quality and precision, correction age, LoRa throughput per channel, base
-  status and error rate, **total satellites and counts per band (L1/L2/L5)**, **signal-to-noise per
-  band**, **radio interference (CW)** and **receiver gain (PAG)** per channel, and position.
+- Every row starts with **Mower** — which machine produced it, so logs from several machines stay
+  identifiable — followed by **Status**: what that mower was doing at that moment (Mowing, Paused,
+  Docking, Charging, Remote control and so on). Status is the context the rest of the row needs. A
+  weak fix while the mower sits on the dock under the eaves is normal; the same numbers during
+  **Mowing** are the fault you're chasing. Both columns are in the CSV and TXT downloads too, with
+  the status written out in words.
+- Then the sample time, and the readings: fix quality and precision, correction age, LoRa throughput
+  per channel, base status and error rate, **total satellites and counts per band (L1/L2/L5)**,
+  **signal-to-noise per band**, **radio interference (CW)** and **receiver gain (PAG)** per channel,
+  and position.
+- Logs you recorded **before v1.41.1** show both columns as well — the status was always being
+  recorded, it just wasn't displayed. Nothing needs re-recording.
 
 > Not sure what a column means? The **📖 glossary** (beside the version in the header) defines every
 > one of them, spells out every abbreviation, and explains all 113 mower error and warning codes.
