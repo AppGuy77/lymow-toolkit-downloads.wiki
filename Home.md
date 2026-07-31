@@ -43,7 +43,7 @@ Full walkthrough: **[First Run and Sign-In](First-Run-and-Sign-In)**
 | 🍏 **macOS** (Intel or Apple Silicon) | **[Install on macOS](Install-macOS)** | `lymow-mac-vX.Y.Z.tar.gz` |
 | 🐧 **Linux / Ubuntu / Raspberry Pi** | **[Install on Linux](Install-Linux)** | `lymow-ubuntu-vX.Y.Z.tar.gz` |
 | 🐳 **Docker** (any OS, NAS, Pi) | **[Install with Docker](Install-Docker)** | `lymow-docker-vX.Y.Z.tar.gz` |
-| 🏠 **Home Assistant** | **[Install the HA Add-on](Install-Home-Assistant)** | Add-on store repository |
+| 🏠 **Home Assistant** | **[Install the HA App (Add-on)](Install-Home-Assistant)** | App store repository |
 
 Also: **[Updating](Updating)** · **[Uninstalling](Uninstalling)**
 

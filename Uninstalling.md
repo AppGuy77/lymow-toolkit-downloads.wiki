@@ -68,11 +68,13 @@ docker builder prune
 
 ## Home Assistant
 
-On the add-on page, click **Uninstall**. That removes the add-on and its data together.
+On the Lymow Toolkit app page, click **Uninstall**. That removes the app and its data together.
 
-To also stop tracking the repository: **Settings → Add-ons → Add-on Store → ⋮ →
-Repositories** → remove
-`https://github.com/AppGuy77/lymow-toolkit-downloads`.
+To also stop tracking the repository: **Settings → Apps → Install app → ⋮ → Repositories** →
+remove `https://github.com/AppGuy77/lymow-toolkit-downloads`.
+
+*(Home Assistant 2026.2 renamed **Add-ons** to **Apps**. On an older version that menu is
+**Settings → Add-ons → Add-on Store → ⋮ → Repositories**.)*
 
 ## Backing up first
 

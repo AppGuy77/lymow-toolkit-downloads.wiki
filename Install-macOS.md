@@ -66,7 +66,7 @@ guards only work while the toolkit is running**. Options:
   program needs to be alive.
 - Or run it on an always-on machine instead: a Raspberry Pi, a NAS, or Home Assistant. See
   **[Install with Docker](Install-Docker)** and
-  **[Install the HA Add-on](Install-Home-Assistant)**.
+  **[Install the HA App (Add-on)](Install-Home-Assistant)**.
 
 Note that the toolkit no longer has to be on the same network as the mower — everything except
 the free Wi-Fi camera path runs through the cloud. See **[Remote Tab](Remote-Tab)** for what
