@@ -90,6 +90,13 @@ all 113 mower error and warning codes. It opens on whichever tab you're already 
 
 ---
 
+## ☕ Donations
+
+If the Toolkit is useful to you, you can support its development at
+**<https://ko-fi.com/lymow_toolkit>**.
+
+It is free and always will be — donations are appreciated, never expected.
+
 ## Community
 
 👉 **Facebook group:** https://www.facebook.com/share/g/1Jc7YfPStf/
