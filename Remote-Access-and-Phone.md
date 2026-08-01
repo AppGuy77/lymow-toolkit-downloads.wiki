@@ -36,6 +36,29 @@ works from anywhere over the internet.
 - **No account, no router changes.** Your computer dials *out*; nothing is port-forwarded.
 - **Still behind your dashboard password.** The link doesn't remove authentication.
 
+## Turning away-from-home access off
+
+Some people would rather the toolkit was reachable **only** from their own network — for example if
+you already use a VPN to get home. There's a switch for that, right next to the **QR** button in the
+bar at the top of the dashboard, labelled **Away access**. It's **on** by default.
+
+**What "off" actually does.** It doesn't just hide the link — it **shuts the away-from-home tunnel
+down**. The `mower-xxxx.lymowtk.cc` address stops working for everyone, including you, and nothing of
+yours is reachable from the internet. The phone QR then gives your home address
+(`http://your-ip:8787`) and nothing else.
+
+**A VPN still works.** With the switch off you can still reach the toolkit over a VPN, because a VPN
+puts your phone on your home network — the home address just works, with no extra setup.
+
+**You can't switch it off while you're away.** If you're viewing the dashboard *through* the away
+link, the switch is greyed out, so you can't accidentally cut off your own connection. Do it from
+home, or over your VPN.
+
+**Turning it back on works from anywhere** — the away link comes back by itself within a few seconds.
+
+**It's remembered.** The setting survives restarts, reboots and updates. If you turn it off, it stays
+off until you turn it back on.
+
 ## Add it to your phone's home screen
 
 1. Open the toolkit on your phone — scan the **QR code** in Settings, or type the address.
@@ -56,7 +79,11 @@ internet and a machine with blades.
 - **LAN-only or a VPN is safer.** If you never actually need access away from home, don't turn
   the remote link on. If you're comfortable with a VPN into your home network, that's the
   safest option of all.
-- **Turn it off when you don't need it.** It's a setting, not a commitment.
+- **Turn it off when you don't need it.** Use the **Away access** switch next to the QR
+  button (see [above](#turning-away-from-home-access-off)) — off shuts the tunnel down
+  completely, and a VPN still gets you in.
+- **Wrong passwords are rate-limited.** Five failed logins locks that device out for 15
+  minutes. It's per device, so somebody guessing at your away link can't lock *you* out.
 - **Anyone with the link and your password can drive your mower.** Treat it accordingly.
 
 There is no shared account and no third-party service holding your Lymow credentials — the

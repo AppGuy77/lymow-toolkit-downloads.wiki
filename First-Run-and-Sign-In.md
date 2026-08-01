@@ -27,6 +27,20 @@ what protects the away-from-home link if you turn that on later.
 
 You stay signed in on that browser afterward; you're not typing it constantly.
 
+**How it's stored.** Your password is never saved as text. It's put through 600,000 rounds of
+PBKDF2-HMAC-SHA256 with a random salt, and only that result is kept — on your own machine, in a file
+the installer never ships. Upgrading from an older version keeps your existing password working; it's
+re-secured automatically the next time you sign in.
+
+**Wrong-password lockout.** Five failed attempts locks that device out for 15 minutes, and the login
+screen counts down the attempts you have left. It's **per device**, on purpose: if someone starts
+guessing at your away-from-home link, they get locked out while you can still sign in normally from
+home. The lockout survives a restart of the toolkit, so it can't be cleared by turning it off and on.
+
+**Forgot it?** Use *Forgot password?* on the sign-in screen — see [Troubleshooting](Troubleshooting).
+It clears the dashboard password and signs the toolkit out of your Lymow account, so a stranger can't
+get to your mower with just a new password.
+
 ## Step 3 — Sign in with your Lymow account
 
 Pick your **region** and sign in. The region has to match the one your Lymow account was
