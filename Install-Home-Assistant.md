@@ -56,10 +56,12 @@ it finishes on its own. No copy/paste. Then see **[First Run and Sign-In](First-
   auto-recovery run from the app, so if it's stopped, they don't happen.
 - **Your data persists.** Login, settings, and map backups live in the app's persistent
   data folder and survive every update and rebuild.
-- **This is a dashboard, not an HA integration.** It doesn't create Home Assistant entities
-  for the mower. If entities are what you want, look at
-  **[d3dfantasy99/Lymow-HA](https://github.com/d3dfantasy99/Lymow-HA)** — the two happily
-  coexist, with one caveat below.
+- **Want entities too?** This app is the Toolkit dashboard. The Toolkit can *also* publish your
+  mower into Home Assistant as a device with around 70 entities, buttons and a camera, and build
+  you a dashboard for it — see **[Your Mower in Home Assistant](Home-Assistant-Entities)**. That
+  works whether the Toolkit runs as this app or on any other machine.
+  **[d3dfantasy99/Lymow-HA](https://github.com/d3dfantasy99/Lymow-HA)** is another route to
+  entities; all of these coexist, with one caveat below.
 
 > ### ⚠️ One connection per Lymow account
 > The Lymow cloud allows **one connection per account**. If the official phone app, a second

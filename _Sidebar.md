@@ -25,6 +25,7 @@
 - [RTK and Link Heat Maps](RTK-and-Link-Heat-Maps)
 - [Safety Guards](Safety-Guards-and-Auto-Recovery)
 - [Remote Access and Phone](Remote-Access-and-Phone)
+- [Your Mower in Home Assistant](Home-Assistant-Entities)
 
 **Help**
 - [Troubleshooting](Troubleshooting)

@@ -35,6 +35,19 @@ Home Assistant users don't download anything by hand — the
 
 Highlights by version. The **release page for each version** has the full detail.
 
+### v1.43 — Your mower in Home Assistant, away-access switch, login hardening
+The mower now appears in Home Assistant as a device with around **70 entities**, including
+**Current zone** and **Current channel**, so the garage can open the moment it enters the dock
+channel. **Set Home Assistant up for me** does the wiring for you in one button: the MQTT
+integration, the live camera, a Lawn area and a dashboard — with the Toolkit's own **remote
+control** on it, camera and joystick included. Also new: a switch to **turn away-from-home access
+off** entirely, a **login lockout** after five wrong passwords, and stronger password storage.
+See **[Your Mower in Home Assistant](Home-Assistant-Entities)**.
+
+### v1.42 — The mower as a Home Assistant device
+The first version to publish the mower to Home Assistant over MQTT — discovered automatically,
+no YAML.
+
 ### v1.41 — Copy settings between mowers, glossary, RTK log columns
 **Copy settings to other mowers** — set one machine up and copy it to one mower or all of them,
 choosing what moves. A **📖 glossary** beside the version defining every term by tab, every
