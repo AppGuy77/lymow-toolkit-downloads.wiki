@@ -51,19 +51,26 @@ there is no YAML to write.
 
 ### Let the Toolkit do the rest
 
-At the top of the same panel is **Set up Home Assistant for me**. Give it your Home Assistant
-address and an access token, press the button, and it will:
+At the top of the same panel is **Setup Home Assistant**. Paste an access token, press the button,
+and it will:
 
-- add the **MQTT integration** to Home Assistant, using the broker details you just saved
+- **install and start the Mosquitto broker** and create its login — you do not need step "You need
+  an MQTT broker" above at all
+- add the **MQTT integration** to Home Assistant
 - create the **live camera**
 - file the mower under a **Lawn** area
 - build the mower a **dashboard**
+
+It **checks what you already have first** and lists it, then does only what is missing — so pressing
+it again on a working install takes seconds. Each step shows the **time remaining**, and the work
+runs on the Toolkit itself: you can leave the page, switch tabs or reload and it carries on. On a
+Raspberry Pi the first run takes a few minutes, nearly all of it installing the broker.
 
 **Getting a token:** in Home Assistant, click your user name at the bottom of the sidebar, open
 the **Security** tab, scroll to **Long-lived access tokens**, and click **Create Token**. Copy it
 and paste it into the Toolkit. It is stored on your machine only.
 
-**The address** defaults to `homeassistant.local` on port `8123`. Type an IP address instead if
+**The address** may be left blank — it uses `homeassistant.local` on port `8123`. Type an IP address instead if
 that name doesn't resolve on your network. You do not need to work out whether it uses HTTPS —
 the Toolkit tries both and keeps whichever answers.
 
@@ -98,6 +105,17 @@ carries on working. Turn Away access back on and the card returns by itself.
 
 ---
 
+## Starting over — Clear Data
+
+Beside Setup is **Clear Data**. It removes everything the Toolkit put into Home Assistant — the MQTT
+integration, this mower's camera and dashboard, the Lawn area, the login it created and the
+Mosquitto add-on — then clears the broker settings, address and token saved on your machine. It asks
+first and lists exactly what it will remove.
+
+Your mower, its maps and its history are never touched, and nothing else in Home Assistant is
+touched. Connect the mower before using it if you want the camera and dashboard removed too — those
+are named after a specific mower, so it can only find them when one is connected.
+
 ## Trouble?
 
 **"Home Assistant already has an MQTT integration…"** — Home Assistant allows only one MQTT
@@ -113,5 +131,9 @@ With it off they are not published at all, so there is nothing in Home Assistant
 
 **"Home Assistant rejected the token"** — tokens can be revoked and do not survive some restores.
 Create a new one and paste it again.
+
+**"Not connected. Check the address, port, username and password."** — usually the broker login has
+been deleted in Home Assistant. Press **Setup Home Assistant** again: it notices the login no longer
+works, creates a new one and reconnects. A broker of your own is never touched.
 
 More in **[Troubleshooting](Troubleshooting)**.
