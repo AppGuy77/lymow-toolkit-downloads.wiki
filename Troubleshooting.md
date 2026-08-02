@@ -192,8 +192,9 @@ Fixed in v1.41. Leaving manual control used to cancel the mow and discard its pr
 - **Check the per-zone rule.** Zones selected = the setting saved to **those zones**. Nothing
   selected = **global**. If a setting seems to "revert", you may be looking at a different
   scope than you saved. See **[Cutting Settings](Cutting-Settings-Explained)**.
-- **Per-zone settings need the toolkit running** at mow time — they're applied by the toolkit,
-  not stored on the mower.
+- **Per-zone settings are stored on the mower**, so they hold whether or not the toolkit is
+  running. **Map config scan** (Settings → Advanced) lists, for every zone, what it stores on its
+  own and what it will mow with.
 - Every map write is **read back and confirmed**. If it didn't apply, the toolkit tells you
   instead of claiming success.
 

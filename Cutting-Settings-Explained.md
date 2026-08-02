@@ -17,12 +17,14 @@ One **Save all settings** button saves **both** groups below together, and your 
 That's it. It covers height, speed, angle, pattern, cross-cut, spacing, perimeter, and
 obstacle settings.
 
-When zones have different settings, the toolkit **mows them in sequence** so each one gets its
-own — and your global configuration is **restored after the mow**.
+Zones with different settings **mow together in one run** — each zone carries its own settings
+on the mower, so the run doesn't have to be split up.
 
-Per-zone settings are 🧰 **toolkit-only** (the mower has no per-zone memory for most of this),
-which means they're applied by the toolkit at mow time. If the toolkit isn't running, the
-mower falls back to its global settings.
+Per-zone settings are ✅ **stored on the mower**: path spacing, pattern, cross-cut angle, mow
+order, perimeter laps and direction, no-go laps, obstacle detection, edge following, outer
+discharge, cut height, mowing speed and blade speed all save to the zone you selected. Zones you
+haven't customized follow your global settings and change with them. **Map config scan**
+(Settings → Advanced) lists, for every zone, what it stores on its own and what it will mow with.
 
 ---
 
@@ -65,11 +67,11 @@ the matching level.
 (The **measured** RPM the blade is actually turning at is a separate, real reading — it's in
 **[Advanced Data](Advanced-Data-Tab)** diagnostics.)
 
-### Per-zone blade speed 🧰
+### Per-zone blade speed ✅
 
-You can set a blade level **per zone**. Because the mower itself has no per-zone blade setting,
-the toolkit **switches it live when the mower enters the zone** and puts your normal level back
-when it leaves. Like all per-zone settings, this needs the toolkit running.
+You can set a blade level **per zone**, and it is stored on the mower with that zone's other
+settings. The toolkit also switches the level live as the mower enters a zone, so a level you
+change mid-mow takes effect straight away.
 
 ---
 
