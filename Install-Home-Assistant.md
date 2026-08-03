@@ -71,6 +71,17 @@ it finishes on its own. No copy/paste. Then see **[First Run and Sign-In](First-
 > connection — but the fix is to run **one** toolkit and close the official app when you're
 > not using it. See **[Troubleshooting](Troubleshooting)**.
 
+## Automatic updates
+
+Home Assistant shows an **Update** button on the add-on page when a new version is out, and the
+Toolkit shows a ⚠️ in its own header.
+
+To update without pressing anything, turn on **Auto update** on the add-on page. **Watchdog**,
+beside it, restarts the add-on if it ever stops — worth having on for a mower being monitored.
+
+Add-on updates belong to Supervisor, which already knows how to do them safely, so the Toolkit
+does not try to update itself here.
+
 ## Updating
 
 When a new toolkit version is released, Home Assistant shows an **Update** button on the

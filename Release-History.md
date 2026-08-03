@@ -35,6 +35,19 @@ Home Assistant users don't download anything by hand — the
 
 Highlights by version. The **release page for each version** has the full detail.
 
+### v1.44 — Update notifications, and the camera fixed on Mac and Linux
+The Toolkit now tells you when a new version is out: a blinking **⚠️** appears next to the **📖**,
+with what changed. On Windows, macOS and Linux one click installs it — it never installs while the
+mower is working. Choose how often it checks, or have it install by itself at a time you pick, and
+**roll back** if a version causes trouble. Docker and Home Assistant show the notice and are
+updated their own way — Watchtower or **Auto update** on the add-on page does it for you.
+Fixed: the **Wi-Fi camera never worked on macOS or Linux** (a missing component meant it silently
+used 4G); **macOS never ran in the background** and did not survive a reboot; Windows updates could
+report success without installing, and the tray icon vanished afterwards; a custom port on Linux
+opened the firewall and printed a link the Toolkit did not use; lifetime mow time showed minutes
+labeled as hours. Settings is now split into sections instead of one long scroll.
+See **[Updating](Updating)**.
+
 ### v1.43 — Your mower in Home Assistant, away-access switch, login hardening
 The mower now appears in Home Assistant as a device with around **70 entities**, including
 **Current zone** and **Current channel**, so the garage can open the moment it enters the dock

@@ -8,6 +8,10 @@ English, exactly what it does — if a value can be changed, it has help.
 > things. Every settings window therefore has a **Cancel** button that puts everything back exactly
 > as you found it, including map colors and overlay switches. **Done** keeps what you changed.
 
+From **v1.44.0** Settings is split into **sections down the left** instead of one long scroll —
+click a section to jump straight to it. On a phone the sections become a row of chips across the
+top. The Toolkit remembers which one you were last in.
+
 ## 🚜 Copy settings to other mowers 🧰
 
 Copies this mower's toolkit settings to **one other mower or all of them at once** — for running
@@ -116,6 +120,29 @@ settings, where you can see and select the zones.
 The password protecting the web page itself — separate from your Lymow account. It's what
 stops anyone else on your network (or on the internet, if you enabled the remote link) from
 driving your mower. Pick a strong one.
+
+## 🔔 Updates ✅
+
+New in **v1.44.0**. Tells you when a new version is out and, on Windows, macOS and Linux, can
+install it for you.
+
+| Control | What it does |
+|---|---|
+| **Check for updates** | Look right now instead of waiting for the next scheduled check |
+| **How often** | Hours, days, weekly, monthly — or never |
+| **Install updates automatically** | Off by default. Installs at the time you set below |
+| **Install at** | Time of day for automatic installs — pick one when the mower is normally docked |
+| **Rollback Version** | Go back to an earlier version (v1.44.0 and newer only) |
+
+It **never installs while the mower is working** — if it is mowing, paused, docking or
+returning, the update waits until it is docked or idle rather than skipping the day.
+
+Only real releases are offered; test builds are never advertised. Checking asks GitHub's public
+release page what the newest version is — nothing about you or your mower is sent, and you can
+turn it off entirely.
+
+Docker and Home Assistant show the notice but are updated their own way — see
+**[Updating](Updating)**.
 
 ## Not finding a setting?
 

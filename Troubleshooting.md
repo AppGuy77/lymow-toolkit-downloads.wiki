@@ -107,6 +107,17 @@ tell the difference between a real problem and a quiet one.
    mower only ever runs on cellular, set **4G**.
 4. **It retries once by itself** on 4G, then says plainly that it couldn't start rather than
    spinning forever. A feed that drops mid-stream says **"connection lost"**.
+5. **On macOS or Linux, before v1.44.0, the Wi-Fi camera never worked at all.** A component it
+   needs (ffmpeg) was not installed, so it silently fell back to **4G — cellular data**, on every
+   session. Updating to v1.44.0 or newer fixes it; the installer now installs ffmpeg for you and
+   tells you if it cannot.
+6. **On macOS, install with `sudo`.** Without it the Toolkit runs as an ordinary background app,
+   and macOS blocks those from reaching devices on your own network — the camera fails with
+   **"No route to host"** even though the mower is reachable. See
+   **[Install on macOS](Install-macOS)**.
+
+From v1.44.0 the Toolkit says *why* the camera failed instead of always blaming Wi-Fi — a missing
+component, an unreachable mower and a refused stream now read differently.
 
 See **[Remote Tab](Remote-Tab)**.
 

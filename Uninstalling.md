@@ -27,13 +27,23 @@ Delete that folder. The uninstaller intentionally preserves it.
 
 ## macOS
 
+From **v1.44.0** macOS installs a background service and a Desktop app, so uninstalling needs
+`sudo` — and must be run from the **real install folder**, which is `/usr/local/lymow-toolkit` if
+the installer moved itself there during install.
+
 ```bash
-bash uninstall.sh                 # removes the app setup
-bash uninstall.sh --purge         # ALSO deletes your login and map backups
+cd /usr/local/lymow-toolkit       # or wherever you installed it
+sudo bash uninstall.sh            # stops + removes the service, Desktop app and app setup
+sudo bash uninstall.sh --purge    # ALSO deletes your login and map backups
 ```
 
-Then delete the `lymow-mac` folder itself. If you built the optional app, drag
-**LymowToolkit** out of Applications to the Trash.
+Then delete the install folder itself.
+
+Skipping `uninstall.sh` leaves the background service in place: it is set to restart itself, so
+it would keep starting at every boot out of a folder you deleted.
+
+On **older versions** (before v1.44.0) there was no service — `bash uninstall.sh` without `sudo`
+was enough, and you just deleted the `lymow-mac` folder.
 
 ## Linux / Ubuntu / Raspberry Pi
 

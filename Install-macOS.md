@@ -13,25 +13,62 @@ get a `lymow-mac` folder.
 Open **Terminal**, `cd` into that folder, and run:
 
 ```bash
-bash install.sh
+sudo bash install.sh
 ```
 
-This sets up a local Python environment inside the folder and prints your **link and a QR
-code**. It doesn't scatter files around your Mac — everything lives in this one folder.
+### Why this needs `sudo`
 
-## 3. Run it
+Nobody should hand out admin rights without a reason, so here is the exact one.
 
-```bash
-./lymow
-```
+macOS has a privacy feature called **Local Network access** that stops apps talking to other
+devices on your own network unless you approve them. Your mower's live camera is exactly that:
+a direct connection from this Mac to the mower on your Wi-Fi.
 
-Your browser opens **http://127.0.0.1:8787**. Then follow
+macOS only ever *asks* for that approval for certain kinds of connection, and the camera is not
+one of them. Installed as an ordinary background app, the Toolkit's connection to the mower is
+refused by the system before it leaves the Mac — reported as **"No route to host"** — and there
+is nothing in System Settings to switch on. The camera then fails forever on a network that is
+working perfectly.
+
+Background services installed with `sudo` are not subject to that restriction. That is the whole
+reason.
+
+`sudo` is used **only** to install the background service (in `/Library/LaunchDaemons`) and the
+Desktop app. Nothing is sent anywhere, no other software is installed system-wide, and
+`sudo bash uninstall.sh` removes all of it.
+
+### It may move itself, and that is deliberate
+
+If you unpacked it in **Downloads**, **Desktop** or **Documents**, the installer copies itself to
+`/usr/local/lymow-toolkit` and carries on from there. macOS blocks background services from
+reading those folders — even as root — so a Toolkit installed in one could never start. It tells
+you when it moves. Afterwards the real install lives there, and the copy you unpacked can be
+deleted.
+
+The installer also downloads **ffmpeg** (needed for the live Wi-Fi camera) and a supported
+**Python** if your Mac doesn't have one. Nothing else is installed system-wide.
+
+## 3. Open it
+
+The Toolkit is **already running** — it starts at boot and restarts itself if it stops, the same
+as the Windows and Linux versions.
+
+Double-click **Lymow Toolkit** on your Desktop. It opens **http://127.0.0.1:8787**, and starts
+the service first if it is stopped. Then follow
 **[First Run and Sign-In](First-Run-and-Sign-In)**.
 
 From your **iPhone/iPad** on the same Wi-Fi, use the `http://<your-Mac's-IP>:8787` link that
 `install.sh` printed, then use the in-app QR → **Add to Home Screen** to keep it as an app
 button. (Find the IP under  → System Settings → Wi-Fi → Details.) If macOS asks to allow
 incoming connections, click **Allow**.
+
+## Stopping it
+
+Use the **Shut down** button in the Toolkit, next to Log out. It asks first, because while the
+Toolkit is off nothing is watching the mower — no alerts, no auto-resume, no safety auto-pause.
+
+Start it again from the **Lymow Toolkit** app on your Desktop. Rebooting the Mac also starts it
+again; shutting down does not disable it.
 
 ## Signing in with Google
 
@@ -58,15 +95,18 @@ Open the `.dmg` and drag the app into Applications.
 
 ## Keeping it running
 
-macOS doesn't get the automatic background service the Windows and Linux installers set up —
-`./lymow` runs in the Terminal window. That matters, because **scheduled mows and the safety
-guards only work while the toolkit is running**. Options:
+From **v1.44.0** macOS runs as a background service, the same as Windows and Linux. It starts at
+boot, restarts itself if it stops, and does not need a Terminal window open. This matters,
+because **scheduled mows and the safety guards only work while the Toolkit is running**.
 
-- Leave the Terminal window (or the `.app`) running — the browser tab can be closed, only the
-  program needs to be alive.
-- Or run it on an always-on machine instead: a Raspberry Pi, a NAS, or Home Assistant. See
-  **[Install with Docker](Install-Docker)** and
-  **[Install the HA App (Add-on)](Install-Home-Assistant)**.
+Before v1.44.0 it only ran while a Terminal window stayed open and never came back after a
+reboot, so monitoring stopped without warning. If you are on an older version, updating fixes
+that.
+
+The Mac does have to stay awake to keep watching. If yours sleeps, consider running it on an
+always-on machine instead: a Raspberry Pi, a NAS, or Home Assistant. See
+**[Install with Docker](Install-Docker)** and
+**[Install the HA App (Add-on)](Install-Home-Assistant)**.
 
 Note that the toolkit no longer has to be on the same network as the mower — everything except
 the free Wi-Fi camera path runs through the cloud. See **[Remote Tab](Remote-Tab)** for what
@@ -74,18 +114,29 @@ that means for camera data usage.
 
 ## Requirements
 
-macOS with its built-in Python 3, or Python 3.10+ from python.org. `install.sh` handles the
-rest. Prefer a container? Use the **[Docker](Install-Docker)** download instead.
+Just macOS and an internet connection. The Toolkit needs **Python 3.10 or newer** and **ffmpeg**;
+`install.sh` finds them if you have them and downloads them if you don't — nothing is installed
+system-wide and you are never asked to go and fetch anything.
+
+(Apple ships Python 3.9, which is too old. The installer notices and downloads a supported one
+into its own folder rather than touching your system.)
+
+Prefer a container? Use the **[Docker](Install-Docker)** download instead.
 
 ## Updating
 
-Download the newer `lymow-mac` release, replace the folder, and run `bash install.sh` again —
-it reuses your login and backups. See **[Updating](Updating)**.
+From v1.44.0 the Toolkit tells you when a new version is out and can install it for you —
+**Settings → Updates**, or the ⚠️ in the header. To update by hand instead, download the newer
+`lymow-mac` release and run `sudo bash install.sh` again; it reuses your login and backups.
+See **[Updating](Updating)**.
 
 ## Uninstalling
 
 ```bash
-bash uninstall.sh              # add --purge to also delete your login and map backups
+sudo bash uninstall.sh         # add --purge to also delete your login and map backups
 ```
+
+Run it from the real install folder — `/usr/local/lymow-toolkit` if the installer moved itself
+there. It removes the background service and the Desktop app as well as the files.
 
 See **[Uninstalling](Uninstalling)**.

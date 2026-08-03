@@ -105,6 +105,26 @@ Work through these in order. `0B / 0B` under NET I/O in `docker stats` is normal
 5. **Port already in use?** On Docker Desktop, edit `docker-compose.desktop.yml` and change the
    left number, e.g. `- "8888:8787"`, then use `http://localhost:8888`.
 
+## Automatic updates
+
+The Toolkit shows a ⚠️ when a new version is out, but a container cannot replace itself — that
+would need the Docker socket, which is root on the host. Update it with:
+
+```bash
+docker compose pull
+docker compose up -d
+```
+
+To have that happen for you, run [Watchtower](https://containrrr.dev/watchtower/) alongside it:
+
+```bash
+docker run -d --name watchtower --restart unless-stopped \
+  -v /var/run/docker.sock:/var/run/docker.sock \
+  containrrr/watchtower --cleanup lymow-toolkit
+```
+
+Your `./data` folder — login, settings, map backups — is untouched by any of this.
+
 ## Uninstall / clean slate
 
 ```bash

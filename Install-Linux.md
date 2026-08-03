@@ -21,9 +21,13 @@ cd lymow-ubuntu
 sudo bash install.sh
 ```
 
-That's the whole install. It sets up a local Python environment, installs the background
-service, opens the firewall, optionally fetches the remote-access helper, and then prints
-your **local link and a QR code**.
+That's the whole install. It sets up a local Python environment, installs **ffmpeg** (needed for
+the live Wi-Fi camera), installs the background service, opens the firewall, optionally fetches
+the remote-access helper, and then prints your **local link and a QR code**.
+
+Every step reports what actually happened — if something could not be installed it says so, and
+shows the real error rather than a generic message. The link it prints is checked before it is
+shown.
 
 It's safe to re-run — it's idempotent, and re-running is exactly how you update.
 
@@ -73,16 +77,30 @@ this machine — the browser tab does not need to be open, but the service does 
 
 | Variable | Effect |
 |---|---|
-| `LYMOW_PORT=8787` | Change the port it listens on |
+| `LYMOW_PORT=8791` | Change the port it listens on — the firewall rule, the printed link and the service all follow it |
 | `LYMOW_NO_REMOTE=1` | Skip downloading the remote-access helper during install |
 
 For example: `sudo LYMOW_NO_REMOTE=1 bash install.sh`
 
 ## Updating
 
-Download the newer release, unpack it over/next to the old folder, and run
-`sudo bash install.sh` again. It reuses your login and backups and just updates the app.
-See **[Updating](Updating)**.
+From **v1.44.0** the Toolkit tells you when a new version is out and can install it for you —
+**Settings → Updates**, or the ⚠️ in the header. To update by hand instead, download the newer
+release, unpack it over/next to the old folder, and run `sudo bash install.sh` again. It reuses
+your login and backups. See **[Updating](Updating)**.
+
+## Stopping it
+
+Use the **Shut down** button in the Toolkit, next to Log out. It asks first, because while the
+Toolkit is off nothing is watching the mower.
+
+On a headless server, remember you will need terminal or SSH access to start it again:
+
+```bash
+sudo systemctl start lymow
+```
+
+Rebooting the machine also starts it again — shutting down does not disable the service.
 
 ## Uninstalling
 
