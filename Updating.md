@@ -88,6 +88,23 @@ docker compose pull
 docker compose up -d
 ```
 
+### Updating from a version older than v1.44.0 — do this once
+
+Older installs **build the image on your own machine** instead of pulling a prebuilt one, so
+`docker compose pull` does nothing for them and every update rebuilds from scratch.
+
+Replace your `docker-compose.yml` with the one in the new `lymow-docker` download, or change the
+build line yourself:
+
+```yaml
+services:
+  lymow:
+    image: ghcr.io/appguy77/lymow-toolkit:latest    # was:  build: .
+```
+
+Then `docker compose pull && docker compose up -d`. From then on updates are a download.
+Your `./data` — login, settings, map backups — is untouched.
+
 **To update automatically**, run [Watchtower](https://containrrr.dev/watchtower/) alongside it:
 
 ```bash
