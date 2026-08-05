@@ -35,6 +35,11 @@ Home Assistant users don't download anything by hand — the
 
 Highlights by version. The **release page for each version** has the full detail.
 
+### v1.44.2 — Lifetime mow time
+**Lifetime mow time read 60x too low** — a mower with 120 hours on it showed "2.0 h". The total that
+comes from your Lymow account was being read as seconds when it is minutes. Per-mow times were always
+correct. Home Assistant's total mow time is fixed with it.
+
 ### v1.44.1 — The mower's light, an unfinished mow, and quieter alerts
 The **light no longer comes on every time the mower goes out to mow**, and no longer stays on while
 it drives home — a mow-pattern setting was being written to the wrong field on the mower, one that
