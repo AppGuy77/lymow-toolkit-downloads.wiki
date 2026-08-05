@@ -98,7 +98,9 @@ running keeps it warm.
 
 A sensible first pass:
 
-1. **[Settings](Settings-Tab)** → set your units (Imperial/Metric) and time zone.
+1. **[Settings](Settings-Tab)** → set your units (Imperial/Metric), then **Time zone** (its own
+   section) — set it to the zone the **mower** is in. It governs every time the Toolkit shows and
+   every time it acts on: logs, the mow calendar, schedules, night lights and automatic updates.
 2. **[Settings](Settings-Tab)** → turn on the **[safety guards](Safety-Guards-and-Auto-Recovery)**
    you want. This is the feature most people install the toolkit for.
 3. **[Overview](Overview-Tab)** → open **Cutting parameters** and check your

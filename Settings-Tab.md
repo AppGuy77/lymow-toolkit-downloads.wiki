@@ -163,6 +163,13 @@ install it for you.
 It **never installs while the mower is working** — if it is mowing, paused, docking or
 returning, the update waits until it is docked or idle rather than skipping the day.
 
+**Install at** runs on your **Time zone** section above, not on the
+clock of the machine hosting it — a NAS or server is very often set to UTC. Fixed in v1.45.0.
+
+On **Docker** and **Home Assistant** the Toolkit cannot replace itself, so the automatic-install
+controls are hidden there rather than shown doing nothing: Docker updates with
+`docker compose pull`, and the add-on updates from its own page in Home Assistant.
+
 Only real releases are offered; test builds are never advertised. Checking asks GitHub's public
 release page what the newest version is — nothing about you or your mower is sent, and you can
 turn it off entirely.

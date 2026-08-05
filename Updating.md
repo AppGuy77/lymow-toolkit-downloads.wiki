@@ -32,6 +32,10 @@ during a mow is deferred, not skipped.
 | **Install at** | The time of day for automatic installs — pick one when the mower is normally docked |
 | **Rollback Version** | Go back to an earlier version |
 
+**"Install at" uses your [Toolkit time zone](Settings-Tab), not the clock of the machine running
+it.** Before v1.45.0 it used the host's clock, so "3:00 AM" on a NAS or server set to UTC meant
+something else entirely. Set the zone first.
+
 Only real releases are ever offered. Test builds (`-inc` versions) are never advertised.
 
 ## Rolling back

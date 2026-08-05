@@ -104,8 +104,10 @@ opens the scheduler **pre-filled** with that mow's zones and settings.
 
 1. **The toolkit wasn't running** at that time — computer off, asleep, service stopped, or
    container down. This is by far the most common cause.
-2. **Time zone.** Schedules fire at their **local** time as configured in
-   **[Settings](Settings-Tab)**. Check the time zone there.
+2. **Time zone.** Schedules fire at their **local** time, set in **Settings → Time zone** — its
+   own section since v1.45.0, and worth checking first. That zone also decides **which day** each
+   mow is filed under on this calendar; before v1.45.0 it used the browser's zone, so a
+   late-evening mow could appear on the wrong day.
 3. **The mower couldn't start** — docked with a fault, low battery, or "mow in rain" turned
    off during rain. Check the **Event log** in **[Advanced Data](Advanced-Data-Tab)**.
 4. **A previous same-day task hadn't finished** — chained tasks wait for the one before.

@@ -129,7 +129,8 @@ In order of likelihood:
 
 1. **The toolkit wasn't running** — computer off, asleep, service stopped, container down.
    Schedules fire from *your computer*. This is the number-one cause.
-2. **Time zone** — set it in **[Settings](Settings-Tab)**; schedules fire at that local time.
+2. **Time zone** — **Settings → Time zone** (its own section since v1.45.0); schedules fire at
+   that local time, not the time zone of the browser or of the machine hosting the Toolkit.
 3. **The mower couldn't start** — docked with a fault, low battery, or rain with "mow in rain"
    off.
 4. **A chained same-day task** was still waiting on the previous mow to finish.
