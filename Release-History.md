@@ -35,6 +35,28 @@ Home Assistant users don't download anything by hand — the
 
 Highlights by version. The **release page for each version** has the full detail.
 
+### v1.45.0 — The mower really restarts after an error, and your own time zone
+**After an error, the mower actually goes again.** The Toolkit used to send the resume and assume it
+had worked — after a raised cutting deck only one mower in four really restarted. It now confirms the
+mower is moving and keeps trying until it is, and records whether it worked. **"Wait before restart
+(seconds)"** is honored by every fault now, including a bumper jam (E44), which used to clear
+instantly whatever you had set. **"Mower returns to dock on an error"** is really sent to the mower,
+and no longer disagrees with Safety auto-pause or flips itself back.
+
+**Coverage painting keeps up with no browser open.** With the page closed the mowed path stopped being
+collected, so the map filled in wrong after an unattended mow.
+
+**Time zone has its own section in Settings.** It was buried in Night lights, though it sets every time
+the Toolkit shows and every time it acts on — the mow calendar, the logs, your schedules and automatic
+updates all follow it. **Daylight saving can be switched off**, holding one offset from UTC all year.
+Timestamps used to follow whichever browser you were looking at, so a late-evening mow could sit on the
+wrong day.
+
+**The Docker image is searchable.** Search "lymow" in Unraid's Apps tab, on a UGREEN NAS or in Docker
+Desktop and pull `appguy77/lymow-toolkit` instead of typing a full registry path.
+See **[Safety Guards and Auto-Recovery](Safety-Guards-and-Auto-Recovery)**, **[Settings Tab](Settings-Tab)**
+and **[Install with Docker](Install-Docker)**.
+
 ### v1.44.2 — Lifetime mow time
 **Lifetime mow time read 60x too low** — a mower with 120 hours on it showed "2.0 h". The total that
 comes from your Lymow account was being read as seconds when it is minutes. Per-mow times were always

@@ -140,6 +140,30 @@ rm -rf ./data       # PowerShell: Remove-Item -Recurse -Force .\data
 ```
 And to clear cached build layers too: `docker builder prune`.
 
+## NAS app stores: Unraid, UGREEN, Synology, QNAP
+
+Since **v1.45.0** the image is published to Docker Hub as well, so it turns up when you **search**
+instead of having to paste a registry path.
+
+- **Unraid** — **Apps** tab, search **lymow**, then Install. (Community Applications.)
+- **UGREEN / Synology / QNAP** — in the Docker app, search **lymow** in the registry, or pull
+  `appguy77/lymow-toolkit` by name.
+- **Docker Desktop / command line**:
+
+```bash
+docker pull appguy77/lymow-toolkit
+```
+
+Pin a version if you prefer: `appguy77/lymow-toolkit:1.45.0`.
+
+**Set the network mode to `host`** on any of these, the same as the default compose file — NAS
+bridges very often don't forward a published port to the rest of your LAN, and the Toolkit then
+looks "started but unreachable". See the note at the top of this page.
+
+`ghcr.io/appguy77/lymow-toolkit` still works and is what the compose file and the Home Assistant
+add-on use — the two registries carry the identical image, same digests. Docker Hub exists purely
+because NAS interfaces can only search it.
+
 ## Advanced: one image for all CPUs
 
 ```bash

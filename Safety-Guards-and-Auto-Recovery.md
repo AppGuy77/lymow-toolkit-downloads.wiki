@@ -34,6 +34,14 @@ How it protects you from an infinite loop:
 Alerts name the **actual fault** — e.g. *"Camera signal lost (#32)"* — and tell you that
 recovery is coming, so you're never guessing what it's doing.
 
+**The resume is confirmed, not assumed** (v1.45.0). Sending the command and reporting success is
+not the same thing as the mower moving — before v1.45.0 the Toolkit did the former, and after a
+raised cutting deck only about one mower in four actually got going again. It now watches the
+mower's own status and **keeps re-sending until the mower is really working**, then records the
+outcome in the event log: **`resume_confirmed`** with the number of attempts it took, or
+**`resume_not_confirmed`** with the state the mower is stuck in. If your mower does not restart,
+that second entry is what to look for — and worth including if you report it.
+
 ## 🛟 Raise the deck to get unstuck
 
 A mower bogged down in heavy grass usually reports a **blade jam**; one grounded out on terrain
@@ -70,7 +78,10 @@ This is the one that saves a blade motor from cooking itself in wet, thick grass
 ## Bumper jam (error 44 / "E44")
 
 The most common **false alarm** on these machines. When enabled, the toolkit **clears it and
-resumes right away**, retrying every few seconds — you set how many tries, or unlimited.
+resumes**, retrying every few seconds — you set how many tries, or unlimited.
+
+Since v1.45.0 it waits out **Wait before restart (seconds)** first, like every other fault. It
+used to clear instantly whatever you had set there, which made the setting look broken.
 
 ## Stuck / resistance ("Escaping")
 
@@ -141,7 +152,12 @@ one that got itself going again.
 - Leave it **on** if you would rather a mower in trouble parks itself safely at home.
 - Turn it **off** if you want auto-resume to get it going again where it stopped.
 
-Either way, the Toolkit now records the hand-off in the event log, and if the task never finished it
+Because the two cannot both work, **turning on Enable safety auto-pause turns this off on the
+mower** — really sends it, and shows the toggle locked off with the reason. Before v1.45.0 the
+Toolkit said it had done that but never sent anything, so the mower kept driving itself home while
+the screen said otherwise.
+
+Either way, the Toolkit records the hand-off in the event log, and if the task never finished it
 **sends the mower back out once it has charged**.
 
 ## What gets logged

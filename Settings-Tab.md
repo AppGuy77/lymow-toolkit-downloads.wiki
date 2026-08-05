@@ -68,15 +68,36 @@ region is almost always why. See **[First Run and Sign-In](First-Run-and-Sign-In
 
 ## 🌙 Drive at night with lights 🧰
 
-Set a **From/To** time and a time zone. The lights come on automatically — **but only while
-the mower is actually mowing or driving** inside that window — and turn off otherwise. So it
-won't sit on the dock burning its lights all night.
+Set a **From/To** time. The lights come on automatically — **but only while the mower is
+actually mowing or driving** inside that window — and turn off otherwise. So it won't sit on
+the dock burning its lights all night.
 
-The time zone you choose here also controls how **log timestamps** are displayed, and it's the
-time zone your **[schedules](Calendar-and-Scheduling)** fire in. Worth setting correctly early.
+These times are in your Toolkit **time zone**, which has its own section below. (Before v1.45.0
+the zone was set here, which is why it was so hard to find.)
 
 A **manual** tap of the light in the **[Remote tab](Remote-Tab)** wins over this schedule for
 15 minutes, so the automation can't instantly undo what you just did.
+
+## 🕐 Time zone 🧰
+
+**Set this early — it affects far more than it looks like it does.** One zone governs every time
+the Toolkit *shows* you and every time it *acts on*:
+
+- log and event timestamps
+- the **[mow calendar](Calendar-and-Scheduling)** — including which day each mow lands on
+- the times your **schedules** fire
+- the night-light From/To window above
+- the time automatic **[updates](Updating)** install
+
+Set it to the zone your **mower** is in. That is not always the zone of the phone or computer
+you happen to be looking at the Toolkit on, and it is not the zone of the machine running it —
+a NAS or a server is very often set to UTC.
+
+**Adjust for daylight saving time** — leave this **on** and the clock moves with the seasons the
+way your region does, so 8:00 PM stays 8:00 PM in summer and winter. Turn it **off** and the
+Toolkit holds a single offset from UTC all year: New York stays on UTC−05:00 even in July. The
+panel shows the offset it is on right now, and warns you when a fixed offset has drifted an hour
+away from your region's clocks.
 
 ## 🔋 Auto-recharge ✅
 
