@@ -35,6 +35,27 @@ Home Assistant users don't download anything by hand — the
 
 Highlights by version. The **release page for each version** has the full detail.
 
+### v1.44.1 — The mower's light, an unfinished mow, and quieter alerts
+The **light no longer comes on every time the mower goes out to mow**, and no longer stays on while
+it drives home — a mow-pattern setting was being written to the wrong field on the mower, one that
+switches the light on. Mowers already stuck that way clear themselves. The **night-light schedule**
+no longer runs all day when its From and To times match, and the **camera stops** when you leave the
+page or move the window behind another one, instead of quietly using 4G data.
+
+A mow that **broke off part-way to charge** now shows **Resume** instead of Start mow (which began a
+brand-new mow and threw the rest of the cut away), with **Cancel Task** beside it, and the mower
+**goes back out by itself once charged**. Pressing Start mow with **unsaved cutting settings** now
+asks which ones you meant.
+
+In **remote control**, **Off** really stops the blades, blade speed shows what the blades are
+**actually doing** rather than what is picked in the dropdown, and blade speed, drive speed and cut
+height are now **on the fullscreen camera**. The mower's own **return to dock on an error** setting
+is in the Toolkit so both apps agree.
+
+The **event log is kept on disk**, so you can see what the Toolkit did overnight after a restart, and
+the **Overview only interrupts you for errors** and the attempts to recover from them.
+See **[Safety Guards and Auto-Recovery](Safety-Guards-and-Auto-Recovery)** and **[Remote Tab](Remote-Tab)**.
+
 ### v1.44 — Update notifications, and the camera fixed on Mac and Linux
 The Toolkit now tells you when a new version is out: a blinking **⚠️** appears next to the **📖**,
 with what changed. On Windows, macOS and Linux one click installs it — it never installs while the

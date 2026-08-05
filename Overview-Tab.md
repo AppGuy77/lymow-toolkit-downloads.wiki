@@ -107,11 +107,23 @@ More: **[Maps, Zones and Backups](Maps-Zones-and-Backups)**.
 
 Three big buttons pinned to the bottom of the screen, so they stay put while you scroll:
 
-- **Mow / Pause / Resume** — one button that follows the mower's state.
+- **Mow / Pause / Resume** — one button that follows the mower's state. If a mow **broke off
+  part-way** — it went back to charge, or its own return-on-error took it home — this reads
+  **Resume**, not Start mow, because the task is not finished. (Start mow there would begin a
+  brand-new mow and throw away the rest of the cut.) While the mower is **driving to the dock**
+  the only choice is **Pause**.
 - **🏠 Dock** — sends it home, offering *recharge & resume* or *dock & cancel*. It
   automatically becomes **⚠ Clear Fault** when the mower has an error, so you can clear it
   from the same spot.
-- **Cancel Task** — stops the mow where it is, without docking.
+- **Cancel Task** — stops the mow where it is, without docking. It stays available for an
+  unfinished mow sitting on the dock, so you can throw it away rather than resume it.
+
+An unfinished mow also shows as **Mow on hold** with how far it got, instead of the previous mow's
+result.
+
+**Alerts on this page are for errors only** — errors and warnings from the mower, and the Toolkit's
+attempts to clear and resume from them. Routine events (mow started, docked, settings written) go
+to the **[Event log](Advanced-Data-Tab)** without interrupting you.
 
 Every action that matters (Start, Cancel, Dock) asks for a quick confirmation first, and
 confirmations appear in the **center of the screen** so they can't hide behind anything.

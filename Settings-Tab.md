@@ -44,6 +44,11 @@ It only works while the toolkit is running, which is why the always-on service m
 This is also where **🛟 Raise the deck to get unstuck** lives — on a blade jam, stuck mower or wheel
 slip it lifts the deck, resumes, and returns to your height after a clean run, with a cap on attempts.
 
+**🏠 Mower returns to dock on an error** is here too. That one is a setting **on the mower itself** —
+the same one the official Lymow app has — shown and set here so both apps always agree. It overrides
+auto-resume in practice: the mower heads home within seconds of an error, long before auto-resume's
+wait is up. Turn it off if you would rather the toolkit got a stopped mower going again where it is.
+
 👉 Full detail, every option, and what it deliberately won't do:
 **[Safety Guards and Auto-Recovery](Safety-Guards-and-Auto-Recovery)**
 

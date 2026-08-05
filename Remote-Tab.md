@@ -70,6 +70,28 @@ Power, Turbo — so the toolkit shows names rather than made-up RPM values. (The
 RPM the blade is really turning at is visible in
 **[Advanced Data](Advanced-Data-Tab)** diagnostics.)
 
+**What you see is what the blades are doing.** The blade-speed display shows the mower's actual
+state, not what happens to be selected in the dropdown — picking Turbo and not pressing Apply does
+not claim the blades are at Turbo. Where the speed genuinely cannot be known while the blades are
+running manually, the toolkit **stops them** rather than showing you an unknown.
+
+### Controls on the fullscreen camera
+
+Driving by hand no longer means leaving the picture. In fullscreen you get:
+
+- **Blade speed buttons** down the right, beside the joystick — Eco, Std, Pwr, Turbo, and **Off**.
+  If the blades are already spinning, tapping a speed changes it straight away. If they are off,
+  tapping one **starts them**, so it asks first and still needs the live camera.
+- **Drive speed** and **cut height** along the bottom. Drive speed applies instantly (nothing is
+  sent to the mower until you actually steer); cut height is sent when you let go of the slider.
+
+**Off** stops the blades and steps out of remote control — the camera keeps streaming and the
+joystick stays live, so moving it puts you straight back in.
+
+**Max drive speed** lives with the other mower settings, and is the speed the mower drives at when
+you push the joystick. It is not the mowing speed — that is set per zone in
+**[Cutting Settings](Cutting-Settings-Explained)**.
+
 ## Connectivity ✅
 
 Also in the official app, so these are real mower settings:

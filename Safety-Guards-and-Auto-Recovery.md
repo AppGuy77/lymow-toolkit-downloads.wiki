@@ -127,12 +127,32 @@ somewhere in the yard.
 
 ---
 
+## 🏠 The mower's own "return to dock on an error"
+
+Your mower has its **own** setting that sends it home the moment it hits any error. It is the same
+setting as in the official Lymow app, and the Toolkit now shows and sets it (**Settings → Safety**)
+so the two can never disagree.
+
+**It overrides auto-resume, and it always wins.** The mower acts within seconds of an error, while
+auto-resume deliberately waits (15 seconds by default) before clearing and resuming. So with this
+on, the usual outcome is a mower found **charging on the dock with an unfinished mow** rather than
+one that got itself going again.
+
+- Leave it **on** if you would rather a mower in trouble parks itself safely at home.
+- Turn it **off** if you want auto-resume to get it going again where it stopped.
+
+Either way, the Toolkit now records the hand-off in the event log, and if the task never finished it
+**sends the mower back out once it has charged**.
+
 ## What gets logged
 
 Every safety pause, auto-resume, and retry goes to the **Event log** in
 **[Advanced Data](Advanced-Data-Tab)**, with a timestamp, the location, and the readings that
 triggered it. Safety actions are **always** logged, even if you've turned the general
 error/warning stream off.
+
+**The log is kept on disk.** It survives restarts, updates, and closing the browser — so "what did
+the Toolkit do at 3am?" is a question you can actually answer the next morning.
 
 **📋 Copy** on that log is what to attach to a bug report.
 

@@ -34,6 +34,9 @@ A timestamped history of everything that mattered:
 - **Connection events** — link drops, reconnects, and account contention ("another app is
   using this account").
 
+**It is kept on disk**, so it survives a restart, an update, or simply closing the browser — the
+log you read in the morning still has last night in it.
+
 You can turn the error/warning stream on or off; **safety actions are always logged**.
 Transient codes that flap during start-up (like "Location service init timeout") are logged
 sparingly so they don't flood the list.
