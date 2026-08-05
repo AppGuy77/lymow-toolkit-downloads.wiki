@@ -75,9 +75,10 @@ state, not what happens to be selected in the dropdown — picking Turbo and not
 not claim the blades are at Turbo. Where the speed genuinely cannot be known while the blades are
 running manually, the toolkit **stops them** rather than showing you an unknown.
 
-### Controls on the fullscreen camera
+### Controls on the fullscreen camera (Remote tab only)
 
-Driving by hand no longer means leaving the picture. In fullscreen you get:
+Driving by hand no longer means leaving the picture. In this tab's fullscreen view you get
+(the Overview camera popup stays view-only):
 
 - **Blade speed buttons** down the right, beside the joystick — Eco, Std, Pwr, Turbo, and **Off**.
   If the blades are already spinning, tapping a speed changes it straight away. If they are off,

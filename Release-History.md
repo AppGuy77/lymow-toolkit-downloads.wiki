@@ -47,8 +47,9 @@ brand-new mow and threw the rest of the cut away), with **Cancel Task** beside i
 **goes back out by itself once charged**. Pressing Start mow with **unsaved cutting settings** now
 asks which ones you meant.
 
-**New in remote control:** blade speed — including **Off** — drive speed and cut height are now on
-the **fullscreen camera**, so driving by hand no longer means leaving the picture. The speed shown is
+**New in the Remote tab:** blade speed — including **Off** — drive speed and cut height are now on
+the **Remote tab's fullscreen camera**, so driving by hand no longer means leaving the picture.
+(The Overview camera popup is view-only, as before.) The speed shown is
 what the blades are actually doing. Also new: the mower's own **return to dock on an error** setting
 is in the Toolkit, so both apps agree.
 
