@@ -47,13 +47,15 @@ brand-new mow and threw the rest of the cut away), with **Cancel Task** beside i
 **goes back out by itself once charged**. Pressing Start mow with **unsaved cutting settings** now
 asks which ones you meant.
 
-In **remote control**, **Off** really stops the blades, blade speed shows what the blades are
-**actually doing** rather than what is picked in the dropdown, and blade speed, drive speed and cut
-height are now **on the fullscreen camera**. The mower's own **return to dock on an error** setting
-is in the Toolkit so both apps agree.
+**New in remote control:** blade speed — including **Off** — drive speed and cut height are now on
+the **fullscreen camera**, so driving by hand no longer means leaving the picture. The speed shown is
+what the blades are actually doing. Also new: the mower's own **return to dock on an error** setting
+is in the Toolkit, so both apps agree.
 
-The **event log is kept on disk**, so you can see what the Toolkit did overnight after a restart, and
-the **Overview only interrupts you for errors** and the attempts to recover from them.
+Also new: the **event log is kept on disk**, so you can see what the Toolkit did overnight after a
+restart. And the **Overview only interrupts you for errors** and the attempts to recover from them —
+routine events go to the log without a pop-up. **Max drive speed** showed the wrong number when you
+moved the slider, and the **link heat map** now recolors as soon as you change its thresholds.
 See **[Safety Guards and Auto-Recovery](Safety-Guards-and-Auto-Recovery)** and **[Remote Tab](Remote-Tab)**.
 
 ### v1.44 — Update notifications, and the camera fixed on Mac and Linux
