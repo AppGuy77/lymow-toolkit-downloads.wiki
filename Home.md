@@ -59,7 +59,7 @@ The dashboard has five tabs. Each has its own page here:
 | 📷 **[Remote](Remote-Tab)** | Live camera, drive it yourself, blade spin, LED, 4G on/off |
 | 🗓️ **[Calendar and Scheduling](Calendar-and-Scheduling)** | Mow history calendar, freshness, and the scheduler |
 | 📜 **[Advanced Data](Advanced-Data-Tab)** | Event log, diagnostics, RTK logs, exports |
-| ⚙️ **[Settings](Settings-Tab)** | Safety guards, map backups, account, night lights, units, remote access |
+| ⚙️ **[Settings](Settings-Tab)** | Safety guards, map backups, account, night lights, **time zone**, units, remote access |
 
 ## Go deeper
 
