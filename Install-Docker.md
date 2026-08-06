@@ -154,7 +154,7 @@ instead of having to paste a registry path.
 docker pull appguy77/lymow-toolkit
 ```
 
-Pin a version if you prefer: `appguy77/lymow-toolkit:1.45.0`.
+Pin a version if you prefer: `appguy77/lymow-toolkit:1.45.1`.
 
 **Set the network mode to `host`** on any of these, the same as the default compose file — NAS
 bridges very often don't forward a published port to the rest of your LAN, and the Toolkit then

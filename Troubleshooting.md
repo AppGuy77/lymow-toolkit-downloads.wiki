@@ -159,6 +159,13 @@ account). If it's still clearly wrong, that's worth
 
 ## 🖌️ The mowed-area paint looks wrong
 
+- **Almost nothing painted, even though progress says 50-60%?** That was a bug, fixed in
+  **v1.45.1** — [update](Updating). Before that the Toolkit drew the mower's report as a thin
+  trail of points rather than the areas it describes, so only narrow strips filled in and the
+  open lawn looked untouched.
+- **Green everywhere except a few patches inside a zone?** Those patches are correct — the mower
+  reports the bits it had to skip (obstacles, ground it couldn't reach), and the Toolkit shows
+  them instead of pretending the zone is solid.
 - It shows the **current mow session** and **wipes automatically when a new mow starts** —
   from the toolkit, the official app, or a schedule.
 - The **🗑️ button** erases it permanently until you mow again; that erase survives restarts.

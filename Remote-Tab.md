@@ -52,6 +52,27 @@ The camera streams whether the mower is on your home **Wi-Fi** or out on **4G/ce
 
 More in **[Troubleshooting](Troubleshooting)**.
 
+## You can still see what the mower is doing 🧰
+
+The mower reports only **one** status at a time, so the moment you take remote control it reports
+"Remote control" and nothing else — that used to hide whether it was charging, or whether a mow was
+sitting on hold waiting for you.
+
+The Toolkit now shows the **real** state while you drive:
+
+- **Charging** or **Charged** when it's sitting on the dock drawing power.
+- **Returning to dock** when it's heading home to recharge.
+- **Mow on hold** when there's an unfinished mow underneath — with **Resume** still available.
+- **Waiting** when there's genuinely nothing else going on.
+
+The raw status code is still shown underneath, so nothing is hidden from you.
+
+A **⚡ charging bolt** also sits next to the battery wherever the battery appears. The mower reports
+charging separately from its status, so the bolt stays correct in remote control, on the way to the
+dock, and part-way through a mow — it can't be masked by whatever mode you're in.
+
+---
+
 ## Manual blade spin 🧰
 
 Spin the blades on demand at a chosen speed — **Eco, Standard, Power, Turbo** — which is handy

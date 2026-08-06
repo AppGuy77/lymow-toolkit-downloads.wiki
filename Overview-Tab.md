@@ -50,7 +50,7 @@ A row of toggles controls what's painted on top. Each one remembers whether you 
 
 | Overlay | What it shows |
 |---|---|
-| **Mowed** | The area actually cut, as a mower-width swath following the real path |
+| **Mowed** | The area actually cut, as the mower itself reports it — missed patches included |
 | **🛰 Precision heat** | How good the GPS/RTK fix is across your property |
 | **📡 Link heat** | How healthy the RTK base ↔ mower radio link is at each spot |
 | **🌱 Freshness** | Each zone colored by how long since it was last fully mowed |
@@ -63,12 +63,16 @@ A row of toggles controls what's painted on top. Each one remembers whether you 
 
 This is the one that shows you **missed strips and overlap**.
 
-- It paints a **continuous, mower-width swath that follows the mower's actual path** — not a
-  guess. Only where the mower really mows (inside your zones), **blue** where it's traveling
-  through a channel, and **never** inside no-go areas or across open ground.
-- **Finished zones fill in solid** — zone by zone while the mow is still running, and for
-  mows you weren't watching (the paint rebuilds from the mower's own recorded path when you
-  open the app).
+- It paints **the ground the mower reports having cut** — not a guess, and not a thin trail of
+  sampled points. It uses the mower's own account of the mowed area, the same thing the Lymow
+  app draws, and that includes the **unmowed patches left inside a zone**, which show through
+  so you can see exactly what got missed.
+- It **keeps up while the mow is still running**, so you can watch the lawn fill in rather than
+  waiting for the mow to end.
+- Only where the mower really mows (inside your zones), **blue** where it's traveling through a
+  channel, and **never** inside no-go areas or across open ground.
+- **Finished zones fill in solid** the moment the mower says it has finished them — zone by zone
+  while the mow is still running, and for mows you weren't watching.
 - It shows the **current mow session**. It **wipes automatically when a new mow starts** —
   whether that mow came from the toolkit, the official app, or a schedule — and it survives
   pauses and mid-mow recharges.

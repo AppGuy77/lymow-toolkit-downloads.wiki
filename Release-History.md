@@ -35,6 +35,29 @@ Home Assistant users don't download anything by hand — the
 
 Highlights by version. The **release page for each version** has the full detail.
 
+### v1.45.1 — The map paints what the mower actually cut
+**The mowed area finally shows on the map.** A mow at 60% done could leave the map looking almost
+untouched, with only the narrow strips filled in. The Toolkit was drawing the mower's report as a thin
+trail of points instead of the areas it describes, so nearly all of the cut was invisible. It now paints
+the mowed ground the way the Lymow app does — including the **unmowed patches left inside a zone** — and
+keeps up while the mow is still running. **Finished zones fill in** as soon as the mower says it has
+finished them, instead of waiting for the whole mow to end.
+
+**Remote control no longer hides the status.** The mower can only report one status at a time, so
+"Remote control" replaced everything else — you could not see that it was charging, or that a mow was
+waiting on hold. It now shows what the mower is really doing while you drive it. A **charging bolt** also
+sits next to the battery wherever the battery appears, and stays correct in remote control, on the way to
+the dock, and part-way through a mow.
+
+**Resume shows up for a mow you started in the Lymow app.** A mow paused in the app, or one already
+running when you opened the Toolkit, offered **"Start mow"** — which began a brand-new mow and threw away
+the rest of the cut. The Toolkit now recognizes an unfinished mow it did not watch begin.
+
+**The map lines up with the satellite image.** Zones, paint and the heat maps drifted further from their
+true position the further they were from the base station — roughly half a metre per 200 metres. Expect
+your zones to shift very slightly and sit better on what is underneath.
+See **[Overview Tab](Overview-Tab)**, **[Remote Tab](Remote-Tab)** and **[Maps, Zones and Backups](Maps-Zones-and-Backups)**.
+
 ### v1.45.0 — The mower really restarts after an error, and your own time zone
 **After an error, the mower actually goes again.** The Toolkit used to send the resume and assume it
 had worked — after a raised cutting deck only one mower in four really restarted. It now confirms the
