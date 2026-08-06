@@ -77,6 +77,11 @@ perimeter laps and direction, obstacle and channel settings, cut angle, and chec
 settings — or it can just use your saved settings. See
 **[Cutting Settings Explained](Cutting-Settings-Explained)**.
 
+> ⚠️ **Check the blade speed on schedules made before v1.45.2.** The blade speed list here was on an
+> older numbering, so choosing **Power** actually scheduled **Eco**, and **Turbo** scheduled
+> **Standard**. That is fixed — but a schedule saved with the old list cannot be told apart from a
+> correct one, so it reads as Eco or Standard until you open the task and pick the speed again.
+
 ### Nice touches
 
 - **Rotate the cut angle +30° each run**, so it doesn't lay down the exact same stripes every

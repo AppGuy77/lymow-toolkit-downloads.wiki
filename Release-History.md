@@ -35,6 +35,36 @@ Home Assistant users don't download anything by hand — the
 
 Highlights by version. The **release page for each version** has the full detail.
 
+### v1.45.2 — Multi-pass really uses each pass's settings
+**Each pass now mows with the settings you gave it.** Set 35 cm, then 30, then 25 and every pass cut at
+35 — the same for a different height or angle per pass. The mower only accepts a change to its saved
+settings while it is idle, and between passes it sits paused, so the change was refused every time and
+the pass carried on with the previous one's settings. Each pass is now set up and confirmed on the mower
+before it starts cutting, and **a pass that cannot be set up stops the run and tells you which setting
+failed** instead of quietly cutting wrong.
+
+**No more driving home and back between passes.** When a pass finished, the mower returned to the dock,
+charged for a moment and drove all the way back out — cutting nothing the whole time, which really adds
+up on a distant zone. It now picks up the next pass from where it stands. A genuine low-battery return
+to charge is never interrupted.
+
+**Power and Turbo can be chosen for a scheduled mow.** The blade speed list under Scheduled mows was left
+on an older numbering, so picking Power scheduled Eco and picking Turbo scheduled Standard. ⚠️ **Please
+check the blade speed on any schedule you already have** — the old choice cannot be told apart from a
+correct one, so those schedules read as Eco or Standard until you set them again.
+
+**Mowing across maps behaves.** It no longer begins by sending an already-docked mower to the dock, and
+it waits for the new map to really load before mowing — it could previously sit on "restoring" and then
+mow nothing, because it started against the old map where the zones did not exist. It still returns to
+the dock before switching maps, because that is how it reaches the other one. **Changing the map now
+clears the zones you had picked**, and both maps stay on screen: the active one solid, the one you left
+dotted.
+
+**The mowed paint is drawn at the mower's real 16-inch cut width**, instead of a band about four times
+too wide — so missed strips and overlap show up honestly.
+See **[Overview Tab](Overview-Tab)**, **[Calendar and Scheduling](Calendar-and-Scheduling)** and
+**[Maps, Zones and Backups](Maps-Zones-and-Backups)**.
+
 ### v1.45.1 — The map paints what the mower actually cut
 **The mowed area finally shows on the map.** A mow at 60% done could leave the map looking almost
 untouched, with only the narrow strips filled in. The Toolkit was drawing the mower's report as a thin

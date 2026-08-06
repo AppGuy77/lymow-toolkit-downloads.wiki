@@ -163,6 +163,10 @@ account). If it's still clearly wrong, that's worth
   **v1.45.1** — [update](Updating). Before that the Toolkit drew the mower's report as a thin
   trail of points rather than the areas it describes, so only narrow strips filled in and the
   open lawn looked untouched.
+- **Paint looks much thinner than it used to?** That is deliberate, from **v1.45.2**. It used to be
+  drawn about four times too wide — a band roughly 1.7 m across for a mower that cuts 16 inches — which
+  covered up gaps. It is now drawn at the mower's true cut width, so missed strips and overlap show up
+  honestly. The filled-in mowed area itself is unchanged; it comes straight from the mower.
 - **Green everywhere except a few patches inside a zone?** Those patches are correct — the mower
   reports the bits it had to skip (obstacles, ground it couldn't reach), and the Toolkit shows
   them instead of pretending the zone is solid.

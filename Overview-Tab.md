@@ -153,8 +153,15 @@ its **own cut height**, so you bring the grass down gradually instead of scalpin
 - Optionally tick **Cut each pass at a different angle** for a cleaner cross-hatched finish.
 - **Perimeter (edge)** controls when the edge gets mowed: **Every pass** (default),
   **First pass only**, or **Last pass only**.
+- Each pass can also carry its own **path spacing**, **mowing speed**, **blade speed** and
+  **pattern** — not just height. Every pass is set up on the mower and confirmed before it starts
+  cutting, and if a pass cannot be set up the run **stops and tells you which setting failed**
+  rather than mowing it at the previous pass's settings.
 - Press **Start mow**. It runs **on your computer** — you can close the page. The progress
   card shows **Pass X/N** and the overall percentage.
+- **It does not drive home between passes.** The mower normally returns to the dock the moment a mow
+  finishes; between passes that trip cuts nothing, so the Toolkit picks the next pass up from where
+  the mower stands. If the battery is genuinely low it is allowed to go and charge as usual.
 - Your saved cut height and angle are **put back automatically** when the run finishes or is
   canceled.
 
