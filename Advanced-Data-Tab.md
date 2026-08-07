@@ -23,6 +23,27 @@ Your completed mows and the running totals: area cut, time spent, mows completed
 
 Hover the **?** next to any value for a plain-English explanation of what it means.
 
+## 🔋 Battery & charging *(v1.46)*
+
+A docked Lymow does not charge to full and stop. It drifts down a few percent, tops itself back up,
+and repeats — often dozens of times a day. Each reconnection is a chance for a charging fault, and
+none of that used to be visible anywhere.
+
+This log records every time the mower **connected to or left the charger**: how much charge it
+gained, how long that took, and how fast it **drains while parked**. Any fault the mower reported at
+that moment is shown on the row — which is what turns *"error 51 again"* into *"error 51 after it had
+been charging for forty minutes"*.
+
+It opens with a plain-English summary of the last day, for example:
+
+> It connected to the charger 38 times, gaining about 4% each time over roughly 8 minutes. Between
+> charges it loses about 8% an hour sitting on the dock. A fault was reported twice while charging:
+> Charging not detected.
+
+One row per **change** of charging state, never one per reading, so a mower parked for a week does not
+fill the file. Recording is on by default: it reads data the mower is already sending, so it adds no
+cloud usage. There is a switch to stop new rows and a 🗑 to clear the history.
+
 ## Event log 🧰
 
 A timestamped history of everything that mattered:

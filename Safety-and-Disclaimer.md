@@ -22,7 +22,7 @@ auto-resume — are a convenience feature, not a safety system.
   service is stopped, **none of them are active**.
 - **They can't see what the mower can't see.** They react to what the mower reports.
 - **They deliberately clear some faults automatically.** That's what makes them useful, and
-  it's also why you set a **Max restart tries** cap — so a genuinely stuck mower stops being
+  it's also why every fault carries its **own restart count** — so a genuinely stuck mower stops being
   restarted.
 - **The mower's own firmware always has the final say.** It refuses to move while a real
   hazard, such as being lifted or tilted, persists. The toolkit cannot and does not override

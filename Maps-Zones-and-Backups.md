@@ -104,6 +104,18 @@ it matches your real zones, then lock it again.
 **Your zones never move — only the background image does.** The alignment is remembered per
 mower.
 
+
+### 🗺️ Road names on the satellite map *(v1.46)*
+
+With **Satellite** and **Street map** both switched on you get a hybrid view: roads and place names
+drawn over the aerial photo, so you can see the lawn and still tell which road is which. With
+satellite off, Street map is the background as before. With both off you get a plain backdrop that
+works fully offline.
+
+The labels are never moved by the **🔓 imagery alignment** — that shifts the *photo* to match your
+zones, and the labels are already in the right place.
+
+
 ## Multi-mower safety 🔒
 
 Each mower's map is kept strictly isolated. When you switch mowers, the toolkit shows

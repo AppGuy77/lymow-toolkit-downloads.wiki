@@ -33,11 +33,20 @@ what each machine actually measured.
 
 Zone settings match by zone, so the mowers need to be on the same map.
 
-## 🛟 Safety auto-pause and error correction 🧰
+## 🩹 Warnings & errors 🧰
 
 The big one, and the reason a lot of people install the toolkit. It watches the mower's status
 *and* its error codes in the background and steps in automatically — clearing faults, pausing
-on bad GPS, resuming when things recover.
+on bad GPS, resuming when things recover. It never changes what the mower *detects*; it decides
+what happens next.
+
+*(v1.46)* **Every fault has its own switch and its own number of restart attempts**, grouped by the
+part of the machine it comes from. Open a category to see what each fault means and choose what the
+toolkit does about it. A fault switched **off** is not ignored — the mower still stops and you are
+still alerted; it is just not restarted for you.
+
+**Some faults always need you** — lifted, tilted, unsafe drop, out of bounds. The toolkit sends the
+mower nothing at all while one is active.
 
 It only works while the toolkit is running, which is why the always-on service matters.
 

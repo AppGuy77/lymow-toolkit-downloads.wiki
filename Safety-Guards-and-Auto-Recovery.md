@@ -18,21 +18,45 @@ in plain English, and each part can be turned on or off independently.
 
 ---
 
-## Any fault → automatic recovery
+## Every fault has its own restart setting
 
-When the mower stops on a fault — motor stop, camera signal lost, bumper, blade — the toolkit
-waits your chosen delay, then **clears the error and resumes**. The same two steps you'd do by
-hand, without you walking outside.
+*(v1.46)* Under **Settings → Warnings & errors**, the errors and warnings the mower can report are
+grouped by the part of the machine they come from — **Blade & cutting, Drive & wheels, Stuck /
+slipping / obstacles, Docking / charging / battery, Navigation & path, Sensors & camera, Internal**.
+Open a category to see what each fault means and choose two things: whether the toolkit restarts the
+mow for it, and **how many times**.
 
-How it protects you from an infinite loop:
+That means a bumper knock can retry a dozen times while a dead camera does not retry at all. Before
+v1.46 a single switch and a single "max restart tries" box covered every fault at once.
 
-- Each **separate** stop during a mow gets a **fresh** set of retries.
-- A fault that **bounces straight back** keeps counting toward your **Max restart tries** cap.
-- Once the cap is hit, the toolkit **stops trying**, leaves the mower **paused**, and **alerts
-  you**. That cap is your safety limit — set it deliberately.
+**A fault that is switched OFF is not ignored.** The mower still stops, you are still alerted, and it
+still goes in the Event log. The toolkit simply does not restart it for you — which is exactly how the
+mower behaves without the toolkit installed.
 
-Alerts name the **actual fault** — e.g. *"Camera signal lost (#32)"* — and tell you that
-recovery is coming, so you're never guessing what it's doing.
+### On by default
+
+The jams and snags where restarting on the spot genuinely works: **Mower Stuck (#21, #66), Blade
+Jammed (#45), Bumper Jammed (#44), Slipping (#19, #84), Slipping on the Channel (#83), Channel
+Obstacle (#74, #75), Perimeter Obstacle (#76, #77), Robot Escaping (W#24), Wheel Slip (W#30), Blade
+Stuck (W#32), Blade Over-Current (W#12)**, and the mower's own "stuck — escaping" state.
+
+Everything else is **off** until you switch it on.
+
+### Faults that always need you
+
+**Lifted, lift blocked, unsafe drop, excessive tilt and out of bounds.** While one of these is active
+the toolkit sends the mower **nothing at all** — it will not clear the error and will not restart it.
+The firmware stopped for a reason, and a lifted mower restarting means blades spinning where hands
+are. They are not listed in the categories, because there is nothing to configure.
+
+### How a restart works
+
+The toolkit **clears the error**, waits your **Wait before restart** countdown, sends **Resume**, and
+repeats up to that fault's own count before giving up and alerting you. Alerts name the actual fault —
+e.g. *"Camera signal lost (#32)"*.
+
+A restart cannot force a real fault away. If the cause is still there the mower simply stops again,
+which is what the retry count is for.
 
 **The resume is confirmed, not assumed** (v1.45.0). Sending the command and reporting success is
 not the same thing as the mower moving — before v1.45.0 the Toolkit did the former, and after a
@@ -41,6 +65,28 @@ mower's own status and **keeps re-sending until the mower is really working**, t
 outcome in the event log: **`resume_confirmed`** with the number of attempts it took, or
 **`resume_not_confirmed`** with the state the mower is stuck in. If your mower does not restart,
 that second entry is what to look for — and worth including if you report it.
+
+### What moved in v1.46
+
+These had their own boxes and are now the setting on their own fault's row. Your existing choices
+carried over.
+
+| Was | Now |
+|---|---|
+| Include blade warnings in monitoring | The W#11 / W#12 / W#13 / W#32 rows under **Blade & cutting** |
+| Auto-clear bumper jam (E44) + Max E44 clear tries | The **Bumper Jammed (#44)** row under Obstacles & bumper |
+| Max restart tries (one cap for everything) | Each fault's own count |
+| On low battery (#31), return to dock | The **Battery Low (#31)** row — it returns to charge, so it has no retry count |
+
+**Motor Overheat (#2)** and **Blade Over-Temperature (W#11)** were retried like anything else before
+v1.46 and now wait for you unless you switch them on.
+
+### RTK fault recovery
+
+Set on the **Map tab** beside the precision guard, not in the fault categories: one switch and one
+count covering the firmware's own RTK and positioning **errors**. That is a different thing from the
+precision and link guards below — those watch measured quality and wait for it to **recover**, with no
+counting at all.
 
 ## 🛟 Raise the deck to get unstuck
 
@@ -177,7 +223,7 @@ the Toolkit do at 3am?" is a question you can actually answer the next morning.
 | Guard | Suggested |
 |---|---|
 | Bumper jam (E44) auto-clear | **On** — it's nearly always a false alarm |
-| Any-fault auto-recovery | **On**, with a modest **Max restart tries** (a handful, not unlimited) |
+| Fault restarts | Leave the default-on jams as they are; give each a **modest** count (a handful, not dozens) |
 | Blade resistance | **On** |
 | RTK precision guard | **On**, loose globally, strict on zones near roads or drop-offs |
 | RTK link guard | **On** if you've ever had the mower go offline mid-mow — then exempt the specific dead spots you've confirmed on the Link heat map |

@@ -35,6 +35,20 @@ Home Assistant users don't download anything by hand — the
 
 Highlights by version. The **release page for each version** has the full detail.
 
+### v1.46.0 — Every fault has its own restart setting
+**Every error and warning the mower can report now has its own switch and its own number of restart
+attempts**, grouped by the part of the machine it comes from. Before this, one switch and one cap
+covered every fault at once — and anything the toolkit had no rule for was cleared and restarted every
+15 seconds with no limit. The clearest case was **Charging Not Detected (#51)**: a mower on the dock
+would clear the error, drive off, come back and repeat every few minutes through the night. Those
+faults now stop and alert you. **Lifted, tilted, unsafe drop and out of bounds are left completely
+alone** — no clearing, no restarting. Also new: a **battery and charging log** showing every connect to
+the charger with any fault reported at the time, **Float and No-fix colors** on the precision map
+(no-fix spots were never recorded before), and **road names over the satellite photo** when Satellite
+and Street map are both on. Settings could previously overwrite each other when saved seconds apart —
+which is why map toggles and the satellite alignment came back reset after an update — and help is now
+readable and tappable on a phone.
+
 ### v1.45.2 — Multi-pass really uses each pass's settings
 **Each pass now mows with the settings you gave it.** Set 35 cm, then 30, then 25 and every pass cut at
 35 — the same for a different height or angle per pass. The mower only accepts a change to its saved

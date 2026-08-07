@@ -158,3 +158,23 @@ The guards that act on all of this — pausing and resuming the mow — are on t
 
 - Live numbers and the RTK recorder: **[Advanced Data](Advanced-Data-Tab)**
 - What pauses and resumes the mow: **[Safety Guards](Safety-Guards-and-Auto-Recovery)**
+
+
+## 🛰 Float and No-fix areas *(v1.46)*
+
+Two extra colors beside the three precision ones, switched on together with **Show Float / No-fix
+areas**. They answer a different question from the precision colors: not *how tight was the fix*, but
+*was there a usable fix at all*.
+
+- **Float fix** — the mower only managed a partial fix there, roughly 40 cm instead of centimeters.
+  Usually trees, a wall or a roof cutting down its view of the sky.
+- **No fix** — it could not work out where it was from satellites at all.
+
+**No-fix spots were never recorded before v1.46.** They have no precision reading to store, so the
+map simply dropped them — which meant the one thing most worth seeing was the one thing missing. They
+are recorded now, and they do **not** affect the average and worst-case precision figures shown in the
+heat-map settings, because they never measured precision.
+
+The two colors paint **on top of** the precision colors, so a no-fix patch is never hidden underneath
+one. They also work on their own: turn the precision heat off and leave these on, and only the Float
+and No-fix areas show.
