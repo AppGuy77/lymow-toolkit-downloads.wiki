@@ -81,6 +81,11 @@ Set a **From/To** time. The lights come on automatically — **but only while th
 actually mowing or driving** inside that window — and turn off otherwise. So it won't sit on
 the dock burning its lights all night.
 
+**Driving back to the dock counts as driving** (from v1.46.1). The light stays on for the whole
+trip home, however long it takes, because that is when the mower needs it most — it lines itself
+up on the dock using the QR code on it, and in the dark its camera cannot read the code with the
+light off. It goes off once the mower arrives.
+
 These times are in your Toolkit **time zone**, which has its own section below. (Before v1.45.0
 the zone was set here, which is why it was so hard to find.)
 
