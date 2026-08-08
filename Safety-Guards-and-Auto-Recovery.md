@@ -203,8 +203,27 @@ mower** — really sends it, and shows the toggle locked off with the reason. Be
 Toolkit said it had done that but never sent anything, so the mower kept driving itself home while
 the screen said otherwise.
 
-Either way, the Toolkit records the hand-off in the event log, and if the task never finished it
-**sends the mower back out once it has charged**.
+Either way, the Toolkit records the hand-off in the event log.
+
+**Whether it then sends the mower back out is your decision, not the Toolkit's.** From v1.46.2, an
+unfinished mow is only resumed after charging when **Enable auto-recharge & resume** is switched on
+(**Settings → Auto-recharge**, stored on the mower) — and it goes out at **your** "Resume after
+charging to" level. With that setting off, the mow stays parked until you resume it yourself.
+
+**Docking is an instruction.** If you send the mower home with the Dock button, it stays home even
+with auto-recharge and resume switched on. Only **Resume**, or starting a new mow, sends it out
+again. Before v1.46.2 the Toolkit could bring it back out on its own once it had charged — including
+when you had docked it deliberately, to get it out of the rain.
+
+## 📡 Weak RTK signal (#15)
+
+Weak RTK signal is a **condition, not a one-off event**. Clearing the fault while the signal is still
+weak simply raises it again, so from v1.46.2 recovery **waits for the fix to come back and stay
+back** before clearing. Attempts held while waiting **do not count against your retry limit**, so a
+mower that loses its fix under a tree for a few minutes is not written off after three tries.
+
+Its switch and retry count live with the other RTK controls, in **Precision heat** on the Map — not
+in the Warnings & errors list.
 
 ## What gets logged
 

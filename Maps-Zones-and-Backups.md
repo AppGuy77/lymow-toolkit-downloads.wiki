@@ -20,6 +20,12 @@ has it enabled, the same rule the official app uses. If the mower genuinely can'
 somewhere, *it* reports "Zone not reachable" — that determination belongs to the Lymow
 firmware, not the toolkit.
 
+**Your selection survives closing the app.** From v1.46.2, if you pick zones, start the mow and then
+close the Toolkit, reopening it brings the selected zones back **with their mow-order numbers**, for
+as long as the mow is running. Only zones that exist on the map currently loaded are restored, and a
+mow you started from the official app restores from the mower's own zone list. Once the mow finishes,
+nothing is restored — a finished task never repaints its selection.
+
 ## Rename a zone ✅ — no Bluetooth needed
 
 Select **one** zone and press **Rename…**. The name is sent to the mower over the cloud — the
@@ -118,7 +124,16 @@ zones, and the labels are already in the right place.
 
 ## Multi-mower safety 🔒
 
-Each mower's map is kept strictly isolated. When you switch mowers, the toolkit shows
-**"Loading this mower's current map…"** until that mower's own live map has arrived — so a
-command can never be sent against another mower's map, which could make a robot lose its
-position.
+Each mower's map is kept strictly isolated. **No map change, and no mow, can be sent until that
+mower's own live map has arrived** — so a command can never act on another mower's map, which could
+make a robot lose its position.
+
+From v1.46.2 the map area no longer sits blank while that happens. Your **last saved map for this
+mower** is drawn straight away, labelled *"Showing your last saved map — waiting for the mower's
+current map before any changes…"*, and is replaced the moment the live one streams in. Every map
+action stays locked until then, exactly as before — you can look, but you can't change anything or
+start a mow against a map the mower hasn't confirmed.
+
+If that stream is interrupted, the Toolkit now **asks again on its own** instead of sitting on
+"Loading this mower's current map…" indefinitely. That state used to be most common straight after
+an update, and needed the official app opened to break it.

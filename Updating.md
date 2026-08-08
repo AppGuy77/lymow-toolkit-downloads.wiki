@@ -62,6 +62,13 @@ and your tray icon comes back.
 Coming from an old **`.exe`** install? Uninstall that first in Settings → Apps, then install
 the `.msi`.
 
+**Disk space.** Up to v1.46.1 every machine that had ever updated kept the installer it last used —
+about **143 MB**, with the installation log — and nothing ever removed it. From v1.46.2 both are
+deleted once the update has landed, and anything already left behind on your machine is cleaned up on
+the next start. A failed update keeps its installer and log for a week so the failure can still be
+diagnosed. The size shown in **Add or remove programs** is also correct now; it used to be reported
+well above what is actually installed.
+
 ## macOS
 
 Use **Update Now**. To update by hand instead, download the newer `lymow-mac` release and run:

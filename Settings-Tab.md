@@ -129,6 +129,13 @@ Whether the mower will mow in the rain. When it's off and rain is detected, the 
 to the dock and you get a notification — and a schedule that fires during rain won't start a
 mow.
 
+**Charging lock** sits beside it: Enabled means the mower returns to the dock and stays parked there
+when it isn't mowing; Disabled means it won't auto-park.
+
+Both are stored **on the mower**, so they apply to scheduled mows too. From v1.46.2 both show **what
+the mower is currently set to** rather than "Select…", so you can compare them against the official
+app — and when you change one, the Toolkit checks the mower kept it before reporting it saved.
+
 ## 📱 Phone and remote access 🧰
 
 A free secure link to reach the toolkit from anywhere — **no account to create, no router

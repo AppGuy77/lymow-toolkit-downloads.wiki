@@ -35,6 +35,25 @@ Home Assistant users don't download anything by hand — the
 
 Highlights by version. The **release page for each version** has the full detail.
 
+### v1.46.2 — The mower stays where you put it
+**The Toolkit no longer sends the mower back out after charging unless "Enable auto-recharge &
+resume" is switched on**, and when it is, it goes out at **your** resume level rather than a fixed
+80%. Both now come from the mower. **Docking is an instruction too:** send the mower home yourself
+and it stays home until you resume it.
+
+Also: **Charging lock** and **Mow in rain** show what the mower is actually set to instead of
+"Select…", and a change is checked against the mower before it is reported as saved. **Your last
+saved map appears straight away** instead of a blank map area while the current map streams in, and
+the map **recovers on its own** if that stream is interrupted — most often after an update. **Weak
+RTK signal (#15)** recovery waits for the signal to come back rather than clearing into a bad fix and
+giving up. **Selected zones and their mow order come back** when you reopen the app mid-mow. On
+Windows the size in **Add or remove programs** is correct, and updates no longer leave the installer
+behind — about **143 MB** back per machine.
+
+### v1.46.1 — The light stays on all the way to the dock
+The mower's light was switched off the moment it turned for home, so at night its camera could not
+see the dock's QR code. It now stays on for the whole drive back.
+
 ### v1.46.0 — Every fault has its own restart setting
 **Every error and warning the mower can report now has its own switch and its own number of restart
 attempts**, grouped by the part of the machine it comes from. Before this, one switch and one cap
