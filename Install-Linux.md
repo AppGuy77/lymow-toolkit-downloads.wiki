@@ -29,6 +29,10 @@ Every step reports what actually happened — if something could not be installe
 shows the real error rather than a generic message. The link it prints is checked before it is
 shown.
 
+The remote-access helper downloads in the background so it can never hold up the install, and what
+it did is written to `vendor/cloudflared/install.log`. If that download does not finish, the toolkit
+installs the helper itself the next time it starts (v1.46.3 and newer) — you don't need to reinstall.
+
 It's safe to re-run — it's idempotent, and re-running is exactly how you update.
 
 ## 3. Open it

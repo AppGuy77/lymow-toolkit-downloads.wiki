@@ -111,6 +111,26 @@ dashboard. Remote access is purely for *you* to look at it and press buttons fro
 It comes up once you're signed in to your Lymow account, and only after the toolkit has
 verified the link connects. Give it a moment after startup.
 
+If the phone screen keeps showing only your **home-WiFi address** (`http://192.168.x.x:8787`),
+read what it says underneath — from **v1.46.3** it tells you whether the away-access helper is
+still downloading or why away access cannot start.
+
+That helper is included on Windows, Docker and Home Assistant, and downloaded on **Linux and
+macOS**. If that download did not finish when you installed, away access could never start —
+on versions before v1.46.3 with no message at all. **Update to v1.46.3 or newer**: the toolkit
+installs the helper itself at startup and each time you switch away access back on. Nothing to
+install by hand.
+
+To check directly, on the toolkit machine:
+
+```bash
+curl -s localhost:8787/api/remote | grep -o '"cloudflared":"[a-z]*"'
+```
+
+`"ok"` means the helper is fine and the problem is elsewhere; `missing`, `broken` or `failed` is
+the helper itself. The installer also writes what it did to `vendor/cloudflared/install.log`
+inside your toolkit folder.
+
 **It worked, now it doesn't.**
 Check the toolkit is still running and the machine has internet. If your internet connection
 dropped, the link re-establishes on its own once it's back.

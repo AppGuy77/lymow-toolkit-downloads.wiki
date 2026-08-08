@@ -35,6 +35,14 @@ Home Assistant users don't download anything by hand — the
 
 Highlights by version. The **release page for each version** has the full detail.
 
+### v1.46.3 — Away access comes up on Linux and macOS
+The away-from-home link and its QR code could fail to appear on **Linux and macOS**, leaving the
+phone screen showing only your home-WiFi address with nothing said about why. The link needs a small
+helper program that those two platforms download at install time (Windows, Docker and Home Assistant
+include it), and if that download did not finish, away access could never start. **The toolkit now
+installs that helper itself**, checks it works before using it, and the phone screen says when it is
+downloading or why away access cannot start. Nothing to install by hand.
+
 ### v1.46.2 — The mower stays where you put it
 **The Toolkit no longer sends the mower back out after charging unless "Enable auto-recharge &
 resume" is switched on**, and when it is, it goes out at **your** resume level rather than a fixed

@@ -121,6 +121,11 @@ system-wide and you are never asked to go and fetch anything.
 (Apple ships Python 3.9, which is too old. The installer notices and downloads a supported one
 into its own folder rather than touching your system.)
 
+The away-from-home link needs a small helper, which is downloaded the same way — in the background,
+with what it did written to `vendor/cloudflared/install.log`. If that download does not finish, the
+toolkit installs it itself the next time it starts (v1.46.3 and newer), so away access is never
+something you have to reinstall for. See **[Remote Access & Phone](Remote-Access-and-Phone)**.
+
 Prefer a container? Use the **[Docker](Install-Docker)** download instead.
 
 ## Updating

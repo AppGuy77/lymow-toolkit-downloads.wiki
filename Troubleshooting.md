@@ -123,6 +123,25 @@ See **[Remote Tab](Remote-Tab)**.
 
 ---
 
+## 🌍 The QR code only shows my local IP address
+
+The phone screen shows `http://192.168.x.x:8787` and the away-from-home link never appears.
+
+The away link needs a small helper program. It is included on Windows, Docker and Home Assistant,
+and downloaded when you install on **Linux or macOS** — so if that download did not finish, away
+access could never start. Before **v1.46.3** nothing said so, which is what made this look like the
+link was simply slow.
+
+**Update to v1.46.3 or newer.** The toolkit installs the helper itself at startup and each time you
+switch away access back on, checks it works before using it, and the phone screen now tells you
+whether it is downloading or why it cannot start. There is nothing to install by hand.
+
+Two other things worth checking: you must be **signed in to your Lymow account** for the link to be
+created, and the **Away access** switch (next to the QR button) must be on. Full detail in
+**[Remote Access & Phone](Remote-Access-and-Phone)**.
+
+---
+
 ## 🗓️ A scheduled mow didn't run
 
 In order of likelihood:
