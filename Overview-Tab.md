@@ -73,9 +73,15 @@ This is the one that shows you **missed strips and overlap**.
   channel, and **never** inside no-go areas or across open ground.
 - **Finished zones fill in solid** the moment the mower says it has finished them — zone by zone
   while the mow is still running, and for mows you weren't watching.
-- It shows the **current mow session**. It **wipes automatically when a new mow starts** —
-  whether that mow came from the toolkit, the official app, or a schedule — and it survives
-  pauses and mid-mow recharges.
+- It shows the **current mow session**, and survives pauses and mid-mow recharges.
+- **Since v1.47 a new mow clears the paint only for the zones that mow will actually cut** —
+  whether it came from the Toolkit, the official app, or a schedule. Mow the front and the back
+  stays exactly as you left it. Before v1.47, any mow cleared the whole map for that mower.
+- **A cross-cut's crossing sweep is painted in its own color** (orange by default), on top of the
+  first sweep, so a strip it has not reached yet still shows as mowed underneath and stands out.
+  The color and its transparency are set next to the **Cross-cut** checkbox — see
+  [Cutting Settings](Cutting-Settings-Explained). Both colors stay on the map after the mow,
+  including after a cancel and a return to the dock.
 - The **color swatch** beside the toggle is the live square showing your chosen paint color;
   click it to change it. Your choice is saved across browsers.
 - The **🗑️ button** erases the paint by hand. That erase is **permanent** — it won't
@@ -83,6 +89,19 @@ This is the one that shows you **missed strips and overlap**.
 - Turning the toggle **off only hides** the paint. Recording carries on in the background.
 - Kept **per mower**, and survives panning, zooming, reconnects, app restarts, and switching
   mowers.
+
+**Mows started from the official Lymow app.** When a mow is started from the official app — or by a
+schedule set inside it — the mower never tells the Toolkit which zones that mow will cover; it only
+reports zones as it finishes them. Mows started from the Toolkit are unaffected. In practice: if an
+app-started mow is cancelled part-way, the Toolkit cannot tell which zone that partial paint belongs
+to, so it is cleared when the next mow starts rather than kept. Zones that finish are recorded
+correctly either way.
+
+### The map remembers where you left it *(v1.47)*
+
+Your pan and zoom are kept **per mower**, so opening the Toolkit puts you back where you were
+instead of snapping out to the whole yard. The **🔄️ button**, directly under the fullscreen
+button, resets the view to the whole yard again.
 
 ### Cut-angle preview ✔️
 

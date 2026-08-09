@@ -86,6 +86,8 @@ These are written into the map itself, the same careful way the official app doe
 |---|---|
 | **Cut angle** | **Optimized**, or a fixed angle 0–180° |
 | **Cross-cut angle** | The crossing angle used by Chess Board |
+| **Cross-cut paint color** | The color the map paints the crossing sweep (v1.47) |
+| **Cross-cut transparency** | How see-through that color is, so you can compare the two sweeps (v1.47) |
 | **Path spacing** | **25 / 30 / 35 cm** (the values the mower accepts) |
 | **Mow order** | **Interior first**, **Perimeter first**, or **Interior only** |
 | **Perimeter laps** | How many edge laps |
@@ -114,6 +116,23 @@ actually applied. If a write doesn't confirm, the toolkit tells you instead of c
 The checkered pattern is sent with the exact combination of settings the mower needs to lay
 down both crossing passes correctly — verified on a real machine. If Chess Board never seemed
 to work for you before, this is why.
+
+### Seeing what the crossing sweep covered *(v1.47)*
+
+A cross-cut mows the same zone **twice, in two directions**. Both used to be painted the same
+green, so there was no way to tell whether the second sweep had missed a strip.
+
+The crossing sweep is now painted in **its own color** — orange by default — on top of the first.
+Anywhere it has not reached yet still shows as mowed underneath, so a miss stands out while it is
+still worth doing something about.
+
+Both the color and **how see-through it is** sit right next to the **Cross-cut** checkbox, here and
+in the multi-pass panel. It is one setting: change it in either place and the other follows. Turn
+the transparency down to see the first sweep through the second and compare them.
+
+Both colors stay on the map after the mow — through a completed mow, a cancelled one, and a return
+to the dock. Starting a new mow clears the paint **only for the zones that mow will actually cut**;
+everything else stays as you left it. The 🗑️ button still clears everything for that mower.
 
 ---
 
