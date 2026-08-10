@@ -204,7 +204,7 @@ Some things live where you use them rather than in Settings:
 
 | Looking for | It's here |
 |---|---|
-| Cut height, speed, pattern, angle, spacing, mow order | **Cutting parameters** on the map — **[Cutting Settings](Cutting-Settings-Explained)** |
+| Cut height, speed, pattern, angle, spacing, mow order | **Mowing settings** on the map — **[Cutting Settings](Cutting-Settings-Explained)** |
 | Per-zone blade speed, per-zone RTK limits | Map overlay settings — **[RTK Heat Maps](RTK-and-Link-Heat-Maps)** |
 | Mowed-paint color and clear | The overlay row on the map — **[Overview](Overview-Tab)** |
 | Camera Wi-Fi/4G choice | **[Remote tab](Remote-Tab)** |

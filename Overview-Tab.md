@@ -151,11 +151,12 @@ to the **[Event log](Advanced-Data-Tab)** without interrupting you.
 Every action that matters (Start, Cancel, Dock) asks for a quick confirmation first, and
 confirmations appear in the **center of the screen** so they can't hide behind anything.
 
-## Cutting parameters ✂️
+## Mowing settings ✂️
 
-The **Cutting parameters** button on the map opens everything about *how* it cuts — height,
-speed, blade speed, pattern, angle, spacing, mow order, perimeter laps, obstacle behavior —
-with a live preview of the mowing stripes as you drag the sliders.
+The **Mowing settings** button on the map opens everything about *how* it cuts — height,
+speed, spacing, blade speed, pattern, angle, mow order, perimeter laps, obstacle behavior —
+with a live preview of the mowing stripes as you drag the sliders. One **Save all settings**
+button keeps the lot, and the mower uses them from your next mow.
 
 There's one rule that decides whether a setting saves to specific zones or to everything, and
 it's worth understanding before you change anything:

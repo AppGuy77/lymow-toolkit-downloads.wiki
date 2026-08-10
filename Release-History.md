@@ -35,6 +35,26 @@ Home Assistant users don't download anything by hand — the
 
 Highlights by version. The **release page for each version** has the full detail.
 
+### v1.47.1 — One settings panel, and no false cross-cut color
+**A mow without a cross-cut no longer turns orange.** The cross-cut color added in v1.47.0 could
+appear on an ordinary mow — the map painted green as the mower cut, then recolored part of it
+orange behind the machine, because a normal pass boundary was being read as the start of a crossing
+sweep. Existing wrong orange clears itself when you update.
+
+**Cutting parameters is now Mowing settings: one panel, one Save button.** The old **Apply to
+mower** button promised to change a mow already in progress; the mower does not work that way, so
+the button and every message that implied it are gone. **Blade speed is four buttons** — Eco,
+Standard, Power, Turbo — with your setting highlighted, and **path spacing** moved up beside cut
+height and mowing speed while channel travel moved to the bottom.
+
+### v1.47.0 — See what the crossing sweep covered
+**The crossing sweep of a cross-cut paints in its own color** (orange by default) on top of the
+first, so a strip it has not reached yet still shows as mowed underneath and stands out. Pick the
+color and how see-through it is next to the Cross-cut checkbox in either panel. **Both colors stay
+on the map after the mow**, and starting a new mow clears the paint only for the zones that mow will
+actually cut. **The map remembers where you panned and zoomed to**, with a new 🔄️ button to put the
+whole yard back, and there is a **wiki link in the header**.
+
 ### v1.46.3 — Away access comes up on Linux and macOS
 The away-from-home link and its QR code could fail to appear on **Linux and macOS**, leaving the
 phone screen showing only your home-WiFi address with nothing said about why. The link needs a small

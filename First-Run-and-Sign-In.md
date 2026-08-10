@@ -103,7 +103,7 @@ A sensible first pass:
    every time it acts on: logs, the mow calendar, schedules, night lights and automatic updates.
 2. **[Settings](Settings-Tab)** → turn on the **[safety guards](Safety-Guards-and-Auto-Recovery)**
    you want. This is the feature most people install the toolkit for.
-3. **[Overview](Overview-Tab)** → open **Cutting parameters** and check your
+3. **[Overview](Overview-Tab)** → open **Mowing settings** and check your
    **[cutting settings](Cutting-Settings-Explained)**.
 4. **[Calendar](Calendar-and-Scheduling)** → set up a schedule.
 5. **[Remote Access and Your Phone](Remote-Access-and-Phone)** → scan the QR and add it to

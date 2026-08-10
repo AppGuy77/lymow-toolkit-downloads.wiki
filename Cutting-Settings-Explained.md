@@ -1,11 +1,17 @@
 # Cutting Settings Explained
 
-Open **Cutting parameters** from the map on the **[Overview tab](Overview-Tab)**. Everything is
+Open **Mowing settings** from the map on the **[Overview tab](Overview-Tab)**. Everything is
 sliders (easy on a phone), with a **live cut-angle preview** drawing the mowing stripes on your
 zones as you drag.
 
-One **Save all settings** button saves **both** groups below together, and your choices are
-**remembered** — they don't bounce back to old values, and they survive a fresh browser.
+One **Save all settings** button saves the whole panel, and your choices are **remembered** —
+they don't bounce back to old values, and they survive a fresh browser.
+
+> **Nothing here changes a mow that is already running.** *(v1.47.1)* The mower stores these
+> settings and uses them from the **next** mow — that is how the machine works, not a Toolkit
+> limitation. To try a different setting on grass you are cutting now: stop the mow, save, and
+> start it again. Earlier versions had an **Apply to mower** button that implied otherwise; it has
+> been removed, along with the split into "live" and "map" settings.
 
 ---
 
@@ -28,36 +34,29 @@ haven't customized follow your global settings and change with them. **Map confi
 
 ---
 
-## Group 1 — Live settings ✅ *(apply instantly, even mid-mow)*
+## The cut settings ✅
 
-These are real mower settings, so the official Lymow app sees them too.
+These are real mower settings, so the official Lymow app sees them too. All of them are used from
+your next mow.
 
 | Setting | Notes |
 |---|---|
-| **Cut height** | The deck height. Changes apply immediately, even while mowing. |
-| **Mowing speed** | How fast it drives while cutting. Applied at the **start of a mow** — see the note below. |
-| **Blade speed** | **Eco · Standard · Power · Turbo** — see below. |
-| **Channel-crossing height** | Deck height used while traveling through a channel. |
-| **Channel obstacle mode** | Obstacle behavior in channels; default **Smart**. |
+| **Cut height** | The deck height. |
+| **Mowing speed** | How fast it drives while cutting. |
+| **Path spacing** | **25 / 30 / 35 cm** — the values the mower accepts. |
+| **Blade speed** | **Eco · Standard · Power · Turbo**, shown as four buttons with your setting highlighted *(v1.47.1)* — see below. |
 
-The **channel-travel settings** (obstacle detection, deck height, wheel-lift) are saved by the
-toolkit and **re-applied at every mow start**, so they can't quietly revert to the mower's
-defaults.
-
-> **About mowing speed:** there is no cloud command that changes drive speed *during* a mow —
-> in the official app that's a Bluetooth-only control. So mowing speed takes effect at the
-> **start** of each mow. The toolkit doesn't show a live slider that would do nothing.
+**Channel travel** sits at the bottom of the panel under its own heading: **channel deck height**,
+**channel obstacle detection** (default **Smart**) and **raise the omni-wheels**. These configure
+the channels themselves, so they are machine-wide — they apply whether or not you have zones
+selected. They are saved by the toolkit and **re-applied at every mow start**, so they can't
+quietly revert to the mower's defaults.
 
 ### Blade speed is a level, not an RPM
 
-The mower accepts **four blade levels**:
-
-| Level | |
-|---|---|
-| 1 | **Eco** |
-| 2 | **Standard** |
-| 3 | **Power** |
-| 4 | **Turbo** |
+The mower accepts **four blade levels** — **Eco**, **Standard**, **Power** and **Turbo**. Since
+v1.47.1 they are four buttons across the panel with the one you are set to highlighted, so you can
+see your blade speed without opening anything.
 
 The toolkit shows the names only, on purpose. Earlier versions offered an RPM number (3000–6000),
 which the mower clamped to its maximum — meaning the blade ran at **Turbo all the time**
@@ -70,12 +69,11 @@ the matching level.
 ### Per-zone blade speed ✅
 
 You can set a blade level **per zone**, and it is stored on the mower with that zone's other
-settings. The toolkit also switches the level live as the mower enters a zone, so a level you
-change mid-mow takes effect straight away.
+settings, ready for the next mow of that zone.
 
 ---
 
-## Group 2 — Map settings ✅ *(saved into the map when no zones are selected)*
+## The map settings ✅ *(saved into the map when no zones are selected)*
 
 These are written into the map itself, the same careful way the official app does it:
 
@@ -133,6 +131,13 @@ the transparency down to see the first sweep through the second and compare them
 Both colors stay on the map after the mow — through a completed mow, a cancelled one, and a return
 to the dock. Starting a new mow clears the paint **only for the zones that mow will actually cut**;
 everything else stays as you left it. The 🗑️ button still clears everything for that mower.
+
+> **Fixed in v1.47.1:** on v1.47.0 this color could appear on a mow that was **not** a cross-cut —
+> the map painted green as the mower cut, then recolored part of it orange behind the machine. It
+> was treating an ordinary pass boundary (interior to perimeter laps, or moving on to the next
+> zone) as the start of a crossing sweep. The crossing color is now only used where the zone is
+> actually set to cross-cut. If you have orange from this, it clears itself when you update — your
+> coverage is not affected.
 
 ---
 
