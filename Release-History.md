@@ -35,6 +35,21 @@ Home Assistant users don't download anything by hand — the
 
 Highlights by version. The **release page for each version** has the full detail.
 
+### v1.48.1 — Set the route home, and two settings that never applied
+**Return to dock path** is now in Settings -> Mowing options: **Direct Route** straight back across
+the lawn, or **Follow Perimeter** round the zone edge. The same setting the official app has; the
+Toolkit always respected it, there was just no way to change it here.
+
+**Two settings you already had were never actually applying.** **Mow in rain -> Off** and the
+**Charging Handbrake** are both sent to the mower as a value of zero, and zeros were being dropped on
+the way — so the mower kept whatever it had and the choice did nothing. Fixed, and read back off the
+mower to confirm. **"Charging lock" is now "Charging Handbrake"**, simply On or Off: it locks the
+wheels while charging so the mower cannot roll off the dock. The **Mowing options dropdowns** show
+your mower's real setting instead of "Select...".
+
+**Fullscreen map buttons** no longer overlap: the X Exit button was covering the camera button, and
+reset view was missing from fullscreen entirely.
+
 ### v1.47.1 — One settings panel, and no false cross-cut color
 **A mow without a cross-cut no longer turns orange.** The cross-cut color added in v1.47.0 could
 appear on an ordinary mow — the map painted green as the mower cut, then recolored part of it

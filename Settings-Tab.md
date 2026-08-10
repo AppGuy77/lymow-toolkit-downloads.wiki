@@ -123,18 +123,28 @@ official app sees it too.
 **Imperial or Metric** for everything displayed — precision in yards vs meters, area, cut
 height, and so on.
 
-## 🌧️ Mow in rain ✅
+## ⚙️ Mowing options ✅
 
-Whether the mower will mow in the rain. When it's off and rain is detected, the mower returns
-to the dock and you get a notification — and a schedule that fires during rain won't start a
-mow.
+Three real mower settings, each showing **what your mower is currently set to** so you can compare
+them against the official app.
 
-**Charging lock** sits beside it: Enabled means the mower returns to the dock and stays parked there
-when it isn't mowing; Disabled means it won't auto-park.
+| Setting | What it does |
+|---|---|
+| **Mow in rain** | Whether the mower will mow in the rain. When it's off and rain is detected, the mower returns to the dock and you get a notification — and a schedule that fires during rain won't start a mow. |
+| **Charging Handbrake** | A parking brake for the dock: **On** locks the mower's wheels while it is charging so it cannot roll or be pushed off the charging contacts. **Off** leaves them free. *(Called "Charging lock" before v1.48.1.)* |
+| **Return to dock path** | The route home. **Direct Route** drives straight back across the lawn; **Follow Perimeter** goes round the zone edge instead — longer, but it keeps to the border. *(New in v1.48.1.)* |
 
-Both are stored **on the mower**, so they apply to scheduled mows too. From v1.46.2 both show **what
-the mower is currently set to** rather than "Select…", so you can compare them against the official
-app — and when you change one, the Toolkit checks the mower kept it before reporting it saved.
+All three are stored **on the mower**, so they apply to scheduled mows and to mows started from the
+official app too. When you change one, the Toolkit reads it back off the mower and only reports it
+saved once the mower confirms it.
+
+> **Fixed in v1.48.1:** any of these settings whose value is a "zero" — **Mow in rain → Off**, the
+> **Charging Handbrake**, and **Follow Perimeter** — was being dropped on the way to the mower, which
+> then kept whatever it already had. Choosing them appeared to work and changed nothing. They apply
+> properly now.
+
+The dropdowns no longer show "Select…" — each starts on your mower's real setting. Until the mower
+has reported one, the control waits rather than showing a value it hasn't confirmed.
 
 ## 📱 Phone and remote access 🧰
 
