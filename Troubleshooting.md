@@ -189,6 +189,10 @@ account). If it's still clearly wrong, that's worth
 - **Green everywhere except a few patches inside a zone?** Those patches are correct — the mower
   reports the bits it had to skip (obstacles, ground it couldn't reach), and the Toolkit shows
   them instead of pretending the zone is solid.
+- **A finished zone now shows gaps where it used to go solid green?** That is deliberate, from
+  **v1.48.2**. Finishing a zone used to fill its entire shape in, which painted over ground the
+  mower never actually reached. The map now shows only what the mower reported cutting, so a
+  finished zone can look patchy — and where it does, the lawn is patchy too.
 - It shows the **current mow session** and **wipes automatically when a new mow starts** —
   from the toolkit, the official app, or a schedule.
 - The **🗑️ button** erases it permanently until you mow again; that erase survives restarts.
@@ -226,6 +230,31 @@ is actually running — guards only work while it is.
 
 Fixed in v1.41. Leaving manual control used to cancel the mow and discard its progress. It now
 **pauses** the mow instead, so you press **Resume** and it carries on.
+
+## 🔒 "Update check failed — certificate verify failed"
+
+Fixed in **v1.48.2**. If you are on an earlier version you will need to update by hand once (grab
+the installer from the [latest release](https://github.com/AppGuy77/lymow-toolkit-downloads/releases/latest));
+after that, in-app updates work normally.
+
+The Toolkit could sign in, show your mower and run perfectly, yet fail to check for or install
+updates with a certificate error — and its own message unhelpfully suggested an antivirus or proxy
+was to blame. Usually neither was. Different parts of the Toolkit checked internet certificates
+against different lists, and the part handling updates used one that is empty on some installs.
+Every connection now uses the same verified list, **added to whatever your computer already
+trusts**, so nothing that worked before stops working.
+
+If your workplace or antivirus genuinely does inspect secure connections, its certificate is in
+nobody's standard list. Save that certificate to a file and set **`LYMOW_CA_BUNDLE`** to its path:
+
+- **Windows:** `setx /M LYMOW_CA_BUNDLE "C:\ProgramData\Lymow\corporate-root.pem"` then restart
+  the Lymow service.
+- **Linux/macOS:** add `LYMOW_CA_BUNDLE=/path/to/root.pem` to the service environment and restart it.
+- **Docker:** `-e LYMOW_CA_BUNDLE=/data/root.pem` with the file inside your mounted `./data`.
+
+If the file cannot be read, the Toolkit says so rather than quietly ignoring it.
+
+---
 
 ## ⚙️ A setting won't stick
 

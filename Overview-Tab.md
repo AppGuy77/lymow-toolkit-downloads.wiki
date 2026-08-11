@@ -46,6 +46,15 @@ Your real RTK zones, drawn over satellite or street imagery.
 
 ### Map overlays
 
+### The mower selector
+
+The dropdown at the top chooses which mower the Toolkit is controlling — every tab follows it. The
+word after the name is that mower's reachability. Since **v1.48.2** it is re-checked as you use the
+Toolkit, and while you are connected it comes from data actually arriving from that mower; before
+that it was read once at startup and never again, so a mower that was asleep at that moment could
+read **(offline)** for as long as the Toolkit ran, with its live data on the screen. If the state
+cannot be confirmed, the name is shown on its own rather than a word that cannot be stood behind.
+
 A row of toggles controls what's painted on top. Each one remembers whether you left it on.
 
 | Overlay | What it shows |
@@ -71,8 +80,11 @@ This is the one that shows you **missed strips and overlap**.
   waiting for the mow to end.
 - Only where the mower really mows (inside your zones), **blue** where it's traveling through a
   channel, and **never** inside no-go areas or across open ground.
-- **Finished zones fill in solid** the moment the mower says it has finished them — zone by zone
-  while the mow is still running, and for mows you weren't watching.
+- **The paint shows only what your mower reported cutting.** Up to v1.48.1 a zone was filled in
+  solid the moment the mower said it had finished it — which covered ground the mower never reached:
+  around obstacles, strips it skipped, corners it could not get into. Since **v1.48.2** that
+  whole-zone fill is gone, so a finished zone can show real gaps. That is deliberate: a gap on the
+  map is a gap on the lawn. It applies to ordinary and cross-cut mows alike.
 - It shows the **current mow session**, and survives pauses and mid-mow recharges.
 - **Since v1.47 a new mow clears the paint only for the zones that mow will actually cut** —
   whether it came from the Toolkit, the official app, or a schedule. Mow the front and the back

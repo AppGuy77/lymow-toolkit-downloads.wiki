@@ -72,6 +72,11 @@ For tracking down LoRa radio or GPS navigation problems.
 - A live **bits-per-second** and **precision** readout in the header.
 - An optional **recorder** that logs GPS and LoRa data together, **one row per heartbeat**. It
   keeps recording **with no browser open**.
+- Since **v1.48.2**, while recording is on the Toolkit asks the mower **about every 2 seconds**
+  instead of the usual 30 with nobody watching — as fast as the mower will answer. That matters:
+  before, the log showed how often *the Toolkit* was asking rather than how often *your mower* was
+  reporting, so a mower reporting quickly looked identical to one reporting slowly. **It uses
+  noticeably more data while it is switched on — turn it off when you have finished capturing.**
 - Sort it, filter by GPS or LoRa, **📋 copy** it, or **export to CSV or TXT** — the download matches
   whichever tab you're on.
 - Every row starts with **Mower** — which machine produced it, so logs from several machines stay

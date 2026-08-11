@@ -35,6 +35,27 @@ Home Assistant users don't download anything by hand — the
 
 Highlights by version. The **release page for each version** has the full detail.
 
+### v1.48.2 — The map paints only what your mower actually cut
+**Finishing a zone used to paint the whole zone green.** That covered ground the mower never
+reached — around obstacles, strips it skipped, corners it could not get into. The map now shows only
+what the mower reported cutting, so a finished zone can show real gaps, on ordinary and cross-cut
+mows alike. Expect a finished zone to look less uniformly green than it did; where it looks patchy,
+the lawn is patchy.
+
+**A mower could show as "(offline)" while it was running.** The word beside the name was read once
+at startup and never re-checked, so a mower asleep at that moment stayed labeled offline for as long
+as the Toolkit ran — with its live data on screen. It is re-checked as you use it now, and comes
+from the mower's own data while you are connected.
+
+**"Update check failed — certificate verify failed" is fixed.** On some machines the Toolkit ran
+perfectly but could not check for or install updates, with an error that looked like an antivirus or
+network problem and usually was not. Every connection now uses the same verified certificate list,
+added to what your computer already trusts. Genuinely behind an inspecting proxy? See
+**[Troubleshooting](Troubleshooting)** for `LYMOW_CA_BUNDLE`.
+
+**RTK logs record about every 2 seconds instead of every 30**, so the log shows how often your mower
+is really reporting rather than how often the Toolkit was asking. Uses more data while recording.
+
 ### v1.48.1 — Set the route home, and two settings that never applied
 **Return to dock path** is now in Settings -> Mowing options: **Direct Route** straight back across
 the lawn, or **Follow Perimeter** round the zone edge. The same setting the official app has; the
