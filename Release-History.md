@@ -35,6 +35,18 @@ Home Assistant users don't download anything by hand — the
 
 Highlights by version. The **release page for each version** has the full detail.
 
+### v1.49.1 — The map stops showing you an old one
+
+Three fixes on top of v1.49.0. When your mower's own map had not arrived, the Toolkit could fall
+back to a **backup you saved months ago** and draw it as though it were current, with no date on it.
+Backups are for restoring, not displaying, so they are no longer drawn at all — and when there is no
+map to show, the Toolkit says **why**: asleep, reconnecting, another app holding your account's
+connection, or an expired sign-in.
+
+A mower parked at its map's origin point could also show no mower icon at all; its position is now
+read from every source available. And **Stay signed in** could forget your password by itself, about
+one time in thirty — fixed, and worth re-ticking the box if it happened to you.
+
 ### v1.49.0 — Stay signed in, and a battery log that knows a mow from a nap
 
 Your Lymow sign-in expires about once a month, and until now the Toolkit had no way to say so — it

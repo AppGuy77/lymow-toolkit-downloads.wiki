@@ -4,6 +4,19 @@ Start here. Most problems fall into one of these buckets.
 
 ---
 
+## The map looks wrong, or my mower is missing from it
+
+**Before v1.49.1**, if your mower's own map had not arrived yet, the Toolkit could draw a **backup
+you saved earlier** — sometimes months old — with nothing to mark it as such. It no longer does:
+backups are only used for restoring. If the map cannot be shown, the Toolkit now tells you why
+(asleep, reconnecting, another app holding your account's cloud connection, or an expired sign-in),
+and when it shows the copy from your Lymow account it says how old that copy is.
+
+**A missing mower icon** on an otherwise correct map was a separate fault, also fixed in v1.49.1: a
+mower parked at its map's origin point reported its position in a way the map discarded. If the icon
+is still absent after updating, the map will now say that no position has been reported — some
+mowers only report one while mowing.
+
 ## "Refresh Token has expired" / the Toolkit looks connected but nothing works
 
 Your Lymow sign-in ran out. Lymow's cloud gives every sign-in a lifetime of about a month and
