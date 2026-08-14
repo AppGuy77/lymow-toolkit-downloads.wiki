@@ -35,6 +35,19 @@ Home Assistant users don't download anything by hand — the
 
 Highlights by version. The **release page for each version** has the full detail.
 
+### v1.49.0 — Stay signed in, and a battery log that knows a mow from a nap
+
+Your Lymow sign-in expires about once a month, and until now the Toolkit had no way to say so — it
+looked connected while nothing worked, and the only cure anyone found was Log out and back in. It
+now says **"Your token has expired, please re-login."** and shows the sign-in screen itself, with
+your email and region filled in. **Stay signed in** is new: tick it and the Toolkit signs itself
+back in from then on, with a plain statement of what protects your password on that machine.
+
+The fullscreen camera stops covering the picture: Exit can no longer sit on the Eco button, the
+controls tuck into the black bars, and they fade while you drive. The battery log now separates
+**mowing** from **recharging** from **sitting on the dock** — each mow shows what it cost per hour
+and how much lawn that cut, and each recharge is one line instead of dozens.
+
 ### v1.48.2 — The map paints only what your mower actually cut
 **Finishing a zone used to paint the whole zone green.** That covered ground the mower never
 reached — around obstacles, strips it skipped, corners it could not get into. The map now shows only

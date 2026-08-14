@@ -4,6 +4,22 @@ Start here. Most problems fall into one of these buckets.
 
 ---
 
+## "Refresh Token has expired" / the Toolkit looks connected but nothing works
+
+Your Lymow sign-in ran out. Lymow's cloud gives every sign-in a lifetime of about a month and
+nothing here can extend it.
+
+**From v1.49** the Toolkit says so and shows the sign-in screen by itself, with your email and
+region filled in — sign in and you are done. Tick **Stay signed in** while you are there and it
+will not ask again ([how that is protected](First-Run-and-Sign-In)).
+
+**On v1.48.2 and earlier** it had no way to tell you: the mower list failed, buttons did nothing,
+and the fix was **Log out** (top right) and sign back in — the one action that cleared the saved
+sign-in.
+
+Nothing on the mower is affected, and your saved away-from-home link keeps working, so you can sign
+in from wherever you are.
+
 ## 🌐 I can't open the dashboard at all
 
 **1. Is it actually running?**

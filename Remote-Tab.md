@@ -110,6 +110,20 @@ Driving by hand no longer means leaving the picture. In this tab's fullscreen vi
 **Off** stops the blades and steps out of remote control — the camera keeps streaming and the
 joystick stays live, so moving it puts you straight back in.
 
+### Getting the controls out of the way *(v1.49)*
+
+After a few seconds without a touch, the map switches and the Drive/Deck bar **fade out**, so you see
+nothing but the camera. **Using the joystick clears them immediately** — that is when you most need to
+see where you are going. A tap on the picture brings them straight back, and **Keep controls visible**
+(with the map switches) turns the fading off for good.
+
+The **blade buttons, Exit and the live status line never fade.** A stop control on a machine with
+spinning blades stays where you can reach it.
+
+Where the video does not fill the screen, the map switches sit in the black bar beside it rather than
+over the grass, and the Drive/Deck bar sits at the very bottom edge, where the mower's own deck
+already blocks the view.
+
 **Max drive speed** lives with the other mower settings, and is the speed the mower drives at when
 you push the joystick. It is not the mowing speed — that is set per zone in
 **[Cutting Settings](Cutting-Settings-Explained)**.

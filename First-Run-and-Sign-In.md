@@ -72,6 +72,30 @@ depends on where you're sitting:
     phone. Have your Google password ready to type once.
   - Everything else finishes on its own — nothing to copy or paste.
 
+### Stay signed in *(v1.49)*
+
+Your Lymow sign-in has a lifetime set by Lymow's own cloud — about a month — and nothing in the
+Toolkit can extend it. When it runs out the Toolkit says **"Your token has expired, please
+re-login."** and shows this screen again, with your email and region already filled in. Your mower,
+its map, your zones and every setting are untouched, and your saved away-from-home link keeps
+working, so you can sign in from wherever you are.
+
+To stop it happening at all, tick **Stay signed in** before you sign in. The Toolkit then signs
+itself back in from then on. It saves your Lymow password on that computer to do that, so it asks
+you to confirm first and tells you what protects it there:
+
+- **Windows and macOS** hand it to the operating system's own protection.
+- **Everything else, including every Raspberry Pi**, ties it to that machine's hardware — a copied
+  SD card, a copied folder or a backup opens nothing on another machine.
+
+It is off by default. Untick it the next time you sign in, or use **Log out**, to remove the saved
+password. **Google accounts cannot use it** — there is no password to save, so Google asks again
+about once a month.
+
+Whatever anyone with full access to that computer can read, they can read while it is running; that
+is true of any app that signs itself in, including the official Lymow app. What this stops is a copy
+of your files being useful somewhere else.
+
 Platform specifics are in each install guide: **[Windows](Install-Windows)** ·
 **[macOS](Install-macOS)** · **[Linux](Install-Linux)** · **[Docker](Install-Docker)** ·
 **[Home Assistant](Install-Home-Assistant)**.

@@ -23,22 +23,42 @@ Your completed mows and the running totals: area cut, time spent, mows completed
 
 Hover the **?** next to any value for a plain-English explanation of what it means.
 
-## 🔋 Battery & charging *(v1.46)*
+## 🔋 Battery & charging *(v1.46, rebuilt in v1.49)*
 
-A docked Lymow does not charge to full and stop. It drifts down a few percent, tops itself back up,
-and repeats — often dozens of times a day. Each reconnection is a chance for a charging fault, and
-none of that used to be visible anywhere.
+A battery does three different things, and until v1.49 this log could only see one of them. It knew
+whether the mower was charging, so **everything else was recorded as sitting on the dock** — including
+finished mows. A run that used 63% of the battery over two hours appeared as *"On the dock, not
+charging — 99% → 36%"*, and it dragged the parked-drain figure along with it.
 
-This log records every time the mower **connected to or left the charger**: how much charge it
-gained, how long that took, and how fast it **drains while parked**. Any fault the mower reported at
-that moment is shown on the row — which is what turns *"error 51 again"* into *"error 51 after it had
-been charging for forty minutes"*.
+Mowing, recharging and sitting on the dock are now three separate things.
+
+**Mowing** — one trip away from the dock, from leaving it to coming back, including the drive home
+and any remote driving. It shows what that trip cost: battery used per hour, and **how much lawn that
+bought**, in your own units. That last number is the one to watch over a season — lawn cut per percent
+of battery falling off is how blunt blades, thick growth or an aging pack show up before they surprise
+you.
+
+**Recharge** — one refill, from the percentage the mower docked at up to full, on a single line. A
+docked Lymow does not charge to full and stop: it drifts down a few percent, tops itself back up, and
+repeats, often dozens of times a day. A real refill is spread across many of those cycles, so they are
+put back together — gaps included, because that time is part of how long it took. A small top-up on an
+already-full pack is not counted as a recharge.
+
+**On the dock** — the slow drain while parked, measured only from time genuinely spent parked.
+
+Under those, the full connect-and-disconnect history is kept exactly as before, because that is what
+makes a charging fault readable: any fault the mower reported at that moment is shown on its row,
+which turns *"error 51 again"* into *"error 51 after it had been charging for forty minutes"*.
 
 It opens with a plain-English summary of the last day, for example:
 
-> It connected to the charger 38 times, gaining about 4% each time over roughly 8 minutes. Between
-> charges it loses about 8% an hour sitting on the dock. A fault was reported twice while charging:
+> Mowing used about 27% of the battery an hour over 2 runs. Recharging took about 1.2 hours to put
+> back 63%. Parked on the dock it loses about 3% an hour. A fault was reported twice while charging:
 > Charging not detected.
+
+Rows recorded **before v1.49** are left as they are and counted toward neither figure — they cannot
+say which of the two they were, and guessing would put mowing back into the dock number. Turning
+**Record charging** off and on again starts a clean log.
 
 One row per **change** of charging state, never one per reading, so a mower parked for a week does not
 fill the file. Recording is on by default: it reads data the mower is already sending, so it adds no
