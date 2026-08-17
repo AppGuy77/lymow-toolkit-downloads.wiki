@@ -47,7 +47,25 @@ Click **Start**, then **Open Web UI**, and sign in with your Lymow account.
 inside the dashboard (the app bundles Chromium for this), you sign in to Google there, and
 it finishes on its own. No copy/paste. Then see **[First Run and Sign-In](First-Run-and-Sign-In)**.
 
+> **On a low-powered Home Assistant system** (an older Raspberry Pi, a small VM), the Google sign-in
+> can be **slow or difficult** — it runs a real browser on the box, and limited memory or a slow disk
+> can make it struggle. A computer, a Mac, or a faster machine handles it easily. If Google sign-in
+> won't come up on a small box, **sign in with your email and password** instead — it needs none of
+> that browser.
+
+> **First-time setup after updating to v1.50.0** (the release that added the sidebar panel): if the
+> panel or your mower entities look wrong straight after the update, open the Toolkit's **Home
+> Assistant** setup, choose **Clear Data**, then **Set up Home Assistant** again — and **repeat this a
+> couple of times if needed** until it comes up clean. This is a one-time settling after the ingress
+> change, not a fault with your mower.
+
 ## Notes worth knowing
+
+- **Two ways in, both live.** From **v1.50.0** the Toolkit appears in Home Assistant's sidebar
+  (ingress): click it and it opens inside HA, using your Home Assistant login — no port, no second
+  password, and it works through Nabu Casa remote access. The direct address below keeps working
+  exactly as before, and you still need it for two things: the MJPEG camera entity, and the phone
+  QR link (a phone scanning that is not inside Home Assistant).
 
 - **Port 8787.** The app runs on the Home Assistant host's own network, so anything on your
   LAN can reach `http://<home-assistant-ip>:8787` directly — which is what makes phone access

@@ -35,6 +35,20 @@ Home Assistant users don't download anything by hand — the
 
 Highlights by version. The **release page for each version** has the full detail.
 
+### v1.50.0 — Runs inside Home Assistant
+
+The Toolkit now installs as a **Home Assistant sidebar panel** (open it from Home Assistant itself,
+with Home Assistant's own login, works through Nabu Casa remote), and every mower on your account is
+published for automations. New: an optional **keep-your-stripes** setting so canceling a mow no
+longer turns the zones it already cut red, and a **Resume mowing** button that sends a mower back out
+even after it has started for the dock. Fixed: with more than one mower, switching to another could
+leave it stuck on "Connected — idle" (it now goes live with its own map); the sign-in screen's phone
+QR (centered, a real away-from-home link instead of just your local address, and Save-to-Home only
+for the permanent link); logging out could leave you signed in; and an in-app update on Windows could
+fail. **Home Assistant note:** after updating you may need to run **Clear Data → Set up Home
+Assistant** a couple of times until it settles, the automations integration needs a **Long-Lived
+Access Token**, and on a low-powered HA box Google sign-in can be slow — use email + password there.
+
 ### v1.49.1 — The map stops showing you an old one
 
 Three fixes on top of v1.49.0. When your mower's own map had not arrived, the Toolkit could fall
