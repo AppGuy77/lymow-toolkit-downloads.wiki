@@ -35,6 +35,12 @@ Home Assistant users don't download anything by hand — the
 
 Highlights by version. The **release page for each version** has the full detail.
 
+### v1.50.1 — Map icons come back in Home Assistant
+
+Fixed: when the Toolkit runs as a **Home Assistant** panel, the mower, dock, and RTK station icons
+were blank on the map — they now show. The same fix also restores the **Download maps** button inside
+Home Assistant. Only the Home Assistant panel was affected; every other install already showed them.
+
 ### v1.50.0 — Runs inside Home Assistant
 
 The Toolkit now installs as a **Home Assistant sidebar panel** (open it from Home Assistant itself,
