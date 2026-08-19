@@ -138,8 +138,8 @@ tell the difference between a real problem and a quiet one.
    spinning forever. A feed that drops mid-stream says **"connection lost"**.
 5. **On macOS or Linux, before v1.44.0, the Wi-Fi camera never worked at all.** A component it
    needs (ffmpeg) was not installed, so it silently fell back to **4G — cellular data**, on every
-   session. Updating to v1.44.0 or newer fixes it; the installer now installs ffmpeg for you and
-   tells you if it cannot.
+   session. Updating fixes it — and from v1.50.2 ffmpeg is not used at all: the Wi-Fi camera runs on
+   a much smaller helper (go2rtc) that the installer sets up for you, telling you if it cannot.
 6. **On macOS, install with `sudo`.** Without it the Toolkit runs as an ordinary background app,
    and macOS blocks those from reaching devices on your own network — the camera fails with
    **"No route to host"** even though the mower is reachable. See

@@ -64,8 +64,9 @@ it finishes on its own. No copy/paste. Then see **[First Run and Sign-In](First-
 - **Two ways in, both live.** From **v1.50.0** the Toolkit appears in Home Assistant's sidebar
   (ingress): click it and it opens inside HA, using your Home Assistant login — no port, no second
   password, and it works through Nabu Casa remote access. The direct address below keeps working
-  exactly as before, and you still need it for two things: the MJPEG camera entity, and the phone
-  QR link (a phone scanning that is not inside Home Assistant).
+  exactly as before, and you still need it for one thing: the phone QR link (a phone scanning that
+  is not inside Home Assistant). The old separate camera entity is retired from v1.50.2 — the live
+  camera lives in the Toolkit panel, and updating removes the old entity for you.
 
 - **Port 8787.** The app runs on the Home Assistant host's own network, so anything on your
   LAN can reach `http://<home-assistant-ip>:8787` directly — which is what makes phone access
@@ -75,7 +76,7 @@ it finishes on its own. No copy/paste. Then see **[First Run and Sign-In](First-
 - **Your data persists.** Login, settings, and map backups live in the app's persistent
   data folder and survive every update and rebuild.
 - **Want entities too?** This app is the Toolkit dashboard. The Toolkit can *also* publish your
-  mower into Home Assistant as a device with around 70 entities, buttons and a camera, and build
+  mower into Home Assistant as a device with around 70 entities and buttons, and build
   you a dashboard for it — see **[Your Mower in Home Assistant](Home-Assistant-Entities)**. That
   works whether the Toolkit runs as this app or on any other machine.
   **[d3dfantasy99/Lymow-HA](https://github.com/d3dfantasy99/Lymow-HA)** is another route to

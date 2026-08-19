@@ -107,6 +107,11 @@ Driving by hand no longer means leaving the picture. In this tab's fullscreen vi
 - **Drive speed** and **cut height** along the bottom. Drive speed applies instantly (nothing is
   sent to the mower until you actually steer); cut height is sent when you let go of the slider.
 
+From **v1.50.2** the cut height slider **follows the mower's state** — it shows the mow, channel or
+docked height the mower is actually using, and is set on the mower when the remote camera starts. An
+optional **Remember my Remote settings** switch uses the height you last applied here instead. The
+deck is never moved while a mow is actively running.
+
 **Off** stops the blades and steps out of remote control — the camera keeps streaming and the
 joystick stays live, so moving it puts you straight back in.
 

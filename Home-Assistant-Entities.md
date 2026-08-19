@@ -23,8 +23,12 @@ Toolkit works them out from its position against your map. **In dock channel** t
 clean garage-door trigger, far better than guessing from status alone.
 
 Turning **control** on (off by default) adds: Dock, Dock & cancel task, Cancel task, Clear error,
-Self-check, a WiFi/4G switch, a Lights switch, a Camera switch, a Cut height control and drive
+Self-check, a WiFi/4G switch, a Lights switch, a Cut height control and drive
 buttons. **Factory reset is never exposed.**
+
+> From v1.50.2 there is no separate camera entity or Camera switch — the live camera lives in the
+> dashboard's remote-control card (the Toolkit's own Remote tab, embedded below). If you had the old
+> camera entity, updating removes it for you.
 
 ---
 
@@ -57,7 +61,6 @@ and it will:
 - **install and start the Mosquitto broker** and create its login — you do not need step "You need
   an MQTT broker" above at all
 - add the **MQTT integration** to Home Assistant
-- create the **live camera**
 - file the mower under a **Lawn** area
 - build the mower a **dashboard**
 
@@ -76,7 +79,7 @@ the Toolkit tries both and keeps whichever answers.
 
 Press the button again whenever you like. It **updates** what is already there rather than making
 copies, so it is safe to re-run after an upgrade — and if you have several mowers, each one gets
-its own camera and its own dashboard, named after the mower.
+its own dashboard, named after the mower.
 
 ---
 
@@ -100,7 +103,7 @@ reverse proxy, Nabu Casa), the remote-control card uses your **away-from-home li
 `https`. The Toolkit works this out for itself by asking Home Assistant how it is reached.
 
 If **Away access** is switched off there is no `https` address to use, so the card is left out
-and the setup report tells you why. Everything else — sensors, buttons, camera, cut height —
+and the setup report tells you why. Everything else — sensors, buttons, cut height —
 carries on working. Turn Away access back on and the card returns by itself.
 
 ---
@@ -108,12 +111,12 @@ carries on working. Turn Away access back on and the card returns by itself.
 ## Starting over — Clear Data
 
 Beside Setup is **Clear Data**. It removes everything the Toolkit put into Home Assistant — the MQTT
-integration, this mower's camera and dashboard, the Lawn area, the login it created and the
+integration, this mower's dashboard (and its old camera entity, if you still have one), the Lawn area, the login it created and the
 Mosquitto add-on — then clears the broker settings, address and token saved on your machine. It asks
 first and lists exactly what it will remove.
 
 Your mower, its maps and its history are never touched, and nothing else in Home Assistant is
-touched. Connect the mower before using it if you want the camera and dashboard removed too — those
+touched. Connect the mower before using it if you want the dashboard removed too — those
 are named after a specific mower, so it can only find them when one is connected.
 
 ## Trouble?

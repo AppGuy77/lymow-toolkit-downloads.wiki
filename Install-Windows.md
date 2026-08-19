@@ -37,7 +37,7 @@ Here's what it actually does:
 | Firewall | An inbound rule for **TCP 8787**, so phones and other PCs on your Wi-Fi can reach it |
 | Shortcuts | Desktop + Start Menu: **Lymow Toolkit** (opens the dashboard), **Lymow Tray** |
 
-It bundles its own Python, `ffmpeg`, and `cloudflared` — you don't install anything else.
+It bundles its own Python, `go2rtc` (the live camera), and `cloudflared` — you don't install anything else.
 
 ## 3. Open it
 

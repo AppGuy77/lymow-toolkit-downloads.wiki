@@ -35,6 +35,25 @@ Home Assistant users don't download anything by hand — the
 
 Highlights by version. The **release page for each version** has the full detail.
 
+### v1.50.2 — A much faster camera, in a smaller download
+
+The live camera was reworked for latency: it is much more responsive on every platform, including
+inside Home Assistant, and the download is about **137 MB smaller** because the old video converter
+is gone. In Home Assistant, the old separate **camera entity** and **Camera switch** are retired —
+the live camera lives in the Toolkit panel, and updating removes the old entity for you.
+
+New: if an interrupted mow is still stored on the mower — the reason a mower can "start mowing on
+its own" with no command and no schedule — the Toolkit shows a **banner** and lets you cancel the
+stored job with one tap, confirmed by the mower. The event log now **names who sent every command**
+(you, a schedule, Home Assistant) and flags any mow the mower started by itself. The Remote tab's
+cut height now follows the mower's state (mow / channel / docked height), with an optional
+**Remember my Remote settings** switch.
+
+Fixed: cross-cut mows should no longer paint the first pass in the cross-cut color; changing one
+zone setting should no longer mark every setting as a custom override; mowers stuck at "connected
+(idle)" should now go live on their own; and Home Assistant setup should no longer fail on large
+installs.
+
 ### v1.50.1 — Map icons come back in Home Assistant
 
 Fixed: when the Toolkit runs as a **Home Assistant** panel, the mower, dock, and RTK station icons

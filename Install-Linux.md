@@ -21,7 +21,7 @@ cd lymow-ubuntu
 sudo bash install.sh
 ```
 
-That's the whole install. It sets up a local Python environment, installs **ffmpeg** (needed for
+That's the whole install. It sets up a local Python environment, installs the small camera helper **go2rtc** (needed for
 the live Wi-Fi camera), installs the background service, opens the firewall, optionally fetches
 the remote-access helper, and then prints your **local link and a QR code**.
 

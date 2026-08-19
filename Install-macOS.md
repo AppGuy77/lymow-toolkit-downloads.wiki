@@ -45,7 +45,7 @@ reading those folders — even as root — so a Toolkit installed in one could n
 you when it moves. Afterwards the real install lives there, and the copy you unpacked can be
 deleted.
 
-The installer also downloads **ffmpeg** (needed for the live Wi-Fi camera) and a supported
+The installer also downloads the small camera helper **go2rtc** (needed for the live Wi-Fi camera) and a supported
 **Python** if your Mac doesn't have one. Nothing else is installed system-wide.
 
 ## 3. Open it
@@ -114,7 +114,7 @@ that means for camera data usage.
 
 ## Requirements
 
-Just macOS and an internet connection. The Toolkit needs **Python 3.10 or newer** and **ffmpeg**;
+Just macOS and an internet connection. The Toolkit needs **Python 3.10 or newer** and the camera helper **go2rtc**;
 `install.sh` finds them if you have them and downloads them if you don't — nothing is installed
 system-wide and you are never asked to go and fetch anything.
 
