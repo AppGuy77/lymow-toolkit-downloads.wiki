@@ -140,6 +140,18 @@ downloaded as a `.zip` from a desktop browser.
 
 ---
 
+### Why does my Wi-Fi camera always switch to 4G?
+
+Almost always your **router's multicast settings**. The Wi-Fi picture goes straight from your
+phone/PC to the mower, and the two find each other using multicast — so if the router blocks it,
+they never meet and the camera falls back to 4G (which goes through the cloud instead).
+
+Turn **both** of these ON: **multicast routing** (usually LAN → IPTV) and **IGMP Snooping**
+(usually Wireless → Professional). Turning IGMP Snooping off breaks the Wi-Fi camera.
+
+You can tell this is the cause when the **official Lymow app's Wi-Fi camera also fails** — it
+needs the same thing. Details and a known-good example: **[Troubleshooting](Troubleshooting)**.
+
 ## Privacy and security
 
 **Where do my credentials go?**

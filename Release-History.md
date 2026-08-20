@@ -35,6 +35,21 @@ Home Assistant users don't download anything by hand — the
 
 Highlights by version. The **release page for each version** has the full detail.
 
+### v1.50.3 — Zone settings that stick, and a cross-cut that shows its colors
+
+Saving a zone stored your settings correctly, but starting a mow could silently erase part of
+them off the mower — a zone set to mow at a specific angle would fall back to the global pattern.
+Mow-start writes now carry the zone's complete configuration, the event log shows exactly what
+was sent, and a read-back confirms what the mower kept. (If a zone has been mowing wrong: open
+its settings and press Save once after updating.)
+
+Cross-cut mows should now paint the crossing pass in its own color the moment the angle changes —
+small zones included — with the color split at the true boundary. Mowers that went silent after
+startup (stuck at "connected (idle)") now stay live, and mows scheduled in the Toolkit fire again
+— check your schedules, forgotten ones will now run. And if your Wi-Fi camera always falls back
+to 4G, the Toolkit now tells you the usual cause on screen: your router must allow multicast
+(multicast routing + IGMP Snooping both ON — see [Troubleshooting](Troubleshooting)).
+
 ### v1.50.2 — A much faster camera, in a smaller download
 
 The live camera was reworked for latency: it is much more responsive on every platform, including

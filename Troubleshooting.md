@@ -125,6 +125,15 @@ tell the difference between a real problem and a quiet one.
 
 ---
 
+## 🎯 A zone mows with the wrong pattern or settings
+
+Before v1.50.3, starting a mow could silently erase part of a zone's stored settings on the
+mower (the mower replaces a zone's settings wholesale, and the Toolkit wrote only a subset) — a
+custom-angle zone would mow the global pattern instead. v1.50.3 fixes the writes, but a zone
+that was already wiped stays wiped until it is written again: **open that zone's settings and
+press Save once**. The event log then shows "Zone settings sent" and "Zone settings confirmed on
+the mower" with everything the zone will actually use.
+
 ## 📷 The camera won't start
 
 1. **Is the mower awake?** A docked, sleeping mower can't power the camera. Wake it, and try
@@ -132,6 +141,36 @@ tell the difference between a real problem and a quiet one.
 2. **Wi-Fi vs 4G.** The free Wi-Fi camera path only works when the **toolkit is on the same
    network as the mower**. Installed elsewhere, the camera always uses **4G — cellular data**.
    The status line tells you which one you're on.
+
+2b. **YOUR ROUTER MUST ALLOW MULTICAST.** This is the single most common cause of "the Wi-Fi camera
+   never connects, it always falls back to 4G" — and it looks exactly like a broken camera, on the
+   Toolkit **and** on the official Lymow app. The Wi-Fi camera is a **direct link between your
+   phone/PC and the mower**, and the two find each other using **multicast** (mDNS). If your router
+   blocks or prunes multicast between wireless devices, they can never meet, so the picture never
+   starts. Check these on your router (names vary by brand):
+
+   | Setting | Set it to |
+   |---|---|
+   | **Enable multicast routing** (LAN → IPTV) | **Enable** |
+   | **IGMP Snooping** (Wireless → Professional) | **Enable** |
+   | Default IGMP version | IGMP v3 |
+   | Enable Fast Leave | Enable |
+
+   A working example (Asus/Asuswrt-Merlin): *multicast routing = Enable, IGMP Snooping = Enable,
+   IGMP v3, Fast Leave = Enable, UDP Proxy = 0*. **Turning IGMP Snooping OFF breaks the Wi-Fi
+   camera** — it must be ON, together with multicast routing.
+
+   Also make sure the mower and your phone/PC are on the **same network** — not a Guest or IoT
+   network, which most routers deliberately isolate from everything else.
+
+   Nothing is wrong with your mower or the Toolkit when this happens: **4G keeps working** because
+   it goes out through the cloud instead of across your own network.
+
+2c. **A WEAK Wi-Fi signal is a different problem.** If the Toolkit says *"Wi-Fi signal too weak for
+   video"* with a reading at or below **-75 dBm**, no router setting will help — the mower's own
+   Wi-Fi is too weak to carry a video stream from where it is standing. Move the mower closer, add
+   an access point / extender near the lawn, or use 4G for the camera. (Telemetry and commands are
+   tiny and survive a weak link long after video stops.)
 3. **Forcing it.** The **Camera link** control (Auto / Wi-Fi / 4G) lets you pick. If your
    mower only ever runs on cellular, set **4G**.
 4. **It retries once by itself** on 4G, then says plainly that it couldn't start rather than

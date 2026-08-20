@@ -42,6 +42,12 @@ The camera streams whether the mower is on your home **Wi-Fi** or out on **4G/ce
 
 ### If the camera won't start
 
+- **Wi-Fi camera always falls back to 4G? Check your router's multicast settings first.** The
+  Wi-Fi picture is a direct link between your phone/PC and the mower, and they find each other
+  using multicast. Turn ON **multicast routing** (LAN → IPTV) *and* **IGMP Snooping**
+  (Wireless → Professional). With either one off, the Wi-Fi camera can never connect — in the
+  Toolkit *or* the official Lymow app — while 4G keeps working. See
+  **[Troubleshooting](Troubleshooting)** for a known-good example.
 - The mower has to be **awake**. A camera that reports "starting…" and never arrives is most
   often a mower that's asleep or docked with the camera unpowered — wake it, and try with the
   mower off the dock.
