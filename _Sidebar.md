@@ -9,6 +9,7 @@
 - [Docker](Install-Docker)
 - [Home Assistant](Install-Home-Assistant)
 - [First Run and Sign-In](First-Run-and-Sign-In)
+- [Two-Factor Authentication](Two-Factor-Authentication)
 - [Updating](Updating)
 - [Uninstalling](Uninstalling)
 

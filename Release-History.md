@@ -35,6 +35,19 @@ Home Assistant users don't download anything by hand — the
 
 Highlights by version. The **release page for each version** has the full detail.
 
+### v1.51.0 — Two-Factor Authentication
+
+The Toolkit sign-in can now require a 6-digit code from any authenticator app on top of the
+password — optional, off by default, with QR enrollment, 8 one-time recovery codes, a
+"Remember this device for 30 days" option, and one-click sign-out of every remembered device.
+Enable it in Settings → Security, or right on the Create-a-password screen of a fresh install:
+**[the full guide](Two-Factor-Authentication)**.
+
+Also: the live camera now works away from home on iPhone and Android through your away link —
+fetched through the Toolkit with the mower on WiFi (no cellular data; the iPhone picture runs a
+few seconds behind live, which is how Apple's pipeline works) — every camera failure now says
+why on screen and in the event log, and a Home Assistant startup freeze is fixed.
+
 ### v1.50.3 — Zone settings that stick, and a cross-cut that shows its colors
 
 Saving a zone stored your settings correctly, but starting a mow could silently erase part of

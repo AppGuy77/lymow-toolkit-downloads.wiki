@@ -145,3 +145,8 @@ you leave `./lymow` running; with Docker and Home Assistant the container handle
 
 **[Troubleshooting](Troubleshooting)** covers can't-reach-the-page, wrong region, mower not
 listed, and the "another app is using this account" message.
+
+
+## Two-Factor Authentication at first run
+
+The **Create an app password** screen has an **Enable Two-Factor Authentication** switch (v1.51.0). Flip it and the QR setup for your authenticator app runs right after you set the password — see **[Two-Factor Authentication](Two-Factor-Authentication)** for the full guide, recovery codes included.
