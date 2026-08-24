@@ -35,6 +35,15 @@ Home Assistant users don't download anything by hand — the
 
 Highlights by version. The **release page for each version** has the full detail.
 
+### v1.51.3 — Fullscreen fixed on computers, Exit that sticks
+
+On a desktop browser the remote camera's ⛶ fullscreen button was hidden underneath the
+camera-link (Auto/WiFi/4G) buttons — since v1.47 there was no visible way into fullscreen
+without rotating a phone; it is back on top and clickable. Pressing ✕ Exit no longer throws
+you straight back into fullscreen — it stays out until you rotate again or tap ⛶ yourself.
+Every fullscreen button is now the simple ⛶ symbol, centered on the picture, never covering
+other controls.
+
 ### v1.51.2 — Remote driving away from home, true phone fullscreen
 
 Remote control away from home works again: through your away link the joystick and the

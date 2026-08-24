@@ -9,11 +9,12 @@ Watch through the mower's camera and drive it yourself.
 ## Live camera and driving 🧰
 
 Watch the live camera and drive with an on-screen joystick. The **arrows only unlock once the
-camera is actually live**, so you can always see where you're sending it. Rotate your phone
-for a fullscreen view with a position mini-map — on phones this is your phone's **true
-fullscreen** (the browser's bars disappear; iPhone may ask for one tap). If the phone drops
-fullscreen — keyboard, notification, an accidental swipe — a centered **⛶ Full screen**
-button on the picture brings you straight back.
+camera is actually live**, so you can always see where you're sending it. Rotate your phone —
+or click the **⛶** button on the picture on a computer — for a fullscreen view with a position
+mini-map. On phones this is your phone's **true fullscreen** (the browser's bars disappear;
+iPhone may ask for one tap). If the phone drops fullscreen — keyboard, notification, an
+accidental swipe — a centered **⛶** button on the picture brings you straight back. Pressing
+**✕ Exit** stays out until you rotate again or tap **⛶** yourself.
 
 **Drive speed** is adjustable right there in the Remote tab.
 
