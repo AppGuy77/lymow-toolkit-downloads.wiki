@@ -35,6 +35,17 @@ Home Assistant users don't download anything by hand — the
 
 Highlights by version. The **release page for each version** has the full detail.
 
+### v1.51.2 — Remote driving away from home, true phone fullscreen
+
+Remote control away from home works again: through your away link the joystick and the
+fullscreen driving controls should now unlock the moment the live picture arrives (they stayed
+disabled even with live video in v1.51.0/v1.51.1). On phones the camera now uses true
+fullscreen — rotating to landscape hides the browser's own bars, and if the phone drops
+fullscreen (keyboard, notification, a swipe) a centered ⛶ button on the picture should bring
+you straight back (iPhone may ask for that one tap). If the relayed live picture dies
+mid-session, the blades stop, the reason shows on screen, and on the Auto camera link the
+camera reconnects by itself.
+
 ### v1.51.1 — Previews that match reality
 
 Zone previews now show what the next mow will actually cut — never settings lingering on
