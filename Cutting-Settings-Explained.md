@@ -199,3 +199,12 @@ specifically.
 **"The checkered look isn't showing."**
 Pattern = **Chess Board**, and set a **cross-cut angle** clearly different from the main cut
 angle (45–90° apart reads best).
+
+
+## A pattern you never selected shows in previews?
+
+The mower keeps its settings until something rewrites them — so a cross-cut you set up long
+ago (in the Toolkit or the official app) can still be STORED on the mower even though nothing
+in the Toolkit selects it. Since v1.51.1 the previews and the pattern box show that stored
+state honestly. To clear it: deselect all zones, open Cutting parameters, pick **Zigzag**,
+**Save** — the mower is rewritten and every preview goes clean, permanently.

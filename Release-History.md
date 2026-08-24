@@ -35,6 +35,15 @@ Home Assistant users don't download anything by hand — the
 
 Highlights by version. The **release page for each version** has the full detail.
 
+### v1.51.1 — Previews that match reality
+
+Zone previews now show what the next mow will actually cut — never settings lingering on
+the mower. If your mower still stores Chess Board (cross-cut) from an old setup, the Cutting
+parameters pattern box now shows it honestly (it used to silently display Zigzag): deselect
+all zones, pick Zigzag, Save once, and the leftover cross-cut is gone for good. Windows
+installs over the same version no longer break the service (Add/Remove now shows a technical
+number like 1.51.199 — normal; the real version is in the app).
+
 ### v1.51.0 — Two-Factor Authentication
 
 The Toolkit sign-in can now require a 6-digit code from any authenticator app on top of the
