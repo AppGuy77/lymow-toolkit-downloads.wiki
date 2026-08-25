@@ -35,6 +35,17 @@ Home Assistant users don't download anything by hand — the
 
 Highlights by version. The **release page for each version** has the full detail.
 
+### v1.51.6 — Multi-pass survives a recharge
+
+On a zone too large for one charge, the mower docking mid-pass to recharge was read as "pass
+finished" — the next pass was dispatched to a dead battery, canceled by the low-battery
+protection, and the run quietly ended after a single pass. The Toolkit now reads the mower's
+own job state, which tells a recharge dock apart from a real finish: the current pass is held,
+the mower charges and finishes it, and the next pass goes out only when the pass genuinely
+ends. The recharge decision also now uses your own return-to-dock level from Auto-recharge
+(Toolkit or official app) instead of a fixed 20%, and the dashboard/event log show
+"Pass 1 of 2 on hold — recharging" while it waits.
+
 ### v1.51.5 — Your light stays on
 
 Tapping the mower's light in camera or remote view could flash it on and something immediately
