@@ -35,6 +35,17 @@ Home Assistant users don't download anything by hand — the
 
 Highlights by version. The **release page for each version** has the full detail.
 
+### v1.51.5 — Your light stays on
+
+Tapping the mower's light in camera or remote view could flash it on and something immediately
+turned it back off — the Toolkit's own background cleanup was switching off lights it didn't
+realize a person had asked for (a tap from another Toolkit install, the official app, or a tap
+it forgot after a restart). It now acts only on the one stale-flag fault it was built for. The
+"Drive at night with lights" schedule should now actually keep the lights on during night
+mowing, a manual tap wins until the schedule's next change (not just 15 minutes), brief status
+flickers can no longer strobe the light, and every light on/off is recorded in the event log
+with what sent it — so a surprising light is one log line, not a mystery.
+
 ### v1.51.4 — No more green camera on Windows, no shrunken picture
 
 Viewing the Toolkit from a Windows browser over a plain `http://` network address, the WiFi

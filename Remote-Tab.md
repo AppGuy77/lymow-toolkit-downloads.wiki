@@ -153,5 +153,5 @@ Also in the official app, so these are real mower settings:
   so it won't flash on and then quietly revert.
 
 For lights on a timer, see **Drive at night with lights** in **[Settings](Settings-Tab)**. A
-manual tap wins over the schedule for 15 minutes, so the automation can't immediately undo
-what you just did.
+manual tap wins over the schedule until the schedule next changes state (for example, the next
+mow entering the night window) — the automation never undoes what you just did.
