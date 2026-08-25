@@ -35,6 +35,17 @@ Home Assistant users don't download anything by hand — the
 
 Highlights by version. The **release page for each version** has the full detail.
 
+### v1.51.4 — No more green camera on Windows, no shrunken picture
+
+Viewing the Toolkit from a Windows browser over a plain `http://` network address, the WiFi
+camera picture could arrive solid green with blocky noise — that path handed the video to a
+Windows decoder that corrupts this stream. The Toolkit no longer shows that broken picture:
+on the Auto camera link it should now switch to 4G with the reason on screen, and on WiFi-only
+it explains how to get the WiFi picture (open the Toolkit on the machine it runs on, or use
+the secure remote link). Separately, when the direct WiFi link failed and the camera fell back
+to the Toolkit relay, the live picture could appear squeezed into a small box against the right
+edge beside a black area — the fallback now cleans up after itself, on every platform.
+
 ### v1.51.3 — Fullscreen fixed on computers, Exit that sticks
 
 On a desktop browser the remote camera's ⛶ fullscreen button was hidden underneath the
