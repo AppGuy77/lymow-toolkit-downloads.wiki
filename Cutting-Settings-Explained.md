@@ -17,11 +17,22 @@ they don't bounce back to old values, and they survive a fresh browser.
 
 ## 🔑 The one rule that decides where a setting goes
 
-> **Zones selected on the map → every setting in the panel saves to THOSE ZONES.**
-> **Nothing selected → the setting is GLOBAL, for all zones.**
+> **Nothing selected → the settings are GLOBAL, for all zones.**
+> **Zones selected on the map → only the values that DIFFER from the global become those zones'
+> custom settings.** Everything else keeps following the global.
 
-That's it. It covers height, speed, angle, pattern, cross-cut, spacing, perimeter, and
-obstacle settings.
+That's the same rule the official app uses. It covers height, speed, angle, pattern, cross-cut,
+spacing, perimeter, and obstacle settings.
+
+**Saving global settings while some zones are customized asks what to do** *(v1.51.7)*:
+**Keep custom** — each zone keeps only the values it customized; every other setting on every
+zone follows the new global. **Override zones** — the zones' custom settings are deleted on the
+mower so all zones use the global, and a result box shows what the mower actually kept.
+
+**The Toolkit and the official app share one set of settings.** Both read and write the same
+global config and per-zone configs on the mower, and the last save wins, per zone. A global saved
+in the Toolkit shows in the app; a global changed in the app is picked up by the Toolkit the next
+time the mower sends its map.
 
 Zones with different settings **mow together in one run** — each zone carries its own settings
 on the mower, so the run doesn't have to be split up.
@@ -195,8 +206,8 @@ the cut angle +30° each run**.
 
 **"One zone is rough and one is a showpiece."**
 Select the rough zone → set a higher cut height, Power blade, wider spacing → Save. Select
-nothing → set your normal settings as the global default → Save. The toolkit sequences them at
-mow time.
+nothing → set your normal settings as the global default → Save (choose **Keep custom** when
+asked). Both zones mow in one run, each with its own settings.
 
 **"It scalps near the edge."**
 Try **Edge following: Offset** and fewer perimeter laps, and check the cut height in that zone

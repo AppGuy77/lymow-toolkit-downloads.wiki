@@ -35,6 +35,17 @@ Home Assistant users don't download anything by hand — the
 
 Highlights by version. The **release page for each version** has the full detail.
 
+### v1.51.7 — Zone settings that hold, shared with the official app
+
+Several zones with custom settings saved or mowed together kept only the last zone's settings —
+the others fell back to the global stripe angle. All zones now go to the mower in one write, so
+none can undo another. Saving global settings while some zones are customized now asks whether
+to keep custom (customized values stay, the rest follows the new global) or override (custom
+settings deleted on the mower, with a result box showing what the mower kept). A global cut
+height, speed, blade speed or stripe angle saved in the Toolkit now reaches the mower's global
+config so the official app shows it, and a global changed in the app is picked up by the
+Toolkit from the next map. Resume should now be offered after a mid-mow battery swap.
+
 ### v1.51.6 — Multi-pass survives a recharge
 
 On a zone too large for one charge, the mower docking mid-pass to recharge was read as "pass
