@@ -1,4 +1,4 @@
-<!-- i18n-bar --> 🌐 [English](FAQ) · [Nederlands](FAQ-nl) · [Deutsch](FAQ-de) · [Français](FAQ-fr) · **Español** · [Dansk](FAQ-da) · [Suomi](FAQ-fi) · [Svenska](FAQ-sv) · [Čeština](FAQ-cs) · [Slovenčina](FAQ-sk) · [Magyar](FAQ-hu) · [Eesti](FAQ-et) · [Latviešu](FAQ-lv) · [Lietuvių](FAQ-lt) · [Italiano](FAQ-it) · [Português](FAQ-pt)
+🌐 [🇬🇧 English](FAQ) · [🇳🇱 Nederlands](FAQ-nl) · [🇩🇪 Deutsch](FAQ-de) · [🇫🇷 Français](FAQ-fr) · **🇪🇸 Español** · [🇩🇰 Dansk](FAQ-da) · [🇫🇮 Suomi](FAQ-fi) · [🇸🇪 Svenska](FAQ-sv) · [🇨🇿 Čeština](FAQ-cs) · [🇸🇰 Slovenčina](FAQ-sk) · [🇭🇺 Magyar](FAQ-hu) · [🇪🇪 Eesti](FAQ-et) · [🇱🇻 Latviešu](FAQ-lv) · [🇱🇹 Lietuvių](FAQ-lt) · [🇮🇹 Italiano](FAQ-it) · [🇵🇹 Português](FAQ-pt)
 
 # Preguntas frecuentes
 

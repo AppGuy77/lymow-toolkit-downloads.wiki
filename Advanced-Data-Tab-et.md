@@ -1,4 +1,4 @@
-<!-- i18n-bar --> 🌐 [English](Advanced-Data-Tab) · [Nederlands](Advanced-Data-Tab-nl) · [Deutsch](Advanced-Data-Tab-de) · [Français](Advanced-Data-Tab-fr) · [Español](Advanced-Data-Tab-es) · [Dansk](Advanced-Data-Tab-da) · [Suomi](Advanced-Data-Tab-fi) · [Svenska](Advanced-Data-Tab-sv) · [Čeština](Advanced-Data-Tab-cs) · [Slovenčina](Advanced-Data-Tab-sk) · [Magyar](Advanced-Data-Tab-hu) · **Eesti** · [Latviešu](Advanced-Data-Tab-lv) · [Lietuvių](Advanced-Data-Tab-lt) · [Italiano](Advanced-Data-Tab-it) · [Português](Advanced-Data-Tab-pt)
+🌐 [🇬🇧 English](Advanced-Data-Tab) · [🇳🇱 Nederlands](Advanced-Data-Tab-nl) · [🇩🇪 Deutsch](Advanced-Data-Tab-de) · [🇫🇷 Français](Advanced-Data-Tab-fr) · [🇪🇸 Español](Advanced-Data-Tab-es) · [🇩🇰 Dansk](Advanced-Data-Tab-da) · [🇫🇮 Suomi](Advanced-Data-Tab-fi) · [🇸🇪 Svenska](Advanced-Data-Tab-sv) · [🇨🇿 Čeština](Advanced-Data-Tab-cs) · [🇸🇰 Slovenčina](Advanced-Data-Tab-sk) · [🇭🇺 Magyar](Advanced-Data-Tab-hu) · **🇪🇪 Eesti** · [🇱🇻 Latviešu](Advanced-Data-Tab-lv) · [🇱🇹 Lietuvių](Advanced-Data-Tab-lt) · [🇮🇹 Italiano](Advanced-Data-Tab-it) · [🇵🇹 Português](Advanced-Data-Tab-pt)
 
 # 📜 Täpsemate andmete vaheleht
 

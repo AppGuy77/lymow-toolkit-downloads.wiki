@@ -1,4 +1,4 @@
-<!-- i18n-bar --> 🌐 [English](Troubleshooting) · [Nederlands](Troubleshooting-nl) · [Deutsch](Troubleshooting-de) · [Français](Troubleshooting-fr) · [Español](Troubleshooting-es) · [Dansk](Troubleshooting-da) · [Suomi](Troubleshooting-fi) · [Svenska](Troubleshooting-sv) · [Čeština](Troubleshooting-cs) · [Slovenčina](Troubleshooting-sk) · [Magyar](Troubleshooting-hu) · [Eesti](Troubleshooting-et) · **Latviešu** · [Lietuvių](Troubleshooting-lt) · [Italiano](Troubleshooting-it) · [Português](Troubleshooting-pt)
+🌐 [🇬🇧 English](Troubleshooting) · [🇳🇱 Nederlands](Troubleshooting-nl) · [🇩🇪 Deutsch](Troubleshooting-de) · [🇫🇷 Français](Troubleshooting-fr) · [🇪🇸 Español](Troubleshooting-es) · [🇩🇰 Dansk](Troubleshooting-da) · [🇫🇮 Suomi](Troubleshooting-fi) · [🇸🇪 Svenska](Troubleshooting-sv) · [🇨🇿 Čeština](Troubleshooting-cs) · [🇸🇰 Slovenčina](Troubleshooting-sk) · [🇭🇺 Magyar](Troubleshooting-hu) · [🇪🇪 Eesti](Troubleshooting-et) · **🇱🇻 Latviešu** · [🇱🇹 Lietuvių](Troubleshooting-lt) · [🇮🇹 Italiano](Troubleshooting-it) · [🇵🇹 Português](Troubleshooting-pt)
 
 # Problēmu novēršana
 

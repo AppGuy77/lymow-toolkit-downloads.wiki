@@ -1,4 +1,4 @@
-<!-- i18n-bar --> 🌐 [English](Install-macOS) · [Nederlands](Install-macOS-nl) · [Deutsch](Install-macOS-de) · [Français](Install-macOS-fr) · [Español](Install-macOS-es) · [Dansk](Install-macOS-da) · [Suomi](Install-macOS-fi) · [Svenska](Install-macOS-sv) · [Čeština](Install-macOS-cs) · [Slovenčina](Install-macOS-sk) · [Magyar](Install-macOS-hu) · [Eesti](Install-macOS-et) · [Latviešu](Install-macOS-lv) · **Lietuvių** · [Italiano](Install-macOS-it) · [Português](Install-macOS-pt)
+🌐 [🇬🇧 English](Install-macOS) · [🇳🇱 Nederlands](Install-macOS-nl) · [🇩🇪 Deutsch](Install-macOS-de) · [🇫🇷 Français](Install-macOS-fr) · [🇪🇸 Español](Install-macOS-es) · [🇩🇰 Dansk](Install-macOS-da) · [🇫🇮 Suomi](Install-macOS-fi) · [🇸🇪 Svenska](Install-macOS-sv) · [🇨🇿 Čeština](Install-macOS-cs) · [🇸🇰 Slovenčina](Install-macOS-sk) · [🇭🇺 Magyar](Install-macOS-hu) · [🇪🇪 Eesti](Install-macOS-et) · [🇱🇻 Latviešu](Install-macOS-lv) · **🇱🇹 Lietuvių** · [🇮🇹 Italiano](Install-macOS-it) · [🇵🇹 Português](Install-macOS-pt)
 
 # Diegimas „macOS“
 

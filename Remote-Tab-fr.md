@@ -1,4 +1,4 @@
-<!-- i18n-bar --> 🌐 [English](Remote-Tab) · [Nederlands](Remote-Tab-nl) · [Deutsch](Remote-Tab-de) · **Français** · [Español](Remote-Tab-es) · [Dansk](Remote-Tab-da) · [Suomi](Remote-Tab-fi) · [Svenska](Remote-Tab-sv) · [Čeština](Remote-Tab-cs) · [Slovenčina](Remote-Tab-sk) · [Magyar](Remote-Tab-hu) · [Eesti](Remote-Tab-et) · [Latviešu](Remote-Tab-lv) · [Lietuvių](Remote-Tab-lt) · [Italiano](Remote-Tab-it) · [Português](Remote-Tab-pt)
+🌐 [🇬🇧 English](Remote-Tab) · [🇳🇱 Nederlands](Remote-Tab-nl) · [🇩🇪 Deutsch](Remote-Tab-de) · **🇫🇷 Français** · [🇪🇸 Español](Remote-Tab-es) · [🇩🇰 Dansk](Remote-Tab-da) · [🇫🇮 Suomi](Remote-Tab-fi) · [🇸🇪 Svenska](Remote-Tab-sv) · [🇨🇿 Čeština](Remote-Tab-cs) · [🇸🇰 Slovenčina](Remote-Tab-sk) · [🇭🇺 Magyar](Remote-Tab-hu) · [🇪🇪 Eesti](Remote-Tab-et) · [🇱🇻 Latviešu](Remote-Tab-lv) · [🇱🇹 Lietuvių](Remote-Tab-lt) · [🇮🇹 Italiano](Remote-Tab-it) · [🇵🇹 Português](Remote-Tab-pt)
 
 # 📷 Onglet Télécommande
 

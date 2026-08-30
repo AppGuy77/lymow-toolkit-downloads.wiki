@@ -1,4 +1,4 @@
-<!-- i18n-bar --> 🌐 [English](Home) · [Nederlands](Home-nl) · [Deutsch](Home-de) · [Français](Home-fr) · [Español](Home-es) · [Dansk](Home-da) · [Suomi](Home-fi) · [Svenska](Home-sv) · **Čeština** · [Slovenčina](Home-sk) · [Magyar](Home-hu) · [Eesti](Home-et) · [Latviešu](Home-lv) · [Lietuvių](Home-lt) · [Italiano](Home-it) · [Português](Home-pt)
+🌐 [🇬🇧 English](Home) · [🇳🇱 Nederlands](Home-nl) · [🇩🇪 Deutsch](Home-de) · [🇫🇷 Français](Home-fr) · [🇪🇸 Español](Home-es) · [🇩🇰 Dansk](Home-da) · [🇫🇮 Suomi](Home-fi) · [🇸🇪 Svenska](Home-sv) · **🇨🇿 Čeština** · [🇸🇰 Slovenčina](Home-sk) · [🇭🇺 Magyar](Home-hu) · [🇪🇪 Eesti](Home-et) · [🇱🇻 Latviešu](Home-lv) · [🇱🇹 Lietuvių](Home-lt) · [🇮🇹 Italiano](Home-it) · [🇵🇹 Português](Home-pt)
 
 # Wiki Lymow Toolkit
 

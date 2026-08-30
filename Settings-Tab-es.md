@@ -1,4 +1,4 @@
-<!-- i18n-bar --> 🌐 [English](Settings-Tab) · [Nederlands](Settings-Tab-nl) · [Deutsch](Settings-Tab-de) · [Français](Settings-Tab-fr) · **Español** · [Dansk](Settings-Tab-da) · [Suomi](Settings-Tab-fi) · [Svenska](Settings-Tab-sv) · [Čeština](Settings-Tab-cs) · [Slovenčina](Settings-Tab-sk) · [Magyar](Settings-Tab-hu) · [Eesti](Settings-Tab-et) · [Latviešu](Settings-Tab-lv) · [Lietuvių](Settings-Tab-lt) · [Italiano](Settings-Tab-it) · [Português](Settings-Tab-pt)
+🌐 [🇬🇧 English](Settings-Tab) · [🇳🇱 Nederlands](Settings-Tab-nl) · [🇩🇪 Deutsch](Settings-Tab-de) · [🇫🇷 Français](Settings-Tab-fr) · **🇪🇸 Español** · [🇩🇰 Dansk](Settings-Tab-da) · [🇫🇮 Suomi](Settings-Tab-fi) · [🇸🇪 Svenska](Settings-Tab-sv) · [🇨🇿 Čeština](Settings-Tab-cs) · [🇸🇰 Slovenčina](Settings-Tab-sk) · [🇭🇺 Magyar](Settings-Tab-hu) · [🇪🇪 Eesti](Settings-Tab-et) · [🇱🇻 Latviešu](Settings-Tab-lv) · [🇱🇹 Lietuvių](Settings-Tab-lt) · [🇮🇹 Italiano](Settings-Tab-it) · [🇵🇹 Português](Settings-Tab-pt)
 
 # ⚙️ Pestaña Ajustes
 

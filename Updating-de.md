@@ -1,4 +1,4 @@
-<!-- i18n-bar --> 🌐 [English](Updating) · [Nederlands](Updating-nl) · **Deutsch** · [Français](Updating-fr) · [Español](Updating-es) · [Dansk](Updating-da) · [Suomi](Updating-fi) · [Svenska](Updating-sv) · [Čeština](Updating-cs) · [Slovenčina](Updating-sk) · [Magyar](Updating-hu) · [Eesti](Updating-et) · [Latviešu](Updating-lv) · [Lietuvių](Updating-lt) · [Italiano](Updating-it) · [Português](Updating-pt)
+🌐 [🇬🇧 English](Updating) · [🇳🇱 Nederlands](Updating-nl) · **🇩🇪 Deutsch** · [🇫🇷 Français](Updating-fr) · [🇪🇸 Español](Updating-es) · [🇩🇰 Dansk](Updating-da) · [🇫🇮 Suomi](Updating-fi) · [🇸🇪 Svenska](Updating-sv) · [🇨🇿 Čeština](Updating-cs) · [🇸🇰 Slovenčina](Updating-sk) · [🇭🇺 Magyar](Updating-hu) · [🇪🇪 Eesti](Updating-et) · [🇱🇻 Latviešu](Updating-lv) · [🇱🇹 Lietuvių](Updating-lt) · [🇮🇹 Italiano](Updating-it) · [🇵🇹 Português](Updating-pt)
 
 # Aktualisieren
 

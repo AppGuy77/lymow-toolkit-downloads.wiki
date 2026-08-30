@@ -1,4 +1,4 @@
-<!-- i18n-bar --> 🌐 [English](Install-Windows) · [Nederlands](Install-Windows-nl) · **Deutsch** · [Français](Install-Windows-fr) · [Español](Install-Windows-es) · [Dansk](Install-Windows-da) · [Suomi](Install-Windows-fi) · [Svenska](Install-Windows-sv) · [Čeština](Install-Windows-cs) · [Slovenčina](Install-Windows-sk) · [Magyar](Install-Windows-hu) · [Eesti](Install-Windows-et) · [Latviešu](Install-Windows-lv) · [Lietuvių](Install-Windows-lt) · [Italiano](Install-Windows-it) · [Português](Install-Windows-pt)
+🌐 [🇬🇧 English](Install-Windows) · [🇳🇱 Nederlands](Install-Windows-nl) · **🇩🇪 Deutsch** · [🇫🇷 Français](Install-Windows-fr) · [🇪🇸 Español](Install-Windows-es) · [🇩🇰 Dansk](Install-Windows-da) · [🇫🇮 Suomi](Install-Windows-fi) · [🇸🇪 Svenska](Install-Windows-sv) · [🇨🇿 Čeština](Install-Windows-cs) · [🇸🇰 Slovenčina](Install-Windows-sk) · [🇭🇺 Magyar](Install-Windows-hu) · [🇪🇪 Eesti](Install-Windows-et) · [🇱🇻 Latviešu](Install-Windows-lv) · [🇱🇹 Lietuvių](Install-Windows-lt) · [🇮🇹 Italiano](Install-Windows-it) · [🇵🇹 Português](Install-Windows-pt)
 
 # Installation unter Windows
 

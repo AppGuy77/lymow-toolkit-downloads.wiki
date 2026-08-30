@@ -1,4 +1,4 @@
-<!-- i18n-bar --> 🌐 **English** · [Nederlands](Uninstalling-nl) · [Deutsch](Uninstalling-de) · [Français](Uninstalling-fr) · [Español](Uninstalling-es) · [Dansk](Uninstalling-da) · [Suomi](Uninstalling-fi) · [Svenska](Uninstalling-sv) · [Čeština](Uninstalling-cs) · [Slovenčina](Uninstalling-sk) · [Magyar](Uninstalling-hu) · [Eesti](Uninstalling-et) · [Latviešu](Uninstalling-lv) · [Lietuvių](Uninstalling-lt) · [Italiano](Uninstalling-it) · [Português](Uninstalling-pt)
+🌐 **🇬🇧 English** · [🇳🇱 Nederlands](Uninstalling-nl) · [🇩🇪 Deutsch](Uninstalling-de) · [🇫🇷 Français](Uninstalling-fr) · [🇪🇸 Español](Uninstalling-es) · [🇩🇰 Dansk](Uninstalling-da) · [🇫🇮 Suomi](Uninstalling-fi) · [🇸🇪 Svenska](Uninstalling-sv) · [🇨🇿 Čeština](Uninstalling-cs) · [🇸🇰 Slovenčina](Uninstalling-sk) · [🇭🇺 Magyar](Uninstalling-hu) · [🇪🇪 Eesti](Uninstalling-et) · [🇱🇻 Latviešu](Uninstalling-lv) · [🇱🇹 Lietuvių](Uninstalling-lt) · [🇮🇹 Italiano](Uninstalling-it) · [🇵🇹 Português](Uninstalling-pt)
 
 # Uninstalling
 

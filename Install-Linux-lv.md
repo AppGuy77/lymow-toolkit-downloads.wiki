@@ -1,4 +1,4 @@
-<!-- i18n-bar --> 🌐 [English](Install-Linux) · [Nederlands](Install-Linux-nl) · [Deutsch](Install-Linux-de) · [Français](Install-Linux-fr) · [Español](Install-Linux-es) · [Dansk](Install-Linux-da) · [Suomi](Install-Linux-fi) · [Svenska](Install-Linux-sv) · [Čeština](Install-Linux-cs) · [Slovenčina](Install-Linux-sk) · [Magyar](Install-Linux-hu) · [Eesti](Install-Linux-et) · **Latviešu** · [Lietuvių](Install-Linux-lt) · [Italiano](Install-Linux-it) · [Português](Install-Linux-pt)
+🌐 [🇬🇧 English](Install-Linux) · [🇳🇱 Nederlands](Install-Linux-nl) · [🇩🇪 Deutsch](Install-Linux-de) · [🇫🇷 Français](Install-Linux-fr) · [🇪🇸 Español](Install-Linux-es) · [🇩🇰 Dansk](Install-Linux-da) · [🇫🇮 Suomi](Install-Linux-fi) · [🇸🇪 Svenska](Install-Linux-sv) · [🇨🇿 Čeština](Install-Linux-cs) · [🇸🇰 Slovenčina](Install-Linux-sk) · [🇭🇺 Magyar](Install-Linux-hu) · [🇪🇪 Eesti](Install-Linux-et) · **🇱🇻 Latviešu** · [🇱🇹 Lietuvių](Install-Linux-lt) · [🇮🇹 Italiano](Install-Linux-it) · [🇵🇹 Português](Install-Linux-pt)
 
 # Instalēšana Linux / Ubuntu / Raspberry Pi
 
