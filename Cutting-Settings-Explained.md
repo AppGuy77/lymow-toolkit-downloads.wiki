@@ -1,3 +1,5 @@
+<!-- i18n-bar --> 🌐 **English** · [Nederlands](Cutting-Settings-Explained-nl) · [Deutsch](Cutting-Settings-Explained-de) · [Français](Cutting-Settings-Explained-fr) · [Español](Cutting-Settings-Explained-es) · [Dansk](Cutting-Settings-Explained-da) · [Suomi](Cutting-Settings-Explained-fi) · [Svenska](Cutting-Settings-Explained-sv) · [Čeština](Cutting-Settings-Explained-cs) · [Slovenčina](Cutting-Settings-Explained-sk) · [Magyar](Cutting-Settings-Explained-hu) · [Eesti](Cutting-Settings-Explained-et) · [Latviešu](Cutting-Settings-Explained-lv) · [Lietuvių](Cutting-Settings-Explained-lt) · [Italiano](Cutting-Settings-Explained-it) · [Português](Cutting-Settings-Explained-pt)
+
 # Cutting Settings Explained
 
 Open **Mowing settings** from the map on the **[Overview tab](Overview-Tab)**. Everything is

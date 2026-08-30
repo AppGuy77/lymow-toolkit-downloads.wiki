@@ -1,3 +1,5 @@
+<!-- i18n-bar --> 🌐 **English** · [Nederlands](Safety-and-Disclaimer-nl) · [Deutsch](Safety-and-Disclaimer-de) · [Français](Safety-and-Disclaimer-fr) · [Español](Safety-and-Disclaimer-es) · [Dansk](Safety-and-Disclaimer-da) · [Suomi](Safety-and-Disclaimer-fi) · [Svenska](Safety-and-Disclaimer-sv) · [Čeština](Safety-and-Disclaimer-cs) · [Slovenčina](Safety-and-Disclaimer-sk) · [Magyar](Safety-and-Disclaimer-hu) · [Eesti](Safety-and-Disclaimer-et) · [Latviešu](Safety-and-Disclaimer-lv) · [Lietuvių](Safety-and-Disclaimer-lt) · [Italiano](Safety-and-Disclaimer-it) · [Português](Safety-and-Disclaimer-pt)
+
 # Safety and Disclaimer
 
 Please read this once, properly. It's short.

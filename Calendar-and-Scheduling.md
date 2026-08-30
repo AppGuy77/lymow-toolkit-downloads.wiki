@@ -1,3 +1,5 @@
+<!-- i18n-bar --> 🌐 **English** · [Nederlands](Calendar-and-Scheduling-nl) · [Deutsch](Calendar-and-Scheduling-de) · [Français](Calendar-and-Scheduling-fr) · [Español](Calendar-and-Scheduling-es) · [Dansk](Calendar-and-Scheduling-da) · [Suomi](Calendar-and-Scheduling-fi) · [Svenska](Calendar-and-Scheduling-sv) · [Čeština](Calendar-and-Scheduling-cs) · [Slovenčina](Calendar-and-Scheduling-sk) · [Magyar](Calendar-and-Scheduling-hu) · [Eesti](Calendar-and-Scheduling-et) · [Latviešu](Calendar-and-Scheduling-lv) · [Lietuvių](Calendar-and-Scheduling-lt) · [Italiano](Calendar-and-Scheduling-it) · [Português](Calendar-and-Scheduling-pt)
+
 # 🗓️ Calendar and Scheduling
 
 The tab the official app doesn't have: a real mow-history calendar, a freshness map that tells

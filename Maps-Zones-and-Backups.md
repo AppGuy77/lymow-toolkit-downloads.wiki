@@ -1,3 +1,5 @@
+<!-- i18n-bar --> 🌐 **English** · [Nederlands](Maps-Zones-and-Backups-nl) · [Deutsch](Maps-Zones-and-Backups-de) · [Français](Maps-Zones-and-Backups-fr) · [Español](Maps-Zones-and-Backups-es) · [Dansk](Maps-Zones-and-Backups-da) · [Suomi](Maps-Zones-and-Backups-fi) · [Svenska](Maps-Zones-and-Backups-sv) · [Čeština](Maps-Zones-and-Backups-cs) · [Slovenčina](Maps-Zones-and-Backups-sk) · [Magyar](Maps-Zones-and-Backups-hu) · [Eesti](Maps-Zones-and-Backups-et) · [Latviešu](Maps-Zones-and-Backups-lv) · [Lietuvių](Maps-Zones-and-Backups-lt) · [Italiano](Maps-Zones-and-Backups-it) · [Português](Maps-Zones-and-Backups-pt)
+
 # Maps, Zones and Backups
 
 Your map — zones, channels, no-go areas, the dock and RTK base — lives on the mower and in your

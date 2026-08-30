@@ -1,3 +1,5 @@
+<!-- i18n-bar --> 🌐 **English** · [Nederlands](Install-Home-Assistant-nl) · [Deutsch](Install-Home-Assistant-de) · [Français](Install-Home-Assistant-fr) · [Español](Install-Home-Assistant-es) · [Dansk](Install-Home-Assistant-da) · [Suomi](Install-Home-Assistant-fi) · [Svenska](Install-Home-Assistant-sv) · [Čeština](Install-Home-Assistant-cs) · [Slovenčina](Install-Home-Assistant-sk) · [Magyar](Install-Home-Assistant-hu) · [Eesti](Install-Home-Assistant-et) · [Latviešu](Install-Home-Assistant-lv) · [Lietuvių](Install-Home-Assistant-lt) · [Italiano](Install-Home-Assistant-it) · [Português](Install-Home-Assistant-pt)
+
 # Install the Home Assistant App (Add-on)
 
 The full toolkit dashboard, running as a Home Assistant app. This is a great home for it:

@@ -1,3 +1,5 @@
+<!-- i18n-bar --> 🌐 **English** · [Nederlands](First-Run-and-Sign-In-nl) · [Deutsch](First-Run-and-Sign-In-de) · [Français](First-Run-and-Sign-In-fr) · [Español](First-Run-and-Sign-In-es) · [Dansk](First-Run-and-Sign-In-da) · [Suomi](First-Run-and-Sign-In-fi) · [Svenska](First-Run-and-Sign-In-sv) · [Čeština](First-Run-and-Sign-In-cs) · [Slovenčina](First-Run-and-Sign-In-sk) · [Magyar](First-Run-and-Sign-In-hu) · [Eesti](First-Run-and-Sign-In-et) · [Latviešu](First-Run-and-Sign-In-lv) · [Lietuvių](First-Run-and-Sign-In-lt) · [Italiano](First-Run-and-Sign-In-it) · [Português](First-Run-and-Sign-In-pt)
+
 # First Run and Sign-In
 
 There are **two separate logins**, and mixing them up is the most common first-run confusion:

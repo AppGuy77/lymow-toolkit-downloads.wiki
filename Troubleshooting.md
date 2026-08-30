@@ -1,3 +1,5 @@
+<!-- i18n-bar --> 🌐 **English** · [Nederlands](Troubleshooting-nl) · [Deutsch](Troubleshooting-de) · [Français](Troubleshooting-fr) · [Español](Troubleshooting-es) · [Dansk](Troubleshooting-da) · [Suomi](Troubleshooting-fi) · [Svenska](Troubleshooting-sv) · [Čeština](Troubleshooting-cs) · [Slovenčina](Troubleshooting-sk) · [Magyar](Troubleshooting-hu) · [Eesti](Troubleshooting-et) · [Latviešu](Troubleshooting-lv) · [Lietuvių](Troubleshooting-lt) · [Italiano](Troubleshooting-it) · [Português](Troubleshooting-pt)
+
 # Troubleshooting
 
 Start here. Most problems fall into one of these buckets.

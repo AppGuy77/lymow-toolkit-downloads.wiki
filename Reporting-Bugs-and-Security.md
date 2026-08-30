@@ -1,3 +1,5 @@
+<!-- i18n-bar --> 🌐 **English** · [Nederlands](Reporting-Bugs-and-Security-nl) · [Deutsch](Reporting-Bugs-and-Security-de) · [Français](Reporting-Bugs-and-Security-fr) · [Español](Reporting-Bugs-and-Security-es) · [Dansk](Reporting-Bugs-and-Security-da) · [Suomi](Reporting-Bugs-and-Security-fi) · [Svenska](Reporting-Bugs-and-Security-sv) · [Čeština](Reporting-Bugs-and-Security-cs) · [Slovenčina](Reporting-Bugs-and-Security-sk) · [Magyar](Reporting-Bugs-and-Security-hu) · [Eesti](Reporting-Bugs-and-Security-et) · [Latviešu](Reporting-Bugs-and-Security-lv) · [Lietuvių](Reporting-Bugs-and-Security-lt) · [Italiano](Reporting-Bugs-and-Security-it) · [Português](Reporting-Bugs-and-Security-pt)
+
 # Reporting Bugs and Security Issues
 
 ## 🐞 Found a bug, or want a feature?

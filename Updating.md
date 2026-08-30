@@ -1,3 +1,5 @@
+<!-- i18n-bar --> 🌐 **English** · [Nederlands](Updating-nl) · [Deutsch](Updating-de) · [Français](Updating-fr) · [Español](Updating-es) · [Dansk](Updating-da) · [Suomi](Updating-fi) · [Svenska](Updating-sv) · [Čeština](Updating-cs) · [Slovenčina](Updating-sk) · [Magyar](Updating-hu) · [Eesti](Updating-et) · [Latviešu](Updating-lv) · [Lietuvių](Updating-lt) · [Italiano](Updating-it) · [Português](Updating-pt)
+
 # Updating
 
 From **v1.44.0** the Toolkit tells you when a new version is out, and on Windows, macOS and

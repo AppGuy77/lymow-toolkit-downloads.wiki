@@ -1,3 +1,5 @@
+<!-- i18n-bar --> 🌐 **English** · [Nederlands](Install-Docker-nl) · [Deutsch](Install-Docker-de) · [Français](Install-Docker-fr) · [Español](Install-Docker-es) · [Dansk](Install-Docker-da) · [Suomi](Install-Docker-fi) · [Svenska](Install-Docker-sv) · [Čeština](Install-Docker-cs) · [Slovenčina](Install-Docker-sk) · [Magyar](Install-Docker-hu) · [Eesti](Install-Docker-et) · [Latviešu](Install-Docker-lv) · [Lietuvių](Install-Docker-lt) · [Italiano](Install-Docker-it) · [Português](Install-Docker-pt)
+
 # Install with Docker
 
 Runs the toolkit in a container on Linux, a NAS (Synology/QNAP), a Raspberry Pi, macOS, or

@@ -1,3 +1,5 @@
+<!-- i18n-bar --> 🌐 **English** · [Nederlands](Settings-Tab-nl) · [Deutsch](Settings-Tab-de) · [Français](Settings-Tab-fr) · [Español](Settings-Tab-es) · [Dansk](Settings-Tab-da) · [Suomi](Settings-Tab-fi) · [Svenska](Settings-Tab-sv) · [Čeština](Settings-Tab-cs) · [Slovenčina](Settings-Tab-sk) · [Magyar](Settings-Tab-hu) · [Eesti](Settings-Tab-et) · [Latviešu](Settings-Tab-lv) · [Lietuvių](Settings-Tab-lt) · [Italiano](Settings-Tab-it) · [Português](Settings-Tab-pt)
+
 # ⚙️ Settings Tab
 
 Everything you configure. Every control here has a **?** hover next to it explaining, in plain
@@ -117,6 +119,20 @@ away from your region's clocks.
 
 Dock at a low battery, then resume the mow when charged. This is a real mower setting, so the
 official app sees it too.
+
+## 🌐 Language 🧰
+
+**Show the Toolkit in** one of 17 languages: English (US), English (UK), Dutch, German, French,
+Spanish, Danish, Finnish, Swedish, Czech, Slovak, Hungarian, Estonian, Latvian, Lithuanian, Italian
+and Portuguese. Every tab, help hover, message and the wiki links follow it, and dates and times are
+written the way your language writes them.
+
+The choice is **saved on the server**, so it is the standard for the whole installation — every
+browser, phone and Home Assistant panel that opens the Toolkit shows the same language. You can
+also pick it on the sign-in screen before you have signed in. Changing it reloads the page.
+
+Translations are reviewed by owners in the community. If a phrase reads wrong, use **Suggest a
+better wording** in the Language panel — it opens a prefilled report with the text in question.
 
 ## 📏 Units ✅
 

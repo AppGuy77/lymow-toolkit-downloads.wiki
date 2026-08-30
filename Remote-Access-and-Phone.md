@@ -1,3 +1,5 @@
+<!-- i18n-bar --> 🌐 **English** · [Nederlands](Remote-Access-and-Phone-nl) · [Deutsch](Remote-Access-and-Phone-de) · [Français](Remote-Access-and-Phone-fr) · [Español](Remote-Access-and-Phone-es) · [Dansk](Remote-Access-and-Phone-da) · [Suomi](Remote-Access-and-Phone-fi) · [Svenska](Remote-Access-and-Phone-sv) · [Čeština](Remote-Access-and-Phone-cs) · [Slovenčina](Remote-Access-and-Phone-sk) · [Magyar](Remote-Access-and-Phone-hu) · [Eesti](Remote-Access-and-Phone-et) · [Latviešu](Remote-Access-and-Phone-lv) · [Lietuvių](Remote-Access-and-Phone-lt) · [Italiano](Remote-Access-and-Phone-it) · [Português](Remote-Access-and-Phone-pt)
+
 # Remote Access and Your Phone
 
 Two different things, often confused:

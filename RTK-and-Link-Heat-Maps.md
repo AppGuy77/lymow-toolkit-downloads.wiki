@@ -1,3 +1,5 @@
+<!-- i18n-bar --> 🌐 **English** · [Nederlands](RTK-and-Link-Heat-Maps-nl) · [Deutsch](RTK-and-Link-Heat-Maps-de) · [Français](RTK-and-Link-Heat-Maps-fr) · [Español](RTK-and-Link-Heat-Maps-es) · [Dansk](RTK-and-Link-Heat-Maps-da) · [Suomi](RTK-and-Link-Heat-Maps-fi) · [Svenska](RTK-and-Link-Heat-Maps-sv) · [Čeština](RTK-and-Link-Heat-Maps-cs) · [Slovenčina](RTK-and-Link-Heat-Maps-sk) · [Magyar](RTK-and-Link-Heat-Maps-hu) · [Eesti](RTK-and-Link-Heat-Maps-et) · [Latviešu](RTK-and-Link-Heat-Maps-lv) · [Lietuvių](RTK-and-Link-Heat-Maps-lt) · [Italiano](RTK-and-Link-Heat-Maps-it) · [Português](RTK-and-Link-Heat-Maps-pt)
+
 # RTK and Link Heat Maps
 
 Two independent heat overlays on the map, each with its own ⚙️ settings. Show either, both, or

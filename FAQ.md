@@ -1,3 +1,5 @@
+<!-- i18n-bar --> 🌐 **English** · [Nederlands](FAQ-nl) · [Deutsch](FAQ-de) · [Français](FAQ-fr) · [Español](FAQ-es) · [Dansk](FAQ-da) · [Suomi](FAQ-fi) · [Svenska](FAQ-sv) · [Čeština](FAQ-cs) · [Slovenčina](FAQ-sk) · [Magyar](FAQ-hu) · [Eesti](FAQ-et) · [Latviešu](FAQ-lv) · [Lietuvių](FAQ-lt) · [Italiano](FAQ-it) · [Português](FAQ-pt)
+
 # FAQ
 
 ## The basics
@@ -24,6 +26,13 @@ responsible for complying with your warranty terms and local laws. See
 **[Safety and Disclaimer](Safety-and-Disclaimer)**.
 
 ---
+
+### Can I use the Toolkit in my own language?
+
+Yes. Settings → **Language** offers 17 languages, and the sign-in screen has the same selector.
+The choice is saved on the server, so every device that opens the Toolkit follows it. Wiki pages
+that exist in your language are linked from the 📚 button in your language; pages not translated yet
+open in English. See [Settings](Settings-Tab#-language-).
 
 ## Running it
 

@@ -1,3 +1,5 @@
+<!-- i18n-bar --> 🌐 **English** · [Nederlands](Overview-Tab-nl) · [Deutsch](Overview-Tab-de) · [Français](Overview-Tab-fr) · [Español](Overview-Tab-es) · [Dansk](Overview-Tab-da) · [Suomi](Overview-Tab-fi) · [Svenska](Overview-Tab-sv) · [Čeština](Overview-Tab-cs) · [Slovenčina](Overview-Tab-sk) · [Magyar](Overview-Tab-hu) · [Eesti](Overview-Tab-et) · [Latviešu](Overview-Tab-lv) · [Lietuvių](Overview-Tab-lt) · [Italiano](Overview-Tab-it) · [Português](Overview-Tab-pt)
+
 # 📊 Overview Tab
 
 Your main screen: live status, the map, and the controls that actually move the mower.

@@ -1,3 +1,5 @@
+<!-- i18n-bar --> 🌐 **English** · [Nederlands](Two-Factor-Authentication-nl) · [Deutsch](Two-Factor-Authentication-de) · [Français](Two-Factor-Authentication-fr) · [Español](Two-Factor-Authentication-es) · [Dansk](Two-Factor-Authentication-da) · [Suomi](Two-Factor-Authentication-fi) · [Svenska](Two-Factor-Authentication-sv) · [Čeština](Two-Factor-Authentication-cs) · [Slovenčina](Two-Factor-Authentication-sk) · [Magyar](Two-Factor-Authentication-hu) · [Eesti](Two-Factor-Authentication-et) · [Latviešu](Two-Factor-Authentication-lv) · [Lietuvių](Two-Factor-Authentication-lt) · [Italiano](Two-Factor-Authentication-it) · [Português](Two-Factor-Authentication-pt)
+
 # Two-Factor Authentication
 
 Two-factor (2FA) is a second lock on the **Toolkit's own sign-in screen**: unlocking the dashboard

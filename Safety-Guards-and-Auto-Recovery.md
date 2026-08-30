@@ -1,3 +1,5 @@
+<!-- i18n-bar --> 🌐 **English** · [Nederlands](Safety-Guards-and-Auto-Recovery-nl) · [Deutsch](Safety-Guards-and-Auto-Recovery-de) · [Français](Safety-Guards-and-Auto-Recovery-fr) · [Español](Safety-Guards-and-Auto-Recovery-es) · [Dansk](Safety-Guards-and-Auto-Recovery-da) · [Suomi](Safety-Guards-and-Auto-Recovery-fi) · [Svenska](Safety-Guards-and-Auto-Recovery-sv) · [Čeština](Safety-Guards-and-Auto-Recovery-cs) · [Slovenčina](Safety-Guards-and-Auto-Recovery-sk) · [Magyar](Safety-Guards-and-Auto-Recovery-hu) · [Eesti](Safety-Guards-and-Auto-Recovery-et) · [Latviešu](Safety-Guards-and-Auto-Recovery-lv) · [Lietuvių](Safety-Guards-and-Auto-Recovery-lt) · [Italiano](Safety-Guards-and-Auto-Recovery-it) · [Português](Safety-Guards-and-Auto-Recovery-pt)
+
 # Safety Guards and Auto-Recovery
 
 🧰 **Toolkit-only.** This runs in the background, watches both the mower's **status** and its
