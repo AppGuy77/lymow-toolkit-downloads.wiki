@@ -35,6 +35,26 @@ Home Assistant users don't download anything by hand — the
 
 Highlights by version. The **release page for each version** has the full detail.
 
+### v1.52.1 — Home Assistant time-sync fix
+
+Some Home Assistant users saw the mower connect and then immediately show as offline, and signing
+out and back in did not help. The cause was the machine's clock: the cloud connection is
+time-stamped, and if the Home Assistant machine's time had drifted far enough from the real time,
+the cloud rejected the connection even though the sign-in itself worked. The Toolkit now measures
+how far the machine's clock is off and corrects for it when it connects, so a wrong clock should no
+longer knock the mower offline. If your machine's time is off by more than a couple of minutes the
+add-on log now says so — the connection works either way, but the real fix is to get the machine's
+time sync (NTP) working. If you were hitting this, please let me know whether the update clears it.
+
+### v1.52.0 — The Toolkit in your language
+
+The whole Toolkit and user wiki are now available in 17 languages — English (US/UK), Dutch, German,
+French, Spanish, Danish, Finnish, Swedish, Czech, Slovak, Hungarian, Estonian, Latvian, Lithuanian,
+Italian and Portuguese — chosen on the sign-in screen or under Settings → Language, and saved on the
+server so every browser, phone and Home Assistant panel shows the same one. New features and pages
+are translated as they ship. Translations are AI-made and community-reviewed — Settings → Language →
+Suggest a better wording sends a fix.
+
 ### v1.51.7 — Zone settings that hold, shared with the official app
 
 Several zones with custom settings saved or mowed together kept only the last zone's settings —
