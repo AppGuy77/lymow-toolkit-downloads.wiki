@@ -10,6 +10,14 @@ a good bug report.
 
 Your completed mows and the running totals: area cut, time spent, mows completed.
 
+**Download it.** The Mowing history section has an **Export range** — Today, This week, Last 30 days,
+All, or a custom from/to — with **📋 Copy · ⬇ CSV · ⬇ TXT**. The file is organized into three parts:
+your **lifetime totals**, **every mow** in the range (date, zones, area, %, time and battery used), and
+a **per-zone breakdown**. The per-zone settings are your **current** map settings, because the mower
+stores which zones each mow cut and its area/time/%, but not the settings it used at the time. A big
+**All** export reads the whole cloud history, so it can take a moment — the buttons show a spinner and
+stay disabled until the file is ready, so one tap is enough.
+
 ## Live diagnostics 🧰
 
 - **Motor and blade** — drive and blade problems the mower reports, in plain English:

@@ -10,6 +10,8 @@ goede bugmelding maakt.
 
 Je voltooide maaibeurten en de lopende totalen: gemaaide oppervlakte, bestede tijd, voltooide maaibeurten.
 
+**Download het.** Het gedeelte Maaigeschiedenis heeft een **Exportbereik** — Vandaag, Deze week, Laatste 30 dagen, Alle of een eigen van/tot — met **📋 Copy · ⬇ CSV · ⬇ TXT**. Het bestand is opgedeeld in drie delen: je **totalen ooit**, **elke maaibeurt** in het bereik (datum, zones, oppervlakte, %, tijd en gebruikte accu) en een **uitsplitsing per zone**. De instellingen per zone zijn je **huidige** kaartinstellingen, want de maaier bewaart wél welke zones elke maaibeurt heeft gemaaid en de oppervlakte/tijd/% ervan, maar niet de instellingen die hij toen gebruikte. Een grote **Alle**-export leest de hele cloudgeschiedenis, dus dat kan even duren — de knoppen tonen een laadindicator en blijven uitgeschakeld tot het bestand klaar is, dus één tik is genoeg.
+
 ## Live diagnose 🧰
 
 - **Motor en mes** — aandrijf- en mesproblemen die de maaier meldt, in gewone taal:

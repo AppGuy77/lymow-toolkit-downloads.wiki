@@ -39,10 +39,7 @@ Dine rigtige RTK-zoner, tegnet oven på satellit- eller vejkortbilleder.
 - Plæneklipperen, ladestationen og RTK-basen tegnes i **deres rigtige størrelse** (plæneklipperen er 56 cm
   bred) og holder den rigtige størrelse, mens du zoomer. Plæneklipperen glider jævnt mellem GPS-opdateringerne
   i stedet for at hoppe.
-- **📷 Kameraikon** (øverst til højre) åbner livevisningen uden at forlade kortet. Kameraet er ikke
-  længere kun til visning: **Genoptag / Pause**, **Ladestation** (som bliver til **⚠ Ryd fejl** ved en fejl) og
-  **Annuller opgave** sidder direkte på billedet, så du kan handle på det, du ser — rydde en fejl, sende til
-  ladestationen, annullere — uden at lukke kameraet. En banner fortæller dig, om plæneklipperen er stoppet på en fejl.
+- **📷 Kameraikon** (øverst til højre) åbner livevisningen uden at forlade kortet. Kameraet er ikke længere kun til visning: **Genoptag / Pause**, **Ladestation** (som bliver til **⚠ Ryd fejl** ved en fejl) og **Annuller opgave** sidder direkte på billedet, så du kan handle på det, du ser — rydde en fejl, sende til ladestationen, annullere — uden at lukke kameraet. En banner fortæller dig, om plæneklipperen er stoppet på en fejl. En **Hold kameraet tændt**-kontakt (i pop op-vinduet og dets fuldskærm) holder livevisningen kørende, når du klikker over i et andet vindue eller minimerer, i stedet for at stoppe for at spare data — den påvirker kun dette kamera, aldrig fjernstyring, og på 4G bliver den ved med at bruge mobildata, mens vinduet er skjult.
 - **🎯 Centrer på plæneklipperen** (lige under kameraikonet) flytter kortet hen til plæneklipperen og zoomer ind
   på den — til når du har panoreret væk for at se hele grunden, eller du er zoomet ind på en zone
   og ikke kan finde maskinen. Det flytter kun kortet: plæneklipperen røres ikke, og dine overlejringer og

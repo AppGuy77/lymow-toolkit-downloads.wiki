@@ -8,6 +8,8 @@ Kaikki edistynyt yhdessä paikassa, avattavina osioina. Mikään täällä ei ol
 
 Valmiit leikkuusi ja juoksevat kokonaismäärät: leikattu pinta-ala, käytetty aika ja tehdyt leikkuut.
 
+**Lataa se.** Leikkuuhistoria-osiossa on **Vientijakso** — Tänään, Tämä viikko, Viimeiset 30 päivää, Kaikki tai mukautettu alkaen/päättyen — sekä **📋 Copy · ⬇ CSV · ⬇ TXT**. Tiedosto on jaettu kolmeen osaan: **juoksevat kokonaismääräsi**, **jokainen leikkuu** jaksolla (päivämäärä, alueet, pinta-ala, %, aika ja käytetty akku) sekä **aluekohtainen erittely**. Aluekohtaiset asetukset ovat **nykyiset** karttasi asetukset, koska leikkuri tallentaa, mitkä alueet kukin leikkuu leikkasi sekä sen pinta-alan/ajan/%:n, mutta ei asetuksia, joita se käytti tuolloin. Suuri **Kaikki**-vienti lukee koko pilvihistorian, joten se voi kestää hetken — painikkeissa näkyy pyörintäkuvake ja ne pysyvät poissa käytöstä, kunnes tiedosto on valmis, joten yksi napautus riittää.
+
 ## Reaaliaikainen diagnostiikka 🧰
 
 - **Moottori ja terä** — ajo- ja teräongelmat, joita leikkuri ilmoittaa, selkokielellä:

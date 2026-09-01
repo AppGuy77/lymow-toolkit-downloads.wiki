@@ -9,6 +9,8 @@ vajalik — kuid siit vaatad siis, kui midagi läks valesti, ja just see teeb he
 
 Sinu lõpetatud niitmised ja jooksvad kogusummad: niidetud pindala, kulunud aeg, lõpetatud niitmiste arv.
 
+**Laadi see alla.** Niitmisajaloo sektsioonis on **ekspordivahemik** — Täna, See nädal, Viimased 30 päeva, Kõik või kohandatud alates/kuni — koos valikutega **📋 Copy · ⬇ CSV · ⬇ TXT**. Fail on jaotatud kolme ossa: sinu **kogusummad**, **iga niitmine** vahemikus (kuupäev, tsoonid, pindala, %, aeg ja kulutatud aku) ning **tsoonipõhine jaotus**. Tsoonipõhised seaded on sinu **praegused** kaardiseaded, sest niiduk salvestab, millised tsoonid iga niitmine niitis, ning selle pindala/aja/%, aga mitte seadeid, mida ta tol ajal kasutas. Suur **Kõik**-eksport loeb kogu pilveajaloo, seega võib see veidi aega võtta — nupud näitavad laadimisikooni ja jäävad keelatuks, kuni fail on valmis, nii et üks puudutus on piisav.
+
 ## Reaalaja diagnostika 🧰
 
 - **Mootor ja terad** — veo- ja teraprobleemid, millest niiduk teatab, lihtsas keeles:

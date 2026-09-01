@@ -10,6 +10,8 @@ un buen informe de error.
 
 Tus cortes completados y los totales acumulados: área cortada, tiempo empleado, cortes completados.
 
+**Descárgalo.** La sección Historial de cortes tiene un **Intervalo de exportación** — Hoy, Esta semana, Últimos 30 días, Todo, o un desde/hasta personalizado — con **📋 Copiar · ⬇ CSV · ⬇ TXT**. El archivo se organiza en tres partes: tus **totales acumulados**, **cada corte** del intervalo (fecha, zonas, área, %, tiempo y batería usada) y un **desglose por zona**. Los ajustes por zona son tus ajustes de mapa **actuales**, porque el robot guarda qué zonas cortó cada pasada y su área/tiempo/%, pero no los ajustes que usó en ese momento. Una exportación grande de **Todo** lee todo el historial en la nube, así que puede tardar un momento — los botones muestran un indicador de carga y permanecen desactivados hasta que el archivo esté listo, así que basta con un toque.
+
 ## Diagnóstico en directo 🧰
 
 - **Motor y cuchillas** — problemas de tracción y cuchillas de los que informa el robot, en lenguaje claro:

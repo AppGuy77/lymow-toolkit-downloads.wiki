@@ -10,6 +10,8 @@ un bon rapport de bug.
 
 Vos tontes terminées et les totaux cumulés : surface tondue, temps passé, tontes terminées.
 
+**Téléchargez-le.** La section Historique des tontes propose une **Période d'export** — Aujourd'hui, Cette semaine, 30 derniers jours, Tout, ou une plage personnalisée de/à — avec **📋 Copy · ⬇ CSV · ⬇ TXT**. Le fichier est organisé en trois parties : vos **totaux cumulés**, **chaque tonte** de la période (date, zones, surface, %, durée et batterie utilisée) et un **détail par zone**. Les réglages par zone sont vos réglages de carte **actuels**, car la tondeuse mémorise quelles zones chaque tonte a coupées ainsi que sa surface/durée/%, mais pas les réglages qu'elle utilisait à ce moment-là. Un gros export **Tout** lit tout l'historique du cloud, cela peut donc prendre un instant — les boutons affichent un indicateur de chargement et restent désactivés jusqu'à ce que le fichier soit prêt, un seul appui suffit donc.
+
 ## Diagnostics en direct 🧰
 
 - **Moteur et lames** — les problèmes de traction et de lames signalés par la tondeuse, en langage clair :

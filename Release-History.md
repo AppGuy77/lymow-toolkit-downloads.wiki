@@ -35,6 +35,18 @@ Home Assistant users don't download anything by hand — the
 
 Highlights by version. The **release page for each version** has the full detail.
 
+### v1.54.1 — Download your mowing history, keep the camera on
+
+Two things owners asked for. **Advanced Data → Mowing history** can now be exported — **Copy**, **CSV**
+or **TXT**, for Today, this week, the last 30 days, all of it, or a custom date range — with your
+lifetime totals, every mow (date, zones, area, %, time, battery) and a per-zone breakdown. And the
+camera you open from the map has a new **Keep camera on** switch: turn it on and the live view stays up
+when you click into another window or minimize, instead of stopping to save data (on 4G it keeps using
+cellular data while hidden, so turn it off when you're done). It only affects that camera, never remote
+control. Also fixed: on **iPhone/Safari** — especially with the Toolkit added to the Home Screen —
+tapping **Log in** could do nothing, because Safari auto-filled a hidden field with an invalid value
+that silently blocked the form; sign-in now goes through.
+
 ### v1.53.1 — Remote control recovers when the camera drops
 
 Driving the mower by hand puts it into remote control, where it ignores Resume until it is told to

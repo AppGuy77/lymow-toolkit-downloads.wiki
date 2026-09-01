@@ -10,6 +10,8 @@ buona una segnalazione di bug.
 
 I tuoi tagli completati e i totali progressivi: area tagliata, tempo impiegato, tagli completati.
 
+**Scaricala.** La sezione Cronologia tagli ha un **Intervallo di esportazione** — Oggi, Questa settimana, Ultimi 30 giorni, Tutti, o un da/a personalizzato — con **📋 Copia · ⬇ CSV · ⬇ TXT**. Il file è organizzato in tre parti: i tuoi **totali complessivi**, **ogni taglio** dell'intervallo (data, zone, area, %, tempo e batteria usata) e un **dettaglio per zona**. Le impostazioni per zona sono le tue impostazioni della mappa **attuali**, perché il robot memorizza quali zone ha tagliato ogni passata e la relativa area/tempo/%, ma non le impostazioni usate in quel momento. Un'esportazione grande di **Tutti** legge tutta la cronologia nel cloud, quindi può richiedere un momento — i pulsanti mostrano un indicatore di caricamento e restano disattivati finché il file non è pronto, così basta un tocco.
+
 ## Diagnostica in tempo reale 🧰
 
 - **Motore e lame** — i problemi di trazione e lame che il robot segnala, in parole semplici:

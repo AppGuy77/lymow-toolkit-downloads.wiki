@@ -10,6 +10,8 @@ um bom relatório de erro.
 
 Os seus cortes concluídos e os totais acumulados: área cortada, tempo gasto, cortes concluídos.
 
+**Transfira-o.** A secção Histórico de cortes tem um **Intervalo de exportação** — Hoje, Esta semana, Últimos 30 dias, Todos, ou um de/até personalizado — com **📋 Copiar · ⬇ CSV · ⬇ TXT**. O ficheiro está organizado em três partes: os seus **totais acumulados**, **cada corte** do intervalo (data, zonas, área, %, tempo e bateria usada) e uma **repartição por zona**. As definições por zona são as suas definições de mapa **atuais**, porque o robô guarda que zonas cada corte cortou e a sua área/tempo/%, mas não as definições que usou na altura. Uma exportação grande de **Todos** lê todo o histórico na nuvem, por isso pode demorar um momento — os botões mostram um indicador de progresso e ficam desativados até o ficheiro estar pronto, por isso basta um toque.
+
 ## Diagnóstico em direto 🧰
 
 - **Motor e lâminas** — problemas de tração e de lâminas comunicados pelo robô, em linguagem simples:

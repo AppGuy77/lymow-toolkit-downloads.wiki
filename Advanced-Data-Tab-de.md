@@ -10,6 +10,8 @@ Fehlerbericht.
 
 Deine abgeschlossenen Mähvorgänge und die laufenden Summen: gemähte Fläche, aufgewendete Zeit, abgeschlossene Mähvorgänge.
 
+**Lade ihn herunter.** Der Bereich Mähverlauf hat einen **Exportzeitraum** — Heute, Diese Woche, Letzte 30 Tage, Alle oder einen eigenen von/bis — mit **📋 Copy · ⬇ CSV · ⬇ TXT**. Die Datei ist in drei Teile gegliedert: deine **Gesamtwerte**, **jeden Mähvorgang** im Zeitraum (Datum, Zonen, Fläche, %, Zeit und verbrauchter Akku) und eine **Aufschlüsselung pro Zone**. Die Einstellungen pro Zone sind deine **aktuellen** Karteneinstellungen, denn der Mäher speichert, welche Zonen jeder Mähvorgang gemäht hat, sowie dessen Fläche/Zeit/%, aber nicht die Einstellungen, die er damals verwendet hat. Ein großer **Alle**-Export liest den gesamten Cloud-Verlauf, daher kann er einen Moment dauern — die Schaltflächen zeigen einen Ladekreis und bleiben deaktiviert, bis die Datei fertig ist, sodass ein Tipp genügt.
+
 ## Live-Diagnose 🧰
 
 - **Motor und Messer** — Antriebs- und Messerprobleme, die der Mäher meldet, verständlich erklärt:

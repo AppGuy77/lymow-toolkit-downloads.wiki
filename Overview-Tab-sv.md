@@ -39,10 +39,7 @@ Dina riktiga RTK-zoner, ritade över satellit- eller kartbilder.
 - Klipparen, laddstationen och RTK-basen ritas i **verklig storlek** (klipparen är 56 cm
   bred) och behåller rätt storlek när du zoomar. Klipparen glider mjukt mellan GPS-uppdateringarna
   i stället för att hoppa.
-- **📷 Kameraikon** (uppe till höger) öppnar livevyn utan att lämna kartan. Kameran är inte
-  längre bara för visning: **Återuppta / Pausa**, **Docka** (som blir **⚠ Kvittera fel** vid ett fel) och
-  **Avbryt uppdrag** sitter direkt på bilden, så att du kan agera på det du ser — kvittera ett fel, docka,
-  avbryta — utan att stänga kameran. En banner talar om för dig om klipparen har stannat på ett fel.
+- **📷 Kameraikon** (uppe till höger) öppnar livevyn utan att lämna kartan. Kameran är inte längre bara för visning: **Återuppta / Pausa**, **Docka** (som blir **⚠ Kvittera fel** vid ett fel) och **Avbryt uppdrag** sitter direkt på bilden, så att du kan agera på det du ser — kvittera ett fel, docka, avbryta — utan att stänga kameran. En banner talar om för dig om klipparen har stannat på ett fel. En **Håll kameran på**-brytare (i popup-fönstret och dess helskärm) håller livevyn igång när du klickar in i ett annat fönster eller minimerar, i stället för att stanna för att spara data — den påverkar bara den här kameran, aldrig fjärrstyrning, och på 4G fortsätter den använda mobildata medan fönstret är dolt.
 - **🎯 Centrera på klipparen** (strax under kameraikonen) hoppar med kartan till klipparen och zoomar in
   på den — för när du har panorerat iväg för att titta på hela tomten, eller är inzoomad i en zon
   och inte hittar maskinen. Den flyttar bara kartan: klipparen rörs inte, och dina lager och

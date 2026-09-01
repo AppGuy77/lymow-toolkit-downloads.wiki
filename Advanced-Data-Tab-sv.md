@@ -10,6 +10,8 @@ en bra felrapport.
 
 Dina slutförda klippningar och de löpande totalsummorna: klippt yta, nedlagd tid, slutförda klippningar.
 
+**Ladda ner den.** Avsnittet Klipphistorik har ett **Exportintervall** — I dag, Denna vecka, Senaste 30 dagarna, Alla eller ett anpassat från/till — med **📋 Copy · ⬇ CSV · ⬇ TXT**. Filen är indelad i tre delar: dina **löpande totalsummor**, **varje klippning** i intervallet (datum, zoner, yta, %, tid och förbrukat batteri) och en **uppdelning per zon**. Inställningarna per zon är dina **nuvarande** kartinställningar, eftersom klipparen lagrar vilka zoner varje klippning klippte och dess yta/tid/%, men inte de inställningar den använde vid tillfället. En stor **Alla**-export läser hela molnhistoriken, så den kan ta en stund — knapparna visar en spinner och förblir inaktiverade tills filen är klar, så en tryckning räcker.
+
 ## Livediagnostik 🧰
 
 - **Motor och kniv** — drivnings- och knivproblem som klipparen rapporterar, på vanlig svenska:

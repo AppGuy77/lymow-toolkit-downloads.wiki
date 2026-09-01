@@ -10,6 +10,8 @@ parengti gerą pranešimą apie klaidą.
 
 Jūsų užbaigti pjovimai ir bendros sumos: nupjautas plotas, sugaištas laikas, užbaigti pjovimai.
 
+**Atsisiųskite tai.** Pjovimo istorijos skiltyje yra **eksportavimo diapazonas** — Šiandien, Šią savaitę, Paskutinės 30 dienų, Visos arba pasirinktinis nuo/iki — su **📋 Copy · ⬇ CSV · ⬇ TXT**. Failas suskirstytas į tris dalis: jūsų **bendra statistika**, **kiekvienas pjovimas** diapazone (data, zonos, plotas, %, laikas ir sunaudotas akumuliatorius) ir **suskirstymas pagal zonas**. Zonų nustatymai yra jūsų **dabartiniai** žemėlapio nustatymai, nes vejapjovė išsaugo, kurias zonas nupjovė kiekvienas pjovimas, ir jo plotą/laiką/%, bet ne nustatymus, kuriuos naudojo tuo metu. Didelis **Visos** eksportas nuskaito visą debesies istoriją, todėl tai gali užtrukti — mygtukai rodo įkėlimo ikoną ir lieka neaktyvūs, kol failas paruoštas, todėl pakanka vieno paspaudimo.
+
 ## Tiesioginė diagnostika 🧰
 
 - **Variklis ir peiliai** — važiavimo ir peilių problemos, kurias praneša vejapjovė, aiškia kalba:

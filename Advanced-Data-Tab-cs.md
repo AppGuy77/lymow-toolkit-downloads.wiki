@@ -9,6 +9,8 @@ ale právě sem se podíváte, když se něco pokazí, a právě z toho vznikne 
 
 Vaše dokončená sekání a průběžné součty: posekaná plocha, strávený čas, počet dokončených sekání.
 
+**Stáhněte si to.** Sekce Historie sekání má **Rozsah exportu** — Dnes, Tento týden, Posledních 30 dní, Vše, nebo vlastní od/do — s **📋 Copy · ⬇ CSV · ⬇ TXT**. Soubor je uspořádán do tří částí: vaše **celkové součty**, **každé sekání** v daném rozsahu (datum, zóny, plocha, %, čas a spotřebovaná baterie) a **rozpis podle zón**. Nastavení podle zón odpovídá vašemu **aktuálnímu** nastavení mapy, protože sekačka ukládá, které zóny každé sekání posekalo, a jeho plochu/čas/%, ale ne nastavení, které tehdy použila. Velký export **Vše** načítá celou historii z cloudu, takže může chvíli trvat — tlačítka zobrazí ukazatel průběhu a zůstanou neaktivní, dokud není soubor připraven, takže stačí jedno klepnutí.
+
 ## Živá diagnostika 🧰
 
 - **Motor a nože** — problémy s pojezdem a noži, které sekačka hlásí, srozumitelně vysvětlené:

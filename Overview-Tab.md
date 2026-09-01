@@ -42,7 +42,10 @@ Your real RTK zones, drawn over satellite or street imagery.
 - **📷 Camera icon** (upper right) opens the live view without leaving the map. The camera is no
   longer view-only: **Resume / Pause**, **Dock** (which becomes **⚠ Clear Fault** on a fault) and
   **Cancel Task** sit right on the picture, so you can act on what you see — clear a fault, dock,
-  cancel — without closing the camera. A banner tells you if the mower has stopped on a fault.
+  cancel — without closing the camera. A banner tells you if the mower has stopped on a fault. A
+  **Keep camera on** switch (in the pop-up and its fullscreen) keeps the live view running when you
+  click into another window or minimize, instead of stopping to save data — it only affects this
+  camera, never remote control, and on 4G it keeps using cellular data while the window is hidden.
 - **🎯 Center on the mower** (just below the camera icon) jumps the map to the mower and zooms in
   on it — for when you've panned off looking at the whole property, or you're zoomed into a zone
   and can't find the machine. It only moves the map: the mower isn't touched, and your overlays and

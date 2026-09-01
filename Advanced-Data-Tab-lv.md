@@ -10,6 +10,8 @@ sagatavot labu kļūdu ziņojumu.
 
 Jūsu pabeigtās pļaušanas un kopējie rādītāji: nopļautā platība, patērētais laiks, pabeigtās pļaušanas.
 
+**Lejupielādējiet to.** Pļaušanas vēstures sadaļā ir **eksportēšanas diapazons** — Šodien, Šonedēļ, Pēdējās 30 dienas, Visi vai pielāgots no/līdz — ar **📋 Copy · ⬇ CSV · ⬇ TXT**. Fails ir sakārtots trīs daļās: jūsu **kopsummas**, **katra pļaušana** diapazonā (datums, zonas, platība, %, laiks un patērētais akumulators) un **sadalījums pa zonām**. Zonu iestatījumi ir jūsu **pašreizējie** kartes iestatījumi, jo pļāvējs saglabā, kuras zonas nopļāva katra pļaušana, un tās platību/laiku/%, bet ne iestatījumus, ko tas izmantoja tajā laikā. Liels **Visi** eksports nolasa visu mākoņa vēsturi, tāpēc tas var aizņemt brīdi — pogas rāda ielādes ikonu un paliek atspējotas, līdz fails ir gatavs, tāpēc pietiek ar vienu pieskārienu.
+
 ## Diagnostika reāllaikā 🧰
 
 - **Motors un asmeņi** — piedziņas un asmeņu problēmas, ko pļāvējs ziņo, vienkāršā valodā:

@@ -9,6 +9,8 @@ mindennapi nyíráshoz – de ide néz, ha valami elromlott, és ez az, amiből 
 
 A befejezett nyírások és a folyamatos összesítők: nyírt terület, eltöltött idő, befejezett nyírások.
 
+**Töltse le.** A Nyírási előzmények szakaszban van egy **Exportálási tartomány** — Ma, Ez a hét, Utolsó 30 nap, Összes, vagy egyéni -tól/-ig — a **📋 Copy · ⬇ CSV · ⬇ TXT** gombokkal. A fájl három részből áll: az **élettartam-összesítők**, a tartományba eső **minden nyírás** (dátum, zónák, terület, %, idő és felhasznált akkumulátor), valamint egy **zónánkénti bontás**. A zónánkénti beállítások az Ön **jelenlegi** térképbeállításai, mert a fűnyíró azt tárolja, mely zónákat nyírt le az egyes nyírások, és azok területét/idejét/%-át, de nem a használt beállításokat. Egy nagy **Összes** export a teljes felhő-előzményt beolvassa, így eltarthat egy pillanatig — a gombok egy forgó jelzést mutatnak, és letiltva maradnak, amíg a fájl el nem készül, így egyetlen koppintás elég.
+
 ## Élő diagnosztika 🧰
 
 - **Motor és kés** – a fűnyíró által jelentett hajtási és késproblémák közérthetően:

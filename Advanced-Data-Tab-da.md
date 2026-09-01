@@ -10,6 +10,8 @@ en god fejlrapport.
 
 Dine gennemførte klipninger og de løbende totaler: klippet areal, brugt tid, gennemførte klipninger.
 
+**Hent den.** Afsnittet Klippehistorik har et **Eksportinterval** — I dag, Denne uge, Sidste 30 dage, Alle eller et brugerdefineret fra/til — med **📋 Copy · ⬇ CSV · ⬇ TXT**. Filen er inddelt i tre dele: dine **samlede totaler**, **hver klipning** i intervallet (dato, zoner, areal, %, tid og brugt batteri) og en **opdeling pr. zone**. Indstillingerne pr. zone er dine **nuværende** kortindstillinger, fordi plæneklipperen gemmer, hvilke zoner hver klipning klippede samt dens areal/tid/%, men ikke de indstillinger, den brugte på det tidspunkt. En stor **Alle**-eksport læser hele skyhistorikken, så den kan tage et øjeblik — knapperne viser en spinner og forbliver deaktiverede, indtil filen er klar, så ét tryk er nok.
+
 ## Live-diagnostik 🧰
 
 - **Motor og knive** — kørsels- og knivproblemer, som plæneklipperen melder, i almindeligt sprog:

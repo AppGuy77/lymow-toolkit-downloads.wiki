@@ -10,6 +10,8 @@ dobré hlásenie chyby.
 
 Vaše dokončené kosenia a priebežné súčty: pokosená plocha, strávený čas, dokončené kosenia.
 
+**Stiahnite si to.** Sekcia História kosenia má **Rozsah exportu** — Dnes, Tento týždeň, Posledných 30 dní, Všetko, alebo vlastný od/do — s **📋 Copy · ⬇ CSV · ⬇ TXT**. Súbor je usporiadaný do troch častí: vaše **celkové súčty za celú dobu**, **každé kosenie** v danom rozsahu (dátum, zóny, plocha, %, čas a spotrebovaná batéria) a **rozpis podľa zón**. Nastavenia podľa zón zodpovedajú vášmu **aktuálnemu** nastaveniu mapy, pretože kosačka ukladá, ktoré zóny každé kosenie pokosilo, a jeho plochu/čas/%, ale nie nastavenia, ktoré vtedy použila. Veľký export **Všetko** načíta celú históriu z cloudu, takže to môže chvíľu trvať — tlačidlá zobrazia ukazovateľ priebehu a zostanú neaktívne, kým nie je súbor pripravený, takže stačí jedno ťuknutie.
+
 ## Živá diagnostika 🧰
 
 - **Motor a nože** — problémy s pohonom a nožmi, ktoré kosačka hlási, jednoducho a zrozumiteľne:
