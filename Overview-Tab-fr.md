@@ -39,7 +39,7 @@ Vos vraies zones RTK, dessinées sur une imagerie satellite ou un plan.
 - La tondeuse, la station et la base RTK sont dessinées à leur **taille réelle** (la tondeuse fait 56 cm
   de large) et restent à la bonne échelle quand vous zoomez. La tondeuse glisse en douceur entre deux mises à jour GPS
   au lieu de sauter.
-- **📷 Icône caméra** (en haut à droite) ouvre la vue en direct sans quitter la carte.
+- **📷 Icône caméra** (en haut à droite) ouvre la vue en direct sans quitter la carte. La caméra n'est plus seulement en lecture : **Reprendre / Pause**, **Station** (qui devient **⚠ Effacer l'erreur** en cas d'erreur) et **Annuler la tâche** se trouvent directement sur l'image, pour que vous puissiez agir sur ce que vous voyez — effacer une erreur, renvoyer à la station, annuler — sans fermer la caméra. Une bannière vous indique si la tondeuse s'est arrêtée sur une erreur.
 - **🎯 Centrer sur la tondeuse** (juste sous l'icône caméra) amène la carte sur la tondeuse et zoome
   dessus — pour quand vous vous êtes éloigné en regardant toute la propriété, ou que vous êtes zoomé dans une zone
   et ne retrouvez plus la machine. Cela ne déplace que la carte : la tondeuse n'est pas touchée, et vos calques et

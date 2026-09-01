@@ -39,7 +39,10 @@ Your real RTK zones, drawn over satellite or street imagery.
 - The mower, dock, and RTK base are drawn at **true real-world size** (the mower is 22 inches
   wide) and stay correctly sized as you zoom. The mower glides smoothly between GPS updates
   instead of jumping.
-- **📷 Camera icon** (upper right) opens the live view without leaving the map.
+- **📷 Camera icon** (upper right) opens the live view without leaving the map. The camera is no
+  longer view-only: **Resume / Pause**, **Dock** (which becomes **⚠ Clear Fault** on a fault) and
+  **Cancel Task** sit right on the picture, so you can act on what you see — clear a fault, dock,
+  cancel — without closing the camera. A banner tells you if the mower has stopped on a fault.
 - **🎯 Center on the mower** (just below the camera icon) jumps the map to the mower and zooms in
   on it — for when you've panned off looking at the whole property, or you're zoomed into a zone
   and can't find the machine. It only moves the map: the mower isn't touched, and your overlays and

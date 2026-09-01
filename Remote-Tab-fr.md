@@ -110,14 +110,16 @@ tournent manuellement, le Toolkit **les arrête** plutôt que de vous afficher u
 
 ### Commandes sur la caméra plein écran (onglet Télécommande uniquement)
 
-Piloter à la main ne veut plus dire quitter l'image. Dans la vue plein écran de cet onglet, vous disposez de
-(la fenêtre caméra de l'Aperçu reste en lecture seule) :
+Piloter à la main ne veut plus dire quitter l'image. Dans la vue plein écran de cet onglet, vous disposez de :
 
 - **Boutons de vitesse des lames** sur la droite, à côté du joystick — Éco, Std, Puis., Turbo et **Désactivé**.
   Si les lames tournent déjà, toucher une vitesse la change immédiatement. Si elles sont arrêtées,
   en toucher une **les démarre**, il demande donc d'abord confirmation et exige toujours la caméra en direct.
 - **Vitesse de pilotage** et **hauteur de coupe** le long du bas. La vitesse de pilotage s'applique instantanément (rien n'est
   envoyé à la tondeuse tant que vous ne pilotez pas réellement) ; la hauteur de coupe est envoyée quand vous relâchez le curseur.
+- **Boutons de tâche** — **Reprendre / Pause**, **Station** et **Annuler la tâche** — pour arrêter la tondeuse, la renvoyer à la station ou la reprendre sans quitter la vidéo. Si la tondeuse s'est arrêtée sur une erreur, une bannière vous en indique la raison et le bouton Station devient **⚠ Effacer l'erreur**. Ces mêmes boutons se trouvent aussi sur la caméra en pop-up de la page Aperçu, qui n'est plus seulement en lecture.
+
+**La télécommande efface une erreur pour vous.** Une tondeuse arrêtée sur une erreur ne bougera pas lorsque vous poussez le joystick tant que l'erreur n'est pas effacée. À partir de la **v1.53.0**, ouvrir la caméra pour piloter la tondeuse à la main efface automatiquement une erreur qui l'avait arrêtée, de sorte qu'elle bouge dès que vous la dirigez — un message vous indique que cela a eu lieu.
 
 À partir de la **v1.50.2**, le curseur de hauteur de coupe **suit l'état de la tondeuse** — il montre la hauteur de tonte, de passage ou
 de station que la tondeuse utilise réellement, et elle est appliquée sur la tondeuse au démarrage de la caméra de la télécommande. Un

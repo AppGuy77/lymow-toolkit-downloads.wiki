@@ -39,7 +39,7 @@ Vaše skutečné RTK zóny, vykreslené nad satelitními nebo uličními snímky
 - Sekačka, nabíjecí stanice a základna RTK jsou vykresleny ve **skutečné reálné velikosti** (sekačka je
   56 cm široká) a při přiblížení zůstávají správně velké. Sekačka mezi aktualizacemi GPS plynule klouže
   místo poskakování.
-- **📷 Ikona kamery** (vpravo nahoře) otevře živý pohled, aniž byste opustili mapu.
+- **📷 Ikona kamery** (vpravo nahoře) otevře živé zobrazení, aniž byste opustili mapu. Kamera už není jen ke sledování: přímo na obraze jsou **Pokračovat / Pozastavit**, **Do stanice** (které se při poruše změní na **⚠ Vymazat poruchu**) a **Zrušit úlohu**, takže můžete jednat podle toho, co vidíte — vymazat poruchu, poslat do stanice, zrušit — aniž byste kameru zavírali. Banner vám oznámí, pokud se sekačka zastavila kvůli poruše.
 - **🎯 Vycentrovat na sekačku** (hned pod ikonou kamery) přesune mapu na sekačku a přiblíží se
   k ní — pro případy, kdy jste odjeli pohledem přes celý pozemek nebo jste přiblížení v zóně
   a stroj nemůžete najít. Pohne to jen mapou: sekačky se to nedotkne a vaše překryvy a

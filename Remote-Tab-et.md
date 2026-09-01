@@ -109,14 +109,16 @@ et terad on Turbol. Kui kiirust tõesti ei ole võimalik teada, samal ajal kui t
 
 ### Juhtnupud täisekraani kaameral (ainult kaugjuhtimise vaheleht)
 
-Käsitsi sõitmine ei tähenda enam pildilt lahkumist. Selle vahelehe täisekraanivaates saad
-(Ülevaate kaamera hüpikaken jääb ainult vaatamiseks):
+Käsitsi sõitmine ei tähenda enam pildilt lahkumist. Selle vahelehe täisekraanivaates saad:
 
 - **Terade kiiruse nupud** paremas servas, juhtkangi kõrval — Eco, Std, Pwr, Turbo ja **Väljas**.
   Kui terad juba keerlevad, muudab kiiruse puudutamine seda kohe. Kui need on väljas, **käivitab**
   ühe puudutamine need, nii et see küsib enne üle ja vajab endiselt otsekaamerat.
 - **Sõidukiirus** ja **lõikekõrgus** all ääres. Sõidukiirus rakendub kohe (niidukile ei saadeta
   midagi enne, kui sa tegelikult juhtima hakkad); lõikekõrgus saadetakse siis, kui liuguri lahti lased.
+- **Töönupud** — **Jätka / Paus**, **Laadimisjaama** ja **Tühista töö** — nii saad niiduki peatada, laadimisjaama saata või selle tööd jätkata videost lahkumata. Kui niiduk on tõrke tõttu peatunud, ütleb bänner sulle põhjuse ja nupp Laadimisjaama muutub nupuks **⚠ Kustuta rike**. Needsamad nupud on ka Ülevaate lehe hüpikkaameras, mis ei ole enam ainult vaatamiseks.
+
+**Kaugjuhtimine kustutab rikke sinu eest.** Vea tõttu peatunud niiduk ei liigu juhtkangi lükkamisel enne, kui viga on kustutatud. Alates **v1.53.0** kustutab käsitsi sõitmiseks kaamera avamine automaatselt rikke, mis oli niiduki peatanud, nii et see liigub kohe, kui hakkad rooli keerama — sa saad selle kohta teate.
 
 Alates **v1.50.2** **järgib lõikekõrguse liugur niiduki olekut** — see näitab niitmis-, koridori- või
 laadimisjaama kõrgust, mida niiduk tegelikult kasutab, ja seatakse niidukile, kui kaugkaamera käivitub.

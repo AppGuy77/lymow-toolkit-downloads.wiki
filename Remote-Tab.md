@@ -110,14 +110,22 @@ running manually, the toolkit **stops them** rather than showing you an unknown.
 
 ### Controls on the fullscreen camera (Remote tab only)
 
-Driving by hand no longer means leaving the picture. In this tab's fullscreen view you get
-(the Overview camera popup stays view-only):
+Driving by hand no longer means leaving the picture. In this tab's fullscreen view you get:
 
 - **Blade speed buttons** down the right, beside the joystick — Eco, Std, Pwr, Turbo, and **Off**.
   If the blades are already spinning, tapping a speed changes it straight away. If they are off,
   tapping one **starts them**, so it asks first and still needs the live camera.
 - **Drive speed** and **cut height** along the bottom. Drive speed applies instantly (nothing is
   sent to the mower until you actually steer); cut height is sent when you let go of the slider.
+- **Task buttons** — **Resume / Pause**, **Dock** and **Cancel Task** — so you can stop, dock or
+  resume the mower without leaving the video. If the mower has stopped on a fault, a banner tells you
+  why and the Dock button becomes **⚠ Clear Fault**. These same buttons are also on the Overview
+  page's pop-up camera, which is no longer view-only.
+
+**Remote control clears a fault for you.** A mower stopped on an error will not move when you push the
+joystick until the error is cleared. From **v1.53.0**, opening the camera to drive the mower by hand
+clears a fault that had stopped it automatically, so it moves as soon as you steer — you get a message
+saying it happened.
 
 From **v1.50.2** the cut height slider **follows the mower's state** — it shows the mow, channel or
 docked height the mower is actually using, and is set on the mower when the remote camera starts. An

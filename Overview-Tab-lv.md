@@ -39,7 +39,7 @@ Jūsu īstās RTK zonas, uzzīmētas virs satelīta vai ielu attēliem.
 - Pļāvējs, uzlādes stacija un RTK bāze tiek zīmēti **īstajā reālajā izmērā** (pļāvējs ir 22 collas
   plats) un paliek pareizā izmērā, kad tuvināt. Pļāvējs vienmērīgi slīd starp GPS atjauninājumiem,
   nevis lēkā.
-- **📷 Kameras ikona** (augšā pa labi) atver tiešraidi, neatstājot karti.
+- **📷 Kameras ikona** (augšējā labajā stūrī) atver tiešraides skatu, neatstājot karti. Kamera vairs nav tikai skatīšanai: **Turpināt / Pauze**, **Uz staciju** (kas kļūmes gadījumā kļūst par **⚠ Notīrīt kļūmi**) un **Atcelt uzdevumu** atrodas tieši uz attēla, tāpēc jūs varat rīkoties pēc tā, ko redzat — notīrīt kļūmi, nosūtīt uz staciju, atcelt — neaizverot kameru. Baneris pasaka, ja pļāvējs ir apstājies kļūmes dēļ.
 - **🎯 Centrēt uz pļāvēju** (tieši zem kameras ikonas) pārvieto karti uz pļāvēju un pietuvina
   tam — noderīgi, kad esat aizvirzījuši skatu, apskatot visu īpašumu, vai esat pietuvinājuši zonu
   un neatrodat mašīnu. Tas pārvieto tikai karti: pļāvējs netiek aiztikts, un jūsu pārklājumi un

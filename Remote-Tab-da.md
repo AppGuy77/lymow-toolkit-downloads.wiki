@@ -110,14 +110,22 @@ manuelt, **stopper Toolkittet dem** i stedet for at vise dig noget ukendt.
 
 ### Knapper på kameraet i fuld skærm (kun fanen Fjernstyring)
 
-At køre manuelt betyder ikke længere, at du skal forlade billedet. I denne fanes visning i fuld skærm får du
-(kameravinduet i Oversigt er stadig kun til at se med):
+Manuel kørsel betyder ikke længere, at du skal forlade billedet. I denne fanes visning i fuld skærm får du:
 
 - **Knivhastighedsknapper** ned langs højre side, ved siden af joysticket — Eco, Std, Pwr, Turbo og **Fra**.
   Drejer knivene allerede, ændrer et tryk på en hastighed den med det samme. Er de slået fra,
   **starter** et tryk på en af dem knivene, så det spørger først og kræver stadig livekameraet.
 - **Kørehastighed** og **klippehøjde** langs bunden. Kørehastigheden gælder med det samme (intet sendes
   til plæneklipperen, før du faktisk styrer); klippehøjden sendes, når du slipper skyderen.
+- **Opgaveknapper** — **Genoptag / Pause**, **Ladestation** og **Annuller opgave** — så du kan stoppe, sende til
+  ladestationen eller genoptage plæneklipperen uden at forlade videoen. Hvis plæneklipperen er stoppet på en fejl, fortæller en banner dig
+  hvorfor, og Ladestation-knappen bliver til **⚠ Ryd fejl**. De samme knapper findes også på Oversigt-
+  sidens pop op-kamera, som ikke længere kun er til visning.
+
+**Fjernstyring rydder en fejl for dig.** En plæneklipper, der er stoppet på en fejl, bevæger sig ikke, når du skubber til
+joysticket, før fejlen er ryddet. Fra **v1.53.0** rydder det at åbne kameraet for at køre plæneklipperen manuelt
+automatisk en fejl, der havde stoppet den, så den bevæger sig, så snart du styrer — du får en besked
+om, at det skete.
 
 Fra **v1.50.2** **følger klippehøjde-skyderen plæneklipperens tilstand** — den viser den klippe-, kanal- eller
 ladestationshøjde, plæneklipperen faktisk bruger, og den sættes på plæneklipperen, når fjernkameraet starter. En

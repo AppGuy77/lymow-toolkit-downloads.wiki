@@ -110,14 +110,22 @@ körs manuellt **stoppar Toolkit dem** i stället för att visa dig ett okänt v
 
 ### Reglage på helskärmskameran (endast fliken Fjärrstyrning)
 
-Att köra för hand betyder inte längre att lämna bilden. I den här flikens helskärmsvy får du
-(kamerapopupen i Översikt förblir enbart för visning):
+Att köra för hand innebär inte längre att du lämnar bilden. I den här flikens helskärmsvy får du:
 
 - **Knivhastighetsknappar** längs högerkanten, bredvid joysticken — Eco, Std, Pwr, Turbo och **Av**.
   Om knivarna redan snurrar byter ett tryck på en hastighet direkt. Om de är av
   **startar** ett tryck dem, så den frågar först och kräver fortfarande livekameran.
 - **Körhastighet** och **klipphöjd** längs nederkanten. Körhastigheten gäller direkt (inget
   skickas till klipparen förrän du faktiskt styr); klipphöjden skickas när du släpper reglaget.
+- **Uppdragsknappar** — **Återuppta / Pausa**, **Docka** och **Avbryt uppdrag** — så att du kan stoppa, docka eller
+  återuppta klipparen utan att lämna videon. Om klipparen har stannat på ett fel talar en banner om för dig
+  varför, och Docka-knappen blir **⚠ Kvittera fel**. Samma knappar finns även på Översikt-
+  sidans pop up-kamera, som inte längre bara är för visning.
+
+**Fjärrstyrning kvitterar ett fel åt dig.** En klippare som stannat på ett fel rör sig inte när du för
+joysticken förrän felet är kvitterat. Från **v1.53.0** kvitterar det att öppna kameran för att köra klipparen för hand
+automatiskt ett fel som hade stoppat den, så att den rör sig så fort du styr — du får ett meddelande
+om att det hände.
 
 Från **v1.50.2** **följer** klipphöjdsreglaget **klipparens tillstånd** — det visar den klipp-, passage- eller
 dockningshöjd klipparen faktiskt använder, och den ställs in på klipparen när fjärrkameran startar. Ett

@@ -39,7 +39,7 @@ As suas zonas RTK reais, desenhadas sobre imagens de satélite ou de mapa de rua
 - O robô, a estação e a estação base RTK são desenhados ao **tamanho real** (o robô tem 22 polegadas
   de largura) e mantêm as proporções corretas à medida que amplia. O robô desliza suavemente entre
   atualizações de GPS em vez de saltar.
-- **📷 Ícone da câmara** (canto superior direito) abre a vista em direto sem sair do mapa.
+- **📷 Ícone da câmara** (canto superior direito) abre a vista em direto sem sair do mapa. A câmara já não é apenas para visualização: **Retomar / Pausa**, **Estação** (que passa a **⚠ Limpar erro** quando há um erro) e **Cancelar tarefa** ficam mesmo sobre a imagem, para que possa agir sobre o que vê — limpar um erro, enviar para a estação, cancelar — sem fechar a câmara. Um aviso indica-lhe se o robô parou devido a um erro.
 - **🎯 Centrar no robô** (mesmo por baixo do ícone da câmara) salta com o mapa para o robô e amplia
   sobre ele — para quando se deslocou para ver toda a propriedade, ou está ampliado numa zona e não
   encontra a máquina. Só move o mapa: o robô não é tocado, e as suas sobreposições e o alinhamento das

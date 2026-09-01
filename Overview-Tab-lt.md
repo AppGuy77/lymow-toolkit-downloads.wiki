@@ -39,7 +39,7 @@ Jūsų tikros RTK zonos, nupieštos ant palydovinių arba gatvių vaizdų.
 - Vejapjovė, stotelė ir RTK bazė piešiamos **tikru realaus pasaulio dydžiu** (vejapjovė yra 22 colių
   pločio) ir išlieka tinkamo dydžio keičiant mastelį. Vejapjovė sklandžiai slysta tarp GPS atnaujinimų,
   o ne šokinėja.
-- **📷 Kameros piktograma** (viršuje dešinėje) atidaro tiesioginį vaizdą neišeinant iš žemėlapio.
+- **📷 Kameros piktograma** (viršuje dešinėje) atveria tiesioginį vaizdą neišeinant iš žemėlapio. Kamera nebėra skirta tik stebėti: **Tęsti / Pristabdyti**, **Į stotelę** (kuris gedimo atveju tampa **⚠ Pašalinti gedimą**) ir **Atšaukti užduotį** yra tiesiai ant vaizdo, todėl galite veikti pagal tai, ką matote — pašalinti gedimą, siųsti į stotelę, atšaukti — neuždarydami kameros. Juosta praneša, jei vejapjovė sustojo dėl gedimo.
 - **🎯 Centruoti ties vejapjove** (tik po kameros piktograma) perkelia žemėlapį prie vejapjovės ir priartina
   ją — kai nustūmėte vaizdą apžiūrinėdami visą sklypą arba kai priartinote zoną
   ir nerandate mašinos. Jis tik perkelia žemėlapį: vejapjovė nepaliečiama, o jūsų sluoksniai ir

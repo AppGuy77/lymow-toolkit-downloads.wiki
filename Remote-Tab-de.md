@@ -110,14 +110,16 @@ nicht, die Messer liefen auf Turbo. Wo die Stufe beim manuellen Messerlauf wirkl
 
 ### Bedienelemente auf der Vollbild-Kamera (nur im Tab Fernsteuerung)
 
-Von Hand fahren heißt nicht mehr, das Bild zu verlassen. In der Vollbildansicht dieses Tabs bekommst du
-(das Kamera-Popup der Übersicht bleibt reine Ansicht):
+Selbst fahren bedeutet nicht mehr, das Bild zu verlassen. In der Vollbildansicht dieses Tabs bekommst du:
 
 - **Messerdrehzahl-Schaltflächen** rechts, neben dem Joystick — Eco, Std, Pwr, Turbo und **Aus**.
   Drehen die Messer bereits, ändert ein Tipp auf eine Stufe sie sofort. Sind sie aus, **startet** ein Tipp
   darauf die Messer, deshalb fragt er erst nach und braucht weiterhin die Live-Kamera.
 - **Fahrgeschwindigkeit** und **Schnitthöhe** unten am Rand. Die Fahrgeschwindigkeit gilt sofort (an den Mäher
   wird nichts gesendet, bis du tatsächlich lenkst); die Schnitthöhe wird gesendet, wenn du den Regler loslässt.
+- **Aufgaben-Schaltflächen** — **Fortsetzen / Pausieren**, **Ladestation** und **Aufgabe abbrechen** — damit du den Mäher stoppen, andocken oder fortsetzen kannst, ohne das Video zu verlassen. Ist der Mäher auf einem Fehler stehen geblieben, sagt dir ein Banner warum, und die Schaltfläche Ladestation wird zu **⚠ Fehler löschen**. Dieselben Schaltflächen gibt es auch bei der Pop-up-Kamera der Übersichtsseite, die nicht mehr nur zum Ansehen da ist.
+
+**Die Fernsteuerung löscht einen Fehler für dich.** Ein Mäher, der auf einem Fehler stehen geblieben ist, bewegt sich nicht, wenn du den Joystick betätigst, bis der Fehler gelöscht ist. Ab **v1.53.0** löscht das Öffnen der Kamera, um den Mäher selbst zu fahren, einen Fehler, der ihn gestoppt hatte, automatisch, sodass er sich bewegt, sobald du lenkst — du bekommst eine Meldung, dass es passiert ist.
 
 Ab **v1.50.2** **folgt der Schnitthöhen-Regler dem Zustand des Mähers** — er zeigt die Mäh-, Verbindungsweg- oder
 Andockhöhe, die der Mäher tatsächlich verwendet, und wird beim Start der Fernsteuerungs-Kamera auf dem Mäher gesetzt.

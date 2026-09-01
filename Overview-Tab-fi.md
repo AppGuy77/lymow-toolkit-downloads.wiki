@@ -39,7 +39,10 @@ Oikeat RTK-alueesi piirrettyinä satelliitti- tai katukartan päälle.
 - Leikkuri, latausasema ja RTK-tukiasema piirretään **todellisessa koossaan** (leikkuri on 22 tuumaa
   leveä) ja pysyvät oikean kokoisina, kun zoomaat. Leikkuri liukuu pehmeästi GPS-päivitysten välillä
   sen sijaan, että hyppisi.
-- **📷 Kamerakuvake** (oikea yläkulma) avaa livenäkymän poistumatta kartalta.
+- **📷 Kamerakuvake** (oikeassa yläkulmassa) avaa livenäkymän poistumatta kartalta. Kamera ei ole
+  enää pelkkä katselunäkymä: **Jatka / Keskeytä**, **Latausasemalle** (josta tulee **⚠ Kuittaa vika** vian sattuessa) ja
+  **Peruuta tehtävä** ovat suoraan kuvassa, joten voit toimia näkemäsi perusteella — kuitata vian, lähettää
+  latausasemalle, peruuttaa — sulkematta kameraa. Banneri kertoo, jos leikkuri on pysähtynyt vikaan.
 - **🎯 Keskitä leikkuriin** (heti kamerakuvakkeen alla) siirtää kartan leikkurin kohdalle ja zoomaa
   siihen — kun olet vierittänyt sivuun katsomaan koko tonttia tai olet zoomannut alueeseen etkä löydä
   konetta. Se liikuttaa vain karttaa: leikkuriin ei kosketa, ja päällykset sekä kuvan kohdistus pysyvät

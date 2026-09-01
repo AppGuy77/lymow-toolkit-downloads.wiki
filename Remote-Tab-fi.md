@@ -108,14 +108,22 @@ tietää, Toolkit **pysäyttää ne** sen sijaan, että näyttäisi tuntemattoma
 
 ### Säätimet koko näytön kamerassa (vain Kauko-ohjaus-välilehdellä)
 
-Käsin ajaminen ei enää tarkoita kuvasta poistumista. Tämän välilehden koko näytön näkymässä saat käyttöösi
-(Yleiskuvan kameraikkuna pysyy vain katseltavana):
+Käsin ajaminen ei enää tarkoita kuvasta poistumista. Tämän välilehden koko näytön näkymässä saat:
 
 - **Terien nopeuspainikkeet** oikeassa reunassa, ohjaussauvan vieressä — Eco, Vakio, Teho, Turbo ja **Pois**.
   Jos terät jo pyörivät, nopeuden napauttaminen vaihtaa sen heti. Jos ne ovat pois päältä,
   napautus **käynnistää ne**, joten se kysyy ensin ja vaatii yhä livekameran.
 - **Ajonopeus** ja **leikkuukorkeus** alareunassa. Ajonopeus tulee voimaan heti (mitään ei
   lähetetä leikkurille ennen kuin oikeasti ohjaat); leikkuukorkeus lähetetään, kun päästät liukusäätimestä irti.
+- **Tehtäväpainikkeet** — **Jatka / Keskeytä**, **Latausasemalle** ja **Peruuta tehtävä** — joten voit pysäyttää, lähettää
+  latausasemalle tai jatkaa leikkuria poistumatta videosta. Jos leikkuri on pysähtynyt vikaan, banneri kertoo
+  miksi, ja Latausasemalle-painikkeesta tulee **⚠ Kuittaa vika**. Samat painikkeet ovat myös Yleiskuva-
+  sivun ponnahduskamerassa, joka ei ole enää pelkkä katselunäkymä.
+
+**Kauko-ohjaus kuittaa vian puolestasi.** Virheeseen pysähtynyt leikkuri ei liiku, kun työnnät
+ohjaussauvaa, ennen kuin virhe on kuitattu. Versiosta **v1.53.0** alkaen kameran avaaminen leikkurin käsin ajamista varten
+kuittaa automaattisesti sen pysäyttäneen vian, joten se liikkuu heti kun ohjaat — saat siitä
+ilmoituksen.
 
 **Versiosta v1.50.2** alkaen leikkuukorkeuden liukusäädin **seuraa leikkurin tilaa** — se näyttää leikkuu-,
 käytävä- tai latausasemakorkeuden, jota leikkuri oikeasti käyttää, ja se asetetaan leikkurille, kun etäkamera

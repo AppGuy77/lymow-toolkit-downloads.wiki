@@ -110,14 +110,16 @@ rankiniu būdu, Toolkit juos **sustabdo**, užuot rodžiusi nežinomą reikšmę
 
 ### Valdikliai viso ekrano kameroje (tik Nuotolinio valdymo kortelėje)
 
-Vairuojant ranka nebereikia palikti vaizdo. Šios kortelės viso ekrano vaizde turite
-(Apžvalgos kameros iškylantis langas lieka tik peržiūrai skirtas):
+Rankinis vairavimas nebereiškia, kad reikia palikti vaizdą. Šios kortelės viso ekrano režime turite:
 
 - **Peilių greičio mygtukai** dešinėje, šalia vairalazdės — Eco, Std, Pwr, Turbo ir **Išjungta**.
   Jei peiliai jau sukasi, bakstelėjus greitį jis iškart pakeičiamas. Jei jie išjungti,
   bakstelėjus vieną iš jų peiliai **paleidžiami**, todėl pirmiausia paklausiama ir vis tiek reikia tiesioginės kameros.
 - **Važiavimo greitis** ir **pjovimo aukštis** apačioje. Važiavimo greitis įsigalioja iškart (vejapjovei
   nieko nesiunčiama, kol iš tikrųjų nevairuojate); pjovimo aukštis siunčiamas atleidus slankiklį.
+- **Užduočių mygtukai** — **Tęsti / Pristabdyti**, **Į stotelę** ir **Atšaukti užduotį** — kad galėtumėte sustabdyti vejapjovę, nusiųsti ją į stotelę arba tęsti jos darbą neišeidami iš vaizdo. Jei vejapjovė sustojo dėl gedimo, juosta praneša kodėl, o mygtukas „Į stotelę“ tampa **⚠ Pašalinti gedimą**. Tie patys mygtukai yra ir Apžvalgos puslapio iššokančioje kameroje, kuri nebėra skirta tik stebėti.
+
+**Nuotolinis valdymas pašalina gedimą už jus.** Dėl klaidos sustojusi vejapjovė nejudės stumiant vairalazdę, kol klaida nebus pašalinta. Nuo **v1.53.0** kameros atvėrimas, kad vejapjovę vairuotumėte rankiniu būdu, automatiškai pašalina gedimą, kuris ją buvo sustabdęs, todėl ji pajuda vos tik pradedate vairuoti — gausite pranešimą, kad tai įvyko.
 
 Nuo **v1.50.2** pjovimo aukščio slankiklis **seka vejapjovės būseną** — jis rodo pjovimo, koridoriaus ar
 prie stotelės naudojamą aukštį, kurį vejapjovė iš tikrųjų naudoja, ir nustatomas vejapjovėje, kai pasileidžia nuotolinė kamera.

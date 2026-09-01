@@ -39,7 +39,7 @@ Deine echten RTK-Zonen, gezeichnet über Satelliten- oder Straßenkartenbilder.
 - Mäher, Ladestation und RTK-Basisstation werden in **echter Originalgröße** gezeichnet (der Mäher ist 56 cm
   breit) und behalten beim Zoomen die richtige Größe. Der Mäher gleitet zwischen den GPS-Updates sanft weiter,
   statt zu springen.
-- **📷 Kamerasymbol** (oben rechts) öffnet die Live-Ansicht, ohne die Karte zu verlassen.
+- **📷 Kamera-Symbol** (oben rechts) öffnet die Live-Ansicht, ohne die Karte zu verlassen. Die Kamera ist nicht mehr nur zum Ansehen da: **Fortsetzen / Pausieren**, **Ladestation** (wird bei einem Fehler zu **⚠ Fehler löschen**) und **Aufgabe abbrechen** sitzen direkt auf dem Bild, sodass du auf das reagieren kannst, was du siehst — einen Fehler löschen, andocken, abbrechen —, ohne die Kamera zu schließen. Ein Banner sagt dir, ob der Mäher auf einem Fehler stehen geblieben ist.
 - **🎯 Auf den Mäher zentrieren** (direkt unter dem Kamerasymbol) springt mit der Karte zum Mäher und zoomt
   auf ihn — für den Fall, dass du beim Betrachten des ganzen Grundstücks weggeschoben hast oder in eine Zone
   gezoomt bist und die Maschine nicht findest. Es bewegt nur die Karte: Der Mäher wird nicht angefasst, und deine

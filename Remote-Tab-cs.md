@@ -108,8 +108,7 @@ jedou na Turbo. Tam, kde rychlost během ručního běhu nožů opravdu nelze zj
 
 ### Ovládací prvky na celoobrazovkové kameře (jen karta Ovládání)
 
-Ruční řízení už neznamená opustit obraz. V celoobrazovkovém zobrazení této karty máte k dispozici
-(vyskakovací okno kamery na Přehledu zůstává jen k prohlížení):
+Ruční řízení už neznamená opustit obraz. V celoobrazovkovém zobrazení této karty získáte:
 
 - **Tlačítka rychlosti nožů** dole vpravo, vedle joysticku — Eco, Std, Pwr, Turbo a **Off**.
   Pokud se nože už točí, klepnutím na rychlost ji rovnou změníte. Pokud jsou vypnuté, klepnutím na
@@ -117,6 +116,9 @@ Ruční řízení už neznamená opustit obraz. V celoobrazovkovém zobrazení t
 - **Rychlost jízdy** a **výška sekání** podél spodního okraje. Rychlost jízdy se použije okamžitě
   (na sekačku se nic nepošle, dokud opravdu nezačnete řídit); výška sekání se odešle, když posuvník
   pustíte.
+- **Tlačítka úloh** — **Pokračovat / Pozastavit**, **Do stanice** a **Zrušit úlohu** — takže můžete sekačku zastavit, poslat do stanice nebo v ní pokračovat, aniž byste opustili video. Pokud se sekačka zastavila kvůli poruše, banner vám řekne proč a tlačítko Do stanice se změní na **⚠ Vymazat poruchu**. Stejná tlačítka najdete i u vyskakovací kamery na kartě Přehled, která už není jen ke sledování.
+
+**Dálkové ovládání za vás vymaže poruchu.** Sekačka zastavená kvůli chybě se při pohybu joystickem nerozjede, dokud chybu nevymažete. Od **v1.53.0** se při otevření kamery pro ruční řízení sekačky automaticky vymaže porucha, která ji zastavila, takže se rozjede hned, jakmile s ní zamíříte — dostanete zprávu, že se tak stalo.
 
 Od verze **v1.50.2** posuvník výšky sekání **sleduje stav sekačky** — ukazuje výšku pro sekání,
 průchod nebo zaparkování, kterou sekačka skutečně používá, a nastaví se na sekačce, když se spustí

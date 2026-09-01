@@ -110,14 +110,16 @@ manuāli, Toolkit **tos aptur**, nevis rādot jums nezināmu vērtību.
 
 ### Vadīklas pilnekrāna kamerā (tikai cilnē “Tālvadība”)
 
-Braukšana ar roku vairs nenozīmē attēla pamešanu. Šīs cilnes pilnekrāna skatā jūs iegūstat
-(cilnes “Pārskats” kameras uznirstošais logs paliek tikai skatīšanai):
+Braukšana ar roku vairs nenozīmē attēla pamešanu. Šīs cilnes pilnekrāna skatā jums ir pieejami:
 
 - **Asmeņu ātruma pogas** pa labi, blakus kursorsvirai — Eco, Std, Jaud., Turbo un **Izslēgts**.
   Ja asmeņi jau griežas, uzsitot ātrumu, tas mainās uzreiz. Ja tie ir izslēgti,
   uzsitot vienu, tas **tos iedarbina**, tāpēc tas vispirms jautā un joprojām prasa tiešraides kameru.
 - **Braukšanas ātrums** un **pļaušanas augstums** gar apakšu. Braukšanas ātrums stājas spēkā uzreiz (nekas netiek
   nosūtīts pļāvējam, kamēr jūs patiešām nestūrējat); pļaušanas augstums tiek nosūtīts, kad atlaižat slīdni.
+- **Uzdevumu pogas** — **Turpināt / Pauze**, **Uz staciju** un **Atcelt uzdevumu** — lai jūs varētu apturēt pļāvēju, nosūtīt to uz staciju vai turpināt tā darbu, neatstājot video. Ja pļāvējs ir apstājies kļūmes dēļ, baneris pasaka, kāpēc, un poga “Uz staciju” kļūst par **⚠ Notīrīt kļūmi**. Šīs pašas pogas ir arī Pārskata lapas uznirstošajā kamerā, kas vairs nav tikai skatīšanai.
+
+**Tālvadība notīra kļūmi jūsu vietā.** Pļāvējs, kas apstājies kļūdas dēļ, nekustēsies, kad stumjat kursorsviru, kamēr kļūda nav notīrīta. Sākot ar **v1.53.0**, kameras atvēršana, lai brauktu ar pļāvēju manuāli, automātiski notīra kļūmi, kas to bija apturējusi, tāpēc tas kustas, tiklīdz sākat stūrēt — jūs saņemat ziņojumu, ka tas noticis.
 
 Sākot ar **v1.50.2** pļaušanas augstuma slīdnis **seko pļāvēja stāvoklim** — tas rāda pļaušanas, kanāla vai
 stacijas augstumu, ko pļāvējs patiešām izmanto, un tiek iestatīts pļāvējā, kad sākas tālvadības kamera.

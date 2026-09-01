@@ -39,7 +39,7 @@ Je echte RTK-zones, getekend over een satellietfoto of stratenkaart.
 - De maaier, het laadstation en het RTK-basisstation worden op **ware grootte** getekend (de maaier is 56 cm
   breed) en blijven op de juiste schaal terwijl je in- en uitzoomt. De maaier glijdt soepel tussen GPS-updates door
   in plaats van te springen.
-- **📷 Camera-icoon** (rechtsboven) opent het livebeeld zonder de kaart te verlaten.
+- **📷 Camerapictogram** (rechtsboven) opent de liveweergave zonder de kaart te verlaten. De camera is niet meer alleen om te kijken: **Hervatten / Pauzeren**, **Laadstation** (wordt bij een storing **⚠ Storing wissen**) en **Taak annuleren** staan direct op het beeld, zodat je kunt reageren op wat je ziet — een storing wissen, naar het laadstation sturen, annuleren — zonder de camera te sluiten. Een banner vertelt je of de maaier op een storing is gestopt.
 - **🎯 Centreren op de maaier** (net onder het camera-icoon) springt met de kaart naar de maaier en zoomt erop
   in — voor als je bent weggeschoven om het hele terrein te bekijken, of als je op een zone hebt ingezoomd
   en de machine niet meer kunt vinden. Het verplaatst alleen de kaart: de maaier wordt niet aangeraakt en je overlays en

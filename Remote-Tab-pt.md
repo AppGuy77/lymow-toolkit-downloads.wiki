@@ -110,14 +110,16 @@ giram em modo manual, o Toolkit **pára-as** em vez de lhe mostrar um valor desc
 
 ### Controlos na câmara em ecrã inteiro (apenas no separador Comando)
 
-Conduzir à mão já não significa sair da imagem. Na vista em ecrã inteiro deste separador tem
-(a janela da câmara da Visão geral continua a ser apenas de visualização):
+Conduzir manualmente já não significa sair da imagem. Na vista em ecrã inteiro deste separador tem:
 
 - **Botões de velocidade das lâminas** ao longo do lado direito, junto ao joystick — Eco, Normal, Pot., Turbo e **Desligado**.
   Se as lâminas já estiverem a girar, tocar numa velocidade muda-a de imediato. Se estiverem desligadas,
   tocar numa **liga-as**, por isso pede confirmação primeiro e continua a exigir a câmara em direto.
 - **Velocidade de condução** e **altura de corte** ao longo da parte inferior. A velocidade de condução aplica-se de imediato (nada é
   enviado ao robô até realmente o dirigir); a altura de corte é enviada quando larga o controlo deslizante.
+- **Botões de tarefa** — **Retomar / Pausa**, **Estação** e **Cancelar tarefa** — para que possa parar, enviar para a estação ou retomar o robô sem sair do vídeo. Se o robô parou devido a um erro, um aviso diz-lhe porquê e o botão Estação passa a **⚠ Limpar erro**. Estes mesmos botões estão também na câmara emergente da página Vista geral, que já não é apenas para visualização.
+
+**O controlo remoto limpa um erro por si.** Um robô parado por um erro não se move quando mexe no joystick até o erro ser limpo. A partir da **v1.53.0**, abrir a câmara para conduzir o robô manualmente limpa automaticamente um erro que o tinha parado, por isso ele move-se assim que o dirige — recebe uma mensagem a avisar que aconteceu.
 
 A partir da **v1.50.2**, o controlo deslizante da altura de corte **segue o estado do robô** — mostra a altura de corte, de corredor ou
 de estação que o robô está realmente a usar, e é definida no robô quando a câmara do comando arranca. Um

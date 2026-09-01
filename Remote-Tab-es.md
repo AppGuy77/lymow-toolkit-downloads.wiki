@@ -110,14 +110,16 @@ giran en manual, el toolkit **las detiene** en lugar de mostrarte un valor desco
 
 ### Controles sobre la cámara a pantalla completa (solo en la pestaña Control remoto)
 
-Conducir a mano ya no significa dejar de ver la imagen. En la vista a pantalla completa de esta pestaña tienes
-(la ventana emergente de cámara del Resumen sigue siendo solo de visualización):
+Conducir a mano ya no significa salir de la imagen. En la vista a pantalla completa de esta pestaña tienes:
 
 - **Botones de velocidad de las cuchillas** en el lado derecho, junto al joystick — Eco, Est., Pot., Turbo y **Apagar**.
   Si las cuchillas ya están girando, tocar una velocidad la cambia de inmediato. Si están apagadas,
   tocar una **las arranca**, así que pregunta antes y sigue necesitando la cámara en directo.
 - **Velocidad de conducción** y **altura de corte** en la parte inferior. La velocidad de conducción se aplica al instante (no se
   envía nada al robot hasta que realmente lo diriges); la altura de corte se envía cuando sueltas el deslizador.
+- **Botones de tarea** — **Reanudar / Pausar**, **Estación** y **Cancelar tarea** — para que puedas detener, enviar a la estación o reanudar el robot sin salir del vídeo. Si el robot se ha detenido por un error, un banner te dice por qué y el botón Estación se convierte en **⚠ Borrar error**. Estos mismos botones están también en la cámara emergente de la página Vista general, que ya no es solo de visualización.
+
+**El control remoto borra un error por ti.** Un robot detenido por un error no se moverá cuando muevas el joystick hasta que el error se borre. Desde **v1.53.0**, abrir la cámara para conducir el robot a mano borra automáticamente un error que lo había detenido, así que se mueve en cuanto lo diriges — recibes un mensaje que te avisa de que ha ocurrido.
 
 Desde la **v1.50.2** el deslizador de altura de corte **sigue el estado del robot** — muestra la altura de corte, de pasillo o
 de estación que el robot está usando realmente, y se aplica en el robot cuando arranca la cámara remota. Un

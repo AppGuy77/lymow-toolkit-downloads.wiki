@@ -110,14 +110,16 @@ girano manualmente, il Toolkit **le ferma** invece di mostrarti un valore sconos
 
 ### Comandi sulla telecamera a schermo intero (solo scheda Controllo remoto)
 
-Guidare a mano non significa più lasciare l'immagine. Nella vista a schermo intero di questa scheda hai
-(la finestra della telecamera nella Panoramica resta di sola visualizzazione):
+Guidare manualmente non significa più uscire dall'immagine. Nella vista a schermo intero di questa scheda hai:
 
 - **Pulsanti della velocità delle lame** sulla destra, accanto al joystick — Eco, Std, Pwr, Turbo e **Off**.
   Se le lame stanno già girando, toccare una velocità la cambia subito. Se sono ferme,
   toccarne una **le avvia**, quindi chiede prima conferma e richiede comunque la telecamera dal vivo.
 - **Velocità di guida** e **altezza di taglio** lungo il fondo. La velocità di guida si applica all'istante (non viene
   inviato nulla al robot finché non lo guidi davvero); l'altezza di taglio viene inviata quando rilasci il cursore.
+- **Pulsanti attività** — **Riprendi / Pausa**, **Alla base** e **Annulla attività** — così puoi fermare, mandare alla base o far riprendere il robot senza uscire dal video. Se il robot si è fermato per un errore, un banner ti dice perché e il pulsante Alla base diventa **⚠ Cancella errore**. Questi stessi pulsanti sono presenti anche sulla telecamera a comparsa della pagina Panoramica, che non è più solo di visualizzazione.
+
+**Il controllo remoto cancella un errore al posto tuo.** Un robot fermato da un errore non si muove quando premi il joystick finché l'errore non viene cancellato. Dalla **v1.53.0**, aprire la telecamera per guidare il robot manualmente cancella automaticamente un errore che lo aveva fermato, così si muove non appena lo dirigi — ricevi un messaggio che ti avvisa che è successo.
 
 Dalla **v1.50.2** il cursore dell'altezza di taglio **segue lo stato del robot** — mostra l'altezza di taglio, di corridoio o
 sulla base che il robot sta davvero usando, e viene impostata sul robot quando parte la telecamera remota. Un

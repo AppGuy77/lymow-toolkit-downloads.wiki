@@ -80,10 +80,13 @@ Roztočte nože na požiadanie zvolenou rýchlosťou — **Eco, Standard, Power,
 
 ### Ovládacie prvky na kamere na celej obrazovke (iba karta Ovládanie)
 
-Ručná jazda už neznamená opustiť obraz. V zobrazení na celú obrazovku na tejto karte máte k dispozícii (vyskakovacie okno kamery v Prehľade zostáva iba na sledovanie):
+Ručné riadenie už neznamená opustiť obraz. V celoobrazovkovom zobrazení tejto karty získate:
 
 - **Tlačidlá rýchlosti nožov** po pravej strane vedľa joysticku — Eco, Std, Pwr, Turbo a **Vypnuté**. Ak sa nože už točia, klepnutím na rýchlosť ju hneď zmeníte. Ak sú vypnuté, klepnutím na niektorú ich **spustíte**, takže sa najprv spýta a stále vyžaduje živú kameru.
 - **Rýchlosť jazdy** a **výška kosenia** pozdĺž spodného okraja. Rýchlosť jazdy sa použije okamžite (do kosačky sa nič neodošle, kým skutočne nezačnete riadiť); výška kosenia sa odošle, keď posuvník pustíte.
+- **Tlačidlá úloh** — **Pokračovať / Pozastaviť**, **Do stanice** a **Zrušiť úlohu** — takže môžete kosačku zastaviť, poslať do stanice alebo v nej pokračovať bez opustenia videa. Ak sa kosačka zastavila pre chybu, banner vám povie prečo a tlačidlo Do stanice sa zmení na **⚠ Vymazať chybu**. Tie isté tlačidlá sú aj pri vyskakovacej kamere na karte Prehľad, ktorá už nie je len na sledovanie.
+
+**Diaľkové ovládanie za vás vymaže chybu.** Kosačka zastavená pre chybu sa pri pohybe joystickom nerozbehne, kým chybu nevymažete. Od **v1.53.0** sa pri otvorení kamery na ručné riadenie kosačky automaticky vymaže chyba, ktorá ju zastavila, takže sa rozbehne hneď, ako ju nasmerujete — dostanete správu, že sa tak stalo.
 
 Od **v1.50.2** posuvník výšky kosenia **sleduje stav kosačky** — zobrazuje výšku pri kosení, v prechode alebo v stanici, ktorú kosačka skutočne používa, a nastaví sa na kosačke pri spustení diaľkovej kamery. Voliteľný prepínač **Zapamätať nastavenia Ovládania** namiesto toho použije výšku, ktorú ste tu naposledy použili. Počas aktívne bežiaceho kosenia sa kosiaci mechanizmus nikdy nehýbe.
 

@@ -110,14 +110,16 @@ handmatig draaien, **stopt de Toolkit ze** in plaats van je een onbekende waarde
 
 ### Bediening op de camera in volledig scherm (alleen tabblad Afstandsbediening)
 
-Zelf rijden betekent niet langer dat je het beeld moet verlaten. In het volledige scherm van dit tabblad krijg je
-(de camerapop-up van het Overzicht blijft alleen om te kijken):
+Handmatig rijden betekent niet meer dat je het beeld moet verlaten. In de volledig-schermweergave van dit tabblad krijg je:
 
 - **Messnelheidsknoppen** aan de rechterkant, naast de joystick — Eco, Std, Pwr, Turbo en **Uit**.
   Draaien de messen al, dan verandert een tik op een snelheid die meteen. Staan ze uit, dan
   **start** een tik ze, dus wordt eerst om bevestiging gevraagd en blijft de livecamera vereist.
 - **Rijsnelheid** en **maaihoogte** onderaan. De rijsnelheid geldt meteen (er wordt niets naar de maaier
   gestuurd tot je echt stuurt); de maaihoogte wordt verstuurd zodra je de schuifregelaar loslaat.
+- **Taakknoppen** — **Hervatten / Pauzeren**, **Laadstation** en **Taak annuleren** — zodat je de maaier kunt stoppen, naar het laadstation kunt sturen of kunt hervatten zonder de video te verlaten. Als de maaier op een storing is gestopt, vertelt een banner je waarom en wordt de knop Laadstation **⚠ Storing wissen**. Dezelfde knoppen staan ook op de pop-upcamera van het tabblad Overzicht, die niet meer alleen om te kijken is.
+
+**De afstandsbediening wist een storing voor je.** Een maaier die op een fout is gestopt, beweegt niet als je de joystick bedient totdat de fout is gewist. Vanaf **v1.53.0** wist het openen van de camera om de maaier handmatig te besturen automatisch een storing die hem had stilgezet, zodat hij beweegt zodra je stuurt — je krijgt een melding dat het is gebeurd.
 
 Vanaf **v1.50.2** **volgt** de schuifregelaar voor de maaihoogte **de toestand van de maaier** — hij toont de maai-, doorgang- of
 laadstationhoogte die de maaier op dat moment echt gebruikt, en wordt op de maaier ingesteld zodra de camera van de afstandsbediening

@@ -39,7 +39,10 @@ Dine rigtige RTK-zoner, tegnet oven på satellit- eller vejkortbilleder.
 - Plæneklipperen, ladestationen og RTK-basen tegnes i **deres rigtige størrelse** (plæneklipperen er 56 cm
   bred) og holder den rigtige størrelse, mens du zoomer. Plæneklipperen glider jævnt mellem GPS-opdateringerne
   i stedet for at hoppe.
-- **📷 Kameraikonet** (øverst til højre) åbner livebilledet uden at forlade kortet.
+- **📷 Kameraikon** (øverst til højre) åbner livevisningen uden at forlade kortet. Kameraet er ikke
+  længere kun til visning: **Genoptag / Pause**, **Ladestation** (som bliver til **⚠ Ryd fejl** ved en fejl) og
+  **Annuller opgave** sidder direkte på billedet, så du kan handle på det, du ser — rydde en fejl, sende til
+  ladestationen, annullere — uden at lukke kameraet. En banner fortæller dig, om plæneklipperen er stoppet på en fejl.
 - **🎯 Centrer på plæneklipperen** (lige under kameraikonet) flytter kortet hen til plæneklipperen og zoomer ind
   på den — til når du har panoreret væk for at se hele grunden, eller du er zoomet ind på en zone
   og ikke kan finde maskinen. Det flytter kun kortet: plæneklipperen røres ikke, og dine overlejringer og

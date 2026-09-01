@@ -80,10 +80,13 @@ Igény szerint forgassa meg a késeket egy választott sebességen – **Eco, No
 
 ### A teljes képernyős kamera vezérlői (csak a Távirányító lapon)
 
-A kézi vezetés többé nem jelenti azt, hogy el kell hagynia a képet. Ennek a lapnak a teljes képernyős nézetében a következőket kapja (az Áttekintés kamera-előugró ablaka csak megtekintésre marad):
+A kézi vezetés már nem jelenti a kép elhagyását. Ennek a lapnak a teljes képernyős nézetében a következőket kapja:
 
 - **Késsebesség-gombok** a jobb oldalon, a botkormány mellett – Eco, Normál, Erős, Turbo és **Ki**. Ha a kések már forognak, egy sebességre koppintva azonnal módosul. Ha ki vannak kapcsolva, egyre koppintva **elindulnak**, ezért előbb rákérdez, és továbbra is szükség van az élő kamerára.
 - **Haladási sebesség** és **vágásmagasság** alul. A haladási sebesség azonnal érvénybe lép (a fűnyíróhoz semmi nem kerül elküldésre, amíg ténylegesen nem kormányoz); a vágásmagasság akkor kerül elküldésre, amikor elengedi a csúszkát.
+- **Feladatgombok** — **Folytatás / Szünet**, **Töltőállomás** és **Feladat megszakítása** —, így megállíthatja, töltőre küldheti vagy folytathatja a fűnyírót a videó elhagyása nélkül. Ha a fűnyíró hiba miatt megállt, egy szalag megmondja, miért, és a Töltőállomás gomb **⚠ Hiba törlése** gombbá válik. Ugyanezek a gombok az Áttekintés lap felugró kameráján is megtalálhatók, amely már nem csak megtekintésre való.
+
+**A távirányítás Ön helyett törli a hibát.** A hiba miatt megállt fűnyíró nem indul el a botkormány mozgatására, amíg a hibát nem törli. A **v1.53.0** verziótól a kamera megnyitása a fűnyíró kézi vezetéséhez automatikusan törli a hibát, amely megállította, így azonnal elindul, amint kormányoz — üzenetet kap arról, hogy ez megtörtént.
 
 A **v1.50.2-től** a vágásmagasság-csúszka **követi a fűnyíró állapotát** – azt a nyírási, átjáró- vagy dokkolt magasságot mutatja, amelyet a fűnyíró ténylegesen használ, és a fűnyírón beállításra kerül, amikor a távoli kamera elindul. Egy opcionális **Távirányító-beállítások megjegyzése** kapcsoló ehelyett az itt utoljára alkalmazott magasságot használja. A vágóegység soha nem mozdul, amíg egy nyírás aktívan fut.
 
