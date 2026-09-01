@@ -35,6 +35,16 @@ Home Assistant users don't download anything by hand — the
 
 Highlights by version. The **release page for each version** has the full detail.
 
+### v1.53.1 — Remote control recovers when the camera drops
+
+Driving the mower by hand puts it into remote control, where it ignores Resume until it is told to
+leave that mode. If the live camera dropped in that state and could not reconnect, the mower stayed
+locked in remote control and the mow was stuck — pressing Resume (or the "Resume mowing" override) did
+nothing. Now, when the camera is lost and cannot come back, the Toolkit steps the mower out of remote
+control and leaves the mow **paused** (it never cancels it), so **Resume** works normally again. The
+same applies if the mower was left in remote control for any other reason: **Resume**, **Dock** and
+**Cancel** all take effect instead of being ignored.
+
 ### v1.53.0 — Control the mower from the camera
 
 The camera used to be view-only, so if the mower stopped while you were watching you had to close the
