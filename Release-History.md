@@ -35,6 +35,15 @@ Home Assistant users don't download anything by hand — the
 
 Highlights by version. The **release page for each version** has the full detail.
 
+### v1.54.2 — Your settings now save
+
+A fix for everyone on v1.52.0 or newer. The settings the Toolkit shares across your devices — **language**,
+**units**, **time zone**, **map style**, the **trail**, **cross-cut** and **heat-map colors**, and the
+**night light** switch — were never reaching the server: the browser you changed them in kept its own
+copy, so it looked fine there, but another browser or your phone showed the old value, and the server log
+filled with `[state] update aborted, nothing written`. Settings now save, and a save that fails is reported
+instead of being called a success. After updating, set anything that didn't stick once more.
+
 ### v1.54.1 — Download your mowing history, keep the camera on
 
 Two things owners asked for. **Advanced Data → Mowing history** can now be exported — **Copy**, **CSV**
