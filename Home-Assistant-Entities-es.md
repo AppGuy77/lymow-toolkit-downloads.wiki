@@ -32,6 +32,14 @@ de conducción. **El restablecimiento de fábrica nunca se expone.**
 > tarjeta de control remoto del panel (la propia pestaña Control remoto del Toolkit, incrustada más abajo). Si tenías la antigua
 > entidad de cámara, al actualizar se elimina por ti.
 
+## Notificaciones push en tu teléfono *(v1.55)*
+
+Con Home Assistant activado, el Toolkit envía los eventos del cortacésped a cada teléfono conectado en la aplicación Home Assistant Companion: **corte iniciado, cada zona terminada, corte completado, regreso a la base, en la base, carga completa**, las pausas y recuperaciones de las protecciones de seguridad, fallos y los mensajes propios del cortacésped (lluvia detectada, carga anómala). En **Ajustes → Home Assistant → Notificaciones push** eliges qué grupos de eventos recibir y qué teléfonos (nada marcado = todos los teléfonos), y **Enviar notificación de prueba** te dice lo que Home Assistant hizo realmente.
+
+Llega a Home Assistant mediante el token de acceso que pegaste en **Configurar Home Assistant**, o automáticamente cuando el Toolkit funciona como **complemento** – ahí no hay nada que pegar. Cada grupo reemplaza su notificación anterior en el teléfono en lugar de acumularse, así que un jardín con muchas zonas muestra una sola línea «Zona … terminada» que se actualiza en vez de decenas.
+
+Cada evento también se publica como entidad **Eventos** en el dispositivo del cortacésped, para tus propias automatizaciones, blueprints y anuncios por altavoz – esa parte no necesita ningún token.
+
 ---
 
 ## Necesitas un bróker MQTT

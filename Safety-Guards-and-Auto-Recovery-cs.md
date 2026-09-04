@@ -20,16 +20,21 @@ srozumitelně vysvětlí, a každou část lze zapnout či vypnout nezávisle.
 
 ---
 
-## Každá porucha má vlastní nastavení restartu
+## Každý bezpečnostní systém stojí na vlastním přepínači
 
-*(v1.46)* V nabídce **Nastavení → Varování a chyby** jsou chyby a varování, která sekačka může hlásit,
-seskupené podle části stroje, ze které pocházejí — **Nože a sekání, Pohon a kola, Uvíznutí /
-prokluz / překážky, Dokování / nabíjení / baterie, Navigace a dráha, Snímače a kamera, Vnitřní**.
-Otevřete kategorii, abyste viděli, co která porucha znamená, a zvolte dvě věci: zda Toolkit sekání
-pro danou poruchu restartuje a **kolikrát**.
+*(v1.55)* Existují tři nezávislé systémy a vypnutí jednoho nikdy nevypne jiný:
 
-To znamená, že náraz do nárazníku může zkusit tucetkrát, zatímco mrtvá kamera nezkusí vůbec. Před
-v1.46 pokrýval každou poruchu najednou jediný přepínač a jediné políčko „max. počet pokusů o restart“.
+| Systém | Kde | Co dělá |
+|---|---|---|
+| **Bezpečnostní automatická pauza** | Nastavení → Varování a chyby | Zastaví sekačku, když se objeví porucha nebo odpor, zatímco ještě jede |
+| **Automaticky smazat poruchy a pokračovat** | Nastavení → Varování a chyby | Smaže chybu, počká, pokračuje, ověří, až **Pokusy** krát |
+| **Hlídač přesnosti RTK** a **hlídač spojení RTK** | Karta Mapa | Pozastaví, když se fix nebo rádiové spojení zhorší, pokračují, když se obnoví |
+
+Nastavení, které potřebuje jiný přepínač, je **šedé, dokud ten přepínač není zapnutý, na stejné obrazovce**, a jinak ho Toolkit odmítne zapnout. Před v1.55 hlavní přepínač ve Varování a chyby potichu vypínal všechny ostatní, když byl vypnutý.
+
+## Každá porucha se restartuje, pokud ji nevyloučíte
+
+*(v1.55)* V **Nastavení → Varování a chyby** pokrývají každou poruchu jeden přepínač (**Automaticky smazat poruchy a pokračovat**), jedno číslo **Pokusy** (1 až 100 – žádné „navždy“ neexistuje) a jedno **Čekat před restartem**. Seznam poruch zobrazuje **každý kód, který sekačka může nahlásit**, seskupený podle části stroje, ze které pochází – **Nůž a sekání, Pohon a kola, Uvíznutí / prokluz / překážky, Stanice / nabíjení / baterie, Navigace a trasa, RTK a polohování, Senzory a kamera, Interní, Ostatní** – a každý se restartuje, pokud ho tam nevypnete. Řádek může mít vlastní počet pokusů místo globálního, takže náraz nárazníku může zkusit tucetkrát, zatímco mrtvá kamera dostane jeden.
 
 **Porucha, která je VYPNUTÁ, se neignoruje.** Sekačka se stejně zastaví, stejně dostanete upozornění a
 porucha se stejně zapíše do Protokolu událostí. Toolkit ji za vás jen nerestartuje — což je přesně tak, jak se
@@ -37,19 +42,11 @@ sekačka chová bez nainstalovaného Toolkitu.
 
 ### Zapnuto ve výchozím nastavení
 
-Zaseknutí a zachycení, kde restart na místě opravdu funguje: **Sekačka uvízla (#21, #66), Zaseknuté
-nože (#45), Zaseknutý nárazník (#44), Zjištěn prokluz (#19, #84), Prokluz v průchodu (#83), Překážka
-v průchodu (#74, #75), Překážka na obvodu (#76, #77), Robot se vyprošťuje (W#24), Prokluz kol (W#30),
-Nože uvízly (W#32), Nadproud nožů (W#12)** a vlastní stav sekačky „uvízla — vyprošťuje se“.
-
-Vše ostatní je **vypnuté**, dokud to nezapnete.
+*(v1.55)* **Vše**, kromě zastavení, které nehlásí vůbec žádný kód poruchy („Zastaveno, žádný kód poruchy nenahlášen“ pod Interní), které začíná vyloučené, protože není co dohledat. Pokud jste před v1.55 nastavili jednotlivé poruchy, vaše počty pokusů se přenesly jako přepsání pro řádek.
 
 ### Poruchy, které vždy potřebují vás
 
-**Zvednutí, zablokovaný zdvih, nebezpečný sráz, nadměrný náklon a opuštění hranic.** Dokud je jedna z nich
-aktivní, Toolkit sekačce neposílá **vůbec nic** — nevymaže chybu a nerestartuje ji.
-Firmware se zastavil z nějakého důvodu a restart zvednuté sekačky znamená rotující nože tam, kde jsou
-ruce. Nejsou uvedeny v kategoriích, protože není co nastavovat.
+**Zvednuto, zvednutí blokováno, nebezpečný svah, nadměrný náklon, mimo hranice a dvě bezpečnostní varování nožů.** Dokud je některá z nich aktivní, Toolkit sekačce neposílá **vůbec nic** – nesmaže chybu, nerestartuje ji, ani ji nepozastaví. Firmware zastavil z dobrého důvodu a zvednutá sekačka, která se restartuje, znamená točící se nože tam, kde jsou ruce. Jsou uvedeny pod **Bezpečnostně kritické**, zamčené, abyste přesně viděli, které poruchy jsou vaše.
 
 ### Jak restart funguje
 
@@ -85,10 +82,7 @@ a nyní čekají na vás, pokud je nezapnete.
 
 ### Obnovení po poruše RTK
 
-Nastavuje se na **kartě Mapa** vedle pojistky přesnosti, ne v kategoriích poruch: jeden přepínač a jeden
-počet pokrývající vlastní **chyby** RTK a určování polohy firmwaru. To je něco jiného než
-pojistky přesnosti a spojení níže — ty sledují naměřenou kvalitu a čekají, až se **obnoví**, bez
-žádného počítání.
+*(v1.55)* Vlastní **chyby** RTK a polohování firmwaru jsou řádky pod **RTK a polohování** v seznamu poruch, restartované, pokud nejsou vyloučeny, jako vše ostatní. Co je na nich zvláštní, se nemění: špatný fix je stav, ne událost, takže Toolkit před každým pokusem čeká, až se fix vrátí a **zůstane**, a zadržený pokus nic nestojí. To je něco jiného než hlídače přesnosti a spojení níže – ty sledují měřenou kvalitu a pozastaví, dokud se **neobnoví**, bez jakéhokoli počítání.
 
 ## 🛟 Zvednout žací ústrojí pro vyproštění
 
@@ -145,6 +139,8 @@ Spouštěče si volíte vy:
 - posuvník **„horší než“ přesnost**
 - **pozastavit při fixu Float**
 - **pozastavit při No-fix**
+
+*(v1.55)* **Pauza při Float funguje podle skutečných hodnot kvality fixu sekačky.** Dřívější verze četly Float fix jako „RTK fixed“ (sekačka hlásí 0 = bez signálu, 1 = jednobodový, 2 = RTK Float, 3 = RTK Fixed), takže pravidlo pro Float se nikdy nemohlo spustit a každá obrazovka zobrazovala Float fix zeleně. Float fix se nyní všude zobrazuje jako Float, oranžově. Hlídač také hlásí, co udělal: pauza, kterou sekačka ignoruje, se zapíše jako `rtk_pause_unconfirmed`, a Float nebo Bez fixu uvnitř tolerančního poloměru stanice jako `rtk_guard_blocked` s důvodem. Dokud je hlídač aktivní, sekačka se sleduje každých 5 sekund.
 
 Prahy lze nastavit **pro každou zónu nebo průchod** — přísně u silnice, volně na otevřeném poli —
 s **tolerančním poloměrem kolem nabíjecí stanice**, kde se kontrola přeskočí (fix je přímo u stanice
@@ -243,8 +239,7 @@ Toolkit ve 3 ráno?“ je otázka, na kterou si druhý den ráno opravdu můžet
 
 | Pojistka | Doporučení |
 |---|---|
-| Automatické vymazání zaseknutí nárazníku (E44) | **Zapnuto** — téměř vždy jde o planý poplach |
-| Restarty poruch | Nechte ve výchozím nastavení zapnutá zaseknutí, jak jsou; každému dejte **skromný** počet (pár, ne tucty) |
+| Automaticky smazat poruchy a pokračovat | **Zapnuto**, **Pokusy** kolem 5; vylučte každou poruchu, na kterou se raději nejdřív podíváte sami |
 | Odpor nožů | **Zapnuto** |
 | Pojistka přesnosti RTK | **Zapnuto**, globálně volně, přísně u zón poblíž silnic nebo srázů |
 | Pojistka spojení RTK | **Zapnuto**, pokud vám sekačka někdy během sekání spadla offline — pak vyjměte konkrétní mrtvá místa, která jste potvrdili na teplotní mapě spojení |

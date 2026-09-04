@@ -10,13 +10,7 @@ Schau durch die Kamera des Mähers und fahre ihn selbst.
 
 ## Live-Kamera und Fahren 🧰
 
-Sieh dir die Live-Kamera an und fahre mit einem Joystick auf dem Bildschirm. Die **Pfeile werden erst freigegeben,
-wenn die Kamera tatsächlich live ist**, damit du immer siehst, wohin du ihn schickst. Dreh dein Handy —
-oder klick am Computer auf die **⛶**-Schaltfläche auf dem Bild — für eine Vollbildansicht mit einer
-Positions-Mini-Karte. Auf dem Handy ist das das **echte Vollbild** deines Handys (die Browserleisten verschwinden;
-das iPhone fragt eventuell nach einem Tipp). Verlässt das Handy das Vollbild — Tastatur, Benachrichtigung, ein
-versehentliches Wischen —, bringt dich eine mittig platzierte **⛶**-Schaltfläche auf dem Bild direkt zurück. Nach
-**✕ Beenden** bleibt es draußen, bis du wieder drehst oder selbst auf **⛶** tippst.
+Sieh das Live-Kamerabild und fahre mit einem Bildschirm-Joystick. Die **Pfeile werden erst freigegeben, wenn die Kamera wirklich live ist**, damit du immer siehst, wohin du den Mäher schickst. *(v1.55)* **Kein Bild, kein Fahren:** Der Mäher kann nur gefahren werden, solange ein Live-Bild ankommt – dieselbe Regel, die für die Messer schon immer galt – und das wird auf dem Server erzwungen, nicht nur im Browser. Ein eingefrorenes Bild sperrt den Joystick innerhalb von Sekunden, stoppt die Messer und verlässt die Fernsteuerung. Drehe dein Telefon – oder klicke am Computer auf die Schaltfläche **⛶** im Bild – für eine Vollbildansicht mit Positions-Minikarte. Auf Telefonen ist das das **echte Vollbild** deines Telefons (die Browserleisten verschwinden; das iPhone verlangt eventuell ein Tippen). Verlässt das Telefon das Vollbild – Tastatur, Benachrichtigung, ein versehentliches Wischen – bringt dich eine zentrierte **⛶**-Schaltfläche im Bild sofort zurück. **✕ Beenden** bleibt draußen, bis du erneut drehst oder selbst auf **⛶** tippst.
 
 Die **Fahrgeschwindigkeit** lässt sich direkt dort im Tab Fernsteuerung einstellen.
 
@@ -34,9 +28,8 @@ Die Kamera streamt, egal ob der Mäher in deinem **WiFi** zu Hause ist oder drau
   zurück auf WiFi, sobald der Mäher dort erreichbar ist.
 - Der Status **sagt dir immer, auf welcher Verbindung du bist**, damit du weißt, wann du
   Mobilfunkdaten verbrauchst.
-- Mit der Einstellung **Kameraverbindung** (**Auto / WiFi / 4G**) kannst du sie erzwingen. Lass sie auf **Auto**,
-  oder wähle **4G**, wenn dein Mäher ohnehin nur über Mobilfunk läuft. Sie ist in beiden Kameraansichten und im
-  Vollbild vorhanden.
+- Mit der Steuerung **Kameraverbindung** (**Auto / WLAN / 4G**) kannst du sie erzwingen. Lass sie auf **Auto** oder wähle **4G**, wenn dein Mäher ausschließlich über Mobilfunk läuft. Sie ist in beiden Kameraansichten und im Vollbild vorhanden. *(v1.55)* Deine Wahl wird auf dem Server gespeichert, sodass jeder Browser und jedes Telefon mit dem zuletzt gewählten Modus öffnet.
+- *(v1.55)* **Die Kamera verbindet sich von selbst neu**, nachdem das Bild verloren ging oder eingefroren ist, in jedem Verbindungsmodus: Sie versucht es **alle 5 Sekunden** – bei „Nur WLAN“, sobald das eigene WLAN-Signal des Mähers mindestens **-70 dBm** beträgt – und zeigt während des Wartens den aktuellen Signalwert an. Sie versucht es so lange, wie die Kamera geöffnet ist.
 
 > ### 📍 Wo du das Toolkit installierst, ist wichtig — aber nur für die Kamera
 > Alles andere läuft über die Cloud, das Toolkit kann also auf **jedem dauerhaft laufenden Computer
@@ -59,8 +52,7 @@ Die Kamera streamt, egal ob der Mäher in deinem **WiFi** zu Hause ist oder drau
   mit dem Mäher abseits der Ladestation.
 - Der 4G-Start wird überwacht: Kommt kein Video an, versucht es das Toolkit **einmal** automatisch erneut und sagt
   dir dann klar, dass es nicht starten konnte, statt endlos zu drehen.
-- Ein Bild, das mitten im Stream abbricht, meldet **„Verbindung verloren“**, statt so auszusehen, als würde es noch
-  starten.
+- Ein Feed, der mitten im Stream abbricht, meldet **„Verbindung verloren“**, statt so auszusehen, als würde er noch starten, und *(v1.55)* verbindet sich alle 5 Sekunden von selbst neu.
 
 Mehr in der **[Fehlerbehebung](Troubleshooting-de)**.
 

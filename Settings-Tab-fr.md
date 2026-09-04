@@ -42,13 +42,14 @@ de la tondeuse *et* ses codes d'erreur, et intervient automatiquement — efface
 de mauvais GPS, reprise quand la situation se rétablit. Il ne change jamais ce que la tondeuse *détecte* ; il décide
 de ce qui se passe ensuite.
 
-*(v1.46)* **Chaque erreur a son propre interrupteur et son propre nombre de tentatives de redémarrage**, regroupés par
-partie de la machine dont elle provient. Ouvrez une catégorie pour voir ce que signifie chaque erreur et choisir ce que
-le Toolkit en fait. Une erreur **désactivée** n'est pas ignorée — la tondeuse s'arrête quand même et vous êtes
-quand même alerté ; elle n'est simplement pas redémarrée pour vous.
+*(v1.55)* Deux systèmes **indépendants**, chacun avec son propre interrupteur :
 
-**Certaines erreurs exigent toujours votre intervention** — soulèvement, inclinaison, chute dangereuse, sortie des limites. Le Toolkit
-n'envoie strictement rien à la tondeuse tant que l'une d'elles est active.
+- **Pause de sécurité automatique** – arrêter la tondeuse quand un défaut ou une résistance apparaît alors qu'elle roule encore. Son interrupteur ne régit que ces deux règles.
+- **Effacer les défauts et reprendre automatiquement** – efface l'erreur, attend, reprend, confirme que la tondeuse travaille, et recommence jusqu'à **Tentatives** fois. **Chaque défaut que la tondeuse peut signaler est redémarré sauf si vous l'excluez** dans la liste des défauts, qui les montre tous regroupés par la partie de la machine dont ils proviennent. Une ligne peut avoir son propre nombre de tentatives au lieu du nombre global. Un défaut **désactivé** n'est pas ignoré – la tondeuse s'arrête toujours et vous êtes toujours alerté ; elle n'est simplement pas redémarrée pour vous.
+
+Désactiver un système ne désactive jamais l'autre. Un réglage qui a besoin d'un autre interrupteur est grisé jusqu'à ce que celui-ci soit activé – toujours sur le même écran – et le Toolkit refuse de l'activer sinon.
+
+**Certains défauts ont toujours besoin de vous** – soulevée, inclinée, pente dangereuse, hors limites. Ils sont listés sous **Critique pour la sécurité**, verrouillés : le Toolkit n'envoie rien du tout à la tondeuse tant que l'un d'eux est actif.
 
 Cela ne fonctionne que pendant que le Toolkit tourne, d'où l'importance du service permanent.
 
@@ -181,10 +182,7 @@ Au bout de combien de jours une zone passe à l'orange, et au bout de combien el
 
 ## 🛰 Précision RTK et limites de liaison 🧰
 
-La précision que doit atteindre la position GPS avant que le Toolkit ne mette la tondeuse en pause, et ce que fait une coupure
-de liaison radio — les deux réglables **par zone ou par passage**, pas seulement globalement, plus une distance
-« ignorer près de la station » pour chacun. Ces commandes se trouvent dans les réglages **Chaleur de précision (🛰)** et **Chaleur de liaison (📡)**
-de la carte, où vous pouvez voir et sélectionner les zones.
+La précision que doit avoir le fix GPS avant que le Toolkit ne mette la tondeuse en pause, et ce que fait une liaison radio coupée – tous deux réglables **par zone ou canal**, pas seulement globalement, plus une distance « ignorer près de la station » pour chacun. Ces commandes se trouvent dans les réglages **Carte de précision (🛰)** et **Carte de liaison (📡)** de la carte, où vous pouvez voir et sélectionner les zones. *(v1.55)* Chaque garde fonctionne sur son propre interrupteur – elle n'a plus besoin que l'interrupteur principal d'Avertissements & erreurs soit activé.
 
 👉 **[Cartes de chaleur RTK et de liaison](RTK-and-Link-Heat-Maps-fr)**
 

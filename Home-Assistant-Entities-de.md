@@ -32,6 +32,14 @@ Fahrtasten. **Ein Zurücksetzen auf Werkseinstellungen wird nie freigegeben.**
 > Fernsteuerungskarte des Dashboards (der eigene Fernsteuerungs-Tab des Toolkits, unten eingebettet). Wenn du die alte
 > Kamera-Entität hattest, entfernt das Update sie für dich.
 
+## Push-Benachrichtigungen auf deinem Telefon *(v1.55)*
+
+Ist Home Assistant aktiviert, sendet das Toolkit die Ereignisse des Mähers an jedes Telefon, das in der Home Assistant Companion-App angemeldet ist: **Mähen gestartet, jede fertige Zone, Mähen abgeschlossen, Rückkehr zur Ladestation, angedockt, voll geladen**, das Pausieren und Wiederherstellen durch die Sicherheitswächter, Fehler und die eigenen Meldungen des Mähers (Regen erkannt, Ladeproblem). Unter **Einstellungen → Home Assistant → Push-Benachrichtigungen** wählst du, welche Ereignisgruppen du erhalten willst und welche Telefone (nichts angehakt = jedes Telefon), und **Testbenachrichtigung senden** sagt dir, was Home Assistant tatsächlich getan hat.
+
+Es erreicht Home Assistant über das Zugriffstoken, das du für **Home Assistant einrichten** eingefügt hast, oder automatisch, wenn das Toolkit als **Add-on** läuft – dort gibt es nichts einzufügen. Jede Gruppe ersetzt ihre vorherige Benachrichtigung auf dem Telefon, statt sie zu stapeln, sodass ein Garten mit vielen Zonen eine sich aktualisierende Zeile „Zone … fertig“ zeigt statt Dutzender.
+
+Jedes Ereignis wird außerdem als **Ereignis**-Entität am Gerät des Mähers veröffentlicht – für deine eigenen Automationen, Blueprints und Lautsprecheransagen – und dieser Teil braucht überhaupt kein Token.
+
 ---
 
 ## Du brauchst einen MQTT-Broker

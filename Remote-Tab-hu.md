@@ -10,7 +10,7 @@ Nézzen bele a fűnyíró kamerájába, és vezesse Ön maga.
 
 ## Élő kamera és vezetés 🧰
 
-Nézze az élő kamerát, és vezessen a képernyőn megjelenő botkormánnyal. A **nyilak csak akkor oldódnak fel, amikor a kamera valóban él**, így mindig látja, hová küldi a gépet. Fordítsa el a telefonját – vagy számítógépen kattintson a képen lévő **⛶** gombra – a teljes képernyős nézethez, pozíció-minitérképpel. Telefonon ez a telefon **valódi teljes képernyője** (a böngésző sávjai eltűnnek; az iPhone kérhet egy koppintást). Ha a telefon kilép a teljes képernyőből – billentyűzet, értesítés, egy véletlen húzás miatt –, a képen középen megjelenő **⛶** gomb azonnal visszahozza. A **✕ Kilépés** megnyomása után addig marad kint, amíg újra el nem fordítja a telefont, vagy maga nem koppint a **⛶** gombra.
+Nézze az élő kamerát, és vezessen a képernyőn lévő joystickkal. A **nyilak csak akkor oldódnak fel, ha a kamera valóban él**, így mindig látja, hová küldi a fűnyírót. *(v1.55)* **Kép nélkül nincs vezetés:** a fűnyíró csak addig vezethető, amíg élő kép érkezik – ugyanez a szabály vonatkozott mindig a késekre –, és ezt a kiszolgáló kényszeríti ki, nem csak a böngésző. A lefagyott kép másodperceken belül letiltja a joystickot, leállítja a késeket és kilép a távirányításból. Fordítsa el a telefont – vagy számítógépen kattintson a képen lévő **⛶** gombra – a teljes képernyős nézethez pozíció-minitérképpel. Telefonon ez a telefon **valódi teljes képernyője** (a böngésző sávjai eltűnnek; az iPhone kérhet egy koppintást). Ha a telefon kilép a teljes képernyőből – billentyűzet, értesítés, véletlen pöccintés –, a kép közepén lévő **⛶** gomb azonnal visszaviszi. A **✕ Kilépés** kint marad, amíg újra el nem fordítja vagy saját maga rá nem koppint a **⛶** gombra.
 
 A **haladási sebesség** rögtön a Távirányító lapon állítható.
 
@@ -26,7 +26,8 @@ A kamera akkor is közvetít, ha a fűnyíró az otthoni **Wi-Fi**-n van, és ak
 
 - **Először a Wi-Fi-t használja** (nincs mobiladat), és magától vált át 4G-re, majd abban a pillanatban visszavált Wi-Fi-re, amint a fűnyíró ott újra elérhető.
 - Az állapot **mindig megmutatja, éppen melyiken van**, így tudja, mikor költ mobiladatot.
-- Egy **Kamerakapcsolat** vezérlő (**Automatikus / Wi-Fi / 4G**) lehetővé teszi a kényszerítést. Hagyja **Automatikus** módon, vagy válassza a **4G**-t, ha a fűnyíró csak mobilhálózaton fut. Mindkét kameranézeten és a teljes képernyőn is megtalálható.
+- A **Kamerakapcsolat** vezérlő (**Auto / Wi-Fi / 4G**) lehetővé teszi a kényszerítést. Hagyja **Auto** állásban, vagy válassza a **4G**-t, ha a fűnyíró csak mobilhálózaton működik. Mindkét kameranézetben és teljes képernyőn is ott van. *(v1.55)* A választása a kiszolgálón kerül mentésre, így minden böngésző és telefon az utoljára választott módban nyílik meg.
+- *(v1.55)* **A kamera magától újracsatlakozik** elveszett vagy lefagyott kép után, minden kapcsolati módban: **5 másodpercenként** próbálkozik – csak Wi-Fi módban amint a fűnyíró saját Wi-Fi jele legalább **-70 dBm** –, és várakozás közben mutatja az élő jelértéket. Addig próbálkozik, amíg a kamera nyitva van.
 
 > ### 📍 Számít, hová telepíti a Toolkitet – de csak a kamera miatt
 > Minden más a felhőn keresztül működik, így a Toolkit **bármely mindig bekapcsolt, internetkapcsolattal rendelkező
@@ -41,7 +42,7 @@ A kamera akkor is közvetít, ha a fűnyíró az otthoni **Wi-Fi**-n van, és ak
 - **A Wi-Fi-s kamera mindig 4G-re vált vissza? Először ellenőrizze a router multicast-beállításait.** A Wi-Fi-s kép közvetlen kapcsolat a telefon/PC és a fűnyíró között, és multicast segítségével találják meg egymást. Kapcsolja BE a **multicast routing** (LAN → IPTV) *és* az **IGMP Snooping** (Wireless → Professional) funkciót. Ha bármelyik ki van kapcsolva, a Wi-Fi-s kamera soha nem tud csatlakozni – sem a Toolkitben, sem a hivatalos Lymow-alkalmazásban –, miközben a 4G tovább működik. Egy bevált példáért lásd a **[Hibaelhárítás](Troubleshooting-hu)** oldalt.
 - A fűnyírónak **ébren** kell lennie. Ha egy kamera azt jelzi, hogy „indítás…”, de sosem jön kép, az legtöbbször azt jelenti, hogy a fűnyíró alszik, vagy a töltőn áll kikapcsolt kamerával – ébressze fel, és próbálja meg a fűnyíróval a töltőn kívül.
 - A 4G-s indulást figyeljük: ha nem érkezik videó, egyszer **automatikusan** újrapróbálja, majd egyértelműen közli, hogy nem tudott elindulni, ahelyett hogy a végtelenségig pörögne.
-- Egy menet közben megszakadó adás **„kapcsolat megszakadt”** üzenetet ír ki, ahelyett hogy úgy tűnne, mintha még mindig indulna.
+- A stream közben megszakadó adás **„kapcsolat megszakadt”** üzenetet ad, ahelyett hogy úgy tűnne, még mindig indul, és *(v1.55)* 5 másodpercenként magától újracsatlakozik.
 
 Bővebben a **[Hibaelhárítás](Troubleshooting-hu)** oldalon.
 

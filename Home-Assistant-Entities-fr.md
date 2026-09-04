@@ -32,6 +32,14 @@ de conduite. **La réinitialisation d'usine n'est jamais exposée.**
 > carte de télécommande du tableau de bord (l'onglet Télécommande du Toolkit lui-même, intégré ci-dessous). Si vous aviez l'ancienne
 > entité caméra, la mise à jour la supprime pour vous.
 
+## Notifications push sur votre téléphone *(v1.55)*
+
+Avec Home Assistant activé, le Toolkit envoie les événements de la tondeuse à chaque téléphone connecté à l'application Home Assistant Companion : **tonte démarrée, chaque zone terminée, tonte terminée, retour à la station, à la station, charge complète**, les pauses et reprises des gardes de sécurité, les défauts et les messages propres à la tondeuse (pluie détectée, charge anormale). Sous **Réglages → Home Assistant → Notifications push** vous choisissez les groupes d'événements à recevoir et les téléphones (rien de coché = tous les téléphones), et **Envoyer une notification de test** vous dit ce que Home Assistant a réellement fait.
+
+Il atteint Home Assistant via le jeton d'accès collé pour **Configurer Home Assistant**, ou automatiquement quand le Toolkit tourne en **add-on** – rien à coller là. Chaque groupe remplace sa notification précédente sur le téléphone au lieu de s'empiler : un terrain à nombreuses zones affiche une seule ligne « Zone … terminée » qui se met à jour, pas des dizaines.
+
+Chaque événement est aussi publié comme entité **Événements** sur l'appareil de la tondeuse, pour vos propres automatisations, blueprints et annonces vocales – cette partie ne nécessite aucun jeton.
+
 ---
 
 ## Il vous faut un broker MQTT

@@ -10,13 +10,7 @@ Katso leikkurin kameran kautta ja aja sitä itse.
 
 ## Livekamera ja ajaminen 🧰
 
-Katso livekameraa ja aja näytöllä olevalla ohjaussauvalla. **Nuolet avautuvat vasta, kun
-kamera on oikeasti käynnissä**, joten näet aina, minne olet leikkuria lähettämässä. Käännä puhelin —
-tai napsauta kuvassa olevaa **⛶**-painiketta tietokoneella — saadaksesi koko näytön näkymän ja sijainnin
-pienoiskartan. Puhelimessa tämä on puhelimesi **aito koko näyttö** (selaimen palkit katoavat;
-iPhone saattaa pyytää yhtä napautusta). Jos puhelin poistuu koko näytön tilasta — näppäimistö, ilmoitus tai
-vahinkopyyhkäisy — kuvan keskellä oleva **⛶**-painike palauttaa sinut suoraan takaisin. **✕ Poistu**
--painikkeen painaminen pitää sinut poissa, kunnes käännät puhelimen uudelleen tai napautat itse **⛶**.
+Katso suoraa kamerakuvaa ja aja näytön ohjaussauvalla. **Nuolet avautuvat vasta, kun kamera on oikeasti suorana**, joten näet aina, minne lähetät robotin. *(v1.55)* **Ei kuvaa, ei ajoa:** robottia voi ajaa vain, kun suoraa kuvaa tulee – sama sääntö, joka terillä on aina ollut – ja se pakotetaan palvelimella, ei vain selaimessa. Jähmettynyt kuva poistaa ohjaussauvan käytöstä sekunneissa, pysäyttää terät ja poistuu kauko-ohjauksesta. Käännä puhelin – tai napsauta tietokoneella kuvan **⛶**-painiketta – saadaksesi koko näytön näkymän sijaintikartalla. Puhelimissa tämä on puhelimen **aito koko näyttö** (selaimen palkit katoavat; iPhone voi pyytää yhtä napautusta). Jos puhelin poistuu koko näytöstä – näppäimistö, ilmoitus, vahinkopyyhkäisy – kuvan keskellä oleva **⛶**-painike tuo sinut suoraan takaisin. **✕ Poistu** pysyy poissa, kunnes käännät uudelleen tai napautat itse **⛶**.
 
 **Ajonopeutta** voi säätää suoraan Kauko-ohjaus-välilehdellä.
 
@@ -33,9 +27,8 @@ Kamera lähettää kuvaa riippumatta siitä, onko leikkuri kotisi **WiFi**-verko
 - Se **käyttää ensin WiFiä** (ei mobiilidataa) ja siirtyy itse 4G:hen, palaten WiFiin heti kun
   leikkuri on taas sen kautta tavoitettavissa.
 - Tila **kertoo aina, kumpaa käytät**, joten tiedät, milloin kulutat mobiilidataa.
-- **Kamerayhteys**-säätimellä (**Automaattinen / WiFi / 4G**) voit pakottaa sen. Jätä se **Automaattinen**-asentoon,
-  tai valitse **4G**, jos leikkurisi toimii aina vain mobiiliverkossa. Se on molemmissa kameranäkymissä ja
-  koko näytön tilassa.
+- **Kamerayhteys**-säädin (**Auto / Wi-Fi / 4G**) antaa pakottaa sen. Jätä se **Auto**-tilaan tai valitse **4G**, jos robottisi toimii vain mobiiliverkossa. Se on molemmissa kameranäkymissä ja koko näytössä. *(v1.55)* Valintasi tallennetaan palvelimelle, joten jokainen selain ja puhelin avautuu viimeksi valittuun tilaan.
+- *(v1.55)* **Kamera yhdistää uudelleen itsestään** kadonneen tai jähmettyneen kuvan jälkeen jokaisessa yhteystilassa: se yrittää **5 sekunnin välein** – vain Wi-Fi -tilassa heti, kun robotin oma Wi-Fi-signaali on vähintään **-70 dBm** – ja näyttää odottaessaan signaalilukeman. Se jatkaa yrittämistä niin kauan kuin kamera on auki.
 
 > ### 📍 Sillä, mihin asennat Toolkitin, on merkitystä — vain kameran kannalta
 > Kaikki muu kulkee pilven kautta, joten Toolkit voi sijaita **millä tahansa aina päällä olevalla,
@@ -58,8 +51,7 @@ Kamera lähettää kuvaa riippumatta siitä, onko leikkuri kotisi **WiFi**-verko
   leikkuri latausasemalta pois otettuna.
 - 4G-käynnistystä valvotaan: jos videokuvaa ei tule, se yrittää automaattisesti **kerran** uudelleen ja
   kertoo sitten selvästi, ettei se voinut käynnistyä, sen sijaan että se jäisi ikuisesti pyörimään.
-- Kesken lähetyksen katkeava kuva ilmoittaa **”yhteys katkesi”** sen sijaan, että näyttäisi vielä
-  käynnistyvän.
+- Kesken katkeava syöte ilmoittaa **”yhteys katkesi”** sen sijaan, että näyttäisi yhä käynnistyvältä, ja *(v1.55)* yhdistää uudelleen itsestään 5 sekunnin välein.
 
 Lisää sivulla **[Vianmääritys](Troubleshooting-fi)**.
 

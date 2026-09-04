@@ -31,6 +31,14 @@ sekání a tlačítka jízdy. **Tovární nastavení se nikdy nezpřístupní.**
 > kartě dálkového ovládání na panelu (vlastní karta Ovládání v Toolkitu, vložená níže). Pokud jste měli starou
 > entitu kamery, aktualizace ji za vás odstraní.
 
+## Push oznámení do vašeho telefonu *(v1.55)*
+
+Se zapnutým Home Assistantem Toolkit posílá události sekačky do každého telefonu přihlášeného v aplikaci Home Assistant Companion: **sekání zahájeno, každá dokončená zóna, sekání dokončeno, návrat do stanice, ve stanici, plně nabito**, pozastavení a zotavení bezpečnostních hlídačů, poruchy a vlastní zprávy sekačky (detekován déšť, abnormální nabíjení). V **Nastavení → Home Assistant → Push oznámení** volíte, které skupiny událostí chcete dostávat a které telefony (nic nezaškrtnuto = všechny telefony), a **Odeslat testovací oznámení** vám řekne, co Home Assistant skutečně udělal.
+
+K Home Assistantu se dostane přes přístupový token, který jste vložili pro **Nastavit Home Assistant**, nebo automaticky, když Toolkit běží jako **doplněk** – tam není co vkládat. Každá skupina nahradí své předchozí oznámení v telefonu, místo aby se hromadila, takže zahrada s mnoha zónami zobrazí jeden aktualizovaný řádek „Zóna … dokončena“ místo desítek.
+
+Každá událost se také publikuje jako entita **Události** na zařízení sekačky pro vaše vlastní automatizace, blueprinty a hlášení z reproduktorů – tato část nepotřebuje žádný token.
+
 ---
 
 ## Potřebujete MQTT broker

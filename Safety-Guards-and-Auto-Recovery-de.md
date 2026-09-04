@@ -20,17 +20,21 @@ in verständlichem Deutsch erklärt, und jeder Teil lässt sich unabhängig ein-
 
 ---
 
-## Jeder Fehler hat seine eigene Neustart-Einstellung
+## Jedes Sicherheitssystem steht auf eigenem Schalter
 
-*(v1.46)* Unter **Einstellungen → Warnungen & Fehler** sind die Fehler und Warnungen, die der Mäher melden kann,
-nach dem Teil der Maschine gruppiert, aus dem sie kommen — **Messer & Schnitt, Antrieb & Räder, Festgefahren /
-Rutschen / Hindernisse, Andocken / Laden / Akku, Navigation & Pfad, Sensoren & Kamera, Intern**.
-Öffne eine Kategorie, um zu sehen, was jeder Fehler bedeutet, und lege zwei Dinge fest: ob das Toolkit den
-Mähvorgang dafür neu startet, und **wie oft**.
+*(v1.55)* Es gibt drei unabhängige Systeme, und eines auszuschalten deaktiviert nie ein anderes:
 
-Das heißt: Ein Stoß an die Stoßstange darf ein Dutzend Mal wiederholt werden, während eine ausgefallene Kamera
-gar nicht wiederholt wird. Vor v1.46 galten ein einziger Schalter und ein einziges Feld „Max. Neustartversuche“
-für alle Fehler auf einmal.
+| System | Wo | Was es tut |
+|---|---|---|
+| **Sicherheits-Autopause** | Einstellungen → Warnungen & Fehler | Hält den Mäher an, wenn ein Fehler oder Widerstand auftritt, während er noch fährt |
+| **Fehler automatisch löschen und fortsetzen** | Einstellungen → Warnungen & Fehler | Löscht den Fehler, wartet, setzt fort, bestätigt, bis zu **Versuche** Mal |
+| **RTK-Präzisionswächter** und **RTK-Link-Wächter** | Karten-Registerkarte | Pausieren, wenn der Fix oder die Funkverbindung nachlässt, und setzen fort, wenn er sich erholt |
+
+Eine Einstellung, die einen anderen Schalter braucht, ist **ausgegraut, bis dieser Schalter eingeschaltet ist, auf demselben Bildschirm**, und das Toolkit weigert sich sonst, sie einzuschalten. Vor v1.55 hat der Hauptschalter unter Warnungen & Fehler alle anderen stillschweigend deaktiviert, wenn er aus war.
+
+## Jeder Fehler wird neu gestartet, sofern du ihn nicht ausschließt
+
+*(v1.55)* Unter **Einstellungen → Warnungen & Fehler** decken ein Schalter (**Fehler automatisch löschen und fortsetzen**), eine Zahl **Versuche** (1 bis 100 – ein „für immer“ gibt es nicht) und ein **Warten vor Neustart** jeden Fehler ab. Die Fehlerliste zeigt **jeden Code, den der Mäher melden kann**, gruppiert nach dem Teil der Maschine, von dem er stammt – **Messer & Schnitt, Antrieb & Räder, Festgefahren / Rutschen / Hindernisse, Andocken / Laden / Akku, Navigation & Pfad, RTK & Positionierung, Sensoren & Kamera, Intern, Sonstige** – und jeder wird neu gestartet, sofern du ihn dort nicht ausschaltest. Eine Zeile kann eine eigene Versuchszahl statt der globalen tragen, sodass ein Stoßfängerkontakt ein Dutzend Mal wiederholt werden kann, während eine tote Kamera einen Versuch bekommt.
 
 **Ein ausgeschalteter Fehler wird nicht ignoriert.** Der Mäher hält trotzdem an, du wirst trotzdem benachrichtigt,
 und er landet trotzdem im Ereignisprotokoll. Das Toolkit startet ihn nur nicht für dich neu — genau so verhält sich
@@ -38,19 +42,11 @@ der Mäher auch ohne installiertes Toolkit.
 
 ### Standardmäßig ein
 
-Die Blockaden und Hänger, bei denen ein Neustart an Ort und Stelle wirklich hilft: **Mäher festgefahren (#21, #66),
-Messer blockiert (#45), Stoßstange klemmt (#44), Durchrutschen (#19, #84), Rutscht im Verbindungsweg (#83),
-Hindernis im Verbindungsweg (#74, #75), Hindernis am Rand (#76, #77), Mäher befreit sich (W#24), Radschlupf (W#30),
-Messer festgefahren (W#32), Messer-Überstrom (W#12)** sowie der mähereigene Zustand „Festgefahren — befreit sich“.
-
-Alles andere ist **aus**, bis du es einschaltest.
+*(v1.55)* **Alles**, außer einem Stopp, der überhaupt keinen Fehlercode meldet („Gestoppt, kein Fehlercode gemeldet“ unter Intern), der ausgeschlossen startet, weil es nichts nachzuschlagen gibt. Wenn du vor v1.55 einzelne Fehler konfiguriert hattest, wurden deine Versuchszahlen als Überschreibungen pro Zeile übernommen.
 
 ### Fehler, bei denen immer du gefragt bist
 
-**Angehoben, Heben blockiert, gefährlicher Absturz, zu starke Neigung und außerhalb der Grenze.** Solange einer
-davon aktiv ist, sendet das Toolkit dem Mäher **gar nichts** — es löscht den Fehler nicht und startet ihn nicht neu.
-Die Firmware hat aus gutem Grund gestoppt, und ein angehobener Mäher, der neu startet, heißt drehende Messer, wo
-Hände sind. Sie stehen nicht in den Kategorien, weil es nichts einzustellen gibt.
+**Angehoben, Anheben blockiert, unsicheres Gefälle, übermäßige Neigung, außerhalb der Grenzen sowie zwei Messer-Sicherheitswarnungen.** Solange einer davon aktiv ist, sendet das Toolkit dem Mäher **überhaupt nichts** – es löscht den Fehler nicht, startet ihn nicht neu und pausiert ihn nicht einmal. Die Firmware hat aus gutem Grund angehalten, und ein angehobener Mäher, der neu startet, bedeutet drehende Messer dort, wo Hände sind. Sie sind unter **Sicherheitskritisch** aufgeführt, gesperrt, damit du genau siehst, welche Fehler deine Sache sind.
 
 ### So läuft ein Neustart ab
 
@@ -86,10 +82,7 @@ warten jetzt auf dich, sofern du sie nicht einschaltest.
 
 ### Wiederaufnahme nach RTK-Fehlern
 
-Wird im **Tab „Karte“** neben dem Präzisionsschutz eingestellt, nicht in den Fehlerkategorien: ein Schalter und
-eine Anzahl für die eigenen RTK- und Positions-**Fehler** der Firmware. Das ist etwas anderes als der Präzisions-
-und der Verbindungsschutz weiter unten — die beobachten die gemessene Qualität und warten, bis sie sich **erholt**,
-ganz ohne Zählen.
+*(v1.55)* Die eigenen RTK- und Positionierungs-**Fehler** der Firmware sind Zeilen unter **RTK & Positionierung** in der Fehlerliste und werden wie alles andere neu gestartet, sofern nicht ausgeschlossen. Das Besondere an ihnen ist unverändert: Ein schlechter Fix ist ein Zustand, kein Ereignis, daher wartet das Toolkit vor jedem Versuch, bis der Fix zurückkommt und zurück **bleibt**, und ein zurückgehaltener Versuch kostet nichts. Das ist etwas anderes als die Präzisions- und Link-Wächter unten – die beobachten die gemessene Qualität und pausieren, bis sie sich **erholt**, ganz ohne Zählen.
 
 ## 🛟 Mähwerk anheben zum Befreien
 
@@ -146,6 +139,8 @@ Du wählst die Auslöser:
 - einen Regler **„schlechter als“** für die Präzision
 - **Pausieren bei Float**-Fix
 - **Pausieren bei „kein Fix“**
+
+*(v1.55)* **„Bei Float pausieren“ arbeitet mit den echten Fixqualitätswerten des Mähers.** Frühere Versionen lasen einen Float-Fix als „RTK fixed“ (der Mäher meldet 0 = kein Signal, 1 = Einzelpunkt, 2 = RTK Float, 3 = RTK Fixed), sodass die Float-Regel nie auslösen konnte und jeder Bildschirm einen Float-Fix grün anzeigte. Ein Float-Fix wird jetzt überall als Float, in Orange, angezeigt. Der Wächter berichtet auch, was er getan hat: Eine Pause, die der Mäher ignoriert, wird als `rtk_pause_unconfirmed` protokolliert, und ein Float oder Kein-Fix innerhalb des Dock-Toleranzradius als `rtk_guard_blocked` mit dem Grund. Solange ein Wächter scharf ist, wird der Mäher alle 5 Sekunden überwacht.
 
 Grenzwerte lassen sich **pro Zone oder Verbindungsweg** setzen — streng neben einer Straße, locker auf freier
 Fläche — mit einem **Toleranzradius um die Ladestation**, in dem die Prüfung übersprungen wird (direkt an der
@@ -247,8 +242,7 @@ das Toolkit um 3 Uhr nachts gemacht?“ ist also eine Frage, die du am nächsten
 
 | Schutz | Empfehlung |
 |---|---|
-| Stoßstange klemmt (E44) automatisch löschen | **Ein** — es ist fast immer ein Fehlalarm |
-| Fehler-Neustarts | Die standardmäßig aktiven Blockaden so lassen; jeder eine **moderate** Anzahl geben (eine Handvoll, keine Dutzende) |
+| Fehler automatisch löschen und fortsetzen | **Ein**, **Versuche** etwa 5; schließe jeden Fehler aus, den du lieber zuerst selbst ansehen möchtest |
 | Messerwiderstand | **Ein** |
 | RTK-Präzisionsschutz | **Ein**, global locker, streng in Zonen nahe Straßen oder Abhängen |
 | RTK-Verbindungsschutz | **Ein**, wenn dein Mäher jemals mitten im Mähen offline gegangen ist — dann die konkreten Funklöcher ausnehmen, die du auf der Verbindungs-Heatmap bestätigt hast |

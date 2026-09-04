@@ -32,6 +32,14 @@ knappar. **Fabriksåterställning exponeras aldrig.**
 > instrumentpanelens fjärrstyrningskort (Toolkits egen Fjärrstyrning-flik, inbäddad nedan). Om du hade den gamla
 > kameraentiteten tar uppdateringen bort den åt dig.
 
+## Push-aviseringar på din telefon *(v1.55)*
+
+Med Home Assistant aktiverat skickar Toolkit robotens händelser till varje telefon som är inloggad i Home Assistant Companion-appen: **klippning startad, varje färdig zon, klippning klar, återvänder till laddstationen, i laddstationen, fulladdad**, säkerhetsvakternas pauser och återhämtningar, fel och robotens egna meddelanden (regn upptäckt, onormal laddning). Under **Inställningar → Home Assistant → Push-aviseringar** väljer du vilka händelsegrupper du vill ha och vilka telefoner (inget markerat = alla telefoner), och **Skicka testavisering** berättar vad Home Assistant faktiskt gjorde.
+
+Den når Home Assistant via åtkomsttoken du klistrade in för **Konfigurera Home Assistant**, eller automatiskt när Toolkit körs som **tillägg** – där finns inget att klistra in. Varje grupp ersätter sin tidigare avisering på telefonen i stället för att stapla, så en tomt med många zoner visar en rad ”Zon … färdig” som uppdateras i stället för dussintals.
+
+Varje händelse publiceras också som en **Händelser**-entitet på robotens enhet, för dina egna automationer, blueprints och högtalarmeddelanden – den delen behöver ingen token alls.
+
 ---
 
 ## Du behöver en MQTT-mäklare

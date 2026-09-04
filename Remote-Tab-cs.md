@@ -10,13 +10,7 @@ Sledujte obraz z kamery sekačky a řiďte ji sami.
 
 ## Živá kamera a řízení 🧰
 
-Sledujte živou kameru a řiďte pomocí joysticku na obrazovce. **Šipky se odemknou, teprve až je
-kamera skutečně živá**, takže vždy vidíte, kam sekačku posíláte. Otočte telefon — nebo na počítači
-klikněte na tlačítko **⛶** na obraze — pro zobrazení na celou obrazovku s minimapou polohy. Na
-telefonech je to **skutečné celoobrazovkové zobrazení** vašeho telefonu (lišty prohlížeče zmizí;
-iPhone si možná vyžádá jedno klepnutí). Pokud telefon celoobrazovkový režim opustí — klávesnice,
-oznámení, náhodné přejetí prstem — vycentrované tlačítko **⛶** na obraze vás rovnou vrátí zpět.
-Stisknutí **✕ Exit** vás nechá venku, dokud znovu neotočíte telefon nebo sami neklepnete na **⛶**.
+Sledujte živou kameru a řiďte joystickem na obrazovce. **Šipky se odemknou, až když kamera skutečně běží živě**, takže vždy vidíte, kam sekačku posíláte. *(v1.55)* **Bez obrazu se nejezdí:** sekačku lze řídit jen tehdy, dokud přichází živý obraz – stejné pravidlo, jaké vždy platilo pro nože – a vynucuje se na serveru, ne jen v prohlížeči. Zamrzlý obraz během několika sekund vypne joystick, zastaví nože a opustí dálkové ovládání. Otočte telefon – nebo na počítači klikněte na tlačítko **⛶** na obrázku – pro zobrazení na celou obrazovku s minimapou polohy. Na telefonech je to **skutečná celá obrazovka** telefonu (lišty prohlížeče zmizí; iPhone může vyžadovat jedno klepnutí). Pokud telefon celou obrazovku opustí – klávesnice, oznámení, náhodné přejetí – tlačítko **⛶** uprostřed obrázku vás okamžitě vrátí zpět. **✕ Ukončit** zůstane venku, dokud znovu neotočíte nebo sami neklepnete na **⛶**.
 
 **Rychlost jízdy** se dá nastavit přímo tam na kartě Ovládání.
 
@@ -33,9 +27,8 @@ Kamera streamuje, ať už je sekačka na vaší domácí **Wi-Fi**, nebo venku n
 - **Nejprve použije Wi-Fi** (žádná mobilní data) a na 4G přejde sama, přičemž se přepne zpět
   na Wi-Fi ve chvíli, kdy je tam sekačka opět dostupná.
 - Stav **vám vždy řekne, na kterém spojení jste**, takže víte, kdy utrácíte mobilní data.
-- Ovládací prvek **Spojení kamery** (**Auto / Wi-Fi / 4G**) vám umožní si to vynutit. Nechte ho na
-  **Auto**, nebo zvolte **4G**, pokud vaše sekačka běží vždy jen na mobilní síti. Je na obou
-  pohledech kamery i v celoobrazovkovém režimu.
+- Ovládání **Připojení kamery** (**Auto / Wi-Fi / 4G**) umožňuje volbu vynutit. Nechte **Auto**, nebo zvolte **4G**, pokud sekačka běží jen na mobilní síti. Je v obou zobrazeních kamery i na celé obrazovce. *(v1.55)* Vaše volba se ukládá na server, takže každý prohlížeč i telefon se otevře v naposledy zvoleném režimu.
+- *(v1.55)* **Kamera se znovu připojí sama** po ztraceném nebo zamrzlém obrazu, v každém režimu připojení: zkouší to **každých 5 sekund** – v režimu jen Wi-Fi jakmile je vlastní Wi-Fi signál sekačky alespoň **-70 dBm** – a během čekání zobrazuje aktuální hodnotu signálu. Zkouší to tak dlouho, dokud je kamera otevřená.
 
 > ### 📍 Kde Toolkit nainstalujete, záleží — ale jen kvůli kameře
 > Všechno ostatní běží přes cloud, takže Toolkit může být na **libovolném počítači, který je stále
@@ -58,8 +51,7 @@ Kamera streamuje, ať už je sekačka na vaší domácí **Wi-Fi**, nebo venku n
   sekačkou mimo stanici.
 - Spouštění přes 4G je sledováno: pokud žádné video nedorazí, **jednou** to automaticky zkusí znovu
   a pak vám jasně řekne, že se to nepodařilo spustit, místo aby se to nekonečně točilo.
-- Přenos, který vypadne uprostřed streamu, hlásí **„connection lost“**, místo aby to vypadalo, že
-  se pořád spouští.
+- Přenos, který vypadne uprostřed, hlásí **„spojení ztraceno“**, místo aby vypadal, že stále startuje, a *(v1.55)* se každých 5 sekund sám znovu připojí.
 
 Více v **[Řešení potíží](Troubleshooting-cs)**.
 

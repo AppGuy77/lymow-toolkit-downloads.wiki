@@ -10,13 +10,7 @@ Mira a través de la cámara del robot y condúcelo tú mismo.
 
 ## Cámara en directo y conducción 🧰
 
-Mira la cámara en directo y conduce con un joystick en pantalla. Las **flechas solo se desbloquean cuando la
-cámara está realmente en directo**, así que siempre puedes ver adónde lo mandas. Gira el móvil —
-o pulsa el botón **⛶** sobre la imagen en un ordenador — para una vista a pantalla completa con un minimapa
-de posición. En el móvil es la **pantalla completa real** de tu teléfono (las barras del navegador desaparecen;
-el iPhone puede pedir un toque). Si el móvil sale de pantalla completa — teclado, notificación, un
-deslizamiento accidental — un botón **⛶** centrado sobre la imagen te devuelve directamente. Pulsar
-**✕ Salir** te mantiene fuera hasta que vuelvas a girar el móvil o toques **⛶** tú mismo.
+Mira la cámara en directo y conduce con un joystick en pantalla. Las **flechas solo se desbloquean cuando la cámara está realmente en directo**, así siempre ves adónde lo mandas. *(v1.55)* **Sin imagen no se conduce:** el cortacésped solo puede conducirse mientras llega una imagen en directo – la misma regla que siempre han tenido las cuchillas – y se aplica en el servidor, no solo en el navegador. Una imagen congelada desactiva el joystick en segundos, detiene las cuchillas y sale del control remoto. Gira el teléfono – o pulsa el botón **⛶** sobre la imagen en un ordenador – para una vista a pantalla completa con un minimapa de posición. En teléfonos es la **pantalla completa real** de tu teléfono (las barras del navegador desaparecen; el iPhone puede pedir un toque). Si el teléfono sale de pantalla completa – teclado, notificación, un deslizamiento accidental – un botón **⛶** centrado en la imagen te devuelve directamente. **✕ Salir** se mantiene fuera hasta que vuelvas a girar o toques **⛶** tú mismo.
 
 La **velocidad de conducción** se ajusta ahí mismo, en la pestaña Control remoto.
 
@@ -34,9 +28,8 @@ La cámara transmite tanto si el robot está en la **Wi-Fi** de casa como fuera,
   a la Wi-Fi en cuanto el robot vuelve a ser accesible por ella.
 - El estado **siempre te dice en cuál estás**, para que sepas cuándo estás gastando
   datos móviles.
-- Un control **Enlace de cámara** (**Auto / Wi-Fi / 4G**) te permite forzarlo. Déjalo en **Auto**,
-  o elige **4G** si tu robot solo funciona con datos móviles. Está en ambas vistas de cámara y en
-  pantalla completa.
+- Un control **Enlace de cámara** (**Auto / Wi-Fi / 4G**) permite forzarlo. Déjalo en **Auto**, o elige **4G** si tu cortacésped solo funciona por móvil. Está en ambas vistas de cámara y en pantalla completa. *(v1.55)* Tu elección se guarda en el servidor, así que cada navegador y teléfono abre en el último modo elegido.
+- *(v1.55)* **La cámara se reconecta sola** tras una imagen perdida o congelada, en cualquier modo de enlace: reintenta **cada 5 segundos** – en solo Wi-Fi en cuanto la señal Wi-Fi del propio cortacésped es de al menos **-70 dBm** – y muestra la lectura de señal en directo mientras espera. Sigue intentándolo mientras la cámara esté abierta.
 
 > ### 📍 Dónde instalas el toolkit importa — solo para la cámara
 > Todo lo demás pasa por la nube, así que el toolkit puede vivir en **cualquier ordenador siempre encendido
@@ -59,8 +52,7 @@ La cámara transmite tanto si el robot está en la **Wi-Fi** de casa como fuera,
   robot fuera de la estación.
 - El arranque por 4G se vigila: si no llega vídeo, reintenta **una vez** automáticamente y después
   te dice claramente que no pudo arrancar, en lugar de quedarse girando para siempre.
-- Una transmisión que se corta a mitad dice **«conexión perdida»** en lugar de parecer que sigue
-  arrancando.
+- Una transmisión que se corta a mitad dice **«conexión perdida»** en lugar de parecer que sigue arrancando, y *(v1.55)* se reconecta sola cada 5 segundos.
 
 Más en **[Solución de problemas](Troubleshooting-es)**.
 

@@ -10,13 +10,16 @@ Stebėkite vaizdą per vejapjovės kamerą ir vairuokite ją patys.
 
 ## Tiesioginė kamera ir vairavimas 🧰
 
-Stebėkite tiesioginį kameros vaizdą ir vairuokite ekrano vairalazde. **Rodyklės atsirakina tik tada, kai
-kamera iš tikrųjų veikia**, todėl visada matote, kur ją siunčiate. Pasukite telefoną —
-arba kompiuteryje spustelėkite mygtuką **⛶** ant vaizdo — kad matytumėte vaizdą per visą ekraną su padėties
-mini žemėlapiu. Telefonuose tai yra jūsų telefono **tikrasis viso ekrano režimas** (naršyklės juostos dingsta;
-iPhone gali paprašyti vieno bakstelėjimo). Jei telefonas išeina iš viso ekrano režimo — klaviatūra, pranešimas ar
-atsitiktinis brūkštelėjimas — vaizdo centre esantis mygtukas **⛶** grąžins jus tiesiai atgal. Paspaudus
-**✕ Išeiti**, liekama išėjus tol, kol vėl pasuksite telefoną arba patys bakstelėsite **⛶**.
+Stebėkite tiesioginę kamerą ir vairuokite vejapjovę ekrano vairasvirte. **Rodyklės atsirakina tik tada, kai
+kamera iš tikrųjų veikia**, todėl visada matote, kur ją siunčiate. *(v1.55)* **Nėra vaizdo,
+nėra važiavimo:** vejapjovę galima vairuoti tik tol, kol gaunamas tiesioginis vaizdas — ta pati taisyklė, kuri
+peiliams galiojo visada — ir ji užtikrinama serveryje, ne tik naršyklėje. Sustingęs
+vaizdas per kelias sekundes išjungia vairasvirtę, sustabdo peilius ir išeina iš nuotolinio valdymo. Pasukite telefoną —
+arba kompiuteryje spustelėkite mygtuką **⛶** ant vaizdo — viso ekrano rodiniui su pozicijos
+mini žemėlapiu. Telefonuose tai yra jūsų telefono **tikras visas ekranas** (naršyklės juostos dingsta;
+iPhone gali paprašyti vieno palietimo). Jei telefonas išeina iš viso ekrano — klaviatūra, pranešimas,
+atsitiktinis brūkštelėjimas — centre esantis mygtukas **⛶** ant vaizdo grąžina jus tiesiai atgal. Paspaudus
+**✕ Išeiti**, liekate išėję, kol vėl pasuksite telefoną arba patys paliesite **⛶**.
 
 **Važiavimo greitį** galima reguliuoti čia pat, Nuotolinio valdymo kortelėje.
 
@@ -34,9 +37,14 @@ Kamera transliuoja vaizdą tiek tada, kai vejapjovė yra prijungta prie namų **
   pasiekiama per Wi-Fi, iškart grįžta prie jo.
 - Būsena **visada nurodo, kurį ryšį naudojate**, todėl žinote, kada naudojami mobilieji
   duomenys.
-- Valdiklis **Kameros ryšys** (**Automatinis / Wi-Fi / 4G**) leidžia ryšį priverstinai nustatyti. Palikite jį ties **Automatinis**
-  arba pasirinkite **4G**, jei jūsų vejapjovė visada veikia tik per mobilųjį ryšį. Jis yra abiejuose kameros vaizduose ir
-  viso ekrano režime.
+- Valdiklis **Kameros ryšys** (**Automatinis / Wi-Fi / 4G**) leidžia jį priverstinai nustatyti. Palikite **Automatinis**
+  arba pasirinkite **4G**, jei jūsų vejapjovė visada veikia tik mobiliuoju tinklu. Jis yra abiejuose kameros rodiniuose ir
+  visame ekrane. *(v1.55)* Jūsų pasirinkimas išsaugomas serveryje, todėl kiekviena naršyklė ir telefonas atsidaro
+  paskutiniu pasirinktu režimu.
+- *(v1.55)* **Kamera prisijungia iš naujo pati** po prarasto ar sustingusio vaizdo kiekviename ryšio
+  režime: ji bando iš naujo **kas 5 sekundes** — per Wi-Fi tik tada, kai pačios vejapjovės Wi-Fi signalas
+  yra bent **-70 dBm** — ir laukdama rodo tiesioginį signalo rodmenį. Ji bando tol,
+  kol kamera atidaryta.
 
 > ### 📍 Kur įdiegsite Toolkit, svarbu — bet tik kamerai
 > Visa kita veikia per debesį, todėl Toolkit gali būti bet kuriame nuolat įjungtame kompiuteryje
@@ -59,8 +67,8 @@ Kamera transliuoja vaizdą tiek tada, kai vejapjovė yra prijungta prie namų **
   kai vejapjovė nuimta nuo stotelės.
 - 4G paleidimas stebimas: jei vaizdas neatkeliauja, jis automatiškai bando **dar kartą** ir tada
   aiškiai pasako, kad nepavyko pasileisti, užuot suksis be galo.
-- Srautas, kuris nutrūksta transliacijos metu, praneša **„connection lost“**, o ne atrodo, tarsi vis dar
-  būtų paleidžiamas.
+- Srautas, nutrūkęs viduryje, sako **„ryšys prarastas“**, o ne atrodo taip, lyg vis dar
+  paleidžiamas, ir *(v1.55)* pats prisijungia iš naujo kas 5 sekundes.
 
 Daugiau — **[Trikčių šalinimas](Troubleshooting-lt)**.
 

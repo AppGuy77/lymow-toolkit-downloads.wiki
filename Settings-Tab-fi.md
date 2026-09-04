@@ -41,13 +41,14 @@ Se iso juttu ja syy, miksi moni asentaa Toolkitin. Se seuraa taustalla leikkurin
 ja puuttuu peliin automaattisesti — kuittaa vikoja, keskeyttää huonolla GPS:llä, jatkaa kun asiat palautuvat.
 Se ei koskaan muuta sitä, mitä leikkuri *havaitsee*; se päättää, mitä seuraavaksi tapahtuu.
 
-*(v1.46)* **Jokaisella vialla on oma kytkimensä ja oma uudelleenkäynnistysyritysten määränsä**, ryhmiteltynä
-sen koneen osan mukaan, josta se tulee. Avaa luokka nähdäksesi, mitä kukin vika tarkoittaa, ja valitse, mitä
-Toolkit tekee sen suhteen. **Pois** kytketty vika ei jää huomiotta — leikkuri pysähtyy silti ja sinua silti
-hälytetään; sitä ei vain käynnistetä uudelleen puolestasi.
+*(v1.55)* Kaksi **riippumatonta** järjestelmää, kummallakin oma kytkin:
 
-**Jotkin viat vaativat aina sinua** — nostettu, kallistunut, vaarallinen pudotus, rajojen ulkopuolella. Toolkit
-ei lähetä leikkurille yhtään mitään sellaisen ollessa aktiivinen.
+- **Turvallisuuden automaattitauko** – pysäytä robotti, kun vika tai vastus ilmenee sen vielä ajaessa. Sen kytkin ohjaa vain näitä kahta sääntöä.
+- **Kuittaa viat ja jatka automaattisesti** – kuittaa virheen, odottaa, jatkaa, varmistaa robotin työskentelevän ja toistaa enintään **Yritykset** kertaa. **Jokainen vika, jonka robotti voi ilmoittaa, käynnistetään uudelleen, ellet sulje sitä pois** vikalistassa, joka näyttää ne kaikki ryhmiteltynä koneen osan mukaan. Rivillä voi olla oma yritysmäärä yleisen sijaan. **Pois** kytketty vika ei jää huomiotta – robotti pysähtyy edelleen ja saat edelleen hälytyksen; sitä ei vain käynnistetä uudelleen puolestasi.
+
+Yhden järjestelmän sammuttaminen ei koskaan poista toista käytöstä. Asetus, joka tarvitsee toisen kytkimen, on harmaana, kunnes se kytkin on päällä – aina samalla näytöllä – ja muuten Toolkit kieltäytyy kytkemästä sitä päälle.
+
+**Jotkin viat tarvitsevat aina sinua** – nostettu, kallistunut, vaarallinen pudotus, rajojen ulkopuolella. Ne on listattu ryhmässä **Turvallisuuskriittiset**, lukittuina: Toolkit ei lähetä robotille mitään, kun sellainen on aktiivinen.
 
 Se toimii vain Toolkitin ollessa käynnissä, minkä vuoksi aina päällä oleva palvelu on tärkeä.
 
@@ -182,10 +183,7 @@ Käsitellään sivulla **[Kalenteri ja aikataulutus](Calendar-and-Scheduling-fi)
 
 ## 🛰 RTK-tarkkuus ja yhteysrajat 🧰
 
-Kuinka tarkka GPS-paikannuksen on oltava ennen kuin Toolkit keskeyttää leikkurin, ja mitä pudonnut radioyhteys
-tekee — molemmat asetettavissa **aluekohtaisesti tai kanavakohtaisesti**, ei vain yleisesti, sekä kummallekin
-”ohita latausaseman lähellä” -etäisyys. Nämä säätimet ovat kartan **Tarkkuuskartta (🛰)**- ja **Yhteyskartta (📡)**
--asetuksissa, joissa näet ja valitset alueet.
+Kuinka tarkka GPS-kiinnityksen on oltava ennen kuin Toolkit keskeyttää robotin, ja mitä katkennut radioyhteys tekee – molemmat asetettavissa **aluetta tai kanavaa kohden**, ei vain yleisesti, sekä kummallekin ”ohita latausaseman lähellä” -etäisyys. Nämä säätimet ovat kartan **Tarkkuuskartan (🛰)** ja **Yhteyskartan (📡)** asetuksissa, joissa näet ja valitset alueet. *(v1.55)* Kumpikin vartija toimii omalla kytkimellään – se ei enää tarvitse Varoitukset & virheet -pääkytkintä päälle.
 
 👉 **[RTK- ja yhteyskartat](RTK-and-Link-Heat-Maps-fi)**
 

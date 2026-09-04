@@ -41,13 +41,14 @@ Das große Thema, und der Grund, warum viele das Toolkit installieren. Es beobac
 *und* die Fehlercodes des Mähers und greift automatisch ein — löscht Fehler, pausiert bei schlechtem GPS, setzt fort,
 wenn sich die Lage bessert. Es ändert nie, was der Mäher *erkennt*; es entscheidet, was als Nächstes passiert.
 
-*(v1.46)* **Jeder Fehler hat seinen eigenen Schalter und seine eigene Anzahl an Neustartversuchen**, gruppiert nach dem
-Teil der Maschine, von dem er kommt. Öffne eine Kategorie, um zu sehen, was jeder Fehler bedeutet, und wähle, was das
-Toolkit dagegen tut. Ein **ausgeschalteter** Fehler wird nicht ignoriert — der Mäher hält weiterhin an, und du wirst
-weiterhin benachrichtigt; er wird nur nicht für dich neu gestartet.
+*(v1.55)* Zwei **unabhängige** Systeme, jedes mit eigenem Schalter:
 
-**Manche Fehler brauchen immer dich** — angehoben, gekippt, gefährliches Absacken, außerhalb der Grenzen. Solange einer
-davon aktiv ist, sendet das Toolkit dem Mäher überhaupt nichts.
+- **Sicherheits-Autopause** – hält den Mäher an, wenn ein Fehler oder Widerstand auftritt, während er noch fährt. Ihr Schalter regelt nur diese beiden Regeln.
+- **Fehler automatisch löschen und fortsetzen** – löscht den Fehler, wartet, setzt fort, bestätigt, dass der Mäher arbeitet, und wiederholt das bis zu **Versuche** Mal. **Jeder Fehler, den der Mäher melden kann, wird neu gestartet, sofern du ihn nicht ausschließt** in der Fehlerliste, die alle Fehler nach dem Teil der Maschine gruppiert zeigt, von dem sie stammen. Eine Zeile kann eine eigene Versuchszahl statt der globalen tragen. Ein **ausgeschalteter** Fehler wird nicht ignoriert – der Mäher hält weiterhin an und du wirst weiterhin benachrichtigt; er wird nur nicht für dich neu gestartet.
+
+Ein System auszuschalten deaktiviert nie das andere. Eine Einstellung, die einen anderen Schalter braucht, ist ausgegraut, bis dieser Schalter eingeschaltet ist – immer auf demselben Bildschirm – und das Toolkit weigert sich sonst, sie einzuschalten.
+
+**Manche Fehler brauchen immer dich** – angehoben, gekippt, unsicheres Gefälle, außerhalb der Grenzen. Sie sind unter **Sicherheitskritisch** aufgeführt, gesperrt: Das Toolkit sendet dem Mäher überhaupt nichts, solange einer aktiv ist.
 
 Es funktioniert nur, solange das Toolkit läuft — deshalb ist der dauerhaft laufende Dienst so wichtig.
 
@@ -180,10 +181,7 @@ Nach wie vielen Tagen eine Zone orange wird, und nach wie vielen rot. Beschriebe
 
 ## 🛰 RTK-Präzision und Verbindungsgrenzen 🧰
 
-Wie präzise der GPS-Fix sein muss, bevor das Toolkit den Mäher pausiert, und was bei einer abgerissenen Funkverbindung
-passiert — beides **pro Zone oder Verbindungsweg** einstellbar, nicht nur global, plus jeweils ein Abstand „nahe der
-Ladestation überspringen“. Diese Bedienelemente findest du in den Einstellungen der **Präzisions-Heatmap (🛰)** und der
-**Verbindungs-Heatmap (📡)** auf der Karte, wo du die Zonen sehen und auswählen kannst.
+Wie präzise der GPS-Fix sein muss, bevor das Toolkit den Mäher pausiert, und was bei einer abgebrochenen Funkverbindung passiert – beides **pro Zone oder Kanal** einstellbar, nicht nur global, plus jeweils ein Abstand „In Dock-Nähe überspringen“. Diese Steuerungen liegen in den Einstellungen **Präzisions-Heatmap (🛰)** und **Link-Heatmap (📡)** der Karte, wo du die Zonen sehen und auswählen kannst. *(v1.55)* Jeder Wächter läuft über seinen eigenen Schalter – er braucht den Hauptschalter unter Warnungen & Fehler nicht mehr.
 
 👉 **[RTK- und Verbindungs-Heatmaps](RTK-and-Link-Heat-Maps-de)**
 

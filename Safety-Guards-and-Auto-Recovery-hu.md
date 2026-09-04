@@ -20,16 +20,21 @@ közérthetően elmagyarázza, és minden rész egymástól függetlenül be- va
 
 ---
 
-## Minden hibának saját újraindítási beállítása van
+## Minden biztonsági rendszer a saját kapcsolóján áll
 
-*(v1.46)* A **Beállítások → Figyelmeztetések és hibák** alatt a fűnyíró által jelezhető hibák és figyelmeztetések
-az érintett géprész szerint vannak csoportosítva — **Kés és nyírás, Hajtás és kerekek, Elakadás / csúszás /
-akadályok, Dokkolás / töltés / akkumulátor, Navigáció és útvonal, Érzékelők és kamera, Belső**.
-Nyisson meg egy kategóriát, hogy lássa, mit jelent az egyes hibák, és válasszon két dolgot: újraindítsa-e miatta a
-Toolkit a nyírást, és **hányszor**.
+*(v1.55)* Három független rendszer van, és az egyik kikapcsolása soha nem tiltja le a másikat:
 
-Ez azt jelenti, hogy egy lökhárító-koccanás akár tucatszor is újrapróbálkozhat, míg egy halott kamera egyáltalán
-nem. A v1.46 előtt egyetlen kapcsoló és egyetlen „max. újraindítási kísérlet” mező vonatkozott egyszerre minden hibára.
+| Rendszer | Hol | Mit csinál |
+|---|---|---|
+| **Biztonsági automatikus szünet** | Beállítások → Figyelmeztetések és hibák | Leállítja a fűnyírót, ha hiba vagy ellenállás lép fel, miközben még halad |
+| **Hibák automatikus törlése és folytatás** | Beállítások → Figyelmeztetések és hibák | Törli a hibát, vár, folytat, megerősít, legfeljebb **Kísérletek** alkalommal |
+| **RTK pontossági őr** és **RTK kapcsolati őr** | Térkép lap | Szüneteltetnek, ha a fix vagy a rádiókapcsolat romlik, folytatnak, ha helyreáll |
+
+A másik kapcsolót igénylő beállítás **szürke, amíg az a kapcsoló be nincs kapcsolva, ugyanazon a képernyőn**, és a Toolkit egyébként nem engedi bekapcsolni. A v1.55 előtt a Figyelmeztetések és hibák főkapcsolója csendben letiltotta az összes többit, ha ki volt kapcsolva.
+
+## Minden hiba újraindul, hacsak ki nem zárja
+
+*(v1.55)* A **Beállítások → Figyelmeztetések és hibák** alatt egy kapcsoló (**Hibák automatikus törlése és folytatás**), egy **Kísérletek** szám (1-től 100-ig – „örökké” nincs) és egy **Újraindítás előtti várakozás** fed le minden hibát. A hibalista a **fűnyíró által jelenthető minden kódot** mutatja, a gép azon része szerint csoportosítva, ahonnan származik – **Kés és vágás, Hajtás és kerekek, Elakadás / csúszás / akadályok, Dokkoló / töltés / akkumulátor, Navigáció és útvonal, RTK és helymeghatározás, Érzékelők és kamera, Belső, Egyéb** –, és mindegyik újraindul, hacsak ott ki nem kapcsolja. Egy sornak saját kísérletszáma lehet az általános helyett, így egy lökhárító-koccanás tucatszor próbálkozhat, míg egy halott kamera egyszer.
 
 **A KIKAPCSOLT hibát nem hagyja figyelmen kívül.** A fűnyíró ekkor is megáll, ekkor is kap riasztást, és bekerül
 az Eseménynaplóba is. A Toolkit csupán nem indítja újra Ön helyett — pontosan úgy, ahogy a fűnyíró a Toolkit
@@ -37,19 +42,11 @@ nélkül viselkedik.
 
 ### Alapból bekapcsolva
 
-Azok a beszorulások és megakadások, ahol a helyben újraindítás valóban működik: **Fűnyíró elakadt (#21, #66), Kés
-beszorult (#45), Lökhárító beszorult (#44), Csúszás (#19, #84), Csúszás az átjárón (#83), Akadály az átjárón (#74,
-#75), Akadály a szegélyen (#76, #77), Robot kiszabadulás (W#24), Kerékcsúszás (W#30), Kés elakadt (W#32), Kés
-túláram (W#12)**, valamint a fűnyíró saját „elakadt — kiszabadulás” állapota.
-
-Minden más **ki van kapcsolva**, amíg be nem kapcsolja.
+*(v1.55)* **Minden**, kivéve az olyan leállást, amely egyáltalán nem jelent hibakódot („Leállt, hibakód nélkül” a Belső alatt), amely kizárva indul, mert nincs mit megnézni. Ha a v1.55 előtt egyes hibákat külön beállított, a kísérletszámai soronkénti felülírásként átkerültek.
 
 ### Hibák, amelyekhez mindig Önre van szükség
 
-**Megemelve, emelés blokkolva, veszélyes leejtés, túlzott dőlés és határon kívül.** Amíg ezek egyike aktív, a
-Toolkit **egyáltalán semmit** nem küld a fűnyírónak — nem törli a hibát, és nem indítja újra. A firmware okkal
-állt le, egy megemelt fűnyíró újraindítása pedig azt jelenti, hogy a kések ott forognak, ahol kezek vannak. Ezek
-nem szerepelnek a kategóriákban, mert nincs rajtuk mit beállítani.
+**Megemelve, emelés blokkolva, veszélyes lejtő, túlzott dőlés, határon kívül, valamint két késbiztonsági figyelmeztetés.** Amíg ezek egyike aktív, a Toolkit **egyáltalán semmit** sem küld a fűnyírónak – nem törli a hibát, nem indítja újra, és még csak nem is szünetelteti. A firmware okkal állt le, és egy megemelt fűnyíró újraindulása forgó késeket jelent ott, ahol kezek vannak. A **Biztonságkritikus** alatt szerepelnek, zárolva, hogy pontosan lássa, mely hibák az önéi.
 
 ### Hogyan zajlik az újraindítás
 
@@ -85,9 +82,7 @@ A **Motor túlmelegedés (#2)** és a **Kés túlmelegedés (W#11)** a v1.46 el�
 
 ### RTK-hiba helyreállítása
 
-A **Térkép lapon** állítható be a pontosságvédelem mellett, nem a hibakategóriákban: egyetlen kapcsoló és egyetlen
-szám a firmware saját RTK- és pozicionálási **hibáira**. Ez más, mint a lenti pontosság- és kapcsolatvédelem —
-azok a mért minőséget figyelik, és megvárják, amíg **helyreáll**, mindenféle számlálás nélkül.
+*(v1.55)* A firmware saját RTK- és helymeghatározási **hibái** a hibalista **RTK és helymeghatározás** sorai, amelyek minden máshoz hasonlóan újraindulnak, hacsak nincsenek kizárva. Ami különleges bennük, nem változott: a rossz fix állapot, nem esemény, ezért a Toolkit minden kísérlet előtt megvárja, hogy a fix visszatérjen és **meg is maradjon**, és a visszatartott kísérlet nem kerül semmibe. Ez más, mint az alábbi pontossági és kapcsolati őrök – azok a mért minőséget figyelik, és addig szüneteltetnek, amíg **helyre nem áll**, számlálás nélkül.
 
 ## 🛟 Vágóegység emelése kiszabaduláshoz
 
@@ -143,6 +138,8 @@ amint helyreáll, hogy ne nyírjon akkor, amikor bizonytalan, hol van.
 - egy **„rosszabb mint” pontosság** csúszka
 - **szünet Float** fixnél
 - **szünet Nincs fix** esetén
+
+*(v1.55)* **A Float melletti szünet a fűnyíró valódi fixminőség-értékeivel működik.** A korábbi verziók a Float fixet „RTK fixed”-ként olvasták (a fűnyíró 0 = nincs jel, 1 = egypontos, 2 = RTK Float, 3 = RTK Fixed értéket jelent), így a Float-szabály soha nem tudott kioldani, és minden képernyő zölden mutatta a Float fixet. A Float fix most mindenhol Floatként, narancssárgán jelenik meg. Az őr azt is jelenti, mit tett: a fűnyíró által figyelmen kívül hagyott szünet `rtk_pause_unconfirmed` néven, a dokkoló tűrési sugarán belüli Float vagy Nincs fix pedig `rtk_guard_blocked` néven kerül naplózásra az okkal együtt. Amíg egy őr élesítve van, a fűnyírót 5 másodpercenként figyeli.
 
 A küszöbök **zónánként vagy átjárónként** állíthatók — szigorúan egy út mellett, lazán a nyílt terepen —, a
 **töltőállomás körüli türelmi sugárral**, ahol az ellenőrzés kimarad (a fix a töltőállomásnál rendszerint gyenge,
@@ -242,8 +239,7 @@ A naplón lévő **📋 Másolás** az, amit egy hibajelentéshez mellékelni ke
 
 | Védelem | Javasolt |
 |---|---|
-| Lökhárító-beszorulás (E44) automatikus törlése | **Be** — szinte mindig téves riasztás |
-| Hiba-újraindítások | Hagyja az alapból bekapcsolt beszorulásokat úgy, ahogy vannak; adjon mindegyiknek **mérsékelt** számot (néhányat, nem tucatnyit) |
+| Hibák automatikus törlése és folytatás | **Be**, **Kísérletek** kb. 5; zárjon ki minden hibát, amelyet inkább előbb maga nézne meg |
 | Késellenállás | **Be** |
 | RTK pontosságvédelem | **Be**, globálisan laza, szigorú az utak vagy leszakadások melletti zónákban |
 | RTK kapcsolatvédelem | **Be**, ha a fűnyíró valaha nyírás közben offline-ba került — majd mentesítse a Kapcsolati hőtérképen megerősített konkrét holtpontokat |

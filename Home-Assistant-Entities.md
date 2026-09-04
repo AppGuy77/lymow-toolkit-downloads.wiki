@@ -32,6 +32,23 @@ buttons. **Factory reset is never exposed.**
 > dashboard's remote-control card (the Toolkit's own Remote tab, embedded below). If you had the old
 > camera entity, updating removes it for you.
 
+## Push notifications on your phone *(v1.55)*
+
+With Home Assistant enabled, the Toolkit sends the mower's events to every phone signed in to the
+Home Assistant companion app: **mowing started, each zone finished, mow completed, returning to
+dock, docked, fully charged**, the safety guards pausing and recovering, faults, and the mower's own
+messages (rain detected, charging abnormal). Under **Settings → Home Assistant → Push
+notifications** you choose which event groups to receive and which phones (nothing ticked = every
+phone), and **Send test notification** tells you what Home Assistant actually did.
+
+It reaches Home Assistant through the access token you pasted for **Setup Home Assistant**, or
+automatically when the Toolkit runs as the **add-on** — nothing to paste there. Each group replaces
+its previous notification on the phone instead of stacking, so a yard with many zones shows one
+updating "Finished zone…" line rather than dozens.
+
+Every event is also published as an **Events** entity on the mower's device, for your own
+automations, blueprints and speaker announcements — that part needs no token at all.
+
 ---
 
 ## You need an MQTT broker

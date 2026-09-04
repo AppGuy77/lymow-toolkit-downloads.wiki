@@ -20,16 +20,21 @@ i almindeligt sprog, og hver del kan slås til eller fra uafhængigt af de andre
 
 ---
 
-## Hver fejl har sin egen genstartsindstilling
+## Hvert sikkerhedssystem står på sin egen kontakt
 
-*(v1.46)* Under **Indstillinger → Advarsler og fejl** er de fejl og advarsler, plæneklipperen kan melde,
-grupperet efter den del af maskinen, de kommer fra — **Kniv og klipning, Drev og hjul, Sidder fast /
-spin / forhindringer, Ladestation / opladning / batteri, Navigation og rute, Sensorer og kamera, Interne**.
-Åbn en kategori for at se, hvad hver fejl betyder, og vælg to ting: om Toolkit genstarter
-klipningen for den, og **hvor mange gange**.
+*(v1.55)* Der er tre uafhængige systemer, og at slukke ét slår aldrig et andet fra:
 
-Det betyder, at et kofangerstød kan prøve igen et dusin gange, mens et dødt kamera slet ikke prøver igen. Før
-v1.46 dækkede én kontakt og ét felt til „maks. antal genstartsforsøg“ alle fejl på én gang.
+| System | Hvor | Hvad det gør |
+|---|---|---|
+| **Sikkerheds-autopause** | Indstillinger → Advarsler & fejl | Stopper robotten, når en fejl eller modstand opstår, mens den stadig kører |
+| **Ryd fejl og genoptag automatisk** | Indstillinger → Advarsler & fejl | Rydder fejlen, venter, genoptager, bekræfter, op til **Forsøg** gange |
+| **RTK-præcisionsvagt** og **RTK-linkvagt** | Fanen Kort | Sætter på pause, når fixet eller radiolinket forringes, og genoptager, når det er tilbage |
+
+En indstilling, der kræver en anden kontakt, er **nedtonet, indtil den kontakt er tændt, på samme skærm**, og ellers nægter Toolkit at tænde den. Før v1.55 slog hovedkontakten under Advarsler & fejl stille alle de andre fra, når den var slukket.
+
+## Hver fejl genstartes, medmindre du udelukker den
+
+*(v1.55)* Under **Indstillinger → Advarsler & fejl** dækker én kontakt (**Ryd fejl og genoptag automatisk**), ét antal **Forsøg** (1 til 100 – der findes intet »for evigt«) og én **Vent før genstart** alle fejl. Fejllisten viser **hver kode, robotten kan melde**, grupperet efter den del af maskinen, den kommer fra – **Kniv & klipning, Drev & hjul, Fastkørt / skrid / forhindringer, Ladestation / opladning / batteri, Navigation & rute, RTK & positionering, Sensorer & kamera, Intern, Andre** – og hver enkelt genstartes, medmindre du slår den fra dér. En række kan have sit eget antal forsøg i stedet for det globale, så et kofangerstød kan prøve et dusin gange, mens et dødt kamera får ét.
 
 **En fejl, der er slået FRA, ignoreres ikke.** Plæneklipperen stopper stadig, du bliver stadig adviseret, og den
 kommer stadig i Hændelsesloggen. Toolkit genstarter den bare ikke for dig — hvilket er præcis, som
@@ -37,19 +42,11 @@ plæneklipperen opfører sig, uden at Toolkit er installeret.
 
 ### Slået til som standard
 
-De blokeringer og hængere, hvor genstart på stedet faktisk virker: **Klipper sidder fast (#21, #66), Kniv
-blokeret (#45), Kofanger blokeret (#44), Hjulspin (#19, #84), Hjulspin i kanalen (#83), Forhindring i
-kanal (#74, #75), Forhindring på kanten (#76, #77), Robotten frigør sig (W#24), Hjulspin (W#30), Kniv
-sidder fast (W#32), Overstrøm i kniv (W#12)**, og plæneklipperens egen „sidder fast — frigør sig“-tilstand.
-
-Alt andet er **fra**, indtil du slår det til.
+*(v1.55)* **Alt**, undtagen et stop, der slet ingen fejlkode melder (»Stoppet, ingen fejlkode meldt« under Intern), som starter udelukket, fordi der intet er at slå op. Havde du konfigureret enkelte fejl før v1.55, blev dine antal forsøg videreført som tilsidesættelser pr. række.
 
 ### Fejl, der altid kræver dig
 
-**Løftet, løft blokeret, usikkert fald, for kraftig hældning og uden for området.** Mens en af disse er aktiv,
-sender Toolkit **slet intet** til plæneklipperen — den vil hverken rydde fejlen eller genstarte den.
-Firmwaren stoppede af en grund, og en løftet plæneklipper, der genstarter, betyder knive, der kører, hvor hænder
-er. De står ikke i kategorierne, fordi der ikke er noget at konfigurere.
+**Løftet, løft blokeret, usikkert fald, for stor hældning, uden for grænserne samt to knivsikkerhedsadvarsler.** Mens en af disse er aktiv, sender Toolkit **slet intet** til robotten – den rydder ikke fejlen, genstarter den ikke og sætter den ikke engang på pause. Firmwaren stoppede af en grund, og en løftet robot, der genstarter, betyder knive, der drejer, hvor der er hænder. De er vist under **Sikkerhedskritisk**, låst, så du kan se præcis, hvilke fejl der er dine.
 
 ### Sådan fungerer en genstart
 
@@ -85,10 +82,7 @@ v1.46 og venter nu på dig, medmindre du slår dem til.
 
 ### RTK-fejlgenopretning
 
-Indstilles på **Kort-fanen** ved siden af præcisionsvagten, ikke i fejlkategorierne: én kontakt og ét
-antal, der dækker firmwarens egne RTK- og positionerings**fejl**. Det er noget andet end
-præcisions- og forbindelsesvagterne nedenfor — de holder øje med målt kvalitet og venter på, at den **genopretter sig**, helt uden
-tælling.
+*(v1.55)* Firmwarens egne RTK- og positionerings**fejl** er rækker under **RTK & positionering** i fejllisten, genstartet medmindre udelukket ligesom alt andet. Det særlige ved dem er uændret: et dårligt fix er en tilstand, ikke en hændelse, så Toolkit venter, til fixet kommer tilbage og **bliver** tilbage, før hvert forsøg, og et tilbageholdt forsøg koster intet. Det er noget andet end præcisions- og linkvagterne nedenfor – de overvåger den målte kvalitet og sætter på pause, indtil den **kommer tilbage**, helt uden at tælle.
 
 ## 🛟 Hæv klippedækket for at komme fri
 
@@ -145,6 +139,8 @@ Du vælger udløserne:
 - en **„dårligere end“-præcisions**skyder
 - **pause ved Float**-fix
 - **pause ved Intet fix**
+
+*(v1.55)* **Pause ved Float virker ud fra robottens rigtige fixkvalitetstal.** Tidligere versioner læste et Float-fix som »RTK fixed« (robotten melder 0 = intet signal, 1 = enkeltpunkt, 2 = RTK Float, 3 = RTK Fixed), så Float-reglen kunne aldrig udløses, og alle skærme viste et Float-fix med grønt. Et Float-fix vises nu som Float, med orange, overalt. Vagten melder også, hvad den gjorde: en pause, robotten ignorerer, logges som `rtk_pause_unconfirmed`, og et Float eller Intet fix inden for ladestationens tolerance logges som `rtk_guard_blocked` med årsagen. Mens en vagt er aktiv, overvåges robotten hvert 5. sekund.
 
 Tærskler kan sættes **per zone eller kanal** — strenge ved en vej, løse på den åbne mark —
 med en **friradius omkring ladestationen**, hvor kontrollen springes over (fixet er normalt dårligt
@@ -243,8 +239,7 @@ Toolkit kl. 3 om natten?“ er et spørgsmål, du faktisk kan besvare næste mor
 
 | Vagt | Foreslået |
 |---|---|
-| Automatisk rydning af kofangerblokering (E44) | **Til** — det er næsten altid en falsk alarm |
-| Genstart ved fejl | Lad de blokeringer, der er slået til som standard, være; giv hver et **beskedent** antal (en håndfuld, ikke dusinvis) |
+| Ryd fejl og genoptag automatisk | **Til**, **Forsøg** omkring 5; udeluk enhver fejl, du hellere selv vil se på først |
 | Knivmodstand | **Til** |
 | RTK-præcisionsvagt | **Til**, løs globalt, streng på zoner nær veje eller afsatser |
 | RTK-forbindelsesvagt | **Til**, hvis du nogensinde har oplevet, at plæneklipperen gik offline midt i en klipning — undtag så de bestemte dødzoner, du har bekræftet på forbindelsesvarmekortet |

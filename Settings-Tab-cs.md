@@ -42,13 +42,14 @@ sekačky *i* její chybové kódy a automaticky zasáhne — maže poruchy, poza
 pokračuje, jakmile se situace zlepší. Nikdy nemění to, co sekačka *detekuje*; rozhoduje jen o tom,
 co se stane dál.
 
-*(v1.46)* **Každá porucha má svůj vlastní přepínač a svůj počet pokusů o restart**, seskupené podle
-části stroje, ze které pochází. Otevřete kategorii, abyste viděli, co jednotlivé poruchy znamenají, a
-vybrali, co s nimi Toolkit udělá. Porucha přepnutá na **vypnuto** není ignorovaná — sekačka se stejně
-zastaví a vy stejně dostanete upozornění; jen za vás nebude restartována.
+*(v1.55)* Dva **nezávislé** systémy, každý s vlastním přepínačem:
 
-**Některé poruchy vždy vyžadují vás** — nadzvednutí, naklonění, nebezpečný sráz, mimo vymezené
-území. Toolkit sekačce v době, kdy je taková porucha aktivní, neposílá vůbec nic.
+- **Bezpečnostní automatická pauza** – zastaví sekačku, když se objeví porucha nebo odpor, zatímco ještě jede. Její přepínač řídí jen tato dvě pravidla.
+- **Automaticky smazat poruchy a pokračovat** – smaže chybu, počká, pokračuje, ověří, že sekačka pracuje, a opakuje to až **Pokusy** krát. **Každá porucha, kterou sekačka může nahlásit, se restartuje, pokud ji nevyloučíte** v seznamu poruch, který je zobrazuje všechny seskupené podle části stroje, ze které pocházejí. Řádek může mít vlastní počet pokusů místo globálního. **Vypnutá** porucha není ignorována – sekačka stále zastaví a stále dostanete upozornění; jen se za vás nerestartuje.
+
+Vypnutí jednoho systému nikdy nevypne druhý. Nastavení, které potřebuje jiný přepínač, je šedé, dokud ten přepínač není zapnutý – vždy na stejné obrazovce – a jinak ho Toolkit odmítne zapnout.
+
+**Některé poruchy vždy potřebují vás** – zvednuto, nakloněno, nebezpečný svah, mimo hranice. Jsou uvedeny pod **Bezpečnostně kritické**, zamčené: Toolkit sekačce neposílá vůbec nic, dokud je některá aktivní.
 
 Funguje jen, dokud Toolkit běží, a proto je důležitá stále běžící služba.
 
@@ -180,10 +181,7 @@ Kolik dní, než zóna zoranžoví, a kolik, než zčervená. Popsáno v
 
 ## 🛰 Přesnost RTK a limity spojení 🧰
 
-Jak přesný musí být GPS fix, než Toolkit sekačku pozastaví, a co dělá výpadek rádiového spojení —
-obojí nastavitelné **podle zóny nebo průchodu**, nejen globálně, plus vzdálenost „přeskočit poblíž
-stanice“ pro každé. Tyto ovládací prvky najdete v nastavení **Teplotní mapa přesnosti (🛰)** a
-**Teplotní mapa spojení (📡)** na mapě, kde můžete zóny vidět a vybírat.
+Jak přesný musí být GPS fix, než Toolkit sekačku pozastaví, a co udělá výpadek rádiového spojení – obojí lze nastavit **pro zónu nebo kanál**, nejen globálně, plus pro každé vzdálenost „přeskočit u stanice“. Tyto ovládací prvky jsou v nastavení mapy **Mapa přesnosti (🛰)** a **Mapa spojení (📡)**, kde zóny vidíte a vybíráte. *(v1.55)* Každý hlídač běží na vlastním přepínači – už nepotřebuje zapnutý hlavní přepínač ve Varování a chyby.
 
 👉 **[Teplotní mapy RTK a spojení](RTK-and-Link-Heat-Maps-cs)**
 

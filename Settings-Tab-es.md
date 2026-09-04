@@ -42,13 +42,14 @@ El grande, y el motivo por el que mucha gente instala el Toolkit. Vigila el esta
 con mal GPS y reanuda cuando las cosas se recuperan. Nunca cambia lo que el robot *detecta*; decide
 qué pasa a continuación.
 
-*(v1.46)* **Cada fallo tiene su propio interruptor y su propio número de intentos de reinicio**, agrupados por la
-parte de la máquina de la que procede. Abre una categoría para ver qué significa cada fallo y elegir qué hace el
-Toolkit al respecto. Un fallo **desactivado** no se ignora: el robot sigue deteniéndose y tú sigues
-recibiendo el aviso; simplemente no se reinicia por ti.
+*(v1.55)* Dos sistemas **independientes**, cada uno con su propio interruptor:
 
-**Algunos fallos siempre requieren tu intervención** — levantado, inclinado, desnivel peligroso, fuera de límites. El Toolkit no envía
-nada en absoluto al robot mientras uno de ellos está activo.
+- **Pausa automática de seguridad** – detener el cortacésped cuando aparece un fallo o resistencia mientras aún se mueve. Su interruptor gobierna solo esas dos reglas.
+- **Borrar fallos y reanudar automáticamente** – borra el error, espera, reanuda, confirma que el cortacésped trabaja y repite hasta **Intentos** veces. **Todos los fallos que el cortacésped puede comunicar se reinician salvo que los excluyas** en la lista de fallos, que los muestra todos agrupados por la parte de la máquina de la que proceden. Una fila puede tener su propio número de intentos en lugar del global. Un fallo **desactivado** no se ignora – el cortacésped sigue deteniéndose y se te sigue avisando; solo que no se reinicia por ti.
+
+Apagar un sistema nunca desactiva el otro. Un ajuste que necesita otro interruptor aparece en gris hasta que ese interruptor está activado – siempre en la misma pantalla – y el Toolkit se niega a activarlo si no.
+
+**Algunos fallos siempre te necesitan** – levantado, inclinado, pendiente insegura, fuera de límites. Están listados bajo **Crítico para la seguridad**, bloqueados: el Toolkit no envía nada al cortacésped mientras uno esté activo.
 
 Solo funciona mientras el Toolkit está en marcha, que es por lo que importa el servicio siempre activo.
 
@@ -181,10 +182,7 @@ Cuántos días antes de que una zona se ponga naranja, y cuántos antes de que s
 
 ## 🛰 Precisión RTK y límites de enlace 🧰
 
-Cómo de precisa debe ser la posición GPS antes de que el Toolkit pause el robot, y qué ocurre cuando se cae el enlace
-de radio; ambas cosas configurables **por zona o por pasillo**, no solo de forma global, además de una distancia de «omitir cerca
-de la estación» para cada una. Estos controles están en los ajustes del **Mapa de calor de precisión (🛰)** y del **Mapa de calor del enlace (📡)**
-del mapa, donde puedes ver y seleccionar las zonas.
+Cuánta precisión debe tener el fix GPS antes de que el Toolkit pause el cortacésped, y qué hace un enlace de radio caído – ambos ajustables **por zona o canal**, no solo globalmente, más una distancia «omitir cerca de la base» para cada uno. Estos controles están en los ajustes **Mapa de precisión (🛰)** y **Mapa de enlace (📡)** del mapa, donde puedes ver y seleccionar las zonas. *(v1.55)* Cada protección funciona con su propio interruptor – ya no necesita que el interruptor principal de Avisos y errores esté activado.
 
 👉 **[Mapas de calor de RTK y del enlace](RTK-and-Link-Heat-Maps-es)**
 

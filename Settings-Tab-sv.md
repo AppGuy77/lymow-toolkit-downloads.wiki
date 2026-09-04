@@ -42,13 +42,14 @@ Den stora funktionen, och anledningen till att många installerar Toolkit. Den b
 vid dålig GPS, återupptar när läget förbättras. Den ändrar aldrig vad klipparen *upptäcker*; den bestämmer
 vad som händer härnäst.
 
-*(v1.46)* **Varje fel har sitt eget reglage och sitt eget antal omstartsförsök**, grupperade efter den
-del av maskinen felet kommer från. Öppna en kategori för att se vad varje fel betyder och välja vad
-Toolkit gör åt det. Ett fel som är **av** ignoreras inte — klipparen stannar fortfarande och du
-varnas fortfarande; den startas bara inte om åt dig.
+*(v1.55)* Två **oberoende** system, vart och ett med egen brytare:
 
-**Vissa fel kräver alltid dig** — lyft, lutning, farligt fall, utanför gränsen. Toolkit skickar
-inget alls till klipparen medan ett sådant är aktivt.
+- **Säkerhets-autopaus** – stoppa roboten när ett fel eller motstånd uppstår medan den fortfarande kör. Dess brytare styr bara de två reglerna.
+- **Rensa fel och återuppta automatiskt** – rensar felet, väntar, återupptar, bekräftar att roboten arbetar och upprepar upp till **Försök** gånger. **Varje fel roboten kan rapportera startas om såvida du inte utesluter det** i fellistan, som visar alla grupperade efter den del av maskinen de kommer från. En rad kan ha ett eget antal försök i stället för det globala. Ett **avstängt** fel ignoreras inte – roboten stannar fortfarande och du blir fortfarande varnad; den startas bara inte om åt dig.
+
+Att stänga av ett system stänger aldrig av det andra. En inställning som kräver en annan brytare är nedtonad tills den brytaren är på – alltid på samma skärm – och annars vägrar Toolkit slå på den.
+
+**Vissa fel kräver alltid dig** – lyft, lutad, osäker sluttning, utanför gränsen. De listas under **Säkerhetskritiskt**, låsta: Toolkit skickar inget alls till roboten medan ett är aktivt.
 
 Det fungerar bara medan Toolkit körs, och det är därför den ständigt påslagna tjänsten är viktig.
 
@@ -181,10 +182,7 @@ Hur många dagar innan en zon blir orange, och hur många innan den blir röd. B
 
 ## 🛰 RTK-precision och länkgränser 🧰
 
-Hur exakt GPS-fixen måste vara innan Toolkit pausar klipparen, och vad en tappad radiolänk
-gör — båda kan ställas in **per zon eller passage**, inte bara globalt, plus ett avstånd för att ”hoppa över nära laddstationen”
-för var och en. De här kontrollerna finns i kartans inställningar för **Precisionsvärme (🛰)** och **Länkvärme (📡)**,
-där du kan se och välja zonerna.
+Hur exakt GPS-fixen måste vara innan Toolkit pausar roboten, och vad en tappad radiolänk gör – båda inställbara **per zon eller kanal**, inte bara globalt, plus ett ”hoppa över nära laddstationen”-avstånd för var och en. Dessa kontroller finns i kartans inställningar för **Precisionskarta (🛰)** och **Länkkarta (📡)**, där du kan se och välja zonerna. *(v1.55)* Varje vakt körs på sin egen brytare – den behöver inte längre att huvudbrytaren under Varningar & fel är på.
 
 👉 **[RTK- och länkvärmekartor](RTK-and-Link-Heat-Maps-sv)**
 

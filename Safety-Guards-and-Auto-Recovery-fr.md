@@ -20,16 +20,21 @@ en français courant, et chaque partie peut être activée ou désactivée indé
 
 ---
 
-## Chaque erreur a son propre réglage de redémarrage
+## Chaque système de sécurité a son propre interrupteur
 
-*(v1.46)* Sous **Réglages → Avertissements et erreurs**, les erreurs et avertissements que la tondeuse peut signaler sont
-regroupés selon la partie de la machine dont ils proviennent — **Lames et coupe, Traction et roues, Blocage /
-patinage / obstacles, Accostage / charge / batterie, Navigation et trajectoire, Capteurs et caméra, Interne**.
-Ouvrez une catégorie pour voir ce que signifie chaque erreur et choisir deux choses : si le Toolkit redémarre la
-tonte pour celle-ci, et **combien de fois**.
+*(v1.55)* Il y a trois systèmes indépendants, et en désactiver un n'en désactive jamais un autre :
 
-Ainsi, un choc de pare-chocs peut réessayer une douzaine de fois alors qu'une caméra morte ne réessaie jamais. Avant
-la v1.46, un seul interrupteur et une seule case « tentatives de redémarrage max. » couvraient toutes les erreurs à la fois.
+| Système | Où | Ce qu'il fait |
+|---|---|---|
+| **Pause de sécurité automatique** | Réglages → Avertissements & erreurs | Arrête la tondeuse quand un défaut ou une résistance apparaît alors qu'elle roule encore |
+| **Effacer les défauts et reprendre automatiquement** | Réglages → Avertissements & erreurs | Efface l'erreur, attend, reprend, confirme, jusqu'à **Tentatives** fois |
+| **Garde de précision RTK** et **garde de liaison RTK** | Onglet Carte | Pausent quand le fix ou la liaison radio se dégrade, reprennent quand ça revient |
+
+Un réglage qui a besoin d'un autre interrupteur est **grisé jusqu'à ce que cet interrupteur soit activé, sur le même écran**, et le Toolkit refuse de l'activer sinon. Avant la v1.55, l'interrupteur principal d'Avertissements & erreurs désactivait silencieusement tous les autres quand il était éteint.
+
+## Chaque défaut est redémarré sauf si vous l'excluez
+
+*(v1.55)* Sous **Réglages → Avertissements & erreurs**, un interrupteur (**Effacer les défauts et reprendre automatiquement**), un nombre de **Tentatives** (de 1 à 100 – pas d'« indéfiniment ») et une **Attente avant redémarrage** couvrent chaque défaut. La liste des défauts montre **chaque code que la tondeuse peut signaler**, regroupé par la partie de la machine dont il provient – **Lame & coupe, Traction & roues, Blocage / patinage / obstacles, Station / charge / batterie, Navigation & trajet, RTK & positionnement, Capteurs & caméra, Interne, Autres** – et chacun est redémarré sauf si vous le désactivez là. Une ligne peut avoir son propre nombre de tentatives au lieu du nombre global, si bien qu'un choc de pare-chocs peut réessayer une douzaine de fois quand une caméra morte n'en a qu'une.
 
 **Une erreur DÉSACTIVÉE n'est pas ignorée.** La tondeuse s'arrête quand même, vous êtes quand même alerté, et elle
 va quand même dans le journal des événements. Le Toolkit ne la redémarre simplement pas à votre place — ce qui est exactement
@@ -37,19 +42,11 @@ le comportement de la tondeuse sans le Toolkit installé.
 
 ### Activées par défaut
 
-Les bourrages et accrochages pour lesquels un redémarrage sur place fonctionne vraiment : **Tondeuse bloquée (#21, #66), Lames
-coincées (#45), Pare-chocs coincé (#44), Patinage (#19, #84), Patinage dans le passage (#83), Obstacle dans le
-passage (#74, #75), Obstacle en bordure (#76, #77), Tondeuse en dégagement (W#24), Patinage de roue (W#30), Lames
-bloquées (W#32), Surintensité des lames (W#12)**, ainsi que l'état « bloquée — dégagement » de la tondeuse elle-même.
-
-Tout le reste est **désactivé** jusqu'à ce que vous l'activiez.
+*(v1.55)* **Tout**, sauf un arrêt qui ne signale aucun code de défaut (« Arrêté, aucun code de défaut signalé » sous Interne), qui démarre exclu parce qu'il n'y a rien à consulter. Si vous aviez configuré des défauts individuels avant la v1.55, vos nombres de tentatives ont été repris comme remplacements par ligne.
 
 ### Les erreurs qui ont toujours besoin de vous
 
-**Soulèvement, relevage bloqué, chute dangereuse, inclinaison excessive et sortie des limites.** Tant que l'une d'elles est active,
-le Toolkit n'envoie **absolument rien** à la tondeuse — il n'effacera pas l'erreur et ne la redémarrera pas.
-Le firmware s'est arrêté pour une raison, et une tondeuse soulevée qui redémarre, ce sont des lames qui tournent là où se
-trouvent des mains. Elles ne figurent pas dans les catégories, car il n'y a rien à configurer.
+**Soulevée, levage bloqué, pente dangereuse, inclinaison excessive, hors limites, et deux avertissements de sécurité des lames.** Tant que l'un d'eux est actif, le Toolkit n'envoie **rien du tout** à la tondeuse – il n'efface pas l'erreur, ne la redémarre pas et ne la met même pas en pause. Le firmware s'est arrêté pour une raison, et une tondeuse soulevée qui redémarre, ce sont des lames qui tournent là où sont les mains. Ils sont listés sous **Critique pour la sécurité**, verrouillés, pour que vous voyiez exactement quels défauts sont les vôtres.
 
 ### Comment fonctionne un redémarrage
 
@@ -85,10 +82,7 @@ la v1.46 ; elles vous attendent désormais, sauf si vous les activez.
 
 ### Récupération des erreurs RTK
 
-Elle se règle dans l'**onglet Carte**, à côté de la protection de précision, et non dans les catégories d'erreurs : un interrupteur et un
-nombre couvrant les **erreurs** RTK et de positionnement propres au firmware. C'est autre chose que les
-protections de précision et de liaison ci-dessous — celles-ci surveillent une qualité mesurée et attendent qu'elle **se rétablisse**, sans
-aucun comptage.
+*(v1.55)* Les **erreurs** RTK et de positionnement propres au firmware sont des lignes sous **RTK & positionnement** dans la liste des défauts, redémarrées sauf exclusion comme tout le reste. Leur particularité est inchangée : un mauvais fix est un état, pas un événement, donc le Toolkit attend que le fix revienne et **reste** revenu avant chaque tentative, et une tentative retenue ne coûte rien. C'est autre chose que les gardes de précision et de liaison ci-dessous – celles-ci surveillent la qualité mesurée et mettent en pause jusqu'à ce qu'elle **revienne**, sans aucun comptage.
 
 ## 🛟 Relever le plateau pour se dégager
 
@@ -145,6 +139,8 @@ Vous choisissez les déclencheurs :
 - un curseur de précision **« pire que »**
 - **pause en position flottante**
 - **pause sans position**
+
+*(v1.55)* **La pause sur Float fonctionne avec les vrais chiffres de qualité de fix de la tondeuse.** Les versions précédentes lisaient un fix Float comme « RTK fixed » (la tondeuse rapporte 0 = pas de signal, 1 = point simple, 2 = RTK Float, 3 = RTK Fixed), donc la règle Float ne pouvait jamais se déclencher et chaque écran affichait un fix Float en vert. Un fix Float s'affiche maintenant comme Float, en orange, partout. La garde rapporte aussi ce qu'elle a fait : une pause que la tondeuse ignore est journalisée comme `rtk_pause_unconfirmed`, et un Float ou Pas de fix dans le rayon de tolérance de la station comme `rtk_guard_blocked` avec la raison. Tant qu'une garde est armée, la tondeuse est surveillée toutes les 5 secondes.
 
 Les seuils peuvent être définis **par zone ou par passage** — stricts le long d'une route, souples en plein champ —
 avec un **rayon de tolérance autour de la station** où la vérification est ignorée (la position est normalement mauvaise
@@ -243,8 +239,7 @@ le Toolkit à 3 h du matin ? » est une question à laquelle vous pouvez réelle
 
 | Protection | Suggestion |
 |---|---|
-| Effacement auto du pare-chocs coincé (E44) | **Activé** — c'est presque toujours une fausse alerte |
-| Redémarrages sur erreur | Laissez les bourrages activés par défaut tels quels ; donnez à chacun un nombre **modeste** (quelques-uns, pas des dizaines) |
+| Effacer les défauts et reprendre automatiquement | **Activé**, **Tentatives** autour de 5 ; excluez tout défaut que vous préférez examiner vous-même d'abord |
 | Résistance des lames | **Activé** |
 | Protection de précision RTK | **Activé**, souple globalement, strict sur les zones proches des routes ou des dénivelés |
 | Protection de liaison RTK | **Activé** si votre tondeuse est déjà passée hors ligne en pleine tonte — puis exemptez les zones mortes précises que vous avez confirmées sur la carte de chaleur de liaison |

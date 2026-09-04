@@ -35,6 +35,25 @@ Home Assistant users don't download anything by hand — the
 
 Highlights by version. The **release page for each version** has the full detail.
 
+### v1.55.0 — Phone notifications, a camera that comes back, and safety switches that stand alone
+
+**Push notifications on your phone through Home Assistant**: mowing started, each zone finished, mow
+completed, returning to dock, docked, fully charged, the safety guards pausing and recovering, and the
+mower's own messages — through your Setup token or automatically as the add-on, with the event groups
+and phones chosen under **Settings → Home Assistant → Push notifications**, and an **Events** entity for
+your own automations. **The camera reconnects by itself** after a lost or frozen picture, every 5
+seconds in every link mode (on Wi-Fi only as soon as the mower's signal is at least -70 dBm), and
+**the mower can no longer be driven without a live picture** — enforced on the server like the
+blades. **"Pause on Float" now works**: the toolkit had the mower's fix-quality numbers wrong, so a
+Float fix read as RTK fixed everywhere; corrected from the reference in the guard, the heat map, the
+Home Assistant sensor and the dashboard. **Every safety system stands on its own switch** — Safety
+auto-pause, Auto-clear faults & resume and the RTK guards no longer disable each other, and a setting
+that needs another switch is greyed out until it is on. **Auto-clear faults & resume is one switch, one
+Attempts count, and every fault the mower can report restarts unless you exclude it** (all 114 codes are
+in the list; 49 were not listed before). Also: multi-zone cross-cut mows no longer paint the next zone's
+first pass in both colors, 30+ zone yards keep every zone's paint, and the Camera link choice is saved on
+the server so it follows you to every browser and phone.
+
 ### v1.54.2 — Your settings now save
 
 A fix for everyone on v1.52.0 or newer. The settings the Toolkit shares across your devices — **language**,

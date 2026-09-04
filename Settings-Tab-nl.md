@@ -42,13 +42,14 @@ De grote, en de reden waarom veel mensen de Toolkit installeren. Hij houdt op de
 slechte GPS, hervatten zodra het weer goed is. Hij verandert nooit wat de maaier *detecteert*; hij bepaalt
 wat er daarna gebeurt.
 
-*(v1.46)* **Elke storing heeft zijn eigen schakelaar en zijn eigen aantal herstartpogingen**, gegroepeerd naar het
-onderdeel van de machine waar hij vandaan komt. Open een categorie om te zien wat elke storing betekent en kies wat de
-Toolkit eraan doet. Een storing die **uit** staat wordt niet genegeerd — de maaier stopt nog steeds en je wordt
-nog steeds gewaarschuwd; hij wordt alleen niet voor je herstart.
+*(v1.55)* Twee **onafhankelijke** systemen, elk met een eigen schakelaar:
 
-**Sommige storingen hebben altijd jou nodig** — opgetild, gekanteld, onveilige afdaling, buiten de grenzen. De Toolkit stuurt de
-maaier helemaal niets zolang zo'n storing actief is.
+- **Veiligheids-autopauze** – stop de maaier wanneer een storing of weerstand optreedt terwijl hij nog rijdt. Zijn schakelaar regelt alleen die twee regels.
+- **Storingen automatisch wissen en hervatten** – wis de fout, wacht, hervat, bevestig dat de maaier werkt, en herhaal tot **Pogingen** keer. **Elke storing die de maaier kan melden wordt herstart tenzij je hem uitsluit** in de storingslijst, die ze allemaal toont, gegroepeerd naar het deel van de machine waar ze vandaan komen. Een rij kan een eigen aantal pogingen hebben in plaats van het algemene. Een **uitgeschakelde** storing wordt niet genegeerd – de maaier stopt nog steeds en je krijgt nog steeds een melding; hij wordt alleen niet voor je herstart.
+
+Het ene systeem uitzetten schakelt nooit het andere uit. Een instelling die een andere schakelaar nodig heeft is grijs tot die schakelaar aan staat – altijd op hetzelfde scherm – en anders weigert de Toolkit hem in te schakelen.
+
+**Sommige storingen hebben altijd jou nodig** – opgetild, gekanteld, onveilige helling, buiten de grenzen. Ze staan onder **Veiligheidskritiek**, vergrendeld: de Toolkit stuurt de maaier helemaal niets zolang er een actief is.
 
 Het werkt alleen zolang de Toolkit draait, en daarom is de altijd-aan-service zo belangrijk.
 
@@ -181,10 +182,7 @@ Na hoeveel dagen een zone oranje wordt, en na hoeveel dagen rood. Beschreven in
 
 ## 🛰 RTK-nauwkeurigheid en verbindingslimieten 🧰
 
-Hoe nauwkeurig de GPS-fix moet zijn voordat de Toolkit de maaier pauzeert, en wat een weggevallen radioverbinding
-doet — allebei instelbaar **per zone of doorgang**, niet alleen globaal, plus voor elk een afstand "bij het laadstation
-overslaan". Deze instellingen zitten in de instellingen van de **Nauwkeurigheidskaart (🛰)** en de **Verbindingskaart (📡)**
-op de kaart, waar je de zones kunt zien en selecteren.
+Hoe nauwkeurig de gps-fix moet zijn voordat de Toolkit de maaier pauzeert, en wat een weggevallen radioverbinding doet – beide instelbaar **per zone of kanaal**, niet alleen globaal, plus voor elk een afstand "overslaan bij het laadstation". Deze bedieningen staan in de instellingen **Nauwkeurigheidskaart (🛰)** en **Verbindingskaart (📡)** van de kaart, waar je de zones kunt zien en selecteren. *(v1.55)* Elke bewaker draait op zijn eigen schakelaar – hij heeft de hoofdschakelaar van Waarschuwingen & fouten niet meer nodig.
 
 👉 **[RTK- en verbindingskaarten](RTK-and-Link-Heat-Maps-nl)**
 

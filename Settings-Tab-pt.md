@@ -42,13 +42,14 @@ A secção mais importante, e a razão por que muita gente instala o Toolkit. Vi
 com GPS fraco, retomando quando as coisas recuperam. Nunca altera o que o robô *deteta*; decide
 o que acontece a seguir.
 
-*(v1.46)* **Cada erro tem o seu próprio interruptor e o seu próprio número de tentativas de reinício**, agrupados pela
-parte da máquina de onde vem. Abra uma categoria para ver o que cada erro significa e escolher o que o
-Toolkit faz em relação a ele. Um erro **desativado** não é ignorado — o robô continua a parar e você continua
-a ser alertado; apenas não é reiniciado por si.
+*(v1.55)* Dois sistemas **independentes**, cada um com o seu próprio interruptor:
 
-**Alguns erros precisam sempre de si** — levantado, inclinado, queda perigosa, fora dos limites. O Toolkit não envia
-absolutamente nada ao robô enquanto um deles está ativo.
+- **Pausa automática de segurança** – parar o robô quando surge uma falha ou resistência com ele ainda em andamento. O seu interruptor governa apenas essas duas regras.
+- **Limpar falhas e retomar automaticamente** – limpa o erro, espera, retoma, confirma que o robô está a trabalhar e repete até **Tentativas** vezes. **Todas as falhas que o robô pode comunicar são reiniciadas a menos que as exclua** na lista de falhas, que as mostra todas agrupadas pela parte da máquina de onde vêm. Uma linha pode ter o seu próprio número de tentativas em vez do global. Uma falha **desligada** não é ignorada – o robô continua a parar e continua a ser avisado; só não é reiniciado por si.
+
+Desligar um sistema nunca desativa o outro. Uma definição que precisa de outro interruptor fica a cinzento até esse interruptor estar ligado – sempre no mesmo ecrã – e o Toolkit recusa ligá-la caso contrário.
+
+**Algumas falhas precisam sempre de si** – levantado, inclinado, declive inseguro, fora dos limites. Estão listadas em **Crítico para a segurança**, bloqueadas: o Toolkit não envia nada ao robô enquanto uma estiver ativa.
 
 Só funciona enquanto o Toolkit está a correr, e é por isso que o serviço sempre ativo é importante.
 
@@ -181,10 +182,7 @@ Quantos dias até uma zona ficar laranja, e quantos até ficar vermelha. Explica
 
 ## 🛰 Precisão RTK e limites da ligação 🧰
 
-Quão precisa tem de ser a posição GPS antes de o Toolkit pausar o robô, e o que acontece quando a ligação de rádio
-cai — ambos definíveis **por zona ou por corredor**, não apenas globalmente, mais uma distância de «ignorar perto da estação»
-para cada um. Estes controlos vivem nas definições **Calor de precisão (🛰)** e **Calor da ligação (📡)**
-do mapa, onde pode ver e selecionar as zonas.
+Quão preciso tem de ser o fix GPS antes de o Toolkit pausar o robô, e o que faz uma ligação de rádio caída – ambos configuráveis **por zona ou canal**, não só globalmente, mais uma distância «saltar perto da base» para cada um. Estes controlos vivem nas definições **Mapa de precisão (🛰)** e **Mapa de ligação (📡)** do mapa, onde pode ver e selecionar as zonas. *(v1.55)* Cada proteção funciona com o seu próprio interruptor – já não precisa que o interruptor principal de Avisos e erros esteja ligado.
 
 👉 **[Mapas de calor de RTK e da ligação](RTK-and-Link-Heat-Maps-pt)**
 

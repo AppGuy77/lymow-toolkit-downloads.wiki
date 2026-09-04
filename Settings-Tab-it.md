@@ -42,13 +42,14 @@ La funzione più importante, e il motivo per cui molti installano il Toolkit. Ti
 con un GPS scadente, riprende quando le cose si sistemano. Non cambia mai ciò che il robot *rileva*; decide
 cosa succede dopo.
 
-*(v1.46)* **Ogni errore ha il proprio interruttore e il proprio numero di tentativi di riavvio**, raggruppati per la
-parte della macchina da cui proviene. Apri una categoria per vedere cosa significa ogni errore e scegliere cosa deve fare
-il Toolkit. Un errore **disattivato** non viene ignorato — il robot si ferma comunque e tu vieni
-comunque avvisato; semplicemente non viene riavviato al posto tuo.
+*(v1.55)* Due sistemi **indipendenti**, ciascuno con il proprio interruttore:
 
-**Alcuni errori hanno sempre bisogno di te** — sollevato, inclinato, caduta pericolosa, fuori dai confini. Mentre uno di questi è attivo
-il Toolkit non invia proprio nulla al robot.
+- **Pausa automatica di sicurezza** – ferma il robot quando compare un guasto o una resistenza mentre sta ancora muovendosi. Il suo interruttore governa solo quelle due regole.
+- **Cancella i guasti e riprendi automaticamente** – cancella l'errore, attende, riprende, conferma che il robot lavora e ripete fino a **Tentativi** volte. **Ogni guasto che il robot può segnalare viene riavviato a meno che tu non lo escluda** nell'elenco guasti, che li mostra tutti raggruppati per la parte della macchina da cui provengono. Una riga può avere un proprio numero di tentativi invece di quello globale. Un guasto **spento** non viene ignorato – il robot si ferma comunque e vieni comunque avvisato; semplicemente non viene riavviato per te.
+
+Spegnere un sistema non disattiva mai l'altro. Un'impostazione che richiede un altro interruttore è disattivata finché quell'interruttore non è acceso – sempre nella stessa schermata – e altrimenti il Toolkit rifiuta di accenderla.
+
+**Alcuni guasti richiedono sempre te** – sollevato, inclinato, pendenza pericolosa, fuori dai confini. Sono elencati sotto **Critico per la sicurezza**, bloccati: il Toolkit non invia nulla al robot finché uno è attivo.
 
 Funziona solo mentre il Toolkit è in esecuzione: ecco perché il servizio sempre attivo è importante.
 
@@ -181,10 +182,7 @@ Dopo quanti giorni una zona diventa arancione e dopo quanti diventa rossa. Spieg
 
 ## 🛰 Precisione RTK e limiti del collegamento 🧰
 
-Quanto deve essere precisa la posizione GPS prima che il Toolkit metta in pausa il robot, e cosa fa un collegamento radio
-caduto — entrambi impostabili **per zona o corridoio**, non solo globalmente, più una distanza «salta vicino alla base»
-per ciascuno. Questi controlli si trovano nelle impostazioni **Mappa di calore precisione (🛰)** e **Mappa di calore collegamento (📡)**
-della mappa, dove puoi vedere e selezionare le zone.
+Quanto deve essere preciso il fix GPS prima che il Toolkit metta in pausa il robot, e cosa fa un collegamento radio caduto – entrambi impostabili **per zona o canale**, non solo globalmente, più una distanza «salta vicino alla base» per ciascuno. Questi controlli si trovano nelle impostazioni **Mappa di precisione (🛰)** e **Mappa del collegamento (📡)** della mappa, dove puoi vedere e selezionare le zone. *(v1.55)* Ogni protezione funziona con il proprio interruttore – non ha più bisogno che l'interruttore principale di Avvisi ed errori sia acceso.
 
 👉 **[Mappe di calore RTK e collegamento](RTK-and-Link-Heat-Maps-it)**
 

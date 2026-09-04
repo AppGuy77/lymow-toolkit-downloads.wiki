@@ -42,13 +42,14 @@ Tá najdôležitejšia a dôvod, prečo si veľa ľudí Toolkit inštaluje. Na p
 pokračuje, keď sa veci upravia. Nikdy nemení to, čo kosačka *zistí*; rozhoduje o tom,
 čo sa stane ďalej.
 
-*(v1.46)* **Každá chyba má vlastný prepínač a vlastný počet pokusov o reštart**, zoskupené podľa
-časti stroja, z ktorej pochádza. Otvorte kategóriu a pozrite si, čo jednotlivé chyby znamenajú, a zvoľte, čo s nimi
-Toolkit urobí. Chyba prepnutá na **vypnuté** sa neignoruje — kosačka aj tak zastane a aj tak dostanete
-upozornenie; len ju za vás nereštartujeme.
+*(v1.55)* Dva **nezávislé** systémy, každý s vlastným prepínačom:
 
-**Niektoré chyby si vždy vyžadujú vás** — zdvihnutá, naklonená, nebezpečný zráz, mimo hraníc. Toolkit vtedy kosačke
-neposiela vôbec nič, kým je taká chyba aktívna.
+- **Bezpečnostná automatická pauza** – zastaví kosačku, keď sa objaví porucha alebo odpor, kým ešte ide. Jej prepínač riadi len tieto dve pravidlá.
+- **Automaticky vymazať poruchy a pokračovať** – vymaže chybu, počká, pokračuje, overí, že kosačka pracuje, a opakuje to až **Pokusy** krát. **Každá porucha, ktorú kosačka môže nahlásiť, sa reštartuje, ak ju nevylúčite** v zozname porúch, ktorý ich zobrazuje všetky zoskupené podľa časti stroja, z ktorej pochádzajú. Riadok môže mať vlastný počet pokusov namiesto globálneho. **Vypnutá** porucha nie je ignorovaná – kosačka stále zastaví a stále dostanete upozornenie; len sa za vás nereštartuje.
+
+Vypnutie jedného systému nikdy nevypne druhý. Nastavenie, ktoré potrebuje iný prepínač, je sivé, kým ten prepínač nie je zapnutý – vždy na tej istej obrazovke – a inak ho Toolkit odmietne zapnúť.
+
+**Niektoré poruchy vždy potrebujú vás** – zdvihnutá, naklonená, nebezpečný svah, mimo hraníc. Sú uvedené pod **Bezpečnostne kritické**, zamknuté: Toolkit kosačke neposiela vôbec nič, kým je niektorá aktívna.
 
 Funguje to len počas behu Toolkitu, a preto je dôležitá vždy zapnutá služba.
 
@@ -181,10 +182,7 @@ Koľko dní, kým zóna zoranžovie, a koľko, kým sčervenie. Popísané v
 
 ## 🛰 Presnosť RTK a limity spojenia 🧰
 
-Aký presný musí byť GPS fix, kým Toolkit kosačku pozastaví, a čo sa stane pri prerušenom rádiovom spojení —
-oboje nastaviteľné **pre jednotlivé zóny alebo prechody**, nielen globálne, plus vzdialenosť „preskočiť blízko stanice“
-pre každú z nich. Tieto ovládacie prvky sídlia v nastaveniach mapy **Teplotná mapa presnosti (🛰)** a **Teplotná mapa spojenia (📡)**,
-kde môžete zóny vidieť a vybrať.
+Aký presný musí byť GPS fix, kým Toolkit kosačku pozastaví, a čo urobí výpadok rádiového spojenia – oboje možno nastaviť **pre zónu alebo kanál**, nielen globálne, plus pre každé vzdialenosť „preskočiť pri stanici“. Tieto ovládacie prvky sú v nastaveniach mapy **Mapa presnosti (🛰)** a **Mapa spojenia (📡)**, kde zóny vidíte a vyberáte. *(v1.55)* Každý strážca beží na vlastnom prepínači – už nepotrebuje zapnutý hlavný prepínač vo Varovania a chyby.
 
 👉 **[Teplotné mapy RTK a spojenia](RTK-and-Link-Heat-Maps-sk)**
 

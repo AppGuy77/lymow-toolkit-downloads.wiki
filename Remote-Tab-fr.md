@@ -10,13 +10,7 @@ Regardez à travers la caméra de la tondeuse et pilotez-la vous-même.
 
 ## Caméra en direct et pilotage 🧰
 
-Regardez la caméra en direct et pilotez avec un joystick à l'écran. Les **flèches ne se débloquent qu'une fois la
-caméra réellement en direct**, pour que vous voyiez toujours où vous l'envoyez. Tournez votre téléphone —
-ou cliquez sur le bouton **⛶** sur l'image depuis un ordinateur — pour une vue plein écran avec une mini-carte
-de position. Sur téléphone, c'est le **vrai plein écran** de votre appareil (les barres du navigateur disparaissent ;
-l'iPhone peut demander une touche). Si le téléphone sort du plein écran — clavier, notification, un
-glissement accidentel — un bouton **⛶** centré sur l'image vous y ramène directement. Appuyer sur
-**✕ Quitter** vous en laisse sorti jusqu'à ce que vous tourniez à nouveau l'appareil ou touchiez **⛶** vous-même.
+Regardez la caméra en direct et conduisez avec un joystick à l'écran. Les **flèches ne se déverrouillent que lorsque la caméra est réellement en direct**, pour que vous voyiez toujours où vous envoyez la tondeuse. *(v1.55)* **Pas d'image, pas de conduite :** la tondeuse ne peut être conduite que tant qu'une image en direct arrive – la règle qu'ont toujours eue les lames – et c'est appliqué sur le serveur, pas seulement dans le navigateur. Une image figée désactive le joystick en quelques secondes, arrête les lames et quitte la télécommande. Tournez votre téléphone – ou cliquez sur le bouton **⛶** sur l'image depuis un ordinateur – pour une vue plein écran avec une mini-carte de position. Sur téléphone, c'est le **vrai plein écran** de votre téléphone (les barres du navigateur disparaissent ; l'iPhone peut demander un appui). Si le téléphone quitte le plein écran – clavier, notification, un glissement accidentel – un bouton **⛶** centré sur l'image vous y ramène directement. **✕ Quitter** reste dehors jusqu'à ce que vous tourniez à nouveau ou appuyiez vous-même sur **⛶**.
 
 La **vitesse de pilotage** se règle directement dans l'onglet Télécommande.
 
@@ -34,9 +28,8 @@ La caméra diffuse que la tondeuse soit sur votre **Wi-Fi** domestique ou dehors
   au Wi-Fi dès que la tondeuse y est de nouveau joignable.
 - L'état **vous indique toujours laquelle des deux vous utilisez**, pour que vous sachiez quand vous consommez
   des données cellulaires.
-- Une commande **Liaison caméra** (**Auto / Wi-Fi / 4G**) vous permet de forcer le choix. Laissez-la sur **Auto**,
-  ou choisissez **4G** si votre tondeuse ne fonctionne jamais qu'en cellulaire. Elle est présente sur les deux vues caméra et en
-  plein écran.
+- Une commande **Lien caméra** (**Auto / Wi-Fi / 4G**) permet de le forcer. Laissez-la sur **Auto**, ou choisissez **4G** si votre tondeuse ne fonctionne qu'en cellulaire. Elle est sur les deux vues caméra et en plein écran. *(v1.55)* Votre choix est enregistré sur le serveur, donc chaque navigateur et téléphone s'ouvre sur le dernier mode choisi.
+- *(v1.55)* **La caméra se reconnecte d'elle-même** après une image perdue ou figée, dans tous les modes de lien : elle réessaie **toutes les 5 secondes** – en Wi-Fi seul dès que le signal Wi-Fi de la tondeuse atteint au moins **-70 dBm** – et affiche la mesure de signal en direct pendant l'attente. Elle continue tant que la caméra est ouverte.
 
 > ### 📍 L'endroit où vous installez le Toolkit compte — pour la caméra uniquement
 > Tout le reste passe par le cloud, le Toolkit peut donc vivre sur **n'importe quel ordinateur toujours allumé
@@ -59,8 +52,7 @@ La caméra diffuse que la tondeuse soit sur votre **Wi-Fi** domestique ou dehors
   tondeuse hors de la station.
 - Le démarrage en 4G est surveillé : si aucune vidéo n'arrive, il réessaie **une fois** automatiquement puis
   vous dit clairement qu'il n'a pas pu démarrer, au lieu de tourner indéfiniment.
-- Un flux qui se coupe en cours de diffusion affiche **« connexion perdue »** plutôt que de donner l'impression qu'il
-  démarre encore.
+- Un flux qui se coupe en cours de diffusion indique **« connexion perdue »** au lieu de sembler encore démarrer, et *(v1.55)* se reconnecte tout seul toutes les 5 secondes.
 
 Plus d'informations dans **[Dépannage](Troubleshooting-fr)**.
 

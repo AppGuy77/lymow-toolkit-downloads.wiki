@@ -32,6 +32,14 @@ condução. **A reposição de fábrica nunca é exposta.**
 > cartão de controlo remoto do painel (o próprio separador Comando do Toolkit, incorporado abaixo). Se tinha a antiga
 > entidade de câmara, a atualização remove-a por si.
 
+## Notificações push no seu telemóvel *(v1.55)*
+
+Com o Home Assistant ativado, o Toolkit envia os eventos do robô para todos os telemóveis com sessão na aplicação Home Assistant Companion: **corte iniciado, cada zona concluída, corte concluído, regresso à base, na base, carga completa**, as pausas e recuperações das proteções de segurança, falhas e as mensagens do próprio robô (chuva detetada, carregamento anómalo). Em **Definições → Home Assistant → Notificações push** escolhe que grupos de eventos receber e que telemóveis (nada assinalado = todos os telemóveis), e **Enviar notificação de teste** diz-lhe o que o Home Assistant realmente fez.
+
+Chega ao Home Assistant através do token de acesso que colou em **Configurar Home Assistant**, ou automaticamente quando o Toolkit corre como **add-on** – aí não há nada a colar. Cada grupo substitui a sua notificação anterior no telemóvel em vez de acumular, por isso um jardim com muitas zonas mostra uma só linha «Zona … concluída» que se atualiza, e não dezenas.
+
+Cada evento é também publicado como entidade **Eventos** no dispositivo do robô, para as suas automatizações, blueprints e anúncios por altifalante – essa parte não precisa de token nenhum.
+
 ---
 
 ## Precisa de um broker MQTT

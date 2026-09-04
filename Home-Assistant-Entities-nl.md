@@ -32,6 +32,14 @@ Zelftest, een WiFi/4G-schakelaar, een schakelaar voor de lampen, een maaihoogter
 > afstandsbedieningskaart van het dashboard (het eigen tabblad Afstandsbediening van de Toolkit, hieronder ingebed). Als je de oude
 > camera-entiteit had, verwijdert het bijwerken die voor je.
 
+## Pushmeldingen op je telefoon *(v1.55)*
+
+Met Home Assistant ingeschakeld stuurt de Toolkit de gebeurtenissen van de maaier naar elke telefoon die is aangemeld in de Home Assistant Companion-app: **maaien gestart, elke voltooide zone, maaien voltooid, terug naar het laadstation, in het station, volledig opgeladen**, het pauzeren en herstellen door de veiligheidsbewakers, storingen en de eigen berichten van de maaier (regen gedetecteerd, laadprobleem). Onder **Instellingen → Home Assistant → Pushmeldingen** kies je welke gebeurtenisgroepen je wilt ontvangen en welke telefoons (niets aangevinkt = elke telefoon), en **Testmelding verzenden** vertelt je wat Home Assistant werkelijk heeft gedaan.
+
+Het bereikt Home Assistant via het toegangstoken dat je voor **Home Assistant instellen** hebt geplakt, of automatisch als de Toolkit als **add-on** draait – daar hoef je niets te plakken. Elke groep vervangt zijn vorige melding op de telefoon in plaats van te stapelen, dus een tuin met veel zones toont één bijgewerkte regel "Zone … voltooid" in plaats van tientallen.
+
+Elke gebeurtenis wordt ook als **Gebeurtenissen**-entiteit op het apparaat van de maaier gepubliceerd, voor je eigen automatiseringen, blueprints en speakeraankondigingen – dat deel heeft helemaal geen token nodig.
+
 ---
 
 ## Je hebt een MQTT-broker nodig

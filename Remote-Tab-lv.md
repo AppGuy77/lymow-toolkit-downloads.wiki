@@ -10,13 +10,16 @@ Vērojiet caur pļāvēja kameru un vadiet to pats.
 
 ## Tiešraides kamera un braukšana 🧰
 
-Vērojiet tiešraides kameru un vadiet ar ekrāna kursorsviru. **Bultas atbloķējas tikai tad, kad
-kamera patiešām ir tiešraidē**, tāpēc jūs vienmēr redzat, kurp to sūtāt. Pagrieziet tālruni —
-vai datorā uzklikšķiniet **⛶** pogu uz attēla — lai iegūtu pilnekrāna skatu ar pozīcijas
-minikarti. Tālruņos šis ir jūsu tālruņa **īstais pilnekrāns** (pārlūkprogrammas joslas pazūd;
-iPhone var lūgt vienu pieskārienu). Ja tālrunis izlec no pilnekrāna — tastatūra, paziņojums,
-nejaušs pavilkums — centrēta **⛶** poga uz attēla aizved jūs tieši atpakaļ. Nospiežot
-**✕ Iziet**, tas paliek ārā, līdz atkal pagriežat tālruni vai pats uzsitat **⛶**.
+Skatieties tiešraides kameru un vadiet pļāvēju ar ekrāna kursorsviru. **Bultiņas atbloķējas tikai tad, kad
+kamera patiešām darbojas**, lai jūs vienmēr redzētu, kurp to sūtāt. *(v1.55)* **Nav attēla,
+nav braukšanas:** pļāvēju var vadīt tikai tad, kamēr pienāk tiešraides attēls — tas pats noteikums, kas asmeņiem
+ir bijis vienmēr — un tas tiek nodrošināts serverī, ne tikai pārlūkā. Sastindzis
+attēls dažu sekunžu laikā atspējo kursorsviru, aptur asmeņus un iziet no tālvadības. Pagrieziet tālruni —
+vai datorā noklikšķiniet uz pogas **⛶** uz attēla — pilnekrāna skatam ar pozīcijas
+minikarti. Tālruņos tas ir jūsu tālruņa **īstais pilnekrāns** (pārlūka joslas pazūd;
+iPhone var prasīt vienu pieskārienu). Ja tālrunis iziet no pilnekrāna — tastatūra, paziņojums,
+nejaušs vilkums — centrēta poga **⛶** uz attēla atved jūs tieši atpakaļ. Nospiežot
+**✕ Iziet**, jūs paliekat ārā, līdz atkal pagriežat tālruni vai pats pieskaraties **⛶**.
 
 **Braukšanas ātrums** ir regulējams turpat cilnē “Tālvadība”.
 
@@ -34,9 +37,14 @@ Kamera straumē neatkarīgi no tā, vai pļāvējs ir jūsu mājas **Wi-Fi** tī
   Wi-Fi tajā brīdī, kad pļāvējs tur atkal ir sasniedzams.
 - Statuss **vienmēr pasaka, kurā no tiem esat**, tāpēc jūs zināt, kad tērējat
   mobilos datus.
-- Vadīkla **Kameras savienojums** (**Auto / Wi-Fi / 4G**) ļauj to piespiest. Atstājiet to **Auto**
+- Vadīkla **Kameras saite** (**Auto / Wi-Fi / 4G**) ļauj to uzspiest. Atstājiet to uz **Auto**
   vai izvēlieties **4G**, ja jūsu pļāvējs vienmēr darbojas tikai mobilajā tīklā. Tā ir abos kameras skatos un
-  pilnekrānā.
+  pilnekrānā. *(v1.55)* Jūsu izvēle tiek saglabāta serverī, tāpēc katrs pārlūks un tālrunis atveras
+  pēdējā izvēlētajā režīmā.
+- *(v1.55)* **Kamera atjauno savienojumu pati** pēc zaudēta vai sastinguša attēla katrā saites
+  režīmā: tā mēģina atkal **ik pēc 5 sekundēm** — Wi-Fi tikai tad, kad pļāvēja paša Wi-Fi signāls
+  ir vismaz **-70 dBm** — un gaidot rāda signāla tiešo rādījumu. Tā turpina mēģināt tik ilgi,
+  kamēr kamera ir atvērta.
 
 > ### 📍 Tam, kur instalējat Toolkit, ir nozīme — tikai kamerai
 > Viss pārējais notiek caur mākoni, tāpēc Toolkit var atrasties **jebkurā pastāvīgi ieslēgtā datorā
@@ -59,8 +67,8 @@ Kamera straumē neatkarīgi no tā, vai pļāvējs ir jūsu mājas **Wi-Fi** tī
   nost no stacijas.
 - 4G palaišana tiek novērota: ja video nepienāk, tas automātiski atkārto mēģinājumu **vienu reizi** un pēc tam
   skaidri pasaka, ka nevarēja sākt, nevis riņķojot mūžīgi.
-- Plūsma, kas pārtrūkst straumēšanas vidū, saka **“connection lost”**, nevis izskatoties, ka tā vēl
-  sākas.
+- Straume, kas pārtrūkst vidū, saka **"savienojums zaudēts"**, nevis izskatās, ka tā joprojām
+  startē, un *(v1.55)* atjauno savienojumu pati ik pēc 5 sekundēm.
 
 Vairāk **[Problēmu novēršana](Troubleshooting-lv)**.
 

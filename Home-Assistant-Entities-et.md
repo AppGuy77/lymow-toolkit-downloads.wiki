@@ -31,6 +31,23 @@ sõidunupud. **Tehaseseadete taastamist ei avata kunagi.**
 > töölaua kaugjuhtimise kaardil (Toolkiti enda vaheleht „Kaugjuhtimine“, allpool põimituna). Kui sul oli vana
 > kaamera olem, siis uuendus eemaldab selle sinu eest.
 
+## Tõuketeavitused telefonis *(v1.55)*
+
+Kui Home Assistant on lubatud, saadab tööriistakomplekt niiduki sündmused igasse telefoni, mis on sisse logitud
+Home Assistanti kaasrakendusse: **niitmine algas, iga tsoon lõpetatud, niitmine lõpetatud, naasmine
+dokijaama, dokitud, täielikult laetud**, turvavalvurite pausid ja taastumised, vead ja niiduki enda
+teated (vihm tuvastatud, laadimine ebanormaalne). Jaotises **Seaded → Home Assistant → Tõuketeavitused**
+valid, milliseid sündmusrühmi soovid saada ja millistesse telefonidesse (midagi märkimata = iga
+telefon), ning **Saada testteavitus** ütleb, mida Home Assistant tegelikult tegi.
+
+See jõuab Home Assistantini juurdepääsuloa kaudu, mille kleepisid jaotises **Seadista Home Assistant**, või
+automaatselt, kui tööriistakomplekt töötab **lisandmoodulina** — seal pole midagi kleepida. Iga rühm asendab
+telefonis oma eelmise teavituse, mitte ei kuhja neid, nii et paljude tsoonidega aed näitab ühte
+uuenevat rida "Tsoon lõpetatud…", mitte kümneid.
+
+Iga sündmus avaldatakse ka niiduki seadme **Sündmused** olemina sinu enda automatiseeringute,
+plaanide ja kõlariteadete jaoks — see osa ei vaja üldse luba.
+
 ---
 
 ## Sul on vaja MQTT brokerit

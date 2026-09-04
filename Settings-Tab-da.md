@@ -42,13 +42,14 @@ Den store, og grunden til at mange installerer Toolkittet. Den overvåger plæne
 ved dårlig GPS, genoptager, når tingene kommer sig. Den ændrer aldrig, hvad plæneklipperen *registrerer*; den bestemmer,
 hvad der sker derefter.
 
-*(v1.46)* **Hver fejl har sin egen kontakt og sit eget antal genstartsforsøg**, grupperet efter den
-del af maskinen, den kommer fra. Åbn en kategori for at se, hvad hver fejl betyder, og vælg, hvad
-Toolkittet gør ved den. En fejl, der er slået **fra**, ignoreres ikke — plæneklipperen stopper stadig, og du bliver
-stadig advaret; den bliver bare ikke genstartet for dig.
+*(v1.55)* To **uafhængige** systemer, hver med sin egen kontakt:
 
-**Nogle fejl kræver altid dig** — løftet, vippet, usikkert fald, uden for grænsen. Toolkittet sender
-slet ingenting til plæneklipperen, mens en af dem er aktiv.
+- **Sikkerheds-autopause** – stop robotten, når en fejl eller modstand opstår, mens den stadig kører. Dens kontakt styrer kun de to regler.
+- **Ryd fejl og genoptag automatisk** – rydder fejlen, venter, genoptager, bekræfter at robotten arbejder, og gentager op til **Forsøg** gange. **Alle fejl, robotten kan melde, genstartes, medmindre du udelukker dem** i fejllisten, som viser dem alle grupperet efter den del af maskinen, de kommer fra. En række kan have sit eget antal forsøg i stedet for det globale. En fejl, der er slået **fra**, ignoreres ikke – robotten stopper stadig, og du får stadig besked; den genstartes bare ikke for dig.
+
+At slukke det ene system slår aldrig det andet fra. En indstilling, der kræver en anden kontakt, er nedtonet, indtil den kontakt er tændt – altid på samme skærm – og ellers nægter Toolkit at tænde den.
+
+**Nogle fejl kræver altid dig** – løftet, vippet, usikkert fald, uden for grænserne. De er vist under **Sikkerhedskritisk**, låst: Toolkit sender slet intet til robotten, mens en af dem er aktiv.
 
 Det virker kun, mens Toolkittet kører, og derfor betyder den altid kørende tjeneste noget.
 
@@ -181,10 +182,7 @@ Hvor mange dage der går, før en zone bliver orange, og hvor mange før den bli
 
 ## 🛰 RTK-præcision og forbindelsesgrænser 🧰
 
-Hvor præcist GPS-fixet skal være, før Toolkittet sætter plæneklipperen på pause, og hvad en tabt radioforbindelse
-gør — begge kan sættes **per zone eller kanal**, ikke kun globalt, plus en „spring over nær ladestationen“-afstand
-for hver. Disse kontroller bor i kortets indstillinger for **Præcisionsvarmekort (🛰)** og **Forbindelsesvarmekort (📡)**,
-hvor du kan se og vælge zonerne.
+Hvor præcist GPS-fixet skal være, før Toolkit sætter robotten på pause, og hvad et tabt radiolink gør – begge kan indstilles **pr. zone eller kanal**, ikke kun globalt, plus en »spring over nær ladestationen«-afstand for hver. Disse kontroller ligger i kortets indstillinger for **Præcisionskort (🛰)** og **Linkkort (📡)**, hvor du kan se og vælge zonerne. *(v1.55)* Hver vagt kører på sin egen kontakt – den kræver ikke længere, at hovedkontakten under Advarsler & fejl er tændt.
 
 👉 **[RTK- og forbindelsesvarmekort](RTK-and-Link-Heat-Maps-da)**
 

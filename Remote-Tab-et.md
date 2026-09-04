@@ -10,13 +10,16 @@ Vaata läbi niiduki kaamera ja juhi seda ise.
 
 ## Otsekaamera ja sõitmine 🧰
 
-Vaata otsekaamerat ja juhi ekraanil oleva juhtkangiga. **Nooled avanevad alles siis, kui kaamera
-tõesti töötab**, nii et näed alati, kuhu niidukit saadad. Keera telefoni — või klõpsa arvutis
-pildil nuppu **⛶** — et saada täisekraanivaade koos asukoha minikaardiga. Telefonis on see sinu
-telefoni **päris täisekraan** (brauseri ribad kaovad; iPhone võib paluda ühte puudutust). Kui
-telefon kaotab täisekraani — klaviatuur, teavitus, kogemata tehtud pühkimine — toob pildil olev
-keskele paigutatud nupp **⛶** su otse tagasi. Nupu **✕ Välju** vajutamine hoiab väljas seni,
-kuni keerad telefoni uuesti või vajutad ise nuppu **⛶**.
+Vaata otsekaamera pilti ja juhi niidukit ekraanil oleva juhtkangiga. **Nooled avanevad alles siis, kui
+kaamera tegelikult töötab**, nii et näed alati, kuhu niidukit saadad. *(v1.55)* **Pilti pole,
+sõitu pole:** niidukit saab juhtida ainult siis, kui otsepilt saabub — sama reegel, mis on alati kehtinud
+lõiketeradele — ja seda jõustatakse serveris, mitte ainult brauseris. Külmunud
+pilt keelab juhtkangi mõne sekundi jooksul, peatab terad ja väljub kaugjuhtimisest. Pööra telefoni —
+või klõpsa arvutis pildil olevat nuppu **⛶** — täisekraanivaate ja asukoha
+minikaardi jaoks. Telefonis on see telefoni **päris täisekraan** (brauseri ribad kaovad;
+iPhone võib küsida ühte puudutust). Kui telefon väljub täisekraanist — klaviatuur, teavitus,
+kogemata pühkimine — toob keskele paigutatud nupp **⛶** pildil sind otse tagasi. Vajutus
+**✕ Välju** hoiab sind väljas, kuni pöörad telefoni uuesti või puudutad ise nuppu **⛶**.
 
 **Sõidukiirust** saab reguleerida kohe siinsamas kaugjuhtimise vahelehel.
 
@@ -34,9 +37,14 @@ Kaamera edastab pilti olenemata sellest, kas niiduk on sinu kodusel **Wi-Fi**-l 
   minnes tagasi Wi-Fi-le kohe, kui niiduk on seal taas kättesaadav.
 - Olek **näitab alati, kumba sa parasjagu kasutad**, nii et tead, millal kulutad mobiilset
   andmesidet.
-- Juhtnupp **Kaamera ühendus** (**Automaatne / Wi-Fi / 4G**) laseb selle jõuga määrata. Jäta see
-  peale **Automaatne**, või vali **4G**, kui sinu niiduk töötab alati ainult mobiilsides. See on
-  mõlemas kaameravaates ja täisekraanil.
+- Juhtelement **Kaamera ühendus** (**Automaatne / Wi-Fi / 4G**) laseb selle sundida. Jäta see **Automaatne** peale
+  või vali **4G**, kui sinu niiduk töötab alati ainult mobiilsidevõrgus. See on mõlemas kaameravaates ja
+  täisekraanil. *(v1.55)* Sinu valik salvestatakse serverisse, nii et iga brauser ja telefon avaneb
+  viimati valitud režiimis.
+- *(v1.55)* **Kaamera ühendub ise uuesti** pärast kadunud või külmunud pilti igas ühendusrežiimis:
+  see proovib uuesti **iga 5 sekundi järel** — Wi-Fi puhul alles siis, kui niiduki enda Wi-Fi signaal
+  on vähemalt **-70 dBm** — ja näitab ootamise ajal signaali otsenäitu. See proovib edasi nii kaua,
+  kui kaamera on avatud.
 
 > ### 📍 See, kuhu Toolkiti paigaldad, on oluline — ainult kaamera jaoks
 > Kõik muu käib läbi pilve, nii et Toolkit võib elada **mis tahes pidevalt töötavas arvutis
@@ -59,8 +67,8 @@ Kaamera edastab pilti olenemata sellest, kas niiduk on sinu kodusel **Wi-Fi**-l 
   proovi laadimisjaamast eemal oleva niidukiga.
 - 4G käivitust jälgitakse: kui videot ei tule, proovib see automaatselt **üks kord** uuesti ja
   ütleb siis selgelt, et ei suutnud käivituda, selle asemel et lõputult keerelda.
-- Pilt, mis katkeb keset edastust, ütleb **„connection lost“** selle asemel, et näida, nagu see
-  alles käivituks.
+- Voog, mis katkeb poole pealt, ütleb **"ühendus kadus"**, mitte ei näe välja, nagu see alles
+  käivituks, ja *(v1.55)* ühendub ise iga 5 sekundi järel uuesti.
 
 Rohkem vaata **[Tõrkeotsing](Troubleshooting-et)**.
 

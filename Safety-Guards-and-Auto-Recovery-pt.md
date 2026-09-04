@@ -20,16 +20,21 @@ as explica em linguagem simples, e cada parte pode ser ligada ou desligada de fo
 
 ---
 
-## Cada falha tem a sua própria definição de reinício
+## Cada sistema de segurança tem o seu próprio interruptor
 
-*(v1.46)* Em **Definições → Avisos e erros**, os erros e avisos que o robô pode comunicar estão
-agrupados pela parte da máquina de onde vêm — **Lâminas e corte, Tração e rodas, Preso /
-a deslizar / obstáculos, Acoplamento / carregamento / bateria, Navegação e trajeto, Sensores e câmara, Interno**.
-Abra uma categoria para ver o que cada falha significa e escolher duas coisas: se o Toolkit reinicia o
-corte nesse caso, e **quantas vezes**.
+*(v1.55)* Há três sistemas independentes, e desligar um nunca desativa outro:
 
-Isso significa que um toque no para-choques pode tentar uma dúzia de vezes enquanto uma câmara avariada não tenta
-de todo. Antes da v1.46, um único interruptor e uma única caixa de «máximo de tentativas de reinício» cobriam todas as falhas ao mesmo tempo.
+| Sistema | Onde | O que faz |
+|---|---|---|
+| **Pausa automática de segurança** | Definições → Avisos e erros | Para o robô quando surge uma falha ou resistência com ele ainda em andamento |
+| **Limpar falhas e retomar automaticamente** | Definições → Avisos e erros | Limpa o erro, espera, retoma, confirma, até **Tentativas** vezes |
+| **Proteção de precisão RTK** e **proteção de ligação RTK** | Separador Mapa | Pausam quando o fix ou a ligação de rádio se degrada, retomam quando recupera |
+
+Uma definição que precisa de outro interruptor fica **a cinzento até esse interruptor estar ligado, no mesmo ecrã**, e o Toolkit recusa ligá-la caso contrário. Antes da v1.55 o interruptor principal de Avisos e erros desativava silenciosamente todos os outros quando estava desligado.
+
+## Cada falha é reiniciada a menos que a exclua
+
+*(v1.55)* Em **Definições → Avisos e erros**, um interruptor (**Limpar falhas e retomar automaticamente**), um número de **Tentativas** (de 1 a 100 – não existe «para sempre») e uma **Espera antes de reiniciar** cobrem todas as falhas. A lista de falhas mostra **todos os códigos que o robô pode comunicar**, agrupados pela parte da máquina de onde vêm – **Lâmina e corte, Tração e rodas, Preso / patinagem / obstáculos, Base / carregamento / bateria, Navegação e percurso, RTK e posicionamento, Sensores e câmara, Interno, Outras** – e cada um é reiniciado a menos que o desligue aí. Uma linha pode ter o seu próprio número de tentativas em vez do global, por isso uma pancada no para-choques pode tentar uma dúzia de vezes enquanto uma câmara avariada tem uma.
 
 **Uma falha que está DESLIGADA não é ignorada.** O robô continua a parar, continua a receber o alerta, e ainda
 vai para o registo de eventos. O Toolkit simplesmente não a reinicia por si — que é exatamente como o
@@ -37,19 +42,11 @@ robô se comporta sem o Toolkit instalado.
 
 ### Ligadas por predefinição
 
-Os encravamentos e prisões em que reiniciar no local funciona mesmo: **Robô preso (#21, #66), Lâminas
-encravadas (#45), Para-choques encravado (#44), Deslize detetado (#19, #84), Deslize no corredor (#83), Obstáculo
-no corredor (#74, #75), Obstáculo no perímetro (#76, #77), Robô a libertar-se (W#24), Deslize das rodas (W#30), Lâminas
-presas (W#32), Sobrecorrente das lâminas (W#12)**, e o próprio estado «preso — a libertar-se» do robô.
-
-Tudo o resto está **desligado** até que o ligue.
+*(v1.55)* **Tudo**, exceto uma paragem que não comunica nenhum código de falha («Parado, sem código de falha comunicado» em Interno), que começa excluída porque não há nada a consultar. Se tinha configurado falhas individuais antes da v1.55, os seus números de tentativas foram mantidos como substituições por linha.
 
 ### Falhas que precisam sempre de si
 
-**Levantado, elevação bloqueada, queda perigosa, inclinação excessiva e fora dos limites.** Enquanto uma destas estiver ativa,
-o Toolkit não envia **absolutamente nada** ao robô — não limpa o erro e não o reinicia.
-O firmware parou por um motivo, e um robô levantado a reiniciar significa lâminas a girar onde estão
-mãos. Não aparecem nas categorias, porque não há nada para configurar.
+**Levantado, elevação bloqueada, declive inseguro, inclinação excessiva, fora dos limites e dois avisos de segurança das lâminas.** Enquanto um destes estiver ativo o Toolkit não envia **absolutamente nada** ao robô – não limpa o erro, não o reinicia nem sequer o pausa. O firmware parou por uma razão, e um robô levantado a reiniciar significa lâminas a girar onde há mãos. Estão listados em **Crítico para a segurança**, bloqueados, para ver exatamente que falhas são suas.
 
 ### Como funciona um reinício
 
@@ -85,10 +82,7 @@ da v1.46 e agora esperam por si, a menos que os ligue.
 
 ### Recuperação de falhas RTK
 
-Definida no **separador Mapa** ao lado da proteção de precisão, e não nas categorias de falhas: um interruptor e uma
-contagem que cobrem os próprios **erros** de RTK e de posicionamento do firmware. Isso é uma coisa diferente das
-proteções de precisão e da ligação abaixo — essas vigiam a qualidade medida e esperam que ela **recupere**, sem
-contagem nenhuma.
+*(v1.55)* Os próprios **erros** de RTK e posicionamento do firmware são linhas em **RTK e posicionamento** na lista de falhas, reiniciados salvo exclusão como tudo o resto. O que têm de especial não muda: um mau fix é uma condição, não um evento, por isso o Toolkit espera que o fix volte e **se mantenha** antes de cada tentativa, e uma tentativa retida não custa nada. É algo diferente das proteções de precisão e ligação abaixo – essas vigiam a qualidade medida e pausam até que **recupere**, sem contar nada.
 
 ## 🛟 Levantar a plataforma para desprender
 
@@ -145,6 +139,8 @@ Você escolhe os gatilhos:
 - um cursor de **precisão «pior do que»**
 - **pausar em posição Flutuante**
 - **pausar em Sem posição**
+
+*(v1.55)* **A pausa em Float funciona com os números reais de qualidade do fix do robô.** As versões anteriores liam um fix Float como «RTK fixed» (o robô comunica 0 = sem sinal, 1 = ponto simples, 2 = RTK Float, 3 = RTK Fixed), por isso a regra Float nunca podia disparar e todos os ecrãs mostravam um fix Float a verde. Um fix Float mostra-se agora como Float, a laranja, em todo o lado. A proteção também comunica o que fez: uma pausa que o robô ignora é registada como `rtk_pause_unconfirmed`, e um Float ou Sem fix dentro do raio de tolerância da base como `rtk_guard_blocked` com o motivo. Enquanto uma proteção estiver armada o robô é vigiado a cada 5 segundos.
 
 Os limites podem ser definidos **por zona ou corredor** — rigorosos junto a uma estrada, folgados em campo aberto —
 com um **raio de tolerância à volta da estação** onde a verificação é ignorada (a posição costuma ser fraca
@@ -243,8 +239,7 @@ O **📋 Copiar** nesse registo é o que deve anexar a um relatório de erro.
 
 | Proteção | Sugerido |
 |---|---|
-| Limpeza automática do encravamento do para-choques (E44) | **Ligado** — é quase sempre um falso alarme |
-| Reinícios de falhas | Deixe os encravamentos ligados por predefinição como estão; dê a cada um uma contagem **moderada** (uma mão-cheia, não dezenas) |
+| Limpar falhas e retomar automaticamente | **Ligado**, **Tentativas** à volta de 5; exclua qualquer falha que prefira ver primeiro |
 | Resistência das lâminas | **Ligado** |
 | Proteção de precisão RTK | **Ligada**, folgada globalmente, rigorosa em zonas junto a estradas ou desníveis |
 | Proteção da ligação RTK | **Ligada** se alguma vez teve o robô a ficar offline a meio de um corte — depois isente os pontos mortos específicos que confirmou no mapa de calor da ligação |

@@ -25,6 +25,14 @@ A **vezérlés** bekapcsolása (alapból ki van kapcsolva) hozzáadja a követke
 > irányítópult távirányító-kártyáján él (maga a Toolkit Távirányító lapja, alább beágyazva). Ha megvolt a régi
 > kamera-entitás, a frissítés eltávolítja Ön helyett.
 
+## Push-értesítések a telefonján *(v1.55)*
+
+Engedélyezett Home Assistant mellett a Toolkit a fűnyíró eseményeit minden, a Home Assistant Companion alkalmazásba bejelentkezett telefonra elküldi: **nyírás elindult, minden befejezett zóna, nyírás befejezve, visszatérés az állomásra, az állomáson, teljesen feltöltve**, a biztonsági őrök szüneteltetése és helyreállása, hibák, valamint a fűnyíró saját üzenetei (eső érzékelve, rendellenes töltés). A **Beállítások → Home Assistant → Push-értesítések** alatt kiválasztja, mely eseménycsoportokat és mely telefonokat (semmi nincs bejelölve = minden telefon), a **Tesztértesítés küldése** pedig megmondja, mit tett valójában a Home Assistant.
+
+A **Home Assistant beállítása** részben beillesztett hozzáférési tokenen keresztül éri el a Home Assistantot, vagy automatikusan, ha a Toolkit **bővítményként** fut – ott nincs mit beilleszteni. Minden csoport a korábbi értesítését váltja le a telefonon, nem halmozódik, így egy sok zónás kert egyetlen frissülő „… zóna befejezve” sort mutat tucatnyi helyett.
+
+Minden esemény **Események** entitásként is megjelenik a fűnyíró eszközén a saját automatizálásaihoz, blueprintjeihez és hangszórós bejelentéseihez – ehhez a részhez egyáltalán nem kell token.
+
 ---
 
 ## MQTT-brókerre van szükség

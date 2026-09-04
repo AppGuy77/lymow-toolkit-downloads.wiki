@@ -42,13 +42,14 @@ A nagy funkció, és az ok, amiért sokan telepítik a Toolkitet. A háttérben 
 amikor a dolgok helyreállnak. Sosem változtatja meg, amit a fűnyíró *érzékel*; azt dönti el,
 mi történjen ezután.
 
-*(v1.46)* **Minden hibának saját kapcsolója és saját újraindítási próbálkozásszáma van**, a gép azon
-része szerint csoportosítva, amelyből származik. Nyisson meg egy kategóriát, hogy lássa, mit jelent az egyes
-hibák, és válassza ki, mit tegyen velük a Toolkit. Egy **kikapcsolt** hibát nem hagy figyelmen kívül – a
-fűnyíró továbbra is leáll, és továbbra is riasztást kap; csak nem indítja újra helyette.
+*(v1.55)* Két **független** rendszer, mindegyik saját kapcsolóval:
 
-**Néhány hibához mindig szükség van Önre** – megemelve, megbillenve, veszélyes zuhanás, határon kívül. A Toolkit
-egyáltalán semmit nem küld a fűnyírónak, amíg egy ilyen aktív.
+- **Biztonsági automatikus szünet** – a fűnyíró leállítása, ha hiba vagy ellenállás lép fel, miközben még halad. A kapcsolója csak ezt a két szabályt vezérli.
+- **Hibák automatikus törlése és folytatás** – törli a hibát, vár, folytat, megerősíti, hogy a fűnyíró dolgozik, és ezt legfeljebb **Kísérletek** alkalommal ismétli. **A fűnyíró által jelenthető minden hiba újraindul, hacsak ki nem zárja** a hibalistában, amely mindet a gép azon része szerint csoportosítva mutatja, ahonnan származnak. Egy sornak saját kísérletszáma lehet az általános helyett. A **kikapcsolt** hiba nincs figyelmen kívül hagyva – a fűnyíró továbbra is megáll, ön továbbra is értesítést kap; csak nem indul újra ön helyett.
+
+Az egyik rendszer kikapcsolása soha nem tiltja le a másikat. A másik kapcsolót igénylő beállítás szürke, amíg az a kapcsoló be nincs kapcsolva – mindig ugyanazon a képernyőn –, és a Toolkit egyébként nem engedi bekapcsolni.
+
+**Néhány hibához mindig önre van szükség** – megemelve, megdőlve, veszélyes lejtő, határon kívül. A **Biztonságkritikus** alatt szerepelnek, zárolva: a Toolkit semmit sem küld a fűnyírónak, amíg egyikük aktív.
 
 Csak akkor működik, amíg a Toolkit fut, ezért fontos a mindig aktív szolgáltatás.
 
@@ -182,10 +183,7 @@ Hány nap után vált egy zóna narancssárgára, és hány nap után pirosra. A
 
 ## 🛰 RTK-pontosság és kapcsolati korlátok 🧰
 
-Milyen pontosnak kell lennie a GPS-fixnek, mielőtt a Toolkit szünetelteti a fűnyírót, és mit tesz egy megszakadt
-rádiókapcsolat – mindkettő beállítható **zónánként vagy átjárónként**, nem csak globálisan, plusz egy „kihagyás a
-töltőállomás közelében” távolság mindegyikhez. Ezek a vezérlők a térkép **Pontossági hőtérkép (🛰)**- és **Kapcsolati
-hőtérkép (📡)**-beállításaiban találhatók, ahol láthatja és kiválaszthatja a zónákat.
+Mennyire pontosnak kell lennie a GPS-fixnek, mielőtt a Toolkit szünetelteti a fűnyírót, és mit tesz a megszakadt rádiókapcsolat – mindkettő beállítható **zónánként vagy csatornánként**, nem csak globálisan, plusz mindegyikhez egy „kihagyás a dokkoló közelében” távolság. Ezek a vezérlők a térkép **Pontossági térkép (🛰)** és **Kapcsolati térkép (📡)** beállításaiban vannak, ahol a zónák láthatók és kiválaszthatók. *(v1.55)* Minden őr saját kapcsolóján fut – már nem szükséges, hogy a Figyelmeztetések és hibák főkapcsolója be legyen kapcsolva.
 
 👉 **[RTK- és kapcsolati hőtérképek](RTK-and-Link-Heat-Maps-hu)**
 

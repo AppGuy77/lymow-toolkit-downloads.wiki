@@ -42,13 +42,23 @@ The big one, and the reason a lot of people install the toolkit. It watches the 
 on bad GPS, resuming when things recover. It never changes what the mower *detects*; it decides
 what happens next.
 
-*(v1.46)* **Every fault has its own switch and its own number of restart attempts**, grouped by the
-part of the machine it comes from. Open a category to see what each fault means and choose what the
-toolkit does about it. A fault switched **off** is not ignored — the mower still stops and you are
-still alerted; it is just not restarted for you.
+*(v1.55)* Two **independent** systems, each with its own switch:
 
-**Some faults always need you** — lifted, tilted, unsafe drop, out of bounds. The toolkit sends the
-mower nothing at all while one is active.
+- **Safety auto-pause** — stop the mower when a fault or resistance appears while it is still
+  driving. Its switch governs only those two rules.
+- **Auto-clear faults and resume** — clear the error, wait, resume, confirm the mower is working,
+  repeat up to **Attempts** times. **Every fault the mower can report is restarted unless you
+  exclude it** in the fault list, which shows all of them grouped by the part of the machine they
+  come from. A row can carry its own attempt count instead of the global one. A fault switched
+  **off** is not ignored — the mower still stops and you are still alerted; it is just not
+  restarted for you.
+
+Turning one system off never disables the other. A setting that needs another switch is greyed
+out until that switch is on — always on the same screen — and the toolkit refuses to switch it on
+otherwise.
+
+**Some faults always need you** — lifted, tilted, unsafe drop, out of bounds. They are listed under
+**Safety-critical**, locked: the toolkit sends the mower nothing at all while one is active.
 
 It only works while the toolkit is running, which is why the always-on service matters.
 
@@ -184,7 +194,8 @@ How many days before a zone turns orange, and how many before it turns red. Cove
 How precise the GPS fix must be before the toolkit pauses the mower, and what a dropped radio link
 does — both settable **per zone or channel**, not just globally, plus a "skip near the dock"
 distance for each. These controls live in the map's **Precision heat (🛰)** and **Link heat (📡)**
-settings, where you can see and select the zones.
+settings, where you can see and select the zones. *(v1.55)* Each guard runs on its own switch — it
+no longer needs the Warnings & errors master to be on.
 
 👉 **[RTK and Link Heat Maps](RTK-and-Link-Heat-Maps)**
 

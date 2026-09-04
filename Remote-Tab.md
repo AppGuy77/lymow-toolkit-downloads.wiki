@@ -11,7 +11,10 @@ Watch through the mower's camera and drive it yourself.
 ## Live camera and driving 🧰
 
 Watch the live camera and drive with an on-screen joystick. The **arrows only unlock once the
-camera is actually live**, so you can always see where you're sending it. Rotate your phone —
+camera is actually live**, so you can always see where you're sending it. *(v1.55)* **No picture,
+no driving:** the mower can only be driven while a live picture is arriving — the same rule the
+blades have always had — and it is enforced on the server, not just in the browser. A frozen
+picture disables the joystick within seconds, stops the blades and leaves remote control. Rotate your phone —
 or click the **⛶** button on the picture on a computer — for a fullscreen view with a position
 mini-map. On phones this is your phone's **true fullscreen** (the browser's bars disappear;
 iPhone may ask for one tap). If the phone drops fullscreen — keyboard, notification, an
@@ -36,7 +39,12 @@ The camera streams whether the mower is on your home **Wi-Fi** or out on **4G/ce
   cellular data.
 - A **Camera link** control (**Auto / Wi-Fi / 4G**) lets you force it. Leave it on **Auto**,
   or pick **4G** if your mower only ever runs on cellular. It's on both camera views and in
-  fullscreen.
+  fullscreen. *(v1.55)* Your choice is saved on the server, so every browser and phone opens on
+  the last mode you picked.
+- *(v1.55)* **The camera reconnects by itself** after a lost or frozen picture, in every link
+  mode: it retries **every 5 seconds** — on Wi-Fi only as soon as the mower's own Wi-Fi signal
+  is at least **-70 dBm** — and shows the live signal reading while it waits. It keeps trying for
+  as long as the camera is open.
 
 > ### 📍 Where you install the toolkit matters — for the camera only
 > Everything else runs through the cloud, so the toolkit can live on **any always-on computer
@@ -60,7 +68,7 @@ The camera streams whether the mower is on your home **Wi-Fi** or out on **4G/ce
 - 4G start-up is watched: if no video arrives, it retries **once** automatically and then
   tells you plainly that it couldn't start, instead of spinning forever.
 - A feed that drops mid-stream says **"connection lost"** rather than looking like it's still
-  starting.
+  starting, and *(v1.55)* reconnects on its own every 5 seconds.
 
 More in **[Troubleshooting](Troubleshooting)**.
 

@@ -32,6 +32,14 @@ di guida. **Il ripristino di fabbrica non viene mai esposto.**
 > scheda di controllo remoto della dashboard (la scheda Controllo remoto del Toolkit stesso, incorporata qui sotto). Se avevi la vecchia
 > entità telecamera, l'aggiornamento la rimuove per te.
 
+## Notifiche push sul tuo telefono *(v1.55)*
+
+Con Home Assistant attivo, il Toolkit invia gli eventi del robot a ogni telefono collegato all'app Home Assistant Companion: **taglio avviato, ogni zona completata, taglio completato, rientro in base, in base, carica completa**, le pause e i ripristini delle protezioni di sicurezza, i guasti e i messaggi del robot stesso (pioggia rilevata, ricarica anomala). In **Impostazioni → Home Assistant → Notifiche push** scegli quali gruppi di eventi ricevere e quali telefoni (nulla selezionato = tutti i telefoni), e **Invia notifica di prova** ti dice cosa ha fatto davvero Home Assistant.
+
+Raggiunge Home Assistant tramite il token di accesso incollato per **Configura Home Assistant**, o automaticamente quando il Toolkit gira come **add-on** – lì non c'è nulla da incollare. Ogni gruppo sostituisce la propria notifica precedente sul telefono invece di accumularsi, così un giardino con molte zone mostra una sola riga «Zona … completata» che si aggiorna, invece di decine.
+
+Ogni evento è pubblicato anche come entità **Eventi** sul dispositivo del robot, per le tue automazioni, blueprint e annunci vocali – quella parte non richiede alcun token.
+
 ---
 
 ## Ti serve un broker MQTT

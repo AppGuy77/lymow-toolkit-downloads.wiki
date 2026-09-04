@@ -32,6 +32,14 @@ køreknapper. **Fabriksnulstilling er aldrig tilgængelig.**
 > dashboardets fjernstyringskort (Toolkits egen Fjernstyring-fane, indlejret nedenfor). Havde du den gamle
 > kameraentitet, fjerner opdateringen den for dig.
 
+## Push-notifikationer på din telefon *(v1.55)*
+
+Med Home Assistant slået til sender Toolkit robottens hændelser til alle telefoner, der er logget ind i Home Assistant Companion-appen: **slåning startet, hver færdig zone, slåning gennemført, hjemkørsel, i ladestationen, fuldt opladet**, sikkerhedsvagternes pauser og genopretninger, fejl og robottens egne beskeder (regn registreret, unormal opladning). Under **Indstillinger → Home Assistant → Push-notifikationer** vælger du, hvilke hændelsesgrupper du vil modtage, og hvilke telefoner (intet markeret = alle telefoner), og **Send testnotifikation** fortæller dig, hvad Home Assistant faktisk gjorde.
+
+Den når Home Assistant via det adgangstoken, du indsatte til **Opsæt Home Assistant**, eller automatisk, når Toolkit kører som **add-on** – der er intet at indsætte dér. Hver gruppe erstatter sin tidligere notifikation på telefonen i stedet for at stable, så en have med mange zoner viser én linje »Zone … færdig«, der opdateres, i stedet for dusinvis.
+
+Hver hændelse udgives også som en **Hændelser**-enhed på robottens enhed til dine egne automatiseringer, blueprints og højttalerbeskeder – den del kræver slet intet token.
+
 ---
 
 ## Du skal bruge en MQTT-broker

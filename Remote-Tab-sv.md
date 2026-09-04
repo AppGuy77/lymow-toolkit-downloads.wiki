@@ -10,13 +10,7 @@ Titta genom klipparens kamera och kör den själv.
 
 ## Livekamera och körning 🧰
 
-Titta på livekameran och kör med en joystick på skärmen. **Pilarna låses bara upp när
-kameran faktiskt är live**, så att du alltid ser vart du skickar den. Vrid på telefonen —
-eller klicka på **⛶**-knappen på bilden på en dator — för en helskärmsvy med en positions-
-minikarta. På telefoner är det här telefonens **riktiga helskärm** (webbläsarens fält försvinner;
-iPhone kan be om ett tryck). Om telefonen lämnar helskärmen — tangentbord, avisering, ett
-oavsiktligt svep — tar en centrerad **⛶**-knapp på bilden dig direkt tillbaka. Trycker du på
-**✕ Avsluta** stannar du utanför tills du vrider igen eller trycker på **⛶** själv.
+Titta på livekameran och kör med en joystick på skärmen. **Pilarna låses upp först när kameran faktiskt är live**, så att du alltid ser vart du skickar den. *(v1.55)* **Ingen bild, ingen körning:** roboten kan bara köras medan en livebild kommer in – samma regel som knivarna alltid haft – och det upprätthålls på servern, inte bara i webbläsaren. En frusen bild stänger av joysticken inom några sekunder, stoppar knivarna och lämnar fjärrstyrningen. Vrid telefonen – eller klicka på knappen **⛶** på bilden på en dator – för en helskärmsvy med en positions-minikarta. På telefoner är det telefonens **riktiga helskärm** (webbläsarens fält försvinner; iPhone kan be om ett tryck). Om telefonen lämnar helskärmen – tangentbord, avisering, ett oavsiktligt svep – tar en centrerad **⛶**-knapp på bilden dig direkt tillbaka. **✕ Avsluta** stannar ute tills du vrider igen eller själv trycker på **⛶**.
 
 **Körhastigheten** går att ställa in direkt i fliken Fjärrstyrning.
 
@@ -34,9 +28,8 @@ Kameran strömmar oavsett om klipparen är på ditt **Wi-Fi** hemma eller ute p�
   till Wi-Fi så fort klipparen går att nå där igen.
 - Statusen **talar alltid om vilken du är på**, så att du vet när du förbrukar
   mobildata.
-- Ett reglage **Kameralänk** (**Auto / Wi-Fi / 4G**) låter dig tvinga valet. Låt det stå på **Auto**,
-  eller välj **4G** om din klippare bara någonsin kör på mobildata. Det finns i båda kameravyerna och i
-  helskärm.
+- En **Kameralänk**-kontroll (**Auto / Wi-Fi / 4G**) låter dig tvinga den. Låt den stå på **Auto**, eller välj **4G** om din robot bara kör på mobilnät. Den finns i båda kameravyerna och i helskärm. *(v1.55)* Ditt val sparas på servern, så varje webbläsare och telefon öppnas i det senast valda läget.
+- *(v1.55)* **Kameran återansluter av sig själv** efter en förlorad eller frusen bild, i alla länklägen: den försöker **var 5:e sekund** – i enbart Wi-Fi så snart robotens egen Wi-Fi-signal är minst **-70 dBm** – och visar den aktuella signalmätningen medan den väntar. Den fortsätter försöka så länge kameran är öppen.
 
 > ### 📍 Var du installerar Toolkit spelar roll — bara för kameran
 > Allt annat går via molnet, så Toolkit kan bo på **vilken dator som helst som alltid är på
@@ -59,8 +52,7 @@ Kameran strömmar oavsett om klipparen är på ditt **Wi-Fi** hemma eller ute p�
   klipparen av laddstationen.
 - 4G-starten övervakas: om ingen video kommer försöker den **en gång** till automatiskt och
   säger sedan rakt ut att den inte kunde starta, i stället för att snurra i evighet.
-- En ström som tappas mitt i visar **”connection lost”** i stället för att se ut som att den fortfarande
-  startar.
+- En ström som faller mitt i säger **”anslutning förlorad”** i stället för att se ut att fortfarande starta, och *(v1.55)* återansluter av sig själv var 5:e sekund.
 
 Mer i **[Felsökning](Troubleshooting-sv)**.
 

@@ -25,6 +25,23 @@ Du naudingiausi yra **Dabartinė zona** ir **Dabartinis koridorius**. Vejapjovė
 > valdymo skydelio nuotolinio valdymo kortelėje (paties Toolkit Nuotolinio valdymo kortelė, įterpta žemiau). Jei turėjote seną
 > kameros elementą, atnaujinimas jį už jus pašalina.
 
+## Push pranešimai jūsų telefone *(v1.55)*
+
+Įjungus Home Assistant, įrankių rinkinys siunčia vejapjovės įvykius į kiekvieną telefoną, prisijungusį
+prie Home Assistant palydovinės programėlės: **pjovimas pradėtas, kiekviena zona baigta, pjovimas baigtas, grįžtama
+į doką, prijungta prie doko, visiškai įkrauta**, saugos apsaugų pauzės ir atsistatymai, gedimai ir pačios vejapjovės
+pranešimai (aptiktas lietus, įkrovimas nenormalus). Skiltyje **Nustatymai → Home Assistant → Push
+pranešimai** pasirenkate, kurias įvykių grupes gauti ir kuriuose telefonuose (nieko nepažymėta = kiekvienas
+telefonas), o **Siųsti bandomąjį pranešimą** pasako, ką Home Assistant iš tikrųjų padarė.
+
+Jis pasiekia Home Assistant per prieigos raktą, kurį įklijavote skiltyje **Nustatyti Home Assistant**, arba
+automatiškai, kai įrankių rinkinys veikia kaip **priedas** — ten nieko klijuoti nereikia. Kiekviena grupė pakeičia
+savo ankstesnį pranešimą telefone, o ne kaupia juos, todėl kiemas su daug zonų rodo vieną
+atsinaujinančią eilutę „Baigta zona…“, o ne dešimtis.
+
+Kiekvienas įvykis taip pat skelbiamas kaip **Įvykiai** objektas vejapjovės įrenginyje jūsų pačių automatizacijoms,
+šablonams ir garsiakalbių pranešimams — šiai daliai rakto nereikia visai.
+
 ---
 
 ## Jums reikia MQTT brokerio

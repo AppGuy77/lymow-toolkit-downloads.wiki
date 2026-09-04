@@ -42,13 +42,23 @@ Svarbiausia funkcija ir priežastis, dėl kurios daug žmonių įdiegia Toolkit.
 esant blogam GPS, tęsdama, kai viskas atsigauna. Ji niekada nekeičia to, ką vejapjovė *aptinka*; ji nusprendžia,
 kas vyks toliau.
 
-*(v1.46)* **Kiekvienas gedimas turi savo jungiklį ir savo perpaleidimų bandymų skaičių**, sugrupuotus pagal
-mašinos dalį, iš kurios jis kyla. Atverkite kategoriją, kad pamatytumėte, ką kiekvienas gedimas reiškia, ir pasirinktumėte, ką
-Toolkit dėl jo daro. **Išjungtas** gedimas nėra ignoruojamas — vejapjovė vis tiek sustoja ir jūs vis tiek
-esate įspėjami; tiesiog ji už jus nebūna perpaleidžiama.
+*(v1.55)* Dvi **nepriklausomos** sistemos, kiekviena su savo jungikliu:
 
-**Kai kuriems gedimams visada reikia jūsų** — pakelta, pasvirusi, nesaugus kritimas, už ribų. Toolkit siunčia
-vejapjovei išvis nieko, kol toks gedimas aktyvus.
+- **Saugos automatinė pauzė** — sustabdo vejapjovę, kai važiuojant atsiranda gedimas ar pasipriešinimas.
+  Jos jungiklis valdo tik šias dvi taisykles.
+- **Automatiškai išvalyti gedimus ir tęsti** — išvalo klaidą, laukia, tęsia, patvirtina, kad vejapjovė veikia,
+  ir kartoja iki **Bandymų** skaičiaus kartų. **Kiekvienas gedimas, apie kurį vejapjovė gali pranešti, paleidžiamas iš naujo, nebent
+  jį išskirsite** gedimų sąraše, kuriame rodomi visi jie, sugrupuoti pagal mašinos dalį, iš kurios
+  jie kyla. Eilutė gali turėti savo bandymų skaičių vietoj bendro. **Išjungtas** gedimas
+  nėra ignoruojamas — vejapjovė vis tiek sustoja ir jūs vis tiek įspėjami; jis tik nėra
+  paleidžiamas iš naujo už jus.
+
+Vienos sistemos išjungimas niekada neišjungia kitos. Nustatymas, kuriam reikia kito jungiklio, yra pilkas,
+kol tas jungiklis įjungtas — visada tame pačiame ekrane — ir įrankių rinkinys kitaip atsisako jį
+įjungti.
+
+**Kai kuriems gedimams visada reikia jūsų** — pakelta, pasvirusi, nesaugus kritimas, už ribų. Jie išvardyti
+skiltyje **Saugai kritiniai**, užrakinti: įrankių rinkinys vejapjovei nesiunčia visiškai nieko, kol vienas iš jų aktyvus.
 
 Tai veikia tik kol Toolkit veikia, todėl svarbi nuolat veikianti paslauga.
 
@@ -181,10 +191,11 @@ Po kiek dienų zona tampa oranžinė ir po kiek — raudona. Aprašyta
 
 ## 🛰 RTK tikslumas ir ryšio ribos 🧰
 
-Kiek tikslus turi būti GPS fiksavimas, kol Toolkit pristabdo vejapjovę, ir ką daro nutrūkęs radijo ryšys —
-abu nustatomi **kiekvienai zonai ar koridoriui**, ne vien bendrai, plius „praleisti prie stotelės“
-atstumas kiekvienam. Šie valdikliai yra žemėlapio **Tikslumo žemėlapio (🛰)** ir **Ryšio žemėlapio (📡)**
-nustatymuose, kur galite matyti ir pasirinkti zonas.
+Koks tikslus turi būti GPS fiksavimas, kol įrankių rinkinys sustabdys vejapjovę, ir ką daro nutrūkęs radijo
+ryšys — abu galima nustatyti **kiekvienai zonai ar kanalui**, ne tik globaliai, plius kiekvienam „praleisti prie doko“
+atstumą. Šie valdikliai yra žemėlapio **Tikslumo žemėlapio (🛰)** ir **Ryšio žemėlapio (📡)**
+nustatymuose, kur galite matyti ir pasirinkti zonas. *(v1.55)* Kiekviena apsauga veikia su savo jungikliu — jai
+nebereikia įjungto Įspėjimų ir klaidų pagrindinio jungiklio.
 
 👉 **[RTK ir ryšio žemėlapiai](RTK-and-Link-Heat-Maps-lt)**
 

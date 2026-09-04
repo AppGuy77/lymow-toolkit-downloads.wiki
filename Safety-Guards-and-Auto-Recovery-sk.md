@@ -20,17 +20,21 @@ vysvetlenie v zrozumiteľnej reči a každú časť možno zapnúť alebo vypnú
 
 ---
 
-## Každá chyba má vlastné nastavenie reštartu
+## Každý bezpečnostný systém stojí na vlastnom prepínači
 
-*(v1.46)* V časti **Nastavenia → Upozornenia a chyby** sú chyby a upozornenia, ktoré kosačka môže
-nahlásiť, zoskupené podľa časti stroja, z ktorej pochádzajú — **Nože a kosenie, Pohon a kolesá,
-Uviaznutie/preklz/prekážky, Dokovanie/nabíjanie/batéria, Navigácia a dráha, Snímače a kamera,
-Vnútorné**. Otvorte kategóriu, aby ste videli, čo jednotlivé chyby znamenajú, a vyberte dve veci:
-či Toolkit kvôli nim reštartuje kosenie a **koľkokrát**.
+*(v1.55)* Existujú tri nezávislé systémy a vypnutie jedného nikdy nevypne iný:
 
-To znamená, že náraz do nárazníka sa môže zopakovať aj tucetkrát, kým mŕtva kamera sa nezopakuje
-vôbec. Pred verziou v1.46 pokrýval každú chybu naraz jeden vypínač a jedno políčko „max. počet
-pokusov o reštart“.
+| Systém | Kde | Čo robí |
+|---|---|---|
+| **Bezpečnostná automatická pauza** | Nastavenia → Varovania a chyby | Zastaví kosačku, keď sa objaví porucha alebo odpor, kým ešte ide |
+| **Automaticky vymazať poruchy a pokračovať** | Nastavenia → Varovania a chyby | Vymaže chybu, počká, pokračuje, overí, až **Pokusy** krát |
+| **Strážca presnosti RTK** a **strážca spojenia RTK** | Karta Mapa | Pozastavia, keď sa fix alebo rádiové spojenie zhorší, pokračujú, keď sa obnoví |
+
+Nastavenie, ktoré potrebuje iný prepínač, je **sivé, kým ten prepínač nie je zapnutý, na tej istej obrazovke**, a inak ho Toolkit odmietne zapnúť. Pred v1.55 hlavný prepínač vo Varovania a chyby potichu vypínal všetky ostatné, keď bol vypnutý.
+
+## Každá porucha sa reštartuje, ak ju nevylúčite
+
+*(v1.55)* V **Nastavenia → Varovania a chyby** pokrývajú každú poruchu jeden prepínač (**Automaticky vymazať poruchy a pokračovať**), jedno číslo **Pokusy** (1 až 100 – žiadne „navždy“ neexistuje) a jedno **Čakať pred reštartom**. Zoznam porúch zobrazuje **každý kód, ktorý kosačka môže nahlásiť**, zoskupený podľa časti stroja, z ktorej pochádza – **Nôž a kosenie, Pohon a kolesá, Uviaznutie / prešmyk / prekážky, Stanica / nabíjanie / batéria, Navigácia a trasa, RTK a polohovanie, Senzory a kamera, Interné, Ostatné** – a každý sa reštartuje, ak ho tam nevypnete. Riadok môže mať vlastný počet pokusov namiesto globálneho, takže náraz nárazníka môže skúsiť tucetkrát, kým mŕtva kamera dostane jeden.
 
 **Chyba, ktorá je VYPNUTÁ, sa neignoruje.** Kosačka aj tak zastaví, aj tak dostanete upozornenie
 a aj tak sa to zapíše do Denníka udalostí. Toolkit ju len za vás nereštartuje — čo je presne to,
@@ -38,20 +42,11 @@ ako sa kosačka správa bez nainštalovaného Toolkitu.
 
 ### Predvolene zapnuté
 
-Zaseknutia a zachytenia, kde reštart na mieste naozaj funguje: **Kosačka uviazla (#21, #66), Nože
-zablokované (#45), Nárazník zaseknutý (#44), Preklz (#19, #84), Preklz v prechode (#83), Prekážka
-v prechode (#74, #75), Prekážka na obvode (#76, #77), Kosačka sa vyslobodzuje (W#24), Preklz kolesa
-(W#30), Nože zaseknuté (W#32), Nadprúd nožov (W#12)** a vlastný stav kosačky „uviazla —
-vyslobodzuje sa“.
-
-Všetko ostatné je **vypnuté**, kým to nezapnete.
+*(v1.55)* **Všetko**, okrem zastavenia, ktoré nehlási vôbec žiadny kód poruchy („Zastavené, žiadny kód poruchy nenahlásený“ pod Interné), ktoré začína vylúčené, lebo nie je čo dohľadať. Ak ste pred v1.55 nastavili jednotlivé poruchy, vaše počty pokusov sa preniesli ako prepísania pre riadok.
 
 ### Chyby, ktoré vždy vyžadujú vás
 
-**Zdvihnutá, zablokované zdvihnutie, nebezpečný pád, nadmerné naklonenie a mimo hraníc.** Kým je
-niektorá z týchto aktívna, Toolkit neposiela kosačke **vôbec nič** — chybu nevymaže a kosačku
-nereštartuje. Firmvér zastavil z nejakého dôvodu a zdvihnutá kosačka, ktorá sa reštartuje, znamená
-nože točiace sa tam, kde sú ruky. Nie sú uvedené v kategóriách, pretože nie je čo nastavovať.
+**Zdvihnutá, zdvihnutie blokované, nebezpečný svah, nadmerný náklon, mimo hraníc a dve bezpečnostné varovania nožov.** Kým je niektorá z nich aktívna, Toolkit kosačke neposiela **vôbec nič** – nevymaže chybu, nereštartuje ju, ani ju nepozastaví. Firmvér zastavil z dobrého dôvodu a zdvihnutá kosačka, ktorá sa reštartuje, znamená točiace sa nože tam, kde sú ruky. Sú uvedené pod **Bezpečnostne kritické**, zamknuté, aby ste presne videli, ktoré poruchy sú vaše.
 
 ### Ako reštart funguje
 
@@ -87,10 +82,7 @@ preniesli.
 
 ### Obnovenie po chybe RTK
 
-Nastavuje sa na **karte Mapa** vedľa ochrany presnosti, nie v kategóriách chýb: jeden vypínač
-a jeden počet pokrývajúci vlastné **chyby** firmvéru pri RTK a určovaní polohy. To je niečo iné než
-ochrana presnosti a ochrana spojenia nižšie — tie sledujú nameranú kvalitu a čakajú na jej
-**zotavenie**, bez akéhokoľvek počítania.
+*(v1.55)* Vlastné **chyby** RTK a polohovania firmvéru sú riadky pod **RTK a polohovanie** v zozname porúch, reštartované, ak nie sú vylúčené, ako všetko ostatné. Čo je na nich zvláštne, sa nemení: zlý fix je stav, nie udalosť, takže Toolkit pred každým pokusom čaká, kým sa fix vráti a **zostane**, a zadržaný pokus nič nestojí. To je niečo iné ako strážcovia presnosti a spojenia nižšie – tí sledujú meranú kvalitu a pozastavia, kým sa **neobnoví**, bez akéhokoľvek počítania.
 
 ## 🛟 Zdvihnutie mechanizmu na vyslobodenie
 
@@ -147,6 +139,8 @@ Vyberáte si spúšťače:
 - posúvač **„horšie ako“ presnosť**
 - **pozastaviť pri fixe Float**
 - **pozastaviť pri bez fixu**
+
+*(v1.55)* **Pauza pri Float funguje podľa skutočných hodnôt kvality fixu kosačky.** Skoršie verzie čítali Float fix ako „RTK fixed“ (kosačka hlási 0 = bez signálu, 1 = jednobodový, 2 = RTK Float, 3 = RTK Fixed), takže pravidlo pre Float sa nikdy nemohlo spustiť a každá obrazovka zobrazovala Float fix zelenou. Float fix sa teraz všade zobrazuje ako Float, oranžovou. Strážca tiež hlási, čo urobil: pauza, ktorú kosačka ignoruje, sa zapíše ako `rtk_pause_unconfirmed`, a Float alebo Bez fixu vnútri tolerančného polomeru stanice ako `rtk_guard_blocked` s dôvodom. Kým je strážca aktívny, kosačka sa sleduje každých 5 sekúnd.
 
 Prahy možno nastaviť **pre jednotlivé zóny alebo prechody** — prísne vedľa cesty, voľne na otvorenom
 poli — s **tolerančným polomerom okolo stanice**, kde sa kontrola preskočí (fix je hneď pri stanici
@@ -247,8 +241,7 @@ vypli.
 
 | Ochrana | Odporúčané |
 |---|---|
-| Automatické vymazanie zaseknutia nárazníka (E44) | **Zapnuté** — takmer vždy je to falošný poplach |
-| Reštarty pri chybách | Predvolene zapnuté zaseknutia nechajte tak, ako sú; každému dajte **mierny** počet (zopár, nie desiatky) |
+| Automaticky vymazať poruchy a pokračovať | **Zapnuté**, **Pokusy** okolo 5; vylúčte každú poruchu, na ktorú sa radšej najprv pozriete sami |
 | Odpor nožov | **Zapnuté** |
 | Ochrana presnosti RTK | **Zapnuté**, globálne voľne, prísne v zónach pri cestách alebo zrázoch |
 | Ochrana spojenia RTK | **Zapnuté**, ak sa vám niekedy stalo, že kosačka počas kosenia prešla do offline — potom vyňmite konkrétne hluché miesta, ktoré ste potvrdili na Teplotnej mape spojenia |

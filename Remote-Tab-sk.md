@@ -10,7 +10,7 @@ Sledujte dianie cez kameru kosačky a riaďte ju sami.
 
 ## Živá kamera a jazda 🧰
 
-Sledujte živú kameru a jazdite pomocou joysticku na obrazovke. **Šípky sa odomknú až vtedy, keď kamera skutočne beží naživo**, takže vždy vidíte, kam kosačku posielate. Otočte telefón — alebo na počítači kliknite na obrázku na tlačidlo **⛶** — pre zobrazenie na celú obrazovku s minimapou polohy. Na telefónoch je to **skutočné zobrazenie na celú obrazovku** vášho telefónu (lišty prehliadača zmiznú; iPhone si môže vyžiadať jedno klepnutie). Ak telefón celú obrazovku opustí — klávesnica, upozornenie, náhodné potiahnutie — vycentrované tlačidlo **⛶** na obrázku vás okamžite vráti späť. Stlačením **✕ Skončiť** zostanete mimo, kým znova neotočíte telefón alebo sami neklepnete na **⛶**.
+Sledujte živú kameru a riaďte joystickom na obrazovke. **Šípky sa odomknú, až keď kamera skutočne beží naživo**, takže vždy vidíte, kam kosačku posielate. *(v1.55)* **Bez obrazu sa nejazdí:** kosačku možno riadiť len kým prichádza živý obraz – rovnaké pravidlo, aké vždy platilo pre nože – a vynucuje sa na serveri, nie len v prehliadači. Zamrznutý obraz v priebehu niekoľkých sekúnd vypne joystick, zastaví nože a opustí diaľkové ovládanie. Otočte telefón – alebo na počítači kliknite na tlačidlo **⛶** na obrázku – pre zobrazenie na celú obrazovku s minimapou polohy. Na telefónoch je to **skutočná celá obrazovka** telefónu (lišty prehliadača zmiznú; iPhone môže vyžadovať jedno ťuknutie). Ak telefón celú obrazovku opustí – klávesnica, oznámenie, náhodné potiahnutie – tlačidlo **⛶** uprostred obrázka vás okamžite vráti späť. **✕ Ukončiť** zostane vonku, kým znova neotočíte alebo sami neťuknete na **⛶**.
 
 **Rýchlosť jazdy** sa dá nastaviť priamo tu na karte Ovládanie.
 
@@ -26,7 +26,8 @@ Kamera prenáša obraz, či už je kosačka na vašej domácej **Wi-Fi**, alebo 
 
 - **Najprv využíva Wi-Fi** (žiadne mobilné dáta) a sama prejde na 4G, pričom sa vráti na Wi-Fi vo chvíli, keď je tam kosačka opäť dostupná.
 - Stav vám **vždy povie, ktoré práve používate**, takže viete, kedy míňate mobilné dáta.
-- Ovládací prvok **Spojenie kamery** (**Auto / Wi-Fi / 4G**) vám umožní vynútiť si spôsob spojenia. Nechajte ho na **Auto**, alebo zvoľte **4G**, ak vaša kosačka beží výhradne na mobilnej sieti. Je na oboch zobrazeniach kamery aj na celej obrazovke.
+- Ovládanie **Pripojenie kamery** (**Auto / Wi-Fi / 4G**) umožňuje voľbu vynútiť. Nechajte **Auto**, alebo zvoľte **4G**, ak kosačka beží len na mobilnej sieti. Je v oboch zobrazeniach kamery aj na celej obrazovke. *(v1.55)* Vaša voľba sa ukladá na server, takže každý prehliadač aj telefón sa otvorí v naposledy zvolenom režime.
+- *(v1.55)* **Kamera sa znovu pripojí sama** po stratenom alebo zamrznutom obraze, v každom režime pripojenia: skúša to **každých 5 sekúnd** – v režime iba Wi-Fi hneď, ako je vlastný Wi-Fi signál kosačky aspoň **-70 dBm** – a počas čakania zobrazuje aktuálnu hodnotu signálu. Skúša to tak dlho, kým je kamera otvorená.
 
 > ### 📍 Na tom, kde Toolkit nainštalujete, záleží — len pri kamere
 > Všetko ostatné beží cez cloud, takže Toolkit môže bežať na **ľubovoľnom stále zapnutom počítači
@@ -41,7 +42,7 @@ Kamera prenáša obraz, či už je kosačka na vašej domácej **Wi-Fi**, alebo 
 - **Kamera cez Wi-Fi vždy prejde na 4G? Najprv skontrolujte nastavenia multicastu na svojom smerovači.** Obraz cez Wi-Fi je priame spojenie medzi vaším telefónom/PC a kosačkou a nachádzajú sa navzájom pomocou multicastu. Zapnite **multicast routing** (LAN → IPTV) *a zároveň* **IGMP Snooping** (Wireless → Professional). Ak je čo i len jedno z nich vypnuté, kamera cez Wi-Fi sa nikdy nepripojí — v Toolkite *ani* v oficiálnej aplikácii Lymow — pričom 4G funguje ďalej. Overený funkčný príklad nájdete v časti **[Riešenie problémov](Troubleshooting-sk)**.
 - Kosačka musí byť **prebudená**. Kamera, ktorá hlási „spúšťa sa…“ a nikdy nenabehne, býva najčastejšie kosačka, ktorá spí alebo je v stanici s nenapájanou kamerou — prebuďte ju a skúste to s kosačkou mimo stanice.
 - Spúšťanie cez 4G je sledované: ak neprichádza žiadne video, automaticky to skúsi **ešte raz** a potom vám jasne oznámi, že sa nepodarilo spustiť, namiesto nekonečného točenia.
-- Prenos, ktorý vypadne uprostred, hlási **„spojenie prerušené“** namiesto toho, aby vyzeral, akoby sa stále spúšťal.
+- Prenos, ktorý vypadne uprostred, hlási **„spojenie stratené“**, namiesto toho, aby vyzeral, že stále štartuje, a *(v1.55)* sa každých 5 sekúnd sám znovu pripojí.
 
 Viac v časti **[Riešenie problémov](Troubleshooting-sk)**.
 

@@ -31,6 +31,14 @@ Itsetesti, WiFi/4G-kytkin, Valot-kytkin, leikkuukorkeuden säädin ja ajopainikk
 > ohjauspaneelin kauko-ohjauskortissa (Toolkitin oma Kauko-ohjaus-välilehti, upotettuna alle). Jos sinulla oli vanha
 > kameraentiteetti, päivitys poistaa sen puolestasi.
 
+## Push-ilmoitukset puhelimeesi *(v1.55)*
+
+Kun Home Assistant on käytössä, Toolkit lähettää robotin tapahtumat jokaiseen Home Assistant Companion -sovellukseen kirjautuneeseen puhelimeen: **leikkuu alkoi, jokainen valmis alue, leikkuu valmis, paluu asemalle, asemalla, täyteen ladattu**, turvavartijoiden tauot ja palautukset, viat sekä robotin omat viestit (sade havaittu, latausongelma). Kohdassa **Asetukset → Home Assistant → Push-ilmoitukset** valitset, mitkä tapahtumaryhmät haluat ja mitkä puhelimet (ei valintoja = kaikki puhelimet), ja **Lähetä testi-ilmoitus** kertoo, mitä Home Assistant oikeasti teki.
+
+Se tavoittaa Home Assistantin **Määritä Home Assistant** -kohtaan liittämäsi pääsytunnuksen kautta tai automaattisesti, kun Toolkit toimii **lisäosana** – siellä ei ole mitään liitettävää. Kukin ryhmä korvaa edellisen ilmoituksensa puhelimessa kasaamisen sijaan, joten monialueinen piha näyttää yhden päivittyvän ”Alue … valmis” -rivin kymmenien sijaan.
+
+Jokainen tapahtuma julkaistaan myös **Tapahtumat**-entiteettinä robotin laitteella omia automaatioitasi, blueprintejäsi ja kaiutinkuulutuksia varten – se osa ei tarvitse lainkaan tunnusta.
+
 ---
 
 ## Tarvitset MQTT-välittäjän

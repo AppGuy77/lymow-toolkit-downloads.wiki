@@ -32,6 +32,23 @@ braukšanas pogas. **Rūpnīcas iestatījumu atjaunošana nekad netiek atklāta.
 > informācijas paneļa tālvadības kartītē (paša Toolkit cilnē Tālvadība, iegulta zemāk). Ja jums bija vecā
 > kameras entītija, atjaunināšana to jūsu vietā noņem.
 
+## Push paziņojumi jūsu tālrunī *(v1.55)*
+
+Kad Home Assistant ir iespējots, rīkkopa sūta pļāvēja notikumus uz katru tālruni, kas pierakstījies
+Home Assistant pavadoņlietotnē: **pļaušana sākta, katra zona pabeigta, pļaušana pabeigta, atgriešanās
+dokstacijā, dokots, pilnībā uzlādēts**, drošības sargu pauzes un atjaunošanās, kļūdas un pļāvēja paša
+ziņojumi (konstatēts lietus, uzlāde nenormāla). Sadaļā **Iestatījumi → Home Assistant → Push
+paziņojumi** jūs izvēlaties, kuras notikumu grupas saņemt un kuros tālruņos (nekas neatzīmēts = katrs
+tālrunis), un **Sūtīt testa paziņojumu** pasaka, ko Home Assistant patiesībā darīja.
+
+Tas sasniedz Home Assistant caur piekļuves marķieri, ko ielīmējāt sadaļā **Iestatīt Home Assistant**, vai
+automātiski, kad rīkkopa darbojas kā **papildinājums** — tur nekas nav jāielīmē. Katra grupa aizstāj
+savu iepriekšējo paziņojumu tālrunī, nevis krāj tos, tāpēc pagalms ar daudzām zonām rāda vienu
+atjaunojošu rindu "Pabeigta zona…", nevis desmitiem.
+
+Katrs notikums tiek publicēts arī kā **Notikumi** entītija pļāvēja ierīcē jūsu pašu automatizācijām,
+plānveidnēm un skaļruņu paziņojumiem — šai daļai marķieris nav vajadzīgs vispār.
+
 ---
 
 ## Jums vajadzīgs MQTT brokeris

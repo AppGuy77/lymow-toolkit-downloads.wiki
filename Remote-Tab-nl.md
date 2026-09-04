@@ -10,13 +10,7 @@ Kijk mee door de camera van de maaier en bestuur hem zelf.
 
 ## Livecamera en rijden 🧰
 
-Bekijk de livecamera en rij met een joystick op het scherm. De **pijlen worden pas vrijgegeven zodra de
-camera echt live is**, zodat je altijd kunt zien waar je hem naartoe stuurt. Draai je telefoon —
-of klik op een computer op de knop **⛶** op het beeld — voor een volledig scherm met een
-mini-kaart van de positie. Op telefoons is dit het **echte volledige scherm** van je telefoon (de balken van de
-browser verdwijnen; een iPhone vraagt mogelijk om één tik). Als de telefoon het volledige scherm verlaat — toetsenbord,
-melding, een onbedoelde veeg — brengt een gecentreerde knop **⛶** op het beeld je meteen terug. Druk je op
-**✕ Afsluiten**, dan blijft het uit tot je weer draait of zelf op **⛶** tikt.
+Bekijk de live camera en bestuur de maaier met een joystick op het scherm. De **pijlen worden pas vrijgegeven als de camera echt live is**, zodat je altijd ziet waar je hem naartoe stuurt. *(v1.55)* **Geen beeld, geen rijden:** de maaier kan alleen bestuurd worden zolang er een live beeld binnenkomt – dezelfde regel die altijd al voor de messen gold – en dat wordt op de server afgedwongen, niet alleen in de browser. Een bevroren beeld schakelt de joystick binnen seconden uit, stopt de messen en verlaat de afstandsbediening. Draai je telefoon – of klik op een computer op de knop **⛶** op het beeld – voor een volledig scherm met een positie-minikaart. Op telefoons is dit het **echte volledige scherm** van je telefoon (de browserbalken verdwijnen; iPhone vraagt mogelijk om één tik). Als de telefoon het volledige scherm verlaat – toetsenbord, melding, een onbedoelde veeg – brengt een gecentreerde knop **⛶** op het beeld je meteen terug. **✕ Afsluiten** blijft eruit tot je opnieuw draait of zelf op **⛶** tikt.
 
 De **rijsnelheid** pas je direct aan in het tabblad Afstandsbediening.
 
@@ -34,9 +28,8 @@ De camera streamt of de maaier nu op je **WiFi** thuis zit of buiten op **4G/mob
   terug naar WiFi zodra de maaier daar weer bereikbaar is.
 - De status **zegt altijd welke van de twee je gebruikt**, zodat je weet wanneer je mobiele
   data verbruikt.
-- Met de instelling **Cameraverbinding** (**Auto / WiFi / 4G**) kun je het afdwingen. Laat hem op **Auto** staan,
-  of kies **4G** als je maaier altijd alleen op mobiel draait. Je vindt hem op beide cameraweergaven en in
-  het volledige scherm.
+- Met de bediening **Cameraverbinding** (**Auto / Wi-Fi / 4G**) kun je hem forceren. Laat hem op **Auto**, of kies **4G** als je maaier alleen via mobiel netwerk werkt. Hij staat in beide cameraweergaven en in het volledige scherm. *(v1.55)* Je keuze wordt op de server opgeslagen, zodat elke browser en telefoon opent in de laatst gekozen modus.
+- *(v1.55)* **De camera verbindt zichzelf opnieuw** na een verloren of bevroren beeld, in elke verbindingsmodus: hij probeert het **elke 5 seconden** – bij alleen Wi-Fi zodra het eigen wifi-signaal van de maaier minstens **-70 dBm** is – en toont de actuele signaalwaarde terwijl hij wacht. Hij blijft proberen zolang de camera open is.
 
 > ### 📍 Waar je de Toolkit installeert maakt uit — alleen voor de camera
 > Al het andere loopt via de cloud, dus de Toolkit kan op **elke altijd-aan computer
@@ -59,8 +52,7 @@ De camera streamt of de maaier nu op je **WiFi** thuis zit of buiten op **4G/mob
   met de maaier van het laadstation af.
 - Het opstarten via 4G wordt bewaakt: komt er geen video, dan probeert hij het **één keer** automatisch opnieuw en zegt
   daarna gewoon dat het niet gelukt is, in plaats van eindeloos te blijven draaien.
-- Een beeld dat midden in de stream wegvalt, meldt **„cameraverbinding verbroken”** in plaats van eruit te zien alsof hij
-  nog aan het starten is.
+- Een feed die midden in de stream wegvalt meldt **"verbinding verloren"** in plaats van te lijken alsof hij nog opstart, en *(v1.55)* verbindt zichzelf elke 5 seconden opnieuw.
 
 Meer in **[Problemen oplossen](Troubleshooting-nl)**.
 

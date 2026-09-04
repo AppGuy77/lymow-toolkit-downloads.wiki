@@ -10,13 +10,7 @@ Veja através da câmara do robô e conduza-o você mesmo.
 
 ## Câmara em direto e condução 🧰
 
-Veja a câmara em direto e conduza com um joystick no ecrã. As **setas só ficam disponíveis quando a
-câmara está mesmo em direto**, para que veja sempre para onde o está a mandar. Rode o seu telemóvel —
-ou clique no botão **⛶** sobre a imagem num computador — para uma vista em ecrã inteiro com um minimapa
-de posição. Nos telemóveis, trata-se do **verdadeiro ecrã inteiro** do seu telemóvel (as barras do navegador
-desaparecem; o iPhone pode pedir um toque). Se o telemóvel sair do ecrã inteiro — teclado, notificação, um
-deslize acidental — um botão **⛶** centrado na imagem leva-o diretamente de volta. Premir
-**✕ Sair** mantém-no fora até voltar a rodar o telemóvel ou tocar em **⛶** você mesmo.
+Veja a câmara em direto e conduza com um joystick no ecrã. As **setas só desbloqueiam quando a câmara está mesmo em direto**, para ver sempre para onde o manda. *(v1.55)* **Sem imagem não há condução:** o robô só pode ser conduzido enquanto chega uma imagem em direto – a mesma regra que as lâminas sempre tiveram – e é aplicada no servidor, não só no navegador. Uma imagem congelada desativa o joystick em segundos, para as lâminas e sai do controlo remoto. Rode o telemóvel – ou clique no botão **⛶** sobre a imagem num computador – para uma vista em ecrã inteiro com um minimapa de posição. Nos telemóveis é o **ecrã inteiro verdadeiro** do telemóvel (as barras do navegador desaparecem; o iPhone pode pedir um toque). Se o telemóvel sair do ecrã inteiro – teclado, notificação, um deslize acidental – um botão **⛶** centrado na imagem leva-o logo de volta. **✕ Sair** fica fora até rodar de novo ou tocar em **⛶** você mesmo.
 
 **Velocidade de condução** — ajusta-se ali mesmo, no separador Comando.
 
@@ -34,9 +28,8 @@ A câmara transmite quer o robô esteja no **Wi-Fi** de sua casa quer esteja lá
   Wi-Fi assim que o robô volta a estar acessível por essa via.
 - O estado **diz-lhe sempre em qual das duas está**, para que saiba quando está a gastar
   dados móveis.
-- Um controlo **Ligação da câmara** (**Automático / Wi-Fi / 4G**) permite forçá-la. Deixe-o em **Automático**,
-  ou escolha **4G** se o seu robô funciona sempre apenas em rede móvel. Está em ambas as vistas da câmara e em
-  ecrã inteiro.
+- Um controlo **Ligação da câmara** (**Auto / Wi-Fi / 4G**) permite forçá-la. Deixe em **Auto**, ou escolha **4G** se o seu robô só funciona por rede móvel. Está em ambas as vistas da câmara e em ecrã inteiro. *(v1.55)* A sua escolha é guardada no servidor, por isso cada navegador e telemóvel abre no último modo escolhido.
+- *(v1.55)* **A câmara volta a ligar-se sozinha** após uma imagem perdida ou congelada, em qualquer modo de ligação: tenta de novo **a cada 5 segundos** – em só Wi-Fi assim que o sinal Wi-Fi do próprio robô for de pelo menos **-70 dBm** – e mostra a leitura do sinal em direto enquanto espera. Continua a tentar enquanto a câmara estiver aberta.
 
 > ### 📍 O local onde instala o Toolkit é importante — apenas para a câmara
 > Tudo o resto passa pela nuvem, por isso o Toolkit pode viver em **qualquer computador sempre ligado
@@ -59,8 +52,7 @@ A câmara transmite quer o robô esteja no **Wi-Fi** de sua casa quer esteja lá
   robô fora da estação.
 - O arranque por 4G é vigiado: se não chegar vídeo, tenta novamente **uma vez** de forma automática e depois
   diz-lhe claramente que não conseguiu arrancar, em vez de ficar a rodar para sempre.
-- Uma transmissão que cai a meio indica **«ligação perdida»** em vez de parecer que ainda está
-  a arrancar.
+- Uma transmissão que cai a meio diz **«ligação perdida»** em vez de parecer que ainda está a arrancar, e *(v1.55)* volta a ligar-se sozinha a cada 5 segundos.
 
 Mais em **[Resolução de problemas](Troubleshooting-pt)**.
 

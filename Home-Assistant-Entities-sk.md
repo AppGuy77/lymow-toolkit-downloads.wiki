@@ -32,6 +32,14 @@ továrenských nastavení nie je nikdy sprístupnené.**
 > karte diaľkového ovládania na paneli (vlastná karta Ovládanie v Toolkite, vložená nižšie). Ak ste mali starú
 > entitu kamery, aktualizácia ju za vás odstráni.
 
+## Push upozornenia do vášho telefónu *(v1.55)*
+
+So zapnutým Home Assistantom Toolkit posiela udalosti kosačky do každého telefónu prihláseného v aplikácii Home Assistant Companion: **kosenie začaté, každá dokončená zóna, kosenie dokončené, návrat do stanice, v stanici, plne nabité**, pozastavenia a zotavenia bezpečnostných strážcov, poruchy a vlastné správy kosačky (zistený dážď, abnormálne nabíjanie). V **Nastavenia → Home Assistant → Push upozornenia** volíte, ktoré skupiny udalostí chcete dostávať a ktoré telefóny (nič nezaškrtnuté = všetky telefóny), a **Odoslať testovacie upozornenie** vám povie, čo Home Assistant skutočne urobil.
+
+K Home Assistantu sa dostane cez prístupový token, ktorý ste vložili pre **Nastaviť Home Assistant**, alebo automaticky, keď Toolkit beží ako **doplnok** – tam nie je čo vkladať. Každá skupina nahradí svoje predchádzajúce upozornenie v telefóne namiesto hromadenia, takže záhrada s mnohými zónami zobrazí jeden aktualizovaný riadok „Zóna … dokončená“ namiesto desiatok.
+
+Každá udalosť sa tiež publikuje ako entita **Udalosti** na zariadení kosačky pre vaše vlastné automatizácie, blueprinty a hlásenia z reproduktorov – táto časť nepotrebuje žiadny token.
+
 ---
 
 ## Potrebujete MQTT broker

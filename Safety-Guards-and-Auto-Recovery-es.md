@@ -20,16 +20,21 @@ en lenguaje sencillo, y cada parte se puede activar o desactivar por separado.
 
 ---
 
-## Cada fallo tiene su propio ajuste de reinicio
+## Cada sistema de seguridad tiene su propio interruptor
 
-*(v1.46)* En **Ajustes → Avisos y errores**, los errores y avisos que el robot puede notificar se
-agrupan por la parte de la máquina de la que proceden: **Cuchillas y corte, Tracción y ruedas, Atascos /
-deslizamientos / obstáculos, Acoplamiento / carga / batería, Navegación y trayectoria, Sensores y cámara, Internos**.
-Abre una categoría para ver qué significa cada fallo y elegir dos cosas: si el Toolkit reinicia el
-corte por él, y **cuántas veces**.
+*(v1.55)* Hay tres sistemas independientes, y apagar uno nunca desactiva otro:
 
-Eso significa que un golpe de parachoques puede reintentarse una docena de veces mientras que una cámara muerta no reintenta en absoluto. Antes de
-la v1.46, un único interruptor y una única casilla de «intentos máximos de reinicio» abarcaban todos los fallos a la vez.
+| Sistema | Dónde | Qué hace |
+|---|---|---|
+| **Pausa automática de seguridad** | Ajustes → Avisos y errores | Detiene el cortacésped cuando aparece un fallo o resistencia mientras aún se mueve |
+| **Borrar fallos y reanudar automáticamente** | Ajustes → Avisos y errores | Borra el error, espera, reanuda, confirma, hasta **Intentos** veces |
+| **Protección de precisión RTK** y **protección de enlace RTK** | Pestaña Mapa | Pausan cuando el fix o el enlace de radio se degrada, reanudan cuando se recupera |
+
+Un ajuste que necesita otro interruptor aparece **en gris hasta que ese interruptor está activado, en la misma pantalla**, y el Toolkit se niega a activarlo si no. Antes de la v1.55, el interruptor principal de Avisos y errores desactivaba en silencio todos los demás cuando estaba apagado.
+
+## Cada fallo se reinicia salvo que lo excluyas
+
+*(v1.55)* En **Ajustes → Avisos y errores**, un interruptor (**Borrar fallos y reanudar automáticamente**), un número de **Intentos** (de 1 a 100 – no existe «para siempre») y una **Espera antes de reiniciar** cubren todos los fallos. La lista de fallos muestra **todos los códigos que el cortacésped puede comunicar**, agrupados por la parte de la máquina de la que proceden – **Cuchilla y corte, Tracción y ruedas, Atasco / patinaje / obstáculos, Base / carga / batería, Navegación y ruta, RTK y posicionamiento, Sensores y cámara, Interno, Otros** – y cada uno se reinicia salvo que lo desactives ahí. Una fila puede tener su propio número de intentos en lugar del global, así que un golpe de parachoques puede reintentar una docena de veces mientras una cámara muerta tiene uno.
 
 **Un fallo que está DESACTIVADO no se ignora.** El robot sigue deteniéndose, tú sigues recibiendo el aviso, y
 sigue quedando en el Registro de eventos. El Toolkit simplemente no lo reinicia por ti, que es exactamente como se
@@ -37,19 +42,11 @@ comporta el robot sin el Toolkit instalado.
 
 ### Activados por defecto
 
-Los atascos y enganchones en los que reiniciar en el sitio funciona de verdad: **Robot atascado (#21, #66), Cuchillas
-bloqueadas (#45), Parachoques bloqueado (#44), Deslizamiento (#19, #84), Deslizamiento en el pasillo (#83), Obstáculo
-en el pasillo (#74, #75), Obstáculo en el perímetro (#76, #77), Robot liberándose (W#24), Deslizamiento de rueda (W#30), Cuchillas
-atascadas (W#32), Sobrecorriente en cuchillas (W#12)**, y el propio estado «atascado, liberándose» del robot.
-
-Todo lo demás está **desactivado** hasta que lo actives.
+*(v1.55)* **Todo**, salvo una parada que no comunica ningún código de fallo («Detenido, sin código de fallo» bajo Interno), que empieza excluida porque no hay nada que consultar. Si habías configurado fallos individuales antes de la v1.55, tus números de intentos se conservaron como sustituciones por fila.
 
 ### Fallos que siempre requieren tu intervención
 
-**Levantado, elevación bloqueada, desnivel peligroso, inclinación excesiva y fuera de límites.** Mientras uno de estos está activo,
-el Toolkit no envía **nada en absoluto** al robot: no borrará el error ni lo reiniciará.
-El firmware se detuvo por un motivo, y que un robot levantado se reinicie significa cuchillas girando donde hay
-manos. No aparecen en las categorías, porque no hay nada que configurar.
+**Levantado, elevación bloqueada, pendiente insegura, inclinación excesiva, fuera de límites y dos avisos de seguridad de cuchillas.** Mientras uno de estos esté activo el Toolkit no envía **nada en absoluto** al cortacésped – no borra el error, no lo reinicia y ni siquiera lo pausa. El firmware se detuvo por una razón, y un cortacésped levantado que se reinicia son cuchillas girando donde hay manos. Están listados bajo **Crítico para la seguridad**, bloqueados, para que veas exactamente qué fallos son tuyos.
 
 ### Cómo funciona un reinicio
 
@@ -85,10 +82,7 @@ de la v1.46 y ahora esperan a que intervengas salvo que los actives.
 
 ### Recuperación de fallos de RTK
 
-Se configura en la **pestaña Mapa**, junto a la protección de precisión, no en las categorías de fallos: un único interruptor y un único
-contador que cubren los **errores** de RTK y posicionamiento del propio firmware. Eso es distinto de las
-protecciones de precisión y de enlace de abajo: esas vigilan la calidad medida y esperan a que se **recupere**, sin
-contar en absoluto.
+*(v1.55)* Los propios **errores** de RTK y posicionamiento del firmware son filas bajo **RTK y posicionamiento** en la lista de fallos, reiniciados salvo exclusión como todo lo demás. Lo especial de ellos no cambia: un mal fix es una condición, no un evento, así que el Toolkit espera a que el fix vuelva y **se mantenga** antes de cada intento, y un intento retenido no cuesta nada. Es algo distinto de las protecciones de precisión y enlace de abajo – esas vigilan la calidad medida y pausan hasta que **se recupera**, sin contar nada.
 
 ## 🛟 Subir el plato para desatascarse
 
@@ -145,6 +139,8 @@ Tú eliges los disparadores:
 - un deslizador de **precisión «peor que»**
 - **pausar con posición Flotante**
 - **pausar sin posición**
+
+*(v1.55)* **Pausar en Float funciona con los números reales de calidad de fix del cortacésped.** Las versiones anteriores leían un fix Float como «RTK fixed» (el cortacésped comunica 0 = sin señal, 1 = punto simple, 2 = RTK Float, 3 = RTK Fixed), así que la regla Float nunca podía dispararse y cada pantalla mostraba un fix Float en verde. Un fix Float ahora se muestra como Float, en naranja, en todas partes. La protección también informa de lo que hizo: una pausa que el cortacésped ignora se registra como `rtk_pause_unconfirmed`, y un Float o Sin fix dentro del radio de tolerancia de la base como `rtk_guard_blocked` con el motivo. Mientras una protección esté armada, el cortacésped se vigila cada 5 segundos.
 
 Los umbrales se pueden fijar **por zona o pasillo** —estricto junto a una carretera, laxo en campo abierto—
 con un **radio de gracia alrededor de la estación** donde se omite la comprobación (la posición suele ser mala
@@ -243,8 +239,7 @@ hizo el Toolkit a las 3 de la madrugada?» es una pregunta que de verdad puedes 
 
 | Protección | Sugerido |
 |---|---|
-| Borrado automático del atasco del parachoques (E44) | **Activado** — casi siempre es una falsa alarma |
-| Reinicios de fallos | Deja los atascos activados por defecto tal cual; dale a cada uno un contador **moderado** (unos pocos, no docenas) |
+| Borrar fallos y reanudar automáticamente | **Activado**, **Intentos** en torno a 5; excluye cualquier fallo que prefieras revisar tú primero |
 | Resistencia de las cuchillas | **Activado** |
 | Protección de precisión RTK | **Activada**, laxa de forma global, estricta en zonas cerca de carreteras o desniveles |
 | Protección del enlace RTK | **Activada** si alguna vez has tenido que el robot se desconecte a mitad del corte; luego exime los puntos muertos concretos que has confirmado en el Mapa de calor del enlace |

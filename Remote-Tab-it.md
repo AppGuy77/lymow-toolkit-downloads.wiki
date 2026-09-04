@@ -10,13 +10,7 @@ Guarda attraverso la telecamera del robot e guidalo tu stesso.
 
 ## Telecamera dal vivo e guida 🧰
 
-Guarda la telecamera dal vivo e guida con un joystick sullo schermo. Le **frecce si sbloccano solo quando
-la telecamera è davvero attiva**, così vedi sempre dove lo stai mandando. Ruota il telefono —
-oppure clicca il pulsante **⛶** sull'immagine da computer — per una vista a schermo intero con una
-mini-mappa della posizione. Sul telefono è il **vero schermo intero** del telefono (le barre del browser
-scompaiono; l'iPhone potrebbe chiedere un tocco). Se il telefono esce dallo schermo intero — tastiera, notifica, uno
-scorrimento accidentale — un pulsante **⛶** centrato sull'immagine ti riporta subito dentro. Premendo
-**✕ Esci** resti fuori finché non ruoti di nuovo o tocchi **⛶** tu stesso.
+Guarda la telecamera in diretta e guida con un joystick sullo schermo. Le **frecce si sbloccano solo quando la telecamera è davvero in diretta**, così vedi sempre dove lo stai mandando. *(v1.55)* **Niente immagine, niente guida:** il robot può essere guidato solo finché arriva un'immagine in diretta – la stessa regola che le lame hanno sempre avuto – ed è applicata sul server, non solo nel browser. Un'immagine bloccata disattiva il joystick in pochi secondi, ferma le lame ed esce dal telecomando. Ruota il telefono – o clicca sul pulsante **⛶** sull'immagine da un computer – per una vista a schermo intero con una mini-mappa di posizione. Sui telefoni è lo **schermo intero vero** del telefono (le barre del browser scompaiono; l'iPhone può chiedere un tocco). Se il telefono esce dallo schermo intero – tastiera, notifica, uno scorrimento accidentale – un pulsante **⛶** centrato sull'immagine ti riporta subito dentro. **✕ Esci** resta fuori finché non ruoti di nuovo o tocchi **⛶** tu stesso.
 
 La **velocità di guida** si regola direttamente lì, nella scheda Controllo remoto.
 
@@ -34,9 +28,8 @@ La telecamera trasmette sia quando il robot è sul **Wi-Fi** di casa sia quando 
   al Wi-Fi nel momento in cui il robot è di nuovo raggiungibile lì.
 - Lo stato **ti dice sempre su quale dei due sei**, così sai quando stai consumando
   dati cellulare.
-- Un controllo **Collegamento telecamera** (**Auto / Wi-Fi / 4G**) ti permette di forzarlo. Lascialo su **Auto**,
-  oppure scegli **4G** se il tuo robot funziona sempre e solo in rete cellulare. È presente su entrambe le viste della telecamera e a
-  schermo intero.
+- Un controllo **Collegamento telecamera** (**Auto / Wi-Fi / 4G**) permette di forzarlo. Lascialo su **Auto**, o scegli **4G** se il tuo robot funziona solo in cellulare. È in entrambe le viste telecamera e a schermo intero. *(v1.55)* La tua scelta è salvata sul server, così ogni browser e telefono si apre sull'ultima modalità scelta.
+- *(v1.55)* **La telecamera si riconnette da sola** dopo un'immagine persa o bloccata, in ogni modalità di collegamento: riprova **ogni 5 secondi** – in solo Wi-Fi non appena il segnale Wi-Fi del robot è di almeno **-70 dBm** – e mostra la lettura del segnale in diretta mentre attende. Continua a provare finché la telecamera è aperta.
 
 > ### 📍 Dove installi il Toolkit conta — solo per la telecamera
 > Tutto il resto passa dal cloud, quindi il Toolkit può stare su **qualsiasi computer sempre acceso
@@ -59,8 +52,7 @@ La telecamera trasmette sia quando il robot è sul **Wi-Fi** di casa sia quando 
   robot fuori dalla base.
 - L'avvio in 4G è sorvegliato: se non arriva alcun video, riprova **una volta** in automatico e poi
   ti dice chiaramente che non è riuscito a partire, invece di girare a vuoto per sempre.
-- Un flusso che cade a metà dice **«connessione persa»** invece di sembrare ancora in fase
-  di avvio.
+- Un flusso che cade a metà dice **«connessione persa»** invece di sembrare ancora in avvio, e *(v1.55)* si riconnette da solo ogni 5 secondi.
 
 Altro in **[Risoluzione dei problemi](Troubleshooting-it)**.
 

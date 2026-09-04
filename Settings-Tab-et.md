@@ -32,9 +32,23 @@ Tsooniseaded seotakse tsooni järgi, seega peavad niidukid olema samal kaardil.
 
 Suur asi ja põhjus, miks paljud Toolkiti üldse paigaldavad. See jälgib taustal niiduki olekut *ja* selle veakoode ning sekkub automaatselt — kustutab rikkeid, paneb halva GPS-i korral pausile, jätkab, kui olukord taastub. See ei muuda kunagi seda, mida niiduk *tuvastab*; see otsustab, mis edasi juhtub.
 
-*(v1.46)* **Igal rikkel on oma lüliti ja oma taaskäivituskatsete arv**, rühmitatuna masina selle osa järgi, kust rike pärineb. Ava kategooria, et näha, mida iga rike tähendab, ja vali, mida Toolkit selle puhul teeb. **Välja** lülitatud riket ei eirata — niiduk peatub ikka ja sind teavitatakse ikka; lihtsalt seda ei taaskäivitata sinu eest.
+*(v1.55)* Kaks **sõltumatut** süsteemi, igaühel oma lüliti:
 
-**Mõned rikked vajavad alati sind** — üles tõstetud, kaldu, ohtlik langus, piiridest väljas. Toolkit ei saada niidukile midagi, kuni selline rike on aktiivne.
+- **Turva-automaatpaus** — peatab niiduki, kui sõidu ajal ilmneb viga või takistus. Selle
+  lüliti juhib ainult neid kahte reeglit.
+- **Vigade automaatne kustutamine ja jätkamine** — kustutab vea, ootab, jätkab, kinnitab, et niiduk töötab,
+  ja kordab kuni **Katsete** arv korda. **Iga viga, millest niiduk saab teatada, taaskäivitatakse, kui sa seda
+  vigade loendis ei välista**; loend näitab neid kõiki, rühmitatuna masina osa järgi, kust need
+  tulevad. Rida võib kanda oma katsete arvu globaalse asemel. **Välja** lülitatud viga
+  ei jäeta tähelepanuta — niiduk peatub ikka ja sind hoiatatakse ikka; seda lihtsalt ei
+  taaskäivitata sinu eest.
+
+Ühe süsteemi väljalülitamine ei keela kunagi teist. Säte, mis vajab teist lülitit, on halliks
+muudetud, kuni see lüliti on sees — alati samal ekraanil — ja muidu keeldub tööriistakomplekt seda
+sisse lülitamast.
+
+**Mõned vead vajavad alati sind** — tõstetud, kaldu, ohtlik langus, piiridest väljas. Need on loetletud
+**Turvakriitiliste** all, lukustatuna: tööriistakomplekt ei saada niidukile mitte midagi, kuni üks neist on aktiivne.
 
 See toimib ainult siis, kui Toolkit töötab, ja just seepärast on pidevalt töötav teenus oluline.
 
@@ -128,7 +142,11 @@ Mitu päeva enne, kui tsoon muutub oranžiks, ja mitu enne, kui punaseks. Kirjel
 
 ## 🛰 RTK täpsus ja ühenduse piirid 🧰
 
-Kui täpne peab GPS-fikseering olema, enne kui Toolkit niiduki pausile paneb, ja mida teeb katkenud raadioühendus — mõlemad seatavad **tsooni või koridori kaupa**, mitte ainult üldiselt, pluss igaühe jaoks „laadimisjaama lähedal vahelejätmise“ vahemaa. Need juhtelemendid asuvad kaardi **Täpsuse soojuskaardi (🛰)** ja **Ühenduse soojuskaardi (📡)** seadetes, kus saad tsoone näha ja valida.
+Kui täpne peab GPS-fiks olema, enne kui tööriistakomplekt niiduki peatab, ja mida katkenud raadioside
+teeb — mõlemat saab seadistada **tsooni või kanali kaupa**, mitte ainult globaalselt, lisaks igaühe jaoks
+"jäta dokijaama lähedal vahele" kaugus. Need juhtelemendid asuvad kaardi **Täpsuskaardi (🛰)** ja **Ühenduskaardi (📡)**
+seadetes, kus näed ja saad valida tsoone. *(v1.55)* Iga valvur töötab oma lülitiga — see
+ei vaja enam Hoiatuste ja vigade pealülitit.
 
 👉 **[RTK ja ühenduse soojuskaardid](RTK-and-Link-Heat-Maps-et)**
 

@@ -10,13 +10,7 @@ Se gennem plæneklipperens kamera, og kør den selv.
 
 ## Livekamera og kørsel 🧰
 
-Se livekameraet, og kør med et joystick på skærmen. **Pilene låses først op, når kameraet
-faktisk er live**, så du altid kan se, hvor du sender den hen. Drej din telefon — eller klik på
-knappen **⛶** på billedet på en computer — for en visning i fuld skærm med et lille positionskort.
-På telefoner er det telefonens **ægte fulde skærm** (browserens bjælker forsvinder; iPhone
-beder måske om ét tryk). Hvis telefonen forlader fuld skærm — tastatur, notifikation, et
-tilfældigt swipe — bringer en centreret **⛶**-knap på billedet dig direkte tilbage. Trykker du på
-**✕ Afslut**, forbliver den ude, indtil du drejer igen eller selv trykker på **⛶**.
+Se det live kamerabillede, og kør med et joystick på skærmen. **Pilene låses først op, når kameraet faktisk er live**, så du altid kan se, hvor du sender den hen. *(v1.55)* **Intet billede, ingen kørsel:** robotten kan kun styres, mens der kommer et live billede – den samme regel, som knivene altid har haft – og det håndhæves på serveren, ikke kun i browseren. Et frosset billede slår joysticket fra inden for få sekunder, stopper knivene og forlader fjernstyringen. Drej din telefon – eller klik på knappen **⛶** på billedet på en computer – for en fuldskærmsvisning med et positions-minikort. På telefoner er det telefonens **ægte fuldskærm** (browserens bjælker forsvinder; iPhone kan bede om ét tryk). Hvis telefonen forlader fuldskærm – tastatur, notifikation, et utilsigtet swipe – bringer en centreret **⛶**-knap på billedet dig direkte tilbage. **✕ Afslut** bliver ude, indtil du drejer igen eller selv trykker på **⛶**.
 
 **Kørehastigheden** kan justeres direkte i fanen Fjernstyring.
 
@@ -34,9 +28,8 @@ Kameraet streamer, uanset om plæneklipperen er på dit hjemme-**Wi-Fi** eller u
   til Wi-Fi, i det øjeblik plæneklipperen igen kan nås dér.
 - Statussen **fortæller altid, hvilken du er på**, så du ved, hvornår du bruger
   mobildata.
-- Kontrollen **Kameraforbindelse** (**Auto / Wi-Fi / 4G**) lader dig tvinge det. Lad den stå på **Auto**,
-  eller vælg **4G**, hvis din plæneklipper kun nogensinde kører på mobilnettet. Den findes på begge kameravisninger og i
-  fuld skærm.
+- En **Kameraforbindelse**-kontrol (**Auto / Wi-Fi / 4G**) lader dig tvinge den. Lad den stå på **Auto**, eller vælg **4G**, hvis din robot kun kører på mobilnet. Den findes i begge kameravisninger og i fuldskærm. *(v1.55)* Dit valg gemmes på serveren, så alle browsere og telefoner åbner i den sidst valgte tilstand.
+- *(v1.55)* **Kameraet genopretter selv forbindelsen** efter et mistet eller frosset billede, i alle forbindelsestilstande: det prøver **hvert 5. sekund** – ved kun Wi-Fi så snart robottens eget Wi-Fi-signal er mindst **-70 dBm** – og viser den aktuelle signalmåling, mens det venter. Det bliver ved med at prøve, så længe kameraet er åbent.
 
 > ### 📍 Hvor du installerer Toolkittet, har betydning — kun for kameraet
 > Alt andet går gennem skyen, så Toolkittet kan ligge på **enhver computer, der altid er tændt
@@ -59,8 +52,7 @@ Kameraet streamer, uanset om plæneklipperen er på dit hjemme-**Wi-Fi** eller u
   plæneklipperen ude af ladestationen.
 - Opstart over 4G overvåges: kommer der ingen video, prøver det **én gang** til automatisk og
   siger derefter ligeud, at det ikke kunne starte, i stedet for at snurre for evigt.
-- En stream, der falder ud undervejs, siger **„forbindelsen blev afbrudt“** i stedet for at se ud, som om den stadig
-  er ved at starte.
+- Et feed, der falder ud midt i streamen, siger **»forbindelse mistet«** i stedet for at se ud, som om det stadig starter, og *(v1.55)* genopretter selv forbindelsen hvert 5. sekund.
 
 Mere under **[Fejlfinding](Troubleshooting-da)**.
 

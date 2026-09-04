@@ -42,13 +42,23 @@ Lielā funkcija un iemesls, kāpēc daudzi cilvēki instalē Toolkit. Tā fonā 
 sliktas GPS gadījumā, turpina, kad lietas atkopjas. Tā nekad nemaina to, ko pļāvējs *konstatē*; tā izlemj,
 kas notiek tālāk.
 
-*(v1.46)* **Katrai kļūmei ir savs slēdzis un savs restartēšanas mēģinājumu skaits**, sagrupēti pēc tās
-mašīnas daļas, no kuras tā nāk. Atveriet kategoriju, lai redzētu, ko katra kļūme nozīmē, un izvēlieties, ko
-Toolkit ar to dara. **Izslēgta** kļūme netiek ignorēta — pļāvējs joprojām apstājas un jūs joprojām
-tiekat brīdināts; tas vienkārši netiek jūsu vietā restartēts.
+*(v1.55)* Divas **neatkarīgas** sistēmas, katra ar savu slēdzi:
 
-**Dažas kļūmes vienmēr prasa jūs** — pacelts, sasvērts, nedrošs kritums, ārpus robežām. Toolkit nesūta
-pļāvējam pilnīgi neko, kamēr kāda no tām ir aktīva.
+- **Drošības automātiskā pauze** — aptur pļāvēju, kad braukšanas laikā parādās kļūda vai pretestība.
+  Tās slēdzis pārvalda tikai šos divus noteikumus.
+- **Automātiski notīrīt kļūdas un atsākt** — notīra kļūdu, gaida, atsāk, pārliecinās, ka pļāvējs strādā,
+  un atkārto līdz **Mēģinājumu** skaitam reižu. **Katra kļūda, par kuru pļāvējs var ziņot, tiek restartēta, ja vien jūs to
+  neizslēdzat** kļūdu sarakstā, kas rāda tās visas, grupētas pēc mašīnas daļas, no kuras tās
+nāk. Rindai var būt savs mēģinājumu skaits globālā vietā. **Izslēgta** kļūda
+  netiek ignorēta — pļāvējs joprojām apstājas un jūs joprojām saņemat brīdinājumu; tā tikai netiek
+  restartēta jūsu vietā.
+
+Vienas sistēmas izslēgšana nekad neatspējo otru. Iestatījums, kam nepieciešams cits slēdzis, ir pelēks,
+līdz šis slēdzis ir ieslēgts — vienmēr tajā pašā ekrānā — un rīkkopa citādi atsakās to
+ieslēgt.
+
+**Dažām kļūdām vienmēr esat vajadzīgs jūs** — pacelts, sasvērts, nedrošs kritums, ārpus robežām. Tās ir uzskaitītas
+sadaļā **Drošībai kritiskās**, bloķētas: rīkkopa nesūta pļāvējam pilnīgi nekā, kamēr kāda no tām ir aktīva.
 
 Tas darbojas tikai tad, kamēr Toolkit darbojas, tieši tāpēc pastāvīgi ieslēgtais pakalpojums ir svarīgs.
 
@@ -181,10 +191,11 @@ Cik dienas, pirms zona kļūst oranža, un cik, pirms tā kļūst sarkana. Aprak
 
 ## 🛰 RTK precizitāte un savienojuma ierobežojumi 🧰
 
-Cik precīzai jābūt GPS pozīcijai, pirms Toolkit pauzē pļāvēju, un ko dara pārtrūcis radiosavienojums —
-abus var iestatīt **katrai zonai vai kanālam**, ne tikai globāli, plus katram “izlaist stacijas tuvumā”
-attālums. Šīs vadīklas atrodas kartes **Precizitātes karte (🛰)** un **Savienojuma karte (📡)**
-iestatījumos, kur varat redzēt un atlasīt zonas.
+Cik precīzs jābūt GPS fiksam, pirms rīkkopa aptur pļāvēju, un ko dara pārtrūkusi radio
+saite — abus var iestatīt **katrai zonai vai kanālam**, ne tikai globāli, plus katram "izlaist pie dokstacijas"
+attālumu. Šīs vadīklas atrodas kartes **Precizitātes kartes (🛰)** un **Saites kartes (📡)**
+iestatījumos, kur varat redzēt un atlasīt zonas. *(v1.55)* Katrs sargs darbojas ar savu slēdzi — tam
+vairs nav nepieciešams ieslēgts Brīdinājumu un kļūdu galvenais slēdzis.
 
 👉 **[RTK un savienojuma karstuma kartes](RTK-and-Link-Heat-Maps-lv)**
 
