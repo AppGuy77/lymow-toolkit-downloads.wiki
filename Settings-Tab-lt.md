@@ -87,6 +87,29 @@ Prisijunkite iš **bet kurio regiono** — JAV, Europos, Sidnėjaus, Honkongo �
 regionui ar paskyrai pakeisti. Jei jūsų vejapjovė nepasirodo sąraše,
 priežastis beveik visada yra regionas. Žr. **[Pirmasis paleidimas ir prisijungimas](First-Run-and-Sign-In-lt)**.
 
+## 📶 Kamera — signalo lygiai 🧰
+
+*(v1.56)* Kada tiesioginė kamera prisijungia iš naujo ir kada **Auto** persijungia tarp Wi-Fi ir
+4G, iki šiol buvo fiksuoti skaičiai Toolkit viduje. Dabar juos nustatote patys, **kiekvienai
+vejapjovei**, ir jie išsaugomi pačiame Toolkit — tad kiekviena naršyklė ir telefonas, iš kurio
+prisijungiate, naudoja tuos pačius lygius, o atnaujinimas juos išlaiko. Numatytosios reikšmės yra
+būtent tai, ką Toolkit darė iki šių valdiklių, tad niekas nesikeičia, kol nepajudinsite slankiklio.
+
+| Valdiklis | Numatytoji | Ką jis daro |
+|---|---|---|
+| **Tik Wi-Fi — prisijungti iš naujo, kai Wi-Fi signalas bent** | -70 dBm | Praradus vaizdą tik Wi-Fi režimu, Toolkit laukia, kol vejapjovė jūsų tinkle du kartus iš eilės atsakys tokiu ar geresniu signalu, ir tada prisijungia iš naujo pati. Sumažinkite jį (link -95 dBm), jei jūsų vejapjovė dalyje kiemo dirba su silpnu signalu ir kamera ten niekada negrįžo. |
+| **Prieš kiekvieną 4G bandymą laukti minimalaus 4G signalo** | Išjungta | Išjungta: prarastas 4G vaizdas bandomas iš naujo kas 5 sekundes, koks bebūtų signalas. Įjungta: kiekvienas bandymas pirmiausia laukia, kol vejapjovės 4G signalas pasieks tada pasirodantį slankiklį (numatytasis -90 dBm). Vejapjovė, kuri nepraneša 4G reikšmės, vis tiek bando laiku. |
+| **Auto — palikti Wi-Fi dėl 4G pagal** | Prarasti kadrai, 5 per sekundę | Kas priverčia Auto atsisakyti Wi-Fi vaizdo. **Prarasti kadrai** vertina patį vaizdą: dvi sekundės iš eilės, per kurias prarandama daugiau kadrų nei slankiklio skaičius, palyginti su įprastu dažniu (vaizdas eina maždaug 10 kadrų per sekundę, tad 5 yra pusė), perjungia į 4G. **Wi-Fi signalas (dBm)** vertina vejapjovės praneštą signalą: trys rodmenys iš eilės slankiklio lygyje ar žemiau perjungia, o signalas, kuris jau toks žemas atidarant kamerą, iškart pereina į 4G. Vaizdas žemiau 3 kadrų per sekundę visada yra priežastis persijungti. |
+| **Auto — grįžti į Wi-Fi, kai Wi-Fi signalas bent** | -70 dBm | Kol Auto veikia per 4G, jis tikrina kas 8 sekundes; du patikrinimai iš eilės su tokiu ar geresniu signalu grąžina vaizdą į Wi-Fi ir nustoja naudoti mobiliuosius duomenis. Visada laikomas bent 5 dBm virš palikimo lygio, kad Auto negalėtų šokinėti pirmyn atgal — pajudinkite vieną slankiklį ir kitas seka, o Toolkit apie tai praneša. |
+
+**Šiuo metu** rodo dabartinius vejapjovės Wi-Fi ir 4G rodmenis (o kol veikia Auto Wi-Fi vaizdas —
+ir jo kadrų dažnį bei prarastus kadrus), tad lygį nustatote matydami tikrą skaičių. **Atkurti
+numatytuosius** grąžina tą vejapjovę į aukščiau nurodytus skaičius.
+
+dBm yra signalo stiprumas ir jis neigiamas: **arčiau 0 — stipresnis** — -65 dBm stiprus, -95 dBm
+labai silpnas. Pati tiesioginė kamera ir pasirinkimas Auto / Wi-Fi / 4G yra
+**[Nuotolinio valdymo skirtuke](Remote-Tab-lt)**.
+
 ## 🌙 Važiuoti naktį su šviesomis 🧰
 
 Nustatykite **Nuo/Iki** laiką. Šviesos įsijungia automatiškai — **bet tik kol vejapjovė iš tikrųjų

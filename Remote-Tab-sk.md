@@ -27,7 +27,16 @@ Kamera prenáša obraz, či už je kosačka na vašej domácej **Wi-Fi**, alebo 
 - **Najprv využíva Wi-Fi** (žiadne mobilné dáta) a sama prejde na 4G, pričom sa vráti na Wi-Fi vo chvíli, keď je tam kosačka opäť dostupná.
 - Stav vám **vždy povie, ktoré práve používate**, takže viete, kedy míňate mobilné dáta.
 - Ovládanie **Pripojenie kamery** (**Auto / Wi-Fi / 4G**) umožňuje voľbu vynútiť. Nechajte **Auto**, alebo zvoľte **4G**, ak kosačka beží len na mobilnej sieti. Je v oboch zobrazeniach kamery aj na celej obrazovke. *(v1.55)* Vaša voľba sa ukladá na server, takže každý prehliadač aj telefón sa otvorí v naposledy zvolenom režime.
-- *(v1.55)* **Kamera sa znovu pripojí sama** po stratenom alebo zamrznutom obraze, v každom režime pripojenia: skúša to **každých 5 sekúnd** – v režime iba Wi-Fi hneď, ako je vlastný Wi-Fi signál kosačky aspoň **-70 dBm** – a počas čakania zobrazuje aktuálnu hodnotu signálu. Skúša to tak dlho, kým je kamera otvorená.
+- *(v1.55)* **Kamera sa znovu pripojí sama** po stratenom alebo zamrznutom obraze, v každom režime
+  pripojenia: skúša to **každých 5 sekúnd** – v režime iba Wi-Fi hneď, ako vlastný Wi-Fi signál
+  kosačky dosiahne vašu úroveň Wi-Fi (**-70 dBm**, ak ste ju nezmenili) – a počas čakania zobrazuje
+  aktuálnu hodnotu signálu. Skúša to tak dlho, kým je kamera otvorená.
+- *(v1.56)* **Úrovne signálu si nastavíte sami**, pre každú kosačku, v **Nastavenia → Kamera**: Wi-Fi
+  signál, pri ktorom sa iba Wi-Fi znova pripojí, voliteľný minimálny signál 4G pred každým pokusom
+  4G, pravidlo, podľa ktorého Automaticky opúšťa Wi-Fi v prospech 4G (stratené snímky za sekundu,
+  alebo úroveň Wi-Fi signálu, každé s vlastným posuvníkom), a Wi-Fi signál, pri ktorom sa Automaticky
+  vracia. Živý riadok ukazuje aktuálne hodnoty Wi-Fi a 4G kosačky, takže úroveň volíte podľa
+  skutočného čísla. Pozri **[Nastavenia](Settings-Tab-sk)**.
 
 > ### 📍 Na tom, kde Toolkit nainštalujete, záleží — len pri kamere
 > Všetko ostatné beží cez cloud, takže Toolkit môže bežať na **ľubovoľnom stále zapnutom počítači

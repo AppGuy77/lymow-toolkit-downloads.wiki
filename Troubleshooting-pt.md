@@ -168,15 +168,22 @@ robô» com tudo o que a zona vai realmente usar.
    Quando isto acontece, não há nada de errado com o seu robô nem com o Toolkit: o **4G continua a funcionar** porque
    sai pela nuvem em vez de atravessar a sua própria rede.
 
-2c. **Um sinal Wi-Fi FRACO é um problema diferente.** Se o Toolkit disser *«Sinal WiFi demasiado fraco para
-   vídeo»* com uma leitura igual ou inferior a **-75 dBm**, nenhuma definição do router vai ajudar — o próprio
-   Wi-Fi do robô é demasiado fraco para transportar um fluxo de vídeo do sítio onde está. Aproxime o robô, acrescente
-   um ponto de acesso / repetidor perto do relvado, ou use 4G para a câmara. (A telemetria e os comandos são
-   minúsculos e sobrevivem a uma ligação fraca muito depois de o vídeo parar.)
+2c. **Um sinal Wi-Fi FRACO é um problema diferente.** Se o Toolkit diz *«Sinal Wi-Fi demasiado fraco
+   para vídeo»* com uma leitura 5 dBm ou mais abaixo do seu nível Wi-Fi (**Definições → Câmara**;
+   -75 dBm com o -70 predefinido), nenhuma definição do router vai ajudar — o próprio Wi-Fi do robô é
+   demasiado fraco, de onde está, para transportar um fluxo de vídeo. Aproxime o robô, acrescente um
+   ponto de acesso / repetidor perto do relvado, use 4G para a câmara — ou, se a imagem funciona mesmo
+   com esse sinal no seu jardim, baixe o nível. (A telemetria e os comandos são minúsculos e
+   sobrevivem a uma ligação fraca muito depois de o vídeo parar.)
 3. **Forçar.** O controlo **Ligação da câmara** (Automático / Wi-Fi / 4G) permite-lhe escolher. Se o seu
    robô só funciona por rede móvel, defina **4G**.
-4. **Tenta de novo uma vez por si** em 4G, e depois diz claramente que não conseguiu arrancar em vez de
-   ficar a girar para sempre. Uma emissão que cai a meio diz **«ligação perdida»**.
+4. **Volta a ligar-se sozinha.** *(v1.55)* Uma imagem perdida ou congelada é tentada de novo a cada
+   5 segundos em qualquer modo de ligação — só Wi-Fi espera que o sinal Wi-Fi do robô atinja o seu
+   nível Wi-Fi, só 4G tenta a horas (ou só acima de um nível 4G que definiu) — e a linha de estado
+   mostra a leitura em direto e o nível que espera. *(v1.56)* Esses níveis, e a regra que o Automático
+   usa para deixar o Wi-Fi (fotogramas perdidos ou um nível de sinal Wi-Fi), define-os em
+   **Definições → Câmara**, por robô. Um robô que trabalha a -85 dBm no canto mais distante só
+   precisa de um nível mais baixo.
 5. **Em macOS ou Linux, antes da v1.44.0, a câmara por Wi-Fi nunca funcionou de todo.** Um componente de que
    precisa (ffmpeg) não era instalado, por isso caía silenciosamente para **4G — dados móveis**, em todas as
    sessões. Atualizar corrige-o — e a partir da v1.50.2 o ffmpeg deixou de ser usado: a câmara por Wi-Fi corre num

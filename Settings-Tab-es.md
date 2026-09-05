@@ -78,6 +78,30 @@ Inicia sesión desde **cualquier región** — EE. UU., Europa, Sídney, Hong Ko
 en la cabecera para cambiar de región o de cuenta. Si tu robot no aparece en la lista, la
 región es casi siempre el motivo. Consulta **[Primer arranque e inicio de sesión](First-Run-and-Sign-In-es)**.
 
+## 📶 Cámara — niveles de señal 🧰
+
+*(v1.56)* Cuándo reconecta la cámara en directo, y cuándo **Auto** cambia entre Wi-Fi y 4G, eran
+hasta ahora cifras fijas dentro del Toolkit. Ahora las fijas tú, **por cortacésped**, y se guardan en
+el propio Toolkit — así todos los navegadores y teléfonos desde los que inicies sesión usan los mismos
+niveles, y una actualización los conserva. Los valores predeterminados son exactamente lo que hacía el
+Toolkit antes de existir estos controles, así que nada cambia hasta que muevas un control.
+
+| Control | Predeterminado | Qué hace |
+|---|---|---|
+| **Solo Wi-Fi — reconectar cuando la señal Wi-Fi sea al menos** | -70 dBm | Tras perder la imagen en el modo solo Wi-Fi, el Toolkit espera a que el cortacésped responda en tu red con esta señal o mejor, dos veces seguidas, y entonces reconecta por sí solo. Bájalo (hacia -95 dBm) si tu cortacésped trabaja con señal débil en una parte del jardín y la cámara nunca volvió allí. |
+| **Esperar una señal 4G mínima antes de cada reintento 4G** | Apagado | Apagado: una imagen 4G perdida se reintenta cada 5 segundos sea cual sea la señal. Encendido: cada reintento espera primero a que la señal 4G del cortacésped alcance el control que aparece entonces (predeterminado -90 dBm). Un cortacésped que no informa de ningún valor 4G reintenta igualmente a tiempo. |
+| **Auto — dejar la Wi-Fi por el 4G según** | Fotogramas perdidos, 5 por segundo | Qué hace que Auto abandone la imagen Wi-Fi. **Fotogramas perdidos** juzga la propia imagen: dos segundos seguidos perdiendo más que la cifra del control respecto a su frecuencia normal (la imagen va a unos 10 fotogramas por segundo, así que 5 es la mitad) cambian a 4G. **Señal Wi-Fi (dBm)** juzga la señal que informa el cortacésped: tres lecturas seguidas en o por debajo del control cambian, y una señal ya así de baja al abrir la cámara va directamente a 4G. Una imagen por debajo de 3 fotogramas por segundo siempre es motivo para cambiar. |
+| **Auto — volver a la Wi-Fi cuando la señal Wi-Fi sea al menos** | -70 dBm | Mientras Auto está en 4G comprueba cada 8 segundos; dos comprobaciones seguidas con esta señal o mejor devuelven la imagen a la Wi-Fi y dejan de usar datos móviles. Siempre se mantiene al menos 5 dBm por encima del nivel de salida para que Auto no pueda ir y venir — mueve un control y el otro le sigue, y el Toolkit te lo dice. |
+
+**Ahora mismo** muestra las lecturas Wi-Fi y 4G actuales del cortacésped (y, mientras corre una
+imagen Wi-Fi en Auto, su frecuencia de fotogramas y los perdidos), para que fijes un nivel con la
+cifra real delante. **Restaurar valores predeterminados** devuelve ese cortacésped a las cifras de
+arriba.
+
+dBm es la intensidad de señal y es negativa: **cuanto más cerca de 0, más fuerte** — -65 dBm es
+fuerte, -95 dBm muy débil. La propia cámara en directo, y la elección Auto / Wi-Fi / 4G, están en la
+**[pestaña Remoto](Remote-Tab-es)**.
+
 ## 🌙 Conducir de noche con luces 🧰
 
 Fija una hora **De/A**. Las luces se encienden automáticamente —**pero solo mientras el robot está

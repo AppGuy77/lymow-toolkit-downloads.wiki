@@ -43,8 +43,14 @@ The camera streams whether the mower is on your home **Wi-Fi** or out on **4G/ce
   the last mode you picked.
 - *(v1.55)* **The camera reconnects by itself** after a lost or frozen picture, in every link
   mode: it retries **every 5 seconds** — on Wi-Fi only as soon as the mower's own Wi-Fi signal
-  is at least **-70 dBm** — and shows the live signal reading while it waits. It keeps trying for
-  as long as the camera is open.
+  reaches your Wi-Fi level (**-70 dBm** unless you changed it) — and shows the live signal reading
+  while it waits. It keeps trying for as long as the camera is open.
+- *(v1.56)* **The signal levels are yours to set**, per mower, under **Settings → Camera**: the
+  Wi-Fi signal at which Wi-Fi only reconnects, an optional minimum 4G signal before each 4G retry,
+  the rule Auto uses to leave Wi-Fi for 4G (dropped frames per second, or a Wi-Fi signal level,
+  each with its own slider) and the Wi-Fi signal at which Auto returns. A live line shows the
+  mower's current Wi-Fi and 4G readings, so you pick a level against the real number. See
+  **[Settings](Settings-Tab)**.
 
 > ### 📍 Where you install the toolkit matters — for the camera only
 > Everything else runs through the cloud, so the toolkit can live on **any always-on computer

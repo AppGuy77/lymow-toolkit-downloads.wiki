@@ -29,7 +29,16 @@ La caméra diffuse que la tondeuse soit sur votre **Wi-Fi** domestique ou dehors
 - L'état **vous indique toujours laquelle des deux vous utilisez**, pour que vous sachiez quand vous consommez
   des données cellulaires.
 - Une commande **Lien caméra** (**Auto / Wi-Fi / 4G**) permet de le forcer. Laissez-la sur **Auto**, ou choisissez **4G** si votre tondeuse ne fonctionne qu'en cellulaire. Elle est sur les deux vues caméra et en plein écran. *(v1.55)* Votre choix est enregistré sur le serveur, donc chaque navigateur et téléphone s'ouvre sur le dernier mode choisi.
-- *(v1.55)* **La caméra se reconnecte d'elle-même** après une image perdue ou figée, dans tous les modes de lien : elle réessaie **toutes les 5 secondes** – en Wi-Fi seul dès que le signal Wi-Fi de la tondeuse atteint au moins **-70 dBm** – et affiche la mesure de signal en direct pendant l'attente. Elle continue tant que la caméra est ouverte.
+- *(v1.55)* **La caméra se reconnecte d'elle-même** après une image perdue ou figée, dans tous les
+  modes de lien : elle réessaie **toutes les 5 secondes** – en Wi-Fi seul dès que le signal Wi-Fi de
+  la tondeuse atteint votre niveau Wi-Fi (**-70 dBm** sauf si vous l'avez changé) – et affiche la
+  mesure de signal en direct pendant l'attente. Elle continue tant que la caméra est ouverte.
+- *(v1.56)* **Les niveaux de signal se règlent vous-même**, par tondeuse, dans **Réglages → Caméra** :
+  le signal Wi-Fi auquel Wi-Fi seul se reconnecte, un signal 4G minimal facultatif avant chaque
+  nouvel essai 4G, la règle qu'Auto applique pour quitter le Wi-Fi pour la 4G (images perdues par
+  seconde, ou un niveau de signal Wi-Fi, chacun avec son propre curseur) et le signal Wi-Fi auquel
+  Auto revient. Une ligne en direct affiche les mesures Wi-Fi et 4G actuelles de la tondeuse, pour
+  choisir un niveau d'après le vrai chiffre. Voir **[Réglages](Settings-Tab-fr)**.
 
 > ### 📍 L'endroit où vous installez le Toolkit compte — pour la caméra uniquement
 > Tout le reste passe par le cloud, le Toolkit peut donc vivre sur **n'importe quel ordinateur toujours allumé

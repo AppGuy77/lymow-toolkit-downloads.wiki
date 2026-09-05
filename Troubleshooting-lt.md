@@ -168,15 +168,22 @@ the mower“ su viskuo, ką zona iš tikrųjų naudos.
    Kai taip nutinka, nei su vejapjove, nei su Toolkit nieko blogo: **4G toliau veikia**, nes
    eina per debesį, o ne per jūsų tinklą.
 
-2c. **SILPNAS Wi-Fi signalas yra kita problema.** Jei Toolkit rodo *„WiFi signalas per silpnas vaizdui“*
-   su rodmeniu **-75 dBm** ar mažiau, joks maršrutizatoriaus nustatymas nepadės — pačios vejapjovės
-   Wi-Fi per silpnas, kad iš tos vietos perduotų vaizdo srautą. Pastatykite vejapjovę arčiau, pridėkite
-   prieigos tašką / stiprintuvą prie vejos arba naudokite 4G kamerai. (Telemetrija ir komandos yra
-   mažytės ir per silpną ryšį veikia dar ilgai po to, kai vaizdas nutrūksta.)
+2c. **SILPNAS Wi-Fi signalas yra kita problema.** Jei Toolkit sako *„Wi-Fi signalas per silpnas
+   vaizdui“* su rodmeniu, kuris yra 5 dBm ar daugiau žemiau jūsų Wi-Fi lygio (**Nustatymai →
+   Kamera**; -75 dBm esant numatytajam -70), joks maršrutizatoriaus nustatymas nepadės — pačios
+   vejapjovės Wi-Fi ten, kur ji stovi, yra per silpnas vaizdo srautui. Perkelkite vejapjovę arčiau,
+   pridėkite prieigos tašką / stiprintuvą netoli vejos, kamerai naudokite 4G — arba, jei vaizdas su
+   tokiu signalu jūsų kieme iš tiesų veikia, sumažinkite lygį. (Telemetrija ir komandos yra
+   mažytės ir išgyvena silpną ryšį dar ilgai po to, kai vaizdas sustoja.)
 3. **Priverstinis pasirinkimas.** Valdiklis **Kameros ryšys** (Auto / Wi-Fi / 4G) leidžia pasirinkti. Jei jūsų
    vejapjovė visada veikia tik per mobilųjį ryšį, nustatykite **4G**.
-4. **Per 4G ji vieną kartą pati bando iš naujo**, o tada aiškiai pasako, kad nepavyko paleisti, užuot
-   sukusis be galo. Srautas, nutrūkęs transliacijos metu, praneša **„connection lost“**.
+4. **Ji prisijungia iš naujo pati.** *(v1.55)* Prarastas ar sustingęs vaizdas bandomas iš naujo
+   kas 5 sekundes kiekvienu ryšio režimu — tik Wi-Fi laukia, kol vejapjovės Wi-Fi signalas pasieks
+   jūsų Wi-Fi lygį, tik 4G bando laiku (arba tik virš jūsų nustatyto 4G lygio) — o būsenos eilutė
+   rodo tiesioginį rodmenį ir lygį, kurio laukia. *(v1.56)* Tuos lygius ir taisyklę, pagal kurią
+   Auto palieka Wi-Fi (prarasti kadrai arba Wi-Fi signalo lygis), nustatote patys skiltyje
+   **Nustatymai → Kamera**, kiekvienai vejapjovei. Vejapjovei, kuri tolimiausiame kampe dirba esant
+   -85 dBm, tereikia žemesnio lygio.
 5. **macOS ir Linux sistemose iki v1.44.0 Wi-Fi kamera apskritai neveikė.** Reikalingas komponentas
    (ffmpeg) nebuvo įdiegtas, todėl kiekvieną seansą tyliai persijungdavo į **4G — mobiliuosius duomenis**.
    Atnaujinimas tai pataiso — o nuo v1.50.2 ffmpeg išvis nebenaudojamas: Wi-Fi kamera veikia su

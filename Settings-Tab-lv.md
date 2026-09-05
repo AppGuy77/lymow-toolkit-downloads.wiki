@@ -87,6 +87,29 @@ Pierakstieties no **jebkura reģiona** — ASV, Eiropas, Sidnejas, Honkongas —
 lai mainītu reģionu vai kontu. Ja jūsu pļāvējs neparādās sarakstā, gandrīz vienmēr pie tā ir vainīgs
 reģions. Sk. **[Pirmā palaišana un pierakstīšanās](First-Run-and-Sign-In-lv)**.
 
+## 📶 Kamera — signāla līmeņi 🧰
+
+*(v1.56)* Tas, kad tiešraides kamera atkārtoti savienojas un kad **Auto** pārslēdzas starp Wi-Fi
+un 4G, līdz šim bija fiksēti skaitļi Toolkit iekšienē. Tagad tos iestatāt jūs paši, **katram
+pļāvējam**, un tie tiek saglabāti pašā Toolkit — tāpēc katrs pārlūks un tālrunis, no kura
+pierakstāties, izmanto tos pašus līmeņus, un atjauninājums tos saglabā. Noklusējuma vērtības ir tieši
+tas, ko Toolkit darīja pirms šo vadīklu ieviešanas, tāpēc nekas nemainās, kamēr nepabīdāt slīdni.
+
+| Vadīkla | Noklusējums | Ko tā dara |
+|---|---|---|
+| **Tikai Wi-Fi — atkārtoti savienot, kad Wi-Fi signāls ir vismaz** | -70 dBm | Pēc attēla zuduma režīmā tikai Wi-Fi Toolkit gaida, līdz pļāvējs jūsu tīklā divas reizes pēc kārtas atbild ar šādu signālu vai labāku, un tad pats atkārtoti savienojas. Pazeminiet to (virzienā uz -95 dBm), ja jūsu pļāvējs daļā zālāja strādā ar vāju signālu un kamera tur nekad neatgriezās. |
+| **Pirms katra 4G mēģinājuma gaidīt minimālo 4G signālu** | Izslēgts | Izslēgts: zaudētais 4G attēls tiek mēģināts atkal ik pēc 5 sekundēm neatkarīgi no signāla. Ieslēgts: katrs mēģinājums vispirms gaida, līdz pļāvēja 4G signāls sasniedz slīdni, kas tad parādās (noklusējums -90 dBm). Pļāvējs, kas neziņo 4G vērtību, tik un tā mēģina laikā. |
+| **Auto — pamest Wi-Fi par labu 4G pēc** | Zaudētie kadri, 5 sekundē | Kas liek Auto atteikties no Wi-Fi attēla. **Zaudētie kadri** vērtē pašu attēlu: divas sekundes pēc kārtas, kurās tiek zaudēts vairāk kadru nekā slīdņa skaitlis attiecībā pret parasto ātrumu (attēls darbojas ar aptuveni 10 kadriem sekundē, tāpēc 5 ir puse), pārslēdz uz 4G. **Wi-Fi signāls (dBm)** vērtē pļāvēja ziņoto signālu: trīs nolasījumi pēc kārtas slīdņa līmenī vai zem tā pārslēdz, un signāls, kas jau ir tik zems kameras atvēršanas brīdī, uzreiz pāriet uz 4G. Attēls zem 3 kadriem sekundē vienmēr ir iemesls pārslēgties. |
+| **Auto — atgriezties uz Wi-Fi, kad Wi-Fi signāls ir vismaz** | -70 dBm | Kamēr Auto ir uz 4G, tas pārbauda ik pēc 8 sekundēm; divas pārbaudes pēc kārtas ar šādu signālu vai labāku atgriež attēlu uz Wi-Fi un pārtrauc mobilo datu izmantošanu. Vienmēr tiek turēts vismaz 5 dBm virs pamešanas līmeņa, lai Auto nevarētu lēkāt šurpu turpu — pabīdiet vienu slīdni, un otrs seko, un Toolkit to pasaka. |
+
+**Pašlaik** rāda pļāvēja pašreizējos Wi-Fi un 4G rādījumus (un, kamēr darbojas Auto Wi-Fi attēls,
+tā kadru ātrumu un zaudētos kadrus), lai līmeni iestatītu ar īsto skaitli acu priekšā. **Atjaunot
+noklusējumus** atgriež šo pļāvēju uz augstāk minētajiem skaitļiem.
+
+dBm ir signāla stiprums, un tas ir negatīvs: **tuvāk 0 ir stiprāks** — -65 dBm ir stiprs, -95 dBm
+ļoti vājš. Pati tiešraides kamera un izvēle Auto / Wi-Fi / 4G atrodas
+**[cilnē Tālvadība](Remote-Tab-lv)**.
+
 ## 🌙 Naktī braukt ar gaismām 🧰
 
 Iestatiet laiku **No/Līdz**. Gaismas ieslēdzas automātiski — **bet tikai tad, kamēr pļāvējs

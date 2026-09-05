@@ -168,15 +168,22 @@ el robot» con todo lo que la zona usará realmente.
    Cuando esto ocurre no le pasa nada a tu robot ni al Toolkit: **el 4G sigue funcionando** porque
    sale a través de la nube en lugar de cruzar tu propia red.
 
-2c. **Una señal WiFi DÉBIL es un problema distinto.** Si el Toolkit dice *«Señal WiFi demasiado débil para
-   vídeo»* con una lectura igual o inferior a **-75 dBm**, ningún ajuste del router ayudará — la propia WiFi del robot
-   es demasiado débil para transportar un flujo de vídeo desde donde está. Acerca el robot, añade
-   un punto de acceso / repetidor cerca del césped, o usa el 4G para la cámara. (La telemetría y los comandos son
-   minúsculos y sobreviven a un enlace débil mucho después de que el vídeo se detenga).
+2c. **Una señal Wi-Fi DÉBIL es un problema distinto.** Si el Toolkit dice *«Señal Wi-Fi demasiado
+   débil para vídeo»* con una lectura 5 dBm o más por debajo de tu nivel Wi-Fi (**Ajustes →
+   Cámara**; -75 dBm con el -70 predeterminado), ningún ajuste del router ayudará — la propia Wi-Fi
+   del cortacésped es demasiado débil, desde donde está, para llevar un vídeo. Acerca el cortacésped,
+   añade un punto de acceso / repetidor cerca del césped, usa 4G para la cámara — o, si la imagen
+   realmente funciona con esa señal en tu jardín, baja el nivel. (La telemetría y las órdenes son
+   diminutas y sobreviven a un enlace débil mucho después de que el vídeo se pare.)
 3. **Forzarlo.** El control **Enlace de la cámara** (Auto / WiFi / 4G) te deja elegir. Si tu
    robot solo funciona con datos móviles, pon **4G**.
-4. **Reintenta una vez por sí solo** en 4G, y luego dice claramente que no pudo arrancar en lugar de
-   quedarse girando para siempre. Un vídeo que se corta a mitad de emisión dice **«conexión perdida»**.
+4. **Se reconecta sola.** *(v1.55)* Una imagen perdida o congelada se reintenta cada 5 segundos en
+   cualquier modo de enlace — solo Wi-Fi espera a que la señal Wi-Fi del cortacésped alcance tu nivel
+   Wi-Fi, solo 4G reintenta a tiempo (o solo por encima de un nivel 4G que fijaste) — y la línea de
+   estado muestra la lectura en directo y el nivel que espera. *(v1.56)* Esos niveles, y la regla con
+   la que Auto deja la Wi-Fi (fotogramas perdidos o un nivel de señal Wi-Fi), los fijas tú en
+   **Ajustes → Cámara**, por cortacésped. Un cortacésped que trabaja a -85 dBm en la esquina más
+   lejana solo necesita un nivel más bajo.
 5. **En macOS o Linux, antes de la v1.44.0, la cámara por WiFi nunca funcionó.** Un componente que
    necesita (ffmpeg) no estaba instalado, así que recurría en silencio al **4G — datos móviles**, en todas las
    sesiones. Actualizar lo arregla — y desde la v1.50.2 ffmpeg ya no se usa en absoluto: la cámara por WiFi funciona con

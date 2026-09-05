@@ -28,7 +28,16 @@ Kamera streamuje, ať už je sekačka na vaší domácí **Wi-Fi**, nebo venku n
   na Wi-Fi ve chvíli, kdy je tam sekačka opět dostupná.
 - Stav **vám vždy řekne, na kterém spojení jste**, takže víte, kdy utrácíte mobilní data.
 - Ovládání **Připojení kamery** (**Auto / Wi-Fi / 4G**) umožňuje volbu vynutit. Nechte **Auto**, nebo zvolte **4G**, pokud sekačka běží jen na mobilní síti. Je v obou zobrazeních kamery i na celé obrazovce. *(v1.55)* Vaše volba se ukládá na server, takže každý prohlížeč i telefon se otevře v naposledy zvoleném režimu.
-- *(v1.55)* **Kamera se znovu připojí sama** po ztraceném nebo zamrzlém obrazu, v každém režimu připojení: zkouší to **každých 5 sekund** – v režimu jen Wi-Fi jakmile je vlastní Wi-Fi signál sekačky alespoň **-70 dBm** – a během čekání zobrazuje aktuální hodnotu signálu. Zkouší to tak dlouho, dokud je kamera otevřená.
+- *(v1.55)* **Kamera se znovu připojí sama** po ztraceném nebo zamrzlém obrazu, v každém režimu
+  připojení: zkouší to **každých 5 sekund** – v režimu jen Wi-Fi jakmile vlastní Wi-Fi signál sekačky
+  dosáhne vaší úrovně Wi-Fi (**-70 dBm**, pokud jste ji nezměnili) – a během čekání zobrazuje aktuální
+  hodnotu signálu. Zkouší to tak dlouho, dokud je kamera otevřená.
+- *(v1.56)* **Úrovně signálu si nastavíte sami**, pro každou sekačku, v **Nastavení → Kamera**: Wi-Fi
+  signál, při kterém se jen Wi-Fi znovu připojí, volitelný minimální signál 4G před každým pokusem 4G,
+  pravidlo, podle kterého Auto opouští Wi-Fi ve prospěch 4G (ztracené snímky za sekundu, nebo úroveň
+  Wi-Fi signálu, každé s vlastním posuvníkem), a Wi-Fi signál, při kterém se Auto vrací. Živý řádek
+  ukazuje aktuální hodnoty Wi-Fi a 4G sekačky, takže úroveň volíte podle skutečného čísla. Viz
+  **[Nastavení](Settings-Tab-cs)**.
 
 > ### 📍 Kde Toolkit nainstalujete, záleží — ale jen kvůli kameře
 > Všechno ostatní běží přes cloud, takže Toolkit může být na **libovolném počítači, který je stále

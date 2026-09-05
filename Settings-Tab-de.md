@@ -79,6 +79,29 @@ Melde dich aus **jeder Region** an — USA, Europa, Sydney, Hongkong — und in 
 **Abmelden**, um Region oder Konto zu wechseln. Wenn dein Mäher nicht in der Liste erscheint, liegt es fast immer an
 der Region. Siehe **[Erster Start und Anmeldung](First-Run-and-Sign-In-de)**.
 
+## 📶 Kamera — Signalpegel 🧰
+
+*(v1.56)* Wann die Live-Kamera neu verbindet und wann **Auto** zwischen WLAN und 4G wechselt, waren
+bisher feste Zahlen im Toolkit. Jetzt legst du sie selbst fest, **je Mäher**, und sie werden im
+Toolkit selbst gespeichert — jeder Browser und jedes Telefon, an dem du dich anmeldest, nutzt also
+dieselben Pegel, und ein Update behält sie. Die Standardwerte sind genau das, was das Toolkit getan
+hat, bevor es diese Regler gab, es ändert sich also nichts, bis du einen Regler bewegst.
+
+| Regler | Standard | Was er tut |
+|---|---|---|
+| **Nur WLAN — neu verbinden, wenn das WLAN-Signal mindestens** | -70 dBm | Nach einem Bildverlust im Modus Nur WLAN wartet das Toolkit, bis der Mäher in deinem Netzwerk zweimal hintereinander mit diesem Signal oder besser antwortet, und verbindet dann von selbst neu. Senke ihn (Richtung -95 dBm), wenn dein Mäher in einem Teil des Gartens mit schwachem Signal arbeitet und die Kamera dort nie zurückkam. |
+| **Vor jedem 4G-Versuch auf ein 4G-Mindestsignal warten** | Aus | Aus: ein verlorenes 4G-Bild wird alle 5 Sekunden erneut versucht, egal wie das Signal ist. Ein: jeder Versuch wartet zuerst, bis das 4G-Signal des Mähers den Regler erreicht, der dann erscheint (Standard -90 dBm). Ein Mäher, der keinen 4G-Wert meldet, versucht es trotzdem pünktlich. |
+| **Auto — WLAN zugunsten von 4G verlassen bei** | Verlorene Bilder, 5 pro Sekunde | Was Auto dazu bringt, das WLAN-Bild aufzugeben. **Verlorene Bilder** beurteilt das Bild selbst: zwei Sekunden in Folge, in denen mehr Bilder als der Reglerwert gegenüber der normalen Rate verloren gehen (das Bild läuft mit etwa 10 Bildern pro Sekunde, 5 ist also die Hälfte), wechseln zu 4G. **WLAN-Signal (dBm)** beurteilt das vom Mäher gemeldete Signal: drei Messwerte in Folge auf oder unter dem Regler wechseln, und ein Signal, das beim Öffnen der Kamera schon so niedrig ist, geht direkt auf 4G. Ein Bild unter 3 Bildern pro Sekunde ist immer ein Grund zu wechseln. |
+| **Auto — zurück zu WLAN, wenn das WLAN-Signal mindestens** | -70 dBm | Während Auto auf 4G ist, prüft es alle 8 Sekunden; zwei Prüfungen in Folge mit diesem Signal oder besser holen das Bild zurück auf WLAN und beenden den Mobilfunkdaten-Verbrauch. Bleibt immer mindestens 5 dBm über dem Verlassen-Pegel, damit Auto nicht hin- und herspringen kann — bewegst du einen Regler, folgt der andere, und das Toolkit sagt es dir. |
+
+**Gerade jetzt** zeigt die aktuellen WLAN- und 4G-Werte des Mähers (und, während ein Auto-WLAN-Bild
+läuft, dessen Bildrate und verlorene Bilder), damit du einen Pegel mit der echten Zahl vor Augen
+einstellst. **Standardwerte wiederherstellen** setzt diesen Mäher auf die Zahlen oben zurück.
+
+dBm ist die Signalstärke, und sie ist negativ: **näher an 0 ist stärker** — -65 dBm ist stark,
+-95 dBm sehr schwach. Die Live-Kamera selbst und die Wahl Auto / WLAN / 4G findest du auf der
+**[Fernsteuerung](Remote-Tab-de)**.
+
 ## 🌙 Nachts mit Licht fahren 🧰
 
 Lege eine Zeit **Von/Bis** fest. Das Licht geht automatisch an — **aber nur, während der Mäher innerhalb dieses

@@ -168,15 +168,22 @@ the mower” koos kõigega, mida tsoon tegelikult kasutab.
    Sinu niiduki ega Toolkitiga pole sel juhul midagi valesti: **4G töötab edasi**, sest
    see käib läbi pilve, mitte üle sinu enda võrgu.
 
-2c. **NÕRK Wi-Fi signaal on hoopis teine probleem.** Kui Toolkit ütleb *„Wi-Fi signal too weak for
-   video”* näiduga **-75 dBm** või alla selle, ei aita ükski ruuteri seade — niiduki enda
-   Wi-Fi on seal, kus ta seisab, videovoo edastamiseks liiga nõrk. Vii niiduk lähemale, lisa
-   muru lähedale pääsupunkt / leviala laiendaja või kasuta kaamera jaoks 4G-d. (Telemeetria ja käsud on
-   tillukesed ja elavad nõrga ühenduse üle veel kaua pärast seda, kui video seiskub.)
+2c. **NÕRK Wi-Fi signaal on teine probleem.** Kui Toolkit ütleb *„Wi-Fi signaal on video jaoks
+   liiga nõrk“* näiduga, mis on 5 dBm või rohkem sinu Wi-Fi tasemest allpool (**Seaded → Kaamera**;
+   -75 dBm vaikimisi -70 juures), ei aita ükski ruuteri seade — niiduki enda Wi-Fi on seal, kus ta
+   seisab, videovoo jaoks liiga nõrk. Vii niiduk lähemale, lisa muru lähedale pääsupunkt/võimendi,
+   kasuta kaamera jaoks 4G-d — või langeta taset, kui pilt sinu aias selle signaaliga tegelikult
+   töötab. (Telemeetria ja käsud on tillukesed ja elavad nõrga ühenduse üle kaua pärast video
+   seiskumist.)
 3. **Sundimine.** Juhtelement **Kaamera ühendus** (Auto / Wi-Fi / 4G) laseb sul ise valida. Kui sinu
    niiduk töötab alati ainult mobiilsidel, vali **4G**.
-4. **4G-l proovib ta ise ühe korra uuesti** ja ütleb seejärel selgelt, et käivitamine ei õnnestunud, selle asemel et
-   lõputult keerelda. Poole pealt katkev voog ütleb **„connection lost”**.
+4. **See ühendub ise uuesti.** *(v1.55)* Kadunud või tardunud pilti proovitakse igas režiimis
+   uuesti iga 5 sekundi järel — ainult Wi-Fi ootab, kuni niiduki Wi-Fi signaal saavutab sinu Wi-Fi
+   taseme, ainult 4G proovib uuesti õigel ajal (või ainult üle sinu seatud 4G taseme) — ja olekurida
+   näitab otsenäitu ja taset, mida ta ootab. *(v1.56)* Need tasemed ja reegel, mille järgi
+   Automaatne Wi-Fist lahkub (kadunud kaadrid või Wi-Fi signaalitase), seab sina ise **Seaded →
+   Kaamera** all, niiduki kaupa. Niiduk, mis kaugeimas nurgas -85 dBm juures töötab, vajab lihtsalt
+   madalamat taset.
 5. **macOS-is ja Linuxis ei töötanud Wi-Fi kaamera enne versiooni v1.44.0 üldse.** Vajalik komponent
    (ffmpeg) polnud paigaldatud, seega läks see igal seansil vaikselt üle **4G-le — mobiilsele andmesidele**.
    Uuendamine parandab selle — ja alates versioonist v1.50.2 ei kasutata ffmpegi üldse: Wi-Fi kaamera töötab

@@ -79,6 +79,29 @@ Kirjaudu sisään **miltä tahansa alueelta** — USA, Eurooppa, Sydney, Hongkon
 **Kirjaudu ulos** -painike alueen tai tilin vaihtamiseen. Jos leikkurisi ei näy luettelossa, syy on lähes aina
 alue. Katso **[Ensimmäinen käyttökerta ja kirjautuminen](First-Run-and-Sign-In-fi)**.
 
+## 📶 Kamera — signaalitasot 🧰
+
+*(v1.56)* Se, milloin livekamera yhdistää uudelleen ja milloin **Automaattinen** vaihtaa Wi-Fin ja
+4G:n välillä, olivat tähän asti kiinteitä lukuja Toolkitin sisällä. Nyt asetat ne itse,
+**leikkurikohtaisesti**, ja ne tallennetaan itse Toolkitiin — joten jokainen selain ja puhelin, jolla
+kirjaudut, käyttää samoja tasoja, ja päivitys säilyttää ne. Oletusarvot ovat täsmälleen se, mitä
+Toolkit teki ennen näitä säätimiä, joten mikään ei muutu, ennen kuin siirrät liukusäädintä.
+
+| Säädin | Oletus | Mitä se tekee |
+|---|---|---|
+| **Vain Wi-Fi — yhdistä uudelleen, kun Wi-Fi-signaali on vähintään** | -70 dBm | Kun kuva on kadonnut vain Wi-Fi -tilassa, Toolkit odottaa, että leikkuri vastaa verkossasi tällä signaalilla tai paremmalla kahdesti peräkkäin, ja yhdistää sitten itsestään uudelleen. Laske sitä (kohti -95 dBm), jos leikkurisi toimii heikolla signaalilla osassa pihaa eikä kamera koskaan palannut siellä. |
+| **Odota 4G-vähimmäissignaalia ennen jokaista 4G-yritystä** | Pois | Pois: kadonnutta 4G-kuvaa yritetään uudelleen 5 sekunnin välein signaalista riippumatta. Päällä: jokainen yritys odottaa ensin, että leikkurin 4G-signaali saavuttaa silloin esiin tulevan liukusäätimen (oletus -90 dBm). Leikkuri, joka ei raportoi 4G-lukemaa, yrittää silti ajallaan. |
+| **Automaattinen — vaihda Wi-Fistä 4G:hen, kun** | Pudonneet kuvat, 5 sekunnissa | Mikä saa Automaattisen luopumaan Wi-Fi-kuvasta. **Pudonneet kuvat** arvioi itse kuvaa: kaksi peräkkäistä sekuntia, joina kuvia putoaa enemmän kuin liukusäätimen luku normaaliin nopeuteen verrattuna (kuva kulkee noin 10 kuvaa sekunnissa, joten 5 on puolet), vaihtaa 4G:hen. **Wi-Fi-signaali (dBm)** arvioi leikkurin raportoimaa signaalia: kolme peräkkäistä lukemaa liukusäätimen tasolla tai sen alla vaihtaa, ja jo näin matala signaali kameraa avattaessa menee suoraan 4G:hen. Alle 3 kuvaa sekunnissa on aina syy vaihtaa. |
+| **Automaattinen — palaa Wi-Fiin, kun Wi-Fi-signaali on vähintään** | -70 dBm | Kun Automaattinen on 4G:llä, se tarkistaa 8 sekunnin välein; kaksi peräkkäistä tarkistusta tällä signaalilla tai paremmalla tuo kuvan takaisin Wi-Fiin ja lopettaa mobiilidatan käytön. Pysyy aina vähintään 5 dBm lähtötason yläpuolella, jotta Automaattinen ei voi pomppia edestakaisin — siirrä toista liukusäädintä ja toinen seuraa, ja Toolkit kertoo siitä. |
+
+**Juuri nyt** näyttää leikkurin nykyiset Wi-Fi- ja 4G-lukemat (ja Automaattisen Wi-Fi-kuvan
+ollessa käynnissä sen kuvataajuuden ja pudonneet kuvat), joten asetat tason oikea luku silmiesi
+edessä. **Palauta oletukset** palauttaa sen leikkurin yllä oleviin lukuihin.
+
+dBm on signaalin voimakkuus, ja se on negatiivinen: **lähempänä nollaa on vahvempi** — -65 dBm on
+vahva, -95 dBm hyvin heikko. Itse livekamera ja valinta Automaattinen / Wi-Fi / 4G ovat
+**[Kauko-ohjaus-välilehdellä](Remote-Tab-fi)**.
+
 ## 🌙 Aja pimeällä valot päällä 🧰
 
 Aseta **Mistä/Mihin** -aika. Valot syttyvät automaattisesti — **mutta vain silloin, kun leikkuri oikeasti

@@ -41,10 +41,16 @@ Kamera transliuoja vaizdą tiek tada, kai vejapjovė yra prijungta prie namų **
   arba pasirinkite **4G**, jei jūsų vejapjovė visada veikia tik mobiliuoju tinklu. Jis yra abiejuose kameros rodiniuose ir
   visame ekrane. *(v1.55)* Jūsų pasirinkimas išsaugomas serveryje, todėl kiekviena naršyklė ir telefonas atsidaro
   paskutiniu pasirinktu režimu.
-- *(v1.55)* **Kamera prisijungia iš naujo pati** po prarasto ar sustingusio vaizdo kiekviename ryšio
-  režime: ji bando iš naujo **kas 5 sekundes** — per Wi-Fi tik tada, kai pačios vejapjovės Wi-Fi signalas
-  yra bent **-70 dBm** — ir laukdama rodo tiesioginį signalo rodmenį. Ji bando tol,
-  kol kamera atidaryta.
+- *(v1.55)* **Kamera prisijungia iš naujo pati** po prarasto ar sustingusio vaizdo, kiekvienu ryšio
+  režimu: ji bando **kas 5 sekundes** — tik Wi-Fi režimu vos tik pačios vejapjovės Wi-Fi signalas
+  pasiekia jūsų Wi-Fi lygį (**-70 dBm**, jei jo nekeitėte) — ir laukdama rodo tiesioginį signalo
+  rodmenį. Ji bando tol, kol kamera atidaryta.
+- *(v1.56)* **Signalo lygius nustatote patys**, kiekvienai vejapjovei, skiltyje **Nustatymai →
+  Kamera**: Wi-Fi signalas, kuriam esant tik Wi-Fi prisijungia iš naujo, pasirenkamas minimalus 4G
+  signalas prieš kiekvieną 4G bandymą, taisyklė, pagal kurią Auto palieka Wi-Fi dėl 4G (prarasti
+  kadrai per sekundę arba Wi-Fi signalo lygis, kiekvienas su savo slankikliu), ir Wi-Fi signalas,
+  kuriam esant Auto grįžta. Tiesioginė eilutė rodo dabartinius vejapjovės Wi-Fi ir 4G rodmenis, tad
+  lygį renkatės pagal tikrą skaičių. Žr. **[Nustatymai](Settings-Tab-lt)**.
 
 > ### 📍 Kur įdiegsite Toolkit, svarbu — bet tik kamerai
 > Visa kita veikia per debesį, todėl Toolkit gali būti bet kuriame nuolat įjungtame kompiuteryje

@@ -168,15 +168,22 @@ leikkurilla” kaikkine arvoineen, joita alue oikeasti käyttää.
    Leikkurissasi tai Toolkitissa ei ole mitään vikaa, kun näin käy: **4G toimii edelleen**, koska
    se kulkee pilven kautta eikä oman verkkosi läpi.
 
-2c. **HEIKKO WiFi-signaali on eri ongelma.** Jos Toolkit sanoo *”WiFi-signaali liian heikko
-   videolle”* lukemalla **-75 dBm** tai sen alle, mikään reitittimen asetus ei auta — leikkurin oma
-   WiFi on liian heikko välittämään videokuvaa sieltä, missä se seisoo. Siirrä leikkuri lähemmäs, lisää
-   tukiasema/toistin nurmikon lähelle tai käytä kameralle 4G:tä. (Telemetria ja komennot ovat
-   pieniä ja kestävät heikon yhteyden vielä pitkään videon katkettua.)
+2c. **HEIKKO Wi-Fi-signaali on eri ongelma.** Jos Toolkit sanoo *”Wi-Fi-signaali liian heikko
+   videolle”* lukemalla, joka on 5 dBm tai enemmän Wi-Fi-tasosi alapuolella (**Asetukset → Kamera**;
+   -75 dBm oletuksella -70), mikään reitittimen asetus ei auta — leikkurin oma Wi-Fi on siellä, missä
+   se seisoo, liian heikko kantamaan videovirtaa. Siirrä leikkuri lähemmäs, lisää tukiasema/toistin
+   nurmikon lähelle, käytä kameraan 4G:tä — tai laske tasoa, jos kuva oikeasti toimii sillä
+   signaalilla pihallasi. (Telemetria ja komennot ovat pieniä ja selviävät heikosta yhteydestä kauan
+   sen jälkeen, kun video pysähtyy.)
 3. **Pakottaminen.** **Kamerayhteys**-säätimellä (Automaattinen / WiFi / 4G) voit valita. Jos
    leikkurisi toimii aina vain mobiiliverkossa, aseta **4G**.
-4. **Se yrittää itse kerran uudelleen** 4G:llä ja sanoo sitten suoraan, ettei se käynnistynyt, sen sijaan
-   että pyörisi loputtomiin. Kesken lähetyksen katkeava kuva ilmoittaa **”yhteys katkesi”**.
+4. **Se yhdistää uudelleen itsestään.** *(v1.55)* Kadonnutta tai jähmettynyttä kuvaa yritetään
+   uudelleen 5 sekunnin välein jokaisessa yhteystilassa — vain Wi-Fi odottaa, kunnes leikkurin
+   Wi-Fi-signaali saavuttaa Wi-Fi-tasosi, vain 4G yrittää uudelleen ajallaan (tai vain asettamasi
+   4G-tason yläpuolella) — ja tilarivi näyttää lukeman ja tason, jota se odottaa. *(v1.56)* Nämä tasot
+   ja säännön, jolla Automaattinen jättää Wi-Fin (pudonneet kuvat tai Wi-Fi-signaalitaso), asetat
+   itse kohdassa **Asetukset → Kamera**, leikkurikohtaisesti. Leikkuri, joka toimii -85 dBm:ssä
+   kauimmaisessa nurkassa, tarvitsee vain matalamman tason.
 5. **macOS:ssä tai Linuxissa WiFi-kamera ei toiminut ennen versiota v1.44.0 lainkaan.** Sen tarvitsemaa
    komponenttia (ffmpeg) ei ollut asennettu, joten se turvautui hiljaa **4G:hen — mobiilidataan** jokaisessa
    istunnossa. Päivitys korjaa sen — ja versiosta v1.50.2 alkaen ffmpegiä ei käytetä lainkaan: WiFi-kamera toimii

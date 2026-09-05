@@ -29,7 +29,17 @@ Die Kamera streamt, egal ob der Mäher in deinem **WiFi** zu Hause ist oder drau
 - Der Status **sagt dir immer, auf welcher Verbindung du bist**, damit du weißt, wann du
   Mobilfunkdaten verbrauchst.
 - Mit der Steuerung **Kameraverbindung** (**Auto / WLAN / 4G**) kannst du sie erzwingen. Lass sie auf **Auto** oder wähle **4G**, wenn dein Mäher ausschließlich über Mobilfunk läuft. Sie ist in beiden Kameraansichten und im Vollbild vorhanden. *(v1.55)* Deine Wahl wird auf dem Server gespeichert, sodass jeder Browser und jedes Telefon mit dem zuletzt gewählten Modus öffnet.
-- *(v1.55)* **Die Kamera verbindet sich von selbst neu**, nachdem das Bild verloren ging oder eingefroren ist, in jedem Verbindungsmodus: Sie versucht es **alle 5 Sekunden** – bei „Nur WLAN“, sobald das eigene WLAN-Signal des Mähers mindestens **-70 dBm** beträgt – und zeigt während des Wartens den aktuellen Signalwert an. Sie versucht es so lange, wie die Kamera geöffnet ist.
+- *(v1.55)* **Die Kamera verbindet sich von selbst neu**, nachdem das Bild verloren ging oder
+  eingefroren ist, in jedem Verbindungsmodus: Sie versucht es **alle 5 Sekunden** – bei „Nur WLAN“,
+  sobald das eigene WLAN-Signal des Mähers deinen WLAN-Pegel erreicht (**-70 dBm**, sofern du ihn nicht
+  geändert hast) – und zeigt während des Wartens den aktuellen Signalwert an. Sie versucht es so
+  lange, wie die Kamera geöffnet ist.
+- *(v1.56)* **Die Signalpegel legst du selbst fest**, je Mäher, unter **Einstellungen → Kamera**:
+  das WLAN-Signal, bei dem „Nur WLAN“ neu verbindet, ein optionales 4G-Mindestsignal vor jedem
+  4G-Versuch, die Regel, nach der Auto WLAN zugunsten von 4G verlässt (verlorene Bilder pro Sekunde
+  oder ein WLAN-Signalpegel, jeweils mit eigenem Regler), und das WLAN-Signal, bei dem Auto zurückkehrt.
+  Eine Live-Zeile zeigt die aktuellen WLAN- und 4G-Werte des Mähers, damit du den Pegel anhand der
+  echten Zahl wählst. Siehe **[Einstellungen](Settings-Tab-de)**.
 
 > ### 📍 Wo du das Toolkit installierst, ist wichtig — aber nur für die Kamera
 > Alles andere läuft über die Cloud, das Toolkit kann also auf **jedem dauerhaft laufenden Computer

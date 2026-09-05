@@ -78,6 +78,30 @@ Connectez-vous depuis **n'importe quelle région** — États-Unis, Europe, Sydn
 dans l'en-tête permet de changer de région ou de compte. Si votre tondeuse n'apparaît pas dans la liste, la
 région en est presque toujours la cause. Voir **[Premier démarrage et connexion](First-Run-and-Sign-In-fr)**.
 
+## 📶 Caméra — niveaux de signal 🧰
+
+*(v1.56)* Le moment où la caméra en direct se reconnecte, et celui où **Auto** bascule entre Wi-Fi
+et 4G, étaient jusqu'ici des chiffres fixes dans le Toolkit. Ils se règlent désormais vous-même,
+**par tondeuse**, et sont enregistrés sur le Toolkit lui-même — chaque navigateur et téléphone avec
+lequel vous vous connectez utilise donc les mêmes niveaux, et une mise à jour les conserve. Les
+valeurs par défaut sont exactement ce que faisait le Toolkit avant ces réglages : rien ne change
+tant que vous ne bougez pas un curseur.
+
+| Réglage | Par défaut | Ce qu'il fait |
+|---|---|---|
+| **Wi-Fi seul — reconnecter quand le signal Wi-Fi est d'au moins** | -70 dBm | Après une image perdue en mode Wi-Fi seul, le Toolkit attend que la tondeuse réponde sur votre réseau à ce signal ou mieux, deux fois de suite, puis se reconnecte tout seul. Baissez-le (vers -95 dBm) si votre tondeuse travaille avec un signal faible dans une partie du jardin et que la caméra n'y est jamais revenue. |
+| **Attendre un signal 4G minimal avant chaque nouvel essai 4G** | Désactivé | Désactivé : une image 4G perdue est réessayée toutes les 5 secondes quel que soit le signal. Activé : chaque essai attend d'abord que le signal 4G de la tondeuse atteigne le curseur qui apparaît alors (-90 dBm par défaut). Une tondeuse qui ne signale aucune valeur 4G réessaie quand même à l'heure. |
+| **Auto — quitter le Wi-Fi pour la 4G sur** | Images perdues, 5 par seconde | Ce qui pousse Auto à abandonner l'image Wi-Fi. **Images perdues** juge l'image elle-même : deux secondes de suite à perdre plus que le nombre du curseur par rapport à sa cadence normale (l'image tourne à environ 10 images par seconde, 5 en est donc la moitié) font passer en 4G. **Signal Wi-Fi (dBm)** juge le signal rapporté par la tondeuse : trois mesures de suite au niveau du curseur ou en dessous font basculer, et un signal déjà aussi bas à l'ouverture de la caméra va directement en 4G. Une image sous 3 images par seconde est toujours une raison de basculer. |
+| **Auto — revenir au Wi-Fi quand le signal Wi-Fi est d'au moins** | -70 dBm | Pendant qu'Auto est en 4G, il vérifie toutes les 8 secondes ; deux vérifications de suite à ce signal ou mieux ramènent l'image sur le Wi-Fi et arrêtent la consommation de données cellulaires. Toujours maintenu au moins 5 dBm au-dessus du niveau de départ pour qu'Auto ne puisse pas basculer sans arrêt — déplacez un curseur et l'autre suit, et le Toolkit vous le dit. |
+
+**En ce moment** affiche les mesures Wi-Fi et 4G actuelles de la tondeuse (et, pendant qu'une image
+Wi-Fi Auto tourne, sa cadence et ses images perdues), pour régler un niveau avec le vrai chiffre sous
+les yeux. **Restaurer les valeurs par défaut** ramène cette tondeuse aux chiffres ci-dessus.
+
+Le dBm est la force du signal, et il est négatif : **plus proche de 0 = plus fort** — -65 dBm est
+fort, -95 dBm très faible. La caméra en direct elle-même, et le choix Auto / Wi-Fi / 4G, sont sur
+l'**[onglet Télécommande](Remote-Tab-fr)**.
+
 ## 🌙 Rouler de nuit avec les feux 🧰
 
 Définissez une plage **De/À**. Les feux s'allument automatiquement — **mais uniquement pendant que la tondeuse

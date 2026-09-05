@@ -117,9 +117,22 @@ Prima della v1.50.3, avviare un taglio poteva cancellare in silenzio parte delle
 
    Quando succede, non c'è nulla che non va nel tuo robot o nel Toolkit: **il 4G continua a funzionare** perché passa dal cloud invece che dalla tua rete.
 
-2c. **Un segnale Wi-Fi DEBOLE è un problema diverso.** Se il Toolkit dice *«Segnale Wi-Fi troppo debole per il video»* con un valore pari o inferiore a **-75 dBm**, nessuna impostazione del router può aiutare — il Wi-Fi del robot è troppo debole per trasportare un flusso video da dove si trova. Avvicina il robot, aggiungi un access point / ripetitore vicino al prato, oppure usa il 4G per la telecamera. (Telemetria e comandi sono minuscoli e sopravvivono a un collegamento debole ben oltre il punto in cui il video si ferma.)
+2c. **Un segnale Wi-Fi DEBOLE è un problema diverso.** Se il Toolkit dice *«Segnale Wi-Fi troppo
+   debole per il video»* con un valore di 5 dBm o più sotto il tuo livello Wi-Fi (**Impostazioni →
+   Telecamera**; -75 dBm con il -70 predefinito), nessuna impostazione del router può aiutare — il
+   Wi-Fi del robot è troppo debole, da dove si trova, per trasportare un flusso video. Avvicina il
+   robot, aggiungi un access point / ripetitore vicino al prato, usa il 4G per la telecamera — oppure,
+   se l'immagine funziona davvero a quel segnale nel tuo giardino, abbassa il livello. (Telemetria e
+   comandi sono minuscoli e sopravvivono a un collegamento debole ben oltre il punto in cui il video
+   si ferma.)
 3. **Forzarlo.** Il controllo **Collegamento telecamera** (Auto / Wi-Fi / 4G) ti lascia scegliere. Se il tuo robot va solo in cellulare, imposta **4G**.
-4. **Riprova una volta da solo** sul 4G, poi dice chiaramente che non è riuscito a partire invece di girare all'infinito. Un flusso che si interrompe a metà dice **«connessione persa»**.
+4. **Si riconnette da sola.** *(v1.55)* Un'immagine persa o bloccata viene ritentata ogni 5 secondi
+   in ogni modalità di collegamento — solo Wi-Fi aspetta che il segnale Wi-Fi del robot raggiunga il
+   tuo livello Wi-Fi, solo 4G riprova puntualmente (o solo sopra un livello 4G che hai impostato) — e
+   la riga di stato mostra la lettura in diretta e il livello che sta aspettando. *(v1.56)* Quei
+   livelli, e la regola con cui Auto lascia il Wi-Fi (fotogrammi persi o un livello di segnale
+   Wi-Fi), li imposti tu in **Impostazioni → Telecamera**, per robot. Un robot che lavora a -85 dBm
+   nell'angolo più lontano ha solo bisogno di un livello più basso.
 5. **Su macOS o Linux, prima della v1.44.0, la telecamera Wi-Fi non ha mai funzionato.** Un componente necessario (ffmpeg) non veniva installato, quindi ripiegava in silenzio sul **4G — dati cellulare**, a ogni sessione. Aggiornare risolve il problema — e dalla v1.50.2 ffmpeg non viene più usato affatto: la telecamera Wi-Fi funziona con un assistente molto più piccolo (go2rtc) che l'installer configura per te, avvisandoti se non ci riesce.
 6. **Su macOS, installa con `sudo`.** Senza, il Toolkit gira come normale app in background, e macOS impedisce a queste di raggiungere i dispositivi sulla tua rete — la telecamera fallisce con **«No route to host»** anche se il robot è raggiungibile. Vedi **[Installazione su macOS](Install-macOS-it)**.
 

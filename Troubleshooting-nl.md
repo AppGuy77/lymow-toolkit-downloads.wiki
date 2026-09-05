@@ -169,14 +169,21 @@ de maaier" met alles wat de zone daadwerkelijk gaat gebruiken.
    dat via de cloud loopt in plaats van over je eigen netwerk.
 
 2c. **Een ZWAK Wi-Fi-signaal is een ander probleem.** Als de Toolkit *"Wi-Fi-signaal te zwak voor
-   video"* meldt met een waarde van **-75 dBm** of lager, helpt geen enkele routerinstelling — de eigen
-   Wi-Fi van de maaier is te zwak om vanaf die plek een videostream te dragen. Zet de maaier dichterbij, plaats
-   een accesspoint/versterker bij het gazon, of gebruik 4G voor de camera. (Telemetrie en opdrachten zijn
-   piepklein en overleven een zwakke verbinding nog lang nadat de video stopt.)
+   video"* meldt met een waarde 5 dBm of meer onder je Wi-Fi-niveau (**Instellingen → Camera**;
+   -75 dBm bij de standaard -70), helpt geen enkele routerinstelling — de eigen wifi van de maaier
+   is te zwak om vanaf de plek waar hij staat een videostream te dragen. Zet de maaier dichterbij,
+   plaats een accesspoint / versterker bij het gazon, gebruik 4G voor de camera — of verlaag het
+   niveau als het beeld bij dat signaal in jouw tuin wél werkt. (Telemetrie en opdrachten zijn
+   klein en overleven een zwakke verbinding nog lang nadat de video stopt.)
 3. **Forceren.** Met de instelling **Cameraverbinding** (Auto / Wi-Fi / 4G) kies je zelf. Als je
    maaier alleen maar op mobiel internet werkt, kies dan **4G**.
-4. **Hij probeert het op 4G zelf één keer opnieuw** en zegt daarna gewoon dat het niet is gelukt in plaats van
-   eindeloos te blijven draaien. Een beeld dat halverwege wegvalt, meldt **"verbinding verbroken"**.
+4. **Hij verbindt zichzelf opnieuw.** *(v1.55)* Een verloren of bevroren beeld wordt in elke
+   verbindingsmodus elke 5 seconden opnieuw geprobeerd — alleen Wi-Fi wacht tot het wifi-signaal van
+   de maaier je Wi-Fi-niveau haalt, alleen 4G probeert het op tijd (of alleen boven een 4G-niveau dat
+   je instelde) — en de statusregel toont de actuele waarde en het niveau waarop hij wacht. *(v1.56)*
+   Die niveaus, en de regel waarmee Auto wifi verlaat (verloren beelden of een wifi-signaalniveau),
+   stel je zelf in onder **Instellingen → Camera**, per maaier. Een maaier die in de verste hoek op
+   -85 dBm werkt, heeft alleen een lager niveau nodig.
 5. **Op macOS of Linux werkte de Wi-Fi-camera vóór v1.44.0 helemaal nooit.** Een onderdeel dat hij
    nodig heeft (ffmpeg) was niet geïnstalleerd, dus viel hij stilletjes terug op **4G — mobiele data**, bij elke
    sessie. Bijwerken lost dit op — en vanaf v1.50.2 wordt ffmpeg helemaal niet meer gebruikt: de Wi-Fi-camera draait op

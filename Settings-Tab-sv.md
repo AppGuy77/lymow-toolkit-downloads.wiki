@@ -78,6 +78,29 @@ Logga in från **vilken region som helst** — USA, Europa, Sydney, Hongkong —
 i sidhuvudet för att byta region eller konto. Om din klippare inte dyker upp i listan är
 regionen nästan alltid orsaken. Se **[Första start och inloggning](First-Run-and-Sign-In-sv)**.
 
+## 📶 Kamera — signalnivåer 🧰
+
+*(v1.56)* När livekameran återansluter, och när **Auto** byter mellan Wi-Fi och 4G, var tills nu
+fasta tal inne i Toolkit. Nu sätter du dem själv, **per klippare**, och de sparas i själva Toolkit —
+så alla webbläsare och telefoner du loggar in från använder samma nivåer, och en uppdatering behåller
+dem. Standardvärdena är precis vad Toolkit gjorde innan de här reglagen fanns, så inget ändras förrän
+du flyttar ett reglage.
+
+| Reglage | Standard | Vad det gör |
+|---|---|---|
+| **Endast Wi-Fi — återanslut när Wi-Fi-signalen är minst** | -70 dBm | Efter en tappad bild i läget endast Wi-Fi väntar Toolkit tills klipparen svarar på ditt nätverk med den här signalen eller bättre två gånger i rad, och återansluter sedan av sig själv. Sänk den (mot -95 dBm) om din klippare jobbar med svag signal i en del av tomten och kameran aldrig kom tillbaka där. |
+| **Vänta på en lägsta 4G-signal före varje 4G-försök** | Av | Av: en tappad 4G-bild försöks igen var 5:e sekund oavsett signal. På: varje försök väntar först tills klipparens 4G-signal når reglaget som då visas (standard -90 dBm). En klippare som inte rapporterar något 4G-värde försöker ändå i tid. |
+| **Auto — lämna Wi-Fi för 4G vid** | Tappade bilder, 5 per sekund | Vad som får Auto att ge upp Wi-Fi-bilden. **Tappade bilder** bedömer själva bilden: två sekunder i rad då fler bilder tappas än reglagets tal, jämfört med den normala hastigheten (bilden går i ungefär 10 bilder per sekund, så 5 är hälften), byter till 4G. **Wi-Fi-signal (dBm)** bedömer signalen klipparen rapporterar: tre avläsningar i rad på eller under reglaget byter, och en signal som redan är så låg när kameran öppnas går direkt till 4G. En bild under 3 bilder per sekund är alltid ett skäl att byta. |
+| **Auto — tillbaka till Wi-Fi när Wi-Fi-signalen är minst** | -70 dBm | Medan Auto är på 4G kollar den var 8:e sekund; två kollar i rad med den här signalen eller bättre tar bilden tillbaka till Wi-Fi och slutar använda mobildata. Hålls alltid minst 5 dBm över lämna-nivån så att Auto inte kan hoppa fram och tillbaka — flyttar du det ena reglaget följer det andra med, och Toolkit säger till. |
+
+**Just nu** visar klipparens aktuella Wi-Fi- och 4G-mätningar (och, medan en Auto-Wi-Fi-bild är
+igång, dess bildfrekvens och tappade bilder), så att du sätter en nivå med det riktiga talet framför
+dig. **Återställ standard** sätter tillbaka den klipparen till talen ovan.
+
+dBm är signalstyrka och den är negativ: **närmare 0 är starkare** — -65 dBm är starkt, -95 dBm
+mycket svagt. Själva livekameran, och valet Auto / Wi-Fi / 4G, finns på
+**[fliken Fjärrkontroll](Remote-Tab-sv)**.
+
 ## 🌙 Kör på natten med belysning 🧰
 
 Ange en **Från/Till**-tid. Belysningen tänds automatiskt — **men bara medan klipparen

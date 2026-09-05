@@ -29,7 +29,16 @@ A câmara transmite quer o robô esteja no **Wi-Fi** de sua casa quer esteja lá
 - O estado **diz-lhe sempre em qual das duas está**, para que saiba quando está a gastar
   dados móveis.
 - Um controlo **Ligação da câmara** (**Auto / Wi-Fi / 4G**) permite forçá-la. Deixe em **Auto**, ou escolha **4G** se o seu robô só funciona por rede móvel. Está em ambas as vistas da câmara e em ecrã inteiro. *(v1.55)* A sua escolha é guardada no servidor, por isso cada navegador e telemóvel abre no último modo escolhido.
-- *(v1.55)* **A câmara volta a ligar-se sozinha** após uma imagem perdida ou congelada, em qualquer modo de ligação: tenta de novo **a cada 5 segundos** – em só Wi-Fi assim que o sinal Wi-Fi do próprio robô for de pelo menos **-70 dBm** – e mostra a leitura do sinal em direto enquanto espera. Continua a tentar enquanto a câmara estiver aberta.
+- *(v1.55)* **A câmara volta a ligar-se sozinha** após uma imagem perdida ou congelada, em qualquer
+  modo de ligação: tenta de novo **a cada 5 segundos** – em só Wi-Fi assim que o sinal Wi-Fi do
+  próprio robô atinge o seu nível Wi-Fi (**-70 dBm** salvo se o alterou) – e mostra a leitura do sinal
+  em direto enquanto espera. Continua a tentar enquanto a câmara estiver aberta.
+- *(v1.56)* **Os níveis de sinal são definidos por si**, por robô, em **Definições → Câmara**: o sinal
+  Wi-Fi ao qual o só Wi-Fi volta a ligar, um sinal 4G mínimo opcional antes de cada tentativa 4G, a
+  regra que o Automático usa para deixar o Wi-Fi pelo 4G (fotogramas perdidos por segundo, ou um nível
+  de sinal Wi-Fi, cada um com o seu próprio controlo) e o sinal Wi-Fi ao qual o Automático regressa.
+  Uma linha em direto mostra as leituras Wi-Fi e 4G atuais do robô, para escolher o nível com o número
+  real à frente. Ver **[Definições](Settings-Tab-pt)**.
 
 > ### 📍 O local onde instala o Toolkit é importante — apenas para a câmara
 > Tudo o resto passa pela nuvem, por isso o Toolkit pode viver em **qualquer computador sempre ligado

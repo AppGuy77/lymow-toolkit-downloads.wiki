@@ -79,6 +79,29 @@ Přihlaste se z **kterékoli oblasti** — USA, Evropa, Sydney, Hongkong — a v
 **Odhlásit se** pro přepnutí oblasti nebo účtu. Pokud se vaše sekačka v seznamu neobjeví, téměř vždy
 je na vině oblast. Viz **[První spuštění a přihlášení](First-Run-and-Sign-In-cs)**.
 
+## 📶 Kamera — úrovně signálu 🧰
+
+*(v1.56)* Kdy se živá kamera znovu připojí a kdy **Auto** přepíná mezi Wi-Fi a 4G, byla dosud
+pevná čísla uvnitř Toolkitu. Teď si je nastavíte sami, **pro každou sekačku**, a ukládají se přímo v
+Toolkitu — takže každý prohlížeč a telefon, ze kterého se přihlásíte, používá stejné úrovně a
+aktualizace je zachová. Výchozí hodnoty jsou přesně to, co Toolkit dělal, než tyto ovládací prvky
+existovaly, takže se nic nezmění, dokud nepohnete posuvníkem.
+
+| Ovládací prvek | Výchozí | Co dělá |
+|---|---|---|
+| **Pouze Wi-Fi — znovu připojit, když je Wi-Fi signál alespoň** | -70 dBm | Po ztrátě obrazu v režimu pouze Wi-Fi Toolkit počká, až sekačka ve vaší síti dvakrát po sobě odpoví s tímto signálem nebo lepším, a pak se sama znovu připojí. Snižte ji (směrem k -95 dBm), pokud vaše sekačka pracuje v části zahrady se slabým signálem a kamera se tam nikdy nevrátila. |
+| **Před každým pokusem 4G počkat na minimální signál 4G** | Vypnuto | Vypnuto: ztracený obraz 4G se zkouší znovu každých 5 sekund bez ohledu na signál. Zapnuto: každý pokus nejprve počká, až signál 4G sekačky dosáhne posuvníku, který se poté zobrazí (výchozí -90 dBm). Sekačka, která nehlásí žádnou hodnotu 4G, přesto zkouší včas. |
+| **Auto — opustit Wi-Fi ve prospěch 4G podle** | Ztracené snímky, 5 za sekundu | Co přiměje Auto vzdát se obrazu přes Wi-Fi. **Ztracené snímky** posuzují samotný obraz: dvě sekundy po sobě, kdy se ztratí víc snímků než číslo na posuvníku oproti běžné frekvenci (obraz běží zhruba 10 snímků za sekundu, takže 5 je polovina), přepnou na 4G. **Wi-Fi signál (dBm)** posuzuje signál hlášený sekačkou: tři čtení po sobě na úrovni posuvníku nebo pod ní přepnou a signál, který je takto nízký už při otevření kamery, jde rovnou na 4G. Obraz pod 3 snímky za sekundu je vždy důvodem k přepnutí. |
+| **Auto — vrátit se na Wi-Fi, když je Wi-Fi signál alespoň** | -70 dBm | Když je Auto na 4G, kontroluje každých 8 sekund; dvě kontroly po sobě s tímto signálem nebo lepším vrátí obraz na Wi-Fi a přestanou používat mobilní data. Vždy se drží alespoň 5 dBm nad úrovní opuštění, aby Auto nemohlo přeskakovat tam a zpět — pohnete jedním posuvníkem a druhý ho následuje, a Toolkit vám to řekne. |
+
+**Právě teď** ukazuje aktuální hodnoty Wi-Fi a 4G sekačky (a během běžícího obrazu Wi-Fi v režimu
+Auto i jeho snímkovou frekvenci a ztracené snímky), takže úroveň nastavujete se skutečným číslem
+před očima. **Obnovit výchozí** vrátí tuto sekačku na čísla výše.
+
+dBm je síla signálu a je záporná: **blíže k 0 je silnější** — -65 dBm je silný, -95 dBm velmi
+slabý. Samotná živá kamera a volba Auto / Wi-Fi / 4G jsou na
+**[kartě Dálkové ovládání](Remote-Tab-cs)**.
+
 ## 🌙 Jízda v noci se světly 🧰
 
 Nastavte čas **Od/Do**. Světla se rozsvítí automaticky — **ale jen když sekačka v tomto okně

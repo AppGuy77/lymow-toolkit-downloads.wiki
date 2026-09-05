@@ -35,6 +35,17 @@ Home Assistant users don't download anything by hand — the
 
 Highlights by version. The **release page for each version** has the full detail.
 
+### v1.56.0 — Camera signal levels you set yourself
+
+**The numbers behind the camera's reconnects are now yours, per mower**, under **Settings →
+Camera**: the Wi-Fi signal at which Wi-Fi only reconnects, an optional minimum 4G signal before each
+4G retry, the rule Auto uses to leave Wi-Fi for 4G — dropped frames per second **or** a Wi-Fi signal
+level, each with its own slider — and the Wi-Fi signal at which Auto returns, kept at least 5 dBm above
+the leave level so it cannot flip. A live line shows the mower's current Wi-Fi and 4G readings, the
+defaults are exactly what the Toolkit did before, and the levels are saved on the Toolkit so every
+browser and phone uses them and an update keeps them. Built for a mower that works at -85 to -90 dBm
+at the far end of the yard, where the old fixed -70 dBm gate never let the camera come back.
+
 ### v1.55.0 — Phone notifications, a camera that comes back, and safety switches that stand alone
 
 **Push notifications on your phone through Home Assistant**: mowing started, each zone finished, mow

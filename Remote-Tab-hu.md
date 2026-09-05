@@ -27,7 +27,16 @@ A kamera akkor is közvetít, ha a fűnyíró az otthoni **Wi-Fi**-n van, és ak
 - **Először a Wi-Fi-t használja** (nincs mobiladat), és magától vált át 4G-re, majd abban a pillanatban visszavált Wi-Fi-re, amint a fűnyíró ott újra elérhető.
 - Az állapot **mindig megmutatja, éppen melyiken van**, így tudja, mikor költ mobiladatot.
 - A **Kamerakapcsolat** vezérlő (**Auto / Wi-Fi / 4G**) lehetővé teszi a kényszerítést. Hagyja **Auto** állásban, vagy válassza a **4G**-t, ha a fűnyíró csak mobilhálózaton működik. Mindkét kameranézetben és teljes képernyőn is ott van. *(v1.55)* A választása a kiszolgálón kerül mentésre, így minden böngésző és telefon az utoljára választott módban nyílik meg.
-- *(v1.55)* **A kamera magától újracsatlakozik** elveszett vagy lefagyott kép után, minden kapcsolati módban: **5 másodpercenként** próbálkozik – csak Wi-Fi módban amint a fűnyíró saját Wi-Fi jele legalább **-70 dBm** –, és várakozás közben mutatja az élő jelértéket. Addig próbálkozik, amíg a kamera nyitva van.
+- *(v1.55)* **A kamera magától újracsatlakozik** elveszett vagy lefagyott kép után, minden
+  kapcsolati módban: **5 másodpercenként** próbálkozik – csak Wi-Fi módban amint a fűnyíró saját
+  Wi-Fi jele eléri az Ön Wi-Fi-szintjét (**-70 dBm**, ha nem módosította) –, és várakozás közben
+  mutatja az élő jelértéket. Addig próbálkozik, amíg a kamera nyitva van.
+- *(v1.56)* **A jelszinteket Ön állítja be**, fűnyírónként, a **Beállítások → Kamera** alatt: a
+  Wi-Fi-jel, amelynél a csak Wi-Fi újracsatlakozik, egy opcionális minimális 4G-jel minden
+  4G-próbálkozás előtt, a szabály, amellyel az Automatikus 4G-re hagyja el a Wi-Fi-t (elveszett
+  képkocka másodpercenként, vagy Wi-Fi-jelszint, mindegyik saját csúszkával), és a Wi-Fi-jel,
+  amelynél az Automatikus visszatér. Egy élő sor mutatja a fűnyíró aktuális Wi-Fi- és 4G-értékeit,
+  így a valós szám alapján választ szintet. Lásd: **[Beállítások](Settings-Tab-hu)**.
 
 > ### 📍 Számít, hová telepíti a Toolkitet – de csak a kamera miatt
 > Minden más a felhőn keresztül működik, így a Toolkit **bármely mindig bekapcsolt, internetkapcsolattal rendelkező

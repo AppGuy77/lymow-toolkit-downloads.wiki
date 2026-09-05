@@ -168,15 +168,23 @@ la tondeuse » avec tout ce que la zone utilisera réellement.
    Quand cela se produit, rien ne cloche sur votre tondeuse ni sur le Toolkit : **la 4G continue de fonctionner** parce
    qu'elle passe par le cloud au lieu de traverser votre propre réseau.
 
-2c. **Un signal Wi-Fi FAIBLE est un problème différent.** Si le Toolkit affiche *« Signal WiFi trop faible pour la
-   vidéo »* avec une mesure inférieure ou égale à **-75 dBm**, aucun réglage du routeur n'y changera rien — le Wi-Fi de la
-   tondeuse elle-même est trop faible pour transporter un flux vidéo depuis l'endroit où elle se trouve. Rapprochez la tondeuse, ajoutez
-   un point d'accès / répéteur près de la pelouse, ou utilisez la 4G pour la caméra. (La télémétrie et les commandes sont
-   minuscules et survivent à une liaison faible bien après l'arrêt de la vidéo.)
+2c. **Un signal Wi-Fi FAIBLE est un autre problème.** Si le Toolkit dit *« Signal Wi-Fi trop faible
+   pour la vidéo »* avec une mesure inférieure de 5 dBm ou plus à votre niveau Wi-Fi (**Réglages →
+   Caméra** ; -75 dBm avec le -70 par défaut), aucun réglage du routeur n'y changera rien — le Wi-Fi
+   de la tondeuse est trop faible, là où elle se trouve, pour porter un flux vidéo. Rapprochez la
+   tondeuse, ajoutez un point d'accès / répéteur près de la pelouse, utilisez la 4G pour la caméra —
+   ou, si l'image fonctionne réellement à ce signal dans votre jardin, baissez le niveau. (La
+   télémétrie et les commandes sont minuscules et survivent à une liaison faible bien après l'arrêt
+   de la vidéo.)
 3. **Forcer le choix.** Le contrôle **Liaison caméra** (Auto / Wi-Fi / 4G) vous laisse choisir. Si votre
    tondeuse ne fonctionne jamais qu'en cellulaire, réglez sur **4G**.
-4. **Il réessaie une fois de lui-même** en 4G, puis dit clairement qu'il n'a pas pu démarrer plutôt que de
-   tourner indéfiniment. Un flux qui se coupe en cours de diffusion affiche **« connexion perdue »**.
+4. **Elle se reconnecte toute seule.** *(v1.55)* Une image perdue ou figée est réessayée toutes les
+   5 secondes dans chaque mode de lien — Wi-Fi seul attend que le signal Wi-Fi de la tondeuse atteigne
+   votre niveau Wi-Fi, 4G seule réessaie à l'heure (ou seulement au-dessus d'un niveau 4G que vous
+   avez réglé) — et la ligne d'état affiche la mesure en direct et le niveau attendu. *(v1.56)* Ces
+   niveaux, et la règle qu'Auto applique pour quitter le Wi-Fi (images perdues ou niveau de signal
+   Wi-Fi), se règlent dans **Réglages → Caméra**, par tondeuse. Une tondeuse qui travaille à -85 dBm
+   dans le coin le plus éloigné a juste besoin d'un niveau plus bas.
 5. **Sur macOS ou Linux, avant la v1.44.0, la caméra Wi-Fi n'a jamais fonctionné du tout.** Un composant dont elle
    a besoin (ffmpeg) n'était pas installé, elle basculait donc en silence sur la **4G — données cellulaires**, à chaque
    session. La mise à jour corrige cela — et à partir de la v1.50.2, ffmpeg n'est plus utilisé du tout : la caméra Wi-Fi s'appuie sur

@@ -168,15 +168,22 @@ the mower“ se vším, co zóna skutečně použije.
    Když se to stane, s vaší sekačkou ani s Toolkitem není nic v nepořádku: **4G funguje dál**, protože
    jde ven přes cloud místo přes vaši vlastní síť.
 
-2c. **SLABÝ signál Wi-Fi je jiný problém.** Pokud Toolkit hlásí *„Wi-Fi signal too weak for
-   video“* s hodnotou **-75 dBm** nebo nižší, žádné nastavení routeru nepomůže — vlastní Wi-Fi
-   sekačky je z místa, kde stojí, příliš slabá na přenos videa. Přesuňte sekačku blíž, přidejte
-   přístupový bod / opakovač poblíž trávníku, nebo použijte pro kameru 4G. (Telemetrie a příkazy jsou
-   drobné a slabé spojení přežijí dlouho poté, co video přestane fungovat.)
+2c. **SLABÝ Wi-Fi signál je jiný problém.** Pokud Toolkit hlásí *„Wi-Fi signál je příliš slabý pro
+   video“* s hodnotou 5 dBm nebo více pod vaší úrovní Wi-Fi (**Nastavení → Kamera**; -75 dBm při
+   výchozích -70), žádné nastavení routeru nepomůže — vlastní Wi-Fi sekačky je tam, kde stojí, příliš
+   slabá na přenos videa. Přesuňte sekačku blíž, přidejte přístupový bod / opakovač poblíž trávníku,
+   použijte pro kameru 4G — nebo úroveň snižte, pokud obraz při tomto signálu na vaší zahradě
+   opravdu funguje. (Telemetrie a příkazy jsou drobné a slabé spojení přežijí dlouho poté, co se
+   video zastaví.)
 3. **Vynucení.** Ovládací prvek **Spojení kamery** (Auto / Wi-Fi / 4G) vám umožní vybrat. Pokud vaše
    sekačka běží vždy jen na mobilní síti, nastavte **4G**.
-4. **Na 4G to jednou samo zopakuje** a poté jasně řekne, že se nepodařilo spustit, místo aby se
-   točilo donekonečna. Přenos, který vypadne uprostřed streamu, hlásí **„spojení ztraceno“**.
+4. **Připojí se znovu sama.** *(v1.55)* Ztracený nebo zamrzlý obraz se zkouší znovu každých
+   5 sekund v každém režimu připojení — jen Wi-Fi čeká, až Wi-Fi signál sekačky dosáhne vaší úrovně
+   Wi-Fi, jen 4G zkouší včas (nebo jen nad úrovní 4G, kterou jste nastavili) — a stavový řádek
+   ukazuje aktuální hodnotu a úroveň, na kterou čeká. *(v1.56)* Tyto úrovně a pravidlo, podle kterého
+   Auto opouští Wi-Fi (ztracené snímky nebo úroveň Wi-Fi signálu), si nastavíte sami v **Nastavení →
+   Kamera**, pro každou sekačku. Sekačka, která v nejvzdálenějším rohu pracuje při -85 dBm,
+   potřebuje jen nižší úroveň.
 5. **Na macOS nebo Linuxu před verzí v1.44.0 Wi-Fi kamera nikdy vůbec nefungovala.** Nebyla nainstalována
    potřebná součást (ffmpeg), takže při každé relaci tiše spadla na **4G — mobilní data**.
    Aktualizace to opravuje — a od v1.50.2 se ffmpeg nepoužívá vůbec: Wi-Fi kamera běží na

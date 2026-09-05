@@ -28,7 +28,16 @@ Kamera lähettää kuvaa riippumatta siitä, onko leikkuri kotisi **WiFi**-verko
   leikkuri on taas sen kautta tavoitettavissa.
 - Tila **kertoo aina, kumpaa käytät**, joten tiedät, milloin kulutat mobiilidataa.
 - **Kamerayhteys**-säädin (**Auto / Wi-Fi / 4G**) antaa pakottaa sen. Jätä se **Auto**-tilaan tai valitse **4G**, jos robottisi toimii vain mobiiliverkossa. Se on molemmissa kameranäkymissä ja koko näytössä. *(v1.55)* Valintasi tallennetaan palvelimelle, joten jokainen selain ja puhelin avautuu viimeksi valittuun tilaan.
-- *(v1.55)* **Kamera yhdistää uudelleen itsestään** kadonneen tai jähmettyneen kuvan jälkeen jokaisessa yhteystilassa: se yrittää **5 sekunnin välein** – vain Wi-Fi -tilassa heti, kun robotin oma Wi-Fi-signaali on vähintään **-70 dBm** – ja näyttää odottaessaan signaalilukeman. Se jatkaa yrittämistä niin kauan kuin kamera on auki.
+- *(v1.55)* **Kamera yhdistää uudelleen itsestään** kadonneen tai jähmettyneen kuvan jälkeen
+  jokaisessa yhteystilassa: se yrittää **5 sekunnin välein** – vain Wi-Fi -tilassa heti, kun robotin
+  oma Wi-Fi-signaali saavuttaa Wi-Fi-tasosi (**-70 dBm**, ellet muuttanut sitä) – ja näyttää
+  odottaessaan signaalilukeman. Se jatkaa yrittämistä niin kauan kuin kamera on auki.
+- *(v1.56)* **Signaalitasot asetat itse**, leikkurikohtaisesti, kohdassa **Asetukset → Kamera**:
+  Wi-Fi-signaali, jolla vain Wi-Fi yhdistää uudelleen, valinnainen 4G-vähimmäissignaali ennen jokaista
+  4G-yritystä, sääntö, jolla Automaattinen jättää Wi-Fin 4G:n hyväksi (pudonneet kuvat sekunnissa tai
+  Wi-Fi-signaalitaso, kummallakin oma liukusäädin), ja Wi-Fi-signaali, jolla Automaattinen palaa.
+  Reaaliaikainen rivi näyttää leikkurin nykyiset Wi-Fi- ja 4G-lukemat, joten valitset tason oikean
+  luvun perusteella. Katso **[Asetukset](Settings-Tab-fi)**.
 
 > ### 📍 Sillä, mihin asennat Toolkitin, on merkitystä — vain kameran kannalta
 > Kaikki muu kulkee pilven kautta, joten Toolkit voi sijaita **millä tahansa aina päällä olevalla,

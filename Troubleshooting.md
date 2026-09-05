@@ -169,14 +169,20 @@ the mower" with everything the zone will actually use.
    it goes out through the cloud instead of across your own network.
 
 2c. **A WEAK Wi-Fi signal is a different problem.** If the Toolkit says *"Wi-Fi signal too weak for
-   video"* with a reading at or below **-75 dBm**, no router setting will help — the mower's own
-   Wi-Fi is too weak to carry a video stream from where it is standing. Move the mower closer, add
-   an access point / extender near the lawn, or use 4G for the camera. (Telemetry and commands are
-   tiny and survive a weak link long after video stops.)
+   video"* with a reading 5 dBm or more under your Wi-Fi level (**Settings → Camera**; -75 dBm at
+   the default -70), no router setting will help — the mower's own Wi-Fi is too weak to carry a
+   video stream from where it is standing. Move the mower closer, add an access point / extender
+   near the lawn, use 4G for the camera — or, if the picture actually works at that signal in your
+   yard, lower the level. (Telemetry and commands are tiny and survive a weak link long after video
+   stops.)
 3. **Forcing it.** The **Camera link** control (Auto / Wi-Fi / 4G) lets you pick. If your
    mower only ever runs on cellular, set **4G**.
-4. **It retries once by itself** on 4G, then says plainly that it couldn't start rather than
-   spinning forever. A feed that drops mid-stream says **"connection lost"**.
+4. **It reconnects by itself.** *(v1.55)* A lost or frozen picture is retried every 5 seconds in
+   every link mode — Wi-Fi only waits until the mower's Wi-Fi signal reaches your Wi-Fi level, 4G only
+   retries on time (or only above a 4G level you set) — and the status line shows the live reading
+   and the level it is waiting for. *(v1.56)* Those levels, and the rule Auto uses to leave Wi-Fi
+   (dropped frames or a Wi-Fi signal level), are yours to set under **Settings → Camera**, per
+   mower. A mower that works at -85 dBm in the far corner just needs its level lowered.
 5. **On macOS or Linux, before v1.44.0, the Wi-Fi camera never worked at all.** A component it
    needs (ffmpeg) was not installed, so it silently fell back to **4G — cellular data**, on every
    session. Updating fixes it — and from v1.50.2 ffmpeg is not used at all: the Wi-Fi camera runs on

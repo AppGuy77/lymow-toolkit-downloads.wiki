@@ -29,7 +29,16 @@ Kameraet streamer, uanset om plæneklipperen er på dit hjemme-**Wi-Fi** eller u
 - Statussen **fortæller altid, hvilken du er på**, så du ved, hvornår du bruger
   mobildata.
 - En **Kameraforbindelse**-kontrol (**Auto / Wi-Fi / 4G**) lader dig tvinge den. Lad den stå på **Auto**, eller vælg **4G**, hvis din robot kun kører på mobilnet. Den findes i begge kameravisninger og i fuldskærm. *(v1.55)* Dit valg gemmes på serveren, så alle browsere og telefoner åbner i den sidst valgte tilstand.
-- *(v1.55)* **Kameraet genopretter selv forbindelsen** efter et mistet eller frosset billede, i alle forbindelsestilstande: det prøver **hvert 5. sekund** – ved kun Wi-Fi så snart robottens eget Wi-Fi-signal er mindst **-70 dBm** – og viser den aktuelle signalmåling, mens det venter. Det bliver ved med at prøve, så længe kameraet er åbent.
+- *(v1.55)* **Kameraet genopretter selv forbindelsen** efter et mistet eller frosset billede, i alle
+  forbindelsestilstande: det prøver **hvert 5. sekund** – ved kun Wi-Fi så snart robottens eget
+  Wi-Fi-signal når dit Wi-Fi-niveau (**-70 dBm**, medmindre du ændrede det) – og viser den aktuelle
+  signalmåling, mens det venter. Det bliver ved med at prøve, så længe kameraet er åbent.
+- *(v1.56)* **Signalniveauerne sætter du selv**, pr. plæneklipper, under **Indstillinger → Kamera**:
+  det Wi-Fi-signal, hvor kun Wi-Fi forbinder igen, et valgfrit minimum for 4G-signal før hvert
+  4G-forsøg, reglen Auto bruger til at forlade Wi-Fi til fordel for 4G (tabte billeder i sekundet
+  eller et Wi-Fi-signalniveau, hver med sin egen skyder) og det Wi-Fi-signal, hvor Auto vender
+  tilbage. En live-linje viser plæneklipperens aktuelle Wi-Fi- og 4G-målinger, så du vælger et niveau
+  ud fra det rigtige tal. Se **[Indstillinger](Settings-Tab-da)**.
 
 > ### 📍 Hvor du installerer Toolkittet, har betydning — kun for kameraet
 > Alt andet går gennem skyen, så Toolkittet kan ligge på **enhver computer, der altid er tændt

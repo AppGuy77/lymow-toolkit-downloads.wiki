@@ -78,6 +78,29 @@ Log in vanuit **elke regio** — VS, Europa, Sydney, Hongkong — en er zit een 
 in de kop om van regio of account te wisselen. Als je maaier niet in de lijst verschijnt, is de
 regio bijna altijd de oorzaak. Zie **[Eerste keer starten en inloggen](First-Run-and-Sign-In-nl)**.
 
+## 📶 Camera — signaalniveaus 🧰
+
+*(v1.56)* Wanneer de livecamera opnieuw verbindt, en wanneer **Auto** tussen wifi en 4G schakelt,
+waren tot nu toe vaste getallen in de Toolkit. Nu stel je ze zelf in, **per maaier**, en ze worden in
+de Toolkit zelf opgeslagen — dus elke browser en telefoon waarop je inlogt gebruikt dezelfde niveaus,
+en een update bewaart ze. De standaardwaarden zijn precies wat de Toolkit deed voordat deze
+regelaars bestonden, dus er verandert niets tot je een schuifregelaar verplaatst.
+
+| Regelaar | Standaard | Wat hij doet |
+|---|---|---|
+| **Alleen Wi-Fi — opnieuw verbinden als het wifi-signaal minstens** | -70 dBm | Na een verloren beeld in de modus alleen Wi-Fi wacht de Toolkit tot de maaier twee keer achter elkaar op je netwerk antwoordt met dit signaal of beter, en verbindt dan vanzelf opnieuw. Verlaag het (richting -95 dBm) als je maaier in een deel van de tuin met een zwak signaal werkt en de camera daar nooit terugkwam. |
+| **Wacht op een minimaal 4G-signaal vóór elke 4G-poging** | Uit | Uit: een verloren 4G-beeld wordt elke 5 seconden opnieuw geprobeerd, wat het signaal ook is. Aan: elke poging wacht eerst tot het 4G-signaal van de maaier de schuifregelaar haalt die dan verschijnt (standaard -90 dBm). Een maaier die geen 4G-waarde meldt, probeert het gewoon op tijd. |
+| **Auto — wifi verlaten voor 4G bij** | Verloren beelden, 5 per seconde | Wat Auto het wifi-beeld laat opgeven. **Verloren beelden** beoordeelt het beeld zelf: twee seconden achter elkaar meer beelden verliezen dan het aantal van de schuifregelaar, ten opzichte van zijn normale snelheid (het beeld loopt op ongeveer 10 beelden per seconde, dus 5 is de helft), schakelt over naar 4G. **Wifi-signaal (dBm)** beoordeelt het door de maaier gemelde signaal: drie metingen achter elkaar op of onder de schuifregelaar schakelen over, en een signaal dat al zo laag is als de camera opent, gaat meteen naar 4G. Een beeld onder 3 beelden per seconde is altijd een reden om over te schakelen. |
+| **Auto — terug naar wifi als het wifi-signaal minstens** | -70 dBm | Terwijl Auto op 4G zit, controleert het elke 8 seconden; twee controles achter elkaar met dit signaal of beter brengen het beeld terug naar wifi en stoppen het gebruik van mobiele data. Blijft altijd minstens 5 dBm boven het verlaatniveau zodat Auto niet heen en weer kan springen — verplaats je de ene schuifregelaar, dan volgt de andere, en de Toolkit zegt het erbij. |
+
+**Nu** toont de actuele wifi- en 4G-waarden van de maaier (en, terwijl een Auto-wifi-beeld loopt, de
+beeldsnelheid en verloren beelden ervan), zodat je een niveau instelt met het echte getal voor je.
+**Standaardwaarden herstellen** zet die maaier terug op de getallen hierboven.
+
+dBm is de signaalsterkte en is negatief: **dichter bij 0 is sterker** — -65 dBm is sterk,
+-95 dBm heel zwak. De livecamera zelf, en de keuze Auto / Wi-Fi / 4G, staan op het
+**[tabblad Afstandsbediening](Remote-Tab-nl)**.
+
 ## 🌙 's Nachts rijden met verlichting 🧰
 
 Stel een tijd **Van/Tot** in. De verlichting gaat automatisch aan — **maar alleen terwijl de maaier binnen dat

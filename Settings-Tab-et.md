@@ -69,6 +69,29 @@ Varunda oma praegune kaart, **nimeta** oma varukoopiad, **taasta** salvestatud k
 
 Logi sisse **mis tahes piirkonnast** — USA, Euroopa, Sydney, Hongkong — ja päises on **Logi välja** nupp piirkonna või konto vahetamiseks. Kui su niidukit loendis pole, on peaaegu alati põhjuseks piirkond. Vaata **[Esimene käivitus ja sisselogimine](First-Run-and-Sign-In-et)**.
 
+## 📶 Kaamera — signaalitasemed 🧰
+
+*(v1.56)* See, millal otsekaamera uuesti ühendub ja millal **Automaatne** Wi-Fi ja 4G vahel
+lülitub, olid seni Toolkiti sees kindlad arvud. Nüüd sead need sina ise, **niiduki kaupa**, ja need
+salvestatakse Toolkitis endas — nii et iga brauser ja telefon, kust sisse logid, kasutab samu tasemeid
+ja uuendus säilitab need. Vaikeväärtused on täpselt see, mida Toolkit enne nende seadistuste
+olemasolu tegi, nii et midagi ei muutu enne, kui liigutad liugurit.
+
+| Seadistus | Vaikimisi | Mida see teeb |
+|---|---|---|
+| **Ainult Wi-Fi — ühenda uuesti, kui Wi-Fi signaal on vähemalt** | -70 dBm | Pärast pildi kadumist režiimis ainult Wi-Fi ootab Toolkit, kuni niiduk vastab sinu võrgus kaks korda järjest selle signaali või paremaga, ja ühendub siis ise uuesti. Langeta seda (suunas -95 dBm), kui sinu niiduk töötab osas aiast nõrga signaaliga ja kaamera ei tulnud seal kunagi tagasi. |
+| **Oota enne iga 4G katset 4G miinimumsignaali** | Väljas | Väljas: kadunud 4G pilti proovitakse uuesti iga 5 sekundi järel, olenemata signaalist. Sees: iga katse ootab kõigepealt, kuni niiduki 4G signaal saavutab siis ilmuva liuguri (vaikimisi -90 dBm). Niiduk, mis 4G väärtust ei teata, proovib ikkagi õigel ajal. |
+| **Automaatne — lahku Wi-Fist 4G kasuks, kui** | Kadunud kaadrid, 5 sekundis | Mis paneb Automaatse Wi-Fi pildist loobuma. **Kadunud kaadrid** hindab pilti ennast: kaks järjestikust sekundit, mil tavalise sagedusega võrreldes kaob rohkem kaadreid kui liuguri arv (pilt jookseb umbes 10 kaadrit sekundis, nii et 5 on pool), lülitab 4G-le. **Wi-Fi signaal (dBm)** hindab niiduki teatatud signaali: kolm järjestikust näitu liuguri tasemel või allpool lülitavad ümber ja kaamera avamisel juba nii madal signaal läheb otse 4G-le. Alla 3 kaadri sekundis on alati põhjus ümber lülituda. |
+| **Automaatne — naase Wi-Fisse, kui Wi-Fi signaal on vähemalt** | -70 dBm | Kui Automaatne on 4G-l, kontrollib see iga 8 sekundi järel; kaks järjestikust kontrolli selle signaali või paremaga toovad pildi tagasi Wi-Fisse ja lõpetavad mobiilse andmeside kasutamise. Hoitakse alati vähemalt 5 dBm lahkumistasemest kõrgemal, et Automaatne ei saaks edasi-tagasi hüpata — liigutad üht liugurit ja teine järgneb, ja Toolkit ütleb seda. |
+
+**Praegu** näitab niiduki praegusi Wi-Fi ja 4G näite (ja Automaatse Wi-Fi pildi jooksmise ajal
+selle kaadrisagedust ja kadunud kaadreid), nii et sead taseme tegelik number silme ees. **Taasta
+vaikeväärtused** viib selle niiduki tagasi ülaltoodud arvudele.
+
+dBm on signaali tugevus ja see on negatiivne: **nullile lähemal on tugevam** — -65 dBm on tugev,
+-95 dBm väga nõrk. Otsekaamera ise ja valik Automaatne / Wi-Fi / 4G on
+**[Kaugjuhtimise vahekaardil](Remote-Tab-et)**.
+
 ## 🌙 Öösel sõida tuledega 🧰
 
 Määra **Alates/Kuni** aeg. Tuled süttivad automaatselt — **kuid ainult siis, kui niiduk tegelikult niidab või sõidab** selle vahemiku sees — ja muidu kustuvad. Nii ei istu ta laadimisjaamas tulesid põletades terve öö.

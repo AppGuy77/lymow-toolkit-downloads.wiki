@@ -78,6 +78,29 @@ Accedi da **qualsiasi regione** — Stati Uniti, Europa, Sydney, Hong Kong — e
 per cambiare regione o account. Se il tuo robot non compare nell'elenco, quasi sempre
 il motivo è la regione. Vedi **[Primo avvio e accesso](First-Run-and-Sign-In-it)**.
 
+## 📶 Telecamera — livelli di segnale 🧰
+
+*(v1.56)* Quando la telecamera dal vivo si riconnette, e quando **Auto** passa tra Wi-Fi e 4G,
+finora erano numeri fissi dentro il Toolkit. Ora li imposti tu, **per robot**, e sono salvati nel
+Toolkit stesso — così ogni browser e telefono da cui accedi usa gli stessi livelli, e un aggiornamento
+li conserva. I valori predefiniti sono esattamente ciò che il Toolkit faceva prima che esistessero
+questi controlli, quindi nulla cambia finché non muovi un cursore.
+
+| Controllo | Predefinito | Cosa fa |
+|---|---|---|
+| **Solo Wi-Fi — ricollega quando il segnale Wi-Fi è almeno** | -70 dBm | Dopo un'immagine persa in modalità solo Wi-Fi, il Toolkit aspetta che il robot risponda sulla tua rete con questo segnale o meglio, due volte di fila, e poi si ricollega da solo. Abbassalo (verso -95 dBm) se il tuo robot lavora con segnale debole in una parte del prato e lì la telecamera non è mai tornata. |
+| **Aspetta un segnale 4G minimo prima di ogni tentativo 4G** | Off | Off: un'immagine 4G persa viene ritentata ogni 5 secondi qualunque sia il segnale. On: ogni tentativo aspetta prima che il segnale 4G del robot raggiunga il cursore che compare (predefinito -90 dBm). Un robot che non riporta alcun valore 4G ritenta comunque puntualmente. |
+| **Auto — lascia il Wi-Fi per il 4G in base a** | Fotogrammi persi, 5 al secondo | Cosa fa rinunciare ad Auto all'immagine Wi-Fi. **Fotogrammi persi** giudica l'immagine stessa: due secondi di fila in cui si perdono più fotogrammi del numero sul cursore, rispetto alla frequenza normale (l'immagine viaggia a circa 10 fotogrammi al secondo, quindi 5 è la metà), fanno passare al 4G. **Segnale Wi-Fi (dBm)** giudica il segnale riportato dal robot: tre letture di fila pari o inferiori al cursore fanno passare, e un segnale già così basso all'apertura della telecamera va direttamente sul 4G. Un'immagine sotto i 3 fotogrammi al secondo è sempre un motivo per passare. |
+| **Auto — torna al Wi-Fi quando il segnale Wi-Fi è almeno** | -70 dBm | Mentre Auto è sul 4G controlla ogni 8 secondi; due controlli di fila con questo segnale o meglio riportano l'immagine sul Wi-Fi e smettono di usare dati cellulare. Resta sempre almeno 5 dBm sopra il livello di uscita così Auto non può andare avanti e indietro — muovi un cursore e l'altro lo segue, e il Toolkit te lo dice. |
+
+**In questo momento** mostra le letture Wi-Fi e 4G attuali del robot (e, mentre un'immagine Wi-Fi
+Auto è in corso, la sua frequenza e i fotogrammi persi), così imposti un livello con il numero reale
+davanti. **Ripristina predefiniti** riporta quel robot ai numeri qui sopra.
+
+dBm è l'intensità del segnale ed è negativa: **più vicino a 0 è più forte** — -65 dBm è forte,
+-95 dBm molto debole. La telecamera dal vivo stessa, e la scelta Auto / Wi-Fi / 4G, sono nella
+**[scheda Remoto](Remote-Tab-it)**.
+
 ## 🌙 Di notte guida con le luci 🧰
 
 Imposta un orario **Da/A**. Le luci si accendono automaticamente — **ma solo mentre il robot sta

@@ -29,7 +29,16 @@ La cámara transmite tanto si el robot está en la **Wi-Fi** de casa como fuera,
 - El estado **siempre te dice en cuál estás**, para que sepas cuándo estás gastando
   datos móviles.
 - Un control **Enlace de cámara** (**Auto / Wi-Fi / 4G**) permite forzarlo. Déjalo en **Auto**, o elige **4G** si tu cortacésped solo funciona por móvil. Está en ambas vistas de cámara y en pantalla completa. *(v1.55)* Tu elección se guarda en el servidor, así que cada navegador y teléfono abre en el último modo elegido.
-- *(v1.55)* **La cámara se reconecta sola** tras una imagen perdida o congelada, en cualquier modo de enlace: reintenta **cada 5 segundos** – en solo Wi-Fi en cuanto la señal Wi-Fi del propio cortacésped es de al menos **-70 dBm** – y muestra la lectura de señal en directo mientras espera. Sigue intentándolo mientras la cámara esté abierta.
+- *(v1.55)* **La cámara se reconecta sola** tras una imagen perdida o congelada, en cualquier modo
+  de enlace: reintenta **cada 5 segundos** – en solo Wi-Fi en cuanto la señal Wi-Fi del propio
+  cortacésped alcanza tu nivel Wi-Fi (**-70 dBm** salvo que lo cambiaras) – y muestra la lectura de
+  señal en directo mientras espera. Sigue intentándolo mientras la cámara esté abierta.
+- *(v1.56)* **Los niveles de señal los fijas tú**, por cortacésped, en **Ajustes → Cámara**: la señal
+  Wi-Fi a la que solo Wi-Fi reconecta, una señal 4G mínima opcional antes de cada reintento 4G, la
+  regla con la que Auto deja la Wi-Fi por el 4G (fotogramas perdidos por segundo, o un nivel de señal
+  Wi-Fi, cada uno con su propio control) y la señal Wi-Fi a la que Auto vuelve. Una línea en directo
+  muestra las lecturas Wi-Fi y 4G actuales del cortacésped, para que elijas el nivel con la cifra real
+  delante. Ver **[Ajustes](Settings-Tab-es)**.
 
 > ### 📍 Dónde instalas el toolkit importa — solo para la cámara
 > Todo lo demás pasa por la nube, así que el toolkit puede vivir en **cualquier ordenador siempre encendido

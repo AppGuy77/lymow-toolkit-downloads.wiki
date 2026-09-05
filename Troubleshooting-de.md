@@ -172,15 +172,22 @@ tatsächlich verwenden wird.
    Mit deinem Mäher oder dem Toolkit ist nichts verkehrt, wenn das passiert: **4G funktioniert weiter**, weil
    es über die Cloud hinausgeht statt durch dein eigenes Netzwerk.
 
-2c. **Ein SCHWACHES WLAN-Signal ist ein anderes Problem.** Sagt das Toolkit *„WLAN-Signal zu schwach für
-   Video“* mit einem Wert von **-75 dBm** oder darunter, hilft keine Router-Einstellung — das WLAN des Mähers
-   selbst ist an seinem Standort zu schwach für einen Videostream. Stell den Mäher näher heran, setze einen
-   Access Point / Repeater in der Nähe des Rasens oder nutze 4G für die Kamera. (Telemetrie und Befehle sind
-   winzig und überleben eine schwache Verbindung noch lange, nachdem das Video aufgehört hat.)
+2c. **Ein SCHWACHES WLAN-Signal ist ein anderes Problem.** Sagt das Toolkit *„WLAN-Signal zu schwach
+   für Video“* mit einem Wert 5 dBm oder mehr unter deinem WLAN-Pegel (**Einstellungen → Kamera**;
+   -75 dBm beim Standard -70), hilft keine Router-Einstellung — das WLAN des Mähers ist dort, wo er
+   steht, zu schwach für einen Videostream. Stelle den Mäher näher heran, setze einen Access Point /
+   Repeater in die Nähe des Rasens, nutze 4G für die Kamera — oder senke den Pegel, wenn das Bild bei
+   diesem Signal in deinem Garten tatsächlich funktioniert. (Telemetrie und Befehle sind winzig und
+   überleben eine schwache Verbindung lange, nachdem das Video stoppt.)
 3. **Erzwingen.** Mit dem Bedienelement **Kameraverbindung** (Auto / WLAN / 4G) kannst du wählen. Läuft dein
    Mäher ohnehin nur über Mobilfunk, stelle **4G** ein.
-4. **Es versucht es auf 4G einmal von selbst erneut** und sagt dann klar, dass es nicht starten konnte, statt
-   ewig zu drehen. Ein Stream, der mittendrin abbricht, meldet **„Verbindung verloren“**.
+4. **Sie verbindet sich von selbst neu.** *(v1.55)* Ein verlorenes oder eingefrorenes Bild wird in
+   jedem Verbindungsmodus alle 5 Sekunden erneut versucht — Nur WLAN wartet, bis das WLAN-Signal des
+   Mähers deinen WLAN-Pegel erreicht, Nur 4G versucht es pünktlich (oder nur über einem von dir
+   gesetzten 4G-Pegel) — und die Statuszeile zeigt den aktuellen Wert und den Pegel, auf den sie
+   wartet. *(v1.56)* Diese Pegel und die Regel, nach der Auto WLAN verlässt (verlorene Bilder oder
+   ein WLAN-Signalpegel), legst du unter **Einstellungen → Kamera** fest, je Mäher. Ein Mäher, der in
+   der hintersten Ecke bei -85 dBm arbeitet, braucht nur einen niedrigeren Pegel.
 5. **Unter macOS oder Linux funktionierte die WLAN-Kamera vor v1.44.0 überhaupt nicht.** Eine benötigte
    Komponente (ffmpeg) war nicht installiert, sodass sie in jeder Sitzung stillschweigend auf **4G —
    Mobilfunkdaten** auswich. Ein Update behebt das — und ab v1.50.2 wird ffmpeg gar nicht mehr verwendet: Die

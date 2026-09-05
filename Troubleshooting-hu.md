@@ -167,15 +167,22 @@ mindennel, amit a zóna ténylegesen használni fog.
    Ilyenkor semmi baj nincs a fűnyíróval vagy a Toolkittel: **a 4G tovább működik**, mert az a felhőn keresztül
    megy ki, nem a saját hálózaton át.
 
-2c. **A GYENGE WiFi-jel más probléma.** Ha a Toolkit azt írja, hogy *„A WiFi-jel túl gyenge a videóhoz”*
-   **-75 dBm** vagy az alatti értékkel, semmilyen routerbeállítás nem segít – a fűnyíró saját WiFi-je túl gyenge
-   ahhoz, hogy onnan, ahol áll, videófolyamot vigyen. Vigye közelebb a fűnyírót, tegyen egy hozzáférési pontot /
-   jelerősítőt a gyep közelébe, vagy használjon 4G-t a kamerához. (A telemetria és a parancsok aprók, és jóval a
-   videó leállása után is átvészelik a gyenge kapcsolatot.)
+2c. **A GYENGE Wi-Fi-jel más probléma.** Ha a Toolkit azt mondja: *„A Wi-Fi-jel túl gyenge a
+   videóhoz”*, és az érték 5 dBm-mel vagy többel az Ön Wi-Fi-szintje alatt van (**Beállítások →
+   Kamera**; -75 dBm az alapértelmezett -70 mellett), semmilyen routerbeállítás nem segít — a
+   fűnyíró saját Wi-Fi-je ott, ahol áll, túl gyenge egy videofolyamhoz. Vigye közelebb a fűnyírót,
+   tegyen egy hozzáférési pontot / jelerősítőt a gyep közelébe, használjon 4G-t a kamerához — vagy
+   ha a kép ezzel a jellel az Ön kertjében valóban működik, csökkentse a szintet. (A telemetria és a
+   parancsok aprók, és jóval a videó leállása után is túlélik a gyenge kapcsolatot.)
 3. **Kényszerítés.** A **Kamerakapcsolat** vezérlővel (Automatikus / WiFi / 4G) választható. Ha a fűnyíró
    kizárólag mobilhálózaton fut, állítsa **4G**-re.
-4. **Egyszer magától újrapróbálja** 4G-n, majd nyíltan kiírja, hogy nem tudott elindulni, ahelyett hogy a
-   végtelenségig pörögne. A közben megszakadó adás **„a kapcsolat megszakadt”** üzenetet ír.
+4. **Magától újracsatlakozik.** *(v1.55)* Az elveszett vagy lefagyott képet minden kapcsolati
+   módban 5 másodpercenként újrapróbálja — a csak Wi-Fi megvárja, hogy a fűnyíró Wi-Fi-jele elérje
+   az Ön Wi-Fi-szintjét, a csak 4G időben újrapróbál (vagy csak az Ön által beállított 4G-szint
+   felett) —, és az állapotsor mutatja az élő értéket és a várt szintet. *(v1.56)* Ezeket a
+   szinteket, és a szabályt, amellyel az Automatikus elhagyja a Wi-Fi-t (elveszett képkockák vagy
+   Wi-Fi-jelszint), Ön állítja be a **Beállítások → Kamera** alatt, fűnyírónként. A legtávolabbi
+   sarokban -85 dBm-nél dolgozó fűnyírónak csak alacsonyabb szint kell.
 5. **macOS-en vagy Linuxon a v1.44.0 előtt a WiFi-kamera egyáltalán nem működött.** Egy szükséges összetevő
    (ffmpeg) nem volt telepítve, ezért minden munkamenetben észrevétlenül **4G-re – mobiladatra** esett vissza.
    A frissítés megoldja – és a v1.50.2-től az ffmpeg egyáltalán nincs használatban: a WiFi-kamera egy jóval

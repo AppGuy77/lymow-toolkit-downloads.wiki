@@ -168,15 +168,22 @@ the mower“ so všetkým, čo zóna naozaj použije.
    Keď sa to stane, s kosačkou ani s Toolkitom nie je nič v neporiadku: **4G funguje ďalej**, pretože
    ide von cez cloud namiesto cez vašu vlastnú sieť.
 
-2c. **SLABÝ signál Wi-Fi je iný problém.** Ak Toolkit hlási *„Wi-Fi signal too weak for
-   video“* s hodnotou **-75 dBm** alebo nižšou, žiadne nastavenie routera nepomôže – vlastná Wi-Fi kosačky
-   je z miesta, kde stojí, príliš slabá na prenos videa. Presuňte kosačku bližšie, pridajte
-   prístupový bod / extender pri trávniku, alebo použite pre kameru 4G. (Telemetria a príkazy sú
-   malé a prežijú slabé spojenie dlho po tom, čo video zlyhá.)
+2c. **SLABÝ Wi-Fi signál je iný problém.** Ak Toolkit hlási *„Wi-Fi signál je príliš slabý pre
+   video“* s hodnotou 5 dBm alebo viac pod vašou úrovňou Wi-Fi (**Nastavenia → Kamera**; -75 dBm pri
+   predvolených -70), žiadne nastavenie routera nepomôže – vlastná Wi-Fi kosačky je tam, kde stojí,
+   príliš slabá na prenos videa. Presuňte kosačku bližšie, pridajte prístupový bod / opakovač
+   blízko trávnika, použite pre kameru 4G – alebo úroveň znížte, ak obraz pri tomto signáli na
+   vašej záhrade naozaj funguje. (Telemetria a príkazy sú drobné a slabé spojenie prežijú dlho po
+   tom, čo sa video zastaví.)
 3. **Vynútenie.** Ovládací prvok **Spojenie kamery** (Automaticky / Wi-Fi / 4G) vám umožní vybrať. Ak vaša
    kosačka beží výhradne na mobilnej sieti, nastavte **4G**.
-4. **Na 4G to raz skúsi znova samo** a potom jasne oznámi, že sa kameru nepodarilo spustiť, namiesto
-   nekonečného načítavania. Prenos, ktorý vypadne uprostred, hlási **„connection lost“**.
+4. **Pripojí sa znova sama.** *(v1.55)* Stratený alebo zamrznutý obraz sa skúša znova každých
+   5 sekúnd v každom režime pripojenia – iba Wi-Fi čaká, kým Wi-Fi signál kosačky dosiahne vašu
+   úroveň Wi-Fi, iba 4G skúša načas (alebo len nad úrovňou 4G, ktorú ste nastavili) – a stavový
+   riadok ukazuje aktuálnu hodnotu a úroveň, na ktorú čaká. *(v1.56)* Tieto úrovne a pravidlo, podľa
+   ktorého Automaticky opúšťa Wi-Fi (stratené snímky alebo úroveň Wi-Fi signálu), si nastavíte sami
+   v **Nastavenia → Kamera**, pre každú kosačku. Kosačka, ktorá v najvzdialenejšom rohu pracuje pri
+   -85 dBm, potrebuje len nižšiu úroveň.
 5. **Na macOS alebo Linuxe pred verziou v1.44.0 kamera cez Wi-Fi vôbec nefungovala.** Komponent, ktorý
    potrebuje (ffmpeg), nebol nainštalovaný, takže potichu prepla na **4G – mobilné dáta** v každej
    relácii. Aktualizácia to opraví – a od v1.50.2 sa ffmpeg vôbec nepoužíva: kamera cez Wi-Fi beží na

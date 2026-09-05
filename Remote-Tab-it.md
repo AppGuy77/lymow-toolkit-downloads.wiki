@@ -29,7 +29,16 @@ La telecamera trasmette sia quando il robot è sul **Wi-Fi** di casa sia quando 
 - Lo stato **ti dice sempre su quale dei due sei**, così sai quando stai consumando
   dati cellulare.
 - Un controllo **Collegamento telecamera** (**Auto / Wi-Fi / 4G**) permette di forzarlo. Lascialo su **Auto**, o scegli **4G** se il tuo robot funziona solo in cellulare. È in entrambe le viste telecamera e a schermo intero. *(v1.55)* La tua scelta è salvata sul server, così ogni browser e telefono si apre sull'ultima modalità scelta.
-- *(v1.55)* **La telecamera si riconnette da sola** dopo un'immagine persa o bloccata, in ogni modalità di collegamento: riprova **ogni 5 secondi** – in solo Wi-Fi non appena il segnale Wi-Fi del robot è di almeno **-70 dBm** – e mostra la lettura del segnale in diretta mentre attende. Continua a provare finché la telecamera è aperta.
+- *(v1.55)* **La telecamera si riconnette da sola** dopo un'immagine persa o bloccata, in ogni
+  modalità di collegamento: riprova **ogni 5 secondi** – in solo Wi-Fi non appena il segnale Wi-Fi del
+  robot raggiunge il tuo livello Wi-Fi (**-70 dBm** se non l'hai cambiato) – e mostra la lettura del
+  segnale in diretta mentre attende. Continua a provare finché la telecamera è aperta.
+- *(v1.56)* **I livelli di segnale li imposti tu**, per robot, in **Impostazioni → Telecamera**: il
+  segnale Wi-Fi al quale solo Wi-Fi si riconnette, un segnale 4G minimo facoltativo prima di ogni
+  tentativo 4G, la regola con cui Auto lascia il Wi-Fi per il 4G (fotogrammi persi al secondo, o un
+  livello di segnale Wi-Fi, ciascuno con il proprio cursore) e il segnale Wi-Fi al quale Auto torna.
+  Una riga in diretta mostra le letture Wi-Fi e 4G attuali del robot, così scegli il livello con il
+  numero reale davanti. Vedi **[Impostazioni](Settings-Tab-it)**.
 
 > ### 📍 Dove installi il Toolkit conta — solo per la telecamera
 > Tutto il resto passa dal cloud, quindi il Toolkit può stare su **qualsiasi computer sempre acceso

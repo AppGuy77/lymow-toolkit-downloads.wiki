@@ -29,7 +29,16 @@ Kameran strömmar oavsett om klipparen är på ditt **Wi-Fi** hemma eller ute p�
 - Statusen **talar alltid om vilken du är på**, så att du vet när du förbrukar
   mobildata.
 - En **Kameralänk**-kontroll (**Auto / Wi-Fi / 4G**) låter dig tvinga den. Låt den stå på **Auto**, eller välj **4G** om din robot bara kör på mobilnät. Den finns i båda kameravyerna och i helskärm. *(v1.55)* Ditt val sparas på servern, så varje webbläsare och telefon öppnas i det senast valda läget.
-- *(v1.55)* **Kameran återansluter av sig själv** efter en förlorad eller frusen bild, i alla länklägen: den försöker **var 5:e sekund** – i enbart Wi-Fi så snart robotens egen Wi-Fi-signal är minst **-70 dBm** – och visar den aktuella signalmätningen medan den väntar. Den fortsätter försöka så länge kameran är öppen.
+- *(v1.55)* **Kameran återansluter av sig själv** efter en förlorad eller frusen bild, i alla
+  länklägen: den försöker **var 5:e sekund** – i enbart Wi-Fi så snart robotens egen Wi-Fi-signal når
+  din Wi-Fi-nivå (**-70 dBm** om du inte ändrat den) – och visar den aktuella signalmätningen medan
+  den väntar. Den fortsätter försöka så länge kameran är öppen.
+- *(v1.56)* **Signalnivåerna sätter du själv**, per klippare, under **Inställningar → Kamera**:
+  Wi-Fi-signalen där enbart Wi-Fi återansluter, en valfri lägsta 4G-signal före varje 4G-försök, regeln
+  Auto använder för att lämna Wi-Fi för 4G (tappade bilder per sekund, eller en Wi-Fi-signalnivå, var
+  och en med ett eget reglage) och Wi-Fi-signalen där Auto återgår. En liverad visar klipparens
+  aktuella Wi-Fi- och 4G-mätningar, så att du väljer nivå utifrån det riktiga talet. Se
+  **[Inställningar](Settings-Tab-sv)**.
 
 > ### 📍 Var du installerar Toolkit spelar roll — bara för kameran
 > Allt annat går via molnet, så Toolkit kan bo på **vilken dator som helst som alltid är på

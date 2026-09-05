@@ -78,6 +78,29 @@ Inicie sessão a partir de **qualquer região** — EUA, Europa, Sydney, Hong Ko
 no cabeçalho para mudar de região ou de conta. Se o seu robô não aparecer na lista, a
 região é quase sempre o motivo. Consulte **[Primeira execução e início de sessão](First-Run-and-Sign-In-pt)**.
 
+## 📶 Câmara — níveis de sinal 🧰
+
+*(v1.56)* Quando a câmara em direto volta a ligar, e quando o **Automático** muda entre Wi-Fi e 4G,
+eram até agora números fixos dentro do Toolkit. Agora são definidos por si, **por robô**, e ficam
+guardados no próprio Toolkit — por isso todos os navegadores e telemóveis em que inicia sessão usam os
+mesmos níveis, e uma atualização mantém-nos. As predefinições são exatamente o que o Toolkit fazia
+antes de existirem estes controlos, por isso nada muda até mover um controlo.
+
+| Controlo | Predefinição | O que faz |
+|---|---|---|
+| **Só Wi-Fi — voltar a ligar quando o sinal Wi-Fi for pelo menos** | -70 dBm | Depois de uma imagem perdida no modo só Wi-Fi, o Toolkit espera que o robô responda na sua rede com este sinal ou melhor, duas vezes seguidas, e volta a ligar sozinho. Baixe-o (na direção de -95 dBm) se o seu robô trabalha com sinal fraco numa parte do relvado e a câmara nunca voltou aí. |
+| **Esperar por um sinal 4G mínimo antes de cada tentativa 4G** | Desligado | Desligado: uma imagem 4G perdida é tentada de novo a cada 5 segundos, seja qual for o sinal. Ligado: cada tentativa espera primeiro que o sinal 4G do robô atinja o controlo que então aparece (predefinição -90 dBm). Um robô que não reporta nenhum valor 4G tenta na mesma a horas. |
+| **Automático — deixar o Wi-Fi pelo 4G com base em** | Fotogramas perdidos, 5 por segundo | O que leva o Automático a desistir da imagem Wi-Fi. **Fotogramas perdidos** avalia a própria imagem: dois segundos seguidos a perder mais do que o número do controlo face à sua taxa normal (a imagem corre a cerca de 10 fotogramas por segundo, por isso 5 é metade) mudam para 4G. **Sinal Wi-Fi (dBm)** avalia o sinal reportado pelo robô: três leituras seguidas em ou abaixo do controlo mudam, e um sinal já assim tão baixo ao abrir a câmara vai diretamente para 4G. Uma imagem abaixo de 3 fotogramas por segundo é sempre motivo para mudar. |
+| **Automático — voltar ao Wi-Fi quando o sinal Wi-Fi for pelo menos** | -70 dBm | Enquanto o Automático está em 4G verifica a cada 8 segundos; duas verificações seguidas com este sinal ou melhor trazem a imagem de volta ao Wi-Fi e deixam de usar dados móveis. Fica sempre pelo menos 5 dBm acima do nível de saída para que o Automático não ande para trás e para a frente — mova um controlo e o outro segue, e o Toolkit avisa. |
+
+**Neste momento** mostra as leituras Wi-Fi e 4G atuais do robô (e, enquanto uma imagem Wi-Fi em
+Automático está a correr, a sua taxa de fotogramas e os perdidos), para definir um nível com o número
+real à frente. **Repor predefinições** devolve esse robô aos números acima.
+
+dBm é a intensidade do sinal e é negativa: **mais perto de 0 é mais forte** — -65 dBm é forte,
+-95 dBm muito fraco. A própria câmara em direto, e a escolha Automático / Wi-Fi / 4G, estão no
+**[separador Remoto](Remote-Tab-pt)**.
+
 ## 🌙 Conduzir à noite com luzes 🧰
 
 Defina uma hora **De/Até**. As luzes acendem-se automaticamente — **mas só enquanto o robô está

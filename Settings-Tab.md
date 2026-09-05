@@ -87,6 +87,29 @@ Sign in from **any region** — US, Europe, Sydney, Hong Kong — and there's a 
 in the header to switch region or account. If your mower doesn't appear in the list, the
 region is almost always why. See **[First Run and Sign-In](First-Run-and-Sign-In)**.
 
+## 📶 Camera — signal levels 🧰
+
+*(v1.56)* When the live camera reconnects, and when **Auto** switches between Wi-Fi and 4G, used to
+be fixed numbers inside the Toolkit. They are now yours to set, **per mower**, and they are saved on
+the Toolkit itself — so every browser and phone you sign in from uses the same levels, and an
+update keeps them. The defaults are exactly what the Toolkit did before these controls existed, so
+nothing changes until you move a slider.
+
+| Control | Default | What it does |
+|---|---|---|
+| **Wi-Fi only — reconnect when the Wi-Fi signal is at least** | -70 dBm | After a lost picture in Wi-Fi only mode, the Toolkit waits for the mower to answer on your network at this signal or better, twice in a row, then reconnects by itself. Lower it (toward -95 dBm) if your mower works at a weak signal in part of the yard and the camera never came back there. |
+| **Wait for a minimum 4G signal before each 4G retry** | Off | Off: a lost 4G picture is retried every 5 seconds whatever the signal. On: each retry first waits for the mower's 4G signal to reach the slider it reveals (default -90 dBm). A mower that reports no 4G number still retries on time. |
+| **Auto — leave Wi-Fi for 4G on** | Dropped frames, 5 per second | What makes Auto give up the Wi-Fi picture. **Dropped frames** judges the picture itself: two seconds in a row losing more than the slider's count against its own normal rate (the picture runs about 10 frames per second, so 5 is half of it) switch to 4G. **Wi-Fi signal (dBm)** judges the mower's reported signal: three readings in a row at or below the slider switch, and a signal already that low when the camera opens goes straight to 4G. A picture under 3 frames per second is always a reason to switch. |
+| **Auto — return to Wi-Fi when the Wi-Fi signal is at least** | -70 dBm | While Auto is on 4G it checks every 8 seconds; two checks in a row at this signal or better bring the picture back to Wi-Fi and stop using cellular data. Always kept at least 5 dBm above the leave level so Auto cannot flip back and forth — move one slider and the other follows, and the Toolkit says so. |
+
+**Right now** shows the mower's current Wi-Fi and 4G readings (and, while an Auto Wi-Fi picture is
+running, its frame rate and dropped frames), so you set a level with the real number in front of
+you. **Restore defaults** puts that mower back to the numbers above.
+
+dBm is signal strength and it is negative: **closer to 0 is stronger** — -65 dBm is strong,
+-95 dBm very weak. The live camera itself, and the Auto / Wi-Fi / 4G choice, are on the
+**[Remote tab](Remote-Tab)**.
+
 ## 🌙 Drive at night with lights 🧰
 
 Set a **From/To** time. The lights come on automatically — **but only while the mower is

@@ -168,15 +168,22 @@ pļāvējā” ar visu, ko zona patiešām izmantos.
    Kad tā notiek, ne ar jūsu pļāvēju, ne ar Toolkit nekas nav nepareizi: **4G turpina strādāt**, jo
    tas iet ārā caur mākoni, nevis pa jūsu tīklu.
 
-2c. **VĀJŠ Wi-Fi signāls ir cita problēma.** Ja Toolkit saka *„WiFi signāls pārāk vājš video”*
-   ar rādījumu **-75 dBm** vai zemāku, neviens rūtera iestatījums nepalīdzēs — pļāvēja paša
-   Wi-Fi ir pārāk vājš, lai pārraidītu video no vietas, kur tas stāv. Pārvietojiet pļāvēju tuvāk, pievienojiet
-   piekļuves punktu / pastiprinātāju pie zāliena vai kamerai lietojiet 4G. (Telemetrija un komandas ir
-   niecīgas un pārdzīvo vāju savienojumu ilgi pēc tam, kad video apstājas.)
+2c. **VĀJŠ Wi-Fi signāls ir cita problēma.** Ja Toolkit saka *„Wi-Fi signāls pārāk vājš video“* ar
+   rādījumu 5 dBm vai vairāk zem jūsu Wi-Fi līmeņa (**Iestatījumi → Kamera**; -75 dBm pie
+   noklusējuma -70), neviens rūtera iestatījums nepalīdzēs — pļāvēja paša Wi-Fi tur, kur tas stāv,
+   ir pārāk vājš video straumei. Pārvietojiet pļāvēju tuvāk, pievienojiet piekļuves punktu /
+   pastiprinātāju zālāja tuvumā, izmantojiet kamerai 4G — vai, ja attēls ar šādu signālu jūsu
+   dārzā tiešām darbojas, pazeminiet līmeni. (Telemetrija un komandas ir niecīgas un pārdzīvo vāju
+   savienojumu ilgi pēc tam, kad video apstājas.)
 3. **Piespiedu izvēle.** Vadīkla **Kameras savienojums** (Auto / WiFi / 4G) ļauj izvēlēties. Ja jūsu
    pļāvējs vienmēr darbojas tikai mobilajā tīklā, iestatiet **4G**.
-4. **Tas pats vienreiz mēģina vēlreiz** uz 4G, pēc tam skaidri pasaka, ka nevarēja startēt, nevis
-   griežas mūžīgi. Straume, kas pārtrūkst vidū, saka **„savienojums zudis”**.
+4. **Tā atkārtoti savienojas pati.** *(v1.55)* Zaudēts vai sastindzis attēls tiek mēģināts atkal
+   ik pēc 5 sekundēm katrā savienojuma režīmā — tikai Wi-Fi gaida, līdz pļāvēja Wi-Fi signāls
+   sasniedz jūsu Wi-Fi līmeni, tikai 4G mēģina laikā (vai tikai virs jūsu iestatītā 4G līmeņa) — un
+   statusa rinda rāda pašreizējo rādījumu un gaidīto līmeni. *(v1.56)* Šos līmeņus un noteikumu, pēc
+   kura Auto pamet Wi-Fi (zaudētie kadri vai Wi-Fi signāla līmenis), iestatāt jūs paši sadaļā
+   **Iestatījumi → Kamera**, katram pļāvējam. Pļāvējam, kas tālākajā stūrī strādā pie -85 dBm,
+   vajag tikai zemāku līmeni.
 5. **Uz macOS vai Linux pirms v1.44.0 Wi-Fi kamera nedarbojās nemaz.** Tai vajadzīgs
    komponents (ffmpeg) netika instalēts, tāpēc tā klusām pārgāja uz **4G — mobilajiem datiem** katrā
    sesijā. Atjaunināšana to novērš — un kopš v1.50.2 ffmpeg vispār netiek lietots: Wi-Fi kamera darbojas ar

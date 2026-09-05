@@ -41,10 +41,16 @@ Kaamera edastab pilti olenemata sellest, kas niiduk on sinu kodusel **Wi-Fi**-l 
   või vali **4G**, kui sinu niiduk töötab alati ainult mobiilsidevõrgus. See on mõlemas kaameravaates ja
   täisekraanil. *(v1.55)* Sinu valik salvestatakse serverisse, nii et iga brauser ja telefon avaneb
   viimati valitud režiimis.
-- *(v1.55)* **Kaamera ühendub ise uuesti** pärast kadunud või külmunud pilti igas ühendusrežiimis:
-  see proovib uuesti **iga 5 sekundi järel** — Wi-Fi puhul alles siis, kui niiduki enda Wi-Fi signaal
-  on vähemalt **-70 dBm** — ja näitab ootamise ajal signaali otsenäitu. See proovib edasi nii kaua,
-  kui kaamera on avatud.
+- *(v1.55)* **Kaamera ühendub ise uuesti** pärast kadunud või tardunud pilti, igas ühendusrežiimis:
+  see proovib **iga 5 sekundi järel** — ainult Wi-Fi režiimis niipea, kui niiduki enda Wi-Fi signaal
+  saavutab sinu Wi-Fi taseme (**-70 dBm**, kui sa seda ei muutnud) — ja näitab ootamise ajal signaali
+  otsenäitu. See proovib edasi nii kaua, kui kaamera on avatud.
+- *(v1.56)* **Signaalitasemed sead sina ise**, niiduki kaupa, **Seaded → Kaamera** all: Wi-Fi
+  signaal, mille juures ainult Wi-Fi uuesti ühendub, valikuline 4G miinimumsignaal enne iga 4G
+  katset, reegel, mille järgi Automaatne Wi-Fist 4G kasuks lahkub (kadunud kaadrid sekundis või Wi-Fi
+  signaalitase, kummalgi oma liugur), ja Wi-Fi signaal, mille juures Automaatne naaseb. Otserida
+  näitab niiduki praegusi Wi-Fi ja 4G näite, nii et valid taseme tegeliku numbri järgi. Vaata
+  **[Seaded](Settings-Tab-et)**.
 
 > ### 📍 See, kuhu Toolkiti paigaldad, on oluline — ainult kaamera jaoks
 > Kõik muu käib läbi pilve, nii et Toolkit võib elada **mis tahes pidevalt töötavas arvutis

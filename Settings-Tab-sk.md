@@ -78,6 +78,29 @@ Prihláste sa z **ktoréhokoľvek regiónu** — USA, Európa, Sydney, Hongkong 
 na prepnutie regiónu alebo účtu. Ak sa vaša kosačka v zozname neobjaví, takmer vždy je za tým
 región. Pozri **[Prvé spustenie a prihlásenie](First-Run-and-Sign-In-sk)**.
 
+## 📶 Kamera — úrovne signálu 🧰
+
+*(v1.56)* Kedy sa živá kamera znova pripojí a kedy **Automaticky** prepína medzi Wi-Fi a 4G, boli
+doteraz pevné čísla vo vnútri Toolkitu. Teraz si ich nastavíte sami, **pre každú kosačku**, a
+ukladajú sa priamo v Toolkite – takže každý prehliadač a telefón, z ktorého sa prihlásite, používa
+rovnaké úrovne a aktualizácia ich zachová. Predvolené hodnoty sú presne to, čo Toolkit robil, kým
+tieto ovládacie prvky existovali, takže sa nič nezmení, kým nepohnete posuvníkom.
+
+| Ovládací prvok | Predvolené | Čo robí |
+|---|---|---|
+| **Iba Wi-Fi — znova pripojiť, keď je Wi-Fi signál aspoň** | -70 dBm | Po strate obrazu v režime iba Wi-Fi Toolkit počká, kým kosačka vo vašej sieti dvakrát po sebe odpovie s týmto signálom alebo lepším, a potom sa sama znova pripojí. Znížte ju (smerom k -95 dBm), ak vaša kosačka pracuje v časti záhrady so slabým signálom a kamera sa tam nikdy nevrátila. |
+| **Pred každým pokusom 4G počkať na minimálny signál 4G** | Vypnuté | Vypnuté: stratený obraz 4G sa skúša znova každých 5 sekúnd bez ohľadu na signál. Zapnuté: každý pokus najprv počká, kým signál 4G kosačky dosiahne posuvník, ktorý sa potom zobrazí (predvolené -90 dBm). Kosačka, ktorá nehlási žiadnu hodnotu 4G, aj tak skúša načas. |
+| **Automaticky — opustiť Wi-Fi v prospech 4G podľa** | Stratené snímky, 5 za sekundu | Čo prinúti Automaticky vzdať sa obrazu cez Wi-Fi. **Stratené snímky** posudzujú samotný obraz: dve sekundy po sebe, keď sa stratí viac snímok než číslo na posuvníku oproti bežnej frekvencii (obraz beží približne 10 snímok za sekundu, takže 5 je polovica), prepnú na 4G. **Wi-Fi signál (dBm)** posudzuje signál hlásený kosačkou: tri čítania po sebe na úrovni posuvníka alebo pod ňou prepnú a signál, ktorý je takto nízky už pri otvorení kamery, ide rovno na 4G. Obraz pod 3 snímky za sekundu je vždy dôvodom na prepnutie. |
+| **Automaticky — vrátiť sa na Wi-Fi, keď je Wi-Fi signál aspoň** | -70 dBm | Keď je Automaticky na 4G, kontroluje každých 8 sekúnd; dve kontroly po sebe s týmto signálom alebo lepším vrátia obraz na Wi-Fi a prestanú používať mobilné dáta. Vždy sa drží aspoň 5 dBm nad úrovňou opustenia, aby Automaticky nemohlo preskakovať tam a späť – pohnete jedným posuvníkom a druhý ho nasleduje, a Toolkit vám to povie. |
+
+**Práve teraz** ukazuje aktuálne hodnoty Wi-Fi a 4G kosačky (a počas bežiaceho obrazu Wi-Fi v
+režime Automaticky aj jeho snímkovú frekvenciu a stratené snímky), takže úroveň nastavujete so
+skutočným číslom pred očami. **Obnoviť predvolené** vráti túto kosačku na čísla vyššie.
+
+dBm je sila signálu a je záporná: **bližšie k 0 je silnejší** – -65 dBm je silný, -95 dBm veľmi
+slabý. Samotná živá kamera a voľba Automaticky / Wi-Fi / 4G sú na
+**[karte Diaľkové ovládanie](Remote-Tab-sk)**.
+
 ## 🌙 Jazda v noci so svetlami 🧰
 
 Nastavte čas **Od/Do**. Svetlá sa rozsvietia automaticky — **ale len vtedy, keď kosačka

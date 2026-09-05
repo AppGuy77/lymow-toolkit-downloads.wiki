@@ -78,6 +78,29 @@ Log ind fra **enhver region** — US, Europa, Sydney, Hongkong — og der er en 
 i toppen til at skifte region eller konto. Hvis din plæneklipper ikke dukker op på listen, er
 regionen næsten altid grunden. Se **[Første start og login](First-Run-and-Sign-In-da)**.
 
+## 📶 Kamera — signalniveauer 🧰
+
+*(v1.56)* Hvornår livekameraet forbinder igen, og hvornår **Auto** skifter mellem Wi-Fi og 4G, var
+indtil nu faste tal inde i Toolkittet. Nu sætter du dem selv, **pr. plæneklipper**, og de gemmes i
+selve Toolkittet — så alle browsere og telefoner, du logger ind fra, bruger de samme niveauer, og en
+opdatering beholder dem. Standardværdierne er præcis det, Toolkittet gjorde, før disse skydere
+fandtes, så intet ændrer sig, før du flytter en skyder.
+
+| Indstilling | Standard | Hvad den gør |
+|---|---|---|
+| **Kun Wi-Fi — forbind igen, når Wi-Fi-signalet er mindst** | -70 dBm | Efter et tabt billede i tilstanden kun Wi-Fi venter Toolkittet, til plæneklipperen svarer på dit netværk med dette signal eller bedre to gange i træk, og forbinder så igen af sig selv. Sænk det (mod -95 dBm), hvis din plæneklipper arbejder med svagt signal i en del af haven, og kameraet aldrig kom tilbage der. |
+| **Vent på et minimum for 4G-signal før hvert 4G-forsøg** | Fra | Fra: et tabt 4G-billede forsøges igen hvert 5. sekund uanset signalet. Til: hvert forsøg venter først, til plæneklipperens 4G-signal når den skyder, der så vises (standard -90 dBm). En plæneklipper, der ikke rapporterer noget 4G-tal, forsøger stadig til tiden. |
+| **Auto — forlad Wi-Fi til fordel for 4G ved** | Tabte billeder, 5 i sekundet | Hvad der får Auto til at opgive Wi-Fi-billedet. **Tabte billeder** bedømmer selve billedet: to sekunder i træk, hvor der tabes flere billeder end skyderens tal i forhold til den normale hastighed (billedet kører med cirka 10 billeder i sekundet, så 5 er halvdelen), skifter til 4G. **Wi-Fi-signal (dBm)** bedømmer det signal, plæneklipperen rapporterer: tre målinger i træk på eller under skyderen skifter, og et signal, der allerede er så lavt, når kameraet åbnes, går direkte til 4G. Et billede under 3 billeder i sekundet er altid en grund til at skifte. |
+| **Auto — tilbage til Wi-Fi, når Wi-Fi-signalet er mindst** | -70 dBm | Mens Auto er på 4G, tjekker den hvert 8. sekund; to tjek i træk med dette signal eller bedre bringer billedet tilbage til Wi-Fi og stopper brugen af mobildata. Holdes altid mindst 5 dBm over forlad-niveauet, så Auto ikke kan hoppe frem og tilbage — flytter du den ene skyder, følger den anden med, og Toolkittet siger det. |
+
+**Lige nu** viser plæneklipperens aktuelle Wi-Fi- og 4G-målinger (og, mens et Auto-Wi-Fi-billede
+kører, dets billedhastighed og tabte billeder), så du sætter et niveau med det rigtige tal foran dig.
+**Gendan standarder** sætter den plæneklipper tilbage til tallene ovenfor.
+
+dBm er signalstyrke, og den er negativ: **tættere på 0 er stærkere** — -65 dBm er stærkt, -95 dBm
+meget svagt. Selve livekameraet, og valget Auto / Wi-Fi / 4G, findes på
+**[fanen Fjernstyring](Remote-Tab-da)**.
+
 ## 🌙 Kør om natten med lys 🧰
 
 Sæt et **Fra/Til**-tidspunkt. Lyset tændes automatisk — **men kun mens plæneklipperen

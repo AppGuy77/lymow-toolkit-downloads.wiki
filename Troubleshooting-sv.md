@@ -121,9 +121,21 @@ Före v1.50.3 kunde starten av en klippning i tysthet radera en del av en zons l
 
    Inget är fel på din klippare eller Toolkit när det här händer: **4G fortsätter fungera** eftersom det går ut via molnet i stället för över ditt eget nätverk.
 
-2c. **En SVAG Wi-Fi-signal är ett annat problem.** Om Toolkit säger *”WiFi-signalen är för svag för video”* med ett värde på eller under **-75 dBm** hjälper ingen routerinställning — klipparens eget Wi-Fi är för svagt för att bära en videoström från där den står. Flytta klipparen närmare, sätt upp en accesspunkt/förlängare nära gräsmattan, eller använd 4G för kameran. (Telemetri och kommandon är små och överlever en svag länk långt efter att videon slutat.)
+2c. **En SVAG Wi-Fi-signal är ett annat problem.** Om Toolkit säger *”Wi-Fi-signalen är för svag för
+   video”* med ett värde 5 dBm eller mer under din Wi-Fi-nivå (**Inställningar → Kamera**; -75 dBm
+   vid standarden -70) hjälper ingen routerinställning — klipparens eget Wi-Fi är för svagt för att
+   bära en videoström från där den står. Flytta klipparen närmare, sätt upp en accesspunkt/förlängare
+   nära gräsmattan, använd 4G för kameran — eller sänk nivån, om bilden faktiskt fungerar vid den
+   signalen på din tomt. (Telemetri och kommandon är små och överlever en svag länk långt efter att
+   videon slutat.)
 3. **Tvinga det.** Kontrollen **Kameralänk** (Auto / Wi-Fi / 4G) låter dig välja. Om din klippare bara någonsin kör på mobildata, sätt **4G**.
-4. **Den försöker igen en gång av sig själv** på 4G, och säger sedan rakt ut att den inte kunde starta i stället för att snurra för evigt. En ström som bryts mitt i säger **”anslutningen bröts”**.
+4. **Den återansluter av sig själv.** *(v1.55)* En tappad eller frusen bild försöks igen var 5:e
+   sekund i alla länklägen — enbart Wi-Fi väntar tills klipparens Wi-Fi-signal når din Wi-Fi-nivå,
+   enbart 4G försöker igen i tid (eller bara över en 4G-nivå du satt) — och statusraden visar den
+   aktuella mätningen och nivån den väntar på. *(v1.56)* De nivåerna, och regeln Auto använder för att
+   lämna Wi-Fi (tappade bilder eller en Wi-Fi-signalnivå), sätter du själv under **Inställningar →
+   Kamera**, per klippare. En klippare som jobbar vid -85 dBm i bortersta hörnet behöver bara en
+   lägre nivå.
 5. **På macOS eller Linux, före v1.44.0, fungerade Wi-Fi-kameran aldrig över huvud taget.** En komponent den behöver (ffmpeg) var inte installerad, så den föll i tysthet tillbaka på **4G — mobildata**, vid varje session. En uppdatering löser det — och från v1.50.2 används ffmpeg inte alls: Wi-Fi-kameran körs på en mycket mindre hjälpare (go2rtc) som installationsprogrammet sätter upp åt dig, och säger till om det inte går.
 6. **På macOS, installera med `sudo`.** Utan det körs Toolkit som en vanlig bakgrundsapp, och macOS hindrar sådana från att nå enheter på ditt eget nätverk — kameran misslyckas med **”No route to host”** trots att klipparen är nåbar. Se **[Installera på macOS](Install-macOS-sv)**.
 

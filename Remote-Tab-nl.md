@@ -29,7 +29,16 @@ De camera streamt of de maaier nu op je **WiFi** thuis zit of buiten op **4G/mob
 - De status **zegt altijd welke van de twee je gebruikt**, zodat je weet wanneer je mobiele
   data verbruikt.
 - Met de bediening **Cameraverbinding** (**Auto / Wi-Fi / 4G**) kun je hem forceren. Laat hem op **Auto**, of kies **4G** als je maaier alleen via mobiel netwerk werkt. Hij staat in beide cameraweergaven en in het volledige scherm. *(v1.55)* Je keuze wordt op de server opgeslagen, zodat elke browser en telefoon opent in de laatst gekozen modus.
-- *(v1.55)* **De camera verbindt zichzelf opnieuw** na een verloren of bevroren beeld, in elke verbindingsmodus: hij probeert het **elke 5 seconden** – bij alleen Wi-Fi zodra het eigen wifi-signaal van de maaier minstens **-70 dBm** is – en toont de actuele signaalwaarde terwijl hij wacht. Hij blijft proberen zolang de camera open is.
+- *(v1.55)* **De camera verbindt zichzelf opnieuw** na een verloren of bevroren beeld, in elke
+  verbindingsmodus: hij probeert het **elke 5 seconden** – bij alleen Wi-Fi zodra het eigen
+  wifi-signaal van de maaier je Wi-Fi-niveau haalt (**-70 dBm** tenzij je het veranderde) – en toont
+  de actuele signaalwaarde terwijl hij wacht. Hij blijft proberen zolang de camera open is.
+- *(v1.56)* **De signaalniveaus stel je zelf in**, per maaier, onder **Instellingen → Camera**: het
+  wifi-signaal waarbij alleen Wi-Fi opnieuw verbindt, een optioneel minimaal 4G-signaal vóór elke
+  4G-poging, de regel waarmee Auto wifi verlaat voor 4G (verloren beelden per seconde, of een
+  wifi-signaalniveau, elk met een eigen schuifregelaar) en het wifi-signaal waarbij Auto terugkeert.
+  Een liveregel toont de actuele wifi- en 4G-waarden van de maaier, zodat je een niveau kiest op
+  basis van het echte getal. Zie **[Instellingen](Settings-Tab-nl)**.
 
 > ### 📍 Waar je de Toolkit installeert maakt uit — alleen voor de camera
 > Al het andere loopt via de cloud, dus de Toolkit kan op **elke altijd-aan computer

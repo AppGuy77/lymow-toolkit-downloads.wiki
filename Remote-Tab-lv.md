@@ -41,10 +41,16 @@ Kamera straumē neatkarīgi no tā, vai pļāvējs ir jūsu mājas **Wi-Fi** tī
   vai izvēlieties **4G**, ja jūsu pļāvējs vienmēr darbojas tikai mobilajā tīklā. Tā ir abos kameras skatos un
   pilnekrānā. *(v1.55)* Jūsu izvēle tiek saglabāta serverī, tāpēc katrs pārlūks un tālrunis atveras
   pēdējā izvēlētajā režīmā.
-- *(v1.55)* **Kamera atjauno savienojumu pati** pēc zaudēta vai sastinguša attēla katrā saites
-  režīmā: tā mēģina atkal **ik pēc 5 sekundēm** — Wi-Fi tikai tad, kad pļāvēja paša Wi-Fi signāls
-  ir vismaz **-70 dBm** — un gaidot rāda signāla tiešo rādījumu. Tā turpina mēģināt tik ilgi,
-  kamēr kamera ir atvērta.
+- *(v1.55)* **Kamera atkārtoti savienojas pati** pēc zaudēta vai sastinguša attēla, katrā
+  savienojuma režīmā: tā mēģina **ik pēc 5 sekundēm** — režīmā tikai Wi-Fi, tiklīdz pļāvēja paša Wi-Fi
+  signāls sasniedz jūsu Wi-Fi līmeni (**-70 dBm**, ja vien jūs to nemainījāt) — un gaidot rāda
+  signāla tiešo rādījumu. Tā turpina mēģināt tik ilgi, kamēr kamera ir atvērta.
+- *(v1.56)* **Signāla līmeņus iestatāt jūs paši**, katram pļāvējam, sadaļā **Iestatījumi → Kamera**:
+  Wi-Fi signāls, pie kura tikai Wi-Fi atkārtoti savienojas, neobligāts minimālais 4G signāls pirms
+  katra 4G mēģinājuma, noteikums, pēc kura Auto pamet Wi-Fi par labu 4G (zaudētie kadri sekundē vai
+  Wi-Fi signāla līmenis, katram savs slīdnis), un Wi-Fi signāls, pie kura Auto atgriežas. Tiešraides
+  rinda rāda pļāvēja pašreizējos Wi-Fi un 4G rādījumus, lai līmeni izvēlētos pēc īstā skaitļa. Skatiet
+  **[Iestatījumi](Settings-Tab-lv)**.
 
 > ### 📍 Tam, kur instalējat Toolkit, ir nozīme — tikai kamerai
 > Viss pārējais notiek caur mākoni, tāpēc Toolkit var atrasties **jebkurā pastāvīgi ieslēgtā datorā
