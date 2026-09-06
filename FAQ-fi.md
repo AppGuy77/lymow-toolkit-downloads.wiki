@@ -129,7 +129,7 @@ arvaa. Keskeytynyt leikkuu ei laske.
 
 **Miksi satelliittikuva on sivussa alueistani?**
 Satelliittikuvat ovat yleensä metrin pari pielessä. Käytä **🔓 Lukitse / kohdista kuva** -toimintoa ja vedä
-*kuva* paikalleen — **alueesi eivät koskaan liiku**, ja kohdistus muistetaan.
+*kuva* paikalleen — **alueesi eivät koskaan liiku**, ja kohdistus muistetaan. Se tallennetaan Toolkitiin pihalle ja kuvalähteelle, joten jokainen selain ja jokainen sen pihan leikkuri näyttää saman kohdistetun kuvan.
 
 **Voinko leikata kahden eri kartan alueita yhdellä ajolla?**
 Kyllä — **Käytä useita karttoja**. Molemmilla kartoilla on oltava sama latausasema ja RTK-tukiasema. Virallinen sovellus

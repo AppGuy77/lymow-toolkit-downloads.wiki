@@ -87,7 +87,7 @@ Använd **Avbryt** i stället för Klart — varje inställningsfönster har en,
 Fräschhet krediterar bara zoner som en **slutförd** klippning faktiskt rapporterade som klippta. Den gissar aldrig. En avbruten klippning räknas inte.
 
 **Varför är satellitbilden förskjuten i förhållande till mina zoner?**
-Satellitbilder ligger i allmänhet någon meter fel. Använd **🔓 Lås / justera bild** för att dra *bilden* på plats — **dina zoner flyttas aldrig**, och justeringen kommer ihåg.
+Satellitbilder ligger i allmänhet någon meter fel. Använd **🔓 Lås / justera bild** för att dra *bilden* på plats — **dina zoner flyttas aldrig**, och justeringen kommer ihåg. Den sparas i Toolkitet för trädgården och bildkällan, så varje webbläsare, och varje klippare i den trädgården, visar samma justerade bild.
 
 **Kan jag klippa zoner från två olika kartor i en och samma körning?**
 Ja — **Använd flera kartor**. Båda kartorna måste dela samma laddstation och RTK-bas. Den officiella appen kan inte göra det alls.

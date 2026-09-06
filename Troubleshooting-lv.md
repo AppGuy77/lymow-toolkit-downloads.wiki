@@ -127,6 +127,10 @@ atšķirt īstu problēmu no vienkārši klusa brīža.
 
 ---
 
+## 🔴 Galvene rāda "nav izvēlēts neviens pļāvējs", "neizdevās izveidot savienojumu" vai "pēc restartēšanas neizdevās atjaunot savienojumu"
+
+Galvene nosauc patieso stāvokli viena vārda "bezsaistē" vietā. **"nav izvēlēts neviens pļāvējs — izvēlieties to augstāk"** nozīmē, ka šajā Toolkit vēl nekas nav izvēlēts: izvēlieties pļāvēju no saraksta. **"savienojas…"** nozīmē, ka jūsu izvēle tiek savienota. **"neizdevās izveidot savienojumu: …"** un **"pēc restartēšanas neizdevās atjaunot savienojumu: …"** nes iemeslu, ko Toolkit saņēma no mākoņa — beidzies pieteikšanās termiņš, nav interneta vai cita lietotne tur konta savienojumu — un tas pats iemesls ir Toolkit žurnālā. Pārlūks, kas jūsu Toolkit nekad nav atvērts (tālrunis, attālā saite, otrs dators), atveras uz tā paša pļāvēja kā jebkurš cits pārlūks, tāpēc tur to izvēlēties nevajadzētu.
+
 ## 🎯 Zona pļauj ar nepareizu rakstu vai iestatījumiem
 
 Pirms v1.50.3 pļaušanas sākšana varēja klusām izdzēst daļu no zonas saglabātajiem iestatījumiem
@@ -347,6 +351,8 @@ Ja failu nevar nolasīt, Toolkit to pasaka, nevis klusām ignorē.
   nevis apgalvo, ka izdevās.
 
 ---
+
+Viss, ko iestatāt, tiek saglabāts pašā Toolkit, tāpēc tas seko jums uz katru pārlūku un tālruni: kartes izskats (satelīts, ielu karte, attēlu avots), pārklājumi, tālvadības braukšanas ātrums, kursorsviras izmērs un atcerētais pļaušanas augstums, kameras keep-alive un piespraustās vadīklas, kalendāra skats, atvērtā Iestatījumu sadaļa, pļaušanas secība un vairākkārtējās pļaušanas piegājieni. Pārlūks, kas iestatīja kartes izskatu pirms v1.54.2, nodod šīs izvēles Toolkit nākamajā atvēršanas reizē.
 
 ## 🪟 Windows Defender atzīmēja instalētāju
 

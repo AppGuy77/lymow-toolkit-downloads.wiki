@@ -35,7 +35,7 @@ Je echte RTK-zones, getekend over een satellietfoto of stratenkaart.
   verbinding. Dezelfde keuze geldt voor de minikaart in de cameraweergaven.
 - **🔓 Beeld vastzetten / uitlijnen** — satellietfoto's zitten meestal een paar meter verschoven. Ontgrendel,
   **sleep de foto** tot hij precies over je echte zones valt en zet hem dan weer vast. **Je zones
-  bewegen nooit — alleen de achtergrondfoto**, en de uitlijning wordt onthouden.
+  bewegen nooit — alleen de achtergrondfoto**, en de uitlijning wordt onthouden. Ze hoort bij de **tuin en de fotobron**, niet bij een maaier of een browser: elke browser die je opent, en elke maaier in dezelfde tuin, ziet dezelfde uitgelijnde foto. De foto kan ook op een telefoon versleept worden.
 - De maaier, het laadstation en het RTK-basisstation worden op **ware grootte** getekend (de maaier is 56 cm
   breed) en blijven op de juiste schaal terwijl je in- en uitzoomt. De maaier glijdt soepel tussen GPS-updates door
   in plaats van te springen.

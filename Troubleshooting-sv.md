@@ -97,6 +97,10 @@ Sidhuvudet skiljer också på **”återansluter…”** och en frisk inaktiv an
 
 ---
 
+## 🔴 Rubriken säger "ingen klippare vald", "kunde inte ansluta" eller "kunde inte återansluta efter omstarten"
+
+Rubriken anger det verkliga tillståndet i stället för det enda ordet "offline". **"ingen klippare vald — välj en ovan"** betyder att inget är valt på det här Toolkitet ännu: välj en klippare i listan. **"ansluter…"** betyder att ditt val håller på att anslutas. **"kunde inte ansluta: …"** och **"kunde inte återansluta efter omstarten: …"** bär orsaken som Toolkitet fick från molnet — en utgången inloggning, inget internet eller en annan app som håller kontots anslutning — och samma orsak finns i Toolkitets logg. En webbläsare som aldrig öppnats på ditt Toolkit (en telefon, fjärrlänken, en andra dator) öppnar på samma klippare som alla andra webbläsare, så du ska inte behöva välja en där.
+
 ## 🎯 En zon klipps med fel mönster eller inställningar
 
 Före v1.50.3 kunde starten av en klippning i tysthet radera en del av en zons lagrade inställningar på klipparen (klipparen byter ut en zons inställningar i sin helhet, och Toolkit skrev bara en delmängd) — en zon med anpassad vinkel klippte då det globala mönstret i stället. v1.50.3 rättar skrivningarna, men en zon som redan raderats förblir raderad tills den skrivs igen: **öppna den zonens inställningar och tryck på Spara en gång**. Händelseloggen visar sedan ”Zoninställningar skickade” och ”Zoninställningar bekräftade på klipparen” med allt som zonen faktiskt kommer att använda.
@@ -234,6 +238,8 @@ Om filen inte kan läsas säger Toolkit det i stället för att tyst ignorera de
 - Varje kartskrivning **läses tillbaka och bekräftas**. Om den inte tillämpades talar Toolkit om det i stället för att påstå att det lyckades.
 
 ---
+
+Allt du ställer in sparas i själva Toolkitet, så det följer dig till varje webbläsare och telefon: kartans utseende (satellit, gatukarta, bildkälla), överläggen, fjärrkontrollens körhastighet, joystickstorlek och ihågkomna klipphöjd, kamerans keep-alive och fästa reglage, kalendervyn, den öppna Inställningar-sektionen, klippordningen och multi-pass-passen. En webbläsare som ställde in kartans utseende före v1.54.2 lämnar över de valen till Toolkitet nästa gång den öppnas.
 
 ## 🪟 Windows Defender flaggade installationsprogrammet
 

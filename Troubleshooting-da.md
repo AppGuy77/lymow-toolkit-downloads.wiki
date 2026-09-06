@@ -93,6 +93,10 @@ Toppen skelner også mellem **„tilslutter igen…“** og en sund, inaktiv for
 
 ---
 
+## 🔴 Overskriften siger "ingen plæneklipper valgt", "kunne ikke oprette forbindelse" eller "kunne ikke genoprette forbindelsen efter genstarten"
+
+Overskriften nævner den reelle tilstand i stedet for det ene ord "offline". **"ingen plæneklipper valgt — vælg en ovenfor"** betyder, at der endnu ikke er valgt noget på dette Toolkit: vælg en plæneklipper på listen. **"tilslutter…"** betyder, at dit valg er ved at blive tilsluttet. **"kunne ikke oprette forbindelse: …"** og **"kunne ikke genoprette forbindelsen efter genstarten: …"** bærer den årsag, Toolkittet fik fra skyen — et udløbet login, intet internet eller en anden app, der holder kontoens forbindelse — og den samme årsag står i Toolkittets log. En browser, der aldrig har været åbnet på dit Toolkit (en telefon, fjernlinket, en anden computer), åbner på den samme plæneklipper som alle andre browsere, så du bør ikke skulle vælge en der.
+
 ## 🎯 En zone klippes med det forkerte mønster eller de forkerte indstillinger
 
 Før v1.50.3 kunne start af en klipning i det stille slette en del af en zones gemte indstillinger på plæneklipperen (plæneklipperen erstatter en zones indstillinger i ét hug, og Toolkittet skrev kun en delmængde) — en zone med tilpasset vinkel klippede så med det globale mønster i stedet. v1.50.3 retter skrivningerne, men en zone, der allerede var slettet, forbliver slettet, indtil den skrives igen: **åbn den zones indstillinger, og tryk på Gem én gang**. Hændelsesloggen viser derefter „Zoneindstillinger sendt“ og „Zoneindstillinger bekræftet på plæneklipperen“ med alt det, zonen faktisk vil bruge.
@@ -230,6 +234,8 @@ Kan filen ikke læses, siger Toolkittet det i stedet for at ignorere den i det s
 - Hver skrivning til kortet **læses tilbage og bekræftes**. Slog den ikke igennem, fortæller Toolkittet dig det i stedet for at påstå succes.
 
 ---
+
+Alt, hvad du indstiller, gemmes i selve Toolkittet, så det følger dig til alle browsere og telefoner: kortets udseende (satellit, vejkort, billedkilde), overlejringerne, fjernbetjeningens kørehastighed, joystickstørrelse og huskede klippehøjde, kameraets keep-alive og fastgjorte knapper, kalendervisningen, det åbne afsnit i Indstillinger, klipperækkefølgen og multi-pass-gennemløbene. En browser, der indstillede kortets udseende før v1.54.2, giver de valg videre til Toolkittet, næste gang den åbner.
 
 ## 🪟 Windows Defender markerede installationsprogrammet
 

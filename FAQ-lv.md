@@ -129,7 +129,7 @@ neminas. Pārtraukta pļaušana neskaitās.
 
 **Kāpēc satelīta foto ir nobīdīts pret manām zonām?**
 Satelīta attēli parasti ir par pāris metriem nost. Lietojiet **🔓 Atbloķēt attēlu / 🔒 Fiksēt attēlu**, lai ievilktu
-*foto* vietā — **jūsu zonas nekad nekustas**, un izlīdzinājums tiek atcerēts.
+*foto* vietā — **jūsu zonas nekad nekustas**, un izlīdzinājums tiek atcerēts. Tas tiek saglabāts Toolkit pagalmam un attēlu avotam, tāpēc katrs pārlūks un katrs tā pagalma pļāvējs rāda vienu un to pašu izlīdzināto foto.
 
 **Vai varu vienā reizē pļaut zonas no divām dažādām kartēm?**
 Jā — **Izmantot vairākas kartes**. Abām kartēm jābūt vienai un tai pašai stacijai un RTK bāzes stacijai. Oficiālā lietotne

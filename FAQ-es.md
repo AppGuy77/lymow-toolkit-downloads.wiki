@@ -129,7 +129,7 @@ adivina. Un corte interrumpido no cuenta.
 
 **¿Por qué la foto de satélite está desplazada respecto a mis zonas?**
 Las imágenes de satélite suelen estar desplazadas algo menos de un metro. Usa **🔓 Bloquear / alinear imágenes** para arrastrar la
-*foto* a su sitio — **tus zonas nunca se mueven**, y la alineación se recuerda.
+*foto* a su sitio — **tus zonas nunca se mueven**, y la alineación se recuerda. Se guarda en el Toolkit para el jardín y la fuente de imágenes, así que cada navegador, y cada robot de ese jardín, muestra la misma foto alineada.
 
 **¿Puedo cortar zonas de dos mapas distintos en una sola ejecución?**
 Sí — **Usar varios mapas**. Ambos mapas deben compartir la misma estación de carga y la misma base RTK. La aplicación oficial

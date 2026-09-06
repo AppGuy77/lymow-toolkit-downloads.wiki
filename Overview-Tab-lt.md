@@ -35,7 +35,7 @@ Jūsų tikros RTK zonos, nupieštos ant palydovinių arba gatvių vaizdų.
   ryšiui. Toks pat pasirinkimas taikomas ir mažam žemėlapiui kameros vaizduose.
 - **🔓 Užrakinti / sulygiuoti vaizdą** — palydovinės nuotraukos paprastai būna keliais dešimtimis centimetrų nuo tikros vietos. Atrakinkite,
   **tempkite nuotrauką**, kol ji sutaps su jūsų tikromis zonomis, tada vėl užrakinkite. **Jūsų zonos
-  niekada nejuda — juda tik fono vaizdas**, o sulygiavimas įsimenamas.
+  niekada nejuda — juda tik fono vaizdas**, o sulygiavimas įsimenamas. Jis priklauso **kiemui ir vaizdų šaltiniui**, o ne vejapjovei ar naršyklei: kiekviena atidaryta naršyklė ir kiekviena to paties kiemo vejapjovė rodo tą pačią sulygiuotą nuotrauką. Nuotrauką galima tempti ir telefone.
 - Vejapjovė, stotelė ir RTK bazė piešiamos **tikru realaus pasaulio dydžiu** (vejapjovė yra 22 colių
   pločio) ir išlieka tinkamo dydžio keičiant mastelį. Vejapjovė sklandžiai slysta tarp GPS atnaujinimų,
   o ne šokinėja.

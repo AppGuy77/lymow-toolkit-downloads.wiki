@@ -126,6 +126,10 @@ elkülöníthető a valódi probléma a csendes állapottól.
 
 ---
 
+## 🔴 A fejléc szerint „nincs fűnyíró kiválasztva”, „nem sikerült csatlakozni” vagy „az újraindítás után nem sikerült újracsatlakozni”
+
+A fejléc a valós állapotot nevezi meg az egyetlen „offline” szó helyett. A **„nincs fűnyíró kiválasztva – válasszon egyet fent”** azt jelenti, hogy ezen a Toolkiten még semmi sincs kiválasztva: válasszon egy fűnyírót a listából. A **„csatlakozás…”** azt jelenti, hogy a választása éppen csatlakozik. A **„nem sikerült csatlakozni: …”** és az **„az újraindítás után nem sikerült újracsatlakozni: …”** azt az okot hordozza, amelyet a Toolkit a felhőtől kapott – lejárt bejelentkezés, nincs internet, vagy egy másik alkalmazás tartja a fiók kapcsolatát –, és ugyanez az ok a Toolkit naplójában is szerepel. Egy böngésző, amely még sosem nyílt meg az Ön Toolkitjén (egy telefon, a távoli hivatkozás, egy második számítógép), ugyanazon a fűnyírón nyílik meg, mint minden más böngésző, így ott nem kellene választania.
+
 ## 🎯 Egy zóna rossz mintával vagy beállításokkal nyír
 
 A v1.50.3 előtt a nyírás indítása észrevétlenül törölhette egy zóna tárolt beállításainak egy részét a fűnyírón
@@ -345,6 +349,8 @@ Ha a fájl nem olvasható, a Toolkit ezt kiírja, ahelyett hogy csendben figyelm
   ahelyett hogy sikert jelentene.
 
 ---
+
+Minden beállítás magában a Toolkitben tárolódik, így minden böngészőbe és telefonra követi Önt: a térkép megjelenése (műhold, utcatérkép, képforrás), a rétegek, a távirányítás haladási sebessége, joystick-mérete és megjegyzett vágási magassága, a kamera keep-alive funkciója és rögzített kezelőszervei, a naptárnézet, a megnyitott Beállítások-szakasz, a nyírási sorrend és a többmenetes nyírás menetei. Az a böngésző, amely a v1.54.2 előtt állította be a térkép megjelenését, a következő megnyitáskor átadja ezeket a választásokat a Toolkitnek.
 
 ## 🪟 A Windows Defender megjelölte a telepítőt
 

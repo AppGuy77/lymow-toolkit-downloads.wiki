@@ -93,6 +93,10 @@ L'intestazione distingue anche **«riconnessione…»** da una connessione inatt
 
 ---
 
+## 🔴 L'intestazione dice "nessun robot selezionato", "connessione non riuscita" o "riconnessione non riuscita dopo il riavvio"
+
+L'intestazione indica lo stato reale invece della sola parola "offline". **"nessun robot selezionato: scegline uno qui sopra"** significa che su questo Toolkit non è ancora selezionato nulla: scegli un robot dall'elenco. **"connessione…"** significa che la tua scelta si sta collegando. **"connessione non riuscita: …"** e **"riconnessione non riuscita dopo il riavvio: …"** riportano il motivo che il Toolkit ha ricevuto dal cloud (un accesso scaduto, nessuna connessione a internet, o un'altra app che tiene la connessione dell'account), e lo stesso motivo è nel log del Toolkit. Un browser che non si è mai aperto sul tuo Toolkit (un telefono, il link remoto, un secondo computer) si apre sullo stesso robot di ogni altro browser, quindi lì non dovresti doverne scegliere uno.
+
 ## 🎯 Una zona viene tagliata con il motivo o le impostazioni sbagliate
 
 Prima della v1.50.3, avviare un taglio poteva cancellare in silenzio parte delle impostazioni di una zona memorizzate sul robot (il robot sostituisce le impostazioni di una zona per intero, e il Toolkit ne scriveva solo una parte) — una zona con angolo personalizzato veniva tagliata con il motivo globale. La v1.50.3 corregge le scritture, ma una zona già cancellata resta cancellata finché non viene scritta di nuovo: **apri le impostazioni di quella zona e premi Salva una volta**. Il registro eventi mostrerà allora «Impostazioni della zona inviate» e «Impostazioni della zona confermate sul robot» con tutto ciò che la zona userà davvero.
@@ -231,6 +235,8 @@ Se il file non può essere letto, il Toolkit lo dice invece di ignorarlo in sile
 - Ogni scrittura sulla mappa viene **riletta e confermata**. Se non è stata applicata, il Toolkit te lo dice invece di dichiarare il successo.
 
 ---
+
+Tutto ciò che imposti viene salvato nel Toolkit stesso, quindi ti segue in ogni browser e telefono: l'aspetto della mappa (satellite, mappa stradale, fonte di immagini), le sovrapposizioni, la velocità di guida, la dimensione del joystick e l'altezza di taglio memorizzata del telecomando, il keep-alive e i controlli fissati della telecamera, la vista del calendario, la sezione Impostazioni aperta, l'ordine di taglio e i passaggi multi-pass. Un browser che ha impostato l'aspetto della mappa prima della v1.54.2 consegna quelle scelte al Toolkit alla prossima apertura.
 
 ## 🪟 Windows Defender ha segnalato l'installer
 

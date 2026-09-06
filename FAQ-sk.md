@@ -129,7 +129,7 @@ nič neháda. Prerušené kosenie sa nepočíta.
 
 **Prečo je satelitná fotografia posunutá oproti mojim zónam?**
 Satelitné snímky bývajú spravidla posunuté o niekoľko desiatok centimetrov až metrov. Použite **🔓 Zamknúť / zarovnať snímky** a *fotografiu* potiahnite
-na správne miesto — **vaše zóny sa nikdy nepohnú** a zarovnanie sa zapamätá.
+na správne miesto — **vaše zóny sa nikdy nepohnú** a zarovnanie sa zapamätá. Ukladá sa v Toolkite pre záhradu a zdroj snímok, takže každý prehliadač a každá kosačka v tej záhrade ukazuje rovnakú zarovnanú fotografiu.
 
 **Môžem v jednom behu pokosiť zóny z dvoch rôznych máp?**
 Áno — **Použiť viac máp**. Obe mapy musia zdieľať tú istú stanicu a základňu RTK. Oficiálna aplikácia

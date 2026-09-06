@@ -35,7 +35,7 @@ Oikeat RTK-alueesi piirrettyinä satelliitti- tai katukartan päälle.
   hitaalla yhteydellä. Sama valinta koskee kameranäkymien pikkukarttaa.
 - **🔓 Lukitse / kohdista kuva** — satelliittikuvat ovat yleensä metrin tai pari sivussa. Poista lukitus,
   **raahaa kuvaa**, kunnes se osuu oikeiden alueidesi kohdalle, ja lukitse se sitten uudelleen. **Alueesi
-  eivät koskaan liiku — vain taustakuva liikkuu**, ja kohdistus muistetaan.
+  eivät koskaan liiku — vain taustakuva liikkuu**, ja kohdistus muistetaan. Se kuuluu **pihalle ja kuvalähteelle**, ei leikkurille tai selaimelle: jokainen avaamasi selain ja jokainen saman pihan leikkuri näyttää saman kohdistetun kuvan. Kuvaa voi raahata myös puhelimella.
 - Leikkuri, latausasema ja RTK-tukiasema piirretään **todellisessa koossaan** (leikkuri on 22 tuumaa
   leveä) ja pysyvät oikean kokoisina, kun zoomaat. Leikkuri liukuu pehmeästi GPS-päivitysten välillä
   sen sijaan, että hyppisi.

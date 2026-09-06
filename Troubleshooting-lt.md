@@ -127,6 +127,10 @@ skirti tikrą problemą nuo tylios pauzės.
 
 ---
 
+## 🔴 Antraštėje rašoma „nepasirinkta jokia vejapjovė“, „nepavyko prisijungti“ arba „po paleidimo iš naujo nepavyko prisijungti“
+
+Antraštė įvardija tikrąją būseną vietoj vieno žodžio „neprisijungta“. **„nepasirinkta jokia vejapjovė — pasirinkite ją aukščiau“** reiškia, kad šiame Toolkit dar niekas nepasirinkta: pasirinkite vejapjovę iš sąrašo. **„jungiamasi…“** reiškia, kad prie jūsų pasirinkimo jungiamasi. **„nepavyko prisijungti: …“** ir **„po paleidimo iš naujo nepavyko prisijungti: …“** nurodo priežastį, kurią Toolkit gavo iš debesijos — pasibaigęs prisijungimas, nėra interneto arba kita programėlė laiko paskyros ryšį — ir ta pati priežastis yra Toolkit žurnale. Naršyklė, kuri niekada nebuvo atidaryta jūsų Toolkit (telefonas, nuotolinė nuoroda, antras kompiuteris), atsidaro su ta pačia vejapjove kaip ir visos kitos naršyklės, todėl ten rinktis neturėtų reikėti.
+
 ## 🎯 Zona pjaunama ne tuo raštu ar ne tais nustatymais
 
 Iki v1.50.3 pjovimo paleidimas galėjo tyliai ištrinti dalį zonos nustatymų, saugomų
@@ -348,6 +352,8 @@ Jei failo nepavyksta perskaityti, Toolkit apie tai praneša, o ne tyliai jį ign
   užuot skelbęs sėkmę.
 
 ---
+
+Viskas, ką nustatote, išsaugoma pačiame Toolkit, todėl tai seka jus į kiekvieną naršyklę ir telefoną: žemėlapio išvaizda (palydovas, gatvių žemėlapis, vaizdų šaltinis), perdangos, nuotolinio valdymo važiavimo greitis, vairasvirtės dydis ir įsimintas pjovimo aukštis, kameros keep-alive ir prisegti valdikliai, kalendoriaus rodinys, atidarytas Nustatymų skyrius, pjovimo tvarka ir kelių pjovimų perėjimai. Naršyklė, kuri nustatė žemėlapio išvaizdą prieš v1.54.2, kitą kartą atidaryta perduoda šiuos pasirinkimus Toolkit.
 
 ## 🪟 Windows Defender pažymėjo diegimo programą
 

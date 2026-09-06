@@ -127,6 +127,10 @@ faire la différence entre un vrai problème et une simple accalmie.
 
 ---
 
+## 🔴 L'en-tête indique « aucune tondeuse sélectionnée », « connexion impossible » ou « reconnexion impossible après le redémarrage »
+
+L'en-tête nomme l'état réel au lieu du seul mot « hors ligne ». **« aucune tondeuse sélectionnée — choisissez-en une ci-dessus »** signifie que rien n'est encore sélectionné sur ce Toolkit : choisissez une tondeuse dans la liste. **« connexion… »** signifie que votre choix est en cours de connexion. **« connexion impossible : … »** et **« reconnexion impossible après le redémarrage : … »** portent la raison que le Toolkit a reçue du cloud — une session expirée, pas d'internet, ou une autre application qui détient la connexion du compte — et la même raison figure dans le journal du Toolkit. Un navigateur qui ne s'est jamais ouvert sur votre Toolkit (un téléphone, le lien à distance, un second ordinateur) s'ouvre sur la même tondeuse que tous les autres navigateurs, vous ne devriez donc pas avoir à en choisir une là.
+
 ## 🎯 Une zone est tondue avec le mauvais motif ou les mauvais réglages
 
 Avant la v1.50.3, le lancement d'une tonte pouvait effacer en silence une partie des réglages stockés pour une zone sur la
@@ -349,6 +353,8 @@ Si le fichier ne peut pas être lu, le Toolkit le dit au lieu de l'ignorer en si
   au lieu de prétendre avoir réussi.
 
 ---
+
+Tout ce que vous réglez est enregistré dans le Toolkit lui-même et vous suit donc dans chaque navigateur et sur chaque téléphone : l'apparence de la carte (satellite, plan des rues, source d'imagerie), les superpositions, la vitesse de conduite, la taille du joystick et la hauteur de coupe mémorisée de la télécommande, le maintien actif et les commandes épinglées de la caméra, la vue du calendrier, la section Réglages ouverte, l'ordre de tonte et les passes multi-passes. Un navigateur qui avait réglé l'apparence de la carte avant la v1.54.2 transmet ces choix au Toolkit à sa prochaine ouverture.
 
 ## 🪟 Windows Defender a signalé l'installateur
 

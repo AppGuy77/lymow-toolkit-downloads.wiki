@@ -35,7 +35,9 @@ Your real RTK zones, drawn over satellite or street imagery.
   connection. The same choice applies to the mini-map in the camera views.
 - **🔓 Lock / align imagery** — satellite photos are usually a few feet out of place. Unlock,
   **drag the photo** until it lines up with your real zones, then lock it again. **Your zones
-  never move — only the background image does**, and the alignment is remembered.
+  never move — only the background image does**, and the alignment is remembered. It belongs to the
+  **yard and the imagery source**, not to a mower or a browser: every browser you open, and every
+  mower in the same yard, shows the same aligned photo. The photo can be dragged on a phone too.
 - The mower, dock, and RTK base are drawn at **true real-world size** (the mower is 22 inches
   wide) and stay correctly sized as you zoom. The mower glides smoothly between GPS updates
   instead of jumping.

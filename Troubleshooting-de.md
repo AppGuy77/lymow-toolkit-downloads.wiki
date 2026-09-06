@@ -130,6 +130,10 @@ Ruhezustand, sodass du ein echtes Problem von einer stillen Phase unterscheiden 
 
 ---
 
+## 🔴 Die Kopfzeile sagt „kein Mäher ausgewählt“, „Verbindung nicht möglich“ oder „nach dem Neustart keine Wiederverbindung möglich“
+
+Die Kopfzeile nennt den tatsächlichen Zustand statt des einen Wortes „offline“. **„kein Mäher ausgewählt — wähle oben einen aus“** heißt, auf diesem Toolkit ist noch nichts ausgewählt: wähle einen Mäher aus der Liste. **„verbinde…“** heißt, deine Auswahl wird gerade verbunden. **„Verbindung nicht möglich: …“** und **„nach dem Neustart keine Wiederverbindung möglich: …“** tragen den Grund, den das Toolkit von der Cloud bekommen hat — eine abgelaufene Anmeldung, kein Internet oder eine andere App, die die Verbindung des Kontos hält — und derselbe Grund steht im Protokoll des Toolkits. Ein Browser, der noch nie auf deinem Toolkit geöffnet war (ein Handy, der Fernzugriffslink, ein zweiter Computer), öffnet auf demselben Mäher wie jeder andere Browser, du solltest dort also keinen auswählen müssen.
+
 ## 🎯 Eine Zone mäht mit dem falschen Muster oder den falschen Einstellungen
 
 Vor v1.50.3 konnte der Start eines Mähvorgangs unbemerkt einen Teil der auf dem Mäher gespeicherten
@@ -362,6 +366,8 @@ Kann die Datei nicht gelesen werden, sagt das Toolkit das, statt sie stillschwei
   Toolkit das, statt Erfolg zu behaupten.
 
 ---
+
+Alles, was du einstellst, wird im Toolkit selbst gespeichert und folgt dir so in jeden Browser und auf jedes Handy: das Kartenbild (Satellit, Straßenkarte, Bildquelle), die Overlays, Fahrgeschwindigkeit, Joystickgröße und gemerkte Schnitthöhe der Fernsteuerung, Keep-alive und angeheftete Bedienelemente der Kamera, die Kalenderansicht, der geöffnete Einstellungsbereich, die Mähreihenfolge und die Multi-Pass-Durchgänge. Ein Browser, der das Kartenbild vor v1.54.2 eingestellt hat, übergibt diese Auswahl dem Toolkit beim nächsten Öffnen.
 
 ## 🪟 Windows Defender hat den Installer gemeldet
 

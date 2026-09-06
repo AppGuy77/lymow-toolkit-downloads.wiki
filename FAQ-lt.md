@@ -129,7 +129,7 @@ nespėlioja. Nutrauktas pjovimas neįskaitomas.
 
 **Kodėl palydovinė nuotrauka pasislinkusi nuo mano zonų?**
 Palydoviniai vaizdai paprastai nukrypę per keliasdešimt centimetrų ar metrą. Naudokite **🔓 Užrakinti / sulygiuoti vaizdą**, kad tempdami
-pastatytumėte *nuotrauką* į vietą — **jūsų zonos niekada nejuda**, o sulygiavimas įsimenamas.
+pastatytumėte *nuotrauką* į vietą — **jūsų zonos niekada nejuda**, o sulygiavimas įsimenamas. Jis išsaugomas Toolkit kiemui ir vaizdų šaltiniui, todėl kiekviena naršyklė ir kiekviena to kiemo vejapjovė rodo tą pačią sulygiuotą nuotrauką.
 
 **Ar galiu per vieną pjovimą nupjauti zonas iš dviejų skirtingų žemėlapių?**
 Taip — **Naudoti kelis žemėlapius**. Abu žemėlapiai turi turėti tą pačią stotelę ir RTK bazinę stotį. Oficiali programėlė

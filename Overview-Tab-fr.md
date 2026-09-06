@@ -35,7 +35,7 @@ Vos vraies zones RTK, dessinées sur une imagerie satellite ou un plan.
   connexion lente. Le même choix s'applique à la mini-carte des vues caméra.
 - **🔓 Verrouiller / aligner l'imagerie** — les photos satellite sont généralement décalées de quelques dizaines de centimètres. Déverrouillez,
   **faites glisser la photo** jusqu'à ce qu'elle coïncide avec vos vraies zones, puis verrouillez à nouveau. **Vos zones
-  ne bougent jamais — seule l'image d'arrière-plan se déplace**, et l'alignement est mémorisé.
+  ne bougent jamais — seule l'image d'arrière-plan se déplace**, et l'alignement est mémorisé. Il appartient au **jardin et à la source d'imagerie**, pas à une tondeuse ni à un navigateur : chaque navigateur que vous ouvrez, et chaque tondeuse du même jardin, affiche la même photo alignée. La photo peut aussi être déplacée sur un téléphone.
 - La tondeuse, la station et la base RTK sont dessinées à leur **taille réelle** (la tondeuse fait 56 cm
   de large) et restent à la bonne échelle quand vous zoomez. La tondeuse glisse en douceur entre deux mises à jour GPS
   au lieu de sauter.

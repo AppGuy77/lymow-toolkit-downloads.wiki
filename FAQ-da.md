@@ -87,7 +87,7 @@ Brug **Annuller** i stedet for Færdig — alle indstillingsvinduer har en, og d
 Friskhed krediterer kun zoner, som en **fuldført** klipning faktisk rapporterede at have klippet. Den gætter aldrig. En afbrudt klipning tæller ikke.
 
 **Hvorfor er satellitfotoet forskudt i forhold til mine zoner?**
-Satellitbilleder ligger som regel nogle få meter forkert. Brug **🔓 Lås / juster luftfoto** til at trække *fotoet* på plads — **dine zoner flytter sig aldrig**, og justeringen huskes.
+Satellitbilleder ligger som regel nogle få meter forkert. Brug **🔓 Lås / juster luftfoto** til at trække *fotoet* på plads — **dine zoner flytter sig aldrig**, og justeringen huskes. Den gemmes i Toolkittet for haven og billedkilden, så alle browsere, og alle plæneklippere i den have, viser det samme justerede foto.
 
 **Kan jeg klippe zoner fra to forskellige kort i én kørsel?**
 Ja — **Brug flere kort**. Begge kort skal dele samme ladestation og RTK-basestation. Den officielle app kan slet ikke det.

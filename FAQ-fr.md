@@ -130,7 +130,7 @@ devine jamais. Une tonte interrompue ne compte pas.
 
 **Pourquoi la photo satellite est-elle décalée par rapport à mes zones ?**
 L'imagerie satellite est généralement décalée d'un ou deux mètres. Utilisez **🔓 Verrouiller / aligner l'imagerie** pour faire glisser la
-*photo* à sa place — **vos zones ne bougent jamais**, et l'alignement est mémorisé.
+*photo* à sa place — **vos zones ne bougent jamais**, et l'alignement est mémorisé. Il est enregistré dans le Toolkit pour le jardin et la source d'imagerie : chaque navigateur, et chaque tondeuse de ce jardin, affiche la même photo alignée.
 
 **Puis-je tondre des zones de deux cartes différentes en une seule fois ?**
 Oui — **Utiliser plusieurs cartes**. Les deux cartes doivent partager la même station et la même base RTK. L'application officielle

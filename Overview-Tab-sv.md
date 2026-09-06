@@ -35,7 +35,7 @@ Dina riktiga RTK-zoner, ritade över satellit- eller kartbilder.
   anslutning. Samma val gäller minikartan i kameravyerna.
 - **🔓 Lås / justera bilden** — satellitfoton ligger oftast någon meter fel. Lås upp,
   **dra fotot** tills det stämmer med dina riktiga zoner och lås sedan igen. **Dina zoner
-  flyttas aldrig — bara bakgrundsbilden**, och justeringen kommer ihåg.
+  flyttas aldrig — bara bakgrundsbilden**, och justeringen kommer ihåg. Den hör till **trädgården och bildkällan**, inte till en klippare eller en webbläsare: varje webbläsare du öppnar, och varje klippare i samma trädgård, visar samma justerade bild. Bilden kan dras på en telefon också.
 - Klipparen, laddstationen och RTK-basen ritas i **verklig storlek** (klipparen är 56 cm
   bred) och behåller rätt storlek när du zoomar. Klipparen glider mjukt mellan GPS-uppdateringarna
   i stället för att hoppa.

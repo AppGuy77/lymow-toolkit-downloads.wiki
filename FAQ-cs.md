@@ -129,7 +129,7 @@ nehádá. Přerušené sekání se nepočítá.
 
 **Proč je satelitní snímek posunutý oproti mým zónám?**
 Satelitní snímky bývají o něco málo metrů vedle. Použijte **🔓 Zamknout / zarovnat snímek** a
-přetáhněte *snímek* na správné místo — **vaše zóny se nikdy nepohnou** a zarovnání se zapamatuje.
+přetáhněte *snímek* na správné místo — **vaše zóny se nikdy nepohnou** a zarovnání se zapamatuje. Ukládá se v Toolkitu pro zahradu a zdroj snímků, takže každý prohlížeč a každá sekačka v té zahradě ukazuje stejný zarovnaný snímek.
 
 **Můžu v jednom běhu posekat zóny ze dvou různých map?**
 Ano — **Použít více map**. Obě mapy musí sdílet stejnou nabíjecí stanici a základnovou stanici RTK.

@@ -127,6 +127,10 @@ distinguir um problema real de um momento de sossego.
 
 ---
 
+## 🔴 O cabeçalho diz "nenhum robô selecionado", "não foi possível ligar" ou "não foi possível voltar a ligar após o reinício"
+
+O cabeçalho indica o estado real em vez da única palavra "offline". **"nenhum robô selecionado — escolha um acima"** significa que ainda nada está selecionado neste Toolkit: escolha um robô na lista. **"a ligar…"** significa que a sua escolha está a ser ligada. **"não foi possível ligar: …"** e **"não foi possível voltar a ligar após o reinício: …"** trazem o motivo que o Toolkit recebeu da nuvem — um início de sessão expirado, sem internet, ou outra aplicação a segurar a ligação da conta — e o mesmo motivo está no registo do Toolkit. Um navegador que nunca abriu no seu Toolkit (um telemóvel, a ligação remota, um segundo computador) abre no mesmo robô que todos os outros navegadores, por isso não deveria ter de escolher um aí.
+
 ## 🎯 Uma zona é cortada com o padrão ou as definições erradas
 
 Antes da v1.50.3, iniciar um corte podia apagar silenciosamente parte das definições guardadas de uma zona no
@@ -348,6 +352,8 @@ Se o ficheiro não puder ser lido, o Toolkit avisa em vez de o ignorar silencios
   em vez de alegar sucesso.
 
 ---
+
+Tudo o que define fica guardado no próprio Toolkit, por isso segue-o para todos os navegadores e telemóveis: o aspeto do mapa (satélite, mapa de ruas, fonte de imagens), as sobreposições, a velocidade de condução, o tamanho do joystick e a altura de corte memorizada do comando, o keep-alive e os controlos fixados da câmara, a vista do calendário, a secção de Definições aberta, a ordem de corte e as passagens do multi-pass. Um navegador que definiu o aspeto do mapa antes da v1.54.2 entrega essas escolhas ao Toolkit da próxima vez que abrir.
 
 ## 🪟 O Windows Defender sinalizou o instalador
 

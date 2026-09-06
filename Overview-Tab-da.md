@@ -35,7 +35,7 @@ Dine rigtige RTK-zoner, tegnet oven på satellit- eller vejkortbilleder.
   forbindelse. Samme valg gælder for minikortet i kameravisningerne.
 - **🔓 Lås / juster luftfoto** — satellitfotos er som regel en meter eller to forskudt. Lås op,
   **træk fotoet**, til det flugter med dine rigtige zoner, og lås det igen. **Dine zoner
-  flytter sig aldrig — kun baggrundsbilledet gør**, og justeringen huskes.
+  flytter sig aldrig — kun baggrundsbilledet gør**, og justeringen huskes. Den hører til **haven og billedkilden**, ikke til en plæneklipper eller en browser: alle browsere, du åbner, og alle plæneklippere i samme have viser det samme justerede foto. Fotoet kan også trækkes på en telefon.
 - Plæneklipperen, ladestationen og RTK-basen tegnes i **deres rigtige størrelse** (plæneklipperen er 56 cm
   bred) og holder den rigtige størrelse, mens du zoomer. Plæneklipperen glider jævnt mellem GPS-opdateringerne
   i stedet for at hoppe.

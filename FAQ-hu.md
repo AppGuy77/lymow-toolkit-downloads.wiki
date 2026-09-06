@@ -123,7 +123,7 @@ lenyírta. Sosem találgat. Egy megszakított nyírás nem számít.
 
 **Miért van elcsúszva a műholdkép a zónáimhoz képest?**
 A műholdképek általában egy-két méterrel elcsúsznak. A **🔓 Rögzítés / műholdkép igazítása** funkcióval húzza a
-*képet* a helyére – **a zónák sosem mozdulnak**, és az igazítás megjegyzésre kerül.
+*képet* a helyére – **a zónák sosem mozdulnak**, és az igazítás megjegyzésre kerül. A Toolkit a kerthez és a képforráshoz menti, így minden böngésző és a kert minden fűnyírója ugyanazt az igazított képet mutatja.
 
 **Nyírhatok két különböző térkép zónáit egy menetben?**
 Igen – **Több térkép használata**. A két térképnek ugyanazt a töltőállomást és RTK-bázist kell használnia. A

@@ -127,6 +127,10 @@ het verschil ziet tussen een echt probleem en een stil moment.
 
 ---
 
+## 🔴 De kop zegt "geen maaier gekozen", "kon geen verbinding maken" of "kon na de herstart niet opnieuw verbinden"
+
+De kop noemt de echte toestand in plaats van het ene woord "offline". **"geen maaier gekozen — kies er hierboven een"** betekent dat er op deze Toolkit nog niets gekozen is: kies een maaier uit de lijst. **"verbinden…"** betekent dat je keuze wordt opgebouwd. **"kon geen verbinding maken: …"** en **"kon na de herstart niet opnieuw verbinden: …"** dragen de reden die de Toolkit van de cloud kreeg — een verlopen aanmelding, geen internet, of een andere app die de verbinding van het account vasthoudt — en dezelfde reden staat in het logboek van de Toolkit. Een browser die nog nooit op jouw Toolkit geopend is (een telefoon, de externe link, een tweede computer) opent op dezelfde maaier als elke andere browser, dus daar zou je er geen hoeven te kiezen.
+
 ## 🎯 Een zone maait met het verkeerde patroon of de verkeerde instellingen
 
 Vóór v1.50.3 kon het starten van een maaibeurt stilletjes een deel van de opgeslagen instellingen van een zone op de
@@ -348,6 +352,8 @@ Als het bestand niet gelezen kan worden, zegt de Toolkit dat in plaats van het s
   in plaats van succes te claimen.
 
 ---
+
+Alles wat je instelt wordt op de Toolkit zelf bewaard, dus het volgt je naar elke browser en telefoon: de kaartweergave (satelliet, stratenkaart, fotobron), de overlays, de rijsnelheid, joystickgrootte en onthouden maaihoogte van de afstandsbediening, de keep-alive en vastgezette knoppen van de camera, de kalenderweergave, het geopende Instellingen-onderdeel, de maaivolgorde en de multi-pass-beurten. Een browser die de kaartweergave vóór v1.54.2 instelde, geeft die keuzes aan de Toolkit door zodra hij weer opent.
 
 ## 🪟 Windows Defender heeft het installatieprogramma gemarkeerd
 

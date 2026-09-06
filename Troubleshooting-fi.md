@@ -127,6 +127,10 @@ näet eron todellisen ongelman ja hiljaisen hetken välillä.
 
 ---
 
+## 🔴 Otsikkorivi sanoo "leikkuria ei ole valittu", "yhteyttä ei saatu" tai "uudelleenyhdistäminen ei onnistunut uudelleenkäynnistyksen jälkeen"
+
+Otsikkorivi kertoo todellisen tilan yhden sanan "offline" sijaan. **"leikkuria ei ole valittu — valitse yksi yllä"** tarkoittaa, että tässä Toolkitissä ei ole vielä valittu mitään: valitse leikkuri luettelosta. **"yhdistetään…"** tarkoittaa, että valintaasi yhdistetään. **"yhteyttä ei saatu: …"** ja **"uudelleenyhdistäminen ei onnistunut uudelleenkäynnistyksen jälkeen: …"** kantavat syyn, jonka Toolkit sai pilvestä — vanhentunut kirjautuminen, ei internetiä tai toinen sovellus pitää tilin yhteyttä — ja sama syy on Toolkitin lokissa. Selain, jota ei ole koskaan avattu Toolkitiisi (puhelin, etälinkki, toinen tietokone), avautuu samaan leikkuriin kuin kaikki muut selaimet, joten siellä ei pitäisi tarvita valita.
+
 ## 🎯 Alue leikataan väärällä kuviolla tai asetuksilla
 
 Ennen versiota v1.50.3 leikkuun aloittaminen saattoi huomaamatta pyyhkiä osan alueen leikkurille tallennetuista
@@ -348,6 +352,8 @@ Jos tiedostoa ei voida lukea, Toolkit sanoo sen sen sijaan, että jättäisi sen
   sen sijaan, että väittäisi onnistuneensa.
 
 ---
+
+Kaikki asettamasi tallennetaan Toolkitiin itseensä, joten se seuraa sinua jokaiseen selaimeen ja puhelimeen: kartan ulkoasu (satelliitti, katukartta, kuvalähde), peittokuvat, kauko-ohjauksen ajonopeus, ohjaimen koko ja muistettu leikkuukorkeus, kameran keep-alive ja kiinnitetyt ohjaimet, kalenterinäkymä, avoinna oleva Asetukset-osio, leikkuujärjestys ja monikierrosajon kierrokset. Selain, joka asetti kartan ulkoasun ennen versiota v1.54.2, luovuttaa nämä valinnat Toolkitille seuraavan avauksen yhteydessä.
 
 ## 🪟 Windows Defender merkitsi asennusohjelman
 

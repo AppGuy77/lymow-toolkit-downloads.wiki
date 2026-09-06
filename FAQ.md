@@ -129,7 +129,9 @@ guesses. An interrupted mow doesn't count.
 
 **Why is the satellite photo offset from my zones?**
 Satellite imagery is generally a few feet out. Use **🔓 Lock / align imagery** to drag the
-*photo* into place — **your zones never move**, and the alignment is remembered.
+*photo* into place — **your zones never move**, and the alignment is remembered. It is saved on the
+Toolkit for the yard and the imagery source, so every browser, and every mower in that yard, shows
+the same aligned photo.
 
 **Can I mow zones from two different maps in one run?**
 Yes — **Use Multiple Maps**. Both maps must share the same dock and RTK base. The official app

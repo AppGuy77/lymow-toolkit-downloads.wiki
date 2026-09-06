@@ -35,7 +35,7 @@ As suas zonas RTK reais, desenhadas sobre imagens de satélite ou de mapa de rua
   ligação lenta. A mesma escolha aplica-se ao minimapa nas vistas de câmara.
 - **🔓 Bloquear / alinhar imagens** — as fotos de satélite estão normalmente uns metros deslocadas.
   Desbloqueie, **arraste a foto** até ficar alinhada com as suas zonas reais e volte a bloqueá-la.
-  **As suas zonas nunca se movem — só a imagem de fundo o faz**, e o alinhamento fica guardado.
+  **As suas zonas nunca se movem — só a imagem de fundo o faz**, e o alinhamento fica guardado. Pertence ao **jardim e à fonte de imagens**, não a um robô nem a um navegador: todos os navegadores que abrir, e todos os robôs no mesmo jardim, mostram a mesma foto alinhada. A foto também pode ser arrastada num telemóvel.
 - O robô, a estação e a estação base RTK são desenhados ao **tamanho real** (o robô tem 22 polegadas
   de largura) e mantêm as proporções corretas à medida que amplia. O robô desliza suavemente entre
   atualizações de GPS em vez de saltar.

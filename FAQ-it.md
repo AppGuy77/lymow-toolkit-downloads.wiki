@@ -87,7 +87,7 @@ Usa **Annulla** invece di Fatto — ogni finestra delle impostazioni ce l'ha, e 
 La freschezza accredita solo le zone che un taglio **completato** ha effettivamente riportato come tagliate. Non tira mai a indovinare. Un taglio interrotto non conta.
 
 **Perché la foto satellitare è spostata rispetto alle mie zone?**
-Le immagini satellitari sono in genere fuori di qualche metro. Usa **🔓 Blocca / allinea immagini** per trascinare la *foto* al posto giusto — **le tue zone non si muovono mai**, e l'allineamento viene ricordato.
+Le immagini satellitari sono in genere fuori di qualche metro. Usa **🔓 Blocca / allinea immagini** per trascinare la *foto* al posto giusto — **le tue zone non si muovono mai**, e l'allineamento viene ricordato. Viene salvato nel Toolkit per il giardino e la fonte di immagini, così ogni browser, e ogni robot in quel giardino, mostra la stessa foto allineata.
 
 **Posso tagliare zone di due mappe diverse in un'unica sessione?**
 Sì — **Usa più mappe**. Entrambe le mappe devono condividere la stessa base e la stessa stazione base RTK. L'app ufficiale non può farlo affatto.

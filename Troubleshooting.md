@@ -127,6 +127,16 @@ tell the difference between a real problem and a quiet one.
 
 ---
 
+## 🔴 The header says "no mower selected", "could not connect" or "could not reconnect after restart"
+
+The header names the real state instead of the single word "offline". **"no mower selected — pick
+one above"** means nothing is selected on this Toolkit yet: pick a mower from the list. **"connecting…"**
+means your pick is being dialed. **"could not connect: …"** and **"could not reconnect after
+restart: …"** carry the reason the Toolkit got from the cloud — an expired sign-in, no internet, or
+another app holding the account's connection — and the same reason is in the Toolkit's log. A browser
+that has never opened on your Toolkit (a phone, the away link, a second computer) opens on the same
+mower as every other browser, so you should not have to pick one there.
+
 ## 🎯 A zone mows with the wrong pattern or settings
 
 Before v1.50.3, starting a mow could silently erase part of a zone's stored settings on the
@@ -347,6 +357,12 @@ If the file cannot be read, the Toolkit says so rather than quietly ignoring it.
   instead of claiming success.
 
 ---
+
+Everything you set is saved on the Toolkit itself, so it follows you to every browser and phone:
+the map look (satellite, street map, imagery source), the overlays, the remote's drive speed,
+joystick size and remembered cut height, the camera's keep-alive and pinned controls, the calendar
+view, the open Settings section, the mow order and the multi-pass passes. A browser that set the map
+look before v1.54.2 hands those choices to the Toolkit the next time it opens.
 
 ## 🪟 Windows Defender flagged the installer
 

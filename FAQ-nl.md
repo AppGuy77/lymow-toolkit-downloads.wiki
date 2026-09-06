@@ -128,7 +128,7 @@ gegokt. Een onderbroken maaibeurt telt niet.
 
 **Waarom ligt de satellietfoto verschoven ten opzichte van mijn zones?**
 Satellietbeelden zitten er meestal een paar meter naast. Gebruik **🔓 Beeld vastzetten / uitlijnen** om de
-*foto* op zijn plek te slepen — **je zones bewegen nooit**, en de uitlijning wordt onthouden.
+*foto* op zijn plek te slepen — **je zones bewegen nooit**, en de uitlijning wordt onthouden. Ze wordt in de Toolkit bewaard voor de tuin en de fotobron, dus elke browser, en elke maaier in die tuin, ziet dezelfde uitgelijnde foto.
 
 **Kan ik zones van twee verschillende kaarten in één beurt maaien?**
 Ja — **Meerdere kaarten gebruiken**. Beide kaarten moeten hetzelfde laadstation en hetzelfde RTK-basisstation delen. De officiële app

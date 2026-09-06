@@ -127,6 +127,10 @@ vahet teha tõelisel probleemil ja lihtsalt vaiksel hetkel.
 
 ---
 
+## 🔴 Päis ütleb „niidukit pole valitud“, „ühendust ei õnnestunud luua“ või „pärast taaskäivitust ei õnnestunud uuesti ühendada“
+
+Päis nimetab tegeliku oleku ühe sõna „võrguühenduseta“ asemel. **„niidukit pole valitud — vali üks ülalt“** tähendab, et selles Toolkitis pole veel midagi valitud: vali loendist niiduk. **„ühendan…“** tähendab, et sinu valikuga luuakse ühendust. **„ühendust ei õnnestunud luua: …“** ja **„pärast taaskäivitust ei õnnestunud uuesti ühendada: …“** kannavad põhjust, mille Toolkit pilvest sai — aegunud sisselogimine, internet puudub või mõni teine rakendus hoiab konto ühendust — ja sama põhjus on Toolkiti logis. Brauser, mida pole sinu Toolkitis kunagi avatud (telefon, kauglink, teine arvuti), avaneb samal niidukil nagu iga teine brauser, nii et seal ei peaks sa valima.
+
 ## 🎯 Tsoon niidab vale mustri või seadetega
 
 Enne versiooni v1.50.3 võis niitmise alustamine vaikselt kustutada osa tsooni niidukisse salvestatud seadetest
@@ -348,6 +352,8 @@ Kui faili ei saa lugeda, ütleb Toolkit seda, selle asemel et seda vaikselt eira
   selle asemel et edu väita.
 
 ---
+
+Kõik, mille seadistad, salvestatakse Toolkitis endas, nii et see järgneb sulle igasse brauserisse ja telefoni: kaardi välimus (satelliit, tänavakaart, pildiallikas), ülekatted, kaugjuhtimise sõidukiirus, juhtkangi suurus ja meelde jäetud niitmiskõrgus, kaamera keep-alive ja kinnitatud nupud, kalendrivaade, avatud Seadete jaotis, niitmisjärjekord ja mitmekordse niitmise läbimised. Brauser, mis seadistas kaardi välimuse enne versiooni v1.54.2, annab need valikud Toolkitile järgmisel avamisel edasi.
 
 ## 🪟 Windows Defender märgistas paigaldaja
 

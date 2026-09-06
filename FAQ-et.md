@@ -122,7 +122,7 @@ ei arva kunagi. Katkestatud niitmine ei lähe arvesse.
 
 **Miks on satelliidifoto minu tsoonide suhtes nihkes?**
 Satelliidipildid on üldiselt mõne jala jagu paigast ära. Kasuta valikut **🔓 Lukusta / joonda pilt**, et
-lohistada *foto* paika — **sinu tsoonid ei liigu kunagi** ja joondus jäetakse meelde.
+lohistada *foto* paika — **sinu tsoonid ei liigu kunagi** ja joondus jäetakse meelde. See salvestatakse Toolkitis aia ja pildiallika jaoks, nii et iga brauser ja iga selle aia niiduk näitab sama joondatud fotot.
 
 **Kas ma saan ühe niitmisega niita kahe erineva kaardi tsoone?**
 Jah — **Kasuta mitut kaarti**. Mõlemal kaardil peab olema sama laadimisjaam ja RTK tugijaam. Ametlik

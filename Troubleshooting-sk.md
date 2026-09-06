@@ -127,6 +127,10 @@ rozoznáte skutočný problém od pokojného stavu.
 
 ---
 
+## 🔴 Hlavička hovorí „nie je vybraná žiadna kosačka“, „pripojenie zlyhalo“ alebo „po reštarte sa nepodarilo znova pripojiť“
+
+Hlavička uvádza skutočný stav namiesto jediného slova „offline“. **„nie je vybraná žiadna kosačka – vyberte ju vyššie“** znamená, že na tomto Toolkite ešte nie je nič vybrané: vyberte kosačku zo zoznamu. **„pripája sa…“** znamená, že sa váš výber práve pripája. **„pripojenie zlyhalo: …“** a **„po reštarte sa nepodarilo znova pripojiť: …“** nesú dôvod, ktorý Toolkit dostal z cloudu – vypršané prihlásenie, žiadny internet alebo iná aplikácia, ktorá drží spojenie účtu – a rovnaký dôvod je v protokole Toolkitu. Prehliadač, ktorý sa na vašom Toolkite nikdy neotvoril (telefón, vzdialený odkaz, druhý počítač), sa otvorí na tej istej kosačke ako každý iný prehliadač, takže by ste ju tam nemali musieť vyberať.
+
 ## 🎯 Zóna sa kosí s nesprávnym vzorom alebo nastaveniami
 
 Pred verziou v1.50.3 mohlo spustenie kosenia potichu vymazať časť nastavení zóny uložených v
@@ -347,6 +351,8 @@ Ak sa súbor nedá prečítať, Toolkit to oznámi, namiesto toho, aby ho potich
   namiesto toho, aby hlásil úspech.
 
 ---
+
+Všetko, čo nastavíte, sa ukladá v samotnom Toolkite, takže vás nasleduje do každého prehliadača a telefónu: vzhľad mapy (satelit, mapa ulíc, zdroj snímok), prekrytia, rýchlosť jazdy, veľkosť joysticku a zapamätaná výška kosenia diaľkového ovládania, keep-alive a pripnuté ovládacie prvky kamery, zobrazenie kalendára, otvorená sekcia Nastavení, poradie kosenia a prejazdy multi-pass. Prehliadač, ktorý nastavil vzhľad mapy pred v1.54.2, odovzdá tieto voľby Toolkitu pri najbližšom otvorení.
 
 ## 🪟 Windows Defender označil inštalátor
 

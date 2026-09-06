@@ -129,7 +129,7 @@ adivinha. Um corte interrompido não conta.
 
 **Porque é que a foto de satélite está desalinhada das minhas zonas?**
 As imagens de satélite estão geralmente desviadas por cerca de um metro. Use **🔓 Bloquear / alinhar imagens** para arrastar a
-*foto* para o sítio — **as suas zonas nunca se movem**, e o alinhamento fica memorizado.
+*foto* para o sítio — **as suas zonas nunca se movem**, e o alinhamento fica memorizado. Fica guardado no Toolkit para o jardim e a fonte de imagens, por isso todos os navegadores, e todos os robôs nesse jardim, mostram a mesma foto alinhada.
 
 **Posso cortar zonas de dois mapas diferentes numa só execução?**
 Sim — **Usar vários mapas**. Ambos os mapas têm de partilhar a mesma estação e a mesma base RTK. A aplicação oficial

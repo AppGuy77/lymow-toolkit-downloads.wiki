@@ -127,6 +127,10 @@ poznáte rozdíl mezi skutečným problémem a pouhým klidem.
 
 ---
 
+## 🔴 Záhlaví říká „není vybrána žádná sekačka“, „připojení se nezdařilo“ nebo „po restartu se nepodařilo znovu připojit“
+
+Záhlaví uvádí skutečný stav místo jediného slova „offline“. **„není vybrána žádná sekačka — vyberte ji výše“** znamená, že na tomto Toolkitu zatím není nic vybráno: vyberte sekačku ze seznamu. **„připojuje se…“** znamená, že se váš výběr právě připojuje. **„připojení se nezdařilo: …“** a **„po restartu se nepodařilo znovu připojit: …“** nesou důvod, který Toolkit dostal z cloudu — vypršelé přihlášení, žádný internet nebo jiná aplikace, která drží spojení účtu — a stejný důvod je v protokolu Toolkitu. Prohlížeč, který se na vašem Toolkitu nikdy neotevřel (telefon, vzdálený odkaz, druhý počítač), se otevře na stejné sekačce jako každý jiný prohlížeč, takže byste ji tam vybírat neměli muset.
+
 ## 🎯 Zóna se seká špatným vzorem nebo nastavením
 
 Před verzí v1.50.3 mohlo spuštění sekání tiše smazat část nastavení zóny uložených v
@@ -347,6 +351,8 @@ Pokud soubor nelze přečíst, Toolkit to oznámí, místo aby ho tiše ignorova
   místo aby hlásil úspěch.
 
 ---
+
+Vše, co nastavíte, se ukládá v samotném Toolkitu, takže vás následuje do každého prohlížeče a telefonu: vzhled mapy (satelit, uliční mapa, zdroj snímků), překryvy, rychlost jízdy, velikost joysticku a zapamatovaná výška sečení dálkového ovládání, keep-alive a připnuté ovládací prvky kamery, zobrazení kalendáře, otevřená sekce Nastavení, pořadí sečení a průjezdy multi-pass. Prohlížeč, který nastavil vzhled mapy před v1.54.2, předá tyto volby Toolkitu při příštím otevření.
 
 ## 🪟 Windows Defender označil instalátor
 

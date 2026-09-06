@@ -36,7 +36,7 @@ Vaše skutočné zóny RTK vykreslené nad satelitnými alebo uličnými snímka
 - **🔓 Zamknúť / zarovnať snímky** — satelitné fotografie sú zvyčajne o pár desiatok centimetrov
   posunuté. Odomknite, **potiahnite fotografiu**, kým nesadne na vaše skutočné zóny, a potom ju
   znova zamknite. **Vaše zóny sa nikdy nehýbu — pohybuje sa len obrázok pozadia**, a zarovnanie
-  sa zapamätá.
+  sa zapamätá. Patrí k **záhrade a zdroju snímok**, nie ku kosačke ani prehliadaču: každý prehliadač, ktorý otvoríte, a každá kosačka v tej istej záhrade ukazuje rovnakú zarovnanú fotografiu. Fotografiu možno potiahnuť aj na telefóne.
 - Kosačka, stanica a základňa RTK sa vykresľujú v **skutočnej reálnej veľkosti** (kosačka je
   56 cm široká) a pri približovaní zostávajú správne veľké. Kosačka medzi aktualizáciami GPS
   plynule kĺže, namiesto toho, aby poskakovala.

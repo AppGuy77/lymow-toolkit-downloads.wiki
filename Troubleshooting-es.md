@@ -127,6 +127,10 @@ diferenciar un problema real de una simple calma.
 
 ---
 
+## 🔴 La cabecera dice "ningún robot seleccionado", "no se pudo conectar" o "no se pudo reconectar tras el reinicio"
+
+La cabecera nombra el estado real en lugar de la sola palabra "sin conexión". **"ningún robot seleccionado: elige uno arriba"** significa que en este Toolkit aún no hay nada seleccionado: elige un robot de la lista. **"conectando…"** significa que tu elección se está conectando. **"no se pudo conectar: …"** y **"no se pudo reconectar tras el reinicio: …"** llevan el motivo que el Toolkit recibió de la nube (un inicio de sesión caducado, sin internet, u otra aplicación que retiene la conexión de la cuenta), y el mismo motivo está en el registro del Toolkit. Un navegador que nunca se ha abierto en tu Toolkit (un teléfono, el enlace remoto, un segundo ordenador) se abre en el mismo robot que los demás navegadores, así que ahí no deberías tener que elegir uno.
+
 ## 🎯 Una zona se corta con el patrón o los ajustes equivocados
 
 Antes de la v1.50.3, iniciar un corte podía borrar en silencio parte de los ajustes guardados de una zona en el
@@ -348,6 +352,8 @@ Si el archivo no se puede leer, el Toolkit lo dice en lugar de ignorarlo en sile
   en lugar de proclamar el éxito.
 
 ---
+
+Todo lo que ajustas se guarda en el propio Toolkit, así que te sigue a cada navegador y teléfono: el aspecto del mapa (satélite, callejero, fuente de imágenes), las capas, la velocidad de conducción, el tamaño del joystick y la altura de corte recordada del mando a distancia, el keep-alive y los controles fijados de la cámara, la vista del calendario, la sección de Ajustes abierta, el orden de corte y las pasadas del multipasada. Un navegador que ajustó el aspecto del mapa antes de la v1.54.2 entrega esas elecciones al Toolkit la próxima vez que se abra.
 
 ## 🪟 Windows Defender ha marcado el instalador
 
