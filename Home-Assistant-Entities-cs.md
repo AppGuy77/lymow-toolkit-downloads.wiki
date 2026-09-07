@@ -31,11 +31,16 @@ sekání a tlačítka jízdy. **Tovární nastavení se nikdy nezpřístupní.**
 > kartě dálkového ovládání na panelu (vlastní karta Ovládání v Toolkitu, vložená níže). Pokud jste měli starou
 > entitu kamery, aktualizace ji za vás odstraní.
 
-## Oznámení do telefonu *(v1.55, rozšířeno ve v1.57)*
+## Oznámení do telefonu
 
-S povoleným Home Assistantem posílá Toolkit každý pohyb sekačky do každého telefonu přihlášeného v aplikaci Home Assistant Companion: začala sekat, dojela do zóny, zóna hotová, milníky průběhu, sečení dokončeno se součty, pozastaveno, vrací se do stanice, ve stanici, plně nabito, chyby a varování s názvem, zaseknutá, zvednutá, offline a znovu online, co udělal sám Toolkit (plánovaný start, automatické pokračování, pauza kvůli RTK nebo spojení, návrat do stanice při slabé baterii, bezpečnostní zastavení) a vlastní zprávy sekačky (detekován déšť, abnormální nabíjení). V **Nastavení → Home Assistant → Oznámení do telefonu** vyberete telefony (nic nezaškrtnuto = všechny telefony), zapnete nebo vypnete pět skupin, nastavíte milníky průběhu a úroveň plného nabití a **Odeslat testovací oznámení** vám řekne, co Home Assistant skutečně udělal.
+Když je zapnuto **Publikovat do Home Assistantu**, Toolkit posílá každý pohyb sekačky jako push oznámení do aplikace Home Assistant ve vašem telefonu: začala sekat, dojela do zóny a začala ji sekat, zóna hotová, milníky průběhu, sečení dokončeno se souhrny, vrací se do stanice, zpět ve stanici, plně nabito, pozastaveno, chyby s názvem poruchy, zaseknutá, zvednutá, offline — plus to, co udělal sám Toolkit (plánovaný start, automatické pokračování, pauza kvůli RTK nebo hlídání spojení, návrat do stanice při slabé baterii, bezpečnostní zastavení). Každá zpráva uvádí sekačku, takže u flotily čtete „Johnny 5: zpět ve stanici, nabíjí se (62%)“.
 
-**Každé oznámení má vlastní přepínač** (v1.57.0). **Vybrat oznámení…** otevře úplný seznam 70 zpráv, které
+Jdou přes samotný Home Assistant do každého telefonu s aplikací Home Assistant Companion (v doplňku
+není potřeba žádný přístupový token). V **Nastavení → Home Assistant → Oznámení do telefonu** vyberete
+telefony, zapnete nebo vypnete čtyři skupiny událostí, nastavíte milníky průběhu a hodnotu plného nabití
+a stisknete **Odeslat zkušební oznámení**, abyste přesně viděli, co Home Assistant odpověděl.
+
+**Každé oznámení má vlastní přepínač** (v1.57.0). **Vybrat oznámení…** otevře úplný seznam 58 zpráv, které
 Toolkit umí odeslat — jeden řádek na každou zprávu, nejen čtyři skupiny — každou s vlastním přepínačem,
 s přesným zněním, které telefon zobrazí, a s tlačítkem **Test**, které tuto jednu zprávu hned odešle do
 vašich telefonů. U každé skupiny Zapnout vše / Vypnout vše, dále Výchozí a vyhledávací pole; počet vedle
@@ -47,12 +52,6 @@ Pokračovat, Do stanice, Zrušit úlohu a Vymazat chybu** jsou přímo v oznáme
 příkazů jako tlačítka na panelu, takže vyžadují **Povolit Home Assistantu ovládat sekačku**. Každá událost
 také spustí pro každou sekačku **entitu události** Home Assistantu pro vaše vlastní automatizace a hlášení
 z reproduktorů.
-
-Řádky nové ve v1.57 začínají vypnuté a jsou označené „nové“, aby aktualizace nikdy neudělala váš telefon upovídanějším.
-
-K Home Assistantu se dostane přes přístupový token, který jste vložili pro **Nastavit Home Assistant**, nebo automaticky, když Toolkit běží jako **doplněk** – tam není co vkládat. Každá skupina nahradí své předchozí oznámení v telefonu, místo aby se hromadila, takže zahrada s mnoha zónami zobrazí jeden aktualizovaný řádek „Zóna … dokončena“ místo desítek.
-
-Každá událost se také publikuje jako entita **Události** na zařízení sekačky pro vaše vlastní automatizace, blueprinty a hlášení z reproduktorů – tato část nepotřebuje žádný token.
 
 ---
 

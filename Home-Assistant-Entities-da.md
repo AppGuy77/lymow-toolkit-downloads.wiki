@@ -32,11 +32,16 @@ køreknapper. **Fabriksnulstilling er aldrig tilgængelig.**
 > dashboardets fjernstyringskort (Toolkits egen Fjernstyring-fane, indlejret nedenfor). Havde du den gamle
 > kameraentitet, fjerner opdateringen den for dig.
 
-## Telefonnotifikationer *(v1.55, udvidet i v1.57)*
+## Telefonnotifikationer
 
-Med Home Assistant slået til sender Toolkittet hver bevægelse, plæneklipperen gør, til hver telefon, der er logget ind i Home Assistant Companion-appen: begyndt at klippe, nået en zone, zone færdig, fremgangsmilepæle, klipning færdig med totalerne, på pause, på vej til ladestationen, i ladestationen, fuldt opladet, fejl og advarsler med navn, sidder fast, løftet, offline og online igen, det, Toolkittet selv gjorde (en planlagt start, automatisk genoptagelse, en RTK- eller forbindelsespause, ladestation ved lavt batteri, et sikkerhedsstop) og plæneklipperens egne beskeder (regn registreret, unormal opladning). Under **Indstillinger → Home Assistant → Telefonnotifikationer** vælger du telefonerne (intet afkrydset = alle telefoner), slår de fem grupper til eller fra, sætter fremgangsmilepælene og niveauet for fuldt opladet, og **Send en testnotifikation** fortæller dig, hvad Home Assistant faktisk gjorde.
+Med **Udgiv til Home Assistant** slået til sender Toolkit hver bevægelse, plæneklipperen gør, som push-notifikation til Home Assistant-appen på din telefon: begyndt at klippe, nået en zone og begyndt at klippe den, zone færdig, fremgangsmilepæle, klipning færdig med totalerne, på vej tilbage til ladestationen, tilbage på ladestationen, fuldt opladet, på pause, fejl med fejlens navn, sidder fast, løftet, offline — plus det, Toolkit selv har gjort (en planlagt start, automatisk genoptagelse, en RTK- eller forbindelsesvagt-pause, ladestation ved lavt batteri, et sikkerhedsstop). Hver besked nævner plæneklipperen, så en flåde læses som "Johnny 5: tilbage på ladestationen, lader (62%)".
 
-**Hver notifikation har sin egen kontakt** (v1.57.0). **Vælg notifikationer…** åbner den fulde liste over de 70
+De går gennem Home Assistant selv til hver telefon med Home Assistant Companion-appen (i add-on'et
+kræves intet adgangstoken). Under **Indstillinger → Home Assistant → Telefonnotifikationer** vælger du
+telefonerne, slår de fire hændelsesgrupper til eller fra, sætter fremgangsmilepælene og niveauet for fuldt
+opladet, og trykker **Send en testnotifikation** for at se præcis, hvad Home Assistant svarede.
+
+**Hver notifikation har sin egen kontakt** (v1.57.0). **Vælg notifikationer…** åbner den fulde liste over de 58
 beskeder, Toolkittet kan sende — én række pr. besked, ikke kun de fire grupper — hver med en til/fra-kontakt,
 den præcise tekst, telefonen viser, og en **Test**-knap, der sender netop den besked til dine telefoner nu.
 Alle til / Alle fra pr. gruppe, Standard og et søgefelt; tallet ved siden af knappen viser, hvor mange der er
@@ -47,12 +52,6 @@ kommer på det sprog, der er valgt i Indstillinger. Knapperne **Pause, Genoptag,
 og Ryd fejl** sidder på notifikationen og bruger samme kommandovej som dashboardets knapper, så de kræver
 **Tillad Home Assistant at styre plæneklipperen**. Hver hændelse udløser også en Home Assistant-**hændelsesenhed**
 pr. plæneklipper til dine egne automatiseringer og højttalerbeskeder.
-
-De rækker, der er nye i v1.57, starter slået fra og er markeret som „ny“, så en opdatering aldrig gør din telefon mere snakkesalig.
-
-Den når Home Assistant via det adgangstoken, du indsatte til **Opsæt Home Assistant**, eller automatisk, når Toolkit kører som **add-on** – der er intet at indsætte dér. Hver gruppe erstatter sin tidligere notifikation på telefonen i stedet for at stable, så en have med mange zoner viser én linje »Zone … færdig«, der opdateres, i stedet for dusinvis.
-
-Hver hændelse udgives også som en **Hændelser**-enhed på robottens enhed til dine egne automatiseringer, blueprints og højttalerbeskeder – den del kræver slet intet token.
 
 ---
 

@@ -31,21 +31,13 @@ sõidunupud. **Tehaseseadete taastamist ei avata kunagi.**
 > töölaua kaugjuhtimise kaardil (Toolkiti enda vaheleht „Kaugjuhtimine“, allpool põimituna). Kui sul oli vana
 > kaamera olem, siis uuendus eemaldab selle sinu eest.
 
-## Telefoniteavitused *(v1.55, laiendatud versioonis v1.57)*
+## Telefoniteavitused
 
-Kui Home Assistant on lubatud, saadab Toolkit niiduki iga liigutuse igasse telefoni, mis on Home Assistant Companion rakendusse sisse logitud: niitmine alustatud, jõudis alasse, ala valmis, edenemise verstapostid, niitmine lõpetatud koos kokkuvõttega, peatatud, suundub laadimisjaama, laadimisjaamas, täis laetud, vead ja hoiatused nimega, kinni, üles tõstetud, võrguühenduseta ja taas võrgus, mida Toolkit ise tegi (ajastatud käivitus, automaatne jätkamine, RTK- või ühendusepaus, laadimisjaama tühja aku tõttu, turvaseiskamine) ning niiduki enda sõnumid (vihm tuvastatud, laadimishäire). Jaotises **Seaded → Home Assistant → Telefoniteavitused** valid telefonid (midagi pole märgitud = kõik telefonid), lülitad viis rühma sisse või välja, määrad edenemise verstapostid ja täis laetud taseme ning **Saada testteavitus** ütleb sulle, mida Home Assistant tegelikult tegi.
+Kui **Avalda Home Assistantis** on sees, saadab Toolkit niiduki iga liigutuse tõuketeavitusena sinu telefoni Home Assistanti rakendusse: niitmine alustatud, jõudis alasse ja alustas selle niitmist, ala valmis, edenemise vahe-eesmärgid, niitmine valmis koos kokkuvõtetega, naaseb laadimisjaama, tagasi laadimisjaamas, täis laetud, peatatud, vead koos rikke nimega, kinni, üles tõstetud, võrguühenduseta — pluss see, mida Toolkit ise tegi (ajastatud käivitus, automaatne jätkamine, RTK- või ühendusevalve paus, laadimisjaama tühja aku tõttu, turvaseiskamine). Iga sõnum nimetab niidukit, nii et pargi puhul loed „Johnny 5: tagasi laadimisjaamas, laeb (62%)“.
 
-**Igal teavitusel on oma lüliti** (v1.57.0). **Vali teavitused…** avab täisloendi 70 sõnumist, mida Toolkit saata saab — iga sõnumi kohta üks rida, mitte ainult neli rühma — igaühel sisse/välja lüliti, täpne tekst, mida telefon näitab, ja nupp **Testi**, mis saadab selle ühe sõnumi kohe sinu telefonidesse. Rühma kaupa „Kõik sisse“ / „Kõik välja“, „Vaikeväärtused“ ja otsingukast; nupu kõrval olev loendur näitab, mitu on sees. See on üks loend kogu konto kohta, salvestatud Toolkitisse, nii et kõik brauserid näevad sama. Sõnum saadetakse ainult siis, kui tõuketeavitused on sees, selle rühm on sees ja tema enda lüliti on sees; sündmuse olem käivitub endiselt iga sündmuse peale. Sõnumid, nende tegevusnupud ja näidistekstid saabuvad seadetes valitud keeles. Nupud **Paus, Jätka, Laadimisjaama, Tühista töö ja Kustuta viga** on teavitusel ja kasutavad sama käsuteed nagu armatuurlaua nupud, seega vajavad valikut **Luba Home Assistantil niidukit juhtida**. Iga sündmus käivitab lisaks niiduki kohta Home Assistanti **sündmuse olemi** sinu enda automatiseerimiste ja kõlariteadaannete jaoks.
+Need lähevad Home Assistanti enda kaudu igasse telefoni, kus on Home Assistant Companion rakendus (lisandmoodulis pääsutunnust vaja pole). **Seaded → Home Assistant → Telefoniteavitused** all valid telefonid, lülitad neli sündmuste rühma sisse või välja, sead edenemise vahe-eesmärgid ja täis laetud taseme ning vajutad **Saada testteavitus**, et näha täpselt, mida Home Assistant vastas.
 
-Versioonis v1.57 uued read on alguses väljas ja märgitud sildiga „uus“, et uuendus ei muudaks su telefoni kunagi jutukamaks.
-
-See jõuab Home Assistantini juurdepääsuloa kaudu, mille kleepisid jaotises **Seadista Home Assistant**, või
-automaatselt, kui tööriistakomplekt töötab **lisandmoodulina** — seal pole midagi kleepida. Iga rühm asendab
-telefonis oma eelmise teavituse, mitte ei kuhja neid, nii et paljude tsoonidega aed näitab ühte
-uuenevat rida "Tsoon lõpetatud…", mitte kümneid.
-
-Iga sündmus avaldatakse ka niiduki seadme **Sündmused** olemina sinu enda automatiseeringute,
-plaanide ja kõlariteadete jaoks — see osa ei vaja üldse luba.
+**Igal teavitusel on oma lüliti** (v1.57.0). **Vali teavitused…** avab täisloendi 58 sõnumist, mida Toolkit saata saab — iga sõnumi kohta üks rida, mitte ainult neli rühma — igaühel sisse/välja lüliti, täpne tekst, mida telefon näitab, ja nupp **Testi**, mis saadab selle ühe sõnumi kohe sinu telefonidesse. Rühma kaupa „Kõik sisse“ / „Kõik välja“, „Vaikeväärtused“ ja otsingukast; nupu kõrval olev loendur näitab, mitu on sees. See on üks loend kogu konto kohta, salvestatud Toolkitisse, nii et kõik brauserid näevad sama. Sõnum saadetakse ainult siis, kui tõuketeavitused on sees, selle rühm on sees ja tema enda lüliti on sees; sündmuse olem käivitub endiselt iga sündmuse peale. Sõnumid, nende tegevusnupud ja näidistekstid saabuvad seadetes valitud keeles. Nupud **Paus, Jätka, Laadimisjaama, Tühista töö ja Kustuta viga** on teavitusel ja kasutavad sama käsuteed nagu armatuurlaua nupud, seega vajavad valikut **Luba Home Assistantil niidukit juhtida**. Iga sündmus käivitab lisaks niiduki kohta Home Assistanti **sündmuse olemi** sinu enda automatiseerimiste ja kõlariteadaannete jaoks.
 
 ---
 

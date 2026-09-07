@@ -32,11 +32,16 @@ di guida. **Il ripristino di fabbrica non viene mai esposto.**
 > scheda di controllo remoto della dashboard (la scheda Controllo remoto del Toolkit stesso, incorporata qui sotto). Se avevi la vecchia
 > entità telecamera, l'aggiornamento la rimuove per te.
 
-## Notifiche sul telefono *(v1.55, ampliate nella v1.57)*
+## Notifiche al telefono
 
-Con Home Assistant attivo, il Toolkit invia ogni movimento del robot a ogni telefono connesso all’app Home Assistant Companion: taglio avviato, zona raggiunta, zona completata, traguardi di avanzamento, taglio terminato con i totali, in pausa, ritorno alla base, sulla base, carica completa, errori e avvisi con il loro nome, bloccato, sollevato, offline e di nuovo online, ciò che il Toolkit stesso ha fatto (un avvio programmato, la ripresa automatica, una pausa RTK o del collegamento, un ritorno alla base per batteria scarica, un arresto di sicurezza) e i messaggi del robot stesso (pioggia rilevata, ricarica anomala). In **Impostazioni → Home Assistant → Notifiche sul telefono** scegli i telefoni (nessuno spuntato = tutti i telefoni), attivi o disattivi i cinque gruppi, imposti i traguardi di avanzamento e il livello di carica completa, e **Invia una notifica di prova** ti dice cosa ha fatto davvero Home Assistant.
+Con **Pubblica su Home Assistant** attivo, il Toolkit invia ogni movimento del robot come notifica push all’app Home Assistant sul tuo telefono: taglio avviato, zona raggiunta e taglio iniziato, zona completata, traguardi di avanzamento, taglio completato con i totali, ritorno alla base, di nuovo sulla base, carica completa, in pausa, errori con il nome del guasto, bloccato, sollevato, offline — più ciò che il Toolkit stesso ha fatto (un avvio programmato, una ripresa automatica, una pausa RTK o della guardia del collegamento, un ritorno alla base per batteria scarica, un arresto di sicurezza). Ogni messaggio nomina il robot, quindi con una flotta leggi «Johnny 5: di nuovo sulla base, in carica (62%)».
 
-**Ogni notifica ha il proprio interruttore** (v1.57.0). **Scegli le notifiche…** apre l’elenco completo dei 70 messaggi
+Passano da Home Assistant stesso, verso ogni telefono con l’app Home Assistant Companion (nel componente aggiuntivo
+non serve alcun token di accesso). **Impostazioni → Home Assistant → Notifiche al telefono** ti permette di scegliere i
+telefoni, attivare o disattivare i quattro gruppi di eventi, impostare i traguardi di avanzamento e il livello di carica
+completa, e di premere **Invia una notifica di prova** per vedere esattamente cosa ha risposto Home Assistant.
+
+**Ogni notifica ha il proprio interruttore** (v1.57.0). **Scegli le notifiche…** apre l’elenco completo dei 58 messaggi
 che il Toolkit può inviare — una riga per ogni messaggio, non solo i quattro gruppi — ciascuna con un interruttore, il
 testo esatto che il telefono mostrerà e un pulsante **Prova** che invia subito quel singolo messaggio ai tuoi telefoni.
 Attiva tutte / Disattiva tutte per gruppo, i valori predefiniti e una casella di ricerca; il conteggio accanto al
@@ -47,12 +52,6 @@ testi di esempio arrivano nella lingua scelta in Impostazioni. I pulsanti **Paus
 Cancella errore** sono sulla notifica e usano la stessa via di comando dei pulsanti del pannello, quindi richiedono
 **Consenti a Home Assistant di controllare il robot**. Ogni evento attiva anche un’**entità evento** di Home Assistant
 per robot, per le tue automazioni e gli annunci sugli altoparlanti.
-
-Le righe nuove nella v1.57 partono disattivate e sono contrassegnate come «nuovo», così un aggiornamento non rende mai il tuo telefono più chiacchierone.
-
-Raggiunge Home Assistant tramite il token di accesso incollato per **Configura Home Assistant**, o automaticamente quando il Toolkit gira come **add-on** – lì non c'è nulla da incollare. Ogni gruppo sostituisce la propria notifica precedente sul telefono invece di accumularsi, così un giardino con molte zone mostra una sola riga «Zona … completata» che si aggiorna, invece di decine.
-
-Ogni evento è pubblicato anche come entità **Eventi** sul dispositivo del robot, per le tue automazioni, blueprint e annunci vocali – quella parte non richiede alcun token.
 
 ---
 

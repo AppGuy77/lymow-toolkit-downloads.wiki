@@ -32,12 +32,17 @@ Fahrtasten. **Ein Zurücksetzen auf Werkseinstellungen wird nie freigegeben.**
 > Fernsteuerungskarte des Dashboards (der eigene Fernsteuerungs-Tab des Toolkits, unten eingebettet). Wenn du die alte
 > Kamera-Entität hattest, entfernt das Update sie für dich.
 
-## Handy-Benachrichtigungen *(v1.55, erweitert in v1.57)*
+## Handy-Benachrichtigungen
 
-Mit aktiviertem Home Assistant sendet das Toolkit jede Bewegung des Mähers an jedes Handy, das in der Home Assistant Companion-App angemeldet ist: Mähen gestartet, Zone erreicht, Zone fertig, Fortschrittsmarken, Mähen beendet mit den Summen, pausiert, fährt zurück zur Ladestation, angedockt, vollständig geladen, Fehler und Warnungen mit Namen, festgefahren, angehoben, offline und wieder online, was das Toolkit selbst getan hat (ein geplanter Start, automatisches Fortsetzen, eine RTK- oder Funkverbindungs-Pause, Andocken bei niedrigem Akku, ein Sicherheitsstopp) und die eigenen Meldungen des Mähers (Regen erkannt, Ladeproblem). Unter **Einstellungen → Home Assistant → Handy-Benachrichtigungen** wählst du die Handys (nichts angehakt = jedes Handy), schaltest die fünf Gruppen ein oder aus, legst die Fortschrittsmarken und den Ladestand für „vollständig geladen“ fest, und **Testbenachrichtigung senden** sagt dir, was Home Assistant tatsächlich getan hat.
+Ist **An Home Assistant veröffentlichen** an, schickt das Toolkit jede Bewegung des Mähers als Push an die Home Assistant App auf deinem Handy: Mähen gestartet, Zone erreicht und mit dem Mähen begonnen, Zone fertig, Fortschrittsmarken, Mähen beendet mit den Gesamtwerten, fährt zur Ladestation zurück, zurück an der Ladestation, vollständig geladen, pausiert, Fehler mit dem Namen der Störung, festgefahren, angehoben, offline — plus das, was das Toolkit selbst getan hat (geplanter Start, automatisches Fortsetzen, eine RTK- oder Funkverbindungs-Pause, Andocken bei niedrigem Akku, ein Sicherheitsstopp). Jede Nachricht nennt den Mäher, eine Flotte liest sich also als „Johnny 5: zurück an der Ladestation, lädt (62%)“.
+
+Sie laufen über Home Assistant selbst an jedes Handy mit der Home Assistant Companion-App (im Add-on ist kein
+Zugangstoken nötig). Unter **Einstellungen → Home Assistant → Handy-Benachrichtigungen** wählst du die Handys,
+schaltest die vier Ereignisgruppen ein oder aus, setzt die Fortschrittsmarken und den Wert für „vollständig geladen“
+und drückst **Test-Benachrichtigung senden**, um genau zu sehen, was Home Assistant geantwortet hat.
 
 **Jede Benachrichtigung hat ihren eigenen Schalter** (v1.57.0). **Benachrichtigungen wählen…** öffnet die vollständige
-Liste der 70 Nachrichten, die das Toolkit senden kann — eine Zeile pro Nachricht, nicht nur die vier Gruppen — jeweils
+Liste der 58 Nachrichten, die das Toolkit senden kann — eine Zeile pro Nachricht, nicht nur die vier Gruppen — jeweils
 mit einem Ein/Aus-Schalter, dem genauen Text, den das Handy zeigen wird, und einer Schaltfläche **Test**, die genau
 diese eine Nachricht sofort an deine Handys sendet. „Alle ein“ / „Alle aus“ pro Gruppe, „Standard (alle ein)“ und ein
 Suchfeld; die Zahl neben der Schaltfläche zeigt, wie viele eingeschaltet sind. Es ist eine Liste für das ganze Konto,
@@ -48,12 +53,6 @@ Beispieltexte kommen in der Sprache an, die in den Einstellungen gesetzt ist. Di
 Ladestation, Aufgabe abbrechen und Fehler löschen** sitzen auf der Benachrichtigung und nutzen denselben Befehlsweg
 wie die Tasten des Dashboards, brauchen also **Home Assistant darf den Mäher steuern**. Jedes Ereignis löst außerdem
 pro Mäher eine Home-Assistant-**Ereignis-Entität** aus, für deine eigenen Automatisierungen und Lautsprecher-Ansagen.
-
-Die in v1.57 neuen Zeilen sind zunächst aus und mit „neu“ markiert, damit ein Update dein Handy nie geschwätziger macht.
-
-Es erreicht Home Assistant über das Zugriffstoken, das du für **Home Assistant einrichten** eingefügt hast, oder automatisch, wenn das Toolkit als **Add-on** läuft – dort gibt es nichts einzufügen. Jede Gruppe ersetzt ihre vorherige Benachrichtigung auf dem Telefon, statt sie zu stapeln, sodass ein Garten mit vielen Zonen eine sich aktualisierende Zeile „Zone … fertig“ zeigt statt Dutzender.
-
-Jedes Ereignis wird außerdem als **Ereignis**-Entität am Gerät des Mähers veröffentlicht – für deine eigenen Automationen, Blueprints und Lautsprecheransagen – und dieser Teil braucht überhaupt kein Token.
 
 ---
 

@@ -32,19 +32,21 @@ buttons. **Factory reset is never exposed.**
 > dashboard's remote-control card (the Toolkit's own Remote tab, embedded below). If you had the old
 > camera entity, updating removes it for you.
 
-## Phone notifications *(v1.55, extended in v1.57)*
+## Phone notifications
 
-With Home Assistant enabled, the Toolkit sends every move the mower makes to every phone signed in to the
-Home Assistant Companion app: started mowing, reached a zone, zone finished, progress milestones, mow
-finished with the totals, paused, heading back to the dock, docked, fully charged, errors and warnings by
-name, stuck, lifted, offline and back online, what the Toolkit itself did (a scheduled start, auto-resume,
-an RTK or link pause, a low-battery dock, a safety stop) and the mower's own messages (rain detected,
-charging abnormal). Under **Settings → Home Assistant → Phone notifications** you pick the phones (nothing
-ticked = every phone), switch the five groups on or off, set the progress milestones and the fully-charged
-level, and **Send a test notification** tells you what Home Assistant actually did.
+With **Publish to Home Assistant** on, the Toolkit pushes every move the mower makes to the Home Assistant app on your
+phone: started mowing, reached a zone and started mowing it, zone finished, progress milestones, mow finished with the
+totals, heading back to the dock, back on the dock, fully charged, paused, errors with the fault name, stuck, lifted,
+offline — plus what the Toolkit itself did (a scheduled start, auto-resume, an RTK or link-guard pause, a low-battery
+dock, a safety stop). Every message names the mower, so a fleet reads "Johnny 5: back on the dock, charging (62%)".
 
-**Every notification has its own switch** (v1.57.0). **Choose notifications…** opens the full list of the 70 messages the
-Toolkit can push — one row per message, not just the five groups — each with an on/off switch, the exact text the phone
+They go through Home Assistant itself, to every phone that has the Home Assistant Companion app (on the add-on, no
+access token is needed). **Settings → Home Assistant → Phone notifications** lets you pick the phones, switch the four
+event groups on or off, set the progress milestones and the fully-charged level, and **Send a test notification** to see
+exactly what Home Assistant answered.
+
+**Every notification has its own switch** (v1.57.0). **Choose notifications…** opens the full list of the 58 messages the
+Toolkit can push — one row per message, not just the four groups — each with an on/off switch, the exact text the phone
 will show, and a **Test** button that sends that one message to your phones now. All on / All off per group, Defaults, and
 a search box; the count beside the button shows how many are on. It is one list for the whole account, saved on the
 Toolkit, so every browser sees the same. A message is pushed only when Push notifications is on, its group is on and its
@@ -53,16 +55,6 @@ arrive in the language set in Settings. **Pause, Resume, Dock, Cancel task and C
 notification and use the same command path as the dashboard's buttons, so they need **Allow Home Assistant to control
 the mower**. Each event also fires a Home Assistant **event entity** per mower, for your own automations and speaker
 announcements.
-
-The rows that are new in v1.57 start off and are marked "new", so an update never makes your phone chattier.
-
-It reaches Home Assistant through the access token you pasted for **Setup Home Assistant**, or
-automatically when the Toolkit runs as the **add-on** — nothing to paste there. Each group replaces
-its previous notification on the phone instead of stacking, so a yard with many zones shows one
-updating "Finished zone…" line rather than dozens.
-
-Every event is also published as an **Events** entity on the mower's device, for your own
-automations, blueprints and speaker announcements — that part needs no token at all.
 
 ---
 
