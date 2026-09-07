@@ -45,7 +45,7 @@ access token is needed). **Settings → Home Assistant → Phone notifications**
 event groups on or off, set the progress milestones and the fully-charged level, and **Send a test notification** to see
 exactly what Home Assistant answered.
 
-**Every notification has its own switch** (v1.57.0). **Choose notifications…** opens the full list of the 66 messages the
+**Every notification has its own switch** (v1.56.2). **Choose notifications…** opens the full list of the 66 messages the
 Toolkit can push — one row per message, not just the four groups — each with an on/off switch, the exact text the phone
 will show, and a **Test** button that sends that one message to your phones now. All on / All off per group, Defaults, and
 a search box; the count beside the button shows how many are on. It is one list for the whole account, saved on the

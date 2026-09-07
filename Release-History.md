@@ -35,7 +35,7 @@ Home Assistant users don't download anything by hand — the
 
 Highlights by version. The **release page for each version** has the full detail.
 
-### v1.57.0 — Every phone notification has its own switch
+### v1.56.2 — Every phone notification has its own switch; the camera and mower commands survive a full or read-only disk
 
 **Settings → Home Assistant → Phone notifications → Choose notifications…** lists all 66 messages the
 Toolkit can push to the Home Assistant app — one row per message, not just the four groups — each with
@@ -47,8 +47,6 @@ Toolkit did — with **Pause, Resume, Dock, Cancel task and Clear error** button
 **Notifications, their action buttons and the example texts arrive in the Toolkit's language.** The
 mower's own messages (rain, charging abnormal, firmware…) have their own rows, and nothing depends on Log
 events being on.
-
-### v1.56.2 — The camera and the mower commands survive a full or read-only disk
 
 **The WiFi camera "via Toolkit" works even when the Toolkit computer's disk is full or read-only.** The
 relay kept its configuration in the system's temporary folder; on a Home Assistant machine whose disk
