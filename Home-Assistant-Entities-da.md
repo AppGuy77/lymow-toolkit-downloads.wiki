@@ -32,9 +32,23 @@ køreknapper. **Fabriksnulstilling er aldrig tilgængelig.**
 > dashboardets fjernstyringskort (Toolkits egen Fjernstyring-fane, indlejret nedenfor). Havde du den gamle
 > kameraentitet, fjerner opdateringen den for dig.
 
-## Push-notifikationer på din telefon *(v1.55)*
+## Telefonnotifikationer *(v1.55, udvidet i v1.57)*
 
-Med Home Assistant slået til sender Toolkit robottens hændelser til alle telefoner, der er logget ind i Home Assistant Companion-appen: **slåning startet, hver færdig zone, slåning gennemført, hjemkørsel, i ladestationen, fuldt opladet**, sikkerhedsvagternes pauser og genopretninger, fejl og robottens egne beskeder (regn registreret, unormal opladning). Under **Indstillinger → Home Assistant → Push-notifikationer** vælger du, hvilke hændelsesgrupper du vil modtage, og hvilke telefoner (intet markeret = alle telefoner), og **Send testnotifikation** fortæller dig, hvad Home Assistant faktisk gjorde.
+Med Home Assistant slået til sender Toolkittet hver bevægelse, plæneklipperen gør, til hver telefon, der er logget ind i Home Assistant Companion-appen: begyndt at klippe, nået en zone, zone færdig, fremgangsmilepæle, klipning færdig med totalerne, på pause, på vej til ladestationen, i ladestationen, fuldt opladet, fejl og advarsler med navn, sidder fast, løftet, offline og online igen, det, Toolkittet selv gjorde (en planlagt start, automatisk genoptagelse, en RTK- eller forbindelsespause, ladestation ved lavt batteri, et sikkerhedsstop) og plæneklipperens egne beskeder (regn registreret, unormal opladning). Under **Indstillinger → Home Assistant → Telefonnotifikationer** vælger du telefonerne (intet afkrydset = alle telefoner), slår de fem grupper til eller fra, sætter fremgangsmilepælene og niveauet for fuldt opladet, og **Send en testnotifikation** fortæller dig, hvad Home Assistant faktisk gjorde.
+
+**Hver notifikation har sin egen kontakt** (v1.57.0). **Vælg notifikationer…** åbner den fulde liste over de 70
+beskeder, Toolkittet kan sende — én række pr. besked, ikke kun de fire grupper — hver med en til/fra-kontakt,
+den præcise tekst, telefonen viser, og en **Test**-knap, der sender netop den besked til dine telefoner nu.
+Alle til / Alle fra pr. gruppe, Standard og et søgefelt; tallet ved siden af knappen viser, hvor mange der er
+slået til. Det er én liste for hele kontoen, gemt på Toolkittet, så alle browsere ser det samme. En besked
+sendes kun, når push-notifikationer er slået til, dens gruppe er slået til, og dens egen kontakt er slået til;
+hændelsesenheden udløses stadig ved hver hændelse. Beskederne, deres handlingsknapper og eksempelteksterne
+kommer på det sprog, der er valgt i Indstillinger. Knapperne **Pause, Genoptag, Ladestation, Annuller opgave
+og Ryd fejl** sidder på notifikationen og bruger samme kommandovej som dashboardets knapper, så de kræver
+**Tillad Home Assistant at styre plæneklipperen**. Hver hændelse udløser også en Home Assistant-**hændelsesenhed**
+pr. plæneklipper til dine egne automatiseringer og højttalerbeskeder.
+
+De rækker, der er nye i v1.57, starter slået fra og er markeret som „ny“, så en opdatering aldrig gør din telefon mere snakkesalig.
 
 Den når Home Assistant via det adgangstoken, du indsatte til **Opsæt Home Assistant**, eller automatisk, når Toolkit kører som **add-on** – der er intet at indsætte dér. Hver gruppe erstatter sin tidligere notifikation på telefonen i stedet for at stable, så en have med mange zoner viser én linje »Zone … færdig«, der opdateres, i stedet for dusinvis.
 

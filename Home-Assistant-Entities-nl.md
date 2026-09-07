@@ -32,9 +32,23 @@ Zelftest, een WiFi/4G-schakelaar, een schakelaar voor de lampen, een maaihoogter
 > afstandsbedieningskaart van het dashboard (het eigen tabblad Afstandsbediening van de Toolkit, hieronder ingebed). Als je de oude
 > camera-entiteit had, verwijdert het bijwerken die voor je.
 
-## Pushmeldingen op je telefoon *(v1.55)*
+## Telefoonmeldingen *(v1.55, uitgebreid in v1.57)*
 
-Met Home Assistant ingeschakeld stuurt de Toolkit de gebeurtenissen van de maaier naar elke telefoon die is aangemeld in de Home Assistant Companion-app: **maaien gestart, elke voltooide zone, maaien voltooid, terug naar het laadstation, in het station, volledig opgeladen**, het pauzeren en herstellen door de veiligheidsbewakers, storingen en de eigen berichten van de maaier (regen gedetecteerd, laadprobleem). Onder **Instellingen → Home Assistant → Pushmeldingen** kies je welke gebeurtenisgroepen je wilt ontvangen en welke telefoons (niets aangevinkt = elke telefoon), en **Testmelding verzenden** vertelt je wat Home Assistant werkelijk heeft gedaan.
+Met Home Assistant ingeschakeld stuurt de Toolkit elke beweging van de maaier naar elke telefoon die is aangemeld in de Home Assistant Companion-app: begonnen met maaien, zone bereikt, zone klaar, voortgangsmijlpalen, maaibeurt klaar met de totalen, gepauzeerd, op weg naar het laadstation, aangekoppeld, volledig opgeladen, fouten en waarschuwingen met naam, vastgelopen, opgetild, offline en weer online, wat de Toolkit zelf heeft gedaan (een geplande start, automatisch hervatten, een RTK- of verbindingspauze, aankoppelen bij lage batterij, een veiligheidsstop) en de eigen berichten van de maaier (regen gedetecteerd, laadprobleem). Onder **Instellingen → Home Assistant → Telefoonmeldingen** kies je de telefoons (niets aangevinkt = elke telefoon), zet je de vijf groepen aan of uit, stel je de voortgangsmijlpalen en het niveau voor volledig opgeladen in, en **Stuur een testmelding** vertelt je wat Home Assistant werkelijk heeft gedaan.
+
+**Elke melding heeft een eigen schakelaar** (v1.57.0). **Meldingen kiezen…** opent de volledige lijst met de 70 berichten
+die de Toolkit kan pushen — één rij per bericht, niet alleen de vier groepen — elk met een aan/uit-schakelaar, de exacte
+tekst die de telefoon toont, en een **Test**-knop die dat ene bericht nu naar je telefoons stuurt. Alles aan / Alles uit
+per groep, Standaard, en een zoekvak; het aantal naast de knop laat zien hoeveel er aan staan. Het is één lijst voor het
+hele account, opgeslagen op de Toolkit, dus elke browser ziet hetzelfde. Een bericht wordt alleen gepusht als
+Pushmeldingen aan staat, de groep aan staat en de eigen schakelaar aan staat; de gebeurtenis-entiteit gaat nog steeds af
+bij elke gebeurtenis. De berichten, hun actieknoppen en de voorbeeldteksten komen binnen in de taal die in Instellingen
+is ingesteld. De knoppen **Pauzeren, Hervatten, Laadstation, Taak annuleren en Fout wissen** staan op de melding en
+gebruiken hetzelfde opdrachtpad als de knoppen van het dashboard, dus ze hebben **Home Assistant de maaier laten
+bedienen** nodig. Elke gebeurtenis vuurt ook per maaier een Home Assistant-**gebeurtenis-entiteit** af, voor je eigen
+automatiseringen en aankondigingen op speakers.
+
+De rijen die nieuw zijn in v1.57 beginnen uit en zijn gemarkeerd met ‘nieuw’, zodat een update je telefoon nooit drukker maakt.
 
 Het bereikt Home Assistant via het toegangstoken dat je voor **Home Assistant instellen** hebt geplakt, of automatisch als de Toolkit als **add-on** draait – daar hoef je niets te plakken. Elke groep vervangt zijn vorige melding op de telefoon in plaats van te stapelen, dus een tuin met veel zones toont één bijgewerkte regel "Zone … voltooid" in plaats van tientallen.
 

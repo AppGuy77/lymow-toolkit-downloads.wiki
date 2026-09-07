@@ -25,14 +25,13 @@ Du naudingiausi yra **Dabartinė zona** ir **Dabartinis koridorius**. Vejapjovė
 > valdymo skydelio nuotolinio valdymo kortelėje (paties Toolkit Nuotolinio valdymo kortelė, įterpta žemiau). Jei turėjote seną
 > kameros elementą, atnaujinimas jį už jus pašalina.
 
-## Push pranešimai jūsų telefone *(v1.55)*
+## Pranešimai telefone *(v1.55, išplėsta v1.57 versijoje)*
 
-Įjungus Home Assistant, įrankių rinkinys siunčia vejapjovės įvykius į kiekvieną telefoną, prisijungusį
-prie Home Assistant palydovinės programėlės: **pjovimas pradėtas, kiekviena zona baigta, pjovimas baigtas, grįžtama
-į doką, prijungta prie doko, visiškai įkrauta**, saugos apsaugų pauzės ir atsistatymai, gedimai ir pačios vejapjovės
-pranešimai (aptiktas lietus, įkrovimas nenormalus). Skiltyje **Nustatymai → Home Assistant → Push
-pranešimai** pasirenkate, kurias įvykių grupes gauti ir kuriuose telefonuose (nieko nepažymėta = kiekvienas
-telefonas), o **Siųsti bandomąjį pranešimą** pasako, ką Home Assistant iš tikrųjų padarė.
+Įjungus Home Assistant, Toolkit siunčia kiekvieną vejapjovės judesį į kiekvieną telefoną, prisijungusį prie Home Assistant Companion programėlės: pradėjo pjauti, pasiekė zoną, zona baigta, eigos gairės, pjovimas baigtas su suvestine, pristabdyta, grįžta į stotelę, stotelėje, visiškai įkrauta, klaidos ir įspėjimai su pavadinimu, įstrigo, pakelta, neprisijungusi ir vėl prisijungusi, ką padarė pats Toolkit (suplanuotas paleidimas, automatinis tęsimas, RTK arba ryšio pauzė, į stotelę dėl senkančio akumuliatoriaus, saugos sustabdymas) ir pačios vejapjovės pranešimai (aptiktas lietus, įkrovimo sutrikimas). Skiltyje **Nustatymai → Home Assistant → Pranešimai telefone** pasirenkate telefonus (nieko nepažymėta = visi telefonai), įjungiate arba išjungiate penkias grupes, nustatote eigos gaires ir visiško įkrovimo lygį, o **Siųsti bandomąjį pranešimą** pasako, ką Home Assistant iš tikrųjų padarė.
+
+**Kiekvienas pranešimas turi savo jungiklį** (v1.57.0). **Pasirinkti pranešimus…** atveria visą 70 žinučių, kurias Toolkit gali siųsti, sąrašą — po eilutę kiekvienai žinutei, ne tik keturias grupes — kiekviena su savo įjungimo jungikliu, tiksliu tekstu, kurį parodys telefonas, ir mygtuku **Bandyti**, kuris tą vieną žinutę tuoj pat išsiunčia į jūsų telefonus. Kiekvienai grupei „Visus įjungti“ / „Visus išjungti“, „Numatytieji“ ir paieškos laukelis; skaičius šalia mygtuko rodo, kiek jų įjungta. Tai vienas sąrašas visai paskyrai, saugomas Toolkit, todėl kiekvienoje naršyklėje matomas tas pats. Žinutė siunčiama tik tada, kai įjungti tiesioginiai pranešimai, įjungta jos grupė ir įjungtas jos pačios jungiklis; įvykio esybė vis tiek suveikia kiekvienam įvykiui. Žinutės, jų veiksmų mygtukai ir pavyzdiniai tekstai pateikiami Nustatymuose pasirinkta kalba. Mygtukai **Pristabdyti, Tęsti, Į stotelę, Atšaukti užduotį ir Pašalinti klaidą** yra pranešime ir naudoja tą patį komandų kelią kaip skydelio mygtukai, todėl jiems reikia **Leisti Home Assistant valdyti vejapjovę**. Kiekvienas įvykis taip pat sukelia Home Assistant **įvykio esybę** kiekvienai vejapjovei jūsų automatizacijoms ir garsiakalbių pranešimams.
+
+v1.57 versijoje naujos eilutės iš pradžių išjungtos ir pažymėtos „nauja“, kad atnaujinimas niekada nepadarytų jūsų telefono šnekesnio.
 
 Jis pasiekia Home Assistant per prieigos raktą, kurį įklijavote skiltyje **Nustatyti Home Assistant**, arba
 automatiškai, kai įrankių rinkinys veikia kaip **priedas** — ten nieko klijuoti nereikia. Kiekviena grupė pakeičia

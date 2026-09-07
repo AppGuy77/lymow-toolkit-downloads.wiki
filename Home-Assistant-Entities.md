@@ -32,14 +32,29 @@ buttons. **Factory reset is never exposed.**
 > dashboard's remote-control card (the Toolkit's own Remote tab, embedded below). If you had the old
 > camera entity, updating removes it for you.
 
-## Push notifications on your phone *(v1.55)*
+## Phone notifications *(v1.55, extended in v1.57)*
 
-With Home Assistant enabled, the Toolkit sends the mower's events to every phone signed in to the
-Home Assistant companion app: **mowing started, each zone finished, mow completed, returning to
-dock, docked, fully charged**, the safety guards pausing and recovering, faults, and the mower's own
-messages (rain detected, charging abnormal). Under **Settings → Home Assistant → Push
-notifications** you choose which event groups to receive and which phones (nothing ticked = every
-phone), and **Send test notification** tells you what Home Assistant actually did.
+With Home Assistant enabled, the Toolkit sends every move the mower makes to every phone signed in to the
+Home Assistant Companion app: started mowing, reached a zone, zone finished, progress milestones, mow
+finished with the totals, paused, heading back to the dock, docked, fully charged, errors and warnings by
+name, stuck, lifted, offline and back online, what the Toolkit itself did (a scheduled start, auto-resume,
+an RTK or link pause, a low-battery dock, a safety stop) and the mower's own messages (rain detected,
+charging abnormal). Under **Settings → Home Assistant → Phone notifications** you pick the phones (nothing
+ticked = every phone), switch the five groups on or off, set the progress milestones and the fully-charged
+level, and **Send a test notification** tells you what Home Assistant actually did.
+
+**Every notification has its own switch** (v1.57.0). **Choose notifications…** opens the full list of the 70 messages the
+Toolkit can push — one row per message, not just the five groups — each with an on/off switch, the exact text the phone
+will show, and a **Test** button that sends that one message to your phones now. All on / All off per group, Defaults, and
+a search box; the count beside the button shows how many are on. It is one list for the whole account, saved on the
+Toolkit, so every browser sees the same. A message is pushed only when Push notifications is on, its group is on and its
+own switch is on; the event entity still fires for every event. The messages, their action buttons and the example texts
+arrive in the language set in Settings. **Pause, Resume, Dock, Cancel task and Clear error** buttons ride on the
+notification and use the same command path as the dashboard's buttons, so they need **Allow Home Assistant to control
+the mower**. Each event also fires a Home Assistant **event entity** per mower, for your own automations and speaker
+announcements.
+
+The rows that are new in v1.57 start off and are marked "new", so an update never makes your phone chattier.
 
 It reaches Home Assistant through the access token you pasted for **Setup Home Assistant**, or
 automatically when the Toolkit runs as the **add-on** — nothing to paste there. Each group replaces

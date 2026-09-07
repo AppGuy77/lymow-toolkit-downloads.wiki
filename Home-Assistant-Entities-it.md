@@ -32,9 +32,23 @@ di guida. **Il ripristino di fabbrica non viene mai esposto.**
 > scheda di controllo remoto della dashboard (la scheda Controllo remoto del Toolkit stesso, incorporata qui sotto). Se avevi la vecchia
 > entità telecamera, l'aggiornamento la rimuove per te.
 
-## Notifiche push sul tuo telefono *(v1.55)*
+## Notifiche sul telefono *(v1.55, ampliate nella v1.57)*
 
-Con Home Assistant attivo, il Toolkit invia gli eventi del robot a ogni telefono collegato all'app Home Assistant Companion: **taglio avviato, ogni zona completata, taglio completato, rientro in base, in base, carica completa**, le pause e i ripristini delle protezioni di sicurezza, i guasti e i messaggi del robot stesso (pioggia rilevata, ricarica anomala). In **Impostazioni → Home Assistant → Notifiche push** scegli quali gruppi di eventi ricevere e quali telefoni (nulla selezionato = tutti i telefoni), e **Invia notifica di prova** ti dice cosa ha fatto davvero Home Assistant.
+Con Home Assistant attivo, il Toolkit invia ogni movimento del robot a ogni telefono connesso all’app Home Assistant Companion: taglio avviato, zona raggiunta, zona completata, traguardi di avanzamento, taglio terminato con i totali, in pausa, ritorno alla base, sulla base, carica completa, errori e avvisi con il loro nome, bloccato, sollevato, offline e di nuovo online, ciò che il Toolkit stesso ha fatto (un avvio programmato, la ripresa automatica, una pausa RTK o del collegamento, un ritorno alla base per batteria scarica, un arresto di sicurezza) e i messaggi del robot stesso (pioggia rilevata, ricarica anomala). In **Impostazioni → Home Assistant → Notifiche sul telefono** scegli i telefoni (nessuno spuntato = tutti i telefoni), attivi o disattivi i cinque gruppi, imposti i traguardi di avanzamento e il livello di carica completa, e **Invia una notifica di prova** ti dice cosa ha fatto davvero Home Assistant.
+
+**Ogni notifica ha il proprio interruttore** (v1.57.0). **Scegli le notifiche…** apre l’elenco completo dei 70 messaggi
+che il Toolkit può inviare — una riga per ogni messaggio, non solo i quattro gruppi — ciascuna con un interruttore, il
+testo esatto che il telefono mostrerà e un pulsante **Prova** che invia subito quel singolo messaggio ai tuoi telefoni.
+Attiva tutte / Disattiva tutte per gruppo, i valori predefiniti e una casella di ricerca; il conteggio accanto al
+pulsante mostra quante sono attive. È un solo elenco per tutto l’account, salvato nel Toolkit, quindi ogni browser vede
+la stessa cosa. Un messaggio viene inviato solo quando «Notifiche push» è attivo, il suo gruppo è attivo e il suo
+interruttore è attivo; l’entità evento continua ad attivarsi per ogni evento. I messaggi, i loro pulsanti di azione e i
+testi di esempio arrivano nella lingua scelta in Impostazioni. I pulsanti **Pausa, Riprendi, Base, Annulla lavoro e
+Cancella errore** sono sulla notifica e usano la stessa via di comando dei pulsanti del pannello, quindi richiedono
+**Consenti a Home Assistant di controllare il robot**. Ogni evento attiva anche un’**entità evento** di Home Assistant
+per robot, per le tue automazioni e gli annunci sugli altoparlanti.
+
+Le righe nuove nella v1.57 partono disattivate e sono contrassegnate come «nuovo», così un aggiornamento non rende mai il tuo telefono più chiacchierone.
 
 Raggiunge Home Assistant tramite il token di accesso incollato per **Configura Home Assistant**, o automaticamente quando il Toolkit gira come **add-on** – lì non c'è nulla da incollare. Ogni gruppo sostituisce la propria notifica precedente sul telefono invece di accumularsi, così un giardino con molte zone mostra una sola riga «Zona … completata» che si aggiorna, invece di decine.
 

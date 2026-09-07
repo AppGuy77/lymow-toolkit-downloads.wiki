@@ -32,14 +32,13 @@ braukšanas pogas. **Rūpnīcas iestatījumu atjaunošana nekad netiek atklāta.
 > informācijas paneļa tālvadības kartītē (paša Toolkit cilnē Tālvadība, iegulta zemāk). Ja jums bija vecā
 > kameras entītija, atjaunināšana to jūsu vietā noņem.
 
-## Push paziņojumi jūsu tālrunī *(v1.55)*
+## Tālruņa paziņojumi *(v1.55, paplašināti v1.57 versijā)*
 
-Kad Home Assistant ir iespējots, rīkkopa sūta pļāvēja notikumus uz katru tālruni, kas pierakstījies
-Home Assistant pavadoņlietotnē: **pļaušana sākta, katra zona pabeigta, pļaušana pabeigta, atgriešanās
-dokstacijā, dokots, pilnībā uzlādēts**, drošības sargu pauzes un atjaunošanās, kļūdas un pļāvēja paša
-ziņojumi (konstatēts lietus, uzlāde nenormāla). Sadaļā **Iestatījumi → Home Assistant → Push
-paziņojumi** jūs izvēlaties, kuras notikumu grupas saņemt un kuros tālruņos (nekas neatzīmēts = katrs
-tālrunis), un **Sūtīt testa paziņojumu** pasaka, ko Home Assistant patiesībā darīja.
+Ar ieslēgtu Home Assistant Toolkit sūta katru pļāvēja kustību uz katru tālruni, kas pierakstījies Home Assistant Companion lietotnē: sākta pļaušana, sasniegta zona, zona pabeigta, gaitas atskaites punkti, pļaušana pabeigta ar kopsummām, pauzē, atgriežas stacijā, stacijā, pilnībā uzlādēts, kļūdas un brīdinājumi ar nosaukumu, iestrēdzis, pacelts, bezsaistē un atkal tiešsaistē, ko izdarīja pats Toolkit (plānota palaišana, automātiska atsākšana, RTK vai savienojuma pauze, uz staciju pie zema akumulatora, drošības apturēšana) un paša pļāvēja ziņas (konstatēts lietus, uzlādes novirze). Sadaļā **Iestatījumi → Home Assistant → Tālruņa paziņojumi** jūs izvēlaties tālruņus (nekas nav atzīmēts = visi tālruņi), ieslēdzat vai izslēdzat piecas grupas, iestatāt gaitas atskaites punktus un pilnas uzlādes līmeni, un **Sūtīt testa paziņojumu** pasaka, ko Home Assistant patiesībā izdarīja.
+
+**Katram paziņojumam ir savs slēdzis** (v1.57.0). **Izvēlēties paziņojumus…** atver pilnu sarakstu ar 70 ziņām, ko Toolkit var nosūtīt — pa vienai rindai katrai ziņai, ne tikai četras grupas — katrai ar ieslēgšanas/izslēgšanas slēdzi, precīzu tekstu, ko rādīs tālrunis, un pogu **Testēt**, kas tūlīt nosūta tieši šo ziņu uz jūsu tālruņiem. Katrai grupai ir «Visus ieslēgt» / «Visus izslēgt», ir «Noklusējumi» un meklēšanas lodziņš; skaitlis blakus pogai rāda, cik no tiem ir ieslēgti. Tas ir viens saraksts visam kontam, saglabāts Toolkit, tāpēc katrā pārlūkā tas ir vienāds. Ziņu nosūta tikai tad, ja ir ieslēgti Push paziņojumi, ir ieslēgta tās grupa un ir ieslēgts tās paša slēdzis; notikuma entītija joprojām nostrādā par katru notikumu. Ziņas, to darbību pogas un piemēru teksti pienāk valodā, kas iestatīta sadaļā «Iestatījumi». Pogas **Pauze, Turpināt, Uz staciju, Atcelt uzdevumu un Notīrīt kļūdu** ir uz paziņojuma un izmanto to pašu komandu ceļu kā paneļa pogas, tāpēc tām nepieciešams **Atļaut Home Assistant vadīt pļāvēju**. Katrs notikums arī izraisa Home Assistant **notikuma entītiju** katram pļāvējam jūsu automatizācijām un skaļruņu paziņojumiem.
+
+v1.57 versijā jaunās rindas sākumā ir izslēgtas un atzīmētas ar «jauns», lai atjauninājums nekad nepadarītu jūsu tālruni runīgāku.
 
 Tas sasniedz Home Assistant caur piekļuves marķieri, ko ielīmējāt sadaļā **Iestatīt Home Assistant**, vai
 automātiski, kad rīkkopa darbojas kā **papildinājums** — tur nekas nav jāielīmē. Katra grupa aizstāj

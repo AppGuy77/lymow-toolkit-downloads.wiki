@@ -32,9 +32,24 @@ Fahrtasten. **Ein Zurücksetzen auf Werkseinstellungen wird nie freigegeben.**
 > Fernsteuerungskarte des Dashboards (der eigene Fernsteuerungs-Tab des Toolkits, unten eingebettet). Wenn du die alte
 > Kamera-Entität hattest, entfernt das Update sie für dich.
 
-## Push-Benachrichtigungen auf deinem Telefon *(v1.55)*
+## Handy-Benachrichtigungen *(v1.55, erweitert in v1.57)*
 
-Ist Home Assistant aktiviert, sendet das Toolkit die Ereignisse des Mähers an jedes Telefon, das in der Home Assistant Companion-App angemeldet ist: **Mähen gestartet, jede fertige Zone, Mähen abgeschlossen, Rückkehr zur Ladestation, angedockt, voll geladen**, das Pausieren und Wiederherstellen durch die Sicherheitswächter, Fehler und die eigenen Meldungen des Mähers (Regen erkannt, Ladeproblem). Unter **Einstellungen → Home Assistant → Push-Benachrichtigungen** wählst du, welche Ereignisgruppen du erhalten willst und welche Telefone (nichts angehakt = jedes Telefon), und **Testbenachrichtigung senden** sagt dir, was Home Assistant tatsächlich getan hat.
+Mit aktiviertem Home Assistant sendet das Toolkit jede Bewegung des Mähers an jedes Handy, das in der Home Assistant Companion-App angemeldet ist: Mähen gestartet, Zone erreicht, Zone fertig, Fortschrittsmarken, Mähen beendet mit den Summen, pausiert, fährt zurück zur Ladestation, angedockt, vollständig geladen, Fehler und Warnungen mit Namen, festgefahren, angehoben, offline und wieder online, was das Toolkit selbst getan hat (ein geplanter Start, automatisches Fortsetzen, eine RTK- oder Funkverbindungs-Pause, Andocken bei niedrigem Akku, ein Sicherheitsstopp) und die eigenen Meldungen des Mähers (Regen erkannt, Ladeproblem). Unter **Einstellungen → Home Assistant → Handy-Benachrichtigungen** wählst du die Handys (nichts angehakt = jedes Handy), schaltest die fünf Gruppen ein oder aus, legst die Fortschrittsmarken und den Ladestand für „vollständig geladen“ fest, und **Testbenachrichtigung senden** sagt dir, was Home Assistant tatsächlich getan hat.
+
+**Jede Benachrichtigung hat ihren eigenen Schalter** (v1.57.0). **Benachrichtigungen wählen…** öffnet die vollständige
+Liste der 70 Nachrichten, die das Toolkit senden kann — eine Zeile pro Nachricht, nicht nur die vier Gruppen — jeweils
+mit einem Ein/Aus-Schalter, dem genauen Text, den das Handy zeigen wird, und einer Schaltfläche **Test**, die genau
+diese eine Nachricht sofort an deine Handys sendet. „Alle ein“ / „Alle aus“ pro Gruppe, „Standard (alle ein)“ und ein
+Suchfeld; die Zahl neben der Schaltfläche zeigt, wie viele eingeschaltet sind. Es ist eine Liste für das ganze Konto,
+im Toolkit gespeichert, sodass jeder Browser dasselbe sieht. Eine Nachricht wird nur gesendet, wenn
+„Push-Benachrichtigungen“ eingeschaltet sind, ihre Gruppe eingeschaltet ist und ihr eigener Schalter eingeschaltet
+ist; die Ereignis-Entität löst weiterhin bei jedem Ereignis aus. Die Nachrichten, ihre Aktionstasten und die
+Beispieltexte kommen in der Sprache an, die in den Einstellungen gesetzt ist. Die Tasten **Pausieren, Fortsetzen,
+Ladestation, Aufgabe abbrechen und Fehler löschen** sitzen auf der Benachrichtigung und nutzen denselben Befehlsweg
+wie die Tasten des Dashboards, brauchen also **Home Assistant darf den Mäher steuern**. Jedes Ereignis löst außerdem
+pro Mäher eine Home-Assistant-**Ereignis-Entität** aus, für deine eigenen Automatisierungen und Lautsprecher-Ansagen.
+
+Die in v1.57 neuen Zeilen sind zunächst aus und mit „neu“ markiert, damit ein Update dein Handy nie geschwätziger macht.
 
 Es erreicht Home Assistant über das Zugriffstoken, das du für **Home Assistant einrichten** eingefügt hast, oder automatisch, wenn das Toolkit als **Add-on** läuft – dort gibt es nichts einzufügen. Jede Gruppe ersetzt ihre vorherige Benachrichtigung auf dem Telefon, statt sie zu stapeln, sodass ein Garten mit vielen Zonen eine sich aktualisierende Zeile „Zone … fertig“ zeigt statt Dutzender.
 
