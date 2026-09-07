@@ -57,8 +57,14 @@ Du bruger næsten helt sikkert den forkerte compose-fil. Linux/NAS/Pi bruger `do
 1. **Rigtig adresse?** Brug computerens **LAN-IP**, ikke `localhost`: `ipconfig` (Windows) · `hostname -I` (Linux) · Systemindstillinger → Wi-Fi → Detaljer (macOS).
 2. **Samme Wi-Fi?** Telefoner elsker at skifte i det stille til mobilnettet eller til et gæstenetværk, der er isoleret fra resten af LAN'et.
 3. **Firewall** — den sædvanlige synder:
-   - **Linux:** `sudo ufw status verbose`; hvis 8787 ikke er tilladt: `sudo ufw allow 8787/tcp && sudo ufw reload`
-   - **Windows:** acceptér Docker/Windows-prompten, eller i en PowerShell kørt som administrator: `New-NetFirewallRule -DisplayName "Lymow 8787" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 8787` (`.msi`-installationsprogrammet tilføjer denne regel for dig — har du fjernet den, sætter dette den tilbage.)
+   - **Linux:** `sudo ufw status verbose`; hvis 8787 ikke er tilladt:
+     `sudo ufw allow 8787/tcp && sudo ufw allow 8788 && sudo ufw reload`
+   - **Windows:** acceptér Docker/Windows-prompten, eller i en PowerShell kørt som administrator:
+     `New-NetFirewallRule -DisplayName "Lymow 8787" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 8787`
+     `New-NetFirewallRule -DisplayName "Lymow camera 8788" -Direction Inbound -Action Allow -Protocol UDP -LocalPort 8788`
+     `New-NetFirewallRule -DisplayName "Lymow camera 8788" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 8788`
+     (`.msi`-installationsprogrammet tilføjer disse regler for dig — har du fjernet dem, sætter dette dem tilbage.
+     8788 bærer WiFi-kamerabilledet ud til browsere på andre pc'er i dit netværk.)
    - **macOS:** Systemindstillinger → Netværk → Firewall → tillad indgående forbindelser.
 
 ---
@@ -129,6 +135,15 @@ Før v1.50.3 kunne start af en klipning i det stille slette en del af en zones g
    faktisk virker ved det signal i din have. (Telemetri og kommandoer fylder næsten intet og
    overlever en svag forbindelse længe efter, at videoen stopper.)
 3. **Tving det.** Kontrollen **Kameraforbindelse** (Auto / Wi-Fi / 4G) lader dig vælge. Kører din plæneklipper kun nogensinde på mobilnettet, så sæt **4G**.
+3b. **„Via Toolkit“ er relæet** (v1.56.2). Uden for hjemmet, gennem Home Assistant eller Nabu Casa, eller når
+   den direkte forbindelse ikke blev oprettet, henter Toolkittet kameraet over dit hjemmenetværk og sender det
+   videre til dig. Siger status *„WiFi via Toolkit afvist: …“*, er ordene efter Toolkittets egen årsag —
+   for eksempel at datadrevet er fuldt (Toolkittet oplyser sin ledige plads). Viser en iPhone **„Tryk for at
+   starte livebilledet“**, har telefonen selv blokeret automatisk afspilning (Low Power Mode): tryk på det. En
+   Windows-pc på en almindelig `http://`-side afspiller relæet over WebRTC gennem Toolkit-computerens port 8788;
+   *„kunne ikke nå Toolkit-computerens videoport“* betyder, at den port er blokeret i firewallen på
+   Toolkit-computeren (Windows-installationsprogrammet åbner den; Docker Desktop skal bruge `8788`-tilknytningerne
+   fra compose-filen).
 4. **Det forbinder igen af sig selv.** *(v1.55)* Et tabt eller frosset billede forsøges igen hvert
    5. sekund i alle forbindelsestilstande — kun Wi-Fi venter, til plæneklipperens Wi-Fi-signal når dit
    Wi-Fi-niveau, kun 4G prøver igen til tiden (eller kun over et 4G-niveau, du har sat) — og

@@ -31,7 +31,9 @@ Hela Toolkit-instrumentpanelen, som en app i Home Assistant. Det är ett utmärk
 
 Leta upp **Lymow Toolkit** i butikslistan — uppdatera sidan om den inte dyker upp direkt — och klicka på **Installera**.
 
-Appen **byggs på din maskin**, så den första installationen tar några minuter (längre på en Raspberry Pi). Senare uppdateringar går mycket snabbare. Arkitekturer som stöds: `amd64`, `aarch64`, `armv7`.
+Appen **laddas ner färdigbyggd för din maskin** (sedan v1.56.2 byggs den inte längre på enheten), så den första
+installationen tar en minut eller två med en bra anslutning. Home Assistant tar bort den tidigare versionens
+avbildning vid varje uppdatering. Arkitekturer som stöds: `amd64`, `aarch64`, `armv7`.
 
 ## 3. Starta och öppna den
 
@@ -55,7 +57,11 @@ Klicka på **Starta**, sedan **Öppna webbgränssnitt**, och logga in med ditt L
 
 - **Två vägar in, båda aktiva.** Från **v1.50.0** visas Toolkit i Home Assistants sidofält (ingress): klicka på det så öppnas det inuti HA, med din Home Assistant-inloggning — ingen port, inget andra lösenord, och det fungerar via Nabu Casa-fjärråtkomst. Den direkta adressen nedan fortsätter fungera precis som förut, och du behöver den fortfarande för en sak: telefonens QR-länk (en telefon som skannar den befinner sig inte inuti Home Assistant). Den gamla separata kameraentiteten är borttagen från v1.50.2 — livekameran finns i Toolkit-panelen, och uppdateringen tar bort den gamla entiteten åt dig.
 
-- **Port 8787.** Appen körs på Home Assistant-värdens eget nätverk, så allt på ditt lokala nätverk kan nå `http://<home-assistant-ip>:8787` direkt — vilket är det som får telefonåtkomst att fungera direkt ur lådan. Du kan ändra porten på appens flik **Konfiguration**.
+- **Port 8787.** Appen körs på Home Assistant-värdens eget nätverk, så allt på ditt lokala
+  nätverk kan nå `http://<home-assistant-ip>:8787` direkt — vilket är det som får telefonåtkomst
+  att fungera direkt ur lådan. Du kan ändra porten på appens flik **Konfiguration**. WiFi-
+  kamerabilden till en Windows-dator som surfar på en vanlig `http://`-sida går över samma nätverk
+  på port **8788** (UDP + TCP); ingenting behöver öppnas på Home Assistant OS.
 - **Låt den vara startad.** *Starta vid uppstart* är på som standard. Schemalagda klippningar och automatisk återhämtning efter fel körs från appen, så om den är stoppad sker de inte.
 - **Dina data består.** Inloggning, inställningar och kartsäkerhetskopior finns i appens beständiga datamapp och överlever varje uppdatering och ombyggnad.
 - **Vill du ha entiteter också?** Den här appen är Toolkit-instrumentpanelen. Toolkit kan *även* publicera din klippare i Home Assistant som en enhet med ett 70-tal entiteter och knappar, och bygga en instrumentpanel åt dig för den — se **[Din klippare i Home Assistant](Home-Assistant-Entities-sv)**. Det fungerar oavsett om Toolkit körs som den här appen eller på någon annan maskin. **[d3dfantasy99/Lymow-HA](https://github.com/d3dfantasy99/Lymow-HA)** är en annan väg till entiteter; alla dessa kan samexistera, med ett förbehåll nedan.
@@ -87,7 +93,13 @@ Appens sida → **Avinstallera**. Det tar bort appen och dess data. För att äv
 ## Problem?
 
 - **Toolkit dyker inte upp i butiken** → uppdatera sidan, och ladda sedan om webbläsaren. Kontrollera att arkivets URL lades till exakt som ovan.
-- **Installationen misslyckas under bygget** → den laddar ner och bygger på din enhet; en långsam eller avbruten anslutning är den vanliga orsaken. Försök igen, och kontrollera appens logg för det faktiska felet.
+- **Installation eller uppdatering misslyckas under nedladdningen** → en långsam eller avbruten anslutning är
+  den vanliga orsaken. Försök igen och se appens logg för det verkliga felet.
+- **Sök efter uppdateringar visar inget, och Home Assistants egna sidor Lagring eller Loggar öppnas inte**
+  → Home Assistants disk är troligen full: under 2 GB ledigt vägrar Home Assistant tilläggsuppdateringar. Öppna
+  Toolkit och titta under **Avancerade data → Toolkit-datorn**, som visar det lediga utrymmet på den disken.
+  Versioner före v1.56.2 lämnade en avbildning per uppdatering; rensa dem en gång från Home Assistant-konsolen
+  (`login`, sedan `docker image prune -a -f`) och starta om Home Assistant.
 - **Webbgränssnittet öppnas inte** → se till att appen är **Startad**, och kontrollera sedan dess flik **Logg**.
 
 Mer i **[Felsökning](Troubleshooting-sv)**.

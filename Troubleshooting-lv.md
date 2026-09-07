@@ -76,10 +76,13 @@ macOS/Windows Docker Desktop lieto `docker-compose.desktop.yml`. Skatiet
    ir izolēts no pārējā lokālā tīkla.
 3. **Ugunsmūris** — parastais vaininieks:
    - **Linux:** `sudo ufw status verbose`; ja 8787 nav atļauts:
-     `sudo ufw allow 8787/tcp && sudo ufw reload`
+     `sudo ufw allow 8787/tcp && sudo ufw allow 8788 && sudo ufw reload`
    - **Windows:** apstipriniet Docker/Windows uzvedni vai paaugstinātā PowerShell:
      `New-NetFirewallRule -DisplayName "Lymow 8787" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 8787`
-     (`.msi` instalētājs šo kārtulu pievieno jūsu vietā — ja to noņēmāt, šī komanda to atjauno.)
+     `New-NetFirewallRule -DisplayName "Lymow camera 8788" -Direction Inbound -Action Allow -Protocol UDP -LocalPort 8788`
+     `New-NetFirewallRule -DisplayName "Lymow camera 8788" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 8788`
+     (`.msi` instalētājs šīs kārtulas pievieno jūsu vietā — ja tās noņēmāt, šī komanda tās atjauno.
+     8788 pārnes WiFi kameras attēlu uz pārlūkiem citos jūsu tīkla datoros.)
    - **macOS:** System Settings → Network → Firewall → atļaut ienākošos savienojumus.
 
 ---
@@ -181,6 +184,15 @@ pļāvējā” ar visu, ko zona patiešām izmantos.
    savienojumu ilgi pēc tam, kad video apstājas.)
 3. **Piespiedu izvēle.** Vadīkla **Kameras savienojums** (Auto / WiFi / 4G) ļauj izvēlēties. Ja jūsu
    pļāvējs vienmēr darbojas tikai mobilajā tīklā, iestatiet **4G**.
+3b. **„Caur Toolkit” ir relejs** (v1.56.2). Ārpus mājām, caur Home Assistant vai Nabu Casa, kā arī tad, kad
+   tiešais savienojums neizveidojās, Toolkit paņem kameras attēlu jūsu mājas tīklā un pārraida to jums.
+   Ja statuss saka *„WiFi caur Toolkit noraidīts: …”*, vārdi aiz tā ir paša Toolkit iemesls — piemēram,
+   ka datu disks ir pilns (Toolkit nosauc savu brīvo vietu). Ja iPhone rāda **„Pieskarieties, lai sāktu
+   tiešraides attēlu”**, tas nozīmē, ka pats tālrunis bloķēja automātisko atskaņošanu (enerģijas taupīšanas
+   režīms): pieskarieties tam. Windows dators, kas lapu atver ar vienkāršu `http://`, releju atskaņo pa WebRTC
+   caur Toolkit datora portu 8788; *„nevarēja sasniegt Toolkit datora video portu”* nozīmē, ka šis ports ir
+   bloķēts Toolkit datora ugunsmūrī (Windows instalētājs to atver; Docker Desktop vajag `8788` kartējumus no
+   compose faila).
 4. **Tā atkārtoti savienojas pati.** *(v1.55)* Zaudēts vai sastindzis attēls tiek mēģināts atkal
    ik pēc 5 sekundēm katrā savienojuma režīmā — tikai Wi-Fi gaida, līdz pļāvēja Wi-Fi signāls
    sasniedz jūsu Wi-Fi līmeni, tikai 4G mēģina laikā (vai tikai virs jūsu iestatītā 4G līmeņa) — un

@@ -28,6 +28,12 @@ La caméra diffuse que la tondeuse soit sur votre **Wi-Fi** domestique ou dehors
   au Wi-Fi dès que la tondeuse y est de nouveau joignable.
 - L'état **vous indique toujours laquelle des deux vous utilisez**, pour que vous sachiez quand vous consommez
   des données cellulaires.
+- **Hors de chez vous, ou quand la liaison directe ne s'établit pas, l'image arrive « via le Toolkit »** (v1.56.2) : le
+  Toolkit récupère la caméra de la tondeuse sur votre réseau domestique et vous la retransmet par sa propre connexion
+  authentifiée — à travers le lien distant, Home Assistant et Nabu Casa. Les pages sécurisées la décodent de façon
+  logicielle, les iPhone la lisent en Apple HLS, et un PC Windows sur une page `http://` simple (Home Assistant sur le
+  réseau local, `http://<address>:8787`) la lit en WebRTC via le port **8788** (UDP + TCP) de l'ordinateur du Toolkit,
+  que l'installateur Windows ouvre. Quand le relais ne peut pas afficher d'image, l'état dit exactement pourquoi.
 - Une commande **Lien caméra** (**Auto / Wi-Fi / 4G**) permet de le forcer. Laissez-la sur **Auto**, ou choisissez **4G** si votre tondeuse ne fonctionne qu'en cellulaire. Elle est sur les deux vues caméra et en plein écran. *(v1.55)* Votre choix est enregistré sur le serveur, donc chaque navigateur et téléphone s'ouvre sur le dernier mode choisi.
 - *(v1.55)* **La caméra se reconnecte d'elle-même** après une image perdue ou figée, dans tous les
   modes de lien : elle réessaie **toutes les 5 secondes** – en Wi-Fi seul dès que le signal Wi-Fi de

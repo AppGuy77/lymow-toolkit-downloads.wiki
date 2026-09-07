@@ -76,10 +76,13 @@ macOS/Windows Docker Desktop utilisent `docker-compose.desktop.yml`. Voir
    isolé du reste du réseau local.
 3. **Le pare-feu** — le coupable habituel :
    - **Linux :** `sudo ufw status verbose` ; si le port 8787 n'est pas autorisé :
-     `sudo ufw allow 8787/tcp && sudo ufw reload`
+     `sudo ufw allow 8787/tcp && sudo ufw allow 8788 && sudo ufw reload`
    - **Windows :** acceptez l'invite de Docker/Windows, ou dans un PowerShell avec droits d'administrateur :
      `New-NetFirewallRule -DisplayName "Lymow 8787" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 8787`
-     (L'installateur `.msi` ajoute cette règle pour vous — si vous l'avez supprimée, cette commande la remet en place.)
+     `New-NetFirewallRule -DisplayName "Lymow camera 8788" -Direction Inbound -Action Allow -Protocol UDP -LocalPort 8788`
+     `New-NetFirewallRule -DisplayName "Lymow camera 8788" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 8788`
+     (L'installateur `.msi` ajoute ces règles pour vous — si vous les avez supprimées, cette commande les remet en place.
+     Le 8788 transporte l'image de la caméra WiFi vers les navigateurs des autres PC de votre réseau.)
    - **macOS :** Réglages Système → Réseau → Coupe-feu → autoriser les connexions entrantes.
 
 ---
@@ -182,6 +185,15 @@ la tondeuse » avec tout ce que la zone utilisera réellement.
    de la vidéo.)
 3. **Forcer le choix.** Le contrôle **Liaison caméra** (Auto / Wi-Fi / 4G) vous laisse choisir. Si votre
    tondeuse ne fonctionne jamais qu'en cellulaire, réglez sur **4G**.
+3b. **« Via Toolkit », c'est le relais** (v1.56.2). Hors de chez vous, à travers Home Assistant ou Nabu Casa, ou quand la
+   liaison directe ne s'est pas établie, le Toolkit récupère la caméra sur votre réseau domestique et vous la retransmet.
+   Si l'état affiche *« WiFi via le Toolkit refusé : … »*, les mots qui suivent sont la raison donnée par le Toolkit — par
+   exemple un disque de données plein (le Toolkit indique son espace libre). Un iPhone qui affiche **« Appuyez pour
+   lancer l'image en direct »** signifie que le téléphone lui-même a bloqué la lecture automatique (mode Économie d'énergie) :
+   touchez l'image. Un PC Windows sur une page `http://` simple lit le relais en WebRTC via le port 8788 de l'ordinateur
+   du Toolkit ; *« n'a pas pu joindre le port vidéo de l'ordinateur du Toolkit »* signifie que ce port est bloqué par le
+   pare-feu de l'ordinateur du Toolkit (l'installateur Windows l'ouvre ; Docker Desktop a besoin des correspondances
+   `8788` du fichier compose).
 4. **Elle se reconnecte toute seule.** *(v1.55)* Une image perdue ou figée est réessayée toutes les
    5 secondes dans chaque mode de lien — Wi-Fi seul attend que le signal Wi-Fi de la tondeuse atteigne
    votre niveau Wi-Fi, 4G seule réessaie à l'heure (ou seulement au-dessus d'un niveau 4G que vous

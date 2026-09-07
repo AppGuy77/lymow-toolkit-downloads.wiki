@@ -37,9 +37,9 @@ versioonis 2026.2. Seejärel jätka ülaltoodud 2. sammust.
 Leia poe nimekirjast **Lymow Toolkit** — kui seda kohe ei kuvata, värskenda lehte —
 ja klõpsa **Paigalda**.
 
-Rakendus **ehitatakse sinu masinas**, seega võtab esimene paigaldus mõne minuti (Raspberry Pi peal
-kauem). Hilisemad uuendused on palju kiiremad. Toetatud arhitektuurid: `amd64`, `aarch64`,
-`armv7`.
+Rakendus **laaditakse sinu masina jaoks valmis kujul alla** (alates v1.56.2 seda seadmes enam ei ehitata), nii et
+esimene paigaldus võtab hea ühendusega minuti-paar. Home Assistant eemaldab igal uuendusel eelmise versiooni
+tõmmise. Toetatud arhitektuurid: `amd64`, `aarch64`, `armv7`.
 
 ## 3. Käivita ja ava
 
@@ -72,7 +72,9 @@ täpselt nagu varem ja sul läheb seda ikka vaja ühe asja jaoks: telefoni QR-li
 
 - **Port 8787.** Rakendus töötab Home Assistanti hosti enda võrgus, nii et kõik sinu
   kohtvõrgus pääseb otse aadressile `http://<home-assistant-ip>:8787` — just see paneb telefonist ligipääsu
-  kohe tööle. Porti saad muuta rakenduse vahekaardil **Seadistus**.
+  kohe tööle. Porti saad muuta rakenduse vahekaardil **Seadistus**. WiFi-kaamera pilt
+  Windowsi arvutile, mis sirvib tavalisel `http://` lehel, liigub samas võrgus üle
+  pordi **8788** (UDP + TCP); Home Assistant OS-is pole midagi avada vaja.
 - **Jäta see käima.** *Käivita alglaadimisel* on vaikimisi sees. Ajastatud niitmised ja rikete
   automaatne taastumine töötavad rakendusest, nii et kui see on peatatud, siis neid ei toimu.
 - **Sinu andmed säilivad.** Sisselogimine, seaded ja kaardi varukoopiad elavad rakenduse püsivas
@@ -117,9 +119,13 @@ lõpetada: **⋮ → Hoidlad** → eemalda URL.
 
 - **Toolkit ei ilmu poodi** → värskenda lehte, seejärel laadi brauser uuesti. Kontrolli,
   et hoidla URL lisati täpselt nii, nagu ülal.
-- **Paigaldus ebaõnnestub ehitamise ajal** → see laadib alla ja ehitab sinu seadmes; tavaline põhjus on aeglane või
-  katkev ühendus. Proovi uuesti ja vaata tegelikku viga rakenduse
-  logist.
+- **Paigaldus või uuendus ebaõnnestub allalaadimisel** → tavaline põhjus on aeglane või katkenud ühendus.
+  Proovi uuesti ja vaata tegelikku viga rakenduse logist.
+- **Uuenduste otsimine ei näita midagi ja Home Assistanti enda lehed Salvestusruum või Logid ei avane**
+  → Home Assistanti ketas on tõenäoliselt täis: alla 2 GB vaba ruumi keeldub Home Assistant lisandmoodulite
+  uuendustest. Ava Toolkit ja vaata **Täpsemad andmed → Toolkiti arvuti**, kus on selle ketta vaba ruum.
+  Versioonid enne v1.56.2 jätsid iga uuenduse järel ühe tõmmise alles; vabasta need ühekordselt Home Assistanti
+  konsoolist (`login`, seejärel `docker image prune -a -f`) ja taaskäivita Home Assistant.
 - **Veebiliides ei avane** → veendu, et rakendus on **käivitatud**, seejärel vaata selle vahekaarti **Logi**.
 
 Rohkem leiad lehelt **[Tõrkeotsing](Troubleshooting-et)**.

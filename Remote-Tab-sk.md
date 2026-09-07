@@ -26,6 +26,12 @@ Kamera prenáša obraz, či už je kosačka na vašej domácej **Wi-Fi**, alebo 
 
 - **Najprv využíva Wi-Fi** (žiadne mobilné dáta) a sama prejde na 4G, pričom sa vráti na Wi-Fi vo chvíli, keď je tam kosačka opäť dostupná.
 - Stav vám **vždy povie, ktoré práve používate**, takže viete, kedy míňate mobilné dáta.
+- **Mimo domova, alebo keď sa priame spojenie nepodarí nadviazať, obraz prichádza „cez Toolkit“** (v1.56.2):
+  Toolkit načíta kameru kosačky cez vašu domácu sieť a prenesie vám ju cez vlastné prihlásené spojenie —
+  cez odkaz mimo domova, Home Assistant aj Nabu Casa. Zabezpečené stránky ho dekódujú softvérovo, iPhony
+  ho prehrávajú ako Apple HLS a počítač s Windowsom na obyčajnej stránke `http://` (Home Assistant v LAN,
+  `http://<address>:8787`) ho prehráva cez WebRTC pomocou portu **8788** (UDP + TCP) počítača s Toolkitom,
+  ktorý otvorí inštalátor pre Windows. Keď relé obraz zobraziť nedokáže, stav presne uvedie prečo.
 - Ovládanie **Pripojenie kamery** (**Auto / Wi-Fi / 4G**) umožňuje voľbu vynútiť. Nechajte **Auto**, alebo zvoľte **4G**, ak kosačka beží len na mobilnej sieti. Je v oboch zobrazeniach kamery aj na celej obrazovke. *(v1.55)* Vaša voľba sa ukladá na server, takže každý prehliadač aj telefón sa otvorí v naposledy zvolenom režime.
 - *(v1.55)* **Kamera sa znovu pripojí sama** po stratenom alebo zamrznutom obraze, v každom režime
   pripojenia: skúša to **každých 5 sekúnd** – v režime iba Wi-Fi hneď, ako vlastný Wi-Fi signál

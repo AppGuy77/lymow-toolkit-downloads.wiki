@@ -76,10 +76,13 @@ macOS/Windows Docker Desktop käyttävät tiedostoa `docker-compose.desktop.yml`
    eristetty muusta lähiverkosta.
 3. **Palomuuri** — tavallisin syyllinen:
    - **Linux:** `sudo ufw status verbose`; jos porttia 8787 ei ole sallittu:
-     `sudo ufw allow 8787/tcp && sudo ufw reload`
+     `sudo ufw allow 8787/tcp && sudo ufw allow 8788 && sudo ufw reload`
    - **Windows:** hyväksy Dockerin/Windowsin kehote, tai järjestelmänvalvojana avatussa PowerShellissä:
      `New-NetFirewallRule -DisplayName "Lymow 8787" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 8787`
-     (`.msi`-asennusohjelma lisää tämän säännön puolestasi — jos poistit sen, tämä palauttaa sen.)
+     `New-NetFirewallRule -DisplayName "Lymow camera 8788" -Direction Inbound -Action Allow -Protocol UDP -LocalPort 8788`
+     `New-NetFirewallRule -DisplayName "Lymow camera 8788" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 8788`
+     (`.msi`-asennusohjelma lisää nämä säännöt puolestasi — jos poistit ne, tämä palauttaa ne.
+     8788 välittää WiFi-kameran kuvan verkkosi muiden tietokoneiden selaimille.)
    - **macOS:** Järjestelmäasetukset → Verkko → Palomuuri → salli saapuvat yhteydet.
 
 ---
@@ -181,6 +184,14 @@ leikkurilla” kaikkine arvoineen, joita alue oikeasti käyttää.
    sen jälkeen, kun video pysähtyy.)
 3. **Pakottaminen.** **Kamerayhteys**-säätimellä (Automaattinen / WiFi / 4G) voit valita. Jos
    leikkurisi toimii aina vain mobiiliverkossa, aseta **4G**.
+3b. **”Toolkitin kautta” tarkoittaa välitystä** (v1.56.2). Kodin ulkopuolella, Home Assistantin tai Nabu Casan
+   kautta tai kun suora yhteys ei muodostunut, Toolkit hakee kameran kuvan kotiverkkosi kautta ja välittää sen sinulle.
+   Jos tila sanoo *”WiFi Toolkitin kautta hylättiin: …”*, sen perässä tulevat sanat ovat Toolkitin oma syy —
+   esimerkiksi että data-asema on täynnä (Toolkit kertoo vapaan tilansa). Jos iPhone näyttää **”Napauta
+   käynnistääksesi livekuvan”**, puhelin itse esti automaattisen toiston (vähävirtatila): napauta sitä. Windows-
+   tietokone tavallisella `http://`-sivulla toistaa välityksen WebRTC:llä Toolkit-tietokoneen portin 8788 kautta; *”ei
+   tavoittanut Toolkit-tietokoneen videoporttia”* tarkoittaa, että portti on estetty Toolkit-tietokoneen
+   palomuurissa (Windows-asennusohjelma avaa sen; Docker Desktop tarvitsee compose-tiedoston `8788`-määritykset).
 4. **Se yhdistää uudelleen itsestään.** *(v1.55)* Kadonnutta tai jähmettynyttä kuvaa yritetään
    uudelleen 5 sekunnin välein jokaisessa yhteystilassa — vain Wi-Fi odottaa, kunnes leikkurin
    Wi-Fi-signaali saavuttaa Wi-Fi-tasosi, vain 4G yrittää uudelleen ajallaan (tai vain asettamasi

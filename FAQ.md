@@ -163,6 +163,10 @@ Turn **both** of these ON: **multicast routing** (usually LAN → IPTV) and **IG
 You can tell this is the cause when the **official Lymow app's Wi-Fi camera also fails** — it
 needs the same thing. Details and a known-good example: **[Troubleshooting](Troubleshooting)**.
 
+The Toolkit tries its own relay first ("WiFi via Toolkit": the Toolkit fetches the camera
+over your home network and passes it on to you), so a router that blocks multicast usually still gets a
+Wi-Fi picture — 4G is only the last resort.
+
 ## Privacy and security
 
 **Where do my credentials go?**

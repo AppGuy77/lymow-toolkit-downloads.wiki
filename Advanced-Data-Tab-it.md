@@ -18,6 +18,12 @@ I tuoi tagli completati e i totali progressivi: area tagliata, tempo impiegato, 
   surriscaldamento, inceppamento/resistenza, sovracorrente, bloccato, sollevamento/inclinazione. Qui ci sono
   anche la temperatura del motore e l'assorbimento di corrente; una corrente alta significa che il motore sta
   lottando contro qualcosa.
+- **Computer del Toolkit** — spazio libero sull'unità in cui si trovano i dati del Toolkit, in tempo reale. Diventa
+  rosso sotto i 2 GB: su Home Assistant è la soglia sotto la quale gli aggiornamenti dei componenti aggiuntivi non
+  vengono più offerti e il database può guastarsi. Questo pannello si apre anche quando la pagina Archiviazione di
+  Home Assistant non lo fa.
+  Indica anche quando l'unità è in **sola lettura** (Linux lo fa dopo un errore del disco: l'unità potrebbe essere
+  in avaria): allora non si può salvare nulla, e i comandi al robot partono comunque ma segnalano che nessun backup è stato conservato.
 - **RTK / GPS** — qualità della posizione (Nessuna posizione / Float / RTK fisso), precisione orizzontale in metri,
   satelliti tracciati per banda, rapporto segnale/rumore ed età dei dati di correzione dalla
   stazione base (più bassa è, più sono freschi e meglio è).

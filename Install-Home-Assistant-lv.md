@@ -37,9 +37,9 @@ turpina strādāt arī tad, kad Home Assistant pārkārto lietas, kas tieši not
 Atrodiet **Lymow Toolkit** veikala sarakstā — atsvaidziniet lapu, ja tas uzreiz neparādās —
 un spiediet **Install**.
 
-Lietotne **tiek būvēta jūsu ierīcē**, tāpēc pirmā instalēšana aizņem dažas minūtes (uz
-Raspberry Pi ilgāk). Vēlākie atjauninājumi ir daudz ātrāki. Atbalstītās arhitektūras: `amd64`, `aarch64`,
-`armv7`.
+Lietotne tiek **lejupielādēta jau sagatavota jūsu ierīcei** (kopš v1.56.2 tā vairs netiek būvēta uz ierīces), tāpēc
+pirmā instalēšana ar labu savienojumu aizņem minūti vai divas. Home Assistant katrā atjauninājumā noņem
+iepriekšējās versijas attēlu. Atbalstītās arhitektūras: `amd64`, `aarch64`, `armv7`.
 
 ## 3. Palaidiet un atveriet
 
@@ -72,7 +72,9 @@ tas pabeidzas pats. Nekas nav jākopē/jāielīmē. Pēc tam skatiet **[Pirmā p
 
 - **Ports 8787.** Lietotne darbojas paša Home Assistant resursdatora tīklā, tāpēc jebkas jūsu
   lokālajā tīklā var tieši sasniegt `http://<home-assistant-ip>:8787` — tieši tāpēc piekļuve no tālruņa
-  strādā uzreiz. Portu var mainīt lietotnes cilnē **Configuration**.
+  strādā uzreiz. Portu var mainīt lietotnes cilnē **Configuration**. WiFi kameras attēls
+  Windows datoram, kas lapu atver ar vienkāršu `http://`, iet pa to pašu tīklu portā
+  **8788** (UDP + TCP); Home Assistant OS nekas nav jāatver.
 - **Atstājiet to palaistu.** *Start on boot* pēc noklusējuma ir ieslēgts. Plānotās pļaušanas un kļūmju
   automātiskā atkopšana darbojas no lietotnes, tāpēc, ja tā ir apturēta, tās nenotiek.
 - **Jūsu dati saglabājas.** Pieteikšanās dati, iestatījumi un kartes rezerves kopijas atrodas lietotnes pastāvīgajā
@@ -117,9 +119,13 @@ repozitorijam: **⋮ → Repositories** → noņemiet URL.
 
 - **Toolkit neparādās veikalā** → atsvaidziniet lapu, pēc tam pārlādējiet pārlūkprogrammu. Pārliecinieties,
   ka repozitorija URL pievienots tieši tā, kā norādīts augstāk.
-- **Instalēšana neizdodas būvēšanas laikā** → tas lejupielādē un būvē jūsu ierīcē; parastais cēlonis ir lēns vai
-  pārtraukts savienojums. Mēģiniet vēlreiz un pārbaudiet lietotnes žurnālā īsto
-  kļūdu.
+- **Instalēšana vai atjaunināšana neizdodas lejupielādes laikā** → parasti vainojams lēns vai pārtraukts
+  savienojums. Mēģiniet vēlreiz un īsto kļūdu meklējiet lietotnes žurnālā.
+- **Pārbaudīt atjauninājumus neko nerāda, un paša Home Assistant lapas Krātuve vai Žurnāli neatveras**
+  → Home Assistant disks visticamāk ir pilns: ja brīvi mazāk par 2 GB, Home Assistant atsakās atjaunināt
+  papildinājumus. Atveriet Toolkit un skatiet **Papildu dati → Toolkit dators**, kur redzama brīvā vieta šajā diskā.
+  Versijas pirms v1.56.2 pēc katra atjauninājuma atstāja vienu attēlu; atbrīvojiet tos vienreiz no Home Assistant
+  konsoles (`login`, tad `docker image prune -a -f`) un restartējiet Home Assistant.
 - **Web UI neatveras** → pārliecinieties, ka lietotne ir **Started** (palaista), pēc tam pārbaudiet tās cilni **Log**.
 
 Vairāk sadaļā **[Problēmu novēršana](Troubleshooting-lv)**.

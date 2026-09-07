@@ -37,9 +37,9 @@ continua a funcionar quando o Home Assistant muda as coisas de sítio, que foi e
 Procure **Lymow Toolkit** na lista da loja — atualize a página se não aparecer de imediato —
 e clique em **Install**.
 
-A aplicação **compila-se na sua máquina**, pelo que a primeira instalação demora alguns minutos (mais num
-Raspberry Pi). As atualizações seguintes são muito mais rápidas. Arquiteturas suportadas: `amd64`, `aarch64`,
-`armv7`.
+A aplicação é **transferida já pronta para a sua máquina** (desde a v1.56.2 deixou de ser construída no
+dispositivo), pelo que a primeira instalação demora um ou dois minutos com uma boa ligação. O Home Assistant
+remove a imagem da versão anterior em cada atualização. Arquiteturas suportadas: `amd64`, `aarch64`, `armv7`.
 
 ## 3. Iniciar e abrir
 
@@ -72,7 +72,9 @@ termina por si só. Sem copiar/colar. Depois consulte **[Primeira execução e i
 
 - **Porta 8787.** A aplicação corre na própria rede do anfitrião Home Assistant, pelo que qualquer dispositivo na sua
   rede local pode aceder diretamente a `http://<home-assistant-ip>:8787` — é isso que faz o acesso pelo telemóvel
-  funcionar logo à partida. Pode alterar a porta no separador **Configuration** da aplicação.
+  funcionar logo à partida. Pode alterar a porta no separador **Configuration** da aplicação. A imagem da câmara
+  por WiFi para um PC Windows que navegue numa página `http://` simples atravessa a mesma rede na porta
+  **8788** (UDP + TCP); no Home Assistant OS não há nada para abrir.
 - **Deixe-a iniciada.** *Start on boot* está ativado por predefinição. Os cortes agendados e a recuperação
   automática de erros correm a partir da aplicação, por isso, se estiver parada, não acontecem.
 - **Os seus dados persistem.** O início de sessão, as definições e as cópias de segurança do mapa ficam na pasta de dados
@@ -117,9 +119,13 @@ repositório: **⋮ → Repositories** → remova o URL.
 
 - **O toolkit não aparece na loja** → atualize a página e depois recarregue o navegador. Confirme
   que o URL do repositório foi adicionado exatamente como acima.
-- **A instalação falha durante a compilação** → está a transferir e a compilar no seu dispositivo; uma ligação lenta ou
-  interrompida é a causa habitual. Tente novamente e verifique o registo da aplicação para ver o erro
-  real.
+- **A instalação ou a atualização falha durante a transferência** → a causa habitual é uma ligação lenta ou
+  interrompida. Tente de novo e veja o registo da aplicação para o erro real.
+- **Procurar atualizações não mostra nada e as páginas Armazenamento ou Registos do Home Assistant não abrem**
+  → o disco do Home Assistant está provavelmente cheio: abaixo de 2 GB livres o Home Assistant recusa atualizações
+  de add-ons. Abra o Toolkit e veja **Dados avançados → Computador do Toolkit**, que mostra o espaço livre nesse
+  disco. As versões anteriores à v1.56.2 deixavam uma imagem por atualização; recupere-o uma vez a partir da consola
+  do Home Assistant (`login`, depois `docker image prune -a -f`) e reinicie o Home Assistant.
 - **A Web UI não abre** → certifique-se de que a aplicação está **Started** e verifique depois o seu separador **Log**.
 
 Mais em **[Resolução de problemas](Troubleshooting-pt)**.

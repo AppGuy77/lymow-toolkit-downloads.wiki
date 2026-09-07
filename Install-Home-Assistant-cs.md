@@ -37,9 +37,9 @@ i tehdy, když Home Assistant něco přesune jinam, což je přesně to, co se s
 Najděte v seznamu obchodu **Lymow Toolkit** — pokud se nezobrazí hned, obnovte stránku —
 a klikněte na **Install**.
 
-Aplikace se **sestavuje na vašem zařízení**, takže první instalace trvá několik minut (na
-Raspberry Pi déle). Pozdější aktualizace jsou mnohem rychlejší. Podporované architektury: `amd64`, `aarch64`,
-`armv7`.
+Aplikace se **stahuje hotová pro váš počítač** (od v1.56.2 se už nesestavuje na zařízení), takže první
+instalace trvá při dobrém připojení minutu či dvě. Home Assistant při každé aktualizaci odstraní obraz
+předchozí verze. Podporované architektury: `amd64`, `aarch64`, `armv7`.
 
 ## 3. Spusťte a otevřete
 
@@ -72,7 +72,9 @@ a dokončí se sám. Žádné kopírování a vkládání. Poté viz **[První s
 
 - **Port 8787.** Aplikace běží ve vlastní síti hostitele Home Assistantu, takže cokoli ve vaší
   síti LAN se dostane přímo na `http://<home-assistant-ip>:8787` — právě díky tomu přístup z telefonu
-  funguje hned po instalaci. Port můžete změnit na kartě **Configuration** aplikace.
+  funguje hned po instalaci. Port můžete změnit na kartě **Configuration** aplikace. Obraz WiFi
+  kamery pro počítač s Windows, který si prohlíží běžnou stránku `http://`, jde stejnou sítí přes
+  port **8788** (UDP + TCP); v Home Assistant OS není co otevírat.
 - **Nechte ji spuštěnou.** *Start on boot* je ve výchozím nastavení zapnuto. Plánovaná sekání a automatické
   obnovení po poruše běží z aplikace, takže pokud je zastavená, neprobíhají.
 - **Vaše data zůstávají.** Přihlášení, nastavení a zálohy map jsou uloženy v trvalé datové složce
@@ -117,9 +119,13 @@ repozitář: **⋮ → Repositories** → odeberte adresu URL.
 
 - **Toolkit se v obchodě nezobrazuje** → obnovte stránku a poté znovu načtěte prohlížeč. Ověřte,
   že adresa URL repozitáře byla přidána přesně tak, jak je uvedeno výše.
-- **Instalace selže během sestavování** → stahuje a sestavuje se na vašem zařízení; obvyklou příčinou je pomalé nebo
-  přerušené připojení. Zkuste to znovu a skutečnou chybu najdete v protokolu
-  aplikace.
+- **Instalace nebo aktualizace selže při stahování** → obvyklou příčinou je pomalé nebo přerušené
+  připojení. Zkuste to znovu a skutečnou chybu najdete v logu aplikace.
+- **Kontrola aktualizací nic neukáže a vlastní stránky Home Assistantu Úložiště nebo Logy se neotevřou**
+  → disk Home Assistantu je nejspíš plný: pod 2 GB volného místa Home Assistant odmítá aktualizace doplňků.
+  Otevřete Toolkit a podívejte se na **Rozšířená data → Počítač s Toolkitem**, kde je vidět volné místo na
+  tomto disku. Verze před v1.56.2 nechávaly po každé aktualizaci jeden obraz; jednorázově je uvolníte z konzole
+  Home Assistantu (`login`, poté `docker image prune -a -f`) a pak Home Assistant restartujte.
 - **Web UI se neotevře** → ujistěte se, že je aplikace **Started**, a poté zkontrolujte její kartu **Log**.
 
 Více v **[Řešení problémů](Troubleshooting-cs)**.

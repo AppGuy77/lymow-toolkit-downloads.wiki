@@ -59,10 +59,13 @@ Du använder nästan säkert fel compose-fil. Linux/NAS/Pi använder `docker-com
 2. **Samma Wi-Fi?** Telefoner älskar att i tysthet byta till mobildata, eller till ett gästnätverk som är isolerat från resten av det lokala nätverket.
 3. **Brandvägg** — den vanliga boven:
    - **Linux:** `sudo ufw status verbose`; om 8787 inte är tillåten:
-     `sudo ufw allow 8787/tcp && sudo ufw reload`
+     `sudo ufw allow 8787/tcp && sudo ufw allow 8788 && sudo ufw reload`
    - **Windows:** acceptera frågan från Docker/Windows, eller i en PowerShell med förhöjda rättigheter:
      `New-NetFirewallRule -DisplayName "Lymow 8787" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 8787`
-     (`.msi`-installationsprogrammet lägger till den här regeln åt dig — om du tagit bort den lägger detta tillbaka den.)
+     `New-NetFirewallRule -DisplayName "Lymow camera 8788" -Direction Inbound -Action Allow -Protocol UDP -LocalPort 8788`
+     `New-NetFirewallRule -DisplayName "Lymow camera 8788" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 8788`
+     (`.msi`-installationsprogrammet lägger till de här reglerna åt dig — om du tagit bort dem lägger detta tillbaka dem.
+     8788 bär WiFi-kamerabilden till webbläsare på andra datorer i ditt nätverk.)
    - **macOS:** Systeminställningar → Nätverk → Brandvägg → tillåt inkommande anslutningar.
 
 ---
@@ -133,6 +136,15 @@ Före v1.50.3 kunde starten av en klippning i tysthet radera en del av en zons l
    signalen på din tomt. (Telemetri och kommandon är små och överlever en svag länk långt efter att
    videon slutat.)
 3. **Tvinga det.** Kontrollen **Kameralänk** (Auto / Wi-Fi / 4G) låter dig välja. Om din klippare bara någonsin kör på mobildata, sätt **4G**.
+3b. **”Via Toolkit” är reläet** (v1.56.2). Borta hemifrån, genom Home Assistant eller Nabu Casa, eller
+   när den direkta länken inte kom till stånd, hämtar Toolkit kameran över ditt hemnätverk och reläar
+   den till dig. Om statusen säger *”WiFi via Toolkit nekades: …”* är orden efter den Toolkits egen
+   förklaring — till exempel att datadisken är full (Toolkit anger sitt lediga utrymme). En iPhone som
+   visar **”Tryck för att starta livebilden”** betyder att telefonen själv blockerade automatisk
+   uppspelning (Lågeffektläge): tryck på den. En Windows-dator på en vanlig `http://`-sida spelar upp
+   reläet över WebRTC via Toolkit-datorns port 8788; *”kunde inte nå Toolkit-datorns videoport”* betyder
+   att porten är blockerad i brandväggen på Toolkit-datorn (Windows-installationsprogrammet öppnar den;
+   Docker Desktop behöver `8788`-mappningarna från compose-filen).
 4. **Den återansluter av sig själv.** *(v1.55)* En tappad eller frusen bild försöks igen var 5:e
    sekund i alla länklägen — enbart Wi-Fi väntar tills klipparens Wi-Fi-signal når din Wi-Fi-nivå,
    enbart 4G försöker igen i tid (eller bara över en 4G-nivå du satt) — och statusraden visar den

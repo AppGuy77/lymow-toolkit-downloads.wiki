@@ -37,9 +37,9 @@ machst du bei Schritt 2 oben weiter.
 Suche **Lymow Toolkit** in der Store-Liste — aktualisiere die Seite, falls es nicht sofort auftaucht —
 und klicke auf **Installieren**.
 
-Die App **wird auf deinem Gerät gebaut**, die erste Installation dauert deshalb ein paar Minuten (auf einem
-Raspberry Pi länger). Spätere Updates gehen deutlich schneller. Unterstützte Architekturen: `amd64`, `aarch64`,
-`armv7`.
+Die App wird **fertig für deinen Rechner heruntergeladen** (seit v1.56.2 wird nicht mehr auf dem Gerät
+gebaut), die erste Installation dauert bei guter Verbindung ein bis zwei Minuten. Home Assistant entfernt
+bei jedem Update das Image der vorherigen Version. Unterstützte Architekturen: `amd64`, `aarch64`, `armv7`.
 
 ## 3. Starten und öffnen
 
@@ -73,7 +73,9 @@ läuft von allein durch. Kein Kopieren/Einfügen. Dann weiter mit **[Erster Star
 
 - **Port 8787.** Die App läuft im eigenen Netzwerk des Home-Assistant-Hosts, sodass alles in deinem LAN
   `http://<home-assistant-ip>:8787` direkt erreichen kann — genau das lässt den Handy-Zugriff auf Anhieb
-  funktionieren. Den Port kannst du im Tab **Konfiguration** der App ändern.
+  funktionieren. Den Port kannst du im Tab **Konfiguration** der App ändern. Das WLAN-Kamerabild für einen
+  Windows-PC, der auf einer einfachen `http://`-Seite surft, läuft über dasselbe Netzwerk auf Port **8788**
+  (UDP + TCP); auf Home Assistant OS ist dafür nichts zu öffnen.
 - **Lass sie gestartet.** *Beim Booten starten* ist standardmäßig an. Geplante Mähvorgänge und die
   Auto-Wiederaufnahme nach Fehlern laufen aus der App heraus — ist sie gestoppt, passieren sie nicht.
 - **Deine Daten bleiben erhalten.** Anmeldung, Einstellungen und Kartensicherungen liegen im persistenten
@@ -119,9 +121,13 @@ zu verfolgen: **⋮ → Repositories** → die URL entfernen.
 
 - **Das Toolkit erscheint nicht im Store** → aktualisiere die Seite und lade dann den Browser neu. Prüfe, dass
   die Repository-URL genau wie oben hinzugefügt wurde.
-- **Installation scheitert beim Bauen** → es wird auf deinem Gerät heruntergeladen und gebaut; eine langsame
-  oder unterbrochene Verbindung ist die übliche Ursache. Versuch es erneut und sieh im Protokoll der App nach
-  dem eigentlichen Fehler.
+- **Installation oder Update bricht beim Herunterladen ab** → meist eine langsame oder unterbrochene
+  Verbindung. Noch einmal versuchen und im Log der App den eigentlichen Fehler nachsehen.
+- **Nach Updates suchen zeigt nichts, und die eigenen Seiten Speicher oder Protokolle von Home Assistant
+  öffnen sich nicht** → die Home-Assistant-Platte ist vermutlich voll: unter 2 GB frei verweigert Home Assistant
+  Add-on-Updates. Öffne das Toolkit und schau unter **Erweiterte Daten → Toolkit-Computer**, dort steht der freie
+  Platz auf dieser Platte. Versionen vor v1.56.2 ließen pro Update ein Image zurück; räume sie einmalig über die
+  Home-Assistant-Konsole auf (`login`, dann `docker image prune -a -f`) und starte Home Assistant neu.
 - **Die Benutzeroberfläche öffnet sich nicht** → stelle sicher, dass die App **gestartet** ist, und prüfe dann ihren Tab **Protokoll**.
 
 Mehr in **[Fehlerbehebung](Troubleshooting-de)**.

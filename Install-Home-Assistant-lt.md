@@ -37,9 +37,9 @@ taip pat veikia ir tada, kai Home Assistant ką nors perkelia — būtent taip n
 Parduotuvės sąraše raskite **Lymow Toolkit** — jei iš karto nematote, atnaujinkite puslapį —
 ir spustelėkite **Install**.
 
-Programa **kompiliuojama jūsų įrenginyje**, todėl pirmasis diegimas užtrunka kelias minutes (Raspberry Pi
-ilgiau). Vėlesni atnaujinimai daug greitesni. Palaikomos architektūros: `amd64`, `aarch64`,
-`armv7`.
+Programa **atsisiunčiama jau paruošta jūsų įrenginiui** (nuo v1.56.2 ji nebekuriama pačiame įrenginyje), todėl
+pirmasis diegimas su geru ryšiu trunka minutę ar dvi. Home Assistant per kiekvieną atnaujinimą pašalina
+ankstesnės versijos atvaizdą. Palaikomos architektūros: `amd64`, `aarch64`, `armv7`.
 
 ## 3. Paleiskite ir atidarykite
 
@@ -72,7 +72,9 @@ viskas užbaigiama savaime. Nieko kopijuoti nereikia. Tada žr. **[Pirmasis pale
 
 - **Prievadas 8787.** Programa veikia paties Home Assistant kompiuterio tinkle, todėl bet kas jūsų
   vietiniame tinkle gali tiesiogiai pasiekti `http://<home-assistant-ip>:8787` — būtent dėl to prieiga iš telefono
-  veikia iš karto. Prievadą galite pakeisti programos kortelėje **Configuration**.
+  veikia iš karto. Prievadą galite pakeisti programos kortelėje **Configuration**. WiFi kameros vaizdas
+  Windows kompiuteriui, naršančiam paprastame `http://` puslapyje, tuo pačiu tinklu keliauja **8788**
+  prievadu (UDP + TCP); Home Assistant OS nieko atidaryti nereikia.
 - **Palikite paleistą.** *Start on boot* įjungta pagal numatymą. Suplanuoti pjovimai ir automatinis atkūrimas
   po gedimų vykdomi iš programos, todėl jai sustojus jie nevyksta.
 - **Jūsų duomenys išsaugomi.** Prisijungimas, nustatymai ir žemėlapio atsarginės kopijos laikomos programos nuolatiniame
@@ -117,9 +119,14 @@ saugykla: **⋮ → Repositories** → pašalinkite URL.
 
 - **Toolkit nerodomas parduotuvėje** → atnaujinkite puslapį, tada iš naujo įkelkite naršyklę. Patikrinkite,
   ar saugyklos URL pridėtas tiksliai taip, kaip nurodyta aukščiau.
-- **Diegimas nepavyksta kompiliuojant** → viskas atsisiunčiama ir kompiliuojama jūsų įrenginyje; dažniausia priežastis —
-  lėtas ar nutrūkęs ryšys. Bandykite dar kartą ir programos žurnale pasižiūrėkite tikrąją
-  klaidą.
+- **Diegimas arba atnaujinimas nepavyksta atsisiunčiant** → įprasta priežastis – lėtas arba nutrūkęs ryšys.
+  Bandykite dar kartą ir tikrąją klaidą rasite programos žurnale.
+- **Tikrinti atnaujinimus nieko nerodo, o paties Home Assistant puslapiai Saugykla ar Žurnalai neatsidaro**
+  → Home Assistant diskas greičiausiai pilnas: kai laisva mažiau nei 2 GB, Home Assistant atsisako atnaujinti
+  priedus. Atidarykite Toolkit ir pažiūrėkite **Išplėstiniai duomenys → Toolkit kompiuteris** – ten matoma laisva
+  vieta tame diske. Versijos iki v1.56.2 po kiekvieno atnaujinimo palikdavo po vieną atvaizdą; vieną kartą
+  atlaisvinkite juos iš Home Assistant konsolės (`login`, tada `docker image prune -a -f`) ir paleiskite Home
+  Assistant iš naujo.
 - **Web UI neatsidaro** → įsitikinkite, kad programa yra **Started**, tada patikrinkite jos kortelę **Log**.
 
 Daugiau — **[Trikčių šalinimas](Troubleshooting-lt)**.

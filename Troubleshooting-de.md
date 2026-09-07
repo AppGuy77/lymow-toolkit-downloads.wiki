@@ -77,10 +77,13 @@ Docker Desktop unter macOS/Windows verwendet `docker-compose.desktop.yml`. Siehe
    LANs isoliert ist.
 3. **Firewall** — der übliche Übeltäter:
    - **Linux:** `sudo ufw status verbose`; falls 8787 nicht erlaubt ist:
-     `sudo ufw allow 8787/tcp && sudo ufw reload`
+     `sudo ufw allow 8787/tcp && sudo ufw allow 8788 && sudo ufw reload`
    - **Windows:** die Docker-/Windows-Abfrage bestätigen oder in einer PowerShell mit Administratorrechten:
      `New-NetFirewallRule -DisplayName "Lymow 8787" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 8787`
-     (Der `.msi`-Installer legt diese Regel für dich an — falls du sie entfernt hast, stellt das sie wieder her.)
+     `New-NetFirewallRule -DisplayName "Lymow camera 8788" -Direction Inbound -Action Allow -Protocol UDP -LocalPort 8788`
+     `New-NetFirewallRule -DisplayName "Lymow camera 8788" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 8788`
+     (Der `.msi`-Installer legt diese Regeln für dich an — falls du sie entfernt hast, stellt das sie wieder her.
+     8788 überträgt das WLAN-Kamerabild an Browser auf anderen PCs in deinem Netzwerk.)
    - **macOS:** Systemeinstellungen → Netzwerk → Firewall → eingehende Verbindungen erlauben.
 
 ---
@@ -185,6 +188,15 @@ tatsächlich verwenden wird.
    überleben eine schwache Verbindung lange, nachdem das Video stoppt.)
 3. **Erzwingen.** Mit dem Bedienelement **Kameraverbindung** (Auto / WLAN / 4G) kannst du wählen. Läuft dein
    Mäher ohnehin nur über Mobilfunk, stelle **4G** ein.
+3b. **„Über das Toolkit“ ist das Relais** (v1.56.2). Von unterwegs, über Home Assistant oder Nabu Casa, oder wenn
+   die direkte Verbindung nicht zustande kam, holt das Toolkit die Kamera über dein Heimnetz und leitet sie an dich
+   weiter. Steht in der Statuszeile *„WiFi über das Toolkit abgelehnt: …“*, sind die Worte danach der Grund des
+   Toolkits selbst — zum Beispiel ein volles Datenlaufwerk (das Toolkit nennt seinen freien Platz). Zeigt ein
+   iPhone **„Tippen, um das Live-Bild zu starten“**, hat das Telefon selbst die automatische Wiedergabe blockiert
+   (Stromsparmodus): tippe darauf. Ein Windows-PC auf einer einfachen `http://`-Seite spielt das Relais per WebRTC
+   über Port 8788 des Toolkit-Computers ab; *„konnte den Video-Port des Toolkit-Computers nicht erreichen“* heißt,
+   dass dieser Port in der Firewall des Toolkit-Computers blockiert ist (der Windows-Installer öffnet ihn;
+   Docker Desktop braucht die `8788`-Zuordnungen aus der Compose-Datei).
 4. **Sie verbindet sich von selbst neu.** *(v1.55)* Ein verlorenes oder eingefrorenes Bild wird in
    jedem Verbindungsmodus alle 5 Sekunden erneut versucht — Nur WLAN wartet, bis das WLAN-Signal des
    Mähers deinen WLAN-Pegel erreicht, Nur 4G versucht es pünktlich (oder nur über einem von dir

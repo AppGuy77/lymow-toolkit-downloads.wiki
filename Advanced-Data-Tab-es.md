@@ -17,6 +17,11 @@ Tus cortes completados y los totales acumulados: área cortada, tiempo empleado,
 - **Motor y cuchillas** — problemas de tracción y cuchillas de los que informa el robot, en lenguaje claro:
   sobrecalentamiento, atasco/resistencia, sobrecorriente, atascado, elevación/inclinación. La temperatura del motor y el consumo de corriente
   también están aquí; una corriente alta significa que el motor está luchando contra algo.
+- **Equipo del Toolkit** — espacio libre en la unidad donde están los datos del Toolkit, en vivo. Se pone en rojo
+  por debajo de 2 GB: en Home Assistant es el punto en el que dejan de ofrecerse actualizaciones de complementos
+  y la base de datos puede fallar. Este panel se abre aunque la página Almacenamiento de Home Assistant no lo haga.
+  También indica cuando la unidad está en **solo lectura** (Linux lo hace tras un error de disco: la unidad puede
+  estar fallando): entonces no se puede guardar nada, y las órdenes al cortacésped siguen saliendo pero avisan de que no se guardó ninguna copia de seguridad.
 - **RTK / GPS** — calidad de la posición (Sin posición / Flotante / RTK fijo), precisión horizontal en metros,
   satélites seguidos por banda, relación señal-ruido y la antigüedad de las correcciones de la
   base (cuanto menor, más recientes y mejor).

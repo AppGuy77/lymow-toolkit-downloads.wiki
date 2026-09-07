@@ -37,9 +37,10 @@ continue aussi de fonctionner quand Home Assistant déplace les choses, ce qui e
 Trouvez **Lymow Toolkit** dans la liste de la boutique — actualisez la page s'il n'apparaît pas tout de suite —
 et cliquez sur **Installer**.
 
-L'application **se construit sur votre machine**, donc la première installation prend quelques minutes (davantage sur un
-Raspberry Pi). Les mises à jour suivantes sont bien plus rapides. Architectures prises en charge : `amd64`, `aarch64`,
-`armv7`.
+L'application est **téléchargée prête à l'emploi pour votre machine** (depuis la v1.56.2 elle n'est plus
+compilée sur l'appareil), la première installation prend donc une à deux minutes avec une bonne connexion.
+Home Assistant supprime l'image de la version précédente à chaque mise à jour. Architectures prises en charge :
+`amd64`, `aarch64`, `armv7`.
 
 ## 3. Démarrer et ouvrir
 
@@ -72,7 +73,9 @@ cela se termine tout seul. Rien à copier ni coller. Voyez ensuite **[Premier d�
 
 - **Port 8787.** L'application tourne sur le réseau de l'hôte Home Assistant lui-même, donc tout appareil de votre
   réseau local peut atteindre `http://<home-assistant-ip>:8787` directement — c'est ce qui fait fonctionner l'accès depuis
-  le téléphone sans rien configurer. Vous pouvez changer le port dans l'onglet **Configuration** de l'application.
+  le téléphone sans rien configurer. Vous pouvez changer le port dans l'onglet **Configuration** de l'application. L'image
+  de la caméra WiFi destinée à un PC Windows qui navigue sur une page `http://` simple traverse le même réseau sur le
+  port **8788** (UDP + TCP) ; il n'y a rien à ouvrir sur Home Assistant OS.
 - **Laissez-la démarrée.** *Démarrer au démarrage* est activé par défaut. Les tontes programmées et la récupération
   automatique après erreur s'exécutent depuis l'application : si elle est arrêtée, elles n'ont pas lieu.
 - **Vos données sont conservées.** Identifiants, réglages et sauvegardes de carte vivent dans le dossier de données
@@ -117,9 +120,14 @@ dépôt : **⋮ → Dépôts** → retirez l'URL.
 
 - **Le toolkit n'apparaît pas dans la boutique** → actualisez la page, puis rechargez le navigateur. Vérifiez
   que l'URL du dépôt a été ajoutée exactement comme ci-dessus.
-- **L'installation échoue pendant la construction** → elle télécharge et construit sur votre appareil ; une connexion lente ou
-  interrompue en est la cause habituelle. Réessayez, et consultez le journal de l'application pour voir l'erreur
-  réelle.
+- **L'installation ou la mise à jour échoue pendant le téléchargement** → une connexion lente ou interrompue
+  en est la cause habituelle. Réessayez et consultez le journal de l'application pour l'erreur réelle.
+- **Rechercher des mises à jour n'affiche rien, et les pages Stockage ou Journaux de Home Assistant ne
+  s'ouvrent pas** → le disque de Home Assistant est probablement plein : sous 2 Go libres, Home Assistant refuse
+  les mises à jour de modules. Ouvrez le Toolkit et regardez **Données avancées → Ordinateur du Toolkit**, qui
+  affiche l'espace libre sur ce disque. Les versions antérieures à la v1.56.2 laissaient une image par mise à jour ;
+  récupérez-les une fois depuis la console Home Assistant (`login`, puis `docker image prune -a -f`), puis
+  redémarrez Home Assistant.
 - **L'interface web ne s'ouvre pas** → assurez-vous que l'application est **Démarrée**, puis consultez son onglet **Journal**.
 
 Plus de détails dans **[Dépannage](Troubleshooting-fr)**.

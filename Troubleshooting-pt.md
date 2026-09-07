@@ -76,10 +76,13 @@ Docker Desktop em macOS/Windows usa `docker-compose.desktop.yml`. Consulte
    isolada do resto da rede local.
 3. **Firewall** — o suspeito do costume:
    - **Linux:** `sudo ufw status verbose`; se a porta 8787 não estiver permitida:
-     `sudo ufw allow 8787/tcp && sudo ufw reload`
+     `sudo ufw allow 8787/tcp && sudo ufw allow 8788 && sudo ufw reload`
    - **Windows:** aceite o pedido do Docker/Windows, ou num PowerShell com privilégios elevados:
      `New-NetFirewallRule -DisplayName "Lymow 8787" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 8787`
-     (O instalador `.msi` adiciona esta regra por si — se a removeu, isto volta a criá-la.)
+     `New-NetFirewallRule -DisplayName "Lymow camera 8788" -Direction Inbound -Action Allow -Protocol UDP -LocalPort 8788`
+     `New-NetFirewallRule -DisplayName "Lymow camera 8788" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 8788`
+     (O instalador `.msi` adiciona estas regras por si — se as removeu, isto volta a criá-las.
+     A porta 8788 transporta a imagem da câmara por WiFi para navegadores noutros PCs da sua rede.)
    - **macOS:** Definições do Sistema → Rede → Firewall → permitir ligações recebidas.
 
 ---
@@ -181,6 +184,15 @@ robô» com tudo o que a zona vai realmente usar.
    sobrevivem a uma ligação fraca muito depois de o vídeo parar.)
 3. **Forçar.** O controlo **Ligação da câmara** (Automático / Wi-Fi / 4G) permite-lhe escolher. Se o seu
    robô só funciona por rede móvel, defina **4G**.
+3b. **«Via Toolkit» é a retransmissão** (v1.56.2). Fora de casa, através do Home Assistant ou do Nabu Casa, ou quando
+   a ligação direta não se estabeleceu, o Toolkit vai buscar a câmara pela sua rede doméstica e retransmite-a para si.
+   Se o estado disser *«WiFi via Toolkit recusado: …»*, as palavras a seguir são o motivo dado pelo próprio Toolkit —
+   por exemplo, o disco de dados estar cheio (o Toolkit indica o espaço livre que ainda tem). Um iPhone que mostre
+   **«Toque para iniciar a imagem em direto»** significa que foi o próprio telemóvel a bloquear a reprodução
+   automática (Modo de baixo consumo): toque na imagem. Um PC Windows numa página `http://` simples reproduz a
+   retransmissão por WebRTC através da porta 8788 do computador do Toolkit; *«não conseguiu alcançar a porta de
+   vídeo do computador do Toolkit»* significa que essa porta está bloqueada na firewall do computador do Toolkit
+   (o instalador do Windows abre-a; o Docker Desktop precisa dos mapeamentos `8788` do ficheiro compose).
 4. **Volta a ligar-se sozinha.** *(v1.55)* Uma imagem perdida ou congelada é tentada de novo a cada
    5 segundos em qualquer modo de ligação — só Wi-Fi espera que o sinal Wi-Fi do robô atinja o seu
    nível Wi-Fi, só 4G tenta a horas (ou só acima de um nível 4G que definiu) — e a linha de estado

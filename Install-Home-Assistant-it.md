@@ -30,7 +30,9 @@ La dashboard completa del Toolkit, in esecuzione come app di Home Assistant. È 
 
 Trova **Lymow Toolkit** nell'elenco dello store — aggiorna la pagina se non compare subito — e fai clic su **Installa**.
 
-L'app **si compila sulla tua macchina**, quindi la prima installazione richiede alcuni minuti (di più su un Raspberry Pi). Gli aggiornamenti successivi sono molto più rapidi. Architetture supportate: `amd64`, `aarch64`, `armv7`.
+L'app viene **scaricata già pronta per la tua macchina** (dalla v1.56.2 non viene più compilata sul dispositivo),
+quindi la prima installazione richiede uno o due minuti con una buona connessione. Home Assistant rimuove
+l'immagine della versione precedente a ogni aggiornamento. Architetture supportate: `amd64`, `aarch64`, `armv7`.
 
 ## 3. Avviala e aprila
 
@@ -54,7 +56,12 @@ Fai clic su **Avvia**, poi su **Apri interfaccia web**, e accedi con il tuo acco
 
 - **Due vie d'accesso, entrambe attive.** Dalla **v1.50.0** il Toolkit compare nella barra laterale di Home Assistant (ingress): fai clic e si apre dentro HA, con il tuo accesso Home Assistant — niente porta, niente seconda password, e funziona anche attraverso l'accesso remoto Nabu Casa. L'indirizzo diretto qui sotto continua a funzionare esattamente come prima, e ti serve ancora per una cosa: il link QR per il telefono (un telefono che lo scansiona non è dentro Home Assistant). La vecchia entità telecamera separata è stata ritirata dalla v1.50.2 — la telecamera dal vivo vive nel pannello del Toolkit, e l'aggiornamento rimuove per te la vecchia entità.
 
-- **Porta 8787.** L'app gira sulla rete dell'host Home Assistant, quindi qualsiasi dispositivo sulla tua LAN può raggiungere direttamente `http://<ip-di-home-assistant>:8787` — ed è questo che fa funzionare l'accesso dal telefono senza configurare nulla. Puoi cambiare la porta nella scheda **Configurazione** dell'app.
+- **Porta 8787.** L'app gira sulla rete dell'host Home Assistant, quindi qualsiasi dispositivo sulla
+  tua LAN può raggiungere direttamente `http://<ip-di-home-assistant>:8787` — ed è questo che fa
+  funzionare l'accesso dal telefono senza configurare nulla. Puoi cambiare la porta nella scheda
+  **Configurazione** dell'app. L'immagine della telecamera WiFi per un PC Windows che naviga su una
+  pagina `http://` semplice attraversa la stessa rete sulla porta **8788** (UDP + TCP); su Home
+  Assistant OS non c'è nulla da aprire.
 - **Lasciala avviata.** *Avvia all'avvio* è attivo per impostazione predefinita. I tagli programmati e il ripristino automatico degli errori girano dall'app, quindi se è ferma non avvengono.
 - **I tuoi dati restano.** Accesso, impostazioni e backup della mappa vivono nella cartella dati persistente dell'app e sopravvivono a ogni aggiornamento e ricompilazione.
 - **Vuoi anche le entità?** Questa app è la dashboard del Toolkit. Il Toolkit può *anche* pubblicare il tuo robot in Home Assistant come dispositivo con circa 70 entità e pulsanti, e costruirti una dashboard apposita — vedi **[Il tuo robot in Home Assistant](Home-Assistant-Entities-it)**. Funziona sia che il Toolkit giri come questa app sia su qualsiasi altra macchina. **[d3dfantasy99/Lymow-HA](https://github.com/d3dfantasy99/Lymow-HA)** è un'altra strada per le entità; tutte coesistono, con un'avvertenza qui sotto.
@@ -86,7 +93,13 @@ Pagina dell'app → **Disinstalla**. Rimuove l'app e i suoi dati. Per smettere a
 ## Problemi?
 
 - **Il Toolkit non compare nello store** → aggiorna la pagina, poi ricarica il browser. Verifica che l'URL del repository sia stato aggiunto esattamente come sopra.
-- **L'installazione fallisce durante la compilazione** → sta scaricando e compilando sul tuo dispositivo; una connessione lenta o interrotta è la causa più comune. Riprova e controlla il log dell'app per l'errore effettivo.
+- **L'installazione o l'aggiornamento fallisce durante il download** → la causa abituale è una connessione lenta
+  o interrotta. Riprova e controlla il log dell'app per l'errore reale.
+- **Cerca aggiornamenti non mostra nulla e le pagine Archiviazione o Registri di Home Assistant non si aprono**
+  → il disco di Home Assistant è probabilmente pieno: sotto i 2 GB liberi Home Assistant rifiuta gli aggiornamenti
+  dei componenti aggiuntivi. Apri il Toolkit e guarda **Dati avanzati → Computer del Toolkit**, che mostra lo spazio
+  libero su quel disco. Le versioni precedenti alla v1.56.2 lasciavano un'immagine per ogni aggiornamento; recuperale
+  una volta dalla console di Home Assistant (`login`, poi `docker image prune -a -f`) e riavvia Home Assistant.
 - **L'interfaccia web non si apre** → assicurati che l'app sia **Avviata**, poi controlla la sua scheda **Log**.
 
 Altro in **[Risoluzione dei problemi](Troubleshooting-it)**.

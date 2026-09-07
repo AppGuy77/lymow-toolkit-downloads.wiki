@@ -75,10 +75,13 @@ macOS/Windows Docker Desktop a `docker-compose.desktop.yml` fájlt. Lásd:
    vendéghálózatra, amely el van szigetelve a helyi hálózat többi részétől.
 3. **Tűzfal** – a szokásos bűnös:
    - **Linux:** `sudo ufw status verbose`; ha a 8787 nincs engedélyezve:
-     `sudo ufw allow 8787/tcp && sudo ufw reload`
+     `sudo ufw allow 8787/tcp && sudo ufw allow 8788 && sudo ufw reload`
    - **Windows:** fogadja el a Docker/Windows kérdését, vagy rendszergazdai PowerShellben:
      `New-NetFirewallRule -DisplayName "Lymow 8787" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 8787`
-     (Az `.msi` telepítő ezt a szabályt felveszi – ha eltávolította, ez visszateszi.)
+     `New-NetFirewallRule -DisplayName "Lymow camera 8788" -Direction Inbound -Action Allow -Protocol UDP -LocalPort 8788`
+     `New-NetFirewallRule -DisplayName "Lymow camera 8788" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 8788`
+     (Az `.msi` telepítő ezeket a szabályokat felveszi – ha eltávolította, ez visszateszi őket.
+     A 8788 a WiFi-kamera képét viszi a hálózat többi PC-jén futó böngészőkhöz.)
    - **macOS:** Rendszerbeállítások → Hálózat → Tűzfal → bejövő kapcsolatok engedélyezése.
 
 ---
@@ -180,6 +183,15 @@ mindennel, amit a zóna ténylegesen használni fog.
    parancsok aprók, és jóval a videó leállása után is túlélik a gyenge kapcsolatot.)
 3. **Kényszerítés.** A **Kamerakapcsolat** vezérlővel (Automatikus / WiFi / 4G) választható. Ha a fűnyíró
    kizárólag mobilhálózaton fut, állítsa **4G**-re.
+3b. **A „Toolkiten keresztül” a relé** (v1.56.2). Otthonról távol, Home Assistanton vagy Nabu Casán keresztül,
+   vagy ha a közvetlen kapcsolat nem jött létre, a Toolkit lekéri a kamerát az otthoni hálózaton, és továbbítja
+   Önnek. Ha az állapot azt írja, hogy *„A WiFi a Toolkiten keresztül elutasítva: …”*, az utána álló szavak a
+   Toolkit saját indoka — például hogy megtelt az adatmeghajtó (a Toolkit megnevezi a szabad helyet). Ha az
+   iPhone-on a **„Koppintson az élő kép indításához”** felirat jelenik meg, akkor maga a telefon tiltotta le az
+   automatikus lejátszást (Alacsony fogyasztású mód): koppintson rá. Egy sima `http://` oldalon böngésző Windows
+   PC a relét WebRTC-n keresztül, a Toolkit számítógépének 8788-as portján játssza le; a *„nem érte el a Toolkit
+   számítógépének videoportját”* azt jelenti, hogy azt a portot a Toolkit számítógépének tűzfala blokkolja
+   (a Windows telepítő megnyitja; a Docker Desktopnak a compose-fájlbeli `8788`-as leképezések kellenek).
 4. **Magától újracsatlakozik.** *(v1.55)* Az elveszett vagy lefagyott képet minden kapcsolati
    módban 5 másodpercenként újrapróbálja — a csak Wi-Fi megvárja, hogy a fűnyíró Wi-Fi-jele elérje
    az Ön Wi-Fi-szintjét, a csak 4G időben újrapróbál (vagy csak az Ön által beállított 4G-szint

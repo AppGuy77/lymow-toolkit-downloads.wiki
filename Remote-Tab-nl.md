@@ -28,6 +28,12 @@ De camera streamt of de maaier nu op je **WiFi** thuis zit of buiten op **4G/mob
   terug naar WiFi zodra de maaier daar weer bereikbaar is.
 - De status **zegt altijd welke van de twee je gebruikt**, zodat je weet wanneer je mobiele
   data verbruikt.
+- **Buitenshuis, of als de directe verbinding niet tot stand komt, komt het beeld "via Toolkit"** (v1.56.2): de
+  Toolkit haalt het camerabeeld van de maaier op via je thuisnetwerk en geeft het aan je door over zijn eigen
+  aangemelde verbinding — via de link voor buitenshuis, Home Assistant en Nabu Casa. Beveiligde pagina's decoderen
+  het in software, iPhones spelen het af als Apple HLS, en een Windows-pc op een gewone `http://`-pagina
+  (Home Assistant op het LAN, `http://<address>:8787`) speelt het af via WebRTC over poort **8788** (UDP + TCP)
+  van de Toolkit-computer, die het Windows-installatieprogramma openzet. Kan de relay geen beeld tonen, dan zegt de status precies waarom.
 - Met de bediening **Cameraverbinding** (**Auto / Wi-Fi / 4G**) kun je hem forceren. Laat hem op **Auto**, of kies **4G** als je maaier alleen via mobiel netwerk werkt. Hij staat in beide cameraweergaven en in het volledige scherm. *(v1.55)* Je keuze wordt op de server opgeslagen, zodat elke browser en telefoon opent in de laatst gekozen modus.
 - *(v1.55)* **De camera verbindt zichzelf opnieuw** na een verloren of bevroren beeld, in elke
   verbindingsmodus: hij probeert het **elke 5 seconden** – bij alleen Wi-Fi zodra het eigen

@@ -28,6 +28,12 @@ Die Kamera streamt, egal ob der Mäher in deinem **WiFi** zu Hause ist oder drau
   zurück auf WiFi, sobald der Mäher dort erreichbar ist.
 - Der Status **sagt dir immer, auf welcher Verbindung du bist**, damit du weißt, wann du
   Mobilfunkdaten verbrauchst.
+- **Von unterwegs, oder wenn die direkte Verbindung nicht zustande kommt, kommt das Bild „über das Toolkit“** (v1.56.2):
+  Das Toolkit holt die Kamera des Mähers über dein Heimnetz und leitet sie über seine eigene angemeldete
+  Verbindung an dich weiter — über den Link für unterwegs, Home Assistant und Nabu Casa. Sichere Seiten dekodieren
+  es per Software, iPhones spielen es als Apple HLS ab, und ein Windows-PC auf einer einfachen `http://`-Seite
+  (Home Assistant im LAN, `http://<address>:8787`) spielt es per WebRTC über Port **8788** (UDP + TCP) des
+  Toolkit-Computers ab, den der Windows-Installer öffnet. Kann das Relais kein Bild zeigen, sagt der Status genau, warum.
 - Mit der Steuerung **Kameraverbindung** (**Auto / WLAN / 4G**) kannst du sie erzwingen. Lass sie auf **Auto** oder wähle **4G**, wenn dein Mäher ausschließlich über Mobilfunk läuft. Sie ist in beiden Kameraansichten und im Vollbild vorhanden. *(v1.55)* Deine Wahl wird auf dem Server gespeichert, sodass jeder Browser und jedes Telefon mit dem zuletzt gewählten Modus öffnet.
 - *(v1.55)* **Die Kamera verbindet sich von selbst neu**, nachdem das Bild verloren ging oder
   eingefroren ist, in jedem Verbindungsmodus: Sie versucht es **alle 5 Sekunden** – bei „Nur WLAN“,

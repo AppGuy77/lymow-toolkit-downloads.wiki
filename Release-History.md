@@ -35,6 +35,32 @@ Home Assistant users don't download anything by hand — the
 
 Highlights by version. The **release page for each version** has the full detail.
 
+### v1.56.2 — The camera and the mower commands survive a full or read-only disk
+
+**The WiFi camera "via Toolkit" works even when the Toolkit computer's disk is full or read-only.** The
+relay kept its configuration in the system's temporary folder; on a Home Assistant machine whose disk
+could no longer be written, every relayed picture (away link, Nabu Casa, Home Assistant, iPhone) failed
+with "No usable temporary directory found". It now keeps its configuration in the Toolkit's own data
+folder, or runs with no file at all, and says why when it cannot start. **iPhone:** "Tap to start the
+live picture" appears only for a real autoplay block; a relay that did not start shows the Toolkit's
+reason. **Windows on a plain http page** (Home Assistant on the LAN, `http://<address>:8787`) should now
+get the WiFi picture over WebRTC through the Toolkit computer's port 8788, which the installer opens.
+**Mower commands no longer fail** with "OSError: Read-only file system": the configuration backup the
+Toolkit saves first is bookkeeping, not a condition — the command goes out and the result says no backup
+could be kept. **Advanced Data → Toolkit computer** shows the data drive's free space, live, red under
+2 GB, and READ-ONLY with what to do. **The Home Assistant add-on no longer fills the disk:** it pulls the
+ready-made image and Home Assistant deletes the previous version on every update (reclaim the old ones
+once with `docker image prune -a`).
+
+### v1.56.1 — Your settings follow you to every browser
+
+**The satellite photo alignment is saved for the yard and the imagery source**, not for one mower or
+one browser: lock it once and every browser, phone and mower in the same yard shows the same aligned
+picture, the away link's mini-map included. **The header names the real connection state** — "no mower
+selected", "connecting…", "could not connect: (reason)" — instead of "offline", and a new browser opens
+on the same mower as every other. **Every setting follows you**: map look, overlays, remote-control and
+camera choices, calendar view, mow order and multi-pass passes are saved on the Toolkit.
+
 ### v1.56.0 — Camera signal levels you set yourself
 
 **The numbers behind the camera's reconnects are now yours, per mower**, under **Settings →

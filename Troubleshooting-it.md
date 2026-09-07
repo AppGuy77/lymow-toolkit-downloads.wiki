@@ -57,8 +57,14 @@ Quasi sicuramente stai usando il file compose sbagliato. Linux/NAS/Pi usano `doc
 1. **Indirizzo giusto?** Usa l'**IP LAN** del computer, non `localhost`: `ipconfig` (Windows) · `hostname -I` (Linux) · Impostazioni di Sistema → Wi-Fi → Dettagli (macOS).
 2. **Stesso Wi-Fi?** I telefoni adorano passare in silenzio alla rete cellulare, o a una rete ospiti isolata dal resto della LAN.
 3. **Firewall** — il colpevole più comune:
-   - **Linux:** `sudo ufw status verbose`; se la 8787 non è consentita: `sudo ufw allow 8787/tcp && sudo ufw reload`
-   - **Windows:** accetta la richiesta di Docker/Windows, oppure in un PowerShell con privilegi elevati: `New-NetFirewallRule -DisplayName "Lymow 8787" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 8787` (L'installer `.msi` aggiunge questa regola per te — se l'hai rimossa, questo la ripristina.)
+   - **Linux:** `sudo ufw status verbose`; se la 8787 non è consentita:
+     `sudo ufw allow 8787/tcp && sudo ufw allow 8788 && sudo ufw reload`
+   - **Windows:** accetta la richiesta di Docker/Windows, oppure in un PowerShell con privilegi elevati:
+     `New-NetFirewallRule -DisplayName "Lymow 8787" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 8787`
+     `New-NetFirewallRule -DisplayName "Lymow camera 8788" -Direction Inbound -Action Allow -Protocol UDP -LocalPort 8788`
+     `New-NetFirewallRule -DisplayName "Lymow camera 8788" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 8788`
+     (L'installer `.msi` aggiunge queste regole per te — se le hai rimosse, questo le ripristina.
+     La 8788 porta l'immagine della telecamera WiFi ai browser sugli altri PC della tua rete.)
    - **macOS:** Impostazioni di Sistema → Rete → Firewall → consenti le connessioni in entrata.
 
 ---
@@ -130,6 +136,16 @@ Prima della v1.50.3, avviare un taglio poteva cancellare in silenzio parte delle
    comandi sono minuscoli e sopravvivono a un collegamento debole ben oltre il punto in cui il video
    si ferma.)
 3. **Forzarlo.** Il controllo **Collegamento telecamera** (Auto / Wi-Fi / 4G) ti lascia scegliere. Se il tuo robot va solo in cellulare, imposta **4G**.
+3b. **«Tramite Toolkit» è il relay** (v1.56.2). Da fuori casa, attraverso Home Assistant o Nabu Casa, oppure
+   quando il collegamento diretto non si è formato, il Toolkit preleva l'immagine della telecamera sulla tua
+   rete di casa e te la ritrasmette. Se lo stato dice *«WiFi tramite Toolkit rifiutato: …»*, le parole che
+   seguono sono il motivo indicato dal Toolkit stesso — per esempio il disco dati pieno (il Toolkit indica
+   il suo spazio libero). Un iPhone che mostra **«Tocca per avviare l'immagine dal vivo»** significa che è il
+   telefono stesso a bloccare la riproduzione automatica (Risparmio energetico): toccalo. Un PC Windows su una
+   pagina `http://` semplice riproduce il relay via WebRTC attraverso la porta 8788 del computer del Toolkit;
+   *«non ha raggiunto la porta video del computer del Toolkit»* significa che quella porta è bloccata nel
+   firewall del computer del Toolkit (l'installer per Windows la apre; a Docker Desktop servono le mappature
+   `8788` del file compose).
 4. **Si riconnette da sola.** *(v1.55)* Un'immagine persa o bloccata viene ritentata ogni 5 secondi
    in ogni modalità di collegamento — solo Wi-Fi aspetta che il segnale Wi-Fi del robot raggiunga il
    tuo livello Wi-Fi, solo 4G riprova puntualmente (o solo sopra un livello 4G che hai impostato) — e

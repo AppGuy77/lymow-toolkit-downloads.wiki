@@ -28,6 +28,13 @@ A câmara transmite quer o robô esteja no **Wi-Fi** de sua casa quer esteja lá
   Wi-Fi assim que o robô volta a estar acessível por essa via.
 - O estado **diz-lhe sempre em qual das duas está**, para que saiba quando está a gastar
   dados móveis.
+- **Fora de casa, ou quando a ligação direta não se estabelece, a imagem chega «via Toolkit»** (v1.56.2): o
+  Toolkit vai buscar a câmara do corta-relva pela sua rede doméstica e retransmite-a para si pela sua própria
+  ligação com sessão iniciada — através da ligação de acesso remoto, do Home Assistant e do Nabu Casa. As páginas
+  seguras descodificam-na por software, os iPhones reproduzem-na como HLS da Apple, e num PC Windows numa página
+  `http://` simples (Home Assistant na rede local, `http://<address>:8787`) é reproduzida por WebRTC através da
+  porta **8788** (UDP + TCP) do computador do Toolkit, que o instalador do Windows abre. Quando a retransmissão
+  não consegue mostrar imagem, o estado diz exatamente porquê.
 - Um controlo **Ligação da câmara** (**Auto / Wi-Fi / 4G**) permite forçá-la. Deixe em **Auto**, ou escolha **4G** se o seu robô só funciona por rede móvel. Está em ambas as vistas da câmara e em ecrã inteiro. *(v1.55)* A sua escolha é guardada no servidor, por isso cada navegador e telemóvel abre no último modo escolhido.
 - *(v1.55)* **A câmara volta a ligar-se sozinha** após uma imagem perdida ou congelada, em qualquer
   modo de ligação: tenta de novo **a cada 5 segundos** – em só Wi-Fi assim que o sinal Wi-Fi do

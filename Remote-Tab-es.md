@@ -28,6 +28,13 @@ La cámara transmite tanto si el robot está en la **Wi-Fi** de casa como fuera,
   a la Wi-Fi en cuanto el robot vuelve a ser accesible por ella.
 - El estado **siempre te dice en cuál estás**, para que sepas cuándo estás gastando
   datos móviles.
+- **Fuera de casa, o cuando el enlace directo no se forma, la imagen llega «a través del Toolkit»** (v1.56.2): el
+  Toolkit toma la cámara del cortacésped por tu red de casa y te la retransmite por su propia conexión con sesión
+  iniciada — a través del enlace para fuera de casa, Home Assistant y Nabu Casa. Las páginas seguras la descodifican
+  por software, los iPhone la reproducen como HLS de Apple, y un PC con Windows en una página `http://` normal
+  (Home Assistant en la LAN, `http://<address>:8787`) la reproduce por WebRTC a través del puerto **8788**
+  (UDP + TCP) del equipo del Toolkit, que el instalador de Windows abre. Cuando el relé no puede mostrar imagen,
+  el estado dice exactamente por qué.
 - Un control **Enlace de cámara** (**Auto / Wi-Fi / 4G**) permite forzarlo. Déjalo en **Auto**, o elige **4G** si tu cortacésped solo funciona por móvil. Está en ambas vistas de cámara y en pantalla completa. *(v1.55)* Tu elección se guarda en el servidor, así que cada navegador y teléfono abre en el último modo elegido.
 - *(v1.55)* **La cámara se reconecta sola** tras una imagen perdida o congelada, en cualquier modo
   de enlace: reintenta **cada 5 segundos** – en solo Wi-Fi en cuanto la señal Wi-Fi del propio
