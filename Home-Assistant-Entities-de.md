@@ -41,7 +41,7 @@ Zugangstoken nötig). Unter **Einstellungen → Home Assistant → Handy-Benachr
 schaltest die vier Ereignisgruppen ein oder aus, setzt die Fortschrittsmarken und den Wert für „vollständig geladen“
 und drückst **Test-Benachrichtigung senden**, um genau zu sehen, was Home Assistant geantwortet hat.
 
-**Jede Benachrichtigung hat ihren eigenen Schalter** (v1.57.0). **Benachrichtigungen wählen…** öffnet die vollständige
+**Jede Benachrichtigung hat ihren eigenen Schalter** (v1.56.2). **Benachrichtigungen wählen…** öffnet die vollständige
 Liste der 66 Nachrichten, die das Toolkit senden kann — eine Zeile pro Nachricht, nicht nur die vier Gruppen — jeweils
 mit einem Ein/Aus-Schalter, dem genauen Text, den das Handy zeigen wird, und einer Schaltfläche **Test**, die genau
 diese eine Nachricht sofort an deine Handys sendet. „Alle ein“ / „Alle aus“ pro Gruppe, „Standard (alle ein)“ und ein

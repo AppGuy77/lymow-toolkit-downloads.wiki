@@ -41,7 +41,7 @@ toegangstoken nodig). Onder **Instellingen → Home Assistant → Telefoonmeldin
 gebeurtenisgroepen aan of uit, stel je de voortgangsmijlpalen en het niveau voor ‘volledig opgeladen’ in, en druk je op
 **Testmelding sturen** om precies te zien wat Home Assistant antwoordde.
 
-**Elke melding heeft een eigen schakelaar** (v1.57.0). **Meldingen kiezen…** opent de volledige lijst met de 66 berichten
+**Elke melding heeft een eigen schakelaar** (v1.56.2). **Meldingen kiezen…** opent de volledige lijst met de 66 berichten
 die de Toolkit kan pushen — één rij per bericht, niet alleen de vier groepen — elk met een aan/uit-schakelaar, de exacte
 tekst die de telefoon toont, en een **Test**-knop die dat ene bericht nu naar je telefoons stuurt. Alles aan / Alles uit
 per groep, Standaard, en een zoekvak; het aantal naast de knop laat zien hoeveel er aan staan. Het is één lijst voor het

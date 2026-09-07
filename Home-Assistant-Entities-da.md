@@ -41,7 +41,7 @@ kræves intet adgangstoken). Under **Indstillinger → Home Assistant → Telefo
 telefonerne, slår de fire hændelsesgrupper til eller fra, sætter fremgangsmilepælene og niveauet for fuldt
 opladet, og trykker **Send en testnotifikation** for at se præcis, hvad Home Assistant svarede.
 
-**Hver notifikation har sin egen kontakt** (v1.57.0). **Vælg notifikationer…** åbner den fulde liste over de 66
+**Hver notifikation har sin egen kontakt** (v1.56.2). **Vælg notifikationer…** åbner den fulde liste over de 66
 beskeder, Toolkittet kan sende — én række pr. besked, ikke kun de fire grupper — hver med en til/fra-kontakt,
 den præcise tekst, telefonen viser, og en **Test**-knap, der sender netop den besked til dine telefoner nu.
 Alle til / Alle fra pr. gruppe, Standard og et søgefelt; tallet ved siden af knappen viser, hvor mange der er

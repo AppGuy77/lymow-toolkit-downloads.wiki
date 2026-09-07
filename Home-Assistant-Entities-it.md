@@ -41,7 +41,7 @@ non serve alcun token di accesso). **Impostazioni → Home Assistant → Notific
 telefoni, attivare o disattivare i quattro gruppi di eventi, impostare i traguardi di avanzamento e il livello di carica
 completa, e di premere **Invia una notifica di prova** per vedere esattamente cosa ha risposto Home Assistant.
 
-**Ogni notifica ha il proprio interruttore** (v1.57.0). **Scegli le notifiche…** apre l’elenco completo dei 66 messaggi
+**Ogni notifica ha il proprio interruttore** (v1.56.2). **Scegli le notifiche…** apre l’elenco completo dei 66 messaggi
 che il Toolkit può inviare — una riga per ogni messaggio, non solo i quattro gruppi — ciascuna con un interruttore, il
 testo esatto che il telefono mostrerà e un pulsante **Prova** che invia subito quel singolo messaggio ai tuoi telefoni.
 Attiva tutte / Disattiva tutte per gruppo, i valori predefiniti e una casella di ricerca; il conteggio accanto al

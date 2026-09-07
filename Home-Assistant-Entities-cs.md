@@ -40,7 +40,7 @@ není potřeba žádný přístupový token). V **Nastavení → Home Assistant 
 telefony, zapnete nebo vypnete čtyři skupiny událostí, nastavíte milníky průběhu a hodnotu plného nabití
 a stisknete **Odeslat zkušební oznámení**, abyste přesně viděli, co Home Assistant odpověděl.
 
-**Každé oznámení má vlastní přepínač** (v1.57.0). **Vybrat oznámení…** otevře úplný seznam 66 zpráv, které
+**Každé oznámení má vlastní přepínač** (v1.56.2). **Vybrat oznámení…** otevře úplný seznam 66 zpráv, které
 Toolkit umí odeslat — jeden řádek na každou zprávu, nejen čtyři skupiny — každou s vlastním přepínačem,
 s přesným zněním, které telefon zobrazí, a s tlačítkem **Test**, které tuto jednu zprávu hned odešle do
 vašich telefonů. U každé skupiny Zapnout vše / Vypnout vše, dále Výchozí a vyhledávací pole; počet vedle
