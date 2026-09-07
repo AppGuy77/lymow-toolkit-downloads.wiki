@@ -37,14 +37,16 @@ Highlights by version. The **release page for each version** has the full detail
 
 ### v1.57.0 — Every phone notification has its own switch
 
-**Settings → Home Assistant → Phone notifications → Choose notifications…** lists all 58 messages the
+**Settings → Home Assistant → Phone notifications → Choose notifications…** lists all 66 messages the
 Toolkit can push to the Home Assistant app — one row per message, not just the four groups — each with
 its own on/off switch, the exact text the phone will show, and a **Test** button for that one message.
 All on / All off per group, Defaults, a search box, and a count of how many are on; one list for the whole
 account, saved on the Toolkit. **Many more moments reach the phone:** reaching a zone, progress
 milestones, the mow's totals, stuck, lifted, offline and back online, the emergency stop, and what the
 Toolkit did — with **Pause, Resume, Dock, Cancel task and Clear error** buttons on the notification.
-**Notifications, their action buttons and the example texts arrive in the Toolkit's language.**
+**Notifications, their action buttons and the example texts arrive in the Toolkit's language.** The
+mower's own messages (rain, charging abnormal, firmware…) have their own rows, and nothing depends on Log
+events being on.
 
 ### v1.56.2 — The camera and the mower commands survive a full or read-only disk
 

@@ -45,7 +45,7 @@ access token is needed). **Settings → Home Assistant → Phone notifications**
 event groups on or off, set the progress milestones and the fully-charged level, and **Send a test notification** to see
 exactly what Home Assistant answered.
 
-**Every notification has its own switch** (v1.57.0). **Choose notifications…** opens the full list of the 58 messages the
+**Every notification has its own switch** (v1.57.0). **Choose notifications…** opens the full list of the 66 messages the
 Toolkit can push — one row per message, not just the four groups — each with an on/off switch, the exact text the phone
 will show, and a **Test** button that sends that one message to your phones now. All on / All off per group, Defaults, and
 a search box; the count beside the button shows how many are on. It is one list for the whole account, saved on the
@@ -55,6 +55,11 @@ arrive in the language set in Settings. **Pause, Resume, Dock, Cancel task and C
 notification and use the same command path as the dashboard's buttons, so they need **Allow Home Assistant to control
 the mower**. Each event also fires a Home Assistant **event entity** per mower, for your own automations and speaker
 announcements.
+
+The mower's own messages are pushed too — rain detected, charging abnormal, geo-fence lock, new firmware, its own
+scheduled start, docked due to an error — each with its own row in the list, in the group it belongs to.
+
+Notifications do not depend on the event log: they are sent even with Log events switched off.
 
 ---
 
