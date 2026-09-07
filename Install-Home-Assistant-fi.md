@@ -124,8 +124,9 @@ seuraamisen: **⋮ → Tietovarastot** → poista URL.
 - **Tarkista päivitykset ei näytä mitään, eivätkä Home Assistantin omat Tallennustila- tai Lokit-sivut aukea**
   → Home Assistantin levy on luultavasti täynnä: alle 2 GB:n vapaalla tilalla Home Assistant kieltäytyy lisäosien
   päivityksistä. Avaa Toolkit ja katso **Lisätiedot → Toolkit-tietokone**, joka näyttää sen levyn vapaan tilan.
-  Versiota 2.1.7 vanhemmat jättivät jokaisesta päivityksestä yhden levykuvan; vapauta ne kerran Home Assistantin
-  konsolista (`login`, sitten `docker image prune -a -f`) ja käynnistä Home Assistant uudelleen.
+  Versiota v1.56.2 vanhemmat jättivät jokaisesta päivityksestä yhden levykuvan; vapauta ne kerran näin: asenna
+  **Advanced SSH & Web Terminal** -lisäosa, kytke sen Protection mode pois, avaa se ja aja
+  `docker image prune -a -f` (tai laitteeseen kytketyllä näytöllä ensin `login`) ja käynnistä Home Assistant uudelleen.
 - **Web-käyttöliittymä ei avaudu** → varmista, että sovellus on **Käynnistetty**, ja tarkista sitten sen **Loki**-välilehti.
 
 Lisää kohdassa **[Vianmääritys](Troubleshooting-fi)**.

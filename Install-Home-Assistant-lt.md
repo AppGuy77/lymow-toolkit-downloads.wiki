@@ -125,7 +125,8 @@ saugykla: **⋮ → Repositories** → pašalinkite URL.
   → Home Assistant diskas greičiausiai pilnas: kai laisva mažiau nei 2 GB, Home Assistant atsisako atnaujinti
   priedus. Atidarykite Toolkit ir pažiūrėkite **Išplėstiniai duomenys → Toolkit kompiuteris** – ten matoma laisva
   vieta tame diske. Versijos iki v1.56.2 po kiekvieno atnaujinimo palikdavo po vieną atvaizdą; vieną kartą
-  atlaisvinkite juos iš Home Assistant konsolės (`login`, tada `docker image prune -a -f`) ir paleiskite Home
+  atlaisvinkite juos taip: įdiekite priedą **Advanced SSH & Web Terminal**, išjunkite jo Protection mode, atidarykite jį ir
+  paleiskite `docker image prune -a -f` (arba prie įrenginio prijungtame monitoriuje pirmiausia `login`) ir paleiskite Home
   Assistant iš naujo.
 - **Web UI neatsidaro** → įsitikinkite, kad programa yra **Started**, tada patikrinkite jos kortelę **Log**.
 

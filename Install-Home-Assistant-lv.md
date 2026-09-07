@@ -124,8 +124,9 @@ repozitorijam: **⋮ → Repositories** → noņemiet URL.
 - **Pārbaudīt atjauninājumus neko nerāda, un paša Home Assistant lapas Krātuve vai Žurnāli neatveras**
   → Home Assistant disks visticamāk ir pilns: ja brīvi mazāk par 2 GB, Home Assistant atsakās atjaunināt
   papildinājumus. Atveriet Toolkit un skatiet **Papildu dati → Toolkit dators**, kur redzama brīvā vieta šajā diskā.
-  Versijas pirms v1.56.2 pēc katra atjauninājuma atstāja vienu attēlu; atbrīvojiet tos vienreiz no Home Assistant
-  konsoles (`login`, tad `docker image prune -a -f`) un restartējiet Home Assistant.
+  Versijas pirms v1.56.2 pēc katra atjauninājuma atstāja vienu attēlu; atbrīvojiet tos vienreiz šādi: instalējiet papildinājumu
+  **Advanced SSH & Web Terminal**, izslēdziet tā Protection mode, atveriet to un palaidiet
+  `docker image prune -a -f` (vai ierīcei pievienotā monitorā vispirms `login`) un restartējiet Home Assistant.
 - **Web UI neatveras** → pārliecinieties, ka lietotne ir **Started** (palaista), pēc tam pārbaudiet tās cilni **Log**.
 
 Vairāk sadaļā **[Problēmu novēršana](Troubleshooting-lv)**.

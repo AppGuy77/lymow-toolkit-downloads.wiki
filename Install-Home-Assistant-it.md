@@ -99,7 +99,8 @@ Pagina dell'app → **Disinstalla**. Rimuove l'app e i suoi dati. Per smettere a
   → il disco di Home Assistant è probabilmente pieno: sotto i 2 GB liberi Home Assistant rifiuta gli aggiornamenti
   dei componenti aggiuntivi. Apri il Toolkit e guarda **Dati avanzati → Computer del Toolkit**, che mostra lo spazio
   libero su quel disco. Le versioni precedenti alla v1.56.2 lasciavano un'immagine per ogni aggiornamento; recuperale
-  una volta dalla console di Home Assistant (`login`, poi `docker image prune -a -f`) e riavvia Home Assistant.
+  una volta così: installa il componente aggiuntivo **Advanced SSH & Web Terminal**, disattiva il suo Protection mode,
+  aprilo ed esegui `docker image prune -a -f` (oppure, su un monitor collegato alla macchina, prima `login`) e riavvia Home Assistant.
 - **L'interfaccia web non si apre** → assicurati che l'app sia **Avviata**, poi controlla la sua scheda **Log**.
 
 Altro in **[Risoluzione dei problemi](Troubleshooting-it)**.

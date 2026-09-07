@@ -125,7 +125,8 @@ szeretné szüntetni: **⋮ → Repositories** → távolítsa el az URL-t.
   → valószínűleg megtelt a Home Assistant lemeze: 2 GB szabad hely alatt a Home Assistant elutasítja a bővítmények
   frissítését. Nyisd meg a Toolkitet, és nézd meg a **Speciális adatok → A Toolkit számítógépe** részt, amely az adott
   lemez szabad helyét mutatja. A v1.56.2 előtti verziók frissítésenként egy képfájlt hagytak hátra; szabadítsd fel őket
-  egyszer a Home Assistant konzoljából (`login`, majd `docker image prune -a -f`), aztán indítsd újra a Home Assistantot.
+  egyszer így: telepítsd az **Advanced SSH & Web Terminal** bővítményt, kapcsold ki a Protection mode-ot, nyisd meg és
+  futtasd a `docker image prune -a -f` parancsot (vagy a géphez csatlakoztatott monitoron előbb `login`), aztán indítsd újra a Home Assistantot.
 - **A webes felület nem nyílik meg** → győződjön meg róla, hogy az alkalmazás **Started** állapotú, majd nézze meg
   a **Log** lapját.
 

@@ -125,7 +125,9 @@ repositorio: **⋮ → Repositorios** → elimina la URL.
   abren** → el disco de Home Assistant probablemente está lleno: por debajo de 2 GB libres Home Assistant rechaza
   las actualizaciones de complementos. Abre el Toolkit y mira **Datos avanzados → Equipo del Toolkit**, que muestra
   el espacio libre de ese disco. Las versiones anteriores a la v1.56.2 dejaban una imagen por actualización;
-  recupéralo una vez desde la consola de Home Assistant (`login`, luego `docker image prune -a -f`) y reinicia Home Assistant.
+  recupéralo una vez así: instala el complemento
+  **Advanced SSH & Web Terminal**, desactiva su Protection mode, ábrelo y ejecuta
+  `docker image prune -a -f` (o, en un monitor conectado al equipo, primero `login`), y reinicia Home Assistant.
 - **La interfaz web no se abre** → asegúrate de que la aplicación está **Iniciada** y luego revisa su pestaña **Registro**.
 
 Más en **[Solución de problemas](Troubleshooting-es)**.

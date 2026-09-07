@@ -126,8 +126,9 @@ zu verfolgen: **⋮ → Repositories** → die URL entfernen.
 - **Nach Updates suchen zeigt nichts, und die eigenen Seiten Speicher oder Protokolle von Home Assistant
   öffnen sich nicht** → die Home-Assistant-Platte ist vermutlich voll: unter 2 GB frei verweigert Home Assistant
   Add-on-Updates. Öffne das Toolkit und schau unter **Erweiterte Daten → Toolkit-Computer**, dort steht der freie
-  Platz auf dieser Platte. Versionen vor v1.56.2 ließen pro Update ein Image zurück; räume sie einmalig über die
-  Home-Assistant-Konsole auf (`login`, dann `docker image prune -a -f`) und starte Home Assistant neu.
+  Platz auf dieser Platte. Versionen vor v1.56.2 ließen pro Update ein Image zurück; räume sie einmalig so auf: installiere das Add-on
+  **Advanced SSH & Web Terminal**, schalte seinen Protection mode aus, öffne es und führe
+  `docker image prune -a -f` aus (oder an einem an der Box angeschlossenen Monitor zuerst `login`), dann starte Home Assistant neu.
 - **Die Benutzeroberfläche öffnet sich nicht** → stelle sicher, dass die App **gestartet** ist, und prüfe dann ihren Tab **Protokoll**.
 
 Mehr in **[Fehlerbehebung](Troubleshooting-de)**.

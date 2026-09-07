@@ -124,8 +124,9 @@ lõpetada: **⋮ → Hoidlad** → eemalda URL.
 - **Uuenduste otsimine ei näita midagi ja Home Assistanti enda lehed Salvestusruum või Logid ei avane**
   → Home Assistanti ketas on tõenäoliselt täis: alla 2 GB vaba ruumi keeldub Home Assistant lisandmoodulite
   uuendustest. Ava Toolkit ja vaata **Täpsemad andmed → Toolkiti arvuti**, kus on selle ketta vaba ruum.
-  Versioonid enne v1.56.2 jätsid iga uuenduse järel ühe tõmmise alles; vabasta need ühekordselt Home Assistanti
-  konsoolist (`login`, seejärel `docker image prune -a -f`) ja taaskäivita Home Assistant.
+  Versioonid enne v1.56.2 jätsid iga uuenduse järel ühe tõmmise alles; vabasta need ühekordselt nii: paigalda lisandmoodul
+  **Advanced SSH & Web Terminal**, lülita selle Protection mode välja, ava see ja käivita
+  `docker image prune -a -f` (või seadme külge ühendatud monitoril kõigepealt `login`) ning taaskäivita Home Assistant.
 - **Veebiliides ei avane** → veendu, et rakendus on **käivitatud**, seejärel vaata selle vahekaarti **Logi**.
 
 Rohkem leiad lehelt **[Tõrkeotsing](Troubleshooting-et)**.

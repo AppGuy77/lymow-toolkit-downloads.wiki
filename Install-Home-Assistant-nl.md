@@ -124,8 +124,9 @@ repository niet meer volgen: **⋮ → Repositories** → verwijder de URL.
 - **Zoeken naar updates toont niets, en Home Assistants eigen pagina's Opslag of Logboeken openen niet**
   → de schijf van Home Assistant is waarschijnlijk vol: onder 2 GB vrij weigert Home Assistant add-on-updates.
   Open de Toolkit en kijk bij **Geavanceerde gegevens → Toolkit-computer**, dat de vrije ruimte op die schijf toont.
-  Versies vóór v1.56.2 lieten per update één image achter; ruim ze eenmalig op vanuit de Home Assistant-console
-  (`login`, daarna `docker image prune -a -f`) en herstart Home Assistant.
+  Versies vóór v1.56.2 lieten per update één image achter; ruim ze eenmalig zo op: installeer de add-on
+  **Advanced SSH & Web Terminal**, zet zijn Protection mode uit, open hem en voer
+  `docker image prune -a -f` uit (of op een monitor aan het apparaat eerst `login`) en herstart Home Assistant.
 - **Web-UI opent niet** → zorg dat de app **Gestart** is en kijk daarna op het tabblad **Log**.
 
 Meer in **[Problemen oplossen](Troubleshooting-nl)**.

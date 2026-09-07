@@ -124,8 +124,9 @@ repositório: **⋮ → Repositories** → remova o URL.
 - **Procurar atualizações não mostra nada e as páginas Armazenamento ou Registos do Home Assistant não abrem**
   → o disco do Home Assistant está provavelmente cheio: abaixo de 2 GB livres o Home Assistant recusa atualizações
   de add-ons. Abra o Toolkit e veja **Dados avançados → Computador do Toolkit**, que mostra o espaço livre nesse
-  disco. As versões anteriores à v1.56.2 deixavam uma imagem por atualização; recupere-o uma vez a partir da consola
-  do Home Assistant (`login`, depois `docker image prune -a -f`) e reinicie o Home Assistant.
+  disco. As versões anteriores à v1.56.2 deixavam uma imagem por atualização; recupere-o uma vez assim: instale o add-on
+  **Advanced SSH & Web Terminal**, desligue o seu Protection mode, abra-o e execute
+  `docker image prune -a -f` (ou, num monitor ligado à máquina, primeiro `login`) e reinicie o Home Assistant.
 - **A Web UI não abre** → certifique-se de que a aplicação está **Started** e verifique depois o seu separador **Log**.
 
 Mais em **[Resolução de problemas](Troubleshooting-pt)**.

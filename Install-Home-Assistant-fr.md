@@ -126,8 +126,9 @@ dépôt : **⋮ → Dépôts** → retirez l'URL.
   s'ouvrent pas** → le disque de Home Assistant est probablement plein : sous 2 Go libres, Home Assistant refuse
   les mises à jour de modules. Ouvrez le Toolkit et regardez **Données avancées → Ordinateur du Toolkit**, qui
   affiche l'espace libre sur ce disque. Les versions antérieures à la v1.56.2 laissaient une image par mise à jour ;
-  récupérez-les une fois depuis la console Home Assistant (`login`, puis `docker image prune -a -f`), puis
-  redémarrez Home Assistant.
+  récupérez-les une fois ainsi : installez le module
+  **Advanced SSH & Web Terminal**, désactivez son Protection mode, ouvrez-le et lancez
+  `docker image prune -a -f` (ou, sur un écran branché à la machine, `login` d'abord), puis redémarrez Home Assistant.
 - **L'interface web ne s'ouvre pas** → assurez-vous que l'application est **Démarrée**, puis consultez son onglet **Journal**.
 
 Plus de détails dans **[Dépannage](Troubleshooting-fr)**.

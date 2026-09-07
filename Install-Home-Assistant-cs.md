@@ -124,8 +124,9 @@ repozitář: **⋮ → Repositories** → odeberte adresu URL.
 - **Kontrola aktualizací nic neukáže a vlastní stránky Home Assistantu Úložiště nebo Logy se neotevřou**
   → disk Home Assistantu je nejspíš plný: pod 2 GB volného místa Home Assistant odmítá aktualizace doplňků.
   Otevřete Toolkit a podívejte se na **Rozšířená data → Počítač s Toolkitem**, kde je vidět volné místo na
-  tomto disku. Verze před v1.56.2 nechávaly po každé aktualizaci jeden obraz; jednorázově je uvolníte z konzole
-  Home Assistantu (`login`, poté `docker image prune -a -f`) a pak Home Assistant restartujte.
+  tomto disku. Verze před v1.56.2 nechávaly po každé aktualizaci jeden obraz; jednorázově je uvolníte takto: nainstalujte doplněk
+  **Advanced SSH & Web Terminal**, vypněte jeho Protection mode, otevřete ho a spusťte
+  `docker image prune -a -f` (nebo na monitoru připojeném k zařízení nejprve `login`); pak Home Assistant restartujte.
 - **Web UI se neotevře** → ujistěte se, že je aplikace **Started**, a poté zkontrolujte její kartu **Log**.
 
 Více v **[Řešení problémů](Troubleshooting-cs)**.

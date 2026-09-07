@@ -97,8 +97,9 @@ Appens side → **Afinstaller**. Det fjerner appen og dens data. Vil du også ho
 - **Søg efter opdateringer viser intet, og Home Assistants egne sider Lager eller Logfiler vil ikke åbne**
   → Home Assistants disk er sandsynligvis fuld: Home Assistant afviser add-on-opdateringer under 2 GB ledig plads.
   Åbn Toolkit og se **Avancerede data → Toolkit-computeren**, som viser den ledige plads på den disk.
-  Versioner før v1.56.2 efterlod ét image pr. opdatering; frigør dem én gang fra Home Assistant-konsollen
-  (`login`, derefter `docker image prune -a -f`), og genstart så Home Assistant.
+  Versioner før v1.56.2 efterlod ét image pr. opdatering; frigør dem én gang sådan: installér add-on'et
+  **Advanced SSH & Web Terminal**, slå dets Protection mode fra, åbn det og kør
+  `docker image prune -a -f` (eller først `login` på en skærm sat til boksen), og genstart så Home Assistant.
 - **Web-UI vil ikke åbne** → sørg for, at appen er **Startet**, og tjek derefter dens fane **Log**.
 
 Mere i **[Fejlfinding](Troubleshooting-da)**.

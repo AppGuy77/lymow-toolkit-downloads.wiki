@@ -124,8 +124,9 @@ repository: **⋮ → Repositories** → remove the URL.
 - **Check for updates shows nothing, and Home Assistant's own Storage or Logs pages will not open**
   → the Home Assistant disk is probably full: Home Assistant refuses add-on updates under 2 GB free.
   Open the Toolkit and look at **Advanced Data → Toolkit computer**, which shows the free space on
-  that disk. Versions before v1.56.2 left one image behind per update; reclaim them once from the
-  Home Assistant console (`login`, then `docker image prune -a -f`), then restart Home Assistant.
+  that disk. Versions before v1.56.2 left one image behind per update; reclaim them once: install the
+  **Advanced SSH & Web Terminal** add-on, switch its Protection mode off, open it and run
+  `docker image prune -a -f` (or, on a monitor plugged into the box, `login` first), then restart Home Assistant.
 - **Web UI won't open** → make sure the app is **Started**, then check its **Log** tab.
 
 More in **[Troubleshooting](Troubleshooting)**.
