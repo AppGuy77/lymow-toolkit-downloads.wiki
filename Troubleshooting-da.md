@@ -217,6 +217,8 @@ I rækkefølge efter sandsynlighed:
 
 **Den vil ikke forlade ladestationen.** Står ladestationen i en garage, en lade eller helt op ad huset, er både fixet og radioforbindelsen dårlige lige dér. Skru op for **Spring over nær ladestationen** — begge vagter har en, op til 100 m.
 
+**Den gik på pause få sekunder efter at have forladt ladestationen med „Enkeltpunkt“ på skærmen, og den officielle app sagde Fast.** Før v1.56.3 bedømte præcisionsovervågningen kun robottens positioneringsflag, og det flag viser Enkeltpunkt i 5 til 30 sekunder efter hver afgang, mens RTK-modtageren bliver på Fast med centimeterpræcision. Fra v1.56.3 kommer dommen fra begge målinger, så opdater. Sker det stadig, så åbn RTK-loggene: en række med **Fix-kv.** 1 og **RTK** 2 er det dyk, som modtageren stod inde for; en række med **Fix** 0 eller 1 og **RTK** 0 er et reelt tab af fix på det sted.
+
 **Jeg har sat en løs grænse, og den går stadig på pause.** På versioner før v1.39 fik en meget dårlig måling Toolkittet til at vægte det meste af ejendommen på én gang og anvende den strengeste grænse, det fandt nogen steder, så en løs grænse sat for lige det sted kunne aldrig slå igennem. Opdater. Tjek også, at intet, der *overlapper* det sted, har en strengere indstilling — strengeste vinder altid.
 
 **Den går aldrig på pause.** Bekræft, at vagtens hovedkontakt er slået til i ⚙️-vinduet, og at Toolkittet faktisk kører — vagterne virker kun, mens det gør.

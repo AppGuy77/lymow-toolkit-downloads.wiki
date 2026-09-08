@@ -138,7 +138,7 @@ Vyberáte si spúšťače:
 
 - posúvač **„horšie ako“ presnosť**
 - **pozastaviť pri fixe Float**
-- **pozastaviť pri bez fixu**
+- **pauza pri Bez fixu** (vôbec žiadny satelitný fix, alebo len prosté GPS s presnosťou na metre). Posudzuje sa z dvoch údajov: z príznaku polohovania kosačky a z vlastného stavu RTK prijímača, na ktorý sa strážca pýta každých pár sekúnd — čerstvý údaj Fixed alebo Float z prijímača sa počíta ako fix, pretože samotný príznak ukazuje Jednobodová 5 až 30 sekúnd po každom odchode z nabíjacej stanice, kým prijímač zostáva na Fixed s centimetrovou presnosťou (v1.56.3)
 
 *(v1.55)* **Pauza pri Float funguje podľa skutočných hodnôt kvality fixu kosačky.** Skoršie verzie čítali Float fix ako „RTK fixed“ (kosačka hlási 0 = bez signálu, 1 = jednobodový, 2 = RTK Float, 3 = RTK Fixed), takže pravidlo pre Float sa nikdy nemohlo spustiť a každá obrazovka zobrazovala Float fix zelenou. Float fix sa teraz všade zobrazuje ako Float, oranžovou. Strážca tiež hlási, čo urobil: pauza, ktorú kosačka ignoruje, sa zapíše ako `rtk_pause_unconfirmed`, a Float alebo Bez fixu vnútri tolerančného polomeru stanice ako `rtk_guard_blocked` s dôvodom. Kým je strážca aktívny, kosačka sa sleduje každých 5 sekúnd.
 

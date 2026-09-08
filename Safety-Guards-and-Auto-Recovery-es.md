@@ -138,7 +138,7 @@ Tú eliges los disparadores:
 
 - un deslizador de **precisión «peor que»**
 - **pausar con posición Flotante**
-- **pausar sin posición**
+- **pausa por Sin posición** (ninguna posición por satélite, o Punto simple simple con precisión de metros). Se juzga con dos lecturas: el indicador de posicionamiento del cortacésped y el estado del propio receptor RTK, que la protección consulta cada pocos segundos; una lectura reciente Fijo o Flotante del receptor cuenta como posición, porque el indicador solo muestra Punto simple durante 5 a 30 segundos tras cada salida de la base mientras el receptor sigue en Fijo con precisión centimétrica (v1.56.3)
 
 *(v1.55)* **Pausar en Float funciona con los números reales de calidad de fix del cortacésped.** Las versiones anteriores leían un fix Float como «RTK fixed» (el cortacésped comunica 0 = sin señal, 1 = punto simple, 2 = RTK Float, 3 = RTK Fixed), así que la regla Float nunca podía dispararse y cada pantalla mostraba un fix Float en verde. Un fix Float ahora se muestra como Float, en naranja, en todas partes. La protección también informa de lo que hizo: una pausa que el cortacésped ignora se registra como `rtk_pause_unconfirmed`, y un Float o Sin fix dentro del radio de tolerancia de la base como `rtk_guard_blocked` con el motivo. Mientras una protección esté armada, el cortacésped se vigila cada 5 segundos.
 

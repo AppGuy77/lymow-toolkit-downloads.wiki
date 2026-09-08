@@ -138,7 +138,7 @@ Jij kiest de triggers:
 
 - een schuifregelaar **„slechter dan”** voor de nauwkeurigheid
 - **pauzeren bij Float**-fix
-- **pauzeren bij Geen fix**
+- **pauzeren bij Geen fix** (helemaal geen satellietfix, of alleen kale gps op meters nauwkeurig). Beoordeeld uit twee metingen: de positioneringsvlag van de maaier en de eigen status van de RTK-ontvanger, die de bewaking elke paar seconden opvraagt — een verse Fixed- of Float-melding van de ontvanger telt als fix, want de vlag alleen toont na elk vertrek van het dock 5 tot 30 seconden Enkel punt terwijl de ontvanger met centimeterprecisie op Fixed blijft (v1.56.3)
 
 *(v1.55)* **Pauzeren bij Float werkt met de echte fixkwaliteitswaarden van de maaier.** Eerdere versies lazen een Float-fix als "RTK fixed" (de maaier meldt 0 = geen signaal, 1 = enkel punt, 2 = RTK Float, 3 = RTK Fixed), zodat de Float-regel nooit kon afgaan en elk scherm een Float-fix groen toonde. Een Float-fix wordt nu overal als Float, in oranje, getoond. De bewaker meldt ook wat hij deed: een pauze die de maaier negeert wordt gelogd als `rtk_pause_unconfirmed`, en een Float of Geen fix binnen de laadstation-marge als `rtk_guard_blocked` met de reden. Zolang een bewaker actief is wordt de maaier elke 5 seconden in de gaten gehouden.
 

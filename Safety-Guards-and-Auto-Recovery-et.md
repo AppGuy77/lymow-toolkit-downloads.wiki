@@ -156,7 +156,7 @@ Sina valid vallandajad:
 
 - **„halvem kui“ täpsuse** liugur
 - **peata ujuva** fikseeringu korral
-- **peata fikseeringu puudumisel**
+- **paus, kui Fikseering puudub** (satelliitfikseeringut pole üldse või on ainult tavaline meetritäpsusega GPS). Hinnatakse kahe näidu põhjal: niiduki positsioneerimislipp ja RTK-vastuvõtja enda olek, mida valvur küsib iga paari sekundi tagant — vastuvõtja värske Fikseeritud- või Ujuv-näit loeb fikseeringuks, sest lipp üksi näitab pärast iga laadimisjaamast lahkumist 5–30 sekundit Üksikpunkt-i, samal ajal kui vastuvõtja jääb sentimeetritäpsusega fikseerituks (v1.56.3)
 
 *(v1.55)* **Paus Float-fiksil töötab niiduki tegelike fiksi kvaliteedi numbrite põhjal.** Varasemad versioonid lugesid
 Float-fiksi kui "RTK fikseeritud" (niiduk teatab 0 = signaal puudub, 1 = üksikpunkt, 2 = RTK Float,

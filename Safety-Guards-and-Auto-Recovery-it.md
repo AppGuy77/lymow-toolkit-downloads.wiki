@@ -138,7 +138,7 @@ Scegli tu cosa la attiva:
 
 - un cursore **«precisione peggiore di»**
 - **pausa con posizione Float**
-- **pausa con Nessuna posizione**
+- **pausa su Nessuna posizione** (nessuna posizione satellitare, o Punto singolo semplice preciso al metro). Giudicata da due letture: l'indicatore di posizionamento del robot e lo stato del ricevitore RTK stesso, richiesto dalla protezione ogni pochi secondi — una lettura recente Fisso o Float del ricevitore conta come posizione, perché l'indicatore da solo mostra Punto singolo per 5-30 secondi dopo ogni partenza dalla base mentre il ricevitore resta Fisso con precisione centimetrica (v1.56.3)
 
 *(v1.55)* **La pausa su Float funziona con i numeri reali di qualità del fix del robot.** Le versioni precedenti leggevano un fix Float come «RTK fixed» (il robot riporta 0 = nessun segnale, 1 = punto singolo, 2 = RTK Float, 3 = RTK Fixed), così la regola Float non poteva mai scattare e ogni schermata mostrava un fix Float in verde. Un fix Float ora si mostra come Float, in arancione, ovunque. La protezione riporta anche cosa ha fatto: una pausa che il robot ignora viene registrata come `rtk_pause_unconfirmed`, e un Float o Nessun fix entro il raggio di tolleranza della base come `rtk_guard_blocked` con il motivo. Finché una protezione è armata il robot viene controllato ogni 5 secondi.
 

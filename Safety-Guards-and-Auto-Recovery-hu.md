@@ -137,7 +137,7 @@ amint helyreáll, hogy ne nyírjon akkor, amikor bizonytalan, hol van.
 
 - egy **„rosszabb mint” pontosság** csúszka
 - **szünet Float** fixnél
-- **szünet Nincs fix** esetén
+- **szünet Nincs fix esetén** (egyáltalán nincs műholdas fix, vagy csak egyszerű, méterpontos GPS). Két mérésből ítélve: a fűnyíró helymeghatározási jelzőjéből és az RTK-vevő saját állapotából, amelyet az őr néhány másodpercenként lekérdez — a vevő friss Fix vagy Float mérése fixnek számít, mert a jelző önmagában minden dokkolóból való indulás után 5–30 másodpercig Egypontos-t mutat, miközben a vevő centiméteres pontossággal Fix marad (v1.56.3)
 
 *(v1.55)* **A Float melletti szünet a fűnyíró valódi fixminőség-értékeivel működik.** A korábbi verziók a Float fixet „RTK fixed”-ként olvasták (a fűnyíró 0 = nincs jel, 1 = egypontos, 2 = RTK Float, 3 = RTK Fixed értéket jelent), így a Float-szabály soha nem tudott kioldani, és minden képernyő zölden mutatta a Float fixet. A Float fix most mindenhol Floatként, narancssárgán jelenik meg. Az őr azt is jelenti, mit tett: a fűnyíró által figyelmen kívül hagyott szünet `rtk_pause_unconfirmed` néven, a dokkoló tűrési sugarán belüli Float vagy Nincs fix pedig `rtk_guard_blocked` néven kerül naplózásra az okkal együtt. Amíg egy őr élesítve van, a fűnyírót 5 másodpercenként figyeli.
 

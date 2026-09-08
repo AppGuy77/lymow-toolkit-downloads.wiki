@@ -157,7 +157,7 @@ Jūs izvēlaties trigerus:
 
 - slīdnis **“sliktāk nekā” precizitāte**
 - **pauze pie Float** pozīcijas
-- **pauze, ja nav pozīcijas**
+- **pauze pie Nav pozīcijas** (vispār nav satelītu fiksācijas vai ir tikai vienkāršs GPS ar metru precizitāti). Vērtē pēc diviem rādījumiem: pļāvēja pozicionēšanas karodziņa un paša RTK uztvērēja stāvokļa, ko uzraugs vaicā ik pēc dažām sekundēm — uztvērēja svaigs Fiksēts vai Float rādījums skaitās kā fiksācija, jo karodziņš viens pats pēc katras izbraukšanas no bāzes 5–30 sekundes rāda Viens punkts, kamēr uztvērējs paliek Fiksēts ar centimetru precizitāti (v1.56.3)
 
 *(v1.55)* **Pauze pie Float darbojas pēc pļāvēja reālajiem fiksa kvalitātes skaitļiem.** Iepriekšējās versijas lasīja
 Float fiksu kā "RTK fiksēts" (pļāvējs ziņo 0 = nav signāla, 1 = viens punkts, 2 = RTK Float,

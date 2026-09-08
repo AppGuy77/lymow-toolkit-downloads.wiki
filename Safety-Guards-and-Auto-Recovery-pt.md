@@ -138,7 +138,7 @@ Você escolhe os gatilhos:
 
 - um cursor de **precisão «pior do que»**
 - **pausar em posição Flutuante**
-- **pausar em Sem posição**
+- **pausa em Sem posição** (nenhuma posição por satélite, ou Ponto simples simples com precisão de metros). Avaliada com duas leituras: o indicador de posicionamento do corta-relva e o estado do próprio recetor RTK, que a proteção pede a cada poucos segundos — uma leitura recente Fixo ou Flutuante do recetor conta como posição, porque o indicador sozinho mostra Ponto simples durante 5 a 30 segundos após cada saída da base enquanto o recetor continua Fixo com precisão centimétrica (v1.56.3)
 
 *(v1.55)* **A pausa em Float funciona com os números reais de qualidade do fix do robô.** As versões anteriores liam um fix Float como «RTK fixed» (o robô comunica 0 = sem sinal, 1 = ponto simples, 2 = RTK Float, 3 = RTK Fixed), por isso a regra Float nunca podia disparar e todos os ecrãs mostravam um fix Float a verde. Um fix Float mostra-se agora como Float, a laranja, em todo o lado. A proteção também comunica o que fez: uma pausa que o robô ignora é registada como `rtk_pause_unconfirmed`, e um Float ou Sem fix dentro do raio de tolerância da base como `rtk_guard_blocked` com o motivo. Enquanto uma proteção estiver armada o robô é vigiado a cada 5 segundos.
 

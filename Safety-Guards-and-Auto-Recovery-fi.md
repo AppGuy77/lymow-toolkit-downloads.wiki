@@ -138,7 +138,7 @@ Valitset laukaisimet:
 
 - **”huonompi kuin” -tarkkuus** -liukusäädin
 - **keskeytä Kelluva-paikannuksessa**
-- **keskeytä, kun ei paikannusta**
+- **tauko, kun Ei paikannusta** (ei lainkaan satelliittipaikannusta tai vain pelkkä GPS metrien tarkkuudella). Arvioidaan kahdesta lukemasta: leikkurin paikannuslipusta ja RTK-vastaanottimen omasta tilasta, jota valvonta kysyy muutaman sekunnin välein — vastaanottimen tuore Kiinnitetty- tai Kelluva-lukema lasketaan paikannukseksi, koska lippu yksin näyttää Yksittäispiste 5–30 sekuntia jokaisen latausasemalta lähdön jälkeen, vaikka vastaanotin pysyy kiinnitettynä senttimetritarkkuudella (v1.56.3)
 
 *(v1.55)* **Float-tauko toimii robotin oikeilla kiinnityslaadun arvoilla.** Aiemmat versiot lukivat Float-kiinnityksen ”RTK fixed” -tilaksi (robotti ilmoittaa 0 = ei signaalia, 1 = yksittäispiste, 2 = RTK Float, 3 = RTK Fixed), joten Float-sääntö ei voinut koskaan laueta ja jokainen näyttö näytti Float-kiinnityksen vihreänä. Float-kiinnitys näkyy nyt kaikkialla Floatina, oranssina. Vartija myös kertoo, mitä se teki: robotin huomiotta jättämä tauko kirjataan nimellä `rtk_pause_unconfirmed`, ja Float tai Ei kiinnitystä latausaseman toleranssisäteen sisällä nimellä `rtk_guard_blocked` syyn kera. Kun vartija on viritetty, robottia tarkkaillaan 5 sekunnin välein.
 

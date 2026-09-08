@@ -157,7 +157,7 @@ Jūs pasirenkate suveikimo sąlygas:
 
 - **„blogiau nei“ tikslumo** slankiklis
 - **pristabdyti esant Float** pozicijai
-- **pristabdyti nesant pozicijos**
+- **pauzė, kai Nėra pozicijos** (visai nėra palydovinės fiksacijos arba tik paprastas GPS metrų tikslumu). Vertinama pagal du rodmenis: vejapjovės pozicionavimo žymę ir paties RTK imtuvo būseną, kurios apsauga klausia kas kelias sekundes — šviežias imtuvo rodmuo Fiksuota arba Float laikomas fiksacija, nes vien žymė po kiekvieno išvažiavimo iš stotelės 5–30 sekundžių rodo Vienas taškas, kol imtuvas lieka Fiksuota centimetrų tikslumu (v1.56.3)
 
 *(v1.55)* **Pauzė esant Float veikia pagal tikrus vejapjovės fiksavimo kokybės skaičius.** Ankstesnės versijos skaitė
 Float fiksavimą kaip „RTK fiksuota“ (vejapjovė praneša 0 = nėra signalo, 1 = vienas taškas, 2 = RTK Float,

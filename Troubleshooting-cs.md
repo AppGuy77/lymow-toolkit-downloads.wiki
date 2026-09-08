@@ -309,6 +309,8 @@ po restartu stále platí.
 rádiové spojení jsou právě tam špatné. Zvyšte **Přeskočit u stanice** — obě pojistky ho mají,
 až do 100 m.
 
+**Pár sekund po odjezdu z nabíjecí stanice se pozastavila s „Jednobodová“ na obrazovce a oficiální aplikace hlásila Fixed.** Před v1.56.3 hlídač přesnosti posuzoval jen příznak polohování sekačky a ten příznak ukazuje Jednobodová 5 až 30 sekund po každém odjezdu, zatímco RTK přijímač zůstává na Fixed s centimetrovou přesností. Od v1.56.3 verdikt vychází z obou údajů, takže aktualizujte. Pokud se to děje dál, otevřete RTK logy: řádek s **Kval. fixu** 1 a **RTK** 2 je právě ten výpadek, za který se přijímač zaručil; řádek s **Fix** 0 nebo 1 a **RTK** 0 je skutečná ztráta fixu na tom místě.
+
 **Nastavil(a) jsem volný limit a stále se pozastavuje.** Ve verzích před v1.39 velmi špatné čtení přimělo
 Toolkit vyhodnotit většinu pozemku naráz a použít nejpřísnější limit, jaký kdekoli našel, takže
 volný limit nastavený pro to přesné místo nemohl nikdy platit. Aktualizujte. Také zkontrolujte, zda nic, co se s tím místem

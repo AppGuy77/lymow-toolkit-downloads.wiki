@@ -138,7 +138,7 @@ Vous choisissez les déclencheurs :
 
 - un curseur de précision **« pire que »**
 - **pause en position flottante**
-- **pause sans position**
+- **pause sur Aucune position** (aucune position satellite, ou seulement un GPS simple précis au mètre). Jugée à partir de deux lectures : l'indicateur de positionnement de la tondeuse et l'état du récepteur RTK lui-même, que la protection demande toutes les quelques secondes — une lecture récente Fixe ou Flottante du récepteur compte comme une position, car l'indicateur seul affiche Point simple pendant 5 à 30 secondes après chaque départ de la station alors que le récepteur reste Fixe avec une précision centimétrique (v1.56.3)
 
 *(v1.55)* **La pause sur Float fonctionne avec les vrais chiffres de qualité de fix de la tondeuse.** Les versions précédentes lisaient un fix Float comme « RTK fixed » (la tondeuse rapporte 0 = pas de signal, 1 = point simple, 2 = RTK Float, 3 = RTK Fixed), donc la règle Float ne pouvait jamais se déclencher et chaque écran affichait un fix Float en vert. Un fix Float s'affiche maintenant comme Float, en orange, partout. La garde rapporte aussi ce qu'elle a fait : une pause que la tondeuse ignore est journalisée comme `rtk_pause_unconfirmed`, et un Float ou Pas de fix dans le rayon de tolérance de la station comme `rtk_guard_blocked` avec la raison. Tant qu'une garde est armée, la tondeuse est surveillée toutes les 5 secondes.
 

@@ -138,7 +138,7 @@ Spouštěče si volíte vy:
 
 - posuvník **„horší než“ přesnost**
 - **pozastavit při fixu Float**
-- **pozastavit při No-fix**
+- **pauza při Bez fixu** (vůbec žádný satelitní fix, nebo jen prosté GPS s přesností na metry). Posuzuje se ze dvou údajů: z příznaku polohování sekačky a z vlastního stavu RTK přijímače, na který se hlídač ptá každých pár sekund — čerstvý údaj Fixed nebo Float z přijímače se počítá jako fix, protože samotný příznak ukazuje Jednobodová 5 až 30 sekund po každém odjezdu z nabíjecí stanice, zatímco přijímač zůstává na Fixed s centimetrovou přesností (v1.56.3)
 
 *(v1.55)* **Pauza při Float funguje podle skutečných hodnot kvality fixu sekačky.** Dřívější verze četly Float fix jako „RTK fixed“ (sekačka hlásí 0 = bez signálu, 1 = jednobodový, 2 = RTK Float, 3 = RTK Fixed), takže pravidlo pro Float se nikdy nemohlo spustit a každá obrazovka zobrazovala Float fix zeleně. Float fix se nyní všude zobrazuje jako Float, oranžově. Hlídač také hlásí, co udělal: pauza, kterou sekačka ignoruje, se zapíše jako `rtk_pause_unconfirmed`, a Float nebo Bez fixu uvnitř tolerančního poloměru stanice jako `rtk_guard_blocked` s důvodem. Dokud je hlídač aktivní, sekačka se sleduje každých 5 sekund.
 

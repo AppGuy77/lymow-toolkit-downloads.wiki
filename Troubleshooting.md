@@ -315,6 +315,13 @@ after a restart.
 fix and the radio link are both poor right there. Turn up **Skip near the dock** — both guards have
 one, up to 100 m.
 
+**It paused seconds after leaving the dock with "Single point" on screen, and the official app said
+Fixed.** Before v1.56.3 the precision guard judged the mower's positioning flag alone, and that flag
+reads Single point for 5 to 30 seconds after every departure while the RTK receiver stays Fixed at
+centimeter precision. Since v1.56.3 the verdict comes from both readings, so update. If it still
+happens, open the RTK logs: a row with **Fix q** 1 and **RTK** 2 is that blip, vouched for by the
+receiver; a row with **Fix** 0 or 1 and **RTK** 0 is a real loss of fix at that spot.
+
 **I set a loose limit and it still pauses.** On versions before v1.39, a very poor reading made the
 toolkit weigh most of the property at once and apply the strictest limit it found anywhere, so a
 loose limit set for that exact spot could never take effect. Update. Also check nothing *overlapping*

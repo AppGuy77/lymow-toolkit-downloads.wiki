@@ -138,7 +138,7 @@ Du wählst die Auslöser:
 
 - einen Regler **„schlechter als“** für die Präzision
 - **Pausieren bei Float**-Fix
-- **Pausieren bei „kein Fix“**
+- **Pause bei Kein Fix** (gar kein Satellitenfix oder nur reines GPS mit Metergenauigkeit). Beurteilt aus zwei Messwerten: dem Positionierungs-Flag des Mähers und dem eigenen Status des RTK-Empfängers, den die Überwachung alle paar Sekunden abfragt — eine aktuelle Fixed- oder Float-Meldung des Empfängers zählt als Fix, denn das Flag allein zeigt nach jeder Abfahrt von der Ladestation 5 bis 30 Sekunden lang Einzelpunkt, während der Empfänger mit Zentimetergenauigkeit auf Fixed bleibt (v1.56.3)
 
 *(v1.55)* **„Bei Float pausieren“ arbeitet mit den echten Fixqualitätswerten des Mähers.** Frühere Versionen lasen einen Float-Fix als „RTK fixed“ (der Mäher meldet 0 = kein Signal, 1 = Einzelpunkt, 2 = RTK Float, 3 = RTK Fixed), sodass die Float-Regel nie auslösen konnte und jeder Bildschirm einen Float-Fix grün anzeigte. Ein Float-Fix wird jetzt überall als Float, in Orange, angezeigt. Der Wächter berichtet auch, was er getan hat: Eine Pause, die der Mäher ignoriert, wird als `rtk_pause_unconfirmed` protokolliert, und ein Float oder Kein-Fix innerhalb des Dock-Toleranzradius als `rtk_guard_blocked` mit dem Grund. Solange ein Wächter scharf ist, wird der Mäher alle 5 Sekunden überwacht.
 

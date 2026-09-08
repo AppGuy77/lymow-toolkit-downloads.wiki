@@ -139,7 +139,7 @@ Du väljer utlösarna:
 
 - ett reglage för **precision ”sämre än”**
 - **pausa vid flytande** fix
-- **pausa vid ingen fix**
+- **paus vid Ingen fix** (ingen satellitfix alls, eller bara vanlig GPS med meterprecision). Bedöms från två avläsningar: robotens positioneringsflagga och RTK-mottagarens egen status, som skyddet frågar om var några sekunder — en färsk Fast- eller Flytande-avläsning från mottagaren räknas som fix, eftersom flaggan ensam visar Enkelpunkt i 5 till 30 sekunder efter varje avfärd från laddstationen medan mottagaren stannar på Fast med centimeterprecision (v1.56.3)
 
 *(v1.55)* **Paus vid Float fungerar utifrån robotens riktiga fixkvalitetsvärden.** Tidigare versioner läste en Float-fix som ”RTK fixed” (roboten rapporterar 0 = ingen signal, 1 = enkelpunkt, 2 = RTK Float, 3 = RTK Fixed), så Float-regeln kunde aldrig utlösas och varje skärm visade en Float-fix i grönt. En Float-fix visas nu som Float, i orange, överallt. Vakten rapporterar också vad den gjorde: en paus som roboten ignorerar loggas som `rtk_pause_unconfirmed`, och en Float eller Ingen fix inom laddstationens toleransradie som `rtk_guard_blocked` med orsaken. Medan en vakt är aktiv bevakas roboten var 5:e sekund.
 

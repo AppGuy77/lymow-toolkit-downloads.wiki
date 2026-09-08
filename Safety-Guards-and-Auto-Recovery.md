@@ -157,7 +157,11 @@ You choose the triggers:
 
 - a **"worse than" precision** slider
 - **pause on Float** fix
-- **pause on No-fix**
+- **pause on No-fix** (no satellite fix at all, or only plain GPS accurate to meters). Judged from
+  two readings: the mower's positioning flag and the RTK receiver's own status, which the guard asks
+  for every few seconds — a fresh Fixed or Float reading from the receiver counts as a fix, because
+  the flag alone reads Single point for 5 to 30 seconds after every dock departure while the receiver
+  stays Fixed at centimeter precision (v1.56.3)
 
 *(v1.55)* **Pause on Float works from the mower's real fix-quality numbers.** Earlier versions read a
 Float fix as "RTK fixed" (the mower reports 0 = no signal, 1 = single point, 2 = RTK Float,
