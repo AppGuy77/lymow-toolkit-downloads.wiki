@@ -129,6 +129,8 @@ plejede at rydde med det samme, uanset hvad du havde sat der, hvilket fik indsti
 
 Sætter plæneklipperen på pause, når den kæmper for at frigøre sig, i stedet for at lade den male løs.
 
+*(v1.56.4)* **»Escaping« er plæneklipperens egen manøvre**, så Toolkit sætter den ikke længere på pause i det øjeblik, den begynder. Når plæneklipperen støder ind i noget og bakker for at frigøre sig, får den **30 sekunder** til at komme fri ved egen hjælp, før modstandsreglen sætter den på pause — ligesom den officielle app gør. En plæneklipper, der stadig sidder fast bagefter, eller som melder en rigtig fastkørsels- eller blokeringskode, sættes på pause med det samme som før. Det var det, der lå bag »tilfældige pauser, jeg ikke kan forklare«, oftest hvor RTK-signalet er svagt, og plæneklipperen afviger og skrider mere: at afbryde den manøvre i samme øjeblik den begyndte kunne efterlade plæneklipperen stående uden nogen fejl vist og uden besked fra Lymow-appen. Hændelsesloggen registrerer hver manøvre — »frigør sig«, derefter enten plæneklipperen, der kommer fri, eller pausen — og navngiver for hver pause, Toolkit sender, hvad der satte plæneklipperen på pause (en pause uden en Toolkit-grund navngives som den officielle app, Home Assistant eller et andet Toolkit på samme konto). At forlade fjernstyringen sætter ikke længere en klipning på pause, der aldrig var under fjernstyring.
+
 ## 🛰 RTK-præcisionsvagt
 
 Sætter klipningen på pause, når **positionskvaliteten forringes** — dårligt udsyn til himlen, driftende fix — og genoptager,

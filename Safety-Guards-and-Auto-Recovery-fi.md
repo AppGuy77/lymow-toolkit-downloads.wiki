@@ -129,6 +129,8 @@ tapasi kuitata heti riippumatta siitä, mitä olit sinne asettanut, mikä sai as
 
 Keskeyttää leikkurin, kun se kamppailee vapauttaakseen itsensä, sen sijaan että antaisi sen jauhaa paikallaan.
 
+*(v1.56.4)* **”Escaping” on leikkurin oma liike**, joten Toolkit ei enää keskeytä sitä heti sen alkaessa. Kun leikkuri törmää johonkin ja peruuttaa irrottautuakseen, sillä on **30 sekuntia** aikaa päästä irti omin voimin ennen kuin vastussääntö keskeyttää sen — samoin kuin virallinen sovellus tekee. Leikkuri, joka on sen jälkeen yhä jumissa, tai joka ilmoittaa todellisen jumi- tai tukoskoodin, keskeytetään heti kuten ennenkin. Tämä oli syynä ”satunnaisiin taukoihin, joita en osaa selittää”, useimmiten siellä missä RTK-signaali on heikko ja leikkuri poikkeaa ja luistaa enemmän: tuon liikkeen keskeyttäminen heti sen alkaessa saattoi jättää leikkurin paikalleen ilman näkyvää vikaa ja ilman Lymow-sovelluksen ilmoitusta. Tapahtumaloki kirjaa jokaisen liikkeen — ”irrottautuu”, sitten joko leikkuri pääsee irti tai tauko — ja nimeää jokaiselle Toolkitin lähettämälle tauolle, mikä keskeytti leikkurin (tauko ilman Toolkitin syytä nimetään viralliseksi sovellukseksi, Home Assistantiksi tai toiseksi Toolkitiksi samalla tilillä). Kauko-ohjauksesta poistuminen ei enää keskeytä leikkuuta, joka ei koskaan ollut kauko-ohjauksessa.
+
 ## 🛰 RTK-tarkkuusvahti
 
 Keskeyttää leikkuun, kun **sijainnin laatu heikkenee** — huono näkyvyys taivaalle, ajelehtiva paikannus — ja jatkaa,

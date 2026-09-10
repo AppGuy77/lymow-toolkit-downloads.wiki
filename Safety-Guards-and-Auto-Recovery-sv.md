@@ -129,6 +129,8 @@ brukade kvittera direkt oavsett vad du ställt in där, vilket fick inställning
 
 Pausar klipparen när den kämpar för att ta sig loss, i stället för att låta den slita på.
 
+*(v1.56.4)* **”Escaping” är klipparens egen manöver**, så Toolkit pausar den inte längre i samma stund den börjar. När klipparen kör in i något och backar för att ta sig loss får den **30 sekunder** att komma loss på egen hand innan motståndsregeln pausar den — precis som den officiella appen gör. En klippare som fortfarande sitter fast efter det, eller som rapporterar en riktig fastkörnings- eller stoppkod, pausas genast som förr. Det var det som låg bakom ”slumpmässiga pauser jag inte kan förklara”, oftast där RTK-signalen är svag och klipparen viker av och slirar mer: att avbryta den manövern i samma stund den började kunde lämna klipparen stående utan något fel visat och utan avisering från Lymow-appen. Händelseloggen registrerar varje manöver — ”tar sig loss”, sedan antingen klipparen som kommer loss eller pausen — och namnger för varje paus som Toolkit skickar vad som pausade klipparen (en paus utan en Toolkit-orsak namnges som den officiella appen, Home Assistant eller ett andra Toolkit på samma konto). Att lämna fjärrstyrningen pausar inte längre en klippning som aldrig var under fjärrstyrning.
+
 ## 🛰 RTK-precisionsvakt
 
 Pausar klippningen när **positionskvaliteten försämras** — dålig sikt mot himlen, en fix som

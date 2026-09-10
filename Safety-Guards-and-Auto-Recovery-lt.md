@@ -148,6 +148,8 @@ jis pašalindavo iškart, kad ir ką ten būtumėte nustatę, dėl to nustatymas
 
 Pristabdo vejapjovę, kai ji grumiasi bandydama išsilaisvinti, užuot leidusi jai trintis.
 
+*(v1.56.4)* **„Escaping" yra pačios vejapjovės manevras**, todėl Toolkit nebeprastabdo jos tą akimirką, kai jis prasideda. Kai vejapjovė į ką nors atsitrenkia ir atbulomis pasitraukia, kad išsivaduotų, jai skiriama **30 sekundžių** išsivaduoti pačiai, kol pasipriešinimo taisyklė ją pristabdo — taip pat, kaip daro oficiali programėlė. Vejapjovė, kuri po to vis dar įstrigusi, arba kuri praneša apie tikrą įstrigimo ar užsikimšimo kodą, pristabdoma iš karto kaip anksčiau. Būtent tai slypėjo už „atsitiktinių pauzių, kurių negaliu paaiškinti", dažniausiai ten, kur RTK signalas silpnas ir vejapjovė labiau nukrypsta ir slysta: nutraukus šį manevrą vos jam prasidėjus, vejapjovė galėjo likti stovėti be jokios rodomos klaidos ir be Lymow programėlės pranešimo. Įvykių žurnalas užfiksuoja kiekvieną manevrą — „laisvinasi", tada arba vejapjovę, kuri išsivaduoja, arba pauzę — ir prie kiekvienos Toolkit siunčiamos pauzės nurodo, kas vejapjovę pristabdė (pauzė be Toolkit priežasties įvardijama kaip oficiali programėlė, Home Assistant arba antras Toolkit toje pačioje paskyroje). Išėjus iš nuotolinio valdymo, nebepristabdoma pjovimo, kuris niekada nebuvo valdomas nuotoliniu būdu.
+
 ## 🛰 RTK tikslumo apsauga
 
 Pristabdo pjovimą, kai **pozicijos kokybė pablogėja** — blogas dangaus matomumas, dreifuojanti pozicija — ir tęsia,

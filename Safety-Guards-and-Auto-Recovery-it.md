@@ -129,6 +129,8 @@ cancellava all'istante qualunque cosa avessi impostato lì, il che faceva sembra
 
 Mette in pausa il robot quando sta lottando per liberarsi, invece di lasciarlo consumarsi.
 
+*(v1.56.4)* **«Escaping» è la manovra del robot stesso**, quindi il Toolkit non lo mette più in pausa nell'istante in cui inizia. Quando il robot urta qualcosa e indietreggia per liberarsi, ha **30 secondi** per uscirne da solo prima che la regola di resistenza lo metta in pausa, proprio come fa l'app ufficiale. Un robot ancora bloccato dopo quel tempo, o che segnala un vero codice di blocco o inceppamento, viene messo in pausa subito come prima. È questo che stava dietro alle «pause casuali che non so spiegarmi», soprattutto dove il segnale RTK è debole e il robot devia e slitta di più: interrompere quella manovra nell'istante in cui iniziava poteva lasciare il robot fermo senza alcun errore mostrato e senza notifica dall'app Lymow. Il registro eventi annota ogni manovra — «si sta liberando», poi il robot che si libera oppure la pausa — e per ogni pausa inviata dal Toolkit nomina che cosa ha messo in pausa il robot (una pausa senza un motivo del Toolkit è indicata come l'app ufficiale, Home Assistant o un secondo Toolkit sullo stesso account). Uscire dal controllo remoto non mette più in pausa un taglio che non è mai stato sotto controllo remoto.
+
 ## 🛰 Protezione precisione RTK
 
 Mette in pausa il taglio quando **la qualità della posizione peggiora** — cielo poco visibile, posizione che deriva — e riprende

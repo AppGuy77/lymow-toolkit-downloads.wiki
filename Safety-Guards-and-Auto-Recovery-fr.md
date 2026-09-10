@@ -129,6 +129,8 @@ effaçait instantanément quelle que soit la valeur réglée, ce qui donnait l'i
 
 Met la tondeuse en pause quand elle lutte pour se dégager, plutôt que de la laisser forcer.
 
+*(v1.56.4)* **« Escaping » est la manœuvre propre de la tondeuse**, aussi le Toolkit ne la met plus en pause à l'instant où elle commence. Quand la tondeuse heurte quelque chose et recule pour se dégager, elle dispose de **30 secondes** pour s'en sortir seule avant que la règle de résistance ne la mette en pause — comme le fait l'application officielle. Une tondeuse toujours bloquée après ce délai, ou qui signale un vrai code de blocage ou de bourrage, est mise en pause aussitôt comme avant. C'est ce qui se cachait derrière « des pauses aléatoires que je ne m'explique pas », le plus souvent là où le signal RTK est faible et où la tondeuse dévie et glisse davantage : interrompre cette manœuvre dès son début pouvait laisser la tondeuse à l'arrêt sans erreur affichée et sans notification de l'application Lymow. Le journal des événements enregistre chaque manœuvre — « se dégage », puis soit la tondeuse qui se libère, soit la pause — et nomme, pour chaque pause envoyée par le Toolkit, ce qui a mis la tondeuse en pause (une pause sans motif du Toolkit est nommée comme l'application officielle, Home Assistant ou un second Toolkit sur le même compte). Quitter la commande à distance ne met plus en pause une tonte qui n'était jamais sous commande à distance.
+
 ## 🛰 Protection de précision RTK
 
 Met la tonte en pause quand **la qualité de position se dégrade** — mauvaise vue du ciel, position qui dérive — et reprend

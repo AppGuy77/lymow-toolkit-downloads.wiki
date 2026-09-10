@@ -129,6 +129,8 @@ se borraba al instante, pusieras lo que pusieras ahí, lo que hacía que el ajus
 
 Pausa el robot cuando está luchando por liberarse, en lugar de dejarlo forcejear sin parar.
 
+*(v1.56.4)* **«Escaping» es la maniobra propia del robot**, así que el Toolkit ya no lo pausa en el instante en que empieza. Cuando el robot choca con algo y retrocede para liberarse, dispone de **30 segundos** para salir por su cuenta antes de que la regla de resistencia lo pause, igual que hace la aplicación oficial. Un robot que sigue atascado después de eso, o que informa de un código real de atasco o bloqueo, se pausa de inmediato como antes. Esto es lo que había detrás de «pausas aleatorias que no sé explicar», sobre todo donde la señal RTK es débil y el robot se desvía y patina más: interrumpir esa maniobra en cuanto empieza podía dejar el robot parado sin ningún error a la vista y sin notificación de la aplicación Lymow. El registro de eventos anota cada maniobra —«liberándose» y luego el robot soltándose o la pausa— y nombra, en cada pausa que envía el Toolkit, qué pausó el robot (una pausa sin motivo del Toolkit se nombra como la aplicación oficial, Home Assistant o un segundo Toolkit en la misma cuenta). Salir del control remoto ya no pausa un corte que nunca estuvo bajo control remoto.
+
 ## 🛰 Protección de precisión RTK
 
 Pausa el corte cuando la **calidad de la posición se degrada** —mala visión del cielo, posición a la deriva— y reanuda

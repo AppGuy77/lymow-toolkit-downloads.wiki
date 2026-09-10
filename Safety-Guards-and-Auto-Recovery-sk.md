@@ -129,6 +129,8 @@ vymazal okamžite bez ohľadu na to, čo ste tam nastavili, čo pôsobilo, akoby
 
 Pozastaví kosačku, keď zápasí o vlastné vyslobodenie, namiesto toho, aby ju nechala drieť ďalej.
 
+*(v1.56.4)* **„Escaping" je vlastný manéver kosačky**, takže ju Toolkit už nepozastaví vo chvíli, keď sa začne. Keď kosačka do niečoho narazí a cúvne, aby sa vyslobodila, dostane **30 sekúnd** na to, aby sa dostala von sama, než ju pravidlo odporu pozastaví — rovnako, ako to robí oficiálna aplikácia. Kosačka, ktorá je aj potom stále uviaznutá, alebo ktorá hlási skutočný kód uviaznutia či zaseknutia, sa pozastaví okamžite ako predtým. Práve to stálo za „náhodnými pauzami, ktoré si neviem vysvetliť", najčastejšie tam, kde je RTK signál slabý a kosačka sa viac odchyľuje a prešmykuje: prerušiť tento manéver hneď na začiatku mohlo nechať kosačku stáť bez zobrazenej chyby a bez oznámenia z aplikácie Lymow. Protokol udalostí zaznamenáva každý manéver — „vyslobodzuje sa", potom buď kosačku, ktorá sa uvoľní, alebo pauzu — a pri každej pauze, ktorú Toolkit odošle, pomenuje, čo kosačku pozastavilo (pauza bez dôvodu Toolkitu je pomenovaná ako oficiálna aplikácia, Home Assistant alebo druhý Toolkit na tom istom účte). Opustenie diaľkového ovládania už nepozastaví kosenie, ktoré nikdy pod diaľkovým ovládaním nebolo.
+
 ## 🛰 Ochrana presnosti RTK
 
 Pozastaví kosenie, keď sa **zhorší kvalita polohy** — zlý výhľad na oblohu, uplávaný fix — a pokračuje,

@@ -148,6 +148,18 @@ used to clear instantly whatever you had set there, which made the setting look 
 
 Pauses the mower when it's fighting to free itself, rather than letting it grind away.
 
+*(v1.56.4)* **"Escaping" is the mower's own move**, so the toolkit no longer pauses it the instant it
+starts. When the mower bumps something and backs up to work itself free, it gets **30 seconds** to get
+out on its own before the resistance rule pauses it — the way the official app does. A mower that is
+still stuck after that, or one reporting a real stuck or jam code, is paused at once as before. This is
+what was behind "random pauses I can't explain", most often where the RTK signal is weak and the mower
+veers and slips more: pausing that move the instant it began could leave the mower parked with no fault
+shown and no notification from the Lymow app. The event log records each move — "working itself free",
+then either the mower freeing itself or the pause — and names what paused the mower for every pause the
+toolkit sends (a pause with no toolkit reason behind it is named as the official app, Home Assistant, or
+a second toolkit on the same account). Leaving remote control no longer pauses a mow that was never under
+remote control.
+
 ## 🛰 RTK precision guard
 
 Pauses the mow when **position quality degrades** — bad sky view, drifting fix — and resumes

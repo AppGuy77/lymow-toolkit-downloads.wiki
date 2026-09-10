@@ -128,6 +128,8 @@ azonnal törölt, bármit is állított be ott, amitől a beállítás hibásnak
 
 Szünetelteti a fűnyírót, amikor a kiszabadulásáért küzd, ahelyett hogy hagyná tovább őrlődni.
 
+*(v1.56.4)* **Az „Escaping" a fűnyíró saját manővere**, ezért a Toolkit már nem állítja le abban a pillanatban, amikor elkezdődik. Amikor a fűnyíró nekimegy valaminek és hátratolat, hogy kiszabadítsa magát, **30 másodpercet** kap arra, hogy magától kijusson, mielőtt az ellenállási szabály leállítaná — ugyanúgy, ahogy a hivatalos alkalmazás teszi. Az a fűnyíró, amely ezután is elakadva marad, vagy amely valódi elakadás- vagy beszorulás-kódot jelez, azonnal leáll, mint korábban. Ez állt a „véletlenszerű, megmagyarázhatatlan szünetek" mögött, leggyakrabban ott, ahol az RTK-jel gyenge és a fűnyíró jobban eltér és csúszik: ennek a manővernek az azonnali megszakítása a fűnyírót megjelenített hiba és a Lymow alkalmazás értesítése nélkül állva hagyhatta. Az eseménynapló minden manővert rögzít — „kiszabadul", majd vagy a fűnyíró, amely kijut, vagy a szünet —, és a Toolkit által küldött minden szünetnél megnevezi, mi állította le a fűnyírót (a Toolkit indoka nélküli szünetet a hivatalos alkalmazásként, a Home Assistantként vagy egy második, ugyanazon a fiókon lévő Toolkitként nevezi meg). A távirányításból való kilépés már nem szünetelteti azt a nyírást, amely soha nem volt távirányítás alatt.
+
 ## 🛰 RTK pontosságvédelem
 
 Szünetelteti a nyírást, amikor **a pozíció minősége romlik** — rossz égrálátás, elcsúszó fix —, és folytatja,

@@ -129,6 +129,8 @@ vymazávala okamžitě, ať jste tam nastavili cokoli, což to nastavení dělal
 
 Pozastaví sekačku, když se pere o vlastní vyproštění, místo aby ji nechala se dál trápit.
 
+*(v1.56.4)* **„Escaping" je vlastní manévr sekačky**, takže ji Toolkit už nepozastaví ve chvíli, kdy začne. Když sekačka do něčeho narazí a couvne, aby se vyprostila, dostane **30 sekund** na to, aby se dostala ven sama, než ji pravidlo odporu pozastaví — stejně jako to dělá oficiální aplikace. Sekačka, která je i poté stále uvízlá, nebo která hlásí skutečný kód uvíznutí či zaseknutí, se pozastaví okamžitě jako dříve. Právě to stálo za „náhodnými pauzami, které si neumím vysvětlit", nejčastěji tam, kde je RTK signál slabý a sekačka se více odchyluje a prokluzuje: přerušit tento manévr hned na začátku mohlo nechat sekačku stát bez zobrazené chyby a bez oznámení z aplikace Lymow. Protokol událostí zaznamenává každý manévr — „vyprošťuje se", pak buď sekačku, která se uvolní, nebo pauzu — a u každé pauzy, kterou Toolkit odešle, pojmenuje, co sekačku pozastavilo (pauza bez důvodu Toolkitu je pojmenována jako oficiální aplikace, Home Assistant nebo druhý Toolkit na stejném účtu). Opuštění dálkového ovládání už nepozastaví sekání, které nikdy pod dálkovým ovládáním nebylo.
+
 ## 🛰 Pojistka přesnosti RTK
 
 Pozastaví sekání, když se **zhorší kvalita polohy** — špatný výhled na oblohu, ujíždějící fix — a pokračuje,

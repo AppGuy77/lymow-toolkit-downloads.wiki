@@ -129,6 +129,8 @@ löschte es sofort, egal, was du dort eingestellt hattest — dadurch wirkte die
 
 Pausiert den Mäher, wenn er sich mühsam freikämpft, statt ihn weiter durchdrehen zu lassen.
 
+*(v1.56.4)* **„Escaping" ist der eigene Befreiungsversuch des Mähers**, deshalb pausiert das Toolkit ihn nicht mehr in dem Moment, in dem er beginnt. Wenn der Mäher an etwas stößt und zurücksetzt, um sich selbst zu befreien, bekommt er **30 Sekunden**, um allein herauszukommen, bevor die Widerstandsregel ihn pausiert — so, wie es die offizielle App macht. Ein Mäher, der danach immer noch feststeckt, oder einer, der einen echten „festgefahren"- oder Blockier-Code meldet, wird sofort pausiert wie zuvor. Das steckte hinter „zufälligen Pausen, die ich mir nicht erklären kann", am häufigsten dort, wo das RTK-Signal schwach ist und der Mäher stärker abweicht und rutscht: diesen Befreiungsversuch sofort zu unterbrechen konnte den Mäher ohne angezeigten Fehler und ohne Benachrichtigung der Lymow-App stehen lassen. Das Ereignisprotokoll hält jeden Versuch fest — „befreit sich", dann entweder der Mäher, der sich befreit, oder die Pause — und benennt bei jeder Pause, die das Toolkit sendet, was den Mäher pausiert hat (eine Pause ohne Toolkit-Grund wird als die offizielle App, Home Assistant oder ein zweites Toolkit auf demselben Konto benannt). Das Verlassen der Fernsteuerung pausiert keinen Mähvorgang mehr, der nie unter Fernsteuerung stand.
+
 ## 🛰 RTK-Präzisionsschutz
 
 Pausiert den Mähvorgang, wenn die **Positionsqualität nachlässt** — schlechte Sicht zum Himmel, driftender Fix —

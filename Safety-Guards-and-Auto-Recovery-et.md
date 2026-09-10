@@ -147,6 +147,8 @@ kustutas see kohe, mis iganes seal seadsid, mistõttu seade näis katki olevat.
 
 Paneb niiduki pausile, kui see rabeleb end vabaks, selle asemel et lasta sel edasi tampida.
 
+*(v1.56.4)* **„Escaping" on niiduki enda manööver**, seega ei pane Toolkit seda enam pausile hetkel, mil see algab. Kui niiduk sõidab millegi otsa ja annab tagurpidi, et end vabastada, saab ta **30 sekundit**, et omal jõul välja pääseda, enne kui takistusreegel selle pausile paneb — samamoodi nagu ametlik rakendus. Niiduk, mis on pärast seda ikka kinni, või mis annab teada tõelisest kinnijäämis- või ummistuskoodist, pannakse kohe pausile nagu varem. Just see oli „juhuslike pauside, mida ma ei oska seletada" taga, kõige sagedamini seal, kus RTK-signaal on nõrk ja niiduk kaldub ja libiseb rohkem: selle manöövri katkestamine kohe alguses võis jätta niiduki seisma ilma ühegi kuvatud veata ja ilma Lymow rakenduse teavituseta. Sündmuste logi salvestab iga manöövri — „vabaneb", seejärel kas niiduki, mis pääseb lahti, või pausi — ja nimetab iga pausi puhul, mille Toolkit saadab, mis niiduki pausile pani (Toolkiti põhjuseta paus nimetatakse ametlikuks rakenduseks, Home Assistantiks või teiseks Toolkitiks samal kontol). Kaugjuhtimisest väljumine ei pane enam pausile niitmist, mis polnud kunagi kaugjuhtimise all.
+
 ## 🛰 RTK täpsuse kaitse
 
 Paneb niitmise pausile, kui **positsiooni kvaliteet halveneb** — kehv taevavaade, triiviv

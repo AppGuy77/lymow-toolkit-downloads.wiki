@@ -148,6 +148,8 @@ notīrīja uzreiz neatkarīgi no tā, ko tur bijāt iestatījis, un tāpēc iest
 
 Aptur pļāvēju, kad tas cīnās, lai atbrīvotos, tā vietā, lai ļautu tam beržoties izsmelties.
 
+*(v1.56.4)* **„Escaping" ir paša pļāvēja manevrs**, tāpēc Toolkit to vairs nepauzē brīdī, kad tas sākas. Kad pļāvējs uzbrauc kaut kam un atkāpjas, lai atbrīvotos, tam ir **30 sekundes**, lai tiktu ārā pats, pirms pretestības noteikums to pauzē — tāpat kā to dara oficiālā lietotne. Pļāvējs, kas arī pēc tam joprojām ir iestrēdzis, vai kas ziņo par īstu iestrēgšanas vai iesprūšanas kodu, tiek pauzēts nekavējoties kā agrāk. Tieši tas slēpās aiz „nejaušām pauzēm, kuras nespēju izskaidrot", visbiežāk tur, kur RTK signāls ir vājš un pļāvējs vairāk novirzās un slīd: šī manevra pārtraukšana tā sākumā varēja atstāt pļāvēju stāvam bez parādītas kļūdas un bez Lymow lietotnes paziņojuma. Notikumu žurnāls reģistrē katru manevru — „atbrīvojas", pēc tam vai nu pļāvēju, kas tiek vaļā, vai pauzi — un katrai pauzei, ko Toolkit nosūta, nosauc, kas pļāvēju pauzēja (pauze bez Toolkit iemesla tiek nosaukta kā oficiālā lietotne, Home Assistant vai otrs Toolkit tajā pašā kontā). Iziešana no tālvadības vairs nepauzē pļaušanu, kas nekad nebija tālvadībā.
+
 ## 🛰 RTK precizitātes aizsargs
 
 Aptur pļaušanu, kad **pozīcijas kvalitāte pasliktinās** — slikta debesu redzamība, dreifējoša pozīcija — un turpina,

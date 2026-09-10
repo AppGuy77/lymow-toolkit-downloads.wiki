@@ -33,6 +33,17 @@ Home Assistant users don't download anything by hand — the
 
 ## The story so far
 
+### v1.56.4 — Random pauses while mowing should stop; the event log says what paused the mower
+
+"Stuck — escaping" is the mower's own move to free itself after bumping something. The toolkit used to
+pause it the instant that move began; with auto-resume off, the mower could then sit paused with no fault
+code and no notification from the Lymow app until someone pressed Resume — "random pauses", worse where
+the RTK signal is weak. The toolkit now gives the mower 30 seconds to work itself free first, the way the
+official app does; a mower still stuck after that is paused as before. Leaving remote control no longer
+pauses a mow that was never under remote control. And the event log now names what paused the mower — the
+reason for each pause the toolkit sends, or plainly that it was not the toolkit — and names who sent every
+command.
+
 ### v1.56.3 — The precision guard no longer stops the mower at the dock while the RTK receiver is Fixed
 **The precision guard no longer pauses the mower at the dock for "No fix" while the RTK receiver is Fixed.** After
 every dock departure the mower's positioning flag reads "Single point" for 5 to 30 seconds while the RTK receiver stays

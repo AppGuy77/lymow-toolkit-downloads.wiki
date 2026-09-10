@@ -129,6 +129,8 @@ limpava instantaneamente, fosse qual fosse o valor que aí tivesse definido, o q
 
 Pausa o robô quando ele está a lutar para se libertar, em vez de o deixar a ralar-se.
 
+*(v1.56.4)* **«Escaping» é a manobra do próprio robô**, por isso o Toolkit já não o coloca em pausa no instante em que ela começa. Quando o robô bate em algo e recua para se libertar, tem **30 segundos** para sair sozinho antes de a regra de resistência o pausar — tal como faz a aplicação oficial. Um robô que continue preso depois disso, ou que comunique um código real de bloqueio ou encravamento, é pausado de imediato como antes. Era isto que estava por detrás das «pausas aleatórias que não consigo explicar», sobretudo onde o sinal RTK é fraco e o robô desvia-se e derrapa mais: interromper essa manobra assim que começava podia deixar o robô parado sem qualquer erro visível e sem notificação da aplicação Lymow. O registo de eventos anota cada manobra — «a libertar-se», depois o robô a soltar-se ou a pausa — e, em cada pausa que o Toolkit envia, nomeia o que pausou o robô (uma pausa sem um motivo do Toolkit é indicada como a aplicação oficial, o Home Assistant ou um segundo Toolkit na mesma conta). Sair do controlo remoto já não pausa um corte que nunca esteve sob controlo remoto.
+
 ## 🛰 Proteção de precisão RTK
 
 Pausa o corte quando a **qualidade da posição se degrada** — má vista do céu, posição a derivar — e retoma

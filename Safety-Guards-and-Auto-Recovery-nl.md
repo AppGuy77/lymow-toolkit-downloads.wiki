@@ -129,6 +129,8 @@ wiste hij meteen, wat je daar ook had ingesteld, waardoor de instelling kapot le
 
 Pauzeert de maaier als hij vecht om zich los te maken, in plaats van hem te laten doorworstelen.
 
+*(v1.56.4)* **‘Escaping’ is de eigen manoeuvre van de maaier**, dus de Toolkit pauzeert hem niet meer op het moment dat die begint. Wanneer de maaier ergens tegenaan rijdt en achteruit gaat om zichzelf los te maken, krijgt hij **30 seconden** om er op eigen kracht uit te komen voordat de weerstandsregel hem pauzeert — net zoals de officiële app doet. Een maaier die daarna nog vastzit, of die een echte vast- of blokkeercode meldt, wordt meteen gepauzeerd zoals voorheen. Dit zat achter ‘willekeurige pauzes die ik niet kan verklaren’, vooral waar het RTK-signaal zwak is en de maaier meer afwijkt en slipt: die manoeuvre meteen onderbreken kon de maaier stil laten staan zonder zichtbare storing en zonder melding van de Lymow-app. Het gebeurtenissenlogboek legt elke manoeuvre vast — ‘maakt zichzelf los’, dan óf de maaier die loskomt óf de pauze — en benoemt bij elke pauze die de Toolkit stuurt wat de maaier heeft gepauzeerd (een pauze zonder Toolkit-reden wordt benoemd als de officiële app, Home Assistant of een tweede Toolkit op hetzelfde account). Het verlaten van de afstandsbediening pauzeert geen maaibeurt meer die nooit onder afstandsbediening stond.
+
 ## 🛰 RTK-nauwkeurigheidsbewaking
 
 Pauzeert de maaibeurt als de **positiekwaliteit verslechtert** — slecht zicht op de hemel, een wegdrijvende fix — en hervat
