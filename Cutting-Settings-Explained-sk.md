@@ -196,6 +196,24 @@ krížového kosenia a **Každý prejazd kosiť pod iným uhlom** rozprestrie pr
 od 0°). Toto políčko je nedostupné iba vtedy, keď nie je od čoho otáčať — Optimalizovaný uhol bez
 krížového prejazdu.
 
+## ⟳ Upraviť posun uhla kosenia 🧰
+
+Hneď vedľa **Viacnásobného kosenia** je **Upraviť posun uhla kosenia**. Zapnite to, vyberte o koľko stupňov, a
+kosačka po **každom dokončenom kosení** otočí svoj uhol kosenia o túto hodnotu — takže nikdy nevytvorí rovnaké pruhy
+dvakrát rovnako. Časom to výsledok zjednotí a pomáha zabrániť vzniku koľají od kolies.
+
+- **Prvé** kosenie zóny kosí v jej normálnom uhle — jej pevnom uhle, alebo pri zóne **Optimalizovaný**
+  v smere, ktorý Toolkit vypočíta, že by kosačka zvolila.
+- Každé ďalšie kosenie sa otočí o toľko stupňov ďalej a pri 180° sa vráti späť na začiatok.
+- **Každá zóna sa otáča od svojho vlastného uhla.** Zóny nastavené na **Šachovnicu** alebo **Adaptívny cikcak** zostávajú
+  bez zmeny — tieto vzory si volia vlastný smer a nemôžu prijať pevný uhol, takže zaškrtávacie políčko zošedne
+  a vysvetlí prečo, keď je jedna z týchto zón (alebo váš globálny vzor) vybraná.
+- **Zmeňte uhol kosenia zóny alebo globálny uhol** a ďalšie kosenie začne znova od nového nastavenia.
+- **Obnoviť** vráti každú zónu na jej východiskový uhol.
+
+Denník udalostí uvádza presný uhol pri každom kosení (napr. *Posun uhla kosenia → Front Yard: 168° pri tomto kosení*), takže môžete
+sledovať, ako sa mení. Beží **namiesto** dobiehacieho viacnásobného kosenia, nie popri ňom.
+
 ## Praktické recepty
 
 **„Tráva sa mi rozrástla.“**
@@ -203,8 +221,9 @@ Viacnásobné kosenie, 3 prejazdy, výšky klesajúce nadol (napr. vysoká → s
 *Každý prejazd kosiť pod iným uhlom*, Obvod = *Iba posledný prejazd*.
 
 **„Chcem pruhy, ktoré do trávnika nevyšliapu vzor.“**
-Nastavte pevný uhol kosenia a potom v **[plánovači](Calendar-and-Scheduling-sk)** zapnite **Otáčať
-uhol kosenia o +30° pri každom behu**.
+Zapnite **⟳ Upraviť posun uhla kosenia** (na mape, vedľa Viacnásobného kosenia) a vyberte, o koľko stupňov otáčať
+uhol kosenia po každom kosení — kosačka nikdy nevytvorí rovnaké pruhy dvakrát. Pri naplánovaných koseniach zapnite
+**Otáčať uhol kosenia pri každom behu** v **[plánovači](Calendar-and-Scheduling-sk)** a nastavte hodnotu.
 
 **„Jedna zóna je hrubá a jedna je výkladná skriňa.“**
 Vyberte hrubú zónu → nastavte vyššiu výšku kosenia, nôž Power, širší rozostup → Uložiť. Nevyberte

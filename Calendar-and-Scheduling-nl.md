@@ -86,8 +86,8 @@ hebben — of gewoon je opgeslagen instellingen gebruiken. Zie
 
 ### Handige extra's
 
-- **Draai de maaihoek elke beurt +30°**, zodat hij niet elke keer precies dezelfde banen legt —
-  beter voor het gazon en minder zichtbare slijtage.
+- **Maaihoek elke beurt draaien** met een willekeurige waarde van 1 tot 179°, zodat hij niet elke keer
+  exact dezelfde strepen legt — beter voor het gazon en minder zichtbare slijtage.
 - **Plan over meerdere kaarten** in één taak.
 - **Sla** één keer over, of **verwijder** een hele reeks.
 - Een lopende geplande maaibeurt kan **veilig worden gestopt** — hij gaat eerst naar het laadstation als dat het juiste

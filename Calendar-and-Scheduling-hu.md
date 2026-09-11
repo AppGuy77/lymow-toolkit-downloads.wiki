@@ -72,7 +72,8 @@ Minden ütemezett feladat viheti saját vágásmagasságát, nyírási sebesség
 
 ### Kellemes apróságok
 
-- **A nyírási szög forgatása +30°-kal minden futásnál**, hogy ne pontosan ugyanazokat a sávokat fektesse le minden alkalommal – jobb a gyepnek, és kevésbé feltűnő a kopás.
+- **A nyírási szög elforgatása minden futáskor** tetszőleges értékkel 1 és 179° között, hogy ne
+  fektesse le mindig pontosan ugyanazokat a sávokat — jobb a gyepnek és kevésbé látható a kopás.
 - **Ütemezés több térképen** egyetlen feladaton belül.
 - **Kihagyás** egyetlen alkalomnál, vagy **Törlés** egy egész sorozatnál.
 - Egy futó ütemezett nyírás **biztonságosan leállítható** – először a töltőállomásra megy, ha az a helyes.

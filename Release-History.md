@@ -33,6 +33,18 @@ Home Assistant users don't download anything by hand — the
 
 ## The story so far
 
+### v1.57.0 — Automatic cut-angle rotation
+
+The new **Adjust cut angle offset** — on the map, next to Multi-pass — turns the cut angle by an amount you
+choose after every completed mow, so the mower never lays the same stripes twice: a more even finish over
+time and less chance of wheel ruts. The first mow of a zone cuts at its normal angle (its fixed angle, or,
+for an Optimized zone, the direction the toolkit works out the mower would choose); each mow after turns
+that many degrees further round. Every zone turns from its own angle, Chess Board and Adaptive Zigzag are
+left to pick their own, and changing a zone's or the global cut angle starts the turn fresh from the new
+setting. A scheduled mow's own cut-angle rotation is now adjustable too — any amount from 1 to 179°, not
+just 30. Two controls that could not work were removed: "Download all to this PC" (a map on a PC cannot be
+restored to a mower) and the "Merge zones — coming soon" placeholder (merging needs Bluetooth).
+
 ### v1.56.4 — Random pauses while mowing should stop; the event log says what paused the mower
 
 "Stuck — escaping" is the mower's own move to free itself after bumping something. The toolkit used to

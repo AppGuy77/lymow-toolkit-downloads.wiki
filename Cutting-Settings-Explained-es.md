@@ -196,6 +196,24 @@ haciendo corte cruzado, y **Cortar cada pasada con un ángulo distinto** desplie
 desde 0°). Esa casilla solo no está disponible cuando no hay nada desde lo que rotar: un ángulo Optimizado sin
 pasada de corte cruzado.
 
+## ⟳ Ajustar el desfase del ángulo de corte 🧰
+
+Justo al lado de **Multipasada** está **Ajustar el desfase del ángulo de corte**. Actívalo, elige cuántos grados, y el
+cortacésped gira su ángulo de corte esa cantidad después de **cada siega completada** — de modo que nunca traza sus franjas
+de la misma forma dos veces. Con el tiempo eso uniformiza el acabado y ayuda a evitar que se formen roderas.
+
+- La **primera** siega de una zona corta en su ángulo normal — su ángulo fijo o, en una zona **Optimizado**,
+  la dirección que el Toolkit calcula que elegiría el cortacésped.
+- Cada siega posterior gira esos grados más, volviendo a empezar al llegar a 180°.
+- **Cada zona gira a partir de su propio ángulo.** Las zonas configuradas como **Damero** o **Zigzag adaptativo** se dejan
+  en paz — esos patrones eligen su propia dirección y no pueden tomar un ángulo fijo, así que la casilla se atenúa
+  y te explica por qué cuando una de esas zonas (o tu patrón global) está seleccionada.
+- **Cambia el ángulo de corte de una zona o el global** y la siguiente siega empieza de cero desde el nuevo ajuste.
+- **Restablecer** devuelve cada zona a su ángulo inicial.
+
+El registro de eventos indica el ángulo exacto de cada siega (p. ej. *Desfase del ángulo de corte → Front Yard: 168° en esta siega*), para que
+puedas seguir su cambio. Funciona **en lugar de** una recuperación Multipasada, no junto con ella.
+
 ## Recetas prácticas
 
 **«Se me ha ido de las manos el césped.»**
@@ -203,8 +221,9 @@ Multipasada, 3 pasadas, alturas escalonadas hacia abajo (p. ej. alta → media �
 *Cortar cada pasada con un ángulo distinto*, Perímetro = *Solo la última pasada*.
 
 **«Quiero franjas que no marquen un patrón en el césped.»**
-Fija un ángulo de corte fijo y luego, en el **[programador](Calendar-and-Scheduling-es)**, activa **Rotar
-el ángulo de corte +30° en cada ejecución**.
+Activa **⟳ Ajustar el desfase del ángulo de corte** (en el mapa, junto a Multipasada) y elige cuántos grados girar
+el ángulo de corte después de cada siega — el cortacésped nunca traza las mismas franjas dos veces. Para las siegas programadas, activa
+**Girar el ángulo de corte en cada ejecución** en el **[programador](Calendar-and-Scheduling-es)** y ajusta la cantidad.
 
 **«Una zona es basta y otra es una joya.»**
 Selecciona la zona basta → pon una altura de corte mayor, cuchillas a Potencia, separación más ancha → Guardar. No selecciones

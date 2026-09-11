@@ -86,8 +86,8 @@ scacchiera — oppure può semplicemente usare le tue impostazioni salvate. Vedi
 
 ### Chicche
 
-- **Ruota l'angolo di taglio di +30° a ogni esecuzione**, così non traccia sempre le stesse identiche strisce
-  — meglio per il prato e usura meno evidente.
+- **Ruota l'angolo di taglio a ogni sessione** di un valore qualsiasi da 1 a 179°, così non traccia
+  ogni volta esattamente le stesse strisce — meglio per il prato e con un'usura meno visibile.
 - **Programma su più mappe** in una sola attività.
 - **Salta** una singola occorrenza, oppure **Elimina** un'intera serie.
 - Un taglio programmato in corso può essere **fermato in sicurezza** — rientra prima alla base quando è la cosa

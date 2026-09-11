@@ -196,6 +196,24 @@ cross-cutting, and **Cut each pass at a different angle** fans the passes out *f
 from 0°). That box is unavailable only when there's nothing to rotate from — an Optimized angle with
 no cross-cut pass.
 
+## ⟳ Adjust cut angle offset 🧰
+
+Right beside **Multi-pass** is **Adjust cut angle offset**. Turn it on, pick how many degrees, and the
+mower turns its cut angle by that amount after **every completed mow** — so it never lays its stripes the
+same way twice. Over time that evens the finish and helps stop wheel ruts forming.
+
+- The **first** mow of a zone cuts at its normal angle — its fixed angle, or, for an **Optimized** zone,
+  the direction the Toolkit works out the mower would choose.
+- Each mow after turns that many degrees further round, wrapping back around at 180°.
+- **Every zone turns from its own angle.** Zones set to **Chess Board** or **Adaptive Zigzag** are left
+  alone — those patterns pick their own direction and can't take a fixed angle, so the checkbox greys out
+  and tells you why when one of those zones (or your global pattern) is selected.
+- **Change a zone's or the global cut angle** and the next mow starts fresh from the new setting.
+- **Reset** returns every zone to its starting angle.
+
+The event log names the exact angle each mow (e.g. *Cut angle offset → Front Yard: 168° this mow*), so you
+can watch it change. It runs **instead of** a Multi-pass catch-up, not alongside it.
+
 ## Practical recipes
 
 **"My grass got away from me."**
@@ -203,8 +221,9 @@ Multi-pass, 3 passes, heights stepping down (e.g. high → middle → your norma
 *Cut each pass at a different angle*, Perimeter = *Last pass only*.
 
 **"I want stripes that don't wear a pattern into the lawn."**
-Set a fixed cut angle, then in the **[scheduler](Calendar-and-Scheduling)** turn on **Rotate
-the cut angle +30° each run**.
+Turn on **⟳ Adjust cut angle offset** (on the map, next to Multi-pass) and pick how many degrees to turn
+the cut angle after every mow — the mower never lays the same stripes twice. For scheduled mows, turn on
+**Rotate the cut angle each run** in the **[scheduler](Calendar-and-Scheduling)** and set the amount.
 
 **"One zone is rough and one is a showpiece."**
 Select the rough zone → set a higher cut height, Power blade, wider spacing → Save. Select

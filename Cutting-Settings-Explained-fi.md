@@ -195,6 +195,24 @@ ristileikkaat, ja **Leikkaa jokainen kerta eri kulmassa** viuhkoo kerrat *kulmas
 0°:sta). Tuo valintaruutu ei ole käytettävissä vain silloin, kun mistään ei ole kääntää — Optimoitu kulma ilman
 ristileikkuukertaa.
 
+## ⟳ Säädä leikkuukulman siirtymää 🧰
+
+Aivan **Monikertaleikkuun** vieressä on **Säädä leikkuukulman siirtymää**. Kytke se päälle, valitse montako astetta, ja
+leikkuri kääntää leikkuukulmaansa sen verran **jokaisen valmistuneen leikkuun** jälkeen — niin se ei koskaan tee raitojaan
+kahdesti samalla tavalla. Ajan mittaan se tasoittaa lopputulosta ja auttaa estämään renkaan urien muodostumista.
+
+- Alueen **ensimmäinen** leikkuu tehdään sen normaalissa kulmassa — sen kiinteässä kulmassa tai, **Optimoitu**-alueella,
+  siinä suunnassa, jonka Toolkit päättelee leikkurin valitsevan.
+- Jokainen seuraava leikkuu kääntyy sen verran astetta lisää ja alkaa 180°:ssa taas alusta.
+- **Jokainen alue kääntyy omasta kulmastaan.** Alueita, joille on asetettu **Shakkiruutu** tai **Mukautuva siksak**, ei
+  kosketa — nuo kuviot valitsevat oman suuntansa eivätkä voi ottaa kiinteää kulmaa, joten valintaruutu himmenee
+  ja kertoo syyn, kun jokin näistä alueista (tai yleinen kuviosi) on valittuna.
+- **Muuta alueen tai yleistä leikkuukulmaa**, niin seuraava leikkuu alkaa alusta uudesta asetuksesta.
+- **Nollaa** palauttaa jokaisen alueen aloituskulmaansa.
+
+Tapahtumaloki ilmoittaa tarkan kulman joka leikkuulla (esim. *Leikkuukulman siirtymä → Front Yard: 168° tällä leikkuulla*), joten voit
+seurata sen muuttumista. Se toimii **Monikertaleikkuun kiinnioton sijaan**, ei sen rinnalla.
+
 ## Käytännön reseptejä
 
 **”Nurmi karkasi käsistäni.”**
@@ -202,8 +220,9 @@ Monikertaleikkuu, 3 kertaa, korkeudet askeltaen alas (esim. korkea → keskitaso
 *Leikkaa jokainen kerta eri kulmassa*, Reuna = *Vain viimeinen kerta*.
 
 **”Haluan raidat, jotka eivät kuluta kuviota nurmikkoon.”**
-Aseta kiinteä leikkuukulma ja kytke sitten **[ajastimessa](Calendar-and-Scheduling-fi)** päälle **Kierrä
-leikkuukulmaa +30° joka ajolla**.
+Kytke päälle **⟳ Säädä leikkuukulman siirtymää** (kartalla, Monikertaleikkuun vieressä) ja valitse, montako astetta
+leikkuukulmaa käännetään joka leikkuun jälkeen — leikkuri ei koskaan tee samoja raitoja kahdesti. Ajastettuja leikkuita varten kytke
+**Käännä leikkuukulmaa joka ajolla** päälle **[ajastimessa](Calendar-and-Scheduling-fi)** ja aseta määrä.
 
 **”Yksi alue on karkea ja yksi on näyteikkuna.”**
 Valitse karkea alue → aseta korkeampi leikkuukorkeus, Teho-terä, leveämpi väli → Tallenna. Älä valitse

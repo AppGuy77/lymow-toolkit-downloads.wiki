@@ -145,13 +145,33 @@ Ristsuunaline nurk seatakse sealsamas ka. Ristniitmise läbimine lülitatakse au
 
 **Tavaläbimise niitmisnurk** laseb mitte-ristuvatel läbimistel kasutada fikseeritud nurka isegi ajal, mil ristniidad, ja **Niida iga läbimine erineva nurga all** hajutab läbimised laiali *sinu* nurgast (mitte 0°-st). See ruut on kättesaamatu ainult siis, kui pole millestki pöörata — Optimeeritud nurk ilma ristniitmise läbimiseta.
 
+## ⟳ Reguleeri niitmisnurga nihet 🧰
+
+Otse **Mitmekordse niitmise** kõrval on **Reguleeri niitmisnurga nihet**. Lülita see sisse, vali mitu kraadi, ja
+niiduk pöörab oma niitmisnurka selle võrra pärast **iga lõpetatud niitmist** — nii et ta ei jäta oma triipe kunagi
+kaks korda ühtemoodi. Aja jooksul ühtlustab see tulemuse ja aitab vältida rattaroobaste teket.
+
+- Tsooni **esimene** niitmine toimub selle tavanurga all — selle fikseeritud nurga all või **Optimeeritud** tsooni puhul
+  suunas, mille Toolkit arvutab, et niiduk valiks.
+- Iga järgmine niitmine pöörab nii palju kraade edasi ja 180° juures algab uuesti.
+- **Iga tsoon pöörab oma nurgast.** Tsoone, millele on määratud **Malelaud** või **Kohanduv siksak**, jäetakse
+  rahule — need mustrid valivad ise oma suuna ega saa võtta fikseeritud nurka, seega märkeruut tuhmub
+  ja selgitab põhjust, kui üks neist tsoonidest (või su globaalne muster) on valitud.
+- **Muuda tsooni või globaalset niitmisnurka** ja järgmine niitmine algab uuest seadistusest otsast peale.
+- **Lähtesta** viib iga tsooni tagasi selle algnurgale.
+
+Sündmuste logi näitab iga niitmise täpset nurka (nt *Niitmisnurga nihe → Front Yard: 168° sel niitmisel*), nii et saad
+selle muutumist jälgida. See töötab mitmekordse järelejõudmise **asemel**, mitte selle kõrval.
+
 ## Praktilised retseptid
 
 **„Mu muru kasvas mul üle pea.“**
 Mitmekordne niitmine, 3 läbimist, kõrgused astmeliselt alla (nt kõrge → keskmine → sinu tavakõrgus), märgi *Niida iga läbimine erineva nurga all*, Perimeeter = *Ainult viimane läbimine*.
 
 **„Tahan triipe, mis ei kuluta murusse mustrit.“**
-Sea fikseeritud niitmisnurk ja lülita seejärel **[ajakavas](Calendar-and-Scheduling-et)** sisse **Pööra niitmisnurka igal käigul +30°**.
+Lülita sisse **⟳ Reguleeri niitmisnurga nihet** (kaardil, Mitmekordse niitmise kõrval) ja vali, mitu kraadi
+niitmisnurka iga niitmise järel pöörata — niiduk ei jäta kunagi samu triipe kaks korda. Ajastatud niitmiste jaoks lülita
+**[ajakavas](Calendar-and-Scheduling-et)** sisse **Pööra niitmisnurka igal niitmisel** ja määra suurus.
 
 **„Üks tsoon on karm ja teine on uhkeeksemplar.“**
 Vali karm tsoon → sea kõrgem lõikekõrgus, Power tera, laiem vahe → Salvesta. Ära vali midagi → sea oma tavaseaded globaalseks vaikeväärtuseks → Salvesta (küsimisel vali **Jäta kohandatud**). Mõlemad tsoonid niidetakse ühe käiguga, kumbki oma seadetega.

@@ -86,8 +86,8 @@ de xadrez — ou pode simplesmente usar as suas definições guardadas. Consulte
 
 ### Pormenores úteis
 
-- **Rodar o ângulo de corte +30° a cada execução**, para que não faça exatamente as mesmas faixas de todas
-  as vezes — melhor para o relvado e um desgaste menos visível.
+- **Rodar o ângulo de corte em cada corte** em qualquer valor de 1 a 179°, para que não deixe
+  sempre exatamente as mesmas faixas — melhor para o relvado e com um desgaste menos visível.
 - **Agendar em vários mapas** numa única tarefa.
 - **Ignorar** uma única ocorrência, ou **Eliminar** uma série inteira.
 - Um corte agendado em curso pode ser **parado em segurança** — regressa primeiro à estação quando essa é a

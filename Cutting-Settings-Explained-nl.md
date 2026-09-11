@@ -196,6 +196,24 @@ kruismaait, en **Elke beurt onder een andere hoek maaien** waaiert de beurten ui
 vanaf 0°). Dat vakje is alleen niet beschikbaar als er niets is om vanaf te draaien — een Geoptimaliseerde hoek zonder
 kruismaaibeurt.
 
+## ⟳ Maaihoek-offset aanpassen 🧰
+
+Direct naast **Multi-pass** staat **Maaihoek-offset aanpassen**. Zet het aan, kies hoeveel graden, en de
+maaier draait zijn maaihoek met dat aantal na **elke voltooide maaibeurt** — zo legt hij zijn strepen nooit
+twee keer op dezelfde manier. Na verloop van tijd egaliseert dat het resultaat en helpt het te voorkomen dat er wielsporen ontstaan.
+
+- De **eerste** maaibeurt van een zone maait onder zijn normale hoek — zijn vaste hoek, of, bij een **Geoptimaliseerde** zone,
+  de richting die de Toolkit berekent dat de maaier zou kiezen.
+- Elke maaibeurt daarna draait dat aantal graden verder, en begint bij 180° weer opnieuw.
+- **Elke zone draait vanaf zijn eigen hoek.** Zones die op **Schaakbord** of **Adaptieve zigzag** staan, worden
+  met rust gelaten — die patronen kiezen hun eigen richting en kunnen geen vaste hoek aannemen, dus het selectievakje wordt grijs
+  en legt uit waarom, wanneer zo'n zone (of je globale patroon) is geselecteerd.
+- **Wijzig de maaihoek van een zone of de globale maaihoek** en de volgende maaibeurt begint opnieuw vanaf de nieuwe instelling.
+- **Resetten** zet elke zone terug op zijn beginhoek.
+
+Het gebeurtenislogboek noemt bij elke maaibeurt de exacte hoek (bijv. *Maaihoek-offset → Front Yard: 168° deze maaibeurt*), zodat je
+de verandering kunt volgen. Het draait **in plaats van** een Multi-pass-inhaalbeurt, niet daarnaast.
+
 ## Praktische recepten
 
 **„Mijn gras is uit de hand gelopen.”**
@@ -203,8 +221,9 @@ Multi-pass, 3 beurten, de hoogte stapsgewijs omlaag (bijv. hoog → midden → j
 *Elke beurt onder een andere hoek maaien* aan, Rand = *Alleen laatste beurt*.
 
 **„Ik wil strepen die geen patroon in het gazon slijten.”**
-Stel een vaste maaihoek in en zet daarna in de **[planner](Calendar-and-Scheduling-nl)** **De maaihoek
-elke beurt +30° draaien** aan.
+Zet **⟳ Maaihoek-offset aanpassen** aan (op de kaart, naast Multi-pass) en kies hoeveel graden je
+de maaihoek na elke maaibeurt wilt draaien — de maaier legt nooit twee keer dezelfde strepen. Voor geplande maaibeurten zet je
+**Maaihoek elke beurt draaien** aan in de **[planner](Calendar-and-Scheduling-nl)** en stel je de waarde in.
 
 **„De ene zone is ruig en de andere is een pronkstuk.”**
 Selecteer de ruige zone → stel een hogere maaihoogte, messnelheid Power en een bredere baanafstand in → Opslaan. Selecteer

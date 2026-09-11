@@ -195,6 +195,24 @@ akkor is, amikor keresztnyírást végez, a **Minden menet más szögben** pedig
 0°-tól) legyezi szét. Ez a jelölőnégyzet csak akkor nem érhető el, amikor nincs miből elforgatni – Optimalizált
 szög keresztnyírási menet nélkül.
 
+## ⟳ Nyírásiszög-eltolás beállítása 🧰
+
+Közvetlenül a **Többmenetes nyírás** mellett található a **Nyírásiszög-eltolás beállítása**. Kapcsolja be, válassza ki, hány fokkal, és a
+robotfűnyíró **minden befejezett nyírás** után ennyivel elfordítja a nyírási szögét — így soha nem fekteti le kétszer ugyanúgy a sávjait.
+Idővel ez egyenletesebbé teszi az eredményt, és segít megelőzni a keréknyomok kialakulását.
+
+- Egy zóna **első** nyírása a normál szögében vág — a rögzített szögében, vagy egy **Optimalizált** zónánál
+  abban az irányban, amelyet a Toolkit kiszámol, hogy a robotfűnyíró választana.
+- Minden ezt követő nyírás annyi fokkal fordul tovább, és 180°-nál újra elölről kezdi.
+- **Minden zóna a saját szögéből fordul.** A **Sakktábla** vagy **Adaptív cikcakk** beállítású zónákat
+  a rendszer békén hagyja — ezek a minták maguk választják meg az irányukat, és nem vehetnek fel rögzített szöget, ezért a jelölőnégyzet kiszürkül
+  és megmondja, miért, amikor az egyik ilyen zóna (vagy a globális mintája) van kiválasztva.
+- **Változtassa meg egy zóna vagy a globális nyírási szöget**, és a következő nyírás az új beállításból indul újra.
+- A **Visszaállítás** minden zónát a kezdőszögére állít vissza.
+
+Az eseménynapló minden nyírásnál megnevezi a pontos szöget (pl. *Nyírásiszög-eltolás → Front Yard: 168° ebben a nyírásban*), így
+követheti a változását. A többmenetes felzárkóztatás **helyett** fut, nem amellett.
+
 ## Gyakorlati receptek
 
 **„Elszaladt velem a fű.”**
@@ -202,8 +220,9 @@ Többmenetes nyírás, 3 menet, lépcsőzetesen csökkenő magasságokkal (pl. m
 magassága), jelölje be a *Minden menet más szögben* lehetőséget, Szegély = *Csak az utolsó menet*.
 
 **„Olyan sávokat szeretnék, amelyek nem koptatnak mintát a gyepbe.”**
-Állítson be rögzített nyírási szöget, majd az **[ütemezőben](Calendar-and-Scheduling-hu)** kapcsolja be a **Nyírási
-szög +30°-os forgatása minden futásnál** lehetőséget.
+Kapcsolja be a **⟳ Nyírásiszög-eltolás beállítása** lehetőséget (a térképen, a Többmenetes nyírás mellett), és válassza ki, hány fokkal forduljon
+a nyírási szög minden nyírás után — a robotfűnyíró soha nem fekteti le kétszer ugyanazokat a sávokat. Ütemezett nyírásokhoz kapcsolja be
+**A nyírási szög elforgatása minden futáskor** lehetőséget az **[ütemezőben](Calendar-and-Scheduling-hu)**, és állítsa be a mértéket.
 
 **„Az egyik zóna durva, a másik dísztárgy.”**
 Jelölje ki a durva zónát → állítson be nagyobb vágásmagasságot, Erős kést, szélesebb sávtávolságot → Mentés.

@@ -196,6 +196,24 @@ korsklipper, och **Klipp varje omgång i en annan vinkel** fördelar ut omgånga
 från 0°). Den rutan är otillgänglig bara när det inte finns något att rotera från — en Optimerad vinkel utan
 någon korsklippningsomgång.
 
+## ⟳ Justera klippvinkelns förskjutning 🧰
+
+Alldeles bredvid **Flera omgångar** finns **Justera klippvinkelns förskjutning**. Slå på det, välj hur många grader, och
+klipparen vrider sin klippvinkel med så mycket efter **varje avslutad klippning** — så att den aldrig lägger sina ränder
+på samma sätt två gånger. Med tiden jämnar det ut resultatet och hjälper till att förhindra hjulspår.
+
+- Den **första** klippningen i en zon klipps i dess normala vinkel — dess fasta vinkel, eller, för en **Optimerad** zon,
+  den riktning som Toolkit räknar ut att klipparen skulle välja.
+- Varje efterföljande klippning vrids så många grader till och börjar om vid 180°.
+- **Varje zon vrider utifrån sin egen vinkel.** Zoner som är inställda på **Schackbräde** eller **Adaptiv sicksack** lämnas
+  ifred — de mönstren väljer sin egen riktning och kan inte ta en fast vinkel, så kryssrutan gråtonas
+  och talar om varför när en av de zonerna (eller ditt globala mönster) är vald.
+- **Ändra en zons eller den globala klippvinkeln** så börjar nästa klippning om från den nya inställningen.
+- **Återställ** sätter tillbaka varje zon till sin startvinkel.
+
+Händelseloggen anger den exakta vinkeln vid varje klippning (t.ex. *Klippvinkelns förskjutning → Front Yard: 168° vid denna klippning*), så att du
+kan följa förändringen. Den körs **i stället för** en ikappklippning i flera omgångar, inte parallellt med den.
+
 ## Praktiska recept
 
 **”Gräset växte mig över huvudet.”**
@@ -203,7 +221,9 @@ Flera omgångar, 3 omgångar, höjder som trappas ned (t.ex. hög → mellan →
 *Klipp varje omgång i en annan vinkel*, Kant = *Endast sista omgången*.
 
 **”Jag vill ha ränder som inte sliter in ett mönster i gräsmattan.”**
-Ställ in en fast klippvinkel, och slå sedan på **Rotera klippvinkeln +30° varje körning** i **[schemaläggaren](Calendar-and-Scheduling-sv)**.
+Slå på **⟳ Justera klippvinkelns förskjutning** (på kartan, bredvid Flera omgångar) och välj hur många grader
+klippvinkeln ska vridas efter varje klippning — klipparen lägger aldrig samma ränder två gånger. För schemalagda klippningar slår du på
+**Vrid klippvinkeln varje körning** i **[schemaläggaren](Calendar-and-Scheduling-sv)** och ställer in värdet.
 
 **”En zon är sträv och en är ett paradnummer.”**
 Markera den sträva zonen → sätt en högre klipphöjd, Power-kniv, bredare banavstånd → Spara. Markera
