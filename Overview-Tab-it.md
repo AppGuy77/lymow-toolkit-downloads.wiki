@@ -56,7 +56,7 @@ veniva letta una sola volta all'avvio e mai più, quindi un robot che in quel mo
 risultare **(offline)** per tutta la durata del Toolkit, con i suoi dati in tempo reale sullo schermo. Se lo stato
 non può essere confermato, viene mostrato solo il nome anziché una parola che non si può garantire.
 
-Una fila di interruttori controlla cosa viene disegnato sopra. Ognuno ricorda se l'hai lasciato attivo.
+Una singola riga di interruttori, proprio sotto i comandi della mappa, controlla ciò che viene disegnato sopra. Ognuno ricorda se lo hai lasciato attivo.
 
 | Overlay | Cosa mostra |
 |---|---|
@@ -64,10 +64,25 @@ Una fila di interruttori controlla cosa viene disegnato sopra. Ognuno ricorda se
 | **🛰 Mappa di calore precisione** | Quanto è buona la posizione GPS/RTK sulla tua proprietà |
 | **📡 Mappa di calore collegamento** | Quanto è sano il collegamento radio stazione base RTK ↔ robot in ogni punto |
 | **🌱 Freschezza** | Ogni zona colorata in base a quanto tempo è passato dall'ultimo taglio completo |
+| **📍 Segna errori** | Un segnalino ovunque il robot abbia incontrato un codice di errore o avviso che hai scelto *(v1.58)* |
 
 **Mappa di calore precisione** e **Mappa di calore collegamento** hanno una pagina tutta loro:
 **[Mappe di calore RTK e collegamento](RTK-and-Link-Heat-Maps-it)**. La **Freschezza** è spiegata in
 **[Calendario e programmazione](Calendar-and-Scheduling-it)**.
+
+### Segna errori — segnare i guasti sulla mappa *(v1.58)*
+
+Quando il robot si ferma per un guasto, la parte più difficile può essere trovare **dove** è successo. **Segna errori** lo risolve: posa un segnalino sulla mappa nel punto esatto in cui il robot ha segnalato un problema.
+
+Attivalo con l'interruttore **📍 Segna errori**, poi apri il suo **⚙️** per configurarlo:
+
+- Scegli un **colore** per i segnalini, come scegli gli altri colori della mappa.
+- Aggiungi i **codici di errore o avviso** che vuoi vedere, da un menu a tendina dei codici che il robot segnala davvero — per esempio *E44 — Paraurti bloccato*. Premi **＋** per aggiungerne un altro, **✕** per rimuoverne uno. L'elenco è ordinato: prima i codici di errore (**E**), poi quelli di avviso (**W**), ciascuno in ordine numerico, così un codice è facile da trovare.
+- Premi **Salva**.
+
+Da quel momento, ogni volta che il robot segnala uno di quei codici compare un segnalino colorato in quel punto della mappa, sempre sopra gli altri livelli. **Tocca un segnalino** per vedere il codice, l'ora e la posizione esatta.
+
+Se in quel momento il robot non ha una posizione satellitare in tempo reale — spesso proprio quando si ferma — il segnalino usa la sua **ultima posizione nota** ed è contrassegnato come **approssimativo**. Ogni guasto segnato viene anche scritto nel **registro eventi** (in *Dati avanzati*) con latitudine e longitudine, così puoi rintracciare i punti critici del prato. Vengono mostrati solo i guasti avvenuti **dopo** l'attivazione.
 
 ### L'overlay Tagliato nel dettaglio
 

@@ -56,7 +56,7 @@ cela, il était lu une seule fois au démarrage et plus jamais, si bien qu'une t
 afficher **(hors ligne)** pendant toute la durée d'exécution du Toolkit, avec ses données en direct à l'écran. Si l'état
 ne peut pas être confirmé, le nom est affiché seul plutôt qu'un mot que l'on ne peut pas garantir.
 
-Une rangée d'interrupteurs contrôle ce qui est peint par-dessus. Chacun se souvient si vous l'avez laissé activé.
+Une seule rangée de commutateurs, juste sous les commandes de la carte, contrôle ce qui est dessiné par-dessus. Chacun retient si tu l'as laissé activé.
 
 | Calque | Ce qu'il montre |
 |---|---|
@@ -64,10 +64,25 @@ Une rangée d'interrupteurs contrôle ce qui est peint par-dessus. Chacun se sou
 | **🛰 Carte de chaleur de précision** | La qualité de la position GPS/RTK sur l'ensemble de votre propriété |
 | **📡 Carte de chaleur de liaison** | La santé de la liaison radio base RTK ↔ tondeuse à chaque endroit |
 | **🌱 Fraîcheur** | Chaque zone colorée selon le temps écoulé depuis sa dernière tonte complète |
+| **📍 Marquer les erreurs** | Un repère partout où le robot a rencontré un code d'erreur ou d'avertissement que tu as choisi *(v1.58)* |
 
 **Carte de chaleur de précision** et **Carte de chaleur de liaison** ont leur propre page :
 **[Cartes de chaleur RTK et de liaison](RTK-and-Link-Heat-Maps-fr)**. **Fraîcheur** est traitée dans
 **[Calendrier et programmation](Calendar-and-Scheduling-fr)**.
+
+### Marquer les erreurs — repérer les pannes sur la carte *(v1.58)*
+
+Quand le robot s'arrête sur une panne, le plus difficile peut être de trouver **où** cela s'est produit. **Marquer les erreurs** règle ça : un repère se pose sur la carte à l'endroit exact où le robot a signalé un problème.
+
+Active-le avec le commutateur **📍 Marquer les erreurs**, puis ouvre son **⚙️** pour le configurer :
+
+- Choisis une **couleur** pour les repères, de la même façon que tu choisis les autres couleurs de la carte.
+- Ajoute les **codes d'erreur ou d'avertissement** que tu veux voir, depuis une liste déroulante des codes que le robot signale réellement — par exemple *E44 — Pare-chocs bloqué*. Appuie sur **＋** pour en ajouter un autre, sur **✕** pour en retirer un. La liste est triée : d'abord les codes d'erreur (**E**), puis les codes d'avertissement (**W**), chacun dans l'ordre numérique, pour trouver un code facilement.
+- Appuie sur **Enregistrer**.
+
+À partir de là, chaque fois que le robot signale l'un de ces codes, un repère coloré se pose à cet endroit sur la carte, toujours au-dessus des autres couches. **Touche un repère** pour voir le code, l'heure et la position exacte.
+
+Si le robot n'a pas de position satellite en direct à ce moment — souvent le cas juste au moment où il s'arrête — le repère utilise sa **dernière position connue** et est signalé comme **approximatif**. Chaque panne repérée est aussi inscrite dans le **journal d'événements** (dans *Données avancées*) avec sa latitude et sa longitude, pour retrouver les endroits à problème de ta pelouse. Seules les pannes survenues **après** l'activation s'affichent.
 
 ### Le calque Tondue en détail
 

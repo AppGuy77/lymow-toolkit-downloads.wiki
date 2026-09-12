@@ -39,7 +39,7 @@ A valódi RTK-zónái, műholdas vagy utcatérkép-felvételre rajzolva.
 
 A tetején lévő legördülő menü választja ki, melyik fűnyírót vezérli a Toolkit – minden lap ezt követi. A név utáni szó az adott fűnyíró elérhetőségét jelzi. A **v1.48.2 óta** ez a Toolkit használata közben újraellenőrződik, és amíg csatlakozva van, az adott fűnyírótól ténylegesen beérkező adatokból származik; korábban egyszer, indításkor olvasódott be, és soha többé, így egy fűnyíró, amely abban a pillanatban aludt, addig mutathatott **(offline)** állapotot, ameddig a Toolkit futott – miközben az élő adatai a képernyőn voltak. Ha az állapot nem erősíthető meg, a név önmagában jelenik meg, nem pedig egy olyan szó, amely mögé nem lehet kiállni.
 
-Egy sor kapcsoló szabályozza, mi kerül rá a tetejére. Mindegyik megjegyzi, hogy bekapcsolva hagyta-e.
+Egyetlen kapcsolósor, közvetlenül a térkép vezérlői alatt, szabályozza, mi rajzolódik felülre. Mindegyik megjegyzi, hogy bekapcsolva hagytad-e.
 
 | Réteg | Mit mutat |
 |---|---|
@@ -47,8 +47,23 @@ Egy sor kapcsoló szabályozza, mi kerül rá a tetejére. Mindegyik megjegyzi, 
 | **🛰 Pontossági hőtérkép** | Milyen jó a GPS/RTK-fix a telek egészén |
 | **📡 Kapcsolati hőtérkép** | Mennyire egészséges az RTK-bázis ↔ fűnyíró rádiókapcsolat az egyes pontokon |
 | **🌱 Frissesség** | Minden zóna aszerint színezve, mennyi ideje volt utoljára teljesen lenyírva |
+| **📍 Hiba jelölése** | Jelölő mindenhol, ahol a fűnyíró egy általad választott hiba- vagy figyelmeztető kódba ütközött *(v1.58)* |
 
 A **Pontossági hőtérkép** és a **Kapcsolati hőtérkép** külön oldalt kap: **[RTK- és kapcsolati hőtérképek](RTK-and-Link-Heat-Maps-hu)**. A **Frissesség** a **[Naptár és ütemezés](Calendar-and-Scheduling-hu)** oldalon szerepel.
+
+### Hiba jelölése — hibák jelölése a térképen *(v1.58)*
+
+Amikor a fűnyíró egy hibán megáll, a legnehezebb néha megtalálni, **hol** történt. A **Hiba jelölése** ezt oldja meg: jelölőt tesz a térképre pontosan oda, ahol a fűnyíró problémát jelzett.
+
+Kapcsold be a **📍 Hiba jelölése** kapcsolóval, majd nyisd meg a **⚙️** menüjét a beállításhoz:
+
+- Válassz **színt** a jelölőknek, ugyanúgy, ahogy a többi térképszínt választod.
+- Add hozzá a látni kívánt **hiba- vagy figyelmeztető kódokat** egy legördülő listából, amely a fűnyíró által ténylegesen jelzett kódokat tartalmazza — például *E44 — Ütköző beszorult*. Nyomd meg a **＋**-t további hozzáadásához, a **✕**-t egy eltávolításához. A lista rendezett: előbb a hibakódok (**E**), majd a figyelmeztető kódok (**W**), mindegyik számsorrendben, hogy egy kódot könnyű legyen megtalálni.
+- Nyomd meg a **Mentés** gombot.
+
+Ettől kezdve e kódok minden jelzésekor színes jelölő kerül arra a pontra a térképen, mindig a többi réteg felett. **Koppints egy jelölőre** a kód, az időpont és a pontos pozíció megtekintéséhez.
+
+Ha a fűnyírónak abban a pillanatban nincs élő műholdas pozíciója — gyakran épp megálláskor — a jelölő az **utolsó ismert pozíciót** használja, és **hozzávetőlegesként** jelöli. Minden megjelölt hiba az **eseménynaplóba** is bekerül (a *Speciális adatok* alatt) a szélességi és hosszúsági fokával, hogy megtaláld a gyep problémás pontjait. Csak a bekapcsolás **után** történt hibák jelennek meg.
 
 ### A Lenyírva réteg részletesen
 

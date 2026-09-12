@@ -57,7 +57,7 @@ ollut leikkuri saattoi näyttää **(offline)** koko sen ajan, jonka Toolkit oli
 reaaliaikainen data oli näytöllä. Jos tilaa ei voida varmistaa, näytetään pelkkä nimi eikä sanaa, jonka
 takana ei voida seistä.
 
-Rivi kytkimiä säätää, mitä piirretään päälle. Kukin muistaa, jätitkö sen päälle.
+Yksi rivi kytkimiä, aivan kartan säätimien alla, ohjaa mitä päälle piirretään. Kukin muistaa, jätitkö sen päälle.
 
 | Päällys | Mitä se näyttää |
 |---|---|
@@ -65,10 +65,25 @@ Rivi kytkimiä säätää, mitä piirretään päälle. Kukin muistaa, jätitkö
 | **🛰 Tarkkuuskartta** | Kuinka hyvä GPS-/RTK-paikannus on eri puolilla tonttiasi |
 | **📡 Yhteyskartta** | Kuinka terve RTK-tukiaseman ↔ leikkurin radioyhteys on kussakin kohdassa |
 | **🌱 Tuoreus** | Jokainen alue väritettynä sen mukaan, kuinka kauan sitten se on täysin leikattu |
+| **📍 Merkitse virhe** | Merkki kaikkialle, missä robotti kohtasi valitsemasi virhe- tai varoituskoodin *(v1.58)* |
 
 **Tarkkuuskartta** ja **Yhteyskartta** saavat oman sivunsa:
 **[RTK- ja yhteyskartat](RTK-and-Link-Heat-Maps-fi)**. **Tuoreus** käsitellään sivulla
 **[Kalenteri ja aikataulutus](Calendar-and-Scheduling-fi)**.
+
+### Merkitse virhe — merkitse viat kartalle *(v1.58)*
+
+Kun robotti pysähtyy vikaan, vaikeinta voi olla löytää, **missä** se tapahtui. **Merkitse virhe** ratkaisee tämän: se pudottaa merkin kartalle juuri siihen kohtaan, jossa robotti ilmoitti ongelman.
+
+Kytke se päälle **📍 Merkitse virhe** -kytkimellä ja avaa sitten sen **⚙️** asetuksia varten:
+
+- Valitse merkeille **väri**, samalla tavalla kuin valitset muut kartan värit.
+- Lisää haluamasi **virhe- tai varoituskoodit** pudotusvalikosta, jossa on koodit, joita robotti todella ilmoittaa — esimerkiksi *E44 — Puskuri jumissa*. Lisää toinen painamalla **＋**, poista painamalla **✕**. Lista on lajiteltu: ensin virhekoodit (**E**), sitten varoituskoodit (**W**), kukin numerojärjestyksessä, jotta koodi on helppo löytää.
+- Paina **Tallenna**.
+
+Tämän jälkeen jokainen näiden koodien ilmoitus pudottaa värillisen merkin siihen kohtaan kartalla, aina muiden tasojen päälle. **Napauta merkkiä** nähdäksesi koodin, kellonajan ja tarkan sijainnin.
+
+Jos robotilla ei ole juuri silloin live-satelliittipaikannusta — usein juuri pysähtyessään — merkki käyttää **viimeisintä tunnettua sijaintia** ja merkitään **likimääräiseksi**. Jokainen merkitty vika kirjataan myös **tapahtumalokiin** (kohdassa *Lisätiedot*) leveys- ja pituusasteineen, jotta voit jäljittää nurmikon ongelmakohdat. Näytetään vain viat, jotka tapahtuvat käyttöönoton **jälkeen**.
 
 ### Leikattu-päällys tarkemmin
 

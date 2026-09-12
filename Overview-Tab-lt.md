@@ -56,7 +56,7 @@ jis buvo nuskaitomas vieną kartą paleidžiant ir daugiau niekada, todėl vejap
 rodyti **(offline)** tiek laiko, kiek veikė Toolkit, nors jos tiesioginiai duomenys būdavo ekrane. Jei būsenos
 patvirtinti negalima, rodomas tik pavadinimas, o ne žodis, už kurio negalima atsistoti.
 
-Perjungiklių eilutė valdo, kas piešiama ant viršaus. Kiekvienas įsimena, ar palikote jį įjungtą.
+Viena jungiklių eilė, tiesiai po žemėlapio valdikliais, nustato, kas piešiama viršuje. Kiekvienas įsimena, ar palikai jį įjungtą.
 
 | Sluoksnis | Ką jis rodo |
 |---|---|
@@ -64,10 +64,25 @@ Perjungiklių eilutė valdo, kas piešiama ant viršaus. Kiekvienas įsimena, ar
 | **🛰 Tikslumo žemėlapis** | Kiek geras GPS/RTK tikslumas visame jūsų sklype |
 | **📡 Ryšio žemėlapis** | Kiek sveikas RTK bazės ↔ vejapjovės radijo ryšys kiekvienoje vietoje |
 | **🌱 Šviežumas** | Kiekviena zona nuspalvinta pagal tai, kiek laiko praėjo nuo paskutinio visiško nupjovimo |
+| **📍 Žymėti klaidą** | Žymeklis visur, kur vejapjovė aptiko tavo pasirinktą klaidos ar įspėjimo kodą *(v1.58)* |
 
 **Tikslumo žemėlapis** ir **Ryšio žemėlapis** turi savo puslapį:
 **[RTK ir ryšio žemėlapiai](RTK-and-Link-Heat-Maps-lt)**. **Šviežumas** aprašytas
 **[Kalendorius ir tvarkaraščiai](Calendar-and-Scheduling-lt)**.
+
+### Žymėti klaidą — žymėti gedimus žemėlapyje *(v1.58)*
+
+Kai vejapjovė sustoja dėl gedimo, sunkiausia gali būti rasti, **kur** tai įvyko. **Žymėti klaidą** tai išsprendžia: padeda žymeklį žemėlapyje tiksliai toje vietoje, kur vejapjovė pranešė apie problemą.
+
+Įjunk jį jungikliu **📍 Žymėti klaidą**, tada atverk jo **⚙️**, kad sukonfigūruotum:
+
+- Pasirink žymekliams **spalvą**, taip pat kaip renkiesi kitas žemėlapio spalvas.
+- Pridėk **klaidų ar įspėjimų kodus**, kuriuos nori matyti, iš išskleidžiamojo sąrašo su kodais, kuriuos vejapjovė iš tikrųjų praneša — pavyzdžiui, *E44 — Užstrigęs buferis*. Paspausk **＋**, kad pridėtum dar vieną, **✕**, kad pašalintum vieną. Sąrašas surūšiuotas: pirma klaidų kodai (**E**), paskui įspėjimų kodai (**W**), kiekvienas skaičių tvarka, kad kodą būtų lengva rasti.
+- Paspausk **Išsaugoti**.
+
+Nuo tada kiekvienas tokio kodo pranešimas padeda spalvotą žymeklį toje vietoje žemėlapyje, visada virš kitų sluoksnių. **Bakstelėk žymeklį**, kad pamatytum kodą, laiką ir tikslią vietą.
+
+Jei vejapjovė tuo metu neturi tiesioginės palydovinės padėties — dažnai kaip tik sustodama — žymeklis naudoja savo **paskutinę žinomą vietą** ir pažymimas kaip **apytikslis**. Kiekvienas pažymėtas gedimas taip pat įrašomas į **įvykių žurnalą** (skiltyje *Išplėstiniai duomenys*) su platuma ir ilguma, kad galėtum surasti problemines vejos vietas. Rodomi tik gedimai, atsiradę **po** įjungimo.
 
 ### „Nupjauta“ sluoksnis išsamiai
 

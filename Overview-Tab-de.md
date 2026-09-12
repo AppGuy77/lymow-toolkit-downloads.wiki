@@ -56,7 +56,7 @@ eintreffen; davor wurde sie einmal beim Start gelesen und nie wieder, sodass ein
 schlief, so lange **(offline)** anzeigen konnte, wie das Toolkit lief — mit seinen Live-Daten auf dem Bildschirm.
 Kann der Zustand nicht bestätigt werden, wird nur der Name angezeigt statt eines Worts, hinter dem man nicht stehen kann.
 
-Eine Reihe von Schaltern steuert, was darüber gezeichnet wird. Jeder merkt sich, ob du ihn eingeschaltet gelassen hast.
+Eine einzelne Reihe von Schaltern, direkt unter den Kartensteuerungen, bestimmt, was oben aufgemalt wird. Jeder merkt sich, ob du ihn eingeschaltet gelassen hast.
 
 | Overlay | Was es zeigt |
 |---|---|
@@ -64,10 +64,25 @@ Eine Reihe von Schaltern steuert, was darüber gezeichnet wird. Jeder merkt sich
 | **🛰 Präzisions-Heatmap** | Wie gut der GPS/RTK-Fix über dein Grundstück hinweg ist |
 | **📡 Verbindungs-Heatmap** | Wie gesund die Funkverbindung RTK-Basisstation ↔ Mäher an jeder Stelle ist |
 | **🌱 Zonenfrische** | Jede Zone eingefärbt danach, wie lange sie zuletzt vollständig gemäht wurde |
+| **📍 Bei Fehler markieren** | Eine Markierung überall dort, wo der Mäher auf einen von dir gewählten Fehler- oder Warncode traf *(v1.58)* |
 
 **Präzisions-Heatmap** und **Verbindungs-Heatmap** haben ihre eigene Seite:
 **[RTK- und Verbindungs-Heatmaps](RTK-and-Link-Heat-Maps-de)**. Die **Zonenfrische** wird in
 **[Kalender und Zeitplanung](Calendar-and-Scheduling-de)** behandelt.
+
+### Bei Fehler markieren — Fehler auf der Karte markieren *(v1.58)*
+
+Wenn der Mäher auf einem Fehler stehen bleibt, ist das Schwierigste oft herauszufinden, **wo** es passiert ist. **Bei Fehler markieren** löst das: Es setzt eine Markierung genau an die Stelle, an der der Mäher ein Problem gemeldet hat.
+
+Schalte es mit dem Schalter **📍 Bei Fehler markieren** ein und öffne dann das **⚙️**, um es einzurichten:
+
+- Wähle eine **Farbe** für die Markierungen, genauso wie du die anderen Kartenfarben wählst.
+- Füge die **Fehler- oder Warncodes** hinzu, die du sehen willst — aus einer Auswahlliste der Codes, die der Mäher tatsächlich meldet, zum Beispiel *E44 — Stoßfänger blockiert*. Drücke **＋**, um einen weiteren hinzuzufügen, **✕**, um einen zu entfernen. Die Liste ist sortiert: erst die Fehlercodes (**E**), dann die Warncodes (**W**), jeweils in numerischer Reihenfolge, damit ein Code leicht zu finden ist.
+- Drücke **Speichern**.
+
+Ab dann setzt jeder gemeldete dieser Codes eine farbige Markierung an diese Stelle auf der Karte, immer über den anderen Ebenen. **Tippe eine Markierung an**, um den Code, die Uhrzeit und die genaue Position zu sehen.
+
+Hat der Mäher in diesem Moment keine Live-Satellitenposition — oft genau beim Stehenbleiben — verwendet die Markierung die **letzte bekannte Position** und wird als **ungefähr** gekennzeichnet. Jeder markierte Fehler wird zusätzlich mit Breiten- und Längengrad ins **Ereignisprotokoll** (unter *Erweiterte Daten*) geschrieben, damit du die Problemstellen in deinem Garten aufspüren kannst. Es werden nur Fehler angezeigt, die **nach** dem Einschalten auftreten.
 
 ### Das Gemäht-Overlay im Detail
 

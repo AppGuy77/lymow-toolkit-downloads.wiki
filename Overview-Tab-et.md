@@ -39,7 +39,7 @@ Sinu päris RTK tsoonid, joonistatuna satelliidi- või tänavapildi peale.
 
 Ülaservas olev rippmenüü valib, millist niidukit Toolkit juhib — iga vaheleht järgib seda. Nime järel olev sõna näitab selle niiduki kättesaadavust. Alates **v1.48.2** kontrollitakse seda Toolkiti kasutamise ajal uuesti ja ühenduse ajal tuleb see andmetest, mis sellelt niidukilt tegelikult saabuvad; varem loeti see korra käivitusel ega enam kunagi, nii et niiduk, kes oli sel hetkel magamas, võis lugeda **(võrguühenduseta)** nii kaua, kui Toolkit töötas, kuigi tema reaalajas andmed olid ekraanil. Kui olekut ei saa kinnitada, näidatakse nime üksinda, mitte sõna, mille taha ei saa seista.
 
-Lülitite rida juhib seda, mis peale joonistatakse. Iga lüliti mäletab, kas jätsid selle sisse.
+Üks rida lüliteid, otse kaardi juhtnuppude all, määrab, mis peale joonistatakse. Iga lüliti jätab meelde, kas jätsid selle sisse.
 
 | Kiht | Mida see näitab |
 |---|---|
@@ -47,10 +47,25 @@ Lülitite rida juhib seda, mis peale joonistatakse. Iga lüliti mäletab, kas j�
 | **🛰 Täpsuse soojuskaart** | Kui hea on GPS/RTK fikseering üle kogu su krundi |
 | **📡 Ühenduse soojuskaart** | Kui terve on RTK tugijaama ↔ niiduki raadioühendus igas kohas |
 | **🌱 Värskus** | Iga tsoon värvitud selle järgi, kui kaua on möödas viimasest täielikust niitmisest |
+| **📍 Märgi viga** | Märgis igal pool, kus niiduk sattus sinu valitud vea- või hoiatuskoodi otsa *(v1.58)* |
 
 **Täpsuse soojuskaardil** ja **Ühenduse soojuskaardil** on oma lehekülg:
 **[RTK ja ühenduse soojuskaardid](RTK-and-Link-Heat-Maps-et)**. **Värskust** käsitleb
 **[Kalender ja ajakava](Calendar-and-Scheduling-et)**.
+
+### Märgi viga — märgi rikked kaardil *(v1.58)*
+
+Kui niiduk peatub rikke tõttu, võib kõige raskem olla leida, **kus** see juhtus. **Märgi viga** lahendab selle: paneb kaardile märgise täpselt sinna, kus niiduk teatas probleemist.
+
+Lülita see sisse lülitiga **📍 Märgi viga** ja ava seejärel selle **⚙️**, et see seadistada:
+
+- Vali märgistele **värv**, samamoodi nagu valid teised kaardi värvid.
+- Lisa **vea- või hoiatuskoodid**, mida soovid näha, rippmenüüst, kus on koodid, mida niiduk tegelikult teatab — näiteks *E44 — Kaitseraud kinni*. Vajuta **＋**, et lisada veel üks, **✕**, et üks eemaldada. Loend on sorteeritud: enne veakoodid (**E**), siis hoiatuskoodid (**W**), kumbki numbrilises järjekorras, et koodi oleks lihtne leida.
+- Vajuta **Salvesta**.
+
+Seejärel paneb iga selliste koodide teade sinna kohta kaardil värvilise märgise, alati teiste kihtide peal. **Puuduta märgist**, et näha koodi, kellaaega ja täpset asukohta.
+
+Kui niidukil pole sel hetkel reaalajas satelliidipositsiooni — sageli just seiskumise hetkel — kasutab märgis oma **viimast teadaolevat asukohta** ja märgitakse **ligikaudseks**. Iga märgitud rike kirjutatakse ka **sündmuste logisse** (jaotises *Täpsemad andmed*) koos laius- ja pikkuskraadiga, et leiaksid muru probleemsed kohad. Kuvatakse ainult rikked, mis tekivad **pärast** sisselülitamist.
 
 ### Kiht „Niidetud“ lähemalt
 

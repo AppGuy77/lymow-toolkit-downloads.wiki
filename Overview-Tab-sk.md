@@ -57,7 +57,7 @@ predtým sa načítalo raz pri spustení a nikdy viac, takže kosačka, ktorá p
 ukazovať **(offline)** po celý čas behu Toolkitu, aj keď boli jej živé údaje na obrazovke. Ak sa
 stav nedá potvrdiť, zobrazí sa samotný názov, a nie slovo, za ktorým sa nedá stáť.
 
-Riadok prepínačov ovláda, čo sa vykreslí navrch. Každý si pamätá, či ste ho nechali zapnutý.
+Jeden rad prepínačov, hneď pod ovládaním mapy, riadi, čo sa kreslí navrch. Každý si pamätá, či si ho nechal zapnutý.
 
 | Prekrytie | Čo zobrazuje |
 |---|---|
@@ -65,10 +65,25 @@ Riadok prepínačov ovláda, čo sa vykreslí navrch. Každý si pamätá, či s
 | **🛰 Teplotná mapa presnosti** | Aký dobrý je fix GPS/RTK na jednotlivých miestach pozemku |
 | **📡 Teplotná mapa spojenia** | Aké zdravé je rádiové spojenie základňa RTK ↔ kosačka na každom mieste |
 | **🌱 Čerstvosť** | Každá zóna zafarbená podľa toho, ako dávno bola naposledy úplne pokosená |
+| **📍 Vyznačiť chybu** | Značka všade, kde kosačka narazila na tebou zvolený kód chyby alebo varovania *(v1.58)* |
 
 **Teplotná mapa presnosti** a **Teplotná mapa spojenia** majú vlastnú stránku:
 **[Teplotné mapy RTK a spojenia](RTK-and-Link-Heat-Maps-sk)**. **Čerstvosť** je opísaná v časti
 **[Kalendár a plánovanie](Calendar-and-Scheduling-sk)**.
+
+### Vyznačiť chybu — vyznačiť poruchy na mape *(v1.58)*
+
+Keď sa kosačka zastaví na poruche, najťažšie môže byť zistiť, **kde** sa to stalo. **Vyznačiť chybu** to rieši: umiestni značku na mapu presne na miesto, kde kosačka nahlásila problém.
+
+Zapni to prepínačom **📍 Vyznačiť chybu** a potom otvor jeho **⚙️** na nastavenie:
+
+- Vyber **farbu** značiek, rovnako ako vyberáš ostatné farby mapy.
+- Pridaj **kódy chýb alebo varovaní**, ktoré chceš vidieť, z rozbaľovacej ponuky kódov, ktoré kosačka naozaj hlási — napríklad *E44 — Zablokovaný nárazník*. Stlač **＋** na pridanie ďalšieho, **✕** na odstránenie jedného. Zoznam je zoradený: najprv kódy chýb (**E**), potom kódy varovaní (**W**), každý v číselnom poradí, aby sa kód ľahko našiel.
+- Stlač **Uložiť**.
+
+Odvtedy každé nahlásenie niektorého z tých kódov umiestni farebnú značku na to miesto na mape, vždy nad ostatné vrstvy. **Klepni na značku**, aby si videl kód, čas a presnú polohu.
+
+Ak kosačka v tej chvíli nemá živú satelitnú polohu — často práve pri zastavení — značka použije svoju **poslednú známu polohu** a je označená ako **približná**. Každá vyznačená porucha sa tiež zapíše do **denníka udalostí** (v *Pokročilých dátach*) so zemepisnou šírkou a dĺžkou, aby si mohol vystopovať problémové miesta na trávniku. Zobrazujú sa len poruchy, ktoré nastali **po** zapnutí.
 
 ### Prekrytie Pokosené podrobne
 

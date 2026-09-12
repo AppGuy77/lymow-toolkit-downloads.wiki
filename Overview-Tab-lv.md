@@ -56,7 +56,7 @@ tam tā tika nolasīta vienreiz palaišanas brīdī un nekad vairs, tāpēc pļ�
 rādīt **(offline)** tik ilgi, kamēr Toolkit darbojās, ar tā tiešajiem datiem ekrānā. Ja stāvokli
 nevar apstiprināt, nosaukums tiek rādīts atsevišķi, nevis ar vārdu, aiz kura nevar galvot.
 
-Slēdžu rinda vada, kas tiek uzzīmēts virsū. Katrs atceras, vai atstājāt to ieslēgtu.
+Viena slēdžu rinda, tieši zem kartes vadīklām, nosaka, kas tiek uzzīmēts virsū. Katrs atceras, vai atstāji to ieslēgtu.
 
 | Pārklājums | Ko tas rāda |
 |---|---|
@@ -64,10 +64,25 @@ Slēdžu rinda vada, kas tiek uzzīmēts virsū. Katrs atceras, vai atstājāt t
 | **🛰 Precizitātes karte** | Cik laba ir GPS/RTK pozīcija visā jūsu īpašumā |
 | **📡 Savienojuma karte** | Cik veselīgs ir RTK bāzes ↔ pļāvēja radiosavienojums katrā vietā |
 | **🌱 Svaigums** | Katra zona iekrāsota pēc tā, cik sen tā pēdējo reizi pilnībā nopļauta |
+| **📍 Atzīmēt kļūdu** | Marķieris visur, kur pļāvējs sastapa tavu izvēlēto kļūdas vai brīdinājuma kodu *(v1.58)* |
 
 **Precizitātes karte** un **Savienojuma karte** ir aprakstītas savā lapā:
 **[RTK un savienojuma karstuma kartes](RTK-and-Link-Heat-Maps-lv)**. **Svaigums** ir aprakstīts
 **[Kalendārs un plānošana](Calendar-and-Scheduling-lv)**.
+
+### Atzīmēt kļūdu — atzīmēt kļūmes kartē *(v1.58)*
+
+Kad pļāvējs apstājas kļūmes dēļ, visgrūtāk var būt atrast, **kur** tas notika. **Atzīmēt kļūdu** to atrisina: novieto marķieri kartē tieši tajā vietā, kur pļāvējs ziņoja par problēmu.
+
+Ieslēdz to ar slēdzi **📍 Atzīmēt kļūdu** un pēc tam atver tā **⚙️**, lai to iestatītu:
+
+- Izvēlies marķieriem **krāsu**, tāpat kā izvēlies pārējās kartes krāsas.
+- Pievieno **kļūdu vai brīdinājumu kodus**, ko vēlies redzēt, no nolaižamā saraksta ar kodiem, ko pļāvējs patiešām ziņo — piemēram, *E44 — Bufers iestrēdzis*. Nospied **＋**, lai pievienotu vēl vienu, **✕**, lai noņemtu vienu. Saraksts ir sakārtots: vispirms kļūdu kodi (**E**), tad brīdinājumu kodi (**W**), katrs skaitliskā secībā, lai kodu būtu viegli atrast.
+- Nospied **Saglabāt**.
+
+No tā brīža katrs šo kodu ziņojums novieto krāsainu marķieri tajā vietā kartē, vienmēr virs pārējiem slāņiem. **Pieskaries marķierim**, lai redzētu kodu, laiku un precīzu atrašanās vietu.
+
+Ja pļāvējam tobrīd nav tiešsaistes satelīta pozīcijas — bieži tieši apstājoties — marķieris izmanto savu **pēdējo zināmo atrašanās vietu** un tiek atzīmēts kā **aptuvens**. Katra atzīmētā kļūme tiek ierakstīta arī **notikumu žurnālā** (sadaļā *Paplašinātie dati*) ar tās platumu un garumu, lai tu varētu atrast problēmvietas zālienā. Tiek rādītas tikai kļūmes, kas radušās **pēc** ieslēgšanas.
 
 ### Pārklājums “Nopļauts” sīkāk
 

@@ -67,7 +67,8 @@ that it was read once at startup and never again, so a mower that was asleep at 
 read **(offline)** for as long as the Toolkit ran, with its live data on the screen. If the state
 cannot be confirmed, the name is shown on its own rather than a word that cannot be stood behind.
 
-A row of toggles controls what's painted on top. Each one remembers whether you left it on.
+A single row of toggles, directly under the map controls, controls what's painted on top. Each one
+remembers whether you left it on.
 
 | Overlay | What it shows |
 |---|---|
@@ -75,10 +76,34 @@ A row of toggles controls what's painted on top. Each one remembers whether you 
 | **🛰 Precision heat** | How good the GPS/RTK fix is across your property |
 | **📡 Link heat** | How healthy the RTK base ↔ mower radio link is at each spot |
 | **🌱 Freshness** | Each zone colored by how long since it was last fully mowed |
+| **📍 Plot on Error** | A marker wherever the mower hit an error or warning code you chose *(v1.58)* |
 
 **Precision heat** and **Link heat** get their own page:
 **[RTK and Link Heat Maps](RTK-and-Link-Heat-Maps)**. **Freshness** is covered in
 **[Calendar and Scheduling](Calendar-and-Scheduling)**.
+
+### Plot on Error — mark faults on the map *(v1.58)*
+
+When the mower stops on a fault, the hardest part can be finding **where** it happened. **Plot on Error**
+solves that: it drops a marker on the map at the exact spot the mower reported a problem.
+
+Turn it on with the **📍 Plot on Error** toggle, then open its **⚙️** to set it up:
+
+- Pick a **color** for the markers, the same way you pick the other map colors.
+- Add the **error or warning codes** you want to see, from a drop-down of the codes the mower actually
+  reports — for example *E44 — Bumper jammed*. Press **＋** to add another, **✕** to remove one. The list is
+  sorted with the error (**E**) codes first and the warning (**W**) codes after, each in numeric order, so a
+  code is easy to find.
+- Press **Save**.
+
+From then on, every time the mower reports one of those codes a colored marker drops on the map at that
+spot, always on top of the other overlays. **Tap a marker** to see the code, the time, and the exact
+position.
+
+If the mower has no live satellite position at that moment — often the case the instant it stops — the
+marker uses its **last known position** and is flagged **approximate**. Every marked fault is also written
+to the **event log** (in *Advanced Data*) with its latitude and longitude, so you can track down the
+trouble spots in your yard. Only faults that happen **after** you switch it on are shown.
 
 ### The Mowed overlay in detail
 

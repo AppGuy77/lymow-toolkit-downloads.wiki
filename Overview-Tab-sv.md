@@ -56,7 +56,7 @@ dess lästes den en gång vid start och aldrig mer, så en klippare som råkade 
 visa **(offline)** så länge Toolkit kördes, med sina livedata på skärmen. Om tillståndet inte
 kan bekräftas visas namnet ensamt i stället för ett ord som ingen kan gå i god för.
 
-En rad med reglage styr vad som ritas ovanpå. Vart och ett kommer ihåg om du lämnade det på.
+En enda rad med reglage, precis under kartkontrollerna, styr vad som ritas ovanpå. Var och en minns om du lämnade den på.
 
 | Lager | Vad det visar |
 |---|---|
@@ -64,10 +64,25 @@ En rad med reglage styr vad som ritas ovanpå. Vart och ett kommer ihåg om du l
 | **🛰 Precisionsvärme** | Hur bra GPS-/RTK-fixen är över hela tomten |
 | **📡 Länkvärme** | Hur frisk radiolänken RTK-bas ↔ klippare är på varje ställe |
 | **🌱 Fräschhet** | Varje zon färgad efter hur länge sedan den senast klipptes helt |
+| **📍 Markera vid fel** | En markör överallt där roboten stötte på en fel- eller varningskod du valt *(v1.58)* |
 
 **Precisionsvärme** och **Länkvärme** har en egen sida:
 **[RTK- och länkvärmekartor](RTK-and-Link-Heat-Maps-sv)**. **Fräschhet** beskrivs i
 **[Kalender och schemaläggning](Calendar-and-Scheduling-sv)**.
+
+### Markera vid fel — markera fel på kartan *(v1.58)*
+
+När roboten stannar på ett fel kan det svåraste vara att hitta **var** det hände. **Markera vid fel** löser det: den sätter en markör på kartan på exakt den plats där roboten rapporterade ett problem.
+
+Slå på det med reglaget **📍 Markera vid fel** och öppna sedan dess **⚙️** för att ställa in det:
+
+- Välj en **färg** för markörerna, på samma sätt som du väljer de andra kartfärgerna.
+- Lägg till de **fel- eller varningskoder** du vill se, från en rullgardinslista över de koder roboten faktiskt rapporterar — till exempel *E44 — Stötfångare blockerad*. Tryck på **＋** för att lägga till en till, på **✕** för att ta bort en. Listan är sorterad: först felkoderna (**E**), sedan varningskoderna (**W**), var och en i nummerordning, så att en kod är lätt att hitta.
+- Tryck på **Spara**.
+
+Därefter sätter varje rapport av en sådan kod en färgad markör på den platsen på kartan, alltid ovanpå de andra lagren. **Tryck på en markör** för att se koden, tiden och den exakta positionen.
+
+Har roboten ingen live-satellitposition just då — ofta precis när den stannar — använder markören sin **senast kända position** och markeras som **ungefärlig**. Varje markerat fel skrivs också till **händelseloggen** (under *Avancerade data*) med latitud och longitud, så att du kan spåra problemställena på gräsmattan. Endast fel **efter** att du slår på det visas.
 
 ### Lagret Klippt i detalj
 

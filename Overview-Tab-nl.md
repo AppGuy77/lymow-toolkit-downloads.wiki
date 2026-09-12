@@ -56,7 +56,7 @@ werd hij één keer bij het opstarten gelezen en daarna nooit meer, zodat een ma
 **(offline)** kon blijven tonen zolang de Toolkit draaide, met zijn live gegevens gewoon op het scherm. Als de toestand
 niet bevestigd kan worden, staat alleen de naam er, in plaats van een woord waar niemand achter kan staan.
 
-Een rij schakelaars bepaalt wat erbovenop wordt getekend. Elke schakelaar onthoudt of je hem aan had staan.
+Eén enkele rij schakelaars, direct onder de kaartknoppen, bepaalt wat er bovenop wordt getekend. Elke schakelaar onthoudt of je hem aan hebt gelaten.
 
 | Overlay | Wat het toont |
 |---|---|
@@ -64,10 +64,25 @@ Een rij schakelaars bepaalt wat erbovenop wordt getekend. Elke schakelaar onthou
 | **🛰 Nauwkeurigheidskaart** | Hoe goed de GPS/RTK-fix is over je hele terrein |
 | **📡 Verbindingskaart** | Hoe gezond de radioverbinding tussen RTK-basisstation en maaier op elke plek is |
 | **🌱 Versheid** | Elke zone gekleurd naar hoe lang geleden hij voor het laatst volledig is gemaaid |
+| **📍 Fouten markeren** | Een markering overal waar de maaier op een door jou gekozen fout- of waarschuwingscode stuitte *(v1.58)* |
 
 **Nauwkeurigheidskaart** en **Verbindingskaart** hebben hun eigen pagina:
 **[RTK- en verbindingskaarten](RTK-and-Link-Heat-Maps-nl)**. **Versheid** wordt uitgelegd in
 **[Kalender en planning](Calendar-and-Scheduling-nl)**.
+
+### Fouten markeren — fouten op de kaart markeren *(v1.58)*
+
+Als de maaier op een fout stilvalt, is het lastigste vaak om te vinden **waar** het gebeurde. **Fouten markeren** lost dat op: het zet een markering op de kaart op precies de plek waar de maaier een probleem meldde.
+
+Zet het aan met de schakelaar **📍 Fouten markeren** en open dan de **⚙️** om het in te stellen:
+
+- Kies een **kleur** voor de markeringen, net zoals je de andere kaartkleuren kiest.
+- Voeg de **fout- of waarschuwingscodes** toe die je wilt zien, uit een keuzemenu van de codes die de maaier echt meldt — bijvoorbeeld *E44 — Bumper geblokkeerd*. Druk op **＋** om er nog een toe te voegen, op **✕** om er een te verwijderen. De lijst is gesorteerd: eerst de foutcodes (**E**), dan de waarschuwingscodes (**W**), elk op nummer, zodat een code makkelijk te vinden is.
+- Druk op **Opslaan**.
+
+Vanaf dan verschijnt er, telkens als de maaier een van die codes meldt, een gekleurde markering op die plek op de kaart, altijd boven de andere lagen. **Tik op een markering** om de code, de tijd en de exacte positie te zien.
+
+Heeft de maaier op dat moment geen live satellietpositie — vaak net wanneer hij stopt — dan gebruikt de markering de **laatst bekende positie** en wordt hij als **bij benadering** gemarkeerd. Elke gemarkeerde fout wordt ook met breedte- en lengtegraad in het **gebeurtenislogboek** (bij *Geavanceerde gegevens*) geschreven, zodat je de probleemplekken in je gazon kunt opsporen. Alleen fouten van **na** het inschakelen worden getoond.
 
 ### De Gemaaid-overlay in detail
 

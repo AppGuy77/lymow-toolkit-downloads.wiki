@@ -33,6 +33,18 @@ Home Assistant users don't download anything by hand — the
 
 ## The story so far
 
+### v1.58.0 — Mark faults on the map
+
+The new **Plot on Error** switch — on the map, in the overlay row — marks exactly where the mower ran into a
+problem. Open its **⚙️**, pick a color and the error or warning codes you care about (for example *E44 —
+Bumper jammed*) from a drop-down of the codes the mower actually reports, sorted E codes then W codes in
+numeric order. From then on, every time the mower reports one of those codes a colored, tappable marker
+drops on the map at that spot — with the code, the time and the exact position. When the mower has no live
+satellite position (often the case the instant it stops) the marker uses its last known spot and is flagged
+approximate. Every marked fault is also written to the event log with its latitude and longitude. Only
+faults after you switch it on are shown. The map's overlay switches — Mowed, Precision heat, Link heat,
+Freshness — now also sit on one row, directly under the map controls.
+
 ### v1.57.0 — Automatic cut-angle rotation
 
 The new **Adjust cut angle offset** — on the map, next to Multi-pass — turns the cut angle by an amount you

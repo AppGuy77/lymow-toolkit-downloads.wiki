@@ -56,7 +56,7 @@ arranque e nunca mais, por isso um robô que estivesse a dormir nesse momento po
 Toolkit estivesse em funcionamento, com os seus dados em direto no ecrã. Se o estado não puder ser confirmado, o
 nome é mostrado sozinho em vez de uma palavra que não se possa garantir.
 
-Uma fila de interruptores controla o que é pintado por cima. Cada um lembra-se de se o deixou ligado.
+Uma única fila de interruptores, logo abaixo dos controlos do mapa, controla o que é desenhado por cima. Cada um lembra-se de se o deixaste ligado.
 
 | Sobreposição | O que mostra |
 |---|---|
@@ -64,10 +64,25 @@ Uma fila de interruptores controla o que é pintado por cima. Cada um lembra-se 
 | **🛰 Calor de precisão** | Quão boa é a posição de GPS/RTK em toda a sua propriedade |
 | **📡 Calor da ligação** | Quão saudável é a ligação de rádio entre a estação base RTK ↔ robô em cada ponto |
 | **🌱 Frescura** | Cada zona colorida consoante há quanto tempo foi totalmente cortada pela última vez |
+| **📍 Marcar erros** | Um marcador onde o robô encontrou um código de erro ou aviso que escolheste *(v1.58)* |
 
 **Calor de precisão** e **Calor da ligação** têm a sua própria página:
 **[Mapas de calor de RTK e da ligação](RTK-and-Link-Heat-Maps-pt)**. A **Frescura** é abordada em
 **[Calendário e agendamento](Calendar-and-Scheduling-pt)**.
+
+### Marcar erros — assinalar falhas no mapa *(v1.58)*
+
+Quando o robô para numa falha, o mais difícil pode ser encontrar **onde** aconteceu. **Marcar erros** resolve isso: coloca um marcador no mapa no ponto exato onde o robô reportou um problema.
+
+Liga-o com o interruptor **📍 Marcar erros** e depois abre o seu **⚙️** para o configurar:
+
+- Escolhe uma **cor** para os marcadores, tal como escolhes as outras cores do mapa.
+- Adiciona os **códigos de erro ou aviso** que queres ver, a partir de uma lista pendente dos códigos que o robô realmente reporta — por exemplo *E44 — Para-choques bloqueado*. Carrega em **＋** para adicionar outro, em **✕** para remover um. A lista está ordenada: primeiro os códigos de erro (**E**), depois os de aviso (**W**), cada um por ordem numérica, para encontrares um código facilmente.
+- Carrega em **Guardar**.
+
+A partir daí, sempre que o robô reportar um desses códigos surge um marcador colorido nesse ponto do mapa, sempre por cima das outras camadas. **Toca num marcador** para ver o código, a hora e a posição exata.
+
+Se o robô não tiver uma posição por satélite em direto nesse momento — muitas vezes mesmo ao parar — o marcador usa a sua **última posição conhecida** e é assinalado como **aproximado**. Cada falha marcada é também escrita no **registo de eventos** (em *Dados avançados*) com a latitude e a longitude, para localizares os pontos problemáticos do relvado. Só são mostradas as falhas ocorridas **depois** de o ligares.
 
 ### A sobreposição Cortado em detalhe
 

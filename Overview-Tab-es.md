@@ -56,7 +56,7 @@ se leía una vez al arrancar y nunca más, así que un robot que estuviera dormi
 mostrar **(sin conexión)** todo el tiempo que el Toolkit estuviera abierto, con sus datos en directo en pantalla. Si el estado
 no se puede confirmar, se muestra solo el nombre en lugar de una palabra que no se puede garantizar.
 
-Una fila de interruptores controla lo que se pinta encima. Cada uno recuerda si lo dejaste activado.
+Una sola fila de interruptores, justo debajo de los controles del mapa, controla lo que se dibuja encima. Cada uno recuerda si lo dejaste activado.
 
 | Capa | Qué muestra |
 |---|---|
@@ -64,10 +64,25 @@ Una fila de interruptores controla lo que se pinta encima. Cada uno recuerda si 
 | **🛰 Mapa de calor de precisión** | Cómo de buena es la posición GPS/RTK en cada punto de tu finca |
 | **📡 Mapa de calor del enlace** | Cómo de sano está el enlace de radio entre la base RTK y el robot en cada punto |
 | **🌱 Frescura** | Cada zona coloreada según el tiempo transcurrido desde su último corte completo |
+| **📍 Marcar errores** | Un marcador allí donde el robot encontró un código de error o advertencia que elegiste *(v1.58)* |
 
 El **Mapa de calor de precisión** y el **Mapa de calor del enlace** tienen su propia página:
 **[Mapas de calor de RTK y del enlace](RTK-and-Link-Heat-Maps-es)**. La **Frescura** se explica en
 **[Calendario y programación](Calendar-and-Scheduling-es)**.
+
+### Marcar errores — señalar fallos en el mapa *(v1.58)*
+
+Cuando el robot se detiene por un fallo, lo más difícil puede ser encontrar **dónde** ocurrió. **Marcar errores** lo resuelve: coloca un marcador en el mapa en el punto exacto donde el robot informó un problema.
+
+Actívalo con el interruptor **📍 Marcar errores** y luego abre su **⚙️** para configurarlo:
+
+- Elige un **color** para los marcadores, igual que eliges los demás colores del mapa.
+- Añade los **códigos de error o advertencia** que quieras ver, desde una lista desplegable de los códigos que el robot informa realmente — por ejemplo *E44 — Parachoques atascado*. Pulsa **＋** para añadir otro, **✕** para quitar uno. La lista está ordenada: primero los códigos de error (**E**), luego los de advertencia (**W**), cada uno en orden numérico, para encontrar un código fácilmente.
+- Pulsa **Guardar**.
+
+A partir de ahí, cada vez que el robot informe uno de esos códigos aparece un marcador de color en ese punto del mapa, siempre por encima de las demás capas. **Toca un marcador** para ver el código, la hora y la posición exacta.
+
+Si el robot no tiene una posición por satélite en directo en ese momento —a menudo justo al detenerse— el marcador usa su **última posición conocida** y se marca como **aproximado**. Cada fallo marcado también se anota en el **registro de eventos** (en *Datos avanzados*) con su latitud y longitud, para localizar los puntos problemáticos de tu césped. Solo se muestran los fallos ocurridos **después** de activarlo.
 
 ### La capa Cortado en detalle
 

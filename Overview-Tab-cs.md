@@ -56,7 +56,7 @@ se načetlo jednou při spuštění a už nikdy, takže sekačka, která v tu ch
 **(offline)** po celou dobu běhu Toolkitu, přestože měla na obrazovce živá data. Pokud stav nelze
 potvrdit, zobrazí se název samotný, a ne slovo, za kterým si nelze stát.
 
-Řada přepínačů určuje, co se navrch vykreslí. Každý si pamatuje, zda jste ho nechali zapnutý.
+Jedna řada přepínačů, hned pod ovládáním mapy, řídí, co se kreslí navrch. Každý si pamatuje, zda jsi ho nechal zapnutý.
 
 | Překryv | Co ukazuje |
 |---|---|
@@ -64,10 +64,25 @@ potvrdit, zobrazí se název samotný, a ne slovo, za kterým si nelze stát.
 | **🛰 Teplotní mapa přesnosti** | Jak dobrý je fix GPS/RTK po celém vašem pozemku |
 | **📡 Teplotní mapa spojení** | Jak zdravý je rádiový spoj mezi základnou RTK ↔ sekačkou v jednotlivých místech |
 | **🌱 Čerstvost** | Každá zóna obarvená podle toho, jak dlouho je od jejího posledního úplného posekání |
+| **📍 Vyznačit chybu** | Značka všude, kde sekačka narazila na tebou zvolený kód chyby nebo varování *(v1.58)* |
 
 **Teplotní mapa přesnosti** a **Teplotní mapa spojení** mají vlastní stránku:
 **[Teplotní mapy RTK a spojení](RTK-and-Link-Heat-Maps-cs)**. **Čerstvost** je popsána v
 **[Kalendář a plánování](Calendar-and-Scheduling-cs)**.
+
+### Vyznačit chybu — vyznačit poruchy na mapě *(v1.58)*
+
+Když se sekačka zastaví na poruše, nejtěžší může být zjistit, **kde** se to stalo. **Vyznačit chybu** to řeší: umístí značku na mapu přesně na místo, kde sekačka nahlásila problém.
+
+Zapni to přepínačem **📍 Vyznačit chybu** a pak otevři jeho **⚙️** pro nastavení:
+
+- Vyber **barvu** značek, stejně jako vybíráš ostatní barvy mapy.
+- Přidej **kódy chyb nebo varování**, které chceš vidět, z rozbalovací nabídky kódů, které sekačka skutečně hlásí — například *E44 — Zablokovaný nárazník*. Stiskni **＋** pro přidání dalšího, **✕** pro odebrání jednoho. Seznam je seřazen: nejdřív kódy chyb (**E**), pak kódy varování (**W**), každý v číselném pořadí, aby se kód snadno našel.
+- Stiskni **Uložit**.
+
+Od té chvíle každé nahlášení některého z těch kódů umístí barevnou značku na to místo na mapě, vždy nad ostatní vrstvy. **Klepni na značku**, abys viděl kód, čas a přesnou polohu.
+
+Pokud sekačka v tu chvíli nemá živou satelitní polohu — často právě při zastavení — značka použije svou **poslední známou polohu** a je označena jako **přibližná**. Každá vyznačená porucha se také zapíše do **protokolu událostí** (v *Pokročilých datech*) se zeměpisnou šířkou a délkou, abys mohl vystopovat problémová místa na trávníku. Zobrazují se jen poruchy, které nastaly **po** zapnutí.
 
 ### Překryv Posekáno podrobně
 

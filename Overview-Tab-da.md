@@ -56,7 +56,7 @@ det blev det læst én gang ved start og aldrig igen, så en plæneklipper, der 
 stå som **(offline)**, så længe Toolkittet kørte, med sine livedata på skærmen. Kan tilstanden
 ikke bekræftes, vises navnet alene i stedet for et ord, man ikke kan stå inde for.
 
-En række kontakter styrer, hvad der males ovenpå. Hver af dem husker, om du lod den være slået til.
+En enkelt række af kontakter, lige under kortknapperne, styrer hvad der tegnes ovenpå. Hver husker, om du lod den være tændt.
 
 | Overlejring | Hvad den viser |
 |---|---|
@@ -64,10 +64,25 @@ En række kontakter styrer, hvad der males ovenpå. Hver af dem husker, om du lo
 | **🛰 Præcisionsvarmekort** | Hvor godt GPS/RTK-fixet er hen over din grund |
 | **📡 Forbindelsesvarmekort** | Hvor sund radioforbindelsen mellem RTK-basen og plæneklipperen er på hvert sted |
 | **🌱 Friskhed** | Hver zone farvet efter, hvor lang tid der er gået, siden den sidst blev klippet helt |
+| **📍 Markér ved fejl** | En markør overalt hvor robotten stødte på en fejl- eller advarselskode, du valgte *(v1.58)* |
 
 **Præcisionsvarmekort** og **Forbindelsesvarmekort** har deres egen side:
 **[RTK- og forbindelsesvarmekort](RTK-and-Link-Heat-Maps-da)**. **Friskhed** er beskrevet i
 **[Kalender og tidsplaner](Calendar-and-Scheduling-da)**.
+
+### Markér ved fejl — markér fejl på kortet *(v1.58)*
+
+Når robotten stopper på en fejl, kan det sværeste være at finde **hvor** det skete. **Markér ved fejl** løser det: den sætter en markør på kortet præcis der, hvor robotten meldte et problem.
+
+Slå det til med kontakten **📍 Markér ved fejl**, og åbn så dens **⚙️** for at sætte det op:
+
+- Vælg en **farve** til markørerne, på samme måde som du vælger de andre kortfarver.
+- Tilføj de **fejl- eller advarselskoder**, du vil se, fra en rulleliste over de koder, robotten faktisk melder — for eksempel *E44 — Kofanger blokeret*. Tryk på **＋** for at tilføje endnu en, på **✕** for at fjerne en. Listen er sorteret: først fejlkoderne (**E**), så advarselskoderne (**W**), hver i numerisk rækkefølge, så en kode er nem at finde.
+- Tryk på **Gem**.
+
+Derefter sætter hver melding af en af de koder en farvet markør på det sted på kortet, altid oven på de andre lag. **Tryk på en markør** for at se koden, tidspunktet og den nøjagtige position.
+
+Har robotten ingen live-satellitposition i det øjeblik — ofte lige da den stopper — bruger markøren sin **sidst kendte position** og markeres som **omtrentlig**. Hver markeret fejl skrives også til **hændelsesloggen** (under *Avancerede data*) med bredde- og længdegrad, så du kan opspore problemstederne i din have. Kun fejl **efter** du slår det til, vises.
 
 ### Overlejringen Klippet i detaljer
 
