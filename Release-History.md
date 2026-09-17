@@ -33,6 +33,15 @@ Home Assistant users don't download anything by hand — the
 
 ## The story so far
 
+### v1.58.3 — − and + buttons on every slider
+
+Every slider in the Toolkit — cut height, speeds, spacing, thresholds, on every page and in every pop-up —
+now has a **−** button on its left and a **+** button on its right. Tap either one to step the value by a
+single notch, or press and hold to run it up or down, so you can dial in the exact value without fighting to
+land it by dragging. On a phone the −, the slider, the + and the value all stay on one line. The cross-cut
+paint color and its transparency slider now appear only once you turn on a cross-cut pass, and the
+transparency slider is clearly labeled **Paint opacity** with a live percentage.
+
 ### v1.58.0 — Mark faults on the map
 
 The new **Plot on Error** switch — on the map, in the overlay row — marks exactly where the mower ran into a
