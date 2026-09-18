@@ -33,6 +33,14 @@ Home Assistant users don't download anything by hand — the
 
 ## The story so far
 
+### v1.59.3 — Your away address can no longer change with how you sign in
+
+Lymow's cloud treats email+password, Google and Apple sign-ins to the same account as separate identities,
+and the link service issued each its own mower-xxxx address. v1.59.2 could switch a Toolkit to the duplicate
+address of a second identity. The link service now recognizes the account by its verified email and always
+returns the account's original address; the Toolkit refuses any other change, and one that was switched
+returns to the original on its next start. Please update.
+
 ### v1.59.2 — Away access heals a dropped key on its own
 
 The relay now lets a key hold only the address it is registered for, so a Toolkit whose own key has dropped
