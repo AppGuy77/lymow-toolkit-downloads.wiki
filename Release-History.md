@@ -39,7 +39,7 @@ Lymow's cloud treats email+password, Google and Apple sign-ins to the same accou
 and the link service issued each its own mower-xxxx address. v1.59.2 could switch a Toolkit to the duplicate
 address of a second identity. The link service now recognizes the account by its verified email and always
 returns the account's original address; the Toolkit refuses any other change, and one that was switched
-returns to the original on its next start. Please update.
+returns to the original on its next start. One limit: Apple's Hide My Email hides the email, so a brand-new install signed in that way receives its own address; sign in the first time with the method you used before, and any method works from then on. Please update.
 
 ### v1.59.2 — Away access heals a dropped key on its own
 
