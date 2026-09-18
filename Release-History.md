@@ -33,6 +33,16 @@ Home Assistant users don't download anything by hand — the
 
 ## The story so far
 
+### v1.59.0 — Sign in with Apple
+
+The sign-in screen has a new **Sign in with Apple** button next to Sign in with Google, for everyone whose
+Lymow app account is an Apple Account. It works everywhere Google sign-in works — Windows, macOS, Linux,
+Docker and the Home Assistant add-on, and from a phone or another computer — and finishes on its own. Apple
+asks for your Apple Account email and password, then the 6-digit code it shows on your iPhone, iPad or Mac;
+at the computer that runs the toolkit Apple's own **Sign in with iPhone** option is offered too. Like Google
+accounts, Apple accounts ask again about once a month. Pressing **✕ Cancel sign-in** on the in-dashboard
+sign-in window should now close it for good instead of it reopening a moment later.
+
 ### v1.58.3 — − and + buttons on every slider
 
 Every slider in the Toolkit — cut height, speeds, spacing, thresholds, on every page and in every pop-up —
