@@ -33,6 +33,14 @@ Home Assistant users don't download anything by hand — the
 
 ## The story so far
 
+### v1.59.2 — Away access heals a dropped key on its own
+
+The relay now lets a key hold only the address it is registered for, so a Toolkit whose own key has dropped
+off its address is refused with the same message as a genuine second device: **Address in use by another
+Toolkit on this account**. The Toolkit now registers its key again at once on that refusal, and then at
+most every 15 minutes while it lasts, so the away link should come back by itself within seconds instead of
+needing a sign-out and sign-in. A real second device on the account is unaffected.
+
 ### v1.59.1 — The Away access mark stops flickering
 
 The mark beside the **Away access** switch should no longer alternate between ⌛ Starting and ❌ Service not
