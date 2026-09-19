@@ -33,6 +33,19 @@ Home Assistant users don't download anything by hand — the
 
 ## The story so far
 
+### v1.59.5 — The Street map background works again; the phone banner is gone
+
+OpenStreetMap's volunteer-run tile servers now refuse apps like the Toolkit, so with **Satellite** off the map
+showed an "Access blocked" tile instead of your streets. The Street map is now drawn from Esri's World Street
+Map, updated monthly, with road names and building outlines sharp at lawn zoom. The hybrid view with Satellite
+on is unchanged. The street map needs a browser with WebGL; if a browser has none, the map says so and shows
+your zones on a plain background. The imagery alignment saved for the old street map is kept but not applied to
+the new one — unlock, drag and lock once more if it needs nudging.
+
+The bar at the bottom of the screen on phones that offered to add the Toolkit to your home screen is gone: the
+floating buttons already give one-tap access, and on iPhone the bar could only show instructions. The phone QR
+window still has the **Add to Home Screen** button.
+
 ### v1.59.4 — "Address in use by another Toolkit" with only one Toolkit is fixed
 
 After an update, the away link opened by the previous version could stay running on the computer and keep
