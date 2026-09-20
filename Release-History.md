@@ -33,6 +33,26 @@ Home Assistant users don't download anything by hand — the
 
 ## The story so far
 
+### v1.60.0 — Lights you can trust, a night light that lives on the mower, and an RTK base per map
+
+The light button — on the camera and now next to the mower's status on the Overview — shows what the mower
+itself reports. A tap is held until the mower's own later report agrees; if the mower drops the command the
+Toolkit re-sends it, up to three times, before showing the mower's state and saying so in the event log. Quick
+taps end where the last tap left it. The mower lights itself on every trip back to the dock, and the Toolkit
+no longer turns that off. While the mower is charging on the dock it keeps its light off, so a tap then answers
+"Lights stay off during charging" instead of flashing the lamp. After a tap the light should no longer flicker on
+and off.
+
+**Drive at night with lights** is now the mower's own Headlight Mode, written to the mower and read back, so it
+runs with the Toolkit closed. A new **Sunset to sunrise** mode computes the window every day from the mower's
+position, with a margin for dusk and dawn. Fixed times are converted from your time zone to the mower's UTC
+clock on the day they are written, so daylight-saving changes are followed.
+
+Every saved map records the RTK base it was made with. Restoring a map made with a different base — by you,
+or by a multi-map run at each map switch — binds the mower to that base, waits for the mower to confirm it, then
+waits for the RTK link before mowing. A property with several bases can be mowed in one run. WiFi and 4G share
+one status card.
+
 ### v1.59.5 — The Street map background works again; the phone banner is gone
 
 OpenStreetMap's volunteer-run tile servers now refuse apps like the Toolkit, so with **Satellite** off the map
