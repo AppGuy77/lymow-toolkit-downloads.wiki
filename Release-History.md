@@ -33,6 +33,17 @@ Home Assistant users don't download anything by hand — the
 
 ## The story so far
 
+### v1.60.1 — "Send to" phones stay selected; zone notifications follow the mow
+
+In **Settings → Home Assistant → Phone notifications**, a phone you tick now stays ticked after Save and after Send test. A Save made before the Toolkit has read the
+phone list keeps your selection instead of resetting it to every phone, and the Toolkit reads the phone list
+as soon as notifications start, so the list is there after a restart.
+
+With overlapping zones, "Reached … and started mowing" is now sent only for a zone the mow selected, when the
+mower reaches it — not for the zones it drives through on the way, and not again on every turn into the
+overlap. The Home Assistant Current zone sensor should no longer flip between overlapping zones while mowing,
+and progress milestones are no longer reset by those flips.
+
 ### v1.60.0 — Lights you can trust, a night light that lives on the mower, and an RTK base per map
 
 The light button — on the camera and now next to the mower's status on the Overview — shows what the mower
