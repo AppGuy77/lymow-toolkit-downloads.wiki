@@ -30,9 +30,7 @@ zone being mowed — the zone the running mow selected and has not finished — 
 happens to contain the mower. **In dock channel** turning on is a clean garage-door trigger, far better
 than guessing from status alone.
 
-Turning **control** on (off by default) adds: Dock, Dock & cancel task, Cancel task, Clear error,
-Self-check, a WiFi/4G switch, a Lights switch, a Cut height control and drive
-buttons. **Factory reset is never exposed.**
+Turning **control** on adds the mower entity (start, pause, dock), Dock, Dock & cancel task, Cancel task, Clear error, Self-check, a WiFi/4G switch and a Lights switch, so your automations and the notification buttons can act on the mower. Remote driving is not a Home Assistant entity: it is the Toolkit's own remote view on the dashboard. **Factory reset is never exposed.**
 
 > From v1.50.2 there is no separate camera entity or Camera switch — the live camera lives in the
 > dashboard's remote-control card (the Toolkit's own Remote tab, embedded below). If you had the old
@@ -81,99 +79,48 @@ Notifications do not depend on the event log: they are sent even with Log events
 
 ---
 
-## You need an MQTT broker
+## Switching it on
 
-Home Assistant talks to devices like this over MQTT, so you need a broker. The usual choice is the
-**Mosquitto broker** app, installed from the Home Assistant store the same way as any other app.
+**Settings → Home Assistant** has two containers, each with its own switch. **Phone notifications** is on top and
+needs nothing else. **Home Assistant & automations** is below it: one switch, **Enable Home Assistant & automations**.
 
-> ### On the Home Assistant add-on it sets itself up
-> Install the Mosquitto broker app and start it. That is the one thing you do. The Toolkit add-on takes the
-> broker's login from Home Assistant's Supervisor by itself, switches **Publish to Home Assistant** on, adds the
-> MQTT integration, the Lawn area and the dashboard once a mower is live, and says what it is waiting for in the
-> panel until then. No address, no password, no access token.
->
-> **The off switch:** turn **Publish to Home Assistant** off and it stays off — for example if you use the
-> Lymow-HA integration or your own MQTT setup. Tick it again to let the add-on configure itself once more.
+Home Assistant talks to devices like this over MQTT, so it needs a broker: the **Mosquitto broker** add-on.
 
-## Setting it up
+- **On the Home Assistant add-on:** if Mosquitto is not installed yet, an **Install Mosquitto** button sits above the
+  switch and opens the add-on's page in a new window; the switch stays greyed until Mosquitto is running, then comes
+  alive by itself with no refresh. Once it is on, the add-on takes the broker login from Home Assistant's Supervisor,
+  adds the MQTT integration, the Lawn area and the dashboard by itself. No address, no password, no access token.
+- **On Windows, Docker, Linux or macOS:** open **Home Assistant address & access token** above the switch and enter
+  them first (the token comes from your Home Assistant profile → Security → Long-lived access tokens). The switch
+  then sets everything up, installing and starting Mosquitto through that token when your Home Assistant has add-ons.
 
-**Settings → Home Assistant → Entities & dashboard** in the Toolkit (the second container; phone notifications are
-the first and are separate).
+**Before it switches on** the Toolkit looks for anything that could clash and asks you to confirm: the Lymow-HA
+integration (it and the Toolkit share the one Lymow cloud connection and kick each other off), automations that
+already reference Lymow, an MQTT integration pointed at another broker — and a previous Toolkit install, whose mower
+devices, dashboards and Lawn area are reused in place and whose old broker logins are removed.
 
-1. Turn on **Publish to Home Assistant**.
-2. Fill in your broker's address, port, username and password.
-3. Optionally tick **Allow Home Assistant to control the mower**. Leave it off if you only want
-   readings — with it off, the buttons and switches are not published at all.
-4. Press **Save**.
-
-That alone gets you the device and its entities: Home Assistant discovers them by itself, and
-there is no YAML to write.
-
-### Let the Toolkit do the rest
-
-At the top of the same panel is **Setup Home Assistant**. Paste an access token, press the button,
-and it will:
-
-- **install and start the Mosquitto broker** and create its login — you do not need step "You need
-  an MQTT broker" above at all
-- add the **MQTT integration** to Home Assistant
-- file the mower under a **Lawn** area
-- build the mower a **dashboard**
-
-It **checks what you already have first** and lists it, then does only what is missing — so pressing
-it again on a working install takes seconds. Each step shows the **time remaining**, and the work
-runs on the Toolkit itself: you can leave the page, switch tabs or reload and it carries on. On a
-Raspberry Pi the first run takes a few minutes, nearly all of it installing the broker.
-
-**Getting a token:** in Home Assistant, click your user name at the bottom of the sidebar, open
-the **Security** tab, scroll to **Long-lived access tokens**, and click **Create Token**. Copy it
-and paste it into the Toolkit. It is stored on your machine only.
-
-**The address** may be left blank — it uses `homeassistant.local` on port `8123`. Type an IP address instead if
-that name doesn't resolve on your network. You do not need to work out whether it uses HTTPS —
-the Toolkit tries both and keeps whichever answers.
-
-Press the button again whenever you like. It **updates** what is already there rather than making
-copies, so it is safe to re-run after an upgrade — and if you have several mowers, each one gets
-its own dashboard, named after the mower.
-
----
+**It repairs itself.** At every start, once a mower is live, the Toolkit checks that Home Assistant answers, that the
+broker accepts the saved login and that the mower's entities are present, and runs the setup again by itself if
+anything is off. The one thing it cannot mend is a token Home Assistant rejects: the panel says so and asks for a new
+one. You never clear data and start over.
 
 ## The dashboard it builds
 
-Sensors, controls, and — at the top — the Toolkit's **Remote tab itself**: the live camera with
-the joystick on top of it, the telemetry that matters while you drive, the lights, and the same
-cut height and blade controls you get in the Toolkit. Dock and Cancel work while you are driving,
-and **Stop** steps out of remote control rather than leaving the mower in it.
+One dashboard per mower, named after the mower: a glance line with battery, status and errors, and below it the
+Toolkit's own **remote view** — the live camera and the joystick — embedded from the Toolkit. Nothing else: remote
+driving is not done through Home Assistant entities, and there are no drive buttons, no "Where it is" and no
+"Controls" cards. Every entity is still on the mower's device page and in Overview for your automations.
 
-> ### ⚠️ Blades and the camera
-> As in the Toolkit, remote driving is only unlocked while the live camera picture is arriving,
-> and the blades stop by themselves if it stops. See
-> **[Safety and Disclaimer](Safety-and-Disclaimer)**.
+On Windows, Docker, Linux and macOS the dashboard is in Home Assistant's sidebar with the robot icon. On the add-on
+the sidebar entry is the Toolkit itself, so the dashboard is reached from Overview or by its address.
 
-### If you reach Home Assistant over HTTPS
+## Switching it off
 
-A browser will not show an `http` page inside an `https` one — there's no way around that, and no
-setting that changes it. So when your Home Assistant is published over `https` (a DDNS name, a
-reverse proxy, Nabu Casa), the remote-control card uses your **away-from-home link**, which is
-`https`. The Toolkit works this out for itself by asking Home Assistant how it is reached.
-
-If **Away access** is switched off there is no `https` address to use, so the card is left out
-and the setup report tells you why. Everything else — sensors, buttons, cut height —
-carries on working. Turn Away access back on and the card returns by itself.
-
----
-
-## Starting over — Clear Data
-
-Beside Setup is **Clear Data**. It removes everything the Toolkit put into Home Assistant — the MQTT
-integration, this mower's dashboard (and its old camera entity, if you still have one), the Lawn area, the login it created and the
-Mosquitto add-on — then clears the broker settings, address and token saved on your machine. It asks
-first and lists exactly what it will remove.
-
-Your mower, its maps and its history are never touched, and nothing else in Home Assistant is
-touched. Connect the mower before using it if you want the dashboard removed too — those
-are named after a specific mower, so it can only find them when one is connected.
+Turn **Enable Home Assistant & automations** off. Publishing stops and a list lets you choose what to remove: the
+mower devices and their entities, and the dashboards and the Lawn area (both ticked by default). The MQTT integration,
+its login and the Mosquitto broker are offered only when nothing else in Home Assistant uses MQTT, and are unticked
+by default — someone else's Zigbee bridge or sensors never go with the Toolkit. Your settings and token are kept, so
+switching on again is one click. Off stays off, on the add-on too.
 
 ## Trouble?
 
