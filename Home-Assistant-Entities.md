@@ -40,30 +40,42 @@ buttons. **Factory reset is never exposed.**
 
 ## Phone notifications
 
-With **Publish to Home Assistant** on, the Toolkit pushes every move the mower makes to the Home Assistant app on your
-phone: started mowing, reached a zone the mow selected and started mowing it (zones driven through on the way are not announced), zone finished, progress milestones, mow finished with the
-totals, heading back to the dock, back on the dock, fully charged, paused, errors with the fault name, stuck, lifted,
-offline — plus what the Toolkit itself did (a scheduled start, auto-resume, an RTK or link-guard pause, a low-battery
-dock, a safety stop). Every message names the mower, so a fleet reads "Johnny 5: back on the dock, charging (62%)".
+**Settings → Home Assistant → Phone notifications** — its own container with its own switch (v1.60.2). It does
+**not** need Publish to Home Assistant, a broker or any setup: the pushes go through Home Assistant itself, to
+every phone that has the Home Assistant Companion app. On the add-on there is nothing to set up at all; on Windows,
+Docker or Linux it uses the Home Assistant address and access token from the Entities & dashboard container below.
 
-They go through Home Assistant itself, to every phone that has the Home Assistant Companion app (on the add-on, no
-access token is needed). **Settings → Home Assistant → Phone notifications** lets you pick the phones, switch the four
-event groups on or off, set the progress milestones and the fully-charged level, and **Send a test notification** to see
-exactly what Home Assistant answered.
+The messages are short on purpose — the phone shows the mower's name as the title, the body says what it is doing:
 
-**Every notification has its own switch** (v1.56.2). **Choose notifications…** opens the full list of the 66 messages the
-Toolkit can push — one row per message, not just the four groups — each with an on/off switch, the exact text the phone
-will show, and a **Test** button that sends that one message to your phones now. All on / All off per group, Defaults, and
-a search box; the count beside the button shows how many are on. It is one list for the whole account, saved on the
-Toolkit, so every browser sees the same. A message is pushed only when Push notifications is on, its group is on and its
-own switch is on; the event entity still fires for every event. The messages, their action buttons and the example texts
-arrive in the language set in Settings. **Pause, Resume, Dock, Cancel task and Clear error** buttons ride on the
-notification and use the same command path as the dashboard's buttons, so they need **Allow Home Assistant to control
-the mower**. Each event also fires a Home Assistant **event entity** per mower, for your own automations and speaker
-announcements.
+| Mowing | Docking & charging | Problems | Toolkit actions |
+|---|---|---|---|
+| Job started (with the schedule's name) | Docking (41%) | Error: Blade motor stalled | Schedule Weekdays failed: … |
+| Resuming job: Back Lawn | Docking to recharge (18%) | EMERGENCY STOP | Toolkit updated to 1.60.2 |
+| Back Lawn done | Docked, charging (41%) | Error cleared | Toolkit update failed |
+| Job complete: 3 zones, 412 m², 58 min (41%) | Fully charged | Stuck in Back Lawn | Needs you: auto-resume gave up |
+| Paused in Back Lawn / Paused: RTK low | Stopped in the yard | Lifted | PAUSE NOT CONFIRMED, still Mowing |
+| | Rain, docking | Offline / Back online | Safety guard RTK precision failed |
+| | | Geo-fence lock | Docking, battery 15% |
+| | | Charging fault | Safety stop: … |
+| | | Mower message #14 | Pass 1 of 2 done / Multi-pass stopped: … |
+| | | | Sign in to Lymow again |
 
-The mower's own messages are pushed too — rain detected, charging abnormal, geo-fence lock, new firmware, its own
-scheduled start, docked due to an error — each with its own row in the list, in the group it belongs to.
+Cause and effect are one push: when the Toolkit pauses the mower for RTK precision or a lost base link, the Paused
+line carries the reason and the mower's own Paused a moment later is not repeated; a resume the Toolkit made rides
+in the Resuming job line ("Resuming job: Back Lawn, RTK back"). **Resuming job** names the first zone of the job the
+mower has not finished — where it is heading, even when it sets off from the dock. A mid-job recharge break is two
+pushes, "Docking to recharge" and "Resuming job"; Docked and Fully charged are not repeated for it. When every zone of
+the job is done, the drive back is "Job complete" with the totals. "Error" waits ten seconds for the fault's name.
+
+**Every notification has its own switch.** **Choose notifications…** opens the full list of the 31 messages — one row
+per message, each with an on/off switch, the exact text the phone will show, and a **Test** button that sends that one
+message to your phones now. All on / All off per group, Defaults, and a search box; the count beside the button shows
+how many are on. It is one list for the whole account, saved on the Toolkit, so every browser sees the same. A message
+is pushed only when Push notifications is on, its group is on and its own switch is on; the event entity still fires
+for every event. The messages and their buttons arrive in the language set in Settings. **Pause, Resume, Dock, Cancel
+task and Clear error** buttons ride on the notification and use the same command path as the dashboard's buttons, so
+they need **Allow Home Assistant to control the mower**. Each event also fires a Home Assistant **event entity** per
+mower, for your own automations and speaker announcements.
 
 Notifications do not depend on the event log: they are sent even with Log events switched off.
 
@@ -73,13 +85,20 @@ Notifications do not depend on the event log: they are sent even with Log events
 
 Home Assistant talks to devices like this over MQTT, so you need a broker. The usual choice is the
 **Mosquitto broker** app, installed from the Home Assistant store the same way as any other app.
-Note the username and password you give it.
 
----
+> ### On the Home Assistant add-on it sets itself up
+> Install the Mosquitto broker app and start it. That is the one thing you do. The Toolkit add-on takes the
+> broker's login from Home Assistant's Supervisor by itself, switches **Publish to Home Assistant** on, adds the
+> MQTT integration, the Lawn area and the dashboard once a mower is live, and says what it is waiting for in the
+> panel until then. No address, no password, no access token.
+>
+> **The off switch:** turn **Publish to Home Assistant** off and it stays off — for example if you use the
+> Lymow-HA integration or your own MQTT setup. Tick it again to let the add-on configure itself once more.
 
 ## Setting it up
 
-**Settings → Home Assistant** in the Toolkit.
+**Settings → Home Assistant → Entities & dashboard** in the Toolkit (the second container; phone notifications are
+the first and are separate).
 
 1. Turn on **Publish to Home Assistant**.
 2. Fill in your broker's address, port, username and password.
