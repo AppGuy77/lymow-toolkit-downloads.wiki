@@ -18,6 +18,8 @@ iPhone var lūgt vienu pieskārienu). Ja tālrunis izlec no pilnekrāna — tast
 nejaušs pavilkums — centrēta **⛶** poga uz attēla aizved jūs tieši atpakaļ. Nospiežot
 **✕ Iziet**, tas paliek ārā, līdz atkal pagriežat tālruni vai pats uzsitat **⛶**.
 
+**Tālrunī pieskarieties attēlam, lai sāktu kameru** *(v2.7.1)*. Tā vietā, lai ritinātu līdz pogai, pieskarieties kameras laukumam — tajā ir rakstīts **Pieskarieties, lai sāktu kameru** — un tā pati sākas un pāriet pilnekrānā ainavas režīmā. Kursorsvira vienmēr atrodas virs visa pārējā. Pozīcijas **minikarte ir pielāgota jūsu ekrāna izmēram**, aizveras ar pieskārienu un atkal atveras no **kartes** pogas stūrī, tāpēc tā nekad neaizsedz kursorsviru vai asmeņu pogas.
+
 **Braukšanas ātrums** ir regulējams turpat cilnē “Tālvadība”.
 
 > **Piezīme par “moving speed” (braukšanas ātrumu):** pļāvēja *pļaušanas* ātrums tiek iestatīts pļaušanas sākumā, nevis
@@ -33,7 +35,7 @@ Kamera straumē neatkarīgi no tā, vai pļāvējs ir jūsu mājas **Wi-Fi** tī
 - Tas **vispirms izmanto Wi-Fi** (bez mobilajiem datiem) un pats pārslēdzas uz 4G, atgriežoties
   Wi-Fi tajā brīdī, kad pļāvējs tur atkal ir sasniedzams.
 - Statuss **vienmēr pasaka, kurā no tiem esat**, tāpēc jūs zināt, kad tērējat
-  mobilos datus.
+  mobilos datus. Tālrunī tas ir īss — **🛜** Wi-Fi tīklam, **4G** mobilajam tīklam — nevis gara rinda, kas agrāk aizskrēja pāri ekrāna malai *(v2.7.1)*.
 - **Ārpus mājām vai tad, kad tiešais savienojums neizveidojas, attēls nāk “caur Toolkit”** (v2.1.8): Toolkit
   paņem pļāvēja kameras attēlu jūsu mājas tīklā un pārraida to jums pa savu pieteikto savienojumu — caur
   attālo saiti, Home Assistant un Nabu Casa. Drošās lapas to atkodē programmatūriski, iPhone to atskaņo kā
@@ -123,9 +125,7 @@ darbojas manuāli, Toolkit **tos aptur**, nevis rāda jums nezināmu vērtību.
 
 Braukšana ar roku vairs nenozīmē attēla pamešanu. Šīs cilnes pilnekrāna skatā jums ir pieejami:
 
-- **Asmeņu ātruma pogas** pa labi, blakus kursorsvirai — Eco, Std, Jaud., Turbo un **Izslēgts**.
-  Ja asmeņi jau griežas, uzsitot ātrumu, tas mainās uzreiz. Ja tie ir izslēgti,
-  uzsitot vienu, tas **tos iedarbina**, tāpēc tas vispirms jautā un joprojām prasa tiešraides kameru.
+- **Asmeņu ātruma pogas** — Eco, Std, Jaud., Turbo un **Izslēgts**. Sākot ar **v2.7.1** tās ir cieša rinda, **centrēta tieši zem statusa joslas**, tāpēc tās vairs neaizsedz kartes pogu stūrī. Ja asmeņi jau griežas, uzsitot ātrumu, tas mainās uzreiz. Ja tie ir izslēgti, uzsitot vienu, tas **tos iedarbina**, tāpēc tas vispirms jautā un joprojām prasa tiešraides kameru.
 - **Braukšanas ātrums** un **pļaušanas augstums** gar apakšu. Braukšanas ātrums stājas spēkā uzreiz (nekas netiek
   nosūtīts pļāvējam, kamēr jūs patiešām nestūrējat); pļaušanas augstums tiek nosūtīts, kad atlaižat slīdni.
 - **Uzdevumu pogas** — **Turpināt / Pauze**, **Uz staciju** un **Atcelt uzdevumu** — lai jūs varētu apturēt pļāvēju, nosūtīt to uz staciju vai turpināt tā darbu, neatstājot video. Ja pļāvējs ir apstājies kļūmes dēļ, baneris pasaka, kāpēc, un poga “Uz staciju” kļūst par **⚠ Notīrīt kļūmi**. Šīs pašas pogas ir arī Pārskata lapas uznirstošajā kamerā, kas vairs nav tikai skatīšanai.
@@ -145,10 +145,9 @@ kursorsvira paliek aktīva, tāpēc, to pakustinot, jūs uzreiz atgriežaties at
 Pēc dažām sekundēm bez pieskāriena kartes slēdži un braukšanas/mehānisma josla **pakāpeniski nozūd**, tāpēc jūs redzat
 tikai kameru. **Kursorsviras lietošana tos uzreiz notīra** — tieši tad jums visvairāk vajag
 redzēt, kurp braucat. Pieskāriens attēlam tos uzreiz atved atpakaļ, un **Rādīt vadīklas pastāvīgi**
-(ar kartes slēdžiem) izslēdz nozušanu pavisam.
+(ar kartes slēdžiem) izslēdz nozušanu pavisam. Sākot ar **v2.7.1** **asmeņu ātruma rinda nozūd kopā ar tām**, kamēr braucat, un atgriežas ar pieskārienu, tāpēc tā nekad neatrodas virs kartes pogas.
 
-**Asmeņu pogas, Iziet un tiešā statusa rinda nekad nenozūd.** Apturēšanas vadīkla uz mašīnas ar
-griežošiem asmeņiem paliek tur, kur to varat aizsniegt.
+**Iziet un tiešā statusa rinda nekad nenozūd**, un **kursorsvira paliek virs visa.** Asmeņi joprojām griežas tikai tad, kamēr pienāk tiešraides kameras attēls (to nodrošina pats Toolkit, nevis pārlūkprogramma), tāpēc attēla pamešana nekad nenozīmē, ka asmeņi paliek griežamies bez uzraudzības.
 
 Ja video neaizpilda ekrānu, kartes slēdži sēž melnajā joslā tam blakus, nevis
 virs zāles, un braukšanas/mehānisma josla sēž pašā apakšējā malā, kur pļāvēja paša mehānisms

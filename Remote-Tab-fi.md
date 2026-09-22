@@ -18,6 +18,8 @@ iPhone saattaa pyytää yhtä napautusta). Jos puhelin poistuu koko näytön til
 vahinkopyyhkäisy — kuvan keskellä oleva **⛶**-painike palauttaa sinut suoraan takaisin. **✕ Poistu**
 -painikkeen painaminen pitää sinut poissa, kunnes käännät puhelimen uudelleen tai napautat itse **⛶**.
 
+**Käynnistä kamera puhelimessa koskettamalla kuvaa** *(v2.7.1)*. Sen sijaan, että vierittäisit painikkeen luo, napauta kamera-aluetta — siinä lukee **käynnistä kamera napauttamalla** — ja se käynnistyy ja siirtyy itse koko näyttöön vaaka-asennossa. Ohjaussauva on aina kaiken muun päällä. Sijainnin **pienoiskartta on mitoitettu näyttösi mukaan**, sulkeutuu napautuksella ja avautuu uudelleen kulmassa olevasta **kartta**-painikkeesta, joten se ei koskaan peitä ohjaussauvaa tai teräpainikkeita.
+
 **Ajonopeutta** voi säätää suoraan Kauko-ohjaus-välilehdellä.
 
 > **Huomio ”liikkumisnopeudesta”:** leikkurin *leikkuunopeus* asetetaan leikkuun alussa, ei
@@ -32,7 +34,7 @@ Kamera lähettää kuvaa riippumatta siitä, onko leikkuri kotisi **WiFi**-verko
 
 - Se **käyttää ensin WiFiä** (ei mobiilidataa) ja siirtyy itse 4G:hen, palaten WiFiin heti kun
   leikkuri on taas sen kautta tavoitettavissa.
-- Tila **kertoo aina, kumpaa käytät**, joten tiedät, milloin kulutat mobiilidataa.
+- Tila **kertoo aina, kumpaa käytät**, joten tiedät, milloin kulutat mobiilidataa. Puhelimessa se on lyhyt — **🛜** Wi-Fi, **4G** mobiiliverkko — sen sijaan, että se olisi pitkä rivi, joka ennen valui näytön reunan yli *(v2.7.1)*.
 - **Kodin ulkopuolella tai kun suora yhteys ei muodostu, kuva tulee ”Toolkitin kautta”** (v2.1.8):
   Toolkit hakee leikkurin kameran kuvan kotiverkkosi kautta ja välittää sen sinulle omalla sisäänkirjautuneella
   yhteydellään — etälinkin, Home Assistantin ja Nabu Casan kautta. Suojatut sivut purkavat sen ohjelmallisesti,
@@ -121,9 +123,7 @@ manuaalisesti, Toolkit **pysäyttää ne** sen sijaan, että näyttäisi tuntema
 
 Käsin ajaminen ei enää tarkoita kuvasta poistumista. Tämän välilehden koko näytön näkymässä saat:
 
-- **Terien nopeuspainikkeet** oikeassa reunassa, ohjaussauvan vieressä — Eco, Vakio, Teho, Turbo ja **Pois**.
-  Jos terät jo pyörivät, nopeuden napauttaminen vaihtaa sen heti. Jos ne ovat pois päältä,
-  napautus **käynnistää ne**, joten se kysyy ensin ja vaatii yhä livekameran.
+- **Terien nopeuspainikkeet** — Eco, Vakio, Teho, Turbo ja **Pois**. Versiosta **v2.7.1** alkaen ne muodostavat tiiviin rivin **keskitettynä heti tilapalkin alle**, joten ne eivät enää peitä kulmassa olevaa kartta-painiketta. Jos terät jo pyörivät, nopeuden napauttaminen vaihtaa sen heti. Jos ne ovat pois päältä, napautus **käynnistää ne**, joten se kysyy ensin ja vaatii yhä livekameran.
 - **Ajonopeus** ja **leikkuukorkeus** alareunassa. Ajonopeus tulee voimaan heti (mitään ei
   lähetetä leikkurille ennen kuin oikeasti ohjaat); leikkuukorkeus lähetetään, kun päästät liukusäätimestä irti.
 - **Tehtäväpainikkeet** — **Jatka / Keskeytä**, **Latausasemalle** ja **Peruuta tehtävä** — joten voit pysäyttää, lähettää
@@ -146,13 +146,9 @@ ohjaussauva pysyy aktiivisena, joten sen liikuttaminen tuo sinut suoraan takaisi
 
 ### Säätimien saaminen pois tieltä *(v1.49)*
 
-Muutaman kosketuksettoman sekunnin jälkeen karttavalitsimet ja Aja/Leikkuuyksikkö-palkki **häivytetään**, joten näet
-vain kameran. **Ohjaussauvan käyttö tyhjentää ne heti** — juuri silloin sinun on tärkeintä nähdä, minne olet
-menossa. Kuvan napautus tuo ne heti takaisin, ja **Pidä säätimet näkyvissä**
-(karttavalitsimien kanssa) poistaa häivytyksen pysyvästi.
+Muutaman kosketuksettoman sekunnin jälkeen karttavalitsimet ja Aja/Leikkuuyksikkö-palkki **häivytetään**, joten näet vain kameran. **Ohjaussauvan käyttö tyhjentää ne heti** — juuri silloin sinun on tärkeintä nähdä, minne olet menossa. Kuvan napautus tuo ne heti takaisin, ja **Pidä säätimet näkyvissä** (karttavalitsimien kanssa) poistaa häivytyksen pysyvästi. Versiosta **v2.7.1** alkaen **terien nopeusrivi häviää niiden mukana** ajaessasi ja palaa kosketuksella, joten se ei koskaan istu kartta-painikkeen päällä.
 
-**Teräpainikkeet, Poistu ja reaaliaikainen tilarivi eivät koskaan häivy.** Pysäytyssäädin pyörivillä
-terillä varustetussa koneessa pysyy siellä, mistä yletät siihen.
+**Poistu ja reaaliaikainen tilarivi eivät koskaan häivy**, ja **ohjaussauva pysyy kaiken päällä.** Terät pyörivät yhä vain, kun livekameran kuvaa saapuu (tätä valvoo Toolkit itse, ei selain), joten kuvasta luopuminen ei koskaan jätä teriä pyörimään valvomatta.
 
 Kun video ei täytä koko näyttöä, karttavalitsimet sijaitsevat sen vieressä olevassa mustassa palkissa nurmen
 päällä olemisen sijaan, ja Aja/Leikkuuyksikkö-palkki on aivan alareunassa, missä leikkurin oma leikkuuyksikkö jo

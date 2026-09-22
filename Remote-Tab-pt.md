@@ -18,6 +18,12 @@ desaparecem; o iPhone pode pedir um toque). Se o telemóvel sair do ecrã inteir
 deslize acidental — um botão **⛶** centrado na imagem leva-o diretamente de volta. Premir
 **✕ Sair** mantém-no fora até voltar a rodar o telemóvel ou tocar em **⛶** você mesmo.
 
+**Num telemóvel, toque na imagem para iniciar a câmara** *(v2.7.1)*. Em vez de percorrer até um botão,
+toque na zona da câmara — diz **toque para iniciar a câmara** — e ela arranca e passa a ecrã inteiro na
+horizontal sozinha. O joystick fica sempre por cima de tudo o resto. O minimapa de posição **é
+dimensionado ao seu ecrã**, fecha-se com um toque e reabre a partir do botão **mapa** no canto, por isso
+nunca tapa o joystick nem os botões das lâminas.
+
 **Velocidade de condução** — ajusta-se ali mesmo, no separador Comando.
 
 > **Nota sobre a «velocidade de deslocação»:** a velocidade de *corte* do robô é definida no início de um corte, não
@@ -32,8 +38,9 @@ A câmara transmite quer o robô esteja no **Wi-Fi** de sua casa quer esteja lá
 
 - **Usa primeiro o Wi-Fi** (sem dados móveis) e passa sozinha para 4G, voltando ao
   Wi-Fi assim que o robô volta a estar acessível por essa via.
-- O estado **diz-lhe sempre em qual das duas está**, para que saiba quando está a gastar
-  dados móveis.
+- O estado **diz-lhe sempre em qual das duas está**, para que saiba quando está a gastar dados
+  móveis. Num telemóvel é curto — **🛜** para Wi-Fi, **4G** para rede móvel — em vez de uma linha longa
+  que costumava sair para fora da margem do ecrã *(v2.7.1)*.
 - **Fora de casa, ou quando a ligação direta não se estabelece, a imagem chega «via Toolkit»** (v2.1.8): o
   Toolkit vai buscar a câmara do corta-relva pela sua rede doméstica e retransmite-a para si pela sua própria
   ligação com sessão iniciada — através da ligação de acesso remoto, do Home Assistant e do Nabu Casa. As páginas
@@ -124,9 +131,10 @@ rodam em modo manual, o toolkit **pára-as** em vez de lhe mostrar um valor desc
 
 Conduzir manualmente já não significa sair da imagem. Na vista em ecrã inteiro deste separador tem:
 
-- **Botões de velocidade das lâminas** ao longo do lado direito, junto ao joystick — Eco, Normal, Pot., Turbo e **Desligado**.
-  Se as lâminas já estiverem a girar, tocar numa velocidade muda-a de imediato. Se estiverem desligadas,
-  tocar numa **liga-as**, por isso pede confirmação primeiro e continua a exigir a câmara em direto.
+- **Botões de velocidade das lâminas** — Eco, Normal, Pot., Turbo, e **Desligado**. A partir da **v2.7.1**
+  formam uma fila compacta **centrada mesmo por baixo da barra de estado**, por isso já não tapam o botão do
+  mapa no canto. Se as lâminas já estiverem a girar, tocar numa velocidade muda-a de imediato. Se estiverem
+  desligadas, tocar numa **liga-as**, por isso pede confirmação primeiro e continua a exigir a câmara em direto.
 - **Velocidade de condução** e **altura de corte** ao longo da parte inferior. A velocidade de condução aplica-se de imediato (nada é
   enviado ao robô até realmente o dirigir); a altura de corte é enviada quando larga o controlo deslizante.
 - **Botões de tarefa** — **Retomar / Pausa**, **Estação** e **Cancelar tarefa** — para que possa parar, enviar para a estação ou retomar o robô sem sair do vídeo. Se o robô parou devido a um erro, um aviso diz-lhe porquê e o botão Estação passa a **⚠ Limpar erro**. Estes mesmos botões estão também na câmara emergente da página Vista geral, que já não é apenas para visualização.
@@ -143,13 +151,15 @@ joystick mantém-se ativo, por isso movê-lo coloca-o imediatamente de volta.
 
 ### Tirar os controlos da frente *(v1.49)*
 
-Após alguns segundos sem um toque, os interruptores do mapa e a barra Condução/Plataforma **desvanecem-se**, ficando
-apenas a câmara à vista. **Usar o joystick fá-los desaparecer de imediato** — é quando mais precisa de
-ver para onde vai. Um toque na imagem trá-los logo de volta, e **Manter os controlos visíveis**
-(junto aos interruptores do mapa) desliga o desvanecimento de vez.
+Após alguns segundos sem um toque, os interruptores do mapa e a barra Condução/Plataforma **desvanecem-se**,
+ficando apenas a câmara à vista. **Usar o joystick fá-los desaparecer de imediato** — é quando mais precisa de
+ver para onde vai. Um toque na imagem trá-los logo de volta, e **Manter os controlos visíveis** (junto aos
+interruptores do mapa) desliga o desvanecimento de vez. A partir da **v2.7.1** a **fila de velocidade das
+lâminas desvanece-se com eles** enquanto conduz e regressa a um toque, por isso nunca fica sobre o botão do mapa.
 
-Os **botões das lâminas, o Sair e a linha de estado em direto nunca desaparecem.** Um controlo de paragem numa máquina com
-lâminas a girar fica sempre onde lhe consegue chegar.
+**O Sair e a linha de estado em direto nunca se desvanecem**, e o **joystick fica por cima de tudo.** As
+lâminas continuam a girar apenas enquanto está a chegar imagem da câmara em direto (imposto pelo próprio
+Toolkit, não pelo navegador), por isso largar a imagem nunca é a forma de deixar lâminas a girar sem vigilância.
 
 Quando o vídeo não preenche o ecrã, os interruptores do mapa ficam na barra preta ao lado, em vez de
 sobre a relva, e a barra Condução/Plataforma fica mesmo no limite inferior, onde a própria plataforma do robô

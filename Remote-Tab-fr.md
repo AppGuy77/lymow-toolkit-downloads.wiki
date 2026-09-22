@@ -18,6 +18,12 @@ l'iPhone peut demander une touche). Si le téléphone sort du plein écran — c
 glissement accidentel — un bouton **⛶** centré sur l'image vous y ramène directement. Appuyer sur
 **✕ Quitter** vous en laisse sorti jusqu'à ce que vous tourniez à nouveau l'appareil ou touchiez **⛶** vous-même.
 
+**Sur un téléphone, touchez l'image pour démarrer la caméra** *(v2.7.1)*. Au lieu de faire défiler jusqu'à un bouton,
+touchez la zone de la caméra — elle affiche **touchez pour démarrer la caméra** — et elle démarre et passe en plein écran en
+mode paysage d'elle-même. Le joystick reste toujours au-dessus de tout le reste. La **mini-carte de position est
+dimensionnée à votre écran**, se ferme d'une touche et se rouvre depuis le bouton **carte** dans le coin, de sorte qu'elle
+ne couvre jamais le joystick ni les boutons des lames.
+
 La **vitesse de pilotage** se règle directement dans l'onglet Télécommande.
 
 > **Note sur la « vitesse de déplacement » :** la vitesse de *tonte* de la tondeuse est définie au début d'une tonte, pas
@@ -33,7 +39,8 @@ La caméra diffuse que la tondeuse soit sur votre **Wi-Fi** domestique ou dehors
 - Elle **utilise le Wi-Fi en priorité** (aucune donnée cellulaire) et bascule d'elle-même sur la 4G, en revenant
   au Wi-Fi dès que la tondeuse y est de nouveau joignable.
 - L'état **vous indique toujours laquelle des deux vous utilisez**, pour que vous sachiez quand vous consommez
-  des données cellulaires.
+  des données cellulaires. Sur un téléphone, il est court — **🛜** pour le Wi-Fi, **4G** pour le cellulaire — au lieu d'une longue
+  ligne qui débordait autrefois du bord de l'écran *(v2.7.1)*.
 - **Hors de chez vous, ou quand la liaison directe ne s'établit pas, l'image arrive « via le Toolkit »** (v2.1.8) : le
   Toolkit récupère la caméra de la tondeuse sur votre réseau domestique et vous la retransmet par sa propre connexion
   authentifiée — à travers le lien distant, Home Assistant et Nabu Casa. Les pages sécurisées la décodent de façon
@@ -123,9 +130,10 @@ en manuel, le toolkit **les arrête** plutôt que de vous afficher une inconnue.
 
 Piloter à la main ne veut plus dire quitter l'image. Dans la vue plein écran de cet onglet, vous disposez de :
 
-- **Boutons de vitesse des lames** sur la droite, à côté du joystick — Éco, Std, Puis., Turbo et **Désactivé**.
-  Si les lames tournent déjà, toucher une vitesse la change immédiatement. Si elles sont arrêtées,
-  en toucher une **les démarre**, il demande donc d'abord confirmation et exige toujours la caméra en direct.
+- **Boutons de vitesse des lames** — Éco, Std, Puis., Turbo et **Désactivé**. À partir de la **v2.7.1**, ils forment une rangée compacte
+  **centrée juste sous la barre d'état**, de sorte qu'ils ne couvrent plus le bouton carte dans le coin. Si les
+  lames tournent déjà, toucher une vitesse la change immédiatement. Si elles sont arrêtées, en toucher une
+  **les démarre**, il demande donc d'abord confirmation et exige toujours la caméra en direct.
 - **Vitesse de pilotage** et **hauteur de coupe** le long du bas. La vitesse de pilotage s'applique instantanément (rien n'est
   envoyé à la tondeuse tant que vous ne pilotez pas réellement) ; la hauteur de coupe est envoyée quand vous relâchez le curseur.
 - **Boutons de tâche** — **Reprendre / Pause**, **Station** et **Annuler la tâche** — pour arrêter la tondeuse, la renvoyer à la station ou la reprendre sans quitter la vidéo. Si la tondeuse s'est arrêtée sur une erreur, une bannière vous en indique la raison et le bouton Station devient **⚠ Effacer l'erreur**. Ces mêmes boutons se trouvent aussi sur la caméra en pop-up de la page Aperçu, qui n'est plus seulement en lecture.
@@ -145,10 +153,12 @@ joystick reste actif, donc le bouger vous y remet directement.
 Après quelques secondes sans toucher l'écran, les interrupteurs de carte et la barre Pilotage/Plateau **s'estompent**, pour que vous ne voyiez
 rien d'autre que la caméra. **Utiliser le joystick les efface immédiatement** — c'est le moment où vous avez le plus besoin de
 voir où vous allez. Une touche sur l'image les fait revenir aussitôt, et **Garder les commandes visibles**
-(avec les interrupteurs de carte) désactive l'estompage pour de bon.
+(avec les interrupteurs de carte) désactive l'estompage pour de bon. À partir de la **v2.7.1**, la **rangée de vitesse des lames s'estompe
+avec eux** pendant que vous pilotez et revient à une touche, de sorte qu'elle ne se trouve jamais par-dessus le bouton carte.
 
-Les **boutons des lames, Quitter et la ligne d'état en direct ne s'estompent jamais.** Une commande d'arrêt sur une machine aux
-lames en rotation reste là où vous pouvez l'atteindre.
+**Quitter et la ligne d'état en direct ne s'estompent jamais**, et le **joystick reste au-dessus de tout.** Les
+lames ne tournent toujours que tant qu'une image de caméra en direct arrive (imposé par le Toolkit, pas par le
+navigateur), de sorte que lâcher l'image n'est jamais un moyen de laisser des lames tourner sans surveillance.
 
 Quand la vidéo ne remplit pas l'écran, les interrupteurs de carte se placent dans la bande noire à côté plutôt que
 sur l'herbe, et la barre Pilotage/Plateau se place tout en bas, là où le plateau de la tondeuse

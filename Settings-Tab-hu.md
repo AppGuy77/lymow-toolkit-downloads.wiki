@@ -72,6 +72,12 @@ visszaállíthatja őket ugyanarra a fűnyíróra vagy egy másik, saját fűny�
 
 👉 **[Térképek, zónák és mentések](Maps-Zones-and-Backups-hu)**
 
+## 🛰 Multiple RTK 🧰 *(v2.7.1)*
+
+Olyan kertekhez, amelyekben **egynél több RTK-bázisállomás** van. Nevezze el az egyes bázisokat, és rendelje hozzá minden mentett térképet ahhoz a bázishoz, amelyen felmérték, így egy térkép visszaállítása a megfelelő bázist köti hozzá, mielőtt a fűnyíró nyírni kezdene, és a fűnyíró helyzete és a hőtérképek a helyükre illeszkednek. Egyetlen bázissal rendelkező kertben erre soha nincs szükség.
+
+👉 **[RTK- és kapcsolati hőtérképek](RTK-and-Link-Heat-Maps-hu)**
+
 ## 📷 Kamera — jelszintek 🧰
 
 Ha az élő kamera elveszíti a képét, magától újracsatlakozik, az Auto pedig magától vált WiFi és 4G között. A mindkettőt vezérlő szinteket itt állítja be, **fűnyírónként**, és a Toolkitben magában tárolódnak, így minden böngésző és eszköz, ahonnan bejelentkezik, ugyanazokat a szinteket használja, és a frissítés megtartja őket. Az alapértelmezett értékek pontosan azok, amit a Toolkit e beállítások előtt tett.

@@ -18,6 +18,8 @@ telefon kaotab täisekraani — klaviatuur, teavitus, kogemata tehtud pühkimine
 keskele paigutatud nupp **⛶** su otse tagasi. Nupu **✕ Välju** vajutamine hoiab väljas seni,
 kuni keerad telefoni uuesti või vajutad ise nuppu **⛶**.
 
+**Telefonis puuduta pilti, et kaamera käivitada** *(v2.7.1)*. Nupuni kerimise asemel puuduta kaameraala — sellel on kiri **puuduta kaamera käivitamiseks** — ning see käivitub ja läheb ise täisekraanile rõhtpaigutuses. Juhtkang jääb alati kõige peale. Asukoha **minikaart on sinu ekraani suurune**, sulgub puudutusega ja avaneb uuesti nurgas olevast **kaardi**nupust, nii et see ei kata kunagi juhtkangi ega terade nuppe.
+
 **Sõidukiirust** saab reguleerida kohe siinsamas kaugjuhtimise vahelehel.
 
 > **Märkus „niitmiskiiruse“ kohta:** niiduki *niitmis*kiirus määratakse niitmise alguses, mitte
@@ -33,7 +35,8 @@ Kaamera edastab pilti olenemata sellest, kas niiduk on sinu kodusel **Wi-Fi**-l 
 - See **kasutab esmalt Wi-Fi-t** (mobiilset andmesidet ei kuluta) ja lülitub omal algatusel 4G-le,
   minnes tagasi Wi-Fi-le kohe, kui niiduk on seal taas kättesaadav.
 - Olek **näitab alati, kumba sa parasjagu kasutad**, nii et tead, millal kulutad mobiilset
-  andmesidet.
+  andmesidet. Telefonis on see lühike — **🛜** Wi-Fi ja **4G** mobiilside jaoks — pika rea asemel,
+  mis varem ekraani servast välja jooksis *(v2.7.1)*.
 - **Kodust eemal või siis, kui otseühendust ei teki, tuleb pilt „Toolkiti kaudu“** (v2.1.8): Toolkit
   toob niiduki kaamerapildi sinu koduvõrgu kaudu ja edastab selle sulle oma sisselogitud ühenduse
   kaudu — läbi eemallingi, Home Assistanti ja Nabu Casa. Turvalised lehed dekodeerivad selle tarkvaraliselt,
@@ -121,9 +124,10 @@ selle asemel et näidata sulle teadmatust.
 
 Käsitsi sõitmine ei tähenda enam pildilt lahkumist. Selle vahelehe täisekraanivaates saad:
 
-- **Terade kiiruse nupud** paremas servas, juhtkangi kõrval — Eco, Std, Pwr, Turbo ja **Väljas**.
-  Kui terad juba keerlevad, muudab kiiruse puudutamine seda kohe. Kui need on väljas, **käivitab**
-  ühe puudutamine need, nii et see küsib enne üle ja vajab endiselt otsekaamerat.
+- **Terade kiiruse nupud** — Eco, Std, Pwr, Turbo ja **Väljas**. Alates **v2.7.1**-st on need tihe rida
+  **otse olekuriba all keskel**, nii et need ei kata enam nurgas olevat kaardinuppu. Kui terad juba
+  keerlevad, muudab kiiruse puudutamine seda kohe. Kui need on väljas, **käivitab** ühe puudutamine need,
+  nii et see küsib enne üle ja vajab endiselt otsekaamerat.
 - **Sõidukiirus** ja **lõikekõrgus** all ääres. Sõidukiirus rakendub kohe (niidukile ei saadeta
   midagi enne, kui sa tegelikult juhtima hakkad); lõikekõrgus saadetakse siis, kui liuguri lahti lased.
 - **Töönupud** — **Jätka / Paus**, **Laadimisjaama** ja **Tühista töö** — nii saad niiduki peatada, laadimisjaama saata või selle tööd jätkata videost lahkumata. Kui niiduk on tõrke tõttu peatunud, ütleb bänner sulle põhjuse ja nupp Laadimisjaama muutub nupuks **⚠ Kustuta rike**. Needsamad nupud on ka Ülevaate lehe hüpikkaameras, mis ei ole enam ainult vaatamiseks.
@@ -140,13 +144,15 @@ elavaks, nii et selle liigutamine viib su kohe tagasi.
 
 ### Juhtnuppude eest ära saamine *(v1.49)*
 
-Mõne sekundi pärast ilma puudutuseta lülitub kaart ümber ja Sõidu/Lõikepea riba **hääbub**, nii et
-näed ainult kaamerat. **Juhtkangi kasutamine kustutab need kohe** — just siis on kõige rohkem vaja
-näha, kuhu sõidad. Puudutus pildil toob need otse tagasi, ja **Hoia juhtnupud nähtaval** (koos kaardi
-lülititega) lülitab hääbumise jäädavalt välja.
+Mõne sekundi pärast ilma puudutuseta lülitub kaart ümber ja Sõidu/Lõikepea riba **hääbub**, nii et näed
+ainult kaamerat. **Juhtkangi kasutamine kustutab need kohe** — just siis on kõige rohkem vaja näha, kuhu
+sõidad. Puudutus pildil toob need otse tagasi, ja **Hoia juhtnupud nähtaval** (koos kaardi lülititega)
+lülitab hääbumise jäädavalt välja. Alates **v2.7.1**-st **hääbub terade kiiruse rida koos nendega**, kui
+sõidad, ja tuleb puudutusel tagasi, nii et see ei istu kunagi kaardinupu peal.
 
-**Terade nupud, Välju ja otseolekurida ei hääbu kunagi.** Peatamisnupp keerlevate teradega masinal
-jääb sinna, kust sa selleni ulatud.
+**Välju ja otseolekurida ei hääbu kunagi** ning **juhtkang jääb kõige peale.** Terad keerlevad endiselt
+ainult siis, kui kaamera otsepilt tuleb kohale (selle tagab Toolkit ise, mitte brauser), nii et pildist
+lahti laskmine ei jäta kunagi teri keerlema masinal, mida keegi ei jälgi.
 
 Kui video ei täida ekraani, istuvad kaardi lülitid selle kõrval mustal ribal, mitte muru peal, ja
 Sõidu/Lõikepea riba istub kõige alumises servas, kus niiduki enda lõikepea juba niigi vaadet varjab.

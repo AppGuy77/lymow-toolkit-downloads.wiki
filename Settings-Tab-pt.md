@@ -71,6 +71,14 @@ restaurá-las no mesmo robô ou noutro que possua.
 
 👉 **[Mapas, zonas e cópias de segurança](Maps-Zones-and-Backups-pt)**
 
+## 🛰 Multiple RTK 🧰 *(v2.7.1)*
+
+Para um jardim com **mais do que uma estação base RTK**. Dê um nome a cada base e atribua cada mapa guardado à
+base em que foi levantado, para que restaurar um mapa vincule a base certa antes de o robô cortar e a sua
+posição e os mapas de calor fiquem alinhados. Um jardim com uma só base nunca precisa disto.
+
+👉 **[Mapas de calor de RTK e da ligação](RTK-and-Link-Heat-Maps-pt)**
+
 ## 📷 Câmara — níveis de sinal 🧰
 
 Quando a câmara ao vivo perde a imagem reconecta sozinha, e o Auto muda entre WiFi e 4G por si. Os níveis que comandam ambos definem-se aqui, **por cortador**, e são guardados no próprio Toolkit, por isso todos os navegadores e dispositivos em que inicia sessão usam os mesmos níveis e uma atualização mantém-nos. As predefinições são exatamente o que o Toolkit fazia antes destes controlos.

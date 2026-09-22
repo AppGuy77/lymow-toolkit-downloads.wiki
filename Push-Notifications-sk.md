@@ -48,8 +48,7 @@ test** na stránke pošle jednu skúšobnú správu do každého telefónu v zoz
   telefóny v domácnosti.
 - **Telefón, ktorý vymaže údaje prehliadača alebo odstráni ikonu**, sa zo zoznamu vyradí sám, len čo sa
   k nemu prvýkrát nepodarí doručiť správu, a zoznam uvedie prečo. Zapnite ho znova z toho telefónu.
-- **Povoliť prehliadače na počítači** umožní, aby ich dostával aj Chrome, Edge alebo Firefox na PC, bez
-  inštalácie. Predvolene vypnuté; PC, ktoré už sú v zozname, sa preskakujú, kým je to vypnuté.
+- **Povoliť prehliadače na počítači** umožní, aby ich dostával aj Chrome, Edge alebo Firefox na PC, bez inštalácie. Predvolene vypnuté; PC, ktoré už sú v zozname, sa preskakujú, kým je to vypnuté. Od **v2.7.1** sa prepínač prejaví hneď, ako ho zapnete — zapnite ho a potom stlačte **Zapnúť pre tento počítač** — a prehliadač, ktorý blokuje push (napríklad Brave), to povie spolu s tým, čo zmeniť, namiesto toho, aby potichu zlyhal.
 - **Adresa pre telefóny.** Vzdialený odkaz, alebo **Vlastná adresa https**, ak pred Toolkitom prevádzkujete
   vlastné https (reverznú proxy so skutočným certifikátom). Obyčajná adresa http sa odmietne —
   telefón by ju odmietol tiež.

@@ -32,7 +32,9 @@ apmēram minūti.
 atgriežas, atjauninājums gaida, līdz tas ir stacijā vai dīkstāvē. Automātisks atjauninājums, kas būtu noticis
 pļaušanas laikā, tiek atlikts, nevis izlaists.
 
-## Iestatījumi → Atjauninājumi
+## Cilne "Atjauninājumi"
+
+Sākot ar **v2.7.1** Atjauninājumi ir **atsevišķa cilne** blakus Pārskatam, Tālvadībai un Iestatījumiem, nevis sadaļa Iestatījumos — tāpēc to ir viegli atrast. Viss zemāk ir šajā cilnē.
 
 | Iestatījums | Ko tas dara |
 |---|---|
@@ -50,7 +52,7 @@ Tiek piedāvāti tikai īsti laidieni. Testa būvējumi (`-inc` versijas) nekad 
 
 ## Atgriešanās pie iepriekšējās versijas
 
-**Iestatījumi → Atjauninājumi → Atgriežamā versija** instalē agrāku versiju.
+**Atjauninājumi → Atgriežamā versija** instalē agrāku versiju.
 
 **Atgriezties var tikai pie v1.44.0 un jaunākām.** Agrākos laidienos nav atjauninātāja, tāpēc
 atgriešanās pie tāda atstātu jūs bez iespējas atjaunināt citādi kā ar manuālu lejupielādi.

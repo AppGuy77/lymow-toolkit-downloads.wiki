@@ -32,7 +32,10 @@ about a minute.
 returning, the update waits until it's docked or idle. An automatic update that would have run
 during a mow is deferred, not skipped.
 
-## Settings → Updates
+## The Updates tab
+
+From **v2.7.1** Updates is **its own tab**, beside Overview, Remote and Settings, rather than a
+section inside Settings — so it is easy to find. Everything below is on that tab.
 
 | Setting | What it does |
 |---|---|
@@ -50,7 +53,7 @@ Only real releases are ever offered. Test builds (`-inc` versions) are never adv
 
 ## Rolling back
 
-**Settings → Updates → Rollback Version** installs an earlier version.
+**Updates → Rollback Version** installs an earlier version.
 
 **Only v1.44.0 and newer can be rolled back to.** Earlier releases have no updater in them, so
 going back to one would leave you with no way to update again except by re-downloading by hand.

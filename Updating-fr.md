@@ -32,7 +32,10 @@ prend environ une minute.
 accostage ou en retour à la station, la mise à jour attend qu'elle soit à la station ou en veille. Une mise à
 jour automatique qui aurait dû s'exécuter pendant une tonte est reportée, pas ignorée.
 
-## Réglages → Mises à jour
+## L'onglet Mises à jour
+
+À partir de la **v2.7.1**, Mises à jour est **son propre onglet**, à côté d'Aperçu, Télécommande et Réglages, plutôt qu'une
+section à l'intérieur des Réglages — pour qu'il soit facile à trouver. Tout ce qui suit se trouve sur cet onglet.
 
 | Réglage | Ce qu'il fait |
 |---|---|
@@ -50,7 +53,7 @@ Seules les vraies versions publiées sont proposées. Les versions de test (vers
 
 ## Revenir en arrière
 
-**Réglages → Mises à jour → Version de retour** installe une version antérieure.
+**Mises à jour → Version de retour** installe une version antérieure.
 
 **Seules les versions v1.44.0 et plus récentes permettent un retour en arrière.** Les versions antérieures
 n'intègrent pas de système de mise à jour : revenir à l'une d'elles vous laisserait sans aucun moyen de mettre

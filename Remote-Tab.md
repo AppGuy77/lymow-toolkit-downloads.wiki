@@ -18,6 +18,12 @@ iPhone may ask for one tap). If the phone drops fullscreen — keyboard, notific
 accidental swipe — a centered **⛶** button on the picture brings you straight back. Pressing
 **✕ Exit** stays out until you rotate again or tap **⛶** yourself.
 
+**On a phone, touch the picture to start the camera** *(v2.7.1)*. Instead of scrolling to a button,
+tap the camera area — it reads **touch to start camera** — and it starts and goes full-screen in
+landscape by itself. The joystick always sits on top of everything else. The position **mini-map is
+sized to your screen**, closes with a tap and reopens from the **map** button in the corner, so it
+never covers the joystick or the blade buttons.
+
 **Drive speed** is adjustable right there in the Remote tab.
 
 > **Note on "moving speed":** the mower's *mowing* speed is set at the start of a mow, not
@@ -33,7 +39,8 @@ The camera streams whether the mower is on your home **Wi-Fi** or out on **4G/ce
 - It **uses Wi-Fi first** (no cellular data) and falls back to 4G on its own, switching back
   to Wi-Fi the moment the mower is reachable there again.
 - The status **always tells you which one you're on**, so you know when you're spending
-  cellular data.
+  cellular data. On a phone it is short — **🛜** for Wi-Fi, **4G** for cellular — instead of a long
+  line that used to run off the edge of the screen *(v2.7.1)*.
 - **Away from home, or when the direct link does not form, the picture comes "via Toolkit"** (v2.1.8): the
   Toolkit fetches the mower's camera over your home network and relays it to you over its own signed-in
   connection — through the away link, Home Assistant and Nabu Casa. Secure pages decode it in software,
@@ -130,9 +137,10 @@ running manually, the toolkit **stops them** rather than showing you an unknown.
 
 Driving by hand no longer means leaving the picture. In this tab's fullscreen view you get:
 
-- **Blade speed buttons** down the right, beside the joystick — Eco, Std, Pwr, Turbo, and **Off**.
-  If the blades are already spinning, tapping a speed changes it straight away. If they are off,
-  tapping one **starts them**, so it asks first and still needs the live camera.
+- **Blade speed buttons** — Eco, Std, Pwr, Turbo, and **Off**. From **v2.7.1** they are a tight row
+  **centered just under the status bar**, so they no longer cover the map button in the corner. If the
+  blades are already spinning, tapping a speed changes it straight away. If they are off, tapping one
+  **starts them**, so it asks first and still needs the live camera.
 - **Drive speed** and **cut height** along the bottom. Drive speed applies instantly (nothing is
   sent to the mower until you actually steer); cut height is sent when you let go of the slider.
 - **Task buttons** — **Resume / Pause**, **Dock** and **Cancel Task** — so you can stop, dock or
@@ -158,10 +166,12 @@ joystick stays live, so moving it puts you straight back in.
 After a few seconds without a touch, the map switches and the Drive/Deck bar **fade out**, so you see
 nothing but the camera. **Using the joystick clears them immediately** — that is when you most need to
 see where you are going. A tap on the picture brings them straight back, and **Keep controls visible**
-(with the map switches) turns the fading off for good.
+(with the map switches) turns the fading off for good. From **v2.7.1** the **blade-speed row fades with
+them** while you drive and returns on a touch, so it never sits over the map button.
 
-The **blade buttons, Exit and the live status line never fade.** A stop control on a machine with
-spinning blades stays where you can reach it.
+**Exit and the live status line never fade**, and the **joystick stays on top of everything.** The
+blades still only spin while a live camera picture is arriving (enforced by the Toolkit, not the
+browser), so letting go of the picture is never how blades are left running unwatched.
 
 Where the video does not fill the screen, the map switches sit in the black bar beside it rather than
 over the grass, and the Drive/Deck bar sits at the very bottom edge, where the mower's own deck

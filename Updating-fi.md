@@ -32,7 +32,9 @@ noin minuutin.
 palaa latausasemalle, päivitys odottaa, kunnes se on latausasemalla tai valmiustilassa. Automaattinen päivitys, joka olisi ajettu
 leikkuun aikana, lykätään, ei ohiteta.
 
-## Asetukset → Päivitykset
+## Päivitykset-välilehti
+
+Versiosta **v2.7.1** alkaen Päivitykset on **oma välilehtensä** Yleiskuvan, Kauko-ohjauksen ja Asetusten vieressä sen sijaan, että se olisi Asetusten sisällä oleva osio — joten se on helppo löytää. Kaikki alla oleva on tällä välilehdellä.
 
 | Asetus | Mitä se tekee |
 |---|---|
@@ -50,7 +52,7 @@ Vain oikeita julkaisuja tarjotaan koskaan. Testiversioita (`-inc`-versiot) ei ko
 
 ## Aiemman version palautus
 
-**Asetukset → Päivitykset → Palautettava versio** asentaa aiemman version.
+**Päivitykset → Palautettava versio** asentaa aiemman version.
 
 **Vain versioon v1.44.0 ja uudempiin voi palata.** Aiemmissa julkaisuissa ei ole päivitystoimintoa, joten
 niihin palaaminen jättäisi sinut ilman mahdollisuutta päivittää uudelleen muuten kuin lataamalla käsin.

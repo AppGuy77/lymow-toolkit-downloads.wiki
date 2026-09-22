@@ -8,6 +8,31 @@ extra molnanvändning** — datan flödar redan.
 
 De svarar på två olika frågor, och att veta vilken som är vilken sparar en hel del gissande.
 
+## 🛰 Flera RTK-baser *(v2.7.1)* 🧰
+
+Om du kör **fler än en RTK-basstation** — en andra för en avlägsen del av tomten, eller en bas som
+du flyttar mellan platser — mättes varje sparad karta in mot **en viss bas**. Klipparen
+registrerar inte vilken, så en återställning av en karta kan lämna klipparen bunden till fel bas:
+den skulle då klippa **förskjutet med avståndet mellan de två baserna**, ge ett fel om att basen
+inte stämmer, och måla värmekartorna på fel plats.
+
+**Inställningar → Multiple RTK** löser det:
+
+- Den listar dina **baser**. Den som klipparen rapporterar finns redan där — ge den ett **namn**
+  du känner igen (serienummerfälten är tillräckligt breda att läsa). Lägg till de övriga med
+  serienummer och namn.
+- Den låter dig **tilldela varje sparad karta en bas**. Varje karta du **säkerhetskopierar från
+  Toolkit** stämplas med den bas den skapades på, så den fylls i av sig själv; äldre kartor ställer
+  du in en gång för hand.
+- Vid en **återställning**, och vid **varje byte i en körning med flera kartor**, **binder Toolkit
+  kartans bas innan klipparen börjar klippa**, så att dess position och båda värmekartorna hamnar
+  rätt.
+- En karta **utan tilldelad bas** behåller den bas klipparen är på nu — inget ändras för en tomt
+  med bara en bas, där du aldrig behöver den här sidan alls.
+
+Det här handlar bara om *vilken* bas klipparen lyssnar på. Var den basen *går att nå* är
+**Länkvärme**-kartan nedan.
+
 ## Först: de två saker som kan gå fel
 
 Din klippare positionerar sig med **RTK-GPS**: den tar emot satellitsignaler *och* en korrektionsström

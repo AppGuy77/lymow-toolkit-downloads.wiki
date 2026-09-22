@@ -71,6 +71,14 @@ les restaurer sur la même tondeuse ou sur une autre vous appartenant.
 
 👉 **[Cartes, zones et sauvegardes](Maps-Zones-and-Backups-fr)**
 
+## 🛰 Multiple RTK 🧰 *(v2.7.1)*
+
+Pour un jardin doté de **plus d'une station de base RTK**. Nommez chaque base et attribuez chaque carte enregistrée à la
+base sur laquelle elle a été relevée, pour que la restauration d'une carte lie la bonne base avant que la tondeuse ne tonde et que sa
+position et ses cartes de chaleur s'alignent. Un jardin à base unique n'en a jamais besoin.
+
+👉 **[Cartes de chaleur RTK et de liaison](RTK-and-Link-Heat-Maps-fr)**
+
 ## 📷 Caméra — niveaux de signal 🧰
 
 Quand la caméra en direct perd son image, elle se reconnecte toute seule, et Auto bascule de lui-même entre Wi-Fi et 4G. Les niveaux qui pilotent les deux se règlent ici, **par tondeuse**, et sont enregistrés sur le Toolkit lui-même : chaque navigateur et appareil avec lequel vous vous connectez utilise les mêmes niveaux, et une mise à jour les conserve. Les valeurs par défaut sont exactement ce que le Toolkit faisait avant ces réglages.

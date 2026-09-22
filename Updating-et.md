@@ -32,7 +32,9 @@ umbes minuti.
 naaseb, ootab uuendus, kuni niiduk on laadimisjaamas või ootel. Automaatne uuendus, mis oleks toimunud
 niitmise ajal, lükatakse edasi, mitte ei jäeta vahele.
 
-## Seaded → Uuendused
+## Uuenduste vaheleht
+
+Alates **v2.7.1**-st on Uuendused **omaette vaheleht** Ülevaate, Kaugjuhtimise ja Seadete kõrval, mitte enam Seadete sisene jaotis — nii on seda lihtne leida. Kõik allolev asub sellel vahelehel.
 
 | Seade | Mida see teeb |
 |---|---|
@@ -50,7 +52,7 @@ Pakutakse ainult päris väljalaskeid. Testversioone (`-inc` versioonid) ei kuva
 
 ## Tagasipööramine
 
-**Seaded → Uuendused → Tagasipööramise versioon** paigaldab varasema versiooni.
+**Uuendused → Tagasipööramise versioon** paigaldab varasema versiooni.
 
 **Tagasi saab pöörata ainult versioonile v1.44.0 või uuemale.** Varasemates väljalasetes uuendajat ei ole,
 nii et neile tagasi minnes ei saaks sa enam kuidagi uuendada — ainult käsitsi uuesti alla laadides.

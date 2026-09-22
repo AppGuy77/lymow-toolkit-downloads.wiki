@@ -1,5 +1,22 @@
 # Release History
 
+## v2.7.1 — 2026-09-22
+
+**Multiple RTK.** For a yard with more than one RTK base station: a new **Settings → Multiple RTK**
+page names your bases and assigns each saved map to the base it was surveyed on. Maps you back up
+from the Toolkit are stamped with their base for you; older maps you set once by hand. Restoring a
+map — or each switch of a multi-map run — now binds that map's base before the mower mows, so its
+position and the heat maps line up instead of being offset. A map with no base assigned keeps the
+base the mower is on now. **Updates is its own tab** now, beside Overview, Remote and Settings.
+**The Remote camera on a phone** starts when you touch the picture, fills the screen the right way
+up, shows a smaller map thumbnail you can close and reopen from the map button, tucks the blade
+buttons out of the way while you drive, and shows a short 🛜 / 4G status instead of a line that ran
+off the edge. **A page reload keeps you on the same tab.** **Allow desktop browsers** for push
+takes effect the moment you turn it on, and a browser that blocks notifications says so with what to
+do. See **[RTK and Link Heat Maps](RTK-and-Link-Heat-Maps)**, **[Remote Tab](Remote-Tab)** and
+**[Push Notifications](Push-Notifications)**.
+
+
 ## v2.7.0 — 2026-09-21 — the first official v2
 
 The Lymow Toolkit for everyone from now on: v1 (1.60.x) installs take it as a normal update, and it is the last

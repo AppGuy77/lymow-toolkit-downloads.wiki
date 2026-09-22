@@ -6,6 +6,19 @@ Két független hőtérképréteg a térképen, mindegyiknek saját ⚙️ beál
 
 Két különböző kérdésre válaszolnak, és ha tudjuk, melyik melyikre, sok találgatást megspórolunk.
 
+## 🛰 Több RTK-bázis *(v2.7.1)* 🧰
+
+Ha **egynél több RTK-bázisállomást** használ – egy másodikat a telek egy távoli részéhez, vagy egy bázist, amelyet helyek között mozgat –, akkor minden mentett térképet **egy adott bázishoz** mértek fel. A fűnyíró nem rögzíti, hogy melyikhez, így egy térkép visszaállítása a fűnyírót a rossz bázishoz kötheti: ekkor **a két bázis közötti távolsággal eltolva** nyírna, bázis-eltérési hibát dobna, és a hőtérképeket rossz helyre festené.
+
+A **Beállítások → Multiple RTK** ezt oldja meg:
+
+- Felsorolja a **bázisait**. Az, amelyet a fűnyíró jelent, már ott van – adjon neki egy **nevet**, amelyet felismer (a sorozatszám-mezők elég szélesek ahhoz, hogy olvashatók legyenek). A többit sorozatszám és név alapján adja hozzá.
+- Lehetővé teszi, hogy **minden mentett térképet hozzárendeljen egy bázishoz**. Minden térkép, amelyről **a Toolkitben biztonsági mentést készít**, meg van jelölve azzal a bázissal, amelyen készült, így magától kitöltődik; a régebbi térképeket egyszer, kézzel állítja be.
+- **Visszaállításkor**, és egy **többtérképes futtatás minden váltásakor** a Toolkit **beköti a térkép bázisát, mielőtt a fűnyíró nyírni kezdene**, így a fűnyíró helyzete és mindkét hőtérkép a helyükre illeszkedik.
+- Egy térkép, amelyhez **nincs bázis rendelve**, megtartja azt a bázist, amelyen a fűnyíró most van – egyetlen bázissal rendelkező kertben semmi nem változik, ahol erre az oldalra egyáltalán nincs szükség.
+
+Ez csak arról szól, hogy *melyik* bázisra hallgat a fűnyíró. Hogy az a bázis hol *érhető el*, azt az alábbi **Kapcsolati hőtérkép** mutatja.
+
 ## Először a két dolog, ami elromolhat
 
 A fűnyíró **RTK GPS**-szel határozza meg a helyzetét: műholdas jeleket kap, *és* egy korrekciós adatfolyamot az **RTK-bázisállomástól**, amely egy **LoRa rádiókapcsolaton** át érkezik. Mindkettőnek működnie kell.

@@ -32,7 +32,9 @@ percet vesz igénybe.
 megvárja, amíg a töltőállomáson vagy tétlen lesz. A nyírás közben esedékes automatikus frissítés elhalasztódik,
 nem marad ki.
 
-## Beállítások → Frissítések
+## A Frissítések lap
+
+A **v2.7.1**-től a Frissítések **saját lap**, az Áttekintés, a Távirányító és a Beállítások mellett, nem pedig a Beállításokon belüli szakasz – így könnyű megtalálni. Minden alábbi ezen a lapon található.
 
 | Beállítás | Mit csinál |
 |---|---|
@@ -50,7 +52,7 @@ Csak valódi kiadásokat ajánl fel. Tesztbuildeket (`-inc` verziók) soha nem h
 
 ## Visszalépés
 
-A **Beállítások → Frissítések → Visszalépési verzió** egy korábbi verziót telepít.
+A **Frissítések → Visszalépési verzió** egy korábbi verziót telepít.
 
 **Csak a v1.44.0 és újabb verziókra lehet visszalépni.** A korábbi kiadásokban nincs frissítő, így egy ilyenre
 visszalépve nem maradna más frissítési lehetőség, mint a kézi újraletöltés. A választó nem ajánlja fel őket.

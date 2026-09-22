@@ -18,6 +18,8 @@ scompaiono; l'iPhone potrebbe chiedere un tocco). Se il telefono esce dallo sche
 scorrimento accidentale — un pulsante **⛶** centrato sull'immagine ti riporta subito dentro. Premendo
 **✕ Esci** resti fuori finché non ruoti di nuovo o tocchi **⛶** tu stesso.
 
+**Su un telefono, tocca l'immagine per avviare la telecamera** *(v2.7.1)*. Invece di scorrere fino a un pulsante, tocca l'area della telecamera — riporta **tocca per avviare la telecamera** — e parte e va a schermo intero in orizzontale da sola. Il joystick sta sempre sopra tutto il resto. La **mini-mappa della posizione è dimensionata sul tuo schermo**, si chiude con un tocco e si riapre dal pulsante **mappa** nell'angolo, così non copre mai il joystick o i pulsanti delle lame.
+
 La **velocità di guida** si regola direttamente lì, nella scheda Controllo remoto.
 
 > **Nota sulla «velocità di movimento»:** la velocità di *taglio* del robot si imposta all'inizio di un taglio, non
@@ -32,8 +34,9 @@ La telecamera trasmette sia quando il robot è sul **Wi-Fi** di casa sia quando 
 
 - **Usa prima il Wi-Fi** (nessun dato cellulare) e passa al 4G da solo, tornando
   al Wi-Fi nel momento in cui il robot è di nuovo raggiungibile lì.
-- Lo stato **ti dice sempre su quale dei due sei**, così sai quando stai consumando
-  dati cellulare.
+- Lo stato **ti dice sempre su quale dei due sei**, così sai quando stai consumando dati
+  cellulari. Su un telefono è breve — **🛜** per il Wi-Fi, **4G** per la rete cellulare — invece
+  di una lunga riga che prima usciva dal bordo dello schermo *(v2.7.1)*.
 - **Da fuori casa, o quando il collegamento diretto non si forma, l'immagine arriva «tramite Toolkit»** (v2.1.8): il
   Toolkit preleva la telecamera del robot sulla tua rete di casa e te la ritrasmette sulla propria connessione
   già autenticata — attraverso il collegamento da fuori casa, Home Assistant e Nabu Casa. Le pagine sicure la
@@ -124,9 +127,10 @@ in manuale, il toolkit **le ferma** invece di mostrarti un valore sconosciuto.
 
 Guidare manualmente non significa più uscire dall'immagine. Nella vista a schermo intero di questa scheda hai:
 
-- **Pulsanti della velocità delle lame** sulla destra, accanto al joystick — Eco, Std, Pwr, Turbo e **Off**.
-  Se le lame stanno già girando, toccare una velocità la cambia subito. Se sono ferme,
-  toccarne una **le avvia**, quindi chiede prima conferma e richiede comunque la telecamera dal vivo.
+- **Pulsanti della velocità delle lame** — Eco, Std, Pwr, Turbo e **Off**. Dalla **v2.7.1** sono
+  una riga compatta **centrata appena sotto la barra di stato**, così non coprono più il pulsante
+  mappa nell'angolo. Se le lame stanno già girando, toccare una velocità la cambia subito. Se sono
+  ferme, toccarne una **le avvia**, quindi chiede prima conferma e richiede comunque la telecamera dal vivo.
 - **Velocità di guida** e **altezza di taglio** lungo il fondo. La velocità di guida si applica all'istante (non viene
   inviato nulla al robot finché non lo guidi davvero); l'altezza di taglio viene inviata quando rilasci il cursore.
 - **Pulsanti attività** — **Riprendi / Pausa**, **Alla base** e **Annulla attività** — così puoi fermare, mandare alla base o far riprendere il robot senza uscire dal video. Se il robot si è fermato per un errore, un banner ti dice perché e il pulsante Alla base diventa **⚠ Cancella errore**. Questi stessi pulsanti sono presenti anche sulla telecamera a comparsa della pagina Panoramica, che non è più solo di visualizzazione.
@@ -143,13 +147,9 @@ joystick resta attivo, quindi muovendolo rientri subito.
 
 ### Togliere i comandi di mezzo *(v1.49)*
 
-Dopo qualche secondo senza tocchi, gli interruttori della mappa e la barra Guida/Piatto **svaniscono**, così vedi
-solo la telecamera. **Usare il joystick li toglie immediatamente** — è il momento in cui hai più bisogno di
-vedere dove stai andando. Un tocco sull'immagine li riporta subito, e **Mantieni i comandi visibili**
-(con gli interruttori della mappa) disattiva la dissolvenza per sempre.
+Dopo qualche secondo senza tocchi, gli interruttori della mappa e la barra Guida/Piatto **svaniscono**, così vedi solo la telecamera. **Usare il joystick li toglie immediatamente** — è il momento in cui hai più bisogno di vedere dove stai andando. Un tocco sull'immagine li riporta subito, e **Mantieni i comandi visibili** (con gli interruttori della mappa) disattiva la dissolvenza per sempre. Dalla **v2.7.1** la **riga della velocità delle lame svanisce insieme a loro** mentre guidi e torna a un tocco, così non sta mai sopra il pulsante mappa.
 
-I **pulsanti delle lame, Esci e la riga di stato dal vivo non svaniscono mai.** Un comando di arresto su una macchina con
-le lame in rotazione resta dove puoi raggiungerlo.
+**Esci e la riga di stato dal vivo non svaniscono mai**, e il **joystick resta sopra tutto.** Le lame continuano a girare solo mentre arriva un'immagine dal vivo dalla telecamera (imposto dal Toolkit, non dal browser), così lasciare l'immagine non è mai il modo in cui le lame restano in rotazione senza che nessuno le stia guardando.
 
 Dove il video non riempie lo schermo, gli interruttori della mappa stanno nella barra nera di fianco invece che
 sopra l'erba, e la barra Guida/Piatto sta proprio sul bordo inferiore, dove il piatto del robot

@@ -71,6 +71,12 @@ gendanne dem på den samme plæneklipper eller på en anden, du ejer.
 
 👉 **[Kort, zoner og sikkerhedskopier](Maps-Zones-and-Backups-da)**
 
+## 🛰 Multiple RTK 🧰 *(v2.7.1)*
+
+Til en have med **mere end én RTK-basestation**. Navngiv hver basestation, og tildel hvert gemt kort den basestation, det blev opmålt på, så en gendannelse af et kort binder den rigtige basestation, før plæneklipperen klipper, og dens position og varmekort flugter. En have med kun én basestation har aldrig brug for det.
+
+👉 **[RTK- og forbindelsesvarmekort](RTK-and-Link-Heat-Maps-da)**
+
 ## 📷 Kamera — signalniveauer 🧰
 
 Når livekameraet taber billedet, forbinder det igen af sig selv, og Auto skifter selv mellem WiFi og 4G. Niveauerne, der styrer begge dele, sætter du her, **pr. robot**, og de gemmes på selve Toolkit, så alle browsere og enheder, du logger ind fra, bruger de samme niveauer, og en opdatering beholder dem. Standardværdierne er præcis det, Toolkit gjorde, før disse indstillinger fandtes.

@@ -12,6 +12,8 @@ Nézzen bele a fűnyíró kamerájába, és vezesse Ön maga.
 
 Nézze az élő kamerát, és vezessen a képernyőn megjelenő botkormánnyal. A **nyilak csak akkor oldódnak fel, amikor a kamera valóban él**, így mindig látja, hová küldi a gépet. Fordítsa el a telefonját – vagy számítógépen kattintson a képen lévő **⛶** gombra – a teljes képernyős nézethez, pozíció-minitérképpel. Telefonon ez a telefon **valódi teljes képernyője** (a böngésző sávjai eltűnnek; az iPhone kérhet egy koppintást). Ha a telefon kilép a teljes képernyőből – billentyűzet, értesítés, egy véletlen húzás miatt –, a képen középen megjelenő **⛶** gomb azonnal visszahozza. A **✕ Kilépés** megnyomása után addig marad kint, amíg újra el nem fordítja a telefont, vagy maga nem koppint a **⛶** gombra.
 
+**Telefonon koppintson a képre a kamera elindításához** *(v2.7.1)*. Ahelyett, hogy egy gombig kellene görgetnie, koppintson a kamera területére – ahol a **koppintson a kamera indításához** felirat olvasható –, és a kamera magától elindul, és fekvő tájolásban teljes képernyőre vált. A botkormány mindig minden más fölött ül. A pozíció-**minitérkép a képernyőjéhez van méretezve**, egy koppintással bezárul, és a sarokban lévő **térkép** gombbal nyílik újra, így soha nem takarja el a botkormányt vagy a késgombokat.
+
 A **haladási sebesség** rögtön a Távirányító lapon állítható.
 
 > **Megjegyzés a „nyírási sebességről”:** a fűnyíró *nyírási* sebessége a nyírás indításakor állítható be, nem
@@ -25,7 +27,7 @@ A **haladási sebesség** rögtön a Távirányító lapon állítható.
 A kamera akkor is közvetít, ha a fűnyíró az otthoni **Wi-Fi**-n van, és akkor is, ha **4G/mobilhálózaton** kint.
 
 - **Először a Wi-Fi-t használja** (nincs mobiladat), és magától vált át 4G-re, majd abban a pillanatban visszavált Wi-Fi-re, amint a fűnyíró ott újra elérhető.
-- Az állapot **mindig megmutatja, éppen melyiken van**, így tudja, mikor költ mobiladatot.
+- Az állapot **mindig megmutatja, éppen melyiken van**, így tudja, mikor költ mobiladatot. Telefonon ez rövid – **🛜** a Wi-Fi-hez, **4G** a mobilhálózathoz –, nem pedig egy hosszú sor, amely korábban lefutott a képernyő széléről *(v2.7.1)*.
 - **Otthonról távol, vagy ha a közvetlen kapcsolat nem jön létre, a kép „a Toolkiten keresztül” érkezik**
   (v2.1.8): a Toolkit lekéri a fűnyíró kameráját az otthoni hálózaton, és a saját bejelentkezett kapcsolatán
   továbbítja Önnek — az otthonon kívüli hivatkozáson, a Home Assistanton és a Nabu Casán keresztül. A biztonságos
@@ -99,7 +101,7 @@ vezérléssel forognak, ott a Toolkit **leállítja őket**, ahelyett hogy egy i
 
 A kézi vezetés már nem jelenti a kép elhagyását. Ennek a lapnak a teljes képernyős nézetében a következőket kapja:
 
-- **Késsebesség-gombok** a jobb oldalon, a botkormány mellett – Eco, Normál, Erős, Turbo és **Ki**. Ha a kések már forognak, egy sebességre koppintva azonnal módosul. Ha ki vannak kapcsolva, egyre koppintva **elindulnak**, ezért előbb rákérdez, és továbbra is szükség van az élő kamerára.
+- **Késsebesség-gombok** – Eco, Normál, Erős, Turbo és **Ki**. A **v2.7.1**-től ezek egy szoros sort alkotnak, **közvetlenül az állapotsor alatt középre igazítva**, így többé nem takarják el a sarokban lévő térkép gombot. Ha a kések már forognak, egy sebességre koppintva azonnal módosul. Ha ki vannak kapcsolva, egyre koppintva **elindulnak**, ezért előbb rákérdez, és továbbra is szükség van az élő kamerára.
 - **Haladási sebesség** és **vágásmagasság** alul. A haladási sebesség azonnal érvénybe lép (a fűnyíróhoz semmi nem kerül elküldésre, amíg ténylegesen nem kormányoz); a vágásmagasság akkor kerül elküldésre, amikor elengedi a csúszkát.
 - **Feladatgombok** — **Folytatás / Szünet**, **Töltőállomás** és **Feladat megszakítása** —, így megállíthatja, töltőre küldheti vagy folytathatja a fűnyírót a videó elhagyása nélkül. Ha a fűnyíró hiba miatt megállt, egy szalag megmondja, miért, és a Töltőállomás gomb **⚠ Hiba törlése** gombbá válik. Ugyanezek a gombok az Áttekintés lap felugró kameráján is megtalálhatók, amely már nem csak megtekintésre való.
 
@@ -111,9 +113,9 @@ A **Ki** leállítja a késeket, és kilép a távirányításból – a kamera 
 
 ### A vezérlők eltüntetése *(v1.49)*
 
-Néhány érintés nélküli másodperc után a térképkapcsolók és a Haladás/Vágóegység sáv **elhalványulnak**, így nem lát mást, csak a kamerát. **A botkormány használata azonnal eltünteti őket** – ekkor van a legnagyobb szüksége arra, hogy lássa, merre halad. A képre koppintva azonnal visszajönnek, a **Vezérlők láthatóan tartása** (a térképkapcsolókkal együtt) pedig végleg kikapcsolja a halványulást.
+Néhány érintés nélküli másodperc után a térképkapcsolók és a Haladás/Vágóegység sáv **elhalványulnak**, így nem lát mást, csak a kamerát. **A botkormány használata azonnal eltünteti őket** – ekkor van a legnagyobb szüksége arra, hogy lássa, merre halad. A képre koppintva azonnal visszajönnek, a **Vezérlők láthatóan tartása** (a térképkapcsolókkal együtt) pedig végleg kikapcsolja a halványulást. A **v2.7.1**-től a **késsebesség-sor velük együtt halványul el** vezetés közben, és egy koppintásra visszatér, így soha nem takarja el a térkép gombot.
 
-A **késgombok, a Kilépés és az élő állapotsor soha nem halványulnak el.** Egy leállítóvezérlő egy forgó késekkel rendelkező gépen ott marad, ahol el tudja érni.
+A **Kilépés és az élő állapotsor soha nem halványul el**, a **botkormány pedig minden más fölött marad.** A kések továbbra is csak addig forognak, amíg élő kamerakép érkezik (ezt a Toolkit érvényesíti, nem a böngésző), így a kép elengedése soha nem hagy őrizetlenül forgó késeket.
 
 Ahol a videó nem tölti ki a képernyőt, a térképkapcsolók a mellette lévő fekete sávban ülnek, nem a fű felett, a Haladás/Vágóegység sáv pedig a legalsó szélen, ahol amúgy is a fűnyíró saját vágóegysége takarja el a kilátást.
 

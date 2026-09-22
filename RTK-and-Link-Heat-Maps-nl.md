@@ -8,6 +8,19 @@ geen van beide. Ze zijn 🧰 alleen in de Toolkit, ze worden opgebouwd uit **elk
 
 Ze beantwoorden twee verschillende vragen, en weten welke welke is scheelt een hoop giswerk.
 
+## 🛰 Meerdere RTK-basisstations *(v2.7.1)* 🧰
+
+Als je **meer dan één RTK-basisstation** gebruikt — een tweede voor een ver deel van het terrein, of een basisstation dat je tussen plekken verplaatst — dan is elke opgeslagen kaart ingemeten tegen **één bepaald basisstation**. De maaier legt niet vast welk, dus bij het herstellen van een kaart kan de maaier aan het verkeerde basisstation gekoppeld raken: hij zou dan maaien **met een verschuiving ter grootte van de afstand tussen de twee basisstations**, een fout geven dat het basisstation niet klopt, en de heatmaps op de verkeerde plek tekenen.
+
+**Instellingen → Multiple RTK** lost dat op:
+
+- Het toont je **basisstations**. Het basisstation dat de maaier meldt staat er al — geef het een **naam** die je herkent (de serienummervelden zijn breed genoeg om te lezen). Voeg de andere toe met serienummer en naam.
+- Je kunt er **elke opgeslagen kaart aan een basisstation toewijzen**. Elke kaart waarvan je **in de Toolkit een back-up maakt** krijgt een stempel van het basisstation waarop hij is gemaakt, dus dat wordt vanzelf ingevuld; oudere kaarten stel je één keer met de hand in.
+- Bij een **herstel**, en bij **elke wissel tijdens een run met meerdere kaarten**, zorgt de Toolkit dat **het basisstation van de kaart gekoppeld is voordat de maaier gaat maaien**, zodat zijn positie en beide heatmaps kloppen.
+- Een kaart **zonder toegewezen basisstation** houdt het basisstation waarop de maaier nu staat — er verandert niets voor een tuin met één basisstation, waar je deze pagina helemaal nooit nodig hebt.
+
+Dit gaat alleen over naar *welk* basisstation de maaier luistert. Waar dat basisstation *bereikbaar* is, laat de **Verbindingskaart** hieronder zien.
+
 ## Eerst: de twee dingen die mis kunnen gaan
 
 Je maaier bepaalt zijn positie met **RTK-GPS**: hij ontvangt satellietsignalen *én* een correctiestroom

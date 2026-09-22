@@ -72,6 +72,12 @@ palauttaa ne samaan leikkuriin tai toiseen omistamaasi leikkuriin.
 
 👉 **[Kartat, alueet ja varmuuskopiot](Maps-Zones-and-Backups-fi)**
 
+## 🛰 Multiple RTK 🧰 *(v2.7.1)*
+
+Pihalle, jossa on **useampi kuin yksi RTK-tukiasema**. Nimeä kukin tukiasema ja liitä kukin tallennettu kartta siihen tukiasemaan, jolla se kartoitettiin, jotta kartan palauttaminen sitoo oikean tukiaseman ennen kuin leikkuri leikkaa ja sen sijainti ja lämpökartat osuvat kohdalleen. Yhden tukiaseman piha ei koskaan tarvitse tätä.
+
+👉 **[RTK- ja yhteyskartat](RTK-and-Link-Heat-Maps-fi)**
+
 ## 📷 Kamera — signaalitasot 🧰
 
 Kun live-kamera menettää kuvansa, se yhdistää itsestään uudelleen, ja Auto vaihtaa itse WiFin ja 4G:n välillä. Molempia ohjaavat tasot asetat tässä, **leikkurikohtaisesti**, ja ne tallennetaan Toolkitiin itseensä, joten jokainen selain ja laite, jolla kirjaudut, käyttää samoja tasoja ja päivitys säilyttää ne. Oletusarvot ovat täsmälleen se, mitä Toolkit teki ennen näitä säätimiä.

@@ -71,6 +71,14 @@ restore them to the same mower or another one you own.
 
 👉 **[Maps, Zones and Backups](Maps-Zones-and-Backups)**
 
+## 🛰 Multiple RTK 🧰 *(v2.7.1)*
+
+For a yard with **more than one RTK base station**. Name each base and assign each saved map to the
+base it was surveyed on, so restoring a map binds the right base before the mower mows and its
+position and heat maps line up. A single-base yard never needs this.
+
+👉 **[RTK and Link Heat Maps](RTK-and-Link-Heat-Maps)**
+
 ## 📷 Camera — signal levels 🧰
 
 When the live camera loses its picture it reconnects by itself, and Auto switches between Wi-Fi and 4G

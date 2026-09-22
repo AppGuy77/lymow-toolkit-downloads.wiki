@@ -48,8 +48,7 @@ küldése** egy tesztet küld a lista minden telefonjára, és jelenti, mit vál
   telefon egy háztartásban — ez az elképzelés.
 - **Az a telefon, amely törli a böngészőadatait vagy az ikont**, magától kikerül a listából, amikor egy
   üzenet először nem éri el, és a lista megmondja, miért. Kapcsolja be újra arról a telefonról.
-- **Az Asztali böngészők engedélyezése** lehetővé teszi, hogy egy PC Chrome, Edge vagy Firefox böngészője is megkapja őket, telepítési
-  lépés nélkül. Alapból ki van kapcsolva; a listában már szereplő PC-k ki vannak hagyva, amíg ki van kapcsolva.
+- **Az Asztali böngészők engedélyezése** lehetővé teszi, hogy egy PC Chrome, Edge vagy Firefox böngészője is megkapja őket, telepítési lépés nélkül. Alapból ki van kapcsolva; a listában már szereplő PC-k ki vannak hagyva, amíg ki van kapcsolva. A **v2.7.1**-től a kapcsoló abban a pillanatban életbe lép, amint bekapcsolja – kapcsolja be, majd nyomja meg a **Bekapcsolás ezen a számítógépen** gombot –, és egy pusht blokkoló böngésző (például a Brave) ezt jelzi, és megmondja, mit kell módosítani, ahelyett, hogy csendben meghiúsulna.
 - **Cím a telefonok számára.** A távoli hivatkozás, vagy a **Saját https-cím**, ha saját https-t futtat
   a Toolkit előtt (fordított proxy valódi tanúsítvánnyal). Egy sima http-cím el van utasítva —
   a telefon is elutasítaná.

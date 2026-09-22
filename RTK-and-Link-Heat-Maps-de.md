@@ -8,6 +8,27 @@ keines. Sie sind 🧰 nur im Toolkit, sie entstehen aus **jedem Mähvorgang, den
 
 Sie beantworten zwei verschiedene Fragen, und zu wissen, welche welche ist, erspart eine Menge Raterei.
 
+## 🛰 Mehrere RTK-Basisstationen *(v2.7.1)* 🧰
+
+Wenn du **mehr als eine RTK-Basisstation** betreibst — eine zweite für einen entfernten Teil des Grundstücks oder eine
+Basis, die du zwischen Standorten umsetzt —, wurde jede gespeicherte Karte gegen **eine bestimmte Basis** vermessen. Der
+Mäher zeichnet nicht auf, welche, deshalb könnte das Wiederherstellen einer Karte den Mäher an die falsche Basis gebunden lassen:
+Er würde dann **um den Abstand zwischen den beiden Basen versetzt** mähen, einen Fehler wegen nicht passender Basis auslösen und
+die Heatmaps an der falschen Stelle einzeichnen.
+
+**Einstellungen → Multiple RTK** behebt das:
+
+- Es listet deine **Basen** auf. Die, die der Mäher meldet, ist bereits dabei — gib ihr einen **Namen**, den du
+  wiedererkennst (die Seriennummern-Felder sind breit genug zum Lesen). Die übrigen fügst du per Seriennummer und Name hinzu.
+- Es lässt dich **jede gespeicherte Karte einer Basis zuordnen**. Jede Karte, die du **aus dem Toolkit sicherst**, wird
+  mit der Basis versehen, auf der sie erstellt wurde, sie füllt sich also von selbst aus; ältere Karten stellst du einmal von Hand ein.
+- Bei einer **Wiederherstellung** und bei **jedem Wechsel in einem Lauf mit mehreren Karten** **bindet das Toolkit die Basis der
+  Karte, bevor der Mäher mäht**, sodass seine Position und beide Heatmaps zusammenpassen.
+- Eine Karte mit **keiner zugewiesenen Basis** behält die Basis, auf der der Mäher gerade ist — für einen
+  Garten mit nur einer Basis ändert sich nichts, dort brauchst du diese Seite überhaupt nie.
+
+Hier geht es nur darum, *welcher* Basis der Mäher zuhört. Wo diese Basis *erreichbar* ist, zeigt die **Verbindungs-Heatmap** weiter unten.
+
 ## Zuerst: die zwei Dinge, die schiefgehen können
 
 Dein Mäher bestimmt seine Position per **RTK-GPS**: Er empfängt Satellitensignale *und* einen Korrekturdatenstrom

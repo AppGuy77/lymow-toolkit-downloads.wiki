@@ -49,7 +49,9 @@ un test** sur la page envoie un test à chaque téléphone de la liste et rappor
 - **Un téléphone qui efface ses données de navigation ou supprime l'icône** est retiré de la liste de lui-même la
   première fois qu'un message ne peut pas l'atteindre, et la liste dit pourquoi. Réactivez-le depuis ce téléphone.
 - **Autoriser les navigateurs d'ordinateur** permet à Chrome, Edge ou Firefox sur un PC de les recevoir aussi, sans étape
-  d'installation. Désactivé par défaut ; les PC déjà dans la liste sont ignorés tant que c'est désactivé.
+  d'installation. Désactivé par défaut ; les PC déjà dans la liste sont ignorés tant que c'est désactivé. À partir de la **v2.7.1**, l'interrupteur
+  prend effet dès que vous l'activez — activez-le, puis **Activer pour cet ordinateur** — et
+  un navigateur qui bloque le push (Brave, par exemple) le dit avec ce qu'il faut changer, au lieu d'échouer en silence.
 - **Adresse pour les téléphones.** Le lien à distance, ou **Ma propre adresse https** si vous faites tourner votre propre https
   devant le Toolkit (un reverse proxy avec un vrai certificat). Une simple adresse http est refusée —
   le téléphone la refuserait aussi.

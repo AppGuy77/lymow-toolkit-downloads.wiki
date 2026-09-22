@@ -24,7 +24,9 @@ Du vil se det stoppe, installere og komme tilbage — siden genindlæser sig sel
 
 **Det opdaterer aldrig, mens plæneklipperen arbejder.** Hvis plæneklipperen klipper, er på pause, kører til ladestationen eller er på vej hjem, venter opdateringen, indtil den er i ladestationen eller inaktiv. En automatisk opdatering, der ville være kørt under en klipning, udskydes — den springes ikke over.
 
-## Indstillinger → Opdateringer
+## Fanen Opdateringer
+
+Fra **v2.7.1** er Opdateringer **sin egen fane**, ved siden af Oversigt, Fjernstyring og Indstillinger, i stedet for en sektion inde i Indstillinger — så den er let at finde. Alt herunder findes på den fane.
 
 | Indstilling | Hvad den gør |
 |---|---|
@@ -40,7 +42,7 @@ Kun rigtige udgivelser tilbydes nogensinde. Testbuilds (`-inc`-versioner) annonc
 
 ## Rul tilbage
 
-**Indstillinger → Opdateringer → Tilbagerulningsversion** installerer en tidligere version.
+**Opdateringer → Tilbagerulningsversion** installerer en tidligere version.
 
 **Der kan kun rulles tilbage til v1.44.0 og nyere.** Tidligere udgivelser har ingen opdateringsfunktion i sig, så at gå tilbage til en af dem ville efterlade dig uden mulighed for at opdatere igen, bortset fra at hente manuelt. Vælgeren tilbyder dem ikke.
 

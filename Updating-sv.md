@@ -24,7 +24,11 @@ Du ser det stanna, installera och komma tillbaka — sidan laddas om av sig sjä
 
 **Det uppdaterar aldrig medan klipparen arbetar.** Om klipparen klipper, är pausad, dockar eller är på väg tillbaka väntar uppdateringen tills den är dockad eller inaktiv. En automatisk uppdatering som skulle ha körts under en klippning skjuts upp, inte hoppas över.
 
-## Inställningar → Uppdateringar
+## Fliken Uppdateringar
+
+Från **v2.7.1** är Uppdateringar **en egen flik**, bredvid Översikt, Fjärrstyrning och
+Inställningar, i stället för en sektion inne i Inställningar — så det är lätt att hitta. Allt
+nedan finns på den fliken.
 
 | Inställning | Vad den gör |
 |---|---|
@@ -40,7 +44,7 @@ Bara riktiga versioner erbjuds. Testbyggen (`-inc`-versioner) annonseras aldrig.
 
 ## Återgå till en tidigare version
 
-**Inställningar → Uppdateringar → Version att återgå till** installerar en tidigare version.
+**Uppdateringar → Version att återgå till** installerar en tidigare version.
 
 **Det går bara att återgå till v1.44.0 och nyare.** Tidigare versioner har ingen uppdaterare inbyggd, så att gå tillbaka till en av dem skulle lämna dig utan något sätt att uppdatera igen annat än att ladda ner manuellt. Väljaren erbjuder dem inte.
 

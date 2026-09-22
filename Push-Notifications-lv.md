@@ -49,7 +49,7 @@ testu** lapā nosūta vienu testu katram tālrunim sarakstā un ziņo, ko katrs 
 - **Tālrunis, kas notīra pārlūka datus vai izdzēš ikonu**, pats tiek izmests no saraksta,
   tiklīdz pirmo reizi kāda ziņa to nesasniedz, un saraksts pasaka, kāpēc. Ieslēdziet to no jauna no šī tālruņa.
 - **Atļaut datoru pārlūkus** ļauj tos saņemt arī datora Chrome, Edge vai Firefox, bez instalēšanas
-  soļa. Pēc noklusējuma izslēgts; kamēr tas ir izslēgts, sarakstā jau esošie datori tiek izlaisti.
+  soļa. Pēc noklusējuma izslēgts; kamēr tas ir izslēgts, sarakstā jau esošie datori tiek izlaisti. Sākot ar **v2.7.1** slēdzis stājas spēkā tajā brīdī, kad to ieslēdzat — ieslēdziet to, pēc tam nospiediet **Ieslēgt šajā datorā** —, un pārlūks, kas bloķē push (piemēram, Brave), to pasaka un norāda, kas jāmaina, nevis klusi neizdodas.
 - **Adrese tālruņiem.** Ārpusmājas saite vai **Mana https adrese**, ja Toolkit priekšā darbiniet paši savu
   https (reversais starpniekserveris ar īstu sertifikātu). Vienkārša http adrese tiek noraidīta —
   arī tālrunis to noraidītu.

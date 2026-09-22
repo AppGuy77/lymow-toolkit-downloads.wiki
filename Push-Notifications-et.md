@@ -48,7 +48,10 @@ loendis olevasse telefoni ja teatab, mida igaüks vastas.
 - **Telefon, mis kustutab oma brauseri andmed või ikooni**, kukub loendist ise välja esimesel korral, kui sõnum
   temani ei jõua, ja loend ütleb, miks. Lülita see sellest telefonist uuesti sisse.
 - **Luba lauaarvuti brauserid** laseb ka arvuti Chrome'il, Edge'il või Firefoxil neid vastu võtta, ilma
-  paigaldussammuta. Vaikimisi väljas; juba loendis olevad arvutid jäetakse vahele, kuni see on väljas.
+  paigaldussammuta. Vaikimisi väljas; juba loendis olevad arvutid jäetakse vahele, kuni see on väljas. Alates
+  **v2.7.1**-st hakkab lüliti kohe tööle, kui selle sisse lülitad — lülita see sisse ja seejärel **Lülita
+  sisse sellel arvutil** — ning brauser, mis tõuketeavitusi blokeerib (näiteks Brave), ütleb seda ja mida
+  muuta, selle asemel et vaikselt tõrkuda.
 - **Aadress telefonidele.** Eemallink või **Minu enda https-aadress**, kui käitad Toolkiti ees oma https-i
   (pöördpuhverserver päris sertifikaadiga). Tavalisest http-aadressist keeldutakse — telefon keelduks sellest
   samuti.

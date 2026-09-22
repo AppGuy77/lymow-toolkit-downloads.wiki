@@ -8,6 +8,19 @@ nevienu. Tie ir 🧰 pieejami tikai Toolkit, tie tiek veidoti no **katras jūsu 
 
 Tie atbild uz diviem dažādiem jautājumiem, un zināt, kurš ir kurš, ietaupa daudz minēšanas.
 
+## 🛰 Vairākas RTK bāzes *(v2.7.1)* 🧰
+
+Ja jums ir **vairāk nekā viena RTK bāzes stacija** — otra tālākai īpašuma daļai vai bāze, ko pārvietojat starp vietām —, katra saglabātā karte tika uzmērīta pret **vienu konkrētu bāzi**. Pļāvējs neieraksta, pret kuru, tāpēc kartes atjaunošana var atstāt pļāvēju piesaistītu nepareizajai bāzei: tas tad pļautu **ar nobīdi, kas vienāda ar attālumu starp abām bāzēm**, izmestu bāzu neatbilstības kļūdu un iekrāsotu karstuma kartes nepareizā vietā.
+
+**Iestatījumi → Multiple RTK** to atrisina:
+
+- Tas uzskaita jūsu **bāzes**. Tā, ko ziņo pļāvējs, jau ir tur — dodiet tai **nosaukumu**, ko atpazīsit (sērijas numura lauki ir pietiekami plati, lai to izlasītu). Pārējās pievienojiet pēc sērijas numura un nosaukuma.
+- Tas ļauj jums **piešķirt katru saglabāto karti bāzei**. Jebkura karte, ko **dublējat no Toolkit**, tiek apzīmogota ar bāzi, uz kuras tā izveidota, tāpēc tā aizpildās pati; vecākas kartes vienreiz iestatāt ar roku.
+- **Atjaunojot**, un **katrā vairāku karšu pļaušanas pārslēgšanā**, Toolkit **piesaista kartes bāzi, pirms pļāvējs sāk pļaut**, tāpēc tā pozīcija un abas karstuma kartes salāgojas.
+- Karte, kurai **nav piešķirta bāze**, patur bāzi, uz kuras pļāvējs ir tagad — dārzam ar vienu bāzi nekas nemainās, un tur šī lapa jums vispār nav vajadzīga.
+
+Šis attiecas tikai uz to, *kuru* bāzi pļāvējs klausās. Kur šī bāze ir *sasniedzama* — to rāda **Savienojuma karstuma** karte zemāk.
+
 ## Vispirms — divas lietas, kas var noiet greizi
 
 Jūsu pļāvējs nosaka savu pozīciju ar **RTK GPS**: tas saņem satelītu signālus *un* korekciju

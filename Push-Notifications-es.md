@@ -48,8 +48,7 @@ prueba** en la página envía una prueba a cada móvil de la lista e informa de 
   móviles por casa.
 - **Un móvil que borra los datos de su navegador o elimina el icono** sale de la lista por sí solo la
   primera vez que un mensaje no puede llegarle, y la lista dice por qué. Vuelve a activarlo desde ese móvil.
-- **Permitir navegadores de ordenador** deja que el Chrome, Edge o Firefox de un PC las reciba también, sin paso de
-  instalación. Desactivado por defecto; los PC que ya estén en la lista se saltan mientras está desactivado.
+- **Permitir navegadores de ordenador** deja que el Chrome, Edge o Firefox de un PC las reciba también, sin paso de instalación. Desactivado por defecto; los PC que ya estén en la lista se saltan mientras está desactivado. Desde la **v2.7.1**, el interruptor surte efecto en cuanto lo activas — actívalo y luego pulsa **Activar para este ordenador** — y un navegador que bloquea el push (Brave, por ejemplo) lo dice e indica qué cambiar, en lugar de fallar en silencio.
 - **Dirección para los móviles.** El enlace remoto, o **Mi propia dirección https** si tienes tu propio https
   delante del Toolkit (un proxy inverso con un certificado real). Una dirección http normal se rechaza —
   el móvil también la rechazaría.

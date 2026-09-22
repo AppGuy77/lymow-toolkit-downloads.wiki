@@ -32,7 +32,9 @@ ongeveer een minuut.
 terugkeert, wacht de update tot hij in het laadstation staat of inactief is. Een automatische update die
 tijdens een maaibeurt zou hebben gedraaid, wordt uitgesteld, niet overgeslagen.
 
-## Instellingen → Updates
+## Het tabblad Updates
+
+Vanaf **v2.7.1** is Updates **een eigen tabblad**, naast Overzicht, Afstandsbediening en Instellingen, in plaats van een sectie binnen Instellingen — zo is het makkelijk te vinden. Alles hieronder staat op dat tabblad.
 
 | Instelling | Wat het doet |
 |---|---|
@@ -50,7 +52,7 @@ Alleen echte releases worden ooit aangeboden. Testbuilds (`-inc`-versies) worden
 
 ## Terugdraaien
 
-**Instellingen → Updates → Versie om naar terug te draaien** installeert een eerdere versie.
+**Updates → Versie om naar terug te draaien** installeert een eerdere versie.
 
 **Je kunt alleen terugdraaien naar v1.44.0 en nieuwer.** Eerdere releases hebben geen updater aan boord, dus
 teruggaan naar zo'n versie zou je geen enkele manier meer geven om weer bij te werken, behalve handmatig opnieuw downloaden.

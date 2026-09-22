@@ -8,6 +8,28 @@ consommation cloud supplémentaire** — les données circulent déjà.
 
 Ils répondent à deux questions différentes, et savoir laquelle est laquelle évite bien des devinettes.
 
+## 🛰 Bases RTK multiples *(v2.7.1)* 🧰
+
+Si vous utilisez **plus d'une station de base RTK** — une deuxième pour une partie éloignée de la propriété, ou une
+base que vous déplacez d'un endroit à l'autre — chaque carte enregistrée a été relevée par rapport à **une base particulière**. La
+tondeuse n'enregistre pas laquelle, de sorte que restaurer une carte pourrait laisser la tondeuse liée à la mauvaise base :
+elle tondrait alors **décalée de la distance entre les deux bases**, générerait une erreur d'incompatibilité de base, et
+peindrait les cartes de chaleur au mauvais endroit.
+
+**Réglages → Multiple RTK** corrige cela :
+
+- Il liste vos **bases**. Celle que la tondeuse signale y figure déjà — donnez-lui un **nom** que vous
+  reconnaîtrez (les champs de numéro de série sont assez larges pour être lus). Ajoutez les autres par numéro de série et par nom.
+- Il vous permet d'**attribuer chaque carte enregistrée à une base**. Toute carte que vous **sauvegardez depuis le Toolkit** est
+  estampillée de la base sur laquelle elle a été faite, elle se remplit donc d'elle-même ; les cartes plus anciennes, vous les réglez une fois à la main.
+- Lors d'une **restauration**, et à **chaque changement d'une tonte multi-cartes**, le Toolkit **lie la base de la carte
+  avant que la tondeuse ne tonde**, de sorte que sa position et les deux cartes de chaleur s'alignent.
+- Une carte **sans base attribuée** conserve la base sur laquelle la tondeuse se trouve actuellement — rien ne change pour un
+  jardin à base unique, où vous n'avez jamais besoin de cette page.
+
+Il s'agit seulement de savoir à *quelle* base la tondeuse écoute. L'endroit où cette base est *joignable* relève de la carte de
+**Chaleur de liaison** ci-dessous.
+
 ## D'abord, les deux choses qui peuvent mal tourner
 
 Votre tondeuse se positionne avec le **GPS RTK** : elle reçoit les signaux satellites *et* un flux de

@@ -71,6 +71,12 @@ takže ich môžete obnoviť na tú istú kosačku alebo na inú, ktorú vlastn�
 
 👉 **[Mapy, zóny a zálohy](Maps-Zones-and-Backups-sk)**
 
+## 🛰 Multiple RTK 🧰 *(v2.7.1)*
+
+Pre pozemok s **viac ako jednou základňovou stanicou RTK**. Pomenujte každú základňu a priraďte každú uloženú mapu k tej základni, na ktorej bola zameraná, takže obnovenie mapy naviaže správnu základňu skôr, než kosačka začne kosiť, a jej poloha a teplotné mapy sedia. Pozemok s jednou základňou toto nikdy nepotrebuje.
+
+👉 **[Teplotné mapy RTK a spojenia](RTK-and-Link-Heat-Maps-sk)**
+
 ## 📷 Kamera — úrovne signálu 🧰
 
 Keď živá kamera stratí obraz, znova sa pripojí sama a Auto samo prepína medzi WiFi a 4G. Úrovne, ktoré oboje riadia, nastavíte tu, **pre každú kosačku**, a ukladajú sa priamo v Toolkite, takže každý prehliadač aj zariadenie, z ktorého sa prihlásite, používa rovnaké úrovne a aktualizácia ich zachová. Predvolené hodnoty sú presne to, čo Toolkit robil pred týmito ovládačmi.

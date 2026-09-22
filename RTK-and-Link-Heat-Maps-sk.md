@@ -6,6 +6,19 @@ Dve nezávislé teplotné vrstvy na mape, každá s vlastnými nastaveniami ⚙�
 
 Odpovedajú na dve rôzne otázky a vedieť, ktorá je ktorá, ušetrí veľa hádania.
 
+## 🛰 Viacero základní RTK *(v2.7.1)* 🧰
+
+Ak používate **viac ako jednu základňovú stanicu RTK** — druhú pre vzdialenú časť pozemku alebo základňu, ktorú presúvate medzi miestami — každá uložená mapa bola zameraná voči **jednej konkrétnej základni**. Kosačka si nezaznamenáva, voči ktorej, takže obnovenie mapy môže kosačku nechať naviazanú na nesprávnu základňu: potom by kosila **s posunom o vzdialenosť medzi oboma základňami**, vyhodila by chybu nezhody základní a teplotné mapy by vykreslila na nesprávnom mieste.
+
+**Nastavenia → Multiple RTK** to rieši:
+
+- Vypíše vaše **základne**. Tá, ktorú kosačka hlási, tam už je — dajte jej **názov**, ktorý spoznáte (polia so sériovým číslom sú dosť široké na čítanie). Ostatné pridajte podľa sériového čísla a názvu.
+- Umožní vám **priradiť každú uloženú mapu k základni**. Každá mapa, ktorú **zálohujete z Toolkitu**, je označená základňou, na ktorej vznikla, takže sa vyplní sama; staršie mapy nastavíte raz ručne.
+- Pri **obnovení** a pri **každom prepnutí počas kosenia s viacerými mapami** Toolkit **naviaže základňu mapy skôr, než kosačka začne kosiť**, takže jej poloha a obe teplotné mapy sedia.
+- Mapa **bez priradenej základne** si ponechá základňu, na ktorej je kosačka teraz — pre pozemok s jednou základňou sa nič nemení a túto stránku vôbec nikdy nepotrebujete.
+
+Toto sa týka len toho, *ktorú* základňu kosačka počúva. To, kde je táto základňa *dosiahnuteľná*, rieši **teplotná mapa spojenia** nižšie.
+
 ## Najprv dve veci, ktoré sa môžu pokaziť
 
 Vaša kosačka sa lokalizuje pomocou **RTK GPS**: dostáva satelitné signály *a zároveň* prúd korekcií z vašej **základňovej stanice RTK**, posielaný cez **rádiové spojenie LoRa**. Fungovať musia obe.

@@ -48,8 +48,7 @@ test** na stránce pošle jeden test na každý telefon v seznamu a oznámí, co
   pro dva tři telefony v domácnosti.
 - **Telefon, který smaže data prohlížeče nebo odstraní ikonu**, ze seznamu sám vypadne, jakmile ho
   zpráva poprvé nemůže zastihnout, a seznam řekne proč. Zapněte to znovu z toho telefonu.
-- **Povolit prohlížeče na počítači** nechá oznámení přijímat i Chrome, Edge nebo Firefox na počítači, bez
-  instalace. Ve výchozím stavu vypnuto; počítače, které už jsou v seznamu, se přeskakují, dokud je to vypnuté.
+- **Povolit prohlížeče na počítači** nechá oznámení přijímat i Chrome, Edge nebo Firefox na počítači, bez instalace. Ve výchozím stavu vypnuto; počítače, které už jsou v seznamu, se přeskakují, dokud je to vypnuté. Od verze **v2.7.1** se přepínač projeví hned, jak ho zapnete — zapněte ho a pak **Zapnout pro tento počítač** — a prohlížeč, který push blokuje (například Brave), to řekne a poradí, co změnit, místo aby tiše selhal.
 - **Adresa pro telefony.** Vzdálený odkaz, nebo **Vlastní adresa https**, pokud před Toolkitem provozujete
   vlastní https (reverzní proxy se skutečným certifikátem). Obyčejná adresa http je odmítnuta —
   telefon by ji odmítl také.

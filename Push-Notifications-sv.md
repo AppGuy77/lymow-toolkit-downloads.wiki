@@ -48,8 +48,11 @@ test** på sidan skickar ett test till varje telefon i listan och rapporterar va
   telefoner i ett hushåll är tanken.
 - **En telefon som rensar sina webbläsardata eller tar bort ikonen** tas bort från listan av sig själv
   första gången ett meddelande inte når den, och listan säger varför. Slå på det igen från den telefonen.
-- **Tillåt datorwebbläsare** låter en pc:s Chrome, Edge eller Firefox ta emot dem också, utan
-  installationssteg. Av som standard; pc-datorer som redan finns i listan hoppas över medan det är av.
+- **Tillåt webbläsare på datorn** låter en dators Chrome, Edge eller Firefox ta emot dem också,
+  utan något installationssteg. Av som standard; datorer som redan finns i listan hoppas över
+  medan det är av. Från **v2.7.1** börjar reglaget gälla i samma stund du slår på det — slå på det,
+  sedan **Slå på för den här datorn** — och en webbläsare som blockerar push (Brave, till exempel)
+  säger det och vad du ska ändra i stället för att misslyckas i tysthet.
 - **Adress för telefoner.** Bortalänken, eller **Min egen https-adress** om du kör egen https
   framför Toolkit (en omvänd proxy med ett riktigt certifikat). En ren http-adress avvisas —
   telefonen skulle också avvisa den.

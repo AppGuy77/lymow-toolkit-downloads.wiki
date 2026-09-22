@@ -32,7 +32,9 @@ maždaug minutę.
 važiuoja atgal, atnaujinimas laukia, kol ji bus stotelėje arba lauks neveikli. Automatinis atnaujinimas, kuris būtų
 vykęs pjovimo metu, atidedamas, o ne praleidžiamas.
 
-## Nustatymai → Atnaujinimai
+## Atnaujinimų skirtukas
+
+Nuo **v2.7.1** Atnaujinimai yra **atskiras skirtukas**, šalia Apžvalgos, Nuotolinio valdymo ir Nustatymų, o ne skiltis Nustatymuose — todėl jį lengva rasti. Viskas žemiau yra tame skirtuke.
 
 | Nustatymas | Ką jis daro |
 |---|---|
@@ -50,7 +52,7 @@ Siūlomos tik tikros išleistos versijos. Bandomosios versijos (`-inc` versijos)
 
 ## Ankstesnės versijos grąžinimas
 
-**Nustatymai → Atnaujinimai → Grąžinama versija** įdiegia ankstesnę versiją.
+**Atnaujinimai → Grąžinama versija** įdiegia ankstesnę versiją.
 
 **Grįžti galima tik į v1.44.0 ir naujesnes versijas.** Ankstesnėse versijose nėra atnaujinimo įrankio, todėl
 grįžę į vieną iš jų neturėtumėte kaip vėl atsinaujinti, nebent iš naujo atsisiųsdami rankiniu būdu.

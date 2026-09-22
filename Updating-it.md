@@ -24,7 +24,9 @@ Lo vedrai fermarsi, installare e tornare — la pagina si ricarica da sola quand
 
 **Non si aggiorna mai mentre il robot sta lavorando.** Se il robot sta tagliando, è in pausa, sta rientrando o tornando alla base, l'aggiornamento aspetta finché non è alla base o inattivo. Un aggiornamento automatico che sarebbe partito durante un taglio viene rimandato, non saltato.
 
-## Impostazioni → Aggiornamenti
+## La scheda Aggiornamenti
+
+Dalla **v2.7.1** Aggiornamenti è **una scheda a sé**, accanto a Panoramica, Controllo remoto e Impostazioni, invece di una sezione dentro Impostazioni — così è facile da trovare. Tutto ciò che segue si trova in quella scheda.
 
 | Impostazione | Cosa fa |
 |---|---|
@@ -40,7 +42,7 @@ Vengono proposte solo le versioni ufficiali. Le build di prova (versioni `-inc`)
 
 ## Tornare alla versione precedente
 
-**Impostazioni → Aggiornamenti → Versione precedente** installa una versione precedente.
+**Aggiornamenti → Versione precedente** installa una versione precedente.
 
 **Si può tornare solo alla v1.44.0 o successive.** Le versioni precedenti non contengono il sistema di aggiornamento, quindi tornare a una di quelle ti lascerebbe senza modo di aggiornare di nuovo, se non scaricando a mano. Il selettore non le propone.
 

@@ -71,6 +71,15 @@ mellan två klippare** som delar samma RTK-basstation. Säkerhetskopior är åte
 
 👉 **[Kartor, zoner och säkerhetskopior](Maps-Zones-and-Backups-sv)**
 
+## 🛰 Multiple RTK 🧰 *(v2.7.1)*
+
+För en tomt med **fler än en RTK-basstation**. Namnge varje bas och tilldela varje sparad karta
+den bas den mättes in mot, så att en återställning av en karta binder rätt bas innan klipparen
+börjar klippa och dess position och värmekartor hamnar rätt. En tomt med bara en bas behöver
+aldrig det här.
+
+👉 **[RTK- och länkvärmekartor](RTK-and-Link-Heat-Maps-sv)**
+
 ## 📷 Kamera — signalnivåer 🧰
 
 När livekameran tappar bilden återansluter den av sig själv, och Auto byter själv mellan WiFi och 4G. Nivåerna som styr båda ställer du in här, **per robot**, och de sparas på själva Toolkit, så alla webbläsare och enheter du loggar in från använder samma nivåer och en uppdatering behåller dem. Standardvärdena är exakt det Toolkit gjorde innan dessa inställningar fanns.

@@ -12,6 +12,8 @@ Sledujte dianie cez kameru kosačky a riaďte ju sami.
 
 Sledujte živú kameru a jazdite pomocou joysticku na obrazovke. **Šípky sa odomknú až vtedy, keď kamera skutočne beží naživo**, takže vždy vidíte, kam kosačku posielate. Otočte telefón — alebo na počítači kliknite na obrázku na tlačidlo **⛶** — pre zobrazenie na celú obrazovku s minimapou polohy. Na telefónoch je to **skutočné zobrazenie na celú obrazovku** vášho telefónu (lišty prehliadača zmiznú; iPhone si môže vyžiadať jedno klepnutie). Ak telefón celú obrazovku opustí — klávesnica, upozornenie, náhodné potiahnutie — vycentrované tlačidlo **⛶** na obrázku vás okamžite vráti späť. Stlačením **✕ Skončiť** zostanete mimo, kým znova neotočíte telefón alebo sami neklepnete na **⛶**.
 
+**Na telefóne spustíte kameru ťuknutím na obrázok** *(v2.7.1)*. Namiesto posúvania k tlačidlu ťuknite na oblasť kamery — je na nej nápis **ťuknutím spustíte kameru** — a kamera sa sama spustí a prejde na celú obrazovku na šírku. Joystick vždy sedí nad všetkým ostatným. **Minimapa polohy má veľkosť podľa vašej obrazovky**, zatvorí sa ťuknutím a znova sa otvorí tlačidlom **mapy** v rohu, takže nikdy nezakrýva joystick ani tlačidlá nožov.
+
 **Rýchlosť jazdy** sa dá nastaviť priamo tu na karte Ovládanie.
 
 > **Poznámka k „rýchlosti pohybu“:** *rýchlosť kosenia* kosačky sa nastavuje na začiatku kosenia, nie
@@ -25,7 +27,7 @@ Sledujte živú kameru a jazdite pomocou joysticku na obrazovke. **Šípky sa od
 Kamera prenáša obraz, či už je kosačka na vašej domácej **Wi-Fi**, alebo vonku na **4G/mobilnej sieti**.
 
 - **Najprv využíva Wi-Fi** (žiadne mobilné dáta) a sama prejde na 4G, pričom sa vráti na Wi-Fi vo chvíli, keď je tam kosačka opäť dostupná.
-- Stav vám **vždy povie, ktoré práve používate**, takže viete, kedy míňate mobilné dáta.
+- Stav vám **vždy povie, ktoré práve používate**, takže viete, kedy míňate mobilné dáta. Na telefóne je krátky — **🛜** pre Wi-Fi, **4G** pre mobilnú sieť — namiesto dlhého riadka, ktorý kedysi presahoval cez okraj obrazovky *(v2.7.1)*.
 - **Mimo domova, alebo keď sa priame spojenie nepodarí nadviazať, obraz prichádza „cez Toolkit“** (v2.1.8):
   Toolkit načíta kameru kosačky cez vašu domácu sieť a prenesie vám ju cez vlastné prihlásené spojenie —
   cez odkaz mimo domova, Home Assistant aj Nabu Casa. Zabezpečené stránky ho dekódujú softvérovo, iPhony
@@ -98,7 +100,7 @@ bežia na Turbo. Tam, kde rýchlosť naozaj nemožno zistiť počas ručného be
 
 Ručné riadenie už neznamená opustiť obraz. V celoobrazovkovom zobrazení tejto karty získate:
 
-- **Tlačidlá rýchlosti nožov** po pravej strane vedľa joysticku — Eco, Std, Pwr, Turbo a **Vypnuté**. Ak sa nože už točia, klepnutím na rýchlosť ju hneď zmeníte. Ak sú vypnuté, klepnutím na niektorú ich **spustíte**, takže sa najprv spýta a stále vyžaduje živú kameru.
+- **Tlačidlá rýchlosti nožov** — Eco, Std, Pwr, Turbo a **Vypnuté**. Od **v2.7.1** tvoria tesný rad **vycentrovaný tesne pod stavovou lištou**, takže už nezakrývajú tlačidlo mapy v rohu. Ak sa nože už točia, klepnutím na rýchlosť ju hneď zmeníte. Ak sú vypnuté, klepnutím na niektorú ich **spustíte**, takže sa najprv spýta a stále vyžaduje živú kameru.
 - **Rýchlosť jazdy** a **výška kosenia** pozdĺž spodného okraja. Rýchlosť jazdy sa použije okamžite (do kosačky sa nič neodošle, kým skutočne nezačnete riadiť); výška kosenia sa odošle, keď posuvník pustíte.
 - **Tlačidlá úloh** — **Pokračovať / Pozastaviť**, **Do stanice** a **Zrušiť úlohu** — takže môžete kosačku zastaviť, poslať do stanice alebo v nej pokračovať bez opustenia videa. Ak sa kosačka zastavila pre chybu, banner vám povie prečo a tlačidlo Do stanice sa zmení na **⚠ Vymazať chybu**. Tie isté tlačidlá sú aj pri vyskakovacej kamere na karte Prehľad, ktorá už nie je len na sledovanie.
 
@@ -110,9 +112,9 @@ Od **v1.50.2** posuvník výšky kosenia **sleduje stav kosačky** — zobrazuje
 
 ### Ako dostať ovládacie prvky z cesty *(v1.49)*
 
-Po niekoľkých sekundách bez dotyku sa prepínače mapy a lišta Jazda/Mechanizmus **stratia**, takže nevidíte nič okrem kamery. **Použitie joysticku ich okamžite skryje** — vtedy najviac potrebujete vidieť, kam idete. Klepnutie na obrázok ich hneď vráti späť a **Ponechať ovládacie prvky viditeľné** (spolu s prepínačmi mapy) miznutie natrvalo vypne.
+Po niekoľkých sekundách bez dotyku sa prepínače mapy a lišta Jazda/Mechanizmus **stratia**, takže nevidíte nič okrem kamery. **Použitie joysticku ich okamžite skryje** — vtedy najviac potrebujete vidieť, kam idete. Klepnutie na obrázok ich hneď vráti späť a **Ponechať ovládacie prvky viditeľné** (spolu s prepínačmi mapy) miznutie natrvalo vypne. Od **v2.7.1** sa počas jazdy **s nimi stratí aj riadok rýchlosti nožov** a pri dotyku sa vráti, takže nikdy nesedí nad tlačidlom mapy.
 
-**Tlačidlá nožov, Skončiť a riadok so živým stavom sa nikdy nestrácajú.** Ovládač zastavenia na stroji s točiacimi sa nožmi zostáva tam, kde naň dosiahnete.
+**Skončiť a riadok so živým stavom sa nikdy nestrácajú** a **joystick zostáva nad všetkým ostatným.** Nože sa stále točia iba vtedy, keď prichádza živý obraz z kamery (vynucuje to Toolkit, nie prehliadač), takže pustenie obrázka nikdy nie je spôsob, ako nechať nože bežať bez dozoru.
 
 Tam, kde video nevyplní celú obrazovku, sedia prepínače mapy v čiernom pruhu vedľa neho namiesto nad trávou a lišta Jazda/Mechanizmus sedí úplne na spodnom okraji, kde už výhľad zakrýva samotný kosiaci mechanizmus kosačky.
 

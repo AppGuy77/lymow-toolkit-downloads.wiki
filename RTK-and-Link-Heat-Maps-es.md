@@ -8,6 +8,19 @@ uso adicional de la nube**: los datos ya están circulando.
 
 Responden a dos preguntas distintas, y saber cuál es cuál ahorra mucho tanteo.
 
+## 🛰 Múltiples bases RTK *(v2.7.1)* 🧰
+
+Si usas **más de una estación base RTK** — una segunda para una parte alejada de la propiedad, o una base que mueves entre distintos sitios — cada mapa guardado se levantó con **una base concreta**. El robot no registra con cuál, así que al restaurar un mapa el robot podría quedar vinculado a la base equivocada: entonces cortaría **desplazado por la distancia entre las dos bases**, daría un error de base incorrecta y pintaría los mapas de calor en el lugar equivocado.
+
+**Ajustes → Multiple RTK** lo soluciona:
+
+- Muestra tus **bases**. La que informa el robot ya está ahí — dale un **nombre** que reconozcas (los campos de número de serie son lo bastante anchos para leerlos). Añade las demás por número de serie y nombre.
+- Te permite **asignar cada mapa guardado a una base**. Cualquier mapa del que **hagas una copia de seguridad desde el Toolkit** queda marcado con la base en la que se hizo, así que se rellena por sí solo; los mapas más antiguos los configuras una vez a mano.
+- Al **restaurar**, y en **cada cambio de un corte multimapa**, el Toolkit **vincula la base del mapa antes de que el robot corte**, así que su posición y ambos mapas de calor coinciden.
+- Un mapa **sin base asignada** conserva la base en la que está el robot ahora — nada cambia para un jardín con una sola base, donde nunca necesitas esta página en absoluto.
+
+Esto trata solo de *a qué* base escucha el robot. Dónde es *accesible* esa base es el **Mapa de calor del enlace** de más abajo.
+
 ## Primero, las dos cosas que pueden fallar
 
 Tu robot se posiciona con **GPS RTK**: recibe señales de satélite *y* un flujo de correcciones

@@ -8,6 +8,26 @@ alcun traffico cloud** — i dati stanno già arrivando.
 
 Rispondono a due domande diverse, e sapere quale è quale risparmia un sacco di tentativi.
 
+## 🛰 Basi RTK multiple *(v2.7.1)* 🧰
+
+Se usi **più di una stazione base RTK** — una seconda per una parte lontana della proprietà, o una base che sposti tra un punto e l'altro — ogni mappa salvata è stata rilevata rispetto a **una base particolare**. Il robot non registra quale, quindi ripristinare una mappa potrebbe lasciare il robot vincolato alla base sbagliata: taglierebbe allora **spostato della distanza tra le due basi**, genererebbe un errore di base non corrispondente e dipingerebbe le mappe di calore nel posto sbagliato.
+
+**Impostazioni → Multiple RTK** risolve il problema:
+
+- Elenca le tue **basi**. Quella che il robot riporta è già presente — dalle un **nome** che
+  riconoscerai (i campi del numero di serie sono abbastanza larghi da leggere). Aggiungi le altre
+  per numero di serie e nome.
+- Ti permette di **assegnare ogni mappa salvata a una base**. Ogni mappa di cui **fai il backup dal
+  Toolkit** viene contrassegnata con la base su cui è stata creata, così si compila da sola; le
+  mappe più vecchie le imposti una volta a mano.
+- A un **ripristino**, e a **ogni cambio in una sequenza multi-mappa**, il Toolkit **vincola la
+  base della mappa prima che il robot tagli**, così la sua posizione ed entrambe le mappe di calore
+  si allineano.
+- Una mappa **senza base assegnata** mantiene la base su cui il robot si trova adesso — non cambia
+  nulla per un giardino con una sola base, dove questa pagina non serve affatto.
+
+Questo riguarda solo *quale* base il robot ascolta. Dove quella base è *raggiungibile* lo dice la **mappa di calore collegamento** qui sotto.
+
 ## Prima di tutto, le due cose che possono andare storte
 
 Il tuo robot si posiziona con il **GPS RTK**: riceve i segnali dei satelliti *e* un flusso di correzioni

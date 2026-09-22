@@ -8,6 +8,19 @@ nebo žádnou. Jsou 🧰 pouze v Toolkitu, sestavují se z **každého sekání,
 
 Odpovídají na dvě různé otázky a vědět, která je která, ušetří spoustu hádání.
 
+## 🛰 Více základen RTK *(v2.7.1)* 🧰
+
+Pokud provozujete **více než jednu základnovou stanici RTK** — druhou pro vzdálenou část pozemku, nebo základnu, kterou přesouváte mezi místy — každá uložená mapa byla zaměřena vůči **jedné konkrétní základně**. Sekačka si nezaznamenává, vůči které, takže obnovení mapy může nechat sekačku navázanou na špatnou základnu: pak by sekala **s posunem o vzdálenost mezi oběma základnami**, vyhodila by chybu neshody základny a vykreslila by teplotní mapy na špatném místě.
+
+**Nastavení → Multiple RTK** to řeší:
+
+- Vypisuje vaše **základny**. Ta, kterou sekačka hlásí, tam už je — dejte jí **název**, který poznáte (políčka se sériovým číslem jsou dost široká, aby se dala přečíst). Ostatní přidejte podle sériového čísla a názvu.
+- Umožňuje **přiřadit každou uloženou mapu k základně**. Každá mapa, kterou **zálohujete z Toolkitu**, je označena základnou, na které vznikla, takže se vyplní sama; starší mapy nastavíte jednou ručně.
+- Při **obnovení** a při **každém přepnutí během běhu s více mapami** Toolkit **naváže základnu mapy dřív, než sekačka začne sekat**, takže se její poloha i obě teplotní mapy srovnají.
+- Mapa **bez přiřazené základny** si ponechá základnu, na které je sekačka právě teď — pro zahradu s jedinou základnou se nic nemění a tuto stránku vůbec nikdy nepotřebujete.
+
+Tady jde jen o to, *kterou* základnu sekačka poslouchá. Kde je ta základna *dosažitelná*, řeší **Teplotní mapa spojení** níže.
+
 ## Nejprve dvě věci, které se mohou pokazit
 
 Vaše sekačka se v prostoru orientuje pomocí **RTK GPS**: přijímá signály ze satelitů *a* korekční

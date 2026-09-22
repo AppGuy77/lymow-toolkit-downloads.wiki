@@ -71,6 +71,12 @@ ze herstellen op dezelfde maaier of op een andere die je bezit.
 
 👉 **[Kaarten, zones en back-ups](Maps-Zones-and-Backups-nl)**
 
+## 🛰 Multiple RTK 🧰 *(v2.7.1)*
+
+Voor een tuin met **meer dan één RTK-basisstation**. Geef elk basisstation een naam en wijs elke opgeslagen kaart toe aan het basisstation waarop hij is ingemeten, zodat het herstellen van een kaart het juiste basisstation koppelt voordat de maaier gaat maaien en zijn positie en heatmaps kloppen. Een tuin met één basisstation heeft dit nooit nodig.
+
+👉 **[RTK- en verbindingskaarten](RTK-and-Link-Heat-Maps-nl)**
+
 ## 📷 Camera — signaalniveaus 🧰
 
 Als de livecamera haar beeld verliest, verbindt ze vanzelf opnieuw, en Auto schakelt zelf tussen wifi en 4G. De niveaus die beide sturen stelt u hier in, **per maaier**, en ze worden op de Toolkit zelf opgeslagen, zodat elke browser en elk apparaat waarop u zich aanmeldt dezelfde niveaus gebruikt en een update ze bewaart. De standaardwaarden zijn precies wat de Toolkit deed voordat deze regelaars bestonden.

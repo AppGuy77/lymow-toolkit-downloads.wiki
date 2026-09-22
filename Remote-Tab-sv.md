@@ -18,6 +18,13 @@ iPhone kan be om ett tryck). Om telefonen lämnar helskärmen — tangentbord, a
 oavsiktligt svep — tar en centrerad **⛶**-knapp på bilden dig direkt tillbaka. Trycker du på
 **✕ Avsluta** stannar du utanför tills du vrider igen eller trycker på **⛶** själv.
 
+**På en telefon trycker du på bilden för att starta kameran** *(v2.7.1)*. I stället för att
+scrolla till en knapp trycker du på kameraytan — det står **tryck för att starta kameran** — och
+den startar och går över till helskärm i liggande läge av sig själv. Joysticken ligger alltid
+överst på allt annat. Positions-**minikartan är anpassad efter din skärm**, stängs med ett tryck
+och öppnas igen från **karta**-knappen i hörnet, så den täcker aldrig joysticken eller
+knivknapparna.
+
 **Körhastigheten** går att ställa in direkt i fliken Fjärrstyrning.
 
 > **Om ”klipphastighet”:** klipparens *klipp*hastighet ställs in vid starten av en klippning, inte
@@ -32,8 +39,9 @@ Kameran strömmar oavsett om klipparen är på ditt **Wi-Fi** hemma eller ute p�
 
 - Den **använder Wi-Fi först** (ingen mobildata) och går över till 4G på egen hand, och byter tillbaka
   till Wi-Fi så fort klipparen går att nå där igen.
-- Statusen **talar alltid om vilken du är på**, så att du vet när du förbrukar
-  mobildata.
+- Statusen **talar alltid om vilken du är på**, så att du vet när du förbrukar mobildata. På en
+  telefon är den kort — **🛜** för Wi-Fi, **4G** för mobildata — i stället för en lång rad som förr
+  gick ut över skärmens kant *(v2.7.1)*.
 - **Borta hemifrån, eller när den direkta länken inte kommer till stånd, kommer bilden ”via Toolkit”** (v2.1.8):
   Toolkit hämtar klipparens kamera över ditt hemnätverk och reläar den till dig över sin egen inloggade
   anslutning — genom bortalänken, Home Assistant och Nabu Casa. Säkra sidor avkodar den i programvara,
@@ -122,9 +130,10 @@ körs manuellt **stoppar Toolkit dem** hellre än att visa dig något okänt.
 
 Att köra för hand innebär inte längre att du lämnar bilden. I den här flikens helskärmsvy får du:
 
-- **Knivhastighetsknappar** längs högerkanten, bredvid joysticken — Eco, Std, Pwr, Turbo och **Av**.
-  Om knivarna redan snurrar byter ett tryck på en hastighet direkt. Om de är av
-  **startar** ett tryck dem, så den frågar först och kräver fortfarande livekameran.
+- **Knivhastighetsknappar** — Eco, Std, Pwr, Turbo och **Av**. Från **v2.7.1** är de en tät rad
+  **centrerad precis under statusfältet**, så de täcker inte längre kartknappen i hörnet. Om
+  knivarna redan snurrar byter ett tryck på en hastighet direkt. Om de är av **startar** ett tryck
+  dem, så den frågar först och kräver fortfarande livekameran.
 - **Körhastighet** och **klipphöjd** längs nederkanten. Körhastigheten gäller direkt (inget
   skickas till klipparen förrän du faktiskt styr); klipphöjden skickas när du släpper reglaget.
 - **Uppdragsknappar** — **Återuppta / Pausa**, **Docka** och **Avbryt uppdrag** — så att du kan stoppa, docka eller
@@ -147,13 +156,17 @@ joysticken förblir aktiv, så att röra den tar dig direkt tillbaka in.
 
 ### Få undan reglagen *(v1.49)*
 
-Efter några sekunder utan beröring **tonas** kartreglagen och Kör/Klippaggregat-fältet **bort**, så att du ser
-inget annat än kameran. **Joysticken rensar dem omedelbart** — det är då du bäst behöver
-se vart du är på väg. Ett tryck på bilden tar dem direkt tillbaka, och **Håll reglagen synliga**
-(bland kartreglagen) stänger av bortoningen för gott.
+Efter några sekunder utan beröring **tonas** kartreglagen och Kör/Klippaggregat-fältet **bort**,
+så att du ser inget annat än kameran. **Att använda joysticken rensar dem omedelbart** — det är då
+du bäst behöver se vart du är på väg. Ett tryck på bilden tar dem direkt tillbaka, och **Håll
+reglagen synliga** (bland kartreglagen) stänger av bortoningen för gott. Från **v2.7.1** **tonas
+knivhastighetsraden bort med dem** medan du kör och kommer tillbaka vid en beröring, så den ligger
+aldrig över kartknappen.
 
-**Knivknapparna, Avsluta och livestatusraden tonas aldrig bort.** Ett stoppreglage på en maskin med
-snurrande knivar ligger kvar där du når det.
+**Avsluta och livestatusraden tonas aldrig bort**, och **joysticken ligger överst på allt.**
+Knivarna snurrar fortfarande bara medan en livebild från kameran kommer fram (upprätthålls av
+Toolkit, inte av webbläsaren), så att släppa bilden är aldrig ett sätt att lämna knivar snurrande
+utan uppsikt.
 
 Där videon inte fyller skärmen sitter kartreglagen i det svarta fältet bredvid den i stället för
 över gräset, och Kör/Klippaggregat-fältet sitter längst ned vid kanten, där klipparens eget klippaggregat

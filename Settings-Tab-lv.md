@@ -71,6 +71,12 @@ tās atjaunot tajā pašā pļāvējā vai citā, kas jums pieder.
 
 👉 **[Kartes, zonas un rezerves kopijas](Maps-Zones-and-Backups-lv)**
 
+## 🛰 Multiple RTK 🧰 *(v2.7.1)*
+
+Dārzam ar **vairāk nekā vienu RTK bāzes staciju**. Nosauciet katru bāzi un piešķiriet katru saglabāto karti tai bāzei, pret kuru tā uzmērīta, lai kartes atjaunošana piesaistītu pareizo bāzi, pirms pļāvējs sāk pļaut, un tā pozīcija un karstuma kartes salāgotos. Dārzam ar vienu bāzi tas nekad nav vajadzīgs.
+
+👉 **[RTK un savienojuma karstuma kartes](RTK-and-Link-Heat-Maps-lv)**
+
 ## 📷 Kamera — signāla līmeņi 🧰
 
 Kad tiešraides kamera zaudē attēlu, tā pati atkal pieslēdzas, un Auto pats pārslēdzas starp WiFi un 4G. Līmeņus, kas vada abus, iestatāt šeit, **katram pļāvējam**, un tie tiek saglabāti pašā Toolkit, tāpēc katrs pārlūks un ierīce, no kuras pierakstāties, izmanto tos pašus līmeņus un atjauninājums tos saglabā. Noklusējuma vērtības ir tieši tas, ko Toolkit darīja pirms šiem regulatoriem.

@@ -49,7 +49,9 @@ test** on the page sends one test to every phone in the list and reports what ea
 - **A phone that clears its browser data or deletes the icon** is dropped from the list by itself the
   first time a message cannot reach it, and the list says why. Turn it on again from that phone.
 - **Allow desktop browsers** lets a PC's Chrome, Edge or Firefox receive them too, with no install
-  step. Off by default; PCs already in the list are skipped while it is off.
+  step. Off by default; PCs already in the list are skipped while it is off. From **v2.7.1** the
+  switch takes effect the moment you turn it on — turn it on, then **Turn on for this computer** — and
+  a browser that blocks push (Brave, for one) says so with what to change instead of failing quietly.
 - **Address for phones.** The away link, or **My own https address** if you run your own https in
   front of the Toolkit (a reverse proxy with a real certificate). A plain http address is refused —
   the phone would refuse it too.

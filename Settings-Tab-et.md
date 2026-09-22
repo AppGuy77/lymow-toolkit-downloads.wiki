@@ -53,6 +53,15 @@ need taastada samale niidukile või mõnele teisele, mis sulle kuulub.
 
 👉 **[Kaardid, tsoonid ja varukoopiad](Maps-Zones-and-Backups-et)**
 
+## 🛰 Multiple RTK 🧰 *(v2.7.1)*
+
+Kinnistule, kus on **rohkem kui üks RTK tugijaam**. Anna igale tugijaamale nimi ja määra iga salvestatud
+kaart tugijaamale, mille peal see kaardistati, nii et kaardi taastamisel seotakse õige tugijaam enne, kui
+niiduk niitma hakkab, ning selle asukoht ja soojuskaardid langevad kokku. Ühe tugijaamaga kinnistu ei vaja
+seda kunagi.
+
+👉 **[RTK ja ühenduse soojuskaardid](RTK-and-Link-Heat-Maps-et)**
+
 ## 📷 Kaamera — signaalitasemed 🧰
 
 Kui otsekaamera pildi kaotab, ühendab see ise uuesti, ja Auto lülitub ise WiFi ja 4G vahel. Mõlemat juhtivad tasemed seate siin, **niiduki kaupa**, ja need salvestatakse Toolkitis endas, nii et iga brauser ja seade, millest sisse logite, kasutab samu tasemeid ja uuendus säilitab need. Vaikeväärtused on täpselt see, mida Toolkit tegi enne neid liugureid.

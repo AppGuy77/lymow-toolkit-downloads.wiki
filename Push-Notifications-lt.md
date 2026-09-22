@@ -47,8 +47,7 @@ pranešimai → Pasirinkti…** atveria kiekvieną žinutę su savu įjungimo ju
   du ar trys namų ūkio telefonai.
 - **Telefonas, išvalęs naršyklės duomenis ar ištrynęs piktogramą**, iš sąrašo pašalinamas pats, kai pirmą
   kartą žinutė jo nepasiekia, o sąrašas pasako kodėl. Vėl įjunkite iš to telefono.
-- **Leisti kompiuterių naršykles** leidžia juos gauti ir kompiuterio Chrome, Edge ar Firefox, be jokio diegimo
-  žingsnio. Pagal numatymą išjungta; kol išjungta, sąraše jau esantys kompiuteriai praleidžiami.
+- **Leisti kompiuterių naršykles** leidžia juos gauti ir kompiuterio Chrome, Edge ar Firefox, be jokio diegimo žingsnio. Pagal numatymą išjungta; kol išjungta, sąraše jau esantys kompiuteriai praleidžiami. Nuo **v2.7.1** jungiklis įsigalioja vos jį įjungus — įjunkite jį, tada spauskite **Įjungti šiam kompiuteriui** — o naršyklė, kuri blokuoja tiesioginius pranešimus (pavyzdžiui, Brave), tai pasako ir nurodo, ką pakeisti, užuot tyliai neveikusi.
 - **Adresas telefonams.** Išorinė nuoroda arba **Mano paties https adresas**, jei prieš Toolkit naudojate savo https
   (atvirkštinį tarpinį serverį su tikru sertifikatu). Paprastas http adresas atmetamas —
   telefonas jį irgi atmestų.

@@ -72,6 +72,12 @@ v cloudu, takže je můžete obnovit na stejnou sekačku nebo na jinou, kterou v
 
 👉 **[Mapy, zóny a zálohy](Maps-Zones-and-Backups-cs)**
 
+## 🛰 Multiple RTK 🧰 *(v2.7.1)*
+
+Pro zahradu s **více než jednou základnovou stanicí RTK**. Pojmenujte každou základnu a přiřaďte každou uloženou mapu k základně, na které byla zaměřena, takže obnovení mapy naváže správnou základnu dřív, než sekačka začne sekat, a její poloha i teplotní mapy se srovnají. Zahrada s jedinou základnou to nikdy nepotřebuje.
+
+👉 **[Teplotní mapy RTK a spojení](RTK-and-Link-Heat-Maps-cs)**
+
 ## 📷 Kamera — úrovně signálu 🧰
 
 Když živá kamera ztratí obraz, znovu se připojí sama a Auto samo přepíná mezi WiFi a 4G. Úrovně, které obojí řídí, nastavíte zde, **pro každou sekačku**, a ukládají se přímo v Toolkitu, takže každý prohlížeč i zařízení, ze kterého se přihlásíte, používá stejné úrovně a aktualizace je zachová. Výchozí hodnoty jsou přesně to, co Toolkit dělal před těmito ovladači.

@@ -8,6 +8,29 @@ consumo extra na nuvem** — os dados já estão a circular.
 
 Respondem a duas perguntas diferentes, e saber qual é qual poupa muita adivinhação.
 
+## 🛰 Múltiplas bases RTK *(v2.7.1)* 🧰
+
+Se tiver **mais do que uma estação base RTK** — uma segunda para uma parte afastada da propriedade, ou uma
+base que muda de sítio — cada mapa guardado foi levantado em relação a **uma base específica**. O robô não
+regista qual, por isso restaurar um mapa pode deixar o robô vinculado à base errada: ele cortaria então
+**desviado pela distância entre as duas bases**, daria um erro de incompatibilidade de base e pintaria os
+mapas de calor no sítio errado.
+
+**Definições → Multiple RTK** resolve isso:
+
+- Lista as suas **bases**. A que o robô reporta já lá está — dê-lhe um **nome** que reconheça (os campos do
+  número de série são largos o suficiente para se lerem). Adicione as outras por número de série e nome.
+- Permite-lhe **atribuir cada mapa guardado a uma base**. Qualquer mapa de que faça **cópia de segurança a
+  partir do Toolkit** é marcado com a base em que foi feito, por isso preenche-se sozinho; os mapas mais
+  antigos define-os uma vez à mão.
+- Num **restauro**, e a **cada mudança numa execução com vários mapas**, o Toolkit **vincula a base do mapa
+  antes de o robô cortar**, por isso a sua posição e ambos os mapas de calor ficam alinhados.
+- Um mapa **sem base atribuída** mantém a base em que o robô está agora — nada muda para um jardim com uma só
+  base, onde nunca precisa mesmo desta página.
+
+Isto trata apenas de *qual* base o robô ouve. Onde essa base está *acessível* é o mapa de **Calor da
+ligação** aqui em baixo.
+
 ## Primeiro, as duas coisas que podem correr mal
 
 O seu robô posiciona-se com **RTK GPS**: recebe sinais de satélite *e* um fluxo de correção

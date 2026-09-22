@@ -32,7 +32,9 @@ alrededor de un minuto.
 volviendo, la actualización espera a que esté acoplado o en reposo. Una actualización automática que habría
 coincidido con un corte se aplaza, no se omite.
 
-## Ajustes → Actualizaciones
+## La pestaña Actualizaciones
+
+Desde la **v2.7.1**, Actualizaciones es **su propia pestaña**, junto a Resumen, Control remoto y Ajustes, en lugar de una sección dentro de Ajustes — así es fácil de encontrar. Todo lo que sigue está en esa pestaña.
 
 | Ajuste | Qué hace |
 |---|---|
@@ -50,7 +52,7 @@ Solo se ofrecen versiones reales. Las compilaciones de prueba (versiones `-inc`)
 
 ## Volver a una versión anterior
 
-**Ajustes → Actualizaciones → Versión a la que volver** instala una versión anterior.
+**Actualizaciones → Versión a la que volver** instala una versión anterior.
 
 **Solo se puede volver a la v1.44.0 o posteriores.** Las versiones anteriores no llevan actualizador, así que
 volver a una de ellas te dejaría sin forma de actualizar de nuevo salvo descargando a mano.

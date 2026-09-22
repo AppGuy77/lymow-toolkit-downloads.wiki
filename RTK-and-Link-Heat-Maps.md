@@ -8,6 +8,28 @@ extra cloud usage** — the data is already flowing.
 
 They answer two different questions, and knowing which is which saves a lot of guessing.
 
+## 🛰 Multiple RTK bases *(v2.7.1)* 🧰
+
+If you run **more than one RTK base station** — a second one for a far part of the property, or a
+base you move between spots — every saved map was surveyed against **one particular base**. The
+mower does not record which one, so restoring a map could leave the mower bound to the wrong base:
+it would then mow **offset by the distance between the two bases**, throw a base-mismatch error, and
+paint the heat maps in the wrong place.
+
+**Settings → Multiple RTK** fixes that:
+
+- It lists your **bases**. The one the mower reports is already there — give it a **name** you'll
+  recognize (the serial fields are wide enough to read). Add the others by serial and name.
+- It lets you **assign each saved map to a base**. Any map you **back up from the Toolkit** is
+  stamped with the base it was made on, so it fills in by itself; older maps you set once by hand.
+- On a **restore**, and at **each switch of a multi-map run**, the Toolkit **binds the map's base
+  before the mower mows**, so its position and both heat maps line up.
+- A map with **no base assigned** keeps the base the mower is on now — nothing changes for a
+  single-base yard, where you never need this page at all.
+
+This is only about *which* base the mower listens to. Where that base is *reachable* is the **Link
+heat** map below.
+
 ## First, the two things that can go wrong
 
 Your mower positions itself with **RTK GPS**: it gets satellite signals *and* a correction

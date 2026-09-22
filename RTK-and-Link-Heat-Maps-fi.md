@@ -8,6 +8,19 @@ ei kumpaakaan. Ne ovat 🧰 vain Toolkitin ominaisuus, ne rakentuvat **jokaisest
 
 Ne vastaavat kahteen eri kysymykseen, ja sen tietäminen, kumpi on kumpi, säästää paljon arvailua.
 
+## 🛰 Useita RTK-tukiasemia *(v2.7.1)* 🧰
+
+Jos käytät **useampaa kuin yhtä RTK-tukiasemaa** — toista kiinteistön kaukaista osaa varten tai tukiasemaa, jota siirrät paikasta toiseen — jokainen tallennettu kartta on kartoitettu **yhtä tiettyä tukiasemaa** vasten. Leikkuri ei tallenna, mikä niistä, joten kartan palauttaminen voisi jättää leikkurin sidotuksi väärään tukiasemaan: se leikkaisi silloin **kahden tukiaseman välisen etäisyyden verran siirtyneenä**, antaisi tukiaseman ristiriitavirheen ja maalaisi lämpökartat väärään paikkaan.
+
+**Asetukset → Multiple RTK** korjaa tämän:
+
+- Se listaa **tukiasemasi**. Se, jonka leikkuri ilmoittaa, on jo siellä — anna sille **nimi**, jonka tunnistat (sarjanumerokentät ovat tarpeeksi leveät luettaviksi). Lisää muut sarjanumerolla ja nimellä.
+- Sen avulla voit **liittää kunkin tallennetun kartan tukiasemaan**. Jokainen kartta, jonka **varmuuskopioit Toolkitissa**, leimataan sillä tukiasemalla, jolla se tehtiin, joten se täyttyy itsestään; vanhemmat kartat asetat kerran käsin.
+- **Palautuksen** yhteydessä ja **monikarttaisen ajon jokaisella vaihdolla** Toolkit **sitoo kartan tukiaseman ennen kuin leikkuri leikkaa**, joten sen sijainti ja molemmat lämpökartat osuvat kohdalleen.
+- Kartta, jolle **ei ole liitetty tukiasemaa**, pitää sen tukiaseman, jolla leikkuri nyt on — mikään ei muutu yhden tukiaseman pihalla, jolla et koskaan tarvitse tätä sivua lainkaan.
+
+Tässä on kyse vain siitä, *mitä* tukiasemaa leikkuri kuuntelee. Se, missä kyseinen tukiasema on *tavoitettavissa*, on alla oleva **Yhteyskartta**.
+
 ## Ensin ne kaksi asiaa, jotka voivat mennä vikaan
 
 Leikkuri paikantaa itsensä **RTK GPS**:llä: se saa satelliittisignaaleja *ja* korjausvirran

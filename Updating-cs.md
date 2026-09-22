@@ -32,7 +32,9 @@ zhruba minutu.
 se vrací, aktualizace počká, dokud není ve stanici nebo nečinná. Automatická aktualizace, která by proběhla
 během sekání, se odloží, nikoli přeskočí.
 
-## Nastavení → Aktualizace
+## Karta Aktualizace
+
+Od verze **v2.7.1** je Aktualizace **samostatná karta**, vedle Přehledu, Ovládání a Nastavení, místo sekce uvnitř Nastavení — takže se snadno najde. Vše níže je na této kartě.
 
 | Nastavení | Co dělá |
 |---|---|
@@ -50,7 +52,7 @@ Nabízejí se jen skutečná vydání. Testovací sestavení (verze `-inc`) se n
 
 ## Návrat na starší verzi
 
-**Nastavení → Aktualizace → Verze pro návrat** nainstaluje dřívější verzi.
+**Aktualizace → Verze pro návrat** nainstaluje dřívější verzi.
 
 **Vrátit se lze pouze na v1.44.0 a novější.** Dřívější vydání v sobě nemají aktualizační mechanismus, takže
 návrat na ně by vás připravil o možnost znovu aktualizovat jinak než ručním stažením.

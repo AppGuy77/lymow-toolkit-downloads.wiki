@@ -70,6 +70,14 @@ Sichere deine aktuelle Karte, **benenne** deine Sicherungen, **stelle** eine ges
 
 👉 **[Karten, Zonen und Sicherungen](Maps-Zones-and-Backups-de)**
 
+## 🛰 Multiple RTK 🧰 *(v2.7.1)*
+
+Für einen Garten mit **mehr als einer RTK-Basisstation**. Benenne jede Basis und ordne jede gespeicherte Karte der
+Basis zu, auf der sie vermessen wurde, sodass das Wiederherstellen einer Karte die richtige Basis bindet, bevor der Mäher mäht, und
+seine Position und die Heatmaps zusammenpassen. Ein Garten mit nur einer Basis braucht das nie.
+
+👉 **[RTK- und Verbindungs-Heatmaps](RTK-and-Link-Heat-Maps-de)**
+
 ## 📷 Kamera — Signalpegel 🧰
 
 Verliert die Live-Kamera ihr Bild, verbindet sie sich von selbst neu, und Auto wechselt selbstständig zwischen WLAN und 4G. Die Pegel, die beides steuern, legen Sie hier fest, **je Mäher**, und sie werden auf dem Toolkit selbst gespeichert, sodass jeder Browser und jedes Gerät, an dem Sie sich anmelden, dieselben Pegel nutzt und ein Update sie behält. Die Standardwerte sind genau das, was das Toolkit vor diesen Reglern tat.

@@ -49,7 +49,9 @@ prova** nella pagina invia una prova a ogni telefono in elenco e riporta cosa ha
 - **Un telefono che cancella i dati del browser o elimina l'icona** viene tolto dall'elenco da solo la
   prima volta che un messaggio non lo raggiunge, e l'elenco dice perché. Riattivale da quel telefono.
 - **Consenti i browser desktop** permette anche a Chrome, Edge o Firefox di un PC di riceverle, senza nessun passaggio
-  di installazione. Disattivo per impostazione predefinita; i PC già in elenco vengono saltati finché è disattivo.
+  di installazione. Disattivo per impostazione predefinita; i PC già in elenco vengono saltati finché è disattivo. Dalla
+  **v2.7.1** l'interruttore ha effetto nel momento in cui lo attivi — attivalo, poi **Attiva per questo computer** — e
+  un browser che blocca il push (Brave, per esempio) lo dice indicando cosa cambiare, invece di fallire in silenzio.
 - **Indirizzo per i telefoni.** Il link da fuori, oppure **Il mio indirizzo https** se hai un tuo https davanti
   al Toolkit (un reverse proxy con un certificato vero). Un semplice indirizzo http viene rifiutato —
   lo rifiuterebbe anche il telefono.

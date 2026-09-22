@@ -18,6 +18,8 @@ el iPhone puede pedir un toque). Si el móvil sale de pantalla completa — tecl
 deslizamiento accidental — un botón **⛶** centrado sobre la imagen te devuelve directamente. Pulsar
 **✕ Salir** te mantiene fuera hasta que vuelvas a girar el móvil o toques **⛶** tú mismo.
 
+**En el móvil, toca la imagen para iniciar la cámara** *(v2.7.1)*. En lugar de desplazarte hasta un botón, toca la zona de la cámara — dice **toca para iniciar la cámara** — y arranca y pasa a pantalla completa en horizontal por sí sola. El joystick siempre queda por encima de todo lo demás. El **minimapa de posición se ajusta al tamaño de tu pantalla**, se cierra con un toque y se vuelve a abrir desde el botón del **mapa** de la esquina, así que nunca tapa el joystick ni los botones de las cuchillas.
+
 La **velocidad de conducción** se ajusta ahí mismo, en la pestaña Control remoto.
 
 > **Nota sobre la «velocidad de desplazamiento»:** la velocidad de *corte* del robot se fija al inicio de un corte, no
@@ -32,8 +34,7 @@ La cámara transmite tanto si el robot está en la **Wi-Fi** de casa como fuera,
 
 - **Usa primero la Wi-Fi** (sin datos móviles) y pasa al 4G por sí sola, volviendo
   a la Wi-Fi en cuanto el robot vuelve a ser accesible por ella.
-- El estado **siempre te dice en cuál estás**, para que sepas cuándo estás gastando
-  datos móviles.
+- El estado **siempre te dice en cuál estás**, para que sepas cuándo estás gastando datos móviles. En el móvil es corto — **🛜** para Wi-Fi, **4G** para datos móviles — en lugar de una línea larga que antes se salía del borde de la pantalla *(v2.7.1)*.
 - **Fuera de casa, o cuando el enlace directo no se forma, la imagen llega «a través del Toolkit»** (v2.1.8): el
   Toolkit toma la cámara del cortacésped por tu red de casa y te la retransmite por su propia conexión con sesión
   iniciada — a través del enlace para fuera de casa, Home Assistant y Nabu Casa. Las páginas seguras la descodifican
@@ -124,9 +125,7 @@ giran en manual, el toolkit **las detiene** antes que mostrarte un valor descono
 
 Conducir a mano ya no significa salir de la imagen. En la vista a pantalla completa de esta pestaña tienes:
 
-- **Botones de velocidad de las cuchillas** en el lado derecho, junto al joystick — Eco, Est., Pot., Turbo y **Apagar**.
-  Si las cuchillas ya están girando, tocar una velocidad la cambia de inmediato. Si están apagadas,
-  tocar una **las arranca**, así que pregunta antes y sigue necesitando la cámara en directo.
+- **Botones de velocidad de las cuchillas** — Eco, Est., Pot., Turbo y **Apagar**. Desde la **v2.7.1** son una fila compacta **centrada justo debajo de la barra de estado**, así que ya no tapan el botón del mapa de la esquina. Si las cuchillas ya están girando, tocar una velocidad la cambia de inmediato. Si están apagadas, tocar una **las arranca**, así que pregunta antes y sigue necesitando la cámara en directo.
 - **Velocidad de conducción** y **altura de corte** en la parte inferior. La velocidad de conducción se aplica al instante (no se
   envía nada al robot hasta que realmente lo diriges); la altura de corte se envía cuando sueltas el deslizador.
 - **Botones de tarea** — **Reanudar / Pausar**, **Estación** y **Cancelar tarea** — para que puedas detener, enviar a la estación o reanudar el robot sin salir del vídeo. Si el robot se ha detenido por un error, un banner te dice por qué y el botón Estación se convierte en **⚠ Borrar error**. Estos mismos botones están también en la cámara emergente de la página Vista general, que ya no es solo de visualización.
@@ -143,13 +142,9 @@ joystick sigue activo, así que moverlo te devuelve directamente a él.
 
 ### Quitar los controles de en medio *(v1.49)*
 
-Tras unos segundos sin tocar nada, los interruptores del mapa y la barra de Conducción/Plato **se desvanecen**, para que no veas
-nada más que la cámara. **Usar el joystick los quita de inmediato** — que es cuando más necesitas
-ver adónde vas. Un toque en la imagen los devuelve al instante, y **Mantener los controles visibles**
-(junto a los interruptores del mapa) desactiva el desvanecimiento para siempre.
+Tras unos segundos sin tocar nada, los interruptores del mapa y la barra de Conducción/Plato **se desvanecen**, para que no veas nada más que la cámara. **Usar el joystick los quita de inmediato** — que es cuando más necesitas ver adónde vas. Un toque en la imagen los devuelve al instante, y **Mantener los controles visibles** (junto a los interruptores del mapa) desactiva el desvanecimiento para siempre. Desde la **v2.7.1**, la **fila de velocidad de las cuchillas se desvanece con ellos** mientras conduces y vuelve al tocar, así que nunca queda sobre el botón del mapa.
 
-Los **botones de las cuchillas, Salir y la línea de estado en directo nunca se desvanecen.** Un control de parada en una máquina con
-cuchillas girando se queda donde puedas alcanzarlo.
+**Salir y la línea de estado en directo nunca se desvanecen**, y el **joystick queda por encima de todo.** Las cuchillas siguen girando solo mientras está llegando una imagen de la cámara en directo (lo impone el propio Toolkit, no el navegador), así que soltar la imagen nunca es la forma de dejar las cuchillas girando sin que nadie las vigile.
 
 Cuando el vídeo no llena la pantalla, los interruptores del mapa se colocan en la franja negra de al lado en lugar de
 sobre el césped, y la barra de Conducción/Plato queda en el borde inferior, donde el propio plato del robot

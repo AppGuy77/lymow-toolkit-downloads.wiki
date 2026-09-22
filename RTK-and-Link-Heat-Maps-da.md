@@ -8,6 +8,19 @@ ingen af dem. De findes kun i 🧰 Toolkittet, de bygges op af **hver eneste kli
 
 De besvarer to forskellige spørgsmål, og at vide, hvilket der er hvilket, sparer en masse gætteri.
 
+## 🛰 Flere RTK-basestationer *(v2.7.1)* 🧰
+
+Kører du **mere end én RTK-basestation** — en ekstra til en fjern del af grunden, eller en basestation, du flytter mellem steder — så blev hvert gemt kort opmålt mod **én bestemt basestation**. Plæneklipperen registrerer ikke hvilken, så en gendannelse af et kort kan efterlade plæneklipperen bundet til den forkerte basestation: den vil så klippe **forskudt med afstanden mellem de to basestationer**, give en fejl om, at basestationen ikke passer, og male varmekortene det forkerte sted.
+
+**Indstillinger → Multiple RTK** løser det:
+
+- Den viser dine **basestationer**. Den, plæneklipperen melder, står der allerede — giv den et **navn**, du kan genkende (serienummerfelterne er brede nok til at læse). Tilføj de andre med serienummer og navn.
+- Den lader dig **tildele hvert gemt kort en basestation**. Ethvert kort, du **sikkerhedskopierer fra Toolkittet**, stemples med den basestation, det blev lavet på, så det udfyldes af sig selv; ældre kort sætter du én gang i hånden.
+- Ved en **gendannelse**, og ved **hvert skift i en kørsel med flere kort**, **binder Toolkittet kortets basestation, før plæneklipperen klipper**, så dens position og begge varmekort flugter.
+- Et kort **uden tildelt basestation** beholder den basestation, plæneklipperen er på nu — intet ændrer sig for en have med kun én basestation, hvor du slet ikke har brug for denne side.
+
+Dette handler kun om, *hvilken* basestation plæneklipperen lytter til. Hvor den basestation *kan nås*, er **Forbindelsesvarmekortet** nedenfor.
+
 ## Først: de to ting, der kan gå galt
 
 Din plæneklipper finder sin position med **RTK-GPS**: den modtager satellitsignaler *og* en korrektionsstrøm

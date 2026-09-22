@@ -18,6 +18,8 @@ iPhone si možná vyžádá jedno klepnutí). Pokud telefon celoobrazovkový re�
 oznámení, náhodné přejetí prstem — vycentrované tlačítko **⛶** na obraze vás rovnou vrátí zpět.
 Stisknutí **✕ Exit** vás nechá venku, dokud znovu neotočíte telefon nebo sami neklepnete na **⛶**.
 
+**Na telefonu spustíte kameru klepnutím na obraz** *(v2.7.1)*. Místo posouvání k tlačítku klepněte na oblast kamery — je na ní **Klepnutím spustíte kameru** — a ta se sama spustí a přejde na celou obrazovku na šířku. Joystick vždy sedí nad vším ostatním. **Minimapa polohy je přizpůsobena velikosti vaší obrazovky**, zavře se klepnutím a znovu se otevře tlačítkem **mapy** v rohu, takže nikdy nezakrývá joystick ani tlačítka nožů.
+
 **Rychlost jízdy** se dá nastavit přímo tam na kartě Ovládání.
 
 > **Poznámka k „rychlosti jízdy při sekání“:** *sekací* rychlost sekačky se nastavuje na začátku
@@ -32,7 +34,7 @@ Kamera streamuje, ať už je sekačka na vaší domácí **Wi-Fi**, nebo venku n
 
 - **Nejprve použije Wi-Fi** (žádná mobilní data) a na 4G přejde sama, přičemž se přepne zpět
   na Wi-Fi ve chvíli, kdy je tam sekačka opět dostupná.
-- Stav **vám vždy řekne, na kterém spojení jste**, takže víte, kdy utrácíte mobilní data.
+- Stav **vám vždy řekne, na kterém spojení jste**, takže víte, kdy utrácíte mobilní data. Na telefonu je krátký — **🛜** pro Wi-Fi, **4G** pro mobilní síť — místo dlouhého řádku, který dřív utíkal za okraj obrazovky *(v2.7.1)*.
 - **Mimo domov — a také když se přímé spojení nepodaří navázat — přichází obraz „přes Toolkit“** (v2.1.8):
   Toolkit si vyzvedne obraz z kamery sekačky přes vaši domácí síť a přepošle vám ho svým vlastním přihlášeným
   spojením — přes odkaz pro přístup mimo domov, přes Home Assistant i přes Nabu Casa. Zabezpečené stránky ho
@@ -121,9 +123,7 @@ zjistit, je Toolkit **zastaví**, místo aby vám ukazoval neznámou hodnotu.
 
 Ruční řízení už neznamená opustit obraz. V celoobrazovkovém zobrazení této karty získáte:
 
-- **Tlačítka rychlosti nožů** dole vpravo, vedle joysticku — Eco, Std, Pwr, Turbo a **Off**.
-  Pokud se nože už točí, klepnutím na rychlost ji rovnou změníte. Pokud jsou vypnuté, klepnutím na
-  některou je **spustíte**, takže se to nejdřív zeptá a stále to vyžaduje živou kameru.
+- **Tlačítka rychlosti nožů** — Eco, Std, Pwr, Turbo a **Off**. Od verze **v2.7.1** jsou to těsný řádek **vycentrovaný přímo pod stavovým řádkem**, takže už nezakrývají tlačítko mapy v rohu. Pokud se nože už točí, klepnutím na rychlost ji rovnou změníte. Pokud jsou vypnuté, klepnutím na některou je **spustíte**, takže se to nejdřív zeptá a stále to vyžaduje živou kameru.
 - **Rychlost jízdy** a **výška sekání** podél spodního okraje. Rychlost jízdy se použije okamžitě
   (na sekačku se nic nepošle, dokud opravdu nezačnete řídit); výška sekání se odešle, když posuvník
   pustíte.
@@ -141,13 +141,9 @@ takže jeho pohybem se rovnou vrátíte zpět.
 
 ### Uklizení ovládacích prvků z cesty *(v1.49)*
 
-Po několika sekundách bez dotyku se přepínače mapy a lišta Jízda/Ústrojí **ztlumí**, takže nevidíte
-nic než kameru. **Použití joysticku je okamžitě zruší** — to je chvíle, kdy nejvíc potřebujete vidět,
-kam jedete. Klepnutí na obraz je rovnou vrátí zpět a **Ponechat ovládání viditelné** (s přepínači mapy)
-vypne ztlumování nadobro.
+Po několika sekundách bez dotyku se přepínače mapy a lišta Jízda/Ústrojí **ztlumí**, takže nevidíte nic než kameru. **Použití joysticku je okamžitě zruší** — to je chvíle, kdy nejvíc potřebujete vidět, kam jedete. Klepnutí na obraz je rovnou vrátí zpět a **Ponechat ovládání viditelné** (s přepínači mapy) vypne ztlumování nadobro. Od verze **v2.7.1** se s nimi během jízdy **ztlumí i řádek rychlosti nožů** a při dotyku se vrátí, takže nikdy nesedí přes tlačítko mapy.
 
-**Tlačítka nožů, Exit a řádek živého stavu se nikdy neztlumí.** Ovládací prvek pro zastavení na stroji
-s točícími se noži zůstává tam, kam dosáhnete.
+**Exit a řádek živého stavu se nikdy neztlumí** a **joystick zůstává nad vším ostatním.** Nože se stále točí, jen dokud přichází živý obraz z kamery (vynucuje to sám Toolkit, ne prohlížeč), takže se puštěním obrazu nikdy nestane, že by nože běžely bez dozoru.
 
 Tam, kde video nevyplní obrazovku, sedí přepínače mapy v černém pruhu vedle něj, ne přes trávu, a lišta
 Jízda/Ústrojí sedí úplně u spodního okraje, kde už výhled blokuje samotné žací ústrojí sekačky.

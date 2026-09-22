@@ -71,6 +71,12 @@ ripristinarli sullo stesso robot o su un altro che possiedi.
 
 👉 **[Mappe, zone e backup](Maps-Zones-and-Backups-it)**
 
+## 🛰 Multiple RTK 🧰 *(v2.7.1)*
+
+Per un giardino con **più di una stazione base RTK**. Dai un nome a ciascuna base e assegna ogni mappa salvata alla base su cui è stata rilevata, così ripristinare una mappa vincola la base giusta prima che il robot tagli e la sua posizione e le mappe di calore si allineano. Un giardino con una sola base non ne ha mai bisogno.
+
+👉 **[Mappe di calore RTK e collegamento](RTK-and-Link-Heat-Maps-it)**
+
 ## 📷 Fotocamera — livelli di segnale 🧰
 
 Quando la fotocamera in diretta perde l'immagine si riconnette da sola, e Auto passa da sé tra Wi-Fi e 4G. I livelli che guidano entrambi si impostano qui, **per tosaerba**, e sono salvati sul Toolkit stesso, così ogni browser e dispositivo da cui accedete usa gli stessi livelli e un aggiornamento li conserva. I valori predefiniti sono esattamente ciò che il Toolkit faceva prima di questi controlli.

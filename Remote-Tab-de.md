@@ -18,6 +18,8 @@ das iPhone fragt eventuell nach einem Tipp). Verlässt das Handy das Vollbild �
 versehentliches Wischen —, bringt dich eine mittig platzierte **⛶**-Schaltfläche auf dem Bild direkt zurück. Nach
 **✕ Beenden** bleibt es draußen, bis du wieder drehst oder selbst auf **⛶** tippst.
 
+**Tippe auf dem Handy auf das Bild, um die Kamera zu starten** *(v2.7.1)*. Statt zu einer Schaltfläche zu scrollen, tippst du auf den Kamerabereich — dort steht **Zum Starten der Kamera tippen** — und sie startet und geht von selbst ins Vollbild im Querformat. Der Joystick liegt immer über allem anderen. Die Positions-**Mini-Karte ist auf deinen Bildschirm angepasst**, schließt sich mit einem Tipp und öffnet sich wieder über die **Karten**-Schaltfläche in der Ecke, sodass sie nie den Joystick oder die Messer-Schaltflächen verdeckt.
+
 Die **Fahrgeschwindigkeit** lässt sich direkt dort im Tab Fernsteuerung einstellen.
 
 > **Hinweis zur „Fahrgeschwindigkeit“:** Die *Mäh*geschwindigkeit des Mähers wird beim Start eines Mähvorgangs gesetzt, nicht
@@ -33,7 +35,7 @@ Die Kamera streamt, egal ob der Mäher in deinem **WiFi** zu Hause ist oder drau
 - Sie **nutzt zuerst WiFi** (keine Mobilfunkdaten) und weicht von selbst auf 4G aus — und wechselt wieder
   zurück auf WiFi, sobald der Mäher dort erreichbar ist.
 - Der Status **sagt dir immer, auf welcher Verbindung du bist**, damit du weißt, wann du
-  Mobilfunkdaten verbrauchst.
+  Mobilfunkdaten verbrauchst. Auf dem Handy ist er kurz — **🛜** für Wi-Fi, **4G** für Mobilfunk — statt einer langen Zeile, die früher über den Bildschirmrand hinauslief *(v2.7.1)*.
 - **Von unterwegs, oder wenn die direkte Verbindung nicht zustande kommt, kommt das Bild „über das Toolkit“** (v2.1.8):
   Das Toolkit holt die Kamera des Mähers über dein Heimnetz und leitet sie über seine eigene angemeldete
   Verbindung an dich weiter — über den Link für unterwegs, Home Assistant und Nabu Casa. Sichere Seiten dekodieren
@@ -123,9 +125,10 @@ nicht, die Messer liefen auf Turbo. Wo die Stufe beim manuellen Messerlauf wirkl
 
 Selbst fahren bedeutet nicht mehr, das Bild zu verlassen. In der Vollbildansicht dieses Tabs bekommst du:
 
-- **Messerdrehzahl-Schaltflächen** rechts, neben dem Joystick — Eco, Std, Pwr, Turbo und **Aus**.
-  Drehen die Messer bereits, ändert ein Tipp auf eine Stufe sie sofort. Sind sie aus, **startet** ein Tipp
-  darauf die Messer, deshalb fragt er erst nach und braucht weiterhin die Live-Kamera.
+- **Messerdrehzahl-Schaltflächen** — Eco, Std, Pwr, Turbo und **Aus**. Ab **v2.7.1** bilden sie eine kompakte Reihe,
+  **mittig direkt unter der Statusleiste**, sodass sie die Karten-Schaltfläche in der Ecke nicht mehr verdecken. Drehen die
+  Messer bereits, ändert ein Tipp auf eine Stufe sie sofort. Sind sie aus, **startet** ein Tipp darauf die Messer, deshalb
+  fragt er erst nach und braucht weiterhin die Live-Kamera.
 - **Fahrgeschwindigkeit** und **Schnitthöhe** unten am Rand. Die Fahrgeschwindigkeit gilt sofort (an den Mäher
   wird nichts gesendet, bis du tatsächlich lenkst); die Schnitthöhe wird gesendet, wenn du den Regler loslässt.
 - **Aufgaben-Schaltflächen** — **Fortsetzen / Pausieren**, **Ladestation** und **Aufgabe abbrechen** — damit du den Mäher stoppen, andocken oder fortsetzen kannst, ohne das Video zu verlassen. Ist der Mäher auf einem Fehler stehen geblieben, sagt dir ein Banner warum, und die Schaltfläche Ladestation wird zu **⚠ Fehler löschen**. Dieselben Schaltflächen gibt es auch bei der Pop-up-Kamera der Übersichtsseite, die nicht mehr nur zum Ansehen da ist.
@@ -145,10 +148,10 @@ Joystick bleibt aktiv, sodass eine Bewegung dich direkt wieder hineinbringt.
 Nach ein paar Sekunden ohne Berührung **blenden sich** die Kartenschalter und die Leiste Fahren/Mähwerk **aus**, sodass
 du nichts als die Kamera siehst. **Die Nutzung des Joysticks räumt sie sofort weg** — genau dann musst du am
 dringendsten sehen, wohin du fährst. Ein Tipp auf das Bild holt sie direkt zurück, und **Bedienelemente sichtbar lassen**
-(bei den Kartenschaltern) schaltet das Ausblenden dauerhaft ab.
+(bei den Kartenschaltern) schaltet das Ausblenden dauerhaft ab. Ab **v2.7.1** **blendet sich die Messerdrehzahl-Reihe mit
+ihnen aus**, während du fährst, und kehrt bei einer Berührung zurück, sodass sie nie über der Karten-Schaltfläche sitzt.
 
-Die **Messer-Schaltflächen, Beenden und die Live-Statuszeile blenden sich nie aus.** Ein Stopp-Bedienelement an einer
-Maschine mit drehenden Messern bleibt dort, wo du es erreichen kannst.
+**Beenden und die Live-Statuszeile blenden sich nie aus**, und der **Joystick bleibt über allem.** Die Messer drehen weiterhin nur, solange ein Live-Kamerabild ankommt (vom Toolkit durchgesetzt, nicht vom Browser), sodass ein Loslassen des Bildes nie dazu führt, dass die Messer unbeaufsichtigt weiterlaufen.
 
 Wo das Video den Bildschirm nicht ausfüllt, sitzen die Kartenschalter im schwarzen Balken daneben statt
 über dem Gras, und die Leiste Fahren/Mähwerk sitzt ganz unten am Rand, wo das Mähwerk des Mähers

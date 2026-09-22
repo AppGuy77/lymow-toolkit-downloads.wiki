@@ -48,8 +48,7 @@ test** på siden sender én testbesked til hver telefon på listen og fortæller
   telefoner i en husstand er tanken.
 - **En telefon, der rydder sine browserdata eller sletter ikonet**, fjernes fra listen af sig selv, første
   gang en besked ikke kan nå den, og listen fortæller hvorfor. Slå det til igen fra den telefon.
-- **Tillad computerbrowsere** lader også en pc's Chrome, Edge eller Firefox modtage dem, uden
-  installationstrin. Fra som standard; pc'er, der allerede står på listen, springes over, mens det er slået fra.
+- **Tillad computerbrowsere** lader også en pc's Chrome, Edge eller Firefox modtage dem, uden installationstrin. Fra som standard; pc'er, der allerede står på listen, springes over, mens det er slået fra. Fra **v2.7.1** træder kontakten i kraft, i det øjeblik du slår den til — slå den til, og tryk så på **Slå til for denne computer** — og en browser, der blokerer push (Brave, for én), siger det og fortæller, hvad du skal ændre, i stedet for at fejle i stilhed.
 - **Adresse til telefoner.** Fjernlinket, eller **Min egen https-adresse**, hvis du kører din egen https foran
   Toolkittet (en reverse proxy med et rigtigt certifikat). En almindelig http-adresse afvises —
   telefonen ville også afvise den.

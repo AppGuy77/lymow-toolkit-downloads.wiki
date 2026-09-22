@@ -48,8 +48,11 @@ teste** na página envia um teste a todos os telemóveis da lista e reporta o qu
   telemóveis numa casa.
 - **Um telemóvel que limpe os dados do navegador ou apague o ícone** é retirado da lista por si na
   primeira vez que uma mensagem não lhe chega, e a lista diz porquê. Volte a ligar a partir desse telemóvel.
-- **Permitir navegadores de computador** deixa que o Chrome, o Edge ou o Firefox de um PC as recebam também, sem passo de
-  instalação. Desligado por predefinição; os PCs que já estão na lista são ignorados enquanto estiver desligado.
+- **Permitir navegadores de computador** deixa que o Chrome, o Edge ou o Firefox de um PC as recebam também,
+  sem passo de instalação. Desligado por predefinição; os PCs que já estão na lista são ignorados enquanto
+  estiver desligado. A partir da **v2.7.1** o interruptor faz efeito no momento em que o liga — ligue-o e
+  depois **Ligar para este computador** — e um navegador que bloqueia push (o Brave, por exemplo) di-lo, com
+  o que mudar, em vez de falhar em silêncio.
 - **Endereço para os telemóveis.** A ligação remota, ou **O meu próprio endereço https** se corre o seu próprio https à
   frente do Toolkit (um proxy inverso com um certificado real). Um endereço http simples é recusado —
   o telemóvel também o recusaria.

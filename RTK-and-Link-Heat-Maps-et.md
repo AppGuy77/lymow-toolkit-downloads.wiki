@@ -8,6 +8,29 @@ kumbagi. Need on 🧰 ainult Toolkitis, need luuakse **igast sinu niitmisest** j
 
 Need vastavad kahele erinevale küsimusele ja teades, kumb on kumb, säästad palju arvamist.
 
+## 🛰 Mitu RTK tugijaama *(v2.7.1)* 🧰
+
+Kui sul on kasutusel **rohkem kui üks RTK tugijaam** — teine tugijaam kinnistu kaugema osa jaoks või
+tugijaam, mida liigutad kohtade vahel —, siis iga salvestatud kaart kaardistati **ühe kindla tugijaama
+suhtes**. Niiduk ei jäta meelde, millise, nii et kaardi taastamine võib jätta niiduki seotuks vale
+tugijaamaga: siis niidaks ta **nihkes kahe tugijaama vahelise kauguse võrra**, annaks tugijaama
+mittevastavuse vea ja värviks soojuskaardid valesse kohta.
+
+**Seaded → Multiple RTK** parandab selle:
+
+- See loetleb sinu **tugijaamad**. See, mille niiduk teatab, on juba olemas — anna sellele **nimi**, mille
+  ära tunned (seerianumbri väljad on lugemiseks piisavalt laiad). Lisa ülejäänud seerianumbri ja nime järgi.
+- See laseb sul **määrata iga salvestatud kaardi tugijaamale**. Igale kaardile, mille **Toolkitist
+  varundad**, märgitakse tugijaam, mille peal see loodi, nii et see täitub ise; vanemad kaardid seadistad
+  ühe korra käsitsi.
+- **Taastamisel** ja **mitme kaardiga niitmise igal vahetusel** seob Toolkit **kaardi tugijaama enne, kui
+  niiduk niitma hakkab**, nii et selle asukoht ja mõlemad soojuskaardid langevad kokku.
+- Kaart, millel **pole tugijaama määratud**, jääb tugijaamale, mille peal niiduk praegu on — ühe
+  tugijaamaga kinnistu jaoks ei muutu midagi ja seda lehte pole seal üldse vaja.
+
+See puudutab ainult seda, *millist* tugijaama niiduk kuulab. Kus see tugijaam on *kättesaadav*, näitab
+allpool olev **ühenduse soojuskaart**.
+
 ## Kõigepealt kaks asja, mis võivad valesti minna
 
 Sinu niiduk määrab oma asukoha **RTK GPS-iga**: see saab satelliidisignaale *ja* korrektsioonivoo

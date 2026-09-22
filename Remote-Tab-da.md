@@ -18,6 +18,8 @@ beder måske om ét tryk). Hvis telefonen forlader fuld skærm — tastatur, not
 tilfældigt swipe — bringer en centreret **⛶**-knap på billedet dig direkte tilbage. Trykker du på
 **✕ Afslut**, forbliver den ude, indtil du drejer igen eller selv trykker på **⛶**.
 
+**På en telefon starter du kameraet ved at trykke på billedet** *(v2.7.1)*. I stedet for at rulle ned til en knap trykker du på kameraområdet — der står **tryk for at starte kameraet** — og det starter og går selv i fuld skærm i liggende format. Joysticket sidder altid oven på alt andet. **Det lille positionskort tilpasses din skærm**, lukkes med et tryk og åbnes igen fra **kort**-knappen i hjørnet, så det aldrig dækker joysticket eller knivknapperne.
+
 **Kørehastigheden** kan justeres direkte i fanen Fjernstyring.
 
 > **Bemærkning om „kørehastighed“:** plæneklipperens *klippe*hastighed sættes ved starten af en klipning, ikke
@@ -32,8 +34,7 @@ Kameraet streamer, uanset om plæneklipperen er på dit hjemme-**Wi-Fi** eller u
 
 - Det **bruger Wi-Fi først** (ingen mobildata) og falder selv tilbage til 4G, og skifter tilbage
   til Wi-Fi, i det øjeblik plæneklipperen igen kan nås dér.
-- Statussen **fortæller altid, hvilken du er på**, så du ved, hvornår du bruger
-  mobildata.
+- Statussen **fortæller altid, hvilken du er på**, så du ved, hvornår du bruger mobildata. På en telefon er den kort — **🛜** for Wi-Fi, **4G** for mobil — i stedet for en lang linje, der før løb ud over skærmkanten *(v2.7.1)*.
 - **Uden for hjemmet, eller når den direkte forbindelse ikke bliver oprettet, kommer billedet „via Toolkit“**
   (v2.1.8): Toolkittet henter plæneklipperens kamera over dit hjemmenetværk og sender det videre til dig over
   sin egen forbindelse, som du er logget ind på — gennem fjernlinket, Home Assistant og Nabu Casa. Sikre sider
@@ -124,9 +125,7 @@ manuelt, **stopper Toolkittet dem** i stedet for at vise dig noget ukendt.
 
 Manuel kørsel betyder ikke længere, at du skal forlade billedet. I denne fanes visning i fuld skærm får du:
 
-- **Knivhastighedsknapper** ned langs højre side, ved siden af joysticket — Eco, Std, Pwr, Turbo og **Fra**.
-  Drejer knivene allerede, ændrer et tryk på en hastighed den med det samme. Er de slået fra,
-  **starter** et tryk på en af dem knivene, så det spørger først og kræver stadig livekameraet.
+- **Knivhastighedsknapper** — Eco, Std, Pwr, Turbo og **Fra**. Fra **v2.7.1** er de en tæt række **centreret lige under statuslinjen**, så de ikke længere dækker kort-knappen i hjørnet. Drejer knivene allerede, ændrer et tryk på en hastighed den med det samme. Er de slået fra, **starter** et tryk på en af dem knivene, så det spørger først og kræver stadig livekameraet.
 - **Kørehastighed** og **klippehøjde** langs bunden. Kørehastigheden gælder med det samme (intet sendes
   til plæneklipperen, før du faktisk styrer); klippehøjden sendes, når du slipper skyderen.
 - **Opgaveknapper** — **Genoptag / Pause**, **Ladestation** og **Annuller opgave** — så du kan stoppe, sende til
@@ -149,13 +148,9 @@ joysticket forbliver aktivt, så bevæger du det, er du straks tilbage i den.
 
 ### Få knapperne af vejen *(v1.49)*
 
-Efter nogle få sekunder uden berøring **tones kortkontakterne og Kør/Klippedæk-bjælken ud**, så du ser
-intet andet end kameraet. **Bruger du joysticket, fjernes de med det samme** — det er dér, du har mest brug for at
-se, hvor du er på vej hen. Et tryk på billedet bringer dem straks tilbage, og **Hold knapperne synlige**
-(sammen med kortkontakterne) slår udtoningen fra for altid.
+Efter nogle få sekunder uden berøring **tones kortkontakterne og Kør/Klippedæk-bjælken ud**, så du ser intet andet end kameraet. **Bruger du joysticket, fjernes de med det samme** — det er dér, du har mest brug for at se, hvor du er på vej hen. Et tryk på billedet bringer dem straks tilbage, og **Hold knapperne synlige** (sammen med kortkontakterne) slår udtoningen fra for altid. Fra **v2.7.1** **tones knivhastighedsrækken ud sammen med dem**, mens du kører, og vender tilbage ved et tryk, så den aldrig sidder hen over kort-knappen.
 
-**Knivknapperne, Afslut og livestatuslinjen tones aldrig ud.** En stopknap på en maskine med
-roterende knive bliver, hvor du kan nå den.
+**Afslut og livestatuslinjen tones aldrig ud**, og **joysticket bliver oven på alt.** Knivene drejer stadig kun, mens der ankommer et livekamerabillede (håndhævet af Toolkittet, ikke af browseren), så det at give slip på billedet aldrig efterlader knive kørende uden opsyn.
 
 Hvor videoen ikke fylder skærmen, sidder kortkontakterne i den sorte bjælke ved siden af i stedet for
 hen over græsset, og Kør/Klippedæk-bjælken sidder helt nede i underkanten, hvor plæneklipperens eget klippedæk

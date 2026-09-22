@@ -48,8 +48,7 @@ sturen** op de pagina stuurt één test naar elke telefoon in de lijst en meldt 
   telefoons in een huishouden is de bedoeling.
 - **Een telefoon die zijn browsergegevens wist of het pictogram verwijdert** valt vanzelf uit de lijst de
   eerste keer dat een bericht hem niet kan bereiken, en de lijst zegt waarom. Zet het opnieuw aan vanaf die telefoon.
-- **Desktopbrowsers toestaan** laat ook Chrome, Edge of Firefox op een pc ze ontvangen, zonder
-  installatiestap. Standaard uit; pc's die al in de lijst staan worden overgeslagen zolang het uit staat.
+- **Desktopbrowsers toestaan** laat ook Chrome, Edge of Firefox op een pc ze ontvangen, zonder installatiestap. Standaard uit; pc's die al in de lijst staan worden overgeslagen zolang het uit staat. Vanaf **v2.7.1** gaat de schakelaar in werking op het moment dat je hem aanzet — zet hem aan en druk dan op **Aanzetten voor deze computer** — en een browser die push blokkeert (Brave bijvoorbeeld) zegt dat, met wat je moet veranderen, in plaats van stilletjes te mislukken.
 - **Adres voor telefoons.** De link voor onderweg, of **Mijn eigen https-adres** als je zelf https vóór de
   Toolkit draait (een reverse proxy met een echt certificaat). Een gewoon http-adres wordt geweigerd —
   de telefoon zou het ook weigeren.

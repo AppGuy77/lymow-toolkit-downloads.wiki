@@ -32,7 +32,9 @@ Trvá to približne minútu.
 vracia, aktualizácia počká, kým nebude v stanici alebo nečinná. Automatická aktualizácia, ktorá by
 prebehla počas kosenia, sa odloží, nie vynechá.
 
-## Nastavenia → Aktualizácie
+## Karta Aktualizácie
+
+Od **v2.7.1** sú Aktualizácie **samostatnou kartou** vedľa kariet Prehľad, Ovládanie a Nastavenia, a nie sekciou vnútri Nastavení — takže sa ľahko nájdu. Všetko nižšie je na tejto karte.
 
 | Nastavenie | Čo robí |
 |---|---|
@@ -50,7 +52,7 @@ Ponúkajú sa iba skutočné vydania. Testovacie zostavenia (verzie `-inc`) sa n
 
 ## Návrat na staršiu verziu
 
-**Nastavenia → Aktualizácie → Verzia na vrátenie** nainštaluje staršiu verziu.
+**Aktualizácie → Verzia na vrátenie** nainštaluje staršiu verziu.
 
 **Vrátiť sa dá iba na v1.44.0 a novšie.** Staršie vydania v sebe nemajú aktualizátor, takže návrat
 na ne by vás pripravil o možnosť znova aktualizovať inak než ručným stiahnutím. Výber ich

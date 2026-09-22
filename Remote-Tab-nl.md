@@ -18,6 +18,8 @@ browser verdwijnen; een iPhone vraagt mogelijk om één tik). Als de telefoon he
 melding, een onbedoelde veeg — brengt een gecentreerde knop **⛶** op het beeld je meteen terug. Druk je op
 **✕ Afsluiten**, dan blijft het uit tot je weer draait of zelf op **⛶** tikt.
 
+**Op een telefoon tik je op het beeld om de camera te starten** *(v2.7.1)*. In plaats van naar een knop te scrollen, tik je op het cameragebied — er staat **tik om de camera te starten** — en hij start en gaat vanzelf op volledig scherm in liggende stand. De joystick staat altijd boven al het andere. De **mini-kaart van de positie is op je scherm afgestemd**, sluit met een tik en gaat weer open via de **kaart**knop in de hoek, zodat hij nooit de joystick of de messenknoppen bedekt.
+
 De **rijsnelheid** pas je direct aan in het tabblad Afstandsbediening.
 
 > **Opmerking over „maaisnelheid”:** de *maai*snelheid van de maaier wordt aan het begin van een maaibeurt ingesteld, niet
@@ -32,8 +34,7 @@ De camera streamt of de maaier nu op je **WiFi** thuis zit of buiten op **4G/mob
 
 - Hij **gebruikt eerst WiFi** (geen mobiele data) en valt zelf terug op 4G, en schakelt weer
   terug naar WiFi zodra de maaier daar weer bereikbaar is.
-- De status **zegt altijd welke van de twee je gebruikt**, zodat je weet wanneer je mobiele
-  data verbruikt.
+- De status **zegt altijd welke van de twee je gebruikt**, zodat je weet wanneer je mobiele data verbruikt. Op een telefoon is dat kort — **🛜** voor Wi-Fi, **4G** voor mobiel — in plaats van een lange regel die vroeger van de rand van het scherm liep *(v2.7.1)*.
 - **Buitenshuis, of als de directe verbinding niet tot stand komt, komt het beeld "via Toolkit"** (v2.1.8): de
   Toolkit haalt het camerabeeld van de maaier op via je thuisnetwerk en geeft het aan je door over zijn eigen
   aangemelde verbinding — via de link voor buitenshuis, Home Assistant en Nabu Casa. Beveiligde pagina's decoderen
@@ -123,9 +124,7 @@ handmatig draaien, **stopt de Toolkit ze** in plaats van je een onbekende waarde
 
 Handmatig rijden betekent niet meer dat je het beeld moet verlaten. In de volledig-schermweergave van dit tabblad krijg je:
 
-- **Messnelheidsknoppen** aan de rechterkant, naast de joystick — Eco, Std, Pwr, Turbo en **Uit**.
-  Draaien de messen al, dan verandert een tik op een snelheid die meteen. Staan ze uit, dan
-  **start** een tik ze, dus wordt eerst om bevestiging gevraagd en blijft de livecamera vereist.
+- **Messnelheidsknoppen** — Eco, Std, Pwr, Turbo en **Uit**. Vanaf **v2.7.1** vormen ze een compacte rij **gecentreerd net onder de statusbalk**, zodat ze de kaartknop in de hoek niet langer bedekken. Draaien de messen al, dan verandert een tik op een snelheid die meteen. Staan ze uit, dan **start** een tik ze, dus wordt eerst om bevestiging gevraagd en blijft de livecamera vereist.
 - **Rijsnelheid** en **maaihoogte** onderaan. De rijsnelheid geldt meteen (er wordt niets naar de maaier
   gestuurd tot je echt stuurt); de maaihoogte wordt verstuurd zodra je de schuifregelaar loslaat.
 - **Taakknoppen** — **Hervatten / Pauzeren**, **Laadstation** en **Taak annuleren** — zodat je de maaier kunt stoppen, naar het laadstation kunt sturen of kunt hervatten zonder de video te verlaten. Als de maaier op een storing is gestopt, vertelt een banner je waarom en wordt de knop Laadstation **⚠ Storing wissen**. Dezelfde knoppen staan ook op de pop-upcamera van het tabblad Overzicht, die niet meer alleen om te kijken is.
@@ -142,13 +141,9 @@ joystick blijft actief, dus zodra je hem beweegt zit je er meteen weer in.
 
 ### De bediening uit beeld halen *(v1.49)*
 
-Na een paar seconden zonder aanraking **vervagen** de kaartschakelaars en de balk Rijden/Maaidek, zodat je
-niets anders ziet dan de camera. **De joystick gebruiken haalt ze meteen weg** — dat is het moment waarop je het beste
-moet zien waar je heen gaat. Een tik op het beeld brengt ze meteen terug, en **Bediening zichtbaar houden**
-(bij de kaartschakelaars) zet het vervagen voorgoed uit.
+Na een paar seconden zonder aanraking **vervagen** de kaartschakelaars en de balk Rijden/Maaidek, zodat je niets anders ziet dan de camera. **De joystick gebruiken haalt ze meteen weg** — dat is het moment waarop je het beste moet zien waar je heen gaat. Een tik op het beeld brengt ze meteen terug, en **Bediening zichtbaar houden** (bij de kaartschakelaars) zet het vervagen voorgoed uit. Vanaf **v2.7.1** **vervaagt de messnelheidsrij met ze mee** terwijl je rijdt en komt hij terug bij een aanraking, zodat hij nooit over de kaartknop ligt.
 
-De **messenknoppen, Afsluiten en de live statusregel vervagen nooit.** Een stopknop op een machine met
-draaiende messen blijft waar je erbij kunt.
+**Afsluiten en de live statusregel vervagen nooit**, en de **joystick blijft boven alles staan.** De messen draaien nog steeds alleen zolang er een live camerabeeld binnenkomt (afgedwongen door de Toolkit, niet door de browser), dus het beeld loslaten is nooit een manier om de messen onbewaakt te laten draaien.
 
 Waar de video het scherm niet vult, staan de kaartschakelaars in de zwarte balk ernaast in plaats van
 over het gras, en zit de balk Rijden/Maaidek helemaal onderaan, waar het maaidek van de maaier

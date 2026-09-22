@@ -31,7 +31,9 @@ dauert etwa eine Minute.
 wartet das Update, bis er angedockt oder im Ruhezustand ist. Ein automatisches Update, das während eines
 Mähvorgangs gelaufen wäre, wird verschoben, nicht übersprungen.
 
-## Einstellungen → Updates
+## Der Tab „Updates“
+
+Ab **v2.7.1** ist Updates ein **eigener Tab**, neben Übersicht, Fernsteuerung und Einstellungen, statt eines Abschnitts innerhalb der Einstellungen — so ist es leicht zu finden. Alles Folgende befindet sich auf diesem Tab.
 
 | Einstellung | Was sie tut |
 |---|---|
@@ -49,7 +51,7 @@ Es werden nur echte Veröffentlichungen angeboten. Testbuilds (`-inc`-Versionen)
 
 ## Zurück zu einer früheren Version
 
-**Einstellungen → Updates → Rollback-Version** installiert eine frühere Version.
+**Updates → Rollback-Version** installiert eine frühere Version.
 
 **Nur auf v1.44.0 und neuer kann zurückgerollt werden.** Frühere Versionen haben keinen Updater, ein Rückschritt
 dorthin ließe dich also ohne jede Möglichkeit, wieder zu aktualisieren — außer durch erneutes Herunterladen von

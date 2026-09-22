@@ -32,7 +32,9 @@ cerca de um minuto.
 a regressar, a atualização espera até ele estar acoplado ou inativo. Uma atualização automática que calhasse
 durante um corte é adiada, não saltada.
 
-## Definições → Atualizações
+## O separador Atualizações
+
+A partir da **v2.7.1** as Atualizações têm **um separador próprio**, ao lado de Visão geral, Comando e Definições, em vez de uma secção dentro das Definições — por isso é fácil de encontrar. Tudo o que se segue está nesse separador.
 
 | Definição | O que faz |
 |---|---|
@@ -50,7 +52,7 @@ Só são oferecidas versões reais. As versões de teste (versões `-inc`) nunca
 
 ## Reverter
 
-**Definições → Atualizações → Versão a reverter** instala uma versão anterior.
+**Atualizações → Versão a reverter** instala uma versão anterior.
 
 **Só é possível reverter para a v1.44.0 ou mais recente.** As versões anteriores não têm atualizador, por isso
 voltar a uma delas deixá-lo-ia sem forma de atualizar de novo a não ser descarregando à mão.

@@ -8,6 +8,19 @@ jokio papildomo** debesies naudojimo — duomenys jau ir taip teka.
 
 Jie atsako į du skirtingus klausimus, ir žinoti, kuris yra kuris, sutaupo daug spėliojimų.
 
+## 🛰 Kelios RTK bazės *(v2.7.1)* 🧰
+
+Jei naudojate **daugiau nei vieną RTK bazinę stotį** — antrą tolimai sklypo daliai arba bazę, kurią perkeliate iš vietos į vietą — kiekvienas išsaugotas žemėlapis buvo sudarytas su **viena konkrečia baze**. Vejapjovė neįrašo, su kuria, todėl atkūrus žemėlapį vejapjovė gali likti susieta su netinkama baze: tuomet ji pjautų **pasislinkusi per atstumą tarp dviejų bazių**, praneštų bazių neatitikimo klaidą ir nupieštų šilumos žemėlapius netinkamoje vietoje.
+
+**Nustatymai → Multiple RTK** tai išsprendžia:
+
+- Jis išvardija jūsų **bazes**. Ta, kurią praneša vejapjovė, jau yra sąraše — suteikite jai **pavadinimą**, kurį atpažinsite (serijos numerių laukai pakankamai platūs, kad juos būtų galima perskaityti). Kitas pridėkite nurodydami serijos numerį ir pavadinimą.
+- Jis leidžia **priskirti kiekvieną išsaugotą žemėlapį bazei**. Kiekvienas žemėlapis, kurio **atsarginę kopiją padarote per Toolkit**, pažymimas baze, su kuria jis buvo sudarytas, todėl užsipildo pats; senesnius žemėlapius vieną kartą nustatote rankiniu būdu.
+- **Atkuriant**, taip pat **kaskart perjungiant žemėlapį kelių žemėlapių pjovimo eigoje**, Toolkit **susieja žemėlapio bazę prieš vejapjovei pradedant pjauti**, todėl jos padėtis ir abu šilumos žemėlapiai sutampa.
+- Žemėlapis, kuriam **nepriskirta jokia bazė**, palieka bazę, kurią vejapjovė naudoja dabar — vienos bazės kieme niekas nesikeičia, ten šio puslapio apskritai niekada nereikia.
+
+Tai susiję tik su tuo, *kurios* bazės vejapjovė klausosi. Kur ta bazė *pasiekiama*, rodo žemiau esantis **Ryšio** žemėlapis.
+
 ## Pirmiausia — du dalykai, kurie gali sugesti
 
 Jūsų vejapjovė nustato savo padėtį naudodama **RTK GPS**: ji gauna palydovų signalus *ir* pataisų

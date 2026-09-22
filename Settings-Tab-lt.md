@@ -71,6 +71,12 @@ jas atkurti į tą pačią vejapjovę arba į kitą, kuri jums priklauso.
 
 👉 **[Žemėlapiai, zonos ir atsarginės kopijos](Maps-Zones-and-Backups-lt)**
 
+## 🛰 Multiple RTK 🧰 *(v2.7.1)*
+
+Skirta kiemui su **daugiau nei viena RTK bazine stotimi**. Pavadinkite kiekvieną bazę ir priskirkite kiekvieną išsaugotą žemėlapį bazei, su kuria jis buvo sudarytas, kad atkuriant žemėlapį būtų susieta tinkama bazė prieš vejapjovei pradedant pjauti, o jos padėtis ir šilumos žemėlapiai sutaptų. Kiemui su viena baze to niekada nereikia.
+
+👉 **[RTK ir ryšio žemėlapiai](RTK-and-Link-Heat-Maps-lt)**
+
 ## 📷 Kamera — signalo lygiai 🧰
 
 Kai tiesioginė kamera praranda vaizdą, ji pati prisijungia iš naujo, o Auto pats persijungia tarp WiFi ir 4G. Abu valdančius lygius nustatote čia, **kiekvienai vejapjovei**, ir jie saugomi pačiame Toolkit, tad kiekviena naršyklė ir įrenginys, iš kurio prisijungiate, naudoja tuos pačius lygius, o atnaujinimas juos išlaiko. Numatytosios vertės yra būtent tai, ką Toolkit darė iki šių valdiklių.

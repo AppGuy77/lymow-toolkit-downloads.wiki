@@ -48,8 +48,7 @@ senden** auf der Seite schickt einen Test an jedes Handy in der Liste und meldet
   Handys in einem Haushalt sind der Gedanke dahinter.
 - **Ein Handy, das seine Browserdaten löscht oder das Symbol entfernt**, fällt beim ersten Mal, wenn eine Nachricht es
   nicht erreicht, von selbst aus der Liste, und die Liste sagt, warum. Schalte es von diesem Handy aus wieder ein.
-- **Desktop-Browser erlauben** lässt auch Chrome, Edge oder Firefox auf einem PC sie empfangen, ohne Installations-
-  schritt. Standardmäßig aus; PCs, die schon in der Liste stehen, werden übersprungen, solange es aus ist.
+- **Desktop-Browser erlauben** lässt auch Chrome, Edge oder Firefox auf einem PC sie empfangen, ohne Installationsschritt. Standardmäßig aus; PCs, die schon in der Liste stehen, werden übersprungen, solange es aus ist. Ab **v2.7.1** wirkt der Schalter, sobald du ihn einschaltest — schalte ihn ein, dann **Für diesen Computer einschalten** — und ein Browser, der Push blockiert (etwa Brave), sagt das mitsamt dem, was zu ändern ist, statt stillschweigend zu versagen.
 - **Adresse für Handys.** Der Fernzugriffs-Link, oder **Meine eigene https-Adresse**, wenn du dein eigenes https vor
   dem Toolkit betreibst (ein Reverse-Proxy mit einem echten Zertifikat). Eine reine http-Adresse wird abgelehnt —
   das Handy würde sie ebenfalls ablehnen.

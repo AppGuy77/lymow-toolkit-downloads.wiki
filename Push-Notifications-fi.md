@@ -48,8 +48,7 @@ testi** lähettää yhden testin jokaiseen luettelon puhelimeen ja kertoo, mitä
   puhelinta taloudessa.
 - **Puhelin, joka tyhjentää selaintietonsa tai poistaa kuvakkeen**, putoaa luettelosta itsestään, kun
   viesti ei ensimmäisen kerran tavoita sitä, ja luettelo kertoo miksi. Kytke se uudelleen päälle siitä puhelimesta.
-- **Salli tietokoneen selaimet** antaa myös PC:n Chromen, Edgen tai Firefoxin vastaanottaa ne ilman
-  asennusvaihetta. Oletuksena pois; luettelossa jo olevat PC:t ohitetaan, kun se on pois päältä.
+- **Salli tietokoneen selaimet** antaa myös PC:n Chromen, Edgen tai Firefoxin vastaanottaa ne ilman asennusvaihetta. Oletuksena pois; luettelossa jo olevat PC:t ohitetaan, kun se on pois päältä. Versiosta **v2.7.1** alkaen kytkin tulee voimaan heti, kun kytket sen päälle — kytke se päälle ja paina sitten **Ota käyttöön tälle tietokoneelle** — ja selain, joka estää push-ilmoitukset (esimerkiksi Brave), kertoo siitä ja neuvoo, mitä muuttaa, sen sijaan että epäonnistuisi hiljaa.
 - **Osoite puhelimille.** Etälinkki, tai **Oma https-osoitteeni**, jos ajat omaa https-palvelua Toolkitin
   edessä (käänteinen välityspalvelin oikealla varmenteella). Pelkkä http-osoite hylätään —
   puhelinkin hylkäisi sen.

@@ -18,6 +18,8 @@ iPhone gali paprašyti vieno bakstelėjimo). Jei telefonas išeina iš viso ekra
 atsitiktinis brūkštelėjimas — vaizdo centre esantis mygtukas **⛶** grąžins jus tiesiai atgal. Paspaudus
 **✕ Išeiti**, liekama išėjus tol, kol vėl pasuksite telefoną arba patys bakstelėsite **⛶**.
 
+**Telefone bakstelėkite vaizdą, kad paleistumėte kamerą** *(v2.7.1)*. Užuot slinkę iki mygtuko, bakstelėkite kameros sritį — joje rašoma **bakstelėkite, kad paleistumėte kamerą** — ir ji pati pasileidžia bei pereina į viso ekrano režimą gulsčioje padėtyje. Vairalazdė visada yra virš visko kito. Padėties **mini žemėlapis pritaikytas jūsų ekrano dydžiui**, užsidaro bakstelėjus ir vėl atsidaro paspaudus **žemėlapio** mygtuką kampe, todėl niekada neuždengia vairalazdės ar peilių mygtukų.
+
 **Važiavimo greitį** galima reguliuoti čia pat, Nuotolinio valdymo kortelėje.
 
 > **Pastaba apie „judėjimo greitį“:** vejapjovės *pjovimo* greitis nustatomas pjovimo pradžioje, o ne
@@ -32,8 +34,7 @@ Kamera transliuoja vaizdą tiek tada, kai vejapjovė yra prijungta prie namų **
 
 - Ji **pirmiausia naudoja Wi-Fi** (be mobiliųjų duomenų) ir pati pereina prie 4G, o vos tik vejapjovė vėl
   pasiekiama per Wi-Fi, iškart grįžta prie jo.
-- Būsena **visada nurodo, kurį ryšį naudojate**, todėl žinote, kada naudojami mobilieji
-  duomenys.
+- Būsena **visada nurodo, kurį ryšį naudojate**, todėl žinote, kada naudojami mobilieji duomenys. Telefone ji trumpa — **🛜** Wi-Fi ir **4G** mobiliajam ryšiui — vietoj ilgos eilutės, kuri anksčiau nueidavo už ekrano krašto *(v2.7.1)*.
 - **Būnant ne namuose arba kai tiesioginis ryšys neužsimezga, vaizdas ateina „per Toolkit“** (v2.1.8):
   Toolkit paima vejapjovės kameros vaizdą per jūsų namų tinklą ir perduoda jį jums savo paties prisijungusiu
   ryšiu — per išorinę nuorodą, Home Assistant ir Nabu Casa. Saugūs puslapiai jį dekoduoja programine įranga,
@@ -123,9 +124,7 @@ rankiniu būdu, Toolkit juos **sustabdo**, užuot rodęs nežinomą reikšmę.
 
 Rankinis vairavimas nebereiškia, kad reikia palikti vaizdą. Šios kortelės viso ekrano režime turite:
 
-- **Peilių greičio mygtukai** dešinėje, šalia vairalazdės — Eco, Std, Pwr, Turbo ir **Išjungta**.
-  Jei peiliai jau sukasi, bakstelėjus greitį jis iškart pakeičiamas. Jei jie išjungti,
-  bakstelėjus vieną iš jų peiliai **paleidžiami**, todėl pirmiausia paklausiama ir vis tiek reikia tiesioginės kameros.
+- **Peilių greičio mygtukai** — Eco, Std, Pwr, Turbo ir **Išjungta**. Nuo **v2.7.1** tai glaudi eilutė, **išcentruota tiesiai po būsenos juosta**, todėl jie nebeuždengia žemėlapio mygtuko kampe. Jei peiliai jau sukasi, bakstelėjus greitį jis iškart pakeičiamas. Jei jie išjungti, bakstelėjus vieną iš jų peiliai **paleidžiami**, todėl pirmiausia paklausiama ir vis tiek reikia tiesioginės kameros.
 - **Važiavimo greitis** ir **pjovimo aukštis** apačioje. Važiavimo greitis įsigalioja iškart (vejapjovei
   nieko nesiunčiama, kol iš tikrųjų nevairuojate); pjovimo aukštis siunčiamas atleidus slankiklį.
 - **Užduočių mygtukai** — **Tęsti / Pristabdyti**, **Į stotelę** ir **Atšaukti užduotį** — kad galėtumėte sustabdyti vejapjovę, nusiųsti ją į stotelę arba tęsti jos darbą neišeidami iš vaizdo. Jei vejapjovė sustojo dėl gedimo, juosta praneša kodėl, o mygtukas „Į stotelę“ tampa **⚠ Pašalinti gedimą**. Tie patys mygtukai yra ir Apžvalgos puslapio iššokančioje kameroje, kuri nebėra skirta tik stebėti.
@@ -142,13 +141,9 @@ vairalazdė lieka aktyvi, todėl ją pajudinus iškart grįžtate atgal.
 
 ### Kaip patraukti valdiklius į šalį *(v1.49)*
 
-Po kelių sekundžių be prisilietimo žemėlapio jungikliai ir Važiavimo / Deko juosta **išnyksta**, todėl matote
-tik kamerą. **Naudojant vairalazdę jie iškart pasišalina** — būtent tada labiausiai reikia matyti, kur
-važiuojate. Bakstelėjus vaizdą jie tuoj pat grįžta, o **Palikti valdiklius matomus**
-(kartu su žemėlapio jungikliais) išnykimą išjungia visam laikui.
+Po kelių sekundžių be prisilietimo žemėlapio jungikliai ir Važiavimo / Deko juosta **išnyksta**, todėl matote tik kamerą. **Naudojant vairalazdę jie iškart pasišalina** — būtent tada labiausiai reikia matyti, kur važiuojate. Bakstelėjus vaizdą jie tuoj pat grįžta, o **Palikti valdiklius matomus** (kartu su žemėlapio jungikliais) išnykimą išjungia visam laikui. Nuo **v2.7.1** kartu su jais vairuojant **išnyksta ir peilių greičio eilutė**, o bakstelėjus grįžta, todėl ji niekada neatsiduria virš žemėlapio mygtuko.
 
-**Peilių mygtukai, Išeiti ir tiesioginės būsenos eilutė niekada neišnyksta.** Sustabdymo valdiklis ant mašinos su
-besisukančiais peiliais lieka ten, kur galite jį pasiekti.
+**Išeiti ir tiesioginės būsenos eilutė niekada neišnyksta**, o **vairalazdė lieka virš visko.** Peiliai vis tiek sukasi tik tol, kol atkeliauja tiesioginis kameros vaizdas (tai užtikrina pati Toolkit, o ne naršyklė), todėl nustojus gauti vaizdą peiliai niekada neliks suktis be priežiūros.
 
 Kai vaizdas neužpildo viso ekrano, žemėlapio jungikliai atsiduria juodoje juostoje šalia jo, o ne
 virš žolės, o Važiavimo / Deko juosta yra pačiame apatiniame krašte, kur vejapjovės pačios dekas
