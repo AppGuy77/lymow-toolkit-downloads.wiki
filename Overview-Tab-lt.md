@@ -19,13 +19,30 @@ Kompaktiška juosta ekrano viršuje, kuri taip pat matoma virš viso ekrano kame
 - **Būsenos** žodis — Pjauna, Pristabdyta, Grįžta į stotelę, Kraunasi, Klaida ir t. t.
 - **Wi-Fi** ir **4G** piktogramos — kurį ryšį vejapjovė iš tikrųjų naudoja.
 
-Būsenos kortelės po žemėlapiu rodo tuos pačius dalykus išsamiai. **Būsenos** kortelėje yra
-apvalus 💡 šviesos mygtukas, tas pats kaip ir kameroje (šviečia = įjungta, tamsus = išjungta, brūkšniuotas = vejapjovė
-dar nepranešė savo šviesos būsenos); palieskite jį, kad perjungtumėte šviesą, o kaip Toolkit tai patvirtina su vejapjove,
-žr. **[Nuotolinio valdymo skirtuke](Remote-Tab-lt)**. **WiFi / 4G** yra viena kortelė: pirmiausia WiFi eilutė,
-po ja — 4G eilutė.
 - Esamo pjovimo **eiga %**.
 - **📡 ryšio sparta** — tiesioginiai bitai per sekundę RTK radijo ryšyje.
+
+## Valdymo skydelis 🧰
+
+Kortelės **virš žemėlapio** rodo tuos pačius dalykus išsamiai: **Akumuliatorius**, **Būsena**, **GPS / RTK**,
+**WiFi / 4G** (pirmiausia WiFi eilutė, po ja 4G), **Padėtis**, **Pjovimo eiga** ir **Paskutinis baigtas
+pjovimas**. Šalia antraštės „Valdymo skydelis“ yra trys mygtukai: apvalus 💡 **šviesos** mygtukas — tas pats kaip
+kameroje (šviečia = įjungta, tamsus = išjungta, brūkšniuotas = vejapjovė dar nepranešė savo šviesos būsenos); palieskite
+jį, kad perjungtumėte šviesą, o kaip Toolkit tai patvirtina su vejapjove, žr. **[Nuotolinio valdymo skirtuke](Remote-Tab-lt)** —
+📷 **kamera**, atverianti šios vejapjovės tiesioginės kameros iššokantį langą (Parko režime taip pat: tik šios vejapjovės, niekada
+tinklelio), ir 🎯 **centruoti**, perkeliantis žemėlapį prie šios vejapjovės. Parko režime kiekviena eilutė turi savo tris.
+
+- **▾ / ▸ išskleidžia arba suskleidžia** valdymo skydelį. Išskleidus rodomos visos kortelės; suskleidus — tik
+  jūsų pasiliktos kortelės, kaip viena kompaktiška juosta su skaičiumi, arba tik antraštės eilutė, jei nepalikta nė vienos.
+- **Palieskite kortelę, kad ją pasiliktumėte.** Kol skydelis išskleistas, palietimas pasilieka kortelę suskleistam rodiniui ir
+  apibrėžia ją žaliai; palieskite dar kartą, kad jos atsisakytumėte. Jokių žymimųjų langelių. Iš pradžių pasiliktos Akumuliatorius,
+  Būsena ir GPS / RTK; atsisakius jų visų, niekas pats negrįžta.
+- **Kas kur įsimenama.** Išskleista ar suskleista — tai rodinio pasirinkimas, todėl jis saugomas šiame įrenginyje —
+  kompiuteryje išskleista, telefone suskleista, kol nenuspręsite kitaip. Pasiliktos kortelės tai vejapjovei saugomos
+  serveryje, todėl kiekviena naršyklė ir telefonas rodo tą pačią juostą.
+- **Parko režime** valdymo skydelis yra medis: po eilutę kiekvienai vejapjovei, kiekviena su savo ▾ / ▸, kontūro
+  spalva, 💡 šviesa ir kortelėmis. Mygtukas „Valdymo skydelis“ suskleidžia visą medį į vieną eilutę (kiek
+  vejapjovių); eilutės mygtukas suskleidžia tą vejapjovę iki jos pasiliktų kortelių.
 
 Jei ryšys su Lymow debesimi nėra sklandus, antraštė tai pasako sąžiningai —
 „reconnecting…“ (jungiamasi iš naujo) arba „another app is using this account“ (kita programėlė naudoja šią paskyrą), kai kas nors kita užėmė
@@ -38,18 +55,28 @@ Jūsų tikros RTK zonos, nupieštos ant palydovinių arba gatvių vaizdų.
 - **Palydovinis** ir **Gatvių žemėlapis** perjungiami nepriklausomai. Išjunkite **abu**, kad visiškai
   paslėptumėte foną ir rodytumėte tik savo zonas — visiškai neprisijungę ir daug švariau esant lėtam
   ryšiui. Toks pat pasirinkimas taikomas ir mažam žemėlapiui kameros vaizduose.
-- **🔓 Užrakinti / sulygiuoti vaizdą** — palydovinės nuotraukos paprastai būna keliais dešimtimis centimetrų nuo tikros vietos. Atrakinkite,
-  **tempkite nuotrauką**, kol ji sutaps su jūsų tikromis zonomis, tada vėl užrakinkite. **Jūsų zonos
-  niekada nejuda — juda tik fono vaizdas**, o sulygiavimas įsimenamas. Jis priklauso **kiemui ir vaizdų šaltiniui**, o ne vejapjovei ar naršyklei: kiekviena atidaryta naršyklė ir kiekviena to paties kiemo vejapjovė rodo tą pačią sulygiuotą nuotrauką. Nuotrauką galima tempti ir telefone.
+- **🔓 Užrakinti / sulygiuoti vaizdą** — palydovinės nuotraukos paprastai pasislinkusios per metrą kitą. Atrakinkite,
+  **vilkite nuotrauką**, kol ji sutaps su tikromis zonomis, tada vėl užrakinkite. **Jūsų zonos
+  niekada nejuda — juda tik fono vaizdas**. Sulygiavimas yra **vienas nustatymas vienai vietai**:
+  visos to kiemo vejapjovės, kiekviena naršyklė, kamerų mini žemėlapiai ir telefono nuoroda naudoja tą patį (vejapjovė,
+  nepriskirta jokiai vietai, naudoja vieną bendrą sulygiavimą visai paskyrai).
 - Vejapjovė, stotelė ir RTK bazė piešiamos **tikru realaus pasaulio dydžiu** (vejapjovė yra 22 colių
   pločio) ir išlieka tinkamo dydžio keičiant mastelį. Vejapjovė sklandžiai slysta tarp GPS atnaujinimų,
   o ne šokinėja.
 - **📷 Kameros piktograma** (viršuje dešinėje) atveria tiesioginį vaizdą neišeinant iš žemėlapio. Kamera nebėra skirta tik stebėti: **Tęsti / Pristabdyti**, **Į stotelę** (kuris gedimo atveju tampa **⚠ Pašalinti gedimą**) ir **Atšaukti užduotį** yra tiesiai ant vaizdo, todėl galite veikti pagal tai, ką matote — pašalinti gedimą, siųsti į stotelę, atšaukti — neuždarydami kameros. Juosta praneša, jei vejapjovė sustojo dėl gedimo. Jungiklis **Palikti kamerą įjungtą** (iššokančiame lange ir jo viso ekrano režime) palaiko tiesioginį vaizdą veikiantį, kai perjungiate į kitą langą arba sumažinate, užuot sustabdžius, kad būtų taupomi duomenys — tai veikia tik šią kamerą, niekada nuotolinį valdymą, o per 4G ir toliau naudoja mobiliojo ryšio duomenis, kai langas paslėptas.
 - **🎯 Centruoti ties vejapjove** (tik po kameros piktograma) perkelia žemėlapį prie vejapjovės ir priartina
   ją — kai nustūmėte vaizdą apžiūrinėdami visą sklypą arba kai priartinote zoną
-  ir nerandate mašinos. Jis tik perkelia žemėlapį: vejapjovė nepaliečiama, o jūsų sluoksniai ir
+  ir nerandate mašinos. Parko režime, kai viename žemėlapyje yra kelios vejapjovės, jis atveria sąrašą, kad pasirinktumėte, ties kuria vejapjove centruoti; vejapjovė, kuri dar nepranešė tiesioginės padėties, rodoma, bet pilka. Jis tik perkelia žemėlapį: vejapjovė nepaliečiama, o jūsų sluoksniai ir
   vaizdo sulygiavimas lieka tokie, kokie buvo. Jis tik **priartina**, todėl paspaudus jį, kai jau esate
   arti, tik iš naujo centruojama, neatitraukiant jūsų atgal, ir po to nesekama toliau.
+
+### Žemėlapio nustatymai susilanksto
+
+Visi žemėlapio valdikliai yra viename **Žemėlapio nustatymų** konteineryje virš žemėlapio — fonas ir
+vaizdai (Palydovinis, Gatvių žemėlapis, tiekėjas, vaizdo užraktas, papildomi žemėlapiai, įkėlimas iš naujo) ir sluoksniai
+(Nupjauta, Tikslumo žemėlapis, Ryšio žemėlapis, Šviežumas, Klaidos žymėjimas). Jis susilanksto iki antraštės eilutės su ▸
+šalia pavadinimo. Sulankstymas paslepia valdiklius, o ne piešinį: įjungtas sluoksnis lieka žemėlapyje.
+Būseną jis įsimena šiame įrenginyje; iš pradžių kompiuteryje atvertas, telefone užvertas.
 
 ### Žemėlapio sluoksniai
 
@@ -62,7 +89,7 @@ jis buvo nuskaitomas vieną kartą paleidžiant ir daugiau niekada, todėl vejap
 rodyti **(offline)** tiek laiko, kiek veikė Toolkit, nors jos tiesioginiai duomenys būdavo ekrane. Jei būsenos
 patvirtinti negalima, rodomas tik pavadinimas, o ne žodis, už kurio negalima atsistoti.
 
-Viena jungiklių eilė, tiesiai po žemėlapio valdikliais, nustato, kas piešiama viršuje. Kiekvienas įsimena, ar palikai jį įjungtą.
+Perjungiklių eilutė valdo, kas piešiama ant viršaus. Kiekvienas įsimena, ar palikote jį įjungtą.
 
 | Sluoksnis | Ką jis rodo |
 |---|---|
@@ -70,25 +97,11 @@ Viena jungiklių eilė, tiesiai po žemėlapio valdikliais, nustato, kas piešia
 | **🛰 Tikslumo žemėlapis** | Kiek geras GPS/RTK tikslumas visame jūsų sklype |
 | **📡 Ryšio žemėlapis** | Kiek sveikas RTK bazės ↔ vejapjovės radijo ryšys kiekvienoje vietoje |
 | **🌱 Šviežumas** | Kiekviena zona nuspalvinta pagal tai, kiek laiko praėjo nuo paskutinio visiško nupjovimo |
-| **📍 Žymėti klaidą** | Žymeklis visur, kur vejapjovė aptiko tavo pasirinktą klaidos ar įspėjimo kodą *(v1.58)* |
+| **📍 Klaidos žymėjimas** | Uždeda žymeklį ten, kur vejapjovė aptiko jūsų pasirinktą gedimo kodą — visame parke |
 
 **Tikslumo žemėlapis** ir **Ryšio žemėlapis** turi savo puslapį:
 **[RTK ir ryšio žemėlapiai](RTK-and-Link-Heat-Maps-lt)**. **Šviežumas** aprašytas
 **[Kalendorius ir tvarkaraščiai](Calendar-and-Scheduling-lt)**.
-
-### Žymėti klaidą — žymėti gedimus žemėlapyje *(v1.58)*
-
-Kai vejapjovė sustoja dėl gedimo, sunkiausia gali būti rasti, **kur** tai įvyko. **Žymėti klaidą** tai išsprendžia: padeda žymeklį žemėlapyje tiksliai toje vietoje, kur vejapjovė pranešė apie problemą.
-
-Įjunk jį jungikliu **📍 Žymėti klaidą**, tada atverk jo **⚙️**, kad sukonfigūruotum:
-
-- Pasirink žymekliams **spalvą**, taip pat kaip renkiesi kitas žemėlapio spalvas.
-- Pridėk **klaidų ar įspėjimų kodus**, kuriuos nori matyti, iš išskleidžiamojo sąrašo su kodais, kuriuos vejapjovė iš tikrųjų praneša — pavyzdžiui, *E44 — Užstrigęs buferis*. Paspausk **＋**, kad pridėtum dar vieną, **✕**, kad pašalintum vieną. Sąrašas surūšiuotas: pirma klaidų kodai (**E**), paskui įspėjimų kodai (**W**), kiekvienas skaičių tvarka, kad kodą būtų lengva rasti.
-- Paspausk **Išsaugoti**.
-
-Nuo tada kiekvienas tokio kodo pranešimas padeda spalvotą žymeklį toje vietoje žemėlapyje, visada virš kitų sluoksnių. **Bakstelėk žymeklį**, kad pamatytum kodą, laiką ir tikslią vietą.
-
-Jei vejapjovė tuo metu neturi tiesioginės palydovinės padėties — dažnai kaip tik sustodama — žymeklis naudoja savo **paskutinę žinomą vietą** ir pažymimas kaip **apytikslis**. Kiekvienas pažymėtas gedimas taip pat įrašomas į **įvykių žurnalą** (skiltyje *Išplėstiniai duomenys*) su platuma ir ilguma, kad galėtum surasti problemines vejos vietas. Rodomi tik gedimai, atsiradę **po** įjungimo.
 
 ### „Nupjauta“ sluoksnis išsamiai
 
@@ -130,6 +143,17 @@ tik praneša zonas, kai jas baigia. Pjovimams, pradėtiems iš Toolkit, tai netu
 iš programėlės pradėtas pjovimas atšaukiamas pusiaukelėje, Toolkit negali pasakyti, kuriai zonai priklauso tie daliniai
 dažai, todėl jie išvalomi prasidėjus kitam pjovimui, o ne paliekami. Baigtos zonos abiem atvejais
 užrašomos teisingai.
+
+### Klaidos žymėjimas išsamiai 🧰
+
+Jungiklis **📍 Klaidos žymėjimas** uždeda spalvotą, paliečiamą **žymeklį žemėlapyje tiksliai toje vietoje, kur vejapjovė aptiko gedimą** — taip galite nueiti tiesiai į problemišką vietą savo vejoje, užuot spėlioję, kur įvyko klaida.
+
+- Atidarykite jo **⚙️** ir pasirinkite **klaidų ar įspėjimų kodus**, kurie jums rūpi (pavyzdžiui, *E44 — Buferis užstrigo*). Sąrašas yra tas pats gedimų katalogas, kurį praneša vejapjovė, todėl jis niekada nenukrypsta. Paspauskite **＋**, kad pridėtumėte kodą, **✕**, kad pašalintumėte, tada **Išsaugoti**.
+- Kodai ir žymeklio spalva yra **visuotiniai — jie taikomi kiekvienai vejapjovei**. Tai Parko režimas: kiekvienos vejapjovės gedimai rodomi **tiesiogiai** viename bendrame žemėlapyje, o kiekvienas žymeklis yra **pažymėtas vejapjove**, kuri jį sukėlė (užveskite pelės žymeklį ant žymeklio arba jį palieskite, kad pamatytumėte, kuri), todėl persidengiantys žymekliai niekada nėra dviprasmiški.
+- Žymimi tik gedimai, įvykę **po to, kai įjungiate sluoksnį** — senesni gedimai atgaline data nežymimi. Jį išjungus ir vėl įjungus, skaičiavimas pradedamas iš naujo.
+- Jei vejapjovė gedimo atsiradimo metu **neturi aktyvios palydovinės pozicijos** — laukia, yra doke arba kaip tik jai sustojus —, žymeklis naudoja tos vejapjovės **paskutinę žinomą padėtį** ir pažymimas kaip **apytikslis** (brūkšninis kontūras ir `~` etiketėje). Jis niekada nesugalvoja padėties.
+- Kiekvienas pažymėtas gedimas taip pat įrašomas į **Įvykių žurnalą** su savo platuma ir ilguma, todėl žymekliai **grįžta po pakartotinio įkėlimo**.
+- Viena **žymeklio spalva** visiems gedimams, nustatoma ⚙️ kaip ir kitos žemėlapio spalvos, ir išsaugoma įvairiose naršyklėse. Palieskite žymeklį, kad pamatytumėte vejapjovę, kodą, laiką ir tikslią padėtį.
 
 ### Žemėlapis įsimena, kur jį palikote *(v1.47)*
 
@@ -185,12 +209,23 @@ bandymams jas pašalinti ir po jų tęsti. Įprasti įvykiai (pjovimas prasidėj
 Kiekvienas svarbus veiksmas (Pradėti, Atšaukti, Grįžti į stotelę) pirmiausia prašo greito patvirtinimo, o
 patvirtinimai rodomi **ekrano centre**, kad negalėtų pasislėpti už nieko.
 
+## Vejapjovės nustatymai — šalia žemėlapio ✂️
+
+Keturi nustatymai, kuriais pjaunamas kiekvienas pjovimas, plačiame ekrane yra savame stulpelyje **žemėlapio dešinėje**
+(telefone — po juo): **Pjovimo aukštis**, **Peilių greitis** (Eco / Standard / Power / Turbo
+kaip keturi mygtukai), **Pjovimo greitis** ir **Juostų tarpas**. Pasirinkite žemėlapyje zoną (-as), ir **Taikyti**
+išsaugo juos tik toms zonoms; nieko nepasirinkus jie tampa bendruoju nustatymu kiekvienai
+zonai. Prieš pranešdamas, kad nustatymai priimti, „Taikyti“ perskaito reikšmes iš vejapjovės.
+
 ## Pjovimo nustatymai ✂️
 
-**Pjovimo nustatymai** mygtukas žemėlapyje atidaro viską apie tai, *kaip* pjaunama — aukštį,
-greitį, tarpus, peilių greitį, raštą, kampą, pjovimo tvarką, perimetro ratus, elgesį su kliūtimis —
-su tiesiogine pjovimo juostų peržiūra, kai tempiate slankiklius. Vienas **Išsaugoti visus nustatymus**
-mygtukas išsaugo viską, ir vejapjovė juos naudoja nuo kito jūsų pjovimo.
+Laukelis **Pjovimas ir planavimas** — plačiame ekrane po žemėlapiu, telefone po Vejapjovės nustatymų —
+turi mygtuką **Pjovimo parametrai**, **Suplanuoti pjovimą**, **Kelių praėjimų pjovimas (peraugusiai vejai)** ir **Reguliuoti pjovimo
+kampo poslinkį**. „Pjovimo parametrai“ atveria visa kita apie tai, *kaip* ji pjauna, keturiomis grupėmis, kurios išskleidžiamos
+ar suskleidžiamos ▸ šalia jų pavadinimų — **Pjovimo raštas** (raštas, kampas,
+pjovimo tvarka, tiesioginė juostų peržiūra), **Kliūtys**, **Perimetras** (kraštų ratai ir kryptis) ir
+**Koridorių nustatymai**. Kiekviena grupė šiame įrenginyje įsimena, ar palikote ją atvertą. Vienas
+mygtukas **Išsaugoti visus nustatymus** išsaugo viską, o vejapjovė juos naudoja nuo kito jūsų pjovimo.
 
 Yra viena taisyklė, kuri nulemia, ar nustatymas išsaugomas konkrečioms zonoms, ar viskam, ir
 ją verta suprasti prieš ką nors keičiant:

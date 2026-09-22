@@ -93,6 +93,27 @@ internet e una macchina con le lame.
 Non c'è nessun account condiviso e nessun servizio di terzi che custodisce le tue credenziali Lymow — il
 collegamento fa solo da tunnel verso il *tuo* Toolkit — ma l'esposizione è reale, quindi fai in modo che la password valga.
 
+### Cosa vedrà il tuo firewall
+
+L'accesso da fuori casa è **una sola connessione SSH in uscita** dal computer su cui gira il toolkit verso
+**`relay.lymowtk.cc`, porta 2222** — un tunnel inverso che resta aperto finché l'interruttore è attivo. Nulla
+è in ascolto per connessioni in entrata dalla tua parte, e nessuna porta viene aperta sul router. Prodotti di
+sicurezza come Firewalla possono elencarla come connessione client SSH persistente; è il toolkit.
+Il nome che un firewall stampa accanto è l'indirizzo del server relay stesso.
+
+Il toolkit **verifica l'identità del relay** a ogni connessione. Fissa la chiave host SSH del relay —
+pubblicata dal broker del toolkit e inclusa anche dentro il toolkit — e si rifiuta di connettersi se la
+chiave è mai diversa, così nulla può mettersi tra il tuo toolkit e il relay. L'impronta del relay,
+se vuoi controllarla tu stesso:
+
+```
+SHA256:PSTo1ssm3beH/0Q4asoFhqU9pafA2Na16D3YlzUsDTg  (ED25519)
+ssh-keyscan -p 2222 -t ed25519 relay.lymowtk.cc | ssh-keygen -lf -
+```
+
+Una discrepanza compare come ❌ **L'identità del relay non corrisponde — connessione rifiutata** accanto all'interruttore Accesso da fuori.
+Il toolkit ricontrolla la chiave pubblicata ogni minuto e si riconnette da solo appena coincidono di nuovo.
+
 ### Disattivarlo
 
 Disattiva il collegamento remoto in **[Impostazioni](Settings-Tab-it)**. Su Linux e macOS puoi anche saltare

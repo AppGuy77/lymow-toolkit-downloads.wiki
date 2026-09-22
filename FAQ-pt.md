@@ -113,10 +113,10 @@ mais apertados junto a uma estrada; à proteção da ligação pode dizer-se que
 ponto morto de LoRa confirmado onde o robô se orienta bem pela câmara. Onde as zonas se sobrepõem, ganha a
 definição mais restritiva. Consulte **[Mapas de calor de RTK e da ligação](RTK-and-Link-Heat-Maps-pt)**.
 
-**A minha estação está dentro de uma garagem e o robô não sai. O que defino?**
-Aumente **Ignorar perto da estação** — disponível tanto para a proteção de precisão como para a proteção da ligação, até
-100 m. Dentro desse raio as proteções ficam caladas, o que é correto: o acoplamento e a saída da própria
-Lymow usam a câmara, não a posição por satélite.
+**A minha estação está dentro de uma garagem e o robô não sai. O que configuro?**
+Aumente **Ignorar perto da estação** — disponível para a proteção de precisão e para a proteção de ligação, até
+15 m. Dentro desse raio as proteções ficam caladas, e está correto: o acoplamento e a saída próprios da Lymow usam a
+câmara, não o fix por satélite.
 
 **Abri uma janela de definições só para ver e agora as minhas definições mudaram.**
 Use **Cancelar** em vez de Concluído — todas as janelas de definições têm um, e repõe tudo exatamente
@@ -127,9 +127,10 @@ a pré-visualização do mapa se atualize enquanto arrasta, e é por isso que o 
 A Frescura só credita zonas que um corte **concluído** reportou de facto ter cortado. Nunca
 adivinha. Um corte interrompido não conta.
 
-**Porque é que a foto de satélite está desalinhada das minhas zonas?**
-As imagens de satélite estão geralmente desviadas por cerca de um metro. Use **🔓 Bloquear / alinhar imagens** para arrastar a
-*foto* para o sítio — **as suas zonas nunca se movem**, e o alinhamento fica memorizado. Fica guardado no Toolkit para o jardim e a fonte de imagens, por isso todos os navegadores, e todos os robôs nesse jardim, mostram a mesma foto alinhada.
+**Porque é que a fotografia de satélite está desviada das minhas zonas?**
+As imagens de satélite costumam estar desviadas cerca de um metro. Use **🔓 Bloquear / alinhar imagens** para arrastar a
+*fotografia* para o sítio — **as suas zonas nunca se movem**. O alinhamento é uma única definição por local, partilhada
+por todos os robôs que lá estão, todos os navegadores e os minimapas da câmara.
 
 **Posso cortar zonas de dois mapas diferentes numa só execução?**
 Sim — **Usar vários mapas**. Ambos os mapas têm de partilhar a mesma estação e a mesma base RTK. A aplicação oficial
@@ -161,7 +162,7 @@ Ative **ambas** estas opções: **multicast routing** (normalmente em LAN → IP
 Percebe que esta é a causa quando a **câmara por Wi-Fi da aplicação oficial Lymow também falha** — ela
 precisa do mesmo. Detalhes e um exemplo comprovado: **[Resolução de problemas](Troubleshooting-pt)**.
 
-O Toolkit tenta primeiro a sua própria retransmissão («WiFi via Toolkit»: o Toolkit vai buscar a
+A partir da v2.1.8, o Toolkit tenta primeiro a sua própria retransmissão («WiFi via Toolkit»: o Toolkit vai buscar a
 câmara pela sua rede doméstica e passa-a para si), por isso um router que bloqueie multicast quase sempre consegue
 mesmo assim uma imagem por WiFi — o 4G é apenas o último recurso.
 

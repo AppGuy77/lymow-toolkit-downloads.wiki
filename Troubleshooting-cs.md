@@ -133,10 +133,6 @@ poznáte rozdíl mezi skutečným problémem a pouhým klidem.
 
 ---
 
-## 🔴 Záhlaví říká „není vybrána žádná sekačka“, „připojení se nezdařilo“ nebo „po restartu se nepodařilo znovu připojit“
-
-Záhlaví uvádí skutečný stav místo jediného slova „offline“. **„není vybrána žádná sekačka — vyberte ji výše“** znamená, že na tomto Toolkitu zatím není nic vybráno: vyberte sekačku ze seznamu. **„připojuje se…“** znamená, že se váš výběr právě připojuje. **„připojení se nezdařilo: …“** a **„po restartu se nepodařilo znovu připojit: …“** nesou důvod, který Toolkit dostal z cloudu — vypršelé přihlášení, žádný internet nebo jiná aplikace, která drží spojení účtu — a stejný důvod je v protokolu Toolkitu. Prohlížeč, který se na vašem Toolkitu nikdy neotevřel (telefon, vzdálený odkaz, druhý počítač), se otevře na stejné sekačce jako každý jiný prohlížeč, takže byste ji tam vybírat neměli muset.
-
 ## 🎯 Zóna se seká špatným vzorem nebo nastavením
 
 Před verzí v1.50.3 mohlo spuštění sekání tiše smazat část nastavení zóny uložených v
@@ -178,16 +174,18 @@ the mower“ se vším, co zóna skutečně použije.
    Když se to stane, s vaší sekačkou ani s Toolkitem není nic v nepořádku: **4G funguje dál**, protože
    jde ven přes cloud místo přes vaši vlastní síť.
 
-2c. **SLABÝ Wi-Fi signál je jiný problém.** Pokud Toolkit hlásí *„Wi-Fi signál je příliš slabý pro
-   video“* s hodnotou 5 dBm nebo více pod vaší úrovní Wi-Fi (**Nastavení → Kamera**; -75 dBm při
-   výchozích -70), žádné nastavení routeru nepomůže — vlastní Wi-Fi sekačky je tam, kde stojí, příliš
-   slabá na přenos videa. Přesuňte sekačku blíž, přidejte přístupový bod / opakovač poblíž trávníku,
-   použijte pro kameru 4G — nebo úroveň snižte, pokud obraz při tomto signálu na vaší zahradě
-   opravdu funguje. (Telemetrie a příkazy jsou drobné a slabé spojení přežijí dlouho poté, co se
-   video zastaví.)
+2c. **SLABÝ signál Wi-Fi je jiný problém.** Pokud Toolkit hlásí *„Wi-Fi signal too weak for
+   video“* s hodnotou **-75 dBm** nebo nižší, žádné nastavení routeru nepomůže — vlastní Wi-Fi
+   sekačky je z místa, kde stojí, příliš slabá na přenos videa. Přesuňte sekačku blíž, přidejte
+   přístupový bod / opakovač poblíž trávníku, nebo použijte pro kameru 4G. (Telemetrie a příkazy jsou
+   drobné a slabé spojení přežijí dlouho poté, co video přestane fungovat.)
 3. **Vynucení.** Ovládací prvek **Spojení kamery** (Auto / Wi-Fi / 4G) vám umožní vybrat. Pokud vaše
-   sekačka běží vždy jen na mobilní síti, nastavte **4G**.
-3b. **„Přes Toolkit“ je relé** (v1.56.2). Mimo domov, přes Home Assistant nebo Nabu Casa a také tehdy, když se
+   sekačka běží vždy jen na mobilní síti, nastavte **4G**. Volba platí pro každou sekačku zvlášť a je společná
+   pro záložku Ovládání, kameru Přehledu i mřížku, na každém zařízení, ze kterého se přihlásíte.
+3b. **Odmítnutý obraz řekne proč.** Když Toolkit WiFi obraz nezobrazí, stav uvede důvod — například že sekačka
+   ještě nenahlásila svou vlastní adresu a záznam v cloudu pro ni je adresou jiné sekačky — a zkusí to znovu sám,
+   jakmile sekačka odpoví. Obecná rada „stejná síť / multicast“ se objeví jen tehdy, když neodpovědělo vůbec nic.
+3c. **„Přes Toolkit“ je relé** (v2.1.8). Mimo domov, přes Home Assistant nebo Nabu Casa a také tehdy, když se
    přímé spojení nepodařilo navázat, si Toolkit vyzvedne obraz z kamery přes vaši domácí síť a přepošle vám ho.
    Pokud stav hlásí *„WiFi přes Toolkit odmítnuto: …“*, slova za dvojtečkou jsou vlastní důvod Toolkitu —
    například zaplněný datový disk (Toolkit uvede, kolik na něm zbývá místa). Když iPhone ukazuje **„Klepnutím
@@ -195,13 +193,8 @@ the mower“ se vším, co zóna skutečně použije.
    Počítač s Windows na běžné stránce `http://` přehrává relé přes WebRTC skrz port 8788 počítače s Toolkitem;
    *„nedostal se k video portu počítače s Toolkitem“* znamená, že je tento port blokovaný firewallem počítače
    s Toolkitem (instalátor pro Windows ho otevírá; Docker Desktop potřebuje mapování `8788` ze souboru compose).
-4. **Připojí se znovu sama.** *(v1.55)* Ztracený nebo zamrzlý obraz se zkouší znovu každých
-   5 sekund v každém režimu připojení — jen Wi-Fi čeká, až Wi-Fi signál sekačky dosáhne vaší úrovně
-   Wi-Fi, jen 4G zkouší včas (nebo jen nad úrovní 4G, kterou jste nastavili) — a stavový řádek
-   ukazuje aktuální hodnotu a úroveň, na kterou čeká. *(v1.56)* Tyto úrovně a pravidlo, podle kterého
-   Auto opouští Wi-Fi (ztracené snímky nebo úroveň Wi-Fi signálu), si nastavíte sami v **Nastavení →
-   Kamera**, pro každou sekačku. Sekačka, která v nejvzdálenějším rohu pracuje při -85 dBm,
-   potřebuje jen nižší úroveň.
+4. **Na 4G to jednou samo zopakuje** a poté jasně řekne, že se nepodařilo spustit, místo aby se
+   točilo donekonečna. Přenos, který vypadne uprostřed streamu, hlásí **„spojení ztraceno“**.
 5. **Na macOS nebo Linuxu před verzí v1.44.0 Wi-Fi kamera nikdy vůbec nefungovala.** Nebyla nainstalována
    potřebná součást (ffmpeg), takže při každé relaci tiše spadla na **4G — mobilní data**.
    Aktualizace to opravuje — a od v1.50.2 se ffmpeg nepoužívá vůbec: Wi-Fi kamera běží na
@@ -241,9 +234,17 @@ a přepínač **Vzdálený přístup** (vedle tlačítka QR) musí být zapnutý
 
 Značka vedle přepínače **Přístup mimo domov** každých pár sekund přeskakuje mezi ⌛ Spouští se a ❌ Služba neběží — a přesto se adresa mower-xxxx na vašem telefonu stále otevře.
 
-Před verzí **v1.59.1** si relay uchovával jen jeden klíč na účet Lymow. Se dvěma Toolkity přihlášenými ke stejnému účtu — doplněk Home Assistant a PC, nebo nové PC, zatímco to staré ještě běží — vyhazoval každý z nich ten druhý z relay přibližně každých 30 sekund a vaše adresa dál fungovala z toho, který ji v tu chvíli držel. Blikající Toolkit byl ten odmítnutý.
+Před verzí **v2.7.0** si relay uchovával jen jeden klíč na účet Lymow. Se dvěma Toolkity přihlášenými ke stejnému
+účtu — doplněk Home Assistant a PC, nebo nové PC, zatímco to staré ještě běží — vyhazoval každý z nich ten druhý
+z relay přibližně každých 30 sekund a vaše adresa dál fungovala z toho, který ji v tu chvíli držel.
+Blikající Toolkit byl ten odmítnutý.
 
-**Aktualizujte na v1.59.1 nebo novější.** Oba Toolkity teď zůstávají zaregistrované a značka říká, co se skutečně děje: **Relay odmítl klíč — registruje se znovu** se během asi 30 sekund napraví sám; **Adresu používá jiný Toolkit na tomto účtu** znamená, že vaši adresu drží ten druhý Toolkit (držet ji může vždy jen jeden a tento to zkouší znovu každých 30 sekund); **Relay není dostupný** znamená, že se tento počítač teď nemůže k relay serveru dostat. Pokud jste chtěli provozovat jen jeden Toolkit, odhlaste se z toho, který už nepoužíváte — nebo ho odinstalujte. Podrobnosti v **[Vzdálený přístup a telefon](Remote-Access-and-Phone-cs)**.
+**Aktualizujte na v2.7.0 nebo novější.** Oba Toolkity teď zůstávají zaregistrované a značka říká, co se skutečně
+děje: **Relay odmítl klíč — registruje se znovu** se během asi 30 sekund napraví sám; **Adresu používá jiný
+Toolkit na tomto účtu** znamená, že vaši adresu drží ten druhý Toolkit (držet ji může vždy jen jeden a tento to
+zkouší znovu každých 30 sekund); **Relay není dostupný** znamená, že se tento počítač teď nemůže k relay serveru
+dostat. Pokud jste chtěli provozovat jen jeden Toolkit, odhlaste se z toho, který už nepoužíváte — nebo ho
+odinstalujte. Podrobnosti v **[Vzdálený přístup a telefon](Remote-Access-and-Phone-cs)**.
 
 ---
 
@@ -322,7 +323,7 @@ po restartu stále platí.
 rádiové spojení jsou právě tam špatné. Zvyšte **Přeskočit u stanice** — obě pojistky ho mají,
 až do 100 m.
 
-**Pár sekund po odjezdu z nabíjecí stanice se pozastavila s „Jednobodová“ na obrazovce a oficiální aplikace hlásila Fixed.** Před v1.56.3 hlídač přesnosti posuzoval jen příznak polohování sekačky a ten příznak ukazuje Jednobodová 5 až 30 sekund po každém odjezdu, zatímco RTK přijímač zůstává na Fixed s centimetrovou přesností. Od v1.56.3 verdikt vychází z obou údajů, takže aktualizujte. Pokud se to děje dál, otevřete RTK logy: řádek s **Kval. fixu** 1 a **RTK** 2 je právě ten výpadek, za který se přijímač zaručil; řádek s **Fix** 0 nebo 1 a **RTK** 0 je skutečná ztráta fixu na tom místě.
+**Pár sekund po odjezdu z nabíjecí stanice se pozastavila s „Jen GPS“ na obrazovce a oficiální aplikace hlásila Fixed.** Před v2.2.2 hlídač přesnosti posuzoval jen příznak polohování sekačky a ten příznak ukazuje Jen GPS 5 až 30 sekund po každém odjezdu, zatímco RTK přijímač zůstává na Fixed s centimetrovou přesností. Od v2.2.2 verdikt vychází z obou údajů, takže aktualizujte. Pokud se to děje dál, otevřete RTK logy: řádek s **Kval. fixu** 1 a **RTK** 2 je právě ten výpadek, za který se přijímač zaručil; řádek s **Fix** 0 nebo 1 a **RTK** 0 je skutečná ztráta fixu na tom místě.
 
 **Nastavil(a) jsem volný limit a stále se pozastavuje.** Ve verzích před v1.39 velmi špatné čtení přimělo
 Toolkit vyhodnotit většinu pozemku naráz a použít nejpřísnější limit, jaký kdekoli našel, takže
@@ -332,10 +333,14 @@ volný limit nastavený pro to přesné místo nemohl nikdy platit. Aktualizujte
 **Nikdy se nepozastaví.** Ověřte, že hlavní přepínač pojistky je v okně ⚙️ zapnutý a že Toolkit
 skutečně běží — pojistky fungují jen tehdy, když běží.
 
+**Náhodné pauzy, oba RTK hlídače vypnuté, nic z oficiální aplikace, Pokračovat vždy funguje.** To bylo pravidlo odporu. Sekačka hlásí „zaseknutá – uvolňuje se“ pokaždé, když couvne a otočí se, aby něco objela, a každá verze před v2.2.3 ji pozastavila v okamžiku, kdy se tento stav objevil — a přerušila tak manévr, který by sekačka sama dokončila — a při vypnutém automatickém pokračování pak stála pozastavená bez kódu poruchy (tedy bez upozornění v aplikaci). Místa se špatným RTK to zhoršují: sekačka tam více uhýbá a prokluzuje. Od v2.2.3 dává pravidlo sekačce nejprve **30 sekund**, aby se uvolnila sama, jako to dělá oficiální aplikace. Aktualizujte a pak otevřete protokol událostí: každý řádek **Sekání pozastaveno** nyní říká, **kdo pozastavil** — Toolkit (a které pravidlo, hlídač nebo tlačítko), nebo „nepříkázáno Toolkitem“, což znamená, že se sekačka pozastavila sama nebo to udělala jiná aplikace. Tento řádek je první, co si u každé nečekané pauzy přečíst.
+
 ## 🎮 Dálkové ovládání mi ukončilo sekání
 
 Opraveno ve v1.41. Opuštění ručního ovládání dříve sekání zrušilo a zahodilo jeho průběh. Nyní
 sekání místo toho **pozastaví**, takže stisknete **Pokračovat** a pokračuje dál.
+
+Od v2.2.3 k této pauze dochází jen tehdy, když sekačka skutečně byla dálkově ovládána. Akce zastavit, dokovat a zrušit z Home Assistantu také pro jistotu vyvedou sekačku z režimu dálkového ovládání, a před v2.2.3 tento krok pozastavil sekačku, která prostě jen sekala. Protokol událostí říká buď **Dálkové ovládání opuštěno — sekání pozastaveno**, nebo **Dálkové ovládání opuštěno — sekání nebylo pozastaveno**.
 
 ## 🔒 „Update check failed — certificate verify failed“
 
@@ -377,8 +382,6 @@ Pokud soubor nelze přečíst, Toolkit to oznámí, místo aby ho tiše ignorova
   místo aby hlásil úspěch.
 
 ---
-
-Vše, co nastavíte, se ukládá v samotném Toolkitu, takže vás následuje do každého prohlížeče a telefonu: vzhled mapy (satelit, uliční mapa, zdroj snímků), překryvy, rychlost jízdy, velikost joysticku a zapamatovaná výška sečení dálkového ovládání, keep-alive a připnuté ovládací prvky kamery, zobrazení kalendáře, otevřená sekce Nastavení, pořadí sečení a průjezdy multi-pass. Prohlížeč, který nastavil vzhled mapy před v1.54.2, předá tyto volby Toolkitu při příštím otevření.
 
 ## 🪟 Windows Defender označil instalátor
 

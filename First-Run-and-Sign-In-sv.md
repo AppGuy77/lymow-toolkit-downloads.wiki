@@ -56,7 +56,7 @@ Stöds på Windows, macOS, Linux, Docker och Home Assistant-tillägget. Hur det 
   - Telefonens **lösenordshanterare fyller inte i automatiskt**, eftersom webbläsaren inte finns på din telefon. Ha ditt Google-lösenord redo att skriva in en gång.
   - Allt annat slutförs av sig självt — inget att kopiera eller klistra in.
 
-### Logga in med Apple *(v1.59)*
+### Logga in med Apple *(v2.5)*
 
 För Lymow-appkonton som är Apple-konton. Det fungerar överallt där Google-inloggning fungerar — Windows, macOS, Linux, Docker och Home Assistant-tillägget — och slutförs på samma sätt:
 

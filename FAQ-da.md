@@ -77,8 +77,10 @@ Fordi det er to forskellige ting, og det tal, plæneklipperen rapporterer, er de
 **Kan jeg indstille vagterne forskelligt i forskellige dele af min have?**
 Ja — begge to, per zone og per kanal. Præcisionsgrænserne kan være løsere på åbent terræn og strengere ved en vej; forbindelsesvagten kan sættes til at ignorere svage forbindelser, eller slet ikke at sætte på pause, i en bekræftet død LoRa-plet, hvor plæneklipperen fint finder vej på sit kamera. Hvor zoner overlapper, vinder den strengeste indstilling. Se **[RTK- og forbindelsesvarmekort](RTK-and-Link-Heat-Maps-da)**.
 
-**Min ladestation står i en garage, og plæneklipperen vil ikke køre ud. Hvad skal jeg indstille?**
-Skru op for **Spring over nær ladestationen** — findes for både præcisionsvagten og forbindelsesvagten, op til 100 m. Inden for den radius holder vagterne sig i ro, hvilket er korrekt: Lymows egen dokning og udkørsel bruger kameraet, ikke satellitfixet.
+**Min ladestation står i en garage, og plæneklipperen kører ikke ud. Hvad skal jeg indstille?**
+Skru op for **Spring over nær ladestationen** — findes for både præcisionsværnet og forbindelsesværnet, op til
+15 m. Inden for den radius holder værnene sig i ro, og det er korrekt: Lymows egen docking og afgang bruger kameraet,
+ikke satellitfixet.
 
 **Jeg åbnede et indstillingsvindue bare for at kigge, og nu er mine indstillinger ændret.**
 Brug **Annuller** i stedet for Færdig — alle indstillingsvinduer har en, og den sætter alt tilbage, præcis som du fandt det, inklusive kortfarver og overlay-kontakter. (Disse vinduer anvender ændringer live, så kortets forhåndsvisning opdateres, mens du trækker, og det er derfor, Annuller findes.)
@@ -87,7 +89,9 @@ Brug **Annuller** i stedet for Færdig — alle indstillingsvinduer har en, og d
 Friskhed krediterer kun zoner, som en **fuldført** klipning faktisk rapporterede at have klippet. Den gætter aldrig. En afbrudt klipning tæller ikke.
 
 **Hvorfor er satellitfotoet forskudt i forhold til mine zoner?**
-Satellitbilleder ligger som regel nogle få meter forkert. Brug **🔓 Lås / juster luftfoto** til at trække *fotoet* på plads — **dine zoner flytter sig aldrig**, og justeringen huskes. Den gemmes i Toolkittet for haven og billedkilden, så alle browsere, og alle plæneklippere i den have, viser det samme justerede foto.
+Satellitbilleder er som regel en meter eller to forskudt. Brug **🔓 Lås / juster luftfoto** til at trække
+*fotoet* på plads — **dine zoner flytter sig aldrig**. Justeringen er én indstilling pr. sted, fælles for
+alle plæneklippere der, alle browsere og kameraernes minikort.
 
 **Kan jeg klippe zoner fra to forskellige kort i én kørsel?**
 Ja — **Brug flere kort**. Begge kort skal dele samme ladestation og RTK-basestation. Den officielle app kan slet ikke det.
@@ -111,7 +115,7 @@ Slå **begge** disse TIL: **multicast routing** (normalt LAN → IPTV) og **IGMP
 
 Du kan se, at det er årsagen, når **den officielle Lymow-apps Wi-Fi-kamera også fejler** — den har brug for det samme. Detaljer og et eksempel, der vides at virke: **[Fejlfinding](Troubleshooting-da)**.
 
-Toolkittet prøver først sit eget relæ („WiFi via Toolkit“: Toolkittet henter kameraet
+Fra v2.1.8 prøver Toolkittet først sit eget relæ („WiFi via Toolkit“: Toolkittet henter kameraet
 over dit hjemmenetværk og sender det videre til dig), så en router, der blokerer multicast, som regel
 alligevel får et WiFi-billede — 4G er kun sidste udvej.
 

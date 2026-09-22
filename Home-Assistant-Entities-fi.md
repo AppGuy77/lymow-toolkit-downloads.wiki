@@ -14,125 +14,114 @@ Ne toimivat yhdessä, ja voit ajaa kumman tahansa yksinäänkin. Tämä sivu kä
 
 ---
 
+> **Ei Home Assistantia?** Samat ilmoitukset tavoittavat puhelimesi ilman sovellusta ja ilman Home Assistantia:
+> **[Push-ilmoitukset](Push-Notifications-fi)**. Yksi kanava kerrallaan — toisen kytkeminen päälle kytkee toisen pois.
+
 ## Mitä saat
 
 Laitteen, jossa on noin **70 entiteettiä**: akku, tila ja virheet, RTK-paikannus, tarkkuus, satelliitit
 ja korjauksen ikä, WiFi tai 4G signaalin voimakkuuden kera, leikkuukorkeus, terien ja ajon nopeus, leikkuukerran
 pinta-ala, aika ja edistyminen, elinaikaiset kokonaismäärät, karttaluettelo, laiteohjelmisto- ja sarjanumerot.
 
-**RTK fix** on Toolkitin tuomio, ei raaka lippu: leikkurin paikannuslippu, jota RTK-vastaanottimen oma tuore lukema nostaa, kun se sanoo Kiinnitetty tai Kelluva — sama arvo, jota tarkkuusvalvonta arvioi (v1.56.3). Raaka lippu on edelleen saatavilla nimellä **Position quality**.
+**RTK fix** on Toolkitin tuomio, ei raaka lippu: leikkurin paikannuslippu, jota RTK-vastaanottimen oma tuore lukema nostaa, kun se sanoo Kiinnitetty tai Kelluva — sama arvo, jota tarkkuusvalvonta arvioi (v2.2.2). Raaka lippu on edelleen saatavilla nimellä **Position quality**.
 
 Kaksi hyödyllisintä ovat **Nykyinen alue** ja **Nykyinen käytävä**. Leikkuri ei ilmoita kumpaakaan —
 Toolkit päättelee ne sijainnistaan karttaasi vasten. Siellä missä alueet menevät päällekkäin, Nykyinen alue on se alue, jota parhaillaan leikataan — alue, jonka käynnissä oleva leikkuu valitsi eikä ole vielä saanut valmiiksi — ei mikä tahansa monikulmio, jonka sisällä leikkuri sattuu olemaan. **Latausaseman käytävässä** -tilan syttyminen on
 siisti autotallin oven avaaja, paljon parempi kuin pelkän tilan arvailu.
 
-**Ohjauksen** kytkeminen päälle (oletuksena pois) lisää: Latausasemalle, Latausasemalle ja peru tehtävä, Peru tehtävä, Kuittaa vika,
-Itsetesti, WiFi/4G-kytkin, Valot-kytkin, leikkuukorkeuden säädin ja ajopainikkeet. **Tehdasasetusten palautusta ei koskaan tarjota.**
+Kun **ohjaus** kytketään päälle, mukaan tulevat leikkurientiteetti (aloita, keskeytä, latausasemalle), Latausasemalle, Asemalle ja peruuta tehtävä, Peruuta tehtävä, Kuittaa virhe, Itsetarkistus, WiFi/4G-kytkin ja Valot-kytkin, joten automaatiosi ja ilmoitusten painikkeet voivat ohjata leikkuria. Kauko-ohjausajo ei ole Home Assistant -entiteetti: se on Toolkitin oma kauko-ohjausnäkymä kojelaudalla. **Tehdasasetusten palautusta ei koskaan julkaista.**
 
 > Versiosta v1.50.2 alkaen ei ole erillistä kameraentiteettiä eikä Kamera-kytkintä — livekamera on
 > ohjauspaneelin kauko-ohjauskortissa (Toolkitin oma Kauko-ohjaus-välilehti, upotettuna alle). Jos sinulla oli vanha
 > kameraentiteetti, päivitys poistaa sen puolestasi.
 
+---
+
+## Päälle kytkeminen
+
+**Asetukset → Home Assistant** sisältää kaksi laatikkoa, kummallakin oma kytkimensä. **Puhelinilmoitukset** on ylimpänä eikä
+tarvitse mitään muuta. **Home Assistant ja automaatiot** on sen alla: yksi kytkin, **Ota Home Assistant ja automaatiot käyttöön**.
+
+Home Assistant keskustelee tällaisten laitteiden kanssa MQTT:n yli, joten se tarvitsee välittäjän: **Mosquitto broker** -lisäosan.
+
+- **Home Assistant -lisäosassa:** jos Mosquittoa ei ole vielä asennettu, kytkimen yläpuolella on **Asenna Mosquitto** -painike,
+  joka avaa lisäosan sivun uuteen ikkunaan; kytkin pysyy harmaana, kunnes Mosquitto on käynnissä, ja herää sitten
+  itsestään ilman sivun päivitystä. Kun se on päällä, lisäosa hakee välittäjän kirjautumistunnukset Home Assistantin Supervisorilta
+  ja lisää MQTT-integraation, Nurmikko-alueen ja kojelaudan itse. Ei osoitetta, ei salasanaa, ei käyttöoikeustunnusta.
+- **Windowsilla, Dockerissa, Linuxilla tai macOS:llä:** avaa kytkimen yläpuolelta **Home Assistantin osoite ja käyttöoikeustunnus** ja syötä
+  ne ensin (tunnus tulee Home Assistant -profiilistasi → Turvallisuus → Pitkäikäiset käyttöoikeustunnukset). Kytkin
+  määrittää sitten kaiken ja asentaa ja käynnistää Mosquitton tuon tunnuksen kautta, jos Home Assistantissasi on lisäosat.
+
+**Ennen päälle kytkemistä** Toolkit etsii kaiken, mikä voisi olla ristiriidassa, ja pyytää vahvistuksesi: Lymow-HA-
+integraation (se ja Toolkit jakavat saman yhden Lymow-pilviyhteyden ja pudottavat toisensa), automaatiot,
+jotka jo viittaavat Lymow'hun, toiseen välittäjään osoittavan MQTT-integraation — ja aiemman Toolkit-asennuksen, jonka leikkurilaitteet,
+kojelaudat ja Nurmikko-alue otetaan uudelleen käyttöön paikallaan ja jonka vanhat välittäjän kirjautumistunnukset poistetaan.
+
+**Se korjaa itsensä.** Jokaisella käynnistyksellä, kun leikkuri on yhteydessä, Toolkit tarkistaa, että Home Assistant vastaa, että
+välittäjä hyväksyy tallennetut tunnukset ja että leikkurin entiteetit ovat paikallaan, ja ajaa määrityksen uudelleen itse, jos
+jokin on pielessä. Ainoa asia, jota se ei voi korjata, on tunnus, jonka Home Assistant hylkää: paneeli kertoo siitä ja pyytää uuden.
+Sinun ei koskaan tarvitse tyhjentää tietoja ja aloittaa alusta.
+
+## Ohjausnäkymä, jonka se rakentaa
+
+Yksi kojelauta leikkuria kohti, nimetty leikkurin mukaan: silmäysrivi, jossa akku, tila ja virheet, ja sen alla
+Toolkitin oma **kauko-ohjausnäkymä** — livekamera ja ohjaussauva — upotettuna Toolkitista. Ei muuta: kauko-ohjausajoa
+ei tehdä Home Assistant -entiteettien kautta, eikä ajopainikkeita, ”Missä se on” -korttia tai
+”Säätimet”-korttia ole. Jokainen entiteetti on yhä leikkurin laitesivulla ja Yleiskuvassa automaatioitasi varten.
+
+Windowsilla, Dockerissa, Linuxilla ja macOS:llä kojelauta on Home Assistantin sivupalkissa robottikuvakkeella. Lisäosassa
+sivupalkin kohta on Toolkit itse, joten kojelautaan pääsee Yleiskuvasta tai sen osoitteella.
+
 ## Puhelinilmoitukset
 
-Kun **Julkaise Home Assistantiin** on päällä, Toolkit lähettää leikkurin jokaisen liikkeen push-ilmoituksena puhelimesi Home Assistant -sovellukseen: leikkuu aloitettu, saapui leikkuuseen valitulle alueelle ja aloitti sen leikkuun (alueita, joiden läpi se vain ajaa matkalla, ei ilmoiteta), alue valmis, etenemisen välietapit, leikkuu valmis kokonaismäärineen, palaa latausasemalle, takaisin latausasemalla, täyteen ladattu, keskeytetty, virheet vian nimellä, jumissa, nostettu, ei yhteyttä — sekä sen, mitä Toolkit itse teki (ajastettu käynnistys, automaattinen jatkaminen, RTK- tai yhteysvartijan tauko, latausasemalle akun ollessa vähissä, turvapysäytys). Jokainen viesti nimeää leikkurin, joten laivaston viesti kuuluu ”Johnny 5: takaisin latausasemalla, lataa (62%)”.
+**Asetukset → Home Assistant → Puhelinilmoitukset** — oma laatikkonsa omalla kytkimellään (v1.60.2). Se
+**ei** tarvitse Julkaise Home Assistantiin -asetusta, välittäjää eikä mitään määritystä: push-viestit kulkevat Home Assistantin itsensä kautta
+jokaiseen puhelimeen, jossa on Home Assistant Companion -sovellus. Lisäosassa ei tarvitse määrittää yhtään mitään; Windowsilla,
+Dockerissa tai Linuxilla se käyttää Home Assistantin osoitetta ja käyttöoikeustunnusta alempana olevasta Entiteetit ja kojelauta -laatikosta.
 
-Ne kulkevat Home Assistantin itsensä kautta jokaiseen puhelimeen, jossa on Home Assistant Companion -sovellus (lisäosassa käyttötunnusta ei tarvita). Kohdassa **Asetukset → Home Assistant → Puhelinilmoitukset** valitset puhelimet, kytket neljä tapahtumaryhmää päälle tai pois, asetat etenemisen välietapit ja täyteen ladatun tason ja painat **Lähetä testi-ilmoitus** nähdäksesi tarkalleen, mitä Home Assistant vastasi.
+Viestit ovat tarkoituksella lyhyitä — puhelin näyttää leikkurin nimen otsikkona, ja sisältö kertoo, mitä se tekee:
 
-**Jokaisella ilmoituksella on oma kytkimensä** (v1.56.2). **Valitse ilmoitukset…** avaa täyden listan niistä 66 viestistä, jotka Toolkit voi lähettää — yksi rivi viestiä kohti, ei vain neljää ryhmää — kussakin päälle/pois-kytkin, tarkka teksti, jonka puhelin näyttää, ja **Testaa**-painike, joka lähettää sen yhden viestin puhelimiisi heti. Kaikki päälle / Kaikki pois ryhmittäin, Oletukset ja hakukenttä; painikkeen vieressä oleva lukumäärä kertoo, kuinka moni on päällä. Se on yksi lista koko tilille, tallennettuna Toolkitiin, joten jokainen selain näkee saman. Viesti lähetetään vain, kun Push-ilmoitukset on päällä, sen ryhmä on päällä ja sen oma kytkin on päällä; tapahtumaentiteetti laukeaa silti jokaisesta tapahtumasta. Viestit, niiden toimintopainikkeet ja esimerkkitekstit saapuvat Asetuksissa valitulla kielellä. Painikkeet **Keskeytä, Jatka, Latausasemalle, Peruuta tehtävä ja Kuittaa virhe** ovat ilmoituksessa ja käyttävät samaa komentoreittiä kuin kojelaudan painikkeet, joten ne vaativat asetuksen **Salli Home Assistantin ohjata leikkuria**. Jokainen tapahtuma laukaisee myös Home Assistantin **tapahtumaentiteetin** leikkuria kohti omille automaatioillesi ja kaiutinkuulutuksillesi.
+| Leikkuu | Latausasema ja lataus | Ongelmat | Toolkitin toimet |
+|---|---|---|---|
+| Työ alkoi (aikataulun nimellä) | Palaa latausasemalle (41 %) | Virhe: Terämoottori jumissa | Aikataulu Arkipäivät epäonnistui: … |
+| Työ jatkuu: Takapiha | Palaa lataamaan (18 %) | HÄTÄPYSÄYTYS | Toolkit päivitetty versioon 1.60.2 |
+| Takapiha valmis | Latausasemassa, latautuu (41 %) | Virhe kuitattu | Toolkitin päivitys epäonnistui |
+| Työ valmis: 3 aluetta, 412 m², 58 min (41 %) | Täyteen ladattu | Jumissa alueella Takapiha | Tarvitsee sinua: automaattinen jatkaminen luovutti |
+| Keskeytetty alueella Takapiha / Keskeytetty: RTK heikko | Pysähtyi pihalle | Nostettu | KESKEYTYSTÄ EI VAHVISTETTU, yhä Leikkaa |
+| | Sade, palaa latausasemalle | Offline / Taas yhteydessä | Suoja RTK-tarkkuus epäonnistui |
+| | | Geoaidan lukitus | Palaa latausasemalle, akku 15 % |
+| | | Latausvika | Turvapysäytys: … |
+| | | Leikkurin viesti nro 14 | Kierros 1/2 valmis / Monikertaleikkuu pysäytetty: … |
+| | | | Kirjaudu Lymow’hun uudelleen |
 
-Myös leikkurin omat viestit lähetetään — sade havaittu, latausongelma, geoaidan lukitus, uusi laiteohjelmisto, sen oma ajastettu käynnistys, latausasemalla virheen vuoksi — jokainen omalla rivillään listassa, siinä ryhmässä, johon se kuuluu.
+Syy ja seuraus ovat yksi push-viesti: kun Toolkit keskeyttää leikkurin RTK-tarkkuuden tai kadonneen tukiasemayhteyden vuoksi,
+Keskeytetty-rivi kantaa syyn, eikä leikkurin omaa Keskeytetty-ilmoitusta hetkeä myöhemmin toisteta; Toolkitin tekemä jatkaminen
+kulkee Työ jatkuu -rivillä (”Työ jatkuu: Takapiha, RTK palasi”). **Työ jatkuu** nimeää työn ensimmäisen alueen, jota
+leikkuri ei ole saanut valmiiksi — sen, minne se on menossa, silloinkin kun se lähtee liikkeelle latausasemalta. Kesken työn tehty
+lataustauko on kaksi push-viestiä, ”Palaa lataamaan” ja ”Työ jatkuu”; Latausasemassa- ja Täyteen ladattu -viestejä ei toisteta sille. Kun
+työn jokainen alue on valmis, paluuajo on ”Työ valmis” kokonaismäärineen. ”Virhe” odottaa kymmenen sekuntia vian nimeä.
+
+**Jokaisella ilmoituksella on oma kytkimensä.** **Valitse ilmoitukset…** avaa täyden listan niistä 31 viestistä — yksi rivi
+viestiä kohti, kussakin päälle/pois-kytkin, tarkka teksti, jonka puhelin näyttää, ja **Testaa**-painike, joka lähettää sen yhden
+viestin puhelimiisi heti. Kaikki päälle / Kaikki pois ryhmittäin, Oletukset ja hakukenttä; painikkeen vieressä oleva lukumäärä kertoo,
+kuinka moni on päällä. Se on yksi lista koko tilille, tallennettuna Toolkitiin, joten jokainen selain näkee saman. Viesti
+lähetetään vain, kun Push-ilmoitukset on päällä, sen ryhmä on päällä ja sen oma kytkin on päällä; tapahtumaentiteetti laukeaa silti
+jokaisesta tapahtumasta. Viestit ja niiden painikkeet saapuvat Asetuksissa valitulla kielellä. Painikkeet **Keskeytä, Jatka, Latausasemalle, Peruuta
+tehtävä ja Kuittaa virhe** ovat ilmoituksessa ja käyttävät samaa komentoreittiä kuin kojelaudan painikkeet, joten
+ne vaativat asetuksen **Salli Home Assistantin ohjata leikkuria**. Jokainen tapahtuma laukaisee myös Home Assistantin **tapahtumaentiteetin**
+leikkuria kohti omille automaatioillesi ja kaiutinkuulutuksillesi.
 
 Ilmoitukset eivät riipu tapahtumalokista: ne lähetetään, vaikka ”Kirjaa tapahtumat” olisi pois päältä.
 
 ---
 
-## Tarvitset MQTT-välittäjän
+## Pois kytkeminen
 
-Home Assistant keskustelee tällaisten laitteiden kanssa MQTT:n yli, joten tarvitset välittäjän. Tavallinen valinta on
-**Mosquitto broker** -sovellus, joka asennetaan Home Assistantin sovelluskaupasta samalla tavalla kuin mikä tahansa muu sovellus.
-Merkitse muistiin sille antamasi käyttäjätunnus ja salasana.
-
----
-
-## Käyttöönotto
-
-**Asetukset → Home Assistant** Toolkitissa.
-
-1. Kytke päälle **Julkaise Home Assistantiin**.
-2. Täytä välittäjäsi osoite, portti, käyttäjätunnus ja salasana.
-3. Valinnaisesti rastita **Salli Home Assistantin ohjata leikkuria**. Jätä pois, jos haluat vain
-   lukemat — pois päältä painikkeita ja kytkimiä ei julkaista lainkaan.
-4. Paina **Tallenna**.
-
-Jo pelkästään tämä tuo sinulle laitteen ja sen entiteetit: Home Assistant löytää ne itse, eikä
-YAML:ia tarvitse kirjoittaa.
-
-### Anna Toolkitin hoitaa loput
-
-Saman paneelin yläosassa on **Määritä Home Assistant**. Liitä pääsytunnus (access token), paina painiketta,
-ja se:
-
-- **asentaa ja käynnistää Mosquitto-välittäjän** ja luo sen kirjautumistunnukset — et tarvitse yllä olevaa
-  ”Tarvitset MQTT-välittäjän” -vaihetta lainkaan
-- lisää **MQTT-integraation** Home Assistantiin
-- sijoittaa leikkurin **Nurmikko**-alueelle
-- rakentaa leikkurille **ohjausnäkymän**
-
-Se **tarkistaa ensin, mitä sinulla jo on** ja listaa sen, ja tekee vain sen mikä puuttuu — joten sen
-painaminen uudelleen toimivassa asennuksessa kestää sekunteja. Jokainen vaihe näyttää **jäljellä olevan ajan**, ja työ
-pyörii itse Toolkitissa: voit poistua sivulta, vaihtaa välilehteä tai ladata sivun uudelleen, ja se jatkaa. 
-Raspberry Pillä ensimmäinen ajo kestää muutaman minuutin, lähes kokonaan välittäjän asentamiseen.
-
-**Tunnuksen hankkiminen:** Home Assistantissa napsauta käyttäjänimeäsi sivupalkin alalaidassa, avaa
-**Suojaus (Security)** -välilehti, vieritä kohtaan **Long-lived access tokens** ja napsauta **Create Token**. Kopioi se
-ja liitä Toolkitiin. Se tallennetaan vain omalle koneellesi.
-
-**Osoitteen** voi jättää tyhjäksi — silloin käytetään osoitetta `homeassistant.local` portissa `8123`. Kirjoita sen sijaan IP-osoite, jos
-tuo nimi ei selviä verkossasi. Sinun ei tarvitse selvittää, käyttääkö se HTTPS:ää —
-Toolkit kokeilee molempia ja pitää sen, joka vastaa.
-
-Paina painiketta uudelleen milloin haluat. Se **päivittää** sen, mikä jo on paikallaan, sen sijaan että tekisi
-kopioita, joten se on turvallista ajaa uudelleen päivityksen jälkeen — ja jos sinulla on useita leikkureita, jokainen saa
-oman ohjausnäkymänsä, leikkurin mukaan nimettynä.
-
----
-
-## Ohjausnäkymä, jonka se rakentaa
-
-Anturit, ohjaimet ja — ylimpänä — Toolkitin **Kauko-ohjaus-välilehti itse**: livekamera, jonka
-päällä on ohjaussauva, ajaessa tärkeä telemetria, valot sekä samat
-leikkuukorkeuden ja terien säätimet, jotka saat Toolkitissa. Latausasemalle ja Peruuta toimivat ajon aikana,
-ja **Pysäytä** poistuu kauko-ohjauksesta sen sijaan että jättäisi leikkurin siihen.
-
-> ### ⚠️ Terät ja kamera
-> Kuten Toolkitissa, kauko-ajo avautuu vain silloin kun livekameran kuva saapuu,
-> ja terät pysähtyvät itsestään, jos kuva loppuu. Katso
-> **[Turvallisuus ja vastuuvapaus](Safety-and-Disclaimer-fi)**.
-
-### Jos tavoitat Home Assistantin HTTPS:n yli
-
-Selain ei näytä `http`-sivua `https`-sivun sisällä — sitä ei voi kiertää, eikä
-mikään asetus muuta sitä. Joten kun Home Assistantisi on julkaistu `https`:n yli (DDNS-nimi,
-käänteinen välityspalvelin, Nabu Casa), kauko-ohjauskortti käyttää **kodin ulkopuolista linkkiäsi**, joka on
-`https`. Toolkit päättelee tämän itse kysymällä Home Assistantilta, miten siihen otetaan yhteys.
-
-Jos **Kodin ulkopuolinen käyttö** on pois päältä, ei ole `https`-osoitetta käytettäväksi, joten kortti jätetään pois
-ja käyttöönottoraportti kertoo miksi. Kaikki muu — anturit, painikkeet, leikkuukorkeus —
-toimii edelleen. Kytke kodin ulkopuolinen käyttö takaisin päälle, niin kortti palaa itsestään.
-
----
-
-## Alusta uudelleen — Tyhjennä tiedot
-
-Määrityksen vieressä on **Tyhjennä tiedot**. Se poistaa kaiken, minkä Toolkit lisäsi Home Assistantiin — MQTT-
-integraation, tämän leikkurin ohjausnäkymän (ja sen vanhan kameraentiteetin, jos sinulla on yhä sellainen), Nurmikko-alueen, luomansa kirjautumistunnukset ja
-Mosquitto-lisäosan — ja tyhjentää sitten välittäjän asetukset, osoitteen ja tunnuksen, jotka on tallennettu koneellesi. Se kysyy
-ensin ja listaa tarkalleen, mitä se poistaa.
-
-Leikkuriisi, sen karttoihin ja historiaan ei koskaan kosketa, eikä mihinkään muuhun Home Assistantissa
-kosketa. Yhdistä leikkuri ennen käyttöä, jos haluat myös ohjausnäkymän poistetuksi — ne
-on nimetty tietyn leikkurin mukaan, joten se löytää ne vain kun leikkuri on yhdistettynä.
+Kytke **Ota Home Assistant ja automaatiot käyttöön** pois päältä. Julkaisu loppuu, ja luettelosta voit valita, mitä poistetaan:
+leikkurilaitteet entiteetteineen sekä kojelaudat ja Nurmikko-alue (molemmat oletuksena valittuina). MQTT-integraatio,
+sen tunnukset ja Mosquitto-välittäjä tarjotaan vain, jos mikään muu Home Assistantissa ei käytä MQTT:tä, ja ne ovat oletuksena
+valitsematta — jonkun toisen Zigbee-silta tai anturit eivät koskaan lähde Toolkitin mukana. Asetuksesi ja tunnuksesi säilyvät, joten
+uudelleen päälle kytkeminen on yksi napsautus. Pois pysyy poissa, myös lisäosassa.
 
 ## Ongelmia?
 

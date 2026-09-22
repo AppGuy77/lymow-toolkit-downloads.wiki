@@ -19,13 +19,30 @@ Kompakta josla ekrāna augšā, kas pārklāj arī pilnekrāna kameru un karti:
 - **Statusa** vārds — Pļauj, Pauzē, Atgriežas uzlādes stacijā, Uzlādējas, Kļūda un tā tālāk.
 - **Wi-Fi** un **4G** ikonas — kuru savienojumu pļāvējs patiešām izmanto.
 
-Statusa kartītes zem kartes rāda to pašu pilnā apjomā. **Statusa** kartītē ir apaļā
-💡 gaismas poga — tā pati, kas uz kameras (izgaismota = ieslēgta, tumša = izslēgta, ar pārtrauktu līniju = pļāvējs
-vēl nav ziņojis par savu gaismu); pieskarieties tai, lai pārslēgtu gaismu, un skatiet **[cilni “Tālvadība”](Remote-Tab-lv)**,
-lai uzzinātu, kā Toolkit to saskaņo ar pļāvēju. **WiFi / 4G** ir viena kartīte: vispirms WiFi rinda,
-zem tās 4G rinda.
 - **Progress %** pašreizējai pļaušanai.
 - **📡 savienojuma ātrums** — tiešie biti sekundē RTK radiosavienojumā.
+
+## Informācijas panelis 🧰
+
+Kartītes **virs kartes** rāda to pašu pilnā apjomā: **Akumulators**, **Statuss**, **GPS / RTK**,
+**WiFi / 4G** (vispirms WiFi rinda, zem tās 4G), **Pozīcija**, **Pļaušanas gaita** un **Pēdējā pabeigtā
+pļaušana**. Blakus virsrakstam «Informācijas panelis» ir trīs pogas: apaļā 💡 **gaismas** poga — tā pati, kas uz
+kameras (izgaismota = ieslēgta, tumša = izslēgta, ar pārtrauktu līniju = pļāvējs vēl nav ziņojis par savu gaismu); pieskarieties tai, lai pārslēgtu
+gaismu, un skatiet **[cilni «Tālvadība»](Remote-Tab-lv)**, lai uzzinātu, kā Toolkit to saskaņo ar pļāvēju —
+📷 **kamera**, kas atver šī pļāvēja paša tiešraides kameras uznirstošo logu (arī flotes režīmā: tikai šo pļāvēju, nekad
+režģi), un 🎯 **centrēt**, kas pārvieto karti uz šo pļāvēju. Flotes režīmā katrai rindai ir savas trīs pogas.
+
+- **▾ / ▸ izvērš vai sakļauj** informācijas paneli. Izvērstā skatā redzama katra kartīte; sakļautā — tikai
+  jūsu paturētās kartītes vienā kompaktā joslā ar skaitu, vai tikai virsraksta rinda, ja neviena nav paturēta.
+- **Pieskarieties kartītei, lai to paturētu.** Izvērstā skatā pieskāriens patur kartīti sakļautajam skatam un dod tai
+  zaļu kontūru; pieskarieties vēlreiz, lai to atmestu. Nekādu izvēles rūtiņu. Sākumā paturētas ir Akumulators, Statuss un GPS / RTK;
+  atmetiet visas, un neviena pati neatgriežas.
+- **Kas kur tiek atcerēts.** Atvērts vai aizvērts ir skatīšanās izvēle, tāpēc tā glabājas šajā ierīcē —
+  datorā atvērts, tālrunī sakļauts, līdz izlemjat citādi. Paturētās kartītes tiek saglabātas šim
+  pļāvējam serverī, tāpēc katrs pārlūks un tālrunis rāda vienu un to pašu joslu.
+- **Flotes režīmā** informācijas panelis ir koks: viena rinda katram pļāvējam, katrai savs ▾ / ▸, kontūras
+  krāsa, 💡 gaisma un kartītes. Poga «Informācijas panelis» sakļauj visu koku vienā rindā (cik
+  pļāvēju); rindas poga sakļauj šo pļāvēju līdz tā paturētajām kartītēm.
 
 Ja savienojums ar Lymow mākoni nav labs, galvene to godīgi pasaka —
 “reconnecting…” jeb atjauno savienojumu, vai “another app is using this account” (cita lietotne izmanto šo kontu), kad kaut kas cits ir aizņēmis
@@ -38,18 +55,28 @@ Jūsu īstās RTK zonas, uzzīmētas virs satelīta vai ielu attēliem.
 - **Satelīts** un **Ielu karte** ieslēdzas neatkarīgi. Izslēdziet **abus**, lai pilnībā paslēptu
   fonu un rādītu tikai savas zonas — pilnīgi bezsaistē un daudz tīrāk lēna
   savienojuma gadījumā. Tā pati izvēle attiecas uz minikarti kameras skatos.
-- **🔓 Bloķēt / izlīdzināt attēlu** — satelīta fotoattēli parasti ir pa dažiem soļiem nobīdīti. Atbloķējiet,
-  **velciet fotoattēlu**, līdz tas sakrīt ar jūsu īstajām zonām, tad atkal bloķējiet. **Jūsu zonas
-  nekad nekustas — kustas tikai fona attēls**, un izlīdzinājums tiek atcerēts. Tas pieder **pagalmam un attēlu avotam**, nevis pļāvējam vai pārlūkam: katrs pārlūks, ko atverat, un katrs tā paša pagalma pļāvējs rāda vienu un to pašu izlīdzināto fotoattēlu. Fotoattēlu var vilkt arī tālrunī.
+- **🔓 Bloķēt / izlīdzināt attēlu** — satelīta fotoattēli parasti ir nobīdīti par pāris metriem. Atbloķējiet,
+  **velciet fotoattēlu**, līdz tas sakrīt ar jūsu īstajām zonām, un bloķējiet vēlreiz. **Jūsu zonas
+  nekad nepārvietojas — tikai fona attēls**. Salāgojums ir **viens iestatījums katrai vietai**:
+  visi tā pagalma pļāvēji, katra pārlūkprogramma, kameru minikartes un tālruņa saite izmanto vienu un to pašu (pļāvējs
+  bez piešķirtas vietas izmanto vienu kopīgu salāgojumu visam kontam).
 - Pļāvējs, uzlādes stacija un RTK bāze tiek zīmēti **īstajā reālajā izmērā** (pļāvējs ir 22 collas
   plats) un paliek pareizā izmērā, kad tuvināt. Pļāvējs vienmērīgi slīd starp GPS atjauninājumiem,
   nevis lēkā.
 - **📷 Kameras ikona** (augšējā labajā stūrī) atver tiešraides skatu, neatstājot karti. Kamera vairs nav tikai skatīšanai: **Turpināt / Pauze**, **Uz staciju** (kas kļūmes gadījumā kļūst par **⚠ Notīrīt kļūmi**) un **Atcelt uzdevumu** atrodas tieši uz attēla, tāpēc jūs varat rīkoties pēc tā, ko redzat — notīrīt kļūmi, nosūtīt uz staciju, atcelt — neaizverot kameru. Baneris pasaka, ja pļāvējs ir apstājies kļūmes dēļ. Slēdzis **Turēt kameru ieslēgtu** (uznirstošajā logā un tā pilnekrāna režīmā) uztur tiešraides skatu darbībā, kad noklikšķināt citā logā vai minimizējat, tā vietā, lai apstātos datu taupīšanas dēļ — tas ietekmē tikai šo kameru, nekad tālvadību, un 4G tīklā tas turpina izmantot mobilos datus, kamēr logs ir paslēpts.
 - **🎯 Centrēt uz pļāvēju** (tieši zem kameras ikonas) pārvieto karti uz pļāvēju un pietuvina
   tam — noderīgi, kad esat aizvirzījuši skatu, apskatot visu īpašumu, vai esat pietuvinājuši zonu
-  un neatrodat mašīnu. Tas pārvieto tikai karti: pļāvējs netiek aiztikts, un jūsu pārklājumi un
+  un neatrodat mašīnu. Flotes režīmā, kad vienā kartē ir vairāki pļāvēji, tas atver izvēli, lai jūs izvēlētos, uz kuru pļāvēju centrēt; pļāvējs, kas vēl nav ziņojis par tiešraides pozīciju, tiek rādīts, bet pelēkots. Tas pārvieto tikai karti: pļāvējs netiek aiztikts, un jūsu pārklājumi un
   attēlu izlīdzinājums paliek, kā bija. Tas tikai **pietuvina**, tāpēc, uzsitot to, kad jau esat
   tuvu, tas atkārtoti centrē, neatvelkot jūs atpakaļ, un pēc tam neseko līdzi pastāvīgi.
+
+### Kartes iestatījumi salokāmi
+
+Visas kartes vadīklas atrodas vienā konteinerā **Kartes iestatījumi** virs kartes — fons un
+attēli (Satelīts, Ielu karte, pakalpojumu sniedzējs, attēla fiksācija, papildu kartes, pārlādēšana) un pārklājumi
+(Nopļauts, Precizitātes karte, Savienojuma karte, Svaigums, Kļūdas atzīmēšana). Tas salokās līdz virsraksta rindai ar ▸
+blakus nosaukumam. Salocīšana paslēpj vadīklas, nevis zīmējumu: ieslēgts pārklājums paliek uz
+kartes. Savu stāvokli tas atceras šajā ierīcē; sākumā datorā atvērts, tālrunī aizvērts.
 
 ### Kartes pārklājumi
 
@@ -62,7 +89,7 @@ tam tā tika nolasīta vienreiz palaišanas brīdī un nekad vairs, tāpēc pļ�
 rādīt **(offline)** tik ilgi, kamēr Toolkit darbojās, ar tā tiešajiem datiem ekrānā. Ja stāvokli
 nevar apstiprināt, nosaukums tiek rādīts atsevišķi, nevis ar vārdu, aiz kura nevar galvot.
 
-Viena slēdžu rinda, tieši zem kartes vadīklām, nosaka, kas tiek uzzīmēts virsū. Katrs atceras, vai atstāji to ieslēgtu.
+Slēdžu rinda vada, kas tiek uzzīmēts virsū. Katrs atceras, vai atstājāt to ieslēgtu.
 
 | Pārklājums | Ko tas rāda |
 |---|---|
@@ -70,25 +97,11 @@ Viena slēdžu rinda, tieši zem kartes vadīklām, nosaka, kas tiek uzzīmēts 
 | **🛰 Precizitātes karte** | Cik laba ir GPS/RTK pozīcija visā jūsu īpašumā |
 | **📡 Savienojuma karte** | Cik veselīgs ir RTK bāzes ↔ pļāvēja radiosavienojums katrā vietā |
 | **🌱 Svaigums** | Katra zona iekrāsota pēc tā, cik sen tā pēdējo reizi pilnībā nopļauta |
-| **📍 Atzīmēt kļūdu** | Marķieris visur, kur pļāvējs sastapa tavu izvēlēto kļūdas vai brīdinājuma kodu *(v1.58)* |
+| **📍 Kļūdas atzīmēšana** | Novieto marķieri tur, kur pļāvējs sastapa jūsu izvēlēto kļūmes kodu — visā flotē |
 
 **Precizitātes karte** un **Savienojuma karte** ir aprakstītas savā lapā:
 **[RTK un savienojuma karstuma kartes](RTK-and-Link-Heat-Maps-lv)**. **Svaigums** ir aprakstīts
 **[Kalendārs un plānošana](Calendar-and-Scheduling-lv)**.
-
-### Atzīmēt kļūdu — atzīmēt kļūmes kartē *(v1.58)*
-
-Kad pļāvējs apstājas kļūmes dēļ, visgrūtāk var būt atrast, **kur** tas notika. **Atzīmēt kļūdu** to atrisina: novieto marķieri kartē tieši tajā vietā, kur pļāvējs ziņoja par problēmu.
-
-Ieslēdz to ar slēdzi **📍 Atzīmēt kļūdu** un pēc tam atver tā **⚙️**, lai to iestatītu:
-
-- Izvēlies marķieriem **krāsu**, tāpat kā izvēlies pārējās kartes krāsas.
-- Pievieno **kļūdu vai brīdinājumu kodus**, ko vēlies redzēt, no nolaižamā saraksta ar kodiem, ko pļāvējs patiešām ziņo — piemēram, *E44 — Bufers iestrēdzis*. Nospied **＋**, lai pievienotu vēl vienu, **✕**, lai noņemtu vienu. Saraksts ir sakārtots: vispirms kļūdu kodi (**E**), tad brīdinājumu kodi (**W**), katrs skaitliskā secībā, lai kodu būtu viegli atrast.
-- Nospied **Saglabāt**.
-
-No tā brīža katrs šo kodu ziņojums novieto krāsainu marķieri tajā vietā kartē, vienmēr virs pārējiem slāņiem. **Pieskaries marķierim**, lai redzētu kodu, laiku un precīzu atrašanās vietu.
-
-Ja pļāvējam tobrīd nav tiešsaistes satelīta pozīcijas — bieži tieši apstājoties — marķieris izmanto savu **pēdējo zināmo atrašanās vietu** un tiek atzīmēts kā **aptuvens**. Katra atzīmētā kļūme tiek ierakstīta arī **notikumu žurnālā** (sadaļā *Paplašinātie dati*) ar tās platumu un garumu, lai tu varētu atrast problēmvietas zālienā. Tiek rādītas tikai kļūmes, kas radušās **pēc** ieslēgšanas.
 
 ### Pārklājums “Nopļauts” sīkāk
 
@@ -130,6 +143,17 @@ ziņo zonas, kad tās pabeidz. Pļaušanu, kas sākta no Toolkit, tas neietekmē
 lietotnē sākta pļaušana tiek atcelta pusceļā, Toolkit nevar pateikt, kurai zonai šis daļējais krāsojums pieder,
 tāpēc tas tiek notīrīts, kad sākas nākamā pļaušana, nevis saglabāts. Zonas, kas tiek pabeigtas, tiek ierakstītas
 pareizi jebkurā gadījumā.
+
+### Kļūdas atzīmēšana sīkāk 🧰
+
+Slēdzis **📍 Kļūdas atzīmēšana** novieto krāsainu, pieskaramu **marķieri kartē tieši tajā vietā, kur pļāvējs sastapa kļūmi** — tā jūs varat doties tieši uz problēmvietu savā zālienā, nevis minēt, kur radās kļūda.
+
+- Atveriet tā **⚙️** un izvēlieties **kļūdu vai brīdinājumu kodus**, kas jūs interesē (piemēram, *E44 — Buferis iesprūdis*). Saraksts ir tas pats kļūmju katalogs, ko ziņo pļāvējs, tāpēc tas nekad nenovirzās. Nospiediet **＋**, lai pievienotu kodu, **✕**, lai kādu noņemtu, pēc tam **Saglabāt**.
+- Kodi un marķiera krāsa ir **globāli — tie attiecas uz katru pļāvēju**. Tas ir Flotes režīms: katra pļāvēja kļūmes parādās **tiešraidē** vienā koplietotā kartē, un katrs marķieris ir **apzīmēts ar pļāvēju**, kas to izraisīja (novietojiet kursoru virs marķiera vai pieskarieties tam, lai redzētu, kurš), tāpēc pārklājušies marķieri nekad nav neviennozīmīgi.
+- Tiek atzīmētas tikai tās kļūmes, kas rodas **pēc tam, kad ieslēdzat pārklājumu** — vecākas kļūmes ar atpakaļejošu datumu netiek atzīmētas. Tā izslēgšana un atkārtota ieslēgšana sāk skaitīšanu no jauna.
+- Ja pļāvējam kļūmes rašanās brīdī **nav aktīvas satelītu pozīcijas** — dīkstāvē, dokā vai tieši tad, kad tas apstājās —, marķieris izmanto šī pļāvēja **pēdējo zināmo pozīciju** un tiek atzīmēts kā **aptuvens** (punktēta kontūra un `~` uz etiķetes). Tas nekad neizdomā pozīciju.
+- Katra atzīmētā kļūme tiek arī ierakstīta **Notikumu žurnālā** ar tās platumu un garumu, tāpēc marķieri **atgriežas pēc atkārtotas ielādes**.
+- Viena **marķiera krāsa** visām kļūmēm, iestatīta ⚙️ tāpat kā pārējās kartes krāsas, un saglabāta dažādās pārlūkprogrammās. Pieskarieties marķierim, lai redzētu pļāvēju, kodu, laiku un precīzu pozīciju.
 
 ### Karte atceras, kur to atstājāt *(v1.47)*
 
@@ -185,12 +209,23 @@ mēģinājumi tos notīrīt un no tiem turpināt. Ikdienišķi notikumi (pļauš
 Katra svarīga darbība (Sākt, Atcelt, Uz staciju) vispirms prasa ātru apstiprinājumu, un
 apstiprinājumi parādās **ekrāna centrā**, lai tie nevarētu paslēpties aiz nekā.
 
+## Pļāvēja iestatījumi — blakus kartei ✂️
+
+Četri iestatījumi, ar kuriem tiek pļauta katra pļaušana, platā ekrānā atrodas savā kolonnā **pa labi no kartes**
+(tālrunī — zem tās): **Pļaušanas augstums**, **Asmeņu ātrums** (Eco / Standarta / Jaudīgs / Turbo
+kā četras pogas), **Pļaušanas ātrums** un **Joslu attālums**. Atlasiet kartē zonu(-as), un **Lietot**
+saglabā tos tikai šīm zonām; ja nekas nav atlasīts, tie kļūst par globālo iestatījumu katrai
+zonai. Pirms paziņot, ka vērtības pieņemtas, «Lietot» tās nolasa atpakaļ no pļāvēja.
+
 ## Pļaušanas iestatījumi ✂️
 
-Poga **Pļaušanas iestatījumi** kartē atver visu par to, *kā* tas pļauj — augstumu,
-ātrumu, atstarpes, asmeņu ātrumu, rakstu, leņķi, pļaušanas secību, perimetra apļus, izturēšanos pret šķēršļiem —
-ar tiešu pļaušanas joslu priekšskatījumu, kamēr velkat slīdņus. Viena poga **Saglabāt visus iestatījumus**
-saglabā visu, un pļāvējs tos izmanto no jūsu nākamās pļaušanas.
+Lodziņā **Pļaušana un plānošana** — platā ekrānā zem kartes, tālrunī pēc pļāvēja iestatījumiem —
+atrodas poga **Pļaušanas parametri**, **Plānot pļaušanu**, **Vairāku gājienu pļaušana (ieaugušai zālei)** un **Pielāgot pļaušanas
+leņķa nobīdi**. «Pļaušanas parametri» atver visu pārējo par to, *kā* tas pļauj, četrās grupās, kas atveras
+vai aizveras ar ▸ blakus nosaukumam — **Pļaušanas raksts** (raksts, leņķis,
+pļaušanas secība, tiešraides joslu priekšskatījums), **Šķēršļi**, **Perimetrs** (malas apļi un virziens) un
+**Kanālu iestatījumi**. Katra grupa šajā ierīcē atceras, vai atstājāt to atvērtu. Viena
+poga **Saglabāt visus iestatījumus** saglabā visu, un pļāvējs tos izmanto no jūsu nākamās pļaušanas.
 
 Ir viens noteikums, kas izlemj, vai iestatījums tiek saglabāts konkrētām zonām vai visam, un
 to ir vērts saprast, pirms jūs kaut ko maināt:

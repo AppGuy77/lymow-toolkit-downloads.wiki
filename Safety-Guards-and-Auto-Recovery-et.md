@@ -20,29 +20,17 @@ seda lihtsas keeles, ja iga osa saab eraldi sisse või välja lülitada.
 
 ---
 
-## Iga turvasüsteem seisab omal lülitil
+## Igal rikkel on oma taaskäivituse seade
 
-*(v1.55)* On kolm sõltumatut süsteemi ja ühe väljalülitamine ei keela kunagi teist:
+*(v1.46)* Jaotises **Settings → Warnings & errors** on vead ja hoiatused, mida niiduk teatada saab,
+rühmitatud masina osa järgi, kust need tulevad — **Terad ja lõikamine, Ajam ja rattad, Kinnijäämine /
+libisemine / takistused, Dokkimine / laadimine / aku, Navigatsioon ja rada, Andurid ja kaamera,
+Sisemine**. Ava kategooria, et näha, mida iga rike tähendab, ja vali kaks asja: kas Toolkit
+taaskäivitab selle jaoks niitmise ja **mitu korda**.
 
-| Süsteem | Kus | Mida see teeb |
-|---|---|---|
-| **Turva-automaatpaus** | Seaded → Hoiatused ja vead | Peatab niiduki, kui sõidu ajal ilmneb viga või takistus |
-| **Vigade automaatne kustutamine ja jätkamine** | Seaded → Hoiatused ja vead | Kustutab vea, ootab, jätkab, kinnitab, kuni **Katsete** arv korda |
-| **RTK täpsusvalvur** ja **RTK ühendusvalvur** | Kaardi vahekaart | Paus, kui fiks või raadioside halveneb; jätkamine, kui see taastub |
-
-Säte, mis vajab teist lülitit, on **halliks muudetud, kuni see lüliti on sees, samal
-ekraanil**, ja muidu keeldub tööriistakomplekt seda sisse lülitamast. Enne v1.55 keelas Hoiatuste ja vigade
-pealüliti vaikselt kõik teised, kui see oli väljas.
-
-## Iga viga taaskäivitatakse, kui sa seda ei välista
-
-*(v1.55)* Jaotises **Seaded → Hoiatused ja vead** katavad üks lüliti (**Vigade automaatne kustutamine ja jätkamine**), üks
-**Katsete** arv (1 kuni 100 — "igavesti" ei ole) ja üks **Ootamine enne taaskäivitust** iga
-vea. Vigade loend näitab **iga koodi, millest niiduk saab teatada**, rühmitatuna masina osa järgi, kust
-see tuleb — **Tera ja niitmine, Ajam ja rattad, Kinnijäämine / libisemine / takistused, Dokkimine / laadimine /
-aku, Navigeerimine ja rada, RTK ja positsioneerimine, Sensorid ja kaamera, Sisemine, Muu** — ja iga neist
-taaskäivitatakse, kui sa seda seal välja ei lülita. Rida võib kanda oma katsete arvu globaalse
-asemel, nii et põrkeraua löök võib proovida tosin korda, samal ajal kui surnud kaamera saab ühe.
+See tähendab, et põrkeraua koputus võib uuesti proovida tosin korda, samas kui surnud kaamera ei
+proovi üldse. Enne v1.46 kattis kõik rikked korraga üksainus lüliti ja üksainus „max restart tries“
+lahter.
 
 **Väljalülitatud riket ei eirata.** Niiduk peatub ikka, sind hoiatatakse ikka ja see läheb ikka
 Sündmuste logisse. Toolkit lihtsalt ei taaskäivita seda sinu eest — mis on täpselt see, kuidas niiduk
@@ -50,17 +38,19 @@ käitub ilma paigaldatud Toolkitita.
 
 ### Vaikimisi sees
 
-*(v1.55)* **Kõik**, välja arvatud peatus, mis ei teata ühtegi veakoodi ("Peatunud, veakoodi
-ei teatatud" jaotises Sisemine), mis on algusest välistatud, sest pole midagi, mida otsida. Kui olid
-enne v1.55 seadistanud üksikuid vigu, kandusid sinu katsete arvud üle ridade kaupa ülekirjutustena.
+Kinnijäämised ja takerdumised, kus kohapeal taaskäivitamine tõesti töötab: **Niiduk kinni (#21, #66),
+Tera kiilus kinni (#45), Põrkeraud kinni (#44), Libisemine (#19, #84), Libisemine koridoris (#83),
+Takistus koridoris (#74, #75), Takistus perimeetril (#76, #77), Niiduk vabaneb (W#24), Ratta
+libisemine (W#30), Tera kinni (W#32), Tera ülevool (W#12)** ning niiduki enda „kinni — vabaneb“ olek.
+
+Kõik muu on **väljas**, kuni lülitad selle sisse.
 
 ### Rikked, mis vajavad alati sind
 
-**Tõstetud, tõstmine blokeeritud, ohtlik langus, liigne kalle, piiridest väljas ja kaks tera-turvahoiatust.**
-Kuni üks neist on aktiivne, ei saada tööriistakomplekt niidukile **mitte midagi** — see ei kustuta
-viga, ei taaskäivita niidukit ega pane seda isegi pausile. Püsivara peatus põhjusega, ja
-tõstetud niiduki taaskäivitamine tähendab pöörlevaid terasid seal, kus on käed. Need on loetletud
-**Turvakriitiliste** all, lukustatuna, et näeksid täpselt, millised vead on sinu omad.
+**Ülestõstetud, tõstmine blokeeritud, ohtlik langus, liigne kalle ja piiridest väljas.** Kui üks
+neist on aktiivne, ei saada Toolkit niidukile **mitte midagi** — see ei kustuta viga ega taaskäivita
+seda. Püsivara peatus toimus põhjusega, ja ülestõstetud niiduki taaskäivitumine tähendab teri
+pöörlemas seal, kus on käed. Neid pole kategooriates loetletud, sest seadistada pole midagi.
 
 ### Kuidas taaskäivitus töötab
 
@@ -95,12 +85,7 @@ muud ja nüüd ootavad sind, kui neid sisse ei lülita.
 
 ### RTK rikkest taastumine
 
-*(v1.55)* Püsivara enda RTK ja positsioneerimise **vead** on read jaotises **RTK ja positsioneerimine**
-vigade loendis ja neid taaskäivitatakse nagu kõike muud, kui neid ei välistata. Nende eripära on
-muutumata: halb fiks on seisund, mitte sündmus, nii et tööriistakomplekt ootab enne iga katset, et fiks tuleks tagasi ja
-**jääks** tagasi, ja kinni hoitud katse ei maksa midagi. See on eraldi asi allpool olevatest
-täpsus- ja ühendusvalvuritest — need jälgivad mõõdetud kvaliteeti ja panevad pausile, kuni see **taastub**,
-üldse ilma loendamiseta.
+Püsivara enda RTK- ja positsioneerimis-**vead** on nüüd tavalised read veanimekirjas jaotises **RTK ja positsioneerimine**, taaskäivitatakse, kui te neid välja ei jäta — Kaardi vahekaardil pole enam eraldi lülitit. See, mis neis eriline on, ei muutu: halb fix on **seisund, mitte sündmus**, nii et ühe kustutamine, kui fix on veel halb, ainult tõstab selle uuesti üles. Seepärast ootab Toolkit enne iga katset, kuni fix naaseb ja **jääb**, ning kinni peetud katse ei maksa midagi. See on midagi muud kui allpool olevad täpsus- ja ühendusvalvurid — need jälgivad mõõdetud kvaliteeti ja ootavad, kuni see **taastub**, loendamata.
 
 ## 🛟 Tõsta lõikepea vabanemiseks
 
@@ -145,28 +130,25 @@ kustutas see kohe, mis iganes seal seadsid, mistõttu seade näis katki olevat.
 
 ## Kinni / takistus („Vabaneb“)
 
-Paneb niiduki pausile, kui see rabeleb end vabaks, selle asemel et lasta sel edasi tampida.
+„Kinni – vabastab end“ on niiduki **enda manööver**: ta on millegi vastu sõitnud, tagurdab, pöörab ja proovib uuesti — tavaliselt saab ta sekunditega vabaks. **Peata niiduk, kui ta tabab takistust** annab talle kõigepealt **30 sekundit** end ise vabastada, nagu teeb ametlik rakendus, ja paneb ta pausile ainult siis, kui ta on pärast seda ikka veel kinni. Iga versioon enne v2.2.3 pani ta pausile hetkel, mil see olek ilmus. Tera ummistuse kood (kinni kiilunud tera) käsitletakse endiselt kohe. Kas ta seejärel taaskäivitatakse, otsustab rida „Niiduk kinni – püüab vabaneda“ jaotises Kinnijäämine, libisemine ja takistused.
 
-*(v1.56.4)* **„Escaping" on niiduki enda manööver**, seega ei pane Toolkit seda enam pausile hetkel, mil see algab. Kui niiduk sõidab millegi otsa ja annab tagurpidi, et end vabastada, saab ta **30 sekundit**, et omal jõul välja pääseda, enne kui takistusreegel selle pausile paneb — samamoodi nagu ametlik rakendus. Niiduk, mis on pärast seda ikka kinni, või mis annab teada tõelisest kinnijäämis- või ummistuskoodist, pannakse kohe pausile nagu varem. Just see oli „juhuslike pauside, mida ma ei oska seletada" taga, kõige sagedamini seal, kus RTK-signaal on nõrk ja niiduk kaldub ja libiseb rohkem: selle manöövri katkestamine kohe alguses võis jätta niiduki seisma ilma ühegi kuvatud veata ja ilma Lymow rakenduse teavituseta. Sündmuste logi salvestab iga manöövri — „vabaneb", seejärel kas niiduki, mis pääseb lahti, või pausi — ja nimetab iga pausi puhul, mille Toolkit saadab, mis niiduki pausile pani (Toolkiti põhjuseta paus nimetatakse ametlikuks rakenduseks, Home Assistantiks või teiseks Toolkitiks samal kontol). Kaugjuhtimisest väljumine ei pane enam pausile niitmist, mis polnud kunagi kaugjuhtimise all.
+Sündmuste logi salvestab hetke, mil see algab: **Niiduk tabas takistust — tal lastakse end ise vabastada**. Kui näete seda ühes kohas mitu korda päevas, on seal takistus või serv, mille taha niiduk aina kinni jääb.
 
 ## 🛰 RTK täpsuse kaitse
 
 Paneb niitmise pausile, kui **positsiooni kvaliteet halveneb** — kehv taevavaade, triiviv
 fikseering — ja jätkab, kui see taastub, nii et see ei lõika ajal, mil pole kindel, kus ta on.
 
-Sina valid vallandajad:
+Kaitse töötab iseseisvalt: Seadetes ei pea midagi sees olema. Päästikud valid sina:
 
 - **„halvem kui“ täpsuse** liugur
-- **peata ujuva** fikseeringu korral
-- **paus, kui Fikseering puudub** (satelliitfikseeringut pole üldse või on ainult tavaline meetritäpsusega GPS). Hinnatakse kahe näidu põhjal: niiduki positsioneerimislipp ja RTK-vastuvõtja enda olek, mida valvur küsib iga paari sekundi tagant — vastuvõtja värske Fikseeritud- või Ujuv-näit loeb fikseeringuks, sest lipp üksi näitab pärast iga laadimisjaamast lahkumist 5–30 sekundit Üksikpunkt-i, samal ajal kui vastuvõtja jääb sentimeetritäpsusega fikseerituks (v1.56.3)
+- **paus Float**-fiksi korral (niiduki Float-näit, umbes 40 cm)
+- **paus, kui Fikseering puudub** (satelliitfikseeringut pole üldse või on ainult tavaline meetritäpsusega GPS). Hinnatakse kahe näidu põhjal: niiduki positsioneerimislipp ja RTK-vastuvõtja enda olek, mida valvur küsib iga paari sekundi tagant — vastuvõtja värske Fikseeritud- või Ujuv-näit loeb fikseeringuks, sest lipp üksi näitab pärast iga laadimisjaamast lahkumist 5–30 sekundit Ainult GPS-i, samal ajal kui vastuvõtja jääb sentimeetritäpsusega fikseerituks (v2.2.2)
 
-*(v1.55)* **Paus Float-fiksil töötab niiduki tegelike fiksi kvaliteedi numbrite põhjal.** Varasemad versioonid lugesid
-Float-fiksi kui "RTK fikseeritud" (niiduk teatab 0 = signaal puudub, 1 = üksikpunkt, 2 = RTK Float,
-3 = RTK Fixed), nii et Float-reegel ei saanud kunagi rakenduda ja iga ekraan näitas Float-fiksi rohelisena.
-Float-fiks kuvatakse nüüd kõikjal Float-ina, oranžina. Valvur teatab ka, mida ta tegi: paus,
-mida niiduk eirab, logitakse kui `rtk_pause_unconfirmed`, ja Float või fiksi puudumine dokijaama
-leebusraadiuses logitakse kui `rtk_guard_blocked` koos põhjusega. Kuni valvur on aktiveeritud, jälgitakse
-niidukit iga 5 sekundi järel.
+Kaks lisareeglit on hallid, kuni kaitse ise on sees — valikut ei saa kunagi sisse lülitada ilma lülitita, mida ta
+vajab, ja halli valiku puudutamine nimetab selle lüliti. Aken näitab otse, mida kaitse näeb ja teeks, iga paus
+kinnitatakse niiduki enda olekuga Peatatud ning paus, mille kaitse tagasi hoidis (vahelejäturaadiuse sees, dokkimise
+ajal) või mida ta ei saanud kinnitada, kirjutatakse sündmuste logisse.
 
 Läved saab seada **tsooni või koridori kaupa** — range tee ääres, lõtv lagedal väljal — koos
 **armuraadiusega ümber laadimisjaama**, kus kontroll jäetakse vahele (fikseering on tavaliselt kehv
@@ -266,7 +248,8 @@ Toolkit kella 3 ajal öösel tegi?“ on küsimus, millele saad järgmisel hommi
 
 | Kaitse | Soovitus |
 |---|---|
-| Vigade automaatne kustutamine ja jätkamine | **Sees**, **Katsete** arv umbes 5; välista iga viga, mida eelistad kõigepealt ise vaadata |
+| Põrkeraua kinnijäämine (E44) automaatne kustutamine | **Sees** — see on peaaegu alati valehäire |
+| Vigade taaskäivitused | Kõik taaskäivitub nüüd vaikimisi — lülitage **välja** vead, mida eelistate ise vaadata, ja hoidke globaalsed **Katsed** tagasihoidlikud (peotäis, mitte kümneid) |
 | Tera takistus | **Sees** |
 | RTK täpsuse kaitse | **Sees**, globaalselt lõtv, range teede või languste lähedastel tsoonidel |
 | RTK ühenduse kaitse | **Sees**, kui niiduk on kunagi keset niitmist võrgust ära läinud — seejärel tee erandiks konkreetsed surnud kohad, mille oled ühenduse soojuskaardil kinnitanud |

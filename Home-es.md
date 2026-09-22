@@ -51,6 +51,10 @@ También: **[Actualizar](Updating-es)** · **[Desinstalar](Uninstalling-es)**
 
 ---
 
+## Modo flota (v2)
+
+Manejar dos o más cortacéspedes como uno solo: **[Modo flota](Fleet-Mode-es)** — ubicaciones, el mapa de flota, controles de flota, pestañas por cortacésped, el calendario de flota, la cuadrícula de cámaras y la difusión de ajustes.
+
 ## Cómo usarlo — las cinco pestañas
 
 El panel tiene cinco pestañas. Cada una tiene su propia página aquí:
@@ -84,6 +88,7 @@ los 113 códigos de error y aviso del robot. Se abre en la pestaña que estés v
 
 ## Cuando algo va mal
 
+- **[Notificaciones push](Push-Notifications-es)** — notificaciones en la pantalla de bloqueo sin app y sin Home Assistant, a través del propio navegador del móvil
 - **[Solución de problemas](Troubleshooting-es)** — empieza por aquí.
 - **[Preguntas frecuentes](FAQ-es)** — las dudas que más se repiten.
 - **[Informar de errores y problemas de seguridad](Reporting-Bugs-and-Security-es)** — cómo informar y

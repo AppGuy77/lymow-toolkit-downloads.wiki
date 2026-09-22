@@ -41,14 +41,13 @@ Se iso juttu ja syy, miksi moni asentaa Toolkitin. Se seuraa taustalla leikkurin
 ja puuttuu peliin automaattisesti — kuittaa vikoja, keskeyttää huonolla GPS:llä, jatkaa kun asiat palautuvat.
 Se ei koskaan muuta sitä, mitä leikkuri *havaitsee*; se päättää, mitä seuraavaksi tapahtuu.
 
-*(v1.55)* Kaksi **riippumatonta** järjestelmää, kummallakin oma kytkin:
+*(v1.46)* **Jokaisella vialla on oma kytkimensä ja oma uudelleenkäynnistysyritysten määränsä**, ryhmiteltynä
+sen koneen osan mukaan, josta se tulee. Avaa luokka nähdäksesi, mitä kukin vika tarkoittaa, ja valitse, mitä
+Toolkit tekee sen suhteen. **Pois** kytketty vika ei jää huomiotta — leikkuri pysähtyy silti ja sinua silti
+hälytetään; sitä ei vain käynnistetä uudelleen puolestasi.
 
-- **Turvallisuuden automaattitauko** – pysäytä robotti, kun vika tai vastus ilmenee sen vielä ajaessa. Sen kytkin ohjaa vain näitä kahta sääntöä.
-- **Kuittaa viat ja jatka automaattisesti** – kuittaa virheen, odottaa, jatkaa, varmistaa robotin työskentelevän ja toistaa enintään **Yritykset** kertaa. **Jokainen vika, jonka robotti voi ilmoittaa, käynnistetään uudelleen, ellet sulje sitä pois** vikalistassa, joka näyttää ne kaikki ryhmiteltynä koneen osan mukaan. Rivillä voi olla oma yritysmäärä yleisen sijaan. **Pois** kytketty vika ei jää huomiotta – robotti pysähtyy edelleen ja saat edelleen hälytyksen; sitä ei vain käynnistetä uudelleen puolestasi.
-
-Yhden järjestelmän sammuttaminen ei koskaan poista toista käytöstä. Asetus, joka tarvitsee toisen kytkimen, on harmaana, kunnes se kytkin on päällä – aina samalla näytöllä – ja muuten Toolkit kieltäytyy kytkemästä sitä päälle.
-
-**Jotkin viat tarvitsevat aina sinua** – nostettu, kallistunut, vaarallinen pudotus, rajojen ulkopuolella. Ne on listattu ryhmässä **Turvallisuuskriittiset**, lukittuina: Toolkit ei lähetä robotille mitään, kun sellainen on aktiivinen.
+**Jotkin viat vaativat aina sinua** — nostettu, kallistunut, vaarallinen pudotus, rajojen ulkopuolella. Toolkit
+ei lähetä leikkurille yhtään mitään sellaisen ollessa aktiivinen.
 
 Se toimii vain Toolkitin ollessa käynnissä, minkä vuoksi aina päällä oleva palvelu on tärkeä.
 
@@ -68,10 +67,21 @@ Toolkit saa pysähtyneen leikkurin taas käyntiin paikan päällä.
 ## 💾 Kartat — varmuuskopioi ja palauta ✅
 
 Varmuuskopioi nykyinen karttasi, **nimeä** varmuuskopiosi, **palauta** tallennettu kartta ja **kopioi kartta
-kahden leikkurin välillä**, jotka jakavat saman RTK-tukiaseman. **Lataa kaikki karttasi tälle tietokoneelle**
-tallentaa ne selaimesi Lataukset-kansioon `.zip`-tiedostona (vain työpöytäselaimet).
+kahden leikkurin välillä**, jotka jakavat saman RTK-tukiaseman. Varmuuskopiot ovat pilvipalautuspisteitä, joten voit
+palauttaa ne samaan leikkuriin tai toiseen omistamaasi leikkuriin.
 
 👉 **[Kartat, alueet ja varmuuskopiot](Maps-Zones-and-Backups-fi)**
+
+## 📷 Kamera — signaalitasot 🧰
+
+Kun live-kamera menettää kuvansa, se yhdistää itsestään uudelleen, ja Auto vaihtaa itse WiFin ja 4G:n välillä. Molempia ohjaavat tasot asetat tässä, **leikkurikohtaisesti**, ja ne tallennetaan Toolkitiin itseensä, joten jokainen selain ja laite, jolla kirjaudut, käyttää samoja tasoja ja päivitys säilyttää ne. Oletusarvot ovat täsmälleen se, mitä Toolkit teki ennen näitä säätimiä.
+
+- **Vain WiFi — yhdistä uudelleen, kun WiFi-signaali on vähintään** (oletus -70 dBm). Laske sitä kohti -95 dBm, jos leikkurisi toimii heikolla signaalilla osassa pihaa eikä kamera koskaan palannut siellä itsestään.
+- **Odota 4G-vähimmäissignaalia ennen jokaista 4G-yritystä** (oletuksena pois: kadonnutta 4G-kuvaa yritetään uudelleen 5 sekunnin välein). Kytke päälle, jotta jokainen yritys odottaa esiin tulevan liukusäätimen 4G-tasoa.
+- **Auto — poistu WiFistä 4G:hen perusteella**: **Pudonneet kuvat** (oletus, 5 sekunnissa kuvan normaaliin nopeuteen verrattuna) tai **WiFi-signaali (dBm)**. Kumpikin valinta näyttää oman liukusäätimensä. Alle 3 kuvaa sekunnissa on aina syy vaihtaa.
+- **Auto — palaa WiFiin, kun WiFi-signaali on vähintään** (oletus -70 dBm). Se pysyy aina vähintään 5 dBm poistumistason yläpuolella, jotta Auto ei voi pomppia edestakaisin; Toolkit kertoo, kun se siirtää toista pitääkseen välin.
+
+Liukusäätimien yläpuolella oleva live-rivi näyttää leikkurin nykyisen WiFi- ja 4G-signaalin sekä Auto-WiFi-kuvan ollessa käynnissä sen kuvanopeuden ja pudonneet kuvat, joten valitset tason oikean luvun kanssa. **Palauta oletukset** palauttaa yhden leikkurin versiota 2.1.5 edeltävään toimintaan. dBm on signaalin voimakkuus: lähempänä nollaa on vahvempi, -65 dBm vahva, -95 dBm hyvin heikko.
 
 ## 🌍 Tili ✅
 
@@ -79,34 +89,11 @@ Kirjaudu sisään **miltä tahansa alueelta** — USA, Eurooppa, Sydney, Hongkon
 **Kirjaudu ulos** -painike alueen tai tilin vaihtamiseen. Jos leikkurisi ei näy luettelossa, syy on lähes aina
 alue. Katso **[Ensimmäinen käyttökerta ja kirjautuminen](First-Run-and-Sign-In-fi)**.
 
-## 📶 Kamera — signaalitasot 🧰
-
-*(v1.56)* Se, milloin livekamera yhdistää uudelleen ja milloin **Automaattinen** vaihtaa Wi-Fin ja
-4G:n välillä, olivat tähän asti kiinteitä lukuja Toolkitin sisällä. Nyt asetat ne itse,
-**leikkurikohtaisesti**, ja ne tallennetaan itse Toolkitiin — joten jokainen selain ja puhelin, jolla
-kirjaudut, käyttää samoja tasoja, ja päivitys säilyttää ne. Oletusarvot ovat täsmälleen se, mitä
-Toolkit teki ennen näitä säätimiä, joten mikään ei muutu, ennen kuin siirrät liukusäädintä.
-
-| Säädin | Oletus | Mitä se tekee |
-|---|---|---|
-| **Vain Wi-Fi — yhdistä uudelleen, kun Wi-Fi-signaali on vähintään** | -70 dBm | Kun kuva on kadonnut vain Wi-Fi -tilassa, Toolkit odottaa, että leikkuri vastaa verkossasi tällä signaalilla tai paremmalla kahdesti peräkkäin, ja yhdistää sitten itsestään uudelleen. Laske sitä (kohti -95 dBm), jos leikkurisi toimii heikolla signaalilla osassa pihaa eikä kamera koskaan palannut siellä. |
-| **Odota 4G-vähimmäissignaalia ennen jokaista 4G-yritystä** | Pois | Pois: kadonnutta 4G-kuvaa yritetään uudelleen 5 sekunnin välein signaalista riippumatta. Päällä: jokainen yritys odottaa ensin, että leikkurin 4G-signaali saavuttaa silloin esiin tulevan liukusäätimen (oletus -90 dBm). Leikkuri, joka ei raportoi 4G-lukemaa, yrittää silti ajallaan. |
-| **Automaattinen — vaihda Wi-Fistä 4G:hen, kun** | Pudonneet kuvat, 5 sekunnissa | Mikä saa Automaattisen luopumaan Wi-Fi-kuvasta. **Pudonneet kuvat** arvioi itse kuvaa: kaksi peräkkäistä sekuntia, joina kuvia putoaa enemmän kuin liukusäätimen luku normaaliin nopeuteen verrattuna (kuva kulkee noin 10 kuvaa sekunnissa, joten 5 on puolet), vaihtaa 4G:hen. **Wi-Fi-signaali (dBm)** arvioi leikkurin raportoimaa signaalia: kolme peräkkäistä lukemaa liukusäätimen tasolla tai sen alla vaihtaa, ja jo näin matala signaali kameraa avattaessa menee suoraan 4G:hen. Alle 3 kuvaa sekunnissa on aina syy vaihtaa. |
-| **Automaattinen — palaa Wi-Fiin, kun Wi-Fi-signaali on vähintään** | -70 dBm | Kun Automaattinen on 4G:llä, se tarkistaa 8 sekunnin välein; kaksi peräkkäistä tarkistusta tällä signaalilla tai paremmalla tuo kuvan takaisin Wi-Fiin ja lopettaa mobiilidatan käytön. Pysyy aina vähintään 5 dBm lähtötason yläpuolella, jotta Automaattinen ei voi pomppia edestakaisin — siirrä toista liukusäädintä ja toinen seuraa, ja Toolkit kertoo siitä. |
-
-**Juuri nyt** näyttää leikkurin nykyiset Wi-Fi- ja 4G-lukemat (ja Automaattisen Wi-Fi-kuvan
-ollessa käynnissä sen kuvataajuuden ja pudonneet kuvat), joten asetat tason oikea luku silmiesi
-edessä. **Palauta oletukset** palauttaa sen leikkurin yllä oleviin lukuihin.
-
-dBm on signaalin voimakkuus, ja se on negatiivinen: **lähempänä nollaa on vahvempi** — -65 dBm on
-vahva, -95 dBm hyvin heikko. Itse livekamera ja valinta Automaattinen / Wi-Fi / 4G ovat
-**[Kauko-ohjaus-välilehdellä](Remote-Tab-fi)**.
-
 ## 🌙 Aja pimeällä valot päällä 🧰
 
 Tämä on leikkurin oma **Ajovalotila** (sama asetus kuin Lymow-sovelluksessa), asetettuna täältä.
-Toolkit kirjoittaa ikkunan **leikkuriin**, tarkistaa, että leikkuri otti sen vastaan, ja leikkuri
-ajaa sitä sitten itse — oli Toolkit auki tai ei. *(v1.60)*
+Toolkit kirjoittaa aikaikkunan **leikkurille**, tarkistaa, että leikkuri otti sen vastaan, ja leikkuri
+noudattaa sitä sitten itse — oli Toolkit auki tai ei. *(v2.7)*
 
 Valitse **Tila**:
 
@@ -197,7 +184,7 @@ sen tallennetuksi vasta, kun leikkuri vahvistaa sen.
 Pudotusvalikot eivät enää näytä ”Valitse…” — kukin alkaa leikkurisi oikeasta asetuksesta. Kunnes leikkuri on
 ilmoittanut sellaisen, säädin odottaa sen sijaan, että näyttäisi arvon, jota se ei ole varmistanut.
 
-## 📱 Puhelin ja etäkäyttö 🧰
+## 📱 Puhelinkäyttö ja ilmoitukset 🧰
 
 Ilmainen suojattu linkki, jolla tavoitat Toolkitin mistä tahansa — **ei tiliä luotavaksi, ei reitittimen
 määrityksiä, ei porttiohjausta** — sekä **QR-koodi**, jolla lisäät sen puhelimesi aloitusnäytölle kuin
@@ -209,6 +196,13 @@ Osoite on **pysyvä**: se pysyy samana leikkurin tai Toolkitin uudelleenkäynnis
 👉 **[Etäkäyttö ja puhelin](Remote-Access-and-Phone-fi)** — mukaan lukien mitä se merkitsee tietoturvalle ja
 miten sen saa pois päältä.
 
+**Push-ilmoitukset** ovat samassa osiossa: lukitusnäytön ilmoitukset ilman sovellusta ja ilman Home
+Assistantia, puhelimen oman selaimen kautta, ilmaiseksi. Kytke se päälle puhelimesta: avaa Toolkit sen
+https-etälinkistä, lisää se aloitusnäyttöön (yksi napautus Androidilla; kaksi napautusta iPhonella, sivulla näytetään miten)
+ja paina **Ota käyttöön tässä puhelimessa**. Samat viestit ja sama **Mitkä ilmoitukset** -lista kuin
+Home Assistant -kanavalla; yksi kanava kerrallaan. Koko sivu: **[Push-ilmoitukset](Push-Notifications-fi)**.
+
+
 ## 🌱 Tuoreuden raja-arvot 🧰
 
 Kuinka monta päivää ennen kuin alue muuttuu oranssiksi ja kuinka monta ennen kuin se muuttuu punaiseksi.
@@ -216,7 +210,10 @@ Käsitellään sivulla **[Kalenteri ja aikataulutus](Calendar-and-Scheduling-fi)
 
 ## 🛰 RTK-tarkkuus ja yhteysrajat 🧰
 
-Kuinka tarkka GPS-kiinnityksen on oltava ennen kuin Toolkit keskeyttää robotin, ja mitä katkennut radioyhteys tekee – molemmat asetettavissa **aluetta tai kanavaa kohden**, ei vain yleisesti, sekä kummallekin ”ohita latausaseman lähellä” -etäisyys. Nämä säätimet ovat kartan **Tarkkuuskartan (🛰)** ja **Yhteyskartan (📡)** asetuksissa, joissa näet ja valitset alueet. *(v1.55)* Kumpikin vartija toimii omalla kytkimellään – se ei enää tarvitse Varoitukset & virheet -pääkytkintä päälle.
+Kuinka tarkka GPS-paikannuksen on oltava ennen kuin Toolkit keskeyttää leikkurin, ja mitä pudonnut radioyhteys
+tekee — molemmat asetettavissa **aluekohtaisesti tai kanavakohtaisesti**, ei vain yleisesti, sekä kummallekin
+”ohita latausaseman lähellä” -etäisyys. Nämä säätimet ovat kartan **Tarkkuuskartta (🛰)**- ja **Yhteyskartta (📡)**
+-asetuksissa, joissa näet ja valitset alueet.
 
 👉 **[RTK- ja yhteyskartat](RTK-and-Link-Heat-Maps-fi)**
 
@@ -265,4 +262,5 @@ Jotkin asiat sijaitsevat siellä, missä niitä käytät, eivätkä Asetuksissa:
 | Aluekohtainen terien nopeus, aluekohtaiset RTK-rajat | Karttapäällysten asetukset — **[RTK-kartat](RTK-and-Link-Heat-Maps-fi)** |
 | Leikatun maalauksen väri ja tyhjennys | Kartan päällysrivi — **[Yleiskuva](Overview-Tab-fi)** |
 | Kameran Wi-Fi/4G-valinta | **[Kauko-ohjaus-välilehti](Remote-Tab-fi)** |
+| Kameran signaalitasot — uudelleenyhdistystaso, 4G-minimi, milloin Auto lähtee ja palaa | Kohta **Kamera** yllä |
 | Aikataulut | **[Kalenteri](Calendar-and-Scheduling-fi)** |

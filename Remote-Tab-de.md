@@ -10,7 +10,13 @@ Schau durch die Kamera des Mähers und fahre ihn selbst.
 
 ## Live-Kamera und Fahren 🧰
 
-Sieh das Live-Kamerabild und fahre mit einem Bildschirm-Joystick. Die **Pfeile werden erst freigegeben, wenn die Kamera wirklich live ist**, damit du immer siehst, wohin du den Mäher schickst. *(v1.55)* **Kein Bild, kein Fahren:** Der Mäher kann nur gefahren werden, solange ein Live-Bild ankommt – dieselbe Regel, die für die Messer schon immer galt – und das wird auf dem Server erzwungen, nicht nur im Browser. Ein eingefrorenes Bild sperrt den Joystick innerhalb von Sekunden, stoppt die Messer und verlässt die Fernsteuerung. Drehe dein Telefon – oder klicke am Computer auf die Schaltfläche **⛶** im Bild – für eine Vollbildansicht mit Positions-Minikarte. Auf Telefonen ist das das **echte Vollbild** deines Telefons (die Browserleisten verschwinden; das iPhone verlangt eventuell ein Tippen). Verlässt das Telefon das Vollbild – Tastatur, Benachrichtigung, ein versehentliches Wischen – bringt dich eine zentrierte **⛶**-Schaltfläche im Bild sofort zurück. **✕ Beenden** bleibt draußen, bis du erneut drehst oder selbst auf **⛶** tippst.
+Sieh dir die Live-Kamera an und fahre mit einem Joystick auf dem Bildschirm. Die **Pfeile werden erst freigegeben,
+wenn die Kamera tatsächlich live ist**, damit du immer siehst, wohin du ihn schickst. Dreh dein Handy —
+oder klick am Computer auf die **⛶**-Schaltfläche auf dem Bild — für eine Vollbildansicht mit einer
+Positions-Mini-Karte. Auf dem Handy ist das das **echte Vollbild** deines Handys (die Browserleisten verschwinden;
+das iPhone fragt eventuell nach einem Tipp). Verlässt das Handy das Vollbild — Tastatur, Benachrichtigung, ein
+versehentliches Wischen —, bringt dich eine mittig platzierte **⛶**-Schaltfläche auf dem Bild direkt zurück. Nach
+**✕ Beenden** bleibt es draußen, bis du wieder drehst oder selbst auf **⛶** tippst.
 
 Die **Fahrgeschwindigkeit** lässt sich direkt dort im Tab Fernsteuerung einstellen.
 
@@ -28,24 +34,18 @@ Die Kamera streamt, egal ob der Mäher in deinem **WiFi** zu Hause ist oder drau
   zurück auf WiFi, sobald der Mäher dort erreichbar ist.
 - Der Status **sagt dir immer, auf welcher Verbindung du bist**, damit du weißt, wann du
   Mobilfunkdaten verbrauchst.
-- **Von unterwegs, oder wenn die direkte Verbindung nicht zustande kommt, kommt das Bild „über das Toolkit“** (v1.56.2):
+- **Von unterwegs, oder wenn die direkte Verbindung nicht zustande kommt, kommt das Bild „über das Toolkit“** (v2.1.8):
   Das Toolkit holt die Kamera des Mähers über dein Heimnetz und leitet sie über seine eigene angemeldete
   Verbindung an dich weiter — über den Link für unterwegs, Home Assistant und Nabu Casa. Sichere Seiten dekodieren
   es per Software, iPhones spielen es als Apple HLS ab, und ein Windows-PC auf einer einfachen `http://`-Seite
   (Home Assistant im LAN, `http://<address>:8787`) spielt es per WebRTC über Port **8788** (UDP + TCP) des
   Toolkit-Computers ab, den der Windows-Installer öffnet. Kann das Relais kein Bild zeigen, sagt der Status genau, warum.
-- Mit der Steuerung **Kameraverbindung** (**Auto / WLAN / 4G**) kannst du sie erzwingen. Lass sie auf **Auto** oder wähle **4G**, wenn dein Mäher ausschließlich über Mobilfunk läuft. Sie ist in beiden Kameraansichten und im Vollbild vorhanden. *(v1.55)* Deine Wahl wird auf dem Server gespeichert, sodass jeder Browser und jedes Telefon mit dem zuletzt gewählten Modus öffnet.
-- *(v1.55)* **Die Kamera verbindet sich von selbst neu**, nachdem das Bild verloren ging oder
-  eingefroren ist, in jedem Verbindungsmodus: Sie versucht es **alle 5 Sekunden** – bei „Nur WLAN“,
-  sobald das eigene WLAN-Signal des Mähers deinen WLAN-Pegel erreicht (**-70 dBm**, sofern du ihn nicht
-  geändert hast) – und zeigt während des Wartens den aktuellen Signalwert an. Sie versucht es so
-  lange, wie die Kamera geöffnet ist.
-- *(v1.56)* **Die Signalpegel legst du selbst fest**, je Mäher, unter **Einstellungen → Kamera**:
-  das WLAN-Signal, bei dem „Nur WLAN“ neu verbindet, ein optionales 4G-Mindestsignal vor jedem
-  4G-Versuch, die Regel, nach der Auto WLAN zugunsten von 4G verlässt (verlorene Bilder pro Sekunde
-  oder ein WLAN-Signalpegel, jeweils mit eigenem Regler), und das WLAN-Signal, bei dem Auto zurückkehrt.
-  Eine Live-Zeile zeigt die aktuellen WLAN- und 4G-Werte des Mähers, damit du den Pegel anhand der
-  echten Zahl wählst. Siehe **[Einstellungen](Settings-Tab-de)**.
+- Mit der Einstellung **Kameraverbindung** (**Auto / WiFi / 4G**) kannst du sie erzwingen. Lass sie auf **Auto**,
+  oder wähle **4G**, wenn dein Mäher ohnehin nur über Mobilfunk läuft. Sie ist in beiden Kameraansichten, im
+  Vollbild und an jeder Kamera im Raster — eine Einstellung pro Mäher, auf dem Server gespeichert, also auf jedem
+  Gerät gleich, mit dem du dich anmeldest, und immer wieder deine letzte Wahl. Ein nie eingestellter Mäher
+  verwendet Auto.
+- **Die Signalpegel gehören Ihnen** (v2.1.5). Standardmäßig verbindet sich das Bild neu, sobald das WLAN des Mähers -70 dBm oder besser meldet, und Auto verlässt WLAN, wenn das Bild etwa die Hälfte seiner Bilder verliert. Arbeitet Ihr Mäher in einem Teil des Gartens mit schwächerem Signal, öffnen Sie **Einstellungen → Kamera** und verschieben die Regler: den WLAN-Neuverbindungspegel (-95 bis -65 dBm), ein optionales 4G-Mindestsignal vor jedem 4G-Versuch, die Regel, nach der Auto WLAN verlässt (verlorene Bilder pro Sekunde oder ein WLAN-Signalpegel), und den Pegel, bei dem Auto zurückkehrt. Je Mäher gesetzt und auf dem Toolkit gespeichert, sodass jedes Gerät, an dem Sie sich anmelden, dieselben Pegel nutzt und ein Update sie behält. Eine Live-Zeile zeigt beim Wählen das aktuelle Signal des Mähers.
 
 > ### 📍 Wo du das Toolkit installierst, ist wichtig — aber nur für die Kamera
 > Alles andere läuft über die Cloud, das Toolkit kann also auf **jedem dauerhaft laufenden Computer
@@ -68,7 +68,8 @@ Die Kamera streamt, egal ob der Mäher in deinem **WiFi** zu Hause ist oder drau
   mit dem Mäher abseits der Ladestation.
 - Der 4G-Start wird überwacht: Kommt kein Video an, versucht es das Toolkit **einmal** automatisch erneut und sagt
   dir dann klar, dass es nicht starten konnte, statt endlos zu drehen.
-- Ein Feed, der mitten im Stream abbricht, meldet **„Verbindung verloren“**, statt so auszusehen, als würde er noch starten, und *(v1.55)* verbindet sich alle 5 Sekunden von selbst neu.
+- Ein Bild, das mitten im Stream abbricht, meldet **„Verbindung verloren“**, statt so auszusehen, als würde es noch
+  starten.
 
 Mehr in der **[Fehlerbehebung](Troubleshooting-de)**.
 
@@ -111,8 +112,10 @@ Power, Turbo —, das Toolkit zeigt also Namen statt erfundener U/min-Werte. (Di
 Drehzahl, mit der sich das Messer wirklich dreht, siehst du in der Diagnose unter
 **[Erweiterte Daten](Advanced-Data-Tab-de)**.)
 
-**Was du siehst, ist das, was die Messer tun.** Die Messerdrehzahl-Anzeige zeigt den tatsächlichen Zustand des
-Mähers, nicht das, was zufällig im Dropdown ausgewählt ist — Turbo wählen und nicht auf Anwenden drücken behauptet
+**Die Messerdrehzahl sind vier Schaltflächen** — Eco, Standard, Power, Turbo. Wähle eine, dann drücke **Anwenden**.
+
+**Was du siehst, ist das, was die Messer tun.** Während die Messer drehen, ist die leuchtende Schaltfläche die Stufe,
+mit der sie tatsächlich laufen, nicht die, die du gewählt hast — Turbo drücken und nicht auf Anwenden drücken behauptet
 nicht, die Messer liefen auf Turbo. Wo die Stufe beim manuellen Messerlauf wirklich nicht bekannt sein kann,
 **stoppt das Toolkit die Messer**, statt dir etwas Unbekanntes anzuzeigen.
 
@@ -169,7 +172,7 @@ Auch in der offiziellen App, das sind also echte Mähereinstellungen:
   eigenes Licht aus**, ein Tipp antwortet dann also mit „Lichter bleiben beim Laden aus“, statt den Befehl zu senden; bei
   Wartet, während des Mähens und in der Fernsteuerung funktioniert das Licht. Der Mäher schaltet sein Licht auf jeder
   Fahrt zurück zur Ladestation selbst ein; das Toolkit schaltet das nie aus — der Mäher braucht es, um die Ladestation
-  zu sehen. *(v1.60)*
+  zu sehen. *(v2.7)*
 
 Dieselbe Schaltfläche sitzt neben dem Status des Mähers in der **[Übersicht](Overview-Tab-de)**. Für Licht nach
 Zeitplan siehe **Nachts mit Licht fahren** in den **[Einstellungen](Settings-Tab-de)** — dieser Zeitplan ist

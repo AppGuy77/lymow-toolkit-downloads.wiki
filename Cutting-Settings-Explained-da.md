@@ -196,23 +196,26 @@ krydsklipper, og **Klip hver omgang i en anden vinkel** spreder omgangene ud *fr
 fra 0°). Det felt er kun utilgængeligt, når der ikke er noget at dreje fra — en Optimeret vinkel uden
 nogen krydsklipningsomgang.
 
-## ⟳ Juster klippevinkel-forskydning 🧰
+## 🔄 Justér klippevinkel-forskydning — læg aldrig de samme striber to gange 🧰
 
-Lige ved siden af **Flere omgange** er **Juster klippevinkel-forskydning**. Slå det til, vælg hvor mange grader, og
-klipperen drejer sin klippevinkel med det antal efter **hver afsluttet klipning** — så den aldrig lægger sine striber
-på samme måde to gange. Med tiden jævner det resultatet ud og hjælper med at forhindre hjulspor.
+Ved siden af **Klipning med flere omgange** på Kort-fanen finder du **Justér klippevinkel-forskydning**. Slå den til,
+og plæneklipperen **forskyder sin klippevinkel en smule efter hver fuldført klipning**, så den aldrig klipper i samme
+retning to gange i træk — resultatet bliver mere ensartet, og hjulspor er mindre sandsynlige.
 
-- Den **første** klipning i en zone klipper i dens normale vinkel — dens faste vinkel, eller, for en **Optimeret** zone,
-  den retning, som Toolkit beregner, at klipperen ville vælge.
-- Hver efterfølgende klipning drejer så mange grader videre og starter forfra ved 180°.
-- **Hver zone drejer ud fra sin egen vinkel.** Zoner indstillet til **Skakbræt** eller **Adaptiv zigzag** bliver
-  ladt i fred — de mønstre vælger deres egen retning og kan ikke tage en fast vinkel, så afkrydsningsfeltet bliver gråt
-  og fortæller dig hvorfor, når en af de zoner (eller dit globale mønster) er valgt.
-- **Ændr en zones eller den globale klippevinkel**, og den næste klipning starter forfra fra den nye indstilling.
-- **Nulstil** sætter hver zone tilbage til sin startvinkel.
+Den fungerer **pr. zone, præcis som alle andre klippeindstillinger**: **vælg zoner** på kortet for kun at sætte den
+for de zoner, eller **vælg ingenting** for at sætte **standarden for alle andre zoner**. En zone,
+du har tilpasset, vinder altid over standarden.
 
-Hændelsesloggen angiver den nøjagtige vinkel ved hver klipning (f.eks. *Klippevinkel-forskydning → Front Yard: 168° ved denne klipning*), så du
-kan følge ændringen. Den kører **i stedet for** en indhentning med flere omgange, ikke ved siden af.
+- **Drej hver klipning med** — hvor mange grader hver klipning skal forskydes (**1–179°**). Vinklen går rundt ved 180°.
+- En zone, der er sat til **Optimeret**, drejer ud fra den retning, plæneklipperen ville vælge, så selv
+  zoner med automatisk vinkel varierer.
+- **Skakbræt**- og **Adaptiv zigzag**-zoner røres ikke — de mønstre vælger deres egen
+  retning.
+- **Nulstil drejning** sætter hver berørt zone tilbage til dens oprindelige vinkel; drejningen fortsætter så derfra.
+
+Den kører **i stedet for** en indhentning med flere omgange, ikke ved siden af. **[Planlæggeren](Calendar-and-Scheduling-da)**
+har den samme idé for tilbagevendende klipninger: **Drej klippevinklen ved hver kørsel** lader dig nu vælge drejningen
+pr. kørsel (1–179°) i stedet for faste 30°.
 
 ## Praktiske opskrifter
 
@@ -221,9 +224,9 @@ Flere omgange, 3 omgange, højder, der trappes ned (f.eks. høj → mellem → d
 *Klip hver omgang i en anden vinkel*, Kant = *Kun sidste omgang*.
 
 **„Jeg vil have striber, der ikke sliber et mønster ned i græsplænen.“**
-Slå **⟳ Juster klippevinkel-forskydning** til (på kortet, ved siden af Flere omgange), og vælg hvor mange grader
-klippevinklen skal drejes efter hver klipning — klipperen lægger aldrig de samme striber to gange. Til planlagte klipninger slår du
-**Drej klippevinklen ved hver kørsel** til i **[planlæggeren](Calendar-and-Scheduling-da)** og indstiller værdien.
+Slå **Justér klippevinkel-forskydning** til på Kort-fanen, og vælg hvor mange grader hver klipning skal forskydes; eller brug til
+planlagte klipninger **[planlæggerens](Calendar-and-Scheduling-da)** **Drej klippevinklen ved hver kørsel**
+med den drejning, du vil have.
 
 **„Én zone er grov, og én er et udstillingsstykke.“**
 Vælg den grove zone → sæt en højere klippehøjde, Power-kniv, bredere afstand → Gem. Vælg

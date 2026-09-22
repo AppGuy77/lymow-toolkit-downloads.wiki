@@ -51,6 +51,10 @@ Továbbá: **[Frissítés](Updating-hu)** · **[Eltávolítás](Uninstalling-hu)
 
 ---
 
+## Flottamód (v2)
+
+Két vagy több fűnyíró működtetése egyként: **[Flottamód](Fleet-Mode-hu)** — helyszínek, a flottatérkép, flottavezérlők, fűnyírónkénti lapok, a flottanaptár, a kamerarács és a beállítások küldése.
+
 ## Használat – az öt lap
 
 Az irányítópultnak öt lapja van. Mindegyiknek külön oldala van itt:
@@ -85,6 +89,7 @@ nyílik meg, amelyet éppen néz.
 
 ## Ha valami nem stimmel
 
+- **[Push-értesítések](Push-Notifications-hu)** — értesítések a lezárt képernyőn, alkalmazás és Home Assistant nélkül, a telefon saját böngészőjén keresztül
 - **[Hibaelhárítás](Troubleshooting-hu)** – itt érdemes kezdeni.
 - **[GYIK](FAQ-hu)** – a leggyakrabban felmerülő kérdések.
 - **[Hibák és biztonsági problémák bejelentése](Reporting-Bugs-and-Security-hu)** – hogyan jelentsen,

@@ -12,6 +12,14 @@ lenyírt terület festése minden platformon minden frissítést túlél. Soha n
 
 Hogy az egyes verziókban mi változott, lásd: **[Kiadási előzmények](Release-History)**.
 
+## A v2 Bétáról érkezve
+
+A v2.7.0 az utolsó build a béta csatornán, amely a kiadása után két héttel bezárul. Az a Windows-, Linux- vagy macOS-
+telepítés, amely felvette a v2.7.0 frissítést, ettől kezdve magától a hivatalos kiadásokat követi — nincs teendő. A Home
+Assistant-bővítmény és a Docker nem tud magától átváltani: az „Áttérés a hivatalos tárolóra” sor a fejléc alatt addig
+marad, amíg a telepítés a hivatalos tárolóból vagy image-ből nem fut. A két lépést lásd a [Béta](Beta-hu) oldalon.
+Az adatai mindkét esetben megmaradnak.
+
 ## A frissítési értesítés
 
 Villogó **⚠️** jelenik meg a fejlécben a **📖** mellett, ha új verzió érhető el. Kattintson rá, hogy lássa, mi

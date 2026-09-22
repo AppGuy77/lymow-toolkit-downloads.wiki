@@ -114,9 +114,9 @@ patvirtintoje LoRa „aklojoje zonoje“, kur vejapjovė puikiai orientuojasi pa
 laimi griežčiausias nustatymas. Žr. **[RTK ir ryšio žemėlapiai](RTK-and-Link-Heat-Maps-lt)**.
 
 **Mano stotelė yra garaže ir vejapjovė neišvažiuoja. Ką nustatyti?**
-Padidinkite **Praleisti prie stotelės** — ši parinktis yra ir tikslumo apsaugai, ir ryšio apsaugai, iki
-100 m. Tame spindulyje apsaugos tyli, ir tai teisinga: pačios Lymow grįžimas į stotelę ir
-išvažiavimas iš jos naudoja kamerą, o ne palydovinę poziciją.
+Padidinkite **Praleisti prie stotelės** — yra ir tikslumo apsaugai, ir ryšio apsaugai, iki
+15 m. Tame spindulyje apsaugos tyli, ir tai teisinga: pačios Lymow jungimasis prie stotelės ir išvažiavimas naudoja
+kamerą, ne palydovinę fiksaciją.
 
 **Atidariau nustatymų langą tik pažiūrėti, o dabar mano nustatymai pasikeitė.**
 Vietoj „Atlikta“ naudokite **Atšaukti** — jis yra kiekviename nustatymų lange ir grąžina viską tiksliai
@@ -127,9 +127,10 @@ tempiant atsinaujintų žemėlapio peržiūra — būtent todėl ir yra „Atša
 Šviežumas įskaito tik tas zonas, kurias **užbaigtas** pjovimas iš tikrųjų pranešė nupjovęs. Jis niekada
 nespėlioja. Nutrauktas pjovimas neįskaitomas.
 
-**Kodėl palydovinė nuotrauka pasislinkusi nuo mano zonų?**
-Palydoviniai vaizdai paprastai nukrypę per keliasdešimt centimetrų ar metrą. Naudokite **🔓 Užrakinti / sulygiuoti vaizdą**, kad tempdami
-pastatytumėte *nuotrauką* į vietą — **jūsų zonos niekada nejuda**, o sulygiavimas įsimenamas. Jis išsaugomas Toolkit kiemui ir vaizdų šaltiniui, todėl kiekviena naršyklė ir kiekviena to kiemo vejapjovė rodo tą pačią sulygiuotą nuotrauką.
+**Kodėl palydovinė nuotrauka pasislinkusi mano zonų atžvilgiu?**
+Palydoviniai vaizdai paprastai pasislinkę per metrą kitą. Naudokite **🔓 Užrakinti / sulygiuoti vaizdą** ir vilkite
+*nuotrauką* į vietą — **jūsų zonos niekada nejuda**. Sulygiavimas yra vienas nustatymas vienai vietai, bendras
+visoms ten esančioms vejapjovėms, kiekvienai naršyklei ir kamerų mini žemėlapiams.
 
 **Ar galiu per vieną pjovimą nupjauti zonas iš dviejų skirtingų žemėlapių?**
 Taip — **Naudoti kelis žemėlapius**. Abu žemėlapiai turi turėti tą pačią stotelę ir RTK bazinę stotį. Oficiali programėlė
@@ -161,7 +162,7 @@ jie niekada nesusitinka ir kamera persijungia į 4G (kuris eina per debesį).
 Kad priežastis būtent ši, galite atpažinti iš to, kad **neveikia ir oficialios Lymow programėlės WiFi kamera** — jai
 reikia to paties. Išsamiau ir patikrintai veikiantis pavyzdys: **[Trikčių šalinimas](Troubleshooting-lt)**.
 
-Toolkit pirmiausia bando savo relę („WiFi per Toolkit“: Toolkit paima kameros vaizdą per jūsų namų
+Nuo v2.1.8 Toolkit pirmiausia bando savo relę („WiFi per Toolkit“: Toolkit paima kameros vaizdą per jūsų namų
 tinklą ir perduoda jį jums), tad net ir maršrutizatorius, blokuojantis multicast, paprastai vis tiek gauna
 WiFi vaizdą — 4G lieka tik kraštutinė priemonė.
 

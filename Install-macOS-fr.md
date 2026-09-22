@@ -72,8 +72,8 @@ l'éteindre ne le désactive pas.
 
 ## Se connecter avec Google ou Apple
 
-La connexion par e-mail et mot de passe fonctionne sans rien faire. **« Se connecter avec Google »** et **« Se connecter avec Apple »** ont besoin
-d'un navigateur pour capter la réponse de la connexion, et `install.sh` s'en charge pour vous :
+La connexion par e-mail et mot de passe fonctionne sans rien faire. **« Se connecter avec Google »** et
+**« Se connecter avec Apple »** ont besoin d'un navigateur pour capter la réponse de connexion, et `install.sh` s'en charge pour vous :
 
 - Il construit une petite application auxiliaire — **« Lymow Sign-In.app »**, créée directement sur votre Mac
   pendant l'installation — qui capte la réponse. La première fois, votre navigateur demande la permission d'ouvrir

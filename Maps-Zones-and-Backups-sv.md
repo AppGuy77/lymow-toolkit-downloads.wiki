@@ -50,7 +50,7 @@ Bakom kulisserna grupperar Toolkit zonerna per karta och sekvenserar dem: dockar
 som är gemensam för alla kartor), byter aktiv karta, klipper den gruppen, och vidare till nästa.
 
 > **Krav:** båda kartorna måste använda **samma laddstation**. De får använda **olika RTK-baser**
-> *(v1.60)*: varje sparad karta registrerar vilken bas den gjordes med, och när körningen byter till en karta
+> *(v2.7)*: varje sparad karta registrerar vilken bas den gjordes med, och när körningen byter till en karta
 > som gjorts med en annan bas kopplar Toolkit klipparen till den basen, väntar på att klipparen bekräftar
 > det, och väntar sedan på RTK-länken innan klippningen. Om klipparen vägrar kopplingen stoppas körningen och
 > talar om varför. En stor tomt med flera baser kan klippas i en enda körning.
@@ -68,7 +68,6 @@ I **[Inställningar](Settings-Tab-sv)** → Kartor:
 | **Namnge en säkerhetskopia** | Ge den något meningsfullt — "Vår, före sammanslagning" |
 | **Återställ** | Skjut tillbaka en sparad karta till klipparen — och koppla den RTK-bas den gjordes med, om den skiljer sig från den som är kopplad nu |
 | **Kopiera mellan klippare** | Flytta en karta till en andra klippare som delar samma RTK-bas |
-| **Ladda ner alla kartor till den här datorn** | Sparar allt till din webbläsares nedladdningsmapp som en `.zip` (endast webbläsare på dator) |
 
 Du kan också välja vilken **passage** en säkerhetskopia använder vid återställning.
 
@@ -88,7 +87,7 @@ det. Efter en återställning, låt Toolkit läsa om kartan — du ser zonerna r
 startar en klippning.
 
 Varje säkerhetskopia i listan visar vilken **RTK-bas** den gjordes med och om det är den bas som
-klipparen är kopplad till nu *(v1.60)*. Att återställa en karta som gjorts med en annan bas kopplar den basen
+klipparen är kopplad till nu *(v2.7)*. Att återställa en karta som gjorts med en annan bas kopplar den basen
 automatiskt, samma kommando som Lymow-appen skickar när du parar en bas; Toolkit väntar på
 att klipparen bekräftar det och talar om resultatet för dig. Om klipparen vägrar stannar den kvar på sin nuvarande
 bas.

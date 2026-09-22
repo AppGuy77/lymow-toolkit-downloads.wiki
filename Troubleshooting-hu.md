@@ -132,10 +132,6 @@ elkülöníthető a valódi probléma a csendes állapottól.
 
 ---
 
-## 🔴 A fejléc szerint „nincs fűnyíró kiválasztva”, „nem sikerült csatlakozni” vagy „az újraindítás után nem sikerült újracsatlakozni”
-
-A fejléc a valós állapotot nevezi meg az egyetlen „offline” szó helyett. A **„nincs fűnyíró kiválasztva – válasszon egyet fent”** azt jelenti, hogy ezen a Toolkiten még semmi sincs kiválasztva: válasszon egy fűnyírót a listából. A **„csatlakozás…”** azt jelenti, hogy a választása éppen csatlakozik. A **„nem sikerült csatlakozni: …”** és az **„az újraindítás után nem sikerült újracsatlakozni: …”** azt az okot hordozza, amelyet a Toolkit a felhőtől kapott – lejárt bejelentkezés, nincs internet, vagy egy másik alkalmazás tartja a fiók kapcsolatát –, és ugyanez az ok a Toolkit naplójában is szerepel. Egy böngésző, amely még sosem nyílt meg az Ön Toolkitjén (egy telefon, a távoli hivatkozás, egy második számítógép), ugyanazon a fűnyírón nyílik meg, mint minden más böngésző, így ott nem kellene választania.
-
 ## 🎯 Egy zóna rossz mintával vagy beállításokkal nyír
 
 A v1.50.3 előtt a nyírás indítása észrevétlenül törölhette egy zóna tárolt beállításainak egy részét a fűnyírón
@@ -177,16 +173,19 @@ mindennel, amit a zóna ténylegesen használni fog.
    Ilyenkor semmi baj nincs a fűnyíróval vagy a Toolkittel: **a 4G tovább működik**, mert az a felhőn keresztül
    megy ki, nem a saját hálózaton át.
 
-2c. **A GYENGE Wi-Fi-jel más probléma.** Ha a Toolkit azt mondja: *„A Wi-Fi-jel túl gyenge a
-   videóhoz”*, és az érték 5 dBm-mel vagy többel az Ön Wi-Fi-szintje alatt van (**Beállítások →
-   Kamera**; -75 dBm az alapértelmezett -70 mellett), semmilyen routerbeállítás nem segít — a
-   fűnyíró saját Wi-Fi-je ott, ahol áll, túl gyenge egy videofolyamhoz. Vigye közelebb a fűnyírót,
-   tegyen egy hozzáférési pontot / jelerősítőt a gyep közelébe, használjon 4G-t a kamerához — vagy
-   ha a kép ezzel a jellel az Ön kertjében valóban működik, csökkentse a szintet. (A telemetria és a
-   parancsok aprók, és jóval a videó leállása után is túlélik a gyenge kapcsolatot.)
-3. **Kényszerítés.** A **Kamerakapcsolat** vezérlővel (Automatikus / WiFi / 4G) választható. Ha a fűnyíró
-   kizárólag mobilhálózaton fut, állítsa **4G**-re.
-3b. **A „Toolkiten keresztül” a relé** (v1.56.2). Otthonról távol, Home Assistanton vagy Nabu Casán keresztül,
+2c. **A GYENGE WiFi-jel más probléma.** Ha a Toolkit azt írja, hogy *„A WiFi-jel túl gyenge a videóhoz”*
+   **-75 dBm** vagy az alatti értékkel, semmilyen routerbeállítás nem segít – a fűnyíró saját WiFi-je túl gyenge
+   ahhoz, hogy onnan, ahol áll, videófolyamot vigyen. Vigye közelebb a fűnyírót, tegyen egy hozzáférési pontot /
+   jelerősítőt a gyep közelébe, vagy használjon 4G-t a kamerához. (A telemetria és a parancsok aprók, és jóval a
+   videó leállása után is átvészelik a gyenge kapcsolatot.)
+3. **Kikényszerítés.** A **Kamerakapcsolat** vezérlővel (Auto / Wi-Fi / 4G) választhat. Ha a fűnyírója
+   mindig csak mobilhálózaton fut, állítsa **4G**-re. A választás fűnyírónként érvényes, és közös a Távirányító
+   lapon, az Áttekintés kameráján és a rácsban, minden eszközön, amelyről bejelentkezik.
+3b. **Az elutasított kép megmondja, miért.** Ha a Toolkit nem mutat WiFi-képet, az állapot megnevezi az okot —
+   például hogy a fűnyíró még nem jelentette a saját címét, és a felhőbeli bejegyzés hozzá egy másik fűnyíró
+   címe — és magától újrapróbálja, amint a fűnyíró válaszol. Az általános „ugyanaz a hálózat / multicast”
+   tanács csak akkor jelenik meg, ha egyáltalán semmi nem válaszolt.
+3c. **A „Toolkiten keresztül” a relé** (v2.1.8). Otthonról távol, Home Assistanton vagy Nabu Casán keresztül,
    vagy ha a közvetlen kapcsolat nem jött létre, a Toolkit lekéri a kamerát az otthoni hálózaton, és továbbítja
    Önnek. Ha az állapot azt írja, hogy *„A WiFi a Toolkiten keresztül elutasítva: …”*, az utána álló szavak a
    Toolkit saját indoka — például hogy megtelt az adatmeghajtó (a Toolkit megnevezi a szabad helyet). Ha az
@@ -195,13 +194,8 @@ mindennel, amit a zóna ténylegesen használni fog.
    PC a relét WebRTC-n keresztül, a Toolkit számítógépének 8788-as portján játssza le; a *„nem érte el a Toolkit
    számítógépének videoportját”* azt jelenti, hogy azt a portot a Toolkit számítógépének tűzfala blokkolja
    (a Windows telepítő megnyitja; a Docker Desktopnak a compose-fájlbeli `8788`-as leképezések kellenek).
-4. **Magától újracsatlakozik.** *(v1.55)* Az elveszett vagy lefagyott képet minden kapcsolati
-   módban 5 másodpercenként újrapróbálja — a csak Wi-Fi megvárja, hogy a fűnyíró Wi-Fi-jele elérje
-   az Ön Wi-Fi-szintjét, a csak 4G időben újrapróbál (vagy csak az Ön által beállított 4G-szint
-   felett) —, és az állapotsor mutatja az élő értéket és a várt szintet. *(v1.56)* Ezeket a
-   szinteket, és a szabályt, amellyel az Automatikus elhagyja a Wi-Fi-t (elveszett képkockák vagy
-   Wi-Fi-jelszint), Ön állítja be a **Beállítások → Kamera** alatt, fűnyírónként. A legtávolabbi
-   sarokban -85 dBm-nél dolgozó fűnyírónak csak alacsonyabb szint kell.
+4. **Egyszer magától újrapróbálja** 4G-n, majd nyíltan kiírja, hogy nem tudott elindulni, ahelyett hogy a
+   végtelenségig pörögne. A közben megszakadó adás **„a kapcsolat megszakadt”** üzenetet ír.
 5. **macOS-en vagy Linuxon a v1.44.0 előtt a WiFi-kamera egyáltalán nem működött.** Egy szükséges összetevő
    (ffmpeg) nem volt telepítve, ezért minden munkamenetben észrevétlenül **4G-re – mobiladatra** esett vissza.
    A frissítés megoldja – és a v1.50.2-től az ffmpeg egyáltalán nincs használatban: a WiFi-kamera egy jóval
@@ -240,9 +234,17 @@ Két további ellenőrizendő dolog: a hivatkozás létrehozásához **be kell j
 
 Az **Otthonon kívüli hozzáférés** kapcsoló melletti jel néhány másodpercenként az ⌛ Indítás és a ❌ A szolgáltatás nem fut között váltakozik — a mower-xxxx cím mégis megnyílik a telefonján.
 
-A **v1.59.1** előtt a relé Lymow-fiókonként csak egy kulcsot tárolt. Ha két Toolkit volt bejelentkezve ugyanabba a fiókba — egy Home Assistant-bővítmény és egy PC, vagy egy új PC, miközben a régi még futott —, mindegyik körülbelül 30 másodpercenként ledobta a másikat a reléről, és a címe abból a Toolkitből működött tovább, amelyik abban a pillanatban birtokolta. A villogó Toolkit az elutasított volt.
+A **v2.7.0** előtt a relé Lymow-fiókonként csak egy kulcsot tárolt. Ha két Toolkit volt bejelentkezve ugyanabba a
+fiókba — egy Home Assistant-bővítmény és egy PC, vagy egy új PC, miközben a régi még futott —, mindegyik körülbelül
+30 másodpercenként ledobta a másikat a reléről, és a címe abból a Toolkitből működött tovább, amelyik abban a
+pillanatban birtokolta. A villogó Toolkit az elutasított volt.
 
-**Frissítsen v1.59.1-re vagy újabbra.** Most mindkét Toolkit regisztrálva marad, és a jel megmondja, mi történik valójában: „**A relé elutasította a kulcsot — újraregisztrálás**” körülbelül 30 másodpercen belül magától rendbe jön; „**A címet e fiók egy másik Toolkitje használja**” azt jelenti, hogy a másik Toolkit birtokolja a címét (egyszerre csak egy teheti, és ez 30 másodpercenként újra ellenőrzi); „**A relé nem érhető el**” azt jelenti, hogy ez a számítógép most nem éri el a relészervert. Ha csak egy Toolkitet szeretett volna futtatni, jelentkezzen ki abból, amelyet már nem használ — vagy távolítsa el. Minden részlet a **[Távoli hozzáférés és telefon](Remote-Access-and-Phone-hu)** oldalon.
+**Frissítsen v2.7.0-ra vagy újabbra.** Most mindkét Toolkit regisztrálva marad, és a jel megmondja, mi történik
+valójában: „**A relé elutasította a kulcsot — újraregisztrálás**” körülbelül 30 másodpercen belül magától rendbe jön; „**A címet e
+fiók egy másik Toolkitje használja**” azt jelenti, hogy a másik Toolkit birtokolja a címét (egyszerre csak egy teheti,
+és ez 30 másodpercenként újra ellenőrzi); „**A relé nem érhető el**” azt jelenti, hogy ez a számítógép most nem éri el a
+relészervert. Ha csak egy Toolkitet szeretett volna futtatni, jelentkezzen ki abból, amelyet már nem használ — vagy
+távolítsa el. Minden részlet a **[Távoli hozzáférés és telefon](Remote-Access-and-Phone-hu)** oldalon.
 
 ---
 
@@ -320,7 +322,7 @@ ellenőrizze újra, hogy az érték újraindítás után is megvan-e.
 és a rádiókapcsolat is gyenge pont ott. Növelje a **Kihagyás a töltőállomás közelében** értékét – mindkét
 védelemnek van ilyen, legfeljebb 100 m-ig.
 
-**Néhány másodperccel a dokkoló elhagyása után szünetelt „Egypontos” felirattal a képernyőn, a hivatalos alkalmazás pedig Fixet mutatott.** A v1.56.3 előtt a pontosságőr csak a fűnyíró helymeghatározási jelzőjét vette figyelembe, és ez a jelző minden indulás után 5–30 másodpercig Egypontos-t mutat, miközben az RTK-vevő centiméteres pontossággal Fix marad. A v1.56.3-től az ítélet mindkét mérésből születik, ezért frissíts. Ha továbbra is előfordul, nyisd meg az RTK-naplókat: egy sor **Fix min.** 1 és **RTK** 2 értékkel ez a kihagyás, amelyért a vevő kezeskedett; egy sor **Fix** 0 vagy 1 és **RTK** 0 értékkel valódi fixvesztés azon a ponton.
+**Néhány másodperccel a dokkoló elhagyása után szünetelt „Csak GPS” felirattal a képernyőn, a hivatalos alkalmazás pedig Fixet mutatott.** A v2.2.2 előtt a pontosságőr csak a fűnyíró helymeghatározási jelzőjét vette figyelembe, és ez a jelző minden indulás után 5–30 másodpercig Csak GPS-t mutat, miközben az RTK-vevő centiméteres pontossággal Fix marad. A v2.2.2-től az ítélet mindkét mérésből születik, ezért frissíts. Ha továbbra is előfordul, nyisd meg az RTK-naplókat: egy sor **Fix min.** 1 és **RTK** 2 értékkel ez a kihagyás, amelyért a vevő kezeskedett; egy sor **Fix** 0 vagy 1 és **RTK** 0 értékkel valódi fixvesztés azon a ponton.
 
 **Laza határt állítottam be, és mégis szünetel.** A v1.39 előtti verziókban egy nagyon rossz mérés miatt a
 Toolkit az ingatlan nagy részét egyszerre vette figyelembe, és a bárhol talált legszigorúbb határt alkalmazta,
@@ -330,10 +332,14 @@ hogy semmi, ami *átfedi* azt a pontot, nem szigorúbb-e – mindig a legszigor�
 **Sosem szünetel.** Győződjön meg róla, hogy a védelem főkapcsolója be van kapcsolva a ⚙️ ablakban, és hogy a
 Toolkit ténylegesen fut – a védelmek csak addig működnek, amíg fut.
 
+**Véletlenszerű szünetek, mindkét RTK-őr kikapcsolva, semmi a hivatalos appból, a Folytatás mindig működik.** Ez az ellenállás-szabály volt. A fűnyíró „elakadt – szabadul” állapotot jelent, valahányszor tolat és fordul, hogy elkerüljön valamit, és a v2.2.3 előtti minden verzió abban a pillanatban szüneteltette, amint ez az állapot megjelent — megszakítva egy manővert, amelyet a fűnyíró magától befejezett volna —, és kikapcsolt automatikus folytatás mellett ezután hibakód nélkül állt szüneteltetve (tehát app-értesítés nélkül). A rossz RTK-jú helyek rontanak a helyzeten: ott a fűnyíró többet tér el és csúszik. A v2.2.3-tól a szabály először **30 másodpercet** ad a fűnyírónak, hogy magától kiszabaduljon, ahogy a hivatalos app is teszi. Frissítsen, majd nyissa meg az eseménynaplót: minden **Nyírás szüneteltetve** sor most megmondja, **ki szüneteltette** — a Toolkit (és melyik szabály, őr vagy gomb), vagy „nem a Toolkit utasította”, ami azt jelenti, hogy a fűnyíró magától állt meg, vagy egy másik alkalmazás tette. Minden váratlan szünetnél ez a sor az első, amit el kell olvasni.
+
 ## 🎮 A távirányítás befejezte a nyírásomat
 
 A v1.41-ben javítva. A kézi vezérlés elhagyása korábban megszakította a nyírást, és eldobta az előrehaladását.
 Most ehelyett **szünetelteti** a nyírást, így a **Folytatás** megnyomásával folytatódik.
+
+A v2.2.3-tól ez a szünet csak akkor történik meg, ha a fűnyíró valóban távirányítás alatt volt. A Home Assistant leállítás, dokkolás és megszakítás műveletei a biztonság kedvéért szintén kiléptetik a fűnyírót a távirányítási módból, és a v2.2.3 előtt ez a lépés szüneteltetett egy egyszerűen csak nyíró fűnyírót. Az eseménynapló vagy azt írja: **Távirányítás elhagyva — nyírás szüneteltetve**, vagy azt: **Távirányítás elhagyva — a nyírás nem lett szüneteltetve**.
 
 ## 🔒 „Update check failed — certificate verify failed”
 
@@ -376,8 +382,6 @@ Ha a fájl nem olvasható, a Toolkit ezt kiírja, ahelyett hogy csendben figyelm
   ahelyett hogy sikert jelentene.
 
 ---
-
-Minden beállítás magában a Toolkitben tárolódik, így minden böngészőbe és telefonra követi Önt: a térkép megjelenése (műhold, utcatérkép, képforrás), a rétegek, a távirányítás haladási sebessége, joystick-mérete és megjegyzett vágási magassága, a kamera keep-alive funkciója és rögzített kezelőszervei, a naptárnézet, a megnyitott Beállítások-szakasz, a nyírási sorrend és a többmenetes nyírás menetei. Az a böngésző, amely a v1.54.2 előtt állította be a térkép megjelenését, a következő megnyitáskor átadja ezeket a választásokat a Toolkitnek.
 
 ## 🪟 A Windows Defender megjelölte a telepítőt
 

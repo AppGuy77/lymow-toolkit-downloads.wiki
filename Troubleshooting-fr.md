@@ -94,12 +94,12 @@ Neuf fois sur dix, c'est la **mauvaise région**. Utilisez **Se déconnecter** d
 en choisissant **US**, **Europe**, **Sydney** ou **Hong Kong** — selon la région dans laquelle votre compte Lymow
 a été créé.
 
-**Se connecter avec Google ou avec Apple n'aboutit pas.**
+**Se connecter avec Google ou Apple n'aboutit pas.**
 - Vous consultez depuis un **téléphone ou un autre ordinateur** ? Le navigateur de connexion s'exécute sur l'**ordinateur
   du Toolkit**, donc le gestionnaire de mots de passe de votre téléphone ne peut pas remplir le formulaire — saisissez le mot de passe une fois.
 - **Apple depuis un téléphone ou un autre ordinateur :** utilisez l'e-mail et le mot de passe de votre compte
-  Apple ainsi que le code à 6 chiffres. L'option **Se connecter avec l'iPhone** d'Apple n'est proposée que
-  lorsque vous vous connectez sur l'ordinateur du Toolkit lui-même.
+  Apple ainsi que le code à 6 chiffres. L'option **Se connecter avec iPhone** d'Apple n'est proposée que lorsque
+  vous vous connectez sur l'ordinateur du Toolkit lui-même.
 - Que la fenêtre de connexion **se ferme toute seule** est normal. Revenez à l'onglet du Toolkit ; vous êtes
   généralement déjà connecté.
 - Sur un **serveur Linux sans écran**, la connexion utilise un Chromium installé sur la machine. S'il n'a pas pu être installé,
@@ -132,10 +132,6 @@ L'en-tête distingue aussi **« reconnexion… »** d'une connexion en veille en
 faire la différence entre un vrai problème et une simple accalmie.
 
 ---
-
-## 🔴 L'en-tête indique « aucune tondeuse sélectionnée », « connexion impossible » ou « reconnexion impossible après le redémarrage »
-
-L'en-tête nomme l'état réel au lieu du seul mot « hors ligne ». **« aucune tondeuse sélectionnée — choisissez-en une ci-dessus »** signifie que rien n'est encore sélectionné sur ce Toolkit : choisissez une tondeuse dans la liste. **« connexion… »** signifie que votre choix est en cours de connexion. **« connexion impossible : … »** et **« reconnexion impossible après le redémarrage : … »** portent la raison que le Toolkit a reçue du cloud — une session expirée, pas d'internet, ou une autre application qui détient la connexion du compte — et la même raison figure dans le journal du Toolkit. Un navigateur qui ne s'est jamais ouvert sur votre Toolkit (un téléphone, le lien à distance, un second ordinateur) s'ouvre sur la même tondeuse que tous les autres navigateurs, vous ne devriez donc pas avoir à en choisir une là.
 
 ## 🎯 Une zone est tondue avec le mauvais motif ou les mauvais réglages
 
@@ -178,17 +174,19 @@ la tondeuse » avec tout ce que la zone utilisera réellement.
    Quand cela se produit, rien ne cloche sur votre tondeuse ni sur le Toolkit : **la 4G continue de fonctionner** parce
    qu'elle passe par le cloud au lieu de traverser votre propre réseau.
 
-2c. **Un signal Wi-Fi FAIBLE est un autre problème.** Si le Toolkit dit *« Signal Wi-Fi trop faible
-   pour la vidéo »* avec une mesure inférieure de 5 dBm ou plus à votre niveau Wi-Fi (**Réglages →
-   Caméra** ; -75 dBm avec le -70 par défaut), aucun réglage du routeur n'y changera rien — le Wi-Fi
-   de la tondeuse est trop faible, là où elle se trouve, pour porter un flux vidéo. Rapprochez la
-   tondeuse, ajoutez un point d'accès / répéteur près de la pelouse, utilisez la 4G pour la caméra —
-   ou, si l'image fonctionne réellement à ce signal dans votre jardin, baissez le niveau. (La
-   télémétrie et les commandes sont minuscules et survivent à une liaison faible bien après l'arrêt
-   de la vidéo.)
+2c. **Un signal Wi-Fi FAIBLE est un problème différent.** Si le Toolkit affiche *« Signal WiFi trop faible pour la
+   vidéo »* avec une mesure inférieure ou égale à **-75 dBm**, aucun réglage du routeur n'y changera rien — le Wi-Fi de la
+   tondeuse elle-même est trop faible pour transporter un flux vidéo depuis l'endroit où elle se trouve. Rapprochez la tondeuse, ajoutez
+   un point d'accès / répéteur près de la pelouse, ou utilisez la 4G pour la caméra. (La télémétrie et les commandes sont
+   minuscules et survivent à une liaison faible bien après l'arrêt de la vidéo.)
 3. **Forcer le choix.** Le contrôle **Liaison caméra** (Auto / Wi-Fi / 4G) vous laisse choisir. Si votre
-   tondeuse ne fonctionne jamais qu'en cellulaire, réglez sur **4G**.
-3b. **« Via Toolkit », c'est le relais** (v1.56.2). Hors de chez vous, à travers Home Assistant ou Nabu Casa, ou quand la
+   tondeuse ne fonctionne jamais qu'en cellulaire, réglez sur **4G**. Le choix est par tondeuse et partagé par
+   l'onglet Télécommande, la caméra de l'Aperçu et la grille, sur chaque appareil depuis lequel vous vous connectez.
+3b. **Une image refusée dit pourquoi.** Quand le Toolkit refuse d'afficher une image WiFi, l'état en donne la
+   raison — par exemple que la tondeuse n'a pas encore signalé sa propre adresse et que l'enregistrement cloud pour
+   elle est l'adresse d'une autre tondeuse — et il réessaie tout seul dès que la tondeuse répond. Le conseil
+   générique « même réseau / multicast » n'apparaît que lorsque rien n'a répondu du tout.
+3c. **« Via Toolkit », c'est le relais** (v2.1.8). Hors de chez vous, à travers Home Assistant ou Nabu Casa, ou quand la
    liaison directe ne s'est pas établie, le Toolkit récupère la caméra sur votre réseau domestique et vous la retransmet.
    Si l'état affiche *« WiFi via le Toolkit refusé : … »*, les mots qui suivent sont la raison donnée par le Toolkit — par
    exemple un disque de données plein (le Toolkit indique son espace libre). Un iPhone qui affiche **« Appuyez pour
@@ -197,13 +195,8 @@ la tondeuse » avec tout ce que la zone utilisera réellement.
    du Toolkit ; *« n'a pas pu joindre le port vidéo de l'ordinateur du Toolkit »* signifie que ce port est bloqué par le
    pare-feu de l'ordinateur du Toolkit (l'installateur Windows l'ouvre ; Docker Desktop a besoin des correspondances
    `8788` du fichier compose).
-4. **Elle se reconnecte toute seule.** *(v1.55)* Une image perdue ou figée est réessayée toutes les
-   5 secondes dans chaque mode de lien — Wi-Fi seul attend que le signal Wi-Fi de la tondeuse atteigne
-   votre niveau Wi-Fi, 4G seule réessaie à l'heure (ou seulement au-dessus d'un niveau 4G que vous
-   avez réglé) — et la ligne d'état affiche la mesure en direct et le niveau attendu. *(v1.56)* Ces
-   niveaux, et la règle qu'Auto applique pour quitter le Wi-Fi (images perdues ou niveau de signal
-   Wi-Fi), se règlent dans **Réglages → Caméra**, par tondeuse. Une tondeuse qui travaille à -85 dBm
-   dans le coin le plus éloigné a juste besoin d'un niveau plus bas.
+4. **Il réessaie une fois de lui-même** en 4G, puis dit clairement qu'il n'a pas pu démarrer plutôt que de
+   tourner indéfiniment. Un flux qui se coupe en cours de diffusion affiche **« connexion perdue »**.
 5. **Sur macOS ou Linux, avant la v1.44.0, la caméra Wi-Fi n'a jamais fonctionné du tout.** Un composant dont elle
    a besoin (ffmpeg) n'était pas installé, elle basculait donc en silence sur la **4G — données cellulaires**, à chaque
    session. La mise à jour corrige cela — et à partir de la v1.50.2, ffmpeg n'est plus utilisé du tout : la caméra Wi-Fi s'appuie sur
@@ -243,9 +236,17 @@ créé, et l'interrupteur **Accès à distance** (à côté du bouton QR) doit �
 
 Le repère à côté de l'interrupteur **Accès à distance** alterne toutes les quelques secondes entre ⌛ Démarrage et ❌ Service arrêté — et pourtant l'adresse mower-xxxx s'ouvre toujours sur votre téléphone.
 
-Avant la **v1.59.1**, le relais ne gardait qu'une clé par compte Lymow. Avec deux toolkits connectés au même compte — un add-on Home Assistant et un PC, ou un nouveau PC pendant que l'ancien tourne encore — chacun éjectait l'autre du relais environ toutes les 30 secondes, et votre adresse continuait de fonctionner depuis celui qui la détenait à cet instant. Le toolkit qui clignotait était celui qui se faisait refuser.
+Avant la **v2.7.0**, le relais ne gardait qu'une clé par compte Lymow. Avec deux toolkits connectés au même
+compte — un add-on Home Assistant et un PC, ou un nouveau PC pendant que l'ancien tourne encore — chacun éjectait
+l'autre du relais environ toutes les 30 secondes, et votre adresse continuait de fonctionner depuis celui qui la détenait à cet
+instant. Le toolkit qui clignotait était celui qui se faisait refuser.
 
-**Mettez à jour vers la v1.59.1 ou plus récente.** Les deux toolkits restent désormais enregistrés, et le repère dit ce qui se passe réellement : **Clé refusée par le relais — nouvel enregistrement** se répare seul en 30 secondes environ ; **Adresse utilisée par un autre Toolkit de ce compte** signifie que l'autre toolkit détient votre adresse (un seul peut l'avoir à la fois, et celui-ci réessaie toutes les 30 secondes) ; **Relais injoignable** signifie que cet ordinateur ne parvient pas à joindre le serveur relais pour l'instant. Si vous ne vouliez faire tourner qu'un seul toolkit, déconnectez — ou désinstallez — celui que vous n'utilisez plus. Tous les détails dans **[Accès à distance et téléphone](Remote-Access-and-Phone-fr)**.
+**Mettez à jour vers la v2.7.0 ou plus récente.** Les deux toolkits restent désormais enregistrés, et le repère dit ce qui se passe
+réellement : **Clé refusée par le relais — nouvel enregistrement** se répare seul en 30 secondes environ ; **Adresse utilisée par un
+autre Toolkit de ce compte** signifie que l'autre toolkit détient votre adresse (un seul peut l'avoir à la fois, et celui-ci
+réessaie toutes les 30 secondes) ; **Relais injoignable** signifie que cet ordinateur ne parvient pas à joindre le serveur
+relais pour l'instant. Si vous ne vouliez faire tourner qu'un seul toolkit, déconnectez — ou désinstallez — celui que vous
+n'utilisez plus. Tous les détails dans **[Accès à distance et téléphone](Remote-Access-and-Phone-fr)**.
 
 ---
 
@@ -325,7 +326,7 @@ après un redémarrage.
 position satellite et la liaison radio sont toutes deux mauvaises à cet endroit précis. Augmentez **Ignorer près de la station** — les deux protections en
 ont un, jusqu'à 100 m.
 
-**La tondeuse s'est mise en pause quelques secondes après avoir quitté la station avec « Point simple » à l'écran, et l'application officielle disait Fixe.** Avant la v1.56.3, la protection de précision ne jugeait que l'indicateur de positionnement de la tondeuse, et cet indicateur affiche Point simple pendant 5 à 30 secondes après chaque départ alors que le récepteur RTK reste Fixe avec une précision centimétrique. Depuis la v1.56.3, le verdict vient des deux lectures : mettez à jour. Si cela se reproduit, ouvrez les journaux RTK : une ligne avec **Qual. pos.** 1 et **RTK** 2 est ce creux, garanti par le récepteur ; une ligne avec **Position** 0 ou 1 et **RTK** 0 est une vraie perte de position à cet endroit.
+**La tondeuse s'est mise en pause quelques secondes après avoir quitté la station avec « GPS seul » à l'écran, et l'application officielle disait Fixe.** Avant la v2.2.2, la protection de précision ne jugeait que l'indicateur de positionnement de la tondeuse, et cet indicateur affiche GPS seul pendant 5 à 30 secondes après chaque départ alors que le récepteur RTK reste Fixe avec une précision centimétrique. Depuis la v2.2.2, le verdict vient des deux lectures : mettez à jour. Si cela se reproduit, ouvrez les journaux RTK : une ligne avec **Qual. pos.** 1 et **RTK** 2 est ce creux, garanti par le récepteur ; une ligne avec **Position** 0 ou 1 et **RTK** 0 est une vraie perte de position à cet endroit.
 
 **J'ai réglé une limite souple et elle se met quand même en pause.** Sur les versions antérieures à la v1.39, une très mauvaise mesure faisait
 que le Toolkit pesait la majeure partie du terrain d'un coup et appliquait la limite la plus stricte trouvée n'importe où, si bien qu'une
@@ -335,10 +336,14 @@ cet endroit n'a un réglage plus strict — le plus strict l'emporte toujours.
 **Elle ne se met jamais en pause.** Vérifiez que l'interrupteur principal de la protection est activé dans la fenêtre ⚙️, et que le Toolkit
 est bien en cours d'exécution — les protections ne fonctionnent que pendant qu'il tourne.
 
+**Pauses aléatoires, les deux gardes RTK désactivées, rien de l'application officielle, Reprendre fonctionne toujours.** C'était la règle de résistance. La tondeuse signale « bloquée – se dégage » chaque fois qu'elle recule et tourne pour passer un obstacle, et toutes les versions antérieures à v2.2.3 la mettaient en pause dès que cet état apparaissait — interrompant une manœuvre que la tondeuse aurait terminée seule — et, avec la reprise automatique désactivée, elle restait ensuite en pause sans code de défaut (donc sans notification de l'application). Les zones à mauvais RTK aggravent les choses : la tondeuse y dévie et patine davantage. Depuis v2.2.3 la règle laisse d'abord à la tondeuse **30 secondes** pour se dégager seule, comme le fait l'application officielle. Mettez à jour, puis ouvrez le journal des événements : chaque ligne **Tonte en pause** dit désormais **qui l'a mise en pause** — le Toolkit (et quelle règle, garde ou bouton), ou « non commandé par le Toolkit », ce qui signifie que la tondeuse s'est arrêtée elle-même ou qu'une autre application l'a fait. Cette ligne est la première chose à lire pour toute pause inattendue.
+
 ## 🎮 La télécommande a mis fin à ma tonte
 
 Corrigé en v1.41. Quitter le contrôle manuel annulait auparavant la tonte et en perdait la progression. Il la
 **met maintenant en pause** à la place, vous appuyez donc sur **Reprendre** et elle continue.
+
+Depuis v2.2.3 cette pause ne se produit que si la tondeuse était réellement sous télécommande. Les actions stop, retour à la station et annulation de Home Assistant font aussi sortir la tondeuse du mode télécommande par sécurité, et avant v2.2.3 cette étape mettait en pause une tondeuse qui tondait simplement. Le journal des événements indique soit **Télécommande quittée — tonte en pause**, soit **Télécommande quittée — la tonte n'a pas été mise en pause**.
 
 ## 🔒 « Update check failed — certificate verify failed »
 
@@ -380,8 +385,6 @@ Si le fichier ne peut pas être lu, le Toolkit le dit au lieu de l'ignorer en si
   au lieu de prétendre avoir réussi.
 
 ---
-
-Tout ce que vous réglez est enregistré dans le Toolkit lui-même et vous suit donc dans chaque navigateur et sur chaque téléphone : l'apparence de la carte (satellite, plan des rues, source d'imagerie), les superpositions, la vitesse de conduite, la taille du joystick et la hauteur de coupe mémorisée de la télécommande, le maintien actif et les commandes épinglées de la caméra, la vue du calendrier, la section Réglages ouverte, l'ordre de tonte et les passes multi-passes. Un navigateur qui avait réglé l'apparence de la carte avant la v1.54.2 transmet ces choix au Toolkit à sa prochaine ouverture.
 
 ## 🪟 Windows Defender a signalé l'installateur
 

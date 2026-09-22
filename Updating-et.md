@@ -12,6 +12,14 @@ ajakavasid uuesti looma.
 
 Iga versiooni muudatused leiad lehelt **[Väljalasete ajalugu](Release-History)**.
 
+## Tuled v2 Beetalt
+
+v2.7.0 on beetakanali viimane ehitus; kanal suletakse kaks nädalat pärast selle väljalaset. Windowsi, Linuxi või
+macOS-i paigaldus, mis võttis v2.7.0 uuenduse vastu, järgib sellest hetkest ametlikke väljalaskeid ise — midagi pole
+vaja teha. Home Assistanti lisandmoodul ja Docker ei saa ise ümber lülituda: päise all püsib rida „Koli ametlikku
+hoidlasse“, kuni paigaldus töötab ametlikust hoidlast või tõmmisest. Need kaks sammu leiad lehelt [Beeta](Beta-et).
+Sinu andmed säilivad mõlemal juhul.
+
 ## Uuenduse teade
 
 Kui uus versioon on saadaval, ilmub päises **📖** kõrvale vilkuv **⚠️**.

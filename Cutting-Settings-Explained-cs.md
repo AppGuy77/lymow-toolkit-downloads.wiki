@@ -195,23 +195,26 @@ jeden průjezd a zadokuje. Váš běžný vzor se po skončení běhu obnoví.
 sekání a **Každý průjezd sekat pod jiným úhlem** rozvějíří průjezdy *z* vašeho úhlu (ne z 0°). Toto
 políčko je nedostupné jen tehdy, když není z čeho otáčet — Optimalizovaný úhel bez křížového průjezdu.
 
-## ⟳ Upravit posun úhlu sekání 🧰
+## 🔄 Upravovat posun úhlu sekání — nikdy neklaďte stejné pruhy dvakrát 🧰
 
-Hned vedle **Vícenásobného sekání** je **Upravit posun úhlu sekání**. Zapněte to, vyberte o kolik stupňů, a
-sekačka po **každém dokončeném sekání** otočí svůj úhel sekání o tuto hodnotu — takže nikdy nevytvoří stejné pruhy
-dvakrát stejně. Časem to výsledek sjednotí a pomáhá zabránit vzniku kolejí od kol.
+Vedle **Vícenásobného sekání** na kartě Mapa je **Upravovat posun úhlu sekání**. Zapněte ho a sekačka
+**po každém dokončeném sekání trochu posune úhel sekání**, takže nikdy neseče dvakrát po sobě stejným
+směrem — výsledek se vyrovná a vyjeté koleje jsou méně pravděpodobné.
 
-- **První** sekání zóny sekne v jejím normálním úhlu — jejím pevném úhlu, nebo u zóny **Optimalizovaný**
-  ve směru, který Toolkit vypočítá, že by sekačka zvolila.
-- Každé další sekání se otočí o tolik stupňů dál a při 180° se vrátí zpět na začátek.
-- **Každá zóna se otáčí od svého vlastního úhlu.** Zóny nastavené na **Šachovnici** nebo **Adaptivní cikcak** zůstávají
-  beze změny — tyto vzory si volí vlastní směr a nemohou přijmout pevný úhel, takže zaškrtávací políčko zešedne
-  a vysvětlí proč, když je jedna z těchto zón (nebo váš globální vzor) vybraná.
-- **Změňte úhel sekání zóny nebo globální úhel** a další sekání začne znovu od nového nastavení.
-- **Resetovat** vrátí každou zónu na její výchozí úhel.
+Funguje **pro každou zónu, přesně jako každé jiné nastavení sekání**: **vyberte zóny** na mapě,
+chcete-li ho nastavit jen pro tyto zóny, nebo **nevybírejte nic** a nastavte **výchozí hodnotu pro
+všechny ostatní zóny**. Zóna, kterou jste si přizpůsobili, má vždy přednost před výchozím nastavením.
 
-Protokol událostí uvádí přesný úhel u každého sekání (např. *Posun úhlu sekání → Front Yard: 168° při tomto sekání*), takže můžete
-sledovat, jak se mění. Běží **místo** dohánějícího vícenásobného sekání, ne vedle něj.
+- **Otočit každé sekání o** — o kolik stupňů se každé sekání posune (**1–179°**). Úhel se při 180° překlápí.
+- Zóna nastavená na **Optimalizovaný** se otáčí od směru, který by sekačka zvolila, takže se mění
+  i zóny s automatickým úhlem.
+- Zóny se vzorem **Šachovnice** a **Adaptivní cikcak** zůstávají beze změny — tyto vzory si volí
+  směr samy.
+- **Vynulovat otáčení** vrátí každou dotčenou zónu na její původní úhel; otáčení pak pokračuje odtud.
+
+Spouští se **místo** dohánějícího vícenásobného sekání, ne souběžně s ním.
+**[Plánovač](Calendar-and-Scheduling-cs)** má stejnou myšlenku pro opakovaná sekání: **Otáčet úhel sekání
+každý běh** teď umožňuje zvolit otočení pro každý běh (1–179°) místo pevných 30°.
 
 ## Praktické recepty
 
@@ -220,9 +223,9 @@ Vícenásobné sekání, 3 průjezdy, výšky klesající po krocích (např. vy
 výška), zaškrtněte *Každý průjezd sekat pod jiným úhlem*, Obvod = *Pouze poslední průjezd*.
 
 **„Chci pruhy, které do trávníku nevyšlapou vzor.“**
-Zapněte **⟳ Upravit posun úhlu sekání** (na mapě, vedle Vícenásobného sekání) a vyberte, o kolik stupňů otáčet
-úhel sekání po každém sekání — sekačka nikdy nevytvoří stejné pruhy dvakrát. U naplánovaných sekání zapněte
-**Otáčet úhel sekání při každém běhu** v **[plánovači](Calendar-and-Scheduling-cs)** a nastavte hodnotu.
+Na kartě Mapa zapněte **Upravovat posun úhlu sekání** a zvolte, o kolik stupňů posunout každé sekání;
+nebo pro naplánovaná sekání použijte v **[plánovači](Calendar-and-Scheduling-cs)** volbu **Otáčet úhel
+sekání každý běh** s otočením, které chcete.
 
 **„Jedna zóna je hrubá a jedna je chlouba.“**
 Vyberte hrubou zónu → nastavte vyšší výšku sekání, nože Power, širší rozestup → Uložit. Nevybírejte

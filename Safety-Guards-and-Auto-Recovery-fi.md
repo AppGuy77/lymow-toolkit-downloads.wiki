@@ -20,21 +20,16 @@ selkokielellä, ja jokaisen osan voi kytkeä päälle tai pois erikseen.
 
 ---
 
-## Jokainen turvajärjestelmä seisoo omalla kytkimellään
+## Jokaisella vialla on oma uudelleenkäynnistysasetuksensa
 
-*(v1.55)* Riippumattomia järjestelmiä on kolme, eikä yhden sammuttaminen koskaan poista toista käytöstä:
+*(v1.46)* Kohdassa **Asetukset → Varoitukset ja virheet** leikkurin ilmoittamat virheet ja varoitukset on
+ryhmitelty sen koneen osan mukaan, mistä ne tulevat — **Terä ja leikkuu, Veto ja pyörät, Jumissa /
+luisto / esteet, Latausasema / lataus / akku, Navigointi ja reitti, Anturit ja kamera, Sisäiset**.
+Avaa luokka nähdäksesi, mitä kukin vika tarkoittaa, ja valitse kaksi asiaa: käynnistääkö toolkit
+leikkuun uudelleen sen takia, ja **kuinka monta kertaa**.
 
-| Järjestelmä | Missä | Mitä se tekee |
-|---|---|---|
-| **Turvallisuuden automaattitauko** | Asetukset → Varoitukset & virheet | Pysäyttää robotin, kun vika tai vastus ilmenee sen vielä ajaessa |
-| **Kuittaa viat ja jatka automaattisesti** | Asetukset → Varoitukset & virheet | Kuittaa virheen, odottaa, jatkaa, varmistaa, enintään **Yritykset** kertaa |
-| **RTK-tarkkuusvartija** ja **RTK-yhteysvartija** | Kartta-välilehti | Keskeyttävät, kun kiinnitys tai radioyhteys heikkenee, ja jatkavat, kun se palautuu |
-
-Asetus, joka tarvitsee toisen kytkimen, on **harmaana, kunnes se kytkin on päällä, samalla näytöllä**, ja muuten Toolkit kieltäytyy kytkemästä sitä päälle. Ennen versiota v1.55 Varoitukset & virheet -pääkytkin poisti hiljaa kaikki muut käytöstä ollessaan pois.
-
-## Jokainen vika käynnistetään uudelleen, ellet sulje sitä pois
-
-*(v1.55)* Kohdassa **Asetukset → Varoitukset & virheet** yksi kytkin (**Kuittaa viat ja jatka automaattisesti**), yksi **Yritykset**-luku (1–100 – ”ikuisesti” ei ole) ja yksi **Odota ennen uudelleenkäynnistystä** kattavat jokaisen vian. Vikalista näyttää **jokaisen koodin, jonka robotti voi ilmoittaa**, ryhmiteltynä koneen osan mukaan – **Terä & leikkuu, Veto & pyörät, Jumi / luisto / esteet, Latausasema / lataus / akku, Navigointi & reitti, RTK & paikannus, Anturit & kamera, Sisäinen, Muut** – ja jokainen käynnistetään uudelleen, ellet kytke sitä siellä pois. Rivillä voi olla oma yritysmäärä yleisen sijaan, joten puskurin tönäisy voi yrittää tusinan kertaa, kun rikkinäinen kamera saa yhden.
+Se tarkoittaa, että puskurin kolahdus voi yrittää tusinan kertaa, kun taas kuollut kamera ei yritä uudelleen lainkaan. Ennen
+versiota v1.46 yksi kytkin ja yksi ”uudelleenyritysten enimmäismäärä” -kenttä kattoi kaikki viat kerralla.
 
 **Pois kytkettyä vikaa ei ohiteta.** Leikkuri pysähtyy silti, sinua hälytetään silti, ja se menee
 silti Tapahtumalokiin. Toolkit ei vain käynnistä sitä uudelleen puolestasi — mikä on tarkalleen niin kuin
@@ -42,11 +37,19 @@ leikkuri käyttäytyy ilman asennettua toolkitia.
 
 ### Oletuksena päällä
 
-*(v1.55)* **Kaikki**, paitsi pysähdys, joka ei ilmoita mitään vikakoodia (”Pysähtynyt, vikakoodia ei ilmoitettu” kohdassa Sisäinen), joka alkaa poissuljettuna, koska katsottavaa ei ole. Jos olit määrittänyt yksittäisiä vikoja ennen versiota v1.55, yritysmääräsi siirtyivät rivikohtaisina ohituksina.
+Ne juuttumiset ja takertumiset, joissa uudelleenkäynnistys paikan päällä oikeasti toimii: **Leikkuri jumissa (#21, #66), Terä
+jumissa (#45), Puskuri jumissa (#44), Luisto (#19, #84), Luisto käytävällä (#83), Este
+käytävällä (#74, #75), Este reunalla (#76, #77), Robotti irrottautuu (W#24), Pyörän luisto (W#30), Terä
+juuttunut (W#32), Terän ylivirta (W#12)** sekä leikkurin oma ”jumissa — irrottautuu” -tila.
+
+Kaikki muu on **pois**, kunnes kytket sen päälle.
 
 ### Viat, jotka vaativat aina sinut
 
-**Nostettu, nosto estetty, vaarallinen pudotus, liiallinen kallistus, rajojen ulkopuolella sekä kaksi terän turvavaroitusta.** Kun jokin näistä on aktiivinen, Toolkit ei lähetä robotille **mitään** – se ei kuittaa virhettä, ei käynnistä robottia uudelleen eikä edes keskeytä sitä. Laiteohjelmisto pysähtyi syystä, ja nostetun robotin uudelleenkäynnistys tarkoittaa pyöriviä teriä siellä, missä on käsiä. Ne on listattu ryhmässä **Turvallisuuskriittiset**, lukittuina, jotta näet tarkalleen, mitkä viat kuuluvat sinulle.
+**Nostettu, nosto estetty, vaarallinen pudotus, liiallinen kallistuma ja alueen ulkopuolella.** Kun jokin näistä on aktiivinen,
+toolkit lähettää leikkurille **ei mitään** — se ei kuittaa virhettä eikä käynnistä sitä uudelleen.
+Laiteohjelmisto pysähtyi syystä, ja nostetun leikkurin uudelleenkäynnistys tarkoittaa pyöriviä teriä siellä, missä käsiä
+on. Niitä ei ole lueteltu luokissa, koska mitään ei ole määritettävänä.
 
 ### Miten uudelleenkäynnistys toimii
 
@@ -82,7 +85,7 @@ ja nyt ne odottavat sinua, ellet kytke niitä päälle.
 
 ### RTK-vikojen palautuminen
 
-*(v1.55)* Laiteohjelmiston omat RTK- ja paikannus**virheet** ovat rivejä vikalistan kohdassa **RTK & paikannus**, ja ne käynnistetään uudelleen, ellei niitä ole suljettu pois, kuten kaikki muutkin. Niiden erityisyys ei ole muuttunut: huono kiinnitys on tila, ei tapahtuma, joten Toolkit odottaa ennen jokaista yritystä, että kiinnitys palaa ja **pysyy**, eikä pidätetty yritys maksa mitään. Se on eri asia kuin alla olevat tarkkuus- ja yhteysvartijat – ne seuraavat mitattua laatua ja keskeyttävät, kunnes se **palautuu**, laskematta mitään.
+Laiteohjelmiston omat RTK- ja paikannus-**virheet** ovat nyt tavallisia rivejä vikaluettelossa kohdassa **RTK & paikannus**, ja ne käynnistetään uudelleen, ellet sulje niitä pois — Kartta-välilehdellä ei ole enää erillistä kytkintä. Se, mikä niissä on erityistä, ei muutu: huono fix on **tila, ei tapahtuma**, joten sen kuittaaminen fixin ollessa yhä huono vain nostaa sen uudelleen. Siksi Toolkit odottaa, että fix palaa ja **pysyy**, ennen jokaista yritystä, eikä pidätetty yritys maksa mitään. Se on eri asia kuin alla olevat tarkkuus- ja linkkivahdit — ne tarkkailevat mitattua laatua ja odottavat sen **palautumista** laskematta.
 
 ## 🛟 Nosta leikkuuyksikkö irrottautumiseen
 
@@ -127,22 +130,25 @@ tapasi kuitata heti riippumatta siitä, mitä olit sinne asettanut, mikä sai as
 
 ## Jumissa / vastus (”Irrottautuu”)
 
-Keskeyttää leikkurin, kun se kamppailee vapauttaakseen itsensä, sen sijaan että antaisi sen jauhaa paikallaan.
+”Jumissa – irrottautuu” on leikkurin **oma liike**: se on osunut johonkin, peruuttaa, kääntyy ja yrittää uudelleen — yleensä irti muutamassa sekunnissa. **Pysäytä leikkuri, kun se kohtaa vastusta** antaa sille ensin **30 sekuntia** irrottautua itse, kuten virallinen sovellus tekee, ja keskeyttää sen vain, jos se on sen jälkeen yhä jumissa. Jokainen versio ennen v2.2.3:a keskeytti sen heti, kun tila ilmestyi. Terän tukoskoodi (jumiutunut terä) käsitellään edelleen heti. Uudelleenkäynnistyksen päättää rivi ”Leikkuri jumissa – yrittää päästä irti” kohdassa Jumissa, luisto & esteet.
 
-*(v1.56.4)* **”Escaping” on leikkurin oma liike**, joten Toolkit ei enää keskeytä sitä heti sen alkaessa. Kun leikkuri törmää johonkin ja peruuttaa irrottautuakseen, sillä on **30 sekuntia** aikaa päästä irti omin voimin ennen kuin vastussääntö keskeyttää sen — samoin kuin virallinen sovellus tekee. Leikkuri, joka on sen jälkeen yhä jumissa, tai joka ilmoittaa todellisen jumi- tai tukoskoodin, keskeytetään heti kuten ennenkin. Tämä oli syynä ”satunnaisiin taukoihin, joita en osaa selittää”, useimmiten siellä missä RTK-signaali on heikko ja leikkuri poikkeaa ja luistaa enemmän: tuon liikkeen keskeyttäminen heti sen alkaessa saattoi jättää leikkurin paikalleen ilman näkyvää vikaa ja ilman Lymow-sovelluksen ilmoitusta. Tapahtumaloki kirjaa jokaisen liikkeen — ”irrottautuu”, sitten joko leikkuri pääsee irti tai tauko — ja nimeää jokaiselle Toolkitin lähettämälle tauolle, mikä keskeytti leikkurin (tauko ilman Toolkitin syytä nimetään viralliseksi sovellukseksi, Home Assistantiksi tai toiseksi Toolkitiksi samalla tilillä). Kauko-ohjauksesta poistuminen ei enää keskeytä leikkuuta, joka ei koskaan ollut kauko-ohjauksessa.
+Tapahtumaloki kirjaa hetken, jolloin se alkaa: **Leikkuri kohtasi vastusta — sen annetaan irrottautua itse**. Jos näet sen useita kertoja päivässä samassa paikassa, siinä paikassa on este tai reuna, johon leikkuri takertuu yhä uudelleen.
 
 ## 🛰 RTK-tarkkuusvahti
 
 Keskeyttää leikkuun, kun **sijainnin laatu heikkenee** — huono näkyvyys taivaalle, ajelehtiva paikannus — ja jatkaa,
 kun se palautuu, jotta se ei leikkaa ollessaan epävarma siitä, missä se on.
 
-Valitset laukaisimet:
+Vartija toimii itsenäisesti: Asetuksissa ei tarvitse olla mitään päällä. Valitset laukaisijat:
 
 - **”huonompi kuin” -tarkkuus** -liukusäädin
-- **keskeytä Kelluva-paikannuksessa**
-- **tauko, kun Ei paikannusta** (ei lainkaan satelliittipaikannusta tai vain pelkkä GPS metrien tarkkuudella). Arvioidaan kahdesta lukemasta: leikkurin paikannuslipusta ja RTK-vastaanottimen omasta tilasta, jota valvonta kysyy muutaman sekunnin välein — vastaanottimen tuore Kiinnitetty- tai Kelluva-lukema lasketaan paikannukseksi, koska lippu yksin näyttää Yksittäispiste 5–30 sekuntia jokaisen latausasemalta lähdön jälkeen, vaikka vastaanotin pysyy kiinnitettynä senttimetritarkkuudella (v1.56.3)
+- **tauko Float**-kiinnityksellä (leikkurin Float-lukema, noin 40 cm)
+- **tauko, kun Ei paikannusta** (ei lainkaan satelliittipaikannusta tai vain pelkkä GPS metrien tarkkuudella). Arvioidaan kahdesta lukemasta: leikkurin paikannuslipusta ja RTK-vastaanottimen omasta tilasta, jota valvonta kysyy muutaman sekunnin välein — vastaanottimen tuore Kiinnitetty- tai Kelluva-lukema lasketaan paikannukseksi, koska lippu yksin näyttää Vain GPS 5–30 sekuntia jokaisen latausasemalta lähdön jälkeen, vaikka vastaanotin pysyy kiinnitettynä senttimetritarkkuudella (v2.2.2)
 
-*(v1.55)* **Float-tauko toimii robotin oikeilla kiinnityslaadun arvoilla.** Aiemmat versiot lukivat Float-kiinnityksen ”RTK fixed” -tilaksi (robotti ilmoittaa 0 = ei signaalia, 1 = yksittäispiste, 2 = RTK Float, 3 = RTK Fixed), joten Float-sääntö ei voinut koskaan laueta ja jokainen näyttö näytti Float-kiinnityksen vihreänä. Float-kiinnitys näkyy nyt kaikkialla Floatina, oranssina. Vartija myös kertoo, mitä se teki: robotin huomiotta jättämä tauko kirjataan nimellä `rtk_pause_unconfirmed`, ja Float tai Ei kiinnitystä latausaseman toleranssisäteen sisällä nimellä `rtk_guard_blocked` syyn kera. Kun vartija on viritetty, robottia tarkkaillaan 5 sekunnin välein.
+Kaksi lisäsääntöä ovat harmaina, kunnes itse vartija on päällä — asetusta ei koskaan voi kytkeä ilman kytkintä, jota
+se tarvitsee, ja harmaan asetuksen napautus nimeää sen kytkimen. Ikkuna näyttää livenä, mitä vartija näkee ja tekisi,
+jokainen tauko vahvistetaan leikkurin omalla Keskeytetty-tilalla, ja tauko, jonka vartija pidätti (ohitussäteen
+sisällä, telakoitumisen aikana) tai jota se ei voinut vahvistaa, kirjataan tapahtumalokiin.
 
 Rajat voi asettaa **alue- tai käytäväkohtaisesti** — tiukat tien vieressä, löysät avoimella pellolla —
 sekä **suoja-alueen latausaseman ympärillä**, jossa tarkistus ohitetaan (paikannus on yleensä huono
@@ -240,7 +246,8 @@ Kyseisen lokin **📋 Kopioi** on se, mikä kannattaa liittää virheilmoituksee
 
 | Vahti | Ehdotus |
 |---|---|
-| Kuittaa viat ja jatka automaattisesti | **Päällä**, **Yritykset** noin 5; sulje pois jokainen vika, jonka haluat mieluummin katsoa ensin itse |
+| Puskurin jumi (E44) automaattinen kuittaus | **Päällä** — se on lähes aina väärä hälytys |
+| Vikojen uudelleenkäynnistykset | Kaikki käynnistyy nyt oletuksena uudelleen — kytke **pois** ne viat, jotka katsot mieluummin itse, ja pidä globaalit **Yritykset** maltillisina (kourallinen, ei kymmeniä) |
 | Terän vastus | **Päällä** |
 | RTK-tarkkuusvahti | **Päällä**, löysä yleisesti, tiukka teiden tai pudotusten lähellä olevilla alueilla |
 | RTK-yhteysvahti | **Päällä**, jos leikkuri on koskaan mennyt offline-tilaan kesken leikkuun — sitten vapauta ne tietyt katvealueet, jotka olet vahvistanut Yhteyskartalla |

@@ -195,23 +195,26 @@ ristileikkaat, ja **Leikkaa jokainen kerta eri kulmassa** viuhkoo kerrat *kulmas
 0°:sta). Tuo valintaruutu ei ole käytettävissä vain silloin, kun mistään ei ole kääntää — Optimoitu kulma ilman
 ristileikkuukertaa.
 
-## ⟳ Säädä leikkuukulman siirtymää 🧰
+## 🔄 Säädä leikkuukulman poikkeamaa — älä koskaan aja samoja raitoja kahdesti 🧰
 
-Aivan **Monikertaleikkuun** vieressä on **Säädä leikkuukulman siirtymää**. Kytke se päälle, valitse montako astetta, ja
-leikkuri kääntää leikkuukulmaansa sen verran **jokaisen valmistuneen leikkuun** jälkeen — niin se ei koskaan tee raitojaan
-kahdesti samalla tavalla. Ajan mittaan se tasoittaa lopputulosta ja auttaa estämään renkaan urien muodostumista.
+**Monikertaleikkuun** vieressä Kartta-välilehdellä on **Säädä leikkuukulman poikkeamaa**. Ota se käyttöön, niin leikkuri
+**siirtää leikkuukulmaansa hieman jokaisen valmistuneen leikkuun jälkeen**, joten se ei koskaan leikkaa samaan suuntaan
+kahdesti peräkkäin — lopputulos tasoittuu ja urien muodostuminen on epätodennäköisempää.
 
-- Alueen **ensimmäinen** leikkuu tehdään sen normaalissa kulmassa — sen kiinteässä kulmassa tai, **Optimoitu**-alueella,
-  siinä suunnassa, jonka Toolkit päättelee leikkurin valitsevan.
-- Jokainen seuraava leikkuu kääntyy sen verran astetta lisää ja alkaa 180°:ssa taas alusta.
-- **Jokainen alue kääntyy omasta kulmastaan.** Alueita, joille on asetettu **Shakkiruutu** tai **Mukautuva siksak**, ei
-  kosketa — nuo kuviot valitsevat oman suuntansa eivätkä voi ottaa kiinteää kulmaa, joten valintaruutu himmenee
-  ja kertoo syyn, kun jokin näistä alueista (tai yleinen kuviosi) on valittuna.
-- **Muuta alueen tai yleistä leikkuukulmaa**, niin seuraava leikkuu alkaa alusta uudesta asetuksesta.
-- **Nollaa** palauttaa jokaisen alueen aloituskulmaansa.
+Se toimii **aluekohtaisesti, aivan kuten jokainen muu leikkuuasetus**: **valitse alueet** kartalta asettaaksesi sen
+vain niille alueille, tai **älä valitse mitään** asettaaksesi **oletuksen kaikille muille alueille**. Mukauttamasi alue
+voittaa aina oletuksen.
 
-Tapahtumaloki ilmoittaa tarkan kulman joka leikkuulla (esim. *Leikkuukulman siirtymä → Front Yard: 168° tällä leikkuulla*), joten voit
-seurata sen muuttumista. Se toimii **Monikertaleikkuun kiinnioton sijaan**, ei sen rinnalla.
+- **Käännä joka leikkuulla** — kuinka monta astetta kutakin leikkuuta siirretään (**1–179°**). Kulma kiertyy ympäri 180°:ssa.
+- **Optimoiduksi** asetettu alue kääntyy siitä suunnasta, jonka leikkuri valitsisi, joten jopa automaattista kulmaa käyttävät
+  alueet vaihtelevat.
+- **Shakkiruutu**- ja **Mukautuva siksak** -alueet jätetään rauhaan — nuo kuviot valitsevat oman
+  suuntansa.
+- **Nollaa kääntö** palauttaa kunkin kyseisen alueen sen alkuperäiseen kulmaan; sen jälkeen kääntö jatkuu siitä eteenpäin.
+
+Se toimii Monikertaleikkuun (kiinnikurominen) **sijasta**, ei sen rinnalla. **[Aikatauluttajalla](Calendar-and-Scheduling-fi)**
+on sama idea toistuville leikkuille: **Käännä leikkuukulmaa joka ajolla** antaa nyt valita käännön
+ajoa kohti (1–179°) kiinteän 30°:n sijaan.
 
 ## Käytännön reseptejä
 
@@ -219,10 +222,10 @@ seurata sen muuttumista. Se toimii **Monikertaleikkuun kiinnioton sijaan**, ei s
 Monikertaleikkuu, 3 kertaa, korkeudet askeltaen alas (esim. korkea → keskitaso → normaali korkeutesi), rastita
 *Leikkaa jokainen kerta eri kulmassa*, Reuna = *Vain viimeinen kerta*.
 
-**”Haluan raidat, jotka eivät kuluta kuviota nurmikkoon.”**
-Kytke päälle **⟳ Säädä leikkuukulman siirtymää** (kartalla, Monikertaleikkuun vieressä) ja valitse, montako astetta
-leikkuukulmaa käännetään joka leikkuun jälkeen — leikkuri ei koskaan tee samoja raitoja kahdesti. Ajastettuja leikkuita varten kytke
-**Käännä leikkuukulmaa joka ajolla** päälle **[ajastimessa](Calendar-and-Scheduling-fi)** ja aseta määrä.
+**"Haluan raidat, jotka eivät kuluta kuviota nurmikkoon."**
+Ota Kartta-välilehdellä käyttöön **Säädä leikkuukulman poikkeamaa** ja valitse, kuinka monta astetta kutakin leikkuuta siirretään; tai
+ajastetuissa leikkuissa käytä **[aikatauluttajan](Calendar-and-Scheduling-fi)** **Käännä leikkuukulmaa joka ajolla** -asetusta
+haluamallasi käännöllä.
 
 **”Yksi alue on karkea ja yksi on näyteikkuna.”**
 Valitse karkea alue → aseta korkeampi leikkuukorkeus, Teho-terä, leveämpi väli → Tallenna. Älä valitse

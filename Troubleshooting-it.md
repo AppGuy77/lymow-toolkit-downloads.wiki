@@ -76,7 +76,7 @@ Nove volte su dieci è la **regione sbagliata**. Usa **Esci** nell'intestazione,
 
 **L'accesso con Google o Apple non si completa.**
 - Stai guardando da un **telefono o da un altro computer**? Il browser di accesso gira sul **computer del Toolkit**, quindi il gestore di password del telefono non può compilare i campi — digita la password una volta.
-- **Apple dal telefono o da un altro computer:** usa email e password del tuo account Apple più il codice a 6 cifre. L'opzione **«Accedi con iPhone»** di Apple viene proposta solo quando accedi dal computer del Toolkit stesso.
+- **Apple da un telefono o da un altro computer:** usa l'email e la password del tuo account Apple più il codice a 6 cifre. L'opzione **Accedi con iPhone** di Apple viene proposta solo quando l'accesso avviene sul computer del Toolkit stesso.
 - La finestra di accesso che **si chiude da sola** è normale. Torna alla scheda del Toolkit; di solito sei già dentro.
 - Su un **server Linux senza monitor** l'accesso usa un Chromium sulla macchina. Se non è stato possibile installarlo, usa **email/password** — non ha bisogno di nulla di tutto questo.
 - Vedi **[Primo avvio e accesso](First-Run-and-Sign-In-it)**.
@@ -99,10 +99,6 @@ Il Toolkit se ne accorge e lo gestisce con garbo — lo dice nell'intestazione, 
 L'intestazione distingue anche **«riconnessione…»** da una connessione inattiva ma sana, così puoi capire la differenza tra un problema vero e un momento di calma.
 
 ---
-
-## 🔴 L'intestazione dice "nessun robot selezionato", "connessione non riuscita" o "riconnessione non riuscita dopo il riavvio"
-
-L'intestazione indica lo stato reale invece della sola parola "offline". **"nessun robot selezionato: scegline uno qui sopra"** significa che su questo Toolkit non è ancora selezionato nulla: scegli un robot dall'elenco. **"connessione…"** significa che la tua scelta si sta collegando. **"connessione non riuscita: …"** e **"riconnessione non riuscita dopo il riavvio: …"** riportano il motivo che il Toolkit ha ricevuto dal cloud (un accesso scaduto, nessuna connessione a internet, o un'altra app che tiene la connessione dell'account), e lo stesso motivo è nel log del Toolkit. Un browser che non si è mai aperto sul tuo Toolkit (un telefono, il link remoto, un secondo computer) si apre sullo stesso robot di ogni altro browser, quindi lì non dovresti doverne scegliere uno.
 
 ## 🎯 Una zona viene tagliata con il motivo o le impostazioni sbagliate
 
@@ -128,16 +124,15 @@ Prima della v1.50.3, avviare un taglio poteva cancellare in silenzio parte delle
 
    Quando succede, non c'è nulla che non va nel tuo robot o nel Toolkit: **il 4G continua a funzionare** perché passa dal cloud invece che dalla tua rete.
 
-2c. **Un segnale Wi-Fi DEBOLE è un problema diverso.** Se il Toolkit dice *«Segnale Wi-Fi troppo
-   debole per il video»* con un valore di 5 dBm o più sotto il tuo livello Wi-Fi (**Impostazioni →
-   Telecamera**; -75 dBm con il -70 predefinito), nessuna impostazione del router può aiutare — il
-   Wi-Fi del robot è troppo debole, da dove si trova, per trasportare un flusso video. Avvicina il
-   robot, aggiungi un access point / ripetitore vicino al prato, usa il 4G per la telecamera — oppure,
-   se l'immagine funziona davvero a quel segnale nel tuo giardino, abbassa il livello. (Telemetria e
-   comandi sono minuscoli e sopravvivono a un collegamento debole ben oltre il punto in cui il video
-   si ferma.)
-3. **Forzarlo.** Il controllo **Collegamento telecamera** (Auto / Wi-Fi / 4G) ti lascia scegliere. Se il tuo robot va solo in cellulare, imposta **4G**.
-3b. **«Tramite Toolkit» è il relay** (v1.56.2). Da fuori casa, attraverso Home Assistant o Nabu Casa, oppure
+2c. **Un segnale Wi-Fi DEBOLE è un problema diverso.** Se il Toolkit dice *«Segnale Wi-Fi troppo debole per il video»* con un valore pari o inferiore a **-75 dBm**, nessuna impostazione del router può aiutare — il Wi-Fi del robot è troppo debole per trasportare un flusso video da dove si trova. Avvicina il robot, aggiungi un access point / ripetitore vicino al prato, oppure usa il 4G per la telecamera. (Telemetria e comandi sono minuscoli e sopravvivono a un collegamento debole ben oltre il punto in cui il video si ferma.)
+3. **Forzarlo.** Il controllo **Collegamento telecamera** (Auto / Wi-Fi / 4G) ti lascia scegliere. Se il tuo
+   robot va solo in cellulare, imposta **4G**. La scelta è per robot ed è condivisa dalla scheda Controllo
+   remoto, dalla telecamera della Panoramica e dalla griglia, su ogni dispositivo da cui accedi.
+3b. **Un'immagine rifiutata dice perché.** Quando il Toolkit non mostra un'immagine WiFi, lo stato indica il
+   motivo — per esempio che il robot non ha ancora comunicato il proprio indirizzo e il record del cloud per lui
+   è l'indirizzo di un altro robot — e riprova da solo appena il robot risponde. Il consiglio generico
+   «stessa rete / multicast» compare solo quando non ha risposto proprio nulla.
+3c. **«Tramite Toolkit» è il relay** (v2.1.8). Da fuori casa, attraverso Home Assistant o Nabu Casa, oppure
    quando il collegamento diretto non si è formato, il Toolkit preleva l'immagine della telecamera sulla tua
    rete di casa e te la ritrasmette. Se lo stato dice *«WiFi tramite Toolkit rifiutato: …»*, le parole che
    seguono sono il motivo indicato dal Toolkit stesso — per esempio il disco dati pieno (il Toolkit indica
@@ -147,13 +142,7 @@ Prima della v1.50.3, avviare un taglio poteva cancellare in silenzio parte delle
    *«non ha raggiunto la porta video del computer del Toolkit»* significa che quella porta è bloccata nel
    firewall del computer del Toolkit (l'installer per Windows la apre; a Docker Desktop servono le mappature
    `8788` del file compose).
-4. **Si riconnette da sola.** *(v1.55)* Un'immagine persa o bloccata viene ritentata ogni 5 secondi
-   in ogni modalità di collegamento — solo Wi-Fi aspetta che il segnale Wi-Fi del robot raggiunga il
-   tuo livello Wi-Fi, solo 4G riprova puntualmente (o solo sopra un livello 4G che hai impostato) — e
-   la riga di stato mostra la lettura in diretta e il livello che sta aspettando. *(v1.56)* Quei
-   livelli, e la regola con cui Auto lascia il Wi-Fi (fotogrammi persi o un livello di segnale
-   Wi-Fi), li imposti tu in **Impostazioni → Telecamera**, per robot. Un robot che lavora a -85 dBm
-   nell'angolo più lontano ha solo bisogno di un livello più basso.
+4. **Riprova una volta da solo** sul 4G, poi dice chiaramente che non è riuscito a partire invece di girare all'infinito. Un flusso che si interrompe a metà dice **«connessione persa»**.
 5. **Su macOS o Linux, prima della v1.44.0, la telecamera Wi-Fi non ha mai funzionato.** Un componente necessario (ffmpeg) non veniva installato, quindi ripiegava in silenzio sul **4G — dati cellulare**, a ogni sessione. Aggiornare risolve il problema — e dalla v1.50.2 ffmpeg non viene più usato affatto: la telecamera Wi-Fi funziona con un assistente molto più piccolo (go2rtc) che l'installer configura per te, avvisandoti se non ci riesce.
 6. **Su macOS, installa con `sudo`.** Senza, il Toolkit gira come normale app in background, e macOS impedisce a queste di raggiungere i dispositivi sulla tua rete — la telecamera fallisce con **«No route to host»** anche se il robot è raggiungibile. Vedi **[Installazione su macOS](Install-macOS-it)**.
 
@@ -179,9 +168,17 @@ Altre due cose da controllare: devi essere **connesso al tuo account Lymow** per
 
 Il segno accanto all’interruttore **Accesso da fuori casa** alterna ogni pochi secondi tra ⌛ Avvio e ❌ Servizio non in esecuzione, eppure l’indirizzo mower-xxxx si apre ancora sul telefono.
 
-Prima della **v1.59.1** il relay teneva una sola chiave per account Lymow. Con due toolkit collegati allo stesso account — un add-on di Home Assistant e un PC, o un PC nuovo mentre il vecchio è ancora in esecuzione — ognuno buttava fuori l’altro dal relay circa ogni 30 secondi, e il tuo indirizzo continuava a funzionare da quello che lo teneva in quel momento. Il toolkit che lampeggiava era quello rifiutato.
+Prima della **v2.7.0** il relay teneva una sola chiave per account Lymow. Con due toolkit collegati allo stesso
+account — un componente aggiuntivo Home Assistant e un PC, o un PC nuovo mentre il vecchio è ancora in esecuzione — ognuno buttava fuori
+l'altro dal relay circa ogni 30 secondi, e il tuo indirizzo continuava a funzionare da quello che lo teneva in quel
+momento. Il toolkit che lampeggiava era quello rifiutato.
 
-**Aggiorna alla v1.59.1 o più recente.** Ora entrambi i toolkit restano registrati e il segno dice cosa succede davvero: **Chiave rifiutata dal relay — nuova registrazione** si sistema da sola entro circa 30 secondi; **Indirizzo in uso da un altro Toolkit di questo account** significa che l’altro toolkit tiene il tuo indirizzo (può averlo uno solo alla volta, e questo ricontrolla ogni 30 secondi); **Relay non raggiungibile** significa che questo computer al momento non raggiunge il server relay. Se volevi usare un solo toolkit, esci da quello che non usi più, oppure disinstallalo. Tutti i dettagli in **[Accesso remoto e telefono](Remote-Access-and-Phone-it)**.
+**Aggiorna alla v2.7.0 o più recente.** Ora entrambi i toolkit restano registrati, e il segno dice cosa succede
+davvero: **Chiave rifiutata dal relay — nuova registrazione** si sistema da sola entro circa 30 secondi; **Indirizzo in
+uso da un altro Toolkit di questo account** significa che l'altro toolkit tiene il tuo indirizzo (può averlo uno solo alla
+volta, e questo ricontrolla ogni 30 secondi); **Relay non raggiungibile** significa che questo computer al momento non raggiunge il
+server relay. Se volevi usare un solo toolkit, esci da quello che non usi più, oppure
+disinstallalo. Tutti i dettagli in **[Accesso remoto e telefono](Remote-Access-and-Phone-it)**.
 
 ---
 
@@ -230,15 +227,19 @@ Il **Registro eventi** in **[Dati avanzati](Advanced-Data-Tab-it)** dice quale d
 
 **Non esce dalla base.** Se la base si trova in un garage, in un capanno o attaccata alla casa, la posizione satellitare e il collegamento radio sono entrambi scarsi proprio lì. Alza **Salta vicino alla base** — entrambe le protezioni ce l'hanno, fino a 100 m.
 
-**Si è messo in pausa pochi secondi dopo aver lasciato la base con «Punto singolo» sullo schermo, e l'app ufficiale diceva Fisso.** Prima della v1.56.3 la protezione di precisione giudicava solo l'indicatore di posizionamento del robot, e quell'indicatore mostra Punto singolo per 5-30 secondi dopo ogni partenza mentre il ricevitore RTK resta Fisso con precisione centimetrica. Dalla v1.56.3 il verdetto viene da entrambe le letture: aggiorna. Se succede ancora, apri i registri RTK: una riga con **Qualità pos.** 1 e **RTK** 2 è quel calo, garantito dal ricevitore; una riga con **Posizione** 0 o 1 e **RTK** 0 è una vera perdita di posizione in quel punto.
+**Si è messo in pausa pochi secondi dopo aver lasciato la base con «Solo GPS» sullo schermo, e l'app ufficiale diceva Fisso.** Prima della v2.2.2 la protezione di precisione giudicava solo l'indicatore di posizionamento del robot, e quell'indicatore mostra Solo GPS per 5-30 secondi dopo ogni partenza mentre il ricevitore RTK resta Fisso con precisione centimetrica. Dalla v2.2.2 il verdetto viene da entrambe le letture: aggiorna. Se succede ancora, apri i registri RTK: una riga con **Qualità pos.** 1 e **RTK** 2 è quel calo, garantito dal ricevitore; una riga con **Posizione** 0 o 1 e **RTK** 0 è una vera perdita di posizione in quel punto.
 
 **Ho impostato un limite largo e si mette ancora in pausa.** Nelle versioni precedenti alla v1.39, una lettura molto scarsa faceva considerare al Toolkit gran parte della proprietà in una volta sola e applicare il limite più severo trovato ovunque, quindi un limite largo impostato per quel punto preciso non poteva mai avere effetto. Aggiorna. Controlla anche che nulla che si *sovrappone* a quel punto abbia un'impostazione più severa — vince sempre la più severa.
 
 **Non si mette mai in pausa.** Verifica che l'interruttore principale della protezione sia attivo nella finestra ⚙️, e che il Toolkit sia davvero in esecuzione — le protezioni funzionano solo mentre lo è.
 
+**Pause casuali, entrambe le guardie RTK spente, niente dall'app ufficiale, Riprendi funziona sempre.** Era la regola di resistenza. Il robot segnala «bloccato: si libera» ogni volta che indietreggia e gira per superare qualcosa, e tutte le versioni precedenti alla v2.2.3 lo mettevano in pausa nell'istante in cui compariva quello stato — interrompendo una manovra che il robot avrebbe completato da solo — e, con la ripresa automatica spenta, restava poi in pausa senza codice di guasto (quindi senza notifica dell'app). I punti con RTK scarso peggiorano le cose: lì il robot devia e slitta di più. Dalla v2.2.3 la regola concede prima al robot **30 secondi** per liberarsi da solo, come fa l'app ufficiale. Aggiorna, poi apri il registro eventi: ogni riga **Taglio in pausa** dice ora **chi l'ha messo in pausa** — il Toolkit (e quale regola, guardia o pulsante) oppure «non comandato dal Toolkit», cioè il robot si è fermato da solo o l'ha fatto un'altra app. Quella riga è la prima cosa da leggere per ogni pausa inattesa.
+
 ## 🎮 Il controllo remoto ha terminato il mio taglio
 
 Risolto nella v1.41. Uscire dal controllo manuale annullava il taglio e ne scartava l'avanzamento. Ora invece **mette in pausa** il taglio, quindi premi **Riprendi** e continua.
+
+Dalla v2.2.3 quella pausa avviene solo se il robot era davvero sotto controllo remoto. Anche le azioni stop, rientro alla base e annulla di Home Assistant fanno uscire il robot dalla modalità remota per sicurezza, e prima della v2.2.3 quel passaggio metteva in pausa un robot che stava semplicemente tagliando. Il registro eventi riporta **Controllo remoto abbandonato — taglio in pausa** oppure **Controllo remoto abbandonato — il taglio non è stato messo in pausa**.
 
 ## 🔒 «Controllo aggiornamenti non riuscito — certificate verify failed»
 
@@ -264,8 +265,6 @@ Se il file non può essere letto, il Toolkit lo dice invece di ignorarlo in sile
 - Ogni scrittura sulla mappa viene **riletta e confermata**. Se non è stata applicata, il Toolkit te lo dice invece di dichiarare il successo.
 
 ---
-
-Tutto ciò che imposti viene salvato nel Toolkit stesso, quindi ti segue in ogni browser e telefono: l'aspetto della mappa (satellite, mappa stradale, fonte di immagini), le sovrapposizioni, la velocità di guida, la dimensione del joystick e l'altezza di taglio memorizzata del telecomando, il keep-alive e i controlli fissati della telecamera, la vista del calendario, la sezione Impostazioni aperta, l'ordine di taglio e i passaggi multi-pass. Un browser che ha impostato l'aspetto della mappa prima della v1.54.2 consegna quelle scelte al Toolkit alla prossima apertura.
 
 ## 🪟 Windows Defender ha segnalato l'installer
 

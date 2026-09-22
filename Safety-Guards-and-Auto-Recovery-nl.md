@@ -20,21 +20,16 @@ in gewone taal uitlegt, en elk onderdeel kan onafhankelijk aan of uit worden gez
 
 ---
 
-## Elk veiligheidssysteem staat op zijn eigen schakelaar
+## Elke storing heeft zijn eigen herstartinstelling
 
-*(v1.55)* Er zijn drie onafhankelijke systemen, en het ene uitzetten schakelt nooit een ander uit:
+*(v1.46)* Onder **Instellingen → Waarschuwingen & fouten** zijn de fouten en waarschuwingen die de maaier kan melden
+gegroepeerd naar het deel van de machine waar ze vandaan komen — **Messen & maaien, Aandrijving & wielen, Vast /
+slippen / obstakels, Laadstation / opladen / accu, Navigatie & pad, Sensoren & camera, Intern**.
+Open een categorie om te zien wat elke storing betekent en kies twee dingen: of de Toolkit de maaibeurt
+ervoor herstart, en **hoe vaak**.
 
-| Systeem | Waar | Wat het doet |
-|---|---|---|
-| **Veiligheids-autopauze** | Instellingen → Waarschuwingen & fouten | Stopt de maaier wanneer een storing of weerstand optreedt terwijl hij nog rijdt |
-| **Storingen automatisch wissen en hervatten** | Instellingen → Waarschuwingen & fouten | Wist de fout, wacht, hervat, bevestigt, tot **Pogingen** keer |
-| **RTK-nauwkeurigheidsbewaker** en **RTK-verbindingsbewaker** | Tabblad Kaart | Pauzeren wanneer de fix of de radioverbinding verslechtert, hervatten wanneer hij herstelt |
-
-Een instelling die een andere schakelaar nodig heeft is **grijs tot die schakelaar aan staat, op hetzelfde scherm**, en anders weigert de Toolkit hem in te schakelen. Vóór v1.55 schakelde de hoofdschakelaar van Waarschuwingen & fouten stilletjes alle andere uit wanneer hij uit stond.
-
-## Elke storing wordt herstart tenzij je hem uitsluit
-
-*(v1.55)* Onder **Instellingen → Waarschuwingen & fouten** dekken één schakelaar (**Storingen automatisch wissen en hervatten**), één aantal **Pogingen** (1 tot 100 – 'eindeloos' bestaat niet) en één **Wachten vóór herstart** elke storing. De storingslijst toont **elke code die de maaier kan melden**, gegroepeerd naar het deel van de machine waar hij vandaan komt – **Mes & maaien, Aandrijving & wielen, Vastzitten / slippen / obstakels, Docken / laden / accu, Navigatie & pad, RTK & positie, Sensoren & camera, Intern, Overig** – en elke storing wordt herstart tenzij je hem daar uitschakelt. Een rij kan een eigen aantal pogingen hebben in plaats van het algemene, zodat een bumperstootje een dozijn keer mag proberen terwijl een kapotte camera er één krijgt.
+Zo kan een bumpertik een dozijn keer opnieuw geprobeerd worden terwijl een dode camera helemaal niet opnieuw geprobeerd wordt. Vóór
+v1.46 gold voor alle storingen tegelijk één schakelaar en één vakje „max. herstartpogingen”.
 
 **Een storing die UIT staat wordt niet genegeerd.** De maaier stopt nog steeds, je wordt nog steeds gewaarschuwd en hij
 komt nog steeds in het Gebeurtenislogboek. De Toolkit herstart hem alleen niet voor je — precies zoals de
@@ -42,11 +37,19 @@ maaier zich gedraagt zonder de Toolkit.
 
 ### Standaard aan
 
-*(v1.55)* **Alles**, behalve een stop die helemaal geen storingscode meldt ("Gestopt, geen storingscode gemeld" onder Intern), die uitgesloten begint omdat er niets op te zoeken valt. Als je vóór v1.55 afzonderlijke storingen had ingesteld, zijn je aantallen pogingen overgenomen als overschrijvingen per rij.
+De blokkades en haperingen waarbij ter plekke herstarten echt werkt: **Maaier zit vast (#21, #66), Mes
+geblokkeerd (#45), Bumper geblokkeerd (#44), Slippen (#19, #84), Slipt in de doorgang (#83), Obstakel
+in doorgang (#74, #75), Obstakel op de rand (#76, #77), Maaier maakt zich los (W#24), Wielslip (W#30), Mes
+zit vast (W#32), Mes: te hoge stroom (W#12)**, en de eigen status „vast — aan het losmaken” van de maaier.
+
+Al het andere staat **uit** totdat je het aanzet.
 
 ### Storingen waar je altijd zelf bij moet zijn
 
-**Opgetild, optillen geblokkeerd, onveilige helling, te veel kanteling, buiten de grenzen, en twee mesveiligheidswaarschuwingen.** Zolang een van deze actief is stuurt de Toolkit de maaier **helemaal niets** – hij wist de fout niet, herstart hem niet en pauzeert hem zelfs niet. De firmware is met reden gestopt, en een opgetilde maaier die herstart betekent draaiende messen waar handen zijn. Ze staan onder **Veiligheidskritiek**, vergrendeld, zodat je precies ziet welke storingen van jou zijn.
+**Opgetild, heffen geblokkeerd, onveilige afgrond, te schuin en buiten de grens.** Zolang een van deze actief is,
+stuurt de Toolkit de maaier **helemaal niets** — hij wist de fout niet en herstart hem niet.
+De firmware is met een reden gestopt, en een opgetilde maaier die herstart betekent draaiende messen waar handen
+zijn. Ze staan niet in de categorieën, omdat er niets aan in te stellen is.
 
 ### Hoe een herstart werkt
 
@@ -82,7 +85,7 @@ en wachten nu op jou, tenzij je ze aanzet.
 
 ### Herstel na RTK-storing
 
-*(v1.55)* De eigen RTK- en positie**fouten** van de firmware zijn rijen onder **RTK & positie** in de storingslijst, herstart tenzij uitgesloten, net als al het andere. Wat er bijzonder aan is, is onveranderd: een slechte fix is een toestand, geen gebeurtenis, dus de Toolkit wacht vóór elke poging tot de fix terug is en terug **blijft**, en een ingehouden poging kost niets. Dat is iets anders dan de nauwkeurigheids- en verbindingsbewakers hieronder – die letten op de gemeten kwaliteit en pauzeren tot die **herstelt**, zonder te tellen.
+De eigen RTK- en positionerings-**fouten** van de firmware zijn nu gewone rijen in de foutenlijst, onder **RTK & positionering**, die opnieuw worden gestart tenzij je ze uitsluit — er is geen aparte schakelaar meer op het tabblad Kaart. Wat er bijzonder aan is verandert niet: een slechte fix is een **toestand, geen gebeurtenis**, dus er een wissen terwijl de fix nog slecht is roept hem alleen opnieuw op. De Toolkit wacht daarom tot de fix terug is en **terug blijft** voor elke poging, en een uitgestelde poging kost niets. Dat is iets anders dan de precisie- en verbindingsbewakers hieronder — die letten op de gemeten kwaliteit en wachten tot die zich **herstelt**, zonder te tellen.
 
 ## 🛟 Maaidek omhoog om los te komen
 
@@ -127,22 +130,26 @@ wiste hij meteen, wat je daar ook had ingesteld, waardoor de instelling kapot le
 
 ## Vast / weerstand („Aan het losmaken”)
 
-Pauzeert de maaier als hij vecht om zich los te maken, in plaats van hem te laten doorworstelen.
+'Vast – werkt zich los' is de **eigen manoeuvre** van de maaier: hij is ergens tegenaan gereden, rijdt achteruit, draait en probeert opnieuw — meestal binnen seconden los. **Maaier stoppen als hij weerstand voelt** geeft hem eerst **30 seconden** om zichzelf los te werken, zoals de officiële app doet, en pauzeert alleen als hij daarna nog vastzit. Elke versie vóór v2.2.3 pauzeerde hem op het moment dat die toestand verscheen. Een mesblokkeringscode (een vastgelopen mes) wordt nog steeds direct afgehandeld. Of hij daarna opnieuw start bepaalt de rij 'Maaier vast – probeert zich los te werken' onder Vast, slippen & obstakels.
 
-*(v1.56.4)* **‘Escaping’ is de eigen manoeuvre van de maaier**, dus de Toolkit pauzeert hem niet meer op het moment dat die begint. Wanneer de maaier ergens tegenaan rijdt en achteruit gaat om zichzelf los te maken, krijgt hij **30 seconden** om er op eigen kracht uit te komen voordat de weerstandsregel hem pauzeert — net zoals de officiële app doet. Een maaier die daarna nog vastzit, of die een echte vast- of blokkeercode meldt, wordt meteen gepauzeerd zoals voorheen. Dit zat achter ‘willekeurige pauzes die ik niet kan verklaren’, vooral waar het RTK-signaal zwak is en de maaier meer afwijkt en slipt: die manoeuvre meteen onderbreken kon de maaier stil laten staan zonder zichtbare storing en zonder melding van de Lymow-app. Het gebeurtenissenlogboek legt elke manoeuvre vast — ‘maakt zichzelf los’, dan óf de maaier die loskomt óf de pauze — en benoemt bij elke pauze die de Toolkit stuurt wat de maaier heeft gepauzeerd (een pauze zonder Toolkit-reden wordt benoemd als de officiële app, Home Assistant of een tweede Toolkit op hetzelfde account). Het verlaten van de afstandsbediening pauzeert geen maaibeurt meer die nooit onder afstandsbediening stond.
+Het gebeurtenislogboek legt het moment vast waarop het begint: **Maaier voelde weerstand — hij mag zichzelf bevrijden**. Zie je dat meerdere keren per dag op één plek, dan zit daar een obstakel of een rand waar de maaier steeds achter blijft haken.
 
 ## 🛰 RTK-nauwkeurigheidsbewaking
 
 Pauzeert de maaibeurt als de **positiekwaliteit verslechtert** — slecht zicht op de hemel, een wegdrijvende fix — en hervat
 als die herstelt, zodat hij niet maait terwijl hij niet zeker weet waar hij is.
 
-Jij kiest de triggers:
+De beveiliging werkt op zichzelf: er hoeft niets in Instellingen aan te staan. Jij kiest de triggers:
 
 - een schuifregelaar **„slechter dan”** voor de nauwkeurigheid
-- **pauzeren bij Float**-fix
-- **pauzeren bij Geen fix** (helemaal geen satellietfix, of alleen kale gps op meters nauwkeurig). Beoordeeld uit twee metingen: de positioneringsvlag van de maaier en de eigen status van de RTK-ontvanger, die de bewaking elke paar seconden opvraagt — een verse Fixed- of Float-melding van de ontvanger telt als fix, want de vlag alleen toont na elk vertrek van het dock 5 tot 30 seconden Enkel punt terwijl de ontvanger met centimeterprecisie op Fixed blijft (v1.56.3)
+- **pauzeren bij Float**-fix (de Float-meting van de maaier, ongeveer 40 cm)
+- **pauzeren bij Geen fix** (helemaal geen satellietfix, of alleen kale gps op meters nauwkeurig). Beoordeeld uit twee metingen: de positioneringsvlag van de maaier en de eigen status van de RTK-ontvanger, die de bewaking elke paar seconden opvraagt — een verse Fixed- of Float-melding van de ontvanger telt als fix, want de vlag alleen toont na elk vertrek van het dock 5 tot 30 seconden Alleen gps terwijl de ontvanger met centimeterprecisie op Fixed blijft (v2.2.2)
 
-*(v1.55)* **Pauzeren bij Float werkt met de echte fixkwaliteitswaarden van de maaier.** Eerdere versies lazen een Float-fix als "RTK fixed" (de maaier meldt 0 = geen signaal, 1 = enkel punt, 2 = RTK Float, 3 = RTK Fixed), zodat de Float-regel nooit kon afgaan en elk scherm een Float-fix groen toonde. Een Float-fix wordt nu overal als Float, in oranje, getoond. De bewaker meldt ook wat hij deed: een pauze die de maaier negeert wordt gelogd als `rtk_pause_unconfirmed`, en een Float of Geen fix binnen de laadstation-marge als `rtk_guard_blocked` met de reden. Zolang een bewaker actief is wordt de maaier elke 5 seconden in de gaten gehouden.
+De twee extra regels zijn grijs tot de beveiliging zelf aan staat — een optie is nooit in te schakelen zonder de
+schakelaar die ze nodig heeft, en een tik op een grijze optie noemt die schakelaar. Het venster laat live zien wat de
+beveiliging ziet en zou doen, elke pauze wordt bevestigd door de eigen Gepauzeerd-status van de maaier, en een pauze
+die de beveiliging tegenhield (binnen de overslastraal, tijdens het aankoppelen) of niet kon bevestigen, komt in het
+gebeurtenislog.
 
 Drempels kunnen **per zone of doorgang** worden ingesteld — streng naast een weg, soepel in het open veld —
 met een **uitzonderingsstraal rond het laadstation** waar de controle wordt overgeslagen (de fix is normaal gesproken slecht
@@ -241,7 +248,8 @@ de Toolkit om 3 uur 's nachts?” is een vraag die je de volgende ochtend echt k
 
 | Bewaking | Aanbevolen |
 |---|---|
-| Storingen automatisch wissen en hervatten | **Aan**, **Pogingen** ongeveer 5; sluit elke storing uit die je liever eerst zelf bekijkt |
+| Bumperblokkade (E44) automatisch wissen | **Aan** — het is bijna altijd een vals alarm |
+| Fout-herstarts | Alles wordt nu standaard opnieuw gestart — zet de fouten **uit** die je liever zelf bekijkt, en houd de globale **Pogingen** bescheiden (een handvol, geen tientallen) |
 | Mesweerstand | **Aan** |
 | RTK-nauwkeurigheidsbewaking | **Aan**, globaal soepel, streng in zones bij wegen of steile randen |
 | RTK-verbindingsbewaking | **Aan** als je maaier ooit midden in een maaibeurt offline is gegaan — en zonder daarna de specifieke dode plekken uit die je op de Verbindingskaart hebt bevestigd |

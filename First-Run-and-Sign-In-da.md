@@ -56,12 +56,12 @@ Understøttes på Windows, macOS, Linux, Docker og Home Assistant-add-on'et. Hvo
   - Din telefons **adgangskodeadministrator udfylder ikke automatisk**, fordi browseren ikke er på din telefon. Hav din Google-adgangskode klar til at skrive én gang.
   - Alt andet fuldføres af sig selv — intet at kopiere eller indsætte.
 
-### Log ind med Apple *(v1.59)*
+### Log ind med Apple *(v2.5)*
 
-Til Lymow-app-konti, der er Apple-konti. Det virker alle de steder, hvor Google-login virker — Windows, macOS, Linux, Docker og Home Assistant-add-on'et — og fuldføres på samme måde:
+Til Lymow-app-konti, der er Apple-konti. Det virker alle de steder, hvor login med Google virker — Windows, macOS, Linux, Docker og Home Assistant-add-on'et — og fuldføres på samme måde:
 
-- **Ved den computer, der kører Toolkittet** — Apples login-side åbner i din egen browser. Indtast e-mail og adgangskode til din Apple-konto og derefter den 6-cifrede kode, Apple viser på din iPhone, iPad eller Mac. Apples egen mulighed **Log ind med iPhone** findes også her.
-- **Når du kigger fra din telefon eller en anden computer** — login-siden kører **på Toolkit-computeren** og streames ind i dashboardet. Log ind med e-mail og adgangskode til din Apple-konto og den 6-cifrede kode; **Log ind med iPhone tilbydes ikke dér**, fordi den mulighed kræver, at browseren er enheden ved siden af din iPhone, og det er den ikke her. Din telefons adgangskodeadministrator udfylder heller ikke automatisk — hav adgangskoden klar til at skrive én gang.
+- **Ved den computer, der kører Toolkittet** — Apples login-side åbner i din egen browser. Indtast e-mailadressen og adgangskoden til din Apple-konto og derefter den 6-cifrede kode, Apple viser på din iPhone, iPad eller Mac. Apples egen mulighed **Log ind med iPhone** er også tilgængelig her.
+- **Når du kigger fra din telefon eller en anden computer** — login-siden kører **på Toolkit-computeren** og streames ind i dashboardet. Log ind med e-mailadressen og adgangskoden til din Apple-konto og den 6-cifrede kode; **Log ind med iPhone tilbydes ikke dér**, fordi den mulighed kræver, at browseren er den enhed, der står ved siden af din iPhone, og det er denne ikke. Din telefons adgangskodeadministrator udfylder heller ikke automatisk — hav adgangskoden klar til at skrive én gang.
 
 ### Forbliv logget ind *(v1.49)*
 

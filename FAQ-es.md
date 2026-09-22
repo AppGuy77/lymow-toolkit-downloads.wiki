@@ -113,10 +113,10 @@ más estrictos junto a una carretera; a la protección de enlace se le puede dec
 punto muerto de LoRa confirmado donde el robot se orienta bien con su cámara. Donde las zonas se solapan, gana el
 ajuste más estricto. Consulta **[Mapas de calor de RTK y del enlace](RTK-and-Link-Heat-Maps-es)**.
 
-**Mi estación de carga está dentro de un garaje y el robot no sale. ¿Qué configuro?**
-Sube **Omitir cerca de la estación** — disponible tanto para la protección de precisión como para la de enlace, hasta
-100 m. Dentro de ese radio las protecciones se quedan calladas, y es lo correcto: el propio acoplamiento y la salida
-de Lymow usan la cámara, no la posición por satélite.
+**Mi estación está dentro de un garaje y el robot no sale. ¿Qué configuro?**
+Sube **Omitir cerca de la estación** — disponible para la protección de precisión y la protección de enlace, hasta
+15 m. Dentro de ese radio las protecciones se mantienen calladas, y es correcto: el acoplamiento y la salida propios de
+Lymow usan la cámara, no el fix por satélite.
 
 **He abierto una ventana de ajustes solo para mirar y ahora mis ajustes han cambiado.**
 Usa **Cancelar** en lugar de Hecho — todas las ventanas de ajustes lo tienen, y deja todo exactamente
@@ -128,8 +128,9 @@ Frescura solo acredita las zonas que un corte **completado** ha informado realme
 adivina. Un corte interrumpido no cuenta.
 
 **¿Por qué la foto de satélite está desplazada respecto a mis zonas?**
-Las imágenes de satélite suelen estar desplazadas algo menos de un metro. Usa **🔓 Bloquear / alinear imágenes** para arrastrar la
-*foto* a su sitio — **tus zonas nunca se mueven**, y la alineación se recuerda. Se guarda en el Toolkit para el jardín y la fuente de imágenes, así que cada navegador, y cada robot de ese jardín, muestra la misma foto alineada.
+Las imágenes de satélite suelen estar desplazadas un metro o dos. Usa **🔓 Bloquear / alinear imágenes** para arrastrar la
+*foto* a su sitio — **tus zonas nunca se mueven**. La alineación es un solo ajuste por ubicación, compartido
+por todos los robots que hay allí, todos los navegadores y los minimapas de la cámara.
 
 **¿Puedo cortar zonas de dos mapas distintos en una sola ejecución?**
 Sí — **Usar varios mapas**. Ambos mapas deben compartir la misma estación de carga y la misma base RTK. La aplicación oficial
@@ -161,7 +162,7 @@ Activa **los dos**: **multicast routing** (normalmente en LAN → IPTV) e **IGMP
 Sabrás que esta es la causa cuando **la cámara por WiFi de la aplicación oficial de Lymow también falla** — necesita
 lo mismo. Detalles y un ejemplo que funciona: **[Solución de problemas](Troubleshooting-es)**.
 
-El Toolkit prueba primero su propio relé («WiFi a través del Toolkit»: el Toolkit toma la cámara
+Desde la v2.1.8 el Toolkit prueba primero su propio relé («WiFi a través del Toolkit»: el Toolkit toma la cámara
 por tu red de casa y te la pasa a ti), así que un router que bloquea el multicast normalmente sigue dando
 imagen por WiFi — el 4G es solo el último recurso.
 

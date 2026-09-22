@@ -16,6 +16,11 @@ veikia visą parą.
 > pavadinimai, o senieji nurodyti skliaustuose. Jei jūsų Home Assistant senesnis nei 2026.2, ten, kur žemiau matote
 > **Apps** ir **App Store**, ieškokite **Add-ons** ir **Add-on Store**.
 
+
+> **Pereinate iš v2 Beta priedo?** Beta saugykla uždaroma. Pridėkite toliau nurodytą oficialią saugyklą, įdiekite iš jos
+> **Lymow Toolkit**, tada sustabdykite ir pašalinkite beta priedą. Tai atskiras priedas su savais duomenimis, todėl
+> oficialiame prisijunkite vieną kartą — vienu metu paleiskite tik vieną iš dviejų (abu naudoja pagrindinio kompiuterio tinklą 8787 prievade).
+
 ## 1. Pridėkite saugyklą
 
 1. Home Assistant sistemoje eikite į **Settings → Apps**, tada pasirinkite **Install app**.
@@ -37,7 +42,7 @@ taip pat veikia ir tada, kai Home Assistant ką nors perkelia — būtent taip n
 Parduotuvės sąraše raskite **Lymow Toolkit** — jei iš karto nematote, atnaujinkite puslapį —
 ir spustelėkite **Install**.
 
-Programa **atsisiunčiama jau paruošta jūsų įrenginiui** (nuo v1.56.2 ji nebekuriama pačiame įrenginyje), todėl
+Programa **atsisiunčiama jau paruošta jūsų įrenginiui** (nuo v2.1.7 ji nebekuriama pačiame įrenginyje), todėl
 pirmasis diegimas su geru ryšiu trunka minutę ar dvi. Home Assistant per kiekvieną atnaujinimą pašalina
 ankstesnės versijos atvaizdą. Palaikomos architektūros: `amd64`, `aarch64`, `armv7`.
 
@@ -45,9 +50,9 @@ ankstesnės versijos atvaizdą. Palaikomos architektūros: `amd64`, `aarch64`, `
 
 Spustelėkite **Start**, tada **Open Web UI** ir prisijunkite su savo Lymow paskyra.
 
-**„Prisijungti su Google“** ir **„Prisijungti su Apple“** čia veikia be jokių papildomų nustatymų — tiesiai valdymo skydelyje atsidaro
-vietinė naršyklė (tam programoje yra Chromium), joje prisijungiate prie Google arba Apple, ir
-viskas užbaigiama savaime. Nieko kopijuoti nereikia. Prisijungdami su Apple, įveskite savo Apple paskyros el. paštą ir
+**„Prisijungti su „Google““** ir **„Prisijungti su Apple“** čia veikia be jokių papildomų nustatymų — tiesiai valdymo skydelyje
+atsidaro vietinė naršyklė (tam programoje yra Chromium), joje prisijungiate prie Google arba Apple, ir
+viskas užbaigiama savaime. Nieko kopijuoti nereikia. Jungdamiesi su Apple naudokite savo Apple paskyros el. pašto adresą ir
 slaptažodį bei 6 skaitmenų kodą. Tada žr. **[Pirmasis paleidimas ir prisijungimas](First-Run-and-Sign-In-lt)**.
 
 > **Silpnoje Home Assistant sistemoje** (senesniame Raspberry Pi, mažoje virtualioje mašinoje) Google arba Apple prisijungimas
@@ -125,9 +130,8 @@ saugykla: **⋮ → Repositories** → pašalinkite URL.
 - **Tikrinti atnaujinimus nieko nerodo, o paties Home Assistant puslapiai Saugykla ar Žurnalai neatsidaro**
   → Home Assistant diskas greičiausiai pilnas: kai laisva mažiau nei 2 GB, Home Assistant atsisako atnaujinti
   priedus. Atidarykite Toolkit ir pažiūrėkite **Išplėstiniai duomenys → Toolkit kompiuteris** – ten matoma laisva
-  vieta tame diske. Versijos iki v1.56.2 po kiekvieno atnaujinimo palikdavo po vieną atvaizdą; vieną kartą
-  atlaisvinkite juos taip: įdiekite priedą **Advanced SSH & Web Terminal**, išjunkite jo Protection mode, atidarykite jį ir
-  paleiskite `docker image prune -a -f` (arba prie įrenginio prijungtame monitoriuje pirmiausia `login`) ir paleiskite Home
+  vieta tame diske. Versijos iki v2.1.7 po kiekvieno atnaujinimo palikdavo po vieną atvaizdą; vieną kartą
+  atlaisvinkite juos iš Home Assistant konsolės (`login`, tada `docker image prune -a -f`) ir paleiskite Home
   Assistant iš naujo.
 - **Web UI neatsidaro** → įsitikinkite, kad programa yra **Started**, tada patikrinkite jos kortelę **Log**.
 

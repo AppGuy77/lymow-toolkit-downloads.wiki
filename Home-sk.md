@@ -51,6 +51,10 @@ Podrobný postup: **[Prvé spustenie a prihlásenie](First-Run-and-Sign-In-sk)**
 
 ---
 
+## Režim flotily (v2)
+
+Prevádzka dvoch a viacerých kosačiek ako jednej: **[Režim flotily](Fleet-Mode-sk)** — lokality, mapa flotily, ovládanie flotily, karty pre jednotlivé kosačky, kalendár flotily, mriežka kamier a rozosielanie nastavení.
+
 ## Používanie — päť kariet
 
 Panel má päť kariet. Každá má tu svoju vlastnú stránku:
@@ -84,6 +88,7 @@ všetkých 113 chybových a varovných kódov kosačky. Otvorí sa na karte, na 
 
 ## Keď niečo nefunguje
 
+- **[Push upozornenia](Push-Notifications-sk)** — upozornenia na uzamknutej obrazovke bez aplikácie a bez Home Assistant, cez vlastný prehliadač telefónu
 - **[Riešenie problémov](Troubleshooting-sk)** — začnite tu.
 - **[Často kladené otázky](FAQ-sk)** — otázky, ktoré sa objavujú najčastejšie.
 - **[Hlásenie chýb a bezpečnostných problémov](Reporting-Bugs-and-Security-sk)** — ako nahlásiť problém a

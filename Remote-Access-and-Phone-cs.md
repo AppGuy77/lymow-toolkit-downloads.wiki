@@ -93,6 +93,27 @@ Neexistuje žádný sdílený účet ani služba třetí strany, která by drže
 Lymow — odkaz jen tuneluje k *vašemu* Toolkitu — ale riziko vystavení je reálné, takže si na heslu
 dejte záležet.
 
+### Co uvidí váš firewall
+
+Vzdálený přístup je **jedno odchozí spojení SSH** z počítače, na kterém Toolkit běží, na
+**`relay.lymowtk.cc`, port 2222** — reverzní tunel, který zůstává otevřený, dokud je přepínač zapnutý. Na vaší
+straně nic nenaslouchá příchozím spojením a na routeru se neotevírá žádný port. Bezpečnostní
+produkty jako Firewalla ho mohou uvádět jako trvalé klientské spojení SSH; to je Toolkit.
+Název, který firewall vypíše vedle něj, je vlastní adresa relay serveru.
+
+Toolkit **ověřuje identitu relay** při každém připojení. Připíná SSH klíč hostitele relay —
+zveřejněný brokerem Toolkitu a dodávaný i uvnitř Toolkitu — a odmítne se připojit, pokud se
+klíč někdy liší, takže se mezi váš Toolkit a relay nemůže nic postavit. Otisk relay,
+pokud si ho chcete ověřit sami:
+
+```
+SHA256:PSTo1ssm3beH/0Q4asoFhqU9pafA2Na16D3YlzUsDTg  (ED25519)
+ssh-keyscan -p 2222 -t ed25519 relay.lymowtk.cc | ssh-keygen -lf -
+```
+
+Neshoda se ukáže jako ❌ **Identita relay nesouhlasí — připojení odmítnuto** vedle přepínače Vzdálený přístup.
+Toolkit zveřejněný klíč každou minutu znovu kontroluje a jakmile se opět shodují, sám se znovu připojí.
+
 ### Jak ho vypnout
 
 Vzdálený odkaz vypnete v **[Nastavení](Settings-Tab-cs)**. Na Linuxu a macOS můžete instalaci

@@ -113,10 +113,10 @@ prostranství a přísnější u silnice; pojistce spojení lze říct, aby slab
 vůbec nepozastavovala v ověřeném hluchém místě LoRa, kde sekačka dobře jede po kameře. Tam, kde se
 zóny překrývají, vítězí nejpřísnější nastavení. Viz **[Teplotní mapy RTK a spojení](RTK-and-Link-Heat-Maps-cs)**.
 
-**Nabíjecí stanici mám v garáži a sekačka z ní nechce vyjet. Co nastavit?**
-Zvyšte **Přeskočit u stanice** — je k dispozici pro pojistku přesnosti i pojistku spojení, až do
-100 m. Uvnitř tohoto poloměru pojistky mlčí, což je správně: vlastní dokování a výjezd Lymow
-používají kameru, ne satelitní fix.
+**Moje stanice je v garáži a sekačka nevyjede. Co mám nastavit?**
+Zvyšte **Vynechat u stanice** — je k dispozici pro ochranu přesnosti i ochranu spojení, až do
+15 m. Uvnitř tohoto poloměru ochrany mlčí, a to je správně: vlastní dokování a výjezd Lymow používají kameru, ne
+satelitní fix.
 
 **Otevřel(a) jsem okno nastavení jen pro nahlédnutí a teď se mi nastavení změnilo.**
 Použijte **Zrušit** místo Hotovo — má ho každé okno nastavení a vrátí všechno přesně do stavu,
@@ -128,8 +128,9 @@ v jakém jste to našli, včetně barev mapy a přepínačů překryvných vrste
 nehádá. Přerušené sekání se nepočítá.
 
 **Proč je satelitní snímek posunutý oproti mým zónám?**
-Satelitní snímky bývají o něco málo metrů vedle. Použijte **🔓 Zamknout / zarovnat snímek** a
-přetáhněte *snímek* na správné místo — **vaše zóny se nikdy nepohnou** a zarovnání se zapamatuje. Ukládá se v Toolkitu pro zahradu a zdroj snímků, takže každý prohlížeč a každá sekačka v té zahradě ukazuje stejný zarovnaný snímek.
+Satelitní snímky bývají o něco málo posunuté. Použijte **🔓 Zamknout / zarovnat snímek** a přetáhněte
+*snímek* na správné místo — **vaše zóny se nikdy nepohnou**. Zarovnání je jedno nastavení na lokalitu, společné
+pro všechny sekačky v ní, každý prohlížeč i minimapy kamer.
 
 **Můžu v jednom běhu posekat zóny ze dvou různých map?**
 Ano — **Použít více map**. Obě mapy musí sdílet stejnou nabíjecí stanici a základnovou stanici RTK.
@@ -161,7 +162,7 @@ Zapněte **obojí**: **multicast routing** (obvykle LAN → IPTV) a **IGMP Snoop
 Že je příčina právě tady, poznáte podle toho, že **selhává i kamera přes Wi-Fi v oficiální
 aplikaci Lymow** — potřebuje totéž. Podrobnosti a ověřený funkční příklad: **[Řešení potíží](Troubleshooting-cs)**.
 
-Toolkit nejdřív zkouší vlastní relé („WiFi přes Toolkit“: Toolkit si vyzvedne obraz z kamery
+Od verze v2.1.8 zkouší Toolkit nejdřív vlastní relé („WiFi přes Toolkit“: Toolkit si vyzvedne obraz z kamery
 přes vaši domácí síť a předá vám ho), takže i router, který blokuje multicast, obvykle WiFi obraz dostane —
 4G je až poslední možnost.
 

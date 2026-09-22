@@ -50,7 +50,7 @@ Dietro le quinte il Toolkit raggruppa le zone per mappa e le mette in sequenza: 
 comune a tutte le mappe), cambio della mappa attiva, taglio di quel gruppo, e avanti con il successivo.
 
 > **Requisito:** entrambe le mappe devono usare la **stessa base di ricarica**. Possono usare **basi RTK diverse**
-> *(v1.60)*: ogni mappa salvata registra la base con cui è stata creata, e quando la sessione passa a una mappa
+> *(v2.7)*: ogni mappa salvata registra la base con cui è stata creata, e quando la sessione passa a una mappa
 > creata con un'altra base, il Toolkit associa il robot a quella base, aspetta che il robot lo confermi
 > e poi aspetta il collegamento RTK prima di tagliare. Se il robot rifiuta l'associazione, la sessione si ferma e
 > ne spiega il motivo. Una proprietà grande con più basi può essere tagliata in un'unica sessione.
@@ -68,7 +68,6 @@ In **[Impostazioni](Settings-Tab-it)** → Mappe:
 | **Dai un nome a un backup** | Scegline uno significativo — «Primavera, prima dell'unione» |
 | **Ripristina** | Rimanda una mappa salvata sul robot — e associa la base RTK con cui è stata creata, se è diversa da quella associata adesso |
 | **Copia tra robot** | Sposta una mappa su un secondo robot che condivide la stessa stazione base RTK |
-| **Scarica tutte le mappe su questo PC** | Salva tutto nella cartella Download del browser come `.zip` (solo browser desktop) |
 
 Puoi anche scegliere quale **corridoio** usa un backup al momento del ripristino.
 
@@ -88,7 +87,7 @@ fai. Dopo un ripristino, lascia che il Toolkit rilegga la mappa — vedrai le zo
 avviare un taglio.
 
 Ogni backup nell'elenco mostra la **base RTK** con cui è stato creato e se è la base a cui il
-robot è associato adesso *(v1.60)*. Ripristinare una mappa creata con una base diversa associa quella base
+robot è associato adesso *(v2.7)*. Ripristinare una mappa creata con una base diversa associa quella base
 automaticamente, con lo stesso comando che invia l'app Lymow quando abbini una base; il Toolkit aspetta che
 il robot lo confermi e ti comunica il risultato. Se il robot rifiuta, resta sulla sua base
 attuale.

@@ -20,21 +20,16 @@ på vanlig svenska, och varje del kan slås på eller av oberoende av de andra.
 
 ---
 
-## Varje säkerhetssystem står på sin egen brytare
+## Varje fel har sin egen omstartsinställning
 
-*(v1.55)* Det finns tre oberoende system, och att stänga av ett stänger aldrig av ett annat:
+*(v1.46)* Under **Inställningar → Varningar och fel** är de fel och varningar klipparen kan rapportera
+grupperade efter vilken del av maskinen de kommer från — **Kniv och klippning, Drivning och hjul, Fastkörd/
+slirning/hinder, Dockning/laddning/batteri, Navigering och bana, Sensorer och kamera, Interna**.
+Öppna en kategori för att se vad varje fel betyder och välj två saker: om Toolkit ska starta om
+klippningen för det, och **hur många gånger**.
 
-| System | Var | Vad det gör |
-|---|---|---|
-| **Säkerhets-autopaus** | Inställningar → Varningar & fel | Stoppar roboten när ett fel eller motstånd uppstår medan den fortfarande kör |
-| **Rensa fel och återuppta automatiskt** | Inställningar → Varningar & fel | Rensar felet, väntar, återupptar, bekräftar, upp till **Försök** gånger |
-| **RTK-precisionsvakt** och **RTK-länkvakt** | Fliken Karta | Pausar när fixen eller radiolänken försämras, återupptar när den återhämtar sig |
-
-En inställning som kräver en annan brytare är **nedtonad tills den brytaren är på, på samma skärm**, och annars vägrar Toolkit slå på den. Före v1.55 stängde huvudbrytaren under Varningar & fel tyst av alla de andra när den var av.
-
-## Varje fel startas om såvida du inte utesluter det
-
-*(v1.55)* Under **Inställningar → Varningar & fel** täcker en brytare (**Rensa fel och återuppta automatiskt**), ett antal **Försök** (1 till 100 – det finns inget ”för evigt”) och en **Vänta före omstart** varje fel. Fellistan visar **varje kod roboten kan rapportera**, grupperad efter den del av maskinen den kommer från – **Kniv & klippning, Drivning & hjul, Fastkörd / slirning / hinder, Laddstation / laddning / batteri, Navigation & rutt, RTK & positionering, Sensorer & kamera, Internt, Övriga** – och var och en startas om såvida du inte stänger av den där. En rad kan ha ett eget antal försök i stället för det globala, så en stötfångarsmäll kan försöka ett dussin gånger medan en död kamera får ett.
+Det betyder att en stöt mot stötfångaren kan försöka igen ett dussin gånger medan en död kamera inte försöker alls. Före
+v1.46 täckte en enda brytare och en enda ruta för ”max antal omstartsförsök” alla fel på en gång.
 
 **Ett fel som är AV ignoreras inte.** Klipparen stannar fortfarande, du larmas fortfarande, och det
 hamnar fortfarande i Händelseloggen. Toolkit startar helt enkelt inte om den åt dig — vilket är precis så
@@ -42,11 +37,19 @@ klipparen beter sig utan Toolkit installerat.
 
 ### På som standard
 
-*(v1.55)* **Allt**, utom ett stopp som inte rapporterar någon felkod alls (”Stoppad, ingen felkod rapporterad” under Internt), som börjar uteslutet eftersom det inte finns något att slå upp. Om du hade konfigurerat enskilda fel före v1.55 fördes dina antal försök över som åsidosättningar per rad.
+De stopp och hakningar där en omstart på plats verkligen fungerar: **Klipparen fastkörd (#21, #66), Kniv
+fastklämd (#45), Stötfångare fastklämd (#44), Slirning (#19, #84), Slirning i passagen (#83), Hinder i
+passage (#74, #75), Hinder vid kant (#76, #77), Roboten tar sig loss (W#24), Hjulslirning (W#30), Kniv
+fast (W#32), Överström i kniv (W#12)**, samt klipparens eget tillstånd ”fastkörd — tar sig loss”.
+
+Allt annat är **av** tills du slår på det.
 
 ### Fel som alltid behöver dig
 
-**Lyft, lyft blockerat, osäker sluttning, för stor lutning, utanför gränsen och två knivsäkerhetsvarningar.** Medan ett av dessa är aktivt skickar Toolkit **inget alls** till roboten – den rensar inte felet, startar inte om den och pausar den inte ens. Firmwaren stannade av en anledning, och en lyft robot som startar om betyder knivar som snurrar där händer finns. De listas under **Säkerhetskritiskt**, låsta, så att du ser exakt vilka fel som är dina.
+**Lyft, lyft blockerat, farligt stup, för stor lutning och utanför gränsen.** Medan något av dessa är aktivt
+skickar Toolkit **ingenting alls** till klipparen — det kvitterar inte felet och startar inte om den.
+Firmwaren stannade av en anledning, och en lyft klippare som startar om betyder snurrande knivar där händer
+finns. De listas inte i kategorierna, eftersom det inte finns något att konfigurera.
 
 ### Så fungerar en omstart
 
@@ -82,7 +85,7 @@ v1.46 och väntar nu på dig om du inte slår på dem.
 
 ### Återhämtning från RTK-fel
 
-*(v1.55)* Firmwarens egna RTK- och positionerings**fel** är rader under **RTK & positionering** i fellistan, omstartade om de inte uteslutits precis som allt annat. Det speciella med dem är oförändrat: en dålig fix är ett tillstånd, inte en händelse, så Toolkit väntar tills fixen är tillbaka och **förblir** tillbaka före varje försök, och ett tillbakahållet försök kostar inget. Det är något annat än precisions- och länkvakterna nedan – de bevakar den uppmätta kvaliteten och pausar tills den **återhämtar sig**, utan att räkna alls.
+Firmwarens egna RTK- och positionerings-**fel** är nu vanliga rader i fellistan, under **RTK & positionering**, som startas om om du inte utesluter dem — det finns inte längre någon separat brytare på Karta-fliken. Det som är särskilt med dem är oförändrat: ett dåligt fix är ett **tillstånd, inte en händelse**, så att rensa ett medan fixet fortfarande är dåligt får det bara att komma tillbaka. Toolkit väntar därför på att fixet kommer tillbaka och **stannar** före varje försök, och ett återhållet försök kostar ingenting. Det är något annat än precisions- och länkvakterna nedan — de bevakar den uppmätta kvaliteten och väntar på att den ska **återhämta sig**, utan att räkna.
 
 ## 🛟 Höj klippaggregatet för att komma loss
 
@@ -127,9 +130,9 @@ brukade kvittera direkt oavsett vad du ställt in där, vilket fick inställning
 
 ## Fastkörd / motstånd (”Tar sig loss”)
 
-Pausar klipparen när den kämpar för att ta sig loss, i stället för att låta den slita på.
+”Fast – tar sig loss” är klipparens **egen manöver**: den har kört in i något, backar, svänger och försöker igen — oftast loss inom några sekunder. **Stoppa klipparen när den stöter på motstånd** ger den först **30 sekunder** att arbeta sig loss, som den officiella appen gör, och pausar den bara om den fortfarande sitter fast därefter. Alla versioner före v2.2.3 pausade den i samma ögonblick som det tillståndet dök upp. En knivblockeringskod (en fastkilad kniv) hanteras fortfarande genast. Om den startas om efteråt avgörs av raden ”Klipparen sitter fast – försöker ta sig loss” under Fast, slirar & hinder.
 
-*(v1.56.4)* **”Escaping” är klipparens egen manöver**, så Toolkit pausar den inte längre i samma stund den börjar. När klipparen kör in i något och backar för att ta sig loss får den **30 sekunder** att komma loss på egen hand innan motståndsregeln pausar den — precis som den officiella appen gör. En klippare som fortfarande sitter fast efter det, eller som rapporterar en riktig fastkörnings- eller stoppkod, pausas genast som förr. Det var det som låg bakom ”slumpmässiga pauser jag inte kan förklara”, oftast där RTK-signalen är svag och klipparen viker av och slirar mer: att avbryta den manövern i samma stund den började kunde lämna klipparen stående utan något fel visat och utan avisering från Lymow-appen. Händelseloggen registrerar varje manöver — ”tar sig loss”, sedan antingen klipparen som kommer loss eller pausen — och namnger för varje paus som Toolkit skickar vad som pausade klipparen (en paus utan en Toolkit-orsak namnges som den officiella appen, Home Assistant eller ett andra Toolkit på samma konto). Att lämna fjärrstyrningen pausar inte längre en klippning som aldrig var under fjärrstyrning.
+Händelseloggen antecknar ögonblicket då det börjar: **Klipparen stötte på motstånd — den får ta sig loss själv**. Ser du det flera gånger om dagen på ett ställe har det stället ett hinder eller en kant som klipparen fastnar i gång på gång.
 
 ## 🛰 RTK-precisionsvakt
 
@@ -137,13 +140,16 @@ Pausar klippningen när **positionskvaliteten försämras** — dålig sikt mot 
 driver — och återupptar när den återhämtar sig, så att den inte klipper medan den är osäker på var
 den är.
 
-Du väljer utlösarna:
+Skyddet fungerar på egen hand: inget i Inställningar behöver vara på. Du väljer utlösarna:
 
 - ett reglage för **precision ”sämre än”**
-- **pausa vid flytande** fix
-- **paus vid Ingen fix** (ingen satellitfix alls, eller bara vanlig GPS med meterprecision). Bedöms från två avläsningar: robotens positioneringsflagga och RTK-mottagarens egen status, som skyddet frågar om var några sekunder — en färsk Fast- eller Flytande-avläsning från mottagaren räknas som fix, eftersom flaggan ensam visar Enkelpunkt i 5 till 30 sekunder efter varje avfärd från laddstationen medan mottagaren stannar på Fast med centimeterprecision (v1.56.3)
+- **paus vid Float**-fix (klipparens Float-avläsning, ungefär 40 cm)
+- **paus vid Ingen fix** (ingen satellitfix alls, eller bara vanlig GPS med meterprecision). Bedöms från två avläsningar: robotens positioneringsflagga och RTK-mottagarens egen status, som skyddet frågar om var några sekunder — en färsk Fast- eller Flytande-avläsning från mottagaren räknas som fix, eftersom flaggan ensam visar Endast GPS i 5 till 30 sekunder efter varje avfärd från laddstationen medan mottagaren stannar på Fast med centimeterprecision (v2.2.2)
 
-*(v1.55)* **Paus vid Float fungerar utifrån robotens riktiga fixkvalitetsvärden.** Tidigare versioner läste en Float-fix som ”RTK fixed” (roboten rapporterar 0 = ingen signal, 1 = enkelpunkt, 2 = RTK Float, 3 = RTK Fixed), så Float-regeln kunde aldrig utlösas och varje skärm visade en Float-fix i grönt. En Float-fix visas nu som Float, i orange, överallt. Vakten rapporterar också vad den gjorde: en paus som roboten ignorerar loggas som `rtk_pause_unconfirmed`, och en Float eller Ingen fix inom laddstationens toleransradie som `rtk_guard_blocked` med orsaken. Medan en vakt är aktiv bevakas roboten var 5:e sekund.
+De två extra reglerna är nedtonade tills själva skyddet är på — ett alternativ går aldrig att slå på utan den
+brytare det kräver, och ett tryck på ett nedtonat alternativ namnger den brytaren. Fönstret visar live vad skyddet ser
+och skulle göra, varje paus bekräftas av klipparens eget Pausad-läge, och en paus som skyddet höll tillbaka (inom
+undantagsradien, under dockning) eller inte kunde bekräfta skrivs till händelseloggen.
 
 Tröskelvärden kan ställas in **per zon eller passage** — strikt bredvid en väg, löst på öppna
 fältet — med en **fristradie runt laddstationen** där kontrollen hoppas över (fixen är normalt dålig
@@ -246,7 +252,8 @@ så ”vad gjorde Toolkit klockan 3 på natten?” är en fråga du faktiskt kan
 
 | Vakt | Föreslaget |
 |---|---|
-| Rensa fel och återuppta automatiskt | **På**, **Försök** runt 5; uteslut varje fel du hellre tittar på själv först |
+| Kvittera fastklämd stötfångare (E44) automatiskt | **På** — det är nästan alltid ett falsklarm |
+| Fel-omstarter | Allt startar nu om som standard — stäng **av** de fel du hellre vill titta på själv, och håll de globala **Försöken** måttliga (en handfull, inte dussintals) |
 | Knivmotstånd | **På** |
 | RTK-precisionsvakt | **På**, löst globalt, strikt på zoner nära vägar eller stup |
 | RTK-länkvakt | **På** om du någonsin haft klipparen offline mitt i en klippning — undanta sedan de specifika döda punkter du bekräftat på länkvärmekartan |

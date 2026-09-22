@@ -98,8 +98,8 @@ konts.
 - Skatāties no **tālruņa vai cita datora**? Pierakstīšanās pārlūkprogramma darbojas **Toolkit
   datorā**, tāpēc jūsu tālruņa paroļu pārvaldnieks nevar automātiski aizpildīt — ierakstiet paroli vienreiz.
 - **Apple no tālruņa vai cita datora:** izmantojiet sava Apple konta e-pasta adresi un paroli, kā arī
-  6 ciparu kodu. Apple opciju **Pierakstīties ar iPhone** piedāvā tikai tad, ja pierakstāties pašā
-  Toolkit datorā.
+  6 ciparu kodu. Apple opcija **Pierakstīties ar iPhone** tiek piedāvāta tikai tad, ja pierakstāties
+  pašā Toolkit datorā.
 - Tas, ka pierakstīšanās logs **aizveras pats**, ir normāli. Atgriezieties Toolkit cilnē; parasti
   jūs jau esat pierakstījies.
 - Uz **Linux servera bez ekrāna** pierakstīšanās izmanto iebūvētu Chromium. Ja to nevarēja instalēt,
@@ -132,10 +132,6 @@ Galvene arī atšķir **„atjauno savienojumu…”** no vesela dīkstāves sav
 atšķirt īstu problēmu no vienkārši klusa brīža.
 
 ---
-
-## 🔴 Galvene rāda "nav izvēlēts neviens pļāvējs", "neizdevās izveidot savienojumu" vai "pēc restartēšanas neizdevās atjaunot savienojumu"
-
-Galvene nosauc patieso stāvokli viena vārda "bezsaistē" vietā. **"nav izvēlēts neviens pļāvējs — izvēlieties to augstāk"** nozīmē, ka šajā Toolkit vēl nekas nav izvēlēts: izvēlieties pļāvēju no saraksta. **"savienojas…"** nozīmē, ka jūsu izvēle tiek savienota. **"neizdevās izveidot savienojumu: …"** un **"pēc restartēšanas neizdevās atjaunot savienojumu: …"** nes iemeslu, ko Toolkit saņēma no mākoņa — beidzies pieteikšanās termiņš, nav interneta vai cita lietotne tur konta savienojumu — un tas pats iemesls ir Toolkit žurnālā. Pārlūks, kas jūsu Toolkit nekad nav atvērts (tālrunis, attālā saite, otrs dators), atveras uz tā paša pļāvēja kā jebkurš cits pārlūks, tāpēc tur to izvēlēties nevajadzētu.
 
 ## 🎯 Zona pļauj ar nepareizu rakstu vai iestatījumiem
 
@@ -178,16 +174,19 @@ pļāvējā” ar visu, ko zona patiešām izmantos.
    Kad tā notiek, ne ar jūsu pļāvēju, ne ar Toolkit nekas nav nepareizi: **4G turpina strādāt**, jo
    tas iet ārā caur mākoni, nevis pa jūsu tīklu.
 
-2c. **VĀJŠ Wi-Fi signāls ir cita problēma.** Ja Toolkit saka *„Wi-Fi signāls pārāk vājš video“* ar
-   rādījumu 5 dBm vai vairāk zem jūsu Wi-Fi līmeņa (**Iestatījumi → Kamera**; -75 dBm pie
-   noklusējuma -70), neviens rūtera iestatījums nepalīdzēs — pļāvēja paša Wi-Fi tur, kur tas stāv,
-   ir pārāk vājš video straumei. Pārvietojiet pļāvēju tuvāk, pievienojiet piekļuves punktu /
-   pastiprinātāju zālāja tuvumā, izmantojiet kamerai 4G — vai, ja attēls ar šādu signālu jūsu
-   dārzā tiešām darbojas, pazeminiet līmeni. (Telemetrija un komandas ir niecīgas un pārdzīvo vāju
-   savienojumu ilgi pēc tam, kad video apstājas.)
+2c. **VĀJŠ Wi-Fi signāls ir cita problēma.** Ja Toolkit saka *„WiFi signāls pārāk vājš video”*
+   ar rādījumu **-75 dBm** vai zemāku, neviens rūtera iestatījums nepalīdzēs — pļāvēja paša
+   Wi-Fi ir pārāk vājš, lai pārraidītu video no vietas, kur tas stāv. Pārvietojiet pļāvēju tuvāk, pievienojiet
+   piekļuves punktu / pastiprinātāju pie zāliena vai kamerai lietojiet 4G. (Telemetrija un komandas ir
+   niecīgas un pārdzīvo vāju savienojumu ilgi pēc tam, kad video apstājas.)
 3. **Piespiedu izvēle.** Vadīkla **Kameras savienojums** (Auto / WiFi / 4G) ļauj izvēlēties. Ja jūsu
-   pļāvējs vienmēr darbojas tikai mobilajā tīklā, iestatiet **4G**.
-3b. **„Caur Toolkit” ir relejs** (v1.56.2). Ārpus mājām, caur Home Assistant vai Nabu Casa, kā arī tad, kad
+   pļāvējs vienmēr darbojas tikai mobilajā tīklā, iestatiet **4G**. Izvēle attiecas uz katru pļāvēju atsevišķi un
+   ir kopīga cilnei Tālvadība, Pārskata kamerai un režģim, katrā ierīcē, no kuras piesakāties.
+3b. **Noraidīts attēls pasaka, kāpēc.** Kad Toolkit WiFi attēlu nerāda, statuss nosauc iemeslu — piemēram, ka
+   pļāvējs vēl nav ziņojis savu adresi un mākoņa ieraksts par to ir cita pļāvēja adrese — un tas mēģina vēlreiz
+   pats, tiklīdz pļāvējs atbild. Vispārīgais padoms „tas pats tīkls / multicast“ parādās tikai tad, ja nekas
+   vispār neatbildēja.
+3c. **„Caur Toolkit” ir relejs** (v2.1.8). Ārpus mājām, caur Home Assistant vai Nabu Casa, kā arī tad, kad
    tiešais savienojums neizveidojās, Toolkit paņem kameras attēlu jūsu mājas tīklā un pārraida to jums.
    Ja statuss saka *„WiFi caur Toolkit noraidīts: …”*, vārdi aiz tā ir paša Toolkit iemesls — piemēram,
    ka datu disks ir pilns (Toolkit nosauc savu brīvo vietu). Ja iPhone rāda **„Pieskarieties, lai sāktu
@@ -196,13 +195,8 @@ pļāvējā” ar visu, ko zona patiešām izmantos.
    caur Toolkit datora portu 8788; *„nevarēja sasniegt Toolkit datora video portu”* nozīmē, ka šis ports ir
    bloķēts Toolkit datora ugunsmūrī (Windows instalētājs to atver; Docker Desktop vajag `8788` kartējumus no
    compose faila).
-4. **Tā atkārtoti savienojas pati.** *(v1.55)* Zaudēts vai sastindzis attēls tiek mēģināts atkal
-   ik pēc 5 sekundēm katrā savienojuma režīmā — tikai Wi-Fi gaida, līdz pļāvēja Wi-Fi signāls
-   sasniedz jūsu Wi-Fi līmeni, tikai 4G mēģina laikā (vai tikai virs jūsu iestatītā 4G līmeņa) — un
-   statusa rinda rāda pašreizējo rādījumu un gaidīto līmeni. *(v1.56)* Šos līmeņus un noteikumu, pēc
-   kura Auto pamet Wi-Fi (zaudētie kadri vai Wi-Fi signāla līmenis), iestatāt jūs paši sadaļā
-   **Iestatījumi → Kamera**, katram pļāvējam. Pļāvējam, kas tālākajā stūrī strādā pie -85 dBm,
-   vajag tikai zemāku līmeni.
+4. **Tas pats vienreiz mēģina vēlreiz** uz 4G, pēc tam skaidri pasaka, ka nevarēja startēt, nevis
+   griežas mūžīgi. Straume, kas pārtrūkst vidū, saka **„savienojums zudis”**.
 5. **Uz macOS vai Linux pirms v1.44.0 Wi-Fi kamera nedarbojās nemaz.** Tai vajadzīgs
    komponents (ffmpeg) netika instalēts, tāpēc tā klusām pārgāja uz **4G — mobilajiem datiem** katrā
    sesijā. Atjaunināšana to novērš — un kopš v1.50.2 ffmpeg vispār netiek lietots: Wi-Fi kamera darbojas ar
@@ -242,9 +236,17 @@ un slēdzim **Attālā piekļuve** (blakus QR pogai) jābūt ieslēgtam. Pilnas 
 
 Zīme pie slēdža **Attālā piekļuve** ik pa pāris sekundēm mainās starp ⌛ Sāk un ❌ Pakalpojums nedarbojas — un tomēr mower-xxxx adrese jūsu tālrunī joprojām atveras.
 
-Pirms **v1.59.1** relejs glabāja tikai vienu atslēgu uz Lymow kontu. Ja vienā kontā bija pierakstījušies divi Toolkit — Home Assistant papildinājums un dators, vai jauns dators, kamēr vecais vēl darbojas —, katrs apmēram katras 30 sekundes izmeta otru no releja, un jūsu adrese turpināja darboties no tā, kurš tajā brīdī to turēja. Mirgojošais Toolkit bija tas, kuru noraidīja.
+Pirms **v2.7.0** relejs glabāja tikai vienu atslēgu uz Lymow kontu. Ja vienā kontā bija pierakstījušies divi Toolkit
+— Home Assistant papildinājums un dators, vai jauns dators, kamēr vecais vēl darbojas —, katrs apmēram katras
+30 sekundes izmeta otru no releja, un jūsu adrese turpināja darboties no tā, kurš tajā brīdī to
+turēja. Mirgojošais Toolkit bija tas, kuru noraidīja.
 
-**Atjauniniet uz v1.59.1 vai jaunāku.** Tagad abi Toolkit paliek reģistrēti, un zīme pasaka, kas patiesībā notiek: „**Relejs noraidīja atslēgu — reģistrē atkal**“ apmēram 30 sekunžu laikā sakārtojas pats; „**Adresi izmanto cits šī konta Toolkit**“ nozīmē, ka jūsu adresi tur otrs Toolkit (vienlaikus to var turēt tikai viens, un šis pārbauda atkal katras 30 sekundes); „**Relejs nav sasniedzams**“ nozīmē, ka šis dators šobrīd nevar sasniegt releja serveri. Ja gribējāt darbināt tikai vienu Toolkit, izrakstieties no tā, kuru vairs nelietojat, vai atinstalējiet to. Visa informācija: **[Attālā piekļuve un tālrunis](Remote-Access-and-Phone-lv)**.
+**Atjauniniet uz v2.7.0 vai jaunāku.** Tagad abi Toolkit paliek reģistrēti, un zīme pasaka, kas patiesībā
+notiek: „**Relejs noraidīja atslēgu — reģistrē atkal**“ apmēram 30 sekunžu laikā sakārtojas pats; „**Adresi izmanto
+cits šī konta Toolkit**“ nozīmē, ka jūsu adresi tur otrs Toolkit (vienlaikus to var turēt tikai viens,
+un šis pārbauda atkal katras 30 sekundes); „**Relejs nav sasniedzams**“ nozīmē, ka šis dators šobrīd nevar sasniegt
+releja serveri. Ja gribējāt darbināt tikai vienu Toolkit, izrakstieties no tā, kuru vairs nelietojat, vai
+atinstalējiet to. Visa informācija: **[Attālā piekļuve un jūsu tālrunis](Remote-Access-and-Phone-lv)**.
 
 ---
 
@@ -323,7 +325,7 @@ pēc restarta.
 tieši tur gan pozīcija, gan radiosavienojums ir vāji. Palieliniet **Izlaist stacijas tuvumā** — abiem aizsargiem tāds
 ir, līdz 100 m.
 
-**Dažas sekundes pēc izbraukšanas no bāzes tas apstājās ar „Viens punkts“ uz ekrāna, un oficiālā lietotne rādīja Fiksēts.** Pirms v1.56.3 precizitātes uzraugs vērtēja tikai pļāvēja pozicionēšanas karodziņu, un šis karodziņš pēc katras izbraukšanas 5–30 sekundes rāda Viens punkts, kamēr RTK uztvērējs paliek Fiksēts ar centimetru precizitāti. Kopš v1.56.3 spriedums nāk no abiem rādījumiem, tāpēc atjauniniet. Ja tas turpinās, atveriet RTK žurnālus: rinda ar **Poz. kval.** 1 un **RTK** 2 ir tieši šis iekritums, par ko uztvērējs galvoja; rinda ar **Fiksācija** 0 vai 1 un **RTK** 0 ir īsts fiksācijas zudums tajā vietā.
+**Dažas sekundes pēc izbraukšanas no bāzes tas apstājās ar „Tikai GPS“ uz ekrāna, un oficiālā lietotne rādīja Fiksēts.** Pirms v2.2.2 precizitātes uzraugs vērtēja tikai pļāvēja pozicionēšanas karodziņu, un šis karodziņš pēc katras izbraukšanas 5–30 sekundes rāda Tikai GPS, kamēr RTK uztvērējs paliek Fiksēts ar centimetru precizitāti. Kopš v2.2.2 spriedums nāk no abiem rādījumiem, tāpēc atjauniniet. Ja tas turpinās, atveriet RTK žurnālus: rinda ar **Poz. kval.** 1 un **RTK** 2 ir tieši šis iekritums, par ko uztvērējs galvoja; rinda ar **Fiksācija** 0 vai 1 un **RTK** 0 ir īsts fiksācijas zudums tajā vietā.
 
 **Iestatīju brīvu robežu, un tas joprojām apstājas.** Versijās pirms v1.39 ļoti slikts rādījums lika
 Toolkit vērtēt lielāko daļu īpašuma uzreiz un piemērot stingrāko robežu, ko tas atrada jebkur, tāpēc
@@ -333,10 +335,14 @@ brīva robeža, kas iestatīta tieši šai vietai, nekad nevarēja stāties spē
 **Tas nekad neapstājas.** Pārliecinieties, ka aizsarga galvenais slēdzis ⚙️ logā ir ieslēgts un ka Toolkit
 patiešām darbojas — aizsargi strādā tikai, kamēr tas darbojas.
 
+**Nejaušas pauzes, abi RTK sargi izslēgti, nekas no oficiālās lietotnes, Turpināt vienmēr darbojas.** Tas bija pretestības noteikums. Pļāvējs ziņo „iestrēdzis – atbrīvojas“ ikreiz, kad tas atkāpjas un pagriežas, lai tiktu kam garām, un katra versija pirms v2.2.3 to pauzēja tajā pašā brīdī, kad šis stāvoklis parādījās — pārtraucot manevru, ko pļāvējs būtu pabeidzis pats —, un ar izslēgtu automātisko turpināšanu tas pēc tam stāvēja pauzēts bez kļūdas koda (tātad bez lietotnes paziņojuma). Vietas ar sliktu RTK to pasliktina: tur pļāvējs vairāk novirzās un slīd. Kopš v2.2.3 noteikums vispirms dod pļāvējam **30 sekundes**, lai tas atbrīvotos pats, kā to dara oficiālā lietotne. Atjauniniet un tad atveriet notikumu žurnālu: katra rinda **Pļaušana pauzēta** tagad pasaka, **kas pauzēja** — Toolkit (un kurš noteikums, sargs vai poga) vai „Toolkit nav devis komandu“, kas nozīmē, ka pļāvējs pauzēja pats vai to izdarīja cita lietotne. Šī rinda ir pirmā, kas jālasa pie jebkuras negaidītas pauzes.
+
 ## 🎮 Tālvadība pārtrauca manu pļaušanu
 
 Novērsts v1.41. Agrāk manuālās vadības pamešana atcēla pļaušanu un atmeta tās progresu. Tagad tā vietā
 tā pļaušanu **aptur pauzē**, tāpēc jūs nospiežat **Turpināt**, un tā turpinās.
+
+Kopš v2.2.3 šī pauze notiek tikai tad, kad pļāvējs tiešām bija tālvadībā. Home Assistant darbības apturēt, dokot un atcelt drošības pēc arī izved pļāvēju no tālvadības režīma, un pirms v2.2.3 šis solis pauzēja pļāvēju, kas vienkārši pļāva. Notikumu žurnāls saka vai nu **Tālvadība pamesta — pļaušana pauzēta**, vai **Tālvadība pamesta — pļaušana netika pauzēta**.
 
 ## 🔒 „Update check failed — certificate verify failed”
 
@@ -378,8 +384,6 @@ Ja failu nevar nolasīt, Toolkit to pasaka, nevis klusām ignorē.
   nevis apgalvo, ka izdevās.
 
 ---
-
-Viss, ko iestatāt, tiek saglabāts pašā Toolkit, tāpēc tas seko jums uz katru pārlūku un tālruni: kartes izskats (satelīts, ielu karte, attēlu avots), pārklājumi, tālvadības braukšanas ātrums, kursorsviras izmērs un atcerētais pļaušanas augstums, kameras keep-alive un piespraustās vadīklas, kalendāra skats, atvērtā Iestatījumu sadaļa, pļaušanas secība un vairākkārtējās pļaušanas piegājieni. Pārlūks, kas iestatīja kartes izskatu pirms v1.54.2, nodod šīs izvēles Toolkit nākamajā atvēršanas reizē.
 
 ## 🪟 Windows Defender atzīmēja instalētāju
 

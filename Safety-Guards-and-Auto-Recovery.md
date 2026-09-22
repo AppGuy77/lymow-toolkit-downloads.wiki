@@ -20,29 +20,16 @@ in plain English, and each part can be turned on or off independently.
 
 ---
 
-## Every safety system stands on its own switch
+## Every fault has its own restart setting
 
-*(v1.55)* There are three independent systems, and turning one off never disables another:
+*(v1.46)* Under **Settings → Warnings & errors**, the errors and warnings the mower can report are
+grouped by the part of the machine they come from — **Blade & cutting, Drive & wheels, Stuck /
+slipping / obstacles, Docking / charging / battery, Navigation & path, Sensors & camera, Internal**.
+Open a category to see what each fault means and choose two things: whether the toolkit restarts the
+mow for it, and **how many times**.
 
-| System | Where | What it does |
-|---|---|---|
-| **Safety auto-pause** | Settings → Warnings & errors | Stops the mower when a fault or resistance appears while it is still driving |
-| **Auto-clear faults and resume** | Settings → Warnings & errors | Clears the error, waits, resumes, confirms, up to **Attempts** times |
-| **RTK precision guard** and **RTK link guard** | Map tab | Pause when the fix or the radio link degrades, resume when it recovers |
-
-A setting that needs another switch is **greyed out until that switch is on, on the same
-screen**, and the toolkit refuses to switch it on otherwise. Before v1.55 the Warnings & errors
-master silently disabled all of the others when it was off.
-
-## Every fault restarts unless you exclude it
-
-*(v1.55)* Under **Settings → Warnings & errors**, one switch (**Auto-clear faults and resume**), one
-**Attempts** count (1 to 100 — there is no "forever") and one **Wait before restart** cover every
-fault. The fault list shows **every code the mower can report**, grouped by the part of the machine
-it comes from — **Blade & cutting, Drive & wheels, Stuck / slipping / obstacles, Docking / charging /
-battery, Navigation & path, RTK & positioning, Sensors & camera, Internal, Other** — and each one is
-restarted unless you switch it off there. A row can carry its own attempt count instead of the
-global one, so a bumper knock can retry a dozen times while a dead camera gets one.
+That means a bumper knock can retry a dozen times while a dead camera does not retry at all. Before
+v1.46 a single switch and a single "max restart tries" box covered every fault at once.
 
 **A fault that is switched OFF is not ignored.** The mower still stops, you are still alerted, and it
 still goes in the Event log. The toolkit simply does not restart it for you — which is exactly how the
@@ -50,17 +37,19 @@ mower behaves without the toolkit installed.
 
 ### On by default
 
-*(v1.55)* **Everything**, except a stop that reports no fault code at all ("Stopped, no fault code
-reported" under Internal), which starts excluded because there is nothing to look up. If you had
-configured individual faults before v1.55, your attempt counts carried over as per-row overrides.
+The jams and snags where restarting on the spot genuinely works: **Mower Stuck (#21, #66), Blade
+Jammed (#45), Bumper Jammed (#44), Slipping (#19, #84), Slipping on the Channel (#83), Channel
+Obstacle (#74, #75), Perimeter Obstacle (#76, #77), Robot Escaping (W#24), Wheel Slip (W#30), Blade
+Stuck (W#32), Blade Over-Current (W#12)**, and the mower's own "stuck — escaping" state.
+
+Everything else is **off** until you switch it on.
 
 ### Faults that always need you
 
-**Lifted, lift blocked, unsafe drop, excessive tilt, out of bounds, and two blade-safety warnings.**
-While one of these is active the toolkit sends the mower **nothing at all** — it will not clear the
-error, will not restart it and will not even pause it. The firmware stopped for a reason, and a
-lifted mower restarting means blades spinning where hands are. They are listed under
-**Safety-critical**, locked, so you can see exactly which faults are yours.
+**Lifted, lift blocked, unsafe drop, excessive tilt and out of bounds.** While one of these is active
+the toolkit sends the mower **nothing at all** — it will not clear the error and will not restart it.
+The firmware stopped for a reason, and a lifted mower restarting means blades spinning where hands
+are. They are not listed in the categories, because there is nothing to configure.
 
 ### How a restart works
 
@@ -96,12 +85,12 @@ v1.46 and now wait for you unless you switch them on.
 
 ### RTK fault recovery
 
-*(v1.55)* The firmware's own RTK and positioning **errors** are rows under **RTK & positioning** in
-the fault list, restarted unless excluded like everything else. What is special about them is
-unchanged: a bad fix is a condition, not an event, so the toolkit waits for the fix to come back and
-**stay** back before each attempt, and a held attempt costs nothing. That is a different thing from
-the precision and link guards below — those watch measured quality and pause until it **recovers**,
-with no counting at all.
+The firmware's own RTK and positioning **errors** are ordinary rows in the fault list now, under **RTK &
+positioning**, recovered unless you exclude them — there is no longer a separate switch on the Map tab.
+What is special about them is unchanged: a bad fix is a **condition, not an event**, so clearing one while
+the fix is still bad only re-raises it. The Toolkit therefore waits for the fix to come back and **stay
+back** before each attempt, and a held attempt costs nothing. That is a different thing from the precision
+and link guards below — those watch measured quality and wait for it to **recover**, with no counting.
 
 ## 🛟 Raise the deck to get unstuck
 
@@ -146,42 +135,35 @@ used to clear instantly whatever you had set there, which made the setting look 
 
 ## Stuck / resistance ("Escaping")
 
-Pauses the mower when it's fighting to free itself, rather than letting it grind away.
+"Stuck — escaping" is the mower's **own maneuver**: it has run into something, and it backs up, turns
+and tries again — usually free within seconds. **Stop the mower when it hits resistance** gives it
+**30 seconds** to work itself free first, the way the official app does, and pauses only if it is
+still stuck after that. Every version before v2.2.3 paused it the instant that state appeared. A
+blade-stall code (a jammed cutter) is still acted on at once. Whether it is restarted afterwards is
+the "Mower stuck — trying to free itself" row under Stuck, slipping & obstacles.
 
-*(v1.56.4)* **"Escaping" is the mower's own move**, so the toolkit no longer pauses it the instant it
-starts. When the mower bumps something and backs up to work itself free, it gets **30 seconds** to get
-out on its own before the resistance rule pauses it — the way the official app does. A mower that is
-still stuck after that, or one reporting a real stuck or jam code, is paused at once as before. This is
-what was behind "random pauses I can't explain", most often where the RTK signal is weak and the mower
-veers and slips more: pausing that move the instant it began could leave the mower parked with no fault
-shown and no notification from the Lymow app. The event log records each move — "working itself free",
-then either the mower freeing itself or the pause — and names what paused the mower for every pause the
-toolkit sends (a pause with no toolkit reason behind it is named as the official app, Home Assistant, or
-a second toolkit on the same account). Leaving remote control no longer pauses a mow that was never under
-remote control.
+The event log records the moment it starts: **Mower hit resistance — letting it free itself**. If you
+see that several times a day in one spot, that spot has an obstacle or a lip the mower keeps catching.
 
 ## 🛰 RTK precision guard
 
 Pauses the mow when **position quality degrades** — bad sky view, drifting fix — and resumes
 when it recovers, so it isn't cutting while it's unsure where it is.
 
-You choose the triggers:
+The guard works on its own: nothing in Settings needs to be on for it. You choose the triggers:
 
 - a **"worse than" precision** slider
-- **pause on Float** fix
+- **pause on Float** fix (the mower's Float reading, roughly 40 cm)
 - **pause on No-fix** (no satellite fix at all, or only plain GPS accurate to meters). Judged from
   two readings: the mower's positioning flag and the RTK receiver's own status, which the guard asks
   for every few seconds — a fresh Fixed or Float reading from the receiver counts as a fix, because
-  the flag alone reads Single point for 5 to 30 seconds after every dock departure while the receiver
-  stays Fixed at centimeter precision (v1.56.3)
+  the flag alone reads GPS only for 5 to 30 seconds after every dock departure while the receiver
+  stays Fixed at centimeter precision (v2.2.2)
 
-*(v1.55)* **Pause on Float works from the mower's real fix-quality numbers.** Earlier versions read a
-Float fix as "RTK fixed" (the mower reports 0 = no signal, 1 = single point, 2 = RTK Float,
-3 = RTK Fixed), so the Float rule could never fire and every screen showed a Float fix in green. A
-Float fix now shows as Float, in orange, everywhere. The guard also reports what it did: a pause
-the mower ignores is logged as `rtk_pause_unconfirmed`, and a Float or No-fix inside the dock grace
-radius is logged as `rtk_guard_blocked` with the reason. While a guard is armed the mower is
-watched every 5 seconds.
+The two extra rules are greyed until the guard itself is on — an option is never switchable without
+the switch it needs, and a tap on a greyed option names that switch. The window shows live what the
+guard sees and would do, every pause is confirmed by the mower's own Paused state, and a pause the
+guard held back (inside the dock skip, while docking) or could not confirm is written to the event log.
 
 Thresholds can be set **per zone or channel** — strict beside a road, loose in the open field —
 with a **grace radius around the dock** where the check is skipped (the fix is normally poor
@@ -280,7 +262,8 @@ the Toolkit do at 3am?" is a question you can actually answer the next morning.
 
 | Guard | Suggested |
 |---|---|
-| Auto-clear faults and resume | **On**, **Attempts** around 5; exclude any fault you would rather look at yourself first |
+| Bumper jam (E44) auto-clear | **On** — it's nearly always a false alarm |
+| Fault restarts | Everything restarts by default now — switch **off** the faults you would rather look at yourself, and keep the global **Attempts** modest (a handful, not dozens) |
 | Blade resistance | **On** |
 | RTK precision guard | **On**, loose globally, strict on zones near roads or drop-offs |
 | RTK link guard | **On** if you've ever had the mower go offline mid-mow — then exempt the specific dead spots you've confirmed on the Link heat map |

@@ -73,7 +73,7 @@ az attól függ, hol ül éppen:
     Google-jelszó, hogy egyszer be lehessen írni.
   - Minden más magától befejeződik – nincs mit másolni vagy beilleszteni.
 
-### Bejelentkezés Apple-lel *(v1.59)*
+### Bejelentkezés Apple-lel *(v2.5)*
 
 Azokhoz a Lymow-fiókokhoz, amelyek Apple-fiókok. Mindenhol működik, ahol a Google-bejelentkezés is – Windowson,
 macOS-en, Linuxon, Dockerben és a Home Assistant-bővítményben –, és ugyanúgy fejeződik be:

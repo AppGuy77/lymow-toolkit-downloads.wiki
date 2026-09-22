@@ -16,6 +16,11 @@ weiterlaufen.
 > neuen Namen, die alten stehen in Klammern. Ist dein Home Assistant älter als 2026.2, suche nach
 > **Add-ons** und **Add-on Store**, wo unten **Apps** und **App Store** steht.
 
+
+> **Kommst du vom v2-Beta-Add-on?** Das Beta-Repository wird geschlossen. Füge unten das offizielle Repository hinzu, installiere
+> **Lymow Toolkit** daraus, dann stoppe und deinstalliere das Beta-Add-on. Es ist ein eigenes Add-on mit eigenen Daten, also
+> melde dich im offiziellen einmal an — lass immer nur eines der beiden laufen (beide nutzen das Host-Netzwerk auf Port 8787).
+
 ## 1. Das Repository hinzufügen
 
 1. Geh in Home Assistant zu **Einstellungen → Apps** und wähle **App installieren**.
@@ -37,7 +42,7 @@ machst du bei Schritt 2 oben weiter.
 Suche **Lymow Toolkit** in der Store-Liste — aktualisiere die Seite, falls es nicht sofort auftaucht —
 und klicke auf **Installieren**.
 
-Die App wird **fertig für deinen Rechner heruntergeladen** (seit v1.56.2 wird nicht mehr auf dem Gerät
+Die App wird **fertig für deinen Rechner heruntergeladen** (seit v2.1.7 wird nicht mehr auf dem Gerät
 gebaut), die erste Installation dauert bei guter Verbindung ein bis zwei Minuten. Home Assistant entfernt
 bei jedem Update das Image der vorherigen Version. Unterstützte Architekturen: `amd64`, `aarch64`, `armv7`.
 
@@ -127,9 +132,8 @@ zu verfolgen: **⋮ → Repositories** → die URL entfernen.
 - **Nach Updates suchen zeigt nichts, und die eigenen Seiten Speicher oder Protokolle von Home Assistant
   öffnen sich nicht** → die Home-Assistant-Platte ist vermutlich voll: unter 2 GB frei verweigert Home Assistant
   Add-on-Updates. Öffne das Toolkit und schau unter **Erweiterte Daten → Toolkit-Computer**, dort steht der freie
-  Platz auf dieser Platte. Versionen vor v1.56.2 ließen pro Update ein Image zurück; räume sie einmalig so auf: installiere das Add-on
-  **Advanced SSH & Web Terminal**, schalte seinen Protection mode aus, öffne es und führe
-  `docker image prune -a -f` aus (oder an einem an der Box angeschlossenen Monitor zuerst `login`), dann starte Home Assistant neu.
+  Platz auf dieser Platte. Versionen vor v2.1.7 ließen pro Update ein Image zurück; räume sie einmalig über die
+  Home-Assistant-Konsole auf (`login`, dann `docker image prune -a -f`) und starte Home Assistant neu.
 - **Die Benutzeroberfläche öffnet sich nicht** → stelle sicher, dass die App **gestartet** ist, und prüfe dann ihren Tab **Protokoll**.
 
 Mehr in **[Fehlerbehebung](Troubleshooting-de)**.

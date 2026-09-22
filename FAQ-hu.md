@@ -107,9 +107,9 @@ Igen – mindkettőt, zónánként és átjárónként. A pontossági határ leh
 ne szüneteltessen egy igazolt LoRa-holttérben, ahol a fűnyíró a kamerájával jól tájékozódik. Ahol a zónák
 átfedik egymást, a legszigorúbb beállítás nyer. Lásd: **[RTK- és kapcsolati hőtérképek](RTK-and-Link-Heat-Maps-hu)**.
 
-**A töltőállomás egy garázsban van, és a fűnyíró nem indul el. Mit állítsak be?**
-Növelje a **Kihagyás a töltőállomás közelében** értékét – a pontosságvédelemnél és a kapcsolatvédelemnél is
-elérhető, legfeljebb 100 m-ig. Ezen a sugáron belül a védelmek hallgatnak, ami helyes: a Lymow saját dokkolása és
+**A dokkolóm egy garázsban van, és a fűnyíró nem indul el. Mit állítsak be?**
+Emelje meg a **Kihagyás a dokkoló közelében** értékét — a pontosságvédelemhez és a kapcsolatvédelemhez is elérhető,
+legfeljebb 15 m. Ezen a sugáron belül a védelmek csendben maradnak, és ez így helyes: a Lymow saját dokkolása és
 indulása a kamerát használja, nem a műholdas fixet.
 
 **Csak megnéztem egy beállítási ablakot, és most megváltoztak a beállításaim.**
@@ -121,9 +121,10 @@ módosításokat, hogy a térkép-előnézet húzás közben frissüljön, ezér
 A Frissesség csak azokat a zónákat írja jóvá, amelyekről egy **befejezett** nyírás ténylegesen jelentette, hogy
 lenyírta. Sosem találgat. Egy megszakított nyírás nem számít.
 
-**Miért van elcsúszva a műholdkép a zónáimhoz képest?**
-A műholdképek általában egy-két méterrel elcsúsznak. A **🔓 Rögzítés / műholdkép igazítása** funkcióval húzza a
-*képet* a helyére – **a zónák sosem mozdulnak**, és az igazítás megjegyzésre kerül. A Toolkit a kerthez és a képforráshoz menti, így minden böngésző és a kert minden fűnyírója ugyanazt az igazított képet mutatja.
+**Miért van a műholdkép eltolódva a zónáimhoz képest?**
+A műholdképek általában kb. egy méterrel el vannak csúszva. A **🔓 Rögzítés / műholdkép igazítása** gombbal húzza a
+*képet* a helyére — **a zónák sosem mozdulnak**. Az igazítás helyszínenként egyetlen beállítás, amelyet az ottani
+összes fűnyíró, minden böngésző és a kamera minitérképei közösen használnak.
 
 **Nyírhatok két különböző térkép zónáit egy menetben?**
 Igen – **Több térkép használata**. A két térképnek ugyanazt a töltőállomást és RTK-bázist kell használnia. A
@@ -155,7 +156,7 @@ Kapcsolja BE **mindkettőt**: a **multicast routing** (általában LAN → IPTV)
 Arról ismerhető fel, hogy ez az ok, hogy a **hivatalos Lymow-alkalmazás WiFi-kamerája is hibázik** – ugyanezt
 igényli. Részletek és egy ismert, működő példa: **[Hibaelhárítás](Troubleshooting-hu)**.
 
-A Toolkit először a saját reléjét próbálja („WiFi a Toolkiten keresztül”: a Toolkit lekéri a kamerát
+A v2.1.8-tól a Toolkit először a saját reléjét próbálja („WiFi a Toolkiten keresztül”: a Toolkit lekéri a kamerát
 az otthoni hálózaton, és továbbadja Önnek), így a multicastot blokkoló router mellett is általában van WiFi-kép –
 a 4G már csak a végső megoldás.
 

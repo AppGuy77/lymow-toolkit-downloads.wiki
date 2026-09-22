@@ -114,10 +114,10 @@ plus strictes près d'une route ; la protection de liaison peut être réglée 
 zone morte LoRa confirmée où la tondeuse se repère bien grâce à sa caméra. Là où des zones se chevauchent, le
 réglage le plus strict l'emporte. Voir **[Cartes de chaleur RTK et de liaison](RTK-and-Link-Heat-Maps-fr)**.
 
-**Ma station est dans un garage et la tondeuse refuse d'en sortir. Que dois-je régler ?**
-Augmentez **Ignorer près de la station** — disponible pour la protection de précision comme pour la protection de liaison, jusqu'à
-100 m. Dans ce rayon, les protections restent silencieuses, ce qui est correct : l'accostage et le départ de Lymow
-utilisent la caméra, pas la position satellite.
+**Ma station est dans un garage et la tondeuse ne part pas. Que régler ?**
+Augmentez **Ignorer près de la station** — disponible pour la protection de précision et la protection de liaison,
+jusqu’à 15 m. Dans ce rayon les protections restent silencieuses, et c’est correct : l’accostage et le départ propres à
+Lymow utilisent la caméra, pas le fix satellite.
 
 **J'ai ouvert une fenêtre de réglages juste pour regarder et mes réglages ont changé.**
 Utilisez **Annuler** au lieu de Terminé — chaque fenêtre de réglages en a un, et il remet tout exactement
@@ -128,9 +128,10 @@ que l'aperçu de la carte se mette à jour pendant que vous faites glisser, c'es
 La fraîcheur ne crédite que les zones qu'une tonte **terminée** a effectivement déclaré avoir coupées. Elle ne
 devine jamais. Une tonte interrompue ne compte pas.
 
-**Pourquoi la photo satellite est-elle décalée par rapport à mes zones ?**
+**Pourquoi la photo satellite est-elle décalée par rapport à mes zones ?**
 L'imagerie satellite est généralement décalée d'un ou deux mètres. Utilisez **🔓 Verrouiller / aligner l'imagerie** pour faire glisser la
-*photo* à sa place — **vos zones ne bougent jamais**, et l'alignement est mémorisé. Il est enregistré dans le Toolkit pour le jardin et la source d'imagerie : chaque navigateur, et chaque tondeuse de ce jardin, affiche la même photo alignée.
+*photo* à sa place — **vos zones ne bougent jamais**. L'alignement est un réglage unique par lieu, partagé
+par toutes les tondeuses qui s'y trouvent, tous les navigateurs et les mini-cartes des caméras.
 
 **Puis-je tondre des zones de deux cartes différentes en une seule fois ?**
 Oui — **Utiliser plusieurs cartes**. Les deux cartes doivent partager la même station et la même base RTK. L'application officielle
@@ -162,7 +163,7 @@ Activez **les deux** : le **multicast routing** (généralement LAN → IPTV) e
 Vous pouvez reconnaître cette cause au fait que **la caméra Wi-Fi de l'application Lymow officielle échoue aussi** — elle
 a besoin de la même chose. Détails et exemple de configuration qui fonctionne : **[Dépannage](Troubleshooting-fr)**.
 
-Le Toolkit essaie d'abord son propre relais (« WiFi via le Toolkit » : le Toolkit récupère la caméra
+Depuis la v2.1.8, le Toolkit essaie d'abord son propre relais (« WiFi via le Toolkit » : le Toolkit récupère la caméra
 sur votre réseau domestique et vous la retransmet), si bien qu'un routeur qui bloque le multicast obtient malgré tout
 une image WiFi dans la plupart des cas — la 4G n'est plus qu'un dernier recours.
 

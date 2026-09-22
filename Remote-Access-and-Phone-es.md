@@ -93,6 +93,27 @@ internet y una máquina con cuchillas.
 No hay ninguna cuenta compartida ni ningún servicio de terceros que guarde tus credenciales de Lymow — el
 enlace solo hace de túnel hasta *tu* toolkit — pero la exposición es real, así que haz que la contraseña valga.
 
+### Qué verá tu cortafuegos
+
+El acceso remoto es **una única conexión SSH saliente** desde el ordenador que ejecuta el toolkit hacia
+**`relay.lymowtk.cc`, puerto 2222** — un túnel inverso que se mantiene abierto mientras el interruptor está activado. Nada
+escucha conexiones entrantes en tu lado, y no se abre ningún puerto en tu router. Productos de seguridad
+como Firewalla pueden mostrarla como una conexión de cliente SSH persistente; ese es el toolkit.
+El nombre que un cortafuegos muestra junto a ella es la propia dirección del servidor relay.
+
+El toolkit **verifica la identidad del relay** en cada conexión. Fija la clave de host SSH del relay —
+publicada por el broker del toolkit e incluida también dentro del toolkit — y se niega a conectar si la
+clave llega a ser distinta, así que nada puede interponerse entre tu toolkit y el relay. La huella del relay,
+por si quieres comprobarla tú mismo:
+
+```
+SHA256:PSTo1ssm3beH/0Q4asoFhqU9pafA2Na16D3YlzUsDTg  (ED25519)
+ssh-keyscan -p 2222 -t ed25519 relay.lymowtk.cc | ssh-keygen -lf -
+```
+
+Una discrepancia se muestra como ❌ **La identidad del relé no coincide: conexión rechazada** junto al interruptor Acceso remoto.
+El toolkit vuelve a comprobar la clave publicada cada minuto y se reconecta por sí solo en cuanto vuelven a coincidir.
+
 ### Desactivarlo
 
 Desactiva el enlace remoto en **[Ajustes](Settings-Tab-es)**. En Linux y macOS también puedes saltarte

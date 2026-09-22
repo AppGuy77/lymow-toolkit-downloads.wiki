@@ -20,21 +20,16 @@ in parole semplici, e ogni parte può essere attivata o disattivata in modo indi
 
 ---
 
-## Ogni sistema di sicurezza ha il proprio interruttore
+## Ogni errore ha la sua impostazione di riavvio
 
-*(v1.55)* Ci sono tre sistemi indipendenti, e spegnerne uno non disattiva mai un altro:
+*(v1.46)* In **Impostazioni → Avvisi ed errori**, gli errori e gli avvisi che il robot può segnalare sono
+raggruppati per la parte della macchina da cui provengono — **Lame e taglio, Trazione e ruote, Bloccato /
+slittamento / ostacoli, Rientro / ricarica / batteria, Navigazione e percorso, Sensori e telecamera, Interno**.
+Apri una categoria per vedere cosa significa ogni errore e scegliere due cose: se il Toolkit riavvia il
+taglio per quell'errore, e **quante volte**.
 
-| Sistema | Dove | Cosa fa |
-|---|---|---|
-| **Pausa automatica di sicurezza** | Impostazioni → Avvisi ed errori | Ferma il robot quando compare un guasto o una resistenza mentre sta ancora muovendosi |
-| **Cancella i guasti e riprendi automaticamente** | Impostazioni → Avvisi ed errori | Cancella l'errore, attende, riprende, conferma, fino a **Tentativi** volte |
-| **Protezione precisione RTK** e **protezione collegamento RTK** | Scheda Mappa | Mettono in pausa quando il fix o il collegamento radio peggiora, riprendono quando si ripristina |
-
-Un'impostazione che richiede un altro interruttore è **disattivata finché quell'interruttore non è acceso, nella stessa schermata**, e altrimenti il Toolkit rifiuta di accenderla. Prima della v1.55 l'interruttore principale di Avvisi ed errori disattivava silenziosamente tutti gli altri quando era spento.
-
-## Ogni guasto viene riavviato a meno che tu non lo escluda
-
-*(v1.55)* In **Impostazioni → Avvisi ed errori**, un interruttore (**Cancella i guasti e riprendi automaticamente**), un numero di **Tentativi** (da 1 a 100 – non esiste «per sempre») e un'**Attesa prima del riavvio** coprono ogni guasto. L'elenco guasti mostra **ogni codice che il robot può segnalare**, raggruppato per la parte della macchina da cui proviene – **Lama e taglio, Trazione e ruote, Blocco / slittamento / ostacoli, Base / ricarica / batteria, Navigazione e percorso, RTK e posizionamento, Sensori e telecamera, Interno, Altri** – e ciascuno viene riavviato a meno che tu non lo spenga lì. Una riga può avere un proprio numero di tentativi invece di quello globale, così un urto del paraurti può riprovare una dozzina di volte mentre una telecamera guasta ne ha uno.
+Questo significa che un urto del paraurti può essere ritentato una dozzina di volte mentre una telecamera morta non viene ritentata affatto. Prima
+della v1.46 un solo interruttore e una sola casella «tentativi massimi di riavvio» coprivano tutti gli errori insieme.
 
 **Un errore DISATTIVATO non viene ignorato.** Il robot si ferma comunque, tu vieni comunque avvisato, e
 finisce comunque nel Registro eventi. Il Toolkit semplicemente non lo riavvia al posto tuo — che è esattamente come si
@@ -42,11 +37,19 @@ comporta il robot senza il Toolkit installato.
 
 ### Attivi per impostazione predefinita
 
-*(v1.55)* **Tutto**, tranne un arresto che non segnala alcun codice di guasto («Fermato, nessun codice di guasto segnalato» sotto Interno), che parte escluso perché non c'è nulla da consultare. Se avevi configurato singoli guasti prima della v1.55, i tuoi numeri di tentativi sono stati mantenuti come sovrascritture per riga.
+Gli inceppamenti e gli intoppi per cui riavviare sul posto funziona davvero: **Robot bloccato (#21, #66), Lame
+inceppate (#45), Paraurti bloccato (#44), Slittamento (#19, #84), Slittamento nel corridoio (#83), Ostacolo nel
+corridoio (#74, #75), Ostacolo sul perimetro (#76, #77), Il robot si sta liberando (W#24), Slittamento ruote (W#30), Lame
+bloccate (W#32), Sovracorrente lame (W#12)**, e lo stato «bloccato — si sta liberando» del robot stesso.
+
+Tutto il resto è **disattivato** finché non lo attivi tu.
 
 ### Errori che hanno sempre bisogno di te
 
-**Sollevato, sollevamento bloccato, pendenza pericolosa, inclinazione eccessiva, fuori dai confini e due avvisi di sicurezza delle lame.** Finché uno di questi è attivo il Toolkit non invia **assolutamente nulla** al robot – non cancella l'errore, non lo riavvia e nemmeno lo mette in pausa. Il firmware si è fermato per un motivo, e un robot sollevato che riparte significa lame che girano dove ci sono le mani. Sono elencati sotto **Critico per la sicurezza**, bloccati, così vedi esattamente quali guasti spettano a te.
+**Sollevato, sollevamento bloccato, caduta pericolosa, inclinazione eccessiva e fuori dai confini.** Mentre uno di questi è attivo
+il Toolkit non invia al robot **assolutamente nulla** — non cancellerà l'errore e non lo riavvierà.
+Il firmware si è fermato per un motivo, e un robot sollevato che riparte significa lame che girano dove ci sono
+le mani. Non compaiono nelle categorie, perché non c'è nulla da configurare.
 
 ### Come funziona un riavvio
 
@@ -82,7 +85,7 @@ e ora aspettano te, a meno che tu non li attivi.
 
 ### Ripristino dopo errore RTK
 
-*(v1.55)* Gli **errori** RTK e di posizionamento del firmware stesso sono righe sotto **RTK e posizionamento** nell'elenco guasti, riavviati se non esclusi come tutto il resto. Ciò che li rende speciali è invariato: un fix scadente è una condizione, non un evento, quindi il Toolkit attende che il fix torni e **resti** prima di ogni tentativo, e un tentativo trattenuto non costa nulla. È una cosa diversa dalle protezioni di precisione e collegamento qui sotto – quelle osservano la qualità misurata e mettono in pausa finché non si **ripristina**, senza contare nulla.
+Gli **errori** di RTK e posizionamento del firmware sono ora righe ordinarie nell'elenco dei guasti, sotto **RTK e posizionamento**, riavviati a meno che non li escludi — non c'è più un interruttore separato nella scheda Mappa. Ciò che hanno di speciale non cambia: un fix scadente è una **condizione, non un evento**, quindi cancellarne uno mentre il fix è ancora scadente lo fa solo riapparire. Il Toolkit attende perciò che il fix torni e **resti** prima di ogni tentativo, e un tentativo trattenuto non costa nulla. È una cosa diversa dalle guardie di precisione e di collegamento qui sotto — quelle sorvegliano la qualità misurata e aspettano che si **riprenda**, senza contare.
 
 ## 🛟 Alza il piatto per liberarsi
 
@@ -127,22 +130,26 @@ cancellava all'istante qualunque cosa avessi impostato lì, il che faceva sembra
 
 ## Bloccato / resistenza («Si sta liberando»)
 
-Mette in pausa il robot quando sta lottando per liberarsi, invece di lasciarlo consumarsi.
+«Bloccato: si libera» è la **manovra propria** del robot: ha urtato qualcosa, indietreggia, gira e riprova — di solito libero in pochi secondi. **Ferma il robot quando incontra resistenza** gli concede prima **30 secondi** per liberarsi da solo, come fa l'app ufficiale, e lo mette in pausa solo se dopo è ancora bloccato. Tutte le versioni precedenti alla v2.2.3 lo mettevano in pausa nell'istante in cui compariva quello stato. Un codice di blocco lama (lama inceppata) viene comunque trattato subito. Il riavvio successivo lo decide la riga «Robot bloccato: sta cercando di liberarsi» in Blocchi, slittamenti e ostacoli.
 
-*(v1.56.4)* **«Escaping» è la manovra del robot stesso**, quindi il Toolkit non lo mette più in pausa nell'istante in cui inizia. Quando il robot urta qualcosa e indietreggia per liberarsi, ha **30 secondi** per uscirne da solo prima che la regola di resistenza lo metta in pausa, proprio come fa l'app ufficiale. Un robot ancora bloccato dopo quel tempo, o che segnala un vero codice di blocco o inceppamento, viene messo in pausa subito come prima. È questo che stava dietro alle «pause casuali che non so spiegarmi», soprattutto dove il segnale RTK è debole e il robot devia e slitta di più: interrompere quella manovra nell'istante in cui iniziava poteva lasciare il robot fermo senza alcun errore mostrato e senza notifica dall'app Lymow. Il registro eventi annota ogni manovra — «si sta liberando», poi il robot che si libera oppure la pausa — e per ogni pausa inviata dal Toolkit nomina che cosa ha messo in pausa il robot (una pausa senza un motivo del Toolkit è indicata come l'app ufficiale, Home Assistant o un secondo Toolkit sullo stesso account). Uscire dal controllo remoto non mette più in pausa un taglio che non è mai stato sotto controllo remoto.
+Il registro eventi annota il momento in cui inizia: **Il robot ha incontrato resistenza — lo si lascia liberare**. Se lo vedi più volte al giorno nello stesso punto, quel punto ha un ostacolo o un bordo in cui il robot continua a impigliarsi.
 
 ## 🛰 Protezione precisione RTK
 
 Mette in pausa il taglio quando **la qualità della posizione peggiora** — cielo poco visibile, posizione che deriva — e riprende
 quando si ripristina, così non taglia mentre non è sicuro di dove si trova.
 
-Scegli tu cosa la attiva:
+La protezione funziona da sola: nulla nelle Impostazioni deve essere attivo. Scegli tu gli inneschi:
 
 - un cursore **«precisione peggiore di»**
-- **pausa con posizione Float**
-- **pausa su Nessuna posizione** (nessuna posizione satellitare, o Punto singolo semplice preciso al metro). Giudicata da due letture: l'indicatore di posizionamento del robot e lo stato del ricevitore RTK stesso, richiesto dalla protezione ogni pochi secondi — una lettura recente Fisso o Float del ricevitore conta come posizione, perché l'indicatore da solo mostra Punto singolo per 5-30 secondi dopo ogni partenza dalla base mentre il ricevitore resta Fisso con precisione centimetrica (v1.56.3)
+- **pausa su fix Float** (la lettura Float del robot, circa 40 cm)
+- **pausa su Nessuna posizione** (nessuna posizione satellitare, o solo GPS semplice preciso al metro). Giudicata da due letture: l'indicatore di posizionamento del robot e lo stato del ricevitore RTK stesso, richiesto dalla protezione ogni pochi secondi — una lettura recente Fisso o Float del ricevitore conta come posizione, perché l'indicatore da solo mostra Solo GPS per 5-30 secondi dopo ogni partenza dalla base mentre il ricevitore resta Fisso con precisione centimetrica (v2.2.2)
 
-*(v1.55)* **La pausa su Float funziona con i numeri reali di qualità del fix del robot.** Le versioni precedenti leggevano un fix Float come «RTK fixed» (il robot riporta 0 = nessun segnale, 1 = punto singolo, 2 = RTK Float, 3 = RTK Fixed), così la regola Float non poteva mai scattare e ogni schermata mostrava un fix Float in verde. Un fix Float ora si mostra come Float, in arancione, ovunque. La protezione riporta anche cosa ha fatto: una pausa che il robot ignora viene registrata come `rtk_pause_unconfirmed`, e un Float o Nessun fix entro il raggio di tolleranza della base come `rtk_guard_blocked` con il motivo. Finché una protezione è armata il robot viene controllato ogni 5 secondi.
+Le due regole aggiuntive sono in grigio finché la protezione stessa non è attiva — un’opzione non è mai attivabile
+senza l’interruttore di cui ha bisogno, e un tocco su un’opzione in grigio nomina quell’interruttore. La finestra
+mostra dal vivo cosa la protezione vede e farebbe, ogni pausa è confermata dallo stato In pausa del robot stesso, e una
+pausa che la protezione ha trattenuto (nel raggio di esclusione della base, durante l’aggancio) o non ha potuto
+confermare viene scritta nel registro eventi.
 
 Le soglie possono essere impostate **per zona o per corridoio** — severe accanto a una strada, permissive in campo aperto —
 con un **raggio di tolleranza attorno alla base** dove il controllo viene saltato (la posizione è normalmente scadente
@@ -241,7 +248,8 @@ fatto il Toolkit alle 3 di notte?» è una domanda a cui puoi davvero rispondere
 
 | Protezione | Consigliato |
 |---|---|
-| Cancella i guasti e riprendi automaticamente | **Acceso**, **Tentativi** circa 5; escludi ogni guasto che preferisci guardare prima di persona |
+| Cancellazione automatica paraurti bloccato (E44) | **On** — è quasi sempre un falso allarme |
+| Riavvii dei guasti | Ora tutto si riavvia per impostazione predefinita — disattiva i guasti che preferisci esaminare tu stesso, e mantieni i **Tentativi** globali modesti (una manciata, non decine) |
 | Resistenza delle lame | **On** |
 | Protezione precisione RTK | **On**, permissiva a livello globale, severa nelle zone vicino a strade o dislivelli |
 | Protezione collegamento RTK | **On** se ti è mai capitato che il robot andasse offline a metà taglio — poi escludi le zone d'ombra specifiche che hai confermato sulla mappa di calore collegamento |

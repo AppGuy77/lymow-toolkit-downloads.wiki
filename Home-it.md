@@ -42,6 +42,11 @@ Inoltre: **[Aggiornamento](Updating-it)** · **[Disinstallazione](Uninstalling-i
 
 ---
 
+## Fleet Mode (v2)
+
+Gestire due o più robot come uno solo: **[Fleet Mode](Fleet-Mode-it)** — posizioni, la mappa della flotta, i controlli di flotta,
+le schede per robot, il Calendario di flotta, la griglia delle telecamere e le impostazioni trasmesse.
+
 ## Come si usa — le cinque schede
 
 La dashboard ha cinque schede. Ognuna ha qui la sua pagina:
@@ -68,6 +73,7 @@ Ogni termine dell'app è definito **dentro l'app** — tocca **📖** accanto al
 
 ## Quando qualcosa non va
 
+- **[Notifiche push](Push-Notifications-it)** — notifiche sulla schermata di blocco senza app e senza Home Assistant, attraverso il browser del telefono
 - **[Risoluzione dei problemi](Troubleshooting-it)** — inizia da qui.
 - **[FAQ](FAQ-it)** — le domande più frequenti.
 - **[Segnalare bug e problemi di sicurezza](Reporting-Bugs-and-Security-it)** — come segnalare e cosa non incollare mai in pubblico.

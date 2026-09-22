@@ -12,6 +12,14 @@ nereikės iš naujo prisijungti ar atkurti tvarkaraščių.
 
 Kas pasikeitė kiekvienoje versijoje, žr. **[Versijų istorija](Release-History)**.
 
+## Pereinant iš v2 Beta
+
+v2.7.0 yra paskutinė beta kanalo laida; kanalas uždaromas praėjus dviem savaitėms po jos išleidimo. Windows, Linux ar macOS
+diegimas, įsidiegęs v2.7.0 atnaujinimą, nuo tada pats seka oficialias laidas — nieko daryti nereikia. Home
+Assistant priedas ir Docker patys persijungti negali: eilutė „Pereiti į oficialią saugyklą“ po antrašte lieka, kol
+diegimas neveikia iš oficialios saugyklos ar atvaizdo. Abu žingsnius rasite puslapyje [Beta](Beta-lt).
+Jūsų duomenys išsaugomi bet kuriuo atveju.
+
 ## Atnaujinimo pranešimas
 
 Kai yra nauja versija, antraštėje šalia **📖** atsiranda mirksintis **⚠️**.

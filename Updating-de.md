@@ -11,6 +11,14 @@ deine Zeitpläne neu anlegen.
 
 Was sich in jeder Version geändert hat, steht in der **[Versionshistorie](Release-History)**.
 
+## Kommst du von der v2-Beta
+
+v2.7.0 ist der letzte Build auf dem Beta-Kanal, der zwei Wochen nach seiner Veröffentlichung schließt. Eine Windows-, Linux- oder macOS-
+Installation, die das Update auf v2.7.0 übernommen hat, folgt von da an von selbst den offiziellen Versionen — nichts zu tun. Das Home-
+Assistant-Add-on und Docker können nicht von selbst wechseln: Eine Zeile „Zum offiziellen Repository wechseln“ unter der
+Kopfzeile bleibt, bis die Installation aus dem offiziellen Repository oder Image läuft. Siehe [Beta](Beta-de) für die zwei Schritte.
+Deine Daten bleiben in jedem Fall erhalten.
+
 ## Der Update-Hinweis
 
 Ein blinkendes **⚠️** erscheint neben dem **📖** in der Kopfzeile, wenn eine neue Version verfügbar ist.

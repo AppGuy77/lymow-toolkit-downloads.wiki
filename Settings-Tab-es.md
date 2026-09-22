@@ -42,14 +42,13 @@ El grande, y el motivo por el que mucha gente instala el Toolkit. Vigila el esta
 con mal GPS y reanuda cuando las cosas se recuperan. Nunca cambia lo que el robot *detecta*; decide
 qué pasa a continuación.
 
-*(v1.55)* Dos sistemas **independientes**, cada uno con su propio interruptor:
+*(v1.46)* **Cada fallo tiene su propio interruptor y su propio número de intentos de reinicio**, agrupados por la
+parte de la máquina de la que procede. Abre una categoría para ver qué significa cada fallo y elegir qué hace el
+Toolkit al respecto. Un fallo **desactivado** no se ignora: el robot sigue deteniéndose y tú sigues
+recibiendo el aviso; simplemente no se reinicia por ti.
 
-- **Pausa automática de seguridad** – detener el cortacésped cuando aparece un fallo o resistencia mientras aún se mueve. Su interruptor gobierna solo esas dos reglas.
-- **Borrar fallos y reanudar automáticamente** – borra el error, espera, reanuda, confirma que el cortacésped trabaja y repite hasta **Intentos** veces. **Todos los fallos que el cortacésped puede comunicar se reinician salvo que los excluyas** en la lista de fallos, que los muestra todos agrupados por la parte de la máquina de la que proceden. Una fila puede tener su propio número de intentos en lugar del global. Un fallo **desactivado** no se ignora – el cortacésped sigue deteniéndose y se te sigue avisando; solo que no se reinicia por ti.
-
-Apagar un sistema nunca desactiva el otro. Un ajuste que necesita otro interruptor aparece en gris hasta que ese interruptor está activado – siempre en la misma pantalla – y el Toolkit se niega a activarlo si no.
-
-**Algunos fallos siempre te necesitan** – levantado, inclinado, pendiente insegura, fuera de límites. Están listados bajo **Crítico para la seguridad**, bloqueados: el Toolkit no envía nada al cortacésped mientras uno esté activo.
+**Algunos fallos siempre requieren tu intervención** — levantado, inclinado, desnivel peligroso, fuera de límites. El Toolkit no envía
+nada en absoluto al robot mientras uno de ellos está activo.
 
 Solo funciona mientras el Toolkit está en marcha, que es por lo que importa el servicio siempre activo.
 
@@ -67,10 +66,21 @@ Desactívalo si prefieres que el Toolkit ponga de nuevo en marcha, allí donde e
 ## 💾 Mapas: copia de seguridad y restauración ✅
 
 Haz una copia de seguridad de tu mapa actual, **da nombre** a tus copias, **restaura** un mapa guardado y **copia un mapa
-entre dos robots** que compartan la misma base RTK. **Descargar todos tus mapas a este PC** los guarda
-en la carpeta de Descargas de tu navegador como un `.zip` (solo en navegadores de escritorio).
+entre dos robots** que compartan la misma base RTK. Las copias de seguridad son puntos de restauración en la nube, así que puedes
+restaurarlas en el mismo robot o en otro que tengas.
 
 👉 **[Mapas, zonas y copias de seguridad](Maps-Zones-and-Backups-es)**
+
+## 📷 Cámara — niveles de señal 🧰
+
+Cuando la cámara en vivo pierde la imagen reconecta por sí sola, y Auto cambia entre WiFi y 4G por su cuenta. Los niveles que gobiernan ambas cosas se ajustan aquí, **por cortacésped**, y se guardan en el propio Toolkit, de modo que cada navegador y dispositivo desde el que inicie sesión usa los mismos niveles y una actualización los conserva. Los valores predeterminados son exactamente lo que el Toolkit hacía antes de estos controles.
+
+- **Solo WiFi — reconectar cuando la señal WiFi sea al menos** (predeterminado -70 dBm). Bájelo hacia -95 dBm si su cortacésped trabaja con señal débil en parte del jardín y allí la cámara nunca volvía sola.
+- **Esperar una señal 4G mínima antes de cada reintento 4G** (apagado por defecto: una imagen 4G perdida se reintenta cada 5 segundos). Enciéndalo para que cada reintento espere al nivel 4G del control deslizante que aparece.
+- **Auto — dejar el WiFi por 4G según**: **Fotogramas perdidos** (predeterminado, 5 por segundo respecto al ritmo normal de la imagen) o **Señal WiFi (dBm)**. Cada opción muestra su propio control deslizante. Una imagen por debajo de 3 fotogramas por segundo siempre es motivo para cambiar.
+- **Auto — volver al WiFi cuando la señal WiFi sea al menos** (predeterminado -70 dBm). Siempre se mantiene al menos 5 dBm por encima del nivel de salida, para que Auto no pueda ir y volver; el Toolkit lo dice cuando mueve uno para mantener la separación.
+
+Una línea en vivo sobre los controles muestra la señal WiFi y 4G actual del cortacésped y, mientras funciona una imagen WiFi de Auto, su ritmo de fotogramas y los perdidos, para que elija un nivel con el número real delante. **Restaurar valores predeterminados** devuelve un cortacésped al comportamiento anterior a 2.1.5. dBm es la intensidad de señal: más cerca de 0 es más fuerte, -65 dBm fuerte, -95 dBm muy débil.
 
 ## 🌍 Cuenta ✅
 
@@ -78,35 +88,11 @@ Inicia sesión desde **cualquier región** — EE. UU., Europa, Sídney, Hong Ko
 en la cabecera para cambiar de región o de cuenta. Si tu robot no aparece en la lista, la
 región es casi siempre el motivo. Consulta **[Primer arranque e inicio de sesión](First-Run-and-Sign-In-es)**.
 
-## 📶 Cámara — niveles de señal 🧰
-
-*(v1.56)* Cuándo reconecta la cámara en directo, y cuándo **Auto** cambia entre Wi-Fi y 4G, eran
-hasta ahora cifras fijas dentro del Toolkit. Ahora las fijas tú, **por cortacésped**, y se guardan en
-el propio Toolkit — así todos los navegadores y teléfonos desde los que inicies sesión usan los mismos
-niveles, y una actualización los conserva. Los valores predeterminados son exactamente lo que hacía el
-Toolkit antes de existir estos controles, así que nada cambia hasta que muevas un control.
-
-| Control | Predeterminado | Qué hace |
-|---|---|---|
-| **Solo Wi-Fi — reconectar cuando la señal Wi-Fi sea al menos** | -70 dBm | Tras perder la imagen en el modo solo Wi-Fi, el Toolkit espera a que el cortacésped responda en tu red con esta señal o mejor, dos veces seguidas, y entonces reconecta por sí solo. Bájalo (hacia -95 dBm) si tu cortacésped trabaja con señal débil en una parte del jardín y la cámara nunca volvió allí. |
-| **Esperar una señal 4G mínima antes de cada reintento 4G** | Apagado | Apagado: una imagen 4G perdida se reintenta cada 5 segundos sea cual sea la señal. Encendido: cada reintento espera primero a que la señal 4G del cortacésped alcance el control que aparece entonces (predeterminado -90 dBm). Un cortacésped que no informa de ningún valor 4G reintenta igualmente a tiempo. |
-| **Auto — dejar la Wi-Fi por el 4G según** | Fotogramas perdidos, 5 por segundo | Qué hace que Auto abandone la imagen Wi-Fi. **Fotogramas perdidos** juzga la propia imagen: dos segundos seguidos perdiendo más que la cifra del control respecto a su frecuencia normal (la imagen va a unos 10 fotogramas por segundo, así que 5 es la mitad) cambian a 4G. **Señal Wi-Fi (dBm)** juzga la señal que informa el cortacésped: tres lecturas seguidas en o por debajo del control cambian, y una señal ya así de baja al abrir la cámara va directamente a 4G. Una imagen por debajo de 3 fotogramas por segundo siempre es motivo para cambiar. |
-| **Auto — volver a la Wi-Fi cuando la señal Wi-Fi sea al menos** | -70 dBm | Mientras Auto está en 4G comprueba cada 8 segundos; dos comprobaciones seguidas con esta señal o mejor devuelven la imagen a la Wi-Fi y dejan de usar datos móviles. Siempre se mantiene al menos 5 dBm por encima del nivel de salida para que Auto no pueda ir y venir — mueve un control y el otro le sigue, y el Toolkit te lo dice. |
-
-**Ahora mismo** muestra las lecturas Wi-Fi y 4G actuales del cortacésped (y, mientras corre una
-imagen Wi-Fi en Auto, su frecuencia de fotogramas y los perdidos), para que fijes un nivel con la
-cifra real delante. **Restaurar valores predeterminados** devuelve ese cortacésped a las cifras de
-arriba.
-
-dBm es la intensidad de señal y es negativa: **cuanto más cerca de 0, más fuerte** — -65 dBm es
-fuerte, -95 dBm muy débil. La propia cámara en directo, y la elección Auto / Wi-Fi / 4G, están en la
-**[pestaña Remoto](Remote-Tab-es)**.
-
 ## 🌙 Conducir de noche con luces 🧰
 
-Este es el **Modo faros** propio del robot (el mismo ajuste que en la aplicación de Lymow), configurado desde aquí.
-El Toolkit escribe la franja **en el robot**, comprueba que el robot la ha aceptado y después el robot
-la ejecuta por sí solo, con el Toolkit abierto o no. *(v1.60)*
+Es el propio **Modo de faros** del robot (el mismo ajuste que en la app de Lymow), configurado desde aquí.
+El Toolkit escribe la franja **en el robot**, comprueba que el robot la ha aceptado, y el robot la
+ejecuta después por sí solo — con el Toolkit abierto o no. *(v2.7)*
 
 Elige un **Modo**:
 
@@ -197,7 +183,7 @@ guardado una vez que el robot lo confirma.
 Los desplegables ya no muestran «Seleccionar…»: cada uno arranca en el ajuste real de tu robot. Hasta que el robot
 no haya informado de uno, el control espera en lugar de mostrar un valor que no ha confirmado.
 
-## 📱 Teléfono y acceso remoto 🧰
+## 📱 Acceso desde el móvil y notificaciones 🧰
 
 Un enlace seguro y gratuito para llegar al Toolkit desde cualquier sitio —**sin cuenta que crear, sin configurar el
 router, sin redirección de puertos**— más un **código QR** para añadirlo a la pantalla de inicio de tu teléfono como
@@ -209,6 +195,13 @@ se **verifica que realmente conecta antes de mostrar el QR**, así que nunca esc
 👉 **[Acceso remoto y tu teléfono](Remote-Access-and-Phone-es)** — incluido lo que significa para la
 seguridad y cómo desactivarlo.
 
+Las **notificaciones push** viven en la misma sección: notificaciones en la pantalla de bloqueo sin app y sin Home
+Assistant, a través del propio navegador del móvil, gratis. Actívalas desde el móvil: abre el Toolkit desde su
+enlace remoto https, añádelo a la pantalla de inicio (un toque en Android; dos toques en iPhone, se muestran en la página)
+y pulsa **Activar para este móvil**. Los mismos mensajes y la misma lista **Qué notificaciones** que el
+canal de Home Assistant; un solo canal a la vez. Página completa: **[Notificaciones push](Push-Notifications-es)**.
+
+
 ## 🌱 Umbrales de frescura 🧰
 
 Cuántos días antes de que una zona se ponga naranja, y cuántos antes de que se ponga roja. Se trata en
@@ -216,7 +209,10 @@ Cuántos días antes de que una zona se ponga naranja, y cuántos antes de que s
 
 ## 🛰 Precisión RTK y límites de enlace 🧰
 
-Cuánta precisión debe tener el fix GPS antes de que el Toolkit pause el cortacésped, y qué hace un enlace de radio caído – ambos ajustables **por zona o canal**, no solo globalmente, más una distancia «omitir cerca de la base» para cada uno. Estos controles están en los ajustes **Mapa de precisión (🛰)** y **Mapa de enlace (📡)** del mapa, donde puedes ver y seleccionar las zonas. *(v1.55)* Cada protección funciona con su propio interruptor – ya no necesita que el interruptor principal de Avisos y errores esté activado.
+Cómo de precisa debe ser la posición GPS antes de que el Toolkit pause el robot, y qué ocurre cuando se cae el enlace
+de radio; ambas cosas configurables **por zona o por pasillo**, no solo de forma global, además de una distancia de «omitir cerca
+de la estación» para cada una. Estos controles están en los ajustes del **Mapa de calor de precisión (🛰)** y del **Mapa de calor del enlace (📡)**
+del mapa, donde puedes ver y seleccionar las zonas.
 
 👉 **[Mapas de calor de RTK y del enlace](RTK-and-Link-Heat-Maps-es)**
 
@@ -266,4 +262,5 @@ Algunas cosas están donde se usan, en lugar de en Ajustes:
 | Velocidad de cuchillas por zona, límites RTK por zona | Ajustes de las capas del mapa — **[Mapas de calor de RTK](RTK-and-Link-Heat-Maps-es)** |
 | Color de la pintura de lo cortado y borrado | La fila de capas del mapa — **[Resumen](Overview-Tab-es)** |
 | Elección de Wi-Fi/4G de la cámara | **[Pestaña Control remoto](Remote-Tab-es)** |
+| Niveles de señal de la cámara — nivel de reconexión, 4G mínimo, cuándo Auto sale y vuelve | Sección **Cámara** más arriba |
 | Programaciones | **[Calendario](Calendar-and-Scheduling-es)** |

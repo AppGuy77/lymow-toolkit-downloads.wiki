@@ -12,6 +12,14 @@ jamais à vous reconnecter ni à refaire vos programmations.
 
 Consultez l'**[Historique des versions](Release-History)** pour savoir ce qui a changé dans chaque version.
 
+## Vous venez de la Bêta v2
+
+La v2.7.0 est la dernière version du canal bêta, qui ferme deux semaines après sa sortie. Une installation Windows, Linux ou macOS
+qui a pris la mise à jour v2.7.0 suit ensuite d'elle-même les versions officielles — rien à faire. Le module complémentaire
+Home Assistant et Docker ne peuvent pas basculer tout seuls : une ligne « Passer au dépôt officiel » sous l'en-tête
+reste affichée tant que l'installation ne tourne pas depuis le dépôt ou l'image officiels. Voir [Bêta](Beta-fr) pour les deux étapes.
+Vos données sont conservées dans tous les cas.
+
 ## L'avis de mise à jour
 
 Un **⚠️** clignotant apparaît à côté du **📖** dans l'en-tête quand une nouvelle version est disponible.

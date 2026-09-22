@@ -10,7 +10,13 @@ Mira a través de la cámara del robot y condúcelo tú mismo.
 
 ## Cámara en directo y conducción 🧰
 
-Mira la cámara en directo y conduce con un joystick en pantalla. Las **flechas solo se desbloquean cuando la cámara está realmente en directo**, así siempre ves adónde lo mandas. *(v1.55)* **Sin imagen no se conduce:** el cortacésped solo puede conducirse mientras llega una imagen en directo – la misma regla que siempre han tenido las cuchillas – y se aplica en el servidor, no solo en el navegador. Una imagen congelada desactiva el joystick en segundos, detiene las cuchillas y sale del control remoto. Gira el teléfono – o pulsa el botón **⛶** sobre la imagen en un ordenador – para una vista a pantalla completa con un minimapa de posición. En teléfonos es la **pantalla completa real** de tu teléfono (las barras del navegador desaparecen; el iPhone puede pedir un toque). Si el teléfono sale de pantalla completa – teclado, notificación, un deslizamiento accidental – un botón **⛶** centrado en la imagen te devuelve directamente. **✕ Salir** se mantiene fuera hasta que vuelvas a girar o toques **⛶** tú mismo.
+Mira la cámara en directo y conduce con un joystick en pantalla. Las **flechas solo se desbloquean cuando la
+cámara está realmente en directo**, así que siempre puedes ver adónde lo mandas. Gira el móvil —
+o pulsa el botón **⛶** sobre la imagen en un ordenador — para una vista a pantalla completa con un minimapa
+de posición. En el móvil es la **pantalla completa real** de tu teléfono (las barras del navegador desaparecen;
+el iPhone puede pedir un toque). Si el móvil sale de pantalla completa — teclado, notificación, un
+deslizamiento accidental — un botón **⛶** centrado sobre la imagen te devuelve directamente. Pulsar
+**✕ Salir** te mantiene fuera hasta que vuelvas a girar el móvil o toques **⛶** tú mismo.
 
 La **velocidad de conducción** se ajusta ahí mismo, en la pestaña Control remoto.
 
@@ -28,24 +34,19 @@ La cámara transmite tanto si el robot está en la **Wi-Fi** de casa como fuera,
   a la Wi-Fi en cuanto el robot vuelve a ser accesible por ella.
 - El estado **siempre te dice en cuál estás**, para que sepas cuándo estás gastando
   datos móviles.
-- **Fuera de casa, o cuando el enlace directo no se forma, la imagen llega «a través del Toolkit»** (v1.56.2): el
+- **Fuera de casa, o cuando el enlace directo no se forma, la imagen llega «a través del Toolkit»** (v2.1.8): el
   Toolkit toma la cámara del cortacésped por tu red de casa y te la retransmite por su propia conexión con sesión
   iniciada — a través del enlace para fuera de casa, Home Assistant y Nabu Casa. Las páginas seguras la descodifican
   por software, los iPhone la reproducen como HLS de Apple, y un PC con Windows en una página `http://` normal
   (Home Assistant en la LAN, `http://<address>:8787`) la reproduce por WebRTC a través del puerto **8788**
   (UDP + TCP) del equipo del Toolkit, que el instalador de Windows abre. Cuando el relé no puede mostrar imagen,
   el estado dice exactamente por qué.
-- Un control **Enlace de cámara** (**Auto / Wi-Fi / 4G**) permite forzarlo. Déjalo en **Auto**, o elige **4G** si tu cortacésped solo funciona por móvil. Está en ambas vistas de cámara y en pantalla completa. *(v1.55)* Tu elección se guarda en el servidor, así que cada navegador y teléfono abre en el último modo elegido.
-- *(v1.55)* **La cámara se reconecta sola** tras una imagen perdida o congelada, en cualquier modo
-  de enlace: reintenta **cada 5 segundos** – en solo Wi-Fi en cuanto la señal Wi-Fi del propio
-  cortacésped alcanza tu nivel Wi-Fi (**-70 dBm** salvo que lo cambiaras) – y muestra la lectura de
-  señal en directo mientras espera. Sigue intentándolo mientras la cámara esté abierta.
-- *(v1.56)* **Los niveles de señal los fijas tú**, por cortacésped, en **Ajustes → Cámara**: la señal
-  Wi-Fi a la que solo Wi-Fi reconecta, una señal 4G mínima opcional antes de cada reintento 4G, la
-  regla con la que Auto deja la Wi-Fi por el 4G (fotogramas perdidos por segundo, o un nivel de señal
-  Wi-Fi, cada uno con su propio control) y la señal Wi-Fi a la que Auto vuelve. Una línea en directo
-  muestra las lecturas Wi-Fi y 4G actuales del cortacésped, para que elijas el nivel con la cifra real
-  delante. Ver **[Ajustes](Settings-Tab-es)**.
+- Un control **Enlace de cámara** (**Auto / Wi-Fi / 4G**) te permite forzarlo. Déjalo en **Auto**,
+  o elige **4G** si tu robot solo funciona con datos móviles. Está en ambas vistas de cámara, en pantalla
+  completa y en cada cámara de la cuadrícula — un ajuste por cortacésped, guardado en el servidor, así que es
+  el mismo en cada dispositivo desde el que inicies sesión y siempre vuelve a tu última elección. Un
+  cortacésped que nunca ajustaste usa Auto.
+- **Los niveles de señal son suyos** (v2.1.5). Por defecto la imagen reconecta cuando el WiFi del cortacésped marca -70 dBm o mejor, y Auto deja el WiFi cuando la imagen pierde aproximadamente la mitad de sus fotogramas. Si su cortacésped trabaja con una señal más débil en parte del jardín, abra **Ajustes → Cámara** y mueva los controles: el nivel de reconexión WiFi (-95 a -65 dBm), una señal 4G mínima opcional antes de cada reintento 4G, la regla con la que Auto deja el WiFi (fotogramas perdidos por segundo, o un nivel de señal WiFi) y el nivel al que Auto vuelve. Se ajustan por cortacésped y se guardan en el Toolkit, así que cada dispositivo desde el que inicie sesión usa los mismos niveles y una actualización los conserva. Una línea en vivo muestra la señal actual del cortacésped mientras elige.
 
 > ### 📍 Dónde instalas el toolkit importa — solo para la cámara
 > Todo lo demás pasa por la nube, así que el toolkit puede vivir en **cualquier ordenador siempre encendido
@@ -68,7 +69,8 @@ La cámara transmite tanto si el robot está en la **Wi-Fi** de casa como fuera,
   robot fuera de la estación.
 - El arranque por 4G se vigila: si no llega vídeo, reintenta **una vez** automáticamente y después
   te dice claramente que no pudo arrancar, en lugar de quedarse girando para siempre.
-- Una transmisión que se corta a mitad dice **«conexión perdida»** en lugar de parecer que sigue arrancando, y *(v1.55)* se reconecta sola cada 5 segundos.
+- Una transmisión que se corta a mitad dice **«conexión perdida»** en lugar de parecer que sigue
+  arrancando.
 
 Más en **[Solución de problemas](Troubleshooting-es)**.
 
@@ -111,10 +113,12 @@ Potencia, Turbo — así que el toolkit muestra nombres en lugar de valores de r
 a las que la cuchilla está girando de verdad se ven en el diagnóstico de
 **[Datos avanzados](Advanced-Data-Tab-es)**.)
 
-**Lo que ves es lo que están haciendo las cuchillas.** El indicador de velocidad de las cuchillas muestra el estado real
-del robot, no lo que esté seleccionado en el desplegable — elegir Turbo y no pulsar Aplicar no
-afirma que las cuchillas estén en Turbo. Cuando la velocidad realmente no se puede conocer mientras las cuchillas
-giran en manual, el toolkit **las detiene** en lugar de mostrarte un valor desconocido.
+**La velocidad de las cuchillas son cuatro botones** — Eco, Estándar, Potencia, Turbo. Elige uno y pulsa **Aplicar**.
+
+**Lo que ves es lo que hacen las cuchillas.** Mientras las cuchillas giran, el botón iluminado es la velocidad a la que
+están girando de verdad, no la que elegiste — pulsar Turbo sin pulsar Aplicar no
+afirma que las cuchillas estén en Turbo. Cuando la velocidad realmente no se puede saber mientras las cuchillas
+giran en manual, el toolkit **las detiene** antes que mostrarte un valor desconocido.
 
 ### Controles sobre la cámara a pantalla completa (solo en la pestaña Control remoto)
 
@@ -161,14 +165,14 @@ También están en la aplicación oficial, así que son ajustes reales del robot
 
 - **Enlace 4G / móvil de respaldo** — activa o desactiva el enlace móvil del robot.
 - **Luz** — el botón redondo 💡 de la cámara enciende o apaga las luces. Muestra lo que informa el
-  **propio robot**: tu toque se mantiene hasta que un informe posterior del propio robot coincida, y si el
-  robot pierde la orden el Toolkit la reenvía, hasta tres veces, antes de mostrar el estado del robot
-  e indicarlo en el registro de eventos. Los toques rápidos terminan donde los dejó tu último toque, y el botón
+  **propio robot**: tu toque se mantiene hasta que el siguiente informe del robot coincide, y si el
+  robot deja caer la orden el Toolkit la reenvía, hasta tres veces, antes de mostrar el estado del
+  robot y decirlo en el registro de eventos. Los toques rápidos terminan donde los dejó tu último toque, y el botón
   late mientras una orden está en camino. Un botón discontinuo significa que el robot aún no ha informado de su luz
   y se le está preguntando. **Mientras el robot carga en la estación mantiene su propia luz apagada**, así que un
   toque en ese momento responde «Las luces se quedan apagadas durante la carga» en lugar de enviar la orden; en Esperando, mientras
   corta y en control remoto la luz funciona. El robot enciende su luz en cada viaje de vuelta a la
-  estación; el Toolkit nunca la apaga: el robot la necesita para ver la estación. *(v1.60)*
+  estación; el Toolkit nunca la apaga — el robot la necesita para ver la estación. *(v2.7)*
 
 El mismo botón está junto al estado del robot en el **[Resumen](Overview-Tab-es)**. Para luces
 con temporizador, consulta **Conducir de noche con luces** en **[Ajustes](Settings-Tab-es)** — esa programación

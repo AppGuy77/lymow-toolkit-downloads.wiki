@@ -13,139 +13,114 @@ Fungují spolu a každou můžete provozovat i samostatně. Tato stránka je o t
 
 ---
 
+> **Nemáte Home Assistant?** Stejná oznámení dorazí do vašeho telefonu bez aplikace a bez Home Assistantu:
+> **[Push oznámení](Push-Notifications-cs)**. Vždy jen jeden kanál — zapnutím jednoho se druhý vypne.
+
 ## Co získáte
 
 Zařízení s přibližně **70 entitami**: baterie, stav a chyby, fix RTK, přesnost, satelity a stáří
 korekce, WiFi nebo 4G se sílou signálu, výška sekání, rychlost nožů a pojezdu, plocha, čas a průběh
 aktuálního sekání, celkové součty, seznam map, firmware a sériová čísla.
 
-**RTK fix** je verdikt Toolkitu, ne surový příznak: příznak polohování sekačky, zvýšený čerstvým vlastním údajem RTK přijímače, když hlásí Fixed nebo Float — stejná hodnota, kterou posuzuje hlídač přesnosti (v1.56.3). Surový příznak je dál k dispozici jako **Position quality**.
+**RTK fix** je verdikt Toolkitu, ne surový příznak: příznak polohování sekačky, zvýšený čerstvým vlastním údajem RTK přijímače, když hlásí Fixed nebo Float — stejná hodnota, kterou posuzuje hlídač přesnosti (v2.2.2). Surový příznak je dál k dispozici jako **Position quality**.
 
 Dvě nejužitečnější jsou **Aktuální zóna** a **Aktuální průchod**. Sekačka nehlásí ani jednu — Toolkit
 je odvozuje z její polohy vůči vaší mapě. Tam, kde se zóny překrývají, je Aktuální zóna ta, která se právě seká — zóna, kterou běžící sečení vybralo a ještě nedokončilo — ne kterýkoli polygon, v němž se sekačka zrovna nachází. Zapnutí entity **V průchodu ke stanici** je čistý spouštěč
 pro garážová vrata, mnohem lepší než odhadovat jen ze stavu.
 
-Zapnutí **ovládání** (ve výchozím stavu vypnuto) přidá: Do stanice, Do stanice a zrušit úlohu,
-Zrušit úlohu, Vymazat chybu, Vlastní kontrola, přepínač WiFi/4G, přepínač Světla, ovládání výšky
-sekání a tlačítka jízdy. **Tovární nastavení se nikdy nezpřístupní.**
+Zapnutí **ovládání** přidá entitu sekačky (start, pauza, dokování), Do stanice, Do stanice a zrušit úlohu, Zrušit úlohu, Vymazat chybu, Vlastní kontrola, přepínač WiFi/4G a přepínač Světla, aby vaše automatizace a tlačítka v oznámeních mohly na sekačku působit. Dálkové řízení není entita Home Assistantu: je to vlastní dálkové zobrazení Toolkitu na přehledu. **Tovární nastavení se nikdy nezpřístupní.**
 
 > Od v1.50.2 už neexistuje samostatná entita kamery ani přepínač Kamera — živá kamera je v
 > kartě dálkového ovládání na panelu (vlastní karta Ovládání v Toolkitu, vložená níže). Pokud jste měli starou
 > entitu kamery, aktualizace ji za vás odstraní.
 
+---
+
+## Zapnutí
+
+**Nastavení → Home Assistant** má dva rámečky, každý s vlastním přepínačem. **Oznámení do telefonu** jsou nahoře a
+nepotřebují nic dalšího. **Home Assistant a automatizace** jsou pod nimi: jeden přepínač, **Zapnout Home Assistant a automatizace**.
+
+Home Assistant komunikuje s takovými zařízeními přes MQTT, takže potřebuje broker: doplněk **Mosquitto broker**.
+
+- **Na doplňku Home Assistant:** pokud Mosquitto ještě není nainstalován, nad přepínačem je tlačítko **Nainstalovat Mosquitto**,
+  které otevře stránku doplňku v novém okně; přepínač zůstává zašedlý, dokud Mosquitto neběží, a pak se sám
+  aktivuje bez obnovení stránky. Jakmile je zapnutý, doplněk si vezme přihlášení k brokeru ze Supervisoru Home Assistantu
+  a sám přidá integraci MQTT, oblast Trávník i přehled. Žádná adresa, žádné heslo, žádný přístupový token.
+- **Na Windows, Dockeru, Linuxu nebo macOS:** otevřete nad přepínačem **Adresa Home Assistantu a přístupový token** a nejprve
+  je zadejte (token získáte ve svém profilu Home Assistantu → Zabezpečení → Dlouhodobé přístupové tokeny). Přepínač
+  pak vše nastaví a tam, kde váš Home Assistant má doplňky, přes tento token Mosquitto nainstaluje a spustí.
+
+**Než se zapne**, Toolkit vyhledá vše, co by se mohlo bít, a požádá vás o potvrzení: integraci Lymow-HA
+(ta a Toolkit sdílejí jedno spojení s cloudem Lymow a navzájem se vyhazují), automatizace, které už
+na Lymow odkazují, integraci MQTT směřující na jiný broker — a předchozí instalaci Toolkitu, jejíž zařízení
+sekaček, přehledy a oblast Trávník se znovu použijí na místě a jejíž stará přihlášení k brokeru se odeberou.
+
+**Opravuje se sám.** Při každém spuštění, jakmile je sekačka živá, Toolkit zkontroluje, že Home Assistant odpovídá, že
+broker přijímá uložené přihlášení a že entity sekačky existují, a pokud něco nesedí, sám spustí nastavení
+znovu. Jediné, co napravit neumí, je token, který Home Assistant odmítá: panel to řekne a požádá o
+nový. Nikdy nemažete data a nezačínáte znovu.
+
+## Panel, který vytvoří
+
+Jeden přehled na sekačku, pojmenovaný podle ní: řádek s rychlým pohledem na baterii, stav a chyby a pod ním vlastní
+**dálkové zobrazení** Toolkitu — živá kamera a joystick — vložené z Toolkitu. Nic víc: dálkové
+řízení se přes entity Home Assistantu nedělá a nejsou tu žádná tlačítka jízdy, žádná karta „Kde je“ ani
+„Ovládací prvky“. Každá entita je dál na stránce zařízení sekačky a v Přehledu pro vaše automatizace.
+
+Na Windows, Dockeru, Linuxu a macOS je přehled v postranním panelu Home Assistantu s ikonou robota. Na doplňku
+je položkou postranního panelu samotný Toolkit, takže se k přehledu dostanete z Přehledu nebo přes jeho adresu.
+
 ## Oznámení do telefonu
 
-Když je zapnuto **Publikovat do Home Assistantu**, Toolkit posílá každý pohyb sekačky jako push oznámení do aplikace Home Assistant ve vašem telefonu: začala sekat, dojela do zóny vybrané pro sečení a začala ji sekat (zóny, kterými cestou jen projíždí, se neoznamují), zóna hotová, milníky průběhu, sečení dokončeno se souhrny, vrací se do stanice, zpět ve stanici, plně nabito, pozastaveno, chyby s názvem poruchy, zaseknutá, zvednutá, offline — plus to, co udělal sám Toolkit (plánovaný start, automatické pokračování, pauza kvůli RTK nebo hlídání spojení, návrat do stanice při slabé baterii, bezpečnostní zastavení). Každá zpráva uvádí sekačku, takže u flotily čtete „Johnny 5: zpět ve stanici, nabíjí se (62%)“.
+**Nastavení → Home Assistant → Oznámení do telefonu** — vlastní rámeček s vlastním přepínačem (v1.60.2). **Nepotřebuje**
+Publikovat do Home Assistantu, broker ani žádné nastavování: push jde přes samotný Home Assistant na
+každý telefon, který má aplikaci Home Assistant Companion. Na doplňku není co nastavovat; na Windows,
+Dockeru nebo Linuxu použije adresu Home Assistantu a přístupový token z rámečku Entity a přehled níže.
 
-Jdou přes samotný Home Assistant do každého telefonu s aplikací Home Assistant Companion (v doplňku
-není potřeba žádný přístupový token). V **Nastavení → Home Assistant → Oznámení do telefonu** vyberete
-telefony, zapnete nebo vypnete čtyři skupiny událostí, nastavíte milníky průběhu a hodnotu plného nabití
-a stisknete **Odeslat zkušební oznámení**, abyste přesně viděli, co Home Assistant odpověděl.
+Zprávy jsou záměrně krátké — telefon ukáže jako titulek název sekačky a tělo říká, co dělá:
 
-**Každé oznámení má vlastní přepínač** (v1.56.2). **Vybrat oznámení…** otevře úplný seznam 66 zpráv, které
-Toolkit umí odeslat — jeden řádek na každou zprávu, nejen čtyři skupiny — každou s vlastním přepínačem,
-s přesným zněním, které telefon zobrazí, a s tlačítkem **Test**, které tuto jednu zprávu hned odešle do
-vašich telefonů. U každé skupiny Zapnout vše / Vypnout vše, dále Výchozí a vyhledávací pole; počet vedle
-tlačítka ukazuje, kolik jich je zapnutých. Je to jeden seznam pro celý účet, uložený v Toolkitu, takže
-každý prohlížeč vidí totéž. Zpráva se odešle, jen když jsou zapnutá Push oznámení, je zapnutá její skupina
-a je zapnutý její vlastní přepínač; entita události se spouští při každé události dál. Zprávy, jejich akční
-tlačítka i ukázkové texty přicházejí v jazyce, který máte nastavený v Nastavení. Tlačítka **Pozastavit,
-Pokračovat, Do stanice, Zrušit úlohu a Vymazat chybu** jsou přímo v oznámení a používají stejnou cestu
-příkazů jako tlačítka na panelu, takže vyžadují **Povolit Home Assistantu ovládat sekačku**. Každá událost
-také spustí pro každou sekačku **entitu události** Home Assistantu pro vaše vlastní automatizace a hlášení
-z reproduktorů.
+| Sekání | Dokování a nabíjení | Problémy | Akce Toolkitu |
+|---|---|---|---|
+| Úloha zahájena (s názvem plánu) | Dokování (41 %) | Chyba: Motor nožů se zastavil | Plán Všední dny selhal: … |
+| Pokračování úlohy: Zadní trávník | Dokování kvůli dobití (18 %) | NOUZOVÉ ZASTAVENÍ | Toolkit aktualizován na 1.60.2 |
+| Zadní trávník hotovo | V dokovací stanici, nabíjí se (41 %) | Chyba vymazána | Aktualizace Toolkitu selhala |
+| Úloha dokončena: 3 zóny, 412 m², 58 min (41 %) | Plně nabito | Zaseknuto v zóně Zadní trávník | Potřebuje vás: automatické pokračování to vzdalo |
+| Pozastaveno v zóně Zadní trávník / Pozastaveno: slabé RTK | Zastaveno na zahradě | Zvednuto | PAUZA NEPOTVRZENA, stále Seká |
+| | Déšť, dokování | Offline / Znovu online | Ochrana přesnost RTK selhala |
+| | | Zámek geofence | Dokování, baterie 15 % |
+| | | Porucha nabíjení | Bezpečnostní zastavení: … |
+| | | Zpráva sekačky č. 14 | Průchod 1 z 2 hotov / Vícenásobné sekání zastaveno: … |
+| | | | Znovu se přihlaste k Lymow |
 
-Posílají se i vlastní zprávy sekačky — detekován déšť, abnormální nabíjení, zámek geofence, nový firmware, její vlastní naplánovaný start, ve stanici kvůli chybě — každá s vlastním řádkem v seznamu, ve skupině, kam patří.
+Příčina a následek jsou jedno oznámení: když Toolkit sekačku pozastaví kvůli přesnosti RTK nebo ztrátě spojení se základnou, řádek
+Pozastaveno nese důvod a vlastní Pozastaveno sekačky o chvíli později se neopakuje; pokračování, které vyvolal Toolkit,
+je součástí řádku Pokračování úlohy („Pokračování úlohy: Zadní trávník, RTK zpět“). **Pokračování úlohy** uvádí první zónu úlohy,
+kterou sekačka ještě nedokončila — kam míří, i když vyjíždí z nabíjecí stanice. Přestávka na dobití uprostřed úlohy jsou dvě
+oznámení, „Dokování kvůli dobití“ a „Pokračování úlohy“; V dokovací stanici a Plně nabito se u ní neopakují. Když jsou všechny zóny
+úlohy hotové, cesta zpět je „Úloha dokončena“ se souhrnem. „Chyba“ čeká deset sekund na název poruchy.
+
+**Každé oznámení má vlastní přepínač.** **Vybrat oznámení…** otevře úplný seznam 31 zpráv — jeden řádek
+na zprávu, každý s přepínačem, přesným textem, který telefon ukáže, a tlačítkem **Test**, které tu jednu
+zprávu hned pošle na vaše telefony. Zapnout vše / Vypnout vše pro každou skupinu, Výchozí a vyhledávací pole; počet vedle tlačítka ukazuje,
+kolik jich je zapnuto. Je to jeden seznam pro celý účet, uložený v Toolkitu, takže každý prohlížeč vidí totéž. Zpráva
+se odešle, jen když jsou zapnutá Push oznámení, je zapnutá její skupina a je zapnutý její vlastní přepínač; entita událostí se přesto spustí
+pro každou událost. Zprávy i jejich tlačítka přicházejí v jazyce nastaveném v Nastavení. Tlačítka **Pozastavit, Pokračovat, Do stanice, Zrušit
+úlohu a Vymazat chybu** jsou součástí oznámení a používají stejnou příkazovou cestu jako tlačítka přehledu, takže
+potřebují **Povolit Home Assistantu ovládat sekačku**. Každá událost také spustí **entitu událostí** Home Assistantu pro každou
+sekačku, pro vaše vlastní automatizace a hlášení do reproduktorů.
 
 Oznámení nezávisí na protokolu událostí: odesílají se, i když je „Protokolovat události“ vypnuto.
 
 ---
 
-## Potřebujete MQTT broker
+## Vypnutí
 
-Home Assistant komunikuje s takovými zařízeními přes MQTT, takže potřebujete broker. Obvyklou volbou
-je aplikace **Mosquitto broker**, instalovaná z obchodu Home Assistant stejně jako kterákoli jiná
-aplikace. Poznamenejte si uživatelské jméno a heslo, které jí nastavíte.
-
----
-
-## Nastavení
-
-**Nastavení → Home Assistant** v Toolkitu.
-
-1. Zapněte **Publikovat do Home Assistantu**.
-2. Vyplňte adresu, port, uživatelské jméno a heslo svého brokeru.
-3. Volitelně zaškrtněte **Povolit Home Assistantu ovládat sekačku**. Nechte vypnuté, pokud chcete
-   jen hodnoty — s vypnutým se tlačítka a přepínače vůbec nepublikují.
-4. Stiskněte **Uložit**.
-
-Už to samo vám dá zařízení a jeho entity: Home Assistant je objeví sám a není třeba psát žádné YAML.
-
-### Nechte zbytek na Toolkitu
-
-V horní části téhož panelu je **Nastavit Home Assistant**. Vložte přístupový token, stiskněte
-tlačítko a Toolkit:
-
-- **nainstaluje a spustí Mosquitto broker** a vytvoří k němu přihlášení — krok „Potřebujete MQTT
-  broker“ výše vůbec nepotřebujete
-- přidá do Home Assistant **integraci MQTT**
-- zařadí sekačku do oblasti **Trávník**
-- vytvoří sekačce **panel**
-
-**Nejprve zkontroluje, co už máte**, a vypíše to, poté udělá jen to, co chybí — takže opětovné
-stisknutí u funkční instalace zabere pár sekund. Každý krok ukazuje **zbývající čas** a práce běží
-přímo na Toolkitu: můžete stránku opustit, přepnout karty nebo ji znovu načíst a bude pokračovat. Na
-Raspberry Pi trvá první spuštění pár minut, téměř celé je to instalace brokeru.
-
-**Získání tokenu:** v Home Assistant klikněte na své uživatelské jméno dole v postranním panelu,
-otevřete kartu **Zabezpečení**, sjeďte k **Tokeny s dlouhou platností** a klikněte na **Vytvořit
-token**. Zkopírujte ho a vložte do Toolkitu. Ukládá se pouze na vašem stroji.
-
-**Adresu** můžete nechat prázdnou — použije `homeassistant.local` na portu `8123`. Pokud se tento
-název ve vaší síti nepřeloží, zadejte místo něj IP adresu. Nemusíte řešit, zda používá HTTPS —
-Toolkit zkusí obojí a ponechá to, co odpoví.
-
-Tlačítko stiskněte znovu, kdykoli chcete. Spíš **aktualizuje** to, co už tam je, než aby vytvářelo
-kopie, takže je bezpečné ho spustit znovu po aktualizaci — a pokud máte několik sekaček, každá
-dostane vlastní panel pojmenovaný podle sekačky.
-
----
-
-## Panel, který vytvoří
-
-Senzory, ovládací prvky a — nahoře — přímo **karta Ovládání z Toolkitu**: živá kamera s joystickem
-na ní, telemetrie, na které při řízení záleží, světla a stejné ovládání výšky sekání a nožů, jaké
-máte v Toolkitu. Do stanice a Zrušit fungují i během řízení a **Stop** vás z dálkového ovládání
-vyvede, místo aby v něm sekačku nechal.
-
-> ### ⚠️ Nože a kamera
-> Stejně jako v Toolkitu se dálkové řízení odemkne jen tehdy, když přichází obraz živé kamery,
-> a pokud se obraz zastaví, nože se samy zastaví. Viz
-> **[Bezpečnost a vyloučení odpovědnosti](Safety-and-Disclaimer-cs)**.
-
-### Pokud Home Assistant otevíráte přes HTTPS
-
-Prohlížeč nezobrazí stránku `http` uvnitř stránky `https` — nedá se to obejít a žádné nastavení to
-nezmění. Takže když je váš Home Assistant publikovaný přes `https` (název DDNS, reverzní proxy, Nabu
-Casa), karta dálkového ovládání použije váš **odkaz pro přístup mimo domov**, který je `https`.
-Toolkit si to zjistí sám tím, že se Home Assistant zeptá, jak je dostupný.
-
-Pokud je **Vzdálený přístup** vypnutý, není k dispozici žádná adresa `https`, takže se karta vynechá
-a zpráva o nastavení vám řekne proč. Všechno ostatní — senzory, tlačítka, výška sekání — funguje dál.
-Zapněte Vzdálený přístup zpět a karta se sama vrátí.
-
----
-
-## Začít znovu — Vymazat data
-
-Vedle Nastavit je **Vymazat data**. Odstraní vše, co Toolkit do Home Assistant vložil — integraci
-MQTT, panel této sekačky (a její starou entitu kamery, pokud ji ještě máte), oblast Trávník, přihlášení,
-které vytvořil, a doplněk Mosquitto — poté vymaže nastavení brokeru, adresu a token uložené na vašem
-stroji. Nejprve se zeptá a přesně vypíše, co odstraní.
-
-Vaší sekačky, jejích map a historie se to nikdy nedotkne a ničeho dalšího v Home Assistant se to
-nedotkne. Pokud chcete odstranit i panel, sekačku před použitím připojte — panely jsou pojmenované
-podle konkrétní sekačky, takže je Toolkit najde, jen když je nějaká připojená.
+Vypněte **Zapnout Home Assistant a automatizace**. Publikování se zastaví a seznam vám umožní zvolit, co odebrat: zařízení
+sekaček a jejich entity a přehledy s oblastí Trávník (obojí ve výchozím stavu zaškrtnuté). Integrace MQTT,
+její přihlášení a broker Mosquitto se nabízejí jen tehdy, když nic jiného v Home Assistantu MQTT nepoužívá, a ve výchozím stavu
+nejsou zaškrtnuté — cizí most Zigbee nebo senzory nikdy neodejdou s Toolkitem. Vaše nastavení a token zůstávají, takže
+opětovné zapnutí je jedno kliknutí. Vypnuto zůstává vypnuto, i na doplňku.
 
 ## Potíže?
 

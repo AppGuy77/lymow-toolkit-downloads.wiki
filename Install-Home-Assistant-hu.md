@@ -16,6 +16,11 @@ Assistant mindig be van kapcsolva, így az ütemezés, a biztonsági védelmek �
 > neveket használja, zárójelben a régiekkel. Ha a Home Assistant régebbi a 2026.2-nél, ott, ahol alább
 > **Apps** és **App Store** áll, keresse az **Add-ons** és **Add-on Store** menüpontokat.
 
+
+> **A v2 Béta bővítményről jön?** A béta tároló bezárul. Adja hozzá az alábbi hivatalos tárolót, telepítse
+> belőle a **Lymow Toolkit** bővítményt, majd állítsa le és távolítsa el a béta bővítményt. Ez egy külön bővítmény saját adatokkal, ezért
+> jelentkezzen be egyszer a hivatalosban — egyszerre csak az egyik fusson (mindkettő a gazdahálózatot használja a 8787-es porton).
+
 ## 1. A tároló hozzáadása
 
 1. A Home Assistantban nyissa meg a **Settings → Apps** menüt, majd válassza az **Install app** lehetőséget.
@@ -36,7 +41,7 @@ Assistant átrendezi a dolgokat, ahogyan az a 2026.2-ben történt. Ezután foly
 Keresse meg a **Lymow Toolkit** elemet a bolt listájában – frissítse az oldalt, ha nem jelenik meg azonnal –,
 és kattintson az **Install** gombra.
 
-Az alkalmazás **készre csomagolva töltődik le a gépedre** (a v1.56.2-től már nem az eszközön épül), így az első
+Az alkalmazás **készre csomagolva töltődik le a gépedre** (a v2.1.7-től már nem az eszközön épül), így az első
 telepítés jó kapcsolattal egy-két percet vesz igénybe. A Home Assistant minden frissítéskor eltávolítja az előző
 verzió képfájlját. Támogatott architektúrák: `amd64`, `aarch64`, `armv7`.
 
@@ -125,9 +130,8 @@ szeretné szüntetni: **⋮ → Repositories** → távolítsa el az URL-t.
 - **A Frissítések keresése nem mutat semmit, és a Home Assistant saját Tárhely vagy Naplók oldala nem nyílik meg**
   → valószínűleg megtelt a Home Assistant lemeze: 2 GB szabad hely alatt a Home Assistant elutasítja a bővítmények
   frissítését. Nyisd meg a Toolkitet, és nézd meg a **Speciális adatok → A Toolkit számítógépe** részt, amely az adott
-  lemez szabad helyét mutatja. A v1.56.2 előtti verziók frissítésenként egy képfájlt hagytak hátra; szabadítsd fel őket
-  egyszer így: telepítsd az **Advanced SSH & Web Terminal** bővítményt, kapcsold ki a Protection mode-ot, nyisd meg és
-  futtasd a `docker image prune -a -f` parancsot (vagy a géphez csatlakoztatott monitoron előbb `login`), aztán indítsd újra a Home Assistantot.
+  lemez szabad helyét mutatja. A v2.1.7 előtti verziók frissítésenként egy képfájlt hagytak hátra; szabadítsd fel őket
+  egyszer a Home Assistant konzoljából (`login`, majd `docker image prune -a -f`), aztán indítsd újra a Home Assistantot.
 - **A webes felület nem nyílik meg** → győződjön meg róla, hogy az alkalmazás **Started** állapotú, majd nézze meg
   a **Log** lapját.
 

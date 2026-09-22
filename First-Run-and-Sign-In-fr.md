@@ -74,21 +74,19 @@ dépend de l'endroit où vous vous trouvez :
     téléphone. Ayez votre mot de passe Google sous la main pour le saisir une fois.
   - Tout le reste se termine tout seul — rien à copier ni à coller.
 
-### Se connecter avec Apple *(v1.59)*
+### Se connecter avec Apple *(v2.5)*
 
 Pour les comptes de l'application Lymow qui sont des comptes Apple. Cela fonctionne partout où la connexion Google
-fonctionne — Windows, macOS, Linux, Docker et le module complémentaire Home Assistant — et se termine de la même
-façon :
+fonctionne — Windows, macOS, Linux, Docker et le module complémentaire Home Assistant — et se termine de la même façon :
 
 - **Sur l'ordinateur qui exécute le Toolkit** — la page de connexion d'Apple s'ouvre dans votre propre navigateur.
-  Saisissez l'e-mail et le mot de passe de votre compte Apple, puis le code à 6 chiffres qu'Apple affiche sur
-  votre iPhone, iPad ou Mac. L'option **Se connecter avec l'iPhone** d'Apple est également disponible ici.
+  Saisissez l'e-mail et le mot de passe de votre compte Apple, puis le code à 6 chiffres qu'Apple affiche sur votre
+  iPhone, iPad ou Mac. L'option **Se connecter avec iPhone** d'Apple est elle aussi disponible ici.
 - **Depuis votre téléphone ou un autre ordinateur** — la page de connexion s'exécute **sur l'ordinateur du
-  Toolkit** et est diffusée dans le tableau de bord. Connectez-vous avec l'e-mail et le mot de passe de votre
-  compte Apple et le code à 6 chiffres ; **Se connecter avec l'iPhone n'y est pas proposé**, car cette option
-  exige que le navigateur soit l'appareil posé à côté de votre iPhone, ce qui n'est pas le cas ici. Le
-  gestionnaire de mots de passe de votre téléphone ne remplira rien non plus — ayez le mot de passe sous la main
-  pour le saisir une fois.
+  Toolkit** et est diffusée dans le tableau de bord. Connectez-vous avec l'e-mail et le mot de passe de votre compte
+  Apple et le code à 6 chiffres ; **Se connecter avec iPhone n'y est pas proposé**, car cette option exige que le
+  navigateur soit l'appareil placé à côté de votre iPhone, ce qui n'est pas le cas ici. Le gestionnaire de mots de
+  passe de votre téléphone ne remplira rien non plus — ayez le mot de passe sous la main pour le saisir une fois.
 
 ### Rester connecté *(v1.49)*
 

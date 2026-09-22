@@ -196,23 +196,26 @@ facendo il taglio incrociato, e **Taglia ogni passata con un angolo diverso** di
 da 0°). Quella casella non è disponibile solo quando non c'è nulla da cui ruotare — un angolo Ottimizzato
 senza passata incrociata.
 
-## ⟳ Regola lo scostamento dell'angolo di taglio 🧰
+## 🔄 Regola lo scostamento dell'angolo di taglio — non tracciare mai due volte le stesse strisce 🧰
 
-Proprio accanto a **Multipassata** c'è **Regola lo scostamento dell'angolo di taglio**. Attivalo, scegli di quanti gradi, e il
-rasaerba ruota il suo angolo di taglio di quella misura dopo **ogni taglio completato** — così non traccia mai le sue strisce
-due volte allo stesso modo. Col tempo questo uniforma la finitura e aiuta a evitare la formazione di solchi delle ruote.
+Accanto a **Multipassata**, nella scheda Mappa, c'è **Regola lo scostamento dell'angolo di taglio**. Attivalo e il robot
+**sposta un po' il suo angolo di taglio dopo ogni taglio completato**, così non taglia mai due volte di fila nella stessa
+direzione — la finitura si uniforma e i solchi sono meno probabili.
 
-- Il **primo** taglio di una zona avviene al suo angolo normale — il suo angolo fisso o, per una zona **Ottimizzato**,
-  la direzione che il Toolkit calcola che il rasaerba sceglierebbe.
-- Ogni taglio successivo ruota di altrettanti gradi in più, ricominciando da capo a 180°.
-- **Ogni zona ruota a partire dal proprio angolo.** Le zone impostate su **Scacchiera** o **Zigzag adattivo** vengono
-  lasciate stare — quei motivi scelgono la propria direzione e non possono avere un angolo fisso, quindi la casella si disattiva
-  e ti spiega perché quando è selezionata una di quelle zone (o il tuo motivo globale).
-- **Cambia l'angolo di taglio di una zona o quello globale** e il taglio successivo riparte dal nuovo valore.
-- **Ripristina** riporta ogni zona al suo angolo iniziale.
+Funziona **per zona, esattamente come ogni altra impostazione di taglio**: **seleziona le zone** sulla mappa per impostarlo
+solo per quelle zone, oppure **non selezionare nulla** per impostare il **valore predefinito per ogni altra zona**. Una zona che
+hai personalizzato prevale sempre sul valore predefinito.
 
-Il registro eventi indica l'angolo esatto a ogni taglio (ad es. *Scostamento dell'angolo di taglio → Front Yard: 168° in questo taglio*), così puoi
-seguirne il cambiamento. Funziona **al posto di** un recupero Multipassata, non insieme a esso.
+- **Ruota ogni taglio di** — di quanti gradi ruotare ogni taglio (**1–179°**). Oltre i 180° l'angolo riparte da zero.
+- Una zona impostata su **Ottimizzato** ruota a partire dalla direzione che il robot sceglierebbe, così anche le zone
+  ad angolo automatico variano.
+- Le zone in **Scacchiera** e **Zigzag adattivo** vengono lasciate stare — quei motivi scelgono da soli la propria
+  direzione.
+- **Ripristina rotazione** riporta ogni zona interessata al suo angolo originale; la rotazione prosegue poi da lì.
+
+Viene eseguito **al posto di** un recupero multipassata, non insieme. La **[programmazione](Calendar-and-Scheduling-it)**
+ha la stessa idea per i tagli ricorrenti: **Ruota l'angolo di taglio a ogni sessione** ora ti permette di scegliere la rotazione
+per sessione (1–179°) invece di un 30° fisso.
 
 ## Ricette pratiche
 
@@ -221,9 +224,9 @@ Multipassata, 3 passate, altezze a scalare (es. alta → media → la tua altezz
 *Taglia ogni passata con un angolo diverso*, Perimetro = *Solo ultima passata*.
 
 **«Voglio strisce che non lascino un segno permanente sul prato.»**
-Attiva **⟳ Regola lo scostamento dell'angolo di taglio** (sulla mappa, accanto a Multipassata) e scegli di quanti gradi ruotare
-l'angolo di taglio dopo ogni taglio — il rasaerba non traccia mai due volte le stesse strisce. Per i tagli programmati, attiva
-**Ruota l'angolo di taglio a ogni sessione** nella **[programmazione](Calendar-and-Scheduling-it)** e imposta il valore.
+Attiva **Regola lo scostamento dell'angolo di taglio** nella scheda Mappa e scegli di quanti gradi ruotare ogni taglio; oppure per i
+tagli programmati, usa nella **[programmazione](Calendar-and-Scheduling-it)** l'opzione **Ruota l'angolo di taglio a ogni sessione**
+con la rotazione che vuoi.
 
 **«Una zona è grezza e l'altra è da esposizione.»**
 Seleziona la zona grezza → imposta un'altezza di taglio maggiore, lame Power, distanza più larga → Salva. Seleziona

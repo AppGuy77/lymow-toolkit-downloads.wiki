@@ -42,14 +42,13 @@ Den store, og grunden til at mange installerer Toolkittet. Den overvåger plæne
 ved dårlig GPS, genoptager, når tingene kommer sig. Den ændrer aldrig, hvad plæneklipperen *registrerer*; den bestemmer,
 hvad der sker derefter.
 
-*(v1.55)* To **uafhængige** systemer, hver med sin egen kontakt:
+*(v1.46)* **Hver fejl har sin egen kontakt og sit eget antal genstartsforsøg**, grupperet efter den
+del af maskinen, den kommer fra. Åbn en kategori for at se, hvad hver fejl betyder, og vælg, hvad
+Toolkittet gør ved den. En fejl, der er slået **fra**, ignoreres ikke — plæneklipperen stopper stadig, og du bliver
+stadig advaret; den bliver bare ikke genstartet for dig.
 
-- **Sikkerheds-autopause** – stop robotten, når en fejl eller modstand opstår, mens den stadig kører. Dens kontakt styrer kun de to regler.
-- **Ryd fejl og genoptag automatisk** – rydder fejlen, venter, genoptager, bekræfter at robotten arbejder, og gentager op til **Forsøg** gange. **Alle fejl, robotten kan melde, genstartes, medmindre du udelukker dem** i fejllisten, som viser dem alle grupperet efter den del af maskinen, de kommer fra. En række kan have sit eget antal forsøg i stedet for det globale. En fejl, der er slået **fra**, ignoreres ikke – robotten stopper stadig, og du får stadig besked; den genstartes bare ikke for dig.
-
-At slukke det ene system slår aldrig det andet fra. En indstilling, der kræver en anden kontakt, er nedtonet, indtil den kontakt er tændt – altid på samme skærm – og ellers nægter Toolkit at tænde den.
-
-**Nogle fejl kræver altid dig** – løftet, vippet, usikkert fald, uden for grænserne. De er vist under **Sikkerhedskritisk**, låst: Toolkit sender slet intet til robotten, mens en af dem er aktiv.
+**Nogle fejl kræver altid dig** — løftet, vippet, usikkert fald, uden for grænsen. Toolkittet sender
+slet ingenting til plæneklipperen, mens en af dem er aktiv.
 
 Det virker kun, mens Toolkittet kører, og derfor betyder den altid kørende tjeneste noget.
 
@@ -67,10 +66,21 @@ ventetid er gået. Slå den fra, hvis du hellere vil have, at Toolkittet får en
 ## 💾 Kort — sikkerhedskopiér og gendan ✅
 
 Sikkerhedskopiér dit aktuelle kort, **navngiv** dine sikkerhedskopier, **gendan** et gemt kort, og **kopiér et kort
-mellem to plæneklippere**, der deler samme RTK-basestation. **Hent alle dine kort til denne pc** gemmer
-dem i din browsers Downloads-mappe som en `.zip` (kun desktop-browsere).
+mellem to plæneklippere**, der deler samme RTK-basestation. Sikkerhedskopier er gendannelsespunkter i skyen, så du kan
+gendanne dem på den samme plæneklipper eller på en anden, du ejer.
 
 👉 **[Kort, zoner og sikkerhedskopier](Maps-Zones-and-Backups-da)**
+
+## 📷 Kamera — signalniveauer 🧰
+
+Når livekameraet taber billedet, forbinder det igen af sig selv, og Auto skifter selv mellem WiFi og 4G. Niveauerne, der styrer begge dele, sætter du her, **pr. robot**, og de gemmes på selve Toolkit, så alle browsere og enheder, du logger ind fra, bruger de samme niveauer, og en opdatering beholder dem. Standardværdierne er præcis det, Toolkit gjorde, før disse indstillinger fandtes.
+
+- **Kun WiFi — forbind igen, når WiFi-signalet er mindst** (standard -70 dBm). Sænk det mod -95 dBm, hvis din robot arbejder med svagt signal i en del af haven, og kameraet aldrig kom tilbage af sig selv der.
+- **Vent på et minimum af 4G-signal før hvert 4G-forsøg** (fra som standard: et tabt 4G-billede prøves igen hvert 5. sekund). Slå det til, så hvert forsøg venter på 4G-niveauet på den skyder, der kommer frem.
+- **Auto — forlad WiFi for 4G ud fra**: **Tabte billeder** (standard, 5 i sekundet i forhold til billedets normale hastighed) eller **WiFi-signal (dBm)**. Hvert valg viser sin egen skyder. Et billede under 3 billeder i sekundet er altid en grund til at skifte.
+- **Auto — tilbage til WiFi, når WiFi-signalet er mindst** (standard -70 dBm). Det bliver altid mindst 5 dBm over forlad-niveauet, så Auto ikke kan hoppe frem og tilbage; Toolkit siger det, når det flytter et af dem for at holde afstanden.
+
+En live-linje over skyderne viser robottens aktuelle WiFi- og 4G-signal og, mens et Auto-WiFi-billede kører, dets billedhastighed og tabte billeder, så du vælger et niveau med det rigtige tal foran dig. **Gendan standard** sætter én robot tilbage til opførslen før 2.1.5. dBm er signalstyrke: tættere på 0 er stærkere, -65 dBm stærkt, -95 dBm meget svagt.
 
 ## 🌍 Konto ✅
 
@@ -78,34 +88,11 @@ Log ind fra **enhver region** — US, Europa, Sydney, Hongkong — og der er en 
 i toppen til at skifte region eller konto. Hvis din plæneklipper ikke dukker op på listen, er
 regionen næsten altid grunden. Se **[Første start og login](First-Run-and-Sign-In-da)**.
 
-## 📶 Kamera — signalniveauer 🧰
-
-*(v1.56)* Hvornår livekameraet forbinder igen, og hvornår **Auto** skifter mellem Wi-Fi og 4G, var
-indtil nu faste tal inde i Toolkittet. Nu sætter du dem selv, **pr. plæneklipper**, og de gemmes i
-selve Toolkittet — så alle browsere og telefoner, du logger ind fra, bruger de samme niveauer, og en
-opdatering beholder dem. Standardværdierne er præcis det, Toolkittet gjorde, før disse skydere
-fandtes, så intet ændrer sig, før du flytter en skyder.
-
-| Indstilling | Standard | Hvad den gør |
-|---|---|---|
-| **Kun Wi-Fi — forbind igen, når Wi-Fi-signalet er mindst** | -70 dBm | Efter et tabt billede i tilstanden kun Wi-Fi venter Toolkittet, til plæneklipperen svarer på dit netværk med dette signal eller bedre to gange i træk, og forbinder så igen af sig selv. Sænk det (mod -95 dBm), hvis din plæneklipper arbejder med svagt signal i en del af haven, og kameraet aldrig kom tilbage der. |
-| **Vent på et minimum for 4G-signal før hvert 4G-forsøg** | Fra | Fra: et tabt 4G-billede forsøges igen hvert 5. sekund uanset signalet. Til: hvert forsøg venter først, til plæneklipperens 4G-signal når den skyder, der så vises (standard -90 dBm). En plæneklipper, der ikke rapporterer noget 4G-tal, forsøger stadig til tiden. |
-| **Auto — forlad Wi-Fi til fordel for 4G ved** | Tabte billeder, 5 i sekundet | Hvad der får Auto til at opgive Wi-Fi-billedet. **Tabte billeder** bedømmer selve billedet: to sekunder i træk, hvor der tabes flere billeder end skyderens tal i forhold til den normale hastighed (billedet kører med cirka 10 billeder i sekundet, så 5 er halvdelen), skifter til 4G. **Wi-Fi-signal (dBm)** bedømmer det signal, plæneklipperen rapporterer: tre målinger i træk på eller under skyderen skifter, og et signal, der allerede er så lavt, når kameraet åbnes, går direkte til 4G. Et billede under 3 billeder i sekundet er altid en grund til at skifte. |
-| **Auto — tilbage til Wi-Fi, når Wi-Fi-signalet er mindst** | -70 dBm | Mens Auto er på 4G, tjekker den hvert 8. sekund; to tjek i træk med dette signal eller bedre bringer billedet tilbage til Wi-Fi og stopper brugen af mobildata. Holdes altid mindst 5 dBm over forlad-niveauet, så Auto ikke kan hoppe frem og tilbage — flytter du den ene skyder, følger den anden med, og Toolkittet siger det. |
-
-**Lige nu** viser plæneklipperens aktuelle Wi-Fi- og 4G-målinger (og, mens et Auto-Wi-Fi-billede
-kører, dets billedhastighed og tabte billeder), så du sætter et niveau med det rigtige tal foran dig.
-**Gendan standarder** sætter den plæneklipper tilbage til tallene ovenfor.
-
-dBm er signalstyrke, og den er negativ: **tættere på 0 er stærkere** — -65 dBm er stærkt, -95 dBm
-meget svagt. Selve livekameraet, og valget Auto / Wi-Fi / 4G, findes på
-**[fanen Fjernstyring](Remote-Tab-da)**.
-
 ## 🌙 Kør om natten med lys 🧰
 
 Det er plæneklipperens egen **Lygtetilstand** (samme indstilling som i Lymow-appen), sat herfra.
 Toolkittet skriver vinduet **til plæneklipperen**, kontrollerer, at plæneklipperen tog imod det, og plæneklipperen
-kører det derefter selv — uanset om Toolkittet er åbent eller ej. *(v1.60)*
+kører det derefter selv — uanset om Toolkittet er åbent eller ej. *(v2.7)*
 
 Vælg en **Tilstand**:
 
@@ -196,7 +183,7 @@ gemt, når plæneklipperen bekræfter det.
 Rullelisterne viser ikke længere „Vælg…“ — hver starter på din plæneklippers faktiske indstilling. Indtil plæneklipperen
 har rapporteret en, venter kontrollen i stedet for at vise en værdi, den ikke har bekræftet.
 
-## 📱 Telefon og fjernadgang 🧰
+## 📱 Telefonadgang & notifikationer 🧰
 
 Et gratis, sikkert link til at nå Toolkittet hvor som helst fra — **ingen konto at oprette, ingen router-opsætning,
 ingen port forwarding** — plus en **QR-kode** til at føje det til din telefons hjemmeskærm som
@@ -208,6 +195,13 @@ det er **verificeret, at den faktisk kan tilsluttes, før QR-koden vises**, så 
 👉 **[Fjernadgang og din telefon](Remote-Access-and-Phone-da)** — inklusive hvad det betyder for
 sikkerheden, og hvordan du slår det fra.
 
+**Push-notifikationer** bor i samme sektion: notifikationer på låseskærmen uden app og uden Home
+Assistant, gennem telefonens egen browser, gratis. Slå det til fra telefonen: åbn Toolkittet fra dets
+https-fjernlink, føj det til hjemmeskærmen (ét tryk på Android; to tryk på iPhone, vist på siden),
+og tryk på **Slå til for denne telefon**. Samme beskeder og samme liste **Hvilke notifikationer** som
+Home Assistant-kanalen; én kanal ad gangen. Hele siden: **[Push-notifikationer](Push-Notifications-da)**.
+
+
 ## 🌱 Friskhedstærskler 🧰
 
 Hvor mange dage der går, før en zone bliver orange, og hvor mange før den bliver rød. Dækket i
@@ -215,7 +209,10 @@ Hvor mange dage der går, før en zone bliver orange, og hvor mange før den bli
 
 ## 🛰 RTK-præcision og forbindelsesgrænser 🧰
 
-Hvor præcist GPS-fixet skal være, før Toolkit sætter robotten på pause, og hvad et tabt radiolink gør – begge kan indstilles **pr. zone eller kanal**, ikke kun globalt, plus en »spring over nær ladestationen«-afstand for hver. Disse kontroller ligger i kortets indstillinger for **Præcisionskort (🛰)** og **Linkkort (📡)**, hvor du kan se og vælge zonerne. *(v1.55)* Hver vagt kører på sin egen kontakt – den kræver ikke længere, at hovedkontakten under Advarsler & fejl er tændt.
+Hvor præcist GPS-fixet skal være, før Toolkittet sætter plæneklipperen på pause, og hvad en tabt radioforbindelse
+gør — begge kan sættes **per zone eller kanal**, ikke kun globalt, plus en „spring over nær ladestationen“-afstand
+for hver. Disse kontroller bor i kortets indstillinger for **Præcisionsvarmekort (🛰)** og **Forbindelsesvarmekort (📡)**,
+hvor du kan se og vælge zonerne.
 
 👉 **[RTK- og forbindelsesvarmekort](RTK-and-Link-Heat-Maps-da)**
 
@@ -265,4 +262,5 @@ Nogle ting bor der, hvor du bruger dem, i stedet for i Indstillinger:
 | Knivhastighed per zone, RTK-grænser per zone | Kortets overlejringsindstillinger — **[RTK-varmekort](RTK-and-Link-Heat-Maps-da)** |
 | Farve på klippet-farvelægning og rydning | Overlejringsrækken på kortet — **[Oversigt](Overview-Tab-da)** |
 | Kameraets valg af Wi-Fi/4G | **[Fanen Fjernstyring](Remote-Tab-da)** |
+| Kameraets signalniveauer — genforbindelsesniveau, minimum 4G, hvornår Auto går og kommer tilbage | Afsnittet **Kamera** ovenfor |
 | Tidsplaner | **[Kalender](Calendar-and-Scheduling-da)** |

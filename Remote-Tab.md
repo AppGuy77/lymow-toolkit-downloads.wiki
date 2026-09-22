@@ -11,10 +11,7 @@ Watch through the mower's camera and drive it yourself.
 ## Live camera and driving 🧰
 
 Watch the live camera and drive with an on-screen joystick. The **arrows only unlock once the
-camera is actually live**, so you can always see where you're sending it. *(v1.55)* **No picture,
-no driving:** the mower can only be driven while a live picture is arriving — the same rule the
-blades have always had — and it is enforced on the server, not just in the browser. A frozen
-picture disables the joystick within seconds, stops the blades and leaves remote control. Rotate your phone —
+camera is actually live**, so you can always see where you're sending it. Rotate your phone —
 or click the **⛶** button on the picture on a computer — for a fullscreen view with a position
 mini-map. On phones this is your phone's **true fullscreen** (the browser's bars disappear;
 iPhone may ask for one tap). If the phone drops fullscreen — keyboard, notification, an
@@ -37,26 +34,25 @@ The camera streams whether the mower is on your home **Wi-Fi** or out on **4G/ce
   to Wi-Fi the moment the mower is reachable there again.
 - The status **always tells you which one you're on**, so you know when you're spending
   cellular data.
-- **Away from home, or when the direct link does not form, the picture comes "via Toolkit"** (v1.56.2): the
+- **Away from home, or when the direct link does not form, the picture comes "via Toolkit"** (v2.1.8): the
   Toolkit fetches the mower's camera over your home network and relays it to you over its own signed-in
   connection — through the away link, Home Assistant and Nabu Casa. Secure pages decode it in software,
   iPhones play it as Apple HLS, and a Windows PC on a plain `http://` page (Home Assistant on the LAN,
   `http://<address>:8787`) plays it over WebRTC through the Toolkit computer's port **8788** (UDP + TCP),
   which the Windows installer opens. When the relay cannot show a picture the status says exactly why.
 - A **Camera link** control (**Auto / Wi-Fi / 4G**) lets you force it. Leave it on **Auto**,
-  or pick **4G** if your mower only ever runs on cellular. It's on both camera views and in
-  fullscreen. *(v1.55)* Your choice is saved on the server, so every browser and phone opens on
-  the last mode you picked.
-- *(v1.55)* **The camera reconnects by itself** after a lost or frozen picture, in every link
-  mode: it retries **every 5 seconds** — on Wi-Fi only as soon as the mower's own Wi-Fi signal
-  reaches your Wi-Fi level (**-70 dBm** unless you changed it) — and shows the live signal reading
-  while it waits. It keeps trying for as long as the camera is open.
-- *(v1.56)* **The signal levels are yours to set**, per mower, under **Settings → Camera**: the
-  Wi-Fi signal at which Wi-Fi only reconnects, an optional minimum 4G signal before each 4G retry,
-  the rule Auto uses to leave Wi-Fi for 4G (dropped frames per second, or a Wi-Fi signal level,
-  each with its own slider) and the Wi-Fi signal at which Auto returns. A live line shows the
-  mower's current Wi-Fi and 4G readings, so you pick a level against the real number. See
-  **[Settings](Settings-Tab)**.
+  or pick **4G** if your mower only ever runs on cellular. It's on both camera views, in
+  fullscreen and on every grid camera — one setting per mower, saved on the server, so it is
+  the same on every device you sign in from and always comes back to your last choice. A
+  mower you never set uses Auto.
+- **The signal levels are yours** (v2.1.5). By default the picture reconnects once the mower's
+  Wi-Fi reads -70 dBm or better, and Auto leaves Wi-Fi when the picture loses about half its frames.
+  If your mower works at a weaker signal in part of the yard, open **Settings → Camera** and move
+  the sliders: the Wi-Fi reconnect level (-95 to -65 dBm), an optional minimum 4G signal before each
+  4G retry, the rule Auto uses to leave Wi-Fi (dropped frames per second, or a Wi-Fi signal level)
+  and the level at which Auto returns. Set per mower and saved on the Toolkit, so every device you
+  sign in from uses the same levels and an update keeps them. A live line shows the mower's current
+  signal while you choose.
 
 > ### 📍 Where you install the toolkit matters — for the camera only
 > Everything else runs through the cloud, so the toolkit can live on **any always-on computer
@@ -80,7 +76,7 @@ The camera streams whether the mower is on your home **Wi-Fi** or out on **4G/ce
 - 4G start-up is watched: if no video arrives, it retries **once** automatically and then
   tells you plainly that it couldn't start, instead of spinning forever.
 - A feed that drops mid-stream says **"connection lost"** rather than looking like it's still
-  starting, and *(v1.55)* reconnects on its own every 5 seconds.
+  starting.
 
 More in **[Troubleshooting](Troubleshooting)**.
 
@@ -123,8 +119,10 @@ Power, Turbo — so the toolkit shows names rather than made-up RPM values. (The
 RPM the blade is really turning at is visible in
 **[Advanced Data](Advanced-Data-Tab)** diagnostics.)
 
-**What you see is what the blades are doing.** The blade-speed display shows the mower's actual
-state, not what happens to be selected in the dropdown — picking Turbo and not pressing Apply does
+**Blade speed is four buttons** — Eco, Standard, Power, Turbo. Pick one, then press **Apply**.
+
+**What you see is what the blades are doing.** While the blades spin, the lit button is the speed
+they are actually running at, not the one you picked — pressing Turbo and not pressing Apply does
 not claim the blades are at Turbo. Where the speed genuinely cannot be known while the blades are
 running manually, the toolkit **stops them** rather than showing you an unknown.
 
@@ -186,7 +184,7 @@ Also in the official app, so these are real mower settings:
   yet and is being asked. **While the mower is charging on the dock it keeps its own light off**, so a
   tap then answers "Lights stay off during charging" instead of sending the command; on Waiting, while
   mowing and in remote control the light works. The mower lights itself on every trip back to the
-  dock; the Toolkit never turns that off — the mower needs it to see the dock. *(v1.60)*
+  dock; the Toolkit never turns that off — the mower needs it to see the dock. *(v2.7)*
 
 The same button sits next to the mower's status on the **[Overview](Overview-Tab)**. For lights
 on a timer, see **Drive at night with lights** in **[Settings](Settings-Tab)** — that schedule is

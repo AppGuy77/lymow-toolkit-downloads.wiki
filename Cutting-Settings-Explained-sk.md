@@ -196,23 +196,26 @@ krížového kosenia a **Každý prejazd kosiť pod iným uhlom** rozprestrie pr
 od 0°). Toto políčko je nedostupné iba vtedy, keď nie je od čoho otáčať — Optimalizovaný uhol bez
 krížového prejazdu.
 
-## ⟳ Upraviť posun uhla kosenia 🧰
+## 🔄 Upravovať posun uhla kosenia — nikdy neklaďte tie isté pruhy dvakrát 🧰
 
-Hneď vedľa **Viacnásobného kosenia** je **Upraviť posun uhla kosenia**. Zapnite to, vyberte o koľko stupňov, a
-kosačka po **každom dokončenom kosení** otočí svoj uhol kosenia o túto hodnotu — takže nikdy nevytvorí rovnaké pruhy
-dvakrát rovnako. Časom to výsledok zjednotí a pomáha zabrániť vzniku koľají od kolies.
+Vedľa **Viacnásobného kosenia** na karte Mapa je **Upravovať posun uhla kosenia**. Zapnite ho a kosačka
+**po každom dokončenom kosení mierne posunie uhol kosenia**, takže nikdy nekosí dvakrát po sebe rovnakým
+smerom — výsledok sa vyrovná a vyjazdené koľaje sú menej pravdepodobné.
 
-- **Prvé** kosenie zóny kosí v jej normálnom uhle — jej pevnom uhle, alebo pri zóne **Optimalizovaný**
-  v smere, ktorý Toolkit vypočíta, že by kosačka zvolila.
-- Každé ďalšie kosenie sa otočí o toľko stupňov ďalej a pri 180° sa vráti späť na začiatok.
-- **Každá zóna sa otáča od svojho vlastného uhla.** Zóny nastavené na **Šachovnicu** alebo **Adaptívny cikcak** zostávajú
-  bez zmeny — tieto vzory si volia vlastný smer a nemôžu prijať pevný uhol, takže zaškrtávacie políčko zošedne
-  a vysvetlí prečo, keď je jedna z týchto zón (alebo váš globálny vzor) vybraná.
-- **Zmeňte uhol kosenia zóny alebo globálny uhol** a ďalšie kosenie začne znova od nového nastavenia.
-- **Obnoviť** vráti každú zónu na jej východiskový uhol.
+Funguje **pre každú zónu, presne ako každé iné nastavenie kosenia**: **vyberte zóny** na mape, ak ho
+chcete nastaviť len pre tie zóny, alebo **nevyberajte nič** a nastavte **predvolenú hodnotu pre všetky
+ostatné zóny**. Zóna, ktorú ste si prispôsobili, má vždy prednosť pred predvoleným nastavením.
 
-Denník udalostí uvádza presný uhol pri každom kosení (napr. *Posun uhla kosenia → Front Yard: 168° pri tomto kosení*), takže môžete
-sledovať, ako sa mení. Beží **namiesto** dobiehacieho viacnásobného kosenia, nie popri ňom.
+- **Otočiť každé kosenie o** — o koľko stupňov sa každé kosenie posunie (**1–179°**). Uhol sa pri 180° preklápa.
+- Zóna nastavená na **Optimalizovaný** sa otáča od smeru, ktorý by kosačka zvolila, takže sa menia
+  aj zóny s automatickým uhlom.
+- Zóny so vzorom **Šachovnica** a **Adaptívny cikcak** zostávajú bezo zmeny — tieto vzory si volia
+  smer samy.
+- **Vynulovať otáčanie** vráti každú dotknutú zónu na jej pôvodný uhol; otáčanie potom pokračuje odtiaľ.
+
+Spúšťa sa **namiesto** dobiehacieho viacnásobného kosenia, nie súbežne s ním.
+**[Plánovač](Calendar-and-Scheduling-sk)** má rovnakú myšlienku pre opakované kosenia: **Otáčať uhol
+kosenia každý beh** teraz umožňuje zvoliť otočenie pre každý beh (1–179°) namiesto pevných 30°.
 
 ## Praktické recepty
 
@@ -221,9 +224,9 @@ Viacnásobné kosenie, 3 prejazdy, výšky klesajúce nadol (napr. vysoká → s
 *Každý prejazd kosiť pod iným uhlom*, Obvod = *Iba posledný prejazd*.
 
 **„Chcem pruhy, ktoré do trávnika nevyšliapu vzor.“**
-Zapnite **⟳ Upraviť posun uhla kosenia** (na mape, vedľa Viacnásobného kosenia) a vyberte, o koľko stupňov otáčať
-uhol kosenia po každom kosení — kosačka nikdy nevytvorí rovnaké pruhy dvakrát. Pri naplánovaných koseniach zapnite
-**Otáčať uhol kosenia pri každom behu** v **[plánovači](Calendar-and-Scheduling-sk)** a nastavte hodnotu.
+Na karte Mapa zapnite **Upravovať posun uhla kosenia** a zvoľte, o koľko stupňov posunúť každé kosenie;
+alebo pri naplánovaných koseniach použite v **[plánovači](Calendar-and-Scheduling-sk)** voľbu **Otáčať uhol
+kosenia každý beh** s otočením, ktoré chcete.
 
 **„Jedna zóna je hrubá a jedna je výkladná skriňa.“**
 Vyberte hrubú zónu → nastavte vyššiu výšku kosenia, nôž Power, širší rozostup → Uložiť. Nevyberte

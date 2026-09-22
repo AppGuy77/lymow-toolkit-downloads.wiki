@@ -50,7 +50,7 @@ A háttérben a Toolkit térképenként csoportosítja a zónákat, és sorba re
 számára közös biztonságos pont), az aktív térkép átváltása, az adott csoport nyírása, majd tovább a következőre.
 
 > **Követelmény:** mindkét térképnek **ugyanazt a töltőállomást** kell használnia. Használhatnak **különböző RTK-bázisokat**
-> *(v1.60)*: minden mentett térkép rögzíti, melyik bázissal készült, és amikor a futtatás olyan térképre vált,
+> *(v2.7)*: minden mentett térkép rögzíti, melyik bázissal készült, és amikor a futtatás olyan térképre vált,
 > amely másik bázissal készült, a Toolkit ahhoz a bázishoz köti a fűnyírót, megvárja a fűnyíró megerősítését,
 > majd megvárja az RTK-kapcsolatot, mielőtt nyírna. Ha a fűnyíró elutasítja a kötést, a futtatás leáll, és
 > megmondja, miért. Egy nagy, több bázissal rendelkező birtok egyetlen menetben lenyírható.
@@ -68,7 +68,6 @@ A **[Beállítások](Settings-Tab-hu)** → Térképek menüpontban:
 | **Mentés elnevezése** | Adjon neki valami beszédeset – „Tavasz, egyesítés előtt” |
 | **Visszaállítás** | Egy mentett térkép visszatöltése a fűnyíróra – és annak az RTK-bázisnak a kötése, amellyel készült, ha az eltér a most kötöttől |
 | **Másolás fűnyírók között** | Térkép áthelyezése egy másik fűnyíróra, amely ugyanazt az RTK-bázist használja |
-| **Az összes térkép letöltése erre a számítógépre** | Mindent a böngésző Letöltések mappájába ment `.zip` formátumban (csak asztali böngészőkben) |
 
 Azt is kiválaszthatja, melyik **átjárót** használja egy mentés a visszaállításkor.
 
@@ -88,7 +87,7 @@ amikor ezt teszi. Visszaállítás után hagyja, hogy a Toolkit újraolvassa a t
 újrarajzolódnak –, mielőtt nyírást indít.
 
 A listában minden mentés mutatja, melyik **RTK-bázissal** készült, és hogy ez-e az a bázis, amelyhez a
-fűnyíró most kötve van *(v1.60)*. Egy másik bázissal készült térkép visszaállítása automatikusan ahhoz a
+fűnyíró most kötve van *(v2.7)*. Egy másik bázissal készült térkép visszaállítása automatikusan ahhoz a
 bázishoz köt, ugyanazzal a paranccsal, amelyet a Lymow-alkalmazás küld egy bázis párosításakor; a Toolkit megvárja,
 amíg a fűnyíró megerősíti, és közli az eredményt. Ha a fűnyíró elutasítja, a jelenlegi bázisán
 marad.

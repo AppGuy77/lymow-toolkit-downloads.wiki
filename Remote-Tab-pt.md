@@ -10,7 +10,13 @@ Veja através da câmara do robô e conduza-o você mesmo.
 
 ## Câmara em direto e condução 🧰
 
-Veja a câmara em direto e conduza com um joystick no ecrã. As **setas só desbloqueiam quando a câmara está mesmo em direto**, para ver sempre para onde o manda. *(v1.55)* **Sem imagem não há condução:** o robô só pode ser conduzido enquanto chega uma imagem em direto – a mesma regra que as lâminas sempre tiveram – e é aplicada no servidor, não só no navegador. Uma imagem congelada desativa o joystick em segundos, para as lâminas e sai do controlo remoto. Rode o telemóvel – ou clique no botão **⛶** sobre a imagem num computador – para uma vista em ecrã inteiro com um minimapa de posição. Nos telemóveis é o **ecrã inteiro verdadeiro** do telemóvel (as barras do navegador desaparecem; o iPhone pode pedir um toque). Se o telemóvel sair do ecrã inteiro – teclado, notificação, um deslize acidental – um botão **⛶** centrado na imagem leva-o logo de volta. **✕ Sair** fica fora até rodar de novo ou tocar em **⛶** você mesmo.
+Veja a câmara em direto e conduza com um joystick no ecrã. As **setas só ficam disponíveis quando a
+câmara está mesmo em direto**, para que veja sempre para onde o está a mandar. Rode o seu telemóvel —
+ou clique no botão **⛶** sobre a imagem num computador — para uma vista em ecrã inteiro com um minimapa
+de posição. Nos telemóveis, trata-se do **verdadeiro ecrã inteiro** do seu telemóvel (as barras do navegador
+desaparecem; o iPhone pode pedir um toque). Se o telemóvel sair do ecrã inteiro — teclado, notificação, um
+deslize acidental — um botão **⛶** centrado na imagem leva-o diretamente de volta. Premir
+**✕ Sair** mantém-no fora até voltar a rodar o telemóvel ou tocar em **⛶** você mesmo.
 
 **Velocidade de condução** — ajusta-se ali mesmo, no separador Comando.
 
@@ -28,24 +34,19 @@ A câmara transmite quer o robô esteja no **Wi-Fi** de sua casa quer esteja lá
   Wi-Fi assim que o robô volta a estar acessível por essa via.
 - O estado **diz-lhe sempre em qual das duas está**, para que saiba quando está a gastar
   dados móveis.
-- **Fora de casa, ou quando a ligação direta não se estabelece, a imagem chega «via Toolkit»** (v1.56.2): o
+- **Fora de casa, ou quando a ligação direta não se estabelece, a imagem chega «via Toolkit»** (v2.1.8): o
   Toolkit vai buscar a câmara do corta-relva pela sua rede doméstica e retransmite-a para si pela sua própria
   ligação com sessão iniciada — através da ligação de acesso remoto, do Home Assistant e do Nabu Casa. As páginas
   seguras descodificam-na por software, os iPhones reproduzem-na como HLS da Apple, e num PC Windows numa página
   `http://` simples (Home Assistant na rede local, `http://<address>:8787`) é reproduzida por WebRTC através da
   porta **8788** (UDP + TCP) do computador do Toolkit, que o instalador do Windows abre. Quando a retransmissão
   não consegue mostrar imagem, o estado diz exatamente porquê.
-- Um controlo **Ligação da câmara** (**Auto / Wi-Fi / 4G**) permite forçá-la. Deixe em **Auto**, ou escolha **4G** se o seu robô só funciona por rede móvel. Está em ambas as vistas da câmara e em ecrã inteiro. *(v1.55)* A sua escolha é guardada no servidor, por isso cada navegador e telemóvel abre no último modo escolhido.
-- *(v1.55)* **A câmara volta a ligar-se sozinha** após uma imagem perdida ou congelada, em qualquer
-  modo de ligação: tenta de novo **a cada 5 segundos** – em só Wi-Fi assim que o sinal Wi-Fi do
-  próprio robô atinge o seu nível Wi-Fi (**-70 dBm** salvo se o alterou) – e mostra a leitura do sinal
-  em direto enquanto espera. Continua a tentar enquanto a câmara estiver aberta.
-- *(v1.56)* **Os níveis de sinal são definidos por si**, por robô, em **Definições → Câmara**: o sinal
-  Wi-Fi ao qual o só Wi-Fi volta a ligar, um sinal 4G mínimo opcional antes de cada tentativa 4G, a
-  regra que o Automático usa para deixar o Wi-Fi pelo 4G (fotogramas perdidos por segundo, ou um nível
-  de sinal Wi-Fi, cada um com o seu próprio controlo) e o sinal Wi-Fi ao qual o Automático regressa.
-  Uma linha em direto mostra as leituras Wi-Fi e 4G atuais do robô, para escolher o nível com o número
-  real à frente. Ver **[Definições](Settings-Tab-pt)**.
+- Um controlo **Ligação da câmara** (**Auto / Wi-Fi / 4G**) permite forçá-la. Deixe-o em **Auto**,
+  ou escolha **4G** se o seu corta-relva só funciona por dados móveis. Está em ambas as vistas da câmara, em
+  ecrã inteiro e em cada câmara da grelha — uma definição por corta-relva, guardada no servidor, por isso igual
+  em todos os dispositivos em que iniciar sessão, e volta sempre à sua última escolha. Um corta-relva nunca
+  definido usa Auto.
+- **Os níveis de sinal são seus** (v2.1.5). Por predefinição a imagem reconecta quando o WiFi do cortador marca -70 dBm ou melhor, e o Auto sai do WiFi quando a imagem perde cerca de metade dos fotogramas. Se o seu cortador trabalha com sinal mais fraco numa parte do jardim, abra **Definições → Câmara** e mova os cursores: o nível de reconexão WiFi (-95 a -65 dBm), um sinal 4G mínimo opcional antes de cada tentativa 4G, a regra com que o Auto sai do WiFi (fotogramas perdidos por segundo ou um nível de sinal WiFi) e o nível a que o Auto volta. Definidos por cortador e guardados no Toolkit, por isso todos os dispositivos em que inicia sessão usam os mesmos níveis e uma atualização mantém-nos. Uma linha ao vivo mostra o sinal atual do cortador enquanto escolhe.
 
 > ### 📍 O local onde instala o Toolkit é importante — apenas para a câmara
 > Tudo o resto passa pela nuvem, por isso o Toolkit pode viver em **qualquer computador sempre ligado
@@ -68,7 +69,8 @@ A câmara transmite quer o robô esteja no **Wi-Fi** de sua casa quer esteja lá
   robô fora da estação.
 - O arranque por 4G é vigiado: se não chegar vídeo, tenta novamente **uma vez** de forma automática e depois
   diz-lhe claramente que não conseguiu arrancar, em vez de ficar a rodar para sempre.
-- Uma transmissão que cai a meio diz **«ligação perdida»** em vez de parecer que ainda está a arrancar, e *(v1.55)* volta a ligar-se sozinha a cada 5 segundos.
+- Uma transmissão que cai a meio indica **«ligação perdida»** em vez de parecer que ainda está
+  a arrancar.
 
 Mais em **[Resolução de problemas](Troubleshooting-pt)**.
 
@@ -111,10 +113,12 @@ Potente, Turbo — por isso o Toolkit mostra nomes em vez de valores de rpm inve
 a que as lâminas estão realmente a girar podem ser vistas no diagnóstico de
 **[Dados avançados](Advanced-Data-Tab-pt)**.)
 
-**O que vê é o que as lâminas estão a fazer.** O indicador de velocidade das lâminas mostra o estado real
-do robô, não o que estiver selecionado na lista — escolher Turbo sem premir Aplicar não
-afirma que as lâminas estão em Turbo. Quando a velocidade genuinamente não pode ser conhecida enquanto as lâminas
-giram em modo manual, o Toolkit **pára-as** em vez de lhe mostrar um valor desconhecido.
+**A velocidade das lâminas são quatro botões** — Eco, Normal, Potente, Turbo. Escolha um e depois prima **Aplicar**.
+
+**O que vê é o que as lâminas estão a fazer.** Enquanto as lâminas rodam, o botão aceso é a velocidade
+a que estão realmente a rodar, não a que escolheu — premir Turbo sem premir Aplicar não
+afirma que as lâminas estão em Turbo. Quando a velocidade não pode mesmo ser conhecida enquanto as lâminas
+rodam em modo manual, o toolkit **pára-as** em vez de lhe mostrar um valor desconhecido.
 
 ### Controlos na câmara em ecrã inteiro (apenas no separador Comando)
 
@@ -161,14 +165,14 @@ Também estão na aplicação oficial, por isso são definições reais do robô
 
 - **Ligação de reserva 4G / rede móvel** — ligue ou desligue a ligação móvel do robô.
 - **Luz** — o botão redondo 💡 na câmara liga ou desliga as luzes. Mostra o que o
-  **próprio robô** reporta: o seu toque é mantido até o relato posterior do próprio robô concordar e, se o
-  robô deixar cair o comando, o Toolkit reenvia-o, até três vezes, antes de mostrar o estado do robô
-  e de o dizer no registo de eventos. Toques rápidos terminam onde o seu último toque ficou, e o botão
-  pulsa enquanto um comando está a caminho. Um botão tracejado significa que o robô ainda não reportou a sua
-  luz e está a ser perguntado. **Enquanto o robô está a carregar na estação, mantém a sua própria luz apagada**,
-  por isso um toque nessa altura responde «As luzes ficam apagadas durante o carregamento» em vez de enviar o
-  comando; no estado A aguardar, enquanto corta e no controlo remoto a luz funciona. O robô acende a luz sozinho
-  em cada regresso à estação; o Toolkit nunca a apaga — o robô precisa dela para ver a estação. *(v1.60)*
+  **próprio robô** reporta: o seu toque fica em espera até o relatório posterior do próprio robô concordar, e se o
+  robô deixar cair o comando o Toolkit reenvia-o, até três vezes, antes de mostrar o estado do
+  robô e de o dizer no registo de eventos. Toques rápidos terminam onde o seu último toque ficou, e o botão
+  pulsa enquanto um comando está a caminho. Um botão tracejado significa que o robô ainda não reportou a sua luz
+  e está a ser consultado. **Enquanto o robô carrega na estação, mantém a sua própria luz apagada**, por isso um
+  toque nessa altura responde «As luzes ficam apagadas durante o carregamento» em vez de enviar o comando; em Espera, a
+  cortar e em controlo remoto a luz funciona. O robô acende a luz sozinho em cada regresso à
+  estação; o Toolkit nunca a apaga nessa altura — o robô precisa dela para ver a estação. *(v2.7)*
 
 O mesmo botão fica ao lado do estado do robô na **[Visão geral](Overview-Tab-pt)**. Para luzes
 com temporizador, consulte **Conduzir à noite com luzes** em **[Definições](Settings-Tab-pt)** — esse agendamento

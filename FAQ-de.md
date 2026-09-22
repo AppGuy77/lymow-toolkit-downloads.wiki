@@ -113,10 +113,10 @@ strenger sein; dem Verbindungsschutz kann man sagen, schwache Verbindungen zu ig
 bestätigten LoRa-Funkloch, wo der Mäher per Kamera einwandfrei die Spur hält, gar nicht zu pausieren. Wo sich
 Zonen überlappen, gewinnt die strengste Einstellung. Siehe **[RTK- und Verbindungs-Heatmaps](RTK-and-Link-Heat-Maps-de)**.
 
-**Meine Ladestation steht in einer Garage, und der Mäher fährt nicht los. Was stelle ich ein?**
-Erhöhe **Nahe der Ladestation überspringen** — verfügbar für Präzisionsschutz und Verbindungsschutz, bis zu
-100 m. Innerhalb dieses Radius bleiben die Schutzfunktionen still, und das ist richtig so: Lymows eigenes
-An- und Abdocken nutzt die Kamera, nicht den Satelliten-Fix.
+**Meine Ladestation steht in der Garage und der Mäher fährt nicht los. Was stelle ich ein?**
+Drehe **Nahe der Ladestation überspringen** hoch — es gibt es für den Präzisionsschutz und den Verbindungsschutz, bis
+15 m. Innerhalb dieses Radius bleiben die Schutzfunktionen still, und das ist richtig: Lymows eigenes Andocken und
+Losfahren nutzen die Kamera, nicht den Satellitenfix.
 
 **Ich habe ein Einstellungsfenster nur zum Nachsehen geöffnet, und jetzt sind meine Einstellungen anders.**
 Nutze **Abbrechen** statt „Fertig“ — jedes Einstellungsfenster hat die Schaltfläche, und sie stellt alles genau
@@ -130,7 +130,8 @@ hat. Sie rät nie. Ein unterbrochener Mähvorgang zählt nicht.
 
 **Warum ist das Satellitenbild gegenüber meinen Zonen verschoben?**
 Satellitenbilder liegen in der Regel um ein paar Meter daneben. Nutze **🔓 Sperren / Luftbild ausrichten**, um das
-*Foto* an die richtige Stelle zu ziehen — **deine Zonen bewegen sich nie**, und die Ausrichtung wird gemerkt. Sie wird im Toolkit für den Garten und die Bildquelle gespeichert, sodass jeder Browser und jeder Mäher in diesem Garten dasselbe ausgerichtete Foto zeigt.
+*Foto* an die richtige Stelle zu ziehen — **deine Zonen bewegen sich nie**. Die Ausrichtung ist eine Einstellung pro
+Standort, die alle Mäher dort, jeder Browser und die Kamera-Minikarten gemeinsam nutzen.
 
 **Kann ich Zonen aus zwei verschiedenen Karten in einem Durchgang mähen?**
 Ja — **Mehrere Karten verwenden**. Beide Karten müssen dieselbe Ladestation und dieselbe RTK-Basisstation
@@ -162,7 +163,7 @@ Wireless → Professionell). IGMP Snooping auszuschalten macht die WLAN-Kamera k
 Dass das die Ursache ist, erkennst du daran, dass **auch die WLAN-Kamera der offiziellen Lymow-App
 versagt** — sie braucht dasselbe. Details und ein funktionierendes Beispiel: **[Fehlerbehebung](Troubleshooting-de)**.
 
-Das Toolkit versucht zuerst sein eigenes Relais („WiFi über das Toolkit“: Das Toolkit holt die
+Seit v2.1.8 versucht das Toolkit zuerst sein eigenes Relais („WiFi über das Toolkit“: Das Toolkit holt die
 Kamera über dein Heimnetz und reicht sie an dich weiter), sodass es auch mit einem Router, der Multicast
 blockiert, meist ein WLAN-Bild gibt — 4G ist nur die letzte Möglichkeit.
 

@@ -42,14 +42,13 @@ de la tondeuse *et* ses codes d'erreur, et intervient automatiquement — efface
 de mauvais GPS, reprise quand la situation se rétablit. Il ne change jamais ce que la tondeuse *détecte* ; il décide
 de ce qui se passe ensuite.
 
-*(v1.55)* Deux systèmes **indépendants**, chacun avec son propre interrupteur :
+*(v1.46)* **Chaque erreur a son propre interrupteur et son propre nombre de tentatives de redémarrage**, regroupés par
+partie de la machine dont elle provient. Ouvrez une catégorie pour voir ce que signifie chaque erreur et choisir ce que
+le Toolkit en fait. Une erreur **désactivée** n'est pas ignorée — la tondeuse s'arrête quand même et vous êtes
+quand même alerté ; elle n'est simplement pas redémarrée pour vous.
 
-- **Pause de sécurité automatique** – arrêter la tondeuse quand un défaut ou une résistance apparaît alors qu'elle roule encore. Son interrupteur ne régit que ces deux règles.
-- **Effacer les défauts et reprendre automatiquement** – efface l'erreur, attend, reprend, confirme que la tondeuse travaille, et recommence jusqu'à **Tentatives** fois. **Chaque défaut que la tondeuse peut signaler est redémarré sauf si vous l'excluez** dans la liste des défauts, qui les montre tous regroupés par la partie de la machine dont ils proviennent. Une ligne peut avoir son propre nombre de tentatives au lieu du nombre global. Un défaut **désactivé** n'est pas ignoré – la tondeuse s'arrête toujours et vous êtes toujours alerté ; elle n'est simplement pas redémarrée pour vous.
-
-Désactiver un système ne désactive jamais l'autre. Un réglage qui a besoin d'un autre interrupteur est grisé jusqu'à ce que celui-ci soit activé – toujours sur le même écran – et le Toolkit refuse de l'activer sinon.
-
-**Certains défauts ont toujours besoin de vous** – soulevée, inclinée, pente dangereuse, hors limites. Ils sont listés sous **Critique pour la sécurité**, verrouillés : le Toolkit n'envoie rien du tout à la tondeuse tant que l'un d'eux est actif.
+**Certaines erreurs exigent toujours votre intervention** — soulèvement, inclinaison, chute dangereuse, sortie des limites. Le Toolkit
+n'envoie strictement rien à la tondeuse tant que l'une d'elles est active.
 
 Cela ne fonctionne que pendant que le Toolkit tourne, d'où l'importance du service permanent.
 
@@ -67,10 +66,21 @@ délai d'attente de la reprise automatique. Désactivez-le si vous préférez qu
 ## 💾 Cartes — sauvegarder et restaurer ✅
 
 Sauvegardez votre carte actuelle, **nommez** vos sauvegardes, **restaurez** une carte enregistrée et **copiez une carte
-d'une tondeuse à une autre** partageant la même base RTK. **Télécharger toutes vos cartes sur ce PC** les enregistre
-dans le dossier Téléchargements de votre navigateur sous forme de `.zip` (navigateurs de bureau uniquement).
+entre deux tondeuses** partageant la même base RTK. Les sauvegardes sont des points de restauration cloud, vous pouvez donc
+les restaurer sur la même tondeuse ou sur une autre vous appartenant.
 
 👉 **[Cartes, zones et sauvegardes](Maps-Zones-and-Backups-fr)**
+
+## 📷 Caméra — niveaux de signal 🧰
+
+Quand la caméra en direct perd son image, elle se reconnecte toute seule, et Auto bascule de lui-même entre Wi-Fi et 4G. Les niveaux qui pilotent les deux se règlent ici, **par tondeuse**, et sont enregistrés sur le Toolkit lui-même : chaque navigateur et appareil avec lequel vous vous connectez utilise les mêmes niveaux, et une mise à jour les conserve. Les valeurs par défaut sont exactement ce que le Toolkit faisait avant ces réglages.
+
+- **Wi-Fi seul — se reconnecter quand le signal Wi-Fi est au moins** (par défaut -70 dBm). Baissez-le vers -95 dBm si votre tondeuse fonctionne avec un signal faible dans une partie du jardin et que la caméra n'y revenait jamais seule.
+- **Attendre un signal 4G minimal avant chaque tentative 4G** (désactivé par défaut : une image 4G perdue est retentée toutes les 5 secondes). Activez-le pour que chaque tentative attende le niveau 4G du curseur qui apparaît.
+- **Auto — quitter le Wi-Fi pour la 4G sur** : **Images perdues** (par défaut, 5 par seconde par rapport à la cadence normale de l'image) ou **Signal Wi-Fi (dBm)**. Chaque choix affiche son propre curseur. Une image sous 3 images par seconde est toujours une raison de basculer.
+- **Auto — revenir au Wi-Fi quand le signal Wi-Fi est au moins** (par défaut -70 dBm). Il reste toujours au moins 5 dBm au-dessus du niveau de départ, pour qu'Auto ne puisse pas osciller ; le Toolkit le dit quand il en déplace un pour garder l'écart.
+
+Une ligne en direct au-dessus des curseurs montre le signal Wi-Fi et 4G actuel de la tondeuse et, pendant qu'une image Wi-Fi Auto tourne, sa cadence et ses images perdues, pour choisir un niveau avec le vrai chiffre sous les yeux. **Restaurer les valeurs par défaut** remet une tondeuse au comportement d'avant 2.1.5. Le dBm est la puissance du signal : plus proche de 0 est plus fort, -65 dBm fort, -95 dBm très faible.
 
 ## 🌍 Compte ✅
 
@@ -78,35 +88,11 @@ Connectez-vous depuis **n'importe quelle région** — États-Unis, Europe, Sydn
 dans l'en-tête permet de changer de région ou de compte. Si votre tondeuse n'apparaît pas dans la liste, la
 région en est presque toujours la cause. Voir **[Premier démarrage et connexion](First-Run-and-Sign-In-fr)**.
 
-## 📶 Caméra — niveaux de signal 🧰
-
-*(v1.56)* Le moment où la caméra en direct se reconnecte, et celui où **Auto** bascule entre Wi-Fi
-et 4G, étaient jusqu'ici des chiffres fixes dans le Toolkit. Ils se règlent désormais vous-même,
-**par tondeuse**, et sont enregistrés sur le Toolkit lui-même — chaque navigateur et téléphone avec
-lequel vous vous connectez utilise donc les mêmes niveaux, et une mise à jour les conserve. Les
-valeurs par défaut sont exactement ce que faisait le Toolkit avant ces réglages : rien ne change
-tant que vous ne bougez pas un curseur.
-
-| Réglage | Par défaut | Ce qu'il fait |
-|---|---|---|
-| **Wi-Fi seul — reconnecter quand le signal Wi-Fi est d'au moins** | -70 dBm | Après une image perdue en mode Wi-Fi seul, le Toolkit attend que la tondeuse réponde sur votre réseau à ce signal ou mieux, deux fois de suite, puis se reconnecte tout seul. Baissez-le (vers -95 dBm) si votre tondeuse travaille avec un signal faible dans une partie du jardin et que la caméra n'y est jamais revenue. |
-| **Attendre un signal 4G minimal avant chaque nouvel essai 4G** | Désactivé | Désactivé : une image 4G perdue est réessayée toutes les 5 secondes quel que soit le signal. Activé : chaque essai attend d'abord que le signal 4G de la tondeuse atteigne le curseur qui apparaît alors (-90 dBm par défaut). Une tondeuse qui ne signale aucune valeur 4G réessaie quand même à l'heure. |
-| **Auto — quitter le Wi-Fi pour la 4G sur** | Images perdues, 5 par seconde | Ce qui pousse Auto à abandonner l'image Wi-Fi. **Images perdues** juge l'image elle-même : deux secondes de suite à perdre plus que le nombre du curseur par rapport à sa cadence normale (l'image tourne à environ 10 images par seconde, 5 en est donc la moitié) font passer en 4G. **Signal Wi-Fi (dBm)** juge le signal rapporté par la tondeuse : trois mesures de suite au niveau du curseur ou en dessous font basculer, et un signal déjà aussi bas à l'ouverture de la caméra va directement en 4G. Une image sous 3 images par seconde est toujours une raison de basculer. |
-| **Auto — revenir au Wi-Fi quand le signal Wi-Fi est d'au moins** | -70 dBm | Pendant qu'Auto est en 4G, il vérifie toutes les 8 secondes ; deux vérifications de suite à ce signal ou mieux ramènent l'image sur le Wi-Fi et arrêtent la consommation de données cellulaires. Toujours maintenu au moins 5 dBm au-dessus du niveau de départ pour qu'Auto ne puisse pas basculer sans arrêt — déplacez un curseur et l'autre suit, et le Toolkit vous le dit. |
-
-**En ce moment** affiche les mesures Wi-Fi et 4G actuelles de la tondeuse (et, pendant qu'une image
-Wi-Fi Auto tourne, sa cadence et ses images perdues), pour régler un niveau avec le vrai chiffre sous
-les yeux. **Restaurer les valeurs par défaut** ramène cette tondeuse aux chiffres ci-dessus.
-
-Le dBm est la force du signal, et il est négatif : **plus proche de 0 = plus fort** — -65 dBm est
-fort, -95 dBm très faible. La caméra en direct elle-même, et le choix Auto / Wi-Fi / 4G, sont sur
-l'**[onglet Télécommande](Remote-Tab-fr)**.
-
 ## 🌙 Rouler de nuit avec les feux 🧰
 
-C'est le **mode Phares** propre à la tondeuse (le même réglage que dans l'application Lymow), réglé d'ici.
-Le Toolkit écrit la plage **sur la tondeuse**, vérifie que la tondeuse l'a bien prise, et la tondeuse
-l'applique ensuite d'elle-même — Toolkit ouvert ou non. *(v1.60)*
+C'est le **Mode phares** propre à la tondeuse (le même réglage que dans l'application Lymow), réglé d'ici.
+Le Toolkit écrit la plage **sur la tondeuse**, vérifie que la tondeuse l'a prise en compte, et la tondeuse
+l'applique ensuite d'elle-même — Toolkit ouvert ou non. *(v2.7)*
 
 Choisissez un **Mode** :
 
@@ -197,7 +183,7 @@ enregistré qu'une fois la tondeuse l'a confirmé.
 Les listes déroulantes n'affichent plus « Sélectionner… » — chacune démarre sur le réglage réel de votre tondeuse. Tant que la tondeuse
 n'en a pas signalé un, la commande attend plutôt que d'afficher une valeur qu'elle n'a pas confirmée.
 
-## 📱 Téléphone et accès à distance 🧰
+## 📱 Accès téléphone et notifications 🧰
 
 Un lien sécurisé gratuit pour atteindre le Toolkit depuis n'importe où — **aucun compte à créer, aucune configuration
 de routeur, aucune redirection de port** — plus un **code QR** pour l'ajouter à l'écran d'accueil de votre téléphone comme
@@ -209,6 +195,13 @@ elle est **vérifiée comme réellement joignable avant que le QR ne soit affich
 👉 **[Accès à distance et votre téléphone](Remote-Access-and-Phone-fr)** — y compris ce que cela implique pour la
 sécurité, et comment le désactiver.
 
+Les **notifications push** vivent dans la même section : des notifications sur l'écran de verrouillage sans application et sans Home
+Assistant, par le navigateur du téléphone lui-même, gratuitement. Activez-les depuis le téléphone : ouvrez le Toolkit depuis son
+lien à distance https, ajoutez-le à l'écran d'accueil (un geste sur Android ; deux gestes sur iPhone, montrés sur la page),
+et appuyez sur **Activer pour ce téléphone**. Mêmes messages et même liste **Quelles notifications** que le
+canal Home Assistant ; un seul canal à la fois. Page complète : **[Notifications push](Push-Notifications-fr)**.
+
+
 ## 🌱 Seuils de fraîcheur 🧰
 
 Au bout de combien de jours une zone passe à l'orange, et au bout de combien elle passe au rouge. Expliqué dans
@@ -216,7 +209,10 @@ Au bout de combien de jours une zone passe à l'orange, et au bout de combien el
 
 ## 🛰 Précision RTK et limites de liaison 🧰
 
-La précision que doit avoir le fix GPS avant que le Toolkit ne mette la tondeuse en pause, et ce que fait une liaison radio coupée – tous deux réglables **par zone ou canal**, pas seulement globalement, plus une distance « ignorer près de la station » pour chacun. Ces commandes se trouvent dans les réglages **Carte de précision (🛰)** et **Carte de liaison (📡)** de la carte, où vous pouvez voir et sélectionner les zones. *(v1.55)* Chaque garde fonctionne sur son propre interrupteur – elle n'a plus besoin que l'interrupteur principal d'Avertissements & erreurs soit activé.
+La précision que doit atteindre la position GPS avant que le Toolkit ne mette la tondeuse en pause, et ce que fait une coupure
+de liaison radio — les deux réglables **par zone ou par passage**, pas seulement globalement, plus une distance
+« ignorer près de la station » pour chacun. Ces commandes se trouvent dans les réglages **Chaleur de précision (🛰)** et **Chaleur de liaison (📡)**
+de la carte, où vous pouvez voir et sélectionner les zones.
 
 👉 **[Cartes de chaleur RTK et de liaison](RTK-and-Link-Heat-Maps-fr)**
 
@@ -266,4 +262,5 @@ Certaines choses se trouvent là où vous les utilisez plutôt que dans les Rég
 | Vitesse des lames par zone, limites RTK par zone | Réglages des calques de la carte — **[Cartes de chaleur RTK](RTK-and-Link-Heat-Maps-fr)** |
 | Couleur de la peinture des zones tondues et effacement | La rangée des calques sur la carte — **[Aperçu](Overview-Tab-fr)** |
 | Choix Wi-Fi/4G de la caméra | **[Onglet Télécommande](Remote-Tab-fr)** |
+| Niveaux de signal caméra — niveau de reconnexion, 4G minimal, quand Auto part et revient | Section **Caméra** ci-dessus |
 | Programmations | **[Calendrier](Calendar-and-Scheduling-fr)** |

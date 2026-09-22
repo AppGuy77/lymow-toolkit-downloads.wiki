@@ -42,14 +42,13 @@ Den stora funktionen, och anledningen till att många installerar Toolkit. Den b
 vid dålig GPS, återupptar när läget förbättras. Den ändrar aldrig vad klipparen *upptäcker*; den bestämmer
 vad som händer härnäst.
 
-*(v1.55)* Två **oberoende** system, vart och ett med egen brytare:
+*(v1.46)* **Varje fel har sitt eget reglage och sitt eget antal omstartsförsök**, grupperade efter den
+del av maskinen felet kommer från. Öppna en kategori för att se vad varje fel betyder och välja vad
+Toolkit gör åt det. Ett fel som är **av** ignoreras inte — klipparen stannar fortfarande och du
+varnas fortfarande; den startas bara inte om åt dig.
 
-- **Säkerhets-autopaus** – stoppa roboten när ett fel eller motstånd uppstår medan den fortfarande kör. Dess brytare styr bara de två reglerna.
-- **Rensa fel och återuppta automatiskt** – rensar felet, väntar, återupptar, bekräftar att roboten arbetar och upprepar upp till **Försök** gånger. **Varje fel roboten kan rapportera startas om såvida du inte utesluter det** i fellistan, som visar alla grupperade efter den del av maskinen de kommer från. En rad kan ha ett eget antal försök i stället för det globala. Ett **avstängt** fel ignoreras inte – roboten stannar fortfarande och du blir fortfarande varnad; den startas bara inte om åt dig.
-
-Att stänga av ett system stänger aldrig av det andra. En inställning som kräver en annan brytare är nedtonad tills den brytaren är på – alltid på samma skärm – och annars vägrar Toolkit slå på den.
-
-**Vissa fel kräver alltid dig** – lyft, lutad, osäker sluttning, utanför gränsen. De listas under **Säkerhetskritiskt**, låsta: Toolkit skickar inget alls till roboten medan ett är aktivt.
+**Vissa fel kräver alltid dig** — lyft, lutning, farligt fall, utanför gränsen. Toolkit skickar
+inget alls till klipparen medan ett sådant är aktivt.
 
 Det fungerar bara medan Toolkit körs, och det är därför den ständigt påslagna tjänsten är viktig.
 
@@ -67,10 +66,21 @@ automatisk återupptagning: klipparen kör hem inom några sekunder efter ett fe
 ## 💾 Kartor — säkerhetskopiera och återställ ✅
 
 Säkerhetskopiera din nuvarande karta, **namnge** dina säkerhetskopior, **återställ** en sparad karta och **kopiera en karta
-mellan två klippare** som delar samma RTK-basstation. **Ladda ner alla dina kartor till den här datorn** sparar
-dem i webbläsarens nedladdningsmapp som en `.zip` (endast webbläsare på dator).
+mellan två klippare** som delar samma RTK-basstation. Säkerhetskopior är återställningspunkter i molnet, så du kan
+återställa dem på samma klippare eller på en annan som du äger.
 
 👉 **[Kartor, zoner och säkerhetskopior](Maps-Zones-and-Backups-sv)**
+
+## 📷 Kamera — signalnivåer 🧰
+
+När livekameran tappar bilden återansluter den av sig själv, och Auto byter själv mellan WiFi och 4G. Nivåerna som styr båda ställer du in här, **per robot**, och de sparas på själva Toolkit, så alla webbläsare och enheter du loggar in från använder samma nivåer och en uppdatering behåller dem. Standardvärdena är exakt det Toolkit gjorde innan dessa inställningar fanns.
+
+- **Endast WiFi — återanslut när WiFi-signalen är minst** (standard -70 dBm). Sänk den mot -95 dBm om din robot arbetar med svag signal i en del av trädgården och kameran aldrig kom tillbaka av sig själv där.
+- **Vänta på en lägsta 4G-signal före varje 4G-försök** (av som standard: en tappad 4G-bild prövas igen var 5:e sekund). Slå på det så att varje försök väntar på 4G-nivån på reglaget som visas.
+- **Auto — lämna WiFi för 4G utifrån**: **Tappade bilder** (standard, 5 per sekund jämfört med bildens normala hastighet) eller **WiFi-signal (dBm)**. Varje val visar sitt eget reglage. En bild under 3 bilder per sekund är alltid ett skäl att byta.
+- **Auto — tillbaka till WiFi när WiFi-signalen är minst** (standard -70 dBm). Den ligger alltid minst 5 dBm över lämna-nivån, så att Auto inte kan hoppa fram och tillbaka; Toolkit säger till när det flyttar en av dem för att hålla avståndet.
+
+En liverad ovanför reglagen visar robotens aktuella WiFi- och 4G-signal och, medan en Auto-WiFi-bild går, dess bildhastighet och tappade bilder, så att du väljer en nivå med det riktiga talet framför dig. **Återställ standard** sätter en robot tillbaka till beteendet före 2.1.5. dBm är signalstyrka: närmare 0 är starkare, -65 dBm starkt, -95 dBm mycket svagt.
 
 ## 🌍 Konto ✅
 
@@ -78,34 +88,11 @@ Logga in från **vilken region som helst** — USA, Europa, Sydney, Hongkong —
 i sidhuvudet för att byta region eller konto. Om din klippare inte dyker upp i listan är
 regionen nästan alltid orsaken. Se **[Första start och inloggning](First-Run-and-Sign-In-sv)**.
 
-## 📶 Kamera — signalnivåer 🧰
-
-*(v1.56)* När livekameran återansluter, och när **Auto** byter mellan Wi-Fi och 4G, var tills nu
-fasta tal inne i Toolkit. Nu sätter du dem själv, **per klippare**, och de sparas i själva Toolkit —
-så alla webbläsare och telefoner du loggar in från använder samma nivåer, och en uppdatering behåller
-dem. Standardvärdena är precis vad Toolkit gjorde innan de här reglagen fanns, så inget ändras förrän
-du flyttar ett reglage.
-
-| Reglage | Standard | Vad det gör |
-|---|---|---|
-| **Endast Wi-Fi — återanslut när Wi-Fi-signalen är minst** | -70 dBm | Efter en tappad bild i läget endast Wi-Fi väntar Toolkit tills klipparen svarar på ditt nätverk med den här signalen eller bättre två gånger i rad, och återansluter sedan av sig själv. Sänk den (mot -95 dBm) om din klippare jobbar med svag signal i en del av tomten och kameran aldrig kom tillbaka där. |
-| **Vänta på en lägsta 4G-signal före varje 4G-försök** | Av | Av: en tappad 4G-bild försöks igen var 5:e sekund oavsett signal. På: varje försök väntar först tills klipparens 4G-signal når reglaget som då visas (standard -90 dBm). En klippare som inte rapporterar något 4G-värde försöker ändå i tid. |
-| **Auto — lämna Wi-Fi för 4G vid** | Tappade bilder, 5 per sekund | Vad som får Auto att ge upp Wi-Fi-bilden. **Tappade bilder** bedömer själva bilden: två sekunder i rad då fler bilder tappas än reglagets tal, jämfört med den normala hastigheten (bilden går i ungefär 10 bilder per sekund, så 5 är hälften), byter till 4G. **Wi-Fi-signal (dBm)** bedömer signalen klipparen rapporterar: tre avläsningar i rad på eller under reglaget byter, och en signal som redan är så låg när kameran öppnas går direkt till 4G. En bild under 3 bilder per sekund är alltid ett skäl att byta. |
-| **Auto — tillbaka till Wi-Fi när Wi-Fi-signalen är minst** | -70 dBm | Medan Auto är på 4G kollar den var 8:e sekund; två kollar i rad med den här signalen eller bättre tar bilden tillbaka till Wi-Fi och slutar använda mobildata. Hålls alltid minst 5 dBm över lämna-nivån så att Auto inte kan hoppa fram och tillbaka — flyttar du det ena reglaget följer det andra med, och Toolkit säger till. |
-
-**Just nu** visar klipparens aktuella Wi-Fi- och 4G-mätningar (och, medan en Auto-Wi-Fi-bild är
-igång, dess bildfrekvens och tappade bilder), så att du sätter en nivå med det riktiga talet framför
-dig. **Återställ standard** sätter tillbaka den klipparen till talen ovan.
-
-dBm är signalstyrka och den är negativ: **närmare 0 är starkare** — -65 dBm är starkt, -95 dBm
-mycket svagt. Själva livekameran, och valet Auto / Wi-Fi / 4G, finns på
-**[fliken Fjärrkontroll](Remote-Tab-sv)**.
-
 ## 🌙 Kör på natten med belysning 🧰
 
 Det här är klipparens eget **Strålkastarläge** (samma inställning som i Lymow-appen), inställt härifrån.
 Toolkit skriver fönstret **till klipparen**, kontrollerar att klipparen tog emot det, och klipparen
-kör det sedan på egen hand — oavsett om Toolkit är öppet eller inte. *(v1.60)*
+kör det sedan själv — vare sig Toolkit är öppet eller inte. *(v2.7)*
 
 Välj ett **Läge**:
 
@@ -196,7 +183,7 @@ sparad först när klipparen har bekräftat det.
 Rullgardinsmenyerna visar inte längre ”Välj…” — var och en börjar på klipparens verkliga inställning. Tills klipparen
 har rapporterat en väntar kontrollen i stället för att visa ett värde den inte har bekräftat.
 
-## 📱 Telefon och fjärråtkomst 🧰
+## 📱 Telefonåtkomst & aviseringar 🧰
 
 En gratis säker länk för att nå Toolkit var du än är — **inget konto att skapa, ingen router-
 konfiguration, ingen portvidarebefordran** — plus en **QR-kod** för att lägga till den på telefonens hemskärm som
@@ -208,6 +195,13 @@ den **verifieras faktiskt ansluta innan QR-koden visas**, så du skannar aldrig 
 👉 **[Fjärråtkomst och din telefon](Remote-Access-and-Phone-sv)** — inklusive vad det innebär för
 säkerheten och hur du stänger av det.
 
+**Pushaviseringar** bor i samma avsnitt: aviseringar på låsskärmen utan app och utan Home
+Assistant, via telefonens egen webbläsare, gratis. Slå på det från telefonen: öppna Toolkit från dess
+https-bortalänk, lägg till det på hemskärmen (ett tryck på Android; två tryck på iPhone, visas på sidan)
+och tryck på **Slå på för den här telefonen**. Samma meddelanden och samma lista **Vilka aviseringar** som
+Home Assistant-kanalen; en kanal åt gången. Hela sidan: **[Pushaviseringar](Push-Notifications-sv)**.
+
+
 ## 🌱 Fräschhetströsklar 🧰
 
 Hur många dagar innan en zon blir orange, och hur många innan den blir röd. Beskrivs i
@@ -215,7 +209,10 @@ Hur många dagar innan en zon blir orange, och hur många innan den blir röd. B
 
 ## 🛰 RTK-precision och länkgränser 🧰
 
-Hur exakt GPS-fixen måste vara innan Toolkit pausar roboten, och vad en tappad radiolänk gör – båda inställbara **per zon eller kanal**, inte bara globalt, plus ett ”hoppa över nära laddstationen”-avstånd för var och en. Dessa kontroller finns i kartans inställningar för **Precisionskarta (🛰)** och **Länkkarta (📡)**, där du kan se och välja zonerna. *(v1.55)* Varje vakt körs på sin egen brytare – den behöver inte längre att huvudbrytaren under Varningar & fel är på.
+Hur exakt GPS-fixen måste vara innan Toolkit pausar klipparen, och vad en tappad radiolänk
+gör — båda kan ställas in **per zon eller passage**, inte bara globalt, plus ett avstånd för att ”hoppa över nära laddstationen”
+för var och en. De här kontrollerna finns i kartans inställningar för **Precisionsvärme (🛰)** och **Länkvärme (📡)**,
+där du kan se och välja zonerna.
 
 👉 **[RTK- och länkvärmekartor](RTK-and-Link-Heat-Maps-sv)**
 
@@ -265,4 +262,5 @@ Vissa saker finns där du använder dem i stället för under Inställningar:
 | Knivhastighet per zon, RTK-gränser per zon | Kartans överlagringsinställningar — **[RTK-värmekartor](RTK-and-Link-Heat-Maps-sv)** |
 | Färg på klippt yta och rensning | Överlagringsraden på kartan — **[Översikt](Overview-Tab-sv)** |
 | Val av Wi-Fi/4G för kameran | **[Fliken Fjärrstyrning](Remote-Tab-sv)** |
+| Kamerans signalnivåer — återanslutningsnivå, lägsta 4G, när Auto lämnar och återgår | Avsnittet **Kamera** ovan |
 | Scheman | **[Kalender](Calendar-and-Scheduling-sv)** |

@@ -8,6 +8,14 @@ Fra **v1.44.0** fortæller Toolkittet dig, når der er en ny version, og på Win
 
 Se **[Versionshistorik](Release-History)** for, hvad der er ændret i hver version.
 
+## Kommer du fra v2-betaen
+
+v2.7.0 er det sidste build på betakanalen, som lukker to uger efter udgivelsen. En Windows-, Linux- eller macOS-installation,
+der har taget v2.7.0-opdateringen, følger derefter de officielle udgivelser af sig selv — der er intet at gøre. Home
+Assistant-add-on'et og Docker kan ikke skifte af sig selv: en linje „Skift til det officielle repository“ under
+overskriften bliver stående, indtil installationen kører fra det officielle repository eller image. Se [Beta](Beta-da) for de to trin.
+Dine data bevares uanset hvad.
+
 ## Opdateringsbeskeden
 
 En blinkende **⚠️** vises ved siden af **📖** i toppen, når en ny version er tilgængelig. Klik på den for at se, hvad der er ændret, og derefter **Opdater nu** (Windows, macOS, Linux).

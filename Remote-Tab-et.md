@@ -10,16 +10,13 @@ Vaata läbi niiduki kaamera ja juhi seda ise.
 
 ## Otsekaamera ja sõitmine 🧰
 
-Vaata otsekaamera pilti ja juhi niidukit ekraanil oleva juhtkangiga. **Nooled avanevad alles siis, kui
-kaamera tegelikult töötab**, nii et näed alati, kuhu niidukit saadad. *(v1.55)* **Pilti pole,
-sõitu pole:** niidukit saab juhtida ainult siis, kui otsepilt saabub — sama reegel, mis on alati kehtinud
-lõiketeradele — ja seda jõustatakse serveris, mitte ainult brauseris. Külmunud
-pilt keelab juhtkangi mõne sekundi jooksul, peatab terad ja väljub kaugjuhtimisest. Pööra telefoni —
-või klõpsa arvutis pildil olevat nuppu **⛶** — täisekraanivaate ja asukoha
-minikaardi jaoks. Telefonis on see telefoni **päris täisekraan** (brauseri ribad kaovad;
-iPhone võib küsida ühte puudutust). Kui telefon väljub täisekraanist — klaviatuur, teavitus,
-kogemata pühkimine — toob keskele paigutatud nupp **⛶** pildil sind otse tagasi. Vajutus
-**✕ Välju** hoiab sind väljas, kuni pöörad telefoni uuesti või puudutad ise nuppu **⛶**.
+Vaata otsekaamerat ja juhi ekraanil oleva juhtkangiga. **Nooled avanevad alles siis, kui kaamera
+tõesti töötab**, nii et näed alati, kuhu niidukit saadad. Keera telefoni — või klõpsa arvutis
+pildil nuppu **⛶** — et saada täisekraanivaade koos asukoha minikaardiga. Telefonis on see sinu
+telefoni **päris täisekraan** (brauseri ribad kaovad; iPhone võib paluda ühte puudutust). Kui
+telefon kaotab täisekraani — klaviatuur, teavitus, kogemata tehtud pühkimine — toob pildil olev
+keskele paigutatud nupp **⛶** su otse tagasi. Nupu **✕ Välju** vajutamine hoiab väljas seni,
+kuni keerad telefoni uuesti või vajutad ise nuppu **⛶**.
 
 **Sõidukiirust** saab reguleerida kohe siinsamas kaugjuhtimise vahelehel.
 
@@ -37,26 +34,17 @@ Kaamera edastab pilti olenemata sellest, kas niiduk on sinu kodusel **Wi-Fi**-l 
   minnes tagasi Wi-Fi-le kohe, kui niiduk on seal taas kättesaadav.
 - Olek **näitab alati, kumba sa parasjagu kasutad**, nii et tead, millal kulutad mobiilset
   andmesidet.
-- **Kodust eemal või siis, kui otseühendust ei teki, tuleb pilt „Toolkiti kaudu“** (v1.56.2): Toolkit
+- **Kodust eemal või siis, kui otseühendust ei teki, tuleb pilt „Toolkiti kaudu“** (v2.1.8): Toolkit
   toob niiduki kaamerapildi sinu koduvõrgu kaudu ja edastab selle sulle oma sisselogitud ühenduse
   kaudu — läbi eemallingi, Home Assistanti ja Nabu Casa. Turvalised lehed dekodeerivad selle tarkvaraliselt,
   iPhone'id esitavad seda Apple'i HLS-ina ja Windowsi arvuti tavalisel `http://` lehel (Home Assistant
   kohtvõrgus, `http://<address>:8787`) esitab seda WebRTC kaudu Toolkiti arvuti pordi **8788** (UDP + TCP)
   kaudu, mille Windowsi paigaldaja avab. Kui relee pilti näidata ei suuda, ütleb olek täpselt, miks.
-- Juhtelement **Kaamera ühendus** (**Automaatne / Wi-Fi / 4G**) laseb selle sundida. Jäta see **Automaatne** peale
-  või vali **4G**, kui sinu niiduk töötab alati ainult mobiilsidevõrgus. See on mõlemas kaameravaates ja
-  täisekraanil. *(v1.55)* Sinu valik salvestatakse serverisse, nii et iga brauser ja telefon avaneb
-  viimati valitud režiimis.
-- *(v1.55)* **Kaamera ühendub ise uuesti** pärast kadunud või tardunud pilti, igas ühendusrežiimis:
-  see proovib **iga 5 sekundi järel** — ainult Wi-Fi režiimis niipea, kui niiduki enda Wi-Fi signaal
-  saavutab sinu Wi-Fi taseme (**-70 dBm**, kui sa seda ei muutnud) — ja näitab ootamise ajal signaali
-  otsenäitu. See proovib edasi nii kaua, kui kaamera on avatud.
-- *(v1.56)* **Signaalitasemed sead sina ise**, niiduki kaupa, **Seaded → Kaamera** all: Wi-Fi
-  signaal, mille juures ainult Wi-Fi uuesti ühendub, valikuline 4G miinimumsignaal enne iga 4G
-  katset, reegel, mille järgi Automaatne Wi-Fist 4G kasuks lahkub (kadunud kaadrid sekundis või Wi-Fi
-  signaalitase, kummalgi oma liugur), ja Wi-Fi signaal, mille juures Automaatne naaseb. Otserida
-  näitab niiduki praegusi Wi-Fi ja 4G näite, nii et valid taseme tegeliku numbri järgi. Vaata
-  **[Seaded](Settings-Tab-et)**.
+- Juhtelement **Kaamera ühendus** (**Auto / Wi-Fi / 4G**) laseb sul selle peale sundida. Jäta see **Auto** peale
+  või vali **4G**, kui sinu niiduk töötab alati ainult mobiilsidel. See on mõlemas kaameravaates, täisekraanil ja
+  ruudustiku igal kaameral — üks seadistus niiduki kohta, salvestatud serverisse, seega sama igal seadmel,
+  millega sisse logid, ja alati sinu viimane valik. Niiduk, mida sa pole kunagi seadistanud, kasutab Auto-režiimi.
+- **Signaalitasemed on teie omad** (v2.1.5). Vaikimisi ühendab pilt uuesti, kui niiduki WiFi näitab -70 dBm või paremat, ja Auto lahkub WiFist, kui pilt kaotab umbes pooled kaadrid. Kui teie niiduk töötab osas aiast nõrgema signaaliga, avage **Seaded → Kaamera** ja liigutage liugureid: WiFi taasühenduse tase (-95 kuni -65 dBm), valikuline 4G miinimumsignaal enne iga 4G-katset, reegel, millega Auto WiFist lahkub (kaotatud kaadrid sekundis või WiFi-signaalitase), ja tase, mille juures Auto tagasi tuleb. Seatud niiduki kaupa ja salvestatud Toolkitis, nii et iga seade, millest sisse logite, kasutab samu tasemeid ja uuendus säilitab need. Reaalajas rida näitab valimise ajal niiduki praegust signaali.
 
 > ### 📍 See, kuhu Toolkiti paigaldad, on oluline — ainult kaamera jaoks
 > Kõik muu käib läbi pilve, nii et Toolkit võib elada **mis tahes pidevalt töötavas arvutis
@@ -79,8 +67,8 @@ Kaamera edastab pilti olenemata sellest, kas niiduk on sinu kodusel **Wi-Fi**-l 
   proovi laadimisjaamast eemal oleva niidukiga.
 - 4G käivitust jälgitakse: kui videot ei tule, proovib see automaatselt **üks kord** uuesti ja
   ütleb siis selgelt, et ei suutnud käivituda, selle asemel et lõputult keerelda.
-- Voog, mis katkeb poole pealt, ütleb **"ühendus kadus"**, mitte ei näe välja, nagu see alles
-  käivituks, ja *(v1.55)* ühendub ise iga 5 sekundi järel uuesti.
+- Pilt, mis katkeb keset edastust, ütleb **„connection lost“** selle asemel, et näida, nagu see
+  alles käivituks.
 
 Rohkem vaata **[Tõrkeotsing](Troubleshooting-et)**.
 
@@ -122,10 +110,12 @@ korrasoleku testimiseks.
 Power, Turbo — nii et Toolkit näitab nimesid, mitte väljamõeldud RPM-väärtusi. (*Mõõdetud* RPM,
 millega tera tegelikult keerleb, on näha **[Täpsemate andmete](Advanced-Data-Tab-et)** diagnostikas.)
 
-**Mida sa näed, seda terad ka teevad.** Terade kiiruse näit näitab niiduki tegelikku olekut, mitte
-seda, mis rippmenüüs parasjagu valitud on — Turbo valimine ilma nuppu Rakenda vajutamata ei väida,
-et terad on Turbol. Kui kiirust tõesti ei ole võimalik teada, samal ajal kui terad käsitsi keerlevad,
-**peatab** Toolkit need, selle asemel et näidata sulle tundmatut väärtust.
+**Terade kiirus on neli nuppu** — Eco, Standard, Power, Turbo. Vali üks ja vajuta seejärel **Rakenda**.
+
+**Näed seda, mida terad tegelikult teevad.** Kui terad pöörlevad, on põlev nupp see kiirus, millel need
+tegelikult töötavad, mitte see, mille valisid — Turbo vajutamine ilma Rakenda vajutamata ei väida, et terad on
+Turbo peal. Kui kiirust ei ole käsitsi töötavate terade puhul tõesti võimalik teada, **peatab** Toolkit need,
+selle asemel et näidata sulle teadmatust.
 
 ### Juhtnupud täisekraani kaameral (ainult kaugjuhtimise vaheleht)
 
@@ -178,7 +168,7 @@ Ka ametlikus rakenduses, nii et need on päris niiduki seaded:
   teatanud ja seda küsitakse. **Kui niiduk laeb laadimisjaamas, hoiab ta oma tule ise väljas**, nii et
   puudutus vastab siis käsu saatmise asemel „Laadimise ajal jäävad tuled välja“; olekus Ootab, niitmise
   ajal ja kaugjuhtimisel tuli töötab. Niiduk süütab tuled ise igal teekonnal tagasi
-  laadimisjaama; Toolkit ei lülita seda kunagi välja — niiduk vajab seda laadimisjaama nägemiseks. *(v1.60)*
+  laadimisjaama; Toolkit ei lülita seda kunagi välja — niiduk vajab seda laadimisjaama nägemiseks. *(v2.7)*
 
 Sama nupp asub niiduki oleku kõrval **[Ülevaate](Overview-Tab-et)** lehel. Ajastiga tulede
 kohta vaata **Öösel sõida tuledega** vahelehel **[Seaded](Settings-Tab-et)** — see ajakava on

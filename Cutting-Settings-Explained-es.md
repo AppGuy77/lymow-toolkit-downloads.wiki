@@ -196,23 +196,26 @@ haciendo corte cruzado, y **Cortar cada pasada con un ángulo distinto** desplie
 desde 0°). Esa casilla solo no está disponible cuando no hay nada desde lo que rotar: un ángulo Optimizado sin
 pasada de corte cruzado.
 
-## ⟳ Ajustar el desfase del ángulo de corte 🧰
+## 🔄 Ajustar el desplazamiento del ángulo de corte — no marcar nunca dos veces las mismas franjas 🧰
 
-Justo al lado de **Multipasada** está **Ajustar el desfase del ángulo de corte**. Actívalo, elige cuántos grados, y el
-cortacésped gira su ángulo de corte esa cantidad después de **cada siega completada** — de modo que nunca traza sus franjas
-de la misma forma dos veces. Con el tiempo eso uniformiza el acabado y ayuda a evitar que se formen roderas.
+Junto a **Multipasada**, en la pestaña Mapa, está **Ajustar el desplazamiento del ángulo de corte**. Actívalo y el robot
+**desplaza un poco su ángulo de corte después de cada corte completado**, así que nunca corta dos veces seguidas en la misma
+dirección — el acabado se iguala y es menos probable que se marquen rodadas.
 
-- La **primera** siega de una zona corta en su ángulo normal — su ángulo fijo o, en una zona **Optimizado**,
-  la dirección que el Toolkit calcula que elegiría el cortacésped.
-- Cada siega posterior gira esos grados más, volviendo a empezar al llegar a 180°.
-- **Cada zona gira a partir de su propio ángulo.** Las zonas configuradas como **Damero** o **Zigzag adaptativo** se dejan
-  en paz — esos patrones eligen su propia dirección y no pueden tomar un ángulo fijo, así que la casilla se atenúa
-  y te explica por qué cuando una de esas zonas (o tu patrón global) está seleccionada.
-- **Cambia el ángulo de corte de una zona o el global** y la siguiente siega empieza de cero desde el nuevo ajuste.
-- **Restablecer** devuelve cada zona a su ángulo inicial.
+Funciona **por zona, exactamente como cualquier otro ajuste de corte**: **selecciona zonas** en el mapa para fijarlo
+solo en esas zonas, o **no selecciones nada** para fijar el **valor por defecto de todas las demás zonas**. Una zona que
+hayas personalizado siempre prevalece sobre el valor por defecto.
 
-El registro de eventos indica el ángulo exacto de cada siega (p. ej. *Desfase del ángulo de corte → Front Yard: 168° en esta siega*), para que
-puedas seguir su cambio. Funciona **en lugar de** una recuperación Multipasada, no junto con ella.
+- **Girar cada corte en** — cuántos grados girar cada corte (**1–179°**). El ángulo da la vuelta a los 180°.
+- Una zona puesta en **Optimizado** rota a partir de la dirección que el robot elegiría, así que incluso las zonas
+  con ángulo automático varían.
+- Las zonas en **Damero** y **Zigzag adaptativo** se dejan como están — esos patrones eligen su propia
+  dirección.
+- **Restablecer rotación** devuelve cada zona afectada a su ángulo original; la rotación continúa después desde ahí.
+
+Se ejecuta **en lugar de** una multipasada de recuperación, no junto con ella. El **[programador](Calendar-and-Scheduling-es)**
+tiene la misma idea para los cortes recurrentes: **Girar el ángulo de corte en cada ejecución** ahora te deja elegir la rotación
+por ejecución (1–179°) en lugar de un 30° fijo.
 
 ## Recetas prácticas
 
@@ -221,9 +224,9 @@ Multipasada, 3 pasadas, alturas escalonadas hacia abajo (p. ej. alta → media �
 *Cortar cada pasada con un ángulo distinto*, Perímetro = *Solo la última pasada*.
 
 **«Quiero franjas que no marquen un patrón en el césped.»**
-Activa **⟳ Ajustar el desfase del ángulo de corte** (en el mapa, junto a Multipasada) y elige cuántos grados girar
-el ángulo de corte después de cada siega — el cortacésped nunca traza las mismas franjas dos veces. Para las siegas programadas, activa
-**Girar el ángulo de corte en cada ejecución** en el **[programador](Calendar-and-Scheduling-es)** y ajusta la cantidad.
+Activa **Ajustar el desplazamiento del ángulo de corte** en la pestaña Mapa y elige cuántos grados girar cada corte; o para los
+cortes programados, usa en el **[programador](Calendar-and-Scheduling-es)** la opción **Girar el ángulo de corte en cada ejecución**
+con la rotación que quieras.
 
 **«Una zona es basta y otra es una joya.»**
 Selecciona la zona basta → pon una altura de corte mayor, cuchillas a Potencia, separación más ancha → Guardar. No selecciones

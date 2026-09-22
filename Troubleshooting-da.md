@@ -76,7 +76,7 @@ Ni ud af ti gange er det den **forkerte region**. Brug **Log ud** i toppen, og l
 
 **Log ind med Google eller Apple bliver ikke færdig.**
 - Kigger du fra en **telefon eller en anden computer**? Login-browseren kører på **Toolkit-computeren**, så din telefons adgangskodeadministrator kan ikke udfylde automatisk — skriv adgangskoden én gang.
-- **Apple fra en telefon eller en anden computer:** brug e-mail og adgangskode til din Apple-konto plus den 6-cifrede kode. Apples mulighed **Log ind med iPhone** tilbydes kun, når du logger ind ved selve Toolkit-computeren.
+- **Apple fra en telefon eller en anden computer:** brug e-mailadressen og adgangskoden til din Apple-konto plus den 6-cifrede kode. Apples mulighed **Log ind med iPhone** tilbydes kun, når du logger ind ved selve Toolkit-computeren.
 - At login-vinduet **lukker af sig selv**, er normalt. Gå tilbage til Toolkit-fanen; du er som regel allerede logget ind.
 - På en **Linux-server uden skærm** bruger login en Chromium på maskinen. Kunne den ikke installeres, så brug **e-mail/adgangskode** i stedet — det kræver intet af dette.
 - Se **[Første start og login](First-Run-and-Sign-In-da)**.
@@ -99,10 +99,6 @@ Toolkittet opdager det og håndterer det pænt — det siger det i toppen, træk
 Toppen skelner også mellem **„tilslutter igen…“** og en sund, inaktiv forbindelse, så du kan se forskel på et reelt problem og en stille forbindelse.
 
 ---
-
-## 🔴 Overskriften siger "ingen plæneklipper valgt", "kunne ikke oprette forbindelse" eller "kunne ikke genoprette forbindelsen efter genstarten"
-
-Overskriften nævner den reelle tilstand i stedet for det ene ord "offline". **"ingen plæneklipper valgt — vælg en ovenfor"** betyder, at der endnu ikke er valgt noget på dette Toolkit: vælg en plæneklipper på listen. **"tilslutter…"** betyder, at dit valg er ved at blive tilsluttet. **"kunne ikke oprette forbindelse: …"** og **"kunne ikke genoprette forbindelsen efter genstarten: …"** bærer den årsag, Toolkittet fik fra skyen — et udløbet login, intet internet eller en anden app, der holder kontoens forbindelse — og den samme årsag står i Toolkittets log. En browser, der aldrig har været åbnet på dit Toolkit (en telefon, fjernlinket, en anden computer), åbner på den samme plæneklipper som alle andre browsere, så du bør ikke skulle vælge en der.
 
 ## 🎯 En zone klippes med det forkerte mønster eller de forkerte indstillinger
 
@@ -128,15 +124,15 @@ Før v1.50.3 kunne start af en klipning i det stille slette en del af en zones g
 
    Der er intet galt med din plæneklipper eller Toolkittet, når det sker: **4G virker stadig**, fordi det går ud gennem skyen i stedet for hen over dit eget netværk.
 
-2c. **Et SVAGT Wi-Fi-signal er et andet problem.** Siger Toolkittet *„Wi-Fi-signalet er for svagt
-   til video“* med en måling 5 dBm eller mere under dit Wi-Fi-niveau (**Indstillinger → Kamera**;
-   -75 dBm ved standarden -70), hjælper ingen routerindstilling — plæneklipperens eget Wi-Fi er for
-   svagt til at bære en videostream fra der, hvor den står. Flyt plæneklipperen tættere på, tilføj et
-   adgangspunkt/en forstærker nær plænen, brug 4G til kameraet — eller sænk niveauet, hvis billedet
-   faktisk virker ved det signal i din have. (Telemetri og kommandoer fylder næsten intet og
-   overlever en svag forbindelse længe efter, at videoen stopper.)
-3. **Tving det.** Kontrollen **Kameraforbindelse** (Auto / Wi-Fi / 4G) lader dig vælge. Kører din plæneklipper kun nogensinde på mobilnettet, så sæt **4G**.
-3b. **„Via Toolkit“ er relæet** (v1.56.2). Uden for hjemmet, gennem Home Assistant eller Nabu Casa, eller når
+2c. **Et SVAGT Wi-Fi-signal er et andet problem.** Siger Toolkittet *„WiFi-signalet er for svagt til video“* med en måling på eller under **-75 dBm**, hjælper ingen routerindstilling — plæneklipperens eget Wi-Fi er for svagt til at bære en videostream fra der, hvor den står. Flyt plæneklipperen tættere på, tilføj et adgangspunkt/en forstærker nær plænen, eller brug 4G til kameraet. (Telemetri og kommandoer fylder næsten intet og overlever en svag forbindelse længe efter, at videoen stopper.)
+3. **Tving det.** Kontrollen **Kameraforbindelse** (Auto / Wi-Fi / 4G) lader dig vælge. Kører din
+   plæneklipper kun nogensinde på mobilnettet, så sæt **4G**. Valget er pr. klipper og deles af fanen
+   Fjernstyring, Oversigtskameraet og gitteret, på alle enheder du logger ind fra.
+3b. **Et afvist billede fortæller hvorfor.** Når Toolkittet ikke vil vise et WiFi-billede, nævner status
+   årsagen — for eksempel at klipperen endnu ikke har meldt sin egen adresse, og at cloud-posten for den er
+   en anden klippers adresse — og den prøver igen af sig selv, så snart klipperen svarer. Det generelle råd
+   "samme netværk / multicast" vises kun, når intet svarede overhovedet.
+3c. **„Via Toolkit“ er relæet** (v2.1.8). Uden for hjemmet, gennem Home Assistant eller Nabu Casa, eller når
    den direkte forbindelse ikke blev oprettet, henter Toolkittet kameraet over dit hjemmenetværk og sender det
    videre til dig. Siger status *„WiFi via Toolkit afvist: …“*, er ordene efter Toolkittets egen årsag —
    for eksempel at datadrevet er fuldt (Toolkittet oplyser sin ledige plads). Viser en iPhone **„Tryk for at
@@ -145,13 +141,7 @@ Før v1.50.3 kunne start af en klipning i det stille slette en del af en zones g
    *„kunne ikke nå Toolkit-computerens videoport“* betyder, at den port er blokeret i firewallen på
    Toolkit-computeren (Windows-installationsprogrammet åbner den; Docker Desktop skal bruge `8788`-tilknytningerne
    fra compose-filen).
-4. **Det forbinder igen af sig selv.** *(v1.55)* Et tabt eller frosset billede forsøges igen hvert
-   5. sekund i alle forbindelsestilstande — kun Wi-Fi venter, til plæneklipperens Wi-Fi-signal når dit
-   Wi-Fi-niveau, kun 4G prøver igen til tiden (eller kun over et 4G-niveau, du har sat) — og
-   statuslinjen viser den aktuelle måling og det niveau, den venter på. *(v1.56)* De niveauer, og
-   reglen Auto bruger til at forlade Wi-Fi (tabte billeder eller et Wi-Fi-signalniveau), sætter du
-   selv under **Indstillinger → Kamera**, pr. plæneklipper. En plæneklipper, der arbejder ved -85 dBm
-   i det fjerneste hjørne, skal bare have et lavere niveau.
+4. **Det prøver én gang igen af sig selv** på 4G og siger derefter ligeud, at det ikke kunne starte, i stedet for at snurre for evigt. En stream, der falder ud undervejs, siger **„forbindelsen blev afbrudt“**.
 5. **På macOS eller Linux, før v1.44.0, virkede Wi-Fi-kameraet aldrig overhovedet.** En komponent, det har brug for (ffmpeg), var ikke installeret, så det faldt i det stille tilbage til **4G — mobildata**, hver eneste gang. En opdatering løser det — og fra v1.50.2 bruges ffmpeg slet ikke: Wi-Fi-kameraet kører på et meget mindre hjælpeprogram (go2rtc), som installationsprogrammet sætter op for dig og fortæller dig, hvis det ikke kan.
 6. **På macOS: installer med `sudo`.** Uden det kører Toolkittet som en almindelig baggrundsapp, og macOS forhindrer sådanne i at nå enheder på dit eget netværk — kameraet fejler med **„No route to host“**, selvom plæneklipperen kan nås. Se **[Installer på macOS](Install-macOS-da)**.
 
@@ -177,9 +167,17 @@ To andre ting, der er værd at tjekke: du skal være **logget ind på din Lymow-
 
 Mærket ved siden af kontakten **Adgang udefra** skifter med få sekunders mellemrum mellem ⌛ Starter og ❌ Tjenesten kører ikke — og alligevel åbner mower-xxxx-adressen stadig på din telefon.
 
-Før **v1.59.1** gemte relæet kun én nøgle pr. Lymow-konto. Med to Toolkits logget ind på samme konto — et Home Assistant-add-on og en pc, eller en ny pc mens den gamle stadig kører — smed hver af dem den anden af relæet cirka hvert 30. sekund, og din adresse blev ved med at virke fra det, der holdt den i det øjeblik. Det blinkende Toolkit var det, der blev afvist.
+Før **v2.7.0** gemte relæet kun én nøgle pr. Lymow-konto. Med to Toolkits logget ind på samme
+konto — et Home Assistant-add-on og en pc, eller en ny pc mens den gamle stadig kører — smed hver af dem den
+anden af relæet cirka hvert 30. sekund, og din adresse blev ved med at virke fra det, der holdt den i det
+øjeblik. Det blinkende Toolkit var det, der blev afvist.
 
-**Opdatér til v1.59.1 eller nyere.** Begge Toolkits forbliver nu registrerede, og mærket siger, hvad der faktisk sker: **Nøgle afvist af relæet — registrerer igen** heler sig selv inden for cirka 30 sekunder; **Adressen bruges af et andet Toolkit på denne konto** betyder, at det andet Toolkit holder din adresse (kun ét kan ad gangen, og dette tjekker igen hvert 30. sekund); **Relæet kan ikke nås** betyder, at denne computer ikke kan nå relæserveren lige nu. Ville du kun køre ét Toolkit, så log ud af — eller afinstallér — det, du ikke længere bruger. Alle detaljer i **[Fjernadgang og telefon](Remote-Access-and-Phone-da)**.
+**Opdatér til v2.7.0 eller nyere.** Begge Toolkits forbliver nu registrerede, og mærket siger, hvad der faktisk
+sker: **Nøgle afvist af relæet — registrerer igen** heler sig selv inden for cirka 30 sekunder; **Adressen bruges
+af et andet Toolkit på denne konto** betyder, at det andet Toolkit holder din adresse (kun ét kan ad
+gangen, og dette tjekker igen hvert 30. sekund); **Relæet kan ikke nås** betyder, at denne computer ikke kan nå
+relæserveren lige nu. Ville du kun køre ét Toolkit, så log ud af — eller afinstallér — det, du ikke længere
+bruger. Alle detaljer i **[Fjernadgang og telefon](Remote-Access-and-Phone-da)**.
 
 ---
 
@@ -228,15 +226,19 @@ I rækkefølge efter sandsynlighed:
 
 **Den vil ikke forlade ladestationen.** Står ladestationen i en garage, en lade eller helt op ad huset, er både fixet og radioforbindelsen dårlige lige dér. Skru op for **Spring over nær ladestationen** — begge vagter har en, op til 100 m.
 
-**Den gik på pause få sekunder efter at have forladt ladestationen med „Enkeltpunkt“ på skærmen, og den officielle app sagde Fast.** Før v1.56.3 bedømte præcisionsovervågningen kun robottens positioneringsflag, og det flag viser Enkeltpunkt i 5 til 30 sekunder efter hver afgang, mens RTK-modtageren bliver på Fast med centimeterpræcision. Fra v1.56.3 kommer dommen fra begge målinger, så opdater. Sker det stadig, så åbn RTK-loggene: en række med **Fix-kv.** 1 og **RTK** 2 er det dyk, som modtageren stod inde for; en række med **Fix** 0 eller 1 og **RTK** 0 er et reelt tab af fix på det sted.
+**Den gik på pause få sekunder efter at have forladt ladestationen med „Kun GPS“ på skærmen, og den officielle app sagde Fast.** Før v2.2.2 bedømte præcisionsovervågningen kun robottens positioneringsflag, og det flag viser Kun GPS i 5 til 30 sekunder efter hver afgang, mens RTK-modtageren bliver på Fast med centimeterpræcision. Fra v2.2.2 kommer dommen fra begge målinger, så opdater. Sker det stadig, så åbn RTK-loggene: en række med **Fix-kv.** 1 og **RTK** 2 er det dyk, som modtageren stod inde for; en række med **Fix** 0 eller 1 og **RTK** 0 er et reelt tab af fix på det sted.
 
 **Jeg har sat en løs grænse, og den går stadig på pause.** På versioner før v1.39 fik en meget dårlig måling Toolkittet til at vægte det meste af ejendommen på én gang og anvende den strengeste grænse, det fandt nogen steder, så en løs grænse sat for lige det sted kunne aldrig slå igennem. Opdater. Tjek også, at intet, der *overlapper* det sted, har en strengere indstilling — strengeste vinder altid.
 
 **Den går aldrig på pause.** Bekræft, at vagtens hovedkontakt er slået til i ⚙️-vinduet, og at Toolkittet faktisk kører — vagterne virker kun, mens det gør.
 
+**Tilfældige pauser, begge RTK-vagter slået fra, intet fra den officielle app, Genoptag virker altid.** Det var modstandsreglen. Plæneklipperen melder »sidder fast – slipper fri«, hver gang den bakker og drejer for at komme forbi noget, og alle versioner før v2.2.3 satte den på pause i samme øjeblik, den tilstand dukkede op — og afbrød dermed en manøvre, plæneklipperen selv ville have fuldført — og med automatisk genoptagelse slået fra stod den derefter på pause uden fejlkode (og dermed uden app-besked). Steder med dårlig RTK gør det værre: der afviger og glider plæneklipperen mere. Siden v2.2.3 giver reglen først plæneklipperen **30 sekunder** til at slippe fri selv, som den officielle app gør. Opdatér, og åbn så hændelsesloggen: hver linje **Klipning på pause** siger nu, **hvem der satte den på pause** — Toolkit (og hvilken regel, vagt eller knap), eller »ikke beordret af Toolkit«, som betyder, at plæneklipperen selv holdt pause, eller at en anden app gjorde det. Den linje er det første, man læser ved enhver uventet pause.
+
 ## 🎮 Fjernstyring afsluttede min klipning
 
 Rettet i v1.41. At forlade manuel styring annullerede tidligere klipningen og smed dens fremgang væk. Nu sætter det i stedet klipningen **på pause**, så du trykker på **Genoptag**, og den fortsætter.
+
+Siden v2.2.3 sker den pause kun, når plæneklipperen virkelig var under fjernstyring. Home Assistants handlinger stop, dock og annullér tager også plæneklipperen ud af fjernstyringstilstand for en sikkerheds skyld, og før v2.2.3 satte det trin en plæneklipper på pause, som blot klippede. Hændelsesloggen siger enten **Forlod fjernstyring — klipning på pause** eller **Forlod fjernstyring — klipningen blev ikke sat på pause**.
 
 ## 🔒 „Opdateringstjek mislykkedes — certificate verify failed“
 
@@ -262,8 +264,6 @@ Kan filen ikke læses, siger Toolkittet det i stedet for at ignorere den i det s
 - Hver skrivning til kortet **læses tilbage og bekræftes**. Slog den ikke igennem, fortæller Toolkittet dig det i stedet for at påstå succes.
 
 ---
-
-Alt, hvad du indstiller, gemmes i selve Toolkittet, så det følger dig til alle browsere og telefoner: kortets udseende (satellit, vejkort, billedkilde), overlejringerne, fjernbetjeningens kørehastighed, joystickstørrelse og huskede klippehøjde, kameraets keep-alive og fastgjorte knapper, kalendervisningen, det åbne afsnit i Indstillinger, klipperækkefølgen og multi-pass-gennemløbene. En browser, der indstillede kortets udseende før v1.54.2, giver de valg videre til Toolkittet, næste gang den åbner.
 
 ## 🪟 Windows Defender markerede installationsprogrammet
 

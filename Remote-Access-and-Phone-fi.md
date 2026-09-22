@@ -91,6 +91,27 @@ ohjauspaneelin salasanasi, mutta tuo salasana on nyt ainoa asia internetin ja te
 Ei ole jaettua tiliä eikä kolmannen osapuolen palvelua, joka säilyttäisi Lymow-tunnuksiasi — linkki vain
 tunneloi *sinun* Toolkitiisi — mutta altistuminen on todellista, joten tee salasanasta merkityksellinen.
 
+### Mitä palomuurisi näkee
+
+Etäkäyttö on **yksi lähtevä SSH-yhteys** Toolkitia ajavalta tietokoneelta osoitteeseen
+**`relay.lymowtk.cc`, portti 2222** — käänteinen tunneli, joka pysyy auki, kun kytkin on päällä. Mikään
+ei kuuntele saapuvia yhteyksiä sinun puolellasi, eikä reitittimeesi avata porttia. Tietoturvatuotteet,
+kuten Firewalla, voivat listata sen pysyvänä SSH-asiakasyhteytenä; se on Toolkit.
+Nimi, jonka palomuuri näyttää sen vieressä, on välityspalvelimen oma osoite.
+
+Toolkit **varmistaa välityspalvelimen henkilöllisyyden** jokaisella yhdistämisellä. Se kiinnittää välityspalvelimen SSH-isäntäavaimen —
+jonka Toolkitin välittäjäpalvelu julkaisee ja joka toimitetaan myös Toolkitin mukana — ja kieltäytyy yhdistämästä, jos
+avain koskaan poikkeaa, joten mikään ei voi asettua Toolkitisi ja välityspalvelimen väliin. Välityspalvelimen sormenjälki,
+jos haluat tarkistaa sen itse:
+
+```
+SHA256:PSTo1ssm3beH/0Q4asoFhqU9pafA2Na16D3YlzUsDTg  (ED25519)
+ssh-keyscan -p 2222 -t ed25519 relay.lymowtk.cc | ssh-keygen -lf -
+```
+
+Ristiriita näkyy Etäkäyttö-kytkimen vieressä muodossa ❌ **Välityspalvelimen henkilöllisyys ei täsmää — yhteys evätty**.
+Toolkit tarkistaa julkaistun avaimen uudelleen joka minuutti ja yhdistää itsestään uudelleen, kun ne taas täsmäävät.
+
 ### Kytkeminen pois
 
 Kytke etälinkki pois **[Asetuksissa](Settings-Tab-fi)**. Linuxissa ja macOS:ssä voit myös jättää

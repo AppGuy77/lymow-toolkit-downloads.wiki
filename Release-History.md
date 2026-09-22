@@ -1,5 +1,383 @@
 # Release History
 
+## v2.7.0 — 2026-09-21 — the first official v2
+
+The Lymow Toolkit for everyone from now on: v1 (1.60.x) installs take it as a normal update, and it is the last
+build on the v2 Beta channel, which closes two weeks later. **Push notifications with no app and no Home
+Assistant** (Settings → Phone Access & Notifications; iPhone iOS 16.4 or newer, Android with a Chromium browser;
+open the Toolkit from its away link and add it to the home screen). **Home Assistant is one switch** with conflict
+checks, an Install Mosquitto button and a clean off; **31 short notifications** titled with the mower's name, one
+route at a time with live switches. **The dashboard above the map** with kept tiles by tap, mower settings beside
+the map, blade speed as four buttons, folding cutting groups, one Map settings container. **The away link verifies
+the relay's identity** on every connect. See **[Push Notifications](Push-Notifications)**, **[Overview](Overview-Tab)**
+and **[Remote Access and Phone](Remote-Access-and-Phone)**.
+
+
+## v2.6.1-beta — 2026-09-20
+
+In **Settings → Home Assistant → Phone notifications**, a phone you tick now stays ticked after Save and after
+Send test. A Save made before the Toolkit has read the phone list keeps your selection instead of resetting it
+to every phone, and the Toolkit reads the phone list as soon as notifications start, so the list is there
+after a restart.
+
+With overlapping zones, "Reached … and started mowing" is now sent only for a zone the mow selected, when the
+mower reaches it — not for the zones it drives through on the way, and not again on every turn into the
+overlap. The Home Assistant Current zone sensor should no longer flip between overlapping zones while mowing,
+and progress milestones are no longer reset by those flips.
+
+## v2.6.0-beta — 2026-09-20
+
+**Lights you can trust.** The light button — on the camera, on every mower's Status card (in Fleet Mode too),
+in the camera popup and on each camera tile — shows what that mower itself reports. A tap is held until the
+mower's own later report agrees; if the mower drops the command the Toolkit re-sends it, up to three times,
+before showing the mower's state and saying so in the event log. Quick taps end where the last tap left it.
+Each surface follows its own mower, so a light tapped on one mower should no longer flicker because another
+mower's state was painted over it. The mower lights itself on every trip back to the dock; the Toolkit no
+longer turns that off. While a mower is charging on the dock it keeps its light off, so a tap then answers
+"Lights stay off during charging" instead of flashing the lamp. Camera tiles now show their mower's light.
+
+**The night light lives on the mower.** Drive at night with lights is the mower's own Headlight Mode, written
+to the mower and read back, so it runs with the Toolkit closed. A new **Sunset to sunrise** mode computes the
+window every day from each mower's own position, with a margin for dusk and dawn. Fixed times are converted
+from the mower's time zone to its UTC clock on the day they are written.
+
+**An RTK base per map.** Every saved map records the RTK base it was made with. Restoring a map made with a
+different base — by you, or by a multi-map run at each map switch — binds the mower to that base, waits for
+the mower to confirm it, then waits for the RTK link before mowing. WiFi and 4G share one status card.
+
+## v2.5.5-beta — 2026-09-19
+
+**The Street map background works again.** OpenStreetMap's volunteer-run tile servers now refuse apps like the
+Toolkit, so with **Satellite** off the map showed an "Access blocked" tile instead of your streets. The Street map
+is now drawn from Esri's World Street Map, updated monthly, with road names and building outlines sharp at lawn
+zoom. The hybrid view with Satellite on is unchanged. The street map needs a browser with WebGL; if a browser has
+none, the map says so and shows your zones on a plain background. The imagery alignment saved for the old street
+map is kept but not applied to the new one — unlock, drag and lock once more if it needs nudging.
+
+**The add-to-home-screen banner on phones is gone.** The floating buttons already give one-tap access, and on
+iPhone the banner could only show instructions. The phone QR window still has the **Add to Home Screen** button.
+
+## v2.5.4-beta — 2026-09-18
+
+**"Address in use by another Toolkit" with only one Toolkit is fixed.** After an update, the away link opened by
+the previous version could stay running on the computer and keep your mower-xxxx address, so the new version was
+refused its own address and blamed a second Toolkit that did not exist, while the address itself kept working. The
+Toolkit now closes its away link before it restarts for an update, takes the address back from any leftover copy
+on the same computer, and the relay hands an address to a newer connection from the same Toolkit. The mark beside
+the Away access switch says **Address in use by another Toolkit on this account** only when a second Toolkit
+actually answered at your address; a leftover of the previous version shows **Taking the address back from an old
+copy of this Toolkit** for a few seconds, and a relay that does not know this Toolkit's key yet shows **The relay
+refused this address — re-registering**.
+
+## v2.5.3-beta — 2026-09-18
+
+**Your away address can no longer change with how you sign in.** Lymow's cloud treats email+password, Google
+and Apple sign-ins to the same account as separate identities, and the link service issued each its own
+mower-xxxx address. v2.5.2-beta could switch a Toolkit to the duplicate address of a second identity. The link
+service now recognizes the account by its verified email and always returns the account's original address;
+the Toolkit refuses any other change, and one that was switched returns to the original on its next start. One limit: Apple's Hide My Email hides the email, so a brand-new install signed in that way receives its own address; sign in the first time with the method you used before, and any method works from then on.
+
+## v2.5.2-beta — 2026-09-18
+
+**Away access heals a dropped key on its own.** The relay now lets a key hold only the address it is
+registered for, so a Toolkit whose own key has dropped off its address is refused with the same message as a
+genuine second device: **Address in use by another Toolkit on this account**. The Toolkit now registers its
+key again at once on that refusal, and then at most every 15 minutes while it lasts, so the away link should
+come back by itself within seconds. A real second device is unaffected.
+
+**The camera grid should no longer get stuck after a location change.** When the grid was closed and
+reopened for a new location, it could come back ignoring rotation, with its cameras silently stopped and its
+own Close button doing nothing.
+
+## v2.5.1-beta — 2026-09-18
+
+**The Away access mark stops flickering.** The mark beside the **Away access** switch should no longer
+alternate between ⌛ Starting and ❌ Service not running every few seconds. The relay kept only one key per
+Lymow account, so two toolkits signed in to the same account — for example a Home Assistant add-on and a
+PC — threw each other off every 30 seconds while the mower-xxxx address kept working from whichever held it.
+The relay now keeps every device's key, and the mark names the real cause: **Key rejected by the relay —
+re-registering**, **Address in use by another Toolkit on this account** or **Relay unreachable**. Hover the
+**?** beside the switch for the full list.
+
+## v2.5.0-beta — 2026-09-18
+
+**Sign in with Apple.** The sign-in screen has a new **Sign in with Apple** button next to Sign in with
+Google, for everyone whose Lymow app account is an Apple Account. It works everywhere Google sign-in works —
+Windows, macOS, Linux, Docker and the Home Assistant add-on, and from a phone or another computer — and
+finishes on its own. Apple asks for your Apple Account email and password, then the 6-digit code it shows on
+your iPhone, iPad or Mac; at the computer that runs the toolkit Apple's own **Sign in with iPhone** option is
+offered too. Like Google accounts, Apple accounts ask again about once a month. Pressing **✕ Cancel sign-in**
+on the in-dashboard sign-in window should now close it for good instead of it reopening a moment later.
+
+## v2.4.0-beta — 2026-09-12
+
+**Plot on Error — see exactly where a mower hit a fault.** Turn on the new **📍 Plot on Error** overlay on
+the Map tab, pick the error or warning codes you care about in its ⚙️, and whenever a mower hits one of those
+codes a colored, tappable marker drops on the map at the spot it happened — labeled with the mower — so you
+can walk straight to the trouble spot on your lawn. It covers your whole fleet at once: the codes and marker
+color you pick apply to every mower, and each mower's faults appear on the one shared map, live. Markers show
+only for faults after you switch it on. If a mower has no live satellite fix at that moment (idle, docked, or
+right as it stopped) it uses that mower's last known position and marks the pin approximate. Every plotted
+fault is also written to the Event log with its latitude and longitude. The map's overlay switches (Mowed,
+Precision heat, Link heat, Freshness, and now Plot on Error) now sit together on one row under the map
+controls.
+
+## v2.3.1-beta — 2026-09-12
+
+**Start any ready mower even while another one is mowing.** In Fleet Mode the Mow button is now always on the
+bar: send one mower out and you can still start another that is docked or waiting — on its own zones — right
+away or whenever you like. Before, the moment any mower started mowing the button became Pause and there was no
+way to send the others out. The mower picker only offers mowers that can actually start now; one that is already
+mowing, heading to its dock, or holding an unfinished mow waiting to resume is not listed. As before, pick zones
+on the map first and each goes to the mower that owns it, or pick none and choose which mowers mow all their
+zones.
+
+## v2.3.0-beta — 2026-09-11
+
+**Adjust cut angle offset — the mower stops laying the same stripes twice.** Turn it on (next to
+Multi-pass on the Map tab) and after every completed mow the cut angle shifts by an amount you choose
+(1–179°), so the finish evens out over time and ruts are less likely. It works per zone, exactly like
+your other cut settings: select zones on the map to set it for just those zones, or select nothing to
+set the default for every other zone. A zone set to Optimized rotates from the direction the mower
+would pick; Chess Board and Adaptive Zigzag zones are left alone. Reset returns each zone to its
+original angle. It runs instead of a Multi-pass catch-up, not alongside it.
+
+**Scheduled mows can rotate the cut angle by the amount you pick.** The scheduler's "Rotate the cut
+angle each run" was a fixed 30°; it now has a "Rotation per run" slider (1–179°).
+
+**Removed two dead map tools.** "Download all to this PC" is gone (a map saved to a PC cannot be
+restored to a mower — cloud restore points remain the way to back up and restore a map), and so is the
+"Merge zones — Coming soon" placeholder (it needs Bluetooth the Toolkit cannot use).
+
+## v2.2.4-beta — 2026-09-10
+
+**Every fault now recovers by default, unless you switch it off.** The fault list under Settings → Warnings &
+errors is an exclusion list now: after a stop the Toolkit clears the fault and resumes the mow for every fault the
+mower can report — including many codes that were never shown before — up to your Attempts, unless you exclude that
+fault. Before, only a short recommended set recovered and everything else stayed off until you turned it on. The
+safety-critical faults (lifted, tilted, unsafe drop, out of bounds) are shown locked and are never restarted. A fault
+you switch off still stops the mower and alerts you; it is simply not restarted for you.
+
+**RTK and positioning faults recover on their own now.** They used to need a separate "Clear and resume on RTK
+faults" switch on the Map tab, off by default. That switch is gone: the RTK and positioning faults are ordinary rows
+in the fault list, recovered unless you exclude them. What is special about them is unchanged — a bad fix is a
+condition, not an event, so the Toolkit waits for the fix to come back and stay back before each attempt.
+
+## v2.2.3-beta — 2026-09-10
+
+**The mower gets time to free itself before the resistance rule pauses it.** "Stuck — escaping" is the
+mower's own maneuver — it backs up, turns and tries again, usually free within seconds — and "Stop the mower
+when it hits resistance" paused it the instant that state appeared, cutting the maneuver off. With Auto-resume
+off, or that row excluded, the mower then sat Paused with no fault code and no app notification until someone
+pressed Resume; poor-RTK spots made it worse, because the mower veers and slips more there. The rule now gives the
+mower 30 seconds to work itself free first, the way the official app does, and pauses only if it is still stuck
+after that; a blade-stall code is still acted on at once. The event log records the moment it starts: "Mower hit
+resistance — letting it free itself".
+
+**Every "Mowing paused" line says who paused the mower.** A pause the Toolkit sent — a button, Home Assistant, a
+guard, a safety rule, a recovery clear, leaving remote control — is named with its origin; anything else reads
+"not commanded by the Toolkit", meaning the mower paused itself or another app did (the official app, Home
+Assistant, or a second Toolkit on the account).
+
+**Leaving remote control pauses only a mower that was under remote control.** Home Assistant's stop, dock and
+cancel also step the mower out of remote mode to be sure; that step used to pause a mower that was simply
+mowing.
+
+## v2.2.2-beta — 2026-09-08
+
+**The precision guard no longer pauses the mower at the dock for "No fix" while the RTK receiver is Fixed.** After
+every dock departure the mower's positioning flag reads "GPS only" for 5 to 30 seconds while the RTK receiver stays
+Fixed at centimeter precision, and sometimes mid-mow. The Toolkit judged that flag alone, so with "Also pause on No
+fix" on it paused the mower seconds after it left the dock and, standing still, never resumed; the official app, which
+reads the receiver, looked fine. The fix verdict now comes from both readings: the flag, raised by the receiver's own
+fresh Fixed or Float reading, which the guard asks for every few seconds. The status pin, the GPS / RTK card, the
+diagnostics row, the RTK log (a new **Fix** column beside **Fix q**) and the Home Assistant RTK fix sensor all show
+the same verdict, with a note when the two disagree, and the event log records when the receiver vouched for a fix.
+The precision limit is unchanged and still pauses a real degradation.
+
+**Phone notifications name the cloud link correctly.** "RTK base link dropped / restored" was the Toolkit's cloud
+connection to the mower dropping and returning, not the RTK base. The rows now say "Cloud link to the mower dropped /
+restored".
+
+## v2.2.1-beta — 2026-09-07
+
+**The mower's own messages have their own rows too.** Rain detected, charging abnormal, geo-fence lock, new firmware, its
+own scheduled start, docked due to an error — each has its own row in Choose notifications, in the group it belongs to,
+so rain can stay on while firmware news is off. They had no rows and were never pushed. The list holds 66 notifications.
+
+**Notifications no longer depend on event logging.** With Settings → Log events switched off, only the safety guards
+reached the phone; every notification is now sent whether or not it is logged.
+
+## v2.2.0-beta — 2026-09-07
+
+**Every phone notification has its own switch.** Settings → Home Assistant → Phone notifications → **Choose
+notifications…** opens the full list of the 58 notifications the Toolkit can push — one row per message, not just the
+four groups — each with an on/off switch, the exact text the phone will show, and a **Test** button that sends that one
+message to your phones right now. All on / All off per group, Defaults, and a search box; the count beside the button
+shows how many are on. One list for the whole account, saved on the Toolkit, so every browser sees the same. A
+notification is sent only when Push notifications is on, its group is on and its own switch is on; the Home Assistant
+event entity still fires for every event.
+
+**Phone notifications arrive in the Toolkit's language.** The message on the phone, the action buttons on it and the
+example texts in the list use the language set in Settings, in all 15 translated languages.
+
+## v2.1.8-beta — 2026-09-07
+
+**The WiFi camera "via Toolkit" works again on Home Assistant, on the phone and away from home.** The Toolkit's
+camera relay wrote its configuration to the system's temporary folder, and on a Home Assistant machine whose disk
+had run out there was none — every relayed picture (the away link, Nabu Casa, the iPhone) failed with "No usable
+temporary directory found". The relay now keeps its configuration in the Toolkit's own data folder and, when even
+that cannot be written, starts with no file at all. A relay that cannot start says why on every screen, including
+the data drive's free space when the disk is the cause.
+
+**iPhone: "Tap to start the live picture" no longer hides a failure.** The phone showed that prompt on every retry
+whenever the relay had not started, and the tap did nothing. The phone now asks the Toolkit first and shows its
+reason; the tap prompt appears only when the phone itself refuses to autoplay (Low Power Mode).
+
+**The camera grid connects faster away from home.** Through the away link or Nabu Casa each tile waited about 30
+seconds on a direct WiFi link that cannot exist there before trying the relay. Away from home the tiles now go
+straight to the relay, as the single camera already did.
+
+**A mower command no longer fails because the Toolkit computer's disk cannot be written.** Turning the blades on in
+remote control (and other parameter changes) died with "OSError: Read-only file system" on a Home Assistant machine
+whose disk had gone read-only after a disk error, because the Toolkit saved a backup of the mower's configuration first.
+The command now goes out and the result says that no backup could be kept; the Advanced Data "Toolkit computer" panel
+says when the data drive is read-only, what that stops, and what to do.
+
+**Windows on a plain http page gets the WiFi picture.** Through Home Assistant on the local network, or at
+`http://<address>:8787`, the second and later cameras showed "Windows can't show the WiFi picture over plain
+http" whenever the direct link to that mower did not form. The relay should now play there over WebRTC, the
+decoding path the 4G camera uses, through the Toolkit computer's port 8788 (UDP + TCP). The Windows installer
+opens that port; Docker Desktop users add the two `8788` mappings from the updated compose file; Linux users with
+a firewall allow 8788.
+
+## v2.1.7-beta — 2026-09-06
+
+**The Home Assistant add-on no longer fills your disk.** Every update built the add-on on your Home Assistant machine
+from an image it pulled and then never removed, so each version left about half a gigabyte behind. With the beta
+updating daily the disk ran out: Home Assistant stopped offering add-on updates (Check for updates did nothing) and
+its own database failed with "disk I/O error". The add-on now pulls the ready-made image for your machine and Home
+Assistant deletes the previous version on every update; updates are a download, not a build. Reclaim the old images
+once from the Home Assistant console (`login`, then `docker image prune -a -f`).
+
+**Advanced Data shows the Toolkit computer's data drive.** Free space on the drive the Toolkit's data lives on, live,
+with a red warning under 2 GB and what that stops. On Home Assistant it is the disk the add-on images, the database
+and the backups share, and this page still opens when Home Assistant's own Storage and Logs pages will not.
+
+## v2.1.6-beta — 2026-09-06
+
+**The same Toolkit from every browser.** The satellite-imagery alignment looked reset from any other browser or phone:
+it was saved per mower and answered for whichever mower the Toolkit happened to have active. The alignment is now one
+setting per location (or for the whole account when a mower is not assigned to one), shared by every mower in that
+yard, every browser, the camera mini-maps and the phone link. Your existing alignment is carried over on the first start.
+
+**A new browser opens on your mower and goes live.** The away link (mower-xxxx.lymowtk.cc), a phone or a second PC
+opened with the mower list but stayed "offline" and never connected, because only the browser that had picked a mower
+before remembered which one. Every browser now opens on the mower the Toolkit shows and connects at once, Fleet Mode
+included.
+
+**Every setting is on the Toolkit, not in the browser.** Satellite, Street map, imagery provider and custom tiles, the
+mowed / precision / fix / link heat overlays, zone freshness, the calendar view, the camera "keep controls visible" and
+keep-alive switches, the remote drive speed, joystick size and remembered cut height, the Settings section you were on,
+the saved mow order and the multi-pass set-up are saved on the Toolkit itself. A browser that still held one of them
+hands it over on its next load.
+
+**"Reconnecting…" says why.** When the live link is refused, the header shows the reason and code (for example: not
+signed in on this address) instead of reconnecting for ever, and the Toolkit logs it. The phone link's mini-map can now
+read the imagery alignment.
+
+## v2.1.5-beta — 2026-09-05
+
+**Settings → Maps acts on the mower you picked.** In Fleet Mode the Maps panel showed the mower chosen in its
+selector, but Restore, Back up connected mower and Download all still went to the mower shown on the Overview, and the
+Restore button kept that mower's name. The selector, "Show backups from", the restore-point list, the current-map
+thumbnail and every button now move together; the restore lands on the selected mower and the "cancel the current
+mow?" check reads that mower's own status.
+
+**Every per-mower view draws its own mower's map.** The Remote tab's mini-map, the Overview camera's mini-map and the
+mow-details thumbnail showed the Overview mower's zones under another mower's position. Each now fetches the map,
+satellite alignment and coverage of the mower it is showing.
+
+**Copy to other mowers copies from the selected mower.** The section has the same Mower selector as the other Settings
+sections; the mower chosen there is the source and is never offered as its own target.
+
+**Camera signal levels are yours to set.** The camera reconnected only once the mower's WiFi read -70 dBm or better,
+so a mower that works at -85 to -90 dBm never came back on its own. Settings → Camera holds the levels per mower, saved
+on the Toolkit so every browser and device uses the same ones: the WiFi reconnect level (-95 to -65 dBm), an optional
+minimum 4G signal before each 4G retry, the rule Auto uses to leave WiFi for 4G (dropped frames per second, or a WiFi
+signal level, each with its own slider) and the WiFi level at which Auto returns. A live line shows the mower's current
+signal and frame rate while you choose. The defaults are what the Toolkit did before, so nothing changes until you move
+a slider. See the Settings Tab and Remote Tab pages.
+
+## v2.1.4-beta — 2026-09-04
+
+**Every camera works on the first open.** On a fresh start, opening the camera grid brought up one mower and showed
+"same network / multicast" for the rest until the grid was closed and reopened. The Toolkit was reading the cloud's
+stale address for any mower that had not yet reported its own. It now asks each mower for its address and waits for
+the answer before it considers the cloud record at all, and a refused picture says exactly why, by mower name.
+
+**One camera link setting per mower, on every screen.** The Auto / WiFi / 4G choice is one setting per mower, shared
+by the Remote tab, the Overview camera and the grid, saved on the server so it is the same on every device you sign in
+from. It always shows which one is selected and always comes back to your last choice; a mower you never set uses
+Auto. Before, the Remote and the grid kept separate settings that could overwrite each other, leaving the Remote with
+no selection at all.
+
+## v2.1.3-beta — 2026-09-04
+
+**A camera shows its own mower, or nothing.** With two mowers, one mower's picture could appear under the other's name:
+the address came from the cloud's record of the mower, which goes stale (with DHCP that address can belong to the
+other mower). The Toolkit now uses the address the mower itself reports,
+registers exactly one source per mower and reads it back, refuses two mowers on one address or one 4G channel by name,
+and every camera surface refuses a stream the server binds to a different mower. The picture's binding is shown beside it
+and written to the event log.
+
+## v2.1.2-beta — 2026-09-04
+
+Safety fixes. **Pause on Float and Pause on No fix now work:** the Toolkit had the mower's fix-quality numbers wrong since
+the precision guard first shipped — a real Float read as "RTK fixed" and showed green, so the Float rule never fired, plain
+GPS was not caught by the No-fix rule, and RTK fault recovery would resume into a Float; every screen, the heat map, the
+Home Assistant RTK sensor and the guard now use the real values (No fix, GPS only, Float fix, RTK fixed). **A guard that is
+on works on its own:** no Settings master is needed, and Cancel Task no longer disarms the guards until the next Resume.
+**Nothing switches on without what it needs:** dependent options are greyed on the same screen, name the switch they need,
+and the Toolkit refuses to store them otherwise; Auto-resume now also sits in the precision window. **Guards act on every
+position report** (within a second), confirm each pause by read-back, report an unconfirmed pause, log a withheld pause by
+gate and a failed guard by name; the precision window shows live what the guard sees. Skip near the dock is capped at 15 m.
+
+## v2.1.1-beta — 2026-09-04
+
+Fixes and one long-missing piece. **Cross-cut color stays with its zone:** with two or more zones and a cross-cut pass, the
+second zone painted both colors at once on its first pass; the crossing color now ends exactly where a zone ends, for any
+number of zones, in single-mower and Fleet Mode. **The camera reconnects by itself in every link mode:** WiFi only waits
+until the mower's WiFi signal is strong enough again (at least -70 dBm), 4G only retries every 5 seconds — on the Remote
+camera, the Overview camera and every grid camera. **Home Assistant push notifications:** with Publish to Home Assistant on,
+every move the mower makes and every action the Toolkit takes is pushed to the Home Assistant app on your phone, with
+Pause / Resume / Dock / Cancel / Clear error buttons on the notification, and each event also fires a Home Assistant event
+entity. See **[Your Mower in Home Assistant](Home-Assistant-Entities)**.
+
+## v2.1.0-beta — 2026-09-03
+
+Resizable Overview map (drag the grip in the lower-left corner; the size is saved on the server), map position, zoom and
+overlay toggles saved on the server so they follow you across devices, and the WiFi card showing the quality word alone in
+the large value. Includes the 2.0.x beta fixes: the camera follows the selected location (2.0.1), every grid camera's WiFi
+picture comes up (2.0.2), grid WiFi on Windows connects directly like the single camera (2.0.3), first-time actions work
+the first time and docks merge only within 2 ft (2.0.4).
+
+## v2.0.0-beta — 2026-09-02
+
+First beta of v2: **Fleet Mode** (all mowers on one map with fleet-wide Start mow / Pause / Resume / Dock / Cancel / Clear
+Fault, each zone sent to the mower that owns it), **Locations** with their own time zones, per-mower Remote / Advanced
+Data / Settings tabs, a zone-based fleet Calendar, a camera selector and a grid of every camera (per-camera link, Keep on,
+phone layouts, landscape-only fullscreen), broadcast of cutting parameters, per-mower multi-pass. Auto-resume works on its
+own with Attempts per fault and per-fault exclusions; every fault is logged by name. Fixes over v1.54.2: Resume (not
+Start mow) for an unfinished mow on a charging mower, Dock hidden while docked, global cutting-parameter saves read back,
+perimeter and no-go laps capped at the mower's limit of 3, saved safety settings applied before the mower link opens,
+Save buttons refuse a second tap until the outcome is in, confirmations shown inside the fullscreen camera on phones.
+See **[Fleet Mode](Fleet-Mode)** and **[Beta](Beta)**.
+
+---
+
+# Earlier (v1 line)
+
 **Current release:** see the
 **[latest release page](https://github.com/AppGuy77/lymow-toolkit-downloads/releases/latest)** —
 it always points at the newest version, with the full plain-English changelog and all
@@ -33,223 +411,7 @@ Home Assistant users don't download anything by hand — the
 
 ## The story so far
 
-### v1.60.1 — "Send to" phones stay selected; zone notifications follow the mow
-
-In **Settings → Home Assistant → Phone notifications**, a phone you tick now stays ticked after Save and after Send test. A Save made before the Toolkit has read the
-phone list keeps your selection instead of resetting it to every phone, and the Toolkit reads the phone list
-as soon as notifications start, so the list is there after a restart.
-
-With overlapping zones, "Reached … and started mowing" is now sent only for a zone the mow selected, when the
-mower reaches it — not for the zones it drives through on the way, and not again on every turn into the
-overlap. The Home Assistant Current zone sensor should no longer flip between overlapping zones while mowing,
-and progress milestones are no longer reset by those flips.
-
-### v1.60.0 — Lights you can trust, a night light that lives on the mower, and an RTK base per map
-
-The light button — on the camera and now next to the mower's status on the Overview — shows what the mower
-itself reports. A tap is held until the mower's own later report agrees; if the mower drops the command the
-Toolkit re-sends it, up to three times, before showing the mower's state and saying so in the event log. Quick
-taps end where the last tap left it. The mower lights itself on every trip back to the dock, and the Toolkit
-no longer turns that off. While the mower is charging on the dock it keeps its light off, so a tap then answers
-"Lights stay off during charging" instead of flashing the lamp. After a tap the light should no longer flicker on
-and off.
-
-**Drive at night with lights** is now the mower's own Headlight Mode, written to the mower and read back, so it
-runs with the Toolkit closed. A new **Sunset to sunrise** mode computes the window every day from the mower's
-position, with a margin for dusk and dawn. Fixed times are converted from your time zone to the mower's UTC
-clock on the day they are written, so daylight-saving changes are followed.
-
-Every saved map records the RTK base it was made with. Restoring a map made with a different base — by you,
-or by a multi-map run at each map switch — binds the mower to that base, waits for the mower to confirm it, then
-waits for the RTK link before mowing. A property with several bases can be mowed in one run. WiFi and 4G share
-one status card.
-
-### v1.59.5 — The Street map background works again; the phone banner is gone
-
-OpenStreetMap's volunteer-run tile servers now refuse apps like the Toolkit, so with **Satellite** off the map
-showed an "Access blocked" tile instead of your streets. The Street map is now drawn from Esri's World Street
-Map, updated monthly, with road names and building outlines sharp at lawn zoom. The hybrid view with Satellite
-on is unchanged. The street map needs a browser with WebGL; if a browser has none, the map says so and shows
-your zones on a plain background. The imagery alignment saved for the old street map is kept but not applied to
-the new one — unlock, drag and lock once more if it needs nudging.
-
-The bar at the bottom of the screen on phones that offered to add the Toolkit to your home screen is gone: the
-floating buttons already give one-tap access, and on iPhone the bar could only show instructions. The phone QR
-window still has the **Add to Home Screen** button.
-
-### v1.59.4 — "Address in use by another Toolkit" with only one Toolkit is fixed
-
-After an update, the away link opened by the previous version could stay running on the computer and keep
-your mower-xxxx address, so the new version was refused its own address and blamed a second Toolkit that did
-not exist, while the address itself kept working. The Toolkit now closes its away link before it restarts for
-an update, takes the address back from any leftover copy on the same computer, and the relay hands an address
-to a newer connection from the same Toolkit. The mark beside the Away access switch says **Address in use by
-another Toolkit on this account** only when a second Toolkit actually answered at your address; a leftover of
-the previous version shows **Taking the address back from an old copy of this Toolkit** for a few seconds, and
-a relay that does not know this Toolkit's key yet shows **The relay refused this address — re-registering**.
-
-### v1.59.3 — Your away address can no longer change with how you sign in
-
-Lymow's cloud treats email+password, Google and Apple sign-ins to the same account as separate identities,
-and the link service issued each its own mower-xxxx address. v1.59.2 could switch a Toolkit to the duplicate
-address of a second identity. The link service now recognizes the account by its verified email and always
-returns the account's original address; the Toolkit refuses any other change, and one that was switched
-returns to the original on its next start. One limit: Apple's Hide My Email hides the email, so a brand-new install signed in that way receives its own address; sign in the first time with the method you used before, and any method works from then on. Please update.
-
-### v1.59.2 — Away access heals a dropped key on its own
-
-The relay now lets a key hold only the address it is registered for, so a Toolkit whose own key has dropped
-off its address is refused with the same message as a genuine second device: **Address in use by another
-Toolkit on this account**. The Toolkit now registers its key again at once on that refusal, and then at
-most every 15 minutes while it lasts, so the away link should come back by itself within seconds instead of
-needing a sign-out and sign-in. A real second device on the account is unaffected.
-
-### v1.59.1 — The Away access mark stops flickering
-
-The mark beside the **Away access** switch should no longer alternate between ⌛ Starting and ❌ Service not
-running every few seconds. The relay kept only one key per Lymow account, so two toolkits signed in to the
-same account — for example a Home Assistant add-on and a PC — threw each other off every 30 seconds while
-the mower-xxxx address kept working from whichever held it. The relay now keeps every device's key, and the
-mark names the real cause: **Key rejected by the relay — re-registering**, **Address in use by another
-Toolkit on this account** or **Relay unreachable**. Hover the **?** beside the switch for the full list.
-
-### v1.59.0 — Sign in with Apple
-
-The sign-in screen has a new **Sign in with Apple** button next to Sign in with Google, for everyone whose
-Lymow app account is an Apple Account. It works everywhere Google sign-in works — Windows, macOS, Linux,
-Docker and the Home Assistant add-on, and from a phone or another computer — and finishes on its own. Apple
-asks for your Apple Account email and password, then the 6-digit code it shows on your iPhone, iPad or Mac;
-at the computer that runs the toolkit Apple's own **Sign in with iPhone** option is offered too. Like Google
-accounts, Apple accounts ask again about once a month. Pressing **✕ Cancel sign-in** on the in-dashboard
-sign-in window should now close it for good instead of it reopening a moment later.
-
-### v1.58.3 — − and + buttons on every slider
-
-Every slider in the Toolkit — cut height, speeds, spacing, thresholds, on every page and in every pop-up —
-now has a **−** button on its left and a **+** button on its right. Tap either one to step the value by a
-single notch, or press and hold to run it up or down, so you can dial in the exact value without fighting to
-land it by dragging. On a phone the −, the slider, the + and the value all stay on one line. The cross-cut
-paint color and its transparency slider now appear only once you turn on a cross-cut pass, and the
-transparency slider is clearly labeled **Paint opacity** with a live percentage.
-
-### v1.58.0 — Mark faults on the map
-
-The new **Plot on Error** switch — on the map, in the overlay row — marks exactly where the mower ran into a
-problem. Open its **⚙️**, pick a color and the error or warning codes you care about (for example *E44 —
-Bumper jammed*) from a drop-down of the codes the mower actually reports, sorted E codes then W codes in
-numeric order. From then on, every time the mower reports one of those codes a colored, tappable marker
-drops on the map at that spot — with the code, the time and the exact position. When the mower has no live
-satellite position (often the case the instant it stops) the marker uses its last known spot and is flagged
-approximate. Every marked fault is also written to the event log with its latitude and longitude. Only
-faults after you switch it on are shown. The map's overlay switches — Mowed, Precision heat, Link heat,
-Freshness — now also sit on one row, directly under the map controls.
-
-### v1.57.0 — Automatic cut-angle rotation
-
-The new **Adjust cut angle offset** — on the map, next to Multi-pass — turns the cut angle by an amount you
-choose after every completed mow, so the mower never lays the same stripes twice: a more even finish over
-time and less chance of wheel ruts. The first mow of a zone cuts at its normal angle (its fixed angle, or,
-for an Optimized zone, the direction the toolkit works out the mower would choose); each mow after turns
-that many degrees further round. Every zone turns from its own angle, Chess Board and Adaptive Zigzag are
-left to pick their own, and changing a zone's or the global cut angle starts the turn fresh from the new
-setting. A scheduled mow's own cut-angle rotation is now adjustable too — any amount from 1 to 179°, not
-just 30. Two controls that could not work were removed: "Download all to this PC" (a map on a PC cannot be
-restored to a mower) and the "Merge zones — coming soon" placeholder (merging needs Bluetooth).
-
-### v1.56.4 — Random pauses while mowing should stop; the event log says what paused the mower
-
-"Stuck — escaping" is the mower's own move to free itself after bumping something. The toolkit used to
-pause it the instant that move began; with auto-resume off, the mower could then sit paused with no fault
-code and no notification from the Lymow app until someone pressed Resume — "random pauses", worse where
-the RTK signal is weak. The toolkit now gives the mower 30 seconds to work itself free first, the way the
-official app does; a mower still stuck after that is paused as before. Leaving remote control no longer
-pauses a mow that was never under remote control. And the event log now names what paused the mower — the
-reason for each pause the toolkit sends, or plainly that it was not the toolkit — and names who sent every
-command.
-
-### v1.56.3 — The precision guard no longer stops the mower at the dock while the RTK receiver is Fixed
-**The precision guard no longer pauses the mower at the dock for "No fix" while the RTK receiver is Fixed.** After
-every dock departure the mower's positioning flag reads "Single point" for 5 to 30 seconds while the RTK receiver stays
-Fixed at centimeter precision, and sometimes mid-mow. The Toolkit judged that flag alone, so with "Also pause on No
-fix" on it paused the mower seconds after it left the dock and, standing still, never resumed; the official app, which
-reads the receiver, looked fine. The fix verdict now comes from both readings: the flag, raised by the receiver's own
-fresh Fixed or Float reading, which the guard asks for every few seconds. The status pin, the GPS / RTK card, the
-diagnostics row, the RTK log (a new **Fix** column beside **Fix q**) and the Home Assistant RTK fix sensor all show
-the same verdict, with a note when the two disagree, and the event log records when the receiver vouched for a fix.
-The precision limit is unchanged and still pauses a real degradation.
-
-**Phone notifications name the cloud link correctly.** "RTK base link dropped / restored" was the Toolkit's cloud
-connection to the mower dropping and returning, not the RTK base. The rows now say "Cloud link to the mower dropped /
-restored".
-
 Highlights by version. The **release page for each version** has the full detail.
-
-### v1.56.2 — Every phone notification has its own switch; the camera and mower commands survive a full or read-only disk
-
-**Settings → Home Assistant → Phone notifications → Choose notifications…** lists all 66 messages the
-Toolkit can push to the Home Assistant app — one row per message, not just the four groups — each with
-its own on/off switch, the exact text the phone will show, and a **Test** button for that one message.
-All on / All off per group, Defaults, a search box, and a count of how many are on; one list for the whole
-account, saved on the Toolkit. **Many more moments reach the phone:** reaching a zone, progress
-milestones, the mow's totals, stuck, lifted, offline and back online, the emergency stop, and what the
-Toolkit did — with **Pause, Resume, Dock, Cancel task and Clear error** buttons on the notification.
-**Notifications, their action buttons and the example texts arrive in the Toolkit's language.** The
-mower's own messages (rain, charging abnormal, firmware…) have their own rows, and nothing depends on Log
-events being on.
-
-**The WiFi camera "via Toolkit" works even when the Toolkit computer's disk is full or read-only.** The
-relay kept its configuration in the system's temporary folder; on a Home Assistant machine whose disk
-could no longer be written, every relayed picture (away link, Nabu Casa, Home Assistant, iPhone) failed
-with "No usable temporary directory found". It now keeps its configuration in the Toolkit's own data
-folder, or runs with no file at all, and says why when it cannot start. **iPhone:** "Tap to start the
-live picture" appears only for a real autoplay block; a relay that did not start shows the Toolkit's
-reason. **Windows on a plain http page** (Home Assistant on the LAN, `http://<address>:8787`) should now
-get the WiFi picture over WebRTC through the Toolkit computer's port 8788, which the installer opens.
-**Mower commands no longer fail** with "OSError: Read-only file system": the configuration backup the
-Toolkit saves first is bookkeeping, not a condition — the command goes out and the result says no backup
-could be kept. **Advanced Data → Toolkit computer** shows the data drive's free space, live, red under
-2 GB, and READ-ONLY with what to do. **The Home Assistant add-on no longer fills the disk:** it pulls the
-ready-made image and Home Assistant deletes the previous version on every update (reclaim the old ones
-once with `docker image prune -a`).
-
-### v1.56.1 — Your settings follow you to every browser
-
-**The satellite photo alignment is saved for the yard and the imagery source**, not for one mower or
-one browser: lock it once and every browser, phone and mower in the same yard shows the same aligned
-picture, the away link's mini-map included. **The header names the real connection state** — "no mower
-selected", "connecting…", "could not connect: (reason)" — instead of "offline", and a new browser opens
-on the same mower as every other. **Every setting follows you**: map look, overlays, remote-control and
-camera choices, calendar view, mow order and multi-pass passes are saved on the Toolkit.
-
-### v1.56.0 — Camera signal levels you set yourself
-
-**The numbers behind the camera's reconnects are now yours, per mower**, under **Settings →
-Camera**: the Wi-Fi signal at which Wi-Fi only reconnects, an optional minimum 4G signal before each
-4G retry, the rule Auto uses to leave Wi-Fi for 4G — dropped frames per second **or** a Wi-Fi signal
-level, each with its own slider — and the Wi-Fi signal at which Auto returns, kept at least 5 dBm above
-the leave level so it cannot flip. A live line shows the mower's current Wi-Fi and 4G readings, the
-defaults are exactly what the Toolkit did before, and the levels are saved on the Toolkit so every
-browser and phone uses them and an update keeps them. Built for a mower that works at -85 to -90 dBm
-at the far end of the yard, where the old fixed -70 dBm gate never let the camera come back.
-
-### v1.55.0 — Phone notifications, a camera that comes back, and safety switches that stand alone
-
-**Push notifications on your phone through Home Assistant**: mowing started, each zone finished, mow
-completed, returning to dock, docked, fully charged, the safety guards pausing and recovering, and the
-mower's own messages — through your Setup token or automatically as the add-on, with the event groups
-and phones chosen under **Settings → Home Assistant → Push notifications**, and an **Events** entity for
-your own automations. **The camera reconnects by itself** after a lost or frozen picture, every 5
-seconds in every link mode (on Wi-Fi only as soon as the mower's signal is at least -70 dBm), and
-**the mower can no longer be driven without a live picture** — enforced on the server like the
-blades. **"Pause on Float" now works**: the toolkit had the mower's fix-quality numbers wrong, so a
-Float fix read as RTK fixed everywhere; corrected from the reference in the guard, the heat map, the
-Home Assistant sensor and the dashboard. **Every safety system stands on its own switch** — Safety
-auto-pause, Auto-clear faults & resume and the RTK guards no longer disable each other, and a setting
-that needs another switch is greyed out until it is on. **Auto-clear faults & resume is one switch, one
-Attempts count, and every fault the mower can report restarts unless you exclude it** (all 114 codes are
-in the list; 49 were not listed before). Also: multi-zone cross-cut mows no longer paint the next zone's
-first pass in both colors, 30+ zone yards keep every zone's paint, and the Camera link choice is saved on
-the server so it follows you to every browser and phone.
 
 ### v1.54.2 — Your settings now save
 

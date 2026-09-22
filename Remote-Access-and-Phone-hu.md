@@ -91,6 +91,27 @@ jelszava védi, de mostantól az a jelszó az egyetlen dolog az internet és egy
 Nincs megosztott fiók, és nincs harmadik fél szolgáltatása, amely a Lymow-belépési adatait tárolná — a hivatkozás
 pusztán az *Ön* Toolkitjához alagutaz —, de a kitettség valós, ezért tegye erőssé a jelszót.
 
+### Mit lát a tűzfala
+
+A távoli elérés **egyetlen kimenő SSH-kapcsolat** a Toolkitet futtató számítógépről a
+**`relay.lymowtk.cc`, 2222-es port** címre — egy fordított alagút, amely nyitva marad, amíg a kapcsoló be van kapcsolva. Az Ön
+oldalán semmi nem várakozik bejövő kapcsolatokra, és a routerén nem nyílik meg egyetlen port sem. A biztonsági
+termékek, például a Firewalla, tartós SSH-ügyfélkapcsolatként listázhatják; az a Toolkit.
+Az a név, amelyet a tűzfal mellé ír, a relészerver saját címe.
+
+A Toolkit **minden kapcsolódáskor ellenőrzi a relé azonosságát**. Rögzíti a relé SSH-gazdakulcsát —
+amelyet a Toolkit brókere tesz közzé, és a Toolkitben is benne van —, és megtagadja a kapcsolódást, ha a
+kulcs valaha eltér, így semmi nem állhat a Toolkit és a relé közé. A relé ujjlenyomata,
+ha maga is ellenőrizni szeretné:
+
+```
+SHA256:PSTo1ssm3beH/0Q4asoFhqU9pafA2Na16D3YlzUsDTg  (ED25519)
+ssh-keyscan -p 2222 -t ed25519 relay.lymowtk.cc | ssh-keygen -lf -
+```
+
+Az eltérés ❌ **A relé azonossága nem egyezik — a kapcsolódás elutasítva** jelként látszik a Távoli elérés kapcsoló mellett.
+A Toolkit percenként újra ellenőrzi a közzétett kulcsot, és magától újrakapcsolódik, amint ismét egyeznek.
+
 ### Kikapcsolása
 
 Kapcsolja ki a távoli hivatkozást a **[Beállítások](Settings-Tab-hu)** oldalon. Linuxon és macOS-en a segédalkalmazás

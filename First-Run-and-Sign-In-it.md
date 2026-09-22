@@ -56,12 +56,12 @@ Supportato su Windows, macOS, Linux, Docker e sull'add-on per Home Assistant. Co
   - Il **gestore di password del telefono non compilerà i campi**, perché il browser non è sul tuo telefono. Tieni pronta la password di Google da digitare una volta.
   - Tutto il resto si completa da solo — niente da copiare o incollare.
 
-### Accedi con Apple *(v1.59)*
+### Accedi con Apple *(v2.5)*
 
 Per gli account dell'app Lymow che sono account Apple. Funziona ovunque funzioni l'accesso con Google — Windows, macOS, Linux, Docker e l'add-on per Home Assistant — e si completa allo stesso modo:
 
-- **Al computer su cui gira il Toolkit** — la pagina di accesso di Apple si apre nel tuo browser. Inserisci email e password del tuo account Apple, poi il codice a 6 cifre che Apple mostra su iPhone, iPad o Mac. Qui è disponibile anche l'opzione **«Accedi con iPhone»** di Apple.
-- **Dal telefono o da un altro computer** — la pagina di accesso gira **sul computer del Toolkit** e viene trasmessa dentro la dashboard. Accedi con email e password del tuo account Apple e il codice a 6 cifre; **lì «Accedi con iPhone» non viene proposto**, perché quell'opzione richiede che il browser sia il dispositivo accanto al tuo iPhone, e questo non lo è. Anche il gestore di password del telefono non compilerà i campi — tieni pronta la password da digitare una volta.
+- **Al computer su cui gira il Toolkit** — la pagina di accesso di Apple si apre nel tuo browser. Inserisci l'email e la password del tuo account Apple, poi il codice a 6 cifre che Apple mostra su iPhone, iPad o Mac. Anche l'opzione **Accedi con iPhone** di Apple è disponibile qui.
+- **Dal telefono o da un altro computer** — la pagina di accesso gira **sul computer del Toolkit** e viene trasmessa dentro la dashboard. Accedi con l'email e la password del tuo account Apple e il codice a 6 cifre; **Accedi con iPhone non è disponibile lì**, perché quell'opzione richiede che il browser sia il dispositivo accanto al tuo iPhone, e questo non lo è. Nemmeno il gestore di password del telefono compilerà i campi — tieni pronta la password da digitare una volta.
 
 ### Resta connesso *(v1.49)*
 

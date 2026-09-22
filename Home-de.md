@@ -51,6 +51,10 @@ Außerdem: **[Aktualisieren](Updating-de)** · **[Deinstallieren](Uninstalling-d
 
 ---
 
+## Flottenmodus (v2)
+
+Zwei oder mehr Mäher als eine Einheit: **[Flottenmodus](Fleet-Mode-de)** — Standorte, die Flottenkarte, Flottensteuerung, Tabs pro Mäher, der Flottenkalender, das Kameraraster und das Senden von Einstellungen.
+
 ## Bedienung — die fünf Tabs
 
 Das Dashboard hat fünf Tabs. Jeder hat hier seine eigene Seite:
@@ -84,6 +88,7 @@ und deckt alle 113 Fehler- und Warncodes des Mähers ab. Es öffnet sich auf dem
 
 ## Wenn etwas nicht stimmt
 
+- **[Push-Benachrichtigungen](Push-Notifications-de)** — Benachrichtigungen auf dem Sperrbildschirm ohne App und ohne Home Assistant, über den eigenen Browser des Handys
 - **[Fehlerbehebung](Troubleshooting-de)** — fang hier an.
 - **[FAQ](FAQ-de)** — die häufigsten Fragen.
 - **[Fehler und Sicherheitsprobleme melden](Reporting-Bugs-and-Security-de)** — wie du meldest und

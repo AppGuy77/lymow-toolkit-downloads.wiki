@@ -14,123 +14,114 @@ Tie darbojas kopā, un katru var lietot atsevišķi. Šī lapa ir par otro.
 
 ---
 
+> **Nav Home Assistant?** Tie paši paziņojumi sasniedz jūsu tālruni bez lietotnes un bez Home Assistant:
+> **[Push paziņojumi](Push-Notifications-lv)**. Vienlaikus viens kanāls — viena ieslēgšana izslēdz otru.
+
 ## Ko jūs iegūstat
 
 Ierīci ar aptuveni **70 entītijām**: akumulators, statuss un kļūdas, RTK pozīcija, precizitāte, satelīti
 un korekciju vecums, WiFi vai 4G ar signāla stiprumu, pļaušanas augstums, asmeņu un braukšanas ātrums,
 sesijas platība, laiks un progress, kopējie rādītāji, karšu inventārs, programmaparatūras un sērijas numuri.
 
-**RTK fix** ir Toolkit spriedums, nevis neapstrādātais karodziņš: pļāvēja pozicionēšanas karodziņš, ko paceļ paša RTK uztvērēja svaigais rādījums, kad tas saka Fiksēts vai Float — tā pati vērtība, ko vērtē precizitātes uzraugs (v1.56.3). Neapstrādātais karodziņš joprojām ir pieejams kā **Position quality**.
+**RTK fix** ir Toolkit spriedums, nevis neapstrādātais karodziņš: pļāvēja pozicionēšanas karodziņš, ko paceļ paša RTK uztvērēja svaigais rādījums, kad tas saka Fiksēts vai Float — tā pati vērtība, ko vērtē precizitātes uzraugs (v2.2.2). Neapstrādātais karodziņš joprojām ir pieejams kā **Position quality**.
 
 Divas visnoderīgākās ir **Pašreizējā zona** un **Pašreizējais kanāls**. Pļāvējs neziņo nevienu no tām — Toolkit
 tās aprēķina no tā pozīcijas attiecībā pret jūsu karti. Tur, kur zonas pārklājas, Pašreizējā zona ir tā, kas tiek pļauta — zona, kuru notiekošā pļaušana izvēlējās un vēl nav pabeigusi — nevis jebkurš daudzstūris, kurā pļāvējs nejauši atrodas. **Stacijas kanālā**, kad tas ieslēdzas, ir tīrs
 garāžas durvju trigeris — daudz labāks nekā minēšana tikai pēc statusa.
 
-**Vadības** ieslēgšana (pēc noklusējuma izslēgta) pievieno: Uz staciju, Uz staciju un atcelt uzdevumu,
-Atcelt uzdevumu, Notīrīt kļūdu, Pašpārbaude, WiFi/4G slēdzi, Gaismu slēdzi, Pļaušanas augstuma vadību un
-braukšanas pogas. **Rūpnīcas iestatījumu atjaunošana nekad netiek atklāta.**
+**Vadības** ieslēgšana pievieno pļāvēja entītiju (sākt, pauzēt, uz staciju), Uz staciju, Uz staciju un atcelt uzdevumu, Atcelt uzdevumu, Notīrīt kļūdu, Pašpārbaude, WiFi/4G slēdzi un Gaismu slēdzi, lai jūsu automatizācijas un paziņojumu pogas varētu darboties ar pļāvēju. Tālvadības braukšana nav Home Assistant entītija: tas ir paša Toolkit tālvadības skats informācijas panelī. **Rūpnīcas iestatījumu atjaunošana nekad netiek atklāta.**
 
 > Sākot ar v1.50.2, atsevišķas kameras entītijas vai Kameras slēdža nav — tiešraides kamera atrodas
 > informācijas paneļa tālvadības kartītē (paša Toolkit cilnē Tālvadība, iegulta zemāk). Ja jums bija vecā
 > kameras entītija, atjaunināšana to jūsu vietā noņem.
 
+---
+
+## Ieslēgšana
+
+Sadaļā **Iestatījumi → Home Assistant** ir divi konteineri, katrs ar savu slēdzi. **Tālruņa paziņojumi** ir augšā un
+neprasa neko citu. **Home Assistant un automatizācijas** ir zem tā: viens slēdzis — **Iespējot Home Assistant un automatizācijas**.
+
+Home Assistant ar šādām ierīcēm sazinās pa MQTT, tāpēc tam vajadzīgs brokeris: papildinājums **Mosquitto broker**.
+
+- **Home Assistant papildinājumā:** ja Mosquitto vēl nav instalēts, virs slēdža ir poga **Instalēt Mosquitto**,
+  kas atver papildinājuma lapu jaunā logā; slēdzis paliek pelēkots, kamēr Mosquitto nedarbojas, un pēc tam
+  atdzīvojas pats bez pārlādēšanas. Kad tas ir ieslēgts, papildinājums paņem brokera pierakstīšanos no Home Assistant Supervisor
+  un pats pievieno MQTT integrāciju, Zāliena apgabalu un informācijas paneli. Ne adreses, ne paroles, ne piekļuves marķiera.
+- **Windows, Docker, Linux vai macOS:** vispirms atveriet **Home Assistant adrese un piekļuves marķieris** virs slēdža un ievadiet
+  tos (marķieris nāk no jūsu Home Assistant profila → Drošība → Ilgtermiņa piekļuves marķieri). Slēdzis
+  pēc tam iestata visu, instalējot un palaižot Mosquitto caur šo marķieri, ja jūsu Home Assistant ir papildinājumi.
+
+**Pirms ieslēgšanas** Toolkit meklē visu, kas varētu konfliktēt, un lūdz jūsu apstiprinājumu: Lymow-HA
+integrāciju (tā un Toolkit dala vienu Lymow mākoņa savienojumu un izmet viens otru), automatizācijas, kas
+jau atsaucas uz Lymow, MQTT integrāciju, kas norāda uz citu brokeri, — un iepriekšēju Toolkit instalāciju, kuras pļāvēju
+ierīces, informācijas paneļi un Zāliena apgabals tiek izmantoti atkārtoti uz vietas un kuras vecās brokera pierakstīšanās tiek noņemtas.
+
+**Tas salabo sevi pats.** Katrā palaišanas reizē, tiklīdz pļāvējs ir tiešsaistē, Toolkit pārbauda, ka Home Assistant atbild, ka
+brokeris pieņem saglabāto pierakstīšanos un ka pļāvēja entītijas ir uz vietas, un pats izpilda iestatīšanu vēlreiz, ja
+kaut kas nav kārtībā. Vienīgais, ko tas nevar salabot, ir marķieris, kuru Home Assistant noraida: panelis to pasaka un lūdz jaunu.
+Jums nekad nav jādzēš dati un jāsāk no jauna.
+
+## Informācijas panelis, ko tas izveido
+
+Viens informācijas panelis katram pļāvējam, nosaukts pļāvēja vārdā: pārskata rinda ar akumulatoru, statusu un kļūdām un zem tās
+paša Toolkit **tālvadības skats** — tiešraides kamera un kursorsvira —, iegults no Toolkit. Nekas cits: tālvadības
+braukšana nenotiek caur Home Assistant entītijām, un nav ne braukšanas pogu, ne kartīšu «Kur tas atrodas» un
+«Vadība». Katra entītija joprojām ir pļāvēja ierīces lapā un Pārskatā jūsu automatizācijām.
+
+Windows, Docker, Linux un macOS informācijas panelis ir Home Assistant sānjoslā ar robota ikonu. Papildinājumā
+sānjoslas ieraksts ir pats Toolkit, tāpēc informācijas paneli sasniedz no Pārskata vai pēc tā adreses.
+
 ## Tālruņa paziņojumi
 
-Kad ir ieslēgts **Publicēt uz Home Assistant**, Toolkit sūta katru pļāvēja kustību kā push paziņojumu jūsu tālruņa Home Assistant lietotnē: sākta pļaušana, sasniegta pļaušanai izvēlēta zona un sākta tās pļaušana (zonas, kurām tas pa ceļam tikai brauc cauri, netiek paziņotas), zona pabeigta, gaitas atskaites punkti, pļaušana pabeigta ar kopsummām, atgriežas uz staciju, atpakaļ stacijā, pilnībā uzlādēts, pauzē, kļūdas ar kļūmes nosaukumu, iestrēdzis, pacelts, bezsaistē — un to, ko izdarīja pats Toolkit (plānota palaišana, automātiska atsākšana, RTK vai savienojuma sarga pauze, uz staciju pie zema akumulatora, drošības apturēšana). Katra ziņa nosauc pļāvēju, tāpēc flotei lasāms «Johnny 5: atpakaļ stacijā, lādējas (62%)».
+**Iestatījumi → Home Assistant → Tālruņa paziņojumi** — savs konteiners ar savu slēdzi (v1.60.2). Tam
+**nav** vajadzīgs ne «Publicēt uz Home Assistant», ne brokeris, ne kāda iestatīšana: push ziņas iet caur pašu Home Assistant uz
+katru tālruni, kurā ir Home Assistant Companion lietotne. Papildinājumā nav vispār nekā, kas jāiestata; Windows,
+Docker vai Linux tas izmanto Home Assistant adresi un piekļuves marķieri no konteinera «Entītijas un informācijas panelis» zemāk.
 
-Tie iet caur pašu Home Assistant uz katru tālruni ar Home Assistant Companion lietotni (papildinājumā piekļuves pilnvara nav vajadzīga). Sadaļā **Iestatījumi → Home Assistant → Tālruņa paziņojumi** izvēlaties tālruņus, ieslēdzat vai izslēdzat četras notikumu grupas, iestatāt gaitas atskaites punktus un pilnas uzlādes līmeni un nospiežat **Nosūtīt testa paziņojumu**, lai precīzi redzētu, ko Home Assistant atbildēja.
+Ziņas ir īsas ar nolūku — tālrunis kā virsrakstu rāda pļāvēja nosaukumu, pamatteksts pasaka, ko tas dara:
 
-**Katram paziņojumam ir savs slēdzis** (v1.56.2). **Izvēlēties paziņojumus…** atver pilnu sarakstu ar 66 ziņām, ko Toolkit var nosūtīt — pa vienai rindai katrai ziņai, ne tikai četras grupas — katrai ar ieslēgšanas/izslēgšanas slēdzi, precīzu tekstu, ko rādīs tālrunis, un pogu **Testēt**, kas tūlīt nosūta tieši šo ziņu uz jūsu tālruņiem. Katrai grupai ir «Visus ieslēgt» / «Visus izslēgt», ir «Noklusējumi» un meklēšanas lodziņš; skaitlis blakus pogai rāda, cik no tiem ir ieslēgti. Tas ir viens saraksts visam kontam, saglabāts Toolkit, tāpēc katrā pārlūkā tas ir vienāds. Ziņu nosūta tikai tad, ja ir ieslēgti Push paziņojumi, ir ieslēgta tās grupa un ir ieslēgts tās paša slēdzis; notikuma entītija joprojām nostrādā par katru notikumu. Ziņas, to darbību pogas un piemēru teksti pienāk valodā, kas iestatīta sadaļā «Iestatījumi». Pogas **Pauze, Turpināt, Uz staciju, Atcelt uzdevumu un Notīrīt kļūdu** ir uz paziņojuma un izmanto to pašu komandu ceļu kā paneļa pogas, tāpēc tām nepieciešams **Atļaut Home Assistant vadīt pļāvēju**. Katrs notikums arī izraisa Home Assistant **notikuma entītiju** katram pļāvējam jūsu automatizācijām un skaļruņu paziņojumiem.
+| Pļaušana | Stacija un uzlāde | Problēmas | Toolkit darbības |
+|---|---|---|---|
+| Uzdevums sākts (ar grafika nosaukumu) | Dodas uz staciju (41%) | Kļūda: asmeņu motors iestrēdzis | Grafiks «Darba dienas» neizdevās: … |
+| Turpina uzdevumu: Aizmugurējais zāliens | Dodas uzlādēties (18%) | AVĀRIJAS APTURĒŠANA | Toolkit atjaunināts uz 1.60.2 |
+| Aizmugurējais zāliens pabeigts | Stacijā, uzlādējas (41%) | Kļūda notīrīta | Toolkit atjaunināšana neizdevās |
+| Uzdevums pabeigts: 3 zonas, 412 m², 58 min (41%) | Pilnībā uzlādēts | Iestrēdzis zonā Aizmugurējais zāliens | Nepieciešama jūsu palīdzība: automātiskā turpināšana padevās |
+| Pauzē zonā Aizmugurējais zāliens / Pauzē: zema RTK precizitāte | Apstājies pagalmā | Pacelts | PAUZE NAV APSTIPRINĀTA, joprojām pļauj |
+| | Lietus, dodas uz staciju | Bezsaistē / Atkal tiešsaistē | Drošības aizsargs «RTK precizitāte» atteica |
+| | | Ģeožoga bloķēšana | Dodas uz staciju, akumulators 15% |
+| | | Uzlādes kļūme | Drošības apturēšana: … |
+| | | Pļāvēja ziņojums #14 | Pabeigts 1. gājiens no 2 / Vairāku gājienu pļaušana apturēta: … |
+| | | | Pierakstieties Lymow vēlreiz |
 
-Tiek sūtītas arī paša pļāvēja ziņas — konstatēts lietus, uzlādes novirze, ģeožoga bloķēšana, jauna programmaparatūra, tā paša plānotais starts, stacijā kļūdas dēļ — katra ar savu rindu sarakstā, tai grupā, kurai tā pieder.
+Cēlonis un sekas ir viena push ziņa: kad Toolkit pauzē pļāvēju RTK precizitātes vai zudušā bāzes savienojuma dēļ, rinda
+«Pauzē» nes iemeslu, un pļāvēja paša «Pauzē» mirkli vēlāk netiek atkārtots; turpināšana, ko veica Toolkit, ietilpst
+rindā «Turpina uzdevumu» («Turpina uzdevumu: Aizmugurējais zāliens, RTK atpakaļ»). **Turpina uzdevumu** nosauc uzdevuma pirmo zonu, ko
+pļāvējs vēl nav pabeidzis — kurp tas dodas, pat ja tas izbrauc no stacijas. Uzlādes pārtraukums uzdevuma vidū ir divas
+push ziņas — «Dodas uzlādēties» un «Turpina uzdevumu»; «Stacijā» un «Pilnībā uzlādēts» tam netiek atkārtoti. Kad katra uzdevuma
+zona ir pabeigta, brauciens atpakaļ ir «Uzdevums pabeigts» ar kopsummām. «Kļūda» desmit sekundes gaida kļūmes nosaukumu.
+
+**Katram paziņojumam ir savs slēdzis.** **Izvēlēties paziņojumus…** atver pilnu 31 ziņas sarakstu — viena rinda
+katrai ziņai, katra ar ieslēgšanas/izslēgšanas slēdzi, precīzu tekstu, ko rādīs tālrunis, un pogu **Testēt**, kas šo vienu
+ziņu tūlīt nosūta uz jūsu tālruņiem. «Visus ieslēgt» / «Visus izslēgt» katrai grupai, «Noklusējumi» un meklēšanas lodziņš; skaitlis blakus pogai rāda,
+cik ir ieslēgtas. Tas ir viens saraksts visam kontam, saglabāts Toolkit, tāpēc katrs pārlūks redz vienu un to pašu. Ziņa
+tiek nosūtīta tikai tad, ja «Push paziņojumi» ir ieslēgti, tās grupa ir ieslēgta un tās pašas slēdzis ir ieslēgts; notikumu entītija joprojām nostrādā
+pie katra notikuma. Ziņas un to pogas pienāk valodā, kas iestatīta Iestatījumos. Pogas **Pauze, Turpināt, Uz staciju, Atcelt
+uzdevumu un Notīrīt kļūdu** ir pievienotas paziņojumam un izmanto to pašu komandu ceļu kā informācijas paneļa pogas, tāpēc
+tām vajadzīgs **Atļaut Home Assistant vadīt pļāvēju**. Katrs notikums arī nostrādā kā Home Assistant **notikumu entītija** katram
+pļāvējam — jūsu pašu automatizācijām un skaļruņu paziņojumiem.
 
 Paziņojumi nav atkarīgi no notikumu žurnāla: tie tiek sūtīti arī tad, ja «Reģistrēt notikumus» ir izslēgts.
 
 ---
 
-## Jums vajadzīgs MQTT brokeris
+## Izslēgšana
 
-Home Assistant sazinās ar šādām ierīcēm pa MQTT, tāpēc jums vajadzīgs brokeris. Ierastā izvēle ir
-**Mosquitto broker** lietotne, kas tiek instalēta no Home Assistant veikala tāpat kā jebkura cita lietotne.
-Pierakstiet lietotājvārdu un paroli, ko tam piešķirat.
-
----
-
-## Iestatīšana
-
-**Iestatījumi → Home Assistant** Toolkit vidē.
-
-1. Ieslēdziet **Publicēt uz Home Assistant**.
-2. Ievadiet brokera adresi, portu, lietotājvārdu un paroli.
-3. Pēc izvēles atzīmējiet **Atļaut Home Assistant vadīt pļāvēju**. Atstājiet izslēgtu, ja vēlaties tikai
-   rādījumus — kad tas ir izslēgts, pogas un slēdži vispār netiek publicēti.
-4. Nospiediet **Saglabāt**.
-
-Ar to vien jūs iegūstat ierīci un tās entītijas: Home Assistant tās atklāj pats, un nekāds YAML nav jāraksta.
-
-### Ļaujiet Toolkit izdarīt pārējo
-
-Tā paša paneļa augšā ir **Iestatīt Home Assistant**. Ielīmējiet piekļuves marķieri, nospiediet pogu, un tas:
-
-- **instalē un palaiž Mosquitto brokeri** un izveido tā pierakstīšanos — iepriekšējais solis «Jums vajadzīgs
-  MQTT brokeris» jums vispār nav vajadzīgs
-- pievieno **MQTT integrāciju** Home Assistant videi
-- iekārto pļāvēju **Lawn** (zālāja) apgabalā
-- izveido pļāvējam **informācijas paneli**
-
-Tas **vispirms pārbauda, kas jums jau ir**, un to uzskaita, pēc tam izdara tikai to, kas trūkst — tāpēc
-nospiešana vēlreiz strādājošā instalācijā aizņem sekundes. Katrs solis rāda **atlikušo laiku**, un darbs
-norit pašā Toolkit: jūs varat pamest lapu, pārslēgt cilnes vai pārlādēt, un tas turpinās. Uz Raspberry Pi
-pirmā palaišana aizņem dažas minūtes, gandrīz visu no tā aizņem brokera instalēšana.
-
-**Kā iegūt marķieri:** Home Assistant vidē noklikšķiniet uz sava lietotājvārda sānjoslas apakšā, atveriet
-cilni **Security**, ritiniet līdz **Long-lived access tokens** un noklikšķiniet **Create Token**. Nokopējiet to
-un ielīmējiet Toolkit. Tas tiek glabāts tikai jūsu iekārtā.
-
-**Adresi** var atstāt tukšu — tad tiek izmantots `homeassistant.local` uz porta `8123`. Ievadiet IP adresi, ja
-šis nosaukums jūsu tīklā neatrisinās. Jums nav jādomā, vai tiek izmantots HTTPS — Toolkit izmēģina abus un
-patur to, kurš atbild.
-
-Nospiediet pogu vēlreiz, kad vien vēlaties. Tas **atjaunina** to, kas jau ir, nevis veido kopijas, tāpēc to
-ir droši palaist atkārtoti pēc jaunināšanas — un, ja jums ir vairāki pļāvēji, katrs iegūst savu informācijas
-paneli, kas nosaukts pļāvēja vārdā.
-
----
-
-## Informācijas panelis, ko tas izveido
-
-Sensori, vadīklas un — augšā — pati Toolkit cilne **Tālvadība**: tiešraides kamera ar kursorsviru virsū, ceļā
-svarīgā telemetrija, gaismas un tie paši pļaušanas augstuma un asmeņu vadīklas, ko iegūstat Toolkit. Uz
-staciju un Atcelt darbojas braukšanas laikā, un **Stop** iziet no tālvadības, nevis atstāj pļāvēju tajā.
-
-> ### ⚠️ Asmeņi un kamera
-> Tāpat kā Toolkit, tālvadības braukšana ir atbloķēta tikai tad, kamēr pienāk tiešraides kameras attēls,
-> un asmeņi paši apstājas, ja tas apstājas. Skatiet
-> **[Drošība un atruna](Safety-and-Disclaimer-lv)**.
-
-### Ja Home Assistant sasniedzat pa HTTPS
-
-Pārlūks nerādīs `http` lapu `https` lapas iekšpusē — to nekādi nevar apiet, un nav iestatījuma, kas to
-mainītu. Tāpēc, ja jūsu Home Assistant tiek publicēts pa `https` (DDNS nosaukums, reversais starpniekserveris,
-Nabu Casa), tālvadības kartīte izmanto jūsu **ārpusmājas saiti**, kas ir `https`. Toolkit to izdomā pats,
-pajautājot Home Assistant, kā tas tiek sasniegts.
-
-Ja **Ārpusmājas piekļuve** ir izslēgta, nav nekādas `https` adreses, ko izmantot, tāpēc kartīte tiek izlaista
-un iestatīšanas atskaite pasaka, kāpēc. Viss pārējais — sensori, pogas, pļaušanas augstums — turpina
-darboties. Ieslēdziet ārpusmājas piekļuvi atpakaļ, un kartīte atgriežas pati.
-
----
-
-## Sākt no jauna — Dzēst datus
-
-Blakus iestatīšanai ir **Dzēst datus**. Tas noņem visu, ko Toolkit ielika Home Assistant vidē — MQTT
-integrāciju, šī pļāvēja informācijas paneli (un tā veco kameras entītiju, ja tāda jums vēl ir), Lawn apgabalu,
-tā izveidoto pierakstīšanos un Mosquitto papildinājumu —, pēc tam notīra jūsu iekārtā saglabātos brokera
-iestatījumus, adresi un marķieri. Tas vispirms pajautā un precīzi uzskaita, ko noņems.
-
-Jūsu pļāvējs, tā kartes un vēsture nekad netiek aiztiktas, un nekas cits Home Assistant vidē netiek aiztikts.
-Ja vēlaties, lai tiek noņemts arī informācijas panelis, pievienojiet pļāvēju pirms lietošanas — tie ir nosaukti
-konkrēta pļāvēja vārdā, tāpēc tas var tos atrast tikai tad, kad kāds ir pievienots.
+Izslēdziet **Iespējot Home Assistant un automatizācijas**. Publicēšana apstājas, un saraksts ļauj izvēlēties, ko noņemt: pļāvēju
+ierīces un to entītijas, kā arī informācijas paneļus un Zāliena apgabalu (abi pēc noklusējuma atzīmēti). MQTT integrācija,
+tās pierakstīšanās un Mosquitto brokeris tiek piedāvāti tikai tad, ja nekas cits Home Assistant vidē MQTT neizmanto, un pēc noklusējuma
+nav atzīmēti — kāda cita Zigbee tilts vai sensori nekad neaiziet līdzi Toolkit. Jūsu iestatījumi un marķieris tiek saglabāti, tāpēc
+atkārtota ieslēgšana ir viens klikšķis. Izslēgts paliek izslēgts, arī papildinājumā.
 
 ## Problēmas?
 

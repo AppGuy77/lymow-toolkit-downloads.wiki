@@ -42,14 +42,13 @@ Tá najdôležitejšia a dôvod, prečo si veľa ľudí Toolkit inštaluje. Na p
 pokračuje, keď sa veci upravia. Nikdy nemení to, čo kosačka *zistí*; rozhoduje o tom,
 čo sa stane ďalej.
 
-*(v1.55)* Dva **nezávislé** systémy, každý s vlastným prepínačom:
+*(v1.46)* **Každá chyba má vlastný prepínač a vlastný počet pokusov o reštart**, zoskupené podľa
+časti stroja, z ktorej pochádza. Otvorte kategóriu a pozrite si, čo jednotlivé chyby znamenajú, a zvoľte, čo s nimi
+Toolkit urobí. Chyba prepnutá na **vypnuté** sa neignoruje — kosačka aj tak zastane a aj tak dostanete
+upozornenie; len ju za vás nereštartujeme.
 
-- **Bezpečnostná automatická pauza** – zastaví kosačku, keď sa objaví porucha alebo odpor, kým ešte ide. Jej prepínač riadi len tieto dve pravidlá.
-- **Automaticky vymazať poruchy a pokračovať** – vymaže chybu, počká, pokračuje, overí, že kosačka pracuje, a opakuje to až **Pokusy** krát. **Každá porucha, ktorú kosačka môže nahlásiť, sa reštartuje, ak ju nevylúčite** v zozname porúch, ktorý ich zobrazuje všetky zoskupené podľa časti stroja, z ktorej pochádzajú. Riadok môže mať vlastný počet pokusov namiesto globálneho. **Vypnutá** porucha nie je ignorovaná – kosačka stále zastaví a stále dostanete upozornenie; len sa za vás nereštartuje.
-
-Vypnutie jedného systému nikdy nevypne druhý. Nastavenie, ktoré potrebuje iný prepínač, je sivé, kým ten prepínač nie je zapnutý – vždy na tej istej obrazovke – a inak ho Toolkit odmietne zapnúť.
-
-**Niektoré poruchy vždy potrebujú vás** – zdvihnutá, naklonená, nebezpečný svah, mimo hraníc. Sú uvedené pod **Bezpečnostne kritické**, zamknuté: Toolkit kosačke neposiela vôbec nič, kým je niektorá aktívna.
+**Niektoré chyby si vždy vyžadujú vás** — zdvihnutá, naklonená, nebezpečný zráz, mimo hraníc. Toolkit vtedy kosačke
+neposiela vôbec nič, kým je taká chyba aktívna.
 
 Funguje to len počas behu Toolkitu, a preto je dôležitá vždy zapnutá služba.
 
@@ -67,10 +66,21 @@ prebíja automatické pokračovanie: kosačka zamieri domov v priebehu niekoľk�
 ## 💾 Mapy — záloha a obnovenie ✅
 
 Zálohujte si aktuálnu mapu, **pomenujte** svoje zálohy, **obnovte** uloženú mapu a **skopírujte mapu
-medzi dvoma kosačkami**, ktoré zdieľajú tú istú základňovú stanicu RTK. **Stiahnuť všetky mapy do tohto PC** ich uloží
-do priečinka Stiahnuté súbory vášho prehliadača ako `.zip` (len desktopové prehliadače).
+medzi dvoma kosačkami**, ktoré zdieľajú tú istú základňovú stanicu RTK. Zálohy sú body obnovy v cloude,
+takže ich môžete obnoviť na tú istú kosačku alebo na inú, ktorú vlastníte.
 
 👉 **[Mapy, zóny a zálohy](Maps-Zones-and-Backups-sk)**
+
+## 📷 Kamera — úrovne signálu 🧰
+
+Keď živá kamera stratí obraz, znova sa pripojí sama a Auto samo prepína medzi WiFi a 4G. Úrovne, ktoré oboje riadia, nastavíte tu, **pre každú kosačku**, a ukladajú sa priamo v Toolkite, takže každý prehliadač aj zariadenie, z ktorého sa prihlásite, používa rovnaké úrovne a aktualizácia ich zachová. Predvolené hodnoty sú presne to, čo Toolkit robil pred týmito ovládačmi.
+
+- **Iba WiFi — znova pripojiť, keď je signál WiFi aspoň** (predvolené -70 dBm). Znížte ju smerom k -95 dBm, ak vaša kosačka v časti záhrady pracuje so slabým signálom a kamera sa tam nikdy sama nevrátila.
+- **Pred každým pokusom 4G čakať na minimálny signál 4G** (predvolene vypnuté: stratený obraz 4G sa skúša znova každých 5 sekúnd). Zapnite, aby každý pokus počkal na úroveň 4G na posúvači, ktorý sa objaví.
+- **Auto — opustiť WiFi pre 4G podľa**: **Stratené snímky** (predvolené, 5 za sekundu oproti normálnej rýchlosti obrazu) alebo **Signál WiFi (dBm)**. Každá voľba ukáže svoj posúvač. Obraz pod 3 snímky za sekundu je vždy dôvodom na prepnutie.
+- **Auto — vrátiť sa na WiFi, keď je signál WiFi aspoň** (predvolené -70 dBm). Vždy zostáva aspoň 5 dBm nad úrovňou odchodu, aby Auto nemohlo preskakovať sem a tam; Toolkit to povie, keď jednu z nich posunie, aby odstup zachoval.
+
+Živý riadok nad posúvačmi ukazuje aktuálny signál WiFi a 4G kosačky a, kým beží obraz Auto cez WiFi, jeho snímkovú frekvenciu a stratené snímky, takže úroveň volíte so skutočným číslom pred očami. **Obnoviť predvolené** vráti jednu kosačku k správaniu pred 2.1.5. dBm je sila signálu: bližšie k 0 je silnejší, -65 dBm silný, -95 dBm veľmi slabý.
 
 ## 🌍 Účet ✅
 
@@ -78,34 +88,11 @@ Prihláste sa z **ktoréhokoľvek regiónu** — USA, Európa, Sydney, Hongkong 
 na prepnutie regiónu alebo účtu. Ak sa vaša kosačka v zozname neobjaví, takmer vždy je za tým
 región. Pozri **[Prvé spustenie a prihlásenie](First-Run-and-Sign-In-sk)**.
 
-## 📶 Kamera — úrovne signálu 🧰
-
-*(v1.56)* Kedy sa živá kamera znova pripojí a kedy **Automaticky** prepína medzi Wi-Fi a 4G, boli
-doteraz pevné čísla vo vnútri Toolkitu. Teraz si ich nastavíte sami, **pre každú kosačku**, a
-ukladajú sa priamo v Toolkite – takže každý prehliadač a telefón, z ktorého sa prihlásite, používa
-rovnaké úrovne a aktualizácia ich zachová. Predvolené hodnoty sú presne to, čo Toolkit robil, kým
-tieto ovládacie prvky existovali, takže sa nič nezmení, kým nepohnete posuvníkom.
-
-| Ovládací prvok | Predvolené | Čo robí |
-|---|---|---|
-| **Iba Wi-Fi — znova pripojiť, keď je Wi-Fi signál aspoň** | -70 dBm | Po strate obrazu v režime iba Wi-Fi Toolkit počká, kým kosačka vo vašej sieti dvakrát po sebe odpovie s týmto signálom alebo lepším, a potom sa sama znova pripojí. Znížte ju (smerom k -95 dBm), ak vaša kosačka pracuje v časti záhrady so slabým signálom a kamera sa tam nikdy nevrátila. |
-| **Pred každým pokusom 4G počkať na minimálny signál 4G** | Vypnuté | Vypnuté: stratený obraz 4G sa skúša znova každých 5 sekúnd bez ohľadu na signál. Zapnuté: každý pokus najprv počká, kým signál 4G kosačky dosiahne posuvník, ktorý sa potom zobrazí (predvolené -90 dBm). Kosačka, ktorá nehlási žiadnu hodnotu 4G, aj tak skúša načas. |
-| **Automaticky — opustiť Wi-Fi v prospech 4G podľa** | Stratené snímky, 5 za sekundu | Čo prinúti Automaticky vzdať sa obrazu cez Wi-Fi. **Stratené snímky** posudzujú samotný obraz: dve sekundy po sebe, keď sa stratí viac snímok než číslo na posuvníku oproti bežnej frekvencii (obraz beží približne 10 snímok za sekundu, takže 5 je polovica), prepnú na 4G. **Wi-Fi signál (dBm)** posudzuje signál hlásený kosačkou: tri čítania po sebe na úrovni posuvníka alebo pod ňou prepnú a signál, ktorý je takto nízky už pri otvorení kamery, ide rovno na 4G. Obraz pod 3 snímky za sekundu je vždy dôvodom na prepnutie. |
-| **Automaticky — vrátiť sa na Wi-Fi, keď je Wi-Fi signál aspoň** | -70 dBm | Keď je Automaticky na 4G, kontroluje každých 8 sekúnd; dve kontroly po sebe s týmto signálom alebo lepším vrátia obraz na Wi-Fi a prestanú používať mobilné dáta. Vždy sa drží aspoň 5 dBm nad úrovňou opustenia, aby Automaticky nemohlo preskakovať tam a späť – pohnete jedným posuvníkom a druhý ho nasleduje, a Toolkit vám to povie. |
-
-**Práve teraz** ukazuje aktuálne hodnoty Wi-Fi a 4G kosačky (a počas bežiaceho obrazu Wi-Fi v
-režime Automaticky aj jeho snímkovú frekvenciu a stratené snímky), takže úroveň nastavujete so
-skutočným číslom pred očami. **Obnoviť predvolené** vráti túto kosačku na čísla vyššie.
-
-dBm je sila signálu a je záporná: **bližšie k 0 je silnejší** – -65 dBm je silný, -95 dBm veľmi
-slabý. Samotná živá kamera a voľba Automaticky / Wi-Fi / 4G sú na
-**[karte Diaľkové ovládanie](Remote-Tab-sk)**.
-
 ## 🌙 Jazda v noci so svetlami 🧰
 
 Toto je vlastný **Režim svetlometov** kosačky (to isté nastavenie ako v aplikácii Lymow), nastavovaný odtiaľto.
 Toolkit zapíše okno **do kosačky**, overí, že ho kosačka prijala, a kosačka ho potom
-vykonáva sama — či je Toolkit otvorený, alebo nie. *(v1.60)*
+vykonáva sama — či je Toolkit otvorený, alebo nie. *(v2.7)*
 
 Vyberte **Režim**:
 
@@ -196,7 +183,7 @@ vtedy, keď to kosačka potvrdí.
 Rozbaľovacie ponuky už nezobrazujú „Select…“ — každá začína na skutočnom nastavení vašej kosačky. Kým kosačka
 nejaké nenahlási, ovládací prvok počká, namiesto toho, aby zobrazil hodnotu, ktorú nepotvrdil.
 
-## 📱 Telefón a vzdialený prístup 🧰
+## 📱 Prístup z telefónu a upozornenia 🧰
 
 Bezplatný zabezpečený odkaz na dosiahnutie Toolkitu odkiaľkoľvek — **bez zakladania účtu, bez nastavovania
 smerovača, bez presmerovania portov** — plus **QR kód** na pridanie na domovskú obrazovku telefónu ako
@@ -208,6 +195,13 @@ Adresa je **trvalá**: zostáva rovnaká aj po reštarte kosačky alebo Toolkitu
 👉 **[Vzdialený prístup a váš telefón](Remote-Access-and-Phone-sk)** — vrátane toho, čo to znamená pre
 bezpečnosť a ako to vypnúť.
 
+**Push upozornenia** sú v tej istej sekcii: upozornenia na uzamknutej obrazovke bez aplikácie a bez Home
+Assistant, cez vlastný prehliadač telefónu, zadarmo. Zapnite ich z telefónu: otvorte Toolkit z jeho
+vzdialeného odkazu https, pridajte ho na plochu (jedno ťuknutie na Androide; dve ťuknutia na iPhone, zobrazené na stránke)
+a stlačte **Zapnúť pre tento telefón**. Rovnaké správy a rovnaký zoznam **Ktoré upozornenia** ako
+kanál Home Assistant; naraz len jeden kanál. Celá stránka: **[Push upozornenia](Push-Notifications-sk)**.
+
+
 ## 🌱 Prahy čerstvosti 🧰
 
 Koľko dní, kým zóna zoranžovie, a koľko, kým sčervenie. Popísané v
@@ -215,7 +209,10 @@ Koľko dní, kým zóna zoranžovie, a koľko, kým sčervenie. Popísané v
 
 ## 🛰 Presnosť RTK a limity spojenia 🧰
 
-Aký presný musí byť GPS fix, kým Toolkit kosačku pozastaví, a čo urobí výpadok rádiového spojenia – oboje možno nastaviť **pre zónu alebo kanál**, nielen globálne, plus pre každé vzdialenosť „preskočiť pri stanici“. Tieto ovládacie prvky sú v nastaveniach mapy **Mapa presnosti (🛰)** a **Mapa spojenia (📡)**, kde zóny vidíte a vyberáte. *(v1.55)* Každý strážca beží na vlastnom prepínači – už nepotrebuje zapnutý hlavný prepínač vo Varovania a chyby.
+Aký presný musí byť GPS fix, kým Toolkit kosačku pozastaví, a čo sa stane pri prerušenom rádiovom spojení —
+oboje nastaviteľné **pre jednotlivé zóny alebo prechody**, nielen globálne, plus vzdialenosť „preskočiť blízko stanice“
+pre každú z nich. Tieto ovládacie prvky sídlia v nastaveniach mapy **Teplotná mapa presnosti (🛰)** a **Teplotná mapa spojenia (📡)**,
+kde môžete zóny vidieť a vybrať.
 
 👉 **[Teplotné mapy RTK a spojenia](RTK-and-Link-Heat-Maps-sk)**
 
@@ -265,4 +262,5 @@ Niektoré veci sídlia tam, kde ich používate, a nie v Nastaveniach:
 | Rýchlosť nožov pre jednotlivé zóny, limity RTK pre jednotlivé zóny | Nastavenia prekryvov mapy — **[Teplotné mapy RTK](RTK-and-Link-Heat-Maps-sk)** |
 | Farba pokosenej plochy a jej vymazanie | Rad prekryvov na mape — **[Prehľad](Overview-Tab-sk)** |
 | Voľba Wi-Fi/4G kamery | **[karta Ovládanie](Remote-Tab-sk)** |
+| Úrovne signálu kamery — úroveň znovupripojenia, minimum 4G, kedy Auto odchádza a vracia sa | Sekcia **Kamera** vyššie |
 | Plány | **[Kalendár](Calendar-and-Scheduling-sk)** |

@@ -19,13 +19,30 @@ Egy tömör sáv a tetején, amely a teljes képernyős kamerára és a térkép
 - **Állapot** szó – Nyírás, Szüneteltetve, Visszatérés a töltőállomásra, Töltés, Hiba és így tovább.
 - **Wi-Fi** és **4G** ikonok – melyik kapcsolatot használja épp a fűnyíró.
 
-A térkép alatti állapotkártyák ugyanezeket mutatják teljes egészében. Az **Állapot** kártyán van a
-kerek 💡 lámpagomb, ugyanaz, mint a kamerán (világít = be, sötét = ki, szaggatott = a fűnyíró
-még nem jelentette a lámpája állapotát); koppintson rá a lámpa kapcsolásához, és a **[Távirányító lapon](Remote-Tab-hu)**
-olvashatja, hogyan erősítteti meg a Toolkit a fűnyíróval. A **WiFi / 4G** egyetlen kártya: elöl a WiFi sora,
-alatta a 4G sora.
 - Az aktuális nyírás **haladása %-ban**.
 - **📡 kapcsolati sebesség** – élő bit/másodperc az RTK-rádiókapcsolaton.
+
+## Műszerfal 🧰
+
+A **térkép feletti** csempék ugyanezeket mutatják teljes egészében: **Akkumulátor**, **Állapot**, **GPS / RTK**,
+**WiFi / 4G** (elöl a WiFi sora, alatta a 4G), **Pozíció**, **Nyírás előrehaladása** és **Utolsó befejezett
+nyírás**. A Műszerfal cím mellett három gomb áll: a kerek 💡 **lámpa** — ugyanaz, mint a kamerán
+(világít = be, sötét = ki, szaggatott = a fűnyíró még nem jelentette a lámpája állapotát); koppintson rá a lámpa
+kapcsolásához, és a **[Távirányító lapon](Remote-Tab-hu)** olvashatja, hogyan erősítteti meg a Toolkit a fűnyíróval — a
+📷 **kamera**, amely ennek a fűnyírónak a saját élő kamera-felugróját nyitja meg (flottamódban is: csak ezt a fűnyírót,
+soha nem a rácsot), és a 🎯 **középre** gomb, amely a térképet erre a fűnyíróra ugratja. Flottamódban minden sornak megvan a saját három gombja.
+
+- **A ▾ / ▸ kinyitja vagy összecsukja** a műszerfalat. Kinyitva minden csempét mutat; összecsukva csak a
+  megtartott csempéket, egyetlen tömör sávként, számlálóval — vagy csak a címsort, ha egyet sem tartott meg.
+- **Koppintson egy csempére a megtartásához.** Kinyitott állapotban egy koppintás megtartja a csempét az összecsukott
+  nézethez, és zöld keretet ad neki; koppintson újra az elengedéséhez. Nincsenek jelölőnégyzetek. Kezdetben az Akkumulátor,
+  az Állapot és a GPS / RTK van megtartva; ha mindet elengedi, semmi nem jön vissza magától.
+- **Mi hol marad meg.** A nyitott vagy csukott állapot megjelenítési választás, ezért ezen az eszközön marad meg —
+  asztali gépen nyitva, telefonon összecsukva, amíg másképp nem dönt. A megtartott csempék ahhoz a fűnyíróhoz
+  vannak elmentve a kiszolgálón, így minden böngésző és telefon ugyanazt a sávot mutatja.
+- **Flottamódban** a műszerfal egy fa: fűnyírónként egy sor, mindegyik saját ▾ / ▸ gombbal, keretszínnel,
+  💡 lámpával és csempékkel. A Műszerfal gomb az egész fát egyetlen sorra csukja össze (hány fűnyíró);
+  egy sor gombja azt a fűnyírót csukja össze a megtartott csempéire.
 
 Ha a Lymow felhőhöz fűződő kapcsolat nem megfelelő, a fejléc ezt őszintén kiírja – „újracsatlakozás…”, vagy „egy másik alkalmazás használja ezt a fiókot”, amikor valami más foglalta le azt az egyetlen kapcsolatot, amely a fiókjának engedélyezett (lásd **[Hibaelhárítás](Troubleshooting-hu)**).
 
@@ -34,10 +51,22 @@ Ha a Lymow felhőhöz fűződő kapcsolat nem megfelelő, a fejléc ezt őszint�
 A valódi RTK-zónái, műholdas vagy utcatérkép-felvételre rajzolva.
 
 - A **Műholdkép** és az **Utcatérkép** egymástól függetlenül kapcsolható. **Kapcsolja ki mindkettőt** a háttér teljes elrejtéséhez és csak a zónák megjelenítéséhez – teljesen offline, és sokkal áttekinthetőbb lassú kapcsolaton. Ugyanez a választás vonatkozik a kameranézetek minitérképére is.
-- **🔓 Kép rögzítése / igazítása** – a műholdfelvételek általában néhány méterrel arrébb vannak. Oldja fel, **húzza el a felvételt**, amíg egybeesik a valódi zónáival, majd rögzítse újra. **A zónái soha nem mozdulnak – csak a háttérkép**, és az igazítás megjegyzésre kerül. A **kerthez és a képforráshoz** tartozik, nem egy fűnyíróhoz vagy böngészőhöz: minden megnyitott böngésző és ugyanazon kert minden fűnyírója ugyanazt az igazított felvételt mutatja. A felvétel telefonon is elhúzható.
+- **🔓 Kép rögzítése / igazítása** — a műholdképek általában kb. egy méterrel el vannak csúszva. Oldja fel,
+  **húzza a képet**, amíg egybeesik a valódi zónáival, majd rögzítse újra. **A zónák sosem
+  mozdulnak — csak a háttérkép**. Az igazítás **helyszínenként egyetlen beállítás**: az adott kert
+  összes fűnyírója, minden böngésző, a kamera minitérképei és a telefonos hivatkozás ugyanazt használja (a helyszínhez
+  nem rendelt fűnyíró az egész fiókra közös igazítást használ).
 - A fűnyíró, a töltőállomás és az RTK-bázis **valós méretben** van kirajzolva (a fűnyíró 56 cm széles), és nagyításkor is a helyes méretben marad. A fűnyíró a GPS-frissítések között simán siklik, nem ugrál.
 - **📷 Kamera ikon** (jobbra fent) megnyitja az élő nézetet a térkép elhagyása nélkül. A kamera már nem csak megtekintésre való: közvetlenül a képen ott a **Folytatás / Szünet**, a **Töltőállomás** (amely hiba esetén **⚠ Hiba törlése** gombbá válik) és a **Feladat megszakítása**, így cselekedhet aszerint, amit lát — törölhet egy hibát, töltőre küldheti, megszakíthatja — a kamera bezárása nélkül. Egy szalag jelzi, ha a fűnyíró hiba miatt megállt. A **Kamera bekapcsolva tartása** kapcsoló (a felugró ablakban és annak teljes képernyős nézetében) futni hagyja az élő nézetet, amikor egy másik ablakra kattint vagy kis méretre teszi, ahelyett hogy az adat megtakarítása érdekében leállna — csak erre a kamerára van hatással, a távirányításra soha, és 4G-n a mobiladatot továbbra is használja, amíg az ablak rejtve van.
-- **🎯 Középre a fűnyíróra** (közvetlenül a kamera ikon alatt) a térképet a fűnyíróhoz ugratja, és ránagyít – amikor elhúzta a nézetet az egész telket vizsgálva, vagy egy zónára nagyított rá, és nem találja a gépet. Csak a térképet mozgatja: a fűnyíróhoz nem nyúl, és a rétegei, valamint a felvétel igazítása változatlan marad. Csak **be** nagyít, így ha akkor koppint rá, amikor már közel van, újraközpontosít anélkül, hogy visszarántaná; utána pedig nem követi tovább.
+- **🎯 Középre a fűnyíróra** (közvetlenül a kamera ikon alatt) a térképet a fűnyíróhoz ugratja, és ránagyít – amikor elhúzta a nézetet az egész telket vizsgálva, vagy egy zónára nagyított rá, és nem találja a gépet. Flottamódban, ha több fűnyíró van ugyanazon a térképen, egy választót nyit meg, hogy kiválassza, melyik fűnyírót helyezze középre; egy olyan fűnyíró, amely még nem jelzett élő pozíciót, megjelenik, de kiszürkítve. Csak a térképet mozgatja: a fűnyíróhoz nem nyúl, és a rétegei, valamint a felvétel igazítása változatlan marad. Csak **be** nagyít, így ha akkor koppint rá, amikor már közel van, újraközpontosít anélkül, hogy visszarántaná; utána pedig nem követi tovább.
+
+### A térképbeállítások összecsukhatók
+
+Minden térképvezérlő egyetlen **Térképbeállítások** dobozban ül a térkép fölött — a háttér és a
+képanyag (Műholdkép, Utcatérkép, szolgáltató, képanyag rögzítése, további térképek, újratöltés) és a rétegek
+(Lenyírva, Pontossági hőtérkép, Kapcsolati hőtérkép, Frissesség, Jelölés hibánál). A neve melletti ▸ gombbal a
+címsorára csukódik össze. Az összecsukás a vezérlőket rejti el, nem a festést: egy bekapcsolt réteg a térképen
+marad. Az állapotát ezen az eszközön jegyzi meg; kezdetben asztali gépen nyitva, telefonon csukva.
 
 ### Térképrétegek
 
@@ -45,7 +74,7 @@ A valódi RTK-zónái, műholdas vagy utcatérkép-felvételre rajzolva.
 
 A tetején lévő legördülő menü választja ki, melyik fűnyírót vezérli a Toolkit – minden lap ezt követi. A név utáni szó az adott fűnyíró elérhetőségét jelzi. A **v1.48.2 óta** ez a Toolkit használata közben újraellenőrződik, és amíg csatlakozva van, az adott fűnyírótól ténylegesen beérkező adatokból származik; korábban egyszer, indításkor olvasódott be, és soha többé, így egy fűnyíró, amely abban a pillanatban aludt, addig mutathatott **(offline)** állapotot, ameddig a Toolkit futott – miközben az élő adatai a képernyőn voltak. Ha az állapot nem erősíthető meg, a név önmagában jelenik meg, nem pedig egy olyan szó, amely mögé nem lehet kiállni.
 
-Egyetlen kapcsolósor, közvetlenül a térkép vezérlői alatt, szabályozza, mi rajzolódik felülre. Mindegyik megjegyzi, hogy bekapcsolva hagytad-e.
+Egy sor kapcsoló szabályozza, mi kerül rá a tetejére. Mindegyik megjegyzi, hogy bekapcsolva hagyta-e.
 
 | Réteg | Mit mutat |
 |---|---|
@@ -53,23 +82,9 @@ Egyetlen kapcsolósor, közvetlenül a térkép vezérlői alatt, szabályozza, 
 | **🛰 Pontossági hőtérkép** | Milyen jó a GPS/RTK-fix a telek egészén |
 | **📡 Kapcsolati hőtérkép** | Mennyire egészséges az RTK-bázis ↔ fűnyíró rádiókapcsolat az egyes pontokon |
 | **🌱 Frissesség** | Minden zóna aszerint színezve, mennyi ideje volt utoljára teljesen lenyírva |
-| **📍 Hiba jelölése** | Jelölő mindenhol, ahol a fűnyíró egy általad választott hiba- vagy figyelmeztető kódba ütközött *(v1.58)* |
+| **📍 Jelölés hibánál** | Jelölőt helyez oda, ahol egy fűnyíró az Ön által kiválasztott hibakódba ütközött — az egész flottán belül |
 
 A **Pontossági hőtérkép** és a **Kapcsolati hőtérkép** külön oldalt kap: **[RTK- és kapcsolati hőtérképek](RTK-and-Link-Heat-Maps-hu)**. A **Frissesség** a **[Naptár és ütemezés](Calendar-and-Scheduling-hu)** oldalon szerepel.
-
-### Hiba jelölése — hibák jelölése a térképen *(v1.58)*
-
-Amikor a fűnyíró egy hibán megáll, a legnehezebb néha megtalálni, **hol** történt. A **Hiba jelölése** ezt oldja meg: jelölőt tesz a térképre pontosan oda, ahol a fűnyíró problémát jelzett.
-
-Kapcsold be a **📍 Hiba jelölése** kapcsolóval, majd nyisd meg a **⚙️** menüjét a beállításhoz:
-
-- Válassz **színt** a jelölőknek, ugyanúgy, ahogy a többi térképszínt választod.
-- Add hozzá a látni kívánt **hiba- vagy figyelmeztető kódokat** egy legördülő listából, amely a fűnyíró által ténylegesen jelzett kódokat tartalmazza — például *E44 — Ütköző beszorult*. Nyomd meg a **＋**-t további hozzáadásához, a **✕**-t egy eltávolításához. A lista rendezett: előbb a hibakódok (**E**), majd a figyelmeztető kódok (**W**), mindegyik számsorrendben, hogy egy kódot könnyű legyen megtalálni.
-- Nyomd meg a **Mentés** gombot.
-
-Ettől kezdve e kódok minden jelzésekor színes jelölő kerül arra a pontra a térképen, mindig a többi réteg felett. **Koppints egy jelölőre** a kód, az időpont és a pontos pozíció megtekintéséhez.
-
-Ha a fűnyírónak abban a pillanatban nincs élő műholdas pozíciója — gyakran épp megálláskor — a jelölő az **utolsó ismert pozíciót** használja, és **hozzávetőlegesként** jelöli. Minden megjelölt hiba az **eseménynaplóba** is bekerül (a *Speciális adatok* alatt) a szélességi és hosszúsági fokával, hogy megtaláld a gyep problémás pontjait. Csak a bekapcsolás **után** történt hibák jelennek meg.
 
 ### A Lenyírva réteg részletesen
 
@@ -88,6 +103,17 @@ Ez az, amelyik megmutatja a **kihagyott sávokat és az átfedést**.
 - **Fűnyírónként** megőrizve, és túléli a nézet mozgatását, nagyítását, az újracsatlakozásokat, az alkalmazás újraindítását és a fűnyírók közötti váltást.
 
 **A hivatalos Lymow-alkalmazásból indított nyírások.** Amikor egy nyírás a hivatalos alkalmazásból indul – vagy egy abban beállított ütemezésből –, a fűnyíró soha nem közli a Toolkittel, mely zónákat fedi le az a nyírás; csak akkor jelenti a zónákat, ahogy befejezi őket. A Toolkitből indított nyírásokat ez nem érinti. A gyakorlatban: ha egy alkalmazásból indított nyírást menet közben megszakítanak, a Toolkit nem tudja megállapítani, melyik zónához tartozik az a részleges festés, ezért a következő nyírás indításakor törlődik, nem pedig megmarad. A befejezett zónák mindkét esetben helyesen rögzülnek.
+
+### A Jelölés hibánál részletesen 🧰
+
+A **📍 Jelölés hibánál** kapcsoló egy színes, megérinthető **jelölőt helyez a térképre pontosan arra a helyre, ahol egy fűnyíró hibába ütközött** — így egyenesen a gyep problémás pontjához mehet, ahelyett hogy találgatná, hol történt a hiba.
+
+- Nyissa meg a **⚙️** menüjét, és válassza ki az Önt érdeklő **hiba- vagy figyelmeztetéskódokat** (például *E44 — Lökhárító beszorult*). A lista ugyanaz a hibakatalógus, amelyet a fűnyíró jelent, így soha nem tér el. A **＋** gombbal kódot ad hozzá, a **✕** gombbal eltávolít egyet, majd **Mentés**.
+- A kódok és a jelölő színe **globálisak — minden fűnyíróra vonatkoznak**. Ez a Flottamód: az egyes fűnyírók hibái **élőben** jelennek meg az egyetlen közös térképen, és minden jelölő **fel van címkézve azzal a fűnyíróval**, amelyik kiváltotta (vigye a mutatót egy jelölő fölé, vagy érintse meg, hogy lássa, melyik az), így az egymást átfedő jelölők soha nem többértelműek.
+- Csak azok a hibák kerülnek megjelölésre, amelyek **a réteg bekapcsolása után** történnek — a régebbi hibák visszamenőleg nem kerülnek felvitelre. Ha kikapcsolja, majd újra bekapcsolja, a számlálás elölről kezdődik.
+- Ha egy fűnyírónak a hiba bekövetkeztekor **nincs élő műholdas fixe** — tétlen, dokkolva, vagy éppen amikor megállt —, a jelölő az adott fűnyíró **utolsó ismert pozícióját** használja, és **hozzávetőlegesként** van megjelölve (szaggatott körvonal és egy `~` a címkén). Soha nem talál ki pozíciót.
+- Minden megjelölt hiba az **Eseménynaplóba** is bekerül a szélességi és hosszúsági fokával együtt, így a jelölők **újratöltés után visszatérnek**.
+- Egyetlen **jelölőszín** minden hibához, a ⚙️ menüben beállítva, mint a többi térképszín, és böngészők között elmentve. Érintsen meg egy jelölőt a fűnyíró, a kód, az időpont és a pontos pozíció megtekintéséhez.
 
 ### A térkép megjegyzi, hol hagyta *(v1.47)*
 
@@ -120,9 +146,23 @@ Egy befejezetlen nyírás **Nyírás felfüggesztve** állapotként is megjeleni
 
 Minden fontos művelet (Nyírás indítása, Megszakítás, Dokkolás) előbb gyors megerősítést kér, és a megerősítések a **képernyő közepén** jelennek meg, hogy semmi ne takarhassa el őket.
 
+## Fűnyíró beállításai — a térkép mellett ✂️
+
+A négy beállítás, amellyel minden nyírás történik, széles képernyőn saját oszlopban ül **a térképtől jobbra**
+(telefonon alatta): **Vágásmagasság**, **Késsebesség** (Eco / Normál / Erős / Turbo
+négy gombként), **Nyírási sebesség** és **Sávtávolság**. Jelöljön ki zónát vagy zónákat a térképen, és az **Alkalmaz**
+csak azokhoz a zónákhoz menti el őket; kijelölés nélkül ezek lesznek a globális beállítások minden
+zónához. Az Alkalmaz visszaolvassa az értékeket a fűnyíróról, mielőtt azt mondaná, hogy érvénybe léptek.
+
 ## Nyírási beállítások ✂️
 
-A térképen lévő **Nyírási beállítások** gomb mindent megnyit arról, *hogyan* nyír – magasság, sebesség, sávtávolság, késsebesség, minta, szög, nyírási sorrend, szegélykörök, akadályviselkedés –, a nyírási sávok élő előnézetével, ahogy a csúszkákat húzza. Egyetlen **Összes beállítás mentése** gomb megőrzi az egészet, és a fűnyíró a következő nyírástól ezeket használja.
+A **Vágás és ütemezés** doboz — széles képernyőn a térkép alatt, telefonon a Fűnyíró beállításai után —
+tartalmazza a **Nyírási paraméterek** gombot, a **Nyírás ütemezése**, a **Többmenetes nyírás (felzárkóztató)** és a **Nyírási
+szög eltolásának beállítása** lehetőséget. A Nyírási paraméterek nyitja meg minden mást arról, *hogyan* nyír, négy csoportban, amelyek
+a nevük melletti ▸ gombbal nyílnak ki vagy csukódnak össze — **Vágási minta** (minta, szög,
+nyírási sorrend, élő sávelőnézet), **Akadályok**, **Szegély** (szegélykörök és irány) és
+**Átjáró-beállítások**. Minden csoport megjegyzi ezen az eszközön, nyitva hagyta-e. Egyetlen
+**Összes beállítás mentése** gomb menti az egészet, és a fűnyíró a következő nyírástól használja őket.
 
 Van egy szabály, amely eldönti, hogy egy beállítás bizonyos zónákra vagy mindenre mentődik-e, és érdemes megérteni, mielőtt bármit módosítana:
 

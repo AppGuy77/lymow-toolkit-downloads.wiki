@@ -8,6 +8,14 @@ Dalla **v1.44.0** il Toolkit ti avvisa quando esce una nuova versione e, su Wind
 
 Vedi **[Cronologia delle versioni](Release-History)** per cosa è cambiato in ogni versione.
 
+## Vieni dalla Beta v2
+
+La v2.7.0 è l'ultima build sul canale beta, che chiude due settimane dopo la sua uscita. Un'installazione Windows, Linux o macOS
+che ha preso l'aggiornamento v2.7.0 da quel momento segue da sola le versioni ufficiali — niente da fare. Il componente aggiuntivo
+Home Assistant e Docker non possono passare da soli: una riga «Passa al repository ufficiale» sotto
+l'intestazione resta finché l'installazione non gira dal repository o dall'immagine ufficiali. Vedi [Beta](Beta-it) per i due passaggi.
+I tuoi dati vengono conservati in ogni caso.
+
 ## L'avviso di aggiornamento
 
 Un **⚠️** lampeggiante compare accanto al **📖** nell'intestazione quando è disponibile una nuova versione. Fai clic per vedere cosa è cambiato, poi **Aggiorna ora** (Windows, macOS, Linux).

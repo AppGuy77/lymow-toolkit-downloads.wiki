@@ -19,13 +19,30 @@ Ett kompakt fält längst upp, som också läggs över helskärmskameran och kar
 - **Status**-ord — Klipper, Pausad, Återgår till laddstationen, Laddar, Fel och så vidare.
 - **Wi-Fi**- och **4G**-ikoner — vilken länk klipparen faktiskt använder.
 
-Statuskorten under kartan visar samma saker i sin helhet. **Status**-kortet har den
-runda 💡-belysningsknappen, samma som på kameran (tänd = på, mörk = av, streckad = klipparen
-har inte rapporterat sin belysning ännu); tryck på den för att tända eller släcka, och se **[Fliken Fjärrstyrning](Remote-Tab-sv)**
-för hur Toolkit bekräftar det med klipparen. **WiFi / 4G** är ett enda kort: WiFi-raden först,
-4G-raden under den.
 - **Förlopp i %** för den pågående klippningen.
 - **📡 länkhastighet** — bitar per sekund i realtid på RTK-radiolänken.
+
+## Instrumentpanel 🧰
+
+Korten **ovanför kartan** visar samma saker i sin helhet: **Batteri**, **Status**, **GPS / RTK**,
+**WiFi / 4G** (WiFi-raden först, 4G under den), **Position**, **Klippförlopp** och **Senaste avslutade
+klippning**. Tre knappar sitter bredvid rubriken Instrumentpanel: den runda 💡 **belysningsknappen** — samma som på
+kameran (tänd = på, mörk = av, streckad = klipparen har inte rapporterat sin belysning ännu); tryck på den för att
+tända eller släcka, och se **[Fliken Fjärrstyrning](Remote-Tab-sv)** för hur Toolkit bekräftar det med klipparen —
+📷 **kameran**, som öppnar den här klipparens egen livekamera i ett popup-fönster (även i flottläge: bara den här klipparen, aldrig
+rutnätet), och 🎯 **centrera**, som flyttar kartan till den här klipparen. I flottläge har varje rad sina egna tre.
+
+- **▾ / ▸ fäller ut eller ihop** instrumentpanelen. Utfälld visar alla kort; ihopfälld visar bara de
+  kort du har behållit, som en kompakt remsa med ett antal — eller bara titelraden när inga är behållna.
+- **Tryck på ett kort för att behålla det.** I utfällt läge behåller ett tryck kortet för den ihopfällda vyn och ger det
+  en grön kontur; tryck igen för att släppa det. Inga kryssrutor. Batteri, Status och GPS / RTK är behållna från
+  början; släpper du alla kommer inget tillbaka av sig självt.
+- **Vad som sparas var.** Öppen eller stängd är ett visningsval, så det sparas på den här enheten —
+  öppen på en dator, ihopfälld på en telefon tills du bestämmer något annat. De behållna korten sparas för
+  den klipparen på servern, så varje webbläsare och telefon visar samma remsa.
+- **I flottläge** är instrumentpanelen ett träd: en rad per klippare, var och en med egen ▾ / ▸, konturfärg,
+  💡 belysning och kort. Knappen Instrumentpanel fäller ihop hela trädet till en enda rad (hur många
+  klippare); en rads knapp fäller ihop den klipparen till dess behållna kort.
 
 Om anslutningen till Lymows moln inte mår bra säger rubriken det rakt ut —
 ”reconnecting…” eller ”another app is using this account” när något annat har tagit den
@@ -39,17 +56,27 @@ Dina riktiga RTK-zoner, ritade över satellit- eller kartbilder.
   bakgrunden helt och bara visa dina zoner — helt offline, och mycket renare på en långsam
   anslutning. Samma val gäller minikartan i kameravyerna.
 - **🔓 Lås / justera bilden** — satellitfoton ligger oftast någon meter fel. Lås upp,
-  **dra fotot** tills det stämmer med dina riktiga zoner och lås sedan igen. **Dina zoner
-  flyttas aldrig — bara bakgrundsbilden**, och justeringen kommer ihåg. Den hör till **trädgården och bildkällan**, inte till en klippare eller en webbläsare: varje webbläsare du öppnar, och varje klippare i samma trädgård, visar samma justerade bild. Bilden kan dras på en telefon också.
+  **dra fotot** tills det stämmer med dina riktiga zoner, och lås det igen. **Dina zoner
+  flyttas aldrig — bara bakgrundsbilden**. Justeringen är **en enda inställning per plats**:
+  alla klippare på den tomten, varje webbläsare, kamerornas minikartor och telefonlänken använder samma (en klippare
+  utan plats delar en justering för hela kontot).
 - Klipparen, laddstationen och RTK-basen ritas i **verklig storlek** (klipparen är 56 cm
   bred) och behåller rätt storlek när du zoomar. Klipparen glider mjukt mellan GPS-uppdateringarna
   i stället för att hoppa.
 - **📷 Kameraikon** (uppe till höger) öppnar livevyn utan att lämna kartan. Kameran är inte längre bara för visning: **Återuppta / Pausa**, **Docka** (som blir **⚠ Kvittera fel** vid ett fel) och **Avbryt uppdrag** sitter direkt på bilden, så att du kan agera på det du ser — kvittera ett fel, docka, avbryta — utan att stänga kameran. En banner talar om för dig om klipparen har stannat på ett fel. En **Håll kameran på**-brytare (i popup-fönstret och dess helskärm) håller livevyn igång när du klickar in i ett annat fönster eller minimerar, i stället för att stanna för att spara data — den påverkar bara den här kameran, aldrig fjärrstyrning, och på 4G fortsätter den använda mobildata medan fönstret är dolt.
 - **🎯 Centrera på klipparen** (strax under kameraikonen) hoppar med kartan till klipparen och zoomar in
   på den — för när du har panorerat iväg för att titta på hela tomten, eller är inzoomad i en zon
-  och inte hittar maskinen. Den flyttar bara kartan: klipparen rörs inte, och dina lager och
+  och inte hittar maskinen. I flottläge, med flera klippare på samma karta, öppnar den en väljare så att du väljer vilken klippare som ska centreras; en klippare som ännu inte har rapporterat någon live-position visas men är nedtonad. Den flyttar bara kartan: klipparen rörs inte, och dina lager och
   bildjusteringen ligger kvar som de var. Den zoomar bara **in**, så trycker du på den när du redan är
   nära centreras vyn utan att du rycks ut igen, och den fortsätter inte följa efteråt.
+
+### Kartinställningarna fälls ihop
+
+Alla kartreglage sitter i en enda behållare **Kartinställningar** ovanför kartan — bakgrund och
+bilder (Satellit, Vägkarta, leverantör, bildlås, extra kartor, ladda om) och överläggen
+(Klippt, Precisionsvärme, Länkvärme, Fräschhet, Felmarkering). Den fälls ihop till sin titelrad med ▸
+bredvid namnet. Att fälla ihop döljer reglagen, inte målningen: ett överlägg du slog på ligger kvar på
+kartan. Den kommer ihåg sitt läge på den här enheten; öppen på en dator, stängd på en telefon från början.
 
 ### Kartlager
 
@@ -62,7 +89,7 @@ dess lästes den en gång vid start och aldrig mer, så en klippare som råkade 
 visa **(offline)** så länge Toolkit kördes, med sina livedata på skärmen. Om tillståndet inte
 kan bekräftas visas namnet ensamt i stället för ett ord som ingen kan gå i god för.
 
-En enda rad med reglage, precis under kartkontrollerna, styr vad som ritas ovanpå. Var och en minns om du lämnade den på.
+En rad med reglage styr vad som ritas ovanpå. Vart och ett kommer ihåg om du lämnade det på.
 
 | Lager | Vad det visar |
 |---|---|
@@ -70,25 +97,11 @@ En enda rad med reglage, precis under kartkontrollerna, styr vad som ritas ovanp
 | **🛰 Precisionsvärme** | Hur bra GPS-/RTK-fixen är över hela tomten |
 | **📡 Länkvärme** | Hur frisk radiolänken RTK-bas ↔ klippare är på varje ställe |
 | **🌱 Fräschhet** | Varje zon färgad efter hur länge sedan den senast klipptes helt |
-| **📍 Markera vid fel** | En markör överallt där roboten stötte på en fel- eller varningskod du valt *(v1.58)* |
+| **📍 Felmarkering** | Släpper en markör där en klippare stötte på en felkod du valt — i hela flottan |
 
 **Precisionsvärme** och **Länkvärme** har en egen sida:
 **[RTK- och länkvärmekartor](RTK-and-Link-Heat-Maps-sv)**. **Fräschhet** beskrivs i
 **[Kalender och schemaläggning](Calendar-and-Scheduling-sv)**.
-
-### Markera vid fel — markera fel på kartan *(v1.58)*
-
-När roboten stannar på ett fel kan det svåraste vara att hitta **var** det hände. **Markera vid fel** löser det: den sätter en markör på kartan på exakt den plats där roboten rapporterade ett problem.
-
-Slå på det med reglaget **📍 Markera vid fel** och öppna sedan dess **⚙️** för att ställa in det:
-
-- Välj en **färg** för markörerna, på samma sätt som du väljer de andra kartfärgerna.
-- Lägg till de **fel- eller varningskoder** du vill se, från en rullgardinslista över de koder roboten faktiskt rapporterar — till exempel *E44 — Stötfångare blockerad*. Tryck på **＋** för att lägga till en till, på **✕** för att ta bort en. Listan är sorterad: först felkoderna (**E**), sedan varningskoderna (**W**), var och en i nummerordning, så att en kod är lätt att hitta.
-- Tryck på **Spara**.
-
-Därefter sätter varje rapport av en sådan kod en färgad markör på den platsen på kartan, alltid ovanpå de andra lagren. **Tryck på en markör** för att se koden, tiden och den exakta positionen.
-
-Har roboten ingen live-satellitposition just då — ofta precis när den stannar — använder markören sin **senast kända position** och markeras som **ungefärlig**. Varje markerat fel skrivs också till **händelseloggen** (under *Avancerade data*) med latitud och longitud, så att du kan spåra problemställena på gräsmattan. Endast fel **efter** att du slår på det visas.
 
 ### Lagret Klippt i detalj
 
@@ -130,6 +143,17 @@ rapporterar bara zoner allteftersom den blir klar med dem. Klippningar som start
 app-startad klippning avbryts halvvägs kan Toolkit inte avgöra vilken zon den ofullständiga målningen hör
 till, så den rensas när nästa klippning startar i stället för att behållas. Zoner som blir klara registreras
 korrekt i båda fallen.
+
+### Felmarkering i detalj 🧰
+
+Reglaget **📍 Felmarkering** släpper en färgad, tryckbar **markör på kartan exakt där en klippare stötte på ett fel** — så att du kan gå rakt till problemstället på din gräsmatta i stället för att gissa var ett fel inträffade.
+
+- Öppna dess **⚙️** och välj de **fel- eller varningskoder** du bryr dig om (till exempel *E44 — Stötfångare fastnat*). Listan är samma felkatalog som klipparen rapporterar, så den avviker aldrig. Tryck på **＋** för att lägga till en kod, **✕** för att ta bort en, och sedan **Spara**.
+- Koderna och markörfärgen är **globala — de gäller varje klippare**. Detta är Flottläge: varje klippares fel visas **live** på den enda delade kartan, och varje markör är **märkt med den klippare** som utlöste det (håll muspekaren över en markör, eller tryck på den, för att se vilken), så att överlappande markörer aldrig är tvetydiga.
+- Endast fel som inträffar **efter att du slår på lagret** markeras — det sker ingen retroaktiv markering av äldre fel. Att slå av det och på igen startar om räkningen.
+- Om en klippare **inte har någon aktiv satellitfix** i det ögonblick felet uppstår — inaktiv, dockad eller precis när den stannade — använder markören klipparens **senast kända position** och markeras som **ungefärlig** (en streckad kontur och ett `~` på etiketten). Den hittar aldrig på en position.
+- Varje markerat fel skrivs också till **Händelseloggen** med sin latitud och longitud, så att markörerna **kommer tillbaka efter en omladdning**.
+- En **markörfärg** för alla fel, inställd i ⚙️ som de andra kartfärgerna, och sparad mellan webbläsare. Tryck på en markör för klipparen, koden, tiden och den exakta positionen.
 
 ### Kartan kommer ihåg var du var *(v1.47)*
 
@@ -185,12 +209,23 @@ till **[Händelseloggen](Advanced-Data-Tab-sv)** utan att störa dig.
 Varje åtgärd som betyder något (Starta, Avbryt, Docka) ber först om en snabb bekräftelse, och
 bekräftelserna visas **mitt på skärmen** så att de inte kan gömma sig bakom något.
 
+## Klipparinställningar — bredvid kartan ✂️
+
+De fyra inställningar varje klippning görs med sitter i en egen kolumn **till höger om kartan** på en
+bred skärm (under den på en telefon): **Klipphöjd**, **Knivhastighet** (Eco / Standard / Power / Turbo
+som fyra knappar), **Klipphastighet** och **Banavstånd**. Markera zon(er) på kartan så sparar **Tillämpa**
+dem bara för de zonerna; med inget markerat blir de den globala inställningen för varje
+zon. Tillämpa läser tillbaka värdena från klipparen innan den säger att de gick igenom.
+
 ## Klippinställningar ✂️
 
-Knappen **Klippinställningar** på kartan öppnar allt som handlar om *hur* den klipper — höjd,
-hastighet, banavstånd, knivhastighet, mönster, vinkel, klippordning, kantvarv, beteende vid hinder —
-med en direkt förhandsvisning av klippränderna medan du drar i reglagen. En enda knapp **Spara alla inställningar**
-sparar alltihop, och klipparen använder dem från och med din nästa klippning.
+Rutan **Klippning & schemaläggning** — under kartan på en bred skärm, efter Klipparinställningar på en telefon —
+rymmer knappen **Klippparametrar**, **Schemalägg en klippning**, **Flera omgångar (ikappklippning)** och **Justera
+klippvinkelförskjutning**. Klippparametrar öppnar allt annat om *hur* den klipper, i fyra grupper som fälls
+ut eller ihop med ▸ bredvid namnen — **Klippmönster** (mönster, vinkel,
+klippordning, förhandsvisning av ränderna live), **Hinder**, **Kant** (kantvarv och riktning) och
+**Passageinställningar**. Varje grupp kommer ihåg om du lämnade den öppen, på den här enheten. En enda
+knapp **Spara alla inställningar** sparar alltihop, och klipparen använder dem från din nästa klippning.
 
 Det finns en regel som avgör om en inställning sparas till specifika zoner eller till allt, och
 den är värd att förstå innan du ändrar något:

@@ -12,6 +12,14 @@ jāveido grafiki atkārtoti.
 
 Skatiet **[Laidienu vēsture](Release-History)**, lai uzzinātu, kas mainījies katrā versijā.
 
+## Nākat no v2 Beta
+
+v2.7.0 ir pēdējais būvējums beta kanālā, kas tiek slēgts divas nedēļas pēc tā izlaišanas. Windows, Linux vai macOS
+instalācija, kas saņēmusi v2.7.0 atjauninājumu, no šī brīža pati seko oficiālajiem laidieniem — nekas nav jādara. Home
+Assistant papildinājums un Docker paši pārslēgties nevar: rinda «Pāriet uz oficiālo repozitoriju» zem galvenes
+paliek, kamēr instalācija nedarbojas no oficiālā repozitorija vai attēla. Abus soļus skatiet lapā [Beta](Beta-lv).
+Jūsu dati saglabājas jebkurā gadījumā.
+
 ## Atjauninājuma paziņojums
 
 Mirgojošs **⚠️** parādās blakus **📖** galvenē, kad ir pieejama jauna versija.

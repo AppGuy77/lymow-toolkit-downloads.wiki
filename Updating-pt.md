@@ -12,6 +12,14 @@ refazer os agendamentos.
 
 Consulte o **[Histórico de versões](Release-History)** para ver o que mudou em cada versão.
 
+## Vem da Beta v2
+
+A v2.7.0 é a última versão do canal beta, que fecha duas semanas depois do seu lançamento. Uma instalação em Windows, Linux
+ou macOS que recebeu a atualização v2.7.0 passa a seguir as versões oficiais por si a partir daí — não há nada a fazer. O add-on
+do Home Assistant e o Docker não conseguem mudar sozinhos: uma linha «Mudar para o repositório oficial» por baixo do
+cabeçalho fica lá até a instalação correr a partir do repositório ou da imagem oficial. Consulte [Beta](Beta-pt) para os dois passos.
+Os seus dados são mantidos em qualquer dos casos.
+
 ## O aviso de atualização
 
 Um **⚠️** a piscar aparece ao lado do **📖** no cabeçalho quando há uma versão nova disponível.

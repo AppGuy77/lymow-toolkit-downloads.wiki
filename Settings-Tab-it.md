@@ -42,14 +42,13 @@ La funzione più importante, e il motivo per cui molti installano il Toolkit. Ti
 con un GPS scadente, riprende quando le cose si sistemano. Non cambia mai ciò che il robot *rileva*; decide
 cosa succede dopo.
 
-*(v1.55)* Due sistemi **indipendenti**, ciascuno con il proprio interruttore:
+*(v1.46)* **Ogni errore ha il proprio interruttore e il proprio numero di tentativi di riavvio**, raggruppati per la
+parte della macchina da cui proviene. Apri una categoria per vedere cosa significa ogni errore e scegliere cosa deve fare
+il Toolkit. Un errore **disattivato** non viene ignorato — il robot si ferma comunque e tu vieni
+comunque avvisato; semplicemente non viene riavviato al posto tuo.
 
-- **Pausa automatica di sicurezza** – ferma il robot quando compare un guasto o una resistenza mentre sta ancora muovendosi. Il suo interruttore governa solo quelle due regole.
-- **Cancella i guasti e riprendi automaticamente** – cancella l'errore, attende, riprende, conferma che il robot lavora e ripete fino a **Tentativi** volte. **Ogni guasto che il robot può segnalare viene riavviato a meno che tu non lo escluda** nell'elenco guasti, che li mostra tutti raggruppati per la parte della macchina da cui provengono. Una riga può avere un proprio numero di tentativi invece di quello globale. Un guasto **spento** non viene ignorato – il robot si ferma comunque e vieni comunque avvisato; semplicemente non viene riavviato per te.
-
-Spegnere un sistema non disattiva mai l'altro. Un'impostazione che richiede un altro interruttore è disattivata finché quell'interruttore non è acceso – sempre nella stessa schermata – e altrimenti il Toolkit rifiuta di accenderla.
-
-**Alcuni guasti richiedono sempre te** – sollevato, inclinato, pendenza pericolosa, fuori dai confini. Sono elencati sotto **Critico per la sicurezza**, bloccati: il Toolkit non invia nulla al robot finché uno è attivo.
+**Alcuni errori hanno sempre bisogno di te** — sollevato, inclinato, caduta pericolosa, fuori dai confini. Mentre uno di questi è attivo
+il Toolkit non invia proprio nulla al robot.
 
 Funziona solo mentre il Toolkit è in esecuzione: ecco perché il servizio sempre attivo è importante.
 
@@ -67,10 +66,21 @@ della ripresa automatica. Disattivala se preferisci che sia il Toolkit a rimette
 ## 💾 Mappe — backup e ripristino ✅
 
 Fai il backup della mappa attuale, **dai un nome** ai backup, **ripristina** una mappa salvata e **copia una mappa
-tra due robot** che condividono la stessa base RTK. **Scarica tutto su questo PC** le salva
-nella cartella Download del browser come `.zip` (solo browser desktop).
+tra due robot** che condividono la stessa base RTK. I backup sono punti di ripristino nel cloud, così puoi
+ripristinarli sullo stesso robot o su un altro che possiedi.
 
 👉 **[Mappe, zone e backup](Maps-Zones-and-Backups-it)**
+
+## 📷 Fotocamera — livelli di segnale 🧰
+
+Quando la fotocamera in diretta perde l'immagine si riconnette da sola, e Auto passa da sé tra Wi-Fi e 4G. I livelli che guidano entrambi si impostano qui, **per tosaerba**, e sono salvati sul Toolkit stesso, così ogni browser e dispositivo da cui accedete usa gli stessi livelli e un aggiornamento li conserva. I valori predefiniti sono esattamente ciò che il Toolkit faceva prima di questi controlli.
+
+- **Solo Wi-Fi — riconnetti quando il segnale Wi-Fi è almeno** (predefinito -70 dBm). Abbassatelo verso -95 dBm se il vostro tosaerba lavora con segnale debole in una parte del giardino e lì la fotocamera non tornava mai da sola.
+- **Attendi un segnale 4G minimo prima di ogni tentativo 4G** (spento per impostazione predefinita: un'immagine 4G persa viene ritentata ogni 5 secondi). Accendetelo per far attendere a ogni tentativo il livello 4G del cursore che appare.
+- **Auto — lascia il Wi-Fi per il 4G in base a**: **Fotogrammi persi** (predefinito, 5 al secondo rispetto alla frequenza normale dell'immagine) o **Segnale Wi-Fi (dBm)**. Ogni scelta mostra il proprio cursore. Un'immagine sotto i 3 fotogrammi al secondo è sempre un motivo per passare.
+- **Auto — torna al Wi-Fi quando il segnale Wi-Fi è almeno** (predefinito -70 dBm). Resta sempre almeno 5 dBm sopra il livello di uscita, così Auto non può oscillare; il Toolkit lo dice quando ne sposta uno per mantenere la distanza.
+
+Una riga in tempo reale sopra i cursori mostra il segnale Wi-Fi e 4G attuale del tosaerba e, mentre gira un'immagine Wi-Fi Auto, la sua frequenza e i fotogrammi persi, così scegliete un livello con il numero reale davanti. **Ripristina predefiniti** riporta un tosaerba al comportamento precedente alla 2.1.5. dBm è l'intensità del segnale: più vicino a 0 è più forte, -65 dBm forte, -95 dBm molto debole.
 
 ## 🌍 Account ✅
 
@@ -78,34 +88,11 @@ Accedi da **qualsiasi regione** — Stati Uniti, Europa, Sydney, Hong Kong — e
 per cambiare regione o account. Se il tuo robot non compare nell'elenco, quasi sempre
 il motivo è la regione. Vedi **[Primo avvio e accesso](First-Run-and-Sign-In-it)**.
 
-## 📶 Telecamera — livelli di segnale 🧰
-
-*(v1.56)* Quando la telecamera dal vivo si riconnette, e quando **Auto** passa tra Wi-Fi e 4G,
-finora erano numeri fissi dentro il Toolkit. Ora li imposti tu, **per robot**, e sono salvati nel
-Toolkit stesso — così ogni browser e telefono da cui accedi usa gli stessi livelli, e un aggiornamento
-li conserva. I valori predefiniti sono esattamente ciò che il Toolkit faceva prima che esistessero
-questi controlli, quindi nulla cambia finché non muovi un cursore.
-
-| Controllo | Predefinito | Cosa fa |
-|---|---|---|
-| **Solo Wi-Fi — ricollega quando il segnale Wi-Fi è almeno** | -70 dBm | Dopo un'immagine persa in modalità solo Wi-Fi, il Toolkit aspetta che il robot risponda sulla tua rete con questo segnale o meglio, due volte di fila, e poi si ricollega da solo. Abbassalo (verso -95 dBm) se il tuo robot lavora con segnale debole in una parte del prato e lì la telecamera non è mai tornata. |
-| **Aspetta un segnale 4G minimo prima di ogni tentativo 4G** | Off | Off: un'immagine 4G persa viene ritentata ogni 5 secondi qualunque sia il segnale. On: ogni tentativo aspetta prima che il segnale 4G del robot raggiunga il cursore che compare (predefinito -90 dBm). Un robot che non riporta alcun valore 4G ritenta comunque puntualmente. |
-| **Auto — lascia il Wi-Fi per il 4G in base a** | Fotogrammi persi, 5 al secondo | Cosa fa rinunciare ad Auto all'immagine Wi-Fi. **Fotogrammi persi** giudica l'immagine stessa: due secondi di fila in cui si perdono più fotogrammi del numero sul cursore, rispetto alla frequenza normale (l'immagine viaggia a circa 10 fotogrammi al secondo, quindi 5 è la metà), fanno passare al 4G. **Segnale Wi-Fi (dBm)** giudica il segnale riportato dal robot: tre letture di fila pari o inferiori al cursore fanno passare, e un segnale già così basso all'apertura della telecamera va direttamente sul 4G. Un'immagine sotto i 3 fotogrammi al secondo è sempre un motivo per passare. |
-| **Auto — torna al Wi-Fi quando il segnale Wi-Fi è almeno** | -70 dBm | Mentre Auto è sul 4G controlla ogni 8 secondi; due controlli di fila con questo segnale o meglio riportano l'immagine sul Wi-Fi e smettono di usare dati cellulare. Resta sempre almeno 5 dBm sopra il livello di uscita così Auto non può andare avanti e indietro — muovi un cursore e l'altro lo segue, e il Toolkit te lo dice. |
-
-**In questo momento** mostra le letture Wi-Fi e 4G attuali del robot (e, mentre un'immagine Wi-Fi
-Auto è in corso, la sua frequenza e i fotogrammi persi), così imposti un livello con il numero reale
-davanti. **Ripristina predefiniti** riporta quel robot ai numeri qui sopra.
-
-dBm è l'intensità del segnale ed è negativa: **più vicino a 0 è più forte** — -65 dBm è forte,
--95 dBm molto debole. La telecamera dal vivo stessa, e la scelta Auto / Wi-Fi / 4G, sono nella
-**[scheda Remoto](Remote-Tab-it)**.
-
 ## 🌙 Di notte guida con le luci 🧰
 
 Questa è la **modalità Fari** propria del robot (la stessa impostazione dell'app Lymow), impostata da qui.
 Il Toolkit scrive la finestra **sul robot**, verifica che il robot l'abbia accettata, e da quel momento il robot
-la esegue da solo — con il Toolkit aperto o no. *(v1.60)*
+la esegue da solo — con il Toolkit aperto o no. *(v2.7)*
 
 Scegli una **Modalità**:
 
@@ -196,7 +183,7 @@ salvata solo quando il robot la conferma.
 I menu a tendina non mostrano più «Seleziona…» — ognuno parte dall'impostazione reale del tuo robot. Finché il robot
 non ne ha riportata una, il controllo aspetta invece di mostrare un valore che non ha confermato.
 
-## 📱 Telefono e accesso remoto 🧰
+## 📱 Accesso dal telefono e notifiche 🧰
 
 Un collegamento sicuro e gratuito per raggiungere il Toolkit da ovunque — **nessun account da creare, nessuna configurazione del router,
 nessun port forwarding** — più un **codice QR** per aggiungerlo alla schermata iniziale del telefono come
@@ -208,6 +195,13 @@ L'indirizzo è **permanente**: resta lo stesso dopo un riavvio del robot o del T
 👉 **[Accesso remoto e il tuo telefono](Remote-Access-and-Phone-it)** — compreso cosa comporta per
 la sicurezza e come disattivarlo.
 
+Le **notifiche push** vivono nella stessa sezione: notifiche sulla schermata di blocco senza app e senza Home
+Assistant, attraverso il browser del telefono, gratis. Attivale dal telefono: apri il Toolkit dal suo
+link da fuori https, aggiungilo alla schermata Home (un tocco su Android; due tocchi su iPhone, mostrati nella pagina),
+e premi **Attiva per questo telefono**. Stessi messaggi e stesso elenco **Quali notifiche** del
+canale Home Assistant; un canale alla volta. Pagina completa: **[Notifiche push](Push-Notifications-it)**.
+
+
 ## 🌱 Soglie di freschezza 🧰
 
 Dopo quanti giorni una zona diventa arancione e dopo quanti diventa rossa. Spiegato in
@@ -215,7 +209,10 @@ Dopo quanti giorni una zona diventa arancione e dopo quanti diventa rossa. Spieg
 
 ## 🛰 Precisione RTK e limiti del collegamento 🧰
 
-Quanto deve essere preciso il fix GPS prima che il Toolkit metta in pausa il robot, e cosa fa un collegamento radio caduto – entrambi impostabili **per zona o canale**, non solo globalmente, più una distanza «salta vicino alla base» per ciascuno. Questi controlli si trovano nelle impostazioni **Mappa di precisione (🛰)** e **Mappa del collegamento (📡)** della mappa, dove puoi vedere e selezionare le zone. *(v1.55)* Ogni protezione funziona con il proprio interruttore – non ha più bisogno che l'interruttore principale di Avvisi ed errori sia acceso.
+Quanto deve essere precisa la posizione GPS prima che il Toolkit metta in pausa il robot, e cosa fa un collegamento radio
+caduto — entrambi impostabili **per zona o corridoio**, non solo globalmente, più una distanza «salta vicino alla base»
+per ciascuno. Questi controlli si trovano nelle impostazioni **Mappa di calore precisione (🛰)** e **Mappa di calore collegamento (📡)**
+della mappa, dove puoi vedere e selezionare le zone.
 
 👉 **[Mappe di calore RTK e collegamento](RTK-and-Link-Heat-Maps-it)**
 
@@ -265,4 +262,5 @@ Alcune cose si trovano dove le usi, non nelle Impostazioni:
 | Velocità delle lame per zona, limiti RTK per zona | Impostazioni delle sovrapposizioni della mappa — **[Mappe di calore RTK](RTK-and-Link-Heat-Maps-it)** |
 | Colore della colorazione delle aree tagliate e cancellazione | La riga delle sovrapposizioni sulla mappa — **[Panoramica](Overview-Tab-it)** |
 | Scelta Wi-Fi/4G della telecamera | **[Scheda Controllo remoto](Remote-Tab-it)** |
+| Livelli di segnale della fotocamera — livello di riconnessione, 4G minimo, quando Auto esce e torna | Sezione **Fotocamera** qui sopra |
 | Programmazioni | **[Calendario](Calendar-and-Scheduling-it)** |

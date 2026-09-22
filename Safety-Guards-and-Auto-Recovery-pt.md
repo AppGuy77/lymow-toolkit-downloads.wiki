@@ -20,21 +20,16 @@ as explica em linguagem simples, e cada parte pode ser ligada ou desligada de fo
 
 ---
 
-## Cada sistema de segurança tem o seu próprio interruptor
+## Cada falha tem a sua própria definição de reinício
 
-*(v1.55)* Há três sistemas independentes, e desligar um nunca desativa outro:
+*(v1.46)* Em **Definições → Avisos e erros**, os erros e avisos que o robô pode comunicar estão
+agrupados pela parte da máquina de onde vêm — **Lâminas e corte, Tração e rodas, Preso /
+a deslizar / obstáculos, Acoplamento / carregamento / bateria, Navegação e trajeto, Sensores e câmara, Interno**.
+Abra uma categoria para ver o que cada falha significa e escolher duas coisas: se o Toolkit reinicia o
+corte nesse caso, e **quantas vezes**.
 
-| Sistema | Onde | O que faz |
-|---|---|---|
-| **Pausa automática de segurança** | Definições → Avisos e erros | Para o robô quando surge uma falha ou resistência com ele ainda em andamento |
-| **Limpar falhas e retomar automaticamente** | Definições → Avisos e erros | Limpa o erro, espera, retoma, confirma, até **Tentativas** vezes |
-| **Proteção de precisão RTK** e **proteção de ligação RTK** | Separador Mapa | Pausam quando o fix ou a ligação de rádio se degrada, retomam quando recupera |
-
-Uma definição que precisa de outro interruptor fica **a cinzento até esse interruptor estar ligado, no mesmo ecrã**, e o Toolkit recusa ligá-la caso contrário. Antes da v1.55 o interruptor principal de Avisos e erros desativava silenciosamente todos os outros quando estava desligado.
-
-## Cada falha é reiniciada a menos que a exclua
-
-*(v1.55)* Em **Definições → Avisos e erros**, um interruptor (**Limpar falhas e retomar automaticamente**), um número de **Tentativas** (de 1 a 100 – não existe «para sempre») e uma **Espera antes de reiniciar** cobrem todas as falhas. A lista de falhas mostra **todos os códigos que o robô pode comunicar**, agrupados pela parte da máquina de onde vêm – **Lâmina e corte, Tração e rodas, Preso / patinagem / obstáculos, Base / carregamento / bateria, Navegação e percurso, RTK e posicionamento, Sensores e câmara, Interno, Outras** – e cada um é reiniciado a menos que o desligue aí. Uma linha pode ter o seu próprio número de tentativas em vez do global, por isso uma pancada no para-choques pode tentar uma dúzia de vezes enquanto uma câmara avariada tem uma.
+Isso significa que um toque no para-choques pode tentar uma dúzia de vezes enquanto uma câmara avariada não tenta
+de todo. Antes da v1.46, um único interruptor e uma única caixa de «máximo de tentativas de reinício» cobriam todas as falhas ao mesmo tempo.
 
 **Uma falha que está DESLIGADA não é ignorada.** O robô continua a parar, continua a receber o alerta, e ainda
 vai para o registo de eventos. O Toolkit simplesmente não a reinicia por si — que é exatamente como o
@@ -42,11 +37,19 @@ robô se comporta sem o Toolkit instalado.
 
 ### Ligadas por predefinição
 
-*(v1.55)* **Tudo**, exceto uma paragem que não comunica nenhum código de falha («Parado, sem código de falha comunicado» em Interno), que começa excluída porque não há nada a consultar. Se tinha configurado falhas individuais antes da v1.55, os seus números de tentativas foram mantidos como substituições por linha.
+Os encravamentos e prisões em que reiniciar no local funciona mesmo: **Robô preso (#21, #66), Lâminas
+encravadas (#45), Para-choques encravado (#44), Deslize detetado (#19, #84), Deslize no corredor (#83), Obstáculo
+no corredor (#74, #75), Obstáculo no perímetro (#76, #77), Robô a libertar-se (W#24), Deslize das rodas (W#30), Lâminas
+presas (W#32), Sobrecorrente das lâminas (W#12)**, e o próprio estado «preso — a libertar-se» do robô.
+
+Tudo o resto está **desligado** até que o ligue.
 
 ### Falhas que precisam sempre de si
 
-**Levantado, elevação bloqueada, declive inseguro, inclinação excessiva, fora dos limites e dois avisos de segurança das lâminas.** Enquanto um destes estiver ativo o Toolkit não envia **absolutamente nada** ao robô – não limpa o erro, não o reinicia nem sequer o pausa. O firmware parou por uma razão, e um robô levantado a reiniciar significa lâminas a girar onde há mãos. Estão listados em **Crítico para a segurança**, bloqueados, para ver exatamente que falhas são suas.
+**Levantado, elevação bloqueada, queda perigosa, inclinação excessiva e fora dos limites.** Enquanto uma destas estiver ativa,
+o Toolkit não envia **absolutamente nada** ao robô — não limpa o erro e não o reinicia.
+O firmware parou por um motivo, e um robô levantado a reiniciar significa lâminas a girar onde estão
+mãos. Não aparecem nas categorias, porque não há nada para configurar.
 
 ### Como funciona um reinício
 
@@ -82,7 +85,7 @@ da v1.46 e agora esperam por si, a menos que os ligue.
 
 ### Recuperação de falhas RTK
 
-*(v1.55)* Os próprios **erros** de RTK e posicionamento do firmware são linhas em **RTK e posicionamento** na lista de falhas, reiniciados salvo exclusão como tudo o resto. O que têm de especial não muda: um mau fix é uma condição, não um evento, por isso o Toolkit espera que o fix volte e **se mantenha** antes de cada tentativa, e uma tentativa retida não custa nada. É algo diferente das proteções de precisão e ligação abaixo – essas vigiam a qualidade medida e pausam até que **recupere**, sem contar nada.
+Os **erros** de RTK e posicionamento do próprio firmware são agora linhas normais na lista de falhas, em **RTK e posicionamento**, reiniciados a menos que os exclua — já não há um interruptor separado no separador Mapa. O que têm de especial não muda: um fix mau é uma **condição, não um evento**, portanto limpar um enquanto o fix ainda está mau apenas o volta a levantar. O Toolkit espera por isso que o fix volte e **fique** antes de cada tentativa, e uma tentativa retida não custa nada. É algo diferente das guardas de precisão e de ligação abaixo — essas vigiam a qualidade medida e esperam que **recupere**, sem contar.
 
 ## 🛟 Levantar a plataforma para desprender
 
@@ -127,22 +130,26 @@ limpava instantaneamente, fosse qual fosse o valor que aí tivesse definido, o q
 
 ## Preso / resistência («A libertar-se»)
 
-Pausa o robô quando ele está a lutar para se libertar, em vez de o deixar a ralar-se.
+«Preso: a libertar-se» é a **manobra própria** do robô: bateu em algo, recua, vira e tenta de novo — normalmente livre em segundos. **Parar o robô quando encontra resistência** dá-lhe primeiro **30 segundos** para se libertar sozinho, como faz a app oficial, e só o pausa se continuar preso depois disso. Todas as versões anteriores à v2.2.3 pausavam-no no instante em que esse estado surgia. Um código de bloqueio da lâmina (lâmina encravada) continua a ser tratado de imediato. Reiniciar depois é decidido pela linha «Robô preso: a tentar libertar-se» em Preso, a deslizar e obstáculos.
 
-*(v1.56.4)* **«Escaping» é a manobra do próprio robô**, por isso o Toolkit já não o coloca em pausa no instante em que ela começa. Quando o robô bate em algo e recua para se libertar, tem **30 segundos** para sair sozinho antes de a regra de resistência o pausar — tal como faz a aplicação oficial. Um robô que continue preso depois disso, ou que comunique um código real de bloqueio ou encravamento, é pausado de imediato como antes. Era isto que estava por detrás das «pausas aleatórias que não consigo explicar», sobretudo onde o sinal RTK é fraco e o robô desvia-se e derrapa mais: interromper essa manobra assim que começava podia deixar o robô parado sem qualquer erro visível e sem notificação da aplicação Lymow. O registo de eventos anota cada manobra — «a libertar-se», depois o robô a soltar-se ou a pausa — e, em cada pausa que o Toolkit envia, nomeia o que pausou o robô (uma pausa sem um motivo do Toolkit é indicada como a aplicação oficial, o Home Assistant ou um segundo Toolkit na mesma conta). Sair do controlo remoto já não pausa um corte que nunca esteve sob controlo remoto.
+O registo de eventos anota o momento em que começa: **O robô encontrou resistência — deixa-se libertar**. Se o vir várias vezes por dia no mesmo ponto, esse ponto tem um obstáculo ou um rebordo em que o robô fica sempre preso.
 
 ## 🛰 Proteção de precisão RTK
 
 Pausa o corte quando a **qualidade da posição se degrada** — má vista do céu, posição a derivar — e retoma
 quando recupera, para que não esteja a cortar sem ter a certeza de onde está.
 
-Você escolhe os gatilhos:
+A proteção funciona sozinha: nada nas Definições precisa de estar ligado. Você escolhe os gatilhos:
 
 - um cursor de **precisão «pior do que»**
-- **pausar em posição Flutuante**
-- **pausa em Sem posição** (nenhuma posição por satélite, ou Ponto simples simples com precisão de metros). Avaliada com duas leituras: o indicador de posicionamento do corta-relva e o estado do próprio recetor RTK, que a proteção pede a cada poucos segundos — uma leitura recente Fixo ou Flutuante do recetor conta como posição, porque o indicador sozinho mostra Ponto simples durante 5 a 30 segundos após cada saída da base enquanto o recetor continua Fixo com precisão centimétrica (v1.56.3)
+- **pausar com fix Float** (a leitura Float do robô, cerca de 40 cm)
+- **pausa em Sem posição** (nenhuma posição por satélite, ou só GPS simples com precisão de metros). Avaliada com duas leituras: o indicador de posicionamento do corta-relva e o estado do próprio recetor RTK, que a proteção pede a cada poucos segundos — uma leitura recente Fixo ou Flutuante do recetor conta como posição, porque o indicador sozinho mostra Só GPS durante 5 a 30 segundos após cada saída da base enquanto o recetor continua Fixo com precisão centimétrica (v2.2.2)
 
-*(v1.55)* **A pausa em Float funciona com os números reais de qualidade do fix do robô.** As versões anteriores liam um fix Float como «RTK fixed» (o robô comunica 0 = sem sinal, 1 = ponto simples, 2 = RTK Float, 3 = RTK Fixed), por isso a regra Float nunca podia disparar e todos os ecrãs mostravam um fix Float a verde. Um fix Float mostra-se agora como Float, a laranja, em todo o lado. A proteção também comunica o que fez: uma pausa que o robô ignora é registada como `rtk_pause_unconfirmed`, e um Float ou Sem fix dentro do raio de tolerância da base como `rtk_guard_blocked` com o motivo. Enquanto uma proteção estiver armada o robô é vigiado a cada 5 segundos.
+As duas regras extra ficam a cinzento até a própria proteção estar ligada — uma opção nunca é ativável sem o
+interruptor de que precisa, e um toque numa opção a cinzento nomeia esse interruptor. A janela mostra em direto o que
+a proteção vê e faria, cada pausa é confirmada pelo estado Em pausa do próprio robô, e uma pausa que a proteção reteve
+(dentro do raio de exclusão da estação, durante o acoplamento) ou não conseguiu confirmar é escrita no registo de
+eventos.
 
 Os limites podem ser definidos **por zona ou corredor** — rigorosos junto a uma estrada, folgados em campo aberto —
 com um **raio de tolerância à volta da estação** onde a verificação é ignorada (a posição costuma ser fraca
@@ -241,7 +248,8 @@ O **📋 Copiar** nesse registo é o que deve anexar a um relatório de erro.
 
 | Proteção | Sugerido |
 |---|---|
-| Limpar falhas e retomar automaticamente | **Ligado**, **Tentativas** à volta de 5; exclua qualquer falha que prefira ver primeiro |
+| Limpeza automática do encravamento do para-choques (E44) | **Ligado** — é quase sempre um falso alarme |
+| Reinícios de falha | Agora tudo reinicia por predefinição — desligue as falhas que prefere ver você mesmo, e mantenha as **Tentativas** globais modestas (um punhado, não dezenas) |
 | Resistência das lâminas | **Ligado** |
 | Proteção de precisão RTK | **Ligada**, folgada globalmente, rigorosa em zonas junto a estradas ou desníveis |
 | Proteção da ligação RTK | **Ligada** se alguma vez teve o robô a ficar offline a meio de um corte — depois isente os pontos mortos específicos que confirmou no mapa de calor da ligação |

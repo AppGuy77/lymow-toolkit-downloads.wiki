@@ -93,6 +93,27 @@ internettet og en maskine med knive.
 Der er ingen delt konto og ingen tredjepartstjeneste, der har dine Lymow-legitimationsoplysninger — 
 linket tunnelerer bare til *dit* Toolkit — men eksponeringen er reel, så sørg for, at adgangskoden tæller.
 
+### Hvad din firewall ser
+
+Adgang hjemmefra er **én udgående SSH-forbindelse** fra den computer, der kører Toolkittet, til
+**`relay.lymowtk.cc`, port 2222** — en omvendt tunnel, der holdes åben, mens kontakten er slået til. Intet
+lytter efter indgående forbindelser på din side, og ingen port åbnes på din router. Sikkerhedsprodukter
+som Firewalla kan vise den som en vedvarende SSH-klientforbindelse; det er Toolkittet.
+Det navn, en firewall skriver ved siden af den, er relæserverens egen adresse.
+
+Toolkittet **verificerer relæets identitet** ved hver forbindelse. Det fastlåser relæets SSH-værtsnøgle —
+udgivet af Toolkittets broker og også leveret inde i Toolkittet — og nægter at forbinde, hvis nøglen
+nogensinde afviger, så intet kan stille sig imellem dit Toolkit og relæet. Relæets fingeraftryk,
+hvis du selv vil tjekke det:
+
+```
+SHA256:PSTo1ssm3beH/0Q4asoFhqU9pafA2Na16D3YlzUsDTg  (ED25519)
+ssh-keyscan -p 2222 -t ed25519 relay.lymowtk.cc | ssh-keygen -lf -
+```
+
+En uoverensstemmelse vises som ❌ **Relæets identitet passer ikke — forbindelse afvist** ved siden af kontakten Adgang hjemmefra.
+Toolkittet tjekker den udgivne nøgle igen hvert minut og forbinder igen af sig selv, så snart de stemmer overens igen.
+
 ### Sådan slår du det fra
 
 Slå fjernlinket fra under **[Indstillinger](Settings-Tab-da)**. På Linux og macOS kan du også helt springe

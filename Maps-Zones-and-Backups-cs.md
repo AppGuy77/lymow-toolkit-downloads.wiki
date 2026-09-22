@@ -50,7 +50,7 @@ Na pozadí Toolkit seskupí zóny podle mapy a seřadí je: nájezd do nabíjec�
 společný všem mapám), přepnutí aktivní mapy, posekání dané skupiny a dál na další.
 
 > **Požadavek:** obě mapy musí používat **stejnou nabíjecí stanici**. Mohou používat **různé základnové stanice RTK**
-> *(v1.60)*: každá uložená mapa má zaznamenanou základnu, se kterou byla vytvořena, a když běh přepne na mapu
+> *(v2.7)*: každá uložená mapa má zaznamenanou základnu, se kterou byla vytvořena, a když běh přepne na mapu
 > vytvořenou s jinou základnou, Toolkit spáruje sekačku s touto základnou, počká, až to sekačka potvrdí,
 > a pak před sekáním počká na spojení RTK. Pokud sekačka spárování odmítne, běh se zastaví a
 > uvede důvod. Velký pozemek s několika základnami lze posekat v jednom běhu.
@@ -68,7 +68,6 @@ V **[Nastavení](Settings-Tab-cs)** → Mapy:
 | **Pojmenovat zálohu** | Dejte jí smysluplný název — „Jaro, před sloučením“ |
 | **Obnovit** | Nahraje uloženou mapu zpět do sekačky — a spáruje základnu RTK, se kterou byla vytvořena, pokud se liší od té právě spárované |
 | **Kopírovat mezi sekačkami** | Přenese mapu na druhou sekačku, která sdílí stejnou základnovou stanici RTK |
-| **Stáhnout všechny mapy do tohoto počítače** | Uloží vše do složky Stažené soubory vašeho prohlížeče jako `.zip` (jen prohlížeče na počítači) |
 
 Při obnově můžete také vybrat, který **průchod** záloha použije.
 
@@ -88,7 +87,7 @@ obnově nechte Toolkit mapu znovu načíst — uvidíte, jak se zóny překresl�
 sekání.
 
 Každá záloha v seznamu ukazuje **základnu RTK**, se kterou byla vytvořena, a zda je to základna, se kterou je
-sekačka právě spárována *(v1.60)*. Obnovení mapy vytvořené s jinou základnou tuto základnu spáruje
+sekačka právě spárována *(v2.7)*. Obnovení mapy vytvořené s jinou základnou tuto základnu spáruje
 automaticky, stejným příkazem, jaký posílá aplikace Lymow, když párujete základnu; Toolkit počká, až
 to sekačka potvrdí, a oznámí vám výsledek. Pokud sekačka odmítne, zůstane na své současné
 základně.

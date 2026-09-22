@@ -50,7 +50,7 @@ En coulisses, le Toolkit regroupe les zones par carte et les enchaîne : retour 
 commun à toutes les cartes), changement de carte active, tonte de ce groupe, puis passage au suivant.
 
 > **Condition :** les deux cartes doivent utiliser la **même station**. Elles peuvent utiliser **des bases RTK différentes**
-> *(v1.60)* : chaque carte enregistrée mémorise la base avec laquelle elle a été créée, et quand la tonte passe à une carte
+> *(v2.7)* : chaque carte enregistrée note la base avec laquelle elle a été créée, et quand la tonte passe à une carte
 > créée avec une autre base, le Toolkit lie la tondeuse à cette base, attend que la tondeuse la confirme,
 > puis attend la liaison RTK avant de tondre. Si la tondeuse refuse la liaison, la tonte s'arrête et
 > en indique la raison. Un grand terrain avec plusieurs bases peut être tondu en une seule tonte.
@@ -68,7 +68,6 @@ Dans **[Réglages](Settings-Tab-fr)** → Cartes :
 | **Nommer une sauvegarde** | Donnez-lui un nom parlant — « Printemps, avant fusion » |
 | **Restaurer** | Renvoie une carte enregistrée sur la tondeuse — et lie la base RTK avec laquelle elle a été créée, si elle diffère de celle liée actuellement |
 | **Copier d'une tondeuse à l'autre** | Transfère une carte vers une seconde tondeuse qui partage la même base RTK |
-| **Télécharger toutes les cartes sur ce PC** | Enregistre tout dans le dossier Téléchargements de votre navigateur sous forme de `.zip` (navigateurs de bureau uniquement) |
 
 Vous pouvez aussi choisir quel **passage** une sauvegarde utilise lors de la restauration.
 
@@ -88,9 +87,9 @@ faites. Après une restauration, laissez le Toolkit relire la carte — vous ver
 de démarrer une tonte.
 
 Chaque sauvegarde de la liste affiche la **base RTK** avec laquelle elle a été créée et si c'est la base à laquelle la
-tondeuse est liée actuellement *(v1.60)*. Restaurer une carte créée avec une autre base lie cette base
-automatiquement, avec la même commande que celle envoyée par l'application Lymow quand vous appairez une base ; le Toolkit attend que
-la tondeuse la confirme et vous indique le résultat. Si la tondeuse refuse, elle reste sur sa base
+tondeuse est liée actuellement *(v2.7)*. Restaurer une carte créée avec une autre base lie cette base
+automatiquement, avec la même commande que l'application Lymow envoie quand vous appairez une base ; le Toolkit attend que
+la tondeuse le confirme et vous indique le résultat. Si la tondeuse refuse, elle reste sur sa base
 actuelle.
 
 > ⚠️ **Copier une carte vers une autre tondeuse ne fonctionne que si les deux tondeuses utilisent la même base RTK**, car

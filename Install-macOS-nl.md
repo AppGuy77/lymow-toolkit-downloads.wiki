@@ -75,7 +75,7 @@ weer; afsluiten schakelt hem niet uit.
 ## Inloggen met Google of Apple
 
 Inloggen met e-mailadres en wachtwoord werkt gewoon. **"Inloggen met Google"** en **"Log in met Apple"** hebben een
-browser nodig om het antwoord van de login op te vangen, en `install.sh` regelt dat voor je:
+browser nodig om het antwoord van het inloggen op te vangen, en `install.sh` regelt dat voor je:
 
 - Het bouwt een kleine helper-app — **"Lymow Sign-In.app"**, tijdens de installatie direct op je Mac
   aangemaakt — die het antwoord opvangt. De eerste keer vraagt je browser toestemming om

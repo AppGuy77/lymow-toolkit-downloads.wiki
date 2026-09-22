@@ -19,13 +19,30 @@ Kompaktne riba ülaservas, mis kuvatakse ka täisekraankaamera ja kaardi peal:
 - **Oleku**sõna — Niidab, Pausil, Naaseb laadimisjaama, Laeb, Viga jne.
 - **Wi-Fi** ja **4G** ikoonid — millist ühendust niiduk tegelikult kasutab.
 
-Kaardi all olevad olekukaardid näitavad sama asja täies mahus. **Oleku** kaardil on
-ümmargune 💡 tulede nupp, sama mis kaameral (põleb = sees, tume = väljas, katkendjoonega = niiduk
-pole oma tule olekut veel teatanud); puuduta seda tule lülitamiseks ja vaata **[Kaugjuhtimise vahekaardilt](Remote-Tab-et)**,
-kuidas Toolkit seda niidukiga kinnitab. **WiFi / 4G** on üks kaart: kõigepealt WiFi rida,
-selle all 4G rida.
 - Praeguse niitmise **edenemine %**.
 - **📡 ühenduse kiirus** — reaalajas bitti sekundis RTK raadioühendusel.
+
+## Töölaud 🧰
+
+Paanid **kaardi kohal** näitavad sama asja täies mahus: **Aku**, **Olek**, **GPS / RTK**,
+**WiFi / 4G** (WiFi rida ees, 4G selle all), **Asukoht**, **Niitmise edenemine** ja **Viimane lõpetatud
+niitmine**. Töölaua pealkirja kõrval on kolm nuppu: ümmargune 💡 **tuli** — sama, mis kaameral (põleb = sees,
+tume = väljas, katkendjoonega = niiduk pole oma tule olekut veel teatanud); puuduta seda tule lülitamiseks ja vaata
+**[Kaugjuhtimise vahelehelt](Remote-Tab-et)**, kuidas Toolkit selle niidukiga kinnitab — 📷 **kaamera**, mis avab
+selle niiduki enda otsekaamera hüpikakna (ka Pargirežiimis: ainult see niiduk, mitte kunagi ruudustik), ja
+🎯 **tsentreeri**, mis viib kaardi selle niiduki juurde. Pargirežiimis on igal real oma kolm nuppu.
+
+- **▾ / ▸ avab või ahendab** töölaua. Avatuna näitab see kõiki paane; ahendatuna ainult neid paane, mille
+  alles jätsid, ühe kompaktse ribana koos arvuga — või ainult pealkirjarida, kui ühtegi alles pole jäetud.
+- **Puuduta paani, et see alles jätta.** Avatud vaates jätab puudutus paani ahendatud vaate jaoks alles ja annab
+  sellele rohelise raami; puuduta uuesti, et see maha võtta. Märkeruute pole. Alguses on alles jäetud Aku, Olek ja
+  GPS / RTK; võta need kõik maha ja midagi ei tule iseenesest tagasi.
+- **Mida kus meeles peetakse.** Avatud või suletud on vaatamise valik, seega hoitakse seda selles seadmes —
+  lauaarvutis avatud, telefonis ahendatud, kuni otsustad teisiti. Alles jäetud paanid salvestatakse selle niiduki
+  kohta serverisse, nii et iga brauser ja telefon näitab sama riba.
+- **Pargirežiimis** on töölaud puu: üks rida niiduki kohta, igaühel oma ▾ / ▸, raami värv, 💡 tuli ja paanid.
+  Töölaua nupp ahendab kogu puu üheks reaks (mitu niidukit); rea nupp ahendab selle niiduki tema alles jäetud
+  paanideni.
 
 Kui ühendus Lymow pilvega on kehv, ütleb päis seda ausalt — „ühendan uuesti…“ või „seda kontot kasutab teine rakendus“, kui midagi muud on hõivanud selle ainsa ühenduse, mida sinu konto lubab (vaata **[Tõrkeotsing](Troubleshooting-et)**).
 
@@ -34,10 +51,22 @@ Kui ühendus Lymow pilvega on kehv, ütleb päis seda ausalt — „ühendan uue
 Sinu päris RTK tsoonid, joonistatuna satelliidi- või tänavapildi peale.
 
 - **Satelliit** ja **Tänavakaart** lülituvad teineteisest sõltumatult. Lülita **mõlemad välja**, et taust täielikult peita ja näidata ainult sinu tsoone — täiesti võrguühenduseta ja aeglase ühenduse korral palju puhtam. Sama valik kehtib ka kaameravaadete minikaardile.
-- **🔓 Lukusta / joonda pilt** — satelliidifotod on tavaliselt paar sammu paigast ära. Ava lukk, **lohista fotot**, kuni see langeb kokku sinu päris tsoonidega, ja lukusta seejärel uuesti. **Sinu tsoonid ei liigu kunagi — liigub ainult taustapilt**, ja joondus jäetakse meelde. See kuulub **aia ja pildiallika** juurde, mitte niiduki või brauseri juurde: iga brauser, mille avad, ja iga sama aia niiduk näitab sama joondatud fotot. Fotot saab lohistada ka telefonis.
+- **🔓 Lukusta / joonda pilt** — satelliidifotod on tavaliselt mõne meetri võrra nihkes. Ava lukk,
+  **lohista fotot**, kuni see langeb kokku sinu tegelike tsoonidega, ja lukusta uuesti. **Sinu tsoonid
+  ei liigu kunagi — ainult taustapilt**. Joondus on **üks seadistus asukoha kohta**: kõik selle aia
+  niidukid, iga brauser, kaamera minikaardid ja telefonilink kasutavad sama (asukohata niiduk jagab
+  ühte joondust kogu konto peale).
 - Niiduk, laadimisjaam ja RTK tugijaam joonistatakse **päris tegelikus mõõdus** (niiduk on 22 tolli lai) ja püsivad suurendades õiges suuruses. Niiduk libiseb GPS-uuenduste vahel sujuvalt, mitte ei hüppa.
 - **📷 Kaamera ikoon** (üleval paremal) avab otsevaate kaarti sulgemata. Kaamera ei ole enam ainult vaatamiseks: **Jätka / Paus**, **Laadimisjaama** (mis tõrke korral muutub nupuks **⚠ Kustuta rike**) ja **Tühista töö** asuvad otse pildil, nii et saad tegutseda selle järgi, mida näed — kustutada rike, saata laadimisjaama, tühistada — kaamerat sulgemata. Bänner annab teada, kui niiduk on tõrke tõttu peatunud. Lüliti **Hoia kaamera sees** (hüpikaknas ja selle täisekraanil) hoiab otsevaate töös, kui klõpsad teise aknasse või minimeerid, selle asemel et andmete säästmiseks peatuda — see mõjutab ainult seda kaamerat, mitte kunagi kaugjuhtimist, ja 4G puhul jätkab see mobiilse andmeside kasutamist, kui aken on peidetud.
-- **🎯 Tsentreeri niidukile** (kohe kaameraikooni all) viib kaardi niiduki juurde ja suurendab sellele — juhuks, kui oled kogu krunti vaadates kõrvale kerinud, või oled tsooni sisse suurendanud ega leia masinat üles. See ainult liigutab kaarti: niidukit ei puudutata ning sinu kihid ja pildi joondus jäävad nii, nagu olid. See ainult suurendab **sisse**, seega juba lähedal olles vajutamine tsentreerib uuesti, tirimata sind tagasi välja, ega jää pärast järgnema.
+- **🎯 Tsentreeri niidukile** (kohe kaameraikooni all) viib kaardi niiduki juurde ja suurendab sellele — juhuks, kui oled kogu krunti vaadates kõrvale kerinud, või oled tsooni sisse suurendanud ega leia masinat üles. Pargirežiimis, kui ühel kaardil on mitu niidukit, avab see valiku, et saaksid valida, millisele niidukile tsentreerida; niiduk, mis pole veel reaalajas asukohta teatanud, kuvatakse, kuid on tuhmistatud. See ainult liigutab kaarti: niidukit ei puudutata ning sinu kihid ja pildi joondus jäävad nii, nagu olid. See ainult suurendab **sisse**, seega juba lähedal olles vajutamine tsentreerib uuesti, tirimata sind tagasi välja, ega jää pärast järgnema.
+
+### Kaardi seaded voltuvad kokku
+
+Kõik kaardi juhtelemendid asuvad ühes konteineris **Kaardi seaded** kaardi kohal — taust ja pildid (Satelliit,
+Tänavakaart, teenusepakkuja, pildi lukk, lisakaardid, uuesti laadimine) ning ülekatted (Niidetud, Täpsuse
+soojuskaart, Ühenduse soojuskaart, Värskus, Märgistus vea korral). See voltub pealkirjareani nime kõrval oleva ▸
+abil. Kokkuvoltimine peidab juhtelemendid, mitte joonistuse: sisselülitatud ülekate jääb kaardile. Oma oleku jätab
+see selles seadmes meelde; alguses lauaarvutis avatud, telefonis suletud.
 
 ### Kaardikihid
 
@@ -45,7 +74,7 @@ Sinu päris RTK tsoonid, joonistatuna satelliidi- või tänavapildi peale.
 
 Ülaservas olev rippmenüü valib, millist niidukit Toolkit juhib — iga vaheleht järgib seda. Nime järel olev sõna näitab selle niiduki kättesaadavust. Alates **v1.48.2** kontrollitakse seda Toolkiti kasutamise ajal uuesti ja ühenduse ajal tuleb see andmetest, mis sellelt niidukilt tegelikult saabuvad; varem loeti see korra käivitusel ega enam kunagi, nii et niiduk, kes oli sel hetkel magamas, võis lugeda **(võrguühenduseta)** nii kaua, kui Toolkit töötas, kuigi tema reaalajas andmed olid ekraanil. Kui olekut ei saa kinnitada, näidatakse nime üksinda, mitte sõna, mille taha ei saa seista.
 
-Üks rida lüliteid, otse kaardi juhtnuppude all, määrab, mis peale joonistatakse. Iga lüliti jätab meelde, kas jätsid selle sisse.
+Lülitite rida juhib seda, mis peale joonistatakse. Iga lüliti mäletab, kas jätsid selle sisse.
 
 | Kiht | Mida see näitab |
 |---|---|
@@ -53,25 +82,11 @@ Sinu päris RTK tsoonid, joonistatuna satelliidi- või tänavapildi peale.
 | **🛰 Täpsuse soojuskaart** | Kui hea on GPS/RTK fikseering üle kogu su krundi |
 | **📡 Ühenduse soojuskaart** | Kui terve on RTK tugijaama ↔ niiduki raadioühendus igas kohas |
 | **🌱 Värskus** | Iga tsoon värvitud selle järgi, kui kaua on möödas viimasest täielikust niitmisest |
-| **📍 Märgi viga** | Märgis igal pool, kus niiduk sattus sinu valitud vea- või hoiatuskoodi otsa *(v1.58)* |
+| **📍 Märgistus vea korral** | Asetab markeri kohta, kus niiduk sattus teie valitud veakoodile — kogu pargi ulatuses |
 
 **Täpsuse soojuskaardil** ja **Ühenduse soojuskaardil** on oma lehekülg:
 **[RTK ja ühenduse soojuskaardid](RTK-and-Link-Heat-Maps-et)**. **Värskust** käsitleb
 **[Kalender ja ajakava](Calendar-and-Scheduling-et)**.
-
-### Märgi viga — märgi rikked kaardil *(v1.58)*
-
-Kui niiduk peatub rikke tõttu, võib kõige raskem olla leida, **kus** see juhtus. **Märgi viga** lahendab selle: paneb kaardile märgise täpselt sinna, kus niiduk teatas probleemist.
-
-Lülita see sisse lülitiga **📍 Märgi viga** ja ava seejärel selle **⚙️**, et see seadistada:
-
-- Vali märgistele **värv**, samamoodi nagu valid teised kaardi värvid.
-- Lisa **vea- või hoiatuskoodid**, mida soovid näha, rippmenüüst, kus on koodid, mida niiduk tegelikult teatab — näiteks *E44 — Kaitseraud kinni*. Vajuta **＋**, et lisada veel üks, **✕**, et üks eemaldada. Loend on sorteeritud: enne veakoodid (**E**), siis hoiatuskoodid (**W**), kumbki numbrilises järjekorras, et koodi oleks lihtne leida.
-- Vajuta **Salvesta**.
-
-Seejärel paneb iga selliste koodide teade sinna kohta kaardil värvilise märgise, alati teiste kihtide peal. **Puuduta märgist**, et näha koodi, kellaaega ja täpset asukohta.
-
-Kui niidukil pole sel hetkel reaalajas satelliidipositsiooni — sageli just seiskumise hetkel — kasutab märgis oma **viimast teadaolevat asukohta** ja märgitakse **ligikaudseks**. Iga märgitud rike kirjutatakse ka **sündmuste logisse** (jaotises *Täpsemad andmed*) koos laius- ja pikkuskraadiga, et leiaksid muru probleemsed kohad. Kuvatakse ainult rikked, mis tekivad **pärast** sisselülitamist.
 
 ### Kiht „Niidetud“ lähemalt
 
@@ -90,6 +105,17 @@ See on see, mis näitab sulle **vahelejäänud ribasid ja kattumist**.
 - Hoitakse **iga niiduki kohta** ja jääb püsima üle kaardi liigutamise, suurendamise, taasühendamiste, rakenduse taaskäivituste ja niidukite vahetamise.
 
 **Ametlikust Lymow rakendusest alustatud niitmised.** Kui niitmine alustatakse ametlikust rakendusest — või selle sees seatud ajakavast — ei ütle niiduk Toolkitile kunagi, milliseid tsoone see niitmine katab; ta teatab tsoonidest ainult siis, kui need lõpetab. Toolkitist alustatud niitmisi see ei mõjuta. Praktikas: kui rakendusest alustatud niitmine tühistatakse poole peal, ei oska Toolkit öelda, millisesse tsooni see osaline värv kuulub, seega tühjendatakse see järgmise niitmise alguses, mitte ei säilitata. Lõpetatud tsoonid salvestatakse mõlemal juhul õigesti.
+
+### Märgistus vea korral üksikasjalikult 🧰
+
+Lüliti **📍 Märgistus vea korral** asetab värvilise, puudutatava **markeri kaardile täpselt sinna, kus niiduk sattus veale** — nii saate minna otse murul asuvasse probleemkohta, selle asemel et arvata, kus viga tekkis.
+
+- Avage selle **⚙️** ja valige **vea- või hoiatuskoodid**, mis teid huvitavad (näiteks *E44 — Põrkeraud kinni*). Loend on sama veakataloog, mida niiduk teatab, seega ei kaldu see kunagi kõrvale. Vajutage koodi lisamiseks **＋**, eemaldamiseks **✕** ja seejärel **Salvesta**.
+- Koodid ja markeri värv on **globaalsed — need kehtivad iga niiduki kohta**. See on Pargirežiim: iga niiduki vead ilmuvad **reaalajas** ühele jagatud kaardile ja iga marker on **märgistatud niidukiga**, mis selle esile kutsus (viige kursor markeri kohale või puudutage seda, et näha, milline), nii et kattuvad markerid ei ole kunagi mitmetähenduslikud.
+- Märgistatakse ainult vead, mis tekivad **pärast kihi sisselülitamist** — vanemaid vigu tagantjärele ei kanta. Selle väljalülitamine ja uuesti sisselülitamine alustab loendust otsast.
+- Kui niidukil **puudub vea tekkimise hetkel aktiivne satelliitfikseering** — ootel, dokis või just siis, kui see peatus —, kasutab marker selle niiduki **viimast teadaolevat asukohta** ja on märgitud **ligikaudseks** (katkendjoonega ääris ja `~` sildil). See ei mõtle asukohta kunagi välja.
+- Iga märgistatud viga kirjutatakse ka **Sündmuste logisse** koos laius- ja pikkuskraadiga, nii et markerid **ilmuvad pärast uuesti laadimist taas**.
+- Üks **markeri värv** kõigi vigade jaoks, seatud ⚙️-menüüs nagu teised kaardivärvid, ja salvestatud eri brauserites. Puudutage markerit, et näha niidukit, koodi, kellaaega ja täpset asukohta.
 
 ### Kaart jätab meelde, kuhu selle jätsid *(v1.47)*
 
@@ -122,9 +148,22 @@ Lõpetamata niitmine näitab end ka kui **Niitmine ootel** koos sellega, kui kau
 
 Iga oluline toiming (Alusta, Tühista, Laadimisjaama) küsib enne kiiret kinnitust ja kinnitused ilmuvad **ekraani keskele**, nii et need ei saa millegi taha peituda.
 
+## Niiduki seaded — kaardi kõrval ✂️
+
+Neli seadet, millega iga niitmine tehakse, asuvad laial ekraanil omaette veerus **kaardist paremal** (telefonis
+selle all): **Lõikekõrgus**, **Terade kiirus** (Eco / Standard / Power / Turbo nelja nupuna), **Niitmiskiirus**
+ja **Radade vahe**. Vali kaardil tsoon(id) ja **Rakenda** salvestab need ainult nende tsoonide jaoks; kui midagi
+valitud pole, saab neist iga tsooni globaalne seade. Rakenda loeb väärtused enne kinnitamist niidukist tagasi.
+
 ## Niitmise seaded ✂️
 
-Kaardil olev nupp **Niitmise seaded** avab kõik, mis puudutab seda, *kuidas* ta niidab — kõrgus, kiirus, vahe, terade kiirus, muster, nurk, niitmise järjekord, servaringid, takistuste käitumine — koos niitmisribade elava eelvaatega, kui liugureid lohistad. Üks nupp **Salvesta kõik seaded** hoiab kõik alles ja niiduk kasutab neid alates järgmisest niitmisest.
+Kast **Lõikamine ja ajastamine** — laial ekraanil kaardi all, telefonis pärast Niiduki seadeid — sisaldab nuppu
+**Lõikeparameetrid**, **Ajasta niitmine**, **Mitmekordne niitmine (järelejõudmine)** ja **Reguleeri niitmisnurga
+nihet**. Lõikeparameetrid avab kõik muu selle kohta, *kuidas* ta niidab, neljas rühmas, mis voltuvad lahti või
+kokku nime kõrval oleva ▸ abil — **Lõikemuster** (muster, nurk, niitmise järjekord, ribade elav eelvaade),
+**Takistused**, **Perimeeter** (servaringid ja suund) ja **Koridori seaded**. Iga rühm jätab selles seadmes
+meelde, kas jätsid ta lahti. Üks nupp **Salvesta kõik seaded** salvestab kõik korraga ja niiduk kasutab neid
+alates sinu järgmisest niitmisest.
 
 On üks reegel, mis otsustab, kas seade salvestub kindlatesse tsoonidesse või kõigisse, ja seda tasub mõista, enne kui midagi muudad:
 

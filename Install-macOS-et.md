@@ -72,8 +72,8 @@ uuesti; väljalülitamine ei keela seda.
 
 ## Google'i või Apple'iga sisselogimine
 
-E-posti ja parooliga sisselogimine lihtsalt töötab. **"Logi sisse Google'iga"** ja **"Logi sisse Apple'iga"** vajavad brauserit, mis püüab
-kinni sisselogimise vastuse, ja `install.sh` seadistab selle sinu eest:
+E-posti ja parooliga sisselogimine lihtsalt töötab. **"Logi sisse Google'iga"** ja **"Logi sisse Apple'iga"** vajavad brauserit, mis
+püüab kinni sisselogimise vastuse, ja `install.sh` seadistab selle sinu eest:
 
 - See ehitab väikese abirakenduse — **"Lymow Sign-In.app"**, mis luuakse paigalduse ajal otse sinu
   Macis — mis püüab vastuse kinni. Esimesel korral küsib brauser luba avada

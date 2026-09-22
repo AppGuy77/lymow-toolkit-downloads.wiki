@@ -101,10 +101,6 @@ Sidhuvudet skiljer också på **”återansluter…”** och en frisk inaktiv an
 
 ---
 
-## 🔴 Rubriken säger "ingen klippare vald", "kunde inte ansluta" eller "kunde inte återansluta efter omstarten"
-
-Rubriken anger det verkliga tillståndet i stället för det enda ordet "offline". **"ingen klippare vald — välj en ovan"** betyder att inget är valt på det här Toolkitet ännu: välj en klippare i listan. **"ansluter…"** betyder att ditt val håller på att anslutas. **"kunde inte ansluta: …"** och **"kunde inte återansluta efter omstarten: …"** bär orsaken som Toolkitet fick från molnet — en utgången inloggning, inget internet eller en annan app som håller kontots anslutning — och samma orsak finns i Toolkitets logg. En webbläsare som aldrig öppnats på ditt Toolkit (en telefon, fjärrlänken, en andra dator) öppnar på samma klippare som alla andra webbläsare, så du ska inte behöva välja en där.
-
 ## 🎯 En zon klipps med fel mönster eller inställningar
 
 Före v1.50.3 kunde starten av en klippning i tysthet radera en del av en zons lagrade inställningar på klipparen (klipparen byter ut en zons inställningar i sin helhet, och Toolkit skrev bara en delmängd) — en zon med anpassad vinkel klippte då det globala mönstret i stället. v1.50.3 rättar skrivningarna, men en zon som redan raderats förblir raderad tills den skrivs igen: **öppna den zonens inställningar och tryck på Spara en gång**. Händelseloggen visar sedan ”Zoninställningar skickade” och ”Zoninställningar bekräftade på klipparen” med allt som zonen faktiskt kommer att använda.
@@ -129,15 +125,15 @@ Före v1.50.3 kunde starten av en klippning i tysthet radera en del av en zons l
 
    Inget är fel på din klippare eller Toolkit när det här händer: **4G fortsätter fungera** eftersom det går ut via molnet i stället för över ditt eget nätverk.
 
-2c. **En SVAG Wi-Fi-signal är ett annat problem.** Om Toolkit säger *”Wi-Fi-signalen är för svag för
-   video”* med ett värde 5 dBm eller mer under din Wi-Fi-nivå (**Inställningar → Kamera**; -75 dBm
-   vid standarden -70) hjälper ingen routerinställning — klipparens eget Wi-Fi är för svagt för att
-   bära en videoström från där den står. Flytta klipparen närmare, sätt upp en accesspunkt/förlängare
-   nära gräsmattan, använd 4G för kameran — eller sänk nivån, om bilden faktiskt fungerar vid den
-   signalen på din tomt. (Telemetri och kommandon är små och överlever en svag länk långt efter att
-   videon slutat.)
-3. **Tvinga det.** Kontrollen **Kameralänk** (Auto / Wi-Fi / 4G) låter dig välja. Om din klippare bara någonsin kör på mobildata, sätt **4G**.
-3b. **”Via Toolkit” är reläet** (v1.56.2). Borta hemifrån, genom Home Assistant eller Nabu Casa, eller
+2c. **En SVAG Wi-Fi-signal är ett annat problem.** Om Toolkit säger *”WiFi-signalen är för svag för video”* med ett värde på eller under **-75 dBm** hjälper ingen routerinställning — klipparens eget Wi-Fi är för svagt för att bära en videoström från där den står. Flytta klipparen närmare, sätt upp en accesspunkt/förlängare nära gräsmattan, eller använd 4G för kameran. (Telemetri och kommandon är små och överlever en svag länk långt efter att videon slutat.)
+3. **Tvinga det.** Kontrollen **Kameralänk** (Auto / Wi-Fi / 4G) låter dig välja. Om din
+   klippare bara någonsin kör på mobildata, sätt **4G**. Valet gäller per klippare och delas av
+   fliken Fjärrstyrning, Översiktskameran och rutnätet, på varje enhet du loggar in från.
+3b. **En nekad bild säger varför.** När Toolkit inte visar en WiFi-bild anger statusen orsaken —
+   till exempel att klipparen ännu inte rapporterat sin egen adress och att molnposten för den
+   är en annan klippares — och den försöker igen av sig själv så snart klipparen svarar.
+   Det allmänna rådet ”samma nätverk / multicast” visas bara när ingenting alls svarade.
+3c. **”Via Toolkit” är reläet** (v2.1.8). Borta hemifrån, genom Home Assistant eller Nabu Casa, eller
    när den direkta länken inte kom till stånd, hämtar Toolkit kameran över ditt hemnätverk och reläar
    den till dig. Om statusen säger *”WiFi via Toolkit nekades: …”* är orden efter den Toolkits egen
    förklaring — till exempel att datadisken är full (Toolkit anger sitt lediga utrymme). En iPhone som
@@ -146,13 +142,7 @@ Före v1.50.3 kunde starten av en klippning i tysthet radera en del av en zons l
    reläet över WebRTC via Toolkit-datorns port 8788; *”kunde inte nå Toolkit-datorns videoport”* betyder
    att porten är blockerad i brandväggen på Toolkit-datorn (Windows-installationsprogrammet öppnar den;
    Docker Desktop behöver `8788`-mappningarna från compose-filen).
-4. **Den återansluter av sig själv.** *(v1.55)* En tappad eller frusen bild försöks igen var 5:e
-   sekund i alla länklägen — enbart Wi-Fi väntar tills klipparens Wi-Fi-signal når din Wi-Fi-nivå,
-   enbart 4G försöker igen i tid (eller bara över en 4G-nivå du satt) — och statusraden visar den
-   aktuella mätningen och nivån den väntar på. *(v1.56)* De nivåerna, och regeln Auto använder för att
-   lämna Wi-Fi (tappade bilder eller en Wi-Fi-signalnivå), sätter du själv under **Inställningar →
-   Kamera**, per klippare. En klippare som jobbar vid -85 dBm i bortersta hörnet behöver bara en
-   lägre nivå.
+4. **Den försöker igen en gång av sig själv** på 4G, och säger sedan rakt ut att den inte kunde starta i stället för att snurra för evigt. En ström som bryts mitt i säger **”anslutningen bröts”**.
 5. **På macOS eller Linux, före v1.44.0, fungerade Wi-Fi-kameran aldrig över huvud taget.** En komponent den behöver (ffmpeg) var inte installerad, så den föll i tysthet tillbaka på **4G — mobildata**, vid varje session. En uppdatering löser det — och från v1.50.2 används ffmpeg inte alls: Wi-Fi-kameran körs på en mycket mindre hjälpare (go2rtc) som installationsprogrammet sätter upp åt dig, och säger till om det inte går.
 6. **På macOS, installera med `sudo`.** Utan det körs Toolkit som en vanlig bakgrundsapp, och macOS hindrar sådana från att nå enheter på ditt eget nätverk — kameran misslyckas med **”No route to host”** trots att klipparen är nåbar. Se **[Installera på macOS](Install-macOS-sv)**.
 
@@ -178,9 +168,17 @@ Två andra saker värda att kontrollera: du måste vara **inloggad på ditt Lymo
 
 Markeringen bredvid brytaren **Bortaåtkomst** växlar med några sekunders mellanrum mellan ⌛ Startar och ❌ Tjänsten körs inte — och ändå öppnas mower-xxxx-adressen fortfarande på din telefon.
 
-Före **v1.59.1** sparade reläet bara en nyckel per Lymow-konto. Med två Toolkit inloggade på samma konto — ett Home Assistant-tillägg och en pc, eller en ny pc medan den gamla fortfarande kör — kastade varje av dem det andra av reläet ungefär var 30:e sekund, och din adress fortsatte fungera från det som höll den i det ögonblicket. Det blinkande Toolkit var det som nekades.
+Före **v2.7.0** behöll reläet bara en nyckel per Lymow-konto. Med två Toolkit inloggade på samma
+konto — ett Home Assistant-tillägg och en pc, eller en ny pc medan den gamla fortfarande kör — kastade de
+av varandra från reläet ungefär var 30:e sekund, och din adress fortsatte fungera från det som höll den just
+då. Det Toolkit som fladdrade var det som blev avvisat.
 
-**Uppdatera till v1.59.1 eller nyare.** Båda Toolkit förblir nu registrerade, och markeringen säger vad som faktiskt händer: **Nyckeln avvisad av reläet — registrerar om** läker sig självt inom ungefär 30 sekunder; **Adressen används av ett annat Toolkit på det här kontot** betyder att det andra Toolkit håller din adress (bara ett kan åt gången, och det här kontrollerar igen var 30:e sekund); **Reläet kan inte nås** betyder att den här datorn inte når reläservern just nu. Om du bara tänkte köra ett Toolkit, logga ut från — eller avinstallera — det du inte längre använder. Alla detaljer i **[Fjärråtkomst och telefon](Remote-Access-and-Phone-sv)**.
+**Uppdatera till v2.7.0 eller nyare.** Båda Toolkit förblir nu registrerade, och markeringen säger vad som faktiskt
+händer: **Nyckeln avvisad av reläet — registrerar om** läker sig självt inom ungefär 30 sekunder; **Adressen används
+av ett annat Toolkit på det här kontot** betyder att det andra Toolkitet håller din adress (bara ett kan åt
+gången, och det här kontrollerar igen var 30:e sekund); **Reläet kan inte nås** betyder att den här datorn inte når
+reläservern just nu. Om du bara tänkte köra ett Toolkit loggar du ut från — eller avinstallerar — det du inte
+längre använder. Alla detaljer i **[Fjärråtkomst och din telefon](Remote-Access-and-Phone-sv)**.
 
 ---
 
@@ -229,15 +227,19 @@ I sannolikhetsordning:
 
 **Den vägrar lämna laddstationen.** Om laddstationen står i ett garage, en lada eller tätt intill huset är både fixen och radiolänken dåliga precis där. Höj **Hoppa över nära laddstationen** — båda vakterna har en, upp till 100 m.
 
-**Den pausade några sekunder efter att ha lämnat laddstationen med ”Enkelpunkt” på skärmen, och den officiella appen sa Fast.** Före v1.56.3 bedömde precisionsskyddet bara robotens positioneringsflagga, och den flaggan visar Enkelpunkt i 5 till 30 sekunder efter varje avfärd medan RTK-mottagaren stannar på Fast med centimeterprecision. Från v1.56.3 kommer utslaget från båda avläsningarna, så uppdatera. Händer det fortfarande, öppna RTK-loggarna: en rad med **Fixkval.** 1 och **RTK** 2 är den svackan, som mottagaren gick i god för; en rad med **Fix** 0 eller 1 och **RTK** 0 är en verklig förlust av fixen på den platsen.
+**Den pausade några sekunder efter att ha lämnat laddstationen med ”Endast GPS” på skärmen, och den officiella appen sa Fast.** Före v2.2.2 bedömde precisionsskyddet bara robotens positioneringsflagga, och den flaggan visar Endast GPS i 5 till 30 sekunder efter varje avfärd medan RTK-mottagaren stannar på Fast med centimeterprecision. Från v2.2.2 kommer utslaget från båda avläsningarna, så uppdatera. Händer det fortfarande, öppna RTK-loggarna: en rad med **Fixkval.** 1 och **RTK** 2 är den svackan, som mottagaren gick i god för; en rad med **Fix** 0 eller 1 och **RTK** 0 är en verklig förlust av fixen på den platsen.
 
 **Jag satte en lös gräns och den pausar ändå.** På versioner före v1.39 fick en mycket dålig avläsning Toolkit att väga in större delen av tomten på en gång och tillämpa den strängaste gräns den hittade någonstans, så en lös gräns satt för just det stället kunde aldrig få effekt. Uppdatera. Kontrollera också att inget som *överlappar* det stället har en strängare inställning — strängast vinner alltid.
 
 **Den pausar aldrig.** Bekräfta att vaktens huvudomkopplare är på i ⚙️-fönstret, och att Toolkit faktiskt är igång — vakterna fungerar bara medan det är det.
 
+**Slumpmässiga pauser, båda RTK-vakterna av, inget från den officiella appen, Återuppta fungerar alltid.** Det var motståndsregeln. Klipparen rapporterar ”fast – tar sig loss” varje gång den backar och svänger för att komma förbi något, och alla versioner före v2.2.3 pausade den i samma ögonblick som det tillståndet dök upp — och avbröt därmed en manöver som klipparen hade klarat själv — och med automatisk återupptagning av stod den sedan pausad utan felkod (alltså utan app-avisering). Platser med dålig RTK gör det värre: där viker klipparen av och slirar mer. Sedan v2.2.3 ger regeln först klipparen **30 sekunder** att ta sig loss själv, som den officiella appen gör. Uppdatera och öppna sedan händelseloggen: varje rad **Klippning pausad** säger nu **vem som pausade** — Toolkit (och vilken regel, vakt eller knapp), eller ”inte beordrat av Toolkit”, vilket betyder att klipparen pausade själv eller att en annan app gjorde det. Den raden är det första att läsa vid varje oväntad paus.
+
 ## 🎮 Fjärrstyrningen avslutade min klippning
 
 Åtgärdat i v1.41. Att lämna manuell styrning brukade avbryta klippningen och kasta bort dess förlopp. Nu **pausar** den klippningen i stället, så du trycker på **Återuppta** och den fortsätter.
+
+Sedan v2.2.3 sker den pausen bara när klipparen verkligen var fjärrstyrd. Home Assistants åtgärder stopp, docka och avbryt tar också klipparen ur fjärrstyrningsläget för säkerhets skull, och före v2.2.3 pausade det steget en klippare som helt enkelt klippte. Händelseloggen säger antingen **Lämnade fjärrstyrning — klippning pausad** eller **Lämnade fjärrstyrning — klippningen pausades inte**.
 
 ## 🔒 ”Uppdateringskontrollen misslyckades — certificate verify failed”
 
@@ -263,8 +265,6 @@ Om filen inte kan läsas säger Toolkit det i stället för att tyst ignorera de
 - Varje kartskrivning **läses tillbaka och bekräftas**. Om den inte tillämpades talar Toolkit om det i stället för att påstå att det lyckades.
 
 ---
-
-Allt du ställer in sparas i själva Toolkitet, så det följer dig till varje webbläsare och telefon: kartans utseende (satellit, gatukarta, bildkälla), överläggen, fjärrkontrollens körhastighet, joystickstorlek och ihågkomna klipphöjd, kamerans keep-alive och fästa reglage, kalendervyn, den öppna Inställningar-sektionen, klippordningen och multi-pass-passen. En webbläsare som ställde in kartans utseende före v1.54.2 lämnar över de valen till Toolkitet nästa gång den öppnas.
 
 ## 🪟 Windows Defender flaggade installationsprogrammet
 

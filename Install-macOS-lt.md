@@ -74,8 +74,8 @@ iš naujo; išjungimas jo neišjungia visam laikui.
 
 ## Prisijungimas su „Google“ arba Apple
 
-Prisijungimas el. paštu ir slaptažodžiu tiesiog veikia. **„Prisijungti su Google“** ir **„Prisijungti su Apple“** reikia naršyklės, kuri priimtų
-prisijungimo atsakymą, ir `install.sh` tai sutvarko už jus:
+Prisijungimas el. paštu ir slaptažodžiu tiesiog veikia. Parinktims **„Prisijungti su „Google““** ir **„Prisijungti su Apple“** reikia
+naršyklės, kuri priimtų prisijungimo atsakymą, ir `install.sh` tai sutvarko už jus:
 
 - Ji sukuria nedidelę pagalbinę programą — **„Lymow Sign-In.app“**, sukuriamą tiesiog jūsų „Mac“ diegimo
   metu — kuri priima atsakymą. Pirmą kartą naršyklė paprašo leidimo atidaryti

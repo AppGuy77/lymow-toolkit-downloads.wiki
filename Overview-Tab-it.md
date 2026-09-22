@@ -19,13 +19,30 @@ Una barra compatta in alto, che compare anche sopra la telecamera a schermo inte
 - Parola di **stato** — In taglio, In pausa, Rientro alla base, In carica, Errore e così via.
 - Icone **Wi-Fi** e **4G** — quale collegamento sta usando davvero il robot.
 
-Le schede di stato sotto la mappa mostrano le stesse cose per esteso. La scheda **Stato** contiene il
-pulsante rotondo 💡 della luce, lo stesso della telecamera (acceso = luce accesa, scuro = spenta, tratteggiato = il robot
-non ha ancora riferito lo stato della luce); toccalo per cambiare la luce, e vedi la **[scheda Controllo remoto](Remote-Tab-it)**
-per come il Toolkit la conferma con il robot. **WiFi / 4G** è una sola scheda: prima la riga WiFi,
-sotto quella 4G.
 - **% di avanzamento** del taglio in corso.
 - **📡 velocità del collegamento** — bit al secondo in tempo reale sul collegamento radio RTK.
+
+## Dashboard 🧰
+
+I riquadri **sopra la mappa** mostrano le stesse cose per esteso: **Batteria**, **Stato**, **GPS / RTK**,
+**WiFi / 4G** (prima la riga WiFi, sotto quella 4G), **Posizione**, **Avanzamento del taglio** e **Ultimo taglio
+completato**. Accanto al titolo Dashboard ci sono tre pulsanti: la 💡 **luce** rotonda — la stessa della
+telecamera (accesa = luce accesa, scura = spenta, tratteggiata = il robot non ha ancora riferito lo stato della luce); toccala per cambiare
+la luce, e vedi la **[scheda Controllo remoto](Remote-Tab-it)** per come il Toolkit la conferma con il robot — la
+📷 **telecamera**, che apre la finestra della telecamera dal vivo di questo robot (anche in modalità flotta: solo questo robot, mai
+la griglia), e 🎯 **centra**, che porta la mappa su questo robot. In modalità flotta ogni riga ha i suoi tre.
+
+- **▾ / ▸ espande o riduce** la dashboard. Espansa mostra ogni riquadro; ridotta mostra solo i
+  riquadri che hai tenuto, in un'unica striscia compatta con un conteggio — o solo la riga del titolo se non ne tieni nessuno.
+- **Tocca un riquadro per tenerlo.** Con la dashboard espansa, un tocco tiene un riquadro per la vista ridotta e gli dà un
+  bordo verde; tocca di nuovo per toglierlo. Niente caselle. Batteria, Stato e GPS / RTK sono tenuti
+  all'inizio; toglili tutti e nessuno torna da solo.
+- **Cosa viene ricordato e dove.** Aperta o chiusa è una scelta di visualizzazione, quindi viene ricordata su questo dispositivo —
+  aperta su un computer, ridotta su un telefono finché non decidi altrimenti. I riquadri tenuti vengono salvati per
+  quel robot sul server, così ogni browser e ogni telefono mostra la stessa striscia.
+- **In modalità flotta** la dashboard è un albero: una riga per robot, ciascuna con i propri ▾ / ▸, colore del
+  bordo, 💡 luce e riquadri. Il pulsante Dashboard riduce tutto l'albero a una sola riga (quanti
+  robot); il pulsante di una riga riduce quel robot ai suoi riquadri tenuti.
 
 Se la connessione al cloud Lymow non è in salute, l'intestazione lo dice con onestà —
 «riconnessione in corso…», oppure «un'altra app sta usando questo account» quando qualcos'altro si è preso
@@ -40,16 +57,26 @@ Le tue zone RTK reali, disegnate sopra le immagini satellitari o la mappa strada
   connessione lenta. La stessa scelta vale per la mini-mappa nelle viste della telecamera.
 - **🔓 Blocca / allinea immagini** — le foto satellitari sono di solito spostate di qualche metro. Sblocca,
   **trascina la foto** finché non coincide con le tue zone reali, poi bloccala di nuovo. **Le tue zone
-  non si spostano mai — si muove solo l'immagine di sfondo**, e l'allineamento viene ricordato. Appartiene al **giardino e alla fonte di immagini**, non a un robot o a un browser: ogni browser che apri, e ogni robot nello stesso giardino, mostra la stessa foto allineata. La foto si può trascinare anche sul telefono.
+  non si spostano mai — solo l'immagine di sfondo**. L'allineamento è **un'unica impostazione per posizione**:
+  tutti i robot di quel giardino, ogni browser, le mini-mappe delle telecamere e il link per il telefono usano lo stesso
+  (un robot senza posizione assegnata condivide un allineamento per l'intero account).
 - Il robot, la base e la stazione base RTK sono disegnati **in dimensione reale** (il robot è largo
   56 cm) e restano correttamente proporzionati mentre ingrandisci. Il robot scivola in modo fluido tra un
   aggiornamento GPS e l'altro invece di saltare.
 - **📷 Icona telecamera** (in alto a destra) apre la vista dal vivo senza uscire dalla mappa. La telecamera non è più solo di visualizzazione: **Riprendi / Pausa**, **Alla base** (che diventa **⚠ Cancella errore** in caso di errore) e **Annulla attività** si trovano proprio sull'immagine, così puoi agire su ciò che vedi — cancellare un errore, mandare alla base, annullare — senza chiudere la telecamera. Un banner ti avvisa se il robot si è fermato per un errore. Un interruttore **Tieni la telecamera accesa** (nella finestra pop-up e nella sua schermata a schermo intero) mantiene attiva la vista dal vivo quando fai clic su un'altra finestra o la riduci a icona, invece di fermarsi per risparmiare dati — riguarda solo questa telecamera, mai il controllo remoto, e con il 4G continua a usare dati cellulari mentre la finestra è nascosta.
 - **🎯 Centra sul robot** (subito sotto l'icona della telecamera) porta la mappa sul robot e ingrandisce
   su di lui — per quando ti sei spostato a guardare tutta la proprietà, o sei dentro una zona
-  e non trovi la macchina. Muove solo la mappa: il robot non viene toccato, e i tuoi overlay e
+  e non trovi la macchina. In modalità flotta, con più robot sulla stessa mappa, apre un elenco per farti scegliere su quale robot centrare; un robot che non ha ancora comunicato una posizione in tempo reale viene mostrato ma in grigio. Muove solo la mappa: il robot non viene toccato, e i tuoi overlay e
   l'allineamento delle immagini restano com'erano. Ingrandisce **soltanto**, quindi toccarlo quando sei già
   vicino ricentra senza riportarti indietro, e dopo non continua a seguirlo.
+
+### Le impostazioni della mappa si ripiegano
+
+Ogni comando della mappa sta in un unico riquadro **Impostazioni della mappa** sopra la mappa — lo sfondo e le
+immagini (Satellite, Mappa stradale, fornitore, blocco delle immagini, mappe aggiuntive, ricarica) e le sovrapposizioni
+(Tagliato, Mappa di calore precisione, Mappa di calore collegamento, Freschezza, Marcatura su errore). Si ripiega alla riga del titolo con il ▸
+accanto al nome. Ripiegare nasconde i comandi, non il disegno: una sovrapposizione che hai attivato resta sulla
+mappa. Ricorda il suo stato su questo dispositivo; all'inizio aperto su un computer, chiuso su un telefono.
 
 ### Overlay della mappa
 
@@ -62,7 +89,7 @@ veniva letta una sola volta all'avvio e mai più, quindi un robot che in quel mo
 risultare **(offline)** per tutta la durata del Toolkit, con i suoi dati in tempo reale sullo schermo. Se lo stato
 non può essere confermato, viene mostrato solo il nome anziché una parola che non si può garantire.
 
-Una singola riga di interruttori, proprio sotto i comandi della mappa, controlla ciò che viene disegnato sopra. Ognuno ricorda se lo hai lasciato attivo.
+Una fila di interruttori controlla cosa viene disegnato sopra. Ognuno ricorda se l'hai lasciato attivo.
 
 | Overlay | Cosa mostra |
 |---|---|
@@ -70,25 +97,11 @@ Una singola riga di interruttori, proprio sotto i comandi della mappa, controlla
 | **🛰 Mappa di calore precisione** | Quanto è buona la posizione GPS/RTK sulla tua proprietà |
 | **📡 Mappa di calore collegamento** | Quanto è sano il collegamento radio stazione base RTK ↔ robot in ogni punto |
 | **🌱 Freschezza** | Ogni zona colorata in base a quanto tempo è passato dall'ultimo taglio completo |
-| **📍 Segna errori** | Un segnalino ovunque il robot abbia incontrato un codice di errore o avviso che hai scelto *(v1.58)* |
+| **📍 Marcatura su errore** | Colloca un marcatore nel punto in cui un robot ha incontrato un codice di guasto da lei scelto — nell'intera flotta |
 
 **Mappa di calore precisione** e **Mappa di calore collegamento** hanno una pagina tutta loro:
 **[Mappe di calore RTK e collegamento](RTK-and-Link-Heat-Maps-it)**. La **Freschezza** è spiegata in
 **[Calendario e programmazione](Calendar-and-Scheduling-it)**.
-
-### Segna errori — segnare i guasti sulla mappa *(v1.58)*
-
-Quando il robot si ferma per un guasto, la parte più difficile può essere trovare **dove** è successo. **Segna errori** lo risolve: posa un segnalino sulla mappa nel punto esatto in cui il robot ha segnalato un problema.
-
-Attivalo con l'interruttore **📍 Segna errori**, poi apri il suo **⚙️** per configurarlo:
-
-- Scegli un **colore** per i segnalini, come scegli gli altri colori della mappa.
-- Aggiungi i **codici di errore o avviso** che vuoi vedere, da un menu a tendina dei codici che il robot segnala davvero — per esempio *E44 — Paraurti bloccato*. Premi **＋** per aggiungerne un altro, **✕** per rimuoverne uno. L'elenco è ordinato: prima i codici di errore (**E**), poi quelli di avviso (**W**), ciascuno in ordine numerico, così un codice è facile da trovare.
-- Premi **Salva**.
-
-Da quel momento, ogni volta che il robot segnala uno di quei codici compare un segnalino colorato in quel punto della mappa, sempre sopra gli altri livelli. **Tocca un segnalino** per vedere il codice, l'ora e la posizione esatta.
-
-Se in quel momento il robot non ha una posizione satellitare in tempo reale — spesso proprio quando si ferma — il segnalino usa la sua **ultima posizione nota** ed è contrassegnato come **approssimativo**. Ogni guasto segnato viene anche scritto nel **registro eventi** (in *Dati avanzati*) con latitudine e longitudine, così puoi rintracciare i punti critici del prato. Vengono mostrati solo i guasti avvenuti **dopo** l'attivazione.
 
 ### L'overlay Tagliato nel dettaglio
 
@@ -130,6 +143,17 @@ solo le zone man mano che le finisce. I tagli avviati dal Toolkit non ne risento
 taglio avviato dall'app viene annullato a metà, il Toolkit non può sapere a quale zona appartiene quella colorazione
 parziale, quindi viene cancellata all'avvio del taglio successivo invece di essere conservata. Le zone che vengono finite sono registrate
 correttamente in entrambi i casi.
+
+### Marcatura su errore in dettaglio 🧰
+
+L'interruttore **📍 Marcatura su errore** colloca un **marcatore colorato e toccabile sulla mappa nel punto esatto in cui un robot ha incontrato un guasto** — così può recarsi direttamente nel punto problematico del suo prato invece di indovinare dove si è verificato un errore.
+
+- Apra il suo **⚙️** e scelga i **codici di errore o di avviso** che le interessano (per esempio *E44 — Paraurti bloccato*). L'elenco è lo stesso catalogo di guasti che il robot segnala, quindi non diverge mai. Prema **＋** per aggiungere un codice, **✕** per rimuoverne uno, poi **Salva**.
+- I codici e il colore del marcatore sono **globali — si applicano a ogni robot**. Questa è la Modalità flotta: i guasti di ogni robot compaiono **in tempo reale** sull'unica mappa condivisa, e ogni marcatore è **etichettato con il robot** che lo ha generato (passi il puntatore su un marcatore, o lo tocchi, per vedere quale sia), così i marcatori sovrapposti non sono mai ambigui.
+- Vengono marcati solo i guasti che si verificano **dopo aver attivato l'overlay** — non c'è marcatura retroattiva dei guasti più vecchi. Disattivarlo e riattivarlo azzera il conteggio.
+- Se un robot **non ha una posizione satellitare attiva** nel momento in cui si verifica il guasto — inattivo, alla base o proprio mentre si è fermato —, il marcatore usa l'**ultima posizione nota** di quel robot ed è contrassegnato come **approssimativo** (un contorno tratteggiato e una `~` sull'etichetta). Non inventa mai una posizione.
+- Ogni guasto marcato viene anche registrato nel **Registro eventi** con la sua latitudine e longitudine, così i marcatori **ricompaiono dopo un ricaricamento**.
+- Un unico **colore del marcatore** per tutti i guasti, impostato nel ⚙️ come gli altri colori della mappa, e salvato tra i browser. Tocchi un marcatore per vedere il robot, il codice, l'ora e la posizione esatta.
 
 ### La mappa ricorda dove l'hai lasciata *(v1.47)*
 
@@ -185,12 +209,23 @@ nel **[Registro eventi](Advanced-Data-Tab-it)** senza interromperti.
 Ogni azione che conta (Avvia, Annulla, Base) chiede prima una rapida conferma, e le
 conferme compaiono al **centro dello schermo** così non possono nascondersi dietro nulla.
 
+## Impostazioni del robot — accanto alla mappa ✂️
+
+Le quattro impostazioni con cui viene tagliato ogni taglio stanno in una colonna tutta loro **a destra della mappa** su uno
+schermo largo (sotto di essa sul telefono): **Altezza di taglio**, **Velocità delle lame** (Eco / Standard / Power / Turbo
+come quattro pulsanti), **Velocità di taglio** e **Distanza tra le passate**. Seleziona una o più zone sulla mappa e **Applica**
+le salva solo per quelle zone; senza nulla selezionato diventano l'impostazione globale per ogni
+zona. Applica rilegge i valori dal robot prima di dire che sono stati presi.
+
 ## Impostazioni di taglio ✂️
 
-Il pulsante **Impostazioni di taglio** sulla mappa apre tutto ciò che riguarda *come* taglia — altezza,
-velocità, distanza tra le passate, velocità delle lame, motivo, angolo, ordine di taglio, giri perimetrali, comportamento con gli ostacoli —
-con un'anteprima in tempo reale delle strisce di taglio mentre trascini i cursori. Un unico pulsante **Salva tutte le impostazioni**
-conserva tutto, e il robot le usa dal tuo prossimo taglio.
+Il riquadro **Taglio e programmazione** — sotto la mappa su uno schermo largo, dopo Impostazioni del robot sul telefono —
+contiene il pulsante **Parametri di taglio**, **Programma un taglio**, **Multipassata (recupero)** e **Regola lo scostamento
+dell'angolo di taglio**. Parametri di taglio apre tutto il resto su *come* taglia, in quattro gruppi che si aprono
+o si chiudono con il ▸ accanto ai loro nomi — **Schema di taglio** (schema, angolo,
+ordine di taglio, anteprima delle strisce dal vivo), **Ostacoli**, **Perimetro** (giri sul bordo e direzione) e
+**Impostazioni dei corridoi**. Ogni gruppo ricorda se l'hai lasciato aperto, su questo dispositivo. Un unico
+pulsante **Salva tutte le impostazioni** conserva tutto, e il robot le usa dal tuo prossimo taglio.
 
 C'è una regola che decide se un'impostazione viene salvata su zone specifiche o su tutto, e
 vale la pena capirla prima di cambiare qualsiasi cosa:

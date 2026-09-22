@@ -43,6 +43,10 @@ Fullständig genomgång: **[Första start och inloggning](First-Run-and-Sign-In-
 
 ---
 
+## Flottläge (v2)
+
+Att köra två eller fler klippare som en: **[Flottläge](Fleet-Mode-sv)** — platser, flottkartan, flottkontroller, flikar per klippare, flottkalendern, kamerarutnätet och att skicka inställningar.
+
 ## Så använder du det — de fem flikarna
 
 Instrumentpanelen har fem flikar. Var och en har sin egen sida här:
@@ -69,6 +73,7 @@ Varje term i appen förklaras **inuti appen** — tryck på **📖** bredvid ver
 
 ## När något är fel
 
+- **[Pushaviseringar](Push-Notifications-sv)** — aviseringar på låsskärmen utan app och utan Home Assistant, via telefonens egen webbläsare
 - **[Felsökning](Troubleshooting-sv)** — börja här.
 - **[Vanliga frågor](FAQ-sv)** — de frågor som dyker upp oftast.
 - **[Rapportera buggar och säkerhetsproblem](Reporting-Bugs-and-Security-sv)** — hur du rapporterar, och vad du aldrig ska klistra in offentligt.

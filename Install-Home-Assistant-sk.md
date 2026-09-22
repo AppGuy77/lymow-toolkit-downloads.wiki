@@ -16,6 +16,11 @@ fungujú nonstop.
 > názvy, staré sú v zátvorkách. Ak je váš Home Assistant starší ako 2026.2, hľadajte
 > **Doplnky** (Add-ons) a **Obchod s doplnkami** (Add-on Store) všade tam, kde nižšie vidíte **Aplikácie** a **Obchod s aplikáciami**.
 
+
+> **Prechádzate z beta doplnku v2?** Beta repozitár sa uzatvára. Pridajte nižšie uvedený oficiálny repozitár, nainštalujte
+> z neho **Lymow Toolkit** a potom beta doplnok zastavte a odinštalujte. Je to samostatný doplnok s vlastnými dátami, takže
+> sa v tom oficiálnom raz prihláste — naraz nechajte bežať len jeden z nich (oba používajú hostiteľskú sieť na porte 8787).
+
 ## 1. Pridajte repozitár
 
 1. V Home Assistant prejdite na **Nastavenia → Aplikácie** a vyberte **Inštalovať aplikáciu**.
@@ -37,7 +42,7 @@ aj vtedy, keď Home Assistant veci presunie, čo sa presne stalo vo verzii
 V zozname obchodu nájdite **Lymow Toolkit** — ak sa nezobrazí hneď, obnovte stránku —
 a kliknite na **Inštalovať**.
 
-Aplikácia sa **sťahuje hotová pre váš počítač** (od v1.56.2 sa už nezostavuje na zariadení), takže prvá
+Aplikácia sa **sťahuje hotová pre váš počítač** (od v2.1.7 sa už nezostavuje na zariadení), takže prvá
 inštalácia trvá pri dobrom pripojení minútu či dve. Home Assistant pri každej aktualizácii odstráni obraz
 predchádzajúcej verzie. Podporované architektúry: `amd64`, `aarch64`, `armv7`.
 
@@ -125,9 +130,8 @@ repozitár: **⋮ → Repozitáre** → odstráňte URL.
 - **Kontrola aktualizácií nič neukáže a vlastné stránky Home Assistantu Úložisko alebo Logy sa neotvoria**
   → disk Home Assistantu je pravdepodobne plný: pod 2 GB voľného miesta Home Assistant odmieta aktualizácie
   doplnkov. Otvorte Toolkit a pozrite **Rozšírené údaje → Počítač s Toolkitom**, kde vidno voľné miesto na tomto
-  disku. Verzie pred v1.56.2 nechávali po každej aktualizácii jeden obraz; jednorazovo ich uvoľnite takto: nainštalujte doplnok
-  **Advanced SSH & Web Terminal**, vypnite jeho Protection mode, otvorte ho a spustite
-  `docker image prune -a -f` (alebo na monitore pripojenom k zariadeniu najprv `login`) a Home Assistant reštartujte.
+  disku. Verzie pred v2.1.7 nechávali po každej aktualizácii jeden obraz; jednorazovo ich uvoľnite z konzoly Home
+  Assistantu (`login`, potom `docker image prune -a -f`) a Home Assistant reštartujte.
 - **Webové rozhranie sa neotvorí** → uistite sa, že aplikácia je **Spustená**, potom skontrolujte jej kartu **Denník**.
 
 Viac v **[Riešenie problémov](Troubleshooting-sk)**.

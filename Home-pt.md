@@ -51,6 +51,11 @@ Também: **[Atualizar](Updating-pt)** · **[Desinstalar](Uninstalling-pt)**
 
 ---
 
+## Fleet Mode (v2)
+
+Operar dois ou mais robôs como um só: **[Fleet Mode](Fleet-Mode-pt)** — localizações, o mapa da frota, os controlos de frota,
+os separadores por robô, o Calendário de frota, a grelha de câmaras e as definições difundidas.
+
 ## Como usar — os cinco separadores
 
 O painel tem cinco separadores. Cada um tem a sua própria página aqui:
@@ -84,6 +89,7 @@ todos os 113 códigos de erro e de aviso do robô. Abre no separador em que já 
 
 ## Quando algo corre mal
 
+- **[Notificações push](Push-Notifications-pt)** — notificações no ecrã de bloqueio sem aplicação e sem Home Assistant, através do próprio navegador do telemóvel
 - **[Resolução de problemas](Troubleshooting-pt)** — comece por aqui.
 - **[Perguntas frequentes](FAQ-pt)** — as perguntas que surgem com mais frequência.
 - **[Comunicar erros e problemas de segurança](Reporting-Bugs-and-Security-pt)** — como comunicar e

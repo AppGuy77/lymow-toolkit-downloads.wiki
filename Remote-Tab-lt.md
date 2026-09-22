@@ -10,16 +10,13 @@ Stebėkite vaizdą per vejapjovės kamerą ir vairuokite ją patys.
 
 ## Tiesioginė kamera ir vairavimas 🧰
 
-Stebėkite tiesioginę kamerą ir vairuokite vejapjovę ekrano vairasvirte. **Rodyklės atsirakina tik tada, kai
-kamera iš tikrųjų veikia**, todėl visada matote, kur ją siunčiate. *(v1.55)* **Nėra vaizdo,
-nėra važiavimo:** vejapjovę galima vairuoti tik tol, kol gaunamas tiesioginis vaizdas — ta pati taisyklė, kuri
-peiliams galiojo visada — ir ji užtikrinama serveryje, ne tik naršyklėje. Sustingęs
-vaizdas per kelias sekundes išjungia vairasvirtę, sustabdo peilius ir išeina iš nuotolinio valdymo. Pasukite telefoną —
-arba kompiuteryje spustelėkite mygtuką **⛶** ant vaizdo — viso ekrano rodiniui su pozicijos
-mini žemėlapiu. Telefonuose tai yra jūsų telefono **tikras visas ekranas** (naršyklės juostos dingsta;
-iPhone gali paprašyti vieno palietimo). Jei telefonas išeina iš viso ekrano — klaviatūra, pranešimas,
-atsitiktinis brūkštelėjimas — centre esantis mygtukas **⛶** ant vaizdo grąžina jus tiesiai atgal. Paspaudus
-**✕ Išeiti**, liekate išėję, kol vėl pasuksite telefoną arba patys paliesite **⛶**.
+Stebėkite tiesioginį kameros vaizdą ir vairuokite ekrano vairalazde. **Rodyklės atsirakina tik tada, kai
+kamera iš tikrųjų veikia**, todėl visada matote, kur ją siunčiate. Pasukite telefoną —
+arba kompiuteryje spustelėkite mygtuką **⛶** ant vaizdo — kad matytumėte vaizdą per visą ekraną su padėties
+mini žemėlapiu. Telefonuose tai yra jūsų telefono **tikrasis viso ekrano režimas** (naršyklės juostos dingsta;
+iPhone gali paprašyti vieno bakstelėjimo). Jei telefonas išeina iš viso ekrano režimo — klaviatūra, pranešimas ar
+atsitiktinis brūkštelėjimas — vaizdo centre esantis mygtukas **⛶** grąžins jus tiesiai atgal. Paspaudus
+**✕ Išeiti**, liekama išėjus tol, kol vėl pasuksite telefoną arba patys bakstelėsite **⛶**.
 
 **Važiavimo greitį** galima reguliuoti čia pat, Nuotolinio valdymo kortelėje.
 
@@ -37,26 +34,18 @@ Kamera transliuoja vaizdą tiek tada, kai vejapjovė yra prijungta prie namų **
   pasiekiama per Wi-Fi, iškart grįžta prie jo.
 - Būsena **visada nurodo, kurį ryšį naudojate**, todėl žinote, kada naudojami mobilieji
   duomenys.
-- **Būnant ne namuose arba kai tiesioginis ryšys neužsimezga, vaizdas ateina „per Toolkit“** (v1.56.2):
+- **Būnant ne namuose arba kai tiesioginis ryšys neužsimezga, vaizdas ateina „per Toolkit“** (v2.1.8):
   Toolkit paima vejapjovės kameros vaizdą per jūsų namų tinklą ir perduoda jį jums savo paties prisijungusiu
   ryšiu — per išorinę nuorodą, Home Assistant ir Nabu Casa. Saugūs puslapiai jį dekoduoja programine įranga,
   iPhone telefonai groja jį kaip Apple HLS, o Windows kompiuteris paprastame `http://` puslapyje (Home Assistant
   vietiniame tinkle, `http://<address>:8787`) groja jį per WebRTC pro Toolkit kompiuterio **8788** prievadą (UDP + TCP),
   kurį atidaro Windows diegimo programa. Kai relė vaizdo parodyti negali, būsena tiksliai pasako kodėl.
-- Valdiklis **Kameros ryšys** (**Automatinis / Wi-Fi / 4G**) leidžia jį priverstinai nustatyti. Palikite **Automatinis**
-  arba pasirinkite **4G**, jei jūsų vejapjovė visada veikia tik mobiliuoju tinklu. Jis yra abiejuose kameros rodiniuose ir
-  visame ekrane. *(v1.55)* Jūsų pasirinkimas išsaugomas serveryje, todėl kiekviena naršyklė ir telefonas atsidaro
-  paskutiniu pasirinktu režimu.
-- *(v1.55)* **Kamera prisijungia iš naujo pati** po prarasto ar sustingusio vaizdo, kiekvienu ryšio
-  režimu: ji bando **kas 5 sekundes** — tik Wi-Fi režimu vos tik pačios vejapjovės Wi-Fi signalas
-  pasiekia jūsų Wi-Fi lygį (**-70 dBm**, jei jo nekeitėte) — ir laukdama rodo tiesioginį signalo
-  rodmenį. Ji bando tol, kol kamera atidaryta.
-- *(v1.56)* **Signalo lygius nustatote patys**, kiekvienai vejapjovei, skiltyje **Nustatymai →
-  Kamera**: Wi-Fi signalas, kuriam esant tik Wi-Fi prisijungia iš naujo, pasirenkamas minimalus 4G
-  signalas prieš kiekvieną 4G bandymą, taisyklė, pagal kurią Auto palieka Wi-Fi dėl 4G (prarasti
-  kadrai per sekundę arba Wi-Fi signalo lygis, kiekvienas su savo slankikliu), ir Wi-Fi signalas,
-  kuriam esant Auto grįžta. Tiesioginė eilutė rodo dabartinius vejapjovės Wi-Fi ir 4G rodmenis, tad
-  lygį renkatės pagal tikrą skaičių. Žr. **[Nustatymai](Settings-Tab-lt)**.
+- Valdiklis **Kameros ryšys** (**Auto / Wi-Fi / 4G**) leidžia jį priverstinai pasirinkti. Palikite **Auto**
+  arba pasirinkite **4G**, jei jūsų vejapjovė visada veikia tik per mobilųjį ryšį. Jis yra abiejuose kameros
+  rodiniuose, per visą ekraną ir prie kiekvienos tinklelio kameros — vienas nustatymas kiekvienai vejapjovei,
+  išsaugotas serveryje, todėl vienodas kiekviename įrenginyje, iš kurio prisijungiate, ir visada grįžta prie
+  paskutinio jūsų pasirinkimo. Niekada nenustatyta vejapjovė naudoja Auto.
+- **Signalo lygiai yra jūsų** (v2.1.5). Pagal numatytuosius nustatymus vaizdas prisijungia iš naujo, kai vejapjovės WiFi rodo -70 dBm ar geriau, o Auto palieka WiFi, kai vaizdas praranda apie pusę kadrų. Jei jūsų vejapjovė dalyje kiemo dirba su silpnesniu signalu, atidarykite **Nustatymai → Kamera** ir perkelkite slankiklius: WiFi pakartotinio prisijungimo lygį (nuo -95 iki -65 dBm), pasirinktinį minimalų 4G signalą prieš kiekvieną 4G bandymą, taisyklę, pagal kurią Auto palieka WiFi (prarasti kadrai per sekundę arba WiFi signalo lygis), ir lygį, prie kurio Auto grįžta. Nustatomi kiekvienai vejapjovei ir saugomi Toolkit, tad kiekvienas įrenginys, iš kurio prisijungiate, naudoja tuos pačius lygius, o atnaujinimas juos išlaiko. Tiesioginė eilutė renkantis rodo dabartinį vejapjovės signalą.
 
 > ### 📍 Kur įdiegsite Toolkit, svarbu — bet tik kamerai
 > Visa kita veikia per debesį, todėl Toolkit gali būti bet kuriame nuolat įjungtame kompiuteryje
@@ -79,8 +68,8 @@ Kamera transliuoja vaizdą tiek tada, kai vejapjovė yra prijungta prie namų **
   kai vejapjovė nuimta nuo stotelės.
 - 4G paleidimas stebimas: jei vaizdas neatkeliauja, jis automatiškai bando **dar kartą** ir tada
   aiškiai pasako, kad nepavyko pasileisti, užuot suksis be galo.
-- Srautas, nutrūkęs viduryje, sako **„ryšys prarastas“**, o ne atrodo taip, lyg vis dar
-  paleidžiamas, ir *(v1.55)* pats prisijungia iš naujo kas 5 sekundes.
+- Srautas, kuris nutrūksta transliacijos metu, praneša **„connection lost“**, o ne atrodo, tarsi vis dar
+  būtų paleidžiamas.
 
 Daugiau — **[Trikčių šalinimas](Troubleshooting-lt)**.
 
@@ -123,10 +112,12 @@ Power, Turbo — todėl Toolkit rodo pavadinimus, o ne prasimanytas RPM reikšme
 RPM, kuriuo peilis iš tikrųjų sukasi, galima pamatyti
 **[Išplėstinių duomenų](Advanced-Data-Tab-lt)** diagnostikoje.)
 
-**Ką matote, tą peiliai ir daro.** Peilių greičio rodmuo rodo tikrąją vejapjovės būseną, o ne tai,
-kas šiuo metu pasirinkta išskleidžiamajame sąraše — pasirinkus Turbo ir nepaspaudus Taikyti, nėra
+**Peilių greitis — keturi mygtukai** — Eco, Standard, Power, Turbo. Pasirinkite vieną, tada spauskite **Taikyti**.
+
+**Ką matote, tą peiliai ir daro.** Kol peiliai sukasi, šviečiantis mygtukas rodo greitį, kuriuo jie
+iš tikrųjų sukasi, o ne tą, kurį pasirinkote — paspaudus Turbo ir nepaspaudus Taikyti, nėra
 teigiama, kad peiliai sukasi Turbo greičiu. Kai greičio tikrai negalima žinoti, kol peiliai sukasi
-rankiniu būdu, Toolkit juos **sustabdo**, užuot rodžiusi nežinomą reikšmę.
+rankiniu būdu, Toolkit juos **sustabdo**, užuot rodęs nežinomą reikšmę.
 
 ### Valdikliai viso ekrano kameroje (tik Nuotolinio valdymo kortelėje)
 
@@ -180,7 +171,7 @@ Taip pat yra oficialioje programėlėje, todėl tai tikri vejapjovės nustatymai
   būsenos ir jos to klausiama. **Kol vejapjovė kraunasi stotelėje, ji pati laiko savo šviesą išjungtą**, todėl
   paspaudimas tada atsako „Įkrovimo metu šviesos lieka išjungtos“, užuot siuntęs komandą; būsenoje „Laukia“, pjaunant
   ir nuotolinio valdymo metu šviesa veikia. Vejapjovė pati įsijungia šviesą kiekvieną kartą grįždama į
-  stotelę; Toolkit niekada jos neišjungia — vejapjovei jos reikia, kad matytų stotelę. *(v1.60)*
+  stotelę; Toolkit niekada jos neišjungia — vejapjovei jos reikia, kad matytų stotelę. *(v2.7)*
 
 Tas pats mygtukas yra šalia vejapjovės būsenos **[Apžvalgoje](Overview-Tab-lt)**. Apie šviesas
 pagal laikmatį žr. **Naktį važiuoti su šviesomis** puslapyje **[Nustatymai](Settings-Tab-lt)** — tas tvarkaraštis

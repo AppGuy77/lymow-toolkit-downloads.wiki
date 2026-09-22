@@ -14,6 +14,11 @@ Hela Toolkit-instrumentpanelen, som en app i Home Assistant. Det är ett utmärk
 > namnen, med de gamla inom parentes. Om din Home Assistant är äldre än 2026.2, leta efter
 > **Add-ons** och **Add-on Store** där du ser **Apps** och **App Store** nedan.
 
+
+> **Kommer du från v2-betatillägget?** Betaarkivet stängs. Lägg till det officiella arkivet nedan, installera
+> **Lymow Toolkit** därifrån, och stoppa och avinstallera sedan betatillägget. Det är ett separat tillägg med egna data, så
+> logga in en gång i det officiella — kör bara ett av de två åt gången (båda använder värdnätverket på port 8787).
+
 ## 1. Lägg till arkivet
 
 1. I Home Assistant går du till **Inställningar → Apps** och väljer **Installera app**.
@@ -31,7 +36,7 @@ Hela Toolkit-instrumentpanelen, som en app i Home Assistant. Det är ett utmärk
 
 Leta upp **Lymow Toolkit** i butikslistan — uppdatera sidan om den inte dyker upp direkt — och klicka på **Installera**.
 
-Appen **laddas ner färdigbyggd för din maskin** (sedan v1.56.2 byggs den inte längre på enheten), så den första
+Appen **laddas ner färdigbyggd för din maskin** (sedan v2.1.7 byggs den inte längre på enheten), så den första
 installationen tar en minut eller två med en bra anslutning. Home Assistant tar bort den tidigare versionens
 avbildning vid varje uppdatering. Arkitekturer som stöds: `amd64`, `aarch64`, `armv7`.
 
@@ -98,9 +103,8 @@ Appens sida → **Avinstallera**. Det tar bort appen och dess data. För att äv
 - **Sök efter uppdateringar visar inget, och Home Assistants egna sidor Lagring eller Loggar öppnas inte**
   → Home Assistants disk är troligen full: under 2 GB ledigt vägrar Home Assistant tilläggsuppdateringar. Öppna
   Toolkit och titta under **Avancerade data → Toolkit-datorn**, som visar det lediga utrymmet på den disken.
-  Versioner före v1.56.2 lämnade en avbildning per uppdatering; rensa dem en gång så här: installera tillägget
-  **Advanced SSH & Web Terminal**, stäng av dess Protection mode, öppna det och kör
-  `docker image prune -a -f` (eller först `login` på en skärm kopplad till maskinen) och starta om Home Assistant.
+  Versioner före v2.1.7 lämnade en avbildning per uppdatering; rensa dem en gång från Home Assistant-konsolen
+  (`login`, sedan `docker image prune -a -f`) och starta om Home Assistant.
 - **Webbgränssnittet öppnas inte** → se till att appen är **Startad**, och kontrollera sedan dess flik **Logg**.
 
 Mer i **[Felsökning](Troubleshooting-sv)**.

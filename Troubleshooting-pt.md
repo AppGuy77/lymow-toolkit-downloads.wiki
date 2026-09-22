@@ -98,8 +98,8 @@ foi criada.
 - Está a ver a partir de um **telemóvel ou de outro computador**? O navegador de início de sessão corre no **computador
   do Toolkit**, por isso o gestor de palavras-passe do seu telemóvel não consegue preencher automaticamente — escreva a palavra-passe uma vez.
 - **Apple a partir de um telemóvel ou de outro computador:** use o e-mail e a palavra-passe da sua Conta Apple mais o
-  código de 6 dígitos. A opção **«Iniciar sessão com o iPhone»** da Apple só é oferecida quando inicia sessão
-  no próprio computador do Toolkit.
+  código de 6 dígitos. A opção **Iniciar sessão com o iPhone** da Apple só é oferecida quando inicia sessão no
+  próprio computador do Toolkit.
 - A janela de início de sessão **fechar-se sozinha** é normal. Volte ao separador do Toolkit; normalmente
   já tem a sessão iniciada.
 - Num **servidor Linux sem ecrã**, o início de sessão usa um Chromium instalado na própria máquina. Se não foi possível instalá-lo,
@@ -132,10 +132,6 @@ O cabeçalho também distingue **«a voltar a ligar…»** de uma ligação inat
 distinguir um problema real de um momento de sossego.
 
 ---
-
-## 🔴 O cabeçalho diz "nenhum robô selecionado", "não foi possível ligar" ou "não foi possível voltar a ligar após o reinício"
-
-O cabeçalho indica o estado real em vez da única palavra "offline". **"nenhum robô selecionado — escolha um acima"** significa que ainda nada está selecionado neste Toolkit: escolha um robô na lista. **"a ligar…"** significa que a sua escolha está a ser ligada. **"não foi possível ligar: …"** e **"não foi possível voltar a ligar após o reinício: …"** trazem o motivo que o Toolkit recebeu da nuvem — um início de sessão expirado, sem internet, ou outra aplicação a segurar a ligação da conta — e o mesmo motivo está no registo do Toolkit. Um navegador que nunca abriu no seu Toolkit (um telemóvel, a ligação remota, um segundo computador) abre no mesmo robô que todos os outros navegadores, por isso não deveria ter de escolher um aí.
 
 ## 🎯 Uma zona é cortada com o padrão ou as definições erradas
 
@@ -178,16 +174,19 @@ robô» com tudo o que a zona vai realmente usar.
    Quando isto acontece, não há nada de errado com o seu robô nem com o Toolkit: o **4G continua a funcionar** porque
    sai pela nuvem em vez de atravessar a sua própria rede.
 
-2c. **Um sinal Wi-Fi FRACO é um problema diferente.** Se o Toolkit diz *«Sinal Wi-Fi demasiado fraco
-   para vídeo»* com uma leitura 5 dBm ou mais abaixo do seu nível Wi-Fi (**Definições → Câmara**;
-   -75 dBm com o -70 predefinido), nenhuma definição do router vai ajudar — o próprio Wi-Fi do robô é
-   demasiado fraco, de onde está, para transportar um fluxo de vídeo. Aproxime o robô, acrescente um
-   ponto de acesso / repetidor perto do relvado, use 4G para a câmara — ou, se a imagem funciona mesmo
-   com esse sinal no seu jardim, baixe o nível. (A telemetria e os comandos são minúsculos e
-   sobrevivem a uma ligação fraca muito depois de o vídeo parar.)
-3. **Forçar.** O controlo **Ligação da câmara** (Automático / Wi-Fi / 4G) permite-lhe escolher. Se o seu
-   robô só funciona por rede móvel, defina **4G**.
-3b. **«Via Toolkit» é a retransmissão** (v1.56.2). Fora de casa, através do Home Assistant ou do Nabu Casa, ou quando
+2c. **Um sinal Wi-Fi FRACO é um problema diferente.** Se o Toolkit disser *«Sinal WiFi demasiado fraco para
+   vídeo»* com uma leitura igual ou inferior a **-75 dBm**, nenhuma definição do router vai ajudar — o próprio
+   Wi-Fi do robô é demasiado fraco para transportar um fluxo de vídeo do sítio onde está. Aproxime o robô, acrescente
+   um ponto de acesso / repetidor perto do relvado, ou use 4G para a câmara. (A telemetria e os comandos são
+   minúsculos e sobrevivem a uma ligação fraca muito depois de o vídeo parar.)
+3. **Forçar.** O controlo **Ligação da câmara** (Auto / Wi-Fi / 4G) deixa-o escolher. Se o seu
+   corta-relva só funciona por dados móveis, defina **4G**. A escolha é por corta-relva e partilhada pelo separador
+   Comando, pela câmara da Visão geral e pela grelha, em todos os dispositivos em que iniciar sessão.
+3b. **Uma imagem recusada diz porquê.** Quando o Toolkit não mostra uma imagem WiFi, o estado indica o
+   motivo — por exemplo, que o corta-relva ainda não comunicou o seu próprio endereço e o registo na nuvem para
+   ele é o endereço de outro corta-relva — e tenta novamente sozinho assim que o corta-relva responde. O conselho
+   genérico «mesma rede / multicast» só aparece quando nada respondeu de todo.
+3c. **«Via Toolkit» é a retransmissão** (v2.1.8). Fora de casa, através do Home Assistant ou do Nabu Casa, ou quando
    a ligação direta não se estabeleceu, o Toolkit vai buscar a câmara pela sua rede doméstica e retransmite-a para si.
    Se o estado disser *«WiFi via Toolkit recusado: …»*, as palavras a seguir são o motivo dado pelo próprio Toolkit —
    por exemplo, o disco de dados estar cheio (o Toolkit indica o espaço livre que ainda tem). Um iPhone que mostre
@@ -196,13 +195,8 @@ robô» com tudo o que a zona vai realmente usar.
    retransmissão por WebRTC através da porta 8788 do computador do Toolkit; *«não conseguiu alcançar a porta de
    vídeo do computador do Toolkit»* significa que essa porta está bloqueada na firewall do computador do Toolkit
    (o instalador do Windows abre-a; o Docker Desktop precisa dos mapeamentos `8788` do ficheiro compose).
-4. **Volta a ligar-se sozinha.** *(v1.55)* Uma imagem perdida ou congelada é tentada de novo a cada
-   5 segundos em qualquer modo de ligação — só Wi-Fi espera que o sinal Wi-Fi do robô atinja o seu
-   nível Wi-Fi, só 4G tenta a horas (ou só acima de um nível 4G que definiu) — e a linha de estado
-   mostra a leitura em direto e o nível que espera. *(v1.56)* Esses níveis, e a regra que o Automático
-   usa para deixar o Wi-Fi (fotogramas perdidos ou um nível de sinal Wi-Fi), define-os em
-   **Definições → Câmara**, por robô. Um robô que trabalha a -85 dBm no canto mais distante só
-   precisa de um nível mais baixo.
+4. **Tenta de novo uma vez por si** em 4G, e depois diz claramente que não conseguiu arrancar em vez de
+   ficar a girar para sempre. Uma emissão que cai a meio diz **«ligação perdida»**.
 5. **Em macOS ou Linux, antes da v1.44.0, a câmara por Wi-Fi nunca funcionou de todo.** Um componente de que
    precisa (ffmpeg) não era instalado, por isso caía silenciosamente para **4G — dados móveis**, em todas as
    sessões. Atualizar corrige-o — e a partir da v1.50.2 o ffmpeg deixou de ser usado: a câmara por Wi-Fi corre num
@@ -242,9 +236,17 @@ criada, e o interruptor **Acesso remoto** (ao lado do botão QR) tem de estar li
 
 A marca ao lado do interruptor **Acesso fora de casa** alterna de poucos em poucos segundos entre ⌛ A iniciar e ❌ Serviço parado — e, mesmo assim, o endereço mower-xxxx continua a abrir no seu telemóvel.
 
-Antes da **v1.59.1** o relay guardava apenas uma chave por conta Lymow. Com dois toolkits com sessão na mesma conta — um add-on do Home Assistant e um PC, ou um PC novo enquanto o antigo ainda corre — cada um expulsava o outro do relay mais ou menos a cada 30 segundos, e o seu endereço continuava a funcionar a partir daquele que o detinha nesse momento. O toolkit que piscava era o recusado.
+Antes da **v2.7.0** o relay guardava apenas uma chave por conta Lymow. Com dois toolkits com sessão iniciada na mesma
+conta — um add-on do Home Assistant e um PC, ou um PC novo enquanto o antigo ainda corre — cada um expulsava o
+outro do relay mais ou menos a cada 30 segundos, e o seu endereço continuava a funcionar a partir de quem o detinha nesse
+momento. O toolkit que piscava era o que estava a ser recusado.
 
-**Atualize para a v1.59.1 ou mais recente.** Ambos os toolkits ficam agora registados e a marca diz o que realmente se passa: **Chave recusada pelo relay — a registar de novo** resolve-se sozinho em cerca de 30 segundos; **Endereço em uso por outro Toolkit desta conta** significa que o outro toolkit detém o seu endereço (só um pode tê-lo de cada vez, e este volta a verificar a cada 30 segundos); **Relay inacessível** significa que este computador não consegue chegar ao servidor relay neste momento. Se só queria ter um toolkit, termine a sessão — ou desinstale — o que já não usa. Todos os detalhes em **[Acesso remoto e telemóvel](Remote-Access-and-Phone-pt)**.
+**Atualize para a v2.7.0 ou mais recente.** Agora ambos os toolkits ficam registados, e a marca diz o que está mesmo a
+acontecer: **Chave recusada pelo relay — a registar de novo** resolve-se sozinho em cerca de 30 segundos; **Endereço em
+uso por outro Toolkit desta conta** significa que o outro toolkit detém o seu endereço (só um pode tê-lo de cada
+vez, e este volta a verificar a cada 30 segundos); **Relay inacessível** significa que este computador não consegue chegar ao
+servidor relay neste momento. Se só queria ter um toolkit a correr, termine a sessão — ou desinstale — o que já não
+usa. Todos os detalhes em **[Acesso remoto e o seu telemóvel](Remote-Access-and-Phone-pt)**.
 
 ---
 
@@ -324,7 +326,7 @@ após um reinício.
 posição e a ligação de rádio são ambas fracas precisamente aí. Aumente **Ignorar perto da estação** — ambas as proteções têm
 um, até 100 m.
 
-**Fez pausa segundos depois de sair da base com «Ponto simples» no ecrã, e a app oficial dizia Fixo.** Antes da v1.56.3 a proteção de precisão avaliava só o indicador de posicionamento do corta-relva, e esse indicador mostra Ponto simples durante 5 a 30 segundos após cada saída enquanto o recetor RTK continua Fixo com precisão centimétrica. Desde a v1.56.3 o veredicto vem das duas leituras, por isso atualize. Se continuar a acontecer, abra os registos RTK: uma linha com **Qual. pos.** 1 e **RTK** 2 é essa quebra, avalizada pelo recetor; uma linha com **Posição** 0 ou 1 e **RTK** 0 é uma perda real de posição nesse ponto.
+**Fez pausa segundos depois de sair da base com «Só GPS» no ecrã, e a app oficial dizia Fixo.** Antes da v2.2.2 a proteção de precisão avaliava só o indicador de posicionamento do corta-relva, e esse indicador mostra Só GPS durante 5 a 30 segundos após cada saída enquanto o recetor RTK continua Fixo com precisão centimétrica. Desde a v2.2.2 o veredicto vem das duas leituras, por isso atualize. Se continuar a acontecer, abra os registos RTK: uma linha com **Qual. pos.** 1 e **RTK** 2 é essa quebra, avalizada pelo recetor; uma linha com **Posição** 0 ou 1 e **RTK** 0 é uma perda real de posição nesse ponto.
 
 **Defini um limite folgado e continua a pausar.** Nas versões anteriores à v1.39, uma leitura muito má fazia o
 Toolkit pesar a maior parte do terreno de uma vez e aplicar o limite mais rigoroso que encontrasse em qualquer lado, pelo que um
@@ -334,10 +336,14 @@ a esse sítio tem uma definição mais rigorosa — o mais rigoroso ganha sempre
 **Nunca pausa.** Confirme que o interruptor principal da proteção está ligado na janela ⚙️, e que o Toolkit
 está mesmo a correr — as proteções só funcionam enquanto ele corre.
 
+**Pausas aleatórias, ambas as guardas RTK desligadas, nada da app oficial, Retomar funciona sempre.** Era a regra de resistência. O robô comunica «preso: a libertar-se» sempre que recua e vira para passar algo, e todas as versões anteriores à v2.2.3 pausavam-no no instante em que esse estado surgia — interrompendo uma manobra que o robô teria terminado sozinho — e, com a retoma automática desligada, ficava depois em pausa sem código de falha (logo sem notificação da app). Os pontos com mau RTK agravam: aí o robô desvia-se e derrapa mais. Desde a v2.2.3 a regra dá primeiro ao robô **30 segundos** para se libertar sozinho, como faz a app oficial. Atualize e abra o registo de eventos: cada linha **Corte em pausa** diz agora **quem o pausou** — o Toolkit (e que regra, guarda ou botão) ou «não ordenado pelo Toolkit», o que significa que o robô se pausou sozinho ou outra app o fez. Essa linha é a primeira coisa a ler para qualquer pausa inesperada.
+
 ## 🎮 O controlo remoto terminou o meu corte
 
 Corrigido na v1.41. Sair do controlo manual costumava cancelar o corte e descartar o seu progresso. Agora
 **pausa** o corte, pelo que basta premir **Retomar** e ele continua.
+
+Desde a v2.2.3 essa pausa só acontece quando o robô estava realmente sob controlo remoto. As ações parar, regressar à base e cancelar do Home Assistant também tiram o robô do modo remoto por segurança, e antes da v2.2.3 esse passo pausava um robô que estava simplesmente a cortar. O registo de eventos diz **Saiu do controlo remoto — corte em pausa** ou **Saiu do controlo remoto — o corte não foi pausado**.
 
 ## 🔒 «Update check failed — certificate verify failed»
 
@@ -379,8 +385,6 @@ Se o ficheiro não puder ser lido, o Toolkit avisa em vez de o ignorar silencios
   em vez de alegar sucesso.
 
 ---
-
-Tudo o que define fica guardado no próprio Toolkit, por isso segue-o para todos os navegadores e telemóveis: o aspeto do mapa (satélite, mapa de ruas, fonte de imagens), as sobreposições, a velocidade de condução, o tamanho do joystick e a altura de corte memorizada do comando, o keep-alive e os controlos fixados da câmara, a vista do calendário, a secção de Definições aberta, a ordem de corte e as passagens do multi-pass. Um navegador que definiu o aspeto do mapa antes da v1.54.2 entrega essas escolhas ao Toolkit da próxima vez que abrir.
 
 ## 🪟 O Windows Defender sinalizou o instalador
 

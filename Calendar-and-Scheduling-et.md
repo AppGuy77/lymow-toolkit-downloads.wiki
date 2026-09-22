@@ -85,8 +85,8 @@ lihtsalt kasutada sinu salvestatud seadeid. Vaata
 
 ### Toredad pisiasjad
 
-- **Pööra niitmisnurka igal niitmisel** suvalise väärtuse võrra vahemikus 1 kuni 179°, et see ei jätaks
-  iga kord täpselt samu triipe — parem murule ja vähem nähtav kulumine.
+- **Pööra niitmisnurka igal korral** enda valitud võrra (1–179°, oli fikseeritud 30°), nii et see
+  ei tee iga kord täpselt samu ribasid — parem murule ja vähem märgatav kulumine.
 - **Ajasta üle mitme kaardi** ühes töös.
 - **Jäta vahele** üksik kord või **Kustuta** terve seeria.
 - Käiva ajastatud niitmise saab **turvaliselt peatada** — see sõidab enne laadimisjaama, kui see on

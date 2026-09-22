@@ -41,14 +41,13 @@ Das große Thema, und der Grund, warum viele das Toolkit installieren. Es beobac
 *und* die Fehlercodes des Mähers und greift automatisch ein — löscht Fehler, pausiert bei schlechtem GPS, setzt fort,
 wenn sich die Lage bessert. Es ändert nie, was der Mäher *erkennt*; es entscheidet, was als Nächstes passiert.
 
-*(v1.55)* Zwei **unabhängige** Systeme, jedes mit eigenem Schalter:
+*(v1.46)* **Jeder Fehler hat seinen eigenen Schalter und seine eigene Anzahl an Neustartversuchen**, gruppiert nach dem
+Teil der Maschine, von dem er kommt. Öffne eine Kategorie, um zu sehen, was jeder Fehler bedeutet, und wähle, was das
+Toolkit dagegen tut. Ein **ausgeschalteter** Fehler wird nicht ignoriert — der Mäher hält weiterhin an, und du wirst
+weiterhin benachrichtigt; er wird nur nicht für dich neu gestartet.
 
-- **Sicherheits-Autopause** – hält den Mäher an, wenn ein Fehler oder Widerstand auftritt, während er noch fährt. Ihr Schalter regelt nur diese beiden Regeln.
-- **Fehler automatisch löschen und fortsetzen** – löscht den Fehler, wartet, setzt fort, bestätigt, dass der Mäher arbeitet, und wiederholt das bis zu **Versuche** Mal. **Jeder Fehler, den der Mäher melden kann, wird neu gestartet, sofern du ihn nicht ausschließt** in der Fehlerliste, die alle Fehler nach dem Teil der Maschine gruppiert zeigt, von dem sie stammen. Eine Zeile kann eine eigene Versuchszahl statt der globalen tragen. Ein **ausgeschalteter** Fehler wird nicht ignoriert – der Mäher hält weiterhin an und du wirst weiterhin benachrichtigt; er wird nur nicht für dich neu gestartet.
-
-Ein System auszuschalten deaktiviert nie das andere. Eine Einstellung, die einen anderen Schalter braucht, ist ausgegraut, bis dieser Schalter eingeschaltet ist – immer auf demselben Bildschirm – und das Toolkit weigert sich sonst, sie einzuschalten.
-
-**Manche Fehler brauchen immer dich** – angehoben, gekippt, unsicheres Gefälle, außerhalb der Grenzen. Sie sind unter **Sicherheitskritisch** aufgeführt, gesperrt: Das Toolkit sendet dem Mäher überhaupt nichts, solange einer aktiv ist.
+**Manche Fehler brauchen immer dich** — angehoben, gekippt, gefährliches Absacken, außerhalb der Grenzen. Solange einer
+davon aktiv ist, sendet das Toolkit dem Mäher überhaupt nichts.
 
 Es funktioniert nur, solange das Toolkit läuft — deshalb ist der dauerhaft laufende Dienst so wichtig.
 
@@ -67,11 +66,20 @@ lieber möchtest, dass das Toolkit einen angehaltenen Mäher an Ort und Stelle w
 
 ## 💾 Karten — sichern und wiederherstellen ✅
 
-Sichere deine aktuelle Karte, **benenne** deine Sicherungen, **stelle** eine gespeicherte Karte **wieder her** und **kopiere
-eine Karte zwischen zwei Mähern**, die dieselbe RTK-Basisstation teilen. **Alle auf diesen PC herunterladen** speichert sie
-als `.zip` im Download-Ordner deines Browsers (nur Desktop-Browser).
+Sichere deine aktuelle Karte, **benenne** deine Sicherungen, **stelle** eine gespeicherte Karte **wieder her** und **kopiere eine Karte zwischen zwei Mähern**, die dieselbe RTK-Basisstation teilen. Sicherungen sind Cloud-Wiederherstellungspunkte, du kannst sie also auf denselben Mäher oder einen anderen dir gehörenden Mäher zurückspielen.
 
 👉 **[Karten, Zonen und Sicherungen](Maps-Zones-and-Backups-de)**
+
+## 📷 Kamera — Signalpegel 🧰
+
+Verliert die Live-Kamera ihr Bild, verbindet sie sich von selbst neu, und Auto wechselt selbstständig zwischen WLAN und 4G. Die Pegel, die beides steuern, legen Sie hier fest, **je Mäher**, und sie werden auf dem Toolkit selbst gespeichert, sodass jeder Browser und jedes Gerät, an dem Sie sich anmelden, dieselben Pegel nutzt und ein Update sie behält. Die Standardwerte sind genau das, was das Toolkit vor diesen Reglern tat.
+
+- **Nur WLAN — neu verbinden, wenn das WLAN-Signal mindestens** (Standard -70 dBm). Senken Sie ihn Richtung -95 dBm, wenn Ihr Mäher in einem Teil des Gartens mit schwachem Signal arbeitet und die Kamera dort nie von selbst zurückkam.
+- **Vor jedem 4G-Versuch auf ein 4G-Mindestsignal warten** (standardmäßig aus: ein verlorenes 4G-Bild wird alle 5 Sekunden erneut versucht). Schalten Sie es ein, damit jeder Versuch auf den 4G-Pegel des dann erscheinenden Reglers wartet.
+- **Auto — WLAN für 4G verlassen bei**: **Verlorene Bilder** (Standard, 5 pro Sekunde gegenüber der normalen Rate des Bildes) oder **WLAN-Signal (dBm)**. Jede Wahl zeigt ihren eigenen Regler. Ein Bild unter 3 Bildern pro Sekunde ist immer ein Grund zu wechseln.
+- **Auto — zurück zu WLAN, wenn das WLAN-Signal mindestens** (Standard -70 dBm). Er bleibt immer mindestens 5 dBm über dem Verlassen-Pegel, damit Auto nicht hin und her springen kann; das Toolkit sagt es, wenn es einen der beiden verschiebt, um den Abstand zu halten.
+
+Eine Live-Zeile über den Reglern zeigt das aktuelle WLAN- und 4G-Signal des Mähers und, während ein Auto-WLAN-Bild läuft, dessen Bildrate und verlorene Bilder, sodass Sie einen Pegel mit der echten Zahl vor Augen wählen. **Standardwerte wiederherstellen** setzt einen Mäher auf das Verhalten vor 2.1.5 zurück. dBm ist die Signalstärke: näher an 0 ist stärker, -65 dBm stark, -95 dBm sehr schwach.
 
 ## 🌍 Konto ✅
 
@@ -79,34 +87,11 @@ Melde dich aus **jeder Region** an — USA, Europa, Sydney, Hongkong — und in 
 **Abmelden**, um Region oder Konto zu wechseln. Wenn dein Mäher nicht in der Liste erscheint, liegt es fast immer an
 der Region. Siehe **[Erster Start und Anmeldung](First-Run-and-Sign-In-de)**.
 
-## 📶 Kamera — Signalpegel 🧰
-
-*(v1.56)* Wann die Live-Kamera neu verbindet und wann **Auto** zwischen WLAN und 4G wechselt, waren
-bisher feste Zahlen im Toolkit. Jetzt legst du sie selbst fest, **je Mäher**, und sie werden im
-Toolkit selbst gespeichert — jeder Browser und jedes Telefon, an dem du dich anmeldest, nutzt also
-dieselben Pegel, und ein Update behält sie. Die Standardwerte sind genau das, was das Toolkit getan
-hat, bevor es diese Regler gab, es ändert sich also nichts, bis du einen Regler bewegst.
-
-| Regler | Standard | Was er tut |
-|---|---|---|
-| **Nur WLAN — neu verbinden, wenn das WLAN-Signal mindestens** | -70 dBm | Nach einem Bildverlust im Modus Nur WLAN wartet das Toolkit, bis der Mäher in deinem Netzwerk zweimal hintereinander mit diesem Signal oder besser antwortet, und verbindet dann von selbst neu. Senke ihn (Richtung -95 dBm), wenn dein Mäher in einem Teil des Gartens mit schwachem Signal arbeitet und die Kamera dort nie zurückkam. |
-| **Vor jedem 4G-Versuch auf ein 4G-Mindestsignal warten** | Aus | Aus: ein verlorenes 4G-Bild wird alle 5 Sekunden erneut versucht, egal wie das Signal ist. Ein: jeder Versuch wartet zuerst, bis das 4G-Signal des Mähers den Regler erreicht, der dann erscheint (Standard -90 dBm). Ein Mäher, der keinen 4G-Wert meldet, versucht es trotzdem pünktlich. |
-| **Auto — WLAN zugunsten von 4G verlassen bei** | Verlorene Bilder, 5 pro Sekunde | Was Auto dazu bringt, das WLAN-Bild aufzugeben. **Verlorene Bilder** beurteilt das Bild selbst: zwei Sekunden in Folge, in denen mehr Bilder als der Reglerwert gegenüber der normalen Rate verloren gehen (das Bild läuft mit etwa 10 Bildern pro Sekunde, 5 ist also die Hälfte), wechseln zu 4G. **WLAN-Signal (dBm)** beurteilt das vom Mäher gemeldete Signal: drei Messwerte in Folge auf oder unter dem Regler wechseln, und ein Signal, das beim Öffnen der Kamera schon so niedrig ist, geht direkt auf 4G. Ein Bild unter 3 Bildern pro Sekunde ist immer ein Grund zu wechseln. |
-| **Auto — zurück zu WLAN, wenn das WLAN-Signal mindestens** | -70 dBm | Während Auto auf 4G ist, prüft es alle 8 Sekunden; zwei Prüfungen in Folge mit diesem Signal oder besser holen das Bild zurück auf WLAN und beenden den Mobilfunkdaten-Verbrauch. Bleibt immer mindestens 5 dBm über dem Verlassen-Pegel, damit Auto nicht hin- und herspringen kann — bewegst du einen Regler, folgt der andere, und das Toolkit sagt es dir. |
-
-**Gerade jetzt** zeigt die aktuellen WLAN- und 4G-Werte des Mähers (und, während ein Auto-WLAN-Bild
-läuft, dessen Bildrate und verlorene Bilder), damit du einen Pegel mit der echten Zahl vor Augen
-einstellst. **Standardwerte wiederherstellen** setzt diesen Mäher auf die Zahlen oben zurück.
-
-dBm ist die Signalstärke, und sie ist negativ: **näher an 0 ist stärker** — -65 dBm ist stark,
--95 dBm sehr schwach. Die Live-Kamera selbst und die Wahl Auto / WLAN / 4G findest du auf der
-**[Fernsteuerung](Remote-Tab-de)**.
-
 ## 🌙 Nachts mit Licht fahren 🧰
 
 Das ist der eigene **Scheinwerfermodus** des Mähers (dieselbe Einstellung wie in der Lymow-App), von hier aus gesetzt.
 Das Toolkit schreibt das Fenster **auf den Mäher**, prüft, dass der Mäher es übernommen hat, und der Mäher führt es
-dann selbst aus — ob das Toolkit offen ist oder nicht. *(v1.60)*
+dann selbst aus — ob das Toolkit offen ist oder nicht. *(v2.7)*
 
 Wähle einen **Modus**:
 
@@ -196,7 +181,7 @@ als gespeichert, wenn der Mäher es bestätigt.
 Die Dropdowns zeigen nicht mehr „Auswählen…“ — jedes beginnt mit der echten Einstellung deines Mähers. Bis der Mäher
 eine gemeldet hat, wartet das Bedienelement, statt einen Wert zu zeigen, den er nicht bestätigt hat.
 
-## 📱 Handy und Fernzugriff 🧰
+## 📱 Handy-Zugriff & Benachrichtigungen 🧰
 
 Ein kostenloser, sicherer Link, um das Toolkit von überall zu erreichen — **kein Konto anlegen, keine Router-Einrichtung,
 keine Portweiterleitung** — plus ein **QR-Code**, um es wie eine App auf den Startbildschirm deines Handys zu legen.
@@ -207,6 +192,13 @@ Die Adresse ist **dauerhaft**: Sie bleibt nach einem Neustart des Mähers oder d
 👉 **[Fernzugriff und dein Handy](Remote-Access-and-Phone-de)** — einschließlich dessen, was das für die Sicherheit
 bedeutet, und wie du ihn abschaltest.
 
+**Push-Benachrichtigungen** liegen im selben Abschnitt: Benachrichtigungen auf dem Sperrbildschirm ohne App und ohne Home
+Assistant, über den eigenen Browser des Handys, kostenlos. Schalte sie vom Handy aus ein: Öffne das Toolkit über seinen
+https-Fernzugriffs-Link, lege es auf den Startbildschirm (ein Tipp auf Android; zwei Tipps auf dem iPhone, auf der Seite gezeigt)
+und drücke **Für dieses Handy einschalten**. Dieselben Nachrichten und dieselbe Liste **Welche Benachrichtigungen** wie beim
+Home-Assistant-Kanal; nur ein Kanal gleichzeitig. Ganze Seite: **[Push-Benachrichtigungen](Push-Notifications-de)**.
+
+
 ## 🌱 Schwellenwerte der Zonenfrische 🧰
 
 Nach wie vielen Tagen eine Zone orange wird, und nach wie vielen rot. Beschrieben in
@@ -214,7 +206,10 @@ Nach wie vielen Tagen eine Zone orange wird, und nach wie vielen rot. Beschriebe
 
 ## 🛰 RTK-Präzision und Verbindungsgrenzen 🧰
 
-Wie präzise der GPS-Fix sein muss, bevor das Toolkit den Mäher pausiert, und was bei einer abgebrochenen Funkverbindung passiert – beides **pro Zone oder Kanal** einstellbar, nicht nur global, plus jeweils ein Abstand „In Dock-Nähe überspringen“. Diese Steuerungen liegen in den Einstellungen **Präzisions-Heatmap (🛰)** und **Link-Heatmap (📡)** der Karte, wo du die Zonen sehen und auswählen kannst. *(v1.55)* Jeder Wächter läuft über seinen eigenen Schalter – er braucht den Hauptschalter unter Warnungen & Fehler nicht mehr.
+Wie präzise der GPS-Fix sein muss, bevor das Toolkit den Mäher pausiert, und was bei einer abgerissenen Funkverbindung
+passiert — beides **pro Zone oder Verbindungsweg** einstellbar, nicht nur global, plus jeweils ein Abstand „nahe der
+Ladestation überspringen“. Diese Bedienelemente findest du in den Einstellungen der **Präzisions-Heatmap (🛰)** und der
+**Verbindungs-Heatmap (📡)** auf der Karte, wo du die Zonen sehen und auswählen kannst.
 
 👉 **[RTK- und Verbindungs-Heatmaps](RTK-and-Link-Heat-Maps-de)**
 
@@ -264,4 +259,5 @@ Manches ist dort, wo du es benutzt, und nicht in den Einstellungen:
 | Messerdrehzahl pro Zone, RTK-Grenzen pro Zone | Overlay-Einstellungen der Karte — **[RTK-Heatmaps](RTK-and-Link-Heat-Maps-de)** |
 | Farbe der Mähspur und Löschen | Die Overlay-Zeile auf der Karte — **[Übersicht](Overview-Tab-de)** |
 | Kamera-Wahl WiFi/4G | **[Tab „Fernsteuerung“](Remote-Tab-de)** |
+| Kamera-Signalpegel — Neuverbindungspegel, 4G-Minimum, wann Auto geht und zurückkommt | Abschnitt **Kamera** oben |
 | Zeitpläne | **[Kalender](Calendar-and-Scheduling-de)** |

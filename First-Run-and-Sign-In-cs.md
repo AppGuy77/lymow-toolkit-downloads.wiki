@@ -74,7 +74,7 @@ záleží na tom, kde právě sedíte:
     telefonu. Mějte heslo ke Googlu připravené k jednorázovému napsání.
   - Vše ostatní se dokončí samo — nic se nekopíruje ani nevkládá.
 
-### Přihlásit se přes Apple *(v1.59)*
+### Přihlásit se přes Apple *(v2.5)*
 
 Pro účty aplikace Lymow, které jsou účty Apple. Funguje všude tam, kde funguje přihlášení přes Google — na Windows,
 macOS, Linuxu, v Dockeru i v doplňku pro Home Assistant — a dokončí se stejným způsobem:

@@ -77,8 +77,10 @@ Perché sono due cose diverse, e il numero che il robot riporta è la prima. La 
 **Posso impostare le protezioni in modo diverso nelle varie parti del giardino?**
 Sì — entrambe, per zona e per corridoio. I limiti di precisione possono essere più larghi all'aperto e più stretti vicino a una strada; alla protezione collegamento si può dire di ignorare i segnali deboli, o di non mettere affatto in pausa, in una zona morta LoRa confermata dove il robot si orienta bene con la telecamera. Dove le zone si sovrappongono vince l'impostazione più severa. Vedi **[Mappe di calore RTK e collegamento](RTK-and-Link-Heat-Maps-it)**.
 
-**La mia base è dentro un garage e il robot non esce. Cosa imposto?**
-Alza **Salta vicino alla base** — disponibile sia per la protezione precisione sia per la protezione collegamento, fino a 100 m. Dentro quel raggio le protezioni restano zitte, ed è corretto: il rientro e la partenza di Lymow usano la telecamera, non la posizione satellitare.
+**La mia base è in un garage e il robot non parte. Cosa imposto?**
+Alza **Ignora vicino alla base** — disponibile per la protezione di precisione e per quella del collegamento, fino a
+15 m. Dentro quel raggio le protezioni restano silenziose, ed è corretto: l’aggancio e la partenza propri di Lymow
+usano la telecamera, non il fix satellitare.
 
 **Ho aperto una finestra delle impostazioni solo per guardare e ora le mie impostazioni sono cambiate.**
 Usa **Annulla** invece di Fatto — ogni finestra delle impostazioni ce l'ha, e rimette tutto esattamente com'era, compresi i colori della mappa e gli interruttori dei livelli. (Queste finestre applicano le modifiche in tempo reale, così l'anteprima della mappa si aggiorna mentre trascini: ecco perché esiste Annulla.)
@@ -87,7 +89,9 @@ Usa **Annulla** invece di Fatto — ogni finestra delle impostazioni ce l'ha, e 
 La freschezza accredita solo le zone che un taglio **completato** ha effettivamente riportato come tagliate. Non tira mai a indovinare. Un taglio interrotto non conta.
 
 **Perché la foto satellitare è spostata rispetto alle mie zone?**
-Le immagini satellitari sono in genere fuori di qualche metro. Usa **🔓 Blocca / allinea immagini** per trascinare la *foto* al posto giusto — **le tue zone non si muovono mai**, e l'allineamento viene ricordato. Viene salvato nel Toolkit per il giardino e la fonte di immagini, così ogni browser, e ogni robot in quel giardino, mostra la stessa foto allineata.
+Le immagini satellitari sono di solito spostate di qualche metro. Usa **🔓 Blocca / allinea immagini** per trascinare la
+*foto* al posto giusto — **le tue zone non si spostano mai**. L'allineamento è un'unica impostazione per posizione, condivisa
+da tutti i robot che vi si trovano, da ogni browser e dalle mini-mappe delle telecamere.
 
 **Posso tagliare zone di due mappe diverse in un'unica sessione?**
 Sì — **Usa più mappe**. Entrambe le mappe devono condividere la stessa base e la stessa stazione base RTK. L'app ufficiale non può farlo affatto.
@@ -111,7 +115,7 @@ Attiva **entrambi**: **multicast routing** (di solito LAN → IPTV) e **IGMP Sno
 
 Puoi capire che è questa la causa quando **anche la telecamera Wi-Fi dell'app ufficiale Lymow fallisce** — ha bisogno della stessa cosa. Dettagli e un esempio funzionante: **[Risoluzione dei problemi](Troubleshooting-it)**.
 
-Il Toolkit prova prima il proprio relay («WiFi tramite Toolkit»: il Toolkit preleva l'immagine
+Dalla v2.1.8 il Toolkit prova prima il proprio relay («WiFi tramite Toolkit»: il Toolkit preleva l'immagine
 della telecamera sulla tua rete di casa e te la passa), quindi di solito anche un router che blocca il
 multicast ottiene comunque un'immagine WiFi — il 4G è solo l'ultima risorsa.
 

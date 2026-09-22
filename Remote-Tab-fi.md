@@ -10,7 +10,13 @@ Katso leikkurin kameran kautta ja aja sitä itse.
 
 ## Livekamera ja ajaminen 🧰
 
-Katso suoraa kamerakuvaa ja aja näytön ohjaussauvalla. **Nuolet avautuvat vasta, kun kamera on oikeasti suorana**, joten näet aina, minne lähetät robotin. *(v1.55)* **Ei kuvaa, ei ajoa:** robottia voi ajaa vain, kun suoraa kuvaa tulee – sama sääntö, joka terillä on aina ollut – ja se pakotetaan palvelimella, ei vain selaimessa. Jähmettynyt kuva poistaa ohjaussauvan käytöstä sekunneissa, pysäyttää terät ja poistuu kauko-ohjauksesta. Käännä puhelin – tai napsauta tietokoneella kuvan **⛶**-painiketta – saadaksesi koko näytön näkymän sijaintikartalla. Puhelimissa tämä on puhelimen **aito koko näyttö** (selaimen palkit katoavat; iPhone voi pyytää yhtä napautusta). Jos puhelin poistuu koko näytöstä – näppäimistö, ilmoitus, vahinkopyyhkäisy – kuvan keskellä oleva **⛶**-painike tuo sinut suoraan takaisin. **✕ Poistu** pysyy poissa, kunnes käännät uudelleen tai napautat itse **⛶**.
+Katso livekameraa ja aja näytöllä olevalla ohjaussauvalla. **Nuolet avautuvat vasta, kun
+kamera on oikeasti käynnissä**, joten näet aina, minne olet leikkuria lähettämässä. Käännä puhelin —
+tai napsauta kuvassa olevaa **⛶**-painiketta tietokoneella — saadaksesi koko näytön näkymän ja sijainnin
+pienoiskartan. Puhelimessa tämä on puhelimesi **aito koko näyttö** (selaimen palkit katoavat;
+iPhone saattaa pyytää yhtä napautusta). Jos puhelin poistuu koko näytön tilasta — näppäimistö, ilmoitus tai
+vahinkopyyhkäisy — kuvan keskellä oleva **⛶**-painike palauttaa sinut suoraan takaisin. **✕ Poistu**
+-painikkeen painaminen pitää sinut poissa, kunnes käännät puhelimen uudelleen tai napautat itse **⛶**.
 
 **Ajonopeutta** voi säätää suoraan Kauko-ohjaus-välilehdellä.
 
@@ -27,23 +33,18 @@ Kamera lähettää kuvaa riippumatta siitä, onko leikkuri kotisi **WiFi**-verko
 - Se **käyttää ensin WiFiä** (ei mobiilidataa) ja siirtyy itse 4G:hen, palaten WiFiin heti kun
   leikkuri on taas sen kautta tavoitettavissa.
 - Tila **kertoo aina, kumpaa käytät**, joten tiedät, milloin kulutat mobiilidataa.
-- **Kodin ulkopuolella tai kun suora yhteys ei muodostu, kuva tulee ”Toolkitin kautta”** (v1.56.2):
+- **Kodin ulkopuolella tai kun suora yhteys ei muodostu, kuva tulee ”Toolkitin kautta”** (v2.1.8):
   Toolkit hakee leikkurin kameran kuvan kotiverkkosi kautta ja välittää sen sinulle omalla sisäänkirjautuneella
   yhteydellään — etälinkin, Home Assistantin ja Nabu Casan kautta. Suojatut sivut purkavat sen ohjelmallisesti,
   iPhonet toistavat sen Apple HLS -muodossa, ja Windows-tietokone tavallisella `http://`-sivulla (Home Assistant
   lähiverkossa, `http://<address>:8787`) toistaa sen WebRTC:llä Toolkit-tietokoneen portin **8788** kautta (UDP + TCP),
   jonka Windows-asennusohjelma avaa. Kun välitys ei voi näyttää kuvaa, tila kertoo tarkalleen miksi.
-- **Kamerayhteys**-säädin (**Auto / Wi-Fi / 4G**) antaa pakottaa sen. Jätä se **Auto**-tilaan tai valitse **4G**, jos robottisi toimii vain mobiiliverkossa. Se on molemmissa kameranäkymissä ja koko näytössä. *(v1.55)* Valintasi tallennetaan palvelimelle, joten jokainen selain ja puhelin avautuu viimeksi valittuun tilaan.
-- *(v1.55)* **Kamera yhdistää uudelleen itsestään** kadonneen tai jähmettyneen kuvan jälkeen
-  jokaisessa yhteystilassa: se yrittää **5 sekunnin välein** – vain Wi-Fi -tilassa heti, kun robotin
-  oma Wi-Fi-signaali saavuttaa Wi-Fi-tasosi (**-70 dBm**, ellet muuttanut sitä) – ja näyttää
-  odottaessaan signaalilukeman. Se jatkaa yrittämistä niin kauan kuin kamera on auki.
-- *(v1.56)* **Signaalitasot asetat itse**, leikkurikohtaisesti, kohdassa **Asetukset → Kamera**:
-  Wi-Fi-signaali, jolla vain Wi-Fi yhdistää uudelleen, valinnainen 4G-vähimmäissignaali ennen jokaista
-  4G-yritystä, sääntö, jolla Automaattinen jättää Wi-Fin 4G:n hyväksi (pudonneet kuvat sekunnissa tai
-  Wi-Fi-signaalitaso, kummallakin oma liukusäädin), ja Wi-Fi-signaali, jolla Automaattinen palaa.
-  Reaaliaikainen rivi näyttää leikkurin nykyiset Wi-Fi- ja 4G-lukemat, joten valitset tason oikean
-  luvun perusteella. Katso **[Asetukset](Settings-Tab-fi)**.
+- **Kamerayhteys**-valinnalla (**Auto / Wi-Fi / 4G**) voit pakottaa sen. Jätä se **Auto**-tilaan,
+  tai valitse **4G**, jos leikkurisi toimii aina vain mobiiliverkossa. Se on molemmissa kameranäkymissä, koko
+  näytön tilassa ja ruudukon jokaisessa kamerassa — yksi asetus leikkuria kohden, tallennettu palvelimelle, joten
+  se on sama jokaisella laitteella jolla kirjaudut sisään ja palaa aina viimeisimpään valintaasi. Leikkuri jota
+  et ole koskaan asettanut käyttää Auto-tilaa.
+- **Signaalitasot ovat sinun** (v2.1.5). Oletuksena kuva yhdistää uudelleen, kun leikkurin WiFi näyttää -70 dBm tai parempaa, ja Auto poistuu WiFistä, kun kuva menettää noin puolet kuvistaan. Jos leikkurisi toimii heikommalla signaalilla osassa pihaa, avaa **Asetukset → Kamera** ja siirrä liukusäätimiä: WiFi-uudelleenyhdistystaso (-95…-65 dBm), valinnainen 4G-vähimmäissignaali ennen jokaista 4G-yritystä, sääntö jolla Auto poistuu WiFistä (pudonneet kuvat sekunnissa tai WiFi-signaalitaso) sekä taso, jolla Auto palaa. Asetetaan leikkurikohtaisesti ja tallennetaan Toolkitiin, joten jokainen laite, jolla kirjaudut, käyttää samoja tasoja ja päivitys säilyttää ne. Live-rivi näyttää leikkurin nykyisen signaalin valinnan aikana.
 
 > ### 📍 Sillä, mihin asennat Toolkitin, on merkitystä — vain kameran kannalta
 > Kaikki muu kulkee pilven kautta, joten Toolkit voi sijaita **millä tahansa aina päällä olevalla,
@@ -66,7 +67,8 @@ Kamera lähettää kuvaa riippumatta siitä, onko leikkuri kotisi **WiFi**-verko
   leikkuri latausasemalta pois otettuna.
 - 4G-käynnistystä valvotaan: jos videokuvaa ei tule, se yrittää automaattisesti **kerran** uudelleen ja
   kertoo sitten selvästi, ettei se voinut käynnistyä, sen sijaan että se jäisi ikuisesti pyörimään.
-- Kesken katkeava syöte ilmoittaa **”yhteys katkesi”** sen sijaan, että näyttäisi yhä käynnistyvältä, ja *(v1.55)* yhdistää uudelleen itsestään 5 sekunnin välein.
+- Kesken lähetyksen katkeava kuva ilmoittaa **”yhteys katkesi”** sen sijaan, että näyttäisi vielä
+  käynnistyvän.
 
 Lisää sivulla **[Vianmääritys](Troubleshooting-fi)**.
 
@@ -108,10 +110,12 @@ terämoottorin kunnon testaamiseen.
 Teho, Turbo — joten Toolkit näyttää nimet keksittyjen rpm-arvojen sijaan. (Todellinen *mitattu*
 rpm, jolla terä oikeasti pyörii, näkyy **[Lisätiedot](Advanced-Data-Tab-fi)**-diagnostiikassa.)
 
-**Se, minkä näet, on se, mitä terät tekevät.** Terien nopeuden näyttö näyttää leikkurin todellisen
-tilan, ei sitä, mikä sattuu olemaan valittuna pudotusvalikossa — Turbon valitseminen ilman Käytä-painikkeen
-painamista ei väitä terien olevan Turbossa. Kun nopeutta ei terien manuaalisen pyörimisen aikana todella voida
-tietää, Toolkit **pysäyttää ne** sen sijaan, että näyttäisi tuntemattoman arvon.
+**Terien nopeus on neljä painiketta** — Eco, Vakio, Teho, Turbo. Valitse yksi ja paina sitten **Käytä**.
+
+**Näet sen, mitä terät oikeasti tekevät.** Terien pyöriessä palava painike on se nopeus, jolla ne
+todella pyörivät, ei se, jonka valitsit — Turbon painaminen ilman Käytä-painiketta ei
+väitä terien olevan Turbossa. Jos nopeutta ei aidosti voida tietää terien pyöriessä
+manuaalisesti, Toolkit **pysäyttää ne** sen sijaan, että näyttäisi tuntemattoman arvon.
 
 ### Säätimet koko näytön kamerassa (vain Kauko-ohjaus-välilehdellä)
 
@@ -165,13 +169,13 @@ Nämä ovat myös virallisessa sovelluksessa, joten ne ovat oikeita leikkuriaset
 - **4G-/mobiiliverkon varayhteys** — kytke leikkurin mobiiliyhteys päälle tai pois.
 - **Valo** — kameran pyöreä 💡-painike sytyttää tai sammuttaa valot. Se näyttää sen, mitä
   **leikkuri itse** ilmoittaa: napautuksesi pidetään voimassa, kunnes leikkurin oma myöhempi ilmoitus vahvistaa sen, ja jos
-  leikkuri pudottaa komennon, Toolkit lähettää sen uudelleen, enintään kolme kertaa, ennen kuin se näyttää leikkurin
+  leikkuri pudottaa komennon, Toolkit lähettää sen uudelleen, enintään kolme kertaa, ennen kuin näyttää leikkurin
   tilan ja kertoo siitä tapahtumalokissa. Nopeat napautukset päättyvät siihen, mihin viimeinen napautuksesi jäi, ja painike
-  sykkii, kun komento on matkalla. Katkoviivainen painike tarkoittaa, että leikkuri ei ole vielä ilmoittanut valonsa
-  tilaa ja sitä kysytään. **Kun leikkuri lataa latausasemalla, se pitää oman valonsa sammuksissa**, joten
-  napautukseen vastataan silloin ”Valot pysyvät sammuksissa latauksen aikana” komennon lähettämisen sijaan; Odottaa-tilassa, leikatessa
-  ja kauko-ohjauksessa valo toimii. Leikkuri sytyttää valonsa itse jokaisella matkalla takaisin
-  latausasemalle; Toolkit ei koskaan sammuta sitä — leikkuri tarvitsee sitä nähdäkseen latausaseman. *(v1.60)*
+  sykkii, kun komento on matkalla. Katkoviivainen painike tarkoittaa, ettei leikkuri ole vielä ilmoittanut valonsa
+  tilaa ja sitä kysytään. **Kun leikkuri latautuu latausasemassa, se pitää oman valonsa sammuksissa**, joten
+  napautus vastaa silloin ”Valot pysyvät sammuksissa latauksen aikana” komennon lähettämisen sijaan; Odottaa-tilassa, leikatessa
+  ja kauko-ohjauksessa valo toimii. Leikkuri sytyttää valonsa jokaisella paluumatkalla
+  latausasemalle; Toolkit ei koskaan sammuta sitä — leikkuri tarvitsee sitä nähdäkseen latausaseman. *(v2.7)*
 
 Sama painike on leikkurin tilan vieressä **[Yleiskuvassa](Overview-Tab-fi)**. Ajastettuja valoja
 varten katso **Aja yöllä valot päällä** kohdassa **[Asetukset](Settings-Tab-fi)** — se aikataulu on

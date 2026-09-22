@@ -93,6 +93,27 @@ internet en een machine met messen staat.
 Er is geen gedeeld account en geen externe dienst die je Lymow-inloggegevens bewaart — de
 link tunnelt gewoon naar *jouw* Toolkit — maar de blootstelling is echt, dus zorg dat het wachtwoord telt.
 
+### Wat je firewall te zien krijgt
+
+Toegang onderweg is **één uitgaande SSH-verbinding** van de computer waarop de toolkit draait naar
+**`relay.lymowtk.cc`, poort 2222** — een omgekeerde tunnel die open blijft zolang de schakelaar aan staat. Aan jouw kant
+luistert niets naar inkomende verbindingen, en er gaat geen poort open op je router. Beveiligingsproducten
+zoals Firewalla kunnen hem tonen als een blijvende SSH-clientverbinding; dat is de toolkit.
+De naam die een firewall ernaast zet is het eigen adres van de relayserver.
+
+De toolkit **controleert de identiteit van de relay** bij elke verbinding. Hij pint de SSH-hostsleutel van de relay —
+gepubliceerd door de broker van de toolkit en ook meegeleverd in de toolkit — en weigert te verbinden als de
+sleutel ooit afwijkt, zodat niets zich tussen jouw toolkit en de relay kan plaatsen. De vingerafdruk van de relay,
+als je hem zelf wilt controleren:
+
+```
+SHA256:PSTo1ssm3beH/0Q4asoFhqU9pafA2Na16D3YlzUsDTg  (ED25519)
+ssh-keyscan -p 2222 -t ed25519 relay.lymowtk.cc | ssh-keygen -lf -
+```
+
+Een afwijking verschijnt als ❌ **Identiteit van de relay klopt niet — verbinding geweigerd** naast de schakelaar Toegang onderweg.
+De toolkit controleert de gepubliceerde sleutel elke minuut opnieuw en verbindt vanzelf weer zodra ze weer overeenkomen.
+
 ### Uitzetten
 
 Zet de link op afstand uit in **[Instellingen](Settings-Tab-nl)**. Op Linux en macOS kun je het installeren

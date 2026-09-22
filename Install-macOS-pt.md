@@ -74,8 +74,8 @@ de novo; encerrá-lo não o desativa.
 
 ## Iniciar sessão com o Google ou a Apple
 
-O início de sessão com e-mail e palavra-passe simplesmente funciona. **«Iniciar sessão com o Google»** e **«Iniciar sessão com a Apple»** precisam de um navegador para apanhar
-a resposta do início de sessão, e o `install.sh` configura isso por si:
+O início de sessão com e-mail e palavra-passe simplesmente funciona. **«Iniciar sessão com o Google»** e **«Iniciar sessão com a Apple»** precisam de um
+navegador para apanhar a resposta do início de sessão, e o `install.sh` configura isso por si:
 
 - Cria uma pequena aplicação auxiliar — **"Lymow Sign-In.app"**, criada no seu próprio Mac durante a
   instalação — que apanha a resposta. Da primeira vez, o seu navegador pede autorização para abrir

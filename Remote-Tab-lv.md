@@ -10,16 +10,13 @@ Vērojiet caur pļāvēja kameru un vadiet to pats.
 
 ## Tiešraides kamera un braukšana 🧰
 
-Skatieties tiešraides kameru un vadiet pļāvēju ar ekrāna kursorsviru. **Bultiņas atbloķējas tikai tad, kad
-kamera patiešām darbojas**, lai jūs vienmēr redzētu, kurp to sūtāt. *(v1.55)* **Nav attēla,
-nav braukšanas:** pļāvēju var vadīt tikai tad, kamēr pienāk tiešraides attēls — tas pats noteikums, kas asmeņiem
-ir bijis vienmēr — un tas tiek nodrošināts serverī, ne tikai pārlūkā. Sastindzis
-attēls dažu sekunžu laikā atspējo kursorsviru, aptur asmeņus un iziet no tālvadības. Pagrieziet tālruni —
-vai datorā noklikšķiniet uz pogas **⛶** uz attēla — pilnekrāna skatam ar pozīcijas
-minikarti. Tālruņos tas ir jūsu tālruņa **īstais pilnekrāns** (pārlūka joslas pazūd;
-iPhone var prasīt vienu pieskārienu). Ja tālrunis iziet no pilnekrāna — tastatūra, paziņojums,
-nejaušs vilkums — centrēta poga **⛶** uz attēla atved jūs tieši atpakaļ. Nospiežot
-**✕ Iziet**, jūs paliekat ārā, līdz atkal pagriežat tālruni vai pats pieskaraties **⛶**.
+Vērojiet tiešraides kameru un vadiet ar ekrāna kursorsviru. **Bultas atbloķējas tikai tad, kad
+kamera patiešām ir tiešraidē**, tāpēc jūs vienmēr redzat, kurp to sūtāt. Pagrieziet tālruni —
+vai datorā uzklikšķiniet **⛶** pogu uz attēla — lai iegūtu pilnekrāna skatu ar pozīcijas
+minikarti. Tālruņos šis ir jūsu tālruņa **īstais pilnekrāns** (pārlūkprogrammas joslas pazūd;
+iPhone var lūgt vienu pieskārienu). Ja tālrunis izlec no pilnekrāna — tastatūra, paziņojums,
+nejaušs pavilkums — centrēta **⛶** poga uz attēla aizved jūs tieši atpakaļ. Nospiežot
+**✕ Iziet**, tas paliek ārā, līdz atkal pagriežat tālruni vai pats uzsitat **⛶**.
 
 **Braukšanas ātrums** ir regulējams turpat cilnē “Tālvadība”.
 
@@ -37,26 +34,18 @@ Kamera straumē neatkarīgi no tā, vai pļāvējs ir jūsu mājas **Wi-Fi** tī
   Wi-Fi tajā brīdī, kad pļāvējs tur atkal ir sasniedzams.
 - Statuss **vienmēr pasaka, kurā no tiem esat**, tāpēc jūs zināt, kad tērējat
   mobilos datus.
-- **Ārpus mājām vai tad, kad tiešais savienojums neizveidojas, attēls nāk “caur Toolkit”** (v1.56.2): Toolkit
+- **Ārpus mājām vai tad, kad tiešais savienojums neizveidojas, attēls nāk “caur Toolkit”** (v2.1.8): Toolkit
   paņem pļāvēja kameras attēlu jūsu mājas tīklā un pārraida to jums pa savu pieteikto savienojumu — caur
   attālo saiti, Home Assistant un Nabu Casa. Drošās lapas to atkodē programmatūriski, iPhone to atskaņo kā
   Apple HLS, bet Windows dators, kas lapu atver ar vienkāršu `http://` (Home Assistant lokālajā tīklā,
   `http://<address>:8787`), to atskaņo pa WebRTC caur Toolkit datora portu **8788** (UDP + TCP), ko atver
   Windows instalētājs. Kad relejs attēlu parādīt nevar, statuss precīzi pasaka, kāpēc.
-- Vadīkla **Kameras saite** (**Auto / Wi-Fi / 4G**) ļauj to uzspiest. Atstājiet to uz **Auto**
-  vai izvēlieties **4G**, ja jūsu pļāvējs vienmēr darbojas tikai mobilajā tīklā. Tā ir abos kameras skatos un
-  pilnekrānā. *(v1.55)* Jūsu izvēle tiek saglabāta serverī, tāpēc katrs pārlūks un tālrunis atveras
-  pēdējā izvēlētajā režīmā.
-- *(v1.55)* **Kamera atkārtoti savienojas pati** pēc zaudēta vai sastinguša attēla, katrā
-  savienojuma režīmā: tā mēģina **ik pēc 5 sekundēm** — režīmā tikai Wi-Fi, tiklīdz pļāvēja paša Wi-Fi
-  signāls sasniedz jūsu Wi-Fi līmeni (**-70 dBm**, ja vien jūs to nemainījāt) — un gaidot rāda
-  signāla tiešo rādījumu. Tā turpina mēģināt tik ilgi, kamēr kamera ir atvērta.
-- *(v1.56)* **Signāla līmeņus iestatāt jūs paši**, katram pļāvējam, sadaļā **Iestatījumi → Kamera**:
-  Wi-Fi signāls, pie kura tikai Wi-Fi atkārtoti savienojas, neobligāts minimālais 4G signāls pirms
-  katra 4G mēģinājuma, noteikums, pēc kura Auto pamet Wi-Fi par labu 4G (zaudētie kadri sekundē vai
-  Wi-Fi signāla līmenis, katram savs slīdnis), un Wi-Fi signāls, pie kura Auto atgriežas. Tiešraides
-  rinda rāda pļāvēja pašreizējos Wi-Fi un 4G rādījumus, lai līmeni izvēlētos pēc īstā skaitļa. Skatiet
-  **[Iestatījumi](Settings-Tab-lv)**.
+- Vadīkla **Kameras savienojums** (**Auto / Wi-Fi / 4G**) ļauj to piespiest. Atstājiet to **Auto**
+  vai izvēlieties **4G**, ja jūsu pļāvējs vienmēr darbojas tikai mobilajā tīklā. Tā ir abos kameras skatos,
+  pilnekrānā un pie katras režģa kameras — viens iestatījums katram pļāvējam, saglabāts serverī, tāpēc tas ir
+  vienāds katrā ierīcē, no kuras piesakāties, un vienmēr atgriežas pie jūsu pēdējās izvēles. Pļāvējs, ko nekad
+  neesat iestatījis, izmanto Auto.
+- **Signāla līmeņi ir jūsu** (v2.1.5). Pēc noklusējuma attēls atkal pieslēdzas, kad pļāvēja WiFi rāda -70 dBm vai labāku, un Auto pamet WiFi, kad attēls zaudē apmēram pusi kadru. Ja jūsu pļāvējs daļā dārza strādā ar vājāku signālu, atveriet **Iestatījumi → Kamera** un pārvietojiet slīdņus: WiFi atkalpieslēgšanās līmeni (-95 līdz -65 dBm), izvēles minimālo 4G signālu pirms katra 4G mēģinājuma, noteikumu, pēc kura Auto pamet WiFi (zaudētie kadri sekundē vai WiFi signāla līmenis), un līmeni, pie kura Auto atgriežas. Iestatīti katram pļāvējam un saglabāti Toolkit, tāpēc katra ierīce, no kuras pierakstāties, izmanto tos pašus līmeņus un atjauninājums tos saglabā. Tiešraides rinda izvēles laikā rāda pļāvēja pašreizējo signālu.
 
 > ### 📍 Tam, kur instalējat Toolkit, ir nozīme — tikai kamerai
 > Viss pārējais notiek caur mākoni, tāpēc Toolkit var atrasties **jebkurā pastāvīgi ieslēgtā datorā
@@ -79,8 +68,8 @@ Kamera straumē neatkarīgi no tā, vai pļāvējs ir jūsu mājas **Wi-Fi** tī
   nost no stacijas.
 - 4G palaišana tiek novērota: ja video nepienāk, tas automātiski atkārto mēģinājumu **vienu reizi** un pēc tam
   skaidri pasaka, ka nevarēja sākt, nevis riņķojot mūžīgi.
-- Straume, kas pārtrūkst vidū, saka **"savienojums zaudēts"**, nevis izskatās, ka tā joprojām
-  startē, un *(v1.55)* atjauno savienojumu pati ik pēc 5 sekundēm.
+- Plūsma, kas pārtrūkst straumēšanas vidū, saka **“connection lost”**, nevis izskatoties, ka tā vēl
+  sākas.
 
 Vairāk **[Problēmu novēršana](Troubleshooting-lv)**.
 
@@ -123,10 +112,12 @@ Jaudīgs, Turbo — tāpēc Toolkit rāda nosaukumus, nevis izdomātas RPM vērt
 RPM, ar kādu asmens patiešām griežas, ir redzams
 **[Papildu dati](Advanced-Data-Tab-lv)** diagnostikā.)
 
-**Tas, ko jūs redzat, ir tas, ko asmeņi dara.** Asmeņu ātruma rādījums rāda pļāvēja faktisko
-stāvokli, nevis to, kas gadās būt atlasīts nolaižamajā sarakstā — izvēloties Turbo un nenospiežot Lietot,
-tas neapgalvo, ka asmeņi ir Turbo režīmā. Ja ātrumu patiešām nevar zināt, kamēr asmeņi darbojas
-manuāli, Toolkit **tos aptur**, nevis rādot jums nezināmu vērtību.
+**Asmeņu ātrums ir četras pogas** — Eco, Standarta, Jaudīgs, Turbo. Izvēlieties vienu, pēc tam nospiediet **Lietot**.
+
+**Tas, ko redzat, ir tas, ko asmeņi dara.** Kamēr asmeņi griežas, izgaismotā poga ir ātrums, ar kādu
+tie patiešām darbojas, nevis tas, kuru izvēlējāties — nospiežot Turbo un nenospiežot «Lietot», netiek
+apgalvots, ka asmeņi darbojas ar Turbo. Ja ātrumu patiešām nav iespējams noskaidrot, kamēr asmeņi
+darbojas manuāli, Toolkit **tos aptur**, nevis rāda jums nezināmu vērtību.
 
 ### Vadīklas pilnekrāna kamerā (tikai cilnē “Tālvadība”)
 
@@ -173,14 +164,14 @@ Pieejams arī oficiālajā lietotnē, tāpēc šie ir īsti pļāvēja iestatīj
 
 - **4G / mobilā tīkla rezerves savienojums** — ieslēdziet vai izslēdziet pļāvēja mobilā tīkla savienojumu.
 - **Gaisma** — apaļā 💡 poga uz kameras ieslēdz vai izslēdz gaismas. Tā rāda to, ko ziņo
-  **pats pļāvējs**: jūsu pieskāriens tiek paturēts, līdz pļāvēja paša vēlākais ziņojums tam piekrīt, un, ja
-  pļāvējs komandu atmet, Toolkit to sūta atkārtoti — līdz trim reizēm —, pirms rāda pļāvēja
-  stāvokli un to pasaka notikumu žurnālā. Ātri pieskārieni beidzas tur, kur tos atstāja jūsu pēdējais pieskāriens, un poga
+  **pats pļāvējs**: jūsu pieskāriens tiek turēts, līdz pļāvēja paša vēlākais ziņojums tam piekrīt, un, ja
+  pļāvējs komandu nomet, Toolkit to sūta atkārtoti, līdz trim reizēm, pirms rāda pļāvēja
+  stāvokli un pasaka to notikumu žurnālā. Ātri pieskārieni beidzas tur, kur palika jūsu pēdējais pieskāriens, un poga
   pulsē, kamēr komanda ir ceļā. Poga ar pārtrauktu līniju nozīmē, ka pļāvējs vēl nav ziņojis par savu gaismu
   un tam tiek jautāts. **Kamēr pļāvējs uzlādējas stacijā, tas savu gaismu tur izslēgtu**, tāpēc
-  pieskāriens tad atbild “Uzlādes laikā gaismas paliek izslēgtas”, nevis sūta komandu; statusā “Gaida”, pļaujot
+  pieskāriens tad atbild «Uzlādes laikā gaismas paliek izslēgtas», nevis sūta komandu; statusā «Gaida», pļaujot
   un tālvadībā gaisma darbojas. Pļāvējs pats ieslēdz gaismu katrā braucienā atpakaļ uz
-  staciju; Toolkit to nekad neizslēdz — pļāvējam tā vajadzīga, lai redzētu staciju. *(v1.60)*
+  staciju; Toolkit to nekad neizslēdz — pļāvējam tā vajadzīga, lai redzētu staciju. *(v2.7)*
 
 Tā pati poga atrodas blakus pļāvēja statusam **[Pārskatā](Overview-Tab-lv)**. Par gaismām
 pēc grafika skatiet **Naktī braukt ar gaismām** sadaļā **[Iestatījumi](Settings-Tab-lv)** — šis grafiks

@@ -42,14 +42,13 @@ A nagy funkció, és az ok, amiért sokan telepítik a Toolkitet. A háttérben 
 amikor a dolgok helyreállnak. Sosem változtatja meg, amit a fűnyíró *érzékel*; azt dönti el,
 mi történjen ezután.
 
-*(v1.55)* Két **független** rendszer, mindegyik saját kapcsolóval:
+*(v1.46)* **Minden hibának saját kapcsolója és saját újraindítási próbálkozásszáma van**, a gép azon
+része szerint csoportosítva, amelyből származik. Nyisson meg egy kategóriát, hogy lássa, mit jelent az egyes
+hibák, és válassza ki, mit tegyen velük a Toolkit. Egy **kikapcsolt** hibát nem hagy figyelmen kívül – a
+fűnyíró továbbra is leáll, és továbbra is riasztást kap; csak nem indítja újra helyette.
 
-- **Biztonsági automatikus szünet** – a fűnyíró leállítása, ha hiba vagy ellenállás lép fel, miközben még halad. A kapcsolója csak ezt a két szabályt vezérli.
-- **Hibák automatikus törlése és folytatás** – törli a hibát, vár, folytat, megerősíti, hogy a fűnyíró dolgozik, és ezt legfeljebb **Kísérletek** alkalommal ismétli. **A fűnyíró által jelenthető minden hiba újraindul, hacsak ki nem zárja** a hibalistában, amely mindet a gép azon része szerint csoportosítva mutatja, ahonnan származnak. Egy sornak saját kísérletszáma lehet az általános helyett. A **kikapcsolt** hiba nincs figyelmen kívül hagyva – a fűnyíró továbbra is megáll, ön továbbra is értesítést kap; csak nem indul újra ön helyett.
-
-Az egyik rendszer kikapcsolása soha nem tiltja le a másikat. A másik kapcsolót igénylő beállítás szürke, amíg az a kapcsoló be nincs kapcsolva – mindig ugyanazon a képernyőn –, és a Toolkit egyébként nem engedi bekapcsolni.
-
-**Néhány hibához mindig önre van szükség** – megemelve, megdőlve, veszélyes lejtő, határon kívül. A **Biztonságkritikus** alatt szerepelnek, zárolva: a Toolkit semmit sem küld a fűnyírónak, amíg egyikük aktív.
+**Néhány hibához mindig szükség van Önre** – megemelve, megbillenve, veszélyes zuhanás, határon kívül. A Toolkit
+egyáltalán semmit nem küld a fűnyírónak, amíg egy ilyen aktív.
 
 Csak akkor működik, amíg a Toolkit fut, ezért fontos a mindig aktív szolgáltatás.
 
@@ -68,10 +67,21 @@ Toolkit helyben indítson újra egy leállt fűnyírót.
 ## 💾 Térképek – mentés és visszaállítás ✅
 
 Mentse el az aktuális térképet, **nevezze el** a mentéseit, **állítson vissza** egy elmentett térképet, és **másoljon
-térképet két fűnyíró között**, amelyek ugyanazt az RTK-bázist használják. Az **Összes letöltése erre a PC-re** menti
-őket a böngésző Letöltések mappájába `.zip` fájlként (csak asztali böngészőkben).
+térképet két fűnyíró között**, amelyek ugyanazt az RTK-bázist használják. A mentések felhő-visszaállítási pontok, így
+visszaállíthatja őket ugyanarra a fűnyíróra vagy egy másik, saját fűnyírójára.
 
 👉 **[Térképek, zónák és mentések](Maps-Zones-and-Backups-hu)**
+
+## 📷 Kamera — jelszintek 🧰
+
+Ha az élő kamera elveszíti a képét, magától újracsatlakozik, az Auto pedig magától vált WiFi és 4G között. A mindkettőt vezérlő szinteket itt állítja be, **fűnyírónként**, és a Toolkitben magában tárolódnak, így minden böngésző és eszköz, ahonnan bejelentkezik, ugyanazokat a szinteket használja, és a frissítés megtartja őket. Az alapértelmezett értékek pontosan azok, amit a Toolkit e beállítások előtt tett.
+
+- **Csak WiFi — újracsatlakozás, ha a WiFi-jel legalább** (alapértelmezett -70 dBm). Csökkentse -95 dBm felé, ha a fűnyírója a kert egy részén gyenge jellel dolgozik, és a kamera ott soha nem tért vissza magától.
+- **Minimális 4G-jel megvárása minden 4G-próbálkozás előtt** (alapból ki: az elveszett 4G-képet 5 másodpercenként újrapróbálja). Kapcsolja be, hogy minden próbálkozás megvárja a megjelenő csúszka 4G-szintjét.
+- **Auto — a WiFi elhagyása 4G-re ennek alapján**: **Elveszett képkockák** (alapértelmezett, 5 másodpercenként a kép normál sebességéhez képest) vagy **WiFi-jel (dBm)**. Mindkét választás saját csúszkát mutat. A 3 képkocka/másodperc alatti kép mindig ok a váltásra.
+- **Auto — vissza a WiFire, ha a WiFi-jel legalább** (alapértelmezett -70 dBm). Mindig legalább 5 dBm-mel az elhagyási szint felett marad, hogy az Auto ne ugrálhasson ide-oda; a Toolkit jelzi, ha az egyiket a távolság megtartása miatt elmozdítja.
+
+A csúszkák feletti élő sor a fűnyíró aktuális WiFi- és 4G-jelét mutatja, és amíg Auto WiFi-kép fut, annak képkockasebességét és elveszett képkockáit, így a szintet a valós számmal a szeme előtt választja. A **Visszaállítás alapértelmezettre** egy fűnyírót a 2.1.5 előtti viselkedésre állít vissza. A dBm a jelerősség: a 0-hoz közelebb erősebb, -65 dBm erős, -95 dBm nagyon gyenge.
 
 ## 🌍 Fiók ✅
 
@@ -79,35 +89,11 @@ Jelentkezzen be **bármely régióból** – USA, Európa, Sydney, Hongkong –,
 gomb a régió vagy a fiók váltásához. Ha a fűnyírója nem jelenik meg a listában, szinte mindig a régió az ok.
 Lásd: **[Első futtatás és bejelentkezés](First-Run-and-Sign-In-hu)**.
 
-## 📶 Kamera — jelszintek 🧰
-
-*(v1.56)* Az, hogy az élő kamera mikor csatlakozik újra, és az **Automatikus** mikor vált Wi-Fi és
-4G között, eddig rögzített számok voltak a Toolkitben. Most Ön állítja be őket, **fűnyírónként**, és
-magában a Toolkitben tárolódnak — így minden böngésző és telefon, ahonnan bejelentkezik, ugyanazokat
-a szinteket használja, és a frissítés megtartja őket. Az alapértelmezések pontosan azok, amit a
-Toolkit e vezérlők előtt tett, tehát semmi nem változik, amíg nem mozdít egy csúszkát.
-
-| Vezérlő | Alapértelmezés | Mit csinál |
-|---|---|---|
-| **Csak Wi-Fi — újracsatlakozás, ha a Wi-Fi-jel legalább** | -70 dBm | Csak Wi-Fi módban a kép elvesztése után a Toolkit megvárja, hogy a fűnyíró kétszer egymás után ezzel a jellel vagy jobbal válaszoljon a hálózaton, majd magától újracsatlakozik. Csökkentse (-95 dBm felé), ha a fűnyíró a kert egy részén gyenge jellel dolgozik, és a kamera ott sosem tért vissza. |
-| **Minimális 4G-jel megvárása minden 4G-próbálkozás előtt** | Ki | Ki: az elveszett 4G-képet 5 másodpercenként újrapróbálja, bármilyen is a jel. Be: minden próbálkozás előbb megvárja, hogy a fűnyíró 4G-jele elérje az ekkor megjelenő csúszkát (alapértelmezés -90 dBm). A 4G-értéket nem jelentő fűnyíró továbbra is időben próbálkozik. |
-| **Automatikus — a Wi-Fi elhagyása 4G-re ez alapján** | Elveszett képkockák, 5 másodpercenként | Mi készteti az Automatikust a Wi-Fi-kép feladására. Az **Elveszett képkockák** magát a képet ítéli meg: két egymást követő másodperc, amelyben a csúszka számánál több képkocka vész el a normál sebességhez képest (a kép körülbelül 10 képkocka/mp, tehát az 5 a fele), 4G-re vált. A **Wi-Fi-jel (dBm)** a fűnyíró által jelentett jelet ítéli meg: három egymást követő, a csúszkán vagy alatta lévő mérés vált, a kamera megnyitásakor már ilyen alacsony jel pedig egyből 4G-re megy. A 3 képkocka/mp alatti kép mindig ok a váltásra. |
-| **Automatikus — visszatérés Wi-Fi-re, ha a Wi-Fi-jel legalább** | -70 dBm | Amíg az Automatikus 4G-n van, 8 másodpercenként ellenőriz; két egymást követő ellenőrzés ezzel a jellel vagy jobbal visszahozza a képet Wi-Fi-re, és megszűnik a mobiladat-használat. Mindig legalább 5 dBm-mel az elhagyási szint felett marad, hogy az Automatikus ne ugrálhasson oda-vissza — ha az egyik csúszkát mozdítja, a másik követi, és a Toolkit szól róla. |
-
-**Most** — ez a sor a fűnyíró aktuális Wi-Fi- és 4G-értékeit mutatja (és amíg Automatikus
-Wi-Fi-kép fut, annak képkockasebességét és elveszett képkockáit), így a valós számmal a szeme előtt
-állít be szintet. Az **Alapértelmezések visszaállítása** a fenti számokra állítja vissza azt a
-fűnyírót.
-
-A dBm a jelerősség, és negatív: **a 0-hoz közelebb erősebb** — -65 dBm erős, -95 dBm nagyon
-gyenge. Maga az élő kamera, és az Automatikus / Wi-Fi / 4G választás a
-**[Távirányítás lapon](Remote-Tab-hu)** van.
-
 ## 🌙 Vezetés éjszaka lámpákkal 🧰
 
 Ez a fűnyíró saját **Fényszóró mód** beállítása (ugyanaz, mint a Lymow-alkalmazásban), innen beállítva.
 A Toolkit kiírja az időszakot **a fűnyíróra**, ellenőrzi, hogy a fűnyíró átvette, és a fűnyíró ezután
-magától futtatja – akár nyitva van a Toolkit, akár nem. *(v1.60)*
+magától futtatja – akár nyitva van a Toolkit, akár nem. *(v2.7)*
 
 Válassza ki a **Mód** beállítást:
 
@@ -198,7 +184,7 @@ mentve, ha a fűnyíró megerősíti.
 A legördülő menük már nem mutatnak „Select…” feliratot – mindegyik a fűnyíró valódi beállításáról indul. Amíg a
 fűnyíró nem jelentett egyet, a vezérlő vár, ahelyett hogy egy meg nem erősített értéket mutatna.
 
-## 📱 Telefon és távoli hozzáférés 🧰
+## 📱 Telefonos elérés és értesítések 🧰
 
 Ingyenes biztonságos kapcsolat a Toolkit eléréséhez bárhonnan – **nincs fiók létrehozása, nincs
 router-beállítás, nincs portátirányítás** –, plusz egy **QR-kód**, amellyel egy alkalmazáshoz hasonlóan
@@ -210,6 +196,13 @@ ténylegesen kapcsolódik-e, mielőtt a QR megjelenik**, így sosem olvas be egy
 👉 **[Távoli hozzáférés és a telefonja](Remote-Access-and-Phone-hu)** – beleértve, mit jelent ez a
 biztonság szempontjából, és hogyan kapcsolható ki.
 
+A **Push-értesítések** ugyanebben a szakaszban élnek: értesítések a lezárt képernyőn, alkalmazás és Home
+Assistant nélkül, a telefon saját böngészőjén keresztül, ingyen. A telefonról kapcsolja be: nyissa meg a Toolkitet a
+https távoli hivatkozásáról, adja hozzá a kezdőképernyőhöz (Androidon egy koppintás; iPhone-on kettő, az oldalon megmutatva),
+és nyomja meg a **Bekapcsolás ezen a telefonon** gombot. Ugyanazok az üzenetek és ugyanaz a **Mely értesítések** lista, mint a
+Home Assistant-csatornán; egyszerre csak egy csatorna. Teljes oldal: **[Push-értesítések](Push-Notifications-hu)**.
+
+
 ## 🌱 Frissességi küszöbök 🧰
 
 Hány nap után vált egy zóna narancssárgára, és hány nap után pirosra. A
@@ -217,7 +210,10 @@ Hány nap után vált egy zóna narancssárgára, és hány nap után pirosra. A
 
 ## 🛰 RTK-pontosság és kapcsolati korlátok 🧰
 
-Mennyire pontosnak kell lennie a GPS-fixnek, mielőtt a Toolkit szünetelteti a fűnyírót, és mit tesz a megszakadt rádiókapcsolat – mindkettő beállítható **zónánként vagy csatornánként**, nem csak globálisan, plusz mindegyikhez egy „kihagyás a dokkoló közelében” távolság. Ezek a vezérlők a térkép **Pontossági térkép (🛰)** és **Kapcsolati térkép (📡)** beállításaiban vannak, ahol a zónák láthatók és kiválaszthatók. *(v1.55)* Minden őr saját kapcsolóján fut – már nem szükséges, hogy a Figyelmeztetések és hibák főkapcsolója be legyen kapcsolva.
+Milyen pontosnak kell lennie a GPS-fixnek, mielőtt a Toolkit szünetelteti a fűnyírót, és mit tesz egy megszakadt
+rádiókapcsolat – mindkettő beállítható **zónánként vagy átjárónként**, nem csak globálisan, plusz egy „kihagyás a
+töltőállomás közelében” távolság mindegyikhez. Ezek a vezérlők a térkép **Pontossági hőtérkép (🛰)**- és **Kapcsolati
+hőtérkép (📡)**-beállításaiban találhatók, ahol láthatja és kiválaszthatja a zónákat.
 
 👉 **[RTK- és kapcsolati hőtérképek](RTK-and-Link-Heat-Maps-hu)**
 
@@ -266,4 +262,5 @@ Néhány dolog ott van, ahol használja, nem pedig a Beállításokban:
 | Zónánkénti késsebesség, zónánkénti RTK-korlátok | Térképréteg-beállítások – **[RTK-hőtérképek](RTK-and-Link-Heat-Maps-hu)** |
 | Nyírt festék színe és törlése | A rétegsor a térképen – **[Áttekintés](Overview-Tab-hu)** |
 | Kamera Wi-Fi-/4G-választása | **[Távirányító lap](Remote-Tab-hu)** |
+| Kamera jelszintek — újracsatlakozási szint, minimális 4G, mikor lép ki és tér vissza az Auto | A fenti **Kamera** szakasz |
 | Ütemezések | **[Naptár](Calendar-and-Scheduling-hu)** |

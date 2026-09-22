@@ -82,7 +82,7 @@ macOS/Windows Docker Desktop use `docker-compose.desktop.yml`. See
      `New-NetFirewallRule -DisplayName "Lymow camera 8788" -Direction Inbound -Action Allow -Protocol UDP -LocalPort 8788`
      `New-NetFirewallRule -DisplayName "Lymow camera 8788" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 8788`
      (The `.msi` installer adds these rules for you — if you removed them, this puts them back.
-     8788 carries the Wi-Fi camera picture to browsers on other PCs of your network.)
+     8788 carries the WiFi camera picture to browsers on other PCs of your network.)
    - **macOS:** System Settings → Network → Firewall → allow incoming connections.
 
 ---
@@ -133,16 +133,6 @@ tell the difference between a real problem and a quiet one.
 
 ---
 
-## 🔴 The header says "no mower selected", "could not connect" or "could not reconnect after restart"
-
-The header names the real state instead of the single word "offline". **"no mower selected — pick
-one above"** means nothing is selected on this Toolkit yet: pick a mower from the list. **"connecting…"**
-means your pick is being dialed. **"could not connect: …"** and **"could not reconnect after
-restart: …"** carry the reason the Toolkit got from the cloud — an expired sign-in, no internet, or
-another app holding the account's connection — and the same reason is in the Toolkit's log. A browser
-that has never opened on your Toolkit (a phone, the away link, a second computer) opens on the same
-mower as every other browser, so you should not have to pick one there.
-
 ## 🎯 A zone mows with the wrong pattern or settings
 
 Before v1.50.3, starting a mow could silently erase part of a zone's stored settings on the
@@ -185,15 +175,18 @@ the mower" with everything the zone will actually use.
    it goes out through the cloud instead of across your own network.
 
 2c. **A WEAK Wi-Fi signal is a different problem.** If the Toolkit says *"Wi-Fi signal too weak for
-   video"* with a reading 5 dBm or more under your Wi-Fi level (**Settings → Camera**; -75 dBm at
-   the default -70), no router setting will help — the mower's own Wi-Fi is too weak to carry a
-   video stream from where it is standing. Move the mower closer, add an access point / extender
-   near the lawn, use 4G for the camera — or, if the picture actually works at that signal in your
-   yard, lower the level. (Telemetry and commands are tiny and survive a weak link long after video
-   stops.)
+   video"* with a reading at or below **-75 dBm**, no router setting will help — the mower's own
+   Wi-Fi is too weak to carry a video stream from where it is standing. Move the mower closer, add
+   an access point / extender near the lawn, or use 4G for the camera. (Telemetry and commands are
+   tiny and survive a weak link long after video stops.)
 3. **Forcing it.** The **Camera link** control (Auto / Wi-Fi / 4G) lets you pick. If your
-   mower only ever runs on cellular, set **4G**.
-3b. **"Via Toolkit" is the relay** (v1.56.2). Away from home, through Home Assistant or Nabu Casa, or when
+   mower only ever runs on cellular, set **4G**. The choice is per mower and shared by the
+   Remote tab, the Overview camera and the grid, on every device you sign in from.
+3b. **A refused picture says why.** When the Toolkit will not show a WiFi picture, the status
+   names the reason — for example that the mower has not reported its own address yet and the
+   cloud's record for it is another mower's — and it retries by itself once the mower answers.
+   The generic "same network / multicast" advice only appears when nothing answered at all.
+3c. **"Via Toolkit" is the relay** (v2.1.8). Away from home, through Home Assistant or Nabu Casa, or when
    the direct link did not form, the Toolkit fetches the camera over your home network and relays it to you.
    If the status says *"WiFi via Toolkit refused: …"* the words after it are the Toolkit's own reason —
    for example the data drive being full (the Toolkit names its free space). An iPhone showing **"Tap to
@@ -201,12 +194,8 @@ the mower" with everything the zone will actually use.
    PC on a plain `http://` page plays the relay over WebRTC through the Toolkit computer's port 8788; *"could
    not reach the Toolkit computer's video port"* means that port is blocked on the Toolkit computer's
    firewall (the Windows installer opens it; Docker Desktop needs the `8788` mappings from the compose file).
-4. **It reconnects by itself.** *(v1.55)* A lost or frozen picture is retried every 5 seconds in
-   every link mode — Wi-Fi only waits until the mower's Wi-Fi signal reaches your Wi-Fi level, 4G only
-   retries on time (or only above a 4G level you set) — and the status line shows the live reading
-   and the level it is waiting for. *(v1.56)* Those levels, and the rule Auto uses to leave Wi-Fi
-   (dropped frames or a Wi-Fi signal level), are yours to set under **Settings → Camera**, per
-   mower. A mower that works at -85 dBm in the far corner just needs its level lowered.
+4. **It retries once by itself** on 4G, then says plainly that it couldn't start rather than
+   spinning forever. A feed that drops mid-stream says **"connection lost"**.
 5. **On macOS or Linux, before v1.44.0, the Wi-Fi camera never worked at all.** A component it
    needs (ffmpeg) was not installed, so it silently fell back to **4G — cellular data**, on every
    session. Updating fixes it — and from v1.50.2 ffmpeg is not used at all: the Wi-Fi camera runs on
@@ -247,12 +236,12 @@ created, and the **Away access** switch (next to the QR button) must be on. Full
 The mark beside the **Away access** switch alternates between ⌛ Starting and ❌ Service not running every
 few seconds, yet the mower-xxxx address still opens on your phone.
 
-Before **v1.59.1** the relay kept only one key per Lymow account. With two toolkits signed in to the same
+Before **v2.7.0** the relay kept only one key per Lymow account. With two toolkits signed in to the same
 account — a Home Assistant add-on and a PC, or a new PC while the old one still runs — each one threw the
 other off the relay about every 30 seconds, and your address kept working from whichever held it at that
 moment. The flickering toolkit was the one being refused.
 
-**Update to v1.59.1 or newer.** Both toolkits now stay registered, and the mark says what is actually
+**Update to v2.7.0 or newer.** Both toolkits now stay registered, and the mark says what is actually
 happening: **Key rejected by the relay — re-registering** heals itself within about 30 seconds; **Address in
 use by another Toolkit on this account** means the other toolkit holds your address (only one can at a
 time, and this one checks again every 30 seconds); **Relay unreachable** means this computer cannot reach the
@@ -337,10 +326,10 @@ after a restart.
 fix and the radio link are both poor right there. Turn up **Skip near the dock** — both guards have
 one, up to 100 m.
 
-**It paused seconds after leaving the dock with "Single point" on screen, and the official app said
-Fixed.** Before v1.56.3 the precision guard judged the mower's positioning flag alone, and that flag
-reads Single point for 5 to 30 seconds after every departure while the RTK receiver stays Fixed at
-centimeter precision. Since v1.56.3 the verdict comes from both readings, so update. If it still
+**It paused seconds after leaving the dock with "GPS only" on screen, and the official app said
+Fixed.** Before v2.2.2 the precision guard judged the mower's positioning flag alone, and that flag
+reads GPS only for 5 to 30 seconds after every departure while the RTK receiver stays Fixed at
+centimeter precision. Since v2.2.2 the verdict comes from both readings, so update. If it still
 happens, open the RTK logs: a row with **Fix q** 1 and **RTK** 2 is that blip, vouched for by the
 receiver; a row with **Fix** 0 or 1 and **RTK** 0 is a real loss of fix at that spot.
 
@@ -352,10 +341,26 @@ that spot has a stricter setting — strictest always wins.
 **It never pauses.** Confirm the guard's master switch is on in the ⚙️ window, and that the toolkit
 is actually running — guards only work while it is.
 
+**Random pauses, both RTK guards off, nothing from the official app, Resume always works.** That was
+the resistance rule. The mower reports "stuck — escaping" whenever it backs up and turns to get past
+something, and every version before v2.2.3 paused it the instant that state appeared — cutting off a
+maneuver the mower would have finished on its own — and with Auto-resume off it then sat Paused with
+no fault code (so no app notification). Poor-RTK spots make it worse: the mower veers and slips more
+there. Since v2.2.3 the rule gives the mower **30 seconds** to free itself first, the way the official
+app does. Update, then open the event log: every **Mowing paused** line now says **who paused it**
+— the Toolkit (and which rule, guard or button), or "not commanded by the Toolkit", which means the
+mower paused itself or another app did. That line is the first thing to read for any pause you did
+not expect.
+
 ## 🎮 Remote control ended my mow
 
 Fixed in v1.41. Leaving manual control used to cancel the mow and discard its progress. It now
 **pauses** the mow instead, so you press **Resume** and it carries on.
+
+Since v2.2.3 that pause only happens when the mower really was under remote control. Home Assistant's
+stop, dock and cancel actions also step the mower out of remote mode to be sure, and before v2.2.3 that
+step paused a mower that was simply mowing. The event log says either **Left remote control — mow paused**
+or **Left remote control — the mow was not paused**.
 
 ## 🔒 "Update check failed — certificate verify failed"
 
@@ -397,12 +402,6 @@ If the file cannot be read, the Toolkit says so rather than quietly ignoring it.
   instead of claiming success.
 
 ---
-
-Everything you set is saved on the Toolkit itself, so it follows you to every browser and phone:
-the map look (satellite, street map, imagery source), the overlays, the remote's drive speed,
-joystick size and remembered cut height, the camera's keep-alive and pinned controls, the calendar
-view, the open Settings section, the mow order and the multi-pass passes. A browser that set the map
-look before v1.54.2 hands those choices to the Toolkit the next time it opens.
 
 ## 🪟 Windows Defender flagged the installer
 

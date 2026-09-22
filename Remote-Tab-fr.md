@@ -10,7 +10,13 @@ Regardez à travers la caméra de la tondeuse et pilotez-la vous-même.
 
 ## Caméra en direct et pilotage 🧰
 
-Regardez la caméra en direct et conduisez avec un joystick à l'écran. Les **flèches ne se déverrouillent que lorsque la caméra est réellement en direct**, pour que vous voyiez toujours où vous envoyez la tondeuse. *(v1.55)* **Pas d'image, pas de conduite :** la tondeuse ne peut être conduite que tant qu'une image en direct arrive – la règle qu'ont toujours eue les lames – et c'est appliqué sur le serveur, pas seulement dans le navigateur. Une image figée désactive le joystick en quelques secondes, arrête les lames et quitte la télécommande. Tournez votre téléphone – ou cliquez sur le bouton **⛶** sur l'image depuis un ordinateur – pour une vue plein écran avec une mini-carte de position. Sur téléphone, c'est le **vrai plein écran** de votre téléphone (les barres du navigateur disparaissent ; l'iPhone peut demander un appui). Si le téléphone quitte le plein écran – clavier, notification, un glissement accidentel – un bouton **⛶** centré sur l'image vous y ramène directement. **✕ Quitter** reste dehors jusqu'à ce que vous tourniez à nouveau ou appuyiez vous-même sur **⛶**.
+Regardez la caméra en direct et pilotez avec un joystick à l'écran. Les **flèches ne se débloquent qu'une fois la
+caméra réellement en direct**, pour que vous voyiez toujours où vous l'envoyez. Tournez votre téléphone —
+ou cliquez sur le bouton **⛶** sur l'image depuis un ordinateur — pour une vue plein écran avec une mini-carte
+de position. Sur téléphone, c'est le **vrai plein écran** de votre appareil (les barres du navigateur disparaissent ;
+l'iPhone peut demander une touche). Si le téléphone sort du plein écran — clavier, notification, un
+glissement accidentel — un bouton **⛶** centré sur l'image vous y ramène directement. Appuyer sur
+**✕ Quitter** vous en laisse sorti jusqu'à ce que vous tourniez à nouveau l'appareil ou touchiez **⛶** vous-même.
 
 La **vitesse de pilotage** se règle directement dans l'onglet Télécommande.
 
@@ -28,23 +34,18 @@ La caméra diffuse que la tondeuse soit sur votre **Wi-Fi** domestique ou dehors
   au Wi-Fi dès que la tondeuse y est de nouveau joignable.
 - L'état **vous indique toujours laquelle des deux vous utilisez**, pour que vous sachiez quand vous consommez
   des données cellulaires.
-- **Hors de chez vous, ou quand la liaison directe ne s'établit pas, l'image arrive « via le Toolkit »** (v1.56.2) : le
+- **Hors de chez vous, ou quand la liaison directe ne s'établit pas, l'image arrive « via le Toolkit »** (v2.1.8) : le
   Toolkit récupère la caméra de la tondeuse sur votre réseau domestique et vous la retransmet par sa propre connexion
   authentifiée — à travers le lien distant, Home Assistant et Nabu Casa. Les pages sécurisées la décodent de façon
   logicielle, les iPhone la lisent en Apple HLS, et un PC Windows sur une page `http://` simple (Home Assistant sur le
   réseau local, `http://<address>:8787`) la lit en WebRTC via le port **8788** (UDP + TCP) de l'ordinateur du Toolkit,
   que l'installateur Windows ouvre. Quand le relais ne peut pas afficher d'image, l'état dit exactement pourquoi.
-- Une commande **Lien caméra** (**Auto / Wi-Fi / 4G**) permet de le forcer. Laissez-la sur **Auto**, ou choisissez **4G** si votre tondeuse ne fonctionne qu'en cellulaire. Elle est sur les deux vues caméra et en plein écran. *(v1.55)* Votre choix est enregistré sur le serveur, donc chaque navigateur et téléphone s'ouvre sur le dernier mode choisi.
-- *(v1.55)* **La caméra se reconnecte d'elle-même** après une image perdue ou figée, dans tous les
-  modes de lien : elle réessaie **toutes les 5 secondes** – en Wi-Fi seul dès que le signal Wi-Fi de
-  la tondeuse atteint votre niveau Wi-Fi (**-70 dBm** sauf si vous l'avez changé) – et affiche la
-  mesure de signal en direct pendant l'attente. Elle continue tant que la caméra est ouverte.
-- *(v1.56)* **Les niveaux de signal se règlent vous-même**, par tondeuse, dans **Réglages → Caméra** :
-  le signal Wi-Fi auquel Wi-Fi seul se reconnecte, un signal 4G minimal facultatif avant chaque
-  nouvel essai 4G, la règle qu'Auto applique pour quitter le Wi-Fi pour la 4G (images perdues par
-  seconde, ou un niveau de signal Wi-Fi, chacun avec son propre curseur) et le signal Wi-Fi auquel
-  Auto revient. Une ligne en direct affiche les mesures Wi-Fi et 4G actuelles de la tondeuse, pour
-  choisir un niveau d'après le vrai chiffre. Voir **[Réglages](Settings-Tab-fr)**.
+- Une commande **Liaison caméra** (**Auto / Wi-Fi / 4G**) vous permet de forcer le choix. Laissez-la sur **Auto**,
+  ou choisissez **4G** si votre tondeuse ne fonctionne jamais qu'en cellulaire. Elle est présente sur les deux vues
+  caméra, en plein écran et sur chaque caméra de la grille — un réglage par tondeuse, enregistré sur le serveur,
+  donc identique sur chaque appareil depuis lequel vous vous connectez, et toujours votre dernier choix. Une
+  tondeuse jamais réglée utilise Auto.
+- **Les niveaux de signal sont les vôtres** (v2.1.5). Par défaut, l'image se reconnecte dès que le Wi-Fi de la tondeuse indique -70 dBm ou mieux, et Auto quitte le Wi-Fi quand l'image perd environ la moitié de ses images. Si votre tondeuse fonctionne avec un signal plus faible dans une partie du jardin, ouvrez **Réglages → Caméra** et déplacez les curseurs : le niveau de reconnexion Wi-Fi (-95 à -65 dBm), un signal 4G minimal facultatif avant chaque tentative 4G, la règle qu'Auto utilise pour quitter le Wi-Fi (images perdues par seconde, ou un niveau de signal Wi-Fi) et le niveau auquel Auto revient. Réglés par tondeuse et enregistrés sur le Toolkit, donc chaque appareil avec lequel vous vous connectez utilise les mêmes niveaux et une mise à jour les conserve. Une ligne en direct montre le signal actuel de la tondeuse pendant que vous choisissez.
 
 > ### 📍 L'endroit où vous installez le Toolkit compte — pour la caméra uniquement
 > Tout le reste passe par le cloud, le Toolkit peut donc vivre sur **n'importe quel ordinateur toujours allumé
@@ -67,7 +68,8 @@ La caméra diffuse que la tondeuse soit sur votre **Wi-Fi** domestique ou dehors
   tondeuse hors de la station.
 - Le démarrage en 4G est surveillé : si aucune vidéo n'arrive, il réessaie **une fois** automatiquement puis
   vous dit clairement qu'il n'a pas pu démarrer, au lieu de tourner indéfiniment.
-- Un flux qui se coupe en cours de diffusion indique **« connexion perdue »** au lieu de sembler encore démarrer, et *(v1.55)* se reconnecte tout seul toutes les 5 secondes.
+- Un flux qui se coupe en cours de diffusion affiche **« connexion perdue »** plutôt que de donner l'impression qu'il
+  démarre encore.
 
 Plus d'informations dans **[Dépannage](Troubleshooting-fr)**.
 
@@ -110,10 +112,12 @@ Puissance, Turbo — le Toolkit affiche donc des noms plutôt que des valeurs de
 *mesuré* auquel la lame tourne réellement est visible dans les diagnostics de
 **[Données avancées](Advanced-Data-Tab-fr)**.)
 
-**Ce que vous voyez est ce que font les lames.** L'affichage de la vitesse des lames montre l'état réel de la
-tondeuse, pas ce qui se trouve sélectionné dans la liste — choisir Turbo sans appuyer sur Appliquer ne
-prétend pas que les lames sont en Turbo. Quand la vitesse ne peut vraiment pas être connue pendant que les lames
-tournent manuellement, le Toolkit **les arrête** plutôt que de vous afficher une inconnue.
+**La vitesse des lames, ce sont quatre boutons** — Eco, Standard, Power, Turbo. Choisissez-en un, puis appuyez sur **Appliquer**.
+
+**Ce que vous voyez est ce que font les lames.** Pendant que les lames tournent, le bouton allumé est la vitesse à laquelle
+elles tournent réellement, pas celle que vous avez choisie — appuyer sur Turbo sans appuyer sur Appliquer ne
+prétend pas que les lames sont en Turbo. Quand la vitesse ne peut vraiment pas être connue pendant que les lames tournent
+en manuel, le toolkit **les arrête** plutôt que de vous afficher une inconnue.
 
 ### Commandes sur la caméra plein écran (onglet Télécommande uniquement)
 
@@ -167,7 +171,7 @@ Aussi dans l'application officielle, ce sont donc de vrais réglages de la tonde
   encore signalé son éclairage et qu'on le lui demande. **Pendant que la tondeuse charge sur la station, elle garde son propre éclairage éteint** ;
   un appui répond alors « Les feux restent éteints pendant la charge » au lieu d'envoyer la commande ; En attente, en
   tonte et en télécommande, l'éclairage fonctionne. La tondeuse s'éclaire d'elle-même à chaque retour vers la
-  station ; le Toolkit ne l'éteint jamais — la tondeuse en a besoin pour voir la station. *(v1.60)*
+  station ; le Toolkit ne l'éteint jamais — la tondeuse en a besoin pour voir la station. *(v2.7)*
 
 Le même bouton se trouve à côté de l'état de la tondeuse dans l'**[Aperçu](Overview-Tab-fr)**. Pour des feux
 programmés, voir **Rouler de nuit avec les feux** dans les **[Réglages](Settings-Tab-fr)** — cette programmation est

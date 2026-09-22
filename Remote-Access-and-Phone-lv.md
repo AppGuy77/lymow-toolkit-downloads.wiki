@@ -92,6 +92,27 @@ mašīnu ar asmeņiem.
 Nav ne koplietota konta, ne trešās puses pakalpojuma, kas glabātu jūsu Lymow akreditācijas datus — saite
 tikai tunelē uz *jūsu* toolkit —, bet apdraudējums ir reāls, tāpēc padariet paroli nozīmīgu.
 
+### Ko redzēs jūsu ugunsmūris
+
+Attālā piekļuve ir **viens izejošs SSH savienojums** no datora, kurā darbojas Toolkit, uz
+**`relay.lymowtk.cc`, portu 2222** — reversais tunelis, kas paliek atvērts, kamēr slēdzis ir ieslēgts. Jūsu pusē nekas
+neklausās ienākošos savienojumus, un jūsu maršrutētājā neviens ports netiek atvērts. Drošības
+produkti, piemēram, Firewalla, to var uzrādīt kā pastāvīgu SSH klienta savienojumu; tas ir Toolkit.
+Nosaukums, ko ugunsmūris izdrukā blakus tam, ir paša releja servera adrese.
+
+Toolkit **pārbauda releja identitāti** katrā savienojuma reizē. Tas piesaista releja SSH resursdatora atslēgu —
+ko publicē Toolkit brokeris un kas ir iekļauta arī pašā Toolkit — un atsakās savienoties, ja
+atslēga jebkad atšķiras, tāpēc nekas nevar iestāties starp jūsu Toolkit un releju. Releja nospiedums,
+ja vēlaties to pārbaudīt paši:
+
+```
+SHA256:PSTo1ssm3beH/0Q4asoFhqU9pafA2Na16D3YlzUsDTg  (ED25519)
+ssh-keyscan -p 2222 -t ed25519 relay.lymowtk.cc | ssh-keygen -lf -
+```
+
+Nesakritība parādās kā ❌ **Releja identitāte nesakrīt — savienojums tiek atteikts** blakus slēdzim «Attālā piekļuve».
+Toolkit katru minūti pārbauda publicēto atslēgu no jauna un pats atjauno savienojumu, tiklīdz tās atkal sakrīt.
+
 ### Kā to izslēgt
 
 Izslēdziet attālo saiti sadaļā **[Iestatījumi](Settings-Tab-lv)**. Linux un macOS jūs varat arī vispār izlaist

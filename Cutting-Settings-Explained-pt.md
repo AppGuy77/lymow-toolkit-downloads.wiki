@@ -196,23 +196,26 @@ fazer corte cruzado, e **Cortar cada passagem com um ângulo diferente** abre as
 de 0°). Essa caixa só fica indisponível quando não há nada a partir do qual rodar — um ângulo Otimizado sem
 passagem de corte cruzado.
 
-## ⟳ Ajustar o desvio do ângulo de corte 🧰
+## 🔄 Ajustar o desvio do ângulo de corte — nunca traçar duas vezes as mesmas faixas 🧰
 
-Mesmo ao lado de **Várias passagens** está **Ajustar o desvio do ângulo de corte**. Ligue-o, escolha quantos graus, e o
-cortador roda o seu ângulo de corte nessa medida após **cada corte concluído** — para que nunca deixe as suas faixas
-da mesma forma duas vezes. Com o tempo isso uniformiza o acabamento e ajuda a evitar a formação de sulcos das rodas.
+Ao lado de **Várias passagens**, no separador Mapa, está **Ajustar o desvio do ângulo de corte**. Ligue-o e o robô
+**desloca ligeiramente o ângulo de corte após cada corte concluído**, para nunca cortar duas vezes seguidas na mesma
+direção — o acabamento fica mais uniforme e há menos probabilidade de sulcos.
 
-- O **primeiro** corte de uma zona é feito no seu ângulo normal — o seu ângulo fixo ou, numa zona **Otimizado**,
-  a direção que o Toolkit calcula que o cortador escolheria.
-- Cada corte seguinte roda mais esses graus, recomeçando ao chegar aos 180°.
-- **Cada zona roda a partir do seu próprio ângulo.** As zonas definidas como **Xadrez** ou **Ziguezague adaptativo** ficam
-  intocadas — esses padrões escolhem a sua própria direção e não podem receber um ângulo fixo, por isso a caixa fica cinzenta
-  e explica porquê quando uma dessas zonas (ou o seu padrão global) está selecionada.
-- **Altere o ângulo de corte de uma zona ou o global** e o corte seguinte recomeça a partir da nova definição.
-- **Repor** devolve cada zona ao seu ângulo inicial.
+Funciona **por zona, exatamente como qualquer outra definição de corte**: **selecione zonas** no mapa para a definir
+apenas nessas zonas, ou **não selecione nada** para definir a **predefinição para todas as outras zonas**. Uma zona que
+tenha personalizado prevalece sempre sobre a predefinição.
 
-O registo de eventos indica o ângulo exato em cada corte (por ex. *Desvio do ângulo de corte → Front Yard: 168° neste corte*), para que possa
-acompanhar a mudança. Funciona **em vez de** uma recuperação de Várias passagens, não em conjunto com ela.
+- **Rodar cada corte em** — quantos graus rodar cada corte (**1–179°**). O ângulo dá a volta aos 180°.
+- Uma zona definida como **Otimizado** roda a partir da direção que o robô escolheria, por isso até as zonas
+  de ângulo automático variam.
+- As zonas em **Xadrez** e **Ziguezague adaptativo** ficam intactas — esses padrões escolhem a sua própria
+  direção.
+- **Repor rotação** devolve cada zona afetada ao seu ângulo original; a rotação continua depois a partir daí.
+
+É executado **em vez de** uma recuperação de várias passagens, não em conjunto. O **[agendador](Calendar-and-Scheduling-pt)**
+tem a mesma ideia para os cortes recorrentes: **Rodar o ângulo de corte em cada corte** permite-lhe agora escolher a rotação
+por corrida (1–179°) em vez de 30° fixos.
 
 ## Receitas práticas
 
@@ -221,9 +224,9 @@ Várias passagens, 3 passagens, alturas a descer por degraus (por exemplo, alta 
 *Cortar cada passagem com um ângulo diferente*, Perímetro = *Apenas na última passagem*.
 
 **«Quero faixas que não desgastem um padrão no relvado.»**
-Ligue **⟳ Ajustar o desvio do ângulo de corte** (no mapa, ao lado de Várias passagens) e escolha quantos graus rodar
-o ângulo de corte após cada corte — o cortador nunca deixa as mesmas faixas duas vezes. Para cortes agendados, ligue
-**Rodar o ângulo de corte em cada corte** no **[agendador](Calendar-and-Scheduling-pt)** e defina o valor.
+Ligue **Ajustar o desvio do ângulo de corte** no separador Mapa e escolha quantos graus rodar cada corte; ou para os
+cortes agendados, use no **[agendador](Calendar-and-Scheduling-pt)** a opção **Rodar o ângulo de corte em cada corte**
+com a rotação que quiser.
 
 **«Uma zona é rústica e outra é uma zona de exibição.»**
 Selecione a zona rústica → defina uma altura de corte mais alta, lâmina Potente, espaçamento mais largo → Guardar. Não selecione

@@ -12,6 +12,14 @@ znovu vytvářet plány.
 
 Co se v jednotlivých verzích změnilo, najdete v **[Historii vydání](Release-History)**.
 
+## Přechod z bety v2
+
+v2.7.0 je poslední sestavení na beta kanálu, který se uzavírá dva týdny po jeho vydání. Instalace na Windows, Linuxu
+nebo macOS, která převzala aktualizaci v2.7.0, od té chvíle sleduje oficiální vydání sama — není co dělat. Doplněk
+Home Assistant a Docker se samy přepnout nemohou: pod záhlavím zůstává řádek „Přejít na oficiální repozitář“,
+dokud instalace neběží z oficiálního repozitáře nebo image. Oba kroky najdete v [Beta](Beta-cs).
+Vaše data zůstávají v každém případě zachována.
+
 ## Oznámení o aktualizaci
 
 Když je k dispozici nová verze, vedle **📖** v záhlaví se objeví blikající **⚠️**.

@@ -22,13 +22,30 @@ A compact bar across the top, which also overlays the fullscreen camera and the 
 - **Status** word — Mowing, Paused, Returning to dock, Charging, Error, and so on.
 - **Wi-Fi** and **4G** icons — which link the mower is actually using.
 
-The status cards under the map show the same things in full. The **Status** card carries the
-round 💡 light button, the same one as on the camera (lit = on, dark = off, dashed = the mower
-has not reported its light yet); tap it to switch the light, and see **[Remote tab](Remote-Tab)**
-for how the Toolkit confirms it with the mower. **WiFi / 4G** is one card: the WiFi line first,
-the 4G line under it.
 - **Progress %** of the current mow.
 - **📡 link rate** — live bits-per-second on the RTK radio link.
+
+## Dashboard 🧰
+
+The tiles **above the map** show the same things in full: **Battery**, **Status**, **GPS / RTK**,
+**WiFi / 4G** (WiFi line first, 4G under it), **Position**, **Mowing progress** and **Last finished
+mow**. Three buttons sit beside the Dashboard heading: the round 💡 **light** — the same one as on
+the camera (lit = on, dark = off, dashed = the mower has not reported its light yet); tap it to switch
+the light, and see **[Remote tab](Remote-Tab)** for how the Toolkit confirms it with the mower — the
+📷 **camera**, which opens this mower's own live camera popup (in Fleet Mode too: this mower only, never
+the grid), and 🎯 **center**, which jumps the map to this mower. In Fleet Mode every row has its own three.
+
+- **▾ / ▸ expands or collapses** the dashboard. Expanded shows every tile; collapsed shows only the
+  tiles you kept, as one compact strip with a count — or just the title line when none are kept.
+- **Tap a tile to keep it.** While expanded, a tap keeps a tile for the collapsed view and gives it a
+  green outline; tap again to drop it. No checkboxes. Battery, Status and GPS / RTK are kept to begin
+  with; drop them all and nothing comes back on its own.
+- **What is remembered where.** Open or closed is a viewing choice, so it is kept on this device —
+  open on a desktop, collapsed on a phone until you decide otherwise. The kept tiles are saved for
+  that mower on the server, so every browser and phone shows the same strip.
+- **In Fleet Mode** the dashboard is a tree: one row per mower, each with its own ▾ / ▸, outline
+  color, 💡 light and tiles. The Dashboard button collapses the whole tree to one line (how many
+  mowers); a row's button collapses that mower to its kept tiles.
 
 If the connection to the Lymow cloud is unhappy, the header says so honestly —
 "reconnecting…", or "another app is using this account" when something else has taken the
@@ -43,9 +60,9 @@ Your real RTK zones, drawn over satellite or street imagery.
   connection. The same choice applies to the mini-map in the camera views.
 - **🔓 Lock / align imagery** — satellite photos are usually a few feet out of place. Unlock,
   **drag the photo** until it lines up with your real zones, then lock it again. **Your zones
-  never move — only the background image does**, and the alignment is remembered. It belongs to the
-  **yard and the imagery source**, not to a mower or a browser: every browser you open, and every
-  mower in the same yard, shows the same aligned photo. The photo can be dragged on a phone too.
+  never move — only the background image does**. The alignment is **one setting per location**:
+  every mower in that yard, every browser, the camera mini-maps and the phone link use the same one
+  (a mower not assigned to a location shares one alignment for the whole account).
 - The mower, dock, and RTK base are drawn at **true real-world size** (the mower is 22 inches
   wide) and stay correctly sized as you zoom. The mower glides smoothly between GPS updates
   instead of jumping.
@@ -58,9 +75,19 @@ Your real RTK zones, drawn over satellite or street imagery.
   camera, never remote control, and on 4G it keeps using cellular data while the window is hidden.
 - **🎯 Center on the mower** (just below the camera icon) jumps the map to the mower and zooms in
   on it — for when you've panned off looking at the whole property, or you're zoomed into a zone
-  and can't find the machine. It only moves the map: the mower isn't touched, and your overlays and
+  and can't find the machine. In Fleet Mode, with several mowers on the one map, it opens a picker
+  so you choose which mower to center on; a mower that hasn't reported a live position yet is shown
+  but greyed out. It only moves the map: the mower isn't touched, and your overlays and
   imagery alignment stay as they were. It zooms **in** only, so tapping it while you're already
   close re-centers without yanking you back out, and it doesn't keep following afterward.
+
+### Map settings fold away
+
+Every map control sits in one **Map settings** container above the map — the background and
+imagery (Satellite, Street map, provider, imagery lock, extra maps, reload) and the overlays
+(Mowed, Precision heat, Link heat, Freshness, Plot on Error). It folds to its title line with the ▸
+beside its name. Folding hides the controls, not the paint: an overlay you switched on stays on the
+map. It remembers its state on this device; open on a desktop, closed on a phone to begin with.
 
 ### Map overlays
 
@@ -73,8 +100,7 @@ that it was read once at startup and never again, so a mower that was asleep at 
 read **(offline)** for as long as the Toolkit ran, with its live data on the screen. If the state
 cannot be confirmed, the name is shown on its own rather than a word that cannot be stood behind.
 
-A single row of toggles, directly under the map controls, controls what's painted on top. Each one
-remembers whether you left it on.
+A row of toggles controls what's painted on top. Each one remembers whether you left it on.
 
 | Overlay | What it shows |
 |---|---|
@@ -82,34 +108,11 @@ remembers whether you left it on.
 | **🛰 Precision heat** | How good the GPS/RTK fix is across your property |
 | **📡 Link heat** | How healthy the RTK base ↔ mower radio link is at each spot |
 | **🌱 Freshness** | Each zone colored by how long since it was last fully mowed |
-| **📍 Plot on Error** | A marker wherever the mower hit an error or warning code you chose *(v1.58)* |
+| **📍 Plot on Error** | Drops a marker where a mower hit a fault code you chose — across the whole fleet |
 
 **Precision heat** and **Link heat** get their own page:
 **[RTK and Link Heat Maps](RTK-and-Link-Heat-Maps)**. **Freshness** is covered in
 **[Calendar and Scheduling](Calendar-and-Scheduling)**.
-
-### Plot on Error — mark faults on the map *(v1.58)*
-
-When the mower stops on a fault, the hardest part can be finding **where** it happened. **Plot on Error**
-solves that: it drops a marker on the map at the exact spot the mower reported a problem.
-
-Turn it on with the **📍 Plot on Error** toggle, then open its **⚙️** to set it up:
-
-- Pick a **color** for the markers, the same way you pick the other map colors.
-- Add the **error or warning codes** you want to see, from a drop-down of the codes the mower actually
-  reports — for example *E44 — Bumper jammed*. Press **＋** to add another, **✕** to remove one. The list is
-  sorted with the error (**E**) codes first and the warning (**W**) codes after, each in numeric order, so a
-  code is easy to find.
-- Press **Save**.
-
-From then on, every time the mower reports one of those codes a colored marker drops on the map at that
-spot, always on top of the other overlays. **Tap a marker** to see the code, the time, and the exact
-position.
-
-If the mower has no live satellite position at that moment — often the case the instant it stops — the
-marker uses its **last known position** and is flagged **approximate**. Every marked fault is also written
-to the **event log** (in *Advanced Data*) with its latitude and longitude, so you can track down the
-trouble spots in your yard. Only faults that happen **after** you switch it on are shown.
 
 ### The Mowed overlay in detail
 
@@ -151,6 +154,28 @@ reports zones as it finishes them. Mows started from the Toolkit are unaffected.
 app-started mow is cancelled part-way, the Toolkit cannot tell which zone that partial paint belongs
 to, so it is cleared when the next mow starts rather than kept. Zones that finish are recorded
 correctly either way.
+
+### Plot on Error in detail 🧰
+
+The **📍 Plot on Error** toggle drops a colored, tappable **marker on the map at the exact spot a mower
+hit a fault** — so you can walk straight to the trouble spot on your lawn instead of guessing where an
+error happened.
+
+- Open its **⚙️** and pick the **error or warning codes** you care about (for example *E44 — Bumper
+  jammed*). The list is the same fault catalog the mower reports, so it never drifts. Press **＋** to add
+  a code, **✕** to remove one, then **Save**.
+- The codes and the marker color are **global — they apply to every mower**. This is Fleet Mode: each
+  mower's faults appear on the one shared map, **live**, and every pin is **labeled with the mower** that
+  raised it (hover a pin, or tap it, to see which one) so overlapping pins are never ambiguous.
+- Only faults that happen **after you turn the overlay on** are plotted — there is no back-plotting of
+  older faults. Turning it off then on again starts the clock over.
+- If a mower has **no live satellite fix** at the moment the fault fires — idle, docked, or right as it
+  stopped — the pin uses that mower's **last known position** and is marked **approximate** (a dashed
+  outline and a `~` on the label). It never invents a position.
+- Every plotted fault is also written to the **Event log** with its latitude and longitude, so the
+  markers **come back after a reload**.
+- One **marker color** for all faults, set in the ⚙️ like the other map colors, and saved across
+  browsers. Tap a marker for the mower, the code, the time, and the exact position.
 
 ### The map remembers where you left it *(v1.47)*
 
@@ -206,12 +231,23 @@ to the **[Event log](Advanced-Data-Tab)** without interrupting you.
 Every action that matters (Start, Cancel, Dock) asks for a quick confirmation first, and
 confirmations appear in the **center of the screen** so they can't hide behind anything.
 
+## Mower settings — beside the map ✂️
+
+The four settings every mow is cut with sit in their own column **to the right of the map** on a
+wide screen (under it on a phone): **Cut height**, **Blade speed** (Eco / Standard / Power / Turbo
+as four buttons), **Mowing speed** and **Path spacing**. Select zone(s) on the map and **Apply**
+saves them for those zones only; with nothing selected they become the global setting for every
+zone. Apply reads the values back from the mower before it says they took.
+
 ## Mowing settings ✂️
 
-The **Mowing settings** button on the map opens everything about *how* it cuts — height,
-speed, spacing, blade speed, pattern, angle, mow order, perimeter laps, obstacle behavior —
-with a live preview of the mowing stripes as you drag the sliders. One **Save all settings**
-button keeps the lot, and the mower uses them from your next mow.
+The **Cutting & scheduling** box — under the map on a wide screen, after Mower settings on a phone —
+holds the **Cutting parameters** button, **Schedule a mow**, **Multi-pass (catch-up)** and **Adjust cut
+angle offset**. Cutting parameters opens everything else about *how* it cuts, in four groups that fold
+open or closed with the ▸ beside their names — **Cut pattern** (pattern, angle,
+mow order, live stripe preview), **Obstacles**, **Perimeter** (edge laps and direction) and
+**Channel settings**. Each group remembers whether you left it open, on this device. One
+**Save all settings** button keeps the lot, and the mower uses them from your next mow.
 
 There's one rule that decides whether a setting saves to specific zones or to everything, and
 it's worth understanding before you change anything:

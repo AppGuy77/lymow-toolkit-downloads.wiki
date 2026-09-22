@@ -94,6 +94,27 @@ mit Messern.
 Es gibt kein gemeinsames Konto und keinen Drittanbieterdienst, der deine Lymow-Zugangsdaten hält — der Link
 tunnelt einfach zu *deinem* Toolkit — aber die Exposition ist real, also lass das Passwort zählen.
 
+### Was deine Firewall sehen wird
+
+Der Fernzugriff ist **eine ausgehende SSH-Verbindung** vom Computer, auf dem das Toolkit läuft, zu
+**`relay.lymowtk.cc`, Port 2222** — ein umgekehrter Tunnel, der offen bleibt, solange der Schalter an ist. Auf deiner Seite
+lauscht nichts auf eingehende Verbindungen, und an deinem Router wird kein Port geöffnet. Sicherheitsprodukte
+wie Firewalla listen sie womöglich als dauerhafte SSH-Client-Verbindung; das ist das Toolkit.
+Der Name, den eine Firewall daneben anzeigt, ist die eigene Adresse des Relay-Servers.
+
+Das Toolkit **prüft die Identität des Relays** bei jedem Verbinden. Es pinnt den SSH-Hostschlüssel des Relays —
+veröffentlicht vom Broker des Toolkits und außerdem im Toolkit selbst mitgeliefert — und verweigert die Verbindung, wenn der
+Schlüssel je abweicht, sodass sich nichts zwischen dein Toolkit und das Relay stellen kann. Der Fingerabdruck des Relays,
+falls du ihn selbst prüfen möchtest:
+
+```
+SHA256:PSTo1ssm3beH/0Q4asoFhqU9pafA2Na16D3YlzUsDTg  (ED25519)
+ssh-keyscan -p 2222 -t ed25519 relay.lymowtk.cc | ssh-keygen -lf -
+```
+
+Eine Abweichung erscheint als ❌ **Relay-Identität stimmt nicht — Verbindung verweigert** neben dem Schalter Fernzugriff.
+Das Toolkit prüft den veröffentlichten Schlüssel jede Minute erneut und verbindet sich von selbst wieder, sobald beide übereinstimmen.
+
 ### Ausschalten
 
 Schalte den Fernzugriffs-Link in den **[Einstellungen](Settings-Tab-de)** aus. Unter Linux und macOS kannst du die

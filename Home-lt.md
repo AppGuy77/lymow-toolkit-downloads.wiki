@@ -51,6 +51,11 @@ Taip pat: **[Atnaujinimas](Updating-lt)** · **[Pašalinimas](Uninstalling-lt)**
 
 ---
 
+## Fleet Mode (v2)
+
+Dviejų ar daugiau robotų valdymas kaip vieno: **[Fleet Mode](Fleet-Mode-lt)** – vietos, parko žemėlapis, parko valdikliai,
+atskirų robotų skirtukai, parko Kalendorius, kamerų tinklelis ir transliuojami nustatymai.
+
 ## Naudojimas — penkios kortelės
 
 Valdymo skydelyje yra penkios kortelės. Kiekviena turi savo puslapį čia:
@@ -84,6 +89,7 @@ parinktys, ir aprašyti visi 113 vejapjovės klaidų ir įspėjimų kodai. Jis a
 
 ## Kai kas nors negerai
 
+- **[Tiesioginiai pranešimai](Push-Notifications-lt)** — pranešimai užrakinimo ekrane be programėlės ir be Home Assistant, per paties telefono naršyklę
 - **[Trikčių šalinimas](Troubleshooting-lt)** — pradėkite čia.
 - **[DUK](FAQ-lt)** — dažniausiai kylantys klausimai.
 - **[Pranešimas apie klaidas ir saugumo problemas](Reporting-Bugs-and-Security-lt)** — kaip pranešti ir

@@ -14,139 +14,114 @@ De arbejder sammen, og du kan køre hver af dem for sig. Denne side handler om d
 
 ---
 
+> **Ingen Home Assistant?** De samme notifikationer når din telefon uden app og uden Home Assistant:
+> **[Push-notifikationer](Push-Notifications-da)**. Én kanal ad gangen — slår du den ene til, slås den anden fra.
+
 ## Hvad du får
 
 En enhed med omkring **70 entiteter**: batteri, status og fejl, RTK-fix, præcision, satellitter
 og korrektionsalder, WiFi eller 4G med signalstyrke, klippehøjde, knivhastighed og kørehastighed, areal,
 tid og fremdrift for sessionen, totaler for hele levetiden, kortoversigt, firmware- og serienumre.
 
-**RTK fix** er Toolkittets dom, ikke det rå flag: robottens positioneringsflag, hævet af RTK-modtagerens egen friske måling, når den siger Fast eller Float — den samme værdi, præcisionsovervågningen bedømmer (v1.56.3). Det rå flag findes stadig som **Position quality**.
+**RTK fix** er Toolkittets dom, ikke det rå flag: robottens positioneringsflag, hævet af RTK-modtagerens egen friske måling, når den siger Fast eller Float — den samme værdi, præcisionsovervågningen bedømmer (v2.2.2). Det rå flag findes stadig som **Position quality**.
 
 De to mest nyttige er **Current zone** og **Current channel**. Plæneklipperen rapporterer ingen af dem — 
 Toolkit regner dem ud ud fra sin position i forhold til dit kort. Hvor zoner overlapper, er Current zone den zone, der klippes — den zone, den kørende klipning har valgt og ikke er færdig med — ikke den polygon, der tilfældigvis indeholder plæneklipperen. Når **In dock channel** slår til, er det en
 ren trigger til garageporten, langt bedre end at gætte ud fra status alene.
 
-Slår du **styring** til (fra som standard), får du desuden: Dock, Dock & cancel task, Cancel task, Clear error,
-Self-check, en WiFi/4G-kontakt, en Lights-kontakt, en Cut height-kontrol og
-køreknapper. **Fabriksnulstilling er aldrig tilgængelig.**
+Slår du **styring** til, tilføjes plæneklipper-entiteten (start, pause, ladestation), Dock, Dock & cancel task, Cancel task, Clear error, Self-check, en WiFi/4G-kontakt og en Lights-kontakt, så dine automatiseringer og notifikationsknapperne kan styre plæneklipperen. Fjernkørsel er ikke en Home Assistant-entitet: det er Toolkittets egen fjernstyringsvisning på dashboardet. **Fabriksnulstilling er aldrig tilgængelig.**
 
 > Fra v1.50.2 er der ingen separat kameraentitet eller Camera-kontakt — livekameraet findes i
 > dashboardets fjernstyringskort (Toolkits egen Fjernstyring-fane, indlejret nedenfor). Havde du den gamle
 > kameraentitet, fjerner opdateringen den for dig.
 
+---
+
+## Sådan slår du det til
+
+**Indstillinger → Home Assistant** har to bokse, hver med sin egen kontakt. **Telefonnotifikationer** ligger øverst og
+kræver ikke andet. **Home Assistant & automatiseringer** ligger under den: én kontakt, **Slå Home Assistant & automatiseringer til**.
+
+Home Assistant taler med enheder som denne over MQTT, så den skal bruge en broker: **Mosquitto broker**-add-on'et.
+
+- **På Home Assistant-add-on'et:** er Mosquitto ikke installeret endnu, sidder der en knap **Installer Mosquitto** over
+  kontakten, som åbner add-on'ets side i et nyt vindue; kontakten forbliver grå, indtil Mosquitto kører, og bliver så
+  aktiv af sig selv uden genindlæsning. Når den er slået til, henter add-on'et broker-loginet fra Home Assistants Supervisor og
+  tilføjer selv MQTT-integrationen, området Græsplæne og dashboardet. Ingen adresse, ingen adgangskode, intet adgangstoken.
+- **På Windows, Docker, Linux eller macOS:** åbn **Home Assistant-adresse & adgangstoken** over kontakten, og indtast
+  dem først (tokenet kommer fra din Home Assistant-profil → Sikkerhed → Langtidsholdbare adgangstokens). Kontakten
+  sætter så det hele op og installerer og starter Mosquitto gennem det token, når din Home Assistant har add-ons.
+
+**Før den slås til** leder Toolkittet efter alt, der kunne kollidere, og beder dig bekræfte: Lymow-HA-
+integrationen (den og Toolkittet deler den ene Lymow-skyforbindelse og smider hinanden af), automatiseringer, der
+allerede refererer til Lymow, en MQTT-integration, der peger på en anden broker — og en tidligere Toolkit-installation, hvis
+plæneklipper-enheder, dashboards og område Græsplæne genbruges, som de er, og hvis gamle broker-logins fjernes.
+
+**Det reparerer sig selv.** Ved hver start, så snart en plæneklipper er live, tjekker Toolkittet, at Home Assistant svarer, at
+brokeren accepterer det gemte login, og at plæneklipperens entiteter findes, og kører selv opsætningen igen, hvis
+noget er galt. Det ene, det ikke kan reparere, er et token, Home Assistant afviser: panelet siger det og beder om et
+nyt. Du skal aldrig rydde data og starte forfra.
+
+## Det dashboard, den bygger
+
+Ét dashboard pr. plæneklipper, opkaldt efter plæneklipperen: en overblikslinje med batteri, status og fejl, og under den
+Toolkittets egen **fjernstyringsvisning** — livekameraet og joysticket — indlejret fra Toolkittet. Intet andet: fjernkørsel
+sker ikke gennem Home Assistant-entiteter, og der er ingen køreknapper, intet kort „Hvor den er“ og intet kort
+„Betjening“. Alle entiteter findes stadig på plæneklipperens enhedsside og i Oversigt til dine automatiseringer.
+
+På Windows, Docker, Linux og macOS ligger dashboardet i Home Assistants sidepanel med robotikonet. På add-on'et
+er sidepanelets punkt Toolkittet selv, så dashboardet nås fra Oversigt eller via sin adresse.
+
 ## Telefonnotifikationer
 
-Med **Udgiv til Home Assistant** slået til sender Toolkit hver bevægelse, plæneklipperen gør, som push-notifikation til Home Assistant-appen på din telefon: begyndt at klippe, nået en zone, som klipningen har valgt, og begyndt at klippe den (zoner, den kører igennem på vejen, meldes ikke), zone færdig, fremgangsmilepæle, klipning færdig med totalerne, på vej tilbage til ladestationen, tilbage på ladestationen, fuldt opladet, på pause, fejl med fejlens navn, sidder fast, løftet, offline — plus det, Toolkit selv har gjort (en planlagt start, automatisk genoptagelse, en RTK- eller forbindelsesvagt-pause, ladestation ved lavt batteri, et sikkerhedsstop). Hver besked nævner plæneklipperen, så en flåde læses som "Johnny 5: tilbage på ladestationen, lader (62%)".
+**Indstillinger → Home Assistant → Telefonnotifikationer** — sin egen boks med sin egen kontakt (v1.60.2). Den kræver
+**ikke** Udgiv til Home Assistant, en broker eller nogen opsætning: push-beskederne går gennem Home Assistant selv til
+hver telefon, der har Home Assistant Companion-appen. På add-on'et er der slet intet at sætte op; på Windows,
+Docker eller Linux bruger den Home Assistant-adressen og adgangstokenet fra boksen Entities & dashboard nedenfor.
 
-De går gennem Home Assistant selv til hver telefon med Home Assistant Companion-appen (i add-on'et
-kræves intet adgangstoken). Under **Indstillinger → Home Assistant → Telefonnotifikationer** vælger du
-telefonerne, slår de fire hændelsesgrupper til eller fra, sætter fremgangsmilepælene og niveauet for fuldt
-opladet, og trykker **Send en testnotifikation** for at se præcis, hvad Home Assistant svarede.
+Beskederne er korte med vilje — telefonen viser plæneklipperens navn som titel, og teksten siger, hvad den laver:
 
-**Hver notifikation har sin egen kontakt** (v1.56.2). **Vælg notifikationer…** åbner den fulde liste over de 66
-beskeder, Toolkittet kan sende — én række pr. besked, ikke kun de fire grupper — hver med en til/fra-kontakt,
-den præcise tekst, telefonen viser, og en **Test**-knap, der sender netop den besked til dine telefoner nu.
-Alle til / Alle fra pr. gruppe, Standard og et søgefelt; tallet ved siden af knappen viser, hvor mange der er
-slået til. Det er én liste for hele kontoen, gemt på Toolkittet, så alle browsere ser det samme. En besked
-sendes kun, når push-notifikationer er slået til, dens gruppe er slået til, og dens egen kontakt er slået til;
-hændelsesenheden udløses stadig ved hver hændelse. Beskederne, deres handlingsknapper og eksempelteksterne
-kommer på det sprog, der er valgt i Indstillinger. Knapperne **Pause, Genoptag, Ladestation, Annuller opgave
-og Ryd fejl** sidder på notifikationen og bruger samme kommandovej som dashboardets knapper, så de kræver
-**Tillad Home Assistant at styre plæneklipperen**. Hver hændelse udløser også en Home Assistant-**hændelsesenhed**
-pr. plæneklipper til dine egne automatiseringer og højttalerbeskeder.
+| Klipning | Ladestation & opladning | Problemer | Toolkit-handlinger |
+|---|---|---|---|
+| Job startet (med tidsplanens navn) | Kører til ladestationen (41 %) | Fejl: Knivmotor gik i stå | Planen Hverdage fejlede: … |
+| Genoptager job: Baghaven | Kører hjem for at lade op (18 %) | NØDSTOP | Toolkit opdateret til 1.60.2 |
+| Baghaven færdig | I ladestationen, lader (41 %) | Fejl ryddet | Toolkit-opdatering mislykkedes |
+| Job fuldført: 3 zoner, 412 m², 58 min (41 %) | Fuldt opladet | Sidder fast i Baghaven | Har brug for dig: automatisk genoptagelse gav op |
+| På pause i Baghaven / På pause: RTK lav | Stoppet i haven | Løftet | PAUSE IKKE BEKRÆFTET, stadig Klipper |
+| | Regn, kører til ladestationen | Offline / Online igen | Sikringen RTK-præcision fejlede |
+| | | Geofence-lås | Kører til ladestationen, batteri 15 % |
+| | | Ladefejl | Sikkerhedsstop: … |
+| | | Plæneklipperbesked nr. 14 | Omgang 1 af 2 færdig / Flere omgange stoppet: … |
+| | | | Log ind på Lymow igen |
 
-Plæneklipperens egne beskeder sendes også — regn registreret, unormal opladning, geofence-lås, ny firmware, dens egen planlagte start, sat i ladestationen på grund af en fejl — hver med sin egen række på listen, i den gruppe den hører til.
+Årsag og virkning er ét push: når Toolkittet sætter plæneklipperen på pause på grund af RTK-præcision eller en mistet baseforbindelse,
+bærer linjen På pause årsagen, og plæneklipperens egen På pause et øjeblik senere gentages ikke; en genoptagelse, Toolkittet lavede, rider
+med på linjen Genoptager job („Genoptager job: Baghaven, RTK tilbage“). **Genoptager job** nævner den første zone i jobbet, som
+plæneklipperen ikke er færdig med — der, hvor den er på vej hen, også når den kører ud fra ladestationen. En ladepause midt i et job er to
+push-beskeder, „Kører hjem for at lade op“ og „Genoptager job“; I ladestationen og Fuldt opladet gentages ikke for den. Når alle zoner i
+jobbet er færdige, er turen tilbage „Job fuldført“ med totalerne. „Fejl“ venter ti sekunder på fejlens navn.
+
+**Hver notifikation har sin egen kontakt.** **Vælg notifikationer…** åbner den fulde liste over de 31 beskeder — én række
+pr. besked, hver med en til/fra-kontakt, den præcise tekst, telefonen viser, og en **Test**-knap, der sender netop den
+besked til dine telefoner nu. Alle til / Alle fra pr. gruppe, Standard og et søgefelt; tallet ved siden af knappen viser,
+hvor mange der er slået til. Det er én liste for hele kontoen, gemt på Toolkittet, så alle browsere ser det samme. En besked
+sendes kun, når Push-notifikationer er slået til, dens gruppe er slået til, og dens egen kontakt er slået til; hændelsesenheden
+udløses stadig ved hver hændelse. Beskederne og deres knapper kommer på det sprog, der er valgt i Indstillinger. Knapperne **Pause,
+Genoptag, Ladestation, Annuller opgave og Ryd fejl** sidder på notifikationen og bruger samme kommandovej som dashboardets knapper, så de
+kræver **Tillad Home Assistant at styre plæneklipperen**. Hver hændelse udløser også en Home Assistant-**hændelsesenhed** pr.
+plæneklipper til dine egne automatiseringer og højttalerbeskeder.
 
 Notifikationer afhænger ikke af hændelsesloggen: de sendes, selv når „Log hændelser“ er slået fra.
 
 ---
 
-## Du skal bruge en MQTT-broker
+## Sådan slår du det fra
 
-Home Assistant taler med enheder som denne over MQTT, så du skal bruge en broker. Det sædvanlige valg er
-**Mosquitto broker**-appen, som installeres fra Home Assistant-butikken på samme måde som enhver anden app.
-Notér det brugernavn og den adgangskode, du giver den.
-
----
-
-## Sådan sætter du det op
-
-**Indstillinger → Home Assistant** i Toolkit.
-
-1. Slå **Udgiv til Home Assistant** til.
-2. Udfyld din brokers adresse, port, brugernavn og adgangskode.
-3. Sæt eventuelt flueben ved **Tillad Home Assistant at styre plæneklipperen**. Lad den være slået fra, hvis du kun vil have
-   aflæsninger — er den slået fra, udgives knapperne og kontakterne slet ikke.
-4. Tryk på **Gem**.
-
-Det alene giver dig enheden og dens entiteter: Home Assistant finder dem selv, og
-der er ingen YAML at skrive.
-
-### Lad Toolkit klare resten
-
-Øverst i samme panel er **Opsæt Home Assistant**. Indsæt et adgangstoken, tryk på knappen,
-og den vil:
-
-- **installere og starte Mosquitto broker** og oprette dens login — du behøver slet ikke trinnet „Du skal
-  bruge en MQTT-broker“ ovenfor
-- tilføje **MQTT-integrationen** til Home Assistant
-- placere plæneklipperen i et **Lawn**-område
-- bygge et **dashboard** til plæneklipperen
-
-Den **tjekker først, hvad du allerede har** og viser det, og gør så kun det, der mangler — så et nyt tryk
-på en fungerende installation tager sekunder. Hvert trin viser den **resterende tid**, og arbejdet
-kører på Toolkit selv: du kan forlade siden, skifte fane eller genindlæse, og det fortsætter. På en
-Raspberry Pi tager første kørsel et par minutter, næsten alt sammen på at installere brokeren.
-
-**Sådan får du et token:** klik i Home Assistant på dit brugernavn nederst i sidebjælken, åbn
-fanen **Sikkerhed**, rul ned til **Langtidsholdbare adgangstokens**, og klik på **Opret token**. Kopiér det
-og indsæt det i Toolkit. Det gemmes kun på din egen maskine.
-
-**Adressen** kan stå tom — den bruger `homeassistant.local` på port `8123`. Skriv en IP-adresse i stedet, hvis
-det navn ikke kan slås op på dit netværk. Du behøver ikke regne ud, om den bruger HTTPS —
-Toolkit prøver begge og beholder den, der svarer.
-
-Tryk på knappen igen, når du vil. Den **opdaterer** det, der allerede er der, i stedet for at lave
-kopier, så det er trygt at køre den igen efter en opgradering — og har du flere plæneklippere, får hver
-sit eget dashboard, opkaldt efter plæneklipperen.
-
----
-
-## Det dashboard, den bygger
-
-Sensorer, kontroller og — øverst — Toolkits **Fjernstyring-fane selv**: livekameraet med
-joysticket ovenpå, den telemetri, der betyder noget, mens du kører, lysene og de samme
-klippehøjde- og knivkontroller, som du har i Toolkit. Ladestation og Annuller virker, mens du kører,
-og **Stop** træder ud af fjernstyringen i stedet for at efterlade plæneklipperen i den.
-
-> ### ⚠️ Knive og kameraet
-> Som i Toolkit låses fjernkørsel kun op, mens livekamerabilledet kommer ind,
-> og knivene stopper af sig selv, hvis det stopper. Se
-> **[Sikkerhed og ansvarsfraskrivelse](Safety-and-Disclaimer-da)**.
-
-### Hvis du tilgår Home Assistant over HTTPS
-
-En browser viser ikke en `http`-side inde i en `https`-side — det er der ingen vej udenom, og ingen
-indstilling ændrer det. Så når din Home Assistant er udgivet over `https` (et DDNS-navn, en
-reverse proxy, Nabu Casa), bruger fjernstyringskortet dit **link til adgang hjemmefra**, som er
-`https`. Toolkit finder selv ud af dette ved at spørge Home Assistant, hvordan den tilgås.
-
-Er **Adgang hjemmefra** slået fra, er der ingen `https`-adresse at bruge, så kortet udelades,
-og opsætningsrapporten fortæller dig hvorfor. Alt andet — sensorer, knapper, klippehøjde —
-fungerer fortsat. Slå Adgang hjemmefra til igen, og kortet kommer tilbage af sig selv.
-
----
-
-## Start forfra — Ryd data
-
-Ved siden af Opsæt er **Ryd data**. Den fjerner alt, hvad Toolkit lagde ind i Home Assistant — MQTT-
-integrationen, denne plæneklippers dashboard (og dens gamle kameraentitet, hvis du stadig har en), Lawn-området, det login, den oprettede, og
-Mosquitto-add-onnet — og rydder derefter brokerindstillingerne, adressen og det token, der er gemt på din maskine. Den spørger
-først og viser præcis, hvad den vil fjerne.
-
-Din plæneklipper, dens kort og dens historik røres aldrig, og intet andet i Home Assistant
-røres. Forbind plæneklipperen, før du bruger den, hvis du også vil have dashboardet fjernet — de
-er opkaldt efter en bestemt plæneklipper, så den kan kun finde dem, når én er forbundet.
+Slå **Slå Home Assistant & automatiseringer til** fra. Udgivelsen stopper, og en liste lader dig vælge, hvad der skal fjernes:
+plæneklipper-enhederne og deres entiteter samt dashboards og området Græsplæne (begge med flueben som standard). MQTT-integrationen,
+dens login og Mosquitto-brokeren tilbydes kun, når intet andet i Home Assistant bruger MQTT, og er uden flueben
+som standard — en andens Zigbee-bro eller sensorer følger aldrig med Toolkittet. Dine indstillinger og dit token bevares, så
+det er ét klik at slå til igen. Fra forbliver fra, også på add-on'et.
 
 ## Problemer?
 

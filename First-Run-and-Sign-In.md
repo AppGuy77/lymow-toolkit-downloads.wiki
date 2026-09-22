@@ -74,7 +74,7 @@ depends on where you're sitting:
     phone. Have your Google password ready to type once.
   - Everything else finishes on its own — nothing to copy or paste.
 
-### Sign in with Apple *(v1.59)*
+### Sign in with Apple *(v2.5)*
 
 For Lymow app accounts that are Apple Accounts. It works everywhere Google sign-in works — Windows,
 macOS, Linux, Docker and the Home Assistant add-on — and completes the same way:

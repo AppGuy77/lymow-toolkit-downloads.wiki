@@ -112,10 +112,10 @@ strenger langs een weg; de verbindingsbewaking kun je zwakke verbindingen laten 
 bevestigd LoRa-dood punt waar de maaier prima op zijn camera navigeert. Waar zones overlappen, wint de
 strengste instelling. Zie **[RTK- en verbindingskaarten](RTK-and-Link-Heat-Maps-nl)**.
 
-**Mijn laadstation staat in een garage en de maaier wil niet vertrekken. Wat moet ik instellen?**
-Zet **Bij het laadstation overslaan** hoger — beschikbaar voor zowel de nauwkeurigheidsbewaking als de verbindingsbewaking, tot
-100 m. Binnen die straal houdt de bewaking zich stil, en dat klopt: het aan- en afmeren bij het laadstation van Lymow zelf
-gebruikt de camera, niet de satellietfix.
+**Mijn laadstation staat in een garage en de maaier vertrekt niet. Wat stel ik in?**
+Zet **Overslaan bij het laadstation** hoger — beschikbaar voor de precisiebeveiliging en de verbindingsbeveiliging, tot
+15 m. Binnen die straal blijven de beveiligingen stil, en dat klopt: Lymows eigen aankoppelen en
+vertrekken gebruiken de camera, niet de satellietfix.
 
 **Ik heb een instellingenvenster alleen even opengedaan om te kijken en nu zijn mijn instellingen veranderd.**
 Gebruik **Annuleren** in plaats van Klaar — elk instellingenvenster heeft die knop, en die zet alles precies
@@ -126,9 +126,10 @@ de kaartvoorvertoning meebeweegt terwijl je sleept — daarom bestaat Annuleren.
 Versheid rekent alleen zones mee waarvan een **voltooide** maaibeurt daadwerkelijk heeft gemeld dat ze gemaaid zijn. Er wordt nooit
 gegokt. Een onderbroken maaibeurt telt niet.
 
-**Waarom ligt de satellietfoto verschoven ten opzichte van mijn zones?**
-Satellietbeelden zitten er meestal een paar meter naast. Gebruik **🔓 Beeld vastzetten / uitlijnen** om de
-*foto* op zijn plek te slepen — **je zones bewegen nooit**, en de uitlijning wordt onthouden. Ze wordt in de Toolkit bewaard voor de tuin en de fotobron, dus elke browser, en elke maaier in die tuin, ziet dezelfde uitgelijnde foto.
+**Waarom zit de satellietfoto verschoven ten opzichte van mijn zones?**
+Satellietbeelden zitten er meestal een meter of wat naast. Gebruik **🔓 Beeld vastzetten / uitlijnen** om de
+*foto* op zijn plaats te slepen — **je zones bewegen nooit**. De uitlijning is één instelling per locatie, gedeeld
+door alle maaiers daar, elke browser en de minikaarten van de camera.
 
 **Kan ik zones van twee verschillende kaarten in één beurt maaien?**
 Ja — **Meerdere kaarten gebruiken**. Beide kaarten moeten hetzelfde laadstation en hetzelfde RTK-basisstation delen. De officiële app
@@ -160,7 +161,7 @@ Zet **allebei** deze opties AAN: **multicast routing** (meestal LAN → IPTV) en
 Je herkent deze oorzaak eraan dat de **Wi-Fi-camera van de officiële Lymow-app ook niet werkt** — die
 heeft hetzelfde nodig. Details en een voorbeeld dat bewezen werkt: **[Problemen oplossen](Troubleshooting-nl)**.
 
-De Toolkit probeert eerst zijn eigen relay ("WiFi via Toolkit": de Toolkit haalt het camerabeeld
+Sinds v2.1.8 probeert de Toolkit eerst zijn eigen relay ("WiFi via Toolkit": de Toolkit haalt het camerabeeld
 op via je thuisnetwerk en geeft het aan je door), dus ook met een router die multicast blokkeert krijg je
 meestal toch een WiFi-beeld — 4G is pas het laatste redmiddel.
 

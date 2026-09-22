@@ -133,10 +133,6 @@ rozoznáte skutočný problém od pokojného stavu.
 
 ---
 
-## 🔴 Hlavička hovorí „nie je vybraná žiadna kosačka“, „pripojenie zlyhalo“ alebo „po reštarte sa nepodarilo znova pripojiť“
-
-Hlavička uvádza skutočný stav namiesto jediného slova „offline“. **„nie je vybraná žiadna kosačka – vyberte ju vyššie“** znamená, že na tomto Toolkite ešte nie je nič vybrané: vyberte kosačku zo zoznamu. **„pripája sa…“** znamená, že sa váš výber práve pripája. **„pripojenie zlyhalo: …“** a **„po reštarte sa nepodarilo znova pripojiť: …“** nesú dôvod, ktorý Toolkit dostal z cloudu – vypršané prihlásenie, žiadny internet alebo iná aplikácia, ktorá drží spojenie účtu – a rovnaký dôvod je v protokole Toolkitu. Prehliadač, ktorý sa na vašom Toolkite nikdy neotvoril (telefón, vzdialený odkaz, druhý počítač), sa otvorí na tej istej kosačke ako každý iný prehliadač, takže by ste ju tam nemali musieť vyberať.
-
 ## 🎯 Zóna sa kosí s nesprávnym vzorom alebo nastaveniami
 
 Pred verziou v1.50.3 mohlo spustenie kosenia potichu vymazať časť nastavení zóny uložených v
@@ -178,16 +174,18 @@ the mower“ so všetkým, čo zóna naozaj použije.
    Keď sa to stane, s kosačkou ani s Toolkitom nie je nič v neporiadku: **4G funguje ďalej**, pretože
    ide von cez cloud namiesto cez vašu vlastnú sieť.
 
-2c. **SLABÝ Wi-Fi signál je iný problém.** Ak Toolkit hlási *„Wi-Fi signál je príliš slabý pre
-   video“* s hodnotou 5 dBm alebo viac pod vašou úrovňou Wi-Fi (**Nastavenia → Kamera**; -75 dBm pri
-   predvolených -70), žiadne nastavenie routera nepomôže – vlastná Wi-Fi kosačky je tam, kde stojí,
-   príliš slabá na prenos videa. Presuňte kosačku bližšie, pridajte prístupový bod / opakovač
-   blízko trávnika, použite pre kameru 4G – alebo úroveň znížte, ak obraz pri tomto signáli na
-   vašej záhrade naozaj funguje. (Telemetria a príkazy sú drobné a slabé spojenie prežijú dlho po
-   tom, čo sa video zastaví.)
-3. **Vynútenie.** Ovládací prvok **Spojenie kamery** (Automaticky / Wi-Fi / 4G) vám umožní vybrať. Ak vaša
-   kosačka beží výhradne na mobilnej sieti, nastavte **4G**.
-3b. **„Cez Toolkit“ je relé** (v1.56.2). Mimo domova, cez Home Assistant alebo Nabu Casa, prípadne keď sa priame
+2c. **SLABÝ signál Wi-Fi je iný problém.** Ak Toolkit hlási *„Wi-Fi signal too weak for
+   video“* s hodnotou **-75 dBm** alebo nižšou, žiadne nastavenie routera nepomôže – vlastná Wi-Fi kosačky
+   je z miesta, kde stojí, príliš slabá na prenos videa. Presuňte kosačku bližšie, pridajte
+   prístupový bod / extender pri trávniku, alebo použite pre kameru 4G. (Telemetria a príkazy sú
+   malé a prežijú slabé spojenie dlho po tom, čo video zlyhá.)
+3. **Vynútenie.** Ovládací prvok **Spojenie kamery** (Auto / Wi-Fi / 4G) vám umožní vybrať. Ak vaša
+   kosačka beží výhradne na mobilnej sieti, nastavte **4G**. Voľba platí pre každú kosačku zvlášť a je spoločná
+   pre kartu Ovládanie, kameru Prehľadu aj mriežku, na každom zariadení, z ktorého sa prihlásite.
+3b. **Odmietnutý obraz povie prečo.** Keď Toolkit WiFi obraz nezobrazí, stav uvedie dôvod — napríklad že kosačka
+   ešte nenahlásila svoju vlastnú adresu a záznam v cloude pre ňu je adresou inej kosačky — a skúsi to znova sám,
+   len čo kosačka odpovie. Všeobecná rada „rovnaká sieť / multicast“ sa objaví len vtedy, keď neodpovedalo vôbec nič.
+3c. **„Cez Toolkit“ je relé** (v2.1.8). Mimo domova, cez Home Assistant alebo Nabu Casa, prípadne keď sa priame
    spojenie nepodarilo nadviazať, Toolkit načíta kameru cez vašu domácu sieť a prenesie vám ju.
    Ak stav hovorí *„WiFi cez Toolkit odmietnuté: …“*, slová za tým sú vlastný dôvod Toolkitu — napríklad
    plný dátový disk (Toolkit uvedie, koľko voľného miesta na ňom zostáva). Ak iPhone ukazuje **„Ťuknutím
@@ -195,13 +193,8 @@ the mower“ so všetkým, čo zóna naozaj použije.
    Počítač s Windowsom na obyčajnej stránke `http://` prehráva relé cez WebRTC pomocou portu 8788 počítača
    s Toolkitom; *„nedostal sa k video portu počítača s Toolkitom“* znamená, že tento port blokuje firewall
    počítača s Toolkitom (inštalátor pre Windows ho otvorí; Docker Desktop potrebuje mapovania `8788` zo súboru compose).
-4. **Pripojí sa znova sama.** *(v1.55)* Stratený alebo zamrznutý obraz sa skúša znova každých
-   5 sekúnd v každom režime pripojenia – iba Wi-Fi čaká, kým Wi-Fi signál kosačky dosiahne vašu
-   úroveň Wi-Fi, iba 4G skúša načas (alebo len nad úrovňou 4G, ktorú ste nastavili) – a stavový
-   riadok ukazuje aktuálnu hodnotu a úroveň, na ktorú čaká. *(v1.56)* Tieto úrovne a pravidlo, podľa
-   ktorého Automaticky opúšťa Wi-Fi (stratené snímky alebo úroveň Wi-Fi signálu), si nastavíte sami
-   v **Nastavenia → Kamera**, pre každú kosačku. Kosačka, ktorá v najvzdialenejšom rohu pracuje pri
-   -85 dBm, potrebuje len nižšiu úroveň.
+4. **Na 4G to raz skúsi znova samo** a potom jasne oznámi, že sa kameru nepodarilo spustiť, namiesto
+   nekonečného načítavania. Prenos, ktorý vypadne uprostred, hlási **„connection lost“**.
 5. **Na macOS alebo Linuxe pred verziou v1.44.0 kamera cez Wi-Fi vôbec nefungovala.** Komponent, ktorý
    potrebuje (ffmpeg), nebol nainštalovaný, takže potichu prepla na **4G – mobilné dáta** v každej
    relácii. Aktualizácia to opraví – a od v1.50.2 sa ffmpeg vôbec nepoužíva: kamera cez Wi-Fi beží na
@@ -241,9 +234,17 @@ a prepínač **Prístup mimo domova** (vedľa tlačidla QR) musí byť zapnutý.
 
 Značka vedľa prepínača **Prístup mimo domova** každých pár sekúnd preskakuje medzi ⌛ Spúšťa sa a ❌ Služba nebeží — a napriek tomu sa adresa mower-xxxx na vašom telefóne stále otvorí.
 
-Pred verziou **v1.59.1** si relay uchovával iba jeden kľúč na účet Lymow. S dvoma Toolkitmi prihlásenými k rovnakému účtu — doplnok Home Assistant a PC, alebo nové PC, zatiaľ čo staré ešte beží — vyhadzoval každý z nich ten druhý z relay približne každých 30 sekúnd a vaša adresa ďalej fungovala z toho, ktorý ju v tej chvíli držal. Blikajúci Toolkit bol ten odmietnutý.
+Pred **v2.7.0** držal relay pre každý účet Lymow iba jeden kľúč. Pri dvoch Toolkitoch prihlásených k tomu istému
+účtu — doplnok Home Assistant a PC, alebo nové PC, kým staré ešte beží — jeden druhého približne každých 30 sekúnd
+vyhodil z relay a vaša adresa fungovala vždy z toho, ktorý ju práve držal. Blikajúci Toolkit bol ten, ktorý bol
+odmietaný.
 
-**Aktualizujte na v1.59.1 alebo novšiu.** Oba Toolkity teraz zostávajú zaregistrované a značka hovorí, čo sa skutočne deje: **Relay odmietol kľúč — registruje sa znova** sa do približne 30 sekúnd napraví sám; **Adresu používa iný Toolkit na tomto účte** znamená, že vašu adresu drží ten druhý Toolkit (naraz ju môže držať len jeden a tento to skúša znova každých 30 sekúnd); **Relay je nedostupný** znamená, že sa tento počítač teraz nedostane k relay serveru. Ak ste chceli prevádzkovať len jeden Toolkit, odhláste sa z toho, ktorý už nepoužívate — alebo ho odinštalujte. Podrobnosti v **[Vzdialený prístup a telefón](Remote-Access-and-Phone-sk)**.
+**Aktualizujte na v2.7.0 alebo novšiu.** Oba Toolkity teraz zostávajú zaregistrované a značka hovorí, čo sa
+skutočne deje: **Relay odmietol kľúč — registruje sa znova** sa do približne 30 sekúnd napraví samo; **Adresu používa
+iný Toolkit na tomto účte** znamená, že vašu adresu drží druhý Toolkit (naraz ju môže držať len jeden a tento to
+skúša znova každých 30 sekúnd); **Relay je nedostupný** znamená, že sa tento počítač teraz nedostane k relay
+serveru. Ak ste chceli mať iba jeden Toolkit, odhláste sa z toho — alebo odinštalujte ten —, ktorý už
+nepoužívate. Všetky podrobnosti v **[Vzdialený prístup a váš telefón](Remote-Access-and-Phone-sk)**.
 
 ---
 
@@ -322,7 +323,7 @@ po reštarte stále zostala.
 rádiové spojenie sú práve tam slabé. Zvýšte **Preskočiť blízko stanice** – obe ochrany to majú,
 až do 100 m.
 
-**Pár sekúnd po odchode z nabíjacej stanice sa pozastavila s „Jednobodová“ na obrazovke a oficiálna aplikácia hlásila Fixed.** Pred v1.56.3 strážca presnosti posudzoval len príznak polohovania kosačky a ten príznak ukazuje Jednobodová 5 až 30 sekúnd po každom odchode, kým RTK prijímač zostáva na Fixed s centimetrovou presnosťou. Od v1.56.3 verdikt vychádza z oboch údajov, takže aktualizujte. Ak sa to deje ďalej, otvorte RTK logy: riadok s **Kval. fixu** 1 a **RTK** 2 je práve ten výpadok, za ktorý sa prijímač zaručil; riadok s **Fix** 0 alebo 1 a **RTK** 0 je skutočná strata fixu na tom mieste.
+**Pár sekúnd po odchode z nabíjacej stanice sa pozastavila s „Len GPS“ na obrazovke a oficiálna aplikácia hlásila Fixed.** Pred v2.2.2 strážca presnosti posudzoval len príznak polohovania kosačky a ten príznak ukazuje Len GPS 5 až 30 sekúnd po každom odchode, kým RTK prijímač zostáva na Fixed s centimetrovou presnosťou. Od v2.2.2 verdikt vychádza z oboch údajov, takže aktualizujte. Ak sa to deje ďalej, otvorte RTK logy: riadok s **Kval. fixu** 1 a **RTK** 2 je práve ten výpadok, za ktorý sa prijímač zaručil; riadok s **Fix** 0 alebo 1 a **RTK** 0 je skutočná strata fixu na tom mieste.
 
 **Nastavil som voľný limit a aj tak sa pozastavuje.** Vo verziách pred v1.39 spôsobila veľmi zlá hodnota, že
 Toolkit vyhodnotil väčšinu pozemku naraz a použil najprísnejší limit, ktorý kdekoľvek našiel, takže
@@ -332,10 +333,14 @@ s tým miestom *prekrýva*, nemá prísnejšie nastavenie – najprísnejšie v�
 **Nikdy sa nepozastaví.** Overte, že hlavný vypínač ochrany je v okne ⚙️ zapnutý a že Toolkit
 naozaj beží – ochrany fungujú iba vtedy, keď beží.
 
+**Náhodné pauzy, oba RTK strážcovia vypnutí, nič z oficiálnej aplikácie, Pokračovať vždy funguje.** To bolo pravidlo odporu. Kosačka hlási „zaseknutá – uvoľňuje sa“ vždy, keď cúvne a otočí sa, aby niečo obišla, a každá verzia pred v2.2.3 ju pozastavila v okamihu, keď sa tento stav objavil — a prerušila tak manéver, ktorý by kosačka sama dokončila — a pri vypnutom automatickom pokračovaní potom stála pozastavená bez kódu poruchy (teda bez upozornenia v aplikácii). Miesta so zlým RTK to zhoršujú: kosačka tam viac uhýba a prešmykuje. Od v2.2.3 dáva pravidlo kosačke najprv **30 sekúnd**, aby sa uvoľnila sama, ako to robí oficiálna aplikácia. Aktualizujte a potom otvorte protokol udalostí: každý riadok **Kosenie pozastavené** teraz hovorí, **kto pozastavil** — Toolkit (a ktoré pravidlo, strážca alebo tlačidlo), alebo „neprikázané Toolkitom“, čo znamená, že sa kosačka pozastavila sama alebo to urobila iná aplikácia. Tento riadok je prvé, čo si pri každej nečakanej pauze prečítať.
+
 ## 🎮 Diaľkové ovládanie ukončilo moje kosenie
 
 Opravené vo v1.41. Opustenie ručného ovládania predtým zrušilo kosenie a zahodilo jeho priebeh. Teraz
 kosenie namiesto toho **pozastaví**, takže stlačíte **Pokračovať** a kosačka pokračuje ďalej.
+
+Od v2.2.3 k tejto pauze dochádza len vtedy, keď kosačka skutočne bola diaľkovo ovládaná. Akcie zastaviť, dokovať a zrušiť z Home Assistantu tiež pre istotu vyvedú kosačku z režimu diaľkového ovládania, a pred v2.2.3 tento krok pozastavil kosačku, ktorá jednoducho len kosila. Protokol udalostí hovorí buď **Diaľkové ovládanie opustené — kosenie pozastavené**, alebo **Diaľkové ovládanie opustené — kosenie nebolo pozastavené**.
 
 ## 🔒 „Update check failed — certificate verify failed“
 
@@ -377,8 +382,6 @@ Ak sa súbor nedá prečítať, Toolkit to oznámi, namiesto toho, aby ho potich
   namiesto toho, aby hlásil úspech.
 
 ---
-
-Všetko, čo nastavíte, sa ukladá v samotnom Toolkite, takže vás nasleduje do každého prehliadača a telefónu: vzhľad mapy (satelit, mapa ulíc, zdroj snímok), prekrytia, rýchlosť jazdy, veľkosť joysticku a zapamätaná výška kosenia diaľkového ovládania, keep-alive a pripnuté ovládacie prvky kamery, zobrazenie kalendára, otvorená sekcia Nastavení, poradie kosenia a prejazdy multi-pass. Prehliadač, ktorý nastavil vzhľad mapy pred v1.54.2, odovzdá tieto voľby Toolkitu pri najbližšom otvorení.
 
 ## 🪟 Windows Defender označil inštalátor
 

@@ -13,126 +13,119 @@ Need töötavad koos ja mõlemat saab kasutada ka eraldi. See leht käib teise k
 
 ---
 
+> **Home Assistanti pole?** Samad teavitused jõuavad sinu telefoni ilma rakenduse ja ilma Home Assistantita:
+> **[Tõuketeavitused](Push-Notifications-et)**. Korraga üks kanal — ühe sisselülitamine lülitab teise välja.
+
 ## Mida sa saad
 
 Seade umbes **70 olemiga**: aku, olek ja vead, RTK fikseering, täpsus, satelliidid ja korrektsiooni
 vanus, WiFi või 4G koos signaalitugevusega, lõikekõrgus, terade ja sõidukiirus, seansi pindala, aeg
 ja edenemine, kogusummad, kaartide loend, püsivara ja seerianumbrid.
 
-**RTK fix** on Toolkiti otsus, mitte toorlipp: niiduki positsioneerimislipp, mida RTK-vastuvõtja enda värske näit tõstab, kui see ütleb Fikseeritud või Ujuv — sama väärtus, mida täpsusvalvur hindab (v1.56.3). Toorlipp on endiselt olemas nimega **Position quality**.
+**RTK fix** on Toolkiti otsus, mitte toorlipp: niiduki positsioneerimislipp, mida RTK-vastuvõtja enda värske näit tõstab, kui see ütleb Fikseeritud või Ujuv — sama väärtus, mida täpsusvalvur hindab (v2.2.2). Toorlipp on endiselt olemas nimega **Position quality**.
 
 Kaks kõige kasulikumat on **Praegune tsoon** ja **Praegune koridor**. Niiduk ei teata kumbagi — Toolkit
 arvutab need välja oma asukohast sinu kaardil. Kus tsoonid kattuvad, on Praegune tsoon see, mida parajasti niidetakse — tsoon, mille käimasolev niitmine valis ja pole veel lõpetanud — mitte suvaline hulknurk, kuhu niiduk juhtub jääma. **Laadimisjaama koridoris**, mis lülitub sisse, on puhas
 garaažiukse käivitaja, palju parem kui pelgalt olekust oletamine.
 
-**Juhtimise** sisselülitamine (vaikimisi väljas) lisab: Laadimisjaama, Laadimisjaama ja tühista töö,
-Tühista töö, Kustuta viga, Enesekontroll, WiFi/4G lüliti, tulede lüliti, lõikekõrguse juhtnupu ja
-sõidunupud. **Tehaseseadete taastamist ei avata kunagi.**
+**Juhtimise** sisselülitamine lisab niiduki olemi (alusta, paus, laadimisjaama), Laadimisjaama, Laadimisjaama ja tühista töö, Tühista töö, Kustuta viga, Enesekontroll, WiFi/4G lüliti ja tulede lüliti, nii et sinu automatiseerimised ja teavituste nupud saavad niidukit juhtida. Kaugjuhtimisega sõitmine ei ole Home Assistanti olem: see on Toolkiti enda kaugvaade töölaual. **Tehaseseadete taastamist ei avata kunagi.**
 
 > Alates versioonist v1.50.2 pole eraldi kaamera olemit ega kaamera lülitit — otsekaamera asub
 > töölaua kaugjuhtimise kaardil (Toolkiti enda vaheleht „Kaugjuhtimine“, allpool põimituna). Kui sul oli vana
 > kaamera olem, siis uuendus eemaldab selle sinu eest.
 
+---
+
+## Sisselülitamine
+
+**Seaded → Home Assistant** sisaldab kahte konteinerit, kummalgi oma lüliti. **Telefoniteavitused** on üleval ja
+ei vaja midagi muud. **Home Assistant ja automatiseerimised** on selle all: üks lüliti, **Luba Home Assistant ja automaatikad**.
+
+Home Assistant suhtleb selliste seadmetega MQTT kaudu, seega vajab ta brokerit: lisandmoodulit **Mosquitto broker**.
+
+- **Home Assistanti lisandmoodulis:** kui Mosquitto pole veel paigaldatud, on lüliti kohal nupp **Paigalda
+  Mosquitto**, mis avab lisandmooduli lehe uues aknas; lüliti jääb halliks, kuni Mosquitto töötab, ja ärkab siis
+  ise ellu ilma värskendamata. Kui see on sees, võtab lisandmoodul brokeri sisselogimise Home Assistanti
+  Supervisorilt ning lisab MQTT integratsiooni, ala Muru ja töölaua ise. Ei aadressi, ei parooli, ei juurdepääsuvõtit.
+- **Windowsis, Dockeris, Linuxis või macOS-is:** ava lüliti kohal **Home Assistanti aadress ja juurdepääsuvõti**
+  ja sisesta need kõigepealt (võti tuleb sinu Home Assistanti profiilist → Turvalisus → Pikaajalised
+  juurdepääsuvõtmed). Lüliti seadistab seejärel kõik ise, paigaldades ja käivitades selle võtme kaudu ka
+  Mosquitto, kui sinu Home Assistantil on lisandmoodulid.
+
+**Enne sisselülitamist** otsib Toolkit kõike, mis võiks vastuollu minna, ja palub sul kinnitada: Lymow-HA
+integratsioon (see ja Toolkit jagavad ühte Lymow pilveühendust ja viskavad teineteist maha), automatiseerimised,
+mis juba viitavad Lymow'le, teisele brokerile suunatud MQTT integratsioon — ja varasem Toolkiti paigaldus, mille
+niidukiseadmed, töölauad ja ala Muru võetakse kohapeal uuesti kasutusse ning mille vanad brokeri sisselogimised
+eemaldatakse.
+
+**See parandab end ise.** Igal käivitusel, kui niiduk on ühendatud, kontrollib Toolkit, et Home Assistant vastab,
+et broker võtab salvestatud sisselogimise vastu ja et niiduki olemid on olemas, ning käivitab seadistuse ise
+uuesti, kui midagi on paigast ära. Ainus asi, mida ta parandada ei saa, on võti, mille Home Assistant tagasi
+lükkab: paneel ütleb seda ja küsib uut. Sa ei pea kunagi andmeid kustutama ega otsast alustama.
+
+## Töölaud, mille see ehitab
+
+Üks töölaud niiduki kohta, nimetatud niiduki järgi: ülevaaterida aku, oleku ja vigadega ning selle all Toolkiti
+enda **kaugvaade** — otsekaamera ja juhtkang — manustatuna Toolkitist. Ei midagi muud: kaugjuhtimisega sõitmine
+ei käi läbi Home Assistanti olemite ning sõidunuppe, kaarti „Kus ta on“ ja kaarti „Juhtnupud“ ei ole. Iga olem on
+endiselt niiduki seadmelehel ja Ülevaates sinu automatiseerimiste jaoks.
+
+Windowsis, Dockeris, Linuxis ja macOS-is on töölaud Home Assistanti külgribal robotiikooniga. Lisandmoodulis on
+külgriba kirje Toolkit ise, seega jõuab töölauale Ülevaate kaudu või selle aadressilt.
+
 ## Telefoniteavitused
 
-Kui **Avalda Home Assistantis** on sees, saadab Toolkit niiduki iga liigutuse tõuketeavitusena sinu telefoni Home Assistanti rakendusse: niitmine alustatud, jõudis niitmiseks valitud alasse ja alustas selle niitmist (alasid, millest ta teel vaid läbi sõidab, ei teatata), ala valmis, edenemise vahe-eesmärgid, niitmine valmis koos kokkuvõtetega, naaseb laadimisjaama, tagasi laadimisjaamas, täis laetud, peatatud, vead koos rikke nimega, kinni, üles tõstetud, võrguühenduseta — pluss see, mida Toolkit ise tegi (ajastatud käivitus, automaatne jätkamine, RTK- või ühendusevalve paus, laadimisjaama tühja aku tõttu, turvaseiskamine). Iga sõnum nimetab niidukit, nii et pargi puhul loed „Johnny 5: tagasi laadimisjaamas, laeb (62%)“.
+**Seaded → Home Assistant → Telefoniteavitused** — oma konteiner oma lülitiga (v1.60.2). See **ei** vaja valikut
+Avalda Home Assistantis, brokerit ega mingit seadistamist: tõuketeavitused lähevad Home Assistanti enda kaudu
+igasse telefoni, kus on Home Assistant Companion rakendus. Lisandmoodulis pole üldse midagi seadistada; Windowsis,
+Dockeris või Linuxis kasutab see Home Assistanti aadressi ja juurdepääsuvõtit allolevast konteinerist Olemid ja
+töölaud.
 
-Need lähevad Home Assistanti enda kaudu igasse telefoni, kus on Home Assistant Companion rakendus (lisandmoodulis pääsutunnust vaja pole). **Seaded → Home Assistant → Telefoniteavitused** all valid telefonid, lülitad neli sündmuste rühma sisse või välja, sead edenemise vahe-eesmärgid ja täis laetud taseme ning vajutad **Saada testteavitus**, et näha täpselt, mida Home Assistant vastas.
+Sõnumid on meelega lühikesed — telefon näitab pealkirjana niiduki nime, sisu ütleb, mida ta teeb:
 
-**Igal teavitusel on oma lüliti** (v1.56.2). **Vali teavitused…** avab täisloendi 66 sõnumist, mida Toolkit saata saab — iga sõnumi kohta üks rida, mitte ainult neli rühma — igaühel sisse/välja lüliti, täpne tekst, mida telefon näitab, ja nupp **Testi**, mis saadab selle ühe sõnumi kohe sinu telefonidesse. Rühma kaupa „Kõik sisse“ / „Kõik välja“, „Vaikeväärtused“ ja otsingukast; nupu kõrval olev loendur näitab, mitu on sees. See on üks loend kogu konto kohta, salvestatud Toolkitisse, nii et kõik brauserid näevad sama. Sõnum saadetakse ainult siis, kui tõuketeavitused on sees, selle rühm on sees ja tema enda lüliti on sees; sündmuse olem käivitub endiselt iga sündmuse peale. Sõnumid, nende tegevusnupud ja näidistekstid saabuvad seadetes valitud keeles. Nupud **Paus, Jätka, Laadimisjaama, Tühista töö ja Kustuta viga** on teavitusel ja kasutavad sama käsuteed nagu armatuurlaua nupud, seega vajavad valikut **Luba Home Assistantil niidukit juhtida**. Iga sündmus käivitab lisaks niiduki kohta Home Assistanti **sündmuse olemi** sinu enda automatiseerimiste ja kõlariteadaannete jaoks.
+| Niitmine | Laadimisjaam ja laadimine | Probleemid | Toolkiti tegevused |
+|---|---|---|---|
+| Töö alustatud (koos ajakava nimega) | Sõidab laadimisjaama (41%) | Viga: teramootor kinni | Ajakava Argipäevad ebaõnnestus: … |
+| Töö jätkub: Tagaaed | Sõidab laadima (18%) | HÄDASEISKAMINE | Toolkit uuendatud versioonile 1.60.2 |
+| Tagaaed valmis | Laadimisjaamas, laeb (41%) | Viga kustutatud | Toolkiti uuendus ebaõnnestus |
+| Töö valmis: 3 tsooni, 412 m², 58 min (41%) | Täis laetud | Kinni tsoonis Tagaaed | Vajab sind: automaatne jätkamine loobus |
+| Pausil tsoonis Tagaaed / Pausil: RTK nõrk | Peatus aias | Üles tõstetud | PAUS KINNITAMATA, niidab endiselt |
+| | Vihm, sõidab laadimisjaama | Võrguühenduseta / Taas võrgus | Turvakaitse: RTK täpsus ebaõnnestus |
+| | | Geopiirde lukk | Sõidab laadimisjaama, aku 15% |
+| | | Laadimishäire | Turvaseiskamine: … |
+| | | Niiduki sõnum nr 14 | Läbimine 1/2 valmis / Mitmekordne niitmine peatus: … |
+| | | | Logi Lymow'sse uuesti sisse |
 
-Ka niiduki enda sõnumid saadetakse — vihm tuvastatud, laadimishäire, geopiirde lukk, uus püsivara, tema enda ajastatud käivitus, laadimisjaamas vea tõttu — igaüks oma reaga loendis, rühmas, kuhu see kuulub.
+Põhjus ja tagajärg on üks tõuketeavitus: kui Toolkit paneb niiduki pausile RTK täpsuse või kadunud tugijaama
+ühenduse pärast, kannab rida Pausil põhjust ja niiduki enda Pausil hetk hiljem ei kordu; Toolkiti tehtud
+jätkamine sõidab kaasa reas Töö jätkub („Töö jätkub: Tagaaed, RTK tagasi“). **Töö jätkub** nimetab töö esimese
+tsooni, mida niiduk pole veel lõpetanud — sinna ta suundubki, isegi kui ta stardib laadimisjaamast. Töö keskel
+tehtav laadimispaus on kaks tõuketeavitust, „Sõidab laadima“ ja „Töö jätkub“; Laadimisjaamas ja Täis laetud
+selle puhul ei kordu. Kui iga töö tsoon on valmis, on tagasisõit „Töö valmis“ koos kokkuvõttega. „Viga“ ootab
+kümme sekundit rikke nime.
+
+**Igal teavitusel on oma lüliti.** **Vali teavitused…** avab täisloendi 31 sõnumist — iga sõnumi kohta üks rida,
+igaühel sisse/välja lüliti, täpne tekst, mida telefon näitab, ja nupp **Testi**, mis saadab selle ühe sõnumi kohe
+sinu telefonidesse. Rühma kaupa Kõik sisse / Kõik välja, Vaikeväärtused ja otsingukast; nupu kõrval olev loendur
+näitab, mitu on sees. See on üks loend kogu konto kohta, salvestatud Toolkitisse, nii et kõik brauserid näevad
+sama. Sõnum saadetakse ainult siis, kui Tõuketeavitused on sees, selle rühm on sees ja tema enda lüliti on sees;
+sündmuse olem käivitub endiselt iga sündmuse peale. Sõnumid ja nende nupud saabuvad Seadetes valitud keeles.
+Nupud **Paus, Jätka, Laadimisjaama, Tühista töö ja Kustuta viga** on teavitusel ja kasutavad sama käsuteed nagu
+töölaua nupud, seega vajavad valikut **Luba Home Assistantil niidukit juhtida**. Iga sündmus käivitab lisaks
+niiduki kohta Home Assistanti **sündmuse olemi** sinu enda automatiseerimiste ja kõlariteadaannete jaoks.
 
 Teavitused ei sõltu sündmuste logist: need saadetakse ka siis, kui „Logi sündmused“ on väljas.
 
 ---
 
-## Sul on vaja MQTT brokerit
+## Väljalülitamine
 
-Home Assistant suhtleb selliste seadmetega MQTT kaudu, seega on sul vaja brokerit. Tavaline valik on
-rakendus **Mosquitto broker**, mis paigaldatakse Home Assistanti poest samamoodi nagu iga teine
-rakendus. Pane tähele kasutajanime ja parooli, mille sellele annad.
-
----
-
-## Seadistamine
-
-Toolkitis **Seaded → Home Assistant**.
-
-1. Lülita sisse **Avalda Home Assistantis**.
-2. Täida oma brokeri aadress, port, kasutajanimi ja parool.
-3. Soovi korral märgi **Luba Home Assistantil niidukit juhtida**. Jäta see välja, kui soovid ainult
-   näite — väljas olekus ei avaldata nuppe ja lüliteid üldse.
-4. Vajuta **Salvesta**.
-
-Juba see üksi annab sulle seadme ja selle olemid: Home Assistant avastab need ise ja mingit YAML-i
-pole vaja kirjutada.
-
-### Lase Toolkitil ülejäänu ära teha
-
-Sama paneeli ülaosas on **Seadista Home Assistant**. Kleebi juurdepääsuvõti, vajuta nuppu ja see:
-
-- **paigaldab ja käivitab Mosquitto brokeri** ning loob selle sisselogimise — ülaltoodud sammu „Sul on
-  vaja MQTT brokerit“ ei ole sul üldse vaja
-- lisab Home Assistanti **MQTT integratsiooni**
-- paigutab niiduki alasse **Muru**
-- ehitab niidukile **töölaua**
-
-See **kontrollib esmalt, mis sul juba olemas on** ja loetleb selle, seejärel teeb ainult selle, mis
-puudub — nii et selle uuesti vajutamine töötaval paigaldusel võtab sekundeid. Iga samm näitab
-**järelejäänud aega** ja töö jookseb Toolkitis endas: võid lehelt lahkuda, vahelehti vahetada või
-lehe uuesti laadida ja see jätkab. Raspberry Pi peal võtab esimene kord mõne minuti, millest peaaegu
-kogu kulub brokeri paigaldamisele.
-
-**Võtme hankimine:** Home Assistantis vajuta külgriba allosas oma kasutajanime, ava vaheleht
-**Turvalisus**, keri jaotiseni **Pikaajalised juurdepääsuvõtmed** ja vajuta **Loo võti**. Kopeeri see
-ja kleebi Toolkitisse. Seda hoitakse ainult sinu masinas.
-
-**Aadressi** võib jätta tühjaks — kasutatakse `homeassistant.local` pordil `8123`. Kui see nimi sinu
-võrgus ei lahene, tipi selle asemel IP-aadress. Sul pole vaja välja mõelda, kas see kasutab HTTPS-i —
-Toolkit proovib mõlemat ja jätab alles selle, mis vastab.
-
-Vajuta nuppu uuesti, millal iganes soovid. See **uuendab** juba olemasolevat, mitte ei tee koopiaid,
-seega on ohutu seda pärast uuendust uuesti käivitada — ja kui sul on mitu niidukit, saab igaüks oma
-töölaua, mis on niiduki järgi nimetatud.
-
----
-
-## Töölaud, mille see ehitab
-
-Andurid, juhtnupud ja — ülaosas — Toolkiti **vaheleht „Kaugjuhtimine“ ise**: otsekaamera koos peal
-oleva juhtkangiga, telemeetria, mis on sõites oluline, tuled ning samad lõikekõrguse ja terade
-juhtnupud, mis saad Toolkitis. Laadimisjaama ja Tühista töötavad sõidu ajal ning **Peata** väljub
-kaugjuhtimisest, selle asemel et jätta niiduk sellesse.
-
-> ### ⚠️ Terad ja kaamera
-> Nagu Toolkitiski, on kaugjuhtimisel sõitmine avatud ainult siis, kui otsekaamera pilt tuleb,
-> ja terad peatuvad iseenesest, kui see peatub. Vaata
-> **[Ohutus ja vastutusest loobumine](Safety-and-Disclaimer-et)**.
-
-### Kui jõuad Home Assistantini HTTPS-i kaudu
-
-Brauser ei näita `http`-lehte `https`-lehe sees — sellest ei saa mööda ja pole ka seadet, mis seda
-muudaks. Nii et kui sinu Home Assistant on avaldatud `https` kaudu (DDNS-nimi, pöördproksi, Nabu Casa),
-kasutab kaugjuhtimise kaart sinu **kodust eemal oleku linki**, mis on `https`. Toolkit arvutab selle ise
-välja, küsides Home Assistantilt, kuidas selleni jõutakse.
-
-Kui **Kaugjuurdepääs** on välja lülitatud, pole `https`-aadressi, mida kasutada, seega jäetakse kaart
-välja ja seadistuse aruanne ütleb sulle miks. Kõik muu — andurid, nupud, lõikekõrgus — töötab edasi.
-Lülita kaugjuurdepääs uuesti sisse ja kaart tuleb iseenesest tagasi.
-
----
-
-## Otsast alustamine — Kustuta andmed
-
-Seadistamise kõrval on **Kustuta andmed**. See eemaldab kõik, mille Toolkit Home Assistanti pani —
-MQTT integratsiooni, selle niiduki töölaua (ja selle vana kaamera olemi, kui see sul veel on), ala
-Muru, tema loodud sisselogimise ja Mosquitto lisandmooduli — seejärel kustutab brokeri seaded, aadressi
-ja sinu masinasse salvestatud võtme. See küsib kõigepealt ja loetleb täpselt, mida eemaldatakse.
-
-Sinu niidukit, tema kaarte ja ajalugu ei puudutata kunagi ning midagi muud Home Assistantis ei
-puudutata. Kui soovid, et ka töölaud eemaldataks, ühenda niiduk enne selle kasutamist — need on
-nimetatud kindla niiduki järgi, seega leiab see need üles ainult siis, kui mõni on ühendatud.
+Lülita **Luba Home Assistant ja automaatikad** välja. Avaldamine peatub ja loend laseb sul valida, mida
+eemaldada: niidukiseadmed ja nende olemid ning töölauad ja ala Muru (mõlemad vaikimisi märgitud). MQTT
+integratsiooni, selle sisselogimist ja Mosquitto brokerit pakutakse ainult siis, kui miski muu Home Assistantis
+MQTT-d ei kasuta, ja need on vaikimisi märkimata — kellegi teise Zigbee sild või andurid ei lähe kunagi koos
+Toolkitiga. Sinu seaded ja võti säilivad, nii et uuesti sisselülitamine on üks klõps. Väljas jääb väljas, ka
+lisandmoodulis.
 
 ## Probleeme?
 

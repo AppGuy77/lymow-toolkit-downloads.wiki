@@ -51,6 +51,10 @@ Skatiet arī: **[Atjaunināšana](Updating-lv)** · **[Atinstalēšana](Uninstal
 
 ---
 
+## Flotes režīms (v2)
+
+Divu vai vairāku pļaujmašīnu darbināšana kā viena: **[Flotes režīms](Fleet-Mode-lv)** — atrašanās vietas, flotes karte, flotes vadība, cilnes katrai pļaujmašīnai, flotes kalendārs, kameru režģis un iestatījumu nosūtīšana.
+
 ## Lietošana — piecas cilnes
 
 Informācijas panelim ir piecas cilnes. Katrai šeit ir sava lapa:
@@ -84,6 +88,7 @@ visus 113 pļāvēja kļūdu un brīdinājumu kodus. Tā atveras tajā cilnē, k
 
 ## Kad kaut kas nav kārtībā
 
+- **[Push paziņojumi](Push-Notifications-lv)** — paziņojumi bloķēšanas ekrānā bez lietotnes un bez Home Assistant, caur paša tālruņa pārlūku
 - **[Problēmu novēršana](Troubleshooting-lv)** — sāciet šeit.
 - **[BUJ](FAQ-lv)** — jautājumi, kas rodas visbiežāk.
 - **[Kļūdu un drošības problēmu ziņošana](Reporting-Bugs-and-Security-lv)** — kā ziņot un

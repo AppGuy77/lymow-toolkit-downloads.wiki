@@ -42,23 +42,13 @@ Svarbiausia funkcija ir priežastis, dėl kurios daug žmonių įdiegia Toolkit.
 esant blogam GPS, tęsdama, kai viskas atsigauna. Ji niekada nekeičia to, ką vejapjovė *aptinka*; ji nusprendžia,
 kas vyks toliau.
 
-*(v1.55)* Dvi **nepriklausomos** sistemos, kiekviena su savo jungikliu:
+*(v1.46)* **Kiekvienas gedimas turi savo jungiklį ir savo perpaleidimų bandymų skaičių**, sugrupuotus pagal
+mašinos dalį, iš kurios jis kyla. Atverkite kategoriją, kad pamatytumėte, ką kiekvienas gedimas reiškia, ir pasirinktumėte, ką
+Toolkit dėl jo daro. **Išjungtas** gedimas nėra ignoruojamas — vejapjovė vis tiek sustoja ir jūs vis tiek
+esate įspėjami; tiesiog ji už jus nebūna perpaleidžiama.
 
-- **Saugos automatinė pauzė** — sustabdo vejapjovę, kai važiuojant atsiranda gedimas ar pasipriešinimas.
-  Jos jungiklis valdo tik šias dvi taisykles.
-- **Automatiškai išvalyti gedimus ir tęsti** — išvalo klaidą, laukia, tęsia, patvirtina, kad vejapjovė veikia,
-  ir kartoja iki **Bandymų** skaičiaus kartų. **Kiekvienas gedimas, apie kurį vejapjovė gali pranešti, paleidžiamas iš naujo, nebent
-  jį išskirsite** gedimų sąraše, kuriame rodomi visi jie, sugrupuoti pagal mašinos dalį, iš kurios
-  jie kyla. Eilutė gali turėti savo bandymų skaičių vietoj bendro. **Išjungtas** gedimas
-  nėra ignoruojamas — vejapjovė vis tiek sustoja ir jūs vis tiek įspėjami; jis tik nėra
-  paleidžiamas iš naujo už jus.
-
-Vienos sistemos išjungimas niekada neišjungia kitos. Nustatymas, kuriam reikia kito jungiklio, yra pilkas,
-kol tas jungiklis įjungtas — visada tame pačiame ekrane — ir įrankių rinkinys kitaip atsisako jį
-įjungti.
-
-**Kai kuriems gedimams visada reikia jūsų** — pakelta, pasvirusi, nesaugus kritimas, už ribų. Jie išvardyti
-skiltyje **Saugai kritiniai**, užrakinti: įrankių rinkinys vejapjovei nesiunčia visiškai nieko, kol vienas iš jų aktyvus.
+**Kai kuriems gedimams visada reikia jūsų** — pakelta, pasvirusi, nesaugus kritimas, už ribų. Toolkit siunčia
+vejapjovei išvis nieko, kol toks gedimas aktyvus.
 
 Tai veikia tik kol Toolkit veikia, todėl svarbi nuolat veikianti paslauga.
 
@@ -76,10 +66,21 @@ automatinio tęsimo laukimas. Išjunkite jį, jei norite, kad Toolkit sustojusi�
 ## 💾 Žemėlapiai — atsarginė kopija ir atkūrimas ✅
 
 Padarykite esamo žemėlapio atsarginę kopiją, **pavadinkite** savo kopijas, **atkurkite** išsaugotą žemėlapį ir **nukopijuokite žemėlapį
-tarp dviejų vejapjovių**, kurios naudoja tą pačią RTK bazę. **Atsisiųsti visus jūsų žemėlapius į šį kompiuterį** išsaugo
-juos į jūsų naršyklės atsisiuntimų aplanką kaip `.zip` (tik staliniuose kompiuteriuose).
+tarp dviejų vejapjovių**, kurios naudoja tą pačią RTK bazę. Atsarginės kopijos yra debesies atkūrimo taškai, todėl galite
+jas atkurti į tą pačią vejapjovę arba į kitą, kuri jums priklauso.
 
 👉 **[Žemėlapiai, zonos ir atsarginės kopijos](Maps-Zones-and-Backups-lt)**
+
+## 📷 Kamera — signalo lygiai 🧰
+
+Kai tiesioginė kamera praranda vaizdą, ji pati prisijungia iš naujo, o Auto pats persijungia tarp WiFi ir 4G. Abu valdančius lygius nustatote čia, **kiekvienai vejapjovei**, ir jie saugomi pačiame Toolkit, tad kiekviena naršyklė ir įrenginys, iš kurio prisijungiate, naudoja tuos pačius lygius, o atnaujinimas juos išlaiko. Numatytosios vertės yra būtent tai, ką Toolkit darė iki šių valdiklių.
+
+- **Tik WiFi — prisijungti iš naujo, kai WiFi signalas yra bent** (numatytasis -70 dBm). Sumažinkite jį link -95 dBm, jei jūsų vejapjovė dalyje kiemo dirba su silpnu signalu ir kamera ten niekada negrįžo pati.
+- **Prieš kiekvieną 4G bandymą laukti minimalaus 4G signalo** (pagal numatytuosius išjungta: prarastas 4G vaizdas bandomas iš naujo kas 5 sekundes). Įjunkite, kad kiekvienas bandymas lauktų pasirodančio slankiklio 4G lygio.
+- **Auto — palikti WiFi dėl 4G pagal**: **Prarasti kadrai** (numatytasis, 5 per sekundę, palyginti su įprastu vaizdo greičiu) arba **WiFi signalas (dBm)**. Kiekvienas pasirinkimas rodo savo slankiklį. Vaizdas žemiau 3 kadrų per sekundę visada yra priežastis persijungti.
+- **Auto — grįžti į WiFi, kai WiFi signalas yra bent** (numatytasis -70 dBm). Jis visada lieka bent 5 dBm virš palikimo lygio, kad Auto negalėtų šokinėti pirmyn atgal; Toolkit apie tai praneša, kai vieną iš jų perkelia, kad išlaikytų atstumą.
+
+Tiesioginė eilutė virš slankiklių rodo dabartinį vejapjovės WiFi ir 4G signalą, o veikiant Auto WiFi vaizdui — jo kadrų dažnį ir prarastus kadrus, tad lygį renkatės matydami tikrą skaičių. **Atkurti numatytuosius** grąžina vieną vejapjovę į elgseną iki 2.1.5. dBm yra signalo stipris: arčiau 0 yra stipresnis, -65 dBm stiprus, -95 dBm labai silpnas.
 
 ## 🌍 Paskyra ✅
 
@@ -87,34 +88,11 @@ Prisijunkite iš **bet kurio regiono** — JAV, Europos, Sidnėjaus, Honkongo �
 regionui ar paskyrai pakeisti. Jei jūsų vejapjovė nepasirodo sąraše,
 priežastis beveik visada yra regionas. Žr. **[Pirmasis paleidimas ir prisijungimas](First-Run-and-Sign-In-lt)**.
 
-## 📶 Kamera — signalo lygiai 🧰
-
-*(v1.56)* Kada tiesioginė kamera prisijungia iš naujo ir kada **Auto** persijungia tarp Wi-Fi ir
-4G, iki šiol buvo fiksuoti skaičiai Toolkit viduje. Dabar juos nustatote patys, **kiekvienai
-vejapjovei**, ir jie išsaugomi pačiame Toolkit — tad kiekviena naršyklė ir telefonas, iš kurio
-prisijungiate, naudoja tuos pačius lygius, o atnaujinimas juos išlaiko. Numatytosios reikšmės yra
-būtent tai, ką Toolkit darė iki šių valdiklių, tad niekas nesikeičia, kol nepajudinsite slankiklio.
-
-| Valdiklis | Numatytoji | Ką jis daro |
-|---|---|---|
-| **Tik Wi-Fi — prisijungti iš naujo, kai Wi-Fi signalas bent** | -70 dBm | Praradus vaizdą tik Wi-Fi režimu, Toolkit laukia, kol vejapjovė jūsų tinkle du kartus iš eilės atsakys tokiu ar geresniu signalu, ir tada prisijungia iš naujo pati. Sumažinkite jį (link -95 dBm), jei jūsų vejapjovė dalyje kiemo dirba su silpnu signalu ir kamera ten niekada negrįžo. |
-| **Prieš kiekvieną 4G bandymą laukti minimalaus 4G signalo** | Išjungta | Išjungta: prarastas 4G vaizdas bandomas iš naujo kas 5 sekundes, koks bebūtų signalas. Įjungta: kiekvienas bandymas pirmiausia laukia, kol vejapjovės 4G signalas pasieks tada pasirodantį slankiklį (numatytasis -90 dBm). Vejapjovė, kuri nepraneša 4G reikšmės, vis tiek bando laiku. |
-| **Auto — palikti Wi-Fi dėl 4G pagal** | Prarasti kadrai, 5 per sekundę | Kas priverčia Auto atsisakyti Wi-Fi vaizdo. **Prarasti kadrai** vertina patį vaizdą: dvi sekundės iš eilės, per kurias prarandama daugiau kadrų nei slankiklio skaičius, palyginti su įprastu dažniu (vaizdas eina maždaug 10 kadrų per sekundę, tad 5 yra pusė), perjungia į 4G. **Wi-Fi signalas (dBm)** vertina vejapjovės praneštą signalą: trys rodmenys iš eilės slankiklio lygyje ar žemiau perjungia, o signalas, kuris jau toks žemas atidarant kamerą, iškart pereina į 4G. Vaizdas žemiau 3 kadrų per sekundę visada yra priežastis persijungti. |
-| **Auto — grįžti į Wi-Fi, kai Wi-Fi signalas bent** | -70 dBm | Kol Auto veikia per 4G, jis tikrina kas 8 sekundes; du patikrinimai iš eilės su tokiu ar geresniu signalu grąžina vaizdą į Wi-Fi ir nustoja naudoti mobiliuosius duomenis. Visada laikomas bent 5 dBm virš palikimo lygio, kad Auto negalėtų šokinėti pirmyn atgal — pajudinkite vieną slankiklį ir kitas seka, o Toolkit apie tai praneša. |
-
-**Šiuo metu** rodo dabartinius vejapjovės Wi-Fi ir 4G rodmenis (o kol veikia Auto Wi-Fi vaizdas —
-ir jo kadrų dažnį bei prarastus kadrus), tad lygį nustatote matydami tikrą skaičių. **Atkurti
-numatytuosius** grąžina tą vejapjovę į aukščiau nurodytus skaičius.
-
-dBm yra signalo stiprumas ir jis neigiamas: **arčiau 0 — stipresnis** — -65 dBm stiprus, -95 dBm
-labai silpnas. Pati tiesioginė kamera ir pasirinkimas Auto / Wi-Fi / 4G yra
-**[Nuotolinio valdymo skirtuke](Remote-Tab-lt)**.
-
 ## 🌙 Važiuoti naktį su šviesomis 🧰
 
 Tai pačios vejapjovės žibintų režimas **Headlight Mode** (tas pats nustatymas kaip Lymow programėlėje), nustatomas iš čia.
 Toolkit įrašo langą **į vejapjovę**, patikrina, ar vejapjovė jį priėmė, ir toliau vejapjovė
-vykdo jį pati — nesvarbu, ar Toolkit atidarytas. *(v1.60)*
+vykdo jį pati — nesvarbu, ar Toolkit atidarytas. *(v2.7)*
 
 Pasirinkite **Režimą**:
 
@@ -205,7 +183,7 @@ išsaugotą tik tada, kai vejapjovė patvirtina.
 Išskleidžiamieji sąrašai neberodo „Select…“ — kiekvienas prasideda nuo jūsų vejapjovės tikro nustatymo. Kol vejapjovė
 nepranešė nė vieno, valdiklis laukia, o ne rodo reikšmę, kurios nepatvirtino.
 
-## 📱 Telefonas ir nuotolinė prieiga 🧰
+## 📱 Prieiga iš telefono ir pranešimai 🧰
 
 Nemokamas saugus ryšys, leidžiantis pasiekti Toolkit iš bet kur — **nereikia kurti paskyros, konfigūruoti
 maršruto parinktuvo ar peradresuoti prievadų** — plius **QR kodas**, kad pridėtumėte jį prie savo telefono pradžios ekrano
@@ -217,6 +195,13 @@ yra **patikrinama, ar jis iš tikrųjų prisijungia, prieš parodant QR**, todė
 👉 **[Nuotolinė prieiga ir jūsų telefonas](Remote-Access-and-Phone-lt)** — įskaitant tai, ką tai reiškia
 saugumui, ir kaip tai išjungti.
 
+**Tiesioginiai pranešimai** yra toje pačioje skiltyje: pranešimai užrakinimo ekrane be programėlės ir be Home
+Assistant, per paties telefono naršyklę, nemokamai. Įjunkite iš telefono: atverkite Toolkit per jo
+https išorinę nuorodą, pridėkite jį į pradžios ekraną (Android — vienu palietimu; iPhone — dviem, parodytais puslapyje)
+ir spauskite **Įjungti šiam telefonui**. Tos pačios žinutės ir tas pats sąrašas **Kurie pranešimai** kaip ir
+Home Assistant kanale; vienu metu vienas kanalas. Visas puslapis: **[Tiesioginiai pranešimai](Push-Notifications-lt)**.
+
+
 ## 🌱 Šviežumo ribos 🧰
 
 Po kiek dienų zona tampa oranžinė ir po kiek — raudona. Aprašyta
@@ -224,11 +209,10 @@ Po kiek dienų zona tampa oranžinė ir po kiek — raudona. Aprašyta
 
 ## 🛰 RTK tikslumas ir ryšio ribos 🧰
 
-Koks tikslus turi būti GPS fiksavimas, kol įrankių rinkinys sustabdys vejapjovę, ir ką daro nutrūkęs radijo
-ryšys — abu galima nustatyti **kiekvienai zonai ar kanalui**, ne tik globaliai, plius kiekvienam „praleisti prie doko“
-atstumą. Šie valdikliai yra žemėlapio **Tikslumo žemėlapio (🛰)** ir **Ryšio žemėlapio (📡)**
-nustatymuose, kur galite matyti ir pasirinkti zonas. *(v1.55)* Kiekviena apsauga veikia su savo jungikliu — jai
-nebereikia įjungto Įspėjimų ir klaidų pagrindinio jungiklio.
+Kiek tikslus turi būti GPS fiksavimas, kol Toolkit pristabdo vejapjovę, ir ką daro nutrūkęs radijo ryšys —
+abu nustatomi **kiekvienai zonai ar koridoriui**, ne vien bendrai, plius „praleisti prie stotelės“
+atstumas kiekvienam. Šie valdikliai yra žemėlapio **Tikslumo žemėlapio (🛰)** ir **Ryšio žemėlapio (📡)**
+nustatymuose, kur galite matyti ir pasirinkti zonas.
 
 👉 **[RTK ir ryšio žemėlapiai](RTK-and-Link-Heat-Maps-lt)**
 
@@ -278,4 +262,5 @@ Kai kurie dalykai yra ten, kur juos naudojate, o ne Nustatymuose:
 | Zonos peilių greitis, zonos RTK ribos | Žemėlapio sluoksnių nustatymai — **[RTK žemėlapiai](RTK-and-Link-Heat-Maps-lt)** |
 | Nupjautų vietų dažų spalva ir išvalymas | Sluoksnių eilutė žemėlapyje — **[Apžvalga](Overview-Tab-lt)** |
 | Kameros Wi-Fi/4G pasirinkimas | **[Nuotolinio valdymo skirtukas](Remote-Tab-lt)** |
+| Kameros signalo lygiai — pakartotinio prisijungimo lygis, minimalus 4G, kada Auto išeina ir grįžta | Skyrius **Kamera** aukščiau |
 | Tvarkaraščiai | **[Kalendorius](Calendar-and-Scheduling-lt)** |

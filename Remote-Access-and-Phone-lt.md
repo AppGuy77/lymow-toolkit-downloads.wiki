@@ -93,6 +93,27 @@ interneto ir mašinos su peiliais.
 Nėra jokios bendros paskyros ir jokios trečiosios šalies paslaugos, laikančios jūsų Lymow prisijungimo duomenis — nuoroda
 tiesiog nutiesia tunelį iki *jūsų* Toolkit — bet rizika yra reali, tad tegul slaptažodis būna vertas.
 
+### Ką matys jūsų užkarda
+
+Prieiga iš išorės yra **vienas išeinantis SSH ryšys** iš kompiuterio, kuriame veikia Toolkit, į
+**`relay.lymowtk.cc`, 2222 prievadą** — atvirkštinis tunelis, kuris lieka atviras, kol jungiklis įjungtas. Jūsų pusėje niekas
+nelaukia įeinančių ryšių, o maršrutizatoriuje neatveriamas joks prievadas. Saugumo
+produktai, tokie kaip Firewalla, gali jį rodyti kaip nuolatinį SSH kliento ryšį; tai ir yra Toolkit.
+Pavadinimas, kurį užkarda rodo šalia jo, yra paties relės serverio adresas.
+
+Toolkit **patikrina relės tapatybę** kiekvieno prisijungimo metu. Jis prisiriša prie relės SSH serverio rakto —
+skelbiamo Toolkit tarpininko ir taip pat įtraukto į patį Toolkit — ir atsisako jungtis, jei raktas
+kada nors skiriasi, todėl niekas negali įsiterpti tarp jūsų Toolkit ir relės. Relės kontrolinis kodas,
+jei norite jį patikrinti patys:
+
+```
+SHA256:PSTo1ssm3beH/0Q4asoFhqU9pafA2Na16D3YlzUsDTg  (ED25519)
+ssh-keyscan -p 2222 -t ed25519 relay.lymowtk.cc | ssh-keygen -lf -
+```
+
+Neatitikimas rodomas kaip ❌ **Relės tapatybės neatitikimas — atsisakoma jungtis** šalia jungiklio „Prieiga iš išorės“.
+Toolkit kas minutę iš naujo patikrina paskelbtą raktą ir pats vėl prisijungia, kai tik jie vėl sutampa.
+
 ### Išjungimas
 
 Išjunkite išorinę nuorodą skiltyje **[Nustatymai](Settings-Tab-lt)**. Linux ir macOS sistemose diegimo metu

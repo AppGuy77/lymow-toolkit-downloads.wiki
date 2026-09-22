@@ -16,6 +16,11 @@ a funcionar 24 horas por dia.
 > nomes, com os antigos entre parênteses. Se o seu Home Assistant for anterior à 2026.2, procure
 > **Add-ons** e **Add-on Store** onde vir **Apps** e **App Store** abaixo.
 
+
+> **Vem do add-on da Beta v2?** O repositório beta está a fechar. Adicione o repositório oficial abaixo, instale
+> **Lymow Toolkit** a partir dele e depois pare e desinstale o add-on beta. É um add-on separado, com os seus próprios dados, por isso
+> inicie sessão uma vez dentro do oficial — execute só um dos dois de cada vez (ambos usam a rede do anfitrião na porta 8787).
+
 ## 1. Adicionar o repositório
 
 1. No Home Assistant, vá a **Settings → Apps** e selecione **Install app**.
@@ -37,7 +42,7 @@ continua a funcionar quando o Home Assistant muda as coisas de sítio, que foi e
 Procure **Lymow Toolkit** na lista da loja — atualize a página se não aparecer de imediato —
 e clique em **Install**.
 
-A aplicação é **transferida já pronta para a sua máquina** (desde a v1.56.2 deixou de ser construída no
+A aplicação é **transferida já pronta para a sua máquina** (desde a v2.1.7 deixou de ser construída no
 dispositivo), pelo que a primeira instalação demora um ou dois minutos com uma boa ligação. O Home Assistant
 remove a imagem da versão anterior em cada atualização. Arquiteturas suportadas: `amd64`, `aarch64`, `armv7`.
 
@@ -45,10 +50,10 @@ remove a imagem da versão anterior em cada atualização. Arquiteturas suportad
 
 Clique em **Start**, depois em **Open Web UI**, e inicie sessão com a sua conta Lymow.
 
-**«Iniciar sessão com o Google»** e **«Iniciar sessão com a Apple»** funcionam aqui sem configuração extra — abrem um navegador na própria máquina, diretamente
-dentro do painel (a aplicação inclui o Chromium para isso), inicia sessão no Google ou na Apple aí, e
-termina por si só. Sem copiar/colar. Para a Apple, use o e-mail e a palavra-passe da sua Conta Apple
-mais o código de 6 dígitos. Depois consulte **[Primeira execução e início de sessão](First-Run-and-Sign-In-pt)**.
+**«Iniciar sessão com o Google»** e **«Iniciar sessão com a Apple»** funcionam aqui sem configuração extra — abrem um navegador na própria
+máquina, diretamente dentro do painel (a aplicação inclui o Chromium para isso), inicia sessão no Google ou na Apple aí, e
+termina por si só. Sem copiar/colar. Para a Apple, use o e-mail e a palavra-passe da sua Conta Apple mais o código de
+6 dígitos. Depois consulte **[Primeira execução e início de sessão](First-Run-and-Sign-In-pt)**.
 
 > **Num sistema Home Assistant de baixa potência** (um Raspberry Pi mais antigo, uma VM pequena), o início de sessão com o Google ou a Apple
 > pode ser **lento ou difícil** — executa um navegador real na máquina, e memória limitada ou um disco lento
@@ -125,9 +130,8 @@ repositório: **⋮ → Repositories** → remova o URL.
 - **Procurar atualizações não mostra nada e as páginas Armazenamento ou Registos do Home Assistant não abrem**
   → o disco do Home Assistant está provavelmente cheio: abaixo de 2 GB livres o Home Assistant recusa atualizações
   de add-ons. Abra o Toolkit e veja **Dados avançados → Computador do Toolkit**, que mostra o espaço livre nesse
-  disco. As versões anteriores à v1.56.2 deixavam uma imagem por atualização; recupere-o uma vez assim: instale o add-on
-  **Advanced SSH & Web Terminal**, desligue o seu Protection mode, abra-o e execute
-  `docker image prune -a -f` (ou, num monitor ligado à máquina, primeiro `login`) e reinicie o Home Assistant.
+  disco. As versões anteriores à v2.1.7 deixavam uma imagem por atualização; recupere-o uma vez a partir da consola
+  do Home Assistant (`login`, depois `docker image prune -a -f`) e reinicie o Home Assistant.
 - **A Web UI não abre** → certifique-se de que a aplicação está **Started** e verifique depois o seu separador **Log**.
 
 Mais em **[Resolução de problemas](Troubleshooting-pt)**.

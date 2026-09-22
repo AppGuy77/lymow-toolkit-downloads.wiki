@@ -97,8 +97,8 @@ de Lymow.
 **Iniciar sesión con Google o con Apple no termina.**
 - ¿Lo estás viendo desde un **móvil u otro ordenador**? El navegador de inicio de sesión se ejecuta en el **ordenador
   del toolkit**, así que el gestor de contraseñas de tu móvil no puede rellenarlo — escribe la contraseña una vez.
-- **Apple desde un móvil u otro ordenador:** usa el correo y la contraseña de tu cuenta de Apple más el código
-  de 6 dígitos. La opción **Iniciar sesión con iPhone** de Apple solo se ofrece cuando inicias sesión en el
+- **Apple desde un móvil u otro ordenador:** usa el correo y la contraseña de tu cuenta de Apple más el
+  código de 6 dígitos. La opción **Iniciar sesión con iPhone** de Apple solo se ofrece cuando inicias sesión en el
   propio ordenador del toolkit.
 - Que la ventana de inicio de sesión **se cierre sola** es normal. Vuelve a la pestaña del toolkit; normalmente
   ya tienes la sesión iniciada.
@@ -132,10 +132,6 @@ La cabecera también distingue **«reconectando…»** de una conexión sana en 
 diferenciar un problema real de una simple calma.
 
 ---
-
-## 🔴 La cabecera dice "ningún robot seleccionado", "no se pudo conectar" o "no se pudo reconectar tras el reinicio"
-
-La cabecera nombra el estado real en lugar de la sola palabra "sin conexión". **"ningún robot seleccionado: elige uno arriba"** significa que en este Toolkit aún no hay nada seleccionado: elige un robot de la lista. **"conectando…"** significa que tu elección se está conectando. **"no se pudo conectar: …"** y **"no se pudo reconectar tras el reinicio: …"** llevan el motivo que el Toolkit recibió de la nube (un inicio de sesión caducado, sin internet, u otra aplicación que retiene la conexión de la cuenta), y el mismo motivo está en el registro del Toolkit. Un navegador que nunca se ha abierto en tu Toolkit (un teléfono, el enlace remoto, un segundo ordenador) se abre en el mismo robot que los demás navegadores, así que ahí no deberías tener que elegir uno.
 
 ## 🎯 Una zona se corta con el patrón o los ajustes equivocados
 
@@ -178,16 +174,19 @@ el robot» con todo lo que la zona usará realmente.
    Cuando esto ocurre no le pasa nada a tu robot ni al Toolkit: **el 4G sigue funcionando** porque
    sale a través de la nube en lugar de cruzar tu propia red.
 
-2c. **Una señal Wi-Fi DÉBIL es un problema distinto.** Si el Toolkit dice *«Señal Wi-Fi demasiado
-   débil para vídeo»* con una lectura 5 dBm o más por debajo de tu nivel Wi-Fi (**Ajustes →
-   Cámara**; -75 dBm con el -70 predeterminado), ningún ajuste del router ayudará — la propia Wi-Fi
-   del cortacésped es demasiado débil, desde donde está, para llevar un vídeo. Acerca el cortacésped,
-   añade un punto de acceso / repetidor cerca del césped, usa 4G para la cámara — o, si la imagen
-   realmente funciona con esa señal en tu jardín, baja el nivel. (La telemetría y las órdenes son
-   diminutas y sobreviven a un enlace débil mucho después de que el vídeo se pare.)
-3. **Forzarlo.** El control **Enlace de la cámara** (Auto / WiFi / 4G) te deja elegir. Si tu
-   robot solo funciona con datos móviles, pon **4G**.
-3b. **«A través del Toolkit» es el relé** (v1.56.2). Fuera de casa, a través de Home Assistant o Nabu Casa, o cuando
+2c. **Una señal WiFi DÉBIL es un problema distinto.** Si el Toolkit dice *«Señal WiFi demasiado débil para
+   vídeo»* con una lectura igual o inferior a **-75 dBm**, ningún ajuste del router ayudará — la propia WiFi del robot
+   es demasiado débil para transportar un flujo de vídeo desde donde está. Acerca el robot, añade
+   un punto de acceso / repetidor cerca del césped, o usa el 4G para la cámara. (La telemetría y los comandos son
+   minúsculos y sobreviven a un enlace débil mucho después de que el vídeo se detenga).
+3. **Forzarlo.** El control **Enlace de cámara** (Auto / Wi-Fi / 4G) te deja elegir. Si tu
+   robot solo funciona con datos móviles, pon **4G**. La elección es por cortacésped y la comparten la pestaña
+   Control remoto, la cámara de Resumen y la cuadrícula, en cada dispositivo desde el que inicies sesión.
+3b. **Una imagen rechazada dice por qué.** Cuando el Toolkit no muestra una imagen WiFi, el estado indica el
+   motivo — por ejemplo, que el cortacésped aún no ha informado de su propia dirección y el registro de la nube
+   para él es la dirección de otro cortacésped — y lo reintenta solo en cuanto el cortacésped responde. El
+   consejo genérico de «misma red / multicast» solo aparece cuando nada respondió en absoluto.
+3c. **«A través del Toolkit» es el relé** (v2.1.8). Fuera de casa, a través de Home Assistant o Nabu Casa, o cuando
    el enlace directo no llegó a formarse, el Toolkit toma la cámara por tu red de casa y te la retransmite.
    Si el estado dice *«WiFi a través del Toolkit rechazado: …»*, las palabras que siguen son el motivo del propio
    Toolkit — por ejemplo, que la unidad de datos está llena (el Toolkit indica su espacio libre). Un iPhone que
@@ -196,13 +195,8 @@ el robot» con todo lo que la zona usará realmente.
    por WebRTC a través del puerto 8788 del equipo del Toolkit; *«no pudo alcanzar el puerto de vídeo del equipo
    del Toolkit»* significa que ese puerto está bloqueado en el cortafuegos del equipo del Toolkit (el instalador
    de Windows lo abre; Docker Desktop necesita las asignaciones `8788` del archivo compose).
-4. **Se reconecta sola.** *(v1.55)* Una imagen perdida o congelada se reintenta cada 5 segundos en
-   cualquier modo de enlace — solo Wi-Fi espera a que la señal Wi-Fi del cortacésped alcance tu nivel
-   Wi-Fi, solo 4G reintenta a tiempo (o solo por encima de un nivel 4G que fijaste) — y la línea de
-   estado muestra la lectura en directo y el nivel que espera. *(v1.56)* Esos niveles, y la regla con
-   la que Auto deja la Wi-Fi (fotogramas perdidos o un nivel de señal Wi-Fi), los fijas tú en
-   **Ajustes → Cámara**, por cortacésped. Un cortacésped que trabaja a -85 dBm en la esquina más
-   lejana solo necesita un nivel más bajo.
+4. **Reintenta una vez por sí solo** en 4G, y luego dice claramente que no pudo arrancar en lugar de
+   quedarse girando para siempre. Un vídeo que se corta a mitad de emisión dice **«conexión perdida»**.
 5. **En macOS o Linux, antes de la v1.44.0, la cámara por WiFi nunca funcionó.** Un componente que
    necesita (ffmpeg) no estaba instalado, así que recurría en silencio al **4G — datos móviles**, en todas las
    sesiones. Actualizar lo arregla — y desde la v1.50.2 ffmpeg ya no se usa en absoluto: la cámara por WiFi funciona con
@@ -242,9 +236,17 @@ enlace, y el interruptor **Acceso fuera de casa** (junto al botón QR) debe esta
 
 La marca junto al interruptor **Acceso fuera de casa** alterna cada pocos segundos entre ⌛ Iniciando y ❌ El servicio no está en marcha, y sin embargo la dirección mower-xxxx sigue abriéndose en tu móvil.
 
-Antes de la **v1.59.1** el relay guardaba una sola clave por cuenta Lymow. Con dos toolkits con sesión en la misma cuenta (un add-on de Home Assistant y un PC, o un PC nuevo mientras el viejo sigue en marcha) cada uno echaba al otro del relay más o menos cada 30 segundos, y tu dirección seguía funcionando desde el que la tuviera en ese momento. El toolkit que parpadeaba era el rechazado.
+Antes de la **v2.7.0** el relay guardaba una sola clave por cuenta Lymow. Con dos toolkits con sesión en la misma
+cuenta — un complemento de Home Assistant y un PC, o un PC nuevo mientras el viejo sigue en marcha — cada uno echaba al
+otro del relay más o menos cada 30 segundos, y tu dirección seguía funcionando desde el que la tuviera en ese
+momento. El toolkit que parpadeaba era el rechazado.
 
-**Actualiza a la v1.59.1 o más reciente.** Ahora los dos toolkits siguen registrados y la marca dice lo que pasa de verdad: **Clave rechazada por el relay — volviendo a registrar** se cura sola en unos 30 segundos; **Dirección en uso por otro Toolkit de esta cuenta** significa que el otro toolkit tiene tu dirección (solo puede tenerla uno a la vez, y este vuelve a comprobar cada 30 segundos); **Relay inaccesible** significa que este ordenador no llega ahora al servidor relay. Si solo querías tener un toolkit, cierra sesión en el que ya no uses, o desinstálalo. Todo el detalle en **[Acceso remoto y móvil](Remote-Access-and-Phone-es)**.
+**Actualiza a la v2.7.0 o más reciente.** Ahora los dos toolkits siguen registrados y la marca dice lo que pasa de
+verdad: **Clave rechazada por el relay — volviendo a registrar** se cura sola en unos 30 segundos; **Dirección en
+uso por otro Toolkit de esta cuenta** significa que el otro toolkit tiene tu dirección (solo puede tenerla uno a la
+vez, y este vuelve a comprobar cada 30 segundos); **Relay inaccesible** significa que este ordenador no llega ahora al
+servidor relay. Si solo querías tener un toolkit, cierra sesión en el que ya no uses, o desinstálalo. Todo el
+detalle en **[Acceso remoto y móvil](Remote-Access-and-Phone-es)**.
 
 ---
 
@@ -324,7 +326,7 @@ tras un reinicio.
 posición y el enlace de radio son malos justo ahí. Sube **Omitir cerca de la estación** — las dos protecciones lo
 tienen, hasta 100 m.
 
-**Se pausó segundos después de salir de la base con «Punto simple» en pantalla, y la app oficial decía Fijo.** Antes de la v1.56.3 la protección de precisión juzgaba solo el indicador de posicionamiento del cortacésped, y ese indicador muestra Punto simple durante 5 a 30 segundos tras cada salida mientras el receptor RTK sigue en Fijo con precisión centimétrica. Desde la v1.56.3 el veredicto sale de ambas lecturas, así que actualiza. Si sigue pasando, abre los registros RTK: una fila con **Cal. pos.** 1 y **RTK** 2 es ese bache, avalado por el receptor; una fila con **Posición** 0 o 1 y **RTK** 0 es una pérdida real de posición en ese punto.
+**Se pausó segundos después de salir de la base con «Solo GPS» en pantalla, y la app oficial decía Fijo.** Antes de la v2.2.2 la protección de precisión juzgaba solo el indicador de posicionamiento del cortacésped, y ese indicador muestra Solo GPS durante 5 a 30 segundos tras cada salida mientras el receptor RTK sigue en Fijo con precisión centimétrica. Desde la v2.2.2 el veredicto sale de ambas lecturas, así que actualiza. Si sigue pasando, abre los registros RTK: una fila con **Cal. pos.** 1 y **RTK** 2 es ese bache, avalado por el receptor; una fila con **Posición** 0 o 1 y **RTK** 0 es una pérdida real de posición en ese punto.
 
 **He puesto un límite laxo y aun así se pausa.** En versiones anteriores a la v1.39, una lectura muy mala hacía que el
 toolkit evaluara la mayor parte de la propiedad a la vez y aplicara el límite más estricto que encontrara en cualquier sitio, así que un
@@ -334,10 +336,14 @@ con ese punto tenga un ajuste más estricto — el más estricto siempre gana.
 **No se pausa nunca.** Confirma que el interruptor principal de la protección está activado en la ventana ⚙️, y que el toolkit
 está realmente en ejecución — las protecciones solo funcionan mientras lo está.
 
+**Pausas aleatorias, ambas guardias RTK apagadas, nada de la app oficial, Reanudar siempre funciona.** Era la regla de resistencia. El robot informa «atascado: liberándose» cada vez que retrocede y gira para pasar algo, y todas las versiones anteriores a v2.2.3 lo pausaban en el instante en que aparecía ese estado — interrumpiendo una maniobra que el robot habría terminado solo — y, con la reanudación automática apagada, quedaba en pausa sin código de fallo (y por tanto sin notificación de la app). Los puntos con mal RTK lo empeoran: allí el robot se desvía y patina más. Desde v2.2.3 la regla da primero al robot **30 segundos** para liberarse solo, como hace la app oficial. Actualice y abra el registro de eventos: cada línea **Corte en pausa** dice ahora **quién lo pausó** — el Toolkit (y qué regla, guardia o botón) o «no ordenado por el Toolkit», que significa que el robot se pausó solo u otra app lo hizo. Esa línea es lo primero que hay que leer ante cualquier pausa inesperada.
+
 ## 🎮 El control remoto ha terminado mi corte
 
 Corregido en la v1.41. Salir del control manual antes cancelaba el corte y descartaba su progreso. Ahora
 **pausa** el corte en su lugar, así que pulsas **Reanudar** y continúa.
+
+Desde v2.2.3 esa pausa solo ocurre cuando el robot estaba realmente bajo control remoto. Las acciones de parar, volver a la base y cancelar de Home Assistant también sacan al robot del modo remoto por seguridad, y antes de v2.2.3 ese paso pausaba un robot que simplemente estaba cortando. El registro de eventos dice **Control remoto abandonado — corte en pausa** o **Control remoto abandonado — el corte no se pausó**.
 
 ## 🔒 «La comprobación de actualizaciones ha fallado — certificate verify failed»
 
@@ -379,8 +385,6 @@ Si el archivo no se puede leer, el Toolkit lo dice en lugar de ignorarlo en sile
   en lugar de proclamar el éxito.
 
 ---
-
-Todo lo que ajustas se guarda en el propio Toolkit, así que te sigue a cada navegador y teléfono: el aspecto del mapa (satélite, callejero, fuente de imágenes), las capas, la velocidad de conducción, el tamaño del joystick y la altura de corte recordada del mando a distancia, el keep-alive y los controles fijados de la cámara, la vista del calendario, la sección de Ajustes abierta, el orden de corte y las pasadas del multipasada. Un navegador que ajustó el aspecto del mapa antes de la v1.54.2 entrega esas elecciones al Toolkit la próxima vez que se abra.
 
 ## 🪟 Windows Defender ha marcado el instalador
 

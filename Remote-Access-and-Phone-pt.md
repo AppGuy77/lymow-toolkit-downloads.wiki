@@ -93,6 +93,27 @@ internet e uma máquina com lâminas.
 Não existe conta partilhada nem serviço de terceiros a guardar as suas credenciais Lymow — a
 ligação apenas cria um túnel até ao *seu* Toolkit — mas a exposição é real, por isso faça a palavra-passe valer.
 
+### O que a sua firewall vai ver
+
+O acesso remoto é **uma única ligação SSH de saída** do computador que corre o toolkit para
+**`relay.lymowtk.cc`, porta 2222** — um túnel inverso que fica aberto enquanto o interruptor está ligado. Nada
+escuta ligações de entrada do seu lado, e nenhuma porta é aberta no seu router. Produtos de segurança
+como o Firewalla podem listá-la como uma ligação persistente de cliente SSH; é o toolkit.
+O nome que uma firewall mostra ao lado dela é o endereço do próprio servidor relay.
+
+O toolkit **verifica a identidade do relay** em cada ligação. Fixa a chave SSH de anfitrião do relay —
+publicada pelo broker do toolkit e também incluída dentro do toolkit — e recusa-se a ligar se a
+chave alguma vez for diferente, para que nada se possa interpor entre o seu toolkit e o relay. A impressão digital do relay,
+se quiser verificá-la por si:
+
+```
+SHA256:PSTo1ssm3beH/0Q4asoFhqU9pafA2Na16D3YlzUsDTg  (ED25519)
+ssh-keyscan -p 2222 -t ed25519 relay.lymowtk.cc | ssh-keygen -lf -
+```
+
+Uma discrepância aparece como ❌ **A identidade do relay não corresponde — ligação recusada** ao lado do interruptor Acesso remoto.
+O toolkit volta a verificar a chave publicada a cada minuto e liga-se de novo por si assim que voltarem a coincidir.
+
 ### Desligá-lo
 
 Desligue a ligação remota em **[Definições](Settings-Tab-pt)**. No Linux e no macOS pode também não

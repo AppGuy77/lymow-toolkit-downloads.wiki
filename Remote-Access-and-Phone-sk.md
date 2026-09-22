@@ -93,6 +93,27 @@ internetom a strojom s nožmi.
 Neexistuje žiadny zdieľaný účet ani služba tretej strany, ktorá by držala vaše prihlasovacie údaje Lymow —
 odkaz len tuneluje do *vášho* Toolkitu — no vystavenie je reálne, takže z hesla urobte niečo poriadne.
 
+### Čo uvidí váš firewall
+
+Prístup mimo domova je **jedno odchádzajúce spojenie SSH** z počítača, na ktorom beží Toolkit, na
+**`relay.lymowtk.cc`, port 2222** — reverzný tunel, ktorý zostáva otvorený, kým je prepínač zapnutý. Na vašej
+strane nič nečaká na prichádzajúce spojenia a na smerovači sa neotvára žiadny port. Bezpečnostné
+produkty ako Firewalla ho môžu uvádzať ako trvalé klientske spojenie SSH; to je Toolkit.
+Názov, ktorý firewall vypíše vedľa neho, je vlastná adresa relay servera.
+
+Toolkit **overuje identitu relay** pri každom pripojení. Pripína hostiteľský kľúč SSH relay —
+zverejnený brokerom Toolkitu a dodávaný aj vnútri Toolkitu — a odmietne sa pripojiť, ak sa kľúč
+niekedy líši, takže sa medzi váš Toolkit a relay nemôže nič postaviť. Odtlačok relay,
+ak si ho chcete overiť sami:
+
+```
+SHA256:PSTo1ssm3beH/0Q4asoFhqU9pafA2Na16D3YlzUsDTg  (ED25519)
+ssh-keyscan -p 2222 -t ed25519 relay.lymowtk.cc | ssh-keygen -lf -
+```
+
+Nezhoda sa zobrazí ako ❌ **Identita relay nesúhlasí — pripojenie odmietnuté** vedľa prepínača Prístup mimo domova.
+Toolkit každú minútu znova skontroluje zverejnený kľúč a len čo sa opäť zhodujú, sám sa znova pripojí.
+
 ### Vypnutie
 
 Vzdialený odkaz vypnite v **[Nastaveniach](Settings-Tab-sk)**. Na Linuxe a macOS môžete pri inštalácii aj

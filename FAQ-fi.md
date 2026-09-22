@@ -113,10 +113,10 @@ tiukemmat tien vieressä; yhteysvahdin voi käskeä jättämään heikot yhteyde
 varmistetussa LoRa-katvealueessa, jossa leikkuri seuraa reittiään hyvin kameran avulla. Missä alueet menevät päällekkäin,
 tiukin asetus voittaa. Katso **[RTK- ja yhteyskartat](RTK-and-Link-Heat-Maps-fi)**.
 
-**Latausasemani on autotallissa, eikä leikkuri lähde liikkeelle. Mitä asetan?**
-Nosta **Ohita latausaseman lähellä** -arvoa — se on saatavilla sekä tarkkuusvahdille että yhteysvahdille, enintään
-100 m. Sen säteen sisällä vahdit pysyvät hiljaa, mikä on oikein: Lymow'n oma telakointi ja
-lähtö käyttävät kameraa, eivät satelliittipaikannusta.
+**Latausasemani on autotallissa eikä leikkuri lähde liikkeelle. Mitä asetan?**
+Nosta asetusta **Ohita latausaseman lähellä** — se on sekä tarkkuusvartijalle että yhteysvartijalle, enintään
+15 m. Sen säteen sisällä vartijat pysyvät hiljaa, ja se on oikein: Lymown oma telakoituminen ja lähtö käyttävät
+kameraa, eivät satelliittikiinnitystä.
 
 **Avasin asetusikkunan vain katsoakseni, ja nyt asetukseni muuttuivat.**
 Käytä **Peruuta**-painiketta Valmis-painikkeen sijaan — jokaisessa asetusikkunassa on sellainen, ja se palauttaa kaiken täsmälleen
@@ -127,9 +127,10 @@ kartan esikatselu päivittyy vetäessäsi, ja juuri siksi Peruuta on olemassa.)
 Tuoreus hyvittää vain alueet, jotka **valmiiksi saatu** leikkuu on oikeasti ilmoittanut leikanneensa. Se ei koskaan
 arvaa. Keskeytynyt leikkuu ei laske.
 
-**Miksi satelliittikuva on sivussa alueistani?**
-Satelliittikuvat ovat yleensä metrin pari pielessä. Käytä **🔓 Lukitse / kohdista kuva** -toimintoa ja vedä
-*kuva* paikalleen — **alueesi eivät koskaan liiku**, ja kohdistus muistetaan. Se tallennetaan Toolkitiin pihalle ja kuvalähteelle, joten jokainen selain ja jokainen sen pihan leikkuri näyttää saman kohdistetun kuvan.
+**Miksi satelliittikuva on siirtynyt alueisiini nähden?**
+Satelliittikuvat ovat yleensä noin metrin verran väärässä paikassa. Käytä **🔓 Lukitse / kohdista kuva** ja vedä
+*kuva* paikoilleen — **alueesi eivät koskaan liiku**. Kohdistus on yksi asetus sijaintia kohden, ja sitä käyttävät
+kaikki sen leikkurit, jokainen selain ja kameran pienoiskartat.
 
 **Voinko leikata kahden eri kartan alueita yhdellä ajolla?**
 Kyllä — **Käytä useita karttoja**. Molemmilla kartoilla on oltava sama latausasema ja RTK-tukiasema. Virallinen sovellus
@@ -161,7 +162,7 @@ Kytke **molemmat** näistä PÄÄLLE: **multicast routing** (yleensä LAN → IP
 Tunnistat tämän syyksi siitä, että **myös virallisen Lymow-sovelluksen WiFi-kamera epäonnistuu** — se
 tarvitsee saman asian. Tarkemmat tiedot ja toimivaksi todettu esimerkki: **[Vianmääritys](Troubleshooting-fi)**.
 
-Toolkit kokeilee ensin omaa välitystään (”WiFi Toolkitin kautta”: Toolkit hakee kameran
+Versiosta v2.1.8 alkaen Toolkit kokeilee ensin omaa välitystään (”WiFi Toolkitin kautta”: Toolkit hakee kameran
 kuvan kotiverkkosi kautta ja välittää sen sinulle), joten multicastin estävälläkin reitittimellä saa yleensä silti
 WiFi-kuvan — 4G on vasta viimeinen keino.
 

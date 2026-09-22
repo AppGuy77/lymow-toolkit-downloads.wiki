@@ -50,7 +50,7 @@ Behind the scenes the toolkit groups the zones by map and sequences them: dock (
 common to all maps), switch the active map, mow that group, and on to the next.
 
 > **Requirement:** both maps must use the **same dock**. They may use **different RTK bases**
-> *(v1.60)*: every saved map records the base it was made with, and when the run switches to a map
+> *(v2.7)*: every saved map records the base it was made with, and when the run switches to a map
 > made with another base, the Toolkit binds the mower to that base, waits for the mower to confirm
 > it, then waits for the RTK link before mowing. If the mower refuses the bind, the run stops and
 > says why. A large property with several bases can be mowed in one run.
@@ -68,7 +68,6 @@ In **[Settings](Settings-Tab)** → Maps:
 | **Name a backup** | Give it something meaningful — "Spring, before merge" |
 | **Restore** | Push a saved map back onto the mower — and bind the RTK base it was made with, if that differs from the one bound now |
 | **Copy between mowers** | Move a map to a second mower that shares the same RTK base |
-| **Download all maps to this PC** | Saves everything to your browser's Downloads folder as a `.zip` (desktop browsers only) |
 
 You can also pick which **channel** a backup uses when restoring.
 
@@ -88,7 +87,7 @@ it. After a restore, let the toolkit re-read the map — you'll see the zones re
 starting a mow.
 
 Each backup in the list shows the **RTK base** it was made with and whether that is the base the
-mower is bound to now *(v1.60)*. Restoring a map made with a different base binds that base
+mower is bound to now *(v2.7)*. Restoring a map made with a different base binds that base
 automatically, the same command the Lymow app sends when you pair a base; the Toolkit waits for
 the mower to confirm it and tells you the result. If the mower refuses, it stays on its current
 base.

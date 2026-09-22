@@ -42,6 +42,10 @@ Se også: **[Opdatering](Updating-da)** · **[Afinstallation](Uninstalling-da)**
 
 ---
 
+## Flådetilstand (v2)
+
+To eller flere klippere kørt som én: **[Flådetilstand](Fleet-Mode-da)** — lokationer, flådekortet, flådekontroller, faner pr. klipper, flådekalenderen, kameragitteret og udsendelse af indstillinger.
+
 ## Sådan bruger du det — de fem faner
 
 Dashboardet har fem faner. Hver af dem har sin egen side her:
@@ -68,6 +72,7 @@ Alle begreber i appen er forklaret **inde i appen** — tryk på **📖** ved si
 
 ## Når noget er galt
 
+- **[Push-notifikationer](Push-Notifications-da)** — notifikationer på låseskærmen uden app og uden Home Assistant, gennem telefonens egen browser
 - **[Fejlfinding](Troubleshooting-da)** — start her.
 - **[FAQ](FAQ-da)** — de spørgsmål, der oftest dukker op.
 - **[Rapportering af fejl og sikkerhedsproblemer](Reporting-Bugs-and-Security-da)** — hvordan du rapporterer, og hvad du aldrig må indsætte offentligt.

@@ -19,13 +19,30 @@ Tiivis palkki näytön yläreunassa, joka näkyy myös koko näytön kameran ja 
 - **Tila**sana — Leikkaa, Keskeytetty, Palaa latausasemalle, Lataa, Virhe ja niin edelleen.
 - **Wi-Fi**- ja **4G**-kuvakkeet — kumpaa yhteyttä leikkuri oikeasti käyttää.
 
-Kartan alla olevat tilakortit näyttävät samat asiat kokonaisuudessaan. **Tila**-kortissa on
-pyöreä 💡-valopainike, sama kuin kamerassa (valaistu = päällä, tumma = pois, katkoviivainen = leikkuri
-ei ole vielä ilmoittanut valonsa tilaa); napauta sitä kytkeäksesi valon, ja katso **[Kauko-ohjaus-välilehdeltä](Remote-Tab-fi)**,
-miten Toolkit vahvistaa sen leikkurin kanssa. **WiFi / 4G** on yksi kortti: WiFi-rivi ensin,
-4G-rivi sen alla.
 - Nykyisen leikkuun **edistyminen %**.
 - **📡 yhteysnopeus** — reaaliaikaiset bitit sekunnissa RTK-radioyhteydellä.
+
+## Kojelauta 🧰
+
+**Kartan yläpuolella** olevat ruudut näyttävät samat asiat kokonaisuudessaan: **Akku**, **Tila**, **GPS / RTK**,
+**WiFi / 4G** (WiFi-rivi ensin, 4G sen alla), **Sijainti**, **Leikkuun edistyminen** ja **Viimeisin valmis
+leikkuu**. Kojelauta-otsikon vieressä on kolme painiketta: pyöreä 💡 **valo** — sama kuin kamerassa
+(palaa = päällä, tumma = pois, katkoviiva = leikkuri ei ole vielä ilmoittanut valonsa tilaa); napauta sitä vaihtaaksesi
+valon tilan, ja katso **[Kauko-ohjaus-välilehti](Remote-Tab-fi)**, miten Toolkit varmistaa sen leikkurilta —
+📷 **kamera**, joka avaa tämän leikkurin oman livekameran ponnahdusikkunan (myös Laivastotilassa: vain tämä leikkuri,
+ei koskaan ruudukkoa), ja 🎯 **keskitä**, joka hyppää kartalla tähän leikkuriin. Laivastotilassa jokaisella rivillä on omat kolmensa.
+
+- **▾ / ▸ laajentaa tai supistaa** kojelaudan. Laajennettuna näkyy jokainen ruutu; supistettuna vain ne
+  ruudut, jotka pidit, yhtenä tiiviinä nauhana lukumäärineen — tai pelkkä otsikkorivi, jos yhtään ei ole pidetty.
+- **Napauta ruutua pitääksesi sen.** Laajennetussa tilassa napautus pitää ruudun supistettua näkymää varten ja antaa sille
+  vihreän reunuksen; napauta uudelleen pudottaaksesi sen. Ei valintaruutuja. Akku, Tila ja GPS / RTK ovat pidettyinä
+  aluksi; pudota ne kaikki, eikä mikään palaa itsestään.
+- **Mitä muistetaan missä.** Auki tai kiinni on katseluvalinta, joten se säilyy tällä laitteella —
+  auki tietokoneella, supistettuna puhelimessa, kunnes päätät toisin. Pidetyt ruudut tallennetaan
+  tuolle leikkurille palvelimelle, joten jokainen selain ja puhelin näyttää saman nauhan.
+- **Laivastotilassa** kojelauta on puu: yksi rivi leikkuria kohti, kullakin oma ▾ / ▸, reunusväri,
+  💡 valo ja ruudut. Kojelauta-painike supistaa koko puun yhdeksi riviksi (montako
+  leikkuria); rivin painike supistaa sen leikkurin pidettyihin ruutuihinsa.
 
 Jos yhteys Lymow-pilveen on huonossa kunnossa, otsikko kertoo sen rehellisesti —
 ”yhdistetään uudelleen…” tai ”toinen sovellus käyttää tätä tiliä”, kun jokin muu on ottanut sen
@@ -38,18 +55,28 @@ Oikeat RTK-alueesi piirrettyinä satelliitti- tai katukartan päälle.
 - **Satelliittikuva** ja **Katukartta** kytkeytyvät toisistaan riippumatta. Laita **molemmat pois**,
   niin tausta piilotetaan kokonaan ja näkyvät vain alueesi — täysin verkotta ja paljon selkeämmin
   hitaalla yhteydellä. Sama valinta koskee kameranäkymien pikkukarttaa.
-- **🔓 Lukitse / kohdista kuva** — satelliittikuvat ovat yleensä metrin tai pari sivussa. Poista lukitus,
-  **raahaa kuvaa**, kunnes se osuu oikeiden alueidesi kohdalle, ja lukitse se sitten uudelleen. **Alueesi
-  eivät koskaan liiku — vain taustakuva liikkuu**, ja kohdistus muistetaan. Se kuuluu **pihalle ja kuvalähteelle**, ei leikkurille tai selaimelle: jokainen avaamasi selain ja jokainen saman pihan leikkuri näyttää saman kohdistetun kuvan. Kuvaa voi raahata myös puhelimella.
+- **🔓 Lukitse / kohdista kuva** — satelliittikuvat ovat yleensä noin metrin verran väärässä paikassa. Avaa lukitus,
+  **vedä kuvaa**, kunnes se on kohdakkain oikeiden alueidesi kanssa, ja lukitse se uudelleen. **Alueesi
+  eivät koskaan liiku — vain taustakuva liikkuu**. Kohdistus on **yksi asetus sijaintia kohden**:
+  kaikki sen pihan leikkurit, jokainen selain, kameran pienoiskartat ja puhelinlinkki käyttävät samaa (leikkuri,
+  jolla ei ole sijaintia, jakaa yhden kohdistuksen koko tilille).
 - Leikkuri, latausasema ja RTK-tukiasema piirretään **todellisessa koossaan** (leikkuri on 22 tuumaa
   leveä) ja pysyvät oikean kokoisina, kun zoomaat. Leikkuri liukuu pehmeästi GPS-päivitysten välillä
   sen sijaan, että hyppisi.
 - **📷 Kamerakuvake** (oikeassa yläkulmassa) avaa livenäkymän poistumatta kartalta. Kamera ei ole enää pelkkä katselunäkymä: **Jatka / Keskeytä**, **Latausasemalle** (josta tulee **⚠ Kuittaa vika** vian sattuessa) ja **Peruuta tehtävä** ovat suoraan kuvassa, joten voit toimia näkemäsi perusteella — kuitata vian, lähettää latausasemalle, peruuttaa — sulkematta kameraa. Banneri kertoo, jos leikkuri on pysähtynyt vikaan. **Pidä kamera päällä** -kytkin (ponnahdusikkunassa ja sen koko näytön tilassa) pitää livenäkymän käynnissä, kun siirryt toiseen ikkunaan tai pienennät ikkunan, sen sijaan että se pysähtyisi säästääkseen dataa — se vaikuttaa vain tähän kameraan, ei koskaan kauko-ohjaukseen, ja 4G:llä se jatkaa mobiilidatan käyttöä ikkunan ollessa piilossa.
 - **🎯 Keskitä leikkuriin** (heti kamerakuvakkeen alla) siirtää kartan leikkurin kohdalle ja zoomaa
   siihen — kun olet vierittänyt sivuun katsomaan koko tonttia tai olet zoomannut alueeseen etkä löydä
-  konetta. Se liikuttaa vain karttaa: leikkuriin ei kosketa, ja päällykset sekä kuvan kohdistus pysyvät
+  konetta. Laivastotilassa, kun samalla kartalla on useita leikkureita, se avaa valitsimen, jotta valitset, mihin leikkuriin keskitetään; leikkuri, joka ei ole vielä ilmoittanut live-sijaintia, näytetään mutta himmennettynä. Se liikuttaa vain karttaa: leikkuriin ei kosketa, ja päällykset sekä kuvan kohdistus pysyvät
   ennallaan. Se zoomaa vain **lähemmäs**, joten napautus lähellä ollessasi keskittää uudelleen
   nykäisemättä sinua kauemmas, eikä se jatka seuraamista jälkeenpäin.
+
+### Kartan asetukset taittuvat piiloon
+
+Jokainen kartan säädin on yhdessä **Kartan asetukset** -laatikossa kartan yläpuolella — tausta ja
+kuvasto (Satelliittikuva, Katukartta, tarjoaja, kuvaston lukitus, lisäkartat, uudelleenlataus) sekä päällykset
+(Leikattu, Tarkkuuskartta, Yhteyskartta, Tuoreus, Virhemerkintä). Se taittuu otsikkoriviksi nimen vieressä
+olevasta ▸:stä. Taittaminen piilottaa säätimet, ei maalausta: päälle kytkemäsi päällys pysyy
+kartalla. Se muistaa tilansa tällä laitteella; aluksi auki tietokoneella, kiinni puhelimessa.
 
 ### Kartan päällykset
 
@@ -63,7 +90,7 @@ ollut leikkuri saattoi näyttää **(offline)** koko sen ajan, jonka Toolkit oli
 reaaliaikainen data oli näytöllä. Jos tilaa ei voida varmistaa, näytetään pelkkä nimi eikä sanaa, jonka
 takana ei voida seistä.
 
-Yksi rivi kytkimiä, aivan kartan säätimien alla, ohjaa mitä päälle piirretään. Kukin muistaa, jätitkö sen päälle.
+Rivi kytkimiä säätää, mitä piirretään päälle. Kukin muistaa, jätitkö sen päälle.
 
 | Päällys | Mitä se näyttää |
 |---|---|
@@ -71,25 +98,11 @@ Yksi rivi kytkimiä, aivan kartan säätimien alla, ohjaa mitä päälle piirret
 | **🛰 Tarkkuuskartta** | Kuinka hyvä GPS-/RTK-paikannus on eri puolilla tonttiasi |
 | **📡 Yhteyskartta** | Kuinka terve RTK-tukiaseman ↔ leikkurin radioyhteys on kussakin kohdassa |
 | **🌱 Tuoreus** | Jokainen alue väritettynä sen mukaan, kuinka kauan sitten se on täysin leikattu |
-| **📍 Merkitse virhe** | Merkki kaikkialle, missä robotti kohtasi valitsemasi virhe- tai varoituskoodin *(v1.58)* |
+| **📍 Virhemerkintä** | Pudottaa merkin kohtaan, jossa leikkuri kohtasi valitsemanne vikakoodin — koko laivaston laajuudelta |
 
 **Tarkkuuskartta** ja **Yhteyskartta** saavat oman sivunsa:
 **[RTK- ja yhteyskartat](RTK-and-Link-Heat-Maps-fi)**. **Tuoreus** käsitellään sivulla
 **[Kalenteri ja aikataulutus](Calendar-and-Scheduling-fi)**.
-
-### Merkitse virhe — merkitse viat kartalle *(v1.58)*
-
-Kun robotti pysähtyy vikaan, vaikeinta voi olla löytää, **missä** se tapahtui. **Merkitse virhe** ratkaisee tämän: se pudottaa merkin kartalle juuri siihen kohtaan, jossa robotti ilmoitti ongelman.
-
-Kytke se päälle **📍 Merkitse virhe** -kytkimellä ja avaa sitten sen **⚙️** asetuksia varten:
-
-- Valitse merkeille **väri**, samalla tavalla kuin valitset muut kartan värit.
-- Lisää haluamasi **virhe- tai varoituskoodit** pudotusvalikosta, jossa on koodit, joita robotti todella ilmoittaa — esimerkiksi *E44 — Puskuri jumissa*. Lisää toinen painamalla **＋**, poista painamalla **✕**. Lista on lajiteltu: ensin virhekoodit (**E**), sitten varoituskoodit (**W**), kukin numerojärjestyksessä, jotta koodi on helppo löytää.
-- Paina **Tallenna**.
-
-Tämän jälkeen jokainen näiden koodien ilmoitus pudottaa värillisen merkin siihen kohtaan kartalla, aina muiden tasojen päälle. **Napauta merkkiä** nähdäksesi koodin, kellonajan ja tarkan sijainnin.
-
-Jos robotilla ei ole juuri silloin live-satelliittipaikannusta — usein juuri pysähtyessään — merkki käyttää **viimeisintä tunnettua sijaintia** ja merkitään **likimääräiseksi**. Jokainen merkitty vika kirjataan myös **tapahtumalokiin** (kohdassa *Lisätiedot*) leveys- ja pituusasteineen, jotta voit jäljittää nurmikon ongelmakohdat. Näytetään vain viat, jotka tapahtuvat käyttöönoton **jälkeen**.
 
 ### Leikattu-päällys tarkemmin
 
@@ -133,6 +146,17 @@ kattaa; se ilmoittaa alueet vasta saatuaan ne valmiiksi. Toolkitista aloitetut l
 Käytännössä: jos sovelluksesta aloitettu leikkuu peruutetaan kesken, Toolkit ei osaa sanoa, mille alueelle tuo
 osittainen maalaus kuuluu, joten se tyhjennetään seuraavan leikkuun alkaessa eikä säilytetä. Valmistuvat alueet
 tallennetaan oikein kummassakin tapauksessa.
+
+### Virhemerkintä yksityiskohtaisesti 🧰
+
+**📍 Virhemerkintä**-kytkin pudottaa värillisen, napautettavan **merkin kartalle täsmälleen siihen kohtaan, jossa leikkuri kohtasi vian** — näin voitte kävellä suoraan nurmikkonne ongelmakohtaan sen sijaan, että arvailisitte, missä virhe tapahtui.
+
+- Avatkaa sen **⚙️** ja valitkaa **virhe- tai varoituskoodit**, jotka teitä kiinnostavat (esimerkiksi *E44 — Puskuri jumissa*). Luettelo on sama vikaluettelo, jonka leikkuri raportoi, joten se ei koskaan poikkea. Painakaa **＋** lisätäksenne koodin, **✕** poistaaksenne sen ja sitten **Tallenna**.
+- Koodit ja merkin väri ovat **yleisiä — ne koskevat jokaista leikkuria**. Tämä on Laivastotila: jokaisen leikkurin viat näkyvät **reaaliajassa** yhdellä yhteisellä kartalla, ja jokainen merkki on **merkitty sen leikkurin nimellä**, joka sen aiheutti (viekää osoitin merkin päälle tai napauttakaa sitä nähdäksenne, mikä se on), joten päällekkäiset merkit eivät ole koskaan monitulkintaisia.
+- Vain viat, jotka tapahtuvat **sen jälkeen, kun kytkette päällyksen päälle**, merkitään — vanhempia vikoja ei merkitä takautuvasti. Sen sammuttaminen ja uudelleen kytkeminen aloittaa laskennan alusta.
+- Jos leikkurilla **ei ole aktiivista satelliittipaikannusta** vian tapahtumahetkellä — valmiustilassa, telakassa tai juuri kun se pysähtyi —, merkki käyttää kyseisen leikkurin **viimeisintä tunnettua sijaintia** ja merkitään **likimääräiseksi** (katkoviivareunus ja `~` nimiössä). Se ei koskaan keksi sijaintia.
+- Jokainen merkitty vika kirjataan myös **Tapahtumalokiin** leveys- ja pituusasteineen, joten merkit **palaavat uudelleenlatauksen jälkeen**.
+- Yksi **merkin väri** kaikille vioille, asetettu ⚙️-valikossa kuten muutkin kartan värit, ja tallennettu eri selainten välillä. Napauttakaa merkkiä nähdäksenne leikkurin, koodin, ajan ja tarkan sijainnin.
 
 ### Kartta muistaa, mihin sen jätit *(v1.47)*
 
@@ -186,12 +210,23 @@ kuitata ne ja jatkaa niistä. Rutiinitapahtumat (leikkuu alkoi, palasi asemalle,
 Jokainen merkittävä toiminto (Aloita, Peruuta, Latausasemalle) pyytää ensin nopean vahvistuksen, ja
 vahvistukset ilmestyvät **näytön keskelle**, jotta ne eivät voi piiloutua minkään taakse.
 
+## Leikkurin asetukset — kartan vieressä ✂️
+
+Ne neljä asetusta, joilla jokainen leikkuu leikataan, ovat omassa sarakkeessaan **kartan oikealla puolella**
+leveällä näytöllä (sen alla puhelimessa): **Leikkuukorkeus**, **Terien nopeus** (Eco / Vakio / Teho / Turbo
+neljänä painikkeena), **Leikkuunopeus** ja **Leikkuulinjojen väli**. Valitse alue tai alueita kartalta, niin **Käytä**
+tallentaa ne vain niille alueille; jos mitään ei ole valittu, niistä tulee yleisasetus jokaiselle
+alueelle. Käytä lukee arvot takaisin leikkurilta, ennen kuin sanoo niiden astuneen voimaan.
+
 ## Leikkuuasetukset ✂️
 
-Kartan **Leikkuuasetukset**-painike avaa kaiken siitä, *miten* se leikkaa — korkeuden, nopeuden, välin,
-terien nopeuden, kuvion, kulman, leikkuujärjestyksen, reunakierrokset, esteiden käsittelyn — ja mukana on
-reaaliaikainen esikatselu leikkuuraidoista, kun raahaat liukusäätimiä. Yksi **Tallenna kaikki asetukset**
--painike pitää kaiken tallessa, ja leikkuri käyttää niitä seuraavasta leikkuustasi alkaen.
+**Leikkuu ja aikataulutus** -laatikko — kartan alla leveällä näytöllä, Leikkurin asetusten jälkeen puhelimessa —
+sisältää **Leikkuuparametrit**-painikkeen, **Aikatauluta leikkuu**, **Monikertaleikkuu (kiinniotto)** ja **Säädä leikkuukulman
+poikkeamaa**. Leikkuuparametrit avaa kaiken muun siitä, *miten* se leikkaa, neljänä ryhmänä, jotka taittuvat
+auki tai kiinni nimiensä vieressä olevasta ▸:stä — **Leikkuukuvio** (kuvio, kulma,
+leikkuujärjestys, reaaliaikainen raitaesikatselu), **Esteet**, **Reuna** (reunakierrokset ja suunta) ja
+**Käytävien asetukset**. Jokainen ryhmä muistaa tällä laitteella, jätitkö sen auki. Yksi
+**Tallenna kaikki asetukset** -painike tallentaa kaiken, ja leikkuri käyttää niitä seuraavasta leikkuustasi alkaen.
 
 On yksi sääntö, joka ratkaisee, tallentuuko asetus tietyille alueille vai kaikkeen, ja se kannattaa
 ymmärtää ennen kuin muutat mitään:

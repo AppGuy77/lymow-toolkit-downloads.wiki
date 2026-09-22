@@ -42,23 +42,13 @@ The big one, and the reason a lot of people install the toolkit. It watches the 
 on bad GPS, resuming when things recover. It never changes what the mower *detects*; it decides
 what happens next.
 
-*(v1.55)* Two **independent** systems, each with its own switch:
+*(v1.46)* **Every fault has its own switch and its own number of restart attempts**, grouped by the
+part of the machine it comes from. Open a category to see what each fault means and choose what the
+toolkit does about it. A fault switched **off** is not ignored — the mower still stops and you are
+still alerted; it is just not restarted for you.
 
-- **Safety auto-pause** — stop the mower when a fault or resistance appears while it is still
-  driving. Its switch governs only those two rules.
-- **Auto-clear faults and resume** — clear the error, wait, resume, confirm the mower is working,
-  repeat up to **Attempts** times. **Every fault the mower can report is restarted unless you
-  exclude it** in the fault list, which shows all of them grouped by the part of the machine they
-  come from. A row can carry its own attempt count instead of the global one. A fault switched
-  **off** is not ignored — the mower still stops and you are still alerted; it is just not
-  restarted for you.
-
-Turning one system off never disables the other. A setting that needs another switch is greyed
-out until that switch is on — always on the same screen — and the toolkit refuses to switch it on
-otherwise.
-
-**Some faults always need you** — lifted, tilted, unsafe drop, out of bounds. They are listed under
-**Safety-critical**, locked: the toolkit sends the mower nothing at all while one is active.
+**Some faults always need you** — lifted, tilted, unsafe drop, out of bounds. The toolkit sends the
+mower nothing at all while one is active.
 
 It only works while the toolkit is running, which is why the always-on service matters.
 
@@ -76,10 +66,34 @@ wait is up. Turn it off if you would rather the toolkit got a stopped mower goin
 ## 💾 Maps — back up and restore ✅
 
 Back up your current map, **name** your backups, **restore** a saved map, and **copy a map
-between two mowers** that share the same RTK base. **Download all your maps to this PC** saves
-them to your browser's Downloads folder as a `.zip` (desktop browsers only).
+between two mowers** that share the same RTK base. Backups are cloud restore points, so you can
+restore them to the same mower or another one you own.
 
 👉 **[Maps, Zones and Backups](Maps-Zones-and-Backups)**
+
+## 📷 Camera — signal levels 🧰
+
+When the live camera loses its picture it reconnects by itself, and Auto switches between Wi-Fi and 4G
+on its own. The levels that drive both are yours to set here, **per mower**, and they are saved on the
+Toolkit itself, so every browser and device you sign in from uses the same levels and an update keeps
+them. The defaults are exactly what the Toolkit did before these controls existed.
+
+- **Wi-Fi only — reconnect when the Wi-Fi signal is at least** (default -70 dBm). Lower it toward
+  -95 dBm if your mower works at a weak signal in part of the yard and the camera never came back on
+  its own there.
+- **Wait for a minimum 4G signal before each 4G retry** (off by default: a lost 4G picture is retried
+  every 5 seconds). Switch it on to make each retry wait for the 4G level on the slider that appears.
+- **Auto — leave Wi-Fi for 4G on**: **Dropped frames** (default, 5 per second against the picture's own
+  normal rate) or **Wi-Fi signal (dBm)**. Each choice shows its own slider. A picture under 3 frames a
+  second is always a reason to switch.
+- **Auto — return to Wi-Fi when the Wi-Fi signal is at least** (default -70 dBm). It always stays at
+  least 5 dBm above the leave level, so Auto cannot flip back and forth; the Toolkit says so when it
+  moves one to keep the gap.
+
+A live line above the sliders shows the mower's current Wi-Fi and 4G signal and, while an Auto Wi-Fi
+picture runs, its frame rate and dropped frames, so you choose a level with the real number in front of
+you. **Restore defaults** puts one mower back to the pre-2.1.5 behavior. dBm is signal strength: closer
+to 0 is stronger, -65 dBm strong, -95 dBm very weak.
 
 ## 🌍 Account ✅
 
@@ -87,34 +101,11 @@ Sign in from **any region** — US, Europe, Sydney, Hong Kong — and there's a 
 in the header to switch region or account. If your mower doesn't appear in the list, the
 region is almost always why. See **[First Run and Sign-In](First-Run-and-Sign-In)**.
 
-## 📶 Camera — signal levels 🧰
-
-*(v1.56)* When the live camera reconnects, and when **Auto** switches between Wi-Fi and 4G, used to
-be fixed numbers inside the Toolkit. They are now yours to set, **per mower**, and they are saved on
-the Toolkit itself — so every browser and phone you sign in from uses the same levels, and an
-update keeps them. The defaults are exactly what the Toolkit did before these controls existed, so
-nothing changes until you move a slider.
-
-| Control | Default | What it does |
-|---|---|---|
-| **Wi-Fi only — reconnect when the Wi-Fi signal is at least** | -70 dBm | After a lost picture in Wi-Fi only mode, the Toolkit waits for the mower to answer on your network at this signal or better, twice in a row, then reconnects by itself. Lower it (toward -95 dBm) if your mower works at a weak signal in part of the yard and the camera never came back there. |
-| **Wait for a minimum 4G signal before each 4G retry** | Off | Off: a lost 4G picture is retried every 5 seconds whatever the signal. On: each retry first waits for the mower's 4G signal to reach the slider it reveals (default -90 dBm). A mower that reports no 4G number still retries on time. |
-| **Auto — leave Wi-Fi for 4G on** | Dropped frames, 5 per second | What makes Auto give up the Wi-Fi picture. **Dropped frames** judges the picture itself: two seconds in a row losing more than the slider's count against its own normal rate (the picture runs about 10 frames per second, so 5 is half of it) switch to 4G. **Wi-Fi signal (dBm)** judges the mower's reported signal: three readings in a row at or below the slider switch, and a signal already that low when the camera opens goes straight to 4G. A picture under 3 frames per second is always a reason to switch. |
-| **Auto — return to Wi-Fi when the Wi-Fi signal is at least** | -70 dBm | While Auto is on 4G it checks every 8 seconds; two checks in a row at this signal or better bring the picture back to Wi-Fi and stop using cellular data. Always kept at least 5 dBm above the leave level so Auto cannot flip back and forth — move one slider and the other follows, and the Toolkit says so. |
-
-**Right now** shows the mower's current Wi-Fi and 4G readings (and, while an Auto Wi-Fi picture is
-running, its frame rate and dropped frames), so you set a level with the real number in front of
-you. **Restore defaults** puts that mower back to the numbers above.
-
-dBm is signal strength and it is negative: **closer to 0 is stronger** — -65 dBm is strong,
--95 dBm very weak. The live camera itself, and the Auto / Wi-Fi / 4G choice, are on the
-**[Remote tab](Remote-Tab)**.
-
 ## 🌙 Drive at night with lights 🧰
 
 This is the mower's own **Headlight Mode** (the same setting as in the Lymow app), set from here.
 The Toolkit writes the window **to the mower**, checks that the mower took it, and the mower then
-runs it by itself — Toolkit open or not. *(v1.60)*
+runs it by itself — Toolkit open or not. *(v2.7)*
 
 Pick a **Mode**:
 
@@ -205,7 +196,7 @@ saved once the mower confirms it.
 The dropdowns no longer show "Select…" — each starts on your mower's real setting. Until the mower
 has reported one, the control waits rather than showing a value it hasn't confirmed.
 
-## 📱 Phone and remote access 🧰
+## 📱 Phone access & notifications 🧰
 
 A free secure link to reach the toolkit from anywhere — **no account to create, no router
 setup, no port forwarding** — plus a **QR code** to add it to your phone's home screen like
@@ -217,6 +208,13 @@ it's **verified to actually connect before the QR is shown**, so you never scan 
 👉 **[Remote Access and Your Phone](Remote-Access-and-Phone)** — including what it means for
 security, and how to turn it off.
 
+**Push notifications** live in the same section: lock-screen notifications with no app and no Home
+Assistant, through the phone's own browser, free. Turn it on from the phone: open the Toolkit from its
+https away link, add it to the home screen (one tap on Android; two taps on iPhone, shown on the page),
+and press **Turn on for this phone**. Same messages and the same **Which notifications** list as the
+Home Assistant channel; one channel at a time. Full page: **[Push Notifications](Push-Notifications)**.
+
+
 ## 🌱 Freshness thresholds 🧰
 
 How many days before a zone turns orange, and how many before it turns red. Covered in
@@ -227,8 +225,7 @@ How many days before a zone turns orange, and how many before it turns red. Cove
 How precise the GPS fix must be before the toolkit pauses the mower, and what a dropped radio link
 does — both settable **per zone or channel**, not just globally, plus a "skip near the dock"
 distance for each. These controls live in the map's **Precision heat (🛰)** and **Link heat (📡)**
-settings, where you can see and select the zones. *(v1.55)* Each guard runs on its own switch — it
-no longer needs the Warnings & errors master to be on.
+settings, where you can see and select the zones.
 
 👉 **[RTK and Link Heat Maps](RTK-and-Link-Heat-Maps)**
 
@@ -278,4 +275,5 @@ Some things live where you use them rather than in Settings:
 | Per-zone blade speed, per-zone RTK limits | Map overlay settings — **[RTK Heat Maps](RTK-and-Link-Heat-Maps)** |
 | Mowed-paint color and clear | The overlay row on the map — **[Overview](Overview-Tab)** |
 | Camera Wi-Fi/4G choice | **[Remote tab](Remote-Tab)** |
+| Camera signal levels — reconnect level, minimum 4G, when Auto leaves and returns | **Camera** section above |
 | Schedules | **[Calendar](Calendar-and-Scheduling)** |

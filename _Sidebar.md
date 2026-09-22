@@ -2,6 +2,8 @@
 
 ### [🏠 Home](Home)
 
+**🚜 [Fleet Mode](Fleet-Mode)**
+
 **⬇️ [Download](https://github.com/AppGuy77/lymow-toolkit-downloads/releases/latest)**
 
 **Install**
@@ -28,6 +30,7 @@
 - [RTK and Link Heat Maps](RTK-and-Link-Heat-Maps)
 - [Safety Guards](Safety-Guards-and-Auto-Recovery)
 - [Remote Access and Phone](Remote-Access-and-Phone)
+- [Push Notifications](Push-Notifications)
 - [Your Mower in Home Assistant](Home-Assistant-Entities)
 
 **Help**

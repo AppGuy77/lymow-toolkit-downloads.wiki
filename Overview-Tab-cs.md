@@ -19,13 +19,30 @@ Kompaktní lišta přes celý horní okraj, která se překrývá i s kamerou na
 - **Stavové** slovo — Seká, Pozastaveno, Vrací se do stanice, Nabíjí se, Chyba a tak dále.
 - Ikony **Wi-Fi** a **4G** — které spojení sekačka právě používá.
 
-Stavové karty pod mapou ukazují totéž v plném rozsahu. Karta **Stav** nese kulaté tlačítko
-světla 💡, stejné jako na kameře (svítí = zapnuto, tmavé = vypnuto, čárkované = sekačka své
-světlo zatím nenahlásila); klepnutím světlo přepnete a v **[kartě Ovládání](Remote-Tab-cs)** se
-dozvíte, jak si to Toolkit nechá sekačkou potvrdit. **WiFi / 4G** je jedna karta: nejdřív řádek WiFi,
-pod ním řádek 4G.
 - **% postupu** aktuálního sekání.
 - **📡 rychlost spojení** — živý počet bitů za sekundu na rádiovém spoji RTK.
+
+## Přehled 🧰
+
+Dlaždice **nad mapou** ukazují totéž v plném rozsahu: **Baterie**, **Stav**, **GPS / RTK**,
+**WiFi / 4G** (nejdřív řádek WiFi, pod ním 4G), **Poloha**, **Průběh sekání** a **Poslední dokončené
+sekání**. Vedle nadpisu Přehled jsou tři tlačítka: kulaté 💡 **světlo** — stejné jako na
+kameře (svítí = zapnuto, tmavé = vypnuto, čárkované = sekačka své světlo zatím nenahlásila); klepnutím světlo
+přepnete a v **[kartě Ovládání](Remote-Tab-cs)** se dozvíte, jak si to Toolkit nechá sekačkou potvrdit —
+📷 **kamera**, která otevře vlastní okno živé kamery této sekačky (i v režimu flotily: jen tato sekačka, nikdy
+mřížka), a 🎯 **vycentrovat**, které skočí mapou na tuto sekačku. V režimu flotily má každý řádek svá vlastní tři.
+
+- **▾ / ▸ rozbalí nebo sbalí** přehled. Rozbalený ukazuje každou dlaždici; sbalený ukazuje jen
+  dlaždice, které jste ponechali, jako jeden kompaktní pruh s počtem — nebo jen řádek s názvem, když není ponechána žádná.
+- **Klepnutím na dlaždici ji ponecháte.** Když je přehled rozbalený, klepnutí dlaždici ponechá pro sbalené zobrazení a
+  dá jí zelený rámeček; dalším klepnutím ji uvolníte. Žádná zaškrtávací políčka. Baterie, Stav a GPS / RTK jsou
+  zpočátku ponechány; uvolněte je všechny a nic se samo nevrátí.
+- **Co se pamatuje kde.** Otevřeno či zavřeno je volba zobrazení, takže se pamatuje na tomto zařízení —
+  na počítači otevřeno, na telefonu sbaleno, dokud nerozhodnete jinak. Ponechané dlaždice se pro danou sekačku
+  ukládají na serveru, takže každý prohlížeč i telefon ukazuje stejný pruh.
+- **V režimu flotily** je přehled strom: jeden řádek na sekačku, každý s vlastním ▾ / ▸, barvou
+  rámečku, 💡 světlem a dlaždicemi. Tlačítko Přehled sbalí celý strom do jednoho řádku (kolik
+  sekaček); tlačítko řádku sbalí danou sekačku na její ponechané dlaždice.
 
 Pokud spojení s cloudem Lymow není v pořádku, záhlaví to poctivě řekne —
 „znovu se připojuje…“ nebo „tento účet používá jiná aplikace“, když jediné povolené spojení
@@ -38,18 +55,28 @@ Vaše skutečné RTK zóny, vykreslené nad satelitními nebo uličními snímky
 - **Satelitní** a **Uliční mapa** se přepínají nezávisle. Vypněte **obě** a podklad se úplně
   skryje — uvidíte jen své zóny, zcela offline a mnohem přehledněji na pomalém připojení.
   Stejná volba platí i pro minimapu v pohledech kamery.
-- **🔓 Zamknout / zarovnat snímky** — satelitní fotky bývají o kus mimo. Odemkněte,
-  **přetáhněte fotku**, dokud se nezarovná s vašimi skutečnými zónami, a pak ji zase zamkněte. **Vaše zóny
-  se nikdy nehnou — pohne se jen podkladová fotka** a zarovnání se zapamatuje. Patří k **zahradě a zdroji snímků**, ne k sekačce ani prohlížeči: každý prohlížeč, který otevřete, a každá sekačka ve stejné zahradě ukazuje stejnou zarovnanou fotku. Fotku lze přetahovat i na telefonu.
+- **🔓 Zamknout / zarovnat snímky** — satelitní snímky bývají o něco málo posunuté. Odemkněte,
+  **přetáhněte snímek**, dokud nesedí na vaše skutečné zóny, a pak ho znovu zamkněte. **Vaše zóny se nikdy
+  nepohnou — jen obrázek na pozadí**. Zarovnání je **jedno nastavení na lokalitu**: všechny sekačky
+  na tom pozemku, každý prohlížeč, minimapy kamer i odkaz pro telefon používají totéž (sekačka nepřiřazená
+  k žádné lokalitě sdílí jedno zarovnání pro celý účet).
 - Sekačka, nabíjecí stanice a základna RTK jsou vykresleny ve **skutečné reálné velikosti** (sekačka je
   56 cm široká) a při přiblížení zůstávají správně velké. Sekačka mezi aktualizacemi GPS plynule klouže
   místo poskakování.
 - **📷 Ikona kamery** (vpravo nahoře) otevře živé zobrazení, aniž byste opustili mapu. Kamera už není jen ke sledování: přímo na obraze jsou **Pokračovat / Pozastavit**, **Do stanice** (které se při poruše změní na **⚠ Vymazat poruchu**) a **Zrušit úlohu**, takže můžete jednat podle toho, co vidíte — vymazat poruchu, poslat do stanice, zrušit — aniž byste kameru zavírali. Banner vám oznámí, pokud se sekačka zastavila kvůli poruše. Přepínač **Ponechat kameru zapnutou** (v okně i v jeho celoobrazovkovém režimu) udrží živé zobrazení v chodu, když kliknete do jiného okna nebo okno minimalizujete, místo aby se kvůli úspoře dat zastavilo — týká se jen této kamery, nikdy dálkového ovládání, a na 4G nadále používá mobilní data, dokud je okno skryté.
 - **🎯 Vycentrovat na sekačku** (hned pod ikonou kamery) přesune mapu na sekačku a přiblíží se
   k ní — pro případy, kdy jste odjeli pohledem přes celý pozemek nebo jste přiblížení v zóně
-  a stroj nemůžete najít. Pohne to jen mapou: sekačky se to nedotkne a vaše překryvy a
+  a stroj nemůžete najít. V režimu flotily, když je na jedné mapě několik sekaček, otevře výběr, abyste vybrali, na kterou sekačku vycentrovat; sekačka, která zatím nenahlásila živou polohu, se zobrazí, ale zašedle. Pohne to jen mapou: sekačky se to nedotkne a vaše překryvy a
   zarovnání snímků zůstanou tak, jak byly. Přibližuje pouze **dovnitř**, takže když na to klepnete, když už jste
   blízko, jen se znovu vycentruje, aniž by vás to vytrhlo zpět ven, a poté nepokračuje ve sledování.
+
+### Nastavení mapy se dá sbalit
+
+Každý ovládací prvek mapy je v jednom rámečku **Nastavení mapy** nad mapou — pozadí a
+snímky (Satelitní, Uliční mapa, poskytovatel, zámek snímků, další mapy, znovu načíst) a překryvy
+(Posekáno, Teplotní mapa přesnosti, Teplotní mapa spojení, Čerstvost, Označit při chybě). Pomocí ▸ vedle názvu
+se sbalí na řádek s názvem. Sbalení skryje ovládací prvky, ne kresbu: překryv, který jste zapnuli, na mapě
+zůstane. Svůj stav si pamatuje na tomto zařízení; na počítači zpočátku otevřený, na telefonu zavřený.
 
 ### Překryvy mapy
 
@@ -62,7 +89,7 @@ se načetlo jednou při spuštění a už nikdy, takže sekačka, která v tu ch
 **(offline)** po celou dobu běhu Toolkitu, přestože měla na obrazovce živá data. Pokud stav nelze
 potvrdit, zobrazí se název samotný, a ne slovo, za kterým si nelze stát.
 
-Jedna řada přepínačů, hned pod ovládáním mapy, řídí, co se kreslí navrch. Každý si pamatuje, zda jsi ho nechal zapnutý.
+Řada přepínačů určuje, co se navrch vykreslí. Každý si pamatuje, zda jste ho nechali zapnutý.
 
 | Překryv | Co ukazuje |
 |---|---|
@@ -70,25 +97,11 @@ Jedna řada přepínačů, hned pod ovládáním mapy, řídí, co se kreslí na
 | **🛰 Teplotní mapa přesnosti** | Jak dobrý je fix GPS/RTK po celém vašem pozemku |
 | **📡 Teplotní mapa spojení** | Jak zdravý je rádiový spoj mezi základnou RTK ↔ sekačkou v jednotlivých místech |
 | **🌱 Čerstvost** | Každá zóna obarvená podle toho, jak dlouho je od jejího posledního úplného posekání |
-| **📍 Vyznačit chybu** | Značka všude, kde sekačka narazila na tebou zvolený kód chyby nebo varování *(v1.58)* |
+| **📍 Označit při chybě** | Umístí značku tam, kde sekačka narazila na vámi zvolený kód závady — v rámci celé flotily |
 
 **Teplotní mapa přesnosti** a **Teplotní mapa spojení** mají vlastní stránku:
 **[Teplotní mapy RTK a spojení](RTK-and-Link-Heat-Maps-cs)**. **Čerstvost** je popsána v
 **[Kalendář a plánování](Calendar-and-Scheduling-cs)**.
-
-### Vyznačit chybu — vyznačit poruchy na mapě *(v1.58)*
-
-Když se sekačka zastaví na poruše, nejtěžší může být zjistit, **kde** se to stalo. **Vyznačit chybu** to řeší: umístí značku na mapu přesně na místo, kde sekačka nahlásila problém.
-
-Zapni to přepínačem **📍 Vyznačit chybu** a pak otevři jeho **⚙️** pro nastavení:
-
-- Vyber **barvu** značek, stejně jako vybíráš ostatní barvy mapy.
-- Přidej **kódy chyb nebo varování**, které chceš vidět, z rozbalovací nabídky kódů, které sekačka skutečně hlásí — například *E44 — Zablokovaný nárazník*. Stiskni **＋** pro přidání dalšího, **✕** pro odebrání jednoho. Seznam je seřazen: nejdřív kódy chyb (**E**), pak kódy varování (**W**), každý v číselném pořadí, aby se kód snadno našel.
-- Stiskni **Uložit**.
-
-Od té chvíle každé nahlášení některého z těch kódů umístí barevnou značku na to místo na mapě, vždy nad ostatní vrstvy. **Klepni na značku**, abys viděl kód, čas a přesnou polohu.
-
-Pokud sekačka v tu chvíli nemá živou satelitní polohu — často právě při zastavení — značka použije svou **poslední známou polohu** a je označena jako **přibližná**. Každá vyznačená porucha se také zapíše do **protokolu událostí** (v *Pokročilých datech*) se zeměpisnou šířkou a délkou, abys mohl vystopovat problémová místa na trávníku. Zobrazují se jen poruchy, které nastaly **po** zapnutí.
 
 ### Překryv Posekáno podrobně
 
@@ -130,6 +143,17 @@ zóny až tak, jak je dokončuje. Sekání spuštěná z Toolkitu to nijak neovl
 sekání spuštěné z aplikace zruší v půlce, Toolkit nedokáže poznat, ke které zóně to částečné
 vybarvení patří, takže se při spuštění dalšího sekání smaže, místo aby se uchovalo. Zóny, které se
 dokončí, se v obou případech zaznamenají správně.
+
+### Označit při chybě podrobně 🧰
+
+Přepínač **📍 Označit při chybě** umístí barevnou, klepnutelnou **značku na mapu přesně na místo, kde sekačka narazila na závadu** — můžete tak jít rovnou k problémovému místu na trávníku, místo abyste hádali, kde k chybě došlo.
+
+- Otevřete jeho **⚙️** a vyberte **kódy chyb nebo varování**, které vás zajímají (například *E44 — Nárazník zablokován*). Seznam je stejný katalog závad, který sekačka hlásí, takže se nikdy nerozejde. Stisknutím **＋** přidáte kód, **✕** jej odeberete, poté **Uložit**.
+- Kódy a barva značky jsou **globální — platí pro každou sekačku**. To je Režim flotily: závady každé sekačky se objevují **živě** na jedné sdílené mapě a každá značka je **označena sekačkou**, která ji vyvolala (najeďte na značku nebo na ni klepněte, abyste viděli, o kterou jde), takže překrývající se značky nejsou nikdy nejednoznačné.
+- Označují se pouze závady, které nastanou **poté, co překryv zapnete** — starší závady se zpětně nedoplňují. Vypnutí a opětovné zapnutí spustí odpočet znovu.
+- Pokud sekačka v okamžiku výskytu závady **nemá aktivní satelitní fix** — je nečinná, v doku nebo právě když se zastavila —, značka použije **poslední známou polohu** dané sekačky a je označena jako **přibližná** (přerušovaný obrys a `~` na popisku). Nikdy si polohu nevymýšlí.
+- Každá označená závada se také zapíše do **Protokolu událostí** s její zeměpisnou šířkou a délkou, takže se značky **po opětovném načtení znovu objeví**.
+- Jedna **barva značky** pro všechny závady, nastavená v ⚙️ stejně jako ostatní barvy mapy a uložená napříč prohlížeči. Klepnutím na značku zobrazíte sekačku, kód, čas a přesnou polohu.
 
 ### Mapa si pamatuje, kde jste ji nechali *(v1.47)*
 
@@ -185,12 +209,23 @@ do **[Protokolu událostí](Advanced-Data-Tab-cs)**, aniž by vás vyrušovaly.
 Každá akce, na které záleží (Sekat, Zrušit, Do stanice), si nejprve vyžádá rychlé potvrzení a
 potvrzení se objevují **uprostřed obrazovky**, takže se za nic nemohou schovat.
 
+## Nastavení sekačky — vedle mapy ✂️
+
+Čtyři nastavení, se kterými se seká každé sekání, mají na širokém displeji vlastní sloupec **vpravo od mapy**
+(na telefonu pod ní): **Výška sekání**, **Rychlost nožů** (Eco / Standard / Power / Turbo
+jako čtyři tlačítka), **Rychlost sekání** a **Rozestup drah**. Vyberte na mapě zónu (zóny) a **Použít**
+je uloží jen pro tyto zóny; když není vybráno nic, stanou se globálním nastavením pro každou
+zónu. Použít hodnoty ze sekačky zpětně načte, než oznámí, že se uplatnily.
+
 ## Nastavení sekání ✂️
 
-Tlačítko **Nastavení sekání** na mapě otevře vše o tom, *jak* seká — výšku,
-rychlost, rozestup, rychlost nožů, vzor, úhel, pořadí sekání, objezdy obvodu, chování při překážkách —
-s živým náhledem pruhů sekání, jak taháte za posuvníky. Jedno tlačítko **Uložit všechna nastavení**
-vše zachová a sekačka je použije od vašeho příštího sekání.
+Rámeček **Sekání a plánování** — na širokém displeji pod mapou, na telefonu za Nastavením sekačky —
+obsahuje tlačítko **Parametry sekání**, **Naplánovat sekání**, **Vícenásobné sekání (dohánění)** a **Upravovat posun
+úhlu sekání**. Parametry sekání otevřou vše ostatní o tom, *jak* seká, ve čtyřech skupinách, které se rozbalují
+nebo sbalují pomocí ▸ vedle názvu — **Vzor sekání** (vzor, úhel,
+pořadí sekání, živý náhled pruhů), **Překážky**, **Obvod** (obvodové průjezdy a směr) a
+**Nastavení průjezdů**. Každá skupina si na tomto zařízení pamatuje, zda jste ji nechali otevřenou. Jediné
+tlačítko **Uložit všechna nastavení** uloží všechno najednou a sekačka je použije od vašeho příštího sekání.
 
 Existuje jedno pravidlo, které rozhoduje, zda se nastavení uloží pro konkrétní zóny, nebo pro vše,
 a než cokoli změníte, vyplatí se mu porozumět:

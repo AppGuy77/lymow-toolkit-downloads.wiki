@@ -42,14 +42,13 @@ A secção mais importante, e a razão por que muita gente instala o Toolkit. Vi
 com GPS fraco, retomando quando as coisas recuperam. Nunca altera o que o robô *deteta*; decide
 o que acontece a seguir.
 
-*(v1.55)* Dois sistemas **independentes**, cada um com o seu próprio interruptor:
+*(v1.46)* **Cada erro tem o seu próprio interruptor e o seu próprio número de tentativas de reinício**, agrupados pela
+parte da máquina de onde vem. Abra uma categoria para ver o que cada erro significa e escolher o que o
+Toolkit faz em relação a ele. Um erro **desativado** não é ignorado — o robô continua a parar e você continua
+a ser alertado; apenas não é reiniciado por si.
 
-- **Pausa automática de segurança** – parar o robô quando surge uma falha ou resistência com ele ainda em andamento. O seu interruptor governa apenas essas duas regras.
-- **Limpar falhas e retomar automaticamente** – limpa o erro, espera, retoma, confirma que o robô está a trabalhar e repete até **Tentativas** vezes. **Todas as falhas que o robô pode comunicar são reiniciadas a menos que as exclua** na lista de falhas, que as mostra todas agrupadas pela parte da máquina de onde vêm. Uma linha pode ter o seu próprio número de tentativas em vez do global. Uma falha **desligada** não é ignorada – o robô continua a parar e continua a ser avisado; só não é reiniciado por si.
-
-Desligar um sistema nunca desativa o outro. Uma definição que precisa de outro interruptor fica a cinzento até esse interruptor estar ligado – sempre no mesmo ecrã – e o Toolkit recusa ligá-la caso contrário.
-
-**Algumas falhas precisam sempre de si** – levantado, inclinado, declive inseguro, fora dos limites. Estão listadas em **Crítico para a segurança**, bloqueadas: o Toolkit não envia nada ao robô enquanto uma estiver ativa.
+**Alguns erros precisam sempre de si** — levantado, inclinado, queda perigosa, fora dos limites. O Toolkit não envia
+absolutamente nada ao robô enquanto um deles está ativo.
 
 Só funciona enquanto o Toolkit está a correr, e é por isso que o serviço sempre ativo é importante.
 
@@ -67,10 +66,21 @@ retomar automático terminar. Desligue-a se preferir que o Toolkit ponha um rob�
 ## 💾 Mapas — cópia de segurança e restauro ✅
 
 Faça uma cópia de segurança do mapa atual, **dê nome** às suas cópias, **restaure** um mapa guardado e **copie um mapa
-entre dois robôs** que partilham a mesma base RTK. **Transferir tudo para este PC** guarda-os
-na pasta de Transferências do seu navegador como um `.zip` (apenas navegadores de computador).
+entre dois robôs** que partilham a mesma base RTK. As cópias de segurança são pontos de restauro na nuvem, por isso pode
+restaurá-las no mesmo robô ou noutro que possua.
 
 👉 **[Mapas, zonas e cópias de segurança](Maps-Zones-and-Backups-pt)**
+
+## 📷 Câmara — níveis de sinal 🧰
+
+Quando a câmara ao vivo perde a imagem reconecta sozinha, e o Auto muda entre WiFi e 4G por si. Os níveis que comandam ambos definem-se aqui, **por cortador**, e são guardados no próprio Toolkit, por isso todos os navegadores e dispositivos em que inicia sessão usam os mesmos níveis e uma atualização mantém-nos. As predefinições são exatamente o que o Toolkit fazia antes destes controlos.
+
+- **Só WiFi — reconectar quando o sinal WiFi for pelo menos** (predefinição -70 dBm). Baixe-o para -95 dBm se o seu cortador trabalha com sinal fraco numa parte do jardim e a câmara nunca voltava sozinha aí.
+- **Esperar por um sinal 4G mínimo antes de cada tentativa 4G** (desligado por predefinição: uma imagem 4G perdida é tentada de novo a cada 5 segundos). Ligue-o para que cada tentativa espere pelo nível 4G do cursor que aparece.
+- **Auto — sair do WiFi para 4G com base em**: **Fotogramas perdidos** (predefinição, 5 por segundo face ao ritmo normal da imagem) ou **Sinal WiFi (dBm)**. Cada escolha mostra o seu próprio cursor. Uma imagem abaixo de 3 fotogramas por segundo é sempre motivo para mudar.
+- **Auto — voltar ao WiFi quando o sinal WiFi for pelo menos** (predefinição -70 dBm). Fica sempre pelo menos 5 dBm acima do nível de saída, para o Auto não andar para trás e para a frente; o Toolkit avisa quando move um deles para manter a distância.
+
+Uma linha ao vivo acima dos cursores mostra o sinal WiFi e 4G atual do cortador e, enquanto corre uma imagem WiFi do Auto, o seu ritmo de fotogramas e os perdidos, para escolher um nível com o número real à frente. **Repor predefinições** devolve um cortador ao comportamento anterior à 2.1.5. dBm é a intensidade do sinal: mais perto de 0 é mais forte, -65 dBm forte, -95 dBm muito fraco.
 
 ## 🌍 Conta ✅
 
@@ -78,34 +88,11 @@ Inicie sessão a partir de **qualquer região** — EUA, Europa, Sydney, Hong Ko
 no cabeçalho para mudar de região ou de conta. Se o seu robô não aparecer na lista, a
 região é quase sempre o motivo. Consulte **[Primeira execução e início de sessão](First-Run-and-Sign-In-pt)**.
 
-## 📶 Câmara — níveis de sinal 🧰
-
-*(v1.56)* Quando a câmara em direto volta a ligar, e quando o **Automático** muda entre Wi-Fi e 4G,
-eram até agora números fixos dentro do Toolkit. Agora são definidos por si, **por robô**, e ficam
-guardados no próprio Toolkit — por isso todos os navegadores e telemóveis em que inicia sessão usam os
-mesmos níveis, e uma atualização mantém-nos. As predefinições são exatamente o que o Toolkit fazia
-antes de existirem estes controlos, por isso nada muda até mover um controlo.
-
-| Controlo | Predefinição | O que faz |
-|---|---|---|
-| **Só Wi-Fi — voltar a ligar quando o sinal Wi-Fi for pelo menos** | -70 dBm | Depois de uma imagem perdida no modo só Wi-Fi, o Toolkit espera que o robô responda na sua rede com este sinal ou melhor, duas vezes seguidas, e volta a ligar sozinho. Baixe-o (na direção de -95 dBm) se o seu robô trabalha com sinal fraco numa parte do relvado e a câmara nunca voltou aí. |
-| **Esperar por um sinal 4G mínimo antes de cada tentativa 4G** | Desligado | Desligado: uma imagem 4G perdida é tentada de novo a cada 5 segundos, seja qual for o sinal. Ligado: cada tentativa espera primeiro que o sinal 4G do robô atinja o controlo que então aparece (predefinição -90 dBm). Um robô que não reporta nenhum valor 4G tenta na mesma a horas. |
-| **Automático — deixar o Wi-Fi pelo 4G com base em** | Fotogramas perdidos, 5 por segundo | O que leva o Automático a desistir da imagem Wi-Fi. **Fotogramas perdidos** avalia a própria imagem: dois segundos seguidos a perder mais do que o número do controlo face à sua taxa normal (a imagem corre a cerca de 10 fotogramas por segundo, por isso 5 é metade) mudam para 4G. **Sinal Wi-Fi (dBm)** avalia o sinal reportado pelo robô: três leituras seguidas em ou abaixo do controlo mudam, e um sinal já assim tão baixo ao abrir a câmara vai diretamente para 4G. Uma imagem abaixo de 3 fotogramas por segundo é sempre motivo para mudar. |
-| **Automático — voltar ao Wi-Fi quando o sinal Wi-Fi for pelo menos** | -70 dBm | Enquanto o Automático está em 4G verifica a cada 8 segundos; duas verificações seguidas com este sinal ou melhor trazem a imagem de volta ao Wi-Fi e deixam de usar dados móveis. Fica sempre pelo menos 5 dBm acima do nível de saída para que o Automático não ande para trás e para a frente — mova um controlo e o outro segue, e o Toolkit avisa. |
-
-**Neste momento** mostra as leituras Wi-Fi e 4G atuais do robô (e, enquanto uma imagem Wi-Fi em
-Automático está a correr, a sua taxa de fotogramas e os perdidos), para definir um nível com o número
-real à frente. **Repor predefinições** devolve esse robô aos números acima.
-
-dBm é a intensidade do sinal e é negativa: **mais perto de 0 é mais forte** — -65 dBm é forte,
--95 dBm muito fraco. A própria câmara em direto, e a escolha Automático / Wi-Fi / 4G, estão no
-**[separador Remoto](Remote-Tab-pt)**.
-
 ## 🌙 Conduzir à noite com luzes 🧰
 
-Este é o **Modo de faróis** do próprio robô (a mesma definição que existe na aplicação Lymow), definido a partir daqui.
-O Toolkit escreve o período **no robô**, verifica que o robô o aceitou, e o robô depois
-executa-o sozinho — com o Toolkit aberto ou não. *(v1.60)*
+Este é o **Modo dos faróis** do próprio robô (a mesma definição que está na aplicação Lymow), definido a partir daqui.
+O Toolkit escreve a janela horária **no robô**, verifica que o robô a aceitou, e o robô passa a
+executá-la sozinho — com o Toolkit aberto ou não. *(v2.7)*
 
 Escolha um **Modo**:
 
@@ -197,7 +184,7 @@ guardada depois de o robô a confirmar.
 As listas pendentes já não mostram «Selecionar…» — cada uma começa na definição real do seu robô. Até o robô
 ter comunicado uma, o controlo espera em vez de mostrar um valor que não confirmou.
 
-## 📱 Telemóvel e acesso remoto 🧰
+## 📱 Acesso pelo telemóvel e notificações 🧰
 
 Uma ligação segura e gratuita para aceder ao Toolkit a partir de qualquer lado — **sem conta para criar, sem configuração
 do router, sem reencaminhamento de portas** — mais um **código QR** para o adicionar ao ecrã inicial do seu telemóvel como
@@ -209,6 +196,13 @@ O endereço é **permanente**: mantém-se igual depois de o robô ou o Toolkit r
 👉 **[Acesso remoto e o seu telemóvel](Remote-Access-and-Phone-pt)** — incluindo o que significa para a
 segurança e como o desligar.
 
+As **Notificações push** vivem na mesma secção: notificações no ecrã de bloqueio sem aplicação e sem Home
+Assistant, através do próprio navegador do telemóvel, gratuitas. Ligue-as a partir do telemóvel: abra o Toolkit pela sua
+ligação remota https, adicione-o ao ecrã principal (um toque no Android; dois toques no iPhone, mostrados na página),
+e prima **Ligar para este telemóvel**. As mesmas mensagens e a mesma lista **Que notificações** do canal do
+Home Assistant; um canal de cada vez. Página completa: **[Notificações push](Push-Notifications-pt)**.
+
+
 ## 🌱 Limiares de frescura 🧰
 
 Quantos dias até uma zona ficar laranja, e quantos até ficar vermelha. Explicado em
@@ -216,7 +210,10 @@ Quantos dias até uma zona ficar laranja, e quantos até ficar vermelha. Explica
 
 ## 🛰 Precisão RTK e limites da ligação 🧰
 
-Quão preciso tem de ser o fix GPS antes de o Toolkit pausar o robô, e o que faz uma ligação de rádio caída – ambos configuráveis **por zona ou canal**, não só globalmente, mais uma distância «saltar perto da base» para cada um. Estes controlos vivem nas definições **Mapa de precisão (🛰)** e **Mapa de ligação (📡)** do mapa, onde pode ver e selecionar as zonas. *(v1.55)* Cada proteção funciona com o seu próprio interruptor – já não precisa que o interruptor principal de Avisos e erros esteja ligado.
+Quão precisa tem de ser a posição GPS antes de o Toolkit pausar o robô, e o que acontece quando a ligação de rádio
+cai — ambos definíveis **por zona ou por corredor**, não apenas globalmente, mais uma distância de «ignorar perto da estação»
+para cada um. Estes controlos vivem nas definições **Calor de precisão (🛰)** e **Calor da ligação (📡)**
+do mapa, onde pode ver e selecionar as zonas.
 
 👉 **[Mapas de calor de RTK e da ligação](RTK-and-Link-Heat-Maps-pt)**
 
@@ -266,4 +263,5 @@ Algumas coisas ficam onde as usa e não nas Definições:
 | Velocidade das lâminas por zona, limites RTK por zona | Definições das sobreposições do mapa — **[Mapas de calor RTK](RTK-and-Link-Heat-Maps-pt)** |
 | Cor da pintura de área cortada e limpar | A fila de sobreposições no mapa — **[Visão geral](Overview-Tab-pt)** |
 | Escolha Wi-Fi/4G da câmara | **[Separador Comando](Remote-Tab-pt)** |
+| Níveis de sinal da câmara — nível de reconexão, 4G mínimo, quando o Auto sai e volta | Secção **Câmara** acima |
 | Agendamentos | **[Calendário](Calendar-and-Scheduling-pt)** |

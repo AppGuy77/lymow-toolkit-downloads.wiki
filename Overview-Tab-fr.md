@@ -19,13 +19,30 @@ Une barre compacte tout en haut, qui se superpose aussi à la caméra en plein �
 - Mot d'**état** — En tonte, En pause, Retour à la station, En charge, Erreur, etc.
 - Icônes **Wi-Fi** et **4G** — la liaison que la tondeuse utilise réellement.
 
-Les cartes d'état sous la carte affichent les mêmes informations en entier. La carte **État** porte le
-bouton rond d'éclairage 💡, le même que sur la caméra (allumé = feux allumés, sombre = éteints, en pointillés = la tondeuse
-n'a pas encore signalé son éclairage) ; appuyez dessus pour allumer ou éteindre, et consultez l'**[onglet Télécommande](Remote-Tab-fr)**
-pour voir comment le Toolkit le confirme avec la tondeuse. **WiFi / 4G** est une seule carte : la ligne WiFi d'abord,
-la ligne 4G en dessous.
 - **% de progression** de la tonte en cours.
 - **📡 débit de liaison** — les bits par seconde en direct sur la liaison radio RTK.
+
+## Tableau de bord 🧰
+
+Les tuiles **au-dessus de la carte** montrent les mêmes choses en entier : **Batterie**, **État**, **GPS / RTK**,
+**WiFi / 4G** (la ligne WiFi d'abord, la 4G dessous), **Position**, **Progression de la tonte** et **Dernière tonte
+terminée**. Trois boutons se trouvent à côté du titre Tableau de bord : le rond 💡 **éclairage** — le même que sur
+la caméra (allumé = activé, sombre = éteint, en pointillés = la tondeuse n'a pas encore signalé son éclairage) ; touchez-le pour
+allumer ou éteindre, et voir l'**[onglet Télécommande](Remote-Tab-fr)** pour la façon dont le Toolkit le confirme avec la tondeuse — la
+📷 **caméra**, qui ouvre la fenêtre de caméra en direct propre à cette tondeuse (en mode flotte aussi : cette tondeuse seulement, jamais
+la grille), et 🎯 **centrer**, qui amène la carte sur cette tondeuse. En mode flotte, chaque ligne a ses trois boutons.
+
+- **▾ / ▸ déplie ou replie** le tableau de bord. Déplié, il montre toutes les tuiles ; replié, il ne montre que les
+  tuiles que vous avez conservées, en une bande compacte avec un compteur — ou seulement la ligne de titre si aucune n'est conservée.
+- **Touchez une tuile pour la conserver.** Tableau de bord déplié, un toucher conserve une tuile pour la vue repliée et lui donne un
+  contour vert ; touchez de nouveau pour l'enlever. Pas de cases à cocher. Batterie, État et GPS / RTK sont conservées au
+  départ ; enlevez-les toutes et rien ne revient de lui-même.
+- **Ce qui est mémorisé, et où.** Ouvert ou fermé est un choix d'affichage, il est donc conservé sur cet appareil —
+  ouvert sur un ordinateur, replié sur un téléphone jusqu'à ce que vous en décidiez autrement. Les tuiles conservées sont enregistrées pour
+  cette tondeuse sur le serveur, chaque navigateur et chaque téléphone montre donc la même bande.
+- **En mode flotte**, le tableau de bord est une arborescence : une ligne par tondeuse, chacune avec ses propres ▾ / ▸, sa couleur
+  de contour, son 💡 éclairage et ses tuiles. Le bouton Tableau de bord replie toute l'arborescence en une seule ligne (nombre de
+  tondeuses) ; le bouton d'une ligne replie cette tondeuse sur ses tuiles conservées.
 
 Si la connexion au cloud Lymow va mal, l'en-tête le dit honnêtement —
 « reconnexion… », ou « une autre application utilise ce compte » quand quelque chose d'autre a pris
@@ -38,18 +55,28 @@ Vos vraies zones RTK, dessinées sur une imagerie satellite ou un plan.
 - **Satellite** et **Plan** s'activent indépendamment. Désactivez **les deux** pour masquer
   entièrement l'arrière-plan et n'afficher que vos zones — totalement hors ligne, et bien plus léger sur une
   connexion lente. Le même choix s'applique à la mini-carte des vues caméra.
-- **🔓 Verrouiller / aligner l'imagerie** — les photos satellite sont généralement décalées de quelques dizaines de centimètres. Déverrouillez,
-  **faites glisser la photo** jusqu'à ce qu'elle coïncide avec vos vraies zones, puis verrouillez à nouveau. **Vos zones
-  ne bougent jamais — seule l'image d'arrière-plan se déplace**, et l'alignement est mémorisé. Il appartient au **jardin et à la source d'imagerie**, pas à une tondeuse ni à un navigateur : chaque navigateur que vous ouvrez, et chaque tondeuse du même jardin, affiche la même photo alignée. La photo peut aussi être déplacée sur un téléphone.
+- **🔓 Verrouiller / aligner l'imagerie** — les photos satellite sont généralement décalées d'un ou deux mètres. Déverrouillez,
+  **faites glisser la photo** jusqu'à ce qu'elle coïncide avec vos vraies zones, puis verrouillez-la à nouveau. **Vos zones
+  ne bougent jamais — seule l'image de fond bouge**. L'alignement est **un réglage unique par lieu** :
+  toutes les tondeuses de ce jardin, tous les navigateurs, les mini-cartes des caméras et le lien téléphone utilisent le même
+  (une tondeuse sans lieu attribué partage un alignement pour tout le compte).
 - La tondeuse, la station et la base RTK sont dessinées à leur **taille réelle** (la tondeuse fait 56 cm
   de large) et restent à la bonne échelle quand vous zoomez. La tondeuse glisse en douceur entre deux mises à jour GPS
   au lieu de sauter.
 - **📷 Icône caméra** (en haut à droite) ouvre la vue en direct sans quitter la carte. La caméra n'est plus seulement en lecture : **Reprendre / Pause**, **Station** (qui devient **⚠ Effacer l'erreur** en cas d'erreur) et **Annuler la tâche** se trouvent directement sur l'image, pour que vous puissiez agir sur ce que vous voyez — effacer une erreur, renvoyer à la station, annuler — sans fermer la caméra. Une bannière vous indique si la tondeuse s'est arrêtée sur une erreur. Un commutateur **Garder la caméra allumée** (dans la fenêtre pop-up et son plein écran) maintient la vue en direct active lorsque vous cliquez dans une autre fenêtre ou la réduisez, au lieu de s'arrêter pour économiser des données — il n'affecte que cette caméra, jamais la télécommande, et en 4G il continue d'utiliser les données cellulaires pendant que la fenêtre est masquée.
 - **🎯 Centrer sur la tondeuse** (juste sous l'icône caméra) amène la carte sur la tondeuse et zoome
   dessus — pour quand vous vous êtes éloigné en regardant toute la propriété, ou que vous êtes zoomé dans une zone
-  et ne retrouvez plus la machine. Cela ne déplace que la carte : la tondeuse n'est pas touchée, et vos calques et
+  et ne retrouvez plus la machine. En mode flotte, avec plusieurs tondeuses sur la même carte, il ouvre un sélecteur pour que vous choisissiez la tondeuse à centrer ; une tondeuse qui n'a pas encore transmis de position en direct est affichée mais grisée. Cela ne déplace que la carte : la tondeuse n'est pas touchée, et vos calques et
   l'alignement de l'imagerie restent tels quels. Le zoom se fait **vers l'avant** uniquement, donc appuyer dessus alors que vous êtes déjà
   proche recentre sans vous ramener en arrière, et la carte ne continue pas à suivre ensuite.
+
+### Les réglages de la carte se replient
+
+Toutes les commandes de la carte se trouvent dans un seul cadre **Réglages de la carte** au-dessus de la carte — le fond et
+l'imagerie (Satellite, Plan, fournisseur, verrou d'imagerie, cartes supplémentaires, rechargement) et les calques
+(Tondue, Chaleur de précision, Chaleur de liaison, Fraîcheur, Marquage sur erreur). Il se replie sur sa ligne de titre avec le ▸
+à côté de son nom. Replier masque les commandes, pas le dessin : un calque que vous avez activé reste sur la
+carte. Il mémorise son état sur cet appareil ; ouvert sur un ordinateur, fermé sur un téléphone au départ.
 
 ### Calques de la carte
 
@@ -62,7 +89,7 @@ cela, il était lu une seule fois au démarrage et plus jamais, si bien qu'une t
 afficher **(hors ligne)** pendant toute la durée d'exécution du Toolkit, avec ses données en direct à l'écran. Si l'état
 ne peut pas être confirmé, le nom est affiché seul plutôt qu'un mot que l'on ne peut pas garantir.
 
-Une seule rangée de commutateurs, juste sous les commandes de la carte, contrôle ce qui est dessiné par-dessus. Chacun retient si tu l'as laissé activé.
+Une rangée d'interrupteurs contrôle ce qui est peint par-dessus. Chacun se souvient si vous l'avez laissé activé.
 
 | Calque | Ce qu'il montre |
 |---|---|
@@ -70,25 +97,11 @@ Une seule rangée de commutateurs, juste sous les commandes de la carte, contrô
 | **🛰 Carte de chaleur de précision** | La qualité de la position GPS/RTK sur l'ensemble de votre propriété |
 | **📡 Carte de chaleur de liaison** | La santé de la liaison radio base RTK ↔ tondeuse à chaque endroit |
 | **🌱 Fraîcheur** | Chaque zone colorée selon le temps écoulé depuis sa dernière tonte complète |
-| **📍 Marquer les erreurs** | Un repère partout où le robot a rencontré un code d'erreur ou d'avertissement que tu as choisi *(v1.58)* |
+| **📍 Marquage sur erreur** | Dépose un repère à l'endroit où une tondeuse a rencontré un code de défaut que vous avez choisi — sur l'ensemble de la flotte |
 
 **Carte de chaleur de précision** et **Carte de chaleur de liaison** ont leur propre page :
 **[Cartes de chaleur RTK et de liaison](RTK-and-Link-Heat-Maps-fr)**. **Fraîcheur** est traitée dans
 **[Calendrier et programmation](Calendar-and-Scheduling-fr)**.
-
-### Marquer les erreurs — repérer les pannes sur la carte *(v1.58)*
-
-Quand le robot s'arrête sur une panne, le plus difficile peut être de trouver **où** cela s'est produit. **Marquer les erreurs** règle ça : un repère se pose sur la carte à l'endroit exact où le robot a signalé un problème.
-
-Active-le avec le commutateur **📍 Marquer les erreurs**, puis ouvre son **⚙️** pour le configurer :
-
-- Choisis une **couleur** pour les repères, de la même façon que tu choisis les autres couleurs de la carte.
-- Ajoute les **codes d'erreur ou d'avertissement** que tu veux voir, depuis une liste déroulante des codes que le robot signale réellement — par exemple *E44 — Pare-chocs bloqué*. Appuie sur **＋** pour en ajouter un autre, sur **✕** pour en retirer un. La liste est triée : d'abord les codes d'erreur (**E**), puis les codes d'avertissement (**W**), chacun dans l'ordre numérique, pour trouver un code facilement.
-- Appuie sur **Enregistrer**.
-
-À partir de là, chaque fois que le robot signale l'un de ces codes, un repère coloré se pose à cet endroit sur la carte, toujours au-dessus des autres couches. **Touche un repère** pour voir le code, l'heure et la position exacte.
-
-Si le robot n'a pas de position satellite en direct à ce moment — souvent le cas juste au moment où il s'arrête — le repère utilise sa **dernière position connue** et est signalé comme **approximatif**. Chaque panne repérée est aussi inscrite dans le **journal d'événements** (dans *Données avancées*) avec sa latitude et sa longitude, pour retrouver les endroits à problème de ta pelouse. Seules les pannes survenues **après** l'activation s'affichent.
 
 ### Le calque Tondue en détail
 
@@ -130,6 +143,17 @@ signale les zones qu'à mesure qu'elle les termine. Les tontes lancées depuis l
 tonte lancée depuis l'application est annulée en cours de route, le Toolkit ne peut pas savoir à quelle zone appartient cette peinture partielle,
 elle est donc effacée au démarrage de la tonte suivante plutôt que conservée. Les zones terminées sont enregistrées
 correctement dans les deux cas.
+
+### Le Marquage sur erreur en détail 🧰
+
+Le bouton **📍 Marquage sur erreur** dépose un **repère coloré et cliquable sur la carte, à l'endroit exact où une tondeuse a rencontré un défaut** — vous pouvez ainsi vous rendre directement à l'endroit problématique de votre pelouse au lieu de deviner où une erreur s'est produite.
+
+- Ouvrez son **⚙️** et choisissez les **codes d'erreur ou d'avertissement** qui vous intéressent (par exemple *E44 — Pare-chocs coincé*). La liste correspond au même catalogue de défauts que la tondeuse signale, elle ne dévie donc jamais. Appuyez sur **＋** pour ajouter un code, sur **✕** pour en retirer un, puis sur **Enregistrer**.
+- Les codes et la couleur du repère sont **globaux — ils s'appliquent à chaque tondeuse**. C'est le Mode flotte : les défauts de chaque tondeuse apparaissent **en direct** sur la carte partagée unique, et chaque repère est **étiqueté avec la tondeuse** qui l'a déclenché (survolez un repère ou touchez-le pour voir laquelle) afin que des repères superposés ne soient jamais ambigus.
+- Seuls les défauts survenus **après l'activation du calque** sont marqués — il n'y a pas de report rétroactif des défauts plus anciens. Le désactiver puis le réactiver remet le compteur à zéro.
+- Si une tondeuse n'a **pas de position satellite active** au moment où le défaut survient — en veille, à la station ou juste au moment où elle s'est arrêtée —, le repère utilise la **dernière position connue** de cette tondeuse et est signalé comme **approximatif** (un contour en pointillés et un `~` sur l'étiquette). Il n'invente jamais de position.
+- Chaque défaut marqué est aussi consigné dans le **Journal des événements** avec sa latitude et sa longitude, de sorte que les repères **réapparaissent après un rechargement**.
+- Une seule **couleur de repère** pour tous les défauts, réglée dans le ⚙️ comme les autres couleurs de la carte, et enregistrée d'un navigateur à l'autre. Touchez un repère pour connaître la tondeuse, le code, l'heure et la position exacte.
 
 ### La carte se souvient d'où vous l'avez laissée *(v1.47)*
 
@@ -185,12 +209,23 @@ dans le **[Journal des événements](Advanced-Data-Tab-fr)** sans vous interromp
 Chaque action importante (Démarrer, Annuler, Station) demande d'abord une confirmation rapide, et
 les confirmations apparaissent au **centre de l'écran** pour ne jamais se cacher derrière quoi que ce soit.
 
+## Réglages de la tondeuse — à côté de la carte ✂️
+
+Les quatre réglages avec lesquels chaque tonte est effectuée occupent leur propre colonne **à droite de la carte** sur un
+grand écran (sous la carte sur un téléphone) : **Hauteur de coupe**, **Vitesse des lames** (Eco / Standard / Power / Turbo
+en quatre boutons), **Vitesse de tonte** et **Espacement des passes**. Sélectionnez une ou plusieurs zones sur la carte et **Appliquer**
+les enregistre pour ces zones seulement ; sans sélection, ils deviennent le réglage global de toutes les
+zones. Appliquer relit les valeurs depuis la tondeuse avant d'annoncer qu'elles ont été prises en compte.
+
 ## Réglages de tonte ✂️
 
-Le bouton **Réglages de tonte** sur la carte ouvre tout ce qui concerne la *façon* dont elle coupe — hauteur,
-vitesse, espacement, vitesse des lames, motif, angle, ordre de tonte, tours de bordure, comportement face aux obstacles —
-avec un aperçu en direct des bandes de tonte pendant que vous déplacez les curseurs. Un seul bouton **Enregistrer tous les réglages**
-conserve le tout, et la tondeuse les utilise dès votre prochaine tonte.
+Le cadre **Coupe et programmation** — sous la carte sur un grand écran, après Réglages de la tondeuse sur un téléphone —
+contient le bouton **Paramètres de coupe**, **Programmer une tonte**, **Multi-passes (rattrapage)** et **Ajuster le décalage de
+l'angle de coupe**. Paramètres de coupe ouvre tout le reste sur la *façon* de couper, en quatre groupes qui se déplient
+ou se replient avec le ▸ à côté de leur nom — **Motif de coupe** (motif, angle,
+ordre de tonte, aperçu des bandes en direct), **Obstacles**, **Périmètre** (tours de bordure et sens) et
+**Réglages des couloirs**. Chaque groupe se souvient, sur cet appareil, si vous l'avez laissé ouvert. Un seul bouton
+**Enregistrer tous les réglages** conserve le tout, et la tondeuse les utilise à partir de votre prochaine tonte.
 
 Une seule règle décide si un réglage s'enregistre pour des zones précises ou pour tout, et
 elle mérite d'être comprise avant de modifier quoi que ce soit :

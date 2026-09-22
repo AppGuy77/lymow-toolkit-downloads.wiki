@@ -16,6 +16,11 @@ strādā visu diennakti.
 > nosaukumi, ar vecajiem iekavās. Ja jūsu Home Assistant ir vecāks par 2026.2, meklējiet
 > **Add-ons** un **Add-on Store** visur, kur zemāk redzat **Apps** un **App Store**.
 
+
+> **Nākat no v2 Beta papildinājuma?** Beta repozitorijs tiek slēgts. Pievienojiet zemāk norādīto oficiālo repozitoriju, instalējiet
+> no tā **Lymow Toolkit**, pēc tam apturiet un atinstalējiet beta papildinājumu. Tas ir atsevišķs papildinājums ar saviem datiem, tāpēc
+> vienreiz pierakstieties oficiālajā — vienlaikus darbiniet tikai vienu no abiem (abi izmanto resursdatora tīklu portā 8787).
+
 ## 1. Pievienojiet repozitoriju
 
 1. Home Assistant atveriet **Settings → Apps**, pēc tam izvēlieties **Install app**.
@@ -37,7 +42,7 @@ turpina strādāt arī tad, kad Home Assistant pārkārto lietas, kas tieši not
 Atrodiet **Lymow Toolkit** veikala sarakstā — atsvaidziniet lapu, ja tas uzreiz neparādās —
 un spiediet **Install**.
 
-Lietotne tiek **lejupielādēta jau sagatavota jūsu ierīcei** (kopš v1.56.2 tā vairs netiek būvēta uz ierīces), tāpēc
+Lietotne tiek **lejupielādēta jau sagatavota jūsu ierīcei** (kopš v2.1.7 tā vairs netiek būvēta uz ierīces), tāpēc
 pirmā instalēšana ar labu savienojumu aizņem minūti vai divas. Home Assistant katrā atjauninājumā noņem
 iepriekšējās versijas attēlu. Atbalstītās arhitektūras: `amd64`, `aarch64`, `armv7`.
 
@@ -45,9 +50,9 @@ iepriekšējās versijas attēlu. Atbalstītās arhitektūras: `amd64`, `aarch64
 
 Spiediet **Start**, pēc tam **Open Web UI** un pierakstieties ar savu Lymow kontu.
 
-**„Pierakstīties ar Google”** un **„Pierakstīties ar Apple”** šeit strādā bez papildu iestatīšanas — tās atver iebūvētu pārlūkprogrammu tieši
-informācijas panelī (lietotne šim nolūkam ietver Chromium), jūs tur pierakstāties Google vai
-Apple, un tas pabeidzas pats. Nekas nav jākopē/jāielīmē. Apple gadījumā izmantojiet sava Apple konta e-pasta adresi un
+**„Pierakstīties ar Google”** un **„Pierakstīties ar Apple”** šeit strādā bez papildu iestatīšanas — tās atver iebūvētu
+pārlūkprogrammu tieši informācijas panelī (lietotne šim nolūkam ietver Chromium), jūs tur pierakstāties Google
+vai Apple, un tas pabeidzas pats. Nekas nav jākopē/jāielīmē. Apple gadījumā izmantojiet sava Apple konta e-pasta adresi un
 paroli, kā arī 6 ciparu kodu. Pēc tam skatiet **[Pirmā palaišana un pierakstīšanās](First-Run-and-Sign-In-lv)**.
 
 > **Uz vājas jaudas Home Assistant sistēmas** (vecāks Raspberry Pi, maza virtuālā mašīna) Google vai Apple pierakstīšanās
@@ -125,9 +130,8 @@ repozitorijam: **⋮ → Repositories** → noņemiet URL.
 - **Pārbaudīt atjauninājumus neko nerāda, un paša Home Assistant lapas Krātuve vai Žurnāli neatveras**
   → Home Assistant disks visticamāk ir pilns: ja brīvi mazāk par 2 GB, Home Assistant atsakās atjaunināt
   papildinājumus. Atveriet Toolkit un skatiet **Papildu dati → Toolkit dators**, kur redzama brīvā vieta šajā diskā.
-  Versijas pirms v1.56.2 pēc katra atjauninājuma atstāja vienu attēlu; atbrīvojiet tos vienreiz šādi: instalējiet papildinājumu
-  **Advanced SSH & Web Terminal**, izslēdziet tā Protection mode, atveriet to un palaidiet
-  `docker image prune -a -f` (vai ierīcei pievienotā monitorā vispirms `login`) un restartējiet Home Assistant.
+  Versijas pirms v2.1.7 pēc katra atjauninājuma atstāja vienu attēlu; atbrīvojiet tos vienreiz no Home Assistant
+  konsoles (`login`, tad `docker image prune -a -f`) un restartējiet Home Assistant.
 - **Web UI neatveras** → pārliecinieties, ka lietotne ir **Started** (palaista), pēc tam pārbaudiet tās cilni **Log**.
 
 Vairāk sadaļā **[Problēmu novēršana](Troubleshooting-lv)**.

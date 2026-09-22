@@ -74,7 +74,7 @@ riippuu siitä, missä istut:
     puhelimessasi. Pidä Google-salasanasi valmiina kirjoitettavaksi kerran.
   - Kaikki muu valmistuu itsestään — mitään ei tarvitse kopioida tai liittää.
 
-### Kirjaudu sisään Applella *(v1.59)*
+### Kirjaudu sisään Applella *(v2.5)*
 
 Lymow-sovelluksen tileille, jotka ovat Apple-tilejä. Se toimii kaikkialla, missä Google-kirjautuminenkin — Windowsissa,
 macOS:ssä, Linuxissa, Dockerissa ja Home Assistant -lisäosassa — ja valmistuu samalla tavalla:

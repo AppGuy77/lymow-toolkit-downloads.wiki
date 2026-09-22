@@ -51,7 +51,7 @@ Kulisside taga rühmitab Toolkit tsoonid kaartide kaupa ja seab need järjekorda
 kaartidele ühine ohutu punkt), vaheta aktiivne kaart, niida see rühm ja edasi järgmise juurde.
 
 > **Nõue:** mõlemal kaardil peab olema **sama laadimisjaam**. Neil võivad olla **erinevad RTK tugijaamad**
-> *(v1.60)*: iga salvestatud kaart jätab meelde tugijaama, millega see tehti, ja kui niitmine läheb üle kaardile,
+> *(v2.7)*: iga salvestatud kaart jätab meelde tugijaama, millega see tehti, ja kui niitmine lülitub kaardile,
 > mis on tehtud teise tugijaamaga, seob Toolkit niiduki selle tugijaamaga, ootab niidukilt kinnitust
 > ja seejärel RTK ühendust, enne kui niitma hakkab. Kui niiduk sidumisest keeldub, peatub niitmine ja
 > ütleb, miks. Suure krundi mitme tugijaamaga saab niita ühe käiguga.
@@ -69,7 +69,6 @@ Menüüs **[Seaded](Settings-Tab-et)** → Kaardid:
 | **Nimeta varukoopia** | Anna sellele midagi tähenduslikku — „Kevad, enne ühendamist“ |
 | **Taasta** | Lükkab salvestatud kaardi niidukisse tagasi — ja seob RTK tugijaama, millega see tehti, kui see erineb praegu seotud tugijaamast |
 | **Kopeeri niidukite vahel** | Kanna kaart üle teisele niidukile, millel on sama RTK tugijaam |
-| **Laadi kõik kaardid sellesse arvutisse** | Salvestab kõik brauseri allalaadimiste kausta `.zip`-failina (ainult lauaarvuti brauserites) |
 
 Taastamisel saad valida ka selle, millist **koridori** varukoopia kasutab.
 
@@ -88,10 +87,10 @@ Taastamine asendab niiduki praeguse kaardi. Seda tehes peaks niiduk olema **oote
 Pärast taastamist lase Toolkitil kaart uuesti läbi lugeda — näed, kuidas tsoonid uuesti joonistuvad —
 enne kui alustad niitmist.
 
-Iga varukoopia loendis näitab **RTK tugijaama**, millega see tehti, ja seda, kas see on tugijaam, millega
-niiduk on praegu seotud *(v1.60)*. Teise tugijaamaga tehtud kaardi taastamine seob selle tugijaama
-automaatselt — sama käsk, mille Lymow rakendus saadab tugijaama sidumisel; Toolkit ootab niiduki
-kinnitust ja teatab sulle tulemuse. Kui niiduk keeldub, jääb ta oma praegusele tugijaamale.
+Iga varukoopia loendis näitab **RTK tugijaama**, millega see tehti, ja seda, kas see on tugijaam, millega niiduk
+on praegu seotud *(v2.7)*. Teise tugijaamaga tehtud kaardi taastamine seob selle tugijaama automaatselt — sama
+käsk, mille Lymow rakendus saadab tugijaama sidumisel; Toolkit ootab, kuni niiduk selle kinnitab, ja ütleb sulle
+tulemuse. Kui niiduk keeldub, jääb ta oma praegusele tugijaamale.
 
 > ⚠️ **Kaardi kopeerimine teisele niidukile töötab ainult siis, kui mõlemal niidukil on sama RTK tugijaam**,
 > sest kaardi koordinaadid on selle tugijaama reaalse asukoha suhtes. Kopeeri kaart niidukile,

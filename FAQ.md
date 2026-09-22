@@ -115,7 +115,7 @@ strictest setting wins. See **[RTK and Link Heat Maps](RTK-and-Link-Heat-Maps)**
 
 **My dock is inside a garage and the mower won't leave. What do I set?**
 Turn up **Skip near the dock** — available for both the precision guard and the link guard, up to
-100 m. Inside that radius the guards stay quiet, which is correct: Lymow's own docking and
+15 m. Inside that radius the guards stay quiet, which is correct: Lymow's own docking and
 departure use the camera, not the satellite fix.
 
 **I opened a settings window just to look and now my settings changed.**
@@ -129,9 +129,8 @@ guesses. An interrupted mow doesn't count.
 
 **Why is the satellite photo offset from my zones?**
 Satellite imagery is generally a few feet out. Use **🔓 Lock / align imagery** to drag the
-*photo* into place — **your zones never move**, and the alignment is remembered. It is saved on the
-Toolkit for the yard and the imagery source, so every browser, and every mower in that yard, shows
-the same aligned photo.
+*photo* into place — **your zones never move**. The alignment is one setting per location, shared
+by every mower there, every browser and the camera mini-maps.
 
 **Can I mow zones from two different maps in one run?**
 Yes — **Use Multiple Maps**. Both maps must share the same dock and RTK base. The official app
@@ -163,9 +162,9 @@ Turn **both** of these ON: **multicast routing** (usually LAN → IPTV) and **IG
 You can tell this is the cause when the **official Lymow app's Wi-Fi camera also fails** — it
 needs the same thing. Details and a known-good example: **[Troubleshooting](Troubleshooting)**.
 
-The Toolkit tries its own relay first ("WiFi via Toolkit": the Toolkit fetches the camera
+Since v2.1.8 the Toolkit tries its own relay first ("WiFi via Toolkit": the Toolkit fetches the camera
 over your home network and passes it on to you), so a router that blocks multicast usually still gets a
-Wi-Fi picture — 4G is only the last resort.
+WiFi picture — 4G is only the last resort.
 
 ## Privacy and security
 

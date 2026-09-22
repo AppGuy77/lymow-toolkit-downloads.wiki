@@ -99,7 +99,7 @@ loodi.
   arvutis**, seega sinu telefoni paroolihaldur ei saa seda automaatselt täita — sisesta parool ühe korra käsitsi.
 - **Apple telefonist või teisest arvutist:** kasuta oma Apple'i konto e-posti ja parooli ning
   6-kohalist koodi. Apple'i valikut **Logi sisse iPhone'iga** pakutakse ainult siis, kui logid sisse
-  Toolkiti arvutis endas.
+  Toolkiti arvuti juures endas.
 - Sisselogimisakna **iseeneslik sulgumine** on normaalne. Mine tagasi Toolkiti vahekaardile; tavaliselt
   oled juba sisse logitud.
 - **Monitorita Linuxi serveris** kasutab sisselogimine masinas olevat Chromiumi. Kui seda ei õnnestunud paigaldada,
@@ -132,10 +132,6 @@ Päis eristab ka olekut **„ühendus taastub…”** tervest ootel ühendusest,
 vahet teha tõelisel probleemil ja lihtsalt vaiksel hetkel.
 
 ---
-
-## 🔴 Päis ütleb „niidukit pole valitud“, „ühendust ei õnnestunud luua“ või „pärast taaskäivitust ei õnnestunud uuesti ühendada“
-
-Päis nimetab tegeliku oleku ühe sõna „võrguühenduseta“ asemel. **„niidukit pole valitud — vali üks ülalt“** tähendab, et selles Toolkitis pole veel midagi valitud: vali loendist niiduk. **„ühendan…“** tähendab, et sinu valikuga luuakse ühendust. **„ühendust ei õnnestunud luua: …“** ja **„pärast taaskäivitust ei õnnestunud uuesti ühendada: …“** kannavad põhjust, mille Toolkit pilvest sai — aegunud sisselogimine, internet puudub või mõni teine rakendus hoiab konto ühendust — ja sama põhjus on Toolkiti logis. Brauser, mida pole sinu Toolkitis kunagi avatud (telefon, kauglink, teine arvuti), avaneb samal niidukil nagu iga teine brauser, nii et seal ei peaks sa valima.
 
 ## 🎯 Tsoon niidab vale mustri või seadetega
 
@@ -178,16 +174,18 @@ the mower” koos kõigega, mida tsoon tegelikult kasutab.
    Sinu niiduki ega Toolkitiga pole sel juhul midagi valesti: **4G töötab edasi**, sest
    see käib läbi pilve, mitte üle sinu enda võrgu.
 
-2c. **NÕRK Wi-Fi signaal on teine probleem.** Kui Toolkit ütleb *„Wi-Fi signaal on video jaoks
-   liiga nõrk“* näiduga, mis on 5 dBm või rohkem sinu Wi-Fi tasemest allpool (**Seaded → Kaamera**;
-   -75 dBm vaikimisi -70 juures), ei aita ükski ruuteri seade — niiduki enda Wi-Fi on seal, kus ta
-   seisab, videovoo jaoks liiga nõrk. Vii niiduk lähemale, lisa muru lähedale pääsupunkt/võimendi,
-   kasuta kaamera jaoks 4G-d — või langeta taset, kui pilt sinu aias selle signaaliga tegelikult
-   töötab. (Telemeetria ja käsud on tillukesed ja elavad nõrga ühenduse üle kaua pärast video
-   seiskumist.)
+2c. **NÕRK Wi-Fi signaal on hoopis teine probleem.** Kui Toolkit ütleb *„Wi-Fi signal too weak for
+   video”* näiduga **-75 dBm** või alla selle, ei aita ükski ruuteri seade — niiduki enda
+   Wi-Fi on seal, kus ta seisab, videovoo edastamiseks liiga nõrk. Vii niiduk lähemale, lisa
+   muru lähedale pääsupunkt / leviala laiendaja või kasuta kaamera jaoks 4G-d. (Telemeetria ja käsud on
+   tillukesed ja elavad nõrga ühenduse üle veel kaua pärast seda, kui video seiskub.)
 3. **Sundimine.** Juhtelement **Kaamera ühendus** (Auto / Wi-Fi / 4G) laseb sul ise valida. Kui sinu
-   niiduk töötab alati ainult mobiilsidel, vali **4G**.
-3b. **„Toolkiti kaudu“ on relee** (v1.56.2). Kodust eemal, Home Assistanti või Nabu Casa kaudu või siis, kui
+   niiduk töötab alati ainult mobiilsidel, vali **4G**. Valik kehtib niiduki kohta ja on ühine Kaugjuhtimise
+   vahekaardil, Ülevaate kaameras ja ruudustikus, igal seadmel, millega sisse logid.
+3b. **Keeldutud pilt ütleb, miks.** Kui Toolkit WiFi-pilti ei näita, nimetab olek põhjuse — näiteks et niiduk
+   pole veel oma aadressi teatanud ja pilve kirje tema kohta on teise niiduki aadress — ning proovib ise uuesti
+   niipea, kui niiduk vastab. Üldine soovitus „sama võrk / multicast“ ilmub ainult siis, kui üldse midagi ei vastanud.
+3c. **„Toolkiti kaudu“ on relee** (v2.1.8). Kodust eemal, Home Assistanti või Nabu Casa kaudu või siis, kui
    otseühendust ei tekkinud, toob Toolkit kaamerapildi sinu koduvõrgu kaudu ja edastab selle sulle.
    Kui olek ütleb *„WiFi Toolkiti kaudu keelduti: …“*, on sellele järgnevad sõnad Toolkiti enda põhjus —
    näiteks et andmeketas on täis (Toolkit nimetab oma vaba ruumi). Kui iPhone näitab **„Puuduta
@@ -195,13 +193,8 @@ the mower” koos kõigega, mida tsoon tegelikult kasutab.
    puuduta seda. Windowsi arvuti tavalisel `http://` lehel esitab relee WebRTC kaudu Toolkiti arvuti pordi
    8788 kaudu; *„ei saanud ühendust Toolkiti arvuti videopordiga“* tähendab, et see port on Toolkiti arvuti
    tulemüüris blokeeritud (Windowsi paigaldaja avab selle; Docker Desktop vajab compose-failist `8788` pordisuunamisi).
-4. **See ühendub ise uuesti.** *(v1.55)* Kadunud või tardunud pilti proovitakse igas režiimis
-   uuesti iga 5 sekundi järel — ainult Wi-Fi ootab, kuni niiduki Wi-Fi signaal saavutab sinu Wi-Fi
-   taseme, ainult 4G proovib uuesti õigel ajal (või ainult üle sinu seatud 4G taseme) — ja olekurida
-   näitab otsenäitu ja taset, mida ta ootab. *(v1.56)* Need tasemed ja reegel, mille järgi
-   Automaatne Wi-Fist lahkub (kadunud kaadrid või Wi-Fi signaalitase), seab sina ise **Seaded →
-   Kaamera** all, niiduki kaupa. Niiduk, mis kaugeimas nurgas -85 dBm juures töötab, vajab lihtsalt
-   madalamat taset.
+4. **4G-l proovib ta ise ühe korra uuesti** ja ütleb seejärel selgelt, et käivitamine ei õnnestunud, selle asemel et
+   lõputult keerelda. Poole pealt katkev voog ütleb **„connection lost”**.
 5. **macOS-is ja Linuxis ei töötanud Wi-Fi kaamera enne versiooni v1.44.0 üldse.** Vajalik komponent
    (ffmpeg) polnud paigaldatud, seega läks see igal seansil vaikselt üle **4G-le — mobiilsele andmesidele**.
    Uuendamine parandab selle — ja alates versioonist v1.50.2 ei kasutata ffmpegi üldse: Wi-Fi kaamera töötab
@@ -241,9 +234,17 @@ ja lüliti **Juurdepääs eemalt** (QR-nupu kõrval) peab olema sees. Täpsemalt
 
 Lüliti **Eemal-juurdepääs** kõrval olev märk vaheldub iga paari sekundi tagant ⌛ Käivitub ja ❌ Teenus ei tööta vahel — ja ometi avaneb mower-xxxx aadress sinu telefonis endiselt.
 
-Enne versiooni **v1.59.1** hoidis relee ühe Lymow konto kohta vaid ühte võtit. Kui samasse kontosse oli sisse logitud kaks Toolkitit — Home Assistanti lisandmoodul ja PC, või uus PC, kui vana veel töötas —, viskas kumbki teise umbes iga 30 sekundi tagant releelt maha, ja sinu aadress töötas edasi sellest Toolkitist, mis seda just hoidis. Vilkuv Toolkit oli see, mida tagasi lükati.
+Enne versiooni **v2.7.0** hoidis relee ühe Lymow konto kohta vaid ühte võtit. Kui samasse kontosse oli sisse
+logitud kaks Toolkitit — Home Assistanti lisandmoodul ja PC, või uus PC, kui vana veel töötas —, viskas kumbki
+teise umbes iga 30 sekundi tagant releelt maha, ja sinu aadress töötas edasi sellest Toolkitist, mis seda just
+hoidis. Vilkuv Toolkit oli see, mida tagasi lükati.
 
-**Uuenda versioonile v1.59.1 või uuemale.** Mõlemad Toolkitid jäävad nüüd registreerituks ja märk ütleb, mis tegelikult toimub: **Relee lükkas võtme tagasi — registreeritakse uuesti** paraneb ise umbes 30 sekundiga; **Aadressi kasutab selle konto teine Toolkit** tähendab, et teine Toolkit hoiab sinu aadressi (korraga saab seda hoida vaid üks, ja see siin kontrollib iga 30 sekundi järel uuesti); **Relee pole kättesaadav** tähendab, et see arvuti ei saa praegu releeserveriga ühendust. Kui sa tahtsid kasutada vaid ühte Toolkitit, logi sellest, mida sa enam ei kasuta, välja — või eemalda see. Kõik üksikasjad lehel **[Kaugjuurdepääs ja telefon](Remote-Access-and-Phone-et)**.
+**Uuenda versioonile v2.7.0 või uuemale.** Mõlemad Toolkitid jäävad nüüd registreerituks ja märk ütleb, mis
+tegelikult toimub: **Relee lükkas võtme tagasi — registreeritakse uuesti** paraneb ise umbes 30 sekundiga;
+**Aadressi kasutab selle konto teine Toolkit** tähendab, et teine Toolkit hoiab sinu aadressi (korraga saab seda
+hoida vaid üks, ja see siin kontrollib iga 30 sekundi järel uuesti); **Relee pole kättesaadav** tähendab, et see
+arvuti ei saa praegu releeserveriga ühendust. Kui sa tahtsid kasutada vaid ühte Toolkitit, logi sellest, mida sa
+enam ei kasuta, välja — või eemalda see. Kõik üksikasjad lehel **[Juurdepääs eemalt ja sinu telefon](Remote-Access-and-Phone-et)**.
 
 ---
 
@@ -323,7 +324,7 @@ ikka alles.
 fikseering kui ka raadioühendus just seal kehvad. Suurenda väärtust **Jäta laadimisjaama lähedal vahele** — see on mõlemal kaitsel
 olemas, kuni 100 m.
 
-**See jäi mõni sekund pärast laadimisjaamast lahkumist pausile, ekraanil „Üksikpunkt“, ja ametlik rakendus ütles Fikseeritud.** Enne versiooni v1.56.3 hindas täpsusvalvur ainult niiduki positsioneerimislippu ja see lipp näitab pärast iga lahkumist 5–30 sekundit Üksikpunkt-i, samal ajal kui RTK-vastuvõtja jääb sentimeetritäpsusega fikseerituks. Alates v1.56.3 tuleb otsus mõlemast näidust, seega uuenda. Kui see kordub, ava RTK-logid: rida, kus **Fiks. kval.** on 1 ja **RTK** 2, on see auk, mille eest vastuvõtja vastutas; rida, kus **Fikseering** on 0 või 1 ja **RTK** 0, on tõeline fikseeringu kadu selles kohas.
+**See jäi mõni sekund pärast laadimisjaamast lahkumist pausile, ekraanil „Ainult GPS“, ja ametlik rakendus ütles Fikseeritud.** Enne versiooni v2.2.2 hindas täpsusvalvur ainult niiduki positsioneerimislippu ja see lipp näitab pärast iga lahkumist 5–30 sekundit Ainult GPS-i, samal ajal kui RTK-vastuvõtja jääb sentimeetritäpsusega fikseerituks. Alates v2.2.2 tuleb otsus mõlemast näidust, seega uuenda. Kui see kordub, ava RTK-logid: rida, kus **Fiks. kval.** on 1 ja **RTK** 2, on see auk, mille eest vastuvõtja vastutas; rida, kus **Fikseering** on 0 või 1 ja **RTK** 0, on tõeline fikseeringu kadu selles kohas.
 
 **Määrasin lõdva piirmäära ja ta jääb ikka pausile.** Versioonides enne v1.39 pani väga kehv näit
 Toolkiti korraga arvestama suuremat osa kinnistust ja rakendama kõige rangemat piirmäära, mille ta kusagilt leidis, nii et
@@ -333,10 +334,14 @@ ala pole rangema seadega — kõige rangem võidab alati.
 **Ta ei jää kunagi pausile.** Veendu, et kaitse pealüliti on ⚙️ aknas sees ja et Toolkit
 tõesti töötab — kaitsed töötavad ainult siis, kui see töötab.
 
+**Juhuslikud pausid, mõlemad RTK valvurid väljas, ametlikust rakendusest ei midagi, Jätka töötab alati.** See oli takistuse reegel. Niiduk teatab „kinni – vabastab end“ iga kord, kui ta tagurdab ja pöörab, et millestki mööda pääseda, ja iga versioon enne v2.2.3 pani ta pausile hetkel, mil see olek ilmus — katkestades manöövri, mille niiduk oleks ise lõpetanud — ja kui automaatne jätkamine oli välja lülitatud, seisis ta seejärel pausil ilma veakoodita (seega ilma rakenduse teavituseta). Halva RTK-ga kohad teevad asja hullemaks: seal kaldub niiduk rohkem kõrvale ja libiseb rohkem. Alates v2.2.3 annab reegel niidukile kõigepealt **30 sekundit** end ise vabastada, nagu teeb ametlik rakendus. Uuendage ja avage seejärel sündmuste logi: iga rida **Niitmine pausil** ütleb nüüd, **kes pausile pani** — Toolkit (ja milline reegel, valvur või nupp) või „Toolkit ei käskinud“, mis tähendab, et niiduk pani end ise pausile või tegi seda teine rakendus. See rida on esimene, mida iga ootamatu pausi puhul lugeda.
+
 ## 🎮 Kaugjuhtimine lõpetas mu niitmise
 
 Parandatud versioonis v1.41. Käsitsi juhtimisest lahkumine tühistas varem niitmise ja kaotas selle edenemise. Nüüd
 paneb see niitmise hoopis **pausile**, nii et vajutad **Jätka** ja see läheb edasi.
+
+Alates v2.2.3 toimub see paus ainult siis, kui niiduk oli tõesti kaugjuhtimise all. Home Assistanti toimingud peata, dokki ja tühista viivad niiduki kindluse mõttes samuti kaugjuhtimisrežiimist välja, ja enne v2.2.3 pani see samm pausile niiduki, mis lihtsalt niitis. Sündmuste logi ütleb kas **Kaugjuhtimisest väljutud — niitmine pausil** või **Kaugjuhtimisest väljutud — niitmist ei pandud pausile**.
 
 ## 🔒 „Update check failed — certificate verify failed”
 
@@ -378,8 +383,6 @@ Kui faili ei saa lugeda, ütleb Toolkit seda, selle asemel et seda vaikselt eira
   selle asemel et edu väita.
 
 ---
-
-Kõik, mille seadistad, salvestatakse Toolkitis endas, nii et see järgneb sulle igasse brauserisse ja telefoni: kaardi välimus (satelliit, tänavakaart, pildiallikas), ülekatted, kaugjuhtimise sõidukiirus, juhtkangi suurus ja meelde jäetud niitmiskõrgus, kaamera keep-alive ja kinnitatud nupud, kalendrivaade, avatud Seadete jaotis, niitmisjärjekord ja mitmekordse niitmise läbimised. Brauser, mis seadistas kaardi välimuse enne versiooni v1.54.2, annab need valikud Toolkitile järgmisel avamisel edasi.
 
 ## 🪟 Windows Defender märgistas paigaldaja
 

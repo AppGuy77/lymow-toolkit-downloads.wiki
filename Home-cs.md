@@ -51,6 +51,10 @@ Dále: **[Aktualizace](Updating-cs)** · **[Odinstalace](Uninstalling-cs)**
 
 ---
 
+## Režim flotily (v2)
+
+Provoz dvou a více sekaček jako jedné: **[Režim flotily](Fleet-Mode-cs)** — lokality, mapa flotily, ovládání flotily, karty pro jednotlivé sekačky, kalendář flotily, mřížka kamer a rozesílání nastavení.
+
 ## Používání — pět karet
 
 Dashboard má pět karet. Každá má zde vlastní stránku:
@@ -84,6 +88,7 @@ všech 113 chybových a varovných kódů sekačky. Otevře se na kartě, na kte
 
 ## Když něco nefunguje
 
+- **[Push oznámení](Push-Notifications-cs)** — oznámení na zamykací obrazovce bez aplikace a bez Home Assistantu, přes vlastní prohlížeč telefonu
 - **[Řešení potíží](Troubleshooting-cs)** — začněte zde.
 - **[Časté otázky](FAQ-cs)** — otázky, které se objevují nejčastěji.
 - **[Hlášení chyb a bezpečnostních problémů](Reporting-Bugs-and-Security-cs)** — jak hlásit a

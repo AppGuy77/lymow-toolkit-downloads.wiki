@@ -12,6 +12,14 @@ rakentaa aikataulujasi uudelleen.
 
 Katso **[Julkaisuhistoria](Release-History)**, mikä muuttui kussakin versiossa.
 
+## Tuletko v2 Betasta
+
+v2.7.0 on betakanavan viimeinen versio, ja kanava sulkeutuu kaksi viikkoa sen julkaisun jälkeen. Windows-, Linux- tai
+macOS-asennus, joka otti v2.7.0-päivityksen, seuraa siitä lähtien virallisia julkaisuja itsestään — mitään ei tarvitse tehdä.
+Home Assistant -lisäosa ja Docker eivät voi vaihtaa itsestään: otsikon alla pysyy rivi ”Siirry viralliseen tietovarastoon”,
+kunnes asennus pyörii virallisesta tietovarastosta tai kuvasta. Katso kaksi vaihetta sivulta [Beta](Beta-fi).
+Tietosi säilyvät joka tapauksessa.
+
 ## Päivitysilmoitus
 
 Vilkkuva **⚠️** ilmestyy yläpalkkiin **📖**-kuvakkeen viereen, kun uusi versio on saatavilla.

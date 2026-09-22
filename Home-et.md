@@ -51,6 +51,10 @@ Lisaks: **[Uuendamine](Updating-et)** · **[Eemaldamine](Uninstalling-et)**
 
 ---
 
+## Pargirežiim (v2)
+
+Kahe või enama niiduki kasutamine ühena: **[Pargirežiim](Fleet-Mode-et)** — asukohad, pargikaart, pargi juhtnupud, niidukipõhised vahekaardid, pargikalender, kaameraruudustik ja seadete saatmine.
+
 ## Kasutamine — viis vahekaarti
 
 Juhtpaneelil on viis vahekaarti. Igaühel on siin oma leht:
@@ -84,6 +88,7 @@ kõik 113 niiduki vea- ja hoiatuskoodi. See avaneb sellel vahekaardil, mida para
 
 ## Kui midagi on valesti
 
+- **[Tõuketeavitused](Push-Notifications-et)** — lukustuskuva teavitused ilma rakenduse ja ilma Home Assistantita, telefoni enda brauseri kaudu
 - **[Tõrkeotsing](Troubleshooting-et)** — alusta siit.
 - **[KKK](FAQ-et)** — kõige sagedamini esitatavad küsimused.
 - **[Vigadest ja turvaprobleemidest teatamine](Reporting-Bugs-and-Security-et)** — kuidas teatada

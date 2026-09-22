@@ -50,7 +50,7 @@ Kulissien takana Toolkit ryhmittelee alueet kartoittain ja järjestää ne perä
 seuraavaan.
 
 > **Vaatimus:** molempien karttojen on käytettävä **samaa latausasemaa**. Ne voivat käyttää **eri RTK-tukiasemia**
-> *(v1.60)*: jokaiseen tallennettuun karttaan on tallennettu tukiasema, jolla se tehtiin, ja kun ajo vaihtaa karttaan,
+> *(v2.7)*: jokainen tallennettu kartta kirjaa muistiin, millä tukiasemalla se on tehty, ja kun ajo vaihtaa karttaan,
 > joka on tehty toisella tukiasemalla, Toolkit sitoo leikkurin siihen tukiasemaan, odottaa, että leikkuri vahvistaa
 > sen, ja odottaa sitten RTK-yhteyttä ennen leikkaamista. Jos leikkuri kieltäytyy sidonnasta, ajo pysähtyy ja
 > kertoo syyn. Suuren tontin, jolla on useita tukiasemia, voi leikata yhdellä ajolla.
@@ -68,7 +68,6 @@ Kohdassa **[Asetukset](Settings-Tab-fi)** → Kartat:
 | **Nimeä varmuuskopio** | Anna sille jotain merkityksellistä — ”Kevät, ennen yhdistämistä” |
 | **Palauta** | Työnnä tallennettu kartta takaisin leikkuriin — ja sido RTK-tukiasema, jolla se tehtiin, jos se on eri kuin nyt sidottu |
 | **Kopioi leikkurien välillä** | Siirrä kartta toiseen leikkuriin, joka jakaa saman RTK-tukiaseman |
-| **Lataa kaikki kartat tälle tietokoneelle** | Tallentaa kaiken selaimesi Lataukset-kansioon `.zip`-tiedostona (vain työpöytäselaimet) |
 
 Voit myös valita, mitä **käytävää** varmuuskopio käyttää palautettaessa.
 
@@ -87,11 +86,11 @@ Palauttaminen korvaa leikkurin nykyisen kartan. Leikkurin tulisi olla **valmiust
 kun teet sen. Palautuksen jälkeen anna Toolkitin lukea kartta uudelleen — näet alueiden piirtyvän uudelleen —
 ennen leikkuun aloittamista.
 
-Jokainen luettelon varmuuskopio näyttää **RTK-tukiaseman**, jolla se tehtiin, ja sen, onko se tukiasema, johon
-leikkuri on nyt sidottu *(v1.60)*. Eri tukiasemalla tehdyn kartan palauttaminen sitoo sen tukiaseman
-automaattisesti, samalla komennolla, jonka Lymow-sovellus lähettää, kun paritat tukiaseman; Toolkit odottaa, että
-leikkuri vahvistaa sen, ja kertoo sinulle tuloksen. Jos leikkuri kieltäytyy, se pysyy nykyisellä
-tukiasemallaan.
+Jokainen luettelon varmuuskopio näyttää **RTK-tukiaseman**, jolla se on tehty, ja sen, onko se sama tukiasema, johon
+leikkuri on nyt sidottu *(v2.7)*. Eri tukiasemalla tehdyn kartan palauttaminen sitoo sen tukiaseman
+automaattisesti samalla komennolla, jonka Lymow-sovellus lähettää, kun parität tukiaseman; Toolkit odottaa,
+että leikkuri vahvistaa sen, ja kertoo tuloksen. Jos leikkuri kieltäytyy, se pysyy nykyisessä
+tukiasemassaan.
 
 > ⚠️ **Kartan kopiointi toiseen leikkuriin toimii vain, jos molemmat leikkurit käyttävät samaa RTK-tukiasemaa**, koska
 > kartan koordinaatit ovat suhteessa tuon tukiaseman todelliseen sijaintiin. Jos kopioit kartan leikkuriin,

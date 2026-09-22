@@ -10,7 +10,13 @@ Guarda attraverso la telecamera del robot e guidalo tu stesso.
 
 ## Telecamera dal vivo e guida 🧰
 
-Guarda la telecamera in diretta e guida con un joystick sullo schermo. Le **frecce si sbloccano solo quando la telecamera è davvero in diretta**, così vedi sempre dove lo stai mandando. *(v1.55)* **Niente immagine, niente guida:** il robot può essere guidato solo finché arriva un'immagine in diretta – la stessa regola che le lame hanno sempre avuto – ed è applicata sul server, non solo nel browser. Un'immagine bloccata disattiva il joystick in pochi secondi, ferma le lame ed esce dal telecomando. Ruota il telefono – o clicca sul pulsante **⛶** sull'immagine da un computer – per una vista a schermo intero con una mini-mappa di posizione. Sui telefoni è lo **schermo intero vero** del telefono (le barre del browser scompaiono; l'iPhone può chiedere un tocco). Se il telefono esce dallo schermo intero – tastiera, notifica, uno scorrimento accidentale – un pulsante **⛶** centrato sull'immagine ti riporta subito dentro. **✕ Esci** resta fuori finché non ruoti di nuovo o tocchi **⛶** tu stesso.
+Guarda la telecamera dal vivo e guida con un joystick sullo schermo. Le **frecce si sbloccano solo quando
+la telecamera è davvero attiva**, così vedi sempre dove lo stai mandando. Ruota il telefono —
+oppure clicca il pulsante **⛶** sull'immagine da computer — per una vista a schermo intero con una
+mini-mappa della posizione. Sul telefono è il **vero schermo intero** del telefono (le barre del browser
+scompaiono; l'iPhone potrebbe chiedere un tocco). Se il telefono esce dallo schermo intero — tastiera, notifica, uno
+scorrimento accidentale — un pulsante **⛶** centrato sull'immagine ti riporta subito dentro. Premendo
+**✕ Esci** resti fuori finché non ruoti di nuovo o tocchi **⛶** tu stesso.
 
 La **velocità di guida** si regola direttamente lì, nella scheda Controllo remoto.
 
@@ -28,24 +34,19 @@ La telecamera trasmette sia quando il robot è sul **Wi-Fi** di casa sia quando 
   al Wi-Fi nel momento in cui il robot è di nuovo raggiungibile lì.
 - Lo stato **ti dice sempre su quale dei due sei**, così sai quando stai consumando
   dati cellulare.
-- **Da fuori casa, o quando il collegamento diretto non si forma, l'immagine arriva «tramite Toolkit»** (v1.56.2): il
+- **Da fuori casa, o quando il collegamento diretto non si forma, l'immagine arriva «tramite Toolkit»** (v2.1.8): il
   Toolkit preleva la telecamera del robot sulla tua rete di casa e te la ritrasmette sulla propria connessione
   già autenticata — attraverso il collegamento da fuori casa, Home Assistant e Nabu Casa. Le pagine sicure la
   decodificano via software, gli iPhone la riproducono come Apple HLS, e un PC Windows su una pagina `http://`
   semplice (Home Assistant sulla LAN, `http://<address>:8787`) la riproduce via WebRTC attraverso la porta
   **8788** (UDP + TCP) del computer del Toolkit, che l'installer per Windows apre. Quando il relay non riesce a
   mostrare un'immagine, lo stato dice esattamente perché.
-- Un controllo **Collegamento telecamera** (**Auto / Wi-Fi / 4G**) permette di forzarlo. Lascialo su **Auto**, o scegli **4G** se il tuo robot funziona solo in cellulare. È in entrambe le viste telecamera e a schermo intero. *(v1.55)* La tua scelta è salvata sul server, così ogni browser e telefono si apre sull'ultima modalità scelta.
-- *(v1.55)* **La telecamera si riconnette da sola** dopo un'immagine persa o bloccata, in ogni
-  modalità di collegamento: riprova **ogni 5 secondi** – in solo Wi-Fi non appena il segnale Wi-Fi del
-  robot raggiunge il tuo livello Wi-Fi (**-70 dBm** se non l'hai cambiato) – e mostra la lettura del
-  segnale in diretta mentre attende. Continua a provare finché la telecamera è aperta.
-- *(v1.56)* **I livelli di segnale li imposti tu**, per robot, in **Impostazioni → Telecamera**: il
-  segnale Wi-Fi al quale solo Wi-Fi si riconnette, un segnale 4G minimo facoltativo prima di ogni
-  tentativo 4G, la regola con cui Auto lascia il Wi-Fi per il 4G (fotogrammi persi al secondo, o un
-  livello di segnale Wi-Fi, ciascuno con il proprio cursore) e il segnale Wi-Fi al quale Auto torna.
-  Una riga in diretta mostra le letture Wi-Fi e 4G attuali del robot, così scegli il livello con il
-  numero reale davanti. Vedi **[Impostazioni](Settings-Tab-it)**.
+- Un controllo **Collegamento telecamera** (**Auto / Wi-Fi / 4G**) ti permette di forzarlo. Lascialo su **Auto**,
+  oppure scegli **4G** se il tuo robot funziona sempre e solo in rete cellulare. È presente su entrambe le viste
+  della telecamera, a schermo intero e su ogni telecamera della griglia — un'impostazione per robot, salvata sul
+  server, quindi uguale su ogni dispositivo da cui accedi, e torna sempre alla tua ultima scelta. Un robot mai
+  impostato usa Auto.
+- **I livelli di segnale sono vostri** (v2.1.5). Per impostazione predefinita l'immagine si riconnette quando il Wi-Fi del tosaerba segna -70 dBm o meglio, e Auto lascia il Wi-Fi quando l'immagine perde circa metà dei suoi fotogrammi. Se il vostro tosaerba lavora con un segnale più debole in una parte del giardino, aprite **Impostazioni → Fotocamera** e spostate i cursori: il livello di riconnessione Wi-Fi (da -95 a -65 dBm), un segnale 4G minimo opzionale prima di ogni tentativo 4G, la regola con cui Auto lascia il Wi-Fi (fotogrammi persi al secondo, o un livello di segnale Wi-Fi) e il livello a cui Auto torna. Impostati per tosaerba e salvati sul Toolkit, così ogni dispositivo da cui accedete usa gli stessi livelli e un aggiornamento li conserva. Una riga in tempo reale mostra il segnale attuale del tosaerba mentre scegliete.
 
 > ### 📍 Dove installi il Toolkit conta — solo per la telecamera
 > Tutto il resto passa dal cloud, quindi il Toolkit può stare su **qualsiasi computer sempre acceso
@@ -68,7 +69,8 @@ La telecamera trasmette sia quando il robot è sul **Wi-Fi** di casa sia quando 
   robot fuori dalla base.
 - L'avvio in 4G è sorvegliato: se non arriva alcun video, riprova **una volta** in automatico e poi
   ti dice chiaramente che non è riuscito a partire, invece di girare a vuoto per sempre.
-- Un flusso che cade a metà dice **«connessione persa»** invece di sembrare ancora in avvio, e *(v1.55)* si riconnette da solo ogni 5 secondi.
+- Un flusso che cade a metà dice **«connessione persa»** invece di sembrare ancora in fase
+  di avvio.
 
 Altro in **[Risoluzione dei problemi](Troubleshooting-it)**.
 
@@ -111,10 +113,12 @@ Power, Turbo — quindi il Toolkit mostra i nomi invece di valori rpm inventati.
 *misurati* a cui la lama sta davvero girando sono visibili nella diagnostica di
 **[Dati avanzati](Advanced-Data-Tab-it)**.)
 
-**Quello che vedi è quello che le lame stanno facendo.** L'indicatore della velocità delle lame mostra lo stato reale
-del robot, non ciò che è selezionato nel menu a tendina — scegliere Turbo senza premere Applica non
-significa che le lame siano a Turbo. Dove la velocità non può davvero essere conosciuta mentre le lame
-girano manualmente, il Toolkit **le ferma** invece di mostrarti un valore sconosciuto.
+**La velocità delle lame è quattro pulsanti** — Eco, Standard, Power, Turbo. Scegline uno, poi premi **Applica**.
+
+**Quello che vedi è quello che le lame stanno facendo.** Mentre le lame girano, il pulsante acceso è la velocità
+a cui stanno davvero girando, non quella che hai scelto — premere Turbo senza premere Applica non
+sostiene che le lame siano a Turbo. Dove la velocità non si può davvero conoscere mentre le lame girano
+in manuale, il toolkit **le ferma** invece di mostrarti un valore sconosciuto.
 
 ### Comandi sulla telecamera a schermo intero (solo scheda Controllo remoto)
 
@@ -168,7 +172,7 @@ Presenti anche nell'app ufficiale, quindi sono vere impostazioni del robot:
   della luce e gli viene chiesto. **Mentre il robot è in carica sulla base tiene la sua luce spenta**, quindi un
   tocco in quel momento risponde «Le luci restano spente durante la ricarica» invece di inviare il comando; in Attesa, durante
   il taglio e in controllo remoto la luce funziona. Il robot si illumina da solo a ogni rientro alla
-  base; il Toolkit non lo spegne mai — al robot serve per vedere la base. *(v1.60)*
+  base; il Toolkit non lo spegne mai — al robot serve per vedere la base. *(v2.7)*
 
 Lo stesso pulsante si trova accanto allo stato del robot nella **[Panoramica](Overview-Tab-it)**. Per le luci
 a orario, vedi **Di notte guida con le luci** in **[Impostazioni](Settings-Tab-it)** — quella programmazione è

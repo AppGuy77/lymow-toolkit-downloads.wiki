@@ -12,6 +12,14 @@ prihlasovať ani nanovo vytvárať plány.
 
 Čo sa zmenilo v jednotlivých verziách, nájdete v **[Histórii vydaní](Release-History)**.
 
+## Prechod z bety v2
+
+v2.7.0 je posledné zostavenie na beta kanáli, ktorý sa uzavrie dva týždne po jeho vydaní. Inštalácia na Windows, Linux
+alebo macOS, ktorá prijala aktualizáciu v2.7.0, odvtedy sama sleduje oficiálne vydania — netreba nič robiť. Doplnok Home
+Assistant a Docker sa samy prepnúť nemôžu: riadok „Prejsť na oficiálny repozitár“ pod hlavičkou zostáva, kým
+inštalácia nebeží z oficiálneho repozitára alebo image. Oba kroky nájdete na stránke [Beta](Beta-sk).
+Vaše dáta zostávajú v každom prípade zachované.
+
 ## Upozornenie na aktualizáciu
 
 Keď je k dispozícii nová verzia, vedľa **📖** v hlavičke sa objaví blikajúce **⚠️**. Kliknutím

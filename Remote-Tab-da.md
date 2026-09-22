@@ -10,7 +10,13 @@ Se gennem plæneklipperens kamera, og kør den selv.
 
 ## Livekamera og kørsel 🧰
 
-Se det live kamerabillede, og kør med et joystick på skærmen. **Pilene låses først op, når kameraet faktisk er live**, så du altid kan se, hvor du sender den hen. *(v1.55)* **Intet billede, ingen kørsel:** robotten kan kun styres, mens der kommer et live billede – den samme regel, som knivene altid har haft – og det håndhæves på serveren, ikke kun i browseren. Et frosset billede slår joysticket fra inden for få sekunder, stopper knivene og forlader fjernstyringen. Drej din telefon – eller klik på knappen **⛶** på billedet på en computer – for en fuldskærmsvisning med et positions-minikort. På telefoner er det telefonens **ægte fuldskærm** (browserens bjælker forsvinder; iPhone kan bede om ét tryk). Hvis telefonen forlader fuldskærm – tastatur, notifikation, et utilsigtet swipe – bringer en centreret **⛶**-knap på billedet dig direkte tilbage. **✕ Afslut** bliver ude, indtil du drejer igen eller selv trykker på **⛶**.
+Se livekameraet, og kør med et joystick på skærmen. **Pilene låses først op, når kameraet
+faktisk er live**, så du altid kan se, hvor du sender den hen. Drej din telefon — eller klik på
+knappen **⛶** på billedet på en computer — for en visning i fuld skærm med et lille positionskort.
+På telefoner er det telefonens **ægte fulde skærm** (browserens bjælker forsvinder; iPhone
+beder måske om ét tryk). Hvis telefonen forlader fuld skærm — tastatur, notifikation, et
+tilfældigt swipe — bringer en centreret **⛶**-knap på billedet dig direkte tilbage. Trykker du på
+**✕ Afslut**, forbliver den ude, indtil du drejer igen eller selv trykker på **⛶**.
 
 **Kørehastigheden** kan justeres direkte i fanen Fjernstyring.
 
@@ -29,23 +35,18 @@ Kameraet streamer, uanset om plæneklipperen er på dit hjemme-**Wi-Fi** eller u
 - Statussen **fortæller altid, hvilken du er på**, så du ved, hvornår du bruger
   mobildata.
 - **Uden for hjemmet, eller når den direkte forbindelse ikke bliver oprettet, kommer billedet „via Toolkit“**
-  (v1.56.2): Toolkittet henter plæneklipperens kamera over dit hjemmenetværk og sender det videre til dig over
+  (v2.1.8): Toolkittet henter plæneklipperens kamera over dit hjemmenetværk og sender det videre til dig over
   sin egen forbindelse, som du er logget ind på — gennem fjernlinket, Home Assistant og Nabu Casa. Sikre sider
   afkoder det i software, iPhones afspiller det som Apple HLS, og en Windows-pc på en almindelig `http://`-side
   (Home Assistant på LAN'et, `http://<address>:8787`) afspiller det over WebRTC gennem Toolkit-computerens port
   **8788** (UDP + TCP), som Windows-installationsprogrammet åbner. Kan relæet ikke vise et billede, siger
   status præcis hvorfor.
-- En **Kameraforbindelse**-kontrol (**Auto / Wi-Fi / 4G**) lader dig tvinge den. Lad den stå på **Auto**, eller vælg **4G**, hvis din robot kun kører på mobilnet. Den findes i begge kameravisninger og i fuldskærm. *(v1.55)* Dit valg gemmes på serveren, så alle browsere og telefoner åbner i den sidst valgte tilstand.
-- *(v1.55)* **Kameraet genopretter selv forbindelsen** efter et mistet eller frosset billede, i alle
-  forbindelsestilstande: det prøver **hvert 5. sekund** – ved kun Wi-Fi så snart robottens eget
-  Wi-Fi-signal når dit Wi-Fi-niveau (**-70 dBm**, medmindre du ændrede det) – og viser den aktuelle
-  signalmåling, mens det venter. Det bliver ved med at prøve, så længe kameraet er åbent.
-- *(v1.56)* **Signalniveauerne sætter du selv**, pr. plæneklipper, under **Indstillinger → Kamera**:
-  det Wi-Fi-signal, hvor kun Wi-Fi forbinder igen, et valgfrit minimum for 4G-signal før hvert
-  4G-forsøg, reglen Auto bruger til at forlade Wi-Fi til fordel for 4G (tabte billeder i sekundet
-  eller et Wi-Fi-signalniveau, hver med sin egen skyder) og det Wi-Fi-signal, hvor Auto vender
-  tilbage. En live-linje viser plæneklipperens aktuelle Wi-Fi- og 4G-målinger, så du vælger et niveau
-  ud fra det rigtige tal. Se **[Indstillinger](Settings-Tab-da)**.
+- Kontrollen **Kameraforbindelse** (**Auto / Wi-Fi / 4G**) lader dig tvinge det. Lad den stå på **Auto**,
+  eller vælg **4G**, hvis din plæneklipper kun nogensinde kører på mobilnettet. Den findes på begge
+  kameravisninger, i fuld skærm og på hvert kamera i gitteret — én indstilling pr. klipper, gemt på serveren, så
+  den er den samme på alle enheder du logger ind fra, og altid vender tilbage til dit seneste valg. En klipper
+  du aldrig har indstillet bruger Auto.
+- **Signalniveauerne er dine** (v2.1.5). Som standard forbinder billedet igen, når robottens WiFi melder -70 dBm eller bedre, og Auto forlader WiFi, når billedet taber omkring halvdelen af sine billeder. Arbejder din robot med svagere signal i en del af haven, så åbn **Indstillinger → Kamera** og flyt skyderne: WiFi-genforbindelsesniveauet (-95 til -65 dBm), et valgfrit minimum for 4G-signal før hvert 4G-forsøg, reglen Auto bruger til at forlade WiFi (tabte billeder i sekundet eller et WiFi-signalniveau) og niveauet, hvor Auto vender tilbage. Sat pr. robot og gemt på Toolkit, så alle enheder, du logger ind fra, bruger de samme niveauer, og en opdatering beholder dem. En live-linje viser robottens aktuelle signal, mens du vælger.
 
 > ### 📍 Hvor du installerer Toolkittet, har betydning — kun for kameraet
 > Alt andet går gennem skyen, så Toolkittet kan ligge på **enhver computer, der altid er tændt
@@ -68,7 +69,8 @@ Kameraet streamer, uanset om plæneklipperen er på dit hjemme-**Wi-Fi** eller u
   plæneklipperen ude af ladestationen.
 - Opstart over 4G overvåges: kommer der ingen video, prøver det **én gang** til automatisk og
   siger derefter ligeud, at det ikke kunne starte, i stedet for at snurre for evigt.
-- Et feed, der falder ud midt i streamen, siger **»forbindelse mistet«** i stedet for at se ud, som om det stadig starter, og *(v1.55)* genopretter selv forbindelsen hvert 5. sekund.
+- En stream, der falder ud undervejs, siger **„forbindelsen blev afbrudt“** i stedet for at se ud, som om den stadig
+  er ved at starte.
 
 Mere under **[Fejlfinding](Troubleshooting-da)**.
 
@@ -111,8 +113,10 @@ Power, Turbo — så Toolkittet viser navne i stedet for opdigtede rpm-værdier.
 omdrejningstal, kniven faktisk drejer med, kan ses under diagnostik i
 **[Avancerede data](Advanced-Data-Tab-da)**.)
 
-**Det, du ser, er det, knivene gør.** Visningen af knivhastighed viser plæneklipperens faktiske
-tilstand, ikke det, der tilfældigvis er valgt i rullelisten — vælger du Turbo uden at trykke på Anvend, påstår
+**Knivhastighed er fire knapper** — Eco, Standard, Power, Turbo. Vælg én, og tryk derefter på **Anvend**.
+
+**Det, du ser, er det, knivene gør.** Mens knivene kører, er den lysende knap den hastighed,
+de faktisk kører med, ikke den, du valgte — trykker du på Turbo uden at trykke på Anvend, påstår
 den ikke, at knivene kører Turbo. Hvor hastigheden virkelig ikke kan kendes, mens knivene kører
 manuelt, **stopper Toolkittet dem** i stedet for at vise dig noget ukendt.
 
@@ -174,7 +178,7 @@ Findes også i den officielle app, så det er rigtige plæneklipperindstillinger
   og bliver spurgt. **Mens plæneklipperen oplader i ladestationen, holder den selv sit lys slukket**, så et
   tryk svarer da „Lyset forbliver slukket under opladning“ i stedet for at sende kommandoen; ved Venter, under
   klipning og i fjernstyring virker lyset. Plæneklipperen tænder selv lyset på hver tur tilbage til
-  ladestationen; det slukker Toolkittet aldrig — plæneklipperen skal bruge det for at se ladestationen. *(v1.60)*
+  ladestationen; det slukker Toolkittet aldrig — plæneklipperen skal bruge det for at se ladestationen. *(v2.7)*
 
 Den samme knap sidder ved siden af plæneklipperens status på **[Oversigt](Overview-Tab-da)**. For lys
 på en timer, se **Kør om natten med lys** under **[Indstillinger](Settings-Tab-da)** — den tidsplan

@@ -1,0 +1,67 @@
+🌐 [🇬🇧 English](Push-Notifications) · **🇳🇱 Nederlands** · [🇩🇪 Deutsch](Push-Notifications-de) · [🇫🇷 Français](Push-Notifications-fr) · [🇪🇸 Español](Push-Notifications-es) · [🇩🇰 Dansk](Push-Notifications-da) · [🇫🇮 Suomi](Push-Notifications-fi) · [🇸🇪 Svenska](Push-Notifications-sv) · [🇨🇿 Čeština](Push-Notifications-cs) · [🇸🇰 Slovenčina](Push-Notifications-sk) · [🇭🇺 Magyar](Push-Notifications-hu) · [🇪🇪 Eesti](Push-Notifications-et) · [🇱🇻 Latviešu](Push-Notifications-lv) · [🇱🇹 Lietuvių](Push-Notifications-lt) · [🇮🇹 Italiano](Push-Notifications-it) · [🇵🇹 Português](Push-Notifications-pt)
+
+# Pushmeldingen 🔔
+
+Meldingen op het vergrendelscherm van je telefoon — **Klus gestart**, **Voortuin klaar**, **In het laadstation, laadt op**,
+**Fout: …** — met **geen app om te installeren en geen Home Assistant**. Ze lopen via de eigen browser van je
+telefoon, en dat is gratis. *(v2.7.0)*
+
+De Toolkit stuurt elk bericht naar de pushdienst die in je telefoon is ingebouwd (beheerd door Google voor Android,
+Apple voor iPhone, Mozilla voor Firefox), versleuteld zodat alleen jouw telefoon het kan lezen. Er is geen
+account bij wie dan ook en geen dienst van derden van ons ertussen.
+
+## Aanzetten — vanaf de telefoon
+
+Open **Instellingen → Telefoontoegang & meldingen** *op de telefoon* en scrol naar **Pushmeldingen**. De pagina controleert vier dingen en toont per punt een ✅ of
+een ❌ met wat je moet doen:
+
+1. **Een beveiligd adres (https).** Browsers staan push alleen toe op een https-pagina, dus open de Toolkit via
+   zijn **link voor onderweg** (het adres `mower-xxxx.lymowtk.cc` — zie **[Toegang op afstand en je telefoon](Remote-Access-and-Phone-nl)**),
+   niet via het thuisadres `http://192.168…`. Een VPN verandert daar niets aan: je komt nog steeds op http uit.
+2. **Op het beginscherm gezet.** Telefoons moeten de Toolkit vanaf zijn pictogram openen.
+   - **Android:** tik op **Op deze telefoon installeren** — één tik, en de telefoon vraagt om te installeren.
+   - **iPhone:** Apple heeft geen installeerknop. Tik op **Laat zien hoe ik het pictogram toevoeg** voor de twee tikken
+     (Delen ⬆️ → **Zet op beginscherm**), en open de Toolkit daarna vanaf het nieuwe pictogram. De schakelaar
+     komt vanzelf vrij.
+3. **Een browser die push ondersteunt.** Een iPhone heeft iOS 16.4 of nieuwer nodig.
+4. **Niet binnen Home Assistant.** Open vanuit de add-on in plaats daarvan de link voor onderweg.
+
+De pagina toont alleen wat past bij het apparaat waarop je zit: een telefoon ziet zijn eigen aanzetkaart en de
+lijst met telefoons; een computer ziet de **QR om een telefoon in te stellen**, het adres, de desktopschakelaar en —
+alleen zolang desktopbrowsers zijn toegestaan — zijn eigen kaart **Deze computer**.
+
+Staan alle vier op ✅, tik dan op **Aanzetten voor deze telefoon**. De telefoon vraagt één keer of de Toolkit
+meldingen mag tonen; antwoord Toestaan. Die telefoon staat nu onder **Telefoons die meldingen krijgen**, en
+het kanaal gaat aan.
+
+## Wat je krijgt, en waar je het kiest
+
+**Dezelfde 31 korte berichten** als het Home Assistant-kanaal, uit dezelfde lijst: **Welke
+meldingen → Kiezen…** opent elk bericht met een eigen aan/uit-schakelaar en een **Test**-knop. **Test
+sturen** op de pagina stuurt één test naar elke telefoon in de lijst en meldt wat elke telefoon antwoordde.
+
+## De regels
+
+- **Eén kanaal tegelijk.** Dit aanzetten zet de **Home Assistant-telefoonmeldingen** uit,
+  en die aanzetten zet dit uit. De pagina zegt welke actief is.
+- **Elke telefoon in de lijst krijgt elk bericht** tot je bij die telefoon op **Verwijderen** drukt. Twee of drie
+  telefoons in een huishouden is de bedoeling.
+- **Een telefoon die zijn browsergegevens wist of het pictogram verwijdert** valt vanzelf uit de lijst de
+  eerste keer dat een bericht hem niet kan bereiken, en de lijst zegt waarom. Zet het opnieuw aan vanaf die telefoon.
+- **Desktopbrowsers toestaan** laat ook Chrome, Edge of Firefox op een pc ze ontvangen, zonder
+  installatiestap. Standaard uit; pc's die al in de lijst staan worden overgeslagen zolang het uit staat.
+- **Adres voor telefoons.** De link voor onderweg, of **Mijn eigen https-adres** als je zelf https vóór de
+  Toolkit draait (een reverse proxy met een echt certificaat). Een gewoon http-adres wordt geweigerd —
+  de telefoon zou het ook weigeren.
+
+## Problemen oplossen
+
+- **De knop blijft grijs.** Lees de ❌-regel erboven: die noemt het ene ding dat je moet oplossen.
+- **„Meldingen zijn voor deze site geblokkeerd”.** Je hebt één keer Niet toestaan geantwoord. Sta ze toe in de
+  browserinstellingen van de telefoon voor het adres van de Toolkit, en kom dan terug.
+- **Een telefoon krijgt geen berichten meer.** Kijk naar zijn rij: een bericht dat niet bezorgd kon worden toont
+  daar de reden. Is de rij weg, dan heeft de telefoon zijn abonnement laten vallen — zet het opnieuw aan vanaf
+  die telefoon.
+- **iPhone toont niets.** Controleer of je de Toolkit vanaf het pictogram op het beginscherm hebt geopend, en of
+  het pictogram is toegevoegd vanaf de https-link voor onderweg (een pictogram dat vanaf het http-thuisadres is toegevoegd kan geen
+  push ontvangen).

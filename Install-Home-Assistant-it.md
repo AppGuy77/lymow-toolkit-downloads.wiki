@@ -14,6 +14,11 @@ La dashboard completa del Toolkit, in esecuzione come app di Home Assistant. È 
 > nomi, con i vecchi tra parentesi. Se il tuo Home Assistant è più vecchio della 2026.2, cerca
 > **Componenti aggiuntivi** e **Negozio dei componenti aggiuntivi** dove qui sotto leggi **App** e **App Store**.
 
+
+> **Vieni dal componente aggiuntivo Beta v2?** Il repository beta sta chiudendo. Aggiungi il repository ufficiale qui sotto, installa
+> **Lymow Toolkit** da lì, poi arresta e disinstalla il componente aggiuntivo beta. È un componente aggiuntivo separato con i propri dati, quindi
+> accedi una volta dentro quello ufficiale — esegui solo uno dei due alla volta (entrambi usano la rete host sulla porta 8787).
+
 ## 1. Aggiungi il repository
 
 1. In Home Assistant vai su **Impostazioni → App**, poi seleziona **Installa app**. *(Prima della 2026.2: **Impostazioni → Componenti aggiuntivi → Negozio dei componenti aggiuntivi**.)*
@@ -30,7 +35,7 @@ La dashboard completa del Toolkit, in esecuzione come app di Home Assistant. È 
 
 Trova **Lymow Toolkit** nell'elenco dello store — aggiorna la pagina se non compare subito — e fai clic su **Installa**.
 
-L'app viene **scaricata già pronta per la tua macchina** (dalla v1.56.2 non viene più compilata sul dispositivo),
+L'app viene **scaricata già pronta per la tua macchina** (dalla v2.1.7 non viene più compilata sul dispositivo),
 quindi la prima installazione richiede uno o due minuti con una buona connessione. Home Assistant rimuove
 l'immagine della versione precedente a ogni aggiornamento. Architetture supportate: `amd64`, `aarch64`, `armv7`.
 
@@ -38,7 +43,7 @@ l'immagine della versione precedente a ogni aggiornamento. Architetture supporta
 
 Fai clic su **Avvia**, poi su **Apri interfaccia web**, e accedi con il tuo account Lymow.
 
-**«Accedi con Google»** e **«Accedi con Apple»** funzionano qui senza configurazioni extra — aprono un browser sulla macchina direttamente dentro la dashboard (l'app include Chromium proprio per questo), lì accedi a Google o ad Apple e si completa da solo. Niente copia/incolla. Per Apple usa email e password del tuo account Apple più il codice a 6 cifre. Poi vedi **[Primo avvio e accesso](First-Run-and-Sign-In-it)**.
+**«Accedi con Google»** e **«Accedi con Apple»** funzionano qui senza configurazioni extra — aprono un browser sulla macchina direttamente dentro la dashboard (l'app include Chromium proprio per questo), lì accedi a Google o ad Apple e si completa da solo. Niente copia/incolla. Per Apple usa l'email e la password del tuo account Apple più il codice a 6 cifre. Poi vedi **[Primo avvio e accesso](First-Run-and-Sign-In-it)**.
 
 > **Su un sistema Home Assistant poco potente** (un Raspberry Pi datato, una piccola VM), l'accesso con Google o Apple
 > può essere **lento o difficoltoso** — esegue un vero browser sulla macchina, e poca memoria o un disco lento
@@ -98,9 +103,8 @@ Pagina dell'app → **Disinstalla**. Rimuove l'app e i suoi dati. Per smettere a
 - **Cerca aggiornamenti non mostra nulla e le pagine Archiviazione o Registri di Home Assistant non si aprono**
   → il disco di Home Assistant è probabilmente pieno: sotto i 2 GB liberi Home Assistant rifiuta gli aggiornamenti
   dei componenti aggiuntivi. Apri il Toolkit e guarda **Dati avanzati → Computer del Toolkit**, che mostra lo spazio
-  libero su quel disco. Le versioni precedenti alla v1.56.2 lasciavano un'immagine per ogni aggiornamento; recuperale
-  una volta così: installa il componente aggiuntivo **Advanced SSH & Web Terminal**, disattiva il suo Protection mode,
-  aprilo ed esegui `docker image prune -a -f` (oppure, su un monitor collegato alla macchina, prima `login`) e riavvia Home Assistant.
+  libero su quel disco. Le versioni precedenti alla v2.1.7 lasciavano un'immagine per ogni aggiornamento; recuperale
+  una volta dalla console di Home Assistant (`login`, poi `docker image prune -a -f`) e riavvia Home Assistant.
 - **L'interfaccia web non si apre** → assicurati che l'app sia **Avviata**, poi controlla la sua scheda **Log**.
 
 Altro in **[Risoluzione dei problemi](Troubleshooting-it)**.

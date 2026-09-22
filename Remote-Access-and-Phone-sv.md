@@ -93,6 +93,27 @@ internet och en maskin med knivar.
 Det finns inget delat konto och ingen tredjepartstjänst som håller dina Lymow-uppgifter — 
 länken tunnlar bara till *ditt* verktyg — men exponeringen är verklig, så låt lösenordet räknas.
 
+### Vad din brandvägg kommer att se
+
+Bortaåtkomst är **en enda utgående SSH-anslutning** från datorn som kör Toolkit till
+**`relay.lymowtk.cc`, port 2222** — en omvänd tunnel som hålls öppen medan brytaren är på. Inget
+lyssnar efter inkommande anslutningar på din sida, och ingen port öppnas i din router. Säkerhetsprodukter
+som Firewalla kan lista den som en ihållande SSH-klientanslutning; det är Toolkit.
+Namnet en brandvägg skriver ut bredvid den är reläserverns egen adress.
+
+Toolkit **verifierar reläets identitet** vid varje anslutning. Det låser fast reläets SSH-värdnyckel —
+publicerad av Toolkits broker och även medskickad inuti Toolkit — och vägrar ansluta om
+nyckeln någonsin skiljer sig, så inget kan ställa sig mellan ditt Toolkit och reläet. Reläets fingeravtryck,
+om du vill kontrollera det själv:
+
+```
+SHA256:PSTo1ssm3beH/0Q4asoFhqU9pafA2Na16D3YlzUsDTg  (ED25519)
+ssh-keyscan -p 2222 -t ed25519 relay.lymowtk.cc | ssh-keygen -lf -
+```
+
+En avvikelse visas som ❌ **Reläets identitet stämmer inte — anslutning nekad** bredvid brytaren Bortaåtkomst.
+Toolkit kontrollerar den publicerade nyckeln på nytt varje minut och återansluter av sig självt så snart de stämmer igen.
+
 ### Stänga av den
 
 Stäng av fjärrlänken i **[Inställningar](Settings-Tab-sv)**. På Linux och macOS kan du också hoppa över

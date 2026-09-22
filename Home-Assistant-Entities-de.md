@@ -14,141 +14,114 @@ Sie arbeiten zusammen, und du kannst jedes von beiden auch allein betreiben. Auf
 
 ---
 
+> **Kein Home Assistant?** Dieselben Benachrichtigungen erreichen dein Handy ohne App und ohne Home Assistant:
+> **[Push-Benachrichtigungen](Push-Notifications-de)**. Nur ein Kanal gleichzeitig — einen einzuschalten schaltet den anderen aus.
+
 ## Was du bekommst
 
 Ein Gerät mit rund **70 Entitäten**: Akku, Status und Fehler, RTK-Fix, Präzision, Satelliten und
 Korrekturalter, WiFi oder 4G mit Signalstärke, Schnitthöhe, Messer- und Fahrgeschwindigkeit, Fläche, Zeit und
 Fortschritt der Sitzung, Gesamtwerte, Kartenbestand, Firmware- und Seriennummern.
 
-**RTK fix** ist das Urteil des Toolkits, nicht das rohe Flag: das Positionierungs-Flag des Mähers, angehoben durch die aktuelle eigene Messung des RTK-Empfängers, wenn dieser Fixed oder Float meldet — derselbe Wert, den die Präzisionsüberwachung beurteilt (v1.56.3). Das rohe Flag gibt es weiterhin als **Position quality**.
+**RTK fix** ist das Urteil des Toolkits, nicht das rohe Flag: das Positionierungs-Flag des Mähers, angehoben durch die aktuelle eigene Messung des RTK-Empfängers, wenn dieser Fixed oder Float meldet — derselbe Wert, den die Präzisionsüberwachung beurteilt (v2.2.2). Das rohe Flag gibt es weiterhin als **Position quality**.
 
 Die zwei nützlichsten sind **Current zone** (aktuelle Zone) und **Current channel** (aktueller Verbindungsweg). Der Mäher meldet keines von beiden —
 das Toolkit ermittelt sie aus seiner Position gegen deine Karte. Wo sich Zonen überlappen, ist Current zone die Zone, die gerade gemäht wird — die Zone, die der laufende Mähvorgang ausgewählt und noch nicht beendet hat — nicht irgendein Polygon, in dem der Mäher zufällig steht. Wenn **In dock channel** einschaltet, ist das ein
 sauberer Auslöser für das Garagentor, weit besser als eine Vermutung allein aus dem Status.
 
-Wenn du **Steuerung** einschaltest (standardmäßig aus), kommen hinzu: Ladestation, Andocken & abbrechen, Aufgabe
-abbrechen, Fehler löschen, Selbsttest, ein WiFi/4G-Schalter, ein Licht-Schalter, eine Schnitthöhen-Steuerung und
-Fahrtasten. **Ein Zurücksetzen auf Werkseinstellungen wird nie freigegeben.**
+Wenn du **Steuerung** einschaltest, kommen die Mäher-Entität (Starten, Pausieren, Andocken), Ladestation, Andocken & abbrechen, Aufgabe abbrechen, Fehler löschen, Selbsttest, ein WiFi/4G-Schalter und ein Licht-Schalter hinzu, damit deine Automatisierungen und die Benachrichtigungstasten auf den Mäher wirken können. Das Fahren per Fernsteuerung ist keine Home-Assistant-Entität: Es ist die eigene Fernsteuerungsansicht des Toolkits auf dem Dashboard. **Ein Zurücksetzen auf Werkseinstellungen wird nie freigegeben.**
 
 > Ab v1.50.2 gibt es keine separate Kamera-Entität und keinen Kamera-Schalter mehr — die Live-Kamera lebt in der
 > Fernsteuerungskarte des Dashboards (der eigene Fernsteuerungs-Tab des Toolkits, unten eingebettet). Wenn du die alte
 > Kamera-Entität hattest, entfernt das Update sie für dich.
 
+---
+
+## Einschalten
+
+**Einstellungen → Home Assistant** hat zwei Container, jeder mit eigenem Schalter. **Handy-Benachrichtigungen** steht oben und
+braucht sonst nichts. **Home Assistant & Automationen** steht darunter: ein Schalter, **Home Assistant & Automationen aktivieren**.
+
+Home Assistant spricht mit Geräten wie diesem über MQTT, es braucht also einen Broker: das Add-on **Mosquitto broker**.
+
+- **Auf dem Home-Assistant-Add-on:** Ist Mosquitto noch nicht installiert, sitzt über dem Schalter eine Schaltfläche **Mosquitto installieren**,
+  die die Seite des Add-ons in einem neuen Fenster öffnet; der Schalter bleibt ausgegraut, bis Mosquitto läuft, und wird dann
+  ohne Neuladen von selbst aktiv. Sobald er an ist, holt sich das Add-on den Broker-Login vom Supervisor von Home Assistant und
+  fügt die MQTT-Integration, den Bereich „Rasen“ und das Dashboard von selbst hinzu. Keine Adresse, kein Passwort, kein Zugriffstoken.
+- **Unter Windows, Docker, Linux oder macOS:** Öffne **Home-Assistant-Adresse & Zugriffstoken** über dem Schalter und trage
+  beides zuerst ein (das Token kommt aus deinem Home-Assistant-Profil → Sicherheit → Langlebige Zugangstoken). Der Schalter
+  richtet dann alles ein und installiert und startet Mosquitto über dieses Token, wenn dein Home Assistant Add-ons hat.
+
+**Bevor er einschaltet**, sucht das Toolkit nach allem, was kollidieren könnte, und bittet dich um Bestätigung: die Lymow-HA-
+Integration (sie und das Toolkit teilen sich die eine Lymow-Cloud-Verbindung und werfen sich gegenseitig raus), Automatisierungen, die
+bereits auf Lymow verweisen, eine MQTT-Integration, die auf einen anderen Broker zeigt — und eine frühere Toolkit-Installation, deren Mäher-
+Geräte, Dashboards und Bereich „Rasen“ an Ort und Stelle weiterverwendet und deren alte Broker-Logins entfernt werden.
+
+**Es repariert sich selbst.** Bei jedem Start, sobald ein Mäher live ist, prüft das Toolkit, ob Home Assistant antwortet, ob der
+Broker den gespeicherten Login annimmt und ob die Entitäten des Mähers vorhanden sind, und führt die Einrichtung von selbst erneut aus, wenn
+irgendetwas nicht stimmt. Das Einzige, was es nicht heilen kann, ist ein Token, das Home Assistant ablehnt: Das Panel sagt es und bittet um ein
+neues. Du musst nie Daten löschen und von vorn anfangen.
+
+## Das Dashboard, das es baut
+
+Ein Dashboard pro Mäher, benannt nach dem Mäher: eine Überblickszeile mit Akku, Status und Fehlern und darunter die
+eigene **Fernsteuerungsansicht** des Toolkits — die Live-Kamera und der Joystick — eingebettet aus dem Toolkit. Sonst nichts: Das Fahren
+per Fernsteuerung läuft nicht über Home-Assistant-Entitäten, und es gibt keine Fahrtasten, keine Karte „Wo er ist“ und keine
+Karte „Steuerung“. Jede Entität steht weiterhin auf der Geräteseite des Mähers und in der Übersicht für deine Automatisierungen.
+
+Unter Windows, Docker, Linux und macOS steht das Dashboard mit dem Roboter-Symbol in der Seitenleiste von Home Assistant. Auf dem Add-on
+ist der Seitenleisten-Eintrag das Toolkit selbst, das Dashboard erreichst du also über die Übersicht oder über seine Adresse.
+
 ## Handy-Benachrichtigungen
 
-Ist **An Home Assistant veröffentlichen** an, schickt das Toolkit jede Bewegung des Mähers als Push an die Home Assistant App auf deinem Handy: Mähen gestartet, eine vom Mähvorgang ausgewählte Zone erreicht und mit dem Mähen begonnen (Zonen, die er unterwegs nur durchfährt, werden nicht gemeldet), Zone fertig, Fortschrittsmarken, Mähen beendet mit den Gesamtwerten, fährt zur Ladestation zurück, zurück an der Ladestation, vollständig geladen, pausiert, Fehler mit dem Namen der Störung, festgefahren, angehoben, offline — plus das, was das Toolkit selbst getan hat (geplanter Start, automatisches Fortsetzen, eine RTK- oder Funkverbindungs-Pause, Andocken bei niedrigem Akku, ein Sicherheitsstopp). Jede Nachricht nennt den Mäher, eine Flotte liest sich also als „Johnny 5: zurück an der Ladestation, lädt (62%)“.
+**Einstellungen → Home Assistant → Handy-Benachrichtigungen** — ein eigener Container mit eigenem Schalter (v1.60.2). Er braucht
+**weder** An Home Assistant veröffentlichen noch einen Broker oder irgendeine Einrichtung: Die Pushes laufen über Home Assistant selbst an
+jedes Handy, auf dem die Home Assistant Companion-App ist. Auf dem Add-on ist überhaupt nichts einzurichten; unter Windows,
+Docker oder Linux nutzt er die Home-Assistant-Adresse und das Zugriffstoken aus dem Container Entitäten & Dashboard darunter.
 
-Sie laufen über Home Assistant selbst an jedes Handy mit der Home Assistant Companion-App (im Add-on ist kein
-Zugangstoken nötig). Unter **Einstellungen → Home Assistant → Handy-Benachrichtigungen** wählst du die Handys,
-schaltest die vier Ereignisgruppen ein oder aus, setzt die Fortschrittsmarken und den Wert für „vollständig geladen“
-und drückst **Test-Benachrichtigung senden**, um genau zu sehen, was Home Assistant geantwortet hat.
+Die Nachrichten sind absichtlich kurz — das Handy zeigt den Namen des Mähers als Titel, der Text sagt, was er gerade tut:
 
-**Jede Benachrichtigung hat ihren eigenen Schalter** (v1.56.2). **Benachrichtigungen wählen…** öffnet die vollständige
-Liste der 66 Nachrichten, die das Toolkit senden kann — eine Zeile pro Nachricht, nicht nur die vier Gruppen — jeweils
-mit einem Ein/Aus-Schalter, dem genauen Text, den das Handy zeigen wird, und einer Schaltfläche **Test**, die genau
-diese eine Nachricht sofort an deine Handys sendet. „Alle ein“ / „Alle aus“ pro Gruppe, „Standard (alle ein)“ und ein
-Suchfeld; die Zahl neben der Schaltfläche zeigt, wie viele eingeschaltet sind. Es ist eine Liste für das ganze Konto,
-im Toolkit gespeichert, sodass jeder Browser dasselbe sieht. Eine Nachricht wird nur gesendet, wenn
-„Push-Benachrichtigungen“ eingeschaltet sind, ihre Gruppe eingeschaltet ist und ihr eigener Schalter eingeschaltet
-ist; die Ereignis-Entität löst weiterhin bei jedem Ereignis aus. Die Nachrichten, ihre Aktionstasten und die
-Beispieltexte kommen in der Sprache an, die in den Einstellungen gesetzt ist. Die Tasten **Pausieren, Fortsetzen,
-Ladestation, Aufgabe abbrechen und Fehler löschen** sitzen auf der Benachrichtigung und nutzen denselben Befehlsweg
-wie die Tasten des Dashboards, brauchen also **Home Assistant darf den Mäher steuern**. Jedes Ereignis löst außerdem
-pro Mäher eine Home-Assistant-**Ereignis-Entität** aus, für deine eigenen Automatisierungen und Lautsprecher-Ansagen.
+| Mähen | Docken & Laden | Probleme | Toolkit-Aktionen |
+|---|---|---|---|
+| Auftrag gestartet (mit dem Namen des Zeitplans) | Docken (41 %) | Fehler: Messermotor blockiert | Zeitplan Wochentage fehlgeschlagen: … |
+| Auftrag wird fortgesetzt: Hinterer Rasen | Docken zum Nachladen (18 %) | NOT-AUS | Toolkit auf 1.60.2 aktualisiert |
+| Hinterer Rasen fertig | Angedockt, lädt (41 %) | Fehler gelöscht | Toolkit-Update fehlgeschlagen |
+| Auftrag abgeschlossen: 3 Zonen, 412 m², 58 min (41 %) | Vollständig geladen | Festgefahren in Hinterer Rasen | Braucht dich: Auto-Wiederaufnahme hat aufgegeben |
+| Pausiert in Hinterer Rasen / Pausiert: RTK schwach | Im Garten stehengeblieben | Angehoben | PAUSE NICHT BESTÄTIGT, immer noch Mäht |
+| | Regen, Docken | Offline / Wieder online | Schutz RTK-Präzision fehlgeschlagen |
+| | | Geofence-Sperre | Docken, Akku 15 % |
+| | | Ladefehler | Sicherheitsstopp: … |
+| | | Mähermeldung Nr. 14 | Durchgang 1 von 2 fertig / Mehrfach-Durchgang gestoppt: … |
+| | | | Erneut bei Lymow anmelden |
 
-Auch die eigenen Meldungen des Mähers werden gesendet — Regen erkannt, Ladeproblem, Geofence-Sperre, neue Firmware, sein eigener geplanter Start, wegen eines Fehlers angedockt — jede mit einer eigenen Zeile in der Liste, in der Gruppe, zu der sie gehört.
+Ursache und Wirkung sind ein Push: Pausiert das Toolkit den Mäher wegen der RTK-Präzision oder einer verlorenen Basisverbindung, trägt die
+Zeile Pausiert den Grund, und das eigene Pausiert des Mähers einen Moment später wird nicht wiederholt; ein Fortsetzen, das das Toolkit veranlasst hat, fährt
+in der Zeile Auftrag wird fortgesetzt mit („Auftrag wird fortgesetzt: Hinterer Rasen, RTK zurück“). **Auftrag wird fortgesetzt** nennt die erste Zone des Auftrags, die der
+Mäher noch nicht beendet hat — wohin er unterwegs ist, auch wenn er von der Ladestation aus losfährt. Eine Nachladepause mitten im Auftrag sind zwei
+Pushes, „Docken zum Nachladen“ und „Auftrag wird fortgesetzt“; Angedockt und Vollständig geladen werden dafür nicht wiederholt. Ist jede Zone des
+Auftrags fertig, ist die Rückfahrt „Auftrag abgeschlossen“ mit den Gesamtwerten. „Fehler“ wartet zehn Sekunden auf den Namen der Störung.
+
+**Jede Benachrichtigung hat ihren eigenen Schalter.** **Benachrichtigungen wählen…** öffnet die vollständige Liste der 31 Nachrichten — eine Zeile
+pro Nachricht, jeweils mit einem Ein/Aus-Schalter, dem genauen Text, den das Handy zeigen wird, und einer Schaltfläche **Test**, die genau diese eine
+Nachricht sofort an deine Handys sendet. Alle ein / Alle aus pro Gruppe, Standardwerte und ein Suchfeld; die Zahl neben der Schaltfläche zeigt,
+wie viele eingeschaltet sind. Es ist eine Liste für das ganze Konto, im Toolkit gespeichert, sodass jeder Browser dasselbe sieht. Eine Nachricht
+wird nur gesendet, wenn Push-Benachrichtigungen eingeschaltet sind, ihre Gruppe eingeschaltet ist und ihr eigener Schalter eingeschaltet ist; die Ereignis-Entität löst weiterhin
+bei jedem Ereignis aus. Die Nachrichten und ihre Tasten kommen in der Sprache an, die in den Einstellungen gesetzt ist. Die Tasten **Pausieren, Fortsetzen, Ladestation, Aufgabe
+abbrechen und Fehler löschen** sitzen auf der Benachrichtigung und nutzen denselben Befehlsweg wie die Tasten des Dashboards, brauchen also
+**Home Assistant darf den Mäher steuern**. Jedes Ereignis löst außerdem pro Mäher eine Home-Assistant-**Ereignis-Entität** aus,
+für deine eigenen Automatisierungen und Lautsprecher-Ansagen.
 
 Benachrichtigungen hängen nicht vom Ereignisprotokoll ab: Sie werden auch gesendet, wenn „Ereignisse protokollieren“ aus ist.
 
 ---
 
-## Du brauchst einen MQTT-Broker
+## Ausschalten
 
-Home Assistant spricht mit Geräten wie diesem über MQTT, also brauchst du einen Broker. Die übliche Wahl ist die
-App **Mosquitto broker**, installiert aus dem Home-Assistant-Store wie jede andere App auch.
-Notiere dir den Benutzernamen und das Passwort, die du ihr gibst.
-
----
-
-## Einrichtung
-
-**Einstellungen → Home Assistant** im Toolkit.
-
-1. Schalte **An Home Assistant veröffentlichen** ein.
-2. Trage Adresse, Port, Benutzernamen und Passwort deines Brokers ein.
-3. Optional den Haken bei **Home Assistant darf den Mäher steuern** setzen. Lass ihn weg, wenn du nur Messwerte
-   willst — ist er aus, werden die Schaltflächen und Schalter gar nicht erst veröffentlicht.
-4. Drücke **Speichern**.
-
-Das allein bringt dir das Gerät und seine Entitäten: Home Assistant entdeckt sie von selbst, und
-es ist kein YAML zu schreiben.
-
-### Lass das Toolkit den Rest erledigen
-
-Oben im selben Bereich steht **Home Assistant einrichten**. Füge ein Zugriffstoken ein, drücke die Schaltfläche,
-und es wird:
-
-- **den Mosquitto-Broker installieren und starten** und seinen Login anlegen — den Schritt „Du brauchst
-  einen MQTT-Broker“ oben brauchst du dann gar nicht
-- die **MQTT-Integration** zu Home Assistant hinzufügen
-- den Mäher unter einem Bereich **Lawn** einordnen
-- dem Mäher ein **Dashboard** bauen
-
-Es **prüft zuerst, was du schon hast**, listet es auf und erledigt dann nur, was fehlt — ein erneutes Drücken auf
-einer funktionierenden Installation dauert also Sekunden. Jeder Schritt zeigt die **verbleibende Zeit**, und die
-Arbeit läuft auf dem Toolkit selbst: Du kannst die Seite verlassen, den Tab wechseln oder neu laden, und es macht
-weiter. Auf einem Raspberry Pi dauert der erste Durchlauf ein paar Minuten, fast alles davon die Installation des
-Brokers.
-
-**Ein Token bekommen:** Klicke in Home Assistant unten in der Seitenleiste auf deinen Benutzernamen, öffne den
-Tab **Sicherheit**, scrolle zu **Langlebige Zugangstoken** und klicke auf **Token erstellen**. Kopiere es
-und füge es im Toolkit ein. Es wird nur auf deinem Rechner gespeichert.
-
-**Die Adresse** kann leer bleiben — dann wird `homeassistant.local` auf Port `8123` verwendet. Tippe stattdessen
-eine IP-Adresse ein, wenn dieser Name in deinem Netzwerk nicht aufgelöst wird. Ob HTTPS verwendet wird, musst du
-nicht herausfinden — das Toolkit probiert beides und behält, was antwortet.
-
-Drücke die Schaltfläche, so oft du willst. Sie **aktualisiert**, was schon da ist, statt Kopien anzulegen, und
-kann daher nach einem Upgrade gefahrlos erneut ausgeführt werden — und wenn du mehrere Mäher hast, bekommt jeder
-sein eigenes Dashboard, benannt nach dem Mäher.
-
----
-
-## Das Dashboard, das es baut
-
-Sensoren, Steuerung und — ganz oben — der **Fernsteuerungs-Tab des Toolkits selbst**: die Live-Kamera mit dem
-Joystick darüber, die Telemetrie, die beim Fahren zählt, das Licht und dieselbe Schnitthöhen- und Messersteuerung
-wie im Toolkit. Ladestation und Abbrechen funktionieren während der Fahrt, und **Stopp** verlässt die
-Fernsteuerung, statt den Mäher darin zu lassen.
-
-> ### ⚠️ Messer und die Kamera
-> Wie im Toolkit ist das Fahren per Fernsteuerung nur freigegeben, solange das Live-Kamerabild ankommt,
-> und die Messer stoppen von selbst, wenn es abbricht. Siehe
-> **[Sicherheit und Haftungsausschluss](Safety-and-Disclaimer-de)**.
-
-### Wenn du Home Assistant über HTTPS erreichst
-
-Ein Browser zeigt keine `http`-Seite innerhalb einer `https`-Seite an — daran führt kein Weg vorbei, und keine
-Einstellung ändert das. Wenn dein Home Assistant also über `https` veröffentlicht ist (ein DDNS-Name, ein
-Reverse-Proxy, Nabu Casa), verwendet die Fernsteuerungskarte deinen **Link für unterwegs**, der `https` ist.
-Das Toolkit findet das selbst heraus, indem es Home Assistant fragt, wie es erreicht wird.
-
-Ist **Fernzugriff** ausgeschaltet, gibt es keine `https`-Adresse, die sich verwenden ließe, also wird die Karte
-weggelassen, und der Einrichtungsbericht sagt dir, warum. Alles andere — Sensoren, Schaltflächen, Schnitthöhe —
-funktioniert weiter. Schalte den Fernzugriff wieder ein, und die Karte kommt von selbst zurück.
-
----
-
-## Von vorn anfangen — Daten löschen
-
-Neben „Einrichten“ steht **Daten löschen**. Es entfernt alles, was das Toolkit in Home Assistant eingerichtet hat —
-die MQTT-Integration, das Dashboard dieses Mähers (und seine alte Kamera-Entität, falls du sie noch hast), den Bereich Lawn, den angelegten Login und das
-Mosquitto-Add-on — und löscht dann die auf deinem Rechner gespeicherten Broker-Einstellungen, die Adresse und das
-Token. Es fragt vorher nach und listet genau auf, was es entfernen wird.
-
-Dein Mäher, seine Karten und seine Historie werden nie angerührt, und sonst nichts in Home Assistant wird
-angerührt. Verbinde den Mäher vorher, wenn du auch das Dashboard entfernt haben willst — das ist nach einem
-bestimmten Mäher benannt, also kann es nur gefunden werden, wenn einer verbunden ist.
+Schalte **Home Assistant & Automationen aktivieren** aus. Das Veröffentlichen stoppt, und eine Liste lässt dich wählen, was entfernt wird: die
+Mäher-Geräte und ihre Entitäten sowie die Dashboards und der Bereich „Rasen“ (beide standardmäßig angehakt). Die MQTT-Integration,
+ihr Login und der Mosquitto-Broker werden nur angeboten, wenn sonst nichts in Home Assistant MQTT nutzt, und sind standardmäßig
+nicht angehakt — die Zigbee-Bridge oder die Sensoren von jemand anderem gehen nie mit dem Toolkit. Deine Einstellungen und dein Token bleiben erhalten, sodass
+das Wiedereinschalten ein Klick ist. Aus bleibt aus, auch auf dem Add-on.
 
 ## Probleme?
 

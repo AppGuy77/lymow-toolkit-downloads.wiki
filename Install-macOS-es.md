@@ -74,8 +74,8 @@ a iniciar; apagarlo no lo desactiva.
 
 ## Iniciar sesión con Google o con Apple
 
-El inicio de sesión con correo y contraseña simplemente funciona. **«Iniciar sesión con Google»** e **«Iniciar sesión con Apple»** necesitan un navegador que recoja
-la respuesta del inicio de sesión, e `install.sh` lo prepara por ti:
+El inicio de sesión con correo y contraseña simplemente funciona. **«Iniciar sesión con Google»** e **«Iniciar sesión con Apple»**
+necesitan un navegador que recoja la respuesta del inicio de sesión, e `install.sh` lo prepara por ti:
 
 - Crea una pequeña aplicación auxiliar — **«Lymow Sign-In.app»**, generada en tu propio Mac durante la
   instalación — que recoge la respuesta. La primera vez, tu navegador pide permiso para abrir

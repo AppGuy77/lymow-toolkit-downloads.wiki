@@ -42,14 +42,13 @@ sekačky *i* její chybové kódy a automaticky zasáhne — maže poruchy, poza
 pokračuje, jakmile se situace zlepší. Nikdy nemění to, co sekačka *detekuje*; rozhoduje jen o tom,
 co se stane dál.
 
-*(v1.55)* Dva **nezávislé** systémy, každý s vlastním přepínačem:
+*(v1.46)* **Každá porucha má svůj vlastní přepínač a svůj počet pokusů o restart**, seskupené podle
+části stroje, ze které pochází. Otevřete kategorii, abyste viděli, co jednotlivé poruchy znamenají, a
+vybrali, co s nimi Toolkit udělá. Porucha přepnutá na **vypnuto** není ignorovaná — sekačka se stejně
+zastaví a vy stejně dostanete upozornění; jen za vás nebude restartována.
 
-- **Bezpečnostní automatická pauza** – zastaví sekačku, když se objeví porucha nebo odpor, zatímco ještě jede. Její přepínač řídí jen tato dvě pravidla.
-- **Automaticky smazat poruchy a pokračovat** – smaže chybu, počká, pokračuje, ověří, že sekačka pracuje, a opakuje to až **Pokusy** krát. **Každá porucha, kterou sekačka může nahlásit, se restartuje, pokud ji nevyloučíte** v seznamu poruch, který je zobrazuje všechny seskupené podle části stroje, ze které pocházejí. Řádek může mít vlastní počet pokusů místo globálního. **Vypnutá** porucha není ignorována – sekačka stále zastaví a stále dostanete upozornění; jen se za vás nerestartuje.
-
-Vypnutí jednoho systému nikdy nevypne druhý. Nastavení, které potřebuje jiný přepínač, je šedé, dokud ten přepínač není zapnutý – vždy na stejné obrazovce – a jinak ho Toolkit odmítne zapnout.
-
-**Některé poruchy vždy potřebují vás** – zvednuto, nakloněno, nebezpečný svah, mimo hranice. Jsou uvedeny pod **Bezpečnostně kritické**, zamčené: Toolkit sekačce neposílá vůbec nic, dokud je některá aktivní.
+**Některé poruchy vždy vyžadují vás** — nadzvednutí, naklonění, nebezpečný sráz, mimo vymezené
+území. Toolkit sekačce v době, kdy je taková porucha aktivní, neposílá vůbec nic.
 
 Funguje jen, dokud Toolkit běží, a proto je důležitá stále běžící služba.
 
@@ -68,10 +67,21 @@ radši, aby Toolkit rozjel zastavenou sekačku znovu na místě.
 ## 💾 Mapy — zálohování a obnova ✅
 
 Zálohujte svou aktuální mapu, **pojmenujte** své zálohy, **obnovte** uloženou mapu a **zkopírujte
-mapu mezi dvěma sekačkami**, které sdílejí stejnou základnovou stanici RTK. **Stáhnout vše do tohoto
-počítače** je uloží do složky Stažené soubory vašeho prohlížeče jako `.zip` (jen v prohlížečích na počítači).
+mapu mezi dvěma sekačkami**, které sdílejí stejnou základnovou stanici RTK. Zálohy jsou body obnovy
+v cloudu, takže je můžete obnovit na stejnou sekačku nebo na jinou, kterou vlastníte.
 
 👉 **[Mapy, zóny a zálohy](Maps-Zones-and-Backups-cs)**
+
+## 📷 Kamera — úrovně signálu 🧰
+
+Když živá kamera ztratí obraz, znovu se připojí sama a Auto samo přepíná mezi WiFi a 4G. Úrovně, které obojí řídí, nastavíte zde, **pro každou sekačku**, a ukládají se přímo v Toolkitu, takže každý prohlížeč i zařízení, ze kterého se přihlásíte, používá stejné úrovně a aktualizace je zachová. Výchozí hodnoty jsou přesně to, co Toolkit dělal před těmito ovladači.
+
+- **Pouze WiFi — znovu připojit, když je signál WiFi alespoň** (výchozí -70 dBm). Snižte ji směrem k -95 dBm, pokud vaše sekačka v části zahrady pracuje se slabým signálem a kamera se tam nikdy sama nevrátila.
+- **Před každým pokusem 4G čekat na minimální signál 4G** (výchozí vypnuto: ztracený obraz 4G se zkouší znovu každých 5 sekund). Zapněte, aby každý pokus počkal na úroveň 4G na posuvníku, který se objeví.
+- **Auto — opustit WiFi pro 4G podle**: **Ztracené snímky** (výchozí, 5 za sekundu oproti normální rychlosti obrazu) nebo **Signál WiFi (dBm)**. Každá volba ukáže svůj posuvník. Obraz pod 3 snímky za sekundu je vždy důvodem k přepnutí.
+- **Auto — vrátit se na WiFi, když je signál WiFi alespoň** (výchozí -70 dBm). Vždy zůstává aspoň 5 dBm nad úrovní odchodu, aby Auto nemohlo přeskakovat sem a tam; Toolkit to řekne, když jednu z nich posune, aby odstup zachoval.
+
+Živý řádek nad posuvníky ukazuje aktuální signál WiFi a 4G sekačky a, dokud běží obraz Auto přes WiFi, jeho snímkovou frekvenci a ztracené snímky, takže úroveň volíte se skutečným číslem před očima. **Obnovit výchozí** vrátí jednu sekačku k chování před 2.1.5. dBm je síla signálu: blíže k 0 je silnější, -65 dBm silný, -95 dBm velmi slabý.
 
 ## 🌍 Účet ✅
 
@@ -79,34 +89,11 @@ Přihlaste se z **kterékoli oblasti** — USA, Evropa, Sydney, Hongkong — a v
 **Odhlásit se** pro přepnutí oblasti nebo účtu. Pokud se vaše sekačka v seznamu neobjeví, téměř vždy
 je na vině oblast. Viz **[První spuštění a přihlášení](First-Run-and-Sign-In-cs)**.
 
-## 📶 Kamera — úrovně signálu 🧰
-
-*(v1.56)* Kdy se živá kamera znovu připojí a kdy **Auto** přepíná mezi Wi-Fi a 4G, byla dosud
-pevná čísla uvnitř Toolkitu. Teď si je nastavíte sami, **pro každou sekačku**, a ukládají se přímo v
-Toolkitu — takže každý prohlížeč a telefon, ze kterého se přihlásíte, používá stejné úrovně a
-aktualizace je zachová. Výchozí hodnoty jsou přesně to, co Toolkit dělal, než tyto ovládací prvky
-existovaly, takže se nic nezmění, dokud nepohnete posuvníkem.
-
-| Ovládací prvek | Výchozí | Co dělá |
-|---|---|---|
-| **Pouze Wi-Fi — znovu připojit, když je Wi-Fi signál alespoň** | -70 dBm | Po ztrátě obrazu v režimu pouze Wi-Fi Toolkit počká, až sekačka ve vaší síti dvakrát po sobě odpoví s tímto signálem nebo lepším, a pak se sama znovu připojí. Snižte ji (směrem k -95 dBm), pokud vaše sekačka pracuje v části zahrady se slabým signálem a kamera se tam nikdy nevrátila. |
-| **Před každým pokusem 4G počkat na minimální signál 4G** | Vypnuto | Vypnuto: ztracený obraz 4G se zkouší znovu každých 5 sekund bez ohledu na signál. Zapnuto: každý pokus nejprve počká, až signál 4G sekačky dosáhne posuvníku, který se poté zobrazí (výchozí -90 dBm). Sekačka, která nehlásí žádnou hodnotu 4G, přesto zkouší včas. |
-| **Auto — opustit Wi-Fi ve prospěch 4G podle** | Ztracené snímky, 5 za sekundu | Co přiměje Auto vzdát se obrazu přes Wi-Fi. **Ztracené snímky** posuzují samotný obraz: dvě sekundy po sobě, kdy se ztratí víc snímků než číslo na posuvníku oproti běžné frekvenci (obraz běží zhruba 10 snímků za sekundu, takže 5 je polovina), přepnou na 4G. **Wi-Fi signál (dBm)** posuzuje signál hlášený sekačkou: tři čtení po sobě na úrovni posuvníku nebo pod ní přepnou a signál, který je takto nízký už při otevření kamery, jde rovnou na 4G. Obraz pod 3 snímky za sekundu je vždy důvodem k přepnutí. |
-| **Auto — vrátit se na Wi-Fi, když je Wi-Fi signál alespoň** | -70 dBm | Když je Auto na 4G, kontroluje každých 8 sekund; dvě kontroly po sobě s tímto signálem nebo lepším vrátí obraz na Wi-Fi a přestanou používat mobilní data. Vždy se drží alespoň 5 dBm nad úrovní opuštění, aby Auto nemohlo přeskakovat tam a zpět — pohnete jedním posuvníkem a druhý ho následuje, a Toolkit vám to řekne. |
-
-**Právě teď** ukazuje aktuální hodnoty Wi-Fi a 4G sekačky (a během běžícího obrazu Wi-Fi v režimu
-Auto i jeho snímkovou frekvenci a ztracené snímky), takže úroveň nastavujete se skutečným číslem
-před očima. **Obnovit výchozí** vrátí tuto sekačku na čísla výše.
-
-dBm je síla signálu a je záporná: **blíže k 0 je silnější** — -65 dBm je silný, -95 dBm velmi
-slabý. Samotná živá kamera a volba Auto / Wi-Fi / 4G jsou na
-**[kartě Dálkové ovládání](Remote-Tab-cs)**.
-
 ## 🌙 Jízda v noci se světly 🧰
 
 Je to vlastní **Headlight Mode** (režim světlometů) sekačky — stejné nastavení jako v aplikaci Lymow — nastavovaný odsud.
 Toolkit zapíše okno **do sekačky**, ověří, že ho sekačka převzala, a sekačka ho pak dodržuje
-sama — ať je Toolkit otevřený, nebo ne. *(v1.60)*
+sama — ať je Toolkit otevřený, nebo ne. *(v2.7)*
 
 Zvolte **Režim**:
 
@@ -196,7 +183,7 @@ uložené teprve poté, co ho sekačka potvrdí.
 Rozevírací nabídky už neukazují „Select…“ — každá začíná na skutečném nastavení vaší sekačky. Dokud
 sekačka nějaké nenahlásí, ovládací prvek čeká, místo aby ukázal hodnotu, kterou nepotvrdil.
 
-## 📱 Telefon a vzdálený přístup 🧰
+## 📱 Přístup z telefonu a oznámení 🧰
 
 Bezplatný zabezpečený odkaz pro přístup k Toolkitu odkudkoli — **žádný účet k vytvoření, žádné
 nastavování routeru, žádné přesměrování portů** — plus **QR kód** pro přidání na domovskou obrazovku
@@ -208,6 +195,13 @@ funguje, ještě než se QR kód zobrazí**, takže nikdy nenaskenujete mrtvý o
 👉 **[Vzdálený přístup a váš telefon](Remote-Access-and-Phone-cs)** — včetně toho, co to znamená pro
 bezpečnost a jak to vypnout.
 
+**Push oznámení** jsou ve stejné části: oznámení na zamykací obrazovce bez aplikace a bez Home
+Assistantu, přes vlastní prohlížeč telefonu, zdarma. Zapněte je z telefonu: otevřete Toolkit z jeho
+vzdáleného odkazu https, přidejte ho na plochu (na Androidu jedno klepnutí; na iPhonu dvě, stránka je ukáže)
+a stiskněte **Zapnout pro tento telefon**. Stejné zprávy a stejný seznam **Která oznámení** jako u
+kanálu Home Assistant; vždy jen jeden kanál. Celá stránka: **[Push oznámení](Push-Notifications-cs)**.
+
+
 ## 🌱 Prahy čerstvosti 🧰
 
 Kolik dní, než zóna zoranžoví, a kolik, než zčervená. Popsáno v
@@ -215,7 +209,10 @@ Kolik dní, než zóna zoranžoví, a kolik, než zčervená. Popsáno v
 
 ## 🛰 Přesnost RTK a limity spojení 🧰
 
-Jak přesný musí být GPS fix, než Toolkit sekačku pozastaví, a co udělá výpadek rádiového spojení – obojí lze nastavit **pro zónu nebo kanál**, nejen globálně, plus pro každé vzdálenost „přeskočit u stanice“. Tyto ovládací prvky jsou v nastavení mapy **Mapa přesnosti (🛰)** a **Mapa spojení (📡)**, kde zóny vidíte a vybíráte. *(v1.55)* Každý hlídač běží na vlastním přepínači – už nepotřebuje zapnutý hlavní přepínač ve Varování a chyby.
+Jak přesný musí být GPS fix, než Toolkit sekačku pozastaví, a co dělá výpadek rádiového spojení —
+obojí nastavitelné **podle zóny nebo průchodu**, nejen globálně, plus vzdálenost „přeskočit poblíž
+stanice“ pro každé. Tyto ovládací prvky najdete v nastavení **Teplotní mapa přesnosti (🛰)** a
+**Teplotní mapa spojení (📡)** na mapě, kde můžete zóny vidět a vybírat.
 
 👉 **[Teplotní mapy RTK a spojení](RTK-and-Link-Heat-Maps-cs)**
 
@@ -265,4 +262,5 @@ Některé věci sídlí tam, kde je používáte, spíš než v Nastavení:
 | Rychlost nožů podle zóny, limity RTK podle zóny | Nastavení překryvných vrstev mapy — **[Teplotní mapy RTK](RTK-and-Link-Heat-Maps-cs)** |
 | Barva nasekaného nátěru a jeho vymazání | Řádek překryvných vrstev na mapě — **[Přehled](Overview-Tab-cs)** |
 | Volba kamery Wi-Fi/4G | **[Karta Ovládání](Remote-Tab-cs)** |
+| Úrovně signálu kamery — úroveň znovupřipojení, minimum 4G, kdy Auto odchází a vrací se | Sekce **Kamera** výše |
 | Plány | **[Kalendář](Calendar-and-Scheduling-cs)** |

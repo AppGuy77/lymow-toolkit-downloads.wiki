@@ -99,7 +99,7 @@ wurde.
 - Du schaust vom **Handy oder einem anderen Computer** aus? Der Anmelde-Browser läuft auf dem
   **Toolkit-Computer**, der Passwort-Manager deines Handys kann also nichts ausfüllen — tippe das Passwort
   einmal ein.
-- **Apple vom Handy oder einem anderen Computer aus:** nimm die E-Mail-Adresse und das Passwort deines
+- **Apple vom Handy oder einem anderen Computer:** nimm die E-Mail-Adresse und das Passwort deines
   Apple-Accounts plus den 6-stelligen Code. Apples Option **Mit iPhone anmelden** wird nur angeboten, wenn du
   dich am Toolkit-Computer selbst anmeldest.
 - Dass sich das Anmeldefenster **von selbst schließt**, ist normal. Geh zurück zum Toolkit-Tab; meist bist du
@@ -135,10 +135,6 @@ Die Kopfzeile unterscheidet auch **„Verbindung wird neu aufgebaut…“** von 
 Ruhezustand, sodass du ein echtes Problem von einer stillen Phase unterscheiden kannst.
 
 ---
-
-## 🔴 Die Kopfzeile sagt „kein Mäher ausgewählt“, „Verbindung nicht möglich“ oder „nach dem Neustart keine Wiederverbindung möglich“
-
-Die Kopfzeile nennt den tatsächlichen Zustand statt des einen Wortes „offline“. **„kein Mäher ausgewählt — wähle oben einen aus“** heißt, auf diesem Toolkit ist noch nichts ausgewählt: wähle einen Mäher aus der Liste. **„verbinde…“** heißt, deine Auswahl wird gerade verbunden. **„Verbindung nicht möglich: …“** und **„nach dem Neustart keine Wiederverbindung möglich: …“** tragen den Grund, den das Toolkit von der Cloud bekommen hat — eine abgelaufene Anmeldung, kein Internet oder eine andere App, die die Verbindung des Kontos hält — und derselbe Grund steht im Protokoll des Toolkits. Ein Browser, der noch nie auf deinem Toolkit geöffnet war (ein Handy, der Fernzugriffslink, ein zweiter Computer), öffnet auf demselben Mäher wie jeder andere Browser, du solltest dort also keinen auswählen müssen.
 
 ## 🎯 Eine Zone mäht mit dem falschen Muster oder den falschen Einstellungen
 
@@ -182,16 +178,19 @@ tatsächlich verwenden wird.
    Mit deinem Mäher oder dem Toolkit ist nichts verkehrt, wenn das passiert: **4G funktioniert weiter**, weil
    es über die Cloud hinausgeht statt durch dein eigenes Netzwerk.
 
-2c. **Ein SCHWACHES WLAN-Signal ist ein anderes Problem.** Sagt das Toolkit *„WLAN-Signal zu schwach
-   für Video“* mit einem Wert 5 dBm oder mehr unter deinem WLAN-Pegel (**Einstellungen → Kamera**;
-   -75 dBm beim Standard -70), hilft keine Router-Einstellung — das WLAN des Mähers ist dort, wo er
-   steht, zu schwach für einen Videostream. Stelle den Mäher näher heran, setze einen Access Point /
-   Repeater in die Nähe des Rasens, nutze 4G für die Kamera — oder senke den Pegel, wenn das Bild bei
-   diesem Signal in deinem Garten tatsächlich funktioniert. (Telemetrie und Befehle sind winzig und
-   überleben eine schwache Verbindung lange, nachdem das Video stoppt.)
-3. **Erzwingen.** Mit dem Bedienelement **Kameraverbindung** (Auto / WLAN / 4G) kannst du wählen. Läuft dein
-   Mäher ohnehin nur über Mobilfunk, stelle **4G** ein.
-3b. **„Über das Toolkit“ ist das Relais** (v1.56.2). Von unterwegs, über Home Assistant oder Nabu Casa, oder wenn
+2c. **Ein SCHWACHES WLAN-Signal ist ein anderes Problem.** Sagt das Toolkit *„WLAN-Signal zu schwach für
+   Video“* mit einem Wert von **-75 dBm** oder darunter, hilft keine Router-Einstellung — das WLAN des Mähers
+   selbst ist an seinem Standort zu schwach für einen Videostream. Stell den Mäher näher heran, setze einen
+   Access Point / Repeater in der Nähe des Rasens oder nutze 4G für die Kamera. (Telemetrie und Befehle sind
+   winzig und überleben eine schwache Verbindung noch lange, nachdem das Video aufgehört hat.)
+3. **Erzwingen.** Mit der Einstellung **Kameraverbindung** (Auto / Wi-Fi / 4G) wählst du selbst. Läuft dein
+   Mäher ohnehin nur über Mobilfunk, stelle **4G** ein. Die Wahl gilt pro Mäher und ist in der Fernsteuerung, der
+   Übersichtskamera und im Raster dieselbe, auf jedem Gerät, mit dem du dich anmeldest.
+3b. **Ein abgelehntes Bild sagt, warum.** Wenn das Toolkit kein WiFi-Bild zeigt, nennt die Statuszeile den
+   Grund — zum Beispiel, dass der Mäher seine eigene Adresse noch nicht gemeldet hat und der Cloud-Eintrag für ihn
+   die Adresse eines anderen Mähers ist — und es versucht es von selbst erneut, sobald der Mäher antwortet. Der
+   allgemeine Hinweis „gleiches Netzwerk / Multicast“ erscheint nur, wenn gar nichts geantwortet hat.
+3c. **„Über das Toolkit“ ist das Relais** (v2.1.8). Von unterwegs, über Home Assistant oder Nabu Casa, oder wenn
    die direkte Verbindung nicht zustande kam, holt das Toolkit die Kamera über dein Heimnetz und leitet sie an dich
    weiter. Steht in der Statuszeile *„WiFi über das Toolkit abgelehnt: …“*, sind die Worte danach der Grund des
    Toolkits selbst — zum Beispiel ein volles Datenlaufwerk (das Toolkit nennt seinen freien Platz). Zeigt ein
@@ -200,13 +199,8 @@ tatsächlich verwenden wird.
    über Port 8788 des Toolkit-Computers ab; *„konnte den Video-Port des Toolkit-Computers nicht erreichen“* heißt,
    dass dieser Port in der Firewall des Toolkit-Computers blockiert ist (der Windows-Installer öffnet ihn;
    Docker Desktop braucht die `8788`-Zuordnungen aus der Compose-Datei).
-4. **Sie verbindet sich von selbst neu.** *(v1.55)* Ein verlorenes oder eingefrorenes Bild wird in
-   jedem Verbindungsmodus alle 5 Sekunden erneut versucht — Nur WLAN wartet, bis das WLAN-Signal des
-   Mähers deinen WLAN-Pegel erreicht, Nur 4G versucht es pünktlich (oder nur über einem von dir
-   gesetzten 4G-Pegel) — und die Statuszeile zeigt den aktuellen Wert und den Pegel, auf den sie
-   wartet. *(v1.56)* Diese Pegel und die Regel, nach der Auto WLAN verlässt (verlorene Bilder oder
-   ein WLAN-Signalpegel), legst du unter **Einstellungen → Kamera** fest, je Mäher. Ein Mäher, der in
-   der hintersten Ecke bei -85 dBm arbeitet, braucht nur einen niedrigeren Pegel.
+4. **Es versucht es auf 4G einmal von selbst erneut** und sagt dann klar, dass es nicht starten konnte, statt
+   ewig zu drehen. Ein Stream, der mittendrin abbricht, meldet **„Verbindung verloren“**.
 5. **Unter macOS oder Linux funktionierte die WLAN-Kamera vor v1.44.0 überhaupt nicht.** Eine benötigte
    Komponente (ffmpeg) war nicht installiert, sodass sie in jeder Sitzung stillschweigend auf **4G —
    Mobilfunkdaten** auswich. Ein Update behebt das — und ab v1.50.2 wird ffmpeg gar nicht mehr verwendet: Die
@@ -248,9 +242,17 @@ unter **[Fernzugriff und dein Handy](Remote-Access-and-Phone-de)**.
 
 Die Markierung neben dem Schalter **Unterwegs-Zugriff** wechselt alle paar Sekunden zwischen ⌛ Startet und ❌ Dienst läuft nicht — und trotzdem öffnet sich die mower-xxxx-Adresse auf deinem Handy.
 
-Vor **v1.59.1** hielt das Relay nur einen Schlüssel pro Lymow-Konto. Waren zwei Toolkits mit demselben Konto angemeldet — ein Home-Assistant-Add-on und ein PC, oder ein neuer PC, während der alte noch lief —, warf jedes das andere etwa alle 30 Sekunden vom Relay, und deine Adresse funktionierte weiter von dem Toolkit, das sie gerade hielt. Das flackernde Toolkit war das abgewiesene.
+Vor **v2.7.0** hielt das Relay nur einen Schlüssel pro Lymow-Konto. Waren zwei Toolkits mit demselben Konto
+angemeldet — ein Home-Assistant-Add-on und ein PC, oder ein neuer PC, während der alte noch lief —, warf jedes das
+andere etwa alle 30 Sekunden vom Relay, und deine Adresse funktionierte weiter von dem Toolkit, das sie gerade
+hielt. Das flackernde Toolkit war das abgewiesene.
 
-**Aktualisiere auf v1.59.1 oder neuer.** Beide Toolkits bleiben jetzt registriert, und die Markierung sagt, was wirklich passiert: **Schlüssel vom Relay abgelehnt — wird neu registriert** heilt sich innerhalb von etwa 30 Sekunden von selbst; **Adresse wird von einem anderen Toolkit dieses Kontos benutzt** heißt, dass das andere Toolkit deine Adresse hält (es kann immer nur eines, und dieses prüft alle 30 Sekunden erneut); **Relay nicht erreichbar** heißt, dass dieser Computer den Relay-Server gerade nicht erreicht. Wolltest du nur ein Toolkit betreiben, melde das nicht mehr benötigte ab oder deinstalliere es. Alle Details unter **[Fernzugriff & Handy](Remote-Access-and-Phone-de)**.
+**Aktualisiere auf v2.7.0 oder neuer.** Beide Toolkits bleiben jetzt registriert, und die Markierung sagt, was wirklich
+passiert: **Schlüssel vom Relay abgelehnt — wird neu registriert** heilt sich innerhalb von etwa 30 Sekunden von selbst; **Adresse wird
+von einem anderen Toolkit dieses Kontos benutzt** heißt, dass das andere Toolkit deine Adresse hält (es kann immer nur eines,
+und dieses prüft alle 30 Sekunden erneut); **Relay nicht erreichbar** heißt, dass dieser Computer den Relay-Server
+gerade nicht erreicht. Wolltest du nur ein Toolkit betreiben, melde das nicht mehr benötigte ab — oder deinstalliere
+es. Alle Details unter **[Fernzugriff & Handy](Remote-Access-and-Phone-de)**.
 
 ---
 
@@ -333,7 +335,7 @@ Neustart auf 0 zurückfiel. Aktualisiere und prüfe dann, ob der Wert nach einem
 Haus, sind Fix und Funkverbindung genau dort beide schlecht. Erhöhe **Nahe der Ladestation überspringen** —
 beide Schutzfunktionen haben die Einstellung, bis zu 100 m.
 
-**Der Mäher hat Sekunden nach der Abfahrt von der Ladestation mit „Einzelpunkt“ auf dem Bildschirm pausiert, und die offizielle App sagte Fixed.** Vor v1.56.3 hat die Präzisionsüberwachung nur das Positionierungs-Flag des Mähers beurteilt, und dieses Flag zeigt nach jeder Abfahrt 5 bis 30 Sekunden lang Einzelpunkt, während der RTK-Empfänger mit Zentimetergenauigkeit auf Fixed bleibt. Seit v1.56.3 kommt das Urteil aus beiden Messwerten — also aktualisieren. Passiert es weiterhin, öffne die RTK-Logs: eine Zeile mit **Fix-Qual.** 1 und **RTK** 2 ist genau dieser Aussetzer, für den der Empfänger gebürgt hat; eine Zeile mit **Fix** 0 oder 1 und **RTK** 0 ist ein echter Fixverlust an dieser Stelle.
+**Der Mäher hat Sekunden nach der Abfahrt von der Ladestation mit „Nur GPS“ auf dem Bildschirm pausiert, und die offizielle App sagte Fixed.** Vor v2.2.2 hat die Präzisionsüberwachung nur das Positionierungs-Flag des Mähers beurteilt, und dieses Flag zeigt nach jeder Abfahrt 5 bis 30 Sekunden lang Nur GPS, während der RTK-Empfänger mit Zentimetergenauigkeit auf Fixed bleibt. Seit v2.2.2 kommt das Urteil aus beiden Messwerten — also aktualisieren. Passiert es weiterhin, öffne die RTK-Logs: eine Zeile mit **Fix-Qual.** 1 und **RTK** 2 ist genau dieser Aussetzer, für den der Empfänger gebürgt hat; eine Zeile mit **Fix** 0 oder 1 und **RTK** 0 ist ein echter Fixverlust an dieser Stelle.
 
 **Ich habe eine lockere Grenze gesetzt, und er pausiert trotzdem.** In Versionen vor v1.39 ließ ein sehr
 schlechter Messwert das Toolkit den Großteil des Grundstücks auf einmal einbeziehen und die strengste Grenze
@@ -344,11 +346,15 @@ strengste gewinnt immer.
 **Er pausiert nie.** Prüfe, ob der Hauptschalter der Schutzfunktion im ⚙️-Fenster an ist und ob das Toolkit
 überhaupt läuft — Schutzfunktionen arbeiten nur, solange es läuft.
 
+**Zufällige Pausen, beide RTK-Wächter aus, nichts von der offiziellen App, Fortsetzen funktioniert immer.** Das war die Widerstandsregel. Der Mäher meldet „festgefahren – befreit sich“, sobald er zurücksetzt und dreht, um an etwas vorbeizukommen, und jede Version vor v2.2.3 hat ihn in dem Moment pausiert, in dem dieser Zustand auftrat — und damit ein Manöver abgebrochen, das der Mäher selbst beendet hätte —, und bei ausgeschalteter Auto-Wiederaufnahme stand er dann pausiert ohne Fehlercode da (also ohne App-Benachrichtigung). Stellen mit schlechtem RTK verschlimmern es: Dort weicht der Mäher öfter ab und rutscht mehr. Seit v2.2.3 gibt die Regel dem Mäher zuerst **30 Sekunden**, um sich selbst zu befreien, so wie die offizielle App. Aktualisieren, dann das Ereignisprotokoll öffnen: Jede Zeile **Mähvorgang pausiert** sagt jetzt, **wer pausiert hat** — das Toolkit (und welche Regel, welcher Wächter oder welche Schaltfläche) oder „nicht vom Toolkit befohlen“, was bedeutet, dass der Mäher selbst pausiert hat oder eine andere App. Diese Zeile ist das Erste, was man bei jeder unerwarteten Pause liest.
+
 ## 🎮 Die Fernsteuerung hat meinen Mähvorgang beendet
 
 Behoben in v1.41. Das Verlassen der manuellen Steuerung brach den Mähvorgang früher ab und verwarf seinen
 Fortschritt. Jetzt wird der Mähvorgang stattdessen **pausiert**, du drückst also **Fortsetzen**, und er macht
 weiter.
+
+Seit v2.2.3 passiert diese Pause nur, wenn der Mäher wirklich ferngesteuert war. Die Aktionen Stopp, Andocken und Abbrechen von Home Assistant holen den Mäher sicherheitshalber ebenfalls aus dem Fernsteuerungsmodus, und vor v2.2.3 hat dieser Schritt einen Mäher pausiert, der einfach nur gemäht hat. Das Ereignisprotokoll sagt entweder **Fernsteuerung verlassen — Mähen pausiert** oder **Fernsteuerung verlassen — das Mähen wurde nicht pausiert**.
 
 ## 🔒 „Update-Prüfung fehlgeschlagen — certificate verify failed“
 
@@ -393,8 +399,6 @@ Kann die Datei nicht gelesen werden, sagt das Toolkit das, statt sie stillschwei
   Toolkit das, statt Erfolg zu behaupten.
 
 ---
-
-Alles, was du einstellst, wird im Toolkit selbst gespeichert und folgt dir so in jeden Browser und auf jedes Handy: das Kartenbild (Satellit, Straßenkarte, Bildquelle), die Overlays, Fahrgeschwindigkeit, Joystickgröße und gemerkte Schnitthöhe der Fernsteuerung, Keep-alive und angeheftete Bedienelemente der Kamera, die Kalenderansicht, der geöffnete Einstellungsbereich, die Mähreihenfolge und die Multi-Pass-Durchgänge. Ein Browser, der das Kartenbild vor v1.54.2 eingestellt hat, übergibt diese Auswahl dem Toolkit beim nächsten Öffnen.
 
 ## 🪟 Windows Defender hat den Installer gemeldet
 

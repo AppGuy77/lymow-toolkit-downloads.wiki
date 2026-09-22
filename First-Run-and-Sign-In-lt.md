@@ -74,17 +74,17 @@ priklauso nuo to, kur esate:
     telefone. Turėkite savo Google slaptažodį po ranka, kad įvestumėte jį vieną kartą.
   - Visa kita užbaigiama savaime — nieko kopijuoti ar įklijuoti nereikia.
 
-### Prisijungti su Apple *(v1.59)*
+### Prisijungti su Apple *(v2.5)*
 
 Skirta toms Lymow programėlės paskyroms, kurios yra Apple paskyros. Veikia visur, kur veikia Google prisijungimas — Windows,
-macOS, Linux, Docker ir Home Assistant priede — ir užbaigiamas lygiai taip pat:
+macOS, Linux, Docker ir Home Assistant priede — ir užbaigiamas taip pat:
 
 - **Prie kompiuterio, kuriame veikia Toolkit** — Apple prisijungimo puslapis atsidaro jūsų pačių naršyklėje. Įveskite
-  savo Apple paskyros el. paštą ir slaptažodį, tada 6 skaitmenų kodą, kurį Apple parodo jūsų iPhone, iPad
-  ar Mac. Čia siūloma ir pačios Apple parinktis **Prisijungti su iPhone**.
+  savo Apple paskyros el. pašto adresą ir slaptažodį, tada 6 skaitmenų kodą, kurį Apple parodo jūsų iPhone, iPad ar
+  Mac. Čia taip pat siūloma pačios Apple parinktis **Prisijungti su iPhone**.
 - **Žiūrint iš telefono ar kito kompiuterio** — prisijungimo puslapis veikia **Toolkit
-  kompiuteryje** ir transliuojamas į valdymo skydelį. Prisijunkite su savo Apple paskyros el. paštu ir slaptažodžiu
-  bei 6 skaitmenų kodu; **parinktis „Prisijungti su iPhone“ ten nesiūloma**, nes jai reikia, kad
+  kompiuteryje** ir transliuojamas į valdymo skydelį. Prisijunkite su savo Apple paskyros el. pašto adresu ir slaptažodžiu
+  bei 6 skaitmenų kodu; **parinktis Prisijungti su iPhone ten nesiūloma**, nes jai reikia, kad
   naršyklė būtų įrenginyje šalia jūsų iPhone, o šis toks nėra. Telefono slaptažodžių tvarkyklė taip pat
   automatiškai neužpildys laukų — turėkite slaptažodį po ranka, kad įvestumėte jį vieną kartą.
 

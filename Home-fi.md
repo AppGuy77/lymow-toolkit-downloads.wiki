@@ -51,6 +51,10 @@ Lisäksi: **[Päivittäminen](Updating-fi)** · **[Asennuksen poisto](Uninstalli
 
 ---
 
+## Laivastotila (v2)
+
+Kaksi tai useampi leikkuri yhtenä: **[Laivastotila](Fleet-Mode-fi)** — sijainnit, laivastokartta, laivaston ohjaimet, leikkurikohtaiset välilehdet, laivastokalenteri, kameraruudukko ja asetusten lähetys.
+
 ## Käyttö — viisi välilehteä
 
 Ohjauspaneelissa on viisi välilehteä. Jokaisella on täällä oma sivunsa:
@@ -84,6 +88,7 @@ kaikki 113 leikkurin virhe- ja varoituskoodia. Se avautuu sille välilehdelle, j
 
 ## Kun jokin on vialla
 
+- **[Push-ilmoitukset](Push-Notifications-fi)** — lukitusnäytön ilmoitukset ilman sovellusta ja ilman Home Assistantia, puhelimen oman selaimen kautta
 - **[Vianmääritys](Troubleshooting-fi)** — aloita tästä.
 - **[UKK](FAQ-fi)** — useimmin esitetyt kysymykset.
 - **[Virheiden ja tietoturvaongelmien ilmoittaminen](Reporting-Bugs-and-Security-fi)** — miten ilmoitat ja

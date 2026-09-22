@@ -50,7 +50,7 @@ Nos bastidores, o Toolkit agrupa as zonas por mapa e sequencia-as: acopla (um po
 comum a todos os mapas), muda o mapa ativo, corta esse grupo e passa ao seguinte.
 
 > **Requisito:** ambos os mapas têm de usar a **mesma estação**. Podem usar **bases RTK diferentes**
-> *(v1.60)*: cada mapa guardado regista a base com que foi criado e, quando a execução muda para um mapa
+> *(v2.7)*: cada mapa guardado regista a estação base com que foi feito, e quando a execução muda para um mapa
 > feito com outra base, o Toolkit vincula o robô a essa base, espera que o robô o confirme
 > e depois espera pela ligação RTK antes de cortar. Se o robô recusar a vinculação, a execução para e
 > diz porquê. Uma propriedade grande com várias bases pode ser cortada numa só execução.
@@ -68,7 +68,6 @@ Em **[Definições](Settings-Tab-pt)** → Mapas:
 | **Dar nome a uma cópia de segurança** | Dê-lhe algo com significado — «Primavera, antes de juntar» |
 | **Restaurar** | Repõe um mapa guardado no robô — e vincula a base RTK com que foi criado, se for diferente da que está vinculada agora |
 | **Copiar entre robôs** | Move um mapa para um segundo robô que partilhe a mesma base RTK |
-| **Transferir todos os mapas para este PC** | Guarda tudo na pasta de Transferências do seu navegador como um `.zip` (apenas em navegadores de computador) |
 
 Ao restaurar, também pode escolher que **corredor** uma cópia de segurança usa.
 
@@ -87,10 +86,10 @@ Restaurar substitui o mapa atual do robô. O robô deve estar **inativo e acopla
 fizer. Depois de um restauro, deixe o Toolkit reler o mapa — verá as zonas a serem redesenhadas — antes de
 iniciar um corte.
 
-Cada cópia de segurança da lista mostra a **base RTK** com que foi criada e se essa é a base a que o
-robô está vinculado agora *(v1.60)*. Restaurar um mapa feito com outra base vincula essa base
-automaticamente, com o mesmo comando que a aplicação Lymow envia quando emparelha uma base; o Toolkit espera
-que o robô a confirme e diz-lhe o resultado. Se o robô recusar, fica na sua base
+Cada cópia de segurança da lista mostra a **estação base RTK** com que foi feita e se essa é a estação base a que o
+robô está agora vinculado *(v2.7)*. Restaurar um mapa feito com outra estação base vincula essa estação base
+automaticamente, o mesmo comando que a aplicação Lymow envia quando emparelha uma estação base; o Toolkit espera que o
+robô o confirme e diz-lhe o resultado. Se o robô recusar, fica na sua estação base
 atual.
 
 > ⚠️ **Copiar um mapa para outro robô só funciona se ambos os robôs usarem a mesma base RTK**, uma vez que

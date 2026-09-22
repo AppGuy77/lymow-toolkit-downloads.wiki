@@ -20,29 +20,16 @@ paprasta kalba, o kiekvieną dalį galima įjungti ar išjungti atskirai.
 
 ---
 
-## Kiekviena saugos sistema stovi ant savo jungiklio
+## Kiekvienas gedimas turi savą paleidimo iš naujo nustatymą
 
-*(v1.55)* Yra trys nepriklausomos sistemos, ir vienos išjungimas niekada neišjungia kitos:
+*(v1.46)* Skiltyje **Nustatymai → Įspėjimai ir klaidos** vejapjovės pranešamos klaidos ir įspėjimai
+sugrupuoti pagal mašinos dalį, iš kurios jie kyla — **Peiliai ir pjovimas, Pavara ir ratai, Įstrigimas /
+praslydimas / kliūtys, Grįžimas į stotelę / įkrovimas / akumuliatorius, Navigacija ir kelias, Jutikliai ir kamera, Vidiniai**.
+Atverkite kategoriją, kad pamatytumėte, ką reiškia kiekvienas gedimas, ir pasirinkite du dalykus: ar Toolkit paleidžia pjovimą iš naujo
+dėl jo, ir **kiek kartų**.
 
-| Sistema | Kur | Ką ji daro |
-|---|---|---|
-| **Saugos automatinė pauzė** | Nustatymai → Įspėjimai ir klaidos | Sustabdo vejapjovę, kai važiuojant atsiranda gedimas ar pasipriešinimas |
-| **Automatiškai išvalyti gedimus ir tęsti** | Nustatymai → Įspėjimai ir klaidos | Išvalo klaidą, laukia, tęsia, patvirtina, iki **Bandymų** skaičiaus kartų |
-| **RTK tikslumo apsauga** ir **RTK ryšio apsauga** | Žemėlapio kortelė | Pauzė, kai fiksavimas ar radijo ryšys pablogėja; tęsimas, kai jis atsistato |
-
-Nustatymas, kuriam reikia kito jungiklio, yra **pilkas, kol tas jungiklis įjungtas tame pačiame
-ekrane**, ir įrankių rinkinys kitaip atsisako jį įjungti. Iki v1.55 Įspėjimų ir klaidų pagrindinis
-jungiklis, būdamas išjungtas, tyliai išjungdavo visus kitus.
-
-## Kiekvienas gedimas paleidžiamas iš naujo, nebent jį išskirsite
-
-*(v1.55)* Skiltyje **Nustatymai → Įspėjimai ir klaidos** vienas jungiklis (**Automatiškai išvalyti gedimus ir tęsti**), vienas
-**Bandymų** skaičius (nuo 1 iki 100 — „amžinai“ nėra) ir vienas **Laukti prieš paleidžiant iš naujo** apima kiekvieną
-gedimą. Gedimų sąraše rodomas **kiekvienas kodas, apie kurį vejapjovė gali pranešti**, sugrupuotas pagal mašinos dalį, iš kurios
-jis kyla — **Peilis ir pjovimas, Pavara ir ratai, Įstrigimas / slydimas / kliūtys, Dokavimas / įkrovimas /
-akumuliatorius, Navigacija ir kelias, RTK ir pozicionavimas, Jutikliai ir kamera, Vidiniai, Kiti** — ir kiekvienas iš jų
-paleidžiamas iš naujo, nebent jį ten išjungsite. Eilutė gali turėti savo bandymų skaičių vietoj
-bendro, todėl buferio smūgis gali bandyti tuziną kartų, o neveikianti kamera gauna vieną.
+Tai reiškia, kad buferio smūgis gali būti bandomas iš naujo tuziną kartų, o dėl mirusios kameros nebandoma iš naujo visai. Iki
+v1.46 vienas jungiklis ir vienas „maks. paleidimų iš naujo bandymų“ laukas apėmė visus gedimus iškart.
 
 **Išjungtas gedimas nėra ignoruojamas.** Vejapjovė vis tiek sustoja, jūs vis tiek esate įspėjami, ir jis
 vis tiek patenka į Įvykių žurnalą. Toolkit tiesiog nepaleidžia jo iš naujo už jus — būtent taip
@@ -50,17 +37,19 @@ vejapjovė elgiasi be įdiegto Toolkit.
 
 ### Numatytai įjungta
 
-*(v1.55)* **Viskas**, išskyrus sustojimą, kuris nepraneša jokio gedimo kodo („Sustojo, gedimo kodas
-nepraneštas“ skiltyje Vidiniai), kuris nuo pradžių yra išskirtas, nes nėra ko ieškoti. Jei iki v1.55 buvote
-sukonfigūravę atskirus gedimus, jūsų bandymų skaičiai buvo perkelti kaip eilučių perrašymai.
+Užstrigimai ir kliūtys, kur paleidimas iš naujo vietoje iš tikrųjų padeda: **Vejapjovė įstrigo (#21, #66), Peilis
+užstrigo (#45), Buferis užstrigo (#44), Praslysta (#19, #84), Praslysta koridoriuje (#83), Koridoriaus
+kliūtis (#74, #75), Perimetro kliūtis (#76, #77), Robotas bando išsilaisvinti (W#24), Ratų praslydimas (W#30), Peilis
+įstrigo (W#32), Peilio viršsrovis (W#12)** ir pačios vejapjovės būsena „įstrigo — laisvinasi“.
+
+Visa kita yra **išjungta**, kol to neįjungiate.
 
 ### Gedimai, kuriems visada reikia jūsų
 
-**Pakelta, pakėlimas užblokuotas, nesaugus kritimas, per didelis pasvirimas, už ribų ir du peilių saugos įspėjimai.**
-Kol vienas iš jų aktyvus, įrankių rinkinys vejapjovei nesiunčia **visiškai nieko** — jis neišvalys
-klaidos, nepaleis jos iš naujo ir net nepristabdys. Programinė aparatinė įranga sustojo dėl priežasties, o
-pakeltos vejapjovės paleidimas iš naujo reiškia besisukančius peilius ten, kur yra rankos. Jie išvardyti
-skiltyje **Saugai kritiniai**, užrakinti, kad tiksliai matytumėte, kurie gedimai yra jūsų.
+**Pakelta, pakėlimas blokuojamas, nesaugus kritimas, per didelis pasvirimas ir už ribų.** Kol vienas iš šių aktyvus,
+Toolkit vejapjovei nesiunčia **visiškai nieko** — ji nepašalins klaidos ir nepaleis iš naujo.
+Programinė aparatinė įranga sustojo ne šiaip sau, o pakelta vejapjovė, paleista iš naujo, reiškia besisukančius peilius ten, kur yra rankos.
+Jie nepateikti kategorijose, nes nėra ko konfigūruoti.
 
 ### Kaip veikia paleidimas iš naujo
 
@@ -96,12 +85,7 @@ kita, o dabar laukia jūsų, nebent juos įjungtumėte.
 
 ### RTK gedimų atkūrimas
 
-*(v1.55)* Pačios programinės aparatinės įrangos RTK ir pozicionavimo **klaidos** yra eilutės skiltyje **RTK ir pozicionavimas**
-gedimų sąraše ir paleidžiamos iš naujo kaip ir visa kita, nebent išskirtos. Kas jose ypatinga, nepasikeitė:
-blogas fiksavimas yra būsena, ne įvykis, todėl įrankių rinkinys prieš kiekvieną bandymą laukia, kol fiksavimas grįš ir
-**išliks** grįžęs, o sulaikytas bandymas nieko nekainuoja. Tai skiriasi nuo
-žemiau esančių tikslumo ir ryšio apsaugų — jos stebi išmatuotą kokybę ir pristabdo, kol ji **atsistato**,
-visai be skaičiavimo.
+Programinės aparatinės įrangos pačios RTK ir pozicionavimo **klaidos** dabar yra įprastos eilutės klaidų sąraše skiltyje **RTK ir pozicionavimas**, paleidžiamos iš naujo, nebent jas atmesite — Žemėlapio kortelėje nebėra atskiro jungiklio. Kas jose ypatinga, nesikeičia: blogas fix yra **būsena, o ne įvykis**, todėl jo išvalymas, kol fix vis dar blogas, tik jį vėl sukelia. Todėl Toolkit prieš kiekvieną bandymą laukia, kol fix grįš ir **išliks**, o sulaikytas bandymas nieko nekainuoja. Tai kitkas nei tikslumo ir ryšio sargai žemiau — jie stebi išmatuotą kokybę ir laukia, kol ji **atsigaus**, neskaičiuodami.
 
 ## 🛟 Pakelti deką, kad išsilaisvintų
 
@@ -146,28 +130,25 @@ jis pašalindavo iškart, kad ir ką ten būtumėte nustatę, dėl to nustatymas
 
 ## Įstrigimas / pasipriešinimas („laisvinasi“)
 
-Pristabdo vejapjovę, kai ji grumiasi bandydama išsilaisvinti, užuot leidusi jai trintis.
+„Įstrigo – laisvinasi“ yra **pačios vejapjovės manevras**: ji į kažką atsitrenkė, pavažiuoja atgal, pasisuka ir bando dar kartą — paprastai išsilaisvina per kelias sekundes. **Sustabdyti vejapjovę, kai ji susiduria su pasipriešinimu** pirmiausia duoda jai **30 sekundžių** išsilaisvinti pačiai, kaip daro oficiali programėlė, ir pristabdo ją tik tada, jei po to ji vis dar įstrigusi. Kiekviena versija iki v2.2.3 ją pristabdydavo tą pačią akimirką, kai ši būsena atsirasdavo. Peilio užsikirtimo kodas (užstrigęs peilis) vis tiek apdorojamas iš karto. Ar paskui paleisti iš naujo, sprendžia eilutė „Vejapjovė įstrigo – bando išsilaisvinti“ skiltyje Įstrigimas, slydimas ir kliūtys.
 
-*(v1.56.4)* **„Escaping" yra pačios vejapjovės manevras**, todėl Toolkit nebeprastabdo jos tą akimirką, kai jis prasideda. Kai vejapjovė į ką nors atsitrenkia ir atbulomis pasitraukia, kad išsivaduotų, jai skiriama **30 sekundžių** išsivaduoti pačiai, kol pasipriešinimo taisyklė ją pristabdo — taip pat, kaip daro oficiali programėlė. Vejapjovė, kuri po to vis dar įstrigusi, arba kuri praneša apie tikrą įstrigimo ar užsikimšimo kodą, pristabdoma iš karto kaip anksčiau. Būtent tai slypėjo už „atsitiktinių pauzių, kurių negaliu paaiškinti", dažniausiai ten, kur RTK signalas silpnas ir vejapjovė labiau nukrypsta ir slysta: nutraukus šį manevrą vos jam prasidėjus, vejapjovė galėjo likti stovėti be jokios rodomos klaidos ir be Lymow programėlės pranešimo. Įvykių žurnalas užfiksuoja kiekvieną manevrą — „laisvinasi", tada arba vejapjovę, kuri išsivaduoja, arba pauzę — ir prie kiekvienos Toolkit siunčiamos pauzės nurodo, kas vejapjovę pristabdė (pauzė be Toolkit priežasties įvardijama kaip oficiali programėlė, Home Assistant arba antras Toolkit toje pačioje paskyroje). Išėjus iš nuotolinio valdymo, nebepristabdoma pjovimo, kuris niekada nebuvo valdomas nuotoliniu būdu.
+Įvykių žurnale įrašoma akimirka, kai tai prasideda: **Vejapjovė susidūrė su pasipriešinimu — leidžiama jai išsilaisvinti pačiai**. Jei tai matote kelis kartus per dieną vienoje vietoje, ten yra kliūtis arba kraštas, už kurio vejapjovė vis užkliūva.
 
 ## 🛰 RTK tikslumo apsauga
 
 Pristabdo pjovimą, kai **pozicijos kokybė pablogėja** — blogas dangaus matomumas, dreifuojanti pozicija — ir tęsia,
 kai ji atsigauna, kad nepjautų, kol nėra tikra, kur yra.
 
-Jūs pasirenkate suveikimo sąlygas:
+Apsauga veikia savarankiškai: Nustatymuose niekas neturi būti įjungta. Paleidiklius renkatės jūs:
 
 - **„blogiau nei“ tikslumo** slankiklis
-- **pristabdyti esant Float** pozicijai
-- **pauzė, kai Nėra pozicijos** (visai nėra palydovinės fiksacijos arba tik paprastas GPS metrų tikslumu). Vertinama pagal du rodmenis: vejapjovės pozicionavimo žymę ir paties RTK imtuvo būseną, kurios apsauga klausia kas kelias sekundes — šviežias imtuvo rodmuo Fiksuota arba Float laikomas fiksacija, nes vien žymė po kiekvieno išvažiavimo iš stotelės 5–30 sekundžių rodo Vienas taškas, kol imtuvas lieka Fiksuota centimetrų tikslumu (v1.56.3)
+- **pauzė esant Float** fiksacijai (vejapjovės Float rodmuo, maždaug 40 cm)
+- **pauzė, kai Nėra pozicijos** (visai nėra palydovinės fiksacijos arba tik paprastas GPS metrų tikslumu). Vertinama pagal du rodmenis: vejapjovės pozicionavimo žymę ir paties RTK imtuvo būseną, kurios apsauga klausia kas kelias sekundes — šviežias imtuvo rodmuo Fiksuota arba Float laikomas fiksacija, nes vien žymė po kiekvieno išvažiavimo iš stotelės 5–30 sekundžių rodo Tik GPS, kol imtuvas lieka Fiksuota centimetrų tikslumu (v2.2.2)
 
-*(v1.55)* **Pauzė esant Float veikia pagal tikrus vejapjovės fiksavimo kokybės skaičius.** Ankstesnės versijos skaitė
-Float fiksavimą kaip „RTK fiksuota“ (vejapjovė praneša 0 = nėra signalo, 1 = vienas taškas, 2 = RTK Float,
-3 = RTK Fixed), todėl Float taisyklė niekada negalėjo suveikti ir kiekvienas ekranas rodė Float fiksavimą žaliai.
-Float fiksavimas dabar visur rodomas kaip Float, oranžine spalva. Apsauga taip pat praneša, ką padarė: pauzė,
-kurią vejapjovė ignoruoja, registruojama kaip `rtk_pause_unconfirmed`, o Float arba fiksavimo nebuvimas doko
-malonės spinduliu registruojamas kaip `rtk_guard_blocked` su priežastimi. Kol apsauga įjungta, vejapjovė
-stebima kas 5 sekundes.
+Dvi papildomos taisyklės lieka pilkos, kol neįjungta pati apsauga — parinkties niekada negalima įjungti be jai
+reikalingo jungiklio, o palietus pilką parinktį nurodomas tas jungiklis. Langas gyvai rodo, ką apsauga mato ir ką
+darytų, kiekviena pauzė patvirtinama pačios vejapjovės būsena Pristabdyta, o pauzė, kurią apsauga sulaikė (stotelės
+praleidimo spindulyje, jungiantis prie stotelės) arba negalėjo patvirtinti, įrašoma į įvykių žurnalą.
 
 Slenksčius galima nustatyti **kiekvienai zonai ar koridoriui** — griežtai šalia kelio, laisvai atvirame lauke —
 su **atlaidumo spinduliu aplink stotelę**, kur patikra praleidžiama (pozicija prie pat stotelės paprastai būna
@@ -266,7 +247,8 @@ Toolkit darė 3 val. nakties?“ yra klausimas, į kurį kitą rytą iš tikrųj
 
 | Apsauga | Siūloma |
 |---|---|
-| Automatiškai išvalyti gedimus ir tęsti | **Įjungta**, **Bandymų** apie 5; išskirkite kiekvieną gedimą, į kurį verčiau pirmiausia pažvelgtumėte patys |
+| Buferio užstrigimo (E44) automatinis šalinimas | **Įjungta** — beveik visada tai klaidingas pavojaus signalas |
+| Klaidų paleidimai iš naujo | Dabar viskas pagal numatytuosius nustatymus paleidžiama iš naujo — išjunkite klaidas, kurias verčiau apžiūrėsite patys, ir laikykite globalius **Bandymus** saikingus (sauja, ne dešimtys) |
 | Peilio pasipriešinimas | **Įjungta** |
 | RTK tikslumo apsauga | **Įjungta**, laisvai bendrai, griežtai zonose prie kelių ar nuolydžių |
 | RTK ryšio apsauga | **Įjungta**, jei vejapjovė kada nors dingo iš ryšio pjovimo metu — tada atleiskite konkrečias mirusias zonas, kurias patvirtinote Ryšio žemėlapyje |

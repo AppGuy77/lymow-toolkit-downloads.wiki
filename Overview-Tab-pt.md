@@ -19,13 +19,30 @@ Uma barra compacta no topo, que também aparece sobre a câmara em ecrã inteiro
 - **Estado** por palavras — A cortar, Em pausa, A regressar à estação, A carregar, Erro, e por aí adiante.
 - Ícones de **Wi-Fi** e **4G** — qual a ligação que o robô está realmente a usar.
 
-Os cartões de estado por baixo do mapa mostram as mesmas coisas por extenso. O cartão **Estado** tem o
-botão redondo da luz 💡, o mesmo que está na câmara (aceso = ligada, escuro = desligada, tracejado = o robô
-ainda não reportou a sua luz); toque nele para mudar a luz, e veja o **[separador Comando](Remote-Tab-pt)**
-para saber como o Toolkit a confirma com o robô. **WiFi / 4G** é um único cartão: a linha do WiFi primeiro,
-a linha do 4G por baixo.
 - **% de progresso** do corte atual.
 - **📡 débito da ligação** — bits por segundo em direto na ligação de rádio RTK.
+
+## Painel 🧰
+
+Os cartões **por cima do mapa** mostram as mesmas coisas por extenso: **Bateria**, **Estado**, **GPS / RTK**,
+**WiFi / 4G** (a linha do WiFi primeiro, a do 4G por baixo), **Posição**, **Progresso do corte** e **Último corte
+concluído**. Ao lado do título Painel há três botões: a **luz** redonda 💡 — a mesma que está na
+câmara (acesa = ligada, escura = desligada, tracejada = o robô ainda não reportou a sua luz); toque nela para mudar
+a luz, e veja o **[separador Comando](Remote-Tab-pt)** para saber como o Toolkit a confirma com o robô — a
+📷 **câmara**, que abre a janela da câmara em direto deste robô (também no Modo Frota: só este robô, nunca
+a grelha), e 🎯 **centrar**, que salta com o mapa para este robô. No Modo Frota cada linha tem os seus próprios três.
+
+- **▾ / ▸ expande ou recolhe** o painel. Expandido mostra todos os cartões; recolhido mostra apenas os
+  cartões que manteve, numa única faixa compacta com uma contagem — ou só a linha do título quando não manteve nenhum.
+- **Toque num cartão para o manter.** Com o painel expandido, um toque mantém o cartão na vista recolhida e dá-lhe um
+  contorno verde; toque de novo para o largar. Sem caixas de seleção. Bateria, Estado e GPS / RTK começam por estar
+  mantidos; largue-os todos e nada volta por si.
+- **O que é lembrado e onde.** Aberto ou fechado é uma escolha de visualização, por isso fica guardada neste dispositivo —
+  aberto num computador, recolhido num telemóvel até decidir o contrário. Os cartões mantidos são guardados para
+  esse robô no servidor, por isso todos os navegadores e telemóveis mostram a mesma faixa.
+- **No Modo Frota** o painel é uma árvore: uma linha por robô, cada uma com o seu próprio ▾ / ▸, cor de
+  contorno, luz 💡 e cartões. O botão Painel recolhe a árvore inteira numa só linha (quantos
+  robôs); o botão de uma linha recolhe esse robô aos seus cartões mantidos.
 
 Se a ligação à nuvem da Lymow não estiver bem, o cabeçalho di-lo com honestidade —
 «a voltar a ligar…», ou «outra aplicação está a usar esta conta» quando algo mais ocupou a
@@ -38,18 +55,28 @@ As suas zonas RTK reais, desenhadas sobre imagens de satélite ou de mapa de rua
 - **Satélite** e **Mapa de ruas** alternam de forma independente. Desligue **os dois** para esconder
   totalmente o fundo e mostrar apenas as suas zonas — completamente offline e muito mais limpo numa
   ligação lenta. A mesma escolha aplica-se ao minimapa nas vistas de câmara.
-- **🔓 Bloquear / alinhar imagens** — as fotos de satélite estão normalmente uns metros deslocadas.
-  Desbloqueie, **arraste a foto** até ficar alinhada com as suas zonas reais e volte a bloqueá-la.
-  **As suas zonas nunca se movem — só a imagem de fundo o faz**, e o alinhamento fica guardado. Pertence ao **jardim e à fonte de imagens**, não a um robô nem a um navegador: todos os navegadores que abrir, e todos os robôs no mesmo jardim, mostram a mesma foto alinhada. A foto também pode ser arrastada num telemóvel.
+- **🔓 Bloquear / alinhar imagens** — as fotografias de satélite costumam estar desviadas cerca de um metro. Desbloqueie,
+  **arraste a fotografia** até ficar alinhada com as suas zonas reais e volte a bloqueá-la. **As suas zonas
+  nunca se movem — só a imagem de fundo**. O alinhamento é **uma única definição por local**:
+  todos os robôs desse jardim, todos os navegadores, os minimapas da câmara e a ligação do telemóvel usam o mesmo
+  (um robô sem local atribuído partilha um alinhamento para toda a conta).
 - O robô, a estação e a estação base RTK são desenhados ao **tamanho real** (o robô tem 22 polegadas
   de largura) e mantêm as proporções corretas à medida que amplia. O robô desliza suavemente entre
   atualizações de GPS em vez de saltar.
 - **📷 Ícone da câmara** (canto superior direito) abre a vista em direto sem sair do mapa. A câmara já não é apenas para visualização: **Retomar / Pausa**, **Estação** (que passa a **⚠ Limpar erro** quando há um erro) e **Cancelar tarefa** ficam mesmo sobre a imagem, para que possa agir sobre o que vê — limpar um erro, enviar para a estação, cancelar — sem fechar a câmara. Um aviso indica-lhe se o robô parou devido a um erro. Um interruptor **Manter a câmara ligada** (na janela emergente e no seu ecrã inteiro) mantém a vista em direto a funcionar quando clica noutra janela ou a minimiza, em vez de parar para poupar dados — afeta apenas esta câmara, nunca o controlo remoto, e em 4G continua a usar dados móveis enquanto a janela está oculta.
 - **🎯 Centrar no robô** (mesmo por baixo do ícone da câmara) salta com o mapa para o robô e amplia
   sobre ele — para quando se deslocou para ver toda a propriedade, ou está ampliado numa zona e não
-  encontra a máquina. Só move o mapa: o robô não é tocado, e as suas sobreposições e o alinhamento das
+  encontra a máquina. No modo frota, com vários robôs no mesmo mapa, abre um seletor para escolher em que robô centrar; um robô que ainda não comunicou uma posição em direto aparece, mas a cinzento. Só move o mapa: o robô não é tocado, e as suas sobreposições e o alinhamento das
   imagens ficam como estavam. Só amplia **para dentro**, por isso tocar quando já está perto volta a
   centrar sem o puxar para trás, e não continua a seguir depois disso.
+
+### As definições do mapa recolhem-se
+
+Todos os controlos do mapa ficam num único contentor **Definições do mapa** por cima do mapa — o fundo e as
+imagens (Satélite, Mapa de ruas, fornecedor, bloqueio das imagens, mapas adicionais, recarregar) e as sobreposições
+(Cortado, Calor de precisão, Calor da ligação, Frescura, Marcação no erro). Recolhe-se até à linha do título com o ▸
+ao lado do nome. Recolher esconde os controlos, não a pintura: uma sobreposição que ligou continua no
+mapa. Lembra-se do seu estado neste dispositivo; aberto num computador, fechado num telemóvel para começar.
 
 ### Sobreposições do mapa
 
@@ -62,7 +89,7 @@ arranque e nunca mais, por isso um robô que estivesse a dormir nesse momento po
 Toolkit estivesse em funcionamento, com os seus dados em direto no ecrã. Se o estado não puder ser confirmado, o
 nome é mostrado sozinho em vez de uma palavra que não se possa garantir.
 
-Uma única fila de interruptores, logo abaixo dos controlos do mapa, controla o que é desenhado por cima. Cada um lembra-se de se o deixaste ligado.
+Uma fila de interruptores controla o que é pintado por cima. Cada um lembra-se de se o deixou ligado.
 
 | Sobreposição | O que mostra |
 |---|---|
@@ -70,25 +97,11 @@ Uma única fila de interruptores, logo abaixo dos controlos do mapa, controla o 
 | **🛰 Calor de precisão** | Quão boa é a posição de GPS/RTK em toda a sua propriedade |
 | **📡 Calor da ligação** | Quão saudável é a ligação de rádio entre a estação base RTK ↔ robô em cada ponto |
 | **🌱 Frescura** | Cada zona colorida consoante há quanto tempo foi totalmente cortada pela última vez |
-| **📍 Marcar erros** | Um marcador onde o robô encontrou um código de erro ou aviso que escolheste *(v1.58)* |
+| **📍 Marcação no erro** | Coloca um marcador onde um robô encontrou um código de falha que você escolheu — em toda a frota |
 
 **Calor de precisão** e **Calor da ligação** têm a sua própria página:
 **[Mapas de calor de RTK e da ligação](RTK-and-Link-Heat-Maps-pt)**. A **Frescura** é abordada em
 **[Calendário e agendamento](Calendar-and-Scheduling-pt)**.
-
-### Marcar erros — assinalar falhas no mapa *(v1.58)*
-
-Quando o robô para numa falha, o mais difícil pode ser encontrar **onde** aconteceu. **Marcar erros** resolve isso: coloca um marcador no mapa no ponto exato onde o robô reportou um problema.
-
-Liga-o com o interruptor **📍 Marcar erros** e depois abre o seu **⚙️** para o configurar:
-
-- Escolhe uma **cor** para os marcadores, tal como escolhes as outras cores do mapa.
-- Adiciona os **códigos de erro ou aviso** que queres ver, a partir de uma lista pendente dos códigos que o robô realmente reporta — por exemplo *E44 — Para-choques bloqueado*. Carrega em **＋** para adicionar outro, em **✕** para remover um. A lista está ordenada: primeiro os códigos de erro (**E**), depois os de aviso (**W**), cada um por ordem numérica, para encontrares um código facilmente.
-- Carrega em **Guardar**.
-
-A partir daí, sempre que o robô reportar um desses códigos surge um marcador colorido nesse ponto do mapa, sempre por cima das outras camadas. **Toca num marcador** para ver o código, a hora e a posição exata.
-
-Se o robô não tiver uma posição por satélite em direto nesse momento — muitas vezes mesmo ao parar — o marcador usa a sua **última posição conhecida** e é assinalado como **aproximado**. Cada falha marcada é também escrita no **registo de eventos** (em *Dados avançados*) com a latitude e a longitude, para localizares os pontos problemáticos do relvado. Só são mostradas as falhas ocorridas **depois** de o ligares.
 
 ### A sobreposição Cortado em detalhe
 
@@ -133,6 +146,17 @@ partir do Toolkit não são afetados. Na prática: se um corte iniciado pela apl
 meio, o Toolkit não consegue saber a que zona pertence essa pintura parcial, por isso é limpa quando
 o corte seguinte começa em vez de ser mantida. As zonas que terminam são registadas corretamente em
 qualquer dos casos.
+
+### Marcação no erro em detalhe 🧰
+
+O interruptor **📍 Marcação no erro** coloca um **marcador colorido e tocável no mapa no ponto exato onde um robô encontrou uma falha** — assim pode dirigir-se diretamente ao ponto problemático do seu relvado em vez de adivinhar onde ocorreu um erro.
+
+- Abra o seu **⚙️** e escolha os **códigos de erro ou de aviso** que lhe interessam (por exemplo *E44 — Para-choques encravado*). A lista é o mesmo catálogo de falhas que o robô comunica, por isso nunca se desvia. Prima **＋** para adicionar um código, **✕** para remover um e, depois, **Guardar**.
+- Os códigos e a cor do marcador são **globais — aplicam-se a cada robô**. Isto é o Modo frota: as falhas de cada robô aparecem **em direto** no único mapa partilhado, e cada marcador está **identificado com o robô** que a originou (passe o cursor sobre um marcador, ou toque-lhe, para ver qual é), de modo que marcadores sobrepostos nunca são ambíguos.
+- Só são marcadas as falhas que ocorrem **depois de ativar a sobreposição** — não há marcação retroativa de falhas mais antigas. Desativá-la e voltar a ativá-la reinicia a contagem.
+- Se um robô **não tiver uma posição de satélite ativa** no momento em que a falha ocorre — inativo, na base ou mesmo quando parou —, o marcador usa a **última posição conhecida** desse robô e é assinalado como **aproximado** (um contorno tracejado e um `~` no rótulo). Nunca inventa uma posição.
+- Cada falha marcada é também registada no **Registo de eventos** com a sua latitude e longitude, para que os marcadores **reapareçam após um recarregamento**.
+- Uma única **cor de marcador** para todas as falhas, definida no ⚙️ como as restantes cores do mapa, e guardada entre navegadores. Toque num marcador para ver o robô, o código, a hora e a posição exata.
 
 ### O mapa lembra-se de onde o deixou *(v1.47)*
 
@@ -187,13 +211,23 @@ vão para o **[Registo de eventos](Advanced-Data-Tab-pt)** sem o interromper.
 Todas as ações que importam (Iniciar, Cancelar, Estação) pedem primeiro uma confirmação rápida, e as
 confirmações aparecem no **centro do ecrã** para que não se possam esconder atrás de nada.
 
+## Definições do robô — ao lado do mapa ✂️
+
+As quatro definições com que cada corte é feito ficam na sua própria coluna **à direita do mapa** num
+ecrã largo (por baixo dele num telemóvel): **Altura de corte**, **Velocidade das lâminas** (Eco / Normal / Potente / Turbo
+como quatro botões), **Velocidade de corte** e **Espaçamento das passagens**. Selecione uma ou mais zonas no mapa e **Aplicar**
+guarda-as só para essas zonas; sem nada selecionado tornam-se a definição global para todas as
+zonas. Aplicar lê os valores de volta do robô antes de dizer que foram aceites.
+
 ## Definições de corte ✂️
 
-O botão **Definições de corte** no mapa abre tudo sobre *como* corta — altura, velocidade, espaçamento,
-velocidade das lâminas, padrão, ângulo, ordem de corte, voltas de perímetro, comportamento perante
-obstáculos — com uma pré-visualização em direto das faixas de corte à medida que arrasta os cursores.
-Um único botão **Guardar todas as definições** guarda tudo, e o robô passa a usá-las a partir do seu
-próximo corte.
+A caixa **Corte e agendamento** — por baixo do mapa num ecrã largo, a seguir a Definições do robô num telemóvel —
+tem o botão **Parâmetros de corte**, **Agendar um corte**, **Várias passagens (recuperação)** e **Ajustar o desvio do ângulo
+de corte**. Parâmetros de corte abre tudo o resto sobre *como* corta, em quatro grupos que se abrem
+ou recolhem com o ▸ ao lado dos seus nomes — **Padrão de corte** (padrão, ângulo,
+ordem de corte, pré-visualização das faixas em direto), **Obstáculos**, **Perímetro** (voltas de contorno e direção) e
+**Definições dos corredores**. Cada grupo lembra-se se o deixou aberto, neste dispositivo. Um único botão
+**Guardar todas as definições** guarda tudo, e o robô passa a usá-las a partir do seu próximo corte.
 
 Há uma regra que decide se uma definição é guardada em zonas específicas ou em tudo, e vale a pena
 percebê-la antes de alterar seja o que for:

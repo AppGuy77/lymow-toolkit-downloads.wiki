@@ -74,8 +74,8 @@ no jauna; izslēgšana to neatspējo.
 
 ## Pierakstīšanās ar Google vai Apple
 
-Pierakstīšanās ar e-pastu un paroli vienkārši strādā. **„Pierakstīties ar Google”** un **„Pierakstīties ar Apple”** vajadzīga pārlūkprogramma, kas uztver
-pierakstīšanās atbildi, un `install.sh` to iestata jūsu vietā:
+Pierakstīšanās ar e-pastu un paroli vienkārši strādā. Opcijām **„Pierakstīties ar Google”** un **„Pierakstīties ar Apple”** ir vajadzīga
+pārlūkprogramma, kas uztver pierakstīšanās atbildi, un `install.sh` to iestata jūsu vietā:
 
 - Tas izveido mazu palīglietotni — **„Lymow Sign-In.app”**, kas tiek radīta tieši jūsu Mac datorā instalēšanas
   laikā — un tā uztver atbildi. Pirmajā reizē pārlūkprogramma prasa atļauju atvērt

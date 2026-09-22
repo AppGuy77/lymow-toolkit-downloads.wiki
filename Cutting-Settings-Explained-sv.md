@@ -196,23 +196,26 @@ korsklipper, och **Klipp varje omgång i en annan vinkel** fördelar ut omgånga
 från 0°). Den rutan är otillgänglig bara när det inte finns något att rotera från — en Optimerad vinkel utan
 någon korsklippningsomgång.
 
-## ⟳ Justera klippvinkelns förskjutning 🧰
+## 🔄 Justera klippvinkelförskjutning — lägg aldrig samma ränder två gånger 🧰
 
-Alldeles bredvid **Flera omgångar** finns **Justera klippvinkelns förskjutning**. Slå på det, välj hur många grader, och
-klipparen vrider sin klippvinkel med så mycket efter **varje avslutad klippning** — så att den aldrig lägger sina ränder
-på samma sätt två gånger. Med tiden jämnar det ut resultatet och hjälper till att förhindra hjulspår.
+Bredvid **Klippning i flera omgångar** på Karta-fliken finns **Justera klippvinkelförskjutning**. Slå på den så
+**förskjuter klipparen sin klippvinkel en aning efter varje slutförd klippning**, så att den aldrig klipper i samma
+riktning två gånger i rad — resultatet jämnas ut och hjulspår blir mindre troliga.
 
-- Den **första** klippningen i en zon klipps i dess normala vinkel — dess fasta vinkel, eller, för en **Optimerad** zon,
-  den riktning som Toolkit räknar ut att klipparen skulle välja.
-- Varje efterföljande klippning vrids så många grader till och börjar om vid 180°.
-- **Varje zon vrider utifrån sin egen vinkel.** Zoner som är inställda på **Schackbräde** eller **Adaptiv sicksack** lämnas
-  ifred — de mönstren väljer sin egen riktning och kan inte ta en fast vinkel, så kryssrutan gråtonas
-  och talar om varför när en av de zonerna (eller ditt globala mönster) är vald.
-- **Ändra en zons eller den globala klippvinkeln** så börjar nästa klippning om från den nya inställningen.
-- **Återställ** sätter tillbaka varje zon till sin startvinkel.
+Den fungerar **per zon, precis som alla andra klippinställningar**: **markera zoner** på kartan för att ställa in
+den för bara de zonerna, eller **markera ingenting** för att ställa in **standard för alla andra zoner**. En zon
+som du har anpassat vinner alltid över standarden.
 
-Händelseloggen anger den exakta vinkeln vid varje klippning (t.ex. *Klippvinkelns förskjutning → Front Yard: 168° vid denna klippning*), så att du
-kan följa förändringen. Den körs **i stället för** en ikappklippning i flera omgångar, inte parallellt med den.
+- **Rotera varje klippning med** — hur många grader varje klippning ska förskjutas (**1–179°**). Vinkeln slår runt vid 180°.
+- En zon som är inställd på **Optimerad** roterar från den riktning klipparen skulle välja, så att även
+  zoner med automatisk vinkel varierar.
+- **Schackbräde**- och **Adaptiv sicksack**-zoner lämnas ifred — de mönstren väljer sin egen
+  riktning.
+- **Återställ rotation** återför varje berörd zon till dess ursprungliga vinkel; rotationen fortsätter sedan därifrån.
+
+Den körs **i stället för** en ikapp-körning med flera omgångar, inte vid sidan av. **[Schemaläggaren](Calendar-and-Scheduling-sv)**
+har samma idé för återkommande klippningar: **Rotera klippvinkeln varje körning** låter dig nu välja rotationen
+per körning (1–179°) i stället för fasta 30°.
 
 ## Praktiska recept
 
@@ -221,9 +224,9 @@ Flera omgångar, 3 omgångar, höjder som trappas ned (t.ex. hög → mellan →
 *Klipp varje omgång i en annan vinkel*, Kant = *Endast sista omgången*.
 
 **”Jag vill ha ränder som inte sliter in ett mönster i gräsmattan.”**
-Slå på **⟳ Justera klippvinkelns förskjutning** (på kartan, bredvid Flera omgångar) och välj hur många grader
-klippvinkeln ska vridas efter varje klippning — klipparen lägger aldrig samma ränder två gånger. För schemalagda klippningar slår du på
-**Vrid klippvinkeln varje körning** i **[schemaläggaren](Calendar-and-Scheduling-sv)** och ställer in värdet.
+Slå på **Justera klippvinkelförskjutning** på Karta-fliken och välj hur många grader varje klippning ska förskjutas; eller använd för
+schemalagda klippningar **[schemaläggarens](Calendar-and-Scheduling-sv)** **Rotera klippvinkeln varje körning**
+med den rotation du vill ha.
 
 **”En zon är sträv och en är ett paradnummer.”**
 Markera den sträva zonen → sätt en högre klipphöjd, Power-kniv, bredare banavstånd → Spara. Markera

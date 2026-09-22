@@ -133,10 +133,6 @@ näet eron todellisen ongelman ja hiljaisen hetken välillä.
 
 ---
 
-## 🔴 Otsikkorivi sanoo "leikkuria ei ole valittu", "yhteyttä ei saatu" tai "uudelleenyhdistäminen ei onnistunut uudelleenkäynnistyksen jälkeen"
-
-Otsikkorivi kertoo todellisen tilan yhden sanan "offline" sijaan. **"leikkuria ei ole valittu — valitse yksi yllä"** tarkoittaa, että tässä Toolkitissä ei ole vielä valittu mitään: valitse leikkuri luettelosta. **"yhdistetään…"** tarkoittaa, että valintaasi yhdistetään. **"yhteyttä ei saatu: …"** ja **"uudelleenyhdistäminen ei onnistunut uudelleenkäynnistyksen jälkeen: …"** kantavat syyn, jonka Toolkit sai pilvestä — vanhentunut kirjautuminen, ei internetiä tai toinen sovellus pitää tilin yhteyttä — ja sama syy on Toolkitin lokissa. Selain, jota ei ole koskaan avattu Toolkitiisi (puhelin, etälinkki, toinen tietokone), avautuu samaan leikkuriin kuin kaikki muut selaimet, joten siellä ei pitäisi tarvita valita.
-
 ## 🎯 Alue leikataan väärällä kuviolla tai asetuksilla
 
 Ennen versiota v1.50.3 leikkuun aloittaminen saattoi huomaamatta pyyhkiä osan alueen leikkurille tallennetuista
@@ -178,16 +174,19 @@ leikkurilla” kaikkine arvoineen, joita alue oikeasti käyttää.
    Leikkurissasi tai Toolkitissa ei ole mitään vikaa, kun näin käy: **4G toimii edelleen**, koska
    se kulkee pilven kautta eikä oman verkkosi läpi.
 
-2c. **HEIKKO Wi-Fi-signaali on eri ongelma.** Jos Toolkit sanoo *”Wi-Fi-signaali liian heikko
-   videolle”* lukemalla, joka on 5 dBm tai enemmän Wi-Fi-tasosi alapuolella (**Asetukset → Kamera**;
-   -75 dBm oletuksella -70), mikään reitittimen asetus ei auta — leikkurin oma Wi-Fi on siellä, missä
-   se seisoo, liian heikko kantamaan videovirtaa. Siirrä leikkuri lähemmäs, lisää tukiasema/toistin
-   nurmikon lähelle, käytä kameraan 4G:tä — tai laske tasoa, jos kuva oikeasti toimii sillä
-   signaalilla pihallasi. (Telemetria ja komennot ovat pieniä ja selviävät heikosta yhteydestä kauan
-   sen jälkeen, kun video pysähtyy.)
-3. **Pakottaminen.** **Kamerayhteys**-säätimellä (Automaattinen / WiFi / 4G) voit valita. Jos
-   leikkurisi toimii aina vain mobiiliverkossa, aseta **4G**.
-3b. **”Toolkitin kautta” tarkoittaa välitystä** (v1.56.2). Kodin ulkopuolella, Home Assistantin tai Nabu Casan
+2c. **HEIKKO WiFi-signaali on eri ongelma.** Jos Toolkit sanoo *”WiFi-signaali liian heikko
+   videolle”* lukemalla **-75 dBm** tai sen alle, mikään reitittimen asetus ei auta — leikkurin oma
+   WiFi on liian heikko välittämään videokuvaa sieltä, missä se seisoo. Siirrä leikkuri lähemmäs, lisää
+   tukiasema/toistin nurmikon lähelle tai käytä kameralle 4G:tä. (Telemetria ja komennot ovat
+   pieniä ja kestävät heikon yhteyden vielä pitkään videon katkettua.)
+3. **Pakottaminen.** **Kamerayhteys**-valinnalla (Auto / Wi-Fi / 4G) valitset itse. Jos leikkurisi toimii
+   aina vain mobiiliverkossa, aseta **4G**. Valinta on leikkurikohtainen ja sama Kauko-ohjaus-välilehdellä,
+   Yleiskuvan kamerassa ja ruudukossa, jokaisella laitteella jolla kirjaudut sisään.
+3b. **Hylätty kuva kertoo syyn.** Kun Toolkit ei näytä WiFi-kuvaa, tila nimeää syyn — esimerkiksi että leikkuri
+   ei ole vielä ilmoittanut omaa osoitettaan ja pilven tieto siitä on toisen leikkurin osoite — ja se yrittää
+   uudelleen itsestään heti kun leikkuri vastaa. Yleinen neuvo ”sama verkko / multicast” näkyy vain, kun mikään
+   ei vastannut lainkaan.
+3c. **”Toolkitin kautta” tarkoittaa välitystä** (v2.1.8). Kodin ulkopuolella, Home Assistantin tai Nabu Casan
    kautta tai kun suora yhteys ei muodostunut, Toolkit hakee kameran kuvan kotiverkkosi kautta ja välittää sen sinulle.
    Jos tila sanoo *”WiFi Toolkitin kautta hylättiin: …”*, sen perässä tulevat sanat ovat Toolkitin oma syy —
    esimerkiksi että data-asema on täynnä (Toolkit kertoo vapaan tilansa). Jos iPhone näyttää **”Napauta
@@ -195,13 +194,8 @@ leikkurilla” kaikkine arvoineen, joita alue oikeasti käyttää.
    tietokone tavallisella `http://`-sivulla toistaa välityksen WebRTC:llä Toolkit-tietokoneen portin 8788 kautta; *”ei
    tavoittanut Toolkit-tietokoneen videoporttia”* tarkoittaa, että portti on estetty Toolkit-tietokoneen
    palomuurissa (Windows-asennusohjelma avaa sen; Docker Desktop tarvitsee compose-tiedoston `8788`-määritykset).
-4. **Se yhdistää uudelleen itsestään.** *(v1.55)* Kadonnutta tai jähmettynyttä kuvaa yritetään
-   uudelleen 5 sekunnin välein jokaisessa yhteystilassa — vain Wi-Fi odottaa, kunnes leikkurin
-   Wi-Fi-signaali saavuttaa Wi-Fi-tasosi, vain 4G yrittää uudelleen ajallaan (tai vain asettamasi
-   4G-tason yläpuolella) — ja tilarivi näyttää lukeman ja tason, jota se odottaa. *(v1.56)* Nämä tasot
-   ja säännön, jolla Automaattinen jättää Wi-Fin (pudonneet kuvat tai Wi-Fi-signaalitaso), asetat
-   itse kohdassa **Asetukset → Kamera**, leikkurikohtaisesti. Leikkuri, joka toimii -85 dBm:ssä
-   kauimmaisessa nurkassa, tarvitsee vain matalamman tason.
+4. **Se yrittää itse kerran uudelleen** 4G:llä ja sanoo sitten suoraan, ettei se käynnistynyt, sen sijaan
+   että pyörisi loputtomiin. Kesken lähetyksen katkeava kuva ilmoittaa **”yhteys katkesi”**.
 5. **macOS:ssä tai Linuxissa WiFi-kamera ei toiminut ennen versiota v1.44.0 lainkaan.** Sen tarvitsemaa
    komponenttia (ffmpeg) ei ollut asennettu, joten se turvautui hiljaa **4G:hen — mobiilidataan** jokaisessa
    istunnossa. Päivitys korjaa sen — ja versiosta v1.50.2 alkaen ffmpegiä ei käytetä lainkaan: WiFi-kamera toimii
@@ -241,9 +235,17 @@ luoda, ja **Etäkäyttö**-kytkimen (QR-painikkeen vieressä) on oltava pääll�
 
 **Etäkäyttö**-kytkimen vieressä oleva merkki vaihtelee muutaman sekunnin välein ⌛ Käynnistyy ja ❌ Palvelu ei ole käynnissä välillä — ja silti mower-xxxx-osoite aukeaa yhä puhelimessasi.
 
-Ennen versiota **v1.59.1** välityspalvelin säilytti vain yhden avaimen Lymow-tiliä kohti. Kun kaksi Toolkitia oli kirjautuneena samalle tilille — Home Assistant -lisäosa ja PC, tai uusi PC vanhan yhä käydessä — kumpikin pudotti toisen välityspalvelimelta noin 30 sekunnin välein, ja osoitteesi toimi edelleen siitä Toolkitista, joka piti sitä sillä hetkellä. Vilkkuva Toolkit oli se, joka hylättiin.
+Ennen versiota **v2.7.0** välityspalvelin säilytti vain yhden avaimen Lymow-tiliä kohti. Kun kaksi Toolkitia oli
+kirjautuneena samalle tilille — Home Assistant -lisäosa ja PC, tai uusi PC vanhan yhä käydessä — kumpikin pudotti toisen
+välityspalvelimelta noin 30 sekunnin välein, ja osoitteesi toimi edelleen siitä Toolkitista, joka piti sitä sillä
+hetkellä. Vilkkuva Toolkit oli se, joka hylättiin.
 
-**Päivitä versioon v1.59.1 tai uudempaan.** Molemmat Toolkitit pysyvät nyt rekisteröityinä, ja merkki kertoo, mitä oikeasti tapahtuu: **Välityspalvelin hylkäsi avaimen — rekisteröidään uudelleen** korjaantuu itsestään noin 30 sekunnissa; **Osoite on toisen Toolkitin käytössä tällä tilillä** tarkoittaa, että toinen Toolkit pitää osoitettasi (vain yksi voi kerrallaan, ja tämä tarkistaa uudelleen 30 sekunnin välein); **Välityspalvelin ei tavoitettavissa** tarkoittaa, että tämä tietokone ei juuri nyt tavoita välityspalvelinta. Jos tarkoitit käyttää vain yhtä Toolkitia, kirjaudu ulos siitä, jota et enää käytä — tai poista se. Kaikki yksityiskohdat sivulla **[Etäkäyttö ja puhelin](Remote-Access-and-Phone-fi)**.
+**Päivitä versioon v2.7.0 tai uudempaan.** Molemmat Toolkitit pysyvät nyt rekisteröityinä, ja merkki kertoo, mitä
+oikeasti tapahtuu: **Välityspalvelin hylkäsi avaimen — rekisteröidään uudelleen** korjaantuu itsestään noin 30 sekunnissa;
+**Osoite on toisen Toolkitin käytössä tällä tilillä** tarkoittaa, että toinen Toolkit pitää osoitettasi (vain yksi voi
+kerrallaan, ja tämä tarkistaa uudelleen 30 sekunnin välein); **Välityspalvelin ei tavoitettavissa** tarkoittaa, että tämä
+tietokone ei juuri nyt tavoita välityspalvelinta. Jos tarkoitit käyttää vain yhtä Toolkitia, kirjaudu ulos siitä, jota et
+enää käytä — tai poista se. Kaikki yksityiskohdat sivulla **[Etäkäyttö ja puhelin](Remote-Access-and-Phone-fi)**.
 
 ---
 
@@ -323,7 +325,7 @@ uudelleenkäynnistyksen jälkeen.
 sekä paikannus että radioyhteys ovat juuri siinä heikkoja. Nosta **Ohita latausaseman lähellä** -arvoa — molemmilla vahdeilla on
 sellainen, enintään 100 m.
 
-**Se keskeytyi muutama sekunti latausasemalta lähdön jälkeen ”Yksittäispiste” näytöllä, ja virallinen sovellus sanoi Kiinnitetty.** Ennen versiota v1.56.3 tarkkuusvalvonta arvioi vain leikkurin paikannuslippua, ja se lippu näyttää Yksittäispiste 5–30 sekuntia jokaisen lähdön jälkeen, vaikka RTK-vastaanotin pysyy kiinnitettynä senttimetritarkkuudella. Versiosta v1.56.3 alkaen tuomio tulee molemmista lukemista, joten päivitä. Jos se toistuu, avaa RTK-lokit: rivi, jossa **Paik. laatu** on 1 ja **RTK** 2, on tuo notkahdus, jonka vastaanotin takasi; rivi, jossa **Paikannus** on 0 tai 1 ja **RTK** 0, on todellinen paikannuksen menetys siinä kohdassa.
+**Se keskeytyi muutama sekunti latausasemalta lähdön jälkeen ”Vain GPS” näytöllä, ja virallinen sovellus sanoi Kiinnitetty.** Ennen versiota v2.2.2 tarkkuusvalvonta arvioi vain leikkurin paikannuslippua, ja se lippu näyttää Vain GPS 5–30 sekuntia jokaisen lähdön jälkeen, vaikka RTK-vastaanotin pysyy kiinnitettynä senttimetritarkkuudella. Versiosta v2.2.2 alkaen tuomio tulee molemmista lukemista, joten päivitä. Jos se toistuu, avaa RTK-lokit: rivi, jossa **Paik. laatu** on 1 ja **RTK** 2, on tuo notkahdus, jonka vastaanotin takasi; rivi, jossa **Paikannus** on 0 tai 1 ja **RTK** 0, on todellinen paikannuksen menetys siinä kohdassa.
 
 **Asetin löysän rajan, ja se keskeyttää silti.** Versiota v1.39 vanhemmissa hyvin heikko lukema sai
 Toolkitin punnitsemaan suurinta osaa kiinteistöstä kerralla ja soveltamaan tiukinta mistä tahansa löytämäänsä rajaa, joten
@@ -333,10 +335,14 @@ juuri sille kohdalle asetettu löysä raja ei voinut koskaan tulla voimaan. Päi
 **Se ei keskeytä koskaan.** Varmista, että vahdin pääkytkin on päällä ⚙️-ikkunassa ja että Toolkit
 on oikeasti käynnissä — vahdit toimivat vain silloin.
 
+**Satunnaisia keskeytyksiä, molemmat RTK-vahdit pois, ei mitään virallisesta sovelluksesta, Jatka toimii aina.** Se oli vastussääntö. Leikkuri ilmoittaa ”jumissa – irrottautuu” aina, kun se peruuttaa ja kääntyy päästäkseen jonkin ohi, ja jokainen versio ennen v2.2.3:a keskeytti sen heti, kun tila ilmestyi — katkaisten liikkeen, jonka leikkuri olisi saanut itse päätökseen — ja kun automaattinen jatkaminen oli pois, se jäi keskeytettynä seisomaan ilman vikakoodia (siis ilman sovelluksen ilmoitusta). Huonon RTK:n paikat pahentavat asiaa: siellä leikkuri poikkeaa ja luistaa enemmän. Versiosta v2.2.3 alkaen sääntö antaa leikkurille ensin **30 sekuntia** irrottautua itse, kuten virallinen sovellus tekee. Päivitä ja avaa sitten tapahtumaloki: jokainen rivi **Leikkuu keskeytetty** kertoo nyt, **kuka keskeytti** — Toolkit (ja mikä sääntö, vahti tai painike) tai ”ei Toolkitin komentama”, mikä tarkoittaa, että leikkuri keskeytti itse tai toinen sovellus teki sen. Se rivi on ensimmäinen luettava asia missä tahansa odottamattomassa keskeytyksessä.
+
 ## 🎮 Kauko-ohjaus lopetti leikkuuni
 
 Korjattu versiossa v1.41. Manuaaliohjauksesta poistuminen peruutti aiemmin leikkuun ja hylkäsi sen edistymisen. Nyt se
 **keskeyttää** leikkuun sen sijaan, joten painat **Jatka**, ja se jatkaa siitä.
+
+Versiosta v2.2.3 alkaen tuo keskeytys tapahtuu vain, kun leikkuri todella oli kauko-ohjauksessa. Home Assistantin pysäytys-, telakointi- ja peruutustoiminnot vievät leikkurin varmuuden vuoksi myös pois kauko-ohjaustilasta, ja ennen v2.2.3:a tuo vaihe keskeytti leikkurin, joka vain leikkasi. Tapahtumaloki sanoo joko **Kauko-ohjaus lopetettu — leikkuu keskeytetty** tai **Kauko-ohjaus lopetettu — leikkuuta ei keskeytetty**.
 
 ## 🔒 ”Update check failed — certificate verify failed”
 
@@ -378,8 +384,6 @@ Jos tiedostoa ei voida lukea, Toolkit sanoo sen sen sijaan, että jättäisi sen
   sen sijaan, että väittäisi onnistuneensa.
 
 ---
-
-Kaikki asettamasi tallennetaan Toolkitiin itseensä, joten se seuraa sinua jokaiseen selaimeen ja puhelimeen: kartan ulkoasu (satelliitti, katukartta, kuvalähde), peittokuvat, kauko-ohjauksen ajonopeus, ohjaimen koko ja muistettu leikkuukorkeus, kameran keep-alive ja kiinnitetyt ohjaimet, kalenterinäkymä, avoinna oleva Asetukset-osio, leikkuujärjestys ja monikierrosajon kierrokset. Selain, joka asetti kartan ulkoasun ennen versiota v1.54.2, luovuttaa nämä valinnat Toolkitille seuraavan avauksen yhteydessä.
 
 ## 🪟 Windows Defender merkitsi asennusohjelman
 

@@ -13,92 +13,110 @@ Jie veikia kartu, ir kiekvieną galite naudoti atskirai. Šis puslapis skirtas a
 
 ---
 
+> **Neturite Home Assistant?** Tie patys pranešimai pasiekia jūsų telefoną be programėlės ir be Home Assistant:
+> **[Tiesioginiai pranešimai](Push-Notifications-lt)**. Vienu metu vienas kanalas — įjungus vieną, kitas išjungiamas.
+
 ## Ką gaunate
 
 Įrenginys su maždaug **70 elementų**: akumuliatorius, būsena ir klaidos, RTK pozicija, tikslumas, palydovai ir korekcijos amžius, WiFi arba 4G su signalo stiprumu, pjovimo aukštis, peilių ir važiavimo greitis, sesijos plotas, laikas ir eiga, bendros viso naudojimo sumos, žemėlapių sąrašas, programinės aparatinės įrangos ir serijos numeriai.
 
-**RTK fix** yra Toolkit sprendimas, o ne neapdorota žymė: vejapjovės pozicionavimo žymė, pakelta paties RTK imtuvo šviežiu rodmeniu, kai jis sako Fiksuota arba Float — ta pati reikšmė, kurią vertina tikslumo apsauga (v1.56.3). Neapdorota žymė tebėra pasiekiama kaip **Position quality**.
+**RTK fix** yra Toolkit sprendimas, o ne neapdorota žymė: vejapjovės pozicionavimo žymė, pakelta paties RTK imtuvo šviežiu rodmeniu, kai jis sako Fiksuota arba Float — ta pati reikšmė, kurią vertina tikslumo apsauga (v2.2.2). Neapdorota žymė tebėra pasiekiama kaip **Position quality**.
 
 Du naudingiausi yra **Dabartinė zona** ir **Dabartinis koridorius**. Vejapjovė nė vieno iš jų nepraneša — Toolkit juos apskaičiuoja pagal jos padėtį jūsų žemėlapyje. Ten, kur zonos persidengia, Dabartinė zona yra ta, kuri šiuo metu pjaunama — zona, kurią vykstantis pjovimas pasirinko ir dar nebaigė — o ne bet kuris daugiakampis, kuriame vejapjovė atsitiktinai yra. Įsijungiantis **Stotelės koridoriuje** yra puikus garažo vartų paleidiklis, kur kas geresnis nei spėjimas vien iš būsenos.
 
-Įjungus **valdymą** (pagal numatymą išjungta) pridedama: Į stotelę, Į stotelę ir atšaukti užduotį, Atšaukti užduotį, Pašalinti klaidą, Savitikra, WiFi/4G jungiklis, Šviesų jungiklis, Pjovimo aukščio valdiklis ir važiavimo mygtukai. **Gamyklinių nustatymų atkūrimas niekada neteikiamas.**
+Įjungus **valdymą** pridedama: vejapjovės elementas (paleisti, pristabdyti, į stotelę), Į stotelę, Į stotelę ir atšaukti užduotį, Atšaukti užduotį, Pašalinti klaidą, Savitikra, WiFi/4G jungiklis ir Šviesų jungiklis, kad jūsų automatizacijos ir pranešimų mygtukai galėtų valdyti vejapjovę. Nuotolinis vairavimas nėra Home Assistant elementas: tai paties Toolkit nuotolinio valdymo rodinys valdymo skydelyje. **Gamyklinių nustatymų atkūrimas niekada neteikiamas.**
 
 > Nuo v1.50.2 nebėra atskiro kameros elemento ar kameros jungiklio — tiesioginė kamera yra
 > valdymo skydelio nuotolinio valdymo kortelėje (paties Toolkit Nuotolinio valdymo kortelė, įterpta žemiau). Jei turėjote seną
 > kameros elementą, atnaujinimas jį už jus pašalina.
 
+---
+
+## Įjungimas
+
+**Nustatymai → Home Assistant** turi du konteinerius, kiekvieną su savo jungikliu. **Telefono pranešimai** yra viršuje ir
+nieko daugiau nereikalauja. **Home Assistant ir automatizacijos** yra po juo: vienas jungiklis, **Įjungti Home Assistant ir automatizacijas**.
+
+Home Assistant su tokiais įrenginiais bendrauja per MQTT, todėl jai reikia brokerio: priedo **Mosquitto broker**.
+
+- **Home Assistant priede:** jei Mosquitto dar neįdiegtas, virš jungiklio yra mygtukas **Įdiegti Mosquitto**, kuris
+  atveria priedo puslapį naujame lange; jungiklis lieka pilkas, kol Mosquitto nepaleistas, o tada pats atgyja be
+  perkrovimo. Įjungus, priedas pats paima brokerio prisijungimą iš Home Assistant Supervisor,
+  prideda MQTT integraciją, sritį Veja ir valdymo skydelį. Jokio adreso, jokio slaptažodžio, jokio prieigos rakto.
+- **Windows, Docker, Linux ar macOS:** atverkite **Home Assistant adresas ir prieigos raktas** virš jungiklio ir pirmiausia įveskite
+  juos (raktas gaunamas jūsų Home Assistant profilyje → Security → Long-lived access tokens). Tada jungiklis
+  viską nustato pats, o jei jūsų Home Assistant turi priedus, per tą raktą įdiegia ir paleidžia Mosquitto.
+
+**Prieš įsijungdamas** Toolkit ieško visko, kas galėtų kirstis, ir prašo jūsų patvirtinti: Lymow-HA
+integracija (ji ir Toolkit dalijasi vienu Lymow debesies ryšiu ir išmeta vienas kitą), automatizacijos,
+jau nurodančios Lymow, MQTT integracija, nukreipta į kitą brokerį — ir ankstesnis Toolkit diegimas, kurio vejapjovių
+įrenginiai, valdymo skydeliai ir sritis Veja panaudojami vietoje, o seni brokerio prisijungimai pašalinami.
+
+**Jis pasitaiso pats.** Kiekvieno paleidimo metu, kai tik vejapjovė prisijungia, Toolkit patikrina, ar Home Assistant atsako, ar
+brokeris priima išsaugotą prisijungimą ir ar yra vejapjovės elementai, o jei kas nors ne taip, pats iš naujo atlieka
+sąranką. Vienintelis dalykas, kurio jis negali pataisyti, — raktas, kurį Home Assistant atmeta: skydelis tai pasako ir prašo
+naujo. Jums niekada nereikia valyti duomenų ir pradėti iš naujo.
+
+## Kokį valdymo skydelį jis sukuria
+
+Po vieną valdymo skydelį kiekvienai vejapjovei, pavadintą pagal vejapjovę: apžvalgos eilutė su akumuliatoriumi, būsena ir klaidomis, o po ja
+paties Toolkit **nuotolinio valdymo rodinys** — tiesioginė kamera ir vairalazdė — įterptas iš Toolkit. Nieko daugiau: nuotolinis
+vairavimas per Home Assistant elementus nevyksta, nėra nei važiavimo mygtukų, nei kortelių „Kur ji yra“ ir
+„Valdikliai“. Kiekvienas elementas tebėra vejapjovės įrenginio puslapyje ir Apžvalgoje jūsų automatizacijoms.
+
+Windows, Docker, Linux ir macOS sistemose valdymo skydelis yra Home Assistant šoninėje juostoje su roboto piktograma. Priede
+šoninės juostos įrašas yra pats Toolkit, todėl valdymo skydelis pasiekiamas iš Apžvalgos arba per jo adresą.
+
 ## Telefono pranešimai
 
-Kai įjungta **Skelbti į Home Assistant**, Toolkit kiekvieną vejapjovės judesį siunčia kaip tiesioginį pranešimą į jūsų telefono Home Assistant programėlę: pradėjo pjauti, pasiekė pjovimui pasirinktą zoną ir pradėjo ją pjauti (zonos, per kurias ji pakeliui tik pravažiuoja, neskelbiamos), zona baigta, eigos gairės, pjovimas baigtas su suvestinėmis, grįžta į stotelę, vėl stotelėje, visiškai įkrauta, pristabdyta, klaidos su gedimo pavadinimu, įstrigo, pakelta, neprisijungusi — ir tai, ką padarė pats Toolkit (suplanuotas paleidimas, automatinis tęsimas, RTK arba ryšio sargo pauzė, į stotelę dėl senkančio akumuliatoriaus, saugos sustabdymas). Kiekviena žinutė įvardija vejapjovę, todėl parkui skaitoma „Johnny 5: vėl stotelėje, kraunasi (62%)“.
+**Nustatymai → Home Assistant → Telefono pranešimai** — savas konteineris su savu jungikliu (v1.60.2). Jam
+**nereikia** nei „Skelbti į Home Assistant“, nei brokerio, nei jokios sąrankos: pranešimai eina per patį Home Assistant į
+kiekvieną telefoną su Home Assistant Companion programėle. Priede nieko nustatyti iš viso nereikia; Windows,
+Docker ar Linux sistemose naudojamas Home Assistant adresas ir prieigos raktas iš žemiau esančio konteinerio „Elementai ir valdymo skydelis“.
 
-Jie eina per patį Home Assistant į kiekvieną telefoną su Home Assistant Companion programėle (priede prieigos rakto nereikia). **Nustatymai → Home Assistant → Telefono pranešimai** leidžia pasirinkti telefonus, įjungti ar išjungti keturias įvykių grupes, nustatyti eigos gaires ir visiško įkrovimo lygį bei paspausti **Siųsti bandomąjį pranešimą**, kad tiksliai matytumėte, ką Home Assistant atsakė.
+Žinutės sąmoningai trumpos — telefonas kaip pavadinimą rodo vejapjovės vardą, o tekste sakoma, ką ji daro:
 
-**Kiekvienas pranešimas turi savo jungiklį** (v1.56.2). **Pasirinkti pranešimus…** atveria visą 66 žinučių, kurias Toolkit gali siųsti, sąrašą — po eilutę kiekvienai žinutei, ne tik keturias grupes — kiekviena su savo įjungimo jungikliu, tiksliu tekstu, kurį parodys telefonas, ir mygtuku **Bandyti**, kuris tą vieną žinutę tuoj pat išsiunčia į jūsų telefonus. Kiekvienai grupei „Visus įjungti“ / „Visus išjungti“, „Numatytieji“ ir paieškos laukelis; skaičius šalia mygtuko rodo, kiek jų įjungta. Tai vienas sąrašas visai paskyrai, saugomas Toolkit, todėl kiekvienoje naršyklėje matomas tas pats. Žinutė siunčiama tik tada, kai įjungti tiesioginiai pranešimai, įjungta jos grupė ir įjungtas jos pačios jungiklis; įvykio esybė vis tiek suveikia kiekvienam įvykiui. Žinutės, jų veiksmų mygtukai ir pavyzdiniai tekstai pateikiami Nustatymuose pasirinkta kalba. Mygtukai **Pristabdyti, Tęsti, Į stotelę, Atšaukti užduotį ir Pašalinti klaidą** yra pranešime ir naudoja tą patį komandų kelią kaip skydelio mygtukai, todėl jiems reikia **Leisti Home Assistant valdyti vejapjovę**. Kiekvienas įvykis taip pat sukelia Home Assistant **įvykio esybę** kiekvienai vejapjovei jūsų automatizacijoms ir garsiakalbių pranešimams.
+| Pjovimas | Stotelė ir įkrovimas | Problemos | Toolkit veiksmai |
+|---|---|---|---|
+| Užduotis pradėta (su tvarkaraščio pavadinimu) | Grįžta į stotelę (41%) | Klaida: Užstrigo peilių variklis | Tvarkaraštis „Darbo dienos“ nepavyko: … |
+| Tęsiama užduotis: Galinė veja | Grįžta į stotelę įsikrauti (18%) | AVARINIS SUSTABDYMAS | Toolkit atnaujintas į 1.60.2 |
+| Galinė veja baigta | Stotelėje, kraunasi (41%) | Klaida pašalinta | Toolkit atnaujinimas nepavyko |
+| Užduotis baigta: 3 zonos, 412 m², 58 min (41%) | Visiškai įkrauta | Įstrigo zonoje Galinė veja | Reikia jūsų: automatinis tęsimas pasidavė |
+| Pristabdyta zonoje Galinė veja / Pristabdyta: žemas RTK | Sustojo kieme | Pakelta | PAUZĖ NEPATVIRTINTA, vis dar pjauna |
+| | Lietus, grįžta į stotelę | Neprisijungusi / Vėl prisijungusi | Saugos apsauga: RTK tikslumas nepavyko |
+| | | Geotvoros užraktas | Grįžta į stotelę, akumuliatorius 15% |
+| | | Įkrovimo sutrikimas | Saugos sustabdymas: … |
+| | | Vejapjovės pranešimas nr. 14 | Praėjimas 1 iš 2 baigtas / Kelių praėjimų pjovimas sustabdytas: … |
+| | | | Vėl prisijunkite prie Lymow |
 
-Siunčiami ir pačios vejapjovės pranešimai — aptiktas lietus, įkrovimo sutrikimas, geotvoros užraktas, nauja programinė įranga, jos pačios suplanuotas startas, stotelėje dėl klaidos — kiekvienas su savo eilute sąraše, toje grupėje, kuriai priklauso.
+Priežastis ir pasekmė — vienas pranešimas: kai Toolkit pristabdo vejapjovę dėl RTK tikslumo ar dingusio bazės ryšio, eilutė
+„Pristabdyta“ nurodo priežastį, o pačios vejapjovės „Pristabdyta“ po akimirkos nekartojama; Toolkit atliktas tęsimas
+keliauja eilutėje „Tęsiama užduotis“ („Tęsiama užduotis: Galinė veja, RTK atsistatė“). **Tęsiama užduotis** įvardija pirmą užduoties zoną,
+kurios vejapjovė dar nebaigė — kur ji keliauja, net kai išvažiuoja iš stotelės. Įkrovimo pertrauka užduoties viduryje — du
+pranešimai, „Grįžta į stotelę įsikrauti“ ir „Tęsiama užduotis“; „Stotelėje“ ir „Visiškai įkrauta“ jai nekartojami. Kai baigtos visos
+užduoties zonos, kelionė atgal yra „Užduotis baigta“ su suvestinėmis. „Klaida“ dešimt sekundžių laukia gedimo pavadinimo.
+
+**Kiekvienas pranešimas turi savo jungiklį.** **Pasirinkti pranešimus…** atveria visą 31 žinutės sąrašą — po eilutę
+kiekvienai žinutei, kiekviena su savo įjungimo jungikliu, tiksliu tekstu, kurį parodys telefonas, ir mygtuku **Bandyti**, kuris tą vieną
+žinutę tuoj pat išsiunčia į jūsų telefonus. Kiekvienai grupei „Visus įjungti“ / „Visus išjungti“, „Numatytieji“ ir paieškos laukelis; skaičius šalia mygtuko rodo,
+kiek jų įjungta. Tai vienas sąrašas visai paskyrai, saugomas Toolkit, todėl kiekvienoje naršyklėje matomas tas pats. Žinutė
+siunčiama tik tada, kai įjungti tiesioginiai pranešimai, įjungta jos grupė ir įjungtas jos pačios jungiklis; įvykio esybė vis tiek suveikia
+kiekvienam įvykiui. Žinutės ir jų mygtukai atkeliauja Nustatymuose pasirinkta kalba. Mygtukai **Pristabdyti, Tęsti, Į stotelę, Atšaukti
+užduotį ir Pašalinti klaidą** yra pranešime ir naudoja tą patį komandų kelią kaip skydelio mygtukai, todėl
+jiems reikia **Leisti Home Assistant valdyti vejapjovę**. Kiekvienas įvykis taip pat sukelia Home Assistant **įvykio esybę** kiekvienai
+vejapjovei jūsų automatizacijoms ir garsiakalbių pranešimams.
 
 Pranešimai nepriklauso nuo įvykių žurnalo: jie siunčiami net išjungus „Registruoti įvykius“.
 
 ---
 
-## Jums reikia MQTT brokerio
+## Išjungimas
 
-Home Assistant su tokiais įrenginiais bendrauja per MQTT, todėl jums reikia brokerio. Įprastas pasirinkimas yra programa **Mosquitto broker**, įdiegiama iš Home Assistant parduotuvės taip pat, kaip ir bet kuri kita programa. Įsidėmėkite jai nurodytą naudotojo vardą ir slaptažodį.
-
----
-
-## Kaip nustatyti
-
-Toolkit lange **Nustatymai → Home Assistant**.
-
-1. Įjunkite **Skelbti į Home Assistant**.
-2. Įveskite savo brokerio adresą, prievadą, naudotojo vardą ir slaptažodį.
-3. Pasirinktinai pažymėkite **Leisti Home Assistant valdyti vejapjovę**. Palikite išjungtą, jei norite tik rodmenų — kai išjungta, mygtukai ir jungikliai iš viso neskelbiami.
-4. Spauskite **Išsaugoti**.
-
-Vien to pakanka, kad gautumėte įrenginį ir jo elementus: Home Assistant juos aptinka pati, ir jokio YAML rašyti nereikia.
-
-### Leiskite Toolkit atlikti likusią dalį
-
-To paties skydelio viršuje yra **Nustatyti Home Assistant**. Įklijuokite prieigos raktą, paspauskite mygtuką, ir jis:
-
-- **įdiegs ir paleis Mosquitto brokerį** bei sukurs jo prisijungimą — aukščiau esančio žingsnio „Jums reikia MQTT brokerio“ jums iš viso nereikės
-- pridės **MQTT integraciją** į Home Assistant
-- priskirs vejapjovę sričiai **Veja**
-- sukurs vejapjovei **valdymo skydelį**
-
-Jis **pirmiausia patikrina, ką jau turite**, ir tai išvardija, tada atlieka tik tai, ko trūksta — todėl paspaudus jį dar kartą veikiančiame diegime tai užtrunka kelias sekundes. Kiekvienas žingsnis rodo **likusį laiką**, o darbas vyksta pačiame Toolkit: galite išeiti iš puslapio, perjungti korteles ar perkrauti, ir jis tęsis. Raspberry Pi pirmasis paleidimas užtrunka kelias minutes, beveik visą tą laiką diegiant brokerį.
-
-**Kaip gauti raktą:** Home Assistant sistemoje spustelėkite savo naudotojo vardą šoninės juostos apačioje, atverkite kortelę **Security**, slinkite iki **Long-lived access tokens** ir spustelėkite **Create Token**. Nukopijuokite jį ir įklijuokite į Toolkit. Jis saugomas tik jūsų kompiuteryje.
-
-**Adresą** galima palikti tuščią — tuomet naudojamas `homeassistant.local` per prievadą `8123`. Jei šis pavadinimas jūsų tinkle neatpažįstamas, įveskite IP adresą. Jums nereikia nustatyti, ar naudojamas HTTPS — Toolkit išbando abu ir palieka tą, kuris atsako.
-
-Spauskite mygtuką dar kartą, kada tik norite. Jis **atnaujina** tai, kas jau yra, o ne kuria kopijas, todėl po atnaujinimo jį galima saugiai paleisti iš naujo — o jei turite kelias vejapjoves, kiekviena gauna savo valdymo skydelį, pavadintą pagal vejapjovę.
-
----
-
-## Kokį valdymo skydelį jis sukuria
-
-Jutikliai, valdikliai ir — viršuje — pati Toolkit **Nuotolinio valdymo kortelė**: tiesioginė kamera su vairalazde ant jos, telemetrija, svarbi vairuojant, šviesos ir tie patys pjovimo aukščio bei peilių valdikliai, kokius turite Toolkit. „Į stotelę“ ir „Atšaukti“ veikia vairuojant, o **Stop** išeina iš nuotolinio valdymo, o ne palieka vejapjovę jame.
-
-> ### ⚠️ Peiliai ir kamera
-> Kaip ir Toolkit, nuotolinis vairavimas atrakinamas tik kol atkeliauja tiesioginės kameros vaizdas,
-> o peiliai patys sustoja, jei jis nutrūksta. Žr.
-> **[Sauga ir atsakomybės apribojimas](Safety-and-Disclaimer-lt)**.
-
-### Jei Home Assistant pasiekiate per HTTPS
-
-Naršyklė nerodys `http` puslapio `https` puslapio viduje — to apeiti neįmanoma, ir jokio nustatymo, kuris tai pakeistų, nėra. Todėl kai jūsų Home Assistant skelbiama per `https` (DDNS pavadinimas, atvirkštinis tarpinis serveris, Nabu Casa), nuotolinio valdymo kortelė naudoja jūsų **prieigos iš išorės nuorodą**, kuri yra `https`. Toolkit tai išsiaiškina pats, paklausdamas Home Assistant, kaip ji pasiekiama.
-
-Jei **Prieiga iš išorės** išjungta, nėra jokio `https` adreso, kurį būtų galima naudoti, todėl kortelė praleidžiama, o sąrankos ataskaita paaiškina kodėl. Visa kita — jutikliai, mygtukai, pjovimo aukštis — toliau veikia. Vėl įjunkite Prieigą iš išorės, ir kortelė sugrįš pati.
-
----
-
-## Pradėti iš naujo — Išvalyti duomenis
-
-Šalia sąrankos yra **Išvalyti duomenis**. Jis pašalina viską, ką Toolkit įdėjo į Home Assistant — MQTT integraciją, šios vejapjovės valdymo skydelį (ir jos seną kameros elementą, jei jį dar turite), sritį Veja, jo sukurtą prisijungimą ir Mosquitto priedą — tada išvalo jūsų kompiuteryje išsaugotus brokerio nustatymus, adresą ir prieigos raktą. Jis pirmiausia paklausia ir tiksliai išvardija, ką pašalins.
-
-Jūsų vejapjovė, jos žemėlapiai ir istorija niekada neliečiami, kaip ir niekas kitas Home Assistant sistemoje. Jei norite, kad būtų pašalintas ir valdymo skydelis, prieš tai prijunkite vejapjovę — jie pavadinti pagal konkrečią vejapjovę, todėl jį rasti galima tik tada, kai viena prijungta.
+Išjunkite **Įjungti Home Assistant ir automatizacijas**. Skelbimas sustoja, o sąrašas leidžia pasirinkti, ką pašalinti:
+vejapjovių įrenginius ir jų elementus bei valdymo skydelius ir sritį Veja (abu pagal numatymą pažymėti). MQTT integracija,
+jos prisijungimas ir Mosquitto brokeris siūlomi tik tada, kai niekas kitas Home Assistant sistemoje MQTT nenaudoja, ir pagal numatymą
+nepažymėti — kieno nors kito Zigbee tiltas ar jutikliai niekada neišeina kartu su Toolkit. Jūsų nustatymai ir raktas išsaugomi, todėl
+vėl įjungti — vienas spustelėjimas. Išjungta lieka išjungta, priede taip pat.
 
 ## Problemos?
 

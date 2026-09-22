@@ -42,23 +42,13 @@ Lielā funkcija un iemesls, kāpēc daudzi cilvēki instalē Toolkit. Tā fonā 
 sliktas GPS gadījumā, turpina, kad lietas atkopjas. Tā nekad nemaina to, ko pļāvējs *konstatē*; tā izlemj,
 kas notiek tālāk.
 
-*(v1.55)* Divas **neatkarīgas** sistēmas, katra ar savu slēdzi:
+*(v1.46)* **Katrai kļūmei ir savs slēdzis un savs restartēšanas mēģinājumu skaits**, sagrupēti pēc tās
+mašīnas daļas, no kuras tā nāk. Atveriet kategoriju, lai redzētu, ko katra kļūme nozīmē, un izvēlieties, ko
+Toolkit ar to dara. **Izslēgta** kļūme netiek ignorēta — pļāvējs joprojām apstājas un jūs joprojām
+tiekat brīdināts; tas vienkārši netiek jūsu vietā restartēts.
 
-- **Drošības automātiskā pauze** — aptur pļāvēju, kad braukšanas laikā parādās kļūda vai pretestība.
-  Tās slēdzis pārvalda tikai šos divus noteikumus.
-- **Automātiski notīrīt kļūdas un atsākt** — notīra kļūdu, gaida, atsāk, pārliecinās, ka pļāvējs strādā,
-  un atkārto līdz **Mēģinājumu** skaitam reižu. **Katra kļūda, par kuru pļāvējs var ziņot, tiek restartēta, ja vien jūs to
-  neizslēdzat** kļūdu sarakstā, kas rāda tās visas, grupētas pēc mašīnas daļas, no kuras tās
-nāk. Rindai var būt savs mēģinājumu skaits globālā vietā. **Izslēgta** kļūda
-  netiek ignorēta — pļāvējs joprojām apstājas un jūs joprojām saņemat brīdinājumu; tā tikai netiek
-  restartēta jūsu vietā.
-
-Vienas sistēmas izslēgšana nekad neatspējo otru. Iestatījums, kam nepieciešams cits slēdzis, ir pelēks,
-līdz šis slēdzis ir ieslēgts — vienmēr tajā pašā ekrānā — un rīkkopa citādi atsakās to
-ieslēgt.
-
-**Dažām kļūdām vienmēr esat vajadzīgs jūs** — pacelts, sasvērts, nedrošs kritums, ārpus robežām. Tās ir uzskaitītas
-sadaļā **Drošībai kritiskās**, bloķētas: rīkkopa nesūta pļāvējam pilnīgi nekā, kamēr kāda no tām ir aktīva.
+**Dažas kļūmes vienmēr prasa jūs** — pacelts, sasvērts, nedrošs kritums, ārpus robežām. Toolkit nesūta
+pļāvējam pilnīgi neko, kamēr kāda no tām ir aktīva.
 
 Tas darbojas tikai tad, kamēr Toolkit darbojas, tieši tāpēc pastāvīgi ieslēgtais pakalpojums ir svarīgs.
 
@@ -76,10 +66,21 @@ gaidīšana ir beigusies. Izslēdziet to, ja labprātāk vēlaties, lai Toolkit 
 ## 💾 Kartes — dublēšana un atjaunošana ✅
 
 Dublējiet savu pašreizējo karti, **nosauciet** savas rezerves kopijas, **atjaunojiet** saglabātu karti un **kopējiet karti
-starp diviem pļāvējiem**, kuriem ir kopīga RTK bāze. **Lejupielādēt visas kartes šajā datorā** saglabā
-tās jūsu pārlūkprogrammas lejupielāžu mapē kā `.zip` (tikai galddatoru pārlūkprogrammās).
+starp diviem pļāvējiem**, kuriem ir kopīga RTK bāze. Rezerves kopijas ir mākoņa atjaunošanas punkti, tāpēc jūs varat
+tās atjaunot tajā pašā pļāvējā vai citā, kas jums pieder.
 
 👉 **[Kartes, zonas un rezerves kopijas](Maps-Zones-and-Backups-lv)**
+
+## 📷 Kamera — signāla līmeņi 🧰
+
+Kad tiešraides kamera zaudē attēlu, tā pati atkal pieslēdzas, un Auto pats pārslēdzas starp WiFi un 4G. Līmeņus, kas vada abus, iestatāt šeit, **katram pļāvējam**, un tie tiek saglabāti pašā Toolkit, tāpēc katrs pārlūks un ierīce, no kuras pierakstāties, izmanto tos pašus līmeņus un atjauninājums tos saglabā. Noklusējuma vērtības ir tieši tas, ko Toolkit darīja pirms šiem regulatoriem.
+
+- **Tikai WiFi — pieslēgties atkal, kad WiFi signāls ir vismaz** (noklusējums -70 dBm). Pazeminiet to uz -95 dBm, ja jūsu pļāvējs daļā dārza strādā ar vāju signālu un kamera tur nekad neatgriezās pati.
+- **Pirms katra 4G mēģinājuma gaidīt minimālo 4G signālu** (pēc noklusējuma izslēgts: zaudēto 4G attēlu mēģina vēlreiz katras 5 sekundes). Ieslēdziet, lai katrs mēģinājums gaidītu parādītā slīdņa 4G līmeni.
+- **Auto — pamest WiFi uz 4G pēc**: **Zaudētie kadri** (noklusējums, 5 sekundē attiecībā pret attēla normālo ātrumu) vai **WiFi signāls (dBm)**. Katra izvēle rāda savu slīdni. Attēls zem 3 kadriem sekundē vienmēr ir iemesls pārslēgties.
+- **Auto — atpakaļ uz WiFi, kad WiFi signāls ir vismaz** (noklusējums -70 dBm). Tas vienmēr paliek vismaz 5 dBm virs aiziešanas līmeņa, lai Auto nevarētu lēkāt šurpu turpu; Toolkit to pasaka, kad pārvieto vienu no tiem, lai saglabātu atstarpi.
+
+Tiešraides rinda virs slīdņiem rāda pļāvēja pašreizējo WiFi un 4G signālu un, kamēr darbojas Auto WiFi attēls, tā kadru ātrumu un zaudētos kadrus, tāpēc līmeni izvēlaties ar īsto skaitli acu priekšā. **Atjaunot noklusējumu** atgriež vienu pļāvēju uz uzvedību pirms 2.1.5. dBm ir signāla stiprums: tuvāk 0 ir stiprāks, -65 dBm stiprs, -95 dBm ļoti vājš.
 
 ## 🌍 Konts ✅
 
@@ -87,34 +88,11 @@ Pierakstieties no **jebkura reģiona** — ASV, Eiropas, Sidnejas, Honkongas —
 lai mainītu reģionu vai kontu. Ja jūsu pļāvējs neparādās sarakstā, gandrīz vienmēr pie tā ir vainīgs
 reģions. Sk. **[Pirmā palaišana un pierakstīšanās](First-Run-and-Sign-In-lv)**.
 
-## 📶 Kamera — signāla līmeņi 🧰
-
-*(v1.56)* Tas, kad tiešraides kamera atkārtoti savienojas un kad **Auto** pārslēdzas starp Wi-Fi
-un 4G, līdz šim bija fiksēti skaitļi Toolkit iekšienē. Tagad tos iestatāt jūs paši, **katram
-pļāvējam**, un tie tiek saglabāti pašā Toolkit — tāpēc katrs pārlūks un tālrunis, no kura
-pierakstāties, izmanto tos pašus līmeņus, un atjauninājums tos saglabā. Noklusējuma vērtības ir tieši
-tas, ko Toolkit darīja pirms šo vadīklu ieviešanas, tāpēc nekas nemainās, kamēr nepabīdāt slīdni.
-
-| Vadīkla | Noklusējums | Ko tā dara |
-|---|---|---|
-| **Tikai Wi-Fi — atkārtoti savienot, kad Wi-Fi signāls ir vismaz** | -70 dBm | Pēc attēla zuduma režīmā tikai Wi-Fi Toolkit gaida, līdz pļāvējs jūsu tīklā divas reizes pēc kārtas atbild ar šādu signālu vai labāku, un tad pats atkārtoti savienojas. Pazeminiet to (virzienā uz -95 dBm), ja jūsu pļāvējs daļā zālāja strādā ar vāju signālu un kamera tur nekad neatgriezās. |
-| **Pirms katra 4G mēģinājuma gaidīt minimālo 4G signālu** | Izslēgts | Izslēgts: zaudētais 4G attēls tiek mēģināts atkal ik pēc 5 sekundēm neatkarīgi no signāla. Ieslēgts: katrs mēģinājums vispirms gaida, līdz pļāvēja 4G signāls sasniedz slīdni, kas tad parādās (noklusējums -90 dBm). Pļāvējs, kas neziņo 4G vērtību, tik un tā mēģina laikā. |
-| **Auto — pamest Wi-Fi par labu 4G pēc** | Zaudētie kadri, 5 sekundē | Kas liek Auto atteikties no Wi-Fi attēla. **Zaudētie kadri** vērtē pašu attēlu: divas sekundes pēc kārtas, kurās tiek zaudēts vairāk kadru nekā slīdņa skaitlis attiecībā pret parasto ātrumu (attēls darbojas ar aptuveni 10 kadriem sekundē, tāpēc 5 ir puse), pārslēdz uz 4G. **Wi-Fi signāls (dBm)** vērtē pļāvēja ziņoto signālu: trīs nolasījumi pēc kārtas slīdņa līmenī vai zem tā pārslēdz, un signāls, kas jau ir tik zems kameras atvēršanas brīdī, uzreiz pāriet uz 4G. Attēls zem 3 kadriem sekundē vienmēr ir iemesls pārslēgties. |
-| **Auto — atgriezties uz Wi-Fi, kad Wi-Fi signāls ir vismaz** | -70 dBm | Kamēr Auto ir uz 4G, tas pārbauda ik pēc 8 sekundēm; divas pārbaudes pēc kārtas ar šādu signālu vai labāku atgriež attēlu uz Wi-Fi un pārtrauc mobilo datu izmantošanu. Vienmēr tiek turēts vismaz 5 dBm virs pamešanas līmeņa, lai Auto nevarētu lēkāt šurpu turpu — pabīdiet vienu slīdni, un otrs seko, un Toolkit to pasaka. |
-
-**Pašlaik** rāda pļāvēja pašreizējos Wi-Fi un 4G rādījumus (un, kamēr darbojas Auto Wi-Fi attēls,
-tā kadru ātrumu un zaudētos kadrus), lai līmeni iestatītu ar īsto skaitli acu priekšā. **Atjaunot
-noklusējumus** atgriež šo pļāvēju uz augstāk minētajiem skaitļiem.
-
-dBm ir signāla stiprums, un tas ir negatīvs: **tuvāk 0 ir stiprāks** — -65 dBm ir stiprs, -95 dBm
-ļoti vājš. Pati tiešraides kamera un izvēle Auto / Wi-Fi / 4G atrodas
-**[cilnē Tālvadība](Remote-Tab-lv)**.
-
 ## 🌙 Naktī braukt ar gaismām 🧰
 
 Tas ir pļāvēja paša lukturu režīms **“Headlight Mode”** (tas pats iestatījums, kas Lymow lietotnē), iestatāms no šejienes.
 Toolkit ieraksta laika logu **pļāvējā**, pārbauda, ka pļāvējs to pieņēmis, un pēc tam pļāvējs
-to izpilda pats — neatkarīgi no tā, vai Toolkit ir atvērts. *(v1.60)*
+to izpilda pats — neatkarīgi no tā, vai Toolkit ir atvērts. *(v2.7)*
 
 Izvēlieties **Režīmu**:
 
@@ -205,7 +183,7 @@ saglabātu tikai tad, kad pļāvējs to apstiprina.
 Nolaižamie saraksti vairs nerāda “Select…” — katrs sākas ar jūsu pļāvēja īsto iestatījumu. Kamēr pļāvējs
 nav ziņojis kādu, vadīkla gaida, nevis rādot vērtību, ko tā nav apstiprinājusi.
 
-## 📱 Tālrunis un tālpiekļuve 🧰
+## 📱 Tālruņa piekļuve un paziņojumi 🧰
 
 Bezmaksas drošs savienojums, lai sasniegtu Toolkit no jebkuras vietas — **nav jāizveido konts, nav jākonfigurē
 maršrutētājs, nav portu pāradresācijas** — plus **QR kods**, lai to pievienotu sava tālruņa sākuma ekrānam kā
@@ -217,6 +195,13 @@ tā ir **pārbaudīta, ka patiešām savienojas, pirms tiek parādīts QR**, tā
 👉 **[Tālpiekļuve un jūsu tālrunis](Remote-Access-and-Phone-lv)** — ieskaitot to, ko tā nozīmē
 drošībai un kā to izslēgt.
 
+**Push paziņojumi** atrodas tajā pašā sadaļā: paziņojumi bloķēšanas ekrānā bez lietotnes un bez Home
+Assistant, caur paša tālruņa pārlūku, bez maksas. Ieslēdziet tos no tālruņa: atveriet Toolkit no tā
+https ārpusmājas saites, pievienojiet to sākuma ekrānam (viens pieskāriens Android; divi pieskārieni iPhone, parādīti lapā)
+un nospiediet **Ieslēgt šajā tālrunī**. Tās pašas ziņas un tas pats saraksts **Kuri paziņojumi** kā
+Home Assistant kanālam; vienlaikus viens kanāls. Pilna lapa: **[Push paziņojumi](Push-Notifications-lv)**.
+
+
 ## 🌱 Svaiguma sliekšņi 🧰
 
 Cik dienas, pirms zona kļūst oranža, un cik, pirms tā kļūst sarkana. Aprakstīts
@@ -224,11 +209,10 @@ Cik dienas, pirms zona kļūst oranža, un cik, pirms tā kļūst sarkana. Aprak
 
 ## 🛰 RTK precizitāte un savienojuma ierobežojumi 🧰
 
-Cik precīzs jābūt GPS fiksam, pirms rīkkopa aptur pļāvēju, un ko dara pārtrūkusi radio
-saite — abus var iestatīt **katrai zonai vai kanālam**, ne tikai globāli, plus katram "izlaist pie dokstacijas"
-attālumu. Šīs vadīklas atrodas kartes **Precizitātes kartes (🛰)** un **Saites kartes (📡)**
-iestatījumos, kur varat redzēt un atlasīt zonas. *(v1.55)* Katrs sargs darbojas ar savu slēdzi — tam
-vairs nav nepieciešams ieslēgts Brīdinājumu un kļūdu galvenais slēdzis.
+Cik precīzai jābūt GPS pozīcijai, pirms Toolkit pauzē pļāvēju, un ko dara pārtrūcis radiosavienojums —
+abus var iestatīt **katrai zonai vai kanālam**, ne tikai globāli, plus katram “izlaist stacijas tuvumā”
+attālums. Šīs vadīklas atrodas kartes **Precizitātes karte (🛰)** un **Savienojuma karte (📡)**
+iestatījumos, kur varat redzēt un atlasīt zonas.
 
 👉 **[RTK un savienojuma karstuma kartes](RTK-and-Link-Heat-Maps-lv)**
 
@@ -278,4 +262,5 @@ Dažas lietas atrodas tur, kur tās lietojat, nevis sadaļā Iestatījumi:
 | Katras zonas asmeņu ātrums, katras zonas RTK ierobežojumi | Kartes pārklājumu iestatījumi — **[RTK karstuma kartes](RTK-and-Link-Heat-Maps-lv)** |
 | Nopļautā krāsojuma krāsa un notīrīšana | Pārklājumu rinda kartē — **[Pārskats](Overview-Tab-lv)** |
 | Kameras Wi-Fi/4G izvēle | **[Cilne “Tālvadība”](Remote-Tab-lv)** |
+| Kameras signāla līmeņi — atkalpieslēgšanās līmenis, 4G minimums, kad Auto aiziet un atgriežas | Sadaļa **Kamera** iepriekš |
 | Grafiki | **[Kalendārs](Calendar-and-Scheduling-lv)** |

@@ -14,126 +14,114 @@ Funcionan juntas, y puedes usar cualquiera de las dos por separado. Esta página
 
 ---
 
+> **¿Sin Home Assistant?** Las mismas notificaciones llegan a tu móvil sin app y sin Home Assistant:
+> **[Notificaciones push](Push-Notifications-es)**. Un solo canal a la vez — activar uno desactiva el otro.
+
 ## Qué obtienes
 
 Un dispositivo con unas **70 entidades**: batería, estado y errores, posición RTK, precisión, satélites
 y antigüedad de las correcciones, WiFi o 4G con intensidad de señal, altura de corte, velocidad de cuchillas y de desplazamiento, área,
 tiempo y progreso de la sesión, totales acumulados, inventario de mapas, firmware y números de serie.
 
-**RTK fix** es el veredicto del Toolkit, no el indicador en bruto: el indicador de posicionamiento del cortacésped, elevado por la lectura reciente del propio receptor RTK cuando dice Fijo o Flotante, el mismo valor que juzga la protección de precisión (v1.56.3). El indicador en bruto sigue ahí como **Position quality**.
+**RTK fix** es el veredicto del Toolkit, no el indicador en bruto: el indicador de posicionamiento del cortacésped, elevado por la lectura reciente del propio receptor RTK cuando dice Fijo o Flotante, el mismo valor que juzga la protección de precisión (v2.2.2). El indicador en bruto sigue ahí como **Position quality**.
 
 Las dos más útiles son **Zona actual** y **Pasillo actual**. El robot no informa de ninguna de las dos — el
 Toolkit las deduce de su posición sobre tu mapa. Donde las zonas se solapan, Zona actual es la zona que se está cortando — la zona que el corte en curso seleccionó y aún no ha terminado — no cualquier polígono que casualmente contenga al robot. Que **En el pasillo de la estación** se active es un
 disparador limpio para la puerta del garaje, mucho mejor que adivinarlo solo por el estado.
 
-Activar el **control** (desactivado por defecto) añade: Volver a la base, Volver y cancelar, Cancelar tarea, Borrar error,
-Autocomprobación, un interruptor WiFi/4G, un interruptor de Luces, un control de Altura de corte y botones
-de conducción. **El restablecimiento de fábrica nunca se expone.**
+Activar el **control** añade la entidad del robot (iniciar, pausar, volver a la estación), Estación, Volver y cancelar, Cancelar tarea, Borrar error, Autocomprobación, un interruptor WiFi/4G y un interruptor de Luces, para que tus automatizaciones y los botones de las notificaciones puedan actuar sobre el robot. La conducción remota no es una entidad de Home Assistant: es la propia vista de control remoto del Toolkit en el panel. **El restablecimiento de fábrica nunca se expone.**
 
 > Desde la v1.50.2 no hay una entidad de cámara ni un interruptor de Cámara separados — la cámara en directo vive en la
 > tarjeta de control remoto del panel (la propia pestaña Control remoto del Toolkit, incrustada más abajo). Si tenías la antigua
 > entidad de cámara, al actualizar se elimina por ti.
 
+---
+
+## Activarlo
+
+**Ajustes → Home Assistant** tiene dos recuadros, cada uno con su propio interruptor. **Notificaciones al móvil** está arriba y
+no necesita nada más. **Home Assistant y automatizaciones** está debajo: un solo interruptor, **Activar Home Assistant y automatizaciones**.
+
+Home Assistant se comunica con dispositivos como este por MQTT, así que necesita un broker: el complemento **Mosquitto broker**.
+
+- **En el complemento de Home Assistant:** si Mosquitto aún no está instalado, un botón **Instalar Mosquitto** aparece encima del
+  interruptor y abre la página del complemento en una ventana nueva; el interruptor sigue en gris hasta que Mosquitto esté en marcha, y entonces
+  se activa por sí solo sin recargar. Una vez activado, el complemento toma el acceso al broker del Supervisor de Home Assistant y
+  añade por sí solo la integración MQTT, el área Césped y el panel. Sin dirección, sin contraseña, sin token de acceso.
+- **En Windows, Docker, Linux o macOS:** abre **Dirección de Home Assistant y token de acceso** encima del interruptor e introdúcelos
+  primero (el token sale de tu perfil de Home Assistant → Seguridad → Tokens de acceso de larga duración). El interruptor
+  lo configura entonces todo, instalando y arrancando Mosquitto a través de ese token cuando tu Home Assistant tiene complementos.
+
+**Antes de activarse** el Toolkit busca cualquier cosa que pueda entrar en conflicto y te pide confirmación: la integración
+Lymow-HA (ella y el Toolkit comparten la única conexión a la nube de Lymow y se echan mutuamente), automatizaciones que
+ya hacen referencia a Lymow, una integración MQTT apuntando a otro broker — y una instalación anterior del Toolkit, cuyos dispositivos de
+robot, paneles y área Césped se reutilizan tal cual y cuyos accesos antiguos al broker se eliminan.
+
+**Se repara solo.** En cada arranque, en cuanto un robot está en línea, el Toolkit comprueba que Home Assistant responde, que el
+broker acepta el acceso guardado y que las entidades del robot están presentes, y vuelve a ejecutar la configuración por sí solo si
+algo falla. Lo único que no puede arreglar es un token que Home Assistant rechaza: el panel lo dice y pide uno
+nuevo. Nunca tienes que borrar datos y empezar de cero.
+
+## El panel que construye
+
+Un panel por robot, con el nombre del robot: una línea de un vistazo con batería, estado y errores, y debajo la
+propia **vista de control remoto** del Toolkit — la cámara en directo y el joystick — incrustada desde el Toolkit. Nada más: la conducción
+remota no se hace a través de entidades de Home Assistant, y no hay botones de conducción ni tarjetas «Dónde está» ni
+«Controles». Todas las entidades siguen en la página del dispositivo del robot y en Resumen para tus automatizaciones.
+
+En Windows, Docker, Linux y macOS el panel está en la barra lateral de Home Assistant con el icono del robot. En el complemento
+la entrada de la barra lateral es el propio Toolkit, así que al panel se llega desde Resumen o por su dirección.
+
 ## Notificaciones al móvil
 
-Con **Publicar en Home Assistant** activado, el Toolkit envía cada movimiento del robot como notificación push a la app de Home Assistant de tu móvil: empezó a cortar, llegó a una zona seleccionada para el corte y empezó a cortarla (las zonas que solo atraviesa de camino no se anuncian), zona terminada, hitos de progreso, corte terminado con los totales, vuelve a la estación, de vuelta en la estación, carga completa, en pausa, errores con el nombre del fallo, atascado, levantado, sin conexión — más lo que hizo el propio Toolkit (un inicio programado, una reanudación automática, una pausa por RTK o por guarda del enlace, una vuelta a la estación por batería baja, una parada de seguridad). Cada mensaje nombra al robot, así que una flota se lee «Johnny 5: de vuelta en la estación, cargando (62%)».
+**Ajustes → Home Assistant → Notificaciones al móvil** — su propio recuadro con su propio interruptor (v1.60.2). **No**
+necesita Publicar en Home Assistant, ni un broker ni ninguna configuración: los envíos pasan por el propio Home Assistant, a
+todos los móviles que tengan la app Home Assistant Companion. En el complemento no hay nada que configurar; en Windows,
+Docker o Linux usa la dirección de Home Assistant y el token de acceso del recuadro Entidades y panel de abajo.
 
-Pasan por el propio Home Assistant hacia cada móvil que tenga la app Home Assistant Companion (en el complemento no hace falta ningún token de acceso). En **Ajustes → Home Assistant → Notificaciones al móvil** eliges los móviles, activas o desactivas los cuatro grupos de eventos, fijas los hitos de progreso y el nivel de carga completa, y pulsas **Enviar una notificación de prueba** para ver exactamente lo que respondió Home Assistant.
+Los mensajes son cortos a propósito — el móvil muestra el nombre del robot como título, y el cuerpo dice qué está haciendo:
 
-**Cada notificación tiene su propio interruptor** (v1.56.2). **Elegir notificaciones…** abre la lista completa de los 66 mensajes que el Toolkit puede enviar: una fila por mensaje, no solo los cuatro grupos, cada uno con su propio interruptor, el texto exacto que mostrará el móvil y un botón **Probar** que envía ese mensaje a tus móviles ahora mismo. «Activar todas» / «Desactivar todas» por grupo, «Predeterminados» y un cuadro de búsqueda; el contador que hay junto al botón indica cuántas están activadas. Es una sola lista para toda la cuenta, guardada en el Toolkit, así que todos los navegadores ven lo mismo. Un mensaje solo se envía cuando «Notificaciones push a la app de Home Assistant» está activado, su grupo está activado y su propio interruptor está activado; la entidad de evento sigue disparándose con cada evento. Los mensajes, sus botones de acción y los textos de ejemplo llegan en el idioma configurado en Ajustes. Los botones **Pausar, Reanudar, Estación, Cancelar tarea y Borrar error** van en la notificación y usan el mismo camino de órdenes que los botones del panel, así que necesitan **Permitir que Home Assistant controle el robot**. Cada evento dispara además una **entidad de evento** de Home Assistant por robot, para tus propias automatizaciones y avisos por altavoz.
+| Corte | Base y carga | Problemas | Acciones del Toolkit |
+|---|---|---|---|
+| Trabajo iniciado (con el nombre de la programación) | Volviendo a la base (41 %) | Error: Motor de cuchillas bloqueado | La programación Días laborables falló: … |
+| Reanudando el trabajo: Jardín trasero | Volviendo a recargar (18 %) | PARADA DE EMERGENCIA | Toolkit actualizado a 1.60.2 |
+| Jardín trasero terminada | En la base, cargando (41 %) | Error borrado | La actualización del Toolkit ha fallado |
+| Trabajo completado: 3 zonas, 412 m², 58 min (41 %) | Carga completa | Atascado en Jardín trasero | Te necesita: la reanudación automática se rindió |
+| En pausa en Jardín trasero / En pausa: RTK bajo | Parado en el jardín | Levantado | PAUSA NO CONFIRMADA, sigue Cortando |
+| | Lluvia, volviendo a la base | Sin conexión / De nuevo en línea | Protección Precisión RTK fallida |
+| | | Bloqueo de geovalla | Volviendo a la base, batería 15 % |
+| | | Fallo de carga | Parada de seguridad: … |
+| | | Mensaje del robot n.º 14 | Pasada 1 de 2 terminada / Multipasada detenida: … |
+| | | | Vuelve a iniciar sesión en Lymow |
 
-Los mensajes del propio cortacésped también se envían — lluvia detectada, carga anómala, bloqueo por geovalla, nuevo firmware, su propio inicio programado, en la estación por un error — cada uno con su propia fila en la lista, en el grupo al que pertenece.
+Causa y efecto son un solo envío: cuando el Toolkit pausa el robot por la precisión RTK o por perder el enlace con la base, la línea
+En pausa lleva el motivo y el propio En pausa del robot un momento después no se repite; una reanudación hecha por el Toolkit va
+en la línea Reanudando el trabajo («Reanudando el trabajo: Jardín trasero, RTK recuperado»). **Reanudando el trabajo** nombra la primera zona del trabajo que el
+robot no ha terminado — hacia donde se dirige, incluso cuando sale de la estación. Una pausa de recarga a mitad de trabajo son dos
+envíos, «Volviendo a recargar» y «Reanudando el trabajo»; En la base y Carga completa no se repiten en ese caso. Cuando todas las zonas del
+trabajo están hechas, el regreso es «Trabajo completado» con los totales. «Error» espera diez segundos al nombre del fallo.
+
+**Cada notificación tiene su propio interruptor.** **Elegir notificaciones…** abre la lista completa de los 31 mensajes — una fila
+por mensaje, cada una con su interruptor, el texto exacto que mostrará el móvil y un botón **Probar** que envía ese único
+mensaje a tus móviles ahora mismo. Activar todas / Desactivar todas por grupo, Predeterminados y un cuadro de búsqueda; el contador junto al botón indica
+cuántas están activadas. Es una sola lista para toda la cuenta, guardada en el Toolkit, así que todos los navegadores ven lo mismo. Un mensaje
+solo se envía cuando Notificaciones push está activado, su grupo está activado y su propio interruptor está activado; la entidad de evento sigue disparándose
+con cada evento. Los mensajes y sus botones llegan en el idioma configurado en Ajustes. Los botones **Pausar, Reanudar, Estación, Cancelar
+tarea y Borrar error** van en la notificación y usan el mismo camino de órdenes que los botones del panel, así que
+necesitan **Permitir que Home Assistant controle el robot**. Cada evento dispara además una **entidad de evento** de Home Assistant por
+robot, para tus propias automatizaciones y avisos por altavoz.
 
 Las notificaciones no dependen del registro de eventos: se envían aunque «Registrar eventos» esté desactivado.
 
 ---
 
-## Necesitas un bróker MQTT
+## Desactivarlo
 
-Home Assistant se comunica con dispositivos como este por MQTT, así que necesitas un bróker. La opción habitual es la
-aplicación **Mosquitto broker**, instalada desde la tienda de Home Assistant igual que cualquier otra aplicación.
-Apunta el usuario y la contraseña que le des.
-
----
-
-## Configurarlo
-
-**Ajustes → Home Assistant** en el Toolkit.
-
-1. Activa **Publicar en Home Assistant**.
-2. Rellena la dirección, el puerto, el usuario y la contraseña de tu bróker.
-3. Opcionalmente marca **Permitir que Home Assistant controle el robot**. Déjalo desactivado si solo quieres
-   lecturas — con él desactivado, los botones e interruptores no se publican en absoluto.
-4. Pulsa **Guardar**.
-
-Solo con eso ya tienes el dispositivo y sus entidades: Home Assistant los descubre por sí mismo, y
-no hay que escribir nada de YAML.
-
-### Deja que el Toolkit haga el resto
-
-En la parte superior del mismo panel está **Configurar Home Assistant**. Pega un token de acceso, pulsa el botón,
-y hará lo siguiente:
-
-- **instalar y arrancar el bróker Mosquitto** y crear su usuario — no necesitas para nada el paso «Necesitas
-  un bróker MQTT» de arriba
-- añadir la **integración MQTT** a Home Assistant
-- clasificar el robot en un área **Lawn**
-- construir un **panel** para el robot
-
-Primero **comprueba lo que ya tienes** y lo lista, y luego hace solo lo que falta — así que pulsarlo
-de nuevo en una instalación que funciona lleva unos segundos. Cada paso muestra el **tiempo restante**, y el trabajo
-se ejecuta en el propio Toolkit: puedes salir de la página, cambiar de pestaña o recargar y continúa. En una
-Raspberry Pi la primera ejecución tarda unos minutos, casi todos instalando el bróker.
-
-**Obtener un token:** en Home Assistant, pulsa tu nombre de usuario al final de la barra lateral, abre
-la pestaña **Seguridad**, baja hasta **Tokens de acceso de larga duración** y pulsa **Crear token**. Cópialo
-y pégalo en el Toolkit. Se guarda solo en tu máquina.
-
-**La dirección** puede dejarse en blanco — usa `homeassistant.local` en el puerto `8123`. Escribe una dirección IP en su lugar si
-ese nombre no se resuelve en tu red. No necesitas averiguar si usa HTTPS —
-el Toolkit prueba ambos y se queda con el que responda.
-
-Pulsa el botón de nuevo siempre que quieras. **Actualiza** lo que ya está en lugar de hacer
-copias, así que es seguro volver a ejecutarlo tras una actualización — y si tienes varios robots, cada uno recibe
-su propio panel, con el nombre del robot.
-
----
-
-## El panel que construye
-
-Sensores, controles y — en la parte superior — la propia **pestaña Control remoto** del Toolkit: la cámara en directo con
-el joystick encima, la telemetría que importa mientras conduces, las luces y los mismos controles de
-altura de corte y cuchillas que tienes en el Toolkit. Volver a la base y Cancelar funcionan mientras conduces,
-y **Detener** sale del control remoto en lugar de dejar el robot en él.
-
-> ### ⚠️ Las cuchillas y la cámara
-> Igual que en el Toolkit, la conducción remota solo se desbloquea mientras llega la imagen de la cámara en directo,
-> y las cuchillas se detienen solas si esta se interrumpe. Consulta
-> **[Seguridad y aviso legal](Safety-and-Disclaimer-es)**.
-
-### Si accedes a Home Assistant por HTTPS
-
-Un navegador no mostrará una página `http` dentro de una `https` — no hay forma de evitarlo, ni ningún
-ajuste que lo cambie. Así que cuando tu Home Assistant se publica por `https` (un nombre DDNS, un
-proxy inverso, Nabu Casa), la tarjeta de control remoto usa tu **enlace para fuera de casa**, que es
-`https`. El Toolkit lo deduce por sí mismo preguntando a Home Assistant cómo se accede a él.
-
-Si el **Acceso remoto** está desactivado no hay ninguna dirección `https` que usar, así que la tarjeta se omite
-y el informe de configuración te dice por qué. Todo lo demás — sensores, botones, altura de corte —
-sigue funcionando. Vuelve a activar el Acceso remoto y la tarjeta reaparece sola.
-
----
-
-## Empezar de cero — Borrar datos
-
-Junto a Configurar está **Borrar datos**. Elimina todo lo que el Toolkit puso en Home Assistant — la integración
-MQTT, el panel de este robot (y su antigua entidad de cámara, si aún la tienes), el área Lawn, el usuario que creó y el
-complemento Mosquitto — y después borra los ajustes del bróker, la dirección y el token guardados en tu máquina. Pregunta
-antes y lista exactamente lo que va a eliminar.
-
-Tu robot, sus mapas y su historial nunca se tocan, y nada más en Home Assistant se
-toca. Conecta el robot antes de usarlo si quieres que el panel también se elimine — esos
-llevan el nombre de un robot concreto, así que solo puede encontrarlos cuando hay uno conectado.
+Desactiva **Activar Home Assistant y automatizaciones**. La publicación se detiene y una lista te deja elegir qué eliminar: los
+dispositivos de robot y sus entidades, y los paneles y el área Césped (ambos marcados por defecto). La integración MQTT,
+su acceso y el broker Mosquitto solo se ofrecen cuando nada más en Home Assistant usa MQTT, y vienen desmarcados
+por defecto — el puente Zigbee o los sensores de otra persona nunca se van con el Toolkit. Tus ajustes y tu token se conservan, así que
+volver a activarlo es un solo clic. Desactivado se queda desactivado, también en el complemento.
 
 ## ¿Problemas?
 

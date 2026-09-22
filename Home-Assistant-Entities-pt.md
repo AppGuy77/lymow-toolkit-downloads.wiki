@@ -14,126 +14,114 @@ Funcionam em conjunto, e pode usar qualquer uma delas isoladamente. Esta página
 
 ---
 
+> **Sem Home Assistant?** As mesmas notificações chegam ao seu telemóvel sem aplicação e sem Home Assistant:
+> **[Notificações push](Push-Notifications-pt)**. Um canal de cada vez — ligar um desliga o outro.
+
 ## O que obtém
 
 Um dispositivo com cerca de **70 entidades**: bateria, estado e erros, posição RTK, precisão, satélites
 e idade das correções, WiFi ou 4G com intensidade do sinal, altura de corte, velocidade das lâminas e de deslocação, área,
 tempo e progresso da sessão, totais acumulados, inventário de mapas, firmware e números de série.
 
-**RTK fix** é o veredicto do Toolkit, não o indicador em bruto: o indicador de posicionamento do corta-relva, elevado pela leitura recente do próprio recetor RTK quando este diz Fixo ou Flutuante — o mesmo valor que a proteção de precisão avalia (v1.56.3). O indicador em bruto continua disponível como **Position quality**.
+**RTK fix** é o veredicto do Toolkit, não o indicador em bruto: o indicador de posicionamento do corta-relva, elevado pela leitura recente do próprio recetor RTK quando este diz Fixo ou Flutuante — o mesmo valor que a proteção de precisão avalia (v2.2.2). O indicador em bruto continua disponível como **Position quality**.
 
 As duas mais úteis são **Current zone** e **Current channel**. O robô não comunica nenhuma delas — o
 Toolkit calcula-as a partir da posição dele em relação ao seu mapa. Onde as zonas se sobrepõem, Current zone é a zona que está a ser cortada — a zona que o corte em curso selecionou e ainda não terminou — e não qualquer polígono que por acaso contenha o robô. **In dock channel** a ligar-se é um
 gatilho limpo para o portão da garagem, muito melhor do que adivinhar só pelo estado.
 
-Ativar o **controlo** (desligado por defeito) acrescenta: Dock, Dock & cancel task, Cancel task, Clear error,
-Self-check, um interruptor WiFi/4G, um interruptor Lights, um controlo Cut height e botões de
-condução. **A reposição de fábrica nunca é exposta.**
+Ligar o **controlo** adiciona a entidade do robô (iniciar, pausar, acoplar), Estação, Acoplar e cancelar, Cancelar tarefa, Limpar erro, Autoverificação, um interruptor WiFi/4G e um interruptor das Luzes, para que as suas automações e os botões das notificações possam atuar sobre o robô. A condução remota não é uma entidade do Home Assistant: é a própria vista de comando do Toolkit no painel. **A reposição de fábrica nunca é exposta.**
 
 > A partir da v1.50.2 não há entidade de câmara nem interruptor Camera separados — a câmara em direto vive no
 > cartão de controlo remoto do painel (o próprio separador Comando do Toolkit, incorporado abaixo). Se tinha a antiga
 > entidade de câmara, a atualização remove-a por si.
 
+---
+
+## Ligar
+
+**Definições → Home Assistant** tem dois contentores, cada um com o seu próprio interruptor. **Notificações no telemóvel** está em cima e
+não precisa de mais nada. **Home Assistant e automações** está por baixo: um interruptor, **Ativar Home Assistant e automações**.
+
+O Home Assistant comunica com dispositivos como este por MQTT, por isso precisa de um broker: o add-on **Mosquitto broker**.
+
+- **No add-on do Home Assistant:** se o Mosquitto ainda não estiver instalado, um botão **Instalar o Mosquitto** fica por cima do
+  interruptor e abre a página do add-on numa nova janela; o interruptor fica a cinzento até o Mosquitto estar a correr, e depois
+  ativa-se por si, sem recarregar. Uma vez ligado, o add-on vai buscar o início de sessão do broker ao Supervisor do Home Assistant,
+  adiciona a integração MQTT, a área Lawn e o painel por si. Sem endereço, sem palavra-passe, sem token de acesso.
+- **No Windows, Docker, Linux ou macOS:** abra **Endereço do Home Assistant e token de acesso** por cima do interruptor e introduza-os
+  primeiro (o token vem do seu perfil do Home Assistant → Segurança → Tokens de acesso de longa duração). O interruptor
+  configura então tudo, instalando e iniciando o Mosquitto através desse token quando o seu Home Assistant tem add-ons.
+
+**Antes de ligar**, o Toolkit procura tudo o que possa entrar em conflito e pede-lhe confirmação: a integração
+Lymow-HA (ela e o Toolkit partilham a única ligação à nuvem Lymow e expulsam-se mutuamente), automações que
+já referem o Lymow, uma integração MQTT apontada para outro broker — e uma instalação anterior do Toolkit, cujos
+dispositivos de robô, painéis e área Lawn são reutilizados no sítio e cujos antigos inícios de sessão no broker são removidos.
+
+**Repara-se a si próprio.** Em cada arranque, assim que um robô está ativo, o Toolkit verifica que o Home Assistant responde, que o
+broker aceita o início de sessão guardado e que as entidades do robô estão presentes, e volta a executar a configuração por si se
+algo estiver errado. A única coisa que não consegue reparar é um token que o Home Assistant rejeita: o painel di-lo e pede um
+novo. Nunca limpa dados nem recomeça do zero.
+
+## O painel que ele constrói
+
+Um painel por robô, com o nome do robô: uma linha de relance com bateria, estado e erros, e por baixo a
+própria **vista de comando** do Toolkit — a câmara em direto e o joystick — incorporada a partir do Toolkit. Nada mais: a condução
+remota não se faz através de entidades do Home Assistant, e não há botões de condução, nem cartões «Onde está» nem
+«Controlos». Todas as entidades continuam na página do dispositivo do robô e na Visão geral, para as suas automações.
+
+No Windows, Docker, Linux e macOS o painel está na barra lateral do Home Assistant com o ícone do robô. No add-on
+a entrada da barra lateral é o próprio Toolkit, por isso chega-se ao painel a partir da Visão geral ou pelo seu endereço.
+
 ## Notificações no telemóvel
 
-Com **Publicar no Home Assistant** ligado, o Toolkit envia cada movimento do robô como notificação push para a aplicação Home Assistant no telemóvel: começou a cortar, chegou a uma zona selecionada para o corte e começou a cortá-la (as zonas que apenas atravessa pelo caminho não são anunciadas), zona concluída, marcos de progresso, corte concluído com os totais, a regressar à estação, de volta à estação, carga completa, em pausa, erros com o nome da falha, preso, levantado, sem ligação — mais o que o próprio Toolkit fez (um arranque agendado, uma retoma automática, uma pausa por RTK ou por guarda da ligação, um regresso à estação por bateria fraca, uma paragem de segurança). Cada mensagem nomeia o robô, por isso numa frota lê-se «Johnny 5: de volta à estação, a carregar (62%)».
+**Definições → Home Assistant → Notificações no telemóvel** — o seu próprio contentor com o seu próprio interruptor (v1.60.2). **Não**
+precisa de Publicar no Home Assistant, de um broker nem de qualquer configuração: os pushes passam pelo próprio Home Assistant, para
+todos os telemóveis que tenham a aplicação Home Assistant Companion. No add-on não há nada a configurar; no Windows,
+Docker ou Linux usa o endereço do Home Assistant e o token de acesso do contentor Entidades e painel abaixo.
 
-Passam pelo próprio Home Assistant para cada telemóvel com a aplicação Home Assistant Companion (no add-on não é preciso token de acesso). Em **Definições → Home Assistant → Notificações no telemóvel** escolhe os telemóveis, liga ou desliga os quatro grupos de eventos, define os marcos de progresso e o nível de carga completa, e prime **Enviar uma notificação de teste** para ver exatamente o que o Home Assistant respondeu.
+As mensagens são curtas de propósito — o telemóvel mostra o nome do robô como título, e o corpo diz o que ele está a fazer:
 
-**Cada notificação tem o seu próprio interruptor** (v1.56.2). **Escolher notificações…** abre a lista completa das 66 mensagens que o Toolkit pode enviar — uma linha por mensagem, não apenas os quatro grupos — cada uma com um interruptor, o texto exato que o telemóvel vai mostrar, e um botão **Testar** que envia essa mensagem para os seus telemóveis agora. «Ligar todas» / «Desligar todas» por grupo, «Predefinições» e uma caixa de pesquisa; a contagem ao lado do botão mostra quantas estão ligadas. É uma lista única para toda a conta, guardada no Toolkit, por isso todos os navegadores veem o mesmo. Uma mensagem só é enviada quando «Notificações push» está ligado, o seu grupo está ligado e o seu próprio interruptor está ligado; a entidade de evento continua a disparar em cada evento. As mensagens, os seus botões de ação e os textos de exemplo chegam no idioma definido nas Definições. Os botões **Pausa, Retomar, Estação, Cancelar tarefa e Limpar erro** vão na notificação e usam o mesmo caminho de comandos dos botões do painel, por isso precisam de **Permitir que o Home Assistant controle o robô**. Cada evento dispara também uma **entidade de evento** do Home Assistant por robô, para as suas automatizações e avisos por altifalante.
+| Corte | Estação e carregamento | Problemas | Ações do Toolkit |
+|---|---|---|---|
+| Trabalho iniciado (com o nome do agendamento) | A acoplar (41%) | Erro: Motor das lâminas bloqueado | O agendamento Dias úteis falhou: … |
+| A retomar o trabalho: Relvado das Traseiras | A regressar para recarregar (18%) | PARAGEM DE EMERGÊNCIA | Toolkit atualizado para 1.60.2 |
+| Relvado das Traseiras concluído | Na base, a carregar (41%) | Erro limpo | A atualização do Toolkit falhou |
+| Trabalho concluído: 3 zonas, 412 m², 58 min (41%) | Carga completa | Preso em Relvado das Traseiras | Precisa de si: a retoma automática desistiu |
+| Em pausa em Relvado das Traseiras / Em pausa: RTK fraco | Parado no jardim | Levantado | PAUSA NÃO CONFIRMADA, ainda A cortar |
+| | Chuva, a regressar à base | Offline / De novo em linha | Proteção Precisão RTK falhou |
+| | | Bloqueio de geovedação | A regressar à base, bateria 15% |
+| | | Falha de carregamento | Paragem de segurança: … |
+| | | Mensagem do robô n.º 14 | Passagem 1 de 2 concluída / Corte em várias passagens interrompido: … |
+| | | | Volte a iniciar sessão no Lymow |
 
-As mensagens do próprio robô também são enviadas — chuva detetada, carregamento anómalo, bloqueio por geovedação, novo firmware, o seu próprio arranque agendado, na estação devido a um erro — cada uma com a sua própria linha na lista, no grupo a que pertence.
+Causa e efeito são um único push: quando o Toolkit pausa o robô por precisão RTK ou por perda da ligação à estação base, a linha
+Em pausa traz o motivo, e o Em pausa do próprio robô um instante depois não é repetido; uma retoma feita pelo Toolkit vai
+na linha A retomar o trabalho («A retomar o trabalho: Relvado das Traseiras, RTK de volta»). **A retomar o trabalho** indica a primeira zona do trabalho que o
+robô ainda não terminou — para onde se dirige, mesmo quando parte da estação. Uma pausa para recarregar a meio do trabalho são dois
+pushes, «A regressar para recarregar» e «A retomar o trabalho»; Na base e Carga completa não são repetidos nesse caso. Quando todas as zonas do
+trabalho estão feitas, o regresso é «Trabalho concluído» com os totais. «Erro» espera dez segundos pelo nome da falha.
+
+**Cada notificação tem o seu próprio interruptor.** **Escolher notificações…** abre a lista completa das 31 mensagens — uma linha
+por mensagem, cada uma com um interruptor, o texto exato que o telemóvel vai mostrar, e um botão **Testar** que envia essa única
+mensagem para os seus telemóveis agora. Ligar todas / Desligar todas por grupo, Predefinições e uma caixa de pesquisa; a contagem ao lado do botão mostra
+quantas estão ligadas. É uma lista única para toda a conta, guardada no Toolkit, por isso todos os navegadores veem o mesmo. Uma mensagem
+só é enviada quando as Notificações push estão ligadas, o seu grupo está ligado e o seu próprio interruptor está ligado; a entidade de evento dispara
+na mesma para todos os eventos. As mensagens e os seus botões chegam no idioma definido nas Definições. Os botões **Pausa, Retomar, Estação, Cancelar
+tarefa e Limpar erro** vão na notificação e usam o mesmo caminho de comandos dos botões do painel, por isso
+precisam de **Permitir que o Home Assistant controle o robô**. Cada evento dispara também uma **entidade de evento** do Home Assistant por
+robô, para as suas próprias automações e anúncios nas colunas.
 
 As notificações não dependem do registo de eventos: são enviadas mesmo com «Registar eventos» desligado.
 
 ---
 
-## Precisa de um broker MQTT
+## Desligar
 
-O Home Assistant comunica com dispositivos como este por MQTT, por isso precisa de um broker. A escolha habitual é a
-aplicação **Mosquitto broker**, instalada a partir da loja do Home Assistant como qualquer outra aplicação.
-Anote o nome de utilizador e a palavra-passe que lhe atribuir.
-
----
-
-## Configurar
-
-**Definições → Home Assistant** no Toolkit.
-
-1. Ative **Publicar no Home Assistant**.
-2. Preencha o endereço, a porta, o nome de utilizador e a palavra-passe do seu broker.
-3. Opcionalmente, marque **Permitir que o Home Assistant controle o robô**. Deixe desligado se só quiser
-   leituras — com isto desligado, os botões e interruptores não são sequer publicados.
-4. Prima **Guardar**.
-
-Só isso já lhe dá o dispositivo e as suas entidades: o Home Assistant descobre-as sozinho, e
-não há YAML para escrever.
-
-### Deixe o Toolkit fazer o resto
-
-No topo do mesmo painel está **Configurar Home Assistant**. Cole um token de acesso, prima o botão,
-e ele vai:
-
-- **instalar e iniciar o Mosquitto broker** e criar o respetivo início de sessão — não precisa de todo do passo «Precisa
-  de um broker MQTT» acima
-- adicionar a **integração MQTT** ao Home Assistant
-- arquivar o robô numa área **Lawn**
-- construir um **painel** para o robô
-
-**Verifica primeiro o que já tem** e lista-o, depois faz apenas o que falta — por isso premir
-de novo numa instalação a funcionar demora segundos. Cada passo mostra o **tempo restante**, e o trabalho
-corre no próprio Toolkit: pode sair da página, mudar de separador ou recarregar que ele continua. Num
-Raspberry Pi a primeira execução demora alguns minutos, quase todos a instalar o broker.
-
-**Obter um token:** no Home Assistant, clique no seu nome de utilizador no fundo da barra lateral, abra
-o separador **Security**, desça até **Long-lived access tokens** e clique em **Create Token**. Copie-o
-e cole-o no Toolkit. Fica guardado apenas na sua máquina.
-
-**O endereço** pode ficar em branco — usa `homeassistant.local` na porta `8123`. Escreva antes um endereço IP se
-esse nome não resolver na sua rede. Não precisa de descobrir se usa HTTPS —
-o Toolkit tenta ambos e fica com o que responder.
-
-Prima o botão de novo sempre que quiser. **Atualiza** o que já lá está em vez de fazer
-cópias, por isso é seguro voltar a correr depois de uma atualização — e se tiver vários robôs, cada um recebe
-o seu próprio painel, com o nome do robô.
-
----
-
-## O painel que ele constrói
-
-Sensores, controlos e — no topo — o próprio **separador Comando** do Toolkit: a câmara em direto com
-o joystick por cima, a telemetria que importa enquanto conduz, as luzes, e os mesmos
-controlos de altura de corte e lâminas que tem no Toolkit. Dock e Cancel funcionam enquanto conduz,
-e **Stop** sai do controlo remoto em vez de deixar o robô nele.
-
-> ### ⚠️ Lâminas e câmara
-> Tal como no Toolkit, a condução remota só é desbloqueada enquanto a imagem da câmara em direto está a chegar,
-> e as lâminas param por si próprias se ela parar. Consulte
-> **[Segurança e isenção de responsabilidade](Safety-and-Disclaimer-pt)**.
-
-### Se chega ao Home Assistant por HTTPS
-
-Um navegador não mostra uma página `http` dentro de uma `https` — não há forma de contornar isso, nem
-definição que o mude. Assim, quando o seu Home Assistant é publicado por `https` (um nome DDNS, um
-proxy inverso, Nabu Casa), o cartão de controlo remoto usa a sua **ligação de fora de casa**, que é
-`https`. O Toolkit descobre isso sozinho ao perguntar ao Home Assistant como é acedido.
-
-Se o **Acesso remoto** estiver desligado não há endereço `https` para usar, por isso o cartão é omitido
-e o relatório da configuração diz-lhe porquê. Tudo o resto — sensores, botões, altura de corte —
-continua a funcionar. Volte a ligar o Acesso remoto e o cartão regressa por si.
-
----
-
-## Recomeçar do zero — Limpar dados
-
-Ao lado de Configurar está **Limpar dados**. Remove tudo o que o Toolkit colocou no Home Assistant — a integração
-MQTT, o painel deste robô (e a sua antiga entidade de câmara, se ainda a tiver), a área Lawn, o início de sessão que criou e o
-add-on Mosquitto — e depois limpa as definições do broker, o endereço e o token guardados na sua máquina. Pergunta
-primeiro e lista exatamente o que vai remover.
-
-O seu robô, os seus mapas e o seu histórico nunca são tocados, e nada mais no Home Assistant é
-tocado. Ligue o robô antes de usar isto se quiser que o painel seja removido também — esses
-têm o nome de um robô específico, por isso só os encontra quando um está ligado.
+Desligue **Ativar Home Assistant e automações**. A publicação pára e uma lista deixa-o escolher o que remover: os
+dispositivos de robô e as suas entidades, e os painéis e a área Lawn (ambos marcados por predefinição). A integração MQTT,
+o seu início de sessão e o broker Mosquitto só são propostos quando nada mais no Home Assistant usa MQTT, e vêm desmarcados
+por predefinição — a ponte Zigbee ou os sensores de outra pessoa nunca vão com o Toolkit. As suas definições e o token são mantidos, por isso
+voltar a ligar é um clique. Desligado fica desligado, também no add-on.
 
 ## Problemas?
 

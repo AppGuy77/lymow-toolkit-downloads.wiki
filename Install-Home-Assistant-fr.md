@@ -16,6 +16,11 @@ de l'historique continuent de fonctionner 24 h/24.
 > noms, avec les anciens entre parenthèses. Si votre Home Assistant est plus ancien que 2026.2, cherchez
 > **Modules complémentaires** et **Boutique des modules complémentaires** partout où vous voyez **Applications** et **Boutique d'applications** ci-dessous.
 
+
+> **Vous venez de l'add-on Bêta v2 ?** Le dépôt bêta ferme. Ajoutez le dépôt officiel ci-dessous, installez
+> **Lymow Toolkit** depuis celui-ci, puis arrêtez et désinstallez l'add-on bêta. C'est un module complémentaire distinct avec ses propres données,
+> connectez-vous donc une fois dans l'officiel — et n'en faites tourner qu'un à la fois (les deux utilisent le réseau hôte sur le port 8787).
+
 ## 1. Ajouter le dépôt
 
 1. Dans Home Assistant, allez dans **Paramètres → Applications**, puis choisissez **Installer une application**.
@@ -37,7 +42,7 @@ continue aussi de fonctionner quand Home Assistant déplace les choses, ce qui e
 Trouvez **Lymow Toolkit** dans la liste de la boutique — actualisez la page s'il n'apparaît pas tout de suite —
 et cliquez sur **Installer**.
 
-L'application est **téléchargée prête à l'emploi pour votre machine** (depuis la v1.56.2 elle n'est plus
+L'application est **téléchargée prête à l'emploi pour votre machine** (depuis la v2.1.7 elle n'est plus
 compilée sur l'appareil), la première installation prend donc une à deux minutes avec une bonne connexion.
 Home Assistant supprime l'image de la version précédente à chaque mise à jour. Architectures prises en charge :
 `amd64`, `aarch64`, `armv7`.
@@ -47,9 +52,9 @@ Home Assistant supprime l'image de la version précédente à chaque mise à jou
 Cliquez sur **Démarrer**, puis sur **Ouvrir l'interface web**, et connectez-vous avec votre compte Lymow.
 
 **« Se connecter avec Google »** et **« Se connecter avec Apple »** fonctionnent ici sans aucune configuration
-supplémentaire — ils ouvrent un navigateur embarqué directement dans le tableau de bord (l'application intègre
-Chromium pour cela), vous vous connectez à Google ou à Apple là, et cela se termine tout seul. Rien à copier ni
-coller. Pour Apple, utilisez l'e-mail et le mot de passe de votre compte Apple ainsi que le code à 6 chiffres.
+supplémentaire — elles ouvrent un navigateur embarqué directement dans le tableau de bord (l'application intègre
+Chromium pour cela), vous vous connectez à Google ou à Apple là, et cela se termine tout seul. Rien à copier ni coller.
+Pour Apple, utilisez l'e-mail et le mot de passe de votre compte Apple ainsi que le code à 6 chiffres.
 Voyez ensuite **[Premier démarrage et connexion](First-Run-and-Sign-In-fr)**.
 
 > **Sur un système Home Assistant peu puissant** (un Raspberry Pi ancien, une petite VM), la connexion Google ou Apple
@@ -127,10 +132,9 @@ dépôt : **⋮ → Dépôts** → retirez l'URL.
 - **Rechercher des mises à jour n'affiche rien, et les pages Stockage ou Journaux de Home Assistant ne
   s'ouvrent pas** → le disque de Home Assistant est probablement plein : sous 2 Go libres, Home Assistant refuse
   les mises à jour de modules. Ouvrez le Toolkit et regardez **Données avancées → Ordinateur du Toolkit**, qui
-  affiche l'espace libre sur ce disque. Les versions antérieures à la v1.56.2 laissaient une image par mise à jour ;
-  récupérez-les une fois ainsi : installez le module
-  **Advanced SSH & Web Terminal**, désactivez son Protection mode, ouvrez-le et lancez
-  `docker image prune -a -f` (ou, sur un écran branché à la machine, `login` d'abord), puis redémarrez Home Assistant.
+  affiche l'espace libre sur ce disque. Les versions antérieures à la v2.1.7 laissaient une image par mise à jour ;
+  récupérez-les une fois depuis la console Home Assistant (`login`, puis `docker image prune -a -f`), puis
+  redémarrez Home Assistant.
 - **L'interface web ne s'ouvre pas** → assurez-vous que l'application est **Démarrée**, puis consultez son onglet **Journal**.
 
 Plus de détails dans **[Dépannage](Troubleshooting-fr)**.

@@ -87,8 +87,8 @@ nebo může prostě použít vaše uložená nastavení. Viz
 
 ### Milé maličkosti
 
-- **Otáčet úhel sekání při každém běhu** o libovolnou hodnotu od 1 do 179°, aby pokaždé nevytvářel
-  přesně stejné pruhy — lepší pro trávník a méně viditelné opotřebení.
+- **Otáčet úhel sekání každý běh** o hodnotu, kterou zvolíte (1–179°, dříve pevných 30°), aby se
+  pokaždé nekladly úplně stejné pruhy — lepší pro trávník a méně nápadné opotřebení.
 - **Naplánovat napříč více mapami** v jedné úloze.
 - **Přeskočit** jeden výskyt, nebo **Smazat** celou sérii.
 - Probíhající naplánované sekání lze **bezpečně zastavit** — nejdřív zajede do stanice, když je to

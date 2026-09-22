@@ -14,6 +14,11 @@ Hele Toolkit-dashboardet, kørende som en Home Assistant-app. Det er et rigtig g
 > navne med de gamle i parentes. Er din Home Assistant ældre end 2026.2, så kig efter
 > **Add-ons** og **Add-on Store**, hvor der står **Apps** og **App Store** nedenfor.
 
+
+> **Kommer du fra v2 Beta-add-on'et?** Beta-repositoryet lukker. Tilføj det officielle repository nedenfor, installer
+> **Lymow Toolkit** derfra, og stop og afinstaller derefter beta-add-on'et. Det er et separat add-on med egne data, så
+> log ind én gang i det officielle — kør kun ét af de to ad gangen (begge bruger værtsnetværket på port 8787).
+
 ## 1. Tilføj repositoryet
 
 1. Gå i Home Assistant til **Indstillinger → Apps**, og vælg **Installer app**. *(Før 2026.2: **Indstillinger → Add-ons → Add-on Store**.)*
@@ -30,7 +35,7 @@ Hele Toolkit-dashboardet, kørende som en Home Assistant-app. Det er et rigtig g
 
 Find **Lymow Toolkit** på listen i butikken — genindlæs siden, hvis den ikke dukker op med det samme — og klik på **Installer**.
 
-Appen **hentes færdigbygget til din maskine** (fra v1.56.2 bygger den ikke længere på boksen), så den
+Appen **hentes færdigbygget til din maskine** (fra v2.1.7 bygger den ikke længere på boksen), så den
 første installation tager et minut eller to på en god forbindelse. Home Assistant fjerner den forrige
 versions image ved hver opdatering. Understøttede arkitekturer: `amd64`, `aarch64`, `armv7`.
 
@@ -38,7 +43,7 @@ versions image ved hver opdatering. Understøttede arkitekturer: `amd64`, `aarch
 
 Klik på **Start**, derefter **Åbn web-UI**, og log ind med din Lymow-konto.
 
-**„Log ind med Google“** og **„Log ind med Apple“** virker her uden ekstra opsætning — de åbner en browser på maskinen direkte inde i dashboardet (appen medbringer Chromium til formålet), du logger ind på Google eller Apple dér, og det fuldføres af sig selv. Intet at kopiere/indsætte. Til Apple skal du bruge e-mail og adgangskode til din Apple-konto plus den 6-cifrede kode. Se derefter **[Første start og login](First-Run-and-Sign-In-da)**.
+**„Log ind med Google“** og **„Log ind med Apple“** virker her uden ekstra opsætning — de åbner en browser på maskinen direkte inde i dashboardet (appen medbringer Chromium til formålet), du logger ind på Google eller Apple dér, og det fuldføres af sig selv. Intet at kopiere/indsætte. Til Apple skal du bruge e-mailadressen og adgangskoden til din Apple-konto plus den 6-cifrede kode. Se derefter **[Første start og login](First-Run-and-Sign-In-da)**.
 
 > **På et Home Assistant-system med begrænset ydelse** (en ældre Raspberry Pi, en lille VM) kan Google- eller Apple-login
 > være **langsomt eller besværligt** — det kører en rigtig browser på maskinen, og begrænset hukommelse eller en langsom disk
@@ -97,9 +102,8 @@ Appens side → **Afinstaller**. Det fjerner appen og dens data. Vil du også ho
 - **Søg efter opdateringer viser intet, og Home Assistants egne sider Lager eller Logfiler vil ikke åbne**
   → Home Assistants disk er sandsynligvis fuld: Home Assistant afviser add-on-opdateringer under 2 GB ledig plads.
   Åbn Toolkit og se **Avancerede data → Toolkit-computeren**, som viser den ledige plads på den disk.
-  Versioner før v1.56.2 efterlod ét image pr. opdatering; frigør dem én gang sådan: installér add-on'et
-  **Advanced SSH & Web Terminal**, slå dets Protection mode fra, åbn det og kør
-  `docker image prune -a -f` (eller først `login` på en skærm sat til boksen), og genstart så Home Assistant.
+  Versioner før v2.1.7 efterlod ét image pr. opdatering; frigør dem én gang fra Home Assistant-konsollen
+  (`login`, derefter `docker image prune -a -f`), og genstart så Home Assistant.
 - **Web-UI vil ikke åbne** → sørg for, at appen er **Startet**, og tjek derefter dens fane **Log**.
 
 Mere i **[Fejlfinding](Troubleshooting-da)**.

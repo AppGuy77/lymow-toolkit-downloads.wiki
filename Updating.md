@@ -12,6 +12,14 @@ rebuild your schedules.
 
 See **[Release History](Release-History)** for what changed in each version.
 
+## Coming from the v2 Beta
+
+v2.7.0 is the last build on the beta channel, which closes two weeks after its release. A Windows, Linux or macOS
+install that took the v2.7.0 update follows the official releases by itself from then on — nothing to do. The Home
+Assistant add-on and Docker cannot switch by themselves: a "Move to the official repository" line under the
+header stays until the install runs from the official repository or image. See [Beta](Beta) for the two steps.
+Your data is kept either way.
+
 ## The update notice
 
 A blinking **⚠️** appears next to the **📖** in the header when a new version is available.

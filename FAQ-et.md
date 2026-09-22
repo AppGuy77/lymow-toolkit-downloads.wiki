@@ -106,10 +106,10 @@ Jah — mõlemat, tsooni ja koridori kaupa. Täpsuse piirid võivad lagedal olla
 tsoonis, kus niiduk kaamera abil hästi hakkama saab. Kus tsoonid kattuvad, võidab kõige rangem seade.
 Vaata **[RTK ja ühenduse soojuskaardid](RTK-and-Link-Heat-Maps-et)**.
 
-**Mu laadimisjaam on garaažis ja niiduk ei lahku sealt. Mida seadistada?**
-Suurenda valikut **Jäta laadimisjaama lähedal vahele** — see on olemas nii täpsuse kaitsel kui ka ühenduse
-kaitsel, kuni 100 m. Selle raadiuse sees on kaitsed vait, ja see on õige: Lymow enda dokkimine ja lahkumine
-kasutavad kaamerat, mitte satelliidifikseeringut.
+**Mu laadimisjaam on garaažis ja niiduk ei sõida välja. Mida seadistada?**
+Suurenda **Jäta laadimisjaama lähedal vahele** — see on olemas nii täpsuskaitsele kui ühendusekaitsele, kuni
+15 m. Selle raadiuse sees jäävad kaitsed vait ja see on õige: Lymowi enda dokkimine ja väljasõit kasutavad kaamerat,
+mitte satelliidifiksi.
 
 **Avasin seadete akna lihtsalt vaatamiseks ja nüüd on mu seaded muutunud.**
 Kasuta nupu Valmis asemel nuppu **Tühista** — see on igas seadete aknas ja paneb kõik täpselt sinna tagasi,
@@ -120,9 +120,10 @@ reaalajas, et kaardi eelvaade lohistamise ajal uueneks — seepärast Tühista o
 Värskus arvestab ainult tsoone, mille kohta **lõpetatud** niitmine tegelikult teatas, et neid niideti. See
 ei arva kunagi. Katkestatud niitmine ei lähe arvesse.
 
-**Miks on satelliidifoto minu tsoonide suhtes nihkes?**
-Satelliidipildid on üldiselt mõne jala jagu paigast ära. Kasuta valikut **🔓 Lukusta / joonda pilt**, et
-lohistada *foto* paika — **sinu tsoonid ei liigu kunagi** ja joondus jäetakse meelde. See salvestatakse Toolkitis aia ja pildiallika jaoks, nii et iga brauser ja iga selle aia niiduk näitab sama joondatud fotot.
+**Miks on satelliidipilt minu tsoonide suhtes nihkes?**
+Satelliidipildid on tavaliselt mõne meetri võrra nihkes. Kasuta **🔓 Lukusta / joonda pilt**, et lohistada
+*pilt* õigesse kohta — **sinu tsoonid ei liigu kunagi**. Joondus on üks seadistus asukoha kohta, mida jagavad
+kõik sealsed niidukid, iga brauser ja kaamera minikaardid.
 
 **Kas ma saan ühe niitmisega niita kahe erineva kaardi tsoone?**
 Jah — **Kasuta mitut kaarti**. Mõlemal kaardil peab olema sama laadimisjaam ja RTK tugijaam. Ametlik
@@ -154,7 +155,7 @@ Lülita **mõlemad** SISSE: **multicast routing** (tavaliselt LAN → IPTV) ja *
 Selle põhjuse tunned ära sellest, et **ka ametliku Lymow rakenduse Wi-Fi-kaamera ei tööta** — see vajab
 sedasama. Üksikasjad ja teadaolevalt toimiv näide: **[Tõrkeotsing](Troubleshooting-et)**.
 
-Toolkit proovib esmalt oma releed („WiFi Toolkiti kaudu“: Toolkit toob kaamerapildi
+Alates v2.1.8 proovib Toolkit esmalt oma releed („WiFi Toolkiti kaudu“: Toolkit toob kaamerapildi
 sinu koduvõrgu kaudu ja annab selle sulle edasi), nii et ka multicasti blokeeriva ruuteriga saab
 tavaliselt ikkagi WiFi-pildi — 4G on ainult viimane abinõu.
 

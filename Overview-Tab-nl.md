@@ -19,13 +19,30 @@ Een compacte balk bovenaan, die ook over de camera op volledig scherm en over de
 - **Status**-woord — Aan het maaien, Gepauzeerd, Terug naar laadstation, Aan het opladen, Fout, enzovoort.
 - **Wi-Fi**- en **4G**-iconen — welke verbinding de maaier op dat moment echt gebruikt.
 
-De statuskaarten onder de kaart tonen dezelfde dingen volledig. Op de **Status**-kaart zit de
-ronde 💡-lampknop, dezelfde als op de camera (verlicht = aan, donker = uit, gestreept = de maaier
-heeft zijn lamp nog niet gemeld); tik erop om de lamp om te schakelen, en zie het **[tabblad Afstandsbediening](Remote-Tab-nl)**
-voor hoe de Toolkit dit bij de maaier bevestigt. **WiFi / 4G** is één kaart: eerst de WiFi-regel,
-daaronder de 4G-regel.
 - **Voortgang %** van de huidige maaibeurt.
 - **📡 verbindingssnelheid** — de live bits per seconde op de RTK-radioverbinding.
+
+## Dashboard 🧰
+
+De tegels **boven de kaart** tonen dezelfde dingen volledig: **Accu**, **Status**, **GPS / RTK**,
+**WiFi / 4G** (eerst de WiFi-regel, daaronder 4G), **Positie**, **Maaivoortgang** en **Laatste afgeronde
+maaibeurt**. Naast de kop Dashboard staan drie knoppen: de ronde 💡-**lampknop** — dezelfde als op
+de camera (verlicht = aan, donker = uit, gestreept = de maaier heeft zijn lamp nog niet gemeld); tik erop om de
+lamp om te schakelen, en zie het **[tabblad Afstandsbediening](Remote-Tab-nl)** voor hoe de Toolkit dit bij de maaier bevestigt — de
+📷-**camera**, die de eigen livecamera-pop-up van deze maaier opent (ook in de Vlootmodus: alleen deze maaier, nooit
+het raster), en 🎯 **centreren**, dat met de kaart naar deze maaier springt. In de Vlootmodus heeft elke rij zijn eigen drie.
+
+- **▾ / ▸ klapt het dashboard uit of in.** Uitgeklapt zie je elke tegel; ingeklapt alleen de
+  tegels die je hebt vastgezet, als één compacte strook met een teller — of alleen de titelregel als er geen zijn vastgezet.
+- **Tik op een tegel om hem vast te zetten.** Uitgeklapt zet een tik een tegel vast voor de ingeklapte weergave en geeft hem een
+  groene rand; tik nog eens om hem los te laten. Geen selectievakjes. Accu, Status en GPS / RTK staan om te beginnen
+  vast; laat je ze allemaal los, dan komt er niets vanzelf terug.
+- **Wat waar wordt onthouden.** Open of dicht is een weergavekeuze en wordt dus op dit apparaat bewaard —
+  open op een desktop, ingeklapt op een telefoon tot je anders beslist. De vastgezette tegels worden voor
+  die maaier op de server opgeslagen, zodat elke browser en telefoon dezelfde strook toont.
+- **In de Vlootmodus** is het dashboard een boom: één rij per maaier, elk met een eigen ▾ / ▸, randkleur,
+  💡-lamp en tegels. De knop Dashboard klapt de hele boom in tot één regel (hoeveel
+  maaiers); de knop van een rij klapt die maaier in tot zijn vastgezette tegels.
 
 Als de verbinding met de Lymow-cloud niet lekker loopt, zegt de kopregel dat eerlijk —
 „opnieuw verbinden…”, of „een andere app gebruikt dit account” wanneer iets anders de
@@ -38,18 +55,28 @@ Je echte RTK-zones, getekend over een satellietfoto of stratenkaart.
 - **Satelliet** en **Stratenkaart** schakel je onafhankelijk van elkaar in en uit. Zet ze **allebei uit** om de
   achtergrond helemaal te verbergen en alleen je zones te tonen — volledig offline, en een stuk rustiger op een trage
   verbinding. Dezelfde keuze geldt voor de minikaart in de cameraweergaven.
-- **🔓 Beeld vastzetten / uitlijnen** — satellietfoto's zitten meestal een paar meter verschoven. Ontgrendel,
-  **sleep de foto** tot hij precies over je echte zones valt en zet hem dan weer vast. **Je zones
-  bewegen nooit — alleen de achtergrondfoto**, en de uitlijning wordt onthouden. Ze hoort bij de **tuin en de fotobron**, niet bij een maaier of een browser: elke browser die je opent, en elke maaier in dezelfde tuin, ziet dezelfde uitgelijnde foto. De foto kan ook op een telefoon versleept worden.
+- **🔓 Beeld vastzetten / uitlijnen** — satellietfoto's zitten er meestal een meter of wat naast. Ontgrendel,
+  **sleep de foto** tot hij op je echte zones past, en zet hem weer vast. **Je zones
+  bewegen nooit — alleen de achtergrondfoto**. De uitlijning is **één instelling per locatie**:
+  alle maaiers in die tuin, elke browser, de minikaarten van de camera en de telefoonlink gebruiken dezelfde (een maaier
+  zonder locatie deelt één uitlijning voor het hele account).
 - De maaier, het laadstation en het RTK-basisstation worden op **ware grootte** getekend (de maaier is 56 cm
   breed) en blijven op de juiste schaal terwijl je in- en uitzoomt. De maaier glijdt soepel tussen GPS-updates door
   in plaats van te springen.
 - **📷 Camerapictogram** (rechtsboven) opent de liveweergave zonder de kaart te verlaten. De camera is niet meer alleen om te kijken: **Hervatten / Pauzeren**, **Laadstation** (wordt bij een storing **⚠ Storing wissen**) en **Taak annuleren** staan direct op het beeld, zodat je kunt reageren op wat je ziet — een storing wissen, naar het laadstation sturen, annuleren — zonder de camera te sluiten. Een banner vertelt je of de maaier op een storing is gestopt. Een schakelaar **Camera aan laten** (in de pop-up en het volledige scherm) houdt de liveweergave draaiende wanneer je naar een ander venster klikt of minimaliseert, in plaats van te stoppen om data te besparen — hij werkt alleen op deze camera, nooit op de afstandsbediening, en bij 4G blijft hij mobiele data gebruiken terwijl het venster verborgen is.
 - **🎯 Centreren op de maaier** (net onder het camera-icoon) springt met de kaart naar de maaier en zoomt erop
   in — voor als je bent weggeschoven om het hele terrein te bekijken, of als je op een zone hebt ingezoomd
-  en de machine niet meer kunt vinden. Het verplaatst alleen de kaart: de maaier wordt niet aangeraakt en je overlays en
+  en de machine niet meer kunt vinden. In de Vlootmodus, met meerdere maaiers op één kaart, opent het een keuzelijst zodat je kiest op welke maaier je wilt centreren; een maaier die nog geen live-positie heeft doorgegeven wordt getoond, maar grijs. Het verplaatst alleen de kaart: de maaier wordt niet aangeraakt en je overlays en
   de uitlijning van de foto blijven zoals ze waren. Het zoomt alleen **in**, dus als je er al dichtbij zit, centreert
   een tik alleen opnieuw zonder je weer naar buiten te trekken, en het blijft daarna niet meevolgen.
+
+### Kaartinstellingen klappen in
+
+Elke kaartknop zit in één vak **Kaartinstellingen** boven de kaart — de achtergrond en
+beelden (Satelliet, Stratenkaart, aanbieder, beeldvergrendeling, extra kaarten, herladen) en de overlays
+(Gemaaid, Nauwkeurigheidskaart, Verbindingskaart, Versheid, Markeren bij fout). Het klapt in tot zijn titelregel met de ▸
+naast de naam. Inklappen verbergt de knoppen, niet de tekening: een overlay die je hebt aangezet blijft op de
+kaart staan. Het onthoudt zijn stand op dit apparaat; om te beginnen open op een desktop, dicht op een telefoon.
 
 ### Kaartoverlays
 
@@ -62,7 +89,7 @@ werd hij één keer bij het opstarten gelezen en daarna nooit meer, zodat een ma
 **(offline)** kon blijven tonen zolang de Toolkit draaide, met zijn live gegevens gewoon op het scherm. Als de toestand
 niet bevestigd kan worden, staat alleen de naam er, in plaats van een woord waar niemand achter kan staan.
 
-Eén enkele rij schakelaars, direct onder de kaartknoppen, bepaalt wat er bovenop wordt getekend. Elke schakelaar onthoudt of je hem aan hebt gelaten.
+Een rij schakelaars bepaalt wat erbovenop wordt getekend. Elke schakelaar onthoudt of je hem aan had staan.
 
 | Overlay | Wat het toont |
 |---|---|
@@ -70,25 +97,11 @@ Eén enkele rij schakelaars, direct onder de kaartknoppen, bepaalt wat er boveno
 | **🛰 Nauwkeurigheidskaart** | Hoe goed de GPS/RTK-fix is over je hele terrein |
 | **📡 Verbindingskaart** | Hoe gezond de radioverbinding tussen RTK-basisstation en maaier op elke plek is |
 | **🌱 Versheid** | Elke zone gekleurd naar hoe lang geleden hij voor het laatst volledig is gemaaid |
-| **📍 Fouten markeren** | Een markering overal waar de maaier op een door jou gekozen fout- of waarschuwingscode stuitte *(v1.58)* |
+| **📍 Markeren bij fout** | Plaatst een markering waar een maaier op een door u gekozen foutcode stuitte — over de hele vloot |
 
 **Nauwkeurigheidskaart** en **Verbindingskaart** hebben hun eigen pagina:
 **[RTK- en verbindingskaarten](RTK-and-Link-Heat-Maps-nl)**. **Versheid** wordt uitgelegd in
 **[Kalender en planning](Calendar-and-Scheduling-nl)**.
-
-### Fouten markeren — fouten op de kaart markeren *(v1.58)*
-
-Als de maaier op een fout stilvalt, is het lastigste vaak om te vinden **waar** het gebeurde. **Fouten markeren** lost dat op: het zet een markering op de kaart op precies de plek waar de maaier een probleem meldde.
-
-Zet het aan met de schakelaar **📍 Fouten markeren** en open dan de **⚙️** om het in te stellen:
-
-- Kies een **kleur** voor de markeringen, net zoals je de andere kaartkleuren kiest.
-- Voeg de **fout- of waarschuwingscodes** toe die je wilt zien, uit een keuzemenu van de codes die de maaier echt meldt — bijvoorbeeld *E44 — Bumper geblokkeerd*. Druk op **＋** om er nog een toe te voegen, op **✕** om er een te verwijderen. De lijst is gesorteerd: eerst de foutcodes (**E**), dan de waarschuwingscodes (**W**), elk op nummer, zodat een code makkelijk te vinden is.
-- Druk op **Opslaan**.
-
-Vanaf dan verschijnt er, telkens als de maaier een van die codes meldt, een gekleurde markering op die plek op de kaart, altijd boven de andere lagen. **Tik op een markering** om de code, de tijd en de exacte positie te zien.
-
-Heeft de maaier op dat moment geen live satellietpositie — vaak net wanneer hij stopt — dan gebruikt de markering de **laatst bekende positie** en wordt hij als **bij benadering** gemarkeerd. Elke gemarkeerde fout wordt ook met breedte- en lengtegraad in het **gebeurtenislogboek** (bij *Geavanceerde gegevens*) geschreven, zodat je de probleemplekken in je gazon kunt opsporen. Alleen fouten van **na** het inschakelen worden getoond.
 
 ### De Gemaaid-overlay in detail
 
@@ -130,6 +143,17 @@ meldt zones pas als hij ze afrondt. Maaibeurten die vanuit de Toolkit zijn gesta
 vanuit de app gestarte maaibeurt halverwege wordt geannuleerd, kan de Toolkit niet zien bij welke zone die gedeeltelijke kleuring
 hoort, dus wordt die gewist zodra de volgende maaibeurt begint, in plaats van bewaard. Zones die wel worden afgerond, worden
 in beide gevallen correct vastgelegd.
+
+### Markeren bij fout in detail 🧰
+
+De schakelaar **📍 Markeren bij fout** plaatst een gekleurde, aantikbare **markering op de kaart op exact de plek waar een maaier op een fout stuitte** — zo loopt u rechtstreeks naar de probleemplek op uw gazon in plaats van te raden waar een fout optrad.
+
+- Open de bijbehorende **⚙️** en kies de **fout- of waarschuwingscodes** die u interesseren (bijvoorbeeld *E44 — Bumper geblokkeerd*). De lijst is dezelfde foutcatalogus die de maaier meldt, dus hij wijkt nooit af. Druk op **＋** om een code toe te voegen, op **✕** om er een te verwijderen en daarna op **Opslaan**.
+- De codes en de markeringskleur zijn **globaal — ze gelden voor elke maaier**. Dit is de Vlootmodus: de fouten van elke maaier verschijnen **live** op de ene gedeelde kaart, en elke markering is **gelabeld met de maaier** die haar veroorzaakte (beweeg de muis over een markering, of tik erop, om te zien welke), zodat overlappende markeringen nooit dubbelzinnig zijn.
+- Alleen fouten die optreden **nadat u de overlay inschakelt** worden gemarkeerd — er is geen terugwerkende markering van oudere fouten. Uitschakelen en weer inschakelen laat de teller opnieuw beginnen.
+- Als een maaier op het moment dat de fout optreedt **geen actieve satellietfix heeft** — inactief, aan het dock of net op het moment dat hij stopte —, gebruikt de markering de **laatst bekende positie** van die maaier en wordt zij als **bij benadering** aangeduid (een stippellijn en een `~` op het label). Zij verzint nooit een positie.
+- Elke gemarkeerde fout wordt ook naar het **Gebeurtenislogboek** geschreven met de breedte- en lengtegraad, zodat de markeringen **na een herlaadbeurt terugkomen**.
+- Eén **markeringskleur** voor alle fouten, ingesteld in de ⚙️ net als de andere kaartkleuren, en opgeslagen over browsers heen. Tik op een markering voor de maaier, de code, de tijd en de exacte positie.
 
 ### De kaart onthoudt waar je gebleven was *(v1.47)*
 
@@ -185,12 +209,23 @@ naar het **[Gebeurtenislogboek](Advanced-Data-Tab-nl)** zonder je te storen.
 Elke actie die ertoe doet (Starten, Annuleren, Laadstation) vraagt eerst om een korte bevestiging, en
 bevestigingen verschijnen **midden op het scherm**, zodat ze nergens achter kunnen verdwijnen.
 
+## Maaierinstellingen — naast de kaart ✂️
+
+De vier instellingen waarmee elke maaibeurt wordt gemaaid staan in een eigen kolom **rechts van de kaart** op een
+breed scherm (eronder op een telefoon): **Maaihoogte**, **Messnelheid** (Eco / Standaard / Power / Turbo
+als vier knoppen), **Maaisnelheid** en **Baanafstand**. Selecteer een of meer zones op de kaart en **Toepassen**
+slaat ze alleen voor die zones op; zonder selectie worden ze de algemene instelling voor elke
+zone. Toepassen leest de waarden terug van de maaier voordat het zegt dat ze zijn overgenomen.
+
 ## Maai-instellingen ✂️
 
-De knop **Maai-instellingen** op de kaart opent alles over *hoe* er gemaaid wordt — hoogte,
-snelheid, baanafstand, messnelheid, patroon, hoek, maaivolgorde, randrondes, gedrag bij obstakels —
-met een live voorbeeld van de maaibanen terwijl je aan de schuifregelaars sleept. Eén knop **Alle instellingen opslaan**
-bewaart alles, en de maaier gebruikt het vanaf je volgende maaibeurt.
+Het vak **Maaien & plannen** — onder de kaart op een breed scherm, na Maaierinstellingen op een telefoon —
+bevat de knop **Maaiparameters**, **Maaibeurt inplannen**, **Meerdere beurten (inhaalbeurt)** en **Maaihoekverschuiving
+aanpassen**. Maaiparameters opent al het andere over *hoe* hij maait, in vier groepen die open- of dichtklappen
+met de ▸ naast hun naam — **Maaipatroon** (patroon, hoek,
+maaivolgorde, live streepvoorbeeld), **Obstakels**, **Rand** (randrondes en richting) en
+**Doorgang-instellingen**. Elke groep onthoudt op dit apparaat of je hem open hebt gelaten. Eén knop
+**Alle instellingen opslaan** bewaart alles, en de maaier gebruikt ze vanaf je volgende maaibeurt.
 
 Er is één regel die bepaalt of een instelling voor specifieke zones of voor alles wordt opgeslagen, en
 die is de moeite waard om te begrijpen voordat je iets verandert:

@@ -14,126 +14,114 @@ De fungerar tillsammans, och du kan köra endera för sig. Den här sidan handla
 
 ---
 
+> **Inget Home Assistant?** Samma aviseringar når din telefon utan app och utan Home Assistant:
+> **[Pushaviseringar](Push-Notifications-sv)**. En kanal åt gången — slår du på den ena slås den andra av.
+
 ## Vad du får
 
 En enhet med omkring **70 entiteter**: batteri, status och fel, RTK-fix, precision, satelliter
 och korrektionsdatans ålder, WiFi eller 4G med signalstyrka, klipphöjd, kniv- och körhastighet, sessionens
 yta, tid och förlopp, livstidstotaler, kartinventering, firmware- och serienummer.
 
-**RTK fix** är Toolkitens utslag, inte den råa flaggan: robotens positioneringsflagga, höjd av RTK-mottagarens egen färska avläsning när den säger Fast eller Flytande — samma värde som precisionsskyddet bedömer (v1.56.3). Den råa flaggan finns kvar som **Position quality**.
+**RTK fix** är Toolkitens utslag, inte den råa flaggan: robotens positioneringsflagga, höjd av RTK-mottagarens egen färska avläsning när den säger Fast eller Flytande — samma värde som precisionsskyddet bedömer (v2.2.2). Den råa flaggan finns kvar som **Position quality**.
 
 De två mest användbara är **Aktuell zon** och **Aktuell passage**. Klipparen rapporterar ingen av dem — det är
 Toolkit som räknar ut dem från sin position mot din karta. Där zoner överlappar är Aktuell zon den zon som klipps — den zon som den pågående klippningen valde och inte är klar med — inte vilken polygon som helst som råkar innehålla klipparen. **I laddningspassagen** som slås på är en
 ren utlösare för garageporten, långt bättre än att gissa utifrån enbart status.
 
-Att slå på **styrning** (av som standard) lägger till: Docka, Docka och avbryt uppdrag, Avbryt uppdrag, Kvittera fel,
-Självtest, en WiFi/4G-brytare, en Ljus-brytare, en Klipphöjd-kontroll och kör-
-knappar. **Fabriksåterställning exponeras aldrig.**
+Att slå på **styrning** lägger till klipparentiteten (starta, pausa, docka), Docka, Docka och avbryt uppdrag, Avbryt uppdrag, Kvittera fel, Självtest, en WiFi/4G-brytare och en belysningsbrytare, så att dina automationer och aviseringsknapparna kan styra klipparen. Fjärrkörning är inte en Home Assistant-entitet: det är Toolkits egen fjärrvy på instrumentpanelen. **Fabriksåterställning exponeras aldrig.**
 
 > Från v1.50.2 finns ingen separat kameraentitet eller Kamera-brytare — livekameran finns i
 > instrumentpanelens fjärrstyrningskort (Toolkits egen Fjärrstyrning-flik, inbäddad nedan). Om du hade den gamla
 > kameraentiteten tar uppdateringen bort den åt dig.
 
+---
+
+## Slå på det
+
+**Inställningar → Home Assistant** har två behållare, var och en med egen brytare. **Telefonaviseringar** ligger överst och
+behöver inget annat. **Home Assistant & automationer** ligger under den: en brytare, **Aktivera Home Assistant & automationer**.
+
+Home Assistant pratar med sådana här enheter över MQTT, så det behöver en broker: tillägget **Mosquitto broker**.
+
+- **I Home Assistant-tillägget:** om Mosquitto inte är installerat ännu sitter en knapp **Installera Mosquitto** ovanför
+  brytaren och öppnar tilläggets sida i ett nytt fönster; brytaren förblir nedtonad tills Mosquitto körs, och vaknar
+  sedan till liv av sig själv utan omladdning. När den är på hämtar tillägget broker-inloggningen från Home Assistants Supervisor,
+  och lägger till MQTT-integrationen, området Gräsmatta och instrumentpanelen av sig självt. Ingen adress, inget lösenord, ingen åtkomsttoken.
+- **På Windows, Docker, Linux eller macOS:** öppna **Home Assistant-adress & åtkomsttoken** ovanför brytaren och ange
+  dem först (token hämtar du från din Home Assistant-profil → Säkerhet → Långlivade åtkomsttoken). Brytaren
+  sätter sedan upp allt, och installerar och startar Mosquitto via den token när ditt Home Assistant har tillägg.
+
+**Innan den slås på** letar Toolkit efter allt som kan krocka och ber dig bekräfta: Lymow-HA-
+integrationen (den och Toolkit delar på den enda Lymow-molnanslutningen och kastar av varandra), automationer som
+redan hänvisar till Lymow, en MQTT-integration som pekar på en annan broker — och en tidigare Toolkit-installation, vars klippar-
+enheter, instrumentpaneler och område Gräsmatta återanvänds på plats och vars gamla broker-inloggningar tas bort.
+
+**Det reparerar sig självt.** Vid varje start, så snart en klippare är live, kontrollerar Toolkit att Home Assistant svarar, att
+brokern godtar den sparade inloggningen och att klipparens entiteter finns, och kör konfigurationen igen av sig självt om
+något är fel. Det enda det inte kan laga är en token som Home Assistant avvisar: panelen säger det och ber om en ny.
+Du rensar aldrig data och börjar om.
+
+## Instrumentpanelen den bygger
+
+En instrumentpanel per klippare, uppkallad efter klipparen: en överblicksrad med batteri, status och fel, och under den
+Toolkits egen **fjärrvy** — livekameran och joysticken — inbäddad från Toolkit. Inget annat: fjärrkörning
+görs inte genom Home Assistant-entiteter, och det finns inga körknappar, inget kort ”Var den är” och inget kort
+”Reglage”. Varje entitet finns fortfarande på klipparens enhetssida och i Översikt för dina automationer.
+
+På Windows, Docker, Linux och macOS ligger instrumentpanelen i Home Assistants sidofält med robotikonen. I tillägget
+är posten i sidofältet Toolkit självt, så instrumentpanelen nås från Översikt eller via sin adress.
+
 ## Telefonaviseringar
 
-Med **Publicera till Home Assistant** på skickar Toolkit varje rörelse klipparen gör som push-avisering till Home Assistant-appen på din telefon: började klippa, nådde en zon som klippningen valt och började klippa den (zoner den bara kör igenom på vägen meddelas inte), zon klar, framstegsmilstolpar, klippning klar med totalerna, på väg tillbaka till dockan, tillbaka i dockan, fulladdad, pausad, fel med felets namn, fastnat, lyft, offline — plus det Toolkit själv gjorde (en schemalagd start, automatisk återupptagning, en paus för RTK eller länkvakt, dockning vid lågt batteri, ett säkerhetsstopp). Varje meddelande namnger klipparen, så en flotta läses ”Johnny 5: tillbaka i dockan, laddar (62%)”.
+**Inställningar → Home Assistant → Telefonaviseringar** — en egen behållare med egen brytare (v1.60.2). Den behöver
+**inte** Publicera till Home Assistant, någon broker eller någon konfiguration: pusharna går via Home Assistant självt, till
+varje telefon som har Home Assistant Companion-appen. I tillägget finns inget alls att ställa in; på Windows,
+Docker eller Linux använder den Home Assistant-adressen och åtkomsttoken från behållaren Entiteter & instrumentpanel nedanför.
 
-De går genom Home Assistant själv till varje telefon med Home Assistant Companion-appen (i tillägget behövs ingen åtkomsttoken). Under **Inställningar → Home Assistant → Telefonaviseringar** väljer du telefonerna, slår på eller av de fyra händelsegrupperna, ställer in framstegsmilstolparna och nivån för fulladdad, och trycker **Skicka en testavisering** för att se exakt vad Home Assistant svarade.
+Meddelandena är korta med flit — telefonen visar klipparens namn som rubrik, och texten säger vad den gör:
 
-**Varje avisering har sitt eget reglage** (v1.56.2). **Välj aviseringar…** öppnar hela listan över de 66 meddelanden Toolkit kan skicka — en rad per meddelande, inte bara de fyra grupperna — var och en med ett på/av-reglage, den exakta text telefonen kommer att visa, och en **Testa**-knapp som skickar just det meddelandet till dina telefoner nu. Alla på / Alla av per grupp, Standard och en sökruta; siffran bredvid knappen visar hur många som är på. Det är en lista för hela kontot, sparad på Toolkit, så alla webbläsare ser samma sak. Ett meddelande skickas bara när Push-aviseringar är på, dess grupp är på och dess eget reglage är på; händelseentiteten utlöses fortfarande för varje händelse. Meddelandena, deras åtgärdsknappar och exempeltexterna kommer på det språk som är valt under Inställningar. Knapparna **Pausa, Återuppta, Docka, Avbryt uppdrag och Kvittera fel** sitter på aviseringen och använder samma kommandoväg som panelens knappar, så de kräver **Låt Home Assistant styra klipparen**. Varje händelse utlöser också en Home Assistant-**händelseentitet** per klippare, för dina egna automationer och högtalarmeddelanden.
+| Klippning | Dockning & laddning | Problem | Toolkit-åtgärder |
+|---|---|---|---|
+| Jobb startat (med schemats namn) | Dockar (41 %) | Fel: Knivmotorn har fastnat | Schemat Vardagar misslyckades: … |
+| Återupptar jobbet: Bakre gräsmattan | Dockar för att ladda (18 %) | NÖDSTOPP | Toolkit uppdaterat till 1.60.2 |
+| Bakre gräsmattan klar | Dockad, laddar (41 %) | Fel kvitterat | Toolkit-uppdateringen misslyckades |
+| Jobb klart: 3 zoner, 412 m², 58 min (41 %) | Fulladdad | Fastnat i Bakre gräsmattan | Behöver dig: automatisk återupptagning gav upp |
+| Pausad i Bakre gräsmattan / Pausad: RTK låg | Stannade på gräsmattan | Lyft | PAUS INTE BEKRÄFTAD, fortfarande Klipper |
+| | Regn, dockar | Offline / Online igen | Skyddet RTK-precision misslyckades |
+| | | Geostaketlås | Dockar, batteri 15 % |
+| | | Laddfel | Säkerhetsstopp: … |
+| | | Klipparmeddelande nr 14 | Omgång 1 av 2 klar / Klippning i flera omgångar stoppad: … |
+| | | | Logga in på Lymow igen |
 
-Klipparens egna meddelanden skickas också — regn upptäckt, onormal laddning, geofence-lås, ny firmware, dess egen schemalagda start, dockad på grund av ett fel — vart och ett med en egen rad i listan, i den grupp det hör till.
+Orsak och verkan är en enda push: när Toolkit pausar klipparen för RTK-precision eller en tappad baslänk bär Pausad-
+raden orsaken, och klipparens egen Pausad ett ögonblick senare upprepas inte; en återupptagning som Toolkit gjorde åker
+med i raden Återupptar jobbet (”Återupptar jobbet: Bakre gräsmattan, RTK tillbaka”). **Återupptar jobbet** namnger den första zonen i jobbet som
+klipparen inte är klar med — dit den är på väg, även när den ger sig av från laddstationen. En laddpaus mitt i jobbet är två
+pushar, ”Dockar för att ladda” och ”Återupptar jobbet”; Dockad och Fulladdad upprepas inte för den. När varje zon i
+jobbet är klar är färden tillbaka ”Jobb klart” med totalerna. ”Fel” väntar tio sekunder på felets namn.
+
+**Varje avisering har en egen brytare.** **Välj aviseringar…** öppnar hela listan med de 31 meddelandena — en rad
+per meddelande, var och en med en på/av-brytare, exakt den text telefonen kommer att visa och en **Testa**-knapp som skickar just det
+meddelandet till dina telefoner nu. Alla på / Alla av per grupp, Standard och en sökruta; siffran bredvid knappen visar
+hur många som är på. Det är en enda lista för hela kontot, sparad i Toolkit, så varje webbläsare ser samma. Ett meddelande
+pushas bara när Pushaviseringar är på, dess grupp är på och dess egen brytare är på; händelseentiteten avfyras ändå
+för varje händelse. Meddelandena och deras knappar kommer på det språk som är valt i Inställningar. Knapparna **Pausa, Återuppta, Docka, Avbryt
+uppdrag och Kvittera fel** åker med på aviseringen och använder samma kommandoväg som instrumentpanelens knappar, så
+de behöver **Låt Home Assistant styra klipparen**. Varje händelse avfyrar också en Home Assistant-**händelseentitet** per
+klippare, för dina egna automationer och högtalarmeddelanden.
 
 Aviseringar beror inte på händelseloggen: de skickas även när ”Logga händelser” är av.
 
 ---
 
-## Du behöver en MQTT-mäklare
+## Slå av det
 
-Home Assistant kommunicerar med enheter som den här över MQTT, så du behöver en mäklare. Det vanliga valet är
-appen **Mosquitto broker**, installerad från Home Assistant-butiken på samma sätt som vilken annan app som helst.
-Notera användarnamnet och lösenordet du ger den.
-
----
-
-## Ställa in det
-
-**Inställningar → Home Assistant** i Toolkit.
-
-1. Slå på **Publicera till Home Assistant**.
-2. Fyll i din mäklares adress, port, användarnamn och lösenord.
-3. Kryssa eventuellt i **Låt Home Assistant styra klipparen**. Lämna det av om du bara vill ha
-   avläsningar — med det av publiceras knapparna och brytarna inte alls.
-4. Tryck på **Spara**.
-
-Det ensamt ger dig enheten och dess entiteter: Home Assistant upptäcker dem själv, och
-det finns ingen YAML att skriva.
-
-### Låt Toolkit sköta resten
-
-Överst i samma panel finns **Konfigurera Home Assistant**. Klistra in en åtkomsttoken, tryck på knappen,
-så kommer den att:
-
-- **installera och starta Mosquitto-mäklaren** och skapa dess inloggning — du behöver inte steget "Du behöver
-  en MQTT-mäklare" ovan alls
-- lägga till **MQTT-integrationen** i Home Assistant
-- placera klipparen under ett **Lawn**-område
-- bygga en **instrumentpanel** åt klipparen
-
-Den **kontrollerar först vad du redan har** och listar det, och gör sedan bara det som saknas — så att trycka på
-den igen på en fungerande installation tar några sekunder. Varje steg visar **återstående tid**, och arbetet
-körs på Toolkit själv: du kan lämna sidan, byta flik eller ladda om och det fortsätter. På en
-Raspberry Pi tar den första körningen några minuter, nästan allt av det att installera mäklaren.
-
-**Skaffa en token:** i Home Assistant, klicka på ditt användarnamn längst ner i sidofältet, öppna
-fliken **Security**, bläddra till **Long-lived access tokens** och klicka på **Create Token**. Kopiera den
-och klistra in den i Toolkit. Den lagras endast på din maskin.
-
-**Adressen** kan lämnas tom — den använder `homeassistant.local` på port `8123`. Skriv en IP-adress i stället om
-det namnet inte kan slås upp i ditt nätverk. Du behöver inte lista ut om den använder HTTPS —
-Toolkit provar båda och behåller den som svarar.
-
-Tryck på knappen igen när du vill. Den **uppdaterar** det som redan finns i stället för att göra
-kopior, så det är säkert att köra om efter en uppgradering — och om du har flera klippare får var och en
-sin egen instrumentpanel, uppkallad efter klipparen.
-
----
-
-## Instrumentpanelen den bygger
-
-Sensorer, kontroller och — överst — **Toolkits egen Fjärrstyrning-flik**: livekameran med
-joysticken ovanpå den, telemetrin som betyder något medan du kör, ljusen, och samma
-klipphöjds- och knivkontroller som du har i Toolkit. Docka och Avbryt fungerar medan du kör,
-och **Stop** kliver ur fjärrstyrningen i stället för att lämna klipparen i den.
-
-> ### ⚠️ Knivarna och kameran
-> Precis som i Toolkit låses fjärrkörning bara upp medan livekamerabilden kommer in,
-> och knivarna stannar av sig själva om den upphör. Se
-> **[Säkerhet och ansvarsfriskrivning](Safety-and-Disclaimer-sv)**.
-
-### Om du når Home Assistant över HTTPS
-
-En webbläsare visar inte en `http`-sida inuti en `https`-sida — det går inte att komma runt, och ingen
-inställning ändrar det. Så när din Home Assistant publiceras över `https` (ett DDNS-namn, en
-omvänd proxy, Nabu Casa) använder fjärrstyrningskortet din **bortalänk**, som är
-`https`. Toolkit räknar ut detta på egen hand genom att fråga Home Assistant hur den nås.
-
-Om **Bortaåtkomst** är avstängd finns det ingen `https`-adress att använda, så kortet utelämnas
-och installationsrapporten talar om varför. Allt annat — sensorer, knappar, klipphöjd —
-fortsätter att fungera. Slå på Bortaåtkomst igen så kommer kortet tillbaka av sig själv.
-
----
-
-## Börja om — Rensa data
-
-Bredvid Konfigurera finns **Rensa data**. Den tar bort allt som Toolkit lade in i Home Assistant — MQTT-
-integrationen, den här klipparens instrumentpanel (och dess gamla kameraentitet, om du fortfarande har en), Lawn-området, inloggningen den skapade och
-Mosquitto-tillägget — och rensar sedan mäklarinställningarna, adressen och token som sparats på din maskin. Den frågar
-först och listar exakt vad den kommer att ta bort.
-
-Din klippare, dess kartor och dess historik rörs aldrig, och inget annat i Home Assistant
-rörs. Anslut klipparen innan du använder den om du vill att instrumentpanelen också tas bort — de
-är uppkallade efter en specifik klippare, så den kan bara hitta dem när en är ansluten.
+Slå av **Aktivera Home Assistant & automationer**. Publiceringen stoppas och en lista låter dig välja vad som ska tas bort:
+klipparenheterna och deras entiteter, samt instrumentpanelerna och området Gräsmatta (båda ikryssade som standard). MQTT-integrationen,
+dess inloggning och Mosquitto-brokern erbjuds bara när inget annat i Home Assistant använder MQTT, och är okryssade
+som standard — någon annans Zigbee-brygga eller sensorer följer aldrig med Toolkit. Dina inställningar och din token behålls, så
+att slå på igen är ett klick. Av förblir av, även i tillägget.
 
 ## Problem?
 

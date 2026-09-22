@@ -103,6 +103,27 @@ internet and a machine with blades.
 There is no shared account and no third-party service holding your Lymow credentials — the
 link just tunnels to *your* toolkit — but the exposure is real, so make the password count.
 
+### What your firewall will see
+
+Away access is **one outbound SSH connection** from the computer running the toolkit to
+**`relay.lymowtk.cc`, port 2222** — a reverse tunnel that stays open while the switch is on. Nothing
+listens for incoming connections on your side, and no port is opened on your router. Security
+products such as Firewalla may list it as a persistent SSH client connection; that is the toolkit.
+The name a firewall prints beside it is the relay server's own address.
+
+The toolkit **verifies the relay's identity** on every connect. It pins the relay's SSH host key —
+published by the toolkit's broker and also shipped inside the toolkit — and refuses to connect if the
+key ever differs, so nothing can stand in between your toolkit and the relay. The relay's fingerprint,
+if you want to check it yourself:
+
+```
+SHA256:PSTo1ssm3beH/0Q4asoFhqU9pafA2Na16D3YlzUsDTg  (ED25519)
+ssh-keyscan -p 2222 -t ed25519 relay.lymowtk.cc | ssh-keygen -lf -
+```
+
+A mismatch shows as ❌ **Relay identity mismatch — refusing to connect** beside the Away access switch.
+The toolkit re-checks the published key every minute and reconnects by itself once they match again.
+
 ### Turning it off
 
 Turn the remote link off in **[Settings](Settings-Tab)**. On Linux and macOS you can also skip

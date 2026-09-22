@@ -10,7 +10,13 @@ Kijk mee door de camera van de maaier en bestuur hem zelf.
 
 ## Livecamera en rijden 🧰
 
-Bekijk de live camera en bestuur de maaier met een joystick op het scherm. De **pijlen worden pas vrijgegeven als de camera echt live is**, zodat je altijd ziet waar je hem naartoe stuurt. *(v1.55)* **Geen beeld, geen rijden:** de maaier kan alleen bestuurd worden zolang er een live beeld binnenkomt – dezelfde regel die altijd al voor de messen gold – en dat wordt op de server afgedwongen, niet alleen in de browser. Een bevroren beeld schakelt de joystick binnen seconden uit, stopt de messen en verlaat de afstandsbediening. Draai je telefoon – of klik op een computer op de knop **⛶** op het beeld – voor een volledig scherm met een positie-minikaart. Op telefoons is dit het **echte volledige scherm** van je telefoon (de browserbalken verdwijnen; iPhone vraagt mogelijk om één tik). Als de telefoon het volledige scherm verlaat – toetsenbord, melding, een onbedoelde veeg – brengt een gecentreerde knop **⛶** op het beeld je meteen terug. **✕ Afsluiten** blijft eruit tot je opnieuw draait of zelf op **⛶** tikt.
+Bekijk de livecamera en rij met een joystick op het scherm. De **pijlen worden pas vrijgegeven zodra de
+camera echt live is**, zodat je altijd kunt zien waar je hem naartoe stuurt. Draai je telefoon —
+of klik op een computer op de knop **⛶** op het beeld — voor een volledig scherm met een
+mini-kaart van de positie. Op telefoons is dit het **echte volledige scherm** van je telefoon (de balken van de
+browser verdwijnen; een iPhone vraagt mogelijk om één tik). Als de telefoon het volledige scherm verlaat — toetsenbord,
+melding, een onbedoelde veeg — brengt een gecentreerde knop **⛶** op het beeld je meteen terug. Druk je op
+**✕ Afsluiten**, dan blijft het uit tot je weer draait of zelf op **⛶** tikt.
 
 De **rijsnelheid** pas je direct aan in het tabblad Afstandsbediening.
 
@@ -28,23 +34,18 @@ De camera streamt of de maaier nu op je **WiFi** thuis zit of buiten op **4G/mob
   terug naar WiFi zodra de maaier daar weer bereikbaar is.
 - De status **zegt altijd welke van de twee je gebruikt**, zodat je weet wanneer je mobiele
   data verbruikt.
-- **Buitenshuis, of als de directe verbinding niet tot stand komt, komt het beeld "via Toolkit"** (v1.56.2): de
+- **Buitenshuis, of als de directe verbinding niet tot stand komt, komt het beeld "via Toolkit"** (v2.1.8): de
   Toolkit haalt het camerabeeld van de maaier op via je thuisnetwerk en geeft het aan je door over zijn eigen
   aangemelde verbinding — via de link voor buitenshuis, Home Assistant en Nabu Casa. Beveiligde pagina's decoderen
   het in software, iPhones spelen het af als Apple HLS, en een Windows-pc op een gewone `http://`-pagina
   (Home Assistant op het LAN, `http://<address>:8787`) speelt het af via WebRTC over poort **8788** (UDP + TCP)
   van de Toolkit-computer, die het Windows-installatieprogramma openzet. Kan de relay geen beeld tonen, dan zegt de status precies waarom.
-- Met de bediening **Cameraverbinding** (**Auto / Wi-Fi / 4G**) kun je hem forceren. Laat hem op **Auto**, of kies **4G** als je maaier alleen via mobiel netwerk werkt. Hij staat in beide cameraweergaven en in het volledige scherm. *(v1.55)* Je keuze wordt op de server opgeslagen, zodat elke browser en telefoon opent in de laatst gekozen modus.
-- *(v1.55)* **De camera verbindt zichzelf opnieuw** na een verloren of bevroren beeld, in elke
-  verbindingsmodus: hij probeert het **elke 5 seconden** – bij alleen Wi-Fi zodra het eigen
-  wifi-signaal van de maaier je Wi-Fi-niveau haalt (**-70 dBm** tenzij je het veranderde) – en toont
-  de actuele signaalwaarde terwijl hij wacht. Hij blijft proberen zolang de camera open is.
-- *(v1.56)* **De signaalniveaus stel je zelf in**, per maaier, onder **Instellingen → Camera**: het
-  wifi-signaal waarbij alleen Wi-Fi opnieuw verbindt, een optioneel minimaal 4G-signaal vóór elke
-  4G-poging, de regel waarmee Auto wifi verlaat voor 4G (verloren beelden per seconde, of een
-  wifi-signaalniveau, elk met een eigen schuifregelaar) en het wifi-signaal waarbij Auto terugkeert.
-  Een liveregel toont de actuele wifi- en 4G-waarden van de maaier, zodat je een niveau kiest op
-  basis van het echte getal. Zie **[Instellingen](Settings-Tab-nl)**.
+- Met de instelling **Cameraverbinding** (**Auto / WiFi / 4G**) kun je het afdwingen. Laat hem op **Auto** staan,
+  of kies **4G** als je maaier altijd alleen op mobiel draait. Je vindt hem op beide cameraweergaven, op
+  volledig scherm en bij elke camera in het raster — één instelling per maaier, opgeslagen op de server, dus
+  dezelfde op elk apparaat waarmee je je aanmeldt, en altijd weer je laatste keuze. Een maaier die je nooit
+  hebt ingesteld gebruikt Auto.
+- **De signaalniveaus zijn van u** (v2.1.5). Standaard verbindt het beeld opnieuw zodra de wifi van de maaier -70 dBm of beter meldt, en verlaat Auto wifi wanneer het beeld ongeveer de helft van zijn beelden verliest. Werkt uw maaier in een deel van de tuin met een zwakker signaal, open dan **Instellingen → Camera** en verschuif de regelaars: het wifi-herverbindingsniveau (-95 tot -65 dBm), een optioneel minimum 4G-signaal vóór elke 4G-poging, de regel waarmee Auto wifi verlaat (verloren beelden per seconde of een wifi-signaalniveau) en het niveau waarop Auto terugkeert. Per maaier ingesteld en op de Toolkit opgeslagen, zodat elk apparaat waarop u zich aanmeldt dezelfde niveaus gebruikt en een update ze bewaart. Een live regel toont het huidige signaal van de maaier terwijl u kiest.
 
 > ### 📍 Waar je de Toolkit installeert maakt uit — alleen voor de camera
 > Al het andere loopt via de cloud, dus de Toolkit kan op **elke altijd-aan computer
@@ -67,7 +68,8 @@ De camera streamt of de maaier nu op je **WiFi** thuis zit of buiten op **4G/mob
   met de maaier van het laadstation af.
 - Het opstarten via 4G wordt bewaakt: komt er geen video, dan probeert hij het **één keer** automatisch opnieuw en zegt
   daarna gewoon dat het niet gelukt is, in plaats van eindeloos te blijven draaien.
-- Een feed die midden in de stream wegvalt meldt **"verbinding verloren"** in plaats van te lijken alsof hij nog opstart, en *(v1.55)* verbindt zichzelf elke 5 seconden opnieuw.
+- Een beeld dat midden in de stream wegvalt, meldt **„cameraverbinding verbroken”** in plaats van eruit te zien alsof hij
+  nog aan het starten is.
 
 Meer in **[Problemen oplossen](Troubleshooting-nl)**.
 
@@ -110,8 +112,10 @@ Power, Turbo — dus de Toolkit toont namen in plaats van verzonnen rpm-waarden.
 toerental waarmee het mes werkelijk draait zie je in de diagnose onder
 **[Geavanceerde gegevens](Advanced-Data-Tab-nl)**.)
 
-**Wat je ziet is wat de messen doen.** De weergave van de messnelheid toont de werkelijke toestand van de
-maaier, niet wat er toevallig in het keuzemenu is geselecteerd — Turbo kiezen zonder op Toepassen te drukken
+**Messnelheid is vier knoppen** — Eco, Standaard, Power, Turbo. Kies er een en druk dan op **Toepassen**.
+
+**Wat je ziet is wat de messen doen.** Terwijl de messen draaien is de verlichte knop de snelheid
+waarop ze werkelijk draaien, niet de snelheid die je hebt gekozen — Turbo indrukken zonder op Toepassen te drukken
 beweert niet dat de messen op Turbo staan. Waar de snelheid echt niet bekend kan zijn terwijl de messen
 handmatig draaien, **stopt de Toolkit ze** in plaats van je een onbekende waarde te tonen.
 
@@ -159,15 +163,15 @@ je de joystick induwt. Het is niet de maaisnelheid — die stel je per zone in o
 Zitten ook in de officiële app, dus dit zijn echte maaierinstellingen:
 
 - **4G / mobiele back-upverbinding** — zet de mobiele verbinding van de maaier aan of uit.
-- **Lamp** — de ronde 💡-knop op de camera zet de verlichting aan of uit. Hij toont wat de
-  **maaier zelf** meldt: je tik wordt aangehouden totdat de eigen latere melding van de maaier ermee overeenkomt, en als de
-  maaier het commando laat vallen, verstuurt de Toolkit het opnieuw, tot drie keer toe, voordat hij de status van de
-  maaier toont en dat in het gebeurtenislogboek vermeldt. Snelle tikken eindigen waar je laatste tik hem liet, en de knop
-  pulseert terwijl een commando onderweg is. Een gestreepte knop betekent dat de maaier zijn lamp nog niet heeft
-  gemeld en ernaar wordt gevraagd. **Terwijl de maaier op het laadstation oplaadt, houdt hij zijn eigen lamp uit**, dus een
-  tik antwoordt dan “Lampen blijven uit tijdens het opladen” in plaats van het commando te versturen; bij Wachten, tijdens
-  het maaien en in de afstandsbediening werkt de lamp. De maaier zet zijn lamp zelf aan bij elke rit terug naar het
-  laadstation; de Toolkit zet die nooit uit — de maaier heeft hem nodig om het laadstation te zien. *(v1.60)*
+- **Lamp** — de ronde 💡-knop op de camera zet de lampen aan of uit. Hij toont wat de
+  **maaier zelf** meldt: je tik wordt vastgehouden tot de latere eigen melding van de maaier ermee overeenkomt, en als de
+  maaier de opdracht laat vallen, stuurt de Toolkit hem opnieuw, tot drie keer toe, voordat hij de toestand van de maaier
+  toont en dat in het gebeurtenislogboek zegt. Snelle tikken eindigen waar je laatste tik hem liet, en de knop
+  pulseert terwijl er een opdracht onderweg is. Een gestreepte knop betekent dat de maaier zijn lamp nog niet
+  heeft gemeld en ernaar gevraagd wordt. **Terwijl de maaier op het laadstation oplaadt, houdt hij zijn lamp zelf uit**, dus een
+  tik antwoordt dan „Lampen blijven uit tijdens het opladen” in plaats van de opdracht te sturen; bij Wachten, tijdens het
+  maaien en in de afstandsbediening werkt de lamp. De maaier zet op elke rit terug naar het laadstation zelf zijn lamp aan;
+  de Toolkit zet die nooit uit — de maaier heeft hem nodig om het laadstation te zien. *(v2.7)*
 
 Dezelfde knop zit naast de status van de maaier op het **[Overzicht](Overview-Tab-nl)**. Voor verlichting
 op een timer, zie **'s Nachts rijden met verlichting** in **[Instellingen](Settings-Tab-nl)** — dat schema wordt

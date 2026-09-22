@@ -32,23 +32,9 @@ Tsooniseaded seotakse tsooni järgi, seega peavad niidukid olema samal kaardil.
 
 Suur asi ja põhjus, miks paljud Toolkiti üldse paigaldavad. See jälgib taustal niiduki olekut *ja* selle veakoode ning sekkub automaatselt — kustutab rikkeid, paneb halva GPS-i korral pausile, jätkab, kui olukord taastub. See ei muuda kunagi seda, mida niiduk *tuvastab*; see otsustab, mis edasi juhtub.
 
-*(v1.55)* Kaks **sõltumatut** süsteemi, igaühel oma lüliti:
+*(v1.46)* **Igal rikkel on oma lüliti ja oma taaskäivituskatsete arv**, rühmitatuna masina selle osa järgi, kust rike pärineb. Ava kategooria, et näha, mida iga rike tähendab, ja vali, mida Toolkit selle puhul teeb. **Välja** lülitatud riket ei eirata — niiduk peatub ikka ja sind teavitatakse ikka; lihtsalt seda ei taaskäivitata sinu eest.
 
-- **Turva-automaatpaus** — peatab niiduki, kui sõidu ajal ilmneb viga või takistus. Selle
-  lüliti juhib ainult neid kahte reeglit.
-- **Vigade automaatne kustutamine ja jätkamine** — kustutab vea, ootab, jätkab, kinnitab, et niiduk töötab,
-  ja kordab kuni **Katsete** arv korda. **Iga viga, millest niiduk saab teatada, taaskäivitatakse, kui sa seda
-  vigade loendis ei välista**; loend näitab neid kõiki, rühmitatuna masina osa järgi, kust need
-  tulevad. Rida võib kanda oma katsete arvu globaalse asemel. **Välja** lülitatud viga
-  ei jäeta tähelepanuta — niiduk peatub ikka ja sind hoiatatakse ikka; seda lihtsalt ei
-  taaskäivitata sinu eest.
-
-Ühe süsteemi väljalülitamine ei keela kunagi teist. Säte, mis vajab teist lülitit, on halliks
-muudetud, kuni see lüliti on sees — alati samal ekraanil — ja muidu keeldub tööriistakomplekt seda
-sisse lülitamast.
-
-**Mõned vead vajavad alati sind** — tõstetud, kaldu, ohtlik langus, piiridest väljas. Need on loetletud
-**Turvakriitiliste** all, lukustatuna: tööriistakomplekt ei saada niidukile mitte midagi, kuni üks neist on aktiivne.
+**Mõned rikked vajavad alati sind** — üles tõstetud, kaldu, ohtlik langus, piiridest väljas. Toolkit ei saada niidukile midagi, kuni selline rike on aktiivne.
 
 See toimib ainult siis, kui Toolkit töötab, ja just seepärast on pidevalt töötav teenus oluline.
 
@@ -61,42 +47,32 @@ Siin asub ka **🛟 Tõsta lõikepea vabanemiseks** — tera kinnikiilumise, kin
 
 ## 💾 Kaardid — varunda ja taasta ✅
 
-Varunda oma praegune kaart, **nimeta** oma varukoopiad, **taasta** salvestatud kaart ja **kopeeri kaart kahe niiduki vahel**, mis jagavad sama RTK tugijaama. **Laadi kõik oma kaardid sellesse arvutisse** salvestab need sinu brauseri Downloads kausta `.zip`-failina (ainult lauaarvuti brauserites).
+Varunda oma praegune kaart, **nimeta** oma varukoopiad, **taasta** salvestatud kaart ja **kopeeri kaart
+kahe niiduki vahel**, mis jagavad sama RTK tugijaama. Varukoopiad on pilve taastepunktid, seega saad
+need taastada samale niidukile või mõnele teisele, mis sulle kuulub.
 
 👉 **[Kaardid, tsoonid ja varukoopiad](Maps-Zones-and-Backups-et)**
+
+## 📷 Kaamera — signaalitasemed 🧰
+
+Kui otsekaamera pildi kaotab, ühendab see ise uuesti, ja Auto lülitub ise WiFi ja 4G vahel. Mõlemat juhtivad tasemed seate siin, **niiduki kaupa**, ja need salvestatakse Toolkitis endas, nii et iga brauser ja seade, millest sisse logite, kasutab samu tasemeid ja uuendus säilitab need. Vaikeväärtused on täpselt see, mida Toolkit tegi enne neid liugureid.
+
+- **Ainult WiFi — ühenda uuesti, kui WiFi-signaal on vähemalt** (vaikimisi -70 dBm). Langetage seda -95 dBm poole, kui teie niiduk töötab osas aiast nõrga signaaliga ja kaamera ei tulnud seal kunagi ise tagasi.
+- **Oota enne iga 4G-katset 4G miinimumsignaali** (vaikimisi väljas: kadunud 4G-pilti proovitakse uuesti iga 5 sekundi järel). Lülitage sisse, et iga katse ootaks ilmuva liuguri 4G-taset.
+- **Auto — lahku WiFist 4G-le selle alusel**: **Kaotatud kaadrid** (vaikimisi, 5 sekundis pildi tavakiiruse suhtes) või **WiFi-signaal (dBm)**. Mõlemal valikul on oma liugur. Pilt alla 3 kaadri sekundis on alati põhjus lülituda.
+- **Auto — tagasi WiFisse, kui WiFi-signaal on vähemalt** (vaikimisi -70 dBm). See jääb alati vähemalt 5 dBm lahkumistasemest kõrgemale, et Auto ei saaks edasi-tagasi hüpata; Toolkit ütleb, kui ta ühte neist vahe hoidmiseks liigutab.
+
+Liugurite kohal olev reaalajas rida näitab niiduki praegust WiFi- ja 4G-signaali ning Auto WiFi-pildi töötamise ajal selle kaadrisagedust ja kaotatud kaadreid, nii et valite taseme tegeliku numbriga silme ees. **Taasta vaikeväärtused** viib ühe niiduki tagasi 2.1.5-eelsele käitumisele. dBm on signaali tugevus: lähemal nullile on tugevam, -65 dBm tugev, -95 dBm väga nõrk.
 
 ## 🌍 Konto ✅
 
 Logi sisse **mis tahes piirkonnast** — USA, Euroopa, Sydney, Hongkong — ja päises on **Logi välja** nupp piirkonna või konto vahetamiseks. Kui su niidukit loendis pole, on peaaegu alati põhjuseks piirkond. Vaata **[Esimene käivitus ja sisselogimine](First-Run-and-Sign-In-et)**.
 
-## 📶 Kaamera — signaalitasemed 🧰
-
-*(v1.56)* See, millal otsekaamera uuesti ühendub ja millal **Automaatne** Wi-Fi ja 4G vahel
-lülitub, olid seni Toolkiti sees kindlad arvud. Nüüd sead need sina ise, **niiduki kaupa**, ja need
-salvestatakse Toolkitis endas — nii et iga brauser ja telefon, kust sisse logid, kasutab samu tasemeid
-ja uuendus säilitab need. Vaikeväärtused on täpselt see, mida Toolkit enne nende seadistuste
-olemasolu tegi, nii et midagi ei muutu enne, kui liigutad liugurit.
-
-| Seadistus | Vaikimisi | Mida see teeb |
-|---|---|---|
-| **Ainult Wi-Fi — ühenda uuesti, kui Wi-Fi signaal on vähemalt** | -70 dBm | Pärast pildi kadumist režiimis ainult Wi-Fi ootab Toolkit, kuni niiduk vastab sinu võrgus kaks korda järjest selle signaali või paremaga, ja ühendub siis ise uuesti. Langeta seda (suunas -95 dBm), kui sinu niiduk töötab osas aiast nõrga signaaliga ja kaamera ei tulnud seal kunagi tagasi. |
-| **Oota enne iga 4G katset 4G miinimumsignaali** | Väljas | Väljas: kadunud 4G pilti proovitakse uuesti iga 5 sekundi järel, olenemata signaalist. Sees: iga katse ootab kõigepealt, kuni niiduki 4G signaal saavutab siis ilmuva liuguri (vaikimisi -90 dBm). Niiduk, mis 4G väärtust ei teata, proovib ikkagi õigel ajal. |
-| **Automaatne — lahku Wi-Fist 4G kasuks, kui** | Kadunud kaadrid, 5 sekundis | Mis paneb Automaatse Wi-Fi pildist loobuma. **Kadunud kaadrid** hindab pilti ennast: kaks järjestikust sekundit, mil tavalise sagedusega võrreldes kaob rohkem kaadreid kui liuguri arv (pilt jookseb umbes 10 kaadrit sekundis, nii et 5 on pool), lülitab 4G-le. **Wi-Fi signaal (dBm)** hindab niiduki teatatud signaali: kolm järjestikust näitu liuguri tasemel või allpool lülitavad ümber ja kaamera avamisel juba nii madal signaal läheb otse 4G-le. Alla 3 kaadri sekundis on alati põhjus ümber lülituda. |
-| **Automaatne — naase Wi-Fisse, kui Wi-Fi signaal on vähemalt** | -70 dBm | Kui Automaatne on 4G-l, kontrollib see iga 8 sekundi järel; kaks järjestikust kontrolli selle signaali või paremaga toovad pildi tagasi Wi-Fisse ja lõpetavad mobiilse andmeside kasutamise. Hoitakse alati vähemalt 5 dBm lahkumistasemest kõrgemal, et Automaatne ei saaks edasi-tagasi hüpata — liigutad üht liugurit ja teine järgneb, ja Toolkit ütleb seda. |
-
-**Praegu** näitab niiduki praegusi Wi-Fi ja 4G näite (ja Automaatse Wi-Fi pildi jooksmise ajal
-selle kaadrisagedust ja kadunud kaadreid), nii et sead taseme tegelik number silme ees. **Taasta
-vaikeväärtused** viib selle niiduki tagasi ülaltoodud arvudele.
-
-dBm on signaali tugevus ja see on negatiivne: **nullile lähemal on tugevam** — -65 dBm on tugev,
--95 dBm väga nõrk. Otsekaamera ise ja valik Automaatne / Wi-Fi / 4G on
-**[Kaugjuhtimise vahekaardil](Remote-Tab-et)**.
-
 ## 🌙 Öösel sõida tuledega 🧰
 
 See on niiduki enda **Esitulede režiim** (sama seade mis Lymow rakenduses), määratud siit.
 Toolkit kirjutab akna **niidukisse**, kontrollib, et niiduk selle vastu võttis, ja niiduk käitab
-seda seejärel ise — olgu Toolkit lahti või mitte. *(v1.60)*
+seda seejärel ise — olgu Toolkit lahti või mitte. *(v2.7)*
 
 Vali **Režiim**:
 
@@ -168,7 +144,7 @@ Kõik kolm salvestatakse **niidukisse**, seega kehtivad need ka ajastatud niitmi
 
 Rippmenüüd ei näita enam „Vali…“ — igaüks algab su niiduki päris seadest. Kuni niiduk pole seda teatanud, ootab juhtelement, selle asemel et näidata väärtust, mida ta pole kinnitanud.
 
-## 📱 Telefon ja kaugjuurdepääs 🧰
+## 📱 Telefoni juurdepääs ja teavitused 🧰
 
 Tasuta turvaline link Toolkiti poole pöördumiseks kõikjalt — **kontot pole vaja luua, ruuterit pole vaja seadistada, pordi suunamist pole vaja** — pluss **QR-kood**, et lisada see su telefoni avakuvale nagu rakendus.
 
@@ -176,17 +152,20 @@ Aadress on **püsiv**: see jääb samaks pärast niiduki või Toolkiti taaskäiv
 
 👉 **[Juurdepääs eemalt ja sinu telefon](Remote-Access-and-Phone-et)** — sealhulgas mida see turvalisuse jaoks tähendab ja kuidas selle välja lülitada.
 
+**Tõuketeavitused** elavad samas jaotises: lukustuskuva teavitused ilma rakenduse ja ilma Home Assistantita,
+telefoni enda brauseri kaudu, tasuta. Lülita see sisse telefonist: ava Toolkit tema https-eemallingilt, lisa see
+avakuvale (Androidis üks puudutus; iPhone'is kaks puudutust, näidatakse lehel) ja vajuta **Lülita sisse selle
+telefoni jaoks**. Samad sõnumid ja sama loend **Millised teavitused** nagu Home Assistanti kanalil; korraga üks
+kanal. Täisleht: **[Tõuketeavitused](Push-Notifications-et)**.
+
+
 ## 🌱 Värskuse piirid 🧰
 
 Mitu päeva enne, kui tsoon muutub oranžiks, ja mitu enne, kui punaseks. Kirjeldatud lehel **[Kalender ja ajakava](Calendar-and-Scheduling-et)**.
 
 ## 🛰 RTK täpsus ja ühenduse piirid 🧰
 
-Kui täpne peab GPS-fiks olema, enne kui tööriistakomplekt niiduki peatab, ja mida katkenud raadioside
-teeb — mõlemat saab seadistada **tsooni või kanali kaupa**, mitte ainult globaalselt, lisaks igaühe jaoks
-"jäta dokijaama lähedal vahele" kaugus. Need juhtelemendid asuvad kaardi **Täpsuskaardi (🛰)** ja **Ühenduskaardi (📡)**
-seadetes, kus näed ja saad valida tsoone. *(v1.55)* Iga valvur töötab oma lülitiga — see
-ei vaja enam Hoiatuste ja vigade pealülitit.
+Kui täpne peab GPS-fikseering olema, enne kui Toolkit niiduki pausile paneb, ja mida teeb katkenud raadioühendus — mõlemad seatavad **tsooni või koridori kaupa**, mitte ainult üldiselt, pluss igaühe jaoks „laadimisjaama lähedal vahelejätmise“ vahemaa. Need juhtelemendid asuvad kaardi **Täpsuse soojuskaardi (🛰)** ja **Ühenduse soojuskaardi (📡)** seadetes, kus saad tsoone näha ja valida.
 
 👉 **[RTK ja ühenduse soojuskaardid](RTK-and-Link-Heat-Maps-et)**
 
@@ -226,4 +205,5 @@ Mõned asjad asuvad seal, kus neid kasutad, mitte Seadetes:
 | Tsoonipõhine terade kiirus, tsoonipõhised RTK piirid | Kaardikihi seaded — **[RTK soojuskaardid](RTK-and-Link-Heat-Maps-et)** |
 | Niidetud värvi toon ja kustutamine | Kihtide rida kaardil — **[Ülevaade](Overview-Tab-et)** |
 | Kaamera Wi-Fi/4G valik | **[Kaugjuhtimise vahekaart](Remote-Tab-et)** |
+| Kaamera signaalitasemed — taasühenduse tase, 4G miinimum, millal Auto lahkub ja tagasi tuleb | Jaotis **Kaamera** ülal |
 | Ajakavad | **[Kalender](Calendar-and-Scheduling-et)** |

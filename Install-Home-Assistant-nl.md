@@ -16,6 +16,11 @@ blijven de klok rond werken.
 > namen, met de oude tussen haakjes. Is je Home Assistant ouder dan 2026.2, zoek dan naar
 > **Add-ons** en **Add-on Store** overal waar hieronder **Apps** en **App Store** staat.
 
+
+> **Kom je van de v2 Beta-add-on?** De betarepository sluit. Voeg hieronder de officiële repository toe, installeer
+> **Lymow Toolkit** daaruit, en stop en verwijder daarna de beta-add-on. Het is een aparte add-on met eigen gegevens, dus
+> log één keer in in de officiële add-on — laat maar één van de twee tegelijk draaien (beide gebruiken het hostnetwerk op poort 8787).
+
 ## 1. De repository toevoegen
 
 1. Ga in Home Assistant naar **Instellingen → Apps** en kies **App installeren**.
@@ -37,7 +42,7 @@ Ga daarna verder bij stap 2 hierboven.
 Zoek **Lymow Toolkit** in de lijst van de winkel — ververs de pagina als hij niet meteen verschijnt —
 en klik op **Installeren**.
 
-De app wordt **kant-en-klaar voor je machine gedownload** (sinds v1.56.2 bouwt hij niet meer op het apparaat),
+De app wordt **kant-en-klaar voor je machine gedownload** (sinds v2.1.7 bouwt hij niet meer op het apparaat),
 dus de eerste installatie duurt met een goede verbinding een minuut of twee. Home Assistant verwijdert bij elke
 update de image van de vorige versie. Ondersteunde architecturen: `amd64`, `aarch64`, `armv7`.
 
@@ -46,9 +51,9 @@ update de image van de vorige versie. Ondersteunde architecturen: `amd64`, `aarc
 Klik op **Starten**, daarna op **Web-UI openen**, en log in met je Lymow-account.
 
 **"Inloggen met Google"** en **"Log in met Apple"** werken hier zonder extra instellingen — ze openen een
-browser op het apparaat zelf, binnen het dashboard (de app bevat daarvoor Chromium), je logt daar in bij Google
-of Apple, en het rondt zichzelf af. Geen kopiëren/plakken. Gebruik voor Apple het e-mailadres en wachtwoord van
-je Apple Account plus de 6-cijferige code. Zie daarna **[Eerste keer starten en inloggen](First-Run-and-Sign-In-nl)**.
+browser op het apparaat zelf, binnen het dashboard (de app bevat daarvoor Chromium), je logt daar in bij
+Google of Apple, en het rondt zichzelf af. Geen kopiëren/plakken. Gebruik voor Apple het e-mailadres en
+wachtwoord van je Apple Account plus de 6-cijferige code. Zie daarna **[Eerste keer starten en inloggen](First-Run-and-Sign-In-nl)**.
 
 > **Op een Home Assistant-systeem met weinig rekenkracht** (een oudere Raspberry Pi, een kleine VM) kan het inloggen met Google of Apple
 > **traag of lastig** zijn — het draait een echte browser op het apparaat, en weinig geheugen of een trage schijf
@@ -125,9 +130,8 @@ repository niet meer volgen: **⋮ → Repositories** → verwijder de URL.
 - **Zoeken naar updates toont niets, en Home Assistants eigen pagina's Opslag of Logboeken openen niet**
   → de schijf van Home Assistant is waarschijnlijk vol: onder 2 GB vrij weigert Home Assistant add-on-updates.
   Open de Toolkit en kijk bij **Geavanceerde gegevens → Toolkit-computer**, dat de vrije ruimte op die schijf toont.
-  Versies vóór v1.56.2 lieten per update één image achter; ruim ze eenmalig zo op: installeer de add-on
-  **Advanced SSH & Web Terminal**, zet zijn Protection mode uit, open hem en voer
-  `docker image prune -a -f` uit (of op een monitor aan het apparaat eerst `login`) en herstart Home Assistant.
+  Versies vóór v2.1.7 lieten per update één image achter; ruim ze eenmalig op vanuit de Home Assistant-console
+  (`login`, daarna `docker image prune -a -f`) en herstart Home Assistant.
 - **Web-UI opent niet** → zorg dat de app **Gestart** is en kijk daarna op het tabblad **Log**.
 
 Meer in **[Problemen oplossen](Troubleshooting-nl)**.

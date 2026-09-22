@@ -97,9 +97,9 @@ is aangemaakt.
 **Inloggen met Google of Apple komt niet tot een einde.**
 - Kijk je vanaf een **telefoon of een andere computer**? De inlogbrowser draait op de **computer met
   de Toolkit**, dus de wachtwoordmanager van je telefoon kan niet automatisch invullen — typ het wachtwoord één keer.
-- **Apple vanaf een telefoon of een andere computer:** gebruik het e-mailadres en wachtwoord van je Apple
-  Account plus de 6-cijferige code. De optie **Log in met iPhone** van Apple wordt alleen aangeboden als je inlogt
-  aan de computer van de Toolkit zelf.
+- **Apple vanaf een telefoon of een andere computer:** gebruik het e-mailadres en wachtwoord van je
+  Apple Account plus de 6-cijferige code. Apples optie **Log in met iPhone** wordt alleen aangeboden
+  als je inlogt op de computer met de Toolkit zelf.
 - Dat het inlogvenster **vanzelf sluit** is normaal. Ga terug naar het tabblad van de Toolkit; meestal ben
   je al ingelogd.
 - Op een **headless Linux-server** gebruikt het inloggen een Chromium op de machine zelf. Als die niet geïnstalleerd kon worden,
@@ -132,10 +132,6 @@ De kopbalk maakt ook onderscheid tussen **"opnieuw verbinden…"** en een gezond
 het verschil ziet tussen een echt probleem en een stil moment.
 
 ---
-
-## 🔴 De kop zegt "geen maaier gekozen", "kon geen verbinding maken" of "kon na de herstart niet opnieuw verbinden"
-
-De kop noemt de echte toestand in plaats van het ene woord "offline". **"geen maaier gekozen — kies er hierboven een"** betekent dat er op deze Toolkit nog niets gekozen is: kies een maaier uit de lijst. **"verbinden…"** betekent dat je keuze wordt opgebouwd. **"kon geen verbinding maken: …"** en **"kon na de herstart niet opnieuw verbinden: …"** dragen de reden die de Toolkit van de cloud kreeg — een verlopen aanmelding, geen internet, of een andere app die de verbinding van het account vasthoudt — en dezelfde reden staat in het logboek van de Toolkit. Een browser die nog nooit op jouw Toolkit geopend is (een telefoon, de externe link, een tweede computer) opent op dezelfde maaier als elke andere browser, dus daar zou je er geen hoeven te kiezen.
 
 ## 🎯 Een zone maait met het verkeerde patroon of de verkeerde instellingen
 
@@ -179,15 +175,18 @@ de maaier" met alles wat de zone daadwerkelijk gaat gebruiken.
    dat via de cloud loopt in plaats van over je eigen netwerk.
 
 2c. **Een ZWAK Wi-Fi-signaal is een ander probleem.** Als de Toolkit *"Wi-Fi-signaal te zwak voor
-   video"* meldt met een waarde 5 dBm of meer onder je Wi-Fi-niveau (**Instellingen → Camera**;
-   -75 dBm bij de standaard -70), helpt geen enkele routerinstelling — de eigen wifi van de maaier
-   is te zwak om vanaf de plek waar hij staat een videostream te dragen. Zet de maaier dichterbij,
-   plaats een accesspoint / versterker bij het gazon, gebruik 4G voor de camera — of verlaag het
-   niveau als het beeld bij dat signaal in jouw tuin wél werkt. (Telemetrie en opdrachten zijn
-   klein en overleven een zwakke verbinding nog lang nadat de video stopt.)
+   video"* meldt met een waarde van **-75 dBm** of lager, helpt geen enkele routerinstelling — de eigen
+   Wi-Fi van de maaier is te zwak om vanaf die plek een videostream te dragen. Zet de maaier dichterbij, plaats
+   een accesspoint/versterker bij het gazon, of gebruik 4G voor de camera. (Telemetrie en opdrachten zijn
+   piepklein en overleven een zwakke verbinding nog lang nadat de video stopt.)
 3. **Forceren.** Met de instelling **Cameraverbinding** (Auto / Wi-Fi / 4G) kies je zelf. Als je
-   maaier alleen maar op mobiel internet werkt, kies dan **4G**.
-3b. **"Via Toolkit" is de relay** (v1.56.2). Buitenshuis, via Home Assistant of Nabu Casa, of als de
+   maaier alleen maar op mobiel internet werkt, kies dan **4G**. De keuze geldt per maaier en is dezelfde op het
+   tabblad Afstandsbediening, de Overzichtscamera en het raster, op elk apparaat waarmee je je aanmeldt.
+3b. **Een geweigerd beeld zegt waarom.** Als de Toolkit geen WiFi-beeld toont, noemt de status de reden —
+   bijvoorbeeld dat de maaier zijn eigen adres nog niet heeft gemeld en het cloudrecord voor hem het adres van
+   een andere maaier is — en probeert hij het vanzelf opnieuw zodra de maaier antwoordt. Het algemene advies
+   "zelfde netwerk / multicast" verschijnt alleen als er helemaal niets antwoordde.
+3c. **"Via Toolkit" is de relay** (v2.1.8). Buitenshuis, via Home Assistant of Nabu Casa, of als de
    directe verbinding niet tot stand kwam, haalt de Toolkit het camerabeeld op via je thuisnetwerk en geeft het aan je door.
    Staat er in de status *"WiFi via Toolkit geweigerd: …"*, dan zijn de woorden daarachter de eigen reden van de
    Toolkit — bijvoorbeeld dat de gegevensschijf vol is (de Toolkit noemt de vrije ruimte). Toont een iPhone **"Tik om
@@ -196,13 +195,8 @@ de maaier" met alles wat de zone daadwerkelijk gaat gebruiken.
    Toolkit-computer; *"kon de videopoort van de Toolkit-computer niet bereiken"* betekent dat die poort wordt
    geblokkeerd door de firewall van de Toolkit-computer (het Windows-installatieprogramma zet hem open;
    Docker Desktop heeft de `8788`-toewijzingen uit het compose-bestand nodig).
-4. **Hij verbindt zichzelf opnieuw.** *(v1.55)* Een verloren of bevroren beeld wordt in elke
-   verbindingsmodus elke 5 seconden opnieuw geprobeerd — alleen Wi-Fi wacht tot het wifi-signaal van
-   de maaier je Wi-Fi-niveau haalt, alleen 4G probeert het op tijd (of alleen boven een 4G-niveau dat
-   je instelde) — en de statusregel toont de actuele waarde en het niveau waarop hij wacht. *(v1.56)*
-   Die niveaus, en de regel waarmee Auto wifi verlaat (verloren beelden of een wifi-signaalniveau),
-   stel je zelf in onder **Instellingen → Camera**, per maaier. Een maaier die in de verste hoek op
-   -85 dBm werkt, heeft alleen een lager niveau nodig.
+4. **Hij probeert het op 4G zelf één keer opnieuw** en zegt daarna gewoon dat het niet is gelukt in plaats van
+   eindeloos te blijven draaien. Een beeld dat halverwege wegvalt, meldt **"verbinding verbroken"**.
 5. **Op macOS of Linux werkte de Wi-Fi-camera vóór v1.44.0 helemaal nooit.** Een onderdeel dat hij
    nodig heeft (ffmpeg) was niet geïnstalleerd, dus viel hij stilletjes terug op **4G — mobiele data**, bij elke
    sessie. Bijwerken lost dit op — en vanaf v1.50.2 wordt ffmpeg helemaal niet meer gebruikt: de Wi-Fi-camera draait op
@@ -242,9 +236,17 @@ aanmaken, en de schakelaar **Toegang onderweg** (naast de QR-knop) moet aan staa
 
 Het teken naast de schakelaar **Toegang onderweg** wisselt om de paar seconden tussen ⌛ Starten en ❌ Service draait niet — en toch opent het mower-xxxx-adres gewoon op je telefoon.
 
-Vóór **v1.59.1** bewaarde de relay maar één sleutel per Lymow-account. Met twee toolkits ingelogd op hetzelfde account — een Home Assistant-add-on en een pc, of een nieuwe pc terwijl de oude nog draait — gooide elk de ander ongeveer elke 30 seconden van de relay, en je adres bleef werken vanaf de toolkit die het op dat moment vasthield. De flikkerende toolkit was de geweigerde.
+Vóór **v2.7.0** bewaarde de relay maar één sleutel per Lymow-account. Met twee toolkits ingelogd op hetzelfde
+account — een Home Assistant-add-on en een pc, of een nieuwe pc terwijl de oude nog draait — gooide elk de ander
+ongeveer elke 30 seconden van de relay, en je adres bleef werken vanaf de toolkit die het op dat moment
+vasthield. De flikkerende toolkit was de geweigerde.
 
-**Update naar v1.59.1 of nieuwer.** Beide toolkits blijven nu geregistreerd, en het teken zegt wat er echt gebeurt: **Sleutel geweigerd door de relay — opnieuw registreren** herstelt zichzelf binnen ongeveer 30 seconden; **Adres in gebruik door een andere Toolkit op dit account** betekent dat de andere toolkit je adres vasthoudt (er kan er maar één tegelijk, en deze probeert het elke 30 seconden opnieuw); **Relay niet bereikbaar** betekent dat deze computer de relayserver nu niet kan bereiken. Wilde je maar één toolkit draaien, log dan uit bij — of verwijder — de toolkit die je niet meer gebruikt. Alle details in **[Toegang op afstand & telefoon](Remote-Access-and-Phone-nl)**.
+**Update naar v2.7.0 of nieuwer.** Beide toolkits blijven nu geregistreerd, en het teken zegt wat er echt
+gebeurt: **Sleutel geweigerd door de relay — opnieuw registreren** herstelt zichzelf binnen ongeveer 30 seconden; **Adres in
+gebruik door een andere Toolkit op dit account** betekent dat de andere toolkit je adres vasthoudt (er kan er maar één
+tegelijk, en deze probeert het elke 30 seconden opnieuw); **Relay niet bereikbaar** betekent dat deze computer de
+relayserver nu niet kan bereiken. Wilde je maar één toolkit draaien, log dan uit bij — of verwijder — de toolkit die je
+niet meer gebruikt. Alle details in **[Toegang op afstand & telefoon](Remote-Access-and-Phone-nl)**.
 
 ---
 
@@ -324,7 +326,7 @@ een herstart nog staat.
 de fix en de radioverbinding precies daar allebei slecht. Zet **Bij het laadstation overslaan** hoger — beide bewakingen hebben
 er een, tot 100 m.
 
-**Hij pauzeerde seconden na het vertrek van het dock met „Enkel punt” op het scherm, en de officiële app zei Fixed.** Vóór v1.56.3 oordeelde de precisiebewaking alleen op de positioneringsvlag van de maaier, en die vlag toont na elk vertrek 5 tot 30 seconden Enkel punt terwijl de RTK-ontvanger met centimeterprecisie op Fixed blijft. Sinds v1.56.3 komt het oordeel uit beide metingen, dus werk bij. Gebeurt het nog steeds, open dan de RTK-logs: een rij met **Fixkwal.** 1 en **RTK** 2 is die dip, waar de ontvanger voor instond; een rij met **Fix** 0 of 1 en **RTK** 0 is een echt verlies van de fix op die plek.
+**Hij pauzeerde seconden na het vertrek van het dock met „Alleen gps” op het scherm, en de officiële app zei Fixed.** Vóór v2.2.2 oordeelde de precisiebewaking alleen op de positioneringsvlag van de maaier, en die vlag toont na elk vertrek 5 tot 30 seconden Alleen gps terwijl de RTK-ontvanger met centimeterprecisie op Fixed blijft. Sinds v2.2.2 komt het oordeel uit beide metingen, dus werk bij. Gebeurt het nog steeds, open dan de RTK-logs: een rij met **Fixkwal.** 1 en **RTK** 2 is die dip, waar de ontvanger voor instond; een rij met **Fix** 0 of 1 en **RTK** 0 is een echt verlies van de fix op die plek.
 
 **Ik heb een ruime limiet ingesteld en hij pauzeert nog steeds.** Op versies vóór v1.39 liet een heel slechte meting de
 Toolkit het grootste deel van het terrein in één keer meewegen en de strengste limiet toepassen die hij ergens vond, zodat een
@@ -334,10 +336,14 @@ een strengere instelling heeft — de strengste wint altijd.
 **Hij pauzeert nooit.** Controleer of de hoofdschakelaar van de bewaking aan staat in het ⚙️-venster, en of de Toolkit
 echt draait — bewakingen werken alleen zolang dat zo is.
 
+**Willekeurige pauzes, beide RTK-bewakers uit, niets van de officiële app, Hervatten werkt altijd.** Dat was de weerstandsregel. De maaier meldt 'vast – werkt zich los' telkens als hij achteruit rijdt en draait om ergens langs te komen, en elke versie vóór v2.2.3 pauzeerde hem op het moment dat die toestand verscheen — waarmee een manoeuvre werd afgebroken die de maaier zelf had afgemaakt — en met automatisch hervatten uit stond hij daarna gepauzeerd zonder storingscode (dus zonder app-melding). Plekken met slechte RTK maken het erger: daar wijkt de maaier vaker af en slipt hij meer. Sinds v2.2.3 geeft de regel de maaier eerst **30 seconden** om zich los te werken, zoals de officiële app doet. Werk bij en open het gebeurtenislogboek: elke regel **Maaien gepauzeerd** zegt nu **wie hem pauzeerde** — de Toolkit (en welke regel, bewaker of knop), of 'niet door de Toolkit opgedragen', wat betekent dat de maaier zelf pauzeerde of een andere app dat deed. Die regel is het eerste wat je leest bij elke onverwachte pauze.
+
 ## 🎮 De afstandsbediening heeft mijn maaibeurt beëindigd
 
 Opgelost in v1.41. Handmatige besturing verlaten annuleerde vroeger de maaibeurt en gooide de voortgang weg. Nu wordt
 de maaibeurt **gepauzeerd**, zodat je op **Hervatten** drukt en hij verdergaat.
+
+Sinds v2.2.3 gebeurt die pauze alleen als de maaier echt onder afstandsbediening stond. De acties stop, dock en annuleren van Home Assistant halen de maaier voor de zekerheid ook uit de afstandsbedieningsmodus, en vóór v2.2.3 pauzeerde die stap een maaier die gewoon aan het maaien was. Het gebeurtenislogboek zegt **Afstandsbediening verlaten — maaien gepauzeerd** of **Afstandsbediening verlaten — het maaien is niet gepauzeerd**.
 
 ## 🔒 "Update check failed — certificate verify failed"
 
@@ -379,8 +385,6 @@ Als het bestand niet gelezen kan worden, zegt de Toolkit dat in plaats van het s
   in plaats van succes te claimen.
 
 ---
-
-Alles wat je instelt wordt op de Toolkit zelf bewaard, dus het volgt je naar elke browser en telefoon: de kaartweergave (satelliet, stratenkaart, fotobron), de overlays, de rijsnelheid, joystickgrootte en onthouden maaihoogte van de afstandsbediening, de keep-alive en vastgezette knoppen van de camera, de kalenderweergave, het geopende Instellingen-onderdeel, de maaivolgorde en de multi-pass-beurten. Een browser die de kaartweergave vóór v1.54.2 instelde, geeft die keuzes aan de Toolkit door zodra hij weer opent.
 
 ## 🪟 Windows Defender heeft het installatieprogramma gemarkeerd
 

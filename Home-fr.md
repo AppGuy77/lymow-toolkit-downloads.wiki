@@ -53,6 +53,10 @@ Voir aussi : **[Mise à jour](Updating-fr)** · **[Désinstallation](Uninstallin
 
 ---
 
+## Mode flotte (v2)
+
+Faire fonctionner deux tondeuses ou plus comme une seule : **[Mode flotte](Fleet-Mode-fr)** — emplacements, carte de flotte, commandes de flotte, onglets par tondeuse, calendrier de flotte, grille des caméras et diffusion des réglages.
+
 ## Utilisation — les cinq onglets
 
 Le tableau de bord comporte cinq onglets. Chacun a sa propre page ici :
@@ -87,6 +91,7 @@ l'onglet que vous êtes en train de consulter.
 
 ## Quand quelque chose ne va pas
 
+- **[Notifications push](Push-Notifications-fr)** — des notifications sur l'écran de verrouillage sans application et sans Home Assistant, par le navigateur du téléphone lui-même
 - **[Dépannage](Troubleshooting-fr)** — commencez ici.
 - **[FAQ](FAQ-fr)** — les questions qui reviennent le plus souvent.
 - **[Signaler des bugs et des problèmes de sécurité](Reporting-Bugs-and-Security-fr)** — comment signaler,

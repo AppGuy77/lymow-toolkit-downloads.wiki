@@ -113,10 +113,10 @@ pri ceste prísnejšie; ochrane spojenia možno prikázať, aby slabé spojenie 
 na overenom hluchom mieste LoRa, kde sa kosačka spoľahlivo orientuje kamerou. Tam, kde sa zóny prekrývajú,
 víťazí najprísnejšie nastavenie. Pozrite **[Teplotné mapy RTK a spojenia](RTK-and-Link-Heat-Maps-sk)**.
 
-**Moja stanica je v garáži a kosačka z nej nechce vyjsť. Čo mám nastaviť?**
-Zvýšte **Preskočiť blízko stanice** — k dispozícii pre ochranu presnosti aj ochranu spojenia, až do
-100 m. V tomto okruhu ochrany mlčia, čo je správne: vlastné dokovanie a
-odchod Lymow používajú kameru, nie satelitný fix.
+**Moja stanica je v garáži a kosačka nevyjde. Čo mám nastaviť?**
+Zvýšte **Vynechať pri stanici** — je k dispozícii pre ochranu presnosti aj ochranu spojenia, až do
+15 m. Vnútri tohto polomeru ochrany mlčia, a to je správne: vlastné dokovanie a výjazd Lymow používajú kameru, nie
+satelitný fix.
 
 **Otvoril som okno nastavení, len aby som sa pozrel, a teraz sa mi nastavenia zmenili.**
 Použite **Zrušiť** namiesto Hotovo — každé okno nastavení ho má a vráti všetko presne
@@ -127,9 +127,10 @@ aby sa náhľad mapy aktualizoval počas ťahania, a práve preto tlačidlo Zru�
 Čerstvosť započíta iba zóny, ktoré **dokončené** kosenie skutočne nahlásilo ako pokosené. Nikdy
 nič neháda. Prerušené kosenie sa nepočíta.
 
-**Prečo je satelitná fotografia posunutá oproti mojim zónam?**
-Satelitné snímky bývajú spravidla posunuté o niekoľko desiatok centimetrov až metrov. Použite **🔓 Zamknúť / zarovnať snímky** a *fotografiu* potiahnite
-na správne miesto — **vaše zóny sa nikdy nepohnú** a zarovnanie sa zapamätá. Ukladá sa v Toolkite pre záhradu a zdroj snímok, takže každý prehliadač a každá kosačka v tej záhrade ukazuje rovnakú zarovnanú fotografiu.
+**Prečo je satelitná snímka posunutá oproti mojim zónam?**
+Satelitné snímky bývajú posunuté o pár metrov. Použite **🔓 Zamknúť / zarovnať snímky** a potiahnite
+*snímku* na správne miesto — **vaše zóny sa nikdy nehýbu**. Zarovnanie je jedno nastavenie na lokalitu, spoločné
+pre všetky kosačky v nej, každý prehliadač aj minimapy kamier.
 
 **Môžem v jednom behu pokosiť zóny z dvoch rôznych máp?**
 Áno — **Použiť viac máp**. Obe mapy musia zdieľať tú istú stanicu a základňu RTK. Oficiálna aplikácia
@@ -161,7 +162,7 @@ Zapnite **obe** tieto možnosti: **multicast routing** (zvyčajne LAN → IPTV) 
 Že je príčina práve v tomto, spoznáte podľa toho, že **zlyháva aj Wi-Fi kamera v oficiálnej aplikácii Lymow** — potrebuje
 to isté. Podrobnosti a overený funkčný príklad: **[Riešenie problémov](Troubleshooting-sk)**.
 
-Toolkit najprv skúša vlastné relé („WiFi cez Toolkit“: Toolkit načíta kameru cez vašu
+Od verzie v2.1.8 Toolkit najprv skúša vlastné relé („WiFi cez Toolkit“: Toolkit načíta kameru cez vašu
 domácu sieť a pošle vám ju ďalej), takže aj router, ktorý blokuje multicast, obvykle obraz cez WiFi
 dostane — 4G je až posledná možnosť.
 

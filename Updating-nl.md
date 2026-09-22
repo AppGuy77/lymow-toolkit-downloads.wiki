@@ -12,6 +12,14 @@ je schema's opnieuw op te bouwen.
 
 Zie **[Releasegeschiedenis](Release-History)** voor wat er in elke versie is veranderd.
 
+## Kom je van de v2 Beta
+
+v2.7.0 is de laatste build op het betakanaal, dat twee weken na die release sluit. Een Windows-, Linux- of macOS-installatie
+die de v2.7.0-update heeft gedaan, volgt vanaf dan vanzelf de officiële releases — je hoeft niets te doen. De Home
+Assistant-add-on en Docker kunnen niet vanzelf overstappen: er blijft een regel „Ga over naar de officiële repository” onder de
+kopregel staan tot de installatie vanuit de officiële repository of image draait. Zie [Beta](Beta-nl) voor de twee stappen.
+Je gegevens blijven in beide gevallen bewaard.
+
 ## De updatemelding
 
 Een knipperend **⚠️** verschijnt naast de **📖** in de kopbalk als er een nieuwe versie beschikbaar is.

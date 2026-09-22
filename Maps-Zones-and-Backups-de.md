@@ -50,7 +50,7 @@ Im Hintergrund gruppiert das Toolkit die Zonen nach Karte und arbeitet sie der R
 den alle Karten gemeinsam haben), aktive Karte wechseln, diese Gruppe mähen, und weiter zur nächsten.
 
 > **Voraussetzung:** Beide Karten müssen **dieselbe Ladestation** verwenden. Sie dürfen **verschiedene RTK-Basen** verwenden
-> *(v1.60)*: Jede gespeicherte Karte enthält die Basis, mit der sie erstellt wurde, und wechselt der Lauf zu einer Karte,
+> *(v2.7)*: Jede gespeicherte Karte enthält die Basis, mit der sie erstellt wurde, und wechselt der Lauf zu einer Karte,
 > die mit einer anderen Basis erstellt wurde, bindet das Toolkit den Mäher an diese Basis, wartet auf die Bestätigung
 > des Mähers und dann auf die RTK-Verbindung, bevor gemäht wird. Lehnt der Mäher die Bindung ab, stoppt der Lauf und
 > nennt den Grund. Ein großes Grundstück mit mehreren Basen lässt sich in einem Lauf mähen.
@@ -68,7 +68,6 @@ In **[Einstellungen](Settings-Tab-de)** → Karten:
 | **Sicherung benennen** | Gib ihr einen aussagekräftigen Namen — „Frühling, vor dem Zusammenführen“ |
 | **Wiederherstellen** | Spielt eine gespeicherte Karte zurück auf den Mäher — und bindet die RTK-Basis, mit der sie erstellt wurde, falls die von der aktuell gebundenen abweicht |
 | **Zwischen Mähern kopieren** | Überträgt eine Karte auf einen zweiten Mäher, der dieselbe RTK-Basisstation nutzt |
-| **Alle Karten auf diesen PC herunterladen** | Speichert alles als `.zip` im Downloads-Ordner deines Browsers (nur Desktop-Browser) |
 
 Du kannst beim Wiederherstellen auch auswählen, welchen **Verbindungsweg** eine Sicherung verwendet.
 
@@ -88,7 +87,7 @@ Lass das Toolkit nach einer Wiederherstellung die Karte neu einlesen — du sieh
 einen Mähvorgang startest.
 
 Jede Sicherung in der Liste zeigt die **RTK-Basis**, mit der sie erstellt wurde, und ob das die Basis ist, an die der
-Mäher gerade gebunden ist *(v1.60)*. Das Wiederherstellen einer Karte, die mit einer anderen Basis erstellt wurde, bindet
+Mäher gerade gebunden ist *(v2.7)*. Das Wiederherstellen einer Karte, die mit einer anderen Basis erstellt wurde, bindet
 diese Basis automatisch, mit demselben Befehl, den die Lymow-App beim Koppeln einer Basis sendet; das Toolkit wartet auf
 die Bestätigung des Mähers und sagt dir das Ergebnis. Lehnt der Mäher ab, bleibt er auf seiner aktuellen
 Basis.

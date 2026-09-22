@@ -14,6 +14,9 @@ They work together, and you can run either on its own. This page is about the se
 
 ---
 
+> **No Home Assistant?** The same notifications reach your phone with no app and no Home Assistant:
+> **[Push Notifications](Push-Notifications)**. One channel at a time — turning one on turns the other off.
+
 ## What you get
 
 A device with around **70 entities**: battery, status and errors, RTK fix, precision, satellites
@@ -22,7 +25,7 @@ area, time and progress, lifetime totals, map inventory, firmware and serial num
 
 **RTK fix** is the Toolkit's verdict, not the raw flag: the mower's positioning flag, raised by the RTK
 receiver's own fresh reading when it says Fixed or Float — the same value the precision guard judges on
-(v1.56.3). The raw flag is still there as **Position quality**.
+(v2.2.2). The raw flag is still there as **Position quality**.
 
 The two most useful are **Current zone** and **Current channel**. The mower reports neither — the
 Toolkit works them out from its position against your map. Where zones overlap, Current zone is the
@@ -35,6 +38,43 @@ Turning **control** on adds the mower entity (start, pause, dock), Dock, Dock & 
 > From v1.50.2 there is no separate camera entity or Camera switch — the live camera lives in the
 > dashboard's remote-control card (the Toolkit's own Remote tab, embedded below). If you had the old
 > camera entity, updating removes it for you.
+
+---
+
+## Switching it on
+
+**Settings → Home Assistant** has two containers, each with its own switch. **Phone notifications** is on top and
+needs nothing else. **Home Assistant & automations** is below it: one switch, **Enable Home Assistant & automations**.
+
+Home Assistant talks to devices like this over MQTT, so it needs a broker: the **Mosquitto broker** add-on.
+
+- **On the Home Assistant add-on:** if Mosquitto is not installed yet, an **Install Mosquitto** button sits above the
+  switch and opens the add-on's page in a new window; the switch stays greyed until Mosquitto is running, then comes
+  alive by itself with no refresh. Once it is on, the add-on takes the broker login from Home Assistant's Supervisor,
+  adds the MQTT integration, the Lawn area and the dashboard by itself. No address, no password, no access token.
+- **On Windows, Docker, Linux or macOS:** open **Home Assistant address & access token** above the switch and enter
+  them first (the token comes from your Home Assistant profile → Security → Long-lived access tokens). The switch
+  then sets everything up, installing and starting Mosquitto through that token when your Home Assistant has add-ons.
+
+**Before it switches on** the Toolkit looks for anything that could clash and asks you to confirm: the Lymow-HA
+integration (it and the Toolkit share the one Lymow cloud connection and kick each other off), automations that
+already reference Lymow, an MQTT integration pointed at another broker — and a previous Toolkit install, whose mower
+devices, dashboards and Lawn area are reused in place and whose old broker logins are removed.
+
+**It repairs itself.** At every start, once a mower is live, the Toolkit checks that Home Assistant answers, that the
+broker accepts the saved login and that the mower's entities are present, and runs the setup again by itself if
+anything is off. The one thing it cannot mend is a token Home Assistant rejects: the panel says so and asks for a new
+one. You never clear data and start over.
+
+## The dashboard it builds
+
+One dashboard per mower, named after the mower: a glance line with battery, status and errors, and below it the
+Toolkit's own **remote view** — the live camera and the joystick — embedded from the Toolkit. Nothing else: remote
+driving is not done through Home Assistant entities, and there are no drive buttons, no "Where it is" and no
+"Controls" cards. Every entity is still on the mower's device page and in Overview for your automations.
+
+On Windows, Docker, Linux and macOS the dashboard is in Home Assistant's sidebar with the robot icon. On the add-on
+the sidebar entry is the Toolkit itself, so the dashboard is reached from Overview or by its address.
 
 ## Phone notifications
 
@@ -78,41 +118,6 @@ mower, for your own automations and speaker announcements.
 Notifications do not depend on the event log: they are sent even with Log events switched off.
 
 ---
-
-## Switching it on
-
-**Settings → Home Assistant** has two containers, each with its own switch. **Phone notifications** is on top and
-needs nothing else. **Home Assistant & automations** is below it: one switch, **Enable Home Assistant & automations**.
-
-Home Assistant talks to devices like this over MQTT, so it needs a broker: the **Mosquitto broker** add-on.
-
-- **On the Home Assistant add-on:** if Mosquitto is not installed yet, an **Install Mosquitto** button sits above the
-  switch and opens the add-on's page in a new window; the switch stays greyed until Mosquitto is running, then comes
-  alive by itself with no refresh. Once it is on, the add-on takes the broker login from Home Assistant's Supervisor,
-  adds the MQTT integration, the Lawn area and the dashboard by itself. No address, no password, no access token.
-- **On Windows, Docker, Linux or macOS:** open **Home Assistant address & access token** above the switch and enter
-  them first (the token comes from your Home Assistant profile → Security → Long-lived access tokens). The switch
-  then sets everything up, installing and starting Mosquitto through that token when your Home Assistant has add-ons.
-
-**Before it switches on** the Toolkit looks for anything that could clash and asks you to confirm: the Lymow-HA
-integration (it and the Toolkit share the one Lymow cloud connection and kick each other off), automations that
-already reference Lymow, an MQTT integration pointed at another broker — and a previous Toolkit install, whose mower
-devices, dashboards and Lawn area are reused in place and whose old broker logins are removed.
-
-**It repairs itself.** At every start, once a mower is live, the Toolkit checks that Home Assistant answers, that the
-broker accepts the saved login and that the mower's entities are present, and runs the setup again by itself if
-anything is off. The one thing it cannot mend is a token Home Assistant rejects: the panel says so and asks for a new
-one. You never clear data and start over.
-
-## The dashboard it builds
-
-One dashboard per mower, named after the mower: a glance line with battery, status and errors, and below it the
-Toolkit's own **remote view** — the live camera and the joystick — embedded from the Toolkit. Nothing else: remote
-driving is not done through Home Assistant entities, and there are no drive buttons, no "Where it is" and no
-"Controls" cards. Every entity is still on the mower's device page and in Overview for your automations.
-
-On Windows, Docker, Linux and macOS the dashboard is in Home Assistant's sidebar with the robot icon. On the add-on
-the sidebar entry is the Toolkit itself, so the dashboard is reached from Overview or by its address.
 
 ## Switching it off
 

@@ -42,14 +42,13 @@ De grote, en de reden waarom veel mensen de Toolkit installeren. Hij houdt op de
 slechte GPS, hervatten zodra het weer goed is. Hij verandert nooit wat de maaier *detecteert*; hij bepaalt
 wat er daarna gebeurt.
 
-*(v1.55)* Twee **onafhankelijke** systemen, elk met een eigen schakelaar:
+*(v1.46)* **Elke storing heeft zijn eigen schakelaar en zijn eigen aantal herstartpogingen**, gegroepeerd naar het
+onderdeel van de machine waar hij vandaan komt. Open een categorie om te zien wat elke storing betekent en kies wat de
+Toolkit eraan doet. Een storing die **uit** staat wordt niet genegeerd — de maaier stopt nog steeds en je wordt
+nog steeds gewaarschuwd; hij wordt alleen niet voor je herstart.
 
-- **Veiligheids-autopauze** – stop de maaier wanneer een storing of weerstand optreedt terwijl hij nog rijdt. Zijn schakelaar regelt alleen die twee regels.
-- **Storingen automatisch wissen en hervatten** – wis de fout, wacht, hervat, bevestig dat de maaier werkt, en herhaal tot **Pogingen** keer. **Elke storing die de maaier kan melden wordt herstart tenzij je hem uitsluit** in de storingslijst, die ze allemaal toont, gegroepeerd naar het deel van de machine waar ze vandaan komen. Een rij kan een eigen aantal pogingen hebben in plaats van het algemene. Een **uitgeschakelde** storing wordt niet genegeerd – de maaier stopt nog steeds en je krijgt nog steeds een melding; hij wordt alleen niet voor je herstart.
-
-Het ene systeem uitzetten schakelt nooit het andere uit. Een instelling die een andere schakelaar nodig heeft is grijs tot die schakelaar aan staat – altijd op hetzelfde scherm – en anders weigert de Toolkit hem in te schakelen.
-
-**Sommige storingen hebben altijd jou nodig** – opgetild, gekanteld, onveilige helling, buiten de grenzen. Ze staan onder **Veiligheidskritiek**, vergrendeld: de Toolkit stuurt de maaier helemaal niets zolang er een actief is.
+**Sommige storingen hebben altijd jou nodig** — opgetild, gekanteld, onveilige afdaling, buiten de grenzen. De Toolkit stuurt de
+maaier helemaal niets zolang zo'n storing actief is.
 
 Het werkt alleen zolang de Toolkit draait, en daarom is de altijd-aan-service zo belangrijk.
 
@@ -67,10 +66,21 @@ automatisch hervatten om is. Zet hem uit als je liever hebt dat de Toolkit een g
 ## 💾 Kaarten — back-up & herstel ✅
 
 Maak een back-up van je huidige kaart, geef je back-ups een **naam**, **herstel** een opgeslagen kaart en **kopieer een kaart
-tussen twee maaiers** die hetzelfde RTK-basisstation delen. **Alles naar deze pc downloaden** slaat
-ze als `.zip` op in de downloadmap van je browser (alleen desktopbrowsers).
+tussen twee maaiers** die hetzelfde RTK-basisstation delen. Back-ups zijn cloudherstelpunten, dus je kunt
+ze herstellen op dezelfde maaier of op een andere die je bezit.
 
 👉 **[Kaarten, zones en back-ups](Maps-Zones-and-Backups-nl)**
+
+## 📷 Camera — signaalniveaus 🧰
+
+Als de livecamera haar beeld verliest, verbindt ze vanzelf opnieuw, en Auto schakelt zelf tussen wifi en 4G. De niveaus die beide sturen stelt u hier in, **per maaier**, en ze worden op de Toolkit zelf opgeslagen, zodat elke browser en elk apparaat waarop u zich aanmeldt dezelfde niveaus gebruikt en een update ze bewaart. De standaardwaarden zijn precies wat de Toolkit deed voordat deze regelaars bestonden.
+
+- **Alleen wifi — opnieuw verbinden als het wifi-signaal minstens** (standaard -70 dBm). Verlaag het richting -95 dBm als uw maaier in een deel van de tuin met een zwak signaal werkt en de camera daar nooit vanzelf terugkwam.
+- **Wacht op een minimum 4G-signaal vóór elke 4G-poging** (standaard uit: een verloren 4G-beeld wordt elke 5 seconden opnieuw geprobeerd). Zet het aan om elke poging te laten wachten op het 4G-niveau van de schuifregelaar die verschijnt.
+- **Auto — wifi verlaten voor 4G op**: **Verloren beelden** (standaard, 5 per seconde ten opzichte van de normale snelheid van het beeld) of **Wifi-signaal (dBm)**. Elke keuze toont zijn eigen schuifregelaar. Een beeld onder 3 beelden per seconde is altijd een reden om te schakelen.
+- **Auto — terug naar wifi als het wifi-signaal minstens** (standaard -70 dBm). Het blijft altijd minstens 5 dBm boven het verlaatniveau, zodat Auto niet heen en weer kan springen; de Toolkit zegt het wanneer hij er een verplaatst om de afstand te bewaren.
+
+Een live regel boven de regelaars toont het huidige wifi- en 4G-signaal van de maaier en, zolang een Auto-wifi-beeld loopt, zijn beeldsnelheid en verloren beelden, zodat u een niveau kiest met het echte getal voor u. **Standaardwaarden herstellen** zet één maaier terug naar het gedrag van vóór 2.1.5. dBm is signaalsterkte: dichter bij 0 is sterker, -65 dBm sterk, -95 dBm heel zwak.
 
 ## 🌍 Account ✅
 
@@ -78,34 +88,11 @@ Log in vanuit **elke regio** — VS, Europa, Sydney, Hongkong — en er zit een 
 in de kop om van regio of account te wisselen. Als je maaier niet in de lijst verschijnt, is de
 regio bijna altijd de oorzaak. Zie **[Eerste keer starten en inloggen](First-Run-and-Sign-In-nl)**.
 
-## 📶 Camera — signaalniveaus 🧰
-
-*(v1.56)* Wanneer de livecamera opnieuw verbindt, en wanneer **Auto** tussen wifi en 4G schakelt,
-waren tot nu toe vaste getallen in de Toolkit. Nu stel je ze zelf in, **per maaier**, en ze worden in
-de Toolkit zelf opgeslagen — dus elke browser en telefoon waarop je inlogt gebruikt dezelfde niveaus,
-en een update bewaart ze. De standaardwaarden zijn precies wat de Toolkit deed voordat deze
-regelaars bestonden, dus er verandert niets tot je een schuifregelaar verplaatst.
-
-| Regelaar | Standaard | Wat hij doet |
-|---|---|---|
-| **Alleen Wi-Fi — opnieuw verbinden als het wifi-signaal minstens** | -70 dBm | Na een verloren beeld in de modus alleen Wi-Fi wacht de Toolkit tot de maaier twee keer achter elkaar op je netwerk antwoordt met dit signaal of beter, en verbindt dan vanzelf opnieuw. Verlaag het (richting -95 dBm) als je maaier in een deel van de tuin met een zwak signaal werkt en de camera daar nooit terugkwam. |
-| **Wacht op een minimaal 4G-signaal vóór elke 4G-poging** | Uit | Uit: een verloren 4G-beeld wordt elke 5 seconden opnieuw geprobeerd, wat het signaal ook is. Aan: elke poging wacht eerst tot het 4G-signaal van de maaier de schuifregelaar haalt die dan verschijnt (standaard -90 dBm). Een maaier die geen 4G-waarde meldt, probeert het gewoon op tijd. |
-| **Auto — wifi verlaten voor 4G bij** | Verloren beelden, 5 per seconde | Wat Auto het wifi-beeld laat opgeven. **Verloren beelden** beoordeelt het beeld zelf: twee seconden achter elkaar meer beelden verliezen dan het aantal van de schuifregelaar, ten opzichte van zijn normale snelheid (het beeld loopt op ongeveer 10 beelden per seconde, dus 5 is de helft), schakelt over naar 4G. **Wifi-signaal (dBm)** beoordeelt het door de maaier gemelde signaal: drie metingen achter elkaar op of onder de schuifregelaar schakelen over, en een signaal dat al zo laag is als de camera opent, gaat meteen naar 4G. Een beeld onder 3 beelden per seconde is altijd een reden om over te schakelen. |
-| **Auto — terug naar wifi als het wifi-signaal minstens** | -70 dBm | Terwijl Auto op 4G zit, controleert het elke 8 seconden; twee controles achter elkaar met dit signaal of beter brengen het beeld terug naar wifi en stoppen het gebruik van mobiele data. Blijft altijd minstens 5 dBm boven het verlaatniveau zodat Auto niet heen en weer kan springen — verplaats je de ene schuifregelaar, dan volgt de andere, en de Toolkit zegt het erbij. |
-
-**Nu** toont de actuele wifi- en 4G-waarden van de maaier (en, terwijl een Auto-wifi-beeld loopt, de
-beeldsnelheid en verloren beelden ervan), zodat je een niveau instelt met het echte getal voor je.
-**Standaardwaarden herstellen** zet die maaier terug op de getallen hierboven.
-
-dBm is de signaalsterkte en is negatief: **dichter bij 0 is sterker** — -65 dBm is sterk,
--95 dBm heel zwak. De livecamera zelf, en de keuze Auto / Wi-Fi / 4G, staan op het
-**[tabblad Afstandsbediening](Remote-Tab-nl)**.
-
 ## 🌙 's Nachts rijden met verlichting 🧰
 
 Dit is de eigen **Headlight Mode** (koplampmodus) van de maaier (dezelfde instelling als in de Lymow-app), vanaf hier ingesteld.
 De Toolkit schrijft het venster **naar de maaier**, controleert of de maaier het heeft overgenomen, en de maaier voert het
-daarna zelf uit — met de Toolkit open of niet. *(v1.60)*
+daarna zelf uit — met de Toolkit open of niet. *(v2.7)*
 
 Kies een **Modus**:
 
@@ -196,7 +183,7 @@ dat hij is opgeslagen zodra de maaier het bevestigt.
 De keuzelijsten tonen niet langer "Kies…" — elk begint op de echte instelling van je maaier. Zolang de maaier
 nog geen waarde heeft gemeld, wacht de instelling in plaats van een waarde te tonen die hij niet heeft bevestigd.
 
-## 📱 Telefoon en toegang op afstand 🧰
+## 📱 Telefoontoegang & meldingen 🧰
 
 Een gratis beveiligde link om de Toolkit overal vandaan te bereiken — **geen account aanmaken, geen
 routerinstellingen, geen port forwarding** — plus een **QR-code** om hem als een app aan het beginscherm van je
@@ -208,6 +195,13 @@ er wordt **gecontroleerd of het echt verbinding maakt voordat de QR-code wordt g
 👉 **[Toegang op afstand en je telefoon](Remote-Access-and-Phone-nl)** — inclusief wat het betekent voor
 de beveiliging, en hoe je het uitzet.
 
+**Pushmeldingen** zitten in dezelfde sectie: meldingen op het vergrendelscherm zonder app en zonder Home
+Assistant, via de eigen browser van de telefoon, gratis. Zet het aan vanaf de telefoon: open de Toolkit via de
+https-link voor onderweg, zet hem op het beginscherm (één tik op Android; twee tikken op een iPhone, op de pagina getoond),
+en druk op **Aanzetten voor deze telefoon**. Dezelfde berichten en dezelfde lijst **Welke meldingen** als het
+Home Assistant-kanaal; één kanaal tegelijk. Volledige pagina: **[Pushmeldingen](Push-Notifications-nl)**.
+
+
 ## 🌱 Versheidsdrempels 🧰
 
 Na hoeveel dagen een zone oranje wordt, en na hoeveel dagen rood. Beschreven in
@@ -215,7 +209,10 @@ Na hoeveel dagen een zone oranje wordt, en na hoeveel dagen rood. Beschreven in
 
 ## 🛰 RTK-nauwkeurigheid en verbindingslimieten 🧰
 
-Hoe nauwkeurig de gps-fix moet zijn voordat de Toolkit de maaier pauzeert, en wat een weggevallen radioverbinding doet – beide instelbaar **per zone of kanaal**, niet alleen globaal, plus voor elk een afstand "overslaan bij het laadstation". Deze bedieningen staan in de instellingen **Nauwkeurigheidskaart (🛰)** en **Verbindingskaart (📡)** van de kaart, waar je de zones kunt zien en selecteren. *(v1.55)* Elke bewaker draait op zijn eigen schakelaar – hij heeft de hoofdschakelaar van Waarschuwingen & fouten niet meer nodig.
+Hoe nauwkeurig de GPS-fix moet zijn voordat de Toolkit de maaier pauzeert, en wat een weggevallen radioverbinding
+doet — allebei instelbaar **per zone of doorgang**, niet alleen globaal, plus voor elk een afstand "bij het laadstation
+overslaan". Deze instellingen zitten in de instellingen van de **Nauwkeurigheidskaart (🛰)** en de **Verbindingskaart (📡)**
+op de kaart, waar je de zones kunt zien en selecteren.
 
 👉 **[RTK- en verbindingskaarten](RTK-and-Link-Heat-Maps-nl)**
 
@@ -265,4 +262,5 @@ Sommige dingen zitten op de plek waar je ze gebruikt in plaats van in Instelling
 | Messnelheid per zone, RTK-limieten per zone | Overlay-instellingen op de kaart — **[RTK-kaarten](RTK-and-Link-Heat-Maps-nl)** |
 | Kleur van de gemaaide verf en wissen | De overlay-rij op de kaart — **[Overzicht](Overview-Tab-nl)** |
 | Keuze camera via WiFi/4G | **[Tabblad Afstandsbediening](Remote-Tab-nl)** |
+| Camera-signaalniveaus — herverbindingsniveau, minimum 4G, wanneer Auto vertrekt en terugkeert | Sectie **Camera** hierboven |
 | Schema's | **[Kalender](Calendar-and-Scheduling-nl)** |

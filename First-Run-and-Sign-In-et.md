@@ -74,19 +74,19 @@ viiakse, sõltub sellest, kus sa istud:
     telefonis. Hoia oma Google'i parool valmis, et see üks kord sisestada.
   - Kõik muu lõpeb iseenesest — midagi pole vaja kopeerida ega kleepida.
 
-### Logi sisse Apple'iga *(v1.59)*
+### Logi sisse Apple'iga *(v2.5)*
 
-Lymow rakenduse kontodele, mis on Apple'i kontod. See töötab kõikjal, kus töötab Google'i sisselogimine — Windowsis,
-macOS-is, Linuxis, Dockeris ja Home Assistanti lisandmoodulis — ja lõpeb täpselt samamoodi:
+Lymow rakenduse kontodele, mis on Apple'i kontod. See töötab kõikjal, kus töötab Google'iga sisselogimine — Windowsis,
+macOS-is, Linuxis, Dockeris ja Home Assistanti lisandmoodulis — ja viiakse lõpule samamoodi:
 
 - **Arvuti juures, kus Toolkit töötab** — Apple'i sisselogimisleht avaneb sinu enda brauseris. Sisesta
-  oma Apple'i konto e-post ja parool ning seejärel 6-kohaline kood, mille Apple näitab sinu iPhone'is,
-  iPadis või Macis. Siin on saadaval ka Apple'i enda valik **Logi sisse iPhone'iga**.
+  oma Apple'i konto e-post ja parool, seejärel 6-kohaline kood, mille Apple näitab sinu iPhone'is, iPadis või
+  Macis. Ka Apple'i enda valik **Logi sisse iPhone'iga** on siin saadaval.
 - **Vaadates telefonist või teisest arvutist** — sisselogimisleht töötab **Toolkiti
   arvutis** ja voogedastatakse töölauale. Logi sisse oma Apple'i konto e-posti ja parooliga
-  ning 6-kohalise koodiga; **valikut „Logi sisse iPhone'iga“ seal ei pakuta**, sest see valik eeldab, et
-  brauser on seade sinu iPhone'i kõrval, ja see ei ole. Ka sinu telefoni paroolihaldur ei täida
-  välju automaatselt — hoia parool valmis, et see üks kord sisestada.
+  ning 6-kohalise koodiga; **valikut Logi sisse iPhone'iga seal ei pakuta**, sest see valik eeldab, et
+  brauser on seade sinu iPhone'i kõrval, ja see ei ole. Ka sinu telefoni paroolihaldur
+  välju automaatselt ei täida — hoia parool valmis, et see üks kord sisestada.
 
 ### Jää sisselogituks *(v1.49)*
 

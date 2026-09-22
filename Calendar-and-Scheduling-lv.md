@@ -85,8 +85,8 @@ iestatījumus — vai arī tas var vienkārši izmantot jūsu saglabātos iestat
 
 ### Jaukas detaļas
 
-- **Pagriezt pļaušanas leņķi katrā reizē** par jebkuru vērtību no 1 līdz 179°, lai tas katru reizi neatstātu
-  tieši tās pašas joslas — labāk zālienam un mazāk pamanāms nodilums.
+- **Pagriezt pļaušanas leņķi katrā reizē** par jūsu izvēlētu lielumu (1–179°, agrāk fiksēts 30°), lai tas
+  katru reizi neveidotu tieši tās pašas joslas — labāk zālienam un mazāk pamanāms nodilums.
 - **Plānojiet vairākās kartēs** vienā uzdevumā.
 - **Izlaidiet** vienu atsevišķu reizi vai **dzēsiet** visu sēriju.
 - Notiekošu plānotu pļaušanu var **droši apturēt** — tā vispirms dodas uz staciju, kad tas ir pareizi.

@@ -50,7 +50,7 @@ Bag kulisserne grupperer Toolkit zonerne efter kort og sekvenserer dem: kør til
 der er fælles for alle kort), skift det aktive kort, klip den gruppe, og videre til den næste.
 
 > **Krav:** begge kort skal bruge **samme ladestation**. De må gerne bruge **forskellige RTK-baser**
-> *(v1.60)*: hvert gemt kort registrerer den base, det blev lavet med, og når kørslen skifter til et kort,
+> *(v2.7)*: hvert gemt kort registrerer den base, det blev lavet med, og når kørslen skifter til et kort,
 > der er lavet med en anden base, tilknytter Toolkittet plæneklipperen til den base, venter på, at plæneklipperen bekræfter
 > det, og venter derefter på RTK-forbindelsen, før den klipper. Hvis plæneklipperen afviser tilknytningen, stopper kørslen og
 > fortæller hvorfor. En stor grund med flere baser kan klippes i én kørsel.
@@ -68,7 +68,6 @@ Under **[Indstillinger](Settings-Tab-da)** → Kort:
 | **Navngiv en sikkerhedskopi** | Giv den noget meningsfuldt — "Forår, før fletning" |
 | **Gendan** | Skub et gemt kort tilbage på plæneklipperen — og tilknyt den RTK-base, det blev lavet med, hvis den er en anden end den, der er tilknyttet nu |
 | **Kopiér mellem plæneklippere** | Flyt et kort til en anden plæneklipper, der deler samme RTK-base |
-| **Download alle kort til denne pc** | Gemmer alt i din browsers Downloads-mappe som en `.zip` (kun desktopbrowsere) |
 
 Du kan også vælge, hvilken **kanal** en sikkerhedskopi bruger, når du gendanner.
 
@@ -88,7 +87,7 @@ det. Efter en gendannelse skal du lade Toolkit læse kortet igen — du vil se z
 starter en klipning.
 
 Hver sikkerhedskopi på listen viser den **RTK-base**, den blev lavet med, og om det er den base, plæneklipperen
-er tilknyttet nu *(v1.60)*. Gendannes et kort, der er lavet med en anden base, tilknyttes den base
+er tilknyttet nu *(v2.7)*. Gendannes et kort, der er lavet med en anden base, tilknyttes den base
 automatisk — samme kommando, som Lymow-appen sender, når du parrer en base; Toolkittet venter på, at
 plæneklipperen bekræfter det, og fortæller dig resultatet. Afviser plæneklipperen, bliver den på sin nuværende
 base.

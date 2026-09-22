@@ -74,18 +74,18 @@ atkarīgs no tā, kur jūs atrodaties:
     tālrunī. Sagatavojiet savu Google paroli, lai to vienreiz ierakstītu.
   - Viss pārējais pabeidzas pats — nekas nav jākopē vai jāielīmē.
 
-### Pierakstīties ar Apple *(v1.59)*
+### Pierakstīties ar Apple *(v2.5)*
 
-Lymow lietotnes kontiem, kas ir Apple konti. Tā strādā visur, kur strādā Google pierakstīšanās — uz Windows,
-macOS, Linux, Docker un Home Assistant papildinājumā — un pabeidzas tieši tāpat:
+Paredzēts tiem Lymow lietotnes kontiem, kas ir Apple konti. Tā strādā visur, kur strādā Google pierakstīšanās — uz Windows,
+macOS, Linux, Docker un Home Assistant papildinājumā — un noslēdzas tieši tāpat:
 
-- **Pie datora, kurā darbojas Toolkit** — Apple pierakstīšanās lapa atveras jūsu paša pārlūkprogrammā. Ievadiet
-  sava Apple konta e-pasta adresi un paroli, pēc tam 6 ciparu kodu, ko Apple parāda jūsu iPhone, iPad
-  vai Mac ierīcē. Šeit ir pieejama arī pati Apple opcija **Pierakstīties ar iPhone**.
+- **Pie datora, kurā darbojas Toolkit** — Apple pierakstīšanās lapa atveras jūsu pašu pārlūkprogrammā. Ievadiet
+  sava Apple konta e-pasta adresi un paroli, pēc tam 6 ciparu kodu, ko Apple parāda jūsu iPhone, iPad vai
+  Mac ierīcē. Šeit ir pieejama arī pašas Apple opcija **Pierakstīties ar iPhone**.
 - **Skatoties no tālruņa vai cita datora** — pierakstīšanās lapa darbojas **Toolkit
   datorā** un tiek straumēta informācijas panelī. Pierakstieties ar sava Apple konta e-pasta adresi un paroli
-  un 6 ciparu kodu; **opcija „Pierakstīties ar iPhone” tur netiek piedāvāta**, jo tai ir vajadzīgs, lai
-  pārlūkprogramma būtu ierīcē blakus jūsu iPhone, un šī tāda nav. Arī jūsu tālruņa paroļu pārvaldnieks
+  un 6 ciparu kodu; **opcija Pierakstīties ar iPhone tur netiek piedāvāta**, jo tai ir vajadzīgs, lai
+  pārlūkprogramma būtu ierīcē blakus jūsu iPhone, bet šī tāda nav. Arī jūsu tālruņa paroļu pārvaldnieks
   automātiski neaizpildīs — sagatavojiet paroli, lai to vienreiz ierakstītu.
 
 ### Palikt pierakstītam *(v1.49)*

@@ -16,6 +16,11 @@ töötavad ööpäev läbi.
 > nimesid, vanad on sulgudes. Kui sinu Home Assistant on vanem kui 2026.2, otsi
 > **lisandmooduleid** ja **lisandmoodulite poodi** kõikjal, kus allpool on juttu **rakendustest** ja **rakenduste poest**.
 
+
+> **Tuled v2 Beeta lisandmoodulilt?** Beetahoidla suletakse. Lisa allolev ametlik hoidla, paigalda sealt
+> **Lymow Toolkit**, seejärel peata ja eemalda beeta-lisandmoodul. See on eraldi lisandmoodul oma andmetega, seega
+> logi ametliku sees korra sisse — käivita korraga ainult üks kahest (mõlemad kasutavad hosti võrku pordil 8787).
+
 ## 1. Lisa hoidla
 
 1. Mine Home Assistantis **Seaded → Rakendused** ja vali **Paigalda rakendus**.
@@ -37,7 +42,7 @@ versioonis 2026.2. Seejärel jätka ülaltoodud 2. sammust.
 Leia poe nimekirjast **Lymow Toolkit** — kui seda kohe ei kuvata, värskenda lehte —
 ja klõpsa **Paigalda**.
 
-Rakendus **laaditakse sinu masina jaoks valmis kujul alla** (alates v1.56.2 seda seadmes enam ei ehitata), nii et
+Rakendus **laaditakse sinu masina jaoks valmis kujul alla** (alates v2.1.7 seda seadmes enam ei ehitata), nii et
 esimene paigaldus võtab hea ühendusega minuti-paar. Home Assistant eemaldab igal uuendusel eelmise versiooni
 tõmmise. Toetatud arhitektuurid: `amd64`, `aarch64`, `armv7`.
 
@@ -46,8 +51,8 @@ tõmmise. Toetatud arhitektuurid: `amd64`, `aarch64`, `armv7`.
 Klõpsa **Käivita**, seejärel **Ava veebiliides** ja logi sisse oma Lymow kontoga.
 
 **„Logi sisse Google'iga“** ja **„Logi sisse Apple'iga“** töötavad siin ilma lisaseadistuseta — need avavad otse töölaual
-samas masinas töötava brauseri (rakendus sisaldab selleks Chromiumi), sa logid seal Google'i või
-Apple'i sisse ja ülejäänu lõpeb iseenesest. Ei mingit kopeerimist ega kleepimist. Apple'i puhul kasuta oma Apple'i konto e-posti ja
+samas masinas töötava brauseri (rakendus sisaldab selleks Chromiumi), sa logid seal Google'i või Apple'i sisse
+ja ülejäänu lõpeb iseenesest. Ei mingit kopeerimist ega kleepimist. Apple'i puhul kasuta oma Apple'i konto e-posti ja
 parooli ning 6-kohalist koodi. Edasi vaata **[Esimene käivitus ja sisselogimine](First-Run-and-Sign-In-et)**.
 
 > **Nõrga jõudlusega Home Assistanti süsteemis** (vanem Raspberry Pi, väike virtuaalmasin) võib Google'i või Apple'i sisselogimine
@@ -125,9 +130,8 @@ lõpetada: **⋮ → Hoidlad** → eemalda URL.
 - **Uuenduste otsimine ei näita midagi ja Home Assistanti enda lehed Salvestusruum või Logid ei avane**
   → Home Assistanti ketas on tõenäoliselt täis: alla 2 GB vaba ruumi keeldub Home Assistant lisandmoodulite
   uuendustest. Ava Toolkit ja vaata **Täpsemad andmed → Toolkiti arvuti**, kus on selle ketta vaba ruum.
-  Versioonid enne v1.56.2 jätsid iga uuenduse järel ühe tõmmise alles; vabasta need ühekordselt nii: paigalda lisandmoodul
-  **Advanced SSH & Web Terminal**, lülita selle Protection mode välja, ava see ja käivita
-  `docker image prune -a -f` (või seadme külge ühendatud monitoril kõigepealt `login`) ning taaskäivita Home Assistant.
+  Versioonid enne v2.1.7 jätsid iga uuenduse järel ühe tõmmise alles; vabasta need ühekordselt Home Assistanti
+  konsoolist (`login`, seejärel `docker image prune -a -f`) ja taaskäivita Home Assistant.
 - **Veebiliides ei avane** → veendu, et rakendus on **käivitatud**, seejärel vaata selle vahekaarti **Logi**.
 
 Rohkem leiad lehelt **[Tõrkeotsing](Troubleshooting-et)**.

@@ -113,10 +113,10 @@ stingrākas pie ceļa; savienojuma aizsargam var likt ignorēt vāju savienojumu
 apstiprinātā LoRa mirušajā zonā, kur pļāvējs labi orientējas pēc kameras. Kur zonas pārklājas,
 uzvar stingrākais iestatījums. Skatiet **[RTK un savienojuma karstuma kartes](RTK-and-Link-Heat-Maps-lv)**.
 
-**Mana stacija ir garāžā, un pļāvējs no tās neizbrauc. Ko iestatīt?**
-Palieliniet **Izlaist stacijas tuvumā** — pieejams gan precizitātes aizsargam, gan savienojuma aizsargam, līdz
-100 m. Šajā rādiusā aizsargi klusē, un tas ir pareizi: Lymow pašu piestāšana stacijā un
-izbraukšana izmanto kameru, nevis satelītu pozīciju.
+**Mana stacija ir garāžā, un pļāvējs neizbrauc. Ko iestatīt?**
+Palieliniet **Izlaist pie stacijas** — pieejams gan precizitātes aizsardzībai, gan savienojuma aizsardzībai, līdz
+15 m. Šajā rādiusā aizsardzības klusē, un tas ir pareizi: Lymow pašu dokošana un izbraukšana izmanto kameru, nevis
+satelītu fiksāciju.
 
 **Atvēru iestatījumu logu tikai paskatīties, un tagad mani iestatījumi ir mainījušies.**
 Lietojiet **Atcelt**, nevis Gatavs — tā ir katrā iestatījumu logā un atliek visu atpakaļ tieši
@@ -127,9 +127,10 @@ kartes priekšskatījums atjaunotos, kamēr velkat, tāpēc Atcelt vispār past�
 Svaigums ieskaita tikai zonas, kuru nopļaušanu patiešām ziņojusi **pabeigta** pļaušana. Tas nekad
 neminas. Pārtraukta pļaušana neskaitās.
 
-**Kāpēc satelīta foto ir nobīdīts pret manām zonām?**
-Satelīta attēli parasti ir par pāris metriem nost. Lietojiet **🔓 Atbloķēt attēlu / 🔒 Fiksēt attēlu**, lai ievilktu
-*foto* vietā — **jūsu zonas nekad nekustas**, un izlīdzinājums tiek atcerēts. Tas tiek saglabāts Toolkit pagalmam un attēlu avotam, tāpēc katrs pārlūks un katrs tā pagalma pļāvējs rāda vienu un to pašu izlīdzināto foto.
+**Kāpēc satelīta fotoattēls ir nobīdīts attiecībā pret manām zonām?**
+Satelītattēli parasti ir nobīdīti par pāris metriem. Izmantojiet **🔓 Bloķēt / izlīdzināt attēlu**, lai pārvilktu
+*fotoattēlu* vietā — **jūsu zonas nekad nepārvietojas**. Salāgojums ir viens iestatījums katrai vietai, kopīgs
+visiem tur esošajiem pļāvējiem, katrai pārlūkprogrammai un kameru minikartēm.
 
 **Vai varu vienā reizē pļaut zonas no divām dažādām kartēm?**
 Jā — **Izmantot vairākas kartes**. Abām kartēm jābūt vienai un tai pašai stacijai un RTK bāzes stacijai. Oficiālā lietotne
@@ -161,7 +162,7 @@ Ieslēdziet **abus**: **multicast routing** (parasti LAN → IPTV) un **IGMP Sno
 To, ka cēlonis ir šis, var pazīt pēc tā, ka **arī oficiālās Lymow lietotnes Wi-Fi kamera nedarbojas** — tai
 vajadzīgs tas pats. Detaļas un zināms strādājošs piemērs: **[Problēmu novēršana](Troubleshooting-lv)**.
 
-Toolkit vispirms mēģina savu releju („WiFi caur Toolkit”: Toolkit paņem kameras attēlu
+Kopš v2.1.8 Toolkit vispirms mēģina savu releju („WiFi caur Toolkit”: Toolkit paņem kameras attēlu
 jūsu mājas tīklā un nodod to tālāk jums), tāpēc arī rūteris, kas bloķē multiraidi, parasti tik un tā dod
 WiFi attēlu — 4G ir tikai galējais risinājums.
 

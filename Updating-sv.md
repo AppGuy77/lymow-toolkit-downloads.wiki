@@ -8,6 +8,14 @@ Från **v1.44.0** talar Toolkit om när en ny version finns ute, och på Windows
 
 Se **[Versionshistorik](Release-History)** för vad som ändrats i varje version.
 
+## Kommer du från v2-betan
+
+v2.7.0 är det sista bygget på betakanalen, som stängs två veckor efter att den släpptes. En Windows-, Linux- eller
+macOS-installation som tog uppdateringen till v2.7.0 följer de officiella utgåvorna av sig själv från och med då — inget att
+göra. Home Assistant-tillägget och Docker kan inte byta av sig själva: en rad ”Gå över till det officiella arkivet” under
+sidhuvudet står kvar tills installationen körs från det officiella arkivet eller den officiella avbilden. Se [Beta](Beta-sv) för de två stegen.
+Dina data behålls i båda fallen.
+
 ## Uppdateringsmeddelandet
 
 En blinkande **⚠️** visas bredvid **📖** i sidhuvudet när en ny version finns tillgänglig. Klicka på den för att se vad som ändrats, och sedan **Uppdatera nu** (Windows, macOS, Linux).

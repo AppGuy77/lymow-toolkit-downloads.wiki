@@ -50,7 +50,7 @@ Entre bastidores el toolkit agrupa las zonas por mapa y las secuencia: estación
 común a todos los mapas), cambiar el mapa activo, cortar ese grupo y pasar al siguiente.
 
 > **Requisito:** ambos mapas deben usar la **misma estación**. Pueden usar **bases RTK distintas**
-> *(v1.60)*: cada mapa guardado registra la base con la que se creó, y cuando la ejecución cambia a un mapa
+> *(v2.7)*: cada mapa guardado registra la base con la que se creó, y cuando la ejecución cambia a un mapa
 > creado con otra base, el Toolkit vincula el robot a esa base, espera a que el robot lo confirme
 > y después espera al enlace RTK antes de cortar. Si el robot rechaza la vinculación, la ejecución se detiene e
 > indica el motivo. Una propiedad grande con varias bases puede cortarse en una sola ejecución.
@@ -68,7 +68,6 @@ En **[Ajustes](Settings-Tab-es)** → Mapas:
 | **Poner nombre a una copia** | Dale un nombre con sentido — «Primavera, antes de unir» |
 | **Restaurar** | Envía un mapa guardado de vuelta al robot — y vincula la base RTK con la que se creó, si es distinta de la vinculada ahora |
 | **Copiar entre robots** | Pasa un mapa a un segundo robot que comparta la misma base RTK |
-| **Descargar todos los mapas a este PC** | Guarda todo en la carpeta Descargas de tu navegador como un `.zip` (solo navegadores de escritorio) |
 
 También puedes elegir qué **pasillo** usa una copia al restaurarla.
 
@@ -88,10 +87,10 @@ hagas. Tras una restauración, deja que el toolkit vuelva a leer el mapa — ver
 de iniciar un corte.
 
 Cada copia de la lista muestra la **base RTK** con la que se creó y si esa es la base a la que el
-robot está vinculado ahora *(v1.60)*. Restaurar un mapa creado con otra base vincula esa base
-automáticamente, la misma orden que envía la aplicación de Lymow cuando emparejas una base; el Toolkit espera
-a que el robot lo confirme y te indica el resultado. Si el robot la rechaza, se queda en su
-base actual.
+robot está vinculado ahora *(v2.7)*. Restaurar un mapa creado con otra base vincula esa base
+automáticamente, con la misma orden que envía la app de Lymow cuando emparejas una base; el Toolkit espera
+a que el robot lo confirme y te dice el resultado. Si el robot lo rechaza, se queda en su base
+actual.
 
 > ⚠️ **Copiar un mapa a otro robot solo funciona si ambos robots usan la misma base RTK**, porque
 > las coordenadas del mapa son relativas a la posición real de esa base. Copia un mapa a un robot

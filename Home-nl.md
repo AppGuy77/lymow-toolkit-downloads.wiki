@@ -51,6 +51,10 @@ Ook: **[Bijwerken](Updating-nl)** · **[Verwijderen](Uninstalling-nl)**
 
 ---
 
+## Vlootmodus (v2)
+
+Twee of meer maaiers als één geheel: **[Vlootmodus](Fleet-Mode-nl)** — locaties, de vlootkaart, vlootbediening, tabbladen per maaier, de vlootkalender, het cameraraster en uitzendinstellingen.
+
 ## Ermee werken — de vijf tabbladen
 
 Het dashboard heeft vijf tabbladen. Elk heeft hier zijn eigen pagina:
@@ -84,6 +88,7 @@ en behandelt alle 113 fout- en waarschuwingscodes van de maaier. Hij opent op he
 
 ## Als er iets misgaat
 
+- **[Pushmeldingen](Push-Notifications-nl)** — meldingen op het vergrendelscherm zonder app en zonder Home Assistant, via de eigen browser van de telefoon
 - **[Problemen oplossen](Troubleshooting-nl)** — begin hier.
 - **[FAQ](FAQ-nl)** — de vragen die het vaakst voorbijkomen.
 - **[Bugs en beveiligingsproblemen melden](Reporting-Bugs-and-Security-nl)** — hoe je meldt, en wat

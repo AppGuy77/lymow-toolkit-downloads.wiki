@@ -16,6 +16,11 @@ working around the clock.
 > names, with the old ones in brackets. If your Home Assistant is older than 2026.2, look for
 > **Add-ons** and **Add-on Store** wherever you see **Apps** and **App Store** below.
 
+
+> **Coming from the v2 Beta add-on?** The beta repository is closing. Add the official repository below, install
+> **Lymow Toolkit** from it, then stop and uninstall the beta add-on. It is a separate add-on with its own data, so
+> sign in once inside the official one — run only one of the two at a time (both use the host network on port 8787).
+
 ## 1. Add the repository
 
 1. In Home Assistant, go to **Settings → Apps**, then select **Install app**.
@@ -37,7 +42,7 @@ also keeps working when Home Assistant moves things around, which is exactly wha
 Find **Lymow Toolkit** in the store list — refresh the page if it doesn't show up right away —
 and click **Install**.
 
-The app is **downloaded ready-made for your machine** (since v1.56.2 it no longer builds on the
+The app is **downloaded ready-made for your machine** (since v2.1.7 it no longer builds on the
 box), so the first install takes a minute or two on a good connection. Home Assistant removes the
 previous version's image on every update. Supported architectures: `amd64`, `aarch64`, `armv7`.
 
@@ -125,9 +130,8 @@ repository: **⋮ → Repositories** → remove the URL.
 - **Check for updates shows nothing, and Home Assistant's own Storage or Logs pages will not open**
   → the Home Assistant disk is probably full: Home Assistant refuses add-on updates under 2 GB free.
   Open the Toolkit and look at **Advanced Data → Toolkit computer**, which shows the free space on
-  that disk. Versions before v1.56.2 left one image behind per update; reclaim them once: install the
-  **Advanced SSH & Web Terminal** add-on, switch its Protection mode off, open it and run
-  `docker image prune -a -f` (or, on a monitor plugged into the box, `login` first), then restart Home Assistant.
+  that disk. Versions before v2.1.7 left one image behind per update; reclaim them once from the
+  Home Assistant console (`login`, then `docker image prune -a -f`), then restart Home Assistant.
 - **Web UI won't open** → make sure the app is **Started**, then check its **Log** tab.
 
 More in **[Troubleshooting](Troubleshooting)**.

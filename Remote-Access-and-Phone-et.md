@@ -93,6 +93,27 @@ juhtpaneeli parool, kuid see parool on nüüd ainus asi interneti ja teradega ma
 Ei ole jagatud kontot ega kolmanda osapoole teenust, mis sinu Lymow sisselogimisandmeid hoiaks —
 link lihtsalt tunneldab *sinu* Toolkitini —, kuid oht on päris, seega tee parool arvestatavaks.
 
+### Mida sinu tulemüür näeb
+
+Juurdepääs eemalt on **üks väljuv SSH-ühendus** Toolkitit käitavast arvutist aadressile
+**`relay.lymowtk.cc`, port 2222** — pöördtunnel, mis püsib lahti, kuni lüliti on sees. Sinu poolel ei kuula miski
+sissetulevaid ühendusi ja sinu ruuteris ei avata ühtegi porti. Turvatooted nagu Firewalla võivad seda näidata
+püsiva SSH-kliendiühendusena; see ongi Toolkit. Nimi, mille tulemüür selle kõrvale trükib, on releeserveri enda
+aadress.
+
+Toolkit **kontrollib relee identiteeti** igal ühendumisel. Ta kinnitab relee SSH-hostivõtme — mille avaldab
+Toolkiti vahendaja ja mis on kaasas ka Toolkiti enda sees — ja keeldub ühendumast, kui võti kunagi erineb, nii et
+miski ei saa sinu Toolkiti ja relee vahele astuda. Relee sõrmejälg, kui soovid seda ise kontrollida:
+
+```
+SHA256:PSTo1ssm3beH/0Q4asoFhqU9pafA2Na16D3YlzUsDTg  (ED25519)
+ssh-keyscan -p 2222 -t ed25519 relay.lymowtk.cc | ssh-keygen -lf -
+```
+
+Mittevastavus kuvatakse lüliti Juurdepääs eemalt kõrval kujul ❌ **Relee identiteet ei klapi — ühendusest
+keeldutakse**. Toolkit kontrollib avaldatud võtit iga minuti järel uuesti ja ühendub ise uuesti, kui need jälle
+klapivad.
+
 ### Väljalülitamine
 
 Lülita eemallink välja jaotises **[Seaded](Settings-Tab-et)**. Linuxis ja macOS-is saad abiprogrammi

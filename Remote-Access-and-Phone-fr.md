@@ -93,6 +93,27 @@ internet et une machine équipée de lames.
 Il n'y a ni compte partagé ni service tiers qui détient vos identifiants Lymow — le
 lien ne fait que tunneler vers *votre* Toolkit — mais l'exposition est réelle, alors soignez le mot de passe.
 
+### Ce que verra votre pare-feu
+
+L'accès à distance, c'est **une seule connexion SSH sortante** depuis l'ordinateur qui fait tourner le toolkit vers
+**`relay.lymowtk.cc`, port 2222** — un tunnel inverse qui reste ouvert tant que l'interrupteur est activé. Rien
+n'écoute les connexions entrantes de votre côté, et aucun port n'est ouvert sur votre routeur. Des produits de sécurité
+comme Firewalla peuvent la lister comme une connexion client SSH persistante ; c'est le toolkit.
+Le nom qu'un pare-feu affiche à côté est l'adresse du serveur relais lui-même.
+
+Le toolkit **vérifie l'identité du relais** à chaque connexion. Il épingle la clé d'hôte SSH du relais —
+publiée par le courtier du toolkit et aussi livrée à l'intérieur du toolkit — et refuse de se connecter si la
+clé diffère un jour, si bien que rien ne peut s'interposer entre votre toolkit et le relais. L'empreinte du relais,
+si vous voulez la vérifier vous-même :
+
+```
+SHA256:PSTo1ssm3beH/0Q4asoFhqU9pafA2Na16D3YlzUsDTg  (ED25519)
+ssh-keyscan -p 2222 -t ed25519 relay.lymowtk.cc | ssh-keygen -lf -
+```
+
+Une différence s'affiche en ❌ **Identité du relais incorrecte — connexion refusée** à côté de l'interrupteur Accès à distance.
+Le toolkit revérifie la clé publiée chaque minute et se reconnecte de lui-même dès qu'elles concordent de nouveau.
+
 ### Le désactiver
 
 Désactivez le lien à distance dans **[Réglages](Settings-Tab-fr)**. Sur Linux et macOS, vous pouvez aussi ne pas

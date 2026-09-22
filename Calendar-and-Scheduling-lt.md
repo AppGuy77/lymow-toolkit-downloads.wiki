@@ -86,8 +86,8 @@ nustatymus — arba gali tiesiog naudoti jūsų išsaugotus nustatymus. Žr.
 
 ### Malonios smulkmenos
 
-- **Pasukti pjovimo kampą kiekvieną kartą** bet kokia verte nuo 1 iki 179°, kad kaskart nepaliktų
-  tiksliai tų pačių juostų — geriau vejai ir mažiau pastebimas dėvėjimasis.
+- **Pasukti pjovimo kampą kiekvieną kartą** jūsų pasirinktu dydžiu (1–179°, anksčiau buvo fiksuotas 30°), kad jis
+  kaskart neklotų lygiai tų pačių juostų — geriau vejai ir mažiau pastebimas dėvėjimasis.
 - **Suplanuoti per kelis žemėlapius** vienoje užduotyje.
 - **Praleisti** vieną pasikartojimą arba **Ištrinti** visą seriją.
 - Vykstantį suplanuotą pjovimą galima **saugiai sustabdyti** — jis pirma grįžta į stotelę, kai tai yra teisingas

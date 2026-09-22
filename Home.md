@@ -51,6 +51,11 @@ Also: **[Updating](Updating)** · **[Uninstalling](Uninstalling)**
 
 ---
 
+## Fleet Mode (v2)
+
+Running two or more mowers as one: **[Fleet Mode](Fleet-Mode)** — locations, the fleet map, fleet controls,
+per-mower tabs, the fleet Calendar, the camera grid and broadcast settings.
+
 ## Using it — the five tabs
 
 The dashboard has five tabs. Each has its own page here:
@@ -84,6 +89,7 @@ all 113 mower error and warning codes. It opens on whichever tab you're already 
 
 ## When something's wrong
 
+- **[Push Notifications](Push-Notifications)** — lock-screen notifications with no app and no Home Assistant, through the phone's own browser
 - **[Troubleshooting](Troubleshooting)** — start here.
 - **[FAQ](FAQ)** — the questions that come up most.
 - **[Reporting Bugs and Security Issues](Reporting-Bugs-and-Security)** — how to report, and
