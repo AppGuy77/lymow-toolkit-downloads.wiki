@@ -94,7 +94,12 @@ Prisijunkite iš **bet kurio regiono** — JAV, Europos, Sidnėjaus, Honkongo �
 regionui ar paskyrai pakeisti. Jei jūsų vejapjovė nepasirodo sąraše,
 priežastis beveik visada yra regionas. Žr. **[Pirmasis paleidimas ir prisijungimas](First-Run-and-Sign-In-lt)**.
 
-## 🌙 Važiuoti naktį su šviesomis 🧰
+## 💡 Šviesos 🧰
+
+Skiltis **Šviesos** (iki v2.7.2 vadinta *Naktinės šviesos*) valdo dvi atskiras vejapjovės
+šviesas: **žibintą**, su kuriuo ji važiuoja naktį, ir raudonus / žalius **indikatorinius LED** ant jos korpuso.
+
+### 🌙 Važiuoti naktį
 
 Tai pačios vejapjovės žibintų režimas **Headlight Mode** (tas pats nustatymas kaip Lymow programėlėje), nustatomas iš čia.
 Toolkit įrašo langą **į vejapjovę**, patikrina, ar vejapjovė jį priėmė, ir toliau vejapjovė
@@ -119,7 +124,19 @@ Vejapjovė savo langą laiko pagal UTC laiką; Toolkit įrašymo dieną perskai�
 nurodo, kai įrašymas nebuvo patvirtintas. Išjungus tvarkaraštį išvalomas tik Toolkit
 įrašytas langas; Lymow programėlėje jūsų nustatytas langas paliekamas.
 
-**Rankinis** šviesos mygtuko paspaudimas perjungia ją iš karto — kameroje arba **[Apžvalgoje](Overview-Tab-lt)**.
+Pažymėkite **Įtraukti indikatorinius LED**, kad korpuso LED (žemiau) įsijungtų tomis pačiomis
+naktinės šviesos valandomis, kol vejapjovė dirba — tai atlieka Toolkit, todėl jis turi būti paleistas.
+
+**Rankinis** žibinto bakstelėjimas perjungia jį iš karto — kameroje arba **[Apžvalgoje](Overview-Tab-lt)**.
+
+### 💡 Indikatoriniai LED *(v2.7.3)*
+
+Vejapjovės raudoni ir žali **korpuso būsenos LED** — tai, ką Lymow programėlė vadina **Vehicle LED**.
+Jungiklis juos **įjungia ar išjungia** ir visada rodo būseną, kurią praneša pati vejapjovė, todėl
+pakeitimas čia matomas ir oficialioje programėlėje. Išjungta palieka juos tamsius; įjungta juos uždega.
+Naudokite **Įtraukti indikatorinius LED** skiltyje *Važiuoti naktį* (aukščiau), jei norite, kad jie degtų
+tik jūsų naktinės šviesos valandomis. **Fleet Mode** režimu pasirinkite vejapjovę iš skilties parinkiklio —
+kiekvienos vejapjovės LED yra jos pačios.
 
 ## 🕐 Laiko juosta 🧰
 

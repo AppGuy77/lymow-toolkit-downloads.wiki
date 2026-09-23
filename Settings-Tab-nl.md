@@ -94,7 +94,12 @@ Log in vanuit **elke regio** — VS, Europa, Sydney, Hongkong — en er zit een 
 in de kop om van regio of account te wisselen. Als je maaier niet in de lijst verschijnt, is de
 regio bijna altijd de oorzaak. Zie **[Eerste keer starten en inloggen](First-Run-and-Sign-In-nl)**.
 
-## 🌙 's Nachts rijden met verlichting 🧰
+## 💡 Verlichting 🧰
+
+De sectie **Verlichting** (vóór v2.7.2 *Nachtlampjes* genoemd) bestuurt twee aparte lampen op de
+maaier: de **koplamp** waarmee hij 's nachts rijdt, en de rode/groene **indicator-LED's** op zijn behuizing.
+
+### 🌙 's Nachts rijden
 
 Dit is de eigen **Headlight Mode** (koplampmodus) van de maaier (dezelfde instelling als in de Lymow-app), vanaf hier ingesteld.
 De Toolkit schrijft het venster **naar de maaier**, controleert of de maaier het heeft overgenomen, en de maaier voert het
@@ -119,7 +124,18 @@ De maaier houdt zijn venster bij op de UTC-klok; de Toolkit rekent het om vanuit
 meldt wanneer een schrijfactie niet is bevestigd. Het schema uitzetten wist alleen een venster dat de Toolkit
 heeft geschreven; een venster dat je in de Lymow-app hebt ingesteld blijft ongemoeid.
 
-Een **handmatige** tik op de lamp schakelt hem meteen, op de camera of het **[Overzicht](Overview-Tab-nl)**.
+Vink **Indicator-LED's meenemen** aan om de LED's op de behuizing (hieronder) tijdens dezelfde
+nachtlampuren aan te laten gaan terwijl de maaier aan het werk is — de Toolkit doet dat, dus deze moet draaien.
+
+Een **handmatige** tik op de koplamp schakelt hem meteen, op de camera of het **[Overzicht](Overview-Tab-nl)**.
+
+### 💡 Indicator-LED's *(v2.7.3)*
+
+De rode en groene **status-LED's op de behuizing** van de maaier — wat de Lymow-app **Vehicle LED** noemt. De
+schakelaar zet ze **aan of uit** en toont altijd de toestand die de maaier zelf meldt, dus een wijziging hier is
+ook in de officiële app te zien. Uit houdt ze donker; aan laat ze branden. Gebruik **Indicator-LED's meenemen**
+onder *'s Nachts rijden* (hierboven) als u ze alleen tijdens uw nachtlampuren wilt laten branden. In de
+**Vlootmodus** kiest u de maaier via de keuzelijst van de sectie — elke maaier heeft zijn eigen LED's.
 
 ## 🕐 Tijdzone 🧰
 

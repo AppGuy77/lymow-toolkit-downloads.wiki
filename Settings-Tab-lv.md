@@ -94,7 +94,12 @@ Pierakstieties no **jebkura reģiona** — ASV, Eiropas, Sidnejas, Honkongas —
 lai mainītu reģionu vai kontu. Ja jūsu pļāvējs neparādās sarakstā, gandrīz vienmēr pie tā ir vainīgs
 reģions. Sk. **[Pirmā palaišana un pierakstīšanās](First-Run-and-Sign-In-lv)**.
 
-## 🌙 Naktī braukt ar gaismām 🧰
+## 💡 Gaismas 🧰
+
+Sadaļa **Gaismas** (līdz v2.7.2 saukta par *Nakts gaismas*) vada divas atsevišķas pļāvēja
+gaismas: **lukturi**, ar ko tas brauc naktī, un sarkanos/zaļos **indikatoru LED** uz tā korpusa.
+
+### 🌙 Naktī braukt ar gaismām
 
 Tas ir pļāvēja paša lukturu režīms **“Headlight Mode”** (tas pats iestatījums, kas Lymow lietotnē), iestatāms no šejienes.
 Toolkit ieraksta laika logu **pļāvējā**, pārbauda, ka pļāvējs to pieņēmis, un pēc tam pļāvējs
@@ -119,7 +124,18 @@ Pļāvējs savu laika logu glabā pēc UTC pulksteņa; Toolkit to pārrēķina n
 pasaka, ja ierakstīšana nav apstiprināta. Grafika izslēgšana dzēš tikai to laika logu, ko ierakstīja
 Toolkit; Lymow lietotnē iestatīts logs paliek neskarts.
 
-**Manuāls** gaismas pieskāriens to pārslēdz uzreiz — uz kameras vai **[Pārskatā](Overview-Tab-lv)**.
+Atzīmējiet **Iekļaut indikatoru LED**, lai korpusa LED (zemāk) ieslēgtos šajās pašās nakts gaismas
+stundās, kamēr pļāvējs strādā — to dara Toolkit, tāpēc tam ir jādarbojas.
+
+**Manuāls** luktura pieskāriens to pārslēdz uzreiz — uz kameras vai **[Pārskatā](Overview-Tab-lv)**.
+
+### 💡 Indikatoru LED *(v2.7.3)*
+
+Pļāvēja sarkanie un zaļie **korpusa statusa LED** — tas, ko Lymow lietotne sauc par **Vehicle LED**.
+Slēdzis tos **ieslēdz vai izslēdz** un vienmēr rāda stāvokli, ko ziņo pats pļāvējs, tāpēc izmaiņas
+šeit parādās arī oficiālajā lietotnē. Izslēgts tos tur tumšus; ieslēgts tos iededz. Izmantojiet **Iekļaut
+indikatoru LED** sadaļā *Naktī braukt ar gaismām* (augstāk), ja vēlaties tos ieslēgt tikai savās nakts
+gaismas stundās. **Flotes režīmā** izvēlieties pļāvēju no sadaļas atlasītāja — katra pļāvēja LED ir savas.
 
 ## 🕐 Laika josla 🧰
 

@@ -109,7 +109,12 @@ Sign in from **any region** — US, Europe, Sydney, Hong Kong — and there's a 
 in the header to switch region or account. If your mower doesn't appear in the list, the
 region is almost always why. See **[First Run and Sign-In](First-Run-and-Sign-In)**.
 
-## 🌙 Drive at night with lights 🧰
+## 💡 Lights 🧰
+
+The **Lights** section (called *Night lights* before v2.7.2) controls two separate lights on the
+mower: the **headlight** it drives with at night, and the red/green **indicator LEDs** on its body.
+
+### 🌙 Drive at night
 
 This is the mower's own **Headlight Mode** (the same setting as in the Lymow app), set from here.
 The Toolkit writes the window **to the mower**, checks that the mower took it, and the mower then
@@ -134,7 +139,18 @@ The mower keeps its window on the UTC clock; the Toolkit converts from your Tool
 says when a write was not confirmed. Turning the schedule off clears only a window the Toolkit
 wrote; a window you set in the Lymow app is left alone.
 
-A **manual** tap of the light switches it now, on the camera or the **[Overview](Overview-Tab)**.
+Tick **Include indicator LEDs** to have the body LEDs (below) come on during these same night-light
+hours while the mower is working — the Toolkit does that, so it has to be running.
+
+A **manual** tap of the headlight switches it now, on the camera or the **[Overview](Overview-Tab)**.
+
+### 💡 Indicator LEDs *(v2.7.3)*
+
+The mower's red and green **body status LEDs** — what the Lymow app calls **Vehicle LED**. The
+toggle turns them **on or off**, and always shows the state the mower itself reports, so a change
+here shows in the official app too. Off keeps them dark; on lights them. Use **Include indicator
+LEDs** under *Drive at night* (above) if you want them on only during your night-light hours. In
+**Fleet Mode**, pick the mower from the section's selector — each mower's LEDs are its own.
 
 ## 🕐 Time zone 🧰
 

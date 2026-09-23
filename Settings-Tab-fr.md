@@ -96,7 +96,12 @@ Connectez-vous depuis **n'importe quelle région** — États-Unis, Europe, Sydn
 dans l'en-tête permet de changer de région ou de compte. Si votre tondeuse n'apparaît pas dans la liste, la
 région en est presque toujours la cause. Voir **[Premier démarrage et connexion](First-Run-and-Sign-In-fr)**.
 
-## 🌙 Rouler de nuit avec les feux 🧰
+## 💡 Feux 🧰
+
+La section **Feux** (appelée *Feux de nuit* avant la v2.7.2) contrôle deux feux distincts sur la
+tondeuse : les **phares** avec lesquels elle roule la nuit, et les **LED indicatrices** rouge et verte de son châssis.
+
+### 🌙 Rouler de nuit
 
 C'est le **Mode phares** propre à la tondeuse (le même réglage que dans l'application Lymow), réglé d'ici.
 Le Toolkit écrit la plage **sur la tondeuse**, vérifie que la tondeuse l'a prise en compte, et la tondeuse
@@ -121,7 +126,18 @@ La tondeuse garde sa plage en heure UTC ; le Toolkit la convertit depuis le **fu
 indique quand une écriture n'a pas été confirmée. Désactiver la programmation n'efface qu'une plage écrite par le
 Toolkit ; une plage que vous avez réglée dans l'application Lymow n'est pas touchée.
 
-Un appui **manuel** sur l'éclairage l'allume ou l'éteint immédiatement, sur la caméra ou dans l'**[Aperçu](Overview-Tab-fr)**.
+Cochez **Inclure les LED indicatrices** pour que les LED du châssis (ci-dessous) s'allument pendant ces mêmes
+heures d'éclairage de nuit tant que la tondeuse travaille — c'est le Toolkit qui s'en charge, il doit donc être en cours d'exécution.
+
+Un appui **manuel** sur les phares les bascule aussitôt, sur la caméra ou dans l'**[Aperçu](Overview-Tab-fr)**.
+
+### 💡 LED indicatrices *(v2.7.3)*
+
+Les **LED d'état du châssis** rouge et verte de la tondeuse — ce que l'application Lymow appelle **Vehicle LED**. L'interrupteur
+les **allume ou les éteint**, et affiche toujours l'état que la tondeuse elle-même signale, de sorte qu'une modification
+faite ici apparaît aussi dans l'application officielle. Désactivé, elles restent éteintes ; activé, elles s'allument. Utilisez **Inclure les LED
+indicatrices** sous *Rouler de nuit* (ci-dessus) si vous voulez qu'elles ne s'allument que pendant vos heures d'éclairage de nuit. En
+**mode flotte**, choisissez la tondeuse dans le sélecteur de la section — les LED de chaque tondeuse lui sont propres.
 
 ## 🕐 Fuseau horaire 🧰
 

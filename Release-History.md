@@ -1,5 +1,18 @@
 # Release History
 
+## v2.7.3 — 2026-09-22
+
+**Restoring a map with more than one RTK base now works right.** When you restore a saved map — or a
+multi-map run switches to one — the Toolkit binds that map's **RTK base first**, then loads the map,
+so it lands in the right place instead of offset (or corrupted, which an earlier build could do). It
+is automatic: in **Settings → Multiple RTK** you only say which base a map belongs to, and a map you
+leave unset is restored on whatever base the mower is on now. **Indicator LEDs.** Settings →
+**Lights** (renamed from *Night lights*) can turn the mower's red and green body LEDs — the official
+app's **Vehicle LED** — on or off, and switch them on during your night-light hours while it mows;
+the toggle shows what the mower itself reports. See **[Settings Tab](Settings-Tab)** and
+**[RTK and Link Heat Maps](RTK-and-Link-Heat-Maps)**.
+
+
 ## v2.7.1 — 2026-09-22
 
 **Multiple RTK.** For a yard with more than one RTK base station: a new **Settings → Multiple RTK**

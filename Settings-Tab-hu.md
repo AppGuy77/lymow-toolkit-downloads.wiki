@@ -95,7 +95,12 @@ Jelentkezzen be **bármely régióból** – USA, Európa, Sydney, Hongkong –,
 gomb a régió vagy a fiók váltásához. Ha a fűnyírója nem jelenik meg a listában, szinte mindig a régió az ok.
 Lásd: **[Első futtatás és bejelentkezés](First-Run-and-Sign-In-hu)**.
 
-## 🌙 Vezetés éjszaka lámpákkal 🧰
+## 💡 Fények 🧰
+
+A **Fények** szakasz (a v2.7.2 előtt *Éjszakai fény* néven) a fűnyíró két különálló lámpáját
+vezérli: a **fényszórót**, amellyel éjszaka halad, és a testén lévő piros/zöld **jelző-LED-eket**.
+
+### 🌙 Vezetés éjszaka
 
 Ez a fűnyíró saját **Fényszóró mód** beállítása (ugyanaz, mint a Lymow-alkalmazásban), innen beállítva.
 A Toolkit kiírja az időszakot **a fűnyíróra**, ellenőrzi, hogy a fűnyíró átvette, és a fűnyíró ezután
@@ -120,7 +125,19 @@ A fűnyíró az időszakot UTC szerint tárolja; a Toolkit a kiírás napján az
 jelzi, ha egy kiírás nem lett megerősítve. Az ütemezés kikapcsolása csak a Toolkit által kiírt időszakot
 törli; a Lymow-alkalmazásban beállított időszak érintetlen marad.
 
-A lámpa **kézi** megkoppintása azonnal kapcsolja, a kamerán vagy az **[Áttekintés](Overview-Tab-hu)** lapon.
+Jelölje be a **Jelző-LED-ek bevonása** lehetőséget, hogy a (lenti) testen lévő LED-ek ugyanezekben
+az éjszakaifény-órákban bekapcsoljanak, amíg a fűnyíró dolgozik – ezt a Toolkit végzi, ezért futnia kell.
+
+A fényszóró **kézi** megkoppintása azonnal kapcsolja, a kamerán vagy az **[Áttekintés](Overview-Tab-hu)** lapon.
+
+### 💡 Jelző-LED-ek *(v2.7.3)*
+
+A fűnyíró testén lévő piros és zöld **állapotjelző LED-jei** – amit a Lymow-alkalmazás **Vehicle LED**
+néven említ. A kapcsoló **be- vagy kikapcsolja** őket, és mindig azt az állapotot mutatja, amelyet
+maga a fűnyíró jelent, így az itteni módosítás a hivatalos alkalmazásban is megjelenik. A Ki sötéten
+tartja őket; a Be felgyújtja. Használja a *Vezetés éjszaka* alatti **Jelző-LED-ek bevonása**
+lehetőséget (fent), ha csak az éjszakaifény-órák alatt szeretné bekapcsolni őket. **Fleet Mode**-ban
+válassza ki a fűnyírót a szakasz választójából – minden fűnyíró LED-jei a sajátjai.
 
 ## 🕐 Időzóna 🧰
 

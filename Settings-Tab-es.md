@@ -94,7 +94,11 @@ Inicia sesión desde **cualquier región** — EE. UU., Europa, Sídney, Hong Ko
 en la cabecera para cambiar de región o de cuenta. Si tu robot no aparece en la lista, la
 región es casi siempre el motivo. Consulta **[Primer arranque e inicio de sesión](First-Run-and-Sign-In-es)**.
 
-## 🌙 Conducir de noche con luces 🧰
+## 💡 Luces 🧰
+
+La sección **Luces** (llamada *Luces nocturnas* antes de la v2.7.2) controla dos luces distintas del robot: el **faro** con el que conduce de noche y los **LED indicadores** rojo/verde de su cuerpo.
+
+### 🌙 Conducir de noche
 
 Es el propio **Modo de faros** del robot (el mismo ajuste que en la app de Lymow), configurado desde aquí.
 El Toolkit escribe la franja **en el robot**, comprueba que el robot la ha aceptado, y el robot la
@@ -119,7 +123,13 @@ El robot guarda su franja en hora UTC; el Toolkit la convierte desde la **zona h
 indica cuándo una escritura no se confirmó. Desactivar la programación borra solo una franja que escribió el Toolkit;
 una franja que configuraste en la aplicación de Lymow se deja como está.
 
-Un toque **manual** de la luz la cambia ahora mismo, en la cámara o en el **[Resumen](Overview-Tab-es)**.
+Marque **Incluir LED indicadores** para que los LED del cuerpo (más abajo) se enciendan durante estas mismas horas de luz nocturna mientras el robot está trabajando — lo hace el Toolkit, así que debe estar en marcha.
+
+Un toque **manual** del faro lo cambia ahora mismo, en la cámara o en el **[Resumen](Overview-Tab-es)**.
+
+### 💡 LED indicadores *(v2.7.3)*
+
+Los **LED de estado del cuerpo** rojos y verdes del robot — lo que la aplicación de Lymow llama **Vehicle LED**. El interruptor los **enciende o apaga**, y siempre muestra el estado que el propio robot informa, así que un cambio aquí también se ve en la aplicación oficial. Apagado los mantiene oscuros; encendido los ilumina. Use **Incluir LED indicadores** en *Conducir de noche* (arriba) si quiere que se enciendan solo durante sus horas de luz nocturna. En **Modo flota**, elija el robot en el selector de la sección — los LED de cada robot son los suyos propios.
 
 ## 🕐 Zona horaria 🧰
 

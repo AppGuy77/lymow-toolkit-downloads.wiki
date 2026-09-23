@@ -95,7 +95,12 @@ Přihlaste se z **kterékoli oblasti** — USA, Evropa, Sydney, Hongkong — a v
 **Odhlásit se** pro přepnutí oblasti nebo účtu. Pokud se vaše sekačka v seznamu neobjeví, téměř vždy
 je na vině oblast. Viz **[První spuštění a přihlášení](First-Run-and-Sign-In-cs)**.
 
-## 🌙 Jízda v noci se světly 🧰
+## 💡 Světla 🧰
+
+Sekce **Světla** (do verze v2.7.2 nazvaná *Noční světla*) ovládá dvě samostatná světla na
+sekačce: **světlomet**, se kterým jezdí v noci, a červené/zelené **indikační LED** na jejím těle.
+
+### 🌙 Jízda v noci
 
 Je to vlastní **Headlight Mode** (režim světlometů) sekačky — stejné nastavení jako v aplikaci Lymow — nastavovaný odsud.
 Toolkit zapíše okno **do sekačky**, ověří, že ho sekačka převzala, a sekačka ho pak dodržuje
@@ -120,7 +125,18 @@ Sekačka si okno drží v čase UTC; Toolkit ho v den zápisu převádí z vaše
 uvede, když zápis nebyl potvrzen. Vypnutí plánu vymaže jen okno, které zapsal Toolkit;
 okno nastavené v aplikaci Lymow zůstane beze změny.
 
-**Ruční** klepnutí na světlo ho přepne hned, na kameře nebo v **[Přehledu](Overview-Tab-cs)**.
+Zaškrtnutím **Zahrnout indikační LED** se během těchto stejných hodin nočního světla rozsvítí i LED na
+těle (níže), dokud sekačka pracuje — zajišťuje to Toolkit, takže musí běžet.
+
+**Ruční** klepnutí na světlomet ho přepne hned, na kameře nebo v **[Přehledu](Overview-Tab-cs)**.
+
+### 💡 Indikační LED *(v2.7.3)*
+
+Červené a zelené **stavové LED na těle** sekačky — to, co aplikace Lymow nazývá **Vehicle LED**.
+Přepínač je **zapíná nebo vypíná** a vždy ukazuje stav, který nahlásí sama sekačka, takže se změna
+zde projeví i v oficiální aplikaci. Vypnuto je nechá zhasnuté; zapnuto je rozsvítí. Chcete-li je
+rozsvítit jen během hodin nočního světla, použijte **Zahrnout indikační LED** v části *Jízda v noci*
+(výše). V **režimu flotily** vyberte sekačku ve výběru dané sekce — LED každé sekačky jsou její vlastní.
 
 ## 🕐 Časové pásmo 🧰
 

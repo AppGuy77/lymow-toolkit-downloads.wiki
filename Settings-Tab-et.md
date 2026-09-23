@@ -77,7 +77,12 @@ Liugurite kohal olev reaalajas rida näitab niiduki praegust WiFi- ja 4G-signaal
 
 Logi sisse **mis tahes piirkonnast** — USA, Euroopa, Sydney, Hongkong — ja päises on **Logi välja** nupp piirkonna või konto vahetamiseks. Kui su niidukit loendis pole, on peaaegu alati põhjuseks piirkond. Vaata **[Esimene käivitus ja sisselogimine](First-Run-and-Sign-In-et)**.
 
-## 🌙 Öösel sõida tuledega 🧰
+## 💡 Tuled 🧰
+
+Jaotis **Tuled** (enne v2.7.2-t nimega *Öötuled*) juhib niidukil kaht eraldi tuld:
+**esituld**, millega ta öösel sõidab, ja punaseid ja rohelisi **märgutule LED-e** tema kerel.
+
+### 🌙 Öösel sõida tuledega
 
 See on niiduki enda **Esitulede režiim** (sama seade mis Lymow rakenduses), määratud siit.
 Toolkit kirjutab akna **niidukisse**, kontrollib, et niiduk selle vastu võttis, ja niiduk käitab
@@ -102,7 +107,19 @@ Niiduk hoiab oma akent UTC-ajas; Toolkit teisendab selle sinu Toolkiti **ajavö�
 ütleb, kui kirjutamist ei kinnitatud. Ajakava väljalülitamine kustutab ainult akna, mille Toolkit
 kirjutas; Lymow rakenduses määratud aken jäetakse puutumata.
 
-Tule **käsitsi** puudutus lülitab selle kohe, kaameral või **[Ülevaate](Overview-Tab-et)** lehel.
+Märkige **Kaasa märgutule LED-id**, et kere LED-id (allpool) süttiksid neilsamadel öövalgusti
+tundidel, kui niiduk töötab — seda teeb Toolkit, seega peab see töötama.
+
+Esitule **käsitsi** puudutus lülitab selle kohe, kaameral või **[Ülevaate](Overview-Tab-et)** lehel.
+
+### 💡 Märgutule LED-id *(v2.7.3)*
+
+Niiduki punased ja rohelised **kere oleku-LED-id** — see, mida Lymow rakendus nimetab
+**Vehicle LED**-iks. Lüliti lülitab need **sisse või välja** ja näitab alati olekut, mille niiduk
+ise teatab, nii et siinne muudatus kajastub ka ametlikus rakenduses. Väljas hoiab need pimedas;
+sees süütab need. Kasutage jaotise *Öösel sõida tuledega* (ülal) all valikut **Kaasa märgutule
+LED-id**, kui soovite, et need põleksid ainult teie öövalgusti tundidel. **Fleet Mode** korral
+valige niiduk jaotise valijast — iga niiduki LED-id on tema enda omad.
 
 ## 🕐 Ajavöönd 🧰
 

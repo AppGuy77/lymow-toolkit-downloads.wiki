@@ -97,7 +97,12 @@ Logga in från **vilken region som helst** — USA, Europa, Sydney, Hongkong —
 i sidhuvudet för att byta region eller konto. Om din klippare inte dyker upp i listan är
 regionen nästan alltid orsaken. Se **[Första start och inloggning](First-Run-and-Sign-In-sv)**.
 
-## 🌙 Kör på natten med belysning 🧰
+## 💡 Belysning 🧰
+
+Sektionen **Belysning** (kallades *Nattbelysning* före v2.7.2) styr två separata ljus på
+klipparen: **strålkastaren** den kör med på natten, och de röda/gröna **indikator-LED:erna** på höljet.
+
+### 🌙 Kör på natten
 
 Det här är klipparens eget **Strålkastarläge** (samma inställning som i Lymow-appen), inställt härifrån.
 Toolkit skriver fönstret **till klipparen**, kontrollerar att klipparen tog emot det, och klipparen
@@ -122,7 +127,19 @@ Klipparen håller sitt fönster på UTC-klockan; Toolkit räknar om från din **
 säger till när en skrivning inte bekräftades. Att stänga av schemat rensar bara ett fönster som Toolkit
 skrev; ett fönster som du har ställt in i Lymow-appen lämnas orört.
 
-Ett **manuellt** tryck på belysningen tänder eller släcker den direkt, på kameran eller på fliken **[Översikt](Overview-Tab-sv)**.
+Bocka i **Inkludera indikator-LED:er** för att LED:erna på höljet (nedan) ska tändas under samma
+nattbelysningstimmar medan klipparen arbetar — Toolkit gör det, så det måste vara igång.
+
+Ett **manuellt** tryck på strålkastaren tänder eller släcker den direkt, på kameran eller på **[Översikt](Overview-Tab-sv)**.
+
+### 💡 Indikator-LED:er *(v2.7.3)*
+
+Klipparens röda och gröna **status-LED:er på höljet** — det som Lymow-appen kallar **Vehicle LED**.
+Reglaget slår dem **på eller av**, och visar alltid det tillstånd klipparen själv rapporterar, så en
+ändring här syns även i den officiella appen. Av håller dem släckta; på tänder dem. Använd
+**Inkludera indikator-LED:er** under *Kör på natten* (ovan) om du vill ha dem tända bara under dina
+nattbelysningstimmar. I **Flottläge**, välj klipparen från sektionens väljare — varje klippares LED:er
+är dess egna.
 
 ## 🕐 Tidszon 🧰
 

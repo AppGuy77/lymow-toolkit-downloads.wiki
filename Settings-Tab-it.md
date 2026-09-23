@@ -94,7 +94,11 @@ Accedi da **qualsiasi regione** — Stati Uniti, Europa, Sydney, Hong Kong — e
 per cambiare regione o account. Se il tuo robot non compare nell'elenco, quasi sempre
 il motivo è la regione. Vedi **[Primo avvio e accesso](First-Run-and-Sign-In-it)**.
 
-## 🌙 Di notte guida con le luci 🧰
+## 💡 Luci 🧰
+
+La sezione **Luci** (chiamata *Luci notturne* prima della v2.7.2) controlla due luci distinte del robot: i **fari** con cui guida di notte e i **LED indicatori** rossi/verdi sulla scocca.
+
+### 🌙 Guida di notte
 
 Questa è la **modalità Fari** propria del robot (la stessa impostazione dell'app Lymow), impostata da qui.
 Il Toolkit scrive la finestra **sul robot**, verifica che il robot l'abbia accettata, e da quel momento il robot
@@ -119,7 +123,13 @@ Il robot conserva la sua finestra sull'orologio UTC; il Toolkit la converte dal 
 dice quando una scrittura non è stata confermata. Spegnere la programmazione cancella solo una finestra scritta dal
 Toolkit; una finestra impostata nell'app Lymow viene lasciata com'è.
 
-Un tocco **manuale** della luce la cambia subito, sulla telecamera o nella **[Panoramica](Overview-Tab-it)**.
+Spunta **Includi i LED indicatori** per far accendere i LED sulla scocca (qui sotto) durante queste stesse ore della luce notturna mentre il robot lavora — se ne occupa il Toolkit, quindi deve essere in esecuzione.
+
+Un tocco **manuale** dei fari li cambia subito, sulla telecamera o nella **[Panoramica](Overview-Tab-it)**.
+
+### 💡 LED indicatori *(v2.7.3)*
+
+I **LED di stato** rossi e verdi sulla scocca del robot — ciò che l'app Lymow chiama **Vehicle LED**. L'interruttore li **accende o spegne** e mostra sempre lo stato che il robot stesso riporta, così una modifica qui si vede anche nell'app ufficiale. Off li tiene spenti; on li accende. Usa **Includi i LED indicatori** sotto *Guida di notte* (qui sopra) se li vuoi accesi solo durante le ore della luce notturna. In **modalità flotta**, scegli il robot dal selettore della sezione — i LED di ogni robot sono i suoi.
 
 ## 🕐 Fuso orario 🧰
 

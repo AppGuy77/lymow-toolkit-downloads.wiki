@@ -94,7 +94,11 @@ Prihláste sa z **ktoréhokoľvek regiónu** — USA, Európa, Sydney, Hongkong 
 na prepnutie regiónu alebo účtu. Ak sa vaša kosačka v zozname neobjaví, takmer vždy je za tým
 región. Pozri **[Prvé spustenie a prihlásenie](First-Run-and-Sign-In-sk)**.
 
-## 🌙 Jazda v noci so svetlami 🧰
+## 💡 Svetlá 🧰
+
+Sekcia **Svetlá** (pred v2.7.2 nazývaná *Nočné svetlá*) ovláda dve samostatné svetlá na kosačke: **svetlomet**, s ktorým jazdí v noci, a červené/zelené **indikačné LED** na jej tele.
+
+### 🌙 Jazda v noci
 
 Toto je vlastný **Režim svetlometov** kosačky (to isté nastavenie ako v aplikácii Lymow), nastavovaný odtiaľto.
 Toolkit zapíše okno **do kosačky**, overí, že ho kosačka prijala, a kosačka ho potom
@@ -119,7 +123,13 @@ Kosačka uchováva svoje okno v čase UTC; Toolkit ho prevedie z vášho **časo
 uvedie, keď zápis nebol potvrdený. Vypnutie plánu vymaže iba okno, ktoré zapísal
 Toolkit; okno nastavené v aplikácii Lymow sa nechá tak.
 
-**Ručné** ťuknutie na svetlo ho prepne hneď, na kamere alebo na karte **[Prehľad](Overview-Tab-sk)**.
+Zaškrtnite **Zahrnúť indikačné LED**, aby sa LED na tele (nižšie) rozsvietili počas tých istých hodín nočného svetla, kým kosačka pracuje — robí to Toolkit, takže musí byť spustený.
+
+**Ručné** ťuknutie na svetlomet ho prepne hneď, na kamere alebo na karte **[Prehľad](Overview-Tab-sk)**.
+
+### 💡 Indikačné LED *(v2.7.3)*
+
+Červené a zelené **stavové LED na tele kosačky** — to, čo aplikácia Lymow nazýva **Vehicle LED**. Prepínač ich **zapne alebo vypne** a vždy zobrazuje stav, ktorý hlási samotná kosačka, takže zmena tu sa prejaví aj v oficiálnej aplikácii. Vypnuté ich necháva zhasnuté; zapnuté ich rozsvieti. Ak chcete, aby svietili iba počas hodín vášho nočného svetla, použite **Zahrnúť indikačné LED** v sekcii *Jazda v noci* (vyššie). V **Režime flotily** vyberte kosačku vo výbere tejto sekcie — LED každej kosačky sú jej vlastné.
 
 ## 🕐 Časové pásmo 🧰
 

@@ -95,7 +95,11 @@ Kirjaudu sisään **miltä tahansa alueelta** — USA, Eurooppa, Sydney, Hongkon
 **Kirjaudu ulos** -painike alueen tai tilin vaihtamiseen. Jos leikkurisi ei näy luettelossa, syy on lähes aina
 alue. Katso **[Ensimmäinen käyttökerta ja kirjautuminen](First-Run-and-Sign-In-fi)**.
 
-## 🌙 Aja pimeällä valot päällä 🧰
+## 💡 Valot 🧰
+
+**Valot**-osio (nimeltään *Yövalot* ennen versiota v2.7.2) hallitsee kahta erillistä leikkurin valoa: **ajovaloa**, jolla se ajaa yöllä, ja sen rungossa olevia punaisia/vihreitä **merkkivalo-LEDejä**.
+
+### 🌙 Aja yöllä
 
 Tämä on leikkurin oma **Ajovalotila** (sama asetus kuin Lymow-sovelluksessa), asetettuna täältä.
 Toolkit kirjoittaa aikaikkunan **leikkurille**, tarkistaa, että leikkuri otti sen vastaan, ja leikkuri
@@ -120,7 +124,13 @@ Leikkuri pitää ikkunansa UTC-ajassa; Toolkit muuntaa sen Toolkitin **aikavyöh
 kertoo, jos kirjoitusta ei vahvistettu. Aikataulun poiskytkeminen tyhjentää vain Toolkitin
 kirjoittaman ikkunan; Lymow-sovelluksessa asettamaasi ikkunaan ei kosketa.
 
-**Manuaalinen** valon napautus kytkee sen heti, kamerassa tai **[Yleiskuvassa](Overview-Tab-fi)**.
+Rastita **Sisällytä merkkivalo-LEDit**, niin rungon LEDit (alla) syttyvät näiden samojen yövalotuntien aikana leikkurin työskennellessä — Toolkit hoitaa tämän, joten sen on oltava käynnissä.
+
+**Manuaalinen** ajovalon napautus kytkee sen heti, kamerassa tai **[Yleiskuvassa](Overview-Tab-fi)**.
+
+### 💡 Merkkivalo-LEDit *(v2.7.3)*
+
+Leikkurin punaiset ja vihreät **rungon tila-LEDit** — se, mitä Lymow-sovellus kutsuu nimellä **Vehicle LED**. Kytkin kytkee ne **päälle tai pois**, ja se näyttää aina tilan, jonka leikkuri itse ilmoittaa, joten täällä tehty muutos näkyy myös virallisessa sovelluksessa. Pois pitää ne pimeinä; päällä sytyttää ne. Käytä **Sisällytä merkkivalo-LEDit** -valintaa kohdassa *Aja yöllä* (yllä), jos haluat ne päälle vain yövalotuntiesi ajaksi. **Laivastotilassa** valitse leikkuri osion valitsimesta — kunkin leikkurin LEDit ovat sen omat.
 
 ## 🕐 Aikavyöhyke 🧰
 

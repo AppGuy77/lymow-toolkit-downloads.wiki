@@ -95,7 +95,12 @@ Melde dich aus **jeder Region** an — USA, Europa, Sydney, Hongkong — und in 
 **Abmelden**, um Region oder Konto zu wechseln. Wenn dein Mäher nicht in der Liste erscheint, liegt es fast immer an
 der Region. Siehe **[Erster Start und Anmeldung](First-Run-and-Sign-In-de)**.
 
-## 🌙 Nachts mit Licht fahren 🧰
+## 💡 Beleuchtung 🧰
+
+Der Abschnitt **Beleuchtung** (vor v2.7.2 *Nachtlichter* genannt) steuert zwei getrennte Lichter am
+Mäher: den **Scheinwerfer**, mit dem er nachts fährt, und die roten/grünen **Anzeige-LEDs** an seinem Gehäuse.
+
+### 🌙 Nachts mit Licht fahren
 
 Das ist der eigene **Scheinwerfermodus** des Mähers (dieselbe Einstellung wie in der Lymow-App), von hier aus gesetzt.
 Das Toolkit schreibt das Fenster **auf den Mäher**, prüft, dass der Mäher es übernommen hat, und der Mäher führt es
@@ -120,7 +125,19 @@ Der Mäher hält sein Fenster in der UTC-Uhr; das Toolkit rechnet am Tag des Sch
 sagt, wenn ein Schreiben nicht bestätigt wurde. Das Ausschalten des Zeitplans löscht nur ein Fenster, das das Toolkit
 geschrieben hat; ein Fenster, das du in der Lymow-App gesetzt hast, bleibt unangetastet.
 
-Ein **manueller** Tipp auf das Licht schaltet es sofort, auf der Kamera oder in der **[Übersicht](Overview-Tab-de)**.
+Hake **Anzeige-LEDs einbeziehen** an, damit die Gehäuse-LEDs (unten) während derselben Nachtlicht-Stunden
+angehen, solange der Mäher arbeitet — das Toolkit erledigt das, es muss also laufen.
+
+Ein **manueller** Tipp auf den Scheinwerfer schaltet ihn sofort, auf der Kamera oder in der **[Übersicht](Overview-Tab-de)**.
+
+### 💡 Anzeige-LEDs *(v2.7.3)*
+
+Die roten und grünen **Status-LEDs am Gehäuse** des Mähers — das, was die Lymow-App **Vehicle LED**
+nennt. Der Schalter schaltet sie **ein oder aus** und zeigt immer den Zustand, den der Mäher selbst
+meldet, sodass eine Änderung hier auch in der offiziellen App erscheint. Aus lässt sie dunkel; ein
+lässt sie leuchten. Nutze **Anzeige-LEDs einbeziehen** unter *Nachts mit Licht fahren* (oben), wenn du
+sie nur während deiner Nachtlicht-Stunden an haben möchtest. Im **Flottenmodus** wählst du den Mäher
+über den Selektor des Abschnitts — die LEDs jedes Mähers gehören ihm allein.
 
 ## 🕐 Zeitzone 🧰
 

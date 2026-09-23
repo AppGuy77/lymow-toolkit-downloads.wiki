@@ -96,7 +96,12 @@ Inicie sessão a partir de **qualquer região** — EUA, Europa, Sydney, Hong Ko
 no cabeçalho para mudar de região ou de conta. Se o seu robô não aparecer na lista, a
 região é quase sempre o motivo. Consulte **[Primeira execução e início de sessão](First-Run-and-Sign-In-pt)**.
 
-## 🌙 Conduzir à noite com luzes 🧰
+## 💡 Luzes 🧰
+
+A secção **Luzes** (chamada *Luzes noturnas* antes da v2.7.2) controla duas luzes distintas no
+robô: o **farol** com que conduz à noite e os **LEDs indicadores** vermelho/verde no seu corpo.
+
+### 🌙 Conduzir à noite
 
 Este é o **Modo dos faróis** do próprio robô (a mesma definição que está na aplicação Lymow), definido a partir daqui.
 O Toolkit escreve a janela horária **no robô**, verifica que o robô a aceitou, e o robô passa a
@@ -122,7 +127,18 @@ O robô guarda o seu período no relógio UTC; o Toolkit converte a partir do **
 indica quando uma escrita não foi confirmada. Desligar o agendamento apaga apenas um período que o Toolkit
 escreveu; um período definido na aplicação Lymow fica intacto.
 
-Um toque **manual** na luz muda-a de imediato, na câmara ou na **[Visão geral](Overview-Tab-pt)**.
+Marque **Incluir os LEDs indicadores** para que os LEDs do corpo (abaixo) se acendam durante estas mesmas horas de luz
+noturna enquanto o robô está a trabalhar — é o Toolkit que faz isto, por isso tem de estar em execução.
+
+Um toque **manual** no farol muda-o de imediato, na câmara ou na **[Visão geral](Overview-Tab-pt)**.
+
+### 💡 LEDs indicadores *(v2.7.3)*
+
+Os **LEDs de estado do corpo** vermelhos e verdes do robô — o que a aplicação Lymow chama **Vehicle LED**. O
+interruptor **liga-os ou desliga-os**, e mostra sempre o estado que o próprio robô reporta, por isso uma alteração
+aqui aparece também na aplicação oficial. Desligado mantém-nos apagados; ligado acende-os. Use **Incluir os LEDs
+indicadores** em *Conduzir à noite* (acima) se quiser que fiquem acesos apenas durante as suas horas de luz noturna. No
+**Modo Frota**, escolha o robô no seletor da secção — os LEDs de cada robô são só dele.
 
 ## 🕐 Fuso horário 🧰
 

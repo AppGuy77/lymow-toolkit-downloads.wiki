@@ -94,7 +94,12 @@ Log ind fra **enhver region** — US, Europa, Sydney, Hongkong — og der er en 
 i toppen til at skifte region eller konto. Hvis din plæneklipper ikke dukker op på listen, er
 regionen næsten altid grunden. Se **[Første start og login](First-Run-and-Sign-In-da)**.
 
-## 🌙 Kør om natten med lys 🧰
+## 💡 Lys 🧰
+
+Sektionen **Lys** (kaldet *Natlys* før v2.7.2) styrer to separate lys på
+plæneklipperen: **lygten**, den kører med om natten, og de røde/grønne **indikator-LED'er** på dens krop.
+
+### 🌙 Kør om natten
 
 Det er plæneklipperens egen **Lygtetilstand** (samme indstilling som i Lymow-appen), sat herfra.
 Toolkittet skriver vinduet **til plæneklipperen**, kontrollerer, at plæneklipperen tog imod det, og plæneklipperen
@@ -119,7 +124,18 @@ Plæneklipperen holder sit vindue i UTC-tid; Toolkittet omregner fra din Toolkit
 siger, når en skrivning ikke blev bekræftet. Slår du tidsplanen fra, ryddes kun et vindue, Toolkittet
 skrev; et vindue, du har sat i Lymow-appen, røres ikke.
 
-Et **manuelt** tryk på lyset tænder eller slukker det nu, på kameraet eller på **[Oversigt](Overview-Tab-da)**.
+Sæt flueben ved **Medtag indikator-LED'er**, så kroppens LED'er (nedenfor) tændes i de samme natlystimer,
+mens plæneklipperen arbejder — det gør Toolkittet, så det skal køre.
+
+Et **manuelt** tryk på lygten tænder eller slukker den nu, på kameraet eller på **[Oversigt](Overview-Tab-da)**.
+
+### 💡 Indikator-LED'er *(v2.7.3)*
+
+Plæneklipperens røde og grønne **status-LED'er på kroppen** — det, Lymow-appen kalder **Vehicle LED**. Kontakten
+slår dem **til eller fra** og viser altid den tilstand, plæneklipperen selv rapporterer, så en ændring
+her ses også i den officielle app. Fra holder dem mørke; til tænder dem. Brug **Medtag indikator-LED'er**
+under *Kør om natten* (ovenfor), hvis du kun vil have dem tændt i dine natlystimer. I **Fleet Mode**
+vælger du plæneklipperen fra sektionens vælger — hver plæneklippers LED'er er dens egne.
 
 ## 🕐 Tidszone 🧰
 
