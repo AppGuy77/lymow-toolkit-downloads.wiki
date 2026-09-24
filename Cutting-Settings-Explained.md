@@ -172,9 +172,9 @@ So a two-pass run can crawl through the first pass at Turbo and 4", then finish 
 at 2". Your normal settings are put back automatically when the run ends.
 
 **Zones bigger than one charge work.** If the battery runs down mid-pass, the mower docks,
-recharges, and finishes that pass by itself (its Auto-recharge & resume behavior) — the run holds
+recharges, and finishes that pass by itself (its Recharge & Resume behavior) — the run holds
 and the next pass is sent only when the current pass genuinely ends. The Overview shows
-"Pass 1 of 2 on hold — recharging" while it waits. If Auto-recharge & resume is off on the mower,
+"Pass 1 of 2 on hold — recharging" while it waits. If Recharge & Resume is off on the mower,
 the run waits at the dock until you resume the unfinished pass yourself.
 
 ### Cross-cut a pass

@@ -158,10 +158,21 @@ Toolkittet holder én fast forskydning fra UTC hele året: New York bliver på U
 Panelet viser den forskydning, det står på lige nu, og advarer dig, når en fast forskydning er drevet en time
 væk fra din regions ure.
 
-## 🔋 Genoplad automatisk ✅
+## 🔋 Genoplad og genoptag ✅
 
-Kør til ladestationen ved lavt batteri, og genoptag derefter klipningen, når der er ladet op. Det er en rigtig plæneklipper-indstilling, så
-den officielle app ser den også.
+Den officielle apps **Genoplad og genoptag**, med Toolkittets egne batteriniveauer. Det er en rigtig plæneklipper-indstilling, så
+den officielle app ser også hver ændring.
+
+- **Genoplad og genoptag** (kontakt) — til: plæneklipperen kører til ladestationen for at lade op ved dit returniveau og kører ud igen for at gøre
+  klipningen færdig, når den når dit genoptagelsesniveau. Fra: den klipper, til batteriet er lavt, og bliver på ladestationen.
+- **Starttidspunkt / Sluttidspunkt** — plæneklipperens genoptagelsestider i din lokale tid: efter opladning kører den kun ud igen
+  mellem dem, og uden for dem venter den på næste start. Et vindue kan gå hen over midnat (22:00 til 06:00);
+  00:00 til 23:59 betyder når som helst.
+- **Kør til ladestationen ved** / **Genoptag efter opladning til** — 5–95 % i trin på 5 %; genoptagelse ligger altid over retur.
+
+Panelet viser det, plæneklipperen selv melder. **Gem** venter, til plæneklipperen har meldt sin nuværende indstilling,
+sender hele indstillingen og siger derefter, om plæneklipperen bekræftede den. Toolkittet holder sig til de samme tider, når det
+sender plæneklipperen ud igen efter en opladning. Ser tiderne nogensinde grå ud i Lymow-appen, så sæt dem én gang til.
 
 ## 🌐 Sprog 🧰
 

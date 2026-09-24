@@ -158,10 +158,21 @@ Toolkit het hele jaar één vaste afwijking van UTC aan: New York blijft op UTC�
 paneel toont de afwijking waarop hij nu staat, en waarschuwt je wanneer een vaste afwijking een uur
 is gaan afwijken van de klokken in jouw regio.
 
-## 🔋 Automatisch bijladen ✅
+## 🔋 Opladen & hervatten ✅
 
-Bij een lage accu naar het laadstation, en de maaibeurt hervatten zodra hij is opgeladen. Dit is een echte maaierinstelling, dus de
-officiële app ziet hem ook.
+**Opladen & hervatten** uit de officiële app, met de eigen accuniveaus van de Toolkit. Het is een echte maaierinstelling, dus
+de officiële app ziet ook elke wijziging.
+
+- **Opladen & hervatten** (schakelaar) — aan: de maaier gaat bij je terugkeerniveau naar het laadstation om op te laden en gaat weer naar buiten
+  om de maaibeurt af te maken zodra hij je hervatniveau bereikt. Uit: hij maait tot de accu bijna leeg is en blijft op het laadstation.
+- **Starttijd / Eindtijd** — de hervattijden van de maaier, in je lokale tijd: na het opladen gaat hij alleen daartussen weer naar buiten,
+  en daarbuiten wacht hij op de volgende starttijd. Een venster mag over middernacht heen lopen (22:00 tot 06:00);
+  00:00 tot 23:59 betekent op elk moment.
+- **Terug naar het laadstation bij** / **Hervatten na opladen tot** — 5–95% in stappen van 5%; hervatten ligt altijd boven terugkeren.
+
+Het paneel toont wat de maaier zelf meldt. **Opslaan** wacht tot de maaier zijn huidige instelling heeft gemeld,
+verstuurt de hele instelling en zegt daarna of de maaier die heeft bevestigd. De Toolkit houdt zich aan dezelfde uren als hij
+de maaier na het opladen weer naar buiten stuurt. Zien de tijden er in de Lymow-app ooit grijs uit, stel ze dan nog een keer in.
 
 ## 🌐 Taal 🧰
 

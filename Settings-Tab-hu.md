@@ -159,10 +159,21 @@ ahogy a régiójában szokás, így este 8:00 este 8:00 marad nyáron és télen
 egész évben egyetlen UTC-hez képesti eltolást tart: New York júliusban is UTC−05:00 marad. A panel mutatja az éppen
 érvényes eltolást, és figyelmeztet, ha egy rögzített eltolás egy órányira elcsúszott a régiója óráitól.
 
-## 🔋 Automatikus újratöltés ✅
+## 🔋 Töltés és folytatás ✅
 
-Dokkolás alacsony akkumulátorállásnál, majd a nyírás folytatása feltöltve. Ez egy valódi fűnyíró-beállítás, így a
-hivatalos alkalmazás is látja.
+A hivatalos alkalmazás **Töltés és folytatás** funkciója, a Toolkit saját akkumulátorszintjeivel. Ez egy valódi fűnyíró-beállítás, így
+a hivatalos alkalmazás is lát minden módosítást.
+
+- **Töltés és folytatás** (kapcsoló) — be: a fűnyíró a visszatérési szintnél dokkol tölteni, és visszaindul befejezni
+  a nyírást, amint eléri a folytatási szintet. Ki: addig nyír, amíg az akkumulátor le nem merül, majd dokkolva marad.
+- **Kezdési idő / Befejezési idő** — a fűnyíró folytatási időszaka, helyi idő szerint: töltés után csak e kettő között
+  megy vissza, ezen kívül a következő kezdésig vár. Az időszak átnyúlhat éjfélen (22:00-tól 06:00-ig);
+  a 00:00-tól 23:59-ig tartó időszak a nap bármely szakát jelenti.
+- **Vissza a töltőállomásra ennél** / **Folytatás, ha feltöltve eddig** — 5–95%, 5%-os lépésekben; a folytatási szint mindig a visszatérési szint felett van.
+
+A panel azt mutatja, amit maga a fűnyíró jelent. A **Mentés** megvárja, amíg a fűnyíró jelenti a jelenlegi beállítását,
+elküldi a teljes beállítást, majd közli, hogy a fűnyíró megerősítette-e. A Toolkit ugyanezeket az időket tartja, amikor
+töltés után visszaküldi a fűnyírót. Ha az idők a Lymow-alkalmazásban valaha szürkének látszanak, állítsa be őket még egyszer.
 
 ## 🌐 Nyelv 🧰
 

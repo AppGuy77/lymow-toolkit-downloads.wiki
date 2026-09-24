@@ -35,7 +35,7 @@ Elk commando dat de vloot stuurt wordt in het gebeurtenislog van die maaier vast
 
 ## Tabbladen per maaier
 
-In vlootmodus krijgen **Afstandsbediening**, **Geavanceerde gegevens** en **Instellingen** bovenaan een **Maaier**-keuze met de maaiers op de gekozen locatie. Kies een maaier en alles op het tabblad laadt opnieuw voor hem: Afstandsbediening verbindt zijn socket en camera opnieuw, Geavanceerde gegevens laadt elk log en paneel opnieuw, Instellingen laadt zijn secties per maaier opnieuw (Waarschuwingen & fouten, Automatisch opladen, Parameters, Kaarten). De locatie in de koptekst wijzigen vult de keuzelijsten opnieuw en zet elk tabblad op een maaier van die locatie.
+In vlootmodus krijgen **Afstandsbediening**, **Geavanceerde gegevens** en **Instellingen** bovenaan een **Maaier**-keuze met de maaiers op de gekozen locatie. Kies een maaier en alles op het tabblad laadt opnieuw voor hem: Afstandsbediening verbindt zijn socket en camera opnieuw, Geavanceerde gegevens laadt elk log en paneel opnieuw, Instellingen laadt zijn secties per maaier opnieuw (Waarschuwingen & fouten, Opladen & hervatten, Parameters, Kaarten). De locatie in de koptekst wijzigen vult de keuzelijsten opnieuw en zet elk tabblad op een maaier van die locatie.
 
 ## De kalender
 

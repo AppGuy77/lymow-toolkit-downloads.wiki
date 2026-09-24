@@ -227,13 +227,16 @@ the screen said otherwise.
 Either way, the Toolkit records the hand-off in the event log.
 
 **Whether it then sends the mower back out is your decision, not the Toolkit's.** From v1.46.2, an
-unfinished mow is only resumed after charging when **Enable auto-recharge & resume** is switched on
-(**Settings → Auto-recharge**, stored on the mower) — and it goes out at **your** "Resume after
-charging to" level. With that setting off, the mow stays parked until you resume it yourself.
+unfinished mow is only resumed after charging when **Recharge & Resume** is switched on
+(**Settings → Recharge & Resume**, stored on the mower) — it goes out at **your** "Resume after
+charging to" level, and from v2.7.4 only inside the mower's Start Time to End Time, like the mower itself.
+With that setting off, the mow stays parked until you resume it yourself.
 
 **Docking is an instruction.** If you send the mower home with the Dock button, it stays home even
-with auto-recharge and resume switched on. Only **Resume**, or starting a new mow, sends it out
-again. Before v1.46.2 the Toolkit could bring it back out on its own once it had charged — including
+with Recharge & Resume switched on — from v2.7.4 also after the Toolkit restarts or updates, and a fault
+code on the dock is never "cleared and resumed" out of it. Only **Resume**, or starting a new mow, sends it
+out again. When another Toolkit or app keeps using the same Lymow account, the Toolkit restarts nothing on
+its own until that ends (a banner says so). Before v1.46.2 the Toolkit could bring it back out on its own once it had charged — including
 when you had docked it deliberately, to get it out of the rain.
 
 ## 📡 Weak RTK signal (#15)

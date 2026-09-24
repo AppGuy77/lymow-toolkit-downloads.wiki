@@ -152,10 +152,21 @@ Toolkit mantiene un unico scostamento da UTC tutto l'anno: New York resta su UTC
 pannello mostra lo scostamento in uso in questo momento e ti avvisa quando uno scostamento fisso si è allontanato di un'ora
 dagli orologi della tua regione.
 
-## 🔋 Ricarica automatica ✅
+## 🔋 Ricarica e riprendi ✅
 
-Torna alla base con la batteria scarica, poi riprende il taglio una volta ricaricato. È una vera impostazione del robot, quindi
-la vede anche l'app ufficiale.
+La funzione **Ricarica e riprendi** dell'app ufficiale, con i livelli di batteria propri del Toolkit. È una vera impostazione del robot, quindi
+anche l'app ufficiale vede ogni modifica.
+
+- **Ricarica e riprendi** (interruttore) — attivo: il robot torna alla base a ricaricarsi al tuo livello di rientro e riparte a finire
+  il taglio una volta raggiunto il tuo livello di ripresa. Disattivo: taglia finché la batteria è scarica e resta alla base.
+- **Ora di inizio / Ora di fine** — la fascia oraria di ripresa del robot, nella tua ora locale: dopo la ricarica riparte solo
+  al loro interno, e al di fuori attende l'inizio successivo. Una fascia può superare la mezzanotte (dalle 22:00 alle 06:00);
+  da 00:00 a 23:59 significa a qualsiasi ora.
+- **Torna alla base al** / **Riprendi dopo la ricarica al** — 5–95% a passi del 5%; la ripresa è sempre sopra il rientro.
+
+Il pannello mostra ciò che segnala il robot stesso. **Salva** attende che il robot abbia segnalato la sua impostazione attuale,
+invia l'intera impostazione e poi dice se il robot l'ha confermata. Il Toolkit rispetta la stessa fascia oraria quando
+rimanda fuori il robot dopo una ricarica. Se gli orari appaiono in grigio nell'app Lymow, impostali ancora una volta.
 
 ## 🌐 Lingua 🧰
 

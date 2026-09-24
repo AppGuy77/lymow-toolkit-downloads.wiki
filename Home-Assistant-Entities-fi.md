@@ -37,6 +37,23 @@ Kun **ohjaus** kytketään päälle, mukaan tulevat leikkurientiteetti (aloita, 
 
 ---
 
+## Entiteettien nimet
+
+Leikkurin entiteetit nimetään leikkurin mukaan: **`sensor.johnny_5_battery`**, `switch.johnny_5_led`,
+`lawn_mower.johnny_5_mower` (välilyönneistä tulee alaviivoja). Uudet entiteetit saavat nämä nimet itsestään. Jo olemassa
+olevat entiteettisi säilyttävät vanhat nimensä (kuten `sensor.device_3ee0c0ecf1e4_battery`), kunnes nimeät ne uudelleen kohdassa
+**Asetukset → Home Assistant → Entiteettien nimet**:
+
+| | |
+|---|---|
+| **Esikatsele** | Näyttää jokaisen entiteetin vanhan ja uuden nimen, automaatiot, skriptit, tilanteet ja kojelaudat, jotka päivitettäisiin, sekä kaiken, mikä on muutettava käsin. Ei muuta mitään. |
+| **Nimeä uudelleen nyt** | Tallentaa varmuuskopion, nimeää entiteetit uudelleen (niiden historia siirtyy mukana) ja päivittää niitä käyttävät automaatiot, skriptit, tilanteet ja kojelaudat. YAML-tiedostoissa säilytettävät kohteet luetellaan tarkan, käsin tehtävän muutoksen kera. |
+| **Lataa** | Tallentaa nuo kohteet **nykyisellään** tai **leikkurin nimen mukaisilla tunnuksilla**, ja niiden alla on luettelo jokaisesta vanhasta ja uudesta nimestä etsimistä ja korvaamista varten. |
+| **Palauta / Päivitä** | Vie ladatun (tai muokatun) tiedoston takaisin Home Assistantiin varmuuskopioituaan ensin sen, mitä se korvaa. |
+
+**Ota Home Assistant ja automaatiot käyttöön** -asetuksen kytkeminen pois tallentaa ensin saman varmuuskopion; päälle kytkeminen nimeää
+entiteetit leikkurin mukaan ja päivittää sen, mikä niitä käyttää.
+
 ## Päälle kytkeminen
 
 **Asetukset → Home Assistant** sisältää kaksi laatikkoa, kummallakin oma kytkimensä. **Puhelinilmoitukset** on ylimpänä eikä

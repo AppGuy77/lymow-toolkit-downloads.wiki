@@ -172,9 +172,9 @@ Così una sessione a due passate può avanzare piano nella prima a Turbo e 4", p
 a 2". Le tue impostazioni normali vengono rimesse a posto automaticamente quando la sessione termina.
 
 **Le zone più grandi di una carica funzionano.** Se la batteria si scarica a metà passata, il robot rientra alla base,
-si ricarica e finisce quella passata da solo (il suo comportamento Ricarica automatica e riprendi) — la sessione resta
+si ricarica e finisce quella passata da solo (il suo comportamento Ricarica e riprendi) — la sessione resta
 valida e la passata successiva viene inviata solo quando quella in corso finisce davvero. La Panoramica mostra
-«Passata 1 di 2 in attesa — in ricarica» mentre aspetta. Se Ricarica automatica e riprendi è disattivata sul robot,
+«Passata 1 di 2 in attesa — in ricarica» mentre aspetta. Se Ricarica e riprendi è disattivata sul robot,
 la sessione aspetta alla base finché non riprendi tu stesso la passata incompiuta.
 
 ### Taglio incrociato di una passata

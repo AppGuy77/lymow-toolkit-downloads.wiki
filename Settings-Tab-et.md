@@ -135,9 +135,21 @@ Määra see vöönd, kus su **niiduk** asub. See ei ole alati selle telefoni võ
 
 **Arvesta suveajaga** — jäta see **sisse** ja kell liigub aastaaegadega nii, nagu su piirkonnas kombeks, nii et 20:00 jääb 20:00-ks nii suvel kui talvel. Lülita see **välja** ja Toolkit hoiab terve aasta ühte ja sama nihet UTC suhtes: New York jääb UTC−05:00-le ka juulis. Paneel näitab, millisel nihkel see praegu on, ja hoiatab, kui fikseeritud nihe on su piirkonna kelladest tunni võrra eemale triivinud.
 
-## 🔋 Automaatne laadimine ✅
+## 🔋 Laadimine ja jätkamine ✅
 
-Mine tühja aku korral laadimisjaama ja jätka seejärel niitmist, kui aku on täis. See on niiduki päris seade, seega näeb seda ka ametlik rakendus.
+Ametliku rakenduse **Laadimine ja jätkamine** koos Toolkiti enda akutasemetega. See on päris niidukiseade, seega näeb
+ametlik rakendus ka iga muudatust.
+
+- **Laadimine ja jätkamine** (lüliti) — sees: niiduk sõidab sinu naasmistasemel laadimisjaama laadima ja läheb
+  tagasi välja niitmist lõpetama, kui jõuab sinu jätkamistasemeni. Väljas: ta niidab, kuni aku on tühjenemas, ja jääb siis laadimisjaama.
+- **Algusaeg / Lõpuaeg** — niiduki jätkamisaeg sinu kohalikus ajas: pärast laadimist läheb ta tagasi välja ainult
+  nende vahel ja väljaspool neid ootab järgmist algust. Aken võib ületada keskööd (22:00 kuni 06:00);
+  00:00 kuni 23:59 tähendab ükskõik millal.
+- **Naase laadimisjaama tasemel** / **Jätka, kui laetud kuni** — 5–95% 5% sammuga; jätkamistase on alati naasmistasemest kõrgem.
+
+Paneel näitab seda, mida niiduk ise teatab. **Salvesta** ootab, kuni niiduk on oma praegusest seadest teatanud,
+saadab kogu seade ja ütleb seejärel, kas niiduk selle kinnitas. Toolkit peab kinni samadest kellaaegadest, kui ta
+saadab niiduki pärast laadimist tagasi välja. Kui ajad paistavad Lymow rakenduses kunagi hallina, määra need veel kord.
 
 ## 🌐 Keel 🧰
 

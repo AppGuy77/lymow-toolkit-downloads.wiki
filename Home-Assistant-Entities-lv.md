@@ -37,6 +37,23 @@ garāžas durvju trigeris — daudz labāks nekā minēšana tikai pēc statusa.
 
 ---
 
+## Entītiju nosaukumi
+
+Pļāvēja entītijas tiek nosauktas pļāvēja vārdā: **`sensor.johnny_5_battery`**, `switch.johnny_5_led`,
+`lawn_mower.johnny_5_mower` (atstarpes kļūst par pasvītrām). Jaunas entītijas šos nosaukumus saņem pašas. Jau esošās
+entītijas patur savus vecos nosaukumus (piemēram, `sensor.device_3ee0c0ecf1e4_battery`), līdz tās pārdēvējat sadaļā
+**Iestatījumi → Home Assistant → Entītiju nosaukumi**:
+
+| | |
+|---|---|
+| **Priekšskatīt** | Rāda katras entītijas veco un jauno nosaukumu, automatizācijas, skriptus, ainas un informācijas paneļus, kas tiktu atjaunināti, un visu, kas jāmaina ar roku. Neko nemaina. |
+| **Pārdēvēt tagad** | Saglabā rezerves kopiju, pārdēvē entītijas (to vēsture pārceļas līdzi) un atjaunina automatizācijas, skriptus, ainas un informācijas paneļus, kas tās izmanto. Vienumi, kas glabājas YAML failos, tiek uzskaitīti ar precīzu izmaiņu, kas jāveic ar roku. |
+| **Lejupielādēt** | Saglabā šos vienumus **pašreizējā veidā** vai **ar ID pēc pļāvēja nosaukuma**, zem tiem pievienojot katra vecā un jaunā nosaukuma sarakstu meklēšanai un aizstāšanai. |
+| **Atjaunot / Atjaunināt** | Ieliek lejupielādētu (vai rediģētu) failu atpakaļ Home Assistant vidē, pirms tam izveidojot rezerves kopiju tam, ko tas aizstāj. |
+
+Izslēdzot **Iespējot Home Assistant un automatizācijas**, vispirms tiek saglabāta tā pati rezerves kopija; ieslēdzot to,
+entītijas tiek nosauktas pļāvēja vārdā un tiek atjaunināts viss, kas tās izmanto.
+
 ## Ieslēgšana
 
 Sadaļā **Iestatījumi → Home Assistant** ir divi konteineri, katrs ar savu slēdzi. **Tālruņa paziņojumi** ir augšā un

@@ -37,6 +37,23 @@ Zapnutie **ovládania** pridá entitu kosačky (štart, pauza, do stanice), Dock
 
 ---
 
+## Názvy entít
+
+Entity kosačky sú pomenované podľa kosačky: **`sensor.johnny_5_battery`**, `switch.johnny_5_led`,
+`lawn_mower.johnny_5_mower` (medzery sa menia na podčiarkovníky). Nové entity dostanú tieto názvy samy. Entity, ktoré
+ste už mali, si ponechajú staré názvy (napríklad `sensor.device_3ee0c0ecf1e4_battery`), kým ich nepremenujete v časti
+**Nastavenia → Home Assistant → Názvy entít**:
+
+| | |
+|---|---|
+| **Náhľad** | Ukáže starý a nový názov každej entity, automatizácie, skripty, scény a panely, ktoré by sa aktualizovali, a všetko, čo treba zmeniť ručne. Nič nemení. |
+| **Premenovať teraz** | Uloží zálohu, premenuje entity (ich história sa presunie s nimi) a aktualizuje automatizácie, skripty, scény a panely, ktoré ich používajú. Položky uložené v súboroch YAML sa vypíšu aj s presnou zmenou, ktorú treba urobiť ručne. |
+| **Stiahnuť** | Uloží tieto položky **ako sú teraz** alebo **s ID podľa názvu kosačky**, s nižšie pripojeným zoznamom všetkých starých a nových názvov na vyhľadanie a nahradenie. |
+| **Obnoviť / Aktualizovať** | Vráti stiahnutý (alebo upravený) súbor späť do Home Assistant, po zálohovaní toho, čo nahrádza. |
+
+Vypnutie možnosti **Zapnúť Home Assistant a automatizácie** najprv uloží rovnakú zálohu; jej zapnutie pomenuje
+entity podľa kosačky a aktualizuje to, čo ich používa.
+
 ## Zapnutie
 
 **Nastavenia → Home Assistant** má dva kontajnery, každý s vlastným prepínačom. **Upozornenia do telefónu** sú navrchu a

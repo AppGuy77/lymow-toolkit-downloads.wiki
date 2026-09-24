@@ -172,9 +172,9 @@ Näin kaksikertainen ajo voi ryömiä ensimmäisen kerran läpi Turbolla ja kork
 korkeudella 2". Normaalit asetuksesi palautetaan automaattisesti, kun ajo päättyy.
 
 **Yhtä lataussykliä suuremmat alueet toimivat.** Jos akku tyhjenee kesken kerran, leikkuri palaa latausasemalle,
-lataa ja viimeistelee kyseisen kerran itse (sen automaattinen lataus ja jatko -toiminto) — ajo pysyy odottamassa,
+lataa ja viimeistelee kyseisen kerran itse (sen Lataa ja jatka -toiminto) — ajo pysyy odottamassa,
 ja seuraava kerta lähetetään vasta, kun nykyinen kerta oikeasti päättyy. Yleiskuva näyttää
-”Kerta 1/2 odottaa — ladataan”, kun se odottaa. Jos automaattinen lataus ja jatko on kytketty pois leikkurista,
+”Kerta 1/2 odottaa — ladataan”, kun se odottaa. Jos Lataa ja jatka on kytketty pois leikkurista,
 ajo odottaa latausasemalla, kunnes jatkat keskeneräisen kerran itse.
 
 ### Ristileikkaa kerta

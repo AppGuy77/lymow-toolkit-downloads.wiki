@@ -1,5 +1,17 @@
 # Release History
 
+## v2.7.4 — 2026-09-23
+
+**The mower should keep to its resume hours.** Settings → **Recharge & Resume** (it replaces Auto-recharge) is
+the official app's Recharge & Resume — the switch plus **Start Time** and **End Time** — with the Toolkit's own
+battery levels (5–95%). Saving the levels no longer clears the hours set in the official app, the Toolkit only
+sends the mower back out after a charge inside those hours, a mower you send home stays home, schedules and
+multi-map runs wait out a mid-mow recharge, and two Toolkits on one Lymow account no longer both start the
+mower. **Home Assistant entities are named after the mower** (`sensor.johnny_5_battery`), and Settings → Home
+Assistant → **Entity names** renames existing ones and updates what uses them. **Settings controls** line up
+and show their whole text. **Security patches.** See **[Settings Tab](Settings-Tab)** and
+**[Home Assistant Entities](Home-Assistant-Entities)**.
+
 ## v2.7.3 — 2026-09-22
 
 **Restoring a map with more than one RTK base now works right.** When you restore a saved map — or a

@@ -215,14 +215,16 @@ weiter von selbst nach Hause fuhr, während der Bildschirm etwas anderes sagte.
 So oder so hält das Toolkit die Übergabe im Ereignisprotokoll fest.
 
 **Ob er danach wieder losgeschickt wird, ist deine Entscheidung, nicht die des Toolkits.** Ab v1.46.2 wird ein
-unvollendeter Mähvorgang nach dem Laden nur fortgesetzt, wenn **Automatisches Laden & Fortsetzen aktivieren**
-eingeschaltet ist (**Einstellungen → Automatisches Laden**, auf dem Mäher gespeichert) — und er fährt bei
-**deinem** Wert „Fortsetzen nach Laden auf“ los. Ist diese Einstellung aus, bleibt der Mähvorgang geparkt, bis du
-ihn selbst fortsetzt.
+unvollendeter Mähvorgang nach dem Laden nur fortgesetzt, wenn **Aufladen & Fortsetzen** eingeschaltet ist
+(**Einstellungen → Aufladen & Fortsetzen**, auf dem Mäher gespeichert) — er fährt bei **deinem** Wert „Fortsetzen nach
+Laden auf“ los, und ab v2.7.4 nur zwischen Startzeit und Endzeit des Mähers, so wie der Mäher selbst.
+Ist diese Einstellung aus, bleibt der Mähvorgang geparkt, bis du ihn selbst fortsetzt.
 
 **Andocken ist eine Anweisung.** Wenn du den Mäher mit der Schaltfläche Ladestation nach Hause schickst, bleibt er
-zu Hause — auch mit eingeschaltetem automatischem Laden & Fortsetzen. Nur **Fortsetzen** oder das Starten eines
-neuen Mähvorgangs schickt ihn wieder hinaus. Vor v1.46.2 konnte das Toolkit ihn nach dem Laden von selbst wieder
+zu Hause — auch mit eingeschaltetem Aufladen & Fortsetzen, ab v2.7.4 auch nachdem das Toolkit neu gestartet oder aktualisiert wurde, und bei einem
+Fehlercode an der Ladestation wird er nie per „Fehler löschen und fortsetzen“ von dort losgeschickt. Nur **Fortsetzen** oder das Starten eines
+neuen Mähvorgangs schickt ihn wieder hinaus. Solange ein anderes Toolkit oder eine App dasselbe Lymow-Konto weiter nutzt, startet das Toolkit
+von sich aus nichts neu, bis das endet (ein Banner zeigt das an). Vor v1.46.2 konnte das Toolkit ihn nach dem Laden von selbst wieder
 hinausschicken — auch wenn du ihn absichtlich angedockt hattest, um ihn aus dem Regen zu holen.
 
 ## 📡 Schwaches RTK-Signal (#15)

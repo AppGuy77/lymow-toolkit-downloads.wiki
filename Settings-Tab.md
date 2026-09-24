@@ -173,10 +173,21 @@ Toolkit holds a single offset from UTC all year: New York stays on UTC−05:00 e
 panel shows the offset it is on right now, and warns you when a fixed offset has drifted an hour
 away from your region's clocks.
 
-## 🔋 Auto-recharge ✅
+## 🔋 Recharge & Resume ✅
 
-Dock at a low battery, then resume the mow when charged. This is a real mower setting, so the
-official app sees it too.
+The official app's **Recharge & Resume**, with the Toolkit's own battery levels. It is a real mower setting, so
+the official app sees every change too.
+
+- **Recharge & Resume** (switch) — on: the mower docks to charge at your return level and goes back out to finish
+  the mow once it reaches your resume level. Off: it mows until the battery is low and stays docked.
+- **Start Time / End Time** — the mower's resume hours, in your local time: after recharging it only goes back out
+  between them, and outside them it waits for the next start. A window can cross midnight (22:00 to 06:00);
+  00:00 to 23:59 means any time.
+- **Return to dock at** / **Resume after charging to** — 5–95% in 5% steps; resume is always above return.
+
+The panel shows what the mower itself reports. **Save** waits until the mower has reported its current setting,
+sends the whole setting and then says whether the mower confirmed it. The Toolkit keeps to the same hours when it
+sends the mower back out after a charge. If the times ever look grayed out in the Lymow app, set them once more.
 
 ## 🌐 Language 🧰
 

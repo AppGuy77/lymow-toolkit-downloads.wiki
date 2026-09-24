@@ -37,6 +37,23 @@ Slår du **styring** til, tilføjes plæneklipper-entiteten (start, pause, lades
 
 ---
 
+## Entitetsnavne
+
+Plæneklipperens entiteter er opkaldt efter plæneklipperen: **`sensor.johnny_5_battery`**, `switch.johnny_5_led`,
+`lawn_mower.johnny_5_mower` (mellemrum bliver til understregninger). Nye entiteter får selv disse navne. Entiteter, du
+allerede havde, beholder deres gamle navne (som `sensor.device_3ee0c0ecf1e4_battery`), indtil du omdøber dem under
+**Indstillinger → Home Assistant → Entitetsnavne**:
+
+| | |
+|---|---|
+| **Forhåndsvis** | Viser hver entitets gamle og nye navn, de automatiseringer, scripts, scener og dashboards, der ville blive opdateret, og alt, hvad der skal ændres manuelt. Ændrer intet. |
+| **Omdøb nu** | Gemmer en sikkerhedskopi, omdøber entiteterne (deres historik følger med) og opdaterer de automatiseringer, scripts, scener og dashboards, der bruger dem. Elementer i YAML-filer vises med den præcise ændring, du skal lave manuelt. |
+| **Download** | Gemmer disse elementer **som de er nu** eller **med id'er opkaldt efter plæneklipperen**, med en liste over alle gamle og nye navne nedenunder til søg og erstat. |
+| **Gendan / Opdater** | Lægger en downloadet (eller redigeret) fil tilbage i Home Assistant efter at have taget en sikkerhedskopi af det, den erstatter. |
+
+Når du slår **Slå Home Assistant & automatiseringer til** fra, gemmes først den samme sikkerhedskopi; når du slår den til,
+opkaldes entiteterne efter plæneklipperen, og det, der bruger dem, opdateres.
+
 ## Sådan slår du det til
 
 **Indstillinger → Home Assistant** har to bokse, hver med sin egen kontakt. **Telefonnotifikationer** ligger øverst og

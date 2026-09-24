@@ -162,10 +162,21 @@ Toolkit en och samma UTC-förskjutning hela året: New York stannar på UTC−05
 visar förskjutningen den använder just nu och varnar dig när en fast förskjutning har glidit en timme
 ifrån klockorna i din region.
 
-## 🔋 Automatisk laddning ✅
+## 🔋 Ladda & återuppta ✅
 
-Docka vid lågt batteri och återuppta sedan klippningen när den är laddad. Det här är en riktig klipparinställning, så den
-officiella appen ser den också.
+Den officiella appens **Ladda & återuppta**, med Toolkits egna batterinivåer. Det är en riktig klipparinställning, så
+den officiella appen ser också varje ändring.
+
+- **Ladda & återuppta** (reglage) — på: klipparen dockar för att ladda vid din återgångsnivå och ger sig ut igen för att slutföra
+  klippningen när den når din återupptagningsnivå. Av: den klipper tills batteriet är lågt och stannar sedan kvar i laddstationen.
+- **Starttid / Sluttid** — klipparens återupptagningstider, i din lokala tid: efter laddning ger den sig bara ut igen
+  mellan dem, och utanför dem väntar den på nästa start. Ett fönster kan sträcka sig över midnatt (22:00 till 06:00);
+  00:00 till 23:59 betyder när som helst.
+- **Återgå till laddstationen vid** / **Återuppta efter laddning till** — 5–95% i steg om 5%; återupptagningsnivån ligger alltid över återgångsnivån.
+
+Panelen visar vad klipparen själv rapporterar. **Spara** väntar tills klipparen har rapporterat sin nuvarande inställning,
+skickar hela inställningen och talar sedan om huruvida klipparen bekräftade den. Toolkit håller sig till samma tider när det
+skickar ut klipparen igen efter en laddning. Om tiderna någon gång ser nedtonade ut i Lymow-appen, ställ in dem en gång till.
 
 ## 🌐 Språk 🧰
 

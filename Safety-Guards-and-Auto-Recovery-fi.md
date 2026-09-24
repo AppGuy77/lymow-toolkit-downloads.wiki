@@ -212,13 +212,16 @@ näyttö väitti toisin.
 Kummassakin tapauksessa Toolkit kirjaa vaihdon tapahtumalokiin.
 
 **Se, lähettääkö se leikkurin sen jälkeen taas ulos, on sinun päätöksesi, ei Toolkitin.** Versiosta v1.46.2 alkaen
-kesken jäänyt leikkuu jatketaan latauksen jälkeen vain, kun **Ota automaattinen lataus ja jatko käyttöön** on kytketty päälle
-(**Asetukset → Automaattinen lataus**, tallennettu leikkurille) — ja se lähtee ulos **sinun** ”Jatka, kun ladattu”
--tasollasi. Tuon asetuksen ollessa pois leikkuu pysyy pysäköitynä, kunnes jatkat sitä itse.
+kesken jäänyt leikkuu jatketaan latauksen jälkeen vain, kun **Lataa ja jatka** on kytketty päälle
+(**Asetukset → Lataa ja jatka**, tallennettu leikkurille) — se lähtee ulos **sinun** ”Jatka, kun ladattu”
+-tasollasi, ja versiosta v2.7.4 alkaen vain leikkurin Aloitusajan ja Päättymisajan välillä, kuten leikkuri itsekin.
+Tuon asetuksen ollessa pois leikkuu pysyy pysäköitynä, kunnes jatkat sitä itse.
 
 **Latausasemalle palauttaminen on käsky.** Jos lähetät leikkurin kotiin Latausasemalle-painikkeella, se pysyy kotona myös
-automaattisen latauksen ja jatkon ollessa päällä. Vain **Jatka** tai uuden leikkuun aloittaminen lähettää sen taas ulos.
-Ennen versiota v1.46.2 Toolkit saattoi tuoda sen itse takaisin ulos, kun se oli latautunut — myös silloin,
+Lataa ja jatka -asetuksen ollessa päällä — versiosta v2.7.4 alkaen myös Toolkitin uudelleenkäynnistyksen tai päivityksen jälkeen, eikä
+latausasemalla olevaa vikakoodia koskaan ”kuitata ja jatketa” sieltä ulos. Vain **Jatka** tai uuden leikkuun aloittaminen lähettää sen
+taas ulos. Kun toinen Toolkit tai sovellus käyttää jatkuvasti samaa Lymow-tiliä, Toolkit ei käynnistä itse mitään uudelleen,
+ennen kuin se loppuu (ilmoituspalkki kertoo siitä). Ennen versiota v1.46.2 Toolkit saattoi tuoda sen itse takaisin ulos, kun se oli latautunut — myös silloin,
 kun olit latausasemalle laittanut sen tarkoituksella, saadaksesi sen pois sateesta.
 
 ## 📡 Heikko RTK-signaali (#15)

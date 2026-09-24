@@ -212,13 +212,16 @@ ekrāns teica citādi.
 Katrā ziņā Toolkit ieraksta šo nodošanu notikumu žurnālā.
 
 **Vai tas pēc tam sūta pļāvēju atkal ārā, ir jūsu, nevis Toolkit lēmums.** Sākot ar v1.46.2,
-nepabeigta pļaušana pēc uzlādes tiek turpināta tikai tad, kad ir ieslēgts **Iespējot automātisko uzlādi un turpināšanu**
-(**Iestatījumi → Automātiskā uzlāde**, glabājas pļāvējā) — un tas izbrauc jūsu
-“Turpināt pēc uzlādes līdz” līmenī. Ja šis iestatījums ir izslēgts, pļaušana paliek novietota, līdz to turpināt pats.
+nepabeigta pļaušana pēc uzlādes tiek turpināta tikai tad, kad ir ieslēgta **Uzlāde un turpināšana**
+(**Iestatījumi → Uzlāde un turpināšana**, glabājas pļāvējā) — tas izbrauc **jūsu** “Turpināt pēc uzlādes līdz”
+līmenī un, sākot ar v2.7.4, tikai starp pļāvēja sākuma laiku un beigu laiku, tāpat kā pats pļāvējs.
+Ja šis iestatījums ir izslēgts, pļaušana paliek novietota, līdz to turpināt pats.
 
-**Pieslēgšanās stacijai ir norādījums.** Ja sūtāt pļāvēju mājās ar pogu Uz staciju, tas paliek mājās pat
-ar ieslēgtu automātisko uzlādi un turpināšanu. Tikai **Turpināt** vai jaunas pļaušanas sākšana sūta to atkal ārā.
-Pirms v1.46.2 Toolkit varēja to pēc uzlādes izvest atpakaļ pats — arī tad,
+**Pieslēgšanās stacijai ir norādījums.** Ja sūtāt pļāvēju mājās ar pogu Uz staciju, tas paliek mājās pat tad,
+ja ir ieslēgta «Uzlāde un turpināšana» — sākot ar v2.7.4, arī pēc Toolkit restartēšanas vai atjaunināšanas, un kļūdas
+kods stacijā nekad netiek «notīrīts un turpināts», izsūtot pļāvēju ārā. Tikai **Turpināt** vai jaunas pļaušanas sākšana sūta to
+atkal ārā. Kamēr cits Toolkit vai lietotne turpina lietot to pašu Lymow kontu, Toolkit pats neko nerestartē,
+līdz tas beidzas (to norāda paziņojuma josla). Pirms v1.46.2 Toolkit varēja to pēc uzlādes izvest atpakaļ pats — arī tad,
 kad bijāt to apzināti nosūtījis stacijā, lai izvestu no lietus.
 
 ## 📡 Vājš RTK signāls (#15)

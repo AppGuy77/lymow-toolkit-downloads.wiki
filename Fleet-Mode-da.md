@@ -35,7 +35,7 @@ Hver kommando, flåden sender, logges i den klippers hændelseslog: "Kommando se
 
 ## Faner pr. klipper
 
-I flådetilstand får **Fjernbetjening**, **Avancerede data** og **Indstillinger** en **Klipper**-vælger øverst med klipperne på den valgte lokation. Vælg en klipper, og alt på fanen genindlæses for den: Fjernbetjening genopretter sin socket og sit kamera, Avancerede data genindlæser hver log og hvert panel, Indstillinger genindlæser sine sektioner pr. klipper (Advarsler & fejl, Automatisk opladning, Parametre, Kort). Skifter du lokation i toppen, genudfyldes vælgerne, og hver fane flyttes til en klipper på den lokation.
+I flådetilstand får **Fjernbetjening**, **Avancerede data** og **Indstillinger** en **Klipper**-vælger øverst med klipperne på den valgte lokation. Vælg en klipper, og alt på fanen genindlæses for den: Fjernbetjening genopretter sin socket og sit kamera, Avancerede data genindlæser hver log og hvert panel, Indstillinger genindlæser sine sektioner pr. klipper (Advarsler & fejl, Genoplad og genoptag, Parametre, Kort). Skifter du lokation i toppen, genudfyldes vælgerne, og hver fane flyttes til en klipper på den lokation.
 
 ## Kalenderen
 

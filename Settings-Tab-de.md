@@ -159,10 +159,22 @@ Region tut, und 20:00 Uhr bleibt 20:00 Uhr im Sommer wie im Winter. Schalte es *
 Jahr über einen festen Versatz zu UTC: New York bleibt auch im Juli auf UTC−05:00. Das Panel zeigt den Versatz, auf
 dem es gerade steht, und warnt dich, wenn ein fester Versatz eine Stunde von den Uhren deiner Region abgedriftet ist.
 
-## 🔋 Automatisches Laden ✅
+## 🔋 Aufladen & Fortsetzen ✅
 
-Bei niedrigem Akku andocken und den Mähvorgang nach dem Laden fortsetzen. Das ist eine echte Mäher-Einstellung, die
-offizielle App sieht sie also auch.
+Das **Aufladen & Fortsetzen** der offiziellen App, mit den eigenen Akkuständen des Toolkits. Das ist eine echte
+Mäher-Einstellung, die offizielle App sieht also auch jede Änderung.
+
+- **Aufladen & Fortsetzen** (Schalter) — ein: Der Mäher fährt bei deinem Rückkehr-Wert zum Laden an die Ladestation und
+  fährt wieder hinaus, um den Mähvorgang zu beenden, sobald er deinen Fortsetzen-Wert erreicht. Aus: Er mäht, bis der
+  Akku schwach ist, und bleibt an der Ladestation.
+- **Startzeit / Endzeit** — die Fortsetzungszeiten des Mähers, in deiner Ortszeit: Nach dem Aufladen fährt er nur
+  dazwischen wieder hinaus, und außerhalb davon wartet er auf den nächsten Start. Ein Zeitfenster kann über Mitternacht
+  gehen (22:00 bis 06:00); 00:00 bis 23:59 bedeutet jederzeit.
+- **Zur Ladestation bei** / **Fortsetzen nach Laden auf** — 5–95 % in Schritten von 5 %; der Fortsetzen-Wert liegt immer über dem Rückkehr-Wert.
+
+Das Panel zeigt, was der Mäher selbst meldet. **Speichern** wartet, bis der Mäher seine aktuelle Einstellung gemeldet hat,
+sendet die ganze Einstellung und sagt dann, ob der Mäher sie bestätigt hat. Das Toolkit hält sich an dieselben Zeiten, wenn
+es den Mäher nach einem Ladevorgang wieder hinausschickt. Sehen die Zeiten in der Lymow-App je ausgegraut aus, stelle sie noch einmal ein.
 
 ## 🌐 Sprache 🧰
 

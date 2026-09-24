@@ -35,7 +35,7 @@ Každý príkaz, ktorý flotila pošle, sa zapíše do protokolu udalostí danej
 
 ## Karty pre jednotlivé kosačky
 
-V režime flotily získajú **Diaľkové ovládanie**, **Pokročilé údaje** a **Nastavenia** hore výber **Kosačka** s kosačkami vo zvolenej lokalite. Vyberte kosačku a všetko na karte sa pre ňu znova načíta: Diaľkové ovládanie znova pripojí socket a kameru, Pokročilé údaje znova načítajú každý protokol a panel, Nastavenia znova načítajú svoje sekcie pre danú kosačku (Varovania a chyby, Automatické nabíjanie, Parametre, Mapy). Zmena lokality v hlavičke znova naplní výbery a prepne každú kartu na kosačku z tejto lokality.
+V režime flotily získajú **Diaľkové ovládanie**, **Pokročilé údaje** a **Nastavenia** hore výber **Kosačka** s kosačkami vo zvolenej lokalite. Vyberte kosačku a všetko na karte sa pre ňu znova načíta: Diaľkové ovládanie znova pripojí socket a kameru, Pokročilé údaje znova načítajú každý protokol a panel, Nastavenia znova načítajú svoje sekcie pre danú kosačku (Varovania a chyby, Dobitie a pokračovanie, Parametre, Mapy). Zmena lokality v hlavičke znova naplní výbery a prepne každú kartu na kosačku z tejto lokality.
 
 ## Kalendár
 

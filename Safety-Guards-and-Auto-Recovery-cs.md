@@ -212,14 +212,17 @@ obrazovka tvrdila opak.
 Tak či onak Toolkit předání zaznamená do protokolu událostí.
 
 **Zda pak sekačku pošle znovu ven, je vaše rozhodnutí, ne Toolkitu.** Od v1.46.2 se nedokončené
-sekání po nabití obnoví jen tehdy, když je zapnuté **Zapnout automatické dobití a pokračování**
-(**Nastavení → Automatické dobití**, uloženo na sekačce) — a vyjede na **vaši** úroveň „Pokračovat po
-nabití na“. S tímto nastavením vypnutým sekání zůstane zaparkované, dokud ho neobnovíte sami.
+sekání po nabití obnoví jen tehdy, když je zapnuté **Nabít a pokračovat**
+(**Nastavení → Nabít a pokračovat**, uloženo na sekačce) — vyjede na **vaši** úroveň „Pokračovat po
+nabití na“ a od v2.7.4 jen mezi Časem spuštění a Časem ukončení sekačky, stejně jako sama sekačka.
+S tímto nastavením vypnutým sekání zůstane zaparkované, dokud ho neobnovíte sami.
 
-**Dokování je pokyn.** Pokud sekačku pošlete domů tlačítkem Do stanice, zůstane doma i se zapnutým
-automatickým dobitím a pokračováním. Ven ji znovu pošle jen **Pokračovat** nebo spuštění nového sekání.
-Před v1.46.2 ji Toolkit mohl přivézt zpět ven sám, jakmile se nabila — včetně případu, kdy jste ji
-zadokovali záměrně, abyste ji dostali z deště.
+**Dokování je pokyn.** Pokud sekačku pošlete domů tlačítkem Do stanice, zůstane doma i se zapnutou
+funkcí Nabít a pokračovat — od v2.7.4 také po restartu nebo aktualizaci Toolkitu, a když má ve stanici kód
+poruchy, nikdy ji z ní nevyvede „vymazání a pokračování“. Ven ji znovu pošle jen **Pokračovat** nebo spuštění
+nového sekání. Když stejný účet Lymow dál používá jiný Toolkit nebo aplikace, Toolkit sám nic nerestartuje,
+dokud to neskončí (oznámí to banner). Před v1.46.2 ji Toolkit mohl přivézt zpět ven sám, jakmile se nabila — včetně
+případu, kdy jste ji zadokovali záměrně, abyste ji dostali z deště.
 
 ## 📡 Slabý signál RTK (#15)
 

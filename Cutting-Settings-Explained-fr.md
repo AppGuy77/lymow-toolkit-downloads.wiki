@@ -172,9 +172,9 @@ Ainsi, une tonte en deux passes peut avancer lentement en Turbo à 4 pouces (≈
 à 2 pouces (≈ 5 cm). Vos réglages habituels sont remis en place automatiquement à la fin de la tonte.
 
 **Les zones plus grandes qu'une charge fonctionnent.** Si la batterie s'épuise en pleine passe, la tondeuse rentre à la station,
-se recharge et termine cette passe toute seule (son comportement de recharge automatique et reprise) — la tonte reste
+se recharge et termine cette passe toute seule (son comportement « Recharger et reprendre ») — la tonte reste
 en cours et la passe suivante n'est envoyée que lorsque la passe actuelle se termine réellement. L'Aperçu affiche
-« Passe 1/2 en attente — recharge » pendant qu'elle attend. Si la recharge automatique et reprise est désactivée sur la tondeuse,
+« Passe 1/2 en attente — recharge » pendant qu'elle attend. Si « Recharger et reprendre » est désactivé sur la tondeuse,
 la tonte attend à la station jusqu'à ce que vous repreniez vous-même la passe inachevée.
 
 ### Tonte croisée sur une passe

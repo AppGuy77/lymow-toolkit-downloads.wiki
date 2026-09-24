@@ -172,9 +172,9 @@ Så en körning i två omgångar kan krypa genom den första omgången på Turbo
 på 2". Dina vanliga inställningar återställs automatiskt när körningen tar slut.
 
 **Zoner som är större än en laddning fungerar.** Om batteriet tar slut mitt i en omgång dockar klipparen,
-laddar och slutför den omgången själv (dess beteende Automatisk laddning och återupptagning) — körningen håller kvar
+laddar och slutför den omgången själv (dess beteende Ladda & återuppta) — körningen håller kvar
 och nästa omgång skickas först när den nuvarande omgången verkligen tar slut. Översikten visar
-”Omgång 1 av 2 pausad — laddar” medan den väntar. Om Automatisk laddning och återupptagning är avstängt på klipparen
+”Omgång 1 av 2 pausad — laddar” medan den väntar. Om Ladda & återuppta är avstängt på klipparen
 väntar körningen vid laddstationen tills du själv återupptar den oavslutade omgången.
 
 ### Korsklippa en omgång

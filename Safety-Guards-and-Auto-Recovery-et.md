@@ -213,14 +213,18 @@ edasi ise koju, samal ajal kui ekraan ütles teisiti.
 Kummalgi juhul salvestab Toolkit üleandmise sündmuste logisse.
 
 **Kas ta siis saadab niiduki uuesti välja, on sinu otsus, mitte Toolkiti oma.** Alates v1.46.2 jätkatakse
-lõpetamata niitmist pärast laadimist ainult siis, kui **Luba automaatne laadimine ja jätkamine** on sisse
-lülitatud (**Settings → Auto-recharge**, salvestatud niidukisse) — ja see läheb välja **sinu** „Jätka, kui
-laetud kuni“ tasemel. Kui see seade on väljas, jääb niitmine pargituks, kuni jätkad selle ise.
+lõpetamata niitmist pärast laadimist ainult siis, kui **Laadimine ja jätkamine** on sisse lülitatud
+(**Seaded → Laadimine ja jätkamine**, salvestatud niidukisse) — see läheb välja **sinu** „Jätka, kui
+laetud kuni“ tasemel ja alates v2.7.4 ainult niiduki Algusaja ja Lõpuaja vahel, täpselt nagu niiduk ise.
+Kui see seade on väljas, jääb niitmine pargituks, kuni jätkad selle ise.
 
-**Dokkimine on korraldus.** Kui saadad niiduki Dock-nupuga koju, jääb see koju isegi automaatse laadimise
-ja jätkamise sisselülitatuna. Ainult **Jätka** või uue niitmise alustamine saadab selle uuesti välja. Enne
-v1.46.2 võis Toolkit selle iseenesest uuesti välja tuua, kui see oli laetud — sealhulgas siis, kui olid
-selle meelega dokkinud, et vihma eest välja saada.
+**Dokkimine on korraldus.** Kui saadad niiduki Dock-nupuga koju, jääb see koju isegi siis, kui
+„Laadimine ja jätkamine“ on sisse lülitatud — alates v2.7.4 ka pärast Toolkiti taaskäivitust või uuendust, ning
+kui laadimisjaamas on veakood, ei saadeta niidukit kunagi „kustuta ja jätka“ abil sealt välja. Ainult **Jätka**
+või uue niitmise alustamine saadab selle uuesti välja. Kui teine Toolkit või rakendus kasutab pidevalt sama Lymow
+kontot, ei taaskäivita Toolkit omal algatusel midagi, kuni see lõpeb (sellest teatab riba). Enne v1.46.2 võis
+Toolkit selle iseenesest uuesti välja tuua, kui see oli laetud — sealhulgas siis, kui olid selle meelega
+dokkinud, et vihma eest välja saada.
 
 ## 📡 Nõrk RTK signaal (#15)
 

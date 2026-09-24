@@ -35,7 +35,7 @@ Každý příkaz, který flotila pošle, se zapíše do protokolu událostí dan
 
 ## Karty pro jednotlivé sekačky
 
-V režimu flotily získají **Dálkové ovládání**, **Pokročilá data** a **Nastavení** nahoře výběr **Sekačka** se sekačkami ve zvolené lokalitě. Vyberte sekačku a vše na kartě se pro ni znovu načte: Dálkové ovládání znovu připojí socket a kameru, Pokročilá data znovu načtou každý protokol a panel, Nastavení znovu načte své sekce pro danou sekačku (Varování a chyby, Automatické dobíjení, Parametry, Mapy). Změna lokality v záhlaví znovu naplní výběry a přepne každou kartu na sekačku z této lokality.
+V režimu flotily získají **Dálkové ovládání**, **Pokročilá data** a **Nastavení** nahoře výběr **Sekačka** se sekačkami ve zvolené lokalitě. Vyberte sekačku a vše na kartě se pro ni znovu načte: Dálkové ovládání znovu připojí socket a kameru, Pokročilá data znovu načtou každý protokol a panel, Nastavení znovu načte své sekce pro danou sekačku (Varování a chyby, Nabít a pokračovat, Parametry, Mapy). Změna lokality v záhlaví znovu naplní výběry a přepne každou kartu na sekačku z této lokality.
 
 ## Kalendář
 

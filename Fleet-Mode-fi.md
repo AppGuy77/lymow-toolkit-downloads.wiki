@@ -35,7 +35,7 @@ Jokainen laivaston lähettämä komento kirjataan sen leikkurin tapahtumalokiin:
 
 ## Leikkurikohtaiset välilehdet
 
-Laivastotilassa **Kauko-ohjaus**, **Lisätiedot** ja **Asetukset** saavat yläreunaan **Leikkuri**-valitsimen, jossa on valitun sijainnin leikkurit. Valitse leikkuri, niin kaikki välilehdellä latautuu uudelleen sille: Kauko-ohjaus yhdistää socketin ja kameran uudelleen, Lisätiedot lataa jokaisen lokin ja paneelin uudelleen, Asetukset lataa leikkurikohtaiset osionsa uudelleen (Varoitukset ja virheet, Automaattilataus, Parametrit, Kartat). Sijainnin vaihto yläpalkissa täyttää valitsimet uudelleen ja siirtää jokaisen välilehden sen sijainnin leikkuriin.
+Laivastotilassa **Kauko-ohjaus**, **Lisätiedot** ja **Asetukset** saavat yläreunaan **Leikkuri**-valitsimen, jossa on valitun sijainnin leikkurit. Valitse leikkuri, niin kaikki välilehdellä latautuu uudelleen sille: Kauko-ohjaus yhdistää socketin ja kameran uudelleen, Lisätiedot lataa jokaisen lokin ja paneelin uudelleen, Asetukset lataa leikkurikohtaiset osionsa uudelleen (Varoitukset ja virheet, Lataa ja jatka, Parametrit, Kartat). Sijainnin vaihto yläpalkissa täyttää valitsimet uudelleen ja siirtää jokaisen välilehden sen sijainnin leikkuriin.
 
 ## Kalenteri
 

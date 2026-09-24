@@ -35,7 +35,7 @@ Katra flotes nosūtītā komanda tiek ierakstīta attiecīgās pļaujmašīnas n
 
 ## Cilnes katrai pļaujmašīnai
 
-Flotes režīmā **Tālvadība**, **Papildu dati** un **Iestatījumi** augšpusē saņem **Pļaujmašīnas** atlasītāju ar izvēlētās vietas pļaujmašīnām. Izvēlieties pļaujmašīnu, un viss cilnē tiek pārlādēts tai: Tālvadība atkārtoti pieslēdz savu ligzdu un kameru, Papildu dati pārlādē katru žurnālu un paneli, Iestatījumi pārlādē savas pļaujmašīnai specifiskās sadaļas (Brīdinājumi un kļūdas, Automātiskā uzlāde, Parametri, Kartes). Vietas maiņa galvenē no jauna aizpilda atlasītājus un pārslēdz katru cilni uz šīs vietas pļaujmašīnu.
+Flotes režīmā **Tālvadība**, **Papildu dati** un **Iestatījumi** augšpusē saņem **Pļaujmašīnas** atlasītāju ar izvēlētās vietas pļaujmašīnām. Izvēlieties pļaujmašīnu, un viss cilnē tiek pārlādēts tai: Tālvadība atkārtoti pieslēdz savu ligzdu un kameru, Papildu dati pārlādē katru žurnālu un paneli, Iestatījumi pārlādē savas pļaujmašīnai specifiskās sadaļas (Brīdinājumi un kļūdas, Uzlāde un turpināšana, Parametri, Kartes). Vietas maiņa galvenē no jauna aizpilda atlasītājus un pārslēdz katru cilni uz šīs vietas pļaujmašīnu.
 
 ## Kalendārs
 

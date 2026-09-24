@@ -213,13 +213,16 @@ la pantalla decía lo contrario.
 En cualquier caso, el Toolkit registra el traspaso en el registro de eventos.
 
 **Si luego vuelve a sacar al robot es decisión tuya, no del Toolkit.** Desde la v1.46.2, un
-corte sin terminar solo se reanuda tras cargar cuando **Activar recarga automática y reanudación** está activado
-(**Ajustes → Recarga automática**, guardado en el robot), y sale al nivel de **«Reanudar tras cargar hasta»**
-que **tú** fijes. Con ese ajuste desactivado, el corte se queda aparcado hasta que lo reanudes tú mismo.
+corte sin terminar solo se reanuda tras cargar cuando **Recargar y reanudar** está activado
+(**Ajustes → Recargar y reanudar**, guardado en el robot): sale al nivel de **«Reanudar tras cargar hasta»**
+que **tú** fijes y, desde la v2.7.4, solo entre la Hora de inicio y la Hora de finalización del robot, igual que el propio robot.
+Con ese ajuste desactivado, el corte se queda aparcado hasta que lo reanudes tú mismo.
 
 **Acoplarse es una instrucción.** Si envías el robot a casa con el botón Estación, se queda en casa incluso
-con la recarga automática y reanudación activadas. Solo **Reanudar**, o iniciar un corte nuevo, lo vuelve a sacar.
-Antes de la v1.46.2, el Toolkit podía volver a sacarlo por su cuenta una vez cargado, incluso
+con Recargar y reanudar activado; desde la v2.7.4, también después de que el Toolkit se reinicie o se actualice, y un código
+de fallo en la estación nunca se «borra y reanuda» para sacarlo de ella. Solo **Reanudar**, o iniciar un corte nuevo, lo vuelve a sacar.
+Cuando otro Toolkit u otra aplicación sigue usando la misma cuenta de Lymow, el Toolkit no reinicia nada por su
+cuenta hasta que eso termine (un banner lo indica). Antes de la v1.46.2, el Toolkit podía volver a sacarlo por su cuenta una vez cargado, incluso
 cuando lo habías acoplado a propósito para sacarlo de la lluvia.
 
 ## 📡 Señal RTK débil (#15)

@@ -215,15 +215,17 @@ själv medan skärmen påstod något annat.
 Hur som helst antecknar Toolkit överlämningen i händelseloggen.
 
 **Om den sedan skickar ut klipparen igen är ditt beslut, inte Toolkits.** Från v1.46.2 återupptas en
-oavslutad klippning efter laddning bara när **Aktivera automatisk laddning och återupptagning** är
-påslaget (**Inställningar → Automatisk laddning**, lagrat på klipparen) — och den åker ut på **din**
-nivå ”Återuppta efter laddning till”. Med den inställningen av står klippningen parkerad tills du
-själv återupptar den.
+oavslutad klippning efter laddning bara när **Ladda & återuppta** är påslaget
+(**Inställningar → Ladda & återuppta**, lagrat på klipparen) — den åker ut på **din** nivå ”Återuppta efter
+laddning till”, och från v2.7.4 bara inom klipparens Starttid till Sluttid, precis som klipparen själv.
+Med den inställningen av står klippningen parkerad tills du själv återupptar den.
 
 **Dockning är en instruktion.** Om du skickar hem klipparen med Docka-knappen stannar den hemma även
-med automatisk laddning och återupptagning påslaget. Bara **Återuppta**, eller att starta en ny
-klippning, skickar ut den igen. Före v1.46.2 kunde Toolkit ta ut den igen på egen hand när den väl
-laddat — även när du dockat den med flit, för att få undan den från regnet.
+med Ladda & återuppta påslaget — från v2.7.4 även efter att Toolkit startats om eller uppdaterats, och en felkod
+i laddstationen blir aldrig ”kvitterad och återupptagen” så att den åker ut. Bara **Återuppta**, eller att starta en ny
+klippning, skickar ut den igen. När ett annat Toolkit eller en annan app fortsätter att använda samma Lymow-konto startar
+Toolkit inte om något på egen hand förrän det upphör (en banner talar om det). Före v1.46.2 kunde Toolkit ta ut den igen på egen hand när den väl laddat — även
+när du dockat den med flit, för att få undan den från regnet.
 
 ## 📡 Svag RTK-signal (#15)
 

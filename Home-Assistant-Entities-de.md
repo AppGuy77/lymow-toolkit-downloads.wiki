@@ -37,6 +37,23 @@ Wenn du **Steuerung** einschaltest, kommen die Mäher-Entität (Starten, Pausier
 
 ---
 
+## Entitätsnamen
+
+Die Entitäten des Mähers sind nach dem Mäher benannt: **`sensor.johnny_5_battery`**, `switch.johnny_5_led`,
+`lawn_mower.johnny_5_mower` (Leerzeichen werden zu Unterstrichen). Neue Entitäten bekommen diese Namen von selbst. Entitäten,
+die du schon hattest, behalten ihre alten Namen (wie `sensor.device_3ee0c0ecf1e4_battery`), bis du sie unter
+**Einstellungen → Home Assistant → Entitätsnamen** umbenennst:
+
+| | |
+|---|---|
+| **Vorschau** | Zeigt den alten und den neuen Namen jeder Entität, die Automatisierungen, Skripte, Szenen und Dashboards, die aktualisiert würden, und alles, was von Hand geändert werden muss. Ändert nichts. |
+| **Jetzt umbenennen** | Speichert eine Sicherung, benennt die Entitäten um (ihr Verlauf zieht mit um) und aktualisiert die Automatisierungen, Skripte, Szenen und Dashboards, die sie verwenden. Einträge, die in YAML-Dateien stehen, werden mit der genauen Änderung aufgeführt, die du von Hand vornehmen musst. |
+| **Herunterladen** | Speichert diese Einträge **so, wie sie jetzt sind** oder **mit den Mähernamen-IDs**, mit einer Liste aller alten und neuen Namen darunter zum Suchen und Ersetzen. |
+| **Wiederherstellen / Aktualisieren** | Spielt eine heruntergeladene (oder bearbeitete) Datei zurück in Home Assistant, nachdem gesichert wurde, was sie ersetzt. |
+
+Das Ausschalten von **Home Assistant & Automationen aktivieren** speichert zuerst dieselbe Sicherung; das Einschalten benennt die
+Entitäten nach dem Mäher und aktualisiert, was sie verwendet.
+
 ## Einschalten
 
 **Einstellungen → Home Assistant** hat zwei Container, jeder mit eigenem Schalter. **Handy-Benachrichtigungen** steht oben und

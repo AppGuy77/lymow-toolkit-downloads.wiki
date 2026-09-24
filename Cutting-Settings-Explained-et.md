@@ -131,7 +131,7 @@ Kõrge või kinnikasvanud muru jaoks — niida samu tsoone ühe käiguga mitu ko
 
 Nii saab kaheläbimiseline käik roomata läbi esimese läbimise Turbo peal ja 4 tolli kõrgusel ning seejärel lõpetada kiiremini ja vaiksemalt 2 tolli peal. Sinu tavaseaded pannakse käigu lõppedes automaatselt tagasi.
 
-**Ühest laadimisest suuremad tsoonid toimivad.** Kui aku saab poole läbimise pealt tühjaks, sõidab niiduk laadimisjaama, laeb end täis ja lõpetab selle läbimise ise (tema automaatse laadimise ja jätkamise käitumine) — käik jääb ootele ja järgmine läbimine saadetakse alles siis, kui praegune läbimine päriselt lõpeb. Ülevaade näitab „Läbimine 1/2 ootel — laeb“, kuni ta ootab. Kui automaatne laadimine ja jätkamine on niidukil väljas, ootab käik laadimisjaamas, kuni jätkad lõpetamata läbimist ise.
+**Ühest laadimisest suuremad tsoonid toimivad.** Kui aku saab poole läbimise pealt tühjaks, sõidab niiduk laadimisjaama, laeb end täis ja lõpetab selle läbimise ise (nii toimib tema „Laadimine ja jätkamine“) — käik jääb ootele ja järgmine läbimine saadetakse alles siis, kui praegune läbimine päriselt lõpeb. Ülevaade näitab „Läbimine 1/2 ootel — laeb“, kuni ta ootab. Kui „Laadimine ja jätkamine“ on niidukil väljas, ootab käik laadimisjaamas, kuni jätkad lõpetamata läbimist ise.
 
 ### Läbimise ristniitmine
 

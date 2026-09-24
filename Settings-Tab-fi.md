@@ -153,10 +153,21 @@ kiinteää poikkeamaa UTC:stä ympäri vuoden: New York pysyy vyöhykkeessä UTC
 millä poikkeamalla se juuri nyt on, ja varoittaa, kun kiinteä poikkeama on ajautunut tunnin päähän alueesi
 kelloista.
 
-## 🔋 Automaattinen lataus ✅
+## 🔋 Lataa ja jatka ✅
 
-Palaa latausasemalle akun ollessa vähissä ja jatka sitten leikkuuta ladattuna. Tämä on oikea leikkurin asetus,
-joten myös virallinen sovellus näkee sen.
+Virallisen sovelluksen **Lataa ja jatka** Toolkitin omilla akkutasoilla. Se on oikea leikkurin asetus, joten
+virallinen sovellus näkee myös jokaisen muutoksen.
+
+- **Lataa ja jatka** (kytkin) — päällä: leikkuri menee latausasemalle latautumaan paluutasollasi ja lähtee takaisin ulos
+  viimeistelemään leikkuun, kun akku saavuttaa jatkamistasosi. Pois: se leikkaa, kunnes akku on vähissä, ja jää latausasemalle.
+- **Aloitusaika / Päättymisaika** — leikkurin jatkamisaika paikallisessa ajassasi: latauksen jälkeen se lähtee takaisin ulos
+  vain näiden aikojen välillä, ja niiden ulkopuolella se odottaa seuraavaa alkamisaikaa. Ikkuna voi ylittää keskiyön (22:00–06:00);
+  00:00–23:59 tarkoittaa milloin tahansa.
+- **Palaa latausasemalle, kun** / **Jatka, kun ladattu** — 5–95 % 5 %:n askelin; jatkamistaso on aina paluutason yläpuolella.
+
+Paneeli näyttää sen, mitä leikkuri itse ilmoittaa. **Tallenna** odottaa, kunnes leikkuri on ilmoittanut nykyisen asetuksensa,
+lähettää koko asetuksen ja kertoo sitten, vahvistiko leikkuri sen. Toolkit noudattaa samoja aikoja, kun se
+lähettää leikkurin takaisin ulos latauksen jälkeen. Jos ajat näyttävät joskus harmailta Lymow-sovelluksessa, aseta ne vielä kerran.
 
 ## 🌐 Kieli 🧰
 

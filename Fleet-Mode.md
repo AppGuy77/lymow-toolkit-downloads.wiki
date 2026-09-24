@@ -60,7 +60,7 @@ Every command the fleet sends is logged in that mower's event log: "Command sent
 In Fleet Mode **Remote**, **Advanced Data** and **Settings** get a **Mower** selector at the top, listing the
 mowers at the selected location. Pick a mower and everything on the tab reloads for it: Remote reconnects its
 socket and camera, Advanced Data reloads every log and panel, Settings reloads its per-mower sections (Warnings &
-errors, Auto-recharge, Parameters, Maps). Changing the header location re-lists the selectors and moves each tab
+errors, Recharge & Resume, Parameters, Maps). Changing the header location re-lists the selectors and moves each tab
 to a mower at that location.
 
 ## The Calendar

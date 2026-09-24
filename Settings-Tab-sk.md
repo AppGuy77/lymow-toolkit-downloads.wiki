@@ -152,10 +152,21 @@ drží celý rok jeden pevný posun od UTC: New York zostane na UTC−05:00 aj v
 Panel zobrazuje posun, na ktorom je práve teraz, a upozorní vás, keď sa pevný posun odchýli o hodinu
 od hodín vášho regiónu.
 
-## 🔋 Automatické dobitie ✅
+## 🔋 Dobitie a pokračovanie ✅
 
-Zadokovanie pri nízkej batérii a potom pokračovanie v kosení po nabití. Je to skutočné nastavenie kosačky, takže ho
-vidí aj oficiálna aplikácia.
+Funkcia **Dobitie a pokračovanie** z oficiálnej aplikácie, s vlastnými úrovňami batérie Toolkitu. Je to skutočné nastavenie kosačky, takže
+aj oficiálna aplikácia vidí každú zmenu.
+
+- **Dobitie a pokračovanie** (prepínač) — zapnuté: kosačka pri vašej úrovni návratu zadokuje na nabitie a po dosiahnutí
+  vašej úrovne pokračovania znova vyjde dokončiť kosenie. Vypnuté: kosí, kým nie je batéria slabá, a zostane v stanici.
+- **Čas začiatku / Čas konca** — hodiny pokračovania kosačky vo vašom miestnom čase: po dobití vyjde znova von len
+  medzi nimi a mimo nich čaká na ďalší začiatok. Okno môže prechádzať cez polnoc (22:00 až 06:00);
+  00:00 až 23:59 znamená kedykoľvek.
+- **Návrat do stanice pri** / **Pokračovať po nabití na** — 5–95 % v krokoch po 5 %; úroveň pokračovania je vždy vyššia ako úroveň návratu.
+
+Panel ukazuje, čo hlási samotná kosačka. **Uložiť** počká, kým kosačka nenahlási svoje aktuálne nastavenie,
+odošle celé nastavenie a potom oznámi, či ho kosačka potvrdila. Toolkit dodržiava rovnaké hodiny, keď
+posiela kosačku po nabití znova von. Ak sa časy v aplikácii Lymow niekedy zobrazia sivé, nastavte ich ešte raz.
 
 ## 🌐 Jazyk 🧰
 

@@ -35,7 +35,11 @@ Varje kommando flottan skickar loggas i den klipparens händelselogg: "Kommando 
 
 ## Flikar per klippare
 
-I flottläge får **Fjärrstyrning**, **Avancerade data** och **Inställningar** en **Klippare**-väljare överst med klipparna på den valda platsen. Välj en klippare och allt på fliken laddas om för den: Fjärrstyrning återansluter sin socket och kamera, Avancerade data laddar om varje logg och panel, Inställningar laddar om sina avsnitt per klippare (Varningar & fel, Automatisk laddning, Parametrar, Kartor). Byter du plats i sidhuvudet fylls väljarna på nytt och varje flik flyttas till en klippare på den platsen.
+I flottläge får **Fjärrstyrning**, **Avancerade data** och **Inställningar** en **Klippare**-väljare överst med
+klipparna på den valda platsen. Välj en klippare och allt på fliken laddas om för den: Fjärrstyrning återansluter sin
+socket och kamera, Avancerade data laddar om varje logg och panel, Inställningar laddar om sina avsnitt per klippare (Varningar &
+fel, Ladda & återuppta, Parametrar, Kartor). Byter du plats i sidhuvudet fylls väljarna på nytt och varje flik flyttas
+till en klippare på den platsen.
 
 ## Kalendern
 

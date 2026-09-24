@@ -56,7 +56,7 @@ Cada comando que a frota envia é registado no registo de eventos desse robô: "
 Em Fleet Mode, **Remoto**, **Dados avançados** e **Definições** ganham um seletor **Robô** no topo, que lista os
 robôs da localização selecionada. Escolha um robô e tudo no separador recarrega para ele: o Remoto volta a ligar o seu
 socket e a câmara, os Dados avançados recarregam todos os registos e painéis, as Definições recarregam as suas secções por robô (Avisos e
-erros, Recarga automática, Parâmetros, Mapas). Mudar a localização no cabeçalho volta a listar os seletores e move cada separador
+erros, Recarregar e retomar, Parâmetros, Mapas). Mudar a localização no cabeçalho volta a listar os seletores e move cada separador
 para um robô dessa localização.
 
 ## O Calendário

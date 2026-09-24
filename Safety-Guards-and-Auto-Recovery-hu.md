@@ -213,14 +213,17 @@ hajtott haza, miközben a képernyő mást mutatott.
 Akárhogy is, a Toolkit rögzíti az átadást az eseménynaplóban.
 
 **Hogy ezután visszaküldi-e a fűnyírót, az az Ön döntése, nem a Toolkité.** A v1.46.2-től egy befejezetlen nyírás
-csak akkor folytatódik töltés után, ha az **Automatikus töltés és folytatás engedélyezése** be van kapcsolva
-(**Beállítások → Automatikus töltés**, a fűnyírón tárolva) — és az **Ön** „Folytatás, ha feltöltve eddig:”
-szintjén indul ki. Ha ez a beállítás ki van kapcsolva, a nyírás parkolva marad, amíg saját maga nem folytatja.
+csak akkor folytatódik töltés után, ha a **Töltés és folytatás** be van kapcsolva
+(**Beállítások → Töltés és folytatás**, a fűnyírón tárolva) — az **Ön** „Folytatás, ha feltöltve eddig:”
+szintjén indul ki, és a v2.7.4-től csak a fűnyíró Kezdési és Befejezési ideje között, ahogy maga a fűnyíró is.
+Ha ez a beállítás ki van kapcsolva, a nyírás parkolva marad, amíg saját maga nem folytatja.
 
-**A dokkolás utasítás.** Ha a Dokkolás gombbal hazaküldi a fűnyírót, otthon marad akkor is, ha az automatikus
-töltés és folytatás be van kapcsolva. Csak a **Folytatás** vagy egy új nyírás indítása küldi ki újra. A v1.46.2
-előtt a Toolkit magától kihozhatta, amint feltöltött — akkor is, ha Ön szándékosan dokkolta, hogy kimentse az
-esőből.
+**A dokkolás utasítás.** Ha a Dokkolás gombbal hazaküldi a fűnyírót, otthon marad akkor is, ha a Töltés és
+folytatás be van kapcsolva — a v2.7.4-től a Toolkit újraindulása vagy frissítése után is, és ha a töltőállomáson hibakódot
+jelez, a Toolkit soha nem „törli és folytatja”, hogy onnan kiküldje. Csak a **Folytatás** vagy egy új nyírás indítása küldi
+ki újra. Ha egy másik Toolkit vagy alkalmazás továbbra is ugyanazt a Lymow-fiókot használja, a Toolkit semmit sem indít újra
+magától, amíg ez véget nem ér (egy sáv jelzi ezt). A v1.46.2 előtt a Toolkit magától kihozhatta, amint feltöltött — akkor is,
+ha Ön szándékosan dokkolta, hogy kimentse az esőből.
 
 ## 📡 Gyenge RTK-jel (#15)
 

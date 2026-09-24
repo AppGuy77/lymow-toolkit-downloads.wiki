@@ -158,10 +158,21 @@ dělá vaše oblast, takže 8:00 večer zůstane 8:00 večer v létě i v zimě.
 celý rok jediný posun oproti UTC: New York zůstane na UTC−05:00 i v červenci. Panel ukazuje posun, na
 kterém je právě teď, a upozorní vás, když se pevný posun o hodinu rozejde s hodinami vaší oblasti.
 
-## 🔋 Automatické dobíjení ✅
+## 🔋 Nabít a pokračovat ✅
 
-Zadokovat při slabé baterii a po nabití v sekání pokračovat. Toto je skutečné nastavení sekačky,
-takže ho vidí i oficiální aplikace.
+Funkce **Nabít a pokračovat** z oficiální aplikace, s vlastními úrovněmi baterie Toolkitu. Je to skutečné nastavení sekačky,
+takže každou změnu vidí i oficiální aplikace.
+
+- **Nabít a pokračovat** (přepínač) — zapnuto: sekačka zajede nabíjet do stanice při vaší úrovni návratu, a jakmile dosáhne vaší úrovně
+  pro pokračování, znovu vyjede sekání dokončit. Vypnuto: seká, dokud není baterie slabá, a zůstane ve stanici.
+- **Čas spuštění / Čas ukončení** — hodiny pokračování sekačky ve vašem místním čase: po nabití vyjede zpět jen mezi
+  nimi a mimo ně čeká na další začátek. Okno může přesahovat půlnoc (22:00 až 06:00);
+  00:00 až 23:59 znamená kdykoli.
+- **Vrátit do stanice při** / **Pokračovat po nabití na** — 5–95 % v krocích po 5 %; pokračování je vždy nad návratem.
+
+Panel ukazuje, co hlásí sama sekačka. **Uložit** počká, dokud sekačka nenahlásí své aktuální nastavení,
+odešle celé nastavení a pak oznámí, zda ho sekačka potvrdila. Toolkit dodržuje stejné hodiny, když
+sekačku po nabití posílá zpět ven. Pokud by časy v aplikaci Lymow někdy vypadaly zašedlé, nastavte je ještě jednou.
 
 ## 🌐 Jazyk 🧰
 

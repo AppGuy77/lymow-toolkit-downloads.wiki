@@ -213,13 +213,16 @@ o ecrã dizia o contrário.
 De qualquer forma, o Toolkit regista a passagem de controlo no registo de eventos.
 
 **Se depois manda o robô sair de novo é decisão sua, não do Toolkit.** A partir da v1.46.2, um
-corte por terminar só é retomado depois de carregar quando **Ativar recarregar e retomar** está ligado
-(**Definições → Recarga automática**, guardado no robô) — e sai ao **seu** nível de «Retomar após carregar até».
+corte por terminar só é retomado depois de carregar quando **Recarregar e retomar** está ligado
+(**Definições → Recarregar e retomar**, guardado no robô) — sai ao **seu** nível de «Retomar após
+carregar até» e, a partir da v2.7.4, só entre a Hora de início e a Hora de fim do robô, tal como o próprio robô.
 Com essa definição desligada, o corte fica estacionado até que o retome você mesmo.
 
 **Acoplar é uma instrução.** Se mandar o robô para casa com o botão Acoplar, ele fica em casa mesmo
-com o recarregar e retomar ligado. Só **Retomar**, ou iniciar um novo corte, o manda sair
-de novo. Antes da v1.46.2 o Toolkit podia mandá-lo sair por si próprio depois de carregar — incluindo
+com o Recarregar e retomar ligado — a partir da v2.7.4 também depois de o Toolkit reiniciar ou ser atualizado, e um código
+de falha na estação nunca é «limpo e retomado» para o tirar de lá. Só **Retomar**, ou iniciar um novo corte, o manda sair
+de novo. Quando outro Toolkit ou aplicação continua a usar a mesma conta Lymow, o Toolkit não reinicia nada por si próprio
+até isso terminar (uma faixa de aviso indica-o). Antes da v1.46.2 o Toolkit podia mandá-lo sair por si próprio depois de carregar — incluindo
 quando o tinha acoplado de propósito, para o pôr fora da chuva.
 
 ## 📡 Sinal RTK fraco (#15)

@@ -37,6 +37,23 @@ Att slå på **styrning** lägger till klipparentiteten (starta, pausa, docka), 
 
 ---
 
+## Entitetsnamn
+
+Klipparens entiteter namnges efter klipparen: **`sensor.johnny_5_battery`**, `switch.johnny_5_led`,
+`lawn_mower.johnny_5_mower` (mellanslag blir understreck). Nya entiteter får de här namnen av sig själva. Entiteter du
+redan hade behåller sina gamla namn (som `sensor.device_3ee0c0ecf1e4_battery`) tills du byter namn på dem under
+**Inställningar → Home Assistant → Entitetsnamn**:
+
+| | |
+|---|---|
+| **Förhandsgranska** | Visar varje entitets gamla och nya namn, de automationer, skript, scener och instrumentpaneler som skulle uppdateras, och allt som måste ändras för hand. Ändrar ingenting. |
+| **Byt namn nu** | Sparar en säkerhetskopia, byter namn på entiteterna (deras historik följer med) och uppdaterar de automationer, skript, scener och instrumentpaneler som använder dem. Objekt som ligger i YAML-filer listas med exakt den ändring som ska göras för hand. |
+| **Ladda ner** | Sparar de objekten **som de är nu** eller **med id:n efter klipparens namn**, med en lista över varje gammalt och nytt namn nedanför för sök och ersätt. |
+| **Återställ / Uppdatera** | Lägger tillbaka en nedladdad (eller redigerad) fil i Home Assistant, efter att ha säkerhetskopierat det den ersätter. |
+
+Att stänga av **Aktivera Home Assistant & automationer** sparar först samma säkerhetskopia; att slå på den namnger
+entiteterna efter klipparen och uppdaterar det som använder dem.
+
 ## Slå på det
 
 **Inställningar → Home Assistant** har två behållare, var och en med egen brytare. **Telefonaviseringar** ligger överst och

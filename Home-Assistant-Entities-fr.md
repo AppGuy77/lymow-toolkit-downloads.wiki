@@ -37,6 +37,23 @@ Activer le **contrôle** ajoute l'entité tondeuse (démarrer, pause, station), 
 
 ---
 
+## Noms des entités
+
+Les entités de la tondeuse portent le nom de la tondeuse : **`sensor.johnny_5_battery`**, `switch.johnny_5_led`,
+`lawn_mower.johnny_5_mower` (les espaces deviennent des tirets bas). Les nouvelles entités reçoivent ces noms d'elles-mêmes. Les entités que vous
+aviez déjà gardent leurs anciens noms (comme `sensor.device_3ee0c0ecf1e4_battery`) jusqu'à ce que vous les renommiez dans
+**Réglages → Home Assistant → Noms des entités** :
+
+| | |
+|---|---|
+| **Prévisualiser** | Affiche l'ancien et le nouveau nom de chaque entité, les automatisations, scripts, scènes et tableaux de bord qui seraient mis à jour, et tout ce qui doit être modifié à la main. Ne change rien. |
+| **Renommer maintenant** | Enregistre une sauvegarde, renomme les entités (leur historique les suit) et met à jour les automatisations, scripts, scènes et tableaux de bord qui les utilisent. Les éléments conservés dans des fichiers YAML sont listés avec la modification exacte à faire à la main. |
+| **Télécharger** | Enregistre ces éléments **en l'état** ou **avec les identifiants au nom de la tondeuse**, avec en dessous la liste de chaque ancien et nouveau nom pour un rechercher-remplacer. |
+| **Restaurer / Mettre à jour** | Remet un fichier téléchargé (ou modifié) dans Home Assistant, après avoir sauvegardé ce qu'il remplace. |
+
+Désactiver **Activer Home Assistant et les automatisations** enregistre d'abord la même sauvegarde ; l'activer donne aux
+entités le nom de la tondeuse et met à jour ce qui les utilise.
+
 ## Activation
 
 **Réglages → Home Assistant** comporte deux cadres, chacun avec son propre interrupteur. **Notifications sur téléphone** est en haut et

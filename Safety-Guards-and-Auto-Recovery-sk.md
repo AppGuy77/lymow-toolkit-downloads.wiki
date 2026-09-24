@@ -215,14 +215,16 @@ naďalej sama vozila domov, hoci obrazovka hovorila opak.
 Tak či onak, Toolkit zaznamená toto odovzdanie do denníka udalostí.
 
 **Či potom kosačku znova pošle von, je vaše rozhodnutie, nie Toolkitu.** Od verzie v1.46.2 sa
-nedokončené kosenie po nabití obnoví len vtedy, keď je zapnutá možnosť **Povoliť automatické dobitie
-a pokračovanie** (**Nastavenia → Automatické dobitie**, uložené na kosačke) — a vyjde na **vašej**
-úrovni „Pokračovať po nabití na“. S vypnutým týmto nastavením zostane kosenie zaparkované, kým ho
-sami neobnovíte.
+nedokončené kosenie po nabití obnoví len vtedy, keď je zapnuté **Dobitie a pokračovanie**
+(**Nastavenia → Dobitie a pokračovanie**, uložené na kosačke) — vyjde na **vašej** úrovni „Pokračovať po
+nabití na“ a od verzie v2.7.4 len v rámci Času začiatku až Času konca kosačky, rovnako ako samotná kosačka.
+S vypnutým týmto nastavením zostane kosenie zaparkované, kým ho sami neobnovíte.
 
 **Dokovanie je pokyn.** Ak pošlete kosačku domov tlačidlom Do stanice, zostane doma aj so zapnutým
-automatickým dobitím a pokračovaním. Von ju znova pošle len **Pokračovať** alebo spustenie nového
-kosenia. Pred verziou v1.46.2 mohol Toolkit vyviezť kosačku von sám, len čo sa nabila — vrátane
+Dobitím a pokračovaním — od verzie v2.7.4 aj po reštarte alebo aktualizácii Toolkitu a chybový
+kód v stanici ju nikdy nevyvedie von cez „vymazanie a pokračovanie“. Von ju znova pošle len **Pokračovať** alebo spustenie nového
+kosenia. Keď iný Toolkit alebo aplikácia naďalej používa rovnaký účet Lymow, Toolkit sám nič nereštartuje,
+kým to neskončí (oznámi to pruh s upozornením). Pred verziou v1.46.2 mohol Toolkit vyviezť kosačku von sám, len čo sa nabila — vrátane
 prípadu, keď ste ju zadokovali zámerne, aby ste ju dostali z dažďa.
 
 ## 📡 Slabý signál RTK (#15)

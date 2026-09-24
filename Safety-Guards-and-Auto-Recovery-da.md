@@ -212,13 +212,16 @@ skærmen sagde noget andet.
 Uanset hvad registrerer Toolkit overdragelsen i hændelsesloggen.
 
 **Om den så sender plæneklipperen ud igen, er din beslutning, ikke Toolkits.** Fra v1.46.2 genoptages en
-ufærdig klipning først efter opladning, når **Slå Genoplad og genoptag automatisk til** er slået til
-(**Indstillinger → Genoplad automatisk**, gemt på plæneklipperen) — og den kører ud ved **dit** „Genoptag efter
-opladning til“-niveau. Med den indstilling slået fra bliver klipningen parkeret, indtil du selv genoptager den.
+ufærdig klipning først efter opladning, når **Genoplad og genoptag** er slået til
+(**Indstillinger → Genoplad og genoptag**, gemt på plæneklipperen) — den kører ud ved **dit** „Genoptag efter
+opladning til“-niveau, og fra v2.7.4 kun inden for plæneklipperens Starttidspunkt til Sluttidspunkt, ligesom plæneklipperen selv.
+Med den indstilling slået fra bliver klipningen parkeret, indtil du selv genoptager den.
 
 **At sende til ladestationen er en instruktion.** Hvis du sender plæneklipperen hjem med Ladestation-knappen, bliver den hjemme selv
-med Genoplad og genoptag automatisk slået til. Kun **Genoptag** eller det at starte en ny klipning sender den ud
-igen. Før v1.46.2 kunne Toolkit selv bringe den ud igen, når den havde ladet op — også
+med Genoplad og genoptag slået til — fra v2.7.4 også efter at Toolkit genstarter eller opdateres, og en fejlkode
+på ladestationen bliver aldrig „ryddet og genoptaget“ for at sende den ud derfra. Kun **Genoptag** eller det at starte en ny klipning sender den
+ud igen. Når et andet Toolkit eller en anden app bliver ved med at bruge den samme Lymow-konto, genstarter Toolkit intet af
+sig selv, før det ophører (et banner siger det). Før v1.46.2 kunne Toolkit selv bringe den ud igen, når den havde ladet op — også
 når du bevidst havde sendt den til ladestationen for at få den ud af regnen.
 
 ## 📡 Svagt RTK-signal (#15)

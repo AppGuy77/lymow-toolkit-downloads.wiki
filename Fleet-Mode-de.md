@@ -35,7 +35,7 @@ Jeder Befehl, den die Flotte sendet, wird im Ereignisprotokoll dieses Mähers fe
 
 ## Tabs pro Mäher
 
-Im Flottenmodus bekommen **Fernsteuerung**, **Erweiterte Daten** und **Einstellungen** oben eine **Mäher**-Auswahl mit den Mähern am gewählten Standort. Wählen Sie einen Mäher und alles auf dem Tab lädt für ihn neu: Fernsteuerung verbindet Socket und Kamera neu, Erweiterte Daten lädt jedes Protokoll und Panel neu, Einstellungen lädt seine Abschnitte pro Mäher neu (Warnungen & Fehler, Auto-Aufladen, Parameter, Karten). Ein Standortwechsel in der Kopfzeile füllt die Auswahlen neu und setzt jeden Tab auf einen Mäher dieses Standorts.
+Im Flottenmodus bekommen **Fernsteuerung**, **Erweiterte Daten** und **Einstellungen** oben eine **Mäher**-Auswahl mit den Mähern am gewählten Standort. Wählen Sie einen Mäher und alles auf dem Tab lädt für ihn neu: Fernsteuerung verbindet Socket und Kamera neu, Erweiterte Daten lädt jedes Protokoll und Panel neu, Einstellungen lädt seine Abschnitte pro Mäher neu (Warnungen & Fehler, Aufladen & Fortsetzen, Parameter, Karten). Ein Standortwechsel in der Kopfzeile füllt die Auswahlen neu und setzt jeden Tab auf einen Mäher dieses Standorts.
 
 ## Der Kalender
 

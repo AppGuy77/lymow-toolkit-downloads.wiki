@@ -37,6 +37,23 @@ Ligar o **controlo** adiciona a entidade do robô (iniciar, pausar, acoplar), Es
 
 ---
 
+## Nomes das entidades
+
+As entidades do robô têm o nome do robô: **`sensor.johnny_5_battery`**, `switch.johnny_5_led`,
+`lawn_mower.johnny_5_mower` (os espaços passam a sublinhados). As entidades novas recebem estes nomes automaticamente. As entidades que
+já tinha mantêm os nomes antigos (como `sensor.device_3ee0c0ecf1e4_battery`) até as renomear em
+**Definições → Home Assistant → Nomes das entidades**:
+
+| | |
+|---|---|
+| **Pré-visualizar** | Mostra o nome antigo e o novo de cada entidade, as automações, scripts, cenas e painéis que seriam atualizados e tudo o que tem de ser alterado à mão. Não altera nada. |
+| **Renomear agora** | Guarda uma cópia de segurança, renomeia as entidades (o histórico acompanha-as) e atualiza as automações, scripts, cenas e painéis que as usam. Os itens guardados em ficheiros YAML são listados com a alteração exata a fazer à mão. |
+| **Transferir** | Guarda esses itens **tal como estão agora** ou **com os IDs baseados no nome do robô**, com uma lista de todos os nomes antigos e novos por baixo para localizar e substituir. |
+| **Restaurar / Atualizar** | Volta a colocar no Home Assistant um ficheiro transferido (ou editado), depois de fazer uma cópia de segurança do que substitui. |
+
+Desligar **Ativar Home Assistant e automações** guarda primeiro a mesma cópia de segurança; ligá-lo dá às
+entidades o nome do robô e atualiza o que as usa.
+
 ## Ligar
 
 **Definições → Home Assistant** tem dois contentores, cada um com o seu próprio interruptor. **Notificações no telemóvel** está em cima e

@@ -152,10 +152,21 @@ Toolkit mantiene un único desfase respecto a UTC todo el año: Nueva York se qu
 panel muestra el desfase en el que está ahora mismo y te avisa cuando un desfase fijo se ha desviado una hora
 respecto a los relojes de tu región.
 
-## 🔋 Recarga automática ✅
+## 🔋 Recargar y reanudar ✅
 
-Acoplar con la batería baja y luego reanudar el corte cuando esté cargada. Es un ajuste real del robot, así que
-la aplicación oficial también lo ve.
+La función **Recargar y reanudar** de la aplicación oficial, con los niveles de batería propios del Toolkit. Es un ajuste real del robot, así que
+la aplicación oficial también ve cada cambio.
+
+- **Recargar y reanudar** (interruptor) — activado: el robot vuelve a la estación a cargar al llegar a tu nivel de retorno y vuelve a salir a terminar
+  el corte en cuanto alcanza tu nivel de reanudación. Desactivado: corta hasta que la batería está baja y se queda en la estación.
+- **Hora de inicio / Hora de finalización** — el horario de reanudación del robot, en tu hora local: tras recargar solo vuelve a salir
+  entre esas dos horas, y fuera de ellas espera al siguiente inicio. Una franja puede cruzar la medianoche (de 22:00 a 06:00);
+  de 00:00 a 23:59 significa a cualquier hora.
+- **Volver a la estación al** / **Reanudar tras cargar hasta** — del 5 al 95 % en pasos del 5 %; la reanudación siempre queda por encima del retorno.
+
+El panel muestra lo que informa el propio robot. **Guardar** espera a que el robot haya informado de su ajuste actual,
+envía el ajuste completo y luego indica si el robot lo ha confirmado. El Toolkit respeta el mismo horario cuando
+vuelve a sacar al robot tras una carga. Si alguna vez las horas aparecen en gris en la aplicación de Lymow, vuelve a fijarlas.
 
 ## 🌐 Idioma 🧰
 

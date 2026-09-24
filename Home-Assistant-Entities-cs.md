@@ -36,6 +36,23 @@ Zapnutí **ovládání** přidá entitu sekačky (start, pauza, dokování), Do 
 
 ---
 
+## Názvy entit
+
+Entity sekačky jsou pojmenované podle sekačky: **`sensor.johnny_5_battery`**, `switch.johnny_5_led`,
+`lawn_mower.johnny_5_mower` (mezery se mění na podtržítka). Nové entity dostanou tyto názvy samy. Entity, které
+jste už měli, si ponechají staré názvy (například `sensor.device_3ee0c0ecf1e4_battery`), dokud je nepřejmenujete v
+**Nastavení → Home Assistant → Názvy entit**:
+
+| | |
+|---|---|
+| **Náhled** | Zobrazí starý a nový název každé entity, automatizace, skripty, scény a přehledy, které by se aktualizovaly, a vše, co je třeba změnit ručně. Nic nemění. |
+| **Přejmenovat nyní** | Uloží zálohu, přejmenuje entity (jejich historie se přesune s nimi) a aktualizuje automatizace, skripty, scény a přehledy, které je používají. Položky uložené v souborech YAML se vypíšou s přesnou změnou, kterou je třeba provést ručně. |
+| **Stáhnout** | Uloží tyto položky **tak, jak jsou nyní**, nebo **s ID podle názvu sekačky**, a pod nimi seznam všech starých a nových názvů pro hledání a nahrazení. |
+| **Obnovit / Aktualizovat** | Vrátí stažený (nebo upravený) soubor zpět do Home Assistantu poté, co zazálohuje to, co nahrazuje. |
+
+Vypnutí **Zapnout Home Assistant a automatizace** nejprve uloží stejnou zálohu; zapnutí pojmenuje
+entity podle sekačky a aktualizuje to, co je používá.
+
 ## Zapnutí
 
 **Nastavení → Home Assistant** má dva rámečky, každý s vlastním přepínačem. **Oznámení do telefonu** jsou nahoře a

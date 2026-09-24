@@ -35,7 +35,7 @@ Iga pargi saadetud käsk logitakse selle niiduki sündmuste logisse: "Käsk saad
 
 ## Niidukipõhised vahekaardid
 
-Pargirežiimis saavad **Kaugjuhtimine**, **Täpsemad andmed** ja **Seaded** ülaossa **Niiduki** valija valitud asukoha niidukitega. Vali niiduk ja kõik vahekaardil laaditakse tema jaoks uuesti: Kaugjuhtimine ühendab uuesti oma socketi ja kaamera, Täpsemad andmed laadib uuesti iga logi ja paneeli, Seaded laadib uuesti oma niidukipõhised jaotised (Hoiatused ja vead, Automaatlaadimine, Parameetrid, Kaardid). Asukoha muutmine päises täidab valijad uuesti ja viib iga vahekaardi selle asukoha niidukile.
+Pargirežiimis saavad **Kaugjuhtimine**, **Täpsemad andmed** ja **Seaded** ülaossa **Niiduki** valija valitud asukoha niidukitega. Vali niiduk ja kõik vahekaardil laaditakse tema jaoks uuesti: Kaugjuhtimine ühendab uuesti oma socketi ja kaamera, Täpsemad andmed laadib uuesti iga logi ja paneeli, Seaded laadib uuesti oma niidukipõhised jaotised (Hoiatused ja vead, Laadimine ja jätkamine, Parameetrid, Kaardid). Asukoha muutmine päises täidab valijad uuesti ja viib iga vahekaardi selle asukoha niidukile.
 
 ## Kalender
 

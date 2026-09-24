@@ -159,10 +159,21 @@ Toolkit ištisus metus laiko vieną poslinkį nuo UTC: Niujorkas lieka UTC−05:
 Skydelis rodo poslinkį, kuriuo jis dabar veikia, ir įspėja, kai fiksuotas poslinkis valanda nukrypo
 nuo jūsų regiono laikrodžių.
 
-## 🔋 Automatinis įkrovimas ✅
+## 🔋 Įkrovimas ir tęsimas ✅
 
-Grįžta į stotelę esant žemam akumuliatoriaus lygiui, tada tęsia pjovimą įkrovus. Tai tikras vejapjovės nustatymas, todėl
-oficiali programėlė jį irgi mato.
+Oficialios programėlės **Įkrovimas ir tęsimas**, tik su Toolkit savais akumuliatoriaus lygiais. Tai tikras vejapjovės nustatymas, todėl
+oficiali programėlė irgi mato kiekvieną pakeitimą.
+
+- **Įkrovimas ir tęsimas** (jungiklis) — įjungta: vejapjovė grįžta į stotelę įsikrauti, kai pasiekiamas jūsų grįžimo lygis, ir vėl išvažiuoja baigti
+  pjovimo, kai pasiekia jūsų tęsimo lygį. Išjungta: ji pjauna, kol akumuliatorius nusenka, ir lieka stotelėje.
+- **Pradžios laikas / Pabaigos laikas** — vejapjovės tęsimo valandos, jūsų vietos laiku: įsikrovusi ji vėl išvažiuoja tik
+  tarp jų, o už jų ribų laukia kitos pradžios. Langas gali kirsti vidurnaktį (nuo 22:00 iki 06:00);
+  nuo 00:00 iki 23:59 reiškia bet kuriuo metu.
+- **Grįžti į stotelę, kai** / **Tęsti įkrovus iki** — 5–95% 5% žingsniais; tęsimo lygis visada didesnis už grįžimo lygį.
+
+Skydelis rodo tai, ką praneša pati vejapjovė. **Išsaugoti** laukia, kol vejapjovė praneš savo dabartinį nustatymą,
+išsiunčia visą nustatymą ir tada praneša, ar vejapjovė jį patvirtino. Toolkit laikosi tų pačių valandų, kai
+po įkrovimo vėl išsiunčia vejapjovę pjauti. Jei Lymow programėlėje laikai kada nors atrodo pilki, nustatykite juos dar kartą.
 
 ## 🌐 Kalba 🧰
 

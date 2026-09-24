@@ -172,10 +172,10 @@ Takže dvouprůjezdový běh se může prvním průjezdem plazit na Turbo a 4" a
 tišeji na 2". Vaše běžná nastavení se po skončení běhu automaticky vrátí zpět.
 
 **Zóny větší než jedno nabití fungují.** Pokud baterie během průjezdu klesne, sekačka zadokuje,
-dobije a ten průjezd si dokončí sama (její chování Automatické dobíjení a pokračování) — běh vydrží a
+dobije a ten průjezd si dokončí sama (chování její funkce Nabít a pokračovat) — běh vydrží a
 další průjezd se odešle až tehdy, když ten aktuální opravdu skončí. Přehled během čekání ukazuje
-„Průjezd 1 z 2 pozastaven — dobíjí se“. Pokud je Automatické dobíjení a pokračování na sekačce
-vypnuté, běh čeká u stanice, dokud nedokončený průjezd neobnovíte sami.
+„Průjezd 1 z 2 pozastaven — dobíjí se“. Pokud je funkce Nabít a pokračovat na sekačce
+vypnutá, běh čeká u stanice, dokud nedokončený průjezd neobnovíte sami.
 
 ### Křížové sekání u průjezdu
 

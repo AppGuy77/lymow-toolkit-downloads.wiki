@@ -172,9 +172,9 @@ Taigi dviejų praėjimų ėjimas gali šliaužti per pirmąjį praėjimą Turbo 
 ties 2". Jūsų įprasti nustatymai automatiškai grąžinami, kai ėjimas baigiasi.
 
 **Už vieną įkrovimą didesnės zonos veikia.** Jei akumuliatorius išsikrauna praėjimo viduryje, vejapjovė grįžta į stotelę,
-įsikrauna ir baigia tą praėjimą pati (jos automatinio įsikrovimo ir tęsimo elgsena) — ėjimas laikomas, o
+įsikrauna ir baigia tą praėjimą pati (jos nustatymo „Įkrovimas ir tęsimas“ elgsena) — ėjimas laikomas, o
 kitas praėjimas siunčiamas tik tada, kai dabartinis praėjimas tikrai baigiasi. Apžvalgoje rodoma
-„1 praėjimas iš 2 sulaikytas — kraunasi“, kol ji laukia. Jei vejapjovėje automatinis įsikrovimas ir tęsimas išjungti,
+„1 praėjimas iš 2 sulaikytas — kraunasi“, kol ji laukia. Jei vejapjovėje nustatymas „Įkrovimas ir tęsimas“ išjungtas,
 ėjimas laukia prie stotelės, kol patys tęsite nebaigtą praėjimą.
 
 ### Kryžminis praėjimas

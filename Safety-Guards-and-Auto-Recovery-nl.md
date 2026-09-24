@@ -213,13 +213,16 @@ het scherm iets anders zei.
 Hoe dan ook legt de Toolkit de overdracht vast in het gebeurtenislogboek.
 
 **Of hij de maaier daarna weer naar buiten stuurt, is jouw beslissing, niet die van de Toolkit.** Vanaf v1.46.2 wordt een
-onafgemaakte maaibeurt na het opladen alleen hervat als **Automatisch opladen & hervatten aan** is ingeschakeld
-(**Instellingen → Automatisch bijladen**, opgeslagen op de maaier) — en hij vertrekt bij **jouw** niveau van „Hervatten na
-opladen tot”. Staat die instelling uit, dan blijft de maaibeurt geparkeerd totdat je hem zelf hervat.
+onafgemaakte maaibeurt na het opladen alleen hervat als **Opladen & hervatten** is ingeschakeld
+(**Instellingen → Opladen & hervatten**, opgeslagen op de maaier) — hij vertrekt bij **jouw** niveau van „Hervatten na
+opladen tot”, en vanaf v2.7.4 alleen tussen de Starttijd en de Eindtijd van de maaier, net als de maaier zelf.
+Staat die instelling uit, dan blijft de maaibeurt geparkeerd totdat je hem zelf hervat.
 
 **Naar het laadstation sturen is een opdracht.** Als je de maaier met de knop Laadstation naar huis stuurt, blijft hij thuis, ook
-met automatisch opladen & hervatten aan. Alleen **Hervatten**, of een nieuwe maaibeurt starten, stuurt hem weer
-naar buiten. Vóór v1.46.2 kon de Toolkit hem na het opladen uit zichzelf weer naar buiten sturen — ook
+met Opladen & hervatten aan — vanaf v2.7.4 ook nadat de Toolkit opnieuw is opgestart of is bijgewerkt, en een storingscode
+op het laadstation wordt nooit „gewist en hervat” om hem weer naar buiten te sturen. Alleen **Hervatten**, of een nieuwe maaibeurt starten, stuurt hem
+weer naar buiten. Als een andere Toolkit of app hetzelfde Lymow-account blijft gebruiken, herstart de Toolkit uit zichzelf niets
+totdat dat stopt (een banner meldt dat). Vóór v1.46.2 kon de Toolkit hem na het opladen uit zichzelf weer naar buiten sturen — ook
 als je hem bewust naar het laadstation had gestuurd, om hem uit de regen te halen.
 
 ## 📡 Zwak RTK-signaal (#15)

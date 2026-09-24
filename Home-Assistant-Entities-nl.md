@@ -37,6 +37,23 @@ schone trigger voor de garagedeur, veel beter dan gokken op basis van alleen de 
 
 ---
 
+## Entiteitsnamen
+
+De entiteiten van de maaier worden naar de maaier genoemd: **`sensor.johnny_5_battery`**, `switch.johnny_5_led`,
+`lawn_mower.johnny_5_mower` (spaties worden underscores). Nieuwe entiteiten krijgen deze namen vanzelf. Entiteiten die je
+al had, houden hun oude namen (zoals `sensor.device_3ee0c0ecf1e4_battery`) totdat je ze hernoemt in
+**Instellingen → Home Assistant → Entiteitsnamen**:
+
+| | |
+|---|---|
+| **Voorbeeld** | Toont de oude en de nieuwe naam van elke entiteit, de automatiseringen, scripts, scènes en dashboards die bijgewerkt zouden worden, en alles wat met de hand gewijzigd moet worden. Wijzigt niets. |
+| **Nu hernoemen** | Slaat een back-up op, hernoemt de entiteiten (hun geschiedenis gaat met ze mee) en werkt de automatiseringen, scripts, scènes en dashboards bij die ze gebruiken. Items die in YAML-bestanden staan, worden vermeld met de exacte wijziging die je met de hand moet maken. |
+| **Downloaden** | Slaat die items op **zoals ze nu zijn** of **met de maaiernaam-id's**, met daaronder een lijst van elke oude en nieuwe naam om te zoeken en te vervangen. |
+| **Herstellen / Bijwerken** | Zet een gedownload (of bewerkt) bestand terug in Home Assistant, nadat er een back-up is gemaakt van wat het vervangt. |
+
+Zet je **Home Assistant & automatiseringen inschakelen** uit, dan wordt eerst dezelfde back-up opgeslagen; zet je het aan, dan worden de
+entiteiten naar de maaier genoemd en wordt bijgewerkt wat ze gebruikt.
+
 ## Aanzetten
 
 **Instellingen → Home Assistant** heeft twee vakken, elk met een eigen schakelaar. **Telefoonmeldingen** staat bovenaan en

@@ -56,7 +56,7 @@ Kiekviena parko išsiųsta komanda registruojama to roboto įvykių žurnale: �
 Fleet Mode režimu **Nuotolinis**, **Išplėstiniai duomenys** ir **Nustatymai** viršuje gauna **Roboto** selektorių, kuriame išvardyti
 pasirinktos vietos robotai. Pasirinkite robotą ir viskas skirtuke perkraunama jam: Nuotolinis iš naujo prijungia savo
 lizdą ir kamerą, Išplėstiniai duomenys perkrauna kiekvieną žurnalą ir skydelį, Nustatymai perkrauna savo atskiro roboto skiltis (Įspėjimai ir
-klaidos, Automatinis įkrovimas, Parametrai, Žemėlapiai). Pakeitus antraštės vietą, selektoriai sudaromi iš naujo ir kiekvienas skirtukas perkeliamas
+klaidos, Įkrovimas ir tęsimas, Parametrai, Žemėlapiai). Pakeitus antraštės vietą, selektoriai sudaromi iš naujo ir kiekvienas skirtukas perkeliamas
 prie tos vietos roboto.
 
 ## Kalendorius

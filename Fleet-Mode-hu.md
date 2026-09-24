@@ -35,7 +35,11 @@ Minden parancs, amit a flotta küld, annak a fűnyírónak az eseménynaplójáb
 
 ## Fűnyírónkénti lapok
 
-Flottamódban a **Távirányítás**, a **Részletes adatok** és a **Beállítások** lap tetején egy **Fűnyíró** választó jelenik meg a kiválasztott helyszín fűnyíróival. Válasszon egy fűnyírót, és a lapon minden újratöltődik hozzá: a Távirányítás újracsatlakoztatja a socketet és a kamerát, a Részletes adatok újratölt minden naplót és panelt, a Beállítások újratölti fűnyírónkénti szakaszait (Figyelmeztetések és hibák, Automatikus töltés, Paraméterek, Térképek). A helyszín módosítása a fejlécben újralistázza a választókat, és minden lapot az adott helyszín egyik fűnyírójára állít.
+Flottamódban a **Távirányítás**, a **Részletes adatok** és a **Beállítások** lap tetején egy **Fűnyíró** választó jelenik meg a
+kiválasztott helyszín fűnyíróival. Válasszon egy fűnyírót, és a lapon minden újratöltődik hozzá: a Távirányítás újracsatlakoztatja a
+socketet és a kamerát, a Részletes adatok újratölt minden naplót és panelt, a Beállítások újratölti fűnyírónkénti szakaszait (Figyelmeztetések és
+hibák, Töltés és folytatás, Paraméterek, Térképek). A helyszín módosítása a fejlécben újralistázza a választókat, és minden lapot
+az adott helyszín egyik fűnyírójára állít.
 
 ## A naptár
 

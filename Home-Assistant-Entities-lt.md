@@ -32,6 +32,23 @@ Du naudingiausi yra **Dabartinė zona** ir **Dabartinis koridorius**. Vejapjovė
 
 ---
 
+## Objektų pavadinimai
+
+Vejapjovės objektai pavadinami pagal vejapjovę: **`sensor.johnny_5_battery`**, `switch.johnny_5_led`,
+`lawn_mower.johnny_5_mower` (tarpai virsta pabraukimo brūkšniais). Nauji objektai tokius pavadinimus gauna patys. Jau turėti
+objektai išlaiko senus pavadinimus (pvz., `sensor.device_3ee0c0ecf1e4_battery`), kol jų nepervadinsite skiltyje
+**Nustatymai → Home Assistant → Objektų pavadinimai**:
+
+| | |
+|---|---|
+| **Peržiūra** | Rodo kiekvieno objekto seną ir naują pavadinimą, automatizacijas, scenarijus, scenas ir valdymo skydelius, kurie būtų atnaujinti, ir viską, ką reikia pakeisti rankiniu būdu. Nieko nekeičia. |
+| **Pervadinti dabar** | Išsaugo atsarginę kopiją, pervadina objektus (jų istorija perkeliama kartu) ir atnaujina juos naudojančias automatizacijas, scenarijus, scenas ir valdymo skydelius. YAML failuose laikomi elementai išvardijami su tiksliu pakeitimu, kurį reikia atlikti rankiniu būdu. |
+| **Atsisiųsti** | Išsaugo tuos elementus **tokius, kokie yra dabar** arba **su ID pagal vejapjovės pavadinimą**, o po jais pateikiamas kiekvieno seno ir naujo pavadinimo sąrašas paieškai ir pakeitimui. |
+| **Atkurti / atnaujinti** | Grąžina atsisiųstą (arba redaguotą) failą į Home Assistant, prieš tai sukūrus atsarginę kopiją to, ką jis pakeičia. |
+
+Išjungus **Įjungti Home Assistant ir automatizacijas**, pirmiausia išsaugoma ta pati atsarginė kopija; įjungus objektai pavadinami
+pagal vejapjovę ir atnaujinama tai, kas juos naudoja.
+
 ## Įjungimas
 
 **Nustatymai → Home Assistant** turi du konteinerius, kiekvieną su savo jungikliu. **Telefono pranešimai** yra viršuje ir

@@ -36,6 +36,23 @@ garaažiukse käivitaja, palju parem kui pelgalt olekust oletamine.
 
 ---
 
+## Olemite nimed
+
+Niiduki olemid on nimetatud niiduki järgi: **`sensor.johnny_5_battery`**, `switch.johnny_5_led`,
+`lawn_mower.johnny_5_mower` (tühikud muutuvad alakriipsudeks). Uued olemid saavad need nimed ise. Olemid, mis sul
+juba olid, säilitavad oma vanad nimed (nagu `sensor.device_3ee0c0ecf1e4_battery`), kuni nimetad need ümber jaotises
+**Seaded → Home Assistant → Olemite nimed**:
+
+| | |
+|---|---|
+| **Eelvaade** | Näitab iga olemi vana ja uut nime, automatiseerimisi, skripte, stseene ja töölaudu, mida uuendataks, ning kõike, mida tuleb käsitsi muuta. Ei muuda midagi. |
+| **Nimeta kohe ümber** | Salvestab varukoopia, nimetab olemid ümber (nende ajalugu liigub nendega kaasa) ja uuendab automatiseerimisi, skripte, stseene ja töölaudu, mis neid kasutavad. YAML-failides hoitavad üksused loetletakse koos täpse muudatusega, mis tuleb käsitsi teha. |
+| **Laadi alla** | Salvestab need üksused **praegusel kujul** või **niiduki nimega ID-dega**, ning nende all on iga vana ja uue nime loend otsimiseks ja asendamiseks. |
+| **Taasta / uuenda** | Paneb allalaaditud (või muudetud) faili tagasi Home Assistanti, olles enne varundanud selle, mille see asendab. |
+
+Valiku **Luba Home Assistant ja automaatikad** väljalülitamine salvestab kõigepealt sama varukoopia; sisselülitamine
+nimetab olemid niiduki järgi ja uuendab seda, mis neid kasutab.
+
 ## Sisselülitamine
 
 **Seaded → Home Assistant** sisaldab kahte konteinerit, kummalgi oma lüliti. **Telefoniteavitused** on üleval ja

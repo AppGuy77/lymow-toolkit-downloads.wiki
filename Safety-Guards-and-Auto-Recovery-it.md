@@ -213,13 +213,16 @@ lo schermo diceva il contrario.
 In entrambi i casi, il Toolkit registra il passaggio di consegne nel registro eventi.
 
 **Se poi rimandare fuori il robot è una decisione tua, non del Toolkit.** Dalla v1.46.2, un
-taglio incompiuto viene ripreso dopo la ricarica solo quando **Attiva ricarica automatica e riprendi** è attivo
-(**Impostazioni → Ricarica automatica**, memorizzato sul robot) — ed esce al **tuo** livello di «Riprendi dopo la
-ricarica al». Con quell'impostazione disattivata, il taglio resta parcheggiato finché non lo riprendi tu.
+taglio incompiuto viene ripreso dopo la ricarica solo quando **Ricarica e riprendi** è attivo
+(**Impostazioni → Ricarica e riprendi**, memorizzato sul robot) — esce al **tuo** livello di «Riprendi dopo la
+ricarica al», e dalla v2.7.4 solo tra l'Ora di inizio e l'Ora di fine del robot, come fa il robot stesso.
+Con quell'impostazione disattivata, il taglio resta parcheggiato finché non lo riprendi tu.
 
 **Il rientro è un'istruzione.** Se mandi il robot a casa con il pulsante Base, resta a casa anche
-con ricarica automatica e riprendi attivo. Solo **Riprendi**, o l'avvio di un nuovo taglio, lo manda di nuovo
-fuori. Prima della v1.46.2 il Toolkit poteva farlo uscire di nuovo da solo una volta ricaricato — anche
+con Ricarica e riprendi attivo — dalla v2.7.4 anche dopo che il Toolkit si riavvia o si aggiorna, e un codice di guasto
+sulla base non viene mai «cancellato e ripreso» per farlo uscire. Solo **Riprendi**, o l'avvio di un nuovo taglio, lo manda di nuovo
+fuori. Quando un altro Toolkit o un'altra app continua a usare lo stesso account Lymow, il Toolkit non riavvia nulla
+da solo finché non smette (lo dice un banner). Prima della v1.46.2 il Toolkit poteva farlo uscire di nuovo da solo una volta ricaricato — anche
 quando l'avevi fatto rientrare di proposito, per toglierlo dalla pioggia.
 
 ## 📡 Segnale RTK debole (#15)

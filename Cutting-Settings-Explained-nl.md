@@ -172,9 +172,9 @@ Zo kan een run van twee beurten de eerste beurt langzaam op Turbo en 10 cm (4") 
 op 5 cm (2"). Je normale instellingen worden automatisch teruggezet als de run klaar is.
 
 **Zones groter dan één acculading werken.** Als de accu halverwege een beurt leegraakt, gaat de maaier naar het laadstation,
-laadt op en maakt die beurt zelf af (zijn gedrag Automatisch opladen & hervatten) — de run blijft staan
+laadt op en maakt die beurt zelf af (zijn gedrag Opladen & hervatten) — de run blijft staan
 en de volgende beurt wordt pas verstuurd als de huidige beurt echt is afgelopen. Het Overzicht toont
-„Beurt 1 van 2 in de wacht — aan het opladen” zolang hij wacht. Staat Automatisch opladen & hervatten uit op de maaier,
+„Beurt 1 van 2 in de wacht — aan het opladen” zolang hij wacht. Staat Opladen & hervatten uit op de maaier,
 dan wacht de run bij het laadstation tot je de onafgemaakte beurt zelf hervat.
 
 ### Een beurt kruismaaien

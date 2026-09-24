@@ -37,6 +37,23 @@ Attivare il **controllo** aggiunge l'entità robot (avvia, pausa, base), Base, B
 
 ---
 
+## Nomi delle entità
+
+Le entità del robot prendono il nome del robot: **`sensor.johnny_5_battery`**, `switch.johnny_5_led`,
+`lawn_mower.johnny_5_mower` (gli spazi diventano trattini bassi). Le nuove entità ricevono questi nomi da sole. Le entità che
+avevi già mantengono i vecchi nomi (come `sensor.device_3ee0c0ecf1e4_battery`) finché non le rinomini in
+**Impostazioni → Home Assistant → Nomi delle entità**:
+
+| | |
+|---|---|
+| **Anteprima** | Mostra il vecchio e il nuovo nome di ogni entità, le automazioni, gli script, le scene e le dashboard che verrebbero aggiornati, e tutto ciò che va cambiato a mano. Non cambia nulla. |
+| **Rinomina ora** | Salva un backup, rinomina le entità (la loro cronologia le segue) e aggiorna le automazioni, gli script, le scene e le dashboard che le usano. Gli elementi conservati in file YAML vengono elencati con la modifica esatta da fare a mano. |
+| **Scarica** | Salva quegli elementi **come sono ora** o **con gli id col nome del robot**, con sotto un elenco di tutti i vecchi e nuovi nomi per trova e sostituisci. |
+| **Ripristina / Aggiorna** | Rimette in Home Assistant un file scaricato (o modificato), dopo aver fatto il backup di ciò che sostituisce. |
+
+Disattivare **Abilita Home Assistant e automazioni** salva prima lo stesso backup; attivarlo dà alle
+entità il nome del robot e aggiorna ciò che le usa.
+
 ## Attivarlo
 
 **Impostazioni → Home Assistant** ha due riquadri, ciascuno con il proprio interruttore. **Notifiche al telefono** è in alto e

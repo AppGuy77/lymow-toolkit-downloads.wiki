@@ -172,9 +172,9 @@ Ein Durchlauf mit zwei Durchgängen kann also den ersten Durchgang auf Turbo und
 auf 2 Zoll (ca. 5 cm) abschließen. Deine normalen Einstellungen werden am Ende des Durchlaufs automatisch wiederhergestellt.
 
 **Zonen, die größer sind als eine Akkuladung, funktionieren.** Ist der Akku mitten im Durchgang leer, fährt der Mäher zur Ladestation,
-lädt und beendet diesen Durchgang von selbst (sein Verhalten „Automatisch laden & fortsetzen“) — der Durchlauf bleibt bestehen,
+lädt und beendet diesen Durchgang von selbst (sein Verhalten „Aufladen & Fortsetzen“) — der Durchlauf bleibt bestehen,
 und der nächste Durchgang wird erst gesendet, wenn der aktuelle wirklich zu Ende ist. Die Übersicht zeigt
-„Durchgang 1 von 2 pausiert — lädt“, solange er wartet. Ist „Automatisch laden & fortsetzen“ am Mäher ausgeschaltet,
+„Durchgang 1 von 2 pausiert — lädt“, solange er wartet. Ist „Aufladen & Fortsetzen“ am Mäher ausgeschaltet,
 wartet der Durchlauf an der Ladestation, bis du den unfertigen Durchgang selbst fortsetzt.
 
 ### Einen Durchgang als Kreuzschnitt

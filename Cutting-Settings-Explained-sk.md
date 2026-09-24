@@ -172,10 +172,10 @@ Takže dvojprejazdový beh sa môže prvým prejazdom plaziť na Turbo a 4" a po
 na 2". Vaše bežné nastavenia sa po skončení behu automaticky vrátia.
 
 **Zóny väčšie ako jedno nabitie fungujú.** Ak sa batéria minie uprostred prejazdu, kosačka zadokuje,
-dobije sa a tento prejazd dokončí sama (jej správanie Automatické dobitie a pokračovanie) — beh sa podrží
+dobije sa a tento prejazd dokončí sama (jej správanie Dobitie a pokračovanie) — beh sa podrží
 a nasledujúci prejazd sa odošle až vtedy, keď aktuálny prejazd naozaj skončí. Prehľad počas čakania zobrazuje
-„Prejazd 1 z 2 podržaný — dobíja sa“. Ak je Automatické dobitie a pokračovanie na kosačke vypnuté,
-beh čaká pri stanici, kým nedokončený prejazd nevyužijete sami.
+„Prejazd 1 z 2 podržaný — dobíja sa“. Ak je Dobitie a pokračovanie na kosačke vypnuté,
+beh čaká pri stanici, kým nedokončený prejazd neobnovíte sami.
 
 ### Krížové kosenie prejazdu
 

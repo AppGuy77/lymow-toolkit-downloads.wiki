@@ -212,13 +212,16 @@ ekranas tvirtino kitaip.
 Bet kuriuo atveju Toolkit užregistruoja perdavimą įvykių žurnale.
 
 **Ar ji tada vėl išsiunčiama pjauti, sprendžiate jūs, o ne Toolkit.** Nuo v1.46.2 nebaigtas
-pjovimas po įkrovimo tęsiamas tik tada, kai įjungta **Įjungti automatinį įkrovimą ir tęsimą**
-(**Nustatymai → Automatinis įkrovimas**, saugoma vejapjovėje) — ir ji išvažiuoja jūsų **„Tęsti įkrovus iki“**
-lygiu. Šiam nustatymui esant išjungtam, pjovimas lieka nejudinamas, kol patys jo netęsiate.
+pjovimas po įkrovimo tęsiamas tik tada, kai įjungtas **Įkrovimas ir tęsimas**
+(**Nustatymai → Įkrovimas ir tęsimas**, saugoma vejapjovėje) — ji išvažiuoja jūsų **„Tęsti įkrovus iki“**
+lygiu, o nuo v2.7.4 tik tarp vejapjovės pradžios ir pabaigos laiko, kaip ir pati vejapjovė.
+Šiam nustatymui esant išjungtam, pjovimas lieka nejudinamas, kol patys jo netęsiate.
 
 **Grįžimas į stotelę yra nurodymas.** Jei nusiunčiate vejapjovę namo mygtuku Į stotelę, ji lieka namuose net
-esant įjungtam automatiniam įkrovimui ir tęsimui. Tik **Tęsti** arba naujo pjovimo pradėjimas vėl išsiunčia ją
-laukan. Iki v1.46.2 Toolkit galėdavo pats vėl ją išvaryti, kai ji būdavo įsikrovusi — įskaitant tada,
+esant įjungtam nustatymui „Įkrovimas ir tęsimas“ — nuo v2.7.4 ir po Toolkit paleidimo iš naujo ar atnaujinimo, o gedimo
+kodas stotelėje niekada nėra „išvalomas ir tęsiamas“ taip, kad ji iš jos išvažiuotų. Tik **Tęsti** arba naujo pjovimo pradėjimas vėl išsiunčia ją
+laukan. Kai kitas Toolkit ar programėlė ir toliau naudoja tą pačią Lymow paskyrą, Toolkit pats nieko nepaleidžia iš naujo,
+kol tai nesibaigia (apie tai praneša pranešimo juosta). Iki v1.46.2 Toolkit galėdavo pats vėl ją išvaryti, kai ji būdavo įsikrovusi — įskaitant tada,
 kai ją sąmoningai buvote pastatę į stotelę, kad ištrauktumėte iš lietaus.
 
 ## 📡 Silpnas RTK signalas (#15)

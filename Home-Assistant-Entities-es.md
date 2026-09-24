@@ -37,6 +37,23 @@ Activar el **control** añade la entidad del robot (iniciar, pausar, volver a la
 
 ---
 
+## Nombres de entidades
+
+Las entidades del robot llevan el nombre del robot: **`sensor.johnny_5_battery`**, `switch.johnny_5_led`,
+`lawn_mower.johnny_5_mower` (los espacios se convierten en guiones bajos). Las entidades nuevas reciben estos nombres por sí solas. Las entidades
+que ya tenías conservan sus nombres antiguos (como `sensor.device_3ee0c0ecf1e4_battery`) hasta que las renombres en
+**Ajustes → Home Assistant → Nombres de entidades**:
+
+| | |
+|---|---|
+| **Vista previa** | Muestra el nombre antiguo y el nuevo de cada entidad, las automatizaciones, scripts, escenas y paneles que se actualizarían, y todo lo que haya que cambiar a mano. No cambia nada. |
+| **Renombrar ahora** | Guarda una copia de seguridad, renombra las entidades (su historial se traslada con ellas) y actualiza las automatizaciones, scripts, escenas y paneles que las usan. Los elementos guardados en archivos YAML aparecen en una lista con el cambio exacto que hay que hacer a mano. |
+| **Descargar** | Guarda esos elementos **tal como están ahora** o **con los id por nombre de robot**, con una lista debajo de cada nombre antiguo y nuevo para buscar y reemplazar. |
+| **Restaurar / Actualizar** | Vuelve a poner en Home Assistant un archivo descargado (o editado), tras hacer una copia de seguridad de lo que sustituye. |
+
+Al desactivar **Activar Home Assistant y automatizaciones** se guarda primero la misma copia de seguridad; al activarlo, las
+entidades reciben el nombre del robot y se actualiza lo que las usa.
+
 ## Activarlo
 
 **Ajustes → Home Assistant** tiene dos recuadros, cada uno con su propio interruptor. **Notificaciones al móvil** está arriba y

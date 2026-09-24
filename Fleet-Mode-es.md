@@ -35,7 +35,7 @@ Cada comando que envía la flota queda en el registro de eventos de ese cortacé
 
 ## Pestañas por cortacésped
 
-En modo flota, **Mando**, **Datos avanzados** y **Ajustes** reciben arriba un selector de **Cortacésped** con los de la ubicación elegida. Elija uno y toda la pestaña se recarga para él: Mando reconecta su socket y su cámara, Datos avanzados recarga cada registro y panel, Ajustes recarga sus secciones por cortacésped (Avisos y errores, Recarga automática, Parámetros, Mapas). Cambiar la ubicación en la cabecera vuelve a rellenar los selectores y pasa cada pestaña a un cortacésped de esa ubicación.
+En modo flota, **Mando**, **Datos avanzados** y **Ajustes** reciben arriba un selector de **Cortacésped** con los de la ubicación elegida. Elija uno y toda la pestaña se recarga para él: Mando reconecta su socket y su cámara, Datos avanzados recarga cada registro y panel, Ajustes recarga sus secciones por cortacésped (Avisos y errores, Recargar y reanudar, Parámetros, Mapas). Cambiar la ubicación en la cabecera vuelve a rellenar los selectores y pasa cada pestaña a un cortacésped de esa ubicación.
 
 ## El calendario
 

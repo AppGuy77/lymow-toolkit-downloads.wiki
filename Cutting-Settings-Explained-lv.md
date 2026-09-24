@@ -172,9 +172,9 @@ Tā divu gājienu pļaušana var lēni izlīst cauri pirmajam gājienam ar Turbo
 ar 2". Jūsu parastie iestatījumi tiek automātiski atjaunoti, kad gājiens beidzas.
 
 **Zonas, kas lielākas par vienu uzlādi, darbojas.** Ja akumulators izlādējas gājiena vidū, pļāvējs dodas uz staciju,
-uzlādējas un pabeidz šo gājienu pats (tā „Automātiskā uzlāde un turpināšana” uzvedība) — gājiens tiek turēts,
+uzlādējas un pabeidz šo gājienu pats (tā „Uzlāde un turpināšana” uzvedība) — gājiens tiek turēts,
 un nākamais gājiens tiek nosūtīts tikai tad, kad pašreizējais gājiens patiešām beidzas. Pārskatā redzams
-„Gājiens 1 no 2 pauzē — uzlādējas”, kamēr tas gaida. Ja „Automātiskā uzlāde un turpināšana” uz pļāvēja ir izslēgta,
+„Gājiens 1 no 2 pauzē — uzlādējas”, kamēr tas gaida. Ja „Uzlāde un turpināšana” uz pļāvēja ir izslēgta,
 gājiens gaida stacijā, līdz jūs pats turpināt nepabeigto gājienu.
 
 ### Šķērspļaut kādu gājienu

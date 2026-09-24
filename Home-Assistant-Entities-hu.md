@@ -32,6 +32,23 @@ A **vezérlés** bekapcsolása hozzáadja a fűnyíró-entitást (indítás, sz�
 
 ---
 
+## Entitásnevek
+
+A fűnyíró entitásai a fűnyíróról kapják a nevüket: **`sensor.johnny_5_battery`**, `switch.johnny_5_led`,
+`lawn_mower.johnny_5_mower` (a szóközökből aláhúzásjelek lesznek). Az új entitások maguktól kapják ezeket a neveket. A már
+meglévő entitások megtartják régi nevüket (például `sensor.device_3ee0c0ecf1e4_battery`), amíg át nem nevezi őket a
+**Beállítások → Home Assistant → Entitásnevek** alatt:
+
+| | |
+|---|---|
+| **Előnézet** | Megmutatja minden entitás régi és új nevét, azokat az automatizálásokat, szkripteket, jeleneteket és műszerfalakat, amelyek frissülnének, valamint mindent, amit kézzel kell módosítani. Semmit sem módosít. |
+| **Átnevezés most** | Biztonsági mentést készít, átnevezi az entitásokat (az előzményeik velük együtt átkerülnek), és frissíti az azokat használó automatizálásokat, szkripteket, jeleneteket és műszerfalakat. A YAML-fájlokban tárolt elemek a pontos, kézzel elvégzendő módosítással együtt listázódnak. |
+| **Letöltés** | Elmenti ezeket az elemeket **jelenlegi állapotukban** vagy **fűnyírónév szerinti azonosítókkal**, alattuk az összes régi és új név listájával a kereséshez és cseréhez. |
+| **Visszaállítás / Frissítés** | Egy letöltött (vagy szerkesztett) fájlt tölt vissza a Home Assistantba, miután biztonsági mentést készített arról, amit felülír. |
+
+A **Home Assistant és automatizálások engedélyezése** kikapcsolása előbb ugyanezt a biztonsági mentést készíti el; bekapcsolása a
+fűnyíróról nevezi el az entitásokat, és frissíti azt, ami használja őket.
+
 ## Bekapcsolás
 
 A **Beállítások → Home Assistant** két dobozból áll, mindegyiknek saját kapcsolója van. A **Telefonos értesítések** van felül, és

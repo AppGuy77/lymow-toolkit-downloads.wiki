@@ -160,10 +160,21 @@ Toolkit garde un seul décalage par rapport à UTC toute l'année : New York res
 panneau affiche le décalage en vigueur en ce moment et vous prévient lorsqu'un décalage fixe s'est écarté d'une heure
 des horloges de votre région.
 
-## 🔋 Recharge automatique ✅
+## 🔋 Recharger et reprendre ✅
 
-Rentrer à la station quand la batterie est faible, puis reprendre la tonte une fois chargée. C'est un vrai réglage de la tondeuse, donc
-l'application officielle le voit aussi.
+La fonction **Recharger et reprendre** de l'application officielle, avec les niveaux de batterie propres au Toolkit. C'est un vrai réglage de la tondeuse, donc
+l'application officielle voit aussi chaque modification.
+
+- **Recharger et reprendre** (interrupteur) — activé : la tondeuse rentre se recharger à la station à votre niveau de retour et repart terminer
+  la tonte une fois votre niveau de reprise atteint. Désactivé : elle tond jusqu'à ce que la batterie soit faible et reste à la station.
+- **Heure de début / Heure de fin** — les heures de reprise de la tondeuse, à votre heure locale : après la recharge, elle ne repart
+  qu'entre ces deux heures, et en dehors elle attend la prochaine heure de début. Une plage peut passer minuit (22:00 à 06:00) ;
+  00:00 à 23:59 signifie à toute heure.
+- **Retour à la station à** / **Reprendre après une charge à** — 5–95 % par paliers de 5 % ; la reprise est toujours au-dessus du retour.
+
+Le panneau affiche ce que la tondeuse elle-même rapporte. **Enregistrer** attend que la tondeuse ait rapporté son réglage actuel,
+envoie le réglage complet, puis indique si la tondeuse l'a confirmé. Le Toolkit respecte les mêmes heures quand il
+renvoie la tondeuse tondre après une charge. Si les heures apparaissent un jour grisées dans l'application Lymow, réglez-les une nouvelle fois.
 
 ## 🌐 Langue 🧰
 

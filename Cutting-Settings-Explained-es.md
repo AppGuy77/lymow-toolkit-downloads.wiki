@@ -172,9 +172,9 @@ Así, una ejecución de dos pasadas puede arrastrarse en la primera a Turbo y 4"
 a 2". Tus ajustes normales se restablecen automáticamente cuando la ejecución termina.
 
 **Las zonas más grandes que una carga funcionan.** Si la batería se agota a mitad de pasada, el robot se acopla,
-recarga y termina esa pasada por sí solo (su comportamiento de Recarga automática y reanudación): la ejecución se mantiene
+recarga y termina esa pasada por sí solo (su comportamiento de Recargar y reanudar): la ejecución se mantiene
 y la siguiente pasada se envía solo cuando la pasada actual termina de verdad. El Resumen muestra
-«Pasada 1 de 2 en espera — recargando» mientras aguarda. Si la Recarga automática y reanudación está desactivada en el robot,
+«Pasada 1 de 2 en espera — recargando» mientras aguarda. Si Recargar y reanudar está desactivado en el robot,
 la ejecución espera en la estación hasta que reanudes tú mismo la pasada sin terminar.
 
 ### Corte cruzado en una pasada

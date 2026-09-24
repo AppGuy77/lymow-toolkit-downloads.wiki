@@ -158,10 +158,21 @@ Toolkit visu gadu tur vienu nobīdi no UTC: Ņujorka paliek uz UTC−05:00 pat j
 rāda nobīdi, uz kuras tas ir tieši tagad, un brīdina jūs, kad fiksēta nobīde ir aizdreifējusi stundu
 prom no jūsu reģiona pulksteņiem.
 
-## 🔋 Automātiskā uzlāde ✅
+## 🔋 Uzlāde un turpināšana ✅
 
-Dodieties uz staciju pie zema akumulatora, pēc tam turpiniet pļaušanu, kad uzlādēts. Šis ir īsts pļāvēja iestatījums, tāpēc to redz
-arī oficiālā lietotne.
+Oficiālās lietotnes **Uzlāde un turpināšana** ar paša Toolkit akumulatora līmeņiem. Tas ir īsts pļāvēja iestatījums, tāpēc
+arī oficiālā lietotne redz katru izmaiņu.
+
+- **Uzlāde un turpināšana** (slēdzis) — ieslēgts: pļāvējs dodas uz staciju uzlādēties pie jūsu atgriešanās līmeņa un atkal izbrauc pabeigt
+  pļaušanu, tiklīdz sasniedz jūsu turpināšanas līmeni. Izslēgts: tas pļauj, līdz akumulators ir zems, un paliek stacijā.
+- **Sākuma laiks / Beigu laiks** — pļāvēja turpināšanas stundas jūsu vietējā laikā: pēc uzlādes tas atkal izbrauc tikai
+  starp tiem, un ārpus tiem tas gaida nākamo sākumu. Laika logs var šķērsot pusnakti (no 22:00 līdz 06:00);
+  no 00:00 līdz 23:59 nozīmē jebkurā laikā.
+- **Atgriezties stacijā pie** / **Turpināt pēc uzlādes līdz** — 5–95% ar 5% soli; turpināšanas līmenis vienmēr ir virs atgriešanās līmeņa.
+
+Panelis rāda to, ko ziņo pats pļāvējs. **Saglabāt** gaida, līdz pļāvējs ir paziņojis savu pašreizējo iestatījumu,
+nosūta visu iestatījumu un pēc tam pasaka, vai pļāvējs to apstiprināja. Toolkit ievēro tās pašas stundas, kad
+pēc uzlādes sūta pļāvēju atkal ārā. Ja laiki Lymow lietotnē kādreiz izskatās pelēkoti, iestatiet tos vēlreiz.
 
 ## 🌐 Valoda 🧰
 

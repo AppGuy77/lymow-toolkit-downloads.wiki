@@ -171,10 +171,10 @@ a füvet ahelyett, hogy tövig vágná. Részletesen az **[Áttekintés lap](Ove
 be 2"-en. A szokásos beállításai automatikusan visszaállnak, amikor a nyírás véget ér.
 
 **Egy töltésnél nagyobb zónák is működnek.** Ha az akkumulátor menet közben lemerül, a fűnyíró dokkol,
-feltölt, és magától befejezi azt a menetet (az automatikus utántöltés és folytatás viselkedése) – a nyírás
+feltölt, és magától befejezi azt a menetet (a saját Töltés és folytatás viselkedése) – a nyírás
 függőben marad, és a következő menet csak akkor indul, ha az aktuális menet valóban véget ért. Az Áttekintésen
-ezt látja: „1/2. menet felfüggesztve – töltés”, amíg vár. Ha az automatikus utántöltés és folytatás ki van
-kapcsolva a fűnyírón, a nyírás a töltőállomásnál vár, amíg Ön magának folytatja a befejezetlen menetet.
+ezt látja: „1/2. menet felfüggesztve – töltés”, amíg vár. Ha a Töltés és folytatás ki van
+kapcsolva a fűnyírón, a nyírás a töltőállomásnál vár, amíg Ön maga nem folytatja a befejezetlen menetet.
 
 ### Egy menet keresztnyírása
 

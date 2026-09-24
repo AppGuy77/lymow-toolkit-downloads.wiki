@@ -161,10 +161,21 @@ Toolkit mantém um único desvio em relação ao UTC todo o ano: Nova Iorque fic
 painel mostra o desvio em que está neste momento e avisa-o quando um desvio fixo se afastou uma hora
 dos relógios da sua região.
 
-## 🔋 Recarga automática ✅
+## 🔋 Recarregar e retomar ✅
 
-Acoplar com bateria fraca e retomar o corte quando estiver carregado. É uma definição real do robô, por isso a
-aplicação oficial também a vê.
+O **Recarregar e retomar** da aplicação oficial, com os níveis de bateria do próprio Toolkit. É uma definição real do robô, por isso
+a aplicação oficial também vê todas as alterações.
+
+- **Recarregar e retomar** (interruptor) — ligado: o robô vai à estação carregar ao seu nível de regresso e volta a sair para terminar
+  o corte assim que atinge o seu nível de retoma. Desligado: corta até a bateria estar fraca e fica na estação.
+- **Hora de início / Hora de fim** — o horário de retoma do robô, na sua hora local: depois de recarregar só volta a sair
+  dentro desse intervalo e, fora dele, aguarda pelo próximo início. Um intervalo pode passar a meia-noite (22:00 às 06:00);
+  00:00 a 23:59 significa a qualquer hora.
+- **Regressar à estação aos** / **Retomar após carregar até** — 5–95% em passos de 5%; a retoma fica sempre acima do regresso.
+
+O painel mostra o que o próprio robô comunica. **Guardar** espera até o robô ter comunicado a sua definição atual,
+envia a definição completa e depois diz se o robô a confirmou. O Toolkit respeita o mesmo horário quando
+manda o robô voltar a sair depois de uma carga. Se alguma vez as horas aparecerem a cinzento na aplicação Lymow, defina-as mais uma vez.
 
 ## 🌐 Idioma 🧰
 

@@ -56,7 +56,7 @@ Ogni comando inviato dalla flotta è registrato nel registro eventi di quel robo
 In Fleet Mode **Remoto**, **Dati avanzati** e **Impostazioni** hanno in alto un selettore **Robot**, che elenca i
 robot della posizione selezionata. Scegliete un robot e tutto nella scheda si ricarica per lui: Remoto riconnette il suo
 socket e la telecamera, Dati avanzati ricarica ogni registro e pannello, Impostazioni ricarica le sue sezioni per robot (Avvisi ed
-errori, Ricarica automatica, Parametri, Mappe). Cambiando la posizione nell'intestazione, i selettori vengono rielencati e ogni scheda passa
+errori, Ricarica e riprendi, Parametri, Mappe). Cambiando la posizione nell'intestazione, i selettori vengono rielencati e ogni scheda passa
 a un robot di quella posizione.
 
 ## Il Calendario

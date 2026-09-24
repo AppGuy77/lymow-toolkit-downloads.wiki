@@ -35,7 +35,7 @@ Chaque commande envoyée par la flotte est consignée dans le journal des évén
 
 ## Onglets par tondeuse
 
-En mode flotte, **Télécommande**, **Données avancées** et **Paramètres** reçoivent en haut un sélecteur **Tondeuse** listant les tondeuses de l'emplacement choisi. Choisissez une tondeuse et tout l'onglet se recharge pour elle : Télécommande reconnecte sa socket et sa caméra, Données avancées recharge chaque journal et panneau, Paramètres recharge ses sections par tondeuse (Avertissements et erreurs, Recharge automatique, Paramètres, Cartes). Changer l'emplacement dans l'en-tête remplit à nouveau les sélecteurs et place chaque onglet sur une tondeuse de cet emplacement.
+En mode flotte, **Télécommande**, **Données avancées** et **Paramètres** reçoivent en haut un sélecteur **Tondeuse** listant les tondeuses de l'emplacement choisi. Choisissez une tondeuse et tout l'onglet se recharge pour elle : Télécommande reconnecte sa socket et sa caméra, Données avancées recharge chaque journal et panneau, Paramètres recharge ses sections par tondeuse (Avertissements et erreurs, Recharger et reprendre, Paramètres, Cartes). Changer l'emplacement dans l'en-tête remplit à nouveau les sélecteurs et place chaque onglet sur une tondeuse de cet emplacement.
 
 ## Le calendrier
 

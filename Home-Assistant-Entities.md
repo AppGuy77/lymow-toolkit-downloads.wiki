@@ -41,6 +41,23 @@ Turning **control** on adds the mower entity (start, pause, dock), Dock, Dock & 
 
 ---
 
+## Entity names
+
+The mower's entities are named after the mower: **`sensor.johnny_5_battery`**, `switch.johnny_5_led`,
+`lawn_mower.johnny_5_mower` (spaces become underscores). New entities get these names by themselves. Entities you
+already had keep their old names (like `sensor.device_3ee0c0ecf1e4_battery`) until you rename them in
+**Settings → Home Assistant → Entity names**:
+
+| | |
+|---|---|
+| **Preview** | Shows every entity's old and new name, the automations, scripts, scenes and dashboards that would be updated, and anything that must be changed by hand. Changes nothing. |
+| **Rename now** | Saves a backup, renames the entities (their history moves with them) and updates the automations, scripts, scenes and dashboards that use them. Items kept in YAML files are listed with the exact change to make by hand. |
+| **Download** | Saves those items **as they are now** or **with the mower-name ids**, with a list of every old and new name underneath for search and replace. |
+| **Restore / Update** | Puts a downloaded (or edited) file back into Home Assistant, after backing up what it replaces. |
+
+Switching **Enable Home Assistant & automations** off saves the same backup first; switching it on names the
+entities after the mower and updates what uses them.
+
 ## Switching it on
 
 **Settings → Home Assistant** has two containers, each with its own switch. **Phone notifications** is on top and

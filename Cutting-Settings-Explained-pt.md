@@ -172,9 +172,9 @@ Assim, uma corrida de duas passagens pode arrastar-se pela primeira passagem em 
 a 2". As suas definições normais são repostas automaticamente quando a corrida termina.
 
 **Zonas maiores do que uma carga funcionam.** Se a bateria se esgotar a meio de uma passagem, o robô acopla,
-recarrega e termina essa passagem sozinho (o seu comportamento de Recarga automática e retoma) — a corrida mantém-se
+recarrega e termina essa passagem sozinho (o seu comportamento de Recarregar e retomar) — a corrida mantém-se
 e a passagem seguinte só é enviada quando a passagem atual termina genuinamente. A Visão geral mostra
-«Passagem 1 de 2 em espera — a recarregar» enquanto aguarda. Se a Recarga automática e retoma estiver desligada no robô,
+«Passagem 1 de 2 em espera — a recarregar» enquanto aguarda. Se o Recarregar e retomar estiver desligado no robô,
 a corrida aguarda na estação até que retome você mesmo a passagem inacabada.
 
 ### Corte cruzado numa passagem

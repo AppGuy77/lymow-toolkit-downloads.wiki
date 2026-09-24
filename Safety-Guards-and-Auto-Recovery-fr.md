@@ -213,13 +213,16 @@ l'écran affichait le contraire.
 Dans les deux cas, le Toolkit consigne la passation dans le journal des événements.
 
 **Qu'elle renvoie ensuite la tondeuse tondre est votre décision, pas celle du Toolkit.** Depuis la v1.46.2, une
-tonte inachevée n'est reprise après la charge que si **Activer la recharge et la reprise automatiques** est activé
-(**Réglages → Recharge automatique**, enregistré sur la tondeuse) — et elle repart au niveau « Reprendre après une charge à »
-que **vous** avez choisi. Avec ce réglage désactivé, la tonte reste garée jusqu'à ce que vous la repreniez vous-même.
+tonte inachevée n'est reprise après la charge que si **Recharger et reprendre** est activé
+(**Réglages → Recharger et reprendre**, enregistré sur la tondeuse) — elle repart au niveau « Reprendre après une charge à »
+que **vous** avez choisi, et depuis la v2.7.4 uniquement entre l'Heure de début et l'Heure de fin de la tondeuse, comme la tondeuse elle-même.
+Avec ce réglage désactivé, la tonte reste garée jusqu'à ce que vous la repreniez vous-même.
 
 **L'accostage est une instruction.** Si vous renvoyez la tondeuse à la station avec le bouton Station, elle y reste même
-avec la recharge et la reprise automatiques activées. Seul **Reprendre**, ou le lancement d'une nouvelle tonte, la fait
-repartir. Avant la v1.46.2, le Toolkit pouvait la faire ressortir de lui-même une fois chargée — y compris
+avec « Recharger et reprendre » activé — depuis la v2.7.4 également après un redémarrage ou une mise à jour du Toolkit, et un code de défaut
+sur la station n'est jamais « effacé puis repris » pour l'en faire sortir. Seul **Reprendre**, ou le lancement d'une nouvelle tonte, la fait
+repartir. Quand un autre Toolkit ou une autre application continue d'utiliser le même compte Lymow, le Toolkit ne relance rien de
+lui-même tant que cela dure (un bandeau l'indique). Avant la v1.46.2, le Toolkit pouvait la faire ressortir de lui-même une fois chargée — y compris
 quand vous l'aviez délibérément renvoyée à la station, pour la mettre à l'abri de la pluie.
 
 ## 📡 Signal RTK faible (#15)
