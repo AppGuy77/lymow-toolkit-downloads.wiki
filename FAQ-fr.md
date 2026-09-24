@@ -130,8 +130,9 @@ devine jamais. Une tonte interrompue ne compte pas.
 
 **Pourquoi la photo satellite est-elle décalée par rapport à mes zones ?**
 L'imagerie satellite est généralement décalée d'un ou deux mètres. Utilisez **🔓 Verrouiller / aligner l'imagerie** pour faire glisser la
-*photo* à sa place — **vos zones ne bougent jamais**. L'alignement est un réglage unique par lieu, partagé
-par toutes les tondeuses qui s'y trouvent, tous les navigateurs et les mini-cartes des caméras.
+*photo* à sa place — **vos zones ne bougent jamais**. L'alignement est un réglage unique par lieu et par fournisseur
+d'imagerie, partagé par toutes les tondeuses qui s'y trouvent, tous les navigateurs et les mini-cartes des caméras. Avec deux bases RTK
+ou plus, chaque base a le sien : **Réglages → Multiple RTK → Aligner l'imagerie** *(v2.8.0)*.
 
 **Puis-je tondre des zones de deux cartes différentes en une seule fois ?**
 Oui — **Utiliser plusieurs cartes**. Les deux cartes doivent partager la même station et la même base RTK. L'application officielle
@@ -145,8 +146,8 @@ apparaît aussi dans l'application officielle.
 L'ordre de tonte propose **Intérieur d'abord**, **Bordure d'abord** et **Intérieur seulement**. Voir
 **[Réglages de coupe](Cutting-Settings-Explained-fr)**.
 
-**Puis-je exporter mes données ?**
-Oui — les journaux RTK s'exportent en CSV/TXT, le journal des événements a un bouton **📋 Copier**, et les sauvegardes de carte peuvent être
+**Puis-je exporter mes données ?**
+Oui — les journaux RTK s'exportent en CSV/TXT, le journal des événements propose **📋 Copier** et **⬇️ Télécharger (.txt)**, et les sauvegardes de carte peuvent être
 téléchargées sous forme de `.zip` depuis un navigateur de bureau.
 
 ---

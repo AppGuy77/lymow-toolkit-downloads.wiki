@@ -72,7 +72,9 @@ Du bruger næsten helt sikkert den forkerte compose-fil. Linux/NAS/Pi bruger `do
 ## 🔑 Login-problemer
 
 **Min plæneklipper dukker ikke op på listen.**
-Ni ud af ti gange er det den **forkerte region**. Brug **Log ud** i toppen, og log derefter ind igen med **US**, **Europa**, **Sydney** eller **Hongkong** — alt efter hvilken din Lymow-konto blev oprettet i.
+Ni ud af ti gange er det den **forkerte region**. Brug **Log ud** → **Log ud på denne enhed** i toppen, og log derefter ind
+igen med **US**, **Europa**, **Sydney** eller **Hongkong** — alt efter hvilken din Lymow-konto
+blev oprettet i.
 
 **Log ind med Google eller Apple bliver ikke færdig.**
 - Kigger du fra en **telefon eller en anden computer**? Login-browseren kører på **Toolkit-computeren**, så din telefons adgangskodeadministrator kan ikke udfylde automatisk — skriv adgangskoden én gang.
@@ -232,7 +234,16 @@ I rækkefølge efter sandsynlighed:
 
 **Den går aldrig på pause.** Bekræft, at vagtens hovedkontakt er slået til i ⚙️-vinduet, og at Toolkittet faktisk kører — vagterne virker kun, mens det gør.
 
-**Tilfældige pauser, begge RTK-vagter slået fra, intet fra den officielle app, Genoptag virker altid.** Det var modstandsreglen. Plæneklipperen melder »sidder fast – slipper fri«, hver gang den bakker og drejer for at komme forbi noget, og alle versioner før v2.2.3 satte den på pause i samme øjeblik, den tilstand dukkede op — og afbrød dermed en manøvre, plæneklipperen selv ville have fuldført — og med automatisk genoptagelse slået fra stod den derefter på pause uden fejlkode (og dermed uden app-besked). Steder med dårlig RTK gør det værre: der afviger og glider plæneklipperen mere. Siden v2.2.3 giver reglen først plæneklipperen **30 sekunder** til at slippe fri selv, som den officielle app gør. Opdatér, og åbn så hændelsesloggen: hver linje **Klipning på pause** siger nu, **hvem der satte den på pause** — Toolkit (og hvilken regel, vagt eller knap), eller »ikke beordret af Toolkit«, som betyder, at plæneklipperen selv holdt pause, eller at en anden app gjorde det. Den linje er det første, man læser ved enhver uventet pause.
+**Tilfældige pauser, begge RTK-vagter slået fra, intet fra den officielle app, Genoptag virker altid.** Det var
+modstandsreglen. Plæneklipperen melder »sidder fast – slipper fri«, hver gang den bakker og drejer for at komme forbi
+noget, og alle versioner før v2.2.3 satte den på pause i samme øjeblik, den tilstand dukkede op — og afbrød dermed en
+manøvre, plæneklipperen selv ville have fuldført — og med automatisk genoptagelse slået fra stod den derefter på pause uden
+fejlkode (og dermed uden app-besked). Steder med dårlig RTK gør det værre: der afviger og glider plæneklipperen
+mere. Siden v2.2.3 giver reglen først plæneklipperen **30 sekunder** til at slippe fri selv, som den officielle
+app gør. Opdatér, og åbn så hændelsesloggen: hver linje **Klipning på pause** (🟡) siger, **hvem der satte den på pause**
+— Toolkit (og hvilken regel, vagt eller knap), eller »ikke udløst af Toolkittet«, som betyder, at
+plæneklipperen selv holdt pause, eller at en anden app gjorde det. Siden v2.8.0 siger hver start (🟢) og genoptagelse (🟣) det samme. Den linje er det første, man læser ved enhver
+uventet pause.
 
 ## 🎮 Fjernstyring afsluttede min klipning
 
@@ -279,6 +290,7 @@ Noget gik galt med installationen eller opbygningen af containeren. Geninstaller
 
 ## Sidder du stadig fast?
 
-1. Find din **version** (i toppen) og tag en **📋 Kopiér** af **hændelsesloggen** under **[Avancerede data](Advanced-Data-Tab-da)**.
+1. Find din **version** (i toppen) og **hændelsesloggen** — **⬇️ Download (.txt)** — under
+   **[Avancerede data](Advanced-Data-Tab-da)**.
 2. Spørg i [Facebook-gruppen](https://www.facebook.com/share/g/1Jc7YfPStf/), eller opret en [issue](https://github.com/AppGuy77/lymow-toolkit-downloads/issues/new/choose).
 3. **Indsæt ikke** dit kontologin eller rå kort-/GPS-data noget offentligt sted.

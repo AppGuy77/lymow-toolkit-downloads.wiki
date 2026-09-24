@@ -12,7 +12,7 @@ El modo flota maneja **dos o más cortacéspedes como uno solo**. Es la razón d
 
 **Ajustes → Ubicaciones.** Cree sitios con nombre ("Casa", "Alquiler") y asigne cada cortacésped a uno. En modo flota el selector de cortacésped de la cabecera pasa a ser un **selector de ubicación**: el mapa, las cámaras, los selectores de flota y cada selector de cortacésped muestran solo los cortacéspedes de esa ubicación. "Todas las ubicaciones" muestra todos. Un cortacésped sin asignar solo aparece en "Todas las ubicaciones".
 
-**Ajustes → Zona horaria → Zonas horarias de las ubicaciones:** cada ubicación puede tener su propia zona. Los cortes programados, la luz nocturna y los horarios de la app oficial de los cortacéspedes de ese sitio se rigen por ella. Deje una ubicación en "Zona horaria del toolkit" para usar la zona de arriba; sin ubicaciones, esa única zona cubre a todos.
+**Ajustes → Zona horaria → Zonas horarias de las ubicaciones:** cada ubicación puede tener su propia zona. Los cortes programados, la luz nocturna y los horarios de la app oficial de los cortacéspedes de ese sitio se rigen por ella. Deje una ubicación en "Zona horaria del Toolkit" para usar la zona de arriba; sin ubicaciones, esa única zona cubre a todos.
 
 ## El mapa de flota
 

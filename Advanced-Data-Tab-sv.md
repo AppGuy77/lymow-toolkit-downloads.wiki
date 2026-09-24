@@ -73,24 +73,37 @@ extra molnanvändning. Det finns ett reglage för att stoppa nya rader och en �
 
 ## Händelselogg 🧰
 
-En tidsstämplad historik över allt som spelade roll:
+En daterad historik över allt som spelade roll:
 
+- Varje **ändring i vad klipparen gör** — startad, återupptagen, pausad, på väg hem, dockad,
+  laddar, fulladdad, väntar, fjärrstyrning, uppdaterar — och **vem som orsakade den**: den del av
+  Toolkit som skickade kommandot (vilken knapp, regel eller vakt), eller **inte beordrat av Toolkit** när
+  den officiella appen, ett annat Toolkit på samma konto eller klipparen själv gjorde det. En start som klipparens
+  eget schema gjorde anges som sådan när klipparen rapporterar det. *(v2.8.0)*
+- Rader för start, återupptagning och slut **namnger zonerna** — ”2 av 5 zoner”, ”alla 5 zoner” eller ”zonerna inte
+  rapporterade än” följt av en rad som namnger dem när klipparen väl gör det — och färgade markörer gör dem lätta att hitta:
+  🟢 startad, 🟡 pausad, 🟣 återupptagen.
 - Varje **säkerhetspaus, automatisk återupptagning och nytt försök** — med platsen och avläsningarna som
   utlöste den.
 - Varje **fel och varning klipparen rapporterar, översatt till vanlig svenska** — ”Blade
   Over-Current”, ”Mower Stuck”, ”Weak RTK Signal” och så vidare.
 - **Anslutningshändelser** — tappade länkar, återanslutningar och kontokonflikter (”en annan app
   använder det här kontot”).
+- **Byten av RTK-bas**, med de sista 4 tecknen i varje serienummer och vem som bytte den.
+
+Varje rad har både sitt **datum** och sitt klockslag.
 
 **Den sparas på disk**, så den överlever en omstart, en uppdatering eller att du helt enkelt stänger webbläsaren — den
 logg du läser på morgonen har fortfarande kvar gårdagskvällen.
 
-Du kan slå flödet av fel/varningar på eller av; **säkerhetsåtgärder loggas alltid**.
+**Registrera händelser** slår på eller av klipparens fel- och varningskoder; **allt annat loggas
+alltid** — starter, stopp, dockning, Toolkits egna kommandon och säkerhetsåtgärder. v2.8.0 slog på den
+för alla användare, en enda gång.
 Tillfälliga koder som fladdrar under uppstarten (som ”Location service init timeout”) loggas
 sparsamt så att de inte översvämmar listan.
 
-**📋 Kopiera** tar hela loggen med ett tryck — det är det enskilt mest användbara att bifoga
-en [felrapport](Reporting-Bugs-and-Security-sv).
+**📋 Kopiera** tar det som visas på skärmen; **⬇️ Ladda ner (.txt)** sparar hela den registrerade loggen som en textfil —
+det är det enskilt mest användbara att bifoga en [felrapport](Reporting-Bugs-and-Security-sv).
 
 ## RTK-loggar 🧰
 
@@ -136,7 +149,7 @@ klipparen.
 ## Vad du ska skicka med en felrapport
 
 1. Din **version** (visas i sidhuvudet).
-2. En kopia av **Händelseloggen** som täcker tiden då det gick fel.
+2. **Händelseloggen** — **⬇️ Ladda ner (.txt)** — som täcker tiden då det gick fel.
 3. Vad du förväntade dig jämfört med vad som hände, och när det hände.
 4. Om det rör RTK/länken: en **export av RTK-loggen**.
 

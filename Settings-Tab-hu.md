@@ -74,7 +74,11 @@ visszaállíthatja őket ugyanarra a fűnyíróra vagy egy másik, saját fűny�
 
 ## 🛰 Multiple RTK 🧰 *(v2.7.1)*
 
-Olyan kertekhez, amelyekben **egynél több RTK-bázisállomás** van. Nevezze el az egyes bázisokat, és rendelje hozzá minden mentett térképet ahhoz a bázishoz, amelyen felmérték, így egy térkép visszaállítása a megfelelő bázist köti hozzá, mielőtt a fűnyíró nyírni kezdene, és a fűnyíró helyzete és a hőtérképek a helyükre illeszkednek. Egyetlen bázissal rendelkező kertben erre soha nincs szükség.
+Olyan kertekhez, amelyekben **egynél több RTK-bázisállomás** van. Nevezze el az egyes bázisokat, és rendelje hozzá minden mentett térképet
+ahhoz a bázishoz, amelyen felmérték, így egy térkép visszaállítása a megfelelő bázist köti hozzá, mielőtt a fűnyíró nyírni kezdene, és a fűnyíró
+helyzete és a hőtérképek a helyükre illeszkednek — mindig csak akkor, amikor a fűnyíró a töltőállomásán áll *(v2.8.0)*. Minden bázis
+saját műholdkép-igazítást is kap: nyomja meg a **Műholdkép igazítása** gombot minden bázisnál, műholdkép-szolgáltatónként egyszer
+*(v2.8.0)*. Egyetlen bázissal rendelkező kertben erre soha nincs szükség.
 
 👉 **[RTK- és kapcsolati hőtérképek](RTK-and-Link-Heat-Maps-hu)**
 
@@ -92,8 +96,10 @@ A csúszkák feletti élő sor a fűnyíró aktuális WiFi- és 4G-jelét mutatj
 ## 🌍 Fiók ✅
 
 Jelentkezzen be **bármely régióból** – USA, Európa, Sydney, Hongkong –, és a fejlécben van egy **Kijelentkezés**
-gomb a régió vagy a fiók váltásához. Ha a fűnyírója nem jelenik meg a listában, szinte mindig a régió az ok.
-Lásd: **[Első futtatás és bejelentkezés](First-Run-and-Sign-In-hu)**.
+gomb: **Kijelentkezés erről az eszközről** a régió vagy a fiók váltásához, vagy **Kijelentkezés az összes eszközről**
+*(v2.8.0)*, amely egyszerre lezár minden munkamenetet a Lymow-fiókján – a hivatalos alkalmazást minden telefonon, minden
+Toolkitet és Home Assistant-bővítményt. Ezután mindenhol újra be kell jelentkezni az Ön jelszavával. Ha a fűnyírója nem jelenik meg a listában,
+szinte mindig a régió az ok. Lásd: **[Első futtatás és bejelentkezés](First-Run-and-Sign-In-hu)**.
 
 ## 💡 Fények 🧰
 

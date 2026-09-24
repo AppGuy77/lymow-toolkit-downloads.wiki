@@ -12,7 +12,7 @@ Le mode flotte fait fonctionner **deux tondeuses ou plus comme une seule**. C'es
 
 **Paramètres → Emplacements.** Créez des sites nommés (« Maison », « Location ») et affectez chaque tondeuse à l'un d'eux. En mode flotte, le sélecteur de tondeuse de l'en-tête devient un **sélecteur d'emplacement** : la carte, les caméras, les sélecteurs de flotte et chaque sélecteur de tondeuse ne montrent que les tondeuses de cet emplacement. « Tous les emplacements » montre chaque tondeuse. Une tondeuse non affectée n'apparaît que sous « Tous les emplacements ».
 
-**Paramètres → Fuseau horaire → Fuseaux horaires des emplacements :** chaque emplacement peut garder son propre fuseau. Les tontes programmées, l'éclairage nocturne et les programmes de l'application officielle des tondeuses de ce site s'y conforment. Laissez un emplacement sur « Fuseau horaire de la boîte à outils » pour utiliser le fuseau ci-dessus ; sans aucun emplacement, ce seul fuseau couvre chaque tondeuse.
+**Paramètres → Fuseau horaire → Fuseaux horaires des emplacements :** chaque emplacement peut garder son propre fuseau. Les tontes programmées, l'éclairage nocturne et les programmes de l'application officielle des tondeuses de ce site s'y conforment. Laissez un emplacement sur « Fuseau horaire du Toolkit » pour utiliser le fuseau ci-dessus ; sans aucun emplacement, ce seul fuseau couvre chaque tondeuse.
 
 ## La carte de flotte
 
@@ -56,4 +56,4 @@ Le calendrier liste les zones de chaque tondeuse. Choisissez des zones de n'impo
 
 ## Avertissements et erreurs (par tondeuse)
 
-**La reprise automatique après un arrêt** fonctionne désormais seule. Un défaut arrête la tondeuse, la Toolkit attend votre délai, efface le défaut et envoie Reprendre, jusqu'à **Tentatives par défaut** fois. La liste des défauts est l'endroit où vous **désactivez un défaut** (la tondeuse vous attend alors) ou lui donnez son propre nombre de tentatives. **Activer l'auto-pause de sécurité** ne régit que le fait que la Toolkit arrête elle-même la tondeuse quand un défaut ou une résistance apparaît en pleine tonte. Chaque défaut est consigné par son nom quels que soient les interrupteurs, avec ce que la Toolkit a fait.
+**La reprise automatique après un arrêt** fonctionne désormais seule. Un défaut arrête la tondeuse, la Toolkit attend votre délai, efface le défaut et envoie Reprendre, jusqu'à **Tentatives pour chaque défaut** fois. La liste des défauts est l'endroit où vous **désactivez un défaut** (la tondeuse vous attend alors) ou lui donnez son propre nombre de tentatives. **Activer l'auto-pause de sécurité** ne régit que le fait que la Toolkit arrête elle-même la tondeuse quand un défaut ou une résistance apparaît en pleine tonte. Chaque défaut est consigné par son nom quels que soient les interrupteurs, avec ce que la Toolkit a fait.

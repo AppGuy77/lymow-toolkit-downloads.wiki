@@ -23,8 +23,9 @@ in gewone taal uitlegt, en elk onderdeel kan onafhankelijk aan of uit worden gez
 ## Elke storing heeft zijn eigen herstartinstelling
 
 *(v1.46)* Onder **Instellingen → Waarschuwingen & fouten** zijn de fouten en waarschuwingen die de maaier kan melden
-gegroepeerd naar het deel van de machine waar ze vandaan komen — **Messen & maaien, Aandrijving & wielen, Vast /
-slippen / obstakels, Laadstation / opladen / accu, Navigatie & pad, Sensoren & camera, Intern**.
+gegroepeerd naar het deel van de machine waar ze vandaan komen — **Mes & maaien, Aandrijving & wielen, Vast, slippen &
+obstakels, Laadstation, opladen & accu, Navigatie & route, RTK & positiebepaling, Sensoren & camera, Interne &
+onbekende stops**, en een vergrendelde groep **Veiligheidskritiek (nooit herstart)**.
 Open een categorie om te zien wat elke storing betekent en kies twee dingen: of de Toolkit de maaibeurt
 ervoor herstart, en **hoe vaak**.
 
@@ -37,16 +38,19 @@ maaier zich gedraagt zonder de Toolkit.
 
 ### Standaard aan
 
-De blokkades en haperingen waarbij ter plekke herstarten echt werkt: **Maaier zit vast (#21, #66), Mes
-geblokkeerd (#45), Bumper geblokkeerd (#44), Slippen (#19, #84), Slipt in de doorgang (#83), Obstakel
-in doorgang (#74, #75), Obstakel op de rand (#76, #77), Maaier maakt zich los (W#24), Wielslip (W#30), Mes
-zit vast (W#32), Mes: te hoge stroom (W#12)**, en de eigen status „vast — aan het losmaken” van de maaier.
+Elke storing die de Toolkit kan benoemen, wordt standaard herstart — zet de storingen die je liever zelf bekijkt **uit**.
+Zes rijen staan standaard **uit**: **Gestopt, geen storingscode gemeld**, **Een code die de Toolkit niet
+herkent** *(v2.8.0)*, **Mes: te hoge stroom (#78)**, **Initialisatie herhaaldelijk mislukt (#85)**, **Mes zit
+vast in dik gras (#89)** en **Mes: te heet (#90)**.
 
-Al het andere staat **uit** totdat je het aanzet.
+**Een code die de Toolkit niet herkent** dekt elke storingscode waarvoor hij geen naam heeft. Niemand kan zeggen of
+herstarten bij zo'n code veilig is — twee ervan bleken „buiten de kaart” te betekenen en lieten een maaier keer op keer tegen een
+garagedeur rijden — dus wordt die rij met rust gelaten, tenzij je hem zelf aanzet.
 
 ### Storingen waar je altijd zelf bij moet zijn
 
-**Opgetild, heffen geblokkeerd, onveilige afgrond, te schuin en buiten de grens.** Zolang een van deze actief is,
+**Opgetild, heffen geblokkeerd, onveilige afgrond, te schuin, buiten de grens, buiten de kaart (#86, #87) en de
+routeplanner die de positie van de maaier kwijtraakt (#88)** *(de laatste drie sinds v2.8.0)*. Zolang een van deze actief is,
 stuurt de Toolkit de maaier **helemaal niets** — hij wist de fout niet en herstart hem niet.
 De firmware is met een reden gestopt, en een opgetilde maaier die herstart betekent draaiende messen waar handen
 zijn. Ze staan niet in de categorieën, omdat er niets aan in te stellen is.
@@ -59,6 +63,11 @@ bijv. *„Camerasignaal weg (#32)”*.
 
 Een herstart kan een echte storing niet wegtoveren. Als de oorzaak er nog is, stopt de maaier gewoon opnieuw —
 daar is het aantal pogingen voor.
+
+**Eén incident, één telling** *(v2.8.0)*. Als dezelfde storing binnen 10 minuten na de laatste herstart terugkomt,
+loopt de telling van die herstart door in plaats van dat er een nieuwe begint, en de telling begint pas opnieuw na 30
+seconden echt maaien. Vroeger zette elke hervatting die 3 seconden reed hem terug op nul, zodat een maaier keer op keer
+tegen hetzelfde obstakel kon worden teruggestuurd.
 
 **Het hervatten wordt bevestigd, niet aangenomen** (v1.45.0). De opdracht sturen en succes melden is
 niet hetzelfde als een maaier die rijdt — vóór v1.45.0 deed de Toolkit het eerste, en na een
@@ -238,14 +247,14 @@ in de lijst Waarschuwingen & fouten.
 ## Wat er wordt gelogd
 
 Elke veiligheidspauze, automatische hervatting en nieuwe poging gaat naar het **Gebeurtenislogboek** onder
-**[Geavanceerde gegevens](Advanced-Data-Tab-nl)**, met een tijdstempel, de locatie en de meetwaarden die
-hem veroorzaakten. Veiligheidsacties worden **altijd** gelogd, ook als je de algemene
-stroom van fouten/waarschuwingen hebt uitgezet.
+**[Geavanceerde gegevens](Advanced-Data-Tab-nl)**, met datum en tijd, de locatie en de meetwaarden die
+hem veroorzaakten — en bij elke start, pauze en hervatting staat wie die veroorzaakte. **Gebeurtenissen vastleggen** uit verbergt alleen de
+fout- en waarschuwingscodes van de maaier; al het andere wordt **altijd** gelogd.
 
 **Het logboek wordt op schijf bewaard.** Het overleeft herstarts, updates en het sluiten van de browser — dus „wat deed
 de Toolkit om 3 uur 's nachts?” is een vraag die je de volgende ochtend echt kunt beantwoorden.
 
-**📋 Kopiëren** bij dat logboek is wat je bij een bugmelding voegt.
+**⬇️ Downloaden (.txt)** bij dat logboek is wat je bij een bugmelding voegt.
 
 ## Aanbevolen beginconfiguratie
 

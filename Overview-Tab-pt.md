@@ -57,13 +57,16 @@ As suas zonas RTK reais, desenhadas sobre imagens de satélite ou de mapa de rua
   ligação lenta. A mesma escolha aplica-se ao minimapa nas vistas de câmara.
 - **🔓 Bloquear / alinhar imagens** — as fotografias de satélite costumam estar desviadas cerca de um metro. Desbloqueie,
   **arraste a fotografia** até ficar alinhada com as suas zonas reais e volte a bloqueá-la. **As suas zonas
-  nunca se movem — só a imagem de fundo**. O alinhamento é **uma única definição por local**:
-  todos os robôs desse jardim, todos os navegadores, os minimapas da câmara e a ligação do telemóvel usam o mesmo
-  (um robô sem local atribuído partilha um alinhamento para toda a conta).
+  nunca se movem — só a imagem de fundo**. O alinhamento é **uma única definição por local e
+  fornecedor de imagens**: todos os robôs desse jardim, todos os navegadores, os minimapas da câmara e a ligação do telemóvel usam
+  o mesmo (um robô sem local atribuído partilha um alinhamento para toda a conta). Com
+  **duas ou mais bases RTK**, cada base tem o seu próprio alinhamento *(v2.8.0)* — consulte
+  **[Múltiplas bases RTK](RTK-and-Link-Heat-Maps-pt)**; a etiqueta junto ao cadeado indica então para que base
+  está alinhado.
 - O robô, a estação e a estação base RTK são desenhados ao **tamanho real** (o robô tem 22 polegadas
   de largura) e mantêm as proporções corretas à medida que amplia. O robô desliza suavemente entre
   atualizações de GPS em vez de saltar.
-- **📷 Ícone da câmara** (canto superior direito) abre a vista em direto sem sair do mapa. A câmara já não é apenas para visualização: **Retomar / Pausa**, **Estação** (que passa a **⚠ Limpar erro** quando há um erro) e **Cancelar tarefa** ficam mesmo sobre a imagem, para que possa agir sobre o que vê — limpar um erro, enviar para a estação, cancelar — sem fechar a câmara. Um aviso indica-lhe se o robô parou devido a um erro. Um interruptor **Manter a câmara ligada** (na janela emergente e no seu ecrã inteiro) mantém a vista em direto a funcionar quando clica noutra janela ou a minimiza, em vez de parar para poupar dados — afeta apenas esta câmara, nunca o controlo remoto, e em 4G continua a usar dados móveis enquanto a janela está oculta.
+- **📷 Ícone da câmara** (canto superior direito) abre a vista em direto sem sair do mapa. A câmara já não é apenas para visualização: **Retomar / Pausa**, **Estação** (que passa a **⚠ Limpar falha** quando há um erro) e **Cancelar tarefa** ficam mesmo sobre a imagem, para que possa agir sobre o que vê — limpar um erro, enviar para a estação, cancelar — sem fechar a câmara. Um aviso indica-lhe se o robô parou devido a um erro. Um interruptor **Manter a câmara ligada** (na janela emergente e no seu ecrã inteiro) mantém a vista em direto a funcionar quando clica noutra janela ou a minimiza, em vez de parar para poupar dados — afeta apenas esta câmara, nunca o controlo remoto, e em 4G continua a usar dados móveis enquanto a janela está oculta.
 - **🎯 Centrar no robô** (mesmo por baixo do ícone da câmara) salta com o mapa para o robô e amplia
   sobre ele — para quando se deslocou para ver toda a propriedade, ou está ampliado numa zona e não
   encontra a máquina. No modo frota, com vários robôs no mesmo mapa, abre um seletor para escolher em que robô centrar; um robô que ainda não comunicou uma posição em direto aparece, mas a cinzento. Só move o mapa: o robô não é tocado, e as suas sobreposições e o alinhamento das
@@ -197,7 +200,7 @@ Três botões grandes fixados na parte inferior do ecrã, para que fiquem no sí
   começaria um corte totalmente novo e deitaria fora o resto do corte.) Enquanto o robô está a
   **conduzir para a estação**, a única opção é **Pausa**.
 - **🏠 Estação** — manda-o para casa, oferecendo *recarregar e retomar* ou *acoplar e cancelar*. Passa
-  automaticamente a **⚠ Limpar erro** quando o robô tem um erro, para que o possa limpar a partir do
+  automaticamente a **⚠ Limpar falha** quando o robô tem um erro, para que o possa limpar a partir do
   mesmo sítio.
 - **Cancelar tarefa** — para o corte onde está, sem acoplar. Mantém-se disponível para um corte por
   terminar que esteja parado na estação, para que o possa deitar fora em vez de o retomar.

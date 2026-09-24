@@ -71,24 +71,37 @@ joten se ei lisää pilvikäyttöä. Käytössä on kytkin uusien rivien pysäyt
 
 ## Tapahtumaloki 🧰
 
-Aikaleimattu historia kaikesta olennaisesta:
+Päivätty historia kaikesta olennaisesta:
 
+- Jokainen **muutos siinä, mitä leikkuri tekee** — aloitus, jatko, keskeytys, paluu kotiin, telakoituminen,
+  lataus, täyteen ladattu, odotus, kauko-ohjaus, päivitys — ja **kuka sen aiheutti**: se Toolkitin osa,
+  joka lähetti komennon (mikä painike, sääntö tai vahti), tai **ei Toolkitin antama komento**, kun
+  virallinen sovellus, toinen Toolkit samalla tilillä tai leikkuri itse teki sen. Leikkurin oman ajastuksen
+  käynnistämä aloitus nimetään sellaiseksi, kun leikkuri ilmoittaa siitä. *(v2.8.0)*
+- Aloitus-, jatko- ja päättymisrivit **nimeävät alueet** — ”2/5 aluetta”, ”kaikki 5 aluetta” tai ”alueita ei ole vielä
+  ilmoitettu”, jota seuraa alueet nimeävä rivi heti, kun leikkuri ilmoittaa ne — ja värilliset merkit tekevät niistä helposti löydettäviä:
+  🟢 aloitettu, 🟡 keskeytetty, 🟣 jatkettu.
 - Jokainen **turvakeskeytys, automaattinen jatko ja uudelleenyritys** — sekä sijainti ja lukemat, jotka
   sen laukaisivat.
 - Jokainen **virhe ja varoitus, jonka leikkuri ilmoittaa, käännettynä selkokielelle** — ”Terän
   ylivirta”, ”Leikkuri jumissa”, ”Heikko RTK-signaali” ja niin edelleen.
 - **Yhteystapahtumat** — yhteyden katkeamiset, uudelleenyhdistämiset ja tilin päällekkäiskäyttö (”toinen
   sovellus käyttää tätä tiliä”).
+- **RTK-tukiaseman vaihdot**, mukana kunkin sarjanumeron 4 viimeistä merkkiä ja tieto siitä, kuka tukiaseman vaihtoi.
+
+Jokaisella rivillä on kellonajan lisäksi myös **päivämäärä**.
 
 **Se säilytetään levyllä**, joten se selviää uudelleenkäynnistyksestä, päivityksestä tai vain selaimen
 sulkemisesta — aamulla lukemassasi lokissa on yhä eilinen yö tallessa.
 
-Voit kytkeä virhe-/varoitusvirran päälle tai pois; **turvatoimet kirjataan aina**.
+**Tallenna tapahtumat** kytkee leikkurin virhe- ja varoituskoodit päälle tai pois; **kaikki muu kirjataan
+aina** — aloitukset, pysähdykset, telakoitumiset, Toolkitin omat komennot ja turvatoimet. Versio v2.8.0 kytki sen
+kertaalleen päälle kaikille.
 Käynnistyksen aikana välkkyvät ohimenevät koodit (kuten ”Paikannuspalvelun alustuksen aikakatkaisu”) kirjataan
 säästeliäästi, jotteivät ne täytä luetteloa.
 
-**📋 Kopioi** nappaa koko lokin yhdellä napautuksella — se on hyödyllisin yksittäinen asia, jonka voi liittää
-[virheilmoitukseen](Reporting-Bugs-and-Security-fi).
+**📋 Kopioi** nappaa näytöllä näkyvän; **⬇️ Lataa (.txt)** tallentaa koko tallennetun lokin tekstitiedostona —
+se on hyödyllisin yksittäinen asia, jonka voi liittää [virheilmoitukseen](Reporting-Bugs-and-Security-fi).
 
 ## RTK-lokit 🧰
 
@@ -133,7 +146,7 @@ Nämä ovat vain luku -tarkkailutyökaluja. Niiden ajaminen on turvallista eivä
 ## Mitä liittää virheilmoitukseen
 
 1. **Versiosi** (näkyy otsikkopalkissa).
-2. **Tapahtumalokin** kopio ajalta, jolloin vika ilmeni.
+2. **Tapahtumaloki** — **⬇️ Lataa (.txt)** — ajalta, jolloin vika ilmeni.
 3. Mitä odotit vs. mitä tapahtui, ja milloin se tapahtui.
 4. Jos kyse on RTK:sta/yhteydestä: **RTK-lokin vienti**.
 

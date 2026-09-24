@@ -57,9 +57,12 @@ Deine echten RTK-Zonen, gezeichnet über Satelliten- oder Straßenkartenbilder.
   Verbindung deutlich übersichtlicher. Dieselbe Wahl gilt auch für die Mini-Karte in den Kameraansichten.
 - **🔓 Bild sperren / ausrichten** — Satellitenfotos liegen meist um ein paar Meter daneben. Entsperren,
   **das Foto verschieben**, bis es mit deinen echten Zonen übereinstimmt, dann wieder sperren. **Deine Zonen
-  bewegen sich nie — nur das Hintergrundbild**. Die Ausrichtung ist **eine Einstellung pro Standort**:
-  alle Mäher in diesem Garten, jeder Browser, die Kamera-Minikarten und der Telefon-Link nutzen dieselbe (ein
-  Mäher ohne Standort teilt sich eine Ausrichtung für das ganze Konto).
+  bewegen sich nie — nur das Hintergrundbild**. Die Ausrichtung ist **eine Einstellung pro Standort und
+  Luftbild-Anbieter**: alle Mäher in diesem Garten, jeder Browser, die Kamera-Minikarten und der Telefon-Link nutzen
+  dieselbe (ein Mäher ohne Standort teilt sich eine Ausrichtung für das ganze Konto). Mit
+  **zwei oder mehr RTK-Basen** bekommt jede Basis ihre eigene Ausrichtung *(v2.8.0)* — siehe
+  **[Mehrere RTK-Basisstationen](RTK-and-Link-Heat-Maps-de)**; die Beschriftung neben dem Schloss zeigt dann, für welche Basis
+  das Bild ausgerichtet ist.
 - Mäher, Ladestation und RTK-Basisstation werden in **echter Originalgröße** gezeichnet (der Mäher ist 56 cm
   breit) und behalten beim Zoomen die richtige Größe. Der Mäher gleitet zwischen den GPS-Updates sanft weiter,
   statt zu springen.

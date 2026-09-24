@@ -129,8 +129,9 @@ guesses. An interrupted mow doesn't count.
 
 **Why is the satellite photo offset from my zones?**
 Satellite imagery is generally a few feet out. Use **🔓 Lock / align imagery** to drag the
-*photo* into place — **your zones never move**. The alignment is one setting per location, shared
-by every mower there, every browser and the camera mini-maps.
+*photo* into place — **your zones never move**. The alignment is one setting per location and imagery
+provider, shared by every mower there, every browser and the camera mini-maps. With two or more RTK
+bases, each base gets its own: **Settings → Multiple RTK → Align imagery** *(v2.8.0)*.
 
 **Can I mow zones from two different maps in one run?**
 Yes — **Use Multiple Maps**. Both maps must share the same dock and RTK base. The official app
@@ -145,7 +146,7 @@ Mow order offers **Interior first**, **Perimeter first**, and **Interior only**.
 **[Cutting Settings](Cutting-Settings-Explained)**.
 
 **Can I export my data?**
-Yes — RTK logs export to CSV/TXT, the Event log has a **📋 Copy**, and map backups can be
+Yes — RTK logs export to CSV/TXT, the Event log has **📋 Copy** and **⬇️ Download (.txt)**, and map backups can be
 downloaded as a `.zip` from a desktop browser.
 
 ---

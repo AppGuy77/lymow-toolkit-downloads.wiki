@@ -23,8 +23,9 @@ selkokielellä, ja jokaisen osan voi kytkeä päälle tai pois erikseen.
 ## Jokaisella vialla on oma uudelleenkäynnistysasetuksensa
 
 *(v1.46)* Kohdassa **Asetukset → Varoitukset ja virheet** leikkurin ilmoittamat virheet ja varoitukset on
-ryhmitelty sen koneen osan mukaan, mistä ne tulevat — **Terä ja leikkuu, Veto ja pyörät, Jumissa /
-luisto / esteet, Latausasema / lataus / akku, Navigointi ja reitti, Anturit ja kamera, Sisäiset**.
+ryhmitelty sen koneen osan mukaan, mistä ne tulevat — **Terä ja leikkuu, Veto ja pyörät, Jumi, luisto ja
+esteet, Latausasema, lataus ja akku, Navigointi ja reitti, RTK ja paikannus, Anturit ja kamera, Sisäiset ja
+tuntemattomat pysähdykset** sekä lukittu ryhmä **Turvallisuuskriittiset (ei käynnistetä uudelleen)**.
 Avaa luokka nähdäksesi, mitä kukin vika tarkoittaa, ja valitse kaksi asiaa: käynnistääkö toolkit
 leikkuun uudelleen sen takia, ja **kuinka monta kertaa**.
 
@@ -37,16 +38,19 @@ leikkuri käyttäytyy ilman asennettua toolkitia.
 
 ### Oletuksena päällä
 
-Ne juuttumiset ja takertumiset, joissa uudelleenkäynnistys paikan päällä oikeasti toimii: **Leikkuri jumissa (#21, #66), Terä
-jumissa (#45), Puskuri jumissa (#44), Luisto (#19, #84), Luisto käytävällä (#83), Este
-käytävällä (#74, #75), Este reunalla (#76, #77), Robotti irrottautuu (W#24), Pyörän luisto (W#30), Terä
-juuttunut (W#32), Terän ylivirta (W#12)** sekä leikkurin oma ”jumissa — irrottautuu” -tila.
+Jokainen vika, jonka Toolkit osaa nimetä, käynnistetään oletuksena uudelleen — kytke **pois** ne, jotka katsot
+mieluummin itse. Kuusi riviä on aluksi **pois**: **Pysähtyi, vikakoodia ei ilmoitettu**, **Koodi, jota Toolkit ei
+tunnista** *(v2.8.0)*, **Terän ylivirta (#78)**, **Alustus epäonnistui toistuvasti (#85)**, **Terä
+juuttunut paksuun ruohoon (#89)** ja **Terän ylikuumeneminen (#90)**.
 
-Kaikki muu on **pois**, kunnes kytket sen päälle.
+**Koodi, jota Toolkit ei tunnista** kattaa minkä tahansa vikakoodin, jolle sillä ei ole nimeä. Kukaan ei voi sanoa, onko
+uudelleenkäynnistys sellaisen koodin kohdalla turvallista — kaksi niistä osoittautui tarkoittavan ”kartan ulkopuolella” ja ajoi leikkurin
+autotallin oveen yhä uudelleen — joten siihen ei kosketa, ellet kytke riviä päälle.
 
 ### Viat, jotka vaativat aina sinut
 
-**Nostettu, nosto estetty, vaarallinen pudotus, liiallinen kallistuma ja alueen ulkopuolella.** Kun jokin näistä on aktiivinen,
+**Nostettu, nosto estetty, vaarallinen pudotus, liiallinen kallistus, rajojen ulkopuolella, kartan ulkopuolella (#86, #87) ja
+reitinsuunnittelijan kadottama leikkurin sijainti (#88)** *(kolme viimeistä versiosta v2.8.0 alkaen)*. Kun jokin näistä on aktiivinen,
 toolkit lähettää leikkurille **ei mitään** — se ei kuittaa virhettä eikä käynnistä sitä uudelleen.
 Laiteohjelmisto pysähtyi syystä, ja nostetun leikkurin uudelleenkäynnistys tarkoittaa pyöriviä teriä siellä, missä käsiä
 on. Niitä ei ole lueteltu luokissa, koska mitään ei ole määritettävänä.
@@ -59,6 +63,11 @@ esim. *”Camera signal lost (#32)”*.
 
 Uudelleenkäynnistys ei voi pakottaa todellista vikaa pois. Jos syy on yhä olemassa, leikkuri vain pysähtyy uudelleen,
 ja juuri sitä varten uudelleenyritysten määrä on.
+
+**Yksi tapaus, yksi laskuri** *(v2.8.0)*. Sama vika, joka palaa 10 minuutin sisällä edellisestä uudelleenkäynnistyksestään,
+jatkaa tuon uudelleenkäynnistyksen laskuria uuden aloittamisen sijaan, ja laskuri alkaa alusta vasta 30
+sekunnin todellisen leikkuun jälkeen. Aiemmin mikä tahansa 3 sekuntia ajanut jatko nollasi sen, joten leikkuri voitiin lähettää
+samaan esteeseen yhä uudelleen.
 
 **Jatko vahvistetaan, ei oleteta** (v1.45.0). Komennon lähettäminen ja onnistumisen ilmoittaminen ei ole
 sama asia kuin leikkurin liikkuminen — ennen versiota v1.45.0 Toolkit teki edellisen, ja nostetun
@@ -237,13 +246,14 @@ Varoitukset ja virheet -listassa.
 ## Mitä kirjataan
 
 Jokainen turvakeskeytys, automaattinen jatko ja uudelleenyritys menee **Tapahtumalokiin** kohdassa
-**[Lisätiedot](Advanced-Data-Tab-fi)**, aikaleiman, sijainnin ja sen laukaisseiden lukemien kanssa. Turvatoimet
-kirjataan **aina**, vaikka olisit kytkenyt yleisen virhe-/varoitusvirran pois.
+**[Lisätiedot](Advanced-Data-Tab-fi)**, päivämäärän ja kellonajan, sijainnin ja sen laukaisseiden lukemien kanssa — ja jokainen
+aloitus, keskeytys ja jatko kertoo, kuka sen aiheutti. Kun **Tallenna tapahtumat** on pois, vain leikkurin virhe- ja
+varoituskoodit piilotetaan; kaikki muu kirjataan **aina**.
 
 **Loki säilytetään levyllä.** Se kestää uudelleenkäynnistykset, päivitykset ja selaimen sulkemisen — joten ”mitä
 Toolkit teki kello 3 yöllä?” on kysymys, johon voit oikeasti vastata seuraavana aamuna.
 
-Kyseisen lokin **📋 Kopioi** on se, mikä kannattaa liittää virheilmoitukseen.
+Kyseisen lokin **⬇️ Lataa (.txt)** on se, mikä kannattaa liittää virheilmoitukseen.
 
 ## Ehdotettu aloituskokoonpano
 

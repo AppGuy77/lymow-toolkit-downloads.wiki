@@ -22,11 +22,12 @@ seda lihtsas keeles, ja iga osa saab eraldi sisse või välja lülitada.
 
 ## Igal rikkel on oma taaskäivituse seade
 
-*(v1.46)* Jaotises **Settings → Warnings & errors** on vead ja hoiatused, mida niiduk teatada saab,
-rühmitatud masina osa järgi, kust need tulevad — **Terad ja lõikamine, Ajam ja rattad, Kinnijäämine /
-libisemine / takistused, Dokkimine / laadimine / aku, Navigatsioon ja rada, Andurid ja kaamera,
-Sisemine**. Ava kategooria, et näha, mida iga rike tähendab, ja vali kaks asja: kas Toolkit
-taaskäivitab selle jaoks niitmise ja **mitu korda**.
+*(v1.46)* Jaotises **Seaded → Hoiatused ja vead** on vead ja hoiatused, mida niiduk teatada saab,
+rühmitatud masina osa järgi, kust need tulevad — **Tera ja lõikamine; Ajam ja rattad; Kinnijäämine, libisemine ja
+takistused; Laadimisjaam, laadimine ja aku; Navigatsioon ja rada; RTK ja positsioneerimine; Andurid ja kaamera; Sisemised ja
+tundmatud seisakud** ning lukustatud rühm **Ohutuskriitilised (ei taaskäivitata kunagi)**.
+Ava kategooria, et näha, mida iga rike tähendab, ja vali kaks asja: kas Toolkit taaskäivitab selle jaoks
+niitmise ja **mitu korda**.
 
 See tähendab, et põrkeraua koputus võib uuesti proovida tosin korda, samas kui surnud kaamera ei
 proovi üldse. Enne v1.46 kattis kõik rikked korraga üksainus lüliti ja üksainus „max restart tries“
@@ -38,19 +39,22 @@ käitub ilma paigaldatud Toolkitita.
 
 ### Vaikimisi sees
 
-Kinnijäämised ja takerdumised, kus kohapeal taaskäivitamine tõesti töötab: **Niiduk kinni (#21, #66),
-Tera kiilus kinni (#45), Põrkeraud kinni (#44), Libisemine (#19, #84), Libisemine koridoris (#83),
-Takistus koridoris (#74, #75), Takistus perimeetril (#76, #77), Niiduk vabaneb (W#24), Ratta
-libisemine (W#30), Tera kinni (W#32), Tera ülevool (W#12)** ning niiduki enda „kinni — vabaneb“ olek.
+Iga rike, mida Toolkit oskab nimetada, taaskäivitatakse vaikimisi — lülita **välja** need, mida eelistad ise
+üle vaadata. Kuus rida on alguses **väljas**: **Peatunud, rikkekoodi pole teatatud**, **Kood, mida Toolkit ära ei
+tunne** *(v2.8.0)*, **Tera ülevool (#78)**, **Käivitumine ebaõnnestus korduvalt (#85)**, **Tera kinni
+tihedas rohus (#89)** ja **Tera ülekuumenemine (#90)**.
 
-Kõik muu on **väljas**, kuni lülitad selle sisse.
+**Kood, mida Toolkit ära ei tunne** hõlmab iga rikkekoodi, millele tal nime pole. Keegi ei oska öelda, kas
+sellise koodi peale taaskäivitamine on ohutu — kaks neist osutusid tähendama „kaardist väljas“ ja sõidutasid niiduki
+ikka ja jälle vastu garaažiust — seega jäetakse see rahule, kui sa seda rida sisse ei lülita.
 
 ### Rikked, mis vajavad alati sind
 
-**Ülestõstetud, tõstmine blokeeritud, ohtlik langus, liigne kalle ja piiridest väljas.** Kui üks
-neist on aktiivne, ei saada Toolkit niidukile **mitte midagi** — see ei kustuta viga ega taaskäivita
-seda. Püsivara peatus toimus põhjusega, ja ülestõstetud niiduki taaskäivitumine tähendab teri
-pöörlemas seal, kus on käed. Neid pole kategooriates loetletud, sest seadistada pole midagi.
+**Ülestõstetud, tõstmine blokeeritud, ohtlik langus, liigne kalle, piiridest väljas, kaardist väljas (#86, #87) ja
+teekonnaplaneerija kaotas niiduki asukoha (#88)** *(viimased kolm alates v2.8.0)*. Kui üks neist on aktiivne,
+ei saada Toolkit niidukile **mitte midagi** — see ei kustuta viga ega taaskäivita seda.
+Püsivara peatus toimus põhjusega, ja ülestõstetud niiduki taaskäivitumine tähendab teri pöörlemas seal, kus
+on käed. Neid pole kategooriates loetletud, sest seadistada pole midagi.
 
 ### Kuidas taaskäivitus töötab
 
@@ -60,6 +64,11 @@ rikke — nt *„Camera signal lost (#32)“*.
 
 Taaskäivitus ei suru päris riket eemale. Kui põhjus on endiselt olemas, peatub niiduk lihtsalt uuesti,
 milleks katsete arv ongi.
+
+**Üks intsident, üks loendus** *(v2.8.0)*. Kui sama rike tuleb tagasi 10 minuti jooksul pärast viimast taaskäivitust,
+jätkab see selle taaskäivituse loendust, selle asemel et alustada uut, ja loendus algab otsast alles pärast 30
+sekundit tegelikku niitmist. Varem lähtestas selle iga jätkamine, mis sõitis 3 sekundit, nii et niiduki võidi saata
+ikka ja jälle tagasi sama takistuse otsa.
 
 **Jätkamine kinnitatakse, mitte ei eeldata** (v1.45.0). Käsu saatmine ja edu teatamine pole sama, mis
 niiduki liikumine — enne v1.45.0 tegi Toolkit esimest ja pärast tõstetud lõikepead sai tegelikult
@@ -240,13 +249,14 @@ kaardil — mitte Hoiatuste ja vigade loendis.
 ## Mida logitakse
 
 Iga turvaline paus, automaatne jätkamine ja uus katse läheb **Sündmuste logisse** jaotises
-**[Täpsemad andmed](Advanced-Data-Tab-et)** koos ajatempli, asukoha ja seda vallandanud näitudega.
-Turvatoiminguid logitakse **alati**, isegi kui oled üldise vea-/hoiatusvoo välja lülitanud.
+**[Täpsemad andmed](Advanced-Data-Tab-et)** koos kuupäeva ja kellaaja, asukoha ja seda vallandanud näitudega
+— ja iga alustamine, paus ja jätkamine ütleb, kes selle põhjustas. Kui **Salvesta sündmused** on väljas, peidetakse ainult
+niiduki vea- ja hoiatuskoodid; kõik muu logitakse **alati**.
 
 **Logi hoitakse kettal.** See jääb üle taaskäivituste, uuenduste ja brauseri sulgemise — nii et „mida
 Toolkit kella 3 ajal öösel tegi?“ on küsimus, millele saad järgmisel hommikul tegelikult vastata.
 
-**📋 Kopeeri** selle logi juures on see, mille lisad veateatele.
+**⬇️ Laadi alla (.txt)** selle logi juures on see, mille lisad veateatele.
 
 ## Soovituslik algseadistus
 

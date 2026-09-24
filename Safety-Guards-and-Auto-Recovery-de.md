@@ -23,8 +23,9 @@ in verständlichem Deutsch erklärt, und jeder Teil lässt sich unabhängig ein-
 ## Jeder Fehler hat seine eigene Neustart-Einstellung
 
 *(v1.46)* Unter **Einstellungen → Warnungen & Fehler** sind die Fehler und Warnungen, die der Mäher melden kann,
-nach dem Teil der Maschine gruppiert, aus dem sie kommen — **Messer & Schnitt, Antrieb & Räder, Festgefahren /
-Rutschen / Hindernisse, Andocken / Laden / Akku, Navigation & Pfad, Sensoren & Kamera, Intern**.
+nach dem Teil der Maschine gruppiert, aus dem sie kommen — **Messer & Schnitt, Antrieb & Räder, Festgefahren, Rutschen &
+Hindernisse, Andocken, Laden & Akku, Navigation & Route, RTK & Positionierung, Sensoren & Kamera, Interne &
+unbekannte Stopps** sowie eine gesperrte Gruppe **Sicherheitskritisch (nie neu gestartet)**.
 Öffne eine Kategorie, um zu sehen, was jeder Fehler bedeutet, und lege zwei Dinge fest: ob das Toolkit den
 Mähvorgang dafür neu startet, und **wie oft**.
 
@@ -38,17 +39,20 @@ der Mäher auch ohne installiertes Toolkit.
 
 ### Standardmäßig ein
 
-Die Blockaden und Hänger, bei denen ein Neustart an Ort und Stelle wirklich hilft: **Mäher festgefahren (#21, #66),
-Messer blockiert (#45), Stoßstange klemmt (#44), Durchrutschen (#19, #84), Rutscht im Verbindungsweg (#83),
-Hindernis im Verbindungsweg (#74, #75), Hindernis am Rand (#76, #77), Mäher befreit sich (W#24), Radschlupf (W#30),
-Messer festgefahren (W#32), Messer-Überstrom (W#12)** sowie der mähereigene Zustand „Festgefahren — befreit sich“.
+Nach jedem Fehler, den das Toolkit benennen kann, wird standardmäßig neu gestartet — schalte die **aus**, die du dir lieber
+selbst ansehen willst. Sechs Zeilen sind anfangs **aus**: **Gestoppt, kein Fehlercode gemeldet**, **Ein Code, den das Toolkit nicht
+kennt** *(v2.8.0)*, **Messer-Überstrom (#78)**, **Initialisierung wiederholt fehlgeschlagen (#85)**, **Messer
+in dichtem Gras festgefahren (#89)** und **Messer-Übertemperatur (#90)**.
 
-Alles andere ist **aus**, bis du es einschaltest.
+**Ein Code, den das Toolkit nicht kennt** deckt jeden Fehlercode ab, für den es keinen Namen hat. Niemand kann sagen, ob
+ein Neustart bei so einem Code sicher ist — zwei davon bedeuteten, wie sich herausstellte, „außerhalb der Karte“ und ließen einen Mäher immer wieder gegen ein
+Garagentor fahren —, deshalb bleibt er unangetastet, außer du schaltest die Zeile ein.
 
 ### Fehler, bei denen immer du gefragt bist
 
-**Angehoben, Heben blockiert, gefährlicher Absturz, zu starke Neigung und außerhalb der Grenze.** Solange einer
-davon aktiv ist, sendet das Toolkit dem Mäher **gar nichts** — es löscht den Fehler nicht und startet ihn nicht neu.
+**Angehoben, Heben blockiert, gefährlicher Absturz, zu starke Neigung, außerhalb der Grenze, außerhalb der Karte (#86, #87) und die
+Routenplanung verliert die Position des Mähers (#88)** *(die letzten drei seit v2.8.0)*. Solange einer davon aktiv ist,
+sendet das Toolkit dem Mäher **gar nichts** — es löscht den Fehler nicht und startet ihn nicht neu.
 Die Firmware hat aus gutem Grund gestoppt, und ein angehobener Mäher, der neu startet, heißt drehende Messer, wo
 Hände sind. Sie stehen nicht in den Kategorien, weil es nichts einzustellen gibt.
 
@@ -60,6 +64,11 @@ den tatsächlichen Fehler — z. B. *„Kamerasignal verloren (#32)“*.
 
 Ein Neustart kann einen echten Fehler nicht wegzaubern. Besteht die Ursache weiter, bleibt der Mäher einfach wieder
 stehen — genau dafür ist die Anzahl der Wiederholungen da.
+
+**Ein Vorfall, eine Zählung** *(v2.8.0)*. Kommt derselbe Fehler innerhalb von 10 Minuten nach seinem letzten Neustart zurück,
+setzt er die Zählung dieses Neustarts fort, statt eine neue zu beginnen, und die Zählung beginnt erst nach 30
+Sekunden echten Mähens von vorn. Vorher hat jedes Fortsetzen, das 3 Sekunden lang fuhr, sie zurückgesetzt, sodass ein Mäher immer wieder
+in dasselbe Hindernis geschickt werden konnte.
 
 **Das Fortsetzen wird bestätigt, nicht angenommen** (v1.45.0). Den Befehl zu senden und Erfolg zu melden ist
 nicht dasselbe wie ein fahrender Mäher — vor v1.45.0 tat das Toolkit Ersteres, und nach einem angehobenen Mähwerk
@@ -241,14 +250,14 @@ Sein Schalter und seine Wiederholungsanzahl liegen bei den anderen RTK-Einstellu
 ## Was protokolliert wird
 
 Jede Sicherheitspause, jede Auto-Wiederaufnahme und jeder Wiederholungsversuch landet im **Ereignisprotokoll** unter
-**[Erweiterte Daten](Advanced-Data-Tab-de)**, mit Zeitstempel, Position und den Messwerten, die ihn ausgelöst haben.
-Sicherheitsaktionen werden **immer** protokolliert, auch wenn du den allgemeinen Fehler-/Warnungsstrom
-ausgeschaltet hast.
+**[Erweiterte Daten](Advanced-Data-Tab-de)**, mit Datum und Uhrzeit, der Position und den Messwerten, die ihn
+ausgelöst haben — und jeder Start, jede Pause und jedes Fortsetzen sagt, wer es ausgelöst hat. Ist **Ereignisse aufzeichnen** aus, werden nur die
+Fehler- und Warncodes des Mähers ausgeblendet; alles andere wird **immer** protokolliert.
 
 **Das Protokoll liegt auf der Festplatte.** Es überlebt Neustarts, Updates und das Schließen des Browsers — „Was hat
 das Toolkit um 3 Uhr nachts gemacht?“ ist also eine Frage, die du am nächsten Morgen tatsächlich beantworten kannst.
 
-**📋 Kopieren** in diesem Protokoll ist das, was du an eine Fehlermeldung anhängen solltest.
+**⬇️ Herunterladen (.txt)** in diesem Protokoll ist das, was du einem Fehlerbericht beilegen solltest.
 
 ## Empfohlene Startkonfiguration
 

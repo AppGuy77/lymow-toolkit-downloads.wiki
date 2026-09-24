@@ -90,7 +90,7 @@ macOS/Windows Docker Desktop utilisent `docker-compose.desktop.yml`. Voir
 ## 🔑 Problèmes de connexion
 
 **Ma tondeuse n'apparaît pas dans la liste.**
-Neuf fois sur dix, c'est la **mauvaise région**. Utilisez **Se déconnecter** dans l'en-tête, puis reconnectez-vous
+Neuf fois sur dix, c'est la **mauvaise région**. Utilisez **Se déconnecter** → **Se déconnecter de cet appareil** dans l'en-tête, puis reconnectez-vous
 en choisissant **US**, **Europe**, **Sydney** ou **Hong Kong** — selon la région dans laquelle votre compte Lymow
 a été créé.
 
@@ -336,7 +336,16 @@ cet endroit n'a un réglage plus strict — le plus strict l'emporte toujours.
 **Elle ne se met jamais en pause.** Vérifiez que l'interrupteur principal de la protection est activé dans la fenêtre ⚙️, et que le Toolkit
 est bien en cours d'exécution — les protections ne fonctionnent que pendant qu'il tourne.
 
-**Pauses aléatoires, les deux gardes RTK désactivées, rien de l'application officielle, Reprendre fonctionne toujours.** C'était la règle de résistance. La tondeuse signale « bloquée – se dégage » chaque fois qu'elle recule et tourne pour passer un obstacle, et toutes les versions antérieures à v2.2.3 la mettaient en pause dès que cet état apparaissait — interrompant une manœuvre que la tondeuse aurait terminée seule — et, avec la reprise automatique désactivée, elle restait ensuite en pause sans code de défaut (donc sans notification de l'application). Les zones à mauvais RTK aggravent les choses : la tondeuse y dévie et patine davantage. Depuis v2.2.3 la règle laisse d'abord à la tondeuse **30 secondes** pour se dégager seule, comme le fait l'application officielle. Mettez à jour, puis ouvrez le journal des événements : chaque ligne **Tonte en pause** dit désormais **qui l'a mise en pause** — le Toolkit (et quelle règle, garde ou bouton), ou « non commandé par le Toolkit », ce qui signifie que la tondeuse s'est arrêtée elle-même ou qu'une autre application l'a fait. Cette ligne est la première chose à lire pour toute pause inattendue.
+**Pauses aléatoires, les deux gardes RTK désactivées, rien de l'application officielle, Reprendre fonctionne toujours.** C'était
+la règle de résistance. La tondeuse signale « bloquée – se dégage » chaque fois qu'elle recule et tourne pour passer
+un obstacle, et toutes les versions antérieures à v2.2.3 la mettaient en pause dès que cet état apparaissait — interrompant
+une manœuvre que la tondeuse aurait terminée seule — et, avec la reprise automatique désactivée, elle restait ensuite en pause
+sans code de défaut (donc sans notification de l'application). Les zones à mauvais RTK aggravent les choses : la tondeuse y dévie
+et patine davantage. Depuis v2.2.3 la règle laisse d'abord à la tondeuse **30 secondes** pour se dégager seule, comme le fait
+l'application officielle. Mettez à jour, puis ouvrez le journal des événements : chaque ligne **Tonte mise en pause** (🟡) dit **qui l'a mise en pause**
+— le Toolkit (et quelle règle, garde ou bouton), ou « non commandé par le Toolkit », ce qui signifie que la
+tondeuse s'est arrêtée elle-même ou qu'une autre application l'a fait. Depuis v2.8.0, chaque démarrage (🟢) et chaque reprise (🟣) l'indique aussi. Cette ligne est la première chose à lire pour toute pause
+inattendue.
 
 ## 🎮 La télécommande a mis fin à ma tonte
 
@@ -404,7 +413,7 @@ cela persiste, [signalez-le](Reporting-Bugs-and-Security-fr).
 
 ## Toujours bloqué ?
 
-1. Récupérez votre **version** (en-tête) et une **📋 Copie** du **Journal des événements** depuis
+1. Récupérez votre **version** (en-tête) et le **Journal des événements** — **⬇️ Télécharger (.txt)** — depuis
    **[Données avancées](Advanced-Data-Tab-fr)**.
 2. Demandez dans le [groupe Facebook](https://www.facebook.com/share/g/1Jc7YfPStf/), ou ouvrez un
    [ticket](https://github.com/AppGuy77/lymow-toolkit-downloads/issues/new/choose).

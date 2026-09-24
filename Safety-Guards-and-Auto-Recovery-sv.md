@@ -23,8 +23,9 @@ på vanlig svenska, och varje del kan slås på eller av oberoende av de andra.
 ## Varje fel har sin egen omstartsinställning
 
 *(v1.46)* Under **Inställningar → Varningar och fel** är de fel och varningar klipparen kan rapportera
-grupperade efter vilken del av maskinen de kommer från — **Kniv och klippning, Drivning och hjul, Fastkörd/
-slirning/hinder, Dockning/laddning/batteri, Navigering och bana, Sensorer och kamera, Interna**.
+grupperade efter vilken del av maskinen de kommer från — **Kniv och klippning, Drivning och hjul, Fastkörning, slirning och
+hinder, Dockning, laddning och batteri, Navigering och rutt, RTK och positionering, Sensorer och kamera, Interna och
+okända stopp**, samt en låst grupp **Säkerhetskritiskt (startas aldrig om)**.
 Öppna en kategori för att se vad varje fel betyder och välj två saker: om Toolkit ska starta om
 klippningen för det, och **hur många gånger**.
 
@@ -37,16 +38,19 @@ klipparen beter sig utan Toolkit installerat.
 
 ### På som standard
 
-De stopp och hakningar där en omstart på plats verkligen fungerar: **Klipparen fastkörd (#21, #66), Kniv
-fastklämd (#45), Stötfångare fastklämd (#44), Slirning (#19, #84), Slirning i passagen (#83), Hinder i
-passage (#74, #75), Hinder vid kant (#76, #77), Roboten tar sig loss (W#24), Hjulslirning (W#30), Kniv
-fast (W#32), Överström i kniv (W#12)**, samt klipparens eget tillstånd ”fastkörd — tar sig loss”.
+Varje fel som Toolkit kan namnge startas om som standard — stäng **av** de du hellre vill titta på
+själv. Sex rader är **av** från början: **Stannade, ingen felkod rapporterad**, **En kod som Toolkit inte
+känner igen** *(v2.8.0)*, **Överström i kniv (#78)**, **Initieringen misslyckades upprepade gånger (#85)**, **Kniv
+fast i tjockt gräs (#89)** och **Övertemperatur i kniv (#90)**.
 
-Allt annat är **av** tills du slår på det.
+**En kod som Toolkit inte känner igen** omfattar varje felkod som Toolkit inte har något namn för. Ingen kan säga om det
+är säkert att starta om vid en sådan kod — två av dem visade sig betyda ”utanför kartan” och körde en klippare in i en
+garageport gång på gång — så den lämnas ifred om du inte slår på raden.
 
 ### Fel som alltid behöver dig
 
-**Lyft, lyft blockerat, farligt stup, för stor lutning och utanför gränsen.** Medan något av dessa är aktivt
+**Lyft, lyft blockerat, farligt stup, för stor lutning, utanför gränsen, utanför kartan (#86, #87) och att
+ruttplaneraren tappar klipparens position (#88)** *(de tre sista från v2.8.0)*. Medan något av dessa är aktivt
 skickar Toolkit **ingenting alls** till klipparen — det kvitterar inte felet och startar inte om den.
 Firmwaren stannade av en anledning, och en lyft klippare som startar om betyder snurrande knivar där händer
 finns. De listas inte i kategorierna, eftersom det inte finns något att konfigurera.
@@ -59,6 +63,11 @@ t.ex. *”Kamerasignal förlorad (#32)”*.
 
 En omstart kan inte tvinga bort ett verkligt fel. Om orsaken finns kvar stannar klipparen helt enkelt igen,
 vilket är vad antalet försök är till för.
+
+**En incident, en räkning** *(v2.8.0)*. Om samma fel kommer tillbaka inom 10 minuter efter sin senaste omstart
+fortsätter den omstartens räkning i stället för att en ny börjar, och räkningen börjar om först efter 30
+sekunders verklig klippning. Tidigare nollställdes den av varje återupptagning som körde i 3 sekunder, så en klippare kunde skickas tillbaka
+in i samma hinder gång på gång.
 
 **Återupptagningen bekräftas, den antas inte** (v1.45.0). Att skicka kommandot och rapportera att det lyckades är
 inte samma sak som att klipparen rör sig — före v1.45.0 gjorde Toolkit det förstnämnda, och efter ett
@@ -241,14 +250,14 @@ inte i listan Varningar och fel.
 ## Vad som loggas
 
 Varje säkerhetspaus, automatisk återupptagning och nytt försök går till **Händelseloggen** i
-**[Avancerade data](Advanced-Data-Tab-sv)**, med en tidsstämpel, platsen och de mätvärden som
-utlöste det. Säkerhetsåtgärder loggas **alltid**, även om du har stängt av den allmänna
-fel-/varningsströmmen.
+**[Avancerade data](Advanced-Data-Tab-sv)**, med datum och tid, platsen och de mätvärden som
+utlöste det — och varje start, paus och återupptagning anger vem som orsakade den. Med **Registrera händelser** av döljs bara
+klipparens fel- och varningskoder; allt annat loggas **alltid**.
 
 **Loggen sparas på disk.** Den överlever omstarter, uppdateringar och att du stänger webbläsaren —
 så ”vad gjorde Toolkit klockan 3 på natten?” är en fråga du faktiskt kan besvara nästa morgon.
 
-**📋 Kopiera** på den loggen är vad du ska bifoga en felrapport.
+**⬇️ Ladda ner (.txt)** på den loggen är vad du ska bifoga en felrapport.
 
 ## Föreslagen startkonfiguration
 

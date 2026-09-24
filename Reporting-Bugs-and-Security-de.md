@@ -12,7 +12,7 @@ ein Formular führt dich durch.
 1. **Deine Version** — steht in der Kopfzeile des Dashboards.
 2. **Deine Plattform** — Windows `.msi`, macOS, Linux, Docker oder das Home-Assistant-Add-on.
 3. **Was du erwartet hast** und **was passiert ist**, und ungefähr wann.
-4. **Das Ereignisprotokoll.** Gehe zu **[Erweiterte Daten](Advanced-Data-Tab-de)** → Ereignisprotokoll → **📋 Kopieren**,
+4. **Das Ereignisprotokoll.** Gehe zu **[Erweiterte Daten](Advanced-Data-Tab-de)** → Ereignisprotokoll → **⬇️ Herunterladen (.txt)**,
    für den Zeitraum, in dem es schiefging. Das ist mit Abstand das Nützlichste, was du anhängen kannst.
 5. Bei RTK-, Verbindungs- oder „er ist offline gegangen“-Problemen: ein **RTK-Log-Export** (CSV oder TXT) und das
    **Abbruchprotokoll** aus den Verbindungs-Heatmap ⚙️ — siehe

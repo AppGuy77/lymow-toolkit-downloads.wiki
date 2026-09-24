@@ -53,8 +53,8 @@ created in:
 - **Sydney**
 - **Hong Kong**
 
-> **Mower not showing up?** Nine times out of ten it's the wrong region. Use **Log out** in
-> the header and sign in again with a different one.
+> **Mower not showing up?** Nine times out of ten it's the wrong region. Use **Log out** →
+> **Log out of this device** in the header and sign in again with a different one.
 
 ### Email and password
 
@@ -104,7 +104,7 @@ you to confirm first and tells you what protects it there:
 - **Everything else, including every Raspberry Pi**, ties it to that machine's hardware — a copied
   SD card, a copied folder or a backup opens nothing on another machine.
 
-It is off by default. Untick it the next time you sign in, or use **Log out**, to remove the saved
+It is off by default. Untick it the next time you sign in, or use **Log out** → **Log out of this device**, to remove the saved
 password. **Google and Apple accounts cannot use it** — there is no password to save, so Google and
 Apple ask again about once a month.
 

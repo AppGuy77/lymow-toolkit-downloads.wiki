@@ -72,24 +72,37 @@ historie 🗑.
 
 ## Protokol událostí 🧰
 
-Historie s časovými značkami všeho podstatného:
+Datovaná historie všeho podstatného:
 
+- Každá **změna toho, co sekačka dělá** — spuštěno, obnoveno, pozastaveno, cesta domů, ve stanici,
+  nabíjí se, plně nabito, čeká, dálkové ovládání, aktualizace — a **kdo ji způsobil**: část
+  Toolkitu, která odeslala příkaz (které tlačítko, pravidlo nebo hlídač), nebo **bez pokynu z Toolkitu**, když
+  to udělala oficiální aplikace, jiný Toolkit na stejném účtu nebo sama sekačka. Spuštění podle vlastního
+  plánu sekačky je jako takové označeno, pokud ho sekačka nahlásí. *(v2.8.0)*
+- Řádky spuštění, obnovení a konce **uvádějí zóny** — „2 z 5 zón“, „všech 5 zón“ nebo „zóny zatím
+  nenahlášeny“ a za ním řádek, který je vyjmenuje, jakmile je sekačka nahlásí — a barevné značky usnadňují jejich hledání:
+  🟢 spuštěno, 🟡 pozastaveno, 🟣 obnoveno.
 - Každá **bezpečnostní pauza, automatické pokračování a opakovaný pokus** — s místem a hodnotami,
   které je spustily.
 - Každá **chyba a varování, které sekačka hlásí, srozumitelně vysvětlené** — „Nadproud nožů“,
   „Sekačka uvízla“, „Slabý signál RTK“ a tak dále.
 - **Události spojení** — výpadky spojení, obnovení a spory o účet („tento účet používá jiná
   aplikace“).
+- **Změny základny RTK** s posledními 4 znaky každého sériového čísla a s tím, kdo základnu přepnul.
+
+Každý řádek nese kromě času i **datum**.
 
 **Ukládá se na disk**, takže přežije restart, aktualizaci i prosté zavření prohlížeče — protokol,
 který si ráno přečtete, v sobě má i včerejší noc.
 
-Proud chyb a varování můžete zapnout nebo vypnout; **bezpečnostní akce se zaznamenávají vždy**.
+**Zaznamenávat události** zapíná nebo vypíná kódy chyb a varování sekačky; **všechno ostatní se zaznamenává
+vždy** — spuštění, zastavení, dokování, vlastní příkazy Toolkitu a bezpečnostní akce. Verze v2.8.0 ho všem
+jednou zapnula.
 Přechodné kódy, které se objevují při spouštění (jako „Časový limit spuštění polohové služby“), se
 zaznamenávají úsporně, aby seznam nezahltily.
 
-**📋 Kopírovat** vezme celý protokol jedním klepnutím — je to ta jediná nejužitečnější věc, kterou
-lze přiložit k [hlášení chyby](Reporting-Bugs-and-Security-cs).
+**📋 Kopírovat** vezme to, co je na obrazovce; **⬇️ Stáhnout (.txt)** uloží celý zaznamenaný protokol jako textový soubor —
+je to ta jediná nejužitečnější věc, kterou lze přiložit k [hlášení chyby](Reporting-Bugs-and-Security-cs).
 
 ## Záznamy RTK 🧰
 
@@ -134,7 +147,7 @@ Jsou to pozorovací nástroje pouze pro čtení. Lze je bezpečně spustit a na 
 ## Co přiložit k hlášení chyby
 
 1. Vaše **verze** (zobrazená v záhlaví).
-2. Kopie **Protokolu událostí** pokrývající dobu, kdy se to pokazilo.
+2. **Protokol událostí** — **⬇️ Stáhnout (.txt)** — pokrývající dobu, kdy se to pokazilo.
 3. Co jste čekali oproti tomu, co se stalo, a čas, kdy se to stalo.
 4. Pokud jde o RTK/spojení: **export záznamu RTK**.
 

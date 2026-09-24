@@ -90,7 +90,7 @@ macOS/Windows Docker Desktop lieto `docker-compose.desktop.yml`. Skatiet
 ## 🔑 Pierakstīšanās problēmas
 
 **Mans pļāvējs neparādās sarakstā.**
-Deviņos gadījumos no desmit vainīgs ir **nepareizs reģions**. Lietojiet **Izrakstīties** galvenē, pēc tam pierakstieties
+Deviņos gadījumos no desmit vainīgs ir **nepareizs reģions**. Lietojiet **Izrakstīties** → **Izrakstīties šajā ierīcē** galvenē, pēc tam pierakstieties
 vēlreiz, izvēloties **ASV**, **Eiropa**, **Sidneja** vai **Honkonga** — atkarībā no tā, kurā tika izveidots jūsu Lymow
 konts.
 
@@ -335,7 +335,16 @@ brīva robeža, kas iestatīta tieši šai vietai, nekad nevarēja stāties spē
 **Tas nekad neapstājas.** Pārliecinieties, ka aizsarga galvenais slēdzis ⚙️ logā ir ieslēgts un ka Toolkit
 patiešām darbojas — aizsargi strādā tikai, kamēr tas darbojas.
 
-**Nejaušas pauzes, abi RTK sargi izslēgti, nekas no oficiālās lietotnes, Turpināt vienmēr darbojas.** Tas bija pretestības noteikums. Pļāvējs ziņo „iestrēdzis – atbrīvojas“ ikreiz, kad tas atkāpjas un pagriežas, lai tiktu kam garām, un katra versija pirms v2.2.3 to pauzēja tajā pašā brīdī, kad šis stāvoklis parādījās — pārtraucot manevru, ko pļāvējs būtu pabeidzis pats —, un ar izslēgtu automātisko turpināšanu tas pēc tam stāvēja pauzēts bez kļūdas koda (tātad bez lietotnes paziņojuma). Vietas ar sliktu RTK to pasliktina: tur pļāvējs vairāk novirzās un slīd. Kopš v2.2.3 noteikums vispirms dod pļāvējam **30 sekundes**, lai tas atbrīvotos pats, kā to dara oficiālā lietotne. Atjauniniet un tad atveriet notikumu žurnālu: katra rinda **Pļaušana pauzēta** tagad pasaka, **kas pauzēja** — Toolkit (un kurš noteikums, sargs vai poga) vai „Toolkit nav devis komandu“, kas nozīmē, ka pļāvējs pauzēja pats vai to izdarīja cita lietotne. Šī rinda ir pirmā, kas jālasa pie jebkuras negaidītas pauzes.
+**Nejaušas pauzes, abi RTK sargi izslēgti, nekas no oficiālās lietotnes, Turpināt vienmēr darbojas.** Tas bija
+pretestības noteikums. Pļāvējs ziņo „iestrēdzis – atbrīvojas“ ikreiz, kad tas atkāpjas un pagriežas, lai tiktu
+kam garām, un katra versija pirms v2.2.3 to pauzēja tajā pašā brīdī, kad šis stāvoklis parādījās — pārtraucot
+manevru, ko pļāvējs būtu pabeidzis pats —, un ar izslēgtu automātisko turpināšanu tas pēc tam stāvēja pauzēts
+bez kļūdas koda (tātad bez lietotnes paziņojuma). Vietas ar sliktu RTK to pasliktina: tur pļāvējs vairāk novirzās un
+slīd. Kopš v2.2.3 noteikums vispirms dod pļāvējam **30 sekundes**, lai tas atbrīvotos pats, kā to dara oficiālā
+lietotne. Atjauniniet un tad atveriet notikumu žurnālu: katra rinda **Pļaušana pauzēta** (🟡) pasaka, **kas pauzēja**
+— Toolkit (un kurš noteikums, sargs vai poga) vai „ne pēc Toolkit komandas“, kas nozīmē, ka
+pļāvējs pauzēja pats vai to izdarīja cita lietotne. Kopš v2.8.0 katra sākuma (🟢) un turpināšanas (🟣) rinda pasaka to pašu. Šī rinda ir pirmā, kas jālasa pie jebkuras
+negaidītas pauzes.
 
 ## 🎮 Tālvadība pārtrauca manu pļaušanu
 
@@ -403,7 +412,7 @@ tas atkārtojas, [ziņojiet](Reporting-Bugs-and-Security-lv).
 
 ## Joprojām iestrēdzis?
 
-1. Paņemiet savu **versiju** (galvenē) un **📋 Kopēt** no **Notikumu žurnāla** sadaļā
+1. Paņemiet savu **versiju** (galvenē) un **Notikumu žurnālu** — **⬇️ Lejupielādēt (.txt)** — no sadaļas
    **[Papildu dati](Advanced-Data-Tab-lv)**.
 2. Jautājiet [Facebook grupā](https://www.facebook.com/share/g/1Jc7YfPStf/) vai atveriet
    [problēmas pieteikumu](https://github.com/AppGuy77/lymow-toolkit-downloads/issues/new/choose).

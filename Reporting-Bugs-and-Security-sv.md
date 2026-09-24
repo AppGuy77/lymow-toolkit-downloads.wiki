@@ -12,7 +12,7 @@ det finns ett formulär som guidar dig igenom det.
 1. **Din version** — visas i instrumentpanelens sidhuvud.
 2. **Din plattform** — Windows `.msi`, macOS, Linux, Docker eller Home Assistant-tillägget.
 3. **Vad du förväntade dig** kontra **vad som hände**, och ungefär när.
-4. **Händelseloggen.** Gå till **[Avancerade data](Advanced-Data-Tab-sv)** → Händelselogg → **📋 Kopiera**,
+4. **Händelseloggen.** Gå till **[Avancerade data](Advanced-Data-Tab-sv)** → Händelselogg → **⬇️ Ladda ner (.txt)**,
    över tiden då det gick fel. Det här är utan konkurrens det mest användbara du kan bifoga.
 5. För problem med RTK, länk eller ”den gick offline”: en **RTK-loggexport** (CSV eller TXT) och
    **avbrottsloggen** från Länkvärme ⚙️ — se

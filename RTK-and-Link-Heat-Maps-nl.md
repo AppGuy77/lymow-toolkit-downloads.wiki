@@ -17,6 +17,18 @@ Als je **meer dan één RTK-basisstation** gebruikt — een tweede voor een ver 
 - Het toont je **basisstations**. Het basisstation dat de maaier meldt staat er al — geef het een **naam** die je herkent (de serienummervelden zijn breed genoeg om te lezen). Voeg de andere toe met serienummer en naam.
 - Je kunt er **elke opgeslagen kaart aan een basisstation toewijzen**. Elke kaart waarvan je **in de Toolkit een back-up maakt** krijgt een stempel van het basisstation waarop hij is gemaakt, dus dat wordt vanzelf ingevuld; oudere kaarten stel je één keer met de hand in.
 - Bij een **herstel**, en bij **elke wissel tijdens een run met meerdere kaarten**, zorgt de Toolkit dat **het basisstation van de kaart gekoppeld is voordat de maaier gaat maaien**, zodat zijn positie en beide heatmaps kloppen.
+- Het basisstation wordt alleen gewisseld **met de maaier op zijn laadstation** *(v2.8.0)*: een herstel buiten het laadstation wordt
+  met een melding geweigerd, en een run met meerdere kaarten stuurt de maaier eerst naar huis — het basisstation wisselen op het gazon
+  zou hem buiten zijn kaart kunnen zetten.
+- **Luchtfoto per basisstation** *(v2.8.0)*. Elk basisstation legt je kaarten net iets anders op de satellietfoto,
+  dus elk basisstation krijgt een **eigen uitlijning voor elke luchtfotobron**. Elke rij van een basisstation
+  zegt of het is uitgelijnd voor de luchtfotobron op het scherm, en **Luchtfoto uitlijnen** maakt een back-up van de huidige kaart van de maaier,
+  laadt een van de kaarten van dat basisstation (maaier op zijn laadstation) en opent de kaart ontgrendeld met een banner: sleep de
+  foto op zijn plaats en druk op **🔒 Luchtfoto vastzetten**. Daarna biedt het het volgende basisstation aan, of het terugzetten van je gewone
+  kaart. Van basisstation wisselen wisselt vanzelf ook de uitlijning — ook in vlootmodus, waar de luchtfoto het basisstation van de
+  geselecteerde maaier volgt en de omtrekken van alle andere maaiers worden verschoven zodat ze kloppen. Een basisstation dat je niet hebt uitgelijnd,
+  gebruikt de uitlijning van de locatie; de uitlijning die je vóór v2.8.0 had, blijft bewaard voor het basisstation waarop de maaier stond.
+- Deze pagina toont het **volledige serienummer** van elk basisstation; het gebeurtenislogboek toont alleen de laatste 4 tekens.
 - Een kaart **zonder toegewezen basisstation** houdt het basisstation waarop de maaier nu staat — er verandert niets voor een tuin met één basisstation, waar je deze pagina helemaal nooit nodig hebt.
 
 Dit gaat alleen over naar *welk* basisstation de maaier luistert. Waar dat basisstation *bereikbaar* is, laat de **Verbindingskaart** hieronder zien.

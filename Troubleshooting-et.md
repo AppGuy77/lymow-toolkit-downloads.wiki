@@ -90,8 +90,8 @@ macOS/Windows Docker Desktop kasutab faili `docker-compose.desktop.yml`. Vaata
 ## 🔑 Sisselogimise probleemid
 
 **Minu niidukit ei ole loendis.**
-Üheksal juhul kümnest on tegu **vale piirkonnaga**. Vajuta päises **Logi välja** ja logi seejärel uuesti
-sisse, valides **US**, **Euroopa**, **Sydney** või **Hong Kong** — olenevalt sellest, kus sinu Lymow konto
+Üheksal juhul kümnest on tegu **vale piirkonnaga**. Vajuta päises **Logi välja** → **Logi sellest seadmest välja** ja logi seejärel
+uuesti sisse, valides **US**, **Euroopa**, **Sydney** või **Hong Kong** — olenevalt sellest, kus sinu Lymow konto
 loodi.
 
 **Logi sisse Google'iga või Apple'iga ei jõua lõpuni.**
@@ -334,7 +334,16 @@ ala pole rangema seadega — kõige rangem võidab alati.
 **Ta ei jää kunagi pausile.** Veendu, et kaitse pealüliti on ⚙️ aknas sees ja et Toolkit
 tõesti töötab — kaitsed töötavad ainult siis, kui see töötab.
 
-**Juhuslikud pausid, mõlemad RTK valvurid väljas, ametlikust rakendusest ei midagi, Jätka töötab alati.** See oli takistuse reegel. Niiduk teatab „kinni – vabastab end“ iga kord, kui ta tagurdab ja pöörab, et millestki mööda pääseda, ja iga versioon enne v2.2.3 pani ta pausile hetkel, mil see olek ilmus — katkestades manöövri, mille niiduk oleks ise lõpetanud — ja kui automaatne jätkamine oli välja lülitatud, seisis ta seejärel pausil ilma veakoodita (seega ilma rakenduse teavituseta). Halva RTK-ga kohad teevad asja hullemaks: seal kaldub niiduk rohkem kõrvale ja libiseb rohkem. Alates v2.2.3 annab reegel niidukile kõigepealt **30 sekundit** end ise vabastada, nagu teeb ametlik rakendus. Uuendage ja avage seejärel sündmuste logi: iga rida **Niitmine pausil** ütleb nüüd, **kes pausile pani** — Toolkit (ja milline reegel, valvur või nupp) või „Toolkit ei käskinud“, mis tähendab, et niiduk pani end ise pausile või tegi seda teine rakendus. See rida on esimene, mida iga ootamatu pausi puhul lugeda.
+**Juhuslikud pausid, mõlemad RTK valvurid väljas, ametlikust rakendusest ei midagi, Jätka töötab alati.** See oli
+takistuse reegel. Niiduk teatab „kinni – vabastab end“ iga kord, kui ta tagurdab ja pöörab, et millestki
+mööda pääseda, ja iga versioon enne v2.2.3 pani ta pausile hetkel, mil see olek ilmus — katkestades
+manöövri, mille niiduk oleks ise lõpetanud — ja kui automaatne jätkamine oli välja lülitatud, seisis ta seejärel pausil
+ilma veakoodita (seega ilma rakenduse teavituseta). Halva RTK-ga kohad teevad asja hullemaks: seal kaldub niiduk
+rohkem kõrvale ja libiseb rohkem. Alates v2.2.3 annab reegel niidukile kõigepealt **30 sekundit** end ise vabastada, nagu teeb
+ametlik rakendus. Uuenda ja ava seejärel sündmuste logi: iga rida **Niitmine pausil** (🟡) ütleb, **kes pausile pani**
+— Toolkit (ja milline reegel, valvur või nupp) või „Toolkit ei käskinud“, mis tähendab, et
+niiduk pani end ise pausile või tegi seda teine rakendus. Alates v2.8.0 ütleb sama ka iga alustamine (🟢) ja jätkamine (🟣). See rida on esimene, mida iga ootamatu
+pausi puhul lugeda.
 
 ## 🎮 Kaugjuhtimine lõpetas mu niitmise
 
@@ -402,7 +411,7 @@ probleem püsib, [teata sellest](Reporting-Bugs-and-Security-et).
 
 ## Ikka hädas?
 
-1. Võta oma **versioon** (päisest) ja **📋 Kopeeri** **Sündmuste logi** vahekaardilt
+1. Võta oma **versioon** (päisest) ja **Sündmuste logi** — **⬇️ Laadi alla (.txt)** — vahekaardilt
    **[Täpsemad andmed](Advanced-Data-Tab-et)**.
 2. Küsi [Facebooki grupis](https://www.facebook.com/share/g/1Jc7YfPStf/) või ava
    [teema](https://github.com/AppGuy77/lymow-toolkit-downloads/issues/new/choose).

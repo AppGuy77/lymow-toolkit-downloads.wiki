@@ -40,8 +40,8 @@ Välj din **region** och logga in. Regionen måste stämma med den som ditt Lymo
 - **Sydney**
 - **Hong Kong**
 
-> **Klipparen dyker inte upp?** Nio gånger av tio är det fel region. Använd **Logga ut** i
-> sidhuvudet och logga in igen med en annan.
+> **Klipparen dyker inte upp?** Nio gånger av tio är det fel region. Använd **Logga ut** →
+> **Logga ut från den här enheten** i sidhuvudet och logga in igen med en annan.
 
 ### E-post och lösenord
 
@@ -72,7 +72,9 @@ För att slippa det helt bockar du i **Förbli inloggad** innan du loggar in. To
 - **Windows och macOS** överlämnar det till operativsystemets eget skydd.
 - **Allt annat, inklusive varje Raspberry Pi**, knyter det till den maskinens hårdvara — ett kopierat SD-kort, en kopierad mapp eller en säkerhetskopia öppnar ingenting på en annan maskin.
 
-Det är av som standard. Avmarkera det nästa gång du loggar in, eller använd **Logga ut**, för att ta bort det sparade lösenordet. **Google- och Apple-konton kan inte använda det** — det finns inget lösenord att spara, så Google och Apple frågar igen ungefär en gång i månaden.
+Det är av som standard. Avmarkera det nästa gång du loggar in, eller använd **Logga ut** → **Logga ut från den här enheten**, för att ta bort det sparade
+lösenordet. **Google- och Apple-konton kan inte använda det** — det finns inget lösenord att spara, så Google och
+Apple frågar igen ungefär en gång i månaden.
 
 Det som någon med full åtkomst till den datorn kan läsa, kan de läsa medan det körs; det gäller alla appar som loggar in sig själva, inklusive den officiella Lymow-appen. Det som det här förhindrar är att en kopia av dina filer är användbar någon annanstans.
 

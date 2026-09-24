@@ -129,8 +129,9 @@ arvaa. Keskeytynyt leikkuu ei laske.
 
 **Miksi satelliittikuva on siirtynyt alueisiini nähden?**
 Satelliittikuvat ovat yleensä noin metrin verran väärässä paikassa. Käytä **🔓 Lukitse / kohdista kuva** ja vedä
-*kuva* paikoilleen — **alueesi eivät koskaan liiku**. Kohdistus on yksi asetus sijaintia kohden, ja sitä käyttävät
-kaikki sen leikkurit, jokainen selain ja kameran pienoiskartat.
+*kuva* paikoilleen — **alueesi eivät koskaan liiku**. Kohdistus on yksi asetus sijaintia ja satelliittikuvapalvelua
+kohden, ja sitä käyttävät kaikki sen leikkurit, jokainen selain ja kameran pienoiskartat. Jos RTK-tukiasemia on kaksi tai
+enemmän, jokainen tukiasema saa omansa: **Asetukset → Multiple RTK → Kohdista satelliittikuva** *(v2.8.0)*.
 
 **Voinko leikata kahden eri kartan alueita yhdellä ajolla?**
 Kyllä — **Käytä useita karttoja**. Molemmilla kartoilla on oltava sama latausasema ja RTK-tukiasema. Virallinen sovellus
@@ -145,7 +146,7 @@ Leikkuujärjestys tarjoaa vaihtoehdot **Keskiosa ensin**, **Reuna ensin** ja **V
 **[Leikkuuasetukset](Cutting-Settings-Explained-fi)**.
 
 **Voinko viedä tietoni?**
-Kyllä — RTK-lokit viedään CSV/TXT-muotoon, Tapahtumalokissa on **📋 Kopioi**, ja kartan varmuuskopiot voi
+Kyllä — RTK-lokit viedään CSV/TXT-muotoon, Tapahtumalokissa on **📋 Kopioi** ja **⬇️ Lataa (.txt)**, ja kartan varmuuskopiot voi
 ladata `.zip`-tiedostona työpöytäselaimella.
 
 ---

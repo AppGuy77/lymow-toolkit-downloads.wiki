@@ -122,9 +122,10 @@ A Frissesség csak azokat a zónákat írja jóvá, amelyekről egy **befejezett
 lenyírta. Sosem találgat. Egy megszakított nyírás nem számít.
 
 **Miért van a műholdkép eltolódva a zónáimhoz képest?**
-A műholdképek általában kb. egy méterrel el vannak csúszva. A **🔓 Rögzítés / műholdkép igazítása** gombbal húzza a
-*képet* a helyére — **a zónák sosem mozdulnak**. Az igazítás helyszínenként egyetlen beállítás, amelyet az ottani
-összes fűnyíró, minden böngésző és a kamera minitérképei közösen használnak.
+A műholdképek általában kb. egy méterrel el vannak csúszva. A **🔓 Műholdkép rögzítése / igazítása** gombbal húzza a
+*képet* a helyére — **a zónák sosem mozdulnak**. Az igazítás helyszínenként és műholdkép-szolgáltatónként egyetlen
+beállítás, amelyet az ottani összes fűnyíró, minden böngésző és a kamera minitérképei közösen használnak. Két vagy több
+RTK-bázis esetén minden bázis sajátot kap: **Beállítások → Multiple RTK → Műholdkép igazítása** *(v2.8.0)*.
 
 **Nyírhatok két különböző térkép zónáit egy menetben?**
 Igen – **Több térkép használata**. A két térképnek ugyanazt a töltőállomást és RTK-bázist kell használnia. A
@@ -139,7 +140,7 @@ A nyírási sorrend lehetőségei: **Először a belső rész**, **Először a s
 **[Nyírási beállítások](Cutting-Settings-Explained-hu)**.
 
 **Exportálhatom az adataimat?**
-Igen – az RTK-naplók CSV/TXT formátumba exportálhatók, az Eseménynaplónak van **📋 Másolás** gombja, a
+Igen – az RTK-naplók CSV/TXT formátumba exportálhatók, az Eseménynaplónak van **📋 Másolás** és **⬇️ Letöltés (.txt)** gombja, a
 térképmentések pedig asztali böngészőből `.zip` formában letölthetők.
 
 ---

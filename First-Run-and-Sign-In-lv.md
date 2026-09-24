@@ -53,8 +53,8 @@ konts:
 - **Sidneja**
 - **Honkonga**
 
-> **Pļāvējs neparādās?** Deviņos gadījumos no desmit vainīgs ir nepareizs reģions. Lietojiet **Izrakstīties**
-> galvenē un pierakstieties vēlreiz ar citu reģionu.
+> **Pļāvējs neparādās?** Deviņos gadījumos no desmit vainīgs ir nepareizs reģions. Lietojiet **Izrakstīties** →
+> **Izrakstīties šajā ierīcē** galvenē un pierakstieties vēlreiz ar citu reģionu.
 
 ### E-pasts un parole
 
@@ -104,7 +104,7 @@ apstiprinājumu un pasaka, kas to tur aizsargā:
 - **Viss pārējais, ieskaitot katru Raspberry Pi**, piesaista to šīs ierīces aparatūrai — nokopēta
   SD karte, nokopēta mape vai rezerves kopija citā ierīcē neko neatver.
 
-Pēc noklusējuma tas ir izslēgts. Noņemiet atzīmi nākamajā pierakstīšanās reizē vai lietojiet **Izrakstīties**, lai dzēstu saglabāto
+Pēc noklusējuma tas ir izslēgts. Noņemiet atzīmi nākamajā pierakstīšanās reizē vai lietojiet **Izrakstīties** → **Izrakstīties šajā ierīcē**, lai dzēstu saglabāto
 paroli. **Google un Apple konti to nevar lietot** — nav paroles, ko saglabāt, tāpēc Google un
 Apple jautā atkal aptuveni reizi mēnesī.
 

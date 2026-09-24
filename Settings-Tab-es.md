@@ -73,7 +73,11 @@ restaurarlas en el mismo robot o en otro que tengas.
 
 ## 🛰 Multiple RTK 🧰 *(v2.7.1)*
 
-Para un jardín con **más de una estación base RTK**. Da nombre a cada base y asigna cada mapa guardado a la base con la que se levantó, de modo que al restaurar un mapa se vincula la base correcta antes de que el robot corte, y su posición y sus mapas de calor coinciden. Un jardín con una sola base nunca necesita esto.
+Para un jardín con **más de una estación base RTK**. Da nombre a cada base y asigna cada mapa guardado a la
+base con la que se levantó, de modo que al restaurar un mapa se vincula la base correcta antes de que el robot corte, y su
+posición y sus mapas de calor coinciden — siempre y solo con el robot en su estación *(v2.8.0)*. Cada base tiene además
+su propia alineación de imágenes de satélite: pulsa **Alinear imágenes** en cada base una vez por proveedor de imágenes
+*(v2.8.0)*. Un jardín con una sola base nunca necesita esto.
 
 👉 **[Mapas de calor de RTK y del enlace](RTK-and-Link-Heat-Maps-es)**
 
@@ -90,8 +94,10 @@ Una línea en vivo sobre los controles muestra la señal WiFi y 4G actual del co
 
 ## 🌍 Cuenta ✅
 
-Inicia sesión desde **cualquier región** — EE. UU., Europa, Sídney, Hong Kong— y hay un botón **Cerrar sesión**
-en la cabecera para cambiar de región o de cuenta. Si tu robot no aparece en la lista, la
+Inicia sesión desde **cualquier región** — EE. UU., Europa, Sídney, Hong Kong — y hay un botón **Cerrar sesión**
+en la cabecera: **Cerrar sesión en este dispositivo** para cambiar de región o de cuenta, o **Cerrar sesión en todos los dispositivos**
+*(v2.8.0)* para terminar a la vez todas las sesiones de tu cuenta de Lymow — la aplicación oficial en cada móvil, cada
+Toolkit y cada complemento de Home Assistant. Después, todos vuelven a iniciar sesión con tu contraseña. Si tu robot no aparece en la lista, la
 región es casi siempre el motivo. Consulta **[Primer arranque e inicio de sesión](First-Run-and-Sign-In-es)**.
 
 ## 💡 Luces 🧰

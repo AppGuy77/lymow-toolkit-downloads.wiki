@@ -137,7 +137,7 @@ Conduzir manualmente já não significa sair da imagem. Na vista em ecrã inteir
   desligadas, tocar numa **liga-as**, por isso pede confirmação primeiro e continua a exigir a câmara em direto.
 - **Velocidade de condução** e **altura de corte** ao longo da parte inferior. A velocidade de condução aplica-se de imediato (nada é
   enviado ao robô até realmente o dirigir); a altura de corte é enviada quando larga o controlo deslizante.
-- **Botões de tarefa** — **Retomar / Pausa**, **Estação** e **Cancelar tarefa** — para que possa parar, enviar para a estação ou retomar o robô sem sair do vídeo. Se o robô parou devido a um erro, um aviso diz-lhe porquê e o botão Estação passa a **⚠ Limpar erro**. Estes mesmos botões estão também na câmara emergente da página Vista geral, que já não é apenas para visualização.
+- **Botões de tarefa** — **Retomar / Pausa**, **Estação** e **Cancelar tarefa** — para que possa parar, enviar para a estação ou retomar o robô sem sair do vídeo. Se o robô parou devido a um erro, um aviso diz-lhe porquê e o botão Estação passa a **⚠ Limpar falha**. Estes mesmos botões estão também na câmara emergente da página Vista geral, que já não é apenas para visualização.
 
 **O controlo remoto limpa um erro por si.** Um robô parado por um erro não se move quando mexe no joystick até o erro ser limpo. A partir da **v1.53.0**, abrir a câmara para conduzir o robô manualmente limpa automaticamente um erro que o tinha parado, por isso ele move-se assim que o dirige — recebe uma mensagem a avisar que aconteceu.
 

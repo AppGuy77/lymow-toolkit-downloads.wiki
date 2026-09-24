@@ -72,7 +72,9 @@ Quasi sicuramente stai usando il file compose sbagliato. Linux/NAS/Pi usano `doc
 ## 🔑 Problemi di accesso
 
 **Il mio robot non compare nell'elenco.**
-Nove volte su dieci è la **regione sbagliata**. Usa **Esci** nell'intestazione, poi accedi di nuovo scegliendo **US**, **Europa**, **Sydney** o **Hong Kong** — quella in cui è stato creato il tuo account Lymow.
+Nove volte su dieci è la **regione sbagliata**. Usa **Esci** → **Esci da questo dispositivo** nell'intestazione, poi accedi
+di nuovo scegliendo **US**, **Europa**, **Sydney** o **Hong Kong** — quella in cui è stato creato il tuo
+account Lymow.
 
 **L'accesso con Google o Apple non si completa.**
 - Stai guardando da un **telefono o da un altro computer**? Il browser di accesso gira sul **computer del Toolkit**, quindi il gestore di password del telefono non può compilare i campi — digita la password una volta.
@@ -233,7 +235,16 @@ Il **Registro eventi** in **[Dati avanzati](Advanced-Data-Tab-it)** dice quale d
 
 **Non si mette mai in pausa.** Verifica che l'interruttore principale della protezione sia attivo nella finestra ⚙️, e che il Toolkit sia davvero in esecuzione — le protezioni funzionano solo mentre lo è.
 
-**Pause casuali, entrambe le guardie RTK spente, niente dall'app ufficiale, Riprendi funziona sempre.** Era la regola di resistenza. Il robot segnala «bloccato: si libera» ogni volta che indietreggia e gira per superare qualcosa, e tutte le versioni precedenti alla v2.2.3 lo mettevano in pausa nell'istante in cui compariva quello stato — interrompendo una manovra che il robot avrebbe completato da solo — e, con la ripresa automatica spenta, restava poi in pausa senza codice di guasto (quindi senza notifica dell'app). I punti con RTK scarso peggiorano le cose: lì il robot devia e slitta di più. Dalla v2.2.3 la regola concede prima al robot **30 secondi** per liberarsi da solo, come fa l'app ufficiale. Aggiorna, poi apri il registro eventi: ogni riga **Taglio in pausa** dice ora **chi l'ha messo in pausa** — il Toolkit (e quale regola, guardia o pulsante) oppure «non comandato dal Toolkit», cioè il robot si è fermato da solo o l'ha fatto un'altra app. Quella riga è la prima cosa da leggere per ogni pausa inattesa.
+**Pause casuali, entrambe le guardie RTK spente, niente dall'app ufficiale, Riprendi funziona sempre.** Era
+la regola di resistenza. Il robot segnala «bloccato: si libera» ogni volta che indietreggia e gira per superare
+qualcosa, e tutte le versioni precedenti alla v2.2.3 lo mettevano in pausa nell'istante in cui compariva quello stato — interrompendo
+una manovra che il robot avrebbe completato da solo — e, con la ripresa automatica spenta, restava poi in pausa
+senza codice di guasto (quindi senza notifica dell'app). I punti con RTK scarso peggiorano le cose: lì il robot devia e slitta
+di più. Dalla v2.2.3 la regola concede prima al robot **30 secondi** per liberarsi da solo, come fa l'app
+ufficiale. Aggiorna, poi apri il registro eventi: ogni riga **Taglio in pausa** (🟡) dice **chi l'ha messo in pausa**
+— il Toolkit (e quale regola, guardia o pulsante) oppure «non su comando del Toolkit», cioè il robot
+si è fermato da solo o l'ha fatto un'altra app. Dalla v2.8.0 ogni avvio (🟢) e ogni ripresa (🟣) dicono lo stesso. Quella riga è la prima cosa da leggere per ogni pausa
+inattesa.
 
 ## 🎮 Il controllo remoto ha terminato il mio taglio
 
@@ -280,6 +291,7 @@ Qualcosa è andato storto nell'installazione o nella compilazione del container.
 
 ## Ancora bloccato?
 
-1. Prendi la tua **versione** (intestazione) e una **📋 Copia** del **Registro eventi** da **[Dati avanzati](Advanced-Data-Tab-it)**.
+1. Prendi la tua **versione** (intestazione) e il **Registro eventi** — **⬇️ Scarica (.txt)** — da
+   **[Dati avanzati](Advanced-Data-Tab-it)**.
 2. Chiedi nel [gruppo Facebook](https://www.facebook.com/share/g/1Jc7YfPStf/), oppure apri una [issue](https://github.com/AppGuy77/lymow-toolkit-downloads/issues/new/choose).
 3. **Non incollare** le credenziali del tuo account o dati grezzi della mappa/GPS da nessuna parte in pubblico.

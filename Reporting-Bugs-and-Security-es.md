@@ -12,7 +12,7 @@ hay un formulario que te guía paso a paso.
 1. **Tu versión** — se muestra en la cabecera del panel.
 2. **Tu plataforma** — `.msi` de Windows, macOS, Linux, Docker o el complemento de Home Assistant.
 3. **Qué esperabas** frente a **qué ocurrió**, y aproximadamente cuándo.
-4. **El Registro de eventos.** Ve a **[Datos avanzados](Advanced-Data-Tab-es)** → Registro de eventos → **📋 Copiar**,
+4. **El Registro de eventos.** Ve a **[Datos avanzados](Advanced-Data-Tab-es)** → Registro de eventos → **⬇️ Descargar (.txt)**,
    abarcando el momento en que falló. Es, con diferencia, lo más útil que puedes adjuntar.
 5. Para problemas de RTK, del enlace o de «se desconectó»: una **exportación del registro RTK** (CSV o TXT) y el
    **registro de caídas** del ⚙️ del Mapa de calor del enlace — consulta

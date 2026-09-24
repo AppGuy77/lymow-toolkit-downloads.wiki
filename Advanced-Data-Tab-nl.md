@@ -73,24 +73,37 @@ geen extra cloudverkeer. Er is een schakelaar om nieuwe regels te stoppen en een
 
 ## Gebeurtenislogboek 🧰
 
-Een geschiedenis met tijdstempels van alles wat ertoe deed:
+Een geschiedenis met datum en tijd van alles wat ertoe deed:
 
+- Elke **verandering in wat de maaier doet** — gestart, hervat, gepauzeerd, op weg naar huis, op het laadstation,
+  aan het opladen, volledig opgeladen, wachtend, afstandsbediening, bijwerken — en **wie het veroorzaakte**: het deel van de
+  Toolkit dat de opdracht stuurde (welke knop, regel of bewaking), of **niet door de Toolkit aangestuurd** als
+  de officiële app, een andere Toolkit op hetzelfde account of de maaier zelf het deed. Een start door het
+  eigen schema van de maaier wordt ook zo genoemd wanneer de maaier dat meldt. *(v2.8.0)*
+- Start-, hervattings- en eindregels **noemen de zones** — „2 van 5 zones”, „alle 5 zones” of „zones nog niet
+  gemeld”, gevolgd door een regel die ze noemt zodra de maaier dat doet — en gekleurde markeringen maken ze makkelijk te vinden:
+  🟢 gestart, 🟡 gepauzeerd, 🟣 hervat.
 - Elke **veiligheidspauze, automatische hervatting en nieuwe poging** — met de locatie en de meetwaarden die
   hem veroorzaakten.
 - Elke **fout en waarschuwing die de maaier meldt, vertaald naar gewone taal** — „Mes: te hoge stroom”,
   „Maaier zit vast”, „Zwak RTK-signaal”, enzovoort.
 - **Verbindingsgebeurtenissen** — wegvallende verbindingen, herverbindingen en accountconflicten („een andere app
   gebruikt dit account”).
+- **Wijzigingen van het RTK-basisstation**, met de laatste 4 tekens van elk serienummer en wie het wisselde.
+
+Elke regel toont zowel de **datum** als de tijd.
 
 **Het wordt op schijf bewaard**, dus het overleeft een herstart, een update of gewoon het sluiten van de browser — het
 logboek dat je 's ochtends leest, bevat de afgelopen nacht nog.
 
-Je kunt de stroom van fouten/waarschuwingen aan- of uitzetten; **veiligheidsacties worden altijd gelogd**.
+**Gebeurtenissen vastleggen** zet de fout- en waarschuwingscodes van de maaier aan of uit; **al het andere wordt altijd
+gelogd** — starten, stoppen, terugkeren naar het laadstation, de eigen opdrachten van de Toolkit en veiligheidsacties. v2.8.0 heeft het
+eenmalig voor iedereen aangezet.
 Tijdelijke codes die tijdens het opstarten heen en weer springen (zoals „Positieservice: starttime-out”) worden
 spaarzaam gelogd, zodat ze de lijst niet overspoelen.
 
-**📋 Kopiëren** pakt het hele logboek in één tik — dat is veruit het nuttigste om bij te voegen bij
-een [bugmelding](Reporting-Bugs-and-Security-nl).
+**📋 Kopiëren** pakt wat er op het scherm staat; **⬇️ Downloaden (.txt)** slaat het hele vastgelegde logboek op als tekstbestand —
+dat is veruit het nuttigste om bij te voegen bij een [bugmelding](Reporting-Bugs-and-Security-nl).
 
 ## RTK-logboeken 🧰
 
@@ -136,7 +149,7 @@ de maaier.
 ## Wat je bij een bugmelding meestuurt
 
 1. Je **versie** (staat in de kopregel).
-2. De kopie van het **Gebeurtenislogboek**, over de tijd waarin het misging.
+2. Het **Gebeurtenislogboek** — **⬇️ Downloaden (.txt)** — over de tijd waarin het misging.
 3. Wat je verwachtte tegenover wat er gebeurde, en het tijdstip waarop het gebeurde.
 4. Als het met RTK/de verbinding te maken heeft: een **export van het RTK-logboek**.
 

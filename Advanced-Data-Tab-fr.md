@@ -74,24 +74,37 @@ consommation cloud. Un interrupteur permet d'arrêter les nouvelles lignes et un
 
 ## Journal des événements 🧰
 
-Un historique horodaté de tout ce qui a compté :
+Un historique daté de tout ce qui a compté :
 
+- Chaque **changement de ce que fait la tondeuse** — démarrage, reprise, pause, retour à la station, à la station,
+  en charge, charge complète, en attente, télécommande, mise à jour — et **qui l'a provoqué** : la partie du
+  Toolkit qui a envoyé la commande (quel bouton, quelle règle ou quelle protection), ou **non commandé par le Toolkit** lorsque
+  l'application officielle, un autre Toolkit sur le même compte ou la tondeuse elle-même en est à l'origine. Un démarrage lancé par le
+  propre planning de la tondeuse est désigné comme tel lorsque la tondeuse le signale. *(v2.8.0)*
+- Les lignes de démarrage, de reprise et de fin **nomment les zones** — « 2 zones sur 5 », « les 5 zones » ou « zones pas encore
+  signalées » suivi d'une ligne qui les nomme dès que la tondeuse le fait — et des marqueurs de couleur les rendent faciles à repérer :
+  🟢 démarrée, 🟡 mise en pause, 🟣 reprise.
 - Chaque **pause de sécurité, reprise automatique et nouvelle tentative** — avec l'emplacement et les relevés qui
   l'ont déclenchée.
 - Chaque **erreur et avertissement signalés par la tondeuse, traduits en langage clair** — « Surintensité des
   lames », « Tondeuse bloquée », « Signal RTK faible », etc.
 - **Événements de connexion** — coupures de liaison, reconnexions et conflits de compte (« une autre application
   utilise ce compte »).
+- **Changements de base RTK**, avec les 4 derniers caractères de chaque numéro de série et qui a effectué le changement.
+
+Chaque ligne porte sa **date** en plus de son heure.
 
 **Il est conservé sur le disque**, il survit donc à un redémarrage, à une mise à jour ou simplement à la fermeture du navigateur — le
 journal que vous lisez le matin contient encore la nuit dernière.
 
-Vous pouvez activer ou désactiver le flux des erreurs/avertissements ; **les actions de sécurité sont toujours journalisées**.
+**Enregistrer les événements** active ou désactive les codes d'erreur et d'avertissement de la tondeuse ; **tout le reste est toujours
+journalisé** — démarrages, arrêts, retours à la station, les propres commandes du Toolkit et les actions de sécurité. La v2.8.0 l'a activé
+une fois pour tout le monde.
 Les codes transitoires qui clignotent au démarrage (comme « Délai d'init. du positionnement dépassé ») sont journalisés
 avec parcimonie pour ne pas inonder la liste.
 
-**📋 Copier** récupère tout le journal en un appui — c'est de loin la chose la plus utile à joindre à
-un [rapport de bug](Reporting-Bugs-and-Security-fr).
+**📋 Copier** récupère ce qui est à l'écran ; **⬇️ Télécharger (.txt)** sauvegarde l'intégralité du journal consigné dans un fichier texte —
+c'est de loin la chose la plus utile à joindre à un [rapport de bug](Reporting-Bugs-and-Security-fr).
 
 ## Journaux RTK 🧰
 
@@ -137,7 +150,7 @@ la tondeuse.
 ## Que joindre à un rapport de bug
 
 1. Votre **version** (affichée dans l'en-tête).
-2. La copie du **Journal des événements**, couvrant le moment où cela a mal tourné.
+2. Le **Journal des événements** — **⬇️ Télécharger (.txt)** — couvrant le moment où cela a mal tourné.
 3. Ce que vous attendiez et ce qui s'est passé, et l'heure à laquelle c'est arrivé.
 4. Si c'est lié au RTK ou à la liaison : un **export du journal RTK**.
 

@@ -12,7 +12,7 @@ je tam formulár, ktorý vás celým procesom prevedie.
 1. **Vaša verzia** — zobrazuje sa v hlavičke panela.
 2. **Vaša platforma** — Windows `.msi`, macOS, Linux, Docker alebo doplnok pre Home Assistant.
 3. **Čo ste očakávali** oproti **tomu, čo sa stalo**, a približne kedy.
-4. **Denník udalostí.** Prejdite do **[Rozšírených údajov](Advanced-Data-Tab-sk)** → Denník udalostí → **📋 Kopírovať**,
+4. **Denník udalostí.** Prejdite do **[Rozšírených údajov](Advanced-Data-Tab-sk)** → Denník udalostí → **⬇️ Stiahnuť (.txt)**,
    pokrývajúc čas, keď to zlyhalo. Toto je zďaleka najužitočnejšia vec, ktorú môžete priložiť.
 5. Pri problémoch s RTK, spojením alebo „prešlo to do offline": **export denníka RTK** (CSV alebo TXT) a
    **denník výpadkov** z ⚙️ Teplotnej mapy spojenia — pozri

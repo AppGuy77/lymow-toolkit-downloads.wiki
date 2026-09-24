@@ -12,7 +12,7 @@ Pargirežiim kasutab **kahte või enamat niidukit ühena**. See on v2 olemasolu 
 
 **Seaded → Asukohad.** Loo nimega kohad ("Kodu", "Suvila") ja määra iga niiduk ühte neist. Päise niidukivalijast saab pargirežiimis **asukohavalija**: kaart, kaamerad, pargivalijad ja iga niidukivalija näitavad ainult selle asukoha niidukeid. "Kõik asukohad" näitab iga niidukit. Määramata niiduk kuvatakse ainult "Kõik asukohad" all.
 
-**Seaded → Ajavöönd → Asukohtade ajavööndid:** igal asukohal võib olla oma vöönd. Ajastatud niitmised, öövalgus ja selle koha niidukite ametliku rakenduse ajakavad käivad selle järgi. Jäta asukoht "Tööriistakomplekti ajavöönd" peale, et kasutada ülalolevat vööndit; ilma asukohtadeta katab see üks vöönd iga niiduki.
+**Seaded → Ajavöönd → Asukohtade ajavööndid:** igal asukohal võib olla oma vöönd. Ajastatud niitmised, öövalgus ja selle koha niidukite ametliku rakenduse ajakavad käivad selle järgi. Jäta asukoht "Toolkiti ajavöönd" peale, et kasutada ülalolevat vööndit; ilma asukohtadeta katab see üks vöönd iga niiduki.
 
 ## Pargikaart
 

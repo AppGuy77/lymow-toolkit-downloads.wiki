@@ -40,8 +40,8 @@ Scegli la tua **regione** e accedi. La regione deve corrispondere a quella in cu
 - **Sydney**
 - **Hong Kong**
 
-> **Il robot non compare?** Nove volte su dieci è la regione sbagliata. Usa **Esci** nell'intestazione
-> e accedi di nuovo scegliendone un'altra.
+> **Il robot non compare?** Nove volte su dieci è la regione sbagliata. Usa **Esci** →
+> **Esci da questo dispositivo** nell'intestazione e accedi di nuovo scegliendone un'altra.
 
 ### Email e password
 
@@ -72,7 +72,9 @@ Per evitarlo del tutto, spunta **Resta connesso** prima di accedere. Da quel mom
 - **Windows e macOS** la affidano alla protezione del sistema operativo stesso.
 - **Tutto il resto, compreso ogni Raspberry Pi**, la lega all'hardware di quella macchina — una scheda SD copiata, una cartella copiata o un backup non aprono nulla su un'altra macchina.
 
-È disattivato per impostazione predefinita. Togli la spunta al prossimo accesso, oppure usa **Esci**, per rimuovere la password salvata. **Gli account Google e Apple non possono usarlo** — non c'è una password da salvare, quindi Google e Apple la richiedono circa una volta al mese.
+È disattivato per impostazione predefinita. Togli la spunta al prossimo accesso, oppure usa **Esci** → **Esci da questo dispositivo**, per rimuovere la password
+salvata. **Gli account Google e Apple non possono usarlo** — non c'è una password da salvare, quindi Google e
+Apple la richiedono circa una volta al mese.
 
 Chiunque abbia accesso completo a quel computer può leggere, mentre è in esecuzione, tutto ciò che è leggibile; vale per qualsiasi app che accede da sola, compresa l'app ufficiale Lymow. Ciò che questo impedisce è che una copia dei tuoi file sia utile da qualche altra parte.
 

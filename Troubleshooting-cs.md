@@ -90,7 +90,7 @@ Docker Desktop na macOS/Windows používá `docker-compose.desktop.yml`. Viz
 ## 🔑 Problémy s přihlášením
 
 **Moje sekačka se nezobrazuje v seznamu.**
-V devíti případech z deseti jde o **špatnou oblast**. Použijte **Odhlásit se** v záhlaví a poté se přihlaste
+V devíti případech z deseti jde o **špatnou oblast**. Použijte **Odhlásit se** → **Odhlásit se z tohoto zařízení** v záhlaví a poté se přihlaste
 znovu s volbou **USA**, **Evropa**, **Sydney** nebo **Hongkong** — podle toho, kde byl váš účet Lymow
 vytvořen.
 
@@ -333,7 +333,16 @@ volný limit nastavený pro to přesné místo nemohl nikdy platit. Aktualizujte
 **Nikdy se nepozastaví.** Ověřte, že hlavní přepínač pojistky je v okně ⚙️ zapnutý a že Toolkit
 skutečně běží — pojistky fungují jen tehdy, když běží.
 
-**Náhodné pauzy, oba RTK hlídače vypnuté, nic z oficiální aplikace, Pokračovat vždy funguje.** To bylo pravidlo odporu. Sekačka hlásí „zaseknutá – uvolňuje se“ pokaždé, když couvne a otočí se, aby něco objela, a každá verze před v2.2.3 ji pozastavila v okamžiku, kdy se tento stav objevil — a přerušila tak manévr, který by sekačka sama dokončila — a při vypnutém automatickém pokračování pak stála pozastavená bez kódu poruchy (tedy bez upozornění v aplikaci). Místa se špatným RTK to zhoršují: sekačka tam více uhýbá a prokluzuje. Od v2.2.3 dává pravidlo sekačce nejprve **30 sekund**, aby se uvolnila sama, jako to dělá oficiální aplikace. Aktualizujte a pak otevřete protokol událostí: každý řádek **Sekání pozastaveno** nyní říká, **kdo pozastavil** — Toolkit (a které pravidlo, hlídač nebo tlačítko), nebo „nepříkázáno Toolkitem“, což znamená, že se sekačka pozastavila sama nebo to udělala jiná aplikace. Tento řádek je první, co si u každé nečekané pauzy přečíst.
+**Náhodné pauzy, oba RTK hlídače vypnuté, nic z oficiální aplikace, Pokračovat vždy funguje.** To bylo
+pravidlo odporu. Sekačka hlásí „uvízla — vyprošťuje se“ pokaždé, když couvne a otočí se, aby něco
+objela, a každá verze před v2.2.3 ji pozastavila v okamžiku, kdy se tento stav objevil — a přerušila tak
+manévr, který by sekačka sama dokončila — a při vypnutém automatickém pokračování pak stála pozastavená
+bez kódu poruchy (tedy bez upozornění v aplikaci). Místa se špatným RTK to zhoršují: sekačka tam více
+uhýbá a prokluzuje. Od v2.2.3 dává pravidlo sekačce nejprve **30 sekund**, aby se uvolnila sama, jako to dělá oficiální
+aplikace. Aktualizujte a pak otevřete protokol událostí: každý řádek **Sekání pozastaveno** (🟡) říká, **kdo ho pozastavil**
+— Toolkit (a které pravidlo, hlídač nebo tlačítko), nebo „bez pokynu z Toolkitu“, což znamená, že se
+sekačka pozastavila sama nebo to udělala jiná aplikace. Od v2.8.0 totéž říká i každé spuštění (🟢) a obnovení (🟣). Tento řádek je první, co si u každé
+nečekané pauzy přečíst.
 
 ## 🎮 Dálkové ovládání mi ukončilo sekání
 
@@ -401,7 +410,7 @@ to přetrvává, [nahlaste to](Reporting-Bugs-and-Security-cs).
 
 ## Stále nic?
 
-1. Poznamenejte si svou **verzi** (záhlaví) a pomocí **📋 Kopírovat** zkopírujte **Protokol událostí** z
+1. Poznamenejte si svou **verzi** (záhlaví) a uložte si **Protokol událostí** — **⬇️ Stáhnout (.txt)** — z
    **[Pokročilých dat](Advanced-Data-Tab-cs)**.
 2. Zeptejte se ve [skupině na Facebooku](https://www.facebook.com/share/g/1Jc7YfPStf/), nebo založte
    [issue](https://github.com/AppGuy77/lymow-toolkit-downloads/issues/new/choose).

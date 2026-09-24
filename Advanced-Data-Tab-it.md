@@ -77,22 +77,35 @@ traffico cloud. C'è un interruttore per fermare le nuove righe e un 🗑 per ca
 
 Una cronologia con data e ora di tutto ciò che è stato importante:
 
+- Ogni **cambiamento in ciò che il robot sta facendo** — avviato, ripreso, in pausa, rientro alla base, sulla base,
+  in carica, carica completa, in attesa, controllo remoto, aggiornamento — e **chi l'ha causato**: la parte del
+  Toolkit che ha inviato il comando (quale pulsante, regola o protezione), oppure **non su comando del Toolkit** quando
+  l'ha fatto l'app ufficiale, un altro Toolkit sullo stesso account o il robot stesso. Un avvio dovuto alla
+  programmazione propria del robot viene indicato come tale quando il robot lo segnala. *(v2.8.0)*
+- Le righe di avvio, ripresa e fine **indicano le zone** — «2 zone su 5», «tutte le 5 zone» oppure «zone non ancora
+  segnalate» seguito da una riga che le nomina non appena il robot le segnala — e marcatori colorati le rendono facili da trovare:
+  🟢 avviato, 🟡 in pausa, 🟣 ripreso.
 - Ogni **pausa di sicurezza, ripresa automatica e nuovo tentativo** — con la posizione e le letture che
   l'hanno provocata.
 - Ogni **errore e avviso che il robot segnala, tradotto in parole semplici** — «Sovracorrente
   lame», «Robot bloccato», «Segnale RTK debole» e così via.
 - **Eventi di connessione** — cadute del collegamento, riconnessioni e conflitti sull'account («un'altra app sta
   usando questo account»).
+- **Cambi di base RTK**, con gli ultimi 4 caratteri di ciascun numero di serie e chi l'ha cambiata.
+
+Ogni riga riporta la **data** oltre all'ora.
 
 **Viene conservato su disco**, quindi sopravvive a un riavvio, a un aggiornamento o semplicemente alla chiusura del browser — il
 registro che leggi al mattino contiene ancora la notte scorsa.
 
-Puoi attivare o disattivare il flusso di errori/avvisi; **le azioni di sicurezza vengono sempre registrate**.
+**Registra eventi** attiva o disattiva i codici di errore e di avviso del robot; **tutto il resto viene sempre
+registrato** — avvii, arresti, rientri alla base, i comandi del Toolkit stesso e le azioni di sicurezza. La v2.8.0 l'ha attivato
+una volta per tutti.
 I codici transitori che vanno e vengono all'avvio (come «Location service init timeout») vengono registrati
 con parsimonia per non inondare l'elenco.
 
-**📋 Copia** prende tutto il registro con un tocco — è la singola cosa più utile da allegare a
-una [segnalazione di bug](Reporting-Bugs-and-Security-it).
+**📋 Copia** prende ciò che è sullo schermo; **⬇️ Scarica (.txt)** salva l'intero registro in un file di testo —
+è la singola cosa più utile da allegare a una [segnalazione di bug](Reporting-Bugs-and-Security-it).
 
 ## Registri RTK 🧰
 
@@ -138,7 +151,7 @@ robot.
 ## Cosa inviare con una segnalazione di bug
 
 1. La tua **versione** (mostrata nell'intestazione).
-2. La copia del **Registro eventi**, che copra il momento in cui è andato storto.
+2. Il **Registro eventi** — **⬇️ Scarica (.txt)** — che copra il momento in cui è andato storto.
 3. Cosa ti aspettavi e cosa è successo invece, e l'ora in cui è successo.
 4. Se riguarda RTK/collegamento: un'**esportazione del registro RTK**.
 

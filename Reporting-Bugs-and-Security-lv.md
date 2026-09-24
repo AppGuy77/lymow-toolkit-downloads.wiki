@@ -12,7 +12,7 @@ ir veidlapa, kas jūs izvedīs cauri procesam.
 1. **Jūsu versija** — redzama informācijas paneļa galvenē.
 2. **Jūsu platforma** — Windows `.msi`, macOS, Linux, Docker vai Home Assistant papildinājums.
 3. **Ko sagaidījāt** pret **ko notika**, un aptuveni kad.
-4. **Notikumu žurnāls.** Ejiet uz **[Papildu dati](Advanced-Data-Tab-lv)** → Notikumu žurnāls → **📋 Kopēt**,
+4. **Notikumu žurnāls.** Ejiet uz **[Papildu dati](Advanced-Data-Tab-lv)** → Notikumu žurnāls → **⬇️ Lejupielādēt (.txt)**,
    aptverot laiku, kad kaut kas nogāja greizi. Tas ir ar lielu pārsvaru visnoderīgākais, ko varat pievienot.
 5. RTK, savienojuma vai «pazuda bezsaistē» problēmām: **RTK žurnāla eksports** (CSV vai TXT) un
    **zudumu žurnāls** no Savienojuma kartes ⚙️ — skatiet

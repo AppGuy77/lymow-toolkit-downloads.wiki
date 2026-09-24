@@ -12,7 +12,7 @@ seal on vorm, mis juhatab su sellest läbi.
 1. **Sinu versioon** — näidatud juhtpaneeli päises.
 2. **Sinu platvorm** — Windowsi `.msi`, macOS, Linux, Docker või Home Assistanti lisandmoodul.
 3. **Mida sa ootasid** vs **mis juhtus** ja umbes millal.
-4. **Sündmuste logi.** Mine **[Täpsemad andmed](Advanced-Data-Tab-et)** → Sündmuste logi → **📋 Kopeeri**,
+4. **Sündmuste logi.** Mine **[Täpsemad andmed](Advanced-Data-Tab-et)** → Sündmuste logi → **⬇️ Laadi alla (.txt)**,
    kattes aja, mil asi valesti läks. See on kaugelt kõige kasulikum, mida saad lisada.
 5. RTK, ühenduse või „läks võrgust ära“ probleemide puhul: **RTK logi eksport** (CSV või TXT) ja
    **katkestuste logi** ühenduse soojuskaardi ⚙️ alt — vaata

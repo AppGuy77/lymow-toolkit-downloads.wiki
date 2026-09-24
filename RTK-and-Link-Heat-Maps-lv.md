@@ -17,6 +17,18 @@ Ja jums ir **vairāk nekā viena RTK bāzes stacija** — otra tālākai īpašu
 - Tas uzskaita jūsu **bāzes**. Tā, ko ziņo pļāvējs, jau ir tur — dodiet tai **nosaukumu**, ko atpazīsit (sērijas numura lauki ir pietiekami plati, lai to izlasītu). Pārējās pievienojiet pēc sērijas numura un nosaukuma.
 - Tas ļauj jums **piešķirt katru saglabāto karti bāzei**. Jebkura karte, ko **dublējat no Toolkit**, tiek apzīmogota ar bāzi, uz kuras tā izveidota, tāpēc tā aizpildās pati; vecākas kartes vienreiz iestatāt ar roku.
 - **Atjaunojot**, un **katrā vairāku karšu pļaušanas pārslēgšanā**, Toolkit **piesaista kartes bāzi, pirms pļāvējs sāk pļaut**, tāpēc tā pozīcija un abas karstuma kartes salāgojas.
+- Bāze tiek pārslēgta tikai tad, **kad pļāvējs ir savā stacijā** *(v2.8.0)*: atjaunošana ārpus stacijas tiek
+  atteikta ar paziņojumu, un vairāku karšu pļaušana vispirms nosūta pļāvēju uz staciju — bāzes pārslēgšana zālienā
+  varētu to novietot ārpus tā kartes.
+- **Satelītattēls katrai bāzei** *(v2.8.0)*. Katra bāze jūsu kartes uz satelīta fotoattēla novieto nedaudz
+  citādi, tāpēc katrai bāzei ir **savs attēla salāgojums katram attēlu pakalpojumu sniedzējam**. Katras bāzes rindā
+  redzams, vai tā ir salāgota ekrānā redzamajam pakalpojumu sniedzējam, un **Salāgot attēlu** izveido pļāvēja pašreizējās
+  kartes rezerves kopiju, ielādē vienu no šīs bāzes kartēm (pļāvējam esot stacijā) un atver karti ar atbrīvotu attēlu un baneri: velciet
+  fotoattēlu vietā un nospiediet **🔒 Fiksēt attēlu**. Pēc tam tas piedāvā nākamo bāzi vai jūsu ierastās kartes
+  atjaunošanu. Bāzes pārslēgšana pati pārslēdz arī salāgojumu — arī flotes režīmā, kur attēls seko
+  izvēlētā pļāvēja bāzei un visu pārējo pļāvēju kontūras tiek attiecīgi pārvietotas. Bāze, kuru neesat salāgojuši,
+  izmanto vietas salāgojumu; tas, kas jums bija pirms v2.8.0, tiek saglabāts bāzei, pie kuras pļāvējs bija piesaistīts.
+- Šī lapa rāda katras bāzes **pilno sērijas numuru**; notikumu žurnāls rāda tikai tā pēdējās 4 rakstzīmes.
 - Karte, kurai **nav piešķirta bāze**, patur bāzi, uz kuras pļāvējs ir tagad — dārzam ar vienu bāzi nekas nemainās, un tur šī lapa jums vispār nav vajadzīga.
 
 Šis attiecas tikai uz to, *kuru* bāzi pļāvējs klausās. Kur šī bāze ir *sasniedzama* — to rāda **Savienojuma karstuma** karte zemāk.

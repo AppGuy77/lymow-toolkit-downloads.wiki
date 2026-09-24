@@ -17,6 +17,18 @@ Jos käytät **useampaa kuin yhtä RTK-tukiasemaa** — toista kiinteistön kauk
 - Se listaa **tukiasemasi**. Se, jonka leikkuri ilmoittaa, on jo siellä — anna sille **nimi**, jonka tunnistat (sarjanumerokentät ovat tarpeeksi leveät luettaviksi). Lisää muut sarjanumerolla ja nimellä.
 - Sen avulla voit **liittää kunkin tallennetun kartan tukiasemaan**. Jokainen kartta, jonka **varmuuskopioit Toolkitissa**, leimataan sillä tukiasemalla, jolla se tehtiin, joten se täyttyy itsestään; vanhemmat kartat asetat kerran käsin.
 - **Palautuksen** yhteydessä ja **monikarttaisen ajon jokaisella vaihdolla** Toolkit **sitoo kartan tukiaseman ennen kuin leikkuri leikkaa**, joten sen sijainti ja molemmat lämpökartat osuvat kohdalleen.
+- Tukiasema vaihdetaan vain **leikkurin ollessa latausasemalla** *(v2.8.0)*: palautus leikkurin ollessa poissa latausasemalta
+  hylätään ilmoituksen kera, ja monikarttainen ajo lähettää leikkurin ensin kotiin — tukiaseman vaihtaminen nurmikolla
+  voisi jättää leikkurin karttansa ulkopuolelle.
+- **Satelliittikuva tukiasemakohtaisesti** *(v2.8.0)*. Jokainen tukiasema asettaa karttasi satelliittikuvaan hieman
+  eri kohtaan, joten jokainen tukiasema saa **oman kuvan kohdistuksen kutakin satelliittikuvapalvelua kohden**. Jokainen tukiasemarivi
+  kertoo, onko se kohdistettu näytöllä olevalle satelliittikuvapalvelulle, ja **Kohdista satelliittikuva** varmuuskopioi leikkurin nykyisen
+  kartan, lataa yhden kyseisen tukiaseman kartoista (leikkuri latausasemalla) ja avaa kartan lukitsemattomana ilmoituspalkin kera: vedä
+  kuva paikoilleen ja paina **🔒 Lukitse satelliittikuva**. Sen jälkeen se tarjoaa seuraavaa tukiasemaa tai tavallisen karttasi palauttamista
+  takaisin. Tukiaseman vaihtaminen vaihtaa kohdistuksen itsestään — myös Laivastotilassa, jossa satelliittikuva seuraa
+  valitun leikkurin tukiasemaa ja kaikkien muiden leikkurien ääriviivat siirretään vastaavasti. Tukiasema, jota et ole kohdistanut,
+  käyttää sijainnin kohdistusta; ennen v2.8.0:aa käyttämäsi kohdistus säilytetään sille tukiasemalle, jolla leikkuri oli.
+- Tällä sivulla näkyy kunkin tukiaseman **koko sarjanumero**; tapahtumaloki näyttää siitä vain 4 viimeistä merkkiä.
 - Kartta, jolle **ei ole liitetty tukiasemaa**, pitää sen tukiaseman, jolla leikkuri nyt on — mikään ei muutu yhden tukiaseman pihalla, jolla et koskaan tarvitse tätä sivua lainkaan.
 
 Tässä on kyse vain siitä, *mitä* tukiasemaa leikkuri kuuntelee. Se, missä kyseinen tukiasema on *tavoitettavissa*, on alla oleva **Yhteyskartta**.

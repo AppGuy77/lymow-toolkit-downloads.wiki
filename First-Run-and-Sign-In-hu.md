@@ -52,8 +52,8 @@ létrejött:
 - **Sydney**
 - **Hongkong**
 
-> **Nem jelenik meg a fűnyíró?** Tízből kilencszer rossz a régió. Használja a fejléc **Kijelentkezés**
-> gombját, és jelentkezzen be újra egy másikkal.
+> **Nem jelenik meg a fűnyíró?** Tízből kilencszer rossz a régió. Használja a **Kijelentkezés** →
+> **Kijelentkezés erről az eszközről** lehetőséget a fejlécben, és jelentkezzen be újra egy másikkal.
 
 ### E-mail-cím és jelszó
 
@@ -103,9 +103,9 @@ megerősítést kér, és elmondja, mi védi ott:
 - **Minden más esetben, az összes Raspberry Pi-t is beleértve**, az adott gép hardveréhez köti – egy lemásolt
   SD-kártya, egy lemásolt mappa vagy egy mentés másik gépen semmit nem nyit meg.
 
-Alapból ki van kapcsolva. A mentett jelszó eltávolításához a következő bejelentkezéskor vegye ki a jelölést,
-vagy használja a **Kijelentkezés** gombot. **Google- és Apple-fiókkal nem használható** – nincs menthető jelszó, ezért a
-Google és az Apple körülbelül havonta újra kérdez.
+Alapból ki van kapcsolva. A mentett jelszó eltávolításához a következő bejelentkezéskor vegye ki a jelölést, vagy
+használja a **Kijelentkezés** → **Kijelentkezés erről az eszközről** lehetőséget. **Google- és Apple-fiókkal nem használható** –
+nincs menthető jelszó, ezért a Google és az Apple körülbelül havonta újra kérdez.
 
 Amit bárki, akinek teljes hozzáférése van ahhoz a számítógéphez, el tud olvasni, azt futás közben el is
 olvashatja; ez minden magától bejelentkező alkalmazásra igaz, a hivatalos Lymow-alkalmazást is beleértve. Amit ez

@@ -12,7 +12,7 @@ provede vás tím formulář.
 1. **Vaše verze** — zobrazuje se v záhlaví dashboardu.
 2. **Vaše platforma** — Windows `.msi`, macOS, Linux, Docker nebo doplněk Home Assistant.
 3. **Co jste očekávali** vs. **co se stalo**, a zhruba kdy.
-4. **Protokol událostí.** Přejděte na **[Pokročilá data](Advanced-Data-Tab-cs)** → Protokol událostí → **📋 Kopírovat**,
+4. **Protokol událostí.** Přejděte na **[Pokročilá data](Advanced-Data-Tab-cs)** → Protokol událostí → **⬇️ Stáhnout (.txt)**,
    za dobu, kdy k problému došlo. Tohle je zdaleka nejužitečnější věc, kterou můžete přiložit.
 5. U problémů s RTK, spojením nebo „přešlo do offline“: **export protokolu RTK** (CSV nebo TXT) a
    **protokol výpadků** z Teplotní mapy spojení ⚙️ — viz

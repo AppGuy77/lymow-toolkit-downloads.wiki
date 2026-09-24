@@ -74,24 +74,37 @@ vymazanie histórie.
 
 ## Denník udalostí 🧰
 
-História všetkého podstatného s časovými značkami:
+História všetkého podstatného s dátumom a časom:
 
+- Každá **zmena toho, čo kosačka robí** — spustenie, pokračovanie, pozastavenie, cesta domov, v stanici,
+  nabíjanie, plne nabitá, čakanie, diaľkové ovládanie, aktualizácia — a **kto ju spôsobil**: časť
+  Toolkitu, ktorá poslala príkaz (ktoré tlačidlo, pravidlo alebo ochrana), alebo **bez pokynu z Toolkitu**, keď
+  to urobila oficiálna aplikácia, iný Toolkit na tom istom účte alebo samotná kosačka. Spustenie podľa vlastného
+  plánu kosačky je ako také aj pomenované, keď ho kosačka nahlási. *(v2.8.0)*
+- Riadky o spustení, pokračovaní a ukončení **uvádzajú zóny** — „2 z 5 zón“, „všetkých 5 zón“ alebo „zóny zatiaľ
+  nenahlásené“, po čom nasleduje riadok s ich názvami, keď ich kosačka nahlási — a farebné značky uľahčujú ich hľadanie:
+  🟢 spustenie, 🟡 pozastavenie, 🟣 pokračovanie.
 - Každé **bezpečnostné pozastavenie, automatické pokračovanie a opakovaný pokus** — s miestom a
   hodnotami, ktoré ho spustili.
 - Každá **chyba a varovanie, ktoré kosačka hlási, preložené do zrozumiteľnej reči** — „Nadprúd motora
   nožov“, „Kosačka uviazla“, „Slabý signál RTK“ a tak ďalej.
 - **Udalosti spojenia** — výpadky spojenia, opätovné pripojenia a súperenie o účet („túto účet
   používa iná aplikácia“).
+- **Zmeny základne RTK** s poslednými 4 znakmi každého sériového čísla a s tým, kto ju prepol.
+
+Každý riadok nesie okrem času aj **dátum**.
 
 **Uchováva sa na disku**, takže prežije reštart, aktualizáciu alebo jednoducho zatvorenie
 prehliadača — denník, ktorý si prečítate ráno, má v sebe stále aj minulú noc.
 
-Prúd chýb/varovaní môžete zapnúť alebo vypnúť; **bezpečnostné akcie sa zaznamenávajú vždy**.
+Prepínač **Zaznamenávať udalosti** zapína alebo vypína kódy chýb a varovaní kosačky; **všetko ostatné sa zaznamenáva
+vždy** — spustenia, zastavenia, dokovanie, vlastné príkazy Toolkitu a bezpečnostné akcie. Verzia v2.8.0 ho raz
+zapla všetkým.
 Prechodné kódy, ktoré preblikávajú pri štarte (napríklad „Location service init timeout“), sa
 zaznamenávajú striedmo, aby nezaplavili zoznam.
 
-**📋 Kopírovať** uchopí celý denník jedným ťuknutím — je to tá najužitočnejšia vec, ktorú môžete
-priložiť k [hláseniu chyby](Reporting-Bugs-and-Security-sk).
+**📋 Kopírovať** skopíruje to, čo je na obrazovke; **⬇️ Stiahnuť (.txt)** uloží celý zaznamenaný denník ako textový súbor —
+je to tá najužitočnejšia vec, ktorú môžete priložiť k [hláseniu chyby](Reporting-Bugs-and-Security-sk).
 
 ## Denníky RTK 🧰
 
@@ -136,7 +149,7 @@ Sú to iba pozorovacie nástroje na čítanie. Ich spustenie je bezpečné a na 
 ## Čo priložiť k hláseniu chyby
 
 1. Vašu **verziu** (zobrazenú v hlavičke).
-2. Kópiu **denníka udalostí** pokrývajúcu čas, keď sa to pokazilo.
+2. **Denník udalostí** — **⬇️ Stiahnuť (.txt)** — pokrývajúci čas, keď sa to pokazilo.
 3. Čo ste očakávali a čo sa stalo, a čas, kedy sa to stalo.
 4. Ak sa to týka RTK/spojenia: **export denníka RTK**.
 

@@ -72,24 +72,37 @@ tölti tele a fájlt. A rögzítés alapból be van kapcsolva: olyan adatot olva
 
 ## Eseménynapló 🧰
 
-Időbélyegzett előzmény mindenről, ami számított:
+Dátumozott előzmény mindenről, ami számított:
 
+- Minden **változás abban, amit a fűnyíró éppen csinál** – indulás, folytatás, szünet, hazaindulás, dokkolás,
+  töltés, teljesen feltöltve, várakozás, távirányítás, frissítés –, és hogy **ki okozta**: a Toolkit azon része,
+  amely a parancsot küldte (melyik gomb, szabály vagy őr), vagy **nem a Toolkit utasítására**, ha a hivatalos
+  alkalmazás, egy másik Toolkit ugyanazon a fiókon, vagy maga a fűnyíró tette. A fűnyíró saját ütemezése által indított
+  nyírást a napló ekként nevezi meg, amikor a fűnyíró ezt jelenti. *(v2.8.0)*
+- Az indítási, folytatási és befejezési sorok **megnevezik a zónákat** – „5 zónából 2”, „összes zóna (5)”, vagy „zónák még nincsenek
+  jelentve”, amelyet egy, a zónákat megnevező sor követ, amint a fűnyíró jelenti őket –, a színes jelölők pedig könnyen megtalálhatóvá teszik őket:
+  🟢 elindítva, 🟡 szüneteltetve, 🟣 folytatva.
 - Minden **biztonsági szünet, automatikus folytatás és újrapróbálkozás** – a helyszínnel és az azt
   kiváltó értékekkel együtt.
 - Minden **hiba és figyelmeztetés, amelyet a fűnyíró jelent, közérthetően lefordítva** – „Blade
   Over-Current”, „Mower Stuck”, „Weak RTK Signal” és így tovább.
 - **Kapcsolati események** – kapcsolatmegszakadások, újracsatlakozások és fiókütközés („egy másik alkalmazás
   használja ezt a fiókot”).
+- **RTK-bázis-váltások**, minden sorozatszám utolsó 4 karakterével, és hogy ki váltotta át.
+
+Minden sor a **dátumot** is tartalmazza, nem csak az időt.
 
 **Lemezre van mentve**, így túléli az újraindítást, a frissítést vagy egyszerűen a böngésző bezárását – a
 napló, amelyet reggel elolvas, még mindig tartalmazza a tegnap estét.
 
-A hiba-/figyelmeztetésfolyamot be- vagy kikapcsolhatja; **a biztonsági műveletek mindig naplózódnak**.
+Az **Események rögzítése** a fűnyíró hiba- és figyelmeztetéskódjait kapcsolja be vagy ki; **minden más mindig
+naplózódik** – indítások, leállások, dokkolás, a Toolkit saját parancsai és biztonsági műveletei. A v2.8.0 egyszer
+mindenkinél bekapcsolta.
 Az indításkor felvillanó átmeneti kódok (mint a „Location service init timeout”) csak takarékosan naplózódnak,
 hogy ne árasszák el a listát.
 
-A **📋 Másolás** egyetlen koppintással megfogja az egész naplót – ez a leghasznosabb dolog, amit egy
-[hibajelentéshez](Reporting-Bugs-and-Security-hu) csatolhat.
+A **📋 Másolás** azt fogja meg, ami a képernyőn van; a **⬇️ Letöltés (.txt)** a teljes rögzített naplót szövegfájlként menti –
+ez a leghasznosabb dolog, amit egy [hibajelentéshez](Reporting-Bugs-and-Security-hu) csatolhat.
 
 ## RTK-naplók 🧰
 
@@ -135,7 +148,7 @@ fűnyírón.
 ## Mit küldjön egy hibajelentéssel
 
 1. A **verziója** (a fejlécben látható).
-2. Az **Eseménynapló** másolata, amely lefedi azt az időt, amikor elromlott.
+2. Az **Eseménynapló** – **⬇️ Letöltés (.txt)** –, amely lefedi azt az időt, amikor elromlott.
 3. Mit várt, szemben azzal, ami történt, és mikor történt.
 4. Ha RTK-/kapcsolatfüggő: egy **RTK-naplóexport**.
 

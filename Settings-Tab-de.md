@@ -73,8 +73,10 @@ Sichere deine aktuelle Karte, **benenne** deine Sicherungen, **stelle** eine ges
 ## 🛰 Multiple RTK 🧰 *(v2.7.1)*
 
 Für einen Garten mit **mehr als einer RTK-Basisstation**. Benenne jede Basis und ordne jede gespeicherte Karte der
-Basis zu, auf der sie vermessen wurde, sodass das Wiederherstellen einer Karte die richtige Basis bindet, bevor der Mäher mäht, und
-seine Position und die Heatmaps zusammenpassen. Ein Garten mit nur einer Basis braucht das nie.
+Basis zu, auf der sie vermessen wurde, sodass das Wiederherstellen einer Karte die richtige Basis bindet, bevor der Mäher mäht, und seine
+Position und die Heatmaps zusammenpassen — immer nur, während der Mäher auf seiner Ladestation steht *(v2.8.0)*. Jede Basis bekommt außerdem
+ihre eigene Ausrichtung des Satellitenbilds: Drücke bei jeder Basis einmal pro Luftbild-Anbieter auf **Luftbild ausrichten**
+*(v2.8.0)*. Ein Garten mit nur einer Basis braucht das nie.
 
 👉 **[RTK- und Verbindungs-Heatmaps](RTK-and-Link-Heat-Maps-de)**
 
@@ -82,17 +84,19 @@ seine Position und die Heatmaps zusammenpassen. Ein Garten mit nur einer Basis b
 
 Verliert die Live-Kamera ihr Bild, verbindet sie sich von selbst neu, und Auto wechselt selbstständig zwischen WLAN und 4G. Die Pegel, die beides steuern, legen Sie hier fest, **je Mäher**, und sie werden auf dem Toolkit selbst gespeichert, sodass jeder Browser und jedes Gerät, an dem Sie sich anmelden, dieselben Pegel nutzt und ein Update sie behält. Die Standardwerte sind genau das, was das Toolkit vor diesen Reglern tat.
 
-- **Nur WLAN — neu verbinden, wenn das WLAN-Signal mindestens** (Standard -70 dBm). Senken Sie ihn Richtung -95 dBm, wenn Ihr Mäher in einem Teil des Gartens mit schwachem Signal arbeitet und die Kamera dort nie von selbst zurückkam.
+- **Nur WiFi — neu verbinden, wenn das WiFi-Signal mindestens** (Standard -70 dBm). Senken Sie ihn Richtung -95 dBm, wenn Ihr Mäher in einem Teil des Gartens mit schwachem Signal arbeitet und die Kamera dort nie von selbst zurückkam.
 - **Vor jedem 4G-Versuch auf ein 4G-Mindestsignal warten** (standardmäßig aus: ein verlorenes 4G-Bild wird alle 5 Sekunden erneut versucht). Schalten Sie es ein, damit jeder Versuch auf den 4G-Pegel des dann erscheinenden Reglers wartet.
-- **Auto — WLAN für 4G verlassen bei**: **Verlorene Bilder** (Standard, 5 pro Sekunde gegenüber der normalen Rate des Bildes) oder **WLAN-Signal (dBm)**. Jede Wahl zeigt ihren eigenen Regler. Ein Bild unter 3 Bildern pro Sekunde ist immer ein Grund zu wechseln.
-- **Auto — zurück zu WLAN, wenn das WLAN-Signal mindestens** (Standard -70 dBm). Er bleibt immer mindestens 5 dBm über dem Verlassen-Pegel, damit Auto nicht hin und her springen kann; das Toolkit sagt es, wenn es einen der beiden verschiebt, um den Abstand zu halten.
+- **Auto — WiFi für 4G verlassen bei**: **Verlorene Bilder** (Standard, 5 pro Sekunde gegenüber der normalen Rate des Bildes) oder **WiFi-Signal (dBm)**. Jede Wahl zeigt ihren eigenen Regler. Ein Bild unter 3 Bildern pro Sekunde ist immer ein Grund zu wechseln.
+- **Auto — zurück zu WiFi, wenn das WiFi-Signal mindestens** (Standard -70 dBm). Er bleibt immer mindestens 5 dBm über dem Verlassen-Pegel, damit Auto nicht hin und her springen kann; das Toolkit sagt es, wenn es einen der beiden verschiebt, um den Abstand zu halten.
 
 Eine Live-Zeile über den Reglern zeigt das aktuelle WLAN- und 4G-Signal des Mähers und, während ein Auto-WLAN-Bild läuft, dessen Bildrate und verlorene Bilder, sodass Sie einen Pegel mit der echten Zahl vor Augen wählen. **Standardwerte wiederherstellen** setzt einen Mäher auf das Verhalten vor 2.1.5 zurück. dBm ist die Signalstärke: näher an 0 ist stärker, -65 dBm stark, -95 dBm sehr schwach.
 
 ## 🌍 Konto ✅
 
 Melde dich aus **jeder Region** an — USA, Europa, Sydney, Hongkong — und in der Kopfzeile gibt es eine Schaltfläche
-**Abmelden**, um Region oder Konto zu wechseln. Wenn dein Mäher nicht in der Liste erscheint, liegt es fast immer an
+**Abmelden**: **Auf diesem Gerät abmelden**, um Region oder Konto zu wechseln, oder **Auf allen Geräten abmelden**
+*(v2.8.0)*, um jede Sitzung deines Lymow-Kontos auf einmal zu beenden — die offizielle App auf jedem Handy, jedes
+Toolkit und jedes Home-Assistant-Add-on. Danach melden sich alle erneut mit deinem Passwort an. Wenn dein Mäher nicht in der Liste erscheint, liegt es fast immer an
 der Region. Siehe **[Erster Start und Anmeldung](First-Run-and-Sign-In-de)**.
 
 ## 💡 Beleuchtung 🧰

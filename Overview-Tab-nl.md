@@ -57,9 +57,12 @@ Je echte RTK-zones, getekend over een satellietfoto of stratenkaart.
   verbinding. Dezelfde keuze geldt voor de minikaart in de cameraweergaven.
 - **🔓 Beeld vastzetten / uitlijnen** — satellietfoto's zitten er meestal een meter of wat naast. Ontgrendel,
   **sleep de foto** tot hij op je echte zones past, en zet hem weer vast. **Je zones
-  bewegen nooit — alleen de achtergrondfoto**. De uitlijning is **één instelling per locatie**:
-  alle maaiers in die tuin, elke browser, de minikaarten van de camera en de telefoonlink gebruiken dezelfde (een maaier
-  zonder locatie deelt één uitlijning voor het hele account).
+  bewegen nooit — alleen de achtergrondfoto**. De uitlijning is **één instelling per locatie en
+  luchtfotobron**: alle maaiers in die tuin, elke browser, de minikaarten van de camera en de telefoonlink gebruiken
+  dezelfde (een maaier zonder locatie deelt één uitlijning voor het hele account). Met
+  **twee of meer RTK-basisstations** krijgt elk basisstation een eigen uitlijning *(v2.8.0)* — zie
+  **[Meerdere RTK-basisstations](RTK-and-Link-Heat-Maps-nl)**; het label naast het slot zegt dan voor welk basisstation hij
+  is uitgelijnd.
 - De maaier, het laadstation en het RTK-basisstation worden op **ware grootte** getekend (de maaier is 56 cm
   breed) en blijven op de juiste schaal terwijl je in- en uitzoomt. De maaier glijdt soepel tussen GPS-updates door
   in plaats van te springen.

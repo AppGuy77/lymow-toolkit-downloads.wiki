@@ -23,8 +23,9 @@ vienkāršā valodā, un katru daļu var ieslēgt vai izslēgt atsevišķi.
 ## Katrai kļūmei ir savs restarta iestatījums
 
 *(v1.46)* Sadaļā **Iestatījumi → Brīdinājumi un kļūdas** kļūdas un brīdinājumi, par kuriem pļāvējs var ziņot, ir
-grupēti pēc mašīnas daļas, no kuras tie nāk — **Asmens un pļaušana, Piedziņa un riteņi, Iestrēgšana /
-buksēšana / šķēršļi, Stacija / uzlāde / akumulators, Navigācija un maršruts, Sensori un kamera, Iekšējas**.
+grupēti pēc mašīnas daļas, no kuras tie nāk — **Asmens un pļaušana, Piedziņa un riteņi, Iestrēgšana, buksēšana un
+šķēršļi, Stacija, uzlāde un akumulators, Navigācija un maršruts, RTK un pozicionēšana, Sensori un kamera, Iekšējas un
+nezināmas apstāšanās**, kā arī bloķēta grupa **Drošībai kritiskās (nekad netiek restartētas)**.
 Atveriet kategoriju, lai redzētu, ko katra kļūme nozīmē, un izvēlieties divas lietas: vai Toolkit restartē
 pļaušanu tās gadījumā un **cik reižu**.
 
@@ -37,16 +38,19 @@ pļāvējs uzvedas bez uzstādīta Toolkit.
 
 ### Ieslēgts pēc noklusējuma
 
-Iesprūšanas un aizķeršanās, kur restartēšana uz vietas patiešām strādā: **Pļāvējs iestrēdzis (#21, #66), Asmens
-iestrēdzis (#45), Buferis iestrēdzis (#44), Buksēšana (#19, #84), Buksēšana kanālā (#83), Šķērslis kanālā
-(#74, #75), Šķērslis uz perimetra (#76, #77), Robots izkļūst (W#24), Riteņu buksēšana (W#30), Asmens
-iesprūdis (W#32), Asmens pārstrāva (W#12)** un paša pļāvēja stāvoklis “iestrēdzis — izkļūst”.
+Katra kļūme, kuru Toolkit spēj nosaukt, pēc noklusējuma tiek restartēta — **izslēdziet** tās, kuras labāk vēlaties
+apskatīt paši. Sešas rindas sākotnēji ir **izslēgtas**: **Apstājies, kļūmes kods nav ziņots**, **Kods, ko Toolkit
+neatpazīst** *(v2.8.0)*, **Asmeņu pārstrāva (#78)**, **Inicializācija atkārtoti neizdevās (#85)**, **Asmens
+iestrēdzis biezā zālē (#89)** un **Asmeņu pārkaršana (#90)**.
 
-Viss pārējais ir **izslēgts**, kamēr to neieslēdzat.
+**Kods, ko Toolkit neatpazīst** aptver jebkuru kļūmes kodu, kuram tam nav nosaukuma. Neviens nevar pateikt, vai
+restartēšana pēc šāda koda ir droša — divi no tiem izrādījās nozīmējam “ārpus kartes” un atkal un atkal iedzina pļāvēju
+garāžas durvīs —, tāpēc Toolkit tos neaiztiek, ja vien jūs neieslēdzat šo rindu.
 
 ### Kļūmes, kurām vienmēr vajag jūs
 
-**Pacelts, pacelšana bloķēta, nedrošs kritums, pārmērīga sasvēršanās un ārpus robežām.** Kamēr kāda no tām ir aktīva,
+**Pacelts, pacelšana bloķēta, nedrošs kritums, pārmērīga sasvēršanās, ārpus robežām, ārpus kartes (#86, #87) un
+maršruta plānotājs zaudējis pļāvēja pozīciju (#88)** *(pēdējās trīs kopš v2.8.0)*. Kamēr kāda no tām ir aktīva,
 Toolkit pļāvējam nesūta **pilnīgi neko** — tas nenotīrīs kļūdu un nerestartēs to.
 Programmaparatūra apstājās kāda iemesla dēļ, un pacelta pļāvēja restartēšana nozīmē asmeņus, kas griežas tur, kur ir
 rokas. Tās nav uzskaitītas kategorijās, jo nav nekā, ko konfigurēt.
@@ -59,6 +63,11 @@ piemēram, *“Zudis kameras signāls (#32)”*.
 
 Restarts nevar likvidēt īstu kļūmi. Ja cēlonis joprojām pastāv, pļāvējs vienkārši apstājas atkal,
 tieši tāpēc ir mēģinājumu skaits.
+
+**Viens incidents — viens skaitītājs** *(v2.8.0)*. Ja tā pati kļūme atkārtojas 10 minūšu laikā pēc tās pēdējā restarta,
+tiek turpināts šī restarta skaitītājs, nevis sākts jauns, un skaitītājs sākas no jauna tikai pēc 30
+sekundēm īstas pļaušanas. Agrāk to atiestatīja jebkura turpināšana, kas nobrauca 3 sekundes, tāpēc pļāvēju varēja sūtīt atpakaļ
+tajā pašā šķērslī atkal un atkal.
 
 **Turpināšana tiek apstiprināta, nevis pieņemta** (v1.45.0). Komandas nosūtīšana un ziņošana par panākumiem nav
 tas pats, kas pļāvēja kustēšanās — pirms v1.45.0 Toolkit darīja pirmo, un pēc pacelta pļaušanas
@@ -237,14 +246,14 @@ sarakstā Brīdinājumi un kļūdas.
 ## Kas tiek reģistrēts
 
 Katra drošības pauze, automātiskā turpināšana un atkārtojums nonāk **notikumu žurnālā** sadaļā
-**[Papildu dati](Advanced-Data-Tab-lv)**, ar laika zīmogu, atrašanās vietu un rādījumiem, kas to
-izraisīja. Drošības darbības tiek reģistrētas **vienmēr**, pat ja esat izslēdzis vispārīgo
-kļūdu/brīdinājumu plūsmu.
+**[Papildu dati](Advanced-Data-Tab-lv)**, ar datumu un laiku, atrašanās vietu un rādījumiem, kas to
+izraisīja — un katrs sākums, pauze un turpināšana pasaka, kas to izraisīja. Ja **Ierakstīt notikumus** ir izslēgts, tiek paslēpti tikai
+pļāvēja kļūdu un brīdinājumu kodi; viss pārējais tiek reģistrēts **vienmēr**.
 
 **Žurnāls tiek glabāts diskā.** Tas pārdzīvo restartus, atjauninājumus un pārlūkprogrammas aizvēršanu — tāpēc “ko
 Toolkit izdarīja pulksten 3 naktī?” ir jautājums, uz kuru nākamajā rītā patiešām varat atbildēt.
 
-**📋 Kopēt** pie šī žurnāla ir tas, kas jāpievieno kļūdu ziņojumam.
+**⬇️ Lejupielādēt (.txt)** pie šī žurnāla ir tas, kas jāpievieno kļūdu ziņojumam.
 
 ## Ieteicamā sākuma konfigurācija
 

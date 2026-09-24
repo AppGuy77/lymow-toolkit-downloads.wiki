@@ -23,6 +23,18 @@ Se usi **più di una stazione base RTK** — una seconda per una parte lontana d
 - A un **ripristino**, e a **ogni cambio in una sequenza multi-mappa**, il Toolkit **vincola la
   base della mappa prima che il robot tagli**, così la sua posizione ed entrambe le mappe di calore
   si allineano.
+- La base viene cambiata solo **con il robot sulla base di ricarica** *(v2.8.0)*: un ripristino lontano dalla base di ricarica viene
+  rifiutato con un messaggio, e una sequenza multi-mappa rimanda prima il robot alla base di ricarica — cambiare base in mezzo al prato
+  potrebbe portarlo fuori dalla sua mappa.
+- **Immagini satellitari per base** *(v2.8.0)*. Ogni base posiziona le tue mappe sulla foto satellitare in modo un po'
+  diverso, quindi ogni base ha il **proprio allineamento delle immagini per ogni fornitore di immagini**. Ogni riga di base
+  indica se è allineata per il fornitore mostrato sullo schermo, e **Allinea immagini** fa il backup della mappa attuale del robot,
+  carica una delle mappe di quella base (robot sulla base di ricarica) e apre la mappa sbloccata con un banner: trascina la
+  foto al posto giusto e premi **🔒 Blocca immagini**. Poi propone la base successiva, oppure di rimettere la tua mappa
+  abituale. Cambiare base cambia da solo l'allineamento — anche in Fleet Mode, dove le immagini seguono la
+  base del robot selezionato e i contorni di tutti gli altri robot vengono spostati di conseguenza. Una base che non hai allineato
+  usa l'allineamento della posizione; quello che avevi prima della v2.8.0 viene mantenuto per la base su cui si trovava il robot.
+- Questa pagina mostra il **numero di serie completo** di ogni base; il registro eventi ne mostra solo gli ultimi 4 caratteri.
 - Una mappa **senza base assegnata** mantiene la base su cui il robot si trova adesso — non cambia
   nulla per un giardino con una sola base, dove questa pagina non serve affatto.
 

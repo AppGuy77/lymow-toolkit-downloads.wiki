@@ -53,8 +53,8 @@ Lymow:
 - **Sídney**
 - **Hong Kong**
 
-> **¿No aparece el robot?** Nueve de cada diez veces es la región equivocada. Usa **Cerrar sesión** en
-> la cabecera y vuelve a iniciar sesión con otra distinta.
+> **¿No aparece el robot?** Nueve de cada diez veces es la región equivocada. Usa **Cerrar sesión** →
+> **Cerrar sesión en este dispositivo** en la cabecera y vuelve a iniciar sesión con otra distinta.
 
 ### Correo y contraseña
 
@@ -104,7 +104,7 @@ confirmación primero y te dice qué la protege ahí:
 - **Todo lo demás, incluida cualquier Raspberry Pi**, la vincula al hardware de esa máquina — una tarjeta SD
   copiada, una carpeta copiada o una copia de seguridad no abren nada en otra máquina.
 
-Está desactivado de forma predeterminada. Desmárcalo la próxima vez que inicies sesión, o usa **Cerrar sesión**, para eliminar la
+Está desactivado de forma predeterminada. Desmárcalo la próxima vez que inicies sesión, o usa **Cerrar sesión** → **Cerrar sesión en este dispositivo**, para eliminar la
 contraseña guardada. **Las cuentas de Google y de Apple no pueden usarlo** — no hay ninguna contraseña que guardar, así que Google y
 Apple vuelven a preguntar más o menos una vez al mes.
 

@@ -129,8 +129,9 @@ adivina. Un corte interrumpido no cuenta.
 
 **¿Por qué la foto de satélite está desplazada respecto a mis zonas?**
 Las imágenes de satélite suelen estar desplazadas un metro o dos. Usa **🔓 Bloquear / alinear imágenes** para arrastrar la
-*foto* a su sitio — **tus zonas nunca se mueven**. La alineación es un solo ajuste por ubicación, compartido
-por todos los robots que hay allí, todos los navegadores y los minimapas de la cámara.
+*foto* a su sitio — **tus zonas nunca se mueven**. La alineación es un solo ajuste por ubicación y proveedor de imágenes,
+compartido por todos los robots que hay allí, todos los navegadores y los minimapas de la cámara. Con dos o más bases
+RTK, cada base tiene la suya: **Ajustes → Multiple RTK → Alinear imágenes** *(v2.8.0)*.
 
 **¿Puedo cortar zonas de dos mapas distintos en una sola ejecución?**
 Sí — **Usar varios mapas**. Ambos mapas deben compartir la misma estación de carga y la misma base RTK. La aplicación oficial
@@ -145,7 +146,7 @@ El orden de corte ofrece **Interior primero**, **Perímetro primero** y **Solo i
 **[Ajustes de corte](Cutting-Settings-Explained-es)**.
 
 **¿Puedo exportar mis datos?**
-Sí — los registros RTK se exportan a CSV/TXT, el Registro de eventos tiene un **📋 Copiar**, y las copias de seguridad del mapa se pueden
+Sí — los registros RTK se exportan a CSV/TXT, el Registro de eventos tiene **📋 Copiar** y **⬇️ Descargar (.txt)**, y las copias de seguridad del mapa se pueden
 descargar como `.zip` desde un navegador de escritorio.
 
 ---

@@ -12,7 +12,7 @@ c'è un modulo che ti guida passo passo.
 1. **La tua versione** — mostrata nell'intestazione della dashboard.
 2. **La tua piattaforma** — Windows `.msi`, macOS, Linux, Docker o l'add-on di Home Assistant.
 3. **Cosa ti aspettavi** e **cosa è successo**, e più o meno quando.
-4. **Il Registro eventi.** Vai in **[Dati avanzati](Advanced-Data-Tab-it)** → Registro eventi → **📋 Copia**,
+4. **Il Registro eventi.** Vai in **[Dati avanzati](Advanced-Data-Tab-it)** → Registro eventi → **⬇️ Scarica (.txt)**,
    coprendo il momento in cui è andato storto. È di gran lunga la cosa più utile che puoi allegare.
 5. Per problemi di RTK, collegamento o «è andato offline»: un **export del registro RTK** (CSV o TXT) e il
    **registro delle cadute** dall'⚙️ della Mappa di calore collegamento — vedi

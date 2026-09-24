@@ -26,7 +26,7 @@ Bocka i vad som ska följa med:
 | **Zon- och klippinställningar** | precisionsgränser per zon, länkvaktens lägen och klippinställningar (höjd, klipphastighet, kniv, mönster, banavstånd, kant), plus dina globala klippinställningar |
 | **Säkerhet, vakter, värmeband och fräschhet** | hela Säkerhetspanelen, plus värmekartornas bandtrösklar och fräschhetens dagtrösklar |
 | **Inställningar för passager** | hinderläge, klipphöjd i passager, hjullyft |
-| **Justering av satellitbild** | den bildförskjutning du dragit på plats |
+| **Inriktning av satellitbild** | den bildförskjutning du dragit på plats |
 
 **Kontrollera vad som kopieras** visar planen innan du bekräftar. Inget skickas till någon klippare — en klippare
 som inte är ansluten hämtar inställningarna nästa gång den ansluter. Laddstationen, fjärrlänken, inloggningen,
@@ -75,8 +75,9 @@ mellan två klippare** som delar samma RTK-basstation. Säkerhetskopior är åte
 
 För en tomt med **fler än en RTK-basstation**. Namnge varje bas och tilldela varje sparad karta
 den bas den mättes in mot, så att en återställning av en karta binder rätt bas innan klipparen
-börjar klippa och dess position och värmekartor hamnar rätt. En tomt med bara en bas behöver
-aldrig det här.
+börjar klippa och dess position och värmekartor hamnar rätt — och det sker bara med klipparen på laddstationen *(v2.8.0)*. Varje bas får
+också sin egen justering av satellitbilden: tryck på **Rikta in bilder** för varje bas en gång per bildleverantör
+*(v2.8.0)*. En tomt med bara en bas behöver aldrig det här.
 
 👉 **[RTK- och länkvärmekartor](RTK-and-Link-Heat-Maps-sv)**
 
@@ -94,7 +95,9 @@ En liverad ovanför reglagen visar robotens aktuella WiFi- och 4G-signal och, me
 ## 🌍 Konto ✅
 
 Logga in från **vilken region som helst** — USA, Europa, Sydney, Hongkong — och det finns en **Logga ut**-knapp
-i sidhuvudet för att byta region eller konto. Om din klippare inte dyker upp i listan är
+i sidhuvudet: **Logga ut från den här enheten** för att byta region eller konto, eller **Logga ut från alla enheter**
+*(v2.8.0)* för att avsluta varje session på ditt Lymow-konto på en gång — den officiella appen på varje telefon, varje
+Toolkit och varje Home Assistant-tillägg. Därefter loggar alla in igen med ditt lösenord. Om din klippare inte dyker upp i listan är
 regionen nästan alltid orsaken. Se **[Första start och inloggning](First-Run-and-Sign-In-sv)**.
 
 ## 💡 Belysning 🧰

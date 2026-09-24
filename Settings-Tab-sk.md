@@ -73,7 +73,11 @@ takže ich môžete obnoviť na tú istú kosačku alebo na inú, ktorú vlastn�
 
 ## 🛰 Multiple RTK 🧰 *(v2.7.1)*
 
-Pre pozemok s **viac ako jednou základňovou stanicou RTK**. Pomenujte každú základňu a priraďte každú uloženú mapu k tej základni, na ktorej bola zameraná, takže obnovenie mapy naviaže správnu základňu skôr, než kosačka začne kosiť, a jej poloha a teplotné mapy sedia. Pozemok s jednou základňou toto nikdy nepotrebuje.
+Pre pozemok s **viac ako jednou základňovou stanicou RTK**. Pomenujte každú základňu a priraďte každú uloženú mapu k tej
+základni, na ktorej bola zameraná, takže obnovenie mapy naviaže správnu základňu skôr, než kosačka začne kosiť, a jej
+poloha a teplotné mapy sedia — vždy len vtedy, keď je kosačka vo svojej stanici *(v2.8.0)*. Každá základňa má tiež
+vlastné zarovnanie satelitných snímok: stlačte **Zarovnať snímky** pri každej základni raz pre každého poskytovateľa snímok
+*(v2.8.0)*. Pozemok s jednou základňou toto nikdy nepotrebuje.
 
 👉 **[Teplotné mapy RTK a spojenia](RTK-and-Link-Heat-Maps-sk)**
 
@@ -90,8 +94,10 @@ Keď živá kamera stratí obraz, znova sa pripojí sama a Auto samo prepína me
 
 ## 🌍 Účet ✅
 
-Prihláste sa z **ktoréhokoľvek regiónu** — USA, Európa, Sydney, Hongkong — a v hlavičke je tlačidlo **Odhlásiť sa**
-na prepnutie regiónu alebo účtu. Ak sa vaša kosačka v zozname neobjaví, takmer vždy je za tým
+Prihláste sa z **ktoréhokoľvek regiónu** — USA, Európa, Sydney, Hongkong — a v hlavičke je tlačidlo **Odhlásiť sa**:
+**Odhlásiť sa z tohto zariadenia** na prepnutie regiónu alebo účtu, alebo **Odhlásiť sa zo všetkých zariadení**
+*(v2.8.0)* na ukončenie všetkých relácií vo vašom účte Lymow naraz — oficiálnej aplikácie v každom telefóne, každého
+Toolkitu aj doplnku pre Home Assistant. Všetci sa potom znova prihlásia vaším heslom. Ak sa vaša kosačka v zozname neobjaví, takmer vždy je za tým
 región. Pozri **[Prvé spustenie a prihlásenie](First-Run-and-Sign-In-sk)**.
 
 ## 💡 Svetlá 🧰

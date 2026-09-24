@@ -17,6 +17,18 @@ Kører du **mere end én RTK-basestation** — en ekstra til en fjern del af gru
 - Den viser dine **basestationer**. Den, plæneklipperen melder, står der allerede — giv den et **navn**, du kan genkende (serienummerfelterne er brede nok til at læse). Tilføj de andre med serienummer og navn.
 - Den lader dig **tildele hvert gemt kort en basestation**. Ethvert kort, du **sikkerhedskopierer fra Toolkittet**, stemples med den basestation, det blev lavet på, så det udfyldes af sig selv; ældre kort sætter du én gang i hånden.
 - Ved en **gendannelse**, og ved **hvert skift i en kørsel med flere kort**, **binder Toolkittet kortets basestation, før plæneklipperen klipper**, så dens position og begge varmekort flugter.
+- Basestationen skiftes kun **med plæneklipperen på ladestationen** *(v2.8.0)*: en gendannelse væk fra ladestationen
+  afvises med en besked, og en kørsel med flere kort sender først plæneklipperen hjem — et skift af basestation ude på plænen
+  kunne placere den uden for dens kort.
+- **Luftfoto pr. basestation** *(v2.8.0)*. Hver basestation lægger dine kort en smule anderledes på satellitfotoet,
+  så hver basestation får sin **egen luftfotojustering for hver luftfotoudbyder**. Hver basestations række
+  viser, om den er justeret for udbyderen på skærmen, og **Justér luftfoto** sikkerhedskopierer plæneklipperens nuværende
+  kort, indlæser et af den basestations kort (plæneklipperen på ladestationen) og åbner kortet ulåst med et banner: træk
+  fotoet på plads, og tryk på **🔒 Lås luftfoto**. Derefter tilbyder den den næste basestation eller at lægge dit sædvanlige kort
+  tilbage. Et skift af basestation skifter justeringen af sig selv — også i Flådetilstand, hvor luftfotoet følger den
+  valgte plæneklippers basestation, og alle de andre plæneklipperes omrids flyttes, så de passer. En basestation, du ikke har justeret,
+  bruger stedets justering; den, du havde før v2.8.0, beholdes for den basestation, plæneklipperen var på.
+- Denne side viser hver basestations **fulde serienummer**; hændelsesloggen viser kun de sidste 4 tegn.
 - Et kort **uden tildelt basestation** beholder den basestation, plæneklipperen er på nu — intet ændrer sig for en have med kun én basestation, hvor du slet ikke har brug for denne side.
 
 Dette handler kun om, *hvilken* basestation plæneklipperen lytter til. Hvor den basestation *kan nås*, er **Forbindelsesvarmekortet** nedenfor.

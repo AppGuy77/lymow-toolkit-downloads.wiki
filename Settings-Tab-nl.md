@@ -26,7 +26,7 @@ Vink aan wat er meegaat:
 | **Zone- & maai-instellingen** | nauwkeurigheidslimieten per zone, modi van de verbindingsbewaking en maai-instellingen (hoogte, maaisnelheid, messen, patroon, baanafstand, rand), plus je globale maai-instellingen |
 | **Veiligheid, bewaking, kleurbanden & versheid** | het hele Veiligheidspaneel, plus de banddrempels van de heatmaps en de dagdrempels voor versheid |
 | **Instellingen voor doorgangen** | obstakelmodus, maaidekhoogte in doorgangen, wiel optillen |
-| **Uitlijning satellietbeeld** | de verschuiving van het satellietbeeld die je op zijn plaats hebt gesleept |
+| **Luchtfoto-uitlijning** | de verschuiving van het satellietbeeld die je op zijn plaats hebt gesleept |
 
 **Bekijk wat er wordt gekopieerd** laat het plan zien voordat je bevestigt. Er wordt niets naar een maaier gestuurd — een
 maaier die niet verbonden is, pikt de instellingen op zodra hij weer verbinding maakt. Het laadstation, de externe link, de login,
@@ -73,7 +73,11 @@ ze herstellen op dezelfde maaier of op een andere die je bezit.
 
 ## 🛰 Multiple RTK 🧰 *(v2.7.1)*
 
-Voor een tuin met **meer dan één RTK-basisstation**. Geef elk basisstation een naam en wijs elke opgeslagen kaart toe aan het basisstation waarop hij is ingemeten, zodat het herstellen van een kaart het juiste basisstation koppelt voordat de maaier gaat maaien en zijn positie en heatmaps kloppen. Een tuin met één basisstation heeft dit nooit nodig.
+Voor een tuin met **meer dan één RTK-basisstation**. Geef elk basisstation een naam en wijs elke opgeslagen kaart toe aan het
+basisstation waarop hij is ingemeten, zodat het herstellen van een kaart het juiste basisstation koppelt voordat de maaier gaat maaien en zijn
+positie en heatmaps kloppen — en altijd alleen met de maaier op zijn laadstation *(v2.8.0)*. Elk basisstation krijgt ook
+een eigen uitlijning van de satellietfoto: druk bij elk basisstation één keer per luchtfotobron op **Luchtfoto uitlijnen**
+*(v2.8.0)*. Een tuin met één basisstation heeft dit nooit nodig.
 
 👉 **[RTK- en verbindingskaarten](RTK-and-Link-Heat-Maps-nl)**
 
@@ -81,17 +85,19 @@ Voor een tuin met **meer dan één RTK-basisstation**. Geef elk basisstation een
 
 Als de livecamera haar beeld verliest, verbindt ze vanzelf opnieuw, en Auto schakelt zelf tussen wifi en 4G. De niveaus die beide sturen stelt u hier in, **per maaier**, en ze worden op de Toolkit zelf opgeslagen, zodat elke browser en elk apparaat waarop u zich aanmeldt dezelfde niveaus gebruikt en een update ze bewaart. De standaardwaarden zijn precies wat de Toolkit deed voordat deze regelaars bestonden.
 
-- **Alleen wifi — opnieuw verbinden als het wifi-signaal minstens** (standaard -70 dBm). Verlaag het richting -95 dBm als uw maaier in een deel van de tuin met een zwak signaal werkt en de camera daar nooit vanzelf terugkwam.
+- **Alleen WiFi — opnieuw verbinden als het WiFi-signaal minstens** (standaard -70 dBm). Verlaag het richting -95 dBm als uw maaier in een deel van de tuin met een zwak signaal werkt en de camera daar nooit vanzelf terugkwam.
 - **Wacht op een minimum 4G-signaal vóór elke 4G-poging** (standaard uit: een verloren 4G-beeld wordt elke 5 seconden opnieuw geprobeerd). Zet het aan om elke poging te laten wachten op het 4G-niveau van de schuifregelaar die verschijnt.
-- **Auto — wifi verlaten voor 4G op**: **Verloren beelden** (standaard, 5 per seconde ten opzichte van de normale snelheid van het beeld) of **Wifi-signaal (dBm)**. Elke keuze toont zijn eigen schuifregelaar. Een beeld onder 3 beelden per seconde is altijd een reden om te schakelen.
-- **Auto — terug naar wifi als het wifi-signaal minstens** (standaard -70 dBm). Het blijft altijd minstens 5 dBm boven het verlaatniveau, zodat Auto niet heen en weer kan springen; de Toolkit zegt het wanneer hij er een verplaatst om de afstand te bewaren.
+- **Auto — WiFi verlaten voor 4G op**: **Verloren beelden** (standaard, 5 per seconde ten opzichte van de normale snelheid van het beeld) of **WiFi-signaal (dBm)**. Elke keuze toont zijn eigen schuifregelaar. Een beeld onder 3 beelden per seconde is altijd een reden om te schakelen.
+- **Auto — terug naar WiFi als het WiFi-signaal minstens** (standaard -70 dBm). Het blijft altijd minstens 5 dBm boven het verlaatniveau, zodat Auto niet heen en weer kan springen; de Toolkit zegt het wanneer hij er een verplaatst om de afstand te bewaren.
 
 Een live regel boven de regelaars toont het huidige wifi- en 4G-signaal van de maaier en, zolang een Auto-wifi-beeld loopt, zijn beeldsnelheid en verloren beelden, zodat u een niveau kiest met het echte getal voor u. **Standaardwaarden herstellen** zet één maaier terug naar het gedrag van vóór 2.1.5. dBm is signaalsterkte: dichter bij 0 is sterker, -65 dBm sterk, -95 dBm heel zwak.
 
 ## 🌍 Account ✅
 
 Log in vanuit **elke regio** — VS, Europa, Sydney, Hongkong — en er zit een knop **Uitloggen**
-in de kop om van regio of account te wisselen. Als je maaier niet in de lijst verschijnt, is de
+in de kop: **Uitloggen op dit apparaat** om van regio of account te wisselen, of **Uitloggen op alle apparaten**
+*(v2.8.0)* om in één keer elke sessie op je Lymow-account te beëindigen — de officiële app op elke telefoon, elke
+Toolkit en elke Home Assistant-add-on. Daarna logt iedereen opnieuw in met je wachtwoord. Als je maaier niet in de lijst verschijnt, is de
 regio bijna altijd de oorzaak. Zie **[Eerste keer starten en inloggen](First-Run-and-Sign-In-nl)**.
 
 ## 💡 Verlichting 🧰

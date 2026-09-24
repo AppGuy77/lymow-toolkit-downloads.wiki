@@ -53,8 +53,8 @@ loodi:
 - **Sydney**
 - **Hongkong**
 
-> **Niidukit ei kuvata?** Üheksal juhul kümnest on tegu vale piirkonnaga. Kasuta päises nuppu **Logi välja**
-> ja logi teise piirkonnaga uuesti sisse.
+> **Niidukit ei kuvata?** Üheksal juhul kümnest on tegu vale piirkonnaga. Vajuta päises **Logi välja** →
+> **Logi sellest seadmest välja** ja logi teise piirkonnaga uuesti sisse.
 
 ### E-post ja parool
 
@@ -104,8 +104,8 @@ sinu kinnitust ja ütleb, mis seda seal kaitseb:
 - **Kõik muu, sealhulgas iga Raspberry Pi**, seob selle selle masina riistvaraga — kopeeritud
   SD-kaart, kopeeritud kaust või varukoopia ei ava teises masinas midagi.
 
-Vaikimisi on see väljas. Salvestatud parooli eemaldamiseks eemalda märge järgmisel sisselogimisel või kasuta
-nuppu **Logi välja**. **Google'i ja Apple'i kontod ei saa seda kasutada** — parooli, mida salvestada, ei ole, nii et Google ja
+Vaikimisi on see väljas. Salvestatud parooli eemaldamiseks eemalda märge järgmisel sisselogimisel või kasuta **Logi välja** → **Logi sellest seadmest välja**.
+**Google'i ja Apple'i kontod ei saa seda kasutada** — parooli, mida salvestada, ei ole, nii et Google ja
 Apple küsivad uuesti umbes kord kuus.
 
 Kõike, mida keegi täieliku juurdepääsuga sellele arvutile lugeda saab, saab ta lugeda ka selle töötamise ajal; see

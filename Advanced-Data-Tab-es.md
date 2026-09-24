@@ -73,24 +73,37 @@ consumo de nube. Hay un interruptor para dejar de añadir filas y un 🗑 para b
 
 ## Registro de eventos 🧰
 
-Un historial con marca de tiempo de todo lo que importó:
+Un historial con fecha de todo lo que importó:
 
+- Cada **cambio en lo que está haciendo el robot** — iniciado, reanudado, en pausa, volviendo a la estación, en la estación,
+  cargando, carga completa, esperando, control remoto, actualizando — y **quién lo causó**: la parte del
+  Toolkit que envió la orden (qué botón, regla o protección), o **sin orden del Toolkit** cuando
+  lo hicieron la aplicación oficial, otro Toolkit en la misma cuenta o el propio robot. Un inicio hecho por la
+  programación propia del robot se identifica como tal cuando el robot lo informa. *(v2.8.0)*
+- Las líneas de inicio, reanudación y fin **nombran las zonas** — «2 de 5 zonas», «las 5 zonas» o «zonas aún no
+  informadas», seguido de una línea que las nombra en cuanto el robot lo hace — y unos marcadores de color permiten encontrarlas fácilmente:
+  🟢 iniciado, 🟡 en pausa, 🟣 reanudado.
 - Cada **pausa de seguridad, reanudación automática y reintento** — con la ubicación y las lecturas que
   lo desencadenaron.
 - Cada **error y aviso que reporta el robot, traducido a lenguaje claro** — «Sobrecorriente
   de cuchillas», «Robot atascado», «Señal RTK débil», etc.
 - **Eventos de conexión** — caídas del enlace, reconexiones y conflictos de cuenta («otra aplicación está
   usando esta cuenta»).
+- **Cambios de base RTK**, con los 4 últimos caracteres de cada número de serie y quién la cambió.
+
+Cada línea lleva su **fecha** además de la hora.
 
 **Se guarda en disco**, así que sobrevive a un reinicio, a una actualización o simplemente a cerrar el navegador — el
 registro que lees por la mañana aún tiene lo de anoche.
 
-Puedes activar o desactivar el flujo de errores/avisos; **las acciones de seguridad se registran siempre**.
+**Registrar eventos** activa o desactiva los códigos de error y aviso del robot; **todo lo demás se registra
+siempre** — inicios, paradas, acoplamientos, las órdenes propias del Toolkit y las acciones de seguridad. La v2.8.0 lo activó
+una vez para todos.
 Los códigos transitorios que oscilan durante el arranque (como «Location service init timeout») se registran
 con moderación para que no inunden la lista.
 
-**📋 Copiar** captura todo el registro con un toque — es lo más útil que puedes adjuntar a
-un [informe de error](Reporting-Bugs-and-Security-es).
+**📋 Copiar** captura lo que hay en pantalla; **⬇️ Descargar (.txt)** guarda todo el registro grabado como archivo de texto —
+es lo más útil que puedes adjuntar a un [informe de error](Reporting-Bugs-and-Security-es).
 
 ## Registros RTK 🧰
 
@@ -136,7 +149,7 @@ el robot.
 ## Qué enviar con un informe de error
 
 1. Tu **versión** (se muestra en la cabecera).
-2. La copia del **Registro de eventos**, abarcando el momento en que falló.
+2. El **Registro de eventos** — **⬇️ Descargar (.txt)** — abarcando el momento en que falló.
 3. Qué esperabas frente a qué ocurrió, y la hora a la que ocurrió.
 4. Si tiene que ver con RTK/enlace: una **exportación del registro RTK**.
 

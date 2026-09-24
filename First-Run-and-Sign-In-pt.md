@@ -53,8 +53,8 @@ criada:
 - **Sydney**
 - **Hong Kong**
 
-> **O robô não aparece?** Em nove de cada dez casos é a região errada. Use **Terminar sessão** no
-> cabeçalho e inicie sessão novamente com outra.
+> **O robô não aparece?** Em nove de cada dez casos é a região errada. Use **Terminar sessão** →
+> **Terminar sessão neste dispositivo** no cabeçalho e inicie sessão novamente com outra.
 
 ### E-mail e palavra-passe
 
@@ -103,7 +103,7 @@ primeiro confirmação e explica o que a protege aí:
 - **Tudo o resto, incluindo qualquer Raspberry Pi**, associa-a ao hardware dessa máquina — um cartão
   SD copiado, uma pasta copiada ou uma cópia de segurança não abrem nada noutra máquina.
 
-Está desativado por predefinição. Desmarque-o na próxima vez que iniciar sessão, ou use **Terminar sessão**, para remover a
+Está desativado por predefinição. Desmarque-o na próxima vez que iniciar sessão, ou use **Terminar sessão** → **Terminar sessão neste dispositivo**, para remover a
 palavra-passe guardada. **As contas Google e Apple não podem usar isto** — não há palavra-passe para guardar, por isso o Google e
 a Apple voltam a pedir cerca de uma vez por mês.
 

@@ -75,7 +75,9 @@ restaurá-las no mesmo robô ou noutro que possua.
 
 Para um jardim com **mais do que uma estação base RTK**. Dê um nome a cada base e atribua cada mapa guardado à
 base em que foi levantado, para que restaurar um mapa vincule a base certa antes de o robô cortar e a sua
-posição e os mapas de calor fiquem alinhados. Um jardim com uma só base nunca precisa disto.
+posição e os mapas de calor fiquem alinhados — sempre e só com o robô na sua estação *(v2.8.0)*. Cada base tem também
+o seu próprio alinhamento das imagens de satélite: prima **Alinhar imagens** em cada base, uma vez por fornecedor de imagens
+*(v2.8.0)*. Um jardim com uma só base nunca precisa disto.
 
 👉 **[Mapas de calor de RTK e da ligação](RTK-and-Link-Heat-Maps-pt)**
 
@@ -93,7 +95,9 @@ Uma linha ao vivo acima dos cursores mostra o sinal WiFi e 4G atual do cortador 
 ## 🌍 Conta ✅
 
 Inicie sessão a partir de **qualquer região** — EUA, Europa, Sydney, Hong Kong — e há um botão **Terminar sessão**
-no cabeçalho para mudar de região ou de conta. Se o seu robô não aparecer na lista, a
+no cabeçalho: **Terminar sessão neste dispositivo** para mudar de região ou de conta, ou **Terminar sessão em todos os dispositivos**
+*(v2.8.0)* para terminar de uma só vez todas as sessões da sua conta Lymow — a aplicação oficial em todos os telemóveis, todos os
+Toolkits e add-ons do Home Assistant. Depois, todos voltam a iniciar sessão com a sua palavra-passe. Se o seu robô não aparecer na lista, a
 região é quase sempre o motivo. Consulte **[Primeira execução e início de sessão](First-Run-and-Sign-In-pt)**.
 
 ## 💡 Luzes 🧰

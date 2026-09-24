@@ -73,7 +73,9 @@ Du använder nästan säkert fel compose-fil. Linux/NAS/Pi använder `docker-com
 ## 🔑 Inloggningsproblem
 
 **Min klippare dyker inte upp i listan.**
-Nio gånger av tio är det **fel region**. Använd **Logga ut** i sidhuvudet, och logga sedan in igen med **US**, **Europa**, **Sydney** eller **Hong Kong** — den som ditt Lymow-konto skapades i.
+Nio gånger av tio är det **fel region**. Använd **Logga ut** → **Logga ut från den här enheten** i sidhuvudet, och logga sedan in
+igen med **US**, **Europa**, **Sydney** eller **Hong Kong** — den som ditt Lymow-konto
+skapades i.
 
 **Logga in med Google eller Apple slutförs inte.**
 - Tittar du från en **telefon eller en annan dator**? Inloggningswebbläsaren körs på **Toolkit-datorn**, så telefonens lösenordshanterare kan inte fylla i automatiskt — skriv in lösenordet en gång.
@@ -233,7 +235,16 @@ I sannolikhetsordning:
 
 **Den pausar aldrig.** Bekräfta att vaktens huvudomkopplare är på i ⚙️-fönstret, och att Toolkit faktiskt är igång — vakterna fungerar bara medan det är det.
 
-**Slumpmässiga pauser, båda RTK-vakterna av, inget från den officiella appen, Återuppta fungerar alltid.** Det var motståndsregeln. Klipparen rapporterar ”fast – tar sig loss” varje gång den backar och svänger för att komma förbi något, och alla versioner före v2.2.3 pausade den i samma ögonblick som det tillståndet dök upp — och avbröt därmed en manöver som klipparen hade klarat själv — och med automatisk återupptagning av stod den sedan pausad utan felkod (alltså utan app-avisering). Platser med dålig RTK gör det värre: där viker klipparen av och slirar mer. Sedan v2.2.3 ger regeln först klipparen **30 sekunder** att ta sig loss själv, som den officiella appen gör. Uppdatera och öppna sedan händelseloggen: varje rad **Klippning pausad** säger nu **vem som pausade** — Toolkit (och vilken regel, vakt eller knapp), eller ”inte beordrat av Toolkit”, vilket betyder att klipparen pausade själv eller att en annan app gjorde det. Den raden är det första att läsa vid varje oväntad paus.
+**Slumpmässiga pauser, båda RTK-vakterna av, inget från den officiella appen, Återuppta fungerar alltid.** Det var
+motståndsregeln. Klipparen rapporterar ”fast – tar sig loss” varje gång den backar och svänger för att komma förbi
+något, och alla versioner före v2.2.3 pausade den i samma ögonblick som det tillståndet dök upp — och avbröt därmed en
+manöver som klipparen hade klarat själv — och med automatisk återupptagning av stod den sedan pausad utan
+felkod (alltså utan app-avisering). Platser med dålig RTK gör det värre: där viker klipparen av och slirar mer.
+Sedan v2.2.3 ger regeln först klipparen **30 sekunder** att ta sig loss själv, som den officiella
+appen gör. Uppdatera och öppna sedan händelseloggen: varje rad **Klippningen har pausats** (🟡) säger **vem som pausade**
+— Toolkit (och vilken regel, vakt eller knapp), eller ”inte beordrat av Toolkit”, vilket betyder att
+klipparen pausade själv eller att en annan app gjorde det. Sedan v2.8.0 säger varje start (🟢) och återupptagning (🟣) detsamma. Den raden är det första att läsa vid varje
+oväntad paus.
 
 ## 🎮 Fjärrstyrningen avslutade min klippning
 
@@ -280,6 +291,7 @@ Något gick fel med installationen eller containerbygget. Installera om från de
 
 ## Fortfarande fast?
 
-1. Ta fram din **version** (sidhuvudet) och en **📋 Kopiera** av **Händelseloggen** från **[Avancerade data](Advanced-Data-Tab-sv)**.
+1. Ta fram din **version** (sidhuvudet) och **Händelseloggen** — **⬇️ Ladda ner (.txt)** — från
+   **[Avancerade data](Advanced-Data-Tab-sv)**.
 2. Fråga i [Facebook-gruppen](https://www.facebook.com/share/g/1Jc7YfPStf/), eller öppna ett [ärende](https://github.com/AppGuy77/lymow-toolkit-downloads/issues/new/choose).
 3. **Klistra inte in** din kontoinloggning eller råa kart-/GPS-data någonstans offentligt.

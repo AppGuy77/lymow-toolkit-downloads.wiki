@@ -75,7 +75,9 @@ les restaurer sur la même tondeuse ou sur une autre vous appartenant.
 
 Pour un jardin doté de **plus d'une station de base RTK**. Nommez chaque base et attribuez chaque carte enregistrée à la
 base sur laquelle elle a été relevée, pour que la restauration d'une carte lie la bonne base avant que la tondeuse ne tonde et que sa
-position et ses cartes de chaleur s'alignent. Un jardin à base unique n'en a jamais besoin.
+position et ses cartes de chaleur s'alignent — et uniquement avec la tondeuse sur sa station *(v2.8.0)*. Chaque base a aussi
+son propre alignement de l'imagerie satellite : appuyez sur **Aligner l'imagerie** pour chaque base, une fois par fournisseur d'imagerie
+*(v2.8.0)*. Un jardin à base unique n'en a jamais besoin.
 
 👉 **[Cartes de chaleur RTK et de liaison](RTK-and-Link-Heat-Maps-fr)**
 
@@ -93,7 +95,9 @@ Une ligne en direct au-dessus des curseurs montre le signal Wi-Fi et 4G actuel d
 ## 🌍 Compte ✅
 
 Connectez-vous depuis **n'importe quelle région** — États-Unis, Europe, Sydney, Hong Kong — et un bouton **Se déconnecter**
-dans l'en-tête permet de changer de région ou de compte. Si votre tondeuse n'apparaît pas dans la liste, la
+dans l'en-tête propose **Se déconnecter de cet appareil** pour changer de région ou de compte, ou **Se déconnecter de tous les appareils**
+*(v2.8.0)* pour mettre fin d'un coup à toutes les sessions de votre compte Lymow — l'application officielle sur chaque téléphone, chaque
+Toolkit et chaque module complémentaire Home Assistant. Chacun doit ensuite se reconnecter avec votre mot de passe. Si votre tondeuse n'apparaît pas dans la liste, la
 région en est presque toujours la cause. Voir **[Premier démarrage et connexion](First-Run-and-Sign-In-fr)**.
 
 ## 💡 Feux 🧰

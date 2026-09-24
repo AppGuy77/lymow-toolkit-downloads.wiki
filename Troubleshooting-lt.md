@@ -90,7 +90,7 @@ macOS/Windows Docker Desktop naudoja `docker-compose.desktop.yml`. Žr.
 ## 🔑 Prisijungimo problemos
 
 **Mano vejapjovė nerodoma sąraše.**
-Devyniais atvejais iš dešimties kaltas **neteisingas regionas**. Antraštėje spauskite **Atsijungti**, tada prisijunkite
+Devyniais atvejais iš dešimties kaltas **neteisingas regionas**. Antraštėje spauskite **Atsijungti** → **Atsijungti šiame įrenginyje**, tada prisijunkite
 iš naujo pasirinkę **US**, **Europa**, **Sidnėjus** arba **Honkongas** — tą, kuriame buvo sukurta jūsų Lymow
 paskyra.
 
@@ -337,7 +337,16 @@ su ta vieta, neturi griežtesnio nustatymo — griežčiausias visada laimi.
 **Ji niekada nepristabdoma.** Įsitikinkite, kad ⚙️ lange įjungtas pagrindinis apsaugos jungiklis ir kad Toolkit
 iš tikrųjų veikia — apsaugos veikia tik tol, kol veikia jis.
 
-**Atsitiktiniai pristabdymai, abu RTK sargai išjungti, nieko iš oficialios programėlės, Tęsti visada veikia.** Tai buvo pasipriešinimo taisyklė. Vejapjovė praneša „įstrigo – laisvinasi“ kaskart, kai pavažiuoja atgal ir pasisuka, kad kažką apvažiuotų, ir kiekviena versija iki v2.2.3 ją pristabdydavo tą pačią akimirką, kai ši būsena atsirasdavo — nutraukdama manevrą, kurį vejapjovė būtų užbaigusi pati — ir, išjungus automatinį tęsimą, ji likdavo pristabdyta be gedimo kodo (taigi be programėlės pranešimo). Vietos su prastu RTK viską pablogina: ten vejapjovė labiau nukrypsta ir slysta. Nuo v2.2.3 taisyklė pirmiausia suteikia vejapjovei **30 sekundžių** išsilaisvinti pačiai, kaip daro oficiali programėlė. Atnaujinkite ir atidarykite įvykių žurnalą: kiekviena eilutė **Pjovimas pristabdytas** dabar pasako, **kas pristabdė** — Toolkit (ir kuri taisyklė, sargas ar mygtukas) arba „Toolkit nenurodė“, o tai reiškia, kad vejapjovė pristabdė pati arba tai padarė kita programėlė. Ši eilutė yra pirmas dalykas, kurį reikia perskaityti esant bet kokiam netikėtam pristabdymui.
+**Atsitiktiniai pristabdymai, abu RTK sargai išjungti, nieko iš oficialios programėlės, Tęsti visada veikia.** Tai buvo
+pasipriešinimo taisyklė. Vejapjovė praneša „įstrigo – laisvinasi“ kaskart, kai pavažiuoja atgal ir pasisuka, kad kažką
+apvažiuotų, ir kiekviena versija iki v2.2.3 ją pristabdydavo tą pačią akimirką, kai ši būsena atsirasdavo — nutraukdama
+manevrą, kurį vejapjovė būtų užbaigusi pati — ir, išjungus automatinį tęsimą, ji likdavo pristabdyta
+be gedimo kodo (taigi be programėlės pranešimo). Vietos su prastu RTK viską pablogina: ten vejapjovė labiau nukrypsta ir
+slysta. Nuo v2.2.3 taisyklė pirmiausia suteikia vejapjovei **30 sekundžių** išsilaisvinti pačiai, kaip daro oficiali
+programėlė. Atnaujinkite ir atidarykite įvykių žurnalą: kiekviena eilutė **Pjovimas pristabdytas** (🟡) pasako, **kas pristabdė**
+— Toolkit (ir kuri taisyklė, sargas ar mygtukas) arba „ne pagal Toolkit komandą“, o tai reiškia, kad
+vejapjovė pristabdė pati arba tai padarė kita programėlė. Nuo v2.8.0 tą patį nurodo ir kiekviena pradžia (🟢) bei kiekvienas tęsimas (🟣). Ši eilutė yra pirmas dalykas, kurį reikia perskaityti esant bet kokiam
+netikėtam pristabdymui.
 
 ## 🎮 Nuotolinis valdymas nutraukė mano pjovimą
 
@@ -405,7 +414,7 @@ problema kartojasi, [praneškite apie ją](Reporting-Bugs-and-Security-lt).
 
 ## Vis dar nepavyksta?
 
-1. Pasižymėkite savo **versiją** (antraštėje) ir **📋 Kopijuoti** **Įvykių žurnalą** iš
+1. Pasižymėkite savo **versiją** (antraštėje) ir atsisiųskite **Įvykių žurnalą** — **⬇️ Atsisiųsti (.txt)** — iš
    **[Išplėstinių duomenų](Advanced-Data-Tab-lt)**.
 2. Paklauskite [Facebook grupėje](https://www.facebook.com/share/g/1Jc7YfPStf/) arba sukurkite
    [pranešimą apie problemą](https://github.com/AppGuy77/lymow-toolkit-downloads/issues/new/choose).

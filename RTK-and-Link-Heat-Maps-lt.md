@@ -17,6 +17,18 @@ Jei naudojate **daugiau nei vieną RTK bazinę stotį** — antrą tolimai sklyp
 - Jis išvardija jūsų **bazes**. Ta, kurią praneša vejapjovė, jau yra sąraše — suteikite jai **pavadinimą**, kurį atpažinsite (serijos numerių laukai pakankamai platūs, kad juos būtų galima perskaityti). Kitas pridėkite nurodydami serijos numerį ir pavadinimą.
 - Jis leidžia **priskirti kiekvieną išsaugotą žemėlapį bazei**. Kiekvienas žemėlapis, kurio **atsarginę kopiją padarote per Toolkit**, pažymimas baze, su kuria jis buvo sudarytas, todėl užsipildo pats; senesnius žemėlapius vieną kartą nustatote rankiniu būdu.
 - **Atkuriant**, taip pat **kaskart perjungiant žemėlapį kelių žemėlapių pjovimo eigoje**, Toolkit **susieja žemėlapio bazę prieš vejapjovei pradedant pjauti**, todėl jos padėtis ir abu šilumos žemėlapiai sutampa.
+- Bazė perjungiama tik **vejapjovei esant savo stotelėje** *(v2.8.0)*: atkūrimas ne stotelėje
+  atmetamas su pranešimu, o kelių žemėlapių pjovimas pirmiausia pasiunčia vejapjovę namo — perjungus bazę vejoje
+  vejapjovė galėtų atsidurti už savo žemėlapio ribų.
+- **Palydovinis vaizdas kiekvienai bazei** *(v2.8.0)*. Kiekviena bazė jūsų žemėlapius ant palydovinės nuotraukos padeda šiek tiek
+  kitaip, todėl kiekviena bazė turi **savo vaizdo sulygiavimą kiekvienam vaizdų teikėjui**. Kiekvienoje bazės eilutėje
+  nurodoma, ar ji sulygiuota ekrane rodomam teikėjui, o **Sulygiuoti vaizdą** padaro dabartinio vejapjovės žemėlapio atsarginę
+  kopiją, įkelia vieną iš tos bazės žemėlapių (vejapjovei esant stotelėje) ir atidaro atrakintą žemėlapį su pranešimo juosta: nuvilkite
+  nuotrauką į vietą ir paspauskite **🔒 Užrakinti vaizdą**. Tada pasiūloma pereiti prie kitos bazės arba grąžinti įprastą
+  žemėlapį. Perjungus bazę, sulygiavimas persijungia savaime — taip pat ir Parko režime, kur vaizdas seka
+  pasirinktos vejapjovės bazę, o visų kitų vejapjovių kontūrai atitinkamai perstumiami. Dar nesulygiuota bazė
+  naudoja vietos sulygiavimą; iki v2.8.0 turėtas sulygiavimas išlaikomas bazei, su kuria tuo metu buvo vejapjovė.
+- Šiame puslapyje rodomas kiekvienos bazės **visas serijos numeris**; įvykių žurnale rodomi tik paskutiniai 4 jo simboliai.
 - Žemėlapis, kuriam **nepriskirta jokia bazė**, palieka bazę, kurią vejapjovė naudoja dabar — vienos bazės kieme niekas nesikeičia, ten šio puslapio apskritai niekada nereikia.
 
 Tai susiję tik su tuo, *kurios* bazės vejapjovė klausosi. Kur ta bazė *pasiekiama*, rodo žemiau esantis **Ryšio** žemėlapis.

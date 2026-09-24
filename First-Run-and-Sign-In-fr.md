@@ -53,8 +53,8 @@ a été créé :
 - **Sydney**
 - **Hong Kong**
 
-> **La tondeuse n'apparaît pas ?** Neuf fois sur dix, c'est la mauvaise région. Utilisez **Se déconnecter** dans
-> l'en-tête et reconnectez-vous avec une autre région.
+> **La tondeuse n'apparaît pas ?** Neuf fois sur dix, c'est la mauvaise région. Utilisez **Se déconnecter** →
+> **Se déconnecter de cet appareil** dans l'en-tête et reconnectez-vous avec une autre région.
 
 ### E-mail et mot de passe
 
@@ -104,7 +104,7 @@ donc d'abord confirmation et vous indique ce qui le protège à cet endroit :
 - **Tout le reste, y compris chaque Raspberry Pi**, le lie au matériel de cette machine — une carte SD
   copiée, un dossier copié ou une sauvegarde n'ouvre rien sur une autre machine.
 
-C'est désactivé par défaut. Décochez la case à votre prochaine connexion, ou utilisez **Se déconnecter**, pour supprimer le mot de passe
+C'est désactivé par défaut. Décochez la case à votre prochaine connexion, ou utilisez **Se déconnecter** → **Se déconnecter de cet appareil**, pour supprimer le mot de passe
 enregistré. **Les comptes Google et Apple ne peuvent pas l'utiliser** — il n'y a pas de mot de passe à enregistrer, Google et Apple
 redemandent donc environ une fois par mois.
 

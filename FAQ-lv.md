@@ -129,8 +129,9 @@ neminas. Pārtraukta pļaušana neskaitās.
 
 **Kāpēc satelīta fotoattēls ir nobīdīts attiecībā pret manām zonām?**
 Satelītattēli parasti ir nobīdīti par pāris metriem. Izmantojiet **🔓 Bloķēt / izlīdzināt attēlu**, lai pārvilktu
-*fotoattēlu* vietā — **jūsu zonas nekad nepārvietojas**. Salāgojums ir viens iestatījums katrai vietai, kopīgs
-visiem tur esošajiem pļāvējiem, katrai pārlūkprogrammai un kameru minikartēm.
+*fotoattēlu* vietā — **jūsu zonas nekad nepārvietojas**. Salāgojums ir viens iestatījums katrai vietai un attēlu
+pakalpojumu sniedzējam, kopīgs visiem tur esošajiem pļāvējiem, katrai pārlūkprogrammai un kameru minikartēm. Ja ir divas vai vairāk RTK
+bāzes, katrai bāzei ir savs salāgojums: **Iestatījumi → Multiple RTK → Salāgot attēlu** *(v2.8.0)*.
 
 **Vai varu vienā reizē pļaut zonas no divām dažādām kartēm?**
 Jā — **Izmantot vairākas kartes**. Abām kartēm jābūt vienai un tai pašai stacijai un RTK bāzes stacijai. Oficiālā lietotne
@@ -145,7 +146,7 @@ Pļaušanas secība piedāvā **Vispirms vidus**, **Vispirms perimetrs** un **Ti
 **[Pļaušanas iestatījumi](Cutting-Settings-Explained-lv)**.
 
 **Vai varu eksportēt savus datus?**
-Jā — RTK žurnāli eksportējas CSV/TXT formātā, Notikumu žurnālam ir **📋 Kopēt**, un kartes rezerves kopijas var
+Jā — RTK žurnāli eksportējas CSV/TXT formātā, Notikumu žurnālam ir **📋 Kopēt** un **⬇️ Lejupielādēt (.txt)**, un kartes rezerves kopijas var
 lejupielādēt kā `.zip` no datora pārlūkprogrammas.
 
 ---

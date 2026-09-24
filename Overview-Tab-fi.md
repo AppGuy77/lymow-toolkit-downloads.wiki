@@ -57,9 +57,12 @@ Oikeat RTK-alueesi piirrettyinä satelliitti- tai katukartan päälle.
   hitaalla yhteydellä. Sama valinta koskee kameranäkymien pikkukarttaa.
 - **🔓 Lukitse / kohdista kuva** — satelliittikuvat ovat yleensä noin metrin verran väärässä paikassa. Avaa lukitus,
   **vedä kuvaa**, kunnes se on kohdakkain oikeiden alueidesi kanssa, ja lukitse se uudelleen. **Alueesi
-  eivät koskaan liiku — vain taustakuva liikkuu**. Kohdistus on **yksi asetus sijaintia kohden**:
-  kaikki sen pihan leikkurit, jokainen selain, kameran pienoiskartat ja puhelinlinkki käyttävät samaa (leikkuri,
-  jolla ei ole sijaintia, jakaa yhden kohdistuksen koko tilille).
+  eivät koskaan liiku — vain taustakuva liikkuu**. Kohdistus on **yksi asetus sijaintia ja
+  satelliittikuvapalvelua kohden**: kaikki sen pihan leikkurit, jokainen selain, kameran pienoiskartat ja puhelinlinkki käyttävät
+  samaa (leikkuri, jolla ei ole sijaintia, jakaa yhden kohdistuksen koko tilille). Jos
+  **RTK-tukiasemia on kaksi tai enemmän**, jokainen tukiasema saa oman kohdistuksensa *(v2.8.0)* — katso
+  **[Useita RTK-tukiasemia](RTK-and-Link-Heat-Maps-fi)**; lukon vieressä oleva teksti kertoo silloin, mille tukiasemalle kuva on
+  kohdistettu.
 - Leikkuri, latausasema ja RTK-tukiasema piirretään **todellisessa koossaan** (leikkuri on 22 tuumaa
   leveä) ja pysyvät oikean kokoisina, kun zoomaat. Leikkuri liukuu pehmeästi GPS-päivitysten välillä
   sen sijaan, että hyppisi.

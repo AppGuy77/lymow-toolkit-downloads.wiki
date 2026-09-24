@@ -73,7 +73,11 @@ jas atkurti į tą pačią vejapjovę arba į kitą, kuri jums priklauso.
 
 ## 🛰 Multiple RTK 🧰 *(v2.7.1)*
 
-Skirta kiemui su **daugiau nei viena RTK bazine stotimi**. Pavadinkite kiekvieną bazę ir priskirkite kiekvieną išsaugotą žemėlapį bazei, su kuria jis buvo sudarytas, kad atkuriant žemėlapį būtų susieta tinkama bazė prieš vejapjovei pradedant pjauti, o jos padėtis ir šilumos žemėlapiai sutaptų. Kiemui su viena baze to niekada nereikia.
+Skirta kiemui su **daugiau nei viena RTK bazine stotimi**. Pavadinkite kiekvieną bazę ir priskirkite kiekvieną išsaugotą žemėlapį
+bazei, su kuria jis buvo sudarytas, kad atkuriant žemėlapį būtų susieta tinkama bazė prieš vejapjovei pradedant pjauti, o jos
+padėtis ir šilumos žemėlapiai sutaptų — tai daroma tik vejapjovei esant savo stotelėje *(v2.8.0)*. Kiekviena bazė taip pat turi
+savo palydovinio vaizdo sulygiavimą: prie kiekvienos bazės paspauskite **Sulygiuoti vaizdą** po vieną kartą kiekvienam vaizdų teikėjui
+*(v2.8.0)*. Kiemui su viena baze to niekada nereikia.
 
 👉 **[RTK ir ryšio žemėlapiai](RTK-and-Link-Heat-Maps-lt)**
 
@@ -90,8 +94,10 @@ Tiesioginė eilutė virš slankiklių rodo dabartinį vejapjovės WiFi ir 4G sig
 
 ## 🌍 Paskyra ✅
 
-Prisijunkite iš **bet kurio regiono** — JAV, Europos, Sidnėjaus, Honkongo — o antraštėje yra **Atsijungti** mygtukas
-regionui ar paskyrai pakeisti. Jei jūsų vejapjovė nepasirodo sąraše,
+Prisijunkite iš **bet kurio regiono** — JAV, Europos, Sidnėjaus, Honkongo — o antraštėje yra **Atsijungti** mygtukas:
+**Atsijungti šiame įrenginyje** — regionui ar paskyrai pakeisti, arba **Atsijungti visuose įrenginiuose**
+*(v2.8.0)* — kad iš karto būtų užbaigti visi jūsų Lymow paskyros seansai: oficiali programėlė kiekviename telefone, kiekvienas
+Toolkit ir Home Assistant priedas. Tada visur reikės iš naujo prisijungti su jūsų slaptažodžiu. Jei jūsų vejapjovė nepasirodo sąraše,
 priežastis beveik visada yra regionas. Žr. **[Pirmasis paleidimas ir prisijungimas](First-Run-and-Sign-In-lt)**.
 
 ## 💡 Šviesos 🧰

@@ -130,8 +130,9 @@ hat. Sie rät nie. Ein unterbrochener Mähvorgang zählt nicht.
 
 **Warum ist das Satellitenbild gegenüber meinen Zonen verschoben?**
 Satellitenbilder liegen in der Regel um ein paar Meter daneben. Nutze **🔓 Sperren / Luftbild ausrichten**, um das
-*Foto* an die richtige Stelle zu ziehen — **deine Zonen bewegen sich nie**. Die Ausrichtung ist eine Einstellung pro
-Standort, die alle Mäher dort, jeder Browser und die Kamera-Minikarten gemeinsam nutzen.
+*Foto* an die richtige Stelle zu ziehen — **deine Zonen bewegen sich nie**. Die Ausrichtung ist eine Einstellung pro Standort und
+Luftbild-Anbieter, die alle Mäher dort, jeder Browser und die Kamera-Minikarten gemeinsam nutzen. Mit zwei oder mehr
+RTK-Basen bekommt jede Basis ihre eigene: **Einstellungen → Multiple RTK → Luftbild ausrichten** *(v2.8.0)*.
 
 **Kann ich Zonen aus zwei verschiedenen Karten in einem Durchgang mähen?**
 Ja — **Mehrere Karten verwenden**. Beide Karten müssen dieselbe Ladestation und dieselbe RTK-Basisstation
@@ -146,7 +147,7 @@ Die Mähreihenfolge bietet **Innenfläche zuerst**, **Rand zuerst** und **Nur In
 **[Schnitteinstellungen](Cutting-Settings-Explained-de)**.
 
 **Kann ich meine Daten exportieren?**
-Ja — RTK-Logs lassen sich als CSV/TXT exportieren, das Ereignisprotokoll hat ein **📋 Kopieren**, und
+Ja — RTK-Logs lassen sich als CSV/TXT exportieren, das Ereignisprotokoll hat **📋 Kopieren** und **⬇️ Herunterladen (.txt)**, und
 Kartensicherungen können in einem Desktop-Browser als `.zip` heruntergeladen werden.
 
 ---

@@ -12,7 +12,7 @@ der er en formular, der guider dig igennem.
 1. **Din version** — vist i dashboardets sidehoved.
 2. **Din platform** — Windows `.msi`, macOS, Linux, Docker eller Home Assistant-add-on'et.
 3. **Hvad du forventede** kontra **hvad der skete**, og omtrent hvornår.
-4. **Hændelsesloggen.** Gå til **[Avancerede data](Advanced-Data-Tab-da)** → Hændelseslog → **📋 Kopiér**,
+4. **Hændelsesloggen.** Gå til **[Avancerede data](Advanced-Data-Tab-da)** → Hændelseslog → **⬇️ Download (.txt)**,
    for det tidsrum, hvor det gik galt. Det er langt det mest nyttige, du kan vedhæfte.
 5. Ved problemer med RTK, forbindelse eller „den gik offline“: en **RTK-logeksport** (CSV eller TXT) og
    **droploggen** fra Forbindelsesvarmekortets ⚙️ — se

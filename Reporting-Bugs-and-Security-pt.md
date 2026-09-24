@@ -12,7 +12,7 @@ há um formulário que o guia passo a passo.
 1. **A sua versão** — mostrada no cabeçalho do painel.
 2. **A sua plataforma** — Windows `.msi`, macOS, Linux, Docker ou o add-on do Home Assistant.
 3. **O que esperava** vs. **o que aconteceu**, e mais ou menos quando.
-4. **O Registo de eventos.** Vá a **[Dados avançados](Advanced-Data-Tab-pt)** → Registo de eventos → **📋 Copiar**,
+4. **O Registo de eventos.** Vá a **[Dados avançados](Advanced-Data-Tab-pt)** → Registo de eventos → **⬇️ Transferir (.txt)**,
    abrangendo o momento em que correu mal. É de longe a coisa mais útil que pode anexar.
 5. Para problemas de RTK, de ligação ou de «ficou offline»: uma **exportação do registo RTK** (CSV ou TXT) e o
    **registo de quedas** do ⚙️ do Calor da ligação — consulte

@@ -24,6 +24,18 @@ die Heatmaps an der falschen Stelle einzeichnen.
   mit der Basis versehen, auf der sie erstellt wurde, sie füllt sich also von selbst aus; ältere Karten stellst du einmal von Hand ein.
 - Bei einer **Wiederherstellung** und bei **jedem Wechsel in einem Lauf mit mehreren Karten** **bindet das Toolkit die Basis der
   Karte, bevor der Mäher mäht**, sodass seine Position und beide Heatmaps zusammenpassen.
+- Die Basis wird nur gewechselt, **während der Mäher auf seiner Ladestation steht** *(v2.8.0)*: Eine Wiederherstellung abseits der Ladestation wird
+  mit einer Meldung abgelehnt, und ein Lauf mit mehreren Karten schickt den Mäher zuerst nach Hause — ein Basiswechsel draußen auf dem Rasen
+  könnte ihn außerhalb seiner Karte landen lassen.
+- **Satellitenbild pro Basis** *(v2.8.0)*. Jede Basis legt deine Karten ein wenig anders auf das Satellitenfoto,
+  deshalb bekommt jede Basis ihre **eigene Luftbild-Ausrichtung für jeden Luftbild-Anbieter**. Jede Basiszeile
+  zeigt, ob sie für den Anbieter auf dem Bildschirm ausgerichtet ist, und **Luftbild ausrichten** sichert die aktuelle Karte des Mähers,
+  lädt eine der Karten dieser Basis (Mäher auf seiner Ladestation) und öffnet die Karte entsperrt mit einem Banner: Zieh das
+  Foto an die richtige Stelle und drücke **🔒 Luftbild sperren**. Danach bietet es die nächste Basis an oder lädt auf Wunsch deine übliche
+  Karte zurück. Ein Basiswechsel wechselt die Ausrichtung von selbst — auch im Flottenmodus, wo das Luftbild der Basis des
+  ausgewählten Mähers folgt und die Umrisse aller anderen Mäher passend verschoben werden. Eine Basis, die du nicht ausgerichtet hast,
+  nutzt die Ausrichtung des Standorts; die, die du vor v2.8.0 hattest, bleibt für die Basis erhalten, auf der der Mäher war.
+- Diese Seite zeigt die **vollständige Seriennummer** jeder Basis; das Ereignisprotokoll zeigt nur ihre letzten 4 Zeichen.
 - Eine Karte mit **keiner zugewiesenen Basis** behält die Basis, auf der der Mäher gerade ist — für einen
   Garten mit nur einer Basis ändert sich nichts, dort brauchst du diese Seite überhaupt nie.
 

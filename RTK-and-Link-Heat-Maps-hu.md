@@ -15,6 +15,18 @@ A **Beállítások → Multiple RTK** ezt oldja meg:
 - Felsorolja a **bázisait**. Az, amelyet a fűnyíró jelent, már ott van – adjon neki egy **nevet**, amelyet felismer (a sorozatszám-mezők elég szélesek ahhoz, hogy olvashatók legyenek). A többit sorozatszám és név alapján adja hozzá.
 - Lehetővé teszi, hogy **minden mentett térképet hozzárendeljen egy bázishoz**. Minden térkép, amelyről **a Toolkitben biztonsági mentést készít**, meg van jelölve azzal a bázissal, amelyen készült, így magától kitöltődik; a régebbi térképeket egyszer, kézzel állítja be.
 - **Visszaállításkor**, és egy **többtérképes futtatás minden váltásakor** a Toolkit **beköti a térkép bázisát, mielőtt a fűnyíró nyírni kezdene**, így a fűnyíró helyzete és mindkét hőtérkép a helyükre illeszkedik.
+- A Toolkit csak **akkor vált bázist, amikor a fűnyíró a töltőállomásán áll** *(v2.8.0)*: a töltőállomástól távol kért
+  visszaállítást egy üzenettel elutasítja, a többtérképes futtatás pedig előbb hazaküldi a fűnyírót – ha kint a gyepen
+  váltana bázist, a fűnyíró a térképén kívülre kerülhetne.
+- **Műholdkép bázisonként** *(v2.8.0)*. Minden bázis kissé másképp helyezi el a térképeit a műholdképen,
+  ezért minden bázis **saját műholdkép-igazítást kap minden műholdkép-szolgáltatóhoz**. Minden bázissor
+  jelzi, hogy igazítva van-e a képernyőn látható szolgáltatóhoz, a **Műholdkép igazítása** pedig biztonsági mentést készít a fűnyíró jelenlegi
+  térképéről, betölti az adott bázis egyik térképét (a fűnyíró a töltőállomásán áll), és feloldva nyitja meg a térképet egy szalaggal: húzza a
+  képet a helyére, és nyomja meg a **🔒 Műholdkép rögzítése** gombot. Ezután felajánlja a következő bázist, vagy a szokásos térkép
+  visszaállítását. A bázisváltás magától átváltja az igazítást – Flottamódban is, ahol a műholdkép a kiválasztott
+  fűnyíró bázisát követi, és az összes többi fűnyíró körvonalai ehhez igazodva eltolódnak. Egy még nem igazított bázis
+  a helyszín igazítását használja; a v2.8.0 előtti igazítás annál a bázisnál marad meg, amelyen a fűnyíró akkor volt.
+- Ez az oldal minden bázis **teljes sorozatszámát** mutatja; az eseménynapló csak az utolsó 4 karakterét.
 - Egy térkép, amelyhez **nincs bázis rendelve**, megtartja azt a bázist, amelyen a fűnyíró most van – egyetlen bázissal rendelkező kertben semmi nem változik, ahol erre az oldalra egyáltalán nincs szükség.
 
 Ez csak arról szól, hogy *melyik* bázisra hallgat a fűnyíró. Hogy az a bázis hol *érhető el*, azt az alábbi **Kapcsolati hőtérkép** mutatja.

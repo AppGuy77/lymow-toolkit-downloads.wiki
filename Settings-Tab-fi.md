@@ -74,7 +74,11 @@ palauttaa ne samaan leikkuriin tai toiseen omistamaasi leikkuriin.
 
 ## 🛰 Multiple RTK 🧰 *(v2.7.1)*
 
-Pihalle, jossa on **useampi kuin yksi RTK-tukiasema**. Nimeä kukin tukiasema ja liitä kukin tallennettu kartta siihen tukiasemaan, jolla se kartoitettiin, jotta kartan palauttaminen sitoo oikean tukiaseman ennen kuin leikkuri leikkaa ja sen sijainti ja lämpökartat osuvat kohdalleen. Yhden tukiaseman piha ei koskaan tarvitse tätä.
+Pihalle, jossa on **useampi kuin yksi RTK-tukiasema**. Nimeä kukin tukiasema ja liitä kukin tallennettu kartta siihen
+tukiasemaan, jolla se kartoitettiin, jotta kartan palauttaminen sitoo oikean tukiaseman ennen kuin leikkuri leikkaa ja sen
+sijainti ja lämpökartat osuvat kohdalleen — aina vain leikkurin ollessa latausasemalla *(v2.8.0)*. Jokainen tukiasema saa myös
+oman satelliittikuvan kohdistuksensa: paina kunkin tukiaseman **Kohdista satelliittikuva** -painiketta kerran kutakin satelliittikuvapalvelua kohden
+*(v2.8.0)*. Yhden tukiaseman piha ei koskaan tarvitse tätä.
 
 👉 **[RTK- ja yhteyskartat](RTK-and-Link-Heat-Maps-fi)**
 
@@ -91,9 +95,11 @@ Liukusäätimien yläpuolella oleva live-rivi näyttää leikkurin nykyisen WiFi
 
 ## 🌍 Tili ✅
 
-Kirjaudu sisään **miltä tahansa alueelta** — USA, Eurooppa, Sydney, Hongkong — ja otsikossa on
-**Kirjaudu ulos** -painike alueen tai tilin vaihtamiseen. Jos leikkurisi ei näy luettelossa, syy on lähes aina
-alue. Katso **[Ensimmäinen käyttökerta ja kirjautuminen](First-Run-and-Sign-In-fi)**.
+Kirjaudu sisään **miltä tahansa alueelta** — USA, Eurooppa, Sydney, Hongkong — ja otsikossa on **Kirjaudu ulos** -painike:
+**Kirjaudu ulos tältä laitteelta** vaihtaaksesi alueen tai tilin, tai **Kirjaudu ulos kaikilta laitteilta**
+*(v2.8.0)* päättääksesi kerralla jokaisen Lymow-tilisi istunnon — virallisen sovelluksen jokaisessa puhelimessa, jokaisen
+Toolkitin ja Home Assistant -lisäosan. Niissä kaikissa kirjaudutaan sen jälkeen uudelleen sisään salasanallasi. Jos leikkurisi ei näy luettelossa, syy on
+lähes aina alue. Katso **[Ensimmäinen käyttökerta ja kirjautuminen](First-Run-and-Sign-In-fi)**.
 
 ## 💡 Valot 🧰
 

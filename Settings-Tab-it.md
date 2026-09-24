@@ -73,7 +73,11 @@ ripristinarli sullo stesso robot o su un altro che possiedi.
 
 ## 🛰 Multiple RTK 🧰 *(v2.7.1)*
 
-Per un giardino con **più di una stazione base RTK**. Dai un nome a ciascuna base e assegna ogni mappa salvata alla base su cui è stata rilevata, così ripristinare una mappa vincola la base giusta prima che il robot tagli e la sua posizione e le mappe di calore si allineano. Un giardino con una sola base non ne ha mai bisogno.
+Per un giardino con **più di una stazione base RTK**. Dai un nome a ciascuna base e assegna ogni mappa salvata alla
+base su cui è stata rilevata, così ripristinare una mappa vincola la base giusta prima che il robot tagli e la sua
+posizione e le mappe di calore si allineano — sempre e solo con il robot sulla base di ricarica *(v2.8.0)*. Ogni base ha
+anche il proprio allineamento delle immagini satellitari: premi **Allinea immagini** su ogni base, una volta per fornitore di immagini
+*(v2.8.0)*. Un giardino con una sola base non ne ha mai bisogno.
 
 👉 **[Mappe di calore RTK e collegamento](RTK-and-Link-Heat-Maps-it)**
 
@@ -81,17 +85,19 @@ Per un giardino con **più di una stazione base RTK**. Dai un nome a ciascuna ba
 
 Quando la fotocamera in diretta perde l'immagine si riconnette da sola, e Auto passa da sé tra Wi-Fi e 4G. I livelli che guidano entrambi si impostano qui, **per tosaerba**, e sono salvati sul Toolkit stesso, così ogni browser e dispositivo da cui accedete usa gli stessi livelli e un aggiornamento li conserva. I valori predefiniti sono esattamente ciò che il Toolkit faceva prima di questi controlli.
 
-- **Solo Wi-Fi — riconnetti quando il segnale Wi-Fi è almeno** (predefinito -70 dBm). Abbassatelo verso -95 dBm se il vostro tosaerba lavora con segnale debole in una parte del giardino e lì la fotocamera non tornava mai da sola.
+- **Solo WiFi — riconnetti quando il segnale WiFi è almeno** (predefinito -70 dBm). Abbassatelo verso -95 dBm se il vostro tosaerba lavora con segnale debole in una parte del giardino e lì la fotocamera non tornava mai da sola.
 - **Attendi un segnale 4G minimo prima di ogni tentativo 4G** (spento per impostazione predefinita: un'immagine 4G persa viene ritentata ogni 5 secondi). Accendetelo per far attendere a ogni tentativo il livello 4G del cursore che appare.
-- **Auto — lascia il Wi-Fi per il 4G in base a**: **Fotogrammi persi** (predefinito, 5 al secondo rispetto alla frequenza normale dell'immagine) o **Segnale Wi-Fi (dBm)**. Ogni scelta mostra il proprio cursore. Un'immagine sotto i 3 fotogrammi al secondo è sempre un motivo per passare.
-- **Auto — torna al Wi-Fi quando il segnale Wi-Fi è almeno** (predefinito -70 dBm). Resta sempre almeno 5 dBm sopra il livello di uscita, così Auto non può oscillare; il Toolkit lo dice quando ne sposta uno per mantenere la distanza.
+- **Auto — lascia il WiFi per il 4G in base a**: **Fotogrammi persi** (predefinito, 5 al secondo rispetto alla frequenza normale dell'immagine) o **Segnale WiFi (dBm)**. Ogni scelta mostra il proprio cursore. Un'immagine sotto i 3 fotogrammi al secondo è sempre un motivo per passare.
+- **Auto — torna al WiFi quando il segnale WiFi è almeno** (predefinito -70 dBm). Resta sempre almeno 5 dBm sopra il livello di uscita, così Auto non può oscillare; il Toolkit lo dice quando ne sposta uno per mantenere la distanza.
 
 Una riga in tempo reale sopra i cursori mostra il segnale Wi-Fi e 4G attuale del tosaerba e, mentre gira un'immagine Wi-Fi Auto, la sua frequenza e i fotogrammi persi, così scegliete un livello con il numero reale davanti. **Ripristina predefiniti** riporta un tosaerba al comportamento precedente alla 2.1.5. dBm è l'intensità del segnale: più vicino a 0 è più forte, -65 dBm forte, -95 dBm molto debole.
 
 ## 🌍 Account ✅
 
-Accedi da **qualsiasi regione** — Stati Uniti, Europa, Sydney, Hong Kong — e nell'intestazione c'è un pulsante **Esci**
-per cambiare regione o account. Se il tuo robot non compare nell'elenco, quasi sempre
+Accedi da **qualsiasi regione** — Stati Uniti, Europa, Sydney, Hong Kong — e c'è un pulsante **Esci**
+nell'intestazione: **Esci da questo dispositivo** per cambiare regione o account, oppure **Esci da tutti i dispositivi**
+*(v2.8.0)* per chiudere in un colpo solo ogni sessione del tuo account Lymow — l'app ufficiale su ogni telefono, ogni
+Toolkit e ogni add-on di Home Assistant. Poi tutti accedono di nuovo con la tua password. Se il tuo robot non compare nell'elenco, quasi sempre
 il motivo è la regione. Vedi **[Primo avvio e accesso](First-Run-and-Sign-In-it)**.
 
 ## 💡 Luci 🧰

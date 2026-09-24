@@ -24,6 +24,18 @@ paint the heat maps in the wrong place.
   stamped with the base it was made on, so it fills in by itself; older maps you set once by hand.
 - On a **restore**, and at **each switch of a multi-map run**, the Toolkit **binds the map's base
   before the mower mows**, so its position and both heat maps line up.
+- The base is only switched **with the mower on its dock** *(v2.8.0)*: a restore away from the dock is
+  refused with a message, and a multi-map run sends the mower home first — switching base out on the lawn
+  could put it outside its map.
+- **Satellite imagery per base** *(v2.8.0)*. Each base puts your maps on the satellite photo a little
+  differently, so each base gets its **own imagery alignment for each imagery provider**. Every base row
+  says whether it is aligned for the provider on screen, and **Align imagery** backs up the mower's current
+  map, loads one of that base's maps (mower on its dock), and opens the map unlocked with a banner: drag the
+  photo into place and press **🔒 Lock imagery**. Then it offers the next base, or putting your usual map
+  back. Switching bases switches the alignment by itself — in Fleet Mode too, where the imagery follows the
+  selected mower's base and every other mower's outlines are moved to match. A base you have not aligned
+  uses the location's alignment; the one you had before v2.8.0 is kept for the base the mower was on.
+- This page shows each base's **full serial**; the event log shows only its last 4 characters.
 - A map with **no base assigned** keeps the base the mower is on now — nothing changes for a
   single-base yard, where you never need this page at all.
 

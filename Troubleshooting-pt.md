@@ -90,7 +90,7 @@ Docker Desktop em macOS/Windows usa `docker-compose.desktop.yml`. Consulte
 ## 🔑 Problemas de início de sessão
 
 **O meu robô não aparece na lista.**
-Nove em cada dez vezes é a **região errada**. Use **Terminar sessão** no cabeçalho e depois inicie sessão
+Nove em cada dez vezes é a **região errada**. Use **Terminar sessão** → **Terminar sessão neste dispositivo** no cabeçalho e depois inicie sessão
 de novo escolhendo **US**, **Europe**, **Sydney** ou **Hong Kong** — a região em que a sua conta Lymow
 foi criada.
 
@@ -336,7 +336,16 @@ a esse sítio tem uma definição mais rigorosa — o mais rigoroso ganha sempre
 **Nunca pausa.** Confirme que o interruptor principal da proteção está ligado na janela ⚙️, e que o Toolkit
 está mesmo a correr — as proteções só funcionam enquanto ele corre.
 
-**Pausas aleatórias, ambas as guardas RTK desligadas, nada da app oficial, Retomar funciona sempre.** Era a regra de resistência. O robô comunica «preso: a libertar-se» sempre que recua e vira para passar algo, e todas as versões anteriores à v2.2.3 pausavam-no no instante em que esse estado surgia — interrompendo uma manobra que o robô teria terminado sozinho — e, com a retoma automática desligada, ficava depois em pausa sem código de falha (logo sem notificação da app). Os pontos com mau RTK agravam: aí o robô desvia-se e derrapa mais. Desde a v2.2.3 a regra dá primeiro ao robô **30 segundos** para se libertar sozinho, como faz a app oficial. Atualize e abra o registo de eventos: cada linha **Corte em pausa** diz agora **quem o pausou** — o Toolkit (e que regra, guarda ou botão) ou «não ordenado pelo Toolkit», o que significa que o robô se pausou sozinho ou outra app o fez. Essa linha é a primeira coisa a ler para qualquer pausa inesperada.
+**Pausas aleatórias, ambas as guardas RTK desligadas, nada da app oficial, Retomar funciona sempre.** Era
+a regra de resistência. O robô comunica «preso: a libertar-se» sempre que recua e vira para passar
+algo, e todas as versões anteriores à v2.2.3 pausavam-no no instante em que esse estado surgia — interrompendo uma
+manobra que o robô teria terminado sozinho — e, com a retoma automática desligada, ficava depois em pausa sem
+código de falha (logo sem notificação da app). Os pontos com mau RTK agravam: aí o robô desvia-se e derrapa
+mais. Desde a v2.2.3 a regra dá primeiro ao robô **30 segundos** para se libertar sozinho, como faz a app
+oficial. Atualize e abra o registo de eventos: cada linha **Corte em pausa** (🟡) diz **quem o pausou**
+— o Toolkit (e que regra, guarda ou botão) ou «sem ordem do Toolkit», o que significa que o
+robô se pausou sozinho ou outra app o fez. Desde a v2.8.0 cada início (🟢) e retoma (🟣) diz o mesmo. Essa linha é a primeira coisa a ler para qualquer pausa
+inesperada.
 
 ## 🎮 O controlo remoto terminou o meu corte
 
@@ -404,7 +413,7 @@ persistir, [comunique-o](Reporting-Bugs-and-Security-pt).
 
 ## Continua com problemas?
 
-1. Anote a sua **versão** (cabeçalho) e faça um **📋 Copiar** do **Registo de eventos** em
+1. Anote a sua **versão** (cabeçalho) e obtenha o **Registo de eventos** — **⬇️ Transferir (.txt)** — em
    **[Dados avançados](Advanced-Data-Tab-pt)**.
 2. Pergunte no [grupo do Facebook](https://www.facebook.com/share/g/1Jc7YfPStf/), ou abra um
    [issue](https://github.com/AppGuy77/lymow-toolkit-downloads/issues/new/choose).

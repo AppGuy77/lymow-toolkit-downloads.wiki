@@ -12,7 +12,7 @@ Flotes režīms darbina **divas vai vairākas pļaujmašīnas kā vienu**. Tas i
 
 **Iestatījumi → Atrašanās vietas.** Izveidojiet nosauktas vietas ("Mājas", "Īre") un piešķiriet katru pļaujmašīnu vienai no tām. Galvenes pļaujmašīnas atlasītājs flotes režīmā kļūst par **atrašanās vietas atlasītāju**: karte, kameras, flotes atlasītāji un katrs pļaujmašīnas atlasītājs rāda tikai šīs vietas pļaujmašīnas. "Visas atrašanās vietas" rāda katru pļaujmašīnu. Nepiešķirta pļaujmašīna ir redzama tikai sadaļā "Visas atrašanās vietas".
 
-**Iestatījumi → Laika josla → Atrašanās vietu laika joslas:** katrai vietai var būt sava josla. Plānotās pļaušanas, nakts gaisma un šīs vietas pļaujmašīnu oficiālās lietotnes grafiki darbojas pēc tās. Atstājiet vietu uz "Rīkkopas laika josla", lai izmantotu joslu augstāk; bez atrašanās vietām šī viena josla attiecas uz katru pļaujmašīnu.
+**Iestatījumi → Laika josla → Atrašanās vietu laika joslas:** katrai vietai var būt sava josla. Plānotās pļaušanas, nakts gaisma un šīs vietas pļaujmašīnu oficiālās lietotnes grafiki darbojas pēc tās. Atstājiet vietu uz "Toolkit laika josla", lai izmantotu joslu augstāk; bez atrašanās vietām šī viena josla attiecas uz katru pļaujmašīnu.
 
 ## Flotes karte
 

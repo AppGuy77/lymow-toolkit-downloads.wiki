@@ -53,8 +53,8 @@ paskyra:
 - **Sidnėjus**
 - **Honkongas**
 
-> **Vejapjovė nerodoma?** Devyniais atvejais iš dešimties kaltas neteisingas regionas. Antraštėje spustelėkite **Atsijungti**
-> ir prisijunkite iš naujo pasirinkę kitą regioną.
+> **Vejapjovė nerodoma?** Devyniais atvejais iš dešimties kaltas neteisingas regionas. Antraštėje spustelėkite **Atsijungti** →
+> **Atsijungti šiame įrenginyje** ir prisijunkite iš naujo pasirinkę kitą regioną.
 
 ### El. paštas ir slaptažodis
 
@@ -104,7 +104,7 @@ patvirtinti ir pasako, kas jį ten saugo:
 - **Visur kitur, įskaitant kiekvieną Raspberry Pi**, jis susiejamas su tos mašinos aparatine įranga — nukopijuota
   SD kortelė, nukopijuotas aplankas ar atsarginė kopija kitoje mašinoje nieko neatveria.
 
-Pagal numatytuosius nustatymus tai išjungta. Kitą kartą prisijungdami nuimkite žymėjimą arba naudokite **Atsijungti**, kad išsaugotas
+Pagal numatytuosius nustatymus tai išjungta. Kitą kartą prisijungdami nuimkite žymėjimą arba naudokite **Atsijungti** → **Atsijungti šiame įrenginyje**, kad išsaugotas
 slaptažodis būtų pašalintas. **Google ir Apple paskyros to naudoti negali** — nėra slaptažodžio, kurį būtų galima išsaugoti, todėl Google ir
 Apple klausia iš naujo maždaug kartą per mėnesį.
 

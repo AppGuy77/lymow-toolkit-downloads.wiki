@@ -17,6 +17,18 @@ Pokud provozujete **více než jednu základnovou stanici RTK** — druhou pro v
 - Vypisuje vaše **základny**. Ta, kterou sekačka hlásí, tam už je — dejte jí **název**, který poznáte (políčka se sériovým číslem jsou dost široká, aby se dala přečíst). Ostatní přidejte podle sériového čísla a názvu.
 - Umožňuje **přiřadit každou uloženou mapu k základně**. Každá mapa, kterou **zálohujete z Toolkitu**, je označena základnou, na které vznikla, takže se vyplní sama; starší mapy nastavíte jednou ručně.
 - Při **obnovení** a při **každém přepnutí během běhu s více mapami** Toolkit **naváže základnu mapy dřív, než sekačka začne sekat**, takže se její poloha i obě teplotní mapy srovnají.
+- Základna se přepíná jen **se sekačkou ve stanici** *(v2.8.0)*: obnovení mimo stanici je
+  odmítnuto se zprávou a běh s více mapami nejprve pošle sekačku domů — přepnutí základny venku na trávníku
+  by ji mohlo dostat mimo její mapu.
+- **Satelitní snímky pro každou základnu** *(v2.8.0)*. Každá základna umístí vaše mapy na satelitní snímek trochu
+  jinak, proto má každá základna **vlastní zarovnání snímků pro každého poskytovatele snímků**. Každý řádek základny
+  ukazuje, zda je zarovnána pro poskytovatele na obrazovce, a **Zarovnat snímky** zazálohuje aktuální mapu sekačky,
+  načte jednu z map dané základny (sekačka ve stanici) a otevře mapu odemčenou s bannerem: přetáhněte
+  snímek na místo a stiskněte **🔒 Zamknout snímky**. Pak nabídne další základnu, nebo vrácení vaší obvyklé mapy
+  zpět. Přepnutí základny samo přepne i zarovnání — i v režimu flotily, kde snímky sledují základnu
+  vybrané sekačky a obrysy všech ostatních sekaček se posunou tak, aby odpovídaly. Základna, kterou jste nezarovnali,
+  používá zarovnání lokality; to, které jste měli před v2.8.0, zůstane zachováno pro základnu, na které sekačka byla.
+- Tato stránka ukazuje **celé sériové číslo** každé základny; protokol událostí ukazuje jen jeho poslední 4 znaky.
 - Mapa **bez přiřazené základny** si ponechá základnu, na které je sekačka právě teď — pro zahradu s jedinou základnou se nic nemění a tuto stránku vůbec nikdy nepotřebujete.
 
 Tady jde jen o to, *kterou* základnu sekačka poslouchá. Kde je ta základna *dosažitelná*, řeší **Teplotní mapa spojení** níže.

@@ -23,8 +23,9 @@ in parole semplici, e ogni parte può essere attivata o disattivata in modo indi
 ## Ogni errore ha la sua impostazione di riavvio
 
 *(v1.46)* In **Impostazioni → Avvisi ed errori**, gli errori e gli avvisi che il robot può segnalare sono
-raggruppati per la parte della macchina da cui provengono — **Lame e taglio, Trazione e ruote, Bloccato /
-slittamento / ostacoli, Rientro / ricarica / batteria, Navigazione e percorso, Sensori e telecamera, Interno**.
+raggruppati per la parte della macchina da cui provengono — **Lame e taglio, Trazione e ruote, Blocchi, slittamenti e
+ostacoli, Rientro, ricarica e batteria, Navigazione e percorso, RTK e posizionamento, Sensori e telecamera, Arresti interni e
+sconosciuti**, e un gruppo bloccato **Critico per la sicurezza (mai riavviato)**.
 Apri una categoria per vedere cosa significa ogni errore e scegliere due cose: se il Toolkit riavvia il
 taglio per quell'errore, e **quante volte**.
 
@@ -37,16 +38,19 @@ comporta il robot senza il Toolkit installato.
 
 ### Attivi per impostazione predefinita
 
-Gli inceppamenti e gli intoppi per cui riavviare sul posto funziona davvero: **Robot bloccato (#21, #66), Lame
-inceppate (#45), Paraurti bloccato (#44), Slittamento (#19, #84), Slittamento nel corridoio (#83), Ostacolo nel
-corridoio (#74, #75), Ostacolo sul perimetro (#76, #77), Il robot si sta liberando (W#24), Slittamento ruote (W#30), Lame
-bloccate (W#32), Sovracorrente lame (W#12)**, e lo stato «bloccato — si sta liberando» del robot stesso.
+Ogni errore a cui il Toolkit sa dare un nome si riavvia per impostazione predefinita — **disattiva** quelli che preferisci
+esaminare tu stesso. Sei righe partono **disattivate**: **Fermo, nessun codice di guasto segnalato**, **Un codice che il Toolkit non
+riconosce** *(v2.8.0)*, **Sovracorrente lame (#78)**, **Inizializzazione fallita più volte (#85)**, **Lame bloccate
+nell'erba folta (#89)** e **Surriscaldamento lame (#90)**.
 
-Tutto il resto è **disattivato** finché non lo attivi tu.
+**Un codice che il Toolkit non riconosce** copre qualsiasi codice di errore a cui non sa dare un nome. Nessuno può dire se
+riavviare con un codice del genere sia sicuro — due di questi si sono rivelati significare «fuori dalla mappa» e hanno mandato un robot contro
+la porta di un garage più e più volte — quindi viene lasciato stare a meno che tu non attivi la riga.
 
 ### Errori che hanno sempre bisogno di te
 
-**Sollevato, sollevamento bloccato, caduta pericolosa, inclinazione eccessiva e fuori dai confini.** Mentre uno di questi è attivo
+**Sollevato, sollevamento bloccato, dislivello pericoloso, inclinazione eccessiva, fuori dai confini, fuori dalla mappa (#86, #87) e il
+pianificatore del percorso che perde la posizione del robot (#88)** *(gli ultimi tre dalla v2.8.0)*. Mentre uno di questi è attivo
 il Toolkit non invia al robot **assolutamente nulla** — non cancellerà l'errore e non lo riavvierà.
 Il firmware si è fermato per un motivo, e un robot sollevato che riparte significa lame che girano dove ci sono
 le mani. Non compaiono nelle categorie, perché non c'è nulla da configurare.
@@ -59,6 +63,11 @@ es. *«Segnale telecamera perso (#32)»*.
 
 Un riavvio non può far sparire per forza un errore reale. Se la causa è ancora lì il robot si ferma semplicemente di nuovo,
 ed è a questo che serve il numero di tentativi.
+
+**Un episodio, un conteggio** *(v2.8.0)*. Lo stesso errore che si ripresenta entro 10 minuti dall'ultimo riavvio
+prosegue il conteggio di quel riavvio invece di iniziarne uno nuovo, e il conteggio riparte da zero solo dopo 30
+secondi di taglio effettivo. Prima, qualsiasi ripresa che avesse fatto muovere il robot per 3 secondi lo azzerava, così un robot poteva essere rimandato
+contro lo stesso ostacolo più e più volte.
 
 **La ripresa viene confermata, non data per scontata** (v1.45.0). Inviare il comando e dichiarare successo non
 è la stessa cosa del robot che si muove — prima della v1.45.0 il Toolkit faceva la prima cosa, e dopo un
@@ -239,13 +248,13 @@ nell'elenco Avvisi ed errori.
 
 Ogni pausa di sicurezza, ripresa automatica e tentativo finisce nel **Registro eventi** in
 **[Dati avanzati](Advanced-Data-Tab-it)**, con data e ora, la posizione e le letture che
-l'hanno attivato. Le azioni di sicurezza vengono **sempre** registrate, anche se hai disattivato il flusso
-generale di errori/avvisi.
+l'hanno attivato — e ogni avvio, pausa e ripresa dice chi l'ha causato. Con **Registra eventi** disattivato vengono nascosti solo
+i codici di errore e di avviso del robot; tutto il resto viene **sempre** registrato.
 
 **Il registro viene conservato su disco.** Sopravvive a riavvii, aggiornamenti e alla chiusura del browser — così «cosa ha
 fatto il Toolkit alle 3 di notte?» è una domanda a cui puoi davvero rispondere la mattina dopo.
 
-**📋 Copia** su quel registro è ciò da allegare a una segnalazione di bug.
+**⬇️ Scarica (.txt)** su quel registro è ciò da allegare a una segnalazione di bug.
 
 ## Configurazione iniziale consigliata
 

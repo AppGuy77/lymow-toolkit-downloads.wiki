@@ -129,8 +129,9 @@ nehádá. Přerušené sekání se nepočítá.
 
 **Proč je satelitní snímek posunutý oproti mým zónám?**
 Satelitní snímky bývají o něco málo posunuté. Použijte **🔓 Zamknout / zarovnat snímek** a přetáhněte
-*snímek* na správné místo — **vaše zóny se nikdy nepohnou**. Zarovnání je jedno nastavení na lokalitu, společné
-pro všechny sekačky v ní, každý prohlížeč i minimapy kamer.
+*snímek* na správné místo — **vaše zóny se nikdy nepohnou**. Zarovnání je jedno nastavení na lokalitu a poskytovatele
+snímků, společné pro všechny sekačky v té lokalitě, každý prohlížeč i minimapy kamer. Při dvou a více základnách RTK
+má každá základna vlastní: **Nastavení → Multiple RTK → Zarovnat snímky** *(v2.8.0)*.
 
 **Můžu v jednom běhu posekat zóny ze dvou různých map?**
 Ano — **Použít více map**. Obě mapy musí sdílet stejnou nabíjecí stanici a základnovou stanici RTK.
@@ -145,7 +146,7 @@ Pořadí sekání nabízí **Nejprve vnitřek**, **Nejprve obvod** a **Pouze vni
 **[Nastavení sekání](Cutting-Settings-Explained-cs)**.
 
 **Můžu si exportovat data?**
-Ano — protokoly RTK se exportují do CSV/TXT, Protokol událostí má **📋 Kopírovat** a zálohy map
+Ano — protokoly RTK se exportují do CSV/TXT, Protokol událostí má **📋 Kopírovat** a **⬇️ Stáhnout (.txt)** a zálohy map
 lze z prohlížeče na počítači stáhnout jako `.zip`.
 
 ---

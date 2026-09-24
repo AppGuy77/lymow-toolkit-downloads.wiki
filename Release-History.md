@@ -1,5 +1,22 @@
 # Release History
 
+## v2.8.0 — 2026-09-24
+
+**The event log says who did what.** Every start, pause, resume, trip home, charge and wait names who
+caused it — the part of the Toolkit that sent it, or **not commanded by the Toolkit** (the official app,
+another Toolkit, or the mower's own schedule when the mower reports it). Every line carries its date,
+start, resume and end lines name the zones, 🟢 🟡 🟣 mark started, paused and resumed, RTK base changes
+show the last 4 characters of the serial, and **⬇️ Download (.txt)** saves the whole log. **Record events**
+is switched on once for everyone; off, it hides only the error and warning codes. **Log out of all
+devices:** the Log out button asks this device or all devices. **Satellite imagery per RTK base:** with
+two or more bases, Settings → Multiple RTK → **Align imagery** on each base; switching bases should switch
+the alignment. **The RTK base is only switched with the mower on its dock.** **Auto-recover should no
+longer loop on the same obstacle** and never restarts a mower outside its map; a fault code the Toolkit
+does not recognize is left alone unless you switch its row on. Safety settings changed in Fleet Mode stick
+for every mower, and the fault list's groups show in your language. **Security patches.** See
+**[Advanced Data](Advanced-Data-Tab)**, **[Safety Guards](Safety-Guards-and-Auto-Recovery)** and
+**[RTK and Link Heat Maps](RTK-and-Link-Heat-Maps)**.
+
 ## v2.7.4 — 2026-09-23
 
 **The mower should keep to its resume hours.** Settings → **Recharge & Resume** (it replaces Auto-recharge) is

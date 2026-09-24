@@ -27,6 +27,18 @@ inte stämmer, och måla värmekartorna på fel plats.
 - Vid en **återställning**, och vid **varje byte i en körning med flera kartor**, **binder Toolkit
   kartans bas innan klipparen börjar klippa**, så att dess position och båda värmekartorna hamnar
   rätt.
+- Basen byts bara **med klipparen på laddstationen** *(v2.8.0)*: en återställning när klipparen inte står på laddstationen
+  nekas med ett meddelande, och en körning med flera kartor skickar först hem klipparen — att byta bas ute på gräsmattan
+  kan placera den utanför sin karta.
+- **Satellitbilder per bas** *(v2.8.0)*. Varje bas lägger dina kartor på satellitfotot lite
+  olika, så varje bas får sin **egen bildjustering för varje bildleverantör**. Varje basrad
+  visar om den är justerad för leverantören på skärmen, och **Rikta in bilder** säkerhetskopierar klipparens aktuella
+  karta, läser in en av den basens kartor (klipparen på laddstationen) och öppnar kartan olåst med en banner: dra
+  fotot på plats och tryck på **🔒 Lås bilder**. Sedan erbjuder den nästa bas, eller att lägga tillbaka din vanliga
+  karta. Byter du bas byts justeringen av sig själv — även i flottläge, där bilden följer den
+  valda klipparens bas och alla andra klippares konturer flyttas så att de stämmer. En bas du inte har justerat
+  använder platsens justering; den du hade före v2.8.0 behålls för den bas klipparen var på.
+- Den här sidan visar **hela serienumret** för varje bas; händelseloggen visar bara de sista 4 tecknen.
 - En karta **utan tilldelad bas** behåller den bas klipparen är på nu — inget ändras för en tomt
   med bara en bas, där du aldrig behöver den här sidan alls.
 

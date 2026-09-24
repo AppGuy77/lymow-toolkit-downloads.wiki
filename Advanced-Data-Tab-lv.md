@@ -60,18 +60,33 @@ Viena rinda uz katru uzlādes stāvokļa **maiņu**, nekad viena uz katru nolas�
 
 ## Notikumu žurnāls 🧰
 
-Ar laika zīmogiem apzīmēta vēsture par visu, kas bija svarīgs:
+Ar datumiem apzīmēta vēsture par visu, kas bija svarīgs:
 
+- Katra **izmaiņa tajā, ko pļāvējs dara** — sāka, turpināja, pauzēja, dodas uz staciju, stacijā,
+  uzlādējas, pilnībā uzlādēts, gaida, tālvadība, atjaunina — un **kas to izraisīja**: tā Toolkit daļa,
+  kas nosūtīja komandu (kura poga, noteikums vai sargs), vai **ne pēc Toolkit komandas**, ja to izdarīja
+  oficiālā lietotne, cits Toolkit tajā pašā kontā vai pats pļāvējs. Sākums, ko izraisījis pļāvēja paša
+  grafiks, tiek nosaukts kā tāds, kad pļāvējs par to ziņo. *(v2.8.0)*
+- Sākuma, turpināšanas un beigu rindas **nosauc zonas** — „2 no 5 zonām”, „visas 5 zonas” vai „zonas vēl nav
+  ziņotas”, kam seko rinda, kas tās nosauc, tiklīdz pļāvējs par tām ziņo, — un krāsaini marķieri palīdz tās viegli atrast:
+  🟢 sākta, 🟡 pauzēta, 🟣 turpināta.
 - Katra **drošības pauze, automātiska turpināšana un atkārtots mēģinājums** — ar atrašanās vietu un nolasījumiem, kas to izraisīja.
 - Katra **kļūda un brīdinājums, ko pļāvējs ziņo, pārtulkots vienkāršā valodā** — „Asmeņu pārstrāva”, „Pļāvējs iestrēdzis”, „Vājš RTK signāls” un tā tālāk.
 - **Savienojuma notikumi** — savienojuma zudumi, atkārtotas pieslēgšanās un konta konflikti („cita lietotne izmanto šo kontu”).
+- **RTK bāzes maiņas** — ar katra sērijas numura pēdējām 4 rakstzīmēm un to, kas bāzi pārslēdza.
+
+Katrā rindā ir ne tikai laiks, bet arī **datums**.
 
 **Tas tiek glabāts diskā**, tāpēc tas pārdzīvo restartu, atjauninājumu vai vienkārši pārlūkprogrammas aizvēršanu — žurnālā, ko lasāt no rīta, joprojām ir vakarnakts.
 
-Kļūdu/brīdinājumu plūsmu var ieslēgt vai izslēgt; **drošības darbības tiek reģistrētas vienmēr**.
-Īslaicīgi kodi, kas mirgo palaišanas laikā (piemēram, „Location service init timeout”), tiek reģistrēti taupīgi, lai tie nepārpludinātu sarakstu.
+**Ierakstīt notikumus** ieslēdz vai izslēdz pļāvēja kļūdu un brīdinājumu kodus; **viss pārējais tiek reģistrēts
+vienmēr** — sākumi, apstāšanās, atgriešanās stacijā, paša Toolkit komandas un drošības darbības. v2.8.0 to vienreiz ieslēdza
+visiem.
+Īslaicīgi kodi, kas mirgo palaišanas laikā (piemēram, „Location service init timeout”), tiek reģistrēti
+taupīgi, lai tie nepārpludinātu sarakstu.
 
-**📋 Kopēt** paņem visu žurnālu vienā pieskārienā — tas ir noderīgākais, ko pievienot [kļūdu ziņojumam](Reporting-Bugs-and-Security-lv).
+**📋 Kopēt** paņem to, kas redzams ekrānā; **⬇️ Lejupielādēt (.txt)** saglabā visu ierakstīto žurnālu kā teksta failu —
+tas ir noderīgākais, ko pievienot [kļūdu ziņojumam](Reporting-Bugs-and-Security-lv).
 
 ## RTK žurnāli 🧰
 
@@ -103,7 +118,7 @@ Tie ir tikai nolasīšanas novērošanas rīki. Tos ir droši palaist, un tie ne
 ## Ko sūtīt ar kļūdu ziņojumu
 
 1. Jūsu **versija** (parādīta galvenē).
-2. **Notikumu žurnāla** kopija, kas aptver laiku, kad radās kļūme.
+2. **Notikumu žurnāls** — **⬇️ Lejupielādēt (.txt)** — par laiku, kad radās kļūme.
 3. Ko jūs sagaidījāt salīdzinājumā ar to, kas notika, un laiks, kad tas notika.
 4. Ja tas ir saistīts ar RTK/savienojumu: **RTK žurnāla eksports**.
 

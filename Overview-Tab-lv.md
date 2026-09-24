@@ -57,9 +57,12 @@ Jūsu īstās RTK zonas, uzzīmētas virs satelīta vai ielu attēliem.
   savienojuma gadījumā. Tā pati izvēle attiecas uz minikarti kameras skatos.
 - **🔓 Bloķēt / izlīdzināt attēlu** — satelīta fotoattēli parasti ir nobīdīti par pāris metriem. Atbloķējiet,
   **velciet fotoattēlu**, līdz tas sakrīt ar jūsu īstajām zonām, un bloķējiet vēlreiz. **Jūsu zonas
-  nekad nepārvietojas — tikai fona attēls**. Salāgojums ir **viens iestatījums katrai vietai**:
-  visi tā pagalma pļāvēji, katra pārlūkprogramma, kameru minikartes un tālruņa saite izmanto vienu un to pašu (pļāvējs
-  bez piešķirtas vietas izmanto vienu kopīgu salāgojumu visam kontam).
+  nekad nepārvietojas — tikai fona attēls**. Salāgojums ir **viens iestatījums katrai vietai un
+  attēlu pakalpojumu sniedzējam**: visi tā pagalma pļāvēji, katra pārlūkprogramma, kameru minikartes un tālruņa saite izmanto
+  vienu un to pašu (pļāvējs bez piešķirtas vietas izmanto vienu kopīgu salāgojumu visam kontam). Ja ir
+  **divas vai vairāk RTK bāzes**, katrai bāzei ir savs salāgojums *(v2.8.0)* — sk.
+  **[Vairākas RTK bāzes](RTK-and-Link-Heat-Maps-lv)**; uzraksts blakus slēdzenei tad parāda, kurai bāzei attēls ir
+  salāgots.
 - Pļāvējs, uzlādes stacija un RTK bāze tiek zīmēti **īstajā reālajā izmērā** (pļāvējs ir 22 collas
   plats) un paliek pareizā izmērā, kad tuvināt. Pļāvējs vienmērīgi slīd starp GPS atjauninājumiem,
   nevis lēkā.

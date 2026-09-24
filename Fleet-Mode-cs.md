@@ -12,7 +12,7 @@ Režim flotily provozuje **dvě a více sekaček jako jednu**. Je důvodem, pro�
 
 **Nastavení → Lokality.** Vytvořte pojmenovaná místa ("Doma", "Chata") a přiřaďte každou sekačku k jednomu. Výběr sekačky v záhlaví se v režimu flotily stane **výběrem lokality**: mapa, kamery, výběry flotily i každý výběr sekačky zobrazují jen sekačky této lokality. "Všechny lokality" zobrazí každou sekačku. Nepřiřazená sekačka se ukáže jen pod "Všechny lokality".
 
-**Nastavení → Časové pásmo → Časová pásma lokalit:** každá lokalita může mít vlastní pásmo. Naplánovaná sečení, noční světlo a plány oficiální aplikace sekaček v této lokalitě se jím řídí. Ponechte lokalitu na "Časové pásmo toolkitu", chcete-li použít pásmo výše; bez lokalit toto jedno pásmo platí pro každou sekačku.
+**Nastavení → Časové pásmo → Časová pásma lokalit:** každá lokalita může mít vlastní pásmo. Naplánovaná sečení, noční světlo a plány oficiální aplikace sekaček v této lokalitě se jím řídí. Ponechte lokalitu na "Časové pásmo Toolkitu", chcete-li použít pásmo výše; bez lokalit toto jedno pásmo platí pro každou sekačku.
 
 ## Mapa flotily
 
@@ -56,4 +56,4 @@ Kalendář uvádí zóny každé sekačky. Vyberte zóny kterékoli sekačky —
 
 ## Varování a chyby (pro každou sekačku)
 
-**Automatické pokračování po zastavení** nyní funguje samostatně. Závada sekačku zastaví, Toolkit počká vaši prodlevu, vymaže závadu a pošle Pokračovat, až **Pokusů na závadu**krát. V seznamu závad **závadu vypnete** (sekačka pak na vás čeká) nebo jí dáte vlastní počet pokusů. **Povolit bezpečnostní auto-pauzu** určuje jen to, zda Toolkit sekačku sám zastaví, když se uprostřed sečení objeví závada nebo odpor. Každá závada se zaznamená jménem bez ohledu na přepínače, spolu s tím, co Toolkit udělal.
+**Automatické pokračování po zastavení** nyní funguje samostatně. Závada sekačku zastaví, Toolkit počká vaši prodlevu, vymaže závadu a pošle Pokračovat, až **Pokusů na poruchu**krát. V seznamu závad **závadu vypnete** (sekačka pak na vás čeká) nebo jí dáte vlastní počet pokusů. **Povolit bezpečnostní auto-pauzu** určuje jen to, zda Toolkit sekačku sám zastaví, když se uprostřed sečení objeví závada nebo odpor. Každá závada se zaznamená jménem bez ohledu na přepínače, spolu s tím, co Toolkit udělal.

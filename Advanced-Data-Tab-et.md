@@ -72,23 +72,36 @@ seega ei lisa see pilvekasutust. On lüliti uute ridade peatamiseks ja 🗑 ajal
 
 ## Sündmuste logi 🧰
 
-Ajatempliga ajalugu kõigest, mis oli oluline:
+Kuupäevaga ajalugu kõigest, mis oli oluline:
 
+- Iga **muutus selles, mida niiduk teeb** — alustas, jätkas, pausil, suundub koju, laadimisjaamas,
+  laeb, täis laetud, ootab, kaugjuhtimine, uueneb — ja **kes selle põhjustas**: Toolkiti osa, mis
+  käsu saatis (milline nupp, reegel või valvur), või **Toolkit ei käskinud**, kui seda tegi
+  ametlik rakendus, teine Toolkit samal kontol või niiduk ise. Niiduki enda ajakava järgi tehtud
+  alustamine nimetatakse sellisena, kui niiduk sellest teatab. *(v2.8.0)*
+- Alustamise, jätkamise ja lõpu read **nimetavad tsoonid** — „5 tsoonist 2“, „kõik 5 tsooni“ või „tsoone pole veel
+  teatatud“, millele järgneb rida, mis need nimetab, kui niiduk seda teeb — ja värvilised markerid teevad need kergesti leitavaks:
+  🟢 alustatud, 🟡 pausil, 🟣 jätkatud.
 - Iga **turvapaus, automaatne jätkamine ja korduskatse** — koos asukoha ja seda vallandanud lugemitega.
 - Iga **viga ja hoiatus, millest niiduk teatab, lihtsasse keelde tõlgituna** — „Tera ülevool“,
   „Niiduk kinni“, „Nõrk RTK signaal“ jne.
 - **Ühendussündmused** — ühenduse katkemised, taasühendumised ja konto konkurents („mõni teine
   rakendus kasutab seda kontot“).
+- **RTK tugijaama vahetused** koos iga seerianumbri 4 viimase märgiga ja sellega, kes vahetuse tegi.
+
+Igal real on nii **kuupäev** kui ka kellaaeg.
 
 **Seda hoitakse kettal**, nii et see püsib üle taaskäivituse, uuenduse või lihtsalt brauseri sulgemise —
 logi, mida hommikul loed, sisaldab endiselt eilset ööd.
 
-Vea/hoiatuse voo saad sisse või välja lülitada; **turvatoimingud logitakse alati**. Mööduvaid koode,
-mis käivitumisel vilguvad (nagu „Asukohateenuse käivituse ajalõpp“), logitakse säästlikult, et need
-loendit ei uputaks.
+**Salvesta sündmused** lülitab niiduki vea- ja hoiatuskoodid sisse või välja; **kõik muu logitakse
+alati** — alustamised, peatumised, dokkimine, Toolkiti enda käsud ja turvatoimingud. v2.8.0 lülitas selle
+kõigil ühe korra sisse.
+Mööduvaid koode, mis käivitumisel vilguvad (nagu „Asukohateenuse käivituse ajalõpp“), logitakse
+säästlikult, et need loendit ei uputaks.
 
-**📋 Kopeeri** haarab kogu logi ühe puudutusega — see on ainuke kõige kasulikum asi, mille saad lisada
-[vearaportile](Reporting-Bugs-and-Security-et).
+**📋 Kopeeri** haarab selle, mis on ekraanil; **⬇️ Laadi alla (.txt)** salvestab kogu salvestatud logi tekstifailina —
+see on ainuke kõige kasulikum asi, mille saad lisada [vearaportile](Reporting-Bugs-and-Security-et).
 
 ## RTK logid 🧰
 
@@ -135,7 +148,7 @@ midagi.
 ## Mida vearaportiga kaasa saata
 
 1. Sinu **versioon** (näidatud päises).
-2. **Sündmuste logi** koopia, mis katab aja, mil asi valesti läks.
+2. **Sündmuste logi** — **⬇️ Laadi alla (.txt)** — mis katab aja, mil asi valesti läks.
 3. Mida ootasid vs mis juhtus, ja millal see juhtus.
 4. Kui see puudutab RTK-d/ühendust: **RTK logi eksport**.
 

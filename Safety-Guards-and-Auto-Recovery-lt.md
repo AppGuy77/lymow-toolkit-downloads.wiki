@@ -23,8 +23,9 @@ paprasta kalba, o kiekvieną dalį galima įjungti ar išjungti atskirai.
 ## Kiekvienas gedimas turi savą paleidimo iš naujo nustatymą
 
 *(v1.46)* Skiltyje **Nustatymai → Įspėjimai ir klaidos** vejapjovės pranešamos klaidos ir įspėjimai
-sugrupuoti pagal mašinos dalį, iš kurios jie kyla — **Peiliai ir pjovimas, Pavara ir ratai, Įstrigimas /
-praslydimas / kliūtys, Grįžimas į stotelę / įkrovimas / akumuliatorius, Navigacija ir kelias, Jutikliai ir kamera, Vidiniai**.
+sugrupuoti pagal mašinos dalį, iš kurios jie kyla — **Peiliai ir pjovimas, Pavara ir ratai, Įstrigimas, praslydimas ir
+kliūtys, Stotelė, įkrovimas ir akumuliatorius, Navigacija ir maršrutas, RTK ir pozicionavimas, Jutikliai ir kamera, Vidiniai ir
+nežinomi sustojimai**, bei užrakinta grupė **Kritiniai saugai (nepaleidžiami iš naujo)**.
 Atverkite kategoriją, kad pamatytumėte, ką reiškia kiekvienas gedimas, ir pasirinkite du dalykus: ar Toolkit paleidžia pjovimą iš naujo
 dėl jo, ir **kiek kartų**.
 
@@ -37,19 +38,22 @@ vejapjovė elgiasi be įdiegto Toolkit.
 
 ### Numatytai įjungta
 
-Užstrigimai ir kliūtys, kur paleidimas iš naujo vietoje iš tikrųjų padeda: **Vejapjovė įstrigo (#21, #66), Peilis
-užstrigo (#45), Buferis užstrigo (#44), Praslysta (#19, #84), Praslysta koridoriuje (#83), Koridoriaus
-kliūtis (#74, #75), Perimetro kliūtis (#76, #77), Robotas bando išsilaisvinti (W#24), Ratų praslydimas (W#30), Peilis
-įstrigo (W#32), Peilio viršsrovis (W#12)** ir pačios vejapjovės būsena „įstrigo — laisvinasi“.
+Dėl kiekvieno gedimo, kurį Toolkit gali įvardyti, pjovimas pagal numatytuosius nustatymus paleidžiamas iš naujo — **išjunkite** tuos,
+kuriuos norėtumėte apžiūrėti patys. Šešios eilutės iš pradžių **išjungtos**: **Sustojo, gedimo kodas nepraneštas**, **Kodas, kurio Toolkit
+neatpažįsta** *(v2.8.0)*, **Peilių viršsrovis (#78)**, **Kelis kartus nepavyko inicijuoti (#85)**, **Peiliai
+įstrigo tankioje žolėje (#89)** ir **Peiliai perkaito (#90)**.
 
-Visa kita yra **išjungta**, kol to neįjungiate.
+**Kodas, kurio Toolkit neatpažįsta** apima bet kurį gedimo kodą, kuriam Toolkit neturi pavadinimo. Niekas negali pasakyti, ar
+saugu paleisti iš naujo dėl tokio kodo — paaiškėjo, kad du iš jų reiškia „už žemėlapio ribų“, ir dėl jų vejapjovė vėl ir vėl važiuodavo į
+garažo duris — todėl jis paliekamas ramybėje, nebent tą eilutę įjungsite.
 
 ### Gedimai, kuriems visada reikia jūsų
 
-**Pakelta, pakėlimas blokuojamas, nesaugus kritimas, per didelis pasvirimas ir už ribų.** Kol vienas iš šių aktyvus,
-Toolkit vejapjovei nesiunčia **visiškai nieko** — ji nepašalins klaidos ir nepaleis iš naujo.
-Programinė aparatinė įranga sustojo ne šiaip sau, o pakelta vejapjovė, paleista iš naujo, reiškia besisukančius peilius ten, kur yra rankos.
-Jie nepateikti kategorijose, nes nėra ko konfigūruoti.
+**Pakelta, pakėlimas užblokuotas, nesaugus nuokrytis, per didelis pasvirimas, už ribų, už žemėlapio ribų (#86, #87) ir maršruto
+planuoklis, praradęs vejapjovės padėtį (#88)** *(paskutiniai trys — nuo v2.8.0)*. Kol vienas iš šių aktyvus,
+Toolkit vejapjovei nesiunčia **visiškai nieko** — jis nepašalins klaidos ir nepaleis vejapjovės iš naujo.
+Programinė aparatinė įranga sustojo ne šiaip sau, o pakelta vejapjovė, paleista iš naujo, reiškia besisukančius peilius ten, kur yra
+rankos. Jie nepateikti kategorijose, nes nėra ko konfigūruoti.
 
 ### Kaip veikia paleidimas iš naujo
 
@@ -59,6 +63,11 @@ pvz. *„Camera signal lost (#32)“*.
 
 Paleidimas iš naujo negali priversti tikro gedimo dingti. Jei priežastis vis dar yra, vejapjovė tiesiog vėl sustoja —
 būtent tam skirtas bandymų skaičius.
+
+**Vienas incidentas — vienas skaičiavimas** *(v2.8.0)*. Jei tas pats gedimas pasikartoja per 10 minučių nuo paskutinio paleidimo iš naujo,
+tęsiamas to paleidimo bandymų skaičiavimas, o ne pradedamas naujas, ir skaičiavimas prasideda iš naujo tik po 30
+sekundžių tikro pjovimo. Anksčiau jį atstatydavo bet koks tęsimas, po kurio vejapjovė pavažiuodavo 3 sekundes, todėl ją buvo galima vėl
+ir vėl nusiųsti į tą pačią kliūtį.
 
 **Tęsimas yra patvirtinamas, o ne laikomas savaime suprantamu** (v1.45.0). Komandos išsiuntimas ir pranešimas apie sėkmę nėra
 tas pats, kas vejapjovės judėjimas — iki v1.45.0 Toolkit darė pirmąjį, ir po pakelto
@@ -237,14 +246,14 @@ sąraše Įspėjimai ir klaidos.
 ## Kas registruojama
 
 Kiekvienas saugos pristabdymas, automatinis tęsimas ir pakartotinis bandymas patenka į **Įvykių žurnalą** skiltyje
-**[Išplėstiniai duomenys](Advanced-Data-Tab-lt)** su laiko žyma, vieta ir rodmenimis, kurie jį
-sukėlė. Saugos veiksmai **visada** registruojami, net jei esate išjungę bendrą
-klaidų/įspėjimų srautą.
+**[Išplėstiniai duomenys](Advanced-Data-Tab-lt)** su data ir laiku, vieta ir rodmenimis, kurie jį
+sukėlė — o kiekviena pradžia, pristabdymas ir tęsimas nurodo, kas jį sukėlė. Išjungus **Įrašyti įvykius**, paslepiami tik
+vejapjovės klaidų ir įspėjimų kodai; visa kita registruojama **visada**.
 
 **Žurnalas saugomas diske.** Jis išlieka po paleidimo iš naujo, atnaujinimų ir naršyklės uždarymo — todėl „ką
 Toolkit darė 3 val. nakties?“ yra klausimas, į kurį kitą rytą iš tikrųjų galite atsakyti.
 
-**📋 Kopijuoti** ties tuo žurnalu — tai, ką reikia pridėti prie klaidos pranešimo.
+**⬇️ Atsisiųsti (.txt)** ties tuo žurnalu — tai, ką reikia pridėti prie klaidos pranešimo.
 
 ## Siūloma pradinė konfigūracija
 

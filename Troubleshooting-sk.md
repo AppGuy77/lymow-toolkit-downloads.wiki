@@ -90,7 +90,7 @@ Docker Desktop na macOS/Windows používa `docker-compose.desktop.yml`. Pozrite
 ## 🔑 Problémy s prihlásením
 
 **Moja kosačka sa nezobrazuje v zozname.**
-V deviatich prípadoch z desiatich je to **nesprávny región**. Použite **Odhlásiť sa** v hlavičke a potom sa
+V deviatich prípadoch z desiatich je to **nesprávny región**. Použite **Odhlásiť sa** → **Odhlásiť sa z tohto zariadenia** v hlavičke a potom sa
 prihláste znova s výberom **US**, **Európa**, **Sydney** alebo **Hong Kong** – podľa toho, kde bol váš účet Lymow
 vytvorený.
 
@@ -333,7 +333,16 @@ s tým miestom *prekrýva*, nemá prísnejšie nastavenie – najprísnejšie v�
 **Nikdy sa nepozastaví.** Overte, že hlavný vypínač ochrany je v okne ⚙️ zapnutý a že Toolkit
 naozaj beží – ochrany fungujú iba vtedy, keď beží.
 
-**Náhodné pauzy, oba RTK strážcovia vypnutí, nič z oficiálnej aplikácie, Pokračovať vždy funguje.** To bolo pravidlo odporu. Kosačka hlási „zaseknutá – uvoľňuje sa“ vždy, keď cúvne a otočí sa, aby niečo obišla, a každá verzia pred v2.2.3 ju pozastavila v okamihu, keď sa tento stav objavil — a prerušila tak manéver, ktorý by kosačka sama dokončila — a pri vypnutom automatickom pokračovaní potom stála pozastavená bez kódu poruchy (teda bez upozornenia v aplikácii). Miesta so zlým RTK to zhoršujú: kosačka tam viac uhýba a prešmykuje. Od v2.2.3 dáva pravidlo kosačke najprv **30 sekúnd**, aby sa uvoľnila sama, ako to robí oficiálna aplikácia. Aktualizujte a potom otvorte protokol udalostí: každý riadok **Kosenie pozastavené** teraz hovorí, **kto pozastavil** — Toolkit (a ktoré pravidlo, strážca alebo tlačidlo), alebo „neprikázané Toolkitom“, čo znamená, že sa kosačka pozastavila sama alebo to urobila iná aplikácia. Tento riadok je prvé, čo si pri každej nečakanej pauze prečítať.
+**Náhodné pauzy, oba RTK strážcovia vypnutí, nič z oficiálnej aplikácie, Pokračovať vždy funguje.** To bolo
+pravidlo odporu. Kosačka hlási „zaseknutá – uvoľňuje sa“ vždy, keď cúvne a otočí sa, aby niečo
+obišla, a každá verzia pred v2.2.3 ju pozastavila v okamihu, keď sa tento stav objavil — a prerušila tak
+manéver, ktorý by kosačka sama dokončila — a pri vypnutom automatickom pokračovaní potom stála pozastavená
+bez kódu poruchy (teda bez upozornenia v aplikácii). Miesta so zlým RTK to zhoršujú: kosačka tam viac uhýba a prešmykuje.
+Od v2.2.3 dáva pravidlo kosačke najprv **30 sekúnd**, aby sa uvoľnila sama, ako to robí oficiálna
+aplikácia. Aktualizujte a potom otvorte denník udalostí: každý riadok **Kosenie pozastavené** (🟡) hovorí, **kto pozastavil**
+— Toolkit (a ktoré pravidlo, strážca alebo tlačidlo), alebo „bez pokynu z Toolkitu“, čo znamená, že sa
+kosačka pozastavila sama alebo to urobila iná aplikácia. Od v2.8.0 to isté hovorí aj každé spustenie (🟢) a pokračovanie (🟣). Tento riadok je prvé, čo si treba pri každej
+nečakanej pauze prečítať.
 
 ## 🎮 Diaľkové ovládanie ukončilo moje kosenie
 
@@ -401,7 +410,7 @@ to pretrváva, [nahláste to](Reporting-Bugs-and-Security-sk).
 
 ## Stále nič?
 
-1. Zistite svoju **verziu** (hlavička) a urobte **📋 Kopírovať** **Denníka udalostí** v
+1. Zistite svoju **verziu** (hlavička) a stiahnite si **Denník udalostí** — **⬇️ Stiahnuť (.txt)** — v
    **[Rozšírených údajoch](Advanced-Data-Tab-sk)**.
 2. Opýtajte sa v [skupine na Facebooku](https://www.facebook.com/share/g/1Jc7YfPStf/) alebo otvorte
    [hlásenie](https://github.com/AppGuy77/lymow-toolkit-downloads/issues/new/choose).

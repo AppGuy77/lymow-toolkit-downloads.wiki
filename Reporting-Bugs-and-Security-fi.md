@@ -12,8 +12,8 @@ lomake opastaa sinut vaihe vaiheelta.
 1. **Versiosi** — näkyy ohjauspaneelin otsikossa.
 2. **Alustasi** — Windows `.msi`, macOS, Linux, Docker tai Home Assistant -lisäosa.
 3. **Mitä odotit** vastaan **mitä tapahtui**, ja suunnilleen milloin.
-4. **Tapahtumaloki.** Mene kohtaan **[Lisätiedot](Advanced-Data-Tab-fi)** → Tapahtumaloki → **📋 Kopioi**
-   siltä ajalta, jolloin jokin meni pieleen. Tämä on ylivoimaisesti hyödyllisin liite.
+4. **Tapahtumaloki.** Mene kohtaan **[Lisätiedot](Advanced-Data-Tab-fi)** → Tapahtumaloki → **⬇️ Lataa (.txt)**,
+   joka kattaa ajan, jolloin jokin meni pieleen. Tämä on ylivoimaisesti hyödyllisin liite.
 5. RTK-, yhteys- tai ”yhteys katkesi” -ongelmissa: **RTK-lokin vienti** (CSV tai TXT) ja
    **katkosloki** Yhteyskartan ⚙️-valikosta — katso
    **[RTK- ja yhteyskartat](RTK-and-Link-Heat-Maps-fi)**.

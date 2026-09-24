@@ -73,24 +73,37 @@ utilização da nuvem. Há um interruptor para parar novas linhas e um 🗑 para
 
 ## Registo de eventos 🧰
 
-Um histórico com data e hora de tudo o que teve importância:
+Um histórico datado de tudo o que teve importância:
 
+- Cada **mudança no que o robô está a fazer** — iniciou, retomou, pausou, a regressar à base, na base,
+  a carregar, carga completa, em espera, controlo remoto, a atualizar — e **quem a provocou**: a parte do
+  Toolkit que enviou o comando (que botão, regra ou proteção), ou **sem ordem do Toolkit** quando
+  foi a aplicação oficial, outro Toolkit na mesma conta ou o próprio robô. Um início feito pelo
+  agendamento do próprio robô é identificado como tal quando o robô o reporta. *(v2.8.0)*
+- As linhas de início, retoma e fim **indicam as zonas** — «2 de 5 zonas», «todas as 5 zonas» ou «zonas ainda não
+  reportadas», seguido de uma linha que as nomeia quando o robô o fizer — e marcadores coloridos tornam-nas fáceis de encontrar:
+  🟢 iniciado, 🟡 em pausa, 🟣 retomado.
 - Cada **pausa de segurança, retoma automática e nova tentativa** — com a localização e as leituras que
   a desencadearam.
 - Cada **erro e aviso comunicado pelo robô, traduzido para linguagem simples** — «Sobrecorrente
   das lâminas», «Robô preso», «Sinal RTK fraco», e assim por diante.
 - **Eventos de ligação** — quedas de ligação, religações e disputa da conta («outra aplicação está
   a usar esta conta»).
+- **Mudanças de base RTK**, com os últimos 4 caracteres de cada número de série e quem a trocou.
+
+Cada linha tem a sua **data**, além da hora.
 
 **É guardado em disco**, por isso sobrevive a um reinício, a uma atualização ou simplesmente a fechar o navegador — o
 registo que lê de manhã ainda tem a noite anterior.
 
-Pode ligar ou desligar o fluxo de erros/avisos; **as ações de segurança são sempre registadas**.
-Códigos transitórios que oscilam durante o arranque (como «Location service init timeout») são registados
+**Registar eventos** liga ou desliga os códigos de erro e aviso do robô; **tudo o resto é sempre
+registado** — inícios, paragens, acoplamentos, os próprios comandos do Toolkit e as ações de segurança. A v2.8.0 ligou-o
+uma vez para todos.
+Códigos transitórios que oscilam durante o arranque (como «Tempo esgotado ao iniciar o posicionamento») são registados
 com moderação para não inundarem a lista.
 
-**📋 Copiar** apanha o registo inteiro num só toque — é a coisa mais útil que pode anexar a
-um [relatório de erro](Reporting-Bugs-and-Security-pt).
+**📋 Copiar** apanha o que está no ecrã; **⬇️ Transferir (.txt)** guarda todo o registo gravado num ficheiro de texto —
+é a coisa mais útil que pode anexar a um [relatório de erro](Reporting-Bugs-and-Security-pt).
 
 ## Registos RTK 🧰
 
@@ -136,7 +149,7 @@ robô.
 ## O que enviar com um relatório de erro
 
 1. A sua **versão** (mostrada no cabeçalho).
-2. A cópia do **Registo de eventos**, cobrindo a hora em que correu mal.
+2. O **Registo de eventos** — **⬇️ Transferir (.txt)** — cobrindo a hora em que correu mal.
 3. O que esperava vs o que aconteceu, e a hora a que aconteceu.
 4. Se estiver relacionado com RTK/ligação: uma **exportação do registo RTK**.
 

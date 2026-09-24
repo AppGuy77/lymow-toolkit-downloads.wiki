@@ -15,6 +15,18 @@ Ak používate **viac ako jednu základňovú stanicu RTK** — druhú pre vzdia
 - Vypíše vaše **základne**. Tá, ktorú kosačka hlási, tam už je — dajte jej **názov**, ktorý spoznáte (polia so sériovým číslom sú dosť široké na čítanie). Ostatné pridajte podľa sériového čísla a názvu.
 - Umožní vám **priradiť každú uloženú mapu k základni**. Každá mapa, ktorú **zálohujete z Toolkitu**, je označená základňou, na ktorej vznikla, takže sa vyplní sama; staršie mapy nastavíte raz ručne.
 - Pri **obnovení** a pri **každom prepnutí počas kosenia s viacerými mapami** Toolkit **naviaže základňu mapy skôr, než kosačka začne kosiť**, takže jej poloha a obe teplotné mapy sedia.
+- Základňa sa prepína iba vtedy, **keď je kosačka vo svojej stanici** *(v2.8.0)*: obnovenie mimo stanice sa
+  odmietne so správou a pri kosení s viacerými mapami sa kosačka najprv pošle domov — prepnutie základne vonku na trávniku
+  by ju mohlo dostať mimo jej mapy.
+- **Satelitné snímky pre každú základňu** *(v2.8.0)*. Každá základňa umiestni vaše mapy na satelitnú snímku trochu
+  inak, preto má každá základňa **vlastné zarovnanie snímok pre každého poskytovateľa snímok**. Každý riadok základne
+  uvádza, či je zarovnaná pre poskytovateľa zobrazeného na obrazovke, a **Zarovnať snímky** zálohuje aktuálnu mapu kosačky,
+  načíta jednu z máp danej základne (kosačka vo svojej stanici) a otvorí mapu odomknutú s bannerom: potiahnite
+  snímku na správne miesto a stlačte **🔒 Uzamknúť snímky**. Potom ponúkne ďalšiu základňu alebo vrátenie vašej bežnej mapy
+  späť. Prepnutie základne samo prepne aj zarovnanie — aj v Režime flotily, kde snímky sledujú
+  základňu vybranej kosačky a obrysy všetkých ostatných kosačiek sa posunú tak, aby sedeli. Základňa, ktorú ste nezarovnali,
+  používa zarovnanie lokality; zarovnanie, ktoré ste mali pred v2.8.0, sa ponechá pre základňu, na ktorej bola kosačka.
+- Táto stránka zobrazuje **celé sériové číslo** každej základne; denník udalostí zobrazuje iba jeho posledné 4 znaky.
 - Mapa **bez priradenej základne** si ponechá základňu, na ktorej je kosačka teraz — pre pozemok s jednou základňou sa nič nemení a túto stránku vôbec nikdy nepotrebujete.
 
 Toto sa týka len toho, *ktorú* základňu kosačka počúva. To, kde je táto základňa *dosiahnuteľná*, rieši **teplotná mapa spojenia** nižšie.

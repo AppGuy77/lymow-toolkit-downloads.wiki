@@ -57,8 +57,9 @@ need taastada samale niidukile või mõnele teisele, mis sulle kuulub.
 
 Kinnistule, kus on **rohkem kui üks RTK tugijaam**. Anna igale tugijaamale nimi ja määra iga salvestatud
 kaart tugijaamale, mille peal see kaardistati, nii et kaardi taastamisel seotakse õige tugijaam enne, kui
-niiduk niitma hakkab, ning selle asukoht ja soojuskaardid langevad kokku. Ühe tugijaamaga kinnistu ei vaja
-seda kunagi.
+niiduk niitma hakkab, ning selle asukoht ja soojuskaardid langevad kokku — alati ainult siis, kui niiduk on oma laadimisjaamas *(v2.8.0)*. Iga tugijaam saab
+ka oma satelliidipildi joonduse: vajuta igal tugijaamal **Joonda satelliidipilt** üks kord iga satelliidipildi pakkuja kohta
+*(v2.8.0)*. Ühe tugijaamaga kinnistu ei vaja seda kunagi.
 
 👉 **[RTK ja ühenduse soojuskaardid](RTK-and-Link-Heat-Maps-et)**
 
@@ -75,7 +76,11 @@ Liugurite kohal olev reaalajas rida näitab niiduki praegust WiFi- ja 4G-signaal
 
 ## 🌍 Konto ✅
 
-Logi sisse **mis tahes piirkonnast** — USA, Euroopa, Sydney, Hongkong — ja päises on **Logi välja** nupp piirkonna või konto vahetamiseks. Kui su niidukit loendis pole, on peaaegu alati põhjuseks piirkond. Vaata **[Esimene käivitus ja sisselogimine](First-Run-and-Sign-In-et)**.
+Logi sisse **mis tahes piirkonnast** — USA, Euroopa, Sydney, Hongkong — ja päises on nupp **Logi välja**:
+**Logi sellest seadmest välja** piirkonna või konto vahetamiseks või **Logi kõigist seadmetest välja**
+*(v2.8.0)*, et lõpetada korraga kõik seansid sinu Lymow kontol — ametlik rakendus igas telefonis, iga
+Toolkit ja Home Assistanti lisandmoodul. Seejärel peab igaüks sinu parooliga uuesti sisse logima. Kui su niidukit loendis pole, on
+peaaegu alati põhjuseks piirkond. Vaata **[Esimene käivitus ja sisselogimine](First-Run-and-Sign-In-et)**.
 
 ## 💡 Tuled 🧰
 

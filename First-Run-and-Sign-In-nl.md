@@ -53,8 +53,8 @@ aangemaakt:
 - **Sydney**
 - **Hongkong**
 
-> **Zie je je maaier niet?** Negen van de tien keer is het de verkeerde regio. Gebruik **Uitloggen** in
-> de kopbalk en log opnieuw in met een andere regio.
+> **Zie je je maaier niet?** Negen van de tien keer is het de verkeerde regio. Gebruik **Uitloggen** →
+> **Uitloggen op dit apparaat** in de kopbalk en log opnieuw in met een andere regio.
 
 ### E-mailadres en wachtwoord
 
@@ -105,7 +105,7 @@ eerst om je bevestiging en vertelt je wat het daar beschermt:
 - **Al het andere, inclusief elke Raspberry Pi**, koppelt het aan de hardware van die machine — een gekopieerde
   SD-kaart, een gekopieerde map of een back-up opent niets op een andere machine.
 
-Het staat standaard uit. Haal het vinkje weg bij je volgende keer inloggen, of gebruik **Uitloggen**, om het opgeslagen
+Het staat standaard uit. Haal het vinkje weg bij je volgende keer inloggen, of gebruik **Uitloggen** → **Uitloggen op dit apparaat**, om het opgeslagen
 wachtwoord te verwijderen. **Google- en Apple-accounts kunnen het niet gebruiken** — er is geen wachtwoord om op te slaan, dus Google
 en Apple vragen ongeveer eens per maand opnieuw.
 

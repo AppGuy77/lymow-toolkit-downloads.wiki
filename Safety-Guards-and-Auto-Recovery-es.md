@@ -23,8 +23,9 @@ en lenguaje sencillo, y cada parte se puede activar o desactivar por separado.
 ## Cada fallo tiene su propio ajuste de reinicio
 
 *(v1.46)* En **Ajustes → Avisos y errores**, los errores y avisos que el robot puede notificar se
-agrupan por la parte de la máquina de la que proceden: **Cuchillas y corte, Tracción y ruedas, Atascos /
-deslizamientos / obstáculos, Acoplamiento / carga / batería, Navegación y trayectoria, Sensores y cámara, Internos**.
+agrupan por la parte de la máquina de la que proceden: **Cuchillas y corte, Tracción y ruedas, Atascos, deslizamientos y
+obstáculos, Acoplamiento, carga y batería, Navegación y ruta, RTK y posicionamiento, Sensores y cámara, Paradas internas y
+desconocidas**, y un grupo bloqueado **Crítico para la seguridad (nunca se reinicia)**.
 Abre una categoría para ver qué significa cada fallo y elegir dos cosas: si el Toolkit reinicia el
 corte por él, y **cuántas veces**.
 
@@ -37,16 +38,19 @@ comporta el robot sin el Toolkit instalado.
 
 ### Activados por defecto
 
-Los atascos y enganchones en los que reiniciar en el sitio funciona de verdad: **Robot atascado (#21, #66), Cuchillas
-bloqueadas (#45), Parachoques bloqueado (#44), Deslizamiento (#19, #84), Deslizamiento en el pasillo (#83), Obstáculo
-en el pasillo (#74, #75), Obstáculo en el perímetro (#76, #77), Robot liberándose (W#24), Deslizamiento de rueda (W#30), Cuchillas
-atascadas (W#32), Sobrecorriente en cuchillas (W#12)**, y el propio estado «atascado, liberándose» del robot.
+Todo fallo que el Toolkit sabe nombrar se reinicia por defecto — **desactiva** los que prefieras revisar
+tú mismo. Seis filas empiezan **desactivadas**: **Detenido, sin código de error notificado**, **Un código que el Toolkit no
+reconoce** *(v2.8.0)*, **Sobrecorriente en cuchillas (#78)**, **Fallo de inicialización repetido (#85)**, **Cuchillas
+atascadas en hierba espesa (#89)** y **Sobretemperatura en cuchillas (#90)**.
 
-Todo lo demás está **desactivado** hasta que lo actives.
+**Un código que el Toolkit no reconoce** abarca cualquier código de fallo para el que no tiene nombre. Nadie puede decir si
+reiniciar con un código así es seguro — dos de ellos resultaron significar «fuera del mapa» y llevaron un robot contra la puerta de un
+garaje una y otra vez — así que no se toca salvo que actives la fila.
 
 ### Fallos que siempre requieren tu intervención
 
-**Levantado, elevación bloqueada, desnivel peligroso, inclinación excesiva y fuera de límites.** Mientras uno de estos está activo,
+**Levantado, elevación bloqueada, desnivel peligroso, inclinación excesiva, fuera de límites, fuera del mapa (#86, #87) y el
+planificador de rutas que pierde la posición del robot (#88)** *(los tres últimos desde la v2.8.0)*. Mientras uno de estos está activo,
 el Toolkit no envía **nada en absoluto** al robot: no borrará el error ni lo reiniciará.
 El firmware se detuvo por un motivo, y que un robot levantado se reinicie significa cuchillas girando donde hay
 manos. No aparecen en las categorías, porque no hay nada que configurar.
@@ -59,6 +63,11 @@ p. ej. *«Señal de cámara perdida (#32)»*.
 
 Un reinicio no puede hacer desaparecer un fallo real. Si la causa sigue ahí, el robot simplemente se detiene de nuevo,
 y para eso está el contador de reintentos.
+
+**Un incidente, un recuento** *(v2.8.0)*. El mismo fallo que vuelve en los 10 minutos siguientes a su último reinicio
+continúa el recuento de ese reinicio en lugar de empezar uno nuevo, y el recuento solo vuelve a empezar tras 30
+segundos de corte real. Antes, cualquier reanudación que avanzara 3 segundos lo ponía a cero, así que un robot podía volver a ser enviado
+contra el mismo obstáculo una y otra vez.
 
 **La reanudación se confirma, no se da por hecha** (v1.45.0). Enviar la orden y notificar el éxito no es
 lo mismo que el robot moviéndose: antes de la v1.45.0 el Toolkit hacía lo primero, y tras un
@@ -238,14 +247,14 @@ en la lista de Avisos y errores.
 ## Qué se registra
 
 Cada pausa de seguridad, reanudación automática y reintento va al **Registro de eventos** en
-**[Datos avanzados](Advanced-Data-Tab-es)**, con una marca de tiempo, la ubicación y las lecturas que
-lo dispararon. Las acciones de seguridad se registran **siempre**, aunque hayas desactivado el flujo general
-de errores/avisos.
+**[Datos avanzados](Advanced-Data-Tab-es)**, con su fecha y hora, la ubicación y las lecturas que
+lo dispararon — y cada inicio, pausa y reanudación indica quién lo causó. Desactivar **Registrar eventos** oculta solo los
+códigos de error y aviso del robot; todo lo demás se registra **siempre**.
 
 **El registro se guarda en disco.** Sobrevive a reinicios, actualizaciones y al cierre del navegador, así que «¿qué
 hizo el Toolkit a las 3 de la madrugada?» es una pregunta que de verdad puedes responder a la mañana siguiente.
 
-**📋 Copiar** en ese registro es lo que hay que adjuntar a un informe de error.
+**⬇️ Descargar (.txt)** en ese registro es lo que hay que adjuntar a un informe de error.
 
 ## Configuración inicial sugerida
 

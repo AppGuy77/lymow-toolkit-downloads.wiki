@@ -90,7 +90,7 @@ macOS/Windows Docker Desktop käyttävät tiedostoa `docker-compose.desktop.yml`
 ## 🔑 Kirjautumisongelmat
 
 **Leikkurini ei näy luettelossa.**
-Yhdeksän kertaa kymmenestä syy on **väärä alue**. Käytä yläpalkin **Kirjaudu ulos** -painiketta ja kirjaudu sitten
+Yhdeksän kertaa kymmenestä syy on **väärä alue**. Käytä yläpalkin **Kirjaudu ulos** → **Kirjaudu ulos tältä laitteelta** -toimintoa ja kirjaudu sitten
 uudelleen valiten **US**, **Eurooppa**, **Sydney** tai **Hongkong** — se, jolle Lymow-tilisi
 luotiin.
 
@@ -335,7 +335,16 @@ juuri sille kohdalle asetettu löysä raja ei voinut koskaan tulla voimaan. Päi
 **Se ei keskeytä koskaan.** Varmista, että vahdin pääkytkin on päällä ⚙️-ikkunassa ja että Toolkit
 on oikeasti käynnissä — vahdit toimivat vain silloin.
 
-**Satunnaisia keskeytyksiä, molemmat RTK-vahdit pois, ei mitään virallisesta sovelluksesta, Jatka toimii aina.** Se oli vastussääntö. Leikkuri ilmoittaa ”jumissa – irrottautuu” aina, kun se peruuttaa ja kääntyy päästäkseen jonkin ohi, ja jokainen versio ennen v2.2.3:a keskeytti sen heti, kun tila ilmestyi — katkaisten liikkeen, jonka leikkuri olisi saanut itse päätökseen — ja kun automaattinen jatkaminen oli pois, se jäi keskeytettynä seisomaan ilman vikakoodia (siis ilman sovelluksen ilmoitusta). Huonon RTK:n paikat pahentavat asiaa: siellä leikkuri poikkeaa ja luistaa enemmän. Versiosta v2.2.3 alkaen sääntö antaa leikkurille ensin **30 sekuntia** irrottautua itse, kuten virallinen sovellus tekee. Päivitä ja avaa sitten tapahtumaloki: jokainen rivi **Leikkuu keskeytetty** kertoo nyt, **kuka keskeytti** — Toolkit (ja mikä sääntö, vahti tai painike) tai ”ei Toolkitin komentama”, mikä tarkoittaa, että leikkuri keskeytti itse tai toinen sovellus teki sen. Se rivi on ensimmäinen luettava asia missä tahansa odottamattomassa keskeytyksessä.
+**Satunnaisia keskeytyksiä, molemmat RTK-vahdit pois, ei mitään virallisesta sovelluksesta, Jatka toimii aina.** Se oli
+vastussääntö. Leikkuri ilmoittaa ”jumissa – irrottautuu” aina, kun se peruuttaa ja kääntyy päästäkseen jonkin
+ohi, ja jokainen versio ennen v2.2.3:a keskeytti sen heti, kun tila ilmestyi — katkaisten liikkeen, jonka
+leikkuri olisi saanut itse päätökseen — ja kun automaattinen jatkaminen oli pois, se jäi keskeytettynä seisomaan
+ilman vikakoodia (siis ilman sovelluksen ilmoitusta). Huonon RTK:n paikat pahentavat asiaa: siellä leikkuri poikkeaa ja luistaa
+enemmän. Versiosta v2.2.3 alkaen sääntö antaa leikkurille ensin **30 sekuntia** irrottautua itse, kuten virallinen
+sovellus tekee. Päivitä ja avaa sitten tapahtumaloki: jokainen **Leikkuu keskeytetty** -rivi (🟡) kertoo, **kuka sen keskeytti**
+— Toolkit (ja mikä sääntö, vahti tai painike) tai ”ei Toolkitin antama komento”, mikä tarkoittaa, että
+leikkuri keskeytti itse tai toinen sovellus teki sen. Versiosta v2.8.0 alkaen jokainen aloitus (🟢) ja jatko (🟣) kertoo saman. Se rivi on ensimmäinen luettava asia missä tahansa
+odottamattomassa keskeytyksessä.
 
 ## 🎮 Kauko-ohjaus lopetti leikkuuni
 
@@ -403,7 +412,7 @@ se jatkuu, [ilmoita siitä](Reporting-Bugs-and-Security-fi).
 
 ## Yhä jumissa?
 
-1. Ota talteen **versiosi** (yläpalkki) ja **📋 Kopioi** **Tapahtumaloki** kohdasta
+1. Ota talteen **versiosi** (yläpalkki) ja **Tapahtumaloki** — **⬇️ Lataa (.txt)** — kohdasta
    **[Lisätiedot](Advanced-Data-Tab-fi)**.
 2. Kysy [Facebook-ryhmässä](https://www.facebook.com/share/g/1Jc7YfPStf/) tai avaa
    [issue-raportti](https://github.com/AppGuy77/lymow-toolkit-downloads/issues/new/choose).

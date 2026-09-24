@@ -40,8 +40,8 @@ Vælg din **region**, og log ind. Regionen skal matche den, din Lymow-konto blev
 - **Sydney**
 - **Hongkong**
 
-> **Dukker plæneklipperen ikke op?** Ni ud af ti gange er det den forkerte region. Brug **Log ud** i
-> toppen, og log ind igen med en anden.
+> **Dukker plæneklipperen ikke op?** Ni ud af ti gange er det den forkerte region. Brug **Log ud** →
+> **Log ud på denne enhed** i toppen, og log ind igen med en anden.
 
 ### E-mail og adgangskode
 
@@ -72,7 +72,9 @@ Vil du undgå, at det overhovedet sker, så sæt flueben ved **Forbliv logget in
 - **Windows og macOS** overlader den til styresystemets egen beskyttelse.
 - **Alt andet, inklusive alle Raspberry Pi'er**, binder den til maskinens egen hardware — et kopieret SD-kort, en kopieret mappe eller en sikkerhedskopi åbner intet på en anden maskine.
 
-Det er slået fra som standard. Fjern fluebenet, næste gang du logger ind, eller brug **Log ud** for at fjerne den gemte adgangskode. **Google- og Apple-konti kan ikke bruge det** — der er ingen adgangskode at gemme, så Google og Apple spørger igen cirka en gang om måneden.
+Det er slået fra som standard. Fjern fluebenet, næste gang du logger ind, eller brug **Log ud** → **Log ud på denne enhed** for at fjerne den gemte
+adgangskode. **Google- og Apple-konti kan ikke bruge det** — der er ingen adgangskode at gemme, så Google og
+Apple spørger igen cirka en gang om måneden.
 
 Alt, hvad en person med fuld adgang til den computer kan læse, kan de læse, mens den kører; det gælder for enhver app, der selv logger ind, inklusive den officielle Lymow-app. Det, dette forhindrer, er, at en kopi af dine filer kan bruges et andet sted.
 

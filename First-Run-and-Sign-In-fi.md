@@ -53,8 +53,8 @@ luotiin:
 - **Sydney**
 - **Hongkong**
 
-> **Eikö leikkuri näy?** Yhdeksän kertaa kymmenestä syy on väärä alue. Käytä yläpalkin **Kirjaudu ulos**
-> -painiketta ja kirjaudu uudelleen eri alueella.
+> **Eikö leikkuri näy?** Yhdeksän kertaa kymmenestä syy on väärä alue. Käytä yläpalkin **Kirjaudu ulos** →
+> **Kirjaudu ulos tältä laitteelta** -toimintoa ja kirjaudu uudelleen sisään eri alueella.
 
 ### Sähköposti ja salasana
 
@@ -104,7 +104,7 @@ sinua ensin vahvistamaan ja kertoo, mikä suojaa sitä siellä:
 - **Kaikki muut, mukaan lukien jokainen Raspberry Pi**, sitovat sen kyseisen koneen laitteistoon — kopioitu
   SD-kortti, kopioitu kansio tai varmuuskopio ei avaa mitään toisella koneella.
 
-Se on oletuksena pois päältä. Poista rasti seuraavalla kirjautumiskerralla tai käytä **Kirjaudu ulos** -painiketta poistaaksesi tallennetun
+Se on oletuksena pois päältä. Poista rasti seuraavalla kirjautumiskerralla tai valitse **Kirjaudu ulos** → **Kirjaudu ulos tältä laitteelta** poistaaksesi tallennetun
 salasanan. **Google- ja Apple-tilit eivät voi käyttää sitä** — tallennettavaa salasanaa ei ole, joten Google ja Apple kysyvät uudelleen
 noin kerran kuukaudessa.
 

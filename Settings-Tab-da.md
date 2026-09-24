@@ -73,7 +73,11 @@ gendanne dem på den samme plæneklipper eller på en anden, du ejer.
 
 ## 🛰 Multiple RTK 🧰 *(v2.7.1)*
 
-Til en have med **mere end én RTK-basestation**. Navngiv hver basestation, og tildel hvert gemt kort den basestation, det blev opmålt på, så en gendannelse af et kort binder den rigtige basestation, før plæneklipperen klipper, og dens position og varmekort flugter. En have med kun én basestation har aldrig brug for det.
+Til en have med **mere end én RTK-basestation**. Navngiv hver basestation, og tildel hvert gemt kort den
+basestation, det blev opmålt på, så en gendannelse af et kort binder den rigtige basestation, før plæneklipperen klipper, og dens
+position og varmekort flugter — altid kun med plæneklipperen på ladestationen *(v2.8.0)*. Hver basestation får også
+sin egen justering af satellitbilledet: tryk på **Justér luftfoto** ved hver basestation én gang pr. luftfotoudbyder
+*(v2.8.0)*. En have med kun én basestation har aldrig brug for det.
 
 👉 **[RTK- og forbindelsesvarmekort](RTK-and-Link-Heat-Maps-da)**
 
@@ -91,7 +95,9 @@ En live-linje over skyderne viser robottens aktuelle WiFi- og 4G-signal og, mens
 ## 🌍 Konto ✅
 
 Log ind fra **enhver region** — US, Europa, Sydney, Hongkong — og der er en **Log ud**-knap
-i toppen til at skifte region eller konto. Hvis din plæneklipper ikke dukker op på listen, er
+i toppen: **Log ud på denne enhed** for at skifte region eller konto, eller **Log ud på alle enheder**
+*(v2.8.0)* for at afslutte alle sessioner på din Lymow-konto på én gang — den officielle app på alle telefoner, hvert
+Toolkit og hver Home Assistant-add-on. Alle logger derefter ind igen med din adgangskode. Hvis din plæneklipper ikke dukker op på listen, er
 regionen næsten altid grunden. Se **[Første start og login](First-Run-and-Sign-In-da)**.
 
 ## 💡 Lys 🧰

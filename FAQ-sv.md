@@ -90,8 +90,9 @@ Fräschhet krediterar bara zoner som en **slutförd** klippning faktiskt rapport
 
 **Varför ligger satellitfotot förskjutet mot mina zoner?**
 Satellitbilder ligger oftast någon meter fel. Använd **🔓 Lås / justera bild** för att dra
-*fotot* på plats — **dina zoner flyttas aldrig**. Justeringen är en enda inställning per plats, gemensam för
-alla klippare där, varje webbläsare och kamerornas minikartor.
+*fotot* på plats — **dina zoner flyttas aldrig**. Justeringen är en enda inställning per plats och
+bildleverantör, gemensam för alla klippare där, varje webbläsare och kamerornas minikartor. Med två eller fler
+RTK-baser får varje bas sin egen: **Inställningar → Multiple RTK → Rikta in bilder** *(v2.8.0)*.
 
 **Kan jag klippa zoner från två olika kartor i en och samma körning?**
 Ja — **Använd flera kartor**. Båda kartorna måste dela samma laddstation och RTK-bas. Den officiella appen kan inte göra det alls.
@@ -103,7 +104,8 @@ Ja, via molnet, och Toolkit läser tillbaka kartan för att bekräfta att det ti
 Klippordning erbjuder **Mitten först**, **Kanten först** och **Endast mitten**. Se **[Klippinställningar](Cutting-Settings-Explained-sv)**.
 
 **Kan jag exportera mina data?**
-Ja — RTK-loggar exporteras till CSV/TXT, Händelseloggen har en **📋 Kopiera**, och kartsäkerhetskopior kan laddas ner som en `.zip` från en webbläsare på datorn.
+Ja — RTK-loggar exporteras till CSV/TXT, Händelseloggen har **📋 Kopiera** och **⬇️ Ladda ner (.txt)**, och kartsäkerhetskopior kan
+laddas ner som en `.zip` från en webbläsare på datorn.
 
 ---
 

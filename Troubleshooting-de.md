@@ -91,7 +91,7 @@ Docker Desktop unter macOS/Windows verwendet `docker-compose.desktop.yml`. Siehe
 ## 🔑 Anmeldeprobleme
 
 **Mein Mäher taucht nicht in der Liste auf.**
-In neun von zehn Fällen ist es die **falsche Region**. Nutze **Abmelden** in der Kopfzeile und melde dich dann
+In neun von zehn Fällen ist es die **falsche Region**. Nutze **Abmelden** → **Auf diesem Gerät abmelden** in der Kopfzeile und melde dich dann
 erneut an, mit **USA**, **Europa**, **Sydney** oder **Hongkong** — je nachdem, wo dein Lymow-Konto angelegt
 wurde.
 
@@ -346,7 +346,16 @@ strengste gewinnt immer.
 **Er pausiert nie.** Prüfe, ob der Hauptschalter der Schutzfunktion im ⚙️-Fenster an ist und ob das Toolkit
 überhaupt läuft — Schutzfunktionen arbeiten nur, solange es läuft.
 
-**Zufällige Pausen, beide RTK-Wächter aus, nichts von der offiziellen App, Fortsetzen funktioniert immer.** Das war die Widerstandsregel. Der Mäher meldet „festgefahren – befreit sich“, sobald er zurücksetzt und dreht, um an etwas vorbeizukommen, und jede Version vor v2.2.3 hat ihn in dem Moment pausiert, in dem dieser Zustand auftrat — und damit ein Manöver abgebrochen, das der Mäher selbst beendet hätte —, und bei ausgeschalteter Auto-Wiederaufnahme stand er dann pausiert ohne Fehlercode da (also ohne App-Benachrichtigung). Stellen mit schlechtem RTK verschlimmern es: Dort weicht der Mäher öfter ab und rutscht mehr. Seit v2.2.3 gibt die Regel dem Mäher zuerst **30 Sekunden**, um sich selbst zu befreien, so wie die offizielle App. Aktualisieren, dann das Ereignisprotokoll öffnen: Jede Zeile **Mähvorgang pausiert** sagt jetzt, **wer pausiert hat** — das Toolkit (und welche Regel, welcher Wächter oder welche Schaltfläche) oder „nicht vom Toolkit befohlen“, was bedeutet, dass der Mäher selbst pausiert hat oder eine andere App. Diese Zeile ist das Erste, was man bei jeder unerwarteten Pause liest.
+**Zufällige Pausen, beide RTK-Wächter aus, nichts von der offiziellen App, Fortsetzen funktioniert immer.** Das war
+die Widerstandsregel. Der Mäher meldet „festgefahren – befreit sich“, sobald er zurücksetzt und dreht, um an etwas
+vorbeizukommen, und jede Version vor v2.2.3 hat ihn in dem Moment pausiert, in dem dieser Zustand auftrat — und damit ein
+Manöver abgebrochen, das der Mäher selbst beendet hätte —, und bei ausgeschalteter Auto-Wiederaufnahme stand er dann pausiert
+ohne Fehlercode da (also ohne App-Benachrichtigung). Stellen mit schlechtem RTK verschlimmern es: Dort weicht der Mäher öfter ab
+und rutscht mehr. Seit v2.2.3 gibt die Regel dem Mäher zuerst **30 Sekunden**, um sich selbst zu befreien, so wie die offizielle
+App. Aktualisieren, dann das Ereignisprotokoll öffnen: Jede Zeile **Mähvorgang pausiert** (🟡) sagt, **wer pausiert hat**
+— das Toolkit (und welche Regel, welcher Wächter oder welche Schaltfläche) oder „nicht vom Toolkit befohlen“, was bedeutet, dass der
+Mäher selbst pausiert hat oder eine andere App. Seit v2.8.0 sagen jeder Start (🟢) und jedes Fortsetzen (🟣) dasselbe. Diese Zeile ist das Erste, was man bei jeder Pause liest, die man nicht
+erwartet hat.
 
 ## 🎮 Die Fernsteuerung hat meinen Mähvorgang beendet
 
@@ -418,7 +427,7 @@ bleibt, [melde es](Reporting-Bugs-and-Security-de).
 
 ## Immer noch nicht weiter?
 
-1. Halte deine **Version** (Kopfzeile) und ein **📋 Kopieren** des **Ereignisprotokolls** aus
+1. Halte deine **Version** (Kopfzeile) und das **Ereignisprotokoll** — **⬇️ Herunterladen (.txt)** — aus
    **[Erweiterte Daten](Advanced-Data-Tab-de)** bereit.
 2. Frag in der [Facebook-Gruppe](https://www.facebook.com/share/g/1Jc7YfPStf/) oder eröffne ein
    [Issue](https://github.com/AppGuy77/lymow-toolkit-downloads/issues/new/choose).

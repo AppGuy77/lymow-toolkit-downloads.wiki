@@ -23,8 +23,9 @@ as explica em linguagem simples, e cada parte pode ser ligada ou desligada de fo
 ## Cada falha tem a sua própria definição de reinício
 
 *(v1.46)* Em **Definições → Avisos e erros**, os erros e avisos que o robô pode comunicar estão
-agrupados pela parte da máquina de onde vêm — **Lâminas e corte, Tração e rodas, Preso /
-a deslizar / obstáculos, Acoplamento / carregamento / bateria, Navegação e trajeto, Sensores e câmara, Interno**.
+agrupados pela parte da máquina de onde vêm — **Lâminas e corte, Tração e rodas, Preso, patinagem e
+obstáculos, Acoplamento, carregamento e bateria, Navegação e trajeto, RTK e posicionamento, Sensores e câmara, Paragens
+internas e desconhecidas**, e um grupo bloqueado **Crítico para a segurança (nunca reiniciado)**.
 Abra uma categoria para ver o que cada falha significa e escolher duas coisas: se o Toolkit reinicia o
 corte nesse caso, e **quantas vezes**.
 
@@ -37,16 +38,19 @@ robô se comporta sem o Toolkit instalado.
 
 ### Ligadas por predefinição
 
-Os encravamentos e prisões em que reiniciar no local funciona mesmo: **Robô preso (#21, #66), Lâminas
-encravadas (#45), Para-choques encravado (#44), Deslize detetado (#19, #84), Deslize no corredor (#83), Obstáculo
-no corredor (#74, #75), Obstáculo no perímetro (#76, #77), Robô a libertar-se (W#24), Deslize das rodas (W#30), Lâminas
-presas (W#32), Sobrecorrente das lâminas (W#12)**, e o próprio estado «preso — a libertar-se» do robô.
+Todas as falhas que o Toolkit consegue nomear reiniciam por predefinição — **desligue** as que prefere ver
+você mesmo. Seis linhas começam **desligadas**: **Parado, sem código de falha reportado**, **Um código que o Toolkit não
+reconhece** *(v2.8.0)*, **Sobrecorrente das lâminas (#78)**, **A inicialização falhou repetidamente (#85)**, **Lâminas
+presas em relva densa (#89)** e **Sobreaquecimento das lâminas (#90)**.
 
-Tudo o resto está **desligado** até que o ligue.
+**Um código que o Toolkit não reconhece** abrange qualquer código de falha a que o Toolkit não sabe dar nome. Ninguém sabe dizer se
+reiniciar com um código destes é seguro — dois deles acabaram por significar «fora do mapa» e levaram um robô contra uma
+porta de garagem vezes sem conta — por isso não se lhe mexe, a menos que ligue a linha.
 
 ### Falhas que precisam sempre de si
 
-**Levantado, elevação bloqueada, queda perigosa, inclinação excessiva e fora dos limites.** Enquanto uma destas estiver ativa,
+**Levantado, elevação bloqueada, desnível perigoso, inclinação excessiva, fora dos limites, fora do mapa (#86, #87) e o planeador
+de percurso a perder a posição do robô (#88)** *(as três últimas a partir da v2.8.0)*. Enquanto uma destas estiver ativa,
 o Toolkit não envia **absolutamente nada** ao robô — não limpa o erro e não o reinicia.
 O firmware parou por um motivo, e um robô levantado a reiniciar significa lâminas a girar onde estão
 mãos. Não aparecem nas categorias, porque não há nada para configurar.
@@ -59,6 +63,11 @@ p. ex. *«Sinal da câmara perdido (#32)»*.
 
 Um reinício não consegue afastar uma falha real. Se a causa continuar lá, o robô simplesmente volta a parar,
 que é para isso que serve a contagem de tentativas.
+
+**Um incidente, uma contagem** *(v2.8.0)*. A mesma falha a regressar até 10 minutos depois do seu último reinício
+continua a contagem desse reinício em vez de começar uma nova, e a contagem só recomeça ao fim de 30
+segundos de corte real. Antes, qualquer retoma que andasse 3 segundos a repunha a zero, por isso um robô podia ser mandado
+de novo contra o mesmo obstáculo vezes sem conta.
 
 **A retoma é confirmada, não presumida** (v1.45.0). Enviar o comando e comunicar sucesso não é
 a mesma coisa que o robô mover-se — antes da v1.45.0 o Toolkit fazia o primeiro, e depois de
@@ -238,14 +247,14 @@ na lista de Avisos e erros.
 ## O que fica registado
 
 Cada pausa de segurança, retoma automática e nova tentativa vai para o **Registo de eventos** em
-**[Dados avançados](Advanced-Data-Tab-pt)**, com uma data e hora, a localização, e as leituras que
-a desencadearam. As ações de segurança são **sempre** registadas, mesmo que tenha desligado o fluxo
-geral de erros/avisos.
+**[Dados avançados](Advanced-Data-Tab-pt)**, com a sua data e hora, a localização e as leituras que
+a desencadearam — e cada início, pausa e retoma diz quem o provocou. **Registar eventos** desligado esconde apenas os
+códigos de erro e aviso do robô; tudo o resto é **sempre** registado.
 
 **O registo é mantido em disco.** Sobrevive a reinícios, atualizações e ao fechar do navegador — por isso «o que fez
 o Toolkit às 3 da manhã?» é uma pergunta a que consegue mesmo responder na manhã seguinte.
 
-O **📋 Copiar** nesse registo é o que deve anexar a um relatório de erro.
+O **⬇️ Transferir (.txt)** nesse registo é o que deve anexar a um relatório de erro.
 
 ## Configuração inicial sugerida
 

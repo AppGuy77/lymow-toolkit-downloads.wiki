@@ -89,8 +89,9 @@ macOS/Windows Docker Desktop a `docker-compose.desktop.yml` fájlt. Lásd:
 ## 🔑 Bejelentkezési problémák
 
 **A fűnyíróm nem jelenik meg a listában.**
-Tízből kilencszer **rossz a régió**. Használja a fejléc **Kijelentkezés** gombját, majd jelentkezzen be újra az
-**USA**, **Európa**, **Sydney** vagy **Hongkong** régiót választva – amelyikben a Lymow-fiók létrejött.
+Tízből kilencszer **rossz a régió**. Használja a fejlécben a **Kijelentkezés** → **Kijelentkezés erről az eszközről** lehetőséget, majd jelentkezzen be
+újra az **USA**, **Európa**, **Sydney** vagy **Hongkong** régiót választva – amelyikben a Lymow-fiók
+létrejött.
 
 **A Google- vagy Apple-bejelentkezés nem fejeződik be.**
 - **Telefonról vagy másik számítógépről** nézi? A bejelentkezési böngésző a **Toolkit gépén** fut, ezért a
@@ -332,7 +333,16 @@ hogy semmi, ami *átfedi* azt a pontot, nem szigorúbb-e – mindig a legszigor�
 **Sosem szünetel.** Győződjön meg róla, hogy a védelem főkapcsolója be van kapcsolva a ⚙️ ablakban, és hogy a
 Toolkit ténylegesen fut – a védelmek csak addig működnek, amíg fut.
 
-**Véletlenszerű szünetek, mindkét RTK-őr kikapcsolva, semmi a hivatalos appból, a Folytatás mindig működik.** Ez az ellenállás-szabály volt. A fűnyíró „elakadt – szabadul” állapotot jelent, valahányszor tolat és fordul, hogy elkerüljön valamit, és a v2.2.3 előtti minden verzió abban a pillanatban szüneteltette, amint ez az állapot megjelent — megszakítva egy manővert, amelyet a fűnyíró magától befejezett volna —, és kikapcsolt automatikus folytatás mellett ezután hibakód nélkül állt szüneteltetve (tehát app-értesítés nélkül). A rossz RTK-jú helyek rontanak a helyzeten: ott a fűnyíró többet tér el és csúszik. A v2.2.3-tól a szabály először **30 másodpercet** ad a fűnyírónak, hogy magától kiszabaduljon, ahogy a hivatalos app is teszi. Frissítsen, majd nyissa meg az eseménynaplót: minden **Nyírás szüneteltetve** sor most megmondja, **ki szüneteltette** — a Toolkit (és melyik szabály, őr vagy gomb), vagy „nem a Toolkit utasította”, ami azt jelenti, hogy a fűnyíró magától állt meg, vagy egy másik alkalmazás tette. Minden váratlan szünetnél ez a sor az első, amit el kell olvasni.
+**Véletlenszerű szünetek, mindkét RTK-őr kikapcsolva, semmi a hivatalos appból, a Folytatás mindig működik.** Ez
+az ellenállás-szabály volt. A fűnyíró „elakadt – szabadul” állapotot jelent, valahányszor tolat és fordul, hogy elkerüljön
+valamit, és a v2.2.3 előtti minden verzió abban a pillanatban szüneteltette, amint ez az állapot megjelent —
+megszakítva egy manővert, amelyet a fűnyíró magától befejezett volna —, és kikapcsolt automatikus folytatás mellett
+ezután hibakód nélkül állt szüneteltetve (tehát app-értesítés nélkül). A rossz RTK-jú helyek rontanak a helyzeten: ott
+a fűnyíró többet tér el és csúszik. A v2.2.3-tól a szabály először **30 másodpercet** ad a fűnyírónak, hogy magától
+kiszabaduljon, ahogy a hivatalos app is teszi. Frissítsen, majd nyissa meg az eseménynaplót: minden **Nyírás szüneteltetve** sor (🟡)
+megmondja, **ki szüneteltette** — a Toolkit (és melyik szabály, őr vagy gomb), vagy „nem a Toolkit utasítására”, ami azt
+jelenti, hogy a fűnyíró magától állt meg, vagy egy másik alkalmazás tette. A v2.8.0-tól minden indítás (🟢) és folytatás (🟣) ugyanezt megmondja.
+Minden váratlan szünetnél ez a sor az első, amit el kell olvasni.
 
 ## 🎮 A távirányítás befejezte a nyírásomat
 
@@ -401,7 +411,7 @@ továbbra is fennáll, [jelentse](Reporting-Bugs-and-Security-hu).
 
 ## Még mindig elakadt?
 
-1. Vegye elő a **verziót** (fejléc) és az **Eseménynapló** **📋 Másolás** gombjával készített másolatát a
+1. Vegye elő a **verziót** (fejléc) és az **Eseménynaplót** – **⬇️ Letöltés (.txt)** – a
    **[Részletes adatok](Advanced-Data-Tab-hu)** lapról.
 2. Kérdezzen a [Facebook-csoportban](https://www.facebook.com/share/g/1Jc7YfPStf/), vagy nyisson egy
    [issue-t](https://github.com/AppGuy77/lymow-toolkit-downloads/issues/new/choose).

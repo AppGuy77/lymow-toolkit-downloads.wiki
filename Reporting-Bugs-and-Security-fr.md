@@ -12,7 +12,7 @@ un formulaire vous guide pas à pas.
 1. **Votre version** — affichée dans l'en-tête du tableau de bord.
 2. **Votre plateforme** — Windows `.msi`, macOS, Linux, Docker, ou le module complémentaire Home Assistant.
 3. **Ce que vous attendiez** et **ce qui s'est passé**, et à peu près quand.
-4. **Le Journal des événements.** Allez dans **[Données avancées](Advanced-Data-Tab-fr)** → Journal des événements → **📋 Copier**,
+4. **Le Journal des événements.** Allez dans **[Données avancées](Advanced-Data-Tab-fr)** → Journal des événements → **⬇️ Télécharger (.txt)**,
    en couvrant le moment où cela a mal tourné. C'est de loin la chose la plus utile que vous puissiez joindre.
 5. Pour les problèmes de RTK, de liaison ou de « passage hors ligne » : un **export du journal RTK** (CSV ou TXT) et le
    **journal des coupures** depuis le ⚙️ de la Chaleur de liaison — voir

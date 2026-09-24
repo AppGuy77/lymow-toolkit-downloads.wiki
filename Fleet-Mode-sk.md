@@ -12,7 +12,7 @@ Režim flotily prevádzkuje **dve a viac kosačiek ako jednu**. Je dôvodom, pre
 
 **Nastavenia → Lokality.** Vytvorte pomenované miesta ("Doma", "Chata") a priraďte každú kosačku k jednému. Výber kosačky v hlavičke sa v režime flotily stane **výberom lokality**: mapa, kamery, výbery flotily aj každý výber kosačky zobrazujú len kosačky tejto lokality. "Všetky lokality" zobrazí každú kosačku. Nepriradená kosačka sa ukáže len pod "Všetky lokality".
 
-**Nastavenia → Časové pásmo → Časové pásma lokalít:** každá lokalita môže mať vlastné pásmo. Naplánované kosenia, nočné svetlo a plány oficiálnej aplikácie kosačiek v tejto lokalite sa ním riadia. Ponechajte lokalitu na "Časové pásmo toolkitu", ak chcete použiť pásmo vyššie; bez lokalít toto jedno pásmo platí pre každú kosačku.
+**Nastavenia → Časové pásmo → Časové pásma lokalít:** každá lokalita môže mať vlastné pásmo. Naplánované kosenia, nočné svetlo a plány oficiálnej aplikácie kosačiek v tejto lokalite sa ním riadia. Ponechajte lokalitu na "Časové pásmo Toolkitu", ak chcete použiť pásmo vyššie; bez lokalít toto jedno pásmo platí pre každú kosačku.
 
 ## Mapa flotily
 

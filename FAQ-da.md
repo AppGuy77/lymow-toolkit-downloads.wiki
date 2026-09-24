@@ -90,8 +90,9 @@ Friskhed krediterer kun zoner, som en **fuldført** klipning faktisk rapportered
 
 **Hvorfor er satellitfotoet forskudt i forhold til mine zoner?**
 Satellitbilleder er som regel en meter eller to forskudt. Brug **🔓 Lås / juster luftfoto** til at trække
-*fotoet* på plads — **dine zoner flytter sig aldrig**. Justeringen er én indstilling pr. sted, fælles for
-alle plæneklippere der, alle browsere og kameraernes minikort.
+*fotoet* på plads — **dine zoner flytter sig aldrig**. Justeringen er én indstilling pr. sted og
+luftfotoudbyder, fælles for alle plæneklippere der, alle browsere og kameraernes minikort. Med to eller flere
+RTK-basestationer får hver basestation sin egen: **Indstillinger → Multiple RTK → Justér luftfoto** *(v2.8.0)*.
 
 **Kan jeg klippe zoner fra to forskellige kort i én kørsel?**
 Ja — **Brug flere kort**. Begge kort skal dele samme ladestation og RTK-basestation. Den officielle app kan slet ikke det.
@@ -103,7 +104,8 @@ Ja, over skyen, og Toolkittet læser kortet tilbage for at bekræfte, at det slo
 Klipperækkefølge tilbyder **Midten først**, **Kanten først** og **Kun midten**. Se **[Klippeindstillinger](Cutting-Settings-Explained-da)**.
 
 **Kan jeg eksportere mine data?**
-Ja — RTK-logs eksporteres til CSV/TXT, hændelsesloggen har en **📋 Kopiér**-knap, og sikkerhedskopier af kortet kan hentes som en `.zip` fra en browser på en computer.
+Ja — RTK-logs eksporteres til CSV/TXT, hændelsesloggen har **📋 Kopiér** og **⬇️ Download (.txt)**, og sikkerhedskopier af kortet kan
+hentes som en `.zip` fra en browser på en computer.
 
 ---
 

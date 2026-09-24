@@ -90,7 +90,7 @@ Docker Desktop op macOS/Windows gebruikt `docker-compose.desktop.yml`. Zie
 ## 🔑 Problemen met inloggen
 
 **Mijn maaier staat niet in de lijst.**
-Negen van de tien keer is het de **verkeerde regio**. Gebruik **Uitloggen** in de kopbalk en log daarna
+Negen van de tien keer is het de **verkeerde regio**. Gebruik **Uitloggen** → **Uitloggen op dit apparaat** in de kopbalk en log daarna
 opnieuw in met **US**, **Europe**, **Sydney** of **Hong Kong** — de regio waarin je Lymow-account
 is aangemaakt.
 
@@ -336,7 +336,16 @@ een strengere instelling heeft — de strengste wint altijd.
 **Hij pauzeert nooit.** Controleer of de hoofdschakelaar van de bewaking aan staat in het ⚙️-venster, en of de Toolkit
 echt draait — bewakingen werken alleen zolang dat zo is.
 
-**Willekeurige pauzes, beide RTK-bewakers uit, niets van de officiële app, Hervatten werkt altijd.** Dat was de weerstandsregel. De maaier meldt 'vast – werkt zich los' telkens als hij achteruit rijdt en draait om ergens langs te komen, en elke versie vóór v2.2.3 pauzeerde hem op het moment dat die toestand verscheen — waarmee een manoeuvre werd afgebroken die de maaier zelf had afgemaakt — en met automatisch hervatten uit stond hij daarna gepauzeerd zonder storingscode (dus zonder app-melding). Plekken met slechte RTK maken het erger: daar wijkt de maaier vaker af en slipt hij meer. Sinds v2.2.3 geeft de regel de maaier eerst **30 seconden** om zich los te werken, zoals de officiële app doet. Werk bij en open het gebeurtenislogboek: elke regel **Maaien gepauzeerd** zegt nu **wie hem pauzeerde** — de Toolkit (en welke regel, bewaker of knop), of 'niet door de Toolkit opgedragen', wat betekent dat de maaier zelf pauzeerde of een andere app dat deed. Die regel is het eerste wat je leest bij elke onverwachte pauze.
+**Willekeurige pauzes, beide RTK-bewakers uit, niets van de officiële app, Hervatten werkt altijd.** Dat was
+de weerstandsregel. De maaier meldt 'vast – werkt zich los' telkens als hij achteruit rijdt en draait om ergens langs te komen,
+en elke versie vóór v2.2.3 pauzeerde hem op het moment dat die toestand verscheen — waarmee een
+manoeuvre werd afgebroken die de maaier zelf had afgemaakt — en met automatisch hervatten uit stond hij daarna gepauzeerd
+zonder storingscode (dus zonder app-melding). Plekken met slechte RTK maken het erger: daar wijkt de maaier vaker af en slipt hij
+meer. Sinds v2.2.3 geeft de regel de maaier eerst **30 seconden** om zich los te werken, zoals de officiële
+app doet. Werk bij en open het gebeurtenislogboek: elke regel **Maaien gepauzeerd** (🟡) zegt **wie hem pauzeerde**
+— de Toolkit (en welke regel, bewaker of knop), of 'niet door de Toolkit aangestuurd', wat betekent dat de
+maaier zelf pauzeerde of een andere app dat deed. Sinds v2.8.0 zegt elke start (🟢) en hervatting (🟣) hetzelfde. Die regel is het eerste wat je leest bij elke
+onverwachte pauze.
 
 ## 🎮 De afstandsbediening heeft mijn maaibeurt beëindigd
 
@@ -404,7 +413,7 @@ het aanhoudt, [meld het](Reporting-Bugs-and-Security-nl).
 
 ## Kom je er nog steeds niet uit?
 
-1. Noteer je **versie** (kopbalk) en maak een **📋 Kopie** van het **Gebeurtenislogboek** in
+1. Noteer je **versie** (kopbalk) en download het **Gebeurtenislogboek** — **⬇️ Downloaden (.txt)** — in
    **[Geavanceerde gegevens](Advanced-Data-Tab-nl)**.
 2. Vraag het in de [Facebook-groep](https://www.facebook.com/share/g/1Jc7YfPStf/), of open een
    [issue](https://github.com/AppGuy77/lymow-toolkit-downloads/issues/new/choose).

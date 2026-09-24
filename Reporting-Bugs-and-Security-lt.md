@@ -12,7 +12,7 @@ yra forma, kuri jus pravedžios per visą procesą.
 1. **Jūsų versija** — rodoma valdymo skydelio antraštėje.
 2. **Jūsų platforma** — Windows `.msi`, macOS, Linux, Docker arba Home Assistant priedas.
 3. **Ko tikėjotės** ir **kas įvyko**, ir maždaug kada.
-4. **Įvykių žurnalas.** Eikite į **[Išplėstiniai duomenys](Advanced-Data-Tab-lt)** → Įvykių žurnalas → **📋 Kopijuoti**,
+4. **Įvykių žurnalas.** Eikite į **[Išplėstiniai duomenys](Advanced-Data-Tab-lt)** → Įvykių žurnalas → **⬇️ Atsisiųsti (.txt)**,
    apimdami laiką, kai kažkas nutiko ne taip. Tai bene naudingiausias dalykas, kurį galite pridėti.
 5. RTK, ryšio ar „nutrūko ryšys“ problemoms: **RTK žurnalo eksportas** (CSV arba TXT) ir
    **ryšio nutrūkimų žurnalas** iš Ryšio žemėlapio ⚙️ — žr.

@@ -90,8 +90,9 @@ La freschezza accredita solo le zone che un taglio **completato** ha effettivame
 
 **Perché la foto satellitare è spostata rispetto alle mie zone?**
 Le immagini satellitari sono di solito spostate di qualche metro. Usa **🔓 Blocca / allinea immagini** per trascinare la
-*foto* al posto giusto — **le tue zone non si spostano mai**. L'allineamento è un'unica impostazione per posizione, condivisa
-da tutti i robot che vi si trovano, da ogni browser e dalle mini-mappe delle telecamere.
+*foto* al posto giusto — **le tue zone non si spostano mai**. L'allineamento è un'unica impostazione per posizione e fornitore
+di immagini, condivisa da tutti i robot che vi si trovano, da ogni browser e dalle mini-mappe delle telecamere. Con due o più basi
+RTK, ogni base ha il proprio: **Impostazioni → Multiple RTK → Allinea immagini** *(v2.8.0)*.
 
 **Posso tagliare zone di due mappe diverse in un'unica sessione?**
 Sì — **Usa più mappe**. Entrambe le mappe devono condividere la stessa base e la stessa stazione base RTK. L'app ufficiale non può farlo affatto.
@@ -103,7 +104,8 @@ Sì, tramite il cloud, e il Toolkit rilegge la mappa per confermare che sia stat
 L'ordine di taglio offre **Prima l'interno**, **Prima il perimetro** e **Solo interno**. Vedi **[Impostazioni di taglio](Cutting-Settings-Explained-it)**.
 
 **Posso esportare i miei dati?**
-Sì — i log RTK si esportano in CSV/TXT, il Registro eventi ha un pulsante **📋 Copia**, e i backup della mappa si possono scaricare come `.zip` da un browser desktop.
+Sì — i log RTK si esportano in CSV/TXT, il Registro eventi ha **📋 Copia** e **⬇️ Scarica (.txt)**, e i backup della mappa si possono
+scaricare come `.zip` da un browser desktop.
 
 ---
 

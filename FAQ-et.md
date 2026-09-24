@@ -122,8 +122,9 @@ ei arva kunagi. Katkestatud niitmine ei lähe arvesse.
 
 **Miks on satelliidipilt minu tsoonide suhtes nihkes?**
 Satelliidipildid on tavaliselt mõne meetri võrra nihkes. Kasuta **🔓 Lukusta / joonda pilt**, et lohistada
-*pilt* õigesse kohta — **sinu tsoonid ei liigu kunagi**. Joondus on üks seadistus asukoha kohta, mida jagavad
-kõik sealsed niidukid, iga brauser ja kaamera minikaardid.
+*pilt* õigesse kohta — **sinu tsoonid ei liigu kunagi**. Joondus on üks seadistus asukoha ja satelliidipildi
+pakkuja kohta, mida jagavad kõik sealsed niidukid, iga brauser ja kaamera minikaardid. Kui sul on kaks või enam RTK
+tugijaama, saab iga tugijaam oma joonduse: **Seaded → Multiple RTK → Joonda satelliidipilt** *(v2.8.0)*.
 
 **Kas ma saan ühe niitmisega niita kahe erineva kaardi tsoone?**
 Jah — **Kasuta mitut kaarti**. Mõlemal kaardil peab olema sama laadimisjaam ja RTK tugijaam. Ametlik
@@ -138,7 +139,7 @@ Niitmise järjekord pakub valikuid **Sisemus enne**, **Perimeeter enne** ja **Ai
 **[Lõikeseaded](Cutting-Settings-Explained-et)**.
 
 **Kas ma saan oma andmed eksportida?**
-Jah — RTK logid saab eksportida CSV/TXT-failina, Sündmuste logis on nupp **📋 Kopeeri** ja kaardi
+Jah — RTK logid saab eksportida CSV/TXT-failina, Sündmuste logis on nupud **📋 Kopeeri** ja **⬇️ Laadi alla (.txt)** ning kaardi
 varukoopiad saab lauaarvuti brauserist `.zip`-failina alla laadida.
 
 ---

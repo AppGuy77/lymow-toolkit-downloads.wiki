@@ -23,8 +23,9 @@ en français courant, et chaque partie peut être activée ou désactivée indé
 ## Chaque erreur a son propre réglage de redémarrage
 
 *(v1.46)* Sous **Réglages → Avertissements et erreurs**, les erreurs et avertissements que la tondeuse peut signaler sont
-regroupés selon la partie de la machine dont ils proviennent — **Lames et coupe, Traction et roues, Blocage /
-patinage / obstacles, Accostage / charge / batterie, Navigation et trajectoire, Capteurs et caméra, Interne**.
+regroupés selon la partie de la machine dont ils proviennent — **Lames et coupe, Transmission et roues, Blocage, patinage et
+obstacles, Accostage, charge et batterie, Navigation et trajet, RTK et positionnement, Capteurs et caméra, Arrêts internes et
+inconnus**, ainsi qu'un groupe verrouillé **Critique pour la sécurité (aucun redémarrage)**.
 Ouvrez une catégorie pour voir ce que signifie chaque erreur et choisir deux choses : si le Toolkit redémarre la
 tonte pour celle-ci, et **combien de fois**.
 
@@ -37,16 +38,19 @@ le comportement de la tondeuse sans le Toolkit installé.
 
 ### Activées par défaut
 
-Les bourrages et accrochages pour lesquels un redémarrage sur place fonctionne vraiment : **Tondeuse bloquée (#21, #66), Lames
-coincées (#45), Pare-chocs coincé (#44), Patinage (#19, #84), Patinage dans le passage (#83), Obstacle dans le
-passage (#74, #75), Obstacle en bordure (#76, #77), Tondeuse en dégagement (W#24), Patinage de roue (W#30), Lames
-bloquées (W#32), Surintensité des lames (W#12)**, ainsi que l'état « bloquée — dégagement » de la tondeuse elle-même.
+Chaque erreur que le Toolkit sait nommer redémarre par défaut — **désactivez** celles que vous préférez examiner
+vous-même. Six lignes sont **désactivées** au départ : **Arrêtée, aucun code d'erreur signalé**, **Un code que le Toolkit ne
+reconnaît pas** *(v2.8.0)*, **Surintensité des lames (#78)**, **Échecs répétés de l'initialisation (#85)**, **Lames bloquées
+dans l'herbe épaisse (#89)** et **Surchauffe des lames (#90)**.
 
-Tout le reste est **désactivé** jusqu'à ce que vous l'activiez.
+**Un code que le Toolkit ne reconnaît pas** couvre tout code d'erreur pour lequel il n'a pas de nom. Personne ne peut dire si
+redémarrer sur un tel code est sûr — deux d'entre eux se sont révélés signifier « hors de la carte » et ont envoyé une tondeuse contre une
+porte de garage encore et encore — il n'y est donc pas touché, sauf si vous activez la ligne.
 
 ### Les erreurs qui ont toujours besoin de vous
 
-**Soulèvement, relevage bloqué, chute dangereuse, inclinaison excessive et sortie des limites.** Tant que l'une d'elles est active,
+**Soulèvement, relevage bloqué, chute dangereuse, inclinaison excessive, sortie des limites, sortie de la carte (#86, #87) et perte de
+la position de la tondeuse par le planificateur de trajet (#88)** *(les trois dernières depuis la v2.8.0)*. Tant que l'une d'elles est active,
 le Toolkit n'envoie **absolument rien** à la tondeuse — il n'effacera pas l'erreur et ne la redémarrera pas.
 Le firmware s'est arrêté pour une raison, et une tondeuse soulevée qui redémarre, ce sont des lames qui tournent là où se
 trouvent des mains. Elles ne figurent pas dans les catégories, car il n'y a rien à configurer.
@@ -59,6 +63,11 @@ par ex. *« Signal caméra perdu (#32) »*.
 
 Un redémarrage ne peut pas faire disparaître de force une vraie erreur. Si la cause est toujours là, la tondeuse s'arrête simplement à nouveau,
 et c'est précisément à cela que sert le nombre de tentatives.
+
+**Un incident, un seul compte** *(v2.8.0)*. La même erreur qui revient dans les 10 minutes suivant son dernier redémarrage
+poursuit le compte de ce redémarrage au lieu d'en commencer un nouveau, et le compte ne repart de zéro qu'après 30
+secondes de tonte réelle. Auparavant, toute reprise qui roulait 3 secondes le remettait à zéro, si bien qu'une tondeuse pouvait être renvoyée
+dans le même obstacle encore et encore.
 
 **La reprise est confirmée, pas supposée** (v1.45.0). Envoyer la commande et annoncer un succès n'est
 pas la même chose que voir la tondeuse bouger — avant la v1.45.0, le Toolkit faisait le premier, et après un
@@ -238,14 +247,14 @@ dans la liste Avertissements et erreurs.
 ## Ce qui est consigné
 
 Chaque pause de sécurité, reprise automatique et nouvelle tentative va dans le **Journal des événements** de
-**[Données avancées](Advanced-Data-Tab-fr)**, avec l'horodatage, la position et les mesures qui
-l'ont déclenchée. Les actions de sécurité sont **toujours** consignées, même si vous avez désactivé le flux général
-d'erreurs/avertissements.
+**[Données avancées](Advanced-Data-Tab-fr)**, avec sa date et son heure, la position et les mesures qui
+l'ont déclenchée — et chaque démarrage, pause et reprise indique qui l'a provoqué. **Enregistrer les événements** désactivé ne masque que les
+codes d'erreur et d'avertissement de la tondeuse ; tout le reste est **toujours** consigné.
 
 **Le journal est conservé sur le disque.** Il survit aux redémarrages, aux mises à jour et à la fermeture du navigateur — ainsi « qu'a fait
 le Toolkit à 3 h du matin ? » est une question à laquelle vous pouvez réellement répondre le lendemain matin.
 
-**📋 Copier** sur ce journal, c'est ce qu'il faut joindre à un rapport de bug.
+**⬇️ Télécharger (.txt)** sur ce journal, c'est ce qu'il faut joindre à un rapport de bug.
 
 ## Configuration de départ suggérée
 

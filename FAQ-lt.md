@@ -129,8 +129,9 @@ nespėlioja. Nutrauktas pjovimas neįskaitomas.
 
 **Kodėl palydovinė nuotrauka pasislinkusi mano zonų atžvilgiu?**
 Palydoviniai vaizdai paprastai pasislinkę per metrą kitą. Naudokite **🔓 Užrakinti / sulygiuoti vaizdą** ir vilkite
-*nuotrauką* į vietą — **jūsų zonos niekada nejuda**. Sulygiavimas yra vienas nustatymas vienai vietai, bendras
-visoms ten esančioms vejapjovėms, kiekvienai naršyklei ir kamerų mini žemėlapiams.
+*nuotrauką* į vietą — **jūsų zonos niekada nejuda**. Sulygiavimas yra vienas nustatymas vienai vietai ir vaizdų
+teikėjui, bendras visoms ten esančioms vejapjovėms, kiekvienai naršyklei ir kamerų mini žemėlapiams. Turint dvi ar daugiau RTK
+bazių, kiekviena bazė turi savo: **Nustatymai → Multiple RTK → Sulygiuoti vaizdą** *(v2.8.0)*.
 
 **Ar galiu per vieną pjovimą nupjauti zonas iš dviejų skirtingų žemėlapių?**
 Taip — **Naudoti kelis žemėlapius**. Abu žemėlapiai turi turėti tą pačią stotelę ir RTK bazinę stotį. Oficiali programėlė
@@ -145,7 +146,7 @@ Pjovimo tvarka siūlo **Pirmiausia vidus**, **Pirmiausia perimetras** ir **Tik v
 **[Pjovimo nustatymai](Cutting-Settings-Explained-lt)**.
 
 **Ar galiu eksportuoti savo duomenis?**
-Taip — RTK žurnalai eksportuojami į CSV/TXT, Įvykių žurnalas turi **📋 Kopijuoti**, o žemėlapio atsargines kopijas galima
+Taip — RTK žurnalai eksportuojami į CSV/TXT, Įvykių žurnalas turi **📋 Kopijuoti** ir **⬇️ Atsisiųsti (.txt)**, o žemėlapio atsargines kopijas galima
 atsisiųsti kaip `.zip` iš stalinio kompiuterio naršyklės.
 
 ---

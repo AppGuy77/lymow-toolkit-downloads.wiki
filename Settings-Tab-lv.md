@@ -73,7 +73,11 @@ tās atjaunot tajā pašā pļāvējā vai citā, kas jums pieder.
 
 ## 🛰 Multiple RTK 🧰 *(v2.7.1)*
 
-Dārzam ar **vairāk nekā vienu RTK bāzes staciju**. Nosauciet katru bāzi un piešķiriet katru saglabāto karti tai bāzei, pret kuru tā uzmērīta, lai kartes atjaunošana piesaistītu pareizo bāzi, pirms pļāvējs sāk pļaut, un tā pozīcija un karstuma kartes salāgotos. Dārzam ar vienu bāzi tas nekad nav vajadzīgs.
+Dārzam ar **vairāk nekā vienu RTK bāzes staciju**. Nosauciet katru bāzi un piešķiriet katru saglabāto karti
+tai bāzei, pret kuru tā uzmērīta, lai kartes atjaunošana piesaistītu pareizo bāzi, pirms pļāvējs sāk pļaut, un tā
+pozīcija un karstuma kartes salāgotos — vienmēr tikai tad, kad pļāvējs ir savā stacijā *(v2.8.0)*. Katrai bāzei ir arī
+savs satelītattēla salāgojums: nospiediet **Salāgot attēlu** pie katras bāzes vienreiz katram attēlu pakalpojumu sniedzējam
+*(v2.8.0)*. Dārzam ar vienu bāzi tas nekad nav vajadzīgs.
 
 👉 **[RTK un savienojuma karstuma kartes](RTK-and-Link-Heat-Maps-lv)**
 
@@ -90,8 +94,10 @@ Tiešraides rinda virs slīdņiem rāda pļāvēja pašreizējo WiFi un 4G sign�
 
 ## 🌍 Konts ✅
 
-Pierakstieties no **jebkura reģiona** — ASV, Eiropas, Sidnejas, Honkongas — un galvenē ir poga **Izrakstīties**,
-lai mainītu reģionu vai kontu. Ja jūsu pļāvējs neparādās sarakstā, gandrīz vienmēr pie tā ir vainīgs
+Pierakstieties no **jebkura reģiona** — ASV, Eiropas, Sidnejas, Honkongas — un galvenē ir poga **Izrakstīties**:
+**Izrakstīties šajā ierīcē**, lai mainītu reģionu vai kontu, vai **Izrakstīties visās ierīcēs**
+*(v2.8.0)*, lai uzreiz beigtu visas sesijas jūsu Lymow kontā — oficiālo lietotni katrā tālrunī, katru
+Toolkit un Home Assistant papildinājumu. Pēc tam visi pierakstās vēlreiz ar jūsu paroli. Ja jūsu pļāvējs neparādās sarakstā, gandrīz vienmēr pie tā ir vainīgs
 reģions. Sk. **[Pirmā palaišana un pierakstīšanās](First-Run-and-Sign-In-lv)**.
 
 ## 💡 Gaismas 🧰

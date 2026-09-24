@@ -23,8 +23,9 @@ in plain English, and each part can be turned on or off independently.
 ## Every fault has its own restart setting
 
 *(v1.46)* Under **Settings → Warnings & errors**, the errors and warnings the mower can report are
-grouped by the part of the machine they come from — **Blade & cutting, Drive & wheels, Stuck /
-slipping / obstacles, Docking / charging / battery, Navigation & path, Sensors & camera, Internal**.
+grouped by the part of the machine they come from — **Blade & cutting, Drive & wheels, Stuck, slipping &
+obstacles, Docking, charging & battery, Navigation & path, RTK & positioning, Sensors & camera, Internal &
+unknown stops**, and a locked **Safety-critical (never restarted)** group.
 Open a category to see what each fault means and choose two things: whether the toolkit restarts the
 mow for it, and **how many times**.
 
@@ -37,16 +38,19 @@ mower behaves without the toolkit installed.
 
 ### On by default
 
-The jams and snags where restarting on the spot genuinely works: **Mower Stuck (#21, #66), Blade
-Jammed (#45), Bumper Jammed (#44), Slipping (#19, #84), Slipping on the Channel (#83), Channel
-Obstacle (#74, #75), Perimeter Obstacle (#76, #77), Robot Escaping (W#24), Wheel Slip (W#30), Blade
-Stuck (W#32), Blade Over-Current (W#12)**, and the mower's own "stuck — escaping" state.
+Every fault the Toolkit can name restarts by default — switch **off** the ones you would rather look at
+yourself. Six rows start **off**: **Stopped, no fault code reported**, **A code the Toolkit doesn't
+recognize** *(v2.8.0)*, **Blade over-current (#78)**, **Initialization failed repeatedly (#85)**, **Blade
+stuck in thick grass (#89)** and **Blade over-temperature (#90)**.
 
-Everything else is **off** until you switch it on.
+**A code the Toolkit doesn't recognize** covers any fault code it has no name for. Nobody can say whether
+restarting on such a code is safe — two of them turned out to mean "outside the map" and drove a mower into a
+garage door again and again — so it is left alone unless you switch the row on.
 
 ### Faults that always need you
 
-**Lifted, lift blocked, unsafe drop, excessive tilt and out of bounds.** While one of these is active
+**Lifted, lift blocked, unsafe drop, excessive tilt, out of bounds, outside the map (#86, #87) and the route
+planner losing the mower's position (#88)** *(the last three from v2.8.0)*. While one of these is active
 the toolkit sends the mower **nothing at all** — it will not clear the error and will not restart it.
 The firmware stopped for a reason, and a lifted mower restarting means blades spinning where hands
 are. They are not listed in the categories, because there is nothing to configure.
@@ -59,6 +63,11 @@ e.g. *"Camera signal lost (#32)"*.
 
 A restart cannot force a real fault away. If the cause is still there the mower simply stops again,
 which is what the retry count is for.
+
+**One incident, one count** *(v2.8.0)*. The same fault coming back within 10 minutes of its last restart
+continues that restart's count instead of starting a new one, and the count only starts over after 30
+seconds of real mowing. Before, any resume that drove for 3 seconds reset it, so a mower could be sent back
+into the same obstacle again and again.
 
 **The resume is confirmed, not assumed** (v1.45.0). Sending the command and reporting success is
 not the same thing as the mower moving — before v1.45.0 the Toolkit did the former, and after a
@@ -252,14 +261,14 @@ in the Warnings & errors list.
 ## What gets logged
 
 Every safety pause, auto-resume, and retry goes to the **Event log** in
-**[Advanced Data](Advanced-Data-Tab)**, with a timestamp, the location, and the readings that
-triggered it. Safety actions are **always** logged, even if you've turned the general
-error/warning stream off.
+**[Advanced Data](Advanced-Data-Tab)**, with its date and time, the location, and the readings that
+triggered it — and every start, pause and resume says who caused it. **Record events** off hides only the
+mower's error and warning codes; everything else is **always** logged.
 
 **The log is kept on disk.** It survives restarts, updates, and closing the browser — so "what did
 the Toolkit do at 3am?" is a question you can actually answer the next morning.
 
-**📋 Copy** on that log is what to attach to a bug report.
+**⬇️ Download (.txt)** on that log is what to attach to a bug report.
 
 ## Suggested starting configuration
 

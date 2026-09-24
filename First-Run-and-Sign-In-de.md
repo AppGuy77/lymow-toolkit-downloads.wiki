@@ -53,8 +53,8 @@ Wähle deine **Region** und melde dich an. Die Region muss die sein, in der dein
 - **Sydney**
 - **Hongkong**
 
-> **Mäher taucht nicht auf?** In neun von zehn Fällen ist es die falsche Region. Nutze **Abmelden** in
-> der Kopfzeile und melde dich mit einer anderen erneut an.
+> **Mäher taucht nicht auf?** In neun von zehn Fällen ist es die falsche Region. Nutze **Abmelden** →
+> **Auf diesem Gerät abmelden** in der Kopfzeile und melde dich mit einer anderen erneut an.
 
 ### E-Mail und Passwort
 
@@ -104,9 +104,9 @@ deshalb bittet es dich zuerst um Bestätigung und sagt dir, was es dort schützt
 - **Alles andere, einschließlich jedes Raspberry Pi**, bindet es an die Hardware dieses Rechners — eine kopierte
   SD-Karte, ein kopierter Ordner oder eine Sicherung öffnet auf einem anderen Rechner nichts.
 
-Standardmäßig ist es aus. Entferne den Haken bei der nächsten Anmeldung oder nutze **Abmelden**, um das
-gespeicherte Passwort zu entfernen. **Google- und Apple-Konten können es nicht nutzen** — es gibt kein Passwort zu
-speichern, deshalb fragen Google und Apple etwa einmal im Monat erneut.
+Standardmäßig ist es aus. Entferne den Haken bei der nächsten Anmeldung oder nutze **Abmelden** → **Auf diesem Gerät abmelden**, um das gespeicherte
+Passwort zu entfernen. **Google- und Apple-Konten können es nicht nutzen** — es gibt kein Passwort zu speichern, deshalb fragen Google und
+Apple etwa einmal im Monat erneut.
 
 Was jemand mit vollem Zugriff auf diesen Computer lesen kann, kann er lesen, solange es läuft; das gilt für jede
 App, die sich selbst anmeldet, die offizielle Lymow-App eingeschlossen. Was das verhindert, ist, dass eine Kopie

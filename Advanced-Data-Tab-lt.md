@@ -76,24 +76,37 @@ išvalyti.
 
 ## Įvykių žurnalas 🧰
 
-Laiko žymomis pažymėta istorija visko, kas buvo svarbu:
+Datomis pažymėta istorija visko, kas buvo svarbu:
 
+- Kiekvienas **vejapjovės veiklos pasikeitimas** — pradėta, tęsiama, pristabdyta, grįžta namo, stotelėje,
+  kraunasi, visiškai įkrauta, laukia, nuotolinis valdymas, atnaujinama — ir **kas jį sukėlė**: ta
+  Toolkit dalis, kuri išsiuntė komandą (kuris mygtukas, taisyklė ar apsauga), arba **ne pagal Toolkit komandą**, kai
+  tai padarė oficiali programėlė, kitas Toolkit toje pačioje paskyroje arba pati vejapjovė. Pradžia pagal
+  pačios vejapjovės tvarkaraštį taip ir įvardijama, kai vejapjovė apie tai praneša. *(v2.8.0)*
+- Pradžios, tęsimo ir pabaigos eilutės **įvardija zonas** — „2 iš 5 zonų“, „visos 5 zonos“ arba „zonos dar
+  nepraneštos“, o kai vejapjovė jas praneša, jas įvardija atskira eilutė — be to, spalvoti žymekliai padeda jas lengvai rasti:
+  🟢 pradėtas, 🟡 pristabdytas, 🟣 tęsiamas.
 - Kiekvienas **saugos pristabdymas, automatinis tęsimas ir pakartojimas** — su vieta ir rodmenimis,
   kurie tai sukėlė.
 - Kiekviena **klaida ir įspėjimas, kurį praneša vejapjovė, išversti į aiškią kalbą** — „Peilių
   viršsrovis“, „Vejapjovė įstrigo“, „Silpnas RTK signalas“ ir taip toliau.
 - **Ryšio įvykiai** — ryšio nutrūkimai, prisijungimai iš naujo ir paskyros konfliktai („kita programėlė
   naudoja šią paskyrą“).
+- **RTK bazės pakeitimai** su paskutiniais 4 kiekvieno serijos numerio simboliais ir nurodymu, kas bazę perjungė.
+
+Kiekvienoje eilutėje yra ne tik laikas, bet ir **data**.
 
 **Jis saugomas diske**, todėl išlieka po paleidimo iš naujo, atnaujinimo ar tiesiog uždarius naršyklę —
 žurnale, kurį skaitote ryte, vis dar yra praėjusi naktis.
 
-Klaidų / įspėjimų srautą galite įjungti arba išjungti; **saugos veiksmai visada įrašomi**.
+**Įrašyti įvykius** įjungia arba išjungia vejapjovės klaidų ir įspėjimų kodus; **visa kita visada
+įrašoma** — pradžios, sustojimai, grįžimai į stotelę, paties Toolkit komandos ir saugos veiksmai. v2.8.0 šį nustatymą vieną kartą
+įjungė visiems.
 Trumpalaikiai kodai, kurie svyruoja paleidžiant (pvz., „Location service init timeout“), įrašomi
 retai, kad neužtvindytų sąrašo.
 
-**📋 Kopijuoti** paima visą žurnalą vienu paspaudimu — tai naudingiausias dalykas, kurį galima pridėti prie
-[pranešimo apie klaidą](Reporting-Bugs-and-Security-lt).
+**📋 Kopijuoti** paima tai, kas matoma ekrane; **⬇️ Atsisiųsti (.txt)** išsaugo visą įrašytą žurnalą kaip tekstinį failą —
+tai naudingiausias dalykas, kurį galima pridėti prie [pranešimo apie klaidą](Reporting-Bugs-and-Security-lt).
 
 ## RTK žurnalai 🧰
 
@@ -137,7 +150,7 @@ Tai tik skaitymo (stebėjimo) įrankiai. Juos saugu paleisti ir jie nieko nekei�
 ## Ką siųsti su pranešimu apie klaidą
 
 1. Jūsų **versiją** (rodoma antraštėje).
-2. **Įvykių žurnalo** kopiją, apimančią laiką, kai kažkas nutiko ne taip.
+2. **Įvykių žurnalą** — **⬇️ Atsisiųsti (.txt)** — apimantį laiką, kai kažkas nutiko ne taip.
 3. Ko tikėjotės ir kas įvyko, bei laiką, kada tai nutiko.
 4. Jei tai susiję su RTK / ryšiu: **RTK žurnalo eksportą**.
 

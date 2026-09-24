@@ -23,8 +23,9 @@ srozumitelně vysvětlí, a každou část lze zapnout či vypnout nezávisle.
 ## Každá porucha má vlastní nastavení restartu
 
 *(v1.46)* V nabídce **Nastavení → Varování a chyby** jsou chyby a varování, která sekačka může hlásit,
-seskupené podle části stroje, ze které pocházejí — **Nože a sekání, Pohon a kola, Uvíznutí /
-prokluz / překážky, Dokování / nabíjení / baterie, Navigace a dráha, Snímače a kamera, Vnitřní**.
+seskupené podle části stroje, ze které pocházejí — **Nože a sekání, Pohon a kola, Uvíznutí, prokluz a
+překážky, Dokování, nabíjení a baterie, Navigace a dráha, RTK a polohování, Snímače a kamera, Vnitřní a
+neznámá zastavení** a uzamčená skupina **Bezpečnostně kritické (bez restartu)**.
 Otevřete kategorii, abyste viděli, co která porucha znamená, a zvolte dvě věci: zda Toolkit sekání
 pro danou poruchu restartuje a **kolikrát**.
 
@@ -37,17 +38,20 @@ sekačka chová bez nainstalovaného Toolkitu.
 
 ### Zapnuto ve výchozím nastavení
 
-Zaseknutí a zachycení, kde restart na místě opravdu funguje: **Sekačka uvízla (#21, #66), Zaseknuté
-nože (#45), Zaseknutý nárazník (#44), Zjištěn prokluz (#19, #84), Prokluz v průchodu (#83), Překážka
-v průchodu (#74, #75), Překážka na obvodu (#76, #77), Robot se vyprošťuje (W#24), Prokluz kol (W#30),
-Nože uvízly (W#32), Nadproud nožů (W#12)** a vlastní stav sekačky „uvízla — vyprošťuje se“.
+Každá porucha, kterou Toolkit umí pojmenovat, se ve výchozím nastavení restartuje — **vypněte** ty, na které se raději
+podíváte sami. Šest řádků je zpočátku **vypnutých**: **Zastaveno, kód poruchy nenahlášen**, **Kód, který Toolkit
+nerozpozná** *(v2.8.0)*, **Nadproud nožů (#78)**, **Inicializace opakovaně selhala (#85)**, **Nože
+uvízly v husté trávě (#89)** a **Přehřátí nožů (#90)**.
 
-Vše ostatní je **vypnuté**, dokud to nezapnete.
+**Kód, který Toolkit nerozpozná** pokrývá jakýkoli kód poruchy, pro který Toolkit nemá název. Nikdo nedokáže říct, zda
+je restart při takovém kódu bezpečný — u dvou z nich se ukázalo, že znamenají „mimo mapu“, a sekačka kvůli nim znovu a znovu najela do
+garážových vrat — proto zůstává bez zásahu, dokud řádek nezapnete.
 
 ### Poruchy, které vždy potřebují vás
 
-**Zvednutí, zablokovaný zdvih, nebezpečný sráz, nadměrný náklon a opuštění hranic.** Dokud je jedna z nich
-aktivní, Toolkit sekačce neposílá **vůbec nic** — nevymaže chybu a nerestartuje ji.
+**Zvednutí, zablokovaný zdvih, nebezpečný sráz, nadměrný náklon, opuštění hranic, pozice mimo mapu (#86, #87) a ztráta
+polohy sekačky v plánovači trasy (#88)** *(poslední tři od v2.8.0)*. Dokud je jedna z nich aktivní,
+Toolkit sekačce neposílá **vůbec nic** — nevymaže chybu a nerestartuje ji.
 Firmware se zastavil z nějakého důvodu a restart zvednuté sekačky znamená rotující nože tam, kde jsou
 ruce. Nejsou uvedeny v kategoriích, protože není co nastavovat.
 
@@ -59,6 +63,11 @@ skutečnou poruchu — např. *„Ztráta signálu kamery (#32)“*.
 
 Restart nedokáže skutečnou poruchu vynutit pryč. Pokud příčina stále trvá, sekačka se prostě zase
 zastaví, a přesně k tomu slouží počet pokusů.
+
+**Jeden incident, jeden počet pokusů** *(v2.8.0)*. Stejná porucha, která se vrátí do 10 minut od posledního restartu,
+pokračuje v počtu pokusů tohoto restartu, místo aby začala nový, a počet se vynuluje až po 30
+sekundách skutečného sekání. Dříve ho vynulovalo jakékoli pokračování, které jelo 3 sekundy, takže sekačka mohla být posílána
+do stejné překážky znovu a znovu.
 
 **Pokračování je potvrzené, ne předpokládané** (v1.45.0). Odeslat příkaz a ohlásit úspěch není
 totéž co rozjetá sekačka — před v1.45.0 dělal Toolkit to první, a po zvednutém žacím ústrojí
@@ -237,14 +246,14 @@ v seznamu Varování a chyby.
 ## Co se zaznamenává
 
 Každá bezpečnostní pauza, automatické pokračování a pokus jde do **Protokolu událostí** v
-**[Pokročilá data](Advanced-Data-Tab-cs)**, s časovým razítkem, polohou a hodnotami, které to
-spustily. Bezpečnostní akce se zaznamenávají **vždy**, i když jste vypnuli obecný
-proud chyb/varování.
+**[Pokročilá data](Advanced-Data-Tab-cs)**, s datem a časem, polohou a hodnotami, které to
+spustily — a každé spuštění, pozastavení a obnovení uvádí, kdo ho způsobil. Vypnuté **Zaznamenávat události** skryje jen
+kódy chyb a varování sekačky; vše ostatní se zaznamenává **vždy**.
 
 **Protokol se uchovává na disku.** Přečká restarty, aktualizace i zavření prohlížeče — takže „co dělal
 Toolkit ve 3 ráno?“ je otázka, na kterou si druhý den ráno opravdu můžete odpovědět.
 
-**📋 Kopírovat** u toho protokolu je to, co přiložit k hlášení chyby.
+**⬇️ Stáhnout (.txt)** u toho protokolu je to, co přiložit k hlášení chyby.
 
 ## Doporučená výchozí konfigurace
 

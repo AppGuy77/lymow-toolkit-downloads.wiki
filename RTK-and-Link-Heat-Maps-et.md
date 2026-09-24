@@ -25,6 +25,18 @@ mittevastavuse vea ja värviks soojuskaardid valesse kohta.
   ühe korra käsitsi.
 - **Taastamisel** ja **mitme kaardiga niitmise igal vahetusel** seob Toolkit **kaardi tugijaama enne, kui
   niiduk niitma hakkab**, nii et selle asukoht ja mõlemad soojuskaardid langevad kokku.
+- Tugijaama vahetatakse ainult **siis, kui niiduk on oma laadimisjaamas** *(v2.8.0)*: taastamisest laadimisjaamast eemal
+  keeldutakse teatega ja mitme kaardiga niitmine saadab niiduki esmalt koju — tugijaama vahetamine murul
+  võiks jätta niiduki tema kaardist välja.
+- **Satelliidipilt tugijaama kohta** *(v2.8.0)*. Iga tugijaam asetab sinu kaardid satelliidifotole veidi
+  erinevalt, seega saab iga tugijaam **oma satelliidipildi joonduse iga satelliidipildi pakkuja jaoks**. Iga tugijaama rida
+  ütleb, kas see on ekraanil oleva pakkuja jaoks joondatud, ja **Joonda satelliidipilt** varundab niiduki praeguse
+  kaardi, laadib ühe selle tugijaama kaartidest (niiduk laadimisjaamas) ja avab kaardi lukustamata koos bänneriga: lohista
+  foto paika ja vajuta **🔒 Lukusta satelliidipilt**. Seejärel pakub see järgmist tugijaama või sinu tavalise kaardi
+  tagasipanekut. Tugijaama vahetamine vahetab ka joonduse iseenesest — ka Pargirežiimis, kus satelliidipilt järgib
+  valitud niiduki tugijaama ja kõigi teiste niidukite piirjooni nihutatakse vastavalt. Tugijaam, mida sa pole joondanud,
+  kasutab asukoha joondust; joondus, mis sul oli enne v2.8.0, säilitatakse tugijaamale, millel niiduk oli.
+- See leht näitab iga tugijaama **täielikku seerianumbrit**; sündmuste logi näitab ainult selle 4 viimast märki.
 - Kaart, millel **pole tugijaama määratud**, jääb tugijaamale, mille peal niiduk praegu on — ühe
   tugijaamaga kinnistu jaoks ei muutu midagi ja seda lehte pole seal üldse vaja.
 

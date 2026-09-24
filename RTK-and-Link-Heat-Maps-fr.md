@@ -24,6 +24,18 @@ peindrait les cartes de chaleur au mauvais endroit.
   estampillée de la base sur laquelle elle a été faite, elle se remplit donc d'elle-même ; les cartes plus anciennes, vous les réglez une fois à la main.
 - Lors d'une **restauration**, et à **chaque changement d'une tonte multi-cartes**, le Toolkit **lie la base de la carte
   avant que la tondeuse ne tonde**, de sorte que sa position et les deux cartes de chaleur s'alignent.
+- La base n'est changée qu'**avec la tondeuse sur sa station** *(v2.8.0)* : une restauration loin de la station est
+  refusée avec un message, et une tonte multi-cartes renvoie d'abord la tondeuse à la station — changer de base en pleine pelouse
+  pourrait la placer hors de sa carte.
+- **Imagerie satellite par base** *(v2.8.0)*. Chaque base place vos cartes sur la photo satellite de façon légèrement
+  différente, chaque base a donc son **propre alignement de l'imagerie pour chaque fournisseur d'imagerie**. Chaque ligne de base
+  indique si elle est alignée pour le fournisseur affiché, et **Aligner l'imagerie** sauvegarde la carte actuelle de la
+  tondeuse, charge l'une des cartes de cette base (tondeuse sur sa station) et ouvre la carte déverrouillée avec un bandeau : faites glisser la
+  photo à sa place et appuyez sur **🔒 Verrouiller l'imagerie**. Il propose ensuite la base suivante, ou de remettre votre carte
+  habituelle. Changer de base change l'alignement tout seul — en mode flotte aussi, où l'imagerie suit la base de la
+  tondeuse sélectionnée et où les contours de toutes les autres tondeuses sont déplacés en conséquence. Une base que vous n'avez pas alignée
+  utilise l'alignement du lieu ; celui que vous aviez avant la v2.8.0 est conservé pour la base sur laquelle se trouvait la tondeuse.
+- Cette page affiche le **numéro de série complet** de chaque base ; le journal des événements n'en affiche que les 4 derniers caractères.
 - Une carte **sans base attribuée** conserve la base sur laquelle la tondeuse se trouve actuellement — rien ne change pour un
   jardin à base unique, où vous n'avez jamais besoin de cette page.
 

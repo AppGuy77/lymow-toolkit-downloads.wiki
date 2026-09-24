@@ -23,10 +23,11 @@ vysvetlenie v zrozumiteľnej reči a každú časť možno zapnúť alebo vypnú
 ## Každá chyba má vlastné nastavenie reštartu
 
 *(v1.46)* V časti **Nastavenia → Upozornenia a chyby** sú chyby a upozornenia, ktoré kosačka môže
-nahlásiť, zoskupené podľa časti stroja, z ktorej pochádzajú — **Nože a kosenie, Pohon a kolesá,
-Uviaznutie/preklz/prekážky, Dokovanie/nabíjanie/batéria, Navigácia a dráha, Snímače a kamera,
-Vnútorné**. Otvorte kategóriu, aby ste videli, čo jednotlivé chyby znamenajú, a vyberte dve veci:
-či Toolkit kvôli nim reštartuje kosenie a **koľkokrát**.
+nahlásiť, zoskupené podľa časti stroja, z ktorej pochádzajú — **Nože a kosenie, Pohon a kolesá, Uviaznutie, preklz a
+prekážky, Stanica, nabíjanie a batéria, Navigácia a trasa, RTK a polohovanie, Senzory a kamera, Vnútorné a
+neznáme zastavenia** a zamknutá skupina **Bezpečnostne kritické (nikdy sa nereštartujú)**.
+Otvorte kategóriu, aby ste videli, čo jednotlivé chyby znamenajú, a vyberte dve veci: či Toolkit
+kvôli nim reštartuje kosenie a **koľkokrát**.
 
 To znamená, že náraz do nárazníka sa môže zopakovať aj tucetkrát, kým mŕtva kamera sa nezopakuje
 vôbec. Pred verziou v1.46 pokrýval každú chybu naraz jeden vypínač a jedno políčko „max. počet
@@ -38,20 +39,22 @@ ako sa kosačka správa bez nainštalovaného Toolkitu.
 
 ### Predvolene zapnuté
 
-Zaseknutia a zachytenia, kde reštart na mieste naozaj funguje: **Kosačka uviazla (#21, #66), Nože
-zablokované (#45), Nárazník zaseknutý (#44), Preklz (#19, #84), Preklz v prechode (#83), Prekážka
-v prechode (#74, #75), Prekážka na obvode (#76, #77), Kosačka sa vyslobodzuje (W#24), Preklz kolesa
-(W#30), Nože zaseknuté (W#32), Nadprúd nožov (W#12)** a vlastný stav kosačky „uviazla —
-vyslobodzuje sa“.
+Každá chyba, ktorú Toolkit dokáže pomenovať, sa predvolene reštartuje — **vypnite** tie, na ktoré sa chcete radšej pozrieť
+sami. Šesť riadkov je na začiatku **vypnutých**: **Zastavená, bez nahláseného kódu poruchy**, **Kód, ktorý Toolkit
+nepozná** *(v2.8.0)*, **Nadprúd motora nožov (#78)**, **Inicializácia opakovane zlyhala (#85)**, **Nože
+zaseknuté v hustej tráve (#89)** a **Prehriatie motora nožov (#90)**.
 
-Všetko ostatné je **vypnuté**, kým to nezapnete.
+**Kód, ktorý Toolkit nepozná** zahŕňa akýkoľvek kód chyby, pre ktorý Toolkit nemá názov. Nikto nevie povedať, či je
+reštart pri takom kóde bezpečný — dva z nich sa ukázali ako „mimo mapy“ a opakovane poslali kosačku do
+garážovej brány — preto sa nechávajú na pokoji, pokiaľ tento riadok nezapnete.
 
 ### Chyby, ktoré vždy vyžadujú vás
 
-**Zdvihnutá, zablokované zdvihnutie, nebezpečný pád, nadmerné naklonenie a mimo hraníc.** Kým je
-niektorá z týchto aktívna, Toolkit neposiela kosačke **vôbec nič** — chybu nevymaže a kosačku
-nereštartuje. Firmvér zastavil z nejakého dôvodu a zdvihnutá kosačka, ktorá sa reštartuje, znamená
-nože točiace sa tam, kde sú ruky. Nie sú uvedené v kategóriách, pretože nie je čo nastavovať.
+**Zdvihnutá, zablokované zdvihnutie, nebezpečný pád, nadmerné naklonenie, mimo hraníc, mimo mapy (#86, #87) a plánovač
+trasy, ktorý stratil polohu kosačky (#88)** *(posledné tri od v2.8.0)*. Kým je niektorá z týchto aktívna,
+Toolkit neposiela kosačke **vôbec nič** — chybu nevymaže a kosačku nereštartuje.
+Firmvér zastavil z nejakého dôvodu a zdvihnutá kosačka, ktorá sa reštartuje, znamená nože točiace sa tam,
+kde sú ruky. Nie sú uvedené v kategóriách, pretože nie je čo nastavovať.
 
 ### Ako reštart funguje
 
@@ -61,6 +64,11 @@ pomenúvajú konkrétnu chybu — napr. *„Strata signálu kamery (#32)“*.
 
 Reštart nedokáže odstrániť skutočnú chybu nasilu. Ak je príčina stále prítomná, kosačka jednoducho
 znova zastaví — a práve na to slúži počet opakovaní.
+
+**Jeden incident, jedno počítadlo** *(v2.8.0)*. Tá istá chyba, ktorá sa vráti do 10 minút od posledného reštartu,
+pokračuje v počítadle toho reštartu namiesto toho, aby začala nové, a počítadlo sa vynuluje až po 30
+sekundách skutočného kosenia. Predtým ho vynulovalo akékoľvek pokračovanie, pri ktorom kosačka išla 3 sekundy, takže kosačku
+bolo možné posielať do tej istej prekážky znova a znova.
 
 **Pokračovanie sa potvrdzuje, nepredpokladá** (v1.45.0). Odoslať príkaz a nahlásiť úspech nie je
 to isté ako pohyb kosačky — pred verziou v1.45.0 Toolkit robil to prvé a po zdvihnutom kosiacom
@@ -240,14 +248,14 @@ presnosti** na mape — nie v zozname Upozornenia a chyby.
 ## Čo sa zaznamenáva
 
 Každé bezpečnostné pozastavenie, automatické pokračovanie a opakovanie ide do **Denníka udalostí**
-v **[Rozšírených údajoch](Advanced-Data-Tab-sk)**, s časovou značkou, miestom a hodnotami, ktoré to
-spustili. Bezpečnostné akcie sa zaznamenávajú **vždy**, aj keď ste všeobecný tok chýb/upozornení
-vypli.
+v **[Rozšírených údajoch](Advanced-Data-Tab-sk)**, s dátumom a časom, miestom a hodnotami, ktoré ho
+spustili — a pri každom spustení, pozastavení a pokračovaní je uvedené, kto ho spôsobil. Vypnutý prepínač **Zaznamenávať udalosti** skryje iba
+kódy chýb a varovaní kosačky; všetko ostatné sa zaznamenáva **vždy**.
 
 **Denník sa uchováva na disku.** Prežije reštarty, aktualizácie aj zatvorenie prehliadača — takže
 „čo Toolkit robil o 3:00 ráno?“ je otázka, na ktorú naozaj viete nasledujúce ráno odpovedať.
 
-**📋 Kopírovať** v tomto denníku je to, čo priložiť k hláseniu chyby.
+**⬇️ Stiahnuť (.txt)** v tomto denníku je to, čo treba priložiť k hláseniu chyby.
 
 ## Odporúčaná úvodná konfigurácia
 

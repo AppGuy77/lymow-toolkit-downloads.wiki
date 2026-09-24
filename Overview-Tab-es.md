@@ -57,9 +57,12 @@ Tus zonas RTK reales, dibujadas sobre imágenes de satélite o de callejero.
   conexión lenta. La misma elección se aplica al minimapa de las vistas de cámara.
 - **🔓 Bloquear / alinear imágenes** — las fotos de satélite suelen estar desplazadas un metro o dos. Desbloquea,
   **arrastra la foto** hasta que encaje con tus zonas reales y vuelve a bloquearla. **Tus zonas
-  nunca se mueven — solo la imagen de fondo**. La alineación es **un solo ajuste por ubicación**:
-  todos los robots de ese jardín, todos los navegadores, los minimapas de la cámara y el enlace del teléfono usan la misma
-  (un robot sin ubicación asignada comparte una alineación para toda la cuenta).
+  nunca se mueven — solo la imagen de fondo**. La alineación es **un solo ajuste por ubicación y
+  proveedor de imágenes**: todos los robots de ese jardín, todos los navegadores, los minimapas de la cámara y el enlace del teléfono usan
+  la misma (un robot sin ubicación asignada comparte una alineación para toda la cuenta). Con
+  **dos o más bases RTK**, cada base tiene su propia alineación *(v2.8.0)* — consulta
+  **[Múltiples bases RTK](RTK-and-Link-Heat-Maps-es)**; la etiqueta junto al candado indica entonces para qué base está
+  alineada.
 - El robot, la estación y la base RTK se dibujan a **tamaño real** (el robot mide 56 cm
   de ancho) y conservan su tamaño correcto al hacer zoom. El robot se desliza suavemente entre actualizaciones de GPS
   en lugar de dar saltos.

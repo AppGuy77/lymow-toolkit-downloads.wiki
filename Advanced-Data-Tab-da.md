@@ -73,24 +73,37 @@ noget til dit skyforbrug. Der er en kontakt til at stoppe nye rækker og en 🗑
 
 ## Hændelseslog 🧰
 
-En tidsstemplet historik over alt, der havde betydning:
+En dateret historik over alt, der havde betydning:
 
+- Hver **ændring i, hvad plæneklipperen laver** — startet, genoptaget, på pause, på vej hjem, på ladestationen,
+  lader, fuldt opladet, venter, fjernstyring, opdaterer — og **hvem der forårsagede den**: den del af
+  Toolkittet, der sendte kommandoen (hvilken knap, regel eller vagt), eller **ikke udløst af Toolkittet**, når
+  den officielle app, et andet Toolkit på samme konto eller plæneklipperen selv gjorde det. En start fra
+  plæneklipperens egen tidsplan nævnes som sådan, når plæneklipperen melder den. *(v2.8.0)*
+- Linjer for start, genoptagelse og afslutning **nævner zonerne** — „2 af 5 zoner“, „alle 5 zoner“ eller „zoner endnu ikke
+  rapporteret“ efterfulgt af en linje, der nævner dem, når plæneklipperen gør det — og farvede markører gør dem lette at finde:
+  🟢 startet, 🟡 på pause, 🟣 genoptaget.
 - Hver **sikkerhedspause, automatisk genoptagelse og gentagelse** — med stedet og de aflæsninger, der
   udløste den.
 - Hver **fejl og advarsel, plæneklipperen melder, oversat til almindeligt sprog** — „Kniv-
   overstrøm“, „Plæneklipper sidder fast“, „Svagt RTK-signal“ og så videre.
 - **Forbindelseshændelser** — tabte forbindelser, genforbindelser og kontokonflikt („en anden app
   bruger denne konto“).
+- **Skift af RTK-basestation**, med de sidste 4 tegn af hvert serienummer og hvem der skiftede den.
+
+Hver linje har sin **dato** såvel som sit klokkeslæt.
 
 **Den gemmes på disken**, så den overlever en genstart, en opdatering eller bare det at lukke browseren — den
 log, du læser om morgenen, har stadig i nat i sig.
 
-Du kan slå strømmen af fejl/advarsler til eller fra; **sikkerhedshandlinger logges altid**.
+**Registrér hændelser** slår plæneklipperens fejl- og advarselskoder til eller fra; **alt andet logges
+altid** — starter, stop, docking, Toolkittets egne kommandoer og sikkerhedshandlinger. v2.8.0 slog det til
+én gang for alle.
 Forbigående koder, der flimrer under opstart (som „Location service init timeout“), logges
 sparsomt, så de ikke oversvømmer listen.
 
-**📋 Kopiér** griber hele loggen i ét tryk — det er det mest nyttige, du kan vedhæfte til
-en [fejlrapport](Reporting-Bugs-and-Security-da).
+**📋 Kopiér** griber det, der er på skærmen; **⬇️ Download (.txt)** gemmer hele den optagede log som en tekstfil —
+det er det mest nyttige, du kan vedhæfte til en [fejlrapport](Reporting-Bugs-and-Security-da).
 
 ## RTK-logfiler 🧰
 
@@ -136,7 +149,7 @@ plæneklipperen.
 ## Hvad du skal sende med en fejlrapport
 
 1. Din **version** (vist i sidehovedet).
-2. Kopien af **Hændelseslog**, der dækker det tidspunkt, hvor det gik galt.
+2. **Hændelsesloggen** — **⬇️ Download (.txt)** — der dækker det tidspunkt, hvor det gik galt.
 3. Hvad du forventede, kontra hvad der skete, og hvornår det skete.
 4. Hvis det handler om RTK/forbindelse: en **RTK-logeksport**.
 

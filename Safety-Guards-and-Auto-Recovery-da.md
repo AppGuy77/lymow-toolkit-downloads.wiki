@@ -23,8 +23,9 @@ i almindeligt sprog, og hver del kan slås til eller fra uafhængigt af de andre
 ## Hver fejl har sin egen genstartsindstilling
 
 *(v1.46)* Under **Indstillinger → Advarsler og fejl** er de fejl og advarsler, plæneklipperen kan melde,
-grupperet efter den del af maskinen, de kommer fra — **Kniv og klipning, Drev og hjul, Sidder fast /
-spin / forhindringer, Ladestation / opladning / batteri, Navigation og rute, Sensorer og kamera, Interne**.
+grupperet efter den del af maskinen, de kommer fra — **Kniv og klipning, Drev og hjul, Fastkørsel, hjulspin og
+forhindringer, Ladestation, opladning og batteri, Navigation og rute, RTK og positionering, Sensorer og kamera, Interne og
+ukendte stop**, og en låst gruppe **Sikkerhedskritisk (genstartes aldrig)**.
 Åbn en kategori for at se, hvad hver fejl betyder, og vælg to ting: om Toolkit genstarter
 klipningen for den, og **hvor mange gange**.
 
@@ -37,16 +38,19 @@ plæneklipperen opfører sig, uden at Toolkit er installeret.
 
 ### Slået til som standard
 
-De blokeringer og hængere, hvor genstart på stedet faktisk virker: **Klipper sidder fast (#21, #66), Kniv
-blokeret (#45), Kofanger blokeret (#44), Hjulspin (#19, #84), Hjulspin i kanalen (#83), Forhindring i
-kanal (#74, #75), Forhindring på kanten (#76, #77), Robotten frigør sig (W#24), Hjulspin (W#30), Kniv
-sidder fast (W#32), Overstrøm i kniv (W#12)**, og plæneklipperens egen „sidder fast — frigør sig“-tilstand.
+Hver fejl, som Toolkit kan navngive, genstarter som standard — slå dem **fra**, du hellere selv vil
+kigge på. Seks rækker starter som **fra**: **Stoppet, ingen fejlkode rapporteret**, **En kode, som Toolkittet ikke
+genkender** *(v2.8.0)*, **Overstrøm i kniv (#78)**, **Initialisering mislykkedes gentagne gange (#85)**, **Kniv
+sidder fast i tæt græs (#89)** og **Kniv overophedet (#90)**.
 
-Alt andet er **fra**, indtil du slår det til.
+**En kode, som Toolkittet ikke genkender** dækker enhver fejlkode, det ikke har et navn til. Ingen kan sige, om
+en genstart på sådan en kode er sikker — to af dem viste sig at betyde „uden for kortet“ og kørte en plæneklipper ind i en
+garageport igen og igen — så den lades i fred, medmindre du slår rækken til.
 
 ### Fejl, der altid kræver dig
 
-**Løftet, løft blokeret, usikkert fald, for kraftig hældning og uden for området.** Mens en af disse er aktiv,
+**Løftet, løft blokeret, usikkert fald, for kraftig hældning, uden for området, uden for kortet (#86, #87) og at
+ruteplanlæggeren mister plæneklipperens position (#88)** *(de sidste tre fra v2.8.0)*. Mens en af disse er aktiv,
 sender Toolkit **slet intet** til plæneklipperen — den vil hverken rydde fejlen eller genstarte den.
 Firmwaren stoppede af en grund, og en løftet plæneklipper, der genstarter, betyder knive, der kører, hvor hænder
 er. De står ikke i kategorierne, fordi der ikke er noget at konfigurere.
@@ -59,6 +63,11 @@ f.eks. *„Kamerasignal tabt (#32)“*.
 
 En genstart kan ikke tvinge en reel fejl væk. Hvis årsagen stadig er der, stopper plæneklipperen bare igen,
 og det er det, antallet af forsøg er til for.
+
+**Én episode, én optælling** *(v2.8.0)*. Kommer den samme fejl tilbage inden for 10 minutter efter sin seneste genstart,
+fortsætter den genstarts optælling i stedet for at starte en ny, og optællingen starter først forfra efter 30
+sekunders reel klipning. Før nulstillede enhver genoptagelse, der kørte i 3 sekunder, den, så en plæneklipper kunne blive sendt
+ind i den samme forhindring igen og igen.
 
 **Genoptagelsen bekræftes, den antages ikke** (v1.45.0). At sende kommandoen og melde succes er
 ikke det samme som, at plæneklipperen bevæger sig — før v1.45.0 gjorde Toolkit det første, og efter et
@@ -237,14 +246,14 @@ i listen Advarsler og fejl.
 ## Hvad der logges
 
 Hver sikkerhedspause, automatisk genoptagelse og gentagelse går til **Hændelsesloggen** i
-**[Avancerede data](Advanced-Data-Tab-da)**, med et tidsstempel, stedet og de aflæsninger, der
-udløste den. Sikkerhedshandlinger logges **altid**, også hvis du har slået den generelle
-strøm af fejl/advarsler fra.
+**[Avancerede data](Advanced-Data-Tab-da)**, med dato og klokkeslæt, stedet og de aflæsninger, der
+udløste den — og hver start, pause og genoptagelse siger, hvem der forårsagede den. **Registrér hændelser** slået fra skjuler kun
+plæneklipperens fejl- og advarselskoder; alt andet logges **altid**.
 
 **Loggen gemmes på disken.** Den overlever genstarter, opdateringer og at lukke browseren — så „hvad gjorde
 Toolkit kl. 3 om natten?“ er et spørgsmål, du faktisk kan besvare næste morgen.
 
-**📋 Kopiér** på den log er det, du skal vedhæfte til en fejlrapport.
+**⬇️ Download (.txt)** i den log er det, du skal vedhæfte til en fejlrapport.
 
 ## Foreslået startkonfiguration
 

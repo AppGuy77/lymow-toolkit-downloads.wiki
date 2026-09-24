@@ -90,7 +90,7 @@ macOS/Windows Docker Desktop use `docker-compose.desktop.yml`. See
 ## 🔑 Sign-in problems
 
 **My mower doesn't show up in the list.**
-Nine times out of ten it's the **wrong region**. Use **Log out** in the header, then sign in
+Nine times out of ten it's the **wrong region**. Use **Log out** → **Log out of this device** in the header, then sign in
 again choosing **US**, **Europe**, **Sydney**, or **Hong Kong** — whichever your Lymow account
 was created in.
 
@@ -347,9 +347,9 @@ something, and every version before v2.2.3 paused it the instant that state appe
 maneuver the mower would have finished on its own — and with Auto-resume off it then sat Paused with
 no fault code (so no app notification). Poor-RTK spots make it worse: the mower veers and slips more
 there. Since v2.2.3 the rule gives the mower **30 seconds** to free itself first, the way the official
-app does. Update, then open the event log: every **Mowing paused** line now says **who paused it**
+app does. Update, then open the event log: every **Mowing paused** line (🟡) says **who paused it**
 — the Toolkit (and which rule, guard or button), or "not commanded by the Toolkit", which means the
-mower paused itself or another app did. That line is the first thing to read for any pause you did
+mower paused itself or another app did. Since v2.8.0 every start (🟢) and resume (🟣) says the same. That line is the first thing to read for any pause you did
 not expect.
 
 ## 🎮 Remote control ended my mow
@@ -421,7 +421,7 @@ it persists, [report it](Reporting-Bugs-and-Security).
 
 ## Still stuck?
 
-1. Grab your **version** (header) and a **📋 Copy** of the **Event log** from
+1. Grab your **version** (header) and the **Event log** — **⬇️ Download (.txt)** — from
    **[Advanced Data](Advanced-Data-Tab)**.
 2. Ask in the [Facebook group](https://www.facebook.com/share/g/1Jc7YfPStf/), or open an
    [issue](https://github.com/AppGuy77/lymow-toolkit-downloads/issues/new/choose).

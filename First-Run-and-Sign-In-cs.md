@@ -53,8 +53,8 @@ vytvořen:
 - **Sydney**
 - **Hongkong**
 
-> **Sekačka se nezobrazuje?** V devíti případech z deseti je to špatná oblast. Použijte **Odhlásit se** v
-> záhlaví a přihlaste se znovu s jinou.
+> **Sekačka se nezobrazuje?** V devíti případech z deseti je to špatná oblast. Použijte **Odhlásit se** →
+> **Odhlásit se z tohoto zařízení** v záhlaví a přihlaste se znovu s jinou.
 
 ### E-mail a heslo
 
@@ -105,7 +105,7 @@ požádá o potvrzení a řekne vám, co ho tam chrání:
   SD karta, zkopírovaná složka ani záloha na jiném stroji nic neotevřou.
 
 Ve výchozím stavu je to vypnuté. Uložené heslo odstraníte tak, že to při příštím přihlášení odškrtnete, nebo
-použijete **Odhlásit se**. **Účty Google a Apple to nemohou použít** — není žádné heslo k uložení, takže se Google
+použijete **Odhlásit se** → **Odhlásit se z tohoto zařízení**. **Účty Google a Apple to nemohou použít** — není žádné heslo k uložení, takže se Google
 a Apple ptají znovu zhruba jednou za měsíc.
 
 Cokoli, co si může přečíst kdokoli s plným přístupem k tomu počítači, si může přečíst, dokud Toolkit běží; to

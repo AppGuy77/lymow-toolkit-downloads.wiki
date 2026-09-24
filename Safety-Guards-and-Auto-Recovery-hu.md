@@ -23,9 +23,10 @@ közérthetően elmagyarázza, és minden rész egymástól függetlenül be- va
 ## Minden hibának saját újraindítási beállítása van
 
 *(v1.46)* A **Beállítások → Figyelmeztetések és hibák** alatt a fűnyíró által jelezhető hibák és figyelmeztetések
-az érintett géprész szerint vannak csoportosítva — **Kés és nyírás, Hajtás és kerekek, Elakadás / csúszás /
-akadályok, Dokkolás / töltés / akkumulátor, Navigáció és útvonal, Érzékelők és kamera, Belső**.
-Nyisson meg egy kategóriát, hogy lássa, mit jelent az egyes hibák, és válasszon két dolgot: újraindítsa-e miatta a
+az érintett géprész szerint vannak csoportosítva — **Kés és vágás, Hajtás és kerekek, Elakadás, csúszás és
+akadályok, Dokkolás, töltés és akkumulátor, Navigáció és útvonal, RTK és helymeghatározás, Érzékelők és kamera, Belső és
+ismeretlen leállások**, valamint egy zárolt **Biztonságkritikus (soha nem indul újra)** csoport.
+Nyisson meg egy kategóriát, hogy lássa, mit jelentenek az egyes hibák, és válasszon két dolgot: újraindítsa-e miattuk a
 Toolkit a nyírást, és **hányszor**.
 
 Ez azt jelenti, hogy egy lökhárító-koccanás akár tucatszor is újrapróbálkozhat, míg egy halott kamera egyáltalán
@@ -37,19 +38,22 @@ nélkül viselkedik.
 
 ### Alapból bekapcsolva
 
-Azok a beszorulások és megakadások, ahol a helyben újraindítás valóban működik: **Fűnyíró elakadt (#21, #66), Kés
-beszorult (#45), Lökhárító beszorult (#44), Csúszás (#19, #84), Csúszás az átjárón (#83), Akadály az átjárón (#74,
-#75), Akadály a szegélyen (#76, #77), Robot kiszabadulás (W#24), Kerékcsúszás (W#30), Kés elakadt (W#32), Kés
-túláram (W#12)**, valamint a fűnyíró saját „elakadt — kiszabadulás” állapota.
+Minden hiba, amelyet a Toolkit meg tud nevezni, alapból újraindul — kapcsolja **ki** azokat, amelyeket inkább maga
+néz meg. Hat sor **kikapcsolva** indul: **Leállt, hibakód nélkül**, **A Toolkit által nem
+ismert kód** *(v2.8.0)*, **Késmotor túláram (#78)**, **Az inicializálás többször sikertelen (#85)**, **Kés
+elakadt sűrű fűben (#89)** és **Késmotor túlmelegedés (#90)**.
 
-Minden más **ki van kapcsolva**, amíg be nem kapcsolja.
+**A Toolkit által nem ismert kód** minden olyan hibakódra vonatkozik, amelynek nincs neve. Senki sem tudja megmondani, hogy
+biztonságos-e egy ilyen kód után újraindítani — kettőről kiderült, hogy „térképen kívül” jelent, és az újraindítások újra meg újra
+nekivezettek egy fűnyírót egy garázskapunak —, ezért a Toolkit nem nyúl hozzá, hacsak be nem kapcsolja a sort.
 
 ### Hibák, amelyekhez mindig Önre van szükség
 
-**Megemelve, emelés blokkolva, veszélyes leejtés, túlzott dőlés és határon kívül.** Amíg ezek egyike aktív, a
-Toolkit **egyáltalán semmit** nem küld a fűnyírónak — nem törli a hibát, és nem indítja újra. A firmware okkal
-állt le, egy megemelt fűnyíró újraindítása pedig azt jelenti, hogy a kések ott forognak, ahol kezek vannak. Ezek
-nem szerepelnek a kategóriákban, mert nincs rajtuk mit beállítani.
+**Megemelve, emelés blokkolva, veszélyes leejtés, túlzott dőlés, határon kívül, térképen kívül (#86, #87) és az útvonaltervező
+elveszíti a fűnyíró pozícióját (#88)** *(az utolsó három a v2.8.0-tól)*. Amíg ezek egyike aktív, a
+Toolkit **egyáltalán semmit** nem küld a fűnyírónak — nem törli a hibát, és nem indítja újra.
+A firmware okkal állt le, egy megemelt fűnyíró újraindítása pedig azt jelenti, hogy a kések ott forognak, ahol kezek
+vannak. Ezek nem szerepelnek a kategóriákban, mert nincs rajtuk mit beállítani.
 
 ### Hogyan zajlik az újraindítás
 
@@ -59,6 +63,11 @@ hibát — pl. *„Kamerajel elveszett (#32)”*.
 
 Az újraindítás nem tüntethet el egy valódi hibát. Ha az ok még fennáll, a fűnyíró egyszerűen újra leáll —
 pontosan ezt korlátozza az újrapróbálkozás-szám.
+
+**Egy incidens, egy számlálás** *(v2.8.0)*. Ha ugyanaz a hiba az utolsó újraindítása után 10 percen belül visszatér,
+az annak az újraindításnak a számlálását folytatja ahelyett, hogy újat kezdene, és a számlálás csak 30 másodpercnyi
+valódi nyírás után kezdődik elölről. Korábban bármely folytatás, amely 3 másodpercig haladt, lenullázta, így egy fűnyírót újra
+meg újra vissza lehetett küldeni ugyanahhoz az akadályhoz.
 
 **A folytatás megerősített, nem feltételezett** (v1.45.0). A parancs elküldése és a siker jelentése nem ugyanaz,
 mint hogy a fűnyíró tényleg elindul — a v1.45.0 előtt a Toolkit az előbbit tette, és egy megemelt vágóegység után
@@ -238,14 +247,15 @@ hőtérkép** részében — nem a Figyelmeztetések és hibák listában.
 
 ## Mi kerül naplózásra
 
-Minden biztonsági szünet, automatikus folytatás és újrapróbálkozás az **Eseménynaplóba** kerül a **[Részletes
-adatok](Advanced-Data-Tab-hu)** lapon, időbélyeggel, helyszínnel és a kiváltó mérési értékekkel együtt. A biztonsági
-műveletek **mindig** naplózásra kerülnek, még akkor is, ha kikapcsolta az általános hiba-/figyelmeztetés-folyamot.
+Minden biztonsági szünet, automatikus folytatás és újrapróbálkozás az **Eseménynaplóba** kerül a
+**[Részletes adatok](Advanced-Data-Tab-hu)** lapon, dátummal és időponttal, helyszínnel és a kiváltó mérési értékekkel
+együtt – és minden indítás, szünet és folytatás megmondja, ki okozta. Kikapcsolt **Események rögzítése** mellett csak a
+fűnyíró hiba- és figyelmeztetéskódjai rejtettek; minden más **mindig** naplózásra kerül.
 
 **A napló a lemezen marad.** Túléli az újraindításokat, a frissítéseket és a böngésző bezárását — így a „mit
 csinált a Toolkit hajnali 3-kor?” kérdést másnap reggel valóban meg tudja válaszolni.
 
-A naplón lévő **📋 Másolás** az, amit egy hibajelentéshez mellékelni kell.
+A napló **⬇️ Letöltés (.txt)** gombjával készült fájlt csatolja a hibajelentéshez.
 
 ## Javasolt kiindulási beállítás
 

@@ -12,7 +12,7 @@ there's a form that walks you through it.
 1. **Your version** — shown in the dashboard header.
 2. **Your platform** — Windows `.msi`, macOS, Linux, Docker, or the Home Assistant add-on.
 3. **What you expected** vs **what happened**, and roughly when.
-4. **The Event log.** Go to **[Advanced Data](Advanced-Data-Tab)** → Event log → **📋 Copy**,
+4. **The Event log.** Go to **[Advanced Data](Advanced-Data-Tab)** → Event log → **⬇️ Download (.txt)**,
    covering the time it went wrong. This is by far the most useful thing you can attach.
 5. For RTK, link, or "it went offline" problems: an **RTK log export** (CSV or TXT) and the
    **drop log** from the Link heat ⚙️ — see

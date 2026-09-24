@@ -53,8 +53,8 @@ vytvorený:
 - **Sydney**
 - **Hongkong**
 
-> **Kosačka sa nezobrazuje?** V deviatich prípadoch z desiatich ide o nesprávny región. Použite **Odhlásiť sa**
-> v hlavičke a prihláste sa znova s iným regiónom.
+> **Kosačka sa nezobrazuje?** V deviatich prípadoch z desiatich ide o nesprávny región. Použite **Odhlásiť sa** →
+> **Odhlásiť sa z tohto zariadenia** v hlavičke a prihláste sa znova s iným regiónom.
 
 ### E-mail a heslo
 
@@ -104,7 +104,7 @@ o potvrdenie a povie vám, čo ho tam chráni:
 - **Všetko ostatné vrátane každého Raspberry Pi** ho viaže na hardvér daného počítača — skopírovaná
   karta SD, skopírovaný priečinok ani záloha na inom počítači nič neotvoria.
 
-V predvolenom stave je vypnuté. Pri najbližšom prihlásení ho odškrtnite alebo použite **Odhlásiť sa**, aby sa uložené
+V predvolenom stave je vypnuté. Pri najbližšom prihlásení ho odškrtnite alebo použite **Odhlásiť sa** → **Odhlásiť sa z tohto zariadenia**, aby sa uložené
 heslo odstránilo. **Účty Google a Apple ho nemôžu použiť** — nie je čo uložiť, takže Google a Apple sa pýtajú znova
 približne raz za mesiac.
 

@@ -83,24 +83,37 @@ cloud usage. There is a switch to stop new rows and a 🗑 to clear the history.
 
 ## Event log 🧰
 
-A timestamped history of everything that mattered:
+A dated history of everything that mattered:
 
+- Every **change in what the mower is doing** — started, resumed, paused, heading home, docked,
+  charging, fully charged, waiting, remote control, updating — and **who caused it**: the part of the
+  Toolkit that sent the command (which button, rule or guard), or **not commanded by the Toolkit** when
+  the official app, another Toolkit on the same account, or the mower itself did it. A start made by the
+  mower's own schedule is named as such when the mower reports it. *(v2.8.0)*
+- Start, resume and end lines **name the zones** — "2 of 5 zones", "all 5 zones", or "zones not reported
+  yet" followed by a line naming them once the mower does — and colored markers make them easy to find:
+  🟢 started, 🟡 paused, 🟣 resumed.
 - Every **safety pause, auto-resume, and retry** — with the location and the readings that
   triggered it.
 - Every **error and warning the mower reports, translated into plain English** — "Blade
   Over-Current", "Mower Stuck", "Weak RTK Signal", and so on.
 - **Connection events** — link drops, reconnects, and account contention ("another app is
   using this account").
+- **RTK base changes**, with the last 4 characters of each serial and who switched it.
+
+Every line carries its **date** as well as its time.
 
 **It is kept on disk**, so it survives a restart, an update, or simply closing the browser — the
 log you read in the morning still has last night in it.
 
-You can turn the error/warning stream on or off; **safety actions are always logged**.
+**Record events** turns the mower's error and warning codes on or off; **everything else is always
+logged** — starts, stops, docking, the Toolkit's own commands and safety actions. v2.8.0 switched it on
+once for everyone.
 Transient codes that flap during start-up (like "Location service init timeout") are logged
 sparingly so they don't flood the list.
 
-**📋 Copy** grabs the whole log in one tap — that's the single most useful thing to attach to
-a [bug report](Reporting-Bugs-and-Security).
+**📋 Copy** grabs what is on screen; **⬇️ Download (.txt)** saves the whole recorded log as a text file —
+that's the single most useful thing to attach to a [bug report](Reporting-Bugs-and-Security).
 
 ## RTK logs 🧰
 
@@ -151,7 +164,7 @@ the mower.
 ## What to send with a bug report
 
 1. Your **version** (shown in the header).
-2. The **Event log** copy, covering the time it went wrong.
+2. The **Event log** — **⬇️ Download (.txt)** — covering the time it went wrong.
 3. What you expected vs what happened, and the time it happened.
 4. If it's RTK/link related: an **RTK log export**.
 

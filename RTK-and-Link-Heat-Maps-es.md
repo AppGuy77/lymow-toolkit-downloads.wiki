@@ -17,6 +17,18 @@ Si usas **más de una estación base RTK** — una segunda para una parte alejad
 - Muestra tus **bases**. La que informa el robot ya está ahí — dale un **nombre** que reconozcas (los campos de número de serie son lo bastante anchos para leerlos). Añade las demás por número de serie y nombre.
 - Te permite **asignar cada mapa guardado a una base**. Cualquier mapa del que **hagas una copia de seguridad desde el Toolkit** queda marcado con la base en la que se hizo, así que se rellena por sí solo; los mapas más antiguos los configuras una vez a mano.
 - Al **restaurar**, y en **cada cambio de un corte multimapa**, el Toolkit **vincula la base del mapa antes de que el robot corte**, así que su posición y ambos mapas de calor coinciden.
+- La base solo se cambia **con el robot en su estación** *(v2.8.0)*: una restauración lejos de la estación se
+  rechaza con un mensaje, y un corte multimapa manda primero el robot a la estación — cambiar de base en pleno césped
+  podría dejarlo fuera de su mapa.
+- **Imágenes de satélite por base** *(v2.8.0)*. Cada base coloca tus mapas sobre la foto de satélite de forma un poco
+  distinta, así que cada base tiene su **propia alineación de imágenes para cada proveedor de imágenes**. Cada fila de base
+  indica si está alineada para el proveedor que hay en pantalla, y **Alinear imágenes** hace una copia de seguridad del mapa actual
+  del robot, carga uno de los mapas de esa base (con el robot en su estación) y abre el mapa desbloqueado con un banner: arrastra la
+  foto a su sitio y pulsa **🔒 Bloquear imágenes**. Después te ofrece la siguiente base, o volver a poner tu mapa
+  habitual. Al cambiar de base, la alineación cambia sola — también en el modo flota, donde las imágenes siguen la
+  base del robot seleccionado y los contornos de todos los demás robots se desplazan para coincidir. Una base que no has alineado
+  usa la alineación de la ubicación; la que tenías antes de la v2.8.0 se conserva para la base en la que estaba el robot.
+- Esta página muestra el **número de serie completo** de cada base; el registro de eventos solo muestra sus 4 últimos caracteres.
 - Un mapa **sin base asignada** conserva la base en la que está el robot ahora — nada cambia para un jardín con una sola base, donde nunca necesitas esta página en absoluto.
 
 Esto trata solo de *a qué* base escucha el robot. Dónde es *accesible* esa base es el **Mapa de calor del enlace** de más abajo.

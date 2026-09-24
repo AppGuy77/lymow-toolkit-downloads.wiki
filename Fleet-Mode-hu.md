@@ -12,7 +12,7 @@ A flottamód **két vagy több fűnyírót egyként** működtet. Ez az oka a v2
 
 **Beállítások → Helyszínek.** Hozzon létre elnevezett helyszíneket ("Otthon", "Nyaraló"), és rendeljen minden fűnyírót az egyikhez. A fejléc fűnyíró-választója flottamódban **helyszínválasztó** lesz: a térkép, a kamerák, a flottaválasztók és minden fűnyíró-választó csak annak a helyszínnek a fűnyíróit mutatja. A "Minden helyszín" minden fűnyírót mutat. A hozzá nem rendelt fűnyíró csak a "Minden helyszín" alatt látszik.
 
-**Beállítások → Időzóna → A helyszínek időzónái:** minden helyszínnek lehet saját zónája. Az ütemezett nyírások, az éjszakai fény és a helyszín fűnyíróinak hivatalos alkalmazásbeli ütemezései ehhez igazodnak. Hagyja a helyszínt "Az eszköztár időzónája" értéken a fenti zóna használatához; helyszínek nélkül ez az egy zóna vonatkozik minden fűnyíróra.
+**Beállítások → Időzóna → A helyszínek időzónái:** minden helyszínnek lehet saját zónája. Az ütemezett nyírások, az éjszakai fény és a helyszín fűnyíróinak hivatalos alkalmazásbeli ütemezései ehhez igazodnak. Hagyja a helyszínt "A Toolkit időzónája" értéken a fenti zóna használatához; helyszínek nélkül ez az egy zóna vonatkozik minden fűnyíróra.
 
 ## A flottatérkép
 

@@ -74,7 +74,11 @@ v cloudu, takže je můžete obnovit na stejnou sekačku nebo na jinou, kterou v
 
 ## 🛰 Multiple RTK 🧰 *(v2.7.1)*
 
-Pro zahradu s **více než jednou základnovou stanicí RTK**. Pojmenujte každou základnu a přiřaďte každou uloženou mapu k základně, na které byla zaměřena, takže obnovení mapy naváže správnou základnu dřív, než sekačka začne sekat, a její poloha i teplotní mapy se srovnají. Zahrada s jedinou základnou to nikdy nepotřebuje.
+Pro zahradu s **více než jednou základnovou stanicí RTK**. Pojmenujte každou základnu a přiřaďte každou uloženou mapu k
+základně, na které byla zaměřena, takže obnovení mapy naváže správnou základnu dřív, než sekačka začne sekat, a její
+poloha i teplotní mapy se srovnají — a to vždy jen se sekačkou ve stanici *(v2.8.0)*. Každá základna má také
+vlastní zarovnání satelitních snímků: u každé základny stiskněte **Zarovnat snímky**, jednou pro každého poskytovatele snímků
+*(v2.8.0)*. Zahrada s jedinou základnou to nikdy nepotřebuje.
 
 👉 **[Teplotní mapy RTK a spojení](RTK-and-Link-Heat-Maps-cs)**
 
@@ -92,7 +96,9 @@ Když živá kamera ztratí obraz, znovu se připojí sama a Auto samo přepín�
 ## 🌍 Účet ✅
 
 Přihlaste se z **kterékoli oblasti** — USA, Evropa, Sydney, Hongkong — a v záhlaví je tlačítko
-**Odhlásit se** pro přepnutí oblasti nebo účtu. Pokud se vaše sekačka v seznamu neobjeví, téměř vždy
+**Odhlásit se**: **Odhlásit se z tohoto zařízení** pro přepnutí oblasti nebo účtu, nebo **Odhlásit se ze všech zařízení**
+*(v2.8.0)* pro ukončení všech relací na vašem účtu Lymow najednou — v oficiální aplikaci na každém telefonu, v každém
+Toolkitu i doplňku Home Assistant. Všichni se pak znovu přihlásí vaším heslem. Pokud se vaše sekačka v seznamu neobjeví, téměř vždy
 je na vině oblast. Viz **[První spuštění a přihlášení](First-Run-and-Sign-In-cs)**.
 
 ## 💡 Světla 🧰

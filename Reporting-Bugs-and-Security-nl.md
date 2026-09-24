@@ -12,7 +12,7 @@ er is een formulier dat je er stap voor stap doorheen leidt.
 1. **Je versie** — te zien in de kop van het dashboard.
 2. **Je platform** — Windows `.msi`, macOS, Linux, Docker of de Home Assistant-add-on.
 3. **Wat je verwachtte** versus **wat er gebeurde**, en ongeveer wanneer.
-4. **Het Gebeurtenislogboek.** Ga naar **[Geavanceerde gegevens](Advanced-Data-Tab-nl)** → Gebeurtenislogboek → **📋 Kopiëren**,
+4. **Het Gebeurtenislogboek.** Ga naar **[Geavanceerde gegevens](Advanced-Data-Tab-nl)** → Gebeurtenislogboek → **⬇️ Downloaden (.txt)**,
    over de periode waarin het misging. Dit is veruit het nuttigste wat je kunt bijvoegen.
 5. Bij problemen met RTK, de verbinding of "hij ging offline": een **export van het RTK-logboek** (CSV of TXT) en het
    **uitvallogboek** uit de Verbindingskaart ⚙️ — zie

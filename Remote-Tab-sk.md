@@ -67,7 +67,7 @@ Toolkit teraz počas jazdy zobrazuje **skutočný** stav:
 - **Nabíja sa** alebo **Nabitá**, keď stojí v stanici a odoberá energiu.
 - **Vracia sa do stanice**, keď mieri domov nabiť sa.
 - **Kosenie pozastavené**, keď je pod tým nedokončené kosenie — pričom **Pokračovať** je stále k dispozícii.
-- **Čaká sa**, keď sa naozaj nič iné nedeje.
+- **Čaká**, keď sa naozaj nič iné nedeje.
 
 Nespracovaný stavový kód sa stále zobrazuje pod tým, takže sa pred vami nič neskrýva.
 

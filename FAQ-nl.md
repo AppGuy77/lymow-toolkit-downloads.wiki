@@ -128,8 +128,9 @@ gegokt. Een onderbroken maaibeurt telt niet.
 
 **Waarom zit de satellietfoto verschoven ten opzichte van mijn zones?**
 Satellietbeelden zitten er meestal een meter of wat naast. Gebruik **🔓 Beeld vastzetten / uitlijnen** om de
-*foto* op zijn plaats te slepen — **je zones bewegen nooit**. De uitlijning is één instelling per locatie, gedeeld
-door alle maaiers daar, elke browser en de minikaarten van de camera.
+*foto* op zijn plaats te slepen — **je zones bewegen nooit**. De uitlijning is één instelling per locatie en
+luchtfotobron, gedeeld door alle maaiers daar, elke browser en de minikaarten van de camera. Met twee of meer
+RTK-basisstations krijgt elk basisstation een eigen uitlijning: **Instellingen → Multiple RTK → Luchtfoto uitlijnen** *(v2.8.0)*.
 
 **Kan ik zones van twee verschillende kaarten in één beurt maaien?**
 Ja — **Meerdere kaarten gebruiken**. Beide kaarten moeten hetzelfde laadstation en hetzelfde RTK-basisstation delen. De officiële app
@@ -144,7 +145,7 @@ Maaivolgorde biedt **Binnenkant eerst**, **Rand eerst** en **Alleen binnenkant**
 **[Maai-instellingen](Cutting-Settings-Explained-nl)**.
 
 **Kan ik mijn gegevens exporteren?**
-Ja — RTK-logs exporteer je naar CSV/TXT, het Gebeurtenislogboek heeft een **📋 Kopiëren**, en kaartback-ups kun je
+Ja — RTK-logs exporteer je naar CSV/TXT, het Gebeurtenislogboek heeft **📋 Kopiëren** en **⬇️ Downloaden (.txt)**, en kaartback-ups kun je
 als `.zip` downloaden vanuit een desktopbrowser.
 
 ---

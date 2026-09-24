@@ -129,8 +129,9 @@ nič neháda. Prerušené kosenie sa nepočíta.
 
 **Prečo je satelitná snímka posunutá oproti mojim zónam?**
 Satelitné snímky bývajú posunuté o pár metrov. Použite **🔓 Zamknúť / zarovnať snímky** a potiahnite
-*snímku* na správne miesto — **vaše zóny sa nikdy nehýbu**. Zarovnanie je jedno nastavenie na lokalitu, spoločné
-pre všetky kosačky v nej, každý prehliadač aj minimapy kamier.
+*snímku* na správne miesto — **vaše zóny sa nikdy nehýbu**. Zarovnanie je jedno nastavenie na lokalitu a poskytovateľa
+snímok, spoločné pre všetky kosačky v nej, každý prehliadač aj minimapy kamier. Pri dvoch alebo viacerých
+základniach RTK má každá základňa vlastné: **Nastavenia → Multiple RTK → Zarovnať snímky** *(v2.8.0)*.
 
 **Môžem v jednom behu pokosiť zóny z dvoch rôznych máp?**
 Áno — **Použiť viac máp**. Obe mapy musia zdieľať tú istú stanicu a základňu RTK. Oficiálna aplikácia
@@ -145,7 +146,7 @@ Poradie kosenia ponúka **Najprv vnútro**, **Najprv okraj** a **Iba vnútro**. 
 **[Nastavenia kosenia](Cutting-Settings-Explained-sk)**.
 
 **Môžem exportovať svoje údaje?**
-Áno — denníky RTK sa exportujú do CSV/TXT, Denník udalostí má **📋 Kopírovať** a zálohy máp
+Áno — denníky RTK sa exportujú do CSV/TXT, Denník udalostí má **📋 Kopírovať** a **⬇️ Stiahnuť (.txt)** a zálohy máp
 si môžete stiahnuť ako `.zip` z prehliadača na počítači.
 
 ---

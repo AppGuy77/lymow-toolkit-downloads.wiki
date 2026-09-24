@@ -25,6 +25,18 @@ mapas de calor no sítio errado.
   antigos define-os uma vez à mão.
 - Num **restauro**, e a **cada mudança numa execução com vários mapas**, o Toolkit **vincula a base do mapa
   antes de o robô cortar**, por isso a sua posição e ambos os mapas de calor ficam alinhados.
+- A base só é trocada **com o robô na sua estação** *(v2.8.0)*: um restauro longe da estação é
+  recusado com uma mensagem, e uma execução com vários mapas manda primeiro o robô para a estação — trocar de base no relvado
+  poderia deixá-lo fora do seu mapa.
+- **Imagens de satélite por base** *(v2.8.0)*. Cada base coloca os seus mapas na fotografia de satélite de forma ligeiramente
+  diferente, por isso cada base tem o seu **próprio alinhamento das imagens para cada fornecedor de imagens**. Cada linha de base
+  indica se está alinhada para o fornecedor que está no ecrã, e **Alinhar imagens** faz uma cópia de segurança do mapa atual do robô,
+  carrega um dos mapas dessa base (robô na sua estação) e abre o mapa desbloqueado com uma faixa de aviso: arraste a
+  fotografia para o sítio e prima **🔒 Bloquear imagens**. Depois oferece a base seguinte, ou repor o seu mapa
+  habitual. Trocar de base troca o alinhamento sozinho — também no Fleet Mode, onde as imagens seguem a
+  base do robô selecionado e os contornos de todos os outros robôs são deslocados em conformidade. Uma base que não alinhou
+  usa o alinhamento do local; o que tinha antes da v2.8.0 é mantido para a base em que o robô estava.
+- Esta página mostra o **número de série completo** de cada base; o registo de eventos mostra apenas os últimos 4 caracteres.
 - Um mapa **sem base atribuída** mantém a base em que o robô está agora — nada muda para um jardim com uma só
   base, onde nunca precisa mesmo desta página.
 

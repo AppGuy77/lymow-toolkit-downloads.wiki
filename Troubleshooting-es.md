@@ -90,7 +90,7 @@ Docker Desktop en macOS/Windows usa `docker-compose.desktop.yml`. Consulta
 ## 🔑 Problemas de inicio de sesión
 
 **Mi robot no aparece en la lista.**
-Nueve de cada diez veces es la **región equivocada**. Usa **Cerrar sesión** en la cabecera y vuelve a iniciar
+Nueve de cada diez veces es la **región equivocada**. Usa **Cerrar sesión** → **Cerrar sesión en este dispositivo** en la cabecera y vuelve a iniciar
 sesión eligiendo **Estados Unidos**, **Europa**, **Sídney** o **Hong Kong** — la que corresponda a donde se creó tu cuenta
 de Lymow.
 
@@ -336,7 +336,16 @@ con ese punto tenga un ajuste más estricto — el más estricto siempre gana.
 **No se pausa nunca.** Confirma que el interruptor principal de la protección está activado en la ventana ⚙️, y que el toolkit
 está realmente en ejecución — las protecciones solo funcionan mientras lo está.
 
-**Pausas aleatorias, ambas guardias RTK apagadas, nada de la app oficial, Reanudar siempre funciona.** Era la regla de resistencia. El robot informa «atascado: liberándose» cada vez que retrocede y gira para pasar algo, y todas las versiones anteriores a v2.2.3 lo pausaban en el instante en que aparecía ese estado — interrumpiendo una maniobra que el robot habría terminado solo — y, con la reanudación automática apagada, quedaba en pausa sin código de fallo (y por tanto sin notificación de la app). Los puntos con mal RTK lo empeoran: allí el robot se desvía y patina más. Desde v2.2.3 la regla da primero al robot **30 segundos** para liberarse solo, como hace la app oficial. Actualice y abra el registro de eventos: cada línea **Corte en pausa** dice ahora **quién lo pausó** — el Toolkit (y qué regla, guardia o botón) o «no ordenado por el Toolkit», que significa que el robot se pausó solo u otra app lo hizo. Esa línea es lo primero que hay que leer ante cualquier pausa inesperada.
+**Pausas aleatorias, ambas guardias RTK apagadas, nada de la app oficial, Reanudar siempre funciona.** Era
+la regla de resistencia. El robot informa «atascado: liberándose» cada vez que retrocede y gira para pasar
+algo, y todas las versiones anteriores a v2.2.3 lo pausaban en el instante en que aparecía ese estado — interrumpiendo una
+maniobra que el robot habría terminado solo — y, con la reanudación automática apagada, quedaba en pausa sin
+código de fallo (y por tanto sin notificación de la app). Los puntos con mal RTK lo empeoran: allí el robot se desvía y patina
+más. Desde v2.2.3 la regla da primero al robot **30 segundos** para liberarse solo, como hace la app
+oficial. Actualiza y abre el registro de eventos: cada línea **Corte en pausa** (🟡) dice **quién lo pausó**
+— el Toolkit (y qué regla, guardia o botón) o «sin orden del Toolkit», que significa que el
+robot se pausó solo u otra app lo hizo. Desde v2.8.0, cada inicio (🟢) y cada reanudación (🟣) dicen lo mismo. Esa línea es lo primero que hay que leer ante cualquier pausa
+inesperada.
 
 ## 🎮 El control remoto ha terminado mi corte
 
@@ -404,7 +413,7 @@ persiste, [infórmalo](Reporting-Bugs-and-Security-es).
 
 ## ¿Sigues atascado?
 
-1. Coge tu **versión** (cabecera) y un **📋 Copiar** del **Registro de eventos** desde
+1. Coge tu **versión** (cabecera) y el **Registro de eventos** — **⬇️ Descargar (.txt)** — desde
    **[Datos avanzados](Advanced-Data-Tab-es)**.
 2. Pregunta en el [grupo de Facebook](https://www.facebook.com/share/g/1Jc7YfPStf/), o abre una
    [incidencia](https://github.com/AppGuy77/lymow-toolkit-downloads/issues/new/choose).

@@ -12,7 +12,7 @@ van egy űrlap, amely végigvezeti rajta.
 1. **A verziója** – az irányítópult fejlécében látható.
 2. **A platformja** – Windows `.msi`, macOS, Linux, Docker vagy a Home Assistant-bővítmény.
 3. **Mit várt** vs. **mi történt**, és nagyjából mikor.
-4. **Az eseménynapló.** Menjen a **[Részletes adatok](Advanced-Data-Tab-hu)** → Eseménynapló → **📋 Másolás**
+4. **Az eseménynapló.** Menjen a **[Részletes adatok](Advanced-Data-Tab-hu)** → Eseménynapló → **⬇️ Letöltés (.txt)**
    menüpontra, arra az időszakra, amikor a hiba történt. Ez messze a leghasznosabb, amit csatolhat.
 5. RTK-, kapcsolati vagy „lekapcsolódott” problémákhoz: egy **RTK-naplóexport** (CSV vagy TXT) és a **kiesési
    napló** a Kapcsolati hőtérkép ⚙️ menüjéből – lásd

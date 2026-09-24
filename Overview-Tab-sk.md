@@ -57,9 +57,12 @@ Vaše skutočné zóny RTK vykreslené nad satelitnými alebo uličnými snímka
   pripojení. Rovnaká voľba platí aj pre mini-mapu v zobrazeniach kamery.
 - **🔓 Zamknúť / zarovnať snímky** — satelitné snímky bývajú posunuté o pár metrov. Odomknite,
   **potiahnite snímku**, kým nesedí na vaše skutočné zóny, a potom ju znova zamknite. **Vaše zóny
-  sa nikdy nehýbu — len obrázok na pozadí**. Zarovnanie je **jedno nastavenie na lokalitu**:
-  všetky kosačky na tom pozemku, každý prehliadač, minimapy kamier aj odkaz pre telefón používajú to isté (kosačka
-  nepriradená k žiadnej lokalite zdieľa jedno zarovnanie pre celý účet).
+  sa nikdy nehýbu — len obrázok na pozadí**. Zarovnanie je **jedno nastavenie na lokalitu a
+  poskytovateľa snímok**: všetky kosačky na tom pozemku, každý prehliadač, minimapy kamier aj odkaz pre telefón používajú
+  to isté (kosačka nepriradená k žiadnej lokalite zdieľa jedno zarovnanie pre celý účet). Pri
+  **dvoch alebo viacerých základniach RTK** má každá základňa vlastné zarovnanie *(v2.8.0)* — pozri
+  **[Viacero základní RTK](RTK-and-Link-Heat-Maps-sk)**; popis vedľa zámku potom uvádza, pre ktorú základňu sú snímky
+  zarovnané.
 - Kosačka, stanica a základňa RTK sa vykresľujú v **skutočnej reálnej veľkosti** (kosačka je
   56 cm široká) a pri približovaní zostávajú správne veľké. Kosačka medzi aktualizáciami GPS
   plynule kĺže, namiesto toho, aby poskakovala.

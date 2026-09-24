@@ -73,24 +73,37 @@ Verlauf zu löschen.
 
 ## Ereignisprotokoll 🧰
 
-Eine Historie mit Zeitstempeln von allem, was wichtig war:
+Eine datierte Historie von allem, was wichtig war:
 
+- Jede **Änderung dessen, was der Mäher gerade tut** — gestartet, fortgesetzt, pausiert, auf dem Heimweg, angedockt,
+  lädt, voll geladen, wartet, Fernsteuerung, Update läuft — und **wer sie ausgelöst hat**: der Teil des
+  Toolkits, der den Befehl gesendet hat (welche Schaltfläche, Regel oder welcher Wächter), oder **nicht vom Toolkit befohlen**, wenn
+  die offizielle App, ein anderes Toolkit mit demselben Konto oder der Mäher selbst es war. Ein Start durch den
+  eigenen Zeitplan des Mähers wird als solcher benannt, wenn der Mäher ihn meldet. *(v2.8.0)*
+- Start-, Fortsetzen- und Endzeilen **nennen die Zonen** — „2 von 5 Zonen“, „alle 5 Zonen“ oder „Zonen noch nicht
+  gemeldet“, gefolgt von einer Zeile, die sie nennt, sobald der Mäher es tut — und farbige Markierungen machen sie leicht auffindbar:
+  🟢 gestartet, 🟡 pausiert, 🟣 fortgesetzt.
 - Jede **Sicherheitspause, Auto-Wiederaufnahme und jeder erneute Versuch** — mit dem Ort und den Messwerten, die
   sie ausgelöst haben.
 - Jeder **Fehler und jede Warnung, die der Mäher meldet, verständlich übersetzt** — „Messer-Überstrom“,
   „Mäher festgefahren“, „Schwaches RTK-Signal“ und so weiter.
 - **Verbindungsereignisse** — Verbindungsabbrüche, Wiederverbindungen und Konto-Konflikte („eine andere App
   nutzt dieses Konto“).
+- **Wechsel der RTK-Basis**, mit den letzten 4 Zeichen jeder Seriennummer und wer sie gewechselt hat.
+
+Jede Zeile trägt neben der Uhrzeit auch ihr **Datum**.
 
 **Es wird auf der Festplatte gespeichert**, überlebt also einen Neustart, ein Update oder einfach das Schließen des
 Browsers — das Protokoll, das du morgens liest, enthält noch die letzte Nacht.
 
-Du kannst den Fehler-/Warnungsstrom ein- oder ausschalten; **Sicherheitsaktionen werden immer protokolliert**.
+**Ereignisse aufzeichnen** schaltet die Fehler- und Warncodes des Mähers ein oder aus; **alles andere wird immer
+protokolliert** — Starts, Stopps, Andocken, die eigenen Befehle des Toolkits und Sicherheitsaktionen. Mit v2.8.0 wurde es
+einmalig für alle eingeschaltet.
 Flüchtige Codes, die beim Start hin- und herspringen (wie „Ortungsdienst: Startzeit überschritten“), werden sparsam
 protokolliert, damit sie die Liste nicht überfluten.
 
-**📋 Kopieren** greift das ganze Protokoll mit einem Tipp ab — das ist das Nützlichste, was du einem
-[Fehlerbericht](Reporting-Bugs-and-Security-de) beilegen kannst.
+**📋 Kopieren** übernimmt, was auf dem Bildschirm steht; **⬇️ Herunterladen (.txt)** speichert das ganze aufgezeichnete Protokoll als Textdatei —
+das ist das Nützlichste, was du einem [Fehlerbericht](Reporting-Bugs-and-Security-de) beilegen kannst.
 
 ## RTK-Protokolle 🧰
 
@@ -136,7 +149,7 @@ Mäher.
 ## Was du einem Fehlerbericht beilegen solltest
 
 1. Deine **Version** (in der Kopfzeile angezeigt).
-2. Die Kopie des **Ereignisprotokolls**, die den Zeitpunkt des Problems abdeckt.
+2. Das **Ereignisprotokoll** — **⬇️ Herunterladen (.txt)** —, das den Zeitpunkt des Problems abdeckt.
 3. Was du erwartet hast, was stattdessen passiert ist, und wann es passiert ist.
 4. Falls es mit RTK/Verbindung zu tun hat: ein **RTK-Protokoll-Export**.
 

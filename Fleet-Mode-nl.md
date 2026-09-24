@@ -12,7 +12,7 @@ Vlootmodus bestuurt **twee of meer maaiers als één geheel**. Het is de reden d
 
 **Instellingen → Locaties.** Maak benoemde locaties ("Thuis", "Verhuur") en wijs elke maaier aan één toe. De maaierkeuze in de koptekst wordt in vlootmodus een **locatiekeuze**: de kaart, de camera's, de vlootkiezers en elke maaierkeuze tonen alleen de maaiers van die locatie. "Alle locaties" toont elke maaier. Een niet-toegewezen maaier is alleen onder "Alle locaties" te zien.
 
-**Instellingen → Tijdzone → Tijdzones per locatie:** elke locatie kan een eigen zone hebben. Geplande maaibeurten, het nachtlicht en de schema's van de officiële app van de maaiers op die locatie lopen erop. Laat een locatie op "Tijdzone van de toolkit" staan om de zone hierboven te gebruiken; zonder locaties geldt die ene zone voor elke maaier.
+**Instellingen → Tijdzone → Tijdzones per locatie:** elke locatie kan een eigen zone hebben. Geplande maaibeurten, het nachtlicht en de schema's van de officiële app van de maaiers op die locatie lopen erop. Laat een locatie op "Tijdzone van de Toolkit" staan om de zone hierboven te gebruiken; zonder locaties geldt die ene zone voor elke maaier.
 
 ## De vlootkaart
 

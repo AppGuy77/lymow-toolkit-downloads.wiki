@@ -12,7 +12,7 @@ Flottläge kör **två eller fler klippare som en**. Det är anledningen till at
 
 **Inställningar → Platser.** Skapa namngivna platser ("Hemma", "Stugan") och tilldela varje klippare en. Sidhuvudets klipparväljare blir en **platsväljare** i flottläge: kartan, kamerorna, flottväljarna och varje klipparväljare visar bara den platsens klippare. "Alla platser" visar alla klippare. En klippare du inte tilldelat visas bara under "Alla platser".
 
-**Inställningar → Tidszon → Platsernas tidszoner:** varje plats kan ha sin egen zon. Schemalagda klippningar, nattljuset och den officiella appens scheman för klipparna på den platsen följer den. Låt en plats stå på "Verktygslådans tidszon" för att använda zonen ovanför; utan platser täcker den enda zonen varje klippare.
+**Inställningar → Tidszon → Platsernas tidszoner:** varje plats kan ha sin egen zon. Schemalagda klippningar, nattljuset och den officiella appens scheman för klipparna på den platsen följer den. Låt en plats stå på "Toolkits tidszon" för att använda zonen ovanför; utan platser täcker den enda zonen varje klippare.
 
 ## Flottkartan
 

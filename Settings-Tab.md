@@ -75,7 +75,9 @@ restore them to the same mower or another one you own.
 
 For a yard with **more than one RTK base station**. Name each base and assign each saved map to the
 base it was surveyed on, so restoring a map binds the right base before the mower mows and its
-position and heat maps line up. A single-base yard never needs this.
+position and heat maps line up — only ever with the mower on its dock *(v2.8.0)*. Each base also gets
+its own satellite-imagery alignment: press **Align imagery** on each base once per imagery provider
+*(v2.8.0)*. A single-base yard never needs this.
 
 👉 **[RTK and Link Heat Maps](RTK-and-Link-Heat-Maps)**
 
@@ -106,7 +108,9 @@ to 0 is stronger, -65 dBm strong, -95 dBm very weak.
 ## 🌍 Account ✅
 
 Sign in from **any region** — US, Europe, Sydney, Hong Kong — and there's a **Log out** button
-in the header to switch region or account. If your mower doesn't appear in the list, the
+in the header: **Log out of this device** to switch region or account, or **Log out of all devices**
+*(v2.8.0)* to end every session on your Lymow account at once — the official app on every phone, every
+Toolkit and Home Assistant add-on. Everyone then signs in again with your password. If your mower doesn't appear in the list, the
 region is almost always why. See **[First Run and Sign-In](First-Run-and-Sign-In)**.
 
 ## 💡 Lights 🧰
