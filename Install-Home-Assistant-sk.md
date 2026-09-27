@@ -107,6 +107,8 @@ Toolkit zobrazí ⚠️ vo svojej hlavičke.
 
 Ak chcete aktualizovať bez stláčania čohokoľvek, zapnite na stránke doplnku **Automatická aktualizácia**. **Watchdog**
 vedľa nej doplnok reštartuje, ak sa niekedy zastaví — pri monitorovanej kosačke sa ho oplatí mať zapnutý.
+**v2.8.1 oba prepínače za vás raz zapne** (Home Assistant zmenu potvrdí) a karta Aktualizácie v Toolkite
+zobrazuje oba prepínače, takže ich môžete znova vypnúť.
 
 Aktualizácie doplnkov patria Supervisoru, ktorý ich už vie robiť bezpečne, takže Toolkit
 sa tu sám neaktualizuje.

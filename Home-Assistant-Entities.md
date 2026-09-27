@@ -69,6 +69,8 @@ Home Assistant talks to devices like this over MQTT, so it needs a broker: the *
   switch and opens the add-on's page in a new window; the switch stays greyed until Mosquitto is running, then comes
   alive by itself with no refresh. Once it is on, the add-on takes the broker login from Home Assistant's Supervisor,
   adds the MQTT integration, the Lawn area and the dashboard by itself. No address, no password, no access token.
+  If Mosquitto stops later, setup says to start (or install) it in Settings → Add-ons → Mosquitto broker — Home
+  Assistant does not let an add-on start other add-ons *(v2.8.1)*.
 - **On Windows, Docker, Linux or macOS:** open **Home Assistant address & access token** above the switch and enter
   them first (the token comes from your Home Assistant profile → Security → Long-lived access tokens). The switch
   then sets everything up, installing and starting Mosquitto through that token when your Home Assistant has add-ons.
@@ -141,7 +143,9 @@ Notifications do not depend on the event log: they are sent even with Log events
 Turn **Enable Home Assistant & automations** off. Publishing stops and a list lets you choose what to remove: the
 mower devices and their entities, and the dashboards and the Lawn area (both ticked by default). The MQTT integration,
 its login and the Mosquitto broker are offered only when nothing else in Home Assistant uses MQTT, and are unticked
-by default — someone else's Zigbee bridge or sensors never go with the Toolkit. Your settings and token are kept, so
+by default — someone else's Zigbee bridge or sensors never go with the Toolkit. On the add-on, Mosquitto itself is
+removed from Settings → Add-ons: Home Assistant does not let an add-on remove other add-ons, so the list says so
+*(v2.8.1)*. Your settings and token are kept, so
 switching on again is one click. Off stays off, on the add-on too.
 
 ## Trouble?

@@ -65,6 +65,8 @@ Home Assistant pratar med sådana här enheter över MQTT, så det behöver en b
   brytaren och öppnar tilläggets sida i ett nytt fönster; brytaren förblir nedtonad tills Mosquitto körs, och vaknar
   sedan till liv av sig själv utan omladdning. När den är på hämtar tillägget broker-inloggningen från Home Assistants Supervisor,
   och lägger till MQTT-integrationen, området Gräsmatta och instrumentpanelen av sig självt. Ingen adress, inget lösenord, ingen åtkomsttoken.
+  Om Mosquitto stoppas senare säger konfigurationen att du ska starta (eller installera) det under Inställningar → Tillägg → Mosquitto broker — Home
+  Assistant låter inte ett tillägg starta andra tillägg *(v2.8.1)*.
 - **På Windows, Docker, Linux eller macOS:** öppna **Home Assistant-adress & åtkomsttoken** ovanför brytaren och ange
   dem först (token hämtar du från din Home Assistant-profil → Säkerhet → Långlivade åtkomsttoken). Brytaren
   sätter sedan upp allt, och installerar och startar Mosquitto via den token när ditt Home Assistant har tillägg.
@@ -137,7 +139,9 @@ Aviseringar beror inte på händelseloggen: de skickas även när ”Logga händ
 Slå av **Aktivera Home Assistant & automationer**. Publiceringen stoppas och en lista låter dig välja vad som ska tas bort:
 klipparenheterna och deras entiteter, samt instrumentpanelerna och området Gräsmatta (båda ikryssade som standard). MQTT-integrationen,
 dess inloggning och Mosquitto-brokern erbjuds bara när inget annat i Home Assistant använder MQTT, och är okryssade
-som standard — någon annans Zigbee-brygga eller sensorer följer aldrig med Toolkit. Dina inställningar och din token behålls, så
+som standard — någon annans Zigbee-brygga eller sensorer följer aldrig med Toolkit. I tillägget tas själva Mosquitto bort
+under Inställningar → Tillägg: Home Assistant låter inte ett tillägg ta bort andra tillägg, så listan säger det
+*(v2.8.1)*. Dina inställningar och din token behålls, så
 att slå på igen är ett klick. Av förblir av, även i tillägget.
 
 ## Problem?

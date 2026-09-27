@@ -105,8 +105,10 @@ täpselt nagu varem ja sul läheb seda ikka vaja ühe asja jaoks: telefoni QR-li
 Kui uus versioon on väljas, näitab Home Assistant lisandmooduli lehel nuppu **Uuenda** ja
 Toolkit näitab oma päises ⚠️.
 
-Et uuendada ilma midagi vajutamata, lülita lisandmooduli lehel sisse **Automaatne uuendamine**. Selle kõrval olev **Watchdog**
-taaskäivitab lisandmooduli, kui see peaks kunagi seiskuma — jälgitava niiduki puhul tasub see sisse lülitada.
+Et uuendada ilma midagi vajutamata, lülita lisandmooduli lehel sisse **Automaatne uuendamine**. Selle kõrval olev
+**Valvur** (Watchdog) taaskäivitab lisandmooduli, kui see peaks kunagi seiskuma — jälgitava niiduki puhul tasub see sisse lülitada.
+**v2.8.1 lülitab mõlemad sinu eest ühe korra sisse** (Home Assistant kinnitab muudatuse) ja Toolkiti
+vahelehel „Uuendused“ on mõlemad lülitid näha, nii et saad need uuesti välja lülitada.
 
 Lisandmoodulite uuendused kuuluvad Supervisorile, kes juba oskab neid turvaliselt teha, seega Toolkit
 ei püüa end siin ise uuendada.

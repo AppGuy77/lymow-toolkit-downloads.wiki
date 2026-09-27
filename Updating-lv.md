@@ -28,9 +28,11 @@ Noklikšķiniet, lai redzētu, kas mainījies, pēc tam **Atjaunināt tagad** (W
 Jūs redzēsiet, kā tas apstājas, instalējas un atgriežas — lapa pārlādējas pati, kad tas ir gatavs. Tas aizņem
 apmēram minūti.
 
-**Tas nekad neatjaunina, kamēr pļāvējs strādā.** Ja pļāvējs pļauj, ir pauzē, dodas uz staciju vai
-atgriežas, atjauninājums gaida, līdz tas ir stacijā vai dīkstāvē. Automātisks atjauninājums, kas būtu noticis
-pļaušanas laikā, tiek atlikts, nevis izlaists.
+**Tas nekad neatjaunina, kamēr pļāvējs strādā.** Ja **kaut viens** konta pļāvējs pļauj, ir pauzē,
+dodas uz staciju vai atgriežas, atjauninājums gaida, līdz visi ir stacijā vai dīkstāvē — kopš v2.8.1 tas attiecas
+uz visiem pļāvējiem, ne tikai uz ekrānā redzamo. Automātisks atjauninājums, kas būtu noticis pļaušanas laikā, tiek
+atlikts, nevis izlaists. Linux un macOS sistēmā atjauninājums vispirms instalē jaunās versijas pakotnes un tikai
+tad aizstāj jebkuru failu (v2.8.1); ja tas neizdodas, tas apstājas, norādot iemeslu, un turpina darboties vecā versija.
 
 ## Cilne "Atjauninājumi"
 
@@ -40,7 +42,7 @@ Sākot ar **v2.7.1** Atjauninājumi ir **atsevišķa cilne** blakus Pārskatam, 
 |---|---|
 | **Meklēt atjauninājumus** | Pārbaudīt tūlīt, negaidot nākamo plānoto pārbaudi |
 | **Cik bieži** | Stundas, dienas, reizi nedēļā, reizi mēnesī — vai nekad |
-| **Instalēt atjauninājumus automātiski** | Pēc noklusējuma izslēgts. Instalē jūsu izvēlētā laikā |
+| **Instalēt atjauninājumus automātiski** | Instalē jūsu izvēlētā laikā. **v2.8.1 to vienreiz ieslēdz katrā instalācijā**, par to paziņojot — izslēdziet to šeit, un tas paliks izslēgts |
 | **Instalēt plkst.** | Diennakts laiks automātiskajām instalācijām — izvēlieties tādu, kad pļāvējs parasti ir stacijā |
 | **Atgriežamā versija** | Atgriezties pie agrākas versijas |
 
@@ -104,7 +106,10 @@ Tas ir idempotents — atkārtoti izmanto jūsu pieteikšanās datus un rezerves
 ## Docker
 
 Toolkit rāda paziņojumu, bet konteiners nevar pats sevi aizstāt — tam būtu vajadzīga piekļuve
-Docker ligzdai, kas uz resursdatora ir root. Atjauniniet to parastajā veidā:
+Docker ligzdai, kas uz resursdatora ir root. **Automātiskiem atjauninājumiem** cilnē «Atjauninājumi» ir
+**Ieslēgt automātiskos atjauninājumus** ar numurētiem soļiem un pogām «Kopēt» *(v2.8.1)*: compose bloks
+uzturētajam Watchtower atzaram (`nickfedor/watchtower`), kas plkst. 3:00 naktī pēc jūsu laika joslas atjaunina
+tikai konteineru `lymow-toolkit`. Citādi atjauniniet to parastajā veidā:
 
 ```bash
 docker compose pull
@@ -145,6 +150,8 @@ to — tas ir viss process.
 
 **Lai atjauninātu automātiski**, ieslēdziet **Auto update** tajā pašā papildinājuma lapā. **Watchdog**
 blakus tam restartē papildinājumu, ja tas kādreiz apstājas — vērts ieslēgt, ja pļāvējs tiek uzraudzīts.
+**v2.8.1 abus vienreiz ieslēdz** papildinājumam (Home Assistant to apstiprina), un Toolkit cilnē «Atjauninājumi»
+redzami abi slēdži.
 
 Papildinājumu atjaunināšana ir Supervisor ziņā, kas jau prot to darīt droši, tāpēc Toolkit
 nemēģina to darīt pats.

@@ -7,7 +7,9 @@
 dårlige, og rydder fejl og genoptager, når det er de daglige falske alarmer.
 
 Konfigurer det hele i **[Indstillinger](Settings-Tab-da)**. Hver indstilling har et **?**-hover, der forklarer den
-i almindeligt sprog, og hver del kan slås til eller fra uafhængigt af de andre.
+i almindeligt sprog, og hver del kan slås til eller fra uafhængigt af de andre. Har du mere end én plæneklipper,
+giver **Samme indstillinger for alle plæneklippere** øverst i Advarsler og fejl *(v2.8.1)* alle plæneklippere ét fælles sæt af
+disse indstillinger; slået fra vælger du de plæneklippere, du ændrer, på en liste, og hver gemning nævner dem.
 
 > ### ⚠️ Læs dette, før du stoler på noget af det
 > - **Det virker kun, mens Toolkit kører.** Det er derfor den altid-tændte baggrunds-
@@ -166,6 +168,10 @@ lige ved ladestationen, og uden friradiussen kunne plæneklipperen aldrig køre 
 
 Hver pause og genoptagelse **logges med stedet og præcisionen** på det tidspunkt.
 
+**Du vinder altid** *(v2.8.1)*: trykker du på **Annuller**, **Pause** eller **Ladestation**, mens RTK- eller forbindelsesvagten
+holder sin egen pause, giver vagten slip — den genoptager ikke plæneklipperen senere, når signalet kommer tilbage.
+Hændelsesloggen siger det („Vagtens automatiske genoptagelse opgivet“).
+
 ## 📡 RTK-forbindelsesvagt
 
 En **separat, uafhængig** vagt, der sætter klipningen på pause i det øjeblik, **radioforbindelsen mellem
@@ -242,6 +248,28 @@ plæneklipper, der mister sit fix under et træ i et par minutter, ikke afskrive
 
 Dens kontakt og antal forsøg findes sammen med de andre RTK-kontroller, i **Præcisionsvarmekort** på Kortet — ikke
 i listen Advarsler og fejl.
+
+## 🚫 Annuller klipninger, Toolkittet ikke startede *(v2.8.1)*
+
+Slået fra som standard, under Advarsler og fejl. Når den er slået til, bliver en **ny** klipning — startet manuelt fra den
+officielle app, med plæneklipperens egen knap eller af et andet Toolkit på kontoen — afsluttet inden for få sekunder, og
+**Efter annullering** bestemmer, hvad plæneklipperen så gør: **Send den til ladestationen** (opgaven opgives, så Genoplad og
+genoptag ikke kan sende den ud igen) eller **Lad den blive, hvor den stoppede**. Toolkittet hører om starten fra Lymows
+egen besked „Klipning startet“, også mens forbindelsen er afbrudt for at spare cloudtrafik.
+
+Den annulleres **aldrig**, når:
+- dette Toolkit startede den (knapper, dets egne tidsplaner, Flådetilstand, multikort, Home Assistant via dette Toolkit);
+- plæneklipperen fortsætter efter en opladning (Genoplad og genoptag) eller efter en pause;
+- en **tidsplan lavet i den officielle app** startede den — Toolkittet læser disse tidsplaner fra plæneklipperen og lytter
+  også efter Lymows besked „Planlagt klipning startet“, læser listen over tidsplaner igen, før det annullerer noget,
+  og annullerer slet ikke, hvis det ikke kan læse den.
+
+Hændelsesloggen fortæller, hvad der skete („🚫 Klipning annulleret — Toolkittet startede den ikke“ og derefter, om
+plæneklipperen bekræftede det), og notifikationslisten har sin egen række **Klipning annulleret**. Lad den være slået fra, hvis
+du starter klipninger manuelt fra den officielle app eller deler kontoen med et andet Toolkit eller Home Assistant-add-on'et.
+
+**Automatisk genopretning genstarter aldrig en plæneklipper i ladestationen** *(v2.8.1)*: en fejl, som plæneklipperen melder,
+mens den står i ladestationen, overlades til dig, selv med fuldt batteri.
 
 ## Hvad der logges
 

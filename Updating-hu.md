@@ -28,9 +28,11 @@ változott, majd **Frissítés most** (Windows, macOS, Linux).
 Látni fogja, ahogy leáll, telepít és visszatér – az oldal magától újratöltődik, amikor kész. Körülbelül egy
 percet vesz igénybe.
 
-**Soha nem frissít, amíg a fűnyíró dolgozik.** Ha a fűnyíró nyír, szünetel, dokkol vagy visszatér, a frissítés
-megvárja, amíg a töltőállomáson vagy tétlen lesz. A nyírás közben esedékes automatikus frissítés elhalasztódik,
-nem marad ki.
+**Soha nem frissít, amíg egy fűnyíró dolgozik.** Ha a fiók **bármelyik** fűnyírója nyír, szünetel, dokkol vagy
+visszatér, a frissítés megvárja, amíg mindegyik a töltőállomáson van vagy tétlen – a v2.8.1 óta ez minden fűnyíróra
+vonatkozik, nem csak a képernyőn láthatóra. A nyírás közben esedékes automatikus frissítés elhalasztódik, nem marad ki.
+Linuxon és macOS-en a frissítés az új verzió csomagjait telepíti, mielőtt bármelyik fájlt lecserélné (v2.8.1); ha ez
+nem sikerül, megáll, megadja az okát, és a régi verzió fut tovább.
 
 ## A Frissítések lap
 
@@ -40,7 +42,7 @@ A **v2.7.1**-től a Frissítések **saját lap**, az Áttekintés, a Távirány�
 |---|---|
 | **Frissítések keresése** | Azonnali ellenőrzés a következő ütemezett ellenőrzés megvárása helyett |
 | **Milyen gyakran** | Óránként, naponta, hetente, havonta – vagy soha |
-| **Frissítések automatikus telepítése** | Alapból ki. A választott időpontban telepít |
+| **Frissítések automatikus telepítése** | A választott időpontban telepít. **A v2.8.1 minden telepítésen egyszer bekapcsolja**, értesítéssel – ha itt kikapcsolja, kikapcsolva marad |
 | **Telepítés ekkor** | Az automatikus telepítés napszaka – olyat válasszon, amikor a fűnyíró általában a töltőállomáson van |
 | **Visszalépési verzió** | Visszatérés egy korábbi verzióra |
 
@@ -105,7 +107,10 @@ szolgáltatást.
 ## Docker
 
 A Toolkit megmutatja az értesítést, de egy konténer nem cserélheti le önmagát – ehhez a Docker socket elérése
-kellene, ami a gazdagépen root. A szokásos módon frissítse:
+kellene, ami a gazdagépen root. **Automatikus frissítéshez** a Frissítések lapon található az
+**Automatikus frissítések bekapcsolása** rész számozott lépésekkel és Másolás gombokkal *(v2.8.1)*: egy compose-blokk a
+Watchtower karbantartott forkjához (`nickfedor/watchtower`), amely csak a `lymow-toolkit` konténert frissíti, az Ön
+időzónája szerint hajnali 3:00-kor. Egyébként a szokásos módon frissítse:
 
 ```bash
 docker compose pull
@@ -146,7 +151,8 @@ egész folyamat.
 
 **Automatikus frissítéshez** kapcsolja be az **Auto update** lehetőséget ugyanazon a bővítményoldalon. A mellette
 lévő **Watchdog** újraindítja a bővítményt, ha valaha leállna – felügyelt fűnyíró mellett érdemes bekapcsolva
-tartani.
+tartani. **A v2.8.1 egyszer mindkettőt bekapcsolja** a bővítménynél (a Home Assistant megerősíti), és a Toolkit
+Frissítések lapja mindkét kapcsolót mutatja.
 
 A bővítmények frissítése a Supervisor dolga, amely már tudja, hogyan tegye ezt biztonságosan, ezért a Toolkit
 nem próbálja maga elvégezni.

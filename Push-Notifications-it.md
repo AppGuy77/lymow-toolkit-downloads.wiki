@@ -27,8 +27,7 @@ una ❌ con cosa fare per ciascuna:
 4. **Non dentro Home Assistant.** Dal componente aggiuntivo, apri invece il link da fuori.
 
 La pagina mostra solo ciò che si adatta al dispositivo che stai usando: un telefono vede la propria scheda di attivazione e
-l'elenco dei telefoni; un computer vede il **QR per configurare un telefono**, l'indirizzo, l'interruttore desktop e —
-solo finché i browser desktop sono consentiti — la propria scheda **Questo computer**.
+l'elenco dei telefoni; un computer vede il **QR per configurare un telefono**, l'indirizzo e la propria scheda **Questo computer**.
 
 Quando tutte e quattro sono ✅, tocca **Attiva per questo telefono**. Il telefono chiede una volta se il Toolkit può
 mostrare notifiche; rispondi Consenti. Quel telefono compare ora sotto **Telefoni che ricevono le notifiche**, e
@@ -36,9 +35,27 @@ il canale si attiva.
 
 ## Cosa ricevi, e dove sceglierlo
 
-Gli **stessi 31 messaggi brevi** del canale Home Assistant, dallo stesso elenco: **Quali
+Gli **stessi messaggi brevi** del canale Home Assistant, dallo stesso elenco: **Quali
 notifiche → Scegli…** apre ogni messaggio con il proprio interruttore e un pulsante **Prova**. **Invia
 prova** nella pagina invia una prova a ogni telefono in elenco e riporta cosa ha risposto ciascuno.
+
+**Come è finito un lavoro** viene dal rapporto di fine attività del robot stesso *(v2.8.1)*: **Lavoro completato** solo quando il
+robot dice di averlo completato, **Lavoro annullato** quando è stato annullato, **Lavoro terminato** quando il robot non ha inviato
+alcun rapporto. **Rientro per ricaricare** viene inviato solo quando il robot è al proprio livello di batteria di rientro; un ritorno
+a casa dopo un annullamento o per la pioggia è un semplice **Rientro alla base**.
+
+## I messaggi di Lymow stesso *(v2.8.1)*
+
+I messaggi che riceve l'app ufficiale Lymow — **taglio avviato**, **pioggia**, **guasti di ricarica** e tutto il resto —
+arrivano anche qui, sul canale attivo, con il nome del robot come titolo e con le parole di Lymow stesso. Ogni evento è
+**una** sola notifica: quando Lymow invia un messaggio su qualcosa, il messaggio del Toolkit per lo stesso evento non viene
+inviato in aggiunta. Non c'è un interruttore separato — le notifiche sono attive o disattivate.
+
+Per questo il Toolkit mantiene il **livello di notifica di Lymow** del tuo robot su **Tutti** (Impostazioni → Accesso dal telefono e
+notifiche → **Notifiche di Lymow stesso**). È la stessa impostazione dell'app ufficiale, quindi entrambe mostrano sempre
+lo stesso valore, ed è bloccata lì perché il Toolkit usa questi messaggi anche per riattivarsi e agire (vedi
+**[Dati avanzati](Advanced-Data-Tab-it)** → Traffico cloud). Cosa arriva sul tuo telefono si sceglie comunque in **Quali
+notifiche**.
 
 ## Le regole
 
@@ -48,10 +65,10 @@ prova** nella pagina invia una prova a ogni telefono in elenco e riporta cosa ha
   telefoni in una famiglia.
 - **Un telefono che cancella i dati del browser o elimina l'icona** viene tolto dall'elenco da solo la
   prima volta che un messaggio non lo raggiunge, e l'elenco dice perché. Riattivale da quel telefono.
-- **Consenti i browser desktop** permette anche a Chrome, Edge o Firefox di un PC di riceverle, senza nessun passaggio
-  di installazione. Disattivo per impostazione predefinita; i PC già in elenco vengono saltati finché è disattivo. Dalla
-  **v2.7.1** l'interruttore ha effetto nel momento in cui lo attivi — attivalo, poi **Attiva per questo computer** — e
-  un browser che blocca il push (Brave, per esempio) lo dice indicando cosa cambiare, invece di fallire in silenzio.
+- **Anche i computer.** Chrome, Edge o Firefox di un PC possono riceverle senza nessun passaggio di installazione: premi
+  **Attiva per questo computer** su quel computer. Dalla **v2.8.1** non c'è più un interruttore separato per i
+  browser desktop. Un browser che blocca il push (Brave, per esempio) lo dice, indicando cosa cambiare, invece di
+  fallire in silenzio.
 - **Indirizzo per i telefoni.** Il link da fuori, oppure **Il mio indirizzo https** se hai un tuo https davanti
   al Toolkit (un reverse proxy con un certificato vero). Un semplice indirizzo http viene rifiutato —
   lo rifiuterebbe anche il telefono.
@@ -62,8 +79,10 @@ prova** nella pagina invia una prova a ogni telefono in elenco e riporta cosa ha
 - **«Le notifiche sono bloccate per questo sito».** Hai risposto Non consentire una volta. Consentile nelle
   impostazioni del browser del telefono per l'indirizzo del Toolkit, poi torna qui.
 - **Un telefono ha smesso di ricevere messaggi.** Guarda la sua riga: un messaggio che non è stato consegnato mostra
-  lì il motivo. Se la riga è sparita, il telefono ha perso la sua iscrizione — riattivale da
-  quel telefono.
+  lì il motivo. Se il servizio push ha rifiutato l'iscrizione del telefono (Apple dice
+  *VapidPkHashMismatch*), il telefono la rinnova da solo la prossima volta che apri il Toolkit dalla sua
+  icona *(v2.8.1)*. Se la riga è sparita, il telefono ha perso la sua iscrizione — riattivale da quel
+  telefono.
 - **L'iPhone non mostra nulla.** Assicurati di aver aperto il Toolkit dall'icona nella schermata Home, e che
   l'icona sia stata aggiunta dal link da fuori https (un'icona aggiunta dall'indirizzo di casa http non può ricevere
   il push).

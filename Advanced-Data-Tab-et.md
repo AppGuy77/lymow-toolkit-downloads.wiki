@@ -70,13 +70,35 @@ laadimisjaama numbrisse. Lülita **Salvesta laadimine** välja ja uuesti sisse, 
 jäetud niiduk ei täida faili. Salvestamine on vaikimisi sees: see loeb andmeid, mida niiduk niigi saadab,
 seega ei lisa see pilvekasutust. On lüliti uute ridade peatamiseks ja 🗑 ajaloo kustutamiseks.
 
+## ☁️ Pilveliiklus 🧰 *(v2.8.1)*
+
+Kui palju Toolkit selle niidukiga Lymow pilve kaudu suhtleb:
+
+- **Viimase tunni jooksul saadetud sõnumid.**
+- **Režiim** — mida see praegu teeb, ühel real:
+  - **Unerežiimis** — ühendus katkestatud, midagi ei saadeta, nagu suletud ametlik rakendus; Lymow' järgmine sõnum äratab selle.
+  - **Seisab** — midagi pole vaja salvestada, midagi ei saadeta; minuti jooksul unerežiimis.
+  - **Laeb** — akut loetakse iga 5 minuti järel sinu teavituse *Täis laetud* jaoks.
+  - **Niidab** — üks sõnum iga 30 sekundi järel (niiduk teatab oma asukoha ja oleku ise); kui soojuskaart
+    on sees, iga näit, mille niiduki RTK-vastuvõtja teeb; kui sees on ainult kaitse, üks iga 15 sekundi järel.
+  - **See leht on avatud** — olek iga 3 sekundi järel ja niitmise ajal niidetud ala värving iga 3 sekundi järel.
+  - **Ei vasta** — niiduk ei vasta (välja lülitatud, signaal puudub): üks sõnum minutis, 5 minuti pärast
+    unerežiim, kui keegi ei vaata.
+- **Niiduki viimane vastus** ja **Ühendus** — ühendatud või unerežiimis ning miks ühendust hoitakse („Toolkiti
+  ajakava on käivitumas“, „kaitse ootab, et niitmist jätkata“, …).
+
+Kui niiduk seisab ja midagi pole vaja salvestada, katkestab Toolkit minuti pärast ühenduse ja ühendub uuesti
+hetkel, kui Lymow teatab, et niiduk alustas, jätkas või peatus vea tõttu, kui avad lehe või saadad käsu,
+enne Toolkiti ajakava ja kaamera jaoks. **Jää kogu aeg ühendatuks** (Seaded → Kaugjuhtimine ja ühendus)
+hoiab ühenduse alles, nagu varem. Home Assistanti jaoks ei tähenda unerežiim „võrgust väljas“ — see säilitab viimased väärtused.
+
 ## Sündmuste logi 🧰
 
 Kuupäevaga ajalugu kõigest, mis oli oluline:
 
 - Iga **muutus selles, mida niiduk teeb** — alustas, jätkas, pausil, suundub koju, laadimisjaamas,
   laeb, täis laetud, ootab, kaugjuhtimine, uueneb — ja **kes selle põhjustas**: Toolkiti osa, mis
-  käsu saatis (milline nupp, reegel või valvur), või **Toolkit ei käskinud**, kui seda tegi
+  käsu saatis (milline nupp, reegel või valvur), või **MITTE Toolkiti käsul**, kui seda tegi
   ametlik rakendus, teine Toolkit samal kontol või niiduk ise. Niiduki enda ajakava järgi tehtud
   alustamine nimetatakse sellisena, kui niiduk sellest teatab. *(v2.8.0)*
 - Alustamise, jätkamise ja lõpu read **nimetavad tsoonid** — „5 tsoonist 2“, „kõik 5 tsooni“ või „tsoone pole veel
@@ -88,6 +110,13 @@ Kuupäevaga ajalugu kõigest, mis oli oluline:
 - **Ühendussündmused** — ühenduse katkemised, taasühendumised ja konto konkurents („mõni teine
   rakendus kasutab seda kontot“).
 - **RTK tugijaama vahetused** koos iga seerianumbri 4 viimase märgiga ja sellega, kes vahetuse tegi.
+- *(v2.8.1)* **📤 Niidukile saadetud** — iga käsk, mille Toolkit saadab, koos sellega, mis selle saatis, nii et rida „MITTE
+  Toolkiti käsul“ saab loendiga kontrollida. Iga muutus selles, mida niiduk teeb, salvestatakse nüüd kohe, kui see
+  juhtub (mitte ainult need, mille regulaarne kontroll tabas), niiduki juhtimine Kaugjuhtimise vahelehelt omistatakse
+  Toolkitile, niiduki enda ajakava alustatud niitmine nimetatakse iga kord sellisena ja alustamine, millest niiduk
+  teatab hetk hiljem, saab järelrea.
+- *(v2.8.1)* **Lymow' enda sõnumid** (📲 „Niitmine on alanud…“), read **Hoiatused ja vead salvestatud** ja **Tühista
+  niitmised, mida Toolkit ei alustanud: sees/väljas** ning read **😴 Pilveühendus katkestatud / ⏰ Pilveühendus taastatud** koos põhjusega.
 
 Igal real on nii **kuupäev** kui ka kellaaeg.
 

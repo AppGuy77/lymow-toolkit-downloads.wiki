@@ -7,7 +7,9 @@
 omstandigheden slecht worden, en storingen wissen en hervatten als het de alledaagse valse alarmen zijn.
 
 Je stelt het allemaal in onder **[Instellingen](Settings-Tab-nl)**. Elke optie heeft een **?**-hover die hem
-in gewone taal uitlegt, en elk onderdeel kan onafhankelijk aan of uit worden gezet.
+in gewone taal uitlegt, en elk onderdeel kan onafhankelijk aan of uit worden gezet. Met meer dan één maaier
+geeft **Dezelfde instellingen voor alle maaiers** bovenaan Waarschuwingen & fouten *(v2.8.1)* elke maaier één set van
+deze instellingen; staat het uit, dan kies je in een lijst de maaiers die je wijzigt, en bij elke keer opslaan worden ze genoemd.
 
 > ### ⚠️ Lees dit voordat je erop vertrouwt
 > - **Het werkt alleen zolang de Toolkit draait.** Daarom is de altijd-aan achtergrondservice
@@ -167,6 +169,10 @@ vlak bij het laadstation, en zonder die uitzondering zou de maaier nooit kunnen 
 
 Elke pauze en hervatting wordt **gelogd met de locatie en de nauwkeurigheid** van dat moment.
 
+**Jij wint altijd** *(v2.8.1)*: als je op **Annuleren**, **Pauzeren** of **Laadstation** drukt terwijl de RTK- of verbindingsbewaking
+zijn eigen pauze vasthoudt, laat de bewaking los — hij hervat de maaier later niet als het signaal terugkomt. Het
+gebeurtenislogboek meldt dat („Automatisch hervatten door de bewaking vervallen”).
+
 ## 📡 RTK-verbindingsbewaking
 
 Een **aparte, onafhankelijke** bewaking die de maaibeurt pauzeert zodra de **radioverbinding tussen het
@@ -243,6 +249,28 @@ maaier die onder een boom een paar minuten zijn fix kwijtraakt, wordt niet na dr
 
 De schakelaar en het aantal pogingen hiervoor staan bij de andere RTK-bedieningen, onder **Nauwkeurigheidskaart** op de Kaart — niet
 in de lijst Waarschuwingen & fouten.
+
+## 🚫 Maaibeurten annuleren die de Toolkit niet heeft gestart *(v2.8.1)*
+
+Standaard uit, in Waarschuwingen & fouten. Staat het aan, dan wordt een **nieuwe** maaibeurt die met de hand is gestart vanuit de officiële app,
+met de eigen knop van de maaier of door een andere Toolkit op het account binnen enkele seconden beëindigd, en **Na het annuleren**
+bepaalt wat de maaier doet: **Naar het laadstation sturen** (de klus wordt opgegeven, dus Opladen & hervatten kan hem niet
+opnieuw naar buiten sturen) of **Laten staan waar hij stopte**. De Toolkit hoort van de start via het eigen bericht „maaien gestart”
+van Lymow, zelfs terwijl hij de verbinding heeft verbroken om cloudverkeer te besparen.
+
+De maaibeurt wordt **nooit** geannuleerd als:
+- deze Toolkit hem heeft gestart (knoppen, zijn eigen schema's, Vlootmodus, multikaart, Home Assistant via deze Toolkit);
+- de maaier doorgaat na het opladen (Opladen & hervatten) of na een pauze;
+- een **schema dat in de officiële app is gemaakt** hem heeft gestart — de Toolkit leest die schema's van de maaier en
+  luistert ook naar het bericht „Geplande maaibeurt gestart” van Lymow, leest de schemalijst opnieuw voordat hij iets annuleert,
+  en annuleert helemaal niets als hij die lijst niet kan lezen.
+
+Het gebeurtenislogboek zegt wat er gebeurde („🚫 Maaibeurt geannuleerd — de Toolkit heeft hem niet gestart”, en daarna of de maaier
+het bevestigde), en de meldingenlijst heeft een eigen rij **Maaibeurt geannuleerd**. Laat het uit als je maaibeurten met de hand start
+vanuit de officiële app of het account deelt met een tweede Toolkit of de Home Assistant-add-on.
+
+**Automatisch herstel herstart nooit een maaier op zijn laadstation** *(v2.8.1)*: een storing die de maaier meldt terwijl hij in het laadstation staat,
+wordt aan jou overgelaten, ook bij een volle accu.
 
 ## Wat er wordt gelogd
 

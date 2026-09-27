@@ -27,8 +27,7 @@ Otevřete **Nastavení → Přístup z telefonu a oznámení** *na telefonu* a p
 4. **Ne uvnitř Home Assistantu.** Z doplňku místo toho otevřete vzdálený odkaz.
 
 Stránka ukazuje jen to, co patří k zařízení, na kterém jste: telefon vidí svou vlastní kartu pro zapnutí a
-seznam telefonů; počítač vidí **QR kód pro nastavení telefonu**, adresu, přepínač počítačů a —
-jen když jsou prohlížeče na počítači povoleny — vlastní kartu **Tento počítač**.
+seznam telefonů; počítač vidí **QR kód pro nastavení telefonu**, adresu a vlastní kartu **Tento počítač**.
 
 Když jsou všechny čtyři ✅, klepněte na **Zapnout pro tento telefon**. Telefon se jednou zeptá, zda smí Toolkit
 zobrazovat oznámení; odpovězte Povolit. Tento telefon se nyní objeví v **Telefony, které dostávají oznámení** a
@@ -36,9 +35,27 @@ kanál se zapne.
 
 ## Co dostanete a kde si to vybrat
 
-**Stejných 31 krátkých zpráv** jako u kanálu Home Assistant, ze stejného seznamu: **Která
+**Stejné krátké zprávy** jako u kanálu Home Assistant, ze stejného seznamu: **Která
 oznámení → Vybrat…** otevře každou zprávu s vlastním přepínačem a tlačítkem **Test**. **Poslat
 test** na stránce pošle jeden test na každý telefon v seznamu a oznámí, co který odpověděl.
+
+**Jak úloha skončila**, se bere z vlastního hlášení sekačky o konci úlohy *(v2.8.1)*: **Úloha dokončena** jen tehdy,
+když sekačka hlásí, že ji dokončila, **Úloha zrušena**, když byla zrušena, **Úloha ukončena**, když sekačka žádné
+hlášení nepodala. **Dokování kvůli dobití** se posílá jen tehdy, když je sekačka na své vlastní úrovni baterie pro
+návrat; cesta domů po zrušení nebo kvůli dešti je obyčejné **Dokování**.
+
+## Vlastní zprávy Lymow *(v2.8.1)*
+
+Zprávy, které dostává oficiální aplikace Lymow — **sekání spuštěno**, **déšť**, **poruchy nabíjení** a další —
+přicházejí i sem, na ten kanál, který je zapnutý, s názvem sekačky v nadpisu a vlastními slovy Lymow. Každá událost je
+**jedno** oznámení: když Lymow o něčem pošle zprávu, vlastní zpráva Toolkitu ke stejné události se už neposílá.
+Samostatný přepínač neexistuje — oznámení jsou buď zapnutá, nebo vypnutá.
+
+Proto Toolkit drží **úroveň oznámení Lymow** vaší sekačky na **Vše** (Nastavení → Přístup z telefonu a
+oznámení → **Vlastní oznámení Lymow**). Je to stejné nastavení jako v oficiální aplikaci, takže obě vždy ukazují
+stejnou hodnotu, a je tam uzamčené, protože Toolkit tyto zprávy používá také k tomu, aby se probudil a jednal (viz
+**[Pokročilá data](Advanced-Data-Tab-cs)** → Cloudový provoz). Co dorazí do vašeho telefonu, se stále vybírá
+v **Která oznámení**.
 
 ## Pravidla
 
@@ -48,7 +65,10 @@ test** na stránce pošle jeden test na každý telefon v seznamu a oznámí, co
   pro dva tři telefony v domácnosti.
 - **Telefon, který smaže data prohlížeče nebo odstraní ikonu**, ze seznamu sám vypadne, jakmile ho
   zpráva poprvé nemůže zastihnout, a seznam řekne proč. Zapněte to znovu z toho telefonu.
-- **Povolit prohlížeče na počítači** nechá oznámení přijímat i Chrome, Edge nebo Firefox na počítači, bez instalace. Ve výchozím stavu vypnuto; počítače, které už jsou v seznamu, se přeskakují, dokud je to vypnuté. Od verze **v2.7.1** se přepínač projeví hned, jak ho zapnete — zapněte ho a pak **Zapnout pro tento počítač** — a prohlížeč, který push blokuje (například Brave), to řekne a poradí, co změnit, místo aby tiše selhal.
+- **I počítače.** Chrome, Edge nebo Firefox na počítači je mohou přijímat bez instalace: na tom počítači
+  stiskněte **Zapnout pro tento počítač**. Od verze **v2.8.1** neexistuje samostatný přepínač pro
+  prohlížeče na počítači. Prohlížeč, který push blokuje (například Brave), to řekne a uvede, co změnit, místo aby
+  potichu selhal.
 - **Adresa pro telefony.** Vzdálený odkaz, nebo **Vlastní adresa https**, pokud před Toolkitem provozujete
   vlastní https (reverzní proxy se skutečným certifikátem). Obyčejná adresa http je odmítnuta —
   telefon by ji odmítl také.
@@ -58,8 +78,10 @@ test** na stránce pošle jeden test na každý telefon v seznamu a oznámí, co
 - **Tlačítko zůstává šedé.** Přečtěte si řádek ❌ nad ním: uvádí tu jedinou věc, kterou je třeba napravit.
 - **„Oznámení jsou pro tento web blokována“.** Jednou jste odpověděli Nepovolit. Povolte je v
   nastavení prohlížeče v telefonu pro adresu Toolkitu a pak se vraťte.
-- **Telefon přestal dostávat zprávy.** Podívejte se na jeho řádek: zpráva, kterou se nepodařilo doručit, tam ukazuje
-  důvod. Pokud řádek zmizel, telefon zrušil svůj odběr — zapněte to znovu z toho
+- **Telefon přestal dostávat zprávy.** Podívejte se na jeho řádek: zpráva, kterou se nepodařilo doručit, tam
+  ukazuje důvod. Pokud push služba odběr telefonu odmítla (Apple hlásí
+  *VapidPkHashMismatch*), telefon si ho sám obnoví, až příště otevřete Toolkit z jeho
+  ikony *(v2.8.1)*. Pokud řádek zmizel, telefon zrušil svůj odběr — zapněte to znovu z toho
   telefonu.
 - **iPhone nic neukazuje.** Ujistěte se, že jste Toolkit otevřeli z ikony na ploše a že
   ikona byla přidána ze vzdáleného odkazu https (ikona přidaná z domácí adresy http push přijímat

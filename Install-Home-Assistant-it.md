@@ -83,7 +83,10 @@ Fai clic su **Avvia**, poi su **Apri interfaccia web**, e accedi con il tuo acco
 
 Home Assistant mostra un pulsante **Aggiorna** nella pagina dell'add-on quando esce una nuova versione, e il Toolkit mostra un ⚠️ nella propria intestazione.
 
-Per aggiornare senza premere nulla, attiva **Aggiornamento automatico** nella pagina dell'add-on. **Watchdog**, lì accanto, riavvia l'add-on se mai dovesse fermarsi — vale la pena tenerlo attivo per un robot sotto monitoraggio.
+Per aggiornare senza premere nulla, attiva **Aggiornamento automatico** nella pagina dell'add-on. **Watchdog**,
+lì accanto, riavvia l'add-on se mai dovesse fermarsi — vale la pena tenerlo attivo per un robot sotto monitoraggio.
+**La v2.8.1 li attiva entrambi una volta** per te (Home Assistant conferma la modifica), e la scheda Aggiornamenti
+del Toolkit mostra entrambi gli interruttori, così puoi disattivarli di nuovo.
 
 Gli aggiornamenti degli add-on spettano al Supervisor, che sa già come farli in sicurezza, quindi qui il Toolkit non prova ad aggiornarsi da solo.
 

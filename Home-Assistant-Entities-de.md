@@ -65,6 +65,8 @@ Home Assistant spricht mit Geräten wie diesem über MQTT, es braucht also einen
   die die Seite des Add-ons in einem neuen Fenster öffnet; der Schalter bleibt ausgegraut, bis Mosquitto läuft, und wird dann
   ohne Neuladen von selbst aktiv. Sobald er an ist, holt sich das Add-on den Broker-Login vom Supervisor von Home Assistant und
   fügt die MQTT-Integration, den Bereich „Rasen“ und das Dashboard von selbst hinzu. Keine Adresse, kein Passwort, kein Zugriffstoken.
+  Stoppt Mosquitto später, sagt dir die Einrichtung, dass du es unter Einstellungen → Add-ons → Mosquitto broker starten (oder
+  installieren) sollst — Home Assistant lässt ein Add-on keine anderen Add-ons starten *(v2.8.1)*.
 - **Unter Windows, Docker, Linux oder macOS:** Öffne **Home-Assistant-Adresse & Zugriffstoken** über dem Schalter und trage
   beides zuerst ein (das Token kommt aus deinem Home-Assistant-Profil → Sicherheit → Langlebige Zugangstoken). Der Schalter
   richtet dann alles ein und installiert und startet Mosquitto über dieses Token, wenn dein Home Assistant Add-ons hat.
@@ -137,7 +139,9 @@ Benachrichtigungen hängen nicht vom Ereignisprotokoll ab: Sie werden auch gesen
 Schalte **Home Assistant & Automationen aktivieren** aus. Das Veröffentlichen stoppt, und eine Liste lässt dich wählen, was entfernt wird: die
 Mäher-Geräte und ihre Entitäten sowie die Dashboards und der Bereich „Rasen“ (beide standardmäßig angehakt). Die MQTT-Integration,
 ihr Login und der Mosquitto-Broker werden nur angeboten, wenn sonst nichts in Home Assistant MQTT nutzt, und sind standardmäßig
-nicht angehakt — die Zigbee-Bridge oder die Sensoren von jemand anderem gehen nie mit dem Toolkit. Deine Einstellungen und dein Token bleiben erhalten, sodass
+nicht angehakt — die Zigbee-Bridge oder die Sensoren von jemand anderem gehen nie mit dem Toolkit. Auf dem Add-on entfernst du
+Mosquitto selbst unter Einstellungen → Add-ons: Home Assistant lässt ein Add-on keine anderen Add-ons entfernen, deshalb sagt die Liste das
+*(v2.8.1)*. Deine Einstellungen und dein Token bleiben erhalten, sodass
 das Wiedereinschalten ein Klick ist. Aus bleibt aus, auch auf dem Add-on.
 
 ## Probleme?

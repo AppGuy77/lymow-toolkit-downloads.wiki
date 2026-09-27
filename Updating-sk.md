@@ -28,9 +28,11 @@ zobrazíte, čo sa zmenilo, a potom **Aktualizovať teraz** (Windows, macOS, Lin
 Uvidíte, ako sa zastaví, nainštaluje a vráti späť — po dokončení sa stránka sama znova načíta.
 Trvá to približne minútu.
 
-**Nikdy neaktualizuje, kým kosačka pracuje.** Ak kosačka kosí, je pozastavená, dokuje alebo sa
-vracia, aktualizácia počká, kým nebude v stanici alebo nečinná. Automatická aktualizácia, ktorá by
-prebehla počas kosenia, sa odloží, nie vynechá.
+**Nikdy neaktualizuje, kým kosačka pracuje.** Ak **ktorákoľvek** kosačka na účte kosí, je pozastavená,
+dokuje alebo sa vracia, aktualizácia počká, kým nebudú všetky v stanici alebo nečinné — od v2.8.1 platí pre každú kosačku,
+nie iba pre tú na obrazovke. Automatická aktualizácia, ktorá by prebehla počas kosenia, sa odloží, nie
+vynechá. Na Linuxe a macOS aktualizácia nainštaluje balíky novej verzie skôr, než vymení akýkoľvek súbor
+(v2.8.1); ak to zlyhá, zastaví sa s uvedením dôvodu a stará verzia beží ďalej.
 
 ## Karta Aktualizácie
 
@@ -40,7 +42,7 @@ Od **v2.7.1** sú Aktualizácie **samostatnou kartou** vedľa kariet Prehľad, O
 |---|---|
 | **Skontrolovať aktualizácie** | Skontroluje hneď teraz, namiesto čakania na ďalšiu plánovanú kontrolu |
 | **Ako často** | Hodiny, dni, týždenne, mesačne — alebo nikdy |
-| **Inštalovať aktualizácie automaticky** | Predvolene vypnuté. Inštaluje v čase, ktorý si zvolíte |
+| **Inštalovať aktualizácie automaticky** | Inštaluje v čase, ktorý si zvolíte. **v2.8.1 túto možnosť raz zapne v každej inštalácii**, s oznámením — ak ju tu vypnete, zostane vypnutá |
 | **Inštalovať o** | Denný čas automatických inštalácií — zvoľte taký, keď je kosačka bežne v stanici |
 | **Verzia na vrátenie** | Návrat na staršiu verziu |
 
@@ -103,8 +105,11 @@ Je idempotentný — použije vaše prihlásenie a zálohy, aktualizuje aplikác
 
 ## Docker
 
-Toolkit zobrazí upozornenie, ale kontajner sa nemôže nahradiť sám — na to by potreboval prístup
-k Docker socketu, čo znamená práva root na hostiteľovi. Aktualizujte ho bežným spôsobom:
+Toolkit zobrazí oznámenie, ale kontajner sa nedokáže nahradiť sám — potreboval by na to prístup k
+soketu Dockeru, čo znamená práva root na hostiteľovi. **Na automatické aktualizácie** má karta Aktualizácie
+**Zapnúť automatické aktualizácie** s očíslovanými krokmi a tlačidlami Kopírovať *(v2.8.1)*: blok compose pre
+udržiavaný fork Watchtower (`nickfedor/watchtower`), ktorý aktualizuje iba kontajner `lymow-toolkit`, a to o 3:00
+vo vašom časovom pásme. Inak ho aktualizujte obvyklým spôsobom:
 
 ```bash
 docker compose pull
@@ -143,8 +148,10 @@ Ničím z toho sa váš priečinok `./data` nedotkne.
 Keď vyjde nová verzia, Home Assistant zobrazí na stránke doplnku tlačidlo **Update**. Kliknite naň —
 to je celý postup.
 
-**Na automatické aktualizácie** zapnite na tej istej stránke doplnku **Auto update**. **Watchdog**
-vedľa neho reštartuje doplnok, ak sa niekedy zastaví — pri sledovanej kosačke sa oplatí mať ho zapnutý.
+**Na automatické aktualizácie** zapnite na tej istej stránke doplnku **Automatická aktualizácia**. **Watchdog**
+vedľa nej reštartuje doplnok, ak sa niekedy zastaví — pri sledovanej kosačke sa oplatí mať ho zapnutý.
+**v2.8.1 oba prepínače raz zapne** pre doplnok (Home Assistant to potvrdí) a karta Aktualizácie v Toolkite
+zobrazuje oba prepínače.
 
 Aktualizácie doplnkov patria Supervisoru, ktorý už vie, ako ich bezpečne vykonať, takže Toolkit sa
 o to sám nepokúša.

@@ -6,8 +6,10 @@
 a automaticky zasiahne — pozastaví kosenie, keď sa podmienky zhoršia, a vymaže chyby a pokračuje,
 keď ide o každodenné falošné poplachy.
 
-Všetko sa nastavuje v **[Nastaveniach](Settings-Tab-sk)**. Každá možnosť má po prejdení myšou **?**
-vysvetlenie v zrozumiteľnej reči a každú časť možno zapnúť alebo vypnúť samostatne.
+Všetko sa nastavuje v **[Nastaveniach](Settings-Tab-sk)**. Každá možnosť má po prejdení myšou **?** vysvetlenie
+v zrozumiteľnej reči a každú časť možno zapnúť alebo vypnúť samostatne. Pri viacerých kosačkách dá
+**Rovnaké nastavenia pre všetky kosačky** v hornej časti Upozornení a chýb *(v2.8.1)* všetkým kosačkám jednu sadu
+týchto nastavení; keď je to vypnuté, kosačky, ktoré meníte, si vyberiete zo zoznamu a každé uloženie ich pomenuje.
 
 > ### ⚠️ Prečítajte si to skôr, než sa na čokoľvek z toho spoľahnete
 > - **Funguje to len kým Toolkit beží.** Práve preto je dôležitá vždy zapnutá služba na
@@ -167,6 +169,10 @@ zvyčajne slabý a bez tolerancie by kosačka nikdy nemohla odísť). Pozrite
 
 Každé pozastavenie a pokračovanie sa **zaznamená s miestom a presnosťou** v danom čase.
 
+**Vždy vyhráte vy** *(v2.8.1)*: keď stlačíte **Zrušiť**, **Pozastaviť** alebo **Do stanice**, kým ochrana presnosti RTK alebo
+ochrana spojenia drží vlastnú pauzu, ochrana ustúpi — keď sa signál vráti, kosačku už neskôr nepošle pokračovať.
+Denník udalostí to uvádza („Automatické pokračovanie ochrany zrušené“).
+
 ## 📡 Ochrana spojenia RTK
 
 **Samostatná, nezávislá** ochrana, ktorá pozastaví kosenie v okamihu, keď **vypadne rádiové spojenie
@@ -244,6 +250,28 @@ kosačka, ktorá pod stromom na pár minút stratí fix, nie je odpísaná po tr
 
 Jej vypínač a počet opakovaní sú spolu s ostatnými ovládacími prvkami RTK v **Teplotnej mape
 presnosti** na mape — nie v zozname Upozornenia a chyby.
+
+## 🚫 Zrušiť kosenia, ktoré Toolkit nespustil *(v2.8.1)*
+
+Predvolene vypnuté, v časti Upozornenia a chyby. Keď je to zapnuté, **nové** kosenie spustené ručne z oficiálnej aplikácie,
+vlastným tlačidlom kosačky alebo iným Toolkitom na tomto účte sa do niekoľkých sekúnd ukončí a **Po zrušení**
+určuje, čo kosačka urobí: **Poslať ju do stanice** (úloha sa opustí, takže ju Dobitie a pokračovanie nemôže znova
+vyviesť von) alebo **Nechať ju tam, kde zastala**. O spustení sa Toolkit dozvie z vlastnej správy Lymow „Kosenie
+spustené“, aj keď je odpojený, aby šetril komunikáciu s cloudom.
+
+Kosenie sa **nikdy** nezruší, keď:
+- ho spustil tento Toolkit (tlačidlá, jeho vlastné plány, režim flotily, kosenie cez viac máp, Home Assistant cez tento Toolkit);
+- kosačka pokračuje po nabití (Dobitie a pokračovanie) alebo po pauze;
+- ho spustil **plán vytvorený v oficiálnej aplikácii** — Toolkit tieto plány číta z kosačky a zároveň
+  sleduje správu Lymow „Plánované kosenie spustené“, pred akýmkoľvek zrušením znova prečíta zoznam plánov
+  a ak ho nedokáže prečítať, nezruší vôbec nič.
+
+Denník udalostí uvádza, čo sa stalo („🚫 Kosenie zrušené — nespustil ho Toolkit“ a potom, či to kosačka
+potvrdila), a zoznam upozornení má vlastný riadok **Kosenie zrušené**. Nechajte to vypnuté, ak spúšťate kosenia ručne
+z oficiálnej aplikácie alebo zdieľate účet s druhým Toolkitom či doplnkom Home Assistant.
+
+**Automatické obnovenie nikdy nereštartuje kosačku v stanici** *(v2.8.1)*: poruchu, ktorú kosačka nahlási, keď je
+v stanici, nechá na vás, aj pri plnej batérii.
 
 ## Čo sa zaznamenáva
 

@@ -74,6 +74,28 @@ neprikimštų failo. Įrašymas pagal numatymą įjungtas: jis skaito duomenis, 
 todėl nesukuria papildomo debesies naudojimo. Yra jungiklis naujoms eilutėms sustabdyti ir 🗑 istorijai
 išvalyti.
 
+## ☁️ Debesies srautas 🧰 *(v2.8.1)*
+
+Kiek Toolkit bendrauja su šia vejapjove per Lymow debesį:
+
+- **Per paskutinę valandą išsiųstos žinutės.**
+- **Režimas** — ką Toolkit daro šiuo metu, viena eilute:
+  - **Miega** — atsijungta, nieko nesiunčiama, kaip ir uždarius oficialią programėlę; pažadina kita Lymow žinutė.
+  - **Sustojusi** — nėra ko fiksuoti, nieko nesiunčiama; per minutę užmiega.
+  - **Kraunasi** — akumuliatorius nuskaitomas kas 5 minutes dėl jūsų pranešimo *Visiškai įkrauta*.
+  - **Pjauna** — viena žinutė kas 30 sekundžių (vejapjovė pati praneša savo padėtį ir būseną); įjungus tikslumo ir
+    ryšio žemėlapį — kiekvienas vejapjovės RTK imtuvo rodmuo; įjungus tik apsaugą — viena žinutė kas 15 sekundžių.
+  - **Šis puslapis atidarytas** — būsena kas 3 sekundes, o kol pjauna, ir nupjauto ploto žymėjimas kas 3 sekundes.
+  - **Neatsako** — vejapjovė neatsako (išjungta, nėra signalo): viena žinutė per minutę, po 5 minučių užmiega,
+    nebent kas nors žiūri.
+- **Paskutinis vejapjovės atsakymas** ir **Ryšys** — prijungta ar miega, ir kodėl ryšys palaikomas („netrukus
+  prasideda Toolkit tvarkaraštis“, „apsauga laukia, kol galės tęsti pjovimą“, …).
+
+Kai vejapjovė sustojusi ir nėra ko fiksuoti, Toolkit po minutės atsijungia ir vėl prisijungia tą pačią akimirką, kai
+Lymow praneša, kad vejapjovė pradėjo, tęsė ar sustojo dėl klaidos, kai atidarote puslapį ar siunčiate komandą,
+prieš Toolkit tvarkaraštį ir kamerai. **Visada palaikyti ryšį** (Nustatymai → Nuotolinis valdymas ir ryšys)
+palaiko ryšį, kaip anksčiau. Miego būsena Home Assistant sistemai nereiškia „neprisijungusi“ — ji išlaiko paskutines reikšmes.
+
 ## Įvykių žurnalas 🧰
 
 Datomis pažymėta istorija visko, kas buvo svarbu:
@@ -93,6 +115,13 @@ Datomis pažymėta istorija visko, kas buvo svarbu:
 - **Ryšio įvykiai** — ryšio nutrūkimai, prisijungimai iš naujo ir paskyros konfliktai („kita programėlė
   naudoja šią paskyrą“).
 - **RTK bazės pakeitimai** su paskutiniais 4 kiekvieno serijos numerio simboliais ir nurodymu, kas bazę perjungė.
+- *(v2.8.1)* **📤 Išsiųsta vejapjovei** — kiekviena Toolkit siunčiama komanda ir kas ją išsiuntė, kad „ne pagal Toolkit
+  komandą“ būtų galima patikrinti pagal šį sąrašą. Kiekvienas vejapjovės veiklos pasikeitimas dabar įrašomas
+  iškart, kai įvyksta (ne tik tie, kuriuos pagavo reguliarus patikrinimas), vejapjovės valdymas iš skirtuko „Nuotolinis
+  valdymas“ priskiriamas Toolkit, pjovimas, kurį pradėjo pačios vejapjovės tvarkaraštis, kaskart taip ir įvardijamas, o
+  pradžiai, apie kurią vejapjovė praneša šiek tiek vėliau, įrašoma papildoma eilutė.
+- *(v2.8.1)* **Pačios Lymow žinutės** (📲 „Pjovimas prasidėjo…“), eilutės **Įspėjimai ir klaidos: išsaugota** ir **Atšaukti
+  ne Toolkit pradėtus pjovimus: įjungta / išjungta**, taip pat eilutės **😴 Atsijungta / ⏰ Vėl prisijungta** su priežastimi.
 
 Kiekvienoje eilutėje yra ne tik laikas, bet ir **data**.
 

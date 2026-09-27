@@ -100,6 +100,11 @@ Toolkit **číta plány, ktoré ste vytvorili v oficiálnej aplikácii Lymow**, 
 **upozorní vás, keď sa niektorý prekrýva s kosením z Toolkitu**, a dokáže za vás plán z oficiálnej
 aplikácie **odstrániť**. To sa vyhne klasickému problému dvoch plánovačov, ktoré bojujú o tú istú kosačku.
 
+*(v2.8.1)* Pri otvorení kalendára sa znova prečítajú z kosačky a riadok pod kalendárom ukazuje, kedy boli
+naposledy prečítané (**📱 Plány z oficiálnej aplikácie: prečítané z kosačky pred 2 min**). **Zrušiť kosenia, ktoré Toolkit
+nespustil** (Upozornenia a chyby) nikdy nezruší kosenie, ktoré spustil niektorý z týchto plánov — pozrite
+**[Bezpečnostné ochrany](Safety-Guards-and-Auto-Recovery-sk)**.
+
 ## 🔁 Kosiť znova
 
 Pri ktoromkoľvek kosení v kalendári tlačidlo **Kosiť znova** buď spustí tie isté zóny znova **hneď

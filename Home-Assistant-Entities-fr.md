@@ -65,6 +65,8 @@ Home Assistant communique avec ce type d'appareils via MQTT, il lui faut donc un
   l'interrupteur et ouvre la page du module complémentaire dans une nouvelle fenêtre ; l'interrupteur reste grisé tant que Mosquitto ne tourne pas, puis
   s'active de lui-même sans rechargement. Une fois activé, le module complémentaire récupère l'identifiant du broker auprès du Supervisor de Home Assistant,
   et ajoute tout seul l'intégration MQTT, la pièce Lawn et le tableau de bord. Ni adresse, ni mot de passe, ni jeton d'accès.
+  Si Mosquitto s'arrête plus tard, la configuration indique de le démarrer (ou de l'installer) dans Paramètres → Modules complémentaires → Mosquitto broker —
+  Home Assistant ne permet pas à un module complémentaire de démarrer d'autres modules complémentaires *(v2.8.1)*.
 - **Sur Windows, Docker, Linux ou macOS :** ouvrez **Adresse Home Assistant et jeton d'accès** au-dessus de l'interrupteur et renseignez-les
   d'abord (le jeton vient de votre profil Home Assistant → Sécurité → Jetons d'accès de longue durée). L'interrupteur
   configure ensuite tout, en installant et démarrant Mosquitto grâce à ce jeton quand votre Home Assistant a des modules complémentaires.
@@ -137,7 +139,9 @@ Les notifications ne dépendent pas du journal des événements : elles sont env
 Désactivez **Activer Home Assistant et les automatisations**. La publication s'arrête et une liste vous laisse choisir ce qu'il faut retirer : les
 appareils tondeuse et leurs entités, ainsi que les tableaux de bord et la pièce Lawn (les deux cochés par défaut). L'intégration MQTT,
 son identifiant et le broker Mosquitto ne sont proposés que si rien d'autre dans Home Assistant n'utilise MQTT, et sont décochés
-par défaut — la passerelle Zigbee ou les capteurs de quelqu'un d'autre ne partent jamais avec le Toolkit. Vos réglages et votre jeton sont conservés, donc
+par défaut — la passerelle Zigbee ou les capteurs de quelqu'un d'autre ne partent jamais avec le Toolkit. Sur le module complémentaire, Mosquitto
+lui-même se supprime dans Paramètres → Modules complémentaires : Home Assistant ne permet pas à un module complémentaire de supprimer d'autres
+modules complémentaires, la liste l'indique donc *(v2.8.1)*. Vos réglages et votre jeton sont conservés, donc
 réactiver se fait en un clic. Désactivé reste désactivé, sur le module complémentaire aussi.
 
 ## Un problème ?

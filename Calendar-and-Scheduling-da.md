@@ -100,6 +100,11 @@ kalenderen, **advarer dig, når en overlapper en Toolkit-klipning**, og kan **sl
 fra den officielle app for dig. Det undgår det klassiske problem med to planlæggere, der slås om den samme
 plæneklipper.
 
+*(v2.8.1)* Når du åbner kalenderen, læses de fra plæneklipperen igen, og en linje under kalenderen fortæller, hvornår de
+sidst blev læst (**📱 Tidsplaner fra den officielle app: læst fra plæneklipperen for 2 min siden**). **Annuller klipninger, Toolkittet ikke
+startede** (Advarsler og fejl) annullerer aldrig en klipning, som en af disse tidsplaner har startet — se
+**[Sikkerhedsvagter](Safety-Guards-and-Auto-Recovery-da)**.
+
 ## 🔁 Klip igen
 
 På enhver klipning i kalenderen kører **Klip igen** enten de samme zoner **med det samme**, eller

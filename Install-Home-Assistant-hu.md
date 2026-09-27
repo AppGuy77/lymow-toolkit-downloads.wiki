@@ -107,6 +107,8 @@ a saját fejlécében.
 
 Ha nem szeretne semmit megnyomni, kapcsolja be az **Auto update** lehetőséget a bővítmény oldalán. A mellette lévő
 **Watchdog** újraindítja a bővítményt, ha valaha leállna – felügyelt fűnyíró mellett érdemes bekapcsolva tartani.
+**A v2.8.1 egyszer mindkettőt bekapcsolja** Ön helyett (a Home Assistant megerősíti a módosítást), a Toolkit
+Frissítések lapja pedig mindkét kapcsolót mutatja, így újra ki is kapcsolhatja őket.
 
 A bővítmények frissítése a Supervisor dolga, amely már tudja, hogyan tegye ezt biztonságosan, ezért a Toolkit itt
 nem próbálja frissíteni önmagát.

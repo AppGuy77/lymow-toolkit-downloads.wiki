@@ -83,7 +83,10 @@ Klicka på **Starta**, sedan **Öppna webbgränssnitt**, och logga in med ditt L
 
 Home Assistant visar en **Uppdatera**-knapp på tilläggets sida när en ny version finns ute, och Toolkit visar en ⚠️ i sitt eget sidhuvud.
 
-För att uppdatera utan att trycka på något slår du på **Automatisk uppdatering** på tilläggets sida. **Watchdog**, bredvid, startar om tillägget om det någonsin stannar — värt att ha på för en klippare som övervakas.
+För att uppdatera utan att trycka på något slår du på **Automatisk uppdatering** på tilläggets sida. **Watchdog**,
+bredvid, startar om tillägget om det någonsin stannar — värt att ha på för en klippare som övervakas.
+**v2.8.1 slår på båda en gång** åt dig (Home Assistant bekräftar ändringen), och fliken Uppdateringar i Toolkit
+visar båda reglagen så att du kan slå av dem igen.
 
 Tilläggsuppdateringar hör till Supervisor, som redan vet hur de görs på ett säkert sätt, så Toolkit försöker inte uppdatera sig självt här.
 

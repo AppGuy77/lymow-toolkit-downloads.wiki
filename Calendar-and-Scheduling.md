@@ -100,6 +100,11 @@ calendar, **warns you when one overlaps a toolkit mow**, and can **delete** an o
 schedule for you. That avoids the classic problem of two schedulers fighting over the same
 mower.
 
+*(v2.8.1)* Opening the calendar reads them from the mower again, and a line under the calendar says when they
+were last read (**📱 Official-app schedules: read from the mower 2 min ago**). **Cancel mows the Toolkit didn't
+start** (Warnings & errors) never cancels a mow one of these schedules started — see
+**[Safety Guards](Safety-Guards-and-Auto-Recovery)**.
+
 ## 🔁 Mow again
 
 On any mow in the calendar, **Mow again** either re-runs those same zones **right now**, or

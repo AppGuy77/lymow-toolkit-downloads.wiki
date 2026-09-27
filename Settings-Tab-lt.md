@@ -24,7 +24,7 @@ Pažymėkite, kas perkeliama:
 | | |
 |---|---|
 | **Zonų ir pjovimo nustatymai** | zonų tikslumo ribos, ryšio apsaugos režimai ir pjovimo nustatymai (aukštis, pjovimo greitis, peiliai, raštas, tarpai, perimetras), plius jūsų bendrieji pjovimo nustatymai |
-| **Sauga, apsaugos, žemėlapio juostos ir šviežumas** | visas Saugos skydelis, plius žemėlapio juostų ribos ir šviežumo dienų ribos |
+| **Sauga, apsaugos, žemėlapių juostos ir šviežumas** | visas skydelis „Įspėjimai ir klaidos“ (įskaitant ne Toolkit pradėtų pjovimų atšaukimą), plius tikslumo ir ryšio žemėlapių juostų ribos ir šviežumo dienų ribos — neaktyvu (pilka), kol įjungta **Vienodi nustatymai visoms vejapjovėms**, nes visos vejapjovės jau turi tuos pačius nustatymus |
 | **Važiavimo koridoriais nustatymai** | kliūčių režimas, koridoriaus deko aukštis, ratų pakėlimas |
 | **Palydovinio vaizdo sulygiavimas** | vaizdo poslinkis, kurį nutempėte į vietą |
 
@@ -59,6 +59,21 @@ praslystant ji pakelia deką, tęsia ir po sėkmingo praėjimo grąžina jūsų 
 tas pats, kurį turi oficiali Lymow programėlė — rodomas ir nustatomas čia, kad abi programėlės visada sutartų. Praktiškai
 jis nusveria automatinį tęsimą: vejapjovė patraukia namo per kelias sekundes nuo klaidos, gerokai anksčiau, nei baigiasi
 automatinio tęsimo laukimas. Išjunkite jį, jei norite, kad Toolkit sustojusią vejapjovę vėl paleistų vietoje.
+
+**🚫 Atšaukti ne Toolkit pradėtus pjovimus** *(v2.8.1, pagal numatymą išjungta)* per kelias sekundes nutraukia naują pjovimą,
+pradėtą rankiniu būdu oficialioje programėlėje, vejapjovės mygtuku arba kito Toolkit, o **Po atšaukimo**
+nusiunčia vejapjovę į stotelę arba palieka ją ten, kur ji sustojo. Šio Toolkit pradėtas pjovimas, tęsimas po įkrovimo
+ir pjovimas, pradėtas pagal oficialioje programėlėje sukurtą tvarkaraštį, niekada neatšaukiami.
+
+**⚙️ Vienodi nustatymai visoms vejapjovėms** *(v2.8.1)* rodomas šio skydelio viršuje, kai jūsų paskyroje yra daugiau nei viena
+vejapjovė. **Įjungta:** vienas „Įspėjimai ir klaidos“ nustatymų rinkinys visoms vejapjovėms — gedimų tvarkymas, automatinis tęsimas,
+deko pakėlimas vejapjovei išlaisvinti, ne Toolkit pradėtų pjovimų atšaukimas, pačios vejapjovės grįžimas į stotelę įvykus klaidai,
+RTK ir ryšio apsaugos bei tikslumo ir ryšio žemėlapiai (skirtukas „Žemėlapis“ ⚙️), RTK mėginių ir įkrovimo žurnalai, „Įrašyti įvykius“
+ir šviežumo dienos — įskaitant vėliau pridėtą vejapjovę. Prieš įjungiant paklausiama, o visos vejapjovės perima ekrane
+rodomos vejapjovės nustatymus. **Išjungta:** kiekviena vejapjovė turi savo nustatymus; vejapjovės rodomos sąraše — bakstelėkite
+tas, kurias keičiate, ir **Išsaugoti** pritaiko rodomus nustatymus kiekvienai iš jų (skydelis nurodo, kai pasirinktos
+vejapjovės nustatytos skirtingai). Kiekvienas išsaugojimas nurodo, kurioms vejapjovėms jis skirtas, ir tai įrašoma kiekvienos
+vejapjovės įvykių žurnale. Tai šio Toolkit nustatymai: kitas diegimas (Home Assistant priedas, kitas kompiuteris) turi savus.
 
 👉 Visos detalės, kiekviena parinktis ir tai, ko jis sąmoningai nedarys:
 **[Saugos apsaugos ir automatinis atkūrimas](Safety-Guards-and-Auto-Recovery-lt)**
@@ -241,6 +256,17 @@ https išorinę nuorodą, pridėkite jį į pradžios ekraną (Android — vienu
 ir spauskite **Įjungti šiam telefonui**. Tos pačios žinutės ir tas pats sąrašas **Kurie pranešimai** kaip ir
 Home Assistant kanale; vienu metu vienas kanalas. Visas puslapis: **[Tiesioginiai pranešimai](Push-Notifications-lt)**.
 
+**Pačios Lymow pranešimai** *(v2.8.1)*: žinutės, kurias gauna oficiali programėlė (pjovimas pradėtas, lietus, įkrovimo
+gedimai), ateina tuo pačiu kanalu, po vieną kiekvienam įvykiui. Ten rodomas **Pranešimų lygis** yra pačios oficialios
+programėlės nustatymas kiekvienai vejapjovei; Toolkit jį laiko ties **Visos** ir jis užrakintas, nes Toolkit pagal šias
+žinutes taip pat pabunda ir veikia. Kas pasiekia jūsų telefoną, vis tiek pasirenkama skiltyje **Kurie pranešimai**.
+
+**Visada palaikyti ryšį** *(v2.8.1, skiltyje „Nuotolinis valdymas ir ryšys“)*: pagal numatymą išjungta. Kai vejapjovė
+minutę stovi sustojusi ir nėra ko fiksuoti, Toolkit atsijungia nuo Lymow debesies, kaip tai daro uždaryta oficiali
+programėlė, ir vėl prisijungia tą pačią akimirką, kai Lymow praneša, kad vejapjovė pradėjo, tęsė ar sustojo dėl
+klaidos, kai atidarote puslapį, siunčiate komandą, prieš Toolkit tvarkaraštį ir kamerai. Įjungta = ryšys palaikomas
+visą parą, kaip anksčiau. Žr. **[Išplėstiniai duomenys](Advanced-Data-Tab-lt)** → Debesies srautas.
+
 
 ## 🌱 Šviežumo ribos 🧰
 
@@ -275,15 +301,22 @@ ją už jus įdiegti.
 | **Diegti** | Paros laikas automatiniam diegimui — pasirinkite tokį, kai vejapjovė paprastai stovi stotelėje |
 | **Grąžinama versija** | Grįžti prie ankstesnės versijos (tik v1.44.0 ir naujesnės) |
 
-Jis **niekada nesidiegia, kol vejapjovė dirba** — jei ji pjauna, pristabdyta, grįžta į stotelę ar
-važiuoja atgal, atnaujinimas laukia, kol ji stovės stotelėje ar bus neveikli, o ne praleidžia dieną.
+Jis **niekada nieko nediegia, kol vejapjovė dirba** — jei **bet kuri** paskyros vejapjovė pjauna, yra pristabdyta,
+grįžta į stotelę ar važiuoja atgal, atnaujinimas laukia, kol visos bus stotelėje arba neveiklios, užuot praleidęs tą dieną
+(nuo v2.8.1 tikrinamos visos vejapjovės, ne tik rodoma ekrane).
+
+**v2.8.1 vieną kartą įjungia automatinius atnaujinimus kiekviename diegime** (čia nustatytu laiku, kai visos vejapjovės
+neveiklios) ir apie tai praneša; išjunkite juos čia, ir jie liks išjungti. Linux ir macOS sistemose atnaujinimas, prieš
+pakeisdamas bet kurį failą, įdiegia naujos versijos paketus.
 
 **Diegti** veikia pagal jūsų **Laiko juostos** skiltį aukščiau, o ne pagal
 ją talpinančios mašinos laikrodį — NAS ar serveris labai dažnai nustatytas į UTC. Pataisyta v1.45.0.
 
-Su **Docker** ir **Home Assistant** Toolkit negali pakeisti savęs paties, todėl automatinio diegimo
-valdikliai ten paslėpti, o ne rodomi nieko nedarantys: Docker atnaujinamas su
-`docker compose pull`, o programėlė (priedas) atnaujinama iš savo puslapio Home Assistant.
+**Docker** ir **Home Assistant** sistemose Toolkit negali pats savęs pakeisti, todėl jo paties automatinio diegimo
+valdikliai ten paslėpti: Docker atnaujinamas su `docker compose pull` (skirtuke „Atnaujinimai“ yra nuoseklios
+**Įjungti automatinius atnaujinimus** instrukcijos su Watchtower, v2.8.1), o Home Assistant sistemoje Toolkit
+priedui įjungia paties Home Assistant **Auto update** ir **Watchdog** (v2.8.1) ir čia rodo abu
+jungiklius.
 
 Siūlomi tik tikri leidimai; testinės versijos niekada nereklamuojamos. Tikrinimas paklausia GitHub viešo
 leidimų puslapio, kokia yra naujausia versija — nieko apie jus ar jūsų vejapjovę nesiunčiama, ir galite

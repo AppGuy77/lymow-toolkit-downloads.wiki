@@ -58,6 +58,28 @@ Rindas, kas ierakstītas **pirms v1.49**, tiek atstātas tādas, kādas tās ir,
 
 Viena rinda uz katru uzlādes stāvokļa **maiņu**, nekad viena uz katru nolasījumu, tāpēc nedēļu novietots pļāvējs nepiepilda failu. Ierakstīšana ir ieslēgta pēc noklusējuma: tā nolasa datus, ko pļāvējs jau sūta, tāpēc nerada papildu mākoņa noslodzi. Ir slēdzis, lai apturētu jaunas rindas, un 🗑, lai notīrītu vēsturi.
 
+## ☁️ Mākoņa datplūsma 🧰 *(v2.8.1)*
+
+Cik daudz Toolkit sazinās ar šo pļāvēju caur Lymow mākoni:
+
+- **Pēdējā stundā nosūtītie ziņojumi.**
+- **Režīms** — ko tas dara pašlaik, vienā rindā:
+  - **Miega režīmā** — atvienots, nekas netiek sūtīts, tāpat kā aizvērta oficiālā lietotne; nākamais Lymow ziņojums to pamodina.
+  - **Apstājies** — nav ko ierakstīt, nekas netiek sūtīts; miega režīmā minūtes laikā.
+  - **Uzlādējas** — akumulatora līmenis tiek nolasīts ik pēc 5 minūtēm jūsu paziņojumam *Pilnībā uzlādēts*.
+  - **Pļauj** — viens ziņojums ik pēc 30 sekundēm (pļāvējs pats ziņo savu pozīciju un statusu); ja ieslēgta
+    karstuma karte — katrs RTK rādījums, ko sniedz pļāvēja plate; ja ieslēgts tikai aizsargs — viens ik pēc 15 sekundēm.
+  - **Šī lapa ir atvērta** — statuss ik pēc 3 sekundēm un nopļautās platības iekrāsojums ik pēc 3 sekundēm, kamēr tas pļauj.
+  - **Neatbild** — pļāvējs neatbild (izslēgts, nav signāla): viens ziņojums minūtē, miega režīms pēc
+    5 minūtēm, ja neviens neskatās.
+- **Pēdējā pļāvēja atbilde** un **Savienojums** — savienots vai miega režīmā, un kāpēc savienojums tiek uzturēts
+  («pienāk Toolkit grafika laiks», «aizsargs gaida, lai turpinātu pļaušanu», …).
+
+Kad pļāvējs ir apstājies un nav nekā, ko ierakstīt, Toolkit pēc minūtes atvienojas un atkal pieslēdzas tajā
+brīdī, kad Lymow ziņo, ka pļāvējs sāka, turpināja vai apstājās kļūdas dēļ, kad atverat lapu vai nosūtāt komandu,
+pirms Toolkit grafika un kameras lietošanai. **Vienmēr uzturēt savienojumu** (Iestatījumi → Tālvadība un savienojums)
+uztur savienojumu kā agrāk. Miega režīms Home Assistant nenozīmē «bezsaistē» — tas patur pēdējās vērtības.
+
 ## Notikumu žurnāls 🧰
 
 Ar datumiem apzīmēta vēsture par visu, kas bija svarīgs:
@@ -74,6 +96,13 @@ Ar datumiem apzīmēta vēsture par visu, kas bija svarīgs:
 - Katra **kļūda un brīdinājums, ko pļāvējs ziņo, pārtulkots vienkāršā valodā** — „Asmeņu pārstrāva”, „Pļāvējs iestrēdzis”, „Vājš RTK signāls” un tā tālāk.
 - **Savienojuma notikumi** — savienojuma zudumi, atkārtotas pieslēgšanās un konta konflikti („cita lietotne izmanto šo kontu”).
 - **RTK bāzes maiņas** — ar katra sērijas numura pēdējām 4 rakstzīmēm un to, kas bāzi pārslēdza.
+- *(v2.8.1)* **📤 Nosūtīts pļāvējam** — katra komanda, ko sūta Toolkit, ar norādi, kas to nosūtīja, lai
+  «ne pēc Toolkit komandas» varētu pārbaudīt pret šo sarakstu. Katra izmaiņa tajā, ko pļāvējs dara, tagad tiek
+  ierakstīta tajā brīdī, kad tā notiek (ne tikai tās, ko pamanīja regulāra pārbaude), pļāvēja vadīšana no cilnes
+  «Tālvadība» tiek piedēvēta Toolkit, pļaušana, ko sācis paša pļāvēja grafiks, katru reizi tiek nosaukta, un
+  sākumam, ko pļāvējs paziņo mirkli vēlāk, seko papildu rinda.
+- *(v2.8.1)* **Paša Lymow ziņojumi** (📲 „Pļaušana ir sākusies…”), rindas **Brīdinājumu un kļūdu iestatījumi saglabāti** un **Atcelt
+  pļaušanu, ko nav sācis Toolkit: ieslēgts/izslēgts**, kā arī rindas **😴 Atvienots / ⏰ Savienojums atjaunots** ar iemeslu.
 
 Katrā rindā ir ne tikai laiks, bet arī **datums**.
 

@@ -24,7 +24,7 @@ Vink aan wat er meegaat:
 | | |
 |---|---|
 | **Zone- & maai-instellingen** | nauwkeurigheidslimieten per zone, modi van de verbindingsbewaking en maai-instellingen (hoogte, maaisnelheid, messen, patroon, baanafstand, rand), plus je globale maai-instellingen |
-| **Veiligheid, bewaking, kleurbanden & versheid** | het hele Veiligheidspaneel, plus de banddrempels van de heatmaps en de dagdrempels voor versheid |
+| **Veiligheid, bewaking, kleurbanden & versheid** | het hele paneel Waarschuwingen & fouten (inclusief maaibeurten annuleren die de Toolkit niet heeft gestart), plus de banddrempels van de heatmaps en de dagdrempels voor versheid — grijs weergegeven zolang **Dezelfde instellingen voor alle maaiers** aanstaat, omdat elke maaier dan al dezelfde heeft |
 | **Instellingen voor doorgangen** | obstakelmodus, maaidekhoogte in doorgangen, wiel optillen |
 | **Luchtfoto-uitlijning** | de verschuiving van het satellietbeeld die je op zijn plaats hebt gesleept |
 
@@ -59,6 +59,21 @@ tilt hij het maaidek op, hervat, en gaat na een geslaagde rit terug naar jouw ho
 dezelfde die de officiële Lymow-app heeft — hier getoond en ingesteld zodat beide apps altijd hetzelfde zeggen. In de praktijk gaat
 hij vóór automatisch hervatten: de maaier rijdt binnen enkele seconden na een fout naar huis, lang voordat de wachttijd van
 automatisch hervatten om is. Zet hem uit als je liever hebt dat de Toolkit een gestopte maaier ter plekke weer op gang brengt.
+
+**🚫 Maaibeurten annuleren die de Toolkit niet heeft gestart** *(v2.8.1, standaard uit)* beëindigt binnen enkele seconden een nieuwe maaibeurt
+die met de hand is gestart vanuit de officiële app, met de knop van de maaier of door een andere Toolkit, en **Na het annuleren**
+stuurt de maaier naar het laadstation of laat hem staan waar hij stopte. Een maaibeurt die deze Toolkit heeft gestart, hervatten na het opladen
+en een maaibeurt die is gestart door een schema uit de officiële app worden nooit geannuleerd.
+
+**⚙️ Dezelfde instellingen voor alle maaiers** *(v2.8.1)* staat bovenaan dit paneel als je account meer dan één
+maaier heeft. **Aan:** één set Waarschuwingen & fouten voor elke maaier — storingsafhandeling, automatisch hervatten, maaidek omhoog om los te komen,
+maaibeurten annuleren die de Toolkit niet heeft gestart, het eigen „terug naar het laadstation bij fout” van de maaier, de RTK- en
+verbindingsbewaking en de heatmaps (tabblad Kaart ⚙️), het RTK-meetlogboek en het laadlogboek, Gebeurtenissen vastleggen en de dagen voor
+Versheid — ook voor een maaier die later wordt toegevoegd. Aanzetten vraagt eerst om bevestiging, en elke maaier krijgt de instellingen van de
+maaier op het scherm. **Uit:** elke maaier heeft zijn eigen; de maaiers staan in een lijst — tik op de maaiers die je wijzigt, en **Opslaan**
+past wat er getoond wordt toe op elk van hen (het paneel meldt het als de gekozen maaiers verschillend zijn ingesteld). Bij elke keer opslaan
+staat erbij voor welke maaiers het was, en het gebeurtenislogboek van elke maaier legt het vast. Dit zijn de instellingen van deze Toolkit: een
+andere installatie (de Home Assistant-add-on, een andere computer) houdt zijn eigen.
 
 👉 Alle details, elke optie, en wat hij bewust niet doet:
 **[Veiligheidsbewakingen en automatisch herstel](Safety-Guards-and-Auto-Recovery-nl)**
@@ -240,6 +255,17 @@ https-link voor onderweg, zet hem op het beginscherm (één tik op Android; twee
 en druk op **Aanzetten voor deze telefoon**. Dezelfde berichten en dezelfde lijst **Welke meldingen** als het
 Home Assistant-kanaal; één kanaal tegelijk. Volledige pagina: **[Pushmeldingen](Push-Notifications-nl)**.
 
+**Eigen meldingen van Lymow** *(v2.8.1)*: de berichten die de officiële app krijgt (maaien gestart, regen, laadfouten)
+komen via hetzelfde kanaal binnen, één per gebeurtenis. Het **Meldingsniveau** dat daar staat, is de eigen instelling per maaier van de
+officiële app; de Toolkit houdt het op **Alle** en het is vergrendeld, omdat de Toolkit ook op die berichten wakker wordt
+en ernaar handelt. Wat er op je telefoon binnenkomt, kies je nog steeds bij **Welke meldingen**.
+
+**Altijd verbonden blijven** *(v2.8.1, onder Afstandsbediening & verbinding)*: standaard uit. Staat de maaier een minuut
+stil en is er niets vast te leggen, dan verbreekt de Toolkit de verbinding met de Lymow-cloud, zoals de officiële app doet als die
+gesloten is, en maakt hij weer verbinding zodra Lymow meldt dat de maaier is gestart, hervat of door een fout is gestopt, als je de pagina
+opent, een opdracht stuurt, vóór een Toolkit-schema en voor de camera. Aan = de klok rond verbonden blijven, zoals vroeger.
+Zie **[Geavanceerde gegevens](Advanced-Data-Tab-nl)** → Cloudverkeer.
+
 
 ## 🌱 Versheidsdrempels 🧰
 
@@ -274,15 +300,22 @@ voor je installeren.
 | **Installeren om** | Tijdstip voor automatische installaties — kies er een waarop de maaier normaal op het laadstation staat |
 | **Versie om naar terug te draaien** | Terug naar een eerdere versie (alleen v1.44.0 en nieuwer) |
 
-Hij installeert **nooit terwijl de maaier bezig is** — als hij aan het maaien is, gepauzeerd is, aan het aankoppelen is of
-terugkeert, wacht de update tot hij op het laadstation staat of inactief is, in plaats van de dag over te slaan.
+Hij installeert **nooit terwijl er een maaier bezig is** — als **ook maar één** maaier op het account aan het maaien is, gepauzeerd is,
+naar het laadstation gaat of terugkeert, wacht de update tot ze allemaal in het laadstation staan of inactief zijn, in plaats van de dag over
+te slaan (sinds v2.8.1 elke maaier, niet alleen die op het scherm).
+
+**v2.8.1 zet automatische updates eenmalig aan voor elke installatie** (op het tijdstip dat hier is ingesteld, als elke maaier
+inactief is), met een melding; zet je ze hier uit, dan blijven ze uit. Op Linux en macOS installeert een update de pakketten van de nieuwe
+versie voordat er een bestand wordt vervangen.
 
 **Installeren om** gebruikt je sectie **Tijdzone** hierboven, niet de
 klok van de machine waarop hij draait — een NAS of server staat heel vaak op UTC. Opgelost in v1.45.0.
 
-Op **Docker** en **Home Assistant** kan de Toolkit zichzelf niet vervangen, dus daar zijn de instellingen voor automatisch
-installeren verborgen in plaats van getoond zonder dat ze iets doen: Docker werk je bij met
-`docker compose pull`, en de add-on werk je bij vanaf zijn eigen pagina in Home Assistant.
+Op **Docker** en **Home Assistant** kan de Toolkit zichzelf niet vervangen, dus zijn zijn eigen instellingen voor automatisch
+installeren daar verborgen: Docker werk je bij met `docker compose pull` (het tabblad Updates heeft stap-voor-stap-instructies
+**Automatische updates aanzetten** met Watchtower, v2.8.1), en op Home Assistant zet de Toolkit de eigen schakelaars
+**Automatisch bijwerken** en **Watchdog** van Home Assistant voor de add-on aan (v2.8.1) en toont hij beide
+schakelaars hier.
 
 Alleen echte releases worden aangeboden; testbuilds worden nooit aangekondigd. Bij het controleren wordt aan de openbare
 releasepagina van GitHub gevraagd wat de nieuwste versie is — er wordt niets over jou of je maaier verstuurd, en je kunt

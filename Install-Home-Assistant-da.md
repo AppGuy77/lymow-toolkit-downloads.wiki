@@ -82,7 +82,10 @@ Klik på **Start**, derefter **Åbn web-UI**, og log ind med din Lymow-konto.
 
 Home Assistant viser en **Opdater**-knap på add-on'ets side, når der er en ny version, og Toolkittet viser en ⚠️ i sin egen top.
 
-Vil du opdatere uden at trykke på noget, så slå **Automatisk opdatering** til på add-on'ets side. **Watchdog** ved siden af genstarter add-on'et, hvis det nogensinde stopper — værd at have slået til for en plæneklipper, der overvåges.
+Vil du opdatere uden at trykke på noget, så slå **Automatisk opdatering** til på add-on'ets side. **Watchdog**
+ved siden af genstarter add-on'et, hvis det nogensinde stopper — værd at have slået til for en plæneklipper, der overvåges.
+**v2.8.1 slår begge til én gang** for dig (Home Assistant bekræfter ændringen), og Toolkittets
+fane Opdateringer viser begge kontakter, så du kan slå dem fra igen.
 
 Opdateringer af add-ons hører under Supervisor, som allerede ved, hvordan de gøres sikkert, så Toolkittet forsøger ikke at opdatere sig selv her.
 

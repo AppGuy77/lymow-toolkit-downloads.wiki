@@ -27,9 +27,12 @@ Klick drauf, um zu sehen, was sich geändert hat, dann auf **Jetzt aktualisieren
 Du siehst, wie es anhält, installiert und zurückkommt — die Seite lädt sich selbst neu, wenn es fertig ist. Das
 dauert etwa eine Minute.
 
-**Es aktualisiert nie, während der Mäher arbeitet.** Wenn der Mäher mäht, pausiert, andockt oder zurückkehrt,
-wartet das Update, bis er angedockt oder im Ruhezustand ist. Ein automatisches Update, das während eines
-Mähvorgangs gelaufen wäre, wird verschoben, nicht übersprungen.
+**Es aktualisiert nie, während ein Mäher arbeitet.** Wenn **irgendein** Mäher im Konto mäht, pausiert,
+andockt oder zurückkehrt, wartet das Update, bis alle angedockt oder im Ruhezustand sind — seit v2.8.1 gilt das für
+jeden Mäher, nicht nur für den gerade angezeigten. Ein automatisches Update, das während eines Mähvorgangs gelaufen
+wäre, wird verschoben, nicht übersprungen. Unter Linux und macOS installiert das Update die Pakete der neuen Version,
+bevor es irgendeine Datei austauscht (v2.8.1); schlägt das fehl, bricht es mit Angabe des Grundes ab, und die alte
+Version läuft weiter.
 
 ## Der Tab „Updates“
 
@@ -39,7 +42,7 @@ Ab **v2.7.1** ist Updates ein **eigener Tab**, neben Übersicht, Fernsteuerung u
 |---|---|
 | **Nach Updates suchen** | Jetzt sofort nachsehen, statt auf die nächste geplante Prüfung zu warten |
 | **Wie oft** | Stunden, Tage, wöchentlich, monatlich — oder nie |
-| **Updates automatisch installieren** | Standardmäßig aus. Installiert zu einer Uhrzeit deiner Wahl |
+| **Updates automatisch installieren** | Installiert zu einer Uhrzeit deiner Wahl. **v2.8.1 schaltet es einmalig für jede Installation ein**, mit einem Hinweis — schaltest du es hier aus, bleibt es aus |
 | **Installieren um** | Die Tageszeit für automatische Installationen — wähle eine, zu der der Mäher normalerweise angedockt ist |
 | **Rollback-Version** | Zu einer früheren Version zurückkehren |
 
@@ -104,7 +107,10 @@ Es ist idempotent — es übernimmt deine Anmeldung und Sicherungen, aktualisier
 ## Docker
 
 Das Toolkit zeigt den Hinweis an, aber ein Container kann sich nicht selbst ersetzen — dafür bräuchte er Zugriff
-auf den Docker-Socket, und der ist root auf dem Host. Aktualisiere ihn auf dem normalen Weg:
+auf den Docker-Socket, und der ist root auf dem Host. **Für automatische Updates** bietet der Tab „Updates“
+**Automatische Updates einschalten** mit nummerierten Schritten und Schaltflächen zum Kopieren *(v2.8.1)*: einen
+Compose-Block für den gepflegten Watchtower-Fork (`nickfedor/watchtower`), der nur den Container `lymow-toolkit`
+um 3:00 Uhr in deiner Zeitzone aktualisiert. Ansonsten aktualisiere ihn auf dem normalen Weg:
 
 ```bash
 docker compose pull
@@ -145,7 +151,8 @@ drauf — das ist der ganze Vorgang.
 
 **Für automatische Updates** schalte auf derselben Add-on-Seite **Automatisch aktualisieren** ein. **Watchdog**
 daneben startet das Add-on neu, falls es je stehen bleibt — für einen überwachten Mäher lohnt es sich, das
-einzuschalten.
+einzuschalten. **v2.8.1 schaltet beide für das Add-on einmalig ein** (Home Assistant bestätigt es), und der Tab
+„Updates“ des Toolkits zeigt beide Schalter.
 
 Add-on-Updates sind Sache des Supervisors, der bereits weiß, wie er sie sicher durchführt, deshalb versucht das
 Toolkit nicht, es selbst zu tun.

@@ -98,6 +98,11 @@ kalendārā, **brīdina jūs, kad kāds pārklājas ar rīkkopuma pļaušanu**, 
 grafiku jūsu vietā. Tas novērš klasisko problēmu, kad divi plānotāji cīnās par vienu un to pašu
 pļāvēju.
 
+*(v2.8.1)* Atverot kalendāru, tie tiek atkal nolasīti no pļāvēja, un rindiņa zem kalendāra norāda, kad tie
+pēdējo reizi nolasīti (**📱 Oficiālās lietotnes grafiki: nolasīti no pļāvēja pirms 2 min**). **Atcelt pļaušanu, ko nav
+sācis Toolkit** (Brīdinājumi un kļūdas) nekad neatceļ pļaušanu, ko sācis kāds no šiem grafikiem — skatiet
+**[Drošības aizsargi](Safety-Guards-and-Auto-Recovery-lv)**.
+
 ## 🔁 Pļaut vēlreiz
 
 Jebkurā kalendāra pļaušanā **Pļaut vēlreiz** vai nu palaiž tās pašas zonas no jauna **tūlīt pat**, vai

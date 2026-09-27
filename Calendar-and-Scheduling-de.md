@@ -101,6 +101,11 @@ Das Toolkit **liest die Zeitpläne, die du in der offiziellen Lymow-App angelegt
 offiziellen App für dich **löschen**. Das vermeidet das klassische Problem, dass sich zwei Zeitplaner um denselben
 Mäher streiten.
 
+*(v2.8.1)* Beim Öffnen des Kalenders werden sie erneut vom Mäher gelesen, und eine Zeile unter dem Kalender zeigt, wann sie
+zuletzt gelesen wurden (**📱 Zeitpläne der offiziellen App: vor 2 min vom Mäher gelesen**). **Nicht vom Toolkit
+gestartete Mähvorgänge abbrechen** (Warnungen & Fehler) bricht nie einen Mähvorgang ab, den einer dieser Zeitpläne gestartet hat — siehe
+**[Schutzfunktionen](Safety-Guards-and-Auto-Recovery-de)**.
+
 ## 🔁 Erneut mähen
 
 Bei jedem Mähvorgang im Kalender lässt **Erneut mähen** entweder dieselben Zonen **sofort** noch einmal mähen oder

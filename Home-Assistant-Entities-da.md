@@ -65,6 +65,8 @@ Home Assistant taler med enheder som denne over MQTT, så den skal bruge en brok
   kontakten, som åbner add-on'ets side i et nyt vindue; kontakten forbliver grå, indtil Mosquitto kører, og bliver så
   aktiv af sig selv uden genindlæsning. Når den er slået til, henter add-on'et broker-loginet fra Home Assistants Supervisor og
   tilføjer selv MQTT-integrationen, området Græsplæne og dashboardet. Ingen adresse, ingen adgangskode, intet adgangstoken.
+  Stopper Mosquitto senere, siger opsætningen, at du skal starte (eller installere) det under Indstillinger → Add-ons →
+  Mosquitto broker — Home Assistant tillader ikke et add-on at starte andre add-ons *(v2.8.1)*.
 - **På Windows, Docker, Linux eller macOS:** åbn **Home Assistant-adresse & adgangstoken** over kontakten, og indtast
   dem først (tokenet kommer fra din Home Assistant-profil → Sikkerhed → Langtidsholdbare adgangstokens). Kontakten
   sætter så det hele op og installerer og starter Mosquitto gennem det token, når din Home Assistant har add-ons.
@@ -137,7 +139,9 @@ Notifikationer afhænger ikke af hændelsesloggen: de sendes, selv når „Log h
 Slå **Slå Home Assistant & automatiseringer til** fra. Udgivelsen stopper, og en liste lader dig vælge, hvad der skal fjernes:
 plæneklipper-enhederne og deres entiteter samt dashboards og området Græsplæne (begge med flueben som standard). MQTT-integrationen,
 dens login og Mosquitto-brokeren tilbydes kun, når intet andet i Home Assistant bruger MQTT, og er uden flueben
-som standard — en andens Zigbee-bro eller sensorer følger aldrig med Toolkittet. Dine indstillinger og dit token bevares, så
+som standard — en andens Zigbee-bro eller sensorer følger aldrig med Toolkittet. På add-on'et fjerner du selve Mosquitto
+under Indstillinger → Add-ons: Home Assistant tillader ikke et add-on at fjerne andre add-ons, og det siger listen
+*(v2.8.1)*. Dine indstillinger og dit token bevares, så
 det er ét klik at slå til igen. Fra forbliver fra, også på add-on'et.
 
 ## Problemer?

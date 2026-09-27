@@ -20,7 +20,7 @@ Märgi, mis kaasa läheb:
 | | |
 |---|---|
 | **Tsooni ja lõike seaded** | tsoonipõhised täpsuspiirid, ühenduse kaitse režiimid ja lõikeseaded (kõrgus, niitmiskiirus, tera, muster, radade vahe, perimeeter), pluss sinu üldised lõikeseaded |
-| **Ohutus, kaitsed, soojuskaardi vahemikud ja värskus** | kogu Ohutuse paneel, pluss soojuskaardi vahemike piirid ja värskuse päevapiirid |
+| **Ohutus, kaitsed, soojuskaardi vahemikud ja värskus** | kogu paneel „Hoiatused ja vead“ (kaasa arvatud niitmiste tühistamine, mida Toolkit ei alustanud), pluss soojuskaardi vahemike piirid ja värskuse päevapiirid — hall, kui **Samad seaded kõigile niidukitele** on sees, sest kõigil niidukitel on juba samad seaded |
 | **Koridori läbimise seaded** | takistuste režiim, koridori lõikepea kõrgus, ratta tõstmine |
 | **Satelliidipildi joondus** | pildinihe, mille sa paika lohistasid |
 
@@ -41,6 +41,21 @@ See toimib ainult siis, kui Toolkit töötab, ja just seepärast on pidevalt tö
 Siin asub ka **🛟 Tõsta lõikepea vabanemiseks** — tera kinnikiilumise, kinni jäänud niiduki või ratta libisemise korral tõstab see lõikepea, jätkab ja naaseb pärast puhast läbimist sinu kõrgusele, katsete arv on piiratud.
 
 **🏠 Vea korral naaseb niiduk laadimisjaama** on samuti siin. See on seade **niidukis endas** — sama, mis ametlikus Lymow rakenduses — kuvatud ja seatud siin, et mõlemad rakendused oleksid alati kooskõlas. Praktikas tühistab see automaatse jätkamise: niiduk suundub koju mõne sekundi jooksul pärast viga, ammu enne automaatse jätkamise ooteaja lõppu. Lülita see välja, kui eelistad, et Toolkit paneks peatunud niiduki kohapeal uuesti käima.
+
+**🚫 Tühista niitmised, mida Toolkit ei alustanud** *(v2.8.1, vaikimisi väljas)* lõpetab mõne sekundi jooksul uue niitmise,
+mille keegi alustas käsitsi ametlikust rakendusest või niiduki nupust või mille alustas mõni teine Toolkit, ja **Pärast tühistamist**
+saadab niiduki laadimisjaama või jätab selle sinna, kus see peatus. Niitmist, mille alustas see Toolkit, jätkamist pärast laadimist
+ja niitmist, mille alustas ametlikus rakenduses loodud ajakava, ei tühistata kunagi.
+
+**⚙️ Samad seaded kõigile niidukitele** *(v2.8.1)* asub selle paneeli ülaosas, kui sinu kontol on rohkem kui üks
+niiduk. **Sees:** üks ühine jaotise „Hoiatused ja vead“ seadistus kõigile niidukitele — rikete käsitlemine, automaatne jätkamine,
+lõikepea tõstmine vabanemiseks, niitmiste tühistamine, mida Toolkit ei alustanud, niiduki enda „vea korral naase laadimisjaama“,
+RTK ja ühenduse kaitsed ning soojuskaardid (Kaardi vaheleht ⚙️), RTK logi ja laadimislogi, „Salvesta sündmused“ ja värskuse
+päevapiirid — kaasa arvatud hiljem lisatud niiduk. Sisselülitamisel küsitakse enne kinnitust ja iga niiduk võtab üle ekraanil
+oleva niiduki seaded. **Väljas:** igal niidukil on oma seaded; niidukid on näidatud loendina — puuduta neid, mida muudad, ja
+**Salvesta** rakendab näidatud seaded igaühele neist (paneel ütleb, kui valitud niidukid on seatud erinevalt). Iga salvestus
+nimetab niidukid, mille jaoks see tehti, ja iga niiduki sündmuste logi talletab selle. Need on selle Toolkiti seaded: teine
+paigaldus (Home Assistanti lisandmoodul, teine arvuti) hoiab oma seadeid.
 
 👉 Täielik ülevaade, kõik valikud ja see, mida ta teadlikult ei tee:
 **[Kaitsed ja automaatne taastumine](Safety-Guards-and-Auto-Recovery-et)**
@@ -201,6 +216,17 @@ avakuvale (Androidis üks puudutus; iPhone'is kaks puudutust, näidatakse lehel)
 telefoni jaoks**. Samad sõnumid ja sama loend **Millised teavitused** nagu Home Assistanti kanalil; korraga üks
 kanal. Täisleht: **[Tõuketeavitused](Push-Notifications-et)**.
 
+**Lymow' enda teavitused** *(v2.8.1)*: sõnumid, mida ametlik rakendus saab (niitmine algas, vihm, laadimise
+rikked), tulevad sama kanali kaudu, üks iga sündmuse kohta. Seal näidatud **Teavitustase** on ametliku rakenduse enda
+niidukipõhine seade; Toolkit hoiab seda väärtusel **Kõik** ja see on lukus, sest Toolkit ka ärkab nende sõnumite peale
+ja tegutseb nende järgi. Mis sinu telefonini jõuab, valid endiselt jaotises **Millised teavitused**.
+
+**Jää kogu aeg ühendatuks** *(v2.8.1, jaotises „Kaugjuhtimine ja ühendus“)*: vaikimisi väljas. Kui niiduk on minuti
+seisnud ja midagi pole vaja salvestada, katkestab Toolkit ühenduse Lymow pilvega, nagu teeb suletud ametlik rakendus,
+ja ühendub uuesti hetkel, kui Lymow teatab, et niiduk alustas, jätkas või peatus vea tõttu, kui avad lehe,
+saadad käsu, enne Toolkiti ajakava ja kaamera jaoks. Sees = ühendus püsib ööpäev läbi, nagu varem.
+Vaata **[Täpsemad andmed](Advanced-Data-Tab-et)** → Pilveliiklus.
+
 
 ## 🌱 Värskuse piirid 🧰
 
@@ -228,11 +254,21 @@ Uus **v1.44.0**-s. Ütleb sulle, kui uus versioon on väljas, ning Windowsis, ma
 | **Paigalda kell** | Kellaaeg automaatseks paigalduseks — vali aeg, mil niiduk on tavaliselt laadimisjaamas |
 | **Tagasipööramise versioon** | Mine tagasi varasemale versioonile (ainult v1.44.0 ja uuemad) |
 
-See **ei paigalda kunagi niiduki töötamise ajal** — kui niiduk niidab, on pausil, sõidab laadimisjaama või naaseb, ootab uuendus, kuni ta on laadimisjaamas või ootel, selle asemel et päev vahele jätta.
+See **ei paigalda kunagi, kui mõni niiduk töötab** — kui **ükskõik milline** niiduk kontol niidab, on pausil,
+sõidab laadimisjaama või naaseb, ootab uuendus, kuni kõik on laadimisjaamas või ootel, selle asemel et päev vahele jätta
+(alates versioonist v2.8.1 iga niiduki puhul, mitte ainult ekraanil oleva puhul).
+
+**v2.8.1 lülitab automaatsed uuendused igas paigalduses ühe korra sisse** (siin määratud ajal, kui kõik niidukid on
+ootel) ja annab sellest teada; lülita see siin välja ja see jääb väljas. Linuxis ja macOS-is paigaldab uuendus uue
+versiooni paketid enne, kui ühtki faili välja vahetab.
 
 **Paigalda kell** kasutab ülal olevat **Ajavööndi** jaotist, mitte seda käitava masina kella — NAS või server on väga sageli seatud UTC-le. Parandatud v1.45.0-s.
 
-**Dockeris** ja **Home Assistantis** ei saa Toolkit ennast asendada, seega on automaatse paigalduse juhtelemendid seal peidetud, selle asemel et neid tegevusetult näidata: Docker uueneb käsuga `docker compose pull` ja lisandmoodul uueneb Home Assistantis oma lehelt.
+**Dockeris** ja **Home Assistantis** ei saa Toolkit ennast asendada, seega on tema enda automaatse paigalduse
+juhtelemendid seal peidetud: Docker uueneb käsuga `docker compose pull` (vahelehel „Uuendused“ on samm-sammult
+juhised **Lülita automaatsed uuendused sisse** koos Watchtoweriga, v2.8.1) ja Home Assistantis lülitab Toolkit
+(v2.8.1) lisandmoodulil sisse Home Assistanti enda lülitid **Automaatne uuendamine** ja **Valvur** (Watchdog) ning
+näitab mõlemat lülitit siin.
 
 Pakutakse ainult päris väljalaskeid; testversioone ei reklaamita kunagi. Kontrollimine küsib GitHubi avalikult väljalaskelehelt, mis on uusim versioon — sinu või su niiduki kohta ei saadeta midagi ja saad selle täielikult välja lülitada.
 

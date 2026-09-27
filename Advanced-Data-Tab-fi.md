@@ -69,6 +69,28 @@ Yksi rivi latauksen tilan **muutosta** kohti, ei koskaan yhtä riviä lukemaa ko
 leikkuri ei täytä tiedostoa. Tallennus on oletuksena päällä: se lukee tietoja, joita leikkuri jo lähettää,
 joten se ei lisää pilvikäyttöä. Käytössä on kytkin uusien rivien pysäyttämiseen ja 🗑, jolla historian voi tyhjentää.
 
+## ☁️ Pilviliikenne 🧰 *(v2.8.1)*
+
+Kuinka paljon Toolkit viestii tämän leikkurin kanssa Lymow-pilven kautta:
+
+- **Viimeisen tunnin aikana lähetetyt viestit.**
+- **Tila** — mitä se tekee juuri nyt, yhdellä rivillä:
+  - **Lepotilassa** — ei yhteyttä, mitään ei lähetetä, kuten virallinen sovellus suljettuna; Lymow'n seuraava viesti herättää sen.
+  - **Pysähdyksissä** — ei tallennettavaa, mitään ei lähetetä; lepotilaan minuutin kuluessa.
+  - **Lataa** — akku luetaan 5 minuutin välein *Täyteen ladattu* -ilmoitustasi varten.
+  - **Leikkaa** — yksi viesti 30 sekunnin välein (leikkuri ilmoittaa sijaintinsa ja tilansa itse); kun lämpökartta
+    on päällä, jokainen leikkurin vastaanottimen tekemä RTK-lukema; kun vain vahti on päällä, yksi 15 sekunnin välein.
+  - **Tämä sivu on auki** — tila 3 sekunnin välein ja leikatun alueen väritys 3 sekunnin välein leikkuun aikana.
+  - **Ei vastaa** — leikkuri ei vastaa (sammutettu, ei signaalia): yksi viesti minuutissa, lepotilaan
+    5 minuutin kuluttua, ellei joku katso.
+- **Leikkurin viimeisin vastaus** ja **Yhteys** — yhteydessä tai lepotilassa, ja miksi yhteys pidetään yllä (”Toolkitin
+  aikataulu on alkamassa”, ”vahti odottaa leikkuun jatkamista”, …).
+
+Kun leikkuri on pysähdyksissä ilman mitään tallennettavaa, Toolkit katkaisee yhteyden minuuttia myöhemmin ja yhdistää
+uudelleen heti, kun Lymow kertoo leikkurin aloittaneen, jatkaneen tai pysähtyneen virheeseen, kun avaat sivun tai lähetät
+komennon, ennen Toolkitin aikataulua sekä kameraa varten. **Pysy yhteydessä koko ajan** (Asetukset → Kauko-ohjaus ja
+yhteydet) pitää yhteyden yllä, kuten ennenkin. Lepotila ei ole Home Assistantille ”offline”: se säilyttää viimeisimmät arvot.
+
 ## Tapahtumaloki 🧰
 
 Päivätty historia kaikesta olennaisesta:
@@ -88,6 +110,13 @@ Päivätty historia kaikesta olennaisesta:
 - **Yhteystapahtumat** — yhteyden katkeamiset, uudelleenyhdistämiset ja tilin päällekkäiskäyttö (”toinen
   sovellus käyttää tätä tiliä”).
 - **RTK-tukiaseman vaihdot**, mukana kunkin sarjanumeron 4 viimeistä merkkiä ja tieto siitä, kuka tukiaseman vaihtoi.
+- *(v2.8.1)* **📤 Lähetetty leikkurille** — jokainen Toolkitin lähettämä komento ja se, mikä sen lähetti, joten ”EI Toolkitin
+  antama komento” voidaan tarkistaa luettelosta. Jokainen muutos siinä, mitä leikkuri tekee, kirjataan nyt heti sen
+  tapahtuessa (ei vain ne, jotka säännöllinen tarkistus sattui huomaamaan), leikkurin ajaminen Kauko-ohjaus-välilehdeltä
+  merkitään Toolkitin tekemäksi, leikkurin oman ajastuksen aloittama leikkuu nimetään sellaiseksi joka kerta, ja aloitus,
+  josta leikkuri ilmoittaa hetken myöhemmin, saa jatkorivin.
+- *(v2.8.1)* Rivit **Lymow'n omat viestit** (📲 ”Leikkuu on alkanut…”), **Varoitukset ja virheet tallennettu** ja **Peruuta
+  leikkuut, joita Toolkit ei aloittanut: päällä/pois** sekä rivit **😴 Yhteys pilveen katkaistu / ⏰ Yhdistetty uudelleen pilveen** syineen.
 
 Jokaisella rivillä on kellonajan lisäksi myös **päivämäärä**.
 

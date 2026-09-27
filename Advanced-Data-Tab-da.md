@@ -71,6 +71,28 @@ sige, hvilken af de to de var, og at gætte ville lægge klipning tilbage i lade
 fylder filen op. Optagelse er slået til som standard: den læser data, plæneklipperen allerede sender, så den lægger ikke
 noget til dit skyforbrug. Der er en kontakt til at stoppe nye rækker og en 🗑 til at rydde historikken.
 
+## ☁️ Cloudtrafik 🧰 *(v2.8.1)*
+
+Hvor meget Toolkittet kommunikerer med denne plæneklipper via Lymow-skyen:
+
+- **Beskeder sendt inden for den sidste time.**
+- **Tilstand** — hvad det gør lige nu, på én linje:
+  - **I dvale** — afbrudt, intet sendes, ligesom den officielle app, når den er lukket; Lymows næste besked vækker den.
+  - **Stoppet** — intet at indsamle, intet sendes; i dvale inden for et minut.
+  - **Oplader** — batteriet aflæses hvert 5. minut til din notifikation *Fuldt opladet*.
+  - **Klipper** — én besked hvert 30. sekund (plæneklipperen melder selv sin position og status); med et
+    varmekort slået til hver RTK-måling, plæneklipperens modtager foretager; med kun en vagt slået til én hvert 15. sekund.
+  - **Denne side er åben** — status hvert 3. sekund og farvelægning af det klippede område hvert 3. sekund, mens den klipper.
+  - **Svarer ikke** — plæneklipperen svarer ikke (slukket, intet signal): én besked i minuttet, i dvale efter
+    5 minutter, medmindre nogen kigger.
+- **Seneste svar fra plæneklipperen** og **Forbindelse** — tilsluttet eller i dvale, og hvorfor forbindelsen holdes åben („en
+  Toolkit-tidsplan skal køre nu“, „en vagt venter på at genoptage klipningen“, …).
+
+Når plæneklipperen står stille uden noget at indsamle, afbryder Toolkittet forbindelsen et minut senere og opretter forbindelse igen,
+i samme øjeblik Lymow melder, at plæneklipperen er startet, har genoptaget eller er stoppet på grund af en fejl, når du åbner siden eller sender en kommando,
+før en Toolkit-tidsplan og til kameraet. **Forbliv tilsluttet hele tiden** (Indstillinger → Fjernstyring & forbindelse)
+holder forbindelsen åben, som før. I dvale er ikke „offline“ for Home Assistant, som beholder de seneste værdier.
+
 ## Hændelseslog 🧰
 
 En dateret historik over alt, der havde betydning:
@@ -90,6 +112,13 @@ En dateret historik over alt, der havde betydning:
 - **Forbindelseshændelser** — tabte forbindelser, genforbindelser og kontokonflikt („en anden app
   bruger denne konto“).
 - **Skift af RTK-basestation**, med de sidste 4 tegn af hvert serienummer og hvem der skiftede den.
+- *(v2.8.1)* **📤 Sendt til plæneklipperen** — hver kommando, Toolkittet sender, med det, der sendte den, så „ikke
+  udløst af Toolkittet“ kan tjekkes mod listen. Hver ændring i, hvad plæneklipperen laver, registreres nu, i det øjeblik den sker
+  (ikke kun dem, et regelmæssigt tjek fangede), kørsel med plæneklipperen fra fanen Fjernstyring
+  tilskrives Toolkittet, en klipning, som plæneklipperens egen tidsplan startede, nævnes som sådan hver gang, og en start, plæneklipperen
+  melder et øjeblik senere, får en opfølgende linje.
+- *(v2.8.1)* Linjer med **Lymows egne beskeder** (📲 „Klipningen er startet…“), **Advarsler og fejl gemt** og **Annuller
+  klipninger, Toolkittet ikke startede: til/fra**, og linjer med **😴 Forbindelse afbrudt / ⏰ Tilsluttet igen** med årsagen.
 
 Hver linje har sin **dato** såvel som sit klokkeslæt.
 

@@ -7,7 +7,9 @@ figyelmeztető kódjait** is, és automatikusan közbelép — szünetelteti a n
 körülmények, illetve törli a hibákat és folytatja, ha ezek a mindennapos téves riasztások.
 
 Mindent a **[Beállítások](Settings-Tab-hu)** oldalon állíthat be. Minden lehetőséghez tartozik egy **?** buboréksúgó, amely
-közérthetően elmagyarázza, és minden rész egymástól függetlenül be- vagy kikapcsolható.
+közérthetően elmagyarázza, és minden rész egymástól függetlenül be- vagy kikapcsolható. Több fűnyíró esetén
+a Figyelmeztetések és hibák tetején lévő **Azonos beállítások minden fűnyíróhoz** *(v2.8.1)* minden fűnyírónak egyetlen közös
+beállításkészletet ad; kikapcsolva egy listából választhatja ki, mely fűnyírókat módosítja, és minden mentés megnevezi őket.
 
 > ### ⚠️ Olvassa el, mielőtt bármelyikre támaszkodna
 > - **Csak akkor működik, amíg a Toolkit fut.** Ezért fontos a mindig aktív háttér-
@@ -166,6 +168,10 @@ türelmi sugár nélkül a fűnyíró soha nem tudna elindulni). Lásd:
 
 Minden szünet és folytatás **naplózásra kerül az akkori helyszínnel és pontossággal** együtt.
 
+**Mindig Ön dönt** *(v2.8.1)*: ha a **Feladat megszakítása**, a **Szünet** vagy a **Dokkolás** gombot nyomja meg, miközben az RTK- vagy a
+kapcsolatvédelem saját szünetet tart, a védelem elengedi a fűnyírót — később sem folytatja a nyírást, amikor a jel visszatér. Az
+eseménynapló ezt rögzíti („A védelem automatikus folytatása elvetve”).
+
 ## 📡 RTK kapcsolatvédelem
 
 Egy **külön, független** védelem, amely abban a pillanatban szünetelteti a nyírást, amint **az RTK-bázis és a
@@ -244,6 +250,28 @@ után.
 
 A kapcsolója és az újrapróbálkozás-száma a többi RTK-vezérlővel együtt található, a Térkép **Pontossági
 hőtérkép** részében — nem a Figyelmeztetések és hibák listában.
+
+## 🚫 Nem a Toolkit által indított nyírások megszakítása *(v2.8.1)*
+
+Alapból ki van kapcsolva, a Figyelmeztetések és hibák alatt található. Bekapcsolva a hivatalos alkalmazásból kézzel, a fűnyíró
+saját gombjával vagy a fiók egy másik Toolkitjéből indított **új** nyírás másodperceken belül megszakad, és a **Megszakítás után**
+dönti el, mit tegyen a fűnyíró: **Vissza a töltőállomásra** (a feladat megszűnik, így a Töltés és folytatás sem tudja újra
+kiküldeni) vagy **Maradjon ott, ahol megállt**. A Toolkit a Lymow saját „nyírás elindult” üzenetéből értesül az indításról, akkor is,
+ha a felhőforgalom kímélése érdekében éppen nincs csatlakozva.
+
+A nyírás **soha** nem szakad meg, ha:
+- ez a Toolkit indította (gombok, saját ütemezései, Flottamód, több térképes nyírás, a Home Assistant ezen a Toolkiten keresztül);
+- a fűnyíró töltés után (Töltés és folytatás) vagy szünetből folytatja a munkát;
+- egy **a hivatalos alkalmazásban készített ütemezés** indította — a Toolkit kiolvassa ezeket az ütemezéseket a fűnyíróból, és
+  a Lymow „Ütemezett nyírás elindítva” üzenetét is figyeli, bármilyen megszakítás előtt újra kiolvassa az ütemezések listáját,
+  és ha nem tudja kiolvasni, egyáltalán nem szakít meg semmit.
+
+Az eseménynapló rögzíti, mi történt („🚫 Nyírás megszakítva — nem a Toolkit indította”, majd azt, hogy a fűnyíró
+megerősítette-e), az értesítések listájában pedig saját **Nyírás megszakítva** sor van. Hagyja kikapcsolva, ha a hivatalos
+alkalmazásból kézzel indít nyírásokat, vagy ha a fiókot egy második Toolkittel vagy a Home Assistant-bővítménnyel osztja meg.
+
+**Az automatikus helyreállítás soha nem indítja újra a töltőállomáson álló fűnyírót** *(v2.8.1)*: a dokkolt állapotban
+jelzett hibát Önre hagyja, teljesen feltöltött akkumulátor mellett is.
 
 ## Mi kerül naplózásra
 

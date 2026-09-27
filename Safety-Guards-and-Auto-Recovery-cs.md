@@ -7,7 +7,9 @@
 a vymaže poruchy a pokračuje, když jde o běžné plané poplachy.
 
 Vše nastavíte v **[Nastavení](Settings-Tab-cs)**. Každá volba má nápovědu po najetí **?**, která ji
-srozumitelně vysvětlí, a každou část lze zapnout či vypnout nezávisle.
+srozumitelně vysvětlí, a každou část lze zapnout či vypnout nezávisle. Při více sekačkách dá
+**Stejné nastavení pro všechny sekačky** v horní části sekce Varování a chyby *(v2.8.1)* všem sekačkám jednu sadu
+těchto nastavení; když je vypnuté, vyberete ze seznamu sekačky, které měníte, a každé uložení je vyjmenuje.
 
 > ### ⚠️ Přečtěte si to, než se na cokoli z toho spolehnete
 > - **Funguje to jen, dokud Toolkit běží.** Proto je důležitá vždy zapnutá služba na
@@ -166,6 +168,10 @@ obvykle špatný a bez tolerance by sekačka nikdy nemohla vyjet). Viz
 
 Každá pauza a pokračování se **zaznamená s polohou a přesností** v daném čase.
 
+**Vždy vyhráváte vy** *(v2.8.1)*: když stisknete **Zrušit**, **Pozastavit** nebo **Do stanice**, zatímco pojistka RTK
+nebo spojení drží vlastní pauzu, pojistka ustoupí — když se signál později vrátí, sekačku znovu nerozjede.
+Protokol událostí to uvede („Pojistka od automatického pokračování upustila“).
+
 ## 📡 Pojistka spojení RTK
 
 **Samostatná, nezávislá** pojistka, která pozastaví sekání v okamžiku, kdy **vypadne rádiový spoj
@@ -242,6 +248,28 @@ sekačka, která ztratí fix pod stromem na pár minut, není odepsána po třec
 
 Její přepínač a počet pokusů jsou u ostatních ovládacích prvků RTK, v **Teplotní mapě přesnosti** na mapě — ne
 v seznamu Varování a chyby.
+
+## 🚫 Rušit sekání, která Toolkit nespustil *(v2.8.1)*
+
+Ve výchozím stavu vypnuto, v sekci Varování a chyby. Když je zapnuto, **nové** sekání spuštěné ručně z oficiální
+aplikace, vlastním tlačítkem sekačky nebo jiným Toolkitem na účtu se během několika sekund ukončí a **Po zrušení**
+rozhodne, co sekačka udělá: **Poslat ji do stanice** (úloha se zahodí, takže ji Nabít a pokračovat nemůže znovu
+vyvést ven) nebo **Nechat ji, kde zastavila**. Toolkit se o spuštění dozví z vlastní zprávy Lymow „sekání
+spuštěno“, i když je kvůli úspoře cloudového provozu odpojen.
+
+Sekání se **nikdy** nezruší, když:
+- ho spustil tento Toolkit (tlačítka, jeho vlastní plány, režim flotily, sekání z více map, Home Assistant přes tento Toolkit);
+- sekačka pokračuje po nabití (Nabít a pokračovat) nebo z pauzy;
+- ho spustil **plán vytvořený v oficiální aplikaci** — Toolkit tyto plány čte ze sekačky a také
+  naslouchá zprávě Lymow „Plánované sekání spuštěno“, před jakýmkoli zrušením znovu načte seznam plánů
+  a pokud ho načíst nedokáže, neruší vůbec nic.
+
+Protokol událostí uvádí, co se stalo („🚫 Sekání zrušeno — nespustil ho Toolkit“, pak zda to sekačka
+potvrdila), a seznam oznámení má vlastní řádek **Sekání zrušeno**. Nechte to vypnuté, pokud spouštíte sekání ručně
+z oficiální aplikace nebo sdílíte účet s druhým Toolkitem či s doplňkem Home Assistant.
+
+**Automatické obnovení nikdy nerestartuje sekačku ve stanici** *(v2.8.1)*: poruchu, kterou sekačka nahlásí
+ve stanici, nechá na vás, i při plné baterii.
 
 ## Co se zaznamenává
 

@@ -65,6 +65,8 @@ Home Assistant keskustelee tällaisten laitteiden kanssa MQTT:n yli, joten se ta
   joka avaa lisäosan sivun uuteen ikkunaan; kytkin pysyy harmaana, kunnes Mosquitto on käynnissä, ja herää sitten
   itsestään ilman sivun päivitystä. Kun se on päällä, lisäosa hakee välittäjän kirjautumistunnukset Home Assistantin Supervisorilta
   ja lisää MQTT-integraation, Nurmikko-alueen ja kojelaudan itse. Ei osoitetta, ei salasanaa, ei käyttöoikeustunnusta.
+  Jos Mosquitto pysähtyy myöhemmin, määritys kehottaa käynnistämään (tai asentamaan) sen kohdassa Asetukset → Lisäosat →
+  Mosquitto broker — Home Assistant ei salli lisäosan käynnistää muita lisäosia *(v2.8.1)*.
 - **Windowsilla, Dockerissa, Linuxilla tai macOS:llä:** avaa kytkimen yläpuolelta **Home Assistantin osoite ja käyttöoikeustunnus** ja syötä
   ne ensin (tunnus tulee Home Assistant -profiilistasi → Turvallisuus → Pitkäikäiset käyttöoikeustunnukset). Kytkin
   määrittää sitten kaiken ja asentaa ja käynnistää Mosquitton tuon tunnuksen kautta, jos Home Assistantissasi on lisäosat.
@@ -137,8 +139,10 @@ Ilmoitukset eivät riipu tapahtumalokista: ne lähetetään, vaikka ”Kirjaa ta
 Kytke **Ota Home Assistant ja automaatiot käyttöön** pois päältä. Julkaisu loppuu, ja luettelosta voit valita, mitä poistetaan:
 leikkurilaitteet entiteetteineen sekä kojelaudat ja Nurmikko-alue (molemmat oletuksena valittuina). MQTT-integraatio,
 sen tunnukset ja Mosquitto-välittäjä tarjotaan vain, jos mikään muu Home Assistantissa ei käytä MQTT:tä, ja ne ovat oletuksena
-valitsematta — jonkun toisen Zigbee-silta tai anturit eivät koskaan lähde Toolkitin mukana. Asetuksesi ja tunnuksesi säilyvät, joten
-uudelleen päälle kytkeminen on yksi napsautus. Pois pysyy poissa, myös lisäosassa.
+valitsematta — jonkun toisen Zigbee-silta tai anturit eivät koskaan lähde Toolkitin mukana. Lisäosassa itse Mosquitto
+poistetaan kohdasta Asetukset → Lisäosat: Home Assistant ei salli lisäosan poistaa muita lisäosia, joten luettelo kertoo
+sen *(v2.8.1)*. Asetuksesi ja tunnuksesi säilyvät, joten uudelleen päälle kytkeminen on yksi napsautus. Pois pysyy poissa,
+myös lisäosassa.
 
 ## Ongelmia?
 

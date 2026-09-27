@@ -107,6 +107,8 @@ Toolkit savo antraštėje rodo ⚠️.
 
 Kad atnaujinimai vyktų nieko nespaudžiant, priedo puslapyje įjunkite **Auto update**. Šalia esantis **Watchdog**
 iš naujo paleidžia priedą, jei jis kada nors sustoja — verta įjungti, kai stebima vejapjovė.
+**v2.8.1 abu vieną kartą įjungia** už jus (Home Assistant patvirtina pakeitimą), o Toolkit skirtuke
+„Atnaujinimai“ rodomi abu jungikliai, kad galėtumėte juos vėl išjungti.
 
 Priedų atnaujinimai priklauso Supervisor, kuris jau moka juos saugiai atlikti, todėl Toolkit
 čia nebando atsinaujinti pats.

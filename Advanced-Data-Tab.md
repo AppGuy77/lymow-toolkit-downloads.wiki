@@ -81,6 +81,28 @@ One row per **change** of charging state, never one per reading, so a mower park
 fill the file. Recording is on by default: it reads data the mower is already sending, so it adds no
 cloud usage. There is a switch to stop new rows and a 🗑 to clear the history.
 
+## ☁️ Cloud traffic 🧰 *(v2.8.1)*
+
+How much the Toolkit talks to this mower through the Lymow cloud:
+
+- **Messages sent in the last hour.**
+- **Mode** — what it is doing right now, in one line:
+  - **Asleep** — disconnected, nothing sent, like the official app when it is closed; Lymow's next message wakes it.
+  - **Stopped** — nothing to capture, nothing sent; asleep within a minute.
+  - **Charging** — the battery is read every 5 minutes for your *Fully charged* notification.
+  - **Mowing** — one message every 30 seconds (the mower reports its position and status on its own); with a heat
+    map on, every RTK reading the mower's board makes; with only a guard on, one every 15 seconds.
+  - **This page is open** — status every 3 seconds, and the mowed-area painting every 3 seconds while it mows.
+  - **Not answering** — the mower does not answer (switched off, no signal): one message a minute, asleep after
+    5 minutes unless someone is looking.
+- **Last answer from the mower** and **Connection** — connected, or asleep, and why it is kept connected ("a
+  Toolkit schedule is due", "a guard is waiting to resume the mow", …).
+
+When the mower is stopped with nothing to capture, the Toolkit disconnects a minute later and connects again the
+moment Lymow says the mower started, resumed or stopped on an error, when you open the page or send a command,
+before a Toolkit schedule and for the camera. **Stay connected all the time** (Settings → Remote & connectivity)
+keeps it connected, as before. Asleep is not "offline" to Home Assistant, which keeps the last values.
+
 ## Event log 🧰
 
 A dated history of everything that mattered:
@@ -100,6 +122,13 @@ A dated history of everything that mattered:
 - **Connection events** — link drops, reconnects, and account contention ("another app is
   using this account").
 - **RTK base changes**, with the last 4 characters of each serial and who switched it.
+- *(v2.8.1)* **📤 Sent to the mower** — every command the Toolkit sends, with what sent it, so "not
+  commanded by the Toolkit" can be checked against the list. Every change in what the mower is doing is now
+  recorded as it happens (not only the ones a regular check caught), driving the mower from the Remote tab is
+  credited to the Toolkit, a mow the mower's own schedule started is named every time, and a start the mower
+  announces a moment later gets a follow-up line.
+- *(v2.8.1)* **Lymow's own messages** (📲 "Mowing has started…"), **Warnings & errors saved** and **Cancel
+  mows the Toolkit didn't start: on/off** lines, and **😴 Disconnected / ⏰ Reconnected** lines with the reason.
 
 Every line carries its **date** as well as its time.
 

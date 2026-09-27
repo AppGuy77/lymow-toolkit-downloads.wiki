@@ -24,7 +24,7 @@ Jelölje be, mi kerül át:
 | | |
 |---|---|
 | **Zóna- és nyírási beállítások** | zónánkénti pontossági korlátok, kapcsolatvédelmi módok és nyírási beállítások (magasság, nyírási sebesség, kés, minta, sávtávolság, szegély), plusz a globális nyírási beállítások |
-| **Biztonság, védelmek, hősávok és frissesség** | a teljes Biztonság panel, plusz a hőtérkép sávküszöbei és a frissesség napküszöbei |
+| **Biztonság, védelmek, hősávok és frissesség** | a teljes Figyelmeztetések és hibák panel (a nem a Toolkit által indított nyírások megszakításával együtt), plusz a hőtérkép sávküszöbei és a frissesség napküszöbei – szürkén jelenik meg, amíg az **Azonos beállítások minden fűnyíróhoz** be van kapcsolva, mert már minden fűnyírónak ugyanaz a beállítása |
 | **Átjáróhasználati beállítások** | akadálymód, átjáró vágóegység-magasság, kerékemelés |
 | **Műholdkép igazítása** | a helyére húzott képeltolás |
 
@@ -60,6 +60,24 @@ ugyanaz, amellyel a hivatalos Lymow-alkalmazás is rendelkezik – itt megjelen�
 mindig egyetértsen. A gyakorlatban felülírja az automatikus folytatást: a fűnyíró egy hibától számított másodperceken
 belül hazaindul, jóval az automatikus folytatás várakozási ideje előtt. Kapcsolja ki, ha inkább azt szeretné, hogy a
 Toolkit helyben indítson újra egy leállt fűnyírót.
+
+A **🚫 Nem a Toolkit által indított nyírások megszakítása** *(v2.8.1, alapból kikapcsolva)* másodperceken belül
+megszakítja azt az új nyírást, amelyet kézzel indítottak a hivatalos alkalmazásból, a fűnyíró gombjával vagy egy másik
+Toolkitből, a **Megszakítás után** pedig a töltőállomásra küldi a fűnyírót, vagy ott hagyja, ahol megállt. Soha nem
+szakítja meg azt a nyírást, amelyet ez a Toolkit indított, a töltés utáni folytatást, sem a hivatalos alkalmazásban
+készített ütemezés által indított nyírást.
+
+Az **⚙️ Azonos beállítások minden fűnyíróhoz** *(v2.8.1)* a panel tetején található, ha a fiókjához egynél több
+fűnyíró tartozik. **Be:** a Figyelmeztetések és hibák egyetlen közös készlete minden fűnyíróhoz – hibakezelés,
+automatikus folytatás, vágóegység emelése kiszabaduláshoz, a nem a Toolkit által indított nyírások megszakítása, a
+fűnyíró saját „hiba esetén vissza a töltőállomásra” funkciója, az RTK- és kapcsolati védelmek és hőtérképek (Térkép
+lap ⚙️), az RTK-minta- és töltési naplók, az Események rögzítése és a Frissesség napjai –, a később hozzáadott
+fűnyírót is beleértve. Bekapcsoláskor előbb megerősítést kér, és minden fűnyíró a képernyőn látható fűnyíró
+beállításait kapja. **Ki:** minden fűnyírónak saját beállításai vannak; a fűnyírók listában jelennek meg – koppintson
+a módosítandókra, és a **Mentés** a látható beállításokat mindegyikükre alkalmazza (a panel jelzi, ha a kiválasztott
+fűnyírók eltérően vannak beállítva). Minden mentés megnevezi, mely fűnyírókra vonatkozott, és ezt minden fűnyíró
+eseménynaplója rögzíti. Ezek ennek a Toolkitnek a beállításai: egy másik telepítés (a Home Assistant-bővítmény, egy
+másik számítógép) a sajátját tartja meg.
 
 👉 Teljes részletek, minden opció, és amit szándékosan nem tesz:
 **[Biztonsági védelmek és automatikus helyreállítás](Safety-Guards-and-Auto-Recovery-hu)**
@@ -242,6 +260,19 @@ https távoli hivatkozásáról, adja hozzá a kezdőképernyőhöz (Androidon e
 és nyomja meg a **Bekapcsolás ezen a telefonon** gombot. Ugyanazok az üzenetek és ugyanaz a **Mely értesítések** lista, mint a
 Home Assistant-csatornán; egyszerre csak egy csatorna. Teljes oldal: **[Push-értesítések](Push-Notifications-hu)**.
 
+**A Lymow saját értesítései** *(v2.8.1)*: a hivatalos alkalmazásnak szóló üzenetek (nyírás elindult, eső, töltési
+hibák) ugyanazon a csatornán érkeznek, eseményenként egy. Az ott látható **Értesítési szint** a hivatalos alkalmazás
+saját, fűnyírónkénti beállítása; a Toolkit **Összes** értéken tartja, és zárolva van, mert a Toolkit ezekre az
+üzenetekre fel is ébred, és reagál rájuk. Hogy mi jut el a telefonjára, azt továbbra is a **Mely értesítések** alatt
+lehet kiválasztani.
+
+**Maradjon mindig csatlakozva** *(v2.8.1, a Távirányítás és kapcsolat alatt)*: alapból kikapcsolva. Ha a fűnyíró
+egy perce áll, és nincs mit rögzíteni, a Toolkit bontja a kapcsolatot a Lymow-felhővel, ahogy a hivatalos alkalmazás
+is teszi, amikor be van zárva, és azonnal újra csatlakozik, amint a Lymow jelzi, hogy a fűnyíró elindult, folytatta a
+munkát vagy hibával leállt, továbbá amikor megnyitja az oldalt, parancsot küld, egy Toolkit-ütemezés előtt, valamint a
+kamerához. Be = a kapcsolat éjjel-nappal megmarad, mint korábban. Lásd: **[Részletes adatok](Advanced-Data-Tab-hu)** →
+Felhőforgalom.
+
 
 ## 🌱 Frissességi küszöbök 🧰
 
@@ -275,15 +306,22 @@ tudja helyette.
 | **Telepítés ekkor** | Az automatikus telepítések napszaka – válasszon olyat, amikor a fűnyíró általában dokkolva van |
 | **Visszalépési verzió** | Térjen vissza egy korábbi verzióra (csak v1.44.0 és újabb) |
 
-**Sosem telepít, amíg a fűnyíró dolgozik** – ha nyír, szünetel, dokkol vagy visszatér, a frissítés megvárja,
-amíg dokkolva vagy tétlen lesz, ahelyett hogy kihagyná a napot.
+**Sosem telepít, amíg egy fűnyíró dolgozik** – ha a fiók **bármelyik** fűnyírója nyír, szünetel, dokkol vagy
+visszatér, a frissítés megvárja, amíg mindegyik dokkolva vagy tétlen lesz, ahelyett hogy kihagyná a napot (a v2.8.1
+óta minden fűnyíróra vonatkozik, nem csak a képernyőn láthatóra).
+
+**A v2.8.1 minden telepítésen egyszer bekapcsolja az automatikus frissítéseket** (az itt beállított időpontban,
+amikor minden fűnyíró tétlen), értesítéssel; ha itt kikapcsolja, kikapcsolva marad. Linuxon és macOS-en a frissítés
+az új verzió csomagjait telepíti, mielőtt bármelyik fájlt lecserélné.
 
 A **Telepítés ekkor** a fenti **Időzóna** szakasza szerint fut, nem az azt futtató gép
 órája szerint – egy NAS vagy szerver nagyon gyakran UTC-re van állítva. Javítva a v1.45.0-ban.
 
-**Dockeren** és **Home Assistanton** a Toolkit nem tudja lecserélni önmagát, ezért az automatikus telepítés
-vezérlői ott rejtve vannak, ahelyett hogy tétlenül látszanának: a Docker a
-`docker compose pull` paranccsal frissül, az add-on pedig a saját oldaláról a Home Assistantban.
+**Dockeren** és **Home Assistanton** a Toolkit nem tudja lecserélni önmagát, ezért a saját automatikus telepítési
+vezérlői ott rejtve vannak: a Docker a `docker compose pull` paranccsal frissül (a Frissítések lapon lépésről lépésre
+haladó **Automatikus frissítések bekapcsolása** útmutató található a Watchtowerrel, v2.8.1), Home Assistanton pedig a
+Toolkit bekapcsolja a Home Assistant saját **Auto update** és **Watchdog** funkcióját a bővítményhez (v2.8.1), és
+mindkét kapcsolót itt mutatja.
 
 Csak valódi kiadásokat kínál fel; a tesztváltozatokat sosem hirdeti. Az ellenőrzés a GitHub nyilvános
 kiadási oldalától kérdezi meg, mi a legújabb verzió – semmi nem kerül elküldésre Önről vagy a fűnyírójáról, és

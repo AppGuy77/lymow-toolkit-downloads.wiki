@@ -7,7 +7,9 @@
 peggiorano, e cancellando gli errori e riprendendo quando si tratta dei soliti falsi allarmi di tutti i giorni.
 
 Configuri tutto in **[Impostazioni](Settings-Tab-it)**. Ogni opzione ha un **?** al passaggio del mouse che la spiega
-in parole semplici, e ogni parte può essere attivata o disattivata in modo indipendente.
+in parole semplici, e ogni parte può essere attivata o disattivata in modo indipendente. Con più di un robot,
+**Stesse impostazioni per tutti i robot** in cima ad Avvisi ed errori *(v2.8.1)* dà a tutti i robot un unico insieme di
+queste impostazioni; se è disattivato, scegli da un elenco i robot che stai modificando, e ogni salvataggio li nomina.
 
 > ### ⚠️ Leggi questo prima di fare affidamento su una qualsiasi di queste funzioni
 > - **Funziona solo mentre il Toolkit è in esecuzione.** Ecco perché il servizio in sottofondo
@@ -167,6 +169,10 @@ proprio alla base, e senza la tolleranza il robot non potrebbe mai uscire). Vedi
 
 Ogni pausa e ogni ripresa vengono **registrate con la posizione e la precisione** di quel momento.
 
+**Vinci sempre tu** *(v2.8.1)*: quando premi **Annulla**, **Pausa** o **Base** mentre la protezione RTK o quella del collegamento
+mantiene una propria pausa, la protezione si fa da parte — non farà ripartire il robot più tardi, quando il segnale torna. Il
+registro eventi lo indica («Ripresa automatica della protezione abbandonata»).
+
 ## 📡 Protezione collegamento RTK
 
 Una protezione **separata e indipendente** che mette in pausa il taglio nel momento in cui **il collegamento radio tra la
@@ -243,6 +249,28 @@ robot che perde la posizione sotto un albero per qualche minuto non viene dato p
 
 Il suo interruttore e il numero di tentativi stanno con gli altri controlli RTK, in **Mappa di calore precisione** sulla Mappa — non
 nell'elenco Avvisi ed errori.
+
+## 🚫 Annulla i tagli non avviati dal Toolkit *(v2.8.1)*
+
+Disattivato per impostazione predefinita, in Avvisi ed errori. Quando è attivo, un **nuovo** taglio avviato a mano dall'app ufficiale,
+con il pulsante del robot stesso o da un altro Toolkit sull'account viene terminato entro pochi secondi, e **Dopo l'annullamento**
+decide cosa fa il robot: **Mandalo alla base** (il lavoro viene abbandonato, quindi Ricarica e riprendi non può farlo uscire
+di nuovo) oppure **Lascialo dove si è fermato**. Il Toolkit viene a sapere dell'avvio dal messaggio «Taglio avviato» di Lymow stesso,
+anche mentre è disconnesso per risparmiare traffico cloud.
+
+Non viene **mai** annullato quando:
+- l'ha avviato questo Toolkit (pulsanti, le sue programmazioni, Flotta, multi-mappa, Home Assistant tramite questo Toolkit);
+- il robot prosegue dopo una ricarica (Ricarica e riprendi) o dopo una pausa;
+- l'ha avviato una **programmazione creata nell'app ufficiale** — il Toolkit legge quelle programmazioni dal robot e ascolta
+  anche il messaggio «Taglio programmato avviato» di Lymow, rilegge l'elenco delle programmazioni prima di annullare qualsiasi cosa,
+  e non annulla affatto se non riesce a leggerlo.
+
+Il registro eventi dice cosa è successo («🚫 Taglio annullato — non l'ha avviato il Toolkit», poi se il robot l'ha
+confermato), e l'elenco delle notifiche ha una propria riga **Taglio annullato**. Lascialo disattivato se avvii tagli a mano
+dall'app ufficiale o se condividi l'account con un secondo Toolkit o con il componente aggiuntivo Home Assistant.
+
+**Il ripristino automatico non riavvia mai un robot sulla sua base** *(v2.8.1)*: un guasto che il robot segnala mentre è sulla base viene
+lasciato a te, anche con la batteria carica.
 
 ## Cosa viene registrato
 

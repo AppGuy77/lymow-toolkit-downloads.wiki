@@ -72,13 +72,35 @@ Une ligne par **changement** d'état de charge, jamais une par relevé, pour qu'
 remplisse pas le fichier. L'enregistrement est activé par défaut : il lit des données que la tondeuse envoie déjà, donc il n'ajoute aucune
 consommation cloud. Un interrupteur permet d'arrêter les nouvelles lignes et un 🗑 d'effacer l'historique.
 
+## ☁️ Trafic cloud 🧰 *(v2.8.1)*
+
+Le volume d'échanges entre le Toolkit et cette tondeuse via le cloud Lymow :
+
+- **Messages envoyés au cours de la dernière heure.**
+- **Mode** — ce qu'il fait en ce moment, en une ligne :
+  - **En veille** — déconnecté, rien n'est envoyé, comme l'application officielle quand elle est fermée ; le prochain message de Lymow le réveille.
+  - **À l'arrêt** — rien à capturer, rien n'est envoyé ; en veille en moins d'une minute.
+  - **En charge** — la batterie est lue toutes les 5 minutes pour votre notification *Charge complète*.
+  - **En tonte** — un message toutes les 30 secondes (la tondeuse signale d'elle-même sa position et son état) ; avec une carte
+    de chaleur activée, chaque mesure que fait le récepteur RTK de la tondeuse ; avec seulement une protection activée, une toutes les 15 secondes.
+  - **Cette page est ouverte** — l'état toutes les 3 secondes, et la peinture de la surface tondue toutes les 3 secondes pendant la tonte.
+  - **Ne répond pas** — la tondeuse ne répond pas (éteinte, sans signal) : un message par minute, en veille au bout de
+    5 minutes, sauf si quelqu'un regarde.
+- **Dernière réponse de la tondeuse** et **Connexion** — connecté ou en veille, et pourquoi la connexion est maintenue (« un
+  programme du Toolkit doit bientôt démarrer », « une protection attend pour reprendre la tonte », …).
+
+Quand la tondeuse est arrêtée sans rien à capturer, le Toolkit se déconnecte une minute plus tard et se reconnecte dès que
+Lymow signale que la tondeuse a démarré, repris ou s'est arrêtée sur une erreur, quand vous ouvrez la page ou envoyez une commande,
+avant une programmation du Toolkit et pour la caméra. **Rester connecté en permanence** (Réglages → Télécommande & connectivité)
+le maintient connecté, comme avant. En veille ne signifie pas « hors ligne » pour Home Assistant, qui conserve les dernières valeurs.
+
 ## Journal des événements 🧰
 
 Un historique daté de tout ce qui a compté :
 
 - Chaque **changement de ce que fait la tondeuse** — démarrage, reprise, pause, retour à la station, à la station,
   en charge, charge complète, en attente, télécommande, mise à jour — et **qui l'a provoqué** : la partie du
-  Toolkit qui a envoyé la commande (quel bouton, quelle règle ou quelle protection), ou **non commandé par le Toolkit** lorsque
+  Toolkit qui a envoyé la commande (quel bouton, quelle règle ou quelle protection), ou **sans commande du Toolkit** lorsque
   l'application officielle, un autre Toolkit sur le même compte ou la tondeuse elle-même en est à l'origine. Un démarrage lancé par le
   propre planning de la tondeuse est désigné comme tel lorsque la tondeuse le signale. *(v2.8.0)*
 - Les lignes de démarrage, de reprise et de fin **nomment les zones** — « 2 zones sur 5 », « les 5 zones » ou « zones pas encore
@@ -91,6 +113,13 @@ Un historique daté de tout ce qui a compté :
 - **Événements de connexion** — coupures de liaison, reconnexions et conflits de compte (« une autre application
   utilise ce compte »).
 - **Changements de base RTK**, avec les 4 derniers caractères de chaque numéro de série et qui a effectué le changement.
+- *(v2.8.1)* **📤 Envoyé à la tondeuse** — chaque commande envoyée par le Toolkit, avec ce qui l'a envoyée, pour que « sans
+  commande du Toolkit » puisse être vérifié d'après la liste. Chaque changement de ce que fait la tondeuse est désormais enregistré
+  au moment où il se produit (pas seulement ceux qu'une vérification régulière a repérés), piloter la tondeuse depuis l'onglet
+  Télécommande est attribué au Toolkit, une tonte lancée par le propre planning de la tondeuse est désignée comme telle à chaque fois,
+  et un démarrage que la tondeuse annonce un instant plus tard reçoit une ligne complémentaire.
+- *(v2.8.1)* Les lignes **Messages propres à Lymow** (📲 « La tonte a commencé… »), **Réglages « Avertissements et erreurs » enregistrés** et **Annuler
+  les tontes non lancées par le Toolkit : activé/désactivé**, ainsi que les lignes **😴 Déconnecté / ⏰ Reconnecté** avec la raison.
 
 Chaque ligne porte sa **date** en plus de son heure.
 

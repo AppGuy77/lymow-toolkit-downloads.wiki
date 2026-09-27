@@ -22,7 +22,11 @@ Un **⚠️** lampeggiante compare accanto al **📖** nell'intestazione quando 
 
 Lo vedrai fermarsi, installare e tornare — la pagina si ricarica da sola quando ha finito. Ci vuole circa un minuto.
 
-**Non si aggiorna mai mentre il robot sta lavorando.** Se il robot sta tagliando, è in pausa, sta rientrando o tornando alla base, l'aggiornamento aspetta finché non è alla base o inattivo. Un aggiornamento automatico che sarebbe partito durante un taglio viene rimandato, non saltato.
+**Non si aggiorna mai mentre un robot sta lavorando.** Se **anche un solo** robot dell'account sta tagliando, è in pausa,
+sta rientrando o tornando alla base, l'aggiornamento aspetta finché non sono tutti alla base o inattivi — ogni robot dalla v2.8.1,
+non solo quello sullo schermo. Un aggiornamento automatico che sarebbe partito durante un taglio viene rimandato, non
+saltato. Su Linux e macOS l'aggiornamento installa i pacchetti della nuova versione prima di sostituire qualsiasi file
+(v2.8.1); se non ci riesce, si ferma indicando il motivo e la versione precedente continua a funzionare.
 
 ## La scheda Aggiornamenti
 
@@ -32,7 +36,7 @@ Dalla **v2.7.1** Aggiornamenti è **una scheda a sé**, accanto a Panoramica, Co
 |---|---|
 | **Controlla aggiornamenti** | Controlla subito, invece di aspettare il prossimo controllo programmato |
 | **Ogni quanto** | Ore, giorni, ogni settimana, ogni mese — oppure mai |
-| **Installa gli aggiornamenti automaticamente** | Disattivato per impostazione predefinita. Installa a un orario scelto da te |
+| **Installa aggiornamenti automaticamente** | Installa a un orario scelto da te. **La v2.8.1 lo attiva una volta per ogni installazione**, con un avviso — se lo disattivi qui, resta disattivato |
 | **Installa alle** | L'ora del giorno per le installazioni automatiche — scegline una in cui il robot è normalmente alla base |
 | **Versione precedente** | Torna a una versione precedente |
 
@@ -80,7 +84,11 @@ sudo bash install.sh
 
 ## Docker
 
-Il Toolkit mostra l'avviso, ma un container non può sostituirsi da solo — servirebbe l'accesso al socket di Docker, che sull'host equivale a root. Aggiornalo nel modo consueto:
+Il Toolkit mostra l'avviso, ma un container non può sostituirsi da solo — servirebbe l'accesso al socket di
+Docker, che sull'host equivale a root. **Per gli aggiornamenti automatici**, la scheda Aggiornamenti ha
+**Attiva gli aggiornamenti automatici** con passaggi numerati e pulsanti Copia *(v2.8.1)*: un blocco compose per il
+fork mantenuto di Watchtower (`nickfedor/watchtower`) che aggiorna solo il container `lymow-toolkit` alle 3:00 di notte
+nel tuo fuso orario. Altrimenti aggiornalo nel modo consueto:
 
 ```bash
 docker compose pull
@@ -115,7 +123,10 @@ La tua cartella `./data` non viene toccata da nulla di tutto questo.
 
 Home Assistant mostra un pulsante **Aggiorna** nella pagina dell'add-on quando esce una nuova versione. Fai clic — tutto qui.
 
-**Per aggiornare automaticamente**, attiva **Aggiornamento automatico** nella stessa pagina dell'add-on. **Watchdog**, lì accanto, riavvia l'add-on se mai dovesse fermarsi — vale la pena tenerlo attivo per un robot sotto monitoraggio.
+**Per aggiornare automaticamente**, attiva **Aggiornamento automatico** nella stessa pagina dell'add-on. **Watchdog**,
+lì accanto, riavvia l'add-on se mai dovesse fermarsi — vale la pena tenerlo attivo per un robot sotto monitoraggio.
+**La v2.8.1 li attiva entrambi una volta** per l'add-on (Home Assistant lo conferma), e la scheda Aggiornamenti del Toolkit
+mostra entrambi gli interruttori.
 
 Gli aggiornamenti degli add-on spettano al Supervisor, che sa già come farli in sicurezza, quindi il Toolkit non prova a farlo da solo.
 

@@ -65,6 +65,8 @@ Home Assistant ar šādām ierīcēm sazinās pa MQTT, tāpēc tam vajadzīgs br
   kas atver papildinājuma lapu jaunā logā; slēdzis paliek pelēkots, kamēr Mosquitto nedarbojas, un pēc tam
   atdzīvojas pats bez pārlādēšanas. Kad tas ir ieslēgts, papildinājums paņem brokera pierakstīšanos no Home Assistant Supervisor
   un pats pievieno MQTT integrāciju, Zāliena apgabalu un informācijas paneli. Ne adreses, ne paroles, ne piekļuves marķiera.
+  Ja Mosquitto vēlāk apstājas, iestatīšana norāda to palaist (vai instalēt) sadaļā Settings → Add-ons → Mosquitto broker — Home
+  Assistant neļauj papildinājumam palaist citus papildinājumus *(v2.8.1)*.
 - **Windows, Docker, Linux vai macOS:** vispirms atveriet **Home Assistant adrese un piekļuves marķieris** virs slēdža un ievadiet
   tos (marķieris nāk no jūsu Home Assistant profila → Drošība → Ilgtermiņa piekļuves marķieri). Slēdzis
   pēc tam iestata visu, instalējot un palaižot Mosquitto caur šo marķieri, ja jūsu Home Assistant ir papildinājumi.
@@ -137,7 +139,9 @@ Paziņojumi nav atkarīgi no notikumu žurnāla: tie tiek sūtīti arī tad, ja 
 Izslēdziet **Iespējot Home Assistant un automatizācijas**. Publicēšana apstājas, un saraksts ļauj izvēlēties, ko noņemt: pļāvēju
 ierīces un to entītijas, kā arī informācijas paneļus un Zāliena apgabalu (abi pēc noklusējuma atzīmēti). MQTT integrācija,
 tās pierakstīšanās un Mosquitto brokeris tiek piedāvāti tikai tad, ja nekas cits Home Assistant vidē MQTT neizmanto, un pēc noklusējuma
-nav atzīmēti — kāda cita Zigbee tilts vai sensori nekad neaiziet līdzi Toolkit. Jūsu iestatījumi un marķieris tiek saglabāti, tāpēc
+nav atzīmēti — kāda cita Zigbee tilts vai sensori nekad neaiziet līdzi Toolkit. Papildinājumā pašu Mosquitto noņem
+sadaļā Settings → Add-ons: Home Assistant neļauj papildinājumam noņemt citus papildinājumus, tāpēc saraksts to norāda
+*(v2.8.1)*. Jūsu iestatījumi un marķieris tiek saglabāti, tāpēc
 atkārtota ieslēgšana ir viens klikšķis. Izslēgts paliek izslēgts, arī papildinājumā.
 
 ## Problēmas?

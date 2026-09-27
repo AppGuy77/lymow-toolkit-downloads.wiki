@@ -28,9 +28,11 @@ Kliknutím zobrazíte, co se změnilo, a poté **Aktualizovat nyní** (Windows, 
 Uvidíte, jak se zastaví, nainstaluje a vrátí — stránka se po dokončení sama znovu načte. Trvá to
 zhruba minutu.
 
-**Nikdy neaktualizuje, když sekačka pracuje.** Pokud sekačka seká, je pozastavená, dokuje nebo
-se vrací, aktualizace počká, dokud není ve stanici nebo nečinná. Automatická aktualizace, která by proběhla
-během sekání, se odloží, nikoli přeskočí.
+**Nikdy neaktualizuje, když sekačka pracuje.** Pokud **kterákoli** sekačka na účtu seká, je pozastavená,
+dokuje nebo se vrací, aktualizace počká, dokud nejsou všechny ve stanici nebo nečinné — od v2.8.1 platí pro každou sekačku,
+nejen pro tu na obrazovce. Automatická aktualizace, která by proběhla během sekání, se odloží, nikoli
+přeskočí. Na Linuxu a macOS aktualizace nainstaluje balíčky nové verze dřív, než vymění jakýkoli soubor
+(v2.8.1); pokud to selže, zastaví se s uvedením důvodu a stará verze běží dál.
 
 ## Karta Aktualizace
 
@@ -40,7 +42,7 @@ Od verze **v2.7.1** je Aktualizace **samostatná karta**, vedle Přehledu, Ovlá
 |---|---|
 | **Zkontrolovat aktualizace** | Podívá se hned teď, místo čekání na příští naplánovanou kontrolu |
 | **Jak často** | Hodiny, dny, týdně, měsíčně — nebo nikdy |
-| **Instalovat aktualizace automaticky** | Ve výchozím stavu vypnuto. Instaluje v čase, který si zvolíte |
+| **Instalovat aktualizace automaticky** | Instaluje v čase, který si zvolíte. **Verze v2.8.1 tuto volbu jednou zapne u každé instalace**, s upozorněním — když ji zde vypnete, zůstane vypnutá |
 | **Instalovat v** | Denní doba pro automatické instalace — zvolte takovou, kdy je sekačka obvykle ve stanici |
 | **Verze pro návrat** | Návrat na dřívější verzi |
 
@@ -104,7 +106,10 @@ Je idempotentní — zachová přihlášení i zálohy, aktualizuje aplikaci a r
 ## Docker
 
 Toolkit oznámení zobrazí, ale kontejner sám sebe nahradit nemůže — potřeboval by přístup
-k soketu Dockeru, což je na hostiteli root. Aktualizujte ho běžným způsobem:
+k soketu Dockeru, což je na hostiteli root. **Pro automatické aktualizace** nabízí karta Aktualizace
+**Zapnout automatické aktualizace** s očíslovanými kroky a tlačítky Kopírovat *(v2.8.1)*: blok compose pro
+udržovaný fork Watchtoweru (`nickfedor/watchtower`), který ve 3:00 ve vašem časovém pásmu aktualizuje jen kontejner
+`lymow-toolkit`. Jinak ho aktualizujte běžným způsobem:
 
 ```bash
 docker compose pull
@@ -145,6 +150,8 @@ na něj — to je celý postup.
 
 **Pro automatickou aktualizaci** zapněte na téže stránce doplňku **Auto update**. **Watchdog**
 vedle něj doplněk restartuje, kdyby se kdy zastavil — u hlídané sekačky se to vyplatí mít zapnuté.
+**Verze v2.8.1 obojí jednou zapne** pro doplněk (Home Assistant to potvrdí) a karta Aktualizace v Toolkitu
+zobrazuje oba přepínače.
 
 Aktualizace doplňků patří Supervisoru, který už umí, jak je provést bezpečně, takže se o to Toolkit
 sám nepokouší.

@@ -65,6 +65,8 @@ Home Assistant komunikuje so zariadeniami ako toto cez MQTT, takže potrebuje br
   ktoré otvorí stránku doplnku v novom okne; prepínač zostáva sivý, kým Mosquitto nebeží, a potom sám ožije
   bez obnovenia stránky. Po zapnutí si doplnok vezme prihlásenie k brokeru zo Supervisora Home Assistant a sám
   pridá integráciu MQTT, oblasť Lawn aj panel. Žiadna adresa, žiadne heslo, žiadny prístupový token.
+  Ak sa Mosquitto neskôr zastaví, nastavenie vás vyzve, aby ste ho spustili (alebo nainštalovali) v Nastavenia → Doplnky →
+  Mosquitto broker — Home Assistant nedovolí doplnku spúšťať iné doplnky *(v2.8.1)*.
 - **Na Windows, Docker, Linux alebo macOS:** otvorte nad prepínačom **Adresa Home Assistant a prístupový token** a najprv ich
   zadajte (token získate vo svojom profile Home Assistant → Security → Long-lived access tokens). Prepínač
   potom všetko nastaví a keď má váš Home Assistant doplnky, cez tento token nainštaluje a spustí Mosquitto.
@@ -134,11 +136,13 @@ Upozornenia nezávisia od protokolu udalostí: odosielajú sa, aj keď je „Zaz
 
 ## Vypnutie
 
-Vypnite **Zapnúť Home Assistant a automatizácie**. Publikovanie sa zastaví a zoznam vám dá vybrať, čo odstrániť: zariadenia
-kosačiek a ich entity a panely a oblasť Lawn (obe predvolene zaškrtnuté). Integrácia MQTT,
-jej prihlásenie a Mosquitto broker sa ponúknu iba vtedy, keď nič iné v Home Assistant MQTT nepoužíva, a predvolene sú
-nezaškrtnuté — cudzí Zigbee most alebo senzory nikdy neodídu spolu s Toolkitom. Vaše nastavenia a token zostávajú, takže
-opätovné zapnutie je jedno kliknutie. Vypnuté zostáva vypnuté, aj v doplnku.
+Vypnite **Zapnúť Home Assistant a automatizácie**. Publikovanie sa zastaví a zoznam vám dá vybrať, čo odstrániť:
+zariadenia kosačiek a ich entity a panely a oblasť Lawn (obe predvolene zaškrtnuté). Integrácia MQTT, jej prihlásenie
+a Mosquitto broker sa ponúknu iba vtedy, keď nič iné v Home Assistant MQTT nepoužíva, a predvolene sú nezaškrtnuté —
+cudzí Zigbee most alebo senzory nikdy neodídu spolu s Toolkitom. V doplnku sa samotný Mosquitto odstraňuje
+v Nastavenia → Doplnky: Home Assistant nedovolí doplnku odstraňovať iné doplnky, takže to zoznam uvádza
+*(v2.8.1)*. Vaše nastavenia a token zostávajú, takže opätovné zapnutie je jedno kliknutie. Vypnuté zostáva
+vypnuté, aj v doplnku.
 
 ## Problémy?
 

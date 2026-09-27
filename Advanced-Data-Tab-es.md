@@ -71,6 +71,28 @@ Una fila por **cambio** de estado de carga, nunca una por lectura, así que un r
 llena el archivo. La grabación está activada por defecto: lee datos que el robot ya está enviando, así que no añade
 consumo de nube. Hay un interruptor para dejar de añadir filas y un 🗑 para borrar el historial.
 
+## ☁️ Tráfico con la nube 🧰 *(v2.8.1)*
+
+Cuánto se comunica el Toolkit con este robot a través de la nube de Lymow:
+
+- **Mensajes enviados en la última hora.**
+- **Modo** — lo que está haciendo ahora mismo, en una línea:
+  - **Dormido** — desconectado, no se envía nada, como la aplicación oficial cuando está cerrada; el próximo mensaje de Lymow lo despierta.
+  - **Parado** — nada que registrar, no se envía nada; dormido en menos de un minuto.
+  - **Cargando** — la batería se lee cada 5 minutos para tu notificación *Carga completa*.
+  - **Cortando** — un mensaje cada 30 segundos (el robot informa de su posición y su estado por su cuenta); con un mapa
+    de calor activado, cada lectura RTK que hace la placa del robot; con solo una protección activada, una cada 15 segundos.
+  - **Esta página está abierta** — el estado cada 3 segundos, y el pintado del área cortada cada 3 segundos mientras corta.
+  - **No responde** — el robot no contesta (apagado, sin señal): un mensaje por minuto, dormido a los
+    5 minutos salvo que alguien esté mirando.
+- **Última respuesta del robot** y **Conexión** — conectado, o dormido, y por qué se mantiene conectado («hay una
+  programación del Toolkit a punto de empezar», «una protección está esperando para reanudar el corte», …).
+
+Cuando el robot está parado sin nada que registrar, el Toolkit se desconecta un minuto después y vuelve a conectarse en
+cuanto Lymow indica que el robot ha arrancado, ha reanudado o se ha detenido por un error, cuando abres la página o envías una orden,
+antes de una programación del Toolkit y para la cámara. **Mantenerse siempre conectado** (Ajustes → Control remoto y conectividad)
+lo mantiene conectado, como antes. Para Home Assistant, dormido no significa «sin conexión»: conserva los últimos valores.
+
 ## Registro de eventos 🧰
 
 Un historial con fecha de todo lo que importó:
@@ -90,6 +112,13 @@ Un historial con fecha de todo lo que importó:
 - **Eventos de conexión** — caídas del enlace, reconexiones y conflictos de cuenta («otra aplicación está
   usando esta cuenta»).
 - **Cambios de base RTK**, con los 4 últimos caracteres de cada número de serie y quién la cambió.
+- *(v2.8.1)* **📤 Enviado al robot** — cada orden que envía el Toolkit, indicando qué la envió, para que «sin orden del
+  Toolkit» se pueda comprobar con la lista. Ahora cada cambio en lo que está haciendo el robot se registra en el momento en que
+  ocurre (no solo los que detectaba una comprobación periódica), manejar el robot desde la pestaña Control remoto se
+  atribuye al Toolkit, un corte iniciado por la programación propia del robot se identifica siempre como tal, y un inicio que el
+  robot anuncia un momento después recibe una línea de seguimiento.
+- *(v2.8.1)* Líneas de **mensajes propios de Lymow** (📲 «El corte ha comenzado…»), de **Avisos y errores guardados** y de **Cancelar
+  cortes que no inició el Toolkit: activado/desactivado**, y líneas de **😴 Desconectado / ⏰ Reconectado** con el motivo.
 
 Cada línea lleva su **fecha** además de la hora.
 

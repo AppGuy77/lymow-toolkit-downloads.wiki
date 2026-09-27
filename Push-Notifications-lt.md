@@ -26,9 +26,8 @@ ir jokios mūsų trečiosios šalies paslaugos tarp jų nėra.
 3. **Naršyklė, palaikanti tiesioginius pranešimus.** iPhone reikia iOS 16.4 ar naujesnės.
 4. **Ne Home Assistant viduje.** Iš priedo verčiau atverkite išorinę nuorodą.
 
-Puslapis rodo tik tai, kas tinka įrenginiui, kuriuo naudojatės: telefonas mato savo įjungimo kortelę ir telefonų
-sąrašą; kompiuteris mato **QR kodą telefonui nustatyti**, adresą, kompiuterių jungiklį ir —
-tik kol leidžiamos kompiuterių naršyklės — savo kortelę **Šis kompiuteris**.
+Puslapis rodo tik tai, kas tinka įrenginiui, kuriuo naudojatės: telefonas mato savo įjungimo kortelę ir
+telefonų sąrašą; kompiuteris mato **QR kodą telefonui nustatyti**, adresą ir savo kortelę **Šis kompiuteris**.
 
 Kai visi keturi ✅, palieskite **Įjungti šiam telefonui**. Telefonas vieną kartą paklaus, ar Toolkit gali
 rodyti pranešimus; atsakykite „Leisti“. Tas telefonas dabar rodomas skiltyje **Telefonai, gaunantys pranešimus**, o
@@ -36,8 +35,27 @@ kanalas įsijungia.
 
 ## Ką gaunate ir kur tai pasirinkti
 
-**Tos pačios trumpos žinutės — visos 31** kaip ir Home Assistant kanale, iš to paties sąrašo: **Kurie
-pranešimai → Pasirinkti…** atveria kiekvieną žinutę su savu įjungimo jungikliu ir mygtuku **Bandyti**. **Siųsti testą** puslapyje išsiunčia po vieną bandomąją žinutę į kiekvieną sąrašo telefoną ir praneša, ką kiekvienas atsakė.
+**Tos pačios trumpos žinutės** kaip ir Home Assistant kanale, iš to paties sąrašo: **Kurie
+pranešimai → Pasirinkti…** atveria kiekvieną žinutę su savu įjungimo / išjungimo jungikliu ir mygtuku **Bandyti**. **Siųsti
+testą** puslapyje išsiunčia po vieną bandomąją žinutę į kiekvieną sąrašo telefoną ir praneša, ką kiekvienas atsakė.
+
+**Kaip baigėsi užduotis**, nustatoma pagal pačios vejapjovės užduoties pabaigos ataskaitą *(v2.8.1)*: **Užduotis baigta** — tik kai
+vejapjovė praneša, kad ją užbaigė, **Užduotis atšaukta** — kai ji buvo atšaukta, **Užduotis pasibaigė** — kai vejapjovė ataskaitos nepateikė.
+**Grįžta įsikrauti** siunčiama tik tada, kai vejapjovės akumuliatorius pasiekė jos pačios grįžimo lygį; kelionė namo po
+atšaukimo ar dėl lietaus yra paprastas **Grįžta į stotelę**.
+
+## Pačios Lymow žinutės *(v2.8.1)*
+
+Žinutės, kurias gauna oficiali Lymow programėlė — **pjovimas pradėtas**, **lietus**, **įkrovimo gedimai** ir kitos — taip pat
+atkeliauja čia, tuo kanalu, kuris įjungtas, su vejapjovės pavadinimu antraštėje ir pačios Lymow žodžiais. Kiekvienas įvykis yra
+**vienas** pranešimas: kai Lymow atsiunčia žinutę apie kokį nors įvykį, paties Toolkit žinutė apie tą patį įvykį
+nebesiunčiama. Atskiro jungiklio nėra — pranešimai arba įjungti, arba išjungti.
+
+Tam Toolkit jūsų vejapjovės **Lymow pranešimų lygį** nuolat laiko nustatytą ties **Visos** (Nustatymai → Prieiga iš telefono ir
+pranešimai → **Pačios Lymow pranešimai**). Tai tas pats nustatymas kaip oficialioje programėlėje, todėl abiejose visada rodoma
+ta pati reikšmė, o ten jis užrakintas, nes Toolkit šias žinutes naudoja ir tam, kad pabustų ir imtųsi veiksmų (žr.
+**[Išplėstiniai duomenys](Advanced-Data-Tab-lt)** → Debesies srautas). Kas pasiekia jūsų telefoną, vis tiek pasirenkama skiltyje **Kurie
+pranešimai**.
 
 ## Taisyklės
 
@@ -47,7 +65,10 @@ pranešimai → Pasirinkti…** atveria kiekvieną žinutę su savu įjungimo ju
   du ar trys namų ūkio telefonai.
 - **Telefonas, išvalęs naršyklės duomenis ar ištrynęs piktogramą**, iš sąrašo pašalinamas pats, kai pirmą
   kartą žinutė jo nepasiekia, o sąrašas pasako kodėl. Vėl įjunkite iš to telefono.
-- **Leisti kompiuterių naršykles** leidžia juos gauti ir kompiuterio Chrome, Edge ar Firefox, be jokio diegimo žingsnio. Pagal numatymą išjungta; kol išjungta, sąraše jau esantys kompiuteriai praleidžiami. Nuo **v2.7.1** jungiklis įsigalioja vos jį įjungus — įjunkite jį, tada spauskite **Įjungti šiam kompiuteriui** — o naršyklė, kuri blokuoja tiesioginius pranešimus (pavyzdžiui, Brave), tai pasako ir nurodo, ką pakeisti, užuot tyliai neveikusi.
+- **Ir kompiuteriai.** Kompiuterio Chrome, Edge ar Firefox gali juos gauti be jokio diegimo žingsnio: tame
+  kompiuteryje paspauskite **Įjungti šiam kompiuteriui**. Nuo **v2.8.1** atskiro jungiklio kompiuterių
+  naršyklėms nebėra. Naršyklė, kuri blokuoja tiesioginius pranešimus (pavyzdžiui, Brave), tai pasako ir nurodo, ką pakeisti,
+  užuot tyliai nesuveikusi.
 - **Adresas telefonams.** Išorinė nuoroda arba **Mano paties https adresas**, jei prieš Toolkit naudojate savo https
   (atvirkštinį tarpinį serverį su tikru sertifikatu). Paprastas http adresas atmetamas —
   telefonas jį irgi atmestų.
@@ -58,7 +79,9 @@ pranešimai → Pasirinkti…** atveria kiekvieną žinutę su savu įjungimo ju
 - **„Šiai svetainei pranešimai užblokuoti“.** Kartą atsakėte „Neleisti“. Leiskite juos telefono naršyklės
   nustatymuose Toolkit adresui ir grįžkite.
 - **Telefonas nustojo gauti žinutes.** Pažiūrėkite į jo eilutę: nepristatyta žinutė ten rodo
-  priežastį. Jei eilutės nebėra, telefonas atsisakė prenumeratos — vėl įjunkite iš
+  priežastį. Jei tiesioginių pranešimų tarnyba atmetė telefono prenumeratą (Apple nurodo
+  *VapidPkHashMismatch*), telefonas ją atnaujina pats, kai kitą kartą atveriate Toolkit per jo
+  piktogramą *(v2.8.1)*. Jei eilutės nebėra, telefonas atsisakė prenumeratos — vėl įjunkite iš
   to telefono.
 - **iPhone nieko nerodo.** Įsitikinkite, kad Toolkit atvėrėte per pradžios ekrano piktogramą ir kad
   piktograma buvo pridėta per https išorinę nuorodą (piktograma, pridėta per http namų adresą, tiesioginių

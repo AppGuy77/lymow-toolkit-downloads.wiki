@@ -108,7 +108,8 @@ das Toolkit zeigt ein ⚠️ in seiner eigenen Kopfzeile.
 
 Um ohne Klick zu aktualisieren, schalte auf der Add-on-Seite **Automatisch aktualisieren** ein. **Watchdog**
 daneben startet das Add-on neu, falls es je stehen bleibt — für einen überwachten Mäher lohnt es sich, das
-einzuschalten.
+einzuschalten. **v2.8.1 schaltet beide einmalig für dich ein** (Home Assistant bestätigt die Änderung), und der
+Tab „Updates“ des Toolkits zeigt beide Schalter, damit du sie wieder ausschalten kannst.
 
 Add-on-Updates sind Sache des Supervisors, der bereits weiß, wie er sie sicher durchführt, deshalb versucht das
 Toolkit hier nicht, sich selbst zu aktualisieren.

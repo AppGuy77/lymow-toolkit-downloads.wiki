@@ -28,9 +28,11 @@ Cliquez dessus pour voir ce qui a changé, puis sur **Mettre à jour maintenant*
 Vous le verrez s'arrêter, s'installer et revenir — la page se recharge toute seule une fois terminé. Cela
 prend environ une minute.
 
-**Il ne se met jamais à jour pendant que la tondeuse travaille.** Si la tondeuse est en tonte, en pause, en
-accostage ou en retour à la station, la mise à jour attend qu'elle soit à la station ou en veille. Une mise à
-jour automatique qui aurait dû s'exécuter pendant une tonte est reportée, pas ignorée.
+**Il ne se met jamais à jour pendant qu'une tondeuse travaille.** Si **l'une** des tondeuses du compte est en tonte, en pause,
+en accostage ou en retour à la station, la mise à jour attend qu'elles soient toutes à la station ou en veille — toutes les tondeuses
+depuis la v2.8.1, pas seulement celle affichée à l'écran. Une mise à jour automatique qui aurait dû s'exécuter pendant une tonte est
+reportée, pas ignorée. Sous Linux et macOS, la mise à jour installe les paquets de la nouvelle version avant de remplacer le moindre
+fichier (v2.8.1) ; si cela échoue, elle s'arrête en indiquant la raison et l'ancienne version continue de fonctionner.
 
 ## L'onglet Mises à jour
 
@@ -41,7 +43,7 @@ section à l'intérieur des Réglages — pour qu'il soit facile à trouver. Tou
 |---|---|
 | **Rechercher des mises à jour** | Vérifie tout de suite, au lieu d'attendre la prochaine vérification programmée |
 | **Fréquence** | Toutes les quelques heures, tous les jours, toutes les semaines, tous les mois — ou jamais |
-| **Installer les mises à jour automatiquement** | Désactivé par défaut. Installe à l'heure que vous choisissez |
+| **Installer les mises à jour automatiquement** | Installe à l'heure que vous choisissez. **La v2.8.1 l'active une fois pour chaque installation**, avec un avis — désactivez-le ici et il reste désactivé |
 | **Installer à** | L'heure de la journée pour les installations automatiques — choisissez un moment où la tondeuse est normalement à la station |
 | **Version de retour** | Revenir à une version antérieure |
 
@@ -108,7 +110,10 @@ C'est idempotent — il réutilise votre connexion et vos sauvegardes, met à jo
 ## Docker
 
 Le Toolkit affiche l'avis, mais un conteneur ne peut pas se remplacer lui-même — il faudrait pour cela accéder
-au socket Docker, ce qui équivaut à root sur l'hôte. Mettez-le à jour de la manière habituelle :
+au socket Docker, ce qui équivaut à root sur l'hôte. **Pour les mises à jour automatiques**, l'onglet Mises à jour propose
+**Activer les mises à jour automatiques** avec des étapes numérotées et des boutons Copier *(v2.8.1)* : un bloc compose pour la
+variante maintenue de Watchtower (`nickfedor/watchtower`) qui met à jour uniquement le conteneur `lymow-toolkit` à 3 h du matin
+dans votre fuseau horaire. Sinon, mettez-le à jour de la manière habituelle :
 
 ```bash
 docker compose pull
@@ -150,7 +155,8 @@ version est disponible. Cliquez dessus — c'est tout.
 
 **Pour mettre à jour automatiquement**, activez **Mise à jour automatique** sur cette même page du module
 complémentaire. **Chien de garde**, juste à côté, redémarre le module s'il s'arrête un jour — utile à activer
-pour une tondeuse sous surveillance.
+pour une tondeuse sous surveillance. **La v2.8.1 active les deux une fois** pour le module complémentaire (Home Assistant
+le confirme), et l'onglet Mises à jour du Toolkit affiche les deux interrupteurs.
 
 Les mises à jour des modules complémentaires relèvent du Supervisor, qui sait déjà les faire en toute sécurité :
 le Toolkit n'essaie donc pas de s'en charger lui-même.

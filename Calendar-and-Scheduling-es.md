@@ -100,6 +100,11 @@ calendario, **te avisa cuando una se solapa con un corte del toolkit** y puede *
 de la aplicación oficial por ti. Eso evita el clásico problema de dos programadores peleándose por el mismo
 robot.
 
+*(v2.8.1)* Al abrir el calendario se vuelven a leer del robot, y una línea bajo el calendario indica cuándo se
+leyeron por última vez (**📱 Programaciones de la aplicación oficial: leídas del robot hace 2 min**). **Cancelar cortes que no inició
+el Toolkit** (Avisos y errores) nunca cancela un corte que haya iniciado una de estas programaciones — consulta
+**[Protecciones de seguridad](Safety-Guards-and-Auto-Recovery-es)**.
+
 ## 🔁 Cortar de nuevo
 
 En cualquier corte del calendario, **Cortar de nuevo** o bien vuelve a ejecutar esas mismas zonas **ahora mismo**, o bien

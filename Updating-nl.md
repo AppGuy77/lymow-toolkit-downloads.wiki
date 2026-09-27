@@ -28,9 +28,11 @@ Klik erop om te zien wat er is veranderd, en daarna op **Nu bijwerken** (Windows
 Je ziet hem stoppen, installeren en terugkomen — de pagina herlaadt zichzelf als het klaar is. Het duurt
 ongeveer een minuut.
 
-**Het wordt nooit bijgewerkt terwijl de maaier bezig is.** Als de maaier aan het maaien is, gepauzeerd is, naar het laadstation gaat of
-terugkeert, wacht de update tot hij in het laadstation staat of inactief is. Een automatische update die
-tijdens een maaibeurt zou hebben gedraaid, wordt uitgesteld, niet overgeslagen.
+**Het wordt nooit bijgewerkt terwijl er een maaier bezig is.** Als **ook maar één** maaier op het account aan het maaien is, gepauzeerd is,
+naar het laadstation gaat of terugkeert, wacht de update tot ze allemaal in het laadstation staan of inactief zijn — sinds v2.8.1 geldt dat
+voor elke maaier, niet alleen voor die op het scherm. Een automatische update die tijdens een maaibeurt zou hebben gedraaid, wordt uitgesteld, niet
+overgeslagen. Op Linux en macOS installeert de update de pakketten van de nieuwe versie voordat er een bestand wordt vervangen
+(v2.8.1); lukt dat niet, dan stopt hij met de reden erbij en blijft de oude versie draaien.
 
 ## Het tabblad Updates
 
@@ -40,7 +42,7 @@ Vanaf **v2.7.1** is Updates **een eigen tabblad**, naast Overzicht, Afstandsbedi
 |---|---|
 | **Controleren op updates** | Nu meteen kijken, in plaats van te wachten op de volgende geplande controle |
 | **Hoe vaak** | Uren, dagen, wekelijks, maandelijks — of nooit |
-| **Updates automatisch installeren** | Standaard uit. Installeert op een tijdstip dat jij kiest |
+| **Updates automatisch installeren** | Installeert op een tijdstip dat jij kiest. **v2.8.1 zet dit eenmalig aan voor elke installatie**, met een melding — zet je het hier uit, dan blijft het uit |
 | **Installeren om** | Het tijdstip van de dag voor automatische installaties — kies er een waarop de maaier normaal in het laadstation staat |
 | **Versie om naar terug te draaien** | Terug naar een eerdere versie |
 
@@ -104,7 +106,10 @@ Het is idempotent — het hergebruikt je login en back-ups, werkt de app bij en 
 ## Docker
 
 De Toolkit toont de melding, maar een container kan zichzelf niet vervangen — daarvoor zou toegang tot
-de Docker-socket nodig zijn, en dat is root op de host. Werk hem op de normale manier bij:
+de Docker-socket nodig zijn, en dat is root op de host. **Voor automatische updates** heeft het tabblad Updates
+**Automatische updates aanzetten**, met genummerde stappen en knoppen om te kopiëren *(v2.8.1)*: een compose-blok voor de
+onderhouden Watchtower-fork (`nickfedor/watchtower`) die alleen de container `lymow-toolkit` bijwerkt, om 3:00 uur 's nachts
+in jouw tijdzone. Werk hem anders op de normale manier bij:
 
 ```bash
 docker compose pull
@@ -143,8 +148,10 @@ Je map `./data` blijft door dit alles onaangetast.
 Home Assistant toont een knop **Update** op de pagina van de add-on als er een nieuwe versie is. Klik
 erop — dat is het hele proces.
 
-**Om automatisch bij te werken**, zet je **Auto update** aan op diezelfde add-on-pagina. **Watchdog**,
+**Om automatisch bij te werken**, zet je **Automatisch bijwerken** aan op diezelfde add-on-pagina. **Watchdog**,
 ernaast, herstart de add-on als die ooit stopt — de moeite waard om aan te zetten voor een maaier die wordt bewaakt.
+**v2.8.1 zet ze allebei eenmalig aan** voor de add-on (Home Assistant bevestigt het), en het tabblad Updates van de Toolkit
+toont beide schakelaars.
 
 Add-on-updates zijn van Supervisor, die al weet hoe ze veilig moeten, dus de Toolkit
 probeert het niet zelf te doen.

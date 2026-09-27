@@ -107,6 +107,8 @@ Toolkit rāda ⚠️ savā galvenē.
 
 Lai atjauninātu, neko nespiežot, ieslēdziet **Auto update** papildinājuma lapā. **Watchdog**
 blakus tam restartē papildinājumu, ja tas kādreiz apstājas — vērts ieslēgt, ja pļāvējs tiek uzraudzīts.
+**v2.8.1 abus vienreiz ieslēdz** jūsu vietā (Home Assistant apstiprina izmaiņu), un Toolkit
+cilnē «Atjauninājumi» redzami abi slēdži, lai jūs tos varētu atkal izslēgt.
 
 Papildinājumu atjaunināšana ir Supervisor ziņā, kas jau prot to darīt droši, tāpēc Toolkit
 šeit nemēģina atjaunināt pats sevi.

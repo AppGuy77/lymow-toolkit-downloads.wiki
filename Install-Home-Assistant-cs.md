@@ -107,6 +107,8 @@ Toolkit zobrazí ⚠️ ve svém záhlaví.
 
 Chcete-li aktualizovat bez jakéhokoli klikání, zapněte na stránce doplňku **Auto update**. **Watchdog**
 vedle něj doplněk restartuje, pokud by se někdy zastavil — u sledované sekačky se vyplatí ho mít zapnutý.
+**Verze v2.8.1 obojí jednou zapne** za vás (Home Assistant změnu potvrdí) a karta Aktualizace
+v Toolkitu zobrazuje oba přepínače, takže je můžete zase vypnout.
 
 Aktualizace doplňků patří Supervisoru, který už umí provádět je bezpečně, takže Toolkit
 se zde sám neaktualizuje.

@@ -7,7 +7,9 @@
 menevät huonoiksi, ja kuittaa viat ja jatkaa, kun kyse on jokapäiväisistä vääristä hälytyksistä.
 
 Määritä kaikki kohdassa **[Asetukset](Settings-Tab-fi)**. Jokaisella vaihtoehdolla on **?**-hover, joka selittää sen
-selkokielellä, ja jokaisen osan voi kytkeä päälle tai pois erikseen.
+selkokielellä, ja jokaisen osan voi kytkeä päälle tai pois erikseen. Kun leikkureita on useampi kuin yksi,
+Varoitukset ja virheet -osion ylimpänä oleva **Samat asetukset kaikille leikkureille** *(v2.8.1)* antaa kaikille leikkureille
+yhteiset asetukset; kun se on pois päältä, valitset luettelosta leikkurit, joita olet muuttamassa, ja jokainen tallennus nimeää ne.
 
 > ### ⚠️ Lue tämä, ennen kuin luotat mihinkään näistä
 > - **Se toimii vain silloin, kun toolkit on käynnissä.** Juuri siksi aina päällä oleva
@@ -166,6 +168,10 @@ aivan latausasemalla, ja ilman suoja-aluetta leikkuri ei koskaan pääsisi läht
 
 Jokainen keskeytys ja jatko **kirjataan sen hetkisen sijainnin ja tarkkuuden kanssa**.
 
+**Sinun sanasi ratkaisee aina** *(v2.8.1)*: kun painat **Peruuta**, **Keskeytä** tai **Latausasemalle** RTK- tai yhteysvahdin
+oman keskeytyksen aikana, vahti päästää irti — se ei jatka leikkuuta myöhemmin, kun signaali palaa. Tapahtumaloki
+kertoo sen (”Vahdin automaattinen jatko peruttu”).
+
 ## 📡 RTK-yhteysvahti
 
 **Erillinen, itsenäinen** vahti, joka keskeyttää leikkuun heti kun **radioyhteys RTK-
@@ -242,6 +248,28 @@ leikkuria, joka menettää paikannuksensa puun alla muutamaksi minuutiksi, ei hy
 
 Sen kytkin ja uudelleenyritysten määrä ovat muiden RTK-säätimien kanssa, kohdassa **Tarkkuuskartta** kartalla — ei
 Varoitukset ja virheet -listassa.
+
+## 🚫 Peruuta leikkuut, joita Toolkit ei aloittanut *(v2.8.1)*
+
+Oletuksena pois, kohdassa Varoitukset ja virheet. Kun se on päällä, **uusi** leikkuu, jonka joku aloitti käsin virallisesta
+sovelluksesta tai leikkurin omalla painikkeella tai jonka tilin toinen Toolkit aloitti, lopetetaan sekunneissa, ja **Peruutuksen jälkeen**
+määrää, mitä leikkuri tekee: **Lähetä se latausasemalle** (työ hylätään, joten Lataa ja jatka ei voi lähettää sitä
+takaisin ulos) tai **Jätä se siihen, mihin pysähtyi**. Toolkit saa tiedon aloituksesta Lymow'n omasta ”leikkuu aloitettu”
+-viestistä, myös silloin, kun sen yhteys on katkaistu pilviliikenteen säästämiseksi.
+
+Leikkuuta ei **koskaan** peruuteta, kun:
+- tämä Toolkit aloitti sen (painikkeet, sen omat aikataulut, Laivastotila, monikarttaleikkuu, Home Assistant tämän Toolkitin kautta);
+- leikkuri jatkaa latauksen jälkeen (Lataa ja jatka) tai keskeytyksestä;
+- sen aloitti **virallisessa sovelluksessa tehty aikataulu** — Toolkit lukee nuo aikataulut leikkurista ja kuuntelee
+  myös Lymow'n ”Aikataulutettu leikkuu aloitettu” -viestiä, lukee aikataululuettelon uudelleen ennen kuin peruuttaa mitään,
+  eikä peruuta lainkaan, jos se ei pysty lukemaan sitä.
+
+Tapahtumaloki kertoo, mitä tapahtui (”🚫 Leikkuu peruutettu — Toolkit ei aloittanut sitä” ja sen jälkeen, vahvistiko leikkuri
+sen), ja ilmoitusluettelossa on oma **Leikkuu peruutettu** -rivinsä. Jätä se pois päältä, jos aloitat leikkuita käsin
+virallisesta sovelluksesta tai jaat tilin toisen Toolkitin tai Home Assistant -lisäosan kanssa.
+
+**Automaattinen palautuminen ei koskaan käynnistä leikkuria uudelleen latausasemalla** *(v2.8.1)*: vika, jonka leikkuri
+ilmoittaa ollessaan latausasemalla, jätetään sinun hoidettavaksesi, vaikka akku olisi täynnä.
 
 ## Mitä kirjataan
 

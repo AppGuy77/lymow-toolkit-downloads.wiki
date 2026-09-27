@@ -82,6 +82,11 @@ Minden ütemezett feladat viheti saját vágásmagasságát, nyírási sebesség
 
 A Toolkit **beolvassa a hivatalos Lymow-alkalmazásban készített ütemezéseket**, megjeleníti őket a naptáron, **figyelmeztet, ha egyikük ütközik egy Toolkit-nyírással**, és **törölni** is tud egy hivatalos alkalmazásbeli ütemezést Ön helyett. Ez elkerüli azt a klasszikus gondot, hogy két ütemező küzd ugyanazért a fűnyíróért.
 
+*(v2.8.1)* A naptár megnyitása újra kiolvassa őket a fűnyíróból, és a naptár alatti sor megmutatja, mikor történt
+az utolsó kiolvasás (**📱 Hivatalos alkalmazás ütemezései: 2 perce kiolvasva a fűnyíróból**). A **Nem a Toolkit által
+indított nyírások megszakítása** (Figyelmeztetések és hibák) soha nem szakít meg olyan nyírást, amelyet ezen ütemezések egyike indított — lásd:
+**[Biztonsági védelmek](Safety-Guards-and-Auto-Recovery-hu)**.
+
 ## 🔁 Nyírás újra
 
 A naptár bármelyik nyírásán a **Nyírás újra** vagy **most azonnal** újrafuttatja ugyanazokat a zónákat, vagy megnyitja az ütemezőt, **előre kitöltve** az adott nyírás zónáival és beállításaival.

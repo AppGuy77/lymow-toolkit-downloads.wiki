@@ -7,7 +7,9 @@
 werden, und löscht Fehler und setzt fort, wenn es sich um die alltäglichen Fehlalarme handelt.
 
 Alles davon stellst du in den **[Einstellungen](Settings-Tab-de)** ein. Jede Option hat einen **?**-Hover, der sie
-in verständlichem Deutsch erklärt, und jeder Teil lässt sich unabhängig ein- oder ausschalten.
+in verständlichem Deutsch erklärt, und jeder Teil lässt sich unabhängig ein- oder ausschalten. Bei mehr als einem Mäher
+gibt **Gleiche Einstellungen für alle Mäher** oben in „Warnungen & Fehler“ *(v2.8.1)* jedem Mäher denselben Satz
+dieser Einstellungen; ist es aus, wählst du die Mäher, die du änderst, aus einer Liste aus, und jedes Speichern nennt sie.
 
 > ### ⚠️ Lies das, bevor du dich auf irgendetwas davon verlässt
 > - **Es funktioniert nur, solange das Toolkit läuft.** Deshalb ist der dauerhafte
@@ -168,6 +170,10 @@ Ladestation ist der Fix normalerweise schlecht, und ohne die Toleranz könnte de
 
 Jede Pause und jede Fortsetzung wird **mit Position und Präzision** zu diesem Zeitpunkt protokolliert.
 
+**Du hast immer Vorrang** *(v2.8.1)*: Drückst du **Abbrechen**, **Pausieren** oder **Ladestation**, während der RTK-Präzisions- oder
+-Verbindungsschutz seine eigene Pause hält, lässt der Schutz los — er setzt den Mäher später nicht fort, wenn das Signal zurückkommt. Das
+Ereignisprotokoll vermerkt das („Schutz setzt nicht mehr automatisch fort“).
+
 ## 📡 RTK-Verbindungsschutz
 
 Ein **separater, unabhängiger** Schutz, der den Mähvorgang in dem Moment pausiert, in dem die **Funkverbindung
@@ -246,6 +252,28 @@ also nicht nach drei Versuchen abgeschrieben.
 
 Sein Schalter und seine Wiederholungsanzahl liegen bei den anderen RTK-Einstellungen, in der
 **Präzisions-Heatmap** auf der Karte — nicht in der Liste Warnungen & Fehler.
+
+## 🚫 Nicht vom Toolkit gestartete Mähvorgänge abbrechen *(v2.8.1)*
+
+Standardmäßig aus, unter „Warnungen & Fehler“. Ist es an, wird ein **neuer** Mähvorgang, der von Hand in der offiziellen App, mit
+der eigenen Taste des Mähers oder von einem anderen Toolkit mit demselben Konto gestartet wurde, innerhalb von Sekunden beendet, und
+**Nach dem Abbrechen** legt fest, was der Mäher tut: **Zur Ladestation schicken** (der Auftrag wird aufgegeben, sodass Aufladen &
+Fortsetzen ihn nicht wieder hinausschicken kann) oder **Stehen lassen, wo er anhielt**. Das Toolkit erfährt vom Start über Lymows
+eigene Nachricht „Mähvorgang gestartet“, sogar während es die Verbindung getrennt hat, um Cloud-Verkehr zu sparen.
+
+Er wird **nie** abgebrochen, wenn:
+- dieses Toolkit ihn gestartet hat (Schaltflächen, seine eigenen Zeitpläne, Flottenmodus, Multi-Karte, Home Assistant über dieses Toolkit);
+- der Mäher nach dem Laden (Aufladen & Fortsetzen) oder nach einer Pause weitermacht;
+- ein **in der offiziellen App erstellter Zeitplan** ihn gestartet hat — das Toolkit liest diese Zeitpläne vom Mäher, achtet außerdem
+  auf Lymows Nachricht „Geplanter Mähvorgang gestartet“, liest die Zeitplanliste erneut, bevor es etwas abbricht,
+  und bricht gar nicht ab, wenn es sie nicht lesen kann.
+
+Das Ereignisprotokoll hält fest, was passiert ist („🚫 Mähvorgang abgebrochen — nicht vom Toolkit gestartet“, danach, ob der Mäher
+es bestätigt hat), und die Benachrichtigungsliste hat eine eigene Zeile **Mähvorgang abgebrochen**. Lass es aus, wenn du Mähvorgänge
+von Hand in der offiziellen App startest oder das Konto mit einem zweiten Toolkit oder dem Add-on für Home Assistant teilst.
+
+**Die Auto-Wiederaufnahme startet einen Mäher an seiner Ladestation nie neu** *(v2.8.1)*: Einen Fehler, den der Mäher im angedockten
+Zustand meldet, überlässt sie dir, selbst bei vollem Akku.
 
 ## Was protokolliert wird
 

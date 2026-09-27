@@ -71,13 +71,36 @@ En rad per **ändring** av laddningstillstånd, aldrig en per avläsning, så en
 fyller inte filen. Registreringen är på som standard: den läser data som klipparen redan skickar, så den medför ingen
 extra molnanvändning. Det finns ett reglage för att stoppa nya rader och en 🗑 för att rensa historiken.
 
+## ☁️ Molntrafik 🧰 *(v2.8.1)*
+
+Hur mycket Toolkit pratar med den här klipparen via Lymow-molnet:
+
+- **Meddelanden skickade den senaste timmen.**
+- **Läge** — vad Toolkit gör just nu, på en rad:
+  - **I viloläge** — frånkopplad, inget skickas, som den officiella appen när den är stängd; Lymows nästa meddelande väcker den.
+  - **Stannad** — inget att fånga upp, inget skickas; i viloläge inom en minut.
+  - **Laddar** — batteriet läses av var 5:e minut för din avisering *Fulladdad*.
+  - **Klipper** — ett meddelande var 30:e sekund (klipparen rapporterar sin position och status på egen hand); med en
+    värmekarta på: varje RTK-avläsning som klipparens mottagare gör; med bara en vakt på: en var 15:e sekund.
+  - **Den här sidan är öppen** — status var 3:e sekund, och målningen av klippt yta var 3:e sekund medan den klipper.
+  - **Svarar inte** — klipparen svarar inte (avstängd, ingen signal): ett meddelande i minuten, i viloläge efter
+    5 minuter om ingen tittar.
+- **Senaste svar från klipparen** och **Anslutning** — ansluten eller i viloläge, och varför den hålls ansluten (”ett
+  schema i Toolkit ska snart köras”, ”en vakt väntar på att återuppta klippningen”, …).
+
+När klipparen står stilla utan något att fånga upp kopplar Toolkit från en minut senare och ansluter igen i samma
+ögonblick som Lymow säger att klipparen startade, återupptog eller stannade på grund av ett fel, när du öppnar sidan
+eller skickar ett kommando, före ett schema i Toolkit och för kameran. **Förbli ansluten hela tiden** (Inställningar →
+Fjärrstyrning & anslutning) håller det anslutet, som förut. Viloläge är inte ”offline” för Home Assistant, som
+behåller de senaste värdena.
+
 ## Händelselogg 🧰
 
 En daterad historik över allt som spelade roll:
 
 - Varje **ändring i vad klipparen gör** — startad, återupptagen, pausad, på väg hem, dockad,
   laddar, fulladdad, väntar, fjärrstyrning, uppdaterar — och **vem som orsakade den**: den del av
-  Toolkit som skickade kommandot (vilken knapp, regel eller vakt), eller **inte beordrat av Toolkit** när
+  Toolkit som skickade kommandot (vilken knapp, regel eller vakt), eller **inte begärt av Toolkit** när
   den officiella appen, ett annat Toolkit på samma konto eller klipparen själv gjorde det. En start som klipparens
   eget schema gjorde anges som sådan när klipparen rapporterar det. *(v2.8.0)*
 - Rader för start, återupptagning och slut **namnger zonerna** — ”2 av 5 zoner”, ”alla 5 zoner” eller ”zonerna inte
@@ -90,6 +113,13 @@ En daterad historik över allt som spelade roll:
 - **Anslutningshändelser** — tappade länkar, återanslutningar och kontokonflikter (”en annan app
   använder det här kontot”).
 - **Byten av RTK-bas**, med de sista 4 tecknen i varje serienummer och vem som bytte den.
+- *(v2.8.1)* **📤 Skickat till klipparen** — varje kommando som Toolkit skickar, med vad som skickade det, så att
+  ”inte begärt av Toolkit” kan kontrolleras mot listan. Varje ändring i vad klipparen gör registreras nu när den
+  sker (inte bara de som en regelbunden kontroll fångade), körning av klipparen från fliken Fjärrstyrning tillskrivs
+  Toolkit, en klippning som klipparens eget schema startade namnges varje gång, och en start som klipparen
+  meddelar en stund senare får en uppföljningsrad.
+- *(v2.8.1)* Raderna **Lymows egna meddelanden** (📲 ”Klippningen har startat…”), **Varningar och fel sparade** och **Avbryt
+  klippningar som Toolkit inte startade: på/av**, samt raderna **😴 Frånkopplad / ⏰ Återansluten** med orsaken.
 
 Varje rad har både sitt **datum** och sitt klockslag.
 

@@ -64,6 +64,8 @@ Home Assistant komunikuje s takovými zařízeními přes MQTT, takže potřebuj
   které otevře stránku doplňku v novém okně; přepínač zůstává zašedlý, dokud Mosquitto neběží, a pak se sám
   aktivuje bez obnovení stránky. Jakmile je zapnutý, doplněk si vezme přihlášení k brokeru ze Supervisoru Home Assistantu
   a sám přidá integraci MQTT, oblast Trávník i přehled. Žádná adresa, žádné heslo, žádný přístupový token.
+  Pokud se Mosquitto později zastaví, nastavení vám řekne, ať ho spustíte (nebo nainstalujete) v Nastavení → Doplňky →
+  Mosquitto broker — Home Assistant nedovolí doplňku spouštět jiné doplňky *(v2.8.1)*.
 - **Na Windows, Dockeru, Linuxu nebo macOS:** otevřete nad přepínačem **Adresa Home Assistantu a přístupový token** a nejprve
   je zadejte (token získáte ve svém profilu Home Assistantu → Zabezpečení → Dlouhodobé přístupové tokeny). Přepínač
   pak vše nastaví a tam, kde váš Home Assistant má doplňky, přes tento token Mosquitto nainstaluje a spustí.
@@ -133,10 +135,12 @@ Oznámení nezávisí na protokolu událostí: odesílají se, i když je „Pro
 
 ## Vypnutí
 
-Vypněte **Zapnout Home Assistant a automatizace**. Publikování se zastaví a seznam vám umožní zvolit, co odebrat: zařízení
-sekaček a jejich entity a přehledy s oblastí Trávník (obojí ve výchozím stavu zaškrtnuté). Integrace MQTT,
-její přihlášení a broker Mosquitto se nabízejí jen tehdy, když nic jiného v Home Assistantu MQTT nepoužívá, a ve výchozím stavu
-nejsou zaškrtnuté — cizí most Zigbee nebo senzory nikdy neodejdou s Toolkitem. Vaše nastavení a token zůstávají, takže
+Vypněte **Zapnout Home Assistant a automatizace**. Publikování se zastaví a seznam vám umožní zvolit, co odebrat:
+zařízení sekaček a jejich entity a přehledy s oblastí Trávník (obojí ve výchozím stavu zaškrtnuté). Integrace MQTT,
+její přihlášení a broker Mosquitto se nabízejí jen tehdy, když nic jiného v Home Assistantu MQTT nepoužívá, a ve
+výchozím stavu nejsou zaškrtnuté — cizí most Zigbee nebo senzory nikdy neodejdou s Toolkitem. Na doplňku se samotný
+Mosquitto odebírá v Nastavení → Doplňky: Home Assistant nedovolí doplňku odebírat jiné doplňky, takže to seznam
+uvádí *(v2.8.1)*. Vaše nastavení a token zůstávají, takže
 opětovné zapnutí je jedno kliknutí. Vypnuto zůstává vypnuto, i na doplňku.
 
 ## Potíže?

@@ -65,6 +65,8 @@ Home Assistant se comunica con dispositivos como este por MQTT, así que necesit
   interruptor y abre la página del complemento en una ventana nueva; el interruptor sigue en gris hasta que Mosquitto esté en marcha, y entonces
   se activa por sí solo sin recargar. Una vez activado, el complemento toma el acceso al broker del Supervisor de Home Assistant y
   añade por sí solo la integración MQTT, el área Césped y el panel. Sin dirección, sin contraseña, sin token de acceso.
+  Si más adelante Mosquitto se detiene, la configuración te indica que lo inicies (o lo instales) en Ajustes → Complementos → Mosquitto broker:
+  Home Assistant no permite que un complemento inicie otros complementos *(v2.8.1)*.
 - **En Windows, Docker, Linux o macOS:** abre **Dirección de Home Assistant y token de acceso** encima del interruptor e introdúcelos
   primero (el token sale de tu perfil de Home Assistant → Seguridad → Tokens de acceso de larga duración). El interruptor
   lo configura entonces todo, instalando y arrancando Mosquitto a través de ese token cuando tu Home Assistant tiene complementos.
@@ -137,7 +139,9 @@ Las notificaciones no dependen del registro de eventos: se envían aunque «Regi
 Desactiva **Activar Home Assistant y automatizaciones**. La publicación se detiene y una lista te deja elegir qué eliminar: los
 dispositivos de robot y sus entidades, y los paneles y el área Césped (ambos marcados por defecto). La integración MQTT,
 su acceso y el broker Mosquitto solo se ofrecen cuando nada más en Home Assistant usa MQTT, y vienen desmarcados
-por defecto — el puente Zigbee o los sensores de otra persona nunca se van con el Toolkit. Tus ajustes y tu token se conservan, así que
+por defecto — el puente Zigbee o los sensores de otra persona nunca se van con el Toolkit. En el complemento, el propio Mosquitto
+se elimina desde Ajustes → Complementos: Home Assistant no permite que un complemento elimine otros complementos, así que la lista
+lo indica *(v2.8.1)*. Tus ajustes y tu token se conservan, así que
 volver a activarlo es un solo clic. Desactivado se queda desactivado, también en el complemento.
 
 ## ¿Problemas?

@@ -27,8 +27,8 @@ um ❌ com o que fazer em cada uma:
 4. **Não dentro do Home Assistant.** A partir do add-on, abra antes a ligação remota.
 
 A página mostra apenas o que se aplica ao dispositivo em que está: um telemóvel vê o seu próprio cartão para ligar e a
-lista de telemóveis; um computador vê o **QR para configurar um telemóvel**, o endereço, o interruptor de computador e —
-só enquanto os navegadores de computador estiverem permitidos — o seu próprio cartão **Este computador**.
+lista de telemóveis; um computador vê o **QR para configurar um telemóvel**, o endereço e o seu próprio cartão **Este
+computador**.
 
 Quando as quatro estiverem ✅, toque em **Ligar para este telemóvel**. O telemóvel pergunta uma vez se o Toolkit pode
 mostrar notificações; responda Permitir. Esse telemóvel passa a aparecer em **Telemóveis que recebem notificações**, e
@@ -36,9 +36,27 @@ o canal liga-se.
 
 ## O que recebe, e onde o escolher
 
-As **mesmas 31 mensagens curtas** do canal do Home Assistant, da mesma lista: **Que
+As **mesmas mensagens curtas** do canal do Home Assistant, da mesma lista: **Que
 notificações → Escolher…** abre todas as mensagens, cada uma com o seu interruptor e um botão **Testar**. **Enviar
 teste** na página envia um teste a todos os telemóveis da lista e reporta o que cada um respondeu.
+
+**Como terminou um trabalho** vem do próprio relatório de fim de tarefa do robô *(v2.8.1)*: **Trabalho concluído** só quando o
+robô diz que o concluiu, **Trabalho cancelado** quando foi cancelado, **Trabalho terminado** quando o robô não enviou relatório.
+**A regressar para recarregar** só é enviado quando o robô está no seu próprio nível de bateria de regresso; uma ida para casa depois
+de um cancelamento ou por causa da chuva é simplesmente **A acoplar**.
+
+## As próprias mensagens da Lymow *(v2.8.1)*
+
+As mensagens que a aplicação oficial Lymow recebe — **corte iniciado**, **chuva**, **falhas de carregamento** e as restantes — também
+chegam aqui, pelo canal que estiver ligado, com o nome do robô como título e nas próprias palavras da Lymow. Cada evento é
+**uma** notificação: quando a Lymow envia uma mensagem sobre alguma coisa, a mensagem do próprio Toolkit para o mesmo evento
+não é enviada também. Não há um interruptor separado — as notificações estão ligadas ou desligadas.
+
+Para isso, o Toolkit mantém o **nível de notificações da Lymow** do seu robô em **Todos** (Definições → Acesso pelo telemóvel e
+notificações → **Notificações da própria Lymow**). É a mesma definição da aplicação oficial, por isso ambas mostram sempre
+o mesmo valor, e está aí bloqueada porque o Toolkit também usa estas mensagens para acordar e agir (consulte
+**[Dados avançados](Advanced-Data-Tab-pt)** → Tráfego na nuvem). O que chega ao seu telemóvel continua a ser escolhido em **Que
+notificações**.
 
 ## As regras
 
@@ -48,11 +66,10 @@ teste** na página envia um teste a todos os telemóveis da lista e reporta o qu
   telemóveis numa casa.
 - **Um telemóvel que limpe os dados do navegador ou apague o ícone** é retirado da lista por si na
   primeira vez que uma mensagem não lhe chega, e a lista diz porquê. Volte a ligar a partir desse telemóvel.
-- **Permitir navegadores de computador** deixa que o Chrome, o Edge ou o Firefox de um PC as recebam também,
-  sem passo de instalação. Desligado por predefinição; os PCs que já estão na lista são ignorados enquanto
-  estiver desligado. A partir da **v2.7.1** o interruptor faz efeito no momento em que o liga — ligue-o e
-  depois **Ligar para este computador** — e um navegador que bloqueia push (o Brave, por exemplo) di-lo, com
-  o que mudar, em vez de falhar em silêncio.
+- **Também computadores.** O Chrome, o Edge ou o Firefox de um PC podem recebê-las sem passo de instalação: prima
+  **Ligar para este computador** nesse computador. Desde a **v2.8.1** não há um interruptor separado para os
+  navegadores de computador. Um navegador que bloqueia push (o Brave, por exemplo) di-lo, com o que mudar, em vez de
+  falhar em silêncio.
 - **Endereço para os telemóveis.** A ligação remota, ou **O meu próprio endereço https** se corre o seu próprio https à
   frente do Toolkit (um proxy inverso com um certificado real). Um endereço http simples é recusado —
   o telemóvel também o recusaria.
@@ -63,7 +80,9 @@ teste** na página envia um teste a todos os telemóveis da lista e reporta o qu
 - **«As notificações estão bloqueadas para este site».** Respondeu Não permitir uma vez. Permita-as nas
   definições do navegador do telemóvel para o endereço do Toolkit e depois volte.
 - **Um telemóvel deixou de receber mensagens.** Veja a sua linha: uma mensagem que não pôde ser entregue mostra
-  aí o motivo. Se a linha desapareceu, o telemóvel largou a sua subscrição — volte a ligar a partir desse
+  aí o motivo. Se o serviço de push recusou a subscrição do telemóvel (a Apple diz
+  *VapidPkHashMismatch*), o telemóvel renova-a sozinho da próxima vez que abrir o Toolkit a partir do ícone
+  *(v2.8.1)*. Se a linha desapareceu, o telemóvel largou a sua subscrição — volte a ligar a partir desse
   telemóvel.
 - **O iPhone não mostra nada.** Confirme que abriu o Toolkit a partir do ícone do ecrã principal e que o
   ícone foi adicionado a partir da ligação remota https (um ícone adicionado a partir do endereço de casa http não consegue receber

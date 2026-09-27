@@ -65,6 +65,8 @@ Home Assistant parla con dispositivi come questo via MQTT, quindi ha bisogno di 
   l'interruttore e apre la pagina del componente aggiuntivo in una nuova finestra; l'interruttore resta grigio finché Mosquitto non è in esecuzione, poi si
   attiva da solo senza ricaricare. Una volta attivo, il componente aggiuntivo prende l'accesso al broker dal Supervisor di Home Assistant,
   e aggiunge da solo l'integrazione MQTT, l'area Prato e la dashboard. Nessun indirizzo, nessuna password, nessun token di accesso.
+  Se in seguito Mosquitto si ferma, la configurazione dice di avviarlo (o installarlo) in Impostazioni → Componenti aggiuntivi → Mosquitto broker — Home
+  Assistant non permette a un componente aggiuntivo di avviare altri componenti aggiuntivi *(v2.8.1)*.
 - **Su Windows, Docker, Linux o macOS:** apri **Indirizzo Home Assistant e token di accesso** sopra l'interruttore e inseriscili
   prima (il token viene dal tuo profilo Home Assistant → Sicurezza → Token di accesso a lunga durata). L'interruttore
   configura poi tutto, installando e avviando Mosquitto tramite quel token quando il tuo Home Assistant ha i componenti aggiuntivi.
@@ -137,7 +139,9 @@ Le notifiche non dipendono dal registro eventi: vengono inviate anche con «Regi
 Disattiva **Abilita Home Assistant e automazioni**. La pubblicazione si ferma e un elenco ti fa scegliere cosa rimuovere: i
 dispositivi robot e le loro entità, e le dashboard e l'area Prato (entrambi spuntati per impostazione predefinita). L'integrazione MQTT,
 il suo accesso e il broker Mosquitto vengono proposti solo quando nient'altro in Home Assistant usa MQTT, e non sono spuntati
-per impostazione predefinita — il bridge Zigbee o i sensori di qualcun altro non se ne vanno mai con il Toolkit. Le tue impostazioni e il token vengono conservati, quindi
+per impostazione predefinita — il bridge Zigbee o i sensori di qualcun altro non se ne vanno mai con il Toolkit. Sul componente aggiuntivo,
+Mosquitto stesso si rimuove da Impostazioni → Componenti aggiuntivi: Home Assistant non permette a un componente aggiuntivo di rimuovere altri
+componenti aggiuntivi, quindi l'elenco lo dice *(v2.8.1)*. Le tue impostazioni e il token vengono conservati, quindi
 riattivare è un solo clic. Disattivo resta disattivo, anche sul componente aggiuntivo.
 
 ## Problemi?

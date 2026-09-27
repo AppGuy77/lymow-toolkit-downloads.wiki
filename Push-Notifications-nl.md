@@ -27,8 +27,8 @@ een ❌ met wat je moet doen:
 4. **Niet binnen Home Assistant.** Open vanuit de add-on in plaats daarvan de link voor onderweg.
 
 De pagina toont alleen wat past bij het apparaat waarop je zit: een telefoon ziet zijn eigen aanzetkaart en de
-lijst met telefoons; een computer ziet de **QR om een telefoon in te stellen**, het adres, de desktopschakelaar en —
-alleen zolang desktopbrowsers zijn toegestaan — zijn eigen kaart **Deze computer**.
+lijst met telefoons; een computer ziet de **QR om een telefoon in te stellen**, het adres en zijn eigen kaart
+**Deze computer**.
 
 Staan alle vier op ✅, tik dan op **Aanzetten voor deze telefoon**. De telefoon vraagt één keer of de Toolkit
 meldingen mag tonen; antwoord Toestaan. Die telefoon staat nu onder **Telefoons die meldingen krijgen**, en
@@ -36,9 +36,27 @@ het kanaal gaat aan.
 
 ## Wat je krijgt, en waar je het kiest
 
-**Dezelfde 31 korte berichten** als het Home Assistant-kanaal, uit dezelfde lijst: **Welke
+**Dezelfde korte berichten** als het Home Assistant-kanaal, uit dezelfde lijst: **Welke
 meldingen → Kiezen…** opent elk bericht met een eigen aan/uit-schakelaar en een **Test**-knop. **Test
 sturen** op de pagina stuurt één test naar elke telefoon in de lijst en meldt wat elke telefoon antwoordde.
+
+**Hoe een klus eindigde** komt uit het eigen eindrapport van de maaier *(v2.8.1)*: **Klus klaar** alleen als de
+maaier zegt dat hij de klus heeft afgerond, **Klus geannuleerd** als die is geannuleerd, **Klus beëindigd** als de maaier geen rapport heeft ingediend.
+**Naar het laadstation om bij te laden** wordt alleen verstuurd als de accu van de maaier op zijn eigen terugkeerniveau zit; een rit naar huis na een
+annulering of vanwege regen is gewoon **Naar het laadstation**.
+
+## Eigen berichten van Lymow *(v2.8.1)*
+
+De berichten die de officiële Lymow-app krijgt — **maaien gestart**, **regen**, **laadstoringen** en de rest — komen ook
+hier binnen, op welk kanaal er ook aan staat, met de naam van de maaier als titel en in de eigen woorden van Lymow. Elke gebeurtenis is
+**één** melding: als Lymow een bericht over iets stuurt, wordt het eigen bericht van de Toolkit over dezelfde gebeurtenis
+niet ook nog verstuurd. Er is geen aparte schakelaar — meldingen staan aan of uit.
+
+Hiervoor houdt de Toolkit het **meldingsniveau van Lymow** van je maaier op **Alle** (Instellingen → Telefoontoegang &
+meldingen → **Eigen meldingen van Lymow**). Het is dezelfde instelling als in de officiële app, dus beide tonen altijd
+dezelfde waarde, en hij is daar vergrendeld omdat de Toolkit deze berichten ook gebruikt om wakker te worden en in actie te komen (zie
+**[Geavanceerde gegevens](Advanced-Data-Tab-nl)** → Cloudverkeer). Wat je telefoon bereikt, kies je nog steeds in **Welke
+meldingen**.
 
 ## De regels
 
@@ -48,7 +66,10 @@ sturen** op de pagina stuurt één test naar elke telefoon in de lijst en meldt 
   telefoons in een huishouden is de bedoeling.
 - **Een telefoon die zijn browsergegevens wist of het pictogram verwijdert** valt vanzelf uit de lijst de
   eerste keer dat een bericht hem niet kan bereiken, en de lijst zegt waarom. Zet het opnieuw aan vanaf die telefoon.
-- **Desktopbrowsers toestaan** laat ook Chrome, Edge of Firefox op een pc ze ontvangen, zonder installatiestap. Standaard uit; pc's die al in de lijst staan worden overgeslagen zolang het uit staat. Vanaf **v2.7.1** gaat de schakelaar in werking op het moment dat je hem aanzet — zet hem aan en druk dan op **Aanzetten voor deze computer** — en een browser die push blokkeert (Brave bijvoorbeeld) zegt dat, met wat je moet veranderen, in plaats van stilletjes te mislukken.
+- **Ook computers.** Chrome, Edge of Firefox op een pc kan ze ontvangen zonder installatiestap: druk op die computer op
+  **Aanzetten voor deze computer**. Sinds **v2.8.1** is er geen aparte schakelaar meer voor
+  desktopbrowsers. Een browser die push blokkeert (Brave bijvoorbeeld) faalt niet stilletjes, maar zegt dat en
+  vertelt wat je in plaats daarvan moet aanpassen.
 - **Adres voor telefoons.** De link voor onderweg, of **Mijn eigen https-adres** als je zelf https vóór de
   Toolkit draait (een reverse proxy met een echt certificaat). Een gewoon http-adres wordt geweigerd —
   de telefoon zou het ook weigeren.
@@ -59,7 +80,9 @@ sturen** op de pagina stuurt één test naar elke telefoon in de lijst en meldt 
 - **„Meldingen zijn voor deze site geblokkeerd”.** Je hebt één keer Niet toestaan geantwoord. Sta ze toe in de
   browserinstellingen van de telefoon voor het adres van de Toolkit, en kom dan terug.
 - **Een telefoon krijgt geen berichten meer.** Kijk naar zijn rij: een bericht dat niet bezorgd kon worden toont
-  daar de reden. Is de rij weg, dan heeft de telefoon zijn abonnement laten vallen — zet het opnieuw aan vanaf
+  daar de reden. Als de pushdienst het abonnement van de telefoon heeft geweigerd (Apple meldt
+  *VapidPkHashMismatch*), vernieuwt de telefoon het vanzelf de volgende keer dat je de Toolkit vanaf zijn
+  pictogram opent *(v2.8.1)*. Is de rij weg, dan heeft de telefoon zijn abonnement laten vallen — zet het opnieuw aan vanaf
   die telefoon.
 - **iPhone toont niets.** Controleer of je de Toolkit vanaf het pictogram op het beginscherm hebt geopend, en of
   het pictogram is toegevoegd vanaf de https-link voor onderweg (een pictogram dat vanaf het http-thuisadres is toegevoegd kan geen

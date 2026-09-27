@@ -27,8 +27,8 @@ Nyissa meg a **Beállítások → Telefonos elérés és értesítések** részt
 4. **Nem a Home Assistanton belül.** A bővítményből inkább a távoli hivatkozást nyissa meg.
 
 Az oldal csak azt mutatja, ami az éppen használt eszközhöz illik: a telefon a saját bekapcsoló kártyáját és a
-telefonok listáját látja; a számítógép a **telefon beállításához szóló QR-kódot**, a címet, az asztali kapcsolót és —
-csak amíg az asztali böngészők engedélyezve vannak — a saját **Ez a számítógép** kártyáját.
+telefonok listáját látja; a számítógép a **telefon beállításához szóló QR-kódot**, a címet és a saját **Ez a számítógép**
+kártyáját.
 
 Amikor mind a négy ✅, koppintson a **Bekapcsolás ezen a telefonon** gombra. A telefon egyszer megkérdezi, mutathat-e a Toolkit
 értesítéseket; válaszoljon Engedélyezéssel. Az a telefon mostantól az **Értesítéseket kapó telefonok** alatt jelenik meg, és
@@ -36,9 +36,27 @@ a csatorna bekapcsol.
 
 ## Mit kap, és hol választhatja ki
 
-**Ugyanaz a 31 rövid üzenet**, mint a Home Assistant-csatornán, ugyanabból a listából: a **Mely
+**Ugyanazok a rövid üzenetek**, mint a Home Assistant-csatornán, ugyanabból a listából: a **Mely
 értesítések → Válasszon…** minden üzenetet megnyit saját be/ki kapcsolóval és **Teszt** gombbal. Az oldalon a **Teszt
 küldése** egy tesztet küld a lista minden telefonjára, és jelenti, mit válaszolt mindegyik.
+
+**Hogy hogyan ért véget egy feladat**, azt a fűnyíró saját feladatzáró jelentése dönti el *(v2.8.1)*: **Feladat befejezve** csak
+akkor, ha a fűnyíró azt jelenti, hogy befejezte, **Feladat megszakítva**, ha megszakították, **Feladat véget ért**, ha a fűnyíró
+nem küldött jelentést. A **Dokkolás töltéshez** csak akkor megy ki, ha a fűnyíró akkumulátora a saját visszatérési szintjén van;
+a megszakítás utáni vagy eső miatti hazaút egyszerű **Dokkolás**.
+
+## A Lymow saját üzenetei *(v2.8.1)*
+
+Azok az üzenetek, amelyeket a hivatalos Lymow-alkalmazás kap — **nyírás elindult**, **eső**, **töltési hibák** és a többi —, ide is
+megérkeznek, azon a csatornán, amelyik be van kapcsolva, a fűnyíró nevével a címben és a Lymow saját szavaival. Minden esemény
+**egyetlen** értesítés: ha a Lymow üzenetet küld valamiről, a Toolkit ugyanarról az eseményről szóló saját üzenete már nem megy
+ki. Nincs külön kapcsoló — az értesítések vagy be vannak kapcsolva, vagy ki.
+
+Ehhez a Toolkit a fűnyíró **Lymow értesítési szintjét** **Összes** értéken tartja (Beállítások → Telefonos elérés és
+értesítések → **A Lymow saját értesítései**). Ez ugyanaz a beállítás, mint a hivatalos alkalmazásban, így mindkettő mindig
+ugyanazt az értéket mutatja, és azért van ott zárolva, mert a Toolkit ezeket az üzeneteket arra is használja, hogy felébredjen és
+cselekedjen (lásd: **[Részletes adatok](Advanced-Data-Tab-hu)** → Felhőforgalom). Hogy mi jut el a telefonjára, azt továbbra is a **Mely
+értesítések** határozza meg.
 
 ## A szabályok
 
@@ -48,7 +66,10 @@ küldése** egy tesztet küld a lista minden telefonjára, és jelenti, mit vál
   telefon egy háztartásban — ez az elképzelés.
 - **Az a telefon, amely törli a böngészőadatait vagy az ikont**, magától kikerül a listából, amikor egy
   üzenet először nem éri el, és a lista megmondja, miért. Kapcsolja be újra arról a telefonról.
-- **Az Asztali böngészők engedélyezése** lehetővé teszi, hogy egy PC Chrome, Edge vagy Firefox böngészője is megkapja őket, telepítési lépés nélkül. Alapból ki van kapcsolva; a listában már szereplő PC-k ki vannak hagyva, amíg ki van kapcsolva. A **v2.7.1**-től a kapcsoló abban a pillanatban életbe lép, amint bekapcsolja – kapcsolja be, majd nyomja meg a **Bekapcsolás ezen a számítógépen** gombot –, és egy pusht blokkoló böngésző (például a Brave) ezt jelzi, és megmondja, mit kell módosítani, ahelyett, hogy csendben meghiúsulna.
+- **Számítógépek is.** Egy PC Chrome, Edge vagy Firefox böngészője is megkaphatja őket, telepítési lépés nélkül: nyomja meg
+  a **Bekapcsolás ehhez a számítógéphez** gombot azon a számítógépen. A **v2.8.1** óta nincs külön kapcsoló az asztali
+  böngészőkhöz. Egy pusht blokkoló böngésző (például a Brave) ezt jelzi, és megmondja, mit kell módosítani, ahelyett, hogy
+  csendben meghiúsulna.
 - **Cím a telefonok számára.** A távoli hivatkozás, vagy a **Saját https-cím**, ha saját https-t futtat
   a Toolkit előtt (fordított proxy valódi tanúsítvánnyal). Egy sima http-cím el van utasítva —
   a telefon is elutasítaná.
@@ -59,8 +80,9 @@ küldése** egy tesztet küld a lista minden telefonjára, és jelenti, mit vál
 - **„Az értesítések le vannak tiltva ehhez a webhelyhez”.** Egyszer a Tiltás választ adta. Engedélyezze őket a
   telefon böngészőjének beállításaiban a Toolkit címéhez, majd jöjjön vissza.
 - **Egy telefon nem kap többé üzeneteket.** Nézze meg a sorát: egy kézbesíthetetlen üzenet ott mutatja
-  az okot. Ha a sor eltűnt, a telefon eldobta a feliratkozását — kapcsolja be újra arról a
-  telefonról.
+  az okot. Ha a push-szolgáltatás elutasította a telefon feliratkozását (az Apple ilyenkor *VapidPkHashMismatch* hibát jelez),
+  a telefon magától megújítja, amikor legközelebb az ikonjáról nyitja meg a Toolkitet *(v2.8.1)*. Ha a sor eltűnt, a telefon
+  eldobta a feliratkozását — kapcsolja be újra arról a telefonról.
 - **Az iPhone semmit nem mutat.** Győződjön meg róla, hogy a Toolkitet a kezdőképernyő ikonjáról nyitotta meg, és hogy az
   ikont a https távoli hivatkozásról adta hozzá (a http otthoni címről hozzáadott ikon nem tud pusht
   fogadni).

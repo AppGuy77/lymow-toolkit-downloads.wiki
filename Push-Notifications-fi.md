@@ -27,8 +27,8 @@ Avaa **Asetukset → Puhelinkäyttö ja ilmoitukset** *puhelimessa* ja vieritä 
 4. **Ei Home Assistantin sisällä.** Avaa lisäosasta sen sijaan etälinkki.
 
 Sivu näyttää vain sen, mikä sopii laitteeseen, jolla olet: puhelin näkee oman käyttöönottokorttinsa ja
-puhelinluettelon; tietokone näkee **QR-koodin puhelimen käyttöönottoon**, osoitteen, tietokoneen kytkimen ja —
-vain kun tietokoneen selaimet on sallittu — oman **Tämä tietokone** -korttinsa.
+puhelinluettelon; tietokone näkee **QR-koodin puhelimen käyttöönottoon**, osoitteen ja oman **Tämä tietokone**
+-korttinsa.
 
 Kun kaikki neljä ovat ✅, napauta **Ota käyttöön tässä puhelimessa**. Puhelin kysyy kerran, saako Toolkit
 näyttää ilmoituksia; vastaa Salli. Se puhelin näkyy nyt kohdassa **Ilmoituksia saavat puhelimet**, ja
@@ -36,9 +36,27 @@ kanava kytkeytyy päälle.
 
 ## Mitä saat, ja mistä sen valitset
 
-**Samat 31 lyhyttä viestiä** kuin Home Assistant -kanavalla, samasta listasta: **Mitkä
+**Samat lyhyet viestit** kuin Home Assistant -kanavalla, samasta listasta: **Mitkä
 ilmoitukset → Valitse…** avaa jokaisen viestin omalla päälle/pois-kytkimellään ja **Testaa**-painikkeella. Sivun **Lähetä
 testi** lähettää yhden testin jokaiseen luettelon puhelimeen ja kertoo, mitä kukin vastasi.
+
+**Miten työ päättyi** tulee leikkurin omasta tehtävän päättymisraportista *(v2.8.1)*: **Työ valmis** vain, kun
+leikkuri ilmoittaa saaneensa työn valmiiksi, **Työ peruutettu**, kun se peruutettiin, ja **Työ päättyi**, kun leikkuri ei
+antanut raporttia. **Palaa lataamaan** lähetetään vain, kun leikkurin akku on laskenut leikkurin omaan paluutasoon;
+kotimatka peruutuksen jälkeen tai sateen takia on pelkkä **Palaa latausasemalle**.
+
+## Lymow'n omat viestit *(v2.8.1)*
+
+Viestit, jotka virallinen Lymow-sovellus saa — **leikkuu aloitettu**, **sade**, **latausviat** ja muut — saapuvat
+myös tänne sitä kanavaa pitkin, joka on päällä, otsikkonaan leikkurin nimi ja Lymow'n omin sanoin. Jokaisesta tapahtumasta tulee
+**yksi** ilmoitus: kun Lymow lähettää viestin jostakin, Toolkitin omaa viestiä samasta tapahtumasta ei lähetetä
+lisäksi. Erillistä kytkintä ei ole — ilmoitukset ovat joko päällä tai pois.
+
+Tätä varten Toolkit pitää leikkurisi **Lymow'n ilmoitustason** asetuksessa **Kaikki** (Asetukset → Puhelinkäyttö ja
+ilmoitukset → **Lymow'n omat ilmoitukset**). Se on sama asetus kuin virallisessa sovelluksessa, joten molemmat näyttävät
+aina saman arvon, ja se on lukittu siellä, koska Toolkit käyttää näitä viestejä myös herätäkseen ja toimiakseen (katso
+**[Lisätiedot](Advanced-Data-Tab-fi)** → Pilviliikenne). Se, mitä puhelimeesi tulee, valitaan edelleen kohdassa **Mitkä
+ilmoitukset**.
 
 ## Säännöt
 
@@ -48,7 +66,10 @@ testi** lähettää yhden testin jokaiseen luettelon puhelimeen ja kertoo, mitä
   puhelinta taloudessa.
 - **Puhelin, joka tyhjentää selaintietonsa tai poistaa kuvakkeen**, putoaa luettelosta itsestään, kun
   viesti ei ensimmäisen kerran tavoita sitä, ja luettelo kertoo miksi. Kytke se uudelleen päälle siitä puhelimesta.
-- **Salli tietokoneen selaimet** antaa myös PC:n Chromen, Edgen tai Firefoxin vastaanottaa ne ilman asennusvaihetta. Oletuksena pois; luettelossa jo olevat PC:t ohitetaan, kun se on pois päältä. Versiosta **v2.7.1** alkaen kytkin tulee voimaan heti, kun kytket sen päälle — kytke se päälle ja paina sitten **Ota käyttöön tälle tietokoneelle** — ja selain, joka estää push-ilmoitukset (esimerkiksi Brave), kertoo siitä ja neuvoo, mitä muuttaa, sen sijaan että epäonnistuisi hiljaa.
+- **Myös tietokoneet.** PC:n Chrome, Edge tai Firefox voi vastaanottaa ne ilman asennusvaihetta: paina
+  **Ota käyttöön tälle tietokoneelle** kyseisellä tietokoneella. Versiosta **v2.8.1** alkaen tietokoneen selaimille ei ole
+  erillistä kytkintä. Selain, joka estää push-ilmoitukset (esimerkiksi Brave), kertoo siitä ja neuvoo, mitä muuttaa, sen
+  sijaan että epäonnistuisi hiljaa.
 - **Osoite puhelimille.** Etälinkki, tai **Oma https-osoitteeni**, jos ajat omaa https-palvelua Toolkitin
   edessä (käänteinen välityspalvelin oikealla varmenteella). Pelkkä http-osoite hylätään —
   puhelinkin hylkäisi sen.
@@ -59,7 +80,9 @@ testi** lähettää yhden testin jokaiseen luettelon puhelimeen ja kertoo, mitä
 - **”Ilmoitukset on estetty tälle sivustolle”.** Vastasit kerran Älä salli. Salli ne
   puhelimen selaimen asetuksissa Toolkitin osoitteelle ja palaa sitten takaisin.
 - **Puhelin lakkasi saamasta viestejä.** Katso sen riviä: viesti, jota ei voitu toimittaa, näyttää
-  syyn siinä. Jos rivi on poissa, puhelin pudotti tilauksensa — kytke se uudelleen päälle siitä
+  syyn siinä. Jos push-palvelu hylkäsi puhelimen tilauksen (Apple ilmoittaa
+  *VapidPkHashMismatch*), puhelin uusii sen itse, kun seuraavan kerran avaat Toolkitin sen
+  kuvakkeesta *(v2.8.1)*. Jos rivi on poissa, puhelin pudotti tilauksensa — kytke se uudelleen päälle siitä
   puhelimesta.
 - **iPhone ei näytä mitään.** Varmista, että avasit Toolkitin aloitusnäytön kuvakkeesta ja että
   kuvake lisättiin https-etälinkistä (http-kotiosoitteesta lisätty kuvake ei voi vastaanottaa

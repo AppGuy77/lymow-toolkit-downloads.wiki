@@ -22,7 +22,11 @@ En blinkende **⚠️** vises ved siden af **📖** i toppen, når en ny version
 
 Du vil se det stoppe, installere og komme tilbage — siden genindlæser sig selv, når det er færdigt. Det tager cirka et minut.
 
-**Det opdaterer aldrig, mens plæneklipperen arbejder.** Hvis plæneklipperen klipper, er på pause, kører til ladestationen eller er på vej hjem, venter opdateringen, indtil den er i ladestationen eller inaktiv. En automatisk opdatering, der ville være kørt under en klipning, udskydes — den springes ikke over.
+**Det opdaterer aldrig, mens en plæneklipper arbejder.** Hvis **bare én** plæneklipper på kontoen klipper, er på pause,
+kører til ladestationen eller er på vej hjem, venter opdateringen, indtil de alle står i ladestationen eller er inaktive — alle plæneklippere siden v2.8.1,
+ikke kun den, der vises på skærmen. En automatisk opdatering, der ville være kørt under en klipning, udskydes — den springes
+ikke over. På Linux og macOS installerer opdateringen den nye versions pakker, før den udskifter nogen fil
+(v2.8.1); mislykkes det, stopper den med årsagen, og den gamle version kører videre.
 
 ## Fanen Opdateringer
 
@@ -32,7 +36,7 @@ Fra **v2.7.1** er Opdateringer **sin egen fane**, ved siden af Oversigt, Fjernst
 |---|---|
 | **Søg efter opdateringer** | Kig med det samme i stedet for at vente på det næste planlagte tjek |
 | **Hvor ofte** | Timer, dage, ugentligt, månedligt — eller aldrig |
-| **Installer opdateringer automatisk** | Slået fra som standard. Installerer på et tidspunkt, du vælger |
+| **Installer opdateringer automatisk** | Installerer på et tidspunkt, du vælger. **v2.8.1 slår det til én gang for alle installationer**, med en meddelelse — slår du det fra her, forbliver det slået fra |
 | **Installer kl.** | Tidspunktet på dagen for automatiske installationer — vælg et, hvor plæneklipperen normalt står i ladestationen |
 | **Tilbagerulningsversion** | Gå tilbage til en tidligere version |
 
@@ -80,7 +84,11 @@ Det er idempotent — det genbruger dit login og dine sikkerhedskopier, opdatere
 
 ## Docker
 
-Toolkittet viser beskeden, men en container kan ikke udskifte sig selv — det ville kræve adgang til Docker-socketen, som er root på værtsmaskinen. Opdater den på den sædvanlige måde:
+Toolkittet viser beskeden, men en container kan ikke udskifte sig selv — det ville kræve adgang til
+Docker-socketen, som er root på værtsmaskinen. **Vil du have automatiske opdateringer**, har fanen Opdateringer
+**Slå automatiske opdateringer til** med nummererede trin og Kopiér-knapper *(v2.8.1)*: en compose-blok til den
+vedligeholdte Watchtower-fork (`nickfedor/watchtower`), der kun opdaterer containeren `lymow-toolkit` kl. 03:00 om natten
+i din tidszone. Ellers opdaterer du den på den sædvanlige måde:
 
 ```bash
 docker compose pull
@@ -115,7 +123,10 @@ Din `./data`-mappe rører intet af dette.
 
 Home Assistant viser en **Opdater**-knap på add-on'ets side, når der er en ny version. Klik på den — det er hele processen.
 
-**Vil du opdatere automatisk**, så slå **Automatisk opdatering** til på samme add-on-side. **Watchdog** ved siden af genstarter add-on'et, hvis det nogensinde stopper — værd at have slået til for en plæneklipper, der overvåges.
+**Vil du opdatere automatisk**, så slå **Automatisk opdatering** til på samme add-on-side. **Watchdog**
+ved siden af genstarter add-on'et, hvis det nogensinde stopper — værd at have slået til for en plæneklipper, der overvåges.
+**v2.8.1 slår begge til én gang** for add-on'et (Home Assistant bekræfter det), og Toolkittets fane Opdateringer
+viser begge kontakter.
 
 Opdateringer af add-ons hører under Supervisor, som allerede ved, hvordan de gøres sikkert, så Toolkittet forsøger ikke at gøre det selv.
 

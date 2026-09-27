@@ -71,6 +71,28 @@ Uma linha por cada **mudança** do estado de carregamento, nunca uma por leitura
 encha o ficheiro. O registo está ligado por predefinição: lê dados que o robô já está a enviar, por isso não acrescenta
 utilização da nuvem. Há um interruptor para parar novas linhas e um 🗑 para limpar o histórico.
 
+## ☁️ Tráfego na nuvem 🧰 *(v2.8.1)*
+
+Quanto o Toolkit comunica com este robô através da nuvem Lymow:
+
+- **Mensagens enviadas na última hora.**
+- **Modo** — o que está a fazer neste momento, numa só linha:
+  - **A dormir** — desligado, nada é enviado, como a aplicação oficial quando está fechada; a próxima mensagem da Lymow acorda-o.
+  - **Parado** — nada para recolher, nada enviado; adormece em menos de um minuto.
+  - **A carregar** — a bateria é lida a cada 5 minutos para a sua notificação *Carga completa*.
+  - **A cortar** — uma mensagem a cada 30 segundos (o robô envia a posição e o estado por si próprio); com um mapa
+    de calor ligado, cada leitura RTK que o recetor do robô faz; só com uma proteção ligada, uma a cada 15 segundos.
+  - **Esta página está aberta** — estado a cada 3 segundos, e a pintura da área cortada a cada 3 segundos enquanto corta.
+  - **Sem resposta** — o robô não responde (desligado, sem sinal): uma mensagem por minuto; adormece após
+    5 minutos, a menos que alguém esteja a ver.
+- **Última resposta do robô** e **Ligação** — ligado, ou a dormir, e porque se mantém ligado («está previsto
+  um agendamento do Toolkit», «uma proteção está à espera para retomar o corte», …).
+
+Quando o robô está parado sem nada para recolher, o Toolkit desliga-se um minuto depois e volta a ligar-se no
+momento em que a Lymow indica que o robô começou, retomou ou parou por erro, quando abre a página ou envia um comando,
+antes de um agendamento do Toolkit e para a câmara. **Manter sempre ligado** (Definições → Comando e conectividade)
+mantém-no ligado, como antes. A dormir não conta como «offline» para o Home Assistant, que mantém os últimos valores.
+
 ## Registo de eventos 🧰
 
 Um histórico datado de tudo o que teve importância:
@@ -90,6 +112,13 @@ Um histórico datado de tudo o que teve importância:
 - **Eventos de ligação** — quedas de ligação, religações e disputa da conta («outra aplicação está
   a usar esta conta»).
 - **Mudanças de base RTK**, com os últimos 4 caracteres de cada número de série e quem a trocou.
+- *(v2.8.1)* **📤 Enviado ao robô** — cada comando que o Toolkit envia, com aquilo que o enviou, para que «sem ordem
+  do Toolkit» possa ser confirmado com a lista. Cada mudança no que o robô está a fazer passa a ser registada no momento
+  em que acontece (não apenas as que uma verificação periódica apanhava), conduzir o robô a partir do separador Comando é
+  atribuído ao Toolkit, um corte iniciado pelo próprio agendamento do robô é identificado sempre, e um início que o robô
+  anuncia um momento depois recebe uma linha de seguimento.
+- *(v2.8.1)* Linhas **As próprias mensagens da Lymow** (📲 «O corte começou…»), **Avisos e erros guardados** e **Cancelar
+  cortes não iniciados pelo Toolkit: ligado/desligado**, e linhas **😴 Desligado / ⏰ Novamente ligado** com o motivo.
 
 Cada linha tem a sua **data**, além da hora.
 

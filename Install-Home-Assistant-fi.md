@@ -107,6 +107,8 @@ Toolkit näyttää ⚠️-merkin omassa yläpalkissaan.
 
 Jos haluat päivittää painamatta mitään, kytke lisäosan sivulla päälle **Automaattinen päivitys**. Sen vieressä oleva **Watchdog**
 käynnistää lisäosan uudelleen, jos se joskus pysähtyy — kannattaa pitää päällä, kun leikkuria valvotaan.
+**v2.8.1 kytkee molemmat kerran päälle** puolestasi (Home Assistant vahvistaa muutoksen), ja Toolkitin
+Päivitykset-välilehti näyttää molemmat kytkimet, joten voit kytkeä ne taas pois.
 
 Lisäosien päivitykset kuuluvat Supervisorille, joka osaa jo tehdä ne turvallisesti, joten Toolkit
 ei yritä päivittää itseään täällä.

@@ -7,7 +7,9 @@
 slikti, un notīrot kļūmes un turpinot pļaušanu, kad tie ir ikdienišķie viltus trauksmes signāli.
 
 Visu to konfigurējiet sadaļā **[Iestatījumi](Settings-Tab-lv)**. Katrai iespējai ir **?** uzvedne, kas to izskaidro
-vienkāršā valodā, un katru daļu var ieslēgt vai izslēgt atsevišķi.
+vienkāršā valodā, un katru daļu var ieslēgt vai izslēgt atsevišķi. Ja ir vairāk nekā viens pļāvējs,
+**Vienādi iestatījumi visiem pļāvējiem** sadaļas «Brīdinājumi un kļūdas» augšā *(v2.8.1)* piešķir visiem pļāvējiem vienu
+šo iestatījumu kopu; ja tas ir izslēgts, pļāvējus, kurus maināt, izvēlaties no saraksta, un katra saglabāšana tos nosauc.
 
 > ### ⚠️ Izlasiet šo, pirms uz kaut ko no tā paļaujaties
 > - **Tas darbojas tikai tad, kamēr Toolkit ir palaists.** Tieši tāpēc ir svarīgs vienmēr ieslēgtais fona
@@ -166,6 +168,10 @@ un bez atlaides pļāvējs nekad nevarētu izbraukt). Skatiet
 
 Katra pauze un turpināšana tiek **reģistrēta ar atrašanās vietu un precizitāti** tajā brīdī.
 
+**Jūsu vārds vienmēr ir noteicošais** *(v2.8.1)*: ja nospiežat **Atcelt**, **Pauze** vai **Uz staciju**, kamēr RTK vai savienojuma aizsargs
+tur savu pauzi, aizsargs atkāpjas — tas vēlāk neliks pļāvējam turpināt, kad signāls atgriezīsies. Notikumu
+žurnāls to norāda («Aizsarga automātiskā turpināšana atcelta»).
+
 ## 📡 RTK savienojuma aizsargs
 
 **Atsevišķs, neatkarīgs** aizsargs, kas aptur pļaušanu brīdī, kad **radiosavienojums starp
@@ -242,6 +248,28 @@ pļāvējs, kas uz dažām minūtēm zaudē pozīciju zem koka, netiek norakstī
 
 Tā slēdzis un atkārtojumu skaits atrodas kopā ar pārējām RTK vadīklām, sadaļā **Precizitātes karte** kartē — nevis
 sarakstā Brīdinājumi un kļūdas.
+
+## 🚫 Atcelt pļaušanu, ko nav sācis Toolkit *(v2.8.1)*
+
+Pēc noklusējuma izslēgts, sadaļā «Brīdinājumi un kļūdas». Kad tas ir ieslēgts, **jauna** pļaušana, kas ar roku sākta no oficiālās lietotnes,
+ar pļāvēja paša pogu vai no cita Toolkit šajā kontā, tiek pārtraukta dažu sekunžu laikā, un **Pēc atcelšanas**
+nosaka, ko pļāvējs dara: **Nosūtīt uz staciju** (uzdevums tiek pamests, tāpēc «Uzlāde un turpināšana» nevar to
+atkal izsūtīt pļaut) vai **Atstāt tur, kur apstājās**. Toolkit uzzina par sākumu no paša Lymow ziņojuma «pļaušana sākta»,
+pat tad, kad tas ir atvienojies, lai taupītu mākoņa datplūsmu.
+
+Tā **nekad** netiek atcelta, ja:
+- to sāka šis Toolkit (pogas, tā paša grafiki, flotes režīms, vairāku karšu pļaušana, Home Assistant caur šo Toolkit);
+- pļāvējs turpina darbu pēc uzlādes («Uzlāde un turpināšana») vai pēc pauzes;
+- to sāka **oficiālajā lietotnē izveidots grafiks** — Toolkit nolasa šos grafikus no pļāvēja un arī
+  uztver paša Lymow ziņojumu «Plānotā pļaušana sākta», pirms jebko atceļ, vēlreiz nolasa grafiku sarakstu
+  un vispār neko neatceļ, ja to nevar nolasīt.
+
+Notikumu žurnāls norāda, kas notika («🚫 Pļaušana atcelta — to nesāka Toolkit», pēc tam — vai pļāvējs
+to apstiprināja), un paziņojumu sarakstā ir sava rinda **Pļaušana atcelta**. Atstājiet to izslēgtu, ja sākat pļaušanu ar roku
+no oficiālās lietotnes vai koplietojat kontu ar otru Toolkit vai Home Assistant papildinājumu.
+
+**Automātiskā atkopšana nekad nerestartē pļāvēju, kas atrodas stacijā** *(v2.8.1)*: kļūmi, par ko pļāvējs ziņo, stāvot stacijā, tā atstāj
+jums, pat ja akumulators ir pilns.
 
 ## Kas tiek reģistrēts
 

@@ -26,8 +26,7 @@ kontrollib nelja asja ja näitab iga kohta ✅ või ❌ koos sellega, mida teha:
 4. **Mitte Home Assistanti sees.** Lisandmoodulist ava selle asemel eemallink.
 
 Leht näitab ainult seda, mis sobib seadmele, milles oled: telefon näeb oma sisselülitamise kaarti ja telefonide
-loendit; arvuti näeb **QR telefoni seadistamiseks**, aadressi, lauaarvuti lüliti ja — ainult siis, kui
-lauaarvuti brauserid on lubatud — oma kaardi **See arvuti**.
+loendit; arvuti näeb **QR telefoni seadistamiseks**, aadressi ja oma kaardi **See arvuti**.
 
 Kui kõik neli on ✅, puuduta **Lülita sisse sellel telefonil**. Telefon küsib korra, kas Toolkit tohib
 teavitusi näidata; vasta Luba. See telefon ilmub nüüd jaotises **Teavitusi saavad telefonid** ja kanal lülitub
@@ -35,9 +34,27 @@ sisse.
 
 ## Mida sa saad ja kus seda valida
 
-**Samad 31 lühikest sõnumit** nagu Home Assistanti kanalil, samast loendist: **Millised teavitused → Vali…**
+**Samad lühikesed sõnumid** nagu Home Assistanti kanalil, samast loendist: **Millised teavitused → Vali…**
 avab iga sõnumi oma sisse/välja lülitiga ja nupuga **Testi**. Lehel olev **Saada test** saadab ühe testi igasse
 loendis olevasse telefoni ja teatab, mida igaüks vastas.
+
+**Kuidas töö lõppes** — see tuleb niiduki enda töö lõpu aruandest *(v2.8.1)*: **Töö valmis** ainult siis, kui
+niiduk ütleb, et töö sai valmis, **Töö tühistatud**, kui see tühistati, **Töö lõppes**, kui niiduk aruannet ei esitanud.
+**Sõidab laadima** saadetakse ainult siis, kui niiduki aku on tema enda naasmistasemel; kojusõit pärast
+tühistamist või vihma tõttu on lihtsalt **Sõidab laadimisjaama**.
+
+## Lymow' enda sõnumid *(v2.8.1)*
+
+Sõnumid, mida ametlik Lymow rakendus saab — **niitmine alustatud**, **vihm**, **laadimisrikked** ja muu — jõuavad
+ka siia, sellel kanalil, mis on sees, pealkirjaks niiduki nimi ja Lymow' enda sõnastuses. Iga sündmus on
+**üks** teavitus: kui Lymow saadab millegi kohta sõnumi, ei saadeta sama sündmuse kohta lisaks Toolkiti enda
+sõnumit. Eraldi lülitit pole — teavitused on kas sees või väljas.
+
+Selleks hoiab Toolkit sinu niiduki **Lymow' teavitustaset** väärtusel **Kõik** (Seaded → Telefoni juurdepääs ja
+teavitused → **Lymow' enda teavitused**). See on sama seade mis ametlikus rakenduses, nii et mõlemad näitavad alati
+sama väärtust, ja see on seal lukus, sest Toolkit kasutab neid sõnumeid ka selleks, et ärgata ja tegutseda (vaata
+**[Täpsemad andmed](Advanced-Data-Tab-et)** → Pilveliiklus). Mis sinu telefonini jõuab, valid endiselt jaotises **Millised
+teavitused**.
 
 ## Reeglid
 
@@ -47,11 +64,10 @@ loendis olevasse telefoni ja teatab, mida igaüks vastas.
   majapidamises on kaks-kolm telefoni.
 - **Telefon, mis kustutab oma brauseri andmed või ikooni**, kukub loendist ise välja esimesel korral, kui sõnum
   temani ei jõua, ja loend ütleb, miks. Lülita see sellest telefonist uuesti sisse.
-- **Luba lauaarvuti brauserid** laseb ka arvuti Chrome'il, Edge'il või Firefoxil neid vastu võtta, ilma
-  paigaldussammuta. Vaikimisi väljas; juba loendis olevad arvutid jäetakse vahele, kuni see on väljas. Alates
-  **v2.7.1**-st hakkab lüliti kohe tööle, kui selle sisse lülitad — lülita see sisse ja seejärel **Lülita
-  sisse sellel arvutil** — ning brauser, mis tõuketeavitusi blokeerib (näiteks Brave), ütleb seda ja mida
-  muuta, selle asemel et vaikselt tõrkuda.
+- **Ka arvutid.** Arvuti Chrome, Edge või Firefox saab neid vastu võtta ilma paigaldussammuta: vajuta
+  selles arvutis **Lülita selle arvuti jaoks sisse**. Alates versioonist **v2.8.1** pole lauaarvuti brauserite
+  jaoks eraldi lülitit. Brauser, mis tõuketeavitusi blokeerib (näiteks Brave), ütleb seda ja mida muuta, selle
+  asemel et vaikselt tõrkuda.
 - **Aadress telefonidele.** Eemallink või **Minu enda https-aadress**, kui käitad Toolkiti ees oma https-i
   (pöördpuhverserver päris sertifikaadiga). Tavalisest http-aadressist keeldutakse — telefon keelduks sellest
   samuti.
@@ -62,6 +78,9 @@ loendis olevasse telefoni ja teatab, mida igaüks vastas.
 - **„Teavitused on selle saidi jaoks blokeeritud“.** Sa vastasid korra Ära luba. Luba need telefoni brauseri
   seadetes Toolkiti aadressi jaoks ja tule siis tagasi.
 - **Telefon ei saa enam sõnumeid.** Vaata tema rida: sõnum, mida ei õnnestunud kohale toimetada, näitab seal
-  põhjust. Kui rida on kadunud, loobus telefon oma tellimusest — lülita see sellest telefonist uuesti sisse.
+  põhjust. Kui tõuketeenus lükkas telefoni tellimuse tagasi (Apple ütleb
+  *VapidPkHashMismatch*), uuendab telefon selle ise järgmisel korral, kui avad Toolkiti tema
+  ikoonilt *(v2.8.1)*. Kui rida on kadunud, loobus telefon oma tellimusest — lülita see sellest
+  telefonist uuesti sisse.
 - **iPhone ei näita midagi.** Veendu, et avasid Toolkiti avakuva ikoonilt ja et ikoon lisati https-eemallingilt
   (http-koduaadressilt lisatud ikoon ei saa tõuketeavitusi vastu võtta).

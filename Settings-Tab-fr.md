@@ -24,7 +24,7 @@ Cochez ce qui est copié :
 | | |
 |---|---|
 | **Réglages de zone et de coupe** | limites de précision par zone, modes de protection de liaison et réglages de coupe (hauteur, vitesse de tonte, lames, motif, espacement, périmètre), plus vos réglages de coupe globaux |
-| **Sécurité, protections, bandes de chaleur et fraîcheur** | tout le panneau Sécurité, plus les seuils des bandes de la carte de chaleur et les seuils de jours de fraîcheur |
+| **Sécurité, protections, bandes de chaleur et fraîcheur** | tout le panneau Avertissements et erreurs (y compris l'annulation des tontes non lancées par le Toolkit), plus les seuils des bandes de la carte de chaleur et les seuils de jours de fraîcheur — grisé tant que **Mêmes réglages pour toutes les tondeuses** est activé, car toutes les tondeuses ont déjà les mêmes |
 | **Réglages de déplacement dans les passages** | mode obstacle, hauteur du plateau dans les passages, soulèvement des roues |
 | **Alignement de l'image satellite** | le décalage d'imagerie que vous avez ajusté en le faisant glisser |
 
@@ -59,6 +59,22 @@ patinage des roues, il relève le plateau, reprend, et revient à votre hauteur 
 le même que dans l'application Lymow officielle — affiché et réglé ici pour que les deux applications soient toujours d'accord. En pratique,
 il prend le pas sur la reprise automatique : la tondeuse rentre quelques secondes après une erreur, bien avant la fin du
 délai d'attente de la reprise automatique. Désactivez-le si vous préférez que le Toolkit remette une tondeuse arrêtée en route sur place.
+
+**🚫 Annuler les tontes non lancées par le Toolkit** *(v2.8.1, désactivé par défaut)* arrête en quelques secondes une nouvelle
+tonte lancée à la main depuis l'application officielle, avec le bouton de la tondeuse ou par un autre Toolkit, et **Après l'annulation**
+renvoie la tondeuse à la station ou la laisse là où elle s'est arrêtée. Une tonte lancée par ce Toolkit, une reprise après une
+charge et une tonte lancée par un planning créé dans l'application officielle ne sont jamais annulées.
+
+**⚙️ Mêmes réglages pour toutes les tondeuses** *(v2.8.1)* se trouve en haut de ce panneau lorsque votre compte a plus d'une
+tondeuse. **Activé :** un seul jeu de réglages Avertissements et erreurs pour toutes les tondeuses — gestion des défauts, reprise
+automatique, relevage du plateau pour se dégager, annulation des tontes non lancées par le Toolkit, le retour à la station sur erreur
+propre à la tondeuse, les protections RTK et de liaison et les cartes de chaleur (onglet Carte ⚙️), les journaux d'échantillons RTK et
+de charge, Enregistrer les événements et les jours de Fraîcheur — y compris une tondeuse ajoutée plus tard. L'activer demande d'abord
+confirmation, et chaque tondeuse reçoit les réglages de la tondeuse affichée à l'écran. **Désactivé :** chaque tondeuse a les siens ;
+les tondeuses s'affichent sous forme de liste — touchez celles que vous modifiez, et **Enregistrer** applique ce qui est affiché à
+chacune d'elles (le panneau indique quand les tondeuses choisies sont réglées différemment). Chaque enregistrement indique pour quelles
+tondeuses il a été fait, et le journal des événements de chaque tondeuse le consigne. Ce sont les réglages de ce Toolkit : une autre
+installation (le module complémentaire Home Assistant, un autre ordinateur) garde les siens.
 
 👉 Tous les détails, chaque option et ce qu'il refuse délibérément de faire :
 **[Protections de sécurité et récupération automatique](Safety-Guards-and-Auto-Recovery-fr)**
@@ -240,6 +256,17 @@ lien à distance https, ajoutez-le à l'écran d'accueil (un geste sur Android ;
 et appuyez sur **Activer pour ce téléphone**. Mêmes messages et même liste **Quelles notifications** que le
 canal Home Assistant ; un seul canal à la fois. Page complète : **[Notifications push](Push-Notifications-fr)**.
 
+**Notifications propres à Lymow** *(v2.8.1)* : les messages que reçoit l'application officielle (tonte démarrée, pluie, défauts de
+charge) arrivent par le même canal, un par événement. Le **Niveau de notification** affiché à cet endroit est le réglage de
+l'application officielle propre à chaque tondeuse ; le Toolkit le maintient sur **Tout** et il est verrouillé, car le Toolkit se
+réveille lui aussi et agit en fonction de ces messages. Ce qui arrive sur votre téléphone se choisit toujours dans **Quelles notifications**.
+
+**Rester connecté en permanence** *(v2.8.1, sous Télécommande & connectivité)* : désactivé par défaut. Quand la tondeuse est
+arrêtée depuis une minute sans rien à capturer, le Toolkit se déconnecte du cloud Lymow, comme l'application officielle quand elle
+est fermée, et se reconnecte dès que Lymow signale que la tondeuse a démarré, repris ou s'est arrêtée sur une erreur, quand vous
+ouvrez la page, envoyez une commande, avant une programmation du Toolkit, et pour la caméra. Activé = rester connecté 24 h/24,
+comme avant. Voir **[Données avancées](Advanced-Data-Tab-fr)** → Trafic cloud.
+
 
 ## 🌱 Seuils de fraîcheur 🧰
 
@@ -274,15 +301,22 @@ l'installer pour vous.
 | **Installer à** | Heure de la journée pour les installations automatiques — choisissez un moment où la tondeuse est normalement à la station |
 | **Version de retour** | Revenir à une version antérieure (v1.44.0 et plus récentes uniquement) |
 
-Il **n'installe jamais pendant que la tondeuse travaille** — si elle tond, est en pause, rentre ou revient à la
-station, la mise à jour attend qu'elle soit à la station ou en veille au lieu de sauter la journée.
+Il **n'installe jamais pendant qu'une tondeuse travaille** — si **l'une** des tondeuses du compte tond, est en pause,
+rentre ou revient à la station, la mise à jour attend qu'elles soient toutes à la station ou en veille au lieu de sauter
+la journée (toutes les tondeuses depuis la v2.8.1, pas seulement celle affichée à l'écran).
+
+**La v2.8.1 active les mises à jour automatiques une fois pour chaque installation** (à l'heure réglée ici, quand toutes les
+tondeuses sont en veille), avec un avis ; désactivez-les ici et elles restent désactivées. Sous Linux et macOS, une mise à jour
+installe les paquets de la nouvelle version avant de remplacer le moindre fichier.
 
 **Installer à** se base sur votre section **Fuseau horaire** ci-dessus, pas sur
 l'horloge de la machine qui l'héberge — un NAS ou un serveur est très souvent réglé sur UTC. Corrigé dans la v1.45.0.
 
-Sur **Docker** et **Home Assistant**, le Toolkit ne peut pas se remplacer lui-même, les commandes d'installation
-automatique y sont donc masquées plutôt qu'affichées sans effet : Docker se met à jour avec
-`docker compose pull`, et le module complémentaire se met à jour depuis sa propre page dans Home Assistant.
+Sur **Docker** et **Home Assistant**, le Toolkit ne peut pas se remplacer lui-même, ses propres commandes d'installation
+automatique y sont donc masquées : Docker se met à jour avec `docker compose pull` (l'onglet Mises à jour propose des
+instructions pas à pas **Activer les mises à jour automatiques** avec Watchtower, v2.8.1), et sur Home Assistant le Toolkit
+active la **Mise à jour automatique** et le **Chien de garde** de Home Assistant lui-même pour le module complémentaire (v2.8.1)
+et affiche les deux interrupteurs ici.
 
 Seules les vraies versions sont proposées ; les builds de test ne sont jamais annoncés. La vérification demande à la page publique
 des versions sur GitHub quelle est la plus récente — rien vous concernant ni concernant votre tondeuse n'est envoyé, et vous pouvez

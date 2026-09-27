@@ -100,6 +100,11 @@ kalender, **waarschuwt je als een ervan overlapt met een Toolkit-maaibeurt**, en
 officiële app voor je **verwijderen**. Zo voorkom je het klassieke probleem van twee planners die om dezelfde
 maaier vechten.
 
+*(v2.8.1)* Als je de kalender opent, worden ze opnieuw van de maaier gelezen, en een regel onder de kalender zegt wanneer ze
+voor het laatst zijn gelezen (**📱 Schema's uit de officiële app: 2 min geleden van de maaier gelezen**). **Maaibeurten annuleren die de Toolkit niet heeft
+gestart** (Waarschuwingen & fouten) annuleert nooit een maaibeurt die door een van deze schema's is gestart — zie
+**[Veiligheidsbewakingen](Safety-Guards-and-Auto-Recovery-nl)**.
+
 ## 🔁 Opnieuw maaien
 
 Bij elke maaibeurt in de kalender draait **Opnieuw maaien** diezelfde zones **nu meteen** opnieuw, of

@@ -70,6 +70,28 @@ týden nezaplní soubor. Zaznamenávání je ve výchozím stavu zapnuté: čte 
 posílá, takže nepřidává žádné cloudové využití. K zastavení nových řádků slouží přepínač a k vymazání
 historie 🗑.
 
+## ☁️ Cloudový provoz 🧰 *(v2.8.1)*
+
+Kolik Toolkit s touto sekačkou komunikuje přes cloud Lymow:
+
+- **Zprávy odeslané za poslední hodinu.**
+- **Režim** — co právě teď dělá, na jednom řádku:
+  - **Spí** — odpojeno, nic se neposílá, jako u zavřené oficiální aplikace; probudí ho další zpráva Lymow.
+  - **Zastaveno** — není co zaznamenávat, nic se neposílá; do minuty přejde do spánku.
+  - **Nabíjí se** — baterie se čte každých 5 minut kvůli vašemu oznámení *Plně nabito*.
+  - **Seká** — jedna zpráva každých 30 sekund (sekačka hlásí polohu a stav sama); se zapnutou teplotní
+    mapou každé měření, které RTK přijímač sekačky pořídí; jen se zapnutou pojistkou jedna každých 15 sekund.
+  - **Tato stránka je otevřená** — stav každé 3 sekundy a během sekání vykreslení posekané plochy každé 3 sekundy.
+  - **Neodpovídá** — sekačka neodpovídá (je vypnutá, nemá signál): jedna zpráva za minutu, po
+    5 minutách spánek, pokud se nikdo nedívá.
+- **Poslední odpověď sekačky** a **Připojení** — připojeno, nebo spí, a proč zůstává připojen („blíží se
+  plán Toolkitu“, „pojistka čeká na pokračování v sekání“, …).
+
+Když sekačka stojí a není co zaznamenávat, Toolkit se o minutu později odpojí a znovu se připojí, jakmile
+Lymow ohlásí, že se sekačka spustila, pokračuje nebo se zastavila kvůli chybě, když otevřete stránku nebo odešlete
+příkaz, před plánem Toolkitu a kvůli kameře. **Zůstat stále připojen** (Nastavení → Dálkové ovládání a připojení)
+ho nechá připojený, jako dřív. Spánek pro Home Assistant neznamená „offline“: Home Assistant si ponechá poslední hodnoty.
+
 ## Protokol událostí 🧰
 
 Datovaná historie všeho podstatného:
@@ -89,6 +111,13 @@ Datovaná historie všeho podstatného:
 - **Události spojení** — výpadky spojení, obnovení a spory o účet („tento účet používá jiná
   aplikace“).
 - **Změny základny RTK** s posledními 4 znaky každého sériového čísla a s tím, kdo základnu přepnul.
+- *(v2.8.1)* **📤 Odesláno do sekačky** — každý příkaz, který Toolkit odešle, spolu s tím, co ho odeslalo, takže
+  „bez pokynu z Toolkitu“ lze ověřit podle tohoto seznamu. Každá změna toho, co sekačka dělá, se nyní zaznamená
+  ve chvíli, kdy nastane (nejen ty, které zachytila pravidelná kontrola), řízení sekačky z karty Ovládání se připíše
+  Toolkitu, sekání spuštěné vlastním plánem sekačky je pokaždé takto označeno a spuštění, které sekačka ohlásí
+  o chvíli později, dostane navazující řádek.
+- *(v2.8.1)* **Vlastní zprávy Lymow** (📲 „Sekání bylo zahájeno…“), řádky **Nastavení Varování a chyby uloženo** a **Rušit
+  sekání, která Toolkit nespustil: zap/vyp** a řádky **😴 Odpojeno / ⏰ Znovu připojeno** s důvodem.
 
 Každý řádek nese kromě času i **datum**.
 

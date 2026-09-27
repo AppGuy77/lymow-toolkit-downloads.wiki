@@ -100,6 +100,11 @@ calendario, **ti avvisa quando una si sovrappone a un taglio del Toolkit** e pu�
 dell'app ufficiale. Così eviti il classico problema di due programmatori che si contendono lo stesso
 robot.
 
+*(v2.8.1)* Aprendo il calendario vengono rilette dal robot, e una riga sotto il calendario indica quando sono
+state lette l'ultima volta (**📱 Programmazioni dell'app ufficiale: lette dal robot 2 min fa**). **Annulla i tagli non
+avviati dal Toolkit** (Avvisi ed errori) non annulla mai un taglio avviato da una di queste programmazioni — vedi
+**[Protezioni di sicurezza](Safety-Guards-and-Auto-Recovery-it)**.
+
 ## 🔁 Taglia di nuovo
 
 Su qualsiasi taglio del calendario, **Taglia di nuovo** ripete quelle stesse zone **subito**, oppure

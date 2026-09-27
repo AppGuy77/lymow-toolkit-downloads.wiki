@@ -7,7 +7,9 @@
 dåliga, och kvitterar fel och återupptar när det handlar om vardagens falsklarm.
 
 Allt ställs in under **[Inställningar](Settings-Tab-sv)**. Varje alternativ har ett **?** att hålla musen över som förklarar det
-på vanlig svenska, och varje del kan slås på eller av oberoende av de andra.
+på vanlig svenska, och varje del kan slås på eller av oberoende av de andra. Med fler än en klippare ger
+**Samma inställningar för alla klippare** överst i Varningar och fel *(v2.8.1)* alla klippare en gemensam uppsättning av
+de här inställningarna; när det är avslaget väljer du i en lista vilka klippare du ändrar, och varje sparning namnger dem.
 
 > ### ⚠️ Läs det här innan du förlitar dig på något av det
 > - **Det fungerar bara medan Toolkit körs.** Det är därför den ständigt påslagna
@@ -167,6 +169,10 @@ precis vid laddstationen, och utan fristen skulle klipparen aldrig kunna åka d�
 
 Varje paus och återupptagning **loggas med platsen och precisionen** vid tillfället.
 
+**Du har alltid sista ordet** *(v2.8.1)*: när du trycker på **Avbryt**, **Pausa** eller **Docka** medan RTK- eller länkvakten
+håller i sin egen paus släpper vakten taget — den återupptar inte klipparen senare när signalen kommer tillbaka.
+Händelseloggen säger det (”Vaktens automatiska återupptagning slopad”).
+
 ## 📡 RTK-länkvakt
 
 En **separat, oberoende** vakt som pausar klippningen i samma stund som **radiolänken mellan
@@ -246,6 +252,28 @@ skrivs inte av efter tre försök.
 
 Dess brytare och antal försök finns med de andra RTK-reglagen, i **Precisionsvärme** på kartan —
 inte i listan Varningar och fel.
+
+## 🚫 Avbryt klippningar som Toolkit inte startade *(v2.8.1)*
+
+Av som standard, under Varningar och fel. När det är på avslutas en **ny** klippning som startats för hand från den
+officiella appen, med klipparens egen knapp eller av ett annat Toolkit på kontot inom några sekunder, och **Efter avbrytning**
+avgör vad klipparen gör: **Skicka den till dockan** (jobbet överges, så Ladda & återuppta kan inte skicka ut den
+igen) eller **Lämna den där den stannade**. Toolkit får veta om starten genom Lymows eget meddelande ”klippningen har startat”,
+även medan det är frånkopplat för att spara molntrafik.
+
+Den avbryts **aldrig** när:
+- det här Toolkit startade den (knappar, dess egna scheman, Flottläge, klippning över flera kartor, Home Assistant via det här Toolkit);
+- klipparen fortsätter efter en laddning (Ladda & återuppta) eller efter en paus;
+- ett **schema som skapats i den officiella appen** startade den — Toolkit läser de schemana från klipparen och lyssnar
+  också efter Lymows meddelande ”Schemalagd klippning startad”, läser schemalistan igen innan det avbryter något,
+  och avbryter inte alls om det inte kan läsa den.
+
+Händelseloggen säger vad som hände (”🚫 Klippningen avbruten — Toolkit startade den inte”, sedan om klipparen
+bekräftade det), och aviseringslistan har en egen rad **Klippningen avbruten**. Låt det vara av om du startar klippningar för hand
+från den officiella appen eller delar kontot med ett andra Toolkit eller Home Assistant-tillägget.
+
+**Automatisk återhämtning startar aldrig om en klippare som står i sin docka** *(v2.8.1)*: ett fel som klipparen rapporterar
+medan den är dockad lämnas åt dig, även med fulladdat batteri.
 
 ## Vad som loggas
 

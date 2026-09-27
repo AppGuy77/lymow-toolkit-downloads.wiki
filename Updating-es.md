@@ -28,9 +28,11 @@ Haz clic en él para ver qué ha cambiado y luego en **Actualizar ahora** (Windo
 Verás que se detiene, se instala y vuelve — la página se recarga sola cuando termina. Tarda
 alrededor de un minuto.
 
-**Nunca se actualiza mientras el robot está trabajando.** Si el robot está cortando, en pausa, acoplando o
-volviendo, la actualización espera a que esté acoplado o en reposo. Una actualización automática que habría
-coincidido con un corte se aplaza, no se omite.
+**Nunca se actualiza mientras un robot está trabajando.** Si **cualquier** robot de la cuenta está cortando, en pausa,
+acoplando o volviendo, la actualización espera a que todos estén acoplados o en reposo — todos los robots desde la v2.8.1,
+no solo el que está en pantalla. Una actualización automática que habría coincidido con un corte se aplaza, no se
+omite. En Linux y macOS, la actualización instala los paquetes de la nueva versión antes de sustituir ningún archivo
+(v2.8.1); si eso falla, se detiene indicando el motivo y la versión anterior sigue funcionando.
 
 ## La pestaña Actualizaciones
 
@@ -40,7 +42,7 @@ Desde la **v2.7.1**, Actualizaciones es **su propia pestaña**, junto a Resumen,
 |---|---|
 | **Buscar actualizaciones** | Comprueba ahora mismo, en lugar de esperar a la siguiente comprobación programada |
 | **Con qué frecuencia** | Horas, días, semanal, mensual — o nunca |
-| **Instalar actualizaciones automáticamente** | Desactivado de forma predeterminada. Instala a la hora que elijas |
+| **Instalar actualizaciones automáticamente** | Instala a la hora que elijas. **La v2.8.1 lo activa una vez en todas las instalaciones**, con un aviso — desactívalo aquí y se queda desactivado |
 | **Instalar a las** | La hora del día para las instalaciones automáticas — elige una en la que el robot esté normalmente acoplado |
 | **Versión a la que volver** | Volver a una versión anterior |
 
@@ -104,7 +106,10 @@ Es idempotente — reutiliza tu inicio de sesión y tus copias de seguridad, act
 ## Docker
 
 El Toolkit muestra el aviso, pero un contenedor no puede sustituirse a sí mismo — eso necesitaría acceso al
-socket de Docker, que es root en el host. Actualízalo de la forma habitual:
+socket de Docker, que es root en el host. **Para las actualizaciones automáticas**, la pestaña Actualizaciones tiene
+**Activar las actualizaciones automáticas**, con pasos numerados y botones Copiar *(v2.8.1)*: un bloque de compose para el
+fork mantenido de Watchtower (`nickfedor/watchtower`) que actualiza solo el contenedor `lymow-toolkit` a las 3:00 de la madrugada
+en tu zona horaria. Si no, actualízalo de la forma habitual:
 
 ```bash
 docker compose pull
@@ -145,6 +150,8 @@ en él — ese es todo el proceso.
 
 **Para actualizar automáticamente**, activa **Actualización automática** en esa misma página del complemento. **Watchdog**,
 justo al lado, reinicia el complemento si alguna vez se detiene — merece la pena tenerlo activado para un robot que se está vigilando.
+**La v2.8.1 activa ambos una vez** para el complemento (Home Assistant lo confirma), y la pestaña Actualizaciones del Toolkit
+muestra ambos interruptores.
 
 Las actualizaciones de los complementos son cosa de Supervisor, que ya sabe hacerlas de forma segura, así que el Toolkit
 no intenta hacerlo por su cuenta.

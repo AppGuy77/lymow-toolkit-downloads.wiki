@@ -24,7 +24,7 @@ Zaškrtnite, čo sa prenesie:
 | | |
 |---|---|
 | **Nastavenia zón a kosenia** | limity presnosti pre jednotlivé zóny, režimy ochrany spojenia a nastavenia kosenia (výška, rýchlosť kosenia, nôž, vzor, rozostup, obvod) plus vaše globálne nastavenia kosenia |
-| **Bezpečnosť, ochrany, pásma teplotných máp a čerstvosť** | celý panel Bezpečnosť plus prahy pásiem teplotných máp a prahy dní čerstvosti |
+| **Bezpečnosť, ochrany, pásma teplotných máp a čerstvosť** | celý panel Upozornenia a chyby (vrátane rušenia kosení, ktoré Toolkit nespustil) plus prahy pásiem teplotných máp a prahy dní čerstvosti — neaktívne (sivé), kým je zapnuté **Rovnaké nastavenia pre všetky kosačky**, pretože všetky kosačky už majú rovnaké |
 | **Nastavenia prejazdu prechodmi** | režim prekážok, výška mechanizmu v prechode, zdvihnutie kolesa |
 | **Zarovnanie satelitnej snímky** | posun snímky, ktorý ste pretiahli na miesto |
 
@@ -59,6 +59,21 @@ Aj **🏠 Kosačka sa pri chybe vráti do stanice** je tu. To je nastavenie **v 
 rovnaké, aké má oficiálna aplikácia Lymow — zobrazené a nastaviteľné tu, aby sa obe aplikácie vždy zhodovali. V praxi
 prebíja automatické pokračovanie: kosačka zamieri domov v priebehu niekoľkých sekúnd od chyby, dávno pred uplynutím
 čakania automatického pokračovania. Vypnite ho, ak by ste radšej, aby Toolkit znova rozbehol zastavenú kosačku na mieste.
+
+**🚫 Zrušiť kosenia, ktoré Toolkit nespustil** *(v2.8.1, predvolene vypnuté)* ukončí nové kosenie spustené ručne
+z oficiálnej aplikácie, tlačidlom na kosačke alebo iným Toolkitom — v priebehu niekoľkých sekúnd — a **Po zrušení**
+pošle kosačku do stanice alebo ju nechá tam, kde zastala. Kosenie, ktoré spustil tento Toolkit, pokračovanie po nabití
+a kosenie spustené plánom vytvoreným v oficiálnej aplikácii sa nikdy nezrušia.
+
+**⚙️ Rovnaké nastavenia pre všetky kosačky** *(v2.8.1)* je úplne hore v tomto paneli, keď má váš účet viac ako jednu
+kosačku. **Zapnuté:** jedna spoločná sada nastavení Upozornenia a chyby pre všetky kosačky — spracovanie porúch, automatické
+pokračovanie, zdvihnutie mechanizmu pri uviaznutí, rušenie kosení, ktoré Toolkit nespustil, vlastný návrat kosačky do stanice
+pri chybe, ochrany RTK a spojenia a teplotné mapy (karta Mapa ⚙️), denník RTK a denník nabíjania, Zaznamenávať udalosti
+a dni Čerstvosti — vrátane kosačky pridanej neskôr. Zapnutie sa najprv opýta a každá kosačka prevezme nastavenia kosačky
+zobrazenej na obrazovke. **Vypnuté:** každá kosačka má vlastné; kosačky sa zobrazia ako zoznam — ťuknite na tie, ktoré meníte,
+a **Uložiť** použije zobrazené nastavenia na každú z nich (panel upozorní, keď majú vybrané kosačky rozdielne nastavenia).
+Každé uloženie uvedie kosačky, pre ktoré bolo, a zaznamená sa v denníku udalostí každej kosačky. Sú to nastavenia
+tohto Toolkitu: iná inštalácia (doplnok Home Assistant, iný počítač) má vlastné.
 
 👉 Úplné podrobnosti, každá možnosť a čo zámerne neurobí:
 **[Bezpečnostné ochrany a automatické obnovenie](Safety-Guards-and-Auto-Recovery-sk)**
@@ -234,6 +249,17 @@ vzdialeného odkazu https, pridajte ho na plochu (jedno ťuknutie na Androide; d
 a stlačte **Zapnúť pre tento telefón**. Rovnaké správy a rovnaký zoznam **Ktoré upozornenia** ako
 kanál Home Assistant; naraz len jeden kanál. Celá stránka: **[Push upozornenia](Push-Notifications-sk)**.
 
+**Vlastné upozornenia Lymow** *(v2.8.1)*: správy, ktoré dostáva oficiálna aplikácia (spustenie kosenia, dážď, poruchy
+nabíjania), prichádzajú rovnakým kanálom, jedna pri každej udalosti. **Úroveň upozornení** zobrazená pri nich je vlastné
+nastavenie oficiálnej aplikácie pre každú kosačku; Toolkit ju drží na **Všetko** a je uzamknutá, pretože Toolkit sa
+na tieto správy aj prebúdza a reaguje na ne. Čo príde do vášho telefónu, sa stále vyberá v **Ktoré upozornenia**.
+
+**Zostať neustále pripojený** *(v2.8.1, v časti Diaľkové ovládanie a pripojenie)*: predvolene vypnuté. Keď kosačka
+minútu stojí a nie je čo zaznamenávať, Toolkit sa odpojí od cloudu Lymow, ako to robí zatvorená oficiálna aplikácia,
+a znova sa pripojí v okamihu, keď Lymow oznámi, že sa kosačka spustila, pokračovala alebo zastavila pre chybu,
+keď otvoríte stránku, pošlete príkaz, pred plánom Toolkitu a pre kameru. Zapnuté = zostať pripojený
+nepretržite, ako predtým. Pozrite **[Rozšírené údaje](Advanced-Data-Tab-sk)** → Komunikácia s cloudom.
+
 
 ## 🌱 Prahy čerstvosti 🧰
 
@@ -268,15 +294,21 @@ nainštalovať.
 | **Inštalovať o** | Čas dňa pre automatické inštalácie — vyberte taký, keď je kosačka zvyčajne zadokovaná |
 | **Verzia na vrátenie** | Vrátiť sa na staršiu verziu (len v1.44.0 a novšie) |
 
-**Nikdy neinštaluje, kým kosačka pracuje** — ak kosí, je pozastavená, dokuje alebo
-sa vracia, aktualizácia počká, kým bude zadokovaná alebo nečinná, namiesto toho, aby vynechala celý deň.
+**Nikdy sa neinštaluje, kým kosačka pracuje** — ak **ktorákoľvek** kosačka na účte kosí, je pozastavená,
+dokuje alebo sa vracia, aktualizácia počká, kým budú všetky zadokované alebo nečinné, namiesto toho, aby vynechala celý deň
+(od v2.8.1 platí pre každú kosačku, nie iba pre tú na obrazovke).
+
+**v2.8.1 raz zapne automatické aktualizácie v každej inštalácii** (v čase nastavenom tu, keď sú všetky kosačky
+nečinné), s oznámením; ak ich tu vypnete, zostanú vypnuté. Na Linuxe a macOS aktualizácia nainštaluje balíky novej
+verzie skôr, než vymení akýkoľvek súbor.
 
 **Inštalovať o** beží podľa vašej sekcie **Časové pásmo** vyššie, nie podľa
 hodín stroja, na ktorom Toolkit beží — NAS alebo server je veľmi často nastavený na UTC. Opravené vo v1.45.0.
 
-Na **Dockeri** a v **Home Assistante** sa Toolkit nedokáže nahradiť sám, takže ovládacie prvky automatickej inštalácie
-sú tam skryté, namiesto toho, aby sa zobrazovali a nič nerobili: Docker sa aktualizuje pomocou
-`docker compose pull` a doplnok sa aktualizuje z vlastnej stránky v Home Assistante.
+Na **Dockeri** a v **Home Assistante** sa Toolkit nedokáže nahradiť sám, takže jeho vlastné ovládacie prvky automatickej
+inštalácie sú tam skryté: Docker sa aktualizuje pomocou `docker compose pull` (karta Aktualizácie má podrobný postup
+**Zapnúť automatické aktualizácie** s Watchtower, v2.8.1) a v Home Assistante Toolkit pre doplnok zapne vlastné
+prepínače Home Assistantu **Automatická aktualizácia** a **Watchdog** (v2.8.1) a oba prepínače tu zobrazuje.
 
 Ponúkajú sa len skutočné vydania; testovacie zostavy sa nikdy neinzerujú. Kontrola sa verejnej stránky vydaní na
 GitHube spýta, aká je najnovšia verzia — nič o vás ani o vašej kosačke sa neodosiela a môžete to

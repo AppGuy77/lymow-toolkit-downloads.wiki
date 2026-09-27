@@ -64,6 +64,8 @@ Home Assistant suhtleb selliste seadmetega MQTT kaudu, seega vajab ta brokerit: 
   Mosquitto**, mis avab lisandmooduli lehe uues aknas; lüliti jääb halliks, kuni Mosquitto töötab, ja ärkab siis
   ise ellu ilma värskendamata. Kui see on sees, võtab lisandmoodul brokeri sisselogimise Home Assistanti
   Supervisorilt ning lisab MQTT integratsiooni, ala Muru ja töölaua ise. Ei aadressi, ei parooli, ei juurdepääsuvõtit.
+  Kui Mosquitto hiljem seiskub, ütleb seadistus, et käivitaksid (või paigaldaksid) selle jaotises Seaded →
+  Lisandmoodulid → Mosquitto broker — Home Assistant ei luba lisandmoodulil teisi lisandmooduleid käivitada *(v2.8.1)*.
 - **Windowsis, Dockeris, Linuxis või macOS-is:** ava lüliti kohal **Home Assistanti aadress ja juurdepääsuvõti**
   ja sisesta need kõigepealt (võti tuleb sinu Home Assistanti profiilist → Turvalisus → Pikaajalised
   juurdepääsuvõtmed). Lüliti seadistab seejärel kõik ise, paigaldades ja käivitades selle võtme kaudu ka
@@ -141,8 +143,9 @@ Lülita **Luba Home Assistant ja automaatikad** välja. Avaldamine peatub ja loe
 eemaldada: niidukiseadmed ja nende olemid ning töölauad ja ala Muru (mõlemad vaikimisi märgitud). MQTT
 integratsiooni, selle sisselogimist ja Mosquitto brokerit pakutakse ainult siis, kui miski muu Home Assistantis
 MQTT-d ei kasuta, ja need on vaikimisi märkimata — kellegi teise Zigbee sild või andurid ei lähe kunagi koos
-Toolkitiga. Sinu seaded ja võti säilivad, nii et uuesti sisselülitamine on üks klõps. Väljas jääb väljas, ka
-lisandmoodulis.
+Toolkitiga. Lisandmoodulis eemaldad Mosquitto enda jaotises Seaded → Lisandmoodulid: Home Assistant ei luba
+lisandmoodulil teisi lisandmooduleid eemaldada, seega ütleb loend seda *(v2.8.1)*. Sinu seaded ja võti säilivad,
+nii et uuesti sisselülitamine on üks klõps. Väljas jääb väljas, ka lisandmoodulis.
 
 ## Probleeme?
 

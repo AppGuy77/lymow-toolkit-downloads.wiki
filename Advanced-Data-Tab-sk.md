@@ -72,6 +72,28 @@ zaparkovaná týždeň nezaplní súbor. Zaznamenávanie je predvolene zapnuté:
 tak posiela, takže nepridáva žiadne cloudové dáta. Je tu prepínač na zastavenie nových riadkov a 🗑 na
 vymazanie histórie.
 
+## ☁️ Komunikácia s cloudom 🧰 *(v2.8.1)*
+
+Koľko Toolkit komunikuje s touto kosačkou cez cloud Lymow:
+
+- **Správy odoslané za poslednú hodinu.**
+- **Režim** — čo práve robí, jedným riadkom:
+  - **Spí** — odpojené, nič sa neposiela, ako keď je oficiálna aplikácia zatvorená; ďalšia správa od Lymow ho prebudí.
+  - **Zastavená** — nič na zaznamenanie, nič sa neposiela; do minúty spánok.
+  - **Nabíja sa** — batéria sa číta každých 5 minút pre vaše upozornenie *Plne nabitá*.
+  - **Kosí** — jedna správa každých 30 sekúnd (kosačka posiela svoju polohu a stav sama); so zapnutou teplotnou
+    mapou každý údaj RTK, ktorý vytvorí prijímač kosačky; len so zapnutou ochranou jedna každých 15 sekúnd.
+  - **Táto stránka je otvorená** — stav každé 3 sekundy a vyfarbovanie pokosenej plochy každé 3 sekundy počas kosenia.
+  - **Neodpovedá** — kosačka neodpovedá (vypnutá, bez signálu): jedna správa za minútu, po
+    5 minútach spánok, pokiaľ sa nikto nepozerá.
+- **Posledná odpoveď kosačky** a **Pripojenie** — pripojené alebo spí, a prečo zostáva pripojené („blíži sa
+  plán Toolkitu“, „ochrana čaká na pokračovanie kosenia“, …).
+
+Keď kosačka stojí a nie je čo zaznamenávať, Toolkit sa o minútu odpojí a znova sa pripojí v okamihu,
+keď Lymow oznámi, že sa kosačka spustila, pokračovala alebo zastavila pre chybu, keď otvoríte stránku alebo pošlete
+príkaz, pred plánom Toolkitu a pre kameru. **Zostať neustále pripojený** (Nastavenia → Diaľkové ovládanie a pripojenie)
+ho udrží pripojený, ako predtým. Stav Spí nie je pre Home Assistant „offline“ — Home Assistant si ponechá posledné hodnoty.
+
 ## Denník udalostí 🧰
 
 História všetkého podstatného s dátumom a časom:
@@ -91,6 +113,13 @@ História všetkého podstatného s dátumom a časom:
 - **Udalosti spojenia** — výpadky spojenia, opätovné pripojenia a súperenie o účet („túto účet
   používa iná aplikácia“).
 - **Zmeny základne RTK** s poslednými 4 znakmi každého sériového čísla a s tým, kto ju prepol.
+- *(v2.8.1)* **📤 Odoslané do kosačky** — každý príkaz, ktorý Toolkit pošle, spolu s tým, čo ho poslalo, takže „bez
+  pokynu z Toolkitu“ sa dá overiť podľa tohto zoznamu. Každá zmena toho, čo kosačka robí, sa teraz zaznamená hneď,
+  ako nastane (nielen tie, ktoré zachytila pravidelná kontrola), ovládanie kosačky z karty Ovládanie sa pripisuje
+  Toolkitu, kosenie, ktoré spustil vlastný plán kosačky, je zakaždým pomenované, a štart, ktorý kosačka ohlási
+  o chvíľu neskôr, dostane nadväzujúci riadok.
+- *(v2.8.1)* **Vlastné správy Lymow** (📲 „Kosenie sa začalo…“), riadky **Upozornenia a chyby uložené** a **Zrušiť
+  kosenia, ktoré Toolkit nespustil: zapnuté/vypnuté** a riadky **😴 Odpojené / ⏰ Znova pripojené** s dôvodom.
 
 Každý riadok nesie okrem času aj **dátum**.
 

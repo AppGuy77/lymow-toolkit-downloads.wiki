@@ -100,6 +100,11 @@ kalendoriuje, **įspėja, kai vienas persidengia su Toolkit pjovimu**, ir gali *
 tvarkaraštį už jus. Taip išvengiama klasikinės problemos, kai du planuokliai kaunasi dėl tos pačios
 vejapjovės.
 
+*(v2.8.1)* Atidarius kalendorių, jie vėl nuskaitomi iš vejapjovės, o eilutė po kalendoriumi nurodo, kada jie
+buvo nuskaityti paskutinį kartą (**📱 Oficialios programėlės tvarkaraščiai: nuskaityti iš vejapjovės prieš 2 min**). **Atšaukti ne Toolkit
+pradėtus pjovimus** (Įspėjimai ir klaidos) niekada neatšaukia pjovimo, kurį pradėjo vienas iš šių tvarkaraščių — žr.
+**[Saugos apsaugos](Safety-Guards-and-Auto-Recovery-lt)**.
+
 ## 🔁 Pjauti dar kartą
 
 Bet kuriame kalendoriaus pjovime **Pjauti dar kartą** arba iš naujo paleidžia tas pačias zonas **dabar pat**, arba

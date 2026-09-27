@@ -27,8 +27,8 @@ un ❌ con qué hacer en cada caso:
 4. **No dentro de Home Assistant.** Desde el complemento, abre en su lugar el enlace remoto.
 
 La página muestra solo lo que encaja con el dispositivo en el que estás: un móvil ve su propia tarjeta de activación y la
-lista de móviles; un ordenador ve el **QR para configurar un móvil**, la dirección, el interruptor de escritorio y —
-solo mientras los navegadores de ordenador estén permitidos — su propia tarjeta **Este ordenador**.
+lista de móviles; un ordenador ve el **QR para configurar un móvil**, la dirección y su propia tarjeta
+**Este ordenador**.
 
 Cuando las cuatro están en ✅, toca **Activar para este móvil**. El móvil pregunta una vez si el Toolkit puede
 mostrar notificaciones; responde Permitir. Ese móvil aparece ahora bajo **Móviles que reciben notificaciones**, y
@@ -36,9 +36,27 @@ el canal se activa.
 
 ## Qué recibes, y dónde elegirlo
 
-Los **mismos 31 mensajes cortos** que el canal de Home Assistant, de la misma lista: **Qué
+Los **mismos mensajes cortos** que el canal de Home Assistant, de la misma lista: **Qué
 notificaciones → Elegir…** abre cada mensaje con su propio interruptor y un botón **Probar**. **Enviar
 prueba** en la página envía una prueba a cada móvil de la lista e informa de lo que respondió cada uno.
+
+**Cómo terminó un trabajo** lo indica el propio informe de fin de tarea del robot *(v2.8.1)*: **Trabajo completado** solo cuando el
+robot dice que lo completó, **Trabajo cancelado** cuando se canceló y **Trabajo finalizado** cuando el robot no presentó ningún informe.
+**Volviendo a recargar** se envía solo cuando el robot está en su propio nivel de batería de retorno; un viaje a la estación tras
+una cancelación o por lluvia es un simple **Acoplando**.
+
+## Mensajes propios de Lymow *(v2.8.1)*
+
+Los mensajes que recibe la aplicación oficial de Lymow — **corte iniciado**, **lluvia**, **fallos de carga** y demás — también
+llegan aquí, por el canal que esté activado, con el nombre del robot como título y con las propias palabras de Lymow. Cada evento es
+**una sola** notificación: cuando Lymow envía un mensaje sobre algo, el mensaje propio del Toolkit sobre ese mismo evento ya no
+se envía. No hay un interruptor aparte: las notificaciones están activadas o desactivadas.
+
+Para ello, el Toolkit mantiene el **nivel de notificaciones de Lymow** de tu robot en **Todo** (Ajustes → Acceso desde el móvil y
+notificaciones → **Notificaciones propias de Lymow**). Es el mismo ajuste que en la aplicación oficial, así que ambas muestran siempre
+el mismo valor, y está bloqueado ahí porque el Toolkit también usa estos mensajes para despertarse y actuar (consulta
+**[Datos avanzados](Advanced-Data-Tab-es)** → Tráfico con la nube). Lo que llega a tu móvil se sigue eligiendo en **Qué
+notificaciones**.
 
 ## Las reglas
 
@@ -48,7 +66,10 @@ prueba** en la página envía una prueba a cada móvil de la lista e informa de 
   móviles por casa.
 - **Un móvil que borra los datos de su navegador o elimina el icono** sale de la lista por sí solo la
   primera vez que un mensaje no puede llegarle, y la lista dice por qué. Vuelve a activarlo desde ese móvil.
-- **Permitir navegadores de ordenador** deja que el Chrome, Edge o Firefox de un PC las reciba también, sin paso de instalación. Desactivado por defecto; los PC que ya estén en la lista se saltan mientras está desactivado. Desde la **v2.7.1**, el interruptor surte efecto en cuanto lo activas — actívalo y luego pulsa **Activar para este ordenador** — y un navegador que bloquea el push (Brave, por ejemplo) lo dice e indica qué cambiar, en lugar de fallar en silencio.
+- **También los ordenadores.** El Chrome, Edge o Firefox de un PC puede recibirlas sin paso de instalación: pulsa
+  **Activar para este ordenador** en ese ordenador. Desde la **v2.8.1** no hay un interruptor aparte para los
+  navegadores de ordenador. Un navegador que bloquea el push (Brave, por ejemplo) lo dice e indica qué cambiar, en lugar de
+  fallar en silencio.
 - **Dirección para los móviles.** El enlace remoto, o **Mi propia dirección https** si tienes tu propio https
   delante del Toolkit (un proxy inverso con un certificado real). Una dirección http normal se rechaza —
   el móvil también la rechazaría.
@@ -59,7 +80,9 @@ prueba** en la página envía una prueba a cada móvil de la lista e informa de 
 - **«Las notificaciones están bloqueadas para este sitio».** Respondiste No permitir una vez. Permítelas en los
   ajustes del navegador del móvil para la dirección del Toolkit y vuelve.
 - **Un móvil ha dejado de recibir mensajes.** Mira su fila: un mensaje que no se pudo entregar muestra
-  ahí el motivo. Si la fila ha desaparecido, el móvil perdió su suscripción — vuelve a activarlo desde
+  ahí el motivo. Si el servicio push rechazó la suscripción del móvil (Apple dice
+  *VapidPkHashMismatch*), el móvil la renueva por sí solo la próxima vez que abras el Toolkit desde su
+  icono *(v2.8.1)*. Si la fila ha desaparecido, el móvil perdió su suscripción — vuelve a activarlo desde
   ese móvil.
 - **El iPhone no muestra nada.** Asegúrate de haber abierto el Toolkit desde el icono de la pantalla de inicio, y de que el
   icono se añadió desde el enlace remoto https (un icono añadido desde la dirección http de casa no puede recibir

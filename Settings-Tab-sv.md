@@ -24,7 +24,7 @@ Bocka i vad som ska följa med:
 | | |
 |---|---|
 | **Zon- och klippinställningar** | precisionsgränser per zon, länkvaktens lägen och klippinställningar (höjd, klipphastighet, kniv, mönster, banavstånd, kant), plus dina globala klippinställningar |
-| **Säkerhet, vakter, värmeband och fräschhet** | hela Säkerhetspanelen, plus värmekartornas bandtrösklar och fräschhetens dagtrösklar |
+| **Säkerhet, vakter, värmeband och fräschhet** | hela panelen Varningar och fel (inklusive avbrytning av klippningar som Toolkit inte startade), plus värmekartornas bandtrösklar och fräschhetens dagtrösklar — nedtonat medan **Samma inställningar för alla klippare** är på, eftersom alla klippare redan har samma |
 | **Inställningar för passager** | hinderläge, klipphöjd i passager, hjullyft |
 | **Inriktning av satellitbild** | den bildförskjutning du dragit på plats |
 
@@ -59,6 +59,22 @@ hjulslirning höjer den klippaggregatet, återupptar och går tillbaka till din 
 samma som i den officiella Lymow-appen — som visas och ställs in här så att båda apparna alltid är överens. I praktiken går den före
 automatisk återupptagning: klipparen kör hem inom några sekunder efter ett fel, långt innan väntetiden för automatisk
 återupptagning har gått ut. Stäng av den om du hellre vill att Toolkit får igång en stoppad klippare där den står.
+
+**🚫 Avbryt klippningar som Toolkit inte startade** *(v2.8.1, av som standard)* avslutar en ny klippning som startades för hand
+från den officiella appen, med klipparens knapp eller av ett annat Toolkit — inom några sekunder — och **Efter avbrytning**
+skickar klipparen till laddstationen eller lämnar den där den stannade. En klippning som det här Toolkit startade, en
+återupptagning efter laddning och en klippning som startades av ett schema som skapats i den officiella appen avbryts aldrig.
+
+**⚙️ Samma inställningar för alla klippare** *(v2.8.1)* finns högst upp i den här panelen när ditt konto har mer än en
+klippare. **På:** en uppsättning Varningar och fel för alla klippare — felhantering, automatisk återupptagning, höjning av
+klippaggregatet för att komma loss, avbrytning av klippningar som Toolkit inte startade, klipparens egen återgång till
+laddstationen vid fel, RTK- och länkvakterna och värmekartorna (fliken Karta ⚙️), RTK-prov- och laddningsloggarna,
+Registrera händelser och fräschhetsdagarna — även för en klippare som läggs till senare. Att slå på det frågar först, och
+alla klippare får inställningarna från klipparen som visas på skärmen. **Av:** varje klippare har sina egna; klipparna
+visas som en lista — tryck på dem du ändrar, så tillämpar **Spara** det som visas på var och en av dem (panelen säger
+till när de valda klipparna är olika inställda). Varje sparning anger vilka klippare den gällde, och varje klippares
+händelselogg registrerar den. Det här är inställningarna för det här Toolkit: en annan installation
+(Home Assistant-tillägget, en annan dator) behåller sina egna.
 
 👉 Alla detaljer, varje alternativ och vad den medvetet inte gör:
 **[Säkerhetsvakter och automatisk återhämtning](Safety-Guards-and-Auto-Recovery-sv)**
@@ -241,6 +257,17 @@ https-bortalänk, lägg till det på hemskärmen (ett tryck på Android; två tr
 och tryck på **Slå på för den här telefonen**. Samma meddelanden och samma lista **Vilka aviseringar** som
 Home Assistant-kanalen; en kanal åt gången. Hela sidan: **[Pushaviseringar](Push-Notifications-sv)**.
 
+**Lymows egna aviseringar** *(v2.8.1)*: meddelandena som den officiella appen får (klippning startad, regn,
+laddningsfel) kommer via samma kanal, ett per händelse. **Aviseringsnivå**, som visas där, är den officiella
+appens egen inställning per klippare; Toolkit håller den på **Alla** och den är låst, eftersom Toolkit också vaknar
+och agerar på de meddelandena. Vad som når din telefon väljer du fortfarande i **Vilka aviseringar**.
+
+**Förbli ansluten hela tiden** *(v2.8.1, under Fjärrstyrning & anslutning)*: av som standard. När klipparen har
+stått stilla i en minut utan något att fånga upp kopplar Toolkit från Lymow-molnet, som den officiella appen gör
+när den är stängd, och ansluter igen i samma ögonblick som Lymow säger att klipparen startade, återupptog eller
+stannade på grund av ett fel, när du öppnar sidan, skickar ett kommando, före ett schema i Toolkit och för kameran.
+På = förbli ansluten dygnet runt, som förut. Se **[Avancerade data](Advanced-Data-Tab-sv)** → Molntrafik.
+
 
 ## 🌱 Fräschhetströsklar 🧰
 
@@ -275,15 +302,22 @@ installera den åt dig.
 | **Installera kl.** | Tid på dygnet för automatiska installationer — välj en då klipparen normalt är dockad |
 | **Version att återgå till** | Gå tillbaka till en tidigare version (endast v1.44.0 och nyare) |
 
-Den **installerar aldrig medan klipparen arbetar** — om den klipper, är pausad, dockar eller
-återvänder väntar uppdateringen tills den är dockad eller inaktiv i stället för att hoppa över dagen.
+Den **installerar aldrig medan en klippare arbetar** — om **någon** klippare på kontot klipper, är pausad,
+dockar eller återvänder väntar uppdateringen tills alla är dockade eller inaktiva i stället för att hoppa över dagen
+(alla klippare sedan v2.8.1, inte bara den på skärmen).
+
+**v2.8.1 slår på automatiska uppdateringar en gång för varje installation** (vid tiden som anges här, när alla
+klippare är inaktiva), med ett meddelande; slår du av det här förblir det avstängt. På Linux och macOS installerar
+en uppdatering den nya versionens paket innan den byter ut någon fil.
 
 **Installera kl.** följer din sektion **Tidszon** ovan, inte
 klockan på maskinen som kör den — en NAS eller server är mycket ofta inställd på UTC. Åtgärdat i v1.45.0.
 
-På **Docker** och **Home Assistant** kan Toolkit inte byta ut sig självt, så kontrollerna för automatisk installation
-är dolda där i stället för att visas utan att göra något: Docker uppdateras med
-`docker compose pull`, och tillägget uppdateras från sin egen sida i Home Assistant.
+På **Docker** och **Home Assistant** kan Toolkit inte byta ut sig självt, så dess egna kontroller för automatisk
+installation är dolda där: Docker uppdateras med `docker compose pull` (fliken Uppdateringar har steg-för-steg-
+instruktioner under **Slå på automatiska uppdateringar** med Watchtower, v2.8.1), och på Home Assistant slår Toolkit
+på Home Assistants egna **Automatisk uppdatering** och **Watchdog** för tillägget (v2.8.1) och visar båda
+reglagen här.
 
 Bara riktiga utgåvor erbjuds; testbyggen annonseras aldrig. Kontrollen frågar GitHubs offentliga
 utgåvesida vilken den nyaste versionen är — inget om dig eller din klippare skickas, och du kan

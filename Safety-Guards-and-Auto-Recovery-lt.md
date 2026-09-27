@@ -7,7 +7,9 @@
 o pašalina gedimus ir tęsia, kai tai kasdieniai klaidingi pavojaus signalai.
 
 Viską nustatykite **[Nustatymuose](Settings-Tab-lt)**. Kiekviena parinktis turi **?** užvedimo paaiškinimą
-paprasta kalba, o kiekvieną dalį galima įjungti ar išjungti atskirai.
+paprasta kalba, o kiekvieną dalį galima įjungti ar išjungti atskirai. Turint daugiau nei vieną vejapjovę,
+parinktis **Vienodi nustatymai visoms vejapjovėms** skilties Įspėjimai ir klaidos viršuje *(v2.8.1)* visoms vejapjovėms taiko vieną
+šių nustatymų rinkinį; ją išjungus, keičiamas vejapjoves pasirenkate iš sąrašo, o kiekvienas išsaugojimas jas įvardija.
 
 > ### ⚠️ Perskaitykite tai, prieš pasikliaudami bet kuo iš to
 > - **Tai veikia tik tol, kol Toolkit veikia.** Būtent todėl svarbi visada įjungta foninė
@@ -166,6 +168,10 @@ prasta, ir be atlaidumo vejapjovė niekada negalėtų išvažiuoti). Žr.
 
 Kiekvienas pristabdymas ir tęsimas **užregistruojamas su vieta ir to meto tikslumu**.
 
+**Jūs visada laimite** *(v2.8.1)*: kai paspaudžiate **Atšaukti**, **Pristabdyti** arba **Į stotelę**, kol RTK ar ryšio apsauga
+laiko savo pačios pauzę, apsauga pasitraukia — vėliau, signalui grįžus, ji vejapjovės darbo nebetęs. Įvykių
+žurnale tai nurodoma („Apsaugos automatinio tęsimo atsisakyta“).
+
 ## 📡 RTK ryšio apsauga
 
 **Atskira, nepriklausoma** apsauga, kuri pristabdo pjovimą vos **radijo ryšiui tarp RTK bazinės
@@ -242,6 +248,28 @@ vejapjovė, kelioms minutėms praradusi poziciją po medžiu, nenurašoma po tri
 
 Jos jungiklis ir bandymų skaičius yra su kitais RTK valdikliais, **Tikslumo žemėlapyje** žemėlapyje — o ne
 sąraše Įspėjimai ir klaidos.
+
+## 🚫 Atšaukti ne Toolkit pradėtus pjovimus *(v2.8.1)*
+
+Pagal numatymą išjungta, skiltyje Įspėjimai ir klaidos. Kai įjungta, **naujas** pjovimas, pradėtas rankiniu būdu oficialioje programėlėje,
+vejapjovės mygtuku arba kito toje pačioje paskyroje veikiančio Toolkit, nutraukiamas per kelias sekundes, o **Po atšaukimo**
+nusprendžia, ką daro vejapjovė: **Siųsti į stotelę** (užduoties atsisakoma, todėl „Įkrovimas ir tęsimas“ negali jos vėl
+išvesti laukan) arba **Palikti ten, kur sustojo**. Apie pradžią Toolkit sužino iš pačios Lymow žinutės „pjovimas pradėtas“,
+net kai yra atsijungęs, kad taupytų debesies srautą.
+
+Jis **niekada** neatšaukiamas, kai:
+- jį pradėjo šis Toolkit (mygtukai, jo paties tvarkaraščiai, parko režimas, kelių žemėlapių pjovimas, Home Assistant per šį Toolkit);
+- vejapjovė tęsia darbą po įkrovimo („Įkrovimas ir tęsimas“) arba po pauzės;
+- jį pradėjo **oficialioje programėlėje sukurtas tvarkaraštis** — Toolkit nuskaito tuos tvarkaraščius iš vejapjovės, taip pat
+  klausosi Lymow žinutės „Suplanuotas pjovimas pradėtas“, prieš ką nors atšaukdamas dar kartą nuskaito tvarkaraščių sąrašą
+  ir visiškai nieko neatšaukia, jei negali jo nuskaityti.
+
+Įvykių žurnale nurodoma, kas nutiko („🚫 Pjovimas atšauktas — jį pradėjo ne Toolkit“, tada — ar vejapjovė
+tai patvirtino), o pranešimų sąraše yra atskira eilutė **Pjovimas atšauktas**. Palikite tai išjungtą, jei pjovimus pradedate rankiniu būdu
+oficialioje programėlėje arba dalijatės paskyra su antru Toolkit ar Home Assistant priedu.
+
+**Automatinis atkūrimas niekada nepaleidžia vejapjovės iš naujo jai stovint stotelėje** *(v2.8.1)*: gedimas, kurį vejapjovė praneša
+būdama stotelėje, paliekamas jums, net esant pilnam akumuliatoriui.
 
 ## Kas registruojama
 

@@ -73,6 +73,28 @@ Una riga per ogni **cambiamento** dello stato di carica, mai una per lettura, co
 riempie il file. La registrazione è attiva per impostazione predefinita: legge dati che il robot sta già inviando, quindi non aggiunge
 traffico cloud. C'è un interruttore per fermare le nuove righe e un 🗑 per cancellare la cronologia.
 
+## ☁️ Traffico cloud 🧰 *(v2.8.1)*
+
+Quanto il Toolkit comunica con questo robot tramite il cloud Lymow:
+
+- **Messaggi inviati nell'ultima ora.**
+- **Modalità** — cosa sta facendo in questo momento, in una riga:
+  - **In standby** — disconnesso, nulla inviato, come l'app ufficiale quando è chiusa; il prossimo messaggio di Lymow lo riattiva.
+  - **Fermo** — nulla da rilevare, nulla inviato; in standby entro un minuto.
+  - **In carica** — la batteria viene letta ogni 5 minuti per la tua notifica *Carica completa*.
+  - **In taglio** — un messaggio ogni 30 secondi (il robot invia da solo posizione e stato); con una mappa di
+    calore attiva, ogni lettura RTK fatta dalla scheda del robot; con solo una protezione attiva, una ogni 15 secondi.
+  - **Questa pagina è aperta** — stato ogni 3 secondi, e la colorazione delle aree tagliate ogni 3 secondi mentre taglia.
+  - **Non risponde** — il robot non risponde (spento, senza segnale): un messaggio al minuto, in standby dopo
+    5 minuti, a meno che qualcuno non stia guardando.
+- **Ultima risposta dal robot** e **Connessione** — connesso, o in standby, e perché viene mantenuto connesso («una
+  programmazione del Toolkit sta per partire», «una protezione è in attesa di riprendere il taglio», …).
+
+Quando il robot è fermo senza nulla da rilevare, il Toolkit si disconnette un minuto dopo e si riconnette nel
+momento in cui Lymow dice che il robot è partito, ha ripreso o si è fermato per un errore, quando apri la pagina o invii un comando,
+prima di una programmazione del Toolkit e per la telecamera. **Resta sempre connesso** (Impostazioni → Controllo remoto e connettività)
+lo mantiene connesso, come prima. In standby non significa «offline» per Home Assistant, che conserva gli ultimi valori.
+
 ## Registro eventi 🧰
 
 Una cronologia con data e ora di tutto ciò che è stato importante:
@@ -92,6 +114,13 @@ Una cronologia con data e ora di tutto ciò che è stato importante:
 - **Eventi di connessione** — cadute del collegamento, riconnessioni e conflitti sull'account («un'altra app sta
   usando questo account»).
 - **Cambi di base RTK**, con gli ultimi 4 caratteri di ciascun numero di serie e chi l'ha cambiata.
+- *(v2.8.1)* **📤 Inviato al robot** — ogni comando che il Toolkit invia, indicando cosa l'ha inviato, così «non su
+  comando del Toolkit» si può verificare confrontandolo con l'elenco. Ogni cambiamento in ciò che il robot sta facendo ora viene
+  registrato nel momento in cui avviene (non solo quelli colti da un controllo periodico), la guida del robot dalla scheda Controllo remoto
+  viene attribuita al Toolkit, un taglio avviato dalla programmazione del robot stesso viene indicato ogni volta, e un avvio che il robot
+  annuncia un attimo dopo riceve una riga aggiuntiva.
+- *(v2.8.1)* Righe per i **messaggi di Lymow stesso** (📲 «Il taglio è iniziato…»), **Avvisi ed errori salvati** e **Annulla
+  i tagli non avviati dal Toolkit: attivo/disattivo**, e righe **😴 Disconnesso / ⏰ Ricollegato** con il motivo.
 
 Ogni riga riporta la **data** oltre all'ora.
 

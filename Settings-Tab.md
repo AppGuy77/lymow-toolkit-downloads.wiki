@@ -24,7 +24,7 @@ Tick what moves:
 | | |
 |---|---|
 | **Zone & cut settings** | per-zone precision limits, link-guard modes, and cut settings (height, mowing speed, blade, pattern, spacing, perimeter), plus your global cut settings |
-| **Safety, guards, heat bands & freshness** | the whole Safety panel, plus heat-map band thresholds and freshness day thresholds |
+| **Safety, guards, heat bands & freshness** | the whole Warnings & errors panel (canceling mows the Toolkit didn't start included), plus heat-map band thresholds and freshness day thresholds — greyed out while **Same settings for all mowers** is on, because every mower already has the same |
 | **Channel travel settings** | obstacle mode, channel deck height, wheel lift |
 | **Satellite image alignment** | the imagery offset you dragged into place |
 
@@ -59,6 +59,21 @@ slip it lifts the deck, resumes, and returns to your height after a clean run, w
 the same one the official Lymow app has — shown and set here so both apps always agree. It overrides
 auto-resume in practice: the mower heads home within seconds of an error, long before auto-resume's
 wait is up. Turn it off if you would rather the toolkit got a stopped mower going again where it is.
+
+**🚫 Cancel mows the Toolkit didn't start** *(v2.8.1, off by default)* ends a new mow that was started by hand
+from the official app, with the mower's button or by another Toolkit — within seconds — and **After canceling**
+sends the mower to the dock or leaves it where it stopped. A mow this Toolkit started, a resume after a charge,
+and a mow started by a schedule made in the official app are never canceled.
+
+**⚙️ Same settings for all mowers** *(v2.8.1)* sits at the top of this panel when your account has more than one
+mower. **On:** one set of Warnings & errors for every mower — fault handling, auto-resume, deck rescue, canceling
+mows the Toolkit didn't start, the mower's own return-to-dock-on-error, the RTK and link guards and heat maps
+(Map tab ⚙️), the RTK sample and charging logs, Record events and the Freshness days — a mower added later
+included. Turning it on asks first, and every mower takes the settings of the mower on screen. **Off:** each mower
+has its own; the mowers show as a list — tap the ones you are changing, and **Save** applies what is shown to
+each of them (the panel says when the picked mowers are set differently). Every save names the mowers it was
+for, and each mower's event log records it. These are this Toolkit's settings: another install (the Home
+Assistant add-on, another computer) keeps its own.
 
 👉 Full detail, every option, and what it deliberately won't do:
 **[Safety Guards and Auto-Recovery](Safety-Guards-and-Auto-Recovery)**
@@ -253,6 +268,17 @@ https away link, add it to the home screen (one tap on Android; two taps on iPho
 and press **Turn on for this phone**. Same messages and the same **Which notifications** list as the
 Home Assistant channel; one channel at a time. Full page: **[Push Notifications](Push-Notifications)**.
 
+**Lymow's own notifications** *(v2.8.1)*: the messages the official app gets (mowing started, rain, charging
+faults) arrive through the same channel, one per event. The **Notification level** shown there is the official
+app's own per-mower setting; the Toolkit keeps it on **All** and it is locked, because the Toolkit also wakes up
+and acts on those messages. What reaches your phone is still chosen in **Which notifications**.
+
+**Stay connected all the time** *(v2.8.1, under Remote & connectivity)*: off by default. When the mower has been
+stopped for a minute with nothing to capture, the Toolkit disconnects from the Lymow cloud like the official app
+does when it is closed, and connects again the moment Lymow says the mower started, resumed or stopped on an
+error, when you open the page, send a command, before a Toolkit schedule, and for the camera. On = stay connected
+around the clock, as before. See **[Advanced Data](Advanced-Data-Tab)** → Cloud traffic.
+
 
 ## 🌱 Freshness thresholds 🧰
 
@@ -287,15 +313,22 @@ install it for you.
 | **Install at** | Time of day for automatic installs — pick one when the mower is normally docked |
 | **Rollback Version** | Go back to an earlier version (v1.44.0 and newer only) |
 
-It **never installs while the mower is working** — if it is mowing, paused, docking or
-returning, the update waits until it is docked or idle rather than skipping the day.
+It **never installs while a mower is working** — if **any** mower on the account is mowing, paused,
+docking or returning, the update waits until they are all docked or idle rather than skipping the day
+(every mower since v2.8.1, not only the one on screen).
+
+**v2.8.1 switches automatic updates on once for every install** (at the time set here, when every mower is
+idle), with a notice; turn it off here and it stays off. On Linux and macOS an update installs the new
+version's packages before it swaps any file.
 
 **Install at** runs on your **Time zone** section above, not on the
 clock of the machine hosting it — a NAS or server is very often set to UTC. Fixed in v1.45.0.
 
-On **Docker** and **Home Assistant** the Toolkit cannot replace itself, so the automatic-install
-controls are hidden there rather than shown doing nothing: Docker updates with
-`docker compose pull`, and the add-on updates from its own page in Home Assistant.
+On **Docker** and **Home Assistant** the Toolkit cannot replace itself, so its own automatic-install
+controls are hidden there: Docker updates with `docker compose pull` (the Updates tab has step-by-step
+**Turn on automatic updates** instructions with Watchtower, v2.8.1), and on Home Assistant the Toolkit
+switches on Home Assistant's own **Auto update** and **Watchdog** for the add-on (v2.8.1) and shows both
+switches here.
 
 Only real releases are offered; test builds are never advertised. Checking asks GitHub's public
 release page what the newest version is — nothing about you or your mower is sent, and you can

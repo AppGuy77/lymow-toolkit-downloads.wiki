@@ -7,7 +7,9 @@
 bad, and clearing faults and resuming when they're the everyday false alarms.
 
 Configure it all in **[Settings](Settings-Tab)**. Every option has a **?** hover explaining it
-in plain English, and each part can be turned on or off independently.
+in plain English, and each part can be turned on or off independently. With more than one mower,
+**Same settings for all mowers** at the top of Warnings & errors *(v2.8.1)* gives every mower one set of
+these settings; turned off, you pick the mowers you are changing from a list, and every save names them.
 
 > ### ⚠️ Read this before you rely on any of it
 > - **It only works while the toolkit is running.** That's why the always-on background
@@ -181,6 +183,10 @@ right at the dock, and without the grace the mower could never leave). See
 
 Every pause and resume is **logged with the location and the precision** at the time.
 
+**You always win** *(v2.8.1)*: when you press **Cancel**, **Pause** or **Dock** while the RTK or link guard is
+holding its own pause, the guard lets go — it will not resume the mower later when the signal comes back. The
+event log says so ("Guard's automatic resume dropped").
+
 ## 📡 RTK link guard
 
 A **separate, independent** guard that pauses the mow the moment the **radio link between the
@@ -257,6 +263,28 @@ mower that loses its fix under a tree for a few minutes is not written off after
 
 Its switch and retry count live with the other RTK controls, in **Precision heat** on the Map — not
 in the Warnings & errors list.
+
+## 🚫 Cancel mows the Toolkit didn't start *(v2.8.1)*
+
+Off by default, in Warnings & errors. When it is on, a **new** mow started by hand from the official app, with
+the mower's own button, or by another Toolkit on the account is ended within seconds, and **After canceling**
+decides what the mower does: **Send it to the dock** (the job is abandoned, so Recharge & Resume cannot bring it
+back out) or **Leave it where it stopped**. The Toolkit hears of the start from Lymow's own "mowing started"
+message, even while it is disconnected to save cloud traffic.
+
+It is **never** canceled when:
+- this Toolkit started it (buttons, its own schedules, Fleet, multi-map, Home Assistant through this Toolkit);
+- the mower carries on after a charge (Recharge & Resume) or from a pause;
+- a **schedule made in the official app** started it — the Toolkit reads those schedules from the mower and also
+  listens for Lymow's "Scheduled mow started" message, reads the schedule list again before it cancels anything,
+  and does not cancel at all if it cannot read it.
+
+The event log says what happened ("🚫 Mow canceled — the Toolkit didn't start it", then whether the mower
+confirmed it), and the notification list has its own **Mow canceled** row. Leave it off if you start mows by hand
+from the official app or share the account with a second Toolkit or the Home Assistant add-on.
+
+**Auto-recover never restarts a mower on its dock** *(v2.8.1)*: a fault the mower reports while docked is left
+for you, even at a full battery.
 
 ## What gets logged
 

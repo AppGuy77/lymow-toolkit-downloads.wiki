@@ -27,8 +27,8 @@ konto hos någon och ingen tredjepartstjänst från oss emellan.
 4. **Inte inne i Home Assistant.** Från tillägget öppnar du bortalänken i stället.
 
 Sidan visar bara det som passar enheten du är på: en telefon ser sitt eget påslagningskort och
-listan över telefoner; en dator ser **QR-koden för att lägga till en telefon**, adressen, datorbrytaren och —
-bara medan datorwebbläsare är tillåtna — sitt eget kort **Den här datorn**.
+listan över telefoner; en dator ser **QR-koden för att lägga till en telefon**, adressen och sitt eget kort
+**Den här datorn**.
 
 När alla fyra är ✅ trycker du på **Slå på för den här telefonen**. Telefonen frågar en gång om Toolkit får
 visa aviseringar; svara Tillåt. Den telefonen finns nu under **Telefoner som får aviseringar**, och
@@ -36,9 +36,27 @@ kanalen slås på.
 
 ## Vad du får, och var du väljer det
 
-**Samma 31 korta meddelanden** som Home Assistant-kanalen, från samma lista: **Vilka
+**Samma korta meddelanden** som Home Assistant-kanalen, från samma lista: **Vilka
 aviseringar → Välj…** öppnar varje meddelande med en egen på/av-brytare och en **Testa**-knapp. **Skicka
 test** på sidan skickar ett test till varje telefon i listan och rapporterar vad var och en svarade.
+
+**Hur ett jobb slutade** kommer från klipparens egen rapport när uppdraget är slut *(v2.8.1)*: **Jobb klart** bara när
+klipparen säger att det slutfördes, **Jobb avbrutet** när det avbröts, **Jobb avslutat** när klipparen inte lämnade någon rapport.
+**Dockar för att ladda** skickas bara när klipparen ligger på sin egen återgångsnivå för batteriet; en tur hem efter en
+avbrytning eller på grund av regn är bara **Dockar**.
+
+## Lymows egna meddelanden *(v2.8.1)*
+
+Meddelandena som den officiella Lymow-appen får — **klippning startad**, **regn**, **laddningsfel** och resten — kommer
+också hit, på den kanal som är på, med klipparens namn som rubrik och med Lymows egna ord. Varje händelse blir
+**en** avisering: när Lymow skickar ett meddelande om något skickas inte Toolkits eget meddelande om samma händelse
+dessutom. Det finns ingen separat brytare — aviseringar är på eller av.
+
+För det här håller Toolkit **Lymows aviseringsnivå** för din klippare på **Alla** (Inställningar → Telefonåtkomst &
+aviseringar → **Lymows egna aviseringar**). Det är samma inställning som i den officiella appen, så båda visar alltid
+samma värde, och den är låst där eftersom Toolkit också använder de här meddelandena för att vakna och agera (se
+**[Avancerade data](Advanced-Data-Tab-sv)** → Molntrafik). Vad som når din telefon väljer du fortfarande under **Vilka
+aviseringar**.
 
 ## Reglerna
 
@@ -48,11 +66,10 @@ test** på sidan skickar ett test till varje telefon i listan och rapporterar va
   telefoner i ett hushåll är tanken.
 - **En telefon som rensar sina webbläsardata eller tar bort ikonen** tas bort från listan av sig själv
   första gången ett meddelande inte når den, och listan säger varför. Slå på det igen från den telefonen.
-- **Tillåt webbläsare på datorn** låter en dators Chrome, Edge eller Firefox ta emot dem också,
-  utan något installationssteg. Av som standard; datorer som redan finns i listan hoppas över
-  medan det är av. Från **v2.7.1** börjar reglaget gälla i samma stund du slår på det — slå på det,
-  sedan **Slå på för den här datorn** — och en webbläsare som blockerar push (Brave, till exempel)
-  säger det och vad du ska ändra i stället för att misslyckas i tysthet.
+- **Datorer också.** En dators Chrome, Edge eller Firefox kan ta emot dem utan något installationssteg: tryck på
+  **Slå på för den här datorn** på den datorn. Sedan **v2.8.1** finns det ingen separat brytare för
+  datorwebbläsare. En webbläsare som blockerar push (Brave, till exempel) säger det och vad du ska ändra i stället
+  för att misslyckas i tysthet.
 - **Adress för telefoner.** Bortalänken, eller **Min egen https-adress** om du kör egen https
   framför Toolkit (en omvänd proxy med ett riktigt certifikat). En ren http-adress avvisas —
   telefonen skulle också avvisa den.
@@ -63,8 +80,10 @@ test** på sidan skickar ett test till varje telefon i listan och rapporterar va
 - **”Aviseringar är blockerade för den här webbplatsen”.** Du svarade Tillåt inte en gång. Tillåt dem i
   telefonens webbläsarinställningar för Toolkits adress och kom sedan tillbaka.
 - **En telefon slutade få meddelanden.** Titta på dess rad: ett meddelande som inte kunde levereras visar
-  orsaken där. Om raden är borta släppte telefonen sin prenumeration — slå på det igen från
-  den telefonen.
+  orsaken där. Om pushtjänsten avvisade telefonens prenumeration (Apple säger
+  *VapidPkHashMismatch*), förnyar telefonen den av sig själv nästa gång du öppnar Toolkit från dess
+  ikon *(v2.8.1)*. Om raden är borta släppte telefonen sin prenumeration — slå på det igen från den
+  telefonen.
 - **iPhone visar ingenting.** Se till att du öppnade Toolkit från ikonen på hemskärmen, och att
   ikonen lades till från https-bortalänken (en ikon som lagts till från http-hemadressen kan inte ta emot
   push).

@@ -28,9 +28,11 @@ Klõpsa sellel, et näha, mis muutus, ja seejärel **Uuenda kohe** (Windows, mac
 Näed, kuidas see seiskub, paigaldab ja tuleb tagasi — leht laadib end lõpus ise uuesti. See võtab
 umbes minuti.
 
-**Uuendust ei tehta kunagi ajal, kui niiduk töötab.** Kui niiduk niidab, on pausil, sõidab laadimisjaama või
-naaseb, ootab uuendus, kuni niiduk on laadimisjaamas või ootel. Automaatne uuendus, mis oleks toimunud
-niitmise ajal, lükatakse edasi, mitte ei jäeta vahele.
+**Uuendust ei tehta kunagi ajal, kui mõni niiduk töötab.** Kui **ükskõik milline** niiduk kontol niidab, on pausil,
+sõidab laadimisjaama või naaseb, ootab uuendus, kuni kõik on laadimisjaamas või ootel — alates versioonist v2.8.1 iga niiduki
+puhul, mitte ainult ekraanil oleva puhul. Automaatne uuendus, mis oleks toimunud niitmise ajal, lükatakse edasi, mitte ei
+jäeta vahele. Linuxis ja macOS-is paigaldab uuendus uue versiooni paketid enne, kui ühtki faili välja vahetab
+(v2.8.1); kui see ebaõnnestub, peatub uuendus ja ütleb põhjuse ning vana versioon töötab edasi.
 
 ## Uuenduste vaheleht
 
@@ -40,7 +42,7 @@ Alates **v2.7.1**-st on Uuendused **omaette vaheleht** Ülevaate, Kaugjuhtimise 
 |---|---|
 | **Kontrolli uuendusi** | Kontrollib kohe, mitte ei oota järgmist plaanitud kontrolli |
 | **Kui tihti** | Tunnid, päevad, iga nädal, iga kuu — või mitte kunagi |
-| **Paigalda uuendused automaatselt** | Vaikimisi väljas. Paigaldab sinu valitud kellaajal |
+| **Paigalda uuendused automaatselt** | Paigaldab sinu valitud kellaajal. **v2.8.1 lülitab selle igas paigalduses ühe korra sisse** ja annab sellest teada — lülita see siin välja ja see jääb väljas |
 | **Paigalda kell** | Automaatse paigaldamise kellaaeg — vali aeg, mil niiduk on tavaliselt laadimisjaamas |
 | **Tagasipööramise versioon** | Mine tagasi varasemale versioonile |
 
@@ -104,7 +106,10 @@ See on idempotentne — kasutab sinu sisselogimist ja varukoopiaid uuesti, uuend
 ## Docker
 
 Toolkit näitab teadet, aga konteiner ei saa ennast ise välja vahetada — selleks oleks vaja ligipääsu
-Dockeri soklile, mis on hostis root-õigus. Uuenda seda tavalisel viisil:
+Dockeri soklile, mis on hostis root-õigus. **Automaatseteks uuendusteks** on vahelehel „Uuendused“ jaotis
+**Lülita automaatsed uuendused sisse** nummerdatud sammude ja nuppudega „Kopeeri“ *(v2.8.1)*: compose-plokk
+Watchtoweri hooldatud harule (`nickfedor/watchtower`), mis uuendab ainult konteinerit `lymow-toolkit` kell 3:00 öösel
+sinu ajavööndis. Muul juhul uuenda seda tavalisel viisil:
 
 ```bash
 docker compose pull
@@ -142,9 +147,10 @@ Sinu kausta `./data` ei puuduta miski sellest.
 Kui uus versioon on väljas, näitab Home Assistant lisandmooduli lehel nuppu **Update**. Klõpsa
 sellel — see ongi kogu protsess.
 
-**Automaatseks uuendamiseks** lülita samal lisandmooduli lehel sisse **Auto update**. Selle kõrval olev
-**Watchdog** taaskäivitab lisandmooduli, kui see peaks kunagi seiskuma — jälgitava niiduki puhul tasub see
-sisse lülitada.
+**Et uuendada automaatselt**, lülita samal lisandmooduli lehel sisse **Automaatne uuendamine**. Selle kõrval olev
+**Valvur** (Watchdog) taaskäivitab lisandmooduli, kui see peaks kunagi seiskuma — jälgitava niiduki puhul tasub see sisse lülitada.
+**v2.8.1 lülitab lisandmoodulil mõlemad ühe korra sisse** (Home Assistant kinnitab selle) ja Toolkiti vahelehel
+„Uuendused“ on mõlemad lülitid näha.
 
 Lisandmoodulite uuendused kuuluvad Supervisorile, kes juba oskab neid turvaliselt teha, seega Toolkit ei
 ürita seda ise teha.

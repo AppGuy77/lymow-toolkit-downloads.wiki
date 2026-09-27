@@ -28,9 +28,11 @@ Spustelėkite jį, kad pamatytumėte, kas pasikeitė, tada **Atnaujinti dabar** 
 Pamatysite, kaip programa sustoja, įsidiegia ir vėl paleidžiama — baigus puslapis persikrauna pats. Tai trunka
 maždaug minutę.
 
-**Atnaujinimas niekada nevyksta, kol vejapjovė dirba.** Jei vejapjovė pjauna, pristabdyta, grįžta į stotelę ar
-važiuoja atgal, atnaujinimas laukia, kol ji bus stotelėje arba lauks neveikli. Automatinis atnaujinimas, kuris būtų
-vykęs pjovimo metu, atidedamas, o ne praleidžiamas.
+**Atnaujinimas niekada nevyksta, kol vejapjovė dirba.** Jei **bet kuri** paskyros vejapjovė pjauna, yra pristabdyta,
+grįžta į stotelę ar važiuoja atgal, atnaujinimas laukia, kol visos bus stotelėje arba neveiklios — nuo v2.8.1 tikrinamos visos vejapjovės,
+ne tik rodoma ekrane. Automatinis atnaujinimas, kuris būtų vykęs pjovimo metu, atidedamas, o ne
+praleidžiamas. Linux ir macOS sistemose atnaujinimas, prieš pakeisdamas bet kurį failą, įdiegia naujos versijos paketus
+(v2.8.1); jei tai nepavyksta, jis sustoja nurodydamas priežastį, o senoji versija toliau veikia.
 
 ## Atnaujinimų skirtukas
 
@@ -40,7 +42,7 @@ Nuo **v2.7.1** Atnaujinimai yra **atskiras skirtukas**, šalia Apžvalgos, Nuoto
 |---|---|
 | **Tikrinti, ar yra atnaujinimų** | Patikrinti dabar pat, nelaukiant kito suplanuoto tikrinimo |
 | **Kaip dažnai** | Kas kelias valandas, dienas, kas savaitę, kas mėnesį — arba niekada |
-| **Diegti atnaujinimus automatiškai** | Pagal numatytuosius nustatymus išjungta. Diegia jūsų pasirinktu laiku |
+| **Diegti atnaujinimus automatiškai** | Diegia jūsų pasirinktu laiku. **v2.8.1 vieną kartą jį įjungia kiekviename diegime** ir apie tai praneša — išjunkite jį čia, ir jis liks išjungtas |
 | **Diegti** | Paros laikas automatiniam diegimui — pasirinkite tokį, kai vejapjovė paprastai stovi stotelėje |
 | **Grąžinama versija** | Grįžti prie ankstesnės versijos |
 
@@ -104,7 +106,10 @@ Tai idempotentiška — pakartotinai naudojamas jūsų prisijungimas ir atsargin
 ## Docker
 
 Toolkit rodo pranešimą, bet konteineris negali pats savęs pakeisti — tam reikėtų prieigos prie
-Docker lizdo, o tai yra root teisės pagrindiniame kompiuteryje. Atnaujinkite įprastu būdu:
+Docker lizdo, o tai yra root teisės pagrindiniame kompiuteryje. **Automatiniams atnaujinimams** skirtuke „Atnaujinimai“ yra
+**Įjungti automatinius atnaujinimus** su sunumeruotais žingsniais ir mygtukais „Kopijuoti“ *(v2.8.1)*: compose blokas
+prižiūrimai Watchtower atšakai (`nickfedor/watchtower`), kuri atnaujina tik `lymow-toolkit` konteinerį 3:00 val. nakties
+jūsų laiko juostoje. Kitu atveju atnaujinkite įprastu būdu:
 
 ```bash
 docker compose pull
@@ -145,6 +150,8 @@ jį — tai ir visas procesas.
 
 **Norėdami atnaujinti automatiškai**, tame pačiame priedo puslapyje įjunkite **Auto update**. Šalia esantis **Watchdog**
 iš naujo paleidžia priedą, jei jis kada nors sustotų — verta įjungti, kai stebima vejapjovė.
+**v2.8.1 abu vieną kartą įjungia** priedui (Home Assistant tai patvirtina), o Toolkit skirtuke „Atnaujinimai“
+rodomi abu jungikliai.
 
 Priedų atnaujinimais rūpinasi Supervisor, kuris jau moka tai daryti saugiai, todėl Toolkit
 nebando to daryti pats.

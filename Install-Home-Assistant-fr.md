@@ -107,8 +107,10 @@ Voyez ensuite **[Premier démarrage et connexion](First-Run-and-Sign-In-fr)**.
 Home Assistant affiche un bouton **Mettre à jour** sur la page du module complémentaire quand une nouvelle version est disponible, et le
 Toolkit affiche un ⚠️ dans son propre en-tête.
 
-Pour mettre à jour sans rien presser, activez **Mise à jour automatique** sur la page du module complémentaire. **Watchdog**,
+Pour mettre à jour sans rien presser, activez **Mise à jour automatique** sur la page du module complémentaire. **Chien de garde**,
 juste à côté, redémarre le module complémentaire s'il venait à s'arrêter — utile à activer pour une tondeuse sous surveillance.
+**La v2.8.1 active les deux une fois** pour vous (Home Assistant confirme le changement), et l'onglet Mises à jour du Toolkit
+affiche les deux interrupteurs pour que vous puissiez les désactiver à nouveau.
 
 Les mises à jour des modules complémentaires relèvent du Supervisor, qui sait déjà les faire en toute sécurité, donc le Toolkit
 n'essaie pas de se mettre à jour lui-même ici.

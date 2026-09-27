@@ -24,7 +24,7 @@ Atzīmējiet, kas tiek pārvietots:
 | | |
 |---|---|
 | **Zonu un pļaušanas iestatījumi** | katras zonas precizitātes ierobežojumi, savienojuma aizsarga režīmi un pļaušanas iestatījumi (augstums, pļaušanas ātrums, asmeņi, raksts, atstarpes, perimetrs), plus jūsu globālie pļaušanas iestatījumi |
-| **Drošība, aizsargi, karstuma joslas un svaigums** | viss Drošības panelis, plus karstuma kartes joslu sliekšņi un svaiguma dienu sliekšņi |
+| **Drošība, aizsargi, karšu krāsu joslas un svaigums** | viss panelis «Brīdinājumi un kļūdas» (ieskaitot to pļaušanu atcelšanu, ko nav sācis Toolkit), plus karstuma kartes joslu sliekšņi un svaiguma dienu sliekšņi — atspējots (pelēks), kamēr ieslēgts **Vienādi iestatījumi visiem pļāvējiem**, jo visiem pļāvējiem jau ir vienādi iestatījumi |
 | **Kanāla braukšanas iestatījumi** | šķēršļu režīms, kanāla mehānisma augstums, riteņu pacelšana |
 | **Satelīta attēla izlīdzināšana** | attēla nobīde, ko ievilkāt vietā |
 
@@ -59,6 +59,23 @@ buksēšanas gadījumā tas paceļ mehānismu, turpina un pēc tīra piegājiena
 tas pats, kas ir oficiālajā Lymow lietotnē — parādīts un iestatīts šeit, lai abas lietotnes vienmēr saskan. Praksē tas
 apiet automātisko turpināšanu: pļāvējs dodas mājās dažu sekunžu laikā pēc kļūdas, ilgi pirms automātiskās turpināšanas
 gaidīšana ir beigusies. Izslēdziet to, ja labprātāk vēlaties, lai Toolkit apturēto pļāvēju iedarbina turpat, kur tas ir.
+
+**🚫 Atcelt pļaušanu, ko nav sācis Toolkit** *(v2.8.1, pēc noklusējuma izslēgts)* dažu sekunžu laikā pārtrauc
+jaunu pļaušanu, kas sākta manuāli no oficiālās lietotnes, ar pļāvēja pogu vai no cita Toolkit, un **Pēc atcelšanas**
+nosūta pļāvēju uz staciju vai atstāj to tur, kur tas apstājās. Pļaušana, ko sācis šis Toolkit, turpināšana pēc
+uzlādes un pļaušana, ko sācis oficiālajā lietotnē izveidots grafiks, nekad netiek atcelta.
+
+**⚙️ Vienādi iestatījumi visiem pļāvējiem** *(v2.8.1)* atrodas šī paneļa augšā, ja jūsu kontā ir vairāk nekā viens
+pļāvējs. **Ieslēgts:** viens «Brīdinājumi un kļūdas» iestatījumu komplekts visiem pļāvējiem — kļūmju apstrāde,
+automātiskā turpināšana, mehānisma pacelšana iestrēguša pļāvēja atbrīvošanai, to pļaušanu atcelšana, ko nav sācis
+Toolkit, pļāvēja paša funkcija «kļūdas gadījumā atgriezties stacijā», RTK un savienojuma aizsargi un karstuma kartes
+(cilne «Karte» ⚙️), RTK paraugu un uzlādes žurnāli, «Ierakstīt notikumus» un svaiguma dienu skaits — ieskaitot arī
+vēlāk pievienotu pļāvēju. Pirms ieslēgšanas tiek prasīts apstiprinājums, un visi pļāvēji pārņem ekrānā redzamā
+pļāvēja iestatījumus. **Izslēgts:** katram pļāvējam ir savi; pļāvēji tiek rādīti sarakstā — pieskarieties tiem,
+kurus maināt, un **Saglabāt** katram no tiem piemēro redzamos iestatījumus (panelis norāda, ja izvēlētie pļāvēji
+ir iestatīti atšķirīgi). Katra saglabāšana nosauc pļāvējus, kuriem tā bija paredzēta, un tā tiek ierakstīta katra
+pļāvēja notikumu žurnālā. Tie ir šī Toolkit iestatījumi: cita instalācija (Home Assistant pievienojumprogramma,
+cits dators) patur savus.
 
 👉 Pilns apraksts, katra opcija un tas, ko tas apzināti nedarīs:
 **[Drošības aizsargi un automātiskā atkopšana](Safety-Guards-and-Auto-Recovery-lv)**
@@ -240,6 +257,17 @@ https ārpusmājas saites, pievienojiet to sākuma ekrānam (viens pieskāriens 
 un nospiediet **Ieslēgt šajā tālrunī**. Tās pašas ziņas un tas pats saraksts **Kuri paziņojumi** kā
 Home Assistant kanālam; vienlaikus viens kanāls. Pilna lapa: **[Push paziņojumi](Push-Notifications-lv)**.
 
+**Paša Lymow paziņojumi** *(v2.8.1)*: ziņojumi, ko saņem oficiālā lietotne (pļaušana sākta, lietus, uzlādes
+kļūmes), pienāk pa to pašu kanālu, viens par katru notikumu. Tur redzamais **Paziņojumu līmenis** ir oficiālās
+lietotnes iestatījums katram pļāvējam; Toolkit to patur iestatītu uz **Visi**, un tas ir bloķēts, jo Toolkit arī
+pamostas un rīkojas pēc šiem ziņojumiem. To, kas nonāk jūsu tālrunī, jūs joprojām izvēlaties sadaļā **Kuri paziņojumi**.
+
+**Vienmēr uzturēt savienojumu** *(v2.8.1, sadaļā «Tālvadība un savienojums»)*: pēc noklusējuma izslēgts. Kad
+pļāvējs minūti ir stāvējis un nav nekā, ko ierakstīt, Toolkit atvienojas no Lymow mākoņa, tāpat kā aizvērta
+oficiālā lietotne, un atkal pieslēdzas tajā brīdī, kad Lymow ziņo, ka pļāvējs sāka, turpināja vai apstājās kļūdas
+dēļ, kā arī tad, kad atverat lapu, nosūtāt komandu, pirms Toolkit grafika un kameras lietošanai. Ieslēgts =
+savienojums tiek uzturēts visu diennakti, kā agrāk. Skatiet **[Papildu dati](Advanced-Data-Tab-lv)** → Mākoņa datplūsma.
+
 
 ## 🌱 Svaiguma sliekšņi 🧰
 
@@ -274,15 +302,22 @@ to jums instalēt.
 | **Instalēt plkst.** | Diennakts laiks automātiskajām instalācijām — izvēlieties tādu, kad pļāvējs parasti ir stacijā |
 | **Atgriežamā versija** | Atgriezieties pie agrākas versijas (tikai v1.44.0 un jaunākas) |
 
-Tas **nekad neinstalē, kamēr pļāvējs strādā** — ja tas pļauj, ir pauzē, dodas uz staciju vai
-atgriežas, atjauninājums gaida, līdz tas ir stacijā vai dīkstāvē, nevis izlaižot dienu.
+Tas **nekad neinstalē, kamēr pļāvējs strādā** — ja **kaut viens** konta pļāvējs pļauj, ir pauzē,
+dodas uz staciju vai atgriežas, atjauninājums gaida, līdz visi ir stacijā vai dīkstāvē, nevis izlaiž dienu
+(kopš v2.8.1 — visi pļāvēji, ne tikai ekrānā redzamais).
+
+**v2.8.1 vienreiz ieslēdz automātiskos atjauninājumus katrā instalācijā** (šeit iestatītajā laikā, kad visi
+pļāvēji ir dīkstāvē), par to paziņojot; izslēdziet to šeit, un tas paliks izslēgts. Linux un macOS sistēmā
+atjauninājums vispirms instalē jaunās versijas pakotnes un tikai tad aizstāj jebkuru failu.
 
 **Instalēt plkst.** darbojas pēc jūsu iepriekš minētās sadaļas **Laika josla**, nevis pēc
 mašīnas pulksteņa, kas to darbina — NAS vai serveris ļoti bieži ir iestatīts uz UTC. Novērsts v1.45.0.
 
-Operētājsistēmās **Docker** un **Home Assistant** Toolkit nevar aizstāt pats sevi, tāpēc automātiskās instalēšanas
-vadīklas tur ir paslēptas, nevis parādītas neko nedarot: Docker atjaunojas ar
-`docker compose pull`, un pievienojumprogramma atjaunojas no savas lapas Home Assistant.
+Vidē **Docker** un **Home Assistant** Toolkit nevar aizstāt pats sevi, tāpēc tā paša automātiskās instalēšanas
+vadīklas tur ir paslēptas: Docker atjaunojas ar `docker compose pull` (cilnē «Atjauninājumi» ir soli pa solim
+instrukcija **Ieslēgt automātiskos atjauninājumus** ar Watchtower, v2.8.1), bet Home Assistant vidē Toolkit
+pievienojumprogrammai ieslēdz paša Home Assistant **Auto update** un **Watchdog** (v2.8.1) un rāda abus
+slēdžus šeit.
 
 Tiek piedāvāti tikai īsti laidieni; testa būvējumi nekad netiek reklamēti. Pārbaude jautā GitHub publiskajai
 laidienu lapai, kāda ir jaunākā versija — nekas par jums vai jūsu pļāvēju netiek nosūtīts, un jūs to varat

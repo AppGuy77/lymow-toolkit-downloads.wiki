@@ -100,6 +100,11 @@ calendário, **avisa-o quando um deles se sobrepõe a um corte do toolkit**, e p
 da aplicação oficial por si. Isso evita o problema clássico de dois agendadores a disputar o mesmo
 robô.
 
+*(v2.8.1)* Abrir o calendário volta a lê-los do robô, e uma linha por baixo do calendário indica quando foram
+lidos pela última vez (**📱 Agendamentos da aplicação oficial: lidos do robô há 2 min**). **Cancelar cortes não iniciados pelo
+Toolkit** (Avisos e erros) nunca cancela um corte que um destes agendamentos tenha iniciado — consulte
+**[Proteções de segurança](Safety-Guards-and-Auto-Recovery-pt)**.
+
 ## 🔁 Cortar novamente
 
 Em qualquer corte do calendário, **Cortar novamente** ou repete essas mesmas zonas **agora mesmo**, ou

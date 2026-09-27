@@ -242,7 +242,7 @@ manöver som klipparen hade klarat själv — och med automatisk återupptagning
 felkod (alltså utan app-avisering). Platser med dålig RTK gör det värre: där viker klipparen av och slirar mer.
 Sedan v2.2.3 ger regeln först klipparen **30 sekunder** att ta sig loss själv, som den officiella
 appen gör. Uppdatera och öppna sedan händelseloggen: varje rad **Klippningen har pausats** (🟡) säger **vem som pausade**
-— Toolkit (och vilken regel, vakt eller knapp), eller ”inte beordrat av Toolkit”, vilket betyder att
+— Toolkit (och vilken regel, vakt eller knapp), eller ”inte begärt av Toolkit”, vilket betyder att
 klipparen pausade själv eller att en annan app gjorde det. Sedan v2.8.0 säger varje start (🟢) och återupptagning (🟣) detsamma. Den raden är det första att läsa vid varje
 oväntad paus.
 

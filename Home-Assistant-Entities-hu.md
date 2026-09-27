@@ -60,6 +60,8 @@ A Home Assistant az ilyen eszközökkel MQTT-n keresztül kommunikál, ezért sz
   fölött, és új ablakban nyitja meg a bővítmény oldalát; a kapcsoló szürke marad, amíg a Mosquitto nem fut, majd frissítés nélkül
   magától életre kel. Bekapcsolás után a bővítmény a Home Assistant Supervisorától veszi át a bróker bejelentkezési adatait,
   és magától hozzáadja az MQTT-integrációt, a Gyep területet és a műszerfalat. Nincs cím, nincs jelszó, nincs hozzáférési token.
+  Ha a Mosquitto később leáll, a beállítás jelzi, hogy indítsa el (vagy telepítse) a Beállítások → Bővítmények → Mosquitto broker
+  alatt — a Home Assistant nem engedi, hogy egy bővítmény más bővítményeket indítson el *(v2.8.1)*.
 - **Windowson, Dockerben, Linuxon vagy macOS-en:** nyissa meg a kapcsoló fölötti **Home Assistant-cím és hozzáférési token** részt, és először
   adja meg ezeket (a token a Home Assistant-profiljából származik → Biztonság → Hosszú élettartamú hozzáférési tokenek). A kapcsoló
   ezután mindent beállít, és ezen a tokenen keresztül telepíti és elindítja a Mosquittót, ha a Home Assistantjában vannak bővítmények.
@@ -132,8 +134,10 @@ Az értesítések nem függenek az eseménynaplótól: akkor is kimennek, ha az 
 Kapcsolja ki a **Home Assistant és automatizálások engedélyezése** lehetőséget. A közzététel leáll, és egy lista alapján választhatja ki, mit távolítson el: a
 fűnyíró-eszközöket és entitásaikat, valamint a műszerfalakat és a Gyep területet (mindkettő alapból bejelölve). Az MQTT-integráció,
 annak bejelentkezése és a Mosquitto broker csak akkor kerül felajánlásra, ha a Home Assistantban semmi más nem használ MQTT-t, és alapból
-nincsenek bejelölve — valaki másnak a Zigbee-hídja vagy érzékelői soha nem mennek a Toolkittel. A beállításai és a tokenje megmaradnak, így
-a visszakapcsolás egyetlen kattintás. A ki kikapcsolva marad, a bővítményen is.
+nincsenek bejelölve — valaki másnak a Zigbee-hídja vagy érzékelői soha nem mennek a Toolkittel. A bővítményen magát a Mosquittót a
+Beállítások → Bővítmények alatt kell eltávolítani: a Home Assistant nem engedi, hogy egy bővítmény más bővítményeket távolítson el,
+ezért a lista ezt jelzi *(v2.8.1)*. A beállításai és a tokenje megmaradnak, így a visszakapcsolás egyetlen kattintás. A kikapcsolt
+állapot megmarad, a bővítményen is.
 
 ## Baj van?
 

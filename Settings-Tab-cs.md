@@ -24,7 +24,7 @@ Zaškrtněte, co se přenese:
 | | |
 |---|---|
 | **Nastavení zón a sekání** | limity přesnosti jednotlivých zón, režimy pojistky spojení a nastavení sekání (výška, rychlost sekání, nože, vzor, rozestup, obvod), plus vaše globální nastavení sekání |
-| **Bezpečnost, pojistky, pásma teplotní mapy a čerstvost** | celý panel Bezpečnost, plus prahy pásem teplotní mapy a prahy čerstvosti ve dnech |
+| **Bezpečnost, pojistky, teplotní pásma a čerstvost** | celý panel Varování a chyby (včetně rušení sekání, která Toolkit nespustil), plus prahy pásem teplotní mapy a prahy čerstvosti ve dnech — zašedlé, dokud je zapnuto **Stejné nastavení pro všechny sekačky**, protože všechny sekačky už mají totéž |
 | **Nastavení průjezdu průchody** | režim překážek, výška žacího ústrojí v průchodu, zvednutí kol |
 | **Zarovnání satelitního snímku** | posun snímku, který jste přetáhli na místo |
 
@@ -60,6 +60,21 @@ stejné, jaké má oficiální aplikace Lymow — zobrazené a nastavitelné zde
 shodovaly. V praxi má přednost před automatickým pokračováním: sekačka zamíří domů během několika
 sekund od chyby, dávno předtím, než uplyne čekání automatického pokračování. Vypněte ho, pokud byste
 radši, aby Toolkit rozjel zastavenou sekačku znovu na místě.
+
+**🚫 Rušit sekání, která Toolkit nespustil** *(v2.8.1, ve výchozím stavu vypnuto)* ukončí nové sekání spuštěné ručně
+z oficiální aplikace, tlačítkem na sekačce nebo jiným Toolkitem — během několika sekund — a volba **Po zrušení**
+pošle sekačku do stanice, nebo ji nechá, kde zastavila. Sekání, které spustil tento Toolkit, pokračování po nabití
+a sekání spuštěné plánem vytvořeným v oficiální aplikaci se nikdy neruší.
+
+**⚙️ Stejné nastavení pro všechny sekačky** *(v2.8.1)* je nahoře v tomto panelu, když má váš účet víc než jednu
+sekačku. **Zapnuto:** jedna sada Varování a chyby pro všechny sekačky — obsluha poruch, automatické pokračování,
+vyproštění zvednutím žacího ústrojí, rušení sekání, která Toolkit nespustil, vlastní návrat sekačky do stanice při chybě,
+pojistky RTK a spojení a teplotní mapy (karta Mapa ⚙️), protokoly vzorků RTK a nabíjení, „Zaznamenávat události“
+a dny čerstvosti — včetně sekačky přidané později. Zapnutí se nejprve zeptá a všechny sekačky převezmou nastavení
+sekačky na obrazovce. **Vypnuto:** každá sekačka má vlastní; sekačky se zobrazí jako seznam — klepněte na ty, které
+měníte, a **Uložit** použije zobrazené nastavení na každou z nich (panel upozorní, když jsou vybrané sekačky nastavené
+různě). Každé uložení uvede sekačky, kterých se týkalo, a zaznamená ho protokol událostí každé sekačky. Toto jsou
+nastavení tohoto Toolkitu: jiná instalace (doplněk Home Assistant, jiný počítač) si ponechává vlastní.
 
 👉 Veškeré podrobnosti, všechny možnosti a to, co záměrně neudělá:
 **[Bezpečnostní pojistky a automatické obnovení](Safety-Guards-and-Auto-Recovery-cs)**
@@ -240,6 +255,17 @@ vzdáleného odkazu https, přidejte ho na plochu (na Androidu jedno klepnutí; 
 a stiskněte **Zapnout pro tento telefon**. Stejné zprávy a stejný seznam **Která oznámení** jako u
 kanálu Home Assistant; vždy jen jeden kanál. Celá stránka: **[Push oznámení](Push-Notifications-cs)**.
 
+**Vlastní oznámení Lymow** *(v2.8.1)*: zprávy, které dostává oficiální aplikace (sekání spuštěno, déšť, poruchy
+nabíjení), přicházejí stejným kanálem, jedna na každou událost. **Úroveň oznámení**, která se tam zobrazuje, je vlastní
+nastavení oficiální aplikace pro každou sekačku; Toolkit ji drží na **Vše** a je uzamčená, protože se Toolkit podle
+těchto zpráv také probouzí a jedná. Co dorazí do vašeho telefonu, se dál volí v seznamu **Která oznámení**.
+
+**Zůstat stále připojen** *(v2.8.1, v části Dálkové ovládání a připojení)*: ve výchozím stavu vypnuto. Když sekačka
+minutu stojí a není co zaznamenávat, Toolkit se odpojí od cloudu Lymow, stejně jako oficiální aplikace, když je
+zavřená, a znovu se připojí, jakmile Lymow ohlásí, že se sekačka spustila, pokračuje nebo se zastavila kvůli
+chybě, když otevřete stránku, odešlete příkaz, před plánem Toolkitu a kvůli kameře. Zapnuto = zůstat připojen
+nepřetržitě, jako dřív. Viz **[Pokročilá data](Advanced-Data-Tab-cs)** → Cloudový provoz.
+
 
 ## 🌱 Prahy čerstvosti 🧰
 
@@ -274,15 +300,21 @@ nainstalovat.
 | **Instalovat v** | Denní čas pro automatické instalace — zvolte dobu, kdy je sekačka obvykle zadokovaná |
 | **Verze pro návrat** | Vrátit se na starší verzi (jen v1.44.0 a novější) |
 
-**Nikdy neinstaluje, když sekačka pracuje** — pokud seká, je pozastavená, doká nebo se vrací,
-aktualizace počká, až bude zadokovaná nebo nečinná, místo aby daný den vynechala.
+Automatická instalace **nikdy neproběhne, když sekačka pracuje** — pokud **kterákoli** sekačka na účtu seká, je
+pozastavená, dokuje nebo se vrací, aktualizace počká, dokud nejsou všechny ve stanici nebo nečinné, místo aby ten den
+přeskočila (od v2.8.1 platí pro každou sekačku, nejen pro tu na obrazovce).
+
+**Verze v2.8.1 jednou zapne automatické aktualizace u každé instalace** (v čase nastaveném zde, když jsou všechny
+sekačky nečinné), s upozorněním; když je zde vypnete, zůstanou vypnuté. Na Linuxu a macOS aktualizace nainstaluje
+balíčky nové verze dřív, než vymění jakýkoli soubor.
 
 **Instalovat v** běží podle vaší sekce **Časové pásmo** výše, ne podle hodin stroje, který Toolkit
 hostuje — NAS nebo server je velmi často nastavený na UTC. Opraveno ve v1.45.0.
 
-Na **Dockeru** a **Home Assistantu** se Toolkit nemůže sám nahradit, takže ovládací prvky
-automatické instalace jsou tam skryté, místo aby se ukazovaly bez funkce: Docker se aktualizuje přes
-`docker compose pull` a doplněk se aktualizuje ze své vlastní stránky v Home Assistantu.
+Na **Dockeru** a **Home Assistantu** se Toolkit nemůže sám nahradit, takže jeho vlastní ovládací prvky automatické
+instalace jsou tam skryté: Docker se aktualizuje přes `docker compose pull` (karta Aktualizace má podrobný návod
+**Zapnout automatické aktualizace** s nástrojem Watchtower, v2.8.1) a v Home Assistantu Toolkit zapne pro doplněk
+vlastní přepínače Home Assistantu **Auto update** a **Watchdog** (v2.8.1) a zobrazí oba přepínače zde.
 
 Nabízejí se jen skutečná vydání; testovací sestavení se nikdy neinzerují. Kontrola se ptá veřejné
 stránky vydání na GitHubu, jaká je nejnovější verze — nic o vás ani o vaší sekačce se neodesílá a

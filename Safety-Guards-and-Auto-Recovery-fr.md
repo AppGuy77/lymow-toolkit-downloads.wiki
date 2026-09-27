@@ -7,7 +7,9 @@
 se dégradent, et en effaçant les erreurs puis en reprenant quand il s'agit des fausses alertes du quotidien.
 
 Tout se configure dans **[Réglages](Settings-Tab-fr)**. Chaque option a un survol **?** qui l'explique
-en français courant, et chaque partie peut être activée ou désactivée indépendamment.
+en français courant, et chaque partie peut être activée ou désactivée indépendamment. Avec plus d'une tondeuse,
+**Mêmes réglages pour toutes les tondeuses**, en haut de « Avertissements et erreurs » *(v2.8.1)*, donne à toutes les tondeuses un seul jeu
+de ces réglages ; désactivé, vous choisissez dans une liste les tondeuses que vous modifiez, et chaque enregistrement les nomme.
 
 > ### ⚠️ À lire avant de vous fier à quoi que ce soit ici
 > - **Cela ne fonctionne que pendant que le Toolkit est en marche.** C'est pour cela que le service d'arrière-plan
@@ -167,6 +169,10 @@ juste à la station, et sans cette tolérance la tondeuse ne pourrait jamais en 
 
 Chaque pause et chaque reprise sont **consignées avec la position et la précision** du moment.
 
+**Vous avez toujours le dernier mot** *(v2.8.1)* : quand vous appuyez sur **Annuler**, **Pause** ou **Station** alors que la protection RTK ou de liaison
+maintient sa propre pause, la protection lâche prise — elle ne relancera pas la tondeuse plus tard quand le signal reviendra. Le
+journal des événements l'indique (« Reprise automatique par la protection annulée »).
+
 ## 📡 Protection de liaison RTK
 
 Une protection **distincte et indépendante** qui met la tonte en pause dès que la **liaison radio entre la
@@ -243,6 +249,28 @@ tondeuse qui perd sa position sous un arbre pendant quelques minutes ne soit pas
 
 Son interrupteur et son nombre de tentatives se trouvent avec les autres commandes RTK, dans **Chaleur de précision** sur la carte — pas
 dans la liste Avertissements et erreurs.
+
+## 🚫 Annuler les tontes non lancées par le Toolkit *(v2.8.1)*
+
+Désactivé par défaut, dans « Avertissements et erreurs ». Quand il est activé, une **nouvelle** tonte lancée à la main depuis l'application officielle, avec
+le bouton de la tondeuse elle-même, ou par un autre Toolkit sur le compte est interrompue en quelques secondes, et **Après l'annulation**
+décide de ce que fait la tondeuse : **La renvoyer à la station** (la tâche est abandonnée, « Recharger et reprendre » ne peut donc pas la faire
+ressortir) ou **La laisser là où elle s'est arrêtée**. Le Toolkit apprend le démarrage par le propre message « Tonte démarrée » de Lymow,
+même lorsqu'il est déconnecté pour économiser le trafic cloud.
+
+Elle n'est **jamais** annulée quand :
+- ce Toolkit l'a lancée (boutons, ses propres programmations, mode flotte, multi-cartes, Home Assistant via ce Toolkit) ;
+- la tondeuse continue après une charge (Recharger et reprendre) ou après une pause ;
+- une **programmation créée dans l'application officielle** l'a lancée — le Toolkit lit ces programmations sur la tondeuse et écoute aussi
+  le message « Tonte programmée démarrée » de Lymow, relit la liste des programmations avant d'annuler quoi que ce soit,
+  et n'annule rien du tout s'il ne peut pas la lire.
+
+Le journal des événements indique ce qui s'est passé (« 🚫 Tonte annulée — non lancée par le Toolkit », puis si la tondeuse
+l'a confirmé), et la liste des notifications a sa propre ligne **Tonte annulée**. Laissez-le désactivé si vous lancez des tontes à la main
+depuis l'application officielle ou si vous partagez le compte avec un second Toolkit ou le module complémentaire Home Assistant.
+
+**La récupération automatique ne relance jamais une tondeuse sur sa station** *(v2.8.1)* : une erreur que la tondeuse signale alors qu'elle est
+à la station reste à traiter par vous, même avec la batterie pleine.
 
 ## Ce qui est consigné
 

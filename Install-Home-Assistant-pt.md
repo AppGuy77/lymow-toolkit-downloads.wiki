@@ -107,6 +107,8 @@ Toolkit mostra um ⚠️ no seu próprio cabeçalho.
 
 Para atualizar sem carregar em nada, ative **Auto update** na página do add-on. O **Watchdog**,
 ao lado, reinicia o add-on se alguma vez parar — vale a pena tê-lo ativo para um robô que está a ser monitorizado.
+**A v2.8.1 liga ambos uma vez** por si (o Home Assistant confirma a alteração), e o separador Atualizações do Toolkit
+mostra os dois interruptores para que os possa voltar a desligar.
 
 As atualizações do add-on pertencem ao Supervisor, que já sabe fazê-las em segurança, por isso o Toolkit
 não tenta atualizar-se a si próprio aqui.

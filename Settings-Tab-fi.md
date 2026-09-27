@@ -24,7 +24,7 @@ Rastita, mikä siirtyy:
 | | |
 |---|---|
 | **Alue- ja leikkuuasetukset** | aluekohtaiset tarkkuusrajat, yhteysvahtien tilat ja leikkuuasetukset (korkeus, leikkuunopeus, terät, kuvio, väli, reuna) sekä yleiset leikkuuasetuksesi |
-| **Turvallisuus, vahdit, karttavärit ja tuoreus** | koko Turvallisuus-paneeli sekä kuvakarttojen väriraja-arvot ja tuoreuden päiväraja-arvot |
+| **Turvallisuus, vahdit, karttakaistat ja tuoreus** | koko Varoitukset ja virheet -paneeli (myös sellaisten leikkuiden peruutus, joita Toolkit ei aloittanut) sekä lämpökarttojen kaistarajat ja tuoreuden päivärajat — harmaana, kun **Samat asetukset kaikille leikkureille** on päällä, koska jokaisella leikkurilla on jo samat |
 | **Käytävän ajoasetukset** | esteiden tila, käytävän leikkuukorkeus, pyörien nosto |
 | **Satelliittikuvan kohdistus** | paikalleen raahaamasi kuvasiirtymä |
 
@@ -60,6 +60,22 @@ sama, joka virallisessa Lymow-sovelluksessa on — näytettynä ja asetettuna t�
 ovat aina yhtä mieltä. Käytännössä se ohittaa automaattisen jatkamisen: leikkuri suuntaa kotiin sekunneissa
 virheestä, kauan ennen kuin automaattisen jatkamisen odotus on ohi. Laita se pois, jos haluat mieluummin, että
 Toolkit saa pysähtyneen leikkurin taas käyntiin paikan päällä.
+
+**🚫 Peruuta leikkuut, joita Toolkit ei aloittanut** *(v2.8.1, oletuksena pois)* lopettaa sekunneissa uuden leikkuun, joka
+aloitettiin käsin virallisesta sovelluksesta tai leikkurin painikkeella tai jonka toinen Toolkit aloitti, ja **Peruutuksen jälkeen**
+lähettää leikkurin latausasemalle tai jättää sen siihen, mihin se pysähtyi. Tämän Toolkitin aloittamaa leikkuuta, latauksen
+jälkeistä jatkamista ja virallisessa sovelluksessa tehdyn aikataulun aloittamaa leikkuuta ei koskaan peruuteta.
+
+**⚙️ Samat asetukset kaikille leikkureille** *(v2.8.1)* on tämän paneelin ylimpänä, kun tililläsi on useampi kuin yksi
+leikkuri. **Päällä:** yhdet Varoitukset ja virheet -asetukset jokaiselle leikkurille — vikojen käsittely, automaattinen jatko,
+leikkuuyksikön nosto irrottautumiseen, sellaisten leikkuiden peruutus, joita Toolkit ei aloittanut, leikkurin oma ”palaa
+latausasemalle virheen sattuessa”, RTK- ja yhteysvahdit ja lämpökartat (Kartta-välilehti ⚙️), RTK-näyte- ja latauslokit,
+Tallenna tapahtumat sekä tuoreuden päivärajat — myös myöhemmin lisätty leikkuri. Päälle kytkeminen kysyy ensin, ja
+jokainen leikkuri saa näytöllä olevan leikkurin asetukset. **Pois:** jokaisella leikkurilla on omansa; leikkurit näkyvät
+luettelona — napauta niitä, joita olet muuttamassa, ja **Tallenna** ottaa näytetyt asetukset käyttöön jokaisessa niistä
+(paneeli kertoo, jos valituilla leikkureilla on eri asetukset). Jokainen tallennus nimeää leikkurit, joille se tehtiin,
+ja jokaisen leikkurin tapahtumaloki kirjaa sen. Nämä ovat tämän Toolkitin asetuksia: toinen asennus (Home
+Assistant -lisäosa, toinen tietokone) pitää omansa.
 
 👉 Täysi kuvaus, kaikki vaihtoehdot ja se, mitä se tarkoituksella jättää tekemättä:
 **[Turvavahdit ja automaattinen palautuminen](Safety-Guards-and-Auto-Recovery-fi)**
@@ -235,6 +251,17 @@ https-etälinkistä, lisää se aloitusnäyttöön (yksi napautus Androidilla; k
 ja paina **Ota käyttöön tässä puhelimessa**. Samat viestit ja sama **Mitkä ilmoitukset** -lista kuin
 Home Assistant -kanavalla; yksi kanava kerrallaan. Koko sivu: **[Push-ilmoitukset](Push-Notifications-fi)**.
 
+**Lymow'n omat ilmoitukset** *(v2.8.1)*: viestit, jotka virallinen sovellus saa (leikkuu aloitettu, sade, latausviat),
+saapuvat samaa kanavaa pitkin, yksi tapahtumaa kohden. Siellä näkyvä **Ilmoitustaso** on virallisen sovelluksen oma
+leikkurikohtainen asetus; Toolkit pitää sen tasolla **Kaikki**, ja se on lukittu, koska Toolkit myös herää noihin viesteihin
+ja toimii niiden mukaan. Se, mitä puhelimeesi tulee, valitaan edelleen kohdassa **Mitkä ilmoitukset**.
+
+**Pysy yhteydessä koko ajan** *(v2.8.1, kohdassa Kauko-ohjaus ja yhteydet)*: oletuksena pois. Kun leikkuri on ollut
+minuutin pysähdyksissä ilman mitään tallennettavaa, Toolkit katkaisee yhteyden Lymow-pilveen, kuten virallinen sovellus
+tekee suljettuna, ja yhdistää uudelleen heti, kun Lymow kertoo leikkurin aloittaneen, jatkaneen tai pysähtyneen
+virheeseen, kun avaat sivun tai lähetät komennon, ennen Toolkitin aikataulua sekä kameraa varten. Päällä = yhteys pidetään
+yllä kellon ympäri, kuten ennenkin. Katso **[Lisätiedot](Advanced-Data-Tab-fi)** → Pilviliikenne.
+
 
 ## 🌱 Tuoreuden raja-arvot 🧰
 
@@ -268,15 +295,22 @@ asentaa sen puolestasi.
 | **Asenna kello** | Kellonaika automaattisille asennuksille — valitse sellainen, jolloin leikkuri on yleensä latausasemalla |
 | **Palautettava versio** | Palaa aiempaan versioon (vain v1.44.0 ja uudemmat) |
 
-Se **ei koskaan asenna leikkurin ollessa työssä** — jos se leikkaa, on keskeytettynä, palaa latausasemalle tai
-on matkalla, päivitys odottaa, kunnes se on latausasemalla tai valmiustilassa, sen sijaan että ohittaisi päivän.
+Se **ei koskaan asenna leikkurin ollessa työssä** — jos **mikä tahansa** tilin leikkuri leikkaa, on keskeytettynä,
+telakoituu tai palaa latausasemalle, päivitys odottaa, kunnes ne kaikki ovat latausasemalla tai valmiustilassa, sen
+sijaan että ohittaisi päivän (versiosta v2.8.1 alkaen jokainen leikkuri, ei vain näytöllä oleva).
+
+**v2.8.1 kytkee automaattiset päivitykset kerran päälle jokaisessa asennuksessa** (tässä asetettuun aikaan, kun jokainen
+leikkuri on valmiustilassa) ja näyttää ilmoituksen; kytke ne tässä pois, niin ne pysyvät pois päältä. Linuxissa ja
+macOS:ssä päivitys asentaa uuden version paketit ennen kuin se vaihtaa yhtään tiedostoa.
 
 **Asenna kello** toimii yllä olevan **Aikavyöhyke**-osiosi mukaan, ei sitä ajavan koneen kellon mukaan —
 NAS tai palvelin on hyvin usein asetettu UTC:hen. Korjattu versiossa v1.45.0.
 
-**Dockerissa** ja **Home Assistantissa** Toolkit ei voi korvata itseään, joten automaattisen asennuksen säätimet
-ovat siellä piilossa sen sijaan, että näkyisivät tekemättä mitään: Docker päivittyy komennolla
-`docker compose pull`, ja lisäosa päivittyy omalta sivultaan Home Assistantissa.
+**Dockerissa** ja **Home Assistantissa** Toolkit ei voi korvata itseään, joten sen omat automaattisen asennuksen
+säätimet ovat siellä piilossa: Docker päivittyy komennolla `docker compose pull` (Päivitykset-välilehdellä on vaiheittaiset
+**Ota automaattiset päivitykset käyttöön** -ohjeet Watchtowerin kanssa, v2.8.1), ja Home Assistantissa Toolkit kytkee
+lisäosalle päälle Home Assistantin omat **Automaattinen päivitys**- ja **Watchdog**-kytkimet (v2.8.1) ja näyttää
+molemmat kytkimet täällä.
 
 Vain oikeita julkaisuja tarjotaan; testiversioita ei koskaan mainosteta. Tarkistus kysyy GitHubin julkiselta
 julkaisusivulta, mikä on uusin versio — mitään sinusta tai leikkuristasi ei lähetetä, ja voit kytkeä sen

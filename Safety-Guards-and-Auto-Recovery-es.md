@@ -7,7 +7,9 @@
 empeoran, y borra fallos y reanuda cuando son las falsas alarmas de siempre.
 
 Configúralo todo en **[Ajustes](Settings-Tab-es)**. Cada opción tiene una ayuda **?** al pasar el ratón que la explica
-en lenguaje sencillo, y cada parte se puede activar o desactivar por separado.
+en lenguaje sencillo, y cada parte se puede activar o desactivar por separado. Con más de un robot,
+**Mismos ajustes para todos los robots**, en la parte superior de Avisos y errores *(v2.8.1)*, da a todos los robots un único juego
+de estos ajustes; si lo desactivas, eliges de una lista los robots que vas a cambiar, y cada guardado los nombra.
 
 > ### ⚠️ Lee esto antes de fiarte de nada de ello
 > - **Solo funciona mientras el Toolkit está en marcha.** Por eso importa el servicio en segundo plano
@@ -167,6 +169,10 @@ justo en la estación, y sin la gracia el robot nunca podría salir). Consulta
 
 Cada pausa y reanudación se **registra con la ubicación y la precisión** del momento.
 
+**Tú siempre tienes la última palabra** *(v2.8.1)*: si pulsas **Cancelar**, **Pausar** o **Estación** mientras la protección de RTK o de enlace
+mantiene su propia pausa, la protección la suelta: no reanudará el robot más tarde cuando vuelva la señal. El
+registro de eventos lo indica («Reanudación automática de la protección descartada»).
+
 ## 📡 Protección del enlace RTK
 
 Una protección **aparte e independiente** que pausa el corte en cuanto se cae el **enlace de radio entre la
@@ -243,6 +249,28 @@ robot que pierde su posición bajo un árbol unos minutos no se descarta tras tr
 
 Su interruptor y su contador de reintentos están con los demás controles de RTK, en **Mapa de calor de precisión** en el Mapa, no
 en la lista de Avisos y errores.
+
+## 🚫 Cancelar cortes que no inició el Toolkit *(v2.8.1)*
+
+Desactivado por defecto, en Avisos y errores. Cuando está activado, un corte **nuevo** iniciado a mano desde la aplicación oficial, con
+el propio botón del robot o por otro Toolkit de la cuenta se termina en cuestión de segundos, y **Tras cancelar**
+decide qué hace el robot: **Enviarlo a la estación** (el trabajo se abandona, así que Recargar y reanudar no puede volver a
+sacarlo) o **Dejarlo donde se detuvo**. El Toolkit se entera del inicio por el propio mensaje «Corte iniciado» de Lymow,
+incluso mientras está desconectado para ahorrar tráfico con la nube.
+
+**Nunca** se cancela cuando:
+- lo inició este Toolkit (botones, sus propias programaciones, Modo flota, multimapa, Home Assistant a través de este Toolkit);
+- el robot continúa tras una carga (Recargar y reanudar) o después de una pausa;
+- lo inició una **programación hecha en la aplicación oficial** — el Toolkit lee esas programaciones del robot y además
+  está atento al mensaje «Corte programado iniciado» de Lymow, vuelve a leer la lista de programaciones antes de cancelar nada,
+  y no cancela en absoluto si no puede leerla.
+
+El registro de eventos indica lo que ha pasado («🚫 Corte cancelado — no lo inició el Toolkit», y después si el robot
+lo confirmó), y la lista de notificaciones tiene su propia fila **Corte cancelado**. Déjalo desactivado si inicias cortes a mano
+desde la aplicación oficial o compartes la cuenta con un segundo Toolkit o con el complemento de Home Assistant.
+
+**La recuperación automática nunca vuelve a poner en marcha un robot que está en su estación** *(v2.8.1)*: un fallo que el robot
+notifica estando en la estación queda en tus manos, incluso con la batería llena.
 
 ## Qué se registra
 

@@ -6,8 +6,10 @@
 **códigos de erro e de aviso**, e intervém automaticamente — pausando o corte quando as condições
 pioram, e limpando falhas e retomando quando são os falsos alarmes do dia a dia.
 
-Configure tudo em **[Definições](Settings-Tab-pt)**. Todas as opções têm um **?** que, ao passar o rato,
-as explica em linguagem simples, e cada parte pode ser ligada ou desligada de forma independente.
+Configure tudo em **[Definições](Settings-Tab-pt)**. Todas as opções têm um **?** que, ao passar o rato, as explica
+em linguagem simples, e cada parte pode ser ligada ou desligada de forma independente. Com mais do que um robô,
+**Mesmas definições para todos os robôs**, no topo de Avisos e erros *(v2.8.1)*, dá a todos os robôs um único conjunto
+destas definições; desligado, escolhe numa lista os robôs que está a alterar, e cada gravação indica quais são.
 
 > ### ⚠️ Leia isto antes de confiar em qualquer uma delas
 > - **Só funciona enquanto o Toolkit estiver a correr.** É por isso que o serviço em segundo plano
@@ -167,6 +169,10 @@ mesmo junto à estação, e sem a tolerância o robô nunca conseguiria sair). C
 
 Cada pausa e retoma é **registada com a localização e a precisão** do momento.
 
+**A última palavra é sempre sua** *(v2.8.1)*: quando prime **Cancelar**, **Pausa** ou **Estação** enquanto a proteção RTK ou a
+proteção da ligação mantém uma pausa sua, a proteção larga-a — não voltará a pôr o robô a trabalhar mais tarde quando o sinal
+regressar. O registo de eventos indica-o («Retoma automática da proteção abandonada»).
+
 ## 📡 Proteção da ligação RTK
 
 Uma proteção **separada e independente** que pausa o corte no momento em que a **ligação rádio entre a
@@ -243,6 +249,28 @@ robô que perde a posição debaixo de uma árvore durante alguns minutos não �
 
 O seu interruptor e a contagem de tentativas ficam com os outros controlos RTK, em **Calor de precisão** no Mapa — e não
 na lista de Avisos e erros.
+
+## 🚫 Cancelar cortes não iniciados pelo Toolkit *(v2.8.1)*
+
+Desligado por predefinição, em Avisos e erros. Quando está ligado, um corte **novo** iniciado à mão na aplicação oficial, com
+o botão do próprio robô ou por outro Toolkit da conta é terminado em segundos, e **Depois de cancelar**
+decide o que o robô faz: **Enviá-lo para a estação** (o trabalho é abandonado, por isso Recarregar e retomar não o consegue
+fazer sair de novo) ou **Deixá-lo onde parou**. O Toolkit fica a saber do início pela própria mensagem «corte iniciado» da Lymow,
+mesmo enquanto está desligado para poupar tráfego na nuvem.
+
+**Nunca** é cancelado quando:
+- foi este Toolkit a iniciá-lo (botões, os seus próprios agendamentos, Modo frota, multimapa, Home Assistant através deste Toolkit);
+- o robô continua a trabalhar depois de uma carga (Recarregar e retomar) ou depois de uma pausa;
+- foi um **agendamento feito na aplicação oficial** a iniciá-lo — o Toolkit lê esses agendamentos do robô e também
+  está atento à mensagem «Corte agendado iniciado» da Lymow, volta a ler a lista de agendamentos antes de cancelar o que quer que seja,
+  e não cancela de todo se não a conseguir ler.
+
+O registo de eventos diz o que aconteceu («🚫 Corte cancelado — não foi o Toolkit a iniciá-lo», e depois se o robô
+o confirmou), e a lista de notificações tem a sua própria linha **Corte cancelado**. Deixe-o desligado se inicia cortes à mão
+a partir da aplicação oficial ou se partilha a conta com um segundo Toolkit ou com o add-on do Home Assistant.
+
+**A recuperação automática nunca volta a pôr a trabalhar um robô que está na estação** *(v2.8.1)*: uma falha que o robô
+comunica enquanto está na estação fica a seu cargo, mesmo com a bateria cheia.
 
 ## O que fica registado
 

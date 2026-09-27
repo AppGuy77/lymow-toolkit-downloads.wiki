@@ -24,7 +24,7 @@ Sæt flueben ved det, der skal med:
 | | |
 |---|---|
 | **Zone- og klippeindstillinger** | præcisionsgrænser per zone, forbindelsesvagtens tilstande og klippeindstillinger (højde, klippehastighed, kniv, mønster, afstand, kant) samt dine globale klippeindstillinger |
-| **Sikkerhed, vagter, varmebånd og friskhed** | hele Sikkerhed-panelet samt varmekortenes båndtærskler og friskhedens dagstærskler |
+| **Sikkerhed, vagter, varmebånd og friskhed** | hele panelet Advarsler og fejl (inklusive annullering af klipninger, Toolkittet ikke startede) samt varmekortenes båndtærskler og friskhedens dagstærskler — nedtonet, mens **Samme indstillinger for alle plæneklippere** er slået til, fordi alle plæneklippere allerede har de samme |
 | **Kørselsindstillinger for kanaler** | forhindringstilstand, klippedækkets højde i kanaler, hjulløft |
 | **Justering af satellitbillede** | den billedforskydning, du trak på plads |
 
@@ -59,6 +59,21 @@ hjulspind hæver den klippedækket, genoptager og vender tilbage til din højde 
 den samme, som den officielle Lymow-app har — vist og sat her, så begge apps altid er enige. I praksis tilsidesætter den
 automatisk genoptagelse: plæneklipperen kører hjem få sekunder efter en fejl, længe før den automatiske genoptagelses
 ventetid er gået. Slå den fra, hvis du hellere vil have, at Toolkittet får en stoppet plæneklipper i gang igen, hvor den står.
+
+**🚫 Annuller klipninger, Toolkittet ikke startede** *(v2.8.1, slået fra som standard)* afslutter en ny klipning, der blev startet manuelt
+fra den officielle app, med plæneklipperens knap eller af et andet Toolkit — inden for få sekunder — og **Efter annullering**
+sender plæneklipperen til ladestationen eller lader den blive, hvor den stoppede. En klipning, som dette Toolkit startede, en genoptagelse efter en opladning
+og en klipning startet af en tidsplan lavet i den officielle app annulleres aldrig.
+
+**⚙️ Samme indstillinger for alle plæneklippere** *(v2.8.1)* står øverst i dette panel, når din konto har mere end én
+plæneklipper. **Til:** ét sæt Advarsler og fejl for alle plæneklippere — fejlhåndtering, automatisk genoptagelse, frigørelse ved at hæve klippedækket, annullering af
+klipninger, Toolkittet ikke startede, plæneklipperens egen kørsel til ladestationen ved fejl, RTK- og forbindelsesvagterne og varmekortene
+(fanen Kort ⚙️), RTK-målings- og opladningsloggen, Registrér hændelser og dagene for Friskhed — også en plæneklipper, der tilføjes senere.
+Når du slår det til, bliver du spurgt først, og alle plæneklippere får indstillingerne fra den plæneklipper, der vises på skærmen. **Fra:** hver plæneklipper
+har sine egne; plæneklipperne vises som en liste — tryk på dem, du ændrer, og **Gem** anvender det viste på
+hver af dem (panelet siger det, når de valgte plæneklippere er indstillet forskelligt). Hver gemning nævner de plæneklippere, den
+gjaldt for, og hver plæneklippers hændelseslog registrerer den. Det er dette Toolkits indstillinger: en anden installation (Home
+Assistant-add-on'et, en anden computer) har sine egne.
 
 👉 Alle detaljer, hver eneste valgmulighed, og hvad den bevidst ikke gør:
 **[Sikkerhedsvagter og automatisk genopretning](Safety-Guards-and-Auto-Recovery-da)**
@@ -240,6 +255,17 @@ https-fjernlink, føj det til hjemmeskærmen (ét tryk på Android; to tryk på 
 og tryk på **Slå til for denne telefon**. Samme beskeder og samme liste **Hvilke notifikationer** som
 Home Assistant-kanalen; én kanal ad gangen. Hele siden: **[Push-notifikationer](Push-Notifications-da)**.
 
+**Lymows egne notifikationer** *(v2.8.1)*: de beskeder, den officielle app får (klipning startet, regn, ladefejl), kommer
+gennem samme kanal, én pr. hændelse. Det **Notifikationsniveau**, der vises dér, er den officielle apps egen indstilling pr. plæneklipper;
+Toolkittet holder det på **Alle**, og det er låst, fordi Toolkittet også vågner og reagerer på de beskeder.
+Hvad der når frem til din telefon, vælges stadig under **Hvilke notifikationer**.
+
+**Forbliv tilsluttet hele tiden** *(v2.8.1, under Fjernstyring & forbindelse)*: slået fra som standard. Når plæneklipperen har
+stået stille i et minut uden noget at indsamle, afbryder Toolkittet forbindelsen til Lymow-skyen, ligesom den officielle app
+gør, når den er lukket, og opretter forbindelse igen, i samme øjeblik Lymow melder, at plæneklipperen er startet, har genoptaget eller er stoppet på
+grund af en fejl, når du åbner siden, sender en kommando, før en Toolkit-tidsplan og til kameraet. Til = forbliv tilsluttet
+døgnet rundt, som før. Se **[Avancerede data](Advanced-Data-Tab-da)** → Cloudtrafik.
+
 
 ## 🌱 Friskhedstærskler 🧰
 
@@ -274,15 +300,22 @@ installere den for dig.
 | **Installer kl.** | Tidspunkt på dagen for automatiske installationer — vælg et, hvor plæneklipperen normalt står i ladestationen |
 | **Tilbagerulningsversion** | Gå tilbage til en tidligere version (kun v1.44.0 og nyere) |
 
-Den **installerer aldrig, mens plæneklipperen arbejder** — hvis den klipper, er på pause, er på vej til ladestationen eller
-vender hjem, venter opdateringen, til den står i ladestationen eller er inaktiv, i stedet for at springe dagen over.
+Den **installerer aldrig, mens en plæneklipper arbejder** — hvis **bare én** plæneklipper på kontoen klipper, er på pause,
+er på vej til ladestationen eller vender hjem, venter opdateringen, til de alle står i ladestationen eller er inaktive, i stedet for at springe dagen over
+(alle plæneklippere siden v2.8.1, ikke kun den, der vises på skærmen).
+
+**v2.8.1 slår automatiske opdateringer til én gang for alle installationer** (på det tidspunkt, der er sat her, når alle plæneklippere er
+inaktive), med en meddelelse; slår du det fra her, forbliver det slået fra. På Linux og macOS installerer en opdatering den nye
+versions pakker, før den udskifter nogen fil.
 
 **Installer kl.** følger din sektion **Tidszone** ovenfor, ikke
 uret på den maskine, der hoster det — en NAS eller server er meget ofte sat til UTC. Rettet i v1.45.0.
 
-På **Docker** og **Home Assistant** kan Toolkittet ikke udskifte sig selv, så kontrollerne til automatisk installation
-er skjult dér i stedet for at blive vist uden at gøre noget: Docker opdateres med
-`docker compose pull`, og add-on'et opdateres fra sin egen side i Home Assistant.
+På **Docker** og **Home Assistant** kan Toolkittet ikke udskifte sig selv, så dets egne kontroller til automatisk installation
+er skjult dér: Docker opdateres med `docker compose pull` (fanen Opdateringer har trin-for-trin-vejledningen
+**Slå automatiske opdateringer til** med Watchtower, v2.8.1), og på Home Assistant slår Toolkittet
+Home Assistants egen **Automatisk opdatering** og **Watchdog** til for add-on'et (v2.8.1) og viser begge
+kontakter her.
 
 Kun rigtige udgivelser tilbydes; testbuilds annonceres aldrig. Et tjek spørger GitHubs offentlige
 udgivelsesside, hvad den nyeste version er — intet om dig eller din plæneklipper sendes, og du kan

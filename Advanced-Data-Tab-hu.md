@@ -70,6 +70,29 @@ A töltési állapot minden **változásakor** egy sor, sosem olvasásonként eg
 tölti tele a fájlt. A rögzítés alapból be van kapcsolva: olyan adatot olvas, amelyet a fűnyíró már úgyis küld,
 így nem jár többlet felhőhasználattal. Van egy kapcsoló az új sorok leállításához és egy 🗑 az előzmények törléséhez.
 
+## ☁️ Felhőforgalom 🧰 *(v2.8.1)*
+
+Mennyit kommunikál a Toolkit ezzel a fűnyíróval a Lymow-felhőn keresztül:
+
+- **Az elmúlt órában küldött üzenetek.**
+- **Mód** – mit csinál éppen, egy sorban:
+  - **Alszik** – nincs csatlakozva, semmit nem küld, mint a bezárt hivatalos alkalmazás; a Lymow következő üzenete felébreszti.
+  - **Áll** – nincs mit rögzíteni, semmi nem megy ki; egy percen belül alvó állapotba kerül.
+  - **Töltés** – az akkumulátor töltöttségét 5 percenként kiolvassa a *Teljesen feltöltve* értesítéshez.
+  - **Nyírás** – 30 másodpercenként egy üzenet (a fűnyíró magától jelenti a pozícióját és az állapotát); bekapcsolt
+    hőtérképpel a fűnyíró RTK-vevőjének minden mérése; ha csak egy védelem van bekapcsolva, 15 másodpercenként egy.
+  - **Ez az oldal nyitva van** – állapot 3 másodpercenként, nyírás közben pedig a lenyírt terület festése is 3 másodpercenként.
+  - **Nem válaszol** – a fűnyíró nem válaszol (kikapcsolva, nincs jel): percenként egy üzenet, 5 perc után alvó
+    állapot, hacsak valaki nem nézi.
+- **Utolsó válasz a fűnyírótól** és **Kapcsolat** – csatlakozva vagy alszik, és miért marad csatlakozva („esedékes
+  egy Toolkit-ütemezés”, „egy védelem a nyírás folytatására vár”, …).
+
+Ha a fűnyíró áll, és nincs mit rögzíteni, a Toolkit egy perc múlva bontja a kapcsolatot, és azonnal újra csatlakozik,
+amint a Lymow jelzi, hogy a fűnyíró elindult, folytatta a munkát vagy hibával leállt, továbbá amikor megnyitja az
+oldalt vagy parancsot küld, egy Toolkit-ütemezés előtt, valamint a kamerához. A **Maradjon mindig csatlakozva**
+(Beállítások → Távirányítás és kapcsolat) csatlakozva tartja, mint korábban. Az alvó állapot a Home Assistant számára
+nem „offline”: az megtartja az utolsó értékeket.
+
 ## Eseménynapló 🧰
 
 Dátumozott előzmény mindenről, ami számított:
@@ -89,6 +112,13 @@ Dátumozott előzmény mindenről, ami számított:
 - **Kapcsolati események** – kapcsolatmegszakadások, újracsatlakozások és fiókütközés („egy másik alkalmazás
   használja ezt a fiókot”).
 - **RTK-bázis-váltások**, minden sorozatszám utolsó 4 karakterével, és hogy ki váltotta át.
+- *(v2.8.1)* **📤 Elküldve a fűnyírónak** – minden parancs, amelyet a Toolkit küld, azzal együtt, hogy mi küldte, így a
+  „nem a Toolkit utasítására” bejegyzések összevethetők a listával. A fűnyíró tevékenységének minden változása mostantól
+  azonnal rögzül (nem csak azok, amelyeket egy rendszeres ellenőrzés elkapott), ha a fűnyírót a Távirányító lapról
+  vezetik, a napló azt a Toolkitnek tulajdonítja, a fűnyíró saját ütemezése által indított nyírást minden alkalommal
+  megnevezi, és ha egy indítást a fűnyíró csak egy pillanattal később jelez, ahhoz egy kiegészítő sor kerül.
+- *(v2.8.1)* **A Lymow saját üzenetei** (📲 „A nyírás elindult…”), a **Figyelmeztetések és hibák mentve** és a **Nem a Toolkit által
+  indított nyírások megszakítása: be/ki** sorok, valamint a **😴 Kapcsolat bontva / ⏰ Újracsatlakozva** sorok az okkal együtt.
 
 Minden sor a **dátumot** is tartalmazza, nem csak az időt.
 

@@ -71,6 +71,29 @@ Datei nicht füllt. Die Aufzeichnung ist standardmäßig eingeschaltet: Sie lies
 verursacht keinen zusätzlichen Cloud-Verkehr. Es gibt einen Schalter, um neue Zeilen zu stoppen, und ein 🗑, um den
 Verlauf zu löschen.
 
+## ☁️ Cloud-Verkehr 🧰 *(v2.8.1)*
+
+Wie viel das Toolkit über die Lymow-Cloud mit diesem Mäher kommuniziert:
+
+- **In der letzten Stunde gesendete Nachrichten.**
+- **Modus** — was es gerade tut, in einer Zeile:
+  - **Im Ruhezustand** — getrennt, nichts gesendet, wie bei der geschlossenen offiziellen App; Lymows nächste Nachricht weckt das Toolkit.
+  - **Steht** — nichts zu erfassen, nichts gesendet; innerhalb einer Minute im Ruhezustand.
+  - **Lädt** — der Akku wird alle 5 Minuten für deine Benachrichtigung *Vollständig geladen* ausgelesen.
+  - **Mäht** — eine Nachricht alle 30 Sekunden (der Mäher meldet Position und Status von selbst); mit eingeschalteter
+    Heatmap jede RTK-Messung, die die Platine des Mähers macht; ist nur ein Schutz eingeschaltet, eine alle 15 Sekunden.
+  - **Diese Seite ist geöffnet** — Status alle 3 Sekunden und das Einzeichnen der gemähten Fläche alle 3 Sekunden, solange er mäht.
+  - **Antwortet nicht** — der Mäher antwortet nicht (ausgeschaltet, kein Signal): eine Nachricht pro Minute, nach
+    5 Minuten im Ruhezustand, außer jemand schaut zu.
+- **Letzte Antwort vom Mäher** und **Verbindung** — verbunden oder im Ruhezustand, und warum die Verbindung gehalten
+  wird („ein Toolkit-Zeitplan steht an“, „ein Schutz wartet darauf, das Mähen fortzusetzen“, …).
+
+Steht der Mäher und gibt es nichts zu erfassen, trennt das Toolkit eine Minute später die Verbindung und verbindet
+sich sofort wieder, sobald Lymow meldet, dass der Mäher gestartet ist, den Mähvorgang fortgesetzt hat oder wegen eines
+Fehlers angehalten hat, wenn du die Seite öffnest oder einen Befehl sendest, vor einem Toolkit-Zeitplan und für die
+Kamera. **Immer verbunden bleiben** (Einstellungen → Fernsteuerung & Verbindung) hält die Verbindung wie bisher.
+„Im Ruhezustand“ bedeutet für Home Assistant nicht „offline“ — es behält die letzten Werte.
+
 ## Ereignisprotokoll 🧰
 
 Eine datierte Historie von allem, was wichtig war:
@@ -90,6 +113,14 @@ Eine datierte Historie von allem, was wichtig war:
 - **Verbindungsereignisse** — Verbindungsabbrüche, Wiederverbindungen und Konto-Konflikte („eine andere App
   nutzt dieses Konto“).
 - **Wechsel der RTK-Basis**, mit den letzten 4 Zeichen jeder Seriennummer und wer sie gewechselt hat.
+- *(v2.8.1)* **📤 An den Mäher gesendet** — jeder Befehl, den das Toolkit sendet, jeweils mit dem, was ihn gesendet
+  hat, sodass sich „nicht vom Toolkit befohlen“ mit der Liste abgleichen lässt. Jede Änderung dessen, was der Mäher
+  gerade tut, wird jetzt aufgezeichnet, sobald sie passiert (nicht nur die, die eine regelmäßige Abfrage erfasst hat),
+  das Steuern des Mähers über den Tab „Fernsteuerung“ wird dem Toolkit zugeschrieben, ein Mähvorgang, den der eigene
+  Zeitplan des Mähers gestartet hat, wird jedes Mal als solcher benannt, und ein Start, den der Mäher einen Moment
+  später meldet, bekommt eine Folgezeile.
+- *(v2.8.1)* Zeilen für **Lymows eigene Nachrichten** (📲 „Der Mähvorgang hat begonnen…“), **Warnungen & Fehler gespeichert** und **Nicht vom
+  Toolkit gestartete Mähvorgänge abbrechen: an/aus** sowie Zeilen **😴 Getrennt / ⏰ Wieder verbunden** mit dem Grund.
 
 Jede Zeile trägt neben der Uhrzeit auch ihr **Datum**.
 

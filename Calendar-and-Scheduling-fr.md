@@ -100,6 +100,11 @@ calendrier, **vous prévient quand l'une d'elles chevauche une tonte du Toolkit*
 de l'application officielle pour vous. Cela évite le problème classique de deux programmateurs qui se disputent la même
 tondeuse.
 
+*(v2.8.1)* À chaque ouverture du calendrier, elles sont relues sur la tondeuse, et une ligne sous le calendrier indique quand elles
+ont été lues pour la dernière fois (**📱 Programmations de l'application officielle : lues sur la tondeuse il y a 2 min**). **Annuler les tontes non lancées
+par le Toolkit** (Avertissements et erreurs) n'annule jamais une tonte lancée par l'une de ces programmations — voir
+**[Protections de sécurité](Safety-Guards-and-Auto-Recovery-fr)**.
+
 ## 🔁 Tondre à nouveau
 
 Sur n'importe quelle tonte du calendrier, **Tondre à nouveau** relance ces mêmes zones **tout de suite**, ou

@@ -60,6 +60,8 @@ Home Assistant su tokiais įrenginiais bendrauja per MQTT, todėl jai reikia bro
   atveria priedo puslapį naujame lange; jungiklis lieka pilkas, kol Mosquitto nepaleistas, o tada pats atgyja be
   perkrovimo. Įjungus, priedas pats paima brokerio prisijungimą iš Home Assistant Supervisor,
   prideda MQTT integraciją, sritį Veja ir valdymo skydelį. Jokio adreso, jokio slaptažodžio, jokio prieigos rakto.
+  Jei vėliau Mosquitto sustoja, sąranka nurodo jį paleisti (arba įdiegti) per Settings → Add-ons → Mosquitto broker — Home
+  Assistant neleidžia priedui paleisti kitų priedų *(v2.8.1)*.
 - **Windows, Docker, Linux ar macOS:** atverkite **Home Assistant adresas ir prieigos raktas** virš jungiklio ir pirmiausia įveskite
   juos (raktas gaunamas jūsų Home Assistant profilyje → Security → Long-lived access tokens). Tada jungiklis
   viską nustato pats, o jei jūsų Home Assistant turi priedus, per tą raktą įdiegia ir paleidžia Mosquitto.
@@ -132,7 +134,9 @@ Pranešimai nepriklauso nuo įvykių žurnalo: jie siunčiami net išjungus „R
 Išjunkite **Įjungti Home Assistant ir automatizacijas**. Skelbimas sustoja, o sąrašas leidžia pasirinkti, ką pašalinti:
 vejapjovių įrenginius ir jų elementus bei valdymo skydelius ir sritį Veja (abu pagal numatymą pažymėti). MQTT integracija,
 jos prisijungimas ir Mosquitto brokeris siūlomi tik tada, kai niekas kitas Home Assistant sistemoje MQTT nenaudoja, ir pagal numatymą
-nepažymėti — kieno nors kito Zigbee tiltas ar jutikliai niekada neišeina kartu su Toolkit. Jūsų nustatymai ir raktas išsaugomi, todėl
+nepažymėti — kieno nors kito Zigbee tiltas ar jutikliai niekada neišeina kartu su Toolkit. Priede patį Mosquitto reikia
+pašalinti per Settings → Add-ons: Home Assistant neleidžia priedui šalinti kitų priedų, todėl sąraše tai nurodyta
+*(v2.8.1)*. Jūsų nustatymai ir raktas išsaugomi, todėl
 vėl įjungti — vienas spustelėjimas. Išjungta lieka išjungta, priede taip pat.
 
 ## Problemos?

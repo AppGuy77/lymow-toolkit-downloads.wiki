@@ -24,7 +24,7 @@ Hake an, was übernommen wird:
 | | |
 |---|---|
 | **Zonen- & Schnitteinstellungen** | Präzisionsgrenzen pro Zone, Verbindungsschutz-Modi und Schnitteinstellungen (Höhe, Mähgeschwindigkeit, Messer, Muster, Bahnabstand, Rand), plus deine globalen Schnitteinstellungen |
-| **Sicherheit, Schutz, Heatmap-Bänder & Zonenfrische** | das ganze Sicherheits-Panel, plus die Schwellenwerte der Heatmap-Bänder und die Tages-Schwellenwerte der Zonenfrische |
+| **Sicherheit, Schutz, Heatmap-Bänder & Zonenfrische** | das ganze Panel „Warnungen & Fehler“ (einschließlich des Abbrechens nicht vom Toolkit gestarteter Mähvorgänge), plus die Schwellenwerte der Heatmap-Bänder und die Tages-Schwellenwerte der Zonenfrische — ausgegraut, solange **Gleiche Einstellungen für alle Mäher** an ist, weil dann ohnehin jeder Mäher dieselben hat |
 | **Fahreinstellungen für Verbindungswege** | Hindernismodus, Mähwerkhöhe im Verbindungsweg, Radanheben |
 | **Satellitenbild-Ausrichtung** | der Bildversatz, den du zurechtgezogen hast |
 
@@ -60,6 +60,24 @@ selbst** — dieselbe, die auch die offizielle Lymow-App hat — und wird hier a
 übereinstimmen. In der Praxis übersteuert sie die Auto-Wiederaufnahme: Der Mäher macht sich innerhalb von Sekunden nach
 einem Fehler auf den Heimweg, lange bevor die Wartezeit der Auto-Wiederaufnahme abgelaufen ist. Schalte sie aus, wenn du
 lieber möchtest, dass das Toolkit einen angehaltenen Mäher an Ort und Stelle wieder in Gang bringt.
+
+**🚫 Nicht vom Toolkit gestartete Mähvorgänge abbrechen** *(v2.8.1, standardmäßig aus)* beendet einen neuen
+Mähvorgang, der von Hand in der offiziellen App, mit der Taste des Mähers oder von einem anderen Toolkit gestartet
+wurde — innerhalb von Sekunden —, und **Nach dem Abbrechen** schickt den Mäher zur Ladestation oder lässt ihn dort
+stehen, wo er angehalten hat. Ein Mähvorgang, den dieses Toolkit gestartet hat, das Fortsetzen nach dem Laden und
+ein Mähvorgang, den ein in der offiziellen App erstellter Zeitplan gestartet hat, werden nie abgebrochen.
+
+**⚙️ Gleiche Einstellungen für alle Mäher** *(v2.8.1)* steht oben in diesem Bereich, wenn dein Konto mehr als
+einen Mäher hat. **Ein:** ein gemeinsamer Satz „Warnungen & Fehler“ für jeden Mäher — Fehlerbehandlung,
+Auto-Wiederaufnahme, Befreien durch Anheben des Mähwerks, das Abbrechen nicht vom Toolkit gestarteter Mähvorgänge,
+„Bei Fehler zur Ladestation“ des Mähers, RTK- und Verbindungsschutz und die Heatmaps (Tab „Karte“ ⚙️), RTK-Mess- und
+Ladeprotokoll, „Ereignisse aufzeichnen“ und die Tage der Zonenfrische — auch für einen später hinzugefügten Mäher.
+Beim Einschalten wird zuerst nachgefragt, und jeder Mäher übernimmt die Einstellungen des gerade angezeigten Mähers.
+**Aus:** Jeder Mäher hat seine eigenen; die Mäher erscheinen als Liste — tippe die an, die du änderst, und
+**Speichern** überträgt das Angezeigte auf jeden von ihnen (der Bereich weist darauf hin, wenn die gewählten Mäher
+unterschiedlich eingestellt sind). Jedes Speichern nennt die Mäher, für die es galt, und das Ereignisprotokoll jedes
+Mähers vermerkt es. Das sind die Einstellungen dieses Toolkits: Eine andere Installation (das Add-on für Home
+Assistant, ein anderer Computer) behält ihre eigenen.
 
 👉 Alle Details, jede Option und was es ganz bewusst nicht tut:
 **[Schutzfunktionen und Auto-Wiederaufnahme](Safety-Guards-and-Auto-Recovery-de)**
@@ -239,6 +257,19 @@ https-Fernzugriffs-Link, lege es auf den Startbildschirm (ein Tipp auf Android; 
 und drücke **Für dieses Handy einschalten**. Dieselben Nachrichten und dieselbe Liste **Welche Benachrichtigungen** wie beim
 Home-Assistant-Kanal; nur ein Kanal gleichzeitig. Ganze Seite: **[Push-Benachrichtigungen](Push-Notifications-de)**.
 
+**Lymows eigene Benachrichtigungen** *(v2.8.1)*: Die Meldungen, die die offizielle App bekommt („Mähvorgang
+gestartet“, Regen, Ladefehler), kommen über denselben Kanal, eine pro Ereignis. Die dort angezeigte
+**Benachrichtigungsstufe** ist die Einstellung der offiziellen App für jeden einzelnen Mäher; das Toolkit hält sie
+auf **Alle**, und sie ist gesperrt, weil das Toolkit durch diese Meldungen auch aufwacht und auf sie reagiert. Was
+auf deinem Handy ankommt, wählst du weiterhin unter **Welche Benachrichtigungen**.
+
+**Immer verbunden bleiben** *(v2.8.1, unter Fernsteuerung & Verbindung)*: standardmäßig aus. Steht der Mäher seit
+einer Minute und gibt es nichts zu erfassen, trennt das Toolkit die Verbindung zur Lymow-Cloud, so wie die offizielle
+App, wenn sie geschlossen ist, und verbindet sich sofort wieder, sobald Lymow meldet, dass der Mäher gestartet ist,
+den Mähvorgang fortgesetzt hat oder wegen eines Fehlers angehalten hat, wenn du die Seite öffnest, einen Befehl
+sendest, vor einem Toolkit-Zeitplan und für die Kamera. Ein = rund um die Uhr verbunden bleiben, wie bisher. Siehe
+**[Erweiterte Daten](Advanced-Data-Tab-de)** → Cloud-Verkehr.
+
 
 ## 🌱 Schwellenwerte der Zonenfrische 🧰
 
@@ -273,15 +304,22 @@ für dich installieren.
 | **Installieren um** | Tageszeit für automatische Installationen — wähle eine, zu der der Mäher normalerweise auf der Ladestation steht |
 | **Rollback-Version** | Zu einer früheren Version zurückkehren (nur v1.44.0 und neuer) |
 
-Es installiert **nie, während der Mäher arbeitet** — wenn er mäht, pausiert, andockt oder zurückkehrt, wartet das
-Update, bis er auf der Ladestation oder im Ruhezustand ist, statt den Tag auszulassen.
+Es installiert **nie, während ein Mäher arbeitet** — wenn **irgendein** Mäher im Konto mäht, pausiert, andockt
+oder zurückkehrt, wartet das Update, bis alle auf der Ladestation oder im Ruhezustand sind, statt den Tag auszulassen
+(seit v2.8.1 gilt das für jeden Mäher, nicht nur für den gerade angezeigten).
+
+**v2.8.1 schaltet automatische Updates einmalig für jede Installation ein** (zu der hier eingestellten Zeit, wenn
+alle Mäher im Ruhezustand sind), mit einem Hinweis; schaltest du sie hier aus, bleiben sie aus. Unter Linux und
+macOS installiert ein Update die Pakete der neuen Version, bevor es irgendeine Datei austauscht.
 
 **Installieren um** richtet sich nach deinem Abschnitt **Zeitzone** oben, nicht nach der Uhr des Rechners, auf dem es
 läuft — ein NAS oder Server steht sehr oft auf UTC. Behoben in v1.45.0.
 
-Unter **Docker** und **Home Assistant** kann das Toolkit sich nicht selbst ersetzen, deshalb sind die Bedienelemente
-für die automatische Installation dort ausgeblendet, statt wirkungslos angezeigt zu werden: Docker aktualisiert mit
-`docker compose pull`, und das Add-on aktualisiert sich über seine eigene Seite in Home Assistant.
+Unter **Docker** und **Home Assistant** kann das Toolkit sich nicht selbst ersetzen, deshalb sind seine eigenen
+Bedienelemente für die automatische Installation dort ausgeblendet: Docker aktualisiert mit `docker compose pull`
+(der Tab „Updates“ hat eine Schritt-für-Schritt-Anleitung **Automatische Updates einschalten** mit Watchtower,
+v2.8.1), und unter Home Assistant schaltet das Toolkit die eigenen Schalter **Automatisch aktualisieren** und
+**Watchdog** von Home Assistant für das Add-on ein (v2.8.1) und zeigt beide Schalter hier an.
 
 Es werden nur echte Releases angeboten; Testbuilds werden nie angekündigt. Die Prüfung fragt die öffentliche
 Release-Seite auf GitHub, welche Version die neueste ist — nichts über dich oder deinen Mäher wird gesendet, und du

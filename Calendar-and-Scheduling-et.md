@@ -98,6 +98,11 @@ Toolkit **loeb ajakavad, mille tegid ametlikus Lymow rakenduses**, näitab neid 
 **hoiatab sind, kui mõni kattub Toolkiti niitmisega**, ja saab ametliku rakenduse ajakava sinu eest
 **kustutada**. See väldib klassikalist probleemi, kus kaks ajastajat sama niiduki pärast kraaklevad.
 
+*(v2.8.1)* Kalendri avamine loeb need uuesti niidukist ja kalendri all olev rida ütleb, millal neid
+viimati loeti (**📱 Ametliku rakenduse ajakavad: niidukist loetud 2 min tagasi**). **Tühista niitmised, mida Toolkit ei
+alustanud** (Hoiatused ja vead) ei tühista kunagi niitmist, mille mõni neist ajakavadest alustas — vaata
+**[Kaitsed](Safety-Guards-and-Auto-Recovery-et)**.
+
 ## 🔁 Niida uuesti
 
 Kalendri mis tahes niitmise juures kas käivitab **Niida uuesti** need samad tsoonid **kohe uuesti**

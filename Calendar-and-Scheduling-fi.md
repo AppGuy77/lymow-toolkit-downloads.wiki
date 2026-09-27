@@ -101,6 +101,11 @@ Toolkit **lukee virallisessa Lymow-sovelluksessa tekemäsi aikataulut**, näytt�
 aikataulun puolestasi. Näin vältetään klassinen ongelma, jossa kaksi aikatauluttajaa taistelevat samasta
 leikkurista.
 
+*(v2.8.1)* Kalenterin avaaminen lukee ne leikkurista uudelleen, ja kalenterin alla oleva rivi kertoo, milloin ne
+luettiin viimeksi (**📱 Virallisen sovelluksen aikataulut: luettu leikkurista 2 min sitten**). **Peruuta leikkuut, joita Toolkit ei
+aloittanut** (Varoitukset ja virheet) ei koskaan peruuta leikkuuta, jonka jokin näistä aikatauluista aloitti — katso
+**[Turvavahdit](Safety-Guards-and-Auto-Recovery-fi)**.
+
 ## 🔁 Leikkaa uudelleen
 
 Minkä tahansa kalenterin leikkuun kohdalla **Leikkaa uudelleen** joko ajaa samat alueet uudelleen **heti** tai

@@ -100,6 +100,11 @@ kalendern, **varnar dig när ett krockar med en klippning i Toolkit**, och kan *
 schema från den officiella appen åt dig. Det undviker det klassiska problemet med att två schemaläggare slåss om samma
 klippare.
 
+*(v2.8.1)* När du öppnar kalendern läses de från klipparen igen, och en rad under kalendern visar när de
+senast lästes (**📱 Scheman från den officiella appen: lästa från klipparen för 2 min sedan**). **Avbryt klippningar som Toolkit
+inte startade** (Varningar och fel) avbryter aldrig en klippning som ett av dessa scheman startade — se
+**[Säkerhetsvakter](Safety-Guards-and-Auto-Recovery-sv)**.
+
 ## 🔁 Klipp igen
 
 På vilken klippning som helst i kalendern kör **Klipp igen** antingen om exakt samma zoner **nu**, eller

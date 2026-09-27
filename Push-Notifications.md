@@ -27,8 +27,8 @@ a ❌ with what to do for each:
 4. **Not inside Home Assistant.** From the add-on, open the away link instead.
 
 The page shows only what fits the device you are on: a phone sees its own switch-on card and the
-list of phones; a computer sees the **QR to set a phone up**, the address, the desktop switch and —
-only while desktop browsers are allowed — its own **This computer** card.
+list of phones; a computer sees the **QR to set a phone up**, the address and its own **This computer**
+card.
 
 When all four are ✅, tap **Turn on for this phone**. The phone asks once whether the Toolkit may
 show notifications; answer Allow. That phone now appears under **Phones getting notifications**, and
@@ -36,9 +36,27 @@ the channel switches on.
 
 ## What you get, and where to choose it
 
-The **same 31 short messages** as the Home Assistant channel, from the same list: **Which
+The **same short messages** as the Home Assistant channel, from the same list: **Which
 notifications → Choose…** opens every message with its own on/off switch and a **Test** button. **Send
 test** on the page sends one test to every phone in the list and reports what each answered.
+
+**How a job ended** comes from the mower's own end-of-task report *(v2.8.1)*: **Job complete** only when the
+mower says it completed, **Job canceled** when it was canceled, **Job ended** when the mower filed no report.
+**Docking to recharge** is sent only when the mower is at its own return battery level; a trip home after a
+cancel or for rain is plain **Docking**.
+
+## Lymow's own messages *(v2.8.1)*
+
+The messages the official Lymow app gets — **mowing started**, **rain**, **charging faults** and the rest — also
+arrive here, on whichever channel is on, titled with the mower's name and in Lymow's own words. Each event is
+**one** notification: when Lymow sends a message about something, the Toolkit's own message for the same event is
+not sent as well. There is no separate switch — notifications are on or off.
+
+For this the Toolkit keeps your mower's **Lymow notification level** on **All** (Settings → Phone Access &
+Notifications → **Lymow's own notifications**). It is the same setting as in the official app, so both always show
+the same value, and it is locked there because the Toolkit also uses these messages to wake up and act (see
+**[Advanced Data](Advanced-Data-Tab)** → Cloud traffic). What reaches your phone is still chosen in **Which
+notifications**.
 
 ## The rules
 
@@ -48,10 +66,10 @@ test** on the page sends one test to every phone in the list and reports what ea
   phones in a household is the idea.
 - **A phone that clears its browser data or deletes the icon** is dropped from the list by itself the
   first time a message cannot reach it, and the list says why. Turn it on again from that phone.
-- **Allow desktop browsers** lets a PC's Chrome, Edge or Firefox receive them too, with no install
-  step. Off by default; PCs already in the list are skipped while it is off. From **v2.7.1** the
-  switch takes effect the moment you turn it on — turn it on, then **Turn on for this computer** — and
-  a browser that blocks push (Brave, for one) says so with what to change instead of failing quietly.
+- **Computers too.** A PC's Chrome, Edge or Firefox can receive them with no install step: press
+  **Turn on for this computer** on that computer. Since **v2.8.1** there is no separate switch for
+  desktop browsers. A browser that blocks push (Brave, for one) says so with what to change instead of
+  failing quietly.
 - **Address for phones.** The away link, or **My own https address** if you run your own https in
   front of the Toolkit (a reverse proxy with a real certificate). A plain http address is refused —
   the phone would refuse it too.
@@ -62,8 +80,10 @@ test** on the page sends one test to every phone in the list and reports what ea
 - **"Notifications are blocked for this site".** You answered Don't allow once. Allow them in the
   phone's browser settings for the Toolkit's address, then come back.
 - **A phone stopped getting messages.** Look at its row: a message that could not be delivered shows
-  the reason there. If the row is gone, the phone dropped its subscription — turn it on again from
-  that phone.
+  the reason there. If the push service refused the phone's subscription (Apple says
+  *VapidPkHashMismatch*), the phone renews it by itself the next time you open the Toolkit from its
+  icon *(v2.8.1)*. If the row is gone, the phone dropped its subscription — turn it on again from that
+  phone.
 - **iPhone shows nothing.** Make sure you opened the Toolkit from the home-screen icon, and that the
   icon was added from the https away link (an icon added from the http home address cannot receive
   push).

@@ -6,8 +6,10 @@
 hoiatuskoode** ning sekkub automaatselt — pannes niitmise pausile, kui tingimused halvenevad, ning
 kustutades rikkeid ja jätkates, kui tegu on tavaliste valehäiretega.
 
-Seadista see kõik jaotises **[Seaded](Settings-Tab-et)**. Igal valikul on **?** kohthõljuk, mis seletab
-seda lihtsas keeles, ja iga osa saab eraldi sisse või välja lülitada.
+Seadista see kõik jaotises **[Seaded](Settings-Tab-et)**. Igal valikul on **?** kohtspikker, mis seletab seda
+lihtsas keeles, ja iga osa saab eraldi sisse või välja lülitada. Kui niidukeid on rohkem kui üks, annab jaotise
+„Hoiatused ja vead“ ülaosas olev **Samad seaded kõigile niidukitele** *(v2.8.1)* kõigile niidukitele ühe ühise
+komplekti neid seadeid; kui see on väljas, valid loendist niidukid, mida muudad, ja iga salvestus nimetab need.
 
 > ### ⚠️ Loe see läbi, enne kui millelegi siit toetud
 > - **See töötab ainult siis, kui Toolkit töötab.** Just seepärast on tähtis alati-töötav
@@ -166,6 +168,10 @@ täpselt laadimisjaama juures, ja ilma armuraadiuseta ei saaks niiduk kunagi vä
 
 Iga paus ja jätkamine **logitakse koos toonase asukoha ja täpsusega**.
 
+**Sinu otsus võidab alati** *(v2.8.1)*: kui vajutad **Tühista**, **Paus** või **Laadimisjaama** ajal, mil RTK- või
+ühenduse kaitse hoiab niidukit oma pausil, laseb kaitse lahti — see ei jätka hiljem niitmist, kui signaal tagasi tuleb.
+Sündmuste logi ütleb seda („Kaitse automaatsest jätkamisest loobuti“).
+
 ## 📡 RTK ühenduse kaitse
 
 **Eraldi, sõltumatu** kaitse, mis paneb niitmise pausile hetkel, mil **RTK tugijaama ja niiduki
@@ -245,6 +251,28 @@ katset maha.
 
 Selle lüliti ja katsete arv asuvad koos teiste RTK juhtelementidega jaotises **Täpsuse soojuskaart**
 kaardil — mitte Hoiatuste ja vigade loendis.
+
+## 🚫 Tühista niitmised, mida Toolkit ei alustanud *(v2.8.1)*
+
+Vaikimisi väljas, jaotises „Hoiatused ja vead“. Kui see on sees, lõpetatakse mõne sekundi jooksul **uus** niitmine,
+mille keegi alustas käsitsi ametlikust rakendusest või niiduki enda nupust või mille alustas mõni teine Toolkit samal
+kontol, ja **Pärast tühistamist** otsustab, mida niiduk teeb: **Saada see laadimisjaama** (töö hüljatakse, nii et
+„Laadimine ja jätkamine“ ei saa seda uuesti välja tuua) või **Jäta sinna, kus see peatus**. Toolkit saab alustamisest
+teada Lymow' enda sõnumist „niitmine alustatud“, isegi siis, kui ta on pilveliikluse säästmiseks ühenduse katkestanud.
+
+Seda ei tühistata **kunagi**, kui:
+- selle alustas see Toolkit (nupud, tema enda ajakavad, Pargirežiim, mitme kaardi niitmine, Home Assistant selle Toolkiti kaudu);
+- niiduk jätkab pärast laadimist („Laadimine ja jätkamine“) või pausilt;
+- selle alustas **ametlikus rakenduses tehtud ajakava** — Toolkit loeb need ajakavad niidukist ja kuulab ka
+  Lymow' sõnumit „Ajastatud niitmine alustatud“, loeb enne millegi tühistamist ajakavade loendi uuesti
+  ja ei tühista üldse midagi, kui ta seda lugeda ei saa.
+
+Sündmuste logi ütleb, mis juhtus („🚫 Niitmine tühistatud — seda ei alustanud Toolkit“, seejärel, kas niiduk
+seda kinnitas), ja teavituste loendis on oma rida **Niitmine tühistatud**. Jäta see välja, kui alustad niitmisi käsitsi
+ametlikust rakendusest või jagad kontot teise Toolkiti või Home Assistanti lisandmooduliga.
+
+**Automaatne taastumine ei käivita kunagi laadimisjaamas olevat niidukit uuesti** *(v2.8.1)*: rike, millest niiduk
+laadimisjaamas olles teatab, jäetakse sinu hooleks, isegi täis akuga.
 
 ## Mida logitakse
 

@@ -71,6 +71,28 @@ Eén regel per **verandering** van laadtoestand, nooit één per meting, dus een
 vult het bestand niet. Vastleggen staat standaard aan: het leest gegevens die de maaier toch al stuurt, dus het kost
 geen extra cloudverkeer. Er is een schakelaar om nieuwe regels te stoppen en een 🗑 om de geschiedenis te wissen.
 
+## ☁️ Cloudverkeer 🧰 *(v2.8.1)*
+
+Hoeveel de Toolkit via de Lymow-cloud met deze maaier praat:
+
+- **Berichten verstuurd in het afgelopen uur.**
+- **Modus** — wat hij op dit moment doet, in één regel:
+  - **Slaapt** — geen verbinding, er wordt niets verstuurd, zoals bij de officiële app als die gesloten is; het volgende bericht van Lymow maakt hem wakker.
+  - **Gestopt** — niets vast te leggen, niets verstuurd; binnen een minuut in slaapstand.
+  - **Aan het opladen** — de accu wordt elke 5 minuten uitgelezen voor je melding *Volledig opgeladen*.
+  - **Aan het maaien** — elke 30 seconden één bericht (de maaier meldt zijn positie en status uit zichzelf); met een
+    heatmap aan elke RTK-meting die de module in de maaier doet; met alleen een bewaking aan één per 15 seconden.
+  - **Deze pagina is open** — status elke 3 seconden, en het inkleuren van het gemaaide gebied elke 3 seconden tijdens het maaien.
+  - **Reageert niet** — de maaier antwoordt niet (uitgeschakeld, geen signaal): één bericht per minuut, na
+    5 minuten in slaapstand, tenzij iemand kijkt.
+- **Laatste antwoord van de maaier** en **Verbinding** — verbonden of in slaapstand, en waarom de verbinding blijft
+  bestaan („een Toolkit-schema is aan de beurt”, „een bewaking wacht om de maaibeurt te hervatten”, …).
+
+Staat de maaier stil en is er niets vast te leggen, dan verbreekt de Toolkit een minuut later de verbinding en maakt hij weer
+verbinding zodra Lymow meldt dat de maaier is gestart, hervat of door een fout is gestopt, als je de pagina opent of een opdracht
+stuurt, vóór een Toolkit-schema en voor de camera. **Altijd verbonden blijven** (Instellingen → Afstandsbediening & verbinding)
+houdt de verbinding in stand, zoals vroeger. Slaapstand is voor Home Assistant geen „offline”: Home Assistant houdt de laatste waarden vast.
+
 ## Gebeurtenislogboek 🧰
 
 Een geschiedenis met datum en tijd van alles wat ertoe deed:
@@ -90,6 +112,13 @@ Een geschiedenis met datum en tijd van alles wat ertoe deed:
 - **Verbindingsgebeurtenissen** — wegvallende verbindingen, herverbindingen en accountconflicten („een andere app
   gebruikt dit account”).
 - **Wijzigingen van het RTK-basisstation**, met de laatste 4 tekens van elk serienummer en wie het wisselde.
+- *(v2.8.1)* **📤 Naar de maaier gestuurd** — elke opdracht die de Toolkit stuurt, met erbij wat hem verstuurde, zodat „niet
+  door de Toolkit aangestuurd” aan de hand van de lijst kan worden gecontroleerd. Elke verandering in wat de maaier doet, wordt nu
+  vastgelegd op het moment dat ze gebeurt (niet alleen de veranderingen die een regelmatige controle opving), rijden met de maaier vanuit
+  het tabblad Afstandsbediening wordt aan de Toolkit toegeschreven, een maaibeurt die het eigen schema van de maaier heeft gestart, wordt
+  elke keer zo genoemd, en een start die de maaier pas even later meldt, krijgt een aanvullende regel.
+- *(v2.8.1)* **Eigen berichten van Lymow** (📲 „Het maaien is begonnen…”), regels **Waarschuwingen & fouten opgeslagen** en
+  **Maaibeurten annuleren die de Toolkit niet heeft gestart: aan/uit**, en regels **😴 Verbinding verbroken / ⏰ Opnieuw verbonden** met de reden.
 
 Elke regel toont zowel de **datum** als de tijd.
 

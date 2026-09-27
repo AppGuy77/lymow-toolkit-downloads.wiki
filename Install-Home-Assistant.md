@@ -107,6 +107,8 @@ Toolkit shows a ⚠️ in its own header.
 
 To update without pressing anything, turn on **Auto update** on the add-on page. **Watchdog**,
 beside it, restarts the add-on if it ever stops — worth having on for a mower being monitored.
+**v2.8.1 switches both on once** for you (Home Assistant confirms the change), and the Toolkit's
+Updates tab shows both switches so you can turn them off again.
 
 Add-on updates belong to Supervisor, which already knows how to do them safely, so the Toolkit
 does not try to update itself here.

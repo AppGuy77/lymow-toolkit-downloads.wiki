@@ -65,6 +65,8 @@ O Home Assistant comunica com dispositivos como este por MQTT, por isso precisa 
   interruptor e abre a página do add-on numa nova janela; o interruptor fica a cinzento até o Mosquitto estar a correr, e depois
   ativa-se por si, sem recarregar. Uma vez ligado, o add-on vai buscar o início de sessão do broker ao Supervisor do Home Assistant,
   adiciona a integração MQTT, a área Lawn e o painel por si. Sem endereço, sem palavra-passe, sem token de acesso.
+  Se o Mosquitto parar mais tarde, a configuração diz para o iniciar (ou instalar) em Definições → Add-ons → Mosquitto broker — o
+  Home Assistant não deixa um add-on iniciar outros add-ons *(v2.8.1)*.
 - **No Windows, Docker, Linux ou macOS:** abra **Endereço do Home Assistant e token de acesso** por cima do interruptor e introduza-os
   primeiro (o token vem do seu perfil do Home Assistant → Segurança → Tokens de acesso de longa duração). O interruptor
   configura então tudo, instalando e iniciando o Mosquitto através desse token quando o seu Home Assistant tem add-ons.
@@ -134,10 +136,12 @@ As notificações não dependem do registo de eventos: são enviadas mesmo com �
 
 ## Desligar
 
-Desligue **Ativar Home Assistant e automações**. A publicação pára e uma lista deixa-o escolher o que remover: os
+Desligue **Ativar Home Assistant e automações**. A publicação para e uma lista deixa-o escolher o que remover: os
 dispositivos de robô e as suas entidades, e os painéis e a área Lawn (ambos marcados por predefinição). A integração MQTT,
 o seu início de sessão e o broker Mosquitto só são propostos quando nada mais no Home Assistant usa MQTT, e vêm desmarcados
-por predefinição — a ponte Zigbee ou os sensores de outra pessoa nunca vão com o Toolkit. As suas definições e o token são mantidos, por isso
+por predefinição — a ponte Zigbee ou os sensores de outra pessoa nunca vão com o Toolkit. No add-on, o próprio Mosquitto é
+removido em Definições → Add-ons: o Home Assistant não deixa um add-on remover outros add-ons, e a lista indica-o
+*(v2.8.1)*. As suas definições e o token são mantidos, por isso
 voltar a ligar é um clique. Desligado fica desligado, também no add-on.
 
 ## Problemas?

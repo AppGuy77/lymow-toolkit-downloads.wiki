@@ -65,6 +65,8 @@ Home Assistant praat via MQTT met apparaten zoals dit, dus het heeft een broker 
   die de pagina van die add-on in een nieuw venster opent; de schakelaar blijft grijs tot Mosquitto draait, en komt dan
   vanzelf tot leven zonder te verversen. Eenmaal aan haalt de add-on de brokerlogin op bij de Supervisor van Home Assistant en
   voegt hij zelf de MQTT-integratie, de ruimte Lawn en het dashboard toe. Geen adres, geen wachtwoord, geen toegangstoken.
+  Stopt Mosquitto later, dan zegt de installatie dat je hem moet starten (of installeren) via Instellingen → Add-ons → Mosquitto broker — Home
+  Assistant laat een add-on geen andere add-ons starten *(v2.8.1)*.
 - **Op Windows, Docker, Linux of macOS:** open **Adres van Home Assistant & toegangstoken** boven de schakelaar en vul
   die eerst in (het token komt uit je Home Assistant-profiel → Beveiliging → Langdurige toegangstokens). De schakelaar
   zet dan alles op, en installeert en start Mosquitto via dat token als je Home Assistant add-ons heeft.
@@ -137,7 +139,9 @@ Meldingen hangen niet af van het gebeurtenislog: ze worden ook verstuurd als ‘
 Zet **Home Assistant & automatiseringen inschakelen** uit. Het publiceren stopt en een lijst laat je kiezen wat er weg mag: de
 maaierapparaten en hun entiteiten, en de dashboards en de ruimte Lawn (beide standaard aangevinkt). De MQTT-integratie,
 zijn login en de Mosquitto-broker worden alleen aangeboden als niets anders in Home Assistant MQTT gebruikt, en staan standaard
-uit — de Zigbee-bridge of sensoren van iemand anders gaan nooit mee met de Toolkit. Je instellingen en token blijven bewaard, dus
+uit — de Zigbee-bridge of sensoren van iemand anders gaan nooit mee met de Toolkit. Op de add-on verwijder je Mosquitto zelf via
+Instellingen → Add-ons: Home Assistant laat een add-on geen andere add-ons verwijderen, dus de lijst zegt dat erbij
+*(v2.8.1)*. Je instellingen en token blijven bewaard, dus
 weer aanzetten is één klik. Uit blijft uit, ook op de add-on.
 
 ## Problemen?

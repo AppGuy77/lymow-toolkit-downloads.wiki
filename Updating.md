@@ -28,9 +28,11 @@ Click it to see what changed, then **Update Now** (Windows, macOS, Linux).
 You'll see it stop, install and come back — the page reloads itself when it's done. It takes
 about a minute.
 
-**It never updates while the mower is working.** If the mower is mowing, paused, docking or
-returning, the update waits until it's docked or idle. An automatic update that would have run
-during a mow is deferred, not skipped.
+**It never updates while a mower is working.** If **any** mower on the account is mowing, paused,
+docking or returning, the update waits until they are all docked or idle — every mower since v2.8.1,
+not only the one on screen. An automatic update that would have run during a mow is deferred, not
+skipped. On Linux and macOS the update installs the new version's packages before it swaps any file
+(v2.8.1); if that fails, it stops with the reason and the old version keeps running.
 
 ## The Updates tab
 
@@ -41,7 +43,7 @@ section inside Settings — so it is easy to find. Everything below is on that t
 |---|---|
 | **Check for updates** | Look right now, instead of waiting for the next scheduled check |
 | **How often** | Hours, days, weekly, monthly — or never |
-| **Install updates automatically** | Off by default. Installs at a time you choose |
+| **Install updates automatically** | Installs at a time you choose. **v2.8.1 switches it on once for every install**, with a notice — turn it off here and it stays off |
 | **Install at** | The time of day for automatic installs — pick one when the mower is normally docked |
 | **Rollback Version** | Go back to an earlier version |
 
@@ -105,7 +107,10 @@ It's idempotent — it reuses your login and backups, updates the app and restar
 ## Docker
 
 The Toolkit shows the notice but a container can't replace itself — that would need access to
-the Docker socket, which is root on the host. Update it the normal way:
+the Docker socket, which is root on the host. **For automatic updates**, the Updates tab has
+**Turn on automatic updates** with numbered steps and Copy buttons *(v2.8.1)*: a compose block for the
+maintained Watchtower fork (`nickfedor/watchtower`) that updates only the `lymow-toolkit` container at 3:00 AM
+in your time zone. Otherwise update it the normal way:
 
 ```bash
 docker compose pull
@@ -146,6 +151,8 @@ it — that's the whole process.
 
 **To update automatically**, turn on **Auto update** on that same add-on page. **Watchdog**,
 beside it, restarts the add-on if it ever stops — worth having on for a mower being monitored.
+**v2.8.1 switches both on once** for the add-on (Home Assistant confirms it), and the Toolkit's Updates tab
+shows both switches.
 
 Add-on updates belong to Supervisor, which already knows how to do them safely, so the Toolkit
 does not try to do it itself.

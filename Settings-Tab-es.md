@@ -24,7 +24,7 @@ Marca lo que se traslada:
 | | |
 |---|---|
 | **Ajustes de zona y corte** | límites de precisión por zona, modos de protección de enlace y ajustes de corte (altura, velocidad de corte, cuchillas, patrón, separación, perímetro), además de tus ajustes de corte globales |
-| **Seguridad, protecciones, bandas de calor y frescura** | todo el panel de Seguridad, más los umbrales de las bandas del mapa de calor y los umbrales de días de frescura |
+| **Seguridad, protecciones, bandas de calor y frescura** | todo el panel de Avisos y errores (incluida la cancelación de los cortes que no inició el Toolkit), más los umbrales de las bandas del mapa de calor y los umbrales de días de frescura — en gris mientras **Mismos ajustes para todos los robots** está activado, porque todos los robots ya tienen los mismos |
 | **Ajustes de tránsito por pasillos** | modo de obstáculos, altura del plato en pasillos, elevación de ruedas |
 | **Alineación de la imagen de satélite** | el desplazamiento de la imagen que colocaste en su sitio |
 
@@ -59,6 +59,21 @@ deslizamiento de rueda, sube el plato, reanuda y vuelve a tu altura tras una pas
 el mismo que tiene la aplicación oficial de Lymow— mostrado y configurado aquí para que ambas aplicaciones estén siempre de acuerdo. En la práctica prevalece
 sobre la reanudación automática: el robot pone rumbo a casa a los pocos segundos de un error, mucho antes de que se cumpla la espera de la reanudación automática.
 Desactívalo si prefieres que el Toolkit ponga de nuevo en marcha, allí donde esté, un robot detenido.
+
+**🚫 Cancelar cortes que no inició el Toolkit** *(v2.8.1, desactivado de forma predeterminada)* finaliza, en cuestión de segundos, un corte nuevo
+que se haya iniciado a mano desde la aplicación oficial, con el botón del robot o desde otro Toolkit, y **Tras cancelar**
+envía el robot a la estación o lo deja donde se detuvo. Un corte que inició este Toolkit, una reanudación tras una carga
+y un corte iniciado por una programación creada en la aplicación oficial nunca se cancelan.
+
+**⚙️ Mismos ajustes para todos los robots** *(v2.8.1)* aparece arriba del todo en este panel cuando tu cuenta tiene más de un
+robot. **Activado:** un solo conjunto de Avisos y errores para todos los robots — la gestión de fallos, la reanudación automática, el rescate subiendo el plato,
+la cancelación de los cortes que no inició el Toolkit, la vuelta a la estación por error del propio robot, las protecciones RTK y de enlace y los mapas de calor
+(pestaña Mapa ⚙️), los registros de muestras RTK y de carga, Registrar eventos y los días de Frescura —, incluido un robot que se añada más tarde.
+Al activarlo, primero te lo pregunta, y todos los robots toman los ajustes del robot que está en pantalla. **Desactivado:** cada robot
+tiene los suyos; los robots se muestran en una lista — toca los que vas a cambiar, y **Guardar** aplica lo que se ve
+a cada uno de ellos (el panel avisa cuando los robots elegidos tienen ajustes distintos). Cada guardado indica para qué robots
+era, y el registro de eventos de cada robot lo anota. Son los ajustes de este Toolkit: otra instalación (el complemento de
+Home Assistant, otro ordenador) conserva los suyos.
 
 👉 Todo el detalle, cada opción y lo que deliberadamente no hará:
 **[Protecciones de seguridad y recuperación automática](Safety-Guards-and-Auto-Recovery-es)**
@@ -234,6 +249,17 @@ enlace remoto https, añádelo a la pantalla de inicio (un toque en Android; dos
 y pulsa **Activar para este móvil**. Los mismos mensajes y la misma lista **Qué notificaciones** que el
 canal de Home Assistant; un solo canal a la vez. Página completa: **[Notificaciones push](Push-Notifications-es)**.
 
+**Notificaciones propias de Lymow** *(v2.8.1)*: los mensajes que recibe la aplicación oficial (corte iniciado, lluvia, fallos
+de carga) llegan por el mismo canal, uno por evento. El **Nivel de notificaciones** que se muestra ahí es el propio ajuste por robot de la
+aplicación oficial; el Toolkit lo mantiene en **Todo** y está bloqueado, porque el Toolkit también se despierta
+y actúa según esos mensajes. Lo que llega a tu móvil se sigue eligiendo en **Qué notificaciones**.
+
+**Mantenerse siempre conectado** *(v2.8.1, en Control remoto y conectividad)*: desactivado de forma predeterminada. Cuando el robot lleva
+un minuto parado sin nada que registrar, el Toolkit se desconecta de la nube de Lymow, como hace la aplicación oficial
+cuando está cerrada, y vuelve a conectarse en cuanto Lymow indica que el robot ha arrancado, ha reanudado o se ha detenido por un
+error, cuando abres la página, cuando envías una orden, antes de una programación del Toolkit y para la cámara. Activado = permanece conectado
+las 24 horas, como antes. Consulta **[Datos avanzados](Advanced-Data-Tab-es)** → Tráfico con la nube.
+
 
 ## 🌱 Umbrales de frescura 🧰
 
@@ -268,15 +294,22 @@ instalarla por ti.
 | **Instalar a las** | Hora del día para las instalaciones automáticas: elige una en la que el robot esté normalmente acoplado |
 | **Versión a la que volver** | Volver a una versión anterior (solo v1.44.0 y posteriores) |
 
-**Nunca instala mientras el robot está trabajando**: si está cortando, en pausa, acoplando o
-volviendo, la actualización espera hasta que esté acoplado o en reposo en lugar de saltarse el día.
+**Nunca instala nada mientras un robot está trabajando**: si **cualquier** robot de la cuenta está cortando, en pausa,
+acoplando o volviendo, la actualización espera a que todos estén acoplados o en reposo en lugar de saltarse ese día
+(todos los robots desde la v2.8.1, no solo el que está en pantalla).
+
+**La v2.8.1 activa las actualizaciones automáticas una vez en todas las instalaciones** (a la hora fijada aquí, cuando todos los robots están
+en reposo), con un aviso; desactívalas aquí y se quedan desactivadas. En Linux y macOS, una actualización instala los paquetes de la nueva
+versión antes de sustituir ningún archivo.
 
 **Instalar a las** se rige por tu sección **Zona horaria** de arriba, no por el
 reloj de la máquina que lo aloja: un NAS o servidor están muy a menudo puestos en UTC. Corregido en la v1.45.0.
 
-En **Docker** y **Home Assistant**, el Toolkit no puede reemplazarse a sí mismo, así que los controles de
-instalación automática se ocultan ahí en lugar de mostrarse sin hacer nada: Docker se actualiza con
-`docker compose pull`, y el complemento se actualiza desde su propia página en Home Assistant.
+En **Docker** y **Home Assistant**, el Toolkit no puede reemplazarse a sí mismo, así que sus propios controles de instalación
+automática se ocultan ahí: Docker se actualiza con `docker compose pull` (la pestaña Actualizaciones tiene instrucciones paso a paso
+**Activar las actualizaciones automáticas** con Watchtower, v2.8.1), y en Home Assistant el Toolkit
+activa la **Actualización automática** y el **Watchdog** del propio Home Assistant para el complemento (v2.8.1) y muestra ambos
+interruptores aquí.
 
 Solo se ofrecen versiones reales; las compilaciones de prueba nunca se anuncian. Comprobar le pregunta a la página pública
 de versiones de GitHub cuál es la versión más reciente: no se envía nada sobre ti ni sobre tu robot, y puedes

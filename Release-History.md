@@ -1,5 +1,23 @@
 # Release History
 
+## v2.8.1 — 2026-09-27
+
+**Far less cloud traffic, like the official app.** When the mower is stopped with nothing to capture, the
+Toolkit disconnects from the Lymow cloud a minute later and connects again the moment Lymow says the mower
+started, resumed or stopped on an error, when you open the page or send a command, and before a Toolkit
+schedule; out mowing it sends one message every 30 seconds, a heat map that is on takes every RTK reading, and
+with the page open everything is live. **Stay connected all the time** keeps the old behavior; Advanced Data →
+**Cloud traffic** shows what is sent. **Lymow's own notifications** (mowing started, rain, charging faults)
+arrive through the Toolkit's notifications, one per event; the Toolkit keeps Lymow's notification level on
+**All**. **Cancel mows the Toolkit didn't start** (Warnings & errors, off by default) ends a mow started by hand
+elsewhere — never one an official-app schedule started. **Warnings & errors can be the same for all mowers**, or
+set per mower from a list. **Notifications say how a job ended** (Job complete / Job canceled / Job ended), and
+Docking to recharge only at the return battery level. The event log should credit the Toolkit for everything
+it sends, multi-map runs should always put the map back on its own RTK base, and the guards no longer resume a
+mower after you cancel, pause or dock it. Automatic updates are switched on once for every install. See
+**[Push Notifications](Push-Notifications)**, **[Safety Guards](Safety-Guards-and-Auto-Recovery)**,
+**[Settings Tab](Settings-Tab)** and **[Advanced Data](Advanced-Data-Tab)**.
+
 ## v2.8.0 — 2026-09-24
 
 **The event log says who did what.** Every start, pause, resume, trip home, charge and wait names who

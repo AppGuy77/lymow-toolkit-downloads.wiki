@@ -107,6 +107,8 @@ Toolkit muestra un ⚠️ en su propia cabecera.
 
 Para actualizar sin pulsar nada, activa **Actualización automática** en la página del complemento. **Watchdog**,
 justo al lado, reinicia el complemento si alguna vez se detiene — merece la pena tenerlo activado para un robot que se está vigilando.
+**La v2.8.1 activa ambos una vez** por ti (Home Assistant confirma el cambio), y la pestaña Actualizaciones del Toolkit
+muestra ambos interruptores para que puedas volver a desactivarlos.
 
 Las actualizaciones de los complementos son cosa de Supervisor, que ya sabe hacerlas de forma segura, así que el Toolkit
 no intenta actualizarse a sí mismo aquí.

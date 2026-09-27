@@ -341,7 +341,7 @@ manöövri, mille niiduk oleks ise lõpetanud — ja kui automaatne jätkamine o
 ilma veakoodita (seega ilma rakenduse teavituseta). Halva RTK-ga kohad teevad asja hullemaks: seal kaldub niiduk
 rohkem kõrvale ja libiseb rohkem. Alates v2.2.3 annab reegel niidukile kõigepealt **30 sekundit** end ise vabastada, nagu teeb
 ametlik rakendus. Uuenda ja ava seejärel sündmuste logi: iga rida **Niitmine pausil** (🟡) ütleb, **kes pausile pani**
-— Toolkit (ja milline reegel, valvur või nupp) või „Toolkit ei käskinud“, mis tähendab, et
+— Toolkit (ja milline reegel, valvur või nupp) või „MITTE Toolkiti käsul“, mis tähendab, et
 niiduk pani end ise pausile või tegi seda teine rakendus. Alates v2.8.0 ütleb sama ka iga alustamine (🟢) ja jätkamine (🟣). See rida on esimene, mida iga ootamatu
 pausi puhul lugeda.
 

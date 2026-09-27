@@ -28,9 +28,11 @@ Clique nele para ver o que mudou e depois em **Atualizar agora** (Windows, macOS
 Vai vê-lo parar, instalar e voltar — a página recarrega-se sozinha quando termina. Demora
 cerca de um minuto.
 
-**Nunca atualiza enquanto o robô está a trabalhar.** Se o robô estiver a cortar, em pausa, a acoplar ou
-a regressar, a atualização espera até ele estar acoplado ou inativo. Uma atualização automática que calhasse
-durante um corte é adiada, não saltada.
+**Nunca atualiza enquanto um robô está a trabalhar.** Se **algum** robô da conta estiver a cortar, em pausa,
+a acoplar ou a regressar, a atualização espera até estarem todos acoplados ou inativos — todos os robôs desde a v2.8.1,
+não apenas o que está no ecrã. Uma atualização automática que calhasse durante um corte é adiada, não
+saltada. No Linux e no macOS, a atualização instala os pacotes da nova versão antes de substituir qualquer ficheiro
+(v2.8.1); se isso falhar, para e indica o motivo, e a versão antiga continua a correr.
 
 ## O separador Atualizações
 
@@ -40,7 +42,7 @@ A partir da **v2.7.1** as Atualizações têm **um separador próprio**, ao lado
 |---|---|
 | **Procurar atualizações** | Verifica já, em vez de esperar pela próxima verificação agendada |
 | **Frequência** | Horas, dias, semanalmente, mensalmente — ou nunca |
-| **Instalar atualizações automaticamente** | Desativado por predefinição. Instala à hora que escolher |
+| **Instalar atualizações automaticamente** | Instala à hora que escolher. **A v2.8.1 liga-o uma vez em todas as instalações**, com um aviso — desligue-o aqui e fica desligado |
 | **Instalar às** | A hora do dia para as instalações automáticas — escolha uma em que o robô esteja normalmente acoplado |
 | **Versão a reverter** | Voltar a uma versão anterior |
 
@@ -104,7 +106,10 @@ sudo bash install.sh
 ## Docker
 
 O Toolkit mostra o aviso, mas um contentor não se consegue substituir a si próprio — isso exigiria acesso ao
-socket do Docker, que é root no anfitrião. Atualize-o da forma normal:
+socket do Docker, que é root no anfitrião. **Para atualizações automáticas**, o separador Atualizações tem
+**Ativar atualizações automáticas**, com passos numerados e botões Copiar *(v2.8.1)*: um bloco compose para o
+fork mantido do Watchtower (`nickfedor/watchtower`) que atualiza apenas o contentor `lymow-toolkit` às 3:00
+no seu fuso horário. Caso contrário, atualize-o da forma normal:
 
 ```bash
 docker compose pull
@@ -145,6 +150,8 @@ nele — é todo o processo.
 
 **Para atualizar automaticamente**, ative **Auto update** nessa mesma página do add-on. O **Watchdog**,
 ao lado, reinicia o add-on se ele alguma vez parar — vale a pena tê-lo ligado para um robô que está a ser monitorizado.
+**A v2.8.1 liga ambos uma vez** para o add-on (o Home Assistant confirma-o), e o separador Atualizações do Toolkit
+mostra os dois interruptores.
 
 As atualizações do add-on pertencem ao Supervisor, que já sabe fazê-las em segurança, por isso o Toolkit
 não tenta fazê-lo sozinho.

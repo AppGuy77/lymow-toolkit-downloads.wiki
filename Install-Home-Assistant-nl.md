@@ -107,6 +107,8 @@ Toolkit toont een ⚠️ in zijn eigen kop.
 
 Wil je bijwerken zonder iets aan te klikken, zet dan **Automatisch bijwerken** aan op de pagina van de add-on. **Watchdog**,
 ernaast, herstart de add-on als hij ooit stopt — de moeite waard voor een maaier die bewaakt wordt.
+**v2.8.1 zet ze allebei eenmalig voor je aan** (Home Assistant bevestigt de wijziging), en het tabblad Updates van de Toolkit
+toont beide schakelaars, zodat je ze weer uit kunt zetten.
 
 Add-on-updates zijn het terrein van Supervisor, die al weet hoe dat veilig moet, dus de Toolkit
 probeert zichzelf hier niet bij te werken.

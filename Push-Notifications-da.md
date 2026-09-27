@@ -27,8 +27,8 @@ konto hos nogen og ingen tredjepartstjeneste fra os imellem.
 4. **Ikke inde i Home Assistant.** Fra add-on'et åbner du fjernlinket i stedet.
 
 Siden viser kun det, der passer til den enhed, du er på: en telefon ser sit eget kort til at slå til og
-listen over telefoner; en computer ser **QR-koden til at sætte en telefon op**, adressen, computerkontakten og —
-kun mens computerbrowsere er tilladt — sit eget kort **Denne computer**.
+listen over telefoner; en computer ser **QR-koden til at sætte en telefon op**, adressen og sit eget kort
+**Denne computer**.
 
 Når alle fire er ✅, trykker du på **Slå til for denne telefon**. Telefonen spørger én gang, om Toolkittet må
 vise notifikationer; svar Tillad. Den telefon står nu under **Telefoner, der får notifikationer**, og
@@ -36,9 +36,27 @@ kanalen slås til.
 
 ## Hvad du får, og hvor du vælger det
 
-De **samme 31 korte beskeder** som Home Assistant-kanalen, fra samme liste: **Hvilke
+De **samme korte beskeder** som Home Assistant-kanalen, fra samme liste: **Hvilke
 notifikationer → Vælg…** åbner hver besked med sin egen til/fra-kontakt og en **Test**-knap. **Send
 test** på siden sender én testbesked til hver telefon på listen og fortæller, hvad hver af dem svarede.
+
+**Hvordan et job sluttede**, kommer fra plæneklipperens egen rapport ved opgavens afslutning *(v2.8.1)*: **Job fuldført** kun,
+når plæneklipperen siger, at det blev fuldført, **Job annulleret**, når det blev annulleret, og **Job afsluttet**, når
+plæneklipperen ikke sendte nogen rapport. **Kører hjem for at lade op** sendes kun, når plæneklipperen er nede på sit eget
+batteriniveau for retur; en tur hjem efter en annullering eller på grund af regn er blot **Kører til ladestationen**.
+
+## Lymows egne beskeder *(v2.8.1)*
+
+De beskeder, den officielle Lymow-app får — **klipning startet**, **regn**, **ladefejl** og resten — kommer også
+frem her, på den kanal, der er slået til, med plæneklipperens navn som titel og med Lymows egne ord. Hver hændelse er
+**én** notifikation: når Lymow sender en besked om noget, sendes Toolkittets egen besked om den samme hændelse ikke
+også. Der er ingen separat kontakt — notifikationer er slået til eller fra.
+
+Til det formål holder Toolkittet din plæneklippers **Lymows notifikationsniveau** på **Alle** (Indstillinger → Telefonadgang &
+notifikationer → **Lymows egne notifikationer**). Det er den samme indstilling som i den officielle app, så begge altid viser
+den samme værdi, og den er låst dér, fordi Toolkittet også bruger disse beskeder til at vågne op og reagere (se
+**[Avancerede data](Advanced-Data-Tab-da)** → Cloudtrafik). Hvad der når frem til din telefon, vælges stadig under **Hvilke
+notifikationer**.
 
 ## Reglerne
 
@@ -48,7 +66,10 @@ test** på siden sender én testbesked til hver telefon på listen og fortæller
   telefoner i en husstand er tanken.
 - **En telefon, der rydder sine browserdata eller sletter ikonet**, fjernes fra listen af sig selv, første
   gang en besked ikke kan nå den, og listen fortæller hvorfor. Slå det til igen fra den telefon.
-- **Tillad computerbrowsere** lader også en pc's Chrome, Edge eller Firefox modtage dem, uden installationstrin. Fra som standard; pc'er, der allerede står på listen, springes over, mens det er slået fra. Fra **v2.7.1** træder kontakten i kraft, i det øjeblik du slår den til — slå den til, og tryk så på **Slå til for denne computer** — og en browser, der blokerer push (Brave, for én), siger det og fortæller, hvad du skal ændre, i stedet for at fejle i stilhed.
+- **Også computere.** En pc's Chrome, Edge eller Firefox kan modtage dem uden installationstrin: tryk på
+  **Slå til for denne computer** på den computer. Siden **v2.8.1** er der ingen separat kontakt til
+  computerbrowsere. En browser, der blokerer push (Brave, for eksempel), siger det og fortæller, hvad der skal ændres,
+  i stedet for at fejle i stilhed.
 - **Adresse til telefoner.** Fjernlinket, eller **Min egen https-adresse**, hvis du kører din egen https foran
   Toolkittet (en reverse proxy med et rigtigt certifikat). En almindelig http-adresse afvises —
   telefonen ville også afvise den.
@@ -59,7 +80,9 @@ test** på siden sender én testbesked til hver telefon på listen og fortæller
 - **„Notifikationer er blokeret for dette websted“.** Du svarede Tillad ikke én gang. Tillad dem i
   telefonens browserindstillinger for Toolkittets adresse, og kom så tilbage.
 - **En telefon får ikke længere beskeder.** Se på dens række: en besked, der ikke kunne leveres, viser
-  årsagen der. Er rækken væk, har telefonen opgivet sit abonnement — slå det til igen fra
+  årsagen der. Hvis push-tjenesten afviste telefonens abonnement (Apple siger
+  *VapidPkHashMismatch*), fornyer telefonen det selv, næste gang du åbner Toolkittet fra dets
+  ikon *(v2.8.1)*. Er rækken væk, har telefonen opgivet sit abonnement — slå det til igen fra
   den telefon.
 - **iPhone viser ingenting.** Sørg for, at du åbnede Toolkittet fra ikonet på hjemmeskærmen, og at
   ikonet blev tilføjet fra https-fjernlinket (et ikon, der er tilføjet fra http-hjemmeadressen, kan ikke modtage

@@ -28,9 +28,11 @@ Napsauta sitä nähdäksesi, mikä muuttui, ja sitten **Päivitä nyt** (Windows
 Näet sen pysähtyvän, asentavan ja palaavan — sivu latautuu itse uudelleen, kun se on valmis. Se kestää
 noin minuutin.
 
-**Se ei koskaan päivitä leikkurin työskennellessä.** Jos leikkuri leikkaa, on keskeytettynä, telakoituu tai
-palaa latausasemalle, päivitys odottaa, kunnes se on latausasemalla tai valmiustilassa. Automaattinen päivitys, joka olisi ajettu
-leikkuun aikana, lykätään, ei ohiteta.
+**Se ei koskaan päivitä leikkurin työskennellessä.** Jos **mikä tahansa** tilin leikkuri leikkaa, on keskeytettynä,
+telakoituu tai palaa latausasemalle, päivitys odottaa, kunnes ne kaikki ovat latausasemalla tai valmiustilassa — versiosta v2.8.1
+alkaen jokainen leikkuri, ei vain näytöllä oleva. Automaattinen päivitys, joka olisi ajettu leikkuun aikana, lykätään, ei
+ohiteta. Linuxissa ja macOS:ssä päivitys asentaa uuden version paketit ennen kuin se vaihtaa yhtään tiedostoa
+(v2.8.1); jos se epäonnistuu, päivitys pysähtyy ja kertoo syyn, ja vanha versio jatkaa toimintaansa.
 
 ## Päivitykset-välilehti
 
@@ -40,7 +42,7 @@ Versiosta **v2.7.1** alkaen Päivitykset on **oma välilehtensä** Yleiskuvan, K
 |---|---|
 | **Tarkista päivitykset** | Tarkista heti sen sijaan, että odotettaisiin seuraavaa aikataulutettua tarkistusta |
 | **Kuinka usein** | Tunneittain, päivittäin, viikoittain, kuukausittain — tai ei koskaan |
-| **Asenna päivitykset automaattisesti** | Oletuksena pois. Asentaa valitsemaasi aikaan |
+| **Asenna päivitykset automaattisesti** | Asentaa valitsemaasi aikaan. **v2.8.1 kytkee sen kerran päälle jokaisessa asennuksessa** ja näyttää ilmoituksen — kytke se tässä pois, niin se pysyy pois päältä |
 | **Asenna klo** | Automaattisten asennusten kellonaika — valitse sellainen, jolloin leikkuri on yleensä latausasemalla |
 | **Palautettava versio** | Palaa aiempaan versioon |
 
@@ -104,7 +106,10 @@ Se on idempotentti — se käyttää olemassa olevaa kirjautumistasi ja varmuusk
 ## Docker
 
 Toolkit näyttää ilmoituksen, mutta kontti ei voi korvata itseään — se vaatisi pääsyn
-Docker-sockettiin, joka on root-tasoinen isäntäkoneella. Päivitä se tavalliseen tapaan:
+Docker-sockettiin, joka on root-tasoinen isäntäkoneella. **Automaattisia päivityksiä varten** Päivitykset-välilehdellä on
+kohta **Ota automaattiset päivitykset käyttöön**, jossa on numeroidut vaiheet ja Kopioi-painikkeet *(v2.8.1)*: compose-lohko
+ylläpidetylle Watchtower-haaralle (`nickfedor/watchtower`), joka päivittää vain `lymow-toolkit`-kontin klo 3.00
+aikavyöhykkeesi mukaan. Muuten päivitä se tavalliseen tapaan:
 
 ```bash
 docker compose pull
@@ -145,6 +150,8 @@ sitä — siinä koko prosessi.
 
 **Automaattista päivitystä varten** kytke samalla lisäosan sivulla päälle **Automaattinen päivitys**. Sen vieressä oleva **Watchdog**
 käynnistää lisäosan uudelleen, jos se joskus pysähtyy — kannattaa pitää päällä, kun leikkuria valvotaan.
+**v2.8.1 kytkee molemmat kerran päälle** lisäosalle (Home Assistant vahvistaa sen), ja Toolkitin Päivitykset-välilehti
+näyttää molemmat kytkimet.
 
 Lisäosien päivitykset kuuluvat Supervisorille, joka osaa jo tehdä ne turvallisesti, joten Toolkit
 ei yritä tehdä sitä itse.

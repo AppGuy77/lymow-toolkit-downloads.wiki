@@ -101,6 +101,11 @@ kalendáři, **upozorní vás, když se některý překrývá se sekáním z Too
 z oficiální aplikace **smazat**. To řeší klasický problém, kdy se dva plánovače perou o stejnou
 sekačku.
 
+*(v2.8.1)* Při otevření kalendáře je Toolkit znovu načte ze sekačky a řádek pod kalendářem uvádí, kdy byly
+naposledy načteny (**📱 Plány z oficiální aplikace: načteny ze sekačky před 2 min**). **Rušit sekání, která Toolkit
+nespustil** (Varování a chyby) nikdy nezruší sekání, které spustil některý z těchto plánů — viz
+**[Bezpečnostní pojistky](Safety-Guards-and-Auto-Recovery-cs)**.
+
 ## 🔁 Sekat znovu
 
 U kteréhokoli sekání v kalendáři tlačítko **Sekat znovu** buď spustí tytéž zóny znovu **hned teď**,

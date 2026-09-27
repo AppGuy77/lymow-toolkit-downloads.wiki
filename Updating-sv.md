@@ -22,7 +22,11 @@ En blinkande **⚠️** visas bredvid **📖** i sidhuvudet när en ny version f
 
 Du ser det stanna, installera och komma tillbaka — sidan laddas om av sig själv när det är klart. Det tar ungefär en minut.
 
-**Det uppdaterar aldrig medan klipparen arbetar.** Om klipparen klipper, är pausad, dockar eller är på väg tillbaka väntar uppdateringen tills den är dockad eller inaktiv. En automatisk uppdatering som skulle ha körts under en klippning skjuts upp, inte hoppas över.
+**Det uppdaterar aldrig medan en klippare arbetar.** Om **någon** klippare på kontot klipper, är pausad,
+dockar eller är på väg tillbaka väntar uppdateringen tills alla är dockade eller inaktiva — alla klippare sedan v2.8.1,
+inte bara den på skärmen. En automatisk uppdatering som skulle ha körts under en klippning skjuts upp, den hoppas
+inte över. På Linux och macOS installerar uppdateringen den nya versionens paket innan den byter ut någon fil
+(v2.8.1); om det misslyckas stannar den och anger orsaken, och den gamla versionen fortsätter att köras.
 
 ## Fliken Uppdateringar
 
@@ -34,7 +38,7 @@ nedan finns på den fliken.
 |---|---|
 | **Sök efter uppdateringar** | Kolla nu direkt, i stället för att vänta på nästa schemalagda kontroll |
 | **Hur ofta** | Timmar, dagar, varje vecka, varje månad — eller aldrig |
-| **Installera uppdateringar automatiskt** | Av som standard. Installerar vid en tid du väljer |
+| **Installera uppdateringar automatiskt** | Installerar vid en tid du väljer. **v2.8.1 slår på det en gång för varje installation**, med ett meddelande — slår du av det här förblir det avstängt |
 | **Installera kl.** | Tiden på dygnet för automatiska installationer — välj en då klipparen normalt är dockad |
 | **Version att återgå till** | Gå tillbaka till en tidigare version |
 
@@ -82,7 +86,11 @@ Det är idempotent — det återanvänder din inloggning och dina säkerhetskopi
 
 ## Docker
 
-Toolkit visar meddelandet, men en container kan inte byta ut sig själv — det skulle kräva åtkomst till Docker-socketen, vilket är root på värden. Uppdatera på vanligt sätt:
+Toolkit visar meddelandet, men en container kan inte byta ut sig själv — det skulle kräva åtkomst till
+Docker-socketen, vilket är root på värden. **För automatiska uppdateringar** har fliken Uppdateringar
+**Slå på automatiska uppdateringar** med numrerade steg och Kopiera-knappar *(v2.8.1)*: ett compose-block för den
+underhållna Watchtower-forken (`nickfedor/watchtower`) som bara uppdaterar containern `lymow-toolkit` kl. 03.00
+i din tidszon. Annars uppdaterar du den på vanligt sätt:
 
 ```bash
 docker compose pull
@@ -117,7 +125,10 @@ Din `./data`-mapp rörs inte av något av detta.
 
 Home Assistant visar en **Uppdatera**-knapp på tilläggets sida när en ny version finns ute. Klicka på den — det är hela processen.
 
-**För att uppdatera automatiskt** slår du på **Automatisk uppdatering** på samma tilläggssida. **Watchdog**, bredvid, startar om tillägget om det någonsin stannar — värt att ha på för en klippare som övervakas.
+**För att uppdatera automatiskt** slår du på **Automatisk uppdatering** på samma tilläggssida. **Watchdog**,
+bredvid, startar om tillägget om det någonsin stannar — värt att ha på för en klippare som övervakas.
+**v2.8.1 slår på båda en gång** för tillägget (Home Assistant bekräftar det), och fliken Uppdateringar i Toolkit
+visar båda reglagen.
 
 Tilläggsuppdateringar hör till Supervisor, som redan vet hur de görs på ett säkert sätt, så Toolkit försöker inte göra det självt.
 
