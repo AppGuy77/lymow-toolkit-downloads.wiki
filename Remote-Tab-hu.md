@@ -22,6 +22,22 @@ A **haladási sebesség** rögtön a Távirányító lapon állítható.
 > lap haladási sebessége a kézi vezetést szabályozza, a nyírási sebesség pedig itt található:
 > **[Nyírási beállítások](Cutting-Settings-Explained-hu)**.
 
+### A távirányítás biztonsága *(v2.8.2)*
+
+- **Fűnyíróváltáskor** — a fejlécben, a Távirányító saját választójában, vagy egy olyan flottahelyszín kiválasztásával,
+  amelyhez a fűnyíró már nem tartozik — a Toolkit először leállítja a kamerát és a késeket, és kilépteti az előző
+  fűnyírót a távirányításból, így a botkormány soha nem vezethet egy fűnyírót egy másik fűnyíró képe alapján.
+- **A vezetés közben eltűnő oldal** (bezárt böngészőlap, lezárt telefon, megszakadt hálózat) nem tudja elküldeni a
+  leállítást, ezért a Toolkit küldi el helyette: a fűnyíró egy másodpercen belül megáll, az eseménynapló pedig ezt írja:
+  **Távirányítás: a fűnyíró leállítva — az azt vezető oldal elhallgatott**.
+- **A távirányításban hagyott fűnyíró**, amelyet a Toolkit hagyott ott — a kések kikapcsolva, senki nem vezeti és nem
+  nézi a kameraképét —, körülbelül egy perc múlva kikerül belőle; a futó nyírás szünetel, sosem szakad meg. A hivatalos
+  alkalmazásból indított távirányításhoz a Toolkit soha nem nyúl.
+- **Az elutasított mozgatásról** üzenet jelenik meg a képernyő közepén, az okkal együtt (nincs élő kép, vagy a
+  felhőkapcsolat nem válaszol) — teljes képernyőn is. Az elutasított **leállítás** üzenete ezt ki is mondja: a fűnyíró
+  még mozoghat.
+- A **Home Assistant távirányító kártyáján** és paneljén az oldal bezárása azonnal leállítja a késeket.
+
 ## Wi-Fi vagy 4G – és a mobiladat-számla
 
 A kamera akkor is közvetít, ha a fűnyíró az otthoni **Wi-Fi**-n van, és akkor is, ha **4G/mobilhálózaton** kint.

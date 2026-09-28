@@ -20,6 +20,12 @@ Il tuo accesso Lymow è scaduto. Il cloud di Lymow dà a ogni accesso una durata
 
 **Sulla v1.48.2 e precedenti** non aveva modo di dirtelo: l'elenco dei robot falliva, i pulsanti non facevano nulla, e la soluzione era **Esci** (in alto a destra) e accedere di nuovo — l'unica azione che cancellava l'accesso salvato.
 
+**Sulla v2.8.1** un robot andato in standby (fermo, niente da rilevare) poteva nasconderlo di nuovo:
+l'intestazione diceva **offline** o **in standby**, oppure **connessione non riuscita: CloudAuthExpired**, e la
+schermata di accesso non compariva mai. **Dalla v2.8.2** la schermata di accesso appare in qualunque modo il
+Toolkit se ne accorga — anche attraverso il collegamento da fuori casa, dove l'accesso con Google e Apple si
+apre dentro la pagina — e con **Resta connesso** il Toolkit ti fa riaccedere da solo, anche mentre è in esecuzione.
+
 Nulla sul robot viene toccato, e il collegamento da fuori casa salvato continua a funzionare, quindi puoi accedere da dovunque tu sia.
 
 ## 🌐 Non riesco proprio ad aprire la dashboard
@@ -251,6 +257,12 @@ inattesa.
 Risolto nella v1.41. Uscire dal controllo manuale annullava il taglio e ne scartava l'avanzamento. Ora invece **mette in pausa** il taglio, quindi premi **Riprendi** e continua.
 
 Dalla v2.2.3 quella pausa avviene solo se il robot era davvero sotto controllo remoto. Anche le azioni stop, rientro alla base e annulla di Home Assistant fanno uscire il robot dalla modalità remota per sicurezza, e prima della v2.2.3 quel passaggio metteva in pausa un robot che stava semplicemente tagliando. Il registro eventi riporta **Controllo remoto abbandonato — taglio in pausa** oppure **Controllo remoto abbandonato — il taglio non è stato messo in pausa**.
+
+**Dalla v2.8.2** solo uscire dalla **scheda Controllo remoto** fa uscire un robot dal controllo remoto —
+spostarsi tra le altre schede non lo fa più, così un robot che qualcuno sta guidando dall'app ufficiale viene
+lasciato in pace. Un robot che il Toolkit ha messo in controllo remoto e poi abbandonato (la pagina chiusa, il
+telefono bloccato, la rete caduta) ne viene tolto dopo circa un minuto:
+**Controllo remoto abbandonato — nessuno lo guidava né guardava la sua telecamera**, e un taglio in corso viene messo in pausa, mai annullato.
 
 ## 🔒 «Controllo aggiornamenti non riuscito — certificate verify failed»
 

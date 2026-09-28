@@ -32,6 +32,12 @@ volverá a preguntar ([cómo se protege eso](First-Run-and-Sign-In-es)).
 y la solución era **Cerrar sesión** (arriba a la derecha) y volver a iniciar sesión — la única acción que borraba el inicio de sesión
 guardado.
 
+**En la v2.8.1** un robot que se había dormido (detenido, sin nada que capturar) podía volver a ocultarlo: la
+cabecera decía **sin conexión** o **dormido**, o **no se pudo conectar: CloudAuthExpired**, y la pantalla de inicio de sesión
+nunca aparecía. **Desde la v2.8.2** la pantalla de inicio de sesión aparece sea cual sea la forma en que el Toolkit se entera — también a través
+del enlace para fuera de casa, donde el inicio de sesión con Google y Apple se abre dentro de la página — y con **Mantener la sesión iniciada** el
+Toolkit vuelve a iniciar tu sesión por sí solo, incluso mientras está en marcha.
+
 Nada en el robot se ve afectado, y tu enlace guardado para fuera de casa sigue funcionando, así que puedes iniciar
 sesión desde donde estés.
 
@@ -353,6 +359,12 @@ Corregido en la v1.41. Salir del control manual antes cancelaba el corte y desca
 **pausa** el corte en su lugar, así que pulsas **Reanudar** y continúa.
 
 Desde v2.2.3 esa pausa solo ocurre cuando el robot estaba realmente bajo control remoto. Las acciones de parar, volver a la base y cancelar de Home Assistant también sacan al robot del modo remoto por seguridad, y antes de v2.2.3 ese paso pausaba un robot que simplemente estaba cortando. El registro de eventos dice **Control remoto abandonado — corte en pausa** o **Control remoto abandonado — el corte no se pausó**.
+
+**Desde la v2.8.2** solo salir de la **pestaña Control remoto** saca a un robot del control remoto — moverse entre las
+demás pestañas ya no lo hace, así que un robot que alguien está conduciendo desde la aplicación oficial se deja en paz. Un robot que el
+Toolkit puso en control remoto y luego abandonó (la página se cerró, el móvil se bloqueó, la red se cayó)
+sale de él al cabo de un minuto aproximadamente: **Control remoto abandonado — nada lo conducía ni veía su cámara**,
+y un corte en curso se pausa, nunca se cancela.
 
 ## 🔒 «La comprobación de actualizaciones ha fallado — certificate verify failed»
 

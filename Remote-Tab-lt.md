@@ -28,6 +28,22 @@ atsitiktinis brūkštelėjimas — vaizdo centre esantis mygtukas **⛶** grąž
 > kortelės važiavimo greitis valdo rankinį vairavimą, o pjovimo greitis nustatomas čia:
 > **[Pjovimo nustatymai](Cutting-Settings-Explained-lt)**.
 
+### Nuotolinio valdymo sauga *(v2.8.2)*
+
+- **Vejapjovės keitimas** — antraštėje, pačios Nuotolinio valdymo kortelės parinkiklyje arba Fleet Mode vietoje,
+  kurioje tos vejapjovės nebėra — pirmiausia sustabdo kamerą ir peilius bei išveda pirmąją vejapjovę iš nuotolinio
+  valdymo, todėl vairalazdė niekada negali vairuoti vienos vejapjovės pagal kitos vejapjovės vaizdą.
+- **Važiuojant dingęs puslapis** (uždarytas naršyklės skirtukas, užrakintas telefonas, prarastas tinklas) negali
+  išsiųsti savo sustabdymo komandos, todėl ją išsiunčia Toolkit: vejapjovė sustabdoma per sekundę, o įvykių žurnale
+  rašoma **Nuotolinis valdymas: vejapjovė sustabdyta — ją vairavęs puslapis nutilo**.
+- **Vejapjovė, Toolkit palikta nuotolinio valdymo režime** — peiliai išjungti, niekas jos nevairuoja ir nežiūri jos
+  kameros — maždaug po minutės iš to režimo išvedama; vykstantis pjovimas pristabdomas, niekada neatšaukiamas.
+  Nuotolinis valdymas, pradėtas iš oficialios programėlės, niekada neliečiamas.
+- **Atmestas judesys pranešamas** ekrano viduryje, nurodant priežastį (nėra tiesioginio vaizdo arba debesies
+  ryšys neatsako) — taip pat ir viso ekrano režimu. Atmestas **sustabdymas** ir įvardijamas kaip sustabdymas: vejapjovė
+  gali vis dar judėti.
+- **Home Assistant nuotolinio valdymo kortelėje** ir skydelyje uždarius puslapį peiliai iškart sustoja.
+
 ## Wi-Fi ar 4G — ir jūsų duomenų sąskaita
 
 Kamera transliuoja vaizdą tiek tada, kai vejapjovė yra prijungta prie namų **Wi-Fi**, tiek tada, kai ji yra lauke ir naudoja **4G / mobilųjį ryšį**.

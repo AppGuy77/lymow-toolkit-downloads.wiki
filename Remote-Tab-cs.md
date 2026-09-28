@@ -28,6 +28,22 @@ Stisknutí **✕ Exit** vás nechá venku, dokud znovu neotočíte telefon nebo 
 > jízdy na kartě Ovládání řídí ruční jízdu a rychlost sekání najdete v
 > **[Nastavení sekání](Cutting-Settings-Explained-cs)**.
 
+### Bezpečnost dálkového ovládání *(v2.8.2)*
+
+- **Přepnutí sekačky** — v záhlaví, ve vlastním výběru karty Ovládání nebo přes lokalitu flotily, ve které
+  už sekačka není — nejprve zastaví kameru i nože a vyvede první sekačku z dálkového ovládání, takže
+  joystick nikdy nemůže řídit jednu sekačku podle obrazu z kamery jiné sekačky.
+- **Stránka, která zmizí uprostřed jízdy** (zavřená karta prohlížeče, zamčený telefon, ztracená síť), nemůže
+  poslat svůj povel k zastavení, a tak ho pošle Toolkit: sekačka se zastaví do sekundy a protokol událostí
+  uvede **Dálkové ovládání: sekačka byla zastavena — stránka, která ji řídila, se odmlčela**.
+- **Sekačka ponechaná v dálkovém ovládání** Toolkitem — nože vypnuté, nikdo ji neřídí ani nesleduje její
+  kameru — je z něj asi po minutě vyvedena; probíhající sekání se pozastaví, nikdy nezruší. Dálkového
+  ovládání spuštěného z oficiální aplikace se to nikdy nedotkne.
+- **Odmítnutý pohyb se oznámí** uprostřed obrazovky i s důvodem (žádný živý obraz, nebo cloudové spojení
+  neodpovídá) — také v celoobrazovkovém režimu. U odmítnutého **zastavení** to zpráva řekne výslovně:
+  sekačka se možná stále pohybuje.
+- Na **kartě ovládání v Home Assistantu** a v jeho panelu zavření stránky okamžitě zastaví nože.
+
 ## Wi-Fi vs 4G — a váš účet za data
 
 Kamera streamuje, ať už je sekačka na vaší domácí **Wi-Fi**, nebo venku na **4G/mobilní síti**.

@@ -28,6 +28,22 @@ Die **Fahrgeschwindigkeit** lässt sich direkt dort im Tab Fernsteuerung einstel
 > Fahrgeschwindigkeit im Tab Fernsteuerung steuert das manuelle Fahren, und die Mähgeschwindigkeit findest du in den
 > **[Schnitteinstellungen](Cutting-Settings-Explained-de)**.
 
+### Sicherheit der Fernsteuerung *(v2.8.2)*
+
+- **Ein Mäherwechsel** — in der Kopfzeile, in der eigenen Auswahl der Fernsteuerung oder über einen Flotten-Standort, der den
+  Mäher nicht mehr enthält — stoppt zuerst die Kamera und die Messer und holt den ersten Mäher aus der Fernsteuerung, sodass
+  der Joystick nie einen Mäher anhand des Bildes eines anderen Mähers fahren kann.
+- **Eine Seite, die mitten in der Fahrt verschwindet** (Tab geschlossen, Handy gesperrt, Netzwerk weg), kann ihren Stoppbefehl
+  nicht mehr senden, also sendet ihn das Toolkit: Der Mäher wird innerhalb einer Sekunde gestoppt, und das Ereignisprotokoll zeigt
+  **Fernsteuerung: der Mäher wurde gestoppt — die Seite, die ihn gefahren hat, ist verstummt**.
+- **Ein Mäher, den das Toolkit in der Fernsteuerung zurückgelassen hat** — Messer aus, niemand fährt ihn oder sieht seine
+  Kamera an — wird nach etwa einer Minute daraus geholt; ein laufender Mähvorgang wird pausiert, nie abgebrochen. Eine
+  Fernsteuerung, die über die offizielle App gestartet wurde, wird nie angetastet.
+- **Eine abgelehnte Fahrbewegung wird gemeldet**, mitten auf dem Bildschirm und mit dem Grund (kein Live-Bild oder die
+  Cloud-Verbindung antwortet nicht) — auch im Vollbild. Ein abgelehnter **Stopp** wird auch als solcher benannt: Der Mäher
+  könnte sich noch bewegen.
+- Auf der **Fernsteuerungskarte von Home Assistant** und im Panel stoppt das Schließen der Seite die Messer sofort.
+
 ## WiFi oder 4G — und deine Datenrechnung
 
 Die Kamera streamt, egal ob der Mäher in deinem **WiFi** zu Hause ist oder draußen über **4G/Mobilfunk** läuft.

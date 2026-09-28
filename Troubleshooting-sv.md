@@ -20,6 +20,12 @@ Din Lymow-inloggning har gått ut. Lymows moln ger varje inloggning en livsläng
 
 **På v1.48.2 och tidigare** hade den inget sätt att tala om det: klipparlistan misslyckades, knapparna gjorde ingenting, och lösningen var **Logga ut** (uppe till höger) och logga in igen — den enda åtgärden som rensade den sparade inloggningen.
 
+**På v2.8.1** kunde en klippare som hade somnat (stoppad, inget att fånga upp) dölja det igen: sidhuvudet
+sa **offline** eller **i viloläge**, eller **kunde inte ansluta: CloudAuthExpired**, och inloggningsskärmen
+kom aldrig. **Från v2.8.2** visas inloggningsskärmen hur Toolkit än får reda på det — även genom
+bortalänken, där inloggning med Google och Apple öppnas inuti sidan — och med **Förbli inloggad** loggar
+Toolkit in dig igen av sig självt, även medan den körs.
+
 Inget på klipparen påverkas, och din sparade länk för åtkomst hemifrån fortsätter fungera, så du kan logga in var du än är.
 
 ## 🌐 Jag kan inte öppna instrumentpanelen alls
@@ -251,6 +257,12 @@ oväntad paus.
 Åtgärdat i v1.41. Att lämna manuell styrning brukade avbryta klippningen och kasta bort dess förlopp. Nu **pausar** den klippningen i stället, så du trycker på **Återuppta** och den fortsätter.
 
 Sedan v2.2.3 sker den pausen bara när klipparen verkligen var fjärrstyrd. Home Assistants åtgärder stopp, docka och avbryt tar också klipparen ur fjärrstyrningsläget för säkerhets skull, och före v2.2.3 pausade det steget en klippare som helt enkelt klippte. Händelseloggen säger antingen **Lämnade fjärrstyrning — klippning pausad** eller **Lämnade fjärrstyrning — klippningen pausades inte**.
+
+**Från v2.8.2** är det bara när du lämnar **fliken Fjärrstyrning** som en klippare tas ur fjärrstyrning — att
+byta mellan de andra flikarna gör det inte längre, så en klippare som någon kör från den officiella appen lämnas
+i fred. En klippare som Toolkit satte i fjärrstyrning och sedan övergav (sidan stängdes, telefonen låstes,
+nätverket föll bort) tas ur den efter ungefär en minut: **Lämnade fjärrstyrning — ingenting körde den eller tittade på dess kamera**,
+och en pågående klippning pausas, avbryts aldrig.
 
 ## 🔒 ”Uppdateringskontrollen misslyckades — certificate verify failed”
 

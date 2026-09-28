@@ -28,6 +28,22 @@ kuni keerad telefoni uuesti või vajutad ise nuppu **⛶**.
 > vahelehe sõidukiirus juhib käsitsi sõitmist, ja niitmiskiirus asub vahelehel
 > **[Lõikeseaded](Cutting-Settings-Explained-et)**.
 
+### Kaugjuhtimise ohutus *(v2.8.2)*
+
+- **Niiduki vahetamine** — päises, kaugjuhtimise vahelehe enda valijas või pargi asukohas, kuhu see niiduk enam ei
+  kuulu — peatab kõigepealt kaamera ja terad ning viib esimese niiduki kaugjuhtimisest välja, nii et juhtkang ei saa
+  kunagi juhtida üht niidukit teise niiduki pildi järgi.
+- **Keset sõitu kaduv leht** (vahekaart suleti, telefon lukustus, võrk kadus) ei saa oma peatamiskäsku saata, seega
+  saadab selle Toolkit: niiduk peatatakse sekundi jooksul ja sündmuste logis seisab **Kaugjuhtimine: niiduk peatati —
+  seda juhtinud leht vaikis**.
+- **Niiduk, mille Toolkit kaugjuhtimisele jättis** — terad väljas, keegi ei juhi seda ega vaata selle kaamerat —
+  viiakse sellest umbes minuti pärast välja; käimasolev niitmine pannakse pausile, seda ei tühistata kunagi. Ametlikust
+  rakendusest käivitatud kaugjuhtimist ei puututa kunagi.
+- **Tagasilükatud liigutusest teatatakse** ekraani keskel koos põhjusega (otsepilti pole või pilveühendus ei
+  vasta) — ka täisekraanil. Kui tagasi lükatakse **peatamine**, öeldakse seda selgelt: niiduk võib endiselt
+  liikuda.
+- **Home Assistanti kaugjuhtimise kaardil** ja paneelil peatab lehe sulgemine terad kohe.
+
 ## Wi-Fi vs 4G — ja sinu andmeside arve
 
 Kaamera edastab pilti olenemata sellest, kas niiduk on sinu kodusel **Wi-Fi**-l või väljas **4G/mobiilsides**.

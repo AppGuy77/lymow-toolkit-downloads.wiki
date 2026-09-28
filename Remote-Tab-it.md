@@ -28,6 +28,22 @@ La **velocità di guida** si regola direttamente lì, nella scheda Controllo rem
 > della scheda Controllo remoto controlla la guida manuale, e la velocità di taglio sta in
 > **[Impostazioni di taglio](Cutting-Settings-Explained-it)**.
 
+### Sicurezza del controllo remoto *(v2.8.2)*
+
+- **Cambiare robot** — nell'intestazione, nel selettore proprio della scheda Controllo remoto o con una posizione
+  della Flotta che non contiene più quel robot — prima ferma la telecamera e le lame e fa uscire il primo robot dal
+  controllo remoto, così il joystick non può mai guidare un robot guardando l'immagine di un altro.
+- **Una pagina che sparisce durante la guida** (scheda del browser chiusa, telefono bloccato, rete persa) non può
+  inviare il suo stop, quindi lo invia il Toolkit: il robot viene fermato entro un secondo, e il registro eventi
+  riporta **Controllo remoto: il robot è stato fermato — la pagina che lo guidava ha smesso di inviare comandi**.
+- **Un robot lasciato in controllo remoto** dal Toolkit — lame spente, nessuno che lo guida o guarda la sua
+  telecamera — ne viene tolto dopo circa un minuto; un taglio in corso viene messo in pausa, mai annullato. Il
+  controllo remoto avviato dall'app ufficiale non viene mai toccato.
+- **Un movimento rifiutato viene segnalato** al centro dello schermo con il motivo (nessuna immagine dal vivo, o il
+  collegamento cloud che non risponde) — anche a schermo intero. Uno **stop** rifiutato viene detto come tale: il
+  robot potrebbe essere ancora in movimento.
+- Sulla **scheda del controllo remoto di Home Assistant** e nel pannello, chiudere la pagina ferma subito le lame.
+
 ## Wi-Fi vs 4G — e la tua bolletta dati
 
 La telecamera trasmette sia quando il robot è sul **Wi-Fi** di casa sia quando è fuori in **4G/rete cellulare**.

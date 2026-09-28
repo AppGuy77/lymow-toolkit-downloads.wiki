@@ -32,6 +32,22 @@ La **vitesse de pilotage** se règle directement dans l'onglet Télécommande.
 > de l'onglet Télécommande contrôle le pilotage manuel, et la vitesse de tonte se trouve dans
 > **[Réglages de coupe](Cutting-Settings-Explained-fr)**.
 
+### Sécurité de la télécommande *(v2.8.2)*
+
+- **Changer de tondeuse** — dans l'en-tête, dans le sélecteur propre à la Télécommande, ou avec un emplacement de flotte qui ne contient plus
+  la tondeuse — arrête d'abord la caméra et les lames et fait sortir la première tondeuse de la télécommande, de sorte que
+  le joystick ne puisse jamais piloter une tondeuse en regardant l'image d'une autre.
+- **Une page qui disparaît en plein pilotage** (onglet fermé, téléphone verrouillé, réseau perdu) ne peut pas envoyer son arrêt,
+  alors le Toolkit l'envoie à sa place : la tondeuse est arrêtée en moins d'une seconde, et le journal des événements indique
+  **Télécommande : la tondeuse a été arrêtée — la page qui la pilotait s'est interrompue**.
+- **Une tondeuse laissée en télécommande** par le Toolkit — lames arrêtées, personne ne la pilotant ni ne regardant sa
+  caméra — en est sortie au bout d'environ une minute ; une tonte en cours est mise en pause, jamais annulée. La télécommande
+  lancée depuis l'application officielle n'est jamais touchée.
+- **Un déplacement refusé est signalé** au milieu de l'écran avec la raison (pas d'image en direct, ou la liaison cloud
+  qui ne répond pas) — y compris en plein écran. Un **arrêt** refusé est présenté comme tel : la tondeuse est peut-être encore
+  en mouvement.
+- Sur la **carte de télécommande Home Assistant** et le panneau, fermer la page arrête immédiatement les lames.
+
 ## Wi-Fi ou 4G — et votre facture de données
 
 La caméra diffuse que la tondeuse soit sur votre **Wi-Fi** domestique ou dehors en **4G/cellulaire**.

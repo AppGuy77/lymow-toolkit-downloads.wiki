@@ -32,6 +32,22 @@ nunca tapa o joystick nem os botões das lâminas.
 > Comando controla a condução manual, e a velocidade de corte encontra-se em
 > **[Definições de corte](Cutting-Settings-Explained-pt)**.
 
+### Segurança do controlo remoto *(v2.8.2)*
+
+- **Mudar de robô** — no cabeçalho, no seletor de robô do próprio separador Comando, ou numa localização do Modo Frota que já não
+  contém o robô — pára primeiro a câmara e as lâminas e tira o primeiro robô do controlo remoto, para que
+  o joystick nunca possa conduzir um robô com a imagem de outro robô.
+- **Uma página que desaparece a meio da condução** (separador fechado, telemóvel bloqueado, rede perdida) não consegue enviar a ordem de paragem, por isso
+  o Toolkit envia-a: o robô é parado em menos de um segundo, e o registo de eventos diz **Controlo remoto: o
+  robô foi parado — a página que o conduzia deixou de responder**.
+- **Um robô deixado em controlo remoto** pelo Toolkit — lâminas desligadas, ninguém a conduzi-lo nem a ver a sua
+  câmara — é tirado dele ao fim de cerca de um minuto; um corte em curso é colocado em pausa, nunca cancelado. O controlo remoto
+  iniciado a partir da aplicação oficial nunca é tocado.
+- **Um movimento recusado é anunciado** no meio do ecrã com o motivo (sem imagem em direto, ou a ligação à
+  nuvem não responde) — também em ecrã inteiro. Uma **paragem** recusada é anunciada como tal: o robô pode ainda estar
+  em movimento.
+- No **cartão de controlo remoto do Home Assistant** e no painel, fechar a página pára as lâminas de imediato.
+
 ## Wi-Fi vs 4G — e a sua fatura de dados
 
 A câmara transmite quer o robô esteja no **Wi-Fi** de sua casa quer esteja lá fora em **4G/rede móvel**.

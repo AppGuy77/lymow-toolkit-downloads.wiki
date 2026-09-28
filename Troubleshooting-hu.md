@@ -31,6 +31,13 @@ lehetőséget, és többé nem kérdez ([hogyan van ez védve](First-Run-and-Sig
 semmit, és a megoldás a **Kijelentkezés** (jobb felül) és az újbóli bejelentkezés volt – az egyetlen művelet, amely
 törölte a mentett bejelentkezést.
 
+**A v2.8.1-ben** az elaludt fűnyíró (leállt, nem volt mit rögzíteni) ismét elrejthette a lejárt bejelentkezést: a
+fejléc azt írta, hogy **offline** vagy **alszik**, vagy azt, hogy **nem sikerült kapcsolódni: CloudAuthExpired**, és a
+bejelentkezési képernyő sosem jelent meg. **A v2.8.2-től** a bejelentkezési képernyő megjelenik, bárhogyan is
+értesül erről a Toolkit — a távoli hivatkozáson keresztül is, ahol a Google- és Apple-bejelentkezés az oldalon belül
+nyílik meg —, a **Maradjon bejelentkezve** beállítással pedig a Toolkit magától újra bejelentkezteti Önt, akár futás
+közben is.
+
 A fűnyírón semmit nem érint, és a mentett otthonon kívüli hivatkozás tovább működik, így bárhonnan be lehet
 jelentkezni.
 
@@ -350,6 +357,12 @@ A v1.41-ben javítva. A kézi vezérlés elhagyása korábban megszakította a n
 Most ehelyett **szünetelteti** a nyírást, így a **Folytatás** megnyomásával folytatódik.
 
 A v2.2.3-tól ez a szünet csak akkor történik meg, ha a fűnyíró valóban távirányítás alatt volt. A Home Assistant leállítás, dokkolás és megszakítás műveletei a biztonság kedvéért szintén kiléptetik a fűnyírót a távirányítási módból, és a v2.2.3 előtt ez a lépés szüneteltetett egy egyszerűen csak nyíró fűnyírót. Az eseménynapló vagy azt írja: **Távirányítás elhagyva — nyírás szüneteltetve**, vagy azt: **Távirányítás elhagyva — a nyírás nem lett szüneteltetve**.
+
+**A v2.8.2-től** csak a **Távirányító lap** elhagyása lépteti ki a fűnyírót a távirányításból — a többi lap közötti
+váltás már nem, így azt a fűnyírót, amelyet valaki a hivatalos alkalmazásból vezet, a Toolkit békén hagyja. Az a
+fűnyíró, amelyet a Toolkit távirányításba tett, majd magára hagyott (bezárult az oldal, lezárult a telefon, megszakadt
+a hálózat), körülbelül egy perc múlva kikerül belőle: **Távirányítás elhagyva — semmi sem vezette és nem nézte a kameraképét**,
+a futó nyírás pedig szünetel, sosem szakad meg.
 
 ## 🔒 „Update check failed — certificate verify failed”
 

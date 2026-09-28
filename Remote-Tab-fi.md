@@ -28,6 +28,21 @@ vahinkopyyhkäisy — kuvan keskellä oleva **⛶**-painike palauttaa sinut suor
 > välilehden ajonopeus ohjaa manuaalista ajamista, ja leikkuunopeus löytyy sivulta
 > **[Leikkuuasetukset](Cutting-Settings-Explained-fi)**.
 
+### Kauko-ohjauksen turvallisuus *(v2.8.2)*
+
+- **Leikkurin vaihtaminen** — yläpalkissa, Kauko-ohjauksen omassa valitsimessa tai Laivastotilan sijainnissa, jossa
+  leikkuria ei enää ole — pysäyttää ensin kameran ja terät ja ottaa ensimmäisen leikkurin pois kauko-ohjauksesta, joten
+  ohjaussauva ei voi koskaan ajaa yhtä leikkuria toisen leikkurin kuvan varassa.
+- **Kesken ajon katoava sivu** (välilehti suljettu, puhelin lukittu, verkko poikki) ei voi lähettää pysäytyskäskyään, joten
+  Toolkit lähettää sen: leikkuri pysäytetään sekunnin sisällä, ja tapahtumalokissa lukee **Kauko-ohjaus: leikkuri
+  pysäytettiin — sitä ajanut sivu hiljeni**.
+- **Leikkuri, jonka Toolkit jätti kauko-ohjaukseen** — terät pois päältä, kukaan ei aja sitä eikä katso sen
+  kameraa — otetaan pois kauko-ohjauksesta noin minuutin kuluttua; käynnissä oleva leikkuu keskeytetään, ei koskaan peruta.
+  Virallisesta sovelluksesta aloitettuun kauko-ohjaukseen ei koskaan kosketa.
+- **Hylätystä liikkeestä kerrotaan** keskellä näyttöä syyn kanssa (ei livekuvaa tai pilviyhteys ei vastaa) — myös
+  koko näytön tilassa. Hylätystä **pysäytyksestä** kerrotaan nimenomaan pysäytyksenä: leikkuri voi yhä olla liikkeessä.
+- **Home Assistantin kauko-ohjauskortissa** ja paneelissa sivun sulkeminen pysäyttää terät heti.
+
 ## WiFi vs. 4G — ja datalaskusi
 
 Kamera lähettää kuvaa riippumatta siitä, onko leikkuri kotisi **WiFi**-verkossa vai ulkona **4G:ssä/mobiiliverkossa**.

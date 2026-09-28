@@ -28,6 +28,22 @@ De **rijsnelheid** pas je direct aan in het tabblad Afstandsbediening.
 > Afstandsbediening geldt voor handmatig rijden, en de maaisnelheid vind je in
 > **[Maai-instellingen](Cutting-Settings-Explained-nl)**.
 
+### Veiligheid van de afstandsbediening *(v2.8.2)*
+
+- **Wisselen van maaier** — in de koptekst, in de eigen maaierkeuze van de Afstandsbediening, of via een vlootlocatie waar de maaier niet meer
+  bij hoort — stopt eerst de camera en de messen en haalt de eerste maaier uit de afstandsbediening, zodat
+  de joystick nooit de ene maaier kan besturen op het beeld van een andere maaier.
+- **Een pagina die midden in het rijden verdwijnt** (tabblad gesloten, telefoon vergrendeld, netwerk weg) kan haar stopcommando niet sturen, dus
+  de Toolkit stuurt het: de maaier stopt binnen een seconde, en het gebeurtenislogboek zegt **Afstandsbediening: de
+  maaier is gestopt — de pagina die hem bestuurde viel stil**.
+- **Een maaier die in afstandsbediening is achtergelaten** door de Toolkit — messen uit, niemand die hem bestuurt of naar zijn
+  camera kijkt — wordt er na ongeveer een minuut uit gehaald; een lopende maaibeurt wordt gepauzeerd, nooit geannuleerd. Afstandsbediening
+  die vanuit de officiële app is gestart, wordt nooit aangeraakt.
+- **Een geweigerde beweging wordt gemeld** midden in het scherm, met de reden (geen live beeld, of de cloudverbinding
+  reageert niet) — ook in volledig scherm. Een geweigerde **stop** wordt ook zo genoemd: de maaier kan nog
+  in beweging zijn.
+- Op de **afstandsbedieningskaart van Home Assistant** en het paneel stopt het sluiten van de pagina meteen de messen.
+
 ## WiFi versus 4G — en je datarekening
 
 De camera streamt of de maaier nu op je **WiFi** thuis zit of buiten op **4G/mobiel** is.

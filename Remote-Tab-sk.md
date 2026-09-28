@@ -22,6 +22,22 @@ Sledujte živú kameru a jazdite pomocou joysticku na obrazovke. **Šípky sa od
 > Ovládanie riadi ručnú jazdu a rýchlosť kosenia nájdete v
 > **[Nastavenia kosenia](Cutting-Settings-Explained-sk)**.
 
+### Bezpečnosť diaľkového ovládania *(v2.8.2)*
+
+- **Prepnutie na inú kosačku** — v hlavičke, vo vlastnom výbere na karte Ovládanie alebo cez lokalitu flotily, v ktorej
+  už daná kosačka nie je — najprv zastaví kameru aj nože a vyvedie prvú kosačku z diaľkového ovládania, takže
+  joystick nikdy nemôže riadiť jednu kosačku podľa obrazu z inej kosačky.
+- **Stránka, ktorá zmizne uprostred jazdy** (karta prehliadača zatvorená, telefón uzamknutý, sieť stratená), nemôže
+  poslať svoj príkaz na zastavenie, takže ho pošle Toolkit: kosačka sa zastaví do sekundy a protokol udalostí uvedie
+  **Diaľkové ovládanie: kosačka bola zastavená — stránka, ktorá ju riadila, stíchla**.
+- **Kosačka, ktorú Toolkit nechal v diaľkovom ovládaní** — nože vypnuté, nikto ju neriadi ani nesleduje jej
+  kameru — sa z neho po približne minúte vyvedie; prebiehajúce kosenie sa pozastaví, nikdy sa nezruší. Diaľkové
+  ovládanie spustené z oficiálnej aplikácie zostáva vždy nedotknuté.
+- **Odmietnutý pohyb sa oznámi** uprostred obrazovky aj s dôvodom (žiadny živý obraz alebo cloudové spojenie
+  neodpovedá) — aj na celej obrazovke. Odmietnuté **zastavenie** sa hlási ako odmietnuté zastavenie: kosačka sa
+  môže stále pohybovať.
+- Na **karte diaľkového ovládania v Home Assistant** a na paneli zatvorenie stránky okamžite zastaví nože.
+
 ## Wi-Fi vs 4G — a vaše účty za dáta
 
 Kamera prenáša obraz, či už je kosačka na vašej domácej **Wi-Fi**, alebo vonku na **4G/mobilnej sieti**.

@@ -32,6 +32,12 @@ não voltará a perguntar ([como isso é protegido](First-Run-and-Sign-In-pt)).
 e a solução era **Terminar sessão** (canto superior direito) e voltar a iniciar sessão — a única ação que limpava a
 sessão guardada.
 
+**Na v2.8.1** um robô que tinha adormecido (parado, sem nada para captar) podia voltar a esconder que a sessão tinha expirado: o
+cabeçalho dizia **offline** ou **a dormir**, ou **não foi possível ligar: CloudAuthExpired**, e o ecrã de início de sessão
+nunca aparecia. **A partir da v2.8.2** o ecrã de início de sessão aparece seja qual for a forma como o Toolkit dá por isso — também através
+da ligação para acesso fora de casa, onde o início de sessão com o Google e a Apple abre dentro da página — e com **Manter sessão iniciada** o
+Toolkit volta a iniciar a sua sessão sozinho, mesmo enquanto está a correr.
+
 Nada no robô é afetado, e a sua ligação guardada para acesso fora de casa continua a funcionar, por isso pode iniciar
 sessão onde quer que esteja.
 
@@ -353,6 +359,12 @@ Corrigido na v1.41. Sair do controlo manual costumava cancelar o corte e descart
 **pausa** o corte, pelo que basta premir **Retomar** e ele continua.
 
 Desde a v2.2.3 essa pausa só acontece quando o robô estava realmente sob controlo remoto. As ações parar, regressar à base e cancelar do Home Assistant também tiram o robô do modo remoto por segurança, e antes da v2.2.3 esse passo pausava um robô que estava simplesmente a cortar. O registo de eventos diz **Saiu do controlo remoto — corte em pausa** ou **Saiu do controlo remoto — o corte não foi pausado**.
+
+**A partir da v2.8.2** só sair do **separador Comando** tira um robô do controlo remoto — mudar entre os
+outros separadores já não o faz, por isso um robô que alguém esteja a conduzir a partir da aplicação oficial é deixado em paz. Um robô que o
+Toolkit pôs em controlo remoto e depois abandonou (a página fechou-se, o telemóvel bloqueou, a rede caiu)
+é tirado dele ao fim de cerca de um minuto: **Saiu do controlo remoto — nada o conduziu nem acompanhou a sua câmara**,
+e um corte em curso é colocado em pausa, nunca cancelado.
 
 ## 🔒 «Update check failed — certificate verify failed»
 

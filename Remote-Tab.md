@@ -32,6 +32,22 @@ never covers the joystick or the blade buttons.
 > tab's drive speed controls manual driving, and mowing speed lives in
 > **[Cutting Settings](Cutting-Settings-Explained)**.
 
+### Remote control safety *(v2.8.2)*
+
+- **Switching mowers** — in the header, the Remote's own picker, or a Fleet location that no longer holds
+  the mower — first stops the camera and the blades and takes the first mower out of remote control, so
+  the joystick can never drive one mower on another mower's picture.
+- **A page that disappears mid-drive** (tab closed, phone locked, network lost) cannot send its stop, so
+  the Toolkit sends it: the mower is stopped within a second, and the event log says **Remote control: the
+  mower was stopped — the page driving it went quiet**.
+- **A mower left in remote control** by the Toolkit — blades off, nobody driving it or watching its
+  camera — is taken out of it after about a minute; a running mow is paused, never canceled. Remote control
+  started from the official app is never touched.
+- **A refused move is said** in the middle of the screen with the reason (no live picture, or the cloud
+  link not responding) — also in fullscreen. A refused **stop** is worded as one: the mower may still be
+  moving.
+- On the **Home Assistant remote card** and panel, closing the page stops the blades at once.
+
 ## Wi-Fi vs 4G — and your data bill
 
 The camera streams whether the mower is on your home **Wi-Fi** or out on **4G/cellular**.

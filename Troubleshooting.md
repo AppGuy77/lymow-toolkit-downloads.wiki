@@ -32,6 +32,12 @@ will not ask again ([how that is protected](First-Run-and-Sign-In)).
 and the fix was **Log out** (top right) and sign back in — the one action that cleared the saved
 sign-in.
 
+**On v2.8.1** a mower that had gone to sleep (stopped, nothing to capture) could hide it again: the
+header said **offline** or **asleep**, or **could not connect: CloudAuthExpired**, and the sign-in screen
+never came. **From v2.8.2** the sign-in screen appears whichever way the Toolkit finds out — also through
+the away link, where Google and Apple sign-in open inside the page — and with **Stay signed in** the
+Toolkit signs you back in by itself, even while it is running.
+
 Nothing on the mower is affected, and your saved away-from-home link keeps working, so you can sign
 in from wherever you are.
 
@@ -361,6 +367,12 @@ Since v2.2.3 that pause only happens when the mower really was under remote cont
 stop, dock and cancel actions also step the mower out of remote mode to be sure, and before v2.2.3 that
 step paused a mower that was simply mowing. The event log says either **Left remote control — mow paused**
 or **Left remote control — the mow was not paused**.
+
+**From v2.8.2** only leaving the **Remote tab** steps a mower out of remote control — moving between the
+other tabs no longer does, so a mower someone is driving from the official app is left alone. A mower the
+Toolkit put in remote control and then abandoned (the page closed, the phone locked, the network dropped)
+is taken out of it after about a minute: **Left remote control — nothing drove it or watched its camera**,
+and a running mow is paused, never canceled.
 
 ## 🔒 "Update check failed — certificate verify failed"
 

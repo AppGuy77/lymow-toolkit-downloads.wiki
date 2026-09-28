@@ -1,5 +1,20 @@
 # Release History
 
+## v2.8.2 — 2026-09-28
+
+**An expired Lymow sign-in should show the sign-in screen** — email filled in, the right sign-in button —
+instead of leaving the Toolkit on "offline" or "asleep", at home and through the away link (Google and Apple
+open inside the page), and the Toolkit stops asking the Lymow cloud with a sign-in that has ended. With **Stay
+signed in** it signs you back in by itself whenever the sign-in runs out. **Remote control is safer:** switching
+mowers stops the camera and the blades and takes the first mower out of remote control first; if the page
+driving the mower disappears mid-drive the Toolkit should stop the mower within a second; a mower the Toolkit
+left in remote control is taken out of it after about a minute (paused, never canceled) — never one the
+official app is driving; moving between the other tabs no longer takes a mower out of remote control; a refused
+move says why in the middle of the screen. In Fleet Mode the Remote uses its own mower's state. The Home
+Assistant remote card shows the camera's mower and signal, the macOS desktop app opens your install's port, and
+the Home Assistant area is named "Lawn" in every language. See **[First Run and Sign-In](First-Run-and-Sign-In)**,
+**[Remote Tab](Remote-Tab)** and **[Troubleshooting](Troubleshooting)**.
+
 ## v2.8.1 — 2026-09-27
 
 **Far less cloud traffic, like the official app.** When the mower is stopped with nothing to capture, the

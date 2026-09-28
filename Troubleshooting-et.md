@@ -32,6 +32,12 @@ ei küsi enam uuesti ([kuidas see on kaitstud](First-Run-and-Sign-In-et)).
 ja lahenduseks oli **Logi välja** (üleval paremal) ning uuesti sisse logida — ainus toiming, mis salvestatud
 sisselogimise kustutas.
 
+**Versioonis v2.8.1** võis magama jäänud niiduk (peatunud, midagi jäädvustada polnud) aegunud sisselogimise taas varjata:
+päises seisis **võrguühenduseta** või **unerežiimis** või **ühendust ei õnnestunud luua: CloudAuthExpired** ning sisselogimiskuva
+ei ilmunudki. **Alates versioonist v2.8.2** ilmub sisselogimiskuva, ükskõik mil moel Toolkit sellest teada saab — ka
+eemallingi kaudu, kus Google'i ja Apple'i sisselogimine avaneb lehe sees — ning valikuga **Jää sisselogituks**
+logib Toolkit sind ise uuesti sisse, isegi siis, kui ta parajasti töötab.
+
 Niidukit ennast see kuidagi ei mõjuta ja sinu salvestatud kodust eemal kasutatav link töötab edasi, nii et saad sisse
 logida ükskõik kust.
 
@@ -351,6 +357,12 @@ Parandatud versioonis v1.41. Käsitsi juhtimisest lahkumine tühistas varem niit
 paneb see niitmise hoopis **pausile**, nii et vajutad **Jätka** ja see läheb edasi.
 
 Alates v2.2.3 toimub see paus ainult siis, kui niiduk oli tõesti kaugjuhtimise all. Home Assistanti toimingud peata, dokki ja tühista viivad niiduki kindluse mõttes samuti kaugjuhtimisrežiimist välja, ja enne v2.2.3 pani see samm pausile niiduki, mis lihtsalt niitis. Sündmuste logi ütleb kas **Kaugjuhtimisest väljutud — niitmine pausil** või **Kaugjuhtimisest väljutud — niitmist ei pandud pausile**.
+
+**Alates versioonist v2.8.2** viib niiduki kaugjuhtimisest välja ainult **Kaugjuhtimise vahekaardilt** lahkumine — teiste
+vahekaartide vahel liikumine seda enam ei tee, nii et niidukit, mida keegi ametlikust rakendusest juhib, ei segata. Niiduk,
+mille Toolkit kaugjuhtimisele pani ja seejärel hülgas (leht suleti, telefon lukustus, võrk katkes), viiakse sellest
+umbes minuti pärast välja: **Kaugjuhtimisest väljutud — miski ei juhtinud niidukit ega vaadanud selle kaamerat**,
+ja käimasolev niitmine pannakse pausile, seda ei tühistata kunagi.
 
 ## 🔒 „Update check failed — certificate verify failed”
 

@@ -33,6 +33,22 @@ knivknapparna.
 > körhastighet styr den manuella körningen, och klipphastigheten finns i
 > **[Klippinställningar](Cutting-Settings-Explained-sv)**.
 
+### Säkerhet vid fjärrstyrning *(v2.8.2)*
+
+- **Att byta klippare** — i sidhuvudet, i fliken Fjärrstyrnings egen väljare, eller en plats i flottläge som inte
+  längre har klipparen — stoppar först kameran och knivarna och tar den första klipparen ur fjärrstyrning, så
+  att joysticken aldrig kan köra en klippare på en annan klippares bild.
+- **En sida som försvinner mitt under körningen** (fliken stängd, telefonen låst, nätverket borta) kan inte skicka
+  sitt stopp, så Toolkit skickar det: klipparen stoppas inom en sekund, och händelseloggen säger **Fjärrstyrning:
+  klipparen stoppades — sidan som körde den tystnade**.
+- **En klippare som lämnats i fjärrstyrning** av Toolkit — knivarna av, ingen som kör den eller tittar på dess
+  kamera — tas ur den efter ungefär en minut; en pågående klippning pausas, avbryts aldrig. Fjärrstyrning
+  som startats från den officiella appen rörs aldrig.
+- **En nekad förflyttning meddelas** mitt på skärmen med orsaken (ingen livebild, eller att molnlänken inte
+  svarar) — även i helskärm. Ett nekat **stopp** beskrivs som just det: klipparen kan fortfarande vara i
+  rörelse.
+- På **fjärrstyrningskortet i Home Assistant** och panelen stoppas knivarna direkt när sidan stängs.
+
 ## Wi-Fi eller 4G — och din datakostnad
 
 Kameran strömmar oavsett om klipparen är på ditt **Wi-Fi** hemma eller ute på **4G/mobildata**.

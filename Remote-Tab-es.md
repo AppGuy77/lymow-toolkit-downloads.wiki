@@ -28,6 +28,22 @@ La **velocidad de conducción** se ajusta ahí mismo, en la pestaña Control rem
 > de la pestaña Control remoto controla la conducción manual, y la velocidad de corte vive en
 > **[Ajustes de corte](Cutting-Settings-Explained-es)**.
 
+### Seguridad del control remoto *(v2.8.2)*
+
+- **Cambiar de robot** — en la cabecera, en el selector propio de Control remoto o en una ubicación de la flota que ya no contiene
+  el robot — primero detiene la cámara y las cuchillas y saca al primer robot del control remoto, así que
+  el joystick nunca puede conducir un robot con la imagen de otro.
+- **Una página que desaparece en plena conducción** (pestaña cerrada, móvil bloqueado, red perdida) no puede enviar su orden de parada, así que
+  el Toolkit la envía: el robot se detiene en menos de un segundo, y el registro de eventos dice **Control remoto: se detuvo el
+  robot — la página que lo conducía dejó de responder**.
+- **Un robot dejado en control remoto** por el Toolkit — cuchillas apagadas, nadie conduciéndolo ni viendo su
+  cámara — sale de él al cabo de un minuto aproximadamente; un corte en curso se pausa, nunca se cancela. El control remoto
+  iniciado desde la aplicación oficial nunca se toca.
+- **Un movimiento rechazado se avisa** en el centro de la pantalla con el motivo (sin imagen en directo, o el enlace con la nube
+  no responde) — también en pantalla completa. Una **parada** rechazada se indica como tal: puede que el robot siga
+  moviéndose.
+- En la **tarjeta de control remoto de Home Assistant** y en el panel, cerrar la página detiene las cuchillas al instante.
+
 ## Wi-Fi frente a 4G — y tu factura de datos
 
 La cámara transmite tanto si el robot está en la **Wi-Fi** de casa como fuera, en **4G/datos móviles**.

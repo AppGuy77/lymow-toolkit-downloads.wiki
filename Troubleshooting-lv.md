@@ -32,6 +32,12 @@ vairs nejautās ([kā tas tiek aizsargāts](First-Run-and-Sign-In-lv)).
 un risinājums bija **Izrakstīties** (augšējā labajā stūrī) un pierakstīties no jauna — vienīgā darbība, kas notīrīja saglabāto
 pierakstīšanos.
 
+**Versijā v2.8.1** pļāvējs, kas bija aizmidzis (stāv uz vietas, nav ko reģistrēt), varēja to atkal noslēpt:
+galvenē bija rakstīts **bezsaistē** vai **miega režīmā**, vai **neizdevās savienoties: CloudAuthExpired**, un pierakstīšanās
+ekrāns tā arī neparādījās. **Kopš v2.8.2** pierakstīšanās ekrāns parādās neatkarīgi no tā, kā Toolkit to uzzina — arī
+caur saiti piekļuvei no ārpus mājām, kur Google un Apple pierakstīšanās atveras pašā lapā —, un ar **Palikt pierakstītam**
+Toolkit jūs pats pieraksta atpakaļ, pat kamēr tas darbojas.
+
 Nekas pļāvējā netiek ietekmēts, un saglabātā saite piekļuvei no ārpus mājām turpina strādāt, tāpēc varat
 pierakstīties, lai kur atrastos.
 
@@ -352,6 +358,12 @@ Novērsts v1.41. Agrāk manuālās vadības pamešana atcēla pļaušanu un atme
 tā pļaušanu **aptur pauzē**, tāpēc jūs nospiežat **Turpināt**, un tā turpinās.
 
 Kopš v2.2.3 šī pauze notiek tikai tad, kad pļāvējs tiešām bija tālvadībā. Home Assistant darbības apturēt, dokot un atcelt drošības pēc arī izved pļāvēju no tālvadības režīma, un pirms v2.2.3 šis solis pauzēja pļāvēju, kas vienkārši pļāva. Notikumu žurnāls saka vai nu **Tālvadība pamesta — pļaušana pauzēta**, vai **Tālvadība pamesta — pļaušana netika pauzēta**.
+
+**Kopš v2.8.2** pļāvēju no tālvadības izved tikai **cilnes “Tālvadība”** pamešana — pārvietošanās starp
+pārējām cilnēm to vairs nedara, tāpēc pļāvējs, ko kāds vada no oficiālās lietotnes, netiek aiztikts. Pļāvējs, ko
+Toolkit ielika tālvadībā un pēc tam pameta (lapa aizvērta, tālrunis bloķēts, tīkls pārtrūka), pēc aptuveni minūtes
+tiek izvests no tās: **Tālvadība pamesta — nekas nevadīja pļāvēju un nevēroja tā kameru**,
+un notiekoša pļaušana tiek pauzēta, nekad netiek atcelta.
 
 ## 🔒 „Update check failed — certificate verify failed”
 

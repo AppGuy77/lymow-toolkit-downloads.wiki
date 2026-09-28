@@ -28,6 +28,22 @@ tilfældigt swipe — bringer en centreret **⛶**-knap på billedet dig direkte
 > Fjernstyrings kørehastighed styrer manuel kørsel, og klippehastigheden hører hjemme i
 > **[Klippeindstillinger](Cutting-Settings-Explained-da)**.
 
+### Sikkerhed ved fjernstyring *(v2.8.2)*
+
+- **Skift af plæneklipper** — i toppen, i Fjernstyrings egen vælger eller en lokation i Flådetilstand, der ikke længere rummer
+  plæneklipperen — stopper først kameraet og knivene og tager den første plæneklipper ud af fjernstyring, så
+  joysticket aldrig kan køre én plæneklipper ud fra en anden plæneklippers billede.
+- **En side, der forsvinder midt i kørslen** (fanen lukket, telefonen låst, netværket væk), kan ikke sende sit stop, så
+  Toolkittet sender det: plæneklipperen stoppes inden for et sekund, og hændelsesloggen siger **Fjernstyring: plæneklipperen
+  blev stoppet — siden, der kørte den, blev tavs**.
+- **En plæneklipper efterladt i fjernstyring** af Toolkittet — knivene slået fra, ingen der kører den eller ser på dens
+  kamera — tages ud af den efter cirka et minut; en igangværende klipning sættes på pause, annulleres aldrig. Fjernstyring
+  startet fra den officielle app røres aldrig.
+- **En afvist bevægelse meldes** midt på skærmen med årsagen (intet livebillede, eller skyforbindelsen
+  svarer ikke) — også i fuld skærm. Et afvist **stop** meldes som netop det: plæneklipperen kan stadig
+  være i bevægelse.
+- På **fjernstyringskortet i Home Assistant** og panelet stopper knivene med det samme, når du lukker siden.
+
 ## Wi-Fi kontra 4G — og din dataregning
 
 Kameraet streamer, uanset om plæneklipperen er på dit hjemme-**Wi-Fi** eller ude på **4G/mobilnettet**.

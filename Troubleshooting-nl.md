@@ -32,6 +32,12 @@ vraagt hij het niet nog een keer ([hoe dat beveiligd is](First-Run-and-Sign-In-n
 en de oplossing was **Uitloggen** (rechtsboven) en opnieuw inloggen — de enige actie die de opgeslagen
 login wiste.
 
+**Op v2.8.1** kon een maaier die in slaap was gevallen (gestopt, niets om vast te leggen) het weer verbergen: de
+koptekst zei **offline** of **slaapt**, of **kon geen verbinding maken: CloudAuthExpired**, en het inlogscherm
+verscheen nooit. **Vanaf v2.8.2** verschijnt het inlogscherm hoe de Toolkit er ook achter komt — ook via
+de link voor buitenshuis, waar inloggen met Google en Apple binnen de pagina opent — en met **Ingelogd blijven** logt de
+Toolkit je vanzelf weer in, zelfs terwijl hij draait.
+
 Op de maaier zelf verandert er niets, en je opgeslagen link voor buitenshuis blijft werken, dus je kunt
 inloggen waar je ook bent.
 
@@ -353,6 +359,12 @@ Opgelost in v1.41. Handmatige besturing verlaten annuleerde vroeger de maaibeurt
 de maaibeurt **gepauzeerd**, zodat je op **Hervatten** drukt en hij verdergaat.
 
 Sinds v2.2.3 gebeurt die pauze alleen als de maaier echt onder afstandsbediening stond. De acties stop, dock en annuleren van Home Assistant halen de maaier voor de zekerheid ook uit de afstandsbedieningsmodus, en vóór v2.2.3 pauzeerde die stap een maaier die gewoon aan het maaien was. Het gebeurtenislogboek zegt **Afstandsbediening verlaten — maaien gepauzeerd** of **Afstandsbediening verlaten — het maaien is niet gepauzeerd**.
+
+**Vanaf v2.8.2** haalt alleen het verlaten van het **tabblad Afstandsbediening** een maaier uit de afstandsbediening — wisselen tussen de
+andere tabbladen doet dat niet meer, dus een maaier die iemand vanuit de officiële app bestuurt, wordt met rust gelaten. Een maaier die de
+Toolkit in afstandsbediening zette en daarna achterliet (de pagina gesloten, de telefoon vergrendeld, het netwerk weggevallen)
+wordt er na ongeveer een minuut uit gehaald: **Afstandsbediening verlaten — niets bestuurde hem of bekeek zijn camera**,
+en een lopende maaibeurt wordt gepauzeerd, nooit geannuleerd.
 
 ## 🔒 "Update check failed — certificate verify failed"
 

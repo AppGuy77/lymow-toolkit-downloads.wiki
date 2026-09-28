@@ -28,6 +28,22 @@ nejaušs pavilkums — centrēta **⛶** poga uz attēla aizved jūs tieši atpa
 > “Tālvadība” braukšanas ātrums vada manuālu braukšanu, un pļaušanas ātrums atrodas
 > **[Pļaušanas iestatījumi](Cutting-Settings-Explained-lv)**.
 
+### Tālvadības drošība *(v2.8.2)*
+
+- **Pļāvēju pārslēgšana** — galvenē, pašas cilnes “Tālvadība” atlasītājā vai Flotes atrašanās vietā, kurā šī
+  pļāvēja vairs nav, — vispirms aptur kameru un asmeņus un izved pirmo pļāvēju no tālvadības, tāpēc
+  kursorsvira nekad nevar vadīt vienu pļāvēju, rādot cita pļāvēja attēlu.
+- **Lapa, kas pazūd braukšanas laikā** (cilne aizvērta, tālrunis bloķēts, tīkls zudis), nevar nosūtīt savu
+  apturēšanas komandu, tāpēc to nosūta Toolkit: pļāvējs tiek apturēts sekundes laikā, un notikumu žurnālā ir rakstīts
+  **Tālvadība: pļāvējs tika apturēts — lapa, kas to vadīja, apklusa**.
+- **Pļāvējs, ko Toolkit atstājis tālvadībā** — asmeņi izslēgti, neviens to nevada un nevēro tā
+  kameru —, pēc aptuveni minūtes tiek izvests no tās; notiekoša pļaušana tiek pauzēta, nekad netiek atcelta.
+  Tālvadība, kas sākta no oficiālās lietotnes, netiek aiztikta nekad.
+- **Atteikta kustība tiek paziņota** ekrāna vidū kopā ar iemeslu (nav tiešraides attēla vai mākoņa
+  savienojums neatbild) — arī pilnekrānā. Atteikta **apturēšana** tiek nosaukta tieši tā: pļāvējs, iespējams,
+  joprojām kustas.
+- **Home Assistant tālvadības kartītē** un panelī lapas aizvēršana uzreiz aptur asmeņus.
+
 ## Wi-Fi vai 4G — un jūsu datu rēķins
 
 Kamera straumē neatkarīgi no tā, vai pļāvējs ir jūsu mājas **Wi-Fi** tīklā vai laukā ar **4G/mobilo tīklu**.

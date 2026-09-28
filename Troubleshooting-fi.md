@@ -32,6 +32,12 @@ ei kysy enää uudelleen ([miten se on suojattu](First-Run-and-Sign-In-fi)).
 ja korjaus oli **Kirjaudu ulos** (oikea yläkulma) ja kirjautua takaisin sisään — ainoa toiminto, joka tyhjensi tallennetun
 kirjautumisen.
 
+**Versiossa v2.8.1** lepotilaan mennyt leikkuri (pysähtynyt, ei mitään tallennettavaa) saattoi taas piilottaa
+vanhentuneen kirjautumisen: yläpalkissa luki **offline** tai **lepotilassa** tai **yhteys epäonnistui: CloudAuthExpired**,
+eikä kirjautumisruutu koskaan tullut näkyviin. **Versiosta v2.8.2** alkaen kirjautumisruutu tulee esiin, miten tahansa
+Toolkit asian huomaakin — myös kodin ulkopuolisen linkin kautta, jossa Google- ja Apple-kirjautuminen avautuvat sivun
+sisällä — ja kun **Pysy kirjautuneena** on valittuna, Toolkit kirjaa sinut takaisin sisään itsestään, vaikka se olisi jo käynnissä.
+
 Mihinkään leikkurissa tämä ei vaikuta, ja tallennettu kodin ulkopuolinen linkkisi toimii edelleen, joten voit kirjautua
 sisään mistä tahansa.
 
@@ -352,6 +358,12 @@ Korjattu versiossa v1.41. Manuaaliohjauksesta poistuminen peruutti aiemmin leikk
 **keskeyttää** leikkuun sen sijaan, joten painat **Jatka**, ja se jatkaa siitä.
 
 Versiosta v2.2.3 alkaen tuo keskeytys tapahtuu vain, kun leikkuri todella oli kauko-ohjauksessa. Home Assistantin pysäytys-, telakointi- ja peruutustoiminnot vievät leikkurin varmuuden vuoksi myös pois kauko-ohjaustilasta, ja ennen v2.2.3:a tuo vaihe keskeytti leikkurin, joka vain leikkasi. Tapahtumaloki sanoo joko **Kauko-ohjaus lopetettu — leikkuu keskeytetty** tai **Kauko-ohjaus lopetettu — leikkuuta ei keskeytetty**.
+
+**Versiosta v2.8.2** alkaen leikkurin vie pois kauko-ohjauksesta vain **Kauko-ohjaus-välilehdeltä** poistuminen —
+muiden välilehtien välillä siirtyminen ei enää tee sitä, joten leikkuri, jota joku ajaa virallisesta sovelluksesta, jätetään
+rauhaan. Leikkuri, jonka Toolkit laittoi kauko-ohjaukseen ja sitten hylkäsi (sivu suljettiin, puhelin lukittui, verkko
+katkesi), otetaan pois kauko-ohjauksesta noin minuutin kuluttua: **Kauko-ohjaus lopetettu — mikään ei ajanut leikkuria eikä katsonut sen kameraa**,
+ja käynnissä oleva leikkuu keskeytetään, ei koskaan peruta.
 
 ## 🔒 ”Update check failed — certificate verify failed”
 

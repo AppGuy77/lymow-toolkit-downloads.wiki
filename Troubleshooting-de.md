@@ -33,6 +33,12 @@ fragt es nicht wieder ([wie das geschützt ist](First-Run-and-Sign-In-de)).
 nichts, und die Lösung war **Abmelden** (oben rechts) und erneut anmelden — die einzige Aktion, die die
 gespeicherte Anmeldung löschte.
 
+**Auf v2.8.1** konnte ein Mäher, der eingeschlafen war (gestoppt, nichts zu erfassen), das wieder verdecken: Die
+Kopfzeile zeigte **offline** oder **im Ruhezustand** oder **Verbindung nicht möglich: CloudAuthExpired**, und der
+Anmeldebildschirm kam nie. **Ab v2.8.2** erscheint der Anmeldebildschirm, egal auf welchem Weg das Toolkit es bemerkt — auch
+über den Link für unterwegs, wo sich die Anmeldung mit Google und Apple direkt in der Seite öffnet —, und mit **Angemeldet bleiben**
+meldet dich das Toolkit von selbst wieder an, sogar während es läuft.
+
 Am Mäher ist nichts betroffen, und dein gespeicherter Link für unterwegs funktioniert weiter, sodass du dich
 von überall anmelden kannst.
 
@@ -364,6 +370,12 @@ Fortschritt. Jetzt wird der Mähvorgang stattdessen **pausiert**, du drückst al
 weiter.
 
 Seit v2.2.3 passiert diese Pause nur, wenn der Mäher wirklich ferngesteuert war. Die Aktionen Stopp, Andocken und Abbrechen von Home Assistant holen den Mäher sicherheitshalber ebenfalls aus dem Fernsteuerungsmodus, und vor v2.2.3 hat dieser Schritt einen Mäher pausiert, der einfach nur gemäht hat. Das Ereignisprotokoll sagt entweder **Fernsteuerung verlassen — Mähen pausiert** oder **Fernsteuerung verlassen — das Mähen wurde nicht pausiert**.
+
+**Ab v2.8.2** holt nur noch das Verlassen des **Tabs Fernsteuerung** einen Mäher aus der Fernsteuerung — der Wechsel zwischen den
+anderen Tabs tut das nicht mehr, sodass ein Mäher, den jemand über die offizielle App fährt, in Ruhe gelassen wird. Ein Mäher, den das
+Toolkit in die Fernsteuerung versetzt und dann sich selbst überlassen hat (Seite geschlossen, Handy gesperrt, Netzwerk weg),
+wird nach etwa einer Minute daraus geholt: **Fernsteuerung verlassen — niemand hat ihn gefahren oder seine Kamera angesehen**,
+und ein laufender Mähvorgang wird pausiert, nie abgebrochen.
 
 ## 🔒 „Update-Prüfung fehlgeschlagen — certificate verify failed“
 

@@ -32,6 +32,12 @@ daugiau neklaus ([kaip tai apsaugota](First-Run-and-Sign-In-lt)).
 o sprendimas buvo **Atsijungti** (viršuje dešinėje) ir prisijungti iš naujo — vienintelis veiksmas, kuris išvalydavo išsaugotą
 prisijungimą.
 
+**v2.8.1 versijoje** užmigusi vejapjovė (sustojusi, nėra ko fiksuoti) galėjo tai vėl nuslėpti: antraštėje
+buvo rašoma **neprisijungusi** arba **miega**, arba **nepavyko prisijungti: CloudAuthExpired**, o prisijungimo ekranas
+taip ir nepasirodydavo. **Nuo v2.8.2** prisijungimo ekranas pasirodo, kad ir kaip Toolkit tai sužinotų — taip pat
+ir per išorinę nuorodą, kur prisijungimas su Google ir Apple atsidaro pačiame puslapyje — o pažymėjus
+**Likti prisijungus** Toolkit jus vėl prijungia pats, net ir veikdamas.
+
 Vejapjovėje niekas nepasikeičia, o jūsų išsaugota nuoroda prieigai iš išorės toliau veikia, todėl galite prisijungti
 iš bet kur.
 
@@ -354,6 +360,12 @@ Pataisyta v1.41. Anksčiau išėjus iš rankinio valdymo pjovimas būdavo atšau
 pjovimas **pristabdomas**, todėl spaudžiate **Tęsti** ir jis tęsiamas.
 
 Nuo v2.2.3 šis pristabdymas įvyksta tik tada, kai vejapjovė tikrai buvo valdoma nuotoliniu būdu. Home Assistant veiksmai sustabdyti, parkuoti ir atšaukti dėl viso pikto taip pat išveda vejapjovę iš nuotolinio valdymo režimo, o iki v2.2.3 šis žingsnis pristabdydavo vejapjovę, kuri tiesiog pjovė. Įvykių žurnale rašoma arba **Nuotolinis valdymas paliktas — pjovimas pristabdytas**, arba **Nuotolinis valdymas paliktas — pjovimas nebuvo pristabdytas**.
+
+**Nuo v2.8.2** vejapjovę iš nuotolinio valdymo išveda tik išėjimas iš **Nuotolinio valdymo kortelės** — perėjimas
+tarp kitų kortelių to nebedaro, todėl vejapjovė, kurią kažkas vairuoja iš oficialios programėlės, paliekama ramybėje.
+Vejapjovė, kurią Toolkit perjungė į nuotolinį valdymą ir paskui paliko (puslapis uždarytas, telefonas užrakintas,
+nutrūko tinklo ryšys), maždaug po minutės iš jo išvedama: **Nuotolinis valdymas paliktas — niekas nevairavo vejapjovės ir nežiūrėjo jos kameros**,
+o vykstantis pjovimas pristabdomas, niekada neatšaukiamas.
 
 ## 🔒 „Update check failed — certificate verify failed“
 

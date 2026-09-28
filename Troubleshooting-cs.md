@@ -32,6 +32,12 @@ znovu neptá ([jak je to chráněno](First-Run-and-Sign-In-cs)).
 a řešením bylo **Odhlásit se** (vpravo nahoře) a znovu se přihlásit — jediná akce, která uložené
 přihlášení vymazala.
 
+**Ve verzi v2.8.1** mohla sekačka, která přešla do spánku (zastavená, není co zaznamenávat), vypršelé přihlášení
+opět skrýt: záhlaví ukazovalo **offline** nebo **spí**, případně **nepodařilo se připojit: CloudAuthExpired**,
+a přihlašovací obrazovka se nikdy neobjevila. **Od verze v2.8.2** se přihlašovací obrazovka zobrazí, ať se to
+Toolkit dozví jakkoli — také přes odkaz pro přístup mimo domov, kde se přihlášení přes Google a Apple otevře
+přímo ve stránce — a se zaškrtnutým **Zůstat přihlášen** vás Toolkit přihlásí znovu sám, i když právě běží.
+
 Na sekačce se nic nemění a váš uložený odkaz pro přístup mimo domov funguje dál, takže se můžete
 přihlásit odkudkoli.
 
@@ -350,6 +356,12 @@ Opraveno ve v1.41. Opuštění ručního ovládání dříve sekání zrušilo a
 sekání místo toho **pozastaví**, takže stisknete **Pokračovat** a pokračuje dál.
 
 Od v2.2.3 k této pauze dochází jen tehdy, když sekačka skutečně byla dálkově ovládána. Akce zastavit, dokovat a zrušit z Home Assistantu také pro jistotu vyvedou sekačku z režimu dálkového ovládání, a před v2.2.3 tento krok pozastavil sekačku, která prostě jen sekala. Protokol událostí říká buď **Dálkové ovládání opuštěno — sekání pozastaveno**, nebo **Dálkové ovládání opuštěno — sekání nebylo pozastaveno**.
+
+**Od verze v2.8.2** vyvede sekačku z dálkového ovládání jen opuštění **karty Ovládání** — přecházení mezi
+ostatními kartami už ne, takže sekačku, kterou někdo řídí z oficiální aplikace, Toolkit nechá být. Sekačka,
+kterou Toolkit uvedl do dálkového ovládání a která pak zůstala opuštěná (stránka se zavřela, telefon se zamkl,
+síť vypadla), je z něj asi po minutě vyvedena: **Dálkové ovládání opuštěno — sekačku nic neřídilo ani nesledovalo její kameru**,
+a probíhající sekání se pozastaví, nikdy nezruší.
 
 ## 🔒 „Update check failed — certificate verify failed“
 

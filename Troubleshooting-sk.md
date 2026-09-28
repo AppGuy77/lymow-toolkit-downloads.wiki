@@ -32,6 +32,12 @@ už sa nebude pýtať znova ([ako je to chránené](First-Run-and-Sign-In-sk)).
 a riešením bolo **Odhlásiť sa** (vpravo hore) a prihlásiť sa znova – jediná akcia, ktorá vymazala uložené
 prihlásenie.
 
+**Vo verzii v2.8.1** mohla kosačka, ktorá zaspala (zastavená, nie je čo zachytiť), vypršané prihlásenie opäť skryť:
+hlavička ukazovala **offline** alebo **spí**, prípadne **nepodarilo sa pripojiť: CloudAuthExpired**, a prihlasovacia
+obrazovka sa nikdy neobjavila. **Od verzie v2.8.2** sa prihlasovacia obrazovka zobrazí, nech sa to Toolkit dozvie
+akokoľvek — aj cez odkaz na prístup mimo domova, kde sa prihlásenie cez Google a Apple otvorí priamo na stránke — a keď je
+začiarknuté **Zostať prihlásený**, Toolkit vás prihlási späť sám, aj kým beží.
+
 Kosačky sa to nijako nedotkne a váš uložený odkaz na prístup mimo domova funguje ďalej, takže sa môžete prihlásiť
 odkiaľkoľvek.
 
@@ -350,6 +356,12 @@ Opravené vo v1.41. Opustenie ručného ovládania predtým zrušilo kosenie a z
 kosenie namiesto toho **pozastaví**, takže stlačíte **Pokračovať** a kosačka pokračuje ďalej.
 
 Od v2.2.3 k tejto pauze dochádza len vtedy, keď kosačka skutočne bola diaľkovo ovládaná. Akcie zastaviť, dokovať a zrušiť z Home Assistantu tiež pre istotu vyvedú kosačku z režimu diaľkového ovládania, a pred v2.2.3 tento krok pozastavil kosačku, ktorá jednoducho len kosila. Protokol udalostí hovorí buď **Diaľkové ovládanie opustené — kosenie pozastavené**, alebo **Diaľkové ovládanie opustené — kosenie nebolo pozastavené**.
+
+**Od verzie v2.8.2** vyvedie kosačku z diaľkového ovládania iba opustenie **karty Ovládanie** — prechádzanie medzi
+ostatnými kartami už nie, takže kosačka, ktorú niekto riadi z oficiálnej aplikácie, zostane nedotknutá. Kosačka, ktorú
+Toolkit prepol do diaľkového ovládania a potom ju opustil (stránka sa zavrela, telefón sa uzamkol, sieť vypadla),
+sa z neho po približne minúte vyvedie: **Diaľkové ovládanie opustené — kosačku nič neriadilo ani nesledovalo jej kameru**,
+a prebiehajúce kosenie sa pozastaví, nikdy sa nezruší.
 
 ## 🔒 „Update check failed — certificate verify failed“
 

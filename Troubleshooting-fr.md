@@ -32,6 +32,12 @@ ne vous le redemandera plus ([comment cela est protégé](First-Run-and-Sign-In-
 et la solution était **Se déconnecter** (en haut à droite) puis se reconnecter — la seule action qui effaçait la
 connexion enregistrée.
 
+**En v2.8.1**, une tondeuse qui s'était endormie (à l'arrêt, rien à récupérer) pouvait de nouveau masquer la connexion expirée :
+l'en-tête affichait **hors ligne** ou **en veille**, ou **connexion impossible : CloudAuthExpired**, et l'écran de connexion
+n'apparaissait jamais. **À partir de la v2.8.2**, l'écran de connexion s'affiche quelle que soit la façon dont le Toolkit s'en aperçoit — y compris
+à travers le lien à distance, où la connexion Google et Apple s'ouvre dans la page — et avec **Rester connecté** le
+Toolkit vous reconnecte de lui-même, même pendant qu'il fonctionne.
+
 Rien n'est affecté sur la tondeuse, et votre lien d'accès à distance enregistré continue de fonctionner, vous pouvez donc vous
 connecter d'où que vous soyez.
 
@@ -353,6 +359,12 @@ Corrigé en v1.41. Quitter le contrôle manuel annulait auparavant la tonte et e
 **met maintenant en pause** à la place, vous appuyez donc sur **Reprendre** et elle continue.
 
 Depuis v2.2.3 cette pause ne se produit que si la tondeuse était réellement sous télécommande. Les actions stop, retour à la station et annulation de Home Assistant font aussi sortir la tondeuse du mode télécommande par sécurité, et avant v2.2.3 cette étape mettait en pause une tondeuse qui tondait simplement. Le journal des événements indique soit **Télécommande quittée — tonte en pause**, soit **Télécommande quittée — la tonte n'a pas été mise en pause**.
+
+**À partir de la v2.8.2**, seul le fait de quitter l'**onglet Télécommande** fait sortir une tondeuse de la télécommande — passer d'un
+autre onglet à l'autre ne le fait plus, de sorte qu'une tondeuse que quelqu'un pilote depuis l'application officielle est laissée tranquille. Une tondeuse que le
+Toolkit a mise en télécommande puis abandonnée (page fermée, téléphone verrouillé, réseau coupé)
+en est sortie au bout d'environ une minute : **Télécommande quittée — rien n'a piloté la tondeuse ni regardé sa caméra**,
+et une tonte en cours est mise en pause, jamais annulée.
 
 ## 🔒 « Update check failed — certificate verify failed »
 

@@ -20,6 +20,12 @@ Dit Lymow-login er udløbet. Lymows sky giver hvert login en levetid på cirka e
 
 **På v1.48.2 og tidligere** havde det ingen måde at fortælle dig det på: listen over plæneklippere fejlede, knapperne gjorde ingenting, og løsningen var **Log ud** (øverst til højre) og log ind igen — den ene handling, der ryddede det gemte login.
 
+**På v2.8.1** kunne en plæneklipper, der var gået i dvale (stoppet, intet at opfange), igen skjule det: toppen
+viste **offline** eller **i dvale** eller **kunne ikke forbinde: CloudAuthExpired**, og login-skærmen
+kom aldrig. **Fra v2.8.2** vises login-skærmen, uanset hvordan Toolkittet opdager det — også gennem
+linket til adgang hjemmefra, hvor login med Google og Apple åbner inde på siden — og med **Forbliv logget ind**
+logger Toolkittet dig selv ind igen, også mens det kører.
+
 Intet på plæneklipperen påvirkes, og dit gemte link til adgang hjemmefra virker stadig, så du kan logge ind, hvor du end er.
 
 ## 🌐 Jeg kan slet ikke åbne dashboardet
@@ -250,6 +256,12 @@ uventet pause.
 Rettet i v1.41. At forlade manuel styring annullerede tidligere klipningen og smed dens fremgang væk. Nu sætter det i stedet klipningen **på pause**, så du trykker på **Genoptag**, og den fortsætter.
 
 Siden v2.2.3 sker den pause kun, når plæneklipperen virkelig var under fjernstyring. Home Assistants handlinger stop, dock og annullér tager også plæneklipperen ud af fjernstyringstilstand for en sikkerheds skyld, og før v2.2.3 satte det trin en plæneklipper på pause, som blot klippede. Hændelsesloggen siger enten **Forlod fjernstyring — klipning på pause** eller **Forlod fjernstyring — klipningen blev ikke sat på pause**.
+
+**Fra v2.8.2** er det kun, når du forlader **fanen Fjernstyring**, at en plæneklipper tages ud af fjernstyring — at skifte mellem
+de andre faner gør det ikke længere, så en plæneklipper, som nogen kører fra den officielle app, får lov at være i fred. En plæneklipper, som
+Toolkittet satte i fjernstyring og derefter efterlod (siden lukket, telefonen låst, netværket faldt ud),
+tages ud af den efter cirka et minut: **Forlod fjernstyring — intet kørte den eller så på dens kamera**,
+og en igangværende klipning sættes på pause, annulleres aldrig.
 
 ## 🔒 „Opdateringstjek mislykkedes — certificate verify failed“
 
