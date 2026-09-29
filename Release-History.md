@@ -1,5 +1,18 @@
 # Release History
 
+## v2.8.3 — 2026-09-29
+
+**Remote control should keep up with you.** The delays came from stacked commands causing increased delays and from
+codec conflicts with iPhone; the joystick and the picture should now respond right away on WiFi, 4G and the away
+link, and the iPhone gets the live picture. When the picture falls behind anyway, driving and the blades wait until
+it catches up. **Two joysticks** on phones and tablets (left: forward and back, right: turn). **Fullscreen camera:**
+real fullscreen on phones and computers (Esc leaves it on a computer), ✕ Exit on a phone also turns the camera off,
+nothing sits in the middle of the picture or under a phone's camera cutout, and the camera screen is sized to your
+screen. The 💡 shows off when the mower keeps its light off. A sleeping mower should stay asleep. A charging RTK mower
+can no longer fill the log; logs are capped, Docker removes old images after an update, and updates clean up leftover
+files. Error and event-log messages show in your language. Security patches. See **[Remote Tab](Remote-Tab)** and
+**[Updating](Updating)**.
+
 ## v2.8.2 — 2026-09-28
 
 **An expired Lymow sign-in should show the sign-in screen** — email filled in, the right sign-in button —

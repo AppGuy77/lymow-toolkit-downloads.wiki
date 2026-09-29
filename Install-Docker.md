@@ -119,7 +119,10 @@ would need the Docker socket, which is root on the host. Update it with:
 ```bash
 docker compose pull
 docker compose up -d
+docker image prune -f      # removes the old versions' images nothing uses any more
 ```
+
+The compose files cap the container's log at 3 × 10 MB *(v2.8.3)*, so it never grows without limit.
 
 To have that happen for you, run [Watchtower](https://containrrr.dev/watchtower/) alongside it:
 

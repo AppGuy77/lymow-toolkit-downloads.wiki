@@ -13,10 +13,26 @@ Watch through the mower's camera and drive it yourself.
 Watch the live camera and drive with an on-screen joystick. The **arrows only unlock once the
 camera is actually live**, so you can always see where you're sending it. Rotate your phone —
 or click the **⛶** button on the picture on a computer — for a fullscreen view with a position
-mini-map. On phones this is your phone's **true fullscreen** (the browser's bars disappear;
-iPhone may ask for one tap). If the phone drops fullscreen — keyboard, notification, an
-accidental swipe — a centered **⛶** button on the picture brings you straight back. Pressing
-**✕ Exit** stays out until you rotate again or tap **⛶** yourself.
+mini-map.
+
+- **On a phone** this is the phone's **true fullscreen** (the browser's bars disappear; an iPhone uses the page's own
+  full-screen layout). Held upright, the view is laid out sideways, ready for you to turn the phone. If the phone
+  drops fullscreen — keyboard, notification, an accidental swipe — a **⛶** button beside **✕ Exit** brings you
+  straight back. On a phone **✕ Exit** also turns the camera off *(v2.8.3)*.
+- **On a computer** the **⛶** button puts the browser in **real fullscreen**; a camera that filled the window by
+  itself goes real fullscreen at your first click. **Esc** leaves fullscreen and stays out; **✕ Exit** leaves too
+  *(v2.8.3)*.
+- **Nothing in the way** *(v2.8.3)*: no button sits in the middle of the picture, and on a phone no control sits
+  under the camera cutout, the rounded corners or the home bar.
+
+**Controls: one joystick or two** *(v2.8.3)*. With **Two joysticks** — the default on phones and tablets — the left
+stick drives forward and back and the right stick turns; hold both to drive an arc. Letting go of one keeps the other
+driving; letting go of both stops the mower at once. **One joystick** is the round stick (the default with a mouse).
+Both **Controls** and **Controller size** are saved for each kind of device, so a change on the phone never changes
+the computer.
+
+**A late picture pauses driving** *(v2.8.3)*. If the camera picture falls more than a few seconds behind, driving and
+the blades wait until it catches up, and the screen says so — you never drive on an old picture.
 
 **On a phone, touch the picture to start the camera** *(v2.7.1)*. Instead of scrolling to a button,
 tap the camera area — it reads **touch to start camera** — and it starts and goes full-screen in

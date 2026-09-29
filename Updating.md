@@ -115,7 +115,11 @@ in your time zone. Otherwise update it the normal way:
 ```bash
 docker compose pull
 docker compose up -d
+docker image prune -f
 ```
+
+`docker image prune -f` removes the old versions' images that nothing uses any more — many Docker setups keep every
+old version otherwise. The container's own log is capped at 3 × 10 MB by the compose files *(v2.8.3)*.
 
 ### Updating from a version older than v1.44.0 — do this once
 
