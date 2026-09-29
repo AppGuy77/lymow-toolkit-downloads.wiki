@@ -12,11 +12,27 @@ Sledujte obraz z kamery sekačky a řiďte ji sami.
 
 Sledujte živou kameru a řiďte pomocí joysticku na obrazovce. **Šipky se odemknou, teprve až je
 kamera skutečně živá**, takže vždy vidíte, kam sekačku posíláte. Otočte telefon — nebo na počítači
-klikněte na tlačítko **⛶** na obraze — pro zobrazení na celou obrazovku s minimapou polohy. Na
-telefonech je to **skutečné celoobrazovkové zobrazení** vašeho telefonu (lišty prohlížeče zmizí;
-iPhone si možná vyžádá jedno klepnutí). Pokud telefon celoobrazovkový režim opustí — klávesnice,
-oznámení, náhodné přejetí prstem — vycentrované tlačítko **⛶** na obraze vás rovnou vrátí zpět.
-Stisknutí **✕ Exit** vás nechá venku, dokud znovu neotočíte telefon nebo sami neklepnete na **⛶**.
+klikněte na tlačítko **⛶** na obraze — pro zobrazení na celou obrazovku s minimapou
+polohy.
+
+- **Na telefonu** je to **skutečné celoobrazovkové zobrazení** telefonu (lišty prohlížeče zmizí; iPhone použije vlastní
+  celoobrazovkové rozvržení stránky). Když telefon držíte na výšku, zobrazení je rozložené naležato, připravené na to, až telefon
+  otočíte. Pokud telefon celoobrazovkový režim opustí — klávesnice, oznámení, náhodné přejetí prstem — tlačítko **⛶** vedle
+  **✕ Ukončit** vás rovnou vrátí zpět. Na telefonu **✕ Ukončit** také vypne kameru *(v2.8.3)*.
+- **Na počítači** tlačítko **⛶** přepne prohlížeč do **skutečného režimu celé obrazovky**; kamera, která sama vyplnila okno,
+  do skutečného režimu celé obrazovky přejde při vašem prvním kliknutí. **Esc** režim celé obrazovky opustí a už se do něj
+  samo nevrací; **✕ Ukončit** ho opustí také *(v2.8.3)*.
+- **Nic nepřekáží** *(v2.8.3)*: uprostřed obrazu není žádné tlačítko a na telefonu není žádný ovládací prvek
+  pod výřezem displeje pro kameru, pod zaoblenými rohy ani pod domovskou lištou.
+
+**Ovládací prvky: jeden joystick, nebo dva** *(v2.8.3)*. S volbou **Dva joysticky** — výchozí na telefonech a tabletech — levá
+páčka řídí jízdu vpřed a vzad a pravá zatáčení; když držíte obě, sekačka jede obloukem. Když jednu pustíte, sekačka jede dál
+podle druhé; když pustíte obě, sekačka okamžitě zastaví. **Jeden joystick** je kulatá páčka (výchozí při ovládání myší).
+**Ovládací prvky** i **Velikost ovladače** se ukládají pro každý druh zařízení zvlášť, takže změna na telefonu nikdy nezmění
+nastavení na počítači.
+
+**Zpožděný obraz pozastaví jízdu** *(v2.8.3)*. Pokud obraz z kamery zaostane o víc než pár sekund, jízda i
+nože počkají, dokud obraz nedožene zpoždění, a obrazovka to oznámí — nikdy neřídíte podle starého obrazu.
 
 **Na telefonu spustíte kameru klepnutím na obraz** *(v2.7.1)*. Místo posouvání k tlačítku klepněte na oblast kamery — je na ní **Klepnutím spustíte kameru** — a ta se sama spustí a přejde na celou obrazovku na šířku. Joystick vždy sedí nad vším ostatním. **Minimapa polohy je přizpůsobena velikosti vaší obrazovky**, zavře se klepnutím a znovu se otevře tlačítkem **mapy** v rohu, takže nikdy nezakrývá joystick ani tlačítka nožů.
 

@@ -13,10 +13,26 @@ Kijk mee door de camera van de maaier en bestuur hem zelf.
 Bekijk de livecamera en rij met een joystick op het scherm. De **pijlen worden pas vrijgegeven zodra de
 camera echt live is**, zodat je altijd kunt zien waar je hem naartoe stuurt. Draai je telefoon —
 of klik op een computer op de knop **⛶** op het beeld — voor een volledig scherm met een
-mini-kaart van de positie. Op telefoons is dit het **echte volledige scherm** van je telefoon (de balken van de
-browser verdwijnen; een iPhone vraagt mogelijk om één tik). Als de telefoon het volledige scherm verlaat — toetsenbord,
-melding, een onbedoelde veeg — brengt een gecentreerde knop **⛶** op het beeld je meteen terug. Druk je op
-**✕ Afsluiten**, dan blijft het uit tot je weer draait of zelf op **⛶** tikt.
+mini-kaart van de positie.
+
+- **Op een telefoon** is dit het **echte volledige scherm** van de telefoon (de balken van de browser verdwijnen; een iPhone gebruikt de eigen
+  volledig-schermindeling van de pagina). Houd je de telefoon rechtop, dan staat de weergave al op zijn kant, klaar om de telefoon te draaien. Als de telefoon
+  het volledige scherm verlaat — toetsenbord, melding, een onbedoelde veeg — brengt een knop **⛶** naast **✕ Afsluiten** je
+  meteen terug. Op een telefoon zet **✕ Afsluiten** ook de camera uit *(v2.8.3)*.
+- **Op een computer** zet de knop **⛶** de browser in **echt volledig scherm**; een camera die vanzelf het venster vulde,
+  gaat bij je eerste klik naar echt volledig scherm. **Esc** verlaat het volledige scherm en blijft eruit; **✕ Afsluiten** verlaat het ook
+  *(v2.8.3)*.
+- **Niets in de weg** *(v2.8.3)*: er staat geen knop midden in het beeld, en op een telefoon zit geen bedieningselement
+  onder de camera-uitsparing, de afgeronde hoeken of de homebalk.
+
+**Bediening: één joystick of twee** *(v2.8.3)*. Met **Twee joysticks** — de standaard op telefoons en tablets — rijdt de linker
+stick vooruit en achteruit en draait de rechter stick; houd beide vast om een bocht te rijden. Laat je er één los, dan blijft de andere
+rijden; laat je beide los, dan stopt de maaier meteen. **Eén joystick** is de ronde stick (de standaard met een muis).
+Zowel **Bediening** als **Grootte bediening** wordt per soort apparaat opgeslagen, zodat een wijziging op de telefoon nooit
+de computer verandert.
+
+**Een vertraagd beeld pauzeert het rijden** *(v2.8.3)*. Loopt het camerabeeld meer dan een paar seconden achter, dan wachten het rijden en
+de messen tot het beeld weer bij is, en het scherm meldt dat — je rijdt nooit op een oud beeld.
 
 **Op een telefoon tik je op het beeld om de camera te starten** *(v2.7.1)*. In plaats van naar een knop te scrollen, tik je op het cameragebied — er staat **tik om de camera te starten** — en hij start en gaat vanzelf op volledig scherm in liggende stand. De joystick staat altijd boven al het andere. De **mini-kaart van de positie is op je scherm afgestemd**, sluit met een tik en gaat weer open via de **kaart**knop in de hoek, zodat hij nooit de joystick of de messenknoppen bedekt.
 

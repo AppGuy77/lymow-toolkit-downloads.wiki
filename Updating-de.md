@@ -115,7 +115,11 @@ um 3:00 Uhr in deiner Zeitzone aktualisiert. Ansonsten aktualisiere ihn auf dem 
 ```bash
 docker compose pull
 docker compose up -d
+docker image prune -f
 ```
+
+`docker image prune -f` entfernt die Images alter Versionen, die nichts mehr verwendet — viele Docker-Installationen behalten sonst jede
+alte Version. Das eigene Log des Containers ist durch die Compose-Dateien auf 3 × 10 MB begrenzt *(v2.8.3)*.
 
 ### Update von einer Version älter als v1.44.0 — einmalig nötig
 

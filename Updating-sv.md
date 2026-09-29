@@ -95,7 +95,11 @@ i din tidszon. Annars uppdaterar du den på vanligt sätt:
 ```bash
 docker compose pull
 docker compose up -d
+docker image prune -f
 ```
+
+`docker image prune -f` tar bort avbilderna från gamla versioner som inget längre använder — många Docker-uppsättningar behåller annars varje
+gammal version. Containerns egen logg begränsas till 3 × 10 MB av compose-filerna *(v2.8.3)*.
 
 ### Uppdatera från en version äldre än v1.44.0 — gör det här en gång
 

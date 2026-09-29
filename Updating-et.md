@@ -114,7 +114,11 @@ sinu ajavööndis. Muul juhul uuenda seda tavalisel viisil:
 ```bash
 docker compose pull
 docker compose up -d
+docker image prune -f
 ```
+
+`docker image prune -f` eemaldab vanade versioonide tõmmised, mida miski enam ei kasuta — paljud Dockeri seadistused hoiavad
+muidu alles iga vana versiooni. Konteineri enda logi piiravad compose-failid mahuga 3 × 10 MB *(v2.8.3)*.
 
 ### Uuendamine versioonist, mis on vanem kui v1.44.0 — tee seda ühe korra
 

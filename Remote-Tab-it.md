@@ -13,10 +13,26 @@ Guarda attraverso la telecamera del robot e guidalo tu stesso.
 Guarda la telecamera dal vivo e guida con un joystick sullo schermo. Le **frecce si sbloccano solo quando
 la telecamera è davvero attiva**, così vedi sempre dove lo stai mandando. Ruota il telefono —
 oppure clicca il pulsante **⛶** sull'immagine da computer — per una vista a schermo intero con una
-mini-mappa della posizione. Sul telefono è il **vero schermo intero** del telefono (le barre del browser
-scompaiono; l'iPhone potrebbe chiedere un tocco). Se il telefono esce dallo schermo intero — tastiera, notifica, uno
-scorrimento accidentale — un pulsante **⛶** centrato sull'immagine ti riporta subito dentro. Premendo
-**✕ Esci** resti fuori finché non ruoti di nuovo o tocchi **⛶** tu stesso.
+mini-mappa della posizione.
+
+- **Sul telefono** è il **vero schermo intero** del telefono (le barre del browser scompaiono; l'iPhone usa il layout a
+  schermo intero della pagina stessa). Se lo tieni in verticale, la vista si dispone in orizzontale, pronta per quando giri il
+  telefono. Se il telefono esce dallo schermo intero — tastiera, notifica, uno scorrimento accidentale — un pulsante **⛶**
+  accanto a **✕ Esci** ti riporta subito dentro. Sul telefono **✕ Esci** spegne anche la telecamera *(v2.8.3)*.
+- **Su un computer** il pulsante **⛶** mette il browser in **vero schermo intero**; una telecamera che riempiva la finestra
+  da sola passa al vero schermo intero al tuo primo clic. **Esc** esce dallo schermo intero e resta fuori; anche **✕ Esci**
+  ne esce *(v2.8.3)*.
+- **Niente in mezzo** *(v2.8.3)*: nessun pulsante sta al centro dell'immagine, e sul telefono nessun comando finisce
+  sotto il foro della fotocamera, gli angoli arrotondati o la barra home.
+
+**Comandi: un joystick o due** *(v2.8.3)*. Con **Due joystick** — l'impostazione predefinita su telefoni e tablet — la levetta
+sinistra fa andare avanti e indietro e quella destra fa girare; tienile entrambe per guidare lungo un arco. Se ne rilasci una,
+l'altra continua a guidare; se le rilasci entrambe il robot si ferma subito. **Un joystick** è la levetta rotonda (l'impostazione
+predefinita con un mouse). Sia **Comandi** sia **Dimensione joystick** vengono salvati per ogni tipo di dispositivo, così una
+modifica sul telefono non cambia mai il computer.
+
+**Un'immagine in ritardo mette in pausa la guida** *(v2.8.3)*. Se l'immagine della telecamera resta indietro di più di qualche
+secondo, la guida e le lame aspettano che si rimetta in pari, e lo schermo lo dice — non guidi mai su un'immagine vecchia.
 
 **Su un telefono, tocca l'immagine per avviare la telecamera** *(v2.7.1)*. Invece di scorrere fino a un pulsante, tocca l'area della telecamera — riporta **tocca per avviare la telecamera** — e parte e va a schermo intero in orizzontale da sola. Il joystick sta sempre sopra tutto il resto. La **mini-mappa della posizione è dimensionata sul tuo schermo**, si chiude con un tocco e si riapre dal pulsante **mappa** nell'angolo, così non copre mai il joystick o i pulsanti delle lame.
 

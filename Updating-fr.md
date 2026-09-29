@@ -118,7 +118,11 @@ dans votre fuseau horaire. Sinon, mettez-le à jour de la manière habituelle :
 ```bash
 docker compose pull
 docker compose up -d
+docker image prune -f
 ```
+
+`docker image prune -f` supprime les images des anciennes versions que plus rien n'utilise — sans cela, de nombreuses installations Docker
+conservent chaque ancienne version. Le journal du conteneur lui-même est limité à 3 × 10 MB par les fichiers compose *(v2.8.3)*.
 
 ### Mise à jour depuis une version antérieure à la v1.44.0 — à faire une seule fois
 

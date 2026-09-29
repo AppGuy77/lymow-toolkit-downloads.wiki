@@ -118,7 +118,10 @@ socket kellene, ami a gazdagépen root. Így frissítse:
 ```bash
 docker compose pull
 docker compose up -d
+docker image prune -f      # removes the old versions' images nothing uses any more
 ```
+
+A compose-fájlok a konténer naplóját 3 × 10 MB-ra korlátozzák *(v2.8.3)*, így az soha nem nő korlátlanul.
 
 Hogy ez magától történjen, futtassa mellette a [Watchtowert](https://containrrr.dev/watchtower/):
 

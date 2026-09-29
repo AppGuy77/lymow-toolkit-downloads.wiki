@@ -12,11 +12,27 @@ Titta genom klipparens kamera och kör den själv.
 
 Titta på livekameran och kör med en joystick på skärmen. **Pilarna låses bara upp när
 kameran faktiskt är live**, så att du alltid ser vart du skickar den. Vrid på telefonen —
-eller klicka på **⛶**-knappen på bilden på en dator — för en helskärmsvy med en positions-
-minikarta. På telefoner är det här telefonens **riktiga helskärm** (webbläsarens fält försvinner;
-iPhone kan be om ett tryck). Om telefonen lämnar helskärmen — tangentbord, avisering, ett
-oavsiktligt svep — tar en centrerad **⛶**-knapp på bilden dig direkt tillbaka. Trycker du på
-**✕ Avsluta** stannar du utanför tills du vrider igen eller trycker på **⛶** själv.
+eller klicka på **⛶**-knappen på bilden på en dator — för en helskärmsvy med en minikarta
+som visar positionen.
+
+- **På en telefon** är det här telefonens **riktiga helskärm** (webbläsarens fält försvinner; en iPhone använder sidans egen
+  helskärmslayout). Håller du telefonen upprätt läggs vyn ut på tvären, redo för att du vrider telefonen. Om telefonen
+  lämnar helskärmen — tangentbord, avisering, ett oavsiktligt svep — tar en **⛶**-knapp bredvid **✕ Avsluta** dig
+  direkt tillbaka. På en telefon stänger **✕ Avsluta** också av kameran *(v2.8.3)*.
+- **På en dator** sätter **⛶**-knappen webbläsaren i **riktig helskärm**; en kamera som fyllde fönstret av
+  sig själv går över till riktig helskärm vid ditt första klick. **Esc** lämnar helskärmen och du stannar utanför; **✕ Avsluta** lämnar
+  den också *(v2.8.3)*.
+- **Inget i vägen** *(v2.8.3)*: ingen knapp sitter mitt i bilden, och på en telefon sitter inget reglage
+  under kamerautskärningen, de rundade hörnen eller hemindikatorn.
+
+**Reglage: en joystick eller två** *(v2.8.3)*. Med **Två joystickar** — standard på telefoner och surfplattor — kör den vänstra
+spaken framåt och bakåt och den högra svänger; håll båda för att köra i en båge. Släpper du den ena fortsätter den andra
+att köra; släpper du båda stannar klipparen direkt. **En joystick** är den runda spaken (standard med mus).
+Både **Reglage** och **Kontrollens storlek** sparas för varje typ av enhet, så en ändring på telefonen ändrar aldrig
+datorn.
+
+**En försenad bild pausar körningen** *(v2.8.3)*. Om kamerabilden hamnar mer än några sekunder efter väntar körningen och
+knivarna tills den har kommit ikapp, och skärmen säger det — du kör aldrig på en gammal bild.
 
 **På en telefon trycker du på bilden för att starta kameran** *(v2.7.1)*. I stället för att
 scrolla till en knapp trycker du på kameraytan — det står **tryck för att starta kameran** — och

@@ -114,7 +114,11 @@ udržovaný fork Watchtoweru (`nickfedor/watchtower`), který ve 3:00 ve vašem 
 ```bash
 docker compose pull
 docker compose up -d
+docker image prune -f
 ```
+
+`docker image prune -f` odstraní image starých verzí, které už nic nepoužívá — mnoho instalací Dockeru si jinak ponechává každou
+starou verzi. Vlastní protokol kontejneru je soubory compose omezen na 3 × 10 MB *(v2.8.3)*.
 
 ### Aktualizace z verze starší než v1.44.0 — udělejte to jednou
 

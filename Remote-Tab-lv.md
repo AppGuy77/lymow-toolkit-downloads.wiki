@@ -12,11 +12,27 @@ Vērojiet caur pļāvēja kameru un vadiet to pats.
 
 Vērojiet tiešraides kameru un vadiet ar ekrāna kursorsviru. **Bultas atbloķējas tikai tad, kad
 kamera patiešām ir tiešraidē**, tāpēc jūs vienmēr redzat, kurp to sūtāt. Pagrieziet tālruni —
-vai datorā uzklikšķiniet **⛶** pogu uz attēla — lai iegūtu pilnekrāna skatu ar pozīcijas
-minikarti. Tālruņos šis ir jūsu tālruņa **īstais pilnekrāns** (pārlūkprogrammas joslas pazūd;
-iPhone var lūgt vienu pieskārienu). Ja tālrunis izlec no pilnekrāna — tastatūra, paziņojums,
-nejaušs pavilkums — centrēta **⛶** poga uz attēla aizved jūs tieši atpakaļ. Nospiežot
-**✕ Iziet**, tas paliek ārā, līdz atkal pagriežat tālruni vai pats uzsitat **⛶**.
+vai datorā noklikšķiniet uz attēlā esošās pogas **⛶** — lai iegūtu pilnekrāna skatu ar pozīcijas
+minikarti.
+
+- **Tālrunī** tas ir tālruņa **īstais pilnekrāns** (pārlūkprogrammas joslas pazūd; iPhone izmanto pašas lapas
+  pilnekrāna izkārtojumu). Ja turat tālruni vertikāli, skats tiek izkārtots horizontāli, gatavs tam, ka pagriezīsiet tālruni. Ja tālrunis
+  izlec no pilnekrāna — tastatūra, paziņojums, nejaušs pavilkums — poga **⛶** blakus **✕ Iziet** aizved jūs
+  tieši atpakaļ. Tālrunī **✕ Iziet** arī izslēdz kameru *(v2.8.3)*.
+- **Datorā** poga **⛶** pārslēdz pārlūkprogrammu **īstā pilnekrāna režīmā**; kamera, kas pati aizpildīja logu,
+  pāriet īstā pilnekrāna režīmā ar jūsu pirmo klikšķi. **Esc** iziet no pilnekrāna un paliek ārpus tā; arī **✕ Iziet** no tā iziet
+  *(v2.8.3)*.
+- **Nekas netraucē** *(v2.8.3)*: attēla vidū nav nevienas pogas, un tālrunī neviena vadīkla neatrodas
+  zem kameras izgriezuma, noapaļotajiem stūriem vai sākuma joslas.
+
+**Vadība: viena kursorsvira vai divas** *(v2.8.3)*. Režīmā **Divas kursorsviras** — noklusējums tālruņos un planšetdatoros — kreisā
+svira brauc uz priekšu un atpakaļ, bet labā svira pagriež pļāvēju; turiet abas, lai brauktu pa loku. Atlaižot vienu, otra turpina
+vadīt; atlaižot abas, pļāvējs uzreiz apstājas. **Viena kursorsvira** ir apaļā svira (noklusējums, lietojot peli).
+Gan **Vadība**, gan **Vadības pults izmērs** tiek saglabāti katram ierīces veidam, tāpēc izmaiņas tālrunī nekad neietekmē
+datoru.
+
+**Novēlots attēls pauzē braukšanu** *(v2.8.3)*. Ja kameras attēls atpaliek vairāk nekā par dažām sekundēm, braukšana un
+asmeņi gaida, līdz tas panāk, un ekrāns to paziņo — jūs nekad nebraucat pēc veca attēla.
 
 **Tālrunī pieskarieties attēlam, lai sāktu kameru** *(v2.7.1)*. Tā vietā, lai ritinātu līdz pogai, pieskarieties kameras laukumam — tajā ir rakstīts **Pieskarieties, lai sāktu kameru** — un tā pati sākas un pāriet pilnekrānā ainavas režīmā. Kursorsvira vienmēr atrodas virs visa pārējā. Pozīcijas **minikarte ir pielāgota jūsu ekrāna izmēram**, aizveras ar pieskārienu un atkal atveras no **kartes** pogas stūrī, tāpēc tā nekad neaizsedz kursorsviru vai asmeņu pogas.
 

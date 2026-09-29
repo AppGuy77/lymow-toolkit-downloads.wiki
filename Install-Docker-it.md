@@ -105,7 +105,10 @@ Il Toolkit mostra un ⚠️ quando esce una nuova versione, ma un container non 
 ```bash
 docker compose pull
 docker compose up -d
+docker image prune -f      # removes the old versions' images nothing uses any more
 ```
+
+I file compose limitano il log del container a 3 × 10 MB *(v2.8.3)*, così non cresce mai senza limiti.
 
 Per farlo fare in automatico, esegui [Watchtower](https://containrrr.dev/watchtower/) insieme al container:
 

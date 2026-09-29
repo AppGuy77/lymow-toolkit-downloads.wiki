@@ -114,7 +114,11 @@ in jouw tijdzone. Werk hem anders op de normale manier bij:
 ```bash
 docker compose pull
 docker compose up -d
+docker image prune -f
 ```
+
+`docker image prune -f` verwijdert de images van oude versies die niets meer gebruikt — veel Docker-installaties bewaren anders elke
+oude versie. Het eigen logboek van de container wordt door de compose-bestanden beperkt tot 3 × 10 MB *(v2.8.3)*.
 
 ### Bijwerken vanaf een versie ouder dan v1.44.0 — doe dit één keer
 

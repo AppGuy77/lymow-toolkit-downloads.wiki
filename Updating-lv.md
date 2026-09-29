@@ -114,7 +114,11 @@ tikai konteineru `lymow-toolkit`. Citādi atjauniniet to parastajā veidā:
 ```bash
 docker compose pull
 docker compose up -d
+docker image prune -f
 ```
+
+`docker image prune -f` noņem veco versiju attēlus, kurus vairs nekas neizmanto, — citādi daudzās Docker instalācijās
+saglabājas katra vecā versija. Paša konteinera žurnālu compose faili ierobežo līdz 3 × 10 MB *(v2.8.3)*.
 
 ### Atjaunināšana no versijas, kas vecāka par v1.44.0 — izdariet to vienreiz
 

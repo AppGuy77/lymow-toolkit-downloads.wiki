@@ -11,12 +11,28 @@ Se gennem plæneklipperens kamera, og kør den selv.
 ## Livekamera og kørsel 🧰
 
 Se livekameraet, og kør med et joystick på skærmen. **Pilene låses først op, når kameraet
-faktisk er live**, så du altid kan se, hvor du sender den hen. Drej din telefon — eller klik på
-knappen **⛶** på billedet på en computer — for en visning i fuld skærm med et lille positionskort.
-På telefoner er det telefonens **ægte fulde skærm** (browserens bjælker forsvinder; iPhone
-beder måske om ét tryk). Hvis telefonen forlader fuld skærm — tastatur, notifikation, et
-tilfældigt swipe — bringer en centreret **⛶**-knap på billedet dig direkte tilbage. Trykker du på
-**✕ Afslut**, forbliver den ude, indtil du drejer igen eller selv trykker på **⛶**.
+faktisk er live**, så du altid kan se, hvor du sender den hen. Drej din telefon —
+eller klik på knappen **⛶** på billedet på en computer — for en visning i fuld skærm med et lille
+positionskort.
+
+- **På en telefon** er det telefonens **ægte fulde skærm** (browserens bjælker forsvinder; en iPhone bruger sidens eget
+  fuldskærmslayout). Holder du telefonen lodret, lægges visningen på tværs, klar til at du drejer telefonen. Hvis telefonen
+  forlader fuld skærm — tastatur, notifikation, et tilfældigt swipe — bringer en **⛶**-knap ved siden af **✕ Afslut** dig
+  direkte tilbage. På en telefon slukker **✕ Afslut** også kameraet *(v2.8.3)*.
+- **På en computer** sætter knappen **⛶** browseren i **rigtig fuld skærm**; et kamera, der af sig selv fyldte vinduet,
+  går i rigtig fuld skærm ved dit første klik. **Esc** forlader fuld skærm, og den forbliver ude; **✕ Afslut** forlader den
+  også *(v2.8.3)*.
+- **Intet i vejen** *(v2.8.3)*: ingen knap sidder midt på billedet, og på en telefon sidder intet betjeningselement
+  under kameraudskæringen, de afrundede hjørner eller hjem-bjælken.
+
+**Betjening: ét joystick eller to** *(v2.8.3)*. Med **To joysticks** — standard på telefoner og tablets — kører venstre
+pind frem og tilbage, og højre pind drejer; hold begge for at køre i en bue. Slipper du den ene, kører den anden videre;
+slipper du begge, stopper plæneklipperen med det samme. **Ét joystick** er den runde pind (standard med mus).
+Både **Betjening** og **Størrelse på joystick** gemmes for hver type enhed, så en ændring på telefonen aldrig ændrer
+computeren.
+
+**Et forsinket billede sætter kørslen på pause** *(v2.8.3)*. Hvis kamerabilledet kommer mere end et par sekunder bagud, venter
+kørslen og knivene, indtil det har indhentet forsinkelsen, og skærmen siger det — du kører aldrig efter et gammelt billede.
 
 **På en telefon starter du kameraet ved at trykke på billedet** *(v2.7.1)*. I stedet for at rulle ned til en knap trykker du på kameraområdet — der står **tryk for at starte kameraet** — og det starter og går selv i fuld skærm i liggende format. Joysticket sidder altid oven på alt andet. **Det lille positionskort tilpasses din skærm**, lukkes med et tryk og åbnes igen fra **kort**-knappen i hjørnet, så det aldrig dækker joysticket eller knivknapperne.
 

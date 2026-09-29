@@ -114,7 +114,11 @@ aikavyöhykkeesi mukaan. Muuten päivitä se tavalliseen tapaan:
 ```bash
 docker compose pull
 docker compose up -d
+docker image prune -f
 ```
+
+`docker image prune -f` poistaa vanhojen versioiden levykuvat, joita mikään ei enää käytä — muuten monet Docker-asennukset säilyttävät
+jokaisen vanhan version. Compose-tiedostot rajoittavat kontin oman lokin kokoon 3 × 10 MB *(v2.8.3)*.
 
 ### Päivitys versiota v1.44.0 vanhemmasta versiosta — tee tämä kerran
 

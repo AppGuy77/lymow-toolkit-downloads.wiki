@@ -12,11 +12,26 @@ Vaata läbi niiduki kaamera ja juhi seda ise.
 
 Vaata otsekaamerat ja juhi ekraanil oleva juhtkangiga. **Nooled avanevad alles siis, kui kaamera
 tõesti töötab**, nii et näed alati, kuhu niidukit saadad. Keera telefoni — või klõpsa arvutis
-pildil nuppu **⛶** — et saada täisekraanivaade koos asukoha minikaardiga. Telefonis on see sinu
-telefoni **päris täisekraan** (brauseri ribad kaovad; iPhone võib paluda ühte puudutust). Kui
-telefon kaotab täisekraani — klaviatuur, teavitus, kogemata tehtud pühkimine — toob pildil olev
-keskele paigutatud nupp **⛶** su otse tagasi. Nupu **✕ Välju** vajutamine hoiab väljas seni,
-kuni keerad telefoni uuesti või vajutad ise nuppu **⛶**.
+pildil nuppu **⛶** — et saada täisekraanivaade koos asukoha minikaardiga.
+
+- **Telefonis** on see telefoni **päris täisekraan** (brauseri ribad kaovad; iPhone kasutab lehe enda
+  täisekraanipaigutust). Püsti hoides on vaade paigutatud külili, valmis selleks, et sa telefoni keeraksid. Kui telefon
+  kaotab täisekraani — klaviatuur, teavitus, kogemata tehtud pühkimine — toob nupu **✕ Välju** kõrval olev nupp **⛶**
+  su otse tagasi. Telefonis lülitab **✕ Välju** ka kaamera välja *(v2.8.3)*.
+- **Arvutis** viib nupp **⛶** brauseri **päris täisekraanile**; kaamera, mis täitis akna ise, läheb
+  päris täisekraanile sinu esimese klõpsuga. **Esc** väljub täisekraanist ja jääb sellest välja; ka **✕ Välju** väljub
+  *(v2.8.3)*.
+- **Miski ei jää ette** *(v2.8.3)*: ükski nupp ei asu pildi keskel ja telefonis ei asu ükski juhtnupp
+  kaamera väljalõike, ümarate nurkade ega avakuvariba all.
+
+**Juhtnupud: üks juhtkang või kaks** *(v2.8.3)*. Valikuga **Kaks juhtkangi** — telefonides ja tahvelarvutites vaikimisi — sõidab vasak
+kang edasi ja tagasi ning parem kang pöörab; hoia mõlemat, et sõita kaarega. Kui ühe lahti lased, jätkab teine
+sõitmist; mõlema lahti laskmine peatab niiduki kohe. **Üks juhtkang** on ümmargune kang (hiirega vaikimisi).
+Nii **Juhtnupud** kui ka **Juhtpuldi suurus** salvestatakse iga seadmeliigi jaoks eraldi, nii et muudatus telefonis ei muuda
+kunagi arvutit.
+
+**Hilinev pilt peatab sõitmise** *(v2.8.3)*. Kui kaamerapilt jääb rohkem kui mõne sekundi võrra maha, ootavad sõitmine ja
+terad, kuni see järele jõuab, ning ekraan ütleb seda — sa ei sõida kunagi vana pildi järgi.
 
 **Telefonis puuduta pilti, et kaamera käivitada** *(v2.7.1)*. Nupuni kerimise asemel puuduta kaameraala — sellel on kiri **puuduta kaamera käivitamiseks** — ning see käivitub ja läheb ise täisekraanile rõhtpaigutuses. Juhtkang jääb alati kõige peale. Asukoha **minikaart on sinu ekraani suurune**, sulgub puudutusega ja avaneb uuesti nurgas olevast **kaardi**nupust, nii et see ei kata kunagi juhtkangi ega terade nuppe.
 

@@ -119,7 +119,10 @@ reikėtų Docker lizdo (socket), o tai yra root teisės kompiuteryje. Atnaujinki
 ```bash
 docker compose pull
 docker compose up -d
+docker image prune -f      # removes the old versions' images nothing uses any more
 ```
+
+Compose failai apriboja konteinerio žurnalą iki 3 × 10 MB *(v2.8.3)*, todėl jis niekada neauga be ribų.
 
 Kad tai vyktų už jus, šalia paleiskite [Watchtower](https://containrrr.dev/watchtower/):
 

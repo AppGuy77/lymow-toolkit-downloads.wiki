@@ -13,10 +13,26 @@ Katso leikkurin kameran kautta ja aja sitä itse.
 Katso livekameraa ja aja näytöllä olevalla ohjaussauvalla. **Nuolet avautuvat vasta, kun
 kamera on oikeasti käynnissä**, joten näet aina, minne olet leikkuria lähettämässä. Käännä puhelin —
 tai napsauta kuvassa olevaa **⛶**-painiketta tietokoneella — saadaksesi koko näytön näkymän ja sijainnin
-pienoiskartan. Puhelimessa tämä on puhelimesi **aito koko näyttö** (selaimen palkit katoavat;
-iPhone saattaa pyytää yhtä napautusta). Jos puhelin poistuu koko näytön tilasta — näppäimistö, ilmoitus tai
-vahinkopyyhkäisy — kuvan keskellä oleva **⛶**-painike palauttaa sinut suoraan takaisin. **✕ Poistu**
--painikkeen painaminen pitää sinut poissa, kunnes käännät puhelimen uudelleen tai napautat itse **⛶**.
+pienoiskartan.
+
+- **Puhelimessa** tämä on puhelimesi **aito koko näyttö** (selaimen palkit katoavat; iPhone käyttää sivun omaa
+  koko näytön asettelua). Pystyssä pidettäessä näkymä asettuu sivuttain, valmiina siihen, että käännät puhelimen. Jos puhelin
+  poistuu koko näytön tilasta — näppäimistö, ilmoitus tai vahinkopyyhkäisy — **✕ Poistu** -painikkeen vieressä oleva **⛶**-painike
+  palauttaa sinut suoraan takaisin. Puhelimessa **✕ Poistu** myös sammuttaa kameran *(v2.8.3)*.
+- **Tietokoneella** **⛶**-painike vie selaimen **todelliseen koko näyttöön**; kamera, joka täytti ikkunan
+  itsestään, siirtyy todelliseen koko näyttöön ensimmäisellä napsautuksellasi. **Esc** poistuu koko näytöstä, eikä se palaa
+  itsestään; myös **✕ Poistu** poistuu siitä *(v2.8.3)*.
+- **Mikään ei ole tiellä** *(v2.8.3)*: kuvan keskellä ei ole yhtään painiketta, eikä puhelimessa mikään säädin jää
+  kameran loven, pyöristettyjen kulmien tai kotipalkin alle.
+
+**Ohjaimet: yksi sauva tai kaksi** *(v2.8.3)*. **Kaksi sauvaa** -tilassa — oletus puhelimissa ja tableteissa — vasen
+sauva ajaa eteen- ja taaksepäin ja oikea sauva kääntää; ohjaa molemmilla yhtä aikaa, niin leikkuri ajaa kaarta. Kun päästät irti
+yhdestä, toinen jatkaa ajamista; kun päästät irti molemmista, leikkuri pysähtyy heti. **Yksi sauva** on pyöreä ohjaussauva
+(oletus hiirellä). Sekä **Ohjaimet** että **Ohjaimen koko** tallennetaan kullekin laitetyypille erikseen, joten puhelimessa
+tehty muutos ei koskaan muuta tietokoneen asetuksia.
+
+**Myöhässä oleva kuva keskeyttää ajamisen** *(v2.8.3)*. Jos kameran kuva jää yli muutaman sekunnin jälkeen, ajaminen ja
+terät odottavat, kunnes kuva on taas ajan tasalla, ja näyttö kertoo siitä — et koskaan aja vanhan kuvan varassa.
 
 **Käynnistä kamera puhelimessa koskettamalla kuvaa** *(v2.7.1)*. Sen sijaan, että vierittäisit painikkeen luo, napauta kamera-aluetta — siinä lukee **käynnistä kamera napauttamalla** — ja se käynnistyy ja siirtyy itse koko näyttöön vaaka-asennossa. Ohjaussauva on aina kaiken muun päällä. Sijainnin **pienoiskartta on mitoitettu näyttösi mukaan**, sulkeutuu napautuksella ja avautuu uudelleen kulmassa olevasta **kartta**-painikkeesta, joten se ei koskaan peitä ohjaussauvaa tai teräpainikkeita.
 

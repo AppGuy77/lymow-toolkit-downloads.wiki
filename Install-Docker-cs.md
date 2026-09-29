@@ -119,7 +119,10 @@ by potřeboval socket Dockeru, což na hostiteli znamená práva root. Aktualizu
 ```bash
 docker compose pull
 docker compose up -d
+docker image prune -f      # removes the old versions' images nothing uses any more
 ```
+
+Soubory compose omezují protokol kontejneru na 3 × 10 MB *(v2.8.3)*, takže nikdy neroste bez omezení.
 
 Chcete-li, aby se to dělo automaticky, spusťte vedle něj [Watchtower](https://containrrr.dev/watchtower/):
 

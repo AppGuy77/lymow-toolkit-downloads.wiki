@@ -119,7 +119,10 @@ būtu vajadzīga Docker ligzda, kas uz resursdatora ir root. Atjauniniet to ar:
 ```bash
 docker compose pull
 docker compose up -d
+docker image prune -f      # removes the old versions' images nothing uses any more
 ```
+
+Compose faili ierobežo konteinera žurnālu līdz 3 × 10 MB *(v2.8.3)*, tāpēc tas nekad neaug bez ierobežojuma.
 
 Lai tas notiktu automātiski, blakus tam darbiniet [Watchtower](https://containrrr.dev/watchtower/):
 

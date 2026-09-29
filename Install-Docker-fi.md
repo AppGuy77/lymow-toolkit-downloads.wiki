@@ -119,7 +119,10 @@ vaatisi Docker-socketin, joka on root-tasoinen isäntäkoneella. Päivitä se ko
 ```bash
 docker compose pull
 docker compose up -d
+docker image prune -f      # removes the old versions' images nothing uses any more
 ```
+
+Compose-tiedostot rajoittavat kontin lokin kokoon 3 × 10 MB *(v2.8.3)*, joten se ei koskaan kasva rajatta.
 
 Jos haluat sen tapahtuvan puolestasi, aja [Watchtower](https://containrrr.dev/watchtower/) sen rinnalla:
 

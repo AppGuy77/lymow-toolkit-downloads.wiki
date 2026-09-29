@@ -13,10 +13,26 @@ Regardez à travers la caméra de la tondeuse et pilotez-la vous-même.
 Regardez la caméra en direct et pilotez avec un joystick à l'écran. Les **flèches ne se débloquent qu'une fois la
 caméra réellement en direct**, pour que vous voyiez toujours où vous l'envoyez. Tournez votre téléphone —
 ou cliquez sur le bouton **⛶** sur l'image depuis un ordinateur — pour une vue plein écran avec une mini-carte
-de position. Sur téléphone, c'est le **vrai plein écran** de votre appareil (les barres du navigateur disparaissent ;
-l'iPhone peut demander une touche). Si le téléphone sort du plein écran — clavier, notification, un
-glissement accidentel — un bouton **⛶** centré sur l'image vous y ramène directement. Appuyer sur
-**✕ Quitter** vous en laisse sorti jusqu'à ce que vous tourniez à nouveau l'appareil ou touchiez **⛶** vous-même.
+de position.
+
+- **Sur un téléphone**, c'est le **vrai plein écran** du téléphone (les barres du navigateur disparaissent ; un iPhone utilise la mise en page
+  plein écran propre à la page). Si vous le tenez à la verticale, la vue s'affiche pivotée, prête pour que vous tourniez le téléphone. Si le téléphone
+  sort du plein écran — clavier, notification, un glissement accidentel — un bouton **⛶** à côté de **✕ Quitter** vous y ramène
+  directement. Sur un téléphone, **✕ Quitter** éteint aussi la caméra *(v2.8.3)*.
+- **Sur un ordinateur**, le bouton **⛶** met le navigateur en **vrai plein écran** ; une caméra qui remplissait la fenêtre d'elle-même
+  passe en vrai plein écran à votre premier clic. **Esc** quitte le plein écran et vous en laisse sorti ; **✕ Quitter** en sort aussi
+  *(v2.8.3)*.
+- **Rien ne gêne** *(v2.8.3)* : aucun bouton ne se trouve au milieu de l'image, et sur un téléphone aucune commande ne se trouve
+  sous l'encoche de la caméra, dans les coins arrondis ou sur la barre d'accueil.
+
+**Commandes : un joystick ou deux** *(v2.8.3)*. Avec **Deux joysticks** — le choix par défaut sur téléphone et tablette — le joystick
+gauche fait avancer et reculer et le joystick droit fait tourner ; maintenez les deux pour décrire une courbe. Lâcher l'un laisse l'autre
+piloter ; lâcher les deux arrête la tondeuse immédiatement. **Un joystick** correspond au joystick rond (le choix par défaut avec une souris).
+**Commandes** et **Taille du contrôleur** sont tous deux enregistrés pour chaque type d'appareil, si bien qu'un changement sur le téléphone ne touche
+jamais aux réglages de l'ordinateur.
+
+**Une image en retard met le pilotage en pause** *(v2.8.3)*. Si l'image de la caméra prend plus de quelques secondes de retard, le pilotage et
+les lames attendent qu'elle rattrape son retard, et l'écran l'indique — vous ne pilotez jamais sur une image ancienne.
 
 **Sur un téléphone, touchez l'image pour démarrer la caméra** *(v2.7.1)*. Au lieu de faire défiler jusqu'à un bouton,
 touchez la zone de la caméra — elle affiche **touchez pour démarrer la caméra** — et elle démarre et passe en plein écran en

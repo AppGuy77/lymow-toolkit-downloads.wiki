@@ -114,7 +114,11 @@ jūsų laiko juostoje. Kitu atveju atnaujinkite įprastu būdu:
 ```bash
 docker compose pull
 docker compose up -d
+docker image prune -f
 ```
+
+`docker image prune -f` pašalina senų versijų atvaizdus, kurių niekas nebenaudoja — kitaip daugelis Docker sąrankų
+saugo kiekvieną seną versiją. Paties konteinerio žurnalą compose failai apriboja iki 3 × 10 MB *(v2.8.3)*.
 
 ### Atnaujinimas iš versijos, senesnės nei v1.44.0 — atlikite tai vieną kartą
 

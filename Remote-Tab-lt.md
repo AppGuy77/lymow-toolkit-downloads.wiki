@@ -13,10 +13,26 @@ Stebėkite vaizdą per vejapjovės kamerą ir vairuokite ją patys.
 Stebėkite tiesioginį kameros vaizdą ir vairuokite ekrano vairalazde. **Rodyklės atsirakina tik tada, kai
 kamera iš tikrųjų veikia**, todėl visada matote, kur ją siunčiate. Pasukite telefoną —
 arba kompiuteryje spustelėkite mygtuką **⛶** ant vaizdo — kad matytumėte vaizdą per visą ekraną su padėties
-mini žemėlapiu. Telefonuose tai yra jūsų telefono **tikrasis viso ekrano režimas** (naršyklės juostos dingsta;
-iPhone gali paprašyti vieno bakstelėjimo). Jei telefonas išeina iš viso ekrano režimo — klaviatūra, pranešimas ar
-atsitiktinis brūkštelėjimas — vaizdo centre esantis mygtukas **⛶** grąžins jus tiesiai atgal. Paspaudus
-**✕ Išeiti**, liekama išėjus tol, kol vėl pasuksite telefoną arba patys bakstelėsite **⛶**.
+mini žemėlapiu.
+
+- **Telefone** tai yra telefono **tikrasis viso ekrano režimas** (naršyklės juostos dingsta; iPhone naudoja paties puslapio
+  viso ekrano išdėstymą). Laikant telefoną stačiai, vaizdas išdėstomas gulsčiai, paruoštas, kad pasuktumėte telefoną. Jei telefonas
+  išeina iš viso ekrano režimo — klaviatūra, pranešimas, atsitiktinis brūkštelėjimas — mygtukas **⛶** šalia **✕ Išeiti** grąžina jus
+  tiesiai atgal. Telefone **✕ Išeiti** taip pat išjungia kamerą *(v2.8.3)*.
+- **Kompiuteryje** mygtukas **⛶** perjungia naršyklę į **tikrąjį viso ekrano režimą**; kamera, kuri pati užpildė langą,
+  pereina į tikrąjį viso ekrano režimą jums pirmą kartą spustelėjus. **Esc** išjungia viso ekrano režimą, ir jis lieka išjungtas; **✕ Išeiti** taip pat iš jo
+  išeina *(v2.8.3)*.
+- **Niekas netrukdo** *(v2.8.3)*: vaizdo viduryje nėra jokio mygtuko, o telefone joks valdiklis nėra po kameros
+  išpjova, suapvalintais kampais ar pagrindinio ekrano juosta.
+
+**Valdikliai: viena vairasvirtė ar dvi** *(v2.8.3)*. Pasirinkus **Dvi vairasvirtės** — numatytąjį nustatymą telefonuose ir planšetėse — kairioji
+svirtis valdo važiavimą pirmyn ir atgal, o dešinioji — posūkius; laikykite abi, kad važiuotumėte lanku. Atleidus vieną, vejapjovė toliau
+važiuoja pagal kitą; atleidus abi, vejapjovė iškart sustoja. **Viena vairasvirtė** yra apvali svirtis (numatytoji su pele).
+Ir **Valdikliai**, ir **Valdiklio dydis** išsaugomi kiekvienai įrenginio rūšiai, todėl pakeitimas telefone niekada nepakeičia
+kompiuterio nustatymų.
+
+**Vėluojantis vaizdas pristabdo vairavimą** *(v2.8.3)*. Jei kameros vaizdas atsilieka daugiau nei keliomis sekundėmis, vairavimas ir
+peiliai laukia, kol jis pasivys, ir ekrane apie tai pranešama — niekada nevairuojate pagal seną vaizdą.
 
 **Telefone bakstelėkite vaizdą, kad paleistumėte kamerą** *(v2.7.1)*. Užuot slinkę iki mygtuko, bakstelėkite kameros sritį — joje rašoma **bakstelėkite, kad paleistumėte kamerą** — ir ji pati pasileidžia bei pereina į viso ekrano režimą gulsčioje padėtyje. Vairalazdė visada yra virš visko kito. Padėties **mini žemėlapis pritaikytas jūsų ekrano dydžiui**, užsidaro bakstelėjus ir vėl atsidaro paspaudus **žemėlapio** mygtuką kampe, todėl niekada neuždengia vairalazdės ar peilių mygtukų.
 

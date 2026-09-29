@@ -93,7 +93,11 @@ nel tuo fuso orario. Altrimenti aggiornalo nel modo consueto:
 ```bash
 docker compose pull
 docker compose up -d
+docker image prune -f
 ```
+
+`docker image prune -f` rimuove le immagini delle vecchie versioni che non usa più nessuno — altrimenti molte installazioni Docker conservano ogni
+vecchia versione. Il log del container stesso è limitato a 3 × 10 MB dai file compose *(v2.8.3)*.
 
 ### Aggiornare da una versione più vecchia della v1.44.0 — da fare una volta sola
 

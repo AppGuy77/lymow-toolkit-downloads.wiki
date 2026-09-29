@@ -119,7 +119,10 @@ lui faudrait le socket Docker, c'est-à-dire root sur l'hôte. Mettez-le à jour
 ```bash
 docker compose pull
 docker compose up -d
+docker image prune -f      # removes the old versions' images nothing uses any more
 ```
+
+Les fichiers compose limitent le journal du conteneur à 3 × 10 MB *(v2.8.3)*, il ne grossit donc jamais indéfiniment.
 
 Pour que cela se fasse à votre place, lancez [Watchtower](https://containrrr.dev/watchtower/) à côté :
 

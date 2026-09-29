@@ -13,10 +13,26 @@ Schau durch die Kamera des Mähers und fahre ihn selbst.
 Sieh dir die Live-Kamera an und fahre mit einem Joystick auf dem Bildschirm. Die **Pfeile werden erst freigegeben,
 wenn die Kamera tatsächlich live ist**, damit du immer siehst, wohin du ihn schickst. Dreh dein Handy —
 oder klick am Computer auf die **⛶**-Schaltfläche auf dem Bild — für eine Vollbildansicht mit einer
-Positions-Mini-Karte. Auf dem Handy ist das das **echte Vollbild** deines Handys (die Browserleisten verschwinden;
-das iPhone fragt eventuell nach einem Tipp). Verlässt das Handy das Vollbild — Tastatur, Benachrichtigung, ein
-versehentliches Wischen —, bringt dich eine mittig platzierte **⛶**-Schaltfläche auf dem Bild direkt zurück. Nach
-**✕ Beenden** bleibt es draußen, bis du wieder drehst oder selbst auf **⛶** tippst.
+Positions-Mini-Karte.
+
+- **Auf dem Handy** ist das das **echte Vollbild** deines Handys (die Browserleisten verschwinden; ein iPhone nutzt das
+  eigene Vollbild-Layout der Seite). Hältst du das Handy hochkant, wird die Ansicht quer dargestellt — bereit, sobald du
+  es drehst. Verlässt das Handy das Vollbild — Tastatur, Benachrichtigung, ein versehentliches Wischen —, bringt dich eine
+  **⛶**-Schaltfläche neben **✕ Beenden** direkt zurück. Auf dem Handy schaltet **✕ Beenden** außerdem die Kamera aus *(v2.8.3)*.
+- **Am Computer** versetzt die **⛶**-Schaltfläche den Browser in **echtes Vollbild**; eine Kamera, die das Fenster von
+  selbst ausgefüllt hat, geht bei deinem ersten Klick in echtes Vollbild. **Esc** verlässt das Vollbild und bleibt draußen;
+  **✕ Beenden** verlässt es ebenfalls *(v2.8.3)*.
+- **Nichts im Weg** *(v2.8.3)*: Keine Schaltfläche sitzt mitten im Bild, und auf dem Handy sitzt kein Bedienelement
+  unter der Kameraaussparung, den abgerundeten Ecken oder der Home-Leiste.
+
+**Steuerung: ein Joystick oder zwei** *(v2.8.3)*. Mit **Zwei Joysticks** — der Standard auf Handys und Tablets — fährt der
+linke Stick vor und zurück, und der rechte lenkt; hältst du beide, fährst du einen Bogen. Lässt du einen los, fährt der andere
+weiter; lässt du beide los, hält der Mäher sofort an. **Ein Joystick** ist der runde Stick (der Standard bei Bedienung mit der Maus).
+**Steuerung** und **Steuerkreuz-Größe** werden beide für jede Geräteart gespeichert, sodass eine Änderung am Handy nie
+den Computer verändert.
+
+**Ein verspätetes Bild pausiert das Fahren** *(v2.8.3)*. Hinkt das Kamerabild mehr als ein paar Sekunden hinterher, warten
+Fahren und Messer, bis es aufgeholt hat, und der Bildschirm sagt es dir — du fährst nie nach einem alten Bild.
 
 **Tippe auf dem Handy auf das Bild, um die Kamera zu starten** *(v2.7.1)*. Statt zu einer Schaltfläche zu scrollen, tippst du auf den Kamerabereich — dort steht **Zum Starten der Kamera tippen** — und sie startet und geht von selbst ins Vollbild im Querformat. Der Joystick liegt immer über allem anderen. Die Positions-**Mini-Karte ist auf deinen Bildschirm angepasst**, schließt sich mit einem Tipp und öffnet sich wieder über die **Karten**-Schaltfläche in der Ecke, sodass sie nie den Joystick oder die Messer-Schaltflächen verdeckt.
 

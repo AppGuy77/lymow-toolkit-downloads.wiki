@@ -115,7 +115,11 @@ időzónája szerint hajnali 3:00-kor. Egyébként a szokásos módon frissítse
 ```bash
 docker compose pull
 docker compose up -d
+docker image prune -f
 ```
+
+A `docker image prune -f` eltávolítja a régi verziók olyan image-eit, amelyeket már semmi sem használ — sok Docker-telepítés
+különben minden régi verziót megtart. Magának a konténernek a naplóját a compose-fájlok 3 × 10 MB-ra korlátozzák *(v2.8.3)*.
 
 ### Frissítés v1.44.0-nál régebbi verzióról – ezt egyszer kell megtenni
 

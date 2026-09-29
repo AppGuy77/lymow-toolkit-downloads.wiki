@@ -105,7 +105,10 @@ Toolkittet viser en ⚠️, når der er en ny version, men en container kan ikke
 ```bash
 docker compose pull
 docker compose up -d
+docker image prune -f      # removes the old versions' images nothing uses any more
 ```
+
+Compose-filerne begrænser containerens log til 3 × 10 MB *(v2.8.3)*, så den aldrig vokser uden grænse.
 
 Vil du have det gjort automatisk, så kør [Watchtower](https://containrrr.dev/watchtower/) ved siden af:
 

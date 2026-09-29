@@ -119,7 +119,10 @@ zou de Docker-socket voor nodig zijn, en die is root op de host. Werk hem bij me
 ```bash
 docker compose pull
 docker compose up -d
+docker image prune -f      # removes the old versions' images nothing uses any more
 ```
+
+De compose-bestanden beperken het logboek van de container tot 3 × 10 MB *(v2.8.3)*, zodat het nooit onbeperkt groeit.
 
 Wil je dat dit automatisch gebeurt, draai dan [Watchtower](https://containrrr.dev/watchtower/) ernaast:
 

@@ -119,7 +119,10 @@ oleks vaja Dockeri soklit, mis on hostmasinas root. Uuenda seda käskudega:
 ```bash
 docker compose pull
 docker compose up -d
+docker image prune -f      # removes the old versions' images nothing uses any more
 ```
+
+Compose-failid piiravad konteineri logi mahuga 3 × 10 MB *(v2.8.3)*, nii et see ei kasva kunagi piiramatult.
 
 Et see sinu eest ära tehtaks, käita selle kõrval [Watchtowerit](https://containrrr.dev/watchtower/):
 

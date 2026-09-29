@@ -13,10 +13,26 @@ Veja através da câmara do robô e conduza-o você mesmo.
 Veja a câmara em direto e conduza com um joystick no ecrã. As **setas só ficam disponíveis quando a
 câmara está mesmo em direto**, para que veja sempre para onde o está a mandar. Rode o seu telemóvel —
 ou clique no botão **⛶** sobre a imagem num computador — para uma vista em ecrã inteiro com um minimapa
-de posição. Nos telemóveis, trata-se do **verdadeiro ecrã inteiro** do seu telemóvel (as barras do navegador
-desaparecem; o iPhone pode pedir um toque). Se o telemóvel sair do ecrã inteiro — teclado, notificação, um
-deslize acidental — um botão **⛶** centrado na imagem leva-o diretamente de volta. Premir
-**✕ Sair** mantém-no fora até voltar a rodar o telemóvel ou tocar em **⛶** você mesmo.
+de posição.
+
+- **Num telemóvel** trata-se do **verdadeiro ecrã inteiro** do telemóvel (as barras do navegador desaparecem; o iPhone usa
+  o esquema de ecrã inteiro da própria página). Com o telemóvel na vertical, a vista é disposta de lado, pronta para quando
+  rodar o telemóvel. Se o telemóvel sair do ecrã inteiro — teclado, notificação, um deslize acidental — um botão **⛶** ao
+  lado de **✕ Sair** leva-o diretamente de volta. Num telemóvel, **✕ Sair** também desliga a câmara *(v2.8.3)*.
+- **Num computador** o botão **⛶** coloca o navegador em **ecrã inteiro real**; uma câmara que, por si só, preenchia a
+  janela passa a ecrã inteiro real ao seu primeiro clique. **Esc** sai do ecrã inteiro e não volta a entrar; **✕ Sair**
+  também sai *(v2.8.3)*.
+- **Nada a atrapalhar** *(v2.8.3)*: nenhum botão fica no meio da imagem e, num telemóvel, nenhum controlo fica
+  por baixo do recorte da câmara, dos cantos arredondados ou da barra de início.
+
+**Controlos: um joystick ou dois** *(v2.8.3)*. Com **Dois joysticks** — a predefinição em telemóveis e tablets — o manípulo
+esquerdo conduz para a frente e para trás e o direito vira; segure ambos para descrever um arco. Se soltar um, o outro
+continua a conduzir; se soltar ambos, o robô para de imediato. **Um joystick** é o manípulo redondo (a predefinição com um rato).
+Tanto **Controlos** como **Tamanho do comando** são guardados para cada tipo de dispositivo, por isso uma alteração no
+telemóvel nunca altera o computador.
+
+**Uma imagem atrasada põe a condução em pausa** *(v2.8.3)*. Se a imagem da câmara ficar mais de alguns segundos atrasada,
+a condução e as lâminas esperam até ela recuperar o atraso, e o ecrã indica-o — nunca conduz com base numa imagem antiga.
 
 **Num telemóvel, toque na imagem para iniciar a câmara** *(v2.7.1)*. Em vez de percorrer até um botão,
 toque na zona da câmara — diz **toque para iniciar a câmara** — e ela arranca e passa a ecrã inteiro na

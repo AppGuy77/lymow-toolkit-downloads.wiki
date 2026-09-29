@@ -13,10 +13,26 @@ Mira a través de la cámara del robot y condúcelo tú mismo.
 Mira la cámara en directo y conduce con un joystick en pantalla. Las **flechas solo se desbloquean cuando la
 cámara está realmente en directo**, así que siempre puedes ver adónde lo mandas. Gira el móvil —
 o pulsa el botón **⛶** sobre la imagen en un ordenador — para una vista a pantalla completa con un minimapa
-de posición. En el móvil es la **pantalla completa real** de tu teléfono (las barras del navegador desaparecen;
-el iPhone puede pedir un toque). Si el móvil sale de pantalla completa — teclado, notificación, un
-deslizamiento accidental — un botón **⛶** centrado sobre la imagen te devuelve directamente. Pulsar
-**✕ Salir** te mantiene fuera hasta que vuelvas a girar el móvil o toques **⛶** tú mismo.
+de posición.
+
+- **En un móvil** es la **pantalla completa real** del teléfono (las barras del navegador desaparecen; un iPhone usa el diseño
+  a pantalla completa propio de la página). Si lo sostienes en vertical, la vista se coloca de lado, lista para que gires el móvil. Si el móvil
+  sale de pantalla completa — teclado, notificación, un deslizamiento accidental — un botón **⛶** junto a **✕ Salir** te devuelve
+  directamente. En un móvil, **✕ Salir** también apaga la cámara *(v2.8.3)*.
+- **En un ordenador** el botón **⛶** pone el navegador en **pantalla completa real**; una cámara que llenaba la ventana por
+  sí sola pasa a pantalla completa real con tu primer clic. **Esc** sale de la pantalla completa y se queda fuera; **✕ Salir** también sale
+  *(v2.8.3)*.
+- **Nada estorba** *(v2.8.3)*: ningún botón queda en medio de la imagen y, en un móvil, ningún control queda
+  bajo la muesca de la cámara, las esquinas redondeadas ni la barra de inicio.
+
+**Controles: uno o dos joysticks** *(v2.8.3)*. Con **Dos joysticks** — lo predeterminado en móviles y tabletas — la palanca
+izquierda avanza y retrocede y la derecha gira; mantén las dos para trazar una curva. Si sueltas una, la otra sigue
+conduciendo; si sueltas las dos, el robot se detiene al instante. **Un joystick** es la palanca redonda (lo predeterminado con ratón).
+Tanto **Controles** como **Tamaño del mando** se guardan por tipo de dispositivo, así que un cambio en el móvil nunca cambia
+el del ordenador.
+
+**Una imagen con retraso pausa la conducción** *(v2.8.3)*. Si la imagen de la cámara va más de unos segundos con retraso, la conducción y
+las cuchillas esperan hasta que se ponga al día, y la pantalla lo indica — nunca conduces con una imagen antigua.
 
 **En el móvil, toca la imagen para iniciar la cámara** *(v2.7.1)*. En lugar de desplazarte hasta un botón, toca la zona de la cámara — dice **toca para iniciar la cámara** — y arranca y pasa a pantalla completa en horizontal por sí sola. El joystick siempre queda por encima de todo lo demás. El **minimapa de posición se ajusta al tamaño de tu pantalla**, se cierra con un toque y se vuelve a abrir desde el botón del **mapa** de la esquina, así que nunca tapa el joystick ni los botones de las cuchillas.
 

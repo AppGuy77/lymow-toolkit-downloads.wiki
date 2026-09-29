@@ -10,7 +10,28 @@ Nézzen bele a fűnyíró kamerájába, és vezesse Ön maga.
 
 ## Élő kamera és vezetés 🧰
 
-Nézze az élő kamerát, és vezessen a képernyőn megjelenő botkormánnyal. A **nyilak csak akkor oldódnak fel, amikor a kamera valóban él**, így mindig látja, hová küldi a gépet. Fordítsa el a telefonját – vagy számítógépen kattintson a képen lévő **⛶** gombra – a teljes képernyős nézethez, pozíció-minitérképpel. Telefonon ez a telefon **valódi teljes képernyője** (a böngésző sávjai eltűnnek; az iPhone kérhet egy koppintást). Ha a telefon kilép a teljes képernyőből – billentyűzet, értesítés, egy véletlen húzás miatt –, a képen középen megjelenő **⛶** gomb azonnal visszahozza. A **✕ Kilépés** megnyomása után addig marad kint, amíg újra el nem fordítja a telefont, vagy maga nem koppint a **⛶** gombra.
+Nézze az élő kamerát, és vezessen a képernyőn megjelenő botkormánnyal. A **nyilak csak akkor oldódnak fel, amikor a
+kamera valóban él**, így mindig látja, hová küldi a gépet. Fordítsa el a telefonját – vagy számítógépen kattintson a képen
+lévő **⛶** gombra – a teljes képernyős nézethez, pozíció-minitérképpel.
+
+- **Telefonon** ez a telefon **valódi teljes képernyője** (a böngésző sávjai eltűnnek; az iPhone az oldal saját
+  teljes képernyős elrendezését használja). Ha függőlegesen tartja, a nézet fekvő elrendezésben jelenik meg, készen arra,
+  hogy elfordítsa a telefont. Ha a telefon kilép a teljes képernyőből – billentyűzet, értesítés, egy véletlen húzás miatt –,
+  a **✕ Kilépés** melletti **⛶** gomb azonnal visszahozza. Telefonon a **✕ Kilépés** a kamerát is kikapcsolja *(v2.8.3)*.
+- **Számítógépen** a **⛶** gomb **valódi teljes képernyőre** váltja a böngészőt; az ablakot magától kitöltő kamera
+  az első kattintásra valódi teljes képernyőre vált. Az **Esc** kilép a teljes képernyőből, és kint is marad; a **✕ Kilépés**
+  szintén kilép *(v2.8.3)*.
+- **Semmi sincs útban** *(v2.8.3)*: a kép közepén nincs gomb, telefonon pedig egyetlen vezérlő sem kerül
+  a kamerakivágás, a lekerekített sarkok vagy a kezdőképernyő-sáv alá.
+
+**Vezérlés: egy vagy két joystick** *(v2.8.3)*. **Két joystick** esetén — telefonon és táblagépen ez az alapértelmezés — a bal
+kar előre és hátra vezet, a jobb kar fordít; mindkettőt tartva a fűnyíró ívben halad. Ha az egyiket elengedi, a másik tovább
+vezet; ha mindkettőt elengedi, a fűnyíró azonnal megáll. Az **Egy joystick** a kerek kar (egérrel ez az alapértelmezés).
+A **Vezérlés** és a **Vezérlő mérete** is eszköztípusonként mentődik, így a telefonon végzett módosítás soha nem változtat
+a számítógépen.
+
+**A késve érkező kép szünetelteti a vezetést** *(v2.8.3)*. Ha a kamerakép néhány másodpercnél többet késik, a vezetés és
+a kések várnak, amíg be nem hozza a lemaradást, és ezt a képernyő ki is írja — soha nem vezet régi kép alapján.
 
 **Telefonon koppintson a képre a kamera elindításához** *(v2.7.1)*. Ahelyett, hogy egy gombig kellene görgetnie, koppintson a kamera területére – ahol a **koppintson a kamera indításához** felirat olvasható –, és a kamera magától elindul, és fekvő tájolásban teljes képernyőre vált. A botkormány mindig minden más fölött ül. A pozíció-**minitérkép a képernyőjéhez van méretezve**, egy koppintással bezárul, és a sarokban lévő **térkép** gombbal nyílik újra, így soha nem takarja el a botkormányt vagy a késgombokat.
 

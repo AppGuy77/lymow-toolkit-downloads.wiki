@@ -119,7 +119,10 @@ potreboval Docker socket, čo je na hostiteľovi root. Aktualizujte ho takto:
 ```bash
 docker compose pull
 docker compose up -d
+docker image prune -f      # removes the old versions' images nothing uses any more
 ```
+
+Súbory compose obmedzujú protokol kontajnera na 3 × 10 MB *(v2.8.3)*, takže nikdy nerastie bez obmedzenia.
 
 Ak to má prebiehať automaticky, spustite popri ňom [Watchtower](https://containrrr.dev/watchtower/):
 

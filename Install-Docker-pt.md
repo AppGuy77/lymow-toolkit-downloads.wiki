@@ -118,7 +118,10 @@ exigiria o socket do Docker, que é root no anfitrião. Atualize-o com:
 ```bash
 docker compose pull
 docker compose up -d
+docker image prune -f      # removes the old versions' images nothing uses any more
 ```
+
+Os ficheiros compose limitam o registo do contentor a 3 × 10 MB *(v2.8.3)*, por isso nunca cresce sem limite.
 
 Para que isso aconteça automaticamente, execute o [Watchtower](https://containrrr.dev/watchtower/) ao lado dele:
 

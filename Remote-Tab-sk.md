@@ -10,7 +10,29 @@ Sledujte dianie cez kameru kosačky a riaďte ju sami.
 
 ## Živá kamera a jazda 🧰
 
-Sledujte živú kameru a jazdite pomocou joysticku na obrazovke. **Šípky sa odomknú až vtedy, keď kamera skutočne beží naživo**, takže vždy vidíte, kam kosačku posielate. Otočte telefón — alebo na počítači kliknite na obrázku na tlačidlo **⛶** — pre zobrazenie na celú obrazovku s minimapou polohy. Na telefónoch je to **skutočné zobrazenie na celú obrazovku** vášho telefónu (lišty prehliadača zmiznú; iPhone si môže vyžiadať jedno klepnutie). Ak telefón celú obrazovku opustí — klávesnica, upozornenie, náhodné potiahnutie — vycentrované tlačidlo **⛶** na obrázku vás okamžite vráti späť. Stlačením **✕ Skončiť** zostanete mimo, kým znova neotočíte telefón alebo sami neklepnete na **⛶**.
+Sledujte živú kameru a jazdite pomocou joysticku na obrazovke. **Šípky sa odomknú až vtedy, keď
+kamera skutočne beží naživo**, takže vždy vidíte, kam kosačku posielate. Otočte telefón —
+alebo na počítači kliknite na tlačidlo **⛶** na obraze — pre zobrazenie na celú obrazovku s minimapou
+polohy.
+
+- **Na telefóne** je to **skutočné zobrazenie na celú obrazovku** telefónu (lišty prehliadača zmiznú; iPhone použije vlastné
+  celoobrazovkové rozloženie stránky). Keď telefón držíte na výšku, zobrazenie je rozložené na šírku, pripravené na to, aby ste telefón otočili. Ak telefón
+  celú obrazovku opustí — klávesnica, upozornenie, náhodné potiahnutie — tlačidlo **⛶** vedľa **✕ Ukončiť** vás
+  okamžite vráti späť. Na telefóne **✕ Ukončiť** zároveň vypne kameru *(v2.8.3)*.
+- **Na počítači** tlačidlo **⛶** prepne prehliadač do **skutočného zobrazenia na celú obrazovku**; kamera, ktorá sama vyplnila
+  okno, prejde na skutočnú celú obrazovku pri vašom prvom kliknutí. **Esc** celú obrazovku opustí a zostanete mimo nej; **✕ Ukončiť** ju
+  opustí tiež *(v2.8.3)*.
+- **Nič neprekáža** *(v2.8.3)*: v strede obrazu nie je žiadne tlačidlo a na telefóne nie je žiadny ovládací prvok
+  pod výrezom kamery, zaoblenými rohmi ani lištou Domov.
+
+**Ovládacie prvky: jeden joystick alebo dva** *(v2.8.3)*. Pri voľbe **Dva joysticky** — predvolenej na telefónoch a tabletoch — ľavá
+páčka riadi jazdu vpred a vzad a pravá páčka otáča; podržaním oboch jazdíte po oblúku. Keď jednu pustíte, druhá riadi
+ďalej; keď pustíte obe, kosačka sa okamžite zastaví. **Jeden joystick** je okrúhla páčka (predvolená pri myši).
+**Ovládacie prvky** aj **Veľkosť ovládača** sa ukladajú pre každý druh zariadenia, takže zmena na telefóne nikdy nezmení
+nastavenie na počítači.
+
+**Oneskorený obraz pozastaví jazdu** *(v2.8.3)*. Ak obraz z kamery zaostane o viac ako niekoľko sekúnd, jazda aj
+nože počkajú, kým obraz znova nebude aktuálny, a obrazovka to oznámi — nikdy nejazdíte podľa starého obrazu.
 
 **Na telefóne spustíte kameru ťuknutím na obrázok** *(v2.7.1)*. Namiesto posúvania k tlačidlu ťuknite na oblasť kamery — je na nej nápis **ťuknutím spustíte kameru** — a kamera sa sama spustí a prejde na celú obrazovku na šírku. Joystick vždy sedí nad všetkým ostatným. **Minimapa polohy má veľkosť podľa vašej obrazovky**, zatvorí sa ťuknutím a znova sa otvorí tlačidlom **mapy** v rohu, takže nikdy nezakrýva joystick ani tlačidlá nožov.
 

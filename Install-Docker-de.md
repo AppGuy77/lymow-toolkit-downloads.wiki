@@ -117,7 +117,10 @@ dafür bräuchte er den Docker-Socket, und der ist root auf dem Host. Aktualisie
 ```bash
 docker compose pull
 docker compose up -d
+docker image prune -f      # removes the old versions' images nothing uses any more
 ```
+
+Die Compose-Dateien begrenzen das Log des Containers auf 3 × 10 MB *(v2.8.3)*, sodass es nie unbegrenzt wächst.
 
 Damit das automatisch passiert, lass [Watchtower](https://containrrr.dev/watchtower/) nebenher laufen:
 

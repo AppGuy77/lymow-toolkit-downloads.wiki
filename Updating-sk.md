@@ -114,7 +114,11 @@ vo vašom časovom pásme. Inak ho aktualizujte obvyklým spôsobom:
 ```bash
 docker compose pull
 docker compose up -d
+docker image prune -f
 ```
+
+`docker image prune -f` odstráni obrazy starých verzií, ktoré už nič nepoužíva — mnohé inštalácie Dockeru si inak ponechávajú každú
+starú verziu. Vlastný protokol kontajnera obmedzujú súbory compose na 3 × 10 MB *(v2.8.3)*.
 
 ### Aktualizácia z verzie staršej než v1.44.0 — urobte to raz
 

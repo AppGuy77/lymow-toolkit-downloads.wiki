@@ -114,7 +114,11 @@ en tu zona horaria. Si no, actualízalo de la forma habitual:
 ```bash
 docker compose pull
 docker compose up -d
+docker image prune -f
 ```
+
+`docker image prune -f` elimina las imágenes de las versiones anteriores que ya nada usa — de lo contrario, muchas instalaciones de Docker
+conservan todas las versiones antiguas. El registro del propio contenedor está limitado a 3 × 10 MB por los archivos compose *(v2.8.3)*.
 
 ### Actualizar desde una versión anterior a la v1.44.0 — hazlo una sola vez
 
