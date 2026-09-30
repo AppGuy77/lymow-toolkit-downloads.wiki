@@ -33,6 +33,14 @@ a számítógépen.
 **A késve érkező kép szünetelteti a vezetést** *(v2.8.3)*. Ha a kamerakép néhány másodpercnél többet késik, a vezetés és
 a kések várnak, amíg be nem hozza a lemaradást, és ezt a képernyő ki is írja — soha nem vezet régi kép alapján.
 
+**Kamera bekapcsolva tartása** *(v2.8.4)*. Alapesetben a kamera leáll — és a fűnyíró kilép a távirányításból —, ha az
+ablak nincs előtérben (15 másodperc után) vagy el van rejtve (4 másodperc után), hogy kímélje a 4G-s mobiladatot.
+Kapcsolja be a **Kamera bekapcsolva tartása** lehetőséget (a **Kamerakapcsolat** alatt), és a kamera akkor is tovább fut,
+ha az ablak nincs előtérben, kis méretre van állítva, vagy a telefonja le van zárva. Bekapcsoláskor megerősítést kér:
+**a munkamenet befejezéséhez le kell állítania a kamerát, különben a fűnyíró távirányításban marad.** A kések csak addig
+forognak tovább, amíg élő kamerakép érkezik — a lezárt telefon nem mutat képet, így ilyenkor a kések leállnak. 4G-n
+végig mobiladatot használ.
+
 **Telefonon koppintson a képre a kamera elindításához** *(v2.7.1)*. Ahelyett, hogy egy gombig kellene görgetnie, koppintson a kamera területére – ahol a **koppintson a kamera indításához** felirat olvasható –, és a kamera magától elindul, és fekvő tájolásban teljes képernyőre vált. A botkormány mindig minden más fölött ül. A pozíció-**minitérkép a képernyőjéhez van méretezve**, egy koppintással bezárul, és a sarokban lévő **térkép** gombbal nyílik újra, így soha nem takarja el a botkormányt vagy a késgombokat.
 
 A **haladási sebesség** rögtön a Távirányító lapon állítható.
@@ -53,7 +61,8 @@ A **haladási sebesség** rögtön a Távirányító lapon állítható.
   **Távirányítás: a fűnyíró leállítva — az azt vezető oldal elhallgatott**.
 - **A távirányításban hagyott fűnyíró**, amelyet a Toolkit hagyott ott — a kések kikapcsolva, senki nem vezeti és nem
   nézi a kameraképét —, körülbelül egy perc múlva kikerül belőle; a futó nyírás szünetel, sosem szakad meg. A hivatalos
-  alkalmazásból indított távirányításhoz a Toolkit soha nem nyúl.
+  alkalmazásból indított távirányításhoz a Toolkit soha nem nyúl. Bekapcsolt **Kamera bekapcsolva tartása** mellett
+  *(v2.8.4)* a munkamenetet csak a **Kamera leállítása** fejezi be.
 - **Az elutasított mozgatásról** üzenet jelenik meg a képernyő közepén, az okkal együtt (nincs élő kép, vagy a
   felhőkapcsolat nem válaszol) — teljes képernyőn is. Az elutasított **leállítás** üzenete ezt ki is mondja: a fűnyíró
   még mozoghat.

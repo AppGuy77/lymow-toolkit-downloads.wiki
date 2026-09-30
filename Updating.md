@@ -25,6 +25,10 @@ Your data is kept either way.
 A blinking **⚠️** appears next to the **📖** in the header when a new version is available.
 Click it to see what changed, then **Update Now** (Windows, macOS, Linux).
 
+It shows even when the mower is offline or no mower is connected *(v2.8.4)*: the Toolkit looks when the page opens,
+when it reconnects and when you come back to it (at most once an hour), besides the schedule you pick on the Updates
+tab. Seeing it installs nothing — you choose, or automatic updates do if you turned them on.
+
 You'll see it stop, install and come back — the page reloads itself when it's done. It takes
 about a minute.
 

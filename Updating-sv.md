@@ -20,6 +20,10 @@ Dina data behålls i båda fallen.
 
 En blinkande **⚠️** visas bredvid **📖** i sidhuvudet när en ny version finns tillgänglig. Klicka på den för att se vad som ändrats, och sedan **Uppdatera nu** (Windows, macOS, Linux).
 
+Den visas även när klipparen är offline eller ingen klippare är ansluten *(v2.8.4)*: Toolkit kollar när sidan öppnas,
+när den återansluter och när du kommer tillbaka till den (högst en gång i timmen), utöver schemat du väljer på fliken
+Uppdateringar. Att den visas installerar ingenting — det väljer du, eller automatiska uppdateringar om du har slagit på dem.
+
 Du ser det stanna, installera och komma tillbaka — sidan laddas om av sig själv när det är klart. Det tar ungefär en minut.
 
 **Det uppdaterar aldrig medan en klippare arbetar.** Om **någon** klippare på kontot klipper, är pausad,

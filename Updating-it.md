@@ -20,6 +20,10 @@ I tuoi dati vengono conservati in ogni caso.
 
 Un **⚠️** lampeggiante compare accanto al **📖** nell'intestazione quando è disponibile una nuova versione. Fai clic per vedere cosa è cambiato, poi **Aggiorna ora** (Windows, macOS, Linux).
 
+Compare anche quando il robot è offline o non è collegato nessun robot *(v2.8.4)*: il Toolkit controlla quando la pagina si apre,
+quando si riconnette e quando ci torni sopra (al massimo una volta all'ora), oltre alla programmazione che scegli nella scheda
+Aggiornamenti. Vederlo non installa nulla — decidi tu, oppure lo fanno gli aggiornamenti automatici se li hai attivati.
+
 Lo vedrai fermarsi, installare e tornare — la pagina si ricarica da sola quando ha finito. Ci vuole circa un minuto.
 
 **Non si aggiorna mai mentre un robot sta lavorando.** Se **anche un solo** robot dell'account sta tagliando, è in pausa,

@@ -25,6 +25,11 @@ Tietosi säilyvät joka tapauksessa.
 Vilkkuva **⚠️** ilmestyy yläpalkkiin **📖**-kuvakkeen viereen, kun uusi versio on saatavilla.
 Napsauta sitä nähdäksesi, mikä muuttui, ja sitten **Päivitä nyt** (Windows, macOS, Linux).
 
+Se näkyy silloinkin, kun leikkuri on offline-tilassa tai yhtään leikkuria ei ole yhdistetty *(v2.8.4)*: Toolkit tarkistaa
+päivitykset, kun sivu avautuu, kun yhteys palaa ja kun palaat sivulle (enintään kerran tunnissa), sen aikataulun lisäksi,
+jonka valitset Päivitykset-välilehdellä. Pelkkä ilmoitus ei asenna mitään — asennuksesta päätät sinä, tai automaattiset
+päivitykset, jos olet kytkenyt ne päälle.
+
 Näet sen pysähtyvän, asentavan ja palaavan — sivu latautuu itse uudelleen, kun se on valmis. Se kestää
 noin minuutin.
 

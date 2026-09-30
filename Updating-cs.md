@@ -25,6 +25,10 @@ Vaše data zůstávají v každém případě zachována.
 Když je k dispozici nová verze, vedle **📖** v záhlaví se objeví blikající **⚠️**.
 Kliknutím zobrazíte, co se změnilo, a poté **Aktualizovat nyní** (Windows, macOS, Linux).
 
+Zobrazí se, i když je sekačka offline nebo není připojena žádná sekačka *(v2.8.4)*: Toolkit kontroluje aktualizace při otevření stránky,
+při opětovném připojení a když se na stránku vrátíte (nejvýše jednou za hodinu), a to navíc k plánu, který si zvolíte na kartě
+Aktualizace. Samotné zobrazení nic nenainstaluje — rozhodujete vy, nebo automatické aktualizace, pokud jste je zapnuli.
+
 Uvidíte, jak se zastaví, nainstaluje a vrátí — stránka se po dokončení sama znovu načte. Trvá to
 zhruba minutu.
 

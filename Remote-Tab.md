@@ -34,6 +34,13 @@ the computer.
 **A late picture pauses driving** *(v2.8.3)*. If the camera picture falls more than a few seconds behind, driving and
 the blades wait until it catches up, and the screen says so — you never drive on an old picture.
 
+**Keep camera on** *(v2.8.4)*. Normally the camera stops — and the mower leaves remote control — when the window is not
+in front (after 15 seconds) or is hidden (after 4 seconds), to save 4G data. Switch on **Keep camera on** (below
+**Camera link**) and the camera keeps running when the window is not in front, is minimized or your phone is locked.
+Turning it on asks you to confirm: **you must stop the camera to end the session, or the mower stays in remote
+control.** The blades keep spinning only while the live picture keeps arriving — a locked phone shows no picture, so the
+blades stop there. On 4G it uses cellular data the whole time.
+
 **On a phone, touch the picture to start the camera** *(v2.7.1)*. Instead of scrolling to a button,
 tap the camera area — it reads **touch to start camera** — and it starts and goes full-screen in
 landscape by itself. The joystick always sits on top of everything else. The position **mini-map is
@@ -58,7 +65,8 @@ never covers the joystick or the blade buttons.
   mower was stopped — the page driving it went quiet**.
 - **A mower left in remote control** by the Toolkit — blades off, nobody driving it or watching its
   camera — is taken out of it after about a minute; a running mow is paused, never canceled. Remote control
-  started from the official app is never touched.
+  started from the official app is never touched. With **Keep camera on** switched on *(v2.8.4)*, only **Stop
+  camera** ends the session.
 - **A refused move is said** in the middle of the screen with the reason (no live picture, or the cloud
   link not responding) — also in fullscreen. A refused **stop** is worded as one: the mower may still be
   moving.

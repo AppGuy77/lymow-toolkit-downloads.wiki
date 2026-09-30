@@ -34,6 +34,13 @@ nastavení na počítači.
 **Zpožděný obraz pozastaví jízdu** *(v2.8.3)*. Pokud obraz z kamery zaostane o víc než pár sekund, jízda i
 nože počkají, dokud obraz nedožene zpoždění, a obrazovka to oznámí — nikdy neřídíte podle starého obrazu.
 
+**Ponechat kameru zapnutou** *(v2.8.4)*. Aby se šetřila data 4G, kamera se běžně zastaví — a sekačka opustí dálkové ovládání — když okno
+není v popředí (po 15 sekundách) nebo je skryté (po 4 sekundách). Zapněte **Ponechat kameru zapnutou** (pod
+**Spojení kamery**) a kamera poběží dál, i když okno není v popředí, je minimalizované nebo máte zamčený telefon.
+Při zapnutí budete požádáni o potvrzení: **relaci musíte ukončit zastavením kamery, jinak sekačka zůstane v dálkovém
+ovládání.** Nože se točí dál, jen dokud přichází živý obraz — zamčený telefon žádný obraz nezobrazuje, takže se tam
+nože zastaví. Na 4G se po celou dobu spotřebovávají mobilní data.
+
 **Na telefonu spustíte kameru klepnutím na obraz** *(v2.7.1)*. Místo posouvání k tlačítku klepněte na oblast kamery — je na ní **Klepnutím spustíte kameru** — a ta se sama spustí a přejde na celou obrazovku na šířku. Joystick vždy sedí nad vším ostatním. **Minimapa polohy je přizpůsobena velikosti vaší obrazovky**, zavře se klepnutím a znovu se otevře tlačítkem **mapy** v rohu, takže nikdy nezakrývá joystick ani tlačítka nožů.
 
 **Rychlost jízdy** se dá nastavit přímo tam na kartě Ovládání.
@@ -54,7 +61,8 @@ nože počkají, dokud obraz nedožene zpoždění, a obrazovka to oznámí — 
   uvede **Dálkové ovládání: sekačka byla zastavena — stránka, která ji řídila, se odmlčela**.
 - **Sekačka ponechaná v dálkovém ovládání** Toolkitem — nože vypnuté, nikdo ji neřídí ani nesleduje její
   kameru — je z něj asi po minutě vyvedena; probíhající sekání se pozastaví, nikdy nezruší. Dálkového
-  ovládání spuštěného z oficiální aplikace se to nikdy nedotkne.
+  ovládání spuštěného z oficiální aplikace se to nikdy nedotkne. Se zapnutou volbou **Ponechat kameru zapnutou**
+  *(v2.8.4)* relaci ukončí jedině **Zastavit kameru**.
 - **Odmítnutý pohyb se oznámí** uprostřed obrazovky i s důvodem (žádný živý obraz, nebo cloudové spojení
   neodpovídá) — také v celoobrazovkovém režimu. U odmítnutého **zastavení** to zpráva řekne výslovně:
   sekačka se možná stále pohybuje.

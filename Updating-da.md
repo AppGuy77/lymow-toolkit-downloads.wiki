@@ -20,6 +20,11 @@ Dine data bevares uanset hvad.
 
 En blinkende **⚠️** vises ved siden af **📖** i toppen, når en ny version er tilgængelig. Klik på den for at se, hvad der er ændret, og derefter **Opdater nu** (Windows, macOS, Linux).
 
+Den vises også, når plæneklipperen er offline, eller når ingen plæneklipper er tilsluttet *(v2.8.4)*: Toolkittet kigger efter,
+når siden åbnes, når forbindelsen genoprettes, og når du vender tilbage til siden (højst én gang i timen), ud over den
+tidsplan, du vælger på fanen Opdateringer. At den vises, installerer ikke noget — det bestemmer du selv, eller automatiske
+opdateringer gør det, hvis du har slået dem til.
+
 Du vil se det stoppe, installere og komme tilbage — siden genindlæser sig selv, når det er færdigt. Det tager cirka et minut.
 
 **Det opdaterer aldrig, mens en plæneklipper arbejder.** Hvis **bare én** plæneklipper på kontoen klipper, er på pause,

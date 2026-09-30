@@ -25,6 +25,11 @@ Jūsu dati saglabājas jebkurā gadījumā.
 Mirgojošs **⚠️** parādās blakus **📖** galvenē, kad ir pieejama jauna versija.
 Noklikšķiniet, lai redzētu, kas mainījies, pēc tam **Atjaunināt tagad** (Windows, macOS, Linux).
 
+Tas parādās arī tad, kad pļāvējs ir bezsaistē vai neviens pļāvējs nav pievienots *(v2.8.4)*: Toolkit pārbauda, kad lapa
+tiek atvērta, kad savienojums tiek atjaunots un kad jūs pie tās atgriežaties (ne biežāk kā reizi stundā), papildus grafikam,
+ko izvēlaties cilnē «Atjauninājumi». Paziņojums pats neko neinstalē — to izlemjat jūs vai, ja tos esat ieslēguši,
+automātiskie atjauninājumi.
+
 Jūs redzēsiet, kā tas apstājas, instalējas un atgriežas — lapa pārlādējas pati, kad tas ir gatavs. Tas aizņem
 apmēram minūti.
 

@@ -1,5 +1,15 @@
 # Release History
 
+## v2.8.4 — 2026-09-29
+
+**Every language should be as fast as English.** In any language other than English the Toolkit could be very slow
+while a mower was connected; the page should now respond as quickly as in English, open already in your language,
+and download its language file once instead of on every visit. **Keep camera on** for remote control: the camera
+keeps running when the window is not in front, is minimized or the phone is locked — turning it on asks you to confirm,
+and only **Stop camera** ends the session. **The update icon should show without a mower**, even when the mower is
+offline. With several mowers, one losing its connection should no longer hold up the others going to sleep or waking.
+See **[Remote Tab](Remote-Tab)** and **[Updating](Updating)**.
+
 ## v2.8.3 — 2026-09-29
 
 **Remote control should keep up with you.** The delays came from stacked commands causing increased delays and from

@@ -24,6 +24,11 @@ Deine Daten bleiben in jedem Fall erhalten.
 Ein blinkendes **⚠️** erscheint neben dem **📖** in der Kopfzeile, wenn eine neue Version verfügbar ist.
 Klick drauf, um zu sehen, was sich geändert hat, dann auf **Jetzt aktualisieren** (Windows, macOS, Linux).
 
+Er erscheint auch, wenn der Mäher offline ist oder gar kein Mäher verbunden ist *(v2.8.4)*: Das Toolkit sieht nach,
+wenn die Seite geöffnet wird, wenn sie sich neu verbindet und wenn du zu ihr zurückkehrst (höchstens einmal pro Stunde) —
+zusätzlich zu dem Zeitplan, den du im Tab „Updates“ wählst. Dass er erscheint, installiert noch nichts — das entscheidest
+du, oder die automatischen Updates tun es, wenn du sie eingeschaltet hast.
+
 Du siehst, wie es anhält, installiert und zurückkommt — die Seite lädt sich selbst neu, wenn es fertig ist. Das
 dauert etwa eine Minute.
 

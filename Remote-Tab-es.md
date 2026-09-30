@@ -34,6 +34,13 @@ el del ordenador.
 **Una imagen con retraso pausa la conducción** *(v2.8.3)*. Si la imagen de la cámara va más de unos segundos con retraso, la conducción y
 las cuchillas esperan hasta que se ponga al día, y la pantalla lo indica — nunca conduces con una imagen antigua.
 
+**Mantener la cámara encendida** *(v2.8.4)*. Normalmente la cámara se detiene — y el robot sale del control remoto — cuando la ventana no está
+en primer plano (al cabo de 15 segundos) o está oculta (al cabo de 4 segundos), para ahorrar datos 4G. Activa **Mantener la cámara encendida** (debajo de
+**Enlace de cámara**) y la cámara sigue funcionando aunque la ventana no esté en primer plano, esté minimizada o tu móvil esté bloqueado.
+Al activarlo se te pide confirmación: **tienes que detener la cámara para terminar la sesión; si no, el robot se queda en control
+remoto.** Las cuchillas solo siguen girando mientras siga llegando la imagen en directo — un móvil bloqueado no muestra imagen, así que
+ahí las cuchillas se detienen. Con 4G gasta datos móviles todo el tiempo.
+
 **En el móvil, toca la imagen para iniciar la cámara** *(v2.7.1)*. En lugar de desplazarte hasta un botón, toca la zona de la cámara — dice **toca para iniciar la cámara** — y arranca y pasa a pantalla completa en horizontal por sí sola. El joystick siempre queda por encima de todo lo demás. El **minimapa de posición se ajusta al tamaño de tu pantalla**, se cierra con un toque y se vuelve a abrir desde el botón del **mapa** de la esquina, así que nunca tapa el joystick ni los botones de las cuchillas.
 
 La **velocidad de conducción** se ajusta ahí mismo, en la pestaña Control remoto.
@@ -54,7 +61,8 @@ La **velocidad de conducción** se ajusta ahí mismo, en la pestaña Control rem
   robot — la página que lo conducía dejó de responder**.
 - **Un robot dejado en control remoto** por el Toolkit — cuchillas apagadas, nadie conduciéndolo ni viendo su
   cámara — sale de él al cabo de un minuto aproximadamente; un corte en curso se pausa, nunca se cancela. El control remoto
-  iniciado desde la aplicación oficial nunca se toca.
+  iniciado desde la aplicación oficial nunca se toca. Si activas **Mantener la cámara encendida** *(v2.8.4)*, solo **Detener
+  cámara** pone fin a la sesión.
 - **Un movimiento rechazado se avisa** en el centro de la pantalla con el motivo (sin imagen en directo, o el enlace con la nube
   no responde) — también en pantalla completa. Una **parada** rechazada se indica como tal: puede que el robot siga
   moviéndose.

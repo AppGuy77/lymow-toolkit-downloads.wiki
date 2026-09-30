@@ -25,6 +25,11 @@ Az adatai mindkét esetben megmaradnak.
 Villogó **⚠️** jelenik meg a fejlécben a **📖** mellett, ha új verzió érhető el. Kattintson rá, hogy lássa, mi
 változott, majd **Frissítés most** (Windows, macOS, Linux).
 
+Akkor is megjelenik, ha a fűnyíró offline, vagy egyetlen fűnyíró sincs csatlakoztatva *(v2.8.4)*: a Toolkit az oldal
+megnyitásakor, újracsatlakozáskor és akkor is ellenőrzi, amikor visszatér az oldalra (legfeljebb óránként egyszer), a
+Frissítések lapon választott ütemezésen felül. A megjelenése semmit sem telepít — Ön dönt, vagy az automatikus
+frissítés, ha bekapcsolta.
+
 Látni fogja, ahogy leáll, telepít és visszatér – az oldal magától újratöltődik, amikor kész. Körülbelül egy
 percet vesz igénybe.
 

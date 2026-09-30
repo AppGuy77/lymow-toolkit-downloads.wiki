@@ -25,6 +25,10 @@ Vos données sont conservées dans tous les cas.
 Un **⚠️** clignotant apparaît à côté du **📖** dans l'en-tête quand une nouvelle version est disponible.
 Cliquez dessus pour voir ce qui a changé, puis sur **Mettre à jour maintenant** (Windows, macOS, Linux).
 
+Il s'affiche même lorsque la tondeuse est hors ligne ou qu'aucune tondeuse n'est connectée *(v2.8.4)* : le Toolkit vérifie à l'ouverture de la page,
+lorsqu'il se reconnecte et quand vous y revenez (au plus une fois par heure), en plus de la fréquence que vous choisissez dans l'onglet
+Mises à jour. Le voir n'installe rien — c'est vous qui décidez, ou les mises à jour automatiques si vous les avez activées.
+
 Vous le verrez s'arrêter, s'installer et revenir — la page se recharge toute seule une fois terminé. Cela
 prend environ une minute.
 

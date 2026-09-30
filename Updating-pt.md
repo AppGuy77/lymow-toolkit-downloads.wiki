@@ -25,6 +25,10 @@ Os seus dados são mantidos em qualquer dos casos.
 Um **⚠️** a piscar aparece ao lado do **📖** no cabeçalho quando há uma versão nova disponível.
 Clique nele para ver o que mudou e depois em **Atualizar agora** (Windows, macOS, Linux).
 
+Aparece mesmo quando o robô está offline ou não há nenhum robô ligado *(v2.8.4)*: o Toolkit verifica quando a página abre,
+quando volta a ligar-se e quando regressa a ela (no máximo uma vez por hora), além do agendamento que escolher no separador
+Atualizações. Vê-lo não instala nada — é você que decide, ou as atualizações automáticas, se as tiver ligado.
+
 Vai vê-lo parar, instalar e voltar — a página recarrega-se sozinha quando termina. Demora
 cerca de um minuto.
 

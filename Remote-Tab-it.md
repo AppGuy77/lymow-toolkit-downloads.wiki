@@ -34,6 +34,13 @@ modifica sul telefono non cambia mai il computer.
 **Un'immagine in ritardo mette in pausa la guida** *(v2.8.3)*. Se l'immagine della telecamera resta indietro di più di qualche
 secondo, la guida e le lame aspettano che si rimetta in pari, e lo schermo lo dice — non guidi mai su un'immagine vecchia.
 
+**Tieni la telecamera accesa** *(v2.8.4)*. Normalmente la telecamera si ferma — e il robot esce dal controllo remoto — quando la finestra non è
+in primo piano (dopo 15 secondi) o è nascosta (dopo 4 secondi), per risparmiare dati 4G. Attiva **Tieni la telecamera accesa** (sotto
+**Collegamento telecamera**) e la telecamera continua a funzionare quando la finestra non è in primo piano, è ridotta a icona o il telefono è bloccato.
+Quando lo attivi ti viene chiesta una conferma: **devi fermare la telecamera per chiudere la sessione, altrimenti il robot resta in controllo
+remoto.** Le lame continuano a girare solo finché arriva l'immagine dal vivo — un telefono bloccato non mostra alcuna immagine, quindi in quel caso le
+lame si fermano. In 4G consuma dati cellulari per tutto il tempo.
+
 **Su un telefono, tocca l'immagine per avviare la telecamera** *(v2.7.1)*. Invece di scorrere fino a un pulsante, tocca l'area della telecamera — riporta **tocca per avviare la telecamera** — e parte e va a schermo intero in orizzontale da sola. Il joystick sta sempre sopra tutto il resto. La **mini-mappa della posizione è dimensionata sul tuo schermo**, si chiude con un tocco e si riapre dal pulsante **mappa** nell'angolo, così non copre mai il joystick o i pulsanti delle lame.
 
 La **velocità di guida** si regola direttamente lì, nella scheda Controllo remoto.
@@ -54,7 +61,8 @@ La **velocità di guida** si regola direttamente lì, nella scheda Controllo rem
   riporta **Controllo remoto: il robot è stato fermato — la pagina che lo guidava ha smesso di inviare comandi**.
 - **Un robot lasciato in controllo remoto** dal Toolkit — lame spente, nessuno che lo guida o guarda la sua
   telecamera — ne viene tolto dopo circa un minuto; un taglio in corso viene messo in pausa, mai annullato. Il
-  controllo remoto avviato dall'app ufficiale non viene mai toccato.
+  controllo remoto avviato dall'app ufficiale non viene mai toccato. Con **Tieni la telecamera accesa** attivo *(v2.8.4)*, solo
+  **Ferma telecamera** chiude la sessione.
 - **Un movimento rifiutato viene segnalato** al centro dello schermo con il motivo (nessuna immagine dal vivo, o il
   collegamento cloud che non risponde) — anche a schermo intero. Uno **stop** rifiutato viene detto come tale: il
   robot potrebbe essere ancora in movimento.

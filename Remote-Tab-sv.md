@@ -34,6 +34,13 @@ datorn.
 **En försenad bild pausar körningen** *(v2.8.3)*. Om kamerabilden hamnar mer än några sekunder efter väntar körningen och
 knivarna tills den har kommit ikapp, och skärmen säger det — du kör aldrig på en gammal bild.
 
+**Håll kameran på** *(v2.8.4)*. Normalt stoppas kameran — och klipparen lämnar fjärrstyrningen — när fönstret inte
+ligger längst fram (efter 15 sekunder) eller är dolt (efter 4 sekunder), för att spara 4G-data. Slå på **Håll kameran på** (under
+**Kameralänk**) så fortsätter kameran att strömma när fönstret inte ligger längst fram, är minimerat eller telefonen är låst.
+När du slår på det ombeds du bekräfta: **du måste stoppa kameran för att avsluta sessionen, annars stannar klipparen kvar i
+fjärrstyrning.** Knivarna fortsätter bara att snurra medan livebilden fortsätter att komma fram — en låst telefon visar ingen bild, så
+där stannar knivarna. På 4G förbrukar den mobildata hela tiden.
+
 **På en telefon trycker du på bilden för att starta kameran** *(v2.7.1)*. I stället för att
 scrolla till en knapp trycker du på kameraytan — det står **tryck för att starta kameran** — och
 den startar och går över till helskärm i liggande läge av sig själv. Joysticken ligger alltid
@@ -59,7 +66,8 @@ knivknapparna.
   klipparen stoppades — sidan som körde den tystnade**.
 - **En klippare som lämnats i fjärrstyrning** av Toolkit — knivarna av, ingen som kör den eller tittar på dess
   kamera — tas ur den efter ungefär en minut; en pågående klippning pausas, avbryts aldrig. Fjärrstyrning
-  som startats från den officiella appen rörs aldrig.
+  som startats från den officiella appen rörs aldrig. När **Håll kameran på** är aktiverat *(v2.8.4)* avslutar bara
+  **Stoppa kamera** sessionen.
 - **En nekad förflyttning meddelas** mitt på skärmen med orsaken (ingen livebild, eller att molnlänken inte
   svarar) — även i helskärm. Ett nekat **stopp** beskrivs som just det: klipparen kan fortfarande vara i
   rörelse.

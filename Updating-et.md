@@ -25,6 +25,10 @@ Sinu andmed säilivad mõlemal juhul.
 Kui uus versioon on saadaval, ilmub päises **📖** kõrvale vilkuv **⚠️**.
 Klõpsa sellel, et näha, mis muutus, ja seejärel **Uuenda kohe** (Windows, macOS, Linux).
 
+Teade on näha ka siis, kui niiduk pole võrgus või ükski niiduk pole ühendatud *(v2.8.4)*: Toolkit kontrollib uuendusi lehe avamisel,
+uuesti ühendumisel ja siis, kui sa lehele tagasi tuled (kõige rohkem kord tunnis), lisaks ajakavale, mille vahelehel
+„Uuendused“ valid. Teate nägemine ei paigalda midagi — otsustad sina või automaatsed uuendused, kui oled need sisse lülitanud.
+
 Näed, kuidas see seiskub, paigaldab ja tuleb tagasi — leht laadib end lõpus ise uuesti. See võtab
 umbes minuti.
 

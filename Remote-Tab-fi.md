@@ -34,6 +34,14 @@ tehty muutos ei koskaan muuta tietokoneen asetuksia.
 **Myöhässä oleva kuva keskeyttää ajamisen** *(v2.8.3)*. Jos kameran kuva jää yli muutaman sekunnin jälkeen, ajaminen ja
 terät odottavat, kunnes kuva on taas ajan tasalla, ja näyttö kertoo siitä — et koskaan aja vanhan kuvan varassa.
 
+**Pidä kamera päällä** *(v2.8.4)*. Tavallisesti kamera pysähtyy — ja leikkuri poistuu kauko-ohjauksesta — kun ikkuna ei
+ole etualalla (15 sekunnin jälkeen) tai se on piilossa (4 sekunnin jälkeen), jotta 4G-dataa säästyy. Kun otat
+**Pidä kamera päällä** -asetuksen käyttöön (**Kamerayhteys**-valinnan alla), kamera pysyy käynnissä myös silloin, kun
+ikkuna ei ole etualalla, se on pienennetty tai puhelimesi on lukittu. Käyttöönotto pyytää sinulta vahvistuksen: **sinun
+on pysäytettävä kamera istunnon lopettamiseksi, muuten leikkuri jää kauko-ohjaukseen.** Terät pyörivät vain niin kauan
+kuin livekuvaa saapuu — lukittu puhelin ei näytä kuvaa, joten terät pysähtyvät silloin. 4G-yhteydellä kamera kuluttaa
+mobiilidataa koko ajan.
+
 **Käynnistä kamera puhelimessa koskettamalla kuvaa** *(v2.7.1)*. Sen sijaan, että vierittäisit painikkeen luo, napauta kamera-aluetta — siinä lukee **käynnistä kamera napauttamalla** — ja se käynnistyy ja siirtyy itse koko näyttöön vaaka-asennossa. Ohjaussauva on aina kaiken muun päällä. Sijainnin **pienoiskartta on mitoitettu näyttösi mukaan**, sulkeutuu napautuksella ja avautuu uudelleen kulmassa olevasta **kartta**-painikkeesta, joten se ei koskaan peitä ohjaussauvaa tai teräpainikkeita.
 
 **Ajonopeutta** voi säätää suoraan Kauko-ohjaus-välilehdellä.
@@ -54,7 +62,8 @@ terät odottavat, kunnes kuva on taas ajan tasalla, ja näyttö kertoo siitä �
   pysäytettiin — sitä ajanut sivu hiljeni**.
 - **Leikkuri, jonka Toolkit jätti kauko-ohjaukseen** — terät pois päältä, kukaan ei aja sitä eikä katso sen
   kameraa — otetaan pois kauko-ohjauksesta noin minuutin kuluttua; käynnissä oleva leikkuu keskeytetään, ei koskaan peruta.
-  Virallisesta sovelluksesta aloitettuun kauko-ohjaukseen ei koskaan kosketa.
+  Virallisesta sovelluksesta aloitettuun kauko-ohjaukseen ei koskaan kosketa. Kun **Pidä kamera päällä** on käytössä
+  *(v2.8.4)*, istunnon lopettaa vain **Pysäytä kamera** -painike.
 - **Hylätystä liikkeestä kerrotaan** keskellä näyttöä syyn kanssa (ei livekuvaa tai pilviyhteys ei vastaa) — myös
   koko näytön tilassa. Hylätystä **pysäytyksestä** kerrotaan nimenomaan pysäytyksenä: leikkuri voi yhä olla liikkeessä.
 - **Home Assistantin kauko-ohjauskortissa** ja paneelissa sivun sulkeminen pysäyttää terät heti.

@@ -34,6 +34,13 @@ de computer verandert.
 **Een vertraagd beeld pauzeert het rijden** *(v2.8.3)*. Loopt het camerabeeld meer dan een paar seconden achter, dan wachten het rijden en
 de messen tot het beeld weer bij is, en het scherm meldt dat — je rijdt nooit op een oud beeld.
 
+**Camera aan laten** *(v2.8.4)*. Normaal stopt de camera — en verlaat de maaier de afstandsbediening — als het venster niet
+op de voorgrond staat (na 15 seconden) of verborgen is (na 4 seconden), om 4G-data te sparen. Zet **Camera aan laten** aan (onder
+**Cameraverbinding**) en de camera blijft aan als het venster niet op de voorgrond staat, geminimaliseerd is of je telefoon vergrendeld is.
+Bij het aanzetten wordt om bevestiging gevraagd: **je moet de camera stoppen om de sessie te beëindigen, anders blijft de maaier in
+afstandsbediening.** De messen blijven alleen draaien zolang het livebeeld blijft binnenkomen — een vergrendelde telefoon toont geen beeld, dus
+dan stoppen de messen. Op 4G verbruikt hij de hele tijd mobiele data.
+
 **Op een telefoon tik je op het beeld om de camera te starten** *(v2.7.1)*. In plaats van naar een knop te scrollen, tik je op het cameragebied — er staat **tik om de camera te starten** — en hij start en gaat vanzelf op volledig scherm in liggende stand. De joystick staat altijd boven al het andere. De **mini-kaart van de positie is op je scherm afgestemd**, sluit met een tik en gaat weer open via de **kaart**knop in de hoek, zodat hij nooit de joystick of de messenknoppen bedekt.
 
 De **rijsnelheid** pas je direct aan in het tabblad Afstandsbediening.
@@ -54,7 +61,8 @@ De **rijsnelheid** pas je direct aan in het tabblad Afstandsbediening.
   maaier is gestopt — de pagina die hem bestuurde viel stil**.
 - **Een maaier die in afstandsbediening is achtergelaten** door de Toolkit — messen uit, niemand die hem bestuurt of naar zijn
   camera kijkt — wordt er na ongeveer een minuut uit gehaald; een lopende maaibeurt wordt gepauzeerd, nooit geannuleerd. Afstandsbediening
-  die vanuit de officiële app is gestart, wordt nooit aangeraakt.
+  die vanuit de officiële app is gestart, wordt nooit aangeraakt. Staat **Camera aan laten** aan *(v2.8.4)*, dan beëindigt alleen **Camera
+  stoppen** de sessie.
 - **Een geweigerde beweging wordt gemeld** midden in het scherm, met de reden (geen live beeld, of de cloudverbinding
   reageert niet) — ook in volledig scherm. Een geweigerde **stop** wordt ook zo genoemd: de maaier kan nog
   in beweging zijn.

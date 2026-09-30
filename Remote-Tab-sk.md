@@ -34,6 +34,13 @@ nastavenie na počítači.
 **Oneskorený obraz pozastaví jazdu** *(v2.8.3)*. Ak obraz z kamery zaostane o viac ako niekoľko sekúnd, jazda aj
 nože počkajú, kým obraz znova nebude aktuálny, a obrazovka to oznámi — nikdy nejazdíte podľa starého obrazu.
 
+**Ponechať kameru zapnutú** *(v2.8.4)*. Za normálnych okolností sa kamera zastaví — a kosačka vystúpi z diaľkového ovládania —,
+keď okno nie je v popredí (po 15 sekundách) alebo je skryté (po 4 sekundách), aby sa šetrili dáta na 4G. Zapnite
+**Ponechať kameru zapnutú** (pod ovládacím prvkom **Spojenie kamery**) a kamera pobeží ďalej, aj keď okno nie je v popredí,
+je minimalizované alebo máte uzamknutý telefón. Pri zapnutí vás Toolkit požiada o potvrdenie: **reláciu musíte ukončiť
+zastavením kamery, inak kosačka zostane v diaľkovom ovládaní.** Nože sa točia iba dovtedy, kým prichádza živý obraz —
+uzamknutý telefón žiadny obraz nezobrazuje, takže nože sa vtedy zastavia. Na 4G sa po celý čas spotrebúvajú mobilné dáta.
+
 **Na telefóne spustíte kameru ťuknutím na obrázok** *(v2.7.1)*. Namiesto posúvania k tlačidlu ťuknite na oblasť kamery — je na nej nápis **ťuknutím spustíte kameru** — a kamera sa sama spustí a prejde na celú obrazovku na šírku. Joystick vždy sedí nad všetkým ostatným. **Minimapa polohy má veľkosť podľa vašej obrazovky**, zatvorí sa ťuknutím a znova sa otvorí tlačidlom **mapy** v rohu, takže nikdy nezakrýva joystick ani tlačidlá nožov.
 
 **Rýchlosť jazdy** sa dá nastaviť priamo tu na karte Ovládanie.
@@ -54,7 +61,8 @@ nože počkajú, kým obraz znova nebude aktuálny, a obrazovka to oznámi — n
   **Diaľkové ovládanie: kosačka bola zastavená — stránka, ktorá ju riadila, stíchla**.
 - **Kosačka, ktorú Toolkit nechal v diaľkovom ovládaní** — nože vypnuté, nikto ju neriadi ani nesleduje jej
   kameru — sa z neho po približne minúte vyvedie; prebiehajúce kosenie sa pozastaví, nikdy sa nezruší. Diaľkové
-  ovládanie spustené z oficiálnej aplikácie zostáva vždy nedotknuté.
+  ovládanie spustené z oficiálnej aplikácie zostáva vždy nedotknuté. Keď je zapnutá voľba **Ponechať kameru zapnutú**
+  *(v2.8.4)*, reláciu ukončí iba tlačidlo **Zastaviť kameru**.
 - **Odmietnutý pohyb sa oznámi** uprostred obrazovky aj s dôvodom (žiadny živý obraz alebo cloudové spojenie
   neodpovedá) — aj na celej obrazovke. Odmietnuté **zastavenie** sa hlási ako odmietnuté zastavenie: kosačka sa
   môže stále pohybovať.

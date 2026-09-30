@@ -34,6 +34,14 @@ den Computer verändert.
 **Ein verspätetes Bild pausiert das Fahren** *(v2.8.3)*. Hinkt das Kamerabild mehr als ein paar Sekunden hinterher, warten
 Fahren und Messer, bis es aufgeholt hat, und der Bildschirm sagt es dir — du fährst nie nach einem alten Bild.
 
+**Kamera anlassen** *(v2.8.4)*. Normalerweise stoppt die Kamera — und der Mäher verlässt die Fernsteuerung —, wenn das
+Fenster nicht im Vordergrund ist (nach 15 Sekunden) oder nicht sichtbar ist (nach 4 Sekunden), um 4G-Daten zu sparen.
+Schalte **Kamera anlassen** (unter **Kameraverbindung**) ein, und die Kamera läuft weiter, wenn das Fenster nicht im
+Vordergrund ist, minimiert ist oder dein Handy gesperrt ist. Beim Einschalten wirst du um Bestätigung gebeten: **Du musst
+die Kamera stoppen, um die Sitzung zu beenden, sonst bleibt der Mäher in der Fernsteuerung.** Die Messer drehen nur weiter,
+solange das Live-Bild ankommt — ein gesperrtes Handy zeigt kein Bild, dort stoppen die Messer also. Über 4G verbraucht
+sie die ganze Zeit Mobilfunkdaten.
+
 **Tippe auf dem Handy auf das Bild, um die Kamera zu starten** *(v2.7.1)*. Statt zu einer Schaltfläche zu scrollen, tippst du auf den Kamerabereich — dort steht **Zum Starten der Kamera tippen** — und sie startet und geht von selbst ins Vollbild im Querformat. Der Joystick liegt immer über allem anderen. Die Positions-**Mini-Karte ist auf deinen Bildschirm angepasst**, schließt sich mit einem Tipp und öffnet sich wieder über die **Karten**-Schaltfläche in der Ecke, sodass sie nie den Joystick oder die Messer-Schaltflächen verdeckt.
 
 Die **Fahrgeschwindigkeit** lässt sich direkt dort im Tab Fernsteuerung einstellen.
@@ -54,7 +62,8 @@ Die **Fahrgeschwindigkeit** lässt sich direkt dort im Tab Fernsteuerung einstel
   **Fernsteuerung: der Mäher wurde gestoppt — die Seite, die ihn gefahren hat, ist verstummt**.
 - **Ein Mäher, den das Toolkit in der Fernsteuerung zurückgelassen hat** — Messer aus, niemand fährt ihn oder sieht seine
   Kamera an — wird nach etwa einer Minute daraus geholt; ein laufender Mähvorgang wird pausiert, nie abgebrochen. Eine
-  Fernsteuerung, die über die offizielle App gestartet wurde, wird nie angetastet.
+  Fernsteuerung, die über die offizielle App gestartet wurde, wird nie angetastet. Ist **Kamera anlassen** eingeschaltet
+  *(v2.8.4)*, beendet nur **Kamera stoppen** die Sitzung.
 - **Eine abgelehnte Fahrbewegung wird gemeldet**, mitten auf dem Bildschirm und mit dem Grund (kein Live-Bild oder die
   Cloud-Verbindung antwortet nicht) — auch im Vollbild. Ein abgelehnter **Stopp** wird auch als solcher benannt: Der Mäher
   könnte sich noch bewegen.

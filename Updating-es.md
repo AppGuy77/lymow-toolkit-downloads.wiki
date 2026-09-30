@@ -25,6 +25,10 @@ Tus datos se conservan en cualquier caso.
 Un **⚠️** parpadeante aparece junto al **📖** de la cabecera cuando hay una versión nueva disponible.
 Haz clic en él para ver qué ha cambiado y luego en **Actualizar ahora** (Windows, macOS, Linux).
 
+Aparece incluso cuando el robot está desconectado o no hay ningún robot conectado *(v2.8.4)*: el Toolkit lo comprueba al abrirse la página,
+al volver a conectarse y cuando vuelves a ella (como mucho una vez por hora), además de la programación que elijas en la pestaña
+Actualizaciones. Verlo no instala nada — decides tú, o lo hacen las actualizaciones automáticas si las activaste.
+
 Verás que se detiene, se instala y vuelve — la página se recarga sola cuando termina. Tarda
 alrededor de un minuto.
 

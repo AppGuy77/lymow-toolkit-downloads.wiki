@@ -25,6 +25,11 @@ Vaše dáta zostávajú v každom prípade zachované.
 Keď je k dispozícii nová verzia, vedľa **📖** v hlavičke sa objaví blikajúce **⚠️**. Kliknutím
 zobrazíte, čo sa zmenilo, a potom **Aktualizovať teraz** (Windows, macOS, Linux).
 
+Upozornenie sa zobrazí, aj keď je kosačka offline alebo nie je pripojená žiadna kosačka *(v2.8.4)*: Toolkit aktualizácie
+zisťuje pri otvorení stránky, pri opätovnom pripojení a vždy, keď sa na stránku vrátite (najviac raz za hodinu), a to popri
+pláne, ktorý si zvolíte na karte Aktualizácie. Samotné upozornenie nič nenainštaluje — rozhodnete vy, prípadne automatické
+aktualizácie, ak ste ich zapli.
+
 Uvidíte, ako sa zastaví, nainštaluje a vráti späť — po dokončení sa stránka sama znova načíta.
 Trvá to približne minútu.
 

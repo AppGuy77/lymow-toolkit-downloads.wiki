@@ -25,6 +25,10 @@ Je gegevens blijven in beide gevallen bewaard.
 Een knipperend **⚠️** verschijnt naast de **📖** in de kopbalk als er een nieuwe versie beschikbaar is.
 Klik erop om te zien wat er is veranderd, en daarna op **Nu bijwerken** (Windows, macOS, Linux).
 
+De melding verschijnt ook als de maaier offline is of er geen maaier is verbonden *(v2.8.4)*: de Toolkit kijkt wanneer de pagina opent,
+wanneer hij opnieuw verbinding maakt en wanneer je terugkomt op de pagina (hooguit één keer per uur), naast het schema dat je op het tabblad
+Updates kiest. Dat de melding verschijnt, installeert nog niets — dat kies jij, of automatische updates doen het als je die hebt aangezet.
+
 Je ziet hem stoppen, installeren en terugkomen — de pagina herlaadt zichzelf als het klaar is. Het duurt
 ongeveer een minuut.
 

@@ -25,6 +25,11 @@ Jūsų duomenys išsaugomi bet kuriuo atveju.
 Kai yra nauja versija, antraštėje šalia **📖** atsiranda mirksintis **⚠️**.
 Spustelėkite jį, kad pamatytumėte, kas pasikeitė, tada **Atnaujinti dabar** („Windows“, „macOS“, Linux).
 
+Šis pranešimas rodomas net tada, kai vejapjovė neprisijungusi arba neprijungta jokia vejapjovė *(v2.8.4)*: be tvarkaraščio,
+kurį pasirenkate Atnaujinimų skirtuke, Toolkit dar patikrina, kai atsidaro puslapis, kai jis vėl prisijungia ir kai prie jo
+grįžtate (ne dažniau kaip kartą per valandą). Pats pranešimas nieko neįdiegia — sprendžiate jūs arba automatiniai
+atnaujinimai, jei juos įjungėte.
+
 Pamatysite, kaip programa sustoja, įsidiegia ir vėl paleidžiama — baigus puslapis persikrauna pats. Tai trunka
 maždaug minutę.
 

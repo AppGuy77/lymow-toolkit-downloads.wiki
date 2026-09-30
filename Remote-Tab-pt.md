@@ -34,6 +34,13 @@ telemóvel nunca altera o computador.
 **Uma imagem atrasada põe a condução em pausa** *(v2.8.3)*. Se a imagem da câmara ficar mais de alguns segundos atrasada,
 a condução e as lâminas esperam até ela recuperar o atraso, e o ecrã indica-o — nunca conduz com base numa imagem antiga.
 
+**Manter a câmara ligada** *(v2.8.4)*. Para poupar dados 4G, a câmara normalmente para — e o robô sai do controlo remoto — quando a
+janela não está em primeiro plano (ao fim de 15 segundos) ou fica oculta (ao fim de 4 segundos). Ligue **Manter a câmara ligada**
+(por baixo de **Ligação da câmara**) e a câmara continua a funcionar quando a janela não está em primeiro plano, está minimizada
+ou o seu telemóvel está bloqueado. Ao ligá-la, é-lhe pedida confirmação: **tem de parar a câmara para terminar a sessão, caso
+contrário o robô fica em controlo remoto.** As lâminas só continuam a girar enquanto a imagem em direto continuar a chegar — um
+telemóvel bloqueado não mostra imagem, por isso aí as lâminas param. Em 4G, gasta dados móveis durante todo o tempo.
+
 **Num telemóvel, toque na imagem para iniciar a câmara** *(v2.7.1)*. Em vez de percorrer até um botão,
 toque na zona da câmara — diz **toque para iniciar a câmara** — e ela arranca e passa a ecrã inteiro na
 horizontal sozinha. O joystick fica sempre por cima de tudo o resto. O minimapa de posição **é
@@ -58,7 +65,8 @@ nunca tapa o joystick nem os botões das lâminas.
   robô foi parado — a página que o conduzia deixou de responder**.
 - **Um robô deixado em controlo remoto** pelo Toolkit — lâminas desligadas, ninguém a conduzi-lo nem a ver a sua
   câmara — é tirado dele ao fim de cerca de um minuto; um corte em curso é colocado em pausa, nunca cancelado. O controlo remoto
-  iniciado a partir da aplicação oficial nunca é tocado.
+  iniciado a partir da aplicação oficial nunca é tocado. Com a opção **Manter a câmara ligada** ativa *(v2.8.4)*, só
+  **Parar câmara** termina a sessão.
 - **Um movimento recusado é anunciado** no meio do ecrã com o motivo (sem imagem em direto, ou a ligação à
   nuvem não responde) — também em ecrã inteiro. Uma **paragem** recusada é anunciada como tal: o robô pode ainda estar
   em movimento.

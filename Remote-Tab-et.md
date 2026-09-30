@@ -33,6 +33,13 @@ kunagi arvutit.
 **Hilinev pilt peatab sõitmise** *(v2.8.3)*. Kui kaamerapilt jääb rohkem kui mõne sekundi võrra maha, ootavad sõitmine ja
 terad, kuni see järele jõuab, ning ekraan ütleb seda — sa ei sõida kunagi vana pildi järgi.
 
+**Hoia kaamera sees** *(v2.8.4)*. Tavaliselt kaamera peatub — ja niiduk väljub kaugjuhtimisest —, kui aken pole
+esiplaanil (15 sekundi pärast) või on peidetud (4 sekundi pärast), et säästa 4G andmesidet. Lülita sisse **Hoia kaamera sees** (juhtelemendi
+**Kaamera ühendus** all) ja kaamera töötab edasi ka siis, kui aken pole esiplaanil, on minimeeritud või su telefon on lukus.
+Sisselülitamisel palutakse sul kinnitada: **seansi lõpetamiseks pead kaamera peatama, muidu jääb niiduk
+kaugjuhtimisele.** Terad keerlevad edasi ainult seni, kuni otsepilt kohale tuleb — lukus telefon pilti ei näita, nii et
+siis terad peatuvad. 4G-l kulutab see kogu aeg mobiilset andmesidet.
+
 **Telefonis puuduta pilti, et kaamera käivitada** *(v2.7.1)*. Nupuni kerimise asemel puuduta kaameraala — sellel on kiri **puuduta kaamera käivitamiseks** — ning see käivitub ja läheb ise täisekraanile rõhtpaigutuses. Juhtkang jääb alati kõige peale. Asukoha **minikaart on sinu ekraani suurune**, sulgub puudutusega ja avaneb uuesti nurgas olevast **kaardi**nupust, nii et see ei kata kunagi juhtkangi ega terade nuppe.
 
 **Sõidukiirust** saab reguleerida kohe siinsamas kaugjuhtimise vahelehel.
@@ -51,9 +58,10 @@ terad, kuni see järele jõuab, ning ekraan ütleb seda — sa ei sõida kunagi 
 - **Keset sõitu kaduv leht** (vahekaart suleti, telefon lukustus, võrk kadus) ei saa oma peatamiskäsku saata, seega
   saadab selle Toolkit: niiduk peatatakse sekundi jooksul ja sündmuste logis seisab **Kaugjuhtimine: niiduk peatati —
   seda juhtinud leht vaikis**.
-- **Niiduk, mille Toolkit kaugjuhtimisele jättis** — terad väljas, keegi ei juhi seda ega vaata selle kaamerat —
-  viiakse sellest umbes minuti pärast välja; käimasolev niitmine pannakse pausile, seda ei tühistata kunagi. Ametlikust
-  rakendusest käivitatud kaugjuhtimist ei puututa kunagi.
+- **Niiduk, mille Toolkit kaugjuhtimisele jättis** — terad väljas, keegi ei juhi seda ega vaata selle
+  kaamerat — viiakse sellest umbes minuti pärast välja; käimasolev niitmine pannakse pausile, seda ei tühistata kunagi.
+  Ametlikust rakendusest käivitatud kaugjuhtimist ei puututa kunagi. Kui **Hoia kaamera sees** on sisse lülitatud *(v2.8.4)*,
+  lõpetab seansi ainult **Peata kaamera**.
 - **Tagasilükatud liigutusest teatatakse** ekraani keskel koos põhjusega (otsepilti pole või pilveühendus ei
   vasta) — ka täisekraanil. Kui tagasi lükatakse **peatamine**, öeldakse seda selgelt: niiduk võib endiselt
   liikuda.

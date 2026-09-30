@@ -34,6 +34,13 @@ datoru.
 **Novēlots attēls pauzē braukšanu** *(v2.8.3)*. Ja kameras attēls atpaliek vairāk nekā par dažām sekundēm, braukšana un
 asmeņi gaida, līdz tas panāk, un ekrāns to paziņo — jūs nekad nebraucat pēc veca attēla.
 
+**Turēt kameru ieslēgtu** *(v2.8.4)*. Parasti kamera apstājas — un pļāvējs iziet no tālvadības —, kad logs nav
+priekšplānā (pēc 15 sekundēm) vai ir paslēpts (pēc 4 sekundēm), lai taupītu 4G datus. Ieslēdziet **Turēt kameru ieslēgtu** (zem
+**Kameras savienojums**), un kamera turpina darboties arī tad, kad logs nav priekšplānā, ir minimizēts vai jūsu tālrunis ir bloķēts.
+Ieslēdzot to, jums tiek lūgts apstiprināt: **lai beigtu sesiju, jums jāaptur kamera, citādi pļāvējs paliek
+tālvadībā.** Asmeņi turpina griezties tikai tik ilgi, kamēr pienāk tiešraides attēls — bloķēts tālrunis attēlu nerāda, tāpēc
+tad asmeņi apstājas. Izmantojot 4G, kamera visu laiku tērē mobilos datus.
+
 **Tālrunī pieskarieties attēlam, lai sāktu kameru** *(v2.7.1)*. Tā vietā, lai ritinātu līdz pogai, pieskarieties kameras laukumam — tajā ir rakstīts **Pieskarieties, lai sāktu kameru** — un tā pati sākas un pāriet pilnekrānā ainavas režīmā. Kursorsvira vienmēr atrodas virs visa pārējā. Pozīcijas **minikarte ir pielāgota jūsu ekrāna izmēram**, aizveras ar pieskārienu un atkal atveras no **kartes** pogas stūrī, tāpēc tā nekad neaizsedz kursorsviru vai asmeņu pogas.
 
 **Braukšanas ātrums** ir regulējams turpat cilnē “Tālvadība”.
@@ -53,8 +60,9 @@ asmeņi gaida, līdz tas panāk, un ekrāns to paziņo — jūs nekad nebraucat 
   apturēšanas komandu, tāpēc to nosūta Toolkit: pļāvējs tiek apturēts sekundes laikā, un notikumu žurnālā ir rakstīts
   **Tālvadība: pļāvējs tika apturēts — lapa, kas to vadīja, apklusa**.
 - **Pļāvējs, ko Toolkit atstājis tālvadībā** — asmeņi izslēgti, neviens to nevada un nevēro tā
-  kameru —, pēc aptuveni minūtes tiek izvests no tās; notiekoša pļaušana tiek pauzēta, nekad netiek atcelta.
-  Tālvadība, kas sākta no oficiālās lietotnes, netiek aiztikta nekad.
+  kameru —, pēc aptuveni minūtes tiek izvests no tās; notiekoša pļaušana tiek pauzēta, nekad netiek atcelta. Tālvadība,
+  kas sākta no oficiālās lietotnes, netiek aiztikta nekad. Ja ir ieslēgts **Turēt kameru ieslēgtu** *(v2.8.4)*, sesiju
+  beidz tikai **Apturēt kameru**.
 - **Atteikta kustība tiek paziņota** ekrāna vidū kopā ar iemeslu (nav tiešraides attēla vai mākoņa
   savienojums neatbild) — arī pilnekrānā. Atteikta **apturēšana** tiek nosaukta tieši tā: pļāvējs, iespējams,
   joprojām kustas.

@@ -34,6 +34,13 @@ kompiuterio nustatymų.
 **Vėluojantis vaizdas pristabdo vairavimą** *(v2.8.3)*. Jei kameros vaizdas atsilieka daugiau nei keliomis sekundėmis, vairavimas ir
 peiliai laukia, kol jis pasivys, ir ekrane apie tai pranešama — niekada nevairuojate pagal seną vaizdą.
 
+**Palikti kamerą įjungtą** *(v2.8.4)*. Paprastai kamera išsijungia — o vejapjovė išeina iš nuotolinio valdymo — kai langas
+nėra pirmame plane (po 15 sekundžių) arba yra paslėptas (po 4 sekundžių), kad būtų taupomi 4G duomenys. Įjunkite
+**Palikti kamerą įjungtą** (po valdikliu **Kameros ryšys**), ir kamera veiks toliau, net kai langas nėra pirmame plane,
+yra sumažintas arba jūsų telefonas užrakintas. Įjungiant prašoma patvirtinti: **norėdami baigti seansą, turite išjungti
+kamerą, kitaip vejapjovė liks nuotolinio valdymo režime.** Peiliai sukasi tik tol, kol toliau atkeliauja tiesioginis
+vaizdas — užrakintas telefonas vaizdo nerodo, todėl tada peiliai sustoja. Per 4G kamera visą laiką naudoja mobiliuosius duomenis.
+
 **Telefone bakstelėkite vaizdą, kad paleistumėte kamerą** *(v2.7.1)*. Užuot slinkę iki mygtuko, bakstelėkite kameros sritį — joje rašoma **bakstelėkite, kad paleistumėte kamerą** — ir ji pati pasileidžia bei pereina į viso ekrano režimą gulsčioje padėtyje. Vairalazdė visada yra virš visko kito. Padėties **mini žemėlapis pritaikytas jūsų ekrano dydžiui**, užsidaro bakstelėjus ir vėl atsidaro paspaudus **žemėlapio** mygtuką kampe, todėl niekada neuždengia vairalazdės ar peilių mygtukų.
 
 **Važiavimo greitį** galima reguliuoti čia pat, Nuotolinio valdymo kortelėje.
@@ -52,9 +59,10 @@ peiliai laukia, kol jis pasivys, ir ekrane apie tai pranešama — niekada nevai
 - **Važiuojant dingęs puslapis** (uždarytas naršyklės skirtukas, užrakintas telefonas, prarastas tinklas) negali
   išsiųsti savo sustabdymo komandos, todėl ją išsiunčia Toolkit: vejapjovė sustabdoma per sekundę, o įvykių žurnale
   rašoma **Nuotolinis valdymas: vejapjovė sustabdyta — ją vairavęs puslapis nutilo**.
-- **Vejapjovė, Toolkit palikta nuotolinio valdymo režime** — peiliai išjungti, niekas jos nevairuoja ir nežiūri jos
-  kameros — maždaug po minutės iš to režimo išvedama; vykstantis pjovimas pristabdomas, niekada neatšaukiamas.
-  Nuotolinis valdymas, pradėtas iš oficialios programėlės, niekada neliečiamas.
+- Toolkit **nuotolinio valdymo režime palikta vejapjovė** — peiliai išjungti, niekas jos nevairuoja ir nežiūri jos
+  kameros — maždaug po minutės iš to režimo išvedama; vykstantis pjovimas pristabdomas, niekada neatšaukiamas. Nuotolinis
+  valdymas, pradėtas iš oficialios programėlės, niekada neliečiamas. Kai įjungtas jungiklis **Palikti kamerą įjungtą**
+  *(v2.8.4)*, seansą baigia tik mygtukas **Išjungti kamerą**.
 - **Atmestas judesys pranešamas** ekrano viduryje, nurodant priežastį (nėra tiesioginio vaizdo arba debesies
   ryšys neatsako) — taip pat ir viso ekrano režimu. Atmestas **sustabdymas** ir įvardijamas kaip sustabdymas: vejapjovė
   gali vis dar judėti.

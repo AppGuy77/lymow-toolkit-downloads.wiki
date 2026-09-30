@@ -34,6 +34,13 @@ computeren.
 **Et forsinket billede sætter kørslen på pause** *(v2.8.3)*. Hvis kamerabilledet kommer mere end et par sekunder bagud, venter
 kørslen og knivene, indtil det har indhentet forsinkelsen, og skærmen siger det — du kører aldrig efter et gammelt billede.
 
+**Hold kameraet tændt** *(v2.8.4)*. Normalt stopper kameraet — og plæneklipperen går ud af fjernstyring — når vinduet ikke
+er i forgrunden (efter 15 sekunder) eller er skjult (efter 4 sekunder), for at spare på 4G-data. Slår du **Hold kameraet tændt**
+til (under **Kameraforbindelse**), bliver kameraet ved med at køre, når vinduet ikke er i forgrunden, er minimeret, eller
+din telefon er låst. Når du slår det til, bliver du bedt om at bekræfte: **du skal stoppe kameraet for at afslutte sessionen,
+ellers bliver plæneklipperen i fjernstyring.** Knivene drejer kun videre, så længe livebilledet bliver ved med at komme
+— en låst telefon viser intet billede, så dér stopper knivene. På 4G bruger det mobildata hele tiden.
+
 **På en telefon starter du kameraet ved at trykke på billedet** *(v2.7.1)*. I stedet for at rulle ned til en knap trykker du på kameraområdet — der står **tryk for at starte kameraet** — og det starter og går selv i fuld skærm i liggende format. Joysticket sidder altid oven på alt andet. **Det lille positionskort tilpasses din skærm**, lukkes med et tryk og åbnes igen fra **kort**-knappen i hjørnet, så det aldrig dækker joysticket eller knivknapperne.
 
 **Kørehastigheden** kan justeres direkte i fanen Fjernstyring.
@@ -54,7 +61,8 @@ kørslen og knivene, indtil det har indhentet forsinkelsen, og skærmen siger de
   blev stoppet — siden, der kørte den, blev tavs**.
 - **En plæneklipper efterladt i fjernstyring** af Toolkittet — knivene slået fra, ingen der kører den eller ser på dens
   kamera — tages ud af den efter cirka et minut; en igangværende klipning sættes på pause, annulleres aldrig. Fjernstyring
-  startet fra den officielle app røres aldrig.
+  startet fra den officielle app røres aldrig. Med **Hold kameraet tændt** slået til *(v2.8.4)* er det kun **Stop kamera**,
+  der afslutter sessionen.
 - **En afvist bevægelse meldes** midt på skærmen med årsagen (intet livebillede, eller skyforbindelsen
   svarer ikke) — også i fuld skærm. Et afvist **stop** meldes som netop det: plæneklipperen kan stadig
   være i bevægelse.

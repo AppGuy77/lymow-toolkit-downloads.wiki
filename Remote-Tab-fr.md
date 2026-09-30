@@ -34,6 +34,13 @@ jamais aux réglages de l'ordinateur.
 **Une image en retard met le pilotage en pause** *(v2.8.3)*. Si l'image de la caméra prend plus de quelques secondes de retard, le pilotage et
 les lames attendent qu'elle rattrape son retard, et l'écran l'indique — vous ne pilotez jamais sur une image ancienne.
 
+**Garder la caméra allumée** *(v2.8.4)*. Normalement, la caméra s'arrête — et la tondeuse sort de la télécommande — quand la fenêtre n'est pas
+au premier plan (au bout de 15 secondes) ou qu'elle est masquée (au bout de 4 secondes), pour économiser les données 4G. Activez **Garder la caméra allumée** (sous
+**Liaison caméra**) et la caméra continue de fonctionner quand la fenêtre n'est pas au premier plan, qu'elle est réduite ou que votre téléphone est verrouillé.
+L'activer vous demande une confirmation : **vous devez arrêter la caméra pour mettre fin à la session, sinon la tondeuse reste en
+télécommande.** Les lames ne continuent de tourner que tant que l'image en direct arrive — un téléphone verrouillé n'affiche aucune image, les
+lames s'arrêtent donc dans ce cas. En 4G, elle consomme des données cellulaires pendant tout ce temps.
+
 **Sur un téléphone, touchez l'image pour démarrer la caméra** *(v2.7.1)*. Au lieu de faire défiler jusqu'à un bouton,
 touchez la zone de la caméra — elle affiche **touchez pour démarrer la caméra** — et elle démarre et passe en plein écran en
 mode paysage d'elle-même. Le joystick reste toujours au-dessus de tout le reste. La **mini-carte de position est
@@ -58,7 +65,8 @@ La **vitesse de pilotage** se règle directement dans l'onglet Télécommande.
   **Télécommande : la tondeuse a été arrêtée — la page qui la pilotait s'est interrompue**.
 - **Une tondeuse laissée en télécommande** par le Toolkit — lames arrêtées, personne ne la pilotant ni ne regardant sa
   caméra — en est sortie au bout d'environ une minute ; une tonte en cours est mise en pause, jamais annulée. La télécommande
-  lancée depuis l'application officielle n'est jamais touchée.
+  lancée depuis l'application officielle n'est jamais touchée. Lorsque **Garder la caméra allumée** est activé *(v2.8.4)*, seul
+  **Arrêter la caméra** met fin à la session.
 - **Un déplacement refusé est signalé** au milieu de l'écran avec la raison (pas d'image en direct, ou la liaison cloud
   qui ne répond pas) — y compris en plein écran. Un **arrêt** refusé est présenté comme tel : la tondeuse est peut-être encore
   en mouvement.
