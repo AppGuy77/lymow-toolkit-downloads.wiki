@@ -89,7 +89,7 @@ Kolik Toolkit s touto sekačkou komunikuje přes cloud Lymow:
 
 Když sekačka stojí a není co zaznamenávat, Toolkit se o minutu později odpojí a znovu se připojí, jakmile
 Lymow ohlásí, že se sekačka spustila, pokračuje nebo se zastavila kvůli chybě, když otevřete stránku nebo odešlete
-příkaz, před plánem Toolkitu a kvůli kameře. **Zůstat stále připojen** (Nastavení → Dálkové ovládání a připojení)
+příkaz, před plánem Toolkitu a kvůli kameře. **Zůstat stále připojen** (Nastavení → Připojení)
 ho nechá připojený, jako dřív. Spánek pro Home Assistant neznamená „offline“: Home Assistant si ponechá poslední hodnoty.
 
 ## Protokol událostí 🧰

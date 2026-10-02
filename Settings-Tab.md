@@ -273,11 +273,16 @@ faults) arrive through the same channel, one per event. The **Notification level
 app's own per-mower setting; the Toolkit keeps it on **All** and it is locked, because the Toolkit also wakes up
 and acts on those messages. What reaches your phone is still chosen in **Which notifications**.
 
-**Stay connected all the time** *(v2.8.1, under Remote & connectivity)*: off by default. When the mower has been
+**Stay connected all the time** *(v2.8.1, under Connectivity)*: a switch, off by default. When the mower has been
 stopped for a minute with nothing to capture, the Toolkit disconnects from the Lymow cloud like the official app
 does when it is closed, and connects again the moment Lymow says the mower started, resumed or stopped on an
 error, when you open the page, send a command, before a Toolkit schedule, and for the camera. On = stay connected
 around the clock, as before. See **[Advanced Data](Advanced-Data-Tab)** → Cloud traffic.
+
+**Network priority** *(v2.8.6, under Connectivity)*: the mower's own setting, the same as the official app's
+Settings → Network → Network Priority, for each mower. **WiFi preferred**: the mower uses Wi-Fi when it is available
+and switches to 4G by itself if Wi-Fi drops. **4G preferred**: it always uses cellular data when 4G is available —
+cellular data charges may apply. The Toolkit asks before switching and says when the mower has confirmed it.
 
 
 ## 🌱 Freshness thresholds 🧰

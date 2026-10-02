@@ -284,7 +284,9 @@ confirmed it), and the notification list has its own **Mow canceled** row. Leave
 from the official app or share the account with a second Toolkit or the Home Assistant add-on.
 
 **Auto-recover never restarts a mower on its dock** *(v2.8.1)*: a fault the mower reports while docked is left
-for you, even at a full battery.
+for you, even at a full battery. *(v2.8.6)* **Charging not detected (#51)** counts as on the dock — the event log says
+to check the charging contacts — and a fault on the way home is resumed on the way home, never back out to mow; a
+fault mid-mow still resumes the mow.
 
 ## What gets logged
 

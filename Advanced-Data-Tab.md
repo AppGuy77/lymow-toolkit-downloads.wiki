@@ -100,7 +100,7 @@ How much the Toolkit talks to this mower through the Lymow cloud:
 
 When the mower is stopped with nothing to capture, the Toolkit disconnects a minute later and connects again the
 moment Lymow says the mower started, resumed or stopped on an error, when you open the page or send a command,
-before a Toolkit schedule and for the camera. **Stay connected all the time** (Settings → Remote & connectivity)
+before a Toolkit schedule and for the camera. **Stay connected all the time** (Settings → Connectivity)
 keeps it connected, as before. Asleep is not "offline" to Home Assistant, which keeps the last values.
 
 ## Event log 🧰

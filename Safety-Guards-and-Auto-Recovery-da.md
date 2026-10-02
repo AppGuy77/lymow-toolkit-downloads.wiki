@@ -269,7 +269,9 @@ plæneklipperen bekræftede det), og notifikationslisten har sin egen række **K
 du starter klipninger manuelt fra den officielle app eller deler kontoen med et andet Toolkit eller Home Assistant-add-on'et.
 
 **Automatisk genopretning genstarter aldrig en plæneklipper i ladestationen** *(v2.8.1)*: en fejl, som plæneklipperen melder,
-mens den står i ladestationen, overlades til dig, selv med fuldt batteri.
+mens den står i ladestationen, overlades til dig, selv med fuldt batteri. *(v2.8.6)* **Opladning ikke registreret (#51)** tæller
+som at stå i ladestationen — hændelsesloggen beder dig tjekke ladekontakterne — og en fejl på vej hjem genoptages på vej
+hjem, aldrig ud igen for at klippe; en fejl midt i en klipning genoptager stadig klipningen.
 
 ## Hvad der logges
 

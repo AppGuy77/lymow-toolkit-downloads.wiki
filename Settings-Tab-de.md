@@ -263,12 +263,18 @@ gestartet“, Regen, Ladefehler), kommen über denselben Kanal, eine pro Ereigni
 auf **Alle**, und sie ist gesperrt, weil das Toolkit durch diese Meldungen auch aufwacht und auf sie reagiert. Was
 auf deinem Handy ankommt, wählst du weiterhin unter **Welche Benachrichtigungen**.
 
-**Immer verbunden bleiben** *(v2.8.1, unter Fernsteuerung & Verbindung)*: standardmäßig aus. Steht der Mäher seit
+**Immer verbunden bleiben** *(v2.8.1, unter Verbindung)*: ein Schalter, standardmäßig aus. Steht der Mäher seit
 einer Minute und gibt es nichts zu erfassen, trennt das Toolkit die Verbindung zur Lymow-Cloud, so wie die offizielle
 App, wenn sie geschlossen ist, und verbindet sich sofort wieder, sobald Lymow meldet, dass der Mäher gestartet ist,
 den Mähvorgang fortgesetzt hat oder wegen eines Fehlers angehalten hat, wenn du die Seite öffnest, einen Befehl
 sendest, vor einem Toolkit-Zeitplan und für die Kamera. Ein = rund um die Uhr verbunden bleiben, wie bisher. Siehe
 **[Erweiterte Daten](Advanced-Data-Tab-de)** → Cloud-Verkehr.
+
+**Netzwerkpriorität** *(v2.8.6, unter Verbindung)*: die eigene Einstellung des Mähers, dieselbe wie in der offiziellen App
+unter Einstellungen → Netzwerk → Netzwerkpriorität, für jeden Mäher. **WiFi bevorzugt**: Der Mäher nutzt WiFi, wenn es
+verfügbar ist, und wechselt von selbst auf 4G, wenn WiFi ausfällt. **4G bevorzugt**: Er nutzt immer Mobilfunkdaten, wenn
+4G verfügbar ist — dabei können Mobilfunkkosten anfallen. Das Toolkit fragt vor dem Umschalten nach und meldet, wenn der
+Mäher es bestätigt hat.
 
 
 ## 🌱 Schwellenwerte der Zonenfrische 🧰

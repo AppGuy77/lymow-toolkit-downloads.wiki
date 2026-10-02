@@ -90,7 +90,7 @@ Hvor meget Toolkittet kommunikerer med denne plæneklipper via Lymow-skyen:
 
 Når plæneklipperen står stille uden noget at indsamle, afbryder Toolkittet forbindelsen et minut senere og opretter forbindelse igen,
 i samme øjeblik Lymow melder, at plæneklipperen er startet, har genoptaget eller er stoppet på grund af en fejl, når du åbner siden eller sender en kommando,
-før en Toolkit-tidsplan og til kameraet. **Forbliv tilsluttet hele tiden** (Indstillinger → Fjernstyring & forbindelse)
+før en Toolkit-tidsplan og til kameraet. **Forbliv tilsluttet hele tiden** (Indstillinger → Forbindelse)
 holder forbindelsen åben, som før. I dvale er ikke „offline“ for Home Assistant, som beholder de seneste værdier.
 
 ## Hændelseslog 🧰

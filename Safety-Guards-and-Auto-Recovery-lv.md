@@ -268,8 +268,11 @@ Notikumu žurnāls norāda, kas notika («🚫 Pļaušana atcelta — to nesāka
 to apstiprināja), un paziņojumu sarakstā ir sava rinda **Pļaušana atcelta**. Atstājiet to izslēgtu, ja sākat pļaušanu ar roku
 no oficiālās lietotnes vai koplietojat kontu ar otru Toolkit vai Home Assistant papildinājumu.
 
-**Automātiskā atkopšana nekad nerestartē pļāvēju, kas atrodas stacijā** *(v2.8.1)*: kļūmi, par ko pļāvējs ziņo, stāvot stacijā, tā atstāj
-jums, pat ja akumulators ir pilns.
+**Automātiskā atkopšana nekad nerestartē pļāvēju, kas atrodas stacijā** *(v2.8.1)*: kļūmi, par ko pļāvējs ziņo,
+stāvot stacijā, tā atstāj jums, pat ja akumulators ir pilns. *(v2.8.6)* **Uzlāde nav konstatēta (#51)** tiek
+uzskatīta par atrašanos stacijā — notikumu žurnālā norādīts pārbaudīt uzlādes kontaktus —, un pēc kļūmes ceļā uz
+staciju pļāvējs turpina ceļu uz staciju, nekad neatgriežoties pļaut; pēc kļūmes pļaušanas vidū pļaušana joprojām
+tiek turpināta.
 
 ## Kas tiek reģistrēts
 

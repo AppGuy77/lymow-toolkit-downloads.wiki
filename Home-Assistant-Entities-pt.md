@@ -29,7 +29,7 @@ As duas mais úteis são **Current zone** e **Current channel**. O robô não co
 Toolkit calcula-as a partir da posição dele em relação ao seu mapa. Onde as zonas se sobrepõem, Current zone é a zona que está a ser cortada — a zona que o corte em curso selecionou e ainda não terminou — e não qualquer polígono que por acaso contenha o robô. **In dock channel** a ligar-se é um
 gatilho limpo para o portão da garagem, muito melhor do que adivinhar só pelo estado.
 
-Ligar o **controlo** adiciona a entidade do robô (iniciar, pausar, acoplar), Estação, Acoplar e cancelar, Cancelar tarefa, Limpar erro, Autoverificação, um interruptor WiFi/4G e um interruptor das Luzes, para que as suas automações e os botões das notificações possam atuar sobre o robô. A condução remota não é uma entidade do Home Assistant: é a própria vista de comando do Toolkit no painel. **A reposição de fábrica nunca é exposta.**
+Ligar o **controlo** adiciona a entidade do robô (iniciar, pausar, acoplar), Estação, Acoplar e cancelar, Cancelar tarefa, Limpar erro, Autoverificação e um interruptor das Luzes, para que as suas automações e os botões das notificações possam atuar sobre o robô. Ao ligá-lo, é perguntado se o robô deve ficar ligado à nuvem ou apenas responder a comandos *(v2.8.6)* — consulte **Manter sempre ligado** em **[Definições](Settings-Tab-pt)**. A condução remota não é uma entidade do Home Assistant: é a própria vista de comando do Toolkit no painel. **A reposição de fábrica nunca é exposta.**
 
 > A partir da v1.50.2 não há entidade de câmara nem interruptor Camera separados — a câmara em direto vive no
 > cartão de controlo remoto do painel (o próprio separador Comando do Toolkit, incorporado abaixo). Se tinha a antiga

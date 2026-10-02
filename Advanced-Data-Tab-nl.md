@@ -90,7 +90,7 @@ Hoeveel de Toolkit via de Lymow-cloud met deze maaier praat:
 
 Staat de maaier stil en is er niets vast te leggen, dan verbreekt de Toolkit een minuut later de verbinding en maakt hij weer
 verbinding zodra Lymow meldt dat de maaier is gestart, hervat of door een fout is gestopt, als je de pagina opent of een opdracht
-stuurt, vóór een Toolkit-schema en voor de camera. **Altijd verbonden blijven** (Instellingen → Afstandsbediening & verbinding)
+stuurt, vóór een Toolkit-schema en voor de camera. **Altijd verbonden blijven** (Instellingen → Verbinding)
 houdt de verbinding in stand, zoals vroeger. Slaapstand is voor Home Assistant geen „offline”: Home Assistant houdt de laatste waarden vast.
 
 ## Gebeurtenislogboek 🧰

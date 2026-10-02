@@ -72,23 +72,25 @@ siis terad peatuvad. 4G-l kulutab see kogu aeg mobiilset andmesidet.
 Kaamera edastab pilti olenemata sellest, kas niiduk on sinu kodusel **Wi-Fi**-l või väljas **4G/mobiilsides**.
 
 - See **kasutab esmalt Wi-Fi-t** (mobiilset andmesidet ei kuluta) ja lülitub omal algatusel 4G-le,
-  minnes tagasi Wi-Fi-le kohe, kui niiduk on seal taas kättesaadav. *(v2.8.5)* Wi-Fi pilt käivitub **Toolkiti kaudu**
-  — samamoodi, nagu VLC niiduki kaamera avab — ja peaks ilmuma mõne sekundiga. See ühendub ühe korra ja jääb püsima:
+  minnes tagasi Wi-Fi-le kohe, kui niiduk on seal taas kättesaadav. *(v2.8.6)* Proovitakse mõlemat Wi-Fi teed — **Toolkiti
+  kaudu** (samamoodi, nagu VLC niiduki kaamera avab) ja niiduki **otseühendust** sinu brauseriga — kumbagi seni, kuni
+  pilt ilmub, ning esimesena proovitakse teed, mis eelmisel korral toimis. See ühendub ühe korra ja jääb püsima:
   sama niiduki kaamera avamine teisel ekraanil võtab selle üle ja esimene ekraan ütleb
   **Teisel ekraanil · puuduta tagasivõtmiseks**.
-- **Kui Wi-Fi ei saa toimida, ütleb see seda mõne sõnaga** *(v2.8.5)*: **WiFi väljas**, **WiFi: IP puudub** (niiduki
-  Wi-Fi ei andnud talle aadressi) või **WiFi: IP pole kättesaadav** (aadress ei vasta Toolkitile). Režiimil **Automaatne**
-  läheb kaamera siis otse 4G-le. **Seaded → Kaamera — signaalitasemed** näitab iga niiduki võrku: Wi-Fi, millega see
-  liitus, selle aadressi ja seda, kas see vastab.
+- **4G ainult siis, kui Wi-Fi tõesti ei tööta** *(v2.8.6)*: režiimil **Automaatne** kasutab kaamera 4G-d, kui niiduki
+  Wi-Fi ei tööta (niiduk teatab 4G-ühendusest ja tal pole Wi-Fi aadressi — pildi all on **WiFi väljas** või **WiFi: IP puudub**),
+  kui selle signaal on alla sinu seatud taseme või kui ükski Wi-Fi tee pilti ei anna. **Ainult WiFi** ei kasuta kunagi 4G-d.
+  **WiFi: IP pole kättesaadav** tähendab, et aadress ei vasta Toolkitile; otseühendust proovitakse siiski. **Seaded → Kaamera — signaalitasemed**
+  näitab iga niiduki võrku: Wi-Fi, millega see liitus, selle aadressi ja seda, kas see vastab.
 - Olek **näitab alati, kumba sa parasjagu kasutad**, nii et tead, millal kulutad mobiilset
   andmesidet. Telefonis on see lühike — **🛜** Wi-Fi ja **4G** mobiilside jaoks — pika rea asemel,
   mis varem ekraani servast välja jooksis *(v2.7.1)*.
 - **Kodust eemal või siis, kui otseühendust ei teki, tuleb pilt „Toolkiti kaudu“** (v2.1.8): Toolkit
   toob niiduki kaamerapildi sinu koduvõrgu kaudu ja edastab selle sulle oma sisselogitud ühenduse
-  kaudu — läbi eemallingi, Home Assistanti ja Nabu Casa. Turvalised lehed dekodeerivad selle tarkvaraliselt,
-  iPhone'id esitavad seda Apple'i HLS-ina ja Windowsi arvuti tavalisel `http://` lehel (Home Assistant
-  kohtvõrgus, `http://<address>:8787`) esitab seda WebRTC kaudu Toolkiti arvuti pordi **8788** (UDP + TCP)
-  kaudu, mille Windowsi paigaldaja avab. Kui relee pilti näidata ei suuda, ütleb olek täpselt, miks.
+  kaudu — läbi eemallingi, Home Assistanti ja Nabu Casa. Turvalised lehed dekodeerivad selle tarkvaraliselt ja
+  iPhone'id esitavad seda Apple'i HLS-ina. Windowsi arvuti tavalisel `http://` lehel (Home Assistant, Docker, Ubuntu
+  või Mac kohtvõrgus) kasutab Wi-Fi jaoks hoopis niiduki otseühendust *(v2.8.6)* — edastatud pilt on seal üleni roheline.
+  Kui relee pilti näidata ei suuda, ütleb olek täpselt, miks.
 - Juhtelement **Kaamera ühendus** (**Auto / Wi-Fi / 4G**) laseb sul selle peale sundida. Jäta see **Auto** peale
   või vali **4G**, kui sinu niiduk töötab alati ainult mobiilsidel. See on mõlemas kaameravaates, täisekraanil ja
   ruudustiku igal kaameral — üks seadistus niiduki kohta, salvestatud serverisse, seega sama igal seadmel,
@@ -118,7 +120,7 @@ Kaamera edastab pilti olenemata sellest, kas niiduk on sinu kodusel **Wi-Fi**-l 
   ametlikus rakenduses uuesti (või taaskäivita laiendaja); **Seaded → Kaamera — signaalitasemed** näitab aadressi, mille
   niiduk sai.
 - **Wi-Fi kaamera langeb alati tagasi 4G-le? Kontrolli esmalt oma ruuteri multicast-seadeid.** Wi-Fi
-  pildi viimane katse on otseühendus sinu telefoni/arvuti ja niiduki vahel ning nad leiavad teineteise
+  pildi otseühendus ühendab sinu telefoni/arvuti ja niiduki ning nad leiavad teineteise
   multicasti abil. Lülita SISSE **multicast routing** (LAN → IPTV) *ja* **IGMP Snooping**
   (Wireless → Professional). Kui kumbki neist on väljas, ei saa Wi-Fi kaamera kunagi ühenduda —
   ei Toolkitis *ega* ametlikus Lymow rakenduses — samal ajal kui 4G töötab edasi. Vaata

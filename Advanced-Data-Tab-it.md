@@ -92,7 +92,7 @@ Quanto il Toolkit comunica con questo robot tramite il cloud Lymow:
 
 Quando il robot è fermo senza nulla da rilevare, il Toolkit si disconnette un minuto dopo e si riconnette nel
 momento in cui Lymow dice che il robot è partito, ha ripreso o si è fermato per un errore, quando apri la pagina o invii un comando,
-prima di una programmazione del Toolkit e per la telecamera. **Resta sempre connesso** (Impostazioni → Controllo remoto e connettività)
+prima di una programmazione del Toolkit e per la telecamera. **Resta sempre connesso** (Impostazioni → Connettività)
 lo mantiene connesso, come prima. In standby non significa «offline» per Home Assistant, che conserva gli ultimi valori.
 
 ## Registro eventi 🧰

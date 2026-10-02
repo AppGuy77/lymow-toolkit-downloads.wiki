@@ -266,12 +266,18 @@ saját, fűnyírónkénti beállítása; a Toolkit **Összes** értéken tartja,
 üzenetekre fel is ébred, és reagál rájuk. Hogy mi jut el a telefonjára, azt továbbra is a **Mely értesítések** alatt
 lehet kiválasztani.
 
-**Maradjon mindig csatlakozva** *(v2.8.1, a Távirányítás és kapcsolat alatt)*: alapból kikapcsolva. Ha a fűnyíró
+**Maradjon mindig csatlakozva** *(v2.8.1, a Kapcsolat alatt)*: kapcsoló, alapból kikapcsolva. Ha a fűnyíró
 egy perce áll, és nincs mit rögzíteni, a Toolkit bontja a kapcsolatot a Lymow-felhővel, ahogy a hivatalos alkalmazás
 is teszi, amikor be van zárva, és azonnal újra csatlakozik, amint a Lymow jelzi, hogy a fűnyíró elindult, folytatta a
 munkát vagy hibával leállt, továbbá amikor megnyitja az oldalt, parancsot küld, egy Toolkit-ütemezés előtt, valamint a
 kamerához. Be = a kapcsolat éjjel-nappal megmarad, mint korábban. Lásd: **[Részletes adatok](Advanced-Data-Tab-hu)** →
 Felhőforgalom.
+
+**Hálózati prioritás** *(v2.8.6, a Kapcsolat alatt)*: a fűnyíró saját beállítása, ugyanaz, mint a hivatalos
+alkalmazásban a Beállítások → Hálózat → Hálózati prioritás, minden fűnyíróhoz külön. **WiFi előnyben**: a fűnyíró
+Wi-Fi-t használ, ha az elérhető, és magától 4G-re vált, ha a Wi-Fi megszakad. **4G előnyben**: mindig mobiladatot
+használ, ha a 4G elérhető — ez mobiladat-díjakkal járhat. A Toolkit a váltás előtt rákérdez, és jelzi, amikor a
+fűnyíró megerősítette.
 
 
 ## 🌱 Frissességi küszöbök 🧰

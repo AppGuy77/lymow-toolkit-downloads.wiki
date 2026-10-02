@@ -77,23 +77,25 @@ nunca tapa o joystick nem os botões das lâminas.
 A câmara transmite quer o robô esteja no **Wi-Fi** de sua casa quer esteja lá fora em **4G/rede móvel**.
 
 - **Usa primeiro o Wi-Fi** (sem dados móveis) e passa sozinha para 4G, voltando ao
-  Wi-Fi assim que o robô volta a estar acessível por essa via. *(v2.8.5)* A imagem por Wi-Fi arranca **através do Toolkit**
-  — tal como o VLC abre a câmara do robô — e deve aparecer em poucos segundos. Liga-se uma vez e mantém-se: abrir
+  Wi-Fi assim que o robô volta a estar acessível por essa via. *(v2.8.6)* São tentadas as duas vias Wi-Fi — **através do
+  Toolkit** (tal como o VLC abre a câmara do robô) e a **ligação direta** do robô ao seu navegador — cada uma até chegar
+  uma imagem, e a via que funcionou da última vez é tentada primeiro. Liga-se uma vez e mantém-se: abrir
   a câmara do mesmo robô noutro ecrã transfere-a para esse ecrã, e o primeiro ecrã indica
   **Noutro ecrã · toque para retomar**.
-- **Quando o Wi-Fi não consegue funcionar, a câmara di-lo em poucas palavras** *(v2.8.5)*: **WiFi desligado**, **WiFi: sem IP** (o Wi-Fi
-  do robô não lhe atribuiu nenhum endereço) ou **WiFi: IP inacessível** (o endereço não responde ao Toolkit). Em **Automático** a câmara
-  passa então diretamente para 4G. **Definições → Câmara — níveis de sinal** mostra a rede de cada robô: o Wi-Fi a que se ligou,
-  o seu endereço e se ele responde.
+- **4G só quando o Wi-Fi está mesmo indisponível** *(v2.8.6)*: em **Automático** a câmara usa 4G quando o Wi-Fi do robô está indisponível (o robô
+  indica 4G e não tem endereço Wi-Fi — **WiFi desligado** ou **WiFi: sem IP** por baixo da imagem), quando o seu sinal está abaixo
+  do nível que definiu, ou quando nenhuma via Wi-Fi dá imagem. **Só WiFi** nunca usa 4G. **WiFi: IP inacessível** significa que o
+  endereço não responde ao Toolkit; a ligação direta continua a ser tentada. **Definições → Câmara — níveis de sinal** mostra a rede de cada
+  robô: o Wi-Fi a que se ligou, o seu endereço e se ele responde.
 - O estado **diz-lhe sempre em qual das duas está**, para que saiba quando está a gastar dados
   móveis. Num telemóvel é curto — **🛜** para Wi-Fi, **4G** para rede móvel — em vez de uma linha longa
   que costumava sair para fora da margem do ecrã *(v2.7.1)*.
 - **Fora de casa, ou quando a ligação direta não se estabelece, a imagem chega «via Toolkit»** (v2.1.8): o
   Toolkit vai buscar a câmara do corta-relva pela sua rede doméstica e retransmite-a para si pela sua própria
   ligação com sessão iniciada — através da ligação de acesso remoto, do Home Assistant e do Nabu Casa. As páginas
-  seguras descodificam-na por software, os iPhones reproduzem-na como HLS da Apple, e num PC Windows numa página
-  `http://` simples (Home Assistant na rede local, `http://<address>:8787`) é reproduzida por WebRTC através da
-  porta **8788** (UDP + TCP) do computador do Toolkit, que o instalador do Windows abre. Quando a retransmissão
+  seguras descodificam-na por software e os iPhones reproduzem-na como HLS da Apple. Um PC Windows numa página
+  `http://` simples (Home Assistant, Docker, Ubuntu ou Mac na rede local) usa antes a ligação direta do robô para o Wi-Fi
+  *(v2.8.6)* — aí a imagem retransmitida aparece verde. Quando a retransmissão
   não consegue mostrar imagem, o estado diz exatamente porquê.
 - Um controlo **Ligação da câmara** (**Auto / Wi-Fi / 4G**) permite forçá-la. Deixe-o em **Auto**,
   ou escolha **4G** se o seu corta-relva só funciona por dados móveis. Está em ambas as vistas da câmara, em
@@ -124,7 +126,7 @@ A câmara transmite quer o robô esteja no **Wi-Fi** de sua casa quer esteja lá
   nele um endereço que funcione — muitas vezes é um repetidor de sinal a atribuir os seus próprios endereços. Volte a ligar o Wi-Fi do
   robô na aplicação oficial (ou reinicie o repetidor); **Definições → Câmara — níveis de sinal** mostra o endereço que ele recebeu.
 - **A câmara por Wi-Fi passa sempre para 4G? Verifique primeiro as definições de multicast do seu router.** A
-  última tentativa da imagem por Wi-Fi é uma ligação direta entre o seu telemóvel/PC e o robô, e eles encontram-se um ao outro
+  ligação direta da imagem por Wi-Fi liga o seu telemóvel/PC ao robô, e eles encontram-se um ao outro
   por multicast. Ligue o **multicast routing** (LAN → IPTV) *e* o **IGMP Snooping**
   (Wireless → Professional). Com qualquer um deles desligado, a câmara por Wi-Fi nunca consegue ligar — no
   Toolkit *ou* na aplicação oficial Lymow — enquanto o 4G continua a funcionar. Consulte

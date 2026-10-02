@@ -73,22 +73,23 @@ La **velocidad de conducción** se ajusta ahí mismo, en la pestaña Control rem
 La cámara transmite tanto si el robot está en la **Wi-Fi** de casa como fuera, en **4G/datos móviles**.
 
 - **Usa primero la Wi-Fi** (sin datos móviles) y pasa al 4G por sí sola, volviendo
-  a la Wi-Fi en cuanto el robot vuelve a ser accesible por ella. *(v2.8.5)* La imagen por Wi-Fi arranca **a través del Toolkit**
-  — igual que VLC abre la cámara del robot — y debería aparecer en pocos segundos. Se conecta una sola vez y se mantiene: si abres
+  a la Wi-Fi en cuanto el robot vuelve a ser accesible por ella. *(v2.8.6)* Se prueban las dos vías Wi-Fi — **a través del
+  Toolkit** (igual que VLC abre la cámara del robot) y el **enlace directo** del robot con tu navegador — cada una hasta que
+  llega una imagen, y la vía que funcionó la última vez va primero. Se conecta una sola vez y se mantiene: si abres
   la cámara del mismo robot en otra pantalla, esa pantalla se la queda, y la primera dice **En otra pantalla · toca para
   recuperarla**.
-- **Cuando la Wi-Fi no puede funcionar, lo dice en pocas palabras** *(v2.8.5)*: **WiFi apagada**, **WiFi: sin IP** (la Wi-Fi del robot
-  no le dio ninguna dirección) o **WiFi: IP inaccesible** (la dirección no responde al Toolkit). En **Auto** la cámara
-  pasa entonces directamente al 4G. **Ajustes → Cámara — niveles de señal** muestra la red de cada robot: la Wi-Fi a la que se conectó,
-  su dirección y si responde.
+- **4G solo cuando la Wi-Fi está realmente caída** *(v2.8.6)*: en **Auto** la cámara usa el 4G cuando la Wi-Fi del robot
+  está caída (notifica 4G y no tiene dirección Wi-Fi — **WiFi apagada** o **WiFi: sin IP** bajo la imagen), cuando su señal
+  está por debajo de tu nivel, o cuando ninguna vía Wi-Fi da imagen. **Solo WiFi** nunca usa el 4G. **WiFi: IP inaccesible**
+  significa que la dirección no responde al Toolkit; aun así se prueba el enlace directo. **Ajustes → Cámara — niveles de señal**
+  muestra la red de cada robot: la Wi-Fi a la que se conectó, su dirección y si responde.
 - El estado **siempre te dice en cuál estás**, para que sepas cuándo estás gastando datos móviles. En el móvil es corto — **🛜** para Wi-Fi, **4G** para datos móviles — en lugar de una línea larga que antes se salía del borde de la pantalla *(v2.7.1)*.
 - **Fuera de casa, o cuando el enlace directo no se forma, la imagen llega «a través del Toolkit»** (v2.1.8): el
   Toolkit toma la cámara del cortacésped por tu red de casa y te la retransmite por su propia conexión con sesión
   iniciada — a través del enlace para fuera de casa, Home Assistant y Nabu Casa. Las páginas seguras la descodifican
-  por software, los iPhone la reproducen como HLS de Apple, y un PC con Windows en una página `http://` normal
-  (Home Assistant en la LAN, `http://<address>:8787`) la reproduce por WebRTC a través del puerto **8788**
-  (UDP + TCP) del equipo del Toolkit, que el instalador de Windows abre. Cuando el relé no puede mostrar imagen,
-  el estado dice exactamente por qué.
+  por software y los iPhone la reproducen como HLS de Apple. Un PC con Windows en una página `http://` normal
+  (Home Assistant, Docker, Ubuntu o Mac en la LAN) usa en su lugar el enlace directo del robot para la Wi-Fi *(v2.8.6)*
+  — allí la imagen retransmitida se ve verde. Cuando el relé no puede mostrar imagen, el estado dice exactamente por qué.
 - Un control **Enlace de cámara** (**Auto / Wi-Fi / 4G**) te permite forzarlo. Déjalo en **Auto**,
   o elige **4G** si tu robot solo funciona con datos móviles. Está en ambas vistas de cámara, en pantalla
   completa y en cada cámara de la cuadrícula — un ajuste por cortacésped, guardado en el servidor, así que es
@@ -118,7 +119,7 @@ La cámara transmite tanto si el robot está en la **Wi-Fi** de casa como fuera,
   ahí una dirección que funcione — a menudo por un repetidor que reparte sus propias direcciones. Vuelve a conectar la Wi-Fi del robot en la
   aplicación oficial (o reinicia el repetidor); **Ajustes → Cámara — niveles de señal** muestra la dirección que obtuvo.
 - **¿La cámara por Wi-Fi siempre acaba pasando al 4G? Revisa primero los ajustes de multidifusión de tu router.** El
-  último intento de la imagen por Wi-Fi es un enlace directo entre tu móvil/PC y el robot, y se encuentran entre sí
+  enlace directo de la imagen por Wi-Fi conecta tu móvil/PC y el robot, y se encuentran entre sí
   mediante multidifusión. Activa **multicast routing** (LAN → IPTV) *y* **IGMP Snooping**
   (Wireless → Professional). Con cualquiera de los dos desactivado, la cámara por Wi-Fi nunca podrá conectar — ni en el
   Toolkit *ni* en la aplicación oficial de Lymow — mientras que el 4G sigue funcionando. Consulta

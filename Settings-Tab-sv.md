@@ -262,11 +262,16 @@ laddningsfel) kommer via samma kanal, ett per händelse. **Aviseringsnivå**, so
 appens egen inställning per klippare; Toolkit håller den på **Alla** och den är låst, eftersom Toolkit också vaknar
 och agerar på de meddelandena. Vad som når din telefon väljer du fortfarande i **Vilka aviseringar**.
 
-**Förbli ansluten hela tiden** *(v2.8.1, under Fjärrstyrning & anslutning)*: av som standard. När klipparen har
+**Förbli ansluten hela tiden** *(v2.8.1, under Anslutning)*: en brytare, av som standard. När klipparen har
 stått stilla i en minut utan något att fånga upp kopplar Toolkit från Lymow-molnet, som den officiella appen gör
 när den är stängd, och ansluter igen i samma ögonblick som Lymow säger att klipparen startade, återupptog eller
 stannade på grund av ett fel, när du öppnar sidan, skickar ett kommando, före ett schema i Toolkit och för kameran.
 På = förbli ansluten dygnet runt, som förut. Se **[Avancerade data](Advanced-Data-Tab-sv)** → Molntrafik.
+
+**Nätverksprioritet** *(v2.8.6, under Anslutning)*: klipparens egen inställning, samma som den officiella appens
+Inställningar → Nätverk → Nätverksprioritet, för varje klippare. **WiFi föredras**: klipparen använder Wi-Fi när det finns
+och byter själv till 4G om Wi-Fi faller bort. **4G föredras**: den använder alltid mobildata när 4G finns —
+avgifter för mobildata kan tillkomma. Toolkit frågar innan den byter och säger till när klipparen har bekräftat bytet.
 
 
 ## 🌱 Fräschhetströsklar 🧰

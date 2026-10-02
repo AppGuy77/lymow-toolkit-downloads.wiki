@@ -270,7 +270,9 @@ confermato), e l'elenco delle notifiche ha una propria riga **Taglio annullato**
 dall'app ufficiale o se condividi l'account con un secondo Toolkit o con il componente aggiuntivo Home Assistant.
 
 **Il ripristino automatico non riavvia mai un robot sulla sua base** *(v2.8.1)*: un guasto che il robot segnala mentre è sulla base viene
-lasciato a te, anche con la batteria carica.
+lasciato a te, anche con la batteria carica. *(v2.8.6)* **Ricarica non rilevata (#51)** conta come sulla base — il registro eventi dice
+di controllare i contatti di ricarica — e un guasto durante il rientro alla base viene ripreso continuando il rientro, mai tornando
+fuori a tagliare; un guasto a metà taglio riprende comunque il taglio.
 
 ## Cosa viene registrato
 

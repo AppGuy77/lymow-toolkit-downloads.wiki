@@ -273,7 +273,9 @@ bekräftade det), och aviseringslistan har en egen rad **Klippningen avbruten**.
 från den officiella appen eller delar kontot med ett andra Toolkit eller Home Assistant-tillägget.
 
 **Automatisk återhämtning startar aldrig om en klippare som står i sin docka** *(v2.8.1)*: ett fel som klipparen rapporterar
-medan den är dockad lämnas åt dig, även med fulladdat batteri.
+medan den är dockad lämnas åt dig, även med fulladdat batteri. *(v2.8.6)* **Ingen laddning upptäckt (#51)** räknas som att
+den står i dockan — händelseloggen säger att du ska kontrollera laddkontakterna — och ett fel på väg hem återupptas på väg
+hem, aldrig ut igen för att klippa; ett fel mitt under klippningen återupptar fortfarande klippningen.
 
 ## Vad som loggas
 

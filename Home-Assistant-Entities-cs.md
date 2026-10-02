@@ -28,7 +28,7 @@ Dvě nejužitečnější jsou **Aktuální zóna** a **Aktuální průchod**. Se
 je odvozuje z její polohy vůči vaší mapě. Tam, kde se zóny překrývají, je Aktuální zóna ta, která se právě seká — zóna, kterou běžící sečení vybralo a ještě nedokončilo — ne kterýkoli polygon, v němž se sekačka zrovna nachází. Zapnutí entity **V průchodu ke stanici** je čistý spouštěč
 pro garážová vrata, mnohem lepší než odhadovat jen ze stavu.
 
-Zapnutí **ovládání** přidá entitu sekačky (start, pauza, dokování), Do stanice, Do stanice a zrušit úlohu, Zrušit úlohu, Vymazat chybu, Vlastní kontrola, přepínač WiFi/4G a přepínač Světla, aby vaše automatizace a tlačítka v oznámeních mohly na sekačku působit. Dálkové řízení není entita Home Assistantu: je to vlastní dálkové zobrazení Toolkitu na přehledu. **Tovární nastavení se nikdy nezpřístupní.**
+Zapnutí **ovládání** přidá entitu sekačky (start, pauza, dokování), Do stanice, Do stanice a zrušit úlohu, Zrušit úlohu, Vymazat chybu, Vlastní kontrola a přepínač Světla, aby vaše automatizace a tlačítka v oznámeních mohly na sekačku působit. Při zapnutí se zeptá, zda má sekačka zůstat připojená ke cloudu, nebo jen reagovat na příkazy *(v2.8.6)* — viz **Zůstat stále připojen** v **[Nastavení](Settings-Tab-cs)**. Dálkové řízení není entita Home Assistantu: je to vlastní dálkové zobrazení Toolkitu na přehledu. **Tovární nastavení se nikdy nezpřístupní.**
 
 > Od v1.50.2 už neexistuje samostatná entita kamery ani přepínač Kamera — živá kamera je v
 > kartě dálkového ovládání na panelu (vlastní karta Ovládání v Toolkitu, vložená níže). Pokud jste měli starou

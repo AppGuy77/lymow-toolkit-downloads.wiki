@@ -270,7 +270,9 @@ l'a confirmé), et la liste des notifications a sa propre ligne **Tonte annulée
 depuis l'application officielle ou si vous partagez le compte avec un second Toolkit ou le module complémentaire Home Assistant.
 
 **La récupération automatique ne relance jamais une tondeuse sur sa station** *(v2.8.1)* : une erreur que la tondeuse signale alors qu'elle est
-à la station reste à traiter par vous, même avec la batterie pleine.
+à la station reste à traiter par vous, même avec la batterie pleine. *(v2.8.6)* **Charge non détectée (#51)** compte comme étant à la
+station — le journal des événements indique de vérifier les contacts de charge — et après une erreur sur le chemin du retour, la
+tondeuse reprend son retour, sans jamais repartir tondre ; après une erreur en pleine tonte, la tonte reprend toujours.
 
 ## Ce qui est consigné
 

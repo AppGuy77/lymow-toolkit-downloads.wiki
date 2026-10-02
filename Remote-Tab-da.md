@@ -73,21 +73,23 @@ ellers bliver plæneklipperen i fjernstyring.** Knivene drejer kun videre, så l
 Kameraet streamer, uanset om plæneklipperen er på dit hjemme-**Wi-Fi** eller ude på **4G/mobilnettet**.
 
 - Det **bruger Wi-Fi først** (ingen mobildata) og falder selv tilbage til 4G, og skifter tilbage
-  til Wi-Fi, i det øjeblik plæneklipperen igen kan nås dér. *(v2.8.5)* Wi-Fi-billedet starter **via Toolkittet**
-  — på samme måde som VLC åbner plæneklipperens kamera — og bør dukke op i løbet af få sekunder. Det forbinder én gang
+  til Wi-Fi, i det øjeblik plæneklipperen igen kan nås dér. *(v2.8.6)* Begge Wi-Fi-veje prøves — **via Toolkittet**
+  (på samme måde som VLC åbner plæneklipperens kamera) og plæneklipperens **direkte forbindelse** til din browser — hver
+  især, indtil der kommer et billede, og den vej, der virkede sidst, prøves først. Det forbinder én gang
   og bliver ved: åbner du den samme plæneklippers kamera på en anden skærm, overtager den skærm det, og den første
   skærm viser **På en anden skærm · tryk for at tage den tilbage**.
-- **Når Wi-Fi ikke kan bruges, fortæller kameraet det med få ord** *(v2.8.5)*: **WiFi fra**, **WiFi: ingen IP**
-  (plæneklipperens Wi-Fi gav den ingen adresse) eller **WiFi: IP kan ikke nås** (adressen svarer ikke Toolkittet). På
-  **Auto** går kameraet så direkte over på 4G. **Indstillinger → Kamera — signalniveauer** viser hver plæneklippers
-  netværk: det Wi-Fi, den er tilsluttet, dens adresse, og om den svarer.
+- **4G kun, når Wi-Fi virkelig er nede** *(v2.8.6)*: på **Auto** bruger kameraet 4G, når plæneklipperens Wi-Fi er nede
+  (den melder 4G og har ingen Wi-Fi-adresse — **WiFi fra** eller **WiFi: ingen IP** under billedet), når dens signal
+  er under dit niveau, eller når ingen Wi-Fi-vej giver et billede. **Kun WiFi** bruger aldrig 4G. **WiFi: IP kan ikke nås**
+  betyder, at adressen ikke svarer Toolkittet; den direkte forbindelse prøves stadig. **Indstillinger → Kamera — signalniveauer**
+  viser hver plæneklippers netværk: det Wi-Fi, den er tilsluttet, dens adresse, og om den svarer.
 - Statussen **fortæller altid, hvilken du er på**, så du ved, hvornår du bruger mobildata. På en telefon er den kort — **🛜** for Wi-Fi, **4G** for mobil — i stedet for en lang linje, der før løb ud over skærmkanten *(v2.7.1)*.
 - **Uden for hjemmet, eller når den direkte forbindelse ikke bliver oprettet, kommer billedet „via Toolkit“**
   (v2.1.8): Toolkittet henter plæneklipperens kamera over dit hjemmenetværk og sender det videre til dig over
   sin egen forbindelse, som du er logget ind på — gennem fjernlinket, Home Assistant og Nabu Casa. Sikre sider
-  afkoder det i software, iPhones afspiller det som Apple HLS, og en Windows-pc på en almindelig `http://`-side
-  (Home Assistant på LAN'et, `http://<address>:8787`) afspiller det over WebRTC gennem Toolkit-computerens port
-  **8788** (UDP + TCP), som Windows-installationsprogrammet åbner. Kan relæet ikke vise et billede, siger
+  afkoder det i software, og iPhones afspiller det som Apple HLS. En Windows-pc på en almindelig `http://`-side
+  (Home Assistant, Docker, Ubuntu eller Mac på LAN'et) bruger i stedet plæneklipperens direkte forbindelse til Wi-Fi
+  *(v2.8.6)* — det videresendte billede vises grønt dér. Kan relæet ikke vise et billede, siger
   status præcis hvorfor.
 - Kontrollen **Kameraforbindelse** (**Auto / Wi-Fi / 4G**) lader dig tvinge det. Lad den stå på **Auto**,
   eller vælg **4G**, hvis din plæneklipper kun nogensinde kører på mobilnettet. Den findes på begge
@@ -120,7 +122,7 @@ Kameraet streamer, uanset om plæneklipperen er på dit hjemme-**Wi-Fi** eller u
   plæneklipperens Wi-Fi igen i den officielle app (eller genstart forstærkeren);
   **Indstillinger → Kamera — signalniveauer** viser den adresse, den fik.
 - **Falder Wi-Fi-kameraet altid tilbage til 4G? Tjek først din routers multicast-indstillinger.**
-  Wi-Fi-billedets sidste forsøg er en direkte forbindelse mellem din telefon/pc og plæneklipperen, og de finder hinanden
+  Wi-Fi-billedets direkte forbindelse går mellem din telefon/pc og plæneklipperen, og de finder hinanden
   ved hjælp af multicast. Slå **multicast routing** (LAN → IPTV) *og* **IGMP Snooping**
   (Wireless → Professional) TIL. Er bare en af dem slået fra, kan Wi-Fi-kameraet aldrig tilslutte — hverken i
   Toolkittet *eller* i den officielle Lymow-app — mens 4G bliver ved med at virke. Se

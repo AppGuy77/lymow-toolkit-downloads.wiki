@@ -254,11 +254,16 @@ de carga) llegan por el mismo canal, uno por evento. El **Nivel de notificacione
 aplicación oficial; el Toolkit lo mantiene en **Todo** y está bloqueado, porque el Toolkit también se despierta
 y actúa según esos mensajes. Lo que llega a tu móvil se sigue eligiendo en **Qué notificaciones**.
 
-**Mantenerse siempre conectado** *(v2.8.1, en Control remoto y conectividad)*: desactivado de forma predeterminada. Cuando el robot lleva
+**Mantenerse siempre conectado** *(v2.8.1, en Conectividad)*: un interruptor, desactivado de forma predeterminada. Cuando el robot lleva
 un minuto parado sin nada que registrar, el Toolkit se desconecta de la nube de Lymow, como hace la aplicación oficial
 cuando está cerrada, y vuelve a conectarse en cuanto Lymow indica que el robot ha arrancado, ha reanudado o se ha detenido por un
 error, cuando abres la página, cuando envías una orden, antes de una programación del Toolkit y para la cámara. Activado = permanece conectado
 las 24 horas, como antes. Consulta **[Datos avanzados](Advanced-Data-Tab-es)** → Tráfico con la nube.
+
+**Prioridad de red** *(v2.8.6, en Conectividad)*: el ajuste propio del robot, el mismo que Ajustes → Red → Prioridad de red
+de la aplicación oficial, para cada robot. **Preferir WiFi**: el robot usa la Wi-Fi cuando está disponible y pasa al 4G
+por sí solo si la Wi-Fi se cae. **Preferir 4G**: siempre usa datos móviles cuando el 4G está disponible — pueden aplicarse
+cargos por datos móviles. El Toolkit pregunta antes de cambiar y avisa cuando el robot lo ha confirmado.
 
 
 ## 🌱 Umbrales de frescura 🧰

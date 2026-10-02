@@ -260,11 +260,16 @@ nabíjení), přicházejí stejným kanálem, jedna na každou událost. **Úrov
 nastavení oficiální aplikace pro každou sekačku; Toolkit ji drží na **Vše** a je uzamčená, protože se Toolkit podle
 těchto zpráv také probouzí a jedná. Co dorazí do vašeho telefonu, se dál volí v seznamu **Která oznámení**.
 
-**Zůstat stále připojen** *(v2.8.1, v části Dálkové ovládání a připojení)*: ve výchozím stavu vypnuto. Když sekačka
+**Zůstat stále připojen** *(v2.8.1, v části Připojení)*: přepínač, ve výchozím stavu vypnutý. Když sekačka
 minutu stojí a není co zaznamenávat, Toolkit se odpojí od cloudu Lymow, stejně jako oficiální aplikace, když je
 zavřená, a znovu se připojí, jakmile Lymow ohlásí, že se sekačka spustila, pokračuje nebo se zastavila kvůli
 chybě, když otevřete stránku, odešlete příkaz, před plánem Toolkitu a kvůli kameře. Zapnuto = zůstat připojen
 nepřetržitě, jako dřív. Viz **[Pokročilá data](Advanced-Data-Tab-cs)** → Cloudový provoz.
+
+**Priorita sítě** *(v2.8.6, v části Připojení)*: vlastní nastavení sekačky, stejné jako v oficiální aplikaci
+Nastavení → Síť → Priorita sítě, pro každou sekačku zvlášť. **Přednostně WiFi**: sekačka používá Wi-Fi, když je
+k dispozici, a pokud Wi-Fi vypadne, sama přejde na 4G. **Přednostně 4G**: vždy používá mobilní data, když je k dispozici
+4G — mohou být účtovány poplatky za mobilní data. Toolkit se před přepnutím zeptá a oznámí, až to sekačka potvrdí.
 
 
 ## 🌱 Prahy čerstvosti 🧰

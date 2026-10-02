@@ -77,7 +77,7 @@ Cik daudz Toolkit sazinās ar šo pļāvēju caur Lymow mākoni:
 
 Kad pļāvējs ir apstājies un nav nekā, ko ierakstīt, Toolkit pēc minūtes atvienojas un atkal pieslēdzas tajā
 brīdī, kad Lymow ziņo, ka pļāvējs sāka, turpināja vai apstājās kļūdas dēļ, kad atverat lapu vai nosūtāt komandu,
-pirms Toolkit grafika un kameras lietošanai. **Vienmēr uzturēt savienojumu** (Iestatījumi → Tālvadība un savienojums)
+pirms Toolkit grafika un kameras lietošanai. **Vienmēr uzturēt savienojumu** (Iestatījumi → Savienojums)
 uztur savienojumu kā agrāk. Miega režīms Home Assistant nenozīmē «bezsaistē» — tas patur pēdējās vērtības.
 
 ## Notikumu žurnāls 🧰

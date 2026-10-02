@@ -260,11 +260,16 @@ komen via hetzelfde kanaal binnen, één per gebeurtenis. Het **Meldingsniveau**
 officiële app; de Toolkit houdt het op **Alle** en het is vergrendeld, omdat de Toolkit ook op die berichten wakker wordt
 en ernaar handelt. Wat er op je telefoon binnenkomt, kies je nog steeds bij **Welke meldingen**.
 
-**Altijd verbonden blijven** *(v2.8.1, onder Afstandsbediening & verbinding)*: standaard uit. Staat de maaier een minuut
+**Altijd verbonden blijven** *(v2.8.1, onder Verbinding)*: een schakelaar, standaard uit. Staat de maaier een minuut
 stil en is er niets vast te leggen, dan verbreekt de Toolkit de verbinding met de Lymow-cloud, zoals de officiële app doet als die
 gesloten is, en maakt hij weer verbinding zodra Lymow meldt dat de maaier is gestart, hervat of door een fout is gestopt, als je de pagina
 opent, een opdracht stuurt, vóór een Toolkit-schema en voor de camera. Aan = de klok rond verbonden blijven, zoals vroeger.
 Zie **[Geavanceerde gegevens](Advanced-Data-Tab-nl)** → Cloudverkeer.
+
+**Netwerkvoorkeur** *(v2.8.6, onder Verbinding)*: de eigen instelling van de maaier, dezelfde als Instellingen → Netwerk →
+Netwerkprioriteit in de officiële app, voor elke maaier. **Bij voorkeur WiFi**: de maaier gebruikt WiFi als dat beschikbaar is
+en schakelt zelf over op 4G als WiFi wegvalt. **Bij voorkeur 4G**: hij gebruikt altijd mobiele data als 4G beschikbaar is —
+er kunnen kosten voor mobiele data gelden. De Toolkit vraagt het je voordat hij overschakelt en meldt wanneer de maaier het heeft bevestigd.
 
 
 ## 🌱 Versheidsdrempels 🧰

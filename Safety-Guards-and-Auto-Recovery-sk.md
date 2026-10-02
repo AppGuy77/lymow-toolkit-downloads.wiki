@@ -271,7 +271,9 @@ potvrdila), a zoznam upozornení má vlastný riadok **Kosenie zrušené**. Nech
 z oficiálnej aplikácie alebo zdieľate účet s druhým Toolkitom či doplnkom Home Assistant.
 
 **Automatické obnovenie nikdy nereštartuje kosačku v stanici** *(v2.8.1)*: poruchu, ktorú kosačka nahlási, keď je
-v stanici, nechá na vás, aj pri plnej batérii.
+v stanici, nechá na vás, aj pri plnej batérii. *(v2.8.6)* **Nabíjanie nezistené (#51)** sa počíta ako pobyt v stanici —
+denník udalostí vás vyzve skontrolovať nabíjacie kontakty — a pri poruche na ceste domov kosačka pokračuje v ceste domov,
+nikdy sa nevráti kosiť; pri poruche uprostred kosenia sa kosenie naďalej obnoví.
 
 ## Čo sa zaznamenáva
 

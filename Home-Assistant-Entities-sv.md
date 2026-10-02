@@ -29,7 +29,7 @@ De två mest användbara är **Aktuell zon** och **Aktuell passage**. Klipparen 
 Toolkit som räknar ut dem från sin position mot din karta. Där zoner överlappar är Aktuell zon den zon som klipps — den zon som den pågående klippningen valde och inte är klar med — inte vilken polygon som helst som råkar innehålla klipparen. **I laddningspassagen** som slås på är en
 ren utlösare för garageporten, långt bättre än att gissa utifrån enbart status.
 
-Att slå på **styrning** lägger till klipparentiteten (starta, pausa, docka), Docka, Docka och avbryt uppdrag, Avbryt uppdrag, Kvittera fel, Självtest, en WiFi/4G-brytare och en belysningsbrytare, så att dina automationer och aviseringsknapparna kan styra klipparen. Fjärrkörning är inte en Home Assistant-entitet: det är Toolkits egen fjärrvy på instrumentpanelen. **Fabriksåterställning exponeras aldrig.**
+Att slå på **styrning** lägger till klipparentiteten (starta, pausa, docka), Docka, Docka och avbryt uppdrag, Avbryt uppdrag, Kvittera fel, Självtest och en belysningsbrytare, så att dina automationer och aviseringsknapparna kan styra klipparen. När du slår på den frågar den om klipparen ska förbli ansluten till molnet eller bara svara på kommandon *(v2.8.6)* — se **Förbli ansluten hela tiden** i **[Inställningar](Settings-Tab-sv)**. Fjärrkörning är inte en Home Assistant-entitet: det är Toolkits egen fjärrvy på instrumentpanelen. **Fabriksåterställning exponeras aldrig.**
 
 > Från v1.50.2 finns ingen separat kameraentitet eller Kamera-brytare — livekameran finns i
 > instrumentpanelens fjärrstyrningskort (Toolkits egen Fjärrstyrning-flik, inbäddad nedan). Om du hade den gamla

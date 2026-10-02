@@ -260,11 +260,16 @@ gennem samme kanal, én pr. hændelse. Det **Notifikationsniveau**, der vises d�
 Toolkittet holder det på **Alle**, og det er låst, fordi Toolkittet også vågner og reagerer på de beskeder.
 Hvad der når frem til din telefon, vælges stadig under **Hvilke notifikationer**.
 
-**Forbliv tilsluttet hele tiden** *(v2.8.1, under Fjernstyring & forbindelse)*: slået fra som standard. Når plæneklipperen har
+**Forbliv tilsluttet hele tiden** *(v2.8.1, under Forbindelse)*: en kontakt, slået fra som standard. Når plæneklipperen har
 stået stille i et minut uden noget at indsamle, afbryder Toolkittet forbindelsen til Lymow-skyen, ligesom den officielle app
 gør, når den er lukket, og opretter forbindelse igen, i samme øjeblik Lymow melder, at plæneklipperen er startet, har genoptaget eller er stoppet på
 grund af en fejl, når du åbner siden, sender en kommando, før en Toolkit-tidsplan og til kameraet. Til = forbliv tilsluttet
 døgnet rundt, som før. Se **[Avancerede data](Advanced-Data-Tab-da)** → Cloudtrafik.
+
+**Netværksprioritet** *(v2.8.6, under Forbindelse)*: plæneklipperens egen indstilling, den samme som den officielle apps
+Settings → Network → Network Priority, for hver plæneklipper. **WiFi foretrækkes**: plæneklipperen bruger Wi-Fi, når det er tilgængeligt,
+og skifter selv til 4G, hvis Wi-Fi falder ud. **4G foretrækkes**: den bruger altid mobildata, når 4G er tilgængeligt —
+der kan forekomme gebyrer for mobildata. Toolkittet spørger, før det skifter, og siger, når plæneklipperen har bekræftet det.
 
 
 ## 🌱 Friskhedstærskler 🧰

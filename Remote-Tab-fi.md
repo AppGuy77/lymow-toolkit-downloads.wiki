@@ -73,21 +73,22 @@ mobiilidataa koko ajan.
 Kamera lähettää kuvaa riippumatta siitä, onko leikkuri kotisi **WiFi**-verkossa vai ulkona **4G:ssä/mobiiliverkossa**.
 
 - Se **käyttää ensin WiFiä** (ei mobiilidataa) ja siirtyy itse 4G:hen, palaten WiFiin heti kun
-  leikkuri on taas sen kautta tavoitettavissa. *(v2.8.5)* WiFi-kuva käynnistyy **Toolkitin kautta**
-  — samalla tavalla kuin VLC avaa leikkurin kameran — ja sen pitäisi näkyä muutamassa sekunnissa. Yhteys muodostetaan
-  kerran, ja se pysyy: kun saman leikkurin kamera avataan toisella näytöllä, kuva siirtyy sinne, ja ensimmäisellä
-  näytöllä lukee **Toisella näytöllä · napauta ottaaksesi takaisin**.
-- **Kun WiFi ei voi toimia, se kerrotaan muutamalla sanalla** *(v2.8.5)*: **WiFi pois**, **WiFi: ei IP-osoitetta** (leikkurin
-  WiFi ei antanut sille osoitetta) tai **WiFi: IP ei tavoitettavissa** (osoite ei vastaa Toolkitille). **Automaattinen**-tilassa
-  kamera siirtyy silloin suoraan 4G:hen. **Asetukset → Kamera — signaalitasot** näyttää kunkin leikkurin verkon: WiFin,
-  johon se liittyi, sen osoitteen ja sen, vastaako osoite.
+  leikkuri on taas sen kautta tavoitettavissa. *(v2.8.6)* Molempia WiFi-reittejä kokeillaan — **Toolkitin kautta**
+  (samalla tavalla kuin VLC avaa leikkurin kameran) ja leikkurin **suoraa yhteyttä** selaimeesi — kumpaakin, kunnes
+  kuva saapuu, ja viimeksi toiminut reitti kokeillaan ensin. Yhteys muodostetaan kerran, ja se pysyy: kun saman
+  leikkurin kamera avataan toisella näytöllä, kuva siirtyy sinne, ja ensimmäisellä näytöllä lukee **Toisella näytöllä · napauta ottaaksesi takaisin**.
+- **4G vain, kun WiFi on todella poissa käytöstä** *(v2.8.6)*: **Automaattinen**-tilassa kamera käyttää 4G:tä, kun leikkurin
+  WiFi on poissa käytöstä (se ilmoittaa 4G:n eikä sillä ole WiFi-osoitetta — kuvan alla **WiFi pois** tai **WiFi: ei IP-osoitetta**),
+  kun sen signaali on asettamaasi tasoa heikompi tai kun mikään WiFi-reitti ei anna kuvaa. **Vain WiFi** ei koskaan käytä 4G:tä.
+  **WiFi: IP ei tavoitettavissa** tarkoittaa, että osoite ei vastaa Toolkitille; suoraa yhteyttä kokeillaan silti. **Asetukset → Kamera — signaalitasot**
+  näyttää kunkin leikkurin verkon: WiFin, johon se liittyi, sen osoitteen ja sen, vastaako osoite.
 - Tila **kertoo aina, kumpaa käytät**, joten tiedät, milloin kulutat mobiilidataa. Puhelimessa se on lyhyt — **🛜** Wi-Fi, **4G** mobiiliverkko — sen sijaan, että se olisi pitkä rivi, joka ennen valui näytön reunan yli *(v2.7.1)*.
 - **Kodin ulkopuolella tai kun suora yhteys ei muodostu, kuva tulee ”Toolkitin kautta”** (v2.1.8):
   Toolkit hakee leikkurin kameran kuvan kotiverkkosi kautta ja välittää sen sinulle omalla sisäänkirjautuneella
   yhteydellään — etälinkin, Home Assistantin ja Nabu Casan kautta. Suojatut sivut purkavat sen ohjelmallisesti,
-  iPhonet toistavat sen Apple HLS -muodossa, ja Windows-tietokone tavallisella `http://`-sivulla (Home Assistant
-  lähiverkossa, `http://<address>:8787`) toistaa sen WebRTC:llä Toolkit-tietokoneen portin **8788** kautta (UDP + TCP),
-  jonka Windows-asennusohjelma avaa. Kun välitys ei voi näyttää kuvaa, tila kertoo tarkalleen miksi.
+  ja iPhonet toistavat sen Apple HLS -muodossa. Windows-tietokone tavallisella `http://`-sivulla (Home Assistant, Docker,
+  Ubuntu tai Mac lähiverkossa) käyttää sen sijaan WiFi-kuvaan leikkurin suoraa yhteyttä *(v2.8.6)* — välitetty kuva
+  näkyy siellä vihreänä. Kun välitys ei voi näyttää kuvaa, tila kertoo tarkalleen miksi.
 - **Kamerayhteys**-valinnalla (**Auto / Wi-Fi / 4G**) voit pakottaa sen. Jätä se **Auto**-tilaan,
   tai valitse **4G**, jos leikkurisi toimii aina vain mobiiliverkossa. Se on molemmissa kameranäkymissä, koko
   näytön tilassa ja ruudukon jokaisessa kamerassa — yksi asetus leikkuria kohden, tallennettu palvelimelle, joten
@@ -118,7 +119,7 @@ Kamera lähettää kuvaa riippumatta siitä, onko leikkuri kotisi **WiFi**-verko
   leikkurin WiFi uudelleen virallisessa sovelluksessa (tai käynnistä laajennin uudelleen); **Asetukset → Kamera — signaalitasot**
   näyttää osoitteen, jonka leikkuri sai.
 - **Siirtyykö WiFi-kamera aina 4G:hen? Tarkista ensin reitittimesi multicast-asetukset.** WiFi-kuvan
-  viimeinen yritys on suora yhteys puhelimesi/tietokoneesi ja leikkurin välillä, ja ne löytävät toisensa
+  suora yhteys yhdistää puhelimesi/tietokoneesi ja leikkurin, ja ne löytävät toisensa
   multicastin avulla. Kytke PÄÄLLE **multicast routing** (LAN → IPTV) *ja* **IGMP Snooping**
   (Wireless → Professional). Jos jompikumpi on pois päältä, WiFi-kamera ei voi koskaan muodostaa yhteyttä — ei
   Toolkitissa *eikä* virallisessa Lymow-sovelluksessa — mutta 4G toimii silti. Katso toimivaksi todettu esimerkki sivulta

@@ -270,7 +270,10 @@ o confirmou), e a lista de notificações tem a sua própria linha **Corte cance
 a partir da aplicação oficial ou se partilha a conta com um segundo Toolkit ou com o add-on do Home Assistant.
 
 **A recuperação automática nunca volta a pôr a trabalhar um robô que está na estação** *(v2.8.1)*: uma falha que o robô
-comunica enquanto está na estação fica a seu cargo, mesmo com a bateria cheia.
+comunica enquanto está na estação fica a seu cargo, mesmo com a bateria cheia. *(v2.8.6)* **Carregamento não detetado (#51)**
+conta como estar na estação — o registo de eventos indica que deve verificar os contactos de carregamento — e uma falha
+no regresso à estação é retomada com o regresso à estação, nunca voltando a sair para cortar; uma falha a meio do corte
+continua a retomar o corte.
 
 ## O que fica registado
 

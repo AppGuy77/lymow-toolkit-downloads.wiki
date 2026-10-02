@@ -91,7 +91,7 @@ Le volume d'échanges entre le Toolkit et cette tondeuse via le cloud Lymow :
 
 Quand la tondeuse est arrêtée sans rien à capturer, le Toolkit se déconnecte une minute plus tard et se reconnecte dès que
 Lymow signale que la tondeuse a démarré, repris ou s'est arrêtée sur une erreur, quand vous ouvrez la page ou envoyez une commande,
-avant une programmation du Toolkit et pour la caméra. **Rester connecté en permanence** (Réglages → Télécommande & connectivité)
+avant une programmation du Toolkit et pour la caméra. **Rester connecté en permanence** (Réglages → Connectivité)
 le maintient connecté, comme avant. En veille ne signifie pas « hors ligne » pour Home Assistant, qui conserve les dernières valeurs.
 
 ## Journal des événements 🧰

@@ -91,7 +91,7 @@ Koľko Toolkit komunikuje s touto kosačkou cez cloud Lymow:
 
 Keď kosačka stojí a nie je čo zaznamenávať, Toolkit sa o minútu odpojí a znova sa pripojí v okamihu,
 keď Lymow oznámi, že sa kosačka spustila, pokračovala alebo zastavila pre chybu, keď otvoríte stránku alebo pošlete
-príkaz, pred plánom Toolkitu a pre kameru. **Zostať neustále pripojený** (Nastavenia → Diaľkové ovládanie a pripojenie)
+príkaz, pred plánom Toolkitu a pre kameru. **Zostať neustále pripojený** (Nastavenia → Pripojenie)
 ho udrží pripojený, ako predtým. Stav Spí nie je pre Home Assistant „offline“ — Home Assistant si ponechá posledné hodnoty.
 
 ## Denník udalostí 🧰

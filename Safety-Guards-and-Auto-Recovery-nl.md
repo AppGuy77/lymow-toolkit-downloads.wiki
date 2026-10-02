@@ -270,7 +270,9 @@ het bevestigde), en de meldingenlijst heeft een eigen rij **Maaibeurt geannuleer
 vanuit de officiële app of het account deelt met een tweede Toolkit of de Home Assistant-add-on.
 
 **Automatisch herstel herstart nooit een maaier op zijn laadstation** *(v2.8.1)*: een storing die de maaier meldt terwijl hij in het laadstation staat,
-wordt aan jou overgelaten, ook bij een volle accu.
+wordt aan jou overgelaten, ook bij een volle accu. *(v2.8.6)* **Opladen niet gedetecteerd (#51)** telt als in het laadstation — het
+gebeurtenislogboek zegt dat je de laadcontacten moet controleren — en een storing op weg naar huis wordt op weg naar huis hervat, nooit
+weer naar buiten om te maaien; een storing midden in het maaien hervat nog steeds het maaien.
 
 ## Wat er wordt gelogd
 

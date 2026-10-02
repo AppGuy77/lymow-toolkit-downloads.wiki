@@ -262,11 +262,17 @@ kļūmes), pienāk pa to pašu kanālu, viens par katru notikumu. Tur redzamais 
 lietotnes iestatījums katram pļāvējam; Toolkit to patur iestatītu uz **Visi**, un tas ir bloķēts, jo Toolkit arī
 pamostas un rīkojas pēc šiem ziņojumiem. To, kas nonāk jūsu tālrunī, jūs joprojām izvēlaties sadaļā **Kuri paziņojumi**.
 
-**Vienmēr uzturēt savienojumu** *(v2.8.1, sadaļā «Tālvadība un savienojums»)*: pēc noklusējuma izslēgts. Kad
-pļāvējs minūti ir stāvējis un nav nekā, ko ierakstīt, Toolkit atvienojas no Lymow mākoņa, tāpat kā aizvērta
-oficiālā lietotne, un atkal pieslēdzas tajā brīdī, kad Lymow ziņo, ka pļāvējs sāka, turpināja vai apstājās kļūdas
-dēļ, kā arī tad, kad atverat lapu, nosūtāt komandu, pirms Toolkit grafika un kameras lietošanai. Ieslēgts =
+**Vienmēr uzturēt savienojumu** *(v2.8.1, sadaļā «Savienojums»)*: slēdzis, pēc noklusējuma
+izslēgts. Kad pļāvējs minūti ir stāvējis un nav nekā, ko ierakstīt, Toolkit atvienojas no Lymow mākoņa, tāpat kā
+aizvērta oficiālā lietotne, un atkal pieslēdzas tajā brīdī, kad Lymow ziņo, ka pļāvējs sāka, turpināja vai apstājās
+kļūdas dēļ, kā arī tad, kad atverat lapu, nosūtāt komandu, pirms Toolkit grafika un kameras lietošanai. Ieslēgts =
 savienojums tiek uzturēts visu diennakti, kā agrāk. Skatiet **[Papildu dati](Advanced-Data-Tab-lv)** → Mākoņa datplūsma.
+
+**Tīkla prioritāte** *(v2.8.6, sadaļā «Savienojums»)*: paša pļāvēja iestatījums katram
+pļāvējam, tas pats, kas oficiālās lietotnes Settings → Network → Network Priority. **Priekšroka WiFi**: pļāvējs
+izmanto Wi-Fi, kad tas ir pieejams, un pats pārslēdzas uz 4G, ja Wi-Fi pazūd. **Priekšroka 4G**: tas vienmēr
+izmanto mobilos datus, kad 4G ir pieejams — var tikt piemērota maksa par mobilajiem datiem. Toolkit pirms
+pārslēgšanas jautā un paziņo, kad pļāvējs to ir apstiprinājis.
 
 
 ## 🌱 Svaiguma sliekšņi 🧰

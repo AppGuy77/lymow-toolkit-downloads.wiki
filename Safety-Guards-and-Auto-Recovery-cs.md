@@ -269,7 +269,9 @@ potvrdila), a seznam oznámení má vlastní řádek **Sekání zrušeno**. Nech
 z oficiální aplikace nebo sdílíte účet s druhým Toolkitem či s doplňkem Home Assistant.
 
 **Automatické obnovení nikdy nerestartuje sekačku ve stanici** *(v2.8.1)*: poruchu, kterou sekačka nahlásí
-ve stanici, nechá na vás, i při plné baterii.
+ve stanici, nechá na vás, i při plné baterii. *(v2.8.6)* **Nabíjení nezjištěno (#51)** se počítá jako ve stanici —
+protokol událostí vyzve ke kontrole nabíjecích kontaktů — a po poruše na cestě domů sekačka pokračuje v cestě domů,
+nikdy se nevrací zpět sekat; po poruše uprostřed sečení se sečení stále obnoví.
 
 ## Co se zaznamenává
 

@@ -29,7 +29,7 @@ De to mest nyttige er **Current zone** og **Current channel**. Plæneklipperen r
 Toolkit regner dem ud ud fra sin position i forhold til dit kort. Hvor zoner overlapper, er Current zone den zone, der klippes — den zone, den kørende klipning har valgt og ikke er færdig med — ikke den polygon, der tilfældigvis indeholder plæneklipperen. Når **In dock channel** slår til, er det en
 ren trigger til garageporten, langt bedre end at gætte ud fra status alene.
 
-Slår du **styring** til, tilføjes plæneklipper-entiteten (start, pause, ladestation), Dock, Dock & cancel task, Cancel task, Clear error, Self-check, en WiFi/4G-kontakt og en Lights-kontakt, så dine automatiseringer og notifikationsknapperne kan styre plæneklipperen. Fjernkørsel er ikke en Home Assistant-entitet: det er Toolkittets egen fjernstyringsvisning på dashboardet. **Fabriksnulstilling er aldrig tilgængelig.**
+Slår du **styring** til, tilføjes plæneklipper-entiteten (start, pause, ladestation), Dock, Dock & cancel task, Cancel task, Clear error, Self-check og en Lights-kontakt, så dine automatiseringer og notifikationsknapperne kan styre plæneklipperen. Når du slår den til, bliver du spurgt, om plæneklipperen skal forblive forbundet til skyen eller blot reagere på kommandoer *(v2.8.6)* — se **Forbliv tilsluttet hele tiden** under **[Indstillinger](Settings-Tab-da)**. Fjernkørsel er ikke en Home Assistant-entitet: det er Toolkittets egen fjernstyringsvisning på dashboardet. **Fabriksnulstilling er aldrig tilgængelig.**
 
 > Fra v1.50.2 er der ingen separat kameraentitet eller Camera-kontakt — livekameraet findes i
 > dashboardets fjernstyringskort (Toolkits egen Fjernstyring-fane, indlejret nedenfor). Havde du den gamle

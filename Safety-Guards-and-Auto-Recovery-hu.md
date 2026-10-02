@@ -271,7 +271,10 @@ megerősítette-e), az értesítések listájában pedig saját **Nyírás megsz
 alkalmazásból kézzel indít nyírásokat, vagy ha a fiókot egy második Toolkittel vagy a Home Assistant-bővítménnyel osztja meg.
 
 **Az automatikus helyreállítás soha nem indítja újra a töltőállomáson álló fűnyírót** *(v2.8.1)*: a dokkolt állapotban
-jelzett hibát Önre hagyja, teljesen feltöltött akkumulátor mellett is.
+jelzett hibát Önre hagyja, teljesen feltöltött akkumulátor mellett is. *(v2.8.6)* A **Töltés nem észlelhető (#51)**
+dokkolt állapotnak számít — az eseménynapló a töltőérintkezők ellenőrzését javasolja —, a hazaúton fellépő hiba után
+pedig a fűnyíró a hazautat folytatja, soha nem indul vissza nyírni; a nyírás közben fellépő hiba után továbbra is a
+nyírást folytatja.
 
 ## Mi kerül naplózásra
 

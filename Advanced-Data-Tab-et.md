@@ -89,7 +89,7 @@ Kui palju Toolkit selle niidukiga Lymow pilve kaudu suhtleb:
 
 Kui niiduk seisab ja midagi pole vaja salvestada, katkestab Toolkit minuti pärast ühenduse ja ühendub uuesti
 hetkel, kui Lymow teatab, et niiduk alustas, jätkas või peatus vea tõttu, kui avad lehe või saadad käsu,
-enne Toolkiti ajakava ja kaamera jaoks. **Jää kogu aeg ühendatuks** (Seaded → Kaugjuhtimine ja ühendus)
+enne Toolkiti ajakava ja kaamera jaoks. **Jää kogu aeg ühendatuks** (Seaded → Ühendus)
 hoiab ühenduse alles, nagu varem. Home Assistanti jaoks ei tähenda unerežiim „võrgust väljas“ — see säilitab viimased väärtused.
 
 ## Sündmuste logi 🧰

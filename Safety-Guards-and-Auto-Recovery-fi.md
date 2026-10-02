@@ -269,7 +269,9 @@ sen), ja ilmoitusluettelossa on oma **Leikkuu peruutettu** -rivinsä. Jätä se 
 virallisesta sovelluksesta tai jaat tilin toisen Toolkitin tai Home Assistant -lisäosan kanssa.
 
 **Automaattinen palautuminen ei koskaan käynnistä leikkuria uudelleen latausasemalla** *(v2.8.1)*: vika, jonka leikkuri
-ilmoittaa ollessaan latausasemalla, jätetään sinun hoidettavaksesi, vaikka akku olisi täynnä.
+ilmoittaa ollessaan latausasemalla, jätetään sinun hoidettavaksesi, vaikka akku olisi täynnä. *(v2.8.6)* **Latausta ei havaita (#51)**
+lasketaan latausasemalla olemiseksi — tapahtumaloki kehottaa tarkistamaan latauskoskettimet — ja kotimatkalla sattuneen vian
+jälkeen jatketaan kotimatkaa, ei koskaan takaisin leikkaamaan; kesken leikkuun sattuneen vian jälkeen leikkuuta jatketaan edelleen.
 
 ## Mitä kirjataan
 

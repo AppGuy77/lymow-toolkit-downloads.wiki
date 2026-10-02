@@ -77,23 +77,24 @@ never covers the joystick or the blade buttons.
 The camera streams whether the mower is on your home **Wi-Fi** or out on **4G/cellular**.
 
 - It **uses Wi-Fi first** (no cellular data) and falls back to 4G on its own, switching back
-  to Wi-Fi the moment the mower is reachable there again. *(v2.8.5)* The Wi-Fi picture starts **through the Toolkit**
-  — the way VLC opens the mower's camera — and should appear in a few seconds. It connects once and stays: opening
-  the same mower's camera on another screen takes it over, and the first screen says **On another screen · tap to
-  take back**.
-- **When Wi-Fi cannot work, it says so in a few words** *(v2.8.5)*: **WiFi off**, **WiFi: no IP** (the mower's Wi-Fi
-  gave it no address) or **WiFi: IP unreachable** (the address does not answer the Toolkit). On **Auto** the camera
-  then goes straight to 4G. **Settings → Camera — signal levels** shows each mower's network: the Wi-Fi it joined,
-  its address, and whether it answers.
+  to Wi-Fi the moment the mower is reachable there again. *(v2.8.6)* Both Wi-Fi ways are tried — **through the
+  Toolkit** (the way VLC opens the mower's camera) and the mower's **direct link** to your browser — each until a
+  picture arrives, and the way that worked last time goes first. It connects once and stays: opening the same
+  mower's camera on another screen takes it over, and the first screen says **On another screen · tap to take back**.
+- **4G only when Wi-Fi is really down** *(v2.8.6)*: on **Auto** the camera uses 4G when the mower's Wi-Fi is down (it
+  reports 4G and has no Wi-Fi address — **WiFi off** or **WiFi: no IP** under the picture), when its signal is below
+  your level, or when no Wi-Fi way gives a picture. **WiFi only** never uses 4G. **WiFi: IP unreachable** means the
+  address does not answer the Toolkit; the direct link is still tried. **Settings → Camera — signal levels** shows each
+  mower's network: the Wi-Fi it joined, its address, and whether it answers.
 - The status **always tells you which one you're on**, so you know when you're spending
   cellular data. On a phone it is short — **🛜** for Wi-Fi, **4G** for cellular — instead of a long
   line that used to run off the edge of the screen *(v2.7.1)*.
 - **Away from home, or when the direct link does not form, the picture comes "via Toolkit"** (v2.1.8): the
   Toolkit fetches the mower's camera over your home network and relays it to you over its own signed-in
-  connection — through the away link, Home Assistant and Nabu Casa. Secure pages decode it in software,
-  iPhones play it as Apple HLS, and a Windows PC on a plain `http://` page (Home Assistant on the LAN,
-  `http://<address>:8787`) plays it over WebRTC through the Toolkit computer's port **8788** (UDP + TCP),
-  which the Windows installer opens. When the relay cannot show a picture the status says exactly why.
+  connection — through the away link, Home Assistant and Nabu Casa. Secure pages decode it in software and
+  iPhones play it as Apple HLS. A Windows PC on a plain `http://` page (Home Assistant, Docker, Ubuntu or Mac on the
+  LAN) uses the mower's direct link for Wi-Fi instead *(v2.8.6)* — the relayed picture shows green there. When the
+  relay cannot show a picture the status says exactly why.
 - A **Camera link** control (**Auto / Wi-Fi / 4G**) lets you force it. Leave it on **Auto**,
   or pick **4G** if your mower only ever runs on cellular. It's on both camera views, in
   fullscreen and on every grid camera — one setting per mower, saved on the server, so it is
@@ -123,7 +124,7 @@ The camera streams whether the mower is on your home **Wi-Fi** or out on **4G/ce
   working address on it — often a range extender handing out its own addresses. Reconnect the mower's Wi-Fi in the
   official app (or restart the extender); **Settings → Camera — signal levels** shows the address it got.
 - **Wi-Fi camera always falls back to 4G? Check your router's multicast settings first.** The
-  Wi-Fi picture's last try is a direct link between your phone/PC and the mower, and they find each other
+  Wi-Fi picture's direct link connects your phone/PC and the mower, and they find each other
   using multicast. Turn ON **multicast routing** (LAN → IPTV) *and* **IGMP Snooping**
   (Wireless → Professional). With either one off, the Wi-Fi camera can never connect — in the
   Toolkit *or* the official Lymow app — while 4G keeps working. See

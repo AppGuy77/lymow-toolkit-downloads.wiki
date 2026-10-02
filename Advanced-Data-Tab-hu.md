@@ -90,7 +90,7 @@ Mennyit kommunikál a Toolkit ezzel a fűnyíróval a Lymow-felhőn keresztül:
 Ha a fűnyíró áll, és nincs mit rögzíteni, a Toolkit egy perc múlva bontja a kapcsolatot, és azonnal újra csatlakozik,
 amint a Lymow jelzi, hogy a fűnyíró elindult, folytatta a munkát vagy hibával leállt, továbbá amikor megnyitja az
 oldalt vagy parancsot küld, egy Toolkit-ütemezés előtt, valamint a kamerához. A **Maradjon mindig csatlakozva**
-(Beállítások → Távirányítás és kapcsolat) csatlakozva tartja, mint korábban. Az alvó állapot a Home Assistant számára
+(Beállítások → Kapcsolat) csatlakozva tartja, mint korábban. Az alvó állapot a Home Assistant számára
 nem „offline”: az megtartja az utolsó értékeket.
 
 ## Eseménynapló 🧰

@@ -1,5 +1,21 @@
 # Release History
 
+## v2.8.6 — 2026-10-02
+
+**The Wi-Fi camera should connect whenever the mower's Wi-Fi works.** Both Wi-Fi ways — through the Toolkit and the
+mower's direct link — are tried before Auto uses 4G; Auto uses 4G only when the mower's Wi-Fi is down or its signal is
+below your Settings → Camera level, and **WiFi only** never uses 4G. A Windows browser that opens the Toolkit at its
+http:// address (Home Assistant, Docker, Ubuntu, Mac) should no longer show a green picture. **The camera's mini-map
+should always show its mower** — where it is, else where it was last seen, else its dock — in Fleet Mode too, and
+another screen or the Home Assistant Remote card should no longer change what a page shows. **A mower on its dock
+should stay there:** Charging not detected (#51) on the dock is no longer cleared and resumed, and a fault on the way
+home is resumed on the way home. **Settings → Connectivity** (was Remote & connectivity): a real **Stay connected all
+the time** switch and the official app's **Network priority** (WiFi preferred / 4G preferred); **Toggle 4G / cellular**
+is gone. Switching on **Allow Home Assistant to control the mower** asks whether the mower should stay connected or
+just respond to commands. Commands that do not run are written to the event log with who sent them and why, and 31
+more error codes are named. See **[Remote Tab](Remote-Tab)**, **[Settings](Settings-Tab)** and
+**[Safety Guards and Auto-Recovery](Safety-Guards-and-Auto-Recovery)**.
+
 ## v2.8.5 — 2026-10-01
 
 **The camera should start about as fast as the official app.** The Wi-Fi picture starts through the Toolkit and should

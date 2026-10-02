@@ -90,7 +90,7 @@ Quanto o Toolkit comunica com este robô através da nuvem Lymow:
 
 Quando o robô está parado sem nada para recolher, o Toolkit desliga-se um minuto depois e volta a ligar-se no
 momento em que a Lymow indica que o robô começou, retomou ou parou por erro, quando abre a página ou envia um comando,
-antes de um agendamento do Toolkit e para a câmara. **Manter sempre ligado** (Definições → Comando e conectividade)
+antes de um agendamento do Toolkit e para a câmara. **Manter sempre ligado** (Definições → Conectividade)
 mantém-no ligado, como antes. A dormir não conta como «offline» para o Home Assistant, que mantém os últimos valores.
 
 ## Registo de eventos 🧰

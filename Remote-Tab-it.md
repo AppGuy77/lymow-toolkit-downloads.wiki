@@ -73,24 +73,27 @@ La **velocità di guida** si regola direttamente lì, nella scheda Controllo rem
 La telecamera trasmette sia quando il robot è sul **Wi-Fi** di casa sia quando è fuori in **4G/rete cellulare**.
 
 - **Usa prima il Wi-Fi** (nessun dato cellulare) e passa al 4G da solo, tornando
-  al Wi-Fi nel momento in cui il robot è di nuovo raggiungibile lì. *(v2.8.5)* L'immagine Wi-Fi parte **tramite il Toolkit**
-  — come VLC apre la telecamera del robot — e dovrebbe comparire in pochi secondi. Si connette una volta e resta: se apri
+  al Wi-Fi nel momento in cui il robot è di nuovo raggiungibile lì. *(v2.8.6)* Vengono provate entrambe le vie Wi-Fi — **tramite il
+  Toolkit** (come VLC apre la telecamera del robot) e il **collegamento diretto** del robot al tuo browser — ciascuna finché non
+  arriva un'immagine, e la via che ha funzionato l'ultima volta viene provata per prima. Si connette una volta e resta: se apri
   la telecamera dello stesso robot su un altro schermo, quello schermo la prende per sé e il primo riporta
   **Su un altro schermo · tocca per riprenderla**.
-- **Quando il Wi-Fi non può funzionare, lo dice in poche parole** *(v2.8.5)*: **WiFi spento**, **WiFi: nessun IP** (il Wi-Fi
-  del robot non gli ha assegnato un indirizzo) o **WiFi: IP non raggiungibile** (l'indirizzo non risponde al Toolkit). Su **Auto** la
-  telecamera passa allora direttamente al 4G. **Impostazioni → Telecamera — livelli di segnale** mostra la rete di ogni robot: il Wi-Fi
-  a cui si è collegato, il suo indirizzo e se risponde.
+- **4G solo quando il Wi-Fi è davvero non disponibile** *(v2.8.6)*: su **Auto** la telecamera usa il 4G quando il Wi-Fi del robot
+  non è disponibile (il robot segnala 4G e non ha un indirizzo Wi-Fi — **WiFi spento** o **WiFi: nessun IP** sotto l'immagine), quando
+  il suo segnale è sotto il tuo livello, o quando nessuna via Wi-Fi fornisce un'immagine. **Solo WiFi** non usa mai il 4G.
+  **WiFi: IP non raggiungibile** significa che l'indirizzo non risponde al Toolkit; il collegamento diretto viene comunque provato.
+  **Impostazioni → Telecamera — livelli di segnale** mostra la rete di ogni robot: il Wi-Fi a cui si è collegato, il suo
+  indirizzo e se risponde.
 - Lo stato **ti dice sempre su quale dei due sei**, così sai quando stai consumando dati
   cellulari. Su un telefono è breve — **🛜** per il Wi-Fi, **4G** per la rete cellulare — invece
   di una lunga riga che prima usciva dal bordo dello schermo *(v2.7.1)*.
 - **Da fuori casa, o quando il collegamento diretto non si forma, l'immagine arriva «tramite Toolkit»** (v2.1.8): il
   Toolkit preleva la telecamera del robot sulla tua rete di casa e te la ritrasmette sulla propria connessione
   già autenticata — attraverso il collegamento da fuori casa, Home Assistant e Nabu Casa. Le pagine sicure la
-  decodificano via software, gli iPhone la riproducono come Apple HLS, e un PC Windows su una pagina `http://`
-  semplice (Home Assistant sulla LAN, `http://<address>:8787`) la riproduce via WebRTC attraverso la porta
-  **8788** (UDP + TCP) del computer del Toolkit, che l'installer per Windows apre. Quando il relay non riesce a
-  mostrare un'immagine, lo stato dice esattamente perché.
+  decodificano via software e gli iPhone la riproducono come Apple HLS. Un PC Windows su una pagina `http://`
+  semplice (Home Assistant, Docker, Ubuntu o Mac sulla LAN) usa invece il collegamento diretto del robot per il Wi-Fi
+  *(v2.8.6)* — lì l'immagine ritrasmessa appare verde. Quando il relay non riesce a mostrare un'immagine, lo stato
+  dice esattamente perché.
 - Un controllo **Collegamento telecamera** (**Auto / Wi-Fi / 4G**) ti permette di forzarlo. Lascialo su **Auto**,
   oppure scegli **4G** se il tuo robot funziona sempre e solo in rete cellulare. È presente su entrambe le viste
   della telecamera, a schermo intero e su ogni telecamera della griglia — un'impostazione per robot, salvata sul
@@ -119,8 +122,8 @@ La telecamera trasmette sia quando il robot è sul **Wi-Fi** di casa sia quando 
 - **La riga sotto l'immagine dice WiFi: nessun IP o WiFi: IP non raggiungibile?** Il robot si è collegato al tuo Wi-Fi ma non ha
   un indirizzo funzionante — spesso è colpa di un ripetitore che assegna indirizzi propri. Ricollega il Wi-Fi del robot
   nell'app ufficiale (o riavvia il ripetitore); **Impostazioni → Telecamera — livelli di segnale** mostra l'indirizzo che ha ricevuto.
-- **La telecamera Wi-Fi passa sempre al 4G? Controlla prima le impostazioni multicast del router.** L'ultimo
-  tentativo dell'immagine Wi-Fi è un collegamento diretto tra il tuo telefono/PC e il robot, e i due si trovano
+- **La telecamera Wi-Fi passa sempre al 4G? Controlla prima le impostazioni multicast del router.** Il
+  collegamento diretto dell'immagine Wi-Fi unisce il tuo telefono/PC e il robot, e i due si trovano
   tramite multicast. Attiva **multicast routing** (LAN → IPTV) *e* **IGMP Snooping**
   (Wireless → Professional). Con anche uno solo dei due disattivato, la telecamera Wi-Fi non potrà mai connettersi — nel
   Toolkit *o* nell'app ufficiale Lymow — mentre il 4G continua a funzionare. Vedi

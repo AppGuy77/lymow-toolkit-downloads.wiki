@@ -273,7 +273,10 @@ es bestätigt hat), und die Benachrichtigungsliste hat eine eigene Zeile **Mähv
 von Hand in der offiziellen App startest oder das Konto mit einem zweiten Toolkit oder dem Add-on für Home Assistant teilst.
 
 **Die Auto-Wiederaufnahme startet einen Mäher an seiner Ladestation nie neu** *(v2.8.1)*: Einen Fehler, den der Mäher im angedockten
-Zustand meldet, überlässt sie dir, selbst bei vollem Akku.
+Zustand meldet, überlässt sie dir, selbst bei vollem Akku. *(v2.8.6)* **Kein Ladevorgang erkannt (#51)** zählt als „an der
+Ladestation“ — das Ereignisprotokoll rät, die Ladekontakte zu prüfen —, und ein Fehler auf dem Heimweg wird mit der
+Heimfahrt fortgesetzt, nie mit einer Rückkehr zum Mähen; bei einem Fehler mitten im Mähvorgang wird das Mähen weiterhin
+fortgesetzt.
 
 ## Was protokolliert wird
 

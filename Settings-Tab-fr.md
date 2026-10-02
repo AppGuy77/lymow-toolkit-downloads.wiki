@@ -261,11 +261,17 @@ charge) arrivent par le même canal, un par événement. Le **Niveau de notifica
 l'application officielle propre à chaque tondeuse ; le Toolkit le maintient sur **Tout** et il est verrouillé, car le Toolkit se
 réveille lui aussi et agit en fonction de ces messages. Ce qui arrive sur votre téléphone se choisit toujours dans **Quelles notifications**.
 
-**Rester connecté en permanence** *(v2.8.1, sous Télécommande & connectivité)* : désactivé par défaut. Quand la tondeuse est
+**Rester connecté en permanence** *(v2.8.1, sous Connectivité)* : un interrupteur, désactivé par défaut. Quand la tondeuse est
 arrêtée depuis une minute sans rien à capturer, le Toolkit se déconnecte du cloud Lymow, comme l'application officielle quand elle
 est fermée, et se reconnecte dès que Lymow signale que la tondeuse a démarré, repris ou s'est arrêtée sur une erreur, quand vous
 ouvrez la page, envoyez une commande, avant une programmation du Toolkit, et pour la caméra. Activé = rester connecté 24 h/24,
 comme avant. Voir **[Données avancées](Advanced-Data-Tab-fr)** → Trafic cloud.
+
+**Priorité réseau** *(v2.8.6, sous Connectivité)* : le réglage propre à la tondeuse, identique à Paramètres → Réseau →
+Priorité réseau dans l'application officielle, pour chaque tondeuse. **Wi-Fi prioritaire** : la tondeuse utilise le Wi-Fi
+lorsqu'il est disponible et bascule d'elle-même sur la 4G si le Wi-Fi se coupe. **4G prioritaire** : elle utilise toujours
+les données cellulaires lorsque la 4G est disponible — des frais de données cellulaires peuvent s'appliquer. Le Toolkit
+demande confirmation avant de basculer et indique quand la tondeuse l'a confirmé.
 
 
 ## 🌱 Seuils de fraîcheur 🧰

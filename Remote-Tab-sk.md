@@ -73,21 +73,24 @@ uzamknutý telefón žiadny obraz nezobrazuje, takže nože sa vtedy zastavia. N
 Kamera prenáša obraz, či už je kosačka na vašej domácej **Wi-Fi**, alebo vonku na **4G/mobilnej sieti**.
 
 - **Najprv využíva Wi-Fi** (žiadne mobilné dáta) a sama prejde na 4G, pričom sa vráti na Wi-Fi vo chvíli,
-  keď je tam kosačka opäť dostupná. *(v2.8.5)* Obraz cez Wi-Fi sa spúšťa **cez Toolkit** — tak, ako kameru kosačky
-  otvára VLC — a mal by sa objaviť o niekoľko sekúnd. Pripojí sa raz a spojenie vydrží: ak kameru tej istej kosačky
+  keď je tam kosačka opäť dostupná. *(v2.8.6)* Skúšajú sa oba spôsoby cez Wi-Fi — **cez Toolkit** (tak, ako kameru
+  kosačky otvára VLC) a **priame spojenie** kosačky s vaším prehliadačom — každý z nich, kým nepríde obraz, a ako prvý
+  ide spôsob, ktorý fungoval naposledy. Pripojí sa raz a spojenie vydrží: ak kameru tej istej kosačky
   otvoríte na inej obrazovke, prevezme ju tá obrazovka a na prvej sa zobrazí
   **Na inej obrazovke · ťuknutím prevezmete späť**.
-- **Keď Wi-Fi nemôže fungovať, povie to niekoľkými slovami** *(v2.8.5)*: **WiFi vypnutá**, **WiFi: bez IP** (Wi-Fi
-  kosačky jej nepridelila žiadnu adresu) alebo **WiFi: IP nedostupná** (na tejto adrese kosačka Toolkitu neodpovedá).
-  Pri voľbe **Automaticky** potom kamera prejde rovno na 4G. **Nastavenia → Kamera — úrovne signálu** ukazuje sieť
-  každej kosačky: Wi-Fi, ku ktorej sa pripojila, jej adresu a to, či odpovedá.
+- **4G iba vtedy, keď Wi-Fi naozaj nefunguje** *(v2.8.6)*: pri voľbe **Automaticky** kamera použije 4G, keď Wi-Fi
+  kosačky nefunguje (kosačka hlási 4G a nemá žiadnu Wi-Fi adresu — pod obrazom **WiFi vypnutá** alebo **WiFi: bez IP**),
+  keď je jej signál pod vami nastavenou úrovňou, alebo keď obraz neposkytne žiadny spôsob cez Wi-Fi. **Iba WiFi** nikdy
+  nepoužije 4G. **WiFi: IP nedostupná** znamená, že na tejto adrese kosačka Toolkitu neodpovedá; priame spojenie sa aj
+  tak vyskúša. **Nastavenia → Kamera — úrovne signálu** ukazuje sieť každej kosačky: Wi-Fi, ku ktorej sa pripojila,
+  jej adresu a to, či odpovedá.
 - Stav vám **vždy povie, ktoré práve používate**, takže viete, kedy míňate mobilné dáta. Na telefóne je krátky — **🛜** pre Wi-Fi, **4G** pre mobilnú sieť — namiesto dlhého riadka, ktorý kedysi presahoval cez okraj obrazovky *(v2.7.1)*.
 - **Mimo domova, alebo keď sa priame spojenie nepodarí nadviazať, obraz prichádza „cez Toolkit“** (v2.1.8):
   Toolkit načíta kameru kosačky cez vašu domácu sieť a prenesie vám ju cez vlastné prihlásené spojenie —
-  cez odkaz mimo domova, Home Assistant aj Nabu Casa. Zabezpečené stránky ho dekódujú softvérovo, iPhony
-  ho prehrávajú ako Apple HLS a počítač s Windowsom na obyčajnej stránke `http://` (Home Assistant v LAN,
-  `http://<address>:8787`) ho prehráva cez WebRTC pomocou portu **8788** (UDP + TCP) počítača s Toolkitom,
-  ktorý otvorí inštalátor pre Windows. Keď relé obraz zobraziť nedokáže, stav presne uvedie prečo.
+  cez odkaz mimo domova, Home Assistant aj Nabu Casa. Zabezpečené stránky ho dekódujú softvérovo a iPhony
+  ho prehrávajú ako Apple HLS. Počítač s Windowsom na obyčajnej stránke `http://` (Home Assistant, Docker, Ubuntu
+  alebo Mac v LAN) namiesto toho použije pre Wi-Fi priame spojenie kosačky *(v2.8.6)* — obraz prenášaný cez relé
+  sa tam zobrazuje zelený. Keď relé obraz zobraziť nedokáže, stav presne uvedie prečo.
 - Ovládací prvok **Spojenie kamery** (**Auto / Wi-Fi / 4G**) vám umožní vynútiť si spôsob spojenia. Nechajte ho
   na **Auto**, alebo zvoľte **4G**, ak vaša kosačka beží výhradne na mobilnej sieti. Je na oboch zobrazeniach
   kamery, na celej obrazovke aj pri každej kamere v mriežke — jedno nastavenie pre každú kosačku, uložené na
@@ -119,7 +122,7 @@ Kamera prenáša obraz, či už je kosačka na vašej domácej **Wi-Fi**, alebo 
   v oficiálnej aplikácii (alebo reštartujte extender); **Nastavenia → Kamera — úrovne signálu** ukazuje adresu,
   ktorú kosačka dostala.
 - **Kamera cez Wi-Fi vždy prejde na 4G? Najprv skontrolujte nastavenia multicastu na svojom smerovači.**
-  Posledným pokusom obrazu cez Wi-Fi je priame spojenie medzi vaším telefónom/PC a kosačkou a tie sa navzájom
+  Priame spojenie obrazu cez Wi-Fi prepája váš telefón/PC a kosačku a tie sa navzájom
   nachádzajú pomocou multicastu. Zapnite **multicast routing** (LAN → IPTV) *a zároveň* **IGMP Snooping**
   (Wireless → Professional). Ak je čo i len jedno z nich vypnuté, kamera cez Wi-Fi sa nikdy nepripojí — v
   Toolkite *ani* v oficiálnej aplikácii Lymow — pričom 4G funguje ďalej. Overený funkčný príklad nájdete v časti

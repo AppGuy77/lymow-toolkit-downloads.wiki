@@ -73,21 +73,24 @@ A **haladási sebesség** rögtön a Távirányító lapon állítható.
 A kamera akkor is közvetít, ha a fűnyíró az otthoni **Wi-Fi**-n van, és akkor is, ha **4G/mobilhálózaton** kint.
 
 - **Először a Wi-Fi-t használja** (nincs mobiladat), és magától vált át 4G-re, majd abban a pillanatban visszavált
-  Wi-Fi-re, amint a fűnyíró ott újra elérhető. *(v2.8.5)* A Wi-Fi-s kép **a Toolkiten keresztül** indul — úgy, ahogy a
-  VLC is megnyitja a fűnyíró kameráját —, és néhány másodpercen belül meg kell jelennie. Egyszer csatlakozik, és úgy is
+  Wi-Fi-re, amint a fűnyíró ott újra elérhető. *(v2.8.6)* Mindkét Wi-Fi-s utat kipróbálja — **a Toolkiten keresztül**
+  (úgy, ahogy a VLC is megnyitja a fűnyíró kameráját) és a fűnyíró Ön böngészőjével létesített **közvetlen kapcsolatán**
+  át —, mindegyiket addig, amíg kép nem érkezik, és a legutóbb bevált út kerül sorra elsőként. Egyszer csatlakozik, és úgy is
   marad: ha ugyanannak a fűnyírónak a kameráját egy másik képernyőn nyitja meg, az átveszi a képet, az első képernyőn
   pedig ez olvasható: **Másik képernyőn · koppintson a visszavételhez**.
-- **Ha a Wi-Fi nem tud működni, ezt néhány szóban közli** *(v2.8.5)*: **WiFi ki**, **WiFi: no IP** (a fűnyíró
-  Wi-Fi-je nem adott neki címet) vagy **WiFi: IP unreachable** (a cím nem válaszol a Toolkitnek). **Automatikus**
-  módban a kamera ilyenkor azonnal 4G-re vált. A **Beállítások → Kamera — jelszintek** rész minden fűnyíró hálózatát
+- **4G csak akkor, ha a Wi-Fi valóban nem működik** *(v2.8.6)*: **Automatikus** módban a kamera akkor használ 4G-t,
+  ha a fűnyíró Wi-Fi-je nem működik (4G-t jelez, és nincs Wi-Fi-címe — a kép alatt **WiFi ki** vagy **WiFi: nincs IP**
+  olvasható), ha a jele az Ön által beállított szint alatt van, vagy ha egyik Wi-Fi-s út sem ad képet. A **Csak WiFi**
+  soha nem használ 4G-t. A **WiFi: az IP nem érhető el** azt jelenti, hogy a cím nem válaszol a Toolkitnek; a közvetlen
+  kapcsolatot ilyenkor is megpróbálja. A **Beállítások → Kamera — jelszintek** rész minden fűnyíró hálózatát
   mutatja: a Wi-Fi-t, amelyhez csatlakozott, a címét, és hogy válaszol-e.
 - Az állapot **mindig megmutatja, éppen melyiken van**, így tudja, mikor költ mobiladatot. Telefonon ez rövid – **🛜** a Wi-Fi-hez, **4G** a mobilhálózathoz –, nem pedig egy hosszú sor, amely korábban lefutott a képernyő széléről *(v2.7.1)*.
 - **Otthonról távol, vagy ha a közvetlen kapcsolat nem jön létre, a kép „a Toolkiten keresztül” érkezik**
   (v2.1.8): a Toolkit lekéri a fűnyíró kameráját az otthoni hálózaton, és a saját bejelentkezett kapcsolatán
-  továbbítja Önnek — az otthonon kívüli hivatkozáson, a Home Assistanton és a Nabu Casán keresztül. A biztonságos
-  oldalak szoftveresen dekódolják, az iPhone-ok Apple HLS-ként játsszák le, egy sima `http://` oldalon böngésző
-  Windows PC (Home Assistant a helyi hálózaton, `http://<address>:8787`) pedig WebRTC-n keresztül, a Toolkit
-  számítógépének **8788**-as portján (UDP + TCP), amelyet a Windows telepítő megnyit. Ha a relé nem tud képet
+  továbbítja Önnek — az otthonon kívüli hivatkozáson, a Home Assistanton és a Nabu Casa szolgáltatáson keresztül. A
+  biztonságos oldalak szoftveresen dekódolják, az iPhone-ok pedig Apple HLS-ként játsszák le. Egy sima `http://` oldalon
+  böngésző Windows PC (Home Assistant, Docker, Ubuntu vagy Mac a helyi hálózaton) ehelyett a fűnyíró közvetlen
+  kapcsolatát használja a Wi-Fi-hez *(v2.8.6)* — ott a továbbított kép zölden jelenik meg. Ha a relé nem tud képet
   mutatni, az állapot pontosan megmondja, miért.
 - A **Kamerakapcsolat** vezérlővel (**Auto / Wi-Fi / 4G**) kikényszerítheti. Hagyja **Auto** állásban,
   vagy válassza a **4G**-t, ha a fűnyírója mindig csak mobilhálózaton fut. Mindkét kameranézetben, teljes
@@ -120,7 +123,7 @@ A kamera akkor is közvetít, ha a fűnyíró az otthoni **Wi-Fi**-n van, és ak
   fűnyíró Wi-Fi-jét a hivatalos alkalmazásban (vagy indítsa újra a jelismétlőt); a
   **Beállítások → Kamera — jelszintek** rész megmutatja, milyen címet kapott.
 - **A Wi-Fi-s kamera mindig 4G-re vált vissza? Először ellenőrizze a router multicast-beállításait.** A
-  Wi-Fi-s kép utolsó próbálkozása egy közvetlen kapcsolat a telefon/PC és a fűnyíró között, és ezek multicast
+  Wi-Fi-s kép közvetlen kapcsolata összeköti a telefont/PC-t és a fűnyírót, és ezek multicast
   segítségével találják meg egymást. Kapcsolja BE a **multicast routing** (LAN → IPTV) *és* az **IGMP Snooping**
   (Wireless → Professional) funkciót. Ha bármelyik ki van kapcsolva, a Wi-Fi-s kamera soha nem tud csatlakozni — sem a
   Toolkitben, *sem* a hivatalos Lymow-alkalmazásban —, miközben a 4G tovább működik. Egy bevált példáért lásd a

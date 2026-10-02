@@ -77,23 +77,26 @@ La **vitesse de pilotage** se règle directement dans l'onglet Télécommande.
 La caméra diffuse que la tondeuse soit sur votre **Wi-Fi** domestique ou dehors en **4G/cellulaire**.
 
 - Elle **utilise le Wi-Fi en priorité** (aucune donnée cellulaire) et bascule d'elle-même sur la 4G, en revenant
-  au Wi-Fi dès que la tondeuse y est de nouveau joignable. *(v2.8.5)* L'image Wi-Fi démarre **via le Toolkit**
-  — comme VLC ouvre la caméra de la tondeuse — et devrait apparaître en quelques secondes. Elle se connecte une seule fois
-  et reste connectée : si vous ouvrez la caméra de la même tondeuse sur un autre écran, celui-ci en prend le contrôle, et
-  le premier écran affiche **Sur un autre écran · appuyez pour reprendre**.
-- **Quand le Wi-Fi ne peut pas fonctionner, elle le dit en quelques mots** *(v2.8.5)* : **WiFi désactivé**, **WiFi : pas d'IP**
-  (le Wi-Fi de la tondeuse ne lui a attribué aucune adresse) ou **WiFi : IP injoignable** (l'adresse ne répond pas au Toolkit).
-  En **Auto**, la caméra passe alors directement en 4G. **Réglages → Caméra — niveaux de signal** montre le réseau de
-  chaque tondeuse : le Wi-Fi auquel elle s'est connectée, son adresse, et si elle répond.
+  au Wi-Fi dès que la tondeuse y est de nouveau joignable. *(v2.8.6)* Les deux voies Wi-Fi sont essayées — **via le
+  Toolkit** (comme VLC ouvre la caméra de la tondeuse) et la **liaison directe** de la tondeuse avec votre navigateur —
+  chacune jusqu'à ce qu'une image arrive, et la voie qui a fonctionné la dernière fois passe en premier. Elle se connecte
+  une seule fois et reste connectée : si vous ouvrez la caméra de la même tondeuse sur un autre écran, celui-ci en prend
+  le contrôle, et le premier écran affiche **Sur un autre écran · appuyez pour reprendre**.
+- **4G uniquement quand le Wi-Fi est vraiment coupé** *(v2.8.6)* : en **Auto**, la caméra utilise la 4G quand le Wi-Fi
+  de la tondeuse est coupé (elle signale la 4G et n'a pas d'adresse Wi-Fi — **WiFi désactivé** ou **WiFi : pas d'IP** sous
+  l'image), quand son signal est inférieur à votre niveau, ou quand aucune voie Wi-Fi ne donne d'image. **Wi-Fi seul**
+  n'utilise jamais la 4G. **WiFi : IP injoignable** signifie que l'adresse ne répond pas au Toolkit ; la liaison directe
+  est tout de même essayée. **Réglages → Caméra — niveaux de signal** montre le réseau de chaque tondeuse : le Wi-Fi
+  auquel elle s'est connectée, son adresse, et si elle répond.
 - L'état **vous indique toujours laquelle des deux vous utilisez**, pour que vous sachiez quand vous consommez
   des données cellulaires. Sur un téléphone, il est court — **🛜** pour le Wi-Fi, **4G** pour le cellulaire — au lieu d'une longue
   ligne qui débordait autrefois du bord de l'écran *(v2.7.1)*.
 - **Hors de chez vous, ou quand la liaison directe ne s'établit pas, l'image arrive « via le Toolkit »** (v2.1.8) : le
   Toolkit récupère la caméra de la tondeuse sur votre réseau domestique et vous la retransmet par sa propre connexion
   authentifiée — à travers le lien distant, Home Assistant et Nabu Casa. Les pages sécurisées la décodent de façon
-  logicielle, les iPhone la lisent en Apple HLS, et un PC Windows sur une page `http://` simple (Home Assistant sur le
-  réseau local, `http://<address>:8787`) la lit en WebRTC via le port **8788** (UDP + TCP) de l'ordinateur du Toolkit,
-  que l'installateur Windows ouvre. Quand le relais ne peut pas afficher d'image, l'état dit exactement pourquoi.
+  logicielle et les iPhone la lisent en Apple HLS. Un PC Windows sur une page `http://` simple (Home Assistant, Docker,
+  Ubuntu ou Mac sur le réseau local) utilise plutôt la liaison directe de la tondeuse pour le Wi-Fi *(v2.8.6)* — l'image
+  relayée y apparaît verte. Quand le relais ne peut pas afficher d'image, l'état dit exactement pourquoi.
 - Une commande **Liaison caméra** (**Auto / Wi-Fi / 4G**) vous permet de forcer le choix. Laissez-la sur **Auto**,
   ou choisissez **4G** si votre tondeuse ne fonctionne jamais qu'en cellulaire. Elle est présente sur les deux vues
   caméra, en plein écran et sur chaque caméra de la grille — un réglage par tondeuse, enregistré sur le serveur,
@@ -122,8 +125,8 @@ La caméra diffuse que la tondeuse soit sur votre **Wi-Fi** domestique ou dehors
 - **La ligne sous l'image indique WiFi : pas d'IP ou WiFi : IP injoignable ?** La tondeuse a rejoint votre Wi-Fi mais n'y a
   pas d'adresse qui fonctionne — souvent un répéteur Wi-Fi qui distribue ses propres adresses. Reconnectez le Wi-Fi de la
   tondeuse dans l'application officielle (ou redémarrez le répéteur) ; **Réglages → Caméra — niveaux de signal** montre l'adresse qu'elle a reçue.
-- **La caméra Wi-Fi bascule toujours sur la 4G ? Vérifiez d'abord les réglages multicast de votre routeur.** La dernière
-  tentative de l'image Wi-Fi est un lien direct entre votre téléphone/PC et la tondeuse, et ils se trouvent l'un l'autre
+- **La caméra Wi-Fi bascule toujours sur la 4G ? Vérifiez d'abord les réglages multicast de votre routeur.** La
+  liaison directe de l'image Wi-Fi relie votre téléphone/PC et la tondeuse, et ils se trouvent l'un l'autre
   par multicast. Activez le **multicast routing** (LAN → IPTV) *et* l'**IGMP Snooping**
   (Wireless → Professional). Si l'un des deux est désactivé, la caméra Wi-Fi ne pourra jamais se connecter — dans le
   Toolkit *comme* dans l'application Lymow officielle — tandis que la 4G continue de fonctionner. Voir

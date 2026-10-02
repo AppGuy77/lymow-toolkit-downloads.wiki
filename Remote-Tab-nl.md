@@ -73,21 +73,23 @@ De **rijsnelheid** pas je direct aan in het tabblad Afstandsbediening.
 De camera streamt of de maaier nu op je **WiFi** thuis zit of buiten op **4G/mobiel** is.
 
 - Hij **gebruikt eerst WiFi** (geen mobiele data) en valt zelf terug op 4G, en schakelt weer
-  terug naar WiFi zodra de maaier daar weer bereikbaar is. *(v2.8.5)* Het WiFi-beeld start **via de Toolkit**
-  — zoals VLC de camera van de maaier opent — en hoort binnen een paar seconden te verschijnen. Het verbindt één keer
+  terug naar WiFi zodra de maaier daar weer bereikbaar is. *(v2.8.6)* Beide WiFi-routes worden geprobeerd — **via de
+  Toolkit** (zoals VLC de camera van de maaier opent) en de **directe verbinding** van de maaier met je browser — elk tot er
+  een beeld binnenkomt, en de route die de vorige keer werkte gaat eerst. Het verbindt één keer
   en blijft staan: open je de camera van dezelfde maaier op een ander scherm, dan neemt dat scherm het over, en het
   eerste scherm meldt **Op een ander scherm · tik om terug te halen**.
-- **Als WiFi niet kan werken, zegt hij dat in een paar woorden** *(v2.8.5)*: **WiFi uit**, **WiFi: geen IP** (de WiFi
-  van de maaier gaf hem geen adres) of **WiFi: IP onbereikbaar** (het adres geeft de Toolkit geen antwoord). Op **Auto**
-  gaat de camera dan meteen naar 4G. **Instellingen → Camera — signaalniveaus** toont het netwerk van elke maaier: met
-  welk WiFi-netwerk hij verbonden is, zijn adres, en of hij antwoordt.
+- **4G alleen als WiFi echt uitvalt** *(v2.8.6)*: op **Auto** gebruikt de camera 4G als de WiFi van de maaier is
+  uitgevallen (hij meldt 4G en heeft geen WiFi-adres — **WiFi uit** of **WiFi: geen IP** onder het beeld), als zijn signaal
+  onder jouw niveau ligt, of als geen enkele WiFi-route een beeld geeft. **Alleen WiFi** gebruikt nooit 4G. **WiFi: IP onbereikbaar**
+  betekent dat het adres de Toolkit geen antwoord geeft; de directe verbinding wordt toch geprobeerd. **Instellingen → Camera — signaalniveaus**
+  toont het netwerk van elke maaier: met welk WiFi-netwerk hij verbonden is, zijn adres, en of hij antwoordt.
 - De status **zegt altijd welke van de twee je gebruikt**, zodat je weet wanneer je mobiele data verbruikt. Op een telefoon is dat kort — **🛜** voor Wi-Fi, **4G** voor mobiel — in plaats van een lange regel die vroeger van de rand van het scherm liep *(v2.7.1)*.
 - **Buitenshuis, of als de directe verbinding niet tot stand komt, komt het beeld "via Toolkit"** (v2.1.8): de
   Toolkit haalt het camerabeeld van de maaier op via je thuisnetwerk en geeft het aan je door over zijn eigen
   aangemelde verbinding — via de link voor buitenshuis, Home Assistant en Nabu Casa. Beveiligde pagina's decoderen
-  het in software, iPhones spelen het af als Apple HLS, en een Windows-pc op een gewone `http://`-pagina
-  (Home Assistant op het LAN, `http://<address>:8787`) speelt het af via WebRTC over poort **8788** (UDP + TCP)
-  van de Toolkit-computer, die het Windows-installatieprogramma openzet. Kan de relay geen beeld tonen, dan zegt de status precies waarom.
+  het in software en iPhones spelen het af als Apple HLS. Een Windows-pc op een gewone `http://`-pagina (Home Assistant,
+  Docker, Ubuntu of Mac op het LAN) gebruikt voor WiFi in plaats daarvan de directe verbinding van de maaier *(v2.8.6)* —
+  het doorgegeven beeld is daar groen. Kan de relay geen beeld tonen, dan zegt de status precies waarom.
 - Met de instelling **Cameraverbinding** (**Auto / WiFi / 4G**) kun je het afdwingen. Laat hem op **Auto** staan,
   of kies **4G** als je maaier altijd alleen op mobiel draait. Je vindt hem op beide cameraweergaven, op
   volledig scherm en bij elke camera in het raster — één instelling per maaier, opgeslagen op de server, dus
@@ -118,7 +120,7 @@ De camera streamt of de maaier nu op je **WiFi** thuis zit of buiten op **4G/mob
   de maaier opnieuw in de officiële app (of herstart de versterker); **Instellingen → Camera — signaalniveaus** toont
   het adres dat hij kreeg.
 - **Valt de WiFi-camera altijd terug op 4G? Controleer eerst de multicast-instellingen van je router.** De
-  laatste poging van het WiFi-beeld is een directe verbinding tussen je telefoon/pc en de maaier, en ze vinden elkaar
+  directe verbinding van het WiFi-beeld verbindt je telefoon/pc en de maaier, en ze vinden elkaar
   via multicast. Zet **multicast routing** (LAN → IPTV) *en* **IGMP Snooping**
   (Wireless → Professional) AAN. Staat een van beide uit, dan kan de WiFi-camera nooit verbinden — in de
   Toolkit *én* in de officiële Lymow-app — terwijl 4G blijft werken. Zie

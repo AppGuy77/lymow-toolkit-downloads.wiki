@@ -29,7 +29,7 @@ Divas visnoderīgākās ir **Pašreizējā zona** un **Pašreizējais kanāls**.
 tās aprēķina no tā pozīcijas attiecībā pret jūsu karti. Tur, kur zonas pārklājas, Pašreizējā zona ir tā, kas tiek pļauta — zona, kuru notiekošā pļaušana izvēlējās un vēl nav pabeigusi — nevis jebkurš daudzstūris, kurā pļāvējs nejauši atrodas. **Stacijas kanālā**, kad tas ieslēdzas, ir tīrs
 garāžas durvju trigeris — daudz labāks nekā minēšana tikai pēc statusa.
 
-**Vadības** ieslēgšana pievieno pļāvēja entītiju (sākt, pauzēt, uz staciju), Uz staciju, Uz staciju un atcelt uzdevumu, Atcelt uzdevumu, Notīrīt kļūdu, Pašpārbaude, WiFi/4G slēdzi un Gaismu slēdzi, lai jūsu automatizācijas un paziņojumu pogas varētu darboties ar pļāvēju. Tālvadības braukšana nav Home Assistant entītija: tas ir paša Toolkit tālvadības skats informācijas panelī. **Rūpnīcas iestatījumu atjaunošana nekad netiek atklāta.**
+**Vadības** ieslēgšana pievieno pļāvēja entītiju (sākt, pauzēt, uz staciju), Uz staciju, Uz staciju un atcelt uzdevumu, Atcelt uzdevumu, Notīrīt kļūdu, Pašpārbaude un Gaismu slēdzi, lai jūsu automatizācijas un paziņojumu pogas varētu darboties ar pļāvēju. Ieslēdzot to, tiek jautāts, vai pļāvējam jāpaliek savienotam ar mākoni vai tikai jāreaģē uz komandām *(v2.8.6)* — skatiet **Vienmēr uzturēt savienojumu** lapā **[Iestatījumi](Settings-Tab-lv)**. Tālvadības braukšana nav Home Assistant entītija: tas ir paša Toolkit tālvadības skats informācijas panelī. **Rūpnīcas iestatījumu atjaunošana nekad netiek atklāta.**
 
 > Sākot ar v1.50.2, atsevišķas kameras entītijas vai Kameras slēdža nav — tiešraides kamera atrodas
 > informācijas paneļa tālvadības kartītē (paša Toolkit cilnē Tālvadība, iegulta zemāk). Ja jums bija vecā

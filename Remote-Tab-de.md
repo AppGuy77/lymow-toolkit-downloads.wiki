@@ -74,22 +74,25 @@ Die **Fahrgeschwindigkeit** lässt sich direkt dort im Tab Fernsteuerung einstel
 Die Kamera streamt, egal ob der Mäher in deinem **WiFi** zu Hause ist oder draußen über **4G/Mobilfunk** läuft.
 
 - Sie **nutzt zuerst WiFi** (keine Mobilfunkdaten) und weicht von selbst auf 4G aus — und wechselt wieder
-  zurück auf WiFi, sobald der Mäher dort wieder erreichbar ist. *(v2.8.5)* Das WiFi-Bild startet **über das Toolkit**
-  — so, wie VLC die Kamera des Mähers öffnet — und sollte nach wenigen Sekunden erscheinen. Es verbindet sich einmal und
+  zurück auf WiFi, sobald der Mäher dort wieder erreichbar ist. *(v2.8.6)* Beide WiFi-Wege werden versucht — **über das
+  Toolkit** (so, wie VLC die Kamera des Mähers öffnet) und die **direkte Verbindung** des Mähers zu deinem Browser —, jeder
+  so lange, bis ein Bild ankommt, und der Weg, der beim letzten Mal funktioniert hat, kommt zuerst. Es verbindet sich einmal und
   bleibt: Öffnest du die Kamera desselben Mähers auf einem anderen Bildschirm, übernimmt dieser sie, und der erste
   Bildschirm zeigt **Auf anderem Bildschirm · zum Zurückholen tippen**.
-- **Kann WiFi nicht funktionieren, sagt sie es in wenigen Worten** *(v2.8.5)*: **WiFi aus**, **WiFi: keine IP** (das WiFi
-  des Mähers hat ihm keine Adresse gegeben) oder **WiFi: IP nicht erreichbar** (die Adresse antwortet dem Toolkit nicht).
-  Bei **Auto** wechselt die Kamera dann direkt auf 4G. **Einstellungen → Kamera — Signalpegel** zeigt das Netzwerk jedes
-  Mähers: das WiFi, mit dem er verbunden ist, seine Adresse und ob sie antwortet.
+- **4G nur, wenn WiFi wirklich ausgefallen ist** *(v2.8.6)*: Bei **Auto** nutzt die Kamera 4G, wenn das WiFi des Mähers
+  ausgefallen ist (er meldet 4G und hat keine WiFi-Adresse — **WiFi aus** oder **WiFi: keine IP** unter dem Bild), wenn sein
+  Signal unter deinem Pegel liegt oder wenn kein WiFi-Weg ein Bild liefert. **Nur WiFi** nutzt nie 4G. **WiFi: IP nicht
+  erreichbar** bedeutet, dass die Adresse dem Toolkit nicht antwortet; die direkte Verbindung wird trotzdem versucht.
+  **Einstellungen → Kamera — Signalpegel** zeigt das Netzwerk jedes Mähers: das WiFi, mit dem er verbunden ist, seine
+  Adresse und ob sie antwortet.
 - Der Status **sagt dir immer, auf welcher Verbindung du bist**, damit du weißt, wann du
   Mobilfunkdaten verbrauchst. Auf dem Handy ist er kurz — **🛜** für Wi-Fi, **4G** für Mobilfunk — statt einer langen Zeile, die früher über den Bildschirmrand hinauslief *(v2.7.1)*.
 - **Von unterwegs, oder wenn die direkte Verbindung nicht zustande kommt, kommt das Bild „über das Toolkit“** (v2.1.8):
   Das Toolkit holt die Kamera des Mähers über dein Heimnetz und leitet sie über seine eigene angemeldete
   Verbindung an dich weiter — über den Link für unterwegs, Home Assistant und Nabu Casa. Sichere Seiten dekodieren
-  es per Software, iPhones spielen es als Apple HLS ab, und ein Windows-PC auf einer einfachen `http://`-Seite
-  (Home Assistant im LAN, `http://<address>:8787`) spielt es per WebRTC über Port **8788** (UDP + TCP) des
-  Toolkit-Computers ab, den der Windows-Installer öffnet. Kann das Relais kein Bild zeigen, sagt der Status genau, warum.
+  es per Software, und iPhones spielen es als Apple HLS ab. Ein Windows-PC auf einer einfachen `http://`-Seite
+  (Home Assistant, Docker, Ubuntu oder Mac im LAN) nutzt für WiFi stattdessen die direkte Verbindung des Mähers
+  *(v2.8.6)* — das weitergeleitete Bild erscheint dort grün. Kann das Relais kein Bild zeigen, sagt der Status genau, warum.
 - Mit der Einstellung **Kameraverbindung** (**Auto / WiFi / 4G**) kannst du sie erzwingen. Lass sie auf **Auto**,
   oder wähle **4G**, wenn dein Mäher ohnehin nur über Mobilfunk läuft. Sie ist in beiden Kameraansichten, im
   Vollbild und an jeder Kamera im Raster — eine Einstellung pro Mäher, auf dem Server gespeichert, also auf jedem
@@ -120,8 +123,8 @@ Die Kamera streamt, egal ob der Mäher in deinem **WiFi** zu Hause ist oder drau
   dort aber keine funktionierende Adresse — oft vergibt ein Repeater seine eigenen Adressen. Verbinde das WiFi des Mähers
   in der offiziellen App neu (oder starte den Repeater neu); **Einstellungen → Kamera — Signalpegel** zeigt die Adresse,
   die er bekommen hat.
-- **WiFi-Kamera weicht immer auf 4G aus? Prüfe zuerst die Multicast-Einstellungen deines Routers.** Der
-  letzte Versuch des WiFi-Bildes ist eine direkte Verbindung zwischen deinem Handy/PC und dem Mäher, und die beiden
+- **WiFi-Kamera weicht immer auf 4G aus? Prüfe zuerst die Multicast-Einstellungen deines Routers.** Die
+  direkte Verbindung des WiFi-Bildes läuft zwischen deinem Handy/PC und dem Mäher, und die beiden
   finden sich über Multicast. Schalte **Multicast-Routing** (LAN → IPTV) *und* **IGMP Snooping**
   (Wireless → Professional) EIN. Ist eines davon aus, kann die WiFi-Kamera nie verbinden — weder im
   Toolkit *noch* in der offiziellen Lymow-App —, während 4G weiter funktioniert. Siehe

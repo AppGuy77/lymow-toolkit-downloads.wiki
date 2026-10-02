@@ -91,7 +91,7 @@ Wie viel das Toolkit über die Lymow-Cloud mit diesem Mäher kommuniziert:
 Steht der Mäher und gibt es nichts zu erfassen, trennt das Toolkit eine Minute später die Verbindung und verbindet
 sich sofort wieder, sobald Lymow meldet, dass der Mäher gestartet ist, den Mähvorgang fortgesetzt hat oder wegen eines
 Fehlers angehalten hat, wenn du die Seite öffnest oder einen Befehl sendest, vor einem Toolkit-Zeitplan und für die
-Kamera. **Immer verbunden bleiben** (Einstellungen → Fernsteuerung & Verbindung) hält die Verbindung wie bisher.
+Kamera. **Immer verbunden bleiben** (Einstellungen → Verbindung) hält die Verbindung wie bisher.
 „Im Ruhezustand“ bedeutet für Home Assistant nicht „offline“ — es behält die letzten Werte.
 
 ## Ereignisprotokoll 🧰

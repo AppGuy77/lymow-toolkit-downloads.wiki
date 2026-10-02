@@ -73,22 +73,25 @@ tad asmeņi apstājas. Izmantojot 4G, kamera visu laiku tērē mobilos datus.
 Kamera straumē neatkarīgi no tā, vai pļāvējs ir jūsu mājas **Wi-Fi** tīklā vai laukā ar **4G/mobilo tīklu**.
 
 - Tas **vispirms izmanto Wi-Fi** (bez mobilajiem datiem) un pats pārslēdzas uz 4G, atgriežoties
-  Wi-Fi tajā brīdī, kad pļāvējs tur atkal ir sasniedzams. *(v2.8.5)* Wi-Fi attēls sākas **caur Toolkit**
-  — tāpat, kā VLC atver pļāvēja kameru — un tam vajadzētu parādīties dažu sekunžu laikā. Tas savienojas vienreiz un
-  paliek: ja atverat tā paša pļāvēja kameru citā ekrānā, attēls pāriet uz to, un pirmajā ekrānā redzams
+  Wi-Fi tajā brīdī, kad pļāvējs tur atkal ir sasniedzams. *(v2.8.6)* Tiek izmēģināti abi Wi-Fi ceļi — **caur
+  Toolkit** (tāpat, kā VLC atver pļāvēja kameru) un pļāvēja **tiešais savienojums** ar jūsu pārlūku —, katrs līdz
+  brīdim, kad pienāk attēls, un vispirms tiek izmēģināts tas ceļš, kas nostrādāja iepriekšējā reizē. Tas savienojas
+  vienreiz un paliek: ja atverat tā paša pļāvēja kameru citā ekrānā, attēls pāriet uz to, un pirmajā ekrānā redzams
   **Citā ekrānā · pieskarieties, lai atgūtu**.
-- **Kad Wi-Fi nevar darboties, tas to pasaka dažos vārdos** *(v2.8.5)*: **WiFi izslēgts**, **WiFi: nav IP** (pļāvēja Wi-Fi
-  tam nepiešķīra adresi) vai **WiFi: IP nav sasniedzams** (Toolkit nesaņem atbildi no šīs adreses). Režīmā **Auto** kamera
-  tad uzreiz pāriet uz 4G. **Iestatījumi → Kamera — signāla līmeņi** rāda katra pļāvēja tīklu: Wi-Fi, kuram tas
-  pieslēdzies, tā adresi un to, vai tā atbild.
+- **4G tikai tad, kad Wi-Fi tiešām nedarbojas** *(v2.8.6)*: režīmā **Auto** kamera izmanto 4G, kad pļāvēja Wi-Fi
+  nedarbojas (tas ziņo par 4G, un tam nav Wi-Fi adreses — zem attēla redzams **WiFi izslēgts** vai **WiFi: nav IP**),
+  kad tā signāls ir zemāks par jūsu iestatīto līmeni vai kad neviens Wi-Fi ceļš nedod attēlu. Režīms **Tikai WiFi**
+  nekad neizmanto 4G. **WiFi: IP nav sasniedzams** nozīmē, ka Toolkit nesaņem atbildi no šīs adreses; tiešais
+  savienojums tomēr tiek izmēģināts. **Iestatījumi → Kamera — signāla līmeņi** rāda katra pļāvēja tīklu: Wi-Fi, kuram
+  tas pieslēdzies, tā adresi un to, vai tā atbild.
 - Statuss **vienmēr pasaka, kurā no tiem esat**, tāpēc jūs zināt, kad tērējat
   mobilos datus. Tālrunī tas ir īss — **🛜** Wi-Fi tīklam, **4G** mobilajam tīklam — nevis gara rinda, kas agrāk aizskrēja pāri ekrāna malai *(v2.7.1)*.
 - **Ārpus mājām vai tad, kad tiešais savienojums neizveidojas, attēls nāk “caur Toolkit”** (v2.1.8): Toolkit
   paņem pļāvēja kameras attēlu jūsu mājas tīklā un pārraida to jums pa savu pieteikto savienojumu — caur
-  attālo saiti, Home Assistant un Nabu Casa. Drošās lapas to atkodē programmatūriski, iPhone to atskaņo kā
-  Apple HLS, bet Windows dators, kas lapu atver ar vienkāršu `http://` (Home Assistant lokālajā tīklā,
-  `http://<address>:8787`), to atskaņo pa WebRTC caur Toolkit datora portu **8788** (UDP + TCP), ko atver
-  Windows instalētājs. Kad relejs attēlu parādīt nevar, statuss precīzi pasaka, kāpēc.
+  attālo saiti, Home Assistant un Nabu Casa. Drošās lapas to atkodē programmatūriski, un iPhone to atskaņo kā
+  Apple HLS. Windows dators, kas lapu atver ar vienkāršu `http://` (Home Assistant, Docker, Ubuntu vai Mac lokālajā
+  tīklā), Wi-Fi attēlam tā vietā izmanto pļāvēja tiešo savienojumu *(v2.8.6)* — pārraidītais attēls tur ir zaļš. Kad
+  relejs attēlu parādīt nevar, statuss precīzi pasaka, kāpēc.
 - Vadīkla **Kameras savienojums** (**Auto / Wi-Fi / 4G**) ļauj to piespiest. Atstājiet to **Auto**
   vai izvēlieties **4G**, ja jūsu pļāvējs vienmēr darbojas tikai mobilajā tīklā. Tā ir abos kameras skatos,
   pilnekrānā un pie katras režģa kameras — viens iestatījums katram pļāvējam, saglabāts serverī, tāpēc tas ir
@@ -119,7 +122,7 @@ Kamera straumē neatkarīgi no tā, vai pļāvējs ir jūsu mājas **Wi-Fi** tī
   Wi-Fi no jauna oficiālajā lietotnē (vai restartējiet pastiprinātāju); **Iestatījumi → Kamera — signāla līmeņi** rāda
   adresi, ko tas saņēma.
 - **Wi-Fi kamera vienmēr pārslēdzas uz 4G? Vispirms pārbaudiet sava maršrutētāja multicast iestatījumus.**
-  Wi-Fi attēla pēdējais mēģinājums ir tiešs savienojums starp jūsu tālruni/datoru un pļāvēju, un tie atrod viens otru,
+  Wi-Fi attēla tiešais savienojums savieno jūsu tālruni/datoru ar pļāvēju, un tie atrod viens otru,
   izmantojot multicast. Ieslēdziet **multicast routing** (LAN → IPTV) *un* **IGMP Snooping**
   (Wireless → Professional). Ja kaut viens no tiem ir izslēgts, Wi-Fi kamera nekad nevar savienoties — ne
   Toolkit, *ne* oficiālajā Lymow lietotnē —, kamēr 4G turpina strādāt. Pārbaudītu piemēru skatiet sadaļā

@@ -256,11 +256,16 @@ saapuvat samaa kanavaa pitkin, yksi tapahtumaa kohden. Siellä näkyvä **Ilmoit
 leikkurikohtainen asetus; Toolkit pitää sen tasolla **Kaikki**, ja se on lukittu, koska Toolkit myös herää noihin viesteihin
 ja toimii niiden mukaan. Se, mitä puhelimeesi tulee, valitaan edelleen kohdassa **Mitkä ilmoitukset**.
 
-**Pysy yhteydessä koko ajan** *(v2.8.1, kohdassa Kauko-ohjaus ja yhteydet)*: oletuksena pois. Kun leikkuri on ollut
+**Pysy yhteydessä koko ajan** *(v2.8.1, kohdassa Yhteydet)*: kytkin, oletuksena pois. Kun leikkuri on ollut
 minuutin pysähdyksissä ilman mitään tallennettavaa, Toolkit katkaisee yhteyden Lymow-pilveen, kuten virallinen sovellus
 tekee suljettuna, ja yhdistää uudelleen heti, kun Lymow kertoo leikkurin aloittaneen, jatkaneen tai pysähtyneen
 virheeseen, kun avaat sivun tai lähetät komennon, ennen Toolkitin aikataulua sekä kameraa varten. Päällä = yhteys pidetään
 yllä kellon ympäri, kuten ennenkin. Katso **[Lisätiedot](Advanced-Data-Tab-fi)** → Pilviliikenne.
+
+**Ensisijainen verkko** *(v2.8.6, kohdassa Yhteydet)*: leikkurin oma asetus, sama kuin virallisen sovelluksen
+Settings → Network → Network Priority, kullekin leikkurille erikseen. **WiFi ensisijainen**: leikkuri käyttää WiFiä, kun se on
+saatavilla, ja siirtyy itse 4G:hen, jos WiFi katkeaa. **4G ensisijainen**: se käyttää aina mobiilidataa, kun 4G on saatavilla —
+mobiilidatasta voi aiheutua kuluja. Toolkit kysyy ennen vaihtamista ja kertoo, kun leikkuri on vahvistanut sen.
 
 
 ## 🌱 Tuoreuden raja-arvot 🧰

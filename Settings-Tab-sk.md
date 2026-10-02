@@ -254,11 +254,16 @@ nabíjania), prichádzajú rovnakým kanálom, jedna pri každej udalosti. **Úr
 nastavenie oficiálnej aplikácie pre každú kosačku; Toolkit ju drží na **Všetko** a je uzamknutá, pretože Toolkit sa
 na tieto správy aj prebúdza a reaguje na ne. Čo príde do vášho telefónu, sa stále vyberá v **Ktoré upozornenia**.
 
-**Zostať neustále pripojený** *(v2.8.1, v časti Diaľkové ovládanie a pripojenie)*: predvolene vypnuté. Keď kosačka
+**Zostať neustále pripojený** *(v2.8.1, v časti Pripojenie)*: prepínač, predvolene vypnutý. Keď kosačka
 minútu stojí a nie je čo zaznamenávať, Toolkit sa odpojí od cloudu Lymow, ako to robí zatvorená oficiálna aplikácia,
 a znova sa pripojí v okamihu, keď Lymow oznámi, že sa kosačka spustila, pokračovala alebo zastavila pre chybu,
 keď otvoríte stránku, pošlete príkaz, pred plánom Toolkitu a pre kameru. Zapnuté = zostať pripojený
 nepretržite, ako predtým. Pozrite **[Rozšírené údaje](Advanced-Data-Tab-sk)** → Komunikácia s cloudom.
+
+**Priorita siete** *(v2.8.6, v časti Pripojenie)*: vlastné nastavenie kosačky, rovnaké ako v oficiálnej aplikácii
+v Settings → Network → Network Priority, pre každú kosačku zvlášť. **Uprednostniť WiFi**: kosačka používa Wi-Fi, keď je
+k dispozícii, a ak Wi-Fi vypadne, sama prejde na 4G. **Uprednostniť 4G**: keď je k dispozícii 4G, vždy používa mobilné
+dáta — môžu sa účtovať poplatky za mobilné dáta. Toolkit sa pred prepnutím opýta a oznámi, keď kosačka zmenu potvrdí.
 
 
 ## 🌱 Prahy čerstvosti 🧰

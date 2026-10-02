@@ -90,7 +90,7 @@ Cuánto se comunica el Toolkit con este robot a través de la nube de Lymow:
 
 Cuando el robot está parado sin nada que registrar, el Toolkit se desconecta un minuto después y vuelve a conectarse en
 cuanto Lymow indica que el robot ha arrancado, ha reanudado o se ha detenido por un error, cuando abres la página o envías una orden,
-antes de una programación del Toolkit y para la cámara. **Mantenerse siempre conectado** (Ajustes → Control remoto y conectividad)
+antes de una programación del Toolkit y para la cámara. **Mantenerse siempre conectado** (Ajustes → Conectividad)
 lo mantiene conectado, como antes. Para Home Assistant, dormido no significa «sin conexión»: conserva los últimos valores.
 
 ## Registro de eventos 🧰

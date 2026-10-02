@@ -261,11 +261,16 @@ carregamento) chegam pelo mesmo canal, uma por evento. O **Nível de notificaç�
 oficial, por robô; o Toolkit mantém-no em **Todos** e bloqueado, porque o Toolkit também acorda
 e atua com base nessas mensagens. O que chega ao seu telemóvel continua a ser escolhido em **Que notificações**.
 
-**Manter sempre ligado** *(v2.8.1, em Comando e conectividade)*: desligado por predefinição. Quando o robô está
+**Manter sempre ligado** *(v2.8.1, em Conectividade)*: um interruptor, desligado por predefinição. Quando o robô está
 parado há um minuto sem nada para recolher, o Toolkit desliga-se da nuvem Lymow, como a aplicação oficial faz
 quando está fechada, e volta a ligar-se no momento em que a Lymow indica que o robô começou, retomou ou parou por
 erro, quando abre a página, envia um comando, antes de um agendamento do Toolkit e para a câmara. Ligado = ficar
 ligado 24 horas por dia, como antes. Consulte **[Dados avançados](Advanced-Data-Tab-pt)** → Tráfego na nuvem.
+
+**Prioridade de rede** *(v2.8.6, em Conectividade)*: a definição do próprio robô, a mesma que Definições → Rede →
+Prioridade de rede na aplicação oficial, para cada robô. **WiFi preferencial**: o robô usa o Wi-Fi quando está disponível
+e muda sozinho para 4G se o Wi-Fi cair. **4G preferencial**: usa sempre dados móveis quando o 4G está disponível —
+podem aplicar-se custos de dados móveis. O Toolkit pede confirmação antes de mudar e indica quando o robô o confirmou.
 
 
 ## 🌱 Limiares de frescura 🧰

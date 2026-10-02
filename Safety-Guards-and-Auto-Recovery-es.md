@@ -270,7 +270,9 @@ lo confirmó), y la lista de notificaciones tiene su propia fila **Corte cancela
 desde la aplicación oficial o compartes la cuenta con un segundo Toolkit o con el complemento de Home Assistant.
 
 **La recuperación automática nunca vuelve a poner en marcha un robot que está en su estación** *(v2.8.1)*: un fallo que el robot
-notifica estando en la estación queda en tus manos, incluso con la batería llena.
+notifica estando en la estación queda en tus manos, incluso con la batería llena. *(v2.8.6)* **Carga no detectada (#51)** cuenta
+como estar en la estación — el registro de eventos indica que revises los contactos de carga — y un fallo de camino a casa se
+reanuda de camino a casa, nunca volviendo a salir a cortar; un fallo en mitad de un corte sigue reanudando el corte.
 
 ## Qué se registra
 

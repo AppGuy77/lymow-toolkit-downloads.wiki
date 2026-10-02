@@ -91,7 +91,7 @@ Hur mycket Toolkit pratar med den här klipparen via Lymow-molnet:
 När klipparen står stilla utan något att fånga upp kopplar Toolkit från en minut senare och ansluter igen i samma
 ögonblick som Lymow säger att klipparen startade, återupptog eller stannade på grund av ett fel, när du öppnar sidan
 eller skickar ett kommando, före ett schema i Toolkit och för kameran. **Förbli ansluten hela tiden** (Inställningar →
-Fjärrstyrning & anslutning) håller det anslutet, som förut. Viloläge är inte ”offline” för Home Assistant, som
+Anslutning) håller det anslutet, som förut. Viloläge är inte ”offline” för Home Assistant, som
 behåller de senaste värdena.
 
 ## Händelselogg 🧰

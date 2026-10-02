@@ -261,11 +261,17 @@ gedimai), ateina tuo pačiu kanalu, po vieną kiekvienam įvykiui. Ten rodomas *
 programėlės nustatymas kiekvienai vejapjovei; Toolkit jį laiko ties **Visos** ir jis užrakintas, nes Toolkit pagal šias
 žinutes taip pat pabunda ir veikia. Kas pasiekia jūsų telefoną, vis tiek pasirenkama skiltyje **Kurie pranešimai**.
 
-**Visada palaikyti ryšį** *(v2.8.1, skiltyje „Nuotolinis valdymas ir ryšys“)*: pagal numatymą išjungta. Kai vejapjovė
+**Visada palaikyti ryšį** *(v2.8.1, skiltyje „Ryšys“)*: jungiklis, pagal numatymą išjungtas. Kai vejapjovė
 minutę stovi sustojusi ir nėra ko fiksuoti, Toolkit atsijungia nuo Lymow debesies, kaip tai daro uždaryta oficiali
 programėlė, ir vėl prisijungia tą pačią akimirką, kai Lymow praneša, kad vejapjovė pradėjo, tęsė ar sustojo dėl
 klaidos, kai atidarote puslapį, siunčiate komandą, prieš Toolkit tvarkaraštį ir kamerai. Įjungta = ryšys palaikomas
 visą parą, kaip anksčiau. Žr. **[Išplėstiniai duomenys](Advanced-Data-Tab-lt)** → Debesies srautas.
+
+**Tinklo prioritetas** *(v2.8.6, skiltyje „Ryšys“)*: pačios vejapjovės nustatymas, toks pat kaip oficialios programėlės
+Nustatymai → Tinklas → Tinklo prioritetas, kiekvienai vejapjovei atskirai. **Pirmenybė WiFi**: vejapjovė naudoja Wi-Fi, kai jis
+pasiekiamas, ir pati persijungia į 4G, jei Wi-Fi ryšys nutrūksta. **Pirmenybė 4G**: ji visada naudoja mobiliuosius duomenis,
+kai 4G pasiekiamas — gali būti taikomi mobiliųjų duomenų mokesčiai. Toolkit paklausia prieš perjungdamas ir praneša,
+kai vejapjovė tai patvirtina.
 
 
 ## 🌱 Šviežumo ribos 🧰

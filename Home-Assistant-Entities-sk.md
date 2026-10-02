@@ -29,7 +29,7 @@ Dve najužitočnejšie sú **Current zone** a **Current channel**. Kosačka nehl
 ich odvodí z jej polohy oproti vašej mape. Tam, kde sa zóny prekrývajú, je Current zone tá zóna, ktorá sa práve kosí — zóna, ktorú bežiace kosenie vybralo a ešte nedokončilo — nie ktorýkoľvek polygón, v ktorom sa kosačka práve nachádza. Zapnutie **In dock channel** je čistý spúšťač pre garážovú
 bránu, oveľa lepší než odhadovanie zo samotného stavu.
 
-Zapnutie **ovládania** pridá entitu kosačky (štart, pauza, do stanice), Dock, Dock & cancel task, Cancel task, Clear error, Self-check, prepínač WiFi/4G a prepínač svetiel, aby vaše automatizácie a tlačidlá v upozorneniach mohli kosačku ovládať. Diaľková jazda nie je entita Home Assistant: je to vlastná karta Ovládanie Toolkitu na paneli. **Obnovenie do továrenských nastavení nie je nikdy sprístupnené.**
+Zapnutie **ovládania** pridá entitu kosačky (štart, pauza, do stanice), Dock, Dock & cancel task, Cancel task, Clear error, Self-check a prepínač svetiel, aby vaše automatizácie a tlačidlá v upozorneniach mohli kosačku ovládať. Pri zapnutí sa zobrazí otázka, či má kosačka zostať pripojená ku cloudu, alebo len reagovať na príkazy *(v2.8.6)* — pozrite **Zostať neustále pripojený** v časti **[Nastavenia](Settings-Tab-sk)**. Diaľková jazda nie je entita Home Assistant: je to vlastná karta Ovládanie Toolkitu na paneli. **Obnovenie do továrenských nastavení nie je nikdy sprístupnené.**
 
 > Od v1.50.2 už neexistuje samostatná entita kamery ani prepínač kamery — živá kamera žije v
 > karte diaľkového ovládania na paneli (vlastná karta Ovládanie v Toolkite, vložená nižšie). Ak ste mali starú

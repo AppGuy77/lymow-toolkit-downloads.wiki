@@ -73,21 +73,24 @@ vaizdas — užrakintas telefonas vaizdo nerodo, todėl tada peiliai sustoja. Pe
 Kamera transliuoja vaizdą tiek tada, kai vejapjovė yra prijungta prie namų **Wi-Fi**, tiek tada, kai ji yra lauke ir naudoja **4G / mobilųjį ryšį**.
 
 - Ji **pirmiausia naudoja Wi-Fi** (be mobiliųjų duomenų) ir pati pereina prie 4G, o vos tik vejapjovė vėl
-  pasiekiama per Wi-Fi, iškart grįžta prie jo. *(v2.8.5)* Wi-Fi vaizdas paleidžiamas **per Toolkit**
-  — taip, kaip VLC atidaro vejapjovės kamerą — ir turėtų pasirodyti per kelias sekundes. Jis prisijungia vieną kartą ir lieka:
+  pasiekiama per Wi-Fi, iškart grįžta prie jo. *(v2.8.6)* Bandomi abu Wi-Fi būdai — **per Toolkit**
+  (taip, kaip VLC atidaro vejapjovės kamerą) ir vejapjovės **tiesioginis ryšys** su jūsų naršykle — kiekvienas tol, kol
+  pasirodo vaizdas, o pirmas bandomas tas būdas, kuris suveikė praėjusį kartą. Jis prisijungia vieną kartą ir lieka:
   atvėrus tos pačios vejapjovės kamerą kitame ekrane, vaizdą perima tas ekranas, o pirmajame ekrane rašoma
   **Kitame ekrane · bakstelėkite, kad susigrąžintumėte**.
-- **Kai Wi-Fi negali veikti, tai pasakoma keliais žodžiais** *(v2.8.5)*: **WiFi išjungtas**, **WiFi: nėra IP** (vejapjovės Wi-Fi
-  nesuteikė jai adreso) arba **WiFi: IP nepasiekiamas** (tas adresas neatsako Toolkit). Pasirinkus **Auto**, kamera
-  tada iškart pereina prie 4G. **Nustatymai → Kamera — signalo lygiai** rodo kiekvienos vejapjovės tinklą: prie kurio Wi-Fi ji
+- **4G tik tada, kai Wi-Fi tikrai neveikia** *(v2.8.6)*: pasirinkus **Auto**, kamera naudoja 4G, kai vejapjovės Wi-Fi
+  neveikia (ji praneša 4G ir neturi Wi-Fi adreso — po vaizdu rodoma **WiFi išjungtas** arba **WiFi: nėra IP**), kai jos
+  signalas silpnesnis už jūsų nustatytą lygį arba kai joks Wi-Fi būdas neduoda vaizdo. **Tik WiFi** niekada nenaudoja 4G.
+  **WiFi: IP nepasiekiamas** reiškia, kad tas adresas neatsako Toolkit; tiesioginis ryšys vis tiek bandomas.
+  **Nustatymai → Kamera — signalo lygiai** rodo kiekvienos vejapjovės tinklą: prie kurio Wi-Fi ji
   prisijungė, jos adresą ir ar ji atsako.
 - Būsena **visada nurodo, kurį ryšį naudojate**, todėl žinote, kada naudojami mobilieji duomenys. Telefone ji trumpa — **🛜** Wi-Fi ir **4G** mobiliajam ryšiui — vietoj ilgos eilutės, kuri anksčiau nueidavo už ekrano krašto *(v2.7.1)*.
 - **Būnant ne namuose arba kai tiesioginis ryšys neužsimezga, vaizdas ateina „per Toolkit“** (v2.1.8):
   Toolkit paima vejapjovės kameros vaizdą per jūsų namų tinklą ir perduoda jį jums savo paties prisijungusiu
   ryšiu — per išorinę nuorodą, Home Assistant ir Nabu Casa. Saugūs puslapiai jį dekoduoja programine įranga,
-  iPhone telefonai groja jį kaip Apple HLS, o Windows kompiuteris paprastame `http://` puslapyje (Home Assistant
-  vietiniame tinkle, `http://<address>:8787`) groja jį per WebRTC pro Toolkit kompiuterio **8788** prievadą (UDP + TCP),
-  kurį atidaro Windows diegimo programa. Kai relė vaizdo parodyti negali, būsena tiksliai pasako kodėl.
+  o iPhone telefonai groja jį kaip Apple HLS. Windows kompiuteris paprastame `http://` puslapyje (Home Assistant,
+  Docker, Ubuntu ar Mac vietiniame tinkle) Wi-Fi vaizdui vietoje to naudoja vejapjovės tiesioginį ryšį *(v2.8.6)* —
+  ten relės perduodamas vaizdas rodomas žalias. Kai relė vaizdo parodyti negali, būsena tiksliai pasako kodėl.
 - Valdiklis **Kameros ryšys** (**Auto / Wi-Fi / 4G**) leidžia jį priverstinai pasirinkti. Palikite **Auto**
   arba pasirinkite **4G**, jei jūsų vejapjovė visada veikia tik per mobilųjį ryšį. Jis yra abiejuose kameros
   rodiniuose, per visą ekraną ir prie kiekvienos tinklelio kameros — vienas nustatymas kiekvienai vejapjovei,
@@ -117,7 +120,7 @@ Kamera transliuoja vaizdą tiek tada, kai vejapjovė yra prijungta prie namų **
   jame veikiančio adreso — dažnai todėl, kad Wi-Fi kartotuvas dalija savo paties adresus. Iš naujo prijunkite vejapjovę prie Wi-Fi
   oficialioje programėlėje (arba paleiskite kartotuvą iš naujo); **Nustatymai → Kamera — signalo lygiai** rodo adresą, kurį ji gavo.
 - **Wi-Fi kamera visada persijungia į 4G? Pirmiausia patikrinkite maršruto parinktuvo multicast nustatymus.**
-  Paskutinis Wi-Fi vaizdo bandymas yra tiesioginis ryšys tarp jūsų telefono / kompiuterio ir vejapjovės, o vienas kitą
+  Wi-Fi vaizdo tiesioginis ryšys sujungia jūsų telefoną / kompiuterį ir vejapjovę, o vienas kitą
   jie randa naudodami multicast. ĮJUNKITE **multicast routing** (LAN → IPTV) *ir* **IGMP Snooping**
   (Wireless → Professional). Išjungus bent vieną iš jų, Wi-Fi kamera niekada negalės prisijungti — nei
   Toolkit, nei oficialioje Lymow programėlėje — o 4G veiks toliau. Žinomai veikiantį pavyzdį rasite

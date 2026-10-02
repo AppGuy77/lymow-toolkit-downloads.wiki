@@ -33,7 +33,7 @@ zone being mowed — the zone the running mow selected and has not finished — 
 happens to contain the mower. **In dock channel** turning on is a clean garage-door trigger, far better
 than guessing from status alone.
 
-Turning **control** on adds the mower entity (start, pause, dock), Dock, Dock & cancel task, Cancel task, Clear error, Self-check, a WiFi/4G switch and a Lights switch, so your automations and the notification buttons can act on the mower. Remote driving is not a Home Assistant entity: it is the Toolkit's own remote view on the dashboard. **Factory reset is never exposed.**
+Turning **control** on adds the mower entity (start, pause, dock), Dock, Dock & cancel task, Cancel task, Clear error, Self-check and a Lights switch, so your automations and the notification buttons can act on the mower. Switching it on asks whether the mower should stay connected to the cloud or just respond to commands *(v2.8.6)* — see **Stay connected all the time** in **[Settings](Settings-Tab)**. Remote driving is not a Home Assistant entity: it is the Toolkit's own remote view on the dashboard. **Factory reset is never exposed.**
 
 > From v1.50.2 there is no separate camera entity or Camera switch — the live camera lives in the
 > dashboard's remote-control card (the Toolkit's own Remote tab, embedded below). If you had the old

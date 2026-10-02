@@ -73,21 +73,24 @@ nože zastaví. Na 4G se po celou dobu spotřebovávají mobilní data.
 Kamera streamuje, ať už je sekačka na vaší domácí **Wi-Fi**, nebo venku na **4G/mobilní síti**.
 
 - **Nejprve použije Wi-Fi** (žádná mobilní data) a na 4G přejde sama, přičemž se přepne zpět
-  na Wi-Fi ve chvíli, kdy je tam sekačka opět dostupná. *(v2.8.5)* Obraz přes Wi-Fi se spouští **přes Toolkit**
-  — stejně, jako kameru sekačky otevírá VLC — a měl by se objevit během několika sekund. Připojí se jednou a zůstane
-  připojený: když kameru stejné sekačky otevřete na jiné obrazovce, převezme ji ta, a na první obrazovce se zobrazí
+  na Wi-Fi ve chvíli, kdy je tam sekačka opět dostupná. *(v2.8.6)* Zkoušejí se obě cesty přes Wi-Fi — **přes
+  Toolkit** (stejně, jako kameru sekačky otevírá VLC) a **přímé spojení** sekačky s vaším prohlížečem — každá, dokud
+  nepřijde obraz, a jako první jde ta, která fungovala minule. Připojí se jednou a zůstane připojený: když kameru
+  stejné sekačky otevřete na jiné obrazovce, převezme ji ta, a na první obrazovce se zobrazí
   **Na jiné obrazovce · klepnutím převezmete zpět**.
-- **Když Wi-Fi fungovat nemůže, řekne to několika slovy** *(v2.8.5)*: **WiFi vypnuta**, **WiFi: bez IP** (Wi-Fi
-  sekačce nepřidělila žádnou adresu) nebo **WiFi: IP nedostupná** (sekačka na své adrese Toolkitu neodpovídá). V režimu
-  **Auto** pak kamera přejde rovnou na 4G. **Nastavení → Kamera — úrovně signálu** ukazuje síť každé sekačky: Wi-Fi,
-  ke které se připojila, její adresu a zda odpovídá.
+- **4G jen tehdy, když Wi-Fi opravdu nefunguje** *(v2.8.6)*: v režimu **Auto** kamera použije 4G, když Wi-Fi sekačky
+  nefunguje (sekačka hlásí 4G a nemá žádnou adresu Wi-Fi — pod obrazem **WiFi vypnuta** nebo **WiFi: bez IP**), když je
+  její signál pod vaší úrovní, nebo když obraz nedá žádná z cest přes Wi-Fi. **Pouze WiFi** 4G nikdy nepoužije.
+  **WiFi: IP nedostupná** znamená, že sekačka na své adrese Toolkitu neodpovídá; přímé spojení se přesto zkouší.
+  **Nastavení → Kamera — úrovně signálu** ukazuje síť každé sekačky: Wi-Fi, ke které se připojila, její adresu a zda
+  odpovídá.
 - Stav **vám vždy řekne, na kterém spojení jste**, takže víte, kdy utrácíte mobilní data. Na telefonu je krátký — **🛜** pro Wi-Fi, **4G** pro mobilní síť — místo dlouhého řádku, který dřív utíkal za okraj obrazovky *(v2.7.1)*.
 - **Mimo domov — a také když se přímé spojení nepodaří navázat — přichází obraz „přes Toolkit“** (v2.1.8):
   Toolkit si vyzvedne obraz z kamery sekačky přes vaši domácí síť a přepošle vám ho svým vlastním přihlášeným
   spojením — přes odkaz pro přístup mimo domov, přes Home Assistant i přes Nabu Casa. Zabezpečené stránky ho
-  dekódují softwarově, iPhony ho přehrávají jako Apple HLS a počítač s Windows na běžné stránce `http://`
-  (Home Assistant v síti LAN, `http://<address>:8787`) ho přehrává přes WebRTC skrz port **8788** (UDP + TCP)
-  počítače s Toolkitem, který instalátor pro Windows otevírá. Když relé obraz zobrazit nemůže, stav přesně řekne proč.
+  dekódují softwarově a iPhony ho přehrávají jako Apple HLS. Počítač s Windows na běžné stránce `http://`
+  (Home Assistant, Docker, Ubuntu nebo Mac v síti LAN) místo toho používá pro Wi-Fi přímé spojení sekačky
+  *(v2.8.6)* — přeposílaný obraz se tam zobrazuje zeleně. Když relé obraz zobrazit nemůže, stav přesně řekne proč.
 - Ovládací prvek **Spojení kamery** (**Auto / Wi-Fi / 4G**) vám umožní si to vynutit. Nechte ho na
   **Auto**, nebo zvolte **4G**, pokud vaše sekačka běží vždy jen na mobilní síti. Je na obou pohledech kamery,
   v celoobrazovkovém režimu i u každé kamery v mřížce — jedno nastavení pro každou sekačku, uložené na serveru,
@@ -117,7 +120,7 @@ Kamera streamuje, ať už je sekačka na vaší domácí **Wi-Fi**, nebo venku n
   v ní funkční adresu — často proto, že opakovač signálu rozdává vlastní adresy. Připojte Wi-Fi sekačky znovu
   v oficiální aplikaci (nebo restartujte opakovač); **Nastavení → Kamera — úrovně signálu** ukazuje adresu, kterou dostala.
 - **Kamera přes Wi-Fi vždycky přejde na 4G? Zkontrolujte nejprve nastavení multicastu na routeru.**
-  Posledním pokusem obrazu přes Wi-Fi je přímé spojení mezi vaším telefonem/PC a sekačkou, a ty dva se navzájem
+  Přímé spojení obrazu přes Wi-Fi propojuje váš telefon/PC a sekačku, a ty dva se navzájem
   najdou pomocí multicastu. Zapněte **multicast routing** (LAN → IPTV) *a* **IGMP Snooping**
   (Wireless → Professional). Když je kterékoli z nich vypnuté, kamera přes Wi-Fi se nikdy nepřipojí — ani
   v Toolkitu, *ani* v oficiální aplikaci Lymow — zatímco 4G dál funguje. Ověřený funkční příklad najdete

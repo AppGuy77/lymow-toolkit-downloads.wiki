@@ -78,23 +78,25 @@ knivknapparna.
 Kameran strömmar oavsett om klipparen är på ditt **Wi-Fi** hemma eller ute på **4G/mobildata**.
 
 - Den **använder Wi-Fi först** (ingen mobildata) och går över till 4G på egen hand, och byter tillbaka
-  till Wi-Fi så fort klipparen går att nå där igen. *(v2.8.5)* Wi-Fi-bilden startar **via Toolkit**
-  — på samma sätt som VLC öppnar klipparens kamera — och bör synas inom några sekunder. Den ansluter en gång och ligger
+  till Wi-Fi så fort klipparen går att nå där igen. *(v2.8.6)* Båda Wi-Fi-vägarna provas — **via
+  Toolkit** (på samma sätt som VLC öppnar klipparens kamera) och klipparens **direktlänk** till din webbläsare — var och en
+  tills en bild kommer fram, och den väg som fungerade förra gången provas först. Den ansluter en gång och ligger
   kvar: öppnar du samma klippares kamera på en annan skärm tar den skärmen över, och den första skärmen visar
   **På en annan skärm · tryck för att ta tillbaka**.
-- **När Wi-Fi inte kan fungera säger den det med några få ord** *(v2.8.5)*: **WiFi av**, **WiFi: ingen IP** (klipparens Wi-Fi
-  gav den ingen adress) eller **WiFi: IP nås inte** (adressen svarar inte Toolkit). På **Auto** går kameran
-  då direkt över till 4G. **Inställningar → Kamera — signalnivåer** visar varje klippares nätverk: Wi-Fi-nätverket den anslöt till,
-  dess adress och om den svarar.
+- **4G bara när Wi-Fi verkligen är nere** *(v2.8.6)*: på **Auto** använder kameran 4G när klipparens Wi-Fi är nere (den
+  rapporterar 4G och har ingen Wi-Fi-adress — **WiFi av** eller **WiFi: ingen IP** under bilden), när dess signal ligger under
+  din nivå, eller när ingen Wi-Fi-väg ger någon bild. **Endast WiFi** använder aldrig 4G. **WiFi: IP nås inte** betyder att
+  adressen inte svarar Toolkit; direktlänken provas ändå. **Inställningar → Kamera — signalnivåer** visar varje
+  klippares nätverk: Wi-Fi-nätverket den anslöt till, dess adress och om den svarar.
 - Statusen **talar alltid om vilken du är på**, så att du vet när du förbrukar mobildata. På en
   telefon är den kort — **🛜** för Wi-Fi, **4G** för mobildata — i stället för en lång rad som förr
   gick ut över skärmens kant *(v2.7.1)*.
 - **Borta hemifrån, eller när den direkta länken inte kommer till stånd, kommer bilden ”via Toolkit”** (v2.1.8):
   Toolkit hämtar klipparens kamera över ditt hemnätverk och reläar den till dig över sin egen inloggade
-  anslutning — genom bortalänken, Home Assistant och Nabu Casa. Säkra sidor avkodar den i programvara,
-  iPhone spelar upp den som Apple HLS, och en Windows-dator på en vanlig `http://`-sida (Home Assistant i
-  det lokala nätverket, `http://<address>:8787`) spelar upp den över WebRTC via Toolkit-datorns port **8788**
-  (UDP + TCP), som Windows-installationsprogrammet öppnar. När reläet inte kan visa någon bild säger statusen exakt varför.
+  anslutning — genom bortalänken, Home Assistant och Nabu Casa. Säkra sidor avkodar den i programvara och
+  iPhone spelar upp den som Apple HLS. En Windows-dator på en vanlig `http://`-sida (Home Assistant, Docker, Ubuntu eller Mac i
+  det lokala nätverket) använder i stället klipparens direktlänk för Wi-Fi *(v2.8.6)* — den reläade bilden visas grön där.
+  När reläet inte kan visa någon bild säger statusen exakt varför.
 - Ett reglage **Kameralänk** (**Auto / Wi-Fi / 4G**) låter dig tvinga valet. Låt det stå på **Auto**,
   eller välj **4G** om din klippare bara någonsin kör på mobildata. Det finns i båda kameravyerna, i helskärm
   och på varje kamera i rutnätet — en inställning per klippare, sparad på servern, så den är densamma på varje
@@ -123,7 +125,7 @@ Kameran strömmar oavsett om klipparen är på ditt **Wi-Fi** hemma eller ute p�
   har ingen fungerande adress där — ofta en räckviddsförlängare som delar ut sina egna adresser. Anslut klipparens Wi-Fi
   på nytt i den officiella appen (eller starta om förlängaren); **Inställningar → Kamera — signalnivåer** visar adressen den fick.
 - **Går Wi-Fi-kameran alltid över till 4G? Kontrollera routerns multicast-inställningar först.**
-  Wi-Fi-bildens sista försök är en direktlänk mellan din telefon/dator och klipparen, och de hittar varandra
+  Wi-Fi-bildens direktlänk förbinder din telefon/dator och klipparen, och de hittar varandra
   med multicast. Slå PÅ **multicast routing** (LAN → IPTV) *och* **IGMP Snooping**
   (Wireless → Professional). Är någon av dem av kan Wi-Fi-kameran aldrig ansluta — i
   Toolkit *eller* i den officiella Lymow-appen — medan 4G fortsätter fungera. Se

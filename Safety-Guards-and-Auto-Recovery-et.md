@@ -272,7 +272,9 @@ seda kinnitas), ja teavituste loendis on oma rida **Niitmine tühistatud**. Jät
 ametlikust rakendusest või jagad kontot teise Toolkiti või Home Assistanti lisandmooduliga.
 
 **Automaatne taastumine ei käivita kunagi laadimisjaamas olevat niidukit uuesti** *(v2.8.1)*: rike, millest niiduk
-laadimisjaamas olles teatab, jäetakse sinu hooleks, isegi täis akuga.
+laadimisjaamas olles teatab, jäetakse sinu hooleks, isegi täis akuga. *(v2.8.6)* **Laadimist ei tuvastatud (#51)** loetakse
+laadimisjaamas olemiseks — sündmuste logi palub kontrollida laadimiskontakte — ja koduteel tekkinud rikke järel jätkab niiduk
+kojusõitu, mitte ei lähe tagasi niitma; niitmise ajal tekkinud rikke järel jätkab see endiselt niitmist.
 
 ## Mida logitakse
 

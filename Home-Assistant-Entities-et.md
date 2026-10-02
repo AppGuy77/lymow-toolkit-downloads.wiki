@@ -28,7 +28,7 @@ Kaks kõige kasulikumat on **Praegune tsoon** ja **Praegune koridor**. Niiduk ei
 arvutab need välja oma asukohast sinu kaardil. Kus tsoonid kattuvad, on Praegune tsoon see, mida parajasti niidetakse — tsoon, mille käimasolev niitmine valis ja pole veel lõpetanud — mitte suvaline hulknurk, kuhu niiduk juhtub jääma. **Laadimisjaama koridoris**, mis lülitub sisse, on puhas
 garaažiukse käivitaja, palju parem kui pelgalt olekust oletamine.
 
-**Juhtimise** sisselülitamine lisab niiduki olemi (alusta, paus, laadimisjaama), Laadimisjaama, Laadimisjaama ja tühista töö, Tühista töö, Kustuta viga, Enesekontroll, WiFi/4G lüliti ja tulede lüliti, nii et sinu automatiseerimised ja teavituste nupud saavad niidukit juhtida. Kaugjuhtimisega sõitmine ei ole Home Assistanti olem: see on Toolkiti enda kaugvaade töölaual. **Tehaseseadete taastamist ei avata kunagi.**
+**Juhtimise** sisselülitamine lisab niiduki olemi (alusta, paus, laadimisjaama), Laadimisjaama, Laadimisjaama ja tühista töö, Tühista töö, Kustuta viga, Enesekontroll ja tulede lüliti, nii et sinu automatiseerimised ja teavituste nupud saavad niidukit juhtida. Sisselülitamisel küsitakse, kas niiduk peaks jääma pilvega ühendatuks või ainult käskudele vastama *(v2.8.6)* — vaata **Jää kogu aeg ühendatuks** lehel **[Seaded](Settings-Tab-et)**. Kaugjuhtimisega sõitmine ei ole Home Assistanti olem: see on Toolkiti enda kaugvaade töölaual. **Tehaseseadete taastamist ei avata kunagi.**
 
 > Alates versioonist v1.50.2 pole eraldi kaamera olemit ega kaamera lülitit — otsekaamera asub
 > töölaua kaugjuhtimise kaardil (Toolkiti enda vaheleht „Kaugjuhtimine“, allpool põimituna). Kui sul oli vana

@@ -269,7 +269,9 @@ tai patvirtino), o pranešimų sąraše yra atskira eilutė **Pjovimas atšaukta
 oficialioje programėlėje arba dalijatės paskyra su antru Toolkit ar Home Assistant priedu.
 
 **Automatinis atkūrimas niekada nepaleidžia vejapjovės iš naujo jai stovint stotelėje** *(v2.8.1)*: gedimas, kurį vejapjovė praneša
-būdama stotelėje, paliekamas jums, net esant pilnam akumuliatoriui.
+būdama stotelėje, paliekamas jums, net esant pilnam akumuliatoriui. *(v2.8.6)* **Įkrovimas neaptiktas (#51)** laikomas
+buvimu stotelėje — įvykių žurnale nurodoma patikrinti įkrovimo kontaktus — o po gedimo pakeliui namo tęsiamas grįžimas
+namo, niekada negrįžtama pjauti; po gedimo pjovimo metu pjovimas vis tiek tęsiamas.
 
 ## Kas registruojama
 

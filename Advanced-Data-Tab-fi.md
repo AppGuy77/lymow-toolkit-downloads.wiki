@@ -88,8 +88,8 @@ Kuinka paljon Toolkit viestii tämän leikkurin kanssa Lymow-pilven kautta:
 
 Kun leikkuri on pysähdyksissä ilman mitään tallennettavaa, Toolkit katkaisee yhteyden minuuttia myöhemmin ja yhdistää
 uudelleen heti, kun Lymow kertoo leikkurin aloittaneen, jatkaneen tai pysähtyneen virheeseen, kun avaat sivun tai lähetät
-komennon, ennen Toolkitin aikataulua sekä kameraa varten. **Pysy yhteydessä koko ajan** (Asetukset → Kauko-ohjaus ja
-yhteydet) pitää yhteyden yllä, kuten ennenkin. Lepotila ei ole Home Assistantille ”offline”: se säilyttää viimeisimmät arvot.
+komennon, ennen Toolkitin aikataulua sekä kameraa varten. **Pysy yhteydessä koko ajan** (Asetukset → Yhteydet)
+pitää yhteyden yllä, kuten ennenkin. Lepotila ei ole Home Assistantille ”offline”: se säilyttää viimeisimmät arvot.
 
 ## Tapahtumaloki 🧰
 

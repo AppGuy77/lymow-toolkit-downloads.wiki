@@ -93,7 +93,7 @@ Kiek Toolkit bendrauja su šia vejapjove per Lymow debesį:
 
 Kai vejapjovė sustojusi ir nėra ko fiksuoti, Toolkit po minutės atsijungia ir vėl prisijungia tą pačią akimirką, kai
 Lymow praneša, kad vejapjovė pradėjo, tęsė ar sustojo dėl klaidos, kai atidarote puslapį ar siunčiate komandą,
-prieš Toolkit tvarkaraštį ir kamerai. **Visada palaikyti ryšį** (Nustatymai → Nuotolinis valdymas ir ryšys)
+prieš Toolkit tvarkaraštį ir kamerai. **Visada palaikyti ryšį** (Nustatymai → Ryšys)
 palaiko ryšį, kaip anksčiau. Miego būsena Home Assistant sistemai nereiškia „neprisijungusi“ — ji išlaiko paskutines reikšmes.
 
 ## Įvykių žurnalas 🧰

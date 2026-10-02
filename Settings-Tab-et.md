@@ -221,11 +221,16 @@ rikked), tulevad sama kanali kaudu, üks iga sündmuse kohta. Seal näidatud **T
 niidukipõhine seade; Toolkit hoiab seda väärtusel **Kõik** ja see on lukus, sest Toolkit ka ärkab nende sõnumite peale
 ja tegutseb nende järgi. Mis sinu telefonini jõuab, valid endiselt jaotises **Millised teavitused**.
 
-**Jää kogu aeg ühendatuks** *(v2.8.1, jaotises „Kaugjuhtimine ja ühendus“)*: vaikimisi väljas. Kui niiduk on minuti
+**Jää kogu aeg ühendatuks** *(v2.8.1, jaotises „Ühendus“)*: lüliti, vaikimisi väljas. Kui niiduk on minuti
 seisnud ja midagi pole vaja salvestada, katkestab Toolkit ühenduse Lymow pilvega, nagu teeb suletud ametlik rakendus,
 ja ühendub uuesti hetkel, kui Lymow teatab, et niiduk alustas, jätkas või peatus vea tõttu, kui avad lehe,
 saadad käsu, enne Toolkiti ajakava ja kaamera jaoks. Sees = ühendus püsib ööpäev läbi, nagu varem.
 Vaata **[Täpsemad andmed](Advanced-Data-Tab-et)** → Pilveliiklus.
+
+**Võrgu eelistus** *(v2.8.6, jaotises „Ühendus“)*: niiduki enda seade, sama mis ametliku rakenduse
+Seaded → Võrk → Võrgu eelistus, iga niiduki jaoks eraldi. **WiFi eelistatud**: niiduk kasutab Wi-Fi-t, kui see on saadaval,
+ja lülitub ise 4G-le, kui Wi-Fi-ühendus katkeb. **4G eelistatud**: see kasutab alati mobiilset andmesidet, kui 4G on saadaval —
+võivad lisanduda mobiilse andmeside tasud. Toolkit küsib enne ümberlülitamist ja teatab, kui niiduk on selle kinnitanud.
 
 
 ## 🌱 Värskuse piirid 🧰
