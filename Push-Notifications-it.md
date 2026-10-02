@@ -39,10 +39,14 @@ Gli **stessi messaggi brevi** del canale Home Assistant, dallo stesso elenco: **
 notifiche → Scegli…** apre ogni messaggio con il proprio interruttore e un pulsante **Prova**. **Invia
 prova** nella pagina invia una prova a ogni telefono in elenco e riporta cosa ha risposto ciascuno.
 
-**Come è finito un lavoro** viene dal rapporto di fine attività del robot stesso *(v2.8.1)*: **Lavoro completato** solo quando il
-robot dice di averlo completato, **Lavoro annullato** quando è stato annullato, **Lavoro terminato** quando il robot non ha inviato
-alcun rapporto. **Rientro per ricaricare** viene inviato solo quando il robot è al proprio livello di batteria di rientro; un ritorno
-a casa dopo un annullamento o per la pioggia è un semplice **Rientro alla base**.
+**I messaggi** *(v2.8.5)*: **Taglio avviato** (con le zone che sta tagliando), **Zona completata** (con il nome della zona),
+**un solo messaggio per ogni rientro alla base** quando se ne conosce l'esito — *Rientro alla base per la ricarica — lavoro da
+finire* (una pausa di ricarica; «non riprenderà da solo» quando non ripartirà da solo), *— lavoro completato*, *— lavoro
+annullato* o *— lavoro terminato al N%* — **Ripresa del lavoro**, errori e avvisi, intervento manuale richiesto e **Carica completa**.
+**Lavoro completato** solo quando il lavoro è davvero completato (l'avanzamento del robot stesso è arrivato alla fine); altrimenti
+**Lavoro terminato al N% — non completato**. I messaggi di Lymow stesso per gli stessi eventi non vengono ripetuti. **In pausa**,
+**Fermo nel prato**, **Errore cancellato**, **Toolkit aggiornato** e **Multipassata** sono stati disattivati una sola
+volta con la v2.8.5 — riattiva quelli che vuoi in **Quali notifiche**.
 
 ## I messaggi di Lymow stesso *(v2.8.1)*
 

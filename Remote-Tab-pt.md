@@ -77,7 +77,14 @@ nunca tapa o joystick nem os botões das lâminas.
 A câmara transmite quer o robô esteja no **Wi-Fi** de sua casa quer esteja lá fora em **4G/rede móvel**.
 
 - **Usa primeiro o Wi-Fi** (sem dados móveis) e passa sozinha para 4G, voltando ao
-  Wi-Fi assim que o robô volta a estar acessível por essa via.
+  Wi-Fi assim que o robô volta a estar acessível por essa via. *(v2.8.5)* A imagem por Wi-Fi arranca **através do Toolkit**
+  — tal como o VLC abre a câmara do robô — e deve aparecer em poucos segundos. Liga-se uma vez e mantém-se: abrir
+  a câmara do mesmo robô noutro ecrã transfere-a para esse ecrã, e o primeiro ecrã indica
+  **Noutro ecrã · toque para retomar**.
+- **Quando o Wi-Fi não consegue funcionar, a câmara di-lo em poucas palavras** *(v2.8.5)*: **WiFi desligado**, **WiFi: sem IP** (o Wi-Fi
+  do robô não lhe atribuiu nenhum endereço) ou **WiFi: IP inacessível** (o endereço não responde ao Toolkit). Em **Automático** a câmara
+  passa então diretamente para 4G. **Definições → Câmara — níveis de sinal** mostra a rede de cada robô: o Wi-Fi a que se ligou,
+  o seu endereço e se ele responde.
 - O estado **diz-lhe sempre em qual das duas está**, para que saiba quando está a gastar dados
   móveis. Num telemóvel é curto — **🛜** para Wi-Fi, **4G** para rede móvel — em vez de uma linha longa
   que costumava sair para fora da margem do ecrã *(v2.7.1)*.
@@ -93,7 +100,15 @@ A câmara transmite quer o robô esteja no **Wi-Fi** de sua casa quer esteja lá
   ecrã inteiro e em cada câmara da grelha — uma definição por corta-relva, guardada no servidor, por isso igual
   em todos os dispositivos em que iniciar sessão, e volta sempre à sua última escolha. Um corta-relva nunca
   definido usa Auto.
-- **Os níveis de sinal são seus** (v2.1.5). Por predefinição a imagem reconecta quando o WiFi do cortador marca -70 dBm ou melhor, e o Auto sai do WiFi quando a imagem perde cerca de metade dos fotogramas. Se o seu cortador trabalha com sinal mais fraco numa parte do jardim, abra **Definições → Câmara** e mova os cursores: o nível de reconexão WiFi (-95 a -65 dBm), um sinal 4G mínimo opcional antes de cada tentativa 4G, a regra com que o Auto sai do WiFi (fotogramas perdidos por segundo ou um nível de sinal WiFi) e o nível a que o Auto volta. Definidos por cortador e guardados no Toolkit, por isso todos os dispositivos em que inicia sessão usam os mesmos níveis e uma atualização mantém-nos. Uma linha ao vivo mostra o sinal atual do cortador enquanto escolhe.
+- **Os níveis de sinal são seus** (v2.1.5). Por predefinição a imagem volta a ligar-se quando o Wi-Fi do robô
+  marca -70 dBm ou melhor, e o Auto sai do Wi-Fi quando a imagem perde cerca de metade dos fotogramas.
+  Se o seu robô trabalha com sinal mais fraco numa parte do jardim, abra **Definições → Câmara** e mova
+  os cursores: o nível de reconexão Wi-Fi (-95 a -65 dBm), um sinal 4G mínimo opcional antes de cada
+  tentativa 4G, a regra com que o Auto sai do Wi-Fi (fotogramas perdidos por segundo ou um nível de sinal Wi-Fi)
+  e o nível a que o Auto volta. Definidos por robô e guardados no Toolkit, por isso todos os dispositivos em que
+  inicia sessão usam os mesmos níveis e uma atualização mantém-nos. Uma linha ao vivo mostra o sinal atual do
+  robô enquanto escolhe. *(v2.8.5)* O Auto segue estes níveis em todas as imagens por Wi-Fi — no Comando, na
+  janela da câmara e em cada câmara da grelha — e uma câmara da grelha em 4G volta ao Wi-Fi no seu nível de regresso.
 
 > ### 📍 O local onde instala o Toolkit é importante — apenas para a câmara
 > Tudo o resto passa pela nuvem, por isso o Toolkit pode viver em **qualquer computador sempre ligado
@@ -105,8 +120,11 @@ A câmara transmite quer o robô esteja no **Wi-Fi** de sua casa quer esteja lá
 
 ### Se a câmara não arrancar
 
+- **A linha por baixo da imagem diz WiFi: sem IP ou WiFi: IP inacessível?** O robô ligou-se ao seu Wi-Fi, mas não tem
+  nele um endereço que funcione — muitas vezes é um repetidor de sinal a atribuir os seus próprios endereços. Volte a ligar o Wi-Fi do
+  robô na aplicação oficial (ou reinicie o repetidor); **Definições → Câmara — níveis de sinal** mostra o endereço que ele recebeu.
 - **A câmara por Wi-Fi passa sempre para 4G? Verifique primeiro as definições de multicast do seu router.** A
-  imagem por Wi-Fi é uma ligação direta entre o seu telemóvel/PC e o robô, e eles encontram-se um ao outro
+  última tentativa da imagem por Wi-Fi é uma ligação direta entre o seu telemóvel/PC e o robô, e eles encontram-se um ao outro
   por multicast. Ligue o **multicast routing** (LAN → IPTV) *e* o **IGMP Snooping**
   (Wireless → Professional). Com qualquer um deles desligado, a câmara por Wi-Fi nunca consegue ligar — no
   Toolkit *ou* na aplicação oficial Lymow — enquanto o 4G continua a funcionar. Consulte
@@ -223,6 +241,10 @@ Também estão na aplicação oficial, por isso são definições reais do robô
   toque nessa altura responde «As luzes ficam apagadas durante o carregamento» em vez de enviar o comando; em Espera, a
   cortar e em controlo remoto a luz funciona. O robô acende a luz sozinho em cada regresso à
   estação; o Toolkit nunca a apaga nessa altura — o robô precisa dela para ver a estação. *(v2.7)*
+  *(v2.8.5)* O robô reporta a sua luz como um nível de brilho — baixo, médio ou alto contam todos como **ligada** (passe o cursor
+  sobre o 💡 para ver qual). À noite, dentro da sua janela de **Conduzir à noite com luzes**, o robô acende a luz sozinho em
+  controlo remoto e volta a apagá-la quando sai do controlo remoto; o 💡 acompanha-o e, depois de o robô aceitar o seu toque,
+  o Toolkit nunca reenvia um comando contra o que ele faz a seguir com a luz.
 
 O mesmo botão fica ao lado do estado do robô na **[Visão geral](Overview-Tab-pt)**. Para luzes
 com temporizador, consulte **Conduzir à noite com luzes** em **[Definições](Settings-Tab-pt)** — esse agendamento

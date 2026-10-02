@@ -72,7 +72,15 @@ A **haladási sebesség** rögtön a Távirányító lapon állítható.
 
 A kamera akkor is közvetít, ha a fűnyíró az otthoni **Wi-Fi**-n van, és akkor is, ha **4G/mobilhálózaton** kint.
 
-- **Először a Wi-Fi-t használja** (nincs mobiladat), és magától vált át 4G-re, majd abban a pillanatban visszavált Wi-Fi-re, amint a fűnyíró ott újra elérhető.
+- **Először a Wi-Fi-t használja** (nincs mobiladat), és magától vált át 4G-re, majd abban a pillanatban visszavált
+  Wi-Fi-re, amint a fűnyíró ott újra elérhető. *(v2.8.5)* A Wi-Fi-s kép **a Toolkiten keresztül** indul — úgy, ahogy a
+  VLC is megnyitja a fűnyíró kameráját —, és néhány másodpercen belül meg kell jelennie. Egyszer csatlakozik, és úgy is
+  marad: ha ugyanannak a fűnyírónak a kameráját egy másik képernyőn nyitja meg, az átveszi a képet, az első képernyőn
+  pedig ez olvasható: **Másik képernyőn · koppintson a visszavételhez**.
+- **Ha a Wi-Fi nem tud működni, ezt néhány szóban közli** *(v2.8.5)*: **WiFi ki**, **WiFi: no IP** (a fűnyíró
+  Wi-Fi-je nem adott neki címet) vagy **WiFi: IP unreachable** (a cím nem válaszol a Toolkitnek). **Automatikus**
+  módban a kamera ilyenkor azonnal 4G-re vált. A **Beállítások → Kamera — jelszintek** rész minden fűnyíró hálózatát
+  mutatja: a Wi-Fi-t, amelyhez csatlakozott, a címét, és hogy válaszol-e.
 - Az állapot **mindig megmutatja, éppen melyiken van**, így tudja, mikor költ mobiladatot. Telefonon ez rövid – **🛜** a Wi-Fi-hez, **4G** a mobilhálózathoz –, nem pedig egy hosszú sor, amely korábban lefutott a képernyő széléről *(v2.7.1)*.
 - **Otthonról távol, vagy ha a közvetlen kapcsolat nem jön létre, a kép „a Toolkiten keresztül” érkezik**
   (v2.1.8): a Toolkit lekéri a fűnyíró kameráját az otthoni hálózaton, és a saját bejelentkezett kapcsolatán
@@ -86,7 +94,16 @@ A kamera akkor is közvetít, ha a fűnyíró az otthoni **Wi-Fi**-n van, és ak
   képernyőn és a rács minden kameráján ott van — fűnyírónként egy beállítás, a szerveren mentve, így minden
   eszközön ugyanaz, amelyről bejelentkezik, és mindig a legutóbbi választásához tér vissza. A soha be nem
   állított fűnyíró Auto módot használ.
-- **A jelszintek az Önéi** (v2.1.5). Alapértelmezés szerint a kép akkor csatlakozik újra, amikor a fűnyíró WiFi-je -70 dBm-et vagy jobbat mutat, és az Auto akkor hagyja el a WiFit, amikor a kép a képkockái körülbelül felét elveszíti. Ha a fűnyírója a kert egy részén gyengébb jellel dolgozik, nyissa meg a **Beállítások → Kamera** részt, és mozgassa a csúszkákat: a WiFi-újracsatlakozási szintet (-95 és -65 dBm között), az opcionális minimális 4G-jelet minden 4G-próbálkozás előtt, azt a szabályt, amellyel az Auto elhagyja a WiFit (elveszett képkocka/másodperc vagy WiFi-jelszint), és a szintet, amelynél az Auto visszatér. Fűnyírónként állítható és a Toolkitben tárolódik, így minden eszköz, ahonnan bejelentkezik, ugyanazokat a szinteket használja, és a frissítés megtartja őket. Egy élő sor választás közben a fűnyíró aktuális jelét mutatja.
+- **A jelszintek az Önéi** (v2.1.5). Alapértelmezés szerint a kép akkor csatlakozik újra, amikor a fűnyíró
+  WiFi-je -70 dBm-et vagy jobbat mutat, és az Automatikus mód akkor hagyja el a WiFit, amikor a kép a képkockái
+  körülbelül felét elveszíti. Ha a fűnyírója a kert egy részén gyengébb jellel dolgozik, nyissa meg a
+  **Beállítások → Kamera** részt, és mozgassa a csúszkákat: a WiFi-újracsatlakozási szintet (-95 és -65 dBm között),
+  az opcionális minimális 4G-jelet minden 4G-próbálkozás előtt, azt a szabályt, amellyel az Automatikus mód elhagyja
+  a WiFit (elveszett képkocka/másodperc vagy WiFi-jelszint), és a szintet, amelynél az Automatikus mód visszatér.
+  Fűnyírónként állítható és a Toolkitben tárolódik, így minden eszköz, ahonnan bejelentkezik, ugyanazokat a
+  szinteket használja, és a frissítés megtartja őket. Egy élő sor választás közben a fűnyíró aktuális jelét mutatja.
+  *(v2.8.5)* Az Automatikus mód minden WiFi-s képnél ezeket a szinteket követi — a Távirányító lapon, a kamera
+  ablakában és a rács minden képén —, és a rács egy 4G-n futó képe az Ön visszatérési szintjén tér vissza WiFi-re.
 
 > ### 📍 Számít, hová telepíti a Toolkitet – de csak a kamera miatt
 > Minden más a felhőn keresztül működik, így a Toolkit **bármely mindig bekapcsolt, internetkapcsolattal rendelkező
@@ -98,7 +115,16 @@ A kamera akkor is közvetít, ha a fűnyíró az otthoni **Wi-Fi**-n van, és ak
 
 ### Ha a kamera nem indul el
 
-- **A Wi-Fi-s kamera mindig 4G-re vált vissza? Először ellenőrizze a router multicast-beállításait.** A Wi-Fi-s kép közvetlen kapcsolat a telefon/PC és a fűnyíró között, és multicast segítségével találják meg egymást. Kapcsolja BE a **multicast routing** (LAN → IPTV) *és* az **IGMP Snooping** (Wireless → Professional) funkciót. Ha bármelyik ki van kapcsolva, a Wi-Fi-s kamera soha nem tud csatlakozni – sem a Toolkitben, sem a hivatalos Lymow-alkalmazásban –, miközben a 4G tovább működik. Egy bevált példáért lásd a **[Hibaelhárítás](Troubleshooting-hu)** oldalt.
+- **A kép alatti sor ezt írja: WiFi: no IP vagy WiFi: IP unreachable?** A fűnyíró csatlakozott a Wi-Fi-hez, de
+  nincs rajta működő címe — ezt gyakran egy jelismétlő okozza, amely a saját címeit osztja ki. Csatlakoztassa újra a
+  fűnyíró Wi-Fi-jét a hivatalos alkalmazásban (vagy indítsa újra a jelismétlőt); a
+  **Beállítások → Kamera — jelszintek** rész megmutatja, milyen címet kapott.
+- **A Wi-Fi-s kamera mindig 4G-re vált vissza? Először ellenőrizze a router multicast-beállításait.** A
+  Wi-Fi-s kép utolsó próbálkozása egy közvetlen kapcsolat a telefon/PC és a fűnyíró között, és ezek multicast
+  segítségével találják meg egymást. Kapcsolja BE a **multicast routing** (LAN → IPTV) *és* az **IGMP Snooping**
+  (Wireless → Professional) funkciót. Ha bármelyik ki van kapcsolva, a Wi-Fi-s kamera soha nem tud csatlakozni — sem a
+  Toolkitben, *sem* a hivatalos Lymow-alkalmazásban —, miközben a 4G tovább működik. Egy bevált példáért lásd a
+  **[Hibaelhárítás](Troubleshooting-hu)** oldalt.
 - A fűnyírónak **ébren** kell lennie. Ha egy kamera azt jelzi, hogy „indítás…”, de sosem jön kép, az legtöbbször azt jelenti, hogy a fűnyíró alszik, vagy a töltőn áll kikapcsolt kamerával – ébressze fel, és próbálja meg a fűnyíróval a töltőn kívül.
 - A 4G-s indulást figyeljük: ha nem érkezik videó, egyszer **automatikusan** újrapróbálja, majd egyértelműen közli, hogy nem tudott elindulni, ahelyett hogy a végtelenségig pörögne.
 - Egy menet közben megszakadó adás **„kapcsolat megszakadt”** üzenetet ír ki, ahelyett hogy úgy tűnne, mintha még mindig indulna.
@@ -182,6 +208,11 @@ A hivatalos alkalmazásban is megvan, tehát ezek valódi fűnyíró-beállítá
   a lámpák kikapcsolva maradnak” válasz érkezik; Várakozás állapotban, nyírás közben és távirányítás alatt a
   lámpa működik. A fűnyíró minden hazaúton maga kapcsolja fel a lámpáját; a Toolkit ezt soha nem kapcsolja
   le — a fűnyírónak szüksége van rá, hogy lássa a töltőállomást. *(v2.7)*
+  *(v2.8.5)* A fűnyíró a lámpáját fényerőként jelenti — az alacsony, a közepes és a magas fokozat egyaránt **bekapcsolt**
+  állapotot jelent (vigye az egérmutatót a 💡 fölé, hogy lássa, melyik). Éjszaka, az **Éjszakai vezetés fényekkel**
+  időablakán belül a fűnyíró távirányításkor magától felkapcsolja a lámpáját, és amikor kilép a távirányításból, újra
+  lekapcsolja; a 💡 ezt követi, és miután a fűnyíró átvette az Ön koppintását, azzal szemben, amit ezután a lámpával
+  tesz, a Toolkit soha nem küld vissza parancsot.
 
 Ugyanez a gomb az **[Áttekintés](Overview-Tab-hu)** lapon a fűnyíró állapota mellett is megtalálható. Az időzített
 fényekhez lásd az **Éjszakai vezetés fényekkel** lehetőséget a **[Beállítások](Settings-Tab-hu)** lapon – ez az

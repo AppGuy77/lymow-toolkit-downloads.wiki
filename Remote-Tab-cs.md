@@ -73,7 +73,14 @@ nože zastaví. Na 4G se po celou dobu spotřebovávají mobilní data.
 Kamera streamuje, ať už je sekačka na vaší domácí **Wi-Fi**, nebo venku na **4G/mobilní síti**.
 
 - **Nejprve použije Wi-Fi** (žádná mobilní data) a na 4G přejde sama, přičemž se přepne zpět
-  na Wi-Fi ve chvíli, kdy je tam sekačka opět dostupná.
+  na Wi-Fi ve chvíli, kdy je tam sekačka opět dostupná. *(v2.8.5)* Obraz přes Wi-Fi se spouští **přes Toolkit**
+  — stejně, jako kameru sekačky otevírá VLC — a měl by se objevit během několika sekund. Připojí se jednou a zůstane
+  připojený: když kameru stejné sekačky otevřete na jiné obrazovce, převezme ji ta, a na první obrazovce se zobrazí
+  **Na jiné obrazovce · klepnutím převezmete zpět**.
+- **Když Wi-Fi fungovat nemůže, řekne to několika slovy** *(v2.8.5)*: **WiFi vypnuta**, **WiFi: bez IP** (Wi-Fi
+  sekačce nepřidělila žádnou adresu) nebo **WiFi: IP nedostupná** (sekačka na své adrese Toolkitu neodpovídá). V režimu
+  **Auto** pak kamera přejde rovnou na 4G. **Nastavení → Kamera — úrovně signálu** ukazuje síť každé sekačky: Wi-Fi,
+  ke které se připojila, její adresu a zda odpovídá.
 - Stav **vám vždy řekne, na kterém spojení jste**, takže víte, kdy utrácíte mobilní data. Na telefonu je krátký — **🛜** pro Wi-Fi, **4G** pro mobilní síť — místo dlouhého řádku, který dřív utíkal za okraj obrazovky *(v2.7.1)*.
 - **Mimo domov — a také když se přímé spojení nepodaří navázat — přichází obraz „přes Toolkit“** (v2.1.8):
   Toolkit si vyzvedne obraz z kamery sekačky přes vaši domácí síť a přepošle vám ho svým vlastním přihlášeným
@@ -86,7 +93,15 @@ Kamera streamuje, ať už je sekačka na vaší domácí **Wi-Fi**, nebo venku n
   v celoobrazovkovém režimu i u každé kamery v mřížce — jedno nastavení pro každou sekačku, uložené na serveru,
   takže je stejné na každém zařízení, ze kterého se přihlásíte, a vždy se vrátí k vaší poslední volbě. Sekačka,
   kterou jste nikdy nenastavili, používá Auto.
-- **Úrovně signálu jsou vaše** (v2.1.5). Ve výchozím stavu se obraz znovu připojí, jakmile WiFi sekačky hlásí -70 dBm nebo lepší, a Auto opustí WiFi, když obraz ztratí asi polovinu snímků. Pokud vaše sekačka v části zahrady pracuje se slabším signálem, otevřete **Nastavení → Kamera** a posuňte posuvníky: úroveň znovupřipojení WiFi (-95 až -65 dBm), volitelný minimální signál 4G před každým pokusem 4G, pravidlo, podle kterého Auto opouští WiFi (ztracené snímky za sekundu, nebo úroveň signálu WiFi), a úroveň, při které se Auto vrací. Nastavuje se pro každou sekačku a ukládá v Toolkitu, takže každé zařízení, ze kterého se přihlásíte, používá stejné úrovně a aktualizace je zachová. Živý řádek při výběru ukazuje aktuální signál sekačky.
+- **Úrovně signálu jsou vaše** (v2.1.5). Ve výchozím stavu se obraz znovu připojí, jakmile Wi-Fi sekačky
+  hlásí -70 dBm nebo lepší, a Auto opustí Wi-Fi, když obraz ztratí asi polovinu snímků.
+  Pokud vaše sekačka v části zahrady pracuje se slabším signálem, otevřete **Nastavení → Kamera** a posuňte
+  posuvníky: úroveň znovupřipojení Wi-Fi (-95 až -65 dBm), volitelný minimální signál 4G před každým
+  pokusem 4G, pravidlo, podle kterého Auto opouští Wi-Fi (ztracené snímky za sekundu, nebo úroveň signálu Wi-Fi),
+  a úroveň, při které se Auto vrací. Nastavuje se pro každou sekačku a ukládá v Toolkitu, takže každé zařízení,
+  ze kterého se přihlásíte, používá stejné úrovně a aktualizace je zachová. Živý řádek při výběru ukazuje
+  aktuální signál sekačky. *(v2.8.5)* Auto se těmito úrovněmi řídí u každého obrazu přes Wi-Fi — na kartě Ovládání,
+  v okně kamery i v každé dlaždici mřížky — a dlaždice mřížky na 4G se vrátí na Wi-Fi při vaší úrovni návratu.
 
 > ### 📍 Kde Toolkit nainstalujete, záleží — ale jen kvůli kameře
 > Všechno ostatní běží přes cloud, takže Toolkit může být na **libovolném počítači, který je stále
@@ -98,12 +113,15 @@ Kamera streamuje, ať už je sekačka na vaší domácí **Wi-Fi**, nebo venku n
 
 ### Když se kamera nespustí
 
+- **Řádek pod obrazem hlásí WiFi: bez IP nebo WiFi: IP nedostupná?** Sekačka se připojila k vaší Wi-Fi, ale nemá
+  v ní funkční adresu — často proto, že opakovač signálu rozdává vlastní adresy. Připojte Wi-Fi sekačky znovu
+  v oficiální aplikaci (nebo restartujte opakovač); **Nastavení → Kamera — úrovně signálu** ukazuje adresu, kterou dostala.
 - **Kamera přes Wi-Fi vždycky přejde na 4G? Zkontrolujte nejprve nastavení multicastu na routeru.**
-  Obraz přes Wi-Fi je přímé spojení mezi vaším telefonem/PC a sekačkou a najdou se navzájem pomocí
-  multicastu. Zapněte **multicast routing** (LAN → IPTV) *a* **IGMP Snooping** (Wireless →
-  Professional). Když je kterékoli z nich vypnuté, kamera přes Wi-Fi se nikdy nepřipojí — ani
-  v Toolkitu, *ani* v oficiální aplikaci Lymow — zatímco 4G dál funguje. Ověřený funkční příklad
-  najdete v **[Řešení potíží](Troubleshooting-cs)**.
+  Posledním pokusem obrazu přes Wi-Fi je přímé spojení mezi vaším telefonem/PC a sekačkou, a ty dva se navzájem
+  najdou pomocí multicastu. Zapněte **multicast routing** (LAN → IPTV) *a* **IGMP Snooping**
+  (Wireless → Professional). Když je kterékoli z nich vypnuté, kamera přes Wi-Fi se nikdy nepřipojí — ani
+  v Toolkitu, *ani* v oficiální aplikaci Lymow — zatímco 4G dál funguje. Ověřený funkční příklad najdete
+  v **[Řešení potíží](Troubleshooting-cs)**.
 - Sekačka musí být **probuzená**. Kamera, která hlásí „starting…“ a nikdy nedorazí, je nejčastěji
   sekačka, která spí nebo je v nabíjecí stanici s nenapájenou kamerou — probuďte ji a zkuste to se
   sekačkou mimo stanici.
@@ -206,6 +224,10 @@ Také v oficiální aplikaci, takže tohle jsou skutečná nastavení sekačky:
   klepnutí tehdy odpoví „Světla zůstávají během nabíjení vypnutá“ místo odeslání příkazu; ve stavu Čeká se, při
   sekání a při dálkovém ovládání světlo funguje. Při každé cestě zpět do nabíjecí stanice si sekačka
   sama rozsvítí; to Toolkit nikdy nevypíná — sekačka to světlo potřebuje, aby stanici viděla. *(v2.7)*
+  *(v2.8.5)* Sekačka hlásí své světlo jako jas — nízký, střední i vysoký znamenají **zapnuto** (najeďte myší na 💡
+  a uvidíte, který z nich). V noci, v rámci svého okna **V noci jezdit se světly**, si sekačka při dálkovém ovládání
+  sama rozsvítí a po opuštění dálkového ovládání světlo zase zhasne; 💡 se tím řídí, a jakmile sekačka vaše klepnutí
+  přijme, nic z toho, co pak se světlem udělá sama, se proti ní už neposílá zpět.
 
 Stejné tlačítko je i vedle stavu sekačky v **[Přehledu](Overview-Tab-cs)**. Světla podle časovače
 najdete v **Jízda v noci se světly** v **[Nastavení](Settings-Tab-cs)** — tento plán je uložený

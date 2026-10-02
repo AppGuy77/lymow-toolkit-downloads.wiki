@@ -40,10 +40,14 @@ Los **mismos mensajes cortos** que el canal de Home Assistant, de la misma lista
 notificaciones → Elegir…** abre cada mensaje con su propio interruptor y un botón **Probar**. **Enviar
 prueba** en la página envía una prueba a cada móvil de la lista e informa de lo que respondió cada uno.
 
-**Cómo terminó un trabajo** lo indica el propio informe de fin de tarea del robot *(v2.8.1)*: **Trabajo completado** solo cuando el
-robot dice que lo completó, **Trabajo cancelado** cuando se canceló y **Trabajo finalizado** cuando el robot no presentó ningún informe.
-**Volviendo a recargar** se envía solo cuando el robot está en su propio nivel de batería de retorno; un viaje a la estación tras
-una cancelación o por lluvia es un simple **Acoplando**.
+**La lista** *(v2.8.5)*: **Corte iniciado** (con las zonas que está cortando), **Zona completada** (con el nombre de la zona),
+**un solo mensaje por cada viaje a la estación** cuando se conoce su resultado — *Volviendo a la estación a cargar — trabajo pendiente* (una
+pausa para recargar; «no se reanudará solo» cuando no vaya a volver a salir por sí mismo), *— trabajo completado*, *— trabajo cancelado* o
+*— trabajo finalizado al N %* —, **Reanudando el trabajo**, errores y avisos, acción manual necesaria y **Carga completa**.
+**Trabajo completado** solo cuando el trabajo está realmente completo (el propio progreso del robot llegó al final); si no, **Trabajo
+finalizado al N % — sin terminar**. Los mensajes propios de Lymow sobre los mismos eventos no se repiten. **En pausa**, **Parado en el
+jardín**, **Error borrado**, **Toolkit actualizado** y **Multipasada** (cada pasada) se desactivaron una sola vez con la v2.8.5 — puedes volver a
+activar cualquiera de ellos en **Qué notificaciones**.
 
 ## Mensajes propios de Lymow *(v2.8.1)*
 

@@ -26,15 +26,26 @@ nem ugranak vissza a régi értékekre, és egy friss böngészőt is túlélnek
 Ugyanez a szabály érvényes a hivatalos alkalmazásban is. Vonatkozik a magasságra, a sebességre, a szögre, a
 mintára, a keresztnyírásra, a sávtávolságra, a szegélyre és az akadálybeállításokra.
 
-**Ha globális beállításokat ment, miközben néhány zóna egyénileg van beállítva, a Toolkit rákérdez, mit tegyen** *(v1.51.7)*:
-**Egyéni megtartása** – minden zóna csak az egyénileg beállított értékeit tartja meg; minden más beállítás minden
-zónán az új globálist követi. **Zónák felülírása** – a zónák egyéni beállításai törlődnek a fűnyírón, így minden
-zóna a globálisat használja, és egy eredményablak mutatja, mit tartott meg valójában a fűnyíró.
+**Több zóna kijelölve — mindegyik megtartja a sajátját** *(v2.8.5)*: minden beállításnál ez áll: **Egyéni** (a zóna
+saját értéke, a fűnyírón tárolva), **Globális** (a zóna a globálist követi) vagy **Vegyes** (a kijelölt zónák eltérnek —
+mindegyik megtartja a sajátját, amíg Ön meg nem változtatja azt a beállítást). A **↺ Globális használata** a kijelölt
+zónák egy beállítását visszaállítja a globálisra; előtte rákérdez.
 
-**A Toolkit és a hivatalos alkalmazás közös beállításkészletet használ.** Mindkettő ugyanazt a globális
-konfigurációt és ugyanazokat a zónánkénti konfigurációkat olvassa és írja a fűnyírón, és zónánként az utolsó
-mentés érvényesül. A Toolkitben mentett globális beállítás megjelenik az alkalmazásban; az alkalmazásban
-módosított globális beállítást a Toolkit akkor veszi át, amikor a fűnyíró legközelebb elküldi a térképét.
+**Mentéskor a Toolkit megkérdezi, hová kerüljön a módosítás** *(v2.8.5)*: **Kijelölt zónák frissítése** — a kijelölt
+zónák egyéni beállításként kapják meg az új értékeket; **Globális** — a globális kapja meg őket, és MINDEN zóna egyéni
+beállításai törlődnek; **Egyéni beállítások megtartása** — a globális kapja meg őket, és minden zóna megtartja a
+sajátját. Csak a módosított beállítások íródnak ki, és a Toolkit visszaolvassa a fűnyíró válaszát.
+
+**Egyénileg beállított zóna nyírásakor a Toolkit megkérdezi, hogyan nyírjon** *(v2.8.5)*: minden zóna a saját
+beállításaival (ez az alapértelmezés), a globális beállításokkal (csak ezúttal, vagy a globális frissítésével), vagy a
+**Fűnyíró beállításai** alatt látható négy értékkel (csak ezúttal, a globális frissítésével, vagy az egyéni beállítások
+megtartásával).
+
+**A fűnyíró zónabeállításai a mérvadók** *(v2.8.5)*. A Toolkit és a hivatalos alkalmazás ugyanazt a globális
+konfigurációt és ugyanazokat a zónánkénti konfigurációkat olvassa és írja a fűnyírón. A hivatalos alkalmazásban végzett
+módosítás magától megjelenik a Toolkitben, amikor a fűnyíró legközelebb elküldi a térképét — „eltérés” figyelmeztetés
+már nincs. A foglalt fűnyírónak szánt módosítás megmarad, amíg a fűnyíró át nem veszi. A **Késsebesség** zónánként a
+fűnyírón tárolódik, és nyírás közben nem változik.
 
 A különböző beállítású zónák **egyetlen menetben, együtt nyírhatók** – minden zóna a saját beállításait hordozza
 a fűnyírón, így a nyírást nem kell felosztani.

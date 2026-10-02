@@ -26,15 +26,24 @@ nevracejí se ke starým hodnotám a přežijí i čistý prohlížeč.
 Je to stejné pravidlo, jaké používá oficiální aplikace. Týká se výšky, rychlosti, úhlu, vzoru,
 křížového sekání, rozestupu, obvodu a nastavení překážek.
 
-**Uložení globálních nastavení, když jsou některé zóny přizpůsobené, se zeptá, co dělat** *(v1.51.7)*:
-**Zachovat vlastní** — každá zóna si ponechá jen hodnoty, které si přizpůsobila; každé jiné nastavení
-u každé zóny se řídí novým globálním. **Přepsat zóny** — vlastní nastavení zón se v sekačce smažou,
-takže všechny zóny používají globální, a výsledné okno ukáže, co si sekačka skutečně ponechala.
+**Vybráno několik zón — každá si ponechá své** *(v2.8.5)*: u každého nastavení stojí **Vlastní** (vlastní nastavení
+zóny, uložené v sekačce), **Globální** (zóna se řídí globálním) nebo **Různé** (vybrané zóny se liší — každá si ponechá
+své, dokud to nastavení nezměníte). **↺ Použít globální** vrátí jedno nastavení vybraných zón na globální; nejprve se zeptá.
 
-**Toolkit a oficiální aplikace sdílejí jednu sadu nastavení.** Obě čtou a zapisují stejnou globální
-konfiguraci a konfigurace jednotlivých zón v sekačce, a poslední uložení vyhrává, u každé zóny.
-Globální nastavení uložené v Toolkitu se ukáže v aplikaci; globální změněné v aplikaci Toolkit
-zachytí, jakmile sekačka příště pošle svou mapu.
+**Uložení se zeptá, kam změna půjde** *(v2.8.5)*: **Aktualizovat vybrané zóny** — vybrané zóny dostanou nové
+hodnoty jako své vlastní nastavení; **Globální** — dostane je globální nastavení a vlastní nastavení VŠECH zón se
+vymažou; **Zachovat vlastní nastavení** — dostane je globální nastavení a každá zóna si ponechá své vlastní. Zapíší se
+jen nastavení, která jste změnili, a odpověď sekačky se načte zpět.
+
+**Sekání přizpůsobené zóny se zeptá, jak sekat** *(v2.8.5)*: podle vlastního nastavení každé zóny (výchozí), podle
+globálního nastavení (jen tentokrát, nebo aktualizovat globální), nebo podle čtyř zobrazených **Nastavení sekačky**
+(jen tentokrát, aktualizovat globální, nebo zachovat vlastní nastavení).
+
+**Pravdou je nastavení zón v sekačce** *(v2.8.5)*. Toolkit i oficiální aplikace čtou a zapisují stejnou globální
+konfiguraci a konfigurace jednotlivých zón v sekačce. Změna provedená v oficiální aplikaci se v Toolkitu ukáže sama,
+jakmile sekačka příště pošle svou mapu — žádné varování o „nesouladu“ už není. Změna, která čeká na zaneprázdněnou
+sekačku, se uchová, dokud ji sekačka nepřijme. **Rychlost nožů** se ukládá v sekačce pro každou zónu a během sekání se
+nemění.
 
 Zóny s různým nastavením se **sečou společně v jednom běhu** — každá zóna si své nastavení nese v
 sekačce, takže se běh nemusí rozdělovat.

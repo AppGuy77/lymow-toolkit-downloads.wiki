@@ -38,10 +38,14 @@ sisse.
 avab iga sõnumi oma sisse/välja lülitiga ja nupuga **Testi**. Lehel olev **Saada test** saadab ühe testi igasse
 loendis olevasse telefoni ja teatab, mida igaüks vastas.
 
-**Kuidas töö lõppes** — see tuleb niiduki enda töö lõpu aruandest *(v2.8.1)*: **Töö valmis** ainult siis, kui
-niiduk ütleb, et töö sai valmis, **Töö tühistatud**, kui see tühistati, **Töö lõppes**, kui niiduk aruannet ei esitanud.
-**Sõidab laadima** saadetakse ainult siis, kui niiduki aku on tema enda naasmistasemel; kojusõit pärast
-tühistamist või vihma tõttu on lihtsalt **Sõidab laadimisjaama**.
+**Sõnumite komplekt** *(v2.8.5)*: **Niitmine alustatud** (koos tsoonidega, mida niiduk niidab), **Tsoon valmis** (koos
+tsooni nimega), **üks sõnum iga laadimisjaama-sõidu kohta**, kui selle tulemus on teada — *Naaseb laadimiseks
+laadimisjaama — töö pooleli* (laadimispaus; „ise ei jätka“, kui niiduk ise tagasi välja ei lähe), *— töö valmis*,
+*— töö tühistatud* või *— töö lõppes N% juures* —, **Töö jätkub**, vead ja hoiatused, käsitsi sekkumist vajavad
+olukorrad ning **Täis laetud**. **Töö valmis** ainult siis, kui töö on tõesti valmis (niiduki enda edenemine jõudis
+lõpuni); muidu **Töö lõppes N% juures — lõpetamata**. Lymow' enda sõnumeid samade sündmuste kohta ei korrata.
+**Pausil**, **Seisab aias**, **Viga kustutatud**, **Toolkit uuendatud** ja **Mitmekordne niitmine** (läbimine valmis)
+lülitati versioonis v2.8.5 ühekordselt välja — lülita ükskõik milline neist jaotises **Millised teavitused** tagasi sisse.
 
 ## Lymow' enda sõnumid *(v2.8.1)*
 

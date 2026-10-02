@@ -39,10 +39,14 @@ kanál sa zapne.
 otvorí každú správu s vlastným prepínačom zapnuté/vypnuté a tlačidlom **Test**. **Poslať test** na stránke
 pošle jednu skúšobnú správu do každého telefónu v zozname a oznámi, čo ktorý odpovedal.
 
-**Ako sa úloha skončila**, určuje vlastné hlásenie kosačky o konci úlohy *(v2.8.1)*: **Úloha dokončená** iba vtedy,
-keď kosačka hlási, že ju dokončila, **Úloha zrušená**, keď bola zrušená, **Úloha ukončená**, keď kosačka nepodala
-žiadne hlásenie. **Dokuje kvôli dobitiu** sa posiela iba vtedy, keď je batéria kosačky na jej vlastnej úrovni
-návratu; cesta domov po zrušení alebo kvôli dažďu je obyčajné **Dokuje**.
+**Sada upozornení** *(v2.8.5)*: **Kosenie spustené** (so zónami, ktoré kosí), **Zóna dokončená** (s názvom zóny),
+**jedna správa za každú cestu do stanice**, keď je známy jej výsledok — *Vracia sa do stanice nabiť — úloha čaká na dokončenie*
+(prestávka na dobitie; „sama nebude pokračovať“, keď sa kosačka sama späť nevydá), *— úloha dokončená*, *— úloha zrušená*
+alebo *— úloha ukončená na N %* — **Pokračovanie úlohy**, chyby a varovania, potrebný ručný zásah a **Plne nabitá**.
+**Úloha dokončená** iba vtedy, keď je úloha naozaj dokončená (vlastný postup kosačky dosiahol koniec); inak **Úloha
+ukončená na N % — nedokončená**. Vlastné správy Lymow o tých istých udalostiach sa neopakujú. **Pozastavené**,
+**Zastavená na záhrade**, **Chyba vymazaná**, **Toolkit aktualizovaný** a **Viacnásobné kosenie** sa vo v2.8.5
+raz vypli — ktorékoľvek z nich znova zapnete v **Ktoré upozornenia**.
 
 ## Vlastné správy Lymow *(v2.8.1)*
 

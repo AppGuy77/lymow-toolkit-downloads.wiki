@@ -72,7 +72,15 @@ uzamknutý telefón žiadny obraz nezobrazuje, takže nože sa vtedy zastavia. N
 
 Kamera prenáša obraz, či už je kosačka na vašej domácej **Wi-Fi**, alebo vonku na **4G/mobilnej sieti**.
 
-- **Najprv využíva Wi-Fi** (žiadne mobilné dáta) a sama prejde na 4G, pričom sa vráti na Wi-Fi vo chvíli, keď je tam kosačka opäť dostupná.
+- **Najprv využíva Wi-Fi** (žiadne mobilné dáta) a sama prejde na 4G, pričom sa vráti na Wi-Fi vo chvíli,
+  keď je tam kosačka opäť dostupná. *(v2.8.5)* Obraz cez Wi-Fi sa spúšťa **cez Toolkit** — tak, ako kameru kosačky
+  otvára VLC — a mal by sa objaviť o niekoľko sekúnd. Pripojí sa raz a spojenie vydrží: ak kameru tej istej kosačky
+  otvoríte na inej obrazovke, prevezme ju tá obrazovka a na prvej sa zobrazí
+  **Na inej obrazovke · ťuknutím prevezmete späť**.
+- **Keď Wi-Fi nemôže fungovať, povie to niekoľkými slovami** *(v2.8.5)*: **WiFi vypnutá**, **WiFi: bez IP** (Wi-Fi
+  kosačky jej nepridelila žiadnu adresu) alebo **WiFi: IP nedostupná** (na tejto adrese kosačka Toolkitu neodpovedá).
+  Pri voľbe **Automaticky** potom kamera prejde rovno na 4G. **Nastavenia → Kamera — úrovne signálu** ukazuje sieť
+  každej kosačky: Wi-Fi, ku ktorej sa pripojila, jej adresu a to, či odpovedá.
 - Stav vám **vždy povie, ktoré práve používate**, takže viete, kedy míňate mobilné dáta. Na telefóne je krátky — **🛜** pre Wi-Fi, **4G** pre mobilnú sieť — namiesto dlhého riadka, ktorý kedysi presahoval cez okraj obrazovky *(v2.7.1)*.
 - **Mimo domova, alebo keď sa priame spojenie nepodarí nadviazať, obraz prichádza „cez Toolkit“** (v2.1.8):
   Toolkit načíta kameru kosačky cez vašu domácu sieť a prenesie vám ju cez vlastné prihlásené spojenie —
@@ -85,7 +93,16 @@ Kamera prenáša obraz, či už je kosačka na vašej domácej **Wi-Fi**, alebo 
   kamery, na celej obrazovke aj pri každej kamere v mriežke — jedno nastavenie pre každú kosačku, uložené na
   serveri, takže je rovnaké na každom zariadení, z ktorého sa prihlásite, a vždy sa vráti k vašej poslednej
   voľbe. Kosačka, ktorú ste nikdy nenastavili, používa Auto.
-- **Úrovne signálu sú vaše** (v2.1.5). Predvolene sa obraz znova pripojí, keď WiFi kosačky hlási -70 dBm alebo lepšie, a Auto opustí WiFi, keď obraz stratí asi polovicu snímok. Ak vaša kosačka v časti záhrady pracuje so slabším signálom, otvorte **Nastavenia → Kamera** a posuňte posúvače: úroveň znovupripojenia WiFi (-95 až -65 dBm), voliteľný minimálny signál 4G pred každým pokusom 4G, pravidlo, podľa ktorého Auto opúšťa WiFi (stratené snímky za sekundu, alebo úroveň signálu WiFi), a úroveň, pri ktorej sa Auto vracia. Nastavuje sa pre každú kosačku a ukladá v Toolkite, takže každé zariadenie, z ktorého sa prihlásite, používa rovnaké úrovne a aktualizácia ich zachová. Živý riadok pri výbere ukazuje aktuálny signál kosačky.
+- **Úrovne signálu sú vaše** (v2.1.5). Predvolene sa obraz znova pripojí, keď Wi-Fi kosačky hlási
+  -70 dBm alebo lepšie, a Auto opustí Wi-Fi, keď obraz stratí asi polovicu snímok.
+  Ak vaša kosačka v časti záhrady pracuje so slabším signálom, otvorte **Nastavenia → Kamera** a posuňte
+  posúvače: úroveň znovupripojenia Wi-Fi (-95 až -65 dBm), voliteľný minimálny signál 4G pred každým
+  pokusom cez 4G, pravidlo, podľa ktorého Auto opúšťa Wi-Fi (stratené snímky za sekundu, alebo úroveň signálu Wi-Fi),
+  a úroveň, pri ktorej sa Auto vracia. Nastavuje sa pre každú kosačku a ukladá v Toolkite, takže každé zariadenie,
+  z ktorého sa prihlásite, používa rovnaké úrovne a aktualizácia ich zachová. Živý riadok pri výbere ukazuje
+  aktuálny signál kosačky. *(v2.8.5)* Auto sa týmito úrovňami riadi pri každom obraze cez Wi-Fi — na karte
+  Ovládanie, v okne kamery aj na každej dlaždici mriežky — a dlaždica mriežky na 4G sa vráti na Wi-Fi pri vašej
+  úrovni návratu.
 
 > ### 📍 Na tom, kde Toolkit nainštalujete, záleží — len pri kamere
 > Všetko ostatné beží cez cloud, takže Toolkit môže bežať na **ľubovoľnom stále zapnutom počítači
@@ -97,7 +114,16 @@ Kamera prenáša obraz, či už je kosačka na vašej domácej **Wi-Fi**, alebo 
 
 ### Ak sa kamera nedá spustiť
 
-- **Kamera cez Wi-Fi vždy prejde na 4G? Najprv skontrolujte nastavenia multicastu na svojom smerovači.** Obraz cez Wi-Fi je priame spojenie medzi vaším telefónom/PC a kosačkou a nachádzajú sa navzájom pomocou multicastu. Zapnite **multicast routing** (LAN → IPTV) *a zároveň* **IGMP Snooping** (Wireless → Professional). Ak je čo i len jedno z nich vypnuté, kamera cez Wi-Fi sa nikdy nepripojí — v Toolkite *ani* v oficiálnej aplikácii Lymow — pričom 4G funguje ďalej. Overený funkčný príklad nájdete v časti **[Riešenie problémov](Troubleshooting-sk)**.
+- **Riadok pod obrazom hlási WiFi: bez IP alebo WiFi: IP nedostupná?** Kosačka sa pripojila k vašej Wi-Fi, ale nemá
+  na nej funkčnú adresu — často za tým býva extender, ktorý rozdáva vlastné adresy. Znova pripojte Wi-Fi kosačky
+  v oficiálnej aplikácii (alebo reštartujte extender); **Nastavenia → Kamera — úrovne signálu** ukazuje adresu,
+  ktorú kosačka dostala.
+- **Kamera cez Wi-Fi vždy prejde na 4G? Najprv skontrolujte nastavenia multicastu na svojom smerovači.**
+  Posledným pokusom obrazu cez Wi-Fi je priame spojenie medzi vaším telefónom/PC a kosačkou a tie sa navzájom
+  nachádzajú pomocou multicastu. Zapnite **multicast routing** (LAN → IPTV) *a zároveň* **IGMP Snooping**
+  (Wireless → Professional). Ak je čo i len jedno z nich vypnuté, kamera cez Wi-Fi sa nikdy nepripojí — v
+  Toolkite *ani* v oficiálnej aplikácii Lymow — pričom 4G funguje ďalej. Overený funkčný príklad nájdete v časti
+  **[Riešenie problémov](Troubleshooting-sk)**.
 - Kosačka musí byť **prebudená**. Kamera, ktorá hlási „spúšťa sa…“ a nikdy nenabehne, býva najčastejšie kosačka, ktorá spí alebo je v stanici s nenapájanou kamerou — prebuďte ju a skúste to s kosačkou mimo stanice.
 - Spúšťanie cez 4G je sledované: ak neprichádza žiadne video, automaticky to skúsi **ešte raz** a potom vám jasne oznámi, že sa nepodarilo spustiť, namiesto nekonečného točenia.
 - Prenos, ktorý vypadne uprostred, hlási **„spojenie prerušené“** namiesto toho, aby vyzeral, akoby sa stále spúšťal.
@@ -180,6 +206,10 @@ Aj v oficiálnej aplikácii, takže toto sú skutočné nastavenia kosačky:
   ťuknutie vtedy odpovie „Svetlá zostávajú počas nabíjania vypnuté“ namiesto odoslania príkazu; v stave Čaká sa, počas
   kosenia a pri diaľkovom ovládaní svetlo funguje. Kosačka si pri každej ceste späť do stanice svieti
   sama; Toolkit to nikdy nevypína — kosačka to potrebuje, aby stanicu videla. *(v2.7)*
+  *(v2.8.5)* Kosačka hlási svoje svetlo ako jas — nízky, stredný aj vysoký znamenajú **zapnuté** (ktorý to je, uvidíte,
+  keď nad 💡 podržíte kurzor). V noci, v rámci svojho okna **V noci jazdiť so svetlami**, si kosačka v diaľkovom
+  ovládaní sama zapne svetlo a po odchode z diaľkového ovládania ho znova vypne; 💡 ju sleduje, a keď kosačka vaše
+  ťuknutie prijme, Toolkit už nikdy nepošle príkaz proti tomu, čo so svetlom urobí potom.
 
 To isté tlačidlo je vedľa stavu kosačky na karte **[Prehľad](Overview-Tab-sk)**. Svetlá na časovači
 nájdete v položke **Jazda v noci so svetlami** v časti **[Nastavenia](Settings-Tab-sk)** — tento plán je

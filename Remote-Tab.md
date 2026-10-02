@@ -77,7 +77,14 @@ never covers the joystick or the blade buttons.
 The camera streams whether the mower is on your home **Wi-Fi** or out on **4G/cellular**.
 
 - It **uses Wi-Fi first** (no cellular data) and falls back to 4G on its own, switching back
-  to Wi-Fi the moment the mower is reachable there again.
+  to Wi-Fi the moment the mower is reachable there again. *(v2.8.5)* The Wi-Fi picture starts **through the Toolkit**
+  — the way VLC opens the mower's camera — and should appear in a few seconds. It connects once and stays: opening
+  the same mower's camera on another screen takes it over, and the first screen says **On another screen · tap to
+  take back**.
+- **When Wi-Fi cannot work, it says so in a few words** *(v2.8.5)*: **WiFi off**, **WiFi: no IP** (the mower's Wi-Fi
+  gave it no address) or **WiFi: IP unreachable** (the address does not answer the Toolkit). On **Auto** the camera
+  then goes straight to 4G. **Settings → Camera — signal levels** shows each mower's network: the Wi-Fi it joined,
+  its address, and whether it answers.
 - The status **always tells you which one you're on**, so you know when you're spending
   cellular data. On a phone it is short — **🛜** for Wi-Fi, **4G** for cellular — instead of a long
   line that used to run off the edge of the screen *(v2.7.1)*.
@@ -99,7 +106,8 @@ The camera streams whether the mower is on your home **Wi-Fi** or out on **4G/ce
   4G retry, the rule Auto uses to leave Wi-Fi (dropped frames per second, or a Wi-Fi signal level)
   and the level at which Auto returns. Set per mower and saved on the Toolkit, so every device you
   sign in from uses the same levels and an update keeps them. A live line shows the mower's current
-  signal while you choose.
+  signal while you choose. *(v2.8.5)* Auto follows these levels on every Wi-Fi picture — the Remote, the
+  camera window and every grid tile — and a grid tile on 4G comes back to Wi-Fi at your return level.
 
 > ### 📍 Where you install the toolkit matters — for the camera only
 > Everything else runs through the cloud, so the toolkit can live on **any always-on computer
@@ -111,8 +119,11 @@ The camera streams whether the mower is on your home **Wi-Fi** or out on **4G/ce
 
 ### If the camera won't start
 
+- **The line under the picture says WiFi: no IP or WiFi: IP unreachable?** The mower joined your Wi-Fi but has no
+  working address on it — often a range extender handing out its own addresses. Reconnect the mower's Wi-Fi in the
+  official app (or restart the extender); **Settings → Camera — signal levels** shows the address it got.
 - **Wi-Fi camera always falls back to 4G? Check your router's multicast settings first.** The
-  Wi-Fi picture is a direct link between your phone/PC and the mower, and they find each other
+  Wi-Fi picture's last try is a direct link between your phone/PC and the mower, and they find each other
   using multicast. Turn ON **multicast routing** (LAN → IPTV) *and* **IGMP Snooping**
   (Wireless → Professional). With either one off, the Wi-Fi camera can never connect — in the
   Toolkit *or* the official Lymow app — while 4G keeps working. See
@@ -235,6 +246,10 @@ Also in the official app, so these are real mower settings:
   tap then answers "Lights stay off during charging" instead of sending the command; on Waiting, while
   mowing and in remote control the light works. The mower lights itself on every trip back to the
   dock; the Toolkit never turns that off — the mower needs it to see the dock. *(v2.7)*
+  *(v2.8.5)* The mower reports its light as a brightness — low, medium or high are all **on** (hover the 💡 to see
+  which). At night, inside its **Drive at night with lights** window, the mower turns its light on by itself in remote
+  control and off again when it leaves remote control; the 💡 follows it, and once the mower has taken your tap,
+  what it does with the light afterwards is never sent back against it.
 
 The same button sits next to the mower's status on the **[Overview](Overview-Tab)**. For lights
 on a timer, see **Drive at night with lights** in **[Settings](Settings-Tab)** — that schedule is

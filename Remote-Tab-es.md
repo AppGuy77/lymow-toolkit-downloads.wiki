@@ -73,7 +73,14 @@ La **velocidad de conducción** se ajusta ahí mismo, en la pestaña Control rem
 La cámara transmite tanto si el robot está en la **Wi-Fi** de casa como fuera, en **4G/datos móviles**.
 
 - **Usa primero la Wi-Fi** (sin datos móviles) y pasa al 4G por sí sola, volviendo
-  a la Wi-Fi en cuanto el robot vuelve a ser accesible por ella.
+  a la Wi-Fi en cuanto el robot vuelve a ser accesible por ella. *(v2.8.5)* La imagen por Wi-Fi arranca **a través del Toolkit**
+  — igual que VLC abre la cámara del robot — y debería aparecer en pocos segundos. Se conecta una sola vez y se mantiene: si abres
+  la cámara del mismo robot en otra pantalla, esa pantalla se la queda, y la primera dice **En otra pantalla · toca para
+  recuperarla**.
+- **Cuando la Wi-Fi no puede funcionar, lo dice en pocas palabras** *(v2.8.5)*: **WiFi apagada**, **WiFi: sin IP** (la Wi-Fi del robot
+  no le dio ninguna dirección) o **WiFi: IP inaccesible** (la dirección no responde al Toolkit). En **Auto** la cámara
+  pasa entonces directamente al 4G. **Ajustes → Cámara — niveles de señal** muestra la red de cada robot: la Wi-Fi a la que se conectó,
+  su dirección y si responde.
 - El estado **siempre te dice en cuál estás**, para que sepas cuándo estás gastando datos móviles. En el móvil es corto — **🛜** para Wi-Fi, **4G** para datos móviles — en lugar de una línea larga que antes se salía del borde de la pantalla *(v2.7.1)*.
 - **Fuera de casa, o cuando el enlace directo no se forma, la imagen llega «a través del Toolkit»** (v2.1.8): el
   Toolkit toma la cámara del cortacésped por tu red de casa y te la retransmite por su propia conexión con sesión
@@ -87,7 +94,15 @@ La cámara transmite tanto si el robot está en la **Wi-Fi** de casa como fuera,
   completa y en cada cámara de la cuadrícula — un ajuste por cortacésped, guardado en el servidor, así que es
   el mismo en cada dispositivo desde el que inicies sesión y siempre vuelve a tu última elección. Un
   cortacésped que nunca ajustaste usa Auto.
-- **Los niveles de señal son suyos** (v2.1.5). Por defecto la imagen reconecta cuando el WiFi del cortacésped marca -70 dBm o mejor, y Auto deja el WiFi cuando la imagen pierde aproximadamente la mitad de sus fotogramas. Si su cortacésped trabaja con una señal más débil en parte del jardín, abra **Ajustes → Cámara** y mueva los controles: el nivel de reconexión WiFi (-95 a -65 dBm), una señal 4G mínima opcional antes de cada reintento 4G, la regla con la que Auto deja el WiFi (fotogramas perdidos por segundo, o un nivel de señal WiFi) y el nivel al que Auto vuelve. Se ajustan por cortacésped y se guardan en el Toolkit, así que cada dispositivo desde el que inicie sesión usa los mismos niveles y una actualización los conserva. Una línea en vivo muestra la señal actual del cortacésped mientras elige.
+- **Los niveles de señal son tuyos** (v2.1.5). Por defecto la imagen se reconecta cuando la Wi-Fi del robot
+  marca -70 dBm o mejor, y Auto deja la Wi-Fi cuando la imagen pierde aproximadamente la mitad de sus fotogramas.
+  Si tu robot trabaja con una señal más débil en parte del jardín, abre **Ajustes → Cámara** y mueve
+  los deslizadores: el nivel de reconexión Wi-Fi (-95 a -65 dBm), una señal 4G mínima opcional antes de cada
+  reintento 4G, la regla con la que Auto deja la Wi-Fi (fotogramas perdidos por segundo, o un nivel de señal Wi-Fi)
+  y el nivel al que Auto vuelve. Se ajustan por robot y se guardan en el Toolkit, así que cada dispositivo desde el que
+  inicies sesión usa los mismos niveles y una actualización los conserva. Una línea en directo muestra la señal actual del
+  robot mientras eliges. *(v2.8.5)* Auto sigue estos niveles en cada imagen por Wi-Fi — la pestaña Control remoto, la
+  ventana de la cámara y cada cámara de la cuadrícula — y una cámara de la cuadrícula que está en 4G vuelve a la Wi-Fi en tu nivel de retorno.
 
 > ### 📍 Dónde instalas el toolkit importa — solo para la cámara
 > Todo lo demás pasa por la nube, así que el toolkit puede vivir en **cualquier ordenador siempre encendido
@@ -99,8 +114,11 @@ La cámara transmite tanto si el robot está en la **Wi-Fi** de casa como fuera,
 
 ### Si la cámara no arranca
 
-- **¿La cámara por Wi-Fi siempre acaba pasando al 4G? Revisa primero los ajustes de multidifusión de tu router.** La
-  imagen por Wi-Fi es un enlace directo entre tu móvil/PC y el robot, y se encuentran entre sí
+- **¿La línea bajo la imagen dice WiFi: sin IP o WiFi: IP inaccesible?** El robot se conectó a tu Wi-Fi pero no tiene
+  ahí una dirección que funcione — a menudo por un repetidor que reparte sus propias direcciones. Vuelve a conectar la Wi-Fi del robot en la
+  aplicación oficial (o reinicia el repetidor); **Ajustes → Cámara — niveles de señal** muestra la dirección que obtuvo.
+- **¿La cámara por Wi-Fi siempre acaba pasando al 4G? Revisa primero los ajustes de multidifusión de tu router.** El
+  último intento de la imagen por Wi-Fi es un enlace directo entre tu móvil/PC y el robot, y se encuentran entre sí
   mediante multidifusión. Activa **multicast routing** (LAN → IPTV) *y* **IGMP Snooping**
   (Wireless → Professional). Con cualquiera de los dos desactivado, la cámara por Wi-Fi nunca podrá conectar — ni en el
   Toolkit *ni* en la aplicación oficial de Lymow — mientras que el 4G sigue funcionando. Consulta
@@ -208,6 +226,10 @@ También están en la aplicación oficial, así que son ajustes reales del robot
   toque en ese momento responde «Las luces se quedan apagadas durante la carga» en lugar de enviar la orden; en Esperando, mientras
   corta y en control remoto la luz funciona. El robot enciende su luz en cada viaje de vuelta a la
   estación; el Toolkit nunca la apaga — el robot la necesita para ver la estación. *(v2.7)*
+  *(v2.8.5)* El robot informa de su luz como un brillo — bajo, medio o alto cuentan todos como **encendida** (pasa el puntero sobre el 💡 para ver
+  cuál). De noche, dentro de su franja de **Conducir de noche con luces**, el robot enciende la luz por sí solo en control
+  remoto y la vuelve a apagar cuando sale del control remoto; el 💡 lo sigue, y una vez que el robot ha aceptado tu toque,
+  el Toolkit nunca le reenvía una orden para deshacer lo que haga después con la luz.
 
 El mismo botón está junto al estado del robot en el **[Resumen](Overview-Tab-es)**. Para luces
 con temporizador, consulta **Conducir de noche con luces** en **[Ajustes](Settings-Tab-es)** — esa programación

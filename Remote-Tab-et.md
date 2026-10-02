@@ -72,7 +72,14 @@ siis terad peatuvad. 4G-l kulutab see kogu aeg mobiilset andmesidet.
 Kaamera edastab pilti olenemata sellest, kas niiduk on sinu kodusel **Wi-Fi**-l või väljas **4G/mobiilsides**.
 
 - See **kasutab esmalt Wi-Fi-t** (mobiilset andmesidet ei kuluta) ja lülitub omal algatusel 4G-le,
-  minnes tagasi Wi-Fi-le kohe, kui niiduk on seal taas kättesaadav.
+  minnes tagasi Wi-Fi-le kohe, kui niiduk on seal taas kättesaadav. *(v2.8.5)* Wi-Fi pilt käivitub **Toolkiti kaudu**
+  — samamoodi, nagu VLC niiduki kaamera avab — ja peaks ilmuma mõne sekundiga. See ühendub ühe korra ja jääb püsima:
+  sama niiduki kaamera avamine teisel ekraanil võtab selle üle ja esimene ekraan ütleb
+  **Teisel ekraanil · puuduta tagasivõtmiseks**.
+- **Kui Wi-Fi ei saa toimida, ütleb see seda mõne sõnaga** *(v2.8.5)*: **WiFi väljas**, **WiFi: IP puudub** (niiduki
+  Wi-Fi ei andnud talle aadressi) või **WiFi: IP pole kättesaadav** (aadress ei vasta Toolkitile). Režiimil **Automaatne**
+  läheb kaamera siis otse 4G-le. **Seaded → Kaamera — signaalitasemed** näitab iga niiduki võrku: Wi-Fi, millega see
+  liitus, selle aadressi ja seda, kas see vastab.
 - Olek **näitab alati, kumba sa parasjagu kasutad**, nii et tead, millal kulutad mobiilset
   andmesidet. Telefonis on see lühike — **🛜** Wi-Fi ja **4G** mobiilside jaoks — pika rea asemel,
   mis varem ekraani servast välja jooksis *(v2.7.1)*.
@@ -86,7 +93,15 @@ Kaamera edastab pilti olenemata sellest, kas niiduk on sinu kodusel **Wi-Fi**-l 
   või vali **4G**, kui sinu niiduk töötab alati ainult mobiilsidel. See on mõlemas kaameravaates, täisekraanil ja
   ruudustiku igal kaameral — üks seadistus niiduki kohta, salvestatud serverisse, seega sama igal seadmel,
   millega sisse logid, ja alati sinu viimane valik. Niiduk, mida sa pole kunagi seadistanud, kasutab Auto-režiimi.
-- **Signaalitasemed on teie omad** (v2.1.5). Vaikimisi ühendab pilt uuesti, kui niiduki WiFi näitab -70 dBm või paremat, ja Auto lahkub WiFist, kui pilt kaotab umbes pooled kaadrid. Kui teie niiduk töötab osas aiast nõrgema signaaliga, avage **Seaded → Kaamera** ja liigutage liugureid: WiFi taasühenduse tase (-95 kuni -65 dBm), valikuline 4G miinimumsignaal enne iga 4G-katset, reegel, millega Auto WiFist lahkub (kaotatud kaadrid sekundis või WiFi-signaalitase), ja tase, mille juures Auto tagasi tuleb. Seatud niiduki kaupa ja salvestatud Toolkitis, nii et iga seade, millest sisse logite, kasutab samu tasemeid ja uuendus säilitab need. Reaalajas rida näitab valimise ajal niiduki praegust signaali.
+- **Signaalitasemed on sinu omad** (v2.1.5). Vaikimisi ühendub pilt uuesti, kui niiduki
+  Wi-Fi näitab -70 dBm või paremat, ja Auto lahkub Wi-Fi-st, kui pilt kaotab umbes pooled kaadrid.
+  Kui sinu niiduk töötab osas aiast nõrgema signaaliga, ava **Seaded → Kaamera** ja liiguta
+  liugureid: Wi-Fi taasühenduse tase (-95 kuni -65 dBm), valikuline 4G miinimumsignaal enne iga
+  4G-katset, reegel, mille järgi Auto Wi-Fi-st lahkub (kaotatud kaadrid sekundis või Wi-Fi signaalitase),
+  ja tase, mille juures Auto tagasi tuleb. Need seatakse niiduki kaupa ja salvestatakse Toolkitis, nii et iga seade,
+  millest sisse logid, kasutab samu tasemeid ja uuendus säilitab need. Reaalajas rida näitab valimise ajal niiduki
+  praegust signaali. *(v2.8.5)* Auto järgib neid tasemeid igal Wi-Fi pildil — kaugjuhtimise vahelehel, kaameraaknas
+  ja igal ruudustiku kaameral — ning 4G-l olev ruudustiku kaamera naaseb Wi-Fi-le sinu määratud tagasipöördumise tasemel.
 
 > ### 📍 See, kuhu Toolkiti paigaldad, on oluline — ainult kaamera jaoks
 > Kõik muu käib läbi pilve, nii et Toolkit võib elada **mis tahes pidevalt töötavas arvutis
@@ -98,8 +113,12 @@ Kaamera edastab pilti olenemata sellest, kas niiduk on sinu kodusel **Wi-Fi**-l 
 
 ### Kui kaamera ei käivitu
 
-- **Wi-Fi kaamera langeb alati tagasi 4G-le? Kontrolli esmalt oma ruuteri multicast-seadeid.**
-  Wi-Fi pilt on otseühendus sinu telefoni/arvuti ja niiduki vahel ning nad leiavad teineteise
+- **Pildi all olev rida ütleb WiFi: IP puudub või WiFi: IP pole kättesaadav?** Niiduk liitus sinu Wi-Fi-ga, kuid tal
+  pole seal toimivat aadressi — sageli on põhjuseks leviala laiendaja, mis jagab oma aadresse. Ühenda niiduki Wi-Fi
+  ametlikus rakenduses uuesti (või taaskäivita laiendaja); **Seaded → Kaamera — signaalitasemed** näitab aadressi, mille
+  niiduk sai.
+- **Wi-Fi kaamera langeb alati tagasi 4G-le? Kontrolli esmalt oma ruuteri multicast-seadeid.** Wi-Fi
+  pildi viimane katse on otseühendus sinu telefoni/arvuti ja niiduki vahel ning nad leiavad teineteise
   multicasti abil. Lülita SISSE **multicast routing** (LAN → IPTV) *ja* **IGMP Snooping**
   (Wireless → Professional). Kui kumbki neist on väljas, ei saa Wi-Fi kaamera kunagi ühenduda —
   ei Toolkitis *ega* ametlikus Lymow rakenduses — samal ajal kui 4G töötab edasi. Vaata
@@ -214,6 +233,10 @@ Ka ametlikus rakenduses, nii et need on päris niiduki seaded:
   puudutus vastab siis käsu saatmise asemel „Laadimise ajal jäävad tuled välja“; olekus Ootab, niitmise
   ajal ja kaugjuhtimisel tuli töötab. Niiduk süütab tuled ise igal teekonnal tagasi
   laadimisjaama; Toolkit ei lülita seda kunagi välja — niiduk vajab seda laadimisjaama nägemiseks. *(v2.7)*
+  *(v2.8.5)* Niiduk teatab oma tulest heleduse kaudu — madal, keskmine ja kõrge tähendavad kõik **sees** (hoia kursorit
+  💡 kohal, et näha, milline). Öösel, oma **Öösel sõida tuledega** ajaakna sees, lülitab niiduk kaugjuhtimisel tule ise
+  sisse ja kaugjuhtimisest lahkudes uuesti välja; 💡 järgib seda, ja kui niiduk on sinu puudutuse vastu võtnud, ei
+  saadeta talle kunagi käsku, mis läheks vastu sellele, mida ta tulega hiljem ise teeb.
 
 Sama nupp asub niiduki oleku kõrval **[Ülevaate](Overview-Tab-et)** lehel. Ajastiga tulede
 kohta vaata **Öösel sõida tuledega** vahelehel **[Seaded](Settings-Tab-et)** — see ajakava on

@@ -26,15 +26,25 @@ non tornano ai valori vecchi e sopravvivono anche a un browser nuovo.
 È la stessa regola che usa l'app ufficiale. Vale per altezza, velocità, angolo, motivo, taglio incrociato,
 distanza tra le passate, perimetro e impostazioni degli ostacoli.
 
-**Salvare le impostazioni globali mentre alcune zone sono personalizzate chiede cosa fare** *(v1.51.7)*:
-**Mantieni personalizzate** — ogni zona conserva solo i valori che ha personalizzato; ogni altra impostazione di ogni
-zona segue il nuovo globale. **Sovrascrivi zone** — le impostazioni personalizzate delle zone vengono cancellate sul
-robot così tutte le zone usano il globale, e un riquadro di risultato mostra cosa il robot ha davvero conservato.
+**Più zone selezionate — ognuna conserva le proprie** *(v2.8.5)*: ogni impostazione riporta **Personalizzato** (quella della
+zona, salvata sul robot), **Globale** (la zona segue il globale) o **Misto** (le zone selezionate differiscono — ognuna conserva
+la propria finché non cambi quell'impostazione). **↺ Usa globale** riporta un'impostazione delle zone selezionate al globale;
+prima chiede conferma.
 
-**Il Toolkit e l'app ufficiale condividono un unico insieme di impostazioni.** Entrambi leggono e scrivono la stessa
-configurazione globale e le stesse configurazioni per zona sul robot, e vince l'ultimo salvataggio, zona per zona. Un globale salvato
-nel Toolkit compare nell'app; un globale cambiato nell'app viene rilevato dal Toolkit la prossima
-volta che il robot invia la sua mappa.
+**Il salvataggio chiede dove va la modifica** *(v2.8.5)*: **Aggiorna le zone selezionate** — le zone selezionate ricevono i
+nuovi valori come impostazioni personalizzate; **Globale** — li riceve il globale e le impostazioni personalizzate di OGNI zona
+vengono cancellate; **Mantieni personalizzate** — li riceve il globale, e ogni zona conserva le proprie. Vengono scritte solo le
+impostazioni che hai cambiato, e la risposta del robot viene riletta.
+
+**Tagliare una zona personalizzata chiede come tagliare** *(v2.8.5)*: con le impostazioni di ogni zona (la scelta predefinita),
+con le impostazioni globali (solo questa volta, oppure aggiornando il globale) o con le quattro **Impostazioni del robot**
+mostrate (solo questa volta, aggiornando il globale, oppure mantenendo le impostazioni personalizzate).
+
+**Fanno fede le impostazioni delle zone sul robot** *(v2.8.5)*. Il Toolkit e l'app ufficiale leggono e scrivono la stessa
+configurazione globale e le stesse configurazioni per zona sul robot. Una modifica fatta nell'app ufficiale compare da sola nel
+Toolkit la prossima volta che il robot invia la sua mappa — non c'è più alcun avviso di «disaccordo». Una modifica in attesa di
+un robot occupato viene conservata finché il robot non la accetta. La **Velocità delle lame** viene salvata sul robot per ogni
+zona e non viene cambiata durante un taglio.
 
 Zone con impostazioni diverse **vengono tagliate insieme in un'unica sessione** — ogni zona porta con sé le proprie impostazioni
 sul robot, quindi la sessione non deve essere spezzata.

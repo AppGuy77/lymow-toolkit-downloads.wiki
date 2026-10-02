@@ -39,10 +39,14 @@ kanál se zapne.
 oznámení → Vybrat…** otevře každou zprávu s vlastním přepínačem a tlačítkem **Test**. **Poslat
 test** na stránce pošle jeden test na každý telefon v seznamu a oznámí, co který odpověděl.
 
-**Jak úloha skončila**, se bere z vlastního hlášení sekačky o konci úlohy *(v2.8.1)*: **Úloha dokončena** jen tehdy,
-když sekačka hlásí, že ji dokončila, **Úloha zrušena**, když byla zrušena, **Úloha ukončena**, když sekačka žádné
-hlášení nepodala. **Dokování kvůli dobití** se posílá jen tehdy, když je sekačka na své vlastní úrovni baterie pro
-návrat; cesta domů po zrušení nebo kvůli dešti je obyčejné **Dokování**.
+**Sada zpráv** *(v2.8.5)*: **Sekání spuštěno** (se zónami, které seká), **Zóna dokončena** (s názvem zóny),
+**jedna zpráva za každou cestu do stanice**, jakmile je znám její výsledek — *Vrací se do stanice k nabití — zbývá část
+úlohy* (přestávka na dobití; „sama nebude pokračovat“, když sama znovu nevyjede), *— úloha dokončena*, *— úloha zrušena*
+nebo *— úloha ukončena na N %* — **Pokračování úlohy**, chyby a varování, nutný ruční zásah a **Plně nabito**.
+**Úloha dokončena** jen tehdy, když je úloha opravdu dokončená (vlastní postup sekačky dosáhl konce); jinak **Úloha
+ukončena na N % — nedokončeno**. Vlastní zprávy Lymow ke stejným událostem se neopakují. **Pozastaveno**, **Zastaveno
+na zahradě**, **Chyba vymazána**, **Toolkit aktualizován** a **Vícenásobné sekání** byly ve v2.8.5 jednorázově
+vypnuty — kterékoli z nich znovu zapnete v **Která oznámení**.
 
 ## Vlastní zprávy Lymow *(v2.8.1)*
 

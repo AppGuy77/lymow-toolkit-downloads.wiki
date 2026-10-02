@@ -26,15 +26,24 @@ jie neatšoka į senas reikšmes ir išlieka net atidarius naują naršyklę.
 Tokią pačią taisyklę naudoja oficiali programėlė. Ji apima aukštį, greitį, kampą, raštą, kryžminį pjovimą,
 tarpą, perimetro ir kliūčių nustatymus.
 
-**Išsaugant bendruosius nustatymus, kai kai kurios zonos turi individualius, paklausiama, ką daryti** *(v1.51.7)*:
-**Palikti individualius** — kiekviena zona pasilieka tik tas reikšmes, kurias individualiai nustatė; visi kiti kiekvienos
-zonos nustatymai seka naujuosius bendruosius. **Perrašyti zonas** — zonų individualūs nustatymai ištrinami
-vejapjovėje, kad visos zonos naudotų bendruosius, o rezultatų langelis parodo, ką vejapjovė iš tikrųjų paliko.
+**Pasirinktos kelios zonos — kiekviena pasilieka savo** *(v2.8.5)*: prie kiekvieno nustatymo rašoma **Pasirinktinis** (zonos savas
+nustatymas, išsaugotas vejapjovėje), **Bendrasis** (zona seka bendrąjį nustatymą) arba **Skiriasi** (pasirinktų zonų reikšmės skiriasi —
+kiekviena pasilieka savo, kol nepakeisite to nustatymo). **↺ Naudoti bendrąjį** grąžina vieną pasirinktų zonų nustatymą į bendrąjį;
+pirmiausia paklausiama.
 
-**Toolkit ir oficiali programėlė naudoja bendrą nustatymų rinkinį.** Abi skaito ir rašo tą pačią
-bendrąją konfigūraciją ir atskirų zonų konfigūracijas vejapjovėje, o kiekvienoje zonoje lemia paskutinis išsaugojimas. Toolkit
-išsaugoti bendrieji matomi programėlėje; programėlėje pakeisti bendrieji perimami Toolkit, kai
-vejapjovė kitą kartą atsiunčia savo žemėlapį.
+**Išsaugant paklausiama, kur įrašyti pakeitimą** *(v2.8.5)*: **Atnaujinti nurodytas zonas** — pasirinktos zonos gauna naujas reikšmes
+kaip savo individualius nustatymus; **Bendrasis** — naujas reikšmes gauna bendrieji nustatymai, o VISŲ zonų individualūs nustatymai
+išvalomi; **Palikti individualius nustatymus** — naujas reikšmes gauna bendrieji nustatymai, o kiekviena zona pasilieka savo. Įrašomi tik
+tie nustatymai, kuriuos pakeitėte, o tada nuskaitoma, ką vejapjovė atsakė.
+
+**Pjaunant zoną su individualiais nustatymais paklausiama, kaip pjauti** *(v2.8.5)*: kiekvienos zonos savi nustatymai (numatytasis
+pasirinkimas), bendrieji nustatymai (tik šį kartą arba atnaujinant bendruosius) arba keturi rodomi **Vejapjovės nustatymai** (tik šį kartą,
+atnaujinant bendruosius arba paliekant individualius nustatymus).
+
+**Teisingi yra vejapjovės zonų nustatymai** *(v2.8.5)*. Toolkit ir oficiali programėlė skaito ir rašo tą pačią bendrąją
+konfigūraciją ir atskirų zonų konfigūracijas vejapjovėje. Oficialioje programėlėje atliktas pakeitimas Toolkit atsiranda savaime, kai
+vejapjovė kitą kartą atsiunčia savo žemėlapį — įspėjimo apie „nesutapimą“ nebėra. Pakeitimas, laukiantis užimtos vejapjovės, saugomas,
+kol vejapjovė jį priima. **Peilių greitis** išsaugomas vejapjovėje kiekvienai zonai ir pjovimo metu nekeičiamas.
 
 Skirtingus nustatymus turinčios zonos **pjaunamos kartu vienu ėjimu** — kiekviena zona vejapjovėje turi savo
 nustatymus, todėl ėjimo nereikia skaidyti.

@@ -26,15 +26,23 @@ não voltam aos valores antigos e sobrevivem a um navegador novo.
 É a mesma regra que a aplicação oficial usa. Abrange a altura, a velocidade, o ângulo, o padrão, o corte cruzado,
 o espaçamento, o perímetro e as definições de obstáculos.
 
-**Guardar definições globais enquanto algumas zonas estão personalizadas pergunta o que fazer** *(v1.51.7)*:
-**Manter personalizadas** — cada zona mantém apenas os valores que personalizou; todas as outras definições de cada
-zona seguem o novo global. **Substituir zonas** — as definições personalizadas das zonas são eliminadas no
-robô para que todas as zonas usem o global, e uma caixa de resultado mostra o que o robô realmente manteve.
+**Várias zonas selecionadas — cada uma mantém as suas** *(v2.8.5)*: cada definição indica **Personalizado** (a definição própria
+da zona, guardada no robô), **Global** (a zona segue o global) ou **Misto** (as zonas selecionadas diferem — cada uma mantém a sua até
+alterar essa definição). **↺ Usar global** devolve uma definição das zonas selecionadas ao global; pergunta primeiro.
 
-**O Toolkit e a aplicação oficial partilham um único conjunto de definições.** Ambos leem e escrevem a mesma
-configuração global e as configurações por zona no robô, e a última gravação prevalece, zona a zona. Um global guardado
-no Toolkit aparece na aplicação; um global alterado na aplicação é adotado pelo Toolkit da próxima
-vez que o robô enviar o seu mapa.
+**Guardar pergunta para onde vai a alteração** *(v2.8.5)*: **Atualizar zonas indicadas** — as zonas selecionadas recebem os novos
+valores como definições personalizadas; **Global** — o global recebe-os e as definições personalizadas de TODAS as zonas são apagadas;
+**Manter personalizadas** — o global recebe-os e cada zona mantém as suas. Só são gravadas as definições que alterou, e a resposta
+do robô é relida para confirmar.
+
+**Cortar uma zona personalizada pergunta como cortar** *(v2.8.5)*: as definições próprias de cada zona (a predefinição), as definições
+globais (só desta vez, ou atualizar o global) ou as quatro **Definições do robô** apresentadas (só desta vez, atualizar o global ou manter
+as definições personalizadas).
+
+**As definições de zona do robô são a verdade** *(v2.8.5)*. O Toolkit e a aplicação oficial leem e escrevem a mesma
+configuração global e as mesmas configurações por zona no robô. Uma alteração feita na aplicação oficial aparece sozinha no Toolkit da
+próxima vez que o robô enviar o seu mapa — já não há aviso de «desacordo». Uma alteração à espera de um robô ocupado fica guardada
+até o robô a aceitar. A **Velocidade das lâminas** é guardada no robô para cada zona e não é alterada durante um corte.
 
 Zonas com definições diferentes **cortam juntas numa só corrida** — cada zona leva as suas próprias definições
 no robô, por isso a corrida não tem de ser dividida.

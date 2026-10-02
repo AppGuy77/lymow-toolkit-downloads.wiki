@@ -73,7 +73,14 @@ tad asmeņi apstājas. Izmantojot 4G, kamera visu laiku tērē mobilos datus.
 Kamera straumē neatkarīgi no tā, vai pļāvējs ir jūsu mājas **Wi-Fi** tīklā vai laukā ar **4G/mobilo tīklu**.
 
 - Tas **vispirms izmanto Wi-Fi** (bez mobilajiem datiem) un pats pārslēdzas uz 4G, atgriežoties
-  Wi-Fi tajā brīdī, kad pļāvējs tur atkal ir sasniedzams.
+  Wi-Fi tajā brīdī, kad pļāvējs tur atkal ir sasniedzams. *(v2.8.5)* Wi-Fi attēls sākas **caur Toolkit**
+  — tāpat, kā VLC atver pļāvēja kameru — un tam vajadzētu parādīties dažu sekunžu laikā. Tas savienojas vienreiz un
+  paliek: ja atverat tā paša pļāvēja kameru citā ekrānā, attēls pāriet uz to, un pirmajā ekrānā redzams
+  **Citā ekrānā · pieskarieties, lai atgūtu**.
+- **Kad Wi-Fi nevar darboties, tas to pasaka dažos vārdos** *(v2.8.5)*: **WiFi izslēgts**, **WiFi: nav IP** (pļāvēja Wi-Fi
+  tam nepiešķīra adresi) vai **WiFi: IP nav sasniedzams** (Toolkit nesaņem atbildi no šīs adreses). Režīmā **Auto** kamera
+  tad uzreiz pāriet uz 4G. **Iestatījumi → Kamera — signāla līmeņi** rāda katra pļāvēja tīklu: Wi-Fi, kuram tas
+  pieslēdzies, tā adresi un to, vai tā atbild.
 - Statuss **vienmēr pasaka, kurā no tiem esat**, tāpēc jūs zināt, kad tērējat
   mobilos datus. Tālrunī tas ir īss — **🛜** Wi-Fi tīklam, **4G** mobilajam tīklam — nevis gara rinda, kas agrāk aizskrēja pāri ekrāna malai *(v2.7.1)*.
 - **Ārpus mājām vai tad, kad tiešais savienojums neizveidojas, attēls nāk “caur Toolkit”** (v2.1.8): Toolkit
@@ -87,7 +94,15 @@ Kamera straumē neatkarīgi no tā, vai pļāvējs ir jūsu mājas **Wi-Fi** tī
   pilnekrānā un pie katras režģa kameras — viens iestatījums katram pļāvējam, saglabāts serverī, tāpēc tas ir
   vienāds katrā ierīcē, no kuras piesakāties, un vienmēr atgriežas pie jūsu pēdējās izvēles. Pļāvējs, ko nekad
   neesat iestatījis, izmanto Auto.
-- **Signāla līmeņi ir jūsu** (v2.1.5). Pēc noklusējuma attēls atkal pieslēdzas, kad pļāvēja WiFi rāda -70 dBm vai labāku, un Auto pamet WiFi, kad attēls zaudē apmēram pusi kadru. Ja jūsu pļāvējs daļā dārza strādā ar vājāku signālu, atveriet **Iestatījumi → Kamera** un pārvietojiet slīdņus: WiFi atkalpieslēgšanās līmeni (-95 līdz -65 dBm), izvēles minimālo 4G signālu pirms katra 4G mēģinājuma, noteikumu, pēc kura Auto pamet WiFi (zaudētie kadri sekundē vai WiFi signāla līmenis), un līmeni, pie kura Auto atgriežas. Iestatīti katram pļāvējam un saglabāti Toolkit, tāpēc katra ierīce, no kuras pierakstāties, izmanto tos pašus līmeņus un atjauninājums tos saglabā. Tiešraides rinda izvēles laikā rāda pļāvēja pašreizējo signālu.
+- **Signāla līmeņi ir jūsu** (v2.1.5). Pēc noklusējuma attēls atkal pieslēdzas, kad pļāvēja
+  Wi-Fi rāda -70 dBm vai labāku, un Auto pamet Wi-Fi, kad attēls zaudē apmēram pusi kadru.
+  Ja jūsu pļāvējs daļā dārza strādā ar vājāku signālu, atveriet **Iestatījumi → Kamera** un pārvietojiet
+  slīdņus: Wi-Fi atkārtotas pieslēgšanās līmeni (-95 līdz -65 dBm), izvēles minimālo 4G signālu pirms katra
+  4G mēģinājuma, noteikumu, pēc kura Auto pamet Wi-Fi (zaudētie kadri sekundē vai Wi-Fi signāla līmenis),
+  un līmeni, pie kura Auto atgriežas. Tie tiek iestatīti katram pļāvējam un saglabāti Toolkit, tāpēc katra ierīce, no kuras
+  pierakstāties, izmanto tos pašus līmeņus, un atjauninājums tos saglabā. Kamēr izvēlaties, tiešraides rinda rāda pļāvēja
+  pašreizējo signālu. *(v2.8.5)* Auto ievēro šos līmeņus katrā Wi-Fi attēlā — Tālvadībā, kameras logā un katrā
+  režģa rūtiņā —, un režģa rūtiņa, kas izmanto 4G, atgriežas pie Wi-Fi, tiklīdz sasniegts jūsu atgriešanās līmenis.
 
 > ### 📍 Tam, kur instalējat Toolkit, ir nozīme — tikai kamerai
 > Viss pārējais notiek caur mākoni, tāpēc Toolkit var atrasties **jebkurā pastāvīgi ieslēgtā datorā
@@ -99,12 +114,16 @@ Kamera straumē neatkarīgi no tā, vai pļāvējs ir jūsu mājas **Wi-Fi** tī
 
 ### Ja kamera nesākas
 
+- **Rinda zem attēla rāda WiFi: nav IP vai WiFi: IP nav sasniedzams?** Pļāvējs ir pieslēdzies jūsu Wi-Fi, taču tam tur
+  nav strādājošas adreses — bieži vainīgs ir Wi-Fi pastiprinātājs, kas izsniedz pats savas adreses. Pieslēdziet pļāvēja
+  Wi-Fi no jauna oficiālajā lietotnē (vai restartējiet pastiprinātāju); **Iestatījumi → Kamera — signāla līmeņi** rāda
+  adresi, ko tas saņēma.
 - **Wi-Fi kamera vienmēr pārslēdzas uz 4G? Vispirms pārbaudiet sava maršrutētāja multicast iestatījumus.**
-  Wi-Fi attēls ir tiešs savienojums starp jūsu tālruni/datoru un pļāvēju, un tie atrod viens otru,
+  Wi-Fi attēla pēdējais mēģinājums ir tiešs savienojums starp jūsu tālruni/datoru un pļāvēju, un tie atrod viens otru,
   izmantojot multicast. Ieslēdziet **multicast routing** (LAN → IPTV) *un* **IGMP Snooping**
   (Wireless → Professional). Ja kaut viens no tiem ir izslēgts, Wi-Fi kamera nekad nevar savienoties — ne
-  Toolkit, *ne* oficiālajā Lymow lietotnē — kamēr 4G turpina strādāt. Sk.
-  **[Problēmu novēršana](Troubleshooting-lv)** par pārbaudītu piemēru.
+  Toolkit, *ne* oficiālajā Lymow lietotnē —, kamēr 4G turpina strādāt. Pārbaudītu piemēru skatiet sadaļā
+  **[Problēmu novēršana](Troubleshooting-lv)**.
 - Pļāvējam jābūt **nomodā**. Kamera, kas ziņo “starting…” un nekad nepienāk, visbiežāk
   ir pļāvējs, kas guļ vai ir stacijā ar neieslēgtu kameru — pamodiniet to un mēģiniet ar pļāvēju
   nost no stacijas.
@@ -204,13 +223,17 @@ Pieejams arī oficiālajā lietotnē, tāpēc šie ir īsti pļāvēja iestatīj
 - **4G / mobilā tīkla rezerves savienojums** — ieslēdziet vai izslēdziet pļāvēja mobilā tīkla savienojumu.
 - **Gaisma** — apaļā 💡 poga uz kameras ieslēdz vai izslēdz gaismas. Tā rāda to, ko ziņo
   **pats pļāvējs**: jūsu pieskāriens tiek turēts, līdz pļāvēja paša vēlākais ziņojums tam piekrīt, un, ja
-  pļāvējs komandu nomet, Toolkit to sūta atkārtoti, līdz trim reizēm, pirms rāda pļāvēja
+  pļāvējs komandu pazaudē, Toolkit to sūta atkārtoti, līdz trim reizēm, pirms rāda pļāvēja
   stāvokli un pasaka to notikumu žurnālā. Ātri pieskārieni beidzas tur, kur palika jūsu pēdējais pieskāriens, un poga
   pulsē, kamēr komanda ir ceļā. Poga ar pārtrauktu līniju nozīmē, ka pļāvējs vēl nav ziņojis par savu gaismu
   un tam tiek jautāts. **Kamēr pļāvējs uzlādējas stacijā, tas savu gaismu tur izslēgtu**, tāpēc
   pieskāriens tad atbild «Uzlādes laikā gaismas paliek izslēgtas», nevis sūta komandu; statusā «Gaida», pļaujot
   un tālvadībā gaisma darbojas. Pļāvējs pats ieslēdz gaismu katrā braucienā atpakaļ uz
   staciju; Toolkit to nekad neizslēdz — pļāvējam tā vajadzīga, lai redzētu staciju. *(v2.7)*
+  *(v2.8.5)* Pļāvējs ziņo savu gaismu kā spilgtumu — zems, vidējs un augsts nozīmē, ka tā ir **ieslēgta** (novietojiet
+  kursoru virs 💡, lai redzētu, kurš). Naktī, laika logā **Naktī braukt ar gaismām**, pļāvējs tālvadībā pats ieslēdz
+  gaismu un, izejot no tālvadības, atkal to izslēdz; 💡 tam seko, un, tiklīdz pļāvējs ir pieņēmis jūsu pieskārienu,
+  Toolkit nekad nesūta komandu pret to, ko pļāvējs pēc tam ar gaismu dara pats.
 
 Tā pati poga atrodas blakus pļāvēja statusam **[Pārskatā](Overview-Tab-lv)**. Par gaismām
 pēc grafika skatiet **Naktī braukt ar gaismām** sadaļā **[Iestatījumi](Settings-Tab-lv)** — šis grafiks

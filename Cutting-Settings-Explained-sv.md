@@ -26,15 +26,23 @@ de studsar inte tillbaka till gamla värden, och de överlever en ny webbläsare
 Det är samma regel som den officiella appen använder. Den gäller höjd, hastighet, vinkel, mönster, korsklippning,
 banavstånd, kant och hinderinställningar.
 
-**Om du sparar globala inställningar medan vissa zoner är anpassade får du frågan vad som ska göras** *(v1.51.7)*:
-**Behåll anpassade** — varje zon behåller bara de värden den anpassat; alla andra inställningar på varje
-zon följer det nya globala. **Skriv över zoner** — zonernas anpassade inställningar raderas på
-klipparen så att alla zoner använder det globala, och en resultatruta visar vad klipparen faktiskt behöll.
+**Flera zoner markerade — var och en behåller sina egna** *(v2.8.5)*: varje inställning visar **Anpassad** (zonens egen, sparad på
+klipparen), **Global** (zonen följer den globala) eller **Blandad** (de markerade zonerna skiljer sig åt — var och en behåller sin egen tills
+du ändrar den inställningen). **↺ Använd global** sätter tillbaka en inställning för de markerade zonerna till den globala; den frågar först.
 
-**Toolkit och den officiella appen delar en enda uppsättning inställningar.** Båda läser och skriver samma
-globala konfiguration och konfigurationer per zon på klipparen, och den senaste sparningen vinner, per zon. Ett globalt värde som sparas
-i Toolkit visas i appen; ett globalt värde som ändras i appen plockas upp av Toolkit nästa
-gång klipparen skickar sin karta.
+**När du sparar får du frågan vart ändringen ska** *(v2.8.5)*: **Uppdatera valda zoner** — de markerade zonerna får de nya värdena som
+sina anpassade inställningar; **Global** — de globala inställningarna får dem och ALLA zoners anpassade inställningar rensas;
+**Behåll anpassade inställningar** — de globala inställningarna får dem, och varje zon behåller sina egna. Bara de inställningar du ändrat skrivs,
+och klipparens svar läses tillbaka.
+
+**När du klipper en anpassad zon får du frågan hur den ska klippas** *(v2.8.5)*: varje zons egna inställningar (standard), de globala
+inställningarna (bara den här gången, eller uppdatera de globala) eller de fyra inställningarna under **Klipparinställningar** som visas (bara den
+här gången, uppdatera de globala eller behåll de anpassade inställningarna).
+
+**Klipparens zoninställningar är det som gäller** *(v2.8.5)*. Toolkit och den officiella appen läser och skriver samma
+globala konfiguration och konfigurationer per zon på klipparen. En ändring som görs i den officiella appen syns i Toolkit av sig själv
+nästa gång klipparen skickar sin karta — det finns ingen varning om att de är ”oense” längre. En ändring som väntar på en upptagen
+klippare sparas tills klipparen tar emot den. **Knivhastighet** sparas på klipparen för varje zon och ändras inte under en klippning.
 
 Zoner med olika inställningar **klipps tillsammans i en och samma körning** — varje zon bär sina egna inställningar
 på klipparen, så körningen behöver inte delas upp.

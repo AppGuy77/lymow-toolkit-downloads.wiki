@@ -26,15 +26,25 @@ neskočia späť na staré hodnoty a prežijú aj čerstvý prehliadač.
 To isté pravidlo používa aj oficiálna aplikácia. Vzťahuje sa na výšku, rýchlosť, uhol, vzor, krížové kosenie,
 rozostup, obvod a nastavenia prekážok.
 
-**Uloženie globálnych nastavení, kým sú niektoré zóny prispôsobené, sa spýta, čo urobiť** *(v1.51.7)*:
-**Ponechať vlastné** — každá zóna si ponechá iba hodnoty, ktoré si prispôsobila; každé iné nastavenie v každej
-zóne sa riadi novým globálnym. **Prepísať zóny** — vlastné nastavenia zón sa v kosačke vymažú, takže
-všetky zóny použijú globálne, a okno s výsledkom ukáže, čo si kosačka naozaj ponechala.
+**Vybraných je viac zón — každá si ponechá svoje** *(v2.8.5)*: pri každom nastavení je uvedené **Vlastné** (vlastné
+nastavenie zóny, uložené v kosačke), **Globálne** (zóna sa riadi globálnym) alebo **Rôzne** (vybrané zóny sa líšia — každá
+si ponechá svoje, kým toto nastavenie nezmeníte). **↺ Použiť globálne** vráti jedno nastavenie vybraných zón na globálne;
+predtým sa spýta.
 
-**Toolkit a oficiálna aplikácia zdieľajú jednu sadu nastavení.** Obe čítajú a zapisujú tú istú
-globálnu konfiguráciu a konfigurácie jednotlivých zón v kosačke a posledné uloženie vyhráva, pre každú zónu. Globálne uložené
-v Toolkite sa zobrazí v aplikácii; globálne zmenené v aplikácii Toolkit prevezme pri nasledujúcom
-odoslaní mapy z kosačky.
+**Uloženie sa spýta, kam zmena pôjde** *(v2.8.5)*: **Aktualizovať vybrané zóny** — vybrané zóny dostanú nové hodnoty
+ako svoje vlastné nastavenia; **Globálne** — dostane ich globálne nastavenie a vlastné nastavenia KAŽDEJ zóny sa vymažú;
+**Ponechať vlastné nastavenia** — dostane ich globálne nastavenie, každá zóna si ponechá svoje. Zapíšu sa iba nastavenia,
+ktoré ste zmenili, a odpoveď kosačky sa spätne načíta.
+
+**Kosenie prispôsobenej zóny sa spýta, ako kosiť** *(v2.8.5)*: vlastné nastavenia každej zóny (predvolené), globálne
+nastavenia (len tentoraz, alebo aktualizovať globálne) alebo štyri zobrazené **Nastavenia kosačky** (len tentoraz,
+aktualizovať globálne, alebo ponechať vlastné nastavenia).
+
+**Rozhodujú nastavenia zón v kosačke** *(v2.8.5)*. Toolkit aj oficiálna aplikácia čítajú a zapisujú tú istú
+globálnu konfiguráciu a konfigurácie jednotlivých zón v kosačke. Zmena urobená v oficiálnej aplikácii sa v Toolkite
+zobrazí sama, keď kosačka nabudúce pošle svoju mapu — upozornenie na „nezhodu“ už neexistuje. Zmena, ktorá čaká na
+zaneprázdnenú kosačku, sa uchová, kým ju kosačka neprevezme. **Rýchlosť nožov** sa ukladá v kosačke pre každú zónu
+a počas kosenia sa nemení.
 
 Zóny s odlišnými nastaveniami **kosia spolu v jednom behu** — každá zóna nesie svoje vlastné nastavenia
 v kosačke, takže beh netreba deliť.

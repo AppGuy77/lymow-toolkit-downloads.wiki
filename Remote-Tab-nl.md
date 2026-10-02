@@ -73,7 +73,14 @@ De **rijsnelheid** pas je direct aan in het tabblad Afstandsbediening.
 De camera streamt of de maaier nu op je **WiFi** thuis zit of buiten op **4G/mobiel** is.
 
 - Hij **gebruikt eerst WiFi** (geen mobiele data) en valt zelf terug op 4G, en schakelt weer
-  terug naar WiFi zodra de maaier daar weer bereikbaar is.
+  terug naar WiFi zodra de maaier daar weer bereikbaar is. *(v2.8.5)* Het WiFi-beeld start **via de Toolkit**
+  — zoals VLC de camera van de maaier opent — en hoort binnen een paar seconden te verschijnen. Het verbindt één keer
+  en blijft staan: open je de camera van dezelfde maaier op een ander scherm, dan neemt dat scherm het over, en het
+  eerste scherm meldt **Op een ander scherm · tik om terug te halen**.
+- **Als WiFi niet kan werken, zegt hij dat in een paar woorden** *(v2.8.5)*: **WiFi uit**, **WiFi: geen IP** (de WiFi
+  van de maaier gaf hem geen adres) of **WiFi: IP onbereikbaar** (het adres geeft de Toolkit geen antwoord). Op **Auto**
+  gaat de camera dan meteen naar 4G. **Instellingen → Camera — signaalniveaus** toont het netwerk van elke maaier: met
+  welk WiFi-netwerk hij verbonden is, zijn adres, en of hij antwoordt.
 - De status **zegt altijd welke van de twee je gebruikt**, zodat je weet wanneer je mobiele data verbruikt. Op een telefoon is dat kort — **🛜** voor Wi-Fi, **4G** voor mobiel — in plaats van een lange regel die vroeger van de rand van het scherm liep *(v2.7.1)*.
 - **Buitenshuis, of als de directe verbinding niet tot stand komt, komt het beeld "via Toolkit"** (v2.1.8): de
   Toolkit haalt het camerabeeld van de maaier op via je thuisnetwerk en geeft het aan je door over zijn eigen
@@ -86,7 +93,15 @@ De camera streamt of de maaier nu op je **WiFi** thuis zit of buiten op **4G/mob
   volledig scherm en bij elke camera in het raster — één instelling per maaier, opgeslagen op de server, dus
   dezelfde op elk apparaat waarmee je je aanmeldt, en altijd weer je laatste keuze. Een maaier die je nooit
   hebt ingesteld gebruikt Auto.
-- **De signaalniveaus zijn van u** (v2.1.5). Standaard verbindt het beeld opnieuw zodra de wifi van de maaier -70 dBm of beter meldt, en verlaat Auto wifi wanneer het beeld ongeveer de helft van zijn beelden verliest. Werkt uw maaier in een deel van de tuin met een zwakker signaal, open dan **Instellingen → Camera** en verschuif de regelaars: het wifi-herverbindingsniveau (-95 tot -65 dBm), een optioneel minimum 4G-signaal vóór elke 4G-poging, de regel waarmee Auto wifi verlaat (verloren beelden per seconde of een wifi-signaalniveau) en het niveau waarop Auto terugkeert. Per maaier ingesteld en op de Toolkit opgeslagen, zodat elk apparaat waarop u zich aanmeldt dezelfde niveaus gebruikt en een update ze bewaart. Een live regel toont het huidige signaal van de maaier terwijl u kiest.
+- **De signaalniveaus bepaal je zelf** (v2.1.5). Standaard verbindt het beeld opnieuw zodra de WiFi van de maaier
+  -70 dBm of beter meldt, en verlaat Auto de WiFi als het beeld ongeveer de helft van zijn beelden verliest.
+  Werkt je maaier in een deel van de tuin met een zwakker signaal, open dan **Instellingen → Camera** en verschuif
+  de schuifregelaars: het WiFi-herverbindingsniveau (-95 tot -65 dBm), een optioneel minimaal 4G-signaal vóór elke
+  nieuwe 4G-poging, de regel waarmee Auto de WiFi verlaat (verloren beelden per seconde, of een WiFi-signaalniveau)
+  en het niveau waarop Auto terugkeert. Per maaier ingesteld en op de Toolkit opgeslagen, zodat elk apparaat waarop je
+  je aanmeldt dezelfde niveaus gebruikt en een update ze bewaart. Een live regel toont het huidige signaal van de maaier
+  terwijl je kiest. *(v2.8.5)* Auto volgt deze niveaus bij elk WiFi-beeld — de Afstandsbediening, het cameravenster en
+  elke tegel in het raster — en een rastertegel op 4G komt terug naar WiFi op jouw terugkeerniveau.
 
 > ### 📍 Waar je de Toolkit installeert maakt uit — alleen voor de camera
 > Al het andere loopt via de cloud, dus de Toolkit kan op **elke altijd-aan computer
@@ -98,8 +113,12 @@ De camera streamt of de maaier nu op je **WiFi** thuis zit of buiten op **4G/mob
 
 ### Als de camera niet start
 
-- **Valt de WiFi-camera altijd terug op 4G? Controleer eerst de multicast-instellingen van je router.** Het
-  WiFi-beeld is een directe verbinding tussen je telefoon/pc en de maaier, en ze vinden elkaar
+- **Staat er onder het beeld WiFi: geen IP of WiFi: IP onbereikbaar?** De maaier is met je WiFi verbonden, maar heeft
+  daarop geen werkend adres — vaak een WiFi-versterker (repeater) die zijn eigen adressen uitdeelt. Verbind de WiFi van
+  de maaier opnieuw in de officiële app (of herstart de versterker); **Instellingen → Camera — signaalniveaus** toont
+  het adres dat hij kreeg.
+- **Valt de WiFi-camera altijd terug op 4G? Controleer eerst de multicast-instellingen van je router.** De
+  laatste poging van het WiFi-beeld is een directe verbinding tussen je telefoon/pc en de maaier, en ze vinden elkaar
   via multicast. Zet **multicast routing** (LAN → IPTV) *en* **IGMP Snooping**
   (Wireless → Professional) AAN. Staat een van beide uit, dan kan de WiFi-camera nooit verbinden — in de
   Toolkit *én* in de officiële Lymow-app — terwijl 4G blijft werken. Zie
@@ -207,6 +226,10 @@ Zitten ook in de officiële app, dus dit zijn echte maaierinstellingen:
   tik antwoordt dan „Lampen blijven uit tijdens het opladen” in plaats van de opdracht te sturen; bij Wachten, tijdens het
   maaien en in de afstandsbediening werkt de lamp. De maaier zet op elke rit terug naar het laadstation zelf zijn lamp aan;
   de Toolkit zet die nooit uit — de maaier heeft hem nodig om het laadstation te zien. *(v2.7)*
+  *(v2.8.5)* De maaier meldt zijn lamp als een helderheid — laag, middel en hoog betekenen allemaal **aan** (houd de muis
+  boven de 💡 om te zien welke). 's Nachts, binnen zijn venster voor **'s Nachts rijden met verlichting**, zet de maaier
+  in de afstandsbediening zelf zijn lamp aan en weer uit zodra hij de afstandsbediening verlaat; de 💡 volgt hem, en zodra
+  de maaier je tik heeft aangenomen, wordt wat hij daarna met de lamp doet nooit meer tegen hem in teruggedraaid.
 
 Dezelfde knop zit naast de status van de maaier op het **[Overzicht](Overview-Tab-nl)**. Voor verlichting
 op een timer, zie **'s Nachts rijden met verlichting** in **[Instellingen](Settings-Tab-nl)** — dat schema wordt

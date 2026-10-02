@@ -40,10 +40,14 @@ Les **mêmes messages courts** que le canal Home Assistant, depuis la même list
 notifications → Choisir…** ouvre chaque message avec son propre interrupteur et un bouton **Tester**. **Envoyer
 un test** sur la page envoie un test à chaque téléphone de la liste et rapporte ce que chacun a répondu.
 
-**La façon dont une tâche s'est terminée** vient du propre rapport de fin de tâche de la tondeuse *(v2.8.1)* : **Tâche terminée** seulement quand la
-tondeuse indique qu'elle l'a achevée, **Tâche annulée** quand elle a été annulée, **Fin de la tâche** quand la tondeuse n'a remis aucun rapport.
-**Retour pour recharger** n'est envoyé que lorsque la tondeuse est à son propre niveau de batterie de retour ; un retour à la station après une
-annulation ou à cause de la pluie est un simple **Retour à la station**.
+**Les messages envoyés** *(v2.8.5)* : **Tonte démarrée** (avec les zones en cours de tonte), **Zone terminée** (avec le nom de la zone),
+**un seul message par retour à la station**, dès que son issue est connue — *Retour à la station pour charger — tâche restante* (une
+pause de recharge ; « ne reprendra pas d'elle-même » quand elle ne repartira pas seule), *— tâche terminée*, *— tâche annulée* ou
+*— fin de la tâche à N %* — **Reprise de la tâche**, les erreurs et avertissements, les actions manuelles requises, et **Charge complète**.
+**Tâche terminée** uniquement quand la tâche est vraiment terminée (la progression propre à la tondeuse a atteint la fin) ;
+sinon **Fin de la tâche à N % — inachevée**. Les propres messages de Lymow pour les mêmes événements ne sont pas répétés.
+**En pause**, **Arrêtée dans le jardin**, **Erreur effacée**, **Toolkit mis à jour** et **Multi-passes** (passe terminée) ont été
+désactivés une seule fois, lors du passage à la v2.8.5 — réactivez ceux que vous voulez dans **Quelles notifications**.
 
 ## Messages propres à Lymow *(v2.8.1)*
 

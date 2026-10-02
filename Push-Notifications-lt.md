@@ -39,10 +39,14 @@ kanalas įsijungia.
 pranešimai → Pasirinkti…** atveria kiekvieną žinutę su savu įjungimo / išjungimo jungikliu ir mygtuku **Bandyti**. **Siųsti
 testą** puslapyje išsiunčia po vieną bandomąją žinutę į kiekvieną sąrašo telefoną ir praneša, ką kiekvienas atsakė.
 
-**Kaip baigėsi užduotis**, nustatoma pagal pačios vejapjovės užduoties pabaigos ataskaitą *(v2.8.1)*: **Užduotis baigta** — tik kai
-vejapjovė praneša, kad ją užbaigė, **Užduotis atšaukta** — kai ji buvo atšaukta, **Užduotis pasibaigė** — kai vejapjovė ataskaitos nepateikė.
-**Grįžta įsikrauti** siunčiama tik tada, kai vejapjovės akumuliatorius pasiekė jos pačios grįžimo lygį; kelionė namo po
-atšaukimo ar dėl lietaus yra paprastas **Grįžta į stotelę**.
+**Rinkinys** *(v2.8.5)*: **Pjovimas pradėtas** (su zonomis, kurias ji pjauna), **Zona baigta** (su zonos pavadinimu),
+**viena žinutė kiekvienai kelionei į stotelę**, kai paaiškėja jos baigtis — *Grįžta į stotelę įsikrauti — užduotis nebaigta* (įkrovimo
+pertrauka; „savaime nebus tęsiama“, kai ji pati nebegrįš dirbti), *— užduotis baigta*, *— užduotis atšaukta* arba
+*— užduotis pasibaigė ties N %* — **Tęsiama užduotis**, klaidos ir įspėjimai, reikalingi rankiniai veiksmai ir **Visiškai įkrauta**.
+**Užduotis baigta** — tik tada, kai užduotis tikrai baigta (pačios vejapjovės progresas pasiekė pabaigą); kitu atveju **Užduotis
+pasibaigė ties N % — nebaigta**. Pačios Lymow žinutės apie tuos pačius įvykius nekartojamos. **Pristabdyta**, **Sustojo
+kieme**, **Klaida pašalinta**, **Toolkit atnaujintas** ir **Kelių praėjimų pjovimas** v2.8.5 versijoje buvo vieną kartą išjungti — bet kurį
+iš jų galite vėl įjungti skiltyje **Kurie pranešimai**.
 
 ## Pačios Lymow žinutės *(v2.8.1)*
 

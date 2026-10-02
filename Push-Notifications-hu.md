@@ -40,10 +40,15 @@ a csatorna bekapcsol.
 értesítések → Válasszon…** minden üzenetet megnyit saját be/ki kapcsolóval és **Teszt** gombbal. Az oldalon a **Teszt
 küldése** egy tesztet küld a lista minden telefonjára, és jelenti, mit válaszolt mindegyik.
 
-**Hogy hogyan ért véget egy feladat**, azt a fűnyíró saját feladatzáró jelentése dönti el *(v2.8.1)*: **Feladat befejezve** csak
-akkor, ha a fűnyíró azt jelenti, hogy befejezte, **Feladat megszakítva**, ha megszakították, **Feladat véget ért**, ha a fűnyíró
-nem küldött jelentést. A **Dokkolás töltéshez** csak akkor megy ki, ha a fűnyíró akkumulátora a saját visszatérési szintjén van;
-a megszakítás utáni vagy eső miatti hazaút egyszerű **Dokkolás**.
+**Az üzenetek** *(v2.8.5)*: **Nyírás elindítva** (azokkal a zónákkal, amelyeket nyír), **Zóna befejezve** (a zóna
+nevével), **minden hazaútról egyetlen üzenet**, amint kiderül, mi lett az eredménye —
+*Visszatérés a töltőállomásra tölteni — a feladat még hátravan* (töltési szünet; „magától nem folytatódik”, ha a
+fűnyíró nem indul ki újra magától), *— feladat befejezve*, *— feladat megszakítva* vagy *— a feladat N%-nál véget
+ért* —, **Feladat folytatása**, hibák és figyelmeztetések, kézi beavatkozás szükséges, valamint **Teljesen feltöltve**.
+**Feladat befejezve** csak akkor, ha a feladat valóban befejeződött (a fűnyíró saját előrehaladása elérte a végét);
+egyébként **A feladat N%-nál véget ért — befejezetlen**. A Lymow ugyanezekről az eseményekről szóló saját üzenetei nem ismétlődnek meg. A **Szüneteltetve**, a
+**Megállt az udvaron**, a **Hiba törölve**, a **Toolkit frissítve** és a **Többmenetes** (menet kész) értesítést a
+v2.8.5 egyszer kikapcsolta — bármelyiket újra bekapcsolhatja a **Mely értesítések** alatt.
 
 ## A Lymow saját üzenetei *(v2.8.1)*
 

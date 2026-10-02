@@ -26,15 +26,23 @@ no vuelven a valores antiguos y sobreviven a un navegador nuevo.
 Es la misma regla que usa la aplicación oficial. Abarca altura, velocidad, ángulo, patrón, corte cruzado,
 separación, perímetro y ajustes de obstáculos.
 
-**Guardar ajustes globales cuando algunas zonas están personalizadas te pregunta qué hacer** *(v1.51.7)*:
-**Mantener personalizados** — cada zona conserva solo los valores que personalizó; todos los demás ajustes de cada
-zona siguen al nuevo global. **Sobrescribir zonas** — los ajustes personalizados de las zonas se borran en el
-robot para que todas las zonas usen el global, y un cuadro de resultado muestra lo que el robot conservó de verdad.
+**Varias zonas seleccionadas — cada una conserva lo suyo** *(v2.8.5)*: cada ajuste indica **Personalizado** (el propio de la zona, guardado en
+el robot), **Global** (la zona sigue al global) o **Mixto** (las zonas seleccionadas difieren — cada una conserva el suyo hasta que
+cambies ese ajuste). **↺ Usar global** devuelve un ajuste de las zonas seleccionadas al global; antes te pregunta.
 
-**El Toolkit y la aplicación oficial comparten un mismo conjunto de ajustes.** Ambos leen y escriben la misma
-configuración global y las configuraciones por zona del robot, y gana el último guardado, por zona. Un global guardado
-en el Toolkit aparece en la aplicación; un global cambiado en la aplicación lo recoge el Toolkit la próxima
-vez que el robot envía su mapa.
+**Guardar te pregunta adónde va el cambio** *(v2.8.5)*: **Actualizar zonas indicadas** — las zonas seleccionadas reciben los nuevos valores como
+sus ajustes personalizados; **Global** — el global los recibe y se borran los ajustes personalizados de TODAS las zonas; **Mantener personalizados** — el global
+los recibe y cada zona conserva los suyos. Solo se escriben los ajustes que cambiaste, y se vuelve a leer la
+respuesta del robot.
+
+**Cortar una zona personalizada te pregunta cómo cortar** *(v2.8.5)*: con los ajustes propios de cada zona (lo predeterminado), con los Ajustes globales
+(solo esta vez, o actualizando el global) o con los cuatro **Ajustes del robot** que se muestran (solo esta vez, actualizando el global o manteniendo
+los ajustes personalizados).
+
+**Los ajustes de zona del robot son la única fuente de verdad** *(v2.8.5)*. El Toolkit y la aplicación oficial leen y escriben la misma
+configuración global y las mismas configuraciones por zona del robot. Un cambio hecho en la aplicación oficial aparece por sí solo en el Toolkit la
+próxima vez que el robot envía su mapa — ya no hay ningún aviso de «discrepancia». Un cambio que espera a un robot ocupado se conserva
+hasta que el robot lo acepta. La **Velocidad de las cuchillas** se guarda en el robot para cada zona y no se cambia durante un corte.
 
 Las zonas con ajustes distintos **se cortan juntas en una sola ejecución**: cada zona lleva sus propios ajustes
 en el robot, así que la ejecución no tiene que dividirse.

@@ -26,15 +26,23 @@ they don't bounce back to old values, and they survive a fresh browser.
 That's the same rule the official app uses. It covers height, speed, angle, pattern, cross-cut,
 spacing, perimeter, and obstacle settings.
 
-**Saving global settings while some zones are customized asks what to do** *(v1.51.7)*:
-**Keep custom** — each zone keeps only the values it customized; every other setting on every
-zone follows the new global. **Override zones** — the zones' custom settings are deleted on the
-mower so all zones use the global, and a result box shows what the mower actually kept.
+**Several zones selected — each keeps its own** *(v2.8.5)*: every setting says **Custom** (the zone's own, saved on
+the mower), **Global** (the zone follows the global) or **Mixed** (the selected zones differ — each keeps its own until
+you change that setting). **↺ Use global** puts one setting of the selected zones back to the global; it asks first.
 
-**The Toolkit and the official app share one set of settings.** Both read and write the same
-global config and per-zone configs on the mower, and the last save wins, per zone. A global saved
-in the Toolkit shows in the app; a global changed in the app is picked up by the Toolkit the next
-time the mower sends its map.
+**Saving asks where the change goes** *(v2.8.5)*: **Update specified zones** — the selected zones get the new values as
+their custom settings; **Global** — the global gets them and EVERY zone's custom settings are cleared; **Keep custom
+settings** — the global gets them, every zone keeps its own. Only the settings you changed are written, and the mower's
+answer is read back.
+
+**Mowing a customized zone asks how to cut** *(v2.8.5)*: each zone's own settings (the default), the Global settings
+(just this time, or update the global), or the four **Mower settings** shown (just this time, update the global, or keep
+the custom settings).
+
+**The mower's zone settings are the truth** *(v2.8.5)*. The Toolkit and the official app read and write the same
+global config and per-zone configs on the mower. A change made in the official app shows in the Toolkit by itself the
+next time the mower sends its map — there is no "disagree" warning any more. A change waiting for a busy mower is kept
+until the mower takes it. **Blade speed** is saved on the mower for each zone and is not changed during a mow.
 
 Zones with different settings **mow together in one run** — each zone carries its own settings
 on the mower, so the run doesn't have to be split up.

@@ -40,10 +40,16 @@ Die **gleichen kurzen Nachrichten** wie beim Kanal über Home Assistant, aus der
 Benachrichtigungen → Auswählen…** öffnet jede Nachricht mit eigenem Ein/Aus-Schalter und einer Schaltfläche **Test**. **Test
 senden** auf der Seite schickt einen Test an jedes Handy in der Liste und meldet, was jedes geantwortet hat.
 
-**Wie ein Auftrag geendet hat**, ergibt sich aus dem eigenen Abschlussbericht des Mähers *(v2.8.1)*: **Auftrag abgeschlossen** nur, wenn der
-Mäher meldet, dass er fertig ist, **Auftrag abgebrochen**, wenn er abgebrochen wurde, **Auftrag beendet**, wenn der Mäher keinen Bericht
-geschickt hat. **Docken zum Nachladen** wird nur gesendet, wenn der Akku des Mähers auf seinem eigenen Rückkehr-Wert steht; eine
-Heimfahrt nach einem Abbruch oder wegen Regen ist schlicht **Docken**.
+**Die Benachrichtigungen** *(v2.8.5)*: **Mähvorgang gestartet** (mit den Zonen, die gemäht werden), **Zone abgeschlossen**
+(mit dem Namen der Zone), **eine Meldung pro Fahrt zur Ladestation**, sobald feststeht, wie sie ausgeht — *Kehrt zum Laden
+zur Ladestation zurück — Auftrag noch offen* (eine Ladepause; „wird nicht von selbst fortgesetzt“, wenn er nicht von selbst
+wieder hinausfährt), *— Auftrag abgeschlossen*, *— Auftrag abgebrochen* oder *— Auftrag bei N % beendet* —, **Auftrag wird
+fortgesetzt**, Fehler und Warnungen, manuelles Eingreifen nötig und **Vollständig geladen**. **Auftrag abgeschlossen**
+nur, wenn der Auftrag wirklich abgeschlossen ist (der eigene Fortschritt des Mähers hat das Ende erreicht); sonst
+**Auftrag bei N % beendet — nicht abgeschlossen**. Lymows eigene Nachrichten zu denselben Ereignissen werden nicht
+wiederholt. **Pausiert**, **Im Garten stehengeblieben**, **Fehler gelöscht**, **Toolkit aktualisiert** und
+**Mehrfach-Durchgang** wurden in v2.8.5 einmalig ausgeschaltet — jede davon kannst du unter **Welche Benachrichtigungen**
+wieder einschalten.
 
 ## Lymows eigene Nachrichten *(v2.8.1)*
 

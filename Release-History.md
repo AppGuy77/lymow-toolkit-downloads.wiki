@@ -1,5 +1,22 @@
 # Release History
 
+## v2.8.5 — 2026-10-01
+
+**The camera should start about as fast as the official app.** The Wi-Fi picture starts through the Toolkit and should
+appear in a few seconds; it should no longer keep reconnecting, and opening it on another screen takes it over. A mower
+whose Wi-Fi gave it no working address goes straight to 4G on Auto, the line under the picture says why in a few words,
+and Settings → Camera shows each mower's network; Auto follows your Camera levels on every Wi-Fi picture. **Every
+control should act on the mower it shows** — with the camera window open on another mower, the Remote's picture,
+buttons, 💡 and blades stay on the Remote's mower — and the camera's mini-map shows the camera's own mower. **The 💡
+should show the light as it is**, including the light the mower turns on by itself at night in remote control. **Each
+zone keeps its own settings, and the mower's are the truth:** saving asks Update specified zones, Global or Keep custom
+settings; mowing a customized zone asks how to cut; a change made in the official app shows by itself; blade speed is
+saved on the mower per zone; **Schedule with specified settings** uses the schedule's settings for that mow. **Mowing
+data should match the mower** for every mower — the last finished mow, progress and time left — and **Job complete**
+only when it is. **Notifications:** one message per trip to the dock, with the zones being mowed. See
+**[Remote Tab](Remote-Tab)**, **[Cutting Settings Explained](Cutting-Settings-Explained)** and
+**[Push Notifications](Push-Notifications)**.
+
 ## v2.8.4 — 2026-09-29
 
 **Every language should be as fast as English.** In any language other than English the Toolkit could be very slow

@@ -78,7 +78,14 @@ knivknapparna.
 Kameran strömmar oavsett om klipparen är på ditt **Wi-Fi** hemma eller ute på **4G/mobildata**.
 
 - Den **använder Wi-Fi först** (ingen mobildata) och går över till 4G på egen hand, och byter tillbaka
-  till Wi-Fi så fort klipparen går att nå där igen.
+  till Wi-Fi så fort klipparen går att nå där igen. *(v2.8.5)* Wi-Fi-bilden startar **via Toolkit**
+  — på samma sätt som VLC öppnar klipparens kamera — och bör synas inom några sekunder. Den ansluter en gång och ligger
+  kvar: öppnar du samma klippares kamera på en annan skärm tar den skärmen över, och den första skärmen visar
+  **På en annan skärm · tryck för att ta tillbaka**.
+- **När Wi-Fi inte kan fungera säger den det med några få ord** *(v2.8.5)*: **WiFi av**, **WiFi: ingen IP** (klipparens Wi-Fi
+  gav den ingen adress) eller **WiFi: IP nås inte** (adressen svarar inte Toolkit). På **Auto** går kameran
+  då direkt över till 4G. **Inställningar → Kamera — signalnivåer** visar varje klippares nätverk: Wi-Fi-nätverket den anslöt till,
+  dess adress och om den svarar.
 - Statusen **talar alltid om vilken du är på**, så att du vet när du förbrukar mobildata. På en
   telefon är den kort — **🛜** för Wi-Fi, **4G** för mobildata — i stället för en lång rad som förr
   gick ut över skärmens kant *(v2.7.1)*.
@@ -92,7 +99,15 @@ Kameran strömmar oavsett om klipparen är på ditt **Wi-Fi** hemma eller ute p�
   eller välj **4G** om din klippare bara någonsin kör på mobildata. Det finns i båda kameravyerna, i helskärm
   och på varje kamera i rutnätet — en inställning per klippare, sparad på servern, så den är densamma på varje
   enhet du loggar in från och alltid återgår till ditt senaste val. En klippare du aldrig ställt in använder Auto.
-- **Signalnivåerna är dina** (v2.1.5). Som standard återansluter bilden när robotens WiFi visar -70 dBm eller bättre, och Auto lämnar WiFi när bilden tappar ungefär hälften av sina bilder. Om din robot arbetar med svagare signal i en del av trädgården, öppna **Inställningar → Kamera** och flytta reglagen: WiFi-återanslutningsnivån (-95 till -65 dBm), en valfri lägsta 4G-signal före varje 4G-försök, regeln Auto använder för att lämna WiFi (tappade bilder per sekund eller en WiFi-signalnivå) och nivån där Auto återgår. Satta per robot och sparade på Toolkit, så alla enheter du loggar in från använder samma nivåer och en uppdatering behåller dem. En liverad visar robotens aktuella signal medan du väljer.
+- **Signalnivåerna är dina** (v2.1.5). Som standard återansluter bilden när klipparens
+  Wi-Fi visar -70 dBm eller bättre, och Auto lämnar Wi-Fi när bilden tappar ungefär hälften av sina bilder.
+  Om din klippare arbetar med svagare signal i en del av trädgården, öppna **Inställningar → Kamera** och flytta
+  reglagen: Wi-Fi-återanslutningsnivån (-95 till -65 dBm), en valfri lägsta 4G-signal före varje
+  4G-försök, regeln Auto använder för att lämna Wi-Fi (tappade bilder per sekund eller en Wi-Fi-signalnivå)
+  och nivån där Auto återgår. Nivåerna ställs in per klippare och sparas på Toolkit, så alla enheter du
+  loggar in från använder samma nivåer och en uppdatering behåller dem. En liverad visar klipparens aktuella
+  signal medan du väljer. *(v2.8.5)* Auto följer de här nivåerna på varje Wi-Fi-bild — fliken Fjärrstyrning,
+  kamerafönstret och varje ruta i rutnätet — och en ruta i rutnätet som är på 4G går tillbaka till Wi-Fi vid din återgångsnivå.
 
 > ### 📍 Var du installerar Toolkit spelar roll — bara för kameran
 > Allt annat går via molnet, så Toolkit kan bo på **vilken dator som helst som alltid är på
@@ -104,8 +119,11 @@ Kameran strömmar oavsett om klipparen är på ditt **Wi-Fi** hemma eller ute p�
 
 ### Om kameran inte startar
 
+- **Står det WiFi: ingen IP eller WiFi: IP nås inte på raden under bilden?** Klipparen har anslutit till ditt Wi-Fi men
+  har ingen fungerande adress där — ofta en räckviddsförlängare som delar ut sina egna adresser. Anslut klipparens Wi-Fi
+  på nytt i den officiella appen (eller starta om förlängaren); **Inställningar → Kamera — signalnivåer** visar adressen den fick.
 - **Går Wi-Fi-kameran alltid över till 4G? Kontrollera routerns multicast-inställningar först.**
-  Wi-Fi-bilden är en direktlänk mellan din telefon/dator och klipparen, och de hittar varandra
+  Wi-Fi-bildens sista försök är en direktlänk mellan din telefon/dator och klipparen, och de hittar varandra
   med multicast. Slå PÅ **multicast routing** (LAN → IPTV) *och* **IGMP Snooping**
   (Wireless → Professional). Är någon av dem av kan Wi-Fi-kameran aldrig ansluta — i
   Toolkit *eller* i den officiella Lymow-appen — medan 4G fortsätter fungera. Se
@@ -230,6 +248,10 @@ Finns även i den officiella appen, så det här är riktiga klipparinställning
   tryck då svarar ”Belysningen förblir släckt under laddning” i stället för att skicka kommandot; i Väntar, under
   klippning och i fjärrstyrning fungerar belysningen. Klipparen tänder själv på varje resa tillbaka till
   laddstationen; Toolkit släcker aldrig det — klipparen behöver det för att se laddstationen. *(v2.7)*
+  *(v2.8.5)* Klipparen rapporterar sin belysning som en ljusstyrka — låg, medel och hög räknas alla som **på** (håll pekaren över 💡
+  för att se vilken). På natten, inom sitt fönster för **Kör på natten med belysning**, tänder klipparen belysningen själv i
+  fjärrstyrning och släcker den igen när den lämnar fjärrstyrningen; 💡 följer med, och när klipparen väl har tagit emot ditt
+  tryck skickar Toolkit aldrig något tillbaka emot det den sedan själv gör med belysningen.
 
 Samma knapp sitter bredvid klipparens status på fliken **[Översikt](Overview-Tab-sv)**. För belysning
 på timer, se **Kör på natten med belysning** i **[Inställningar](Settings-Tab-sv)** — det schemat

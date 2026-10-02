@@ -40,10 +40,14 @@ kanava kytkeytyy päälle.
 ilmoitukset → Valitse…** avaa jokaisen viestin omalla päälle/pois-kytkimellään ja **Testaa**-painikkeella. Sivun **Lähetä
 testi** lähettää yhden testin jokaiseen luettelon puhelimeen ja kertoo, mitä kukin vastasi.
 
-**Miten työ päättyi** tulee leikkurin omasta tehtävän päättymisraportista *(v2.8.1)*: **Työ valmis** vain, kun
-leikkuri ilmoittaa saaneensa työn valmiiksi, **Työ peruutettu**, kun se peruutettiin, ja **Työ päättyi**, kun leikkuri ei
-antanut raporttia. **Palaa lataamaan** lähetetään vain, kun leikkurin akku on laskenut leikkurin omaan paluutasoon;
-kotimatka peruutuksen jälkeen tai sateen takia on pelkkä **Palaa latausasemalle**.
+**Ilmoitusvalikoima** *(v2.8.5)*: **Leikkuu aloitettu** (ja alueet, joita se leikkaa), **Alue valmis** (ja alueen nimi),
+**yksi viesti jokaisesta latausasemalle paluusta**, kun sen lopputulos on tiedossa — *Palaa latausasemalle latautumaan — työtä jäljellä*
+(lataustauko; ”ei jatka itsestään”, kun se ei lähde itse takaisin ulos), *— työ valmis*, *— työ peruutettu* tai
+*— työ päättyi N %:ssa* — **Työ jatkuu**, virheet ja varoitukset, toimenpidettä vaativat tilanteet ja **Täyteen ladattu**.
+**Työ valmis** vain, kun työ on todella valmis (leikkurin oma edistyminen on saavuttanut lopun); muuten
+**Työ päättyi N %:ssa — jäi kesken**. Lymow'n omia viestejä samoista tapahtumista ei toisteta. **Keskeytetty**,
+**Pysähtyi pihalle**, **Virhe kuitattu**, **Toolkit päivitetty** ja **Monikertaleikkuu** kytkettiin pois kerran
+versiossa v2.8.5 — kytke mikä tahansa niistä takaisin päälle kohdassa **Mitkä ilmoitukset**.
 
 ## Lymow'n omat viestit *(v2.8.1)*
 

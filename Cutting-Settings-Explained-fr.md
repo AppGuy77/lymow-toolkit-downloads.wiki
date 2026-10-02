@@ -26,15 +26,25 @@ ils ne reviennent pas aux anciennes valeurs, et ils survivent à un nouveau navi
 C'est la même règle que celle de l'application officielle. Elle couvre la hauteur, la vitesse, l'angle, le motif, la tonte croisée,
 l'espacement, le périmètre et les réglages d'obstacles.
 
-**Enregistrer des réglages globaux alors que certaines zones sont personnalisées vous demande quoi faire** *(v1.51.7)* :
-**Conserver les réglages** — chaque zone ne garde que les valeurs qu'elle a personnalisées ; tout autre réglage de chaque
-zone suit le nouveau global. **Écraser les zones** — les réglages personnalisés des zones sont supprimés sur la
-tondeuse pour que toutes les zones utilisent le global, et une boîte de résultat montre ce que la tondeuse a réellement conservé.
+**Plusieurs zones sélectionnées — chacune garde ses propres réglages** *(v2.8.5)* : chaque réglage indique **Personnalisé**
+(le réglage propre à la zone, enregistré sur la tondeuse), **Global** (la zone suit le global) ou **Mixte** (les zones
+sélectionnées diffèrent — chacune garde le sien jusqu'à ce que vous modifiiez ce réglage). **↺ Utiliser le global** remet
+un réglage des zones sélectionnées sur le global ; il vous demande d'abord confirmation.
 
-**Le Toolkit et l'application officielle partagent un seul jeu de réglages.** Les deux lisent et écrivent la même
-configuration globale et les mêmes configurations par zone sur la tondeuse, et le dernier enregistrement l'emporte, zone par zone. Un global enregistré
-dans le Toolkit apparaît dans l'application ; un global modifié dans l'application est récupéré par le Toolkit la prochaine
-fois que la tondeuse envoie sa carte.
+**L'enregistrement vous demande où va la modification** *(v2.8.5)* : **Mettre à jour ces zones** — les zones sélectionnées
+reçoivent les nouvelles valeurs comme réglages personnalisés ; **Global** — le global les reçoit et les réglages personnalisés
+de TOUTES les zones sont effacés ; **Garder les réglages de zone** — le global les reçoit, chaque zone garde les siens. Seuls
+les réglages que vous avez modifiés sont écrits, et la réponse de la tondeuse est relue.
+
+**Lancer la tonte d'une zone personnalisée vous demande comment tondre** *(v2.8.5)* : avec les réglages propres à chaque zone
+(par défaut), avec les réglages globaux (juste cette fois, ou en mettant à jour le global), ou avec les quatre **Réglages de la tondeuse**
+affichés (juste cette fois, en mettant à jour le global, ou en gardant les réglages de zone).
+
+**Les réglages de zone de la tondeuse font foi** *(v2.8.5)*. Le Toolkit et l'application officielle lisent et écrivent la même
+configuration globale et les mêmes configurations par zone sur la tondeuse. Une modification faite dans l'application officielle
+apparaît d'elle-même dans le Toolkit la prochaine fois que la tondeuse envoie sa carte — il n'y a plus d'avertissement de
+« désaccord ». Une modification en attente d'une tondeuse occupée est conservée jusqu'à ce que la tondeuse la prenne en compte.
+La **Vitesse des lames** est enregistrée sur la tondeuse pour chaque zone et n'est pas modifiée pendant une tonte.
 
 Des zones aux réglages différents **se tondent ensemble en une seule tonte** — chaque zone porte ses propres réglages
 sur la tondeuse, il n'est donc pas nécessaire de découper la tonte.

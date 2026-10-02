@@ -26,15 +26,23 @@ tās neatlec atpakaļ uz vecajām vērtībām un pārdzīvo jaunu pārlūkprogra
 Tas ir tas pats noteikums, ko izmanto oficiālā lietotne. Tas attiecas uz augstumu, ātrumu, leņķi, rakstu, šķērspļaušanu,
 joslu attālumu, perimetru un šķēršļu iestatījumiem.
 
-**Globālo iestatījumu saglabāšana, kamēr dažām zonām ir pielāgojumi, jautā, ko darīt** *(v1.51.7)*:
-**Paturēt pielāgotos** — katra zona patur tikai tās vērtības, ko pielāgojāt; katrs cits iestatījums katrā
-zonā seko jaunajam globālajam. **Pārrakstīt zonas** — zonu pielāgotie iestatījumi tiek dzēsti uz
-pļāvēja, tā visas zonas izmanto globālos, un rezultātu lodziņš parāda, ko pļāvējs patiešām paturēja.
+**Atlasītas vairākas zonas — katra patur savus iestatījumus** *(v2.8.5)*: pie katra iestatījuma ir rakstīts **Pielāgots** (zonas pašas
+iestatījums, saglabāts pļāvējā), **Globāls** (zona seko globālajam) vai **Jaukts** (atlasītās zonas atšķiras — katra patur savu,
+līdz jūs maināt šo iestatījumu). **↺ Lietot globālo** atgriež vienu atlasīto zonu iestatījumu pie globālā; pirms tam tas jautā.
 
-**Toolkit un oficiālā lietotne koplieto vienu iestatījumu kopumu.** Abi nolasa un ieraksta to pašu
-globālo konfigurāciju un katras zonas konfigurācijas uz pļāvēja, un uzvar pēdējais saglabājums katrai zonai. Globālais iestatījums, kas saglabāts
-Toolkit, parādās lietotnē; globālais iestatījums, kas mainīts lietotnē, tiek uztverts Toolkit nākamajā
-reizē, kad pļāvējs nosūta savu karti.
+**Saglabājot tiek jautāts, kur izmaiņas nonāk** *(v2.8.5)*: **Atjaunināt norādītās zonas** — atlasītās zonas saņem jaunās
+vērtības kā savus pielāgotos iestatījumus; **Globāls** — tās saņem globālie iestatījumi, un KATRAS zonas pielāgotie iestatījumi
+tiek notīrīti; **Paturēt pielāgotos iestatījumus** — tās saņem globālie iestatījumi, bet katra zona patur savus. Tiek ierakstīti
+tikai tie iestatījumi, kurus mainījāt, un pļāvēja atbilde tiek nolasīta atpakaļ.
+
+**Pļaujot zonu ar pielāgotiem iestatījumiem, tiek jautāts, kā pļaut** *(v2.8.5)*: katras zonas savi iestatījumi (noklusējums),
+globālie iestatījumi (tikai šoreiz vai atjauninot globālos) vai četri parādītie **Pļāvēja iestatījumi** (tikai šoreiz,
+atjauninot globālos vai paturot pielāgotos iestatījumus).
+
+**Noteicošie ir pļāvēja zonu iestatījumi** *(v2.8.5)*. Toolkit un oficiālā lietotne nolasa un ieraksta to pašu
+globālo konfigurāciju un katras zonas konfigurācijas pļāvējā. Oficiālajā lietotnē veikta izmaiņa Toolkit parādās pati,
+nākamreiz, kad pļāvējs atsūta savu karti — brīdinājuma par «nesaskaņu» vairs nav. Izmaiņa, kas gaida aizņemtu pļāvēju,
+tiek saglabāta, līdz pļāvējs to pieņem. **Asmeņu ātrums** tiek saglabāts pļāvējā katrai zonai un pļaušanas laikā netiek mainīts.
 
 Zonas ar atšķirīgiem iestatījumiem **pļauj kopā vienā gājienā** — katra zona nes savus iestatījumus
 uz pļāvēja, tāpēc gājiens nav jāsadala.

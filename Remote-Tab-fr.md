@@ -77,7 +77,14 @@ La **vitesse de pilotage** se règle directement dans l'onglet Télécommande.
 La caméra diffuse que la tondeuse soit sur votre **Wi-Fi** domestique ou dehors en **4G/cellulaire**.
 
 - Elle **utilise le Wi-Fi en priorité** (aucune donnée cellulaire) et bascule d'elle-même sur la 4G, en revenant
-  au Wi-Fi dès que la tondeuse y est de nouveau joignable.
+  au Wi-Fi dès que la tondeuse y est de nouveau joignable. *(v2.8.5)* L'image Wi-Fi démarre **via le Toolkit**
+  — comme VLC ouvre la caméra de la tondeuse — et devrait apparaître en quelques secondes. Elle se connecte une seule fois
+  et reste connectée : si vous ouvrez la caméra de la même tondeuse sur un autre écran, celui-ci en prend le contrôle, et
+  le premier écran affiche **Sur un autre écran · appuyez pour reprendre**.
+- **Quand le Wi-Fi ne peut pas fonctionner, elle le dit en quelques mots** *(v2.8.5)* : **WiFi désactivé**, **WiFi : pas d'IP**
+  (le Wi-Fi de la tondeuse ne lui a attribué aucune adresse) ou **WiFi : IP injoignable** (l'adresse ne répond pas au Toolkit).
+  En **Auto**, la caméra passe alors directement en 4G. **Réglages → Caméra — niveaux de signal** montre le réseau de
+  chaque tondeuse : le Wi-Fi auquel elle s'est connectée, son adresse, et si elle répond.
 - L'état **vous indique toujours laquelle des deux vous utilisez**, pour que vous sachiez quand vous consommez
   des données cellulaires. Sur un téléphone, il est court — **🛜** pour le Wi-Fi, **4G** pour le cellulaire — au lieu d'une longue
   ligne qui débordait autrefois du bord de l'écran *(v2.7.1)*.
@@ -92,7 +99,15 @@ La caméra diffuse que la tondeuse soit sur votre **Wi-Fi** domestique ou dehors
   caméra, en plein écran et sur chaque caméra de la grille — un réglage par tondeuse, enregistré sur le serveur,
   donc identique sur chaque appareil depuis lequel vous vous connectez, et toujours votre dernier choix. Une
   tondeuse jamais réglée utilise Auto.
-- **Les niveaux de signal sont les vôtres** (v2.1.5). Par défaut, l'image se reconnecte dès que le Wi-Fi de la tondeuse indique -70 dBm ou mieux, et Auto quitte le Wi-Fi quand l'image perd environ la moitié de ses images. Si votre tondeuse fonctionne avec un signal plus faible dans une partie du jardin, ouvrez **Réglages → Caméra** et déplacez les curseurs : le niveau de reconnexion Wi-Fi (-95 à -65 dBm), un signal 4G minimal facultatif avant chaque tentative 4G, la règle qu'Auto utilise pour quitter le Wi-Fi (images perdues par seconde, ou un niveau de signal Wi-Fi) et le niveau auquel Auto revient. Réglés par tondeuse et enregistrés sur le Toolkit, donc chaque appareil avec lequel vous vous connectez utilise les mêmes niveaux et une mise à jour les conserve. Une ligne en direct montre le signal actuel de la tondeuse pendant que vous choisissez.
+- **Les niveaux de signal sont les vôtres** (v2.1.5). Par défaut, l'image se reconnecte dès que le Wi-Fi de la tondeuse
+  indique -70 dBm ou mieux, et Auto quitte le Wi-Fi quand l'image perd environ la moitié de ses images.
+  Si votre tondeuse fonctionne avec un signal plus faible dans une partie du jardin, ouvrez **Réglages → Caméra** et déplacez
+  les curseurs : le niveau de reconnexion Wi-Fi (-95 à -65 dBm), un signal 4G minimal facultatif avant chaque
+  tentative 4G, la règle qu'Auto utilise pour quitter le Wi-Fi (images perdues par seconde, ou un niveau de signal Wi-Fi)
+  et le niveau auquel Auto revient. Réglés par tondeuse et enregistrés sur le Toolkit, donc chaque appareil avec lequel
+  vous vous connectez utilise les mêmes niveaux et une mise à jour les conserve. Une ligne en direct montre le signal
+  actuel de la tondeuse pendant que vous choisissez. *(v2.8.5)* Auto suit ces niveaux sur chaque image Wi-Fi — la
+  Télécommande, la fenêtre de la caméra et chaque tuile de la grille — et une tuile de la grille en 4G revient au Wi-Fi à votre niveau de retour.
 
 > ### 📍 L'endroit où vous installez le Toolkit compte — pour la caméra uniquement
 > Tout le reste passe par le cloud, le Toolkit peut donc vivre sur **n'importe quel ordinateur toujours allumé
@@ -104,8 +119,11 @@ La caméra diffuse que la tondeuse soit sur votre **Wi-Fi** domestique ou dehors
 
 ### Si la caméra ne démarre pas
 
-- **La caméra Wi-Fi bascule toujours sur la 4G ? Vérifiez d'abord les réglages multicast de votre routeur.** L'image
-  Wi-Fi est un lien direct entre votre téléphone/PC et la tondeuse, et ils se trouvent l'un l'autre
+- **La ligne sous l'image indique WiFi : pas d'IP ou WiFi : IP injoignable ?** La tondeuse a rejoint votre Wi-Fi mais n'y a
+  pas d'adresse qui fonctionne — souvent un répéteur Wi-Fi qui distribue ses propres adresses. Reconnectez le Wi-Fi de la
+  tondeuse dans l'application officielle (ou redémarrez le répéteur) ; **Réglages → Caméra — niveaux de signal** montre l'adresse qu'elle a reçue.
+- **La caméra Wi-Fi bascule toujours sur la 4G ? Vérifiez d'abord les réglages multicast de votre routeur.** La dernière
+  tentative de l'image Wi-Fi est un lien direct entre votre téléphone/PC et la tondeuse, et ils se trouvent l'un l'autre
   par multicast. Activez le **multicast routing** (LAN → IPTV) *et* l'**IGMP Snooping**
   (Wireless → Professional). Si l'un des deux est désactivé, la caméra Wi-Fi ne pourra jamais se connecter — dans le
   Toolkit *comme* dans l'application Lymow officielle — tandis que la 4G continue de fonctionner. Voir
@@ -222,6 +240,10 @@ Aussi dans l'application officielle, ce sont donc de vrais réglages de la tonde
   un appui répond alors « Les feux restent éteints pendant la charge » au lieu d'envoyer la commande ; En attente, en
   tonte et en télécommande, l'éclairage fonctionne. La tondeuse s'éclaire d'elle-même à chaque retour vers la
   station ; le Toolkit ne l'éteint jamais — la tondeuse en a besoin pour voir la station. *(v2.7)*
+  *(v2.8.5)* La tondeuse signale son éclairage sous forme de luminosité — faible, moyenne ou forte, c'est toujours **allumé**
+  (survolez le 💡 pour voir laquelle). La nuit, dans sa plage **Rouler de nuit avec les feux**, la tondeuse allume
+  d'elle-même son éclairage en télécommande et l'éteint à nouveau quand elle quitte la télécommande ; le 💡 la suit, et
+  une fois que la tondeuse a pris en compte votre appui, ce qu'elle fait ensuite de son éclairage n'est jamais renvoyé contre elle.
 
 Le même bouton se trouve à côté de l'état de la tondeuse dans l'**[Aperçu](Overview-Tab-fr)**. Pour des feux
 programmés, voir **Rouler de nuit avec les feux** dans les **[Réglages](Settings-Tab-fr)** — cette programmation est

@@ -40,10 +40,14 @@ The **same short messages** as the Home Assistant channel, from the same list: *
 notifications → Choose…** opens every message with its own on/off switch and a **Test** button. **Send
 test** on the page sends one test to every phone in the list and reports what each answered.
 
-**How a job ended** comes from the mower's own end-of-task report *(v2.8.1)*: **Job complete** only when the
-mower says it completed, **Job canceled** when it was canceled, **Job ended** when the mower filed no report.
-**Docking to recharge** is sent only when the mower is at its own return battery level; a trip home after a
-cancel or for rain is plain **Docking**.
+**The set** *(v2.8.5)*: **Mowing started** (with the zones it is mowing), **Zone complete** (with the zone's name),
+**one message per trip to the dock** once its outcome is known — *Returning to dock to charge — job remaining* (a
+recharge break; "won't resume on its own" when it will not go back out by itself), *— job complete*, *— job canceled* or
+*— job ended at N%* — **Resuming job**, errors and warnings, manual action required, and **Fully charged**.
+**Job complete** only when the job is really complete (the mower's own progress reached the end); otherwise **Job
+ended at N% — unfinished**. Lymow's own messages for the same events are not repeated. **Paused**, **Stopped in the
+yard**, **Error cleared**, **Toolkit updated** and **Multi-pass** were turned off once in v2.8.5 — switch any back
+on in **Which notifications**.
 
 ## Lymow's own messages *(v2.8.1)*
 

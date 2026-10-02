@@ -26,15 +26,25 @@ de springer ikke tilbage til gamle værdier, og de overlever en ny browser.
 Det er den samme regel, som den officielle app bruger. Den dækker højde, hastighed, vinkel, mønster, krydsklipning,
 afstand, kant og forhindringsindstillinger.
 
-**Gemmer du globale indstillinger, mens nogle zoner er tilpasset, bliver du spurgt, hvad der skal ske** *(v1.51.7)*:
-**Behold tilpasninger** — hver zone beholder kun de værdier, den har tilpasset; alle andre indstillinger på hver
-zone følger den nye globale. **Overskriv zoner** — zonernes tilpassede indstillinger slettes på
-plæneklipperen, så alle zoner bruger den globale, og en resultatboks viser, hvad plæneklipperen faktisk beholdt.
+**Flere zoner valgt — hver beholder sine egne** *(v2.8.5)*: hver indstilling viser **Tilpasset** (zonens egen, gemt på
+plæneklipperen), **Global** (zonen følger den globale) eller **Blandet** (de valgte zoner er forskellige — hver beholder
+sin egen, indtil du ændrer netop den indstilling). **↺ Brug global** sætter én indstilling for de valgte zoner tilbage
+til den globale; den spørger først.
 
-**Toolkit og den officielle app deler ét sæt indstillinger.** Begge læser og skriver den samme
-globale konfiguration og de zonevise konfigurationer på plæneklipperen, og den seneste gemning vinder, pr. zone. En global værdi gemt
-i Toolkit vises i appen; en global værdi ændret i appen opfanges af Toolkit, næste
-gang plæneklipperen sender sit kort.
+**Når du gemmer, bliver du spurgt, hvor ændringen skal hen** *(v2.8.5)*: **Opdater valgte zoner** — de valgte zoner
+får de nye værdier som deres tilpassede indstillinger; **Global** — den globale får dem, og ALLE zoners tilpassede
+indstillinger ryddes; **Behold tilpasninger** — den globale får dem, og hver zone beholder sine egne. Kun de
+indstillinger, du har ændret, skrives, og plæneklipperens svar læses tilbage.
+
+**Når du klipper en tilpasset zone, bliver du spurgt, hvordan der skal klippes** *(v2.8.5)*: hver zones egne
+indstillinger (standard), de globale indstillinger (kun denne gang, eller opdater den globale) eller de fire viste
+**Plæneklipperindstillinger** (kun denne gang, opdater den globale, eller behold de tilpassede indstillinger).
+
+**Plæneklipperens zoneindstillinger er sandheden** *(v2.8.5)*. Toolkittet og den officielle app læser og skriver den
+samme globale konfiguration og de zonevise konfigurationer på plæneklipperen. En ændring foretaget i den officielle app
+vises af sig selv i Toolkittet, næste gang plæneklipperen sender sit kort — der er ikke længere nogen „uenig“-advarsel.
+En ændring, der venter på en optaget plæneklipper, gemmes, indtil plæneklipperen tager imod den. **Knivhastighed**
+gemmes på plæneklipperen for hver zone og ændres ikke under en klipning.
 
 Zoner med forskellige indstillinger **klippes sammen i én kørsel** — hver zone bærer sine egne indstillinger
 på plæneklipperen, så kørslen ikke skal deles op.

@@ -22,10 +22,24 @@ Ava **[Ülevaate vahelehel](Overview-Tab-et)** kaardilt **Niitmise seaded**. Kõ
 
 See on sama reegel, mida kasutab ametlik rakendus. See hõlmab kõrgust, kiirust, nurka, mustrit, ristniitmist, vahet, perimeetrit ja takistuste seadeid.
 
-**Globaalsete seadete salvestamine, kui mõned tsoonid on kohandatud, küsib, mida teha** *(v1.51.7)*:
-**Jäta kohandatud** — iga tsoon hoiab ainult neid väärtusi, mille kohandas; iga muu seade igas tsoonis järgib uut globaalset. **Kirjuta tsoonid üle** — tsoonide kohandatud seaded kustutatakse niidukilt, nii et kõik tsoonid kasutavad globaalset, ja tulemuskast näitab, mida niiduk tegelikult alles jättis.
+**Mitu tsooni valitud — igaüks hoiab oma** *(v2.8.5)*: iga seade näitab **Kohandatud** (tsooni enda väärtus, salvestatud
+niidukile), **Globaalne** (tsoon järgib globaalset) või **Segatud** (valitud tsoonid erinevad — igaüks hoiab oma, kuni
+sa seda seadet muudad). **↺ Kasuta globaalset** taastab valitud tsoonides ühe seade globaalse väärtuse; see küsib enne üle.
 
-**Toolkit ja ametlik rakendus jagavad ühte seadete komplekti.** Mõlemad loevad ja kirjutavad niidukil sama globaalset konfiguratsiooni ja tsoonipõhiseid konfiguratsioone ning viimane salvestus võidab, tsooni kaupa. Toolkitis salvestatud globaalne paistab rakenduses; rakenduses muudetud globaalse võtab Toolkit üles järgmine kord, kui niiduk oma kaardi saadab.
+**Salvestamine küsib, kuhu muudatus läheb** *(v2.8.5)*: **Uuenda valitud tsoone** — valitud tsoonid saavad uued väärtused
+oma kohandatud seadeteks; **Globaalne** — uued väärtused saab globaalne ja KÕIGI tsoonide kohandatud seaded kustutatakse;
+**Jäta kohandatud seaded** — uued väärtused saab globaalne ja iga tsoon hoiab oma. Kirjutatakse ainult need seaded, mida
+muutsid, ja niiduki vastus loetakse tagasi.
+
+**Kohandatud tsooni niitmine küsib, kuidas niita** *(v2.8.5)*: iga tsooni oma seadetega (vaikimisi), globaalsete seadetega
+(ainult seekord või uuenda globaalset) või nelja seadega, mis on näidatud jaotises **Niiduki seaded** (ainult seekord,
+uuenda globaalset või jäta kohandatud seaded).
+
+**Tõde on niiduki tsoonide seaded** *(v2.8.5)*. Toolkit ja ametlik rakendus loevad ja kirjutavad niidukil sama
+globaalset konfiguratsiooni ja tsoonipõhiseid konfiguratsioone. Ametlikus rakenduses tehtud muudatus ilmub Toolkitis
+iseenesest järgmine kord, kui niiduk oma kaardi saadab — hoiatust „seaded lahknevad“ enam ei ole. Muudatus, mis ootab
+hõivatud niidukit, hoitakse alles, kuni niiduk selle vastu võtab. **Terade kiirus** salvestatakse niidukile iga tsooni
+kohta ja seda ei muudeta niitmise ajal.
 
 Erinevate seadetega tsoonid **niidetakse koos ühe käiguga** — iga tsoon kannab niidukil oma seadeid, seega ei pea käiku tükeldama.
 

@@ -73,7 +73,14 @@ vaizdas — užrakintas telefonas vaizdo nerodo, todėl tada peiliai sustoja. Pe
 Kamera transliuoja vaizdą tiek tada, kai vejapjovė yra prijungta prie namų **Wi-Fi**, tiek tada, kai ji yra lauke ir naudoja **4G / mobilųjį ryšį**.
 
 - Ji **pirmiausia naudoja Wi-Fi** (be mobiliųjų duomenų) ir pati pereina prie 4G, o vos tik vejapjovė vėl
-  pasiekiama per Wi-Fi, iškart grįžta prie jo.
+  pasiekiama per Wi-Fi, iškart grįžta prie jo. *(v2.8.5)* Wi-Fi vaizdas paleidžiamas **per Toolkit**
+  — taip, kaip VLC atidaro vejapjovės kamerą — ir turėtų pasirodyti per kelias sekundes. Jis prisijungia vieną kartą ir lieka:
+  atvėrus tos pačios vejapjovės kamerą kitame ekrane, vaizdą perima tas ekranas, o pirmajame ekrane rašoma
+  **Kitame ekrane · bakstelėkite, kad susigrąžintumėte**.
+- **Kai Wi-Fi negali veikti, tai pasakoma keliais žodžiais** *(v2.8.5)*: **WiFi išjungtas**, **WiFi: nėra IP** (vejapjovės Wi-Fi
+  nesuteikė jai adreso) arba **WiFi: IP nepasiekiamas** (tas adresas neatsako Toolkit). Pasirinkus **Auto**, kamera
+  tada iškart pereina prie 4G. **Nustatymai → Kamera — signalo lygiai** rodo kiekvienos vejapjovės tinklą: prie kurio Wi-Fi ji
+  prisijungė, jos adresą ir ar ji atsako.
 - Būsena **visada nurodo, kurį ryšį naudojate**, todėl žinote, kada naudojami mobilieji duomenys. Telefone ji trumpa — **🛜** Wi-Fi ir **4G** mobiliajam ryšiui — vietoj ilgos eilutės, kuri anksčiau nueidavo už ekrano krašto *(v2.7.1)*.
 - **Būnant ne namuose arba kai tiesioginis ryšys neužsimezga, vaizdas ateina „per Toolkit“** (v2.1.8):
   Toolkit paima vejapjovės kameros vaizdą per jūsų namų tinklą ir perduoda jį jums savo paties prisijungusiu
@@ -86,7 +93,15 @@ Kamera transliuoja vaizdą tiek tada, kai vejapjovė yra prijungta prie namų **
   rodiniuose, per visą ekraną ir prie kiekvienos tinklelio kameros — vienas nustatymas kiekvienai vejapjovei,
   išsaugotas serveryje, todėl vienodas kiekviename įrenginyje, iš kurio prisijungiate, ir visada grįžta prie
   paskutinio jūsų pasirinkimo. Niekada nenustatyta vejapjovė naudoja Auto.
-- **Signalo lygiai yra jūsų** (v2.1.5). Pagal numatytuosius nustatymus vaizdas prisijungia iš naujo, kai vejapjovės WiFi rodo -70 dBm ar geriau, o Auto palieka WiFi, kai vaizdas praranda apie pusę kadrų. Jei jūsų vejapjovė dalyje kiemo dirba su silpnesniu signalu, atidarykite **Nustatymai → Kamera** ir perkelkite slankiklius: WiFi pakartotinio prisijungimo lygį (nuo -95 iki -65 dBm), pasirinktinį minimalų 4G signalą prieš kiekvieną 4G bandymą, taisyklę, pagal kurią Auto palieka WiFi (prarasti kadrai per sekundę arba WiFi signalo lygis), ir lygį, prie kurio Auto grįžta. Nustatomi kiekvienai vejapjovei ir saugomi Toolkit, tad kiekvienas įrenginys, iš kurio prisijungiate, naudoja tuos pačius lygius, o atnaujinimas juos išlaiko. Tiesioginė eilutė renkantis rodo dabartinį vejapjovės signalą.
+- **Signalo lygiai yra jūsų** (v2.1.5). Pagal numatytuosius nustatymus vaizdas prisijungia iš naujo, kai vejapjovės
+  Wi-Fi rodo -70 dBm ar geriau, o Auto palieka Wi-Fi, kai vaizdas praranda apie pusę kadrų.
+  Jei jūsų vejapjovė dalyje kiemo dirba su silpnesniu signalu, atidarykite **Nustatymai → Kamera** ir perkelkite
+  slankiklius: Wi-Fi pakartotinio prisijungimo lygį (nuo -95 iki -65 dBm), pasirinktinį minimalų 4G signalą prieš kiekvieną
+  4G bandymą, taisyklę, pagal kurią Auto palieka Wi-Fi (prarasti kadrai per sekundę arba Wi-Fi signalo lygis),
+  ir lygį, prie kurio Auto grįžta. Nustatomi kiekvienai vejapjovei ir saugomi Toolkit, tad kiekvienas įrenginys, iš kurio
+  prisijungiate, naudoja tuos pačius lygius, o atnaujinimas juos išlaiko. Tiesioginė eilutė renkantis rodo dabartinį
+  vejapjovės signalą. *(v2.8.5)* Auto laikosi šių lygių kiekviename Wi-Fi vaizde — Nuotolinio valdymo kortelėje, kameros
+  lange ir kiekvienoje tinklelio kameroje, — o tinklelio kamera, naudojanti 4G, grįžta prie Wi-Fi, kai signalas pasiekia jūsų grįžimo lygį.
 
 > ### 📍 Kur įdiegsite Toolkit, svarbu — bet tik kamerai
 > Visa kita veikia per debesį, todėl Toolkit gali būti bet kuriame nuolat įjungtame kompiuteryje
@@ -98,8 +113,11 @@ Kamera transliuoja vaizdą tiek tada, kai vejapjovė yra prijungta prie namų **
 
 ### Jei kamera nepasileidžia
 
+- **Eilutėje po vaizdu rašoma WiFi: nėra IP arba WiFi: IP nepasiekiamas?** Vejapjovė prisijungė prie jūsų Wi-Fi, bet neturi
+  jame veikiančio adreso — dažnai todėl, kad Wi-Fi kartotuvas dalija savo paties adresus. Iš naujo prijunkite vejapjovę prie Wi-Fi
+  oficialioje programėlėje (arba paleiskite kartotuvą iš naujo); **Nustatymai → Kamera — signalo lygiai** rodo adresą, kurį ji gavo.
 - **Wi-Fi kamera visada persijungia į 4G? Pirmiausia patikrinkite maršruto parinktuvo multicast nustatymus.**
-  Wi-Fi vaizdas yra tiesioginis ryšys tarp jūsų telefono / kompiuterio ir vejapjovės, o vienas kitą
+  Paskutinis Wi-Fi vaizdo bandymas yra tiesioginis ryšys tarp jūsų telefono / kompiuterio ir vejapjovės, o vienas kitą
   jie randa naudodami multicast. ĮJUNKITE **multicast routing** (LAN → IPTV) *ir* **IGMP Snooping**
   (Wireless → Professional). Išjungus bent vieną iš jų, Wi-Fi kamera niekada negalės prisijungti — nei
   Toolkit, nei oficialioje Lymow programėlėje — o 4G veiks toliau. Žinomai veikiantį pavyzdį rasite
@@ -207,6 +225,10 @@ Taip pat yra oficialioje programėlėje, todėl tai tikri vejapjovės nustatymai
   paspaudimas tada atsako „Įkrovimo metu šviesos lieka išjungtos“, užuot siuntęs komandą; būsenoje „Laukia“, pjaunant
   ir nuotolinio valdymo metu šviesa veikia. Vejapjovė pati įsijungia šviesą kiekvieną kartą grįždama į
   stotelę; Toolkit niekada jos neišjungia — vejapjovei jos reikia, kad matytų stotelę. *(v2.7)*
+  *(v2.8.5)* Vejapjovė savo šviesą praneša kaip ryškumą — mažas, vidutinis ar didelis ryškumas reiškia, kad šviesa **įjungta** (užveskite
+  žymeklį ant 💡, kad pamatytumėte, kuris). Naktį, savo lango **Naktį važiuoti su šviesomis** metu, vejapjovė nuotolinio valdymo
+  režime pati įjungia šviesą ir vėl ją išjungia, kai išeina iš nuotolinio valdymo; 💡 seka ją, o kai vejapjovė jau priėmė jūsų
+  paspaudimą, Toolkit niekada nesiunčia komandos prieš tai, ką ji vėliau pati daro su šviesa.
 
 Tas pats mygtukas yra šalia vejapjovės būsenos **[Apžvalgoje](Overview-Tab-lt)**. Apie šviesas
 pagal laikmatį žr. **Naktį važiuoti su šviesomis** puslapyje **[Nustatymai](Settings-Tab-lt)** — tas tvarkaraštis

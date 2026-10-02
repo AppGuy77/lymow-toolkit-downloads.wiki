@@ -40,10 +40,14 @@ De **samme korte beskeder** som Home Assistant-kanalen, fra samme liste: **Hvilk
 notifikationer → Vælg…** åbner hver besked med sin egen til/fra-kontakt og en **Test**-knap. **Send
 test** på siden sender én testbesked til hver telefon på listen og fortæller, hvad hver af dem svarede.
 
-**Hvordan et job sluttede**, kommer fra plæneklipperens egen rapport ved opgavens afslutning *(v2.8.1)*: **Job fuldført** kun,
-når plæneklipperen siger, at det blev fuldført, **Job annulleret**, når det blev annulleret, og **Job afsluttet**, når
-plæneklipperen ikke sendte nogen rapport. **Kører hjem for at lade op** sendes kun, når plæneklipperen er nede på sit eget
-batteriniveau for retur; en tur hjem efter en annullering eller på grund af regn er blot **Kører til ladestationen**.
+**Udvalget** *(v2.8.5)*: **Klipning startet** (med de zoner, den klipper), **Zone fuldført** (med zonens navn),
+**én besked pr. tur til ladestationen**, så snart udfaldet kendes — *Kører til ladestationen for at lade — job resterer*
+(en opladningspause; „genoptager ikke af sig selv“, når den ikke selv kører ud igen), *— job fuldført*,
+*— job annulleret* eller *— job afsluttet ved N%* — **Genoptager job**, fejl og advarsler, manuel handling påkrævet
+og **Fuldt opladet**. **Job fuldført** kun, når jobbet virkelig er fuldført (plæneklipperens egen fremdrift nåede til
+ende); ellers **Job afsluttet ved N% — ufærdigt**. Lymows egne beskeder om de samme hændelser gentages ikke.
+**På pause**, **Stoppet i haven**, **Fejl ryddet**, **Toolkit opdateret** og **Flere omgange** (omgang færdig) blev
+slået fra én gang i v2.8.5 — slå en af dem til igen under **Hvilke notifikationer**.
 
 ## Lymows egne beskeder *(v2.8.1)*
 

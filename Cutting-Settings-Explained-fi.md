@@ -26,15 +26,24 @@ ne eivät palaa vanhoihin arvoihin, ja ne säilyvät myös uudessa selaimessa.
 Se on sama sääntö, jota virallinen sovellus käyttää. Se kattaa korkeuden, nopeuden, kulman, kuvion, ristileikkuun,
 linjavälin, reunan ja esteasetukset.
 
-**Yleisten asetusten tallentaminen, kun joillakin alueilla on mukautuksia, kysyy, mitä tehdä** *(v1.51.7)*:
-**Säilytä mukautetut** — jokainen alue säilyttää vain ne arvot, jotka se on mukauttanut; jokainen muu asetus jokaisella
-alueella seuraa uusia yleisiä. **Ohita alueiden asetukset** — alueiden mukautetut asetukset poistetaan
-leikkurista, jolloin kaikki alueet käyttävät yleisiä, ja tulosruutu näyttää, mitä leikkuri todella säilytti.
+**Useita alueita valittuna — kukin säilyttää omansa** *(v2.8.5)*: jokaisessa asetuksessa lukee **Mukautettu** (alueen oma,
+tallennettu leikkuriin), **Yleinen** (alue seuraa yleistä) tai **Vaihtelee** (valitut alueet eroavat toisistaan — kukin säilyttää
+omansa, kunnes muutat kyseistä asetusta). **↺ Käytä yleistä** palauttaa valittujen alueiden yhden asetuksen yleiseen; se kysyy ensin.
 
-**Toolkit ja virallinen sovellus jakavat yhdet asetukset.** Molemmat lukevat ja kirjoittavat samat
-yleiset ja aluekohtaiset asetukset leikkuriin, ja viimeinen tallennus voittaa aluekohtaisesti. Toolkitissa tallennettu
-yleisasetus näkyy sovelluksessa; sovelluksessa muutetun yleisasetuksen Toolkit poimii seuraavan
-kerran, kun leikkuri lähettää karttansa.
+**Tallennus kysyy, minne muutos menee** *(v2.8.5)*: **Päivitä valitut alueet** — valitut alueet saavat uudet arvot
+mukautetuiksi asetuksikseen; **Yleinen** — yleiset asetukset saavat ne, ja JOKAISEN alueen mukautetut asetukset poistetaan;
+**Säilytä mukautetut asetukset** — yleiset asetukset saavat ne, ja jokainen alue säilyttää omansa. Vain muuttamasi asetukset
+kirjoitetaan, ja leikkurin vastaus luetaan takaisin.
+
+**Mukautetun alueen leikkuu kysyy, miten leikataan** *(v2.8.5)*: kunkin alueen omat asetukset (oletus), yleiset asetukset
+(vain tämän kerran tai päivitä yleiset) tai näytetyt neljä **Leikkurin asetukset** -arvoa (vain tämän kerran, päivitä yleiset
+tai säilytä mukautetut asetukset).
+
+**Leikkurin alueasetukset ovat totuus** *(v2.8.5)*. Toolkit ja virallinen sovellus lukevat ja kirjoittavat samoja
+yleisiä ja aluekohtaisia asetuksia leikkurissa. Virallisessa sovelluksessa tehty muutos näkyy Toolkitissa itsestään
+seuraavan kerran, kun leikkuri lähettää karttansa — erimielisyysvaroitusta ei enää ole. Muutos, joka odottaa kiireistä
+leikkuria, säilytetään, kunnes leikkuri ottaa sen vastaan. **Terien nopeus** tallennetaan leikkuriin aluekohtaisesti, eikä
+sitä muuteta leikkuun aikana.
 
 Alueet, joilla on eri asetukset, **leikataan yhdessä samalla ajolla** — jokainen alue kantaa omat asetuksensa
 leikkurissa, joten ajoa ei tarvitse jakaa osiin.

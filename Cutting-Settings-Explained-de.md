@@ -26,15 +26,28 @@ Eine einzige Schaltfläche **Alle Einstellungen speichern** speichert das ganze 
 Das ist dieselbe Regel, die auch die offizielle App verwendet. Sie gilt für Höhe, Geschwindigkeit, Winkel, Muster, Kreuzschnitt,
 Bahnabstand, Rand- und Hinderniseinstellungen.
 
-**Speicherst du globale Einstellungen, während einige Zonen individuell eingestellt sind, wirst du gefragt, was passieren soll** *(v1.51.7)*:
-**Individuelle behalten** — jede Zone behält nur die Werte, die sie individuell gesetzt hat; jede andere Einstellung jeder
-Zone folgt den neuen globalen Werten. **Zonen überschreiben** — die individuellen Einstellungen der Zonen werden auf dem
-Mäher gelöscht, sodass alle Zonen die globalen Werte verwenden, und ein Ergebnisfenster zeigt, was der Mäher tatsächlich behalten hat.
+**Mehrere Zonen ausgewählt — jede behält ihre eigenen** *(v2.8.5)*: Jede Einstellung zeigt **Benutzerdefiniert** (die
+eigene Einstellung der Zone, auf dem Mäher gespeichert), **Global** (die Zone folgt der globalen Einstellung) oder
+**Gemischt** (die ausgewählten Zonen unterscheiden sich — jede behält ihren eigenen Wert, bis du diese Einstellung änderst).
+**↺ Global verwenden** setzt eine Einstellung der ausgewählten Zonen auf den globalen Wert zurück; vorher wirst du gefragt.
 
-**Das Toolkit und die offizielle App teilen sich einen Satz Einstellungen.** Beide lesen und schreiben dieselbe
-globale Konfiguration und dieselben Zonen-Konfigurationen auf dem Mäher, und pro Zone gewinnt das letzte Speichern. Ein im
-Toolkit gespeicherter globaler Wert erscheint in der App; ein in der App geänderter globaler Wert wird vom Toolkit übernommen, sobald
-der Mäher das nächste Mal seine Karte sendet.
+**Beim Speichern wirst du gefragt, wohin die Änderung geht** *(v2.8.5)*: **Gewählte Zonen aktualisieren** — die
+ausgewählten Zonen bekommen die neuen Werte als ihre individuellen Einstellungen; **Global** — die globale Einstellung
+bekommt sie, und die individuellen Einstellungen JEDER Zone werden gelöscht; **Individuelle behalten** — die globale
+Einstellung bekommt sie, jede Zone behält ihre eigenen. Geschrieben werden nur die Einstellungen, die du geändert hast,
+und die Antwort des Mähers wird zurückgelesen.
+
+**Beim Mähen einer individuell eingestellten Zone wirst du gefragt, wie gemäht wird** *(v2.8.5)*: mit den eigenen
+Einstellungen jeder Zone (Standard), mit den globalen Einstellungen (nur dieses Mal oder als neue globale Einstellung) oder
+mit den vier angezeigten **Mähereinstellungen** (nur dieses Mal, als neue globale Einstellung oder unter Beibehaltung der
+individuellen Einstellungen).
+
+**Die Zoneneinstellungen auf dem Mäher sind maßgeblich** *(v2.8.5)*. Das Toolkit und die offizielle App lesen und
+schreiben dieselbe globale Konfiguration und dieselben Zonen-Konfigurationen auf dem Mäher. Eine Änderung in der
+offiziellen App erscheint von selbst im Toolkit, sobald der Mäher das nächste Mal seine Karte sendet — eine Warnung wegen
+abweichender Werte gibt es nicht mehr. Eine Änderung, die auf einen beschäftigten Mäher wartet, wird aufbewahrt, bis der
+Mäher sie übernimmt. Die **Messerdrehzahl** wird für jede Zone auf dem Mäher gespeichert und während eines Mähvorgangs
+nicht geändert.
 
 Zonen mit unterschiedlichen Einstellungen **mähen zusammen in einem Durchlauf** — jede Zone trägt ihre eigenen Einstellungen
 auf dem Mäher, der Durchlauf muss also nicht aufgeteilt werden.

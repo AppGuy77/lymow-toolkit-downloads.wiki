@@ -39,10 +39,14 @@ kanāls ieslēdzas.
 paziņojumi → Izvēlēties…** atver katru ziņu ar savu ieslēgšanas/izslēgšanas slēdzi un pogu **Testēt**. **Sūtīt
 testu** lapā nosūta vienu testu katram tālrunim sarakstā un ziņo, ko katrs atbildēja.
 
-**Kā uzdevums beidzās**, nosaka pļāvēja paša ziņojums par uzdevuma beigām *(v2.8.1)*: **Uzdevums pabeigts** tikai tad, kad
-pļāvējs saka, ka to pabeidza, **Uzdevums atcelts**, kad tas tika atcelts, **Uzdevums beidzies**, kad pļāvējs ziņojumu neiesniedza.
-**Dodas uzlādēties** tiek sūtīts tikai tad, kad pļāvēja akumulators ir sasniedzis paša pļāvēja atgriešanās līmeni; brauciens mājup pēc
-atcelšanas vai lietus dēļ ir vienkārši **Dodas uz staciju**.
+**Ziņojumu kopa** *(v2.8.5)*: **Pļaušana sākta** (ar zonām, kuras pļāvējs pļauj), **Zona pabeigta** (ar zonas nosaukumu),
+**viens ziņojums par katru braucienu uz staciju**, tiklīdz zināms tā iznākums — *Atgriežas stacijā uzlādēties — atlikusi uzdevuma daļa*
+(uzlādes pauze; «pats neturpinās», ja pļāvējs pats atpakaļ neizbrauks), *— uzdevums pabeigts*, *— uzdevums atcelts* vai
+*— uzdevums beidzies pie N%* —, **Turpina uzdevumu**, kļūdas un brīdinājumi, nepieciešama manuāla darbība un **Pilnībā uzlādēts**.
+**Uzdevums pabeigts** tiek sūtīts tikai tad, kad uzdevums patiešām ir pabeigts (pļāvēja paša gaita sasniedza beigas); citādi —
+**Uzdevums beidzies pie N% — nepabeigts**. Paša Lymow ziņojumi par tiem pašiem notikumiem netiek atkārtoti. **Pauzē**,
+**Apstājies pagalmā**, **Kļūda notīrīta**, **Toolkit atjaunināts** un **Vairāku gājienu pļaušana** versijā v2.8.5 tika
+vienreiz izslēgti — jebkuru no tiem varat atkal ieslēgt sadaļā **Kuri paziņojumi**.
 
 ## Paša Lymow ziņojumi *(v2.8.1)*
 

@@ -40,10 +40,15 @@ het kanaal gaat aan.
 meldingen → Kiezen…** opent elk bericht met een eigen aan/uit-schakelaar en een **Test**-knop. **Test
 sturen** op de pagina stuurt één test naar elke telefoon in de lijst en meldt wat elke telefoon antwoordde.
 
-**Hoe een klus eindigde** komt uit het eigen eindrapport van de maaier *(v2.8.1)*: **Klus klaar** alleen als de
-maaier zegt dat hij de klus heeft afgerond, **Klus geannuleerd** als die is geannuleerd, **Klus beëindigd** als de maaier geen rapport heeft ingediend.
-**Naar het laadstation om bij te laden** wordt alleen verstuurd als de accu van de maaier op zijn eigen terugkeerniveau zit; een rit naar huis na een
-annulering of vanwege regen is gewoon **Naar het laadstation**.
+**De set meldingen** *(v2.8.5)*: **Maaien gestart** (met de zones die hij maait), **Zone klaar** (met de naam van de
+zone), **één bericht per rit naar het laadstation** zodra de afloop bekend is — *Terug naar het laadstation om op te
+laden — klus nog niet af* (een laadpauze; „hervat niet vanzelf” als hij niet uit zichzelf weer naar buiten gaat),
+*— klus klaar*, *— klus geannuleerd* of *— klus beëindigd bij N%* — **Klus wordt hervat**, fouten en waarschuwingen,
+handmatige actie vereist, en **Volledig opgeladen**. **Klus klaar** alleen als de klus echt klaar is (de eigen
+voortgang van de maaier heeft het einde bereikt); anders **Klus beëindigd bij N% — onafgemaakt**. De eigen berichten
+van Lymow over dezelfde gebeurtenissen worden niet herhaald. **Gepauzeerd**, **Gestopt in de tuin**, **Fout gewist**,
+**Toolkit bijgewerkt** en **Meerdere beurten** zijn in v2.8.5 eenmalig uitgezet — zet ze weer aan in
+**Welke meldingen**.
 
 ## Eigen berichten van Lymow *(v2.8.1)*
 

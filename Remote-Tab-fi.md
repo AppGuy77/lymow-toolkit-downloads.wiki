@@ -73,7 +73,14 @@ mobiilidataa koko ajan.
 Kamera lähettää kuvaa riippumatta siitä, onko leikkuri kotisi **WiFi**-verkossa vai ulkona **4G:ssä/mobiiliverkossa**.
 
 - Se **käyttää ensin WiFiä** (ei mobiilidataa) ja siirtyy itse 4G:hen, palaten WiFiin heti kun
-  leikkuri on taas sen kautta tavoitettavissa.
+  leikkuri on taas sen kautta tavoitettavissa. *(v2.8.5)* WiFi-kuva käynnistyy **Toolkitin kautta**
+  — samalla tavalla kuin VLC avaa leikkurin kameran — ja sen pitäisi näkyä muutamassa sekunnissa. Yhteys muodostetaan
+  kerran, ja se pysyy: kun saman leikkurin kamera avataan toisella näytöllä, kuva siirtyy sinne, ja ensimmäisellä
+  näytöllä lukee **Toisella näytöllä · napauta ottaaksesi takaisin**.
+- **Kun WiFi ei voi toimia, se kerrotaan muutamalla sanalla** *(v2.8.5)*: **WiFi pois**, **WiFi: ei IP-osoitetta** (leikkurin
+  WiFi ei antanut sille osoitetta) tai **WiFi: IP ei tavoitettavissa** (osoite ei vastaa Toolkitille). **Automaattinen**-tilassa
+  kamera siirtyy silloin suoraan 4G:hen. **Asetukset → Kamera — signaalitasot** näyttää kunkin leikkurin verkon: WiFin,
+  johon se liittyi, sen osoitteen ja sen, vastaako osoite.
 - Tila **kertoo aina, kumpaa käytät**, joten tiedät, milloin kulutat mobiilidataa. Puhelimessa se on lyhyt — **🛜** Wi-Fi, **4G** mobiiliverkko — sen sijaan, että se olisi pitkä rivi, joka ennen valui näytön reunan yli *(v2.7.1)*.
 - **Kodin ulkopuolella tai kun suora yhteys ei muodostu, kuva tulee ”Toolkitin kautta”** (v2.1.8):
   Toolkit hakee leikkurin kameran kuvan kotiverkkosi kautta ja välittää sen sinulle omalla sisäänkirjautuneella
@@ -86,7 +93,15 @@ Kamera lähettää kuvaa riippumatta siitä, onko leikkuri kotisi **WiFi**-verko
   näytön tilassa ja ruudukon jokaisessa kamerassa — yksi asetus leikkuria kohden, tallennettu palvelimelle, joten
   se on sama jokaisella laitteella jolla kirjaudut sisään ja palaa aina viimeisimpään valintaasi. Leikkuri jota
   et ole koskaan asettanut käyttää Auto-tilaa.
-- **Signaalitasot ovat sinun** (v2.1.5). Oletuksena kuva yhdistää uudelleen, kun leikkurin WiFi näyttää -70 dBm tai parempaa, ja Auto poistuu WiFistä, kun kuva menettää noin puolet kuvistaan. Jos leikkurisi toimii heikommalla signaalilla osassa pihaa, avaa **Asetukset → Kamera** ja siirrä liukusäätimiä: WiFi-uudelleenyhdistystaso (-95…-65 dBm), valinnainen 4G-vähimmäissignaali ennen jokaista 4G-yritystä, sääntö jolla Auto poistuu WiFistä (pudonneet kuvat sekunnissa tai WiFi-signaalitaso) sekä taso, jolla Auto palaa. Asetetaan leikkurikohtaisesti ja tallennetaan Toolkitiin, joten jokainen laite, jolla kirjaudut, käyttää samoja tasoja ja päivitys säilyttää ne. Live-rivi näyttää leikkurin nykyisen signaalin valinnan aikana.
+- **Signaalitasot ovat sinun** (v2.1.5). Oletuksena kuva yhdistää uudelleen, kun leikkurin
+  WiFi näyttää -70 dBm tai parempaa, ja Auto poistuu WiFistä, kun kuva menettää noin puolet kuvistaan.
+  Jos leikkurisi toimii heikommalla signaalilla osassa pihaa, avaa **Asetukset → Kamera** ja siirrä
+  liukusäätimiä: WiFi-uudelleenyhdistystaso (-95…-65 dBm), valinnainen 4G-vähimmäissignaali ennen jokaista
+  4G-yritystä, sääntö jolla Auto poistuu WiFistä (pudonneet kuvat sekunnissa tai WiFi-signaalitaso)
+  sekä taso, jolla Auto palaa. Asetetaan leikkurikohtaisesti ja tallennetaan Toolkitiin, joten jokainen laite,
+  jolla kirjaudut, käyttää samoja tasoja ja päivitys säilyttää ne. Live-rivi näyttää leikkurin nykyisen
+  signaalin valinnan aikana. *(v2.8.5)* Auto noudattaa näitä tasoja jokaisessa WiFi-kuvassa — Kauko-ohjauksessa,
+  kameraikkunassa ja ruudukon jokaisessa ruudussa — ja 4G:tä käyttävä ruudukon ruutu palaa WiFiin paluutasollasi.
 
 > ### 📍 Sillä, mihin asennat Toolkitin, on merkitystä — vain kameran kannalta
 > Kaikki muu kulkee pilven kautta, joten Toolkit voi sijaita **millä tahansa aina päällä olevalla,
@@ -98,11 +113,15 @@ Kamera lähettää kuvaa riippumatta siitä, onko leikkuri kotisi **WiFi**-verko
 
 ### Jos kamera ei käynnisty
 
-- **Siirtyykö WiFi-kamera aina 4G:hen? Tarkista ensin reitittimesi multicast-asetukset.** WiFi-kuva on
-  suora yhteys puhelimesi/tietokoneesi ja leikkurin välillä, ja ne löytävät toisensa multicastin avulla.
-  Kytke PÄÄLLE **multicast routing** (LAN → IPTV) *ja* **IGMP Snooping** (Wireless → Professional). Jos
-  jompikumpi on pois päältä, WiFi-kamera ei voi koskaan muodostaa yhteyttä — ei Toolkitissa *eikä*
-  virallisessa Lymow-sovelluksessa — mutta 4G toimii silti. Katso toimivaksi todettu esimerkki sivulta
+- **Kuvan alla olevalla rivillä lukee WiFi: ei IP-osoitetta tai WiFi: IP ei tavoitettavissa?** Leikkuri liittyi WiFi-verkkoosi,
+  mutta sillä ei ole siinä toimivaa osoitetta — usein syynä on kantamanlaajennin, joka jakaa omia osoitteitaan. Yhdistä
+  leikkurin WiFi uudelleen virallisessa sovelluksessa (tai käynnistä laajennin uudelleen); **Asetukset → Kamera — signaalitasot**
+  näyttää osoitteen, jonka leikkuri sai.
+- **Siirtyykö WiFi-kamera aina 4G:hen? Tarkista ensin reitittimesi multicast-asetukset.** WiFi-kuvan
+  viimeinen yritys on suora yhteys puhelimesi/tietokoneesi ja leikkurin välillä, ja ne löytävät toisensa
+  multicastin avulla. Kytke PÄÄLLE **multicast routing** (LAN → IPTV) *ja* **IGMP Snooping**
+  (Wireless → Professional). Jos jompikumpi on pois päältä, WiFi-kamera ei voi koskaan muodostaa yhteyttä — ei
+  Toolkitissa *eikä* virallisessa Lymow-sovelluksessa — mutta 4G toimii silti. Katso toimivaksi todettu esimerkki sivulta
   **[Vianmääritys](Troubleshooting-fi)**.
 - Leikkurin on oltava **hereillä**. Kamera, joka ilmoittaa ”käynnistyy…” muttei koskaan käynnisty, on
   useimmiten lepotilassa oleva tai latausasemalla ilman kameran virtaa oleva leikkuri — herätä se ja kokeile
@@ -212,6 +231,10 @@ Nämä ovat myös virallisessa sovelluksessa, joten ne ovat oikeita leikkuriaset
   napautus vastaa silloin ”Valot pysyvät sammuksissa latauksen aikana” komennon lähettämisen sijaan; Odottaa-tilassa, leikatessa
   ja kauko-ohjauksessa valo toimii. Leikkuri sytyttää valonsa jokaisella paluumatkalla
   latausasemalle; Toolkit ei koskaan sammuta sitä — leikkuri tarvitsee sitä nähdäkseen latausaseman. *(v2.7)*
+  *(v2.8.5)* Leikkuri ilmoittaa valonsa kirkkautena — matala, keskitaso ja korkea tarkoittavat kaikki **päällä** (vie osoitin
+  💡:n päälle nähdäksesi, mikä niistä). Yöllä, **Aja yöllä valot päällä** -aikaikkunan sisällä, leikkuri sytyttää valonsa itse
+  kauko-ohjauksessa ja sammuttaa sen taas, kun se poistuu kauko-ohjauksesta; 💡 seuraa sitä, ja kun leikkuri on kerran
+  ottanut napautuksesi vastaan, sitä, mitä leikkuri tekee valolle sen jälkeen, ei koskaan kumota lähettämällä komentoa uudelleen.
 
 Sama painike on leikkurin tilan vieressä **[Yleiskuvassa](Overview-Tab-fi)**. Ajastettuja valoja
 varten katso **Aja yöllä valot päällä** kohdassa **[Asetukset](Settings-Tab-fi)** — se aikataulu on

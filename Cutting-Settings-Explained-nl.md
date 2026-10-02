@@ -26,15 +26,26 @@ ze springen niet terug naar oude waarden en overleven een nieuwe browser.
 Dat is dezelfde regel die de officiële app gebruikt. Hij geldt voor hoogte, snelheid, hoek, patroon, kruismaaien,
 baanafstand, rand en obstakelinstellingen.
 
-**Globale instellingen opslaan terwijl sommige zones aangepast zijn, vraagt wat er moet gebeuren** *(v1.51.7)*:
-**Aangepast behouden** — elke zone houdt alleen de waarden die hij zelf heeft aangepast; elke andere instelling op elke
-zone volgt de nieuwe globale. **Zones overschrijven** — de aangepaste instellingen van de zones worden op de
-maaier verwijderd zodat alle zones de globale gebruiken, en een resultaatvenster laat zien wat de maaier werkelijk heeft bewaard.
+**Meerdere zones geselecteerd — elke zone houdt de zijne** *(v2.8.5)*: bij elke instelling staat **Aangepast** (de eigen
+instelling van de zone, opgeslagen op de maaier), **Globaal** (de zone volgt de globale) of **Gemengd** (de geselecteerde
+zones verschillen — elke zone houdt de zijne tot je die instelling wijzigt). **↺ Globaal gebruiken** zet één instelling
+van de geselecteerde zones terug naar de globale; er wordt eerst om bevestiging gevraagd.
 
-**De Toolkit en de officiële app delen één set instellingen.** Beide lezen en schrijven dezelfde
-globale configuratie en dezelfde configuraties per zone op de maaier, en de laatste keer opslaan wint, per zone. Een globale instelling
-die je in de Toolkit opslaat, zie je in de app; een globale instelling die je in de app wijzigt, pikt de Toolkit op zodra
-de maaier zijn kaart weer verstuurt.
+**Bij opslaan wordt gevraagd waar de wijziging heen moet** *(v2.8.5)*: **Opgegeven zones bijwerken** — de geselecteerde
+zones krijgen de nieuwe waarden als hun aangepaste instellingen; **Globaal** — de globale instellingen krijgen ze en de
+aangepaste instellingen van ELKE zone worden gewist; **Aangepaste instellingen behouden** — de globale instellingen
+krijgen ze, elke zone houdt de zijne. Alleen de instellingen die je hebt gewijzigd worden geschreven, en het antwoord
+van de maaier wordt teruggelezen.
+
+**Een aangepaste zone maaien vraagt hoe er gemaaid moet worden** *(v2.8.5)*: met de eigen instellingen van elke zone
+(de standaard), met de globale instellingen (alleen deze keer, of de globale bijwerken), of met de vier getoonde
+**Maaierinstellingen** (alleen deze keer, de globale bijwerken, of de aangepaste instellingen behouden).
+
+**De zone-instellingen op de maaier zijn de waarheid** *(v2.8.5)*. De Toolkit en de officiële app lezen en schrijven
+dezelfde globale configuratie en dezelfde configuraties per zone op de maaier. Een wijziging in de officiële app
+verschijnt vanzelf in de Toolkit zodra de maaier zijn kaart weer verstuurt — er is geen waarschuwing meer dat ze het
+„oneens” zijn. Een wijziging die op een bezige maaier wacht, wordt bewaard tot de maaier hem overneemt.
+**Messnelheid** wordt per zone op de maaier opgeslagen en wordt tijdens het maaien niet gewijzigd.
 
 Zones met verschillende instellingen **maaien samen in één run** — elke zone draagt zijn eigen instellingen
 op de maaier, dus de run hoeft niet opgesplitst te worden.

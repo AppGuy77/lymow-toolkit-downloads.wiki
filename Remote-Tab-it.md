@@ -73,7 +73,14 @@ La **velocità di guida** si regola direttamente lì, nella scheda Controllo rem
 La telecamera trasmette sia quando il robot è sul **Wi-Fi** di casa sia quando è fuori in **4G/rete cellulare**.
 
 - **Usa prima il Wi-Fi** (nessun dato cellulare) e passa al 4G da solo, tornando
-  al Wi-Fi nel momento in cui il robot è di nuovo raggiungibile lì.
+  al Wi-Fi nel momento in cui il robot è di nuovo raggiungibile lì. *(v2.8.5)* L'immagine Wi-Fi parte **tramite il Toolkit**
+  — come VLC apre la telecamera del robot — e dovrebbe comparire in pochi secondi. Si connette una volta e resta: se apri
+  la telecamera dello stesso robot su un altro schermo, quello schermo la prende per sé e il primo riporta
+  **Su un altro schermo · tocca per riprenderla**.
+- **Quando il Wi-Fi non può funzionare, lo dice in poche parole** *(v2.8.5)*: **WiFi spento**, **WiFi: nessun IP** (il Wi-Fi
+  del robot non gli ha assegnato un indirizzo) o **WiFi: IP non raggiungibile** (l'indirizzo non risponde al Toolkit). Su **Auto** la
+  telecamera passa allora direttamente al 4G. **Impostazioni → Telecamera — livelli di segnale** mostra la rete di ogni robot: il Wi-Fi
+  a cui si è collegato, il suo indirizzo e se risponde.
 - Lo stato **ti dice sempre su quale dei due sei**, così sai quando stai consumando dati
   cellulari. Su un telefono è breve — **🛜** per il Wi-Fi, **4G** per la rete cellulare — invece
   di una lunga riga che prima usciva dal bordo dello schermo *(v2.7.1)*.
@@ -89,7 +96,15 @@ La telecamera trasmette sia quando il robot è sul **Wi-Fi** di casa sia quando 
   della telecamera, a schermo intero e su ogni telecamera della griglia — un'impostazione per robot, salvata sul
   server, quindi uguale su ogni dispositivo da cui accedi, e torna sempre alla tua ultima scelta. Un robot mai
   impostato usa Auto.
-- **I livelli di segnale sono vostri** (v2.1.5). Per impostazione predefinita l'immagine si riconnette quando il Wi-Fi del tosaerba segna -70 dBm o meglio, e Auto lascia il Wi-Fi quando l'immagine perde circa metà dei suoi fotogrammi. Se il vostro tosaerba lavora con un segnale più debole in una parte del giardino, aprite **Impostazioni → Fotocamera** e spostate i cursori: il livello di riconnessione Wi-Fi (da -95 a -65 dBm), un segnale 4G minimo opzionale prima di ogni tentativo 4G, la regola con cui Auto lascia il Wi-Fi (fotogrammi persi al secondo, o un livello di segnale Wi-Fi) e il livello a cui Auto torna. Impostati per tosaerba e salvati sul Toolkit, così ogni dispositivo da cui accedete usa gli stessi livelli e un aggiornamento li conserva. Una riga in tempo reale mostra il segnale attuale del tosaerba mentre scegliete.
+- **I livelli di segnale li scegli tu** (v2.1.5). Per impostazione predefinita l'immagine si riconnette quando il Wi-Fi del robot
+  segna -70 dBm o meglio, e Auto lascia il Wi-Fi quando l'immagine perde circa metà dei suoi fotogrammi.
+  Se il tuo robot lavora con un segnale più debole in una parte del giardino, apri **Impostazioni → Telecamera** e sposta
+  i cursori: il livello di riconnessione Wi-Fi (da -95 a -65 dBm), un segnale 4G minimo opzionale prima di ogni
+  tentativo 4G, la regola con cui Auto lascia il Wi-Fi (fotogrammi persi al secondo, o un livello di segnale Wi-Fi)
+  e il livello a cui Auto torna. Si impostano per robot e vengono salvati sul Toolkit, così ogni dispositivo da cui accedi
+  usa gli stessi livelli e un aggiornamento li conserva. Una riga in tempo reale mostra il segnale attuale del robot
+  mentre scegli. *(v2.8.5)* Auto segue questi livelli su ogni immagine Wi-Fi — il Controllo remoto, la finestra della
+  telecamera e ogni riquadro della griglia — e un riquadro della griglia in 4G torna al Wi-Fi al tuo livello di ritorno.
 
 > ### 📍 Dove installi il Toolkit conta — solo per la telecamera
 > Tutto il resto passa dal cloud, quindi il Toolkit può stare su **qualsiasi computer sempre acceso
@@ -101,8 +116,11 @@ La telecamera trasmette sia quando il robot è sul **Wi-Fi** di casa sia quando 
 
 ### Se la telecamera non parte
 
-- **La telecamera Wi-Fi passa sempre al 4G? Controlla prima le impostazioni multicast del router.** L'immagine
-  Wi-Fi è un collegamento diretto tra il tuo telefono/PC e il robot, e i due si trovano
+- **La riga sotto l'immagine dice WiFi: nessun IP o WiFi: IP non raggiungibile?** Il robot si è collegato al tuo Wi-Fi ma non ha
+  un indirizzo funzionante — spesso è colpa di un ripetitore che assegna indirizzi propri. Ricollega il Wi-Fi del robot
+  nell'app ufficiale (o riavvia il ripetitore); **Impostazioni → Telecamera — livelli di segnale** mostra l'indirizzo che ha ricevuto.
+- **La telecamera Wi-Fi passa sempre al 4G? Controlla prima le impostazioni multicast del router.** L'ultimo
+  tentativo dell'immagine Wi-Fi è un collegamento diretto tra il tuo telefono/PC e il robot, e i due si trovano
   tramite multicast. Attiva **multicast routing** (LAN → IPTV) *e* **IGMP Snooping**
   (Wireless → Professional). Con anche uno solo dei due disattivato, la telecamera Wi-Fi non potrà mai connettersi — nel
   Toolkit *o* nell'app ufficiale Lymow — mentre il 4G continua a funzionare. Vedi
@@ -213,6 +231,10 @@ Presenti anche nell'app ufficiale, quindi sono vere impostazioni del robot:
   tocco in quel momento risponde «Le luci restano spente durante la ricarica» invece di inviare il comando; in Attesa, durante
   il taglio e in controllo remoto la luce funziona. Il robot si illumina da solo a ogni rientro alla
   base; il Toolkit non lo spegne mai — al robot serve per vedere la base. *(v2.7)*
+  *(v2.8.5)* Il robot riporta la luce come una luminosità — bassa, media o alta valgono tutte come **accesa** (passa il mouse
+  sul 💡 per vedere quale). Di notte, dentro la sua finestra **Di notte guida con le luci**, il robot accende la luce da solo
+  in controllo remoto e la spegne di nuovo quando ne esce; il 💡 lo segue, e una volta che il robot ha accettato il tuo
+  tocco, quello che fa poi con la luce non viene mai contraddetto da un nuovo invio.
 
 Lo stesso pulsante si trova accanto allo stato del robot nella **[Panoramica](Overview-Tab-it)**. Per le luci
 a orario, vedi **Di notte guida con le luci** in **[Impostazioni](Settings-Tab-it)** — quella programmazione è

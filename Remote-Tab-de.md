@@ -74,7 +74,14 @@ Die **Fahrgeschwindigkeit** lässt sich direkt dort im Tab Fernsteuerung einstel
 Die Kamera streamt, egal ob der Mäher in deinem **WiFi** zu Hause ist oder draußen über **4G/Mobilfunk** läuft.
 
 - Sie **nutzt zuerst WiFi** (keine Mobilfunkdaten) und weicht von selbst auf 4G aus — und wechselt wieder
-  zurück auf WiFi, sobald der Mäher dort erreichbar ist.
+  zurück auf WiFi, sobald der Mäher dort wieder erreichbar ist. *(v2.8.5)* Das WiFi-Bild startet **über das Toolkit**
+  — so, wie VLC die Kamera des Mähers öffnet — und sollte nach wenigen Sekunden erscheinen. Es verbindet sich einmal und
+  bleibt: Öffnest du die Kamera desselben Mähers auf einem anderen Bildschirm, übernimmt dieser sie, und der erste
+  Bildschirm zeigt **Auf anderem Bildschirm · zum Zurückholen tippen**.
+- **Kann WiFi nicht funktionieren, sagt sie es in wenigen Worten** *(v2.8.5)*: **WiFi aus**, **WiFi: keine IP** (das WiFi
+  des Mähers hat ihm keine Adresse gegeben) oder **WiFi: IP nicht erreichbar** (die Adresse antwortet dem Toolkit nicht).
+  Bei **Auto** wechselt die Kamera dann direkt auf 4G. **Einstellungen → Kamera — Signalpegel** zeigt das Netzwerk jedes
+  Mähers: das WiFi, mit dem er verbunden ist, seine Adresse und ob sie antwortet.
 - Der Status **sagt dir immer, auf welcher Verbindung du bist**, damit du weißt, wann du
   Mobilfunkdaten verbrauchst. Auf dem Handy ist er kurz — **🛜** für Wi-Fi, **4G** für Mobilfunk — statt einer langen Zeile, die früher über den Bildschirmrand hinauslief *(v2.7.1)*.
 - **Von unterwegs, oder wenn die direkte Verbindung nicht zustande kommt, kommt das Bild „über das Toolkit“** (v2.1.8):
@@ -88,7 +95,16 @@ Die Kamera streamt, egal ob der Mäher in deinem **WiFi** zu Hause ist oder drau
   Vollbild und an jeder Kamera im Raster — eine Einstellung pro Mäher, auf dem Server gespeichert, also auf jedem
   Gerät gleich, mit dem du dich anmeldest, und immer wieder deine letzte Wahl. Ein nie eingestellter Mäher
   verwendet Auto.
-- **Die Signalpegel gehören Ihnen** (v2.1.5). Standardmäßig verbindet sich das Bild neu, sobald das WLAN des Mähers -70 dBm oder besser meldet, und Auto verlässt WLAN, wenn das Bild etwa die Hälfte seiner Bilder verliert. Arbeitet Ihr Mäher in einem Teil des Gartens mit schwächerem Signal, öffnen Sie **Einstellungen → Kamera** und verschieben die Regler: den WLAN-Neuverbindungspegel (-95 bis -65 dBm), ein optionales 4G-Mindestsignal vor jedem 4G-Versuch, die Regel, nach der Auto WLAN verlässt (verlorene Bilder pro Sekunde oder ein WLAN-Signalpegel), und den Pegel, bei dem Auto zurückkehrt. Je Mäher gesetzt und auf dem Toolkit gespeichert, sodass jedes Gerät, an dem Sie sich anmelden, dieselben Pegel nutzt und ein Update sie behält. Eine Live-Zeile zeigt beim Wählen das aktuelle Signal des Mähers.
+- **Die Signalpegel gehören dir** (v2.1.5). Standardmäßig verbindet sich das Bild neu, sobald das WiFi des Mähers
+  -70 dBm oder besser meldet, und Auto verlässt WiFi, wenn das Bild etwa die Hälfte seiner Einzelbilder verliert.
+  Arbeitet dein Mäher in einem Teil des Gartens mit schwächerem Signal, öffne **Einstellungen → Kamera** und verschiebe
+  die Regler: den WiFi-Neuverbindungspegel (-95 bis -65 dBm), ein optionales 4G-Mindestsignal vor jedem
+  4G-Versuch, die Regel, nach der Auto WiFi verlässt (verlorene Bilder pro Sekunde oder ein WiFi-Signalpegel),
+  und den Pegel, bei dem Auto zurückkehrt. Je Mäher gesetzt und auf dem Toolkit gespeichert, sodass jedes Gerät, an dem
+  du dich anmeldest, dieselben Pegel nutzt und ein Update sie behält. Eine Live-Zeile zeigt beim Wählen das aktuelle
+  Signal des Mähers. *(v2.8.5)* Auto folgt diesen Pegeln bei jedem WiFi-Bild — in der Fernsteuerung, im
+  Kamerafenster und auf jeder Kachel im Raster —, und eine Kachel im Raster, die auf 4G läuft, kehrt bei deinem
+  Rückkehr-Pegel zu WiFi zurück.
 
 > ### 📍 Wo du das Toolkit installierst, ist wichtig — aber nur für die Kamera
 > Alles andere läuft über die Cloud, das Toolkit kann also auf **jedem dauerhaft laufenden Computer
@@ -100,9 +116,13 @@ Die Kamera streamt, egal ob der Mäher in deinem **WiFi** zu Hause ist oder drau
 
 ### Wenn die Kamera nicht startet
 
-- **WiFi-Kamera weicht immer auf 4G aus? Prüfe zuerst die Multicast-Einstellungen deines Routers.** Das
-  WiFi-Bild ist eine direkte Verbindung zwischen deinem Handy/PC und dem Mäher, und die beiden finden sich
-  über Multicast. Schalte **Multicast-Routing** (LAN → IPTV) *und* **IGMP Snooping**
+- **Die Zeile unter dem Bild zeigt WiFi: keine IP oder WiFi: IP nicht erreichbar?** Der Mäher ist in deinem WiFi, hat
+  dort aber keine funktionierende Adresse — oft vergibt ein Repeater seine eigenen Adressen. Verbinde das WiFi des Mähers
+  in der offiziellen App neu (oder starte den Repeater neu); **Einstellungen → Kamera — Signalpegel** zeigt die Adresse,
+  die er bekommen hat.
+- **WiFi-Kamera weicht immer auf 4G aus? Prüfe zuerst die Multicast-Einstellungen deines Routers.** Der
+  letzte Versuch des WiFi-Bildes ist eine direkte Verbindung zwischen deinem Handy/PC und dem Mäher, und die beiden
+  finden sich über Multicast. Schalte **Multicast-Routing** (LAN → IPTV) *und* **IGMP Snooping**
   (Wireless → Professional) EIN. Ist eines davon aus, kann die WiFi-Kamera nie verbinden — weder im
   Toolkit *noch* in der offiziellen Lymow-App —, während 4G weiter funktioniert. Siehe
   **[Fehlerbehebung](Troubleshooting-de)** für ein bekanntermaßen funktionierendes Beispiel.
@@ -217,6 +237,10 @@ Auch in der offiziellen App, das sind also echte Mähereinstellungen:
   Wartet, während des Mähens und in der Fernsteuerung funktioniert das Licht. Der Mäher schaltet sein Licht auf jeder
   Fahrt zurück zur Ladestation selbst ein; das Toolkit schaltet das nie aus — der Mäher braucht es, um die Ladestation
   zu sehen. *(v2.7)*
+  *(v2.8.5)* Der Mäher meldet sein Licht als Helligkeit — niedrig, mittel und hoch bedeuten alle **an** (zeig mit der Maus
+  auf die 💡, um zu sehen, welche). Nachts, innerhalb seines Zeitfensters **Nachts mit Licht fahren**, schaltet der Mäher
+  sein Licht in der Fernsteuerung von selbst ein und wieder aus, wenn er die Fernsteuerung verlässt; die 💡 folgt ihm, und
+  sobald der Mäher deinen Tipp übernommen hat, sendet das Toolkit nie etwas gegen das, was er danach mit dem Licht macht.
 
 Dieselbe Schaltfläche sitzt neben dem Status des Mähers in der **[Übersicht](Overview-Tab-de)**. Für Licht nach
 Zeitplan siehe **Nachts mit Licht fahren** in den **[Einstellungen](Settings-Tab-de)** — dieser Zeitplan ist

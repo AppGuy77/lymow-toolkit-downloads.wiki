@@ -73,7 +73,14 @@ ellers bliver plæneklipperen i fjernstyring.** Knivene drejer kun videre, så l
 Kameraet streamer, uanset om plæneklipperen er på dit hjemme-**Wi-Fi** eller ude på **4G/mobilnettet**.
 
 - Det **bruger Wi-Fi først** (ingen mobildata) og falder selv tilbage til 4G, og skifter tilbage
-  til Wi-Fi, i det øjeblik plæneklipperen igen kan nås dér.
+  til Wi-Fi, i det øjeblik plæneklipperen igen kan nås dér. *(v2.8.5)* Wi-Fi-billedet starter **via Toolkittet**
+  — på samme måde som VLC åbner plæneklipperens kamera — og bør dukke op i løbet af få sekunder. Det forbinder én gang
+  og bliver ved: åbner du den samme plæneklippers kamera på en anden skærm, overtager den skærm det, og den første
+  skærm viser **På en anden skærm · tryk for at tage den tilbage**.
+- **Når Wi-Fi ikke kan bruges, fortæller kameraet det med få ord** *(v2.8.5)*: **WiFi fra**, **WiFi: ingen IP**
+  (plæneklipperens Wi-Fi gav den ingen adresse) eller **WiFi: IP kan ikke nås** (adressen svarer ikke Toolkittet). På
+  **Auto** går kameraet så direkte over på 4G. **Indstillinger → Kamera — signalniveauer** viser hver plæneklippers
+  netværk: det Wi-Fi, den er tilsluttet, dens adresse, og om den svarer.
 - Statussen **fortæller altid, hvilken du er på**, så du ved, hvornår du bruger mobildata. På en telefon er den kort — **🛜** for Wi-Fi, **4G** for mobil — i stedet for en lang linje, der før løb ud over skærmkanten *(v2.7.1)*.
 - **Uden for hjemmet, eller når den direkte forbindelse ikke bliver oprettet, kommer billedet „via Toolkit“**
   (v2.1.8): Toolkittet henter plæneklipperens kamera over dit hjemmenetværk og sender det videre til dig over
@@ -87,7 +94,16 @@ Kameraet streamer, uanset om plæneklipperen er på dit hjemme-**Wi-Fi** eller u
   kameravisninger, i fuld skærm og på hvert kamera i gitteret — én indstilling pr. klipper, gemt på serveren, så
   den er den samme på alle enheder du logger ind fra, og altid vender tilbage til dit seneste valg. En klipper
   du aldrig har indstillet bruger Auto.
-- **Signalniveauerne er dine** (v2.1.5). Som standard forbinder billedet igen, når robottens WiFi melder -70 dBm eller bedre, og Auto forlader WiFi, når billedet taber omkring halvdelen af sine billeder. Arbejder din robot med svagere signal i en del af haven, så åbn **Indstillinger → Kamera** og flyt skyderne: WiFi-genforbindelsesniveauet (-95 til -65 dBm), et valgfrit minimum for 4G-signal før hvert 4G-forsøg, reglen Auto bruger til at forlade WiFi (tabte billeder i sekundet eller et WiFi-signalniveau) og niveauet, hvor Auto vender tilbage. Sat pr. robot og gemt på Toolkit, så alle enheder, du logger ind fra, bruger de samme niveauer, og en opdatering beholder dem. En live-linje viser robottens aktuelle signal, mens du vælger.
+- **Signalniveauerne er dine** (v2.1.5). Som standard forbinder billedet igen, når plæneklipperens
+  Wi-Fi melder -70 dBm eller bedre, og Auto forlader Wi-Fi, når billedet taber omkring halvdelen af sine billeder.
+  Arbejder din plæneklipper med et svagere signal i en del af haven, så åbn **Indstillinger → Kamera**, og flyt
+  skyderne: Wi-Fi-genforbindelsesniveauet (-95 til -65 dBm), et valgfrit minimum for 4G-signalet før hvert
+  4G-forsøg, reglen Auto bruger til at forlade Wi-Fi (tabte billeder i sekundet eller et Wi-Fi-signalniveau)
+  og niveauet, hvor Auto vender tilbage. Sat pr. plæneklipper og gemt på Toolkittet, så alle enheder, du logger
+  ind fra, bruger de samme niveauer, og en opdatering beholder dem. En live-linje viser plæneklipperens aktuelle
+  signal, mens du vælger. *(v2.8.5)* Auto følger disse niveauer på hvert Wi-Fi-billede — fanen Fjernstyring,
+  kameravinduet og hvert kamera i gitteret — og et kamera i gitteret, der er på 4G, vender tilbage til Wi-Fi ved
+  dit returniveau.
 
 > ### 📍 Hvor du installerer Toolkittet, har betydning — kun for kameraet
 > Alt andet går gennem skyen, så Toolkittet kan ligge på **enhver computer, der altid er tændt
@@ -99,8 +115,12 @@ Kameraet streamer, uanset om plæneklipperen er på dit hjemme-**Wi-Fi** eller u
 
 ### Hvis kameraet ikke vil starte
 
+- **Står der WiFi: ingen IP eller WiFi: IP kan ikke nås i linjen under billedet?** Plæneklipperen er på dit Wi-Fi,
+  men har ingen fungerende adresse dér — ofte er det en Wi-Fi-forstærker, der uddeler sine egne adresser. Forbind
+  plæneklipperens Wi-Fi igen i den officielle app (eller genstart forstærkeren);
+  **Indstillinger → Kamera — signalniveauer** viser den adresse, den fik.
 - **Falder Wi-Fi-kameraet altid tilbage til 4G? Tjek først din routers multicast-indstillinger.**
-  Wi-Fi-billedet er en direkte forbindelse mellem din telefon/pc og plæneklipperen, og de finder hinanden
+  Wi-Fi-billedets sidste forsøg er en direkte forbindelse mellem din telefon/pc og plæneklipperen, og de finder hinanden
   ved hjælp af multicast. Slå **multicast routing** (LAN → IPTV) *og* **IGMP Snooping**
   (Wireless → Professional) TIL. Er bare en af dem slået fra, kan Wi-Fi-kameraet aldrig tilslutte — hverken i
   Toolkittet *eller* i den officielle Lymow-app — mens 4G bliver ved med at virke. Se
@@ -214,6 +234,11 @@ Findes også i den officielle app, så det er rigtige plæneklipperindstillinger
   tryk svarer da „Lyset forbliver slukket under opladning“ i stedet for at sende kommandoen; ved Venter, under
   klipning og i fjernstyring virker lyset. Plæneklipperen tænder selv lyset på hver tur tilbage til
   ladestationen; det slukker Toolkittet aldrig — plæneklipperen skal bruge det for at se ladestationen. *(v2.7)*
+  *(v2.8.5)* Plæneklipperen melder sit lys som en lysstyrke — lav, mellem og høj betyder alle **tændt** (hold
+  musen over 💡 for at se hvilken). Om natten, inden for sit tidsrum for **Kør om natten med lys**, tænder
+  plæneklipperen selv lyset i fjernstyring og slukker det igen, når den forlader fjernstyring; 💡 følger med, og
+  når plæneklipperen først har taget imod dit tryk, sender Toolkittet aldrig noget imod det, den bagefter selv gør
+  med lyset.
 
 Den samme knap sidder ved siden af plæneklipperens status på **[Oversigt](Overview-Tab-da)**. For lys
 på en timer, se **Kør om natten med lys** under **[Indstillinger](Settings-Tab-da)** — den tidsplan

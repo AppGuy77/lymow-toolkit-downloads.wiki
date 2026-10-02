@@ -40,10 +40,14 @@ kanalen slås på.
 aviseringar → Välj…** öppnar varje meddelande med en egen på/av-brytare och en **Testa**-knapp. **Skicka
 test** på sidan skickar ett test till varje telefon i listan och rapporterar vad var och en svarade.
 
-**Hur ett jobb slutade** kommer från klipparens egen rapport när uppdraget är slut *(v2.8.1)*: **Jobb klart** bara när
-klipparen säger att det slutfördes, **Jobb avbrutet** när det avbröts, **Jobb avslutat** när klipparen inte lämnade någon rapport.
-**Dockar för att ladda** skickas bara när klipparen ligger på sin egen återgångsnivå för batteriet; en tur hem efter en
-avbrytning eller på grund av regn är bara **Dockar**.
+**Uppsättningen** *(v2.8.5)*: **Klippningen har startat** (med zonerna den klipper), **Zon klar** (med zonens namn),
+**ett meddelande per tur till laddstationen** när utfallet är känt — *Återgår till laddstationen för att ladda — uppdrag kvar* (en
+laddpaus; ”återupptas inte av sig självt” när den inte åker ut igen av sig själv), *— uppdraget klart*, *— uppdraget avbrutet* eller
+*— uppdraget slutade vid N %* — **Återupptar jobbet**, fel och varningar, manuell åtgärd krävs, och **Fulladdad**.
+**Jobb klart** bara när uppdraget verkligen är klart (klipparens egna framsteg nådde slutet); annars
+**Uppdraget slutade vid N % — ej slutfört**. Lymows egna meddelanden om samma händelser upprepas inte. **Pausad**,
+**Stannade på gräsmattan**, **Fel kvitterat**, **Toolkit uppdaterat** och **Flera omgångar** (omgång klar) slogs av en gång
+i v2.8.5 — slå på någon av dem igen under **Vilka aviseringar**.
 
 ## Lymows egna meddelanden *(v2.8.1)*
 
