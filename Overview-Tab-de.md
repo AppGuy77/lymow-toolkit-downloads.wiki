@@ -61,7 +61,7 @@ das Raster), und 🎯 **Zentrieren**, das mit der Karte zu diesem Mäher springt
   eigenem 💡 Licht und eigenen Kacheln. Die Schaltfläche Dashboard klappt den ganzen Baum auf eine Zeile zusammen (wie viele
   Mäher); die Schaltfläche einer Zeile klappt diesen Mäher auf seine behaltenen Kacheln zusammen.
 - **Die Kacheln füllen die Breite** *(v2.9)*, und eine Kachel mit mehr Inhalt bekommt mehr Platz.
-- **Minimal** *(v2.9)*, der Schalter in der Dashboard-Kopfzeile, zeigt eine Zeile pro Kachel — ihren Titel und Wert; die Details
+- **Minimal** *(v2.9)*, der Schalter in der Dashboard-Kopfzeile, zeigt von jeder Kachel nur Titel und Wert, in einer Zeile, wo sie passen; die Details
   einer Kachel stehen in ihrem Tooltip. Handys starten in Minimal, und Handy und Computer behalten jeweils ihre eigene Wahl.
 
 Wenn die Verbindung zur Lymow-Cloud hakt, sagt es die Kopfzeile ehrlich —

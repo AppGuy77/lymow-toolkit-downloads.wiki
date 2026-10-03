@@ -61,7 +61,7 @@ a grelha), e 🎯 **centrar**, que salta com o mapa para este robô. No Modo Fro
   contorno, luz 💡 e cartões. O botão Painel recolhe a árvore inteira numa só linha (quantos
   robôs); o botão de uma linha recolhe esse robô aos seus cartões mantidos.
 - **Os cartões preenchem a largura** *(v2.9)*, e um cartão com mais para dizer recebe mais espaço.
-- **Minimalista** *(v2.9)*, o interruptor no cabeçalho do painel, mostra uma linha por cartão — o seu título e valor; os
+- **Minimalista** *(v2.9)*, o interruptor no cabeçalho do painel, mostra apenas o título e o valor de cada cartão, numa linha quando cabem; os
   detalhes de um cartão estão na sua dica. Os telemóveis começam em Minimalista, e um telemóvel e um computador guardam cada
   um a sua própria escolha.
 

@@ -61,7 +61,7 @@ ei koskaan ruudukkoa), ja 🎯 **keskitä**, joka hyppää kartalla tähän leik
   💡 valo ja ruudut. Kojelauta-painike supistaa koko puun yhdeksi riviksi (montako
   leikkuria); rivin painike supistaa sen leikkurin pidettyihin ruutuihinsa.
 - **Ruudut täyttävät leveyden** *(v2.9)*, ja ruutu, jolla on enemmän kerrottavaa, saa enemmän tilaa.
-- **Tiivis** *(v2.9)*, Kojelauta-otsikon kytkin, näyttää yhden rivin ruutua kohden — sen otsikon ja arvon; ruudun
+- **Tiivis** *(v2.9)*, Kojelauta-otsikon kytkin, näyttää jokaisesta ruudusta vain otsikon ja arvon, yhdellä rivillä kun ne mahtuvat; ruudun
   tiedot ovat sen vihjetekstissä. Puhelimet aloittavat Tiivis-tilassa, ja puhelin ja tietokone säilyttävät kumpikin oman
   valintansa.
 

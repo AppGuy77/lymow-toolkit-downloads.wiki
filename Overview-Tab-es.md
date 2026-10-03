@@ -61,7 +61,7 @@ la cuadrícula), y 🎯 **centrar**, que lleva el mapa hasta este robot. En modo
   borde, luz 💡 y tarjetas. El botón Panel pliega todo el árbol a una sola línea (cuántos
   robots); el botón de una fila pliega ese robot a sus tarjetas conservadas.
 - **Las tarjetas llenan el ancho** *(v2.9)*, y una tarjeta con más que decir recibe más espacio.
-- **Mínimo** *(v2.9)*, el interruptor de la cabecera del panel, muestra una línea por tarjeta — su título y su valor; los detalles
+- **Mínimo** *(v2.9)*, el interruptor de la cabecera del panel, muestra solo el título y el valor de cada tarjeta, en una línea cuando caben; los detalles
   de una tarjeta están en su texto emergente. Los móviles empiezan en Mínimo, y el móvil y el ordenador conservan cada uno su propia elección.
 
 Si la conexión con la nube de Lymow no va bien, la cabecera lo dice con claridad —

@@ -60,7 +60,7 @@ selle niiduki enda otsekaamera hüpikakna (ka Pargirežiimis: ainult see niiduk,
   Töölaua nupp ahendab kogu puu üheks reaks (mitu niidukit); rea nupp ahendab selle niiduki tema alles jäetud
   paanideni.
 - **Paanid täidavad laiuse** *(v2.9)* ja paan, millel on rohkem öelda, saab rohkem ruumi.
-- **Minimaalne** *(v2.9)*, lüliti töölaua päises, näitab iga paani kohta ühte rida — selle pealkirja ja väärtust; paani
+- **Minimaalne** *(v2.9)*, lüliti töölaua päises, näitab igast paanist ainult pealkirja ja väärtust, ühel real, kui need mahuvad; paani
   üksikasjad on selle vihjes. Telefonid alustavad Minimaalse vaatega ning telefon ja arvuti jätavad kumbki meelde oma valiku.
 
 Kui ühendus Lymow pilvega on kehv, ütleb päis seda ausalt — „ühendan uuesti…“ või „seda kontot kasutab teine rakendus“, kui midagi muud on hõivanud selle ainsa ühenduse, mida sinu konto lubab (vaata **[Tõrkeotsing](Troubleshooting-et)**).

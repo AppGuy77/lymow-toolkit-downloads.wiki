@@ -60,7 +60,7 @@ soha nem a rácsot), és a 🎯 **középre** gomb, amely a térképet erre a f�
   💡 lámpával és csempékkel. A Műszerfal gomb az egész fát egyetlen sorra csukja össze (hány fűnyíró);
   egy sor gombja azt a fűnyírót csukja össze a megtartott csempéire.
 - **A csempék kitöltik a szélességet** *(v2.9)*, és az a csempe, amelynek több mondanivalója van, több helyet kap.
-- A **Minimális** *(v2.9)*, a műszerfal fejlécében lévő kapcsoló, csempénként egy sort mutat — a címét és az értékét; a
+- A **Minimális** *(v2.9)*, a műszerfal fejlécében lévő kapcsoló, minden csempének csak a címét és az értékét mutatja, egy sorban, ahol elférnek; a
   csempe részletei a súgójában találhatók. A telefonok Minimális nézetben indulnak, és a telefon és a számítógép külön-külön
   megőrzi a saját választását.
 

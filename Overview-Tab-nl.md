@@ -61,7 +61,7 @@ het raster), en 🎯 **centreren**, dat met de kaart naar deze maaier springt. I
   💡-lamp en tegels. De knop Dashboard klapt de hele boom in tot één regel (hoeveel
   maaiers); de knop van een rij klapt die maaier in tot zijn vastgezette tegels.
 - **De tegels vullen de breedte** *(v2.9)*, en een tegel met meer te vertellen krijgt meer ruimte.
-- **Minimaal** *(v2.9)*, de schakelaar in de koptekst van het dashboard, toont één regel per tegel — de titel en de waarde; de
+- **Minimaal** *(v2.9)*, de schakelaar in de koptekst van het dashboard, toont van elke tegel alleen de titel en de waarde, op één regel waar ze passen; de
   details van een tegel staan in zijn tooltip. Telefoons starten in Minimaal, en een telefoon en een computer onthouden elk hun eigen keuze.
 
 Als de verbinding met de Lymow-cloud niet lekker loopt, zegt de kopregel dat eerlijk —

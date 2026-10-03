@@ -60,7 +60,7 @@ mřížka), a 🎯 **vycentrovat**, které skočí mapou na tuto sekačku. V re�
   rámečku, 💡 světlem a dlaždicemi. Tlačítko Nástěnka sbalí celý strom do jednoho řádku (kolik
   sekaček); tlačítko řádku sbalí danou sekačku na její ponechané dlaždice.
 - **Dlaždice vyplňují celou šířku** *(v2.9)* a dlaždice, která toho má víc co říct, dostane víc místa.
-- **Minimální** *(v2.9)*, přepínač v záhlaví Nástěnky, ukazuje u každé dlaždice jeden řádek — její název a hodnotu; podrobnosti
+- **Minimální** *(v2.9)*, přepínač v záhlaví Nástěnky, ukazuje u každé dlaždice jen její název a hodnotu, na jednom řádku, pokud se vejdou; podrobnosti
   dlaždice najdete v její nápovědě. Telefony začínají v režimu Minimální a telefon i počítač si každý pamatuje vlastní volbu.
 
 Pokud spojení s cloudem Lymow není v pořádku, záhlaví to poctivě řekne —

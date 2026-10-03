@@ -60,7 +60,7 @@ rutnätet), och 🎯 **centrera**, som flyttar kartan till den här klipparen. I
   💡 belysning och kort. Knappen Instrumentpanel fäller ihop hela trädet till en enda rad (hur många
   klippare); en rads knapp fäller ihop den klipparen till dess behållna kort.
 - **Korten fyller bredden** *(v2.9)*, och ett kort med mer att visa får mer utrymme.
-- **Minimal** *(v2.9)*, omkopplaren i instrumentpanelens rubrik, visar en rad per kort — dess titel och värde; ett korts
+- **Minimal** *(v2.9)*, omkopplaren i instrumentpanelens rubrik, visar bara varje korts titel och värde, på en rad där de får plats; ett korts
   detaljer finns i dess verktygstips. Telefoner börjar i Minimal, och en telefon och en dator behåller var sitt val.
 
 Om anslutningen till Lymows moln inte mår bra säger rubriken det rakt ut —

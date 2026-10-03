@@ -60,7 +60,7 @@ mriežka), a 🎯 **vycentrovať**, ktoré presunie mapu na túto kosačku. V Re
   obrysu, 💡 svetlom a dlaždicami. Tlačidlo Nástenka zbalí celý strom do jedného riadka (koľko je
   kosačiek); tlačidlo riadka zbalí danú kosačku na jej ponechané dlaždice.
 - **Dlaždice vyplnia šírku** *(v2.9)* a dlaždica, ktorá má viac čo povedať, dostane viac miesta.
-- **Minimálny** *(v2.9)*, prepínač v hlavičke Nástenky, zobrazí pre každú dlaždicu jeden riadok — jej názov a hodnotu;
+- **Minimálny** *(v2.9)*, prepínač v hlavičke Nástenky, zobrazí pri každej dlaždici len jej názov a hodnotu, v jednom riadku, ak sa zmestia;
   podrobnosti dlaždice nájdete v jej popise. Telefóny začínajú v režime Minimálny a telefón aj počítač si pamätajú každý svoju voľbu.
 
 Ak spojenie s cloudom Lymow nie je v poriadku, hlavička to úprimne oznámi —

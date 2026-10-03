@@ -60,7 +60,7 @@ gitteret), og 🎯 **centrér**, som flytter kortet til denne plæneklipper. I f
   💡 lysknap og felter. Dashboard-knappen folder hele træet sammen til én linje (hvor mange
   plæneklippere); en rækkes knap folder den plæneklipper sammen til dens beholdte felter.
 - **Felterne fylder bredden** *(v2.9)*, og et felt med mere at sige får mere plads.
-- **Minimal** *(v2.9)*, kontakten i dashboardets overskrift, viser én linje pr. felt — dets titel og værdi; et felts
+- **Minimal** *(v2.9)*, kontakten i dashboardets overskrift, viser kun hvert felts titel og værdi, på én linje hvor de kan være; et felts
   detaljer står i dets tip. Telefoner starter med Minimal, og en telefon og en computer beholder hver deres eget valg.
 
 Er forbindelsen til Lymow-skyen utilfreds, siger toppen det ærligt —

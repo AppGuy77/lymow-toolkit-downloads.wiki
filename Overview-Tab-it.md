@@ -60,7 +60,7 @@ la griglia), e 🎯 **centra**, che porta la mappa su questo robot. In modalità
   bordo, 💡 luce e riquadri. Il pulsante Dashboard riduce tutto l'albero a una sola riga (quanti
   robot); il pulsante di una riga riduce quel robot ai suoi riquadri tenuti.
 - **I riquadri riempiono la larghezza** *(v2.9)*, e un riquadro con più cose da dire ottiene più spazio.
-- **Minimale** *(v2.9)*, l'interruttore nell'intestazione della dashboard, mostra una riga per riquadro — il suo titolo e il valore; i
+- **Minimale** *(v2.9)*, l'interruttore nell'intestazione della dashboard, mostra solo il titolo e il valore di ogni riquadro, su una riga quando ci stanno; i
   dettagli di un riquadro sono nel suo suggerimento. I telefoni partono in Minimale, e un telefono e un computer mantengono ciascuno la propria scelta.
 
 Se la connessione al cloud Lymow non è in salute, l'intestazione lo dice con onestà —

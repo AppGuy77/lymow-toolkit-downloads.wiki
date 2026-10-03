@@ -60,7 +60,7 @@ tinklelio), ir 🎯 **centruoti**, perkeliantis žemėlapį prie šios vejapjov�
   spalva, 💡 šviesa ir kortelėmis. Mygtukas „Valdymo skydelis“ suskleidžia visą medį į vieną eilutę (kiek
   vejapjovių); eilutės mygtukas suskleidžia tą vejapjovę iki jos pasiliktų kortelių.
 - **Plytelės užpildo visą plotį** *(v2.9)*, o plytelė, kuri turi daugiau ką parodyti, gauna daugiau vietos.
-- **Minimalus** *(v2.9)*, jungiklis valdymo skydelio antraštėje, rodo po vieną eilutę kiekvienai plytelei — jos pavadinimą ir reikšmę; plytelės
+- **Minimalus** *(v2.9)*, jungiklis valdymo skydelio antraštėje, rodo tik kiekvienos plytelės pavadinimą ir reikšmę, vienoje eilutėje, kai jie telpa; plytelės
   išsami informacija yra jos užuominoje. Telefonai pradeda Minimaliu režimu, o telefonas ir kompiuteris kiekvienas išsaugo savo pasirinkimą.
 
 Jei ryšys su Lymow debesimi nėra sklandus, antraštė tai pasako sąžiningai —

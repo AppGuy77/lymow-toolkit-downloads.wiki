@@ -61,8 +61,8 @@ režģi), un 🎯 **centrēt**, kas pārvieto karti uz šo pļāvēju. Flotes re
   krāsa, 💡 gaisma un kartītes. Poga «Informācijas panelis» sakļauj visu koku vienā rindā (cik
   pļāvēju); rindas poga sakļauj šo pļāvēju līdz tā paturētajām kartītēm.
 - **Kartītes aizpilda visu platumu** *(v2.9)*, un kartīte, kurai ir vairāk ko teikt, saņem vairāk vietas.
-- **Minimāls** *(v2.9)*, slēdzis informācijas paneļa galvenē, rāda vienu rindu katrai kartītei — tās virsrakstu un
-  vērtību; kartītes sīkāka informācija ir tās uznirstošajā padomā. Tālruņi sākas režīmā «Minimāls», un tālrunis un dators
+- **Minimāls** *(v2.9)*, slēdzis informācijas paneļa galvenē, rāda tikai katras kartītes virsrakstu un
+  vērtību, vienā rindā, ja tie ietilpst; kartītes sīkāka informācija ir tās uznirstošajā padomā. Tālruņi sākas režīmā «Minimāls», un tālrunis un dators
   katrs patur savu izvēli.
 
 Ja savienojums ar Lymow mākoni nav labs, galvene to godīgi pasaka —

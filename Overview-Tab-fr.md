@@ -60,7 +60,7 @@ la grille), et 🎯 **centrer**, qui amène la carte sur cette tondeuse. En mode
   de contour, son 💡 éclairage et ses tuiles. Le bouton Tableau de bord replie toute l'arborescence en une seule ligne (nombre de
   tondeuses) ; le bouton d'une ligne replie cette tondeuse sur ses tuiles conservées.
 - **Les tuiles occupent toute la largeur** *(v2.9)*, et une tuile qui a plus à dire reçoit plus de place.
-- **Minimal** *(v2.9)*, l'interrupteur de l'en-tête du tableau de bord, affiche une ligne par tuile — son titre et sa valeur ; les détails
+- **Minimal** *(v2.9)*, l'interrupteur de l'en-tête du tableau de bord, n'affiche que le titre et la valeur de chaque tuile, sur une ligne quand ils tiennent ; les détails
   d'une tuile se trouvent dans son info-bulle. Les téléphones démarrent en Minimal, et un téléphone et un ordinateur gardent chacun leur propre choix.
 
 Si la connexion au cloud Lymow va mal, l'en-tête le dit honnêtement —
