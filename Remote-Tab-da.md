@@ -31,6 +31,14 @@ slipper du begge, stopper plæneklipperen med det samme. **Ét joystick** er den
 Både **Betjening** og **Størrelse på joystick** gemmes for hver type enhed, så en ændring på telefonen aldrig ændrer
 computeren.
 
+**Piletaster** *(v2.9)*. På en computer styrer tastaturet ligesom joysticket: **↑** frem, **↓** tilbage, **←** og **→**
+drejer, to taster samtidig kører i en bue, og når du slipper, stopper plæneklipperen. Hastighed = **Maks. kørehastighed**. Ligesom joysticket
+virker de kun med et live billede, og aldrig mens du skriver i et felt, har en skyder eller rullemenu i fokus, har en dialog
+åben eller holder Ctrl / Alt / ⌘ nede. Skifter du vindue eller fane, mens en tast holdes nede, stopper plæneklipperen.
+
+**Et tabt billede slipper styringen** *(v2.9)*. Når et direkte WiFi- eller 4G-billede falder ud, slipper joysticket og tasterne med det samme,
+og plæneklipperen får ét stop.
+
 **Et forsinket billede sætter kørslen på pause** *(v2.8.3)*. Hvis kamerabilledet kommer mere end et par sekunder bagud, venter
 kørslen og knivene, indtil det har indhentet forsinkelsen, og skærmen siger det — du kører aldrig efter et gammelt billede.
 
@@ -86,11 +94,16 @@ Kameraet streamer, uanset om plæneklipperen er på dit hjemme-**Wi-Fi** eller u
 - Statussen **fortæller altid, hvilken du er på**, så du ved, hvornår du bruger mobildata. På en telefon er den kort — **🛜** for Wi-Fi, **4G** for mobil — i stedet for en lang linje, der før løb ud over skærmkanten *(v2.7.1)*.
 - **Uden for hjemmet, eller når den direkte forbindelse ikke bliver oprettet, kommer billedet „via Toolkit“**
   (v2.1.8): Toolkittet henter plæneklipperens kamera over dit hjemmenetværk og sender det videre til dig over
-  sin egen forbindelse, som du er logget ind på — gennem fjernlinket, Home Assistant og Nabu Casa. Sikre sider
-  afkoder det i software, og iPhones afspiller det som Apple HLS. En Windows-pc på en almindelig `http://`-side
-  (Home Assistant, Docker, Ubuntu eller Mac på LAN'et) bruger i stedet plæneklipperens direkte forbindelse til Wi-Fi
-  *(v2.8.6)* — det videresendte billede vises grønt dér. Kan relæet ikke vise et billede, siger
+  sin egen forbindelse, som du er logget ind på — gennem fjernlinket, Home Assistant og Nabu Casa. Kan relæet ikke vise et billede, siger
   status præcis hvorfor.
+- **På en almindelig `http://`-side** — Home Assistant på dit netværk eller `http://<address>:8787` — *(v2.9)* afkoder en
+  Windows-browser og en iPhone eller iPad Toolkittets Wi-Fi-billede med Toolkittets egen dekoder, som kører inde i
+  siden. Windows bør vise det uden det grønne billede, som dets grafikchip laver, og iPhonen bør vise det
+  live i stedet for sekunder bagud. Andre browsere dér afspiller det som før.
+- **Fjernstyringens Wi-Fi-billede bør forblive rent ved hurtige bevægelser** *(v2.9)*. Det starter gennem Toolkittet, som er
+  hurtigt, og skifter derefter til plæneklipperens egen **direkte Wi-Fi-forbindelse**, så snart den er oprettet — med samme forsinkelse, aldrig
+  gennem skyen. Kan den direkte forbindelse ikke oprettes, forbliver billedet, som det var, i **Hændelseslog** står der hvorfor, og den
+  forsøges ikke igen i den browser i 30 minutter.
 - Kontrollen **Kameraforbindelse** (**Auto / Wi-Fi / 4G**) lader dig tvinge det. Lad den stå på **Auto**,
   eller vælg **4G**, hvis din plæneklipper kun nogensinde kører på mobilnettet. Den findes på begge
   kameravisninger, i fuld skærm og på hvert kamera i gitteret — én indstilling pr. klipper, gemt på serveren, så
@@ -207,6 +220,16 @@ Klippedækket flyttes aldrig, mens en klipning er aktivt i gang.
 
 **Fra** stopper knivene og træder ud af fjernstyringen — kameraet bliver ved med at streame, og
 joysticket forbliver aktivt, så bevæger du det, er du straks tilbage i den.
+
+### Vis på kameraet *(v2.9)*
+
+**Fjernstyring → Kameraindstillinger → Vis på kameraet**: fjern fluebenet ved det, du ikke vil have på billedet — kortkontakterne,
+**Start · Ladestation · Annuller**, opgavelinjen, målingsbjælken, minikortet, knapperne til kameraforbindelse, lysknappen.
+Det **forbliver skjult**; et tryk på billedet henter det ikke tilbage. Det, der stadig har flueben, toner stadig ud som beskrevet nedenfor.
+**Knivknapperne, ✕ Afslut og fejlmeddelelser vises altid**. Telefoner og computere beholder hver deres eget valg.
+
+Kamerakontrollerne er **mindre på store skærme** *(v2.9)* — omkring en tredjedel mindre på en computers kamera i fuld skærm;
+telefoner er uændrede.
 
 ### Få knapperne af vejen *(v1.49)*
 

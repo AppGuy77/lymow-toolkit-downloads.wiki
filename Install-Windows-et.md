@@ -36,7 +36,7 @@ Siin on, mida see tegelikult teeb:
 | Sinu andmed (sisselogimine, kaardid, varukoopiad, seaded) | `C:\ProgramData\Lymow` |
 | Teenuse logi | `C:\ProgramData\Lymow\logs\service.log` |
 | Windowsi teenus | **`LymowToolkit`** — käivitub automaatselt arvuti käivitumisel |
-| Tulemüür | Sissetulevad reeglid **TCP 8787** (juhtpaneel) ja **UDP + TCP 8788** (WiFi-kaamera pilt sinu võrgu teistes arvutites olevatele brauseritele) jaoks, et telefonid ja teised arvutid sinu Wi-Fi võrgus selleni jõuaksid |
+| Tulemüür | Sissetulevad reeglid **TCP 8787-8789 ja 8792-8799** (juhtpaneel: 8787 või järgmine vaba port) ja **UDP + TCP 18788-18799** (WiFi-kaamera pilt sinu võrgu teistes arvutites olevatele brauseritele) jaoks, et telefonid ja teised arvutid sinu Wi-Fi võrgus selleni jõuaksid *(v2.9)* |
 | Otseteed | Töölaud + Start-menüü: **Lymow Toolkit** (avab juhtpaneeli), **Lymow Tray** |
 
 Sellega on kaasas oma Python, `go2rtc` (otsekaamera) ja `cloudflared` — midagi muud sa paigaldama ei pea.

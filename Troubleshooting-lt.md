@@ -82,13 +82,13 @@ macOS/Windows Docker Desktop naudoja `docker-compose.desktop.yml`. Žr.
    atskirtas nuo likusio vietinio tinklo.
 3. **Užkarda** — dažniausias kaltininkas:
    - **Linux:** `sudo ufw status verbose`; jei 8787 neleidžiamas:
-     `sudo ufw allow 8787/tcp && sudo ufw allow 8788 && sudo ufw reload`
+     `sudo ufw allow 8787:8789/tcp && sudo ufw allow 8792:8799/tcp && sudo ufw allow 18788:18799/tcp && sudo ufw allow 18788:18799/udp && sudo ufw reload`
    - **Windows:** patvirtinkite Docker/Windows užklausą arba administratoriaus teisėmis paleistame PowerShell įvykdykite:
-     `New-NetFirewallRule -DisplayName "Lymow 8787" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 8787`
-     `New-NetFirewallRule -DisplayName "Lymow camera 8788" -Direction Inbound -Action Allow -Protocol UDP -LocalPort 8788`
-     `New-NetFirewallRule -DisplayName "Lymow camera 8788" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 8788`
+     `New-NetFirewallRule -DisplayName "Lymow Toolkit" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 8787-8789,8792-8799`
+     `New-NetFirewallRule -DisplayName "Lymow Toolkit camera" -Direction Inbound -Action Allow -Protocol UDP -LocalPort 18788-18799`
+     `New-NetFirewallRule -DisplayName "Lymow Toolkit camera" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 18788-18799`
      (`.msi` diegimo programa šias taisykles prideda už jus — jei jas pašalinote, šios komandos jas grąžina.
-     8788 perduoda WiFi kameros vaizdą naršyklėms kituose jūsų tinklo kompiuteriuose.)
+     18788-18799 perduoda WiFi kameros vaizdą naršyklėms kituose jūsų tinklo kompiuteriuose.)
    - **macOS:** System Settings → Network → Firewall → leiskite įeinančius ryšius.
 
 ---
@@ -198,10 +198,9 @@ the mower“ su viskuo, ką zona iš tikrųjų naudos.
    Jei būsenoje rašoma *„WiFi per Toolkit atmestas: …“*, žodžiai po dvitaškio yra paties Toolkit nurodyta
    priežastis — pavyzdžiui, kad duomenų diskas pilnas (Toolkit nurodo, kiek jame liko laisvos vietos). iPhone
    rodomas užrašas **„Palieskite, kad įjungtumėte tiesioginį vaizdą“** reiškia, kad pats telefonas užblokavo
-   automatinį paleidimą (mažos galios režimas): palieskite jį. Windows kompiuteris paprastame `http://` puslapyje
-   groja relę per WebRTC pro Toolkit kompiuterio 8788 prievadą; *„nepasiekė Toolkit kompiuterio vaizdo
-   prievado“* reiškia, kad tas prievadas užblokuotas Toolkit kompiuterio užkardoje (Windows diegimo programa
-   jį atidaro; Docker Desktop reikia `8788` susiejimų iš compose failo).
+   automatinį paleidimą (mažos galios režimas): palieskite jį. Windows kompiuteris, iPhone ar iPad paprastame `http://` puslapyje
+   dekoduoja relę paties Toolkit dekoderiu puslapio viduje *(v2.9)*, per tą patį ryšį kaip ir puslapis —
+   papildomo prievado atidaryti nereikia.
 4. **Per 4G ji vieną kartą pati bando iš naujo**, o tada aiškiai pasako, kad nepavyko paleisti, užuot
    sukusis be galo. Srautas, nutrūkęs transliacijos metu, praneša **„connection lost“**.
 5. **macOS ir Linux sistemose iki v1.44.0 Wi-Fi kamera apskritai neveikė.** Reikalingas komponentas

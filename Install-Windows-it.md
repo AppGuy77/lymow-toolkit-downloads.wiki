@@ -28,7 +28,7 @@ Ecco cosa fa esattamente:
 | I tuoi dati (accesso, mappe, backup, impostazioni) | `C:\ProgramData\Lymow` |
 | Log del servizio | `C:\ProgramData\Lymow\logs\service.log` |
 | Servizio di Windows | **`LymowToolkit`** — si avvia automaticamente all'accensione |
-| Firewall | Regole in entrata per **TCP 8787** (la dashboard) e **UDP + TCP 8788** (l'immagine della telecamera WiFi per i browser sugli altri PC della tua rete), così telefoni e altri PC sul tuo Wi-Fi possono raggiungerlo |
+| Firewall | Regole in entrata per **TCP 8787-8789 e 8792-8799** (la dashboard: 8787, o la porta libera successiva) e **UDP + TCP 18788-18799** (l'immagine della telecamera WiFi per i browser sugli altri PC della tua rete), così telefoni e altri PC sul tuo Wi-Fi possono raggiungerlo *(v2.9)* |
 | Collegamenti | Desktop + menu Start: **Lymow Toolkit** (apre la dashboard), **Lymow Tray** |
 
 Include il proprio Python, `go2rtc` (la telecamera dal vivo) e `cloudflared` — non devi installare nient'altro.

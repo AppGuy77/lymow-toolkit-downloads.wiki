@@ -93,9 +93,11 @@ Se **[Afinstallation](Uninstalling-da)**.
 
 - **Kan nås på `localhost`, men afvises fra andre enheder** → firewall. Tjek `sudo ufw status verbose`; hvis 8787 ikke er tilladt:
   ```bash
-  sudo ufw allow 8787/tcp && sudo ufw allow 8788 && sudo ufw reload
+  sudo ufw allow 8787:8789/tcp && sudo ufw allow 8792:8799/tcp && sudo ufw allow 18788:18799/tcp && sudo ufw allow 18788:18799/udp && sudo ufw reload
   ```
-  (8788, UDP + TCP, bærer WiFi-kamerabilledet ud til browsere på andre pc'er i dit netværk.)
+  (*v2.9:* dashboardet er på 8787, eller den næste ledige port, hvis 8787 er optaget — 8790 og 8791 holdes fri til Lymow Remote;
+  18788-18799, UDP + TCP, bærer WiFi-kamerabilledet ud til browsere på andre pc'er i dit netværk. Installationsprogrammet åbner
+  dem for dig.)
 - **Kan slet ikke nås** → tjek `sudo systemctl status lymow` og `sudo journalctl -u lymow -n 50`.
 
 Mere i **[Fejlfinding](Troubleshooting-da)**.

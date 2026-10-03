@@ -22,8 +22,8 @@ problem.
 setup on Linux/NAS/Pi — Docker's bridge network there often won't forward a published port to
 the rest of your LAN, giving you the classic "works on `localhost`, refused from my phone"
 symptom. On Docker Desktop (Mac/Windows) host mode is localhost-only, so those use
-`docker-compose.desktop.yml`, which publishes port 8787 properly (and 8788, UDP + TCP, for the WiFi
-camera picture on other PCs of your network).
+`docker-compose.desktop.yml`, which publishes the dashboard on the first free port of 8787-8789 and the WiFi
+camera picture for other PCs of your network on 18788-18799, UDP + TCP *(v2.9)*.
 
 Tip to avoid typing `-f` every time:
 ```bash
@@ -99,17 +99,20 @@ Work through these in order. `0B / 0B` under NET I/O in `docker stats` is normal
    ```
 3. **Firewall** —
    - Linux: `sudo ufw status verbose`; if 8787 isn't allowed,
-     `sudo ufw allow 8787/tcp && sudo ufw allow 8788 && sudo ufw reload`
-     (8788, UDP + TCP, carries the WiFi camera picture to browsers on other PCs of your network)
-   - Windows: allow inbound TCP 8787 and UDP + TCP 8788 (accept the Docker prompts, or in an elevated PowerShell:
-     `New-NetFirewallRule -DisplayName "Lymow 8787" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 8787`
-     `New-NetFirewallRule -DisplayName "Lymow camera 8788" -Direction Inbound -Action Allow -Protocol UDP -LocalPort 8788`
-     `New-NetFirewallRule -DisplayName "Lymow camera 8788" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 8788`)
+     `sudo ufw allow 8787:8789/tcp && sudo ufw allow 8792:8799/tcp && sudo ufw allow 18788:18799/tcp && sudo ufw allow 18788:18799/udp && sudo ufw reload`
+     (the dashboard: 8787, or the next free port; 18788-18799, UDP + TCP, carries the WiFi camera picture to browsers on
+     other PCs of your network)
+   - Windows: allow inbound TCP 8787-8789 and 8792-8799 and UDP + TCP 18788-18799 (accept the Docker prompts, or in an
+     elevated PowerShell:
+     `New-NetFirewallRule -DisplayName "Lymow Toolkit" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 8787-8789,8792-8799`
+     `New-NetFirewallRule -DisplayName "Lymow Toolkit camera" -Direction Inbound -Action Allow -Protocol UDP -LocalPort 18788-18799`
+     `New-NetFirewallRule -DisplayName "Lymow Toolkit camera" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 18788-18799`)
    - macOS: approve the prompt, or System Settings → Network → Firewall.
 4. **Right IP?** `ip addr` / `hostname -I` (Linux), `ipconfig` (Windows), or System Settings →
    Wi-Fi → Details (macOS). Then browse to `http://<that-IP>:8787`.
-5. **Port already in use?** On Docker Desktop, edit `docker-compose.desktop.yml` and change the
-   left number, e.g. `- "8888:8787"`, then use `http://localhost:8888`.
+5. **Port already in use?** *(v2.9)* On Docker Desktop the compose file publishes 8787-8789, and Docker takes the first
+   free one; the Toolkit shows the link your browser reached. To use another port, change the left numbers, e.g.
+   `- "8888:8787"`, then use `http://localhost:8888`.
 
 ## Automatic updates
 

@@ -121,9 +121,11 @@ sudo bash uninstall.sh              # add --purge to also delete login + map bac
 - **Pasiekiamas per `localhost`, bet atmetamas iš kitų įrenginių** → užkarda. Patikrinkite
   `sudo ufw status verbose`; jei 8787 neleidžiamas:
   ```bash
-  sudo ufw allow 8787/tcp && sudo ufw allow 8788 && sudo ufw reload
+  sudo ufw allow 8787:8789/tcp && sudo ufw allow 8792:8799/tcp && sudo ufw allow 18788:18799/tcp && sudo ufw allow 18788:18799/udp && sudo ufw reload
   ```
-  (8788, UDP + TCP, perduoda WiFi kameros vaizdą naršyklėms kituose jūsų tinklo kompiuteriuose.)
+  (*v2.9:* valdymo skydelis veikia 8787 prievade arba, jei 8787 užimtas, kitame laisvame prievade — 8790 ir 8791 paliekami Lymow Remote;
+  18788-18799, UDP + TCP, perduoda WiFi kameros vaizdą naršyklėms kituose jūsų tinklo kompiuteriuose. Diegimo programa
+  šiuos prievadus atidaro už jus.)
 - **Visai nepasiekiamas** → patikrinkite `sudo systemctl status lymow` ir
   `sudo journalctl -u lymow -n 50`.
 

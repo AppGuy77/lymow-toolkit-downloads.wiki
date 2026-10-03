@@ -31,6 +31,15 @@ conduciendo; si sueltas las dos, el robot se detiene al instante. **Un joystick*
 Tanto **Controles** como **Tamaño del mando** se guardan por tipo de dispositivo, así que un cambio en el móvil nunca cambia
 el del ordenador.
 
+**Teclas de flecha** *(v2.9)*. En un ordenador el teclado conduce como el joystick: **↑** adelante, **↓** atrás, **←** y **→**
+giran, dos teclas a la vez trazan un arco, y al soltarlas el robot se detiene. Velocidad = **Velocidad máx. de conducción**. Como el
+joystick, solo funcionan con una imagen en directo, y nunca mientras escribes en un campo, tienes un deslizador o un desplegable con el
+foco, tienes un diálogo abierto o mantienes pulsado Ctrl / Alt / ⌘. Cambiar de ventana o de pestaña mientras mantienes una tecla
+pulsada detiene el robot.
+
+**Si se pierde la imagen, los controles se sueltan** *(v2.9)*. Cuando se pierde una imagen por WiFi directa o por 4G, el joystick y
+las teclas se sueltan al instante y el robot recibe una sola orden de parada.
+
 **Una imagen con retraso pausa la conducción** *(v2.8.3)*. Si la imagen de la cámara va más de unos segundos con retraso, la conducción y
 las cuchillas esperan hasta que se ponga al día, y la pantalla lo indica — nunca conduces con una imagen antigua.
 
@@ -86,10 +95,16 @@ La cámara transmite tanto si el robot está en la **Wi-Fi** de casa como fuera,
 - El estado **siempre te dice en cuál estás**, para que sepas cuándo estás gastando datos móviles. En el móvil es corto — **🛜** para Wi-Fi, **4G** para datos móviles — en lugar de una línea larga que antes se salía del borde de la pantalla *(v2.7.1)*.
 - **Fuera de casa, o cuando el enlace directo no se forma, la imagen llega «a través del Toolkit»** (v2.1.8): el
   Toolkit toma la cámara del cortacésped por tu red de casa y te la retransmite por su propia conexión con sesión
-  iniciada — a través del enlace para fuera de casa, Home Assistant y Nabu Casa. Las páginas seguras la descodifican
-  por software y los iPhone la reproducen como HLS de Apple. Un PC con Windows en una página `http://` normal
-  (Home Assistant, Docker, Ubuntu o Mac en la LAN) usa en su lugar el enlace directo del robot para la Wi-Fi *(v2.8.6)*
-  — allí la imagen retransmitida se ve verde. Cuando el relé no puede mostrar imagen, el estado dice exactamente por qué.
+  iniciada — a través del enlace para fuera de casa, Home Assistant y Nabu Casa. Cuando el relé no puede mostrar imagen, el
+  estado dice exactamente por qué.
+- **En una página `http://` normal** — Home Assistant en tu red, o `http://<address>:8787` — *(v2.9)* un navegador de Windows
+  y un iPhone o iPad descodifican la imagen Wi-Fi del Toolkit con el propio descodificador del Toolkit, que se ejecuta dentro
+  de la página. Windows debería mostrarla sin la imagen verde que produce su chip gráfico, y el iPhone debería mostrarla
+  en directo en lugar de con segundos de retraso. Los demás navegadores la reproducen ahí como antes.
+- **La imagen Wi-Fi del Control remoto debería mantenerse limpia en los movimientos rápidos** *(v2.9)*. Empieza a través del Toolkit,
+  que es rápido, y después pasa al **enlace Wi-Fi directo** del propio robot en cuanto este conecta — con el mismo retraso, nunca
+  a través de la nube. Si el enlace directo no puede conectar, la imagen sigue como estaba, el **Registro de eventos** dice por qué, y
+  no se vuelve a intentar en ese navegador durante 30 minutos.
 - Un control **Enlace de cámara** (**Auto / Wi-Fi / 4G**) te permite forzarlo. Déjalo en **Auto**,
   o elige **4G** si tu robot solo funciona con datos móviles. Está en ambas vistas de cámara, en pantalla
   completa y en cada cámara de la cuadrícula — un ajuste por cortacésped, guardado en el servidor, así que es
@@ -198,6 +213,16 @@ plato nunca se mueve mientras un corte está en marcha.
 
 **Apagar** detiene las cuchillas y sale del control remoto — la cámara sigue transmitiendo y el
 joystick sigue activo, así que moverlo te devuelve directamente a él.
+
+### Mostrar en la cámara *(v2.9)*
+
+**Control remoto → Opciones de cámara → Mostrar en la cámara**: desmarca lo que no quieras en la imagen — los interruptores del mapa,
+**Iniciar · Estación · Cancelar**, la línea de tarea, la barra de lecturas, el minimapa, los botones de enlace de cámara, el botón de luz.
+**Queda oculto**; un toque en la imagen no lo devuelve. Lo que sigue marcado se desvanece igualmente, como se describe más abajo. Los
+**botones de las cuchillas, ✕ Salir y los mensajes de fallo se muestran siempre**. El móvil y el ordenador conservan cada uno su propia elección.
+
+Los controles de la cámara son **más pequeños en pantallas grandes** *(v2.9)* — alrededor de un tercio más pequeños en la cámara a
+pantalla completa de un ordenador; en los móviles no cambian.
 
 ### Quitar los controles de en medio *(v1.49)*
 

@@ -31,6 +31,14 @@ podle druhé; když pustíte obě, sekačka okamžitě zastaví. **Jeden joystic
 **Ovládací prvky** i **Velikost ovladače** se ukládají pro každý druh zařízení zvlášť, takže změna na telefonu nikdy nezmění
 nastavení na počítači.
 
+**Klávesy se šipkami** *(v2.9)*. Na počítači řídí klávesnice stejně jako joystick: **↑** vpřed, **↓** vzad, **←** a **→**
+zatáčí, dvě klávesy současně jedou po oblouku a po puštění se sekačka zastaví. Rychlost = **Max. rychlost jízdy**. Stejně jako
+joystick fungují jen s živým obrazem a nikdy, když píšete do pole, máte zaměřený posuvník nebo rozbalovací seznam, máte otevřený
+dialog nebo držíte Ctrl / Alt / ⌘. Přepnutí okna nebo karty, zatímco držíte klávesu, sekačku zastaví.
+
+**Výpadek obrazu uvolní ovládání** *(v2.9)*. Když vypadne obraz přes přímou WiFi nebo 4G, joystick i klávesy se okamžitě
+uvolní a sekačka dostane jeden povel k zastavení.
+
 **Zpožděný obraz pozastaví jízdu** *(v2.8.3)*. Pokud obraz z kamery zaostane o víc než pár sekund, jízda i
 nože počkají, dokud obraz nedožene zpoždění, a obrazovka to oznámí — nikdy neřídíte podle starého obrazu.
 
@@ -87,10 +95,16 @@ Kamera streamuje, ať už je sekačka na vaší domácí **Wi-Fi**, nebo venku n
 - Stav **vám vždy řekne, na kterém spojení jste**, takže víte, kdy utrácíte mobilní data. Na telefonu je krátký — **🛜** pro Wi-Fi, **4G** pro mobilní síť — místo dlouhého řádku, který dřív utíkal za okraj obrazovky *(v2.7.1)*.
 - **Mimo domov — a také když se přímé spojení nepodaří navázat — přichází obraz „přes Toolkit“** (v2.1.8):
   Toolkit si vyzvedne obraz z kamery sekačky přes vaši domácí síť a přepošle vám ho svým vlastním přihlášeným
-  spojením — přes odkaz pro přístup mimo domov, přes Home Assistant i přes Nabu Casa. Zabezpečené stránky ho
-  dekódují softwarově a iPhony ho přehrávají jako Apple HLS. Počítač s Windows na běžné stránce `http://`
-  (Home Assistant, Docker, Ubuntu nebo Mac v síti LAN) místo toho používá pro Wi-Fi přímé spojení sekačky
-  *(v2.8.6)* — přeposílaný obraz se tam zobrazuje zeleně. Když relé obraz zobrazit nemůže, stav přesně řekne proč.
+  spojením — přes odkaz pro přístup mimo domov, přes Home Assistant i přes Nabu Casa. Když relé obraz zobrazit
+  nemůže, stav přesně řekne proč.
+- **Na běžné stránce `http://`** — Home Assistant ve vaší síti nebo `http://<address>:8787` — *(v2.9)* dekódují prohlížeč
+  ve Windows i iPhone nebo iPad obraz Wi-Fi z Toolkitu vlastním dekodérem Toolkitu, který běží přímo ve stránce. Počítač
+  s Windows by ho měl zobrazit bez zeleného obrazu, který vytváří jeho grafický čip, a iPhone by ho měl ukazovat živě, místo
+  aby se o několik sekund opožďoval. Ostatní prohlížeče ho tam přehrávají jako dřív.
+- **Obraz Wi-Fi na kartě Ovládání by měl zůstat čistý i při rychlém pohybu** *(v2.9)*. Začíná přes Toolkit, což je
+  rychlé, a jakmile se naváže vlastní **přímé spojení Wi-Fi** sekačky, přepne se na něj — se stejným zpožděním, nikdy
+  přes cloud. Pokud se přímé spojení nepodaří navázat, obraz zůstane, jaký byl, **Protokol událostí** řekne proč a v tomto
+  prohlížeči se o něj Toolkit dalších 30 minut znovu nepokusí.
 - Ovládací prvek **Spojení kamery** (**Auto / Wi-Fi / 4G**) vám umožní si to vynutit. Nechte ho na
   **Auto**, nebo zvolte **4G**, pokud vaše sekačka běží vždy jen na mobilní síti. Je na obou pohledech kamery,
   v celoobrazovkovém režimu i u každé kamery v mřížce — jedno nastavení pro každou sekačku, uložené na serveru,
@@ -199,6 +213,16 @@ jste tu naposledy použili. Žací ústrojí se nikdy nepohne, dokud aktivně pr
 
 **Off** zastaví nože a vystoupí z dálkového ovládání — kamera dál streamuje a joystick zůstává živý,
 takže jeho pohybem se rovnou vrátíte zpět.
+
+### Zobrazit na kameře *(v2.9)*
+
+**Ovládání → Možnosti kamery → Zobrazit na kameře**: odškrtněte, co na obraze nechcete — přepínače mapy,
+**Spustit · Do stanice · Zrušit**, řádek úlohy, lištu hodnot, minimapu, tlačítka spojení kamery, tlačítko světla.
+Skryté **zůstane skryté**; klepnutí na obraz ho nevrátí. Co zůstane zaškrtnuté, se dál ztlumuje, jak je popsáno níže.
+**Tlačítka nožů, ✕ Ukončit a hlášení o závadách se zobrazují vždy**. Telefony i počítače si každý pamatují vlastní volbu.
+
+Ovládací prvky kamery jsou **na velkých obrazovkách menší** *(v2.9)* — na celoobrazovkové kameře počítače zhruba o třetinu
+menší; na telefonech se nic nemění.
 
 ### Uklizení ovládacích prvků z cesty *(v1.49)*
 

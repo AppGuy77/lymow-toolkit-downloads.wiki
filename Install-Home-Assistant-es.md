@@ -19,7 +19,7 @@ funcionando las 24 horas.
 
 > **¿Vienes del complemento de la Beta v2?** El repositorio beta está cerrando. Añade el repositorio oficial de abajo, instala
 > **Lymow Toolkit** desde él y luego detén y desinstala el complemento beta. Es un complemento aparte con sus propios datos, así que
-> inicia sesión una vez dentro del oficial — ejecuta solo uno de los dos a la vez (ambos usan la red del host en el puerto 8787).
+> inicia sesión una vez dentro del oficial — ejecuta solo uno de los dos a la vez (ambos usan la red del host).
 
 ## 1. Añadir el repositorio
 
@@ -78,9 +78,10 @@ más el código de 6 dígitos. Luego consulta **[Primer arranque e inicio de ses
 
 - **Puerto 8787.** La aplicación se ejecuta en la propia red del host de Home Assistant, así que cualquier cosa en tu
   LAN puede acceder a `http://<home-assistant-ip>:8787` directamente — que es lo que hace que el acceso desde el
-  móvil funcione de serie. Puedes cambiar el puerto en la pestaña **Configuración** de la aplicación. La imagen de
-  la cámara por WiFi para un PC con Windows que navega en una página `http://` normal cruza esa misma red por el
-  puerto **8788** (UDP + TCP); en Home Assistant OS no hay nada que abrir.
+  móvil funcione de serie. Si otra aplicación ya usa el 8787, el Toolkit toma el siguiente puerto libre y lo conserva, y sus
+  enlaces muestran el puerto real *(v2.9)*. El panel de Home Assistant recibe su propio puerto del Supervisor. La imagen de
+  la cámara por WiFi para un navegador en una página `http://` normal cruza esa misma red por los puertos **18788-18799**
+  (UDP + TCP); en Home Assistant OS no hay nada que abrir.
 - **Déjala iniciada.** *Iniciar al arrancar* está activado de forma predeterminada. Los cortes programados y la recuperación
   automática de errores se ejecutan desde la aplicación, así que si está detenida, no ocurren.
 - **Tus datos persisten.** El inicio de sesión, los ajustes y las copias de seguridad del mapa viven en la carpeta de datos

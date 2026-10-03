@@ -10,6 +10,23 @@ Jūsu galvenais ekrāns: tiešais statuss, karte un vadīklas, kas patiešām ku
 > 🧰 **Tikai Toolkit** — oficiālā lietotne to nevar. Tas tik un tā iedarbojas uz jūsu īsto pļāvēju, bet
 > tikai tik ilgi, kamēr Toolkit darbojas.
 
+## Lapas sakārtošana 🧩 🧰 *(v2.9)*
+
+**🔒 Izkārtojums**, cilņu rindas labajā galā, atbloķē cilni «Pārskats» (un savā cilnē — arī cilni «Tālvadība»), lai jūs
+varētu to sakārtot. Katra lapas ielāde sākas bloķētā stāvoklī, lai nekas nepārvietotos nejauši, un, aizejot no lapas,
+tā atkal tiek bloķēta.
+
+- Velciet sadaļu aiz tās **⠿** roktura. Norāde parāda, kur tā nonāks:
+  - **zila līnija pāri rindai** — *Jauna rinda*: tur tā iegūst savu atsevišķu rindu;
+  - **oranža līnija uz sadaļas** — *Tā pati kolonna*: tā tiek novietota šīs sadaļas kolonnā, virs vai zem tās;
+  - **oranža kontūra** ar līniju vienā pusē — *Blakus*: jauna kolonna tai blakus, tajā pusē (līdz trim
+    kolonnām vienā rindā).
+- Velciet **robežu starp divām kolonnām**, lai iestatītu to platumu, un sadaļas **apakšējo malu**, lai iestatītu tās
+  augstumu (veiciet dubultklikšķi uz šīs malas, lai to atsauktu).
+- Izkārtojums tiek saglabāts Toolkit, tāpēc katrs pārlūks rāda vienu un to pašu lapu. Tālrunis rāda vienu kolonnu
+  tādā pašā secībā.
+- **Atiestatīt izkārtojumu** (redzams, kamēr lapa ir atbloķēta) atjauno lapas sākotnējo izskatu.
+
 ## Statusa josla 🧰
 
 Kompakta josla ekrāna augšā, kas pārklāj arī pilnekrāna kameru un karti:
@@ -43,6 +60,10 @@ režģi), un 🎯 **centrēt**, kas pārvieto karti uz šo pļāvēju. Flotes re
 - **Flotes režīmā** informācijas panelis ir koks: viena rinda katram pļāvējam, katrai savs ▾ / ▸, kontūras
   krāsa, 💡 gaisma un kartītes. Poga «Informācijas panelis» sakļauj visu koku vienā rindā (cik
   pļāvēju); rindas poga sakļauj šo pļāvēju līdz tā paturētajām kartītēm.
+- **Kartītes aizpilda visu platumu** *(v2.9)*, un kartīte, kurai ir vairāk ko teikt, saņem vairāk vietas.
+- **Minimāls** *(v2.9)*, slēdzis informācijas paneļa galvenē, rāda vienu rindu katrai kartītei — tās virsrakstu un
+  vērtību; kartītes sīkāka informācija ir tās uznirstošajā padomā. Tālruņi sākas režīmā «Minimāls», un tālrunis un dators
+  katrs patur savu izvēli.
 
 Ja savienojums ar Lymow mākoni nav labs, galvene to godīgi pasaka —
 “reconnecting…” jeb atjauno savienojumu, vai “another app is using this account” (cita lietotne izmanto šo kontu), kad kaut kas cits ir aizņēmis
@@ -153,9 +174,15 @@ Slēdzis **📍 Kļūdas atzīmēšana** novieto krāsainu, pieskaramu **marķie
 
 - Atveriet tā **⚙️** un izvēlieties **kļūdu vai brīdinājumu kodus**, kas jūs interesē (piemēram, *E44 — Buferis iesprūdis*). Saraksts ir tas pats kļūmju katalogs, ko ziņo pļāvējs, tāpēc tas nekad nenovirzās. Nospiediet **＋**, lai pievienotu kodu, **✕**, lai kādu noņemtu, pēc tam **Saglabāt**.
 - Kodi un marķiera krāsa ir **globāli — tie attiecas uz katru pļāvēju**. Tas ir Flotes režīms: katra pļāvēja kļūmes parādās **tiešraidē** vienā koplietotā kartē, un katrs marķieris ir **apzīmēts ar pļāvēju**, kas to izraisīja (novietojiet kursoru virs marķiera vai pieskarieties tam, lai redzētu, kurš), tāpēc pārklājušies marķieri nekad nav neviennozīmīgi.
-- Tiek atzīmētas tikai tās kļūmes, kas rodas **pēc tam, kad ieslēdzat pārklājumu** — vecākas kļūmes ar atpakaļejošu datumu netiek atzīmētas. Tā izslēgšana un atkārtota ieslēgšana sāk skaitīšanu no jauna.
-- Ja pļāvējam kļūmes rašanās brīdī **nav aktīvas satelītu pozīcijas** — dīkstāvē, dokā vai tieši tad, kad tas apstājās —, marķieris izmanto šī pļāvēja **pēdējo zināmo pozīciju** un tiek atzīmēts kā **aptuvens** (punktēta kontūra un `~` uz etiķetes). Tas nekad neizdomā pozīciju.
-- Katra atzīmētā kļūme tiek arī ierakstīta **Notikumu žurnālā** ar tās platumu un garumu, tāpēc marķieri **atgriežas pēc atkārtotas ielādes**.
+- Katra kļūme tiek atzīmēta **tur, kur pļāvējs atradās**, kad tā notika — tajā pašā pozīcijā kā tās ikona kartē *(v2.9)*.
+  Ja šajā brīdī pozīcijas nebija, marķieris izmanto pļāvēja **pēdējo zināmo pozīciju** un tiek atzīmēts kā **aptuvens**
+  (punktēta kontūra un `~` uz etiķetes). Tas nekad neizdomā pozīciju.
+- **Tiek atzīmēta katra reize** *(v2.9)*. Tas pats kods tajā pašā vietā apvienojas vienā marķierī (**E16 ×3**, tā
+  uznirstošajā logā redzams katrs laiks); citai vietai ir savs marķieris.
+- Kļūmes tiek atzīmētas no brīža, kad **ieslēdzat pārklājumu**; vecākas kļūmes ar atpakaļejošu datumu netiek atzīmētas. Marķieri
+  **saglabājas pēc atkārtotas ielādes un restartēšanas**, arī pļāvējiem, kas nav pieslēgti.
+- Flotes režīmā ar divām vai vairākām RTK bāzēm marķieri pārvietojas kopā ar sava pļāvēja zonām. Karte bez GPS pozīcijas
+  pasaka, kāpēc tā nevar atzīmēt, un, ja kļūmju plūsma nedarbojas, tas arī tiek pateikts.
 - Viena **marķiera krāsa** visām kļūmēm, iestatīta ⚙️ tāpat kā pārējās kartes krāsas, un saglabāta dažādās pārlūkprogrammās. Pieskarieties marķierim, lai redzētu pļāvēju, kodu, laiku un precīzu pozīciju.
 
 ### Karte atceras, kur to atstājāt *(v1.47)*

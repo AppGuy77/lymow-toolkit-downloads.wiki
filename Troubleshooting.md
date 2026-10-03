@@ -82,13 +82,13 @@ macOS/Windows Docker Desktop use `docker-compose.desktop.yml`. See
    isolated from the rest of the LAN.
 3. **Firewall** — the usual culprit:
    - **Linux:** `sudo ufw status verbose`; if 8787 isn't allowed:
-     `sudo ufw allow 8787/tcp && sudo ufw allow 8788 && sudo ufw reload`
+     `sudo ufw allow 8787:8789/tcp && sudo ufw allow 8792:8799/tcp && sudo ufw allow 18788:18799/tcp && sudo ufw allow 18788:18799/udp && sudo ufw reload`
    - **Windows:** accept the Docker/Windows prompt, or in an elevated PowerShell:
-     `New-NetFirewallRule -DisplayName "Lymow 8787" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 8787`
-     `New-NetFirewallRule -DisplayName "Lymow camera 8788" -Direction Inbound -Action Allow -Protocol UDP -LocalPort 8788`
-     `New-NetFirewallRule -DisplayName "Lymow camera 8788" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 8788`
+     `New-NetFirewallRule -DisplayName "Lymow Toolkit" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 8787-8789,8792-8799`
+     `New-NetFirewallRule -DisplayName "Lymow Toolkit camera" -Direction Inbound -Action Allow -Protocol UDP -LocalPort 18788-18799`
+     `New-NetFirewallRule -DisplayName "Lymow Toolkit camera" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 18788-18799`
      (The `.msi` installer adds these rules for you — if you removed them, this puts them back.
-     8788 carries the WiFi camera picture to browsers on other PCs of your network.)
+     18788-18799 carries the WiFi camera picture to browsers on other PCs of your network.)
    - **macOS:** System Settings → Network → Firewall → allow incoming connections.
 
 ---
@@ -197,9 +197,8 @@ the mower" with everything the zone will actually use.
    If the status says *"WiFi via Toolkit refused: …"* the words after it are the Toolkit's own reason —
    for example the data drive being full (the Toolkit names its free space). An iPhone showing **"Tap to
    start the live picture"** means the phone itself blocked autoplay (Low Power Mode): tap it. A Windows
-   PC on a plain `http://` page plays the relay over WebRTC through the Toolkit computer's port 8788; *"could
-   not reach the Toolkit computer's video port"* means that port is blocked on the Toolkit computer's
-   firewall (the Windows installer opens it; Docker Desktop needs the `8788` mappings from the compose file).
+   PC, iPhone or iPad on a plain `http://` page decodes the relay with the Toolkit's own decoder inside the page
+   *(v2.9)*, through the same connection as the page — no extra port to open.
 4. **It retries once by itself** on 4G, then says plainly that it couldn't start rather than
    spinning forever. A feed that drops mid-stream says **"connection lost"**.
 5. **On macOS or Linux, before v1.44.0, the Wi-Fi camera never worked at all.** A component it

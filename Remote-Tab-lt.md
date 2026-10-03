@@ -31,6 +31,14 @@ važiuoja pagal kitą; atleidus abi, vejapjovė iškart sustoja. **Viena vairasv
 Ir **Valdikliai**, ir **Valdiklio dydis** išsaugomi kiekvienai įrenginio rūšiai, todėl pakeitimas telefone niekada nepakeičia
 kompiuterio nustatymų.
 
+**Rodyklių klavišai** *(v2.9)*. Kompiuteryje klaviatūra vairuoja kaip vairalazdė: **↑** pirmyn, **↓** atgal, **←** ir **→**
+suka, du klavišai kartu važiuoja lanku, o atleidus klavišus vejapjovė sustoja. Greitis = **Didžiausias važiavimo greitis**. Kaip ir vairalazdė, jie
+veikia tik esant tiesioginiam vaizdui ir niekada, kai rašote lauke, kai sufokusuotas slankiklis ar išskleidžiamasis sąrašas, kai atidarytas
+dialogo langas arba laikote Ctrl / Alt / ⌘. Perjungus langą ar skirtuką laikant nuspaustą klavišą, vejapjovė sustoja.
+
+**Nutrūkęs vaizdas atleidžia valdymą** *(v2.9)*. Kai nutrūksta tiesioginio WiFi ryšio ar 4G vaizdas, vairalazdė ir klavišai iškart atleidžiami,
+o vejapjovė gauna vieną sustabdymo komandą.
+
 **Vėluojantis vaizdas pristabdo vairavimą** *(v2.8.3)*. Jei kameros vaizdas atsilieka daugiau nei keliomis sekundėmis, vairavimas ir
 peiliai laukia, kol jis pasivys, ir ekrane apie tai pranešama — niekada nevairuojate pagal seną vaizdą.
 
@@ -87,10 +95,15 @@ Kamera transliuoja vaizdą tiek tada, kai vejapjovė yra prijungta prie namų **
 - Būsena **visada nurodo, kurį ryšį naudojate**, todėl žinote, kada naudojami mobilieji duomenys. Telefone ji trumpa — **🛜** Wi-Fi ir **4G** mobiliajam ryšiui — vietoj ilgos eilutės, kuri anksčiau nueidavo už ekrano krašto *(v2.7.1)*.
 - **Būnant ne namuose arba kai tiesioginis ryšys neužsimezga, vaizdas ateina „per Toolkit“** (v2.1.8):
   Toolkit paima vejapjovės kameros vaizdą per jūsų namų tinklą ir perduoda jį jums savo paties prisijungusiu
-  ryšiu — per išorinę nuorodą, Home Assistant ir Nabu Casa. Saugūs puslapiai jį dekoduoja programine įranga,
-  o iPhone telefonai groja jį kaip Apple HLS. Windows kompiuteris paprastame `http://` puslapyje (Home Assistant,
-  Docker, Ubuntu ar Mac vietiniame tinkle) Wi-Fi vaizdui vietoje to naudoja vejapjovės tiesioginį ryšį *(v2.8.6)* —
-  ten relės perduodamas vaizdas rodomas žalias. Kai relė vaizdo parodyti negali, būsena tiksliai pasako kodėl.
+  ryšiu — per išorinę nuorodą, Home Assistant ir Nabu Casa. Kai relė vaizdo parodyti negali, būsena tiksliai pasako kodėl.
+- **Paprastame `http://` puslapyje** — Home Assistant jūsų tinkle arba `http://<address>:8787` — *(v2.9)* Windows
+  naršyklė ir iPhone ar iPad dekoduoja Toolkit Wi-Fi vaizdą paties Toolkit dekoderiu, kuris veikia puslapio
+  viduje. Windows turėtų jį rodyti be žalio vaizdo, kurį sukelia kompiuterio grafikos lustas, o iPhone turėtų jį rodyti
+  tiesiogiai, o ne keliomis sekundėmis pavėluotai. Kitos naršyklės ten jį groja kaip anksčiau.
+- **Nuotolinio valdymo Wi-Fi vaizdas turėtų išlikti švarus net greitai judant** *(v2.9)*. Jis pradedamas per Toolkit, kas yra
+  greita, o vos tik užsimezga pačios vejapjovės **tiesioginis Wi-Fi ryšys**, persijungiama į jį — su tuo pačiu vėlavimu, niekada
+  ne per debesį. Jei tiesioginis ryšys užsimegzti negali, vaizdas lieka koks buvo, **Įvykių žurnalas** nurodo kodėl, ir
+  toje naršyklėje jis 30 minučių nebebandomas.
 - Valdiklis **Kameros ryšys** (**Auto / Wi-Fi / 4G**) leidžia jį priverstinai pasirinkti. Palikite **Auto**
   arba pasirinkite **4G**, jei jūsų vejapjovė visada veikia tik per mobilųjį ryšį. Jis yra abiejuose kameros
   rodiniuose, per visą ekraną ir prie kiekvienos tinklelio kameros — vienas nustatymas kiekvienai vejapjovei,
@@ -199,6 +212,16 @@ niekada nejudinamas, kol aktyviai vyksta pjovimas.
 
 **Išjungta** sustabdo peilius ir išeina iš nuotolinio valdymo — kamera toliau transliuoja, o
 vairalazdė lieka aktyvi, todėl ją pajudinus iškart grįžtate atgal.
+
+### Rodyti kameros vaizde *(v2.9)*
+
+**Nuotolinis valdymas → Kameros parinktys → Rodyti kameros vaizde**: atžymėkite tai, ko nenorite matyti vaizde — žemėlapio jungikliai,
+**Pradėti · Į stotelę · Atšaukti**, užduoties eilutė, rodmenų juosta, mini žemėlapis, kameros ryšio mygtukai, šviesos mygtukas.
+Tai **lieka paslėpta**; bakstelėjimas vaizde to nesugrąžina. Tai, kas lieka pažymėta, vis tiek išnyksta, kaip aprašyta toliau. **Peilių
+mygtukai, ✕ Išeiti ir gedimų pranešimai rodomi visada**. Telefonai ir kompiuteriai kiekvienas išsaugo savo pasirinkimą.
+
+Kameros valdikliai **didesniuose ekranuose yra mažesni** *(v2.9)* — kompiuterio viso ekrano kameroje maždaug trečdaliu mažesni;
+telefonuose nepakitę.
 
 ### Kaip patraukti valdiklius į šalį *(v1.49)*
 

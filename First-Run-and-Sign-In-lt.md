@@ -21,6 +21,10 @@ Yra **du atskiri prisijungimai**, ir jų supainiojimas yra dažniausias pirmojo 
 
 Iš telefono ar kito kompiuterio naudokite `http://<that-computer's-IP>:8787`.
 
+*(v2.9)* Jei 8787 jau naudoja kita programa, Toolkit paima kitą laisvą prievadą (8788, 8789, tada 8792–8799) ir
+nuo tada jį išlaiko; nuorodos, dėklo programa, telefono QR kodas ir **Nustatymai → Nuotolinė prieiga** rodo tikrąją
+nuorodą.
+
 ## 2 žingsnis — nustatykite valdymo skydelio slaptažodį
 
 Per pirmąjį paleidimą prašoma sukurti slaptažodį. Pasirinkite **stiprų** — tai vienintelis dalykas,

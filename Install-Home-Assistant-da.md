@@ -17,7 +17,7 @@ Hele Toolkit-dashboardet, kørende som en Home Assistant-app. Det er et rigtig g
 
 > **Kommer du fra v2 Beta-add-on'et?** Beta-repositoryet lukker. Tilføj det officielle repository nedenfor, installer
 > **Lymow Toolkit** derfra, og stop og afinstaller derefter beta-add-on'et. Det er et separat add-on med egne data, så
-> log ind én gang i det officielle — kør kun ét af de to ad gangen (begge bruger værtsnetværket på port 8787).
+> log ind én gang i det officielle — kør kun ét af de to ad gangen (begge bruger værtsnetværket).
 
 ## 1. Tilføj repositoryet
 
@@ -63,9 +63,10 @@ Klik på **Start**, derefter **Åbn web-UI**, og log ind med din Lymow-konto.
 
 - **Port 8787.** Appen kører på Home Assistant-værtens eget netværk, så alt på dit
   LAN kan nå `http://<home-assistant-ip>:8787` direkte — hvilket er det, der får telefonadgang til
-  at virke fra starten. Du kan ændre porten på appens fane **Konfiguration**. WiFi-kamerabilledet
-  til en Windows-pc, der ser siden på en almindelig `http://`-side, går over det samme netværk på
-  port **8788** (UDP + TCP); der er intet at åbne på Home Assistant OS.
+  at virke fra starten. Hvis en anden app allerede bruger 8787, tager Toolkittet den næste ledige port og beholder den, og dets
+  links viser den rigtige *(v2.9)*. Home Assistant-panelet får sin egen port fra Supervisor. WiFi-kamerabilledet
+  til en browser på en almindelig `http://`-side går over det samme netværk på portene **18788-18799** (UDP + TCP);
+  der er intet at åbne på Home Assistant OS.
 - **Lad den være startet.** *Start ved opstart* er slået til som standard. Planlagte klipninger og automatisk genopretning efter fejl kører fra appen, så hvis den er stoppet, sker de ikke.
 - **Dine data bevares.** Login, indstillinger og sikkerhedskopier af kortet ligger i appens permanente datamappe og overlever alle opdateringer og genopbygninger.
 - **Vil du også have entiteter?** Denne app er Toolkit-dashboardet. Toolkittet kan *også* publicere din plæneklipper i Home Assistant som en enhed med omkring 70 entiteter og knapper og bygge et dashboard til dig — se **[Din plæneklipper i Home Assistant](Home-Assistant-Entities-da)**. Det virker, uanset om Toolkittet kører som denne app eller på en helt anden maskine. **[d3dfantasy99/Lymow-HA](https://github.com/d3dfantasy99/Lymow-HA)** er en anden vej til entiteter; alle disse kan leve side om side, med ét forbehold nedenfor.

@@ -10,6 +10,22 @@ Sinu peamine kuva: reaalajas olek, kaart ja juhtnupud, mis niidukit päriselt li
 > 🧰 **Ainult Toolkitis** — ametlik rakendus seda ei oska. See toimib ikkagi sinu päris niidukiga, aga
 > ainult siis, kui Toolkit töötab.
 
+## Lehe paigutamine 🧩 🧰 *(v2.9)*
+
+**🔒 Paigutus** vahelehtede rea paremas otsas teeb Ülevaate (ja oma vahelehel ka Kaugjuhtimise) lukust lahti, et saaksid
+seda paigutada. Iga lehe laadimine algab lukustatult, nii et midagi ei liigu kogemata, ja lehelt lahkumine lukustab selle uuesti.
+
+- Lohista jaotist selle **⠿** pidemest. Marker näitab, kuhu see paigutub:
+  - **sinine joon üle rea** — *Uus rida*: see saab seal oma rea;
+  - **oranž joon jaotisel** — *Sama veerg*: see paigutub selle jaotise veergu, selle kohale või alla;
+  - **oranž raam**, mille ühel küljel on joon — *Kõrvale*: uus veerg selle kõrvale, sellele küljele (kuni kolm
+    veergu reas).
+- Lohista **kahe veeru vahelist serva**, et määrata nende laiused, ja jaotise **alumist serva**, et määrata selle kõrgus
+  (topeltklõps sellel serval võtab muudatuse tagasi).
+- Paigutus salvestatakse Toolkitis, nii et iga brauser näitab sama lehte. Telefon näitab ühte veergu, samas
+  järjekorras.
+- **Lähtesta paigutus** (nähtav, kui lukk on lahti) taastab lehe algse kuju.
+
 ## Olekuriba 🧰
 
 Kompaktne riba ülaservas, mis kuvatakse ka täisekraankaamera ja kaardi peal:
@@ -43,6 +59,9 @@ selle niiduki enda otsekaamera hüpikakna (ka Pargirežiimis: ainult see niiduk,
 - **Pargirežiimis** on töölaud puu: üks rida niiduki kohta, igaühel oma ▾ / ▸, raami värv, 💡 tuli ja paanid.
   Töölaua nupp ahendab kogu puu üheks reaks (mitu niidukit); rea nupp ahendab selle niiduki tema alles jäetud
   paanideni.
+- **Paanid täidavad laiuse** *(v2.9)* ja paan, millel on rohkem öelda, saab rohkem ruumi.
+- **Minimaalne** *(v2.9)*, lüliti töölaua päises, näitab iga paani kohta ühte rida — selle pealkirja ja väärtust; paani
+  üksikasjad on selle vihjes. Telefonid alustavad Minimaalse vaatega ning telefon ja arvuti jätavad kumbki meelde oma valiku.
 
 Kui ühendus Lymow pilvega on kehv, ütleb päis seda ausalt — „ühendan uuesti…“ või „seda kontot kasutab teine rakendus“, kui midagi muud on hõivanud selle ainsa ühenduse, mida sinu konto lubab (vaata **[Tõrkeotsing](Troubleshooting-et)**).
 
@@ -115,9 +134,15 @@ Lüliti **📍 Märgistus vea korral** asetab värvilise, puudutatava **markeri 
 
 - Avage selle **⚙️** ja valige **vea- või hoiatuskoodid**, mis teid huvitavad (näiteks *E44 — Põrkeraud kinni*). Loend on sama veakataloog, mida niiduk teatab, seega ei kaldu see kunagi kõrvale. Vajutage koodi lisamiseks **＋**, eemaldamiseks **✕** ja seejärel **Salvesta**.
 - Koodid ja markeri värv on **globaalsed — need kehtivad iga niiduki kohta**. See on Pargirežiim: iga niiduki vead ilmuvad **reaalajas** ühele jagatud kaardile ja iga marker on **märgistatud niidukiga**, mis selle esile kutsus (viige kursor markeri kohale või puudutage seda, et näha, milline), nii et kattuvad markerid ei ole kunagi mitmetähenduslikud.
-- Märgistatakse ainult vead, mis tekivad **pärast kihi sisselülitamist** — vanemaid vigu tagantjärele ei kanta. Selle väljalülitamine ja uuesti sisselülitamine alustab loendust otsast.
-- Kui niidukil **puudub vea tekkimise hetkel aktiivne satelliitfikseering** — ootel, dokis või just siis, kui see peatus —, kasutab marker selle niiduki **viimast teadaolevat asukohta** ja on märgitud **ligikaudseks** (katkendjoonega ääris ja `~` sildil). See ei mõtle asukohta kunagi välja.
-- Iga märgistatud viga kirjutatakse ka **Sündmuste logisse** koos laius- ja pikkuskraadiga, nii et markerid **ilmuvad pärast uuesti laadimist taas**.
+- Iga viga kinnitatakse kaardile **sinna, kus niiduk oli**, kui see juhtus — samasse kohta kui selle kaardiikoon *(v2.9)*. Kui
+  sellel hetkel asukohta polnud, kasutab marker niiduki **viimast teadaolevat asukohta** ja on märgitud **ligikaudseks**
+  (katkendjoonega ääris ja `~` sildil). See ei mõtle asukohta kunagi välja.
+- **Iga esinemine märgistatakse** *(v2.9)*. Sama kood samas kohas liitub üheks markeriks (**E16 ×3**, iga kord selle
+  hüpikaknas); teine koht saab oma markeri.
+- Vead märgistatakse alates hetkest, mil **lülitad kihi sisse**; vanemaid vigu tagantjärele ei kanta. Markerid
+  **säilivad uuesti laadimiste ja taaskäivituste järel**, ka niidukite puhul, mis pole ühendatud.
+- Pargirežiimis kahe või enama RTK tugijaamaga liiguvad markerid koos oma niiduki tsoonidega. Kaart, millel pole GPS-asukohta,
+  ütleb, miks see märgistada ei saa, ja ebaõnnestunud veavoog annab sellest samuti teada.
 - Üks **markeri värv** kõigi vigade jaoks, seatud ⚙️-menüüs nagu teised kaardivärvid, ja salvestatud eri brauserites. Puudutage markerit, et näha niidukit, koodi, kellaaega ja täpset asukohta.
 
 ### Kaart jätab meelde, kuhu selle jätsid *(v1.47)*

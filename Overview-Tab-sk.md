@@ -10,6 +10,22 @@ Vaša hlavná obrazovka: živý stav, mapa a ovládacie prvky, ktoré kosačku n
 > 🧰 **Iba Toolkit** — oficiálna aplikácia to nedokáže. Stále to pôsobí na vašu skutočnú kosačku, ale
 > len kým Toolkit beží.
 
+## Usporiadanie stránky 🧩 🧰 *(v2.9)*
+
+**🔒 Rozloženie** na pravom konci riadka kariet odomkne Prehľad (a na vlastnej karte aj Ovládanie), aby ste ho mohli
+usporiadať. Každé načítanie stránky začína zamknuté, takže sa nič nepohne omylom, a odchodom zo stránky sa znova zamkne.
+
+- Sekciu presuňte ťahaním za jej úchyt **⠿**. Značka ukazuje, kam sa umiestni:
+  - **modrá čiara cez celý riadok** — *Nový riadok*: sekcia tam dostane vlastný riadok;
+  - **oranžová čiara na sekcii** — *Rovnaký stĺpec*: zaradí sa do stĺpca tejto sekcie, nad ňu alebo pod ňu;
+  - **oranžový obrys** s čiarou na jednej strane — *Vedľa*: nový stĺpec vedľa nej, na tej strane (najviac tri
+    stĺpce v riadku).
+- Ťahaním **okraja medzi dvoma stĺpcami** nastavíte ich šírky a ťahaním **spodného okraja** sekcie jej výšku
+  (dvojklikom na tento okraj zmenu vrátite).
+- Rozloženie sa ukladá v Toolkite, takže každý prehliadač zobrazuje rovnakú stránku. Telefón zobrazuje jeden stĺpec
+  v rovnakom poradí.
+- **Obnoviť rozloženie** (zobrazené, kým je stránka odomknutá) vráti stránku do pôvodného stavu.
+
 ## Stavový riadok 🧰
 
 Kompaktný riadok naprieč hornou časťou, ktorý sa prekrýva aj cez celoobrazovkovú kameru a mapu:
@@ -22,17 +38,17 @@ Kompaktný riadok naprieč hornou časťou, ktorý sa prekrýva aj cez celoobraz
 - **Priebeh v %** aktuálneho kosenia.
 - **📡 rýchlosť spojenia** — živý počet bitov za sekundu na rádiovom spojení RTK.
 
-## Prehľad 🧰
+## Nástenka 🧰
 
 Dlaždice **nad mapou** zobrazujú to isté v plnom rozsahu: **Batéria**, **Stav**, **GPS / RTK**,
 **WiFi / 4G** (najprv riadok WiFi, pod ním 4G), **Poloha**, **Priebeh kosenia** a **Posledné dokončené
-kosenie**. Vedľa nadpisu Prehľad sú tri tlačidlá: okrúhle 💡 **svetlo** — to isté ako na
+kosenie**. Vedľa nadpisu Nástenka sú tri tlačidlá: okrúhle 💡 **svetlo** — to isté ako na
 kamere (svieti = zapnuté, tmavé = vypnuté, čiarkované = kosačka ešte nenahlásila stav svetla); ťuknutím
 svetlo prepnete a na karte **[Ovládanie](Remote-Tab-sk)** sa dočítate, ako si to Toolkit overuje u kosačky —
 📷 **kamera**, ktorá otvorí vyskakovacie okno so živou kamerou tejto kosačky (aj v Režime flotily: iba táto kosačka, nikdy
 mriežka), a 🎯 **vycentrovať**, ktoré presunie mapu na túto kosačku. V Režime flotily má každý riadok svoje vlastné tri.
 
-- **▾ / ▸ rozbalí alebo zbalí** prehľad. Rozbalený zobrazuje každú dlaždicu; zbalený iba tie
+- **▾ / ▸ rozbalí alebo zbalí** Nástenku. Rozbalená zobrazuje každú dlaždicu; zbalená iba tie
   dlaždice, ktoré ste si ponechali, ako jeden kompaktný pásik s počtom — alebo len riadok s názvom, keď nie je ponechaná žiadna.
 - **Ťuknutím na dlaždicu si ju ponecháte.** V rozbalenom stave ťuknutie ponechá dlaždicu pre zbalené zobrazenie a dá jej
   zelený obrys; ďalším ťuknutím ju zrušíte. Žiadne zaškrtávacie políčka. Na začiatku sú ponechané Batéria, Stav a GPS / RTK;
@@ -40,9 +56,12 @@ mriežka), a 🎯 **vycentrovať**, ktoré presunie mapu na túto kosačku. V Re
 - **Čo sa pamätá kde.** Otvorené alebo zatvorené je voľba zobrazenia, takže sa ukladá na tomto zariadení —
   na počítači otvorené, na telefóne zbalené, kým sa nerozhodnete inak. Ponechané dlaždice sa ukladajú pre
   danú kosačku na serveri, takže každý prehliadač aj telefón zobrazuje ten istý pásik.
-- **V Režime flotily** je prehľad strom: jeden riadok na kosačku, každý s vlastným ▾ / ▸, farbou
-  obrysu, 💡 svetlom a dlaždicami. Tlačidlo Prehľad zbalí celý strom do jedného riadka (koľko je
+- **V Režime flotily** je Nástenka strom: jeden riadok na kosačku, každý s vlastným ▾ / ▸, farbou
+  obrysu, 💡 svetlom a dlaždicami. Tlačidlo Nástenka zbalí celý strom do jedného riadka (koľko je
   kosačiek); tlačidlo riadka zbalí danú kosačku na jej ponechané dlaždice.
+- **Dlaždice vyplnia šírku** *(v2.9)* a dlaždica, ktorá má viac čo povedať, dostane viac miesta.
+- **Minimálny** *(v2.9)*, prepínač v hlavičke Nástenky, zobrazí pre každú dlaždicu jeden riadok — jej názov a hodnotu;
+  podrobnosti dlaždice nájdete v jej popise. Telefóny začínajú v režime Minimálny a telefón aj počítač si pamätajú každý svoju voľbu.
 
 Ak spojenie s cloudom Lymow nie je v poriadku, hlavička to úprimne oznámi —
 „znovu sa pripája…“ alebo „tento účet používa iná aplikácia“, keď jediné pripojenie,
@@ -155,9 +174,15 @@ Prepínač **📍 Označiť pri chybe** umiestni farebnú, ťuknuteľnú **znač
 
 - Otvorte jeho **⚙️** a vyberte **kódy chýb alebo upozornení**, ktoré vás zaujímajú (napríklad *E44 — Nárazník zaseknutý*). Zoznam je ten istý katalóg porúch, ktorý kosačka hlási, takže sa nikdy neodchýli. Stlačením **＋** pridáte kód, **✕** ho odstránite, potom **Uložiť**.
 - Kódy a farba značky sú **globálne — platia pre každú kosačku**. Toto je Režim flotily: poruchy každej kosačky sa zobrazujú **naživo** na jednej zdieľanej mape a každá značka je **označená kosačkou**, ktorá ju vyvolala (prejdite kurzorom nad značku alebo na ňu ťuknite, aby ste videli, ktorá to je), takže prekrývajúce sa značky nie sú nikdy nejednoznačné.
-- Označujú sa iba poruchy, ktoré nastanú **po zapnutí prekrytia** — staršie poruchy sa spätne nedopĺňajú. Vypnutie a opätovné zapnutie spustí počítanie odznova.
-- Ak kosačka v okamihu vzniku poruchy **nemá aktívny satelitný fix** — je nečinná, v doku alebo práve keď sa zastavila —, značka použije **poslednú známu polohu** danej kosačky a je označená ako **približná** (prerušovaný obrys a `~` na štítku). Nikdy si polohu nevymýšľa.
-- Každá označená porucha sa zapíše aj do **Denníka udalostí** s jej zemepisnou šírkou a dĺžkou, takže sa značky **po opätovnom načítaní znovu zobrazia**.
+- Každá porucha sa označí **tam, kde kosačka bola**, keď nastala — na rovnakom mieste ako jej ikona na mape *(v2.9)*. Ak
+  v tom okamihu nebola k dispozícii žiadna poloha, značka použije **poslednú známu polohu** kosačky a je označená ako **približná**
+  (prerušovaný obrys a `~` na štítku). Nikdy si polohu nevymýšľa.
+- **Označí sa každý výskyt** *(v2.9)*. Rovnaký kód na rovnakom mieste sa pridá k jednej značke (**E16 ×3**, vo vyskakovacom
+  okne s časom každého výskytu); iné miesto dostane vlastnú značku.
+- Poruchy sa označujú od okamihu, keď **zapnete prekrytie**; staršie poruchy sa spätne nedopĺňajú. Značky
+  **zostávajú aj po opätovnom načítaní a reštartoch**, a to aj pri kosačkách, ktoré nie sú pripojené.
+- V režime flotily s dvoma alebo viacerými základňovými stanicami RTK sa značky posúvajú spolu so zónami svojej kosačky.
+  Mapa bez polohy GPS uvedie, prečo nemôže označovať, a ak zlyhá načítanie porúch, oznámi to.
 - Jedna **farba značky** pre všetky poruchy, nastavená v ⚙️ ako ostatné farby mapy, a uložená naprieč prehliadačmi. Ťuknite na značku a zobrazí sa kosačka, kód, čas a presná poloha.
 
 ### Mapa si pamätá, kde ste ju nechali *(v1.47)*

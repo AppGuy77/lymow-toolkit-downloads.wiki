@@ -21,6 +21,10 @@ Es gibt **zwei getrennte Anmeldungen**, und sie zu verwechseln ist die häufigst
 
 Vom Handy oder einem anderen Computer aus verwendest du `http://<IP-dieses-Computers>:8787`.
 
+*(v2.9)* Belegt ein anderes Programm bereits 8787, nimmt das Toolkit den nächsten freien Port (8788, 8789, dann 8792–8799) und
+behält ihn von da an; die Verknüpfungen, das Tray, der QR-Code fürs Handy und **Einstellungen → Fernzugriff** zeigen den
+tatsächlichen Link.
+
 ## Schritt 2 — Dein Dashboard-Passwort festlegen
 
 Beim ersten Start wirst du gebeten, ein Passwort anzulegen. Wähle ein **starkes** — es ist das Einzige, was

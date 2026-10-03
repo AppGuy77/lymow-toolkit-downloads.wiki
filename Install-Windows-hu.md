@@ -36,7 +36,7 @@ Ezt teszi valójában:
 | Az adatok (bejelentkezés, térképek, mentések, beállítások) | `C:\ProgramData\Lymow` |
 | Szolgáltatásnapló | `C:\ProgramData\Lymow\logs\service.log` |
 | Windows-szolgáltatás | **`LymowToolkit`** – rendszerindításkor automatikusan indul |
-| Tűzfal | Bejövő szabályok a **TCP 8787** porthoz (az irányítópult) és az **UDP + TCP 8788** porthoz (a WiFi-kamera képe a hálózat többi PC-jén futó böngészőknek), hogy a WiFi-n lévő telefonok és más PC-k elérjék |
+| Tűzfal | Bejövő szabályok a **TCP 8787-8789 és 8792-8799** portokhoz (az irányítópult: 8787, vagy a következő szabad port) és az **UDP + TCP 18788-18799** portokhoz (a WiFi-kamera képe a hálózat többi PC-jén futó böngészőknek), hogy a WiFi-n lévő telefonok és más PC-k elérjék *(v2.9)* |
 | Parancsikonok | Asztal + Start menü: **Lymow Toolkit** (megnyitja az irányítópultot), **Lymow Tray** |
 
 Saját Pythont, `go2rtc`-t (az élő kamerához) és `cloudflared`-et tartalmaz – semmi mást nem kell telepíteni.

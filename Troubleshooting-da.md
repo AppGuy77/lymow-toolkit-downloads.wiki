@@ -64,13 +64,13 @@ Du bruger næsten helt sikkert den forkerte compose-fil. Linux/NAS/Pi bruger `do
 2. **Samme Wi-Fi?** Telefoner elsker at skifte i det stille til mobilnettet eller til et gæstenetværk, der er isoleret fra resten af LAN'et.
 3. **Firewall** — den sædvanlige synder:
    - **Linux:** `sudo ufw status verbose`; hvis 8787 ikke er tilladt:
-     `sudo ufw allow 8787/tcp && sudo ufw allow 8788 && sudo ufw reload`
+     `sudo ufw allow 8787:8789/tcp && sudo ufw allow 8792:8799/tcp && sudo ufw allow 18788:18799/tcp && sudo ufw allow 18788:18799/udp && sudo ufw reload`
    - **Windows:** acceptér Docker/Windows-prompten, eller i en PowerShell kørt som administrator:
-     `New-NetFirewallRule -DisplayName "Lymow 8787" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 8787`
-     `New-NetFirewallRule -DisplayName "Lymow camera 8788" -Direction Inbound -Action Allow -Protocol UDP -LocalPort 8788`
-     `New-NetFirewallRule -DisplayName "Lymow camera 8788" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 8788`
+     `New-NetFirewallRule -DisplayName "Lymow Toolkit" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 8787-8789,8792-8799`
+     `New-NetFirewallRule -DisplayName "Lymow Toolkit camera" -Direction Inbound -Action Allow -Protocol UDP -LocalPort 18788-18799`
+     `New-NetFirewallRule -DisplayName "Lymow Toolkit camera" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 18788-18799`
      (`.msi`-installationsprogrammet tilføjer disse regler for dig — har du fjernet dem, sætter dette dem tilbage.
-     8788 bærer WiFi-kamerabilledet ud til browsere på andre pc'er i dit netværk.)
+     18788-18799 bærer WiFi-kamerabilledet ud til browsere på andre pc'er i dit netværk.)
    - **macOS:** Systemindstillinger → Netværk → Firewall → tillad indgående forbindelser.
 
 ---
@@ -145,10 +145,8 @@ Før v1.50.3 kunne start af en klipning i det stille slette en del af en zones g
    videre til dig. Siger status *„WiFi via Toolkit afvist: …“*, er ordene efter Toolkittets egen årsag —
    for eksempel at datadrevet er fuldt (Toolkittet oplyser sin ledige plads). Viser en iPhone **„Tryk for at
    starte livebilledet“**, har telefonen selv blokeret automatisk afspilning (Low Power Mode): tryk på det. En
-   Windows-pc på en almindelig `http://`-side afspiller relæet over WebRTC gennem Toolkit-computerens port 8788;
-   *„kunne ikke nå Toolkit-computerens videoport“* betyder, at den port er blokeret i firewallen på
-   Toolkit-computeren (Windows-installationsprogrammet åbner den; Docker Desktop skal bruge `8788`-tilknytningerne
-   fra compose-filen).
+   Windows-pc, iPhone eller iPad på en almindelig `http://`-side afkoder relæet med Toolkittets egen dekoder
+   inde på siden *(v2.9)*, gennem den samme forbindelse som siden — ingen ekstra port at åbne.
 4. **Det prøver én gang igen af sig selv** på 4G og siger derefter ligeud, at det ikke kunne starte, i stedet for at snurre for evigt. En stream, der falder ud undervejs, siger **„forbindelsen blev afbrudt“**.
 5. **På macOS eller Linux, før v1.44.0, virkede Wi-Fi-kameraet aldrig overhovedet.** En komponent, det har brug for (ffmpeg), var ikke installeret, så det faldt i det stille tilbage til **4G — mobildata**, hver eneste gang. En opdatering løser det — og fra v1.50.2 bruges ffmpeg slet ikke: Wi-Fi-kameraet kører på et meget mindre hjælpeprogram (go2rtc), som installationsprogrammet sætter op for dig og fortæller dig, hvis det ikke kan.
 6. **På macOS: installer med `sudo`.** Uden det kører Toolkittet som en almindelig baggrundsapp, og macOS forhindrer sådanne i at nå enheder på dit eget netværk — kameraet fejler med **„No route to host“**, selvom plæneklipperen kan nås. Se **[Installer på macOS](Install-macOS-da)**.

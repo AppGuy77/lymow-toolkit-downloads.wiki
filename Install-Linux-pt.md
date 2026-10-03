@@ -121,9 +121,11 @@ Consulte **[Desinstalar](Uninstalling-pt)**.
 - **Acessível em `localhost` mas recusado a partir de outros dispositivos** → firewall. Verifique
   `sudo ufw status verbose`; se a porta 8787 não estiver permitida:
   ```bash
-  sudo ufw allow 8787/tcp && sudo ufw allow 8788 && sudo ufw reload
+  sudo ufw allow 8787:8789/tcp && sudo ufw allow 8792:8799/tcp && sudo ufw allow 18788:18799/tcp && sudo ufw allow 18788:18799/udp && sudo ufw reload
   ```
-  (A porta 8788, UDP + TCP, transporta a imagem da câmara por WiFi para navegadores noutros PCs da sua rede.)
+  (*v2.9:* o painel está na porta 8787, ou na próxima porta livre se a 8787 estiver ocupada — as portas 8790 e 8791 ficam livres para o Lymow Remote;
+  a gama 18788-18799, UDP + TCP, transporta a imagem da câmara por WiFi para navegadores noutros PCs da sua rede. O instalador
+  abre-as por si.)
 - **Totalmente inacessível** → verifique `sudo systemctl status lymow` e
   `sudo journalctl -u lymow -n 50`.
 

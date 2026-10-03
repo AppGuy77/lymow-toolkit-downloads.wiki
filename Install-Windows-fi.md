@@ -36,7 +36,7 @@ Näin se oikeasti toimii:
 | Tietosi (kirjautuminen, kartat, varmuuskopiot, asetukset) | `C:\ProgramData\Lymow` |
 | Palvelun loki | `C:\ProgramData\Lymow\logs\service.log` |
 | Windows-palvelu | **`LymowToolkit`** — käynnistyy automaattisesti käynnistyksen yhteydessä |
-| Palomuuri | Saapuvan liikenteen säännöt porteille **TCP 8787** (ohjauspaneeli) ja **UDP + TCP 8788** (WiFi-kameran kuva verkkosi muiden tietokoneiden selaimille), jotta puhelimet ja muut tietokoneet WiFi-verkossasi tavoittavat sen |
+| Palomuuri | Saapuvan liikenteen säännöt porteille **TCP 8787-8789 ja 8792-8799** (ohjauspaneeli: 8787 tai seuraava vapaa portti) ja **UDP + TCP 18788-18799** (WiFi-kameran kuva verkkosi muiden tietokoneiden selaimille), jotta puhelimet ja muut tietokoneet WiFi-verkossasi tavoittavat sen *(v2.9)* |
 | Pikakuvakkeet | Työpöytä + Käynnistä-valikko: **Lymow Toolkit** (avaa ohjauspaneelin), **Lymow Tray** |
 
 Mukana tulevat oma Python, `go2rtc` (livekamera) ja `cloudflared` — mitään muuta ei tarvitse asentaa.

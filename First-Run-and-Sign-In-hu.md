@@ -21,6 +21,10 @@
 
 Telefonról vagy másik számítógépről a `http://<that-computer's-IP>:8787` címet használja.
 
+*(v2.9)* Ha egy másik program már használja a 8787-es portot, a Toolkit a következő szabad portot veszi igénybe (8788, 8789, majd 8792–8799), és
+attól kezdve megtartja; a parancsikonok, a tálca, a telefonos QR-kód és a **Beállítások → Távoli elérés** a valódi
+hivatkozást mutatja.
+
 ## 2. lépés – Az irányítópult-jelszó beállítása
 
 Az első indításkor jelszó létrehozását kéri. Válasszon **erőset** – ez az egyetlen, ami a fűnyíró és bárki más

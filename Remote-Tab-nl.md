@@ -31,6 +31,14 @@ rijden; laat je beide los, dan stopt de maaier meteen. **Eén joystick** is de r
 Zowel **Bediening** als **Grootte bediening** wordt per soort apparaat opgeslagen, zodat een wijziging op de telefoon nooit
 de computer verandert.
 
+**Pijltjestoetsen** *(v2.9)*. Op een computer stuurt het toetsenbord net als de joystick: **↑** vooruit, **↓** achteruit, **←** en **→**
+draaien, twee toetsen tegelijk rijden een boog, en loslaten stopt de maaier. Snelheid = **Max. rijsnelheid**. Net als de joystick werken
+ze alleen met een live beeld, en nooit terwijl je in een veld typt, een schuifregelaar of keuzelijst geselecteerd hebt, een dialoogvenster
+open hebt of Ctrl / Alt / ⌘ ingedrukt houdt. Wissel je van venster of tabblad terwijl je een toets ingedrukt houdt, dan stopt de maaier.
+
+**Een weggevallen beeld laat los** *(v2.9)*. Valt een beeld via direct WiFi of 4G weg, dan laten de joystick en de toetsen meteen los
+en krijgt de maaier één stopcommando.
+
 **Een vertraagd beeld pauzeert het rijden** *(v2.8.3)*. Loopt het camerabeeld meer dan een paar seconden achter, dan wachten het rijden en
 de messen tot het beeld weer bij is, en het scherm meldt dat — je rijdt nooit op een oud beeld.
 
@@ -86,10 +94,16 @@ De camera streamt of de maaier nu op je **WiFi** thuis zit of buiten op **4G/mob
 - De status **zegt altijd welke van de twee je gebruikt**, zodat je weet wanneer je mobiele data verbruikt. Op een telefoon is dat kort — **🛜** voor Wi-Fi, **4G** voor mobiel — in plaats van een lange regel die vroeger van de rand van het scherm liep *(v2.7.1)*.
 - **Buitenshuis, of als de directe verbinding niet tot stand komt, komt het beeld "via Toolkit"** (v2.1.8): de
   Toolkit haalt het camerabeeld van de maaier op via je thuisnetwerk en geeft het aan je door over zijn eigen
-  aangemelde verbinding — via de link voor buitenshuis, Home Assistant en Nabu Casa. Beveiligde pagina's decoderen
-  het in software en iPhones spelen het af als Apple HLS. Een Windows-pc op een gewone `http://`-pagina (Home Assistant,
-  Docker, Ubuntu of Mac op het LAN) gebruikt voor WiFi in plaats daarvan de directe verbinding van de maaier *(v2.8.6)* —
-  het doorgegeven beeld is daar groen. Kan de relay geen beeld tonen, dan zegt de status precies waarom.
+  aangemelde verbinding — via de link voor buitenshuis, Home Assistant en Nabu Casa. Kan de relay geen beeld tonen,
+  dan zegt de status precies waarom.
+- **Op een gewone `http://`-pagina** — Home Assistant in je netwerk, of `http://<address>:8787` — *(v2.9)* decoderen een
+  Windows-browser en een iPhone of iPad het WiFi-beeld van de Toolkit met de eigen decoder van de Toolkit, die binnen de pagina draait.
+  Windows zou het moeten tonen zonder het groene beeld dat zijn grafische chip maakt, en de iPhone zou het live moeten tonen in plaats
+  van seconden achter. Andere browsers spelen het daar af zoals voorheen.
+- **Het WiFi-beeld van de Afstandsbediening zou bij snelle bewegingen scherp moeten blijven** *(v2.9)*. Het start via de Toolkit, wat
+  snel is, en schakelt over naar de eigen **directe WiFi-verbinding** van de maaier zodra die verbonden is — met dezelfde vertraging, nooit
+  via de cloud. Komt de directe verbinding niet tot stand, dan blijft het beeld zoals het was, zegt het **Gebeurtenislogboek** waarom,
+  en wordt het in die browser 30 minuten niet opnieuw geprobeerd.
 - Met de instelling **Cameraverbinding** (**Auto / WiFi / 4G**) kun je het afdwingen. Laat hem op **Auto** staan,
   of kies **4G** als je maaier altijd alleen op mobiel draait. Je vindt hem op beide cameraweergaven, op
   volledig scherm en bij elke camera in het raster — één instelling per maaier, opgeslagen op de server, dus
@@ -199,6 +213,16 @@ het laatst hebt toegepast. Het maaidek wordt nooit verplaatst terwijl een maaibe
 
 **Uit** stopt de messen en verlaat de afstandsbediening — de camera blijft streamen en de
 joystick blijft actief, dus zodra je hem beweegt zit je er meteen weer in.
+
+### Tonen op camera *(v2.9)*
+
+**Afstandsbediening → Camera-opties → Tonen op camera**: vink uit wat je niet op het beeld wilt — de kaartschakelaars,
+**Start · Laadstation · Annuleren**, de taakregel, de meetwaardenbalk, de minikaart, de knoppen cameraverbinding, de lampknop.
+Het **blijft verborgen**; een tik op het beeld haalt het niet terug. Wat aangevinkt blijft, vervaagt nog steeds zoals hieronder
+beschreven. De **messenknoppen, ✕ Afsluiten en foutmeldingen worden altijd getoond**. Telefoons en computers onthouden elk hun eigen keuze.
+
+De camerabediening is **kleiner op grote schermen** *(v2.9)* — ongeveer een derde kleiner op de camera op volledig scherm van een
+computer; telefoons blijven ongewijzigd.
 
 ### De bediening uit beeld halen *(v1.49)*
 

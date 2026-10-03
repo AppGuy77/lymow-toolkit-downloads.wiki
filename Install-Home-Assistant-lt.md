@@ -19,7 +19,7 @@ veikia visą parą.
 
 > **Pereinate iš v2 Beta priedo?** Beta saugykla uždaroma. Pridėkite toliau nurodytą oficialią saugyklą, įdiekite iš jos
 > **Lymow Toolkit**, tada sustabdykite ir pašalinkite beta priedą. Tai atskiras priedas su savais duomenimis, todėl
-> oficialiame prisijunkite vieną kartą — vienu metu paleiskite tik vieną iš dviejų (abu naudoja pagrindinio kompiuterio tinklą 8787 prievade).
+> oficialiame prisijunkite vieną kartą — vienu metu paleiskite tik vieną iš dviejų (abu naudoja pagrindinio kompiuterio tinklą).
 
 ## 1. Pridėkite saugyklą
 
@@ -78,9 +78,10 @@ slaptažodį bei 6 skaitmenų kodą. Tada žr. **[Pirmasis paleidimas ir prisiju
 
 - **Prievadas 8787.** Programa veikia paties Home Assistant kompiuterio tinkle, todėl bet kas jūsų
   vietiniame tinkle gali tiesiogiai pasiekti `http://<home-assistant-ip>:8787` — būtent dėl to prieiga iš telefono
-  veikia iš karto. Prievadą galite pakeisti programos kortelėje **Configuration**. WiFi kameros vaizdas
-  Windows kompiuteriui, naršančiam paprastame `http://` puslapyje, tuo pačiu tinklu keliauja **8788**
-  prievadu (UDP + TCP); Home Assistant OS nieko atidaryti nereikia.
+  veikia iš karto. Jei 8787 jau naudoja kita programa, Toolkit paima kitą laisvą prievadą ir jį išlaiko, o Toolkit
+  nuorodos rodo tikrąjį prievadą *(v2.9)*. Home Assistant skydelis savo prievadą gauna iš Supervisor. WiFi kameros
+  vaizdas naršyklei paprastame `http://` puslapyje tuo pačiu tinklu keliauja **18788-18799** prievadais (UDP + TCP);
+  Home Assistant OS nieko atidaryti nereikia.
 - **Palikite paleistą.** *Start on boot* įjungta pagal numatymą. Suplanuoti pjovimai ir automatinis atkūrimas
   po gedimų vykdomi iš programos, todėl jai sustojus jie nevyksta.
 - **Jūsų duomenys išsaugomi.** Prisijungimas, nustatymai ir žemėlapio atsarginės kopijos laikomos programos nuolatiniame

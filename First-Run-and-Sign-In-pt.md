@@ -21,6 +21,10 @@ Existem **dois inícios de sessão distintos**, e confundi-los é a dúvida mais
 
 A partir de um telemóvel ou de outro computador, use `http://<IP-desse-computador>:8787`.
 
+*(v2.9)* Se outro programa já usar a porta 8787, o Toolkit fica com a próxima porta livre (8788, 8789 e depois 8792–8799) e
+mantém-na a partir daí; os atalhos, a bandeja do sistema, o código QR para o telemóvel e **Definições → Acesso remoto** mostram o
+endereço real.
+
 ## Passo 2 — Definir a palavra-passe do painel
 
 No primeiro arranque, pede-lhe para criar uma palavra-passe. Escolha uma **forte** — é a única

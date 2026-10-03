@@ -19,6 +19,10 @@ Ci sono **due accessi separati**, e confonderli è l'equivoco più comune al pri
 
 Da un telefono o da un altro computer usa `http://<IP-di-quel-computer>:8787`.
 
+*(v2.9)* Se un altro programma usa già la 8787, il Toolkit prende la porta libera successiva (8788, 8789, poi 8792–8799) e
+da quel momento la tiene; i collegamenti sul desktop, l'area di notifica, il codice QR per il telefono e **Impostazioni → Accesso remoto**
+mostrano il link reale.
+
 ## Passo 2 — Imposta la password della dashboard
 
 Al primo avvio ti chiede di creare una password. Scegline una **robusta** — è l'unica cosa che separa il tuo robot da chiunque altro possa raggiungere quell'indirizzo, ed è anche ciò che protegge il collegamento da fuori casa se lo attivi in seguito.

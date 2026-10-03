@@ -82,13 +82,13 @@ macOS/Windows Docker Desktop käyttävät tiedostoa `docker-compose.desktop.yml`
    eristetty muusta lähiverkosta.
 3. **Palomuuri** — tavallisin syyllinen:
    - **Linux:** `sudo ufw status verbose`; jos porttia 8787 ei ole sallittu:
-     `sudo ufw allow 8787/tcp && sudo ufw allow 8788 && sudo ufw reload`
+     `sudo ufw allow 8787:8789/tcp && sudo ufw allow 8792:8799/tcp && sudo ufw allow 18788:18799/tcp && sudo ufw allow 18788:18799/udp && sudo ufw reload`
    - **Windows:** hyväksy Dockerin/Windowsin kehote, tai järjestelmänvalvojana avatussa PowerShellissä:
-     `New-NetFirewallRule -DisplayName "Lymow 8787" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 8787`
-     `New-NetFirewallRule -DisplayName "Lymow camera 8788" -Direction Inbound -Action Allow -Protocol UDP -LocalPort 8788`
-     `New-NetFirewallRule -DisplayName "Lymow camera 8788" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 8788`
+     `New-NetFirewallRule -DisplayName "Lymow Toolkit" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 8787-8789,8792-8799`
+     `New-NetFirewallRule -DisplayName "Lymow Toolkit camera" -Direction Inbound -Action Allow -Protocol UDP -LocalPort 18788-18799`
+     `New-NetFirewallRule -DisplayName "Lymow Toolkit camera" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 18788-18799`
      (`.msi`-asennusohjelma lisää nämä säännöt puolestasi — jos poistit ne, tämä palauttaa ne.
-     8788 välittää WiFi-kameran kuvan verkkosi muiden tietokoneiden selaimille.)
+     18788-18799 välittää WiFi-kameran kuvan verkkosi muiden tietokoneiden selaimille.)
    - **macOS:** Järjestelmäasetukset → Verkko → Palomuuri → salli saapuvat yhteydet.
 
 ---
@@ -196,10 +196,9 @@ leikkurilla” kaikkine arvoineen, joita alue oikeasti käyttää.
    kautta tai kun suora yhteys ei muodostunut, Toolkit hakee kameran kuvan kotiverkkosi kautta ja välittää sen sinulle.
    Jos tila sanoo *”WiFi Toolkitin kautta hylättiin: …”*, sen perässä tulevat sanat ovat Toolkitin oma syy —
    esimerkiksi että data-asema on täynnä (Toolkit kertoo vapaan tilansa). Jos iPhone näyttää **”Napauta
-   käynnistääksesi livekuvan”**, puhelin itse esti automaattisen toiston (vähävirtatila): napauta sitä. Windows-
-   tietokone tavallisella `http://`-sivulla toistaa välityksen WebRTC:llä Toolkit-tietokoneen portin 8788 kautta; *”ei
-   tavoittanut Toolkit-tietokoneen videoporttia”* tarkoittaa, että portti on estetty Toolkit-tietokoneen
-   palomuurissa (Windows-asennusohjelma avaa sen; Docker Desktop tarvitsee compose-tiedoston `8788`-määritykset).
+   käynnistääksesi livekuvan”**, puhelin itse esti automaattisen toiston (vähävirtatila): napauta sitä.
+   Windows-tietokone, iPhone tai iPad tavallisella `http://`-sivulla purkaa välityksen Toolkitin omalla purkajalla sivun sisällä
+   *(v2.9)*, saman yhteyden kautta kuin sivu — erillistä porttia ei tarvitse avata.
 4. **Se yrittää itse kerran uudelleen** 4G:llä ja sanoo sitten suoraan, ettei se käynnistynyt, sen sijaan
    että pyörisi loputtomiin. Kesken lähetyksen katkeava kuva ilmoittaa **”yhteys katkesi”**.
 5. **macOS:ssä tai Linuxissa WiFi-kamera ei toiminut ennen versiota v1.44.0 lainkaan.** Sen tarvitsemaa

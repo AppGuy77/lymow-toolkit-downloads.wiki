@@ -31,6 +31,14 @@ páčka riadi jazdu vpred a vzad a pravá páčka otáča; podržaním oboch jaz
 **Ovládacie prvky** aj **Veľkosť ovládača** sa ukladajú pre každý druh zariadenia, takže zmena na telefóne nikdy nezmení
 nastavenie na počítači.
 
+**Klávesy so šípkami** *(v2.9)*. Na počítači riadi klávesnica rovnako ako joystick: **↑** dopredu, **↓** dozadu, **←** a **→**
+otáčajú, dva klávesy naraz vedú kosačku po oblúku a po ich pustení sa kosačka zastaví. Rýchlosť = **Max. rýchlosť jazdy**. Rovnako ako
+joystick fungujú iba so živým obrazom a nikdy, keď píšete do poľa, máte zameraný posuvník alebo rozbaľovací zoznam, máte otvorené
+dialógové okno alebo držíte Ctrl / Alt / ⌘. Prepnutie okna alebo karty počas držania klávesu kosačku zastaví.
+
+**Prerušený obraz uvoľní ovládanie** *(v2.9)*. Keď sa obraz cez priamu WiFi alebo 4G preruší, joystick aj klávesy sa okamžite
+uvoľnia a kosačka dostane jeden príkaz na zastavenie.
+
 **Oneskorený obraz pozastaví jazdu** *(v2.8.3)*. Ak obraz z kamery zaostane o viac ako niekoľko sekúnd, jazda aj
 nože počkajú, kým obraz znova nebude aktuálny, a obrazovka to oznámi — nikdy nejazdíte podľa starého obrazu.
 
@@ -87,10 +95,15 @@ Kamera prenáša obraz, či už je kosačka na vašej domácej **Wi-Fi**, alebo 
 - Stav vám **vždy povie, ktoré práve používate**, takže viete, kedy míňate mobilné dáta. Na telefóne je krátky — **🛜** pre Wi-Fi, **4G** pre mobilnú sieť — namiesto dlhého riadka, ktorý kedysi presahoval cez okraj obrazovky *(v2.7.1)*.
 - **Mimo domova, alebo keď sa priame spojenie nepodarí nadviazať, obraz prichádza „cez Toolkit“** (v2.1.8):
   Toolkit načíta kameru kosačky cez vašu domácu sieť a prenesie vám ju cez vlastné prihlásené spojenie —
-  cez odkaz mimo domova, Home Assistant aj Nabu Casa. Zabezpečené stránky ho dekódujú softvérovo a iPhony
-  ho prehrávajú ako Apple HLS. Počítač s Windowsom na obyčajnej stránke `http://` (Home Assistant, Docker, Ubuntu
-  alebo Mac v LAN) namiesto toho použije pre Wi-Fi priame spojenie kosačky *(v2.8.6)* — obraz prenášaný cez relé
-  sa tam zobrazuje zelený. Keď relé obraz zobraziť nedokáže, stav presne uvedie prečo.
+  cez odkaz mimo domova, Home Assistant aj Nabu Casa. Keď relé obraz zobraziť nedokáže, stav presne uvedie prečo.
+- **Na obyčajnej stránke `http://`** — Home Assistant vo vašej sieti alebo `http://<address>:8787` — *(v2.9)* prehliadač vo Windowse
+  a iPhone či iPad dekódujú obraz Toolkitu cez Wi-Fi vlastným dekodérom Toolkitu, ktorý beží priamo na stránke. Windows by ho mal
+  zobraziť bez zeleného obrazu, ktorý spôsobuje jeho grafický čip, a iPhone by ho mal zobraziť naživo namiesto s niekoľkosekundovým
+  oneskorením. Ostatné prehliadače ho tam prehrávajú ako doteraz.
+- **Obraz Wi-Fi na karte Ovládanie by mal zostať čistý aj pri rýchlom pohybe** *(v2.9)*. Spustí sa cez Toolkit, čo je rýchle, a potom
+  sa prepne na vlastné **priame spojenie Wi-Fi** kosačky, hneď ako sa nadviaže — s rovnakým oneskorením, nikdy nie cez cloud. Ak sa
+  priame spojenie nepodarí nadviazať, obraz zostane taký, aký bol, **Denník udalostí** uvedie prečo a v tomto prehliadači sa
+  30 minút znova neskúša.
 - Ovládací prvok **Spojenie kamery** (**Auto / Wi-Fi / 4G**) vám umožní vynútiť si spôsob spojenia. Nechajte ho
   na **Auto**, alebo zvoľte **4G**, ak vaša kosačka beží výhradne na mobilnej sieti. Je na oboch zobrazeniach
   kamery, na celej obrazovke aj pri každej kamere v mriežke — jedno nastavenie pre každú kosačku, uložené na
@@ -184,6 +197,16 @@ Ručné riadenie už neznamená opustiť obraz. V celoobrazovkovom zobrazení te
 Od **v1.50.2** posuvník výšky kosenia **sleduje stav kosačky** — zobrazuje výšku pri kosení, v prechode alebo v stanici, ktorú kosačka skutočne používa, a nastaví sa na kosačke pri spustení diaľkovej kamery. Voliteľný prepínač **Zapamätať nastavenia Ovládania** namiesto toho použije výšku, ktorú ste tu naposledy použili. Počas aktívne bežiaceho kosenia sa kosiaci mechanizmus nikdy nehýbe.
 
 **Vypnuté** zastaví nože a vystúpi z diaľkového ovládania — kamera prenáša ďalej a joystick zostáva aktívny, takže jeho pohnutím sa okamžite vrátite späť.
+
+### Zobraziť na kamere *(v2.9)*
+
+**Ovládanie → Možnosti kamery → Zobraziť na kamere**: odškrtnite, čo na obraze nechcete — prepínače mapy,
+**Spustiť · Do stanice · Zrušiť**, riadok úlohy, panel hodnôt, mini-mapu, tlačidlá spojenia kamery, tlačidlo svetla.
+Odškrtnuté prvky **zostanú skryté**; ťuknutie na obraz ich nevráti. Čo zostane zaškrtnuté, sa naďalej stráca, ako je opísané nižšie.
+**Tlačidlá nožov, ✕ Ukončiť a hlásenia porúch sa zobrazujú vždy**. Telefóny a počítače si pamätajú každý svoju voľbu.
+
+Ovládacie prvky kamery sú **menšie na veľkých obrazovkách** *(v2.9)* — na celoobrazovkovej kamere počítača asi o tretinu
+menšie; na telefónoch sa nemenia.
 
 ### Ako dostať ovládacie prvky z cesty *(v1.49)*
 

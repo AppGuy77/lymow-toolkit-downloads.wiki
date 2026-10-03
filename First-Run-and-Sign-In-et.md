@@ -21,6 +21,10 @@ On **kaks eraldi sisselogimist** ja nende segiajamine on esimese käivituse kõi
 
 Telefonist või teisest arvutist kasuta aadressi `http://<that-computer's-IP>:8787` (selle arvuti IP-aadress).
 
+*(v2.9)* Kui mõni teine programm juba kasutab porti 8787, võtab Toolkit järgmise vaba pordi (8788, 8789, seejärel 8792–8799) ja
+jätab selle edaspidi endale; otseteed, salveikoon, telefoni QR-kood ja **Seaded → Kaugjuurdepääs** näitavad tegelikku
+linki.
+
 ## 2. samm — määra töölaua parool
 
 Esimesel käivitusel palutakse sul parool luua. Vali **tugev** parool — see on ainus

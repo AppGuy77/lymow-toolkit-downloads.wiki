@@ -121,9 +121,11 @@ Skatiet **[Atinstalēšana](Uninstalling-lv)**.
 - **Sasniedzams uz `localhost`, bet no citām ierīcēm noraidīts** → ugunsmūris. Pārbaudiet
   `sudo ufw status verbose`; ja 8787 nav atļauts:
   ```bash
-  sudo ufw allow 8787/tcp && sudo ufw allow 8788 && sudo ufw reload
+  sudo ufw allow 8787:8789/tcp && sudo ufw allow 8792:8799/tcp && sudo ufw allow 18788:18799/tcp && sudo ufw allow 18788:18799/udp && sudo ufw reload
   ```
-  (8788, UDP + TCP, pārnes WiFi kameras attēlu uz pārlūkiem citos jūsu tīkla datoros.)
+  (*v2.9:* informācijas panelis ir portā 8787 vai nākamajā brīvajā portā, ja 8787 ir aizņemts — 8790 un 8791 paliek Lymow Remote;
+  18788-18799, UDP + TCP, pārnes WiFi kameras attēlu uz pārlūkiem citos jūsu tīkla datoros. Instalētājs šos portus
+  atver jūsu vietā.)
 - **Nav sasniedzams vispār** → pārbaudiet `sudo systemctl status lymow` un
   `sudo journalctl -u lymow -n 50`.
 

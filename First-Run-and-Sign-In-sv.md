@@ -19,6 +19,10 @@ Det finns **två separata inloggningar**, och att blanda ihop dem är den vanlig
 
 Från en telefon eller en annan dator använder du `http://<den-datorns-IP>:8787`.
 
+*(v2.9)* Om ett annat program redan använder 8787 tar Toolkit nästa lediga port (8788, 8789, sedan 8792–8799) och
+behåller den från och med då; genvägarna, ikonen i systemfältet, telefonens QR-kod och **Inställningar → Fjärråtkomst** visar den verkliga
+länken.
+
 ## Steg 2 — Ange ditt lösenord för instrumentpanelen
 
 Vid första starten ber den dig skapa ett lösenord. Välj ett **starkt** — det är det enda som står mellan din klippare och vem som helst annars som kan nå den adressen, och det är också det som skyddar länken för åtkomst hemifrån om du slår på den senare.

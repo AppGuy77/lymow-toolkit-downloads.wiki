@@ -21,6 +21,10 @@ There are **two separate logins**, and mixing them up is the most common first-r
 
 From a phone or another computer, use `http://<that-computer's-IP>:8787`.
 
+*(v2.9)* If another program already uses 8787, the Toolkit takes the next free port (8788, 8789, then 8792–8799) and
+keeps it from then on; the shortcuts, the tray, the phone QR code and **Settings → Remote access** show the real
+link.
+
 ## Step 2 — Set your dashboard password
 
 On first launch it asks you to create a password. Pick a **strong** one — this is the only

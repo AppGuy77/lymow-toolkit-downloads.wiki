@@ -19,7 +19,7 @@ Assistant mindig be van kapcsolva, így az ütemezés, a biztonsági védelmek �
 
 > **A v2 Béta bővítményről jön?** A béta tároló bezárul. Adja hozzá az alábbi hivatalos tárolót, telepítse
 > belőle a **Lymow Toolkit** bővítményt, majd állítsa le és távolítsa el a béta bővítményt. Ez egy külön bővítmény saját adatokkal, ezért
-> jelentkezzen be egyszer a hivatalosban — egyszerre csak az egyik fusson (mindkettő a gazdahálózatot használja a 8787-es porton).
+> jelentkezzen be egyszer a hivatalosban — egyszerre csak az egyik fusson (mindkettő a gazdahálózatot használja).
 
 ## 1. A tároló hozzáadása
 
@@ -78,8 +78,9 @@ a Google- vagy Apple-fiókba, és magától befejeződik. Nincs másolás/beille
 
 - **8787-es port.** Az alkalmazás a Home Assistant gazdagépének saját hálózatán fut, így a helyi hálózaton
   bármi közvetlenül elérheti a `http://<home-assistant-ip>:8787` címen – ettől működik a telefonos elérés
-  alapból. A port az alkalmazás **Configuration** lapján módosítható. Egy sima `http://` oldalon böngésző
-  Windows PC-hez a WiFi-kamera képe ugyanezen a hálózaton, a **8788**-as porton (UDP + TCP) érkezik;
+  alapból. Ha egy másik alkalmazás már használja a 8787-et, a Toolkit a következő szabad portot veszi igénybe és megtartja, a
+  hivatkozásai pedig a valódit mutatják *(v2.9)*. A Home Assistant panel saját portot kap a Supervisortól. Egy sima `http://`
+  oldalon futó böngészőhöz a WiFi-kamera képe ugyanezen a hálózaton, a **18788-18799**-es portokon (UDP + TCP) érkezik;
   a Home Assistant OS-en nincs mit megnyitni.
 - **Hagyja elindítva.** A *Start on boot* alapból be van kapcsolva. Az ütemezett nyírások és a hibák
   automatikus helyreállítása az alkalmazásból fut, így ha le van állítva, ezek nem történnek meg.

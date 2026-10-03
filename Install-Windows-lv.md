@@ -36,7 +36,7 @@ Lūk, ko tas patiesībā dara:
 | Jūsu dati (pieteikšanās, kartes, rezerves kopijas, iestatījumi) | `C:\ProgramData\Lymow` |
 | Pakalpojuma žurnāls | `C:\ProgramData\Lymow\logs\service.log` |
 | Windows pakalpojums | **`LymowToolkit`** — startē automātiski līdz ar sistēmu |
-| Ugunsmūris | Ienākošās kārtulas **TCP 8787** (informācijas panelis) un **UDP + TCP 8788** (WiFi kameras attēls pārlūkiem citos jūsu tīkla datoros), lai tālruņi un citi datori jūsu Wi-Fi tīklā to varētu sasniegt |
+| Ugunsmūris | Ienākošās kārtulas **TCP 8787-8789 un 8792-8799** (informācijas panelis: 8787 vai nākamais brīvais ports) un **UDP + TCP 18788-18799** (WiFi kameras attēls pārlūkiem citos jūsu tīkla datoros), lai tālruņi un citi datori jūsu Wi-Fi tīklā to varētu sasniegt *(v2.9)* |
 | Saīsnes | Darbvirsma + izvēlne Sākt: **Lymow Toolkit** (atver informācijas paneli), **Lymow Tray** |
 
 Tas ietver savu Python, `go2rtc` (tiešraides kamera) un `cloudflared` — jums nekas cits nav jāinstalē.

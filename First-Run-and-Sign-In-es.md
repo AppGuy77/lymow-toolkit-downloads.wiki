@@ -21,6 +21,10 @@ Hay **dos inicios de sesión distintos**, y confundirlos es la duda más común 
 
 Desde un móvil u otro ordenador, usa `http://<IP-de-ese-ordenador>:8787`.
 
+*(v2.9)* Si otro programa ya usa el 8787, el Toolkit toma el siguiente puerto libre (8788, 8789 y después 8792–8799) y
+lo conserva a partir de entonces; los accesos directos, la bandeja del sistema, el código QR para el móvil y **Ajustes → Acceso remoto**
+muestran el enlace real.
+
 ## Paso 2 — Establecer la contraseña del panel
 
 En el primer arranque te pide crear una contraseña. Elige una **segura** — es lo único

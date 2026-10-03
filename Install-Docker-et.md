@@ -22,8 +22,8 @@ probleem.
 töökindel seadistus — Dockeri sildvõrk ei edasta seal avaldatud porti sageli ülejäänud
 kohtvõrku, mis annab klassikalise sümptomi "töötab aadressil `localhost`, telefonist keeldutakse".
 Docker Desktopis (Mac/Windows) on host-režiim ainult localhosti jaoks, seega kasutavad need
-faili `docker-compose.desktop.yml`, mis avaldab pordi 8787 korrektselt (ja 8788, UDP + TCP, WiFi-kaamera
-pildi jaoks sinu võrgu teistes arvutites).
+faili `docker-compose.desktop.yml`, mis avaldab juhtpaneeli vahemiku 8787-8789 esimesel vabal pordil ja WiFi-kaamera
+pildi sinu võrgu teiste arvutite jaoks pordivahemikus 18788-18799, UDP + TCP *(v2.9)*.
 
 Nipp, et ei peaks iga kord `-f` tippima:
 ```bash
@@ -99,17 +99,20 @@ tähenda, et see **ei** tööta.
    ```
 3. **Tulemüür** —
    - Linux: `sudo ufw status verbose`; kui 8787 pole lubatud,
-     `sudo ufw allow 8787/tcp && sudo ufw allow 8788 && sudo ufw reload`
-     (8788, UDP + TCP, kannab WiFi-kaamera pilti sinu võrgu teistes arvutites olevatele brauseritele)
-   - Windows: luba sissetulev TCP 8787 ja UDP + TCP 8788 (nõustu Dockeri küsimustega või administraatoriõigustes PowerShellis:
-     `New-NetFirewallRule -DisplayName "Lymow 8787" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 8787`
-     `New-NetFirewallRule -DisplayName "Lymow camera 8788" -Direction Inbound -Action Allow -Protocol UDP -LocalPort 8788`
-     `New-NetFirewallRule -DisplayName "Lymow camera 8788" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 8788`)
+     `sudo ufw allow 8787:8789/tcp && sudo ufw allow 8792:8799/tcp && sudo ufw allow 18788:18799/tcp && sudo ufw allow 18788:18799/udp && sudo ufw reload`
+     (juhtpaneel: 8787 või järgmine vaba port; 18788-18799, UDP + TCP, kannab WiFi-kaamera pilti sinu võrgu
+     teistes arvutites olevatele brauseritele)
+   - Windows: luba sissetulev TCP 8787-8789 ja 8792-8799 ning UDP + TCP 18788-18799 (nõustu Dockeri küsimustega või
+     administraatoriõigustes PowerShellis:
+     `New-NetFirewallRule -DisplayName "Lymow Toolkit" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 8787-8789,8792-8799`
+     `New-NetFirewallRule -DisplayName "Lymow Toolkit camera" -Direction Inbound -Action Allow -Protocol UDP -LocalPort 18788-18799`
+     `New-NetFirewallRule -DisplayName "Lymow Toolkit camera" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 18788-18799`)
    - macOS: nõustu küsimusega või System Settings → Network → Firewall.
 4. **Õige IP?** `ip addr` / `hostname -I` (Linux), `ipconfig` (Windows) või System Settings →
    Wi-Fi → Details (macOS). Seejärel ava brauseris `http://<that-IP>:8787`.
-5. **Port juba kasutusel?** Docker Desktopis muuda failis `docker-compose.desktop.yml` vasakpoolset
-   numbrit, nt `- "8888:8787"`, ja kasuta seejärel aadressi `http://localhost:8888`.
+5. **Port juba kasutusel?** *(v2.9)* Docker Desktopis avaldab compose-fail pordid 8787-8789 ja Docker võtab neist esimese
+   vaba; Toolkit näitab linki, mille kaudu sinu brauser selleni jõudis. Muu pordi kasutamiseks muuda vasakpoolseid numbreid, nt
+   `- "8888:8787"`, ja kasuta seejärel aadressi `http://localhost:8888`.
 
 ## Automaatsed uuendused
 

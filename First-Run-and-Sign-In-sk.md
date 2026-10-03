@@ -21,6 +21,10 @@ Existujú **dve samostatné prihlásenia** a ich zámena je najčastejšou zmät
 
 Z telefónu alebo iného počítača použite `http://<that-computer's-IP>:8787`.
 
+*(v2.9)* Ak port 8787 už používa iný program, Toolkit použije nasledujúci voľný port (8788, 8789, potom 8792–8799) a
+odvtedy si ho ponechá; skutočnú adresu zobrazia odkazy na pracovnej ploche, ikona v oblasti oznámení, QR kód pre telefón aj
+**Nastavenia → Vzdialený prístup**.
+
 ## Krok 2 — Nastavte heslo panela
 
 Pri prvom spustení vás požiada o vytvorenie hesla. Zvoľte **silné** — je to jediná

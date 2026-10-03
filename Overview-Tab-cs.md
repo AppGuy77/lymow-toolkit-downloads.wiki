@@ -10,6 +10,22 @@ Vaše hlavní obrazovka: živý stav, mapa a ovládací prvky, které sekačkou 
 > 🧰 **Pouze Toolkit** — oficiální aplikace tohle neumí. Přesto to působí na vaši skutečnou sekačku, ale
 > jen dokud Toolkit běží.
 
+## Uspořádání stránky 🧩 🧰 *(v2.9)*
+
+**🔒 Rozvržení** na pravém konci řádku karet odemkne kartu Přehled (a na její vlastní kartě také kartu Ovládání), abyste ji
+mohli uspořádat. Po každém načtení stránky je vše zamčené, takže se nic omylem nepohne, a když stránku opustíte, znovu se zamkne.
+
+- Sekci přetáhněte za její úchyt **⠿**. Ukazatel ukáže, kam se sekce přesune:
+  - **modrá čára přes celý řádek** — *Nový řádek*: sekce tam dostane vlastní řádek;
+  - **oranžová čára na sekci** — *Stejný sloupec*: sekce se zařadí do sloupce dané sekce, nad ni nebo pod ni;
+  - **oranžový obrys** s čárou na jedné straně — *Vedle*: nový sloupec hned vedle ní, na té straně (nejvýše tři
+    sloupce v řádku).
+- Přetažením **hranice mezi dvěma sloupci** nastavíte jejich šířku a přetažením **spodního okraje** sekce její výšku
+  (dvojklikem na tento okraj změnu vrátíte).
+- Rozvržení se ukládá v Toolkitu, takže každý prohlížeč ukazuje stejnou stránku. Telefon ukazuje jeden sloupec ve stejném
+  pořadí.
+- **Resetovat rozvržení** (zobrazené, dokud je stránka odemčená) vrátí stránku do původní podoby.
+
 ## Stavová lišta 🧰
 
 Kompaktní lišta přes celý horní okraj, která se překrývá i s kamerou na celou obrazovku a s mapou:
@@ -22,17 +38,17 @@ Kompaktní lišta přes celý horní okraj, která se překrývá i s kamerou na
 - **% postupu** aktuálního sekání.
 - **📡 rychlost spojení** — živý počet bitů za sekundu na rádiovém spoji RTK.
 
-## Přehled 🧰
+## Nástěnka 🧰
 
 Dlaždice **nad mapou** ukazují totéž v plném rozsahu: **Baterie**, **Stav**, **GPS / RTK**,
 **WiFi / 4G** (nejdřív řádek WiFi, pod ním 4G), **Poloha**, **Průběh sekání** a **Poslední dokončené
-sekání**. Vedle nadpisu Přehled jsou tři tlačítka: kulaté 💡 **světlo** — stejné jako na
+sekání**. Vedle nadpisu Nástěnka jsou tři tlačítka: kulaté 💡 **světlo** — stejné jako na
 kameře (svítí = zapnuto, tmavé = vypnuto, čárkované = sekačka své světlo zatím nenahlásila); klepnutím světlo
 přepnete a v **[kartě Ovládání](Remote-Tab-cs)** se dozvíte, jak si to Toolkit nechá sekačkou potvrdit —
 📷 **kamera**, která otevře vlastní okno živé kamery této sekačky (i v režimu flotily: jen tato sekačka, nikdy
 mřížka), a 🎯 **vycentrovat**, které skočí mapou na tuto sekačku. V režimu flotily má každý řádek svá vlastní tři.
 
-- **▾ / ▸ rozbalí nebo sbalí** přehled. Rozbalený ukazuje každou dlaždici; sbalený ukazuje jen
+- **▾ / ▸ rozbalí nebo sbalí** nástěnku. Rozbalená ukazuje každou dlaždici; sbalená ukazuje jen
   dlaždice, které jste ponechali, jako jeden kompaktní pruh s počtem — nebo jen řádek s názvem, když není ponechána žádná.
 - **Klepnutím na dlaždici ji ponecháte.** Když je přehled rozbalený, klepnutí dlaždici ponechá pro sbalené zobrazení a
   dá jí zelený rámeček; dalším klepnutím ji uvolníte. Žádná zaškrtávací políčka. Baterie, Stav a GPS / RTK jsou
@@ -40,9 +56,12 @@ mřížka), a 🎯 **vycentrovat**, které skočí mapou na tuto sekačku. V re�
 - **Co se pamatuje kde.** Otevřeno či zavřeno je volba zobrazení, takže se pamatuje na tomto zařízení —
   na počítači otevřeno, na telefonu sbaleno, dokud nerozhodnete jinak. Ponechané dlaždice se pro danou sekačku
   ukládají na serveru, takže každý prohlížeč i telefon ukazuje stejný pruh.
-- **V režimu flotily** je přehled strom: jeden řádek na sekačku, každý s vlastním ▾ / ▸, barvou
-  rámečku, 💡 světlem a dlaždicemi. Tlačítko Přehled sbalí celý strom do jednoho řádku (kolik
+- **V režimu flotily** je nástěnka strom: jeden řádek na sekačku, každý s vlastním ▾ / ▸, barvou
+  rámečku, 💡 světlem a dlaždicemi. Tlačítko Nástěnka sbalí celý strom do jednoho řádku (kolik
   sekaček); tlačítko řádku sbalí danou sekačku na její ponechané dlaždice.
+- **Dlaždice vyplňují celou šířku** *(v2.9)* a dlaždice, která toho má víc co říct, dostane víc místa.
+- **Minimální** *(v2.9)*, přepínač v záhlaví Nástěnky, ukazuje u každé dlaždice jeden řádek — její název a hodnotu; podrobnosti
+  dlaždice najdete v její nápovědě. Telefony začínají v režimu Minimální a telefon i počítač si každý pamatuje vlastní volbu.
 
 Pokud spojení s cloudem Lymow není v pořádku, záhlaví to poctivě řekne —
 „znovu se připojuje…“ nebo „tento účet používá jiná aplikace“, když jediné povolené spojení
@@ -153,9 +172,15 @@ Přepínač **📍 Označit při chybě** umístí barevnou, klepnutelnou **zna�
 
 - Otevřete jeho **⚙️** a vyberte **kódy chyb nebo varování**, které vás zajímají (například *E44 — Nárazník zablokován*). Seznam je stejný katalog závad, který sekačka hlásí, takže se nikdy nerozejde. Stisknutím **＋** přidáte kód, **✕** jej odeberete, poté **Uložit**.
 - Kódy a barva značky jsou **globální — platí pro každou sekačku**. To je Režim flotily: závady každé sekačky se objevují **živě** na jedné sdílené mapě a každá značka je **označena sekačkou**, která ji vyvolala (najeďte na značku nebo na ni klepněte, abyste viděli, o kterou jde), takže překrývající se značky nejsou nikdy nejednoznačné.
-- Označují se pouze závady, které nastanou **poté, co překryv zapnete** — starší závady se zpětně nedoplňují. Vypnutí a opětovné zapnutí spustí odpočet znovu.
-- Pokud sekačka v okamžiku výskytu závady **nemá aktivní satelitní fix** — je nečinná, v doku nebo právě když se zastavila —, značka použije **poslední známou polohu** dané sekačky a je označena jako **přibližná** (přerušovaný obrys a `~` na popisku). Nikdy si polohu nevymýšlí.
-- Každá označená závada se také zapíše do **Protokolu událostí** s její zeměpisnou šířkou a délkou, takže se značky **po opětovném načtení znovu objeví**.
+- Každá závada se označí **tam, kde sekačka byla**, když k ní došlo — na stejném místě jako její ikona na mapě *(v2.9)*. Když
+  ten okamžik nenesl žádnou polohu, značka použije **poslední známou polohu** sekačky a je označena jako **přibližná**
+  (přerušovaný obrys a `~` na popisku). Nikdy si polohu nevymýšlí.
+- **Označí se každý výskyt** *(v2.9)*. Stejný kód na stejném místě se spojí do jedné značky (**E16 ×3**, ve vyskakovacím okně
+  všechny časy); jiné místo dostane vlastní značku.
+- Závady se označují od okamžiku, kdy **překryv zapnete**; starší závady se zpětně nedoplňují. Značky
+  **zůstávají i po opětovném načtení a restartu**, a to i u sekaček, které nejsou připojené.
+- V režimu flotily se dvěma a více základnami RTK se značky posouvají spolu se zónami své sekačky. Mapa bez polohy GPS
+  řekne, proč značky umístit nemůže, a když selže načítání závad, také to oznámí.
 - Jedna **barva značky** pro všechny závady, nastavená v ⚙️ stejně jako ostatní barvy mapy a uložená napříč prohlížeči. Klepnutím na značku zobrazíte sekačku, kód, čas a přesnou polohu.
 
 ### Mapa si pamatuje, kde jste ji nechali *(v1.47)*

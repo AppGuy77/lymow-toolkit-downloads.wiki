@@ -120,9 +120,11 @@ Vaata **[Eemaldamine](Uninstalling-et)**.
 - **Kättesaadav aadressil `localhost`, aga teistest seadmetest keeldutakse** → tulemüür. Kontrolli
   `sudo ufw status verbose`; kui 8787 pole lubatud:
   ```bash
-  sudo ufw allow 8787/tcp && sudo ufw allow 8788 && sudo ufw reload
+  sudo ufw allow 8787:8789/tcp && sudo ufw allow 8792:8799/tcp && sudo ufw allow 18788:18799/tcp && sudo ufw allow 18788:18799/udp && sudo ufw reload
   ```
-  (8788, UDP + TCP, kannab WiFi-kaamera pilti sinu võrgu teistes arvutites olevatele brauseritele.)
+  (*v2.9:* juhtpaneel on pordil 8787 või järgmisel vabal pordil, kui 8787 on hõivatud — 8790 ja 8791 jäetakse Lymow Remote'i jaoks;
+  18788-18799, UDP + TCP, kannab WiFi-kaamera pilti sinu võrgu teistes arvutites olevatele brauseritele. Paigaldaja avab
+  need sinu eest.)
 - **Pole üldse kättesaadav** → kontrolli `sudo systemctl status lymow` ja
   `sudo journalctl -u lymow -n 50`.
 

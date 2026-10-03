@@ -21,6 +21,10 @@ Kirjautumisia on **kaksi erillistä**, ja niiden sekoittaminen on yleisin ensimm
 
 Puhelimesta tai toisesta tietokoneesta käytä osoitetta `http://<sen-tietokoneen-IP>:8787`.
 
+*(v2.9)* Jos jokin toinen ohjelma käyttää jo porttia 8787, Toolkit ottaa seuraavan vapaan portin (8788, 8789, sitten
+8792–8799) ja pitää sen siitä lähtien; pikakuvakkeet, ilmaisinalueen kuvake, puhelimen QR-koodi ja
+**Asetukset → Etäkäyttö** näyttävät todellisen linkin.
+
 ## Vaihe 2 — Aseta ohjauspaneelin salasana
 
 Ensimmäisellä käynnistyksellä se pyytää luomaan salasanan. Valitse **vahva** — tämä on ainoa

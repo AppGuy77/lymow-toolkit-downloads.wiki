@@ -21,8 +21,8 @@ Home Assistant OS-t használ? Használja inkább a **[Home Assistant-bővítmén
 NAS-on és Pi-n a megbízható felállás – ott a Docker bridge-hálózata gyakran nem továbbítja a közzétett portot a
 helyi hálózat többi része felé, ami a klasszikus „a `localhost` címen működik, telefonról elutasítja” tünetet
 adja. Docker Desktopon (Mac/Windows) a host mód csak localhostra korlátozódik, ezért azok a
-`docker-compose.desktop.yml` fájlt használják, amely rendesen közzéteszi a 8787-es portot (és a 8788-ast, UDP +
-TCP, a WiFi-kamera képéhez a hálózat többi PC-jén).
+`docker-compose.desktop.yml` fájlt használják, amely az irányítópultot a 8787-8789 tartomány első szabad portján teszi közzé,
+a WiFi-kamera képét pedig a hálózat többi PC-je számára a 18788-18799-es portokon, UDP + TCP *(v2.9)*.
 
 Tipp, hogy ne kelljen minden alkalommal beírni a `-f` kapcsolót:
 ```bash
@@ -98,17 +98,20 @@ jelenti, hogy nem fut.
    ```
 3. **Tűzfal** –
    - Linux: `sudo ufw status verbose`; ha a 8787 nincs engedélyezve,
-     `sudo ufw allow 8787/tcp && sudo ufw allow 8788 && sudo ufw reload`
-     (a 8788-as port, UDP + TCP, a WiFi-kamera képét viszi a hálózat többi PC-jén futó böngészőkhöz)
-   - Windows: engedélyezze a bejövő TCP 8787-et és az UDP + TCP 8788-at (fogadja el a Docker kérdéseit, vagy rendszergazdai PowerShellben:
-     `New-NetFirewallRule -DisplayName "Lymow 8787" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 8787`
-     `New-NetFirewallRule -DisplayName "Lymow camera 8788" -Direction Inbound -Action Allow -Protocol UDP -LocalPort 8788`
-     `New-NetFirewallRule -DisplayName "Lymow camera 8788" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 8788`)
+     `sudo ufw allow 8787:8789/tcp && sudo ufw allow 8792:8799/tcp && sudo ufw allow 18788:18799/tcp && sudo ufw allow 18788:18799/udp && sudo ufw reload`
+     (az irányítópult: 8787, vagy a következő szabad port; a 18788-18799-es portok, UDP + TCP, a WiFi-kamera képét viszik
+     a hálózat többi PC-jén futó böngészőkhöz)
+   - Windows: engedélyezze a bejövő TCP 8787-8789 és 8792-8799, valamint az UDP + TCP 18788-18799 portokat (fogadja el a Docker kérdéseit, vagy
+     rendszergazdai PowerShellben:
+     `New-NetFirewallRule -DisplayName "Lymow Toolkit" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 8787-8789,8792-8799`
+     `New-NetFirewallRule -DisplayName "Lymow Toolkit camera" -Direction Inbound -Action Allow -Protocol UDP -LocalPort 18788-18799`
+     `New-NetFirewallRule -DisplayName "Lymow Toolkit camera" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 18788-18799`)
    - macOS: hagyja jóvá a kérdést, vagy Rendszerbeállítások → Hálózat → Tűzfal.
 4. **Jó az IP?** `ip addr` / `hostname -I` (Linux), `ipconfig` (Windows), vagy Rendszerbeállítások →
    Wi-Fi → Részletek (macOS). Ezután nyissa meg a `http://<that-IP>:8787` címet.
-5. **Foglalt a port?** Docker Desktopon szerkessze a `docker-compose.desktop.yml` fájlt, és módosítsa a bal
-   oldali számot, pl. `- "8888:8787"`, majd használja a `http://localhost:8888` címet.
+5. **Foglalt a port?** *(v2.9)* Docker Desktopon a compose fájl a 8787-8789-es portokat teszi közzé, és a Docker az első
+   szabadot veszi igénybe; a Toolkit azt a hivatkozást mutatja, amelyen a böngészője elérte. Másik port használatához módosítsa a bal
+   oldali számokat, pl. `- "8888:8787"`, majd használja a `http://localhost:8888` címet.
 
 ## Automatikus frissítések
 

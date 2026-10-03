@@ -31,6 +31,15 @@ yhdestä, toinen jatkaa ajamista; kun päästät irti molemmista, leikkuri pysä
 (oletus hiirellä). Sekä **Ohjaimet** että **Ohjaimen koko** tallennetaan kullekin laitetyypille erikseen, joten puhelimessa
 tehty muutos ei koskaan muuta tietokoneen asetuksia.
 
+**Nuolinäppäimet** *(v2.9)*. Tietokoneella näppäimistö ajaa kuten ohjaussauva: **↑** eteenpäin, **↓** taaksepäin, **←** ja **→**
+kääntävät, kaksi näppäintä yhdessä ajaa kaarta, ja näppäimen vapauttaminen pysäyttää leikkurin. Nopeus = **Suurin ajonopeus**.
+Ohjaussauvan tavoin ne toimivat vain reaaliaikaisen kuvan kanssa, eivätkä koskaan, kun kirjoitat kenttään, liukusäädin tai
+pudotusvalikko on kohdistettuna, valintaikkuna on auki tai pidät pohjassa Ctrl / Alt / ⌘. Ikkunan tai välilehden
+vaihtaminen näppäimen ollessa painettuna pysäyttää leikkurin.
+
+**Katkennut kuva päästää irti** *(v2.9)*. Kun suoran WiFi-yhteyden tai 4G:n kuva katkeaa, ohjaussauva ja näppäimet päästävät
+heti irti, ja leikkuri saa yhden pysäytyskäskyn.
+
 **Myöhässä oleva kuva keskeyttää ajamisen** *(v2.8.3)*. Jos kameran kuva jää yli muutaman sekunnin jälkeen, ajaminen ja
 terät odottavat, kunnes kuva on taas ajan tasalla, ja näyttö kertoo siitä — et koskaan aja vanhan kuvan varassa.
 
@@ -85,10 +94,16 @@ Kamera lähettää kuvaa riippumatta siitä, onko leikkuri kotisi **WiFi**-verko
 - Tila **kertoo aina, kumpaa käytät**, joten tiedät, milloin kulutat mobiilidataa. Puhelimessa se on lyhyt — **🛜** Wi-Fi, **4G** mobiiliverkko — sen sijaan, että se olisi pitkä rivi, joka ennen valui näytön reunan yli *(v2.7.1)*.
 - **Kodin ulkopuolella tai kun suora yhteys ei muodostu, kuva tulee ”Toolkitin kautta”** (v2.1.8):
   Toolkit hakee leikkurin kameran kuvan kotiverkkosi kautta ja välittää sen sinulle omalla sisäänkirjautuneella
-  yhteydellään — etälinkin, Home Assistantin ja Nabu Casan kautta. Suojatut sivut purkavat sen ohjelmallisesti,
-  ja iPhonet toistavat sen Apple HLS -muodossa. Windows-tietokone tavallisella `http://`-sivulla (Home Assistant, Docker,
-  Ubuntu tai Mac lähiverkossa) käyttää sen sijaan WiFi-kuvaan leikkurin suoraa yhteyttä *(v2.8.6)* — välitetty kuva
-  näkyy siellä vihreänä. Kun välitys ei voi näyttää kuvaa, tila kertoo tarkalleen miksi.
+  yhteydellään — etälinkin, Home Assistantin ja Nabu Casan kautta. Kun välitys ei voi näyttää kuvaa, tila kertoo
+  tarkalleen miksi.
+- **Tavallisella `http://`-sivulla** — Home Assistant verkossasi tai `http://<address>:8787` — *(v2.9)* Windows-selain
+  sekä iPhone tai iPad purkavat Toolkitin Wi-Fi-kuvan Toolkitin omalla dekooderilla, joka toimii itse sivulla.
+  Windowsin pitäisi näyttää se ilman vihreää kuvaa, jonka sen näytönohjain tuottaa, ja iPhonen pitäisi näyttää se
+  reaaliajassa eikä sekunteja jäljessä. Muut selaimet toistavat sen siellä kuten ennenkin.
+- **Kauko-ohjauksen Wi-Fi-kuvan pitäisi pysyä puhtaana nopeassa liikkeessä** *(v2.9)*. Se käynnistyy Toolkitin kautta,
+  mikä on nopeaa, ja vaihtuu sitten leikkurin omaan **suoraan Wi-Fi-yhteyteen** heti, kun se muodostuu — samalla viiveellä,
+  ei koskaan pilven kautta. Jos suora yhteys ei muodostu, kuva pysyy ennallaan, **Tapahtumaloki** kertoo miksi, eikä sitä
+  yritetä uudelleen kyseisellä selaimella 30 minuuttiin.
 - **Kamerayhteys**-valinnalla (**Auto / Wi-Fi / 4G**) voit pakottaa sen. Jätä se **Auto**-tilaan,
   tai valitse **4G**, jos leikkurisi toimii aina vain mobiiliverkossa. Se on molemmissa kameranäkymissä, koko
   näytön tilassa ja ruudukon jokaisessa kamerassa — yksi asetus leikkuria kohden, tallennettu palvelimelle, joten
@@ -203,6 +218,17 @@ otit tässä käyttöön. Leikkuuyksikköä ei koskaan liikuteta leikkuun olless
 
 **Pois** pysäyttää terät ja poistuu kauko-ohjauksesta — kamera jatkaa kuvan lähettämistä ja
 ohjaussauva pysyy aktiivisena, joten sen liikuttaminen tuo sinut suoraan takaisin.
+
+### Näytä kamerakuvassa *(v2.9)*
+
+**Kauko-ohjaus → Kameran asetukset → Näytä kamerakuvassa**: poista valinta niistä, joita et halua kuvaan — kartan kytkimet,
+**Aloita · Latausasemalle · Peruuta**, tehtävärivi, lukemapalkki, minikartta, kamerayhteyden painikkeet, valopainike.
+Piilotettu kohde **pysyy piilossa**; kuvan napauttaminen ei tuo sitä takaisin. Valituiksi jätetyt häivytetään edelleen alla
+kuvatulla tavalla. **Teräpainikkeet, ✕ Poistu ja vikailmoitukset näkyvät aina**. Puhelimet ja tietokoneet säilyttävät
+kumpikin oman valintansa.
+
+Kamerasäätimet ovat **pienempiä suurilla näytöillä** *(v2.9)* — noin kolmanneksen pienempiä tietokoneen koko näytön
+kamerassa; puhelimissa ne ovat ennallaan.
 
 ### Säätimien saaminen pois tieltä *(v1.49)*
 

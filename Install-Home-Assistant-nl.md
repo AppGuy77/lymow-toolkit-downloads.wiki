@@ -19,7 +19,7 @@ blijven de klok rond werken.
 
 > **Kom je van de v2 Beta-add-on?** De betarepository sluit. Voeg hieronder de officiële repository toe, installeer
 > **Lymow Toolkit** daaruit, en stop en verwijder daarna de beta-add-on. Het is een aparte add-on met eigen gegevens, dus
-> log één keer in in de officiële add-on — laat maar één van de twee tegelijk draaien (beide gebruiken het hostnetwerk op poort 8787).
+> log één keer in in de officiële add-on — laat maar één van de twee tegelijk draaien (beide gebruiken het hostnetwerk).
 
 ## 1. De repository toevoegen
 
@@ -78,9 +78,10 @@ wachtwoord van je Apple Account plus de 6-cijferige code. Zie daarna **[Eerste k
 
 - **Poort 8787.** De app draait op het eigen netwerk van de Home Assistant-host, dus alles op je
   LAN kan `http://<home-assistant-ip>:8787` rechtstreeks bereiken — en dat is wat toegang vanaf je telefoon
-  meteen laat werken. Je kunt de poort wijzigen op het tabblad **Configuratie** van de app. Het
-  WiFi-camerabeeld voor een Windows-pc die op een gewone `http://`-pagina kijkt, gaat over hetzelfde netwerk
-  via poort **8788** (UDP + TCP); op Home Assistant OS hoef je daarvoor niets open te zetten.
+  meteen laat werken. Gebruikt een andere app 8787 al, dan neemt de Toolkit de volgende vrije poort en houdt die vast, en zijn
+  links tonen de echte poort *(v2.9)*. Het Home Assistant-paneel krijgt zijn eigen poort van de Supervisor. Het
+  WiFi-camerabeeld voor een browser op een gewone `http://`-pagina gaat over hetzelfde netwerk via de poorten **18788-18799**
+  (UDP + TCP); op Home Assistant OS hoef je daarvoor niets open te zetten.
 - **Laat hem gestart.** *Starten bij opstarten* staat standaard aan. Geplande maaibeurten en automatisch
   herstel na storingen draaien vanuit de app, dus als hij gestopt is, gebeuren ze niet.
 - **Je gegevens blijven bewaard.** Login, instellingen en kaartback-ups staan in de permanente

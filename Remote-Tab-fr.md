@@ -31,6 +31,15 @@ piloter ; lâcher les deux arrête la tondeuse immédiatement. **Un joystick** c
 **Commandes** et **Taille du contrôleur** sont tous deux enregistrés pour chaque type d'appareil, si bien qu'un changement sur le téléphone ne touche
 jamais aux réglages de l'ordinateur.
 
+**Touches fléchées** *(v2.9)*. Sur un ordinateur, le clavier pilote comme le joystick : **↑** avance, **↓** recule, **←** et **→**
+tournent, deux touches ensemble décrivent une courbe, et les relâcher arrête la tondeuse. La vitesse suit le réglage **Vitesse de pilotage max.** ;
+comme le joystick, elles ne fonctionnent qu'avec une image en direct, et jamais pendant que vous tapez dans un champ, qu'un curseur ou une liste
+déroulante a le focus, qu'une boîte de dialogue est ouverte ou que vous maintenez Ctrl / Alt / ⌘. Changer de fenêtre ou d'onglet pendant qu'une
+touche est maintenue arrête la tondeuse.
+
+**Une image perdue relâche les commandes** *(v2.9)*. Quand une image en WiFi direct ou en 4G se coupe, le joystick et les touches se relâchent
+aussitôt et la tondeuse reçoit un seul ordre d'arrêt.
+
 **Une image en retard met le pilotage en pause** *(v2.8.3)*. Si l'image de la caméra prend plus de quelques secondes de retard, le pilotage et
 les lames attendent qu'elle rattrape son retard, et l'écran l'indique — vous ne pilotez jamais sur une image ancienne.
 
@@ -93,10 +102,16 @@ La caméra diffuse que la tondeuse soit sur votre **Wi-Fi** domestique ou dehors
   ligne qui débordait autrefois du bord de l'écran *(v2.7.1)*.
 - **Hors de chez vous, ou quand la liaison directe ne s'établit pas, l'image arrive « via le Toolkit »** (v2.1.8) : le
   Toolkit récupère la caméra de la tondeuse sur votre réseau domestique et vous la retransmet par sa propre connexion
-  authentifiée — à travers le lien distant, Home Assistant et Nabu Casa. Les pages sécurisées la décodent de façon
-  logicielle et les iPhone la lisent en Apple HLS. Un PC Windows sur une page `http://` simple (Home Assistant, Docker,
-  Ubuntu ou Mac sur le réseau local) utilise plutôt la liaison directe de la tondeuse pour le Wi-Fi *(v2.8.6)* — l'image
-  relayée y apparaît verte. Quand le relais ne peut pas afficher d'image, l'état dit exactement pourquoi.
+  authentifiée — à travers le lien distant, Home Assistant et Nabu Casa. Quand le relais ne peut pas afficher d'image, l'état
+  dit exactement pourquoi.
+- **Sur une page `http://` simple** — Home Assistant sur votre réseau, ou `http://<address>:8787` — *(v2.9)* un navigateur
+  Windows ainsi qu'un iPhone ou un iPad décodent l'image Wi-Fi du Toolkit avec le décodeur propre au Toolkit, qui s'exécute dans
+  la page. Windows devrait l'afficher sans l'image verte que produit sa puce graphique, et l'iPhone devrait l'afficher en
+  direct au lieu de plusieurs secondes en retard. Les autres navigateurs la lisent comme avant.
+- **L'image Wi-Fi de la Télécommande devrait rester nette dans les mouvements rapides** *(v2.9)*. Elle démarre via le Toolkit, ce qui
+  est rapide, puis passe à la **liaison Wi-Fi directe** de la tondeuse dès que celle-ci se connecte — avec le même délai, jamais
+  par le cloud. Si la liaison directe ne peut pas se connecter, l'image reste telle qu'elle était, le **Journal des événements** indique
+  pourquoi, et la liaison directe n'est pas retentée sur ce navigateur avant 30 minutes.
 - Une commande **Liaison caméra** (**Auto / Wi-Fi / 4G**) vous permet de forcer le choix. Laissez-la sur **Auto**,
   ou choisissez **4G** si votre tondeuse ne fonctionne jamais qu'en cellulaire. Elle est présente sur les deux vues
   caméra, en plein écran et sur chaque caméra de la grille — un réglage par tondeuse, enregistré sur le serveur,
@@ -208,6 +223,17 @@ plateau n'est jamais déplacé pendant qu'une tonte est activement en cours.
 
 **Désactivé** arrête les lames et sort de la télécommande — la caméra continue de diffuser et le
 joystick reste actif, donc le bouger vous y remet directement.
+
+### Afficher sur la caméra *(v2.9)*
+
+**Télécommande → Options de la caméra → Afficher sur la caméra** : décochez ce que vous ne voulez pas voir sur l'image — les interrupteurs de la
+carte, **Démarrer · Station · Annuler**, la ligne de tâche, la barre des mesures, la mini-carte, les boutons de liaison caméra, le bouton
+d'éclairage. Ces éléments **restent masqués** ; toucher l'image ne les fait pas réapparaître. Ce qui reste coché s'estompe toujours comme décrit
+ci-dessous. Les **boutons des lames, ✕ Quitter et les messages de défaut s'affichent toujours**. Les téléphones et les ordinateurs gardent
+chacun leur propre choix.
+
+Les commandes de la caméra sont **plus petites sur les grands écrans** *(v2.9)* — environ un tiers plus petites en plein écran caméra sur un
+ordinateur ; les téléphones sont inchangés.
 
 ### Dégager les commandes de la vue *(v1.49)*
 

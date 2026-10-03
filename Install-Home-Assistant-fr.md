@@ -19,7 +19,7 @@ de l'historique continuent de fonctionner 24 h/24.
 
 > **Vous venez de l'add-on Bêta v2 ?** Le dépôt bêta ferme. Ajoutez le dépôt officiel ci-dessous, installez
 > **Lymow Toolkit** depuis celui-ci, puis arrêtez et désinstallez l'add-on bêta. C'est un module complémentaire distinct avec ses propres données,
-> connectez-vous donc une fois dans l'officiel — et n'en faites tourner qu'un à la fois (les deux utilisent le réseau hôte sur le port 8787).
+> connectez-vous donc une fois dans l'officiel — et n'en faites tourner qu'un à la fois (les deux utilisent le réseau hôte).
 
 ## 1. Ajouter le dépôt
 
@@ -80,9 +80,10 @@ Voyez ensuite **[Premier démarrage et connexion](First-Run-and-Sign-In-fr)**.
 
 - **Port 8787.** L'application tourne sur le réseau de l'hôte Home Assistant lui-même, donc tout appareil de votre
   réseau local peut atteindre `http://<home-assistant-ip>:8787` directement — c'est ce qui fait fonctionner l'accès depuis
-  le téléphone sans rien configurer. Vous pouvez changer le port dans l'onglet **Configuration** de l'application. L'image
-  de la caméra WiFi destinée à un PC Windows qui navigue sur une page `http://` simple traverse le même réseau sur le
-  port **8788** (UDP + TCP) ; il n'y a rien à ouvrir sur Home Assistant OS.
+  le téléphone sans rien configurer. Si une autre application utilise déjà le 8787, le Toolkit prend le port libre suivant et le
+  conserve, et ses liens affichent le vrai port *(v2.9)*. Le panneau Home Assistant reçoit son propre port du Supervisor. L'image
+  de la caméra WiFi destinée à un navigateur sur une page `http://` simple traverse le même réseau sur les ports **18788-18799**
+  (UDP + TCP) ; il n'y a rien à ouvrir sur Home Assistant OS.
 - **Laissez-la démarrée.** *Démarrer au démarrage* est activé par défaut. Les tontes programmées et la récupération
   automatique après erreur s'exécutent depuis l'application : si elle est arrêtée, elles n'ont pas lieu.
 - **Vos données sont conservées.** Identifiants, réglages et sauvegardes de carte vivent dans le dossier de données

@@ -10,6 +10,23 @@ Tu pantalla principal: estado en directo, el mapa y los controles que de verdad 
 > 🧰 **Solo en el Toolkit** — la aplicación oficial no puede hacerlo. Sigue actuando sobre tu robot real, pero
 > solo mientras el Toolkit está en marcha.
 
+## Organiza la página 🧩 🧰 *(v2.9)*
+
+**🔒 Diseño**, en el extremo derecho de la fila de pestañas, desbloquea el Resumen (y, en su propia pestaña, el Control remoto) para
+que puedas organizarlo. Cada carga de la página empieza bloqueada, para que nada se mueva por error, y al salir de la página se
+vuelve a bloquear.
+
+- Arrastra una sección por su asa **⠿**. El marcador indica dónde quedará:
+  - una **línea azul a lo ancho de la fila** — *Nueva fila*: obtiene una fila propia en ese lugar;
+  - una **línea naranja sobre una sección** — *Misma columna*: se apila en la columna de esa sección, encima o debajo de ella;
+  - un **contorno naranja** con una línea en un lado — *Al lado*: una nueva columna junto a ella, en ese lado (hasta tres
+    columnas por fila).
+- Arrastra el **borde entre dos columnas** para fijar sus anchos, y el **borde inferior** de una sección para fijar su altura
+  (haz doble clic en ese borde para deshacerlo).
+- El diseño se guarda en el Toolkit, así que todos los navegadores muestran la misma página. Un móvil muestra una sola columna,
+  en el mismo orden.
+- **Restablecer diseño** (visible mientras está desbloqueado) devuelve la página a como venía de serie.
+
 ## Barra de estado 🧰
 
 Una barra compacta en la parte superior, que también se superpone a la cámara a pantalla completa y al mapa:
@@ -43,6 +60,9 @@ la cuadrícula), y 🎯 **centrar**, que lleva el mapa hasta este robot. En modo
 - **En modo flota** el panel es un árbol: una fila por robot, cada una con su propio ▾ / ▸, color de
   borde, luz 💡 y tarjetas. El botón Panel pliega todo el árbol a una sola línea (cuántos
   robots); el botón de una fila pliega ese robot a sus tarjetas conservadas.
+- **Las tarjetas llenan el ancho** *(v2.9)*, y una tarjeta con más que decir recibe más espacio.
+- **Mínimo** *(v2.9)*, el interruptor de la cabecera del panel, muestra una línea por tarjeta — su título y su valor; los detalles
+  de una tarjeta están en su texto emergente. Los móviles empiezan en Mínimo, y el móvil y el ordenador conservan cada uno su propia elección.
 
 Si la conexión con la nube de Lymow no va bien, la cabecera lo dice con claridad —
 «reconectando…», o «otra aplicación está usando esta cuenta» cuando otra cosa ha ocupado la
@@ -153,9 +173,15 @@ El interruptor **📍 Marcar en error** coloca un **marcador de color, tocable, 
 
 - Abra su **⚙️** y elija los **códigos de error o de aviso** que le interesen (por ejemplo *E44 — Parachoques bloqueado*). La lista es el mismo catálogo de fallos que informa el robot, por lo que nunca se desvía. Pulse **＋** para añadir un código, **✕** para quitar uno y, a continuación, **Guardar**.
 - Los códigos y el color del marcador son **globales: se aplican a todos los robots**. Esto es el Modo flota: los fallos de cada robot aparecen **en directo** en el único mapa compartido, y cada marcador está **etiquetado con el robot** que lo generó (pase el cursor por encima de un marcador, o tóquelo, para ver cuál es), de modo que los marcadores superpuestos nunca resultan ambiguos.
-- Solo se marcan los fallos que ocurren **después de activar la capa** — no hay marcado retroactivo de fallos anteriores. Desactivarla y volver a activarla reinicia el recuento.
-- Si un robot **no tiene una posición por satélite activa** en el momento en que se produce el fallo — en reposo, en la estación o justo cuando se detuvo —, el marcador usa la **última posición conocida** de ese robot y se señala como **aproximado** (un contorno discontinuo y una `~` en la etiqueta). Nunca inventa una posición.
-- Cada fallo marcado también se registra en el **Registro de eventos** con su latitud y longitud, de modo que los marcadores **reaparecen tras una recarga**.
+- Cada fallo se marca **donde estaba el robot** cuando ocurrió — la misma posición que su icono en el mapa *(v2.9)*. Cuando
+  ese momento no traía ninguna posición, el marcador usa la **última posición conocida** del robot y se señala como **aproximado**
+  (un contorno discontinuo y una `~` en la etiqueta). Nunca inventa una posición.
+- **Se marca cada aparición** *(v2.9)*. El mismo código en el mismo punto se agrupa en un solo marcador (**E16 ×3**, con cada vez en
+  su ventana emergente); otro punto recibe su propio marcador.
+- Los fallos se marcan desde el momento en que **activas la capa**; no hay marcado retroactivo de fallos anteriores. Los marcadores
+  **se mantienen tras recargas y reinicios**, también para los robots que no están conectados.
+- En el modo flota con dos o más bases RTK, los marcadores se mueven con las zonas de su robot. Un mapa sin posición GPS dice por
+  qué no puede marcar, y si la fuente de fallos falla, lo indica.
 - Un único **color de marcador** para todos los fallos, configurado en el ⚙️ como los demás colores del mapa, y guardado entre navegadores. Toque un marcador para ver el robot, el código, la hora y la posición exacta.
 
 ### El mapa recuerda dónde lo dejaste *(v1.47)*

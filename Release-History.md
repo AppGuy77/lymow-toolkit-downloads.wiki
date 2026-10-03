@@ -1,5 +1,19 @@
 # Release History
 
+## v2.9.0 — 2026-10-03
+
+**Arrange the Overview and the Remote.** **🔒 Layout** on the tab row unlocks the page: drag a section by its ⠿ handle
+into a row of its own (a blue line), stack it in a column (an orange line) or put it beside another (an orange outline),
+up to three columns in a row, and drag edges to set widths and heights; the layout is saved for every browser, and a
+phone shows one column in the same order. **The dashboard fills the width**, and **Minimal** shows one line per tile.
+**Remote control:** the arrow keys drive like the joystick on a computer; **Show on camera** keeps hidden what you
+untick on the picture (the blade buttons, Exit and fault messages always show); the camera controls are smaller on big
+screens; and the Wi-Fi picture should stay clean in fast motion, switching to the mower's direct Wi-Fi link with the
+same delay. **The Wi-Fi camera on an http:// address** (Home Assistant on your network) should work in Windows browsers
+and live on iPhone and iPad. **Plot on Error** should pin each fault where the mower was, every time. **Mower names in
+any alphabet work on Windows**, and **the Toolkit keeps its address**: if 8787 is taken it uses the next free port and
+keeps it through updates. See **[Overview Tab](Overview-Tab)** and **[Remote Tab](Remote-Tab)**.
+
 ## v2.8.6 — 2026-10-02
 
 **The Wi-Fi camera should connect whenever the mower's Wi-Fi works.** Both Wi-Fi ways — through the Toolkit and the

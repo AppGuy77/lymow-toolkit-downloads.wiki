@@ -122,9 +122,11 @@ Siehe **[Deinstallieren](Uninstalling-de)**.
 - **Über `localhost` erreichbar, aber von anderen Geräten abgewiesen** → Firewall. Prüfe
   `sudo ufw status verbose`; falls 8787 nicht erlaubt ist:
   ```bash
-  sudo ufw allow 8787/tcp && sudo ufw allow 8788 && sudo ufw reload
+  sudo ufw allow 8787:8789/tcp && sudo ufw allow 8792:8799/tcp && sudo ufw allow 18788:18799/tcp && sudo ufw allow 18788:18799/udp && sudo ufw reload
   ```
-  (8788, UDP + TCP, überträgt das WLAN-Kamerabild an Browser auf anderen PCs in deinem Netzwerk.)
+  (*v2.9:* Das Dashboard läuft auf 8787 oder, falls 8787 belegt ist, auf dem nächsten freien Port — 8790 und 8791 bleiben für Lymow Remote frei;
+  18788-18799, UDP + TCP, überträgt das WLAN-Kamerabild an Browser auf anderen PCs in deinem Netzwerk. Der Installer
+  öffnet diese Ports für dich.)
 - **Gar nicht erreichbar** → prüfe `sudo systemctl status lymow` und
   `sudo journalctl -u lymow -n 50`.
 

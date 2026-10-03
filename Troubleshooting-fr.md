@@ -82,13 +82,13 @@ macOS/Windows Docker Desktop utilisent `docker-compose.desktop.yml`. Voir
    isolé du reste du réseau local.
 3. **Le pare-feu** — le coupable habituel :
    - **Linux :** `sudo ufw status verbose` ; si le port 8787 n'est pas autorisé :
-     `sudo ufw allow 8787/tcp && sudo ufw allow 8788 && sudo ufw reload`
+     `sudo ufw allow 8787:8789/tcp && sudo ufw allow 8792:8799/tcp && sudo ufw allow 18788:18799/tcp && sudo ufw allow 18788:18799/udp && sudo ufw reload`
    - **Windows :** acceptez l'invite de Docker/Windows, ou dans un PowerShell avec droits d'administrateur :
-     `New-NetFirewallRule -DisplayName "Lymow 8787" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 8787`
-     `New-NetFirewallRule -DisplayName "Lymow camera 8788" -Direction Inbound -Action Allow -Protocol UDP -LocalPort 8788`
-     `New-NetFirewallRule -DisplayName "Lymow camera 8788" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 8788`
+     `New-NetFirewallRule -DisplayName "Lymow Toolkit" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 8787-8789,8792-8799`
+     `New-NetFirewallRule -DisplayName "Lymow Toolkit camera" -Direction Inbound -Action Allow -Protocol UDP -LocalPort 18788-18799`
+     `New-NetFirewallRule -DisplayName "Lymow Toolkit camera" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 18788-18799`
      (L'installateur `.msi` ajoute ces règles pour vous — si vous les avez supprimées, cette commande les remet en place.
-     Le 8788 transporte l'image de la caméra WiFi vers les navigateurs des autres PC de votre réseau.)
+     Les ports 18788-18799 transportent l'image de la caméra WiFi vers les navigateurs des autres PC de votre réseau.)
    - **macOS :** Réglages Système → Réseau → Coupe-feu → autoriser les connexions entrantes.
 
 ---
@@ -197,10 +197,9 @@ la tondeuse » avec tout ce que la zone utilisera réellement.
    Si l'état affiche *« WiFi via le Toolkit refusé : … »*, les mots qui suivent sont la raison donnée par le Toolkit — par
    exemple un disque de données plein (le Toolkit indique son espace libre). Un iPhone qui affiche **« Appuyez pour
    lancer l'image en direct »** signifie que le téléphone lui-même a bloqué la lecture automatique (mode Économie d'énergie) :
-   touchez l'image. Un PC Windows sur une page `http://` simple lit le relais en WebRTC via le port 8788 de l'ordinateur
-   du Toolkit ; *« n'a pas pu joindre le port vidéo de l'ordinateur du Toolkit »* signifie que ce port est bloqué par le
-   pare-feu de l'ordinateur du Toolkit (l'installateur Windows l'ouvre ; Docker Desktop a besoin des correspondances
-   `8788` du fichier compose).
+   touchez l'image. Un PC Windows, un iPhone ou un iPad sur une page `http://` simple décode le relais avec le propre
+   décodeur du Toolkit, à l'intérieur de la page *(v2.9)*, par la même connexion que la page — aucun port supplémentaire
+   à ouvrir.
 4. **Il réessaie une fois de lui-même** en 4G, puis dit clairement qu'il n'a pas pu démarrer plutôt que de
    tourner indéfiniment. Un flux qui se coupe en cours de diffusion affiche **« connexion perdue »**.
 5. **Sur macOS ou Linux, avant la v1.44.0, la caméra Wi-Fi n'a jamais fonctionné du tout.** Un composant dont elle

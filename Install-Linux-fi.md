@@ -121,9 +121,11 @@ Katso **[Asennuksen poisto](Uninstalling-fi)**.
 - **Tavoitettavissa osoitteessa `localhost`, mutta muut laitteet eivät pääse** → palomuuri. Tarkista
   `sudo ufw status verbose`; jos porttia 8787 ei ole sallittu:
   ```bash
-  sudo ufw allow 8787/tcp && sudo ufw allow 8788 && sudo ufw reload
+  sudo ufw allow 8787:8789/tcp && sudo ufw allow 8792:8799/tcp && sudo ufw allow 18788:18799/tcp && sudo ufw allow 18788:18799/udp && sudo ufw reload
   ```
-  (8788, UDP + TCP, välittää WiFi-kameran kuvan verkkosi muiden tietokoneiden selaimille.)
+  (*v2.9:* ohjauspaneeli on portissa 8787 tai seuraavassa vapaassa portissa, jos 8787 on varattu — portit 8790 ja 8791 jätetään Lymow Remote -sovellukselle;
+  18788-18799, UDP + TCP, välittää WiFi-kameran kuvan verkkosi muiden tietokoneiden selaimille. Asennusohjelma avaa
+  nämä puolestasi.)
 - **Ei tavoitettavissa lainkaan** → tarkista `sudo systemctl status lymow` ja
   `sudo journalctl -u lymow -n 50`.
 

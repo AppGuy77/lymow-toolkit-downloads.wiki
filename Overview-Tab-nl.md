@@ -10,6 +10,23 @@ Je hoofdscherm: de live status, de kaart en de knoppen die de maaier echt in bew
 > 🧰 **Alleen in de Toolkit** — dit kan de officiële app niet. Het werkt nog steeds op je echte maaier, maar
 > alleen zolang de Toolkit draait.
 
+## De pagina indelen 🧩 🧰 *(v2.9)*
+
+**🔒 Indeling**, aan het rechtereinde van de tabrij, ontgrendelt het Overzicht (en, op zijn eigen tabblad, de Afstandsbediening) zodat je
+het kunt indelen. Elke keer dat de pagina laadt, begint die vergrendeld, zodat er niets per ongeluk verschuift, en als je de pagina
+verlaat, wordt die weer vergrendeld.
+
+- Sleep een sectie aan haar **⠿**-greep. De markering laat zien waar ze terechtkomt:
+  - een **blauwe lijn over de rij** — *Nieuwe rij*: ze krijgt daar een eigen rij;
+  - een **oranje lijn op een sectie** — *Zelfde kolom*: ze wordt gestapeld in de kolom van die sectie, erboven of eronder;
+  - een **oranje omlijning** met een lijn aan één kant — *Ernaast*: een nieuwe kolom ernaast, aan die kant (tot drie
+    kolommen in een rij).
+- Sleep de **rand tussen twee kolommen** om hun breedte in te stellen, en de **onderrand** van een sectie om haar hoogte in te
+  stellen (dubbelklik op die rand om dat ongedaan te maken).
+- De indeling wordt op de Toolkit opgeslagen, dus elke browser toont dezelfde pagina. Een telefoon toont één kolom, in dezelfde
+  volgorde.
+- **Indeling resetten** (zichtbaar zolang de pagina ontgrendeld is) zet de pagina terug zoals ze oorspronkelijk was.
+
 ## Statusbalk 🧰
 
 Een compacte balk bovenaan, die ook over de camera op volledig scherm en over de kaart heen ligt:
@@ -43,6 +60,9 @@ het raster), en 🎯 **centreren**, dat met de kaart naar deze maaier springt. I
 - **In de Vlootmodus** is het dashboard een boom: één rij per maaier, elk met een eigen ▾ / ▸, randkleur,
   💡-lamp en tegels. De knop Dashboard klapt de hele boom in tot één regel (hoeveel
   maaiers); de knop van een rij klapt die maaier in tot zijn vastgezette tegels.
+- **De tegels vullen de breedte** *(v2.9)*, en een tegel met meer te vertellen krijgt meer ruimte.
+- **Minimaal** *(v2.9)*, de schakelaar in de koptekst van het dashboard, toont één regel per tegel — de titel en de waarde; de
+  details van een tegel staan in zijn tooltip. Telefoons starten in Minimaal, en een telefoon en een computer onthouden elk hun eigen keuze.
 
 Als de verbinding met de Lymow-cloud niet lekker loopt, zegt de kopregel dat eerlijk —
 „opnieuw verbinden…”, of „een andere app gebruikt dit account” wanneer iets anders de
@@ -153,9 +173,15 @@ De schakelaar **📍 Markeren bij fout** plaatst een gekleurde, aantikbare **mar
 
 - Open de bijbehorende **⚙️** en kies de **fout- of waarschuwingscodes** die u interesseren (bijvoorbeeld *E44 — Bumper geblokkeerd*). De lijst is dezelfde foutcatalogus die de maaier meldt, dus hij wijkt nooit af. Druk op **＋** om een code toe te voegen, op **✕** om er een te verwijderen en daarna op **Opslaan**.
 - De codes en de markeringskleur zijn **globaal — ze gelden voor elke maaier**. Dit is de Vlootmodus: de fouten van elke maaier verschijnen **live** op de ene gedeelde kaart, en elke markering is **gelabeld met de maaier** die haar veroorzaakte (beweeg de muis over een markering, of tik erop, om te zien welke), zodat overlappende markeringen nooit dubbelzinnig zijn.
-- Alleen fouten die optreden **nadat u de overlay inschakelt** worden gemarkeerd — er is geen terugwerkende markering van oudere fouten. Uitschakelen en weer inschakelen laat de teller opnieuw beginnen.
-- Als een maaier op het moment dat de fout optreedt **geen actieve satellietfix heeft** — inactief, aan het dock of net op het moment dat hij stopte —, gebruikt de markering de **laatst bekende positie** van die maaier en wordt zij als **bij benadering** aangeduid (een stippellijn en een `~` op het label). Zij verzint nooit een positie.
-- Elke gemarkeerde fout wordt ook naar het **Gebeurtenislogboek** geschreven met de breedte- en lengtegraad, zodat de markeringen **na een herlaadbeurt terugkomen**.
+- Elke fout krijgt een markering **op de plek waar de maaier was** toen de fout optrad — dezelfde positie als zijn kaartpictogram *(v2.9)*.
+  Had dat moment geen positie, dan gebruikt de markering de **laatst bekende positie** van de maaier en wordt zij als **bij benadering**
+  aangeduid (een stippellijn en een `~` op het label). Zij verzint nooit een positie.
+- **Elk voorval wordt gemarkeerd** *(v2.9)*. Dezelfde code op dezelfde plek komt samen in één markering (**E16 ×3**, met elk tijdstip in de
+  pop-up); een andere plek krijgt een eigen markering.
+- Fouten worden gemarkeerd vanaf het moment dat je **de overlay inschakelt**; er is geen terugwerkende markering van oudere fouten.
+  De markeringen **blijven staan na herladen en herstarten**, ook voor maaiers die niet verbonden zijn.
+- In de Vlootmodus met twee of meer RTK-basisstations bewegen de markeringen mee met de zones van hun maaier. Een kaart zonder
+  GPS-positie zegt waarom ze niet kan markeren, en als de foutenfeed mislukt, wordt dat gemeld.
 - Eén **markeringskleur** voor alle fouten, ingesteld in de ⚙️ net als de andere kaartkleuren, en opgeslagen over browsers heen. Tik op een markering voor de maaier, de code, de tijd en de exacte positie.
 
 ### De kaart onthoudt waar je gebleven was *(v1.47)*

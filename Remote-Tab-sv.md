@@ -31,6 +31,14 @@ att köra; släpper du båda stannar klipparen direkt. **En joystick** är den r
 Både **Reglage** och **Kontrollens storlek** sparas för varje typ av enhet, så en ändring på telefonen ändrar aldrig
 datorn.
 
+**Piltangenter** *(v2.9)*. På en dator kör tangentbordet som joysticken: **↑** framåt, **↓** bakåt, **←** och **→**
+svänger, två tangenter samtidigt kör i en båge, och när du släpper stannar klipparen. Hastighet = **Maximal körhastighet**. Precis som joysticken
+fungerar de bara med en livebild, och aldrig medan du skriver i ett fält, har ett skjutreglage eller en rullgardinsmeny i fokus, har en dialogruta
+öppen eller håller ned Ctrl / Alt / ⌘. Byter du fönster eller flik medan en tangent hålls ned stannar klipparen.
+
+**En tappad bild släpper taget** *(v2.9)*. När en bild via direkt-WiFi eller 4G tappas släpper joysticken och tangenterna taget direkt
+och klipparen får ett enda stoppkommando.
+
 **En försenad bild pausar körningen** *(v2.8.3)*. Om kamerabilden hamnar mer än några sekunder efter väntar körningen och
 knivarna tills den har kommit ikapp, och skärmen säger det — du kör aldrig på en gammal bild.
 
@@ -93,10 +101,15 @@ Kameran strömmar oavsett om klipparen är på ditt **Wi-Fi** hemma eller ute p�
   gick ut över skärmens kant *(v2.7.1)*.
 - **Borta hemifrån, eller när den direkta länken inte kommer till stånd, kommer bilden ”via Toolkit”** (v2.1.8):
   Toolkit hämtar klipparens kamera över ditt hemnätverk och reläar den till dig över sin egen inloggade
-  anslutning — genom bortalänken, Home Assistant och Nabu Casa. Säkra sidor avkodar den i programvara och
-  iPhone spelar upp den som Apple HLS. En Windows-dator på en vanlig `http://`-sida (Home Assistant, Docker, Ubuntu eller Mac i
-  det lokala nätverket) använder i stället klipparens direktlänk för Wi-Fi *(v2.8.6)* — den reläade bilden visas grön där.
-  När reläet inte kan visa någon bild säger statusen exakt varför.
+  anslutning — genom bortalänken, Home Assistant och Nabu Casa. När reläet inte kan visa någon bild säger statusen exakt varför.
+- **På en vanlig `http://`-sida** — Home Assistant i ditt nätverk, eller `http://<address>:8787` — *(v2.9)* avkodar en webbläsare
+  i Windows och en iPhone eller iPad Toolkits Wi-Fi-bild med Toolkits egen avkodare, som körs inuti
+  sidan. Windows bör visa den utan den gröna bild som dess grafikkrets ger, och iPhone bör visa den
+  live i stället för sekunder efter. Andra webbläsare där spelar upp den som tidigare.
+- **Fjärrstyrningens Wi-Fi-bild bör hålla sig ren vid snabba rörelser** *(v2.9)*. Den startar via Toolkit, vilket går
+  snabbt, och byter sedan till klipparens egen **direkta Wi-Fi-länk** så snart den ansluter — med samma fördröjning, aldrig
+  via molnet. Om direktlänken inte kan ansluta förblir bilden som den var, i **Händelselogg** står det varför, och den
+  provas inte igen i den webbläsaren på 30 minuter.
 - Ett reglage **Kameralänk** (**Auto / Wi-Fi / 4G**) låter dig tvinga valet. Låt det stå på **Auto**,
   eller välj **4G** om din klippare bara någonsin kör på mobildata. Det finns i båda kameravyerna, i helskärm
   och på varje kamera i rutnätet — en inställning per klippare, sparad på servern, så den är densamma på varje
@@ -213,6 +226,16 @@ Klippaggregatet flyttas aldrig medan en klippning aktivt pågår.
 
 **Av** stoppar knivarna och lämnar fjärrstyrningen — kameran fortsätter strömma och
 joysticken förblir aktiv, så att röra den tar dig direkt tillbaka in.
+
+### Visa på kameran *(v2.9)*
+
+**Fjärrstyrning → Kameraalternativ → Visa på kameran**: avmarkera det du inte vill ha på bilden — kartreglagen,
+**Starta · Docka · Avbryt**, uppdragsraden, mätvärdesraden, minikartan, knapparna för kameralänk, belysningsknappen.
+Det **förblir dolt**; ett tryck på bilden tar inte tillbaka det. Det som förblir markerat tonas fortfarande bort enligt beskrivningen nedan.
+**Knivknapparna, ✕ Avsluta och felmeddelanden visas alltid**. Telefoner och datorer behåller var sitt val.
+
+Kamerareglagen är **mindre på stora skärmar** *(v2.9)* — ungefär en tredjedel mindre i en dators helskärmskamera;
+telefoner är oförändrade.
 
 ### Få undan reglagen *(v1.49)*
 

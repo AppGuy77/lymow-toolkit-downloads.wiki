@@ -121,9 +121,11 @@ See **[Uninstalling](Uninstalling)**.
 - **Reachable on `localhost` but refused from other devices** → firewall. Check
   `sudo ufw status verbose`; if 8787 isn't allowed:
   ```bash
-  sudo ufw allow 8787/tcp && sudo ufw allow 8788 && sudo ufw reload
+  sudo ufw allow 8787:8789/tcp && sudo ufw allow 8792:8799/tcp && sudo ufw allow 18788:18799/tcp && sudo ufw allow 18788:18799/udp && sudo ufw reload
   ```
-  (8788, UDP + TCP, carries the WiFi camera picture to browsers on other PCs of your network.)
+  (*v2.9:* the dashboard is on 8787, or the next free port if 8787 is taken — 8790 and 8791 are left for Lymow Remote;
+  18788-18799, UDP + TCP, carries the WiFi camera picture to browsers on other PCs of your network. The installer opens
+  these for you.)
 - **Not reachable at all** → check `sudo systemctl status lymow` and
   `sudo journalctl -u lymow -n 50`.
 

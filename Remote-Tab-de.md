@@ -31,6 +31,15 @@ weiter; lässt du beide los, hält der Mäher sofort an. **Ein Joystick** ist de
 **Steuerung** und **Steuerkreuz-Größe** werden beide für jede Geräteart gespeichert, sodass eine Änderung am Handy nie
 den Computer verändert.
 
+**Pfeiltasten** *(v2.9)*. Am Computer fährt die Tastatur wie der Joystick: **↑** vorwärts, **↓** rückwärts, **←** und **→**
+lenken, zwei Tasten zusammen fahren einen Bogen, und Loslassen stoppt den Mäher. Geschwindigkeit = **Max. Fahrgeschwindigkeit**. Wie
+der Joystick funktionieren sie nur mit einem Live-Bild und nie, während du in ein Feld tippst, ein Schieberegler oder eine
+Auswahlliste den Fokus hat, ein Dialog offen ist oder du Strg / Alt / ⌘ gedrückt hältst. Wechselst du das Fenster oder den Tab,
+während eine Taste gedrückt ist, stoppt der Mäher.
+
+**Ein abgerissenes Bild lässt los** *(v2.9)*. Bricht ein direktes WLAN- oder 4G-Bild ab, lassen Joystick und Tasten sofort
+los, und der Mäher bekommt einen einzigen Stopp.
+
 **Ein verspätetes Bild pausiert das Fahren** *(v2.8.3)*. Hinkt das Kamerabild mehr als ein paar Sekunden hinterher, warten
 Fahren und Messer, bis es aufgeholt hat, und der Bildschirm sagt es dir — du fährst nie nach einem alten Bild.
 
@@ -89,10 +98,16 @@ Die Kamera streamt, egal ob der Mäher in deinem **WiFi** zu Hause ist oder drau
   Mobilfunkdaten verbrauchst. Auf dem Handy ist er kurz — **🛜** für Wi-Fi, **4G** für Mobilfunk — statt einer langen Zeile, die früher über den Bildschirmrand hinauslief *(v2.7.1)*.
 - **Von unterwegs, oder wenn die direkte Verbindung nicht zustande kommt, kommt das Bild „über das Toolkit“** (v2.1.8):
   Das Toolkit holt die Kamera des Mähers über dein Heimnetz und leitet sie über seine eigene angemeldete
-  Verbindung an dich weiter — über den Link für unterwegs, Home Assistant und Nabu Casa. Sichere Seiten dekodieren
-  es per Software, und iPhones spielen es als Apple HLS ab. Ein Windows-PC auf einer einfachen `http://`-Seite
-  (Home Assistant, Docker, Ubuntu oder Mac im LAN) nutzt für WiFi stattdessen die direkte Verbindung des Mähers
-  *(v2.8.6)* — das weitergeleitete Bild erscheint dort grün. Kann das Relais kein Bild zeigen, sagt der Status genau, warum.
+  Verbindung an dich weiter — über den Link für unterwegs, Home Assistant und Nabu Casa. Kann das Relais kein Bild zeigen,
+  sagt der Status genau, warum.
+- **Auf einer einfachen `http://`-Seite** — Home Assistant in deinem Netzwerk oder `http://<address>:8787` — *(v2.9)* dekodieren
+  ein Windows-Browser und ein iPhone oder iPad das WLAN-Bild des Toolkits mit dem eigenen Decoder des Toolkits, der in der Seite
+  läuft. Windows sollte es ohne das grüne Bild zeigen, das sein Grafikchip erzeugt, und das iPhone sollte es live zeigen statt
+  Sekunden hinterher. Andere Browser spielen es dort wie bisher ab.
+- **Das WLAN-Bild der Fernsteuerung sollte auch bei schnellen Bewegungen sauber bleiben** *(v2.9)*. Es startet über das Toolkit,
+  was schnell geht, und wechselt dann zur **direkten WLAN-Verbindung** des Mähers, sobald diese steht — mit derselben Verzögerung,
+  nie über die Cloud. Kommt die direkte Verbindung nicht zustande, bleibt das Bild, wie es war, das **Ereignisprotokoll** sagt,
+  warum, und sie wird in diesem Browser 30 Minuten lang nicht erneut versucht.
 - Mit der Einstellung **Kameraverbindung** (**Auto / WiFi / 4G**) kannst du sie erzwingen. Lass sie auf **Auto**,
   oder wähle **4G**, wenn dein Mäher ohnehin nur über Mobilfunk läuft. Sie ist in beiden Kameraansichten, im
   Vollbild und an jeder Kamera im Raster — eine Einstellung pro Mäher, auf dem Server gespeichert, also auf jedem
@@ -206,6 +221,17 @@ angewendet hast. Das Mähwerk wird nie bewegt, während ein Mähvorgang aktiv l�
 
 **Aus** stoppt die Messer und verlässt die Fernsteuerung — die Kamera streamt weiter und der
 Joystick bleibt aktiv, sodass eine Bewegung dich direkt wieder hineinbringt.
+
+### Im Kamerabild zeigen *(v2.9)*
+
+**Fernsteuerung → Kameraoptionen → Im Kamerabild zeigen**: Entferne das Häkchen bei allem, was du nicht im Bild haben willst —
+die Kartenschalter, **Start · Ladestation · Abbrechen**, die Aufgabenzeile, die Messwertleiste, die Minikarte, die
+Kameraverbindung-Tasten, die Licht-Schaltfläche. Es **bleibt ausgeblendet**; ein Tipp auf das Bild holt es nicht zurück. Was
+angehakt bleibt, blendet sich weiterhin aus, wie unten beschrieben. Die **Messer-Schaltflächen, ✕ Beenden und Fehlermeldungen
+werden immer angezeigt**. Handys und Computer behalten jeweils ihre eigene Wahl.
+
+Die Kamera-Bedienelemente sind **auf großen Bildschirmen kleiner** *(v2.9)* — auf der Vollbild-Kamera eines Computers etwa ein
+Drittel kleiner; Handys bleiben unverändert.
 
 ### Die Bedienelemente aus dem Weg räumen *(v1.49)*
 

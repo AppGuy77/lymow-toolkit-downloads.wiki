@@ -10,6 +10,22 @@ Votre écran principal : l'état en direct, la carte et les commandes qui font r
 > 🧰 **Toolkit uniquement** — l'application officielle ne sait pas le faire. Cela agit quand même sur votre vraie tondeuse, mais
 > seulement tant que le Toolkit est en marche.
 
+## Organiser la page 🧩 🧰 *(v2.9)*
+
+**🔒 Disposition**, à l'extrémité droite de la rangée d'onglets, déverrouille l'Aperçu (et, sur son propre onglet, la Télécommande) pour que vous
+puissiez l'organiser. Chaque chargement de page commence verrouillé, afin que rien ne bouge par erreur, et quitter la page la verrouille à nouveau.
+
+- Faites glisser une section par sa poignée **⠿**. Le marqueur montre où elle se placera :
+  - un **trait bleu en travers de la ligne** — *Nouvelle ligne* : elle y obtient une ligne à elle seule ;
+  - un **trait orange sur une section** — *Même colonne* : elle s'empile dans la colonne de cette section, au-dessus ou en dessous d'elle ;
+  - un **contour orange** avec un trait d'un côté — *À côté* : une nouvelle colonne à côté d'elle, de ce côté (jusqu'à trois
+    colonnes par ligne).
+- Faites glisser le **bord entre deux colonnes** pour régler leurs largeurs, et le **bord inférieur** d'une section pour régler sa hauteur
+  (double-cliquez sur ce bord pour annuler).
+- La disposition est enregistrée sur le Toolkit, donc chaque navigateur affiche la même page. Un téléphone affiche une seule colonne, dans le
+  même ordre.
+- **Réinitialiser la disposition** (affiché tant que la page est déverrouillée) remet la page dans son état d'origine.
+
 ## Barre d'état 🧰
 
 Une barre compacte tout en haut, qui se superpose aussi à la caméra en plein écran et à la carte :
@@ -43,6 +59,9 @@ la grille), et 🎯 **centrer**, qui amène la carte sur cette tondeuse. En mode
 - **En mode flotte**, le tableau de bord est une arborescence : une ligne par tondeuse, chacune avec ses propres ▾ / ▸, sa couleur
   de contour, son 💡 éclairage et ses tuiles. Le bouton Tableau de bord replie toute l'arborescence en une seule ligne (nombre de
   tondeuses) ; le bouton d'une ligne replie cette tondeuse sur ses tuiles conservées.
+- **Les tuiles occupent toute la largeur** *(v2.9)*, et une tuile qui a plus à dire reçoit plus de place.
+- **Minimal** *(v2.9)*, l'interrupteur de l'en-tête du tableau de bord, affiche une ligne par tuile — son titre et sa valeur ; les détails
+  d'une tuile se trouvent dans son info-bulle. Les téléphones démarrent en Minimal, et un téléphone et un ordinateur gardent chacun leur propre choix.
 
 Si la connexion au cloud Lymow va mal, l'en-tête le dit honnêtement —
 « reconnexion… », ou « une autre application utilise ce compte » quand quelque chose d'autre a pris
@@ -153,9 +172,15 @@ Le bouton **📍 Marquage sur erreur** dépose un **repère coloré et cliquable
 
 - Ouvrez son **⚙️** et choisissez les **codes d'erreur ou d'avertissement** qui vous intéressent (par exemple *E44 — Pare-chocs coincé*). La liste correspond au même catalogue de défauts que la tondeuse signale, elle ne dévie donc jamais. Appuyez sur **＋** pour ajouter un code, sur **✕** pour en retirer un, puis sur **Enregistrer**.
 - Les codes et la couleur du repère sont **globaux — ils s'appliquent à chaque tondeuse**. C'est le Mode flotte : les défauts de chaque tondeuse apparaissent **en direct** sur la carte partagée unique, et chaque repère est **étiqueté avec la tondeuse** qui l'a déclenché (survolez un repère ou touchez-le pour voir laquelle) afin que des repères superposés ne soient jamais ambigus.
-- Seuls les défauts survenus **après l'activation du calque** sont marqués — il n'y a pas de report rétroactif des défauts plus anciens. Le désactiver puis le réactiver remet le compteur à zéro.
-- Si une tondeuse n'a **pas de position satellite active** au moment où le défaut survient — en veille, à la station ou juste au moment où elle s'est arrêtée —, le repère utilise la **dernière position connue** de cette tondeuse et est signalé comme **approximatif** (un contour en pointillés et un `~` sur l'étiquette). Il n'invente jamais de position.
-- Chaque défaut marqué est aussi consigné dans le **Journal des événements** avec sa latitude et sa longitude, de sorte que les repères **réapparaissent après un rechargement**.
+- Chaque défaut est épinglé **là où se trouvait la tondeuse** au moment où il s'est produit — la même position que son icône sur la carte *(v2.9)*.
+  Si ce moment ne comportait aucune position, le repère utilise la **dernière position connue** de la tondeuse et est signalé comme
+  **approximatif** (un contour en pointillés et un `~` sur l'étiquette). Il n'invente jamais de position.
+- **Chaque occurrence est marquée** *(v2.9)*. Le même code au même endroit rejoint un seul repère (**E16 ×3**, avec chaque heure
+  dans sa fenêtre contextuelle) ; un autre endroit reçoit son propre repère.
+- Les défauts sont marqués à partir du moment où vous **activez le calque** ; il n'y a pas de report rétroactif des défauts plus anciens. Les repères
+  **restent après les rechargements et les redémarrages**, y compris pour les tondeuses qui ne sont pas connectées.
+- En mode flotte avec deux bases RTK ou plus, les repères se déplacent avec les zones de leur tondeuse. Une carte sans position GPS indique
+  pourquoi elle ne peut pas marquer de défauts, et un flux de défauts qui échoue le signale.
 - Une seule **couleur de repère** pour tous les défauts, réglée dans le ⚙️ comme les autres couleurs de la carte, et enregistrée d'un navigateur à l'autre. Touchez un repère pour connaître la tondeuse, le code, l'heure et la position exacte.
 
 ### La carte se souvient d'où vous l'avez laissée *(v1.47)*

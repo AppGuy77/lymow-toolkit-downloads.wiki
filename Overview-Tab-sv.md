@@ -10,6 +10,22 @@ Din huvudskärm: livestatus, kartan och de reglage som faktiskt flyttar klippare
 > 🧰 **Endast Toolkit** — den officiella appen kan inte göra detta. Det påverkar fortfarande din riktiga klippare, men
 > bara medan Toolkit är igång.
 
+## Ordna sidan 🧩 🧰 *(v2.9)*
+
+**🔒 Layout**, längst till höger i flikraden, låser upp Översikt (och, på sin egen flik, Fjärrstyrning) så att du kan
+ordna sidan. Varje sidladdning börjar låst, så att inget flyttas av misstag, och när du lämnar sidan låses den igen.
+
+- Dra en sektion i dess handtag **⠿**. Markören visar var den hamnar:
+  - en **blå linje tvärs över raden** — *Ny rad*: den får en egen rad där;
+  - en **orange linje på en sektion** — *Samma kolumn*: den staplas i den sektionens kolumn, ovanför eller under den;
+  - en **orange kontur** med en linje på ena sidan — *Bredvid*: en ny kolumn intill den, på den sidan (upp till tre
+    kolumner i en rad).
+- Dra **kanten mellan två kolumner** för att ställa in deras bredd, och en sektions **nederkant** för att ställa in dess höjd
+  (dubbelklicka på den kanten för att ångra).
+- Layouten sparas i Toolkit, så att varje webbläsare visar samma sida. En telefon visar en kolumn, i samma
+  ordning.
+- **Återställ layout** (visas medan sidan är upplåst) ställer tillbaka sidan som den var från början.
+
 ## Statusfältet 🧰
 
 Ett kompakt fält längst upp, som också läggs över helskärmskameran och kartan:
@@ -43,6 +59,9 @@ rutnätet), och 🎯 **centrera**, som flyttar kartan till den här klipparen. I
 - **I flottläge** är instrumentpanelen ett träd: en rad per klippare, var och en med egen ▾ / ▸, konturfärg,
   💡 belysning och kort. Knappen Instrumentpanel fäller ihop hela trädet till en enda rad (hur många
   klippare); en rads knapp fäller ihop den klipparen till dess behållna kort.
+- **Korten fyller bredden** *(v2.9)*, och ett kort med mer att visa får mer utrymme.
+- **Minimal** *(v2.9)*, omkopplaren i instrumentpanelens rubrik, visar en rad per kort — dess titel och värde; ett korts
+  detaljer finns i dess verktygstips. Telefoner börjar i Minimal, och en telefon och en dator behåller var sitt val.
 
 Om anslutningen till Lymows moln inte mår bra säger rubriken det rakt ut —
 ”reconnecting…” eller ”another app is using this account” när något annat har tagit den
@@ -153,9 +172,15 @@ Reglaget **📍 Felmarkering** släpper en färgad, tryckbar **markör på karta
 
 - Öppna dess **⚙️** och välj de **fel- eller varningskoder** du bryr dig om (till exempel *E44 — Stötfångare fastnat*). Listan är samma felkatalog som klipparen rapporterar, så den avviker aldrig. Tryck på **＋** för att lägga till en kod, **✕** för att ta bort en, och sedan **Spara**.
 - Koderna och markörfärgen är **globala — de gäller varje klippare**. Detta är Flottläge: varje klippares fel visas **live** på den enda delade kartan, och varje markör är **märkt med den klippare** som utlöste det (håll muspekaren över en markör, eller tryck på den, för att se vilken), så att överlappande markörer aldrig är tvetydiga.
-- Endast fel som inträffar **efter att du slår på lagret** markeras — det sker ingen retroaktiv markering av äldre fel. Att slå av det och på igen startar om räkningen.
-- Om en klippare **inte har någon aktiv satellitfix** i det ögonblick felet uppstår — inaktiv, dockad eller precis när den stannade — använder markören klipparens **senast kända position** och markeras som **ungefärlig** (en streckad kontur och ett `~` på etiketten). Den hittar aldrig på en position.
-- Varje markerat fel skrivs också till **Händelseloggen** med sin latitud och longitud, så att markörerna **kommer tillbaka efter en omladdning**.
+- Varje fel markeras **där klipparen befann sig** när det inträffade — samma position som dess kartikon *(v2.9)*. När
+  det ögonblicket saknade position använder markören klipparens **senast kända position** och markeras som **ungefärlig**
+  (en streckad kontur och ett `~` på etiketten). Den hittar aldrig på en position.
+- **Varje förekomst markeras** *(v2.9)*. Samma kod på samma ställe samlas i en markör (**E16 ×3**, varje tillfälle i dess
+  popup); ett annat ställe får en egen markör.
+- Fel markeras från det ögonblick du **slår på lagret**; det sker ingen retroaktiv markering av äldre fel. Markörerna
+  **ligger kvar genom omladdningar och omstarter**, även för klippare som inte är anslutna.
+- I flottläge med två eller fler RTK-baser flyttar markörerna med sin klippares zoner. En karta utan GPS-position säger varför
+  den inte kan markera, och ett felflöde som misslyckas säger det.
 - En **markörfärg** för alla fel, inställd i ⚙️ som de andra kartfärgerna, och sparad mellan webbläsare. Tryck på en markör för klipparen, koden, tiden och den exakta positionen.
 
 ### Kartan kommer ihåg var du var *(v1.47)*

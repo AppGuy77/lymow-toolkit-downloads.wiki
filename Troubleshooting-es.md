@@ -82,13 +82,13 @@ Docker Desktop en macOS/Windows usa `docker-compose.desktop.yml`. Consulta
    aislada del resto de la LAN.
 3. **Cortafuegos** — el culpable habitual:
    - **Linux:** `sudo ufw status verbose`; si el 8787 no está permitido:
-     `sudo ufw allow 8787/tcp && sudo ufw allow 8788 && sudo ufw reload`
+     `sudo ufw allow 8787:8789/tcp && sudo ufw allow 8792:8799/tcp && sudo ufw allow 18788:18799/tcp && sudo ufw allow 18788:18799/udp && sudo ufw reload`
    - **Windows:** acepta el aviso de Docker/Windows, o en un PowerShell con permisos elevados:
-     `New-NetFirewallRule -DisplayName "Lymow 8787" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 8787`
-     `New-NetFirewallRule -DisplayName "Lymow camera 8788" -Direction Inbound -Action Allow -Protocol UDP -LocalPort 8788`
-     `New-NetFirewallRule -DisplayName "Lymow camera 8788" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 8788`
+     `New-NetFirewallRule -DisplayName "Lymow Toolkit" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 8787-8789,8792-8799`
+     `New-NetFirewallRule -DisplayName "Lymow Toolkit camera" -Direction Inbound -Action Allow -Protocol UDP -LocalPort 18788-18799`
+     `New-NetFirewallRule -DisplayName "Lymow Toolkit camera" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 18788-18799`
      (El instalador `.msi` añade estas reglas por ti — si las quitaste, esto las vuelve a poner.
-     El 8788 lleva la imagen de la cámara por WiFi a los navegadores de otros PC de tu red).
+     Los puertos 18788-18799 llevan la imagen de la cámara por WiFi a los navegadores de otros PC de tu red).
    - **macOS:** Ajustes del Sistema → Red → Firewall → permitir conexiones entrantes.
 
 ---
@@ -197,10 +197,9 @@ el robot» con todo lo que la zona usará realmente.
    Si el estado dice *«WiFi a través del Toolkit rechazado: …»*, las palabras que siguen son el motivo del propio
    Toolkit — por ejemplo, que la unidad de datos está llena (el Toolkit indica su espacio libre). Un iPhone que
    muestra **«Toca para iniciar la imagen en directo»** significa que el propio teléfono bloqueó la reproducción
-   automática (modo de bajo consumo): tócalo. Un PC con Windows en una página `http://` normal reproduce el relé
-   por WebRTC a través del puerto 8788 del equipo del Toolkit; *«no pudo alcanzar el puerto de vídeo del equipo
-   del Toolkit»* significa que ese puerto está bloqueado en el cortafuegos del equipo del Toolkit (el instalador
-   de Windows lo abre; Docker Desktop necesita las asignaciones `8788` del archivo compose).
+   automática (modo de bajo consumo): tócalo. Un PC con Windows, un iPhone o un iPad en una
+   página `http://` normal decodifica el relé con el propio decodificador del Toolkit dentro de la página
+   *(v2.9)*, a través de la misma conexión que la página — sin ningún puerto adicional que abrir.
 4. **Reintenta una vez por sí solo** en 4G, y luego dice claramente que no pudo arrancar en lugar de
    quedarse girando para siempre. Un vídeo que se corta a mitad de emisión dice **«conexión perdida»**.
 5. **En macOS o Linux, antes de la v1.44.0, la cámara por WiFi nunca funcionó.** Un componente que

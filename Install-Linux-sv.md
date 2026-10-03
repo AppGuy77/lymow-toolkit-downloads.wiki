@@ -93,9 +93,11 @@ Se **[Avinstallera](Uninstalling-sv)**.
 
 - **Nåbar på `localhost` men avvisas från andra enheter** → brandvägg. Kontrollera `sudo ufw status verbose`; om 8787 inte är tillåten:
   ```bash
-  sudo ufw allow 8787/tcp && sudo ufw allow 8788 && sudo ufw reload
+  sudo ufw allow 8787:8789/tcp && sudo ufw allow 8792:8799/tcp && sudo ufw allow 18788:18799/tcp && sudo ufw allow 18788:18799/udp && sudo ufw reload
   ```
-  (8788, UDP + TCP, bär WiFi-kamerabilden till webbläsare på andra datorer i ditt nätverk.)
+  (*v2.9:* instrumentpanelen finns på 8787, eller på nästa lediga port om 8787 är upptagen — 8790 och 8791 lämnas åt Lymow Remote;
+  18788-18799, UDP + TCP, bär WiFi-kamerabilden till webbläsare på andra datorer i ditt nätverk. Installationsprogrammet öppnar
+  dessa åt dig.)
 - **Inte nåbar alls** → kontrollera `sudo systemctl status lymow` och `sudo journalctl -u lymow -n 50`.
 
 Mer i **[Felsökning](Troubleshooting-sv)**.

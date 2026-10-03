@@ -22,8 +22,8 @@ ongelma.
 kokoonpano Linuxissa/NAS:ssa/Pi:ssä — Dockerin siltaverkko ei siellä usein välitä julkaistua porttia
 muulle lähiverkolle, mistä seuraa klassinen ”toimii `localhost`-osoitteessa, puhelimesta yhteys evätään”
 -oire. Docker Desktopissa (Mac/Windows) host-tila toimii vain localhostissa, joten niissä käytetään
-tiedostoa `docker-compose.desktop.yml`, joka julkaisee portin 8787 kunnolla (ja portin 8788, UDP + TCP, WiFi-
-kameran kuvaa varten verkkosi muissa tietokoneissa).
+tiedostoa `docker-compose.desktop.yml`, joka julkaisee ohjauspaneelin porttien 8787-8789 ensimmäisessä vapaassa portissa ja
+WiFi-kameran kuvan verkkosi muille tietokoneille porteissa 18788-18799, UDP + TCP *(v2.9)*.
 
 Vinkki, jolla vältät `-f`-valitsimen kirjoittamisen joka kerta:
 ```bash
@@ -99,17 +99,20 @@ Käy nämä läpi järjestyksessä. `0B / 0B` NET I/O -sarakkeessa `docker stats
    ```
 3. **Palomuuri** —
    - Linux: `sudo ufw status verbose`; jos porttia 8787 ei ole sallittu,
-     `sudo ufw allow 8787/tcp && sudo ufw allow 8788 && sudo ufw reload`
-     (8788, UDP + TCP, välittää WiFi-kameran kuvan verkkosi muiden tietokoneiden selaimille)
-   - Windows: salli saapuva TCP 8787 ja UDP + TCP 8788 (hyväksy Dockerin kehotteet, tai järjestelmänvalvojana avatussa PowerShellissä:
-     `New-NetFirewallRule -DisplayName "Lymow 8787" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 8787`
-     `New-NetFirewallRule -DisplayName "Lymow camera 8788" -Direction Inbound -Action Allow -Protocol UDP -LocalPort 8788`
-     `New-NetFirewallRule -DisplayName "Lymow camera 8788" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 8788`)
+     `sudo ufw allow 8787:8789/tcp && sudo ufw allow 8792:8799/tcp && sudo ufw allow 18788:18799/tcp && sudo ufw allow 18788:18799/udp && sudo ufw reload`
+     (ohjauspaneeli: 8787 tai seuraava vapaa portti; 18788-18799, UDP + TCP, välittää WiFi-kameran kuvan verkkosi
+     muiden tietokoneiden selaimille)
+   - Windows: salli saapuva TCP 8787-8789 ja 8792-8799 sekä UDP + TCP 18788-18799 (hyväksy Dockerin kehotteet, tai
+     järjestelmänvalvojana avatussa PowerShellissä:
+     `New-NetFirewallRule -DisplayName "Lymow Toolkit" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 8787-8789,8792-8799`
+     `New-NetFirewallRule -DisplayName "Lymow Toolkit camera" -Direction Inbound -Action Allow -Protocol UDP -LocalPort 18788-18799`
+     `New-NetFirewallRule -DisplayName "Lymow Toolkit camera" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 18788-18799`)
    - macOS: hyväksy kehote, tai Järjestelmäasetukset → Verkko → Palomuuri.
 4. **Oikea IP?** `ip addr` / `hostname -I` (Linux), `ipconfig` (Windows) tai Järjestelmäasetukset →
    Wi-Fi → Lisätiedot (macOS). Avaa sitten selaimessa `http://<se-IP>:8787`.
-5. **Portti jo käytössä?** Docker Desktopissa muokkaa tiedostoa `docker-compose.desktop.yml` ja vaihda
-   vasemmanpuoleinen numero, esim. `- "8888:8787"`, ja käytä sitten osoitetta `http://localhost:8888`.
+5. **Portti jo käytössä?** *(v2.9)* Docker Desktopissa compose-tiedosto julkaisee portit 8787-8789, ja Docker ottaa
+   niistä ensimmäisen vapaan; Toolkit näyttää sen linkin, jolla selaimesi tavoitti sen. Jos haluat käyttää muuta porttia,
+   vaihda vasemmanpuoleiset numerot, esim. `- "8888:8787"`, ja käytä sitten osoitetta `http://localhost:8888`.
 
 ## Automaattiset päivitykset
 

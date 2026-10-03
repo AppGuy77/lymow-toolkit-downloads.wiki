@@ -19,7 +19,7 @@ weiterlaufen.
 
 > **Kommst du vom v2-Beta-Add-on?** Das Beta-Repository wird geschlossen. Füge unten das offizielle Repository hinzu, installiere
 > **Lymow Toolkit** daraus, dann stoppe und deinstalliere das Beta-Add-on. Es ist ein eigenes Add-on mit eigenen Daten, also
-> melde dich im offiziellen einmal an — lass immer nur eines der beiden laufen (beide nutzen das Host-Netzwerk auf Port 8787).
+> melde dich im offiziellen einmal an — lass immer nur eines der beiden laufen (beide nutzen das Host-Netzwerk).
 
 ## 1. Das Repository hinzufügen
 
@@ -79,9 +79,10 @@ das Passwort deines Apple-Accounts plus den 6-stelligen Code. Dann weiter mit **
 
 - **Port 8787.** Die App läuft im eigenen Netzwerk des Home-Assistant-Hosts, sodass alles in deinem LAN
   `http://<home-assistant-ip>:8787` direkt erreichen kann — genau das lässt den Handy-Zugriff auf Anhieb
-  funktionieren. Den Port kannst du im Tab **Konfiguration** der App ändern. Das WLAN-Kamerabild für einen
-  Windows-PC, der auf einer einfachen `http://`-Seite surft, läuft über dasselbe Netzwerk auf Port **8788**
-  (UDP + TCP); auf Home Assistant OS ist dafür nichts zu öffnen.
+  funktionieren. Belegt eine andere App bereits 8787, nimmt das Toolkit den nächsten freien Port und behält ihn, und seine
+  Links zeigen den tatsächlichen *(v2.9)*. Das Home-Assistant-Panel bekommt seinen eigenen Port vom Supervisor. Das
+  WLAN-Kamerabild für einen Browser auf einer einfachen `http://`-Seite läuft über dasselbe Netzwerk auf den Ports
+  **18788-18799** (UDP + TCP); auf Home Assistant OS ist dafür nichts zu öffnen.
 - **Lass sie gestartet.** *Beim Booten starten* ist standardmäßig an. Geplante Mähvorgänge und die
   Auto-Wiederaufnahme nach Fehlern laufen aus der App heraus — ist sie gestoppt, passieren sie nicht.
 - **Deine Daten bleiben erhalten.** Anmeldung, Einstellungen und Kartensicherungen liegen im persistenten

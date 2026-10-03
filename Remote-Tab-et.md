@@ -30,6 +30,14 @@ sõitmist; mõlema lahti laskmine peatab niiduki kohe. **Üks juhtkang** on ümm
 Nii **Juhtnupud** kui ka **Juhtpuldi suurus** salvestatakse iga seadmeliigi jaoks eraldi, nii et muudatus telefonis ei muuda
 kunagi arvutit.
 
+**Nooleklahvid** *(v2.9)*. Arvutis juhib klaviatuur nagu juhtkang: **↑** edasi, **↓** tagasi, **←** ja **→**
+pööravad, kaks klahvi koos sõidavad kaares ning lahti laskmine peatab niiduki. Kiirus = **Maksimaalne sõidukiirus**. Nagu juhtkang,
+töötavad need ainult otsepildiga ja mitte kunagi siis, kui kirjutad väljale, liugur või rippmenüü on fookuses, dialoog on
+avatud või hoiad all Ctrl / Alt / ⌘. Akna või vahelehe vahetamine klahvi all hoides peatab niiduki.
+
+**Katkenud pilt vabastab juhtimise** *(v2.9)*. Kui otse-WiFi või 4G pilt katkeb, lasevad juhtkang ja klahvid kohe lahti
+ja niiduk saab ühe peatamiskäsu.
+
 **Hilinev pilt peatab sõitmise** *(v2.8.3)*. Kui kaamerapilt jääb rohkem kui mõne sekundi võrra maha, ootavad sõitmine ja
 terad, kuni see järele jõuab, ning ekraan ütleb seda — sa ei sõida kunagi vana pildi järgi.
 
@@ -87,10 +95,16 @@ Kaamera edastab pilti olenemata sellest, kas niiduk on sinu kodusel **Wi-Fi**-l 
   mis varem ekraani servast välja jooksis *(v2.7.1)*.
 - **Kodust eemal või siis, kui otseühendust ei teki, tuleb pilt „Toolkiti kaudu“** (v2.1.8): Toolkit
   toob niiduki kaamerapildi sinu koduvõrgu kaudu ja edastab selle sulle oma sisselogitud ühenduse
-  kaudu — läbi eemallingi, Home Assistanti ja Nabu Casa. Turvalised lehed dekodeerivad selle tarkvaraliselt ja
-  iPhone'id esitavad seda Apple'i HLS-ina. Windowsi arvuti tavalisel `http://` lehel (Home Assistant, Docker, Ubuntu
-  või Mac kohtvõrgus) kasutab Wi-Fi jaoks hoopis niiduki otseühendust *(v2.8.6)* — edastatud pilt on seal üleni roheline.
-  Kui relee pilti näidata ei suuda, ütleb olek täpselt, miks.
+  kaudu — läbi eemallingi, Home Assistanti ja Nabu Casa. Kui relee pilti näidata ei suuda, ütleb olek
+  täpselt, miks.
+- **Tavalisel `http://` lehel** — Home Assistant sinu võrgus või `http://<address>:8787` — *(v2.9)* dekodeerivad Windowsi
+  brauser ning iPhone või iPad Toolkiti Wi-Fi pildi Toolkiti enda dekoodriga, mis töötab lehe sees. Windows peaks
+  seda näitama ilma rohelise pildita, mida tema graafikakiip tekitab, ja iPhone peaks seda näitama reaalajas, mitte
+  sekundeid hiljem. Teised brauserid esitavad seda seal nagu varem.
+- **Kaugjuhtimise Wi-Fi pilt peaks ka kiires liikumises puhtaks jääma** *(v2.9)*. See algab Toolkiti kaudu, mis on
+  kiire, ja lülitub seejärel niiduki enda **otsesele Wi-Fi ühendusele** kohe, kui see ühendub — sama viivitusega, mitte kunagi
+  läbi pilve. Kui otseühendust ei õnnestu luua, jääb pilt selliseks, nagu oli, **Sündmuste logi** ütleb, miks, ja seda
+  selles brauseris 30 minuti jooksul uuesti ei proovita.
 - Juhtelement **Kaamera ühendus** (**Auto / Wi-Fi / 4G**) laseb sul selle peale sundida. Jäta see **Auto** peale
   või vali **4G**, kui sinu niiduk töötab alati ainult mobiilsidel. See on mõlemas kaameravaates, täisekraanil ja
   ruudustiku igal kaameral — üks seadistus niiduki kohta, salvestatud serverisse, seega sama igal seadmel,
@@ -201,6 +215,16 @@ rakendasid. Lõikepead ei liigutata kunagi, kui niitmine aktiivselt käib.
 
 **Väljas** peatab terad ja astub kaugjuhtimisest välja — kaamera edastab edasi ja juhtkang jääb
 elavaks, nii et selle liigutamine viib su kohe tagasi.
+
+### Näita kaamerapildil *(v2.9)*
+
+**Kaugjuhtimine → Kaamera valikud → Näita kaamerapildil**: eemalda linnuke sellelt, mida sa pildil näha ei taha — kaardi lülitid,
+**Alusta · Laadimisjaama · Tühista**, töö rida, näitude riba, minikaart, kaamera ühenduse nupud, tulede nupp.
+See **jääb peidetuks**; puudutus pildil ei too seda tagasi. See, mis jääb märgituks, hääbub endiselt, nagu allpool kirjeldatud.
+**Terade nupud, ✕ Välju ja veateated on alati nähtaval**. Telefonid ja arvutid jätavad kumbki meelde oma valiku.
+
+Kaamera juhtnupud on **suurtel ekraanidel väiksemad** *(v2.9)* — arvuti täisekraankaameras umbes kolmandiku võrra väiksemad;
+telefonides pole midagi muutunud.
 
 ### Juhtnuppude eest ära saamine *(v1.49)*
 

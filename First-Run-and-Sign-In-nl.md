@@ -21,6 +21,10 @@ Er zijn **twee aparte logins**, en die door elkaar halen is de meest voorkomende
 
 Vanaf een telefoon of een andere computer gebruik je `http://<that-computer's-IP>:8787`.
 
+*(v2.9)* Als een ander programma 8787 al gebruikt, neemt de Toolkit de volgende vrije poort (8788, 8789, daarna 8792–8799) en
+houdt die vanaf dat moment vast; de snelkoppelingen, het systeemvak, de QR-code voor je telefoon en **Instellingen → Toegang op afstand** tonen
+de echte link.
+
 ## Stap 2 — Stel je dashboardwachtwoord in
 
 Bij de eerste start vraagt het je om een wachtwoord aan te maken. Kies een **sterk** wachtwoord — dit is het enige

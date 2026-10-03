@@ -120,9 +120,11 @@ Pozrite **[Odinštalovanie](Uninstalling-sk)**.
 - **Dostupný na `localhost`, ale z iných zariadení odmietnutý** → firewall. Skontrolujte
   `sudo ufw status verbose`; ak port 8787 nie je povolený:
   ```bash
-  sudo ufw allow 8787/tcp && sudo ufw allow 8788 && sudo ufw reload
+  sudo ufw allow 8787:8789/tcp && sudo ufw allow 8792:8799/tcp && sudo ufw allow 18788:18799/tcp && sudo ufw allow 18788:18799/udp && sudo ufw reload
   ```
-  (Port 8788, UDP + TCP, prenáša obraz kamery cez WiFi do prehliadačov na iných počítačoch vo vašej sieti.)
+  (*v2.9:* panel beží na porte 8787, alebo na nasledujúcom voľnom porte, ak je 8787 obsadený — porty 8790 a 8791 zostávajú pre Lymow Remote;
+  porty 18788-18799, UDP + TCP, prenášajú obraz kamery cez WiFi do prehliadačov na iných počítačoch vo vašej sieti. Inštalátor
+  ich otvorí za vás.)
 - **Vôbec nedostupný** → skontrolujte `sudo systemctl status lymow` a
   `sudo journalctl -u lymow -n 50`.
 

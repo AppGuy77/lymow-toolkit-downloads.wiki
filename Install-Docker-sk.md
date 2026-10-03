@@ -22,8 +22,8 @@ s Dockerom.
 nastavenie na Linuxe/NAS/Pi — bridge sieť Dockera tam často nepreposiela publikovaný port do
 zvyšku vašej LAN, čo dáva klasický príznak „na `localhost` to funguje, z telefónu je spojenie
 odmietnuté“. Na Docker Desktop (Mac/Windows) režim host funguje iba pre localhost, preto sa tam používa
-`docker-compose.desktop.yml`, ktorý port 8787 publikuje správne (a tiež 8788, UDP + TCP, pre obraz kamery
-cez WiFi na iných počítačoch vo vašej sieti).
+`docker-compose.desktop.yml`, ktorý publikuje panel na prvom voľnom porte z rozsahu 8787-8789 a obraz kamery
+cez WiFi pre iné počítače vo vašej sieti na portoch 18788-18799, UDP + TCP *(v2.9)*.
 
 Tip, aby ste nemuseli zakaždým písať `-f`:
 ```bash
@@ -99,17 +99,20 @@ Prejdite tieto kroky v poradí. `0B / 0B` pod NET I/O v `docker stats` je normá
    ```
 3. **Firewall** —
    - Linux: `sudo ufw status verbose`; ak port 8787 nie je povolený,
-     `sudo ufw allow 8787/tcp && sudo ufw allow 8788 && sudo ufw reload`
-     (Port 8788, UDP + TCP, prenáša obraz kamery cez WiFi do prehliadačov na iných počítačoch vo vašej sieti)
-   - Windows: povoľte prichádzajúce TCP 8787 a UDP + TCP 8788 (potvrďte výzvy Dockera alebo v PowerShelli spustenom ako správca:
-     `New-NetFirewallRule -DisplayName "Lymow 8787" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 8787`
-     `New-NetFirewallRule -DisplayName "Lymow camera 8788" -Direction Inbound -Action Allow -Protocol UDP -LocalPort 8788`
-     `New-NetFirewallRule -DisplayName "Lymow camera 8788" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 8788`)
+     `sudo ufw allow 8787:8789/tcp && sudo ufw allow 8792:8799/tcp && sudo ufw allow 18788:18799/tcp && sudo ufw allow 18788:18799/udp && sudo ufw reload`
+     (panel: 8787 alebo nasledujúci voľný port; porty 18788-18799, UDP + TCP, prenášajú obraz kamery cez WiFi do prehliadačov na
+     iných počítačoch vo vašej sieti)
+   - Windows: povoľte prichádzajúce TCP 8787-8789 a 8792-8799 a UDP + TCP 18788-18799 (potvrďte výzvy Dockera alebo v
+     PowerShelli spustenom ako správca:
+     `New-NetFirewallRule -DisplayName "Lymow Toolkit" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 8787-8789,8792-8799`
+     `New-NetFirewallRule -DisplayName "Lymow Toolkit camera" -Direction Inbound -Action Allow -Protocol UDP -LocalPort 18788-18799`
+     `New-NetFirewallRule -DisplayName "Lymow Toolkit camera" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 18788-18799`)
    - macOS: potvrďte výzvu alebo Systémové nastavenia → Sieť → Firewall.
 4. **Správna IP?** `ip addr` / `hostname -I` (Linux), `ipconfig` (Windows) alebo Systémové nastavenia →
    Wi-Fi → Podrobnosti (macOS). Potom otvorte `http://<that-IP>:8787`.
-5. **Port je už obsadený?** Na Docker Desktop upravte `docker-compose.desktop.yml` a zmeňte
-   ľavé číslo, napr. `- "8888:8787"`, potom použite `http://localhost:8888`.
+5. **Port je už obsadený?** *(v2.9)* Na Docker Desktop súbor compose publikuje porty 8787-8789 a Docker použije prvý
+   voľný z nich; Toolkit zobrazí odkaz, cez ktorý sa k nemu dostal váš prehliadač. Ak chcete použiť iný port, zmeňte ľavé čísla, napr.
+   `- "8888:8787"`, potom použite `http://localhost:8888`.
 
 ## Automatické aktualizácie
 

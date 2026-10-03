@@ -120,9 +120,11 @@ Lásd: **[Eltávolítás](Uninstalling-hu)**.
 - **A `localhost` címen elérhető, de más eszközökről elutasítja** → tűzfal. Ellenőrizze a
   `sudo ufw status verbose` paranccsal; ha a 8787 nincs engedélyezve:
   ```bash
-  sudo ufw allow 8787/tcp && sudo ufw allow 8788 && sudo ufw reload
+  sudo ufw allow 8787:8789/tcp && sudo ufw allow 8792:8799/tcp && sudo ufw allow 18788:18799/tcp && sudo ufw allow 18788:18799/udp && sudo ufw reload
   ```
-  (A 8788-as port, UDP + TCP, a WiFi-kamera képét viszi a hálózat többi PC-jén futó böngészőkhöz.)
+  (*v2.9:* az irányítópult a 8787-es porton fut, vagy a következő szabad porton, ha a 8787 foglalt — a 8790 és a 8791 a Lymow Remote számára marad;
+  a 18788-18799-es portok, UDP + TCP, a WiFi-kamera képét viszik a hálózat többi PC-jén futó böngészőkhöz. A telepítő
+  ezeket megnyitja Ön helyett.)
 - **Egyáltalán nem érhető el** → ellenőrizze a `sudo systemctl status lymow` és a
   `sudo journalctl -u lymow -n 50` parancsokkal.
 

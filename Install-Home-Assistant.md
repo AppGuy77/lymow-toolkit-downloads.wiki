@@ -19,7 +19,7 @@ working around the clock.
 
 > **Coming from the v2 Beta add-on?** The beta repository is closing. Add the official repository below, install
 > **Lymow Toolkit** from it, then stop and uninstall the beta add-on. It is a separate add-on with its own data, so
-> sign in once inside the official one — run only one of the two at a time (both use the host network on port 8787).
+> sign in once inside the official one — run only one of the two at a time (both use the host network).
 
 ## 1. Add the repository
 
@@ -78,9 +78,10 @@ password plus the 6-digit code. Then see **[First Run and Sign-In](First-Run-and
 
 - **Port 8787.** The app runs on the Home Assistant host's own network, so anything on your
   LAN can reach `http://<home-assistant-ip>:8787` directly — which is what makes phone access
-  work out of the box. You can change the port on the app's **Configuration** tab. The WiFi
-  camera picture for a Windows PC browsing on a plain `http://` page crosses the same network on
-  port **8788** (UDP + TCP); nothing to open on Home Assistant OS.
+  work out of the box. If another app already uses 8787, the Toolkit takes the next free port and keeps it, and its
+  links show the real one *(v2.9)*. The Home Assistant panel gets its own port from the Supervisor. The WiFi camera
+  picture for a browser on a plain `http://` page crosses the same network on ports **18788-18799** (UDP + TCP);
+  nothing to open on Home Assistant OS.
 - **Leave it started.** *Start on boot* is on by default. Scheduled mows and fault
   auto-recovery run from the app, so if it's stopped, they don't happen.
 - **Your data persists.** Login, settings, and map backups live in the app's persistent

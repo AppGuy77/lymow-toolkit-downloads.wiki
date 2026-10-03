@@ -82,13 +82,13 @@ Docker Desktop na macOS/Windows používa `docker-compose.desktop.yml`. Pozrite
    ktorá je izolovaná od zvyšku LAN.
 3. **Firewall** – zvyčajný vinník:
    - **Linux:** `sudo ufw status verbose`; ak port 8787 nie je povolený:
-     `sudo ufw allow 8787/tcp && sudo ufw allow 8788 && sudo ufw reload`
+     `sudo ufw allow 8787:8789/tcp && sudo ufw allow 8792:8799/tcp && sudo ufw allow 18788:18799/tcp && sudo ufw allow 18788:18799/udp && sudo ufw reload`
    - **Windows:** potvrďte výzvu Dockeru/Windowsu, alebo v PowerShelli spustenom ako správca:
-     `New-NetFirewallRule -DisplayName "Lymow 8787" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 8787`
-     `New-NetFirewallRule -DisplayName "Lymow camera 8788" -Direction Inbound -Action Allow -Protocol UDP -LocalPort 8788`
-     `New-NetFirewallRule -DisplayName "Lymow camera 8788" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 8788`
+     `New-NetFirewallRule -DisplayName "Lymow Toolkit" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 8787-8789,8792-8799`
+     `New-NetFirewallRule -DisplayName "Lymow Toolkit camera" -Direction Inbound -Action Allow -Protocol UDP -LocalPort 18788-18799`
+     `New-NetFirewallRule -DisplayName "Lymow Toolkit camera" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 18788-18799`
      (Inštalátor `.msi` tieto pravidlá pridá za vás – ak ste ich odstránili, týmto ich vrátite späť.
-     Port 8788 prenáša obraz kamery cez WiFi do prehliadačov na iných počítačoch vo vašej sieti.)
+     Porty 18788-18799 prenášajú obraz kamery cez WiFi do prehliadačov na iných počítačoch vo vašej sieti.)
    - **macOS:** Systémové nastavenia → Sieť → Firewall → povoľte prichádzajúce spojenia.
 
 ---
@@ -196,9 +196,8 @@ the mower“ so všetkým, čo zóna naozaj použije.
    Ak stav hovorí *„WiFi cez Toolkit odmietnuté: …“*, slová za tým sú vlastný dôvod Toolkitu — napríklad
    plný dátový disk (Toolkit uvedie, koľko voľného miesta na ňom zostáva). Ak iPhone ukazuje **„Ťuknutím
    spustíte živý obraz“**, automatické prehrávanie zablokoval samotný telefón (režim nízkej spotreby): ťuknite naň.
-   Počítač s Windowsom na obyčajnej stránke `http://` prehráva relé cez WebRTC pomocou portu 8788 počítača
-   s Toolkitom; *„nedostal sa k video portu počítača s Toolkitom“* znamená, že tento port blokuje firewall
-   počítača s Toolkitom (inštalátor pre Windows ho otvorí; Docker Desktop potrebuje mapovania `8788` zo súboru compose).
+   Počítač s Windowsom, iPhone alebo iPad na obyčajnej stránke `http://` dekóduje relé vlastným dekodérom Toolkitu
+   priamo v stránke *(v2.9)*, cez to isté spojenie ako stránka — netreba otvárať žiadny ďalší port.
 4. **Na 4G to raz skúsi znova samo** a potom jasne oznámi, že sa kameru nepodarilo spustiť, namiesto
    nekonečného načítavania. Prenos, ktorý vypadne uprostred, hlási **„connection lost“**.
 5. **Na macOS alebo Linuxe pred verziou v1.44.0 kamera cez Wi-Fi vôbec nefungovala.** Komponent, ktorý

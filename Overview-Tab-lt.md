@@ -10,6 +10,22 @@ Pagrindinis jūsų ekranas: tiesioginė būsena, žemėlapis ir valdikliai, kuri
 > 🧰 **Tik Toolkit** — oficiali programėlė to negali. Vis dėlto tai veikia jūsų tikrą vejapjovę, tačiau
 > tik kol Toolkit veikia.
 
+## Puslapio išdėstymas 🧩 🧰 *(v2.9)*
+
+**🔒 Išdėstymas**, skirtukų eilutės dešiniajame gale, atrakina Apžvalgą (o savo skirtuke — ir Nuotolinį valdymą), kad galėtumėte
+ją išdėstyti. Kiekvienas puslapio įkėlimas prasideda užrakintas, kad niekas nepasislinktų per klaidą, o išėjus iš puslapio jis vėl užrakinamas.
+
+- Vilkite skiltį už jos **⠿** rankenėlės. Žymė rodo, kur ji atsidurs:
+  - **mėlyna linija per visą eilutę** — *Nauja eilutė*: skiltis ten gauna atskirą eilutę;
+  - **oranžinė linija ant skilties** — *Tas pats stulpelis*: skiltis sudedama į tos skilties stulpelį, virš jos arba po ja;
+  - **oranžinis kontūras** su linija vienoje pusėje — *Šalia*: naujas stulpelis šalia jos, toje pusėje (iki trijų
+    stulpelių vienoje eilutėje).
+- Vilkite **kraštą tarp dviejų stulpelių**, kad nustatytumėte jų plotį, o skilties **apatinį kraštą** — kad nustatytumėte jos aukštį
+  (dukart spustelėkite tą kraštą, kad atšauktumėte).
+- Išdėstymas išsaugomas Toolkit, todėl kiekviena naršyklė rodo tą patį puslapį. Telefone rodomas vienas stulpelis, ta pačia
+  tvarka.
+- **Atstatyti išdėstymą** (rodomas, kol atrakinta) grąžina puslapį į pradinę išvaizdą.
+
 ## Būsenos juosta 🧰
 
 Kompaktiška juosta ekrano viršuje, kuri taip pat matoma virš viso ekrano kameros ir žemėlapio:
@@ -43,6 +59,9 @@ tinklelio), ir 🎯 **centruoti**, perkeliantis žemėlapį prie šios vejapjov�
 - **Parko režime** valdymo skydelis yra medis: po eilutę kiekvienai vejapjovei, kiekviena su savo ▾ / ▸, kontūro
   spalva, 💡 šviesa ir kortelėmis. Mygtukas „Valdymo skydelis“ suskleidžia visą medį į vieną eilutę (kiek
   vejapjovių); eilutės mygtukas suskleidžia tą vejapjovę iki jos pasiliktų kortelių.
+- **Plytelės užpildo visą plotį** *(v2.9)*, o plytelė, kuri turi daugiau ką parodyti, gauna daugiau vietos.
+- **Minimalus** *(v2.9)*, jungiklis valdymo skydelio antraštėje, rodo po vieną eilutę kiekvienai plytelei — jos pavadinimą ir reikšmę; plytelės
+  išsami informacija yra jos užuominoje. Telefonai pradeda Minimaliu režimu, o telefonas ir kompiuteris kiekvienas išsaugo savo pasirinkimą.
 
 Jei ryšys su Lymow debesimi nėra sklandus, antraštė tai pasako sąžiningai —
 „reconnecting…“ (jungiamasi iš naujo) arba „another app is using this account“ (kita programėlė naudoja šią paskyrą), kai kas nors kita užėmė
@@ -153,9 +172,15 @@ Jungiklis **📍 Klaidos žymėjimas** uždeda spalvotą, paliečiamą **žymekl
 
 - Atidarykite jo **⚙️** ir pasirinkite **klaidų ar įspėjimų kodus**, kurie jums rūpi (pavyzdžiui, *E44 — Buferis užstrigo*). Sąrašas yra tas pats gedimų katalogas, kurį praneša vejapjovė, todėl jis niekada nenukrypsta. Paspauskite **＋**, kad pridėtumėte kodą, **✕**, kad pašalintumėte, tada **Išsaugoti**.
 - Kodai ir žymeklio spalva yra **visuotiniai — jie taikomi kiekvienai vejapjovei**. Tai Parko režimas: kiekvienos vejapjovės gedimai rodomi **tiesiogiai** viename bendrame žemėlapyje, o kiekvienas žymeklis yra **pažymėtas vejapjove**, kuri jį sukėlė (užveskite pelės žymeklį ant žymeklio arba jį palieskite, kad pamatytumėte, kuri), todėl persidengiantys žymekliai niekada nėra dviprasmiški.
-- Žymimi tik gedimai, įvykę **po to, kai įjungiate sluoksnį** — senesni gedimai atgaline data nežymimi. Jį išjungus ir vėl įjungus, skaičiavimas pradedamas iš naujo.
-- Jei vejapjovė gedimo atsiradimo metu **neturi aktyvios palydovinės pozicijos** — laukia, yra doke arba kaip tik jai sustojus —, žymeklis naudoja tos vejapjovės **paskutinę žinomą padėtį** ir pažymimas kaip **apytikslis** (brūkšninis kontūras ir `~` etiketėje). Jis niekada nesugalvoja padėties.
-- Kiekvienas pažymėtas gedimas taip pat įrašomas į **Įvykių žurnalą** su savo platuma ir ilguma, todėl žymekliai **grįžta po pakartotinio įkėlimo**.
+- Kiekvienas gedimas pažymimas **ten, kur buvo vejapjovė**, kai jis įvyko — toje pačioje vietoje kaip ir jo žemėlapio piktograma *(v2.9)*. Kai
+  tą akimirką padėties nebuvo, žymeklis naudoja vejapjovės **paskutinę žinomą padėtį** ir pažymimas kaip **apytikslis**
+  (brūkšninis kontūras ir `~` etiketėje). Jis niekada nesugalvoja padėties.
+- **Žymimas kiekvienas atvejis** *(v2.9)*. Tas pats kodas toje pačioje vietoje sujungiamas į vieną žymeklį (**E16 ×3**, kiekvienas kartas nurodytas jo
+  iššokančiame lange); kitoje vietoje atsiranda atskiras žymeklis.
+- Gedimai žymimi nuo tos akimirkos, kai **įjungiate sluoksnį**; senesni gedimai atgaline data nežymimi. Žymekliai
+  **išlieka po pakartotinio įkėlimo ir paleidimo iš naujo**, taip pat ir neprijungtoms vejapjovėms.
+- Parko režime su dviem ar daugiau RTK bazių žymekliai juda kartu su savo vejapjovės zonomis. Žemėlapis be GPS padėties nurodo, kodėl
+  negali žymėti, o jei gedimų srautas nepavyksta, apie tai pranešama.
 - Viena **žymeklio spalva** visiems gedimams, nustatoma ⚙️ kaip ir kitos žemėlapio spalvos, ir išsaugoma įvairiose naršyklėse. Palieskite žymeklį, kad pamatytumėte vejapjovę, kodą, laiką ir tikslią padėtį.
 
 ### Žemėlapis įsimena, kur jį palikote *(v1.47)*

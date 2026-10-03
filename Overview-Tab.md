@@ -10,6 +10,22 @@ Your main screen: live status, the map, and the controls that actually move the 
 > 🧰 **Toolkit-only** — the official app can't do this. It still acts on your real mower, but
 > only while the toolkit is running.
 
+## Arrange the page 🧩 🧰 *(v2.9)*
+
+**🔒 Layout**, at the right end of the tab row, unlocks the Overview (and, on its own tab, the Remote) so you can
+arrange it. Every page load starts locked, so nothing moves by mistake, and leaving the page locks it again.
+
+- Drag a section by its **⠿** handle. The marker says where it will land:
+  - a **blue line across the row** — *New row*: it gets a row of its own there;
+  - an **orange line on a section** — *Same column*: it stacks in that section's column, above or below it;
+  - an **orange outline** with a line on one side — *Beside*: a new column next to it, on that side (up to three
+    columns in a row).
+- Drag the **edge between two columns** to set their widths, and a section's **bottom edge** to set its height
+  (double-click that edge to undo).
+- The layout is saved on the Toolkit, so every browser shows the same page. A phone shows one column, in the same
+  order.
+- **Reset layout** (shown while unlocked) puts the page back the way it came.
+
 ## Status bar 🧰
 
 A compact bar across the top, which also overlays the fullscreen camera and the map:
@@ -46,6 +62,9 @@ the grid), and 🎯 **center**, which jumps the map to this mower. In Fleet Mode
 - **In Fleet Mode** the dashboard is a tree: one row per mower, each with its own ▾ / ▸, outline
   color, 💡 light and tiles. The Dashboard button collapses the whole tree to one line (how many
   mowers); a row's button collapses that mower to its kept tiles.
+- **The tiles fill the width** *(v2.9)*, and a tile with more to say gets more room.
+- **Minimal** *(v2.9)*, the switch in the dashboard header, shows one line per tile — its title and value; a tile's
+  details are in its tip. Phones start Minimal, and a phone and a computer each keep their own choice.
 
 If the connection to the Lymow cloud is unhappy, the header says so honestly —
 "reconnecting…", or "another app is using this account" when something else has taken the
@@ -170,13 +189,15 @@ error happened.
 - The codes and the marker color are **global — they apply to every mower**. This is Fleet Mode: each
   mower's faults appear on the one shared map, **live**, and every pin is **labeled with the mower** that
   raised it (hover a pin, or tap it, to see which one) so overlapping pins are never ambiguous.
-- Only faults that happen **after you turn the overlay on** are plotted — there is no back-plotting of
-  older faults. Turning it off then on again starts the clock over.
-- If a mower has **no live satellite fix** at the moment the fault fires — idle, docked, or right as it
-  stopped — the pin uses that mower's **last known position** and is marked **approximate** (a dashed
-  outline and a `~` on the label). It never invents a position.
-- Every plotted fault is also written to the **Event log** with its latitude and longitude, so the
-  markers **come back after a reload**.
+- Each fault is pinned **where the mower was** when it happened — the same position as its map icon *(v2.9)*. When
+  that moment carried no position, the pin uses the mower's **last known position** and is marked **approximate**
+  (a dashed outline and a `~` on the label). It never invents a position.
+- **Every occurrence is plotted** *(v2.9)*. The same code at the same spot joins one pin (**E16 ×3**, every time in its
+  popup); another spot gets its own pin.
+- Faults are plotted from the moment you **turn the overlay on**; there is no back-plotting of older faults. The pins
+  **stay through reloads and restarts**, for mowers that are not connected too.
+- In Fleet Mode with two or more RTK bases, the pins move with their mower's zones. A map with no GPS position says why
+  it cannot plot, and a fault feed that fails says so.
 - One **marker color** for all faults, set in the ⚙️ like the other map colors, and saved across
   browsers. Tap a marker for the mower, the code, the time, and the exact position.
 

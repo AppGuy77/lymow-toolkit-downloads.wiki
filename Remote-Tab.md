@@ -31,6 +31,14 @@ driving; letting go of both stops the mower at once. **One joystick** is the rou
 Both **Controls** and **Controller size** are saved for each kind of device, so a change on the phone never changes
 the computer.
 
+**Arrow keys** *(v2.9)*. On a computer the keyboard drives like the joystick: **↑** forward, **↓** back, **←** and **→**
+turn, two keys together drive an arc, and letting go stops the mower. Speed = **Max drive speed**. Like the joystick they
+work only with a live picture, and never while you type in a field, have a slider or drop-down focused, have a dialog
+open or hold Ctrl / Alt / ⌘. Switching windows or tabs while a key is held stops the mower.
+
+**A dropped picture lets go** *(v2.9)*. When a direct-WiFi or 4G picture drops, the joystick and the keys let go at once
+and the mower gets one stop.
+
 **A late picture pauses driving** *(v2.8.3)*. If the camera picture falls more than a few seconds behind, driving and
 the blades wait until it catches up, and the screen says so — you never drive on an old picture.
 
@@ -91,10 +99,16 @@ The camera streams whether the mower is on your home **Wi-Fi** or out on **4G/ce
   line that used to run off the edge of the screen *(v2.7.1)*.
 - **Away from home, or when the direct link does not form, the picture comes "via Toolkit"** (v2.1.8): the
   Toolkit fetches the mower's camera over your home network and relays it to you over its own signed-in
-  connection — through the away link, Home Assistant and Nabu Casa. Secure pages decode it in software and
-  iPhones play it as Apple HLS. A Windows PC on a plain `http://` page (Home Assistant, Docker, Ubuntu or Mac on the
-  LAN) uses the mower's direct link for Wi-Fi instead *(v2.8.6)* — the relayed picture shows green there. When the
-  relay cannot show a picture the status says exactly why.
+  connection — through the away link, Home Assistant and Nabu Casa. When the relay cannot show a picture the status
+  says exactly why.
+- **On a plain `http://` page** — Home Assistant on your network, or `http://<address>:8787` — *(v2.9)* a Windows
+  browser and an iPhone or iPad decode the Toolkit's Wi-Fi picture with the Toolkit's own decoder, which runs inside
+  the page. Windows should show it without the green picture its graphics chip makes, and the iPhone should show it
+  live instead of seconds behind. Other browsers there play it as before.
+- **The Remote's Wi-Fi picture should stay clean in fast motion** *(v2.9)*. It starts through the Toolkit, which is
+  fast, then switches to the mower's own **direct Wi-Fi link** as soon as that connects — with the same delay, never
+  through the cloud. If the direct link can't connect, the picture stays as it was, the **Event log** says why, and it
+  isn't tried again on that browser for 30 minutes.
 - A **Camera link** control (**Auto / Wi-Fi / 4G**) lets you force it. Leave it on **Auto**,
   or pick **4G** if your mower only ever runs on cellular. It's on both camera views, in
   fullscreen and on every grid camera — one setting per mower, saved on the server, so it is
@@ -212,6 +226,16 @@ deck is never moved while a mow is actively running.
 
 **Off** stops the blades and steps out of remote control — the camera keeps streaming and the
 joystick stays live, so moving it puts you straight back in.
+
+### Show on camera *(v2.9)*
+
+**Remote → Camera options → Show on camera**: untick what you don't want on the picture — the map toggles,
+**Start · Dock · Cancel**, the task line, the readings bar, the mini map, the camera link buttons, the light button.
+It **stays hidden**; a tap on the picture doesn't bring it back. What stays ticked still fades as described below. The
+**blade buttons, ✕ Exit and fault messages always show**. Phones and computers each keep their own choice.
+
+The camera controls are **smaller on big screens** *(v2.9)* — about a third smaller on a computer's fullscreen camera;
+phones are unchanged.
 
 ### Getting the controls out of the way *(v1.49)*
 

@@ -21,8 +21,8 @@ Es gibt **zwei** Compose-Dateien, und die falsche zu erwischen ist das mit Absta
 Linux/NAS/Pi — Dockers Bridge-Netzwerk leitet dort einen veröffentlichten Port oft nicht an den Rest deines
 LANs weiter, was das klassische Symptom „funktioniert auf `localhost`, vom Handy abgewiesen“ ergibt. Auf
 Docker Desktop (Mac/Windows) ist der Host-Modus nur über localhost erreichbar, deshalb verwenden diese
-`docker-compose.desktop.yml`, die Port 8787 richtig veröffentlicht (und 8788, UDP + TCP, für das
-WLAN-Kamerabild auf anderen PCs in deinem Netzwerk).
+`docker-compose.desktop.yml`, die das Dashboard auf dem ersten freien Port von 8787-8789 veröffentlicht und das
+WLAN-Kamerabild für andere PCs in deinem Netzwerk auf 18788-18799, UDP + TCP *(v2.9)*.
 
 Tipp, damit du nicht jedes Mal `-f` tippen musst:
 ```bash
@@ -97,17 +97,20 @@ Geh diese Punkte der Reihe nach durch. `0B / 0B` unter NET I/O in `docker stats`
    ```
 3. **Firewall** —
    - Linux: `sudo ufw status verbose`; falls 8787 nicht erlaubt ist,
-     `sudo ufw allow 8787/tcp && sudo ufw allow 8788 && sudo ufw reload`
-     (8788, UDP + TCP, überträgt das WLAN-Kamerabild an Browser auf anderen PCs in deinem Netzwerk)
-   - Windows: eingehendes TCP 8787 und UDP + TCP 8788 erlauben (die Docker-Abfragen bestätigen oder in einer PowerShell mit Administratorrechten:
-     `New-NetFirewallRule -DisplayName "Lymow 8787" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 8787`
-     `New-NetFirewallRule -DisplayName "Lymow camera 8788" -Direction Inbound -Action Allow -Protocol UDP -LocalPort 8788`
-     `New-NetFirewallRule -DisplayName "Lymow camera 8788" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 8788`)
+     `sudo ufw allow 8787:8789/tcp && sudo ufw allow 8792:8799/tcp && sudo ufw allow 18788:18799/tcp && sudo ufw allow 18788:18799/udp && sudo ufw reload`
+     (das Dashboard: 8787 oder der nächste freie Port; 18788-18799, UDP + TCP, überträgt das WLAN-Kamerabild an Browser auf
+     anderen PCs in deinem Netzwerk)
+   - Windows: eingehendes TCP 8787-8789 und 8792-8799 sowie UDP + TCP 18788-18799 erlauben (die Docker-Abfragen bestätigen oder in einer
+     PowerShell mit Administratorrechten:
+     `New-NetFirewallRule -DisplayName "Lymow Toolkit" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 8787-8789,8792-8799`
+     `New-NetFirewallRule -DisplayName "Lymow Toolkit camera" -Direction Inbound -Action Allow -Protocol UDP -LocalPort 18788-18799`
+     `New-NetFirewallRule -DisplayName "Lymow Toolkit camera" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 18788-18799`)
    - macOS: die Abfrage bestätigen oder Systemeinstellungen → Netzwerk → Firewall.
 4. **Richtige IP?** `ip addr` / `hostname -I` (Linux), `ipconfig` (Windows) oder Systemeinstellungen →
    WLAN → Details (macOS). Dann `http://<diese-IP>:8787` im Browser öffnen.
-5. **Port schon belegt?** Auf Docker Desktop bearbeitest du `docker-compose.desktop.yml` und änderst die
-   linke Zahl, z. B. `- "8888:8787"`, und verwendest dann `http://localhost:8888`.
+5. **Port schon belegt?** *(v2.9)* Auf Docker Desktop veröffentlicht die Compose-Datei 8787-8789, und Docker nimmt den ersten
+   freien davon; das Toolkit zeigt den Link, über den dein Browser es erreicht hat. Um einen anderen Port zu verwenden, änderst du die
+   linken Zahlen, z. B. `- "8888:8787"`, und verwendest dann `http://localhost:8888`.
 
 ## Automatische Updates
 

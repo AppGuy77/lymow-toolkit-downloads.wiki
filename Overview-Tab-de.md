@@ -10,6 +10,23 @@ Dein Hauptbildschirm: Live-Status, die Karte und die Bedienelemente, die den Mä
 > 🧰 **Nur im Toolkit** — das kann die offizielle App nicht. Es wirkt trotzdem auf deinen echten Mäher, aber
 > nur, solange das Toolkit läuft.
 
+## Die Seite anordnen 🧩 🧰 *(v2.9)*
+
+**🔒 Layout** am rechten Ende der Tab-Leiste entsperrt die Übersicht (und, in ihrem eigenen Tab, die Fernsteuerung), damit du
+sie anordnen kannst. Jedes Laden der Seite beginnt gesperrt, damit sich nichts versehentlich verschiebt, und wenn du die Seite
+verlässt, wird sie wieder gesperrt.
+
+- Zieh einen Abschnitt an seinem **⠿**-Griff. Die Markierung zeigt, wo er landet:
+  - eine **blaue Linie quer über die Zeile** — *Neue Zeile*: Er bekommt dort eine eigene Zeile;
+  - eine **orange Linie auf einem Abschnitt** — *Gleiche Spalte*: Er wird in der Spalte dieses Abschnitts gestapelt, darüber oder darunter;
+  - ein **oranger Umriss** mit einer Linie an einer Seite — *Daneben*: eine neue Spalte daneben, auf dieser Seite (bis zu drei
+    Spalten in einer Zeile).
+- Zieh die **Kante zwischen zwei Spalten**, um ihre Breiten festzulegen, und die **Unterkante** eines Abschnitts, um seine Höhe
+  festzulegen (ein Doppelklick auf diese Kante macht es rückgängig).
+- Das Layout wird im Toolkit gespeichert, sodass jeder Browser dieselbe Seite zeigt. Ein Handy zeigt eine Spalte, in derselben
+  Reihenfolge.
+- **Layout zurücksetzen** (im entsperrten Zustand sichtbar) stellt die Seite wieder so her, wie sie ursprünglich war.
+
 ## Statusleiste 🧰
 
 Eine kompakte Leiste am oberen Rand, die auch über der Vollbild-Kamera und der Karte liegt:
@@ -43,6 +60,9 @@ das Raster), und 🎯 **Zentrieren**, das mit der Karte zu diesem Mäher springt
 - **Im Flottenmodus** ist das Dashboard ein Baum: eine Zeile pro Mäher, jede mit eigenem ▾ / ▸, eigener Rahmenfarbe,
   eigenem 💡 Licht und eigenen Kacheln. Die Schaltfläche Dashboard klappt den ganzen Baum auf eine Zeile zusammen (wie viele
   Mäher); die Schaltfläche einer Zeile klappt diesen Mäher auf seine behaltenen Kacheln zusammen.
+- **Die Kacheln füllen die Breite** *(v2.9)*, und eine Kachel mit mehr Inhalt bekommt mehr Platz.
+- **Minimal** *(v2.9)*, der Schalter in der Dashboard-Kopfzeile, zeigt eine Zeile pro Kachel — ihren Titel und Wert; die Details
+  einer Kachel stehen in ihrem Tooltip. Handys starten in Minimal, und Handy und Computer behalten jeweils ihre eigene Wahl.
 
 Wenn die Verbindung zur Lymow-Cloud hakt, sagt es die Kopfzeile ehrlich —
 „wird neu verbunden…“ oder „eine andere App nutzt dieses Konto“, wenn etwas anderes die
@@ -153,9 +173,15 @@ Der Umschalter **📍 Bei Fehler markieren** setzt eine farbige, antippbare **Ma
 
 - Öffnen Sie das zugehörige **⚙️** und wählen Sie die **Fehler- oder Warncodes**, die Sie interessieren (zum Beispiel *E44 — Stoßstange klemmt*). Die Liste ist derselbe Fehlerkatalog, den der Mäher meldet, sie weicht also nie ab. Drücken Sie **＋**, um einen Code hinzuzufügen, **✕**, um einen zu entfernen, und dann **Speichern**.
 - Die Codes und die Markierungsfarbe sind **global — sie gelten für jeden Mäher**. Das ist der Flottenmodus: Die Fehler jedes Mähers erscheinen **live** auf der einen gemeinsamen Karte, und jede Markierung ist **mit dem Mäher beschriftet**, der sie ausgelöst hat (fahren Sie mit dem Zeiger über eine Markierung oder tippen Sie sie an, um zu sehen, welcher es war), sodass überlappende Markierungen nie mehrdeutig sind.
-- Nur Fehler, die **auftreten, nachdem Sie das Overlay eingeschaltet haben**, werden markiert — ältere Fehler werden nicht nachträglich eingetragen. Schalten Sie es aus und wieder ein, beginnt die Zählung von vorn.
-- Hat ein Mäher in dem Moment, in dem der Fehler auftritt, **keinen aktiven Satelliten-Fix** — bereit, angedockt oder genau beim Anhalten —, verwendet die Markierung die **letzte bekannte Position** dieses Mähers und wird als **ungefähr** gekennzeichnet (gestrichelter Umriss und ein `~` an der Beschriftung). Sie erfindet niemals eine Position.
-- Jeder markierte Fehler wird zudem mit Breiten- und Längengrad in das **Ereignisprotokoll** geschrieben, sodass die Markierungen **nach einem Neuladen wieder erscheinen**.
+- Jeder Fehler wird **dort markiert, wo der Mäher war**, als er auftrat — an derselben Position wie sein Kartensymbol *(v2.9)*.
+  Hatte dieser Moment keine Position, verwendet die Markierung die **letzte bekannte Position** des Mähers und wird als **ungefähr**
+  gekennzeichnet (gestrichelter Umriss und ein `~` an der Beschriftung). Sie erfindet niemals eine Position.
+- **Jedes Auftreten wird markiert** *(v2.9)*. Derselbe Code an derselben Stelle wird zu einer Markierung zusammengefasst
+  (**E16 ×3**, jeder Zeitpunkt in ihrem Pop-up); eine andere Stelle bekommt eine eigene Markierung.
+- Fehler werden ab dem Moment markiert, in dem du **das Overlay einschaltest**; ältere Fehler werden nicht nachträglich eingetragen.
+  Die Markierungen **bleiben über Neuladen und Neustarts hinweg erhalten**, auch für Mäher, die nicht verbunden sind.
+- Im Flottenmodus mit zwei oder mehr RTK-Basen bewegen sich die Markierungen mit den Zonen ihres Mähers. Eine Karte ohne
+  GPS-Position sagt, warum sie nichts markieren kann, und ein Fehler-Feed, der ausfällt, meldet das ebenfalls.
 - Eine **Markierungsfarbe** für alle Fehler, im ⚙️ eingestellt wie die anderen Kartenfarben und browserübergreifend gespeichert. Tippen Sie auf eine Markierung, um Mäher, Code, Uhrzeit und die genaue Position zu sehen.
 
 ### Die Karte merkt sich, wo du warst *(v1.47)*

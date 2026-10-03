@@ -21,6 +21,10 @@ Ir **divas atsevišķas pieteikšanās**, un to sajaukšana ir biežākais pirm�
 
 No tālruņa vai cita datora lietojiet `http://<tā-datora-IP>:8787`.
 
+*(v2.9)* Ja 8787 jau izmanto cita programma, Toolkit paņem nākamo brīvo portu (8788, 8789, tad 8792–8799) un
+turpmāk to patur; saīsnes, ikona sistēmas teknē, tālruņa QR kods un **Iestatījumi → Attālā piekļuve** rāda īsto
+saiti.
+
 ## 2. solis — iestatiet informācijas paneļa paroli
 
 Pirmajā palaišanā tas lūdz izveidot paroli. Izvēlieties **stipru** — tā ir vienīgā

@@ -31,6 +31,15 @@ continua a conduzir; se soltar ambos, o robô para de imediato. **Um joystick** 
 Tanto **Controlos** como **Tamanho do comando** são guardados para cada tipo de dispositivo, por isso uma alteração no
 telemóvel nunca altera o computador.
 
+**Teclas de seta** *(v2.9)*. Num computador, o teclado conduz como o joystick: **↑** para a frente, **↓** para trás, **←** e **→**
+para virar, duas teclas em simultâneo conduzem em arco, e soltar as teclas faz parar o robô. Velocidade = **Velocidade máxima de
+condução**. Tal como o joystick, só funcionam com imagem em direto, e nunca enquanto escreve num campo, tem um controlo
+deslizante ou uma lista pendente em foco, tem uma caixa de diálogo aberta ou mantém premido Ctrl / Alt / ⌘. Mudar de janela
+ou de separador com uma tecla premida faz parar o robô.
+
+**Se a imagem cair, os controlos soltam-se** *(v2.9)*. Quando uma imagem por WiFi direto ou 4G cai, o joystick e as teclas
+soltam-se de imediato e o robô recebe uma única ordem de paragem.
+
 **Uma imagem atrasada põe a condução em pausa** *(v2.8.3)*. Se a imagem da câmara ficar mais de alguns segundos atrasada,
 a condução e as lâminas esperam até ela recuperar o atraso, e o ecrã indica-o — nunca conduz com base numa imagem antiga.
 
@@ -92,11 +101,16 @@ A câmara transmite quer o robô esteja no **Wi-Fi** de sua casa quer esteja lá
   que costumava sair para fora da margem do ecrã *(v2.7.1)*.
 - **Fora de casa, ou quando a ligação direta não se estabelece, a imagem chega «via Toolkit»** (v2.1.8): o
   Toolkit vai buscar a câmara do corta-relva pela sua rede doméstica e retransmite-a para si pela sua própria
-  ligação com sessão iniciada — através da ligação de acesso remoto, do Home Assistant e do Nabu Casa. As páginas
-  seguras descodificam-na por software e os iPhones reproduzem-na como HLS da Apple. Um PC Windows numa página
-  `http://` simples (Home Assistant, Docker, Ubuntu ou Mac na rede local) usa antes a ligação direta do robô para o Wi-Fi
-  *(v2.8.6)* — aí a imagem retransmitida aparece verde. Quando a retransmissão
+  ligação com sessão iniciada — através da ligação de acesso remoto, do Home Assistant e do Nabu Casa. Quando a retransmissão
   não consegue mostrar imagem, o estado diz exatamente porquê.
+- **Numa página `http://` simples** — o Home Assistant na sua rede, ou `http://<address>:8787` — *(v2.9)* um navegador
+  Windows e um iPhone ou iPad descodificam a imagem por Wi-Fi do Toolkit com o descodificador do próprio Toolkit, que corre
+  dentro da página. O Windows deverá mostrá-la sem a imagem verde que o seu chip gráfico produz, e o iPhone deverá mostrá-la
+  em direto em vez de com segundos de atraso. Os outros navegadores, nesse caso, reproduzem-na como antes.
+- **A imagem por Wi-Fi do Comando deverá manter-se nítida em movimentos rápidos** *(v2.9)*. Começa através do Toolkit, que
+  é rápido, e depois muda para a **ligação Wi-Fi direta** do próprio robô assim que esta se estabelece — com o mesmo atraso,
+  nunca através da nuvem. Se a ligação direta não se conseguir estabelecer, a imagem fica como estava, o **Registo de eventos**
+  diz porquê, e a ligação direta não volta a ser tentada nesse navegador durante 30 minutos.
 - Um controlo **Ligação da câmara** (**Auto / Wi-Fi / 4G**) permite forçá-la. Deixe-o em **Auto**,
   ou escolha **4G** se o seu corta-relva só funciona por dados móveis. Está em ambas as vistas da câmara, em
   ecrã inteiro e em cada câmara da grelha — uma definição por corta-relva, guardada no servidor, por isso igual
@@ -208,6 +222,17 @@ plataforma de corte nunca é movida enquanto um corte está ativamente a decorre
 
 **Desligado** pára as lâminas e sai do controlo remoto — a câmara continua a transmitir e o
 joystick mantém-se ativo, por isso movê-lo coloca-o imediatamente de volta.
+
+### Mostrar na câmara *(v2.9)*
+
+**Comando → Opções da câmara → Mostrar na câmara**: desmarque o que não quer ver na imagem — os botões do mapa,
+**Iniciar · Estação · Cancelar**, a linha da tarefa, a barra de leituras, o minimapa, os botões da ligação da câmara, o botão
+da luz. Isso **fica oculto**; um toque na imagem não o faz voltar. O que continua marcado continua a desvanecer-se como descrito
+abaixo. Os **botões das lâminas, ✕ Sair e as mensagens de falha aparecem sempre**. Telemóveis e computadores guardam cada um
+a sua própria escolha.
+
+Os controlos da câmara são **mais pequenos em ecrãs grandes** *(v2.9)* — cerca de um terço mais pequenos na câmara em ecrã
+inteiro de um computador; nos telemóveis não mudam.
 
 ### Tirar os controlos da frente *(v1.49)*
 

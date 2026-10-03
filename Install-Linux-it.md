@@ -93,9 +93,11 @@ Vedi **[Disinstallazione](Uninstalling-it)**.
 
 - **Raggiungibile su `localhost` ma rifiutato dagli altri dispositivi** → firewall. Controlla `sudo ufw status verbose`; se la 8787 non è consentita:
   ```bash
-  sudo ufw allow 8787/tcp && sudo ufw allow 8788 && sudo ufw reload
+  sudo ufw allow 8787:8789/tcp && sudo ufw allow 8792:8799/tcp && sudo ufw allow 18788:18799/tcp && sudo ufw allow 18788:18799/udp && sudo ufw reload
   ```
-  (La 8788, UDP + TCP, porta l'immagine della telecamera WiFi ai browser sugli altri PC della tua rete.)
+  (*v2.9:* la dashboard è sulla 8787, o sulla porta libera successiva se la 8787 è occupata — la 8790 e la 8791 restano a Lymow Remote;
+  le porte 18788-18799, UDP + TCP, portano l'immagine della telecamera WiFi ai browser sugli altri PC della tua rete. L'installer
+  le apre per te.)
 - **Non raggiungibile per niente** → controlla `sudo systemctl status lymow` e `sudo journalctl -u lymow -n 50`.
 
 Altro in **[Risoluzione dei problemi](Troubleshooting-it)**.

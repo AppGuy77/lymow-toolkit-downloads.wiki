@@ -10,6 +10,23 @@ O seu ecrã principal: estado em direto, o mapa e os controlos que fazem mesmo o
 > 🧰 **Só no Toolkit** — a aplicação oficial não faz isto. Continua a atuar no seu robô real, mas
 > apenas enquanto o Toolkit estiver a funcionar.
 
+## Organizar a página 🧩 🧰 *(v2.9)*
+
+**🔒 Disposição**, na extremidade direita da fila de separadores, desbloqueia a Visão geral (e, no seu próprio separador, o
+Comando) para que a possa organizar. Cada carregamento da página começa bloqueado, para que nada se mova por engano, e sair
+da página volta a bloqueá-la.
+
+- Arraste uma secção pela sua pega **⠿**. O marcador indica onde vai ficar:
+  - um **traço azul a atravessar a linha** — *Nova linha*: fica com uma linha só para si nesse ponto;
+  - um **traço laranja numa secção** — *Mesma coluna*: empilha-se na coluna dessa secção, acima ou abaixo dela;
+  - um **contorno laranja** com um traço de um dos lados — *Ao lado*: uma nova coluna junto dela, desse lado (até três
+    colunas numa linha).
+- Arraste o **limite entre duas colunas** para definir as larguras delas, e o **limite inferior** de uma secção para definir
+  a sua altura (faça duplo clique nesse limite para anular).
+- A disposição é guardada no Toolkit, por isso todos os navegadores mostram a mesma página. Um telemóvel mostra uma só coluna,
+  pela mesma ordem.
+- **Repor disposição** (visível enquanto está desbloqueada) devolve a página ao seu estado original.
+
 ## Barra de estado 🧰
 
 Uma barra compacta no topo, que também aparece sobre a câmara em ecrã inteiro e sobre o mapa:
@@ -43,6 +60,10 @@ a grelha), e 🎯 **centrar**, que salta com o mapa para este robô. No Modo Fro
 - **No Modo Frota** o painel é uma árvore: uma linha por robô, cada uma com o seu próprio ▾ / ▸, cor de
   contorno, luz 💡 e cartões. O botão Painel recolhe a árvore inteira numa só linha (quantos
   robôs); o botão de uma linha recolhe esse robô aos seus cartões mantidos.
+- **Os cartões preenchem a largura** *(v2.9)*, e um cartão com mais para dizer recebe mais espaço.
+- **Minimalista** *(v2.9)*, o interruptor no cabeçalho do painel, mostra uma linha por cartão — o seu título e valor; os
+  detalhes de um cartão estão na sua dica. Os telemóveis começam em Minimalista, e um telemóvel e um computador guardam cada
+  um a sua própria escolha.
 
 Se a ligação à nuvem da Lymow não estiver bem, o cabeçalho di-lo com honestidade —
 «a voltar a ligar…», ou «outra aplicação está a usar esta conta» quando algo mais ocupou a
@@ -156,9 +177,15 @@ O interruptor **📍 Marcação no erro** coloca um **marcador colorido e tocáv
 
 - Abra o seu **⚙️** e escolha os **códigos de erro ou de aviso** que lhe interessam (por exemplo *E44 — Para-choques encravado*). A lista é o mesmo catálogo de falhas que o robô comunica, por isso nunca se desvia. Prima **＋** para adicionar um código, **✕** para remover um e, depois, **Guardar**.
 - Os códigos e a cor do marcador são **globais — aplicam-se a cada robô**. Isto é o Modo frota: as falhas de cada robô aparecem **em direto** no único mapa partilhado, e cada marcador está **identificado com o robô** que a originou (passe o cursor sobre um marcador, ou toque-lhe, para ver qual é), de modo que marcadores sobrepostos nunca são ambíguos.
-- Só são marcadas as falhas que ocorrem **depois de ativar a sobreposição** — não há marcação retroativa de falhas mais antigas. Desativá-la e voltar a ativá-la reinicia a contagem.
-- Se um robô **não tiver uma posição de satélite ativa** no momento em que a falha ocorre — inativo, na base ou mesmo quando parou —, o marcador usa a **última posição conhecida** desse robô e é assinalado como **aproximado** (um contorno tracejado e um `~` no rótulo). Nunca inventa uma posição.
-- Cada falha marcada é também registada no **Registo de eventos** com a sua latitude e longitude, para que os marcadores **reapareçam após um recarregamento**.
+- Cada falha é marcada **onde o robô estava** quando aconteceu — a mesma posição do seu ícone no mapa *(v2.9)*. Quando
+  esse momento não trazia posição, o marcador usa a **última posição conhecida** do robô e é assinalado como **aproximado**
+  (um contorno tracejado e um `~` no rótulo). Nunca inventa uma posição.
+- **Cada ocorrência é marcada** *(v2.9)*. O mesmo código no mesmo ponto junta-se num só marcador (**E16 ×3**, com todas as
+  horas na sua janela emergente); outro ponto recebe o seu próprio marcador.
+- As falhas são marcadas a partir do momento em que **ativa a sobreposição**; não há marcação retroativa de falhas mais
+  antigas. Os marcadores **mantêm-se após recarregamentos e reinícios**, também para robôs que não estão ligados.
+- No Modo frota com duas ou mais bases RTK, os marcadores acompanham as zonas do seu robô. Um mapa sem posição GPS diz porque
+  não consegue marcar, e se a leitura das falhas falhar, isso também é indicado.
 - Uma única **cor de marcador** para todas as falhas, definida no ⚙️ como as restantes cores do mapa, e guardada entre navegadores. Toque num marcador para ver o robô, o código, a hora e a posição exata.
 
 ### O mapa lembra-se de onde o deixou *(v1.47)*

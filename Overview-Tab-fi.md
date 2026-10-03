@@ -10,6 +10,23 @@ Pääruutusi: reaaliaikainen tila, kartta ja ne säätimet, jotka oikeasti liiku
 > 🧰 **Vain Toolkit** — virallinen sovellus ei osaa tätä. Se vaikuttaa silti oikeaan leikkuriisi, mutta
 > vain silloin, kun Toolkit on käynnissä.
 
+## Järjestä sivu 🧩 🧰 *(v2.9)*
+
+**🔒 Asettelu** välilehtirivin oikeassa reunassa avaa Yleiskuva-välilehden lukituksen (ja omalla välilehdellään
+Kauko-ohjauksen), jotta voit järjestää sen. Jokainen sivun lataus alkaa lukittuna, joten mikään ei siirry vahingossa,
+ja sivulta poistuminen lukitsee sen uudelleen.
+
+- Vedä osiota sen **⠿**-kahvasta. Merkki näyttää, mihin se päätyy:
+  - **sininen viiva rivin poikki** — *Uusi rivi*: se saa siihen oman rivinsä;
+  - **oranssi viiva osion päällä** — *Sama sarake*: se pinoutuu kyseisen osion sarakkeeseen, sen ylä- tai alapuolelle;
+  - **oranssi ääriviiva**, jonka toisella sivulla on viiva — *Viereen*: uusi sarake sen viereen, sille puolelle
+    (enintään kolme saraketta rivissä).
+- Vedä **kahden sarakkeen välistä reunaa** asettaaksesi niiden leveydet ja osion **alareunaa** asettaaksesi sen
+  korkeuden (kaksoisnapsauta reunaa kumotaksesi muutoksen).
+- Asettelu tallennetaan Toolkitiin, joten jokainen selain näyttää saman sivun. Puhelin näyttää yhden sarakkeen samassa
+  järjestyksessä.
+- **Nollaa asettelu** (näkyy, kun lukitus on auki) palauttaa sivun alkuperäiseen asuunsa.
+
 ## Tilapalkki 🧰
 
 Tiivis palkki näytön yläreunassa, joka näkyy myös koko näytön kameran ja kartan päällä:
@@ -43,6 +60,10 @@ ei koskaan ruudukkoa), ja 🎯 **keskitä**, joka hyppää kartalla tähän leik
 - **Laivastotilassa** kojelauta on puu: yksi rivi leikkuria kohti, kullakin oma ▾ / ▸, reunusväri,
   💡 valo ja ruudut. Kojelauta-painike supistaa koko puun yhdeksi riviksi (montako
   leikkuria); rivin painike supistaa sen leikkurin pidettyihin ruutuihinsa.
+- **Ruudut täyttävät leveyden** *(v2.9)*, ja ruutu, jolla on enemmän kerrottavaa, saa enemmän tilaa.
+- **Tiivis** *(v2.9)*, Kojelauta-otsikon kytkin, näyttää yhden rivin ruutua kohden — sen otsikon ja arvon; ruudun
+  tiedot ovat sen vihjetekstissä. Puhelimet aloittavat Tiivis-tilassa, ja puhelin ja tietokone säilyttävät kumpikin oman
+  valintansa.
 
 Jos yhteys Lymow-pilveen on huonossa kunnossa, otsikko kertoo sen rehellisesti —
 ”yhdistetään uudelleen…” tai ”toinen sovellus käyttää tätä tiliä”, kun jokin muu on ottanut sen
@@ -156,9 +177,15 @@ tallennetaan oikein kummassakin tapauksessa.
 
 - Avatkaa sen **⚙️** ja valitkaa **virhe- tai varoituskoodit**, jotka teitä kiinnostavat (esimerkiksi *E44 — Puskuri jumissa*). Luettelo on sama vikaluettelo, jonka leikkuri raportoi, joten se ei koskaan poikkea. Painakaa **＋** lisätäksenne koodin, **✕** poistaaksenne sen ja sitten **Tallenna**.
 - Koodit ja merkin väri ovat **yleisiä — ne koskevat jokaista leikkuria**. Tämä on Laivastotila: jokaisen leikkurin viat näkyvät **reaaliajassa** yhdellä yhteisellä kartalla, ja jokainen merkki on **merkitty sen leikkurin nimellä**, joka sen aiheutti (viekää osoitin merkin päälle tai napauttakaa sitä nähdäksenne, mikä se on), joten päällekkäiset merkit eivät ole koskaan monitulkintaisia.
-- Vain viat, jotka tapahtuvat **sen jälkeen, kun kytkette päällyksen päälle**, merkitään — vanhempia vikoja ei merkitä takautuvasti. Sen sammuttaminen ja uudelleen kytkeminen aloittaa laskennan alusta.
-- Jos leikkurilla **ei ole aktiivista satelliittipaikannusta** vian tapahtumahetkellä — valmiustilassa, telakassa tai juuri kun se pysähtyi —, merkki käyttää kyseisen leikkurin **viimeisintä tunnettua sijaintia** ja merkitään **likimääräiseksi** (katkoviivareunus ja `~` nimiössä). Se ei koskaan keksi sijaintia.
-- Jokainen merkitty vika kirjataan myös **Tapahtumalokiin** leveys- ja pituusasteineen, joten merkit **palaavat uudelleenlatauksen jälkeen**.
+- Jokainen vika merkitään **siihen kohtaan, jossa leikkuri oli** vian sattuessa — samaan sijaintiin kuin sen karttakuvake
+  *(v2.9)*. Kun tuohon hetkeen ei liittynyt sijaintia, merkki käyttää leikkurin **viimeisintä tunnettua sijaintia** ja se
+  merkitään **likimääräiseksi** (katkoviivareunus ja `~` nimiössä). Se ei koskaan keksi sijaintia.
+- **Jokainen esiintymä merkitään** *(v2.9)*. Sama koodi samassa kohdassa yhdistyy yhdeksi merkiksi (**E16 ×3**, jokainen
+  kerta sen ponnahdusikkunassa); toinen kohta saa oman merkkinsä.
+- Vikoja merkitään siitä hetkestä alkaen, kun **kytket päällyksen päälle**; vanhempia vikoja ei merkitä takautuvasti.
+  Merkit **säilyvät uudelleenlatausten ja uudelleenkäynnistysten yli**, myös leikkureilla, joilla ei ole yhteyttä.
+- Laivastotilassa, kun RTK-tukiasemia on kaksi tai enemmän, merkit liikkuvat leikkurinsa alueiden mukana. Kartta, jolla
+  ei ole GPS-sijaintia, kertoo, miksi se ei voi merkitä vikoja, ja jos vikasyöte epäonnistuu, siitä kerrotaan.
 - Yksi **merkin väri** kaikille vioille, asetettu ⚙️-valikossa kuten muutkin kartan värit, ja tallennettu eri selainten välillä. Napauttakaa merkkiä nähdäksenne leikkurin, koodin, ajan ja tarkan sijainnin.
 
 ### Kartta muistaa, mihin sen jätit *(v1.47)*

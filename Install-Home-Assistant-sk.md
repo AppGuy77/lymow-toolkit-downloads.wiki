@@ -19,7 +19,7 @@ fungujú nonstop.
 
 > **Prechádzate z beta doplnku v2?** Beta repozitár sa uzatvára. Pridajte nižšie uvedený oficiálny repozitár, nainštalujte
 > z neho **Lymow Toolkit** a potom beta doplnok zastavte a odinštalujte. Je to samostatný doplnok s vlastnými dátami, takže
-> sa v tom oficiálnom raz prihláste — naraz nechajte bežať len jeden z nich (oba používajú hostiteľskú sieť na porte 8787).
+> sa v tom oficiálnom raz prihláste — naraz nechajte bežať len jeden z nich (oba používajú hostiteľskú sieť).
 
 ## 1. Pridajte repozitár
 
@@ -78,9 +78,10 @@ a 6-miestny kód. Potom pozrite **[Prvé spustenie a prihlásenie](First-Run-and
 
 - **Port 8787.** Aplikácia beží vo vlastnej sieti hostiteľa Home Assistant, takže čokoľvek vo vašej
   LAN sa dostane priamo na `http://<home-assistant-ip>:8787` — práve vďaka tomu funguje prístup z telefónu
-  hneď po inštalácii. Port môžete zmeniť na karte **Konfigurácia** aplikácie. Obraz kamery cez WiFi
-  pre počítač s Windowsom, ktorý prehliada na obyčajnej stránke `http://`, prechádza tou istou sieťou
-  na porte **8788** (UDP + TCP); na Home Assistant OS netreba nič otvárať.
+  hneď po inštalácii. Ak port 8787 už používa iná aplikácia, Toolkit použije nasledujúci voľný port, ponechá si ho a jeho
+  odkazy zobrazujú ten skutočný *(v2.9)*. Panel v Home Assistant dostane vlastný port od Supervisora. Obraz kamery cez WiFi
+  pre prehliadač na obyčajnej stránke `http://` prechádza tou istou sieťou na portoch **18788-18799** (UDP + TCP);
+  na Home Assistant OS netreba nič otvárať.
 - **Nechajte ju spustenú.** *Spustiť pri štarte* je predvolene zapnuté. Plánované kosenia a automatické
   obnovenie po poruche bežia z aplikácie, takže ak je zastavená, neprebehnú.
 - **Vaše údaje zostávajú.** Prihlásenie, nastavenia a zálohy máp sú v trvalom dátovom priečinku

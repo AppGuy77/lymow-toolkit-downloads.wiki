@@ -10,6 +10,22 @@ A fő képernyő: élő állapot, a térkép, és a vezérlők, amelyek tényleg
 > 🧰 **Csak a Toolkitben** – a hivatalos alkalmazás erre nem képes. Ez is a valódi fűnyírón hat, de
 > csak amíg a Toolkit fut.
 
+## Az oldal elrendezése 🧩 🧰 *(v2.9)*
+
+A lapsor jobb végén lévő **🔒 Elrendezés** feloldja az Áttekintést (és a saját lapján a Távirányítót), hogy
+elrendezhesse. Minden oldalbetöltés zárolva indul, így semmi sem mozdul el véletlenül, és az oldal elhagyásakor ismét zárolódik.
+
+- Húzzon el egy szakaszt a **⠿** fogantyújánál. A jelölő megmutatja, hová kerül:
+  - **kék vonal a sor teljes szélességében** — *Új sor*: ott saját sort kap;
+  - **narancssárga vonal egy szakaszon** — *Azonos oszlop*: annak a szakasznak az oszlopába kerül, fölé vagy alá;
+  - **narancssárga körvonal**, az egyik oldalán egy vonallal — *Mellé*: új oszlop mellette, azon az oldalon (soronként legfeljebb
+    három oszlop).
+- Húzza el a **két oszlop közötti szegélyt** a szélességük beállításához, egy szakasz **alsó szegélyét** pedig a magassága
+  beállításához (a szegélyre duplán kattintva visszavonhatja).
+- Az elrendezés a Toolkiten mentődik, így minden böngésző ugyanazt az oldalt mutatja. A telefon egy oszlopot mutat, ugyanabban
+  a sorrendben.
+- Az **Elrendezés visszaállítása** (feloldott állapotban látható) visszaállítja az oldalt az eredeti állapotába.
+
 ## Állapotsor 🧰
 
 Egy tömör sáv a tetején, amely a teljes képernyős kamerára és a térképre is ráúszik:
@@ -43,6 +59,10 @@ soha nem a rácsot), és a 🎯 **középre** gomb, amely a térképet erre a f�
 - **Flottamódban** a műszerfal egy fa: fűnyírónként egy sor, mindegyik saját ▾ / ▸ gombbal, keretszínnel,
   💡 lámpával és csempékkel. A Műszerfal gomb az egész fát egyetlen sorra csukja össze (hány fűnyíró);
   egy sor gombja azt a fűnyírót csukja össze a megtartott csempéire.
+- **A csempék kitöltik a szélességet** *(v2.9)*, és az a csempe, amelynek több mondanivalója van, több helyet kap.
+- A **Minimális** *(v2.9)*, a műszerfal fejlécében lévő kapcsoló, csempénként egy sort mutat — a címét és az értékét; a
+  csempe részletei a súgójában találhatók. A telefonok Minimális nézetben indulnak, és a telefon és a számítógép külön-külön
+  megőrzi a saját választását.
 
 Ha a Lymow felhőhöz fűződő kapcsolat nem megfelelő, a fejléc ezt őszintén kiírja – „újracsatlakozás…”, vagy „egy másik alkalmazás használja ezt a fiókot”, amikor valami más foglalta le azt az egyetlen kapcsolatot, amely a fiókjának engedélyezett (lásd **[Hibaelhárítás](Troubleshooting-hu)**).
 
@@ -113,9 +133,15 @@ A **📍 Jelölés hibánál** kapcsoló egy színes, megérinthető **jelölőt
 
 - Nyissa meg a **⚙️** menüjét, és válassza ki az Önt érdeklő **hiba- vagy figyelmeztetéskódokat** (például *E44 — Lökhárító beszorult*). A lista ugyanaz a hibakatalógus, amelyet a fűnyíró jelent, így soha nem tér el. A **＋** gombbal kódot ad hozzá, a **✕** gombbal eltávolít egyet, majd **Mentés**.
 - A kódok és a jelölő színe **globálisak — minden fűnyíróra vonatkoznak**. Ez a Flottamód: az egyes fűnyírók hibái **élőben** jelennek meg az egyetlen közös térképen, és minden jelölő **fel van címkézve azzal a fűnyíróval**, amelyik kiváltotta (vigye a mutatót egy jelölő fölé, vagy érintse meg, hogy lássa, melyik az), így az egymást átfedő jelölők soha nem többértelműek.
-- Csak azok a hibák kerülnek megjelölésre, amelyek **a réteg bekapcsolása után** történnek — a régebbi hibák visszamenőleg nem kerülnek felvitelre. Ha kikapcsolja, majd újra bekapcsolja, a számlálás elölről kezdődik.
-- Ha egy fűnyírónak a hiba bekövetkeztekor **nincs élő műholdas fixe** — tétlen, dokkolva, vagy éppen amikor megállt —, a jelölő az adott fűnyíró **utolsó ismert pozícióját** használja, és **hozzávetőlegesként** van megjelölve (szaggatott körvonal és egy `~` a címkén). Soha nem talál ki pozíciót.
-- Minden megjelölt hiba az **Eseménynaplóba** is bekerül a szélességi és hosszúsági fokával együtt, így a jelölők **újratöltés után visszatérnek**.
+- Minden hiba **ott kerül megjelölésre, ahol a fűnyíró volt**, amikor bekövetkezett — ugyanazon a pozíción, mint a térképikonja *(v2.9)*.
+  Ha abban a pillanatban nem érkezett pozíció, a jelölő a fűnyíró **utolsó ismert pozícióját** használja, és **hozzávetőlegesként**
+  van megjelölve (szaggatott körvonal és egy `~` a címkén). Soha nem talál ki pozíciót.
+- **Minden előfordulás megjelölésre kerül** *(v2.9)*. Ugyanaz a kód ugyanazon a helyen egyetlen jelölőbe kerül (**E16 ×3**, a
+  felugró ablakában minden időponttal); egy másik hely saját jelölőt kap.
+- A hibák attól a pillanattól kerülnek megjelölésre, amikor **bekapcsolja a réteget**; a régebbi hibák visszamenőleg nem kerülnek
+  felvitelre. A jelölők **újratöltés és újraindítás után is megmaradnak**, a nem csatlakoztatott fűnyírók esetében is.
+- Flottamódban, két vagy több RTK-bázis esetén a jelölők a fűnyírójuk zónáival együtt mozognak. A GPS-pozíció nélküli térkép
+  megmondja, miért nem tud jelölni, és ha a hibák lekérése meghiúsul, azt is jelzi.
 - Egyetlen **jelölőszín** minden hibához, a ⚙️ menüben beállítva, mint a többi térképszín, és böngészők között elmentve. Érintsen meg egy jelölőt a fűnyíró, a kód, az időpont és a pontos pozíció megtekintéséhez.
 
 ### A térkép megjegyzi, hol hagyta *(v1.47)*

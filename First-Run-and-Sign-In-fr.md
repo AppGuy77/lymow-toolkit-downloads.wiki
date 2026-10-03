@@ -21,6 +21,10 @@ Il existe **deux identifiants distincts**, et les confondre est la source de con
 
 Depuis un téléphone ou un autre ordinateur, utilisez `http://<IP-de-cet-ordinateur>:8787`.
 
+*(v2.9)* Si un autre programme utilise déjà le 8787, le Toolkit prend le port libre suivant (8788, 8789, puis 8792–8799) et
+le conserve dès lors ; les raccourcis, l'icône de la barre d'état système, le QR code pour le téléphone et **Réglages → Accès à distance**
+affichent le vrai lien.
+
 ## Étape 2 — Définir le mot de passe du tableau de bord
 
 Au premier lancement, il vous demande de créer un mot de passe. Choisissez-en un **solide** — c'est la seule

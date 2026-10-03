@@ -31,6 +31,15 @@ vadīt; atlaižot abas, pļāvējs uzreiz apstājas. **Viena kursorsvira** ir ap
 Gan **Vadība**, gan **Vadības pults izmērs** tiek saglabāti katram ierīces veidam, tāpēc izmaiņas tālrunī nekad neietekmē
 datoru.
 
+**Bulttaustiņi** *(v2.9)*. Datorā tastatūra vada tāpat kā kursorsvira: **↑** uz priekšu, **↓** atpakaļ, **←** un **→**
+pagriež, divi taustiņi kopā brauc pa loku, un, tos atlaižot, pļāvējs apstājas. Ātrums = **Maks. braukšanas ātrums**. Tāpat kā
+kursorsvira, tie darbojas tikai ar tiešraides attēlu un nekad tad, kad rakstāt laukā, kad fokusā ir slīdnis vai nolaižamais
+saraksts, kad ir atvērts dialoglodziņš vai kad turat Ctrl / Alt / ⌘. Ja pārslēdzat logus vai cilnes, kamēr taustiņš ir
+nospiests, pļāvējs apstājas.
+
+**Pazudis attēls atlaiž vadību** *(v2.9)*. Kad tiešā WiFi vai 4G attēls pazūd, kursorsvira un taustiņi uzreiz atlaiž
+vadību, un pļāvējs saņem vienu apturēšanas komandu.
+
 **Novēlots attēls pauzē braukšanu** *(v2.8.3)*. Ja kameras attēls atpaliek vairāk nekā par dažām sekundēm, braukšana un
 asmeņi gaida, līdz tas panāk, un ekrāns to paziņo — jūs nekad nebraucat pēc veca attēla.
 
@@ -88,10 +97,15 @@ Kamera straumē neatkarīgi no tā, vai pļāvējs ir jūsu mājas **Wi-Fi** tī
   mobilos datus. Tālrunī tas ir īss — **🛜** Wi-Fi tīklam, **4G** mobilajam tīklam — nevis gara rinda, kas agrāk aizskrēja pāri ekrāna malai *(v2.7.1)*.
 - **Ārpus mājām vai tad, kad tiešais savienojums neizveidojas, attēls nāk “caur Toolkit”** (v2.1.8): Toolkit
   paņem pļāvēja kameras attēlu jūsu mājas tīklā un pārraida to jums pa savu pieteikto savienojumu — caur
-  attālo saiti, Home Assistant un Nabu Casa. Drošās lapas to atkodē programmatūriski, un iPhone to atskaņo kā
-  Apple HLS. Windows dators, kas lapu atver ar vienkāršu `http://` (Home Assistant, Docker, Ubuntu vai Mac lokālajā
-  tīklā), Wi-Fi attēlam tā vietā izmanto pļāvēja tiešo savienojumu *(v2.8.6)* — pārraidītais attēls tur ir zaļš. Kad
-  relejs attēlu parādīt nevar, statuss precīzi pasaka, kāpēc.
+  attālo saiti, Home Assistant un Nabu Casa. Kad relejs attēlu parādīt nevar, statuss precīzi pasaka, kāpēc.
+- **Vienkāršā `http://` lapā** — Home Assistant jūsu tīklā vai `http://<address>:8787` — *(v2.9)* Windows
+  pārlūks un iPhone vai iPad atkodē Toolkit Wi-Fi attēlu ar paša Toolkit dekodētāju, kas darbojas pašā
+  lapā. Windows tam vajadzētu rādīt bez zaļā attēla, ko rada tā grafikas mikroshēma, un iPhone — tiešraidē, nevis
+  ar vairāku sekunžu nobīdi. Citi pārlūki tur to atskaņo tāpat kā līdz šim.
+- **Tālvadības Wi-Fi attēlam vajadzētu palikt tīram arī straujā kustībā** *(v2.9)*. Tas sākas caur Toolkit, kas ir
+  ātrs, tad pārslēdzas uz pļāvēja paša **tiešo Wi-Fi savienojumu**, tiklīdz tas izveidojas — ar to pašu aizkavi, nekad
+  caur mākoni. Ja tiešais savienojums nevar izveidoties, attēls paliek tāds pats, **Notikumu žurnāls** pasaka, kāpēc, un
+  šajā pārlūkā tas netiek mēģināts atkārtoti 30 minūtes.
 - Vadīkla **Kameras savienojums** (**Auto / Wi-Fi / 4G**) ļauj to piespiest. Atstājiet to **Auto**
   vai izvēlieties **4G**, ja jūsu pļāvējs vienmēr darbojas tikai mobilajā tīklā. Tā ir abos kameras skatos,
   pilnekrānā un pie katras režģa kameras — viens iestatījums katram pļāvējam, saglabāts serverī, tāpēc tas ir
@@ -201,6 +215,17 @@ Mehānisms nekad netiek pārvietots, kamēr pļaušana aktīvi notiek.
 
 **Izslēgts** aptur asmeņus un iziet no tālvadības — kamera turpina straumēt un
 kursorsvira paliek aktīva, tāpēc, to pakustinot, jūs uzreiz atgriežaties atpakaļ.
+
+### Rādīt kamerā *(v2.9)*
+
+**Tālvadība → Kameras opcijas → Rādīt kamerā**: noņemiet atzīmi no tā, ko nevēlaties redzēt attēlā — kartes slēdži,
+**Sākt · Uz staciju · Atcelt**, uzdevuma rinda, rādījumu josla, minikarte, kameras savienojuma pogas, gaismas poga.
+Tas **paliek paslēpts**; pieskāriens attēlam to neatgriež. Tas, kas paliek atzīmēts, joprojām pakāpeniski nozūd, kā
+aprakstīts tālāk. **Asmeņu pogas, ✕ Iziet un kļūmju ziņojumi ir redzami vienmēr**. Tālruņi un datori katrs patur savu
+izvēli.
+
+Kameras vadīklas ir **mazākas uz lieliem ekrāniem** *(v2.9)* — datora pilnekrāna kamerā apmēram par trešdaļu
+mazākas; tālruņos nekas nemainās.
 
 ### Vadīklu novākšana no ceļa *(v1.49)*
 

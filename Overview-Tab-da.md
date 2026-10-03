@@ -10,6 +10,22 @@ Din hovedskærm: livestatus, kortet og de knapper, der faktisk flytter plænekli
 > 🧰 **Kun i Toolkittet** — den officielle app kan ikke det her. Det virker stadig på din rigtige plæneklipper, men
 > kun mens Toolkittet kører.
 
+## Arrangér siden 🧩 🧰 *(v2.9)*
+
+**🔒 Layout**, yderst til højre i fanerækken, låser Oversigt op (og, på sin egen fane, Fjernstyring), så du kan
+arrangere den. Hver sideindlæsning starter låst, så intet flyttes ved en fejl, og når du forlader siden, låses den igen.
+
+- Træk en sektion i dens **⠿**-håndtag. Markøren viser, hvor den lander:
+  - en **blå linje hen over rækken** — *Ny række*: den får sin egen række dér;
+  - en **orange linje på en sektion** — *Samme kolonne*: den stables i sektionens kolonne, over eller under den;
+  - en **orange ramme** med en linje på den ene side — *Ved siden af*: en ny kolonne ved siden af den, på den side (op til tre
+    kolonner i en række).
+- Træk **kanten mellem to kolonner** for at indstille deres bredde, og en sektions **nederste kant** for at indstille dens højde
+  (dobbeltklik på den kant for at fortryde).
+- Layoutet gemmes i Toolkittet, så alle browsere viser den samme side. En telefon viser én kolonne i samme
+  rækkefølge.
+- **Nulstil layout** (vises, mens siden er låst op) sætter siden tilbage, som den var fra starten.
+
 ## Statuslinje 🧰
 
 En kompakt linje hen over toppen, som også lægger sig over kameraet i fuld skærm og kortet:
@@ -43,6 +59,9 @@ gitteret), og 🎯 **centrér**, som flytter kortet til denne plæneklipper. I f
 - **I flådetilstand** er dashboardet et træ: én række pr. plæneklipper, hver med sin egen ▾ / ▸, rammefarve,
   💡 lysknap og felter. Dashboard-knappen folder hele træet sammen til én linje (hvor mange
   plæneklippere); en rækkes knap folder den plæneklipper sammen til dens beholdte felter.
+- **Felterne fylder bredden** *(v2.9)*, og et felt med mere at sige får mere plads.
+- **Minimal** *(v2.9)*, kontakten i dashboardets overskrift, viser én linje pr. felt — dets titel og værdi; et felts
+  detaljer står i dets tip. Telefoner starter med Minimal, og en telefon og en computer beholder hver deres eget valg.
 
 Er forbindelsen til Lymow-skyen utilfreds, siger toppen det ærligt —
 „tilslutter igen…“, eller „en anden app bruger denne konto“, når noget andet har overtaget den
@@ -153,9 +172,15 @@ korrekt uanset hvad.
 
 - Åbn dens **⚙️**, og vælg de **fejl- eller advarselskoder**, du er interesseret i (for eksempel *E44 — Kofanger blokeret*). Listen er det samme fejlkatalog, som plæneklipperen rapporterer, så den afviger aldrig. Tryk på **＋** for at tilføje en kode, **✕** for at fjerne en, og derefter **Gem**.
 - Koderne og markørfarven er **globale — de gælder for hver plæneklipper**. Dette er Flådetilstand: hver plæneklippers fejl vises **live** på det ene fælles kort, og hver markør er **mærket med den plæneklipper**, der udløste den (hold musen over en markør, eller tryk på den, for at se hvilken), så overlappende markører aldrig er tvetydige.
-- Kun fejl, der opstår **efter, at du slår overlejringen til**, markeres — der er ingen tilbagevirkende markering af ældre fejl. Slår du den fra og til igen, starter tællingen forfra.
-- Hvis en plæneklipper **ikke har et aktivt satellitfix** i det øjeblik, fejlen opstår — inaktiv, dokket eller lige da den stoppede — bruger markøren plæneklipperens **sidste kendte position** og markeres som **omtrentlig** (en stiplet kant og et `~` på mærkaten). Den opfinder aldrig en position.
-- Hver markeret fejl skrives også til **Hændelsesloggen** med sin breddegrad og længdegrad, så markørerne **kommer tilbage efter en genindlæsning**.
+- Hver fejl markeres **der, hvor plæneklipperen var**, da den opstod — samme position som dens kortikon *(v2.9)*. Når
+  det øjeblik ikke havde nogen position, bruger markøren plæneklipperens **sidste kendte position** og markeres som **omtrentlig**
+  (en stiplet kant og et `~` på mærkaten). Den opfinder aldrig en position.
+- **Hver forekomst markeres** *(v2.9)*. Samme kode på samme sted samles i én markør (**E16 ×3**, hver gang i dens
+  popup); et andet sted får sin egen markør.
+- Fejl markeres fra det øjeblik, du **slår overlejringen til**; der er ingen tilbagevirkende markering af ældre fejl. Markørerne
+  **bliver ved efter genindlæsninger og genstarter**, også for plæneklippere, der ikke er forbundet.
+- I flådetilstand med to eller flere RTK-baser flytter markørerne sig med deres plæneklippers zoner. Et kort uden GPS-position fortæller, hvorfor
+  det ikke kan markere, og et fejlfeed, der svigter, siger det.
 - Én **markørfarve** for alle fejl, indstillet i ⚙️ ligesom de andre kortfarver og gemt på tværs af browsere. Tryk på en markør for at se plæneklipperen, koden, tidspunktet og den nøjagtige position.
 
 ### Kortet husker, hvor du slap *(v1.47)*

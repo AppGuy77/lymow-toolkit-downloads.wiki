@@ -19,7 +19,7 @@ töötavad ööpäev läbi.
 
 > **Tuled v2 Beeta lisandmoodulilt?** Beetahoidla suletakse. Lisa allolev ametlik hoidla, paigalda sealt
 > **Lymow Toolkit**, seejärel peata ja eemalda beeta-lisandmoodul. See on eraldi lisandmoodul oma andmetega, seega
-> logi ametliku sees korra sisse — käivita korraga ainult üks kahest (mõlemad kasutavad hosti võrku pordil 8787).
+> logi ametliku sees korra sisse — käivita korraga ainult üks kahest (mõlemad kasutavad hosti võrku).
 
 ## 1. Lisa hoidla
 
@@ -78,9 +78,10 @@ täpselt nagu varem ja sul läheb seda ikka vaja ühe asja jaoks: telefoni QR-li
 
 - **Port 8787.** Rakendus töötab Home Assistanti hosti enda võrgus, nii et kõik sinu
   kohtvõrgus pääseb otse aadressile `http://<home-assistant-ip>:8787` — just see paneb telefonist ligipääsu
-  kohe tööle. Porti saad muuta rakenduse vahekaardil **Seadistus**. WiFi-kaamera pilt
-  Windowsi arvutile, mis sirvib tavalisel `http://` lehel, liigub samas võrgus üle
-  pordi **8788** (UDP + TCP); Home Assistant OS-is pole midagi avada vaja.
+  kohe tööle. Kui mõni teine rakendus juba kasutab porti 8787, võtab Toolkit järgmise vaba pordi ja jätab selle endale ning
+  selle lingid näitavad tegelikku porti *(v2.9)*. Home Assistanti paneel saab oma pordi Supervisorilt. WiFi-kaamera
+  pilt brauserile, mis on tavalisel `http://` lehel, liigub samas võrgus üle portide **18788-18799** (UDP + TCP);
+  Home Assistant OS-is pole midagi avada vaja.
 - **Jäta see käima.** *Käivita alglaadimisel* on vaikimisi sees. Ajastatud niitmised ja rikete
   automaatne taastumine töötavad rakendusest, nii et kui see on peatatud, siis neid ei toimu.
 - **Sinu andmed säilivad.** Sisselogimine, seaded ja kaardi varukoopiad elavad rakenduse püsivas

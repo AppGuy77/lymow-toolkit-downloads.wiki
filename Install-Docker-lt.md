@@ -22,8 +22,8 @@ problema.
 konfigūracija Linux/NAS/Pi sistemose, nes ten Docker tiltinis tinklas dažnai neperduoda paskelbto prievado
 likusiam jūsų vietiniam tinklui, ir gaunate klasikinį simptomą „veikia per `localhost`, bet atmeta iš telefono“.
 Docker Desktop (Mac/Windows) aplinkoje host režimas veikia tik per localhost, todėl ten naudojamas
-`docker-compose.desktop.yml`, kuris tinkamai paskelbia 8787 prievadą (ir 8788, UDP + TCP, WiFi kameros
-vaizdui kituose jūsų tinklo kompiuteriuose).
+`docker-compose.desktop.yml`, kuris valdymo skydelį paskelbia pirmame laisvame 8787-8789 prievade, o WiFi kameros
+vaizdą kitiems jūsų tinklo kompiuteriams — 18788-18799 prievaduose, UDP + TCP *(v2.9)*.
 
 Patarimas, kad nereikėtų kaskart rašyti `-f`:
 ```bash
@@ -99,17 +99,20 @@ Eikite per šiuos žingsnius iš eilės. `0B / 0B` prie NET I/O `docker stats` i
    ```
 3. **Užkarda** —
    - Linux: `sudo ufw status verbose`; jei 8787 neleidžiamas,
-     `sudo ufw allow 8787/tcp && sudo ufw allow 8788 && sudo ufw reload`
-     (8788, UDP + TCP, perduoda WiFi kameros vaizdą naršyklėms kituose jūsų tinklo kompiuteriuose)
-   - Windows: leiskite įeinantį TCP 8787 ir UDP + TCP 8788 (patvirtinkite Docker užklausas arba administratoriaus PowerShell lange:
-     `New-NetFirewallRule -DisplayName "Lymow 8787" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 8787`
-     `New-NetFirewallRule -DisplayName "Lymow camera 8788" -Direction Inbound -Action Allow -Protocol UDP -LocalPort 8788`
-     `New-NetFirewallRule -DisplayName "Lymow camera 8788" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 8788`)
+     `sudo ufw allow 8787:8789/tcp && sudo ufw allow 8792:8799/tcp && sudo ufw allow 18788:18799/tcp && sudo ufw allow 18788:18799/udp && sudo ufw reload`
+     (valdymo skydelis: 8787 arba kitas laisvas prievadas; 18788-18799, UDP + TCP, perduoda WiFi kameros vaizdą naršyklėms
+     kituose jūsų tinklo kompiuteriuose)
+   - Windows: leiskite įeinantį TCP 8787-8789 ir 8792-8799 bei UDP + TCP 18788-18799 (patvirtinkite Docker užklausas arba
+     administratoriaus PowerShell lange:
+     `New-NetFirewallRule -DisplayName "Lymow Toolkit" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 8787-8789,8792-8799`
+     `New-NetFirewallRule -DisplayName "Lymow Toolkit camera" -Direction Inbound -Action Allow -Protocol UDP -LocalPort 18788-18799`
+     `New-NetFirewallRule -DisplayName "Lymow Toolkit camera" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 18788-18799`)
    - macOS: patvirtinkite užklausą arba System Settings → Network → Firewall.
 4. **Teisingas IP?** `ip addr` / `hostname -I` (Linux), `ipconfig` (Windows) arba System Settings →
    Wi-Fi → Details (macOS). Tada naršyklėje atidarykite `http://<that-IP>:8787`.
-5. **Prievadas jau užimtas?** Docker Desktop aplinkoje redaguokite `docker-compose.desktop.yml` ir pakeiskite
-   kairįjį skaičių, pvz., `- "8888:8787"`, tada naudokite `http://localhost:8888`.
+5. **Prievadas jau užimtas?** *(v2.9)* Docker Desktop aplinkoje compose failas paskelbia 8787-8789, o Docker paima pirmąjį
+   laisvą; Toolkit rodo nuorodą, kuria jį pasiekė jūsų naršyklė. Norėdami naudoti kitą prievadą, pakeiskite kairiuosius skaičius, pvz.,
+   `- "8888:8787"`, tada naudokite `http://localhost:8888`.
 
 ## Automatiniai atnaujinimai
 

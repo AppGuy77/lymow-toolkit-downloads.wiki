@@ -19,6 +19,10 @@ Der er **to forskellige logins**, og at blande dem sammen er den mest almindelig
 
 Fra en telefon eller en anden computer bruger du `http://<that-computer's-IP>:8787`.
 
+*(v2.9)* Hvis et andet program allerede bruger 8787, tager Toolkittet den næste ledige port (8788, 8789, derefter 8792–8799) og
+beholder den fremover; genvejene, ikonet i proceslinjen, telefonens QR-kode og **Indstillinger → Fjernadgang** viser det rigtige
+link.
+
 ## Trin 2 — Sæt din adgangskode til dashboardet
 
 Ved første start beder det dig om at oprette en adgangskode. Vælg en **stærk** en — det er det eneste, der står mellem din plæneklipper og enhver anden, der kan nå den adresse, og det er også det, der beskytter linket til adgang hjemmefra, hvis du slår det til senere.

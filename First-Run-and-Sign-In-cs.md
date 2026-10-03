@@ -21,6 +21,10 @@ Existují **dvě samostatná přihlášení** a jejich záměna je nejčastějš
 
 Z telefonu nebo jiného počítače použijte `http://<that-computer's-IP>:8787`.
 
+*(v2.9)* Pokud port 8787 už používá jiný program, Toolkit vezme další volný port (8788, 8789, pak 8792–8799) a
+od té doby si ho ponechá; zástupci, ikona v oznamovací oblasti, QR kód pro telefon i **Nastavení → Vzdálený přístup** ukazují
+skutečný odkaz.
+
 ## Krok 2 — Nastavte heslo k dashboardu
 
 Při prvním spuštění vás požádá o vytvoření hesla. Zvolte **silné** — je to jediná

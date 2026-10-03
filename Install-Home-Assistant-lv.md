@@ -19,7 +19,7 @@ strādā visu diennakti.
 
 > **Nākat no v2 Beta papildinājuma?** Beta repozitorijs tiek slēgts. Pievienojiet zemāk norādīto oficiālo repozitoriju, instalējiet
 > no tā **Lymow Toolkit**, pēc tam apturiet un atinstalējiet beta papildinājumu. Tas ir atsevišķs papildinājums ar saviem datiem, tāpēc
-> vienreiz pierakstieties oficiālajā — vienlaikus darbiniet tikai vienu no abiem (abi izmanto resursdatora tīklu portā 8787).
+> vienreiz pierakstieties oficiālajā — vienlaikus darbiniet tikai vienu no abiem (abi izmanto resursdatora tīklu).
 
 ## 1. Pievienojiet repozitoriju
 
@@ -78,9 +78,10 @@ paroli, kā arī 6 ciparu kodu. Pēc tam skatiet **[Pirmā palaišana un pieraks
 
 - **Ports 8787.** Lietotne darbojas paša Home Assistant resursdatora tīklā, tāpēc jebkas jūsu
   lokālajā tīklā var tieši sasniegt `http://<home-assistant-ip>:8787` — tieši tāpēc piekļuve no tālruņa
-  strādā uzreiz. Portu var mainīt lietotnes cilnē **Configuration**. WiFi kameras attēls
-  Windows datoram, kas lapu atver ar vienkāršu `http://`, iet pa to pašu tīklu portā
-  **8788** (UDP + TCP); Home Assistant OS nekas nav jāatver.
+  strādā uzreiz. Ja 8787 jau izmanto cita lietotne, Toolkit paņem nākamo brīvo portu un to patur, un tā saites
+  rāda īsto portu *(v2.9)*. Home Assistant panelis savu portu saņem no Supervisor. WiFi kameras attēls
+  pārlūkam, kas lapu atver ar vienkāršu `http://`, iet pa to pašu tīklu portos **18788-18799** (UDP + TCP);
+  Home Assistant OS nekas nav jāatver.
 - **Atstājiet to palaistu.** *Start on boot* pēc noklusējuma ir ieslēgts. Plānotās pļaušanas un kļūmju
   automātiskā atkopšana darbojas no lietotnes, tāpēc, ja tā ir apturēta, tās nenotiek.
 - **Jūsu dati saglabājas.** Pieteikšanās dati, iestatījumi un kartes rezerves kopijas atrodas lietotnes pastāvīgajā

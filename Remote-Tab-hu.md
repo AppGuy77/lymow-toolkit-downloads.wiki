@@ -30,6 +30,14 @@ vezet; ha mindkettőt elengedi, a fűnyíró azonnal megáll. Az **Egy joystick*
 A **Vezérlés** és a **Vezérlő mérete** is eszköztípusonként mentődik, így a telefonon végzett módosítás soha nem változtat
 a számítógépen.
 
+**Nyílbillentyűk** *(v2.9)*. Számítógépen a billentyűzet úgy vezet, mint a joystick: **↑** előre, **↓** hátra, **←** és **→**
+kanyarodik, két billentyű együtt ívben halad, elengedésükkor pedig a fűnyíró megáll. Sebesség = **Maximális haladási sebesség**. A joystickhoz
+hasonlóan csak élő képpel működnek, és soha nem működnek, amíg egy mezőbe gépel, egy csúszka vagy legördülő lista van fókuszban, egy
+párbeszédablak nyitva van, vagy lenyomva tartja a Ctrl / Alt / ⌘ billentyűt. Ha egy billentyű lenyomva tartása közben ablakot vagy lapot vált, a fűnyíró megáll.
+
+**A megszakadt kép elengedi a vezérlést** *(v2.9)*. Ha egy közvetlen WiFi-s vagy 4G-s kép megszakad, a joystick és a billentyűk azonnal
+elengednek, és a fűnyíró egyetlen leállítási parancsot kap.
+
 **A késve érkező kép szünetelteti a vezetést** *(v2.8.3)*. Ha a kamerakép néhány másodpercnél többet késik, a vezetés és
 a kések várnak, amíg be nem hozza a lemaradást, és ezt a képernyő ki is írja — soha nem vezet régi kép alapján.
 
@@ -87,11 +95,16 @@ A kamera akkor is közvetít, ha a fűnyíró az otthoni **Wi-Fi**-n van, és ak
 - Az állapot **mindig megmutatja, éppen melyiken van**, így tudja, mikor költ mobiladatot. Telefonon ez rövid – **🛜** a Wi-Fi-hez, **4G** a mobilhálózathoz –, nem pedig egy hosszú sor, amely korábban lefutott a képernyő széléről *(v2.7.1)*.
 - **Otthonról távol, vagy ha a közvetlen kapcsolat nem jön létre, a kép „a Toolkiten keresztül” érkezik**
   (v2.1.8): a Toolkit lekéri a fűnyíró kameráját az otthoni hálózaton, és a saját bejelentkezett kapcsolatán
-  továbbítja Önnek — az otthonon kívüli hivatkozáson, a Home Assistanton és a Nabu Casa szolgáltatáson keresztül. A
-  biztonságos oldalak szoftveresen dekódolják, az iPhone-ok pedig Apple HLS-ként játsszák le. Egy sima `http://` oldalon
-  böngésző Windows PC (Home Assistant, Docker, Ubuntu vagy Mac a helyi hálózaton) ehelyett a fűnyíró közvetlen
-  kapcsolatát használja a Wi-Fi-hez *(v2.8.6)* — ott a továbbított kép zölden jelenik meg. Ha a relé nem tud képet
-  mutatni, az állapot pontosan megmondja, miért.
+  továbbítja Önnek — az otthonon kívüli hivatkozáson, a Home Assistanton és a Nabu Casa szolgáltatáson keresztül. Ha a relé
+  nem tud képet mutatni, az állapot pontosan megmondja, miért.
+- **Sima `http://` oldalon** — a hálózatán lévő Home Assistantban vagy a `http://<address>:8787` címen — *(v2.9)* a Windows-os
+  böngésző, valamint az iPhone és az iPad a Toolkit Wi-Fi-képét a Toolkit saját, az oldalon belül futó dekóderével dekódolja.
+  A Windowsnak a grafikus chipje okozta zöld kép nélkül kellene megjelenítenie, az iPhone-nak pedig élőben, másodperces késés
+  helyett. Az ottani többi böngésző ugyanúgy játssza le, mint korábban.
+- **A Távirányító Wi-Fi-képének gyors mozgásnál is tisztának kellene maradnia** *(v2.9)*. A Toolkiten keresztül indul, ami
+  gyors, majd átvált a fűnyíró saját **közvetlen Wi-Fi-kapcsolatára**, amint az létrejön — ugyanakkora késéssel, soha nem a
+  felhőn keresztül. Ha a közvetlen kapcsolat nem jön létre, a kép marad, ahogy volt, az **Eseménynapló** megmondja, miért, és
+  azon a böngészőn 30 percig nem próbálkozik újra.
 - A **Kamerakapcsolat** vezérlővel (**Auto / Wi-Fi / 4G**) kikényszerítheti. Hagyja **Auto** állásban,
   vagy válassza a **4G**-t, ha a fűnyírója mindig csak mobilhálózaton fut. Mindkét kameranézetben, teljes
   képernyőn és a rács minden kameráján ott van — fűnyírónként egy beállítás, a szerveren mentve, így minden
@@ -185,6 +198,16 @@ A kézi vezetés már nem jelenti a kép elhagyását. Ennek a lapnak a teljes k
 A **v1.50.2-től** a vágásmagasság-csúszka **követi a fűnyíró állapotát** – azt a nyírási, átjáró- vagy dokkolt magasságot mutatja, amelyet a fűnyíró ténylegesen használ, és a fűnyírón beállításra kerül, amikor a távoli kamera elindul. Egy opcionális **Távirányító-beállítások megjegyzése** kapcsoló ehelyett az itt utoljára alkalmazott magasságot használja. A vágóegység soha nem mozdul, amíg egy nyírás aktívan fut.
 
 A **Ki** leállítja a késeket, és kilép a távirányításból – a kamera tovább közvetít, és a botkormány élő marad, így azt megmozdítva azonnal visszatér az irányításba.
+
+### Megjelenítés a kamerán *(v2.9)*
+
+**Távirányító → Kamerabeállítások → Megjelenítés a kamerán**: vegye ki a pipát abból, amit nem szeretne látni a képen — a
+térképkapcsolók, az **Indítás · Dokkolás · Mégse**, a feladat sora, az adatsáv, a minitérkép, a kamerakapcsolat-gombok, a lámpagomb.
+Ez **rejtve marad**; a képre koppintás nem hozza vissza. Ami bepipálva marad, az továbbra is elhalványul az alább leírtak szerint. A
+**késgombok, a ✕ Kilépés és a hibaüzenetek mindig látszanak**. A telefonok és a számítógépek külön-külön megőrzik a saját választásukat.
+
+A kameravezérlők **nagy képernyőn kisebbek** *(v2.9)* — számítógép teljes képernyős kameraképén nagyjából harmadával kisebbek;
+a telefonokon nem változnak.
 
 ### A vezérlők eltüntetése *(v1.49)*
 

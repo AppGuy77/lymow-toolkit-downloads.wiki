@@ -10,6 +10,22 @@ La tua schermata principale: stato in tempo reale, la mappa e i comandi che muov
 > 🧰 **Solo Toolkit** — l'app ufficiale non può farlo. Agisce comunque sul tuo robot vero, ma
 > solo mentre il Toolkit è in esecuzione.
 
+## Disponi la pagina 🧩 🧰 *(v2.9)*
+
+**🔒 Layout**, all'estremità destra della riga delle schede, sblocca la Panoramica (e, nella sua scheda, il Controllo remoto) così
+puoi disporla. Ogni caricamento della pagina parte bloccato, così niente si sposta per errore, e uscire dalla pagina la blocca di nuovo.
+
+- Trascina una sezione dalla sua maniglia **⠿**. L'indicatore mostra dove verrà collocata:
+  - una **linea blu attraverso la riga** — *Nuova riga*: lì ottiene una riga tutta sua;
+  - una **linea arancione su una sezione** — *Stessa colonna*: si impila nella colonna di quella sezione, sopra o sotto di essa;
+  - un **contorno arancione** con una linea su un lato — *Accanto*: una nuova colonna accanto a essa, da quel lato (fino a tre
+    colonne in una riga).
+- Trascina il **bordo tra due colonne** per impostarne la larghezza, e il **bordo inferiore** di una sezione per impostarne l'altezza
+  (fai doppio clic su quel bordo per annullare).
+- Il layout viene salvato sul Toolkit, così ogni browser mostra la stessa pagina. Un telefono mostra una sola colonna, nello stesso
+  ordine.
+- **Ripristina layout** (visibile mentre è sbloccato) riporta la pagina com'era in origine.
+
 ## Barra di stato 🧰
 
 Una barra compatta in alto, che compare anche sopra la telecamera a schermo intero e sopra la mappa:
@@ -43,6 +59,9 @@ la griglia), e 🎯 **centra**, che porta la mappa su questo robot. In modalità
 - **In modalità flotta** la dashboard è un albero: una riga per robot, ciascuna con i propri ▾ / ▸, colore del
   bordo, 💡 luce e riquadri. Il pulsante Dashboard riduce tutto l'albero a una sola riga (quanti
   robot); il pulsante di una riga riduce quel robot ai suoi riquadri tenuti.
+- **I riquadri riempiono la larghezza** *(v2.9)*, e un riquadro con più cose da dire ottiene più spazio.
+- **Minimale** *(v2.9)*, l'interruttore nell'intestazione della dashboard, mostra una riga per riquadro — il suo titolo e il valore; i
+  dettagli di un riquadro sono nel suo suggerimento. I telefoni partono in Minimale, e un telefono e un computer mantengono ciascuno la propria scelta.
 
 Se la connessione al cloud Lymow non è in salute, l'intestazione lo dice con onestà —
 «riconnessione in corso…», oppure «un'altra app sta usando questo account» quando qualcos'altro si è preso
@@ -153,9 +172,15 @@ L'interruttore **📍 Marcatura su errore** colloca un **marcatore colorato e to
 
 - Apra il suo **⚙️** e scelga i **codici di errore o di avviso** che le interessano (per esempio *E44 — Paraurti bloccato*). L'elenco è lo stesso catalogo di guasti che il robot segnala, quindi non diverge mai. Prema **＋** per aggiungere un codice, **✕** per rimuoverne uno, poi **Salva**.
 - I codici e il colore del marcatore sono **globali — si applicano a ogni robot**. Questa è la Modalità flotta: i guasti di ogni robot compaiono **in tempo reale** sull'unica mappa condivisa, e ogni marcatore è **etichettato con il robot** che lo ha generato (passi il puntatore su un marcatore, o lo tocchi, per vedere quale sia), così i marcatori sovrapposti non sono mai ambigui.
-- Vengono marcati solo i guasti che si verificano **dopo aver attivato l'overlay** — non c'è marcatura retroattiva dei guasti più vecchi. Disattivarlo e riattivarlo azzera il conteggio.
-- Se un robot **non ha una posizione satellitare attiva** nel momento in cui si verifica il guasto — inattivo, alla base o proprio mentre si è fermato —, il marcatore usa l'**ultima posizione nota** di quel robot ed è contrassegnato come **approssimativo** (un contorno tratteggiato e una `~` sull'etichetta). Non inventa mai una posizione.
-- Ogni guasto marcato viene anche registrato nel **Registro eventi** con la sua latitudine e longitudine, così i marcatori **ricompaiono dopo un ricaricamento**.
+- Ogni guasto viene marcato **dove si trovava il robot** quando si è verificato — la stessa posizione della sua icona sulla mappa *(v2.9)*.
+  Quando quel momento non riportava alcuna posizione, il marcatore usa l'**ultima posizione nota** del robot ed è contrassegnato come
+  **approssimativo** (un contorno tratteggiato e una `~` sull'etichetta). Non inventa mai una posizione.
+- **Ogni occorrenza viene marcata** *(v2.9)*. Lo stesso codice nello stesso punto si unisce in un solo marcatore (**E16 ×3**, con ogni
+  orario nel suo popup); un altro punto riceve il proprio marcatore.
+- I guasti vengono marcati dal momento in cui **attivi l'overlay**; non c'è marcatura retroattiva dei guasti più vecchi. I marcatori
+  **restano dopo ricaricamenti e riavvii**, anche per i robot che non sono connessi.
+- In Modalità flotta con due o più basi RTK, i marcatori si spostano con le zone del loro robot. Una mappa senza posizione GPS dice
+  perché non può marcare, e se il flusso dei guasti non funziona lo segnala.
 - Un unico **colore del marcatore** per tutti i guasti, impostato nel ⚙️ come gli altri colori della mappa, e salvato tra i browser. Tocchi un marcatore per vedere il robot, il codice, l'ora e la posizione esatta.
 
 ### La mappa ricorda dove l'hai lasciata *(v1.47)*

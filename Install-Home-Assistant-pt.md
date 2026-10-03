@@ -19,7 +19,7 @@ a funcionar 24 horas por dia.
 
 > **Vem do add-on da Beta v2?** O repositório beta está a fechar. Adicione o repositório oficial abaixo, instale
 > **Lymow Toolkit** a partir dele e depois pare e desinstale o add-on beta. É um add-on separado, com os seus próprios dados, por isso
-> inicie sessão uma vez dentro do oficial — execute só um dos dois de cada vez (ambos usam a rede do anfitrião na porta 8787).
+> inicie sessão uma vez dentro do oficial — execute só um dos dois de cada vez (ambos usam a rede do anfitrião).
 
 ## 1. Adicionar o repositório
 
@@ -78,9 +78,10 @@ termina por si só. Sem copiar/colar. Para a Apple, use o e-mail e a palavra-pas
 
 - **Porta 8787.** A aplicação corre na própria rede do anfitrião Home Assistant, pelo que qualquer dispositivo na sua
   rede local pode aceder diretamente a `http://<home-assistant-ip>:8787` — é isso que faz o acesso pelo telemóvel
-  funcionar logo à partida. Pode alterar a porta no separador **Configuration** da aplicação. A imagem da câmara
-  por WiFi para um PC Windows que navegue numa página `http://` simples atravessa a mesma rede na porta
-  **8788** (UDP + TCP); no Home Assistant OS não há nada para abrir.
+  funcionar logo à partida. Se outra aplicação já usar a 8787, o Toolkit fica com a próxima porta livre e mantém-na, e os
+  seus endereços mostram a porta real *(v2.9)*. O painel do Home Assistant recebe a sua própria porta do Supervisor. A imagem
+  da câmara por WiFi para um navegador numa página `http://` simples atravessa a mesma rede nas portas **18788-18799**
+  (UDP + TCP); no Home Assistant OS não há nada para abrir.
 - **Deixe-a iniciada.** *Start on boot* está ativado por predefinição. Os cortes agendados e a recuperação
   automática de erros correm a partir da aplicação, por isso, se estiver parada, não acontecem.
 - **Os seus dados persistem.** O início de sessão, as definições e as cópias de segurança do mapa ficam na pasta de dados

@@ -31,6 +31,14 @@ l'altra continua a guidare; se le rilasci entrambe il robot si ferma subito. **U
 predefinita con un mouse). Sia **Comandi** sia **Dimensione joystick** vengono salvati per ogni tipo di dispositivo, così una
 modifica sul telefono non cambia mai il computer.
 
+**Tasti freccia** *(v2.9)*. Su un computer la tastiera guida come il joystick: **↑** avanti, **↓** indietro, **←** e **→**
+sterzano, due tasti insieme guidano in curva, e quando li rilasci il robot si ferma. Velocità = **Velocità di guida massima**. Come il
+joystick funzionano solo con un'immagine dal vivo, e mai mentre scrivi in un campo, hai un cursore o un menu a discesa selezionato, hai
+una finestra di dialogo aperta o tieni premuto Ctrl / Alt / ⌘. Cambiare finestra o scheda mentre tieni premuto un tasto ferma il robot.
+
+**Un'immagine persa rilascia i comandi** *(v2.9)*. Quando un'immagine WiFi diretta o 4G si interrompe, il joystick e i tasti si
+rilasciano subito e il robot riceve un solo comando di arresto.
+
 **Un'immagine in ritardo mette in pausa la guida** *(v2.8.3)*. Se l'immagine della telecamera resta indietro di più di qualche
 secondo, la guida e le lame aspettano che si rimetta in pari, e lo schermo lo dice — non guidi mai su un'immagine vecchia.
 
@@ -89,11 +97,16 @@ La telecamera trasmette sia quando il robot è sul **Wi-Fi** di casa sia quando 
   di una lunga riga che prima usciva dal bordo dello schermo *(v2.7.1)*.
 - **Da fuori casa, o quando il collegamento diretto non si forma, l'immagine arriva «tramite Toolkit»** (v2.1.8): il
   Toolkit preleva la telecamera del robot sulla tua rete di casa e te la ritrasmette sulla propria connessione
-  già autenticata — attraverso il collegamento da fuori casa, Home Assistant e Nabu Casa. Le pagine sicure la
-  decodificano via software e gli iPhone la riproducono come Apple HLS. Un PC Windows su una pagina `http://`
-  semplice (Home Assistant, Docker, Ubuntu o Mac sulla LAN) usa invece il collegamento diretto del robot per il Wi-Fi
-  *(v2.8.6)* — lì l'immagine ritrasmessa appare verde. Quando il relay non riesce a mostrare un'immagine, lo stato
-  dice esattamente perché.
+  già autenticata — attraverso il collegamento da fuori casa, Home Assistant e Nabu Casa. Quando il relay non riesce a
+  mostrare un'immagine, lo stato dice esattamente perché.
+- **Su una pagina `http://` semplice** — Home Assistant sulla tua rete, o `http://<address>:8787` — *(v2.9)* un browser
+  Windows e un iPhone o iPad decodificano l'immagine Wi-Fi del Toolkit con il decoder del Toolkit stesso, che gira dentro
+  la pagina. Windows dovrebbe mostrarla senza l'immagine verde prodotta dal suo chip grafico, e l'iPhone dovrebbe mostrarla
+  dal vivo invece che con secondi di ritardo. Gli altri browser lì la riproducono come prima.
+- **L'immagine Wi-Fi del Controllo remoto dovrebbe restare pulita nei movimenti rapidi** *(v2.9)*. Parte attraverso il Toolkit,
+  che è veloce, poi passa al **collegamento Wi-Fi diretto** del robot appena questo si connette — con lo stesso ritardo, mai
+  attraverso il cloud. Se il collegamento diretto non riesce a connettersi, l'immagine resta com'era, il **Registro eventi** dice
+  perché, e su quel browser non viene ritentato per 30 minuti.
 - Un controllo **Collegamento telecamera** (**Auto / Wi-Fi / 4G**) ti permette di forzarlo. Lascialo su **Auto**,
   oppure scegli **4G** se il tuo robot funziona sempre e solo in rete cellulare. È presente su entrambe le viste
   della telecamera, a schermo intero e su ogni telecamera della griglia — un'impostazione per robot, salvata sul
@@ -205,6 +218,17 @@ piatto non viene mai mosso mentre un taglio è in corso.
 
 **Off** ferma le lame ed esce dal controllo remoto — la telecamera continua a trasmettere e il
 joystick resta attivo, quindi muovendolo rientri subito.
+
+### Mostra sulla telecamera *(v2.9)*
+
+**Controllo remoto → Opzioni telecamera → Mostra sulla telecamera**: togli la spunta a ciò che non vuoi sull'immagine — gli
+interruttori della mappa, **Avvia · Base · Annulla**, la riga attività, la barra delle letture, la minimappa, i pulsanti Collegamento
+telecamera, il pulsante luce. **Resta nascosto**; un tocco sull'immagine non lo riporta. Ciò che resta spuntato svanisce comunque come
+descritto sotto. I **pulsanti delle lame, ✕ Esci e i messaggi di guasto sono sempre visibili**. Telefoni e computer mantengono ciascuno
+la propria scelta.
+
+I comandi della telecamera sono **più piccoli sui grandi schermi** *(v2.9)* — circa un terzo più piccoli sulla telecamera a schermo
+intero di un computer; i telefoni restano invariati.
 
 ### Togliere i comandi di mezzo *(v1.49)*
 

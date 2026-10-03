@@ -121,9 +121,11 @@ Zie **[Verwijderen](Uninstalling-nl)**.
 - **Bereikbaar op `localhost`, maar geweigerd vanaf andere apparaten** → firewall. Controleer
   `sudo ufw status verbose`; als 8787 niet is toegestaan:
   ```bash
-  sudo ufw allow 8787/tcp && sudo ufw allow 8788 && sudo ufw reload
+  sudo ufw allow 8787:8789/tcp && sudo ufw allow 8792:8799/tcp && sudo ufw allow 18788:18799/tcp && sudo ufw allow 18788:18799/udp && sudo ufw reload
   ```
-  (8788, UDP + TCP, brengt het WiFi-camerabeeld naar browsers op andere pc's in je netwerk.)
+  (*v2.9:* het dashboard staat op 8787, of op de volgende vrije poort als 8787 bezet is — 8790 en 8791 blijven vrij voor Lymow Remote;
+  18788-18799, UDP + TCP, brengt het WiFi-camerabeeld naar browsers op andere pc's in je netwerk. Het installatieprogramma
+  zet deze poorten voor je open.)
 - **Helemaal niet bereikbaar** → controleer `sudo systemctl status lymow` en
   `sudo journalctl -u lymow -n 50`.
 
