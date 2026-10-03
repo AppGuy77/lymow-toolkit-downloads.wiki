@@ -63,8 +63,8 @@ the grid), and 🎯 **center**, which jumps the map to this mower. In Fleet Mode
   color, 💡 light and tiles. The Dashboard button collapses the whole tree to one line (how many
   mowers); a row's button collapses that mower to its kept tiles.
 - **The tiles fill the width** *(v2.9)*, and a tile with more to say gets more room.
-- **Minimal** *(v2.9)*, the switch in the dashboard header, shows one line per tile — its title and value; a tile's
-  details are in its tip. Phones start Minimal, and a phone and a computer each keep their own choice.
+- **Minimal** *(v2.9)*, the switch in the dashboard header, shows each tile's title and value only, on one line where
+  they fit; a tile's details are in its tip. Phones start Minimal, and a phone and a computer each keep their own choice.
 
 If the connection to the Lymow cloud is unhappy, the header says so honestly —
 "reconnecting…", or "another app is using this account" when something else has taken the

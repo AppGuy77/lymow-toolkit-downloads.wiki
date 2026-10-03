@@ -1,5 +1,13 @@
 # Release History
 
+## v2.9.1 — 2026-10-03
+
+**Dashboard text should stay inside its tiles** at every screen size, on phones and computers, in every language: long
+Wi-Fi names, positions, faults and zone names wrap inside the tile, a number is never split, and the tile details
+(charging, satellites, the 4G line) show in your language. **Arranging the page:** while **🔒 Layout** is unlocked, the
+⠿ handles should scroll under the top bar instead of floating over it, and nothing of a drag should stay on screen after
+a drop. See **[Overview Tab](Overview-Tab)**.
+
 ## v2.9.0 — 2026-10-03
 
 **Arrange the Overview and the Remote.** **🔒 Layout** on the tab row unlocks the page: drag a section by its ⠿ handle
