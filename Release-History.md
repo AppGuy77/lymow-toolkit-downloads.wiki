@@ -1,5 +1,9 @@
 # Release History
 
+## v2.9.3 — 2026-10-04
+
+Everything in v2.9.2 below, and: on **macOS**, a fresh install from the Downloads folder should keep the camera's files.
+
 ## v2.9.2 — 2026-10-04
 
 **Schedules follow your charge rules**: a scheduled mow waits for the Recharge & Resume resume level (80% when it's off)
