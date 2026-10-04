@@ -35,6 +35,16 @@ nastavenie na počítači.
 otáčajú, dva klávesy naraz vedú kosačku po oblúku a po ich pustení sa kosačka zastaví. Rýchlosť = **Max. rýchlosť jazdy**. Rovnako ako
 joystick fungujú iba so živým obrazom a nikdy, keď píšete do poľa, máte zameraný posuvník alebo rozbaľovací zoznam, máte otvorené
 dialógové okno alebo držíte Ctrl / Alt / ⌘. Prepnutie okna alebo karty počas držania klávesu kosačku zastaví.
+**Citlivosť šípok** *(v2.9.2, Ovládanie → Možnosti kamery)*: ako ďaleko klávesy vychýlia joystick — **1 Jemne** (do tretiny
+dráhy), **2 Stredne** (do polovice) alebo **3 Naplno** (až na doraz). Prvé stlačenie šípky po každom spustení kamery sa opýta, ktorú úroveň chcete (kliknite alebo stlačte **1**, **2** alebo **3**); počas jazdy ju
+menia tie isté klávesy a rovnako aj toto nastavenie.
+
+**Obraz cez WiFi zostáva pripravený** *(v2.9.2)*: keď opustíte Ovládanie alebo zatvoríte zobrazenie kamery, obraz cez WiFi zostáva
+vo vašej domácej sieti pripravený ešte 5 minút, takže sa znova otvorí okamžite. **Zastaviť kameru** ho ukončí ihneď. Nepoužíva žiadne cloudové
+ani mobilné dáta.
+
+**Mimo dosahu** *(v2.9.2)*: pohyb joysticka sa neodošle kosačke, ktorá prestala odpovedať, a na jazdu je potrebný
+obraz z kamery z posledných 1,5 sekundy. Zastavenie sa odošle vždy.
 
 **Prerušený obraz uvoľní ovládanie** *(v2.9)*. Keď sa obraz cez priamu WiFi alebo 4G preruší, joystick aj klávesy sa okamžite
 uvoľnia a kosačka dostane jeden príkaz na zastavenie.

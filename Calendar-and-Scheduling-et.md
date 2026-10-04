@@ -65,6 +65,15 @@ Sinu sees/väljas valik jäetakse meelde ja kontrollitakse iga kord üle, kui ü
 
 Alusta valikust **Ajasta niitmine** kas Ülevaate või Kalendri vahelehel.
 
+**Millal see algab** *(v2.9.2)*: ajastatud niitmine ootab, kuni aku jõuab **Laadimine ja jätkamine** jätkamistasemeni
+(**80%**, kui Laadimine ja jätkamine on välja lülitatud), ning kui Laadimine ja jätkamine on sees, algab see ainult oma
+**Algusaeg – Lõpuaeg** tundide piires. Kui need selleks päevaks otsa saavad, jäetakse niitmine **vahele** ja sulle antakse
+teada (sündmuste logis ja telefoniteavitusega). Käivitust, millele niiduk ei reageeri, proovitakse uuesti.
+
+**Tsoonide järjekord** *(v2.9.2)*: **Vali tsoonid…** loetleb sinu tsoonid loendis **Niitmise järjekord** selles järjekorras,
+milles need ära märgid; lohista üht, et seda liigutada. Teistel salvestatud kaartidel olevad tsoonid niidetakse kaart
+kaardi haaval, selles järjekorras, milles iga kaart esimest korda ilmub.
+
 ### Kordamisreeglid
 
 - **Üks kord**, **iganädalane** või **paaris-/paaritud päevad**.
@@ -97,6 +106,12 @@ lihtsalt kasutada sinu salvestatud seadeid. Vaata
 Toolkit **loeb ajakavad, mille tegid ametlikus Lymow rakenduses**, näitab neid kalendris,
 **hoiatab sind, kui mõni kattub Toolkiti niitmisega**, ja saab ametliku rakenduse ajakava sinu eest
 **kustutada**. See väldib klassikalist probleemi, kus kaks ajastajat sama niiduki pärast kraaklevad.
+
+*(v2.9.2)* Need töötavad niidukis endas, nii et Toolkiti reeglid (laadimine, kellaajad) nende kohta ei kehti — kalender
+ütleb seda ka. Ava üks ja vajuta **✎ Muuda Toolkitis**: salvestamisel muutub see Toolkiti ajakavaks ja eemaldatakse Lymow
+rakendusest. Toolkit kontrollib niidukilt, et see eemaldati, nii et see ei käivitu kunagi kaks korda; kui niiduk seda ei
+kinnita, jääb sinu Toolkiti koopia välja lülitatuks ja sulle antakse teada. Iga tsoon niidetakse oma salvestatud
+niitmisseadetega.
 
 *(v2.8.1)* Kalendri avamine loeb need uuesti niidukist ja kalendri all olev rida ütleb, millal neid
 viimati loeti (**📱 Ametliku rakenduse ajakavad: niidukist loetud 2 min tagasi**). **Tühista niitmised, mida Toolkit ei

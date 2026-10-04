@@ -22,9 +22,16 @@ puissiez l'organiser. Chaque chargement de page commence verrouillé, afin que r
     colonnes par ligne).
 - Faites glisser le **bord entre deux colonnes** pour régler leurs largeurs, et le **bord inférieur** d'une section pour régler sa hauteur
   (double-cliquez sur ce bord pour annuler).
+- **Les éléments de la barre d'état** *(v2.9.2)* : tant que la page est déverrouillée, la barre d'état de la carte affiche chaque élément sous forme de pastille — touchez-en une pour
+  l'afficher (✓) ou la masquer (+) : RTK, Batterie, WiFi, 4G, État, Progression de la tonte, Position, Dernière tonte terminée. La Télécommande
+  garde son propre choix pour ses vues caméra ; un téléphone et un ordinateur gardent chacun le leur.
 - La disposition est enregistrée sur le Toolkit, donc chaque navigateur affiche la même page. Un téléphone affiche une seule colonne, dans le
-  même ordre.
+  même ordre ; tourné à l'horizontale, il utilise toute sa largeur.
 - **Réinitialiser la disposition** (affiché tant que la page est déverrouillée) remet la page dans son état d'origine.
+
+**Sur un téléphone** *(v2.9.2)*, à la verticale comme à l'horizontale, l'en-tête et les onglets se trouvent dans le menu **☰** en haut à droite
+— le sélecteur de tondeuse et sa connexion, les onglets, 🔒 Disposition, les boutons d'aide et de compte, et le lien de ce
+réseau — afin que la page commence tout en haut.
 
 ## Barre d'état 🧰
 
@@ -98,7 +105,8 @@ Toutes les commandes de la carte se trouvent dans un seul cadre **Réglages de l
 l'imagerie (Satellite, Plan, fournisseur, verrou d'imagerie, cartes supplémentaires, rechargement) et les calques
 (Tondue, Chaleur de précision, Chaleur de liaison, Fraîcheur, Marquage sur erreur). Il se replie sur sa ligne de titre avec le ▸
 à côté de son nom. Replier masque les commandes, pas le dessin : un calque que vous avez activé reste sur la
-carte. Il mémorise son état sur cet appareil ; ouvert sur un ordinateur, fermé sur un téléphone au départ.
+carte. *(v2.9.2)* L'état ouvert ou fermé est enregistré pour tous les téléphones d'une part et pour tous les ordinateurs d'autre part, de sorte que tous vos téléphones affichent la même chose ; fermé sur un
+téléphone au départ. En plein écran, la carte remplit l'écran et ces interrupteurs se trouvent sous la barre d'état.
 
 ### Calques de la carte
 

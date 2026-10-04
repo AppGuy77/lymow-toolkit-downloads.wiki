@@ -35,6 +35,16 @@ kompiuterio nustatymų.
 suka, du klavišai kartu važiuoja lanku, o atleidus klavišus vejapjovė sustoja. Greitis = **Didžiausias važiavimo greitis**. Kaip ir vairalazdė, jie
 veikia tik esant tiesioginiam vaizdui ir niekada, kai rašote lauke, kai sufokusuotas slankiklis ar išskleidžiamasis sąrašas, kai atidarytas
 dialogo langas arba laikote Ctrl / Alt / ⌘. Perjungus langą ar skirtuką laikant nuspaustą klavišą, vejapjovė sustoja.
+**Rodyklių jautrumas** *(v2.9.2, Nuotolinis valdymas → Kameros parinktys)*: kiek klavišai pastumia vairalazdę — **1 Lengvas** (trečdalį
+eigos), **2 Vidutinis** (pusę) arba **3 Pilnas** (iki galo). Pirmą kartą paspaudus rodyklę po kiekvieno kameros paleidimo klausiama, kurį pasirinkti (spustelėkite arba paspauskite **1**, **2** ar **3**); kol važiuojate,
+tie patys klavišai jį pakeičia, kaip ir šis nustatymas.
+
+**WiFi vaizdas lieka paruoštas** *(v2.9.2)*: kai išeinate iš nuotolinio valdymo arba uždarote kameros vaizdą, WiFi vaizdas
+jūsų namų tinkle lieka paruoštas 5 minutes, todėl vėl atsidaro iš karto. **Išjungti kamerą** jį užbaigia iš karto. Jis nenaudoja debesies
+ar mobiliųjų duomenų.
+
+**Nepasiekiama** *(v2.9.2)*: vairalazdės judesys nesiunčiamas vejapjovei, kuri nustojo atsakinėti, o važiavimui reikia
+kameros vaizdo, gauto per paskutines 1,5 sekundės. Sustabdymo komanda išsiunčiama visada.
 
 **Nutrūkęs vaizdas atleidžia valdymą** *(v2.9)*. Kai nutrūksta tiesioginio WiFi ryšio ar 4G vaizdas, vairalazdė ir klavišai iškart atleidžiami,
 o vejapjovė gauna vieną sustabdymo komandą.

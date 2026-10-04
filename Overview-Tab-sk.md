@@ -22,9 +22,16 @@ usporiadať. Každé načítanie stránky začína zamknuté, takže sa nič nep
     stĺpce v riadku).
 - Ťahaním **okraja medzi dvoma stĺpcami** nastavíte ich šírky a ťahaním **spodného okraja** sekcie jej výšku
   (dvojklikom na tento okraj zmenu vrátite).
+- **Položky stavového riadka** *(v2.9.2)*: kým je stránka odomknutá, stavový riadok mapy zobrazuje každú položku ako štítok — ťuknutím
+  ju zobrazíte (✓) alebo skryjete (+): RTK, Batéria, WiFi, 4G, Stav, Priebeh kosenia, Poloha, Posledné dokončené kosenie. Ovládanie
+  si pre svoje zobrazenia kamery uchováva vlastný výber; telefón aj počítač si každý uchovávajú svoj.
 - Rozloženie sa ukladá v Toolkite, takže každý prehliadač zobrazuje rovnakú stránku. Telefón zobrazuje jeden stĺpec
-  v rovnakom poradí.
+  v rovnakom poradí; otočený na šírku využije celú svoju šírku.
 - **Obnoviť rozloženie** (zobrazené, kým je stránka odomknutá) vráti stránku do pôvodného stavu.
+
+**Na telefóne** *(v2.9.2)*, na výšku aj na šírku, sú hlavička a karty v ponuke **☰** v pravom hornom
+rohu — výber kosačky a jej spojenie, karty, 🔒 Rozloženie, tlačidlá pomocníka a účtu a odkaz pre túto sieť —
+takže stránka začína úplne hore.
 
 ## Stavový riadok 🧰
 
@@ -98,7 +105,8 @@ Každý ovládací prvok mapy je v jednom kontajneri **Nastavenia mapy** nad map
 snímky (Satelitná, Uličná mapa, poskytovateľ, zámok snímok, ďalšie mapy, znovu načítať) a prekrytia
 (Pokosené, Teplotná mapa presnosti, Teplotná mapa spojenia, Čerstvosť, Označiť pri chybe). Zbalí sa na riadok s názvom pomocou ▸
 vedľa svojho názvu. Zbalenie skryje ovládacie prvky, nie vykreslenie: prekrytie, ktoré ste zapli, zostáva na
-mape. Svoj stav si pamätá na tomto zariadení; na začiatku je na počítači otvorené, na telefóne zatvorené.
+mape. *(v2.9.2)* Či je otvorený alebo zatvorený, sa ukladá spoločne pre všetky telefóny a pre všetky počítače, takže všetky vaše telefóny zobrazujú to isté; na
+telefóne je na začiatku zatvorený. Na celej obrazovke mapa vyplní obrazovku a tieto prepínače sú pod stavovým riadkom.
 
 ### Prekrytia mapy
 

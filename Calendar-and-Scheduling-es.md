@@ -65,6 +65,14 @@ Tu elección de activado/desactivado se recuerda y se vuelve a comprobar cada ve
 
 Empieza desde **Programar un corte** en la pestaña Resumen o en la de Calendario.
 
+**Cuándo empieza** *(v2.9.2)*: un corte programado espera a que la batería alcance el nivel de reanudación de **Recargar y reanudar**
+(**80%** cuando Recargar y reanudar está desactivado) y, con Recargar y reanudar activado, solo empieza dentro de su horario **Hora de inicio – Hora de finalización**.
+Si ese horario se acaba por hoy, el corte se **omite** y se te avisa (registro de eventos y notificación en el móvil). Un
+inicio al que el robot no responde se vuelve a intentar.
+
+**Orden de las zonas** *(v2.9.2)*: **Elegir zonas…** muestra tus zonas en el **Orden de corte** en que las marcas; arrastra una para moverla.
+Las zonas de otros mapas guardados se cortan mapa a mapa, en el orden en que aparece cada mapa por primera vez.
+
 ### Reglas de repetición
 
 - **Una vez**, **semanal** o **días pares/impares**.
@@ -99,6 +107,11 @@ El toolkit **lee las programaciones que hiciste en la aplicación oficial de Lym
 calendario, **te avisa cuando una se solapa con un corte del toolkit** y puede **eliminar** una programación
 de la aplicación oficial por ti. Eso evita el clásico problema de dos programadores peleándose por el mismo
 robot.
+
+*(v2.9.2)* Se ejecutan en el propio robot, así que las reglas del Toolkit (carga, horario) no se les aplican — el calendario lo
+indica. Abre una y pulsa **✎ Editar en el Toolkit**: al guardarla, pasa a ser una programación del Toolkit y se elimina de la
+app de Lymow. El Toolkit comprueba con el robot que se ha eliminado, para que nunca se ejecute dos veces; si el robot no lo confirma,
+tu copia en el Toolkit se queda desactivada y se te avisa. Cada zona se corta con sus propios ajustes de corte guardados.
 
 *(v2.8.1)* Al abrir el calendario se vuelven a leer del robot, y una línea bajo el calendario indica cuándo se
 leyeron por última vez (**📱 Programaciones de la aplicación oficial: leídas del robot hace 2 min**). **Cancelar cortes que no inició

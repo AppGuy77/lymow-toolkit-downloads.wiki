@@ -23,9 +23,16 @@ verlaat, wordt die weer vergrendeld.
     kolommen in een rij).
 - Sleep de **rand tussen twee kolommen** om hun breedte in te stellen, en de **onderrand** van een sectie om haar hoogte in te
   stellen (dubbelklik op die rand om dat ongedaan te maken).
+- **De onderdelen van de statusbalk** *(v2.9.2)*: zolang de indeling ontgrendeld is, toont de statusbalk van de kaart elk onderdeel als een chip — tik erop om het
+  te tonen (✓) of te verbergen (+): RTK, Accu, WiFi, 4G, Status, Maaivoortgang, Positie, Laatste afgeronde maaibeurt. De Afstandsbediening
+  houdt een eigen keuze bij voor haar cameraweergaven; een telefoon en een computer houden elk hun eigen keuze.
 - De indeling wordt op de Toolkit opgeslagen, dus elke browser toont dezelfde pagina. Een telefoon toont één kolom, in dezelfde
-  volgorde.
+  volgorde; dwars gehouden gebruikt hij zijn volle breedte.
 - **Indeling resetten** (zichtbaar zolang de pagina ontgrendeld is) zet de pagina terug zoals ze oorspronkelijk was.
+
+**Op een telefoon** *(v2.9.2)*, rechtop of dwars, staan de kop en de tabbladen in het **☰**-menu in de rechterbovenhoek
+— de maaierkiezer en zijn verbinding, de tabbladen, 🔒 Indeling, de knoppen voor help en account, en de link van dit
+netwerk — zodat de pagina bovenaan begint.
 
 ## Statusbalk 🧰
 
@@ -99,7 +106,8 @@ Elke kaartknop zit in één vak **Kaartinstellingen** boven de kaart — de acht
 beelden (Satelliet, Stratenkaart, aanbieder, beeldvergrendeling, extra kaarten, herladen) en de overlays
 (Gemaaid, Nauwkeurigheidskaart, Verbindingskaart, Versheid, Markeren bij fout). Het klapt in tot zijn titelregel met de ▸
 naast de naam. Inklappen verbergt de knoppen, niet de tekening: een overlay die je hebt aangezet blijft op de
-kaart staan. Het onthoudt zijn stand op dit apparaat; om te beginnen open op een desktop, dicht op een telefoon.
+kaart staan. *(v2.9.2)* Open of dicht wordt bewaard voor al je telefoons of al je computers, zodat al je telefoons hetzelfde tonen; om te beginnen
+dicht op een telefoon. Op volledig scherm vult de kaart het scherm en staan deze schakelaars onder de statusbalk.
 
 ### Kaartoverlays
 

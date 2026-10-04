@@ -35,6 +35,16 @@ computeren.
 drejer, to taster samtidig kører i en bue, og når du slipper, stopper plæneklipperen. Hastighed = **Maks. kørehastighed**. Ligesom joysticket
 virker de kun med et live billede, og aldrig mens du skriver i et felt, har en skyder eller rullemenu i fokus, har en dialog
 åben eller holder Ctrl / Alt / ⌘ nede. Skifter du vindue eller fane, mens en tast holdes nede, stopper plæneklipperen.
+**Pilefølsomhed** *(v2.9.2, Fjernstyring → Kameraindstillinger)*: hvor langt tasterne skubber joysticket — **1 Let** (en tredjedel
+af vejen), **2 Mellem** (halvdelen) eller **3 Fuld** (hele vejen). Det første piletryk efter hver kamerastart spørger hvilken (klik, eller tryk på **1**, **2** eller **3**); mens du kører, ændrer de
+samme taster den, og det gør denne indstilling også.
+
+**WiFi-billedet forbliver klar** *(v2.9.2)*: når du forlader Fjernstyring eller lukker en kameravisning, forbliver WiFi-billedet
+klar i 5 minutter på dit hjemmenetværk, så det åbner igen med det samme. **Stop kamera** afslutter det med det samme. Det bruger hverken cloud-
+eller mobildata.
+
+**Uden for rækkevidde** *(v2.9.2)*: en joystickbevægelse sendes ikke til en plæneklipper, der er holdt op med at svare, og kørsel kræver et
+kamerabillede fra de seneste 1,5 sekunder. Et stop går altid igennem.
 
 **Et tabt billede slipper styringen** *(v2.9)*. Når et direkte WiFi- eller 4G-billede falder ud, slipper joysticket og tasterne med det samme,
 og plæneklipperen får ét stop.

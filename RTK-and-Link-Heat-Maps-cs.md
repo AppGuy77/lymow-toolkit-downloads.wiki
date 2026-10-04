@@ -69,6 +69,9 @@ vyžaduje jiný přístup.
 
 ## Jak je číst
 
+**Uchovávat (dní)** *(v2.9.2, Mapa ⚙️)*: Teplotní mapa spojení a Teplotní mapa přesnosti uchovávají každá posledních 1–365 dní (30, pokud
+to nezměníte); starší hodnoty se odstraňují každou hodinu.
+
 - Obě přikládají **větší váhu nedávným průjezdům**, takže **trvalá** mrtvá zóna jasně vynikne,
   zatímco jednorázový výkyv vybledne. To je záměr — brání to tomu, aby jedno špatné odpoledne
   natrvalo pošpinilo mapu.

@@ -22,9 +22,16 @@ arrange it. Every page load starts locked, so nothing moves by mistake, and leav
     columns in a row).
 - Drag the **edge between two columns** to set their widths, and a section's **bottom edge** to set its height
   (double-click that edge to undo).
+- **The status bar's items** *(v2.9.2)*: while unlocked, the map's status bar shows every item as a chip — tap one to
+  show (✓) or hide (+) it: RTK, Battery, WiFi, 4G, Status, Mowing progress, Position, Last finished mow. The Remote
+  keeps its own choice for its camera views; a phone and a computer each keep theirs.
 - The layout is saved on the Toolkit, so every browser shows the same page. A phone shows one column, in the same
-  order.
+  order; turned sideways it uses its width.
 - **Reset layout** (shown while unlocked) puts the page back the way it came.
+
+**On a phone** *(v2.9.2)*, upright or sideways, the header and the tabs are in the **☰** menu in the upper-right
+corner — the mower picker and its connection, the tabs, 🔒 Layout, the help and account buttons, and this network's
+link — so the page starts at the top.
 
 ## Status bar 🧰
 
@@ -109,7 +116,8 @@ Every map control sits in one **Map settings** container above the map — the b
 imagery (Satellite, Street map, provider, imagery lock, extra maps, reload) and the overlays
 (Mowed, Precision heat, Link heat, Freshness, Plot on Error). It folds to its title line with the ▸
 beside its name. Folding hides the controls, not the paint: an overlay you switched on stays on the
-map. It remembers its state on this device; open on a desktop, closed on a phone to begin with.
+map. *(v2.9.2)* Open or closed is saved for every phone or every computer, so all your phones show the same; closed on a
+phone to begin with. In fullscreen the map fills the screen and these toggles sit below the status bar.
 
 ### Map overlays
 

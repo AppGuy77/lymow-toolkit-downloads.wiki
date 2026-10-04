@@ -76,6 +76,9 @@ diverso.
 
 ## Come leggerle
 
+**Conserva per (giorni)** *(v2.9.2, Mappa ⚙️)*: le mappe Mappa di calore collegamento e Mappa di calore precisione conservano ciascuna i propri ultimi 1–365 giorni (30 se
+non lo cambi); le letture più vecchie vengono rimosse ogni ora.
+
 - Entrambe danno **più peso alle passate recenti**, così una zona morta **persistente** risalta chiaramente
   mentre un intoppo isolato sbiadisce. È voluto — evita che un brutto pomeriggio
   macchi la mappa per sempre.

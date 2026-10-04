@@ -23,9 +23,16 @@ verlässt, wird sie wieder gesperrt.
     Spalten in einer Zeile).
 - Zieh die **Kante zwischen zwei Spalten**, um ihre Breiten festzulegen, und die **Unterkante** eines Abschnitts, um seine Höhe
   festzulegen (ein Doppelklick auf diese Kante macht es rückgängig).
+- **Die Elemente der Statusleiste** *(v2.9.2)*: Im entsperrten Zustand zeigt die Statusleiste der Karte jedes Element als Chip — tippe eines an, um es
+  einzublenden (✓) oder auszublenden (+): RTK, Akku, WiFi, 4G, Status, Mähfortschritt, Position, Letzter abgeschlossener Mähvorgang. Die Fernsteuerung
+  behält für ihre Kameraansichten ihre eigene Auswahl; ein Handy und ein Computer behalten jeweils ihre eigene.
 - Das Layout wird im Toolkit gespeichert, sodass jeder Browser dieselbe Seite zeigt. Ein Handy zeigt eine Spalte, in derselben
-  Reihenfolge.
+  Reihenfolge; quer gehalten nutzt es seine ganze Breite.
 - **Layout zurücksetzen** (im entsperrten Zustand sichtbar) stellt die Seite wieder so her, wie sie ursprünglich war.
+
+**Auf einem Handy** *(v2.9.2)*, hochkant oder quer, liegen die Kopfzeile und die Tabs im Menü **☰** in der oberen rechten
+Ecke — die Mäherauswahl und ihre Verbindung, die Tabs, 🔒 Layout, die Hilfe- und Konto-Schaltflächen und der Link dieses
+Netzwerks —, sodass die Seite ganz oben beginnt.
 
 ## Statusleiste 🧰
 
@@ -99,7 +106,8 @@ Jedes Kartenbedienelement sitzt in einem Container **Karteneinstellungen** über
 Bilder (Satellit, Straßenkarte, Anbieter, Bildsperre, zusätzliche Karten, Neu laden) und die Overlays
 (Gemäht, Präzisions-Heatmap, Verbindungs-Heatmap, Zonenfrische, Bei Fehler markieren). Mit dem ▸ neben seinem Namen klappt er auf
 seine Titelzeile zusammen. Einklappen versteckt die Bedienelemente, nicht die Färbung: Ein Overlay, das du eingeschaltet hast, bleibt auf der
-Karte. Er merkt sich seinen Zustand auf diesem Gerät; auf einem Desktop zu Beginn offen, auf einem Handy zu.
+Karte. *(v2.9.2)* Offen oder zu wird einmal für alle Handys und einmal für alle Computer gespeichert, sodass alle deine Handys dasselbe zeigen; auf einem
+Handy zu Beginn zu. Im Vollbild füllt die Karte den Bildschirm, und diese Schalter liegen unter der Statusleiste.
 
 ### Karten-Overlays
 

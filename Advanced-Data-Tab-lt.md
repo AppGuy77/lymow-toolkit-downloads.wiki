@@ -98,6 +98,10 @@ palaiko ryšį, kaip anksčiau. Miego būsena Home Assistant sistemai nereiškia
 
 ## Įvykių žurnalas 🧰
 
+**Saugoti (dienomis)** *(v2.9.2)*: Įvykių žurnalas, Telemetrijos istorija, Akumuliatorius ir įkrovimas bei RTK žurnalas turi po
+laukelį **Saugoti** šalia savo jungiklio. Kiekvienas saugo paskutines 1–365 dienas (30, jei nepakeisite); senesni įrašai
+šalinami kas valandą.
+
 Datomis pažymėta istorija visko, kas buvo svarbu:
 
 - Kiekvienas **vejapjovės veiklos pasikeitimas** — pradėta, tęsiama, pristabdyta, grįžta namo, stotelėje,

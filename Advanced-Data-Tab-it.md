@@ -97,6 +97,10 @@ lo mantiene connesso, come prima. In standby non significa «offline» per Home 
 
 ## Registro eventi 🧰
 
+**Conserva per (giorni)** *(v2.9.2)*: il Registro eventi, la Cronologia telemetria, Batteria e ricarica e il registro RTK hanno ciascuno una
+casella **Conserva per** accanto al proprio interruttore. Ognuno conserva i suoi ultimi 1–365 giorni (30 se non lo cambi); le voci più vecchie
+vengono rimosse ogni ora.
+
 Una cronologia con data e ora di tutto ciò che è stato importante:
 
 - Ogni **cambiamento in ciò che il robot sta facendo** — avviato, ripreso, in pausa, rientro alla base, sulla base,

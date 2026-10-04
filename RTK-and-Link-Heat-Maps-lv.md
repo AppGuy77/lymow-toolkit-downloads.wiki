@@ -69,6 +69,9 @@ pieeja.
 
 ## Kā tās lasīt
 
+**Glabāt (dienas)** *(v2.9.2, Karte ⚙️)*: Savienojuma karte un Precizitātes karte katra glabā savas pēdējās 1–365 dienas (30, ja
+to nemaināt); vecāki rādījumi tiek dzēsti katru stundu.
+
 - Abas piešķir **lielāku svaru nesenajiem gājieniem**, tāpēc **noturīga** mirusī zona skaidri izceļas,
   bet vienreizējs uzplaiksnījums izzūd. Tas ir apzināti — tas neļauj vienai sliktai pēcpusdienai
   neatgriezeniski notraipīt karti.

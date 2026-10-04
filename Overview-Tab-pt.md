@@ -23,9 +23,17 @@ da página volta a bloqueá-la.
     colunas numa linha).
 - Arraste o **limite entre duas colunas** para definir as larguras delas, e o **limite inferior** de uma secção para definir
   a sua altura (faça duplo clique nesse limite para anular).
+- **Os itens da barra de estado** *(v2.9.2)*: enquanto a disposição está desbloqueada, a barra de estado do mapa mostra cada
+  item como uma etiqueta — toque numa para a mostrar (✓) ou ocultar (+): RTK, Bateria, WiFi, 4G, Estado, Progresso do corte,
+  Posição, Último corte concluído. O Comando mantém a sua própria escolha para as vistas de câmara; um telemóvel e um
+  computador mantêm cada um a sua.
 - A disposição é guardada no Toolkit, por isso todos os navegadores mostram a mesma página. Um telemóvel mostra uma só coluna,
-  pela mesma ordem.
+  pela mesma ordem; rodado na horizontal, aproveita toda a sua largura.
 - **Repor disposição** (visível enquanto está desbloqueada) devolve a página ao seu estado original.
+
+**Num telemóvel** *(v2.9.2)*, na vertical ou na horizontal, o cabeçalho e os separadores ficam no menu **☰** no canto
+superior direito — o seletor do robô e a sua ligação, os separadores, 🔒 Disposição, os botões de ajuda e de conta, e o
+endereço desta rede — para que a página comece logo no topo.
 
 ## Barra de estado 🧰
 
@@ -100,7 +108,9 @@ Todos os controlos do mapa ficam num único contentor **Definições do mapa** p
 imagens (Satélite, Mapa de ruas, fornecedor, bloqueio das imagens, mapas adicionais, recarregar) e as sobreposições
 (Cortado, Calor de precisão, Calor da ligação, Frescura, Marcação no erro). Recolhe-se até à linha do título com o ▸
 ao lado do nome. Recolher esconde os controlos, não a pintura: uma sobreposição que ligou continua no
-mapa. Lembra-se do seu estado neste dispositivo; aberto num computador, fechado num telemóvel para começar.
+mapa. *(v2.9.2)* O estado aberto ou fechado é guardado para todos os telemóveis ou para todos os computadores, por isso todos
+os seus telemóveis mostram o mesmo; fechado num telemóvel para começar. Em ecrã inteiro, o mapa ocupa o ecrã todo e estes
+botões ficam por baixo da barra de estado.
 
 ### Sobreposições do mapa
 

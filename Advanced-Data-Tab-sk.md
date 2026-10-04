@@ -96,6 +96,10 @@ ho udrží pripojený, ako predtým. Stav Spí nie je pre Home Assistant „offl
 
 ## Denník udalostí 🧰
 
+**Uchovať (dni)** *(v2.9.2)*: Denník udalostí, História telemetrie, Batéria a nabíjanie a denník RTK majú každý
+vedľa svojho prepínača pole **Uchovať**. Každý uchováva posledných 1–365 dní (30, ak to nezmeníte); staršie záznamy sa
+odstraňujú každú hodinu.
+
 História všetkého podstatného s dátumom a časom:
 
 - Každá **zmena toho, čo kosačka robí** — spustenie, pokračovanie, pozastavenie, cesta domov, v stanici,

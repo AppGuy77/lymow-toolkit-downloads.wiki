@@ -95,6 +95,10 @@ houdt de verbinding in stand, zoals vroeger. Slaapstand is voor Home Assistant g
 
 ## Gebeurtenislogboek 🧰
 
+**Bewaren (dagen)** *(v2.9.2)*: het Gebeurtenislogboek, de Telemetriegeschiedenis, Accu & opladen en het RTK-logboek hebben elk een
+vak **Bewaar** naast hun schakelaar. Elk bewaart de laatste 1–365 dagen (30 tenzij je dit wijzigt); oudere items worden
+elk uur verwijderd.
+
 Een geschiedenis met datum en tijd van alles wat ertoe deed:
 
 - Elke **verandering in wat de maaier doet** — gestart, hervat, gepauzeerd, op weg naar huis, op het laadstation,

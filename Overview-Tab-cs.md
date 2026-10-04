@@ -22,9 +22,16 @@ mohli uspořádat. Po každém načtení stránky je vše zamčené, takže se n
     sloupce v řádku).
 - Přetažením **hranice mezi dvěma sloupci** nastavíte jejich šířku a přetažením **spodního okraje** sekce její výšku
   (dvojklikem na tento okraj změnu vrátíte).
+- **Položky stavové lišty** *(v2.9.2)*: když je rozvržení odemčené, stavová lišta mapy ukazuje každou položku jako štítek — klepnutím ji
+  zobrazíte (✓) nebo skryjete (+): RTK, Baterie, WiFi, 4G, Stav, Průběh sekání, Poloha, Poslední dokončené sekání. Karta Ovládání
+  si pro své pohledy kamery uchovává vlastní výběr; telefon a počítač si každý uchovávají svůj.
 - Rozvržení se ukládá v Toolkitu, takže každý prohlížeč ukazuje stejnou stránku. Telefon ukazuje jeden sloupec ve stejném
-  pořadí.
+  pořadí; otočený na šířku využije celou svou šířku.
 - **Resetovat rozvržení** (zobrazené, dokud je stránka odemčená) vrátí stránku do původní podoby.
+
+**Na telefonu** *(v2.9.2)*, na výšku i na šířku, jsou záhlaví a karty v nabídce **☰** v pravém horním
+rohu — výběr sekačky a její připojení, karty, 🔒 Rozvržení, tlačítka nápovědy a účtu a odkaz pro tuto síť —
+takže stránka začíná úplně nahoře.
 
 ## Stavová lišta 🧰
 
@@ -98,7 +105,9 @@ Každý ovládací prvek mapy je v jednom rámečku **Nastavení mapy** nad mapo
 snímky (Satelitní, Uliční mapa, poskytovatel, zámek snímků, další mapy, znovu načíst) a překryvy
 (Posekáno, Teplotní mapa přesnosti, Teplotní mapa spojení, Čerstvost, Označit při chybě). Pomocí ▸ vedle názvu
 se sbalí na řádek s názvem. Sbalení skryje ovládací prvky, ne kresbu: překryv, který jste zapnuli, na mapě
-zůstane. Svůj stav si pamatuje na tomto zařízení; na počítači zpočátku otevřený, na telefonu zavřený.
+zůstane. *(v2.9.2)* Zda je otevřený, nebo zavřený, se ukládá společně pro všechny telefony a zvlášť pro všechny počítače, takže
+všechny vaše telefony ukazují totéž; na telefonu je zpočátku zavřený. Na celé obrazovce mapa vyplní obrazovku a tyto
+přepínače jsou pod stavovou lištou.
 
 ### Překryvy mapy
 

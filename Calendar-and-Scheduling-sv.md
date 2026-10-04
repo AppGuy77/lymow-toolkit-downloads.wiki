@@ -65,6 +65,14 @@ Ditt på/av-val kommer ihåg och kontrolleras på nytt varje gång du ansluter e
 
 Börja med **Schemalägg en klippning** på antingen fliken Översikt eller Kalender.
 
+**När den startar** *(v2.9.2)*: en schemalagd klippning väntar tills batteriet når återupptagningsnivån för **Ladda & återuppta**
+(**80%** när Ladda & återuppta är av) och startar, med Ladda & återuppta på, bara inom sina timmar **Starttid – Sluttid**.
+Om de tar slut för dagen **hoppas klippningen över** och du får veta det (händelselogg och telefonnotis). En
+start som klipparen inte reagerar på görs om.
+
+**Zonordning** *(v2.9.2)*: **Välj zoner…** listar dina zoner i den ordning du bockar för dem (**Klippordning**); dra en för att flytta den.
+Zoner på andra sparade kartor klipps karta för karta, i den ordning varje karta först förekommer.
+
 ### Upprepningsregler
 
 - **En gång**, **veckovis** eller **jämna/udda dagar**.
@@ -99,6 +107,11 @@ Toolkit **läser de scheman du skapat i den officiella Lymow-appen**, visar dem 
 kalendern, **varnar dig när ett krockar med en klippning i Toolkit**, och kan **ta bort** ett
 schema från den officiella appen åt dig. Det undviker det klassiska problemet med att två schemaläggare slåss om samma
 klippare.
+
+*(v2.9.2)* De körs på själva klipparen, så Toolkits regler (laddning, tider) gäller inte för dem — det står i
+kalendern. Öppna ett och tryck på **✎ Redigera i Toolkit**: när du sparar blir det ett Toolkit-schema och tas bort från
+Lymow-appen. Toolkit kontrollerar med klipparen att det togs bort, så att det aldrig körs två gånger; om klipparen inte bekräftar
+hålls din Toolkit-kopia avstängd och du får veta det. Varje zon klipps med sina egna sparade klippinställningar.
 
 *(v2.8.1)* När du öppnar kalendern läses de från klipparen igen, och en rad under kalendern visar när de
 senast lästes (**📱 Scheman från den officiella appen: lästa från klipparen för 2 min sedan**). **Avbryt klippningar som Toolkit

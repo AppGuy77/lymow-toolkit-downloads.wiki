@@ -36,6 +36,16 @@ para virar, duas teclas em simultâneo conduzem em arco, e soltar as teclas faz 
 condução**. Tal como o joystick, só funcionam com imagem em direto, e nunca enquanto escreve num campo, tem um controlo
 deslizante ou uma lista pendente em foco, tem uma caixa de diálogo aberta ou mantém premido Ctrl / Alt / ⌘. Mudar de janela
 ou de separador com uma tecla premida faz parar o robô.
+**Sensibilidade das setas** *(v2.9.2, Comando → Opções da câmara)*: até onde as teclas empurram o joystick — **1 Leve** (um terço
+do curso), **2 Médio** (metade) ou **3 Total** (até ao fim). A primeira vez que prime uma seta após cada arranque da câmara, é-lhe perguntado qual pretende (clique, ou prima **1**, **2** ou **3**); enquanto conduz, as
+mesmas teclas alteram-na, tal como esta definição.
+
+**A imagem por WiFi fica pronta** *(v2.9.2)*: depois de sair do Comando ou de fechar uma vista da câmara, a imagem por WiFi fica
+pronta durante 5 minutos na sua rede doméstica, pelo que volta a abrir de imediato. **Parar câmara** termina-a logo. Não utiliza dados da nuvem
+nem dados móveis.
+
+**Fora de alcance** *(v2.9.2)*: um movimento do joystick não é enviado a um robô que deixou de responder, e a condução exige uma
+imagem da câmara dos últimos 1,5 segundos. Uma paragem é sempre enviada.
 
 **Se a imagem cair, os controlos soltam-se** *(v2.9)*. Quando uma imagem por WiFi direto ou 4G cai, o joystick e as teclas
 soltam-se de imediato e o robô recebe uma única ordem de paragem.

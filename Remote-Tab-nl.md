@@ -35,6 +35,16 @@ de computer verandert.
 draaien, twee toetsen tegelijk rijden een boog, en loslaten stopt de maaier. Snelheid = **Max. rijsnelheid**. Net als de joystick werken
 ze alleen met een live beeld, en nooit terwijl je in een veld typt, een schuifregelaar of keuzelijst geselecteerd hebt, een dialoogvenster
 open hebt of Ctrl / Alt / ⌘ ingedrukt houdt. Wissel je van venster of tabblad terwijl je een toets ingedrukt houdt, dan stopt de maaier.
+**Gevoeligheid pijltjestoetsen** *(v2.9.2, Afstandsbediening → Camera-opties)*: hoe ver de toetsen de joystick duwen — **1 Licht** (een derde
+van de weg), **2 Midden** (de helft) of **3 Volledig** (helemaal). De eerste druk op een pijltjestoets na elke camerastart vraagt welke (klik, of druk op **1**, **2** of **3**); terwijl je rijdt,
+veranderen dezelfde toetsen het niveau, en deze instelling doet dat ook.
+
+**Het WiFi-beeld blijft klaarstaan** *(v2.9.2)*: nadat je de Afstandsbediening verlaat of een cameraweergave sluit, blijft het WiFi-beeld
+5 minuten klaarstaan op je thuisnetwerk, zodat het meteen weer opent. **Camera stoppen** beëindigt het direct. Het gebruikt geen cloud-
+of mobiele data.
+
+**Buiten bereik** *(v2.9.2)*: een joystickbeweging wordt niet verstuurd naar een maaier die niet meer antwoordt, en rijden vereist een
+camerabeeld van de laatste 1,5 seconde. Een stop komt altijd door.
 
 **Een weggevallen beeld laat los** *(v2.9)*. Valt een beeld via direct WiFi of 4G weg, dan laten de joystick en de toetsen meteen los
 en krijgt de maaier één stopcommando.

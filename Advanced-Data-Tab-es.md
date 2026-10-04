@@ -95,6 +95,10 @@ lo mantiene conectado, como antes. Para Home Assistant, dormido no significa «s
 
 ## Registro de eventos 🧰
 
+**Conservar (días)** *(v2.9.2)*: el Registro de eventos, el Historial de telemetría, Batería y carga y el registro RTK tienen cada uno una
+casilla **Conservar** junto a su interruptor. Cada uno conserva sus últimos 1–365 días (30 si no lo cambias); las entradas más antiguas se
+eliminan cada hora.
+
 Un historial con fecha de todo lo que importó:
 
 - Cada **cambio en lo que está haciendo el robot** — iniciado, reanudado, en pausa, volviendo a la estación, en la estación,

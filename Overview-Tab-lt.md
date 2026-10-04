@@ -22,9 +22,16 @@ ją išdėstyti. Kiekvienas puslapio įkėlimas prasideda užrakintas, kad nieka
     stulpelių vienoje eilutėje).
 - Vilkite **kraštą tarp dviejų stulpelių**, kad nustatytumėte jų plotį, o skilties **apatinį kraštą** — kad nustatytumėte jos aukštį
   (dukart spustelėkite tą kraštą, kad atšauktumėte).
+- **Būsenos juostos elementai** *(v2.9.2)*: kol atrakinta, žemėlapio būsenos juosta rodo kiekvieną elementą kaip žymą — bakstelėkite jį, kad
+  parodytumėte (✓) arba paslėptumėte (+): RTK, Akumuliatorius, WiFi, 4G, Būsena, Pjovimo eiga, Padėtis, Paskutinis baigtas pjovimas. Nuotolinis valdymas
+  savo kameros vaizdams saugo atskirą pasirinkimą; telefonas ir kompiuteris kiekvienas saugo savo.
 - Išdėstymas išsaugomas Toolkit, todėl kiekviena naršyklė rodo tą patį puslapį. Telefone rodomas vienas stulpelis, ta pačia
-  tvarka.
+  tvarka; pasuktame telefone išnaudojamas visas jo plotis.
 - **Atstatyti išdėstymą** (rodomas, kol atrakinta) grąžina puslapį į pradinę išvaizdą.
+
+**Telefone** *(v2.9.2)*, laikant stačiai ar pasukus, antraštė ir skirtukai yra **☰** meniu viršutiniame dešiniajame
+kampe — vejapjovės parinkiklis ir jos ryšys, skirtukai, 🔒 Išdėstymas, pagalbos ir paskyros mygtukai bei šio tinklo
+nuoroda — todėl puslapis prasideda nuo pat viršaus.
 
 ## Būsenos juosta 🧰
 
@@ -94,11 +101,12 @@ Jūsų tikros RTK zonos, nupieštos ant palydovinių arba gatvių vaizdų.
 
 ### Žemėlapio nustatymai susilanksto
 
-Visi žemėlapio valdikliai yra viename **Žemėlapio nustatymų** konteineryje virš žemėlapio — fonas ir
+Visi žemėlapio valdikliai yra viename konteineryje **Žemėlapio nustatymai** virš žemėlapio — fonas ir
 vaizdai (Palydovinis, Gatvių žemėlapis, tiekėjas, vaizdo užraktas, papildomi žemėlapiai, įkėlimas iš naujo) ir sluoksniai
 (Nupjauta, Tikslumo žemėlapis, Ryšio žemėlapis, Šviežumas, Klaidos žymėjimas). Jis susilanksto iki antraštės eilutės su ▸
 šalia pavadinimo. Sulankstymas paslepia valdiklius, o ne piešinį: įjungtas sluoksnis lieka žemėlapyje.
-Būseną jis įsimena šiame įrenginyje; iš pradžių kompiuteryje atvertas, telefone užvertas.
+*(v2.9.2)* Ar jis atvertas, ar užvertas, išsaugoma bendrai visiems telefonams arba visiems kompiuteriams, todėl visuose jūsų telefonuose jis atrodo vienodai; telefone iš pradžių užvertas.
+Viso ekrano režime žemėlapis užpildo ekraną, o šie jungikliai yra po būsenos juosta.
 
 ### Žemėlapio sluoksniai
 

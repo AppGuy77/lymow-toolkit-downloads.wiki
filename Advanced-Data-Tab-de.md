@@ -96,6 +96,10 @@ Kamera. **Immer verbunden bleiben** (Einstellungen → Verbindung) hält die Ver
 
 ## Ereignisprotokoll 🧰
 
+**Aufbewahren (Tage)** *(v2.9.2)*: Ereignisprotokoll, Telemetrieverlauf, Akku & Laden und das RTK-Protokoll haben jeweils ein Feld
+**Aufbewahren für** neben ihrem Schalter. Jedes behält seine letzten 1–365 Tage (30, sofern du es nicht änderst); ältere Einträge werden
+stündlich entfernt.
+
 Eine datierte Historie von allem, was wichtig war:
 
 - Jede **Änderung dessen, was der Mäher gerade tut** — gestartet, fortgesetzt, pausiert, auf dem Heimweg, angedockt,

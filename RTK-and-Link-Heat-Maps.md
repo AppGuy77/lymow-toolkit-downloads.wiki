@@ -78,6 +78,9 @@ approach.
 
 ## How to read them
 
+**Keep for (days)** *(v2.9.2, Map ⚙️)*: the Link heat and Precision heat maps each keep their last 1–365 days (30 unless
+you change it); older readings are removed every hour.
+
 - Both weight **recent passes more heavily**, so a **persistent** dead zone stands out clearly
   while a one-off blip fades away. That's deliberate — it stops one bad afternoon from
   permanently staining the map.

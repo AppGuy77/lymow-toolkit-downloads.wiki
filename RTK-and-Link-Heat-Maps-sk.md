@@ -60,6 +60,9 @@ Ak je vzdialený kút tu trvalo červený, žiadne ladenie GPS nepomôže — ko
 
 ## Ako ich čítať
 
+**Uchovať (dni)** *(v2.9.2, Mapa ⚙️)*: Teplotná mapa spojenia a Teplotná mapa presnosti uchovávajú každá posledných 1–365 dní (30, ak
+to nezmeníte); staršie merania sa odstraňujú každú hodinu.
+
 - Obe kladú **väčšiu váhu na nedávne prejazdy**, takže **trvalá** mŕtva zóna jasne vynikne, kým jednorazový výkyv vybledne. Je to zámerné — zabráni to tomu, aby jedno zlé popoludnie natrvalo poškvrnilo mapu.
 - **Prejdite kurzorom kdekoľvek** a prečítate si presné čísla pre dané miesto.
 - **Vyberte si vlastné farby** pre každé pásmo z palety — žiadne zadávanie hexadecimálnych kódov.

@@ -94,6 +94,10 @@ hoiab ühenduse alles, nagu varem. Home Assistanti jaoks ei tähenda unerežiim 
 
 ## Sündmuste logi 🧰
 
+**Säilita (päeva)** *(v2.9.2)*: sündmuste logil, telemeetria ajalool, aku ja laadimise logil ning RTK logil on igaühel oma lüliti kõrval
+kast **Säilita**. Igaüks säilitab oma viimased 1–365 päeva (30, kui sa seda ei muuda); vanemad kirjed
+eemaldatakse iga tund.
+
 Kuupäevaga ajalugu kõigest, mis oli oluline:
 
 - Iga **muutus selles, mida niiduk teeb** — alustas, jätkas, pausil, suundub koju, laadimisjaamas,

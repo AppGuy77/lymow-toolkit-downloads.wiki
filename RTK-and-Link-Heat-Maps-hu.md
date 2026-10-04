@@ -60,6 +60,9 @@ Ha egy távoli sarok itt tartósan piros, semmilyen GPS-hangolás nem segít –
 
 ## Hogyan olvasható
 
+**Megőrzés (nap)** *(v2.9.2, Térkép ⚙️)*: a Kapcsolati hőtérkép és a Pontossági hőtérkép egyaránt az utolsó 1–365 napot őrzi meg (30-at, ha
+nem módosítja); a régebbi méréseket a rendszer óránként eltávolítja.
+
 - Mindkettő **erősebben súlyozza a friss menetet**, így egy **tartós** holt zóna élesen kirajzolódik, míg egy egyszeri kiugrás elhalványul. Ez szándékos – megakadályozza, hogy egyetlen rossz délután véglegesen beszínezze a térképet.
 - **Vigye az egeret bárhová**, hogy leolvassa az adott pont pontos értékeit.
 - **Válasszon saját színeket** minden sávhoz egy palettáról – nem kell hexkódot begépelni.

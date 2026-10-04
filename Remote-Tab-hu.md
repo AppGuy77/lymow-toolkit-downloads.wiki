@@ -34,6 +34,16 @@ a számítógépen.
 kanyarodik, két billentyű együtt ívben halad, elengedésükkor pedig a fűnyíró megáll. Sebesség = **Maximális haladási sebesség**. A joystickhoz
 hasonlóan csak élő képpel működnek, és soha nem működnek, amíg egy mezőbe gépel, egy csúszka vagy legördülő lista van fókuszban, egy
 párbeszédablak nyitva van, vagy lenyomva tartja a Ctrl / Alt / ⌘ billentyűt. Ha egy billentyű lenyomva tartása közben ablakot vagy lapot vált, a fűnyíró megáll.
+**Nyílbillentyűk érzékenysége** *(v2.9.2, Távirányító → Kamerabeállítások)*: mennyire tolják ki a billentyűk a joystickot — **1 Enyhe** (az út
+harmadáig), **2 Közepes** (félig) vagy **3 Teljes** (végig). A kamera minden indítása utáni első nyílbillentyű-lenyomáskor a rendszer megkérdezi, melyiket kéri (kattintson, vagy nyomja meg az **1**, **2** vagy **3** billentyűt); vezetés közben
+ugyanezek a billentyűk módosítják, ahogy ez a beállítás is.
+
+**A WiFi-kép készenlétben marad** *(v2.9.2)*: miután elhagyja a Távirányítót vagy bezár egy kameranézetet, a WiFi-kép
+az otthoni hálózaton 5 percig készenlétben marad, így azonnal újra megnyílik. A **Kamera leállítása** rögtön véget vet ennek. Nem használ felhő-
+vagy mobiladatot.
+
+**Elérhetetlen** *(v2.9.2)*: a joystick mozdulatát a rendszer nem küldi el olyan fűnyírónak, amely már nem válaszol, a vezetéshez pedig
+az utolsó 1,5 másodpercből származó kamerakép szükséges. A leállítás mindig átmegy.
 
 **A megszakadt kép elengedi a vezérlést** *(v2.9)*. Ha egy közvetlen WiFi-s vagy 4G-s kép megszakad, a joystick és a billentyűk azonnal
 elengednek, és a fűnyíró egyetlen leállítási parancsot kap.

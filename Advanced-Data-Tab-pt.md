@@ -95,6 +95,10 @@ mantém-no ligado, como antes. A dormir não conta como «offline» para o Home 
 
 ## Registo de eventos 🧰
 
+**Guardar durante (dias)** *(v2.9.2)*: o Registo de eventos, o Histórico de telemetria, a Bateria e carregamento e o registo RTK têm cada um uma
+caixa **Guardar durante** ao lado do respetivo interruptor. Cada um guarda os seus últimos 1–365 dias (30, a menos que altere o valor); as entradas mais antigas são
+removidas de hora a hora.
+
 Um histórico datado de tudo o que teve importância:
 
 - Cada **mudança no que o robô está a fazer** — iniciou, retomou, pausou, a regressar à base, na base,

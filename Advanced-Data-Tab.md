@@ -105,6 +105,10 @@ keeps it connected, as before. Asleep is not "offline" to Home Assistant, which 
 
 ## Event log 🧰
 
+**Keep for (days)** *(v2.9.2)*: the Event log, Telemetry history, Battery & charging and the RTK log each have a
+**Keep for** box beside their switch. Each keeps its last 1–365 days (30 unless you change it); older entries are
+removed every hour.
+
 A dated history of everything that mattered:
 
 - Every **change in what the mower is doing** — started, resumed, paused, heading home, docked,

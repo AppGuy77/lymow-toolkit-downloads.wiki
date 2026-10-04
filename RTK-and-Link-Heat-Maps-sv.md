@@ -81,6 +81,9 @@ lösning.
 
 ## Så läser du dem
 
+**Spara i (dagar)** *(v2.9.2, Karta ⚙️)*: kartorna Länkvärme och Precisionsvärme behåller var och en sina senaste 1–365 dagar (30 om du inte
+ändrar det); äldre mätvärden tas bort varje timme.
+
 - Båda väger **nyare klippningar tyngre**, så en **ihållande** död zon syns tydligt
   medan en enstaka störning bleknar bort. Det är med flit — det hindrar en dålig eftermiddag från att
   fläcka kartan för alltid.

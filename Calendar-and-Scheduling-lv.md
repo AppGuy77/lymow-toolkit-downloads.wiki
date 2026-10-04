@@ -64,6 +64,14 @@ Jūsu ieslēgts/izslēgts izvēle tiek atcerēta un pārbaudīta no jauna katru 
 
 Sāciet ar **Plānot pļaušanu** vai nu Pārskata, vai Kalendāra cilnē.
 
+**Kad tā sākas** *(v2.9.2)*: ieplānota pļaušana gaida, līdz akumulators sasniedz **Uzlāde un turpināšana** turpināšanas līmeni
+(**80%**, ja Uzlāde un turpināšana ir izslēgta), un, ja Uzlāde un turpināšana ir ieslēgta, sākas tikai sava laika loga **Sākuma laiks – Beigu laiks**
+ietvaros. Ja šīs dienas laiks beidzas, pļaušana tiek **izlaista** un jums par to paziņo (notikumu žurnālā un ar paziņojumu tālrunī).
+Sākumu, uz kuru pļāvējs nereaģē, mēģina vēlreiz.
+
+**Zonu secība** *(v2.9.2)*: **Izvēlēties zonas…** uzskaita jūsu zonas tādā secībā, kādā tās atzīmējat (**Pļaušanas secība**); velciet zonu, lai to pārvietotu.
+Zonas citās saglabātajās kartēs tiek pļautas karti pēc kartes, tādā secībā, kādā katra karte parādās pirmo reizi.
+
 ### Atkārtošanas noteikumi
 
 - **Vienreiz**, **reizi nedēļā** vai **pāra/nepāra dienās**.
@@ -97,6 +105,11 @@ Rīkkopums **nolasa grafikus, ko izveidojāt oficiālajā Lymow lietotnē**, par
 kalendārā, **brīdina jūs, kad kāds pārklājas ar rīkkopuma pļaušanu**, un var **dzēst** oficiālās lietotnes
 grafiku jūsu vietā. Tas novērš klasisko problēmu, kad divi plānotāji cīnās par vienu un to pašu
 pļāvēju.
+
+*(v2.9.2)* Tie darbojas pašā pļāvējā, tāpēc Toolkit noteikumi (uzlāde, laika logs) uz tiem neattiecas — kalendārs to
+norāda. Atveriet kādu no tiem un nospiediet **✎ Rediģēt Toolkit**: kad saglabājat, tas kļūst par Toolkit grafiku un tiek noņemts no
+Lymow lietotnes. Toolkit pārbauda pie pļāvēja, ka tas ir noņemts, tāpēc tas nekad neizpildās divreiz; ja pļāvējs to neapstiprina,
+jūsu Toolkit kopija paliek izslēgta un jums par to paziņo. Katra zona tiek pļauta ar saviem saglabātajiem pļaušanas iestatījumiem.
 
 *(v2.8.1)* Atverot kalendāru, tie tiek atkal nolasīti no pļāvēja, un rindiņa zem kalendāra norāda, kad tie
 pēdējo reizi nolasīti (**📱 Oficiālās lietotnes grafiki: nolasīti no pļāvēja pirms 2 min**). **Atcelt pļaušanu, ko nav

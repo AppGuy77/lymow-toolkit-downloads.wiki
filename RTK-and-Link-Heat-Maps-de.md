@@ -77,6 +77,9 @@ braucht.
 
 ## So liest du sie
 
+**Aufbewahren (Tage)** *(v2.9.2, Karte ⚙️)*: Die Verbindungs-Heatmap und die Präzisions-Heatmap behalten jeweils ihre letzten 1–365 Tage (30, sofern
+du es nicht änderst); ältere Messwerte werden stündlich entfernt.
+
 - Beide gewichten **neuere Durchgänge stärker**, sodass ein **dauerhaftes** Funkloch klar hervorsticht,
   während ein einmaliger Aussetzer verblasst. Das ist Absicht — so kann ein einzelner schlechter Nachmittag die
   Karte nicht für immer verfärben.

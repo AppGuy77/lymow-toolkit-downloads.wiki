@@ -69,6 +69,9 @@ reikia kitokio sprendimo.
 
 ## Kaip juos skaityti
 
+**Saugoti (dienomis)** *(v2.9.2, Žemėlapis ⚙️)*: Ryšio žemėlapis ir Tikslumo žemėlapis saugo paskutines 1–365 dienas (30, jei
+nepakeisite); senesni rodmenys šalinami kas valandą.
+
 - Abu **labiau sveria naujausius praėjimus**, todėl **nuolatinė** negyvoji zona aiškiai išsiskiria,
   o vienkartinis nesklandumas išnyksta. Taip padaryta specialiai — kad viena bloga popietė
   visam laikui neišteptų žemėlapio.

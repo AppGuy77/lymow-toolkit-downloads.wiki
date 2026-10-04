@@ -65,6 +65,15 @@ A sua escolha de ligado/desligado é memorizada e verificada de novo sempre que 
 
 Comece por **Agendar um corte**, no separador Visão geral ou no Calendário.
 
+**Quando começa** *(v2.9.2)*: um corte agendado espera até a bateria atingir o nível de retoma de **Recarregar e retomar**
+(**80%** quando Recarregar e retomar está desligado) e, com Recarregar e retomar ligado, só começa dentro do seu horário
+**Hora de início – Hora de fim**. Se esse horário se esgotar nesse dia, o corte é **ignorado** e recebe um aviso (registo de
+eventos e notificação no telemóvel). Um arranque a que o robô não responda é tentado de novo.
+
+**Ordem das zonas** *(v2.9.2)*: **Escolher zonas…** lista as suas zonas na **Ordem de corte** em que as marca; arraste uma
+para a mover. As zonas de outros mapas guardados são cortadas mapa a mapa, pela ordem em que cada mapa aparece pela
+primeira vez.
+
 ### Regras de repetição
 
 - **Uma vez**, **semanalmente** ou **dias pares/ímpares**.
@@ -99,6 +108,12 @@ O toolkit **lê os agendamentos que criou na aplicação oficial Lymow**, mostra
 calendário, **avisa-o quando um deles se sobrepõe a um corte do toolkit**, e pode **eliminar** um agendamento
 da aplicação oficial por si. Isso evita o problema clássico de dois agendadores a disputar o mesmo
 robô.
+
+*(v2.9.2)* São executados no próprio robô, por isso as regras do Toolkit (carga, horário) não se aplicam a eles — o
+calendário indica-o. Abra um e prima **✎ Editar no Toolkit**: ao guardar, passa a ser um agendamento do Toolkit e é removido
+da aplicação Lymow. O Toolkit confirma com o robô que foi removido, para que nunca seja executado duas vezes; se o robô não o
+confirmar, a sua cópia no Toolkit fica desligada e recebe um aviso. Cada zona é cortada com as suas próprias definições de
+corte guardadas.
 
 *(v2.8.1)* Abrir o calendário volta a lê-los do robô, e uma linha por baixo do calendário indica quando foram
 lidos pela última vez (**📱 Agendamentos da aplicação oficial: lidos do robô há 2 min**). **Cancelar cortes não iniciados pelo

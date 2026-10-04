@@ -22,9 +22,16 @@ puoi disporla. Ogni caricamento della pagina parte bloccato, così niente si spo
     colonne in una riga).
 - Trascina il **bordo tra due colonne** per impostarne la larghezza, e il **bordo inferiore** di una sezione per impostarne l'altezza
   (fai doppio clic su quel bordo per annullare).
+- **Gli elementi della barra di stato** *(v2.9.2)*: mentre è sbloccato, la barra di stato della mappa mostra ogni elemento come un chip — toccane uno per
+  mostrarlo (✓) o nasconderlo (+): RTK, Batteria, WiFi, 4G, Stato, Avanzamento del taglio, Posizione, Ultimo taglio completato. Il Controllo remoto
+  mantiene una propria scelta per le sue viste della telecamera; un telefono e un computer mantengono ciascuno la propria.
 - Il layout viene salvato sul Toolkit, così ogni browser mostra la stessa pagina. Un telefono mostra una sola colonna, nello stesso
-  ordine.
+  ordine; girato in orizzontale ne sfrutta la larghezza.
 - **Ripristina layout** (visibile mentre è sbloccato) riporta la pagina com'era in origine.
+
+**Su un telefono** *(v2.9.2)*, in verticale o in orizzontale, l'intestazione e le schede si trovano nel menu **☰** nell'angolo in alto
+a destra — il selettore del robot e la sua connessione, le schede, 🔒 Layout, i pulsanti di aiuto e dell'account, e il collegamento
+di questa rete — così la pagina inizia dall'alto.
 
 ## Barra di stato 🧰
 
@@ -98,7 +105,8 @@ Ogni comando della mappa sta in un unico riquadro **Impostazioni della mappa** s
 immagini (Satellite, Mappa stradale, fornitore, blocco delle immagini, mappe aggiuntive, ricarica) e le sovrapposizioni
 (Tagliato, Mappa di calore precisione, Mappa di calore collegamento, Freschezza, Marcatura su errore). Si ripiega alla riga del titolo con il ▸
 accanto al nome. Ripiegare nasconde i comandi, non il disegno: una sovrapposizione che hai attivato resta sulla
-mappa. Ricorda il suo stato su questo dispositivo; all'inizio aperto su un computer, chiuso su un telefono.
+mappa. *(v2.9.2)* Aperto o chiuso viene salvato per tutti i telefoni o per tutti i computer, così tutti i tuoi telefoni mostrano lo stesso stato; all'inizio chiuso su un
+telefono. A schermo intero la mappa riempie lo schermo e questi interruttori stanno sotto la barra di stato.
 
 ### Overlay della mappa
 

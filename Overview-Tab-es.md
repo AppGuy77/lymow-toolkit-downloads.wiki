@@ -23,9 +23,16 @@ vuelve a bloquear.
     columnas por fila).
 - Arrastra el **borde entre dos columnas** para fijar sus anchos, y el **borde inferior** de una sección para fijar su altura
   (haz doble clic en ese borde para deshacerlo).
+- **Los elementos de la barra de estado** *(v2.9.2)*: con el diseño desbloqueado, la barra de estado del mapa muestra cada elemento como una
+  etiqueta — tócala para mostrarlo (✓) u ocultarlo (+): RTK, Batería, WiFi, 4G, Estado, Progreso del corte, Posición, Último corte terminado.
+  El Control remoto guarda su propia elección para sus vistas de cámara; un móvil y un ordenador guardan cada uno la suya.
 - El diseño se guarda en el Toolkit, así que todos los navegadores muestran la misma página. Un móvil muestra una sola columna,
-  en el mismo orden.
+  en el mismo orden; en horizontal aprovecha todo su ancho.
 - **Restablecer diseño** (visible mientras está desbloqueado) devuelve la página a como venía de serie.
+
+**En un móvil** *(v2.9.2)*, en vertical u horizontal, la cabecera y las pestañas están en el menú **☰** de la esquina superior
+derecha — el selector de robot y su conexión, las pestañas, 🔒 Diseño, los botones de ayuda y de cuenta, y el enlace de
+esta red — así la página empieza arriba del todo.
 
 ## Barra de estado 🧰
 
@@ -99,7 +106,8 @@ Todos los controles del mapa están en un único recuadro **Ajustes del mapa** s
 imágenes (Satélite, Mapa de calles, proveedor, bloqueo de imágenes, mapas adicionales, recargar) y las capas
 (Cortado, Mapa de calor de precisión, Mapa de calor del enlace, Frescura, Marcar en error). Se pliega a su línea de título con el ▸
 que hay junto a su nombre. Plegarlo oculta los controles, no la pintura: una capa que activaste sigue en el
-mapa. Recuerda su estado en este dispositivo; de serie, abierto en un ordenador y cerrado en un móvil.
+mapa. *(v2.9.2)* Abierto o cerrado se guarda para todos los móviles o para todos los ordenadores, así que todos tus móviles muestran lo mismo;
+de serie, cerrado en un móvil. En pantalla completa el mapa ocupa toda la pantalla y estos interruptores quedan debajo de la barra de estado.
 
 ### Capas del mapa
 

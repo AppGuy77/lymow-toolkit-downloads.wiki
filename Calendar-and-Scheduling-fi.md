@@ -66,6 +66,15 @@ Päällä/pois-valintasi muistetaan ja tarkistetaan uudelleen joka kerta, kun yh
 
 Aloita painikkeesta **Aikatauluta leikkuu** joko Yleiskuva- tai Kalenteri-välilehdellä.
 
+**Milloin se alkaa** *(v2.9.2)*: ajastettu leikkuu odottaa, kunnes akku saavuttaa **Lataa ja jatka** -toiminnon jatkamistason
+(**80 %**, kun Lataa ja jatka on pois päältä), ja kun Lataa ja jatka on päällä, se alkaa vain **Aloitusaika – Päättymisaika**
+-välin sisällä. Jos tämä aika umpeutuu sinä päivänä, leikkuu **ohitetaan** ja sinulle ilmoitetaan siitä (tapahtumaloki ja
+puhelinilmoitus). Jos leikkuri ei reagoi aloituskäskyyn, aloitusta yritetään uudelleen.
+
+**Alueiden järjestys** *(v2.9.2)*: **Valitse alueet…** luettelee alueesi **Leikkuujärjestys**-listassa siinä järjestyksessä, jossa
+valitset ne; vedä aluetta siirtääksesi sitä. Muilla tallennetuilla kartoilla olevat alueet leikataan kartta kerrallaan, siinä
+järjestyksessä, jossa kukin kartta esiintyy ensimmäisen kerran.
+
 ### Toistosäännöt
 
 - **Kerran**, **viikoittain** tai **parilliset/parittomat päivät**.
@@ -100,6 +109,12 @@ Toolkit **lukee virallisessa Lymow-sovelluksessa tekemäsi aikataulut**, näytt�
 **varoittaa, kun jokin menee päällekkäin Toolkit-leikkuun kanssa**, ja voi **poistaa** virallisen sovelluksen
 aikataulun puolestasi. Näin vältetään klassinen ongelma, jossa kaksi aikatauluttajaa taistelevat samasta
 leikkurista.
+
+*(v2.9.2)* Ne toimivat itse leikkurissa, joten Toolkitin säännöt (akun varaus, kellonajat) eivät koske niitä — kalenteri kertoo
+sen. Avaa sellainen ja paina **✎ Muokkaa Toolkitissa**: kun tallennat, siitä tulee Toolkit-aikataulu ja se poistetaan
+Lymow-sovelluksesta. Toolkit varmistaa leikkurilta, että se poistettiin, joten se ei koskaan suoritu kahdesti; jos leikkuri ei
+vahvista, Toolkit-kopiosi pidetään pois päältä ja sinulle kerrotaan siitä. Jokainen alue leikataan omilla tallennetuilla
+leikkuuasetuksillaan.
 
 *(v2.8.1)* Kalenterin avaaminen lukee ne leikkurista uudelleen, ja kalenterin alla oleva rivi kertoo, milloin ne
 luettiin viimeksi (**📱 Virallisen sovelluksen aikataulut: luettu leikkurista 2 min sitten**). **Peruuta leikkuut, joita Toolkit ei

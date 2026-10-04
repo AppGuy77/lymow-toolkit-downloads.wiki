@@ -36,6 +36,16 @@ tournent, deux touches ensemble décrivent une courbe, et les relâcher arrête 
 comme le joystick, elles ne fonctionnent qu'avec une image en direct, et jamais pendant que vous tapez dans un champ, qu'un curseur ou une liste
 déroulante a le focus, qu'une boîte de dialogue est ouverte ou que vous maintenez Ctrl / Alt / ⌘. Changer de fenêtre ou d'onglet pendant qu'une
 touche est maintenue arrête la tondeuse.
+**Réactivité des flèches** *(v2.9.2, Télécommande → Options de la caméra)* : jusqu'où les touches poussent le joystick — **1 Léger** (un tiers
+de la course), **2 Moyen** (la moitié) ou **3 Complet** (à fond). Le premier appui sur une flèche après chaque démarrage de la caméra demande quel niveau (cliquez, ou appuyez sur **1**, **2** ou **3**) ; pendant que vous pilotez, les
+mêmes touches le changent, tout comme ce réglage.
+
+**L'image WiFi reste prête** *(v2.9.2)* : après que vous avez quitté la Télécommande ou fermé une vue caméra, l'image WiFi reste
+prête pendant 5 minutes sur votre réseau domestique, de sorte qu'elle se rouvre aussitôt. **Arrêter la caméra** y met fin immédiatement. Elle n'utilise aucune donnée
+cloud ni cellulaire.
+
+**Hors de portée** *(v2.9.2)* : un mouvement du joystick n'est pas envoyé à une tondeuse qui a cessé de répondre, et le pilotage exige une
+image de la caméra datant de moins de 1,5 seconde. Un arrêt passe toujours.
 
 **Une image perdue relâche les commandes** *(v2.9)*. Quand une image en WiFi direct ou en 4G se coupe, le joystick et les touches se relâchent
 aussitôt et la tondeuse reçoit un seul ordre d'arrêt.

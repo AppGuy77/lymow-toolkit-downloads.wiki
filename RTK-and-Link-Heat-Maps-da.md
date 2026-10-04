@@ -69,6 +69,9 @@ tilgang.
 
 ## Sådan læser du dem
 
+**Gem i (dage)** *(v2.9.2, Kort ⚙️)*: Forbindelsesvarmekortet og Præcisionsvarmekortet gemmer hver deres seneste 1–365 dage (30, medmindre
+du ændrer det); ældre målinger fjernes hver time.
+
 - Begge vægter **nylige omgange tungere**, så en **vedvarende** død zone træder tydeligt frem,
   mens et enkeltstående udsving toner væk. Det er med vilje — det forhindrer én dårlig eftermiddag i
   permanent at plette kortet.

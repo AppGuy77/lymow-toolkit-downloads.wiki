@@ -22,9 +22,16 @@ ordna sidan. Varje sidladdning börjar låst, så att inget flyttas av misstag, 
     kolumner i en rad).
 - Dra **kanten mellan två kolumner** för att ställa in deras bredd, och en sektions **nederkant** för att ställa in dess höjd
   (dubbelklicka på den kanten för att ångra).
+- **Statusfältets objekt** *(v2.9.2)*: när layouten är upplåst visar kartans statusfält varje objekt som en etikett — tryck på en för att
+  visa (✓) eller dölja (+) den: RTK, Batteri, WiFi, 4G, Status, Klippförlopp, Position, Senaste avslutade klippning. Fjärrstyrning
+  har ett eget val för sina kameravyer; en telefon och en dator har var sitt.
 - Layouten sparas i Toolkit, så att varje webbläsare visar samma sida. En telefon visar en kolumn, i samma
-  ordning.
+  ordning; i liggande läge använder den hela bredden.
 - **Återställ layout** (visas medan sidan är upplåst) ställer tillbaka sidan som den var från början.
+
+**På en telefon** *(v2.9.2)*, stående eller liggande, finns sidhuvudet och flikarna i menyn **☰** i det övre högra
+hörnet — klipparväljaren och dess anslutning, flikarna, 🔒 Layout, hjälp- och kontoknapparna samt det här nätverkets
+länk — så att sidan börjar högst upp.
 
 ## Statusfältet 🧰
 
@@ -98,7 +105,8 @@ Alla kartreglage sitter i en enda behållare **Kartinställningar** ovanför kar
 bilder (Satellit, Vägkarta, leverantör, bildlås, extra kartor, ladda om) och överläggen
 (Klippt, Precisionsvärme, Länkvärme, Fräschhet, Felmarkering). Den fälls ihop till sin titelrad med ▸
 bredvid namnet. Att fälla ihop döljer reglagen, inte målningen: ett överlägg du slog på ligger kvar på
-kartan. Den kommer ihåg sitt läge på den här enheten; öppen på en dator, stängd på en telefon från början.
+kartan. *(v2.9.2)* Om den är öppen eller stängd sparas gemensamt för alla telefoner och för alla datorer, så att alla dina telefoner visar samma; stängd på en
+telefon från början. I helskärmsläge fyller kartan skärmen och de här reglagen sitter under statusfältet.
 
 ### Kartlager
 

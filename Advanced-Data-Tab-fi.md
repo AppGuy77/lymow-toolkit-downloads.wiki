@@ -93,6 +93,10 @@ pitää yhteyden yllä, kuten ennenkin. Lepotila ei ole Home Assistantille ”of
 
 ## Tapahtumaloki 🧰
 
+**Säilytä (päivää)** *(v2.9.2)*: Tapahtumalokilla, Telemetriahistorialla, Akku ja lataus -lokilla sekä RTK-lokilla on kullakin
+**Säilytä**-kenttä kytkimensä vieressä. Kukin säilyttää viimeiset 1–365 päivää (30, ellet muuta sitä); vanhemmat merkinnät
+poistetaan tunnin välein.
+
 Päivätty historia kaikesta olennaisesta:
 
 - Jokainen **muutos siinä, mitä leikkuri tekee** — aloitus, jatko, keskeytys, paluu kotiin, telakoituminen,

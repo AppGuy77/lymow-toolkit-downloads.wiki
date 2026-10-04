@@ -22,9 +22,16 @@ elrendezhesse. Minden oldalbetöltés zárolva indul, így semmi sem mozdul el v
     három oszlop).
 - Húzza el a **két oszlop közötti szegélyt** a szélességük beállításához, egy szakasz **alsó szegélyét** pedig a magassága
   beállításához (a szegélyre duplán kattintva visszavonhatja).
+- **Az állapotsor elemei** *(v2.9.2)*: feloldott állapotban a térkép állapotsora minden elemet címkeként mutat — koppintson egyre a
+  megjelenítéséhez (✓) vagy elrejtéséhez (+): RTK, Akkumulátor, WiFi, 4G, Állapot, Nyírás előrehaladása, Pozíció, Utolsó befejezett nyírás. A Távirányító
+  a kameranézeteihez saját választást őriz meg; a telefon és a számítógép is külön-külön megőrzi a sajátját.
 - Az elrendezés a Toolkiten mentődik, így minden böngésző ugyanazt az oldalt mutatja. A telefon egy oszlopot mutat, ugyanabban
-  a sorrendben.
+  a sorrendben; fekvő helyzetbe fordítva kihasználja a szélességét.
 - Az **Elrendezés visszaállítása** (feloldott állapotban látható) visszaállítja az oldalt az eredeti állapotába.
+
+**Telefonon** *(v2.9.2)*, álló és fekvő helyzetben egyaránt, a fejléc és a lapok a jobb felső sarokban lévő **☰** menüben
+vannak — a fűnyíróválasztó és annak kapcsolata, a lapok, a 🔒 Elrendezés, a súgó- és fiókgombok, valamint az ehhez a hálózathoz
+tartozó hivatkozás —, így az oldal rögtön a tetején kezdődik.
 
 ## Állapotsor 🧰
 
@@ -89,7 +96,9 @@ Minden térképvezérlő egyetlen **Térképbeállítások** dobozban ül a tér
 képanyag (Műholdkép, Utcatérkép, szolgáltató, képanyag rögzítése, további térképek, újratöltés) és a rétegek
 (Lenyírva, Pontossági hőtérkép, Kapcsolati hőtérkép, Frissesség, Jelölés hibánál). A neve melletti ▸ gombbal a
 címsorára csukódik össze. Az összecsukás a vezérlőket rejti el, nem a festést: egy bekapcsolt réteg a térképen
-marad. Az állapotát ezen az eszközön jegyzi meg; kezdetben asztali gépen nyitva, telefonon csukva.
+marad. *(v2.9.2)* A nyitott vagy csukott állapot az összes telefonra, illetve az összes számítógépre közösen mentődik, így minden
+telefonja ugyanazt mutatja; telefonon kezdetben csukva. Teljes képernyőn a térkép kitölti a képernyőt, és ezek a kapcsolók az
+állapotsor alatt helyezkednek el.
 
 ### Térképrétegek
 

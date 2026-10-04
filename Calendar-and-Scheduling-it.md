@@ -65,6 +65,14 @@ La tua scelta on/off viene ricordata e ricontrollata ogni volta che ti connetti 
 
 Parti da **Programma un taglio** nella scheda Panoramica o Calendario.
 
+**Quando parte** *(v2.9.2)*: un taglio programmato aspetta che la batteria raggiunga il livello di ripresa di **Ricarica e riprendi**
+(**80%** quando Ricarica e riprendi è disattivato) e, con Ricarica e riprendi attivo, parte solo entro la sua fascia **Ora di inizio – Ora di fine**.
+Se quella fascia si esaurisce per la giornata, il taglio viene **saltato** e ti viene comunicato (registro eventi e notifica sul telefono). Un
+avvio a cui il robot non dà seguito viene ritentato.
+
+**Ordine delle zone** *(v2.9.2)*: **Scegli zone…** elenca le tue zone nell'**Ordine di taglio** in cui le spunti; trascinane una per spostarla.
+Le zone su altre mappe salvate vengono tagliate mappa per mappa, nell'ordine in cui ogni mappa compare per la prima volta.
+
 ### Regole di ripetizione
 
 - **Una volta**, **ogni settimana** oppure **giorni pari/dispari**.
@@ -99,6 +107,11 @@ Il Toolkit **legge le programmazioni che hai creato nell'app ufficiale Lymow**, 
 calendario, **ti avvisa quando una si sovrappone a un taglio del Toolkit** e può **eliminare** per te una programmazione
 dell'app ufficiale. Così eviti il classico problema di due programmatori che si contendono lo stesso
 robot.
+
+*(v2.9.2)* Vengono eseguite dal robot stesso, quindi le regole del Toolkit (carica, orari) non si applicano a loro — il calendario
+lo indica. Aprine una e premi **✎ Modifica nel Toolkit**: quando salvi, diventa una programmazione del Toolkit e viene rimossa
+dall'app Lymow. Il Toolkit verifica con il robot che sia stata rimossa, così non viene mai eseguita due volte; se il robot non lo conferma,
+la tua copia nel Toolkit resta disattivata e ti viene comunicato. Ogni zona viene tagliata con le proprie impostazioni di taglio salvate.
 
 *(v2.8.1)* Aprendo il calendario vengono rilette dal robot, e una riga sotto il calendario indica quando sono
 state lette l'ultima volta (**📱 Programmazioni dell'app ufficiale: lette dal robot 2 min fa**). **Annulla i tagli non

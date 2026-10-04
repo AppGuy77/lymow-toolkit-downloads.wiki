@@ -35,6 +35,16 @@ datorn.
 svänger, två tangenter samtidigt kör i en båge, och när du släpper stannar klipparen. Hastighet = **Maximal körhastighet**. Precis som joysticken
 fungerar de bara med en livebild, och aldrig medan du skriver i ett fält, har ett skjutreglage eller en rullgardinsmeny i fokus, har en dialogruta
 öppen eller håller ned Ctrl / Alt / ⌘. Byter du fönster eller flik medan en tangent hålls ned stannar klipparen.
+**Piltangenternas känslighet** *(v2.9.2, Fjärrstyrning → Kameraalternativ)*: hur långt tangenterna trycker joysticken — **1 Lätt** (en tredjedel
+av vägen), **2 Mellan** (halvvägs) eller **3 Fullt** (hela vägen). Den första piltryckningen efter varje kamerastart frågar vilken (klicka, eller tryck på **1**, **2** eller **3**); medan du kör ändrar
+samma tangenter den, och det gör även den här inställningen.
+
+**WiFi-bilden hålls redo** *(v2.9.2)*: när du har lämnat Fjärrstyrning eller stängt en kameravy hålls WiFi-bilden
+redo i 5 minuter i ditt hemnätverk, så att den öppnas igen direkt. **Stoppa kamera** avslutar den omedelbart. Den använder ingen moln-
+eller mobildata.
+
+**Utom räckhåll** *(v2.9.2)*: en joystickrörelse skickas inte till en klippare som har slutat svara, och körning kräver en
+kamerabild från de senaste 1,5 sekunderna. Ett stopp går alltid fram.
 
 **En tappad bild släpper taget** *(v2.9)*. När en bild via direkt-WiFi eller 4G tappas släpper joysticken och tangenterna taget direkt
 och klipparen får ett enda stoppkommando.

@@ -22,9 +22,16 @@ seda paigutada. Iga lehe laadimine algab lukustatult, nii et midagi ei liigu kog
     veergu reas).
 - Lohista **kahe veeru vahelist serva**, et määrata nende laiused, ja jaotise **alumist serva**, et määrata selle kõrgus
   (topeltklõps sellel serval võtab muudatuse tagasi).
+- **Olekuriba üksused** *(v2.9.2)*: kui paigutus on lukust lahti, näitab kaardi olekuriba iga üksust väikese nupuna — puuduta
+  üht, et seda näidata (✓) või peita (+): RTK, Aku, WiFi, 4G, Olek, Niitmise edenemine, Asukoht, Viimane lõpetatud niitmine.
+  Kaugjuhtimine hoiab oma kaameravaadete jaoks oma valikut; telefon ja arvuti hoiavad kumbki enda oma.
 - Paigutus salvestatakse Toolkitis, nii et iga brauser näitab sama lehte. Telefon näitab ühte veergu, samas
-  järjekorras.
+  järjekorras; külili pööratuna kasutab see kogu oma laiust.
 - **Lähtesta paigutus** (nähtav, kui lukk on lahti) taastab lehe algse kuju.
+
+**Telefonis** *(v2.9.2)*, nii püsti kui külili, on päis ja vahelehed paremas ülanurgas olevas menüüs **☰** —
+niidukivalija ja selle ühendus, vahelehed, 🔒 Paigutus, abi- ja kontonupud ning selle võrgu link — nii et leht algab
+kohe ülevalt.
 
 ## Olekuriba 🧰
 
@@ -87,8 +94,9 @@ Sinu päris RTK tsoonid, joonistatuna satelliidi- või tänavapildi peale.
 Kõik kaardi juhtelemendid asuvad ühes konteineris **Kaardi seaded** kaardi kohal — taust ja pildid (Satelliit,
 Tänavakaart, teenusepakkuja, pildi lukk, lisakaardid, uuesti laadimine) ning ülekatted (Niidetud, Täpsuse
 soojuskaart, Ühenduse soojuskaart, Värskus, Märgistus vea korral). See voltub pealkirjareani nime kõrval oleva ▸
-abil. Kokkuvoltimine peidab juhtelemendid, mitte joonistuse: sisselülitatud ülekate jääb kaardile. Oma oleku jätab
-see selles seadmes meelde; alguses lauaarvutis avatud, telefonis suletud.
+abil. Kokkuvoltimine peidab juhtelemendid, mitte joonistuse: sisselülitatud ülekate jääb kaardile. *(v2.9.2)* Avatud
+või suletud olek salvestatakse eraldi kõigile telefonidele ja kõigile arvutitele, nii et kõik sinu telefonid näitavad sama;
+telefonis alguses suletud. Täisekraanil täidab kaart kogu ekraani ja need lülitid asuvad olekuriba all.
 
 ### Kaardikihid
 

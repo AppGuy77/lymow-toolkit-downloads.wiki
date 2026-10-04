@@ -69,6 +69,9 @@ enfoque.
 
 ## Cómo leerlos
 
+**Conservar (días)** *(v2.9.2, Mapa ⚙️)*: los mapas de calor del enlace y de calor de precisión conservan cada uno sus últimos 1–365 días (30 si no
+lo cambias); las lecturas más antiguas se eliminan cada hora.
+
 - Ambos dan **más peso a las pasadas recientes**, así que una zona muerta **persistente** destaca con claridad
   mientras que un fallo puntual se desvanece. Es deliberado: evita que una mala tarde manche
   el mapa de forma permanente.

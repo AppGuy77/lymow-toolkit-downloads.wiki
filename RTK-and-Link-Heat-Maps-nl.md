@@ -69,6 +69,9 @@ aanpak nodig heeft.
 
 ## Hoe je ze leest
 
+**Bewaren (dagen)** *(v2.9.2, Kaart ⚙️)*: de Verbindingskaart en de Nauwkeurigheidskaart bewaren elk hun laatste 1–365 dagen (30 tenzij
+je dit wijzigt); oudere metingen worden elk uur verwijderd.
+
 - Beide wegen **recente beurten zwaarder mee**, dus een **hardnekkige** dode zone springt er duidelijk uit
   terwijl een eenmalige dip wegtrekt. Dat is bewust — zo kan één slechte middag de kaart niet
   blijvend bevlekken.

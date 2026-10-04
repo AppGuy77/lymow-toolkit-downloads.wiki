@@ -22,9 +22,16 @@ arrangere den. Hver sideindlæsning starter låst, så intet flyttes ved en fejl
     kolonner i en række).
 - Træk **kanten mellem to kolonner** for at indstille deres bredde, og en sektions **nederste kant** for at indstille dens højde
   (dobbeltklik på den kant for at fortryde).
+- **Statuslinjens elementer** *(v2.9.2)*: når siden er låst op, viser kortets statuslinje hvert element som en brik — tryk på en for at
+  vise (✓) eller skjule (+) den: RTK, Batteri, WiFi, 4G, Status, Klippefremgang, Position, Sidste afsluttede klipning. Fjernstyringen
+  har sit eget valg for sine kameravisninger; en telefon og en computer har hver deres eget.
 - Layoutet gemmes i Toolkittet, så alle browsere viser den samme side. En telefon viser én kolonne i samme
-  rækkefølge.
+  rækkefølge; vendt på tværs bruger den hele sin bredde.
 - **Nulstil layout** (vises, mens siden er låst op) sætter siden tilbage, som den var fra starten.
+
+**På en telefon** *(v2.9.2)*, på højkant eller på tværs, ligger sidehovedet og fanerne i **☰**-menuen i øverste højre
+hjørne — plæneklippervælgeren og dens forbindelse, fanerne, 🔒 Layout, hjælp- og kontoknapperne og dette netværks
+link — så siden starter helt oppe i toppen.
 
 ## Statuslinje 🧰
 
@@ -98,7 +105,8 @@ Alle kortets betjeningselementer sidder i én **Kortindstillinger**-boks over ko
 billederne (Satellit, Vejkort, udbyder, billedlås, ekstra kort, genindlæs) og overlejringerne
 (Klippet, Præcisionsvarmekort, Forbindelsesvarmekort, Friskhed, Markér ved fejl). Den folder sig sammen til sin titellinje med ▸
 ved siden af navnet. Sammenfoldning skjuler betjeningselementerne, ikke det tegnede: en overlejring, du har slået til, bliver på
-kortet. Den husker sin tilstand på denne enhed; åben på en computer, lukket på en telefon fra starten.
+kortet. *(v2.9.2)* Om den er åben eller lukket, gemmes for alle telefoner eller alle computere, så alle dine telefoner viser det samme; lukket på en
+telefon fra starten. I fuldskærm fylder kortet skærmen, og disse kontakter sidder under statuslinjen.
 
 ### Overlejringer på kortet
 

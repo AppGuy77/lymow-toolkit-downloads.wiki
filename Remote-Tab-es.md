@@ -36,6 +36,16 @@ giran, dos teclas a la vez trazan un arco, y al soltarlas el robot se detiene. V
 joystick, solo funcionan con una imagen en directo, y nunca mientras escribes en un campo, tienes un deslizador o un desplegable con el
 foco, tienes un diálogo abierto o mantienes pulsado Ctrl / Alt / ⌘. Cambiar de ventana o de pestaña mientras mantienes una tecla
 pulsada detiene el robot.
+**Respuesta de las flechas** *(v2.9.2, Control remoto → Opciones de cámara)*: cuánto empujan las teclas el joystick: **1 Suave** (un tercio
+del recorrido), **2 Media** (la mitad) o **3 Máxima** (hasta el fondo). La primera pulsación de una flecha tras cada inicio de la cámara pregunta cuál (haz clic, o pulsa **1**, **2** o **3**); mientras conduces, las
+mismas teclas lo cambian, y también este ajuste.
+
+**La imagen por WiFi se mantiene lista** *(v2.9.2)*: después de salir del Control remoto o de cerrar una vista de cámara, la imagen por WiFi se mantiene
+lista durante 5 minutos en tu red doméstica, así que se vuelve a abrir al instante. **Detener cámara** la termina de inmediato. No usa datos de la nube
+ni datos móviles.
+
+**Fuera de alcance** *(v2.9.2)*: un movimiento del joystick no se envía a un robot que ha dejado de responder, y para conducir hace falta una
+imagen de cámara de los últimos 1,5 segundos. Una parada siempre se envía.
 
 **Si se pierde la imagen, los controles se sueltan** *(v2.9)*. Cuando se pierde una imagen por WiFi directa o por 4G, el joystick y
 las teclas se sueltan al instante y el robot recibe una sola orden de parada.

@@ -65,6 +65,14 @@ Je aan/uit-keuze wordt onthouden en opnieuw gecontroleerd elke keer dat je verbi
 
 Begin met **Maaibeurt inplannen** op het tabblad Overzicht of Kalender.
 
+**Wanneer hij start** *(v2.9.2)*: een geplande maaibeurt wacht tot de accu het hervatniveau van **Opladen & hervatten** bereikt
+(**80%** als Opladen & hervatten uit staat) en start, met Opladen & hervatten aan, alleen binnen de uren van **Starttijd – Eindtijd**.
+Als die voor die dag op zijn, wordt de maaibeurt **overgeslagen** en krijg je een melding (gebeurtenislogboek en telefoonmelding). Een
+start waar de maaier niet op reageert, wordt opnieuw geprobeerd.
+
+**Zonevolgorde** *(v2.9.2)*: **Zones kiezen…** zet je zones in de **Maaivolgorde** waarin je ze aanvinkt; sleep er een om hem te verplaatsen.
+Zones op andere opgeslagen kaarten worden kaart voor kaart gemaaid, in de volgorde waarin elke kaart voor het eerst voorkomt.
+
 ### Herhaalregels
 
 - **Eenmalig**, **wekelijks** of **even/oneven dagen**.
@@ -99,6 +107,11 @@ De Toolkit **leest de schema's die je in de officiële Lymow-app hebt gemaakt**,
 kalender, **waarschuwt je als een ervan overlapt met een Toolkit-maaibeurt**, en kan een schema uit de
 officiële app voor je **verwijderen**. Zo voorkom je het klassieke probleem van twee planners die om dezelfde
 maaier vechten.
+
+*(v2.9.2)* Ze draaien op de maaier zelf, dus de regels van de Toolkit (laden, uren) gelden niet voor ze — de kalender zegt dat
+ook. Open er een en druk op **✎ Bewerken in de Toolkit**: als je opslaat, wordt het een Toolkit-schema en wordt het uit de
+Lymow-app verwijderd. De Toolkit controleert bij de maaier dat het verwijderd is, zodat het nooit twee keer draait; als de maaier dat niet bevestigt,
+blijft je Toolkit-kopie uitgeschakeld en krijg je een melding. Elke zone maait met zijn eigen opgeslagen maai-instellingen.
 
 *(v2.8.1)* Als je de kalender opent, worden ze opnieuw van de maaier gelezen, en een regel onder de kalender zegt wanneer ze
 voor het laatst zijn gelezen (**📱 Schema's uit de officiële app: 2 min geleden van de maaier gelezen**). **Maaibeurten annuleren die de Toolkit niet heeft

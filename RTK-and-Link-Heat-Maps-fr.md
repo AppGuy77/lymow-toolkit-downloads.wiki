@@ -78,6 +78,9 @@ approche.
 
 ## Comment les lire
 
+**Conserver (jours)** *(v2.9.2, Carte ⚙️)* : les cartes Chaleur de liaison et Chaleur de précision conservent chacune leurs 1 à 365 derniers jours (30 si
+vous ne le modifiez pas) ; les mesures plus anciennes sont supprimées toutes les heures.
+
 - Les deux donnent **plus de poids aux passages récents**, de sorte qu'une zone morte **persistante** ressort clairement
   tandis qu'un incident isolé s'estompe. C'est voulu — cela évite qu'un mauvais après-midi ne tache
   définitivement la carte.

@@ -36,6 +36,16 @@ lenken, zwei Tasten zusammen fahren einen Bogen, und Loslassen stoppt den Mäher
 der Joystick funktionieren sie nur mit einem Live-Bild und nie, während du in ein Feld tippst, ein Schieberegler oder eine
 Auswahlliste den Fokus hat, ein Dialog offen ist oder du Strg / Alt / ⌘ gedrückt hältst. Wechselst du das Fenster oder den Tab,
 während eine Taste gedrückt ist, stoppt der Mäher.
+**Ansprechverhalten der Pfeiltasten** *(v2.9.2, Fernsteuerung → Kameraoptionen)*: wie weit die Tasten den Joystick drücken — **1 Leicht** (ein Drittel
+des Wegs), **2 Mittel** (die Hälfte) oder **3 Voll** (ganz). Der erste Pfeiltastendruck nach jedem Kamerastart fragt, welche Stufe (klicken oder **1**, **2** oder **3** drücken); während du fährst, ändern
+dieselben Tasten sie, ebenso wie diese Einstellung.
+
+**Das WiFi-Bild bleibt bereit** *(v2.9.2)*: Nachdem du die Fernsteuerung verlassen oder eine Kameraansicht geschlossen hast, bleibt das WiFi-Bild
+in deinem Heimnetzwerk 5 Minuten lang bereit, sodass es sofort wieder öffnet. **Kamera stoppen** beendet es sofort. Es verbraucht keine Cloud-
+oder Mobilfunkdaten.
+
+**Außer Reichweite** *(v2.9.2)*: Eine Joystick-Bewegung wird nicht an einen Mäher gesendet, der nicht mehr antwortet, und zum Fahren ist ein
+Kamerabild aus den letzten 1,5 Sekunden nötig. Ein Stopp geht immer durch.
 
 **Ein abgerissenes Bild lässt los** *(v2.9)*. Bricht ein direktes WLAN- oder 4G-Bild ab, lassen Joystick und Tasten sofort
 los, und der Mäher bekommt einen einzigen Stopp.

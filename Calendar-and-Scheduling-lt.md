@@ -65,6 +65,14 @@ Jūsų įjungimo / išjungimo pasirinkimas įsimenamas ir iš naujo tikrinamas k
 
 Pradėkite nuo **Suplanuoti pjovimą** skirtuke Apžvalga arba Kalendorius.
 
+**Kada jis prasideda** *(v2.9.2)*: suplanuotas pjovimas laukia, kol akumuliatorius pasieks funkcijos **Įkrovimas ir tęsimas** tęsimo lygį
+(**80%**, kai funkcija „Įkrovimas ir tęsimas“ išjungta), o kai ji įjungta, prasideda tik intervale **Pradžios laikas – Pabaigos laikas**.
+Jei tą dieną šis laikas baigiasi, pjovimas **praleidžiamas** ir jums apie tai pranešama (įvykių žurnale ir pranešimu telefone).
+Paleidimas, į kurį vejapjovė nesureaguoja, bandomas iš naujo.
+
+**Zonų tvarka** *(v2.9.2)*: **Pasirinkti zonas…** išvardija jūsų zonas sąraše **Pjovimo tvarka** ta tvarka, kuria jas pažymite; vilkite zoną, kad ją perkeltumėte.
+Kitų išsaugotų žemėlapių zonos pjaunamos žemėlapis po žemėlapio, ta tvarka, kuria kiekvienas žemėlapis pasirodo pirmą kartą.
+
 ### Kartojimo taisyklės
 
 - **Vieną kartą**, **kas savaitę** arba **lyginėmis / nelyginėmis dienomis**.
@@ -99,6 +107,11 @@ Toolkit **skaito tvarkaraščius, kuriuos sukūrėte oficialioje Lymow programė
 kalendoriuje, **įspėja, kai vienas persidengia su Toolkit pjovimu**, ir gali **ištrinti** oficialios programėlės
 tvarkaraštį už jus. Taip išvengiama klasikinės problemos, kai du planuokliai kaunasi dėl tos pačios
 vejapjovės.
+
+*(v2.9.2)* Jie vykdomi pačioje vejapjovėje, todėl Toolkit taisyklės (įkrova, valandos) jiems negalioja — kalendoriuje tai
+nurodyta. Atverkite vieną ir paspauskite **✎ Redaguoti per Toolkit**: išsaugojus jis tampa Toolkit tvarkaraščiu ir pašalinamas iš
+Lymow programėlės. Toolkit pasitikrina su vejapjove, kad jis buvo pašalintas, todėl jis niekada nevykdomas dukart; jei vejapjovė to nepatvirtina,
+jūsų Toolkit kopija paliekama išjungta ir jums apie tai pranešama. Kiekviena zona pjaunama su savo išsaugotais pjovimo nustatymais.
 
 *(v2.8.1)* Atidarius kalendorių, jie vėl nuskaitomi iš vejapjovės, o eilutė po kalendoriumi nurodo, kada jie
 buvo nuskaityti paskutinį kartą (**📱 Oficialios programėlės tvarkaraščiai: nuskaityti iš vejapjovės prieš 2 min**). **Atšaukti ne Toolkit

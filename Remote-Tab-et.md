@@ -34,6 +34,16 @@ kunagi arvutit.
 pööravad, kaks klahvi koos sõidavad kaares ning lahti laskmine peatab niiduki. Kiirus = **Maksimaalne sõidukiirus**. Nagu juhtkang,
 töötavad need ainult otsepildiga ja mitte kunagi siis, kui kirjutad väljale, liugur või rippmenüü on fookuses, dialoog on
 avatud või hoiad all Ctrl / Alt / ⌘. Akna või vahelehe vahetamine klahvi all hoides peatab niiduki.
+**Nooleklahvide tundlikkus** *(v2.9.2, Kaugjuhtimine → Kaamera valikud)*: kui kaugele klahvid juhtkangi lükkavad — **1 Kerge** (kolmandik
+teest), **2 Keskmine** (pool) või **3 Täis** (lõpuni). Esimene noolevajutus pärast iga kaamera käivitamist küsib, milline (klõpsa või vajuta **1**, **2** või **3**); sõidu ajal muudavad seda
+samad klahvid ja ka see seade.
+
+**WiFi-pilt püsib valmis** *(v2.9.2)*: pärast seda, kui lahkud kaugjuhtimisest või sulged kaameravaate, püsib WiFi-pilt
+sinu koduvõrgus 5 minutit valmis, nii et see avaneb uuesti kohe. **Peata kaamera** lõpetab selle kohe. See ei kasuta pilve-
+ega mobiilset andmesidet.
+
+**Levist väljas** *(v2.9.2)*: juhtkangi liigutust ei saadeta niidukile, mis on lakanud vastamast, ja sõitmiseks on vaja
+kaamerapilti viimase 1,5 sekundi seest. Peatamiskäsk läheb alati läbi.
 
 **Katkenud pilt vabastab juhtimise** *(v2.9)*. Kui otse-WiFi või 4G pilt katkeb, lasevad juhtkang ja klahvid kohe lahti
 ja niiduk saab ühe peatamiskäsu.

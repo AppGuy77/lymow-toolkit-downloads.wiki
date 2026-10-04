@@ -35,6 +35,16 @@ nastavení na počítači.
 zatáčí, dvě klávesy současně jedou po oblouku a po puštění se sekačka zastaví. Rychlost = **Max. rychlost jízdy**. Stejně jako
 joystick fungují jen s živým obrazem a nikdy, když píšete do pole, máte zaměřený posuvník nebo rozbalovací seznam, máte otevřený
 dialog nebo držíte Ctrl / Alt / ⌘. Přepnutí okna nebo karty, zatímco držíte klávesu, sekačku zastaví.
+**Odezva šipek** *(v2.9.2, Ovládání → Možnosti kamery)*: jak daleko klávesy vychýlí joystick — **1 Lehká** (do třetiny
+dráhy), **2 Střední** (do poloviny) nebo **3 Plná** (naplno). První stisk šipky po každém spuštění kamery se zeptá, kterou chcete (klikněte, nebo stiskněte **1**, **2** či **3**); během jízdy ji
+mění stejné klávesy a také toto nastavení.
+
+**Obraz přes WiFi zůstává připravený** *(v2.9.2)*: poté, co opustíte Ovládání nebo zavřete zobrazení kamery, zůstává obraz přes WiFi
+ve vaší domácí síti připravený ještě 5 minut, takže se znovu otevře okamžitě. **Zastavit kameru** jej ukončí ihned. Nevyužívá žádná cloudová
+ani mobilní data.
+
+**Mimo dosah** *(v2.9.2)*: pohyb joystickem se neodešle sekačce, která přestala odpovídat, a k jízdě je potřeba
+obraz z kamery z posledních 1,5 sekundy. Zastavení projde vždy.
 
 **Výpadek obrazu uvolní ovládání** *(v2.9)*. Když vypadne obraz přes přímou WiFi nebo 4G, joystick i klávesy se okamžitě
 uvolní a sekačka dostane jeden povel k zastavení.

@@ -35,6 +35,16 @@ the computer.
 turn, two keys together drive an arc, and letting go stops the mower. Speed = **Max drive speed**. Like the joystick they
 work only with a live picture, and never while you type in a field, have a slider or drop-down focused, have a dialog
 open or hold Ctrl / Alt / ⌘. Switching windows or tabs while a key is held stops the mower.
+**Arrow responsiveness** *(v2.9.2, Remote → Camera options)*: how far the keys push the joystick — **1 Light** (a third
+of the way), **2 Middle** (half) or **3 Full** (all the way). The first arrow press after each camera start asks which (click, or press **1**, **2** or **3**); while you drive, the
+same keys change it, and so does this setting.
+
+**The WiFi picture stays ready** *(v2.9.2)*: after you leave the Remote or close a camera view, the WiFi picture stays
+ready for 5 minutes on your home network, so it reopens at once. **Stop camera** ends it right away. It uses no cloud
+or cellular data.
+
+**Out of reach** *(v2.9.2)*: a joystick move is not sent to a mower that has stopped answering, and driving needs a
+camera picture from the last 1.5 seconds. A stop always goes through.
 
 **A dropped picture lets go** *(v2.9)*. When a direct-WiFi or 4G picture drops, the joystick and the keys let go at once
 and the mower gets one stop.

@@ -66,6 +66,15 @@ Vaše volba zapnuto/vypnuto se pamatuje a znovu se ověří pokaždé, když se 
 
 Začněte tlačítkem **Naplánovat sekání** na kartě Přehled nebo Kalendář.
 
+**Kdy se spustí** *(v2.9.2)*: naplánované sekání počká, až baterie dosáhne úrovně pro pokračování z **Nabít a pokračovat**
+(**80 %**, když je Nabít a pokračovat vypnuté), a se zapnutým Nabít a pokračovat se spustí jen v rámci svých hodin
+**Čas spuštění – Čas ukončení**. Pokud tyto hodiny pro daný den uplynou, sekání se **přeskočí** a dostanete o tom zprávu
+(protokol událostí a oznámení v telefonu). Spuštění, na které sekačka nezareaguje, se zkusí znovu.
+
+**Pořadí zón** *(v2.9.2)*: **Vybrat zóny…** uvádí vaše zóny v seznamu **Pořadí sekání** tak, jak je postupně zaškrtáváte;
+zónu přesunete přetažením. Zóny na jiných uložených mapách se sekají mapu po mapě, v pořadí, v jakém se každá mapa
+poprvé objeví.
+
 ### Pravidla opakování
 
 - **Jednou**, **týdně**, nebo **sudé/liché dny**.
@@ -100,6 +109,12 @@ Toolkit **čte plány, které jste vytvořili v oficiální aplikaci Lymow**, uk
 kalendáři, **upozorní vás, když se některý překrývá se sekáním z Toolkitu**, a umí za vás plán
 z oficiální aplikace **smazat**. To řeší klasický problém, kdy se dva plánovače perou o stejnou
 sekačku.
+
+*(v2.9.2)* Běží přímo v sekačce, takže se na ně pravidla Toolkitu (nabití, hodiny) nevztahují — kalendář to
+uvádí. Otevřete jeden z nich a stiskněte **✎ Upravit v Toolkitu**: po uložení se z něj stane plán Toolkitu a z aplikace
+Lymow se odstraní. Toolkit si u sekačky ověří, že byl odstraněn, takže se nikdy nespustí dvakrát; pokud to sekačka
+nepotvrdí, vaše kopie v Toolkitu zůstane vypnutá a dostanete o tom zprávu. Každá zóna se seká se svým vlastním uloženým
+nastavením sekání.
 
 *(v2.8.1)* Při otevření kalendáře je Toolkit znovu načte ze sekačky a řádek pod kalendářem uvádí, kdy byly
 naposledy načteny (**📱 Plány z oficiální aplikace: načteny ze sekačky před 2 min**). **Rušit sekání, která Toolkit

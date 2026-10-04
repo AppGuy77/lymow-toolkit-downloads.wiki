@@ -65,6 +65,14 @@ Your on/off choice is remembered and re-checked every time you connect or switch
 
 Start from **Schedule a mow** on either the Overview or Calendar tab.
 
+**When it starts** *(v2.9.2)*: a scheduled mow waits until the battery reaches the **Recharge & Resume** resume level
+(**80%** when Recharge & Resume is off) and, with Recharge & Resume on, starts only inside its **Start Time – End Time**
+hours. If those run out for the day, the mow is **skipped** and you are told (event log and phone notification). A
+start the mower doesn't act on is tried again.
+
+**Zone order** *(v2.9.2)*: **Pick zones…** lists your zones in the **Mow order** you tick them; drag one to move it.
+Zones on other saved maps mow map by map, in the order each map first appears.
+
 ### Repeat rules
 
 - **Once**, **weekly**, or **even/odd days**.
@@ -99,6 +107,11 @@ The toolkit **reads the schedules you made in the official Lymow app**, shows th
 calendar, **warns you when one overlaps a toolkit mow**, and can **delete** an official-app
 schedule for you. That avoids the classic problem of two schedulers fighting over the same
 mower.
+
+*(v2.9.2)* They run on the mower itself, so the Toolkit's rules (charge, hours) don't apply to them — the calendar says
+so. Open one and press **✎ Edit in the Toolkit**: when you save, it becomes a Toolkit schedule and is removed from the
+Lymow app. The Toolkit checks with the mower that it was removed, so it never runs twice; if the mower doesn't confirm,
+your Toolkit copy is kept switched off and you are told. Each zone mows with its own saved cut settings.
 
 *(v2.8.1)* Opening the calendar reads them from the mower again, and a line under the calendar says when they
 were last read (**📱 Official-app schedules: read from the mower 2 min ago**). **Cancel mows the Toolkit didn't

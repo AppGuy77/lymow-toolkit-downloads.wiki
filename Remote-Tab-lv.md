@@ -36,6 +36,16 @@ pagriež, divi taustiņi kopā brauc pa loku, un, tos atlaižot, pļāvējs apst
 kursorsvira, tie darbojas tikai ar tiešraides attēlu un nekad tad, kad rakstāt laukā, kad fokusā ir slīdnis vai nolaižamais
 saraksts, kad ir atvērts dialoglodziņš vai kad turat Ctrl / Alt / ⌘. Ja pārslēdzat logus vai cilnes, kamēr taustiņš ir
 nospiests, pļāvējs apstājas.
+**Bulttaustiņu jutība** *(v2.9.2, Tālvadība → Kameras opcijas)*: cik tālu taustiņi nospiež kursorsviru — **1 Viegli** (trešdaļa
+no gājiena), **2 Vidēji** (puse) vai **3 Pilnībā** (līdz galam). Pirmais bulttaustiņa nospiediens pēc katras kameras palaišanas jautā, kuru līmeni izmantot (noklikšķiniet vai nospiediet **1**, **2** vai **3**); braukšanas laikā
+tie paši taustiņi to maina, un to maina arī šis iestatījums.
+
+**WiFi attēls paliek gatavs** *(v2.9.2)*: kad pametat Tālvadību vai aizverat kameras skatu, WiFi attēls jūsu mājas tīklā
+paliek gatavs 5 minūtes, tāpēc tas atveras uzreiz. **Apturēt kameru** to beidz nekavējoties. Tas neizmanto ne mākoņa,
+ne mobilos datus.
+
+**Ārpus sasniedzamības** *(v2.9.2)*: kursorsviras kustība netiek sūtīta pļāvējam, kas ir pārstājis atbildēt, un braukšanai ir vajadzīgs
+kameras attēls no pēdējām 1,5 sekundēm. Apturēšanas komanda tiek nosūtīta vienmēr.
 
 **Pazudis attēls atlaiž vadību** *(v2.9)*. Kad tiešā WiFi vai 4G attēls pazūd, kursorsvira un taustiņi uzreiz atlaiž
 vadību, un pļāvējs saņem vienu apturēšanas komandu.

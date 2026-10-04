@@ -1,5 +1,19 @@
 # Release History
 
+## v2.9.2 — 2026-10-04
+
+**Schedules follow your charge rules**: a scheduled mow waits for the Recharge & Resume resume level (80% when it's off)
+and starts only inside its hours; when they run out it is skipped and you are told. **Zones mow in the order you pick**
+(drag them in the schedule's Mow order). **Official-app schedules** are marked, and **Edit in the Toolkit** makes one a
+Toolkit schedule and removes it from the app. **Phones**: the header and tabs are in a **☰** menu, upright or sideways.
+**The status bar's items**: with 🔒 Layout unlocked, tap them to show or hide — the map and the camera views each keep
+their own; Position and Last finished mow can be added. The fullscreen map should fill the screen on every phone.
+**The camera picture through the Toolkit should stay clean in motion** (the away link, Home Assistant), and the WiFi
+picture stays ready for 5 minutes so it reopens at once. **Joystick moves made while the mower was out of reach should
+no longer run when it reconnects.** **Arrow responsiveness** (Remote → Camera options): asked at each camera start;
+**1**, **2** or **3** change it while you drive. **Keep for (days)** on every log you can switch on. See **[Calendar and Scheduling](Calendar-and-Scheduling)**,
+**[Overview Tab](Overview-Tab)**, **[Remote Tab](Remote-Tab)** and **[Advanced Data Tab](Advanced-Data-Tab)**.
+
 ## v2.9.1 — 2026-10-03
 
 **Dashboard text should stay inside its tiles** at every screen size, on phones and computers, in every language: long

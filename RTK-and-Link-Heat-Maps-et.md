@@ -79,6 +79,9 @@ vajab teistsugust lähenemist.
 
 ## Kuidas neid lugeda
 
+**Säilita (päeva)** *(v2.9.2, Kaart ⚙️)*: ühenduse soojuskaart ja täpsuse soojuskaart säilitavad kumbki oma viimased 1–365 päeva (30, kui
+sa seda ei muuda); vanemad näidud eemaldatakse iga tund.
+
 - Mõlemad annavad **hiljutistele läbimistele suurema kaalu**, nii et **püsiv** surnud tsoon
   paistab selgelt silma, samas kui ühekordne tõrge kaob. See on tahtlik — see hoiab ära ühe halva
   pärastlõuna jäädava jälje kaardil.

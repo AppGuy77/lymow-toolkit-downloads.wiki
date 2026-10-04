@@ -23,9 +23,16 @@ tā atkal tiek bloķēta.
     kolonnām vienā rindā).
 - Velciet **robežu starp divām kolonnām**, lai iestatītu to platumu, un sadaļas **apakšējo malu**, lai iestatītu tās
   augstumu (veiciet dubultklikšķi uz šīs malas, lai to atsauktu).
+- **Statusa joslas elementi** *(v2.9.2)*: kamēr izkārtojums ir atbloķēts, kartes statusa josla rāda katru elementu kā žetonu — pieskarieties tam, lai
+  to parādītu (✓) vai paslēptu (+): RTK, Akumulators, WiFi, 4G, Statuss, Pļaušanas gaita, Pozīcija, Pēdējā pabeigtā pļaušana. Tālvadība
+  saviem kameras skatiem patur savu izvēli; tālrunis un dators katrs patur savējo.
 - Izkārtojums tiek saglabāts Toolkit, tāpēc katrs pārlūks rāda vienu un to pašu lapu. Tālrunis rāda vienu kolonnu
-  tādā pašā secībā.
+  tādā pašā secībā; pagriezts horizontāli, tas izmanto visu savu platumu.
 - **Atiestatīt izkārtojumu** (redzams, kamēr lapa ir atbloķēta) atjauno lapas sākotnējo izskatu.
+
+**Tālrunī** *(v2.9.2)*, gan vertikāli, gan horizontāli, galvene un cilnes atrodas izvēlnē **☰** augšējā labajā
+stūrī — pļāvēja izvēle un tā savienojums, cilnes, 🔒 Izkārtojums, palīdzības un konta pogas un šī tīkla
+saite —, tāpēc lapa sākas pašā augšā.
 
 ## Statusa josla 🧰
 
@@ -100,7 +107,8 @@ Visas kartes vadīklas atrodas vienā konteinerā **Kartes iestatījumi** virs k
 attēli (Satelīts, Ielu karte, pakalpojumu sniedzējs, attēla fiksācija, papildu kartes, pārlādēšana) un pārklājumi
 (Nopļauts, Precizitātes karte, Savienojuma karte, Svaigums, Kļūdas atzīmēšana). Tas salokās līdz virsraksta rindai ar ▸
 blakus nosaukumam. Salocīšana paslēpj vadīklas, nevis zīmējumu: ieslēgts pārklājums paliek uz
-kartes. Savu stāvokli tas atceras šajā ierīcē; sākumā datorā atvērts, tālrunī aizvērts.
+kartes. *(v2.9.2)* Tas, vai konteiners ir atvērts vai aizvērts, tiek saglabāts visiem tālruņiem vai visiem datoriem, tāpēc visi jūsu tālruņi rāda to pašu; tālrunī
+sākumā aizvērts. Pilnekrāna režīmā karte aizpilda ekrānu, un šie slēdži atrodas zem statusa joslas.
 
 ### Kartes pārklājumi
 

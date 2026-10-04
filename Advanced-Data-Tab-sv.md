@@ -96,6 +96,10 @@ behåller de senaste värdena.
 
 ## Händelselogg 🧰
 
+**Spara i (dagar)** *(v2.9.2)*: Händelselogg, Telemetrihistorik, Batteri och laddning och RTK-loggen har var sin
+**Spara i**-ruta bredvid sitt reglage. Var och en behåller sina senaste 1–365 dagar (30 om du inte ändrar det); äldre poster
+tas bort varje timme.
+
 En daterad historik över allt som spelade roll:
 
 - Varje **ändring i vad klipparen gör** — startad, återupptagen, pausad, på väg hem, dockad,

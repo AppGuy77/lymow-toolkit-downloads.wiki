@@ -35,6 +35,16 @@ modifica sul telefono non cambia mai il computer.
 sterzano, due tasti insieme guidano in curva, e quando li rilasci il robot si ferma. Velocità = **Velocità di guida massima**. Come il
 joystick funzionano solo con un'immagine dal vivo, e mai mentre scrivi in un campo, hai un cursore o un menu a discesa selezionato, hai
 una finestra di dialogo aperta o tieni premuto Ctrl / Alt / ⌘. Cambiare finestra o scheda mentre tieni premuto un tasto ferma il robot.
+**Reattività delle frecce** *(v2.9.2, Controllo remoto → Opzioni telecamera)*: quanto i tasti spingono il joystick — **1 Leggera** (un terzo
+della corsa), **2 Media** (metà) o **3 Piena** (fino in fondo). La prima pressione di una freccia dopo ogni avvio della telecamera ti chiede quale (fai clic, oppure premi **1**, **2** o **3**); mentre guidi, gli
+stessi tasti la cambiano, e lo fa anche questa impostazione.
+
+**L'immagine WiFi resta pronta** *(v2.9.2)*: dopo che esci dal Controllo remoto o chiudi una vista della telecamera, l'immagine WiFi resta
+pronta per 5 minuti sulla tua rete di casa, così si riapre subito. **Ferma telecamera** la termina immediatamente. Non usa dati cloud
+né dati cellulare.
+
+**Fuori portata** *(v2.9.2)*: un movimento del joystick non viene inviato a un robot che ha smesso di rispondere, e per guidare serve
+un'immagine della telecamera degli ultimi 1,5 secondi. Uno stop passa sempre.
 
 **Un'immagine persa rilascia i comandi** *(v2.9)*. Quando un'immagine WiFi diretta o 4G si interrompe, il joystick e i tasti si
 rilasciano subito e il robot riceve un solo comando di arresto.

@@ -95,6 +95,10 @@ nem „offline”: az megtartja az utolsó értékeket.
 
 ## Eseménynapló 🧰
 
+**Megőrzés (nap)** *(v2.9.2)*: az Eseménynapló, a Telemetria-előzmények, az Akkumulátor és töltés, valamint az RTK-napló kapcsolója mellett egy-egy
+**Megőrzés:** mező található. Mindegyik az utolsó 1–365 napot őrzi meg (30-at, ha nem módosítja); a régebbi bejegyzéseket
+a rendszer óránként eltávolítja.
+
 Dátumozott előzmény mindenről, ami számított:
 
 - Minden **változás abban, amit a fűnyíró éppen csinál** – indulás, folytatás, szünet, hazaindulás, dokkolás,

@@ -94,6 +94,10 @@ ho nechá připojený, jako dřív. Spánek pro Home Assistant neznamená „off
 
 ## Protokol událostí 🧰
 
+**Uchovávat (dní)** *(v2.9.2)*: Protokol událostí, Historie telemetrie, Baterie a nabíjení a protokol RTK mají každý
+vedle svého přepínače pole **Uchovávat**. Každý uchovává posledních 1–365 dní (30, pokud to nezměníte); starší záznamy se
+odstraňují každou hodinu.
+
 Datovaná historie všeho podstatného:
 
 - Každá **změna toho, co sekačka dělá** — spuštěno, obnoveno, pozastaveno, cesta domů, ve stanici,

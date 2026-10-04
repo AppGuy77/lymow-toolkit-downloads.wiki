@@ -95,6 +95,10 @@ holder forbindelsen åben, som før. I dvale er ikke „offline“ for Home Assi
 
 ## Hændelseslog 🧰
 
+**Gem i (dage)** *(v2.9.2)*: Hændelseslog, Telemetrihistorik, Batteri og opladning og RTK-loggen har hver et
+**Gem i**-felt ved siden af deres kontakt. Hver gemmer sine seneste 1–365 dage (30, medmindre du ændrer det); ældre poster
+fjernes hver time.
+
 En dateret historik over alt, der havde betydning:
 
 - Hver **ændring i, hvad plæneklipperen laver** — startet, genoptaget, på pause, på vej hjem, på ladestationen,

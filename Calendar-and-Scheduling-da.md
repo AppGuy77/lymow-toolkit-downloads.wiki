@@ -65,6 +65,14 @@ Dit til/fra-valg huskes og tjekkes igen, hver gang du forbinder eller skifter pl
 
 Start fra **Planlæg en klipning** på enten fanen Oversigt eller Kalender.
 
+**Hvornår den starter** *(v2.9.2)*: en planlagt klipning venter, til batteriet når genoptagelsesniveauet for **Genoplad og genoptag**
+(**80%**, når Genoplad og genoptag er slået fra), og med Genoplad og genoptag slået til starter den kun inden for sit tidsrum
+**Starttidspunkt – Sluttidspunkt**. Hvis det løber ud for dagen, bliver klipningen **sprunget over**, og du får besked (hændelsesloggen og en
+notifikation på telefonen). En start, som plæneklipperen ikke reagerer på, forsøges igen.
+
+**Zonerækkefølge** *(v2.9.2)*: **Vælg zoner…** viser dine zoner i den **Klipperækkefølge**, du sætter flueben ved dem; træk i en for at flytte den.
+Zoner på andre gemte kort klippes kort for kort, i den rækkefølge hvert kort først optræder.
+
 ### Gentagelsesregler
 
 - **Én gang**, **ugentligt** eller **lige/ulige dage**.
@@ -99,6 +107,11 @@ Toolkittet **læser de tidsplaner, du lavede i den officielle Lymow-app**, viser
 kalenderen, **advarer dig, når en overlapper en Toolkit-klipning**, og kan **slette** en tidsplan
 fra den officielle app for dig. Det undgår det klassiske problem med to planlæggere, der slås om den samme
 plæneklipper.
+
+*(v2.9.2)* De kører på selve plæneklipperen, så Toolkittets regler (opladning, tidsrum) gælder ikke for dem — det står der i
+kalenderen. Åbn en, og tryk på **✎ Rediger i Toolkittet**: når du gemmer, bliver den en Toolkit-plan og fjernes fra
+Lymow-appen. Toolkittet tjekker med plæneklipperen, at den er fjernet, så den aldrig kører to gange; hvis plæneklipperen ikke bekræfter det,
+beholdes din Toolkit-kopi slået fra, og du får besked. Hver zone klippes med sine egne gemte klippeindstillinger.
 
 *(v2.8.1)* Når du åbner kalenderen, læses de fra plæneklipperen igen, og en linje under kalenderen fortæller, hvornår de
 sidst blev læst (**📱 Tidsplaner fra den officielle app: læst fra plæneklipperen for 2 min siden**). **Annuller klipninger, Toolkittet ikke

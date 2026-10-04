@@ -79,6 +79,9 @@ abordagem diferente.
 
 ## Como lê-los
 
+**Guardar durante (dias)** *(v2.9.2, Mapa ⚙️)*: os mapas Calor da ligação e Calor de precisão guardam cada um os seus últimos 1–365 dias (30, a menos que
+altere o valor); as leituras mais antigas são removidas de hora a hora.
+
 - Ambos dão **mais peso às passagens recentes**, por isso uma zona morta **persistente** destaca-se claramente
   enquanto uma falha pontual se desvanece. Isso é intencional — evita que uma tarde má manche
   o mapa para sempre.

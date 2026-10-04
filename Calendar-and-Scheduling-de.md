@@ -66,6 +66,14 @@ Deine Ein/Aus-Wahl wird gemerkt und bei jedem Verbinden oder Mäherwechsel neu g
 
 Starte über **Mähvorgang planen** im Tab Übersicht oder Kalender.
 
+**Wann er startet** *(v2.9.2)*: Ein geplanter Mähvorgang wartet, bis der Akku den Fortsetzungs-Ladestand von **Aufladen & Fortsetzen** erreicht
+(**80 %**, wenn Aufladen & Fortsetzen aus ist), und startet bei eingeschaltetem Aufladen & Fortsetzen nur innerhalb seiner Zeiten **Startzeit – Endzeit**.
+Sind diese Zeiten für den Tag abgelaufen, wird der Mähvorgang **übersprungen**, und du wirst benachrichtigt (Ereignisprotokoll und Handy-Benachrichtigung). Ein
+Start, auf den der Mäher nicht reagiert, wird erneut versucht.
+
+**Zonenreihenfolge** *(v2.9.2)*: **Zonen wählen…** listet deine Zonen in der **Mähreihenfolge**, in der du sie ankreuzt; zieh eine, um sie zu verschieben.
+Zonen auf anderen gespeicherten Karten werden Karte für Karte gemäht, in der Reihenfolge, in der jede Karte zuerst vorkommt.
+
 ### Wiederholungsregeln
 
 - **Einmalig**, **wöchentlich** oder an **geraden/ungeraden Tagen**.
@@ -100,6 +108,11 @@ Das Toolkit **liest die Zeitpläne, die du in der offiziellen Lymow-App angelegt
 **warnt dich, wenn einer sich mit einem Toolkit-Mähvorgang überschneidet**, und kann einen Zeitplan der
 offiziellen App für dich **löschen**. Das vermeidet das klassische Problem, dass sich zwei Zeitplaner um denselben
 Mäher streiten.
+
+*(v2.9.2)* Sie laufen auf dem Mäher selbst, deshalb gelten die Regeln des Toolkits (Ladestand, Zeiten) für sie nicht — das steht auch im
+Kalender. Öffne einen und drück **✎ Im Toolkit bearbeiten**: Beim Speichern wird er zu einem Toolkit-Zeitplan und aus der
+Lymow-App entfernt. Das Toolkit prüft beim Mäher nach, dass er entfernt wurde, damit er nie doppelt läuft; bestätigt der Mäher das nicht,
+bleibt deine Toolkit-Kopie ausgeschaltet, und du wirst benachrichtigt. Jede Zone mäht mit ihren eigenen gespeicherten Schnitteinstellungen.
 
 *(v2.8.1)* Beim Öffnen des Kalenders werden sie erneut vom Mäher gelesen, und eine Zeile unter dem Kalender zeigt, wann sie
 zuletzt gelesen wurden (**📱 Zeitpläne der offiziellen App: vor 2 min vom Mäher gelesen**). **Nicht vom Toolkit

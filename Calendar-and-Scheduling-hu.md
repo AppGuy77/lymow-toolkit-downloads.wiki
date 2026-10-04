@@ -56,6 +56,15 @@ A be/ki választását megjegyzi, és minden csatlakozáskor vagy fűnyíróvál
 
 Induljon a **Nyírás ütemezése** gombtól akár az Áttekintés, akár a Naptár lapon.
 
+**Mikor indul** *(v2.9.2)*: az ütemezett nyírás megvárja, amíg az akkumulátor eléri a **Töltés és folytatás** folytatási szintjét
+(**80%**, ha a Töltés és folytatás ki van kapcsolva), és bekapcsolt Töltés és folytatás mellett csak a **Kezdési idő – Befejezési idő**
+közötti időszakban indul. Ha ez az időszak aznapra lejár, a nyírás **kimarad**, és erről értesítést kap (eseménynapló és telefonos
+értesítés). Ha a fűnyíró nem hajt végre egy indítást, azt a rendszer újra megkísérli.
+
+**Zónasorrend** *(v2.9.2)*: a **Zónák kiválasztása…** a zónákat egy **Nyírási sorrend** listában, a bejelölésük sorrendjében mutatja;
+egy zóna áthelyezéséhez húzza el. A többi mentett térkép zónái térképenként kerülnek nyírásra, abban a sorrendben, ahogyan az egyes
+térképek először előfordulnak.
+
 ### Ismétlési szabályok
 
 - **Egyszer**, **hetente** vagy **páros/páratlan napokon**.
@@ -81,6 +90,11 @@ Minden ütemezett feladat viheti saját vágásmagasságát, nyírási sebesség
 ### A hivatalos alkalmazás ütemezéseiről is tud
 
 A Toolkit **beolvassa a hivatalos Lymow-alkalmazásban készített ütemezéseket**, megjeleníti őket a naptáron, **figyelmeztet, ha egyikük ütközik egy Toolkit-nyírással**, és **törölni** is tud egy hivatalos alkalmazásbeli ütemezést Ön helyett. Ez elkerüli azt a klasszikus gondot, hogy két ütemező küzd ugyanazért a fűnyíróért.
+
+*(v2.9.2)* Ezek magán a fűnyírón futnak, így a Toolkit szabályai (töltés, időszak) nem vonatkoznak rájuk — ezt a naptár is
+jelzi. Nyisson meg egyet, és nyomja meg a **✎ Szerkesztés a Toolkitben** gombot: mentéskor Toolkit-ütemezéssé válik, és törlődik a
+Lymow alkalmazásból. A Toolkit a fűnyírónál ellenőrzi, hogy valóban törlődött, így sosem fut kétszer; ha a fűnyíró ezt nem erősíti
+meg, a Toolkitben lévő példány kikapcsolva marad, és erről értesítést kap. Minden zóna a saját mentett vágási beállításaival nyír.
 
 *(v2.8.1)* A naptár megnyitása újra kiolvassa őket a fűnyíróból, és a naptár alatti sor megmutatja, mikor történt
 az utolsó kiolvasás (**📱 Hivatalos alkalmazás ütemezései: 2 perce kiolvasva a fűnyíróból**). A **Nem a Toolkit által

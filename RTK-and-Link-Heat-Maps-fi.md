@@ -69,6 +69,9 @@ lähestymistavan.
 
 ## Miten niitä luetaan
 
+**Säilytä (päivää)** *(v2.9.2, Kartta ⚙️)*: Yhteyskartta ja Tarkkuuskartta säilyttävät kumpikin viimeiset 1–365 päivää (30, ellet
+muuta sitä); vanhemmat lukemat poistetaan tunnin välein.
+
 - Molemmat painottavat **tuoreempia leikkuukertoja voimakkaammin**, joten **pysyvä** katvealue erottuu selvästi,
   kun taas yksittäinen häiriö haalistuu pois. Se on tarkoituksellista — se estää yhtä huonoa iltapäivää
   tahraamasta karttaa pysyvästi.

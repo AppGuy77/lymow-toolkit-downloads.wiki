@@ -82,6 +82,10 @@ uztur savienojumu kā agrāk. Miega režīms Home Assistant nenozīmē «bezsais
 
 ## Notikumu žurnāls 🧰
 
+**Glabāt (dienas)** *(v2.9.2)*: sadaļām Notikumu žurnāls, Telemetrijas vēsture, Akumulators un uzlāde un RTK žurnāls katrai blakus slēdzim ir
+lauks **Glabāt**. Katra glabā savas pēdējās 1–365 dienas (30, ja to nemaināt); vecāki ieraksti tiek
+dzēsti katru stundu.
+
 Ar datumiem apzīmēta vēsture par visu, kas bija svarīgs:
 
 - Katra **izmaiņa tajā, ko pļāvējs dara** — sāka, turpināja, pauzēja, dodas uz staciju, stacijā,

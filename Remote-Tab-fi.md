@@ -36,6 +36,16 @@ kääntävät, kaksi näppäintä yhdessä ajaa kaarta, ja näppäimen vapauttam
 Ohjaussauvan tavoin ne toimivat vain reaaliaikaisen kuvan kanssa, eivätkä koskaan, kun kirjoitat kenttään, liukusäädin tai
 pudotusvalikko on kohdistettuna, valintaikkuna on auki tai pidät pohjassa Ctrl / Alt / ⌘. Ikkunan tai välilehden
 vaihtaminen näppäimen ollessa painettuna pysäyttää leikkurin.
+**Nuolinäppäinten herkkyys** *(v2.9.2, Kauko-ohjaus → Kameran asetukset)*: kuinka pitkälle näppäimet työntävät ohjaussauvaa — **1 Kevyt** (kolmannes
+matkasta), **2 Keskitaso** (puolet) tai **3 Täysi** (koko matka). Ensimmäinen nuolinäppäimen painallus jokaisen kameran käynnistyksen jälkeen kysyy tason (napsauta tai paina **1**, **2** tai **3**); ajon aikana
+samat näppäimet vaihtavat sitä, samoin tämä asetus.
+
+**WiFi-kuva pysyy valmiina** *(v2.9.2)*: kun poistut Kauko-ohjauksesta tai suljet kameranäkymän, WiFi-kuva pysyy
+valmiina 5 minuuttia kotiverkossasi, joten se avautuu heti uudelleen. **Pysäytä kamera** lopettaa sen välittömästi. Se ei käytä pilvi-
+eikä mobiilidataa.
+
+**Kantaman ulkopuolella** *(v2.9.2)*: ohjaussauvan liikettä ei lähetetä leikkurille, joka on lakannut vastaamasta, ja ajaminen vaatii
+kamerakuvan viimeisen 1,5 sekunnin ajalta. Pysäytys menee aina perille.
 
 **Katkennut kuva päästää irti** *(v2.9)*. Kun suoran WiFi-yhteyden tai 4G:n kuva katkeaa, ohjaussauva ja näppäimet päästävät
 heti irti, ja leikkuri saa yhden pysäytyskäskyn.

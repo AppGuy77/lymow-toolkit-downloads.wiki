@@ -23,9 +23,16 @@ ja sivulta poistuminen lukitsee sen uudelleen.
     (enintään kolme saraketta rivissä).
 - Vedä **kahden sarakkeen välistä reunaa** asettaaksesi niiden leveydet ja osion **alareunaa** asettaaksesi sen
   korkeuden (kaksoisnapsauta reunaa kumotaksesi muutoksen).
+- **Tilapalkin kohteet** *(v2.9.2)*: kun lukitus on auki, kartan tilapalkki näyttää jokaisen kohteen pienenä painikkeena — napauta
+  sitä näyttääksesi (✓) tai piilottaaksesi (+) sen: RTK, Akku, WiFi, 4G, Tila, Leikkuun edistyminen, Sijainti, Viimeisin valmis leikkuu.
+  Kauko-ohjaus pitää oman valintansa kameranäkymilleen; puhelin ja tietokone pitävät kumpikin omansa.
 - Asettelu tallennetaan Toolkitiin, joten jokainen selain näyttää saman sivun. Puhelin näyttää yhden sarakkeen samassa
-  järjestyksessä.
+  järjestyksessä; vaaka-asennossa se hyödyntää koko leveytensä.
 - **Nollaa asettelu** (näkyy, kun lukitus on auki) palauttaa sivun alkuperäiseen asuunsa.
+
+**Puhelimessa** *(v2.9.2)*, pysty- tai vaaka-asennossa, otsikkopalkki ja välilehdet ovat oikean yläkulman **☰**-valikossa
+— leikkurin valitsin ja sen yhteys, välilehdet, 🔒 Asettelu, ohje- ja tilipainikkeet sekä tämän verkon
+linkki — joten sivu alkaa heti ylhäältä.
 
 ## Tilapalkki 🧰
 
@@ -100,7 +107,9 @@ Jokainen kartan säädin on yhdessä **Kartan asetukset** -laatikossa kartan yl�
 kuvasto (Satelliittikuva, Katukartta, tarjoaja, kuvaston lukitus, lisäkartat, uudelleenlataus) sekä päällykset
 (Leikattu, Tarkkuuskartta, Yhteyskartta, Tuoreus, Virhemerkintä). Se taittuu otsikkoriviksi nimen vieressä
 olevasta ▸:stä. Taittaminen piilottaa säätimet, ei maalausta: päälle kytkemäsi päällys pysyy
-kartalla. Se muistaa tilansa tällä laitteella; aluksi auki tietokoneella, kiinni puhelimessa.
+kartalla. *(v2.9.2)* Auki- tai kiinni-tila tallennetaan yhteisesti kaikille puhelimille ja erikseen kaikille tietokoneille, joten kaikki
+puhelimesi näyttävät saman; puhelimessa se on aluksi kiinni. Koko näytön tilassa kartta täyttää näytön ja nämä kytkimet
+ovat tilapalkin alapuolella.
 
 ### Kartan päällykset
 

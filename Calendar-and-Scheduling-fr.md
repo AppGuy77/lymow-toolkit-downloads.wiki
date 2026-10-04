@@ -65,6 +65,14 @@ Votre choix activé/désactivé est mémorisé et revérifié à chaque connexio
 
 Commencez par **Programmer une tonte** depuis l'onglet Aperçu ou Calendrier.
 
+**Quand elle démarre** *(v2.9.2)* : une tonte programmée attend que la batterie atteigne le niveau de reprise de **Recharger et reprendre**
+(**80 %** lorsque Recharger et reprendre est désactivé) et, avec Recharger et reprendre activé, ne démarre qu'à l'intérieur de sa plage
+**Heure de début – Heure de fin**. Si cette plage est écoulée pour la journée, la tonte est **ignorée** et vous en êtes informé (journal des
+événements et notification sur le téléphone). Un démarrage auquel la tondeuse ne donne pas suite est retenté.
+
+**Ordre des zones** *(v2.9.2)* : **Choisir des zones…** liste vos zones dans l'**Ordre de tonte** où vous les cochez ; faites-en glisser une pour la déplacer.
+Les zones situées sur d'autres cartes enregistrées sont tondues carte par carte, dans l'ordre où chaque carte apparaît pour la première fois.
+
 ### Règles de répétition
 
 - **Une fois**, **hebdomadaire**, ou **jours pairs/impairs**.
@@ -99,6 +107,12 @@ Le Toolkit **lit les programmations que vous avez créées dans l'application Ly
 calendrier, **vous prévient quand l'une d'elles chevauche une tonte du Toolkit**, et peut **supprimer** une programmation
 de l'application officielle pour vous. Cela évite le problème classique de deux programmateurs qui se disputent la même
 tondeuse.
+
+*(v2.9.2)* Elles s'exécutent sur la tondeuse elle-même, donc les règles du Toolkit (charge, horaires) ne s'y appliquent pas — le calendrier
+l'indique. Ouvrez-en une et appuyez sur **✎ Modifier dans le Toolkit** : à l'enregistrement, elle devient une programmation du Toolkit et est
+supprimée de l'application Lymow. Le Toolkit vérifie auprès de la tondeuse qu'elle a bien été supprimée, afin qu'elle ne s'exécute jamais deux fois ;
+si la tondeuse ne le confirme pas, votre copie dans le Toolkit reste désactivée et vous en êtes informé. Chaque zone est tondue avec ses propres
+réglages de coupe enregistrés.
 
 *(v2.8.1)* À chaque ouverture du calendrier, elles sont relues sur la tondeuse, et une ligne sous le calendrier indique quand elles
 ont été lues pour la dernière fois (**📱 Programmations de l'application officielle : lues sur la tondeuse il y a 2 min**). **Annuler les tontes non lancées

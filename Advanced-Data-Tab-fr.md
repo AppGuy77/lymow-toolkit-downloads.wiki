@@ -96,6 +96,10 @@ le maintient connecté, comme avant. En veille ne signifie pas « hors ligne » 
 
 ## Journal des événements 🧰
 
+**Conserver (jours)** *(v2.9.2)* : le Journal des événements, l'Historique de télémétrie, Batterie et charge et le journal RTK ont chacun une
+case **Conserver** à côté de leur interrupteur. Chacun conserve ses 1 à 365 derniers jours (30 si vous ne le modifiez pas) ; les entrées plus anciennes sont
+supprimées toutes les heures.
+
 Un historique daté de tout ce qui a compté :
 
 - Chaque **changement de ce que fait la tondeuse** — démarrage, reprise, pause, retour à la station, à la station,

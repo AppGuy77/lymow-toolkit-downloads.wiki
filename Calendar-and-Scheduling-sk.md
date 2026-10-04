@@ -66,6 +66,14 @@ Vaša voľba zapnuté/vypnuté sa zapamätá a znova sa overí pri každom pripo
 
 Začnite tlačidlom **Naplánovať kosenie** na karte Prehľad alebo Kalendár.
 
+**Kedy sa spustí** *(v2.9.2)*: naplánované kosenie čaká, kým batéria dosiahne úroveň pokračovania z **Dobitie a pokračovanie**
+(**80 %**, keď je Dobitie a pokračovanie vypnuté), a keď je Dobitie a pokračovanie zapnuté, spustí sa iba v rámci hodín
+**Čas začiatku – Čas konca**. Ak tieto hodiny v daný deň uplynú, kosenie sa **preskočí** a dostanete o tom správu (denník
+udalostí a oznámenie v telefóne). Spustenie, na ktoré kosačka nezareaguje, sa skúsi znova.
+
+**Poradie zón** *(v2.9.2)*: **Vybrať zóny…** zobrazí vaše zóny v zozname **Poradie kosenia** v poradí, v akom ich zaškrtnete;
+ťahaním zónu presuniete. Zóny na iných uložených mapách sa kosia mapu po mape, v poradí, v akom sa jednotlivé mapy prvýkrát objavia.
+
 ### Pravidlá opakovania
 
 - **Jednorazovo**, **týždenne** alebo **párne/nepárne dni**.
@@ -99,6 +107,11 @@ alebo môže jednoducho použiť vaše uložené nastavenia. Pozrite si
 Toolkit **číta plány, ktoré ste vytvorili v oficiálnej aplikácii Lymow**, zobrazuje ich v kalendári,
 **upozorní vás, keď sa niektorý prekrýva s kosením z Toolkitu**, a dokáže za vás plán z oficiálnej
 aplikácie **odstrániť**. To sa vyhne klasickému problému dvoch plánovačov, ktoré bojujú o tú istú kosačku.
+
+*(v2.9.2)* Bežia priamo na kosačke, takže pravidlá Toolkitu (nabitie, hodiny) sa na ne nevzťahujú — kalendár to
+uvádza. Otvorte jeden z nich a stlačte **✎ Upraviť v Toolkite**: po uložení sa z neho stane plán Toolkitu a z aplikácie
+Lymow sa odstráni. Toolkit si u kosačky overí, že bol odstránený, takže sa nikdy nespustí dvakrát; ak to kosačka nepotvrdí,
+vaša kópia v Toolkite zostane vypnutá a dostanete o tom správu. Každá zóna sa kosí s vlastnými uloženými nastaveniami kosenia.
 
 *(v2.8.1)* Pri otvorení kalendára sa znova prečítajú z kosačky a riadok pod kalendárom ukazuje, kedy boli
 naposledy prečítané (**📱 Plány z oficiálnej aplikácie: prečítané z kosačky pred 2 min**). **Zrušiť kosenia, ktoré Toolkit
