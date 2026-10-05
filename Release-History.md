@@ -1,5 +1,17 @@
 # Release History
 
+## v2.10.1 — 2026-10-05
+
+An accuracy update — the Toolkit shows and reports only what the mower actually says. **Dock & cancel** really cancels
+the mow before the mower heads home, so the "an unfinished mow is stored" warning no longer appears after you cancel.
+**"Mow on hold"** shows only for a genuinely paused mow — never while the mower is driving home, charging, under remote
+control, or when it never mowed (and no meaningless "0% done"). A mower that is **offline or asleep** is marked "not
+live," with when it last answered and its last-known position, instead of old readings shown as current; in Fleet Mode
+each mower's **position** tracks the mow instead of sitting at the dock. **Battery** shows "Charged" at 100%, **GPS
+accuracy** shows only when the mower reports it, and the **WiFi/4G** tile no longer says "Connected" when the mower is on
+cellular or offline. The single **"Returning to dock"** notification now waits for the mower's own end-of-task report, so
+a completed mow that docks to recharge is reported as "job complete," not "job remaining."
+
 ## v2.10.0 — 2026-10-05
 
 **Drive your mower with a game controller.** Pair an Xbox, PlayStation or MFi controller to your phone, tablet or
