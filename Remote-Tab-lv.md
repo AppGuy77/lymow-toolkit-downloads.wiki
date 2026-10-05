@@ -36,9 +36,19 @@ pagriež, divi taustiņi kopā brauc pa loku, un, tos atlaižot, pļāvējs apst
 kursorsvira, tie darbojas tikai ar tiešraides attēlu un nekad tad, kad rakstāt laukā, kad fokusā ir slīdnis vai nolaižamais
 saraksts, kad ir atvērts dialoglodziņš vai kad turat Ctrl / Alt / ⌘. Ja pārslēdzat logus vai cilnes, kamēr taustiņš ir
 nospiests, pļāvējs apstājas.
-**Bulttaustiņu jutība** *(v2.9.2, Tālvadība → Kameras opcijas)*: cik tālu taustiņi nospiež kursorsviru — **1 Viegli** (trešdaļa
+**Bulttaustiņu jutība** *(v2.9.2, Tālvadība → Tālvadības opcijas)*: cik tālu taustiņi nospiež kursorsviru — **1 Viegli** (trešdaļa
 no gājiena), **2 Vidēji** (puse) vai **3 Pilnībā** (līdz galam). Pirmais bulttaustiņa nospiediens pēc katras kameras palaišanas jautā, kuru līmeni izmantot (noklikšķiniet vai nospiediet **1**, **2** vai **3**); braukšanas laikā
 tie paši taustiņi to maina, un to maina arī šis iestatījums.
+
+**Brauciet ar spēļu kontrolieri** *(v2.10.0)*. Savienojiet Xbox, PlayStation vai MFi kontrolieri pārī ar savu tālruni,
+planšeti vai datoru un brauciet no cilnes Tālvadība. **Kreisā svira** stūrē — cik tālu to pavirzāt, tik ātri tas brauc —, bet
+pogas vada asmeņu ātrumu, mehānisma augstumu, braukšanas ātrumu, apturēšanu un citas darbības. Cilnē Tālvadība
+**kontroliera lietošana pati ieslēdz kameru pilnekrānā**, tāpēc tālrunī jums nav jāpārslēdzas starp abiem; poga **Start**
+ieslēdz un izslēdz kameru un vadīklas. **Iestatīt kontrolieri** (Tālvadība → Tālvadības opcijas) soli pa solim izved jūs tam
+cauri vienu reizi katram ierīces veidam — atrodiet to, izvēlieties augšup / lejup / pa kreisi / pa labi, piešķiriet pogas —, un
+✓ parādās, kad ierīces veids ir iestatīts. Analogā svira ir proporcionāla; **D-pad** brauc ar «Bulttaustiņu jutību». Uz ekrāna
+uzvednēm (piemēram, «Ieslēgt asmeņus?») var atbildēt no kontroliera. Tas brauc tikai tad, kad ir tiešraides kameras attēls,
+tāpat kā kursorsvira. Lielākā daļa Xbox, PlayStation un MFi kontrolieru darbojas bez iestatīšanas.
 
 **WiFi attēls paliek gatavs** *(v2.9.2)*: kad pametat Tālvadību vai aizverat kameras skatu, WiFi attēls jūsu mājas tīklā
 paliek gatavs 5 minūtes, tāpēc tas atveras uzreiz. **Apturēt kameru** to beidz nekavējoties. Tas neizmanto ne mākoņa,
@@ -228,7 +238,7 @@ kursorsvira paliek aktīva, tāpēc, to pakustinot, jūs uzreiz atgriežaties at
 
 ### Rādīt kamerā *(v2.9)*
 
-**Tālvadība → Kameras opcijas → Rādīt kamerā**: noņemiet atzīmi no tā, ko nevēlaties redzēt attēlā — kartes slēdži,
+**Tālvadība → Tālvadības opcijas → Rādīt kamerā**: noņemiet atzīmi no tā, ko nevēlaties redzēt attēlā — kartes slēdži,
 **Sākt · Uz staciju · Atcelt**, uzdevuma rinda, rādījumu josla, minikarte, kameras savienojuma pogas, gaismas poga.
 Tas **paliek paslēpts**; pieskāriens attēlam to neatgriež. Tas, kas paliek atzīmēts, joprojām pakāpeniski nozūd, kā
 aprakstīts tālāk. **Asmeņu pogas, ✕ Iziet un kļūmju ziņojumi ir redzami vienmēr**. Tālruņi un datori katrs patur savu

@@ -35,9 +35,19 @@ nastavenie na počítači.
 otáčajú, dva klávesy naraz vedú kosačku po oblúku a po ich pustení sa kosačka zastaví. Rýchlosť = **Max. rýchlosť jazdy**. Rovnako ako
 joystick fungujú iba so živým obrazom a nikdy, keď píšete do poľa, máte zameraný posuvník alebo rozbaľovací zoznam, máte otvorené
 dialógové okno alebo držíte Ctrl / Alt / ⌘. Prepnutie okna alebo karty počas držania klávesu kosačku zastaví.
-**Citlivosť šípok** *(v2.9.2, Ovládanie → Možnosti kamery)*: ako ďaleko klávesy vychýlia joystick — **1 Jemne** (do tretiny
+**Citlivosť šípok** *(v2.9.2, Ovládanie → Možnosti ovládania)*: ako ďaleko klávesy vychýlia joystick — **1 Jemne** (do tretiny
 dráhy), **2 Stredne** (do polovice) alebo **3 Naplno** (až na doraz). Prvé stlačenie šípky po každom spustení kamery sa opýta, ktorú úroveň chcete (kliknite alebo stlačte **1**, **2** alebo **3**); počas jazdy ju
 menia tie isté klávesy a rovnako aj toto nastavenie.
+
+**Jazda s herným ovládačom** *(v2.10.0)*. Spárujte ovládač Xbox, PlayStation alebo MFi so svojím telefónom, tabletom
+alebo počítačom a riaďte z karty Ovládanie. **Ľavá páčka** riadi jazdu — ako ďaleko ju zatlačíte, tak rýchlo kosačka ide — a
+tlačidlá ovládajú rýchlosť nožov, výšku kosiaceho mechanizmu, rýchlosť jazdy, zastavenie a ďalšie. Na karte Ovládanie
+**používanie ovládača samo spustí kameru na celej obrazovke**, takže na telefóne medzi nimi neprepínate; tlačidlo **Start**
+zapína a vypína kameru aj ovládacie prvky. **Nastaviť ovládač** (Ovládanie → Možnosti ovládania) vás tým raz prevedie
+pre každý druh zariadenia — nájdite ho, vyberte hore / dole / vľavo / vpravo, priraďte tlačidlá — a ✓ sa zobrazí, keď je
+druh zariadenia nastavený. Analógová páčka je proporcionálna; **D-pad** jazdí podľa nastavenia Citlivosť šípok. Výzvy na
+obrazovke (napríklad „Zapnúť nože?“) môžete zodpovedať z ovládača. Kosačku riadi iba vtedy, keď je zobrazený živý obraz
+z kamery, rovnako ako joystick. Väčšina ovládačov Xbox, PlayStation a MFi funguje bez nastavovania.
 
 **Obraz cez WiFi zostáva pripravený** *(v2.9.2)*: keď opustíte Ovládanie alebo zatvoríte zobrazenie kamery, obraz cez WiFi zostáva
 vo vašej domácej sieti pripravený ešte 5 minút, takže sa znova otvorí okamžite. **Zastaviť kameru** ho ukončí ihneď. Nepoužíva žiadne cloudové
@@ -210,7 +220,7 @@ Od **v1.50.2** posuvník výšky kosenia **sleduje stav kosačky** — zobrazuje
 
 ### Zobraziť na kamere *(v2.9)*
 
-**Ovládanie → Možnosti kamery → Zobraziť na kamere**: odškrtnite, čo na obraze nechcete — prepínače mapy,
+**Ovládanie → Možnosti ovládania → Zobraziť na kamere**: odškrtnite, čo na obraze nechcete — prepínače mapy,
 **Spustiť · Do stanice · Zrušiť**, riadok úlohy, panel hodnôt, mini-mapu, tlačidlá spojenia kamery, tlačidlo svetla.
 Odškrtnuté prvky **zostanú skryté**; ťuknutie na obraz ich nevráti. Čo zostane zaškrtnuté, sa naďalej stráca, ako je opísané nižšie.
 **Tlačidlá nožov, ✕ Ukončiť a hlásenia porúch sa zobrazujú vždy**. Telefóny a počítače si pamätajú každý svoju voľbu.

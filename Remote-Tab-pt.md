@@ -36,9 +36,20 @@ para virar, duas teclas em simultâneo conduzem em arco, e soltar as teclas faz 
 condução**. Tal como o joystick, só funcionam com imagem em direto, e nunca enquanto escreve num campo, tem um controlo
 deslizante ou uma lista pendente em foco, tem uma caixa de diálogo aberta ou mantém premido Ctrl / Alt / ⌘. Mudar de janela
 ou de separador com uma tecla premida faz parar o robô.
-**Sensibilidade das setas** *(v2.9.2, Comando → Opções da câmara)*: até onde as teclas empurram o joystick — **1 Leve** (um terço
+**Sensibilidade das setas** *(v2.9.2, Comando → Opções do Comando)*: até onde as teclas empurram o joystick — **1 Leve** (um terço
 do curso), **2 Médio** (metade) ou **3 Total** (até ao fim). A primeira vez que prime uma seta após cada arranque da câmara, é-lhe perguntado qual pretende (clique, ou prima **1**, **2** ou **3**); enquanto conduz, as
 mesmas teclas alteram-na, tal como esta definição.
+
+**Conduza com um comando de jogos** *(v2.10.0)*. Emparelhe um comando Xbox, PlayStation ou MFi com o seu telemóvel, tablet
+ou computador e conduza a partir do separador Comando. O **manípulo esquerdo** dirige — quanto mais o empurra, mais depressa
+ele anda — e os botões tratam da velocidade das lâminas, da altura da plataforma, da velocidade de condução, da paragem e muito
+mais. No separador Comando, **usar o comando inicia a câmara em ecrã inteiro** por si só, por isso num telemóvel não tem de
+alternar entre as duas; o botão **Start** liga e desliga a câmara e os controlos. **Configurar comando** (Comando → Opções do
+Comando) orienta-o passo a passo uma vez por tipo de dispositivo — encontre-o, escolha cima / baixo / esquerda / direita,
+atribua os botões — e um ✓ aparece quando um tipo de dispositivo está configurado. O manípulo analógico é proporcional; o
+**D-pad** conduz à Sensibilidade das setas. As mensagens no ecrã (como «Ligar as lâminas?») podem ser respondidas a partir do
+comando. Só conduz enquanto a imagem da câmara em direto está ativa, tal como o joystick. A maioria dos comandos Xbox,
+PlayStation e MFi funciona sem configuração.
 
 **A imagem por WiFi fica pronta** *(v2.9.2)*: depois de sair do Comando ou de fechar uma vista da câmara, a imagem por WiFi fica
 pronta durante 5 minutos na sua rede doméstica, pelo que volta a abrir de imediato. **Parar câmara** termina-a logo. Não utiliza dados da nuvem
@@ -235,7 +246,7 @@ joystick mantém-se ativo, por isso movê-lo coloca-o imediatamente de volta.
 
 ### Mostrar na câmara *(v2.9)*
 
-**Comando → Opções da câmara → Mostrar na câmara**: desmarque o que não quer ver na imagem — os botões do mapa,
+**Comando → Opções do Comando → Mostrar na câmara**: desmarque o que não quer ver na imagem — os botões do mapa,
 **Iniciar · Estação · Cancelar**, a linha da tarefa, a barra de leituras, o minimapa, os botões da ligação da câmara, o botão
 da luz. Isso **fica oculto**; um toque na imagem não o faz voltar. O que continua marcado continua a desvanecer-se como descrito
 abaixo. Os **botões das lâminas, ✕ Sair e as mensagens de falha aparecem sempre**. Telemóveis e computadores guardam cada um

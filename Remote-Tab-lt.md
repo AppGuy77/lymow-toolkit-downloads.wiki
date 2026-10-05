@@ -35,9 +35,19 @@ kompiuterio nustatymų.
 suka, du klavišai kartu važiuoja lanku, o atleidus klavišus vejapjovė sustoja. Greitis = **Didžiausias važiavimo greitis**. Kaip ir vairalazdė, jie
 veikia tik esant tiesioginiam vaizdui ir niekada, kai rašote lauke, kai sufokusuotas slankiklis ar išskleidžiamasis sąrašas, kai atidarytas
 dialogo langas arba laikote Ctrl / Alt / ⌘. Perjungus langą ar skirtuką laikant nuspaustą klavišą, vejapjovė sustoja.
-**Rodyklių jautrumas** *(v2.9.2, Nuotolinis valdymas → Kameros parinktys)*: kiek klavišai pastumia vairalazdę — **1 Lengvas** (trečdalį
+**Rodyklių jautrumas** *(v2.9.2, Nuotolinis valdymas → Nuotolinio valdymo parinktys)*: kiek klavišai pastumia vairalazdę — **1 Lengvas** (trečdalį
 eigos), **2 Vidutinis** (pusę) arba **3 Pilnas** (iki galo). Pirmą kartą paspaudus rodyklę po kiekvieno kameros paleidimo klausiama, kurį pasirinkti (spustelėkite arba paspauskite **1**, **2** ar **3**); kol važiuojate,
 tie patys klavišai jį pakeičia, kaip ir šis nustatymas.
+
+**Vairuokite žaidimų valdikliu** *(v2.10.0)*. Susiekite Xbox, PlayStation arba MFi valdiklį su savo telefonu, planšete
+ar kompiuteriu ir vairuokite iš Nuotolinio valdymo kortelės. **Kairioji svirtis** vairuoja — kaip toli ją pastumiate, taip greitai ji važiuoja — o
+mygtukai valdo peilių greitį, deko aukštį, važiavimo greitį, sustabdymą ir dar daugiau. Nuotolinio valdymo kortelėje **valdiklio naudojimas pats
+įjungia kamerą viso ekrano režimu**, todėl telefone jums nereikia perjunginėti tarp jų; **Start** mygtukas įjungia ir išjungia kamerą
+bei valdiklius. **Nustatyti valdiklį** (Nuotolinis valdymas → Nuotolinio valdymo parinktys) žingsnis po žingsnio padeda tai padaryti po vieną kartą kiekvienai įrenginių rūšiai —
+raskite jį, pasirinkite aukštyn / žemyn / kairėn / dešinėn, priskirkite mygtukus — o ✓ parodo, kai tam tikros rūšies įrenginys yra nustatytas. Analoginė
+svirtis yra proporcinga; **D-pad** vairuoja pagal Rodyklių jautrumą. Į ekrane rodomus klausimus (pavyzdžiui, „Įjungti peilius?“)
+galima atsakyti valdikliu. Jis vairuoja tik tada, kai rodomas tiesioginis kameros vaizdas, lygiai kaip vairasvirtė. Dauguma
+Xbox, PlayStation ir MFi valdiklių veikia be jokio nustatymo.
 
 **WiFi vaizdas lieka paruoštas** *(v2.9.2)*: kai išeinate iš nuotolinio valdymo arba uždarote kameros vaizdą, WiFi vaizdas
 jūsų namų tinkle lieka paruoštas 5 minutes, todėl vėl atsidaro iš karto. **Išjungti kamerą** jį užbaigia iš karto. Jis nenaudoja debesies
@@ -225,7 +235,7 @@ vairalazdė lieka aktyvi, todėl ją pajudinus iškart grįžtate atgal.
 
 ### Rodyti kameros vaizde *(v2.9)*
 
-**Nuotolinis valdymas → Kameros parinktys → Rodyti kameros vaizde**: atžymėkite tai, ko nenorite matyti vaizde — žemėlapio jungikliai,
+**Nuotolinis valdymas → Nuotolinio valdymo parinktys → Rodyti kameros vaizde**: atžymėkite tai, ko nenorite matyti vaizde — žemėlapio jungikliai,
 **Pradėti · Į stotelę · Atšaukti**, užduoties eilutė, rodmenų juosta, mini žemėlapis, kameros ryšio mygtukai, šviesos mygtukas.
 Tai **lieka paslėpta**; bakstelėjimas vaizde to nesugrąžina. Tai, kas lieka pažymėta, vis tiek išnyksta, kaip aprašyta toliau. **Peilių
 mygtukai, ✕ Išeiti ir gedimų pranešimai rodomi visada**. Telefonai ir kompiuteriai kiekvienas išsaugo savo pasirinkimą.

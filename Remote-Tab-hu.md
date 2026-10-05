@@ -34,9 +34,19 @@ a számítógépen.
 kanyarodik, két billentyű együtt ívben halad, elengedésükkor pedig a fűnyíró megáll. Sebesség = **Maximális haladási sebesség**. A joystickhoz
 hasonlóan csak élő képpel működnek, és soha nem működnek, amíg egy mezőbe gépel, egy csúszka vagy legördülő lista van fókuszban, egy
 párbeszédablak nyitva van, vagy lenyomva tartja a Ctrl / Alt / ⌘ billentyűt. Ha egy billentyű lenyomva tartása közben ablakot vagy lapot vált, a fűnyíró megáll.
-**Nyílbillentyűk érzékenysége** *(v2.9.2, Távirányító → Kamerabeállítások)*: mennyire tolják ki a billentyűk a joystickot — **1 Enyhe** (az út
+**Nyílbillentyűk érzékenysége** *(v2.9.2, Távirányító → Távirányító beállításai)*: mennyire tolják ki a billentyűk a joystickot — **1 Enyhe** (az út
 harmadáig), **2 Közepes** (félig) vagy **3 Teljes** (végig). A kamera minden indítása utáni első nyílbillentyű-lenyomáskor a rendszer megkérdezi, melyiket kéri (kattintson, vagy nyomja meg az **1**, **2** vagy **3** billentyűt); vezetés közben
 ugyanezek a billentyűk módosítják, ahogy ez a beállítás is.
+
+**Vezetés játékvezérlővel** *(v2.10.0)*. Párosítson egy Xbox, PlayStation vagy MFi kontrollert a telefonjához, táblagépéhez
+vagy számítógépéhez, és vezessen a Távirányító lapról. A **bal kar** kormányoz — amennyire kitolja, olyan gyorsan halad —, a
+gombok pedig a késsebességet, a vágóegység magasságát, a haladási sebességet, a leállítást és továbbiakat kezelik. A Távirányító lapon **a kontroller használata magától
+teljes képernyőn indítja a kamerát**, így telefonon nem kell a kettő között váltogatnia; a **Start** gomb ki-be kapcsolja a kamerát és
+a vezérlőket. A **Kontroller beállítása** (Távirányító → Távirányító beállításai) eszköztípusonként egyszer végigvezeti a lépéseken —
+keresse meg, válassza a fel / le / balra / jobbra irányt, rendelje hozzá a gombokat —, és egy ✓ jelzi, amikor egy eszköztípus be van állítva. Az analóg
+kar arányos; a **D-pad** a Nyílbillentyűk érzékenysége szerint vezet. A képernyőn megjelenő kérdések (például „Bekapcsolja a késeket?”)
+megválaszolhatók a kontrollerről. Csak addig vezet, amíg él a kamerakép, ugyanúgy, mint a joystick. A legtöbb
+Xbox, PlayStation és MFi kontroller beállítás nélkül működik.
 
 **A WiFi-kép készenlétben marad** *(v2.9.2)*: miután elhagyja a Távirányítót vagy bezár egy kameranézetet, a WiFi-kép
 az otthoni hálózaton 5 percig készenlétben marad, így azonnal újra megnyílik. A **Kamera leállítása** rögtön véget vet ennek. Nem használ felhő-
@@ -211,7 +221,7 @@ A **Ki** leállítja a késeket, és kilép a távirányításból – a kamera 
 
 ### Megjelenítés a kamerán *(v2.9)*
 
-**Távirányító → Kamerabeállítások → Megjelenítés a kamerán**: vegye ki a pipát abból, amit nem szeretne látni a képen — a
+**Távirányító → Távirányító beállításai → Megjelenítés a kamerán**: vegye ki a pipát abból, amit nem szeretne látni a képen — a
 térképkapcsolók, az **Indítás · Dokkolás · Mégse**, a feladat sora, az adatsáv, a minitérkép, a kamerakapcsolat-gombok, a lámpagomb.
 Ez **rejtve marad**; a képre koppintás nem hozza vissza. Ami bepipálva marad, az továbbra is elhalványul az alább leírtak szerint. A
 **késgombok, a ✕ Kilépés és a hibaüzenetek mindig látszanak**. A telefonok és a számítógépek külön-külön megőrzik a saját választásukat.

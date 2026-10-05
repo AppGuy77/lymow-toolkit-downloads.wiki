@@ -35,9 +35,19 @@ modifica sul telefono non cambia mai il computer.
 sterzano, due tasti insieme guidano in curva, e quando li rilasci il robot si ferma. Velocità = **Velocità di guida massima**. Come il
 joystick funzionano solo con un'immagine dal vivo, e mai mentre scrivi in un campo, hai un cursore o un menu a discesa selezionato, hai
 una finestra di dialogo aperta o tieni premuto Ctrl / Alt / ⌘. Cambiare finestra o scheda mentre tieni premuto un tasto ferma il robot.
-**Reattività delle frecce** *(v2.9.2, Controllo remoto → Opzioni telecamera)*: quanto i tasti spingono il joystick — **1 Leggera** (un terzo
+**Reattività delle frecce** *(v2.9.2, Controllo remoto → Opzioni Controllo remoto)*: quanto i tasti spingono il joystick — **1 Leggera** (un terzo
 della corsa), **2 Media** (metà) o **3 Piena** (fino in fondo). La prima pressione di una freccia dopo ogni avvio della telecamera ti chiede quale (fai clic, oppure premi **1**, **2** o **3**); mentre guidi, gli
 stessi tasti la cambiano, e lo fa anche questa impostazione.
+
+**Guida con un controller di gioco** *(v2.10.0)*. Abbina un controller Xbox, PlayStation o MFi al tuo telefono, tablet
+o computer e guida dalla scheda Controllo remoto. La **levetta sinistra** guida — quanto la spingi è quanto va veloce — e i
+pulsanti gestiscono la velocità delle lame, l'altezza del piatto, la velocità di guida, l'arresto e altro ancora. Nella scheda Controllo remoto, **usare il controller avvia
+la telecamera a schermo intero** da solo, così su un telefono non devi passare dall'una all'altra; il pulsante **Start** accende e spegne la telecamera e
+i comandi. **Configura controller** (Controllo remoto → Opzioni Controllo remoto) ti guida una volta per tipo di dispositivo —
+rilevalo, scegli su / giù / sinistra / destra, assegna i pulsanti — e un ✓ compare quando un tipo di dispositivo è configurato. La levetta
+analogica è proporzionale; il **D-pad** guida alla Reattività delle frecce. Alle richieste sullo schermo (come «Accendere le lame?»)
+puoi rispondere dal controller. Guida solo mentre l'immagine della telecamera dal vivo è attiva, come il joystick. La maggior parte dei
+controller Xbox, PlayStation e MFi funziona senza configurazione.
 
 **L'immagine WiFi resta pronta** *(v2.9.2)*: dopo che esci dal Controllo remoto o chiudi una vista della telecamera, l'immagine WiFi resta
 pronta per 5 minuti sulla tua rete di casa, così si riapre subito. **Ferma telecamera** la termina immediatamente. Non usa dati cloud
@@ -231,7 +241,7 @@ joystick resta attivo, quindi muovendolo rientri subito.
 
 ### Mostra sulla telecamera *(v2.9)*
 
-**Controllo remoto → Opzioni telecamera → Mostra sulla telecamera**: togli la spunta a ciò che non vuoi sull'immagine — gli
+**Controllo remoto → Opzioni Controllo remoto → Mostra sulla telecamera**: togli la spunta a ciò che non vuoi sull'immagine — gli
 interruttori della mappa, **Avvia · Base · Annulla**, la riga attività, la barra delle letture, la minimappa, i pulsanti Collegamento
 telecamera, il pulsante luce. **Resta nascosto**; un tocco sull'immagine non lo riporta. Ciò che resta spuntato svanisce comunque come
 descritto sotto. I **pulsanti delle lame, ✕ Esci e i messaggi di guasto sono sempre visibili**. Telefoni e computer mantengono ciascuno

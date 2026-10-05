@@ -36,9 +36,19 @@ giran, dos teclas a la vez trazan un arco, y al soltarlas el robot se detiene. V
 joystick, solo funcionan con una imagen en directo, y nunca mientras escribes en un campo, tienes un deslizador o un desplegable con el
 foco, tienes un diálogo abierto o mantienes pulsado Ctrl / Alt / ⌘. Cambiar de ventana o de pestaña mientras mantienes una tecla
 pulsada detiene el robot.
-**Respuesta de las flechas** *(v2.9.2, Control remoto → Opciones de cámara)*: cuánto empujan las teclas el joystick: **1 Suave** (un tercio
+**Respuesta de las flechas** *(v2.9.2, Control remoto → Opciones de control remoto)*: cuánto empujan las teclas el joystick: **1 Suave** (un tercio
 del recorrido), **2 Media** (la mitad) o **3 Máxima** (hasta el fondo). La primera pulsación de una flecha tras cada inicio de la cámara pregunta cuál (haz clic, o pulsa **1**, **2** o **3**); mientras conduces, las
 mismas teclas lo cambian, y también este ajuste.
+
+**Conduce con un mando de juego** *(v2.10.0)*. Empareja un mando Xbox, PlayStation o MFi con tu móvil, tablet
+u ordenador y conduce desde la pestaña Control remoto. La **palanca izquierda** dirige — cuanto más la empujas, más rápido va — y los
+botones se encargan de la velocidad de las cuchillas, la altura del plato, la velocidad de conducción, la parada y más. En la pestaña Control remoto, **usar el mando inicia la
+cámara a pantalla completa** por sí solo, así que en un móvil no cambias entre las dos; el botón **Start** enciende y apaga la cámara y
+los controles. **Configurar el mando** (Control remoto → Opciones de control remoto) te guía paso a paso una vez por tipo de dispositivo —
+encuéntralo, elige arriba / abajo / izquierda / derecha, asigna los botones — y aparece un ✓ cuando un tipo de dispositivo está configurado. La palanca
+analógica es proporcional; el **D-pad** conduce con la Respuesta de las flechas. Los avisos en pantalla (como «¿Encender las cuchillas?»)
+se pueden responder desde el mando. Solo conduce mientras hay imagen de la cámara en directo, igual que el joystick. La mayoría de los
+mandos Xbox, PlayStation y MFi funcionan sin configuración.
 
 **La imagen por WiFi se mantiene lista** *(v2.9.2)*: después de salir del Control remoto o de cerrar una vista de cámara, la imagen por WiFi se mantiene
 lista durante 5 minutos en tu red doméstica, así que se vuelve a abrir al instante. **Detener cámara** la termina de inmediato. No usa datos de la nube
@@ -226,7 +236,7 @@ joystick sigue activo, así que moverlo te devuelve directamente a él.
 
 ### Mostrar en la cámara *(v2.9)*
 
-**Control remoto → Opciones de cámara → Mostrar en la cámara**: desmarca lo que no quieras en la imagen — los interruptores del mapa,
+**Control remoto → Opciones de control remoto → Mostrar en la cámara**: desmarca lo que no quieras en la imagen — los interruptores del mapa,
 **Iniciar · Estación · Cancelar**, la línea de tarea, la barra de lecturas, el minimapa, los botones de enlace de cámara, el botón de luz.
 **Queda oculto**; un toque en la imagen no lo devuelve. Lo que sigue marcado se desvanece igualmente, como se describe más abajo. Los
 **botones de las cuchillas, ✕ Salir y los mensajes de fallo se muestran siempre**. El móvil y el ordenador conservan cada uno su propia elección.

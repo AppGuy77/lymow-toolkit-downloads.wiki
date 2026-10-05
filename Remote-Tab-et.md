@@ -34,9 +34,19 @@ kunagi arvutit.
 pööravad, kaks klahvi koos sõidavad kaares ning lahti laskmine peatab niiduki. Kiirus = **Maksimaalne sõidukiirus**. Nagu juhtkang,
 töötavad need ainult otsepildiga ja mitte kunagi siis, kui kirjutad väljale, liugur või rippmenüü on fookuses, dialoog on
 avatud või hoiad all Ctrl / Alt / ⌘. Akna või vahelehe vahetamine klahvi all hoides peatab niiduki.
-**Nooleklahvide tundlikkus** *(v2.9.2, Kaugjuhtimine → Kaamera valikud)*: kui kaugele klahvid juhtkangi lükkavad — **1 Kerge** (kolmandik
+**Nooleklahvide tundlikkus** *(v2.9.2, Kaugjuhtimine → Kaugjuhtimise valikud)*: kui kaugele klahvid juhtkangi lükkavad — **1 Kerge** (kolmandik
 teest), **2 Keskmine** (pool) või **3 Täis** (lõpuni). Esimene noolevajutus pärast iga kaamera käivitamist küsib, milline (klõpsa või vajuta **1**, **2** või **3**); sõidu ajal muudavad seda
 samad klahvid ja ka see seade.
+
+**Sõida mängupuldiga** *(v2.10.0)*. Seo Xboxi, PlayStationi või MFi pult oma telefoni, tahvli või arvutiga ja sõida Kaugjuhtimise
+vahelehel. **Vasak kang** juhib — kui kaugele seda lükkad, seda kiiremini ta liigub — ja nupud juhivad terade kiirust, lõikepea
+kõrgust, sõidukiirust, peatamist ja muud. Kaugjuhtimise vahelehel **käivitab puldi kasutamine kaamera täisekraanil** ise, nii et
+telefonis ei pea sa nende kahe vahel ümber lülituma; nupp **Start** lülitab kaamera ja juhtnupud sisse ja välja. **Seadista pult**
+(Kaugjuhtimine → Kaugjuhtimise valikud) juhatab sind sellest läbi üks kord iga seadmetüübi kohta — leia see, vali üles / alla /
+vasak / parem, määra nupud — ja ✓ näitab, kui seda tüüpi seade on seadistatud. Analoogkang on proportsionaalne; **D-pad** sõidab
+nooleklahvide tundlikkuse järgi. Ekraanil kuvatavatele küsimustele (näiteks „Kas lülitada terad sisse?“) saab vastata puldiga.
+See sõidab ainult siis, kui otsekaamera pilt on näha, samamoodi nagu juhtkang. Enamik Xboxi, PlayStationi ja MFi pulte töötab
+ilma seadistamiseta.
 
 **WiFi-pilt püsib valmis** *(v2.9.2)*: pärast seda, kui lahkud kaugjuhtimisest või sulged kaameravaate, püsib WiFi-pilt
 sinu koduvõrgus 5 minutit valmis, nii et see avaneb uuesti kohe. **Peata kaamera** lõpetab selle kohe. See ei kasuta pilve-
@@ -228,7 +238,7 @@ elavaks, nii et selle liigutamine viib su kohe tagasi.
 
 ### Näita kaamerapildil *(v2.9)*
 
-**Kaugjuhtimine → Kaamera valikud → Näita kaamerapildil**: eemalda linnuke sellelt, mida sa pildil näha ei taha — kaardi lülitid,
+**Kaugjuhtimine → Kaugjuhtimise valikud → Näita kaamerapildil**: eemalda linnuke sellelt, mida sa pildil näha ei taha — kaardi lülitid,
 **Alusta · Laadimisjaama · Tühista**, töö rida, näitude riba, minikaart, kaamera ühenduse nupud, tulede nupp.
 See **jääb peidetuks**; puudutus pildil ei too seda tagasi. See, mis jääb märgituks, hääbub endiselt, nagu allpool kirjeldatud.
 **Terade nupud, ✕ Välju ja veateated on alati nähtaval**. Telefonid ja arvutid jätavad kumbki meelde oma valiku.

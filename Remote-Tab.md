@@ -35,9 +35,19 @@ the computer.
 turn, two keys together drive an arc, and letting go stops the mower. Speed = **Max drive speed**. Like the joystick they
 work only with a live picture, and never while you type in a field, have a slider or drop-down focused, have a dialog
 open or hold Ctrl / Alt / ⌘. Switching windows or tabs while a key is held stops the mower.
-**Arrow responsiveness** *(v2.9.2, Remote → Camera options)*: how far the keys push the joystick — **1 Light** (a third
+**Arrow responsiveness** *(v2.9.2, Remote → Remote options)*: how far the keys push the joystick — **1 Light** (a third
 of the way), **2 Middle** (half) or **3 Full** (all the way). The first arrow press after each camera start asks which (click, or press **1**, **2** or **3**); while you drive, the
 same keys change it, and so does this setting.
+
+**Drive with a game controller** *(v2.10.0)*. Pair an Xbox, PlayStation or MFi controller to your phone, tablet
+or computer and drive from the Remote tab. The **left stick** steers — how far you push it is how fast it goes — and the
+buttons handle blade speed, deck height, drive speed, stop and more. On the Remote tab, **using the controller starts the
+camera at fullscreen** by itself, so on a phone you don't switch between the two; the **Start** button turns the camera and
+the controls on and off. **Set up controller** (Remote → Remote options) walks you through it once per kind of device —
+find it, choose up / down / left / right, assign the buttons — and a ✓ shows when a kind of device is set up. The analog
+stick is proportional; the **D-pad** drives at the Arrow responsiveness. On-screen prompts (like "Turn on the blades?")
+can be answered from the controller. It drives only while the live camera picture is up, the same as the joystick. Most
+Xbox, PlayStation and MFi controllers work with no setup.
 
 **The WiFi picture stays ready** *(v2.9.2)*: after you leave the Remote or close a camera view, the WiFi picture stays
 ready for 5 minutes on your home network, so it reopens at once. **Stop camera** ends it right away. It uses no cloud
@@ -239,7 +249,7 @@ joystick stays live, so moving it puts you straight back in.
 
 ### Show on camera *(v2.9)*
 
-**Remote → Camera options → Show on camera**: untick what you don't want on the picture — the map toggles,
+**Remote → Remote options → Show on camera**: untick what you don't want on the picture — the map toggles,
 **Start · Dock · Cancel**, the task line, the readings bar, the mini map, the camera link buttons, the light button.
 It **stays hidden**; a tap on the picture doesn't bring it back. What stays ticked still fades as described below. The
 **blade buttons, ✕ Exit and fault messages always show**. Phones and computers each keep their own choice.

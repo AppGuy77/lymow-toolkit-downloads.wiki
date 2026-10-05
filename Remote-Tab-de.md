@@ -36,9 +36,20 @@ lenken, zwei Tasten zusammen fahren einen Bogen, und Loslassen stoppt den Mäher
 der Joystick funktionieren sie nur mit einem Live-Bild und nie, während du in ein Feld tippst, ein Schieberegler oder eine
 Auswahlliste den Fokus hat, ein Dialog offen ist oder du Strg / Alt / ⌘ gedrückt hältst. Wechselst du das Fenster oder den Tab,
 während eine Taste gedrückt ist, stoppt der Mäher.
-**Ansprechverhalten der Pfeiltasten** *(v2.9.2, Fernsteuerung → Kameraoptionen)*: wie weit die Tasten den Joystick drücken — **1 Leicht** (ein Drittel
+**Ansprechverhalten der Pfeiltasten** *(v2.9.2, Fernsteuerung → Fernsteuerungsoptionen)*: wie weit die Tasten den Joystick drücken — **1 Leicht** (ein Drittel
 des Wegs), **2 Mittel** (die Hälfte) oder **3 Voll** (ganz). Der erste Pfeiltastendruck nach jedem Kamerastart fragt, welche Stufe (klicken oder **1**, **2** oder **3** drücken); während du fährst, ändern
 dieselben Tasten sie, ebenso wie diese Einstellung.
+
+**Mit einem Spielecontroller fahren** *(v2.10.0)*. Koppel einen Xbox-, PlayStation- oder MFi-Controller mit deinem Handy,
+Tablet oder Computer und fahre vom Tab „Fernsteuerung“ aus. Der **linke Stick** lenkt — wie weit du ihn drückst, so schnell
+fährt er — und die Tasten übernehmen Messerdrehzahl, Schnitthöhe, Fahrgeschwindigkeit, Stopp und mehr. Auf dem Tab
+„Fernsteuerung“ **startet die Kamera von selbst im Vollbild, wenn du den Controller benutzt**, sodass du auf dem Handy nicht
+zwischen beiden wechseln musst; die **Start**-Taste schaltet Kamera und Bedienelemente ein und aus. **Controller einrichten**
+(Fernsteuerung → Fernsteuerungsoptionen) führt dich einmal pro Geräteart hindurch — finde ihn, wähle oben / unten / links /
+rechts, weise die Tasten zu — und ein ✓ zeigt, wenn eine Geräteart eingerichtet ist. Der Analogstick ist proportional; das
+**D-pad** fährt mit dem Ansprechverhalten der Pfeiltasten. Abfragen auf dem Bildschirm (wie „Die Messer einschalten?“) können
+vom Controller aus beantwortet werden. Er fährt nur, solange das Live-Kamerabild zu sehen ist, genau wie der Joystick. Die
+meisten Xbox-, PlayStation- und MFi-Controller funktionieren ohne Einrichtung.
 
 **Das WiFi-Bild bleibt bereit** *(v2.9.2)*: Nachdem du die Fernsteuerung verlassen oder eine Kameraansicht geschlossen hast, bleibt das WiFi-Bild
 in deinem Heimnetzwerk 5 Minuten lang bereit, sodass es sofort wieder öffnet. **Kamera stoppen** beendet es sofort. Es verbraucht keine Cloud-
@@ -234,7 +245,7 @@ Joystick bleibt aktiv, sodass eine Bewegung dich direkt wieder hineinbringt.
 
 ### Im Kamerabild zeigen *(v2.9)*
 
-**Fernsteuerung → Kameraoptionen → Im Kamerabild zeigen**: Entferne das Häkchen bei allem, was du nicht im Bild haben willst —
+**Fernsteuerung → Fernsteuerungsoptionen → Im Kamerabild zeigen**: Entferne das Häkchen bei allem, was du nicht im Bild haben willst —
 die Kartenschalter, **Start · Ladestation · Abbrechen**, die Aufgabenzeile, die Messwertleiste, die Minikarte, die
 Kameraverbindung-Tasten, die Licht-Schaltfläche. Es **bleibt ausgeblendet**; ein Tipp auf das Bild holt es nicht zurück. Was
 angehakt bleibt, blendet sich weiterhin aus, wie unten beschrieben. Die **Messer-Schaltflächen, ✕ Beenden und Fehlermeldungen

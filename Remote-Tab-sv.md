@@ -35,9 +35,19 @@ datorn.
 svänger, två tangenter samtidigt kör i en båge, och när du släpper stannar klipparen. Hastighet = **Maximal körhastighet**. Precis som joysticken
 fungerar de bara med en livebild, och aldrig medan du skriver i ett fält, har ett skjutreglage eller en rullgardinsmeny i fokus, har en dialogruta
 öppen eller håller ned Ctrl / Alt / ⌘. Byter du fönster eller flik medan en tangent hålls ned stannar klipparen.
-**Piltangenternas känslighet** *(v2.9.2, Fjärrstyrning → Kameraalternativ)*: hur långt tangenterna trycker joysticken — **1 Lätt** (en tredjedel
+**Piltangenternas känslighet** *(v2.9.2, Fjärrstyrning → Fjärrstyrningsalternativ)*: hur långt tangenterna trycker joysticken — **1 Lätt** (en tredjedel
 av vägen), **2 Mellan** (halvvägs) eller **3 Fullt** (hela vägen). Den första piltryckningen efter varje kamerastart frågar vilken (klicka, eller tryck på **1**, **2** eller **3**); medan du kör ändrar
 samma tangenter den, och det gör även den här inställningen.
+
+**Kör med en spelkontroll** *(v2.10.0)*. Para ihop en Xbox-, PlayStation- eller MFi-kontroll med din telefon, surfplatta
+eller dator och kör från fliken Fjärrstyrning. Den **vänstra spaken** styr — hur långt du trycker den avgör hur fort det går — och
+knapparna sköter knivhastighet, klipphöjd, körhastighet, stopp och mer. På fliken Fjärrstyrning **startar kameran i
+helskärm av sig själv när du använder spelkontrollen**, så på en telefon behöver du inte växla mellan de två; **Start**-knappen slår på och av kameran och
+reglagen. **Ställ in spelkontrollen** (Fjärrstyrning → Fjärrstyrningsalternativ) går igenom det med dig en gång per typ av enhet —
+hitta den, välj upp / ned / vänster / höger, tilldela knapparna — och en ✓ visas när en typ av enhet är inställd. Den analoga
+spaken är proportionell; **D-paden** kör med Piltangenternas känslighet. Frågor på skärmen (som ”Slå på knivarna?”)
+kan besvaras från spelkontrollen. Den kör bara medan livekamerabilden visas, precis som joysticken. De flesta
+Xbox-, PlayStation- och MFi-kontroller fungerar utan någon inställning.
 
 **WiFi-bilden hålls redo** *(v2.9.2)*: när du har lämnat Fjärrstyrning eller stängt en kameravy hålls WiFi-bilden
 redo i 5 minuter i ditt hemnätverk, så att den öppnas igen direkt. **Stoppa kamera** avslutar den omedelbart. Den använder ingen moln-
@@ -239,7 +249,7 @@ joysticken förblir aktiv, så att röra den tar dig direkt tillbaka in.
 
 ### Visa på kameran *(v2.9)*
 
-**Fjärrstyrning → Kameraalternativ → Visa på kameran**: avmarkera det du inte vill ha på bilden — kartreglagen,
+**Fjärrstyrning → Fjärrstyrningsalternativ → Visa på kameran**: avmarkera det du inte vill ha på bilden — kartreglagen,
 **Starta · Docka · Avbryt**, uppdragsraden, mätvärdesraden, minikartan, knapparna för kameralänk, belysningsknappen.
 Det **förblir dolt**; ett tryck på bilden tar inte tillbaka det. Det som förblir markerat tonas fortfarande bort enligt beskrivningen nedan.
 **Knivknapparna, ✕ Avsluta och felmeddelanden visas alltid**. Telefoner och datorer behåller var sitt val.

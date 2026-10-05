@@ -36,9 +36,19 @@ tournent, deux touches ensemble décrivent une courbe, et les relâcher arrête 
 comme le joystick, elles ne fonctionnent qu'avec une image en direct, et jamais pendant que vous tapez dans un champ, qu'un curseur ou une liste
 déroulante a le focus, qu'une boîte de dialogue est ouverte ou que vous maintenez Ctrl / Alt / ⌘. Changer de fenêtre ou d'onglet pendant qu'une
 touche est maintenue arrête la tondeuse.
-**Réactivité des flèches** *(v2.9.2, Télécommande → Options de la caméra)* : jusqu'où les touches poussent le joystick — **1 Léger** (un tiers
+**Réactivité des flèches** *(v2.9.2, Télécommande → Options de la télécommande)* : jusqu'où les touches poussent le joystick — **1 Léger** (un tiers
 de la course), **2 Moyen** (la moitié) ou **3 Complet** (à fond). Le premier appui sur une flèche après chaque démarrage de la caméra demande quel niveau (cliquez, ou appuyez sur **1**, **2** ou **3**) ; pendant que vous pilotez, les
 mêmes touches le changent, tout comme ce réglage.
+
+**Pilotez avec une manette de jeu** *(v2.10.0)*. Appairez une manette Xbox, PlayStation ou MFi à votre téléphone, votre tablette
+ou votre ordinateur et pilotez depuis l'onglet Télécommande. Le **stick gauche** dirige — plus vous le poussez loin, plus elle va vite — et les
+boutons gèrent la vitesse des lames, la hauteur du plateau, la vitesse de pilotage, l'arrêt et plus encore. Sur l'onglet Télécommande, **utiliser la manette démarre la
+caméra en plein écran** de lui-même, ainsi, sur un téléphone, vous ne basculez pas entre les deux ; le bouton **Start** allume et éteint la caméra et
+les commandes. **Configurer la manette** (Télécommande → Options de la télécommande) vous guide une fois par type d'appareil —
+détectez-la, choisissez haut / bas / gauche / droite, attribuez les boutons — et un ✓ s'affiche quand un type d'appareil est configuré. Le stick
+analogique est proportionnel ; le **D-pad** pilote à la Réactivité des flèches. Les invites à l'écran (comme « Activer les lames ? »)
+peuvent être confirmées ou annulées depuis la manette. Elle ne pilote que lorsque l'image de la caméra en direct est affichée, comme le joystick. La plupart des manettes
+Xbox, PlayStation et MFi fonctionnent sans configuration.
 
 **L'image WiFi reste prête** *(v2.9.2)* : après que vous avez quitté la Télécommande ou fermé une vue caméra, l'image WiFi reste
 prête pendant 5 minutes sur votre réseau domestique, de sorte qu'elle se rouvre aussitôt. **Arrêter la caméra** y met fin immédiatement. Elle n'utilise aucune donnée
@@ -236,7 +246,7 @@ joystick reste actif, donc le bouger vous y remet directement.
 
 ### Afficher sur la caméra *(v2.9)*
 
-**Télécommande → Options de la caméra → Afficher sur la caméra** : décochez ce que vous ne voulez pas voir sur l'image — les interrupteurs de la
+**Télécommande → Options de la télécommande → Afficher sur la caméra** : décochez ce que vous ne voulez pas voir sur l'image — les interrupteurs de la
 carte, **Démarrer · Station · Annuler**, la ligne de tâche, la barre des mesures, la mini-carte, les boutons de liaison caméra, le bouton
 d'éclairage. Ces éléments **restent masqués** ; toucher l'image ne les fait pas réapparaître. Ce qui reste coché s'estompe toujours comme décrit
 ci-dessous. Les **boutons des lames, ✕ Quitter et les messages de défaut s'affichent toujours**. Les téléphones et les ordinateurs gardent

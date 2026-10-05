@@ -35,9 +35,19 @@ nastavení na počítači.
 zatáčí, dvě klávesy současně jedou po oblouku a po puštění se sekačka zastaví. Rychlost = **Max. rychlost jízdy**. Stejně jako
 joystick fungují jen s živým obrazem a nikdy, když píšete do pole, máte zaměřený posuvník nebo rozbalovací seznam, máte otevřený
 dialog nebo držíte Ctrl / Alt / ⌘. Přepnutí okna nebo karty, zatímco držíte klávesu, sekačku zastaví.
-**Odezva šipek** *(v2.9.2, Ovládání → Možnosti kamery)*: jak daleko klávesy vychýlí joystick — **1 Lehká** (do třetiny
+**Odezva šipek** *(v2.9.2, Ovládání → Možnosti ovládání)*: jak daleko klávesy vychýlí joystick — **1 Lehká** (do třetiny
 dráhy), **2 Střední** (do poloviny) nebo **3 Plná** (naplno). První stisk šipky po každém spuštění kamery se zeptá, kterou chcete (klikněte, nebo stiskněte **1**, **2** či **3**); během jízdy ji
 mění stejné klávesy a také toto nastavení.
+
+**Jízda s herním ovladačem** *(v2.10.0)*. Spárujte ovladač Xbox, PlayStation nebo MFi s telefonem, tabletem
+nebo počítačem a řiďte z karty Ovládání. **Levá páčka** řídí — jak daleko ji vychýlíte, tak rychle sekačka jede — a
+tlačítka obstarávají rychlost nožů, výšku žacího ústrojí, rychlost jízdy, zastavení a další. Na kartě Ovládání **použití
+ovladače samo spustí kameru na celé obrazovce**, takže na telefonu mezi tím dvojím nepřepínáte; tlačítko **Start** zapíná
+a vypíná kameru i ovládací prvky. **Nastavit ovladač** (Ovládání → Možnosti ovládání) vás tím provede jednou pro každý
+druh zařízení — najděte ho, zvolte nahoru / dolů / doleva / doprava, přiřaďte tlačítka — a ✓ ukazuje, když je druh
+zařízení nastaven. Analogová páčka je proporcionální; **D-pad** řídí podle nastavení Odezva šipek. Výzvy na obrazovce
+(například „Zapnout nože?“) lze zodpovědět z ovladače. Řídí jen tehdy, když běží obraz živé kamery, stejně jako joystick.
+Většina ovladačů Xbox, PlayStation a MFi funguje bez nastavování.
 
 **Obraz přes WiFi zůstává připravený** *(v2.9.2)*: poté, co opustíte Ovládání nebo zavřete zobrazení kamery, zůstává obraz přes WiFi
 ve vaší domácí síti připravený ještě 5 minut, takže se znovu otevře okamžitě. **Zastavit kameru** jej ukončí ihned. Nevyužívá žádná cloudová
@@ -226,7 +236,7 @@ takže jeho pohybem se rovnou vrátíte zpět.
 
 ### Zobrazit na kameře *(v2.9)*
 
-**Ovládání → Možnosti kamery → Zobrazit na kameře**: odškrtněte, co na obraze nechcete — přepínače mapy,
+**Ovládání → Možnosti ovládání → Zobrazit na kameře**: odškrtněte, co na obraze nechcete — přepínače mapy,
 **Spustit · Do stanice · Zrušit**, řádek úlohy, lištu hodnot, minimapu, tlačítka spojení kamery, tlačítko světla.
 Skryté **zůstane skryté**; klepnutí na obraz ho nevrátí. Co zůstane zaškrtnuté, se dál ztlumuje, jak je popsáno níže.
 **Tlačítka nožů, ✕ Ukončit a hlášení o závadách se zobrazují vždy**. Telefony i počítače si každý pamatují vlastní volbu.

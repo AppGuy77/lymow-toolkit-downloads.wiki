@@ -35,9 +35,19 @@ de computer verandert.
 draaien, twee toetsen tegelijk rijden een boog, en loslaten stopt de maaier. Snelheid = **Max. rijsnelheid**. Net als de joystick werken
 ze alleen met een live beeld, en nooit terwijl je in een veld typt, een schuifregelaar of keuzelijst geselecteerd hebt, een dialoogvenster
 open hebt of Ctrl / Alt / ⌘ ingedrukt houdt. Wissel je van venster of tabblad terwijl je een toets ingedrukt houdt, dan stopt de maaier.
-**Gevoeligheid pijltjestoetsen** *(v2.9.2, Afstandsbediening → Camera-opties)*: hoe ver de toetsen de joystick duwen — **1 Licht** (een derde
+**Gevoeligheid pijltjestoetsen** *(v2.9.2, Afstandsbediening → Afstandsbedieningsopties)*: hoe ver de toetsen de joystick duwen — **1 Licht** (een derde
 van de weg), **2 Midden** (de helft) of **3 Volledig** (helemaal). De eerste druk op een pijltjestoets na elke camerastart vraagt welke (klik, of druk op **1**, **2** of **3**); terwijl je rijdt,
 veranderen dezelfde toetsen het niveau, en deze instelling doet dat ook.
+
+**Rijden met een gamecontroller** *(v2.10.0)*. Koppel een Xbox-, PlayStation- of MFi-controller aan je telefoon, tablet
+of computer en rijd vanaf het tabblad Afstandsbediening. De **linkerstick** stuurt — hoe verder je hem induwt, hoe sneller hij gaat — en de
+knoppen regelen de messnelheid, de maaihoogte, de rijsnelheid, stoppen en meer. Op het tabblad Afstandsbediening **start de camera
+vanzelf op volledig scherm zodra je de controller gebruikt**, zodat je op een telefoon niet tussen de twee hoeft te wisselen; de **Start**-knop zet de camera en
+de bediening aan en uit. **Controller instellen** (Afstandsbediening → Afstandsbedieningsopties) leidt je er één keer per soort apparaat
+doorheen — vind hem, kies omhoog / omlaag / links / rechts, wijs de knoppen toe — en een ✓ verschijnt zodra een soort apparaat is ingesteld. De analoge
+stick is proportioneel; de **D-pad** rijdt op de Gevoeligheid pijltjestoetsen. Meldingen op het scherm (zoals „De messen aanzetten?”)
+kun je met de controller beantwoorden. Hij rijdt alleen zolang het livebeeld van de camera er is, net als de joystick. De meeste
+Xbox-, PlayStation- en MFi-controllers werken zonder instellen.
 
 **Het WiFi-beeld blijft klaarstaan** *(v2.9.2)*: nadat je de Afstandsbediening verlaat of een cameraweergave sluit, blijft het WiFi-beeld
 5 minuten klaarstaan op je thuisnetwerk, zodat het meteen weer opent. **Camera stoppen** beëindigt het direct. Het gebruikt geen cloud-
@@ -226,7 +236,7 @@ joystick blijft actief, dus zodra je hem beweegt zit je er meteen weer in.
 
 ### Tonen op camera *(v2.9)*
 
-**Afstandsbediening → Camera-opties → Tonen op camera**: vink uit wat je niet op het beeld wilt — de kaartschakelaars,
+**Afstandsbediening → Afstandsbedieningsopties → Tonen op camera**: vink uit wat je niet op het beeld wilt — de kaartschakelaars,
 **Start · Laadstation · Annuleren**, de taakregel, de meetwaardenbalk, de minikaart, de knoppen cameraverbinding, de lampknop.
 Het **blijft verborgen**; een tik op het beeld haalt het niet terug. Wat aangevinkt blijft, vervaagt nog steeds zoals hieronder
 beschreven. De **messenknoppen, ✕ Afsluiten en foutmeldingen worden altijd getoond**. Telefoons en computers onthouden elk hun eigen keuze.

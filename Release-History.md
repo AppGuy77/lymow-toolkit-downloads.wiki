@@ -1,5 +1,15 @@
 # Release History
 
+## v2.10.0 — 2026-10-05
+
+**Drive your mower with a game controller.** Pair an Xbox, PlayStation or MFi controller to your phone, tablet or
+computer and drive from the Remote tab — the left stick steers, the buttons handle blade speed, deck height, drive speed,
+stop and more. On the Remote tab, using the controller starts the camera at fullscreen by itself, so on a phone you
+don't switch between the two. **Set up controller** walks you through it once per kind of device (find it, choose up /
+down / left / right, assign the buttons), and on-screen prompts can be answered from the controller too. **Landscape on
+a phone now matches portrait** — the Overview and Remote pages stay one column turned sideways, instead of columns that
+ran off the screen.
+
 ## v2.9.3 — 2026-10-04
 
 Everything in v2.9.2 below, and: on **macOS**, a fresh install from the Downloads folder should keep the camera's files.

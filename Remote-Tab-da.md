@@ -35,9 +35,19 @@ computeren.
 drejer, to taster samtidig kører i en bue, og når du slipper, stopper plæneklipperen. Hastighed = **Maks. kørehastighed**. Ligesom joysticket
 virker de kun med et live billede, og aldrig mens du skriver i et felt, har en skyder eller rullemenu i fokus, har en dialog
 åben eller holder Ctrl / Alt / ⌘ nede. Skifter du vindue eller fane, mens en tast holdes nede, stopper plæneklipperen.
-**Pilefølsomhed** *(v2.9.2, Fjernstyring → Kameraindstillinger)*: hvor langt tasterne skubber joysticket — **1 Let** (en tredjedel
+**Pilefølsomhed** *(v2.9.2, Fjernstyring → Fjernstyringsindstillinger)*: hvor langt tasterne skubber joysticket — **1 Let** (en tredjedel
 af vejen), **2 Mellem** (halvdelen) eller **3 Fuld** (hele vejen). Det første piletryk efter hver kamerastart spørger hvilken (klik, eller tryk på **1**, **2** eller **3**); mens du kører, ændrer de
 samme taster den, og det gør denne indstilling også.
+
+**Kør med en spilcontroller** *(v2.10.0)*. Par en Xbox-, PlayStation- eller MFi-controller med din telefon, tablet
+eller computer, og kør fra fanen Fjernstyring. **Venstre pind** styrer — hvor langt du skubber den, er hvor hurtigt den kører — og
+knapperne håndterer knivhastighed, klippehøjde, kørehastighed, stop og mere. På fanen Fjernstyring **starter brug af
+controlleren kameraet i fuld skærm** af sig selv, så du på en telefon ikke skifter mellem de to; **Start**-knappen tænder og
+slukker for kameraet og knapperne. **Opsæt controller** (Fjernstyring → Fjernstyringsindstillinger) fører dig igennem det
+én gang pr. type enhed — find den, vælg op / ned / venstre / højre, tildel knapperne — og et ✓ vises, når en type
+enhed er opsat. Den analoge pind er proportional; **D-pad'en** kører ved Pilefølsomhed. Beskeder på skærmen (som „Tænd knivene?“)
+kan besvares fra controlleren. Den kører kun, mens livekamerabilledet er oppe, det samme som joysticket. De fleste
+Xbox-, PlayStation- og MFi-controllere virker uden opsætning.
 
 **WiFi-billedet forbliver klar** *(v2.9.2)*: når du forlader Fjernstyring eller lukker en kameravisning, forbliver WiFi-billedet
 klar i 5 minutter på dit hjemmenetværk, så det åbner igen med det samme. **Stop kamera** afslutter det med det samme. Det bruger hverken cloud-
@@ -233,7 +243,7 @@ joysticket forbliver aktivt, så bevæger du det, er du straks tilbage i den.
 
 ### Vis på kameraet *(v2.9)*
 
-**Fjernstyring → Kameraindstillinger → Vis på kameraet**: fjern fluebenet ved det, du ikke vil have på billedet — kortkontakterne,
+**Fjernstyring → Fjernstyringsindstillinger → Vis på kameraet**: fjern fluebenet ved det, du ikke vil have på billedet — kortkontakterne,
 **Start · Ladestation · Annuller**, opgavelinjen, målingsbjælken, minikortet, knapperne til kameraforbindelse, lysknappen.
 Det **forbliver skjult**; et tryk på billedet henter det ikke tilbage. Det, der stadig har flueben, toner stadig ud som beskrevet nedenfor.
 **Knivknapperne, ✕ Afslut og fejlmeddelelser vises altid**. Telefoner og computere beholder hver deres eget valg.

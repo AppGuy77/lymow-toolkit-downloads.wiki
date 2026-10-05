@@ -36,9 +36,19 @@ kääntävät, kaksi näppäintä yhdessä ajaa kaarta, ja näppäimen vapauttam
 Ohjaussauvan tavoin ne toimivat vain reaaliaikaisen kuvan kanssa, eivätkä koskaan, kun kirjoitat kenttään, liukusäädin tai
 pudotusvalikko on kohdistettuna, valintaikkuna on auki tai pidät pohjassa Ctrl / Alt / ⌘. Ikkunan tai välilehden
 vaihtaminen näppäimen ollessa painettuna pysäyttää leikkurin.
-**Nuolinäppäinten herkkyys** *(v2.9.2, Kauko-ohjaus → Kameran asetukset)*: kuinka pitkälle näppäimet työntävät ohjaussauvaa — **1 Kevyt** (kolmannes
+**Nuolinäppäinten herkkyys** *(v2.9.2, Kauko-ohjaus → Kauko-ohjauksen asetukset)*: kuinka pitkälle näppäimet työntävät ohjaussauvaa — **1 Kevyt** (kolmannes
 matkasta), **2 Keskitaso** (puolet) tai **3 Täysi** (koko matka). Ensimmäinen nuolinäppäimen painallus jokaisen kameran käynnistyksen jälkeen kysyy tason (napsauta tai paina **1**, **2** tai **3**); ajon aikana
 samat näppäimet vaihtavat sitä, samoin tämä asetus.
+
+**Aja peliohjaimella** *(v2.10.0)*. Yhdistä Xbox-, PlayStation- tai MFi-ohjain puhelimeesi, tablettiisi
+tai tietokoneeseesi ja aja Kauko-ohjaus-välilehdeltä. **Vasen sauva** ohjaa — mitä pidemmälle työnnät sitä, sitä nopeammin
+se kulkee — ja painikkeet hoitavat terien nopeuden, leikkuukorkeuden, ajonopeuden, pysäytyksen ja muuta. Kauko-ohjaus-välilehdellä
+**ohjaimen käyttäminen käynnistää kameran koko näytölle** itsestään, joten puhelimessa et vaihtele näiden kahden välillä; **Start**-painike
+kytkee kameran ja säätimet päälle ja pois. **Määritä ohjain** (Kauko-ohjaus → Kauko-ohjauksen asetukset) opastaa sinut sen läpi
+kerran kutakin laitetyyppiä kohden — etsi se, valitse ylös / alas / vasen / oikea, määritä painikkeet — ja ✓ näkyy, kun
+laitetyyppi on määritetty. Analoginen sauva on portaaton; **D-pad** ajaa Nuolinäppäinten herkkyyden mukaan. Näytön
+kehotteisiin (kuten ”Kytketäänkö terät päälle?”) voi vastata ohjaimella. Se ajaa vain, kun livekameran kuva on näkyvissä,
+aivan kuten ohjaussauva. Useimmat Xbox-, PlayStation- ja MFi-ohjaimet toimivat ilman määritystä.
 
 **WiFi-kuva pysyy valmiina** *(v2.9.2)*: kun poistut Kauko-ohjauksesta tai suljet kameranäkymän, WiFi-kuva pysyy
 valmiina 5 minuuttia kotiverkossasi, joten se avautuu heti uudelleen. **Pysäytä kamera** lopettaa sen välittömästi. Se ei käytä pilvi-
@@ -231,7 +241,7 @@ ohjaussauva pysyy aktiivisena, joten sen liikuttaminen tuo sinut suoraan takaisi
 
 ### Näytä kamerakuvassa *(v2.9)*
 
-**Kauko-ohjaus → Kameran asetukset → Näytä kamerakuvassa**: poista valinta niistä, joita et halua kuvaan — kartan kytkimet,
+**Kauko-ohjaus → Kauko-ohjauksen asetukset → Näytä kamerakuvassa**: poista valinta niistä, joita et halua kuvaan — kartan kytkimet,
 **Aloita · Latausasemalle · Peruuta**, tehtävärivi, lukemapalkki, minikartta, kamerayhteyden painikkeet, valopainike.
 Piilotettu kohde **pysyy piilossa**; kuvan napauttaminen ei tuo sitä takaisin. Valituiksi jätetyt häivytetään edelleen alla
 kuvatulla tavalla. **Teräpainikkeet, ✕ Poistu ja vikailmoitukset näkyvät aina**. Puhelimet ja tietokoneet säilyttävät
