@@ -1,5 +1,13 @@
 # Release History
 
+## v2.10.2 — 2026-10-05
+
+A quick game-controller fix. When a paired controller was turned off and back on — or the Toolkit page sat in the
+background for a while — the controller used to go dead until you re-ran **Set up controller**, even though your setup
+was still saved. The Toolkit now watches for the controller coming back and picks it up on its own, so you just keep
+driving — no re-calibration, and **"Save my settings" does not need to be on** (your controller setup saves by itself,
+per kind of device, the moment you finish it).
+
 ## v2.10.1 — 2026-10-05
 
 An accuracy update — the Toolkit shows and reports only what the mower actually says. **Dock & cancel** really cancels
