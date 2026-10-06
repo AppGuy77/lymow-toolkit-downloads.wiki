@@ -394,10 +394,9 @@ Se o ficheiro não puder ser lido, o Toolkit avisa em vez de o ignorar silencios
 
 - **As definições do mapa exigem um robô inativo.** Ângulo de corte, espaçamento, ordem de corte, voltas de perímetro e
   afins são escritos no mapa, e o robô não pode estar a cortar.
-- **Verifique a regra por zona.** Nada selecionado = **global**. Zonas selecionadas = só os valores
-  que diferem do global se tornam as definições personalizadas **dessas zonas**. Se uma definição parecer
-  «reverter», pode estar a olhar para um âmbito diferente daquele em que guardou, ou uma gravação global escolheu
-  **Substituir zonas**. Consulte **[Definições de corte](Cutting-Settings-Explained-pt)**.
+- **Verifique onde guardou.** Nada selecionado = **todas as zonas**. Com zonas selecionadas, Guardar pergunta
+  **Zonas selecionadas** (só essas zonas) ou **Todas as zonas** (cada zona). Se uma definição parecer "reverter",
+  pode estar a ver uma zona diferente daquela em que guardou. Consulte **[Definições de corte](Cutting-Settings-Explained-pt)**.
 - **As definições por zona são guardadas no robô**, por isso mantêm-se quer o Toolkit esteja a correr
   quer não. **Análise da configuração do mapa** (Definições → Avançado) lista, para cada zona, o que ela guarda por
   si e com o que vai cortar.

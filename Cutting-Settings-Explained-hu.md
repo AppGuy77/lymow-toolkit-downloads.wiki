@@ -6,8 +6,8 @@ Nyissa meg a **Nyírási beállítások** panelt a térképről az **[Áttekint�
 csúszkával állítható (telefonon is kényelmes), és egy **élő nyírásiszög-előnézet** rajzolja a nyírási sávokat a
 zónáira, ahogy húzza a csúszkát.
 
-Egyetlen **Összes beállítás mentése** gomb menti az egész panelt, és a Toolkit **megjegyzi** a választásait –
-nem ugranak vissza a régi értékekre, és egy friss böngészőt is túlélnek.
+Egyetlen **Mentés** gomb elmenti a módosításait, és a választásai **megmaradnak** —
+nem ugranak vissza a régi értékekre, és friss böngészőben is megmaradnak.
 
 > **Itt semmi nem változtat meg egy már futó nyírást.** *(v1.47.1)* A fűnyíró eltárolja ezeket a
 > beállításokat, és a **következő** nyírástól használja őket – így működik a gép, nem a Toolkit
@@ -31,15 +31,16 @@ saját értéke, a fűnyírón tárolva), **Globális** (a zóna a globálist k�
 mindegyik megtartja a sajátját, amíg Ön meg nem változtatja azt a beállítást). A **↺ Globális használata** a kijelölt
 zónák egy beállítását visszaállítja a globálisra; előtte rákérdez.
 
-**Mentéskor a Toolkit megkérdezi, hová kerüljön a módosítás** *(v2.8.5)*: **Kijelölt zónák frissítése** — a kijelölt
-zónák egyéni beállításként kapják meg az új értékeket; **Globális** — a globális kapja meg őket, és MINDEN zóna egyéni
-beállításai törlődnek; **Egyéni beállítások megtartása** — a globális kapja meg őket, és minden zóna megtartja a
-sajátját. Csak a módosított beállítások íródnak ki, és a Toolkit visszaolvassa a fűnyíró válaszát.
+**A Mentés egyetlen dolgot kérdez** *(v2.10.3)*: ha vannak kijelölt zónák — **Kijelölt zónák** (csak azok a zónák kapják a beállításokat) vagy
+**Minden zóna** (minden zóna megkapja a módosított beállításokat, azt a zónát is, amelynek saját értéke volt valamelyikhez; a
+saját többi beállítása megmarad). Ha nincs semmi kijelölve, a Mentés kérdés nélkül minden zónába ment. Csak a módosított
+beállítások íródnak, és a fűnyíró válaszát visszaolvassa.
 
-**Egyénileg beállított zóna nyírásakor a Toolkit megkérdezi, hogyan nyírjon** *(v2.8.5)*: minden zóna a saját
-beállításaival (ez az alapértelmezés), a globális beállításokkal (csak ezúttal, vagy a globális frissítésével), vagy a
-**Fűnyíró beállításai** alatt látható négy értékkel (csak ezúttal, a globális frissítésével, vagy az egyéni beállítások
-megtartásával).
+**Nyírás mentetlen módosításokkal** *(v2.10.3)* rákérdez: **Nyírás a módosításokkal** (csak erre a nyírásra — a mentett beállításai
+visszatérnek utána), **Nyírás a mentett beállításokkal** (a módosítások mentetlenek maradnak), **Mentés a kijelölt zónákba és nyírás** (csak kijelölt zónák
+esetén) vagy **Mentés az összes zónába és nyírás**, az utolsó sor pedig megnevezi a nyírandó zónákat. A mentés sosem változtatja meg, mely
+zónák nyírnak: az összes zóna csak akkor nyír, ha egy sincs kijelölve. Ha nincs mentetlen módosítás, a Nyírás egyszerűen azt kérdezi:
+**Elindítja a nyírást?**, és minden zóna a mentett beállításaival nyír.
 
 **A fűnyíró zónabeállításai a mérvadók** *(v2.8.5)*. A Toolkit és a hivatalos alkalmazás ugyanazt a globális
 konfigurációt és ugyanazokat a zónánkénti konfigurációkat olvassa és írja a fűnyírón. A hivatalos alkalmazásban végzett
@@ -238,11 +239,10 @@ Kapcsolja be a Térkép lapon a **Nyírási szög eltolásának beállítása** 
 ütemezett nyírásokhoz használja az **[ütemező](Calendar-and-Scheduling-hu)** **Nyírási szög elforgatása minden futásnál** beállítását
 a kívánt elforgatással.
 
-**„Az egyik zóna durva, a másik dísztárgy.”**
-Jelölje ki a durva zónát → állítson be nagyobb vágásmagasságot, Erős kést, szélesebb sávtávolságot → Mentés.
-Ne jelöljön ki semmit → állítsa be a szokásos beállításait globális alapértelmezésként → Mentés (a kérdésnél
-válassza az **Egyéni megtartása** lehetőséget). Mindkét zóna egyetlen menetben nyír, mindegyik a saját
-beállításaival.
+**"Az egyik zóna elhanyagolt, a másik reprezentatív."**
+Jelölje ki az elhanyagolt zónát → állítson be nagyobb vágásmagasságot, Erős késsebességet, nagyobb sávtávolságot → Mentés → **Kijelölt zónák**.
+Jelölje ki a másik zónát → állítsa be a szokásos beállításokat → Mentés → **Kijelölt zónák**. Mindkét zóna egy menetben nyír, mindegyik
+a saját beállításaival.
 
 **„Tövig vág a szél közelében.”**
 Próbálja a **Szegélykövetés: Eltolt** beállítást és kevesebb szegélykört, és ellenőrizze a vágásmagasságot

@@ -6,8 +6,8 @@
 Schieberegler (praktisch am Handy), mit einer **Live-Vorschau des Schnittwinkels**, die beim Ziehen die
 Mähstreifen auf deine Zonen zeichnet.
 
-Eine einzige Schaltfläche **Alle Einstellungen speichern** speichert das ganze Panel, und deine Auswahl wird
-**gemerkt** — sie springt nicht auf alte Werte zurück und übersteht auch einen frischen Browser.
+Ein **Speichern**-Knopf speichert, was du geändert hast, und deine Entscheidungen werden **gemerkt** —
+sie springen nicht auf alte Werte zurück und überleben einen frischen Browser.
 
 > **Nichts hier ändert einen Mähvorgang, der bereits läuft.** *(v1.47.1)* Der Mäher speichert diese
 > Einstellungen und verwendet sie ab dem **nächsten** Mähvorgang — so funktioniert die Maschine, das ist keine
@@ -31,16 +31,16 @@ eigene Einstellung der Zone, auf dem Mäher gespeichert), **Global** (die Zone f
 **Gemischt** (die ausgewählten Zonen unterscheiden sich — jede behält ihren eigenen Wert, bis du diese Einstellung änderst).
 **↺ Global verwenden** setzt eine Einstellung der ausgewählten Zonen auf den globalen Wert zurück; vorher wirst du gefragt.
 
-**Beim Speichern wirst du gefragt, wohin die Änderung geht** *(v2.8.5)*: **Gewählte Zonen aktualisieren** — die
-ausgewählten Zonen bekommen die neuen Werte als ihre individuellen Einstellungen; **Global** — die globale Einstellung
-bekommt sie, und die individuellen Einstellungen JEDER Zone werden gelöscht; **Individuelle behalten** — die globale
-Einstellung bekommt sie, jede Zone behält ihre eigenen. Geschrieben werden nur die Einstellungen, die du geändert hast,
-und die Antwort des Mähers wird zurückgelesen.
+**Speichern fragt nur eins** *(v2.10.3)*: bei ausgewählten Zonen — **Ausgewählte Zonen** (nur diese Zonen bekommen die Einstellungen) oder
+**Alle Zonen** (jede Zone bekommt die Einstellungen, die du geändert hast, auch eine Zone, die für eine davon einen eigenen Wert hatte; ihre
+anderen eigenen Einstellungen bleiben). Ohne Auswahl geht Speichern ohne Nachfrage an alle Zonen. Nur die Einstellungen, die du geändert hast,
+werden geschrieben, und die Antwort des Mähers wird zurückgelesen.
 
-**Beim Mähen einer individuell eingestellten Zone wirst du gefragt, wie gemäht wird** *(v2.8.5)*: mit den eigenen
-Einstellungen jeder Zone (Standard), mit den globalen Einstellungen (nur dieses Mal oder als neue globale Einstellung) oder
-mit den vier angezeigten **Mähereinstellungen** (nur dieses Mal, als neue globale Einstellung oder unter Beibehaltung der
-individuellen Einstellungen).
+**Mähen mit nicht gespeicherten Änderungen** *(v2.10.3)* fragt **Mit Änderungen mähen** (nur dieser Mähvorgang — deine gespeicherten Einstellungen
+kommen danach zurück), **Wie gespeichert mähen** (deine Änderungen bleiben ungespeichert), **In ausgewählten Zonen speichern & mähen** (nur bei ausgewählten
+Zonen) oder **In allen Zonen speichern & mähen**, und die letzte Zeile nennt die Zonen, die gemäht werden. Ein Speichern ändert nie, welche
+Zonen gemäht werden: Alle Zonen werden nur gemäht, wenn keine ausgewählt ist. Ohne ungespeicherte Änderungen fragt Mähen einfach
+**Mähen starten?**, und jede Zone mäht mit ihren gespeicherten Einstellungen.
 
 **Die Zoneneinstellungen auf dem Mäher sind maßgeblich** *(v2.8.5)*. Das Toolkit und die offizielle App lesen und
 schreiben dieselbe globale Konfiguration und dieselben Zonen-Konfigurationen auf dem Mäher. Eine Änderung in der
@@ -241,10 +241,10 @@ Schalte im Tab „Karte“ **Schnittwinkel-Versatz anpassen** ein und wähle, um
 oder verwende für geplante Mähvorgänge im **[Zeitplaner](Calendar-and-Scheduling-de)** **Den Schnittwinkel bei jedem Durchlauf drehen**
 mit der gewünschten Drehung.
 
-**„Eine Zone ist grob, die andere ein Vorzeigestück.“**
-Grobe Zone auswählen → höhere Schnitthöhe, Messer auf Power, breiterer Bahnabstand → Speichern. Nichts
-auswählen → deine normalen Einstellungen als globalen Standard setzen → Speichern (auf Nachfrage **Individuelle behalten**
-wählen). Beide Zonen mähen in einem Durchlauf, jede mit ihren eigenen Einstellungen.
+**"Eine Zone ist grob und eine ein Schmuckstück."**
+Wähle die grobe Zone aus → stelle eine höhere Schnitthöhe, Power-Messerdrehzahl und weiteren Abstand ein → Speichern → **Ausgewählte Zonen**.
+Wähle die andere Zone aus → stelle deine normalen Einstellungen ein → Speichern → **Ausgewählte Zonen**. Beide Zonen werden in einem Durchgang gemäht, jede mit
+ihren eigenen Einstellungen.
 
 **„Er skalpiert in Randnähe.“**
 Probiere **Randverfolgung: Versatz** und weniger Randrunden, und prüfe die Schnitthöhe gezielt in dieser

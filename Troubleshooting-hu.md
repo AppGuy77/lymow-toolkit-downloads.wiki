@@ -393,10 +393,9 @@ Ha a fájl nem olvasható, a Toolkit ezt kiírja, ahelyett hogy csendben figyelm
 
 - **A térképbeállításokhoz tétlen fűnyíró kell.** A nyírási szög, a sávtávolság, a nyírási sorrend, a
   szegélykörök és társaik a térképbe íródnak, és a fűnyíró közben nem nyírhat.
-- **Ellenőrizze a zónánkénti szabályt.** Semmi nincs kijelölve = **globális**. Zónák kijelölve = csak a
-  globálistól eltérő értékek lesznek **azoknak a zónáknak** az egyéni beállításai. Ha egy beállítás látszólag
-  „visszaáll”, lehet, hogy más hatókört néz, mint amelyikbe mentett, vagy egy globális mentésnél a **Zónák
-  felülírása** lett választva. Lásd: **[Nyírási beállítások](Cutting-Settings-Explained-hu)**.
+- **Ellenőrizze, hová mentett.** Ha nincs semmi kijelölve = **minden zóna**. Ha vannak kijelölt zónák, a Mentés
+  rákérdez: **Kijelölt zónák** (csak azok a zónák) vagy **Minden zóna** (az összes zóna). Ha egy beállítás "visszaáll",
+  lehet, hogy más zónát néz, mint amelyikbe mentett. Lásd: **[Nyírási beállítások](Cutting-Settings-Explained-hu)**.
 - **A zónánkénti beállítások a fűnyírón tárolódnak**, így attól függetlenül megmaradnak, hogy a Toolkit fut-e.
   A **Térképkonfiguráció vizsgálata** (Beállítások → Haladó) minden zónához felsorolja, mit tárol magától, és
   mivel fog nyírni.

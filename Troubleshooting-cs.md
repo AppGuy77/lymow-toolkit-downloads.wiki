@@ -391,10 +391,9 @@ Pokud soubor nelze přečíst, Toolkit to oznámí, místo aby ho tiše ignorova
 
 - **Nastavení mapy vyžadují nečinnou sekačku.** Úhel sekání, rozestup, pořadí sekání, objezdy obvodu a
   podobné se zapisují do mapy a sekačka nesmí zrovna sekat.
-- **Zkontrolujte pravidlo pro zóny.** Nic nevybráno = **globální**. Vybrané zóny = jen hodnoty,
-  které se liší od globálních, se stanou vlastním nastavením **těchto zón**. Pokud se zdá, že se nastavení
-  „vrací“, možná se díváte na jiný rozsah, než jste uložili, nebo globální uložení zvolilo
-  **Přepsat zóny**. Viz **[Nastavení sekání](Cutting-Settings-Explained-cs)**.
+- **Zkontrolujte, kam jste uložili.** Bez výběru = **všechny zóny**. S vybranými zónami se Uložit zeptá na
+  **Vybrané zóny** (jen tyto zóny) nebo **Všechny zóny** (každá zóna). Pokud se nastavení zdánlivě „vrací“,
+  možná se díváte na jinou zónu, než jste uložili. Viz **[Nastavení sekání](Cutting-Settings-Explained-cs)**.
 - **Nastavení jednotlivých zón jsou uložena v sekačce**, takže platí bez ohledu na to, zda Toolkit
   běží. **Sken konfigurace mapy** (Nastavení → Pokročilé) vypíše pro každou zónu, co si sama ukládá
   a s čím bude sekat.

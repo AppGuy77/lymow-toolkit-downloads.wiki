@@ -393,10 +393,9 @@ Jos tiedostoa ei voida lukea, Toolkit sanoo sen sen sijaan, että jättäisi sen
 
 - **Kartta-asetukset vaativat valmiustilassa olevan leikkurin.** Leikkuukulma, linjojen väli, leikkuujärjestys, reunakierrokset ja
   kumppanit kirjoitetaan karttaan, eikä leikkuri saa olla leikkaamassa.
-- **Tarkista aluekohtainen sääntö.** Ei mitään valittuna = **yleinen**. Alueita valittuna = vain ne arvot,
-  jotka poikkeavat yleisestä, tulevat **niiden alueiden** mukautetuiksi asetuksiksi. Jos asetus näyttää
-  ”palautuvan”, saatat katsoa eri laajuutta kuin mihin tallensit, tai yleinen tallennus valitsi
-  **Ohita alueiden asetukset**. Katso **[Leikkuuasetukset](Cutting-Settings-Explained-fi)**.
+- **Tarkista, minne tallensit.** Ei valintaa = **kaikki alueet**. Kun alueita on valittu, Tallenna kysyy
+  **Valitut alueet** (vain ne alueet) tai **Kaikki alueet** (jokainen alue). Jos asetus näyttää "palautuvan",
+  saatat katsoa eri aluetta kuin mihin tallensit. Katso **[Leikkuuasetukset](Cutting-Settings-Explained-fi)**.
 - **Aluekohtaiset asetukset tallennetaan leikkurille**, joten ne pysyvät riippumatta siitä, onko Toolkit
   käynnissä. **Karttamääritysten skannaus** (Asetukset → Lisäasetukset) luettelee jokaiselle alueelle, mitä se tallentaa
   itse ja millä se leikkaa.

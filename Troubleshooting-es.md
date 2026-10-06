@@ -394,10 +394,9 @@ Si el archivo no se puede leer, el Toolkit lo dice en lugar de ignorarlo en sile
 
 - **Los ajustes del mapa requieren un robot en reposo.** El ángulo de corte, la separación, el orden de corte, las vueltas perimetrales y
   compañía se escriben en el mapa, y el robot no debe estar cortando.
-- **Revisa la regla por zona.** Nada seleccionado = **global**. Zonas seleccionadas = solo los valores
-  que difieren del global se convierten en ajustes personalizados de **esas zonas**. Si un ajuste parece
-  «revertirse», puede que estés mirando un ámbito distinto del que guardaste, o que un guardado global eligiera
-  **Sobrescribir zonas**. Consulta **[Ajustes de corte](Cutting-Settings-Explained-es)**.
+- **Comprueba dónde guardaste.** Nada seleccionado = **todas las zonas**. Con zonas seleccionadas, Guardar pregunta
+  **Zonas seleccionadas** (solo esas zonas) o **Todas las zonas** (todas las zonas). Si un ajuste parece "revertirse",
+  puede que estés mirando una zona distinta de la que guardaste. Consulta **[Ajustes de corte](Cutting-Settings-Explained-es)**.
 - **Los ajustes por zona se guardan en el robot**, así que se mantienen esté o no el toolkit en
   ejecución. **Escaneo de configuración del mapa** (Ajustes → Avanzado) lista, para cada zona, lo que guarda por su
   cuenta y con qué va a cortar.

@@ -6,8 +6,8 @@ Otvorte **Nastavenia kosenia** z mapy na **[karte Prehľad](Overview-Tab-sk)**. 
 posuvníky (jednoduché na telefóne), so **živým náhľadom uhla kosenia**, ktorý počas ťahania kreslí kosené pruhy
 na vaše zóny.
 
-Jedno tlačidlo **Uložiť všetky nastavenia** uloží celý panel a vaše voľby sa **zapamätajú** —
-neskočia späť na staré hodnoty a prežijú aj čerstvý prehliadač.
+Jedno tlačidlo **Uložiť** uloží, čo ste zmenili, a vaše voľby sa **pamätajú** —
+nevrátia sa k starým hodnotám a prežijú aj nový prehliadač.
 
 > **Nič tu nemení kosenie, ktoré už beží.** *(v1.47.1)* Kosačka si tieto
 > nastavenia uloží a použije ich od **nasledujúceho** kosenia — takto stroj funguje, nie je to obmedzenie
@@ -31,14 +31,16 @@ nastavenie zóny, uložené v kosačke), **Globálne** (zóna sa riadi globálny
 si ponechá svoje, kým toto nastavenie nezmeníte). **↺ Použiť globálne** vráti jedno nastavenie vybraných zón na globálne;
 predtým sa spýta.
 
-**Uloženie sa spýta, kam zmena pôjde** *(v2.8.5)*: **Aktualizovať vybrané zóny** — vybrané zóny dostanú nové hodnoty
-ako svoje vlastné nastavenia; **Globálne** — dostane ich globálne nastavenie a vlastné nastavenia KAŽDEJ zóny sa vymažú;
-**Ponechať vlastné nastavenia** — dostane ich globálne nastavenie, každá zóna si ponechá svoje. Zapíšu sa iba nastavenia,
-ktoré ste zmenili, a odpoveď kosačky sa spätne načíta.
+**Uložiť sa pýta na jedno** *(v2.10.3)*: pri vybraných zónach — **Vybrané zóny** (nastavenia dostanú len tieto zóny) alebo
+**Všetky zóny** (nastavenia, ktoré ste zmenili, dostane každá zóna, aj tá, ktorá mala pre niektoré z nich vlastnú hodnotu; jej
+ostatné vlastné nastavenia zostanú). Bez výberu ukladá Uložiť do všetkých zón bez pýtania. Zapíšu sa len
+nastavenia, ktoré ste zmenili, a odpoveď kosačky sa načíta späť.
 
-**Kosenie prispôsobenej zóny sa spýta, ako kosiť** *(v2.8.5)*: vlastné nastavenia každej zóny (predvolené), globálne
-nastavenia (len tentoraz, alebo aktualizovať globálne) alebo štyri zobrazené **Nastavenia kosačky** (len tentoraz,
-aktualizovať globálne, alebo ponechať vlastné nastavenia).
+**Kosenie so zmenami, ktoré ste neuložili** *(v2.10.3)* sa opýta **Kosiť so zmenami** (len toto kosenie — uložené nastavenia
+sa po ňom vrátia), **Kosiť podľa uložených** (zmeny zostanú neuložené), **Uložiť do vybraných zón a kosiť** (iba pri vybraných
+zónach) alebo **Uložiť do všetkých zón a kosiť** a posledný riadok uvádza zóny, ktoré sa budú kosiť. Uloženie nikdy nezmení, ktoré
+zóny sa kosia: všetky zóny sa kosia, len keď nie je vybraná žiadna. Ak nie je nič neuložené, Kosiť sa jednoducho opýta
+**Spustiť kosenie?** a každá zóna sa kosí s uloženými nastaveniami.
 
 **Rozhodujú nastavenia zón v kosačke** *(v2.8.5)*. Toolkit aj oficiálna aplikácia čítajú a zapisujú tú istú
 globálnu konfiguráciu a konfigurácie jednotlivých zón v kosačke. Zmena urobená v oficiálnej aplikácii sa v Toolkite
@@ -238,10 +240,10 @@ Na karte Mapa zapnite **Upravovať posun uhla kosenia** a zvoľte, o koľko stup
 alebo pri naplánovaných koseniach použite v **[plánovači](Calendar-and-Scheduling-sk)** voľbu **Otáčať uhol
 kosenia každý beh** s otočením, ktoré chcete.
 
-**„Jedna zóna je hrubá a jedna je výkladná skriňa.“**
-Vyberte hrubú zónu → nastavte vyššiu výšku kosenia, nôž Power, širší rozostup → Uložiť. Nevyberte
-nič → nastavte svoje bežné nastavenia ako globálnu predvoľbu → Uložiť (na výzvu zvoľte **Ponechať vlastné**).
-Obe zóny sa pokosia v jednom behu, každá s vlastnými nastaveniami.
+**„Jedna zóna je drsná a jedna je parádna.“**
+Vyberte drsnú zónu → nastavte vyššiu výšku kosenia, nože Power, širší rozostup → Uložiť → **Vybrané zóny**.
+Vyberte druhú zónu → nastavte svoje bežné nastavenia → Uložiť → **Vybrané zóny**. Obe zóny sa kosia v jednom behu, každá
+s vlastnými nastaveniami.
 
 **„Pri okraji to oholí.“**
 Skúste **Sledovanie okraja: Posun** a menej obvodových kôl a skontrolujte výšku kosenia práve

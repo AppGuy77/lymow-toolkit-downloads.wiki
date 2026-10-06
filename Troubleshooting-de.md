@@ -407,11 +407,9 @@ Kann die Datei nicht gelesen werden, sagt das Toolkit das, statt sie stillschwei
 
 - **Karteneinstellungen brauchen einen Mäher im Ruhezustand.** Schnittwinkel, Bahnabstand, Mähreihenfolge,
   Randrunden und Co. werden in die Karte geschrieben, und der Mäher darf dabei nicht mähen.
-- **Prüfe die Pro-Zone-Regel.** Nichts ausgewählt = **global**. Zonen ausgewählt = nur die Werte, die vom
-  globalen abweichen, werden zu den individuellen Einstellungen **dieser Zonen**. Scheint eine Einstellung
-  „zurückzuspringen“, siehst du womöglich einen anderen Geltungsbereich als den, den du gespeichert hast, oder
-  ein globales Speichern hat **Zonen überschreiben** gewählt. Siehe
-  **[Schnitteinstellungen](Cutting-Settings-Explained-de)**.
+- **Prüfe, wo du gespeichert hast.** Keine Auswahl = **alle Zonen**. Zonen ausgewählt = Speichern fragt
+  **Ausgewählte Zonen** (nur diese Zonen) oder **Alle Zonen** (jede Zone). Wenn eine Einstellung scheinbar "zurückspringt",
+  siehst du vielleicht eine andere Zone als die, in der du gespeichert hast. Siehe **[Schnitteinstellungen](Cutting-Settings-Explained-de)**.
 - **Zoneneinstellungen werden auf dem Mäher gespeichert**, sie gelten also, egal ob das Toolkit läuft oder
   nicht. **Kartenkonfigurations-Scan** (Einstellungen → Erweitert) listet für jede Zone auf, was sie selbst
   speichert und womit sie mähen wird.

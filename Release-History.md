@@ -1,5 +1,23 @@
 # Release History
 
+## v2.10.3 — 2026-10-06
+
+Simpler cutting settings, camera Auto and remote-control fixes. **Cutting settings:** with zones selected, **Save** asks
+just **Selected zones** or **All zones** (every zone gets the settings you changed); with nothing selected it saves to
+all zones. Mowing with changes you have not saved asks **Mow with changes** (this mow only), **Mow as saved**,
+**Save to selected zones & mow** or **Save to all zones & mow**, and names the zones it will mow — the old Global / Keep
+custom / Each zone's own questions are gone. Saving to all zones should no longer reset the mow order to Perimeter first
+or drop the perimeter laps, direction and cross-cut angle; a save made while the mower is mowing should no longer be
+lost; and a scheduled mow with its own settings should put every setting back afterwards. **Camera:** Auto leaves WiFi
+for 4G only by your Settings → Camera rule, judged over the last 3 seconds, so the picture's normal stutter no longer
+switches it; switching back to WiFi no longer flashes an old picture; the automatic WiFi upgrade no longer takes the
+camera from your other screen; an iPhone on a plain http:// page gets the live 4G picture or a reason instead of a
+delayed one. **Remote control:** a game controller that drops out mid-drive stops the mower (it moves again only after
+the stick returns to center), a pop-up mid-drive stops it, a camera restart never keeps it driving, a stop the cloud
+link drops should be sent again, and the arrow speed is asked when you press Start. **Only errors pop up in the middle
+of the screen**, and the **Logs** tab shows what matters — technical lines are kept in the downloaded file. Sleeping
+mowers stay asleep, a command that does not reach the mower says so, and more of the Toolkit is in your language.
+
 ## v2.10.2 — 2026-10-05
 
 A quick game-controller fix. When a paired controller was turned off and back on — or the Toolkit page sat in the

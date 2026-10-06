@@ -247,21 +247,20 @@ patvirtinimai rodomi **ekrano centre**, kad negalėtų pasislėpti už nieko.
 
 ## Vejapjovės nustatymai — šalia žemėlapio ✂️
 
-Keturi nustatymai, kuriais pjaunamas kiekvienas pjovimas, plačiame ekrane yra savame stulpelyje **žemėlapio dešinėje**
-(telefone — po juo): **Pjovimo aukštis**, **Peilių greitis** (Eco / Standard / Power / Turbo
-kaip keturi mygtukai), **Pjovimo greitis** ir **Juostų tarpas**. Pasirinkite žemėlapyje zoną (-as), ir **Taikyti**
-išsaugo juos tik toms zonoms; nieko nepasirinkus jie tampa bendruoju nustatymu kiekvienai
-zonai. Prieš pranešdamas, kad nustatymai priimti, „Taikyti“ perskaito reikšmes iš vejapjovės.
+Keturi nustatymai, pagal kuriuos atliekamas kiekvienas pjovimas, yra atskirame stulpelyje **dešinėje nuo žemėlapio**
+plačiame ekrane (po juo telefone): **Pjovimo aukštis**, **Peilių greitis** (Eco / Standard / Power / Turbo
+kaip keturi mygtukai), **Pjovimo greitis** ir **Juostų tarpas**. **Išsaugoti** klausia **Pasirinktos zonos** arba **Visos zonos**,
+kai zonos pasirinktos; kai nieko nepasirinkta, išsaugo visoms zonoms *(v2.10.3)*. Prieš pranešdama, kad reikšmės pritaikytos, ji perskaito jas atgal
+iš vejapjovės.
 
 ## Pjovimo nustatymai ✂️
 
-Laukelis **Pjovimas ir planavimas** — plačiame ekrane po žemėlapiu, telefone po Vejapjovės nustatymų —
-turi mygtuką **Pjovimo parametrai**, **Suplanuoti pjovimą**, **Kelių praėjimų pjovimas (peraugusiai vejai)** ir **Reguliuoti pjovimo
-kampo poslinkį**. „Pjovimo parametrai“ atveria visa kita apie tai, *kaip* ji pjauna, keturiomis grupėmis, kurios išskleidžiamos
-ar suskleidžiamos ▸ šalia jų pavadinimų — **Pjovimo raštas** (raštas, kampas,
+Langelis **Pjovimas ir planavimas** — po žemėlapiu plačiame ekrane, telefone po Vejapjovės nustatymų —
+turi mygtuką **Pjovimo parametrai**, **Suplanuoti pjovimą**, **Kelių praėjimų pjovimas (peraugusiai vejai)** ir **Reguliuoti pjovimo kampo poslinkį**. Pjovimo parametrai atveria viską kita apie tai, *kaip* pjaunama, keturiose grupėse, kurios
+išsiskleidžia ar susitraukia paspaudus ▸ šalia jų pavadinimų — **Pjovimo raštas** (raštas, kampas,
 pjovimo tvarka, tiesioginė juostų peržiūra), **Kliūtys**, **Perimetras** (kraštų ratai ir kryptis) ir
-**Koridorių nustatymai**. Kiekviena grupė šiame įrenginyje įsimena, ar palikote ją atvertą. Vienas
-mygtukas **Išsaugoti visus nustatymus** išsaugo viską, o vejapjovė juos naudoja nuo kito jūsų pjovimo.
+**Koridoriaus nustatymai**. Kiekviena grupė šiame įrenginyje prisimena, ar palikote ją atvirą. Vienas
+mygtukas **Išsaugoti** išsaugo jūsų pakeitimus, o vejapjovė juos naudoja nuo kito pjovimo.
 
 Yra viena taisyklė, kuri nulemia, ar nustatymas išsaugomas konkrečioms zonoms, ar viskam, ir
 ją verta suprasti prieš ką nors keičiant:

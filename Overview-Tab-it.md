@@ -247,21 +247,21 @@ conferme compaiono al **centro dello schermo** così non possono nascondersi die
 
 ## Impostazioni del robot — accanto alla mappa ✂️
 
-Le quattro impostazioni con cui viene tagliato ogni taglio stanno in una colonna tutta loro **a destra della mappa** su uno
-schermo largo (sotto di essa sul telefono): **Altezza di taglio**, **Velocità delle lame** (Eco / Standard / Power / Turbo
-come quattro pulsanti), **Velocità di taglio** e **Distanza tra le passate**. Seleziona una o più zone sulla mappa e **Applica**
-le salva solo per quelle zone; senza nulla selezionato diventano l'impostazione globale per ogni
-zona. Applica rilegge i valori dal robot prima di dire che sono stati presi.
+Le quattro impostazioni con cui viene tagliato ogni taglio stanno in una colonna a parte **a destra della mappa** su uno schermo
+largo (sotto di essa su un telefono): **Altezza di taglio**, **Velocità delle lame** (Eco / Standard / Power / Turbo
+come quattro pulsanti), **Velocità di taglio** e **Distanza tra le passate**. **Salva** chiede **Zone selezionate** o **Tutte le zone**
+quando ci sono zone selezionate; con nulla selezionato salva in tutte le zone *(v2.10.3)*. Rilegge i valori dal
+robot prima di dirti che sono stati applicati.
 
 ## Impostazioni di taglio ✂️
 
-Il riquadro **Taglio e programmazione** — sotto la mappa su uno schermo largo, dopo Impostazioni del robot sul telefono —
-contiene il pulsante **Parametri di taglio**, **Programma un taglio**, **Multipassata (recupero)** e **Regola lo scostamento
-dell'angolo di taglio**. Parametri di taglio apre tutto il resto su *come* taglia, in quattro gruppi che si aprono
-o si chiudono con il ▸ accanto ai loro nomi — **Schema di taglio** (schema, angolo,
-ordine di taglio, anteprima delle strisce dal vivo), **Ostacoli**, **Perimetro** (giri sul bordo e direzione) e
-**Impostazioni dei corridoi**. Ogni gruppo ricorda se l'hai lasciato aperto, su questo dispositivo. Un unico
-pulsante **Salva tutte le impostazioni** conserva tutto, e il robot le usa dal tuo prossimo taglio.
+Il riquadro **Taglio e programmazione** — sotto la mappa su uno schermo largo, dopo le impostazioni del robot su un telefono —
+contiene il pulsante **Parametri di taglio**, **Programma un taglio**, **Multipassata (recupero)** e **Regola lo scostamento dell'angolo
+di taglio**. I parametri di taglio aprono tutto il resto di *come* taglia, in quattro gruppi che si
+aprono e si chiudono con il ▸ accanto al loro nome — **Schema di taglio** (schema, angolo,
+ordine di taglio, anteprima dal vivo delle strisce), **Ostacoli**, **Perimetro** (giri del bordo e direzione) e
+**Impostazioni dei corridoi**. Ogni gruppo ricorda se l'hai lasciato aperto, su questo dispositivo. Un solo
+pulsante **Salva** conserva ciò che hai cambiato, e il robot lo usa dal tuo prossimo taglio.
 
 C'è una regola che decide se un'impostazione viene salvata su zone specifiche o su tutto, e
 vale la pena capirla prima di cambiare qualsiasi cosa:

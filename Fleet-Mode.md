@@ -84,13 +84,14 @@ Enable, Run now, Skip and Delete act on every mower's copy. Multi-map picks are 
   upright and fullscreen ends.
 - 4G feeds use the mower's own data plan. There is no Toolkit-side limit — every tile decides for itself.
 
-## Broadcast cutting parameters
+## Saving and sending cutting settings
 
-**Settings → Broadcast** (or a global Save in the cutting panel with no zones picked): the global cutting
-parameters go to the mowers you pick — every mower is selected to start with. **Keep custom** leaves each
-mower's customized zones alone; **Override zones** drops every custom zone setting on the picked mowers. Each
-mower's write is read back and confirmed in its event log. Per-zone settings are never broadcast: every mower has
-its own zones on its own map.
+In Fleet Mode, **Save** with nothing selected goes to **all zones of every mower on the map**; with zones selected
+it asks **Selected zones** or **All zones**, and each zone's settings go to the mower that owns it *(v2.10.3)*.
+**Settings → Send to other mowers** sends the cutting settings shown in Overview to all zones of the mowers you pick
+(every mower is selected to start with) with one button, **Send to all zones**. Each mower's write is read back and
+confirmed in its event log. **Mow** with nothing selected still asks which mowers first, so you can mow all zones of
+just one.
 
 ## Warnings & errors (per mower)
 

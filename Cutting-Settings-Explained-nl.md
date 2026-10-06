@@ -6,7 +6,7 @@ Open **Maai-instellingen** vanaf de kaart op het **[tabblad Overzicht](Overview-
 schuifregelaars (handig op een telefoon), met een **livevoorbeeld van de maaihoek** dat de maaibanen op je
 zones tekent terwijl je sleept.
 
-Eén knop **Alle instellingen opslaan** slaat het hele paneel op, en je keuzes worden **onthouden** —
+Eén **Opslaan**-knop slaat op wat je hebt gewijzigd, en je keuzes worden **onthouden** —
 ze springen niet terug naar oude waarden en overleven een nieuwe browser.
 
 > **Niets hier verandert een maaibeurt die al bezig is.** *(v1.47.1)* De maaier slaat deze
@@ -31,15 +31,16 @@ instelling van de zone, opgeslagen op de maaier), **Globaal** (de zone volgt de 
 zones verschillen — elke zone houdt de zijne tot je die instelling wijzigt). **↺ Globaal gebruiken** zet één instelling
 van de geselecteerde zones terug naar de globale; er wordt eerst om bevestiging gevraagd.
 
-**Bij opslaan wordt gevraagd waar de wijziging heen moet** *(v2.8.5)*: **Opgegeven zones bijwerken** — de geselecteerde
-zones krijgen de nieuwe waarden als hun aangepaste instellingen; **Globaal** — de globale instellingen krijgen ze en de
-aangepaste instellingen van ELKE zone worden gewist; **Aangepaste instellingen behouden** — de globale instellingen
-krijgen ze, elke zone houdt de zijne. Alleen de instellingen die je hebt gewijzigd worden geschreven, en het antwoord
-van de maaier wordt teruggelezen.
+**Opslaan vraagt één ding** *(v2.10.3)*: met geselecteerde zones — **Geselecteerde zones** (alleen die zones krijgen de instellingen) of
+**Alle zones** (elke zone krijgt de instellingen die je hebt gewijzigd, ook een zone die voor een daarvan een eigen waarde had; zijn
+overige eigen instellingen blijven). Zonder selectie gaat Opslaan zonder vragen naar alle zones. Alleen de instellingen die je hebt gewijzigd
+worden geschreven, en het antwoord van de maaier wordt teruggelezen.
 
-**Een aangepaste zone maaien vraagt hoe er gemaaid moet worden** *(v2.8.5)*: met de eigen instellingen van elke zone
-(de standaard), met de globale instellingen (alleen deze keer, of de globale bijwerken), of met de vier getoonde
-**Maaierinstellingen** (alleen deze keer, de globale bijwerken, of de aangepaste instellingen behouden).
+**Maaien met wijzigingen die je niet hebt opgeslagen** *(v2.10.3)* vraagt **Maaien met wijzigingen** (alleen deze maaibeurt — je opgeslagen instellingen
+komen daarna terug), **Maaien zoals opgeslagen** (je wijzigingen blijven onopgeslagen), **Opslaan voor geselecteerde zones & maaien** (alleen met geselecteerde
+zones) of **Opslaan voor alle zones & maaien**, en de laatste regel noemt de zones die hij gaat maaien. Een opslag verandert nooit welke
+zones worden gemaaid: alle zones worden alleen gemaaid als er geen is geselecteerd. Zonder onopgeslagen wijzigingen vraagt Maaien gewoon
+**Beginnen met maaien?** en elke zone maait met zijn opgeslagen instellingen.
 
 **De zone-instellingen op de maaier zijn de waarheid** *(v2.8.5)*. De Toolkit en de officiële app lezen en schrijven
 dezelfde globale configuratie en dezelfde configuraties per zone op de maaier. Een wijziging in de officiële app
@@ -239,10 +240,10 @@ Zet op het tabblad Kaart **Maaihoekverschuiving aanpassen** aan en kies hoeveel 
 geplande maaibeurten in de **[planner](Calendar-and-Scheduling-nl)** de optie **De maaihoek elke beurt draaien**
 met de draaiing die je wilt.
 
-**„De ene zone is ruig en de andere is een pronkstuk.”**
-Selecteer de ruige zone → stel een hogere maaihoogte, messnelheid Power en een bredere baanafstand in → Opslaan. Selecteer
-niets → stel je normale instellingen in als globale standaard → Opslaan (kies **Aangepast behouden** als daarom
-wordt gevraagd). Beide zones maaien in één run, elk met hun eigen instellingen.
+**"Eén zone is ruig en één is een pronkstuk."**
+Selecteer de ruige zone → stel een hogere maaihoogte, messnelheid Power en bredere baanafstand in → Opslaan → **Geselecteerde zones**.
+Selecteer de andere zone → stel je normale instellingen in → Opslaan → **Geselecteerde zones**. Beide zones maaien in één run, elk met
+zijn eigen instellingen.
 
 **„Hij scalpeert bij de rand.”**
 Probeer **Rand volgen: Offset** en minder randrondes, en controleer de maaihoogte specifiek in

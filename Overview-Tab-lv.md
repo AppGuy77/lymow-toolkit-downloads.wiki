@@ -249,21 +249,18 @@ apstiprinājumi parādās **ekrāna centrā**, lai tie nevarētu paslēpties aiz
 
 ## Pļāvēja iestatījumi — blakus kartei ✂️
 
-Četri iestatījumi, ar kuriem tiek pļauta katra pļaušana, platā ekrānā atrodas savā kolonnā **pa labi no kartes**
-(tālrunī — zem tās): **Pļaušanas augstums**, **Asmeņu ātrums** (Eco / Standarta / Jaudīgs / Turbo
-kā četras pogas), **Pļaušanas ātrums** un **Joslu attālums**. Atlasiet kartē zonu(-as), un **Lietot**
-saglabā tos tikai šīm zonām; ja nekas nav atlasīts, tie kļūst par globālo iestatījumu katrai
-zonai. Pirms paziņot, ka vērtības pieņemtas, «Lietot» tās nolasa atpakaļ no pļāvēja.
+Četri iestatījumi, ar kuriem tiek pļauts katrs pļāvums, atrodas savā kolonnā **pa labi no kartes** platā ekrānā (zem tās tālrunī): **Pļaušanas augstums**, **Asmeņu ātrums** (Eco / Standard / Power / Turbo
+kā četras pogas), **Pļaušanas ātrums** un **Joslu attālums**. **Saglabāt** jautā **Atlasītās zonas** vai **Visas zonas**,
+ja zonas ir izvēlētas; bez izvēles tas saglabā visām zonām *(v2.10.3)*. Pirms paziņo, ka vērtības ir pieņemtas, tas tās nolasa atpakaļ
+no pļaujmašīnas.
 
 ## Pļaušanas iestatījumi ✂️
 
-Lodziņā **Pļaušana un plānošana** — platā ekrānā zem kartes, tālrunī pēc pļāvēja iestatījumiem —
-atrodas poga **Pļaušanas parametri**, **Plānot pļaušanu**, **Vairāku gājienu pļaušana (ieaugušai zālei)** un **Pielāgot pļaušanas
-leņķa nobīdi**. «Pļaušanas parametri» atver visu pārējo par to, *kā* tas pļauj, četrās grupās, kas atveras
-vai aizveras ar ▸ blakus nosaukumam — **Pļaušanas raksts** (raksts, leņķis,
+Lodziņš **Pļaušana un plānošana** — zem kartes platā ekrānā, pēc Pļāvēja iestatījumiem tālrunī —
+satur pogu **Pļaušanas parametri**, **Plānot pļaušanu**, **Vairāku gājienu pļaušana (ieaugušai zālei)** un **Pielāgot pļaušanas leņķa nobīdi**. Pļaušanas parametri atver visu pārējo par to, *kā* tiek pļauts, četrās grupās, kas atveras vai aizveras ar ▸ blakus to nosaukumiem — **Pļaušanas raksts** (raksts, leņķis,
 pļaušanas secība, tiešraides joslu priekšskatījums), **Šķēršļi**, **Perimetrs** (malas apļi un virziens) un
-**Kanālu iestatījumi**. Katra grupa šajā ierīcē atceras, vai atstājāt to atvērtu. Viena
-poga **Saglabāt visus iestatījumus** saglabā visu, un pļāvējs tos izmanto no jūsu nākamās pļaušanas.
+**Kanālu iestatījumi**. Katra grupa atceras, vai atstājāt to atvērtu, šajā ierīcē. Viena
+poga **Saglabāt** saglabā jūsu izmaiņas, un pļaujmašīna tās izmanto no nākamā pļāviena.
 
 Ir viens noteikums, kas izlemj, vai iestatījums tiek saglabāts konkrētām zonām vai visam, un
 to ir vērts saprast, pirms jūs kaut ko maināt:

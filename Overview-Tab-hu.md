@@ -186,21 +186,19 @@ Minden fontos művelet (Nyírás indítása, Megszakítás, Dokkolás) előbb gy
 
 ## Fűnyíró beállításai — a térkép mellett ✂️
 
-A négy beállítás, amellyel minden nyírás történik, széles képernyőn saját oszlopban ül **a térképtől jobbra**
-(telefonon alatta): **Vágásmagasság**, **Késsebesség** (Eco / Normál / Erős / Turbo
-négy gombként), **Nyírási sebesség** és **Sávtávolság**. Jelöljön ki zónát vagy zónákat a térképen, és az **Alkalmaz**
-csak azokhoz a zónákhoz menti el őket; kijelölés nélkül ezek lesznek a globális beállítások minden
-zónához. Az Alkalmaz visszaolvassa az értékeket a fűnyíróról, mielőtt azt mondaná, hogy érvénybe léptek.
+A négy beállítás, amellyel minden nyírás történik, külön oszlopban van **a térkép jobb oldalán** széles képernyőn (telefonon alatta): **Vágásmagasság**, **Késsebesség** (Eco / Normál / Erős / Turbo
+négy gombként), **Nyírási sebesség** és **Sávtávolság**. A **Mentés** rákérdez: **Kijelölt zónák** vagy **Minden zóna**,
+ha vannak kijelölt zónák; ha nincs semmi kijelölve, minden zónába ment *(v2.10.3)*. Visszaolvassa az értékeket
+a fűnyíróról, mielőtt azt mondja, hogy érvénybe léptek.
 
 ## Nyírási beállítások ✂️
 
 A **Vágás és ütemezés** doboz — széles képernyőn a térkép alatt, telefonon a Fűnyíró beállításai után —
-tartalmazza a **Nyírási paraméterek** gombot, a **Nyírás ütemezése**, a **Többmenetes nyírás (felzárkóztató)** és a **Nyírási
-szög eltolásának beállítása** lehetőséget. A Nyírási paraméterek nyitja meg minden mást arról, *hogyan* nyír, négy csoportban, amelyek
-a nevük melletti ▸ gombbal nyílnak ki vagy csukódnak össze — **Vágási minta** (minta, szög,
-nyírási sorrend, élő sávelőnézet), **Akadályok**, **Szegély** (szegélykörök és irány) és
-**Átjáró-beállítások**. Minden csoport megjegyzi ezen az eszközön, nyitva hagyta-e. Egyetlen
-**Összes beállítás mentése** gomb menti az egészet, és a fűnyíró a következő nyírástól használja őket.
+tartalmazza a **Nyírási paraméterek** gombot, a **Nyírás ütemezése**, a **Többmenetes nyírás (felzárkóztató)** és a **Nyírási szög eltolásának beállítása** elemet. A vágási paraméterek megnyitják mindazt, ami a vágás *módjára* vonatkozik, négy csoportban, amelyek a nevük melletti ▸ gombbal nyílnak
+ki vagy csukódnak össze — **Vágási minta** (minta, szög,
+nyírási sorrend, élő csíkelőnézet), **Akadályok**, **Szegély** (szegélykörök és irány) és
+**Átjáró-beállítások**. Minden csoport megjegyzi, hogy nyitva hagyta-e, ezen az eszközön. Egyetlen
+**Mentés** gomb megőrzi a módosításokat, és a fűnyíró a következő nyírástól azt használja.
 
 Van egy szabály, amely eldönti, hogy egy beállítás bizonyos zónákra vagy mindenre mentődik-e, és érdemes megérteni, mielőtt bármit módosítana:
 

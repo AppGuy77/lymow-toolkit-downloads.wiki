@@ -4,7 +4,8 @@
 
 Ava **[Ülevaate vahelehel](Overview-Tab-et)** kaardilt **Niitmise seaded**. Kõik on liugurid (telefonis mugavad), koos **niitmisnurga elava eelvaatega**, mis joonistab niitmisribad sinu tsoonidele, kui lohistad.
 
-Üks nupp **Salvesta kõik seaded** salvestab kogu paneeli ja sinu valikud **jäetakse meelde** — need ei põrka vanadele väärtustele tagasi ja jäävad püsima ka värskes brauseris.
+Üks **Salvesta** nupp salvestab sinu muudatused ja sinu valikud **jäävad meelde** —
+need ei hüppa tagasi vanadele väärtustele ja jäävad alles ka uues brauseris.
 
 > **Miski siin ei muuda juba käimasolevat niitmist.** *(v1.47.1)* Niiduk salvestab need
 > seaded ja kasutab neid alates **järgmisest** niitmisest — nii masin töötab, mitte Toolkiti
@@ -26,14 +27,16 @@ See on sama reegel, mida kasutab ametlik rakendus. See hõlmab kõrgust, kiirust
 niidukile), **Globaalne** (tsoon järgib globaalset) või **Segatud** (valitud tsoonid erinevad — igaüks hoiab oma, kuni
 sa seda seadet muudad). **↺ Kasuta globaalset** taastab valitud tsoonides ühe seade globaalse väärtuse; see küsib enne üle.
 
-**Salvestamine küsib, kuhu muudatus läheb** *(v2.8.5)*: **Uuenda valitud tsoone** — valitud tsoonid saavad uued väärtused
-oma kohandatud seadeteks; **Globaalne** — uued väärtused saab globaalne ja KÕIGI tsoonide kohandatud seaded kustutatakse;
-**Jäta kohandatud seaded** — uued väärtused saab globaalne ja iga tsoon hoiab oma. Kirjutatakse ainult need seaded, mida
-muutsid, ja niiduki vastus loetakse tagasi.
+**Salvesta küsib ühte asja** *(v2.10.3)*: kui tsoonid on valitud — **Valitud tsoonid** (seaded saavad ainult need tsoonid) või
+**Kõik tsoonid** (iga tsoon saab sinu muudetud seaded, ka tsoon, millel oli ühe neist jaoks oma väärtus; selle
+ülejäänud oma seaded jäävad). Ilma valikuta läheb Salvesta kõigile tsoonidele küsimata. Kirjutatakse ainult need seaded,
+mida muutsid, ja niiduki vastus loetakse tagasi.
 
-**Kohandatud tsooni niitmine küsib, kuidas niita** *(v2.8.5)*: iga tsooni oma seadetega (vaikimisi), globaalsete seadetega
-(ainult seekord või uuenda globaalset) või nelja seadega, mis on näidatud jaotises **Niiduki seaded** (ainult seekord,
-uuenda globaalset või jäta kohandatud seaded).
+**Niitmine salvestamata muudatustega** *(v2.10.3)* küsib **Niida muudatustega** (ainult see niitmine — sinu salvestatud seaded
+tulevad pärast seda tagasi), **Niida nagu salvestatud** (sinu muudatused jäävad salvestamata), **Salvesta valitud tsoonidele ja niida** (ainult siis, kui tsoonid
+on valitud) või **Salvesta kõigile tsoonidele ja niida**, ning viimane rida nimetab tsoonid, mida see niidab. Salvestamine ei muuda kunagi, millised
+tsoonid niidetakse: kõik tsoonid niidetakse ainult siis, kui ühtegi pole valitud. Kui salvestamata muudatusi pole, küsib Niida lihtsalt
+**Alusta niitmist?** ja iga tsoon niidab oma salvestatud seadetega.
 
 **Tõde on niiduki tsoonide seaded** *(v2.8.5)*. Toolkit ja ametlik rakendus loevad ja kirjutavad niidukil sama
 globaalset konfiguratsiooni ja tsoonipõhiseid konfiguratsioone. Ametlikus rakenduses tehtud muudatus ilmub Toolkitis
@@ -190,8 +193,10 @@ Lülita Kaardi vahekaardil sisse **Reguleeri niitmisnurga nihet** ja vali, mitu 
 ajastatud niitmiste jaoks kasuta **[ajastaja](Calendar-and-Scheduling-et)** valikut **Pööra niitmisnurka igal korral**
 soovitud pöördega.
 
-**„Üks tsoon on karm ja teine on uhkeeksemplar.“**
-Vali karm tsoon → sea kõrgem lõikekõrgus, Power tera, laiem vahe → Salvesta. Ära vali midagi → sea oma tavaseaded globaalseks vaikeväärtuseks → Salvesta (küsimisel vali **Jäta kohandatud**). Mõlemad tsoonid niidetakse ühe käiguga, kumbki oma seadetega.
+**"Üks tsoon on kare ja teine on uhkuseasi."**
+Vali kare tsoon → sea suurem lõikekõrgus, Power terad, laiem radade vahe → Salvesta → **Valitud tsoonid**.
+Vali teine tsoon → sea oma tavalised seaded → Salvesta → **Valitud tsoonid**. Mõlemad tsoonid niidetakse ühe käiguga, kumbki
+oma seadetega.
 
 **„See niidab servas paljaks.“**
 Proovi **Serva järgimine: Nihe** ja vähem servaringe ning kontrolli lõikekõrgust just selles tsoonis.

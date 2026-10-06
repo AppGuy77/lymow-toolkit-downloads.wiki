@@ -80,13 +80,14 @@ Abilita, Esegui ora, Salta ed Elimina agiscono sulla copia di ogni robot. Anche 
   in verticale lo schermo intero termina.
 - I flussi 4G usano il piano dati del robot. Non c'è alcun limite lato Toolkit — ogni riquadro decide da sé.
 
-## Trasmettere i parametri di taglio
+## Salvare e inviare le impostazioni di taglio
 
-**Impostazioni → Trasmetti** (o un Salva globale nel pannello di taglio senza zone selezionate): i parametri di taglio
-globali vanno ai robot che scegliete — all'inizio sono selezionati tutti. **Mantieni personalizzate** lascia intatte le zone
-personalizzate di ogni robot; **Sovrascrivi zone** elimina ogni impostazione di zona personalizzata sui robot scelti. La scrittura di ogni
-robot viene riletta e confermata nel suo registro eventi. Le impostazioni per zona non vengono mai trasmesse: ogni robot ha
-le proprie zone sulla propria mappa.
+Nella Fleet Mode, **Salva** con nulla selezionato va a **tutte le zone di ogni robot sulla mappa**; con delle zone selezionate
+chiede **Zone selezionate** o **Tutte le zone**, e le impostazioni di ogni zona vanno al robot che la possiede *(v2.10.3)*.
+**Impostazioni → Invia ad altri robot** invia le impostazioni di taglio mostrate in Panoramica a tutte le zone dei robot che scegli
+(all'inizio ogni robot è selezionato) con un solo pulsante, **Invia a tutte le zone**. La scrittura di ogni robot viene riletta e
+confermata nel suo registro eventi. **Taglia** con nulla selezionato chiede comunque prima quali robot, così puoi tagliare tutte le zone di
+uno solo.
 
 ## Avvisi ed errori (per robot)
 

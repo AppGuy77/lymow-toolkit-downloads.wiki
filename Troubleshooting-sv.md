@@ -282,7 +282,9 @@ Om filen inte kan läsas säger Toolkit det i stället för att tyst ignorera de
 ## ⚙️ En inställning fastnar inte
 
 - **Kartinställningar kräver en inaktiv klippare.** Klippvinkel, avstånd, klippordning, kantvarv och liknande skrivs in i kartan, och klipparen får inte hålla på att klippa.
-- **Kontrollera per-zon-regeln.** Inget valt = **globalt**. Zoner valda = bara de värden som skiljer sig från det globala blir **de zonernas** anpassade inställningar. Om en inställning verkar ”återgå” kan det vara att du tittar på en annan omfattning än den du sparade, eller att en global sparning valde **Skriv över zoner**. Se **[Klippinställningar](Cutting-Settings-Explained-sv)**.
+- **Kontrollera var du sparade.** Inget valt = **alla zoner**. Valda zoner = Spara frågar
+  **Valda zoner** (bara de zonerna) eller **Alla zoner** (varje zon). Om en inställning verkar "gå tillbaka"
+  kanske du tittar på en annan zon än den du sparade. Se **[Klippinställningar](Cutting-Settings-Explained-sv)**.
 - **Inställningar per zon lagras på klipparen**, så de består oavsett om Toolkit är igång eller inte. **Kartkonfigurationsskanning** (Inställningar → Avancerat) listar, för varje zon, vad den lagrar själv och vad den kommer att klippa med.
 - Varje kartskrivning **läses tillbaka och bekräftas**. Om den inte tillämpades talar Toolkit om det i stället för att påstå att det lyckades.
 

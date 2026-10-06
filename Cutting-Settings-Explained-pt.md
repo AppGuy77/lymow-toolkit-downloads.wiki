@@ -6,7 +6,7 @@ Abra as **Definições de corte** a partir do mapa no **[separador Visão geral]
 comandos deslizantes (fácil no telemóvel), com uma **pré-visualização em direto do ângulo de corte** que desenha as faixas de corte nas
 suas zonas à medida que arrasta.
 
-Um único botão **Guardar todas as definições** guarda todo o painel, e as suas escolhas ficam **memorizadas** —
+Um só botão **Guardar** guarda o que alterou, e as suas escolhas ficam **memorizadas** —
 não voltam aos valores antigos e sobrevivem a um navegador novo.
 
 > **Nada aqui altera um corte que já esteja a decorrer.** *(v1.47.1)* O robô guarda estas
@@ -30,14 +30,16 @@ o espaçamento, o perímetro e as definições de obstáculos.
 da zona, guardada no robô), **Global** (a zona segue o global) ou **Misto** (as zonas selecionadas diferem — cada uma mantém a sua até
 alterar essa definição). **↺ Usar global** devolve uma definição das zonas selecionadas ao global; pergunta primeiro.
 
-**Guardar pergunta para onde vai a alteração** *(v2.8.5)*: **Atualizar zonas indicadas** — as zonas selecionadas recebem os novos
-valores como definições personalizadas; **Global** — o global recebe-os e as definições personalizadas de TODAS as zonas são apagadas;
-**Manter personalizadas** — o global recebe-os e cada zona mantém as suas. Só são gravadas as definições que alterou, e a resposta
-do robô é relida para confirmar.
+**Guardar pergunta uma só coisa** *(v2.10.3)*: com zonas selecionadas — **Zonas selecionadas** (só essas zonas recebem as definições) ou
+**Todas as zonas** (cada zona recebe as definições que alterou, incluindo uma zona que tinha um valor próprio para alguma delas; as suas
+outras definições próprias mantêm-se). Com nada selecionado, Guardar aplica-se a todas as zonas sem perguntar. Só as definições que alterou
+são escritas, e a resposta do robô é lida de volta.
 
-**Cortar uma zona personalizada pergunta como cortar** *(v2.8.5)*: as definições próprias de cada zona (a predefinição), as definições
-globais (só desta vez, ou atualizar o global) ou as quatro **Definições do robô** apresentadas (só desta vez, atualizar o global ou manter
-as definições personalizadas).
+**Cortar com alterações que não guardou** *(v2.10.3)* pergunta **Cortar com alterações** (só este corte — as suas definições guardadas
+voltam depois), **Cortar como guardado** (as suas alterações ficam por guardar), **Guardar nas zonas selecionadas e cortar** (só com zonas
+selecionadas) ou **Guardar em todas as zonas e cortar**, e a última linha indica as zonas que vai cortar. Guardar nunca altera quais as
+zonas cortadas: todas as zonas só são cortadas quando nenhuma está selecionada. Sem nada por guardar, Cortar limita-se a perguntar
+**Iniciar o corte?** e cada zona corta com as suas definições guardadas.
 
 **As definições de zona do robô são a verdade** *(v2.8.5)*. O Toolkit e a aplicação oficial leem e escrevem a mesma
 configuração global e as mesmas configurações por zona no robô. Uma alteração feita na aplicação oficial aparece sozinha no Toolkit da
@@ -236,10 +238,10 @@ Ligue **Ajustar o desvio do ângulo de corte** no separador Mapa e escolha quant
 cortes agendados, use no **[agendador](Calendar-and-Scheduling-pt)** a opção **Rodar o ângulo de corte em cada corte**
 com a rotação que quiser.
 
-**«Uma zona é rústica e outra é uma zona de exibição.»**
-Selecione a zona rústica → defina uma altura de corte mais alta, lâmina Potente, espaçamento mais largo → Guardar. Não selecione
-nada → defina as suas definições normais como predefinição global → Guardar (escolha **Manter personalizadas** quando
-for perguntado). Ambas as zonas cortam numa só corrida, cada uma com as suas próprias definições.
+**"Uma zona está descuidada e outra é uma montra."**
+Selecione a zona descuidada → defina uma altura de corte maior, lâminas Potente, espaçamento mais largo → Guardar → **Zonas selecionadas**.
+Selecione a outra zona → defina as suas definições habituais → Guardar → **Zonas selecionadas**. Ambas as zonas cortam numa só execução, cada uma com
+as suas próprias definições.
 
 **«Escalpela junto à bordadura.»**
 Experimente **Seguimento de bordadura: Desvio** e menos voltas de perímetro, e verifique a altura de corte nessa zona

@@ -247,21 +247,20 @@ bekräftelserna visas **mitt på skärmen** så att de inte kan gömma sig bakom
 
 ## Klipparinställningar — bredvid kartan ✂️
 
-De fyra inställningar varje klippning görs med sitter i en egen kolumn **till höger om kartan** på en
+De fyra inställningar som varje klippning görs med ligger i en egen kolumn **till höger om kartan** på en
 bred skärm (under den på en telefon): **Klipphöjd**, **Knivhastighet** (Eco / Standard / Power / Turbo
-som fyra knappar), **Klipphastighet** och **Banavstånd**. Markera zon(er) på kartan så sparar **Tillämpa**
-dem bara för de zonerna; med inget markerat blir de den globala inställningen för varje
-zon. Tillämpa läser tillbaka värdena från klipparen innan den säger att de gick igenom.
+som fyra knappar), **Klipphastighet** och **Banavstånd**. **Spara** frågar **Valda zoner** eller **Alla zoner**
+när zoner är valda; utan något valt sparar den till alla zoner *(v2.10.3)*. Den läser tillbaka värdena från
+klipparen innan den säger att de tog.
 
 ## Klippinställningar ✂️
 
 Rutan **Klippning & schemaläggning** — under kartan på en bred skärm, efter Klipparinställningar på en telefon —
-rymmer knappen **Klippparametrar**, **Schemalägg en klippning**, **Flera omgångar (ikappklippning)** och **Justera
-klippvinkelförskjutning**. Klippparametrar öppnar allt annat om *hur* den klipper, i fyra grupper som fälls
-ut eller ihop med ▸ bredvid namnen — **Klippmönster** (mönster, vinkel,
-klippordning, förhandsvisning av ränderna live), **Hinder**, **Kant** (kantvarv och riktning) och
-**Passageinställningar**. Varje grupp kommer ihåg om du lämnade den öppen, på den här enheten. En enda
-knapp **Spara alla inställningar** sparar alltihop, och klipparen använder dem från din nästa klippning.
+innehåller knappen **Klippparametrar**, **Schemalägg en klippning**, **Flera omgångar (ikappklippning)** och **Justera klippvinkelförskjutning**.
+Klippparametrar öppnar allt annat om *hur* den klipper, i fyra grupper som viks ut eller ihop med ▸ bredvid
+namnen — **Klippmönster** (mönster, vinkel, klippordning, live-förhandsvisning av ränderna), **Hinder**, **Kant** (kantvarv och riktning) och
+**Passageinställningar**. Varje grupp kommer ihåg om du lämnade den öppen, på den här enheten. En
+**Spara**-knapp behåller det du ändrade, och klipparen använder det från din nästa klippning.
 
 Det finns en regel som avgör om en inställning sparas till specifika zoner eller till allt, och
 den är värd att förstå innan du ändrar något:

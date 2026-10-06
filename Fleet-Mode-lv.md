@@ -50,9 +50,13 @@ Kalendārs uzskaita katras pļaujmašīnas zonas. Izvēlieties zonas no jebkuras
 - **Tālruņi:** režģis vertikāli ir viena kolonna, horizontāli — divas; pārējo velciet. Pilnekrāns ir **tikai horizontāli**: pieskarieties ⛶ vertikāli, un attēls tiek rādīts sāniski, līdz pagriežat tālruni; pagrieziet atpakaļ vertikāli, un pilnekrāns beidzas.
 - 4G plūsmas izmanto pļaujmašīnas datu plānu. Rīkkopas pusē ierobežojuma nav — katra flīze izlemj pati.
 
-## Pļaušanas parametru nosūtīšana
+## Pļaušanas iestatījumu saglabāšana un sūtīšana
 
-**Iestatījumi → Nosūtīt** (vai globālā Saglabāt pļaušanas panelī bez izvēlētām zonām): globālie pļaušanas parametri tiek nosūtīti izvēlētajām pļaujmašīnām — sākumā izvēlētas ir visas. **Paturēt pielāgotos** atstāj katras pļaujmašīnas pielāgotās zonas neskartas; **Pārrakstīt zonas** dzēš katru pielāgoto zonu iestatījumu izvēlētajās pļaujmašīnās. Katras pļaujmašīnas ieraksts tiek nolasīts atpakaļ un apstiprināts tās notikumu žurnālā. Zonu iestatījumi nekad netiek nosūtīti: katrai pļaujmašīnai ir savas zonas savā kartē.
+Flotes režīmā **Saglabāt** bez izvēlētām zonām nosūta iestatījumus **visām zonām katrai pļaujmašīnai kartē**; ja zonas ir izvēlētas,
+tiek jautāts **Atlasītās zonas** vai **Visas zonas**, un katras zonas iestatījumi tiek nosūtīti pļaujmašīnai, kurai tā pieder *(v2.10.3)*.
+**Iestatījumi → Sūtīt citiem pļāvējiem** ar vienu pogu **Sūtīt visām zonām** nosūta Pārskatā redzamos pļaušanas iestatījumus visām to pļaujmašīnu zonām, kuras izvēlaties
+(sākumā izvēlētas ir visas). Katras pļaujmašīnas ieraksts tiek nolasīts atpakaļ un apstiprināts tās notikumu žurnālā. **Pļaut** bez izvēlētām zonām
+joprojām vispirms jautā, kuras pļaujmašīnas, tāpēc varat pļaut visas zonas tikai vienai.
 
 ## Brīdinājumi un kļūdas (katrai pļaujmašīnai)
 

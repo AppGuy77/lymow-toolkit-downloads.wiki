@@ -50,9 +50,14 @@ De kalender toont de zones van elke maaier. Kies zones van welke maaier dan ook 
 - **Telefoons:** het raster is één kolom rechtop en twee kolommen liggend; veeg voor de rest. Volledig scherm is **alleen liggend**: tik rechtop op ⛶ en het beeld wordt zijwaarts getoond tot u de telefoon draait; draai terug naar rechtop en volledig scherm eindigt.
 - 4G-feeds gebruiken de eigen databundel van de maaier. Er is geen limiet aan de kant van de Toolkit — elke tegel beslist zelf.
 
-## Maaiparameters uitzenden
+## Cutting settings opslaan en versturen
 
-**Instellingen → Uitzenden** (of een globale Opslaan in het maaipaneel zonder gekozen zones): de globale maaiparameters gaan naar de maaiers die u kiest — elke maaier is om te beginnen geselecteerd. **Aangepast behouden** laat de aangepaste zones van elke maaier met rust; **Zones overschrijven** verwijdert elke aangepaste zone-instelling op de gekozen maaiers. De schrijfactie van elke maaier wordt teruggelezen en bevestigd in zijn gebeurtenislog. Zone-instellingen worden nooit uitgezonden: elke maaier heeft zijn eigen zones op zijn eigen kaart.
+In Vlootmodus gaat **Opslaan** zonder selectie naar **alle zones van elke maaier op de kaart**; met geselecteerde zones
+vraagt het **Geselecteerde zones** of **Alle zones**, en de instellingen van elke zone gaan naar de maaier die hem bezit *(v2.10.3)*.
+**Instellingen → Sturen naar andere maaiers** stuurt de maaiinstellingen die in Overzicht staan met één knop, **Sturen naar alle zones**, naar alle zones van de maaiers die je kiest
+(elke maaier is om te beginnen geselecteerd). De schrijfactie van elke maaier wordt teruggelezen en
+bevestigd in zijn gebeurtenislog. **Maaien** zonder selectie vraagt nog steeds eerst welke maaiers, zodat je alle zones van
+slechts één maaier kunt maaien.
 
 ## Waarschuwingen & fouten (per maaier)
 

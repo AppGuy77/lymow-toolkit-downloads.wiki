@@ -391,10 +391,9 @@ Ak sa súbor nedá prečítať, Toolkit to oznámi, namiesto toho, aby ho potich
 
 - **Nastavenia mapy vyžadujú nečinnú kosačku.** Uhol kosenia, rozostup, poradie kosenia, obvodové kolá a
   podobné sa zapisujú do mapy a kosačka pritom nesmie kosiť.
-- **Skontrolujte pravidlo pre jednotlivé zóny.** Nič nevybrané = **globálne**. Vybrané zóny = iba hodnoty,
-  ktoré sa líšia od globálnych, sa stanú vlastnými nastaveniami **tých zón**. Ak sa zdá, že sa nastavenie
-  „vrátilo“, možno sa pozeráte na iný rozsah, než ste uložili, alebo globálne uloženie zvolilo
-  **Prepísať zóny**. Pozrite **[Nastavenia kosenia](Cutting-Settings-Explained-sk)**.
+- **Skontrolujte, kam ste ukladali.** Nič nevybrané = **všetky zóny**. Pri vybraných zónach sa Uložiť opýta
+  **Vybrané zóny** (iba tieto zóny) alebo **Všetky zóny** (každá zóna). Ak sa vám zdá, že sa nastavenie „vracia späť“,
+  možno sa pozeráte na inú zónu, než ste uložili. Pozrite **[Nastavenia kosenia](Cutting-Settings-Explained-sk)**.
 - **Nastavenia jednotlivých zón sú uložené v kosačke**, takže platia bez ohľadu na to, či Toolkit
   beží. **Sken konfigurácie mapy** (Nastavenia → Rozšírené) uvádza pre každú zónu, čo má uložené
   sama a s čím bude kosiť.

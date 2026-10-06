@@ -50,9 +50,14 @@ Der Kalender listet die Zonen jedes Mähers. Wählen Sie Zonen von jedem beliebi
 - **Telefone:** das Raster ist hochkant eine Spalte und quer zwei; wischen Sie für den Rest. Vollbild gibt es **nur quer**: ⛶ hochkant antippen und das Bild wird seitlich gezeigt, bis Sie das Telefon drehen; zurück nach hochkant drehen und das Vollbild endet.
 - 4G-Feeds nutzen den Datentarif des Mähers. Es gibt keine Grenze auf Toolkit-Seite — jede Kachel entscheidet für sich.
 
-## Schnittparameter senden
+## Schnitteinstellungen speichern und senden
 
-**Einstellungen → Senden** (oder ein globales Speichern im Schnittpanel ohne gewählte Zonen): die globalen Schnittparameter gehen an die Mäher, die Sie wählen — zu Beginn sind alle Mäher ausgewählt. **Eigene behalten** lässt die angepassten Zonen jedes Mähers in Ruhe; **Zonen überschreiben** verwirft jede eigene Zoneneinstellung auf den gewählten Mähern. Der Schreibvorgang jedes Mähers wird zurückgelesen und in seinem Ereignisprotokoll bestätigt. Zoneneinstellungen werden nie gesendet: jeder Mäher hat seine eigenen Zonen auf seiner eigenen Karte.
+Im Flottenmodus geht **Speichern** ohne Auswahl an **alle Zonen jedes Mähers auf der Karte**; bei ausgewählten Zonen
+fragt die App **Ausgewählte Zonen** oder **Alle Zonen**, und die Einstellungen jeder Zone gehen an den Mäher, dem sie gehört *(v2.10.3)*.
+**Einstellungen → An andere Mäher senden** sendet die in der Übersicht angezeigten Schnitteinstellungen mit einem Knopf, **An alle Zonen senden**,
+an alle Zonen der Mäher, die du auswählst (zu Beginn ist jeder Mäher ausgewählt). Der Schreibvorgang jedes Mähers wird zurückgelesen und
+in seinem Ereignisprotokoll bestätigt. **Mähen** ohne Auswahl fragt weiterhin zuerst, welche Mäher, damit du alle Zonen
+nur eines Mähers mähen kannst.
 
 ## Warnungen & Fehler (pro Mäher)
 

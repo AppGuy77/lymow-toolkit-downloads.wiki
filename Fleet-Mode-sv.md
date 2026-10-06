@@ -54,9 +54,14 @@ Kalendern listar alla klippares zoner. Välj zoner från vilken klippare som hel
 - **Telefoner:** rutnätet är en kolumn stående och två kolumner liggande; svep för resten. Helskärm är **bara liggande**: tryck på ⛶ stående och bilden visas på sidan tills du vrider telefonen; vrid tillbaka till stående och helskärmen avslutas.
 - 4G-flöden använder klipparens egen dataplan. Det finns ingen gräns på verktygslådans sida — varje ruta bestämmer själv.
 
-## Skicka klippparametrar
+## Spara och skicka klippinställningar
 
-**Inställningar → Skicka** (eller en global sparning i klippanelen utan valda zoner): de globala klippparametrarna går till klipparna du väljer — alla klippare är valda från början. **Behåll anpassat** lämnar varje klippares anpassade zoner i fred; **Skriv över zoner** tar bort varje anpassad zoninställning på de valda klipparna. Varje klippares skrivning läses tillbaka och bekräftas i dess händelselogg. Zoninställningar skickas aldrig: varje klippare har sina egna zoner på sin egen karta.
+I flottläge går **Spara** utan något valt till **alla zoner på varje klippare på kartan**; med valda zoner frågar den
+**Valda zoner** eller **Alla zoner**, och varje zons inställningar går till den klippare som äger den *(v2.10.3)*.
+**Inställningar → Skicka till andra klippare** skickar de klippinställningar som visas i Översikt till alla zoner på de klippare du väljer
+(alla klippare är valda från början) med en enda knapp, **Skicka till alla zoner**. Varje klippares skrivning läses tillbaka och
+bekräftas i dess händelselogg. **Klipp** utan något valt frågar fortfarande först vilka klippare, så du kan klippa alla zoner på
+bara en.
 
 ## Varningar & fel (per klippare)
 

@@ -247,21 +247,20 @@ bekræftelser vises **midt på skærmen**, så de ikke kan gemme sig bag noget.
 
 ## Plæneklipperindstillinger — ved siden af kortet ✂️
 
-De fire indstillinger, hver klipning klippes med, sidder i deres egen kolonne **til højre for kortet** på en
+De fire indstillinger, hver klipning udføres med, sidder i deres egen kolonne **til højre for kortet** på en
 bred skærm (under det på en telefon): **Klippehøjde**, **Knivhastighed** (Eco / Standard / Power / Turbo
-som fire knapper), **Klippehastighed** og **Baneafstand**. Vælg zone(r) på kortet, og **Anvend**
-gemmer dem kun for de zoner; er intet valgt, bliver de den globale indstilling for alle
-zoner. Anvend læser værdierne tilbage fra plæneklipperen, før den siger, at de er slået igennem.
+som fire knapper), **Klippehastighed** og **Baneafstand**. **Gem** spørger **Valgte zoner** eller **Alle zoner**,
+når der er valgt zoner; uden valg gemmer den til alle zoner *(v2.10.3)*. Den aflæser værdierne fra
+plæneklipperen, før den siger, at de er trådt i kraft.
 
 ## Klippeindstillinger ✂️
 
 Boksen **Klipning & planlægning** — under kortet på en bred skærm, efter Plæneklipperindstillinger på en telefon —
-rummer knappen **Klippeparametre**, **Planlæg en klipning**, **Flere omgange (indhentning)** og **Juster
-klippevinkelforskydning**. Klippeparametre åbner alt andet om, *hvordan* den klipper, i fire grupper, der foldes
-ud eller sammen med ▸ ved siden af deres navne — **Klippemønster** (mønster, vinkel,
-klipperækkefølge, live forhåndsvisning af striber), **Forhindringer**, **Kant** (kantrunder og retning) og
+indeholder knappen **Klippeparametre**, **Planlæg en klipning**, **Flere omgange (indhentning)** og **Juster klippevinkelforskydning**. Klippeparametre åbner alt andet om, *hvordan* den klipper, i fire grupper, der folder
+ud eller ind med ▸ ved siden af deres navne — **Klippemønster** (mønster, vinkel,
+klipperækkefølge, live-forhåndsvisning af striber), **Forhindringer**, **Kant** (kantomgange og retning) og
 **Indstillinger for passager**. Hver gruppe husker, om du lod den stå åben, på denne enhed. Én
-knap, **Gem alle indstillinger**, gemmer det hele, og plæneklipperen bruger dem fra din næste klipning.
+**Gem**-knap beholder det, du ændrede, og plæneklipperen bruger det fra din næste klipning.
 
 Der er én regel, der afgør, om en indstilling gemmes til bestemte zoner eller til det hele, og
 den er værd at forstå, før du ændrer noget:

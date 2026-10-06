@@ -402,10 +402,9 @@ If the file cannot be read, the Toolkit says so rather than quietly ignoring it.
 
 - **Map settings require an idle mower.** Cut angle, spacing, mow order, perimeter laps and
   friends are written into the map, and the mower must not be mowing.
-- **Check the per-zone rule.** Nothing selected = **global**. Zones selected = only the values
-  that differ from the global become **those zones'** custom settings. If a setting seems to
-  "revert", you may be looking at a different scope than you saved, or a global save chose
-  **Override zones**. See **[Cutting Settings](Cutting-Settings-Explained)**.
+- **Check where you saved.** Nothing selected = **all zones**. Zones selected = Save asks
+  **Selected zones** (only those zones) or **All zones** (every zone). If a setting seems to "revert",
+  you may be looking at a different zone than you saved. See **[Cutting Settings](Cutting-Settings-Explained)**.
 - **Per-zone settings are stored on the mower**, so they hold whether or not the toolkit is
   running. **Map config scan** (Settings → Advanced) lists, for every zone, what it stores on its
   own and what it will mow with.

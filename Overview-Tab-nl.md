@@ -248,21 +248,21 @@ bevestigingen verschijnen **midden op het scherm**, zodat ze nergens achter kunn
 
 ## Maaierinstellingen — naast de kaart ✂️
 
-De vier instellingen waarmee elke maaibeurt wordt gemaaid staan in een eigen kolom **rechts van de kaart** op een
+De vier instellingen waarmee elke maaibeurt wordt gemaaid staan in hun eigen kolom **rechts van de kaart** op een
 breed scherm (eronder op een telefoon): **Maaihoogte**, **Messnelheid** (Eco / Standaard / Power / Turbo
-als vier knoppen), **Maaisnelheid** en **Baanafstand**. Selecteer een of meer zones op de kaart en **Toepassen**
-slaat ze alleen voor die zones op; zonder selectie worden ze de algemene instelling voor elke
-zone. Toepassen leest de waarden terug van de maaier voordat het zegt dat ze zijn overgenomen.
+als vier knoppen), **Maaisnelheid** en **Baanafstand**. **Opslaan** vraagt **Geselecteerde zones** of **Alle zones**
+als er zones geselecteerd zijn; zonder selectie slaat het op voor alle zones *(v2.10.3)*. Het leest de waarden terug van
+de maaier voordat het zegt dat ze zijn overgenomen.
 
 ## Maai-instellingen ✂️
 
 Het vak **Maaien & plannen** — onder de kaart op een breed scherm, na Maaierinstellingen op een telefoon —
 bevat de knop **Maaiparameters**, **Maaibeurt inplannen**, **Meerdere beurten (inhaalbeurt)** en **Maaihoekverschuiving
-aanpassen**. Maaiparameters opent al het andere over *hoe* hij maait, in vier groepen die open- of dichtklappen
-met de ▸ naast hun naam — **Maaipatroon** (patroon, hoek,
-maaivolgorde, live streepvoorbeeld), **Obstakels**, **Rand** (randrondes en richting) en
-**Doorgang-instellingen**. Elke groep onthoudt op dit apparaat of je hem open hebt gelaten. Eén knop
-**Alle instellingen opslaan** bewaart alles, en de maaier gebruikt ze vanaf je volgende maaibeurt.
+aanpassen**. Maaiparameters opent al het andere over *hoe* hij maait, in vier groepen die
+open- of dichtklappen met de ▸ naast hun namen — **Maaipatroon** (patroon, hoek,
+maaivolgorde, live streeppatroonvoorbeeld), **Obstakels**, **Rand** (randrondes en richting) en
+**Doorgang-instellingen**. Elke groep onthoudt of je hem open hebt gelaten, op dit apparaat. Eén
+**Opslaan**-knop bewaart wat je hebt gewijzigd, en de maaier gebruikt het vanaf je volgende maaibeurt.
 
 Er is één regel die bepaalt of een instelling voor specifieke zones of voor alles wordt opgeslagen, en
 die is de moeite waard om te begrijpen voordat je iets verandert:

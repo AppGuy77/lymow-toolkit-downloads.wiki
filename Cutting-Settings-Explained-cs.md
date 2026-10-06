@@ -6,8 +6,8 @@ Otevřete **Nastavení sekání** z mapy na **[kartě Přehled](Overview-Tab-cs)
 (pohodlné na telefonu), s **živým náhledem úhlu sekání**, který na vaše zóny při přetahování
 vykresluje pruhy sekání.
 
-Jedno tlačítko **Uložit všechna nastavení** uloží celý panel a vaše volby se **pamatují** —
-nevracejí se ke starým hodnotám a přežijí i čistý prohlížeč.
+Jedno tlačítko **Uložit** uloží, co jste změnili, a vaše volby se **pamatují** —
+nevracejí se ke starým hodnotám a přežijí i nový prohlížeč.
 
 > **Nic zde nemění sekání, které už běží.** *(v1.47.1)* Sekačka si tato nastavení
 > uloží a použije je od **příštího** sekání — tak stroj funguje, není to omezení
@@ -30,14 +30,16 @@ křížového sekání, rozestupu, obvodu a nastavení překážek.
 zóny, uložené v sekačce), **Globální** (zóna se řídí globálním) nebo **Různé** (vybrané zóny se liší — každá si ponechá
 své, dokud to nastavení nezměníte). **↺ Použít globální** vrátí jedno nastavení vybraných zón na globální; nejprve se zeptá.
 
-**Uložení se zeptá, kam změna půjde** *(v2.8.5)*: **Aktualizovat vybrané zóny** — vybrané zóny dostanou nové
-hodnoty jako své vlastní nastavení; **Globální** — dostane je globální nastavení a vlastní nastavení VŠECH zón se
-vymažou; **Zachovat vlastní nastavení** — dostane je globální nastavení a každá zóna si ponechá své vlastní. Zapíší se
-jen nastavení, která jste změnili, a odpověď sekačky se načte zpět.
+**Uložit se ptá na jedinou věc** *(v2.10.3)*: s vybranými zónami — **Vybrané zóny** (nastavení dostanou jen tyto zóny) nebo
+**Všechny zóny** (nastavení, která jste změnili, dostane každá zóna, včetně zóny, která měla pro některé z nich vlastní hodnotu; její
+ostatní vlastní nastavení zůstanou). Bez výběru se Uložit odešle do všech zón bez dotazu. Zapíšou se jen nastavení, která jste změnili,
+a odpověď sekačky se přečte zpět.
 
-**Sekání přizpůsobené zóny se zeptá, jak sekat** *(v2.8.5)*: podle vlastního nastavení každé zóny (výchozí), podle
-globálního nastavení (jen tentokrát, nebo aktualizovat globální), nebo podle čtyř zobrazených **Nastavení sekačky**
-(jen tentokrát, aktualizovat globální, nebo zachovat vlastní nastavení).
+**Sekání s neuloženými změnami** *(v2.10.3)* se zeptá na **Sekat se změnami** (jen toto sekání — vaše uložená nastavení
+se po něm vrátí), **Sekat podle uloženého** (vaše změny zůstanou neuložené), **Uložit do vybraných zón a sekat** (jen s vybranými
+zónami) nebo **Uložit do všech zón a sekat** a poslední řádek uvádí zóny, které se budou sekat. Uložení nikdy nemění, které
+zóny se sekají: všechny zóny se sekají, jen když není žádná vybraná. Když není nic neuloženo, Sekat se jen zeptá
+**Spustit sekání?** a každá zóna se seká s uloženým nastavením.
 
 **Pravdou je nastavení zón v sekačce** *(v2.8.5)*. Toolkit i oficiální aplikace čtou a zapisují stejnou globální
 konfiguraci a konfigurace jednotlivých zón v sekačce. Změna provedená v oficiální aplikaci se v Toolkitu ukáže sama,
@@ -236,10 +238,10 @@ Na kartě Mapa zapněte **Upravovat posun úhlu sekání** a zvolte, o kolik stu
 nebo pro naplánovaná sekání použijte v **[plánovači](Calendar-and-Scheduling-cs)** volbu **Otáčet úhel
 sekání každý běh** s otočením, které chcete.
 
-**„Jedna zóna je hrubá a jedna je chlouba.“**
-Vyberte hrubou zónu → nastavte vyšší výšku sekání, nože Power, širší rozestup → Uložit. Nevybírejte
-nic → nastavte svá běžná nastavení jako globální výchozí → Uložit (na dotaz zvolte **Zachovat
-vlastní**). Obě zóny se sečou v jednom běhu, každá se svým vlastním nastavením.
+**„Jedna zóna je hrubá a jedna je výstavní.“**
+Vyberte hrubou zónu → nastavte vyšší výšku sekání, nože na Power, širší rozestup → Uložit → **Vybrané zóny**.
+Vyberte druhou zónu → nastavte své běžné hodnoty → Uložit → **Vybrané zóny**. Obě zóny se sekají v jednom průjezdu, každá
+s vlastním nastavením.
 
 **„Seřezává to poblíž okraje.“**
 Zkuste **Sledování okraje: Posun** a méně objezdů obvodu a zkontrolujte výšku sekání konkrétně v té zóně.

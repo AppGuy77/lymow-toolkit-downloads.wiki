@@ -80,13 +80,14 @@ Ativar, Executar agora, Saltar e Eliminar atuam sobre a cópia de cada robô. As
   à vertical o ecrã inteiro termina.
 - Os feeds 4G usam o plano de dados do próprio robô. Não há limite do lado do Toolkit — cada mosaico decide por si.
 
-## Difundir parâmetros de corte
+## Guardar e enviar as definições de corte
 
-**Definições → Difundir** (ou um Guardar global no painel de corte sem zonas escolhidas): os parâmetros de corte
-globais vão para os robôs que escolher — todos os robôs começam selecionados. **Manter personalizadas** deixa em paz as zonas
-personalizadas de cada robô; **Sobrepor zonas** descarta todas as definições de zona personalizadas nos robôs escolhidos. A escrita de cada
-robô é relida e confirmada no seu registo de eventos. As definições por zona nunca são difundidas: cada robô tem
-as suas próprias zonas no seu próprio mapa.
+No Fleet Mode, **Guardar** sem nada selecionado aplica-se a **todas as zonas de cada robô no mapa**; com zonas selecionadas
+pergunta **Zonas selecionadas** ou **Todas as zonas**, e as definições de cada zona vão para o robô a que ela pertence *(v2.10.3)*.
+**Definições → Enviar para outros robôs** envia as definições de corte mostradas na Visão geral para todas as zonas dos robôs que escolher
+(todos os robôs começam selecionados) com um só botão, **Enviar para todas as zonas**. A escrita em cada robô é lida de volta e
+confirmada no respetivo registo de eventos. **Cortar** sem nada selecionado continua a perguntar primeiro quais os robôs, para poder cortar todas as zonas
+de apenas um.
 
 ## Avisos e erros (por robô)
 

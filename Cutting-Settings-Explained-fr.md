@@ -6,7 +6,7 @@ Ouvrez **Réglages de tonte** depuis la carte de l'**[onglet Aperçu](Overview-T
 par curseurs (pratique sur un téléphone), avec un **aperçu en direct de l'angle de coupe** qui dessine les bandes
 de tonte sur vos zones pendant que vous faites glisser.
 
-Un seul bouton **Enregistrer tous les réglages** enregistre tout le panneau, et vos choix sont **mémorisés** —
+Un seul bouton **Enregistrer** enregistre ce que vous avez modifié, et vos choix sont **mémorisés** —
 ils ne reviennent pas aux anciennes valeurs, et ils survivent à un nouveau navigateur.
 
 > **Rien ici ne modifie une tonte déjà en cours.** *(v1.47.1)* La tondeuse mémorise ces
@@ -31,14 +31,16 @@ l'espacement, le périmètre et les réglages d'obstacles.
 sélectionnées diffèrent — chacune garde le sien jusqu'à ce que vous modifiiez ce réglage). **↺ Utiliser le global** remet
 un réglage des zones sélectionnées sur le global ; il vous demande d'abord confirmation.
 
-**L'enregistrement vous demande où va la modification** *(v2.8.5)* : **Mettre à jour ces zones** — les zones sélectionnées
-reçoivent les nouvelles valeurs comme réglages personnalisés ; **Global** — le global les reçoit et les réglages personnalisés
-de TOUTES les zones sont effacés ; **Garder les réglages de zone** — le global les reçoit, chaque zone garde les siens. Seuls
-les réglages que vous avez modifiés sont écrits, et la réponse de la tondeuse est relue.
+**Enregistrer pose une seule question** *(v2.10.3)* : avec des zones sélectionnées — **Zones sélectionnées** (seules ces zones reçoivent les réglages) ou
+**Toutes les zones** (chaque zone reçoit les réglages que vous avez modifiés, y compris une zone qui avait sa propre valeur pour l'un d'eux ; ses
+autres réglages propres restent). Sans sélection, Enregistrer s'applique à toutes les zones sans poser de question. Seuls les réglages que vous avez modifiés
+sont écrits, et la réponse de la tondeuse est relue.
 
-**Lancer la tonte d'une zone personnalisée vous demande comment tondre** *(v2.8.5)* : avec les réglages propres à chaque zone
-(par défaut), avec les réglages globaux (juste cette fois, ou en mettant à jour le global), ou avec les quatre **Réglages de la tondeuse**
-affichés (juste cette fois, en mettant à jour le global, ou en gardant les réglages de zone).
+**Tondre avec des modifications non enregistrées** *(v2.10.3)* demande **Tondre avec les modifications** (cette tonte uniquement — vos réglages enregistrés
+reviennent ensuite), **Tondre comme enregistré** (vos modifications restent non enregistrées), **Enregistrer sur les zones sélectionnées et tondre** (seulement avec des zones
+sélectionnées) ou **Enregistrer sur toutes les zones et tondre**, et la dernière ligne indique les zones qui seront tondues. Un enregistrement ne change jamais les
+zones tondues : toutes les zones sont tondues seulement quand aucune n'est sélectionnée. Sans modification non enregistrée, Tondre demande simplement
+**Démarrer la tonte ?** et chaque zone est tondue avec ses réglages enregistrés.
 
 **Les réglages de zone de la tondeuse font foi** *(v2.8.5)*. Le Toolkit et l'application officielle lisent et écrivent la même
 configuration globale et les mêmes configurations par zone sur la tondeuse. Une modification faite dans l'application officielle
@@ -238,10 +240,10 @@ Activez **Ajuster le décalage de l'angle de coupe** sur l'onglet Carte et chois
 tontes programmées, utilisez dans la **[programmation](Calendar-and-Scheduling-fr)** l'option **Faire tourner l'angle de coupe à chaque tonte**
 avec la rotation de votre choix.
 
-**« Une zone est rustique et l'autre est une vitrine. »**
-Sélectionnez la zone rustique → réglez une hauteur de coupe plus élevée, lames en Puissance, espacement plus large → Enregistrer. Ne sélectionnez
-rien → définissez vos réglages habituels comme valeur globale par défaut → Enregistrer (choisissez **Conserver les réglages** quand
-on vous le demande). Les deux zones se tondent en une seule tonte, chacune avec ses propres réglages.
+**« Une zone est rugueuse et une autre est un modèle de perfection. »**
+Sélectionnez la zone rugueuse → réglez une hauteur de coupe plus élevée, des lames en Puissance, un espacement plus large → Enregistrer → **Zones sélectionnées**.
+Sélectionnez l'autre zone → réglez vos paramètres habituels → Enregistrer → **Zones sélectionnées**. Les deux zones sont tondues en une seule fois, chacune avec
+ses propres réglages.
 
 **« Elle scalpe près de la bordure. »**
 Essayez **Suivi de bordure : Décalage** et moins de tours de bordure, et vérifiez la hauteur de coupe dans cette zone

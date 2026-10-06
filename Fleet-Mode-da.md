@@ -50,9 +50,14 @@ Kalenderen viser alle klipperes zoner. Vælg zoner fra enhver klipper — hver k
 - **Telefoner:** gitteret er én kolonne lodret og to kolonner vandret; swipe for resten. Fuld skærm er **kun vandret**: tryk på ⛶ lodret, og billedet vises sidelæns, indtil du drejer telefonen; drej tilbage til lodret, og fuld skærm slutter.
 - 4G-feeds bruger klipperens eget dataabonnement. Der er ingen grænse på Toolkit-siden — hver flise bestemmer selv.
 
-## Udsend klippeparametre
+## Gem og send klipperindstillinger
 
-**Indstillinger → Udsend** (eller en global gemning i klippepanelet uden valgte zoner): de globale klippeparametre går til de klippere, du vælger — alle klippere er valgt til at starte med. **Behold tilpasset** lader hver klippers tilpassede zoner være; **Overskriv zoner** fjerner alle tilpassede zoneindstillinger på de valgte klippere. Hver klippers skrivning læses tilbage og bekræftes i dens hændelseslog. Zoneindstillinger udsendes aldrig: hver klipper har sine egne zoner på sit eget kort.
+I Flådetilstand går **Gem** uden valg til **alle zoner på hver plæneklipper på kortet**; med valgte zoner
+spørger den **Valgte zoner** eller **Alle zoner**, og hver zones indstillinger går til den plæneklipper, der ejer den *(v2.10.3)*.
+**Indstillinger → Send til andre plæneklippere** sender de klipperindstillinger, der vises under Oversigt, til alle zoner på de plæneklippere, du vælger
+(hver plæneklipper er valgt fra start) med én knap, **Send til alle zoner**. Hver plæneklippers skrivning aflæses og
+bekræftes i dens hændelseslog. **Klip** uden valg spørger stadig først, hvilke plæneklippere, så du kan klippe alle zoner på
+kun én.
 
 ## Advarsler & fejl (pr. klipper)
 

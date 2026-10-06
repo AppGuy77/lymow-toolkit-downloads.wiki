@@ -394,10 +394,9 @@ Si le fichier ne peut pas être lu, le Toolkit le dit au lieu de l'ignorer en si
 
 - **Les réglages de carte exigent une tondeuse en veille.** L'angle de coupe, l'espacement, l'ordre de tonte, les tours de bordure et
   compagnie sont écrits dans la carte, et la tondeuse ne doit pas être en train de tondre.
-- **Vérifiez la règle par zone.** Rien de sélectionné = **global**. Des zones sélectionnées = seules les valeurs
-  qui diffèrent du global deviennent les réglages personnalisés de **ces zones**. Si un réglage semble
-  « revenir en arrière », vous regardez peut-être une autre portée que celle que vous avez enregistrée, ou un enregistrement global a choisi
-  **Écraser les zones**. Voir **[Réglages de coupe](Cutting-Settings-Explained-fr)**.
+- **Vérifiez où vous avez enregistré.** Sans sélection = **toutes les zones**. Avec des zones sélectionnées, Enregistrer demande
+  **Zones sélectionnées** (seulement ces zones) ou **Toutes les zones** (chaque zone). Si un réglage semble « revenir en arrière »,
+  vous regardez peut-être une autre zone que celle où vous avez enregistré. Voir **[Réglages de coupe](Cutting-Settings-Explained-fr)**.
 - **Les réglages par zone sont stockés sur la tondeuse**, ils tiennent donc que le Toolkit soit
   en cours d'exécution ou non. **Analyse de la configuration de carte** (Réglages → Avancé) liste, pour chaque zone, ce qu'elle stocke
   elle-même et ce avec quoi elle tondra.

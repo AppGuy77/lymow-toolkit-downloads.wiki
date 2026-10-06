@@ -392,10 +392,9 @@ Kui faili ei saa lugeda, ütleb Toolkit seda, selle asemel et seda vaikselt eira
 
 - **Kaardi seaded nõuavad ootel niidukit.** Niitmisnurk, radade vahe, niitmise järjekord, servaringid ja
   muu selline kirjutatakse kaardile ning niiduk ei tohi samal ajal niita.
-- **Kontrolli tsoonipõhist reeglit.** Midagi pole valitud = **globaalne**. Tsoonid valitud = ainult väärtused,
-  mis globaalsest erinevad, saavad **nende tsoonide** kohandatud seadeteks. Kui seade näib
-  „tagasi minevat”, vaatad võib-olla teist ulatust kui see, mille salvestasid, või valis globaalne salvestus
-  **Kirjuta tsoonid üle**. Vaata **[Lõikeseaded](Cutting-Settings-Explained-et)**.
+- **Kontrolli, kuhu salvestasid.** Midagi valimata = **kõik tsoonid**. Kui tsoonid on valitud, küsib Salvesta
+  **Valitud tsoonid** (ainult need tsoonid) või **Kõik tsoonid** (iga tsoon). Kui mõni seadistus näib "tagasi minevat",
+  vaatad võib-olla teist tsooni kui see, kuhu salvestasid. Vaata **[Lõikeseaded](Cutting-Settings-Explained-et)**.
 - **Tsoonipõhised seaded salvestatakse niidukisse**, seega need püsivad olenemata sellest, kas Toolkit
   töötab või mitte. **Kaardi seadistuse skann** (Seaded → Täpsem) loetleb iga tsooni kohta, mida see ise
   salvestab ja millega see niitma hakkab.

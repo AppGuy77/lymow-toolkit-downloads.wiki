@@ -267,9 +267,9 @@ confirmations appear in the **center of the screen** so they can't hide behind a
 
 The four settings every mow is cut with sit in their own column **to the right of the map** on a
 wide screen (under it on a phone): **Cut height**, **Blade speed** (Eco / Standard / Power / Turbo
-as four buttons), **Mowing speed** and **Path spacing**. Select zone(s) on the map and **Apply**
-saves them for those zones only; with nothing selected they become the global setting for every
-zone. Apply reads the values back from the mower before it says they took.
+as four buttons), **Mowing speed** and **Path spacing**. **Save** asks **Selected zones** or **All zones**
+when zones are selected; with nothing selected it saves to all zones *(v2.10.3)*. It reads the values back from
+the mower before it says they took.
 
 ## Mowing settings ✂️
 
@@ -279,7 +279,7 @@ angle offset**. Cutting parameters opens everything else about *how* it cuts, in
 open or closed with the ▸ beside their names — **Cut pattern** (pattern, angle,
 mow order, live stripe preview), **Obstacles**, **Perimeter** (edge laps and direction) and
 **Channel settings**. Each group remembers whether you left it open, on this device. One
-**Save all settings** button keeps the lot, and the mower uses them from your next mow.
+**Save** button keeps what you changed, and the mower uses it from your next mow.
 
 There's one rule that decides whether a setting saves to specific zones or to everything, and
 it's worth understanding before you change anything:

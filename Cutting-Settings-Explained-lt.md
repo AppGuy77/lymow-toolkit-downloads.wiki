@@ -6,8 +6,8 @@ Atidarykite **Pjovimo nustatymai** iš žemėlapio **[Apžvalgos kortelėje](Ove
 slankikliais (patogu telefone), su **tiesiogine pjovimo kampo peržiūra**, kuri braižo pjovimo juostas ant jūsų
 zonų, kol tempiate slankiklį.
 
-Vienas mygtukas **Išsaugoti visus nustatymus** išsaugo visą skydelį, o jūsų pasirinkimai **įsimenami** —
-jie neatšoka į senas reikšmes ir išlieka net atidarius naują naršyklę.
+Vienas mygtukas **Išsaugoti** išsaugo tai, ką pakeitėte, o jūsų pasirinkimai **įsimenami** —
+jie negrįžta prie senų reikšmių ir išlieka net atsidarius naują naršyklę.
 
 > **Niekas čia nekeičia jau vykstančio pjovimo.** *(v1.47.1)* Vejapjovė saugo šiuos
 > nustatymus ir naudoja juos nuo **kito** pjovimo — taip veikia pati mašina, tai ne Toolkit
@@ -31,14 +31,16 @@ nustatymas, išsaugotas vejapjovėje), **Bendrasis** (zona seka bendrąjį nusta
 kiekviena pasilieka savo, kol nepakeisite to nustatymo). **↺ Naudoti bendrąjį** grąžina vieną pasirinktų zonų nustatymą į bendrąjį;
 pirmiausia paklausiama.
 
-**Išsaugant paklausiama, kur įrašyti pakeitimą** *(v2.8.5)*: **Atnaujinti nurodytas zonas** — pasirinktos zonos gauna naujas reikšmes
-kaip savo individualius nustatymus; **Bendrasis** — naujas reikšmes gauna bendrieji nustatymai, o VISŲ zonų individualūs nustatymai
-išvalomi; **Palikti individualius nustatymus** — naujas reikšmes gauna bendrieji nustatymai, o kiekviena zona pasilieka savo. Įrašomi tik
-tie nustatymai, kuriuos pakeitėte, o tada nuskaitoma, ką vejapjovė atsakė.
+**Išsaugojimas klausia vieno dalyko** *(v2.10.3)*: pasirinkus zonas — **Pasirinktos zonos** (nustatymai taikomi tik toms zonoms) arba
+**Visos zonos** (kiekviena zona gauna jūsų pakeistus nustatymus, įskaitant zoną, kuri turėjo savo reikšmę vienam iš jų; kiti
+jos nustatymai lieka). Kai nieko nepasirinkta, Išsaugoti taikoma visoms zonoms be klausimo. Įrašomi tik jūsų pakeisti nustatymai,
+ir vejapjovės atsakymas perskaitomas atgal.
 
-**Pjaunant zoną su individualiais nustatymais paklausiama, kaip pjauti** *(v2.8.5)*: kiekvienos zonos savi nustatymai (numatytasis
-pasirinkimas), bendrieji nustatymai (tik šį kartą arba atnaujinant bendruosius) arba keturi rodomi **Vejapjovės nustatymai** (tik šį kartą,
-atnaujinant bendruosius arba paliekant individualius nustatymus).
+**Pjovimas su neišsaugotais pakeitimais** *(v2.10.3)* klausia: **Pjauti su pakeitimais** (tik šis pjovimas — išsaugoti nustatymai
+grįžta po jo), **Pjauti kaip išsaugota** (pakeitimai lieka neišsaugoti), **Išsaugoti pasirinktoms zonoms ir pjauti** (tik kai zonos
+pasirinktos) arba **Išsaugoti visoms zonoms ir pjauti**, o paskutinė eilutė nurodo zonas, kurias pjaus. Išsaugojimas niekada nekeičia, kurios
+zonos pjaunamos: visos zonos pjaunamos tik tada, kai nė viena nepasirinkta. Kai nėra neišsaugotų pakeitimų, Pjauti tiesiog klausia
+**Pradėti pjauti?**, ir kiekviena zona pjaunama pagal išsaugotus nustatymus.
 
 **Teisingi yra vejapjovės zonų nustatymai** *(v2.8.5)*. Toolkit ir oficiali programėlė skaito ir rašo tą pačią bendrąją
 konfigūraciją ir atskirų zonų konfigūracijas vejapjovėje. Oficialioje programėlėje atliktas pakeitimas Toolkit atsiranda savaime, kai
@@ -237,10 +239,10 @@ Kelių praėjimų, 3 praėjimai, aukščiai laipsniškai mažėja (pvz., aukšta
 suplanuotiems pjovimams naudokite **[planuoklio](Calendar-and-Scheduling-lt)** nustatymą **Pasukti pjovimo kampą kiekvieną kartą**
 su norimu pasukimu.
 
-**„Viena zona nelygi, o kita – parodomoji.“**
-Pasirinkite nelygią zoną → nustatykite didesnį pjovimo aukštį, Power peilius, platesnį tarpą → Išsaugoti. Nepasirinkite
-nieko → nustatykite įprastus nustatymus kaip bendrąjį numatytąjį → Išsaugoti (paklausus pasirinkite **Palikti individualius**).
-Abi zonos pjaunamos vienu ėjimu, kiekviena su savo nustatymais.
+**„Viena zona nelygi, kita — parodomoji.“**
+Pasirinkite nelygią zoną → nustatykite didesnį pjovimo aukštį, Power peilius, platesnį tarpą → Išsaugoti → **Pasirinktos zonos**.
+Pasirinkite kitą zoną → nustatykite įprastus nustatymus → Išsaugoti → **Pasirinktos zonos**. Abi zonos pjaunamos per vieną paleidimą, kiekviena
+pagal savo nustatymus.
 
 **„Nuskuta prie krašto.“**
 Išbandykite **Kraštų sekimas: Poslinkis** ir mažiau perimetro ratų, taip pat patikrinkite pjovimo aukštį būtent

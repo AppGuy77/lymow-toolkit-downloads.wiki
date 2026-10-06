@@ -248,21 +248,21 @@ confirmaciones aparecen en el **centro de la pantalla** para que nada pueda tapa
 
 ## Ajustes del robot — junto al mapa ✂️
 
-Los cuatro ajustes con los que se hace cada corte están en su propia columna **a la derecha del mapa** en una
+Los cuatro ajustes con los que se corta cada vez están en su propia columna **a la derecha del mapa** en una
 pantalla ancha (debajo en un móvil): **Altura de corte**, **Velocidad de las cuchillas** (Eco / Estándar / Potencia / Turbo
-como cuatro botones), **Velocidad de corte** y **Separación entre pasadas**. Selecciona una o varias zonas en el mapa y **Aplicar**
-los guarda solo para esas zonas; sin nada seleccionado se convierten en el ajuste global de todas las
-zonas. Aplicar vuelve a leer los valores del robot antes de decir que se han aplicado.
+como cuatro botones), **Velocidad de corte** y **Separación entre pasadas**. **Guardar** pregunta **Zonas seleccionadas** o **Todas las zonas**
+cuando hay zonas seleccionadas; con nada seleccionado guarda en todas las zonas *(v2.10.3)*. Lee los valores de vuelta desde
+el cortacésped antes de decir que se aplicaron.
 
 ## Ajustes de corte ✂️
 
 El recuadro **Corte y programación** — bajo el mapa en una pantalla ancha, después de Ajustes del robot en un móvil —
 contiene el botón **Parámetros de corte**, **Programar un corte**, **Multipasada (recuperación)** y **Ajustar el desplazamiento
 del ángulo de corte**. Parámetros de corte abre todo lo demás sobre *cómo* corta, en cuatro grupos que se pliegan
-o despliegan con el ▸ que hay junto a sus nombres — **Patrón de corte** (patrón, ángulo,
-orden de corte, vista previa de franjas en directo), **Obstáculos**, **Perímetro** (vueltas de borde y dirección) y
-**Ajustes de pasillos**. Cada grupo recuerda si lo dejaste abierto, en este dispositivo. Un único botón
-**Guardar todos los ajustes** lo guarda todo, y el robot lo usa desde tu próximo corte.
+o se despliegan con el ▸ junto a su nombre — **Patrón de corte** (patrón, ángulo,
+orden de corte, vista previa en vivo de las franjas), **Obstáculos**, **Perímetro** (vueltas del borde y dirección) y
+**Ajustes de pasillos**. Cada grupo recuerda si lo dejaste abierto o cerrado, en este dispositivo. Un
+solo botón **Guardar** conserva lo que cambiaste, y el cortacésped lo usa desde el siguiente corte.
 
 Hay una regla que decide si un ajuste se guarda en zonas concretas o en todo, y
 conviene entenderla antes de cambiar nada:

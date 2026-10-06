@@ -281,7 +281,9 @@ Se il file non può essere letto, il Toolkit lo dice invece di ignorarlo in sile
 ## ⚙️ Un'impostazione non viene mantenuta
 
 - **Le impostazioni della mappa richiedono un robot inattivo.** Angolo di taglio, distanza tra le passate, ordine di taglio, giri perimetrali e simili vengono scritti nella mappa, e il robot non deve stare tagliando.
-- **Controlla la regola per zona.** Nessuna zona selezionata = **globale**. Zone selezionate = solo i valori diversi dal globale diventano impostazioni personalizzate **di quelle zone**. Se un'impostazione sembra «tornare indietro», potresti guardare un ambito diverso da quello che hai salvato, oppure un salvataggio globale ha scelto **Sovrascrivi zone**. Vedi **[Impostazioni di taglio](Cutting-Settings-Explained-it)**.
+- **Controlla dove hai salvato.** Nulla selezionato = **tutte le zone**. Con delle zone selezionate Salva chiede
+  **Zone selezionate** (solo quelle zone) o **Tutte le zone** (ogni zona). Se un'impostazione sembra "tornare indietro",
+  forse stai guardando una zona diversa da quella che hai salvato. Vedi **[Impostazioni di taglio](Cutting-Settings-Explained-it)**.
 - **Le impostazioni per zona sono memorizzate sul robot**, quindi restano valide che il Toolkit sia in esecuzione o no. **Scansione configurazione mappa** (Impostazioni → Avanzate) elenca, per ogni zona, cosa memorizza per conto suo e con cosa taglierà.
 - Ogni scrittura sulla mappa viene **riletta e confermata**. Se non è stata applicata, il Toolkit te lo dice invece di dichiarare il successo.
 

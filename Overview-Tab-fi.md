@@ -251,21 +251,21 @@ vahvistukset ilmestyvät **näytön keskelle**, jotta ne eivät voi piiloutua mi
 
 ## Leikkurin asetukset — kartan vieressä ✂️
 
-Ne neljä asetusta, joilla jokainen leikkuu leikataan, ovat omassa sarakkeessaan **kartan oikealla puolella**
-leveällä näytöllä (sen alla puhelimessa): **Leikkuukorkeus**, **Terien nopeus** (Eco / Vakio / Teho / Turbo
-neljänä painikkeena), **Leikkuunopeus** ja **Leikkuulinjojen väli**. Valitse alue tai alueita kartalta, niin **Käytä**
-tallentaa ne vain niille alueille; jos mitään ei ole valittu, niistä tulee yleisasetus jokaiselle
-alueelle. Käytä lukee arvot takaisin leikkurilta, ennen kuin sanoo niiden astuneen voimaan.
+Neljä asetusta, joilla jokainen leikkuu tehdään, ovat omassa sarakkeessaan **kartan oikealla puolella** leveällä
+näytöllä (puhelimella sen alapuolella): **Leikkuukorkeus**, **Terien nopeus** (Eco / Vakio / Teho / Turbo
+neljänä painikkeena), **Leikkuunopeus** ja **Leikkuulinjojen väli**. **Tallenna** kysyy **Valitut alueet** tai **Kaikki alueet**,
+kun alueita on valittu; ilman valintaa se tallentaa kaikille alueille *(v2.10.3)*. Se lukee arvot takaisin
+leikkurilta, ennen kuin kertoo niiden tulleen käyttöön.
 
 ## Leikkuuasetukset ✂️
 
-**Leikkuu ja aikataulutus** -laatikko — kartan alla leveällä näytöllä, Leikkurin asetusten jälkeen puhelimessa —
-sisältää **Leikkuuparametrit**-painikkeen, **Aikatauluta leikkuu**, **Monikertaleikkuu (kiinniotto)** ja **Säädä leikkuukulman
-poikkeamaa**. Leikkuuparametrit avaa kaiken muun siitä, *miten* se leikkaa, neljänä ryhmänä, jotka taittuvat
-auki tai kiinni nimiensä vieressä olevasta ▸:stä — **Leikkuukuvio** (kuvio, kulma,
-leikkuujärjestys, reaaliaikainen raitaesikatselu), **Esteet**, **Reuna** (reunakierrokset ja suunta) ja
-**Käytävien asetukset**. Jokainen ryhmä muistaa tällä laitteella, jätitkö sen auki. Yksi
-**Tallenna kaikki asetukset** -painike tallentaa kaiken, ja leikkuri käyttää niitä seuraavasta leikkuustasi alkaen.
+**Leikkuu ja ajastus** -ruutu — kartan alla leveällä näytöllä, Leikkurin asetusten jälkeen puhelimella —
+sisältää **Leikkuuparametrit**-painikkeen, **Ajasta leikkuu**, **Monikertaleikkuu (kiinniotto)** ja **Säädä leikkuukulman
+poikkeamaa**. Leikkuuparametrit avaa kaiken muun siitä, *miten* se leikkaa, neljänä ryhmänä, jotka avautuvat
+ja sulkeutuvat niiden nimien vieressä olevasta ▸-merkistä — **Leikkuukuvio** (kuvio, kulma,
+leikkuujärjestys, raitojen live-esikatselu), **Esteet**, **Reuna** (reunakierrokset ja suunta) ja
+**Käytävien asetukset**. Jokainen ryhmä muistaa, jätitkö sen auki, tällä laitteella. Yksi
+**Tallenna**-painike säilyttää muutoksesi, ja leikkuri käyttää niitä seuraavasta leikkuusta alkaen.
 
 On yksi sääntö, joka ratkaisee, tallentuuko asetus tietyille alueille vai kaikkeen, ja se kannattaa
 ymmärtää ennen kuin muutat mitään:

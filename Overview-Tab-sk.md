@@ -249,21 +249,21 @@ a potvrdenia sa zobrazujú v **strede obrazovky**, takže sa nemôžu za ničím
 
 ## Nastavenia kosačky — vedľa mapy ✂️
 
-Štyri nastavenia, s ktorými sa kosí každé kosenie, majú vlastný stĺpec **napravo od mapy** na
-širokej obrazovke (na telefóne pod ňou): **Výška kosenia**, **Rýchlosť nožov** (Eco / Standard / Power / Turbo
-ako štyri tlačidlá), **Rýchlosť kosenia** a **Rozostup dráh**. Vyberte na mape zónu (zóny) a **Použiť**
-ich uloží iba pre tieto zóny; keď nie je vybrané nič, stanú sa globálnym nastavením pre každú
-zónu. Použiť načíta hodnoty späť z kosačky, kým povie, že sa prijali.
+Štyri nastavenia, s ktorými sa každé kosenie koná, sú vo vlastnom stĺpci **vpravo od mapy** na
+širokej obrazovke (pod ňou na telefóne): **Výška kosenia**, **Rýchlosť nožov** (Eco / Standard / Power / Turbo
+ako štyri tlačidlá), **Rýchlosť kosenia** a **Rozostup dráh**. **Uložiť** sa opýta **Vybrané zóny** alebo **Všetky zóny**,
+ak sú zóny vybrané; bez výberu ukladá do všetkých zón *(v2.10.3)*. Hodnoty načíta späť z
+kosačky, až potom povie, že sa prijali.
 
 ## Nastavenia kosenia ✂️
 
-Rámček **Kosenie a plánovanie** — na širokej obrazovke pod mapou, na telefóne za Nastaveniami kosačky —
-obsahuje tlačidlo **Parametre kosenia**, **Naplánovať kosenie**, **Viacnásobné kosenie (dobiehanie)** a **Upravovať posun
-uhla kosenia**. Parametre kosenia otvoria všetko ostatné o tom, *ako* kosí, v štyroch skupinách, ktoré sa rozbaľujú
-alebo zbaľujú pomocou ▸ vedľa ich názvov — **Vzor kosenia** (vzor, uhol,
+Box **Kosenie a plánovanie** — pod mapou na širokej obrazovke, na telefóne za Nastaveniami kosačky —
+obsahuje tlačidlo **Parametre kosenia**, **Naplánovať kosenie**, **Viacnásobné kosenie (dobiehanie)** a **Upravovať posun uhla
+kosenia**. Parametre kosenia otvoria všetko ostatné o tom, *ako* kosí, v štyroch skupinách, ktoré sa rozbaľujú
+a zbaľujú pomocou ▸ vedľa ich názvov — **Vzor kosenia** (vzor, uhol,
 poradie kosenia, živý náhľad pruhov), **Prekážky**, **Obvod** (okrajové kolá a smer) a
 **Nastavenia prejazdov**. Každá skupina si na tomto zariadení pamätá, či ste ju nechali otvorenú. Jedno
-tlačidlo **Uložiť všetky nastavenia** uloží všetko naraz a kosačka ich použije od vášho ďalšieho kosenia.
+tlačidlo **Uložiť** zachová, čo ste zmenili, a kosačka to použije od nasledujúceho kosenia.
 
 Existuje jedno pravidlo, ktoré rozhoduje o tom, či sa nastavenie uloží pre konkrétne zóny alebo
 pre všetko, a oplatí sa mu porozumieť skôr, než čokoľvek zmeníte:

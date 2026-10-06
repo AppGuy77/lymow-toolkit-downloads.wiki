@@ -248,21 +248,20 @@ Bestätigungen erscheinen in der **Bildschirmmitte**, damit sie sich hinter nich
 
 ## Mähereinstellungen — neben der Karte ✂️
 
-Die vier Einstellungen, mit denen jeder Mähvorgang geschnitten wird, sitzen in einer eigenen Spalte **rechts neben der Karte** auf einem
-breiten Bildschirm (auf dem Handy darunter): **Schnitthöhe**, **Messerdrehzahl** (Eco / Standard / Power / Turbo
-als vier Schaltflächen), **Mähgeschwindigkeit** und **Bahnabstand**. Wähle Zone(n) auf der Karte aus, und **Anwenden**
-speichert sie nur für diese Zonen; ist nichts ausgewählt, werden sie zur globalen Einstellung für jede
-Zone. Anwenden liest die Werte vom Mäher zurück, bevor es meldet, dass sie übernommen wurden.
+Die vier Einstellungen, mit denen jeder Mähvorgang geschnitten wird, stehen auf einem breiten Bildschirm in einer eigenen Spalte **rechts neben der Karte**
+(auf dem Handy darunter): **Schnitthöhe**, **Messerdrehzahl** (Eco / Standard / Power / Turbo
+als vier Knöpfe), **Mähgeschwindigkeit** und **Bahnabstand**. **Speichern** fragt **Ausgewählte Zonen** oder **Alle Zonen**,
+wenn Zonen ausgewählt sind; ohne Auswahl wird für alle Zonen gespeichert *(v2.10.3)*. Es liest die Werte vom
+Mäher zurück, bevor es sagt, dass sie übernommen wurden.
 
 ## Mäheinstellungen ✂️
 
 Der Kasten **Schneiden & Planen** — unter der Karte auf einem breiten Bildschirm, auf dem Handy nach den Mähereinstellungen —
-enthält die Schaltfläche **Schnittparameter**, **Mähvorgang planen**, **Mehrfach-Durchgang (Aufholen)** und **Schnittwinkel-Versatz
-anpassen**. Schnittparameter öffnet alles Weitere dazu, *wie* gemäht wird, in vier Gruppen, die sich mit dem ▸ neben ihren Namen
-auf- oder zuklappen lassen — **Schnittmuster** (Muster, Winkel,
+enthält den Knopf **Schnittparameter**, **Mähvorgang planen**, **Mehrfach-Durchgang (Aufholen)** und **Schnittwinkel-Versatz anpassen**.
+Die Schnittparameter öffnen alles andere dazu, *wie* geschnitten wird, in vier Gruppen, die sich mit dem ▸ neben ihren Namen auf- und zuklappen lassen — **Schnittmuster** (Muster, Winkel,
 Mähreihenfolge, Live-Streifenvorschau), **Hindernisse**, **Rand** (Randrunden und Richtung) und
-**Kanal-Einstellungen**. Jede Gruppe merkt sich auf diesem Gerät, ob du sie offen gelassen hast. Eine
-Schaltfläche **Alle Einstellungen speichern** sichert alles, und der Mäher nutzt die Werte ab deinem nächsten Mähvorgang.
+**Kanal-Einstellungen**. Jede Gruppe merkt sich auf diesem Gerät, ob du sie offen gelassen hast. Ein
+**Speichern**-Knopf behält, was du geändert hast, und der Mäher verwendet es ab deinem nächsten Mähvorgang.
 
 Es gibt eine Regel, die entscheidet, ob eine Einstellung für bestimmte Zonen oder für alles gespeichert wird, und
 die solltest du verstehen, bevor du etwas änderst:

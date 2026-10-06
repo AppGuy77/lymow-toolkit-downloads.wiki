@@ -6,7 +6,7 @@
 skydere (nemt på en telefon), med en **live-forhåndsvisning af klippevinklen**, der tegner klippestriberne på dine
 zoner, mens du trækker.
 
-Én **Gem alle indstillinger**-knap gemmer hele panelet, og dine valg **huskes** —
+Én **Gem**-knap gemmer det, du ændrede, og dine valg **huskes** —
 de springer ikke tilbage til gamle værdier, og de overlever en ny browser.
 
 > **Intet her ændrer en klipning, der allerede er i gang.** *(v1.47.1)* Plæneklipperen gemmer disse
@@ -31,14 +31,16 @@ plæneklipperen), **Global** (zonen følger den globale) eller **Blandet** (de v
 sin egen, indtil du ændrer netop den indstilling). **↺ Brug global** sætter én indstilling for de valgte zoner tilbage
 til den globale; den spørger først.
 
-**Når du gemmer, bliver du spurgt, hvor ændringen skal hen** *(v2.8.5)*: **Opdater valgte zoner** — de valgte zoner
-får de nye værdier som deres tilpassede indstillinger; **Global** — den globale får dem, og ALLE zoners tilpassede
-indstillinger ryddes; **Behold tilpasninger** — den globale får dem, og hver zone beholder sine egne. Kun de
-indstillinger, du har ændret, skrives, og plæneklipperens svar læses tilbage.
+**Gem spørger om én ting** *(v2.10.3)*: med valgte zoner — **Valgte zoner** (kun disse zoner får indstillingerne) eller
+**Alle zoner** (hver zone får de indstillinger, du ændrede, også en zone, der havde sin egen værdi for en af dem; dens
+øvrige egne indstillinger bliver). Uden valg går Gem til alle zoner uden at spørge. Kun de indstillinger, du ændrede,
+skrives, og plæneklipperens svar aflæses.
 
-**Når du klipper en tilpasset zone, bliver du spurgt, hvordan der skal klippes** *(v2.8.5)*: hver zones egne
-indstillinger (standard), de globale indstillinger (kun denne gang, eller opdater den globale) eller de fire viste
-**Plæneklipperindstillinger** (kun denne gang, opdater den globale, eller behold de tilpassede indstillinger).
+**Klipning med ændringer, du ikke har gemt** *(v2.10.3)* spørger **Klip med ændringer** (kun denne klipning — dine gemte indstillinger
+kommer tilbage efter den), **Klip som gemt** (dine ændringer forbliver ugemte), **Gem til valgte zoner og klip** (kun med valgte
+zoner) eller **Gem til alle zoner og klip**, og den sidste linje nævner de zoner, den vil klippe. En gemning ændrer aldrig, hvilke
+zoner der klippes: alle zoner klippes kun, når ingen er valgt. Uden ugemte ændringer spørger Klip blot
+**Start klipning?**, og hver zone klipper med sine gemte indstillinger.
 
 **Plæneklipperens zoneindstillinger er sandheden** *(v2.8.5)*. Toolkittet og den officielle app læser og skriver den
 samme globale konfiguration og de zonevise konfigurationer på plæneklipperen. En ændring foretaget i den officielle app
@@ -238,10 +240,10 @@ Slå **Justér klippevinkel-forskydning** til på Kort-fanen, og vælg hvor mang
 planlagte klipninger **[planlæggerens](Calendar-and-Scheduling-da)** **Drej klippevinklen ved hver kørsel**
 med den drejning, du vil have.
 
-**„Én zone er grov, og én er et udstillingsstykke.“**
-Vælg den grove zone → sæt en højere klippehøjde, Power-kniv, bredere afstand → Gem. Vælg
-intet → sæt dine normale indstillinger som den globale standard → Gem (vælg **Behold tilpasninger**, når du
-bliver spurgt). Begge zoner klippes i én kørsel, hver med sine egne indstillinger.
+**"Den ene zone er ru, og den anden er en prydplæne."**
+Vælg den ru zone → sæt en højere klippehøjde, Power-kniv, bredere afstand → Gem → **Valgte zoner**.
+Vælg den anden zone → sæt dine normale indstillinger → Gem → **Valgte zoner**. Begge zoner klipper i én kørsel, hver med
+sine egne indstillinger.
 
 **„Den skalperer nær kanten.“**
 Prøv **Kantfølgning: Forskydning** og færre kantrunder, og tjek klippehøjden i netop den

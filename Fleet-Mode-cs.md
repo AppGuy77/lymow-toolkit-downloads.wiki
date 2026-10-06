@@ -50,9 +50,14 @@ Kalendář uvádí zóny každé sekačky. Vyberte zóny kterékoli sekačky —
 - **Telefony:** mřížka je na výšku v jednom sloupci a na šířku ve dvou; zbytek posouvejte. Celá obrazovka je **jen na šířku**: klepněte na ⛶ na výšku a obraz se zobrazí bokem, dokud telefon neotočíte; otočte zpět na výšku a celá obrazovka skončí.
 - Přenosy přes 4G využívají vlastní datový tarif sekačky. Na straně Toolkitu žádný limit není — každá dlaždice rozhoduje sama.
 
-## Rozeslání parametrů sečení
+## Ukládání a odesílání nastavení sekání
 
-**Nastavení → Rozeslat** (nebo globální Uložit v panelu sečení bez vybraných zón): globální parametry sečení jdou sekačkám, které vyberete — na začátku jsou vybrány všechny. **Zachovat vlastní** ponechá vlastní zóny každé sekačky na pokoji; **Přepsat zóny** zahodí každé vlastní nastavení zón na vybraných sekačkách. Zápis každé sekačky se zpětně přečte a potvrdí v jejím protokolu událostí. Nastavení zón se nikdy nerozesílají: každá sekačka má vlastní zóny na vlastní mapě.
+V režimu flotily (Fleet Mode) míří **Uložit** bez výběru do **všech zón každé sekačky na mapě**; s vybranými zónami
+se zeptá na **Vybrané zóny** nebo **Všechny zóny** a nastavení každé zóny jde té sekačce, které patří *(v2.10.3)*.
+**Nastavení → Odeslat na jiné sekačky** jedním tlačítkem **Odeslat do všech zón** odešle nastavení sekání zobrazená v Přehledu
+do všech zón sekaček, které vyberete (na začátku je vybraná každá sekačka). Zápis každé sekačky se přečte zpět a
+potvrdí v jejím protokolu událostí. **Sekat** bez výběru se stále nejdřív zeptá, které sekačky mají sekat, takže můžete sekat všechny zóny
+jen jedné.
 
 ## Varování a chyby (pro každou sekačku)
 

@@ -6,7 +6,7 @@ Open **Mowing settings** from the map on the **[Overview tab](Overview-Tab)**. E
 sliders (easy on a phone), with a **live cut-angle preview** drawing the mowing stripes on your
 zones as you drag.
 
-One **Save all settings** button saves the whole panel, and your choices are **remembered** —
+One **Save** button saves what you changed, and your choices are **remembered** —
 they don't bounce back to old values, and they survive a fresh browser.
 
 > **Nothing here changes a mow that is already running.** *(v1.47.1)* The mower stores these
@@ -30,14 +30,16 @@ spacing, perimeter, and obstacle settings.
 the mower), **Global** (the zone follows the global) or **Mixed** (the selected zones differ — each keeps its own until
 you change that setting). **↺ Use global** puts one setting of the selected zones back to the global; it asks first.
 
-**Saving asks where the change goes** *(v2.8.5)*: **Update specified zones** — the selected zones get the new values as
-their custom settings; **Global** — the global gets them and EVERY zone's custom settings are cleared; **Keep custom
-settings** — the global gets them, every zone keeps its own. Only the settings you changed are written, and the mower's
-answer is read back.
+**Save asks one thing** *(v2.10.3)*: with zones selected — **Selected zones** (only those zones get the settings) or
+**All zones** (every zone gets the settings you changed, including a zone that had its own value for one of them; its
+other own settings stay). With nothing selected, Save goes to all zones without asking. Only the settings you changed
+are written, and the mower's answer is read back.
 
-**Mowing a customized zone asks how to cut** *(v2.8.5)*: each zone's own settings (the default), the Global settings
-(just this time, or update the global), or the four **Mower settings** shown (just this time, update the global, or keep
-the custom settings).
+**Mowing with changes you have not saved** *(v2.10.3)* asks **Mow with changes** (this mow only — your saved settings
+come back after it), **Mow as saved** (your changes stay unsaved), **Save to selected zones & mow** (only with zones
+selected) or **Save to all zones & mow**, and the last line names the zones it will mow. A save never changes which
+zones are mowed: all zones are mowed only when none is selected. With nothing unsaved, Mow simply asks
+**Start mowing?** and every zone mows with its saved settings.
 
 **The mower's zone settings are the truth** *(v2.8.5)*. The Toolkit and the official app read and write the same
 global config and per-zone configs on the mower. A change made in the official app shows in the Toolkit by itself the
@@ -237,9 +239,9 @@ scheduled mows, use the **[scheduler](Calendar-and-Scheduling)**'s **Rotate the 
 with the rotation you want.
 
 **"One zone is rough and one is a showpiece."**
-Select the rough zone → set a higher cut height, Power blade, wider spacing → Save. Select
-nothing → set your normal settings as the global default → Save (choose **Keep custom** when
-asked). Both zones mow in one run, each with its own settings.
+Select the rough zone → set a higher cut height, Power blade, wider spacing → Save → **Selected zones**.
+Select the other zone → set your normal settings → Save → **Selected zones**. Both zones mow in one run, each with
+its own settings.
 
 **"It scalps near the edge."**
 Try **Edge following: Offset** and fewer perimeter laps, and check the cut height in that zone

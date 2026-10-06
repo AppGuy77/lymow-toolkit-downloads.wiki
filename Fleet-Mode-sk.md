@@ -50,9 +50,14 @@ Kalendár uvádza zóny každej kosačky. Vyberte zóny ktorejkoľvek kosačky �
 - **Telefóny:** mriežka je na výšku v jednom stĺpci a na šírku v dvoch; zvyšok posúvajte. Celá obrazovka je **len na šírku**: ťuknite na ⛶ na výšku a obraz sa zobrazí bokom, kým telefón neotočíte; otočte späť na výšku a celá obrazovka skončí.
 - Prenosy cez 4G využívajú vlastný dátový paušál kosačky. Na strane Toolkitu žiadny limit nie je — každá dlaždica rozhoduje sama.
 
-## Rozoslanie parametrov kosenia
+## Ukladanie a odosielanie nastavení kosenia
 
-**Nastavenia → Rozoslať** (alebo globálne Uložiť v paneli kosenia bez vybraných zón): globálne parametre kosenia idú kosačkám, ktoré vyberiete — na začiatku sú vybrané všetky. **Zachovať vlastné** ponechá vlastné zóny každej kosačky na pokoji; **Prepísať zóny** zahodí každé vlastné nastavenie zón na vybraných kosačkách. Zápis každej kosačky sa spätne prečíta a potvrdí v jej protokole udalostí. Nastavenia zón sa nikdy nerozosielajú: každá kosačka má vlastné zóny na vlastnej mape.
+V režime flotily **Uložiť** bez výberu zapíše do **všetkých zón každej kosačky na mape**; pri vybraných zónach
+sa opýta **Vybrané zóny** alebo **Všetky zóny** a nastavenia každej zóny pôjdu kosačke, ktorá ju vlastní *(v2.10.3)*.
+**Nastavenia → Odoslať iným kosačkám** jedným tlačidlom, **Odoslať do všetkých zón**, pošle nastavenia kosenia zobrazené v Prehľade
+do všetkých zón kosačiek, ktoré vyberiete (na začiatku je vybraná každá kosačka). Zápis do každej kosačky sa načíta späť a
+potvrdí v jej zázname udalostí. **Kosiť** bez výberu sa stále najprv opýta, ktoré kosačky, takže môžete kosiť všetky zóny
+len jednej z nich.
 
 ## Varovania a chyby (pre každú kosačku)
 

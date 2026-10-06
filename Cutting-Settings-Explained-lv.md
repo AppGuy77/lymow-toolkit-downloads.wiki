@@ -6,8 +6,8 @@ Atveriet **Pļaušanas iestatījumi** no kartes **[Pārskata cilnē](Overview-Ta
 slīdņi (ērti telefonā), ar **reāllaika pļaušanas leņķa priekšskatījumu**, kas zīmē pļaušanas joslas uz jūsu
 zonām, kamēr velkat.
 
-Viena poga **Saglabāt visus iestatījumus** saglabā visu paneli, un jūsu izvēles tiek **atcerētas** —
-tās neatlec atpakaļ uz vecajām vērtībām un pārdzīvo jaunu pārlūkprogrammu.
+Viena poga **Saglabāt** saglabā jūsu izmaiņas, un jūsu izvēles tiek **atcerētas** —
+tās neatgriežas pie vecajām vērtībām un saglabājas arī jaunā pārlūkā.
 
 > **Nekas šeit nemaina jau notiekošu pļaušanu.** *(v1.47.1)* Pļāvējs saglabā šos
 > iestatījumus un izmanto tos no **nākamās** pļaušanas — tā mašīna darbojas, tas nav Toolkit
@@ -30,14 +30,16 @@ joslu attālumu, perimetru un šķēršļu iestatījumiem.
 iestatījums, saglabāts pļāvējā), **Globāls** (zona seko globālajam) vai **Jaukts** (atlasītās zonas atšķiras — katra patur savu,
 līdz jūs maināt šo iestatījumu). **↺ Lietot globālo** atgriež vienu atlasīto zonu iestatījumu pie globālā; pirms tam tas jautā.
 
-**Saglabājot tiek jautāts, kur izmaiņas nonāk** *(v2.8.5)*: **Atjaunināt norādītās zonas** — atlasītās zonas saņem jaunās
-vērtības kā savus pielāgotos iestatījumus; **Globāls** — tās saņem globālie iestatījumi, un KATRAS zonas pielāgotie iestatījumi
-tiek notīrīti; **Paturēt pielāgotos iestatījumus** — tās saņem globālie iestatījumi, bet katra zona patur savus. Tiek ierakstīti
-tikai tie iestatījumi, kurus mainījāt, un pļāvēja atbilde tiek nolasīta atpakaļ.
+**Saglabāšana jautā vienu lietu** *(v2.10.3)*: ja zonas ir izvēlētas — **Atlasītās zonas** (iestatījumus saņem tikai šīs zonas) vai
+**Visas zonas** (iestatījumus, ko mainījāt, saņem katra zona, arī zona, kurai bija sava vērtība kādam no tiem; tās
+pārējie savi iestatījumi paliek). Ja nekas nav izvēlēts, Saglabāt nosūta visām zonām, nejautājot. Tiek ierakstīti tikai jūsu mainītie iestatījumi,
+un pļaujmašīnas atbilde tiek nolasīta atpakaļ.
 
-**Pļaujot zonu ar pielāgotiem iestatījumiem, tiek jautāts, kā pļaut** *(v2.8.5)*: katras zonas savi iestatījumi (noklusējums),
-globālie iestatījumi (tikai šoreiz vai atjauninot globālos) vai četri parādītie **Pļāvēja iestatījumi** (tikai šoreiz,
-atjauninot globālos vai paturot pielāgotos iestatījumus).
+**Pļaušana ar nesaglabātām izmaiņām** *(v2.10.3)* jautā **Pļaut ar izmaiņām** (tikai šis pļāviens — jūsu saglabātie iestatījumi
+atgriežas pēc tā), **Pļaut kā saglabāts** (jūsu izmaiņas paliek nesaglabātas), **Saglabāt atlasītajām zonām un pļaut** (tikai ja zonas
+ir atlasītas) vai **Saglabāt visām zonām un pļaut**, un pēdējā rindā ir nosauktas zonas, kuras tiks pļautas. Saglabāšana nekad nemaina, kuras
+zonas tiek pļautas: visas zonas tiek pļautas tikai tad, ja neviena nav izvēlēta. Ja nekas nav nesaglabāts, Pļaut vienkārši jautā
+**Sākt pļaušanu?**, un katra zona tiek pļauta ar savu saglabāto iestatījumu.
 
 **Noteicošie ir pļāvēja zonu iestatījumi** *(v2.8.5)*. Toolkit un oficiālā lietotne nolasa un ieraksta to pašu
 globālo konfigurāciju un katras zonas konfigurācijas pļāvējā. Oficiālajā lietotnē veikta izmaiņa Toolkit parādās pati,
@@ -236,10 +238,10 @@ Kartes cilnē ieslēdziet **Pielāgot pļaušanas leņķa nobīdi** un izvēliet
 ieplānotām pļaušanām izmantojiet **[plānotāja](Calendar-and-Scheduling-lv)** iestatījumu **Pagriezt pļaušanas leņķi katrā reizē**
 ar vēlamo pagriezienu.
 
-**„Viena zona ir rupja, un viena ir izstādes gabals.”**
-Atlasiet rupjo zonu → iestatiet augstāku pļaušanas augstumu, Jaudīgs asmeni, platāku joslu attālumu → Saglabāt. Neatlasiet
-neko → iestatiet savus parastos iestatījumus kā globālo noklusējumu → Saglabāt (izvēlieties **Paturēt pielāgotos**, kad
-tas tiek jautāts). Abas zonas pļauj vienā gājienā, katra ar saviem iestatījumiem.
+**"Viena zona ir raupja, otra — paraugdarbs."**
+Atlasiet raupjo zonu → iestatiet lielāku pļaušanas augstumu, Power asmeņu ātrumu, platāku joslu attālumu → Saglabāt → **Atlasītās zonas**.
+Atlasiet otru zonu → iestatiet parastos iestatījumus → Saglabāt → **Atlasītās zonas**. Abas zonas tiek pļautas vienā reizē, katra ar
+savu iestatījumiem.
 
 **„Tas noskuj pie malas.”**
 Izmēģiniet **Malas sekošana: Nobīde** un mazāk perimetra apļu, un pārbaudiet pļaušanas augstumu tieši

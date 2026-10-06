@@ -50,9 +50,14 @@ El calendario lista las zonas de todos los cortacéspedes. Elija zonas de cualqu
 - **Teléfonos:** la cuadrícula es una columna en vertical y dos en horizontal; deslice para el resto. La pantalla completa es **solo horizontal**: toque ⛶ en vertical y la imagen se muestra de lado hasta que gire el teléfono; vuelva a vertical y la pantalla completa termina.
 - Las señales 4G usan el plan de datos del cortacésped. No hay límite por parte del Toolkit — cada tarjeta decide por sí misma.
 
-## Difundir parámetros de corte
+## Guardar y enviar los ajustes de corte
 
-**Ajustes → Difusión** (o un guardado global en el panel de corte sin zonas elegidas): los parámetros de corte globales van a los cortacéspedes que elija — todos están seleccionados al principio. **Conservar personalizados** deja en paz las zonas personalizadas de cada uno; **Sobrescribir zonas** elimina todo ajuste de zona personalizado en los elegidos. La escritura de cada cortacésped se relee y se confirma en su registro de eventos. Los ajustes por zona nunca se difunden: cada cortacésped tiene sus propias zonas en su propio mapa.
+En el modo flota, **Guardar** sin nada seleccionado se aplica a **todas las zonas de cada cortacésped del mapa**; con zonas seleccionadas
+pregunta **Zonas seleccionadas** o **Todas las zonas**, y los ajustes de cada zona van al cortacésped al que pertenece *(v2.10.3)*.
+**Ajustes → Enviar a otros robots** envía los ajustes de corte que se muestran en el Resumen a todas las zonas de los cortacéspedes que elijas
+(todos vienen seleccionados al principio) con un solo botón, **Enviar a todas las zonas**. La escritura en cada cortacésped se lee de vuelta y se
+confirma en su registro de eventos. **Cortar** sin nada seleccionado sigue preguntando primero qué cortacéspedes, para que puedas cortar todas las zonas de
+solo uno.
 
 ## Avisos y errores (por cortacésped)
 

@@ -248,21 +248,21 @@ potvrzení se objevují **uprostřed obrazovky**, takže se za nic nemohou schov
 
 ## Nastavení sekačky — vedle mapy ✂️
 
-Čtyři nastavení, se kterými se seká každé sekání, mají na širokém displeji vlastní sloupec **vpravo od mapy**
-(na telefonu pod ní): **Výška sekání**, **Rychlost nožů** (Eco / Standard / Power / Turbo
-jako čtyři tlačítka), **Rychlost sekání** a **Rozestup drah**. Vyberte na mapě zónu (zóny) a **Použít**
-je uloží jen pro tyto zóny; když není vybráno nic, stanou se globálním nastavením pro každou
-zónu. Použít hodnoty ze sekačky zpětně načte, než oznámí, že se uplatnily.
+Čtyři nastavení, kterými se každé sekání provádí, jsou ve vlastním sloupci **vpravo od mapy** na
+širokém displeji (pod ní na telefonu): **Výška sekání**, **Rychlost nožů** (Eco / Standard / Power / Turbo
+jako čtyři tlačítka), **Rychlost sekání** a **Rozestup drah**. **Uložit** se zeptá na **Vybrané zóny** nebo **Všechny zóny**,
+pokud jsou zóny vybrané; bez výběru uloží do všech zón *(v2.10.3)*. Hodnoty si přečte zpět ze
+sekačky, než oznámí, že se ujaly.
 
 ## Nastavení sekání ✂️
 
-Rámeček **Sekání a plánování** — na širokém displeji pod mapou, na telefonu za Nastavením sekačky —
-obsahuje tlačítko **Parametry sekání**, **Naplánovat sekání**, **Vícenásobné sekání (dohánění)** a **Upravovat posun
-úhlu sekání**. Parametry sekání otevřou vše ostatní o tom, *jak* seká, ve čtyřech skupinách, které se rozbalují
-nebo sbalují pomocí ▸ vedle názvu — **Vzor sekání** (vzor, úhel,
-pořadí sekání, živý náhled pruhů), **Překážky**, **Obvod** (obvodové průjezdy a směr) a
-**Nastavení průjezdů**. Každá skupina si na tomto zařízení pamatuje, zda jste ji nechali otevřenou. Jediné
-tlačítko **Uložit všechna nastavení** uloží všechno najednou a sekačka je použije od vašeho příštího sekání.
+Rámeček **Sekání a plánování** — pod mapou na širokém displeji, na telefonu za Nastavením sekačky —
+obsahuje tlačítko **Parametry sekání**, **Naplánovat sekání**, **Vícenásobné sekání (dohánění)** a **Upravovat posun úhlu
+sekání**. Parametry sekání otevřou vše ostatní o tom, *jak* seká, ve čtyřech skupinách, které se rozbalují
+a sbalují pomocí ▸ vedle jejich názvů — **Vzor sekání** (vzor, úhel,
+pořadí sekání, živý náhled pruhů), **Překážky**, **Obvod** (okrajová kola a směr) a
+**Nastavení průjezdů**. Každá skupina si na tomto zařízení pamatuje, zda jste ji nechali otevřenou. Jedno
+tlačítko **Uložit** ponechá, co jste změnili, a sekačka to použije od příštího sekání.
 
 Existuje jedno pravidlo, které rozhoduje, zda se nastavení uloží pro konkrétní zóny, nebo pro vše,
 a než cokoli změníte, vyplatí se mu porozumět:

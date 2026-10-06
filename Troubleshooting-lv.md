@@ -393,10 +393,9 @@ Ja failu nevar nolasīt, Toolkit to pasaka, nevis klusām ignorē.
 
 - **Kartes iestatījumiem vajadzīgs dīkstāvē esošs pļāvējs.** Pļaušanas leņķis, joslu attālums, pļaušanas secība, perimetra apļi un
   līdzīgi tiek ierakstīti kartē, un pļāvējs tobrīd nedrīkst pļaut.
-- **Pārbaudiet zonu noteikumu.** Nekas nav atlasīts = **globālie**. Atlasītas zonas = tikai vērtības,
-  kas atšķiras no globālajām, kļūst par **šo zonu** pielāgotajiem iestatījumiem. Ja iestatījums šķietami
-  „atgriežas”, iespējams, skatāties citu tvērumu nekā saglabājāt, vai globālā saglabāšana izvēlējās
-  **Pārrakstīt zonas**. Skatiet **[Pļaušanas iestatījumi](Cutting-Settings-Explained-lv)**.
+- **Pārbaudiet, kur saglabājāt.** Nekas nav izvēlēts = **visas zonas**. Ja zonas ir izvēlētas, Saglabāt jautā
+  **Atlasītās zonas** (tikai šīs zonas) vai **Visas zonas** (katra zona). Ja iestatījums šķiet "atgriežamies",
+  iespējams, skatāties citu zonu, nekā saglabājāt. Skatiet **[Pļaušanas iestatījumi](Cutting-Settings-Explained-lv)**.
 - **Zonu iestatījumi tiek glabāti pļāvējā**, tāpēc tie saglabājas neatkarīgi no tā, vai Toolkit
   darbojas. **Map config scan** (Iestatījumi → Papildu) katrai zonai uzskaita, ko tā glabā pati
   un ar ko tā pļaus.

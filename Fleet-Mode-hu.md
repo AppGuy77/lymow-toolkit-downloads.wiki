@@ -55,9 +55,13 @@ A naptár minden fűnyíró zónáit felsorolja. Válasszon zónákat bármelyik
 - **Telefonok:** a rács állóban egy, fekvőben két oszlop; a többihez lapozzon. A teljes képernyő **csak fekvőben** van: koppintson a ⛶-re állóban, és a kép oldalt jelenik meg, amíg el nem forgatja a telefont; forgassa vissza állóba, és a teljes képernyő véget ér.
 - A 4G-képek a fűnyíró saját adatcsomagját használják. Az eszköztár oldalán nincs korlát — minden csempe maga dönt.
 
-## Vágási paraméterek küldése
+## A vágási beállítások mentése és küldése
 
-**Beállítások → Küldés** (vagy egy globális Mentés a vágási panelen kiválasztott zónák nélkül): a globális vágási paraméterek a kiválasztott fűnyíróknak mennek — kezdetben minden fűnyíró ki van választva. Az **Egyéni megtartása** békén hagyja minden fűnyíró egyéni zónáit; a **Zónák felülírása** eldobja a kiválasztott fűnyírók minden egyéni zónabeállítását. Minden fűnyíró írását visszaolvassa és megerősíti az eseménynaplójában. A zónabeállításokat sosem küldi el: minden fűnyírónak saját zónái vannak a saját térképén.
+Flottamódban a **Mentés**, ha nincs semmi kijelölve, **a térképen lévő minden fűnyíró összes zónájába** kerül; ha vannak kijelölt zónák,
+a program rákérdez: **Kijelölt zónák** vagy **Minden zóna**, és minden zóna beállításai azt a fűnyírót kapják, amelyikhez a zóna tartozik *(v2.10.3)*.
+A **Beállítások → Küldés más fűnyíróknak** az Áttekintésben látható vágási beállításokat egyetlen gombbal, a **Küldés az összes zónába** gombbal elküldi a kiválasztott fűnyírók összes zónájába
+(kezdetben minden fűnyíró ki van választva). Minden fűnyíró írását visszaolvassa, és megerősíti az eseménynaplóban. A **Nyírás**, ha nincs semmi kijelölve,
+még mindig először megkérdezi, mely fűnyírók nyírjanak, így akár csak egyetlen fűnyíró összes zónáját is nyírathatja.
 
 ## Figyelmeztetések és hibák (fűnyírónként)
 

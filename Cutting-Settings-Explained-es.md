@@ -6,8 +6,8 @@ Abre **Ajustes de corte** desde el mapa en la **[pestaña Resumen](Overview-Tab-
 deslizadores (cómodos en el móvil), con una **vista previa en vivo del ángulo de corte** que dibuja las franjas de corte en tus
 zonas mientras arrastras.
 
-Un único botón **Guardar todos los ajustes** guarda todo el panel, y tus elecciones se **recuerdan**:
-no vuelven a valores antiguos y sobreviven a un navegador nuevo.
+Un solo botón **Guardar** guarda lo que cambiaste, y tus elecciones se **recuerdan** —
+no vuelven a los valores antiguos y sobreviven a un navegador nuevo.
 
 > **Nada de aquí cambia un corte que ya está en marcha.** *(v1.47.1)* El robot guarda estos
 > ajustes y los usa a partir del **siguiente** corte: así funciona la máquina, no es una limitación
@@ -30,14 +30,16 @@ separación, perímetro y ajustes de obstáculos.
 el robot), **Global** (la zona sigue al global) o **Mixto** (las zonas seleccionadas difieren — cada una conserva el suyo hasta que
 cambies ese ajuste). **↺ Usar global** devuelve un ajuste de las zonas seleccionadas al global; antes te pregunta.
 
-**Guardar te pregunta adónde va el cambio** *(v2.8.5)*: **Actualizar zonas indicadas** — las zonas seleccionadas reciben los nuevos valores como
-sus ajustes personalizados; **Global** — el global los recibe y se borran los ajustes personalizados de TODAS las zonas; **Mantener personalizados** — el global
-los recibe y cada zona conserva los suyos. Solo se escriben los ajustes que cambiaste, y se vuelve a leer la
-respuesta del robot.
+**Guardar pregunta una sola cosa** *(v2.10.3)*: con zonas seleccionadas — **Zonas seleccionadas** (solo esas zonas reciben los ajustes) o
+**Todas las zonas** (todas las zonas reciben los ajustes que cambiaste, incluida una zona que tenía su propio valor para alguno de ellos; sus
+otros ajustes propios se quedan). Con nada seleccionado, Guardar va a todas las zonas sin preguntar. Solo se escriben los ajustes
+que cambiaste, y la respuesta del cortacésped se lee de vuelta.
 
-**Cortar una zona personalizada te pregunta cómo cortar** *(v2.8.5)*: con los ajustes propios de cada zona (lo predeterminado), con los Ajustes globales
-(solo esta vez, o actualizando el global) o con los cuatro **Ajustes del robot** que se muestran (solo esta vez, actualizando el global o manteniendo
-los ajustes personalizados).
+**Cortar con cambios sin guardar** *(v2.10.3)* pregunta **Cortar con los cambios** (solo este corte — tus ajustes guardados
+vuelven después), **Cortar como está guardado** (tus cambios siguen sin guardar), **Guardar en zonas seleccionadas y cortar** (solo con zonas
+seleccionadas) o **Guardar en todas las zonas y cortar**, y la última línea nombra las zonas que cortará. Guardar nunca cambia qué
+zonas se cortan: se cortan todas las zonas solo cuando no hay ninguna seleccionada. Sin nada sin guardar, Cortar simplemente pregunta
+**¿Empezar a cortar?** y cada zona corta con sus ajustes guardados.
 
 **Los ajustes de zona del robot son la única fuente de verdad** *(v2.8.5)*. El Toolkit y la aplicación oficial leen y escriben la misma
 configuración global y las mismas configuraciones por zona del robot. Un cambio hecho en la aplicación oficial aparece por sí solo en el Toolkit la
@@ -236,10 +238,10 @@ Activa **Ajustar el desplazamiento del ángulo de corte** en la pestaña Mapa y 
 cortes programados, usa en el **[programador](Calendar-and-Scheduling-es)** la opción **Girar el ángulo de corte en cada ejecución**
 con la rotación que quieras.
 
-**«Una zona es basta y otra es una joya.»**
-Selecciona la zona basta → pon una altura de corte mayor, cuchillas a Potencia, separación más ancha → Guardar. No selecciones
-nada → pon tus ajustes normales como valor global por defecto → Guardar (elige **Mantener personalizados** cuando
-te pregunte). Ambas zonas se cortan en una ejecución, cada una con sus propios ajustes.
+**"Una zona está descuidada y otra es de exhibición."**
+Selecciona la zona descuidada → fija una altura de corte mayor, cuchillas en Potencia, separación más ancha → Guardar → **Zonas seleccionadas**.
+Selecciona la otra zona → fija tus ajustes normales → Guardar → **Zonas seleccionadas**. Las dos zonas se cortan en una sola pasada, cada una con
+sus propios ajustes.
 
 **«Rasura cerca del borde.»**
 Prueba **Seguimiento del borde: Desplazamiento** y menos vueltas perimetrales, y comprueba la altura de corte en esa zona

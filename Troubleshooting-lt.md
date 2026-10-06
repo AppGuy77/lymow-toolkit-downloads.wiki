@@ -395,10 +395,9 @@ Jei failo nepavyksta perskaityti, Toolkit apie tai praneša, o ne tyliai jį ign
 
 - **Žemėlapio nustatymams reikia laukiančios vejapjovės.** Pjovimo kampas, juostų tarpas, pjovimo tvarka, perimetro ratai ir
   panašūs nustatymai įrašomi į žemėlapį, o vejapjovė tuo metu neturi pjauti.
-- **Patikrinkite zonų taisyklę.** Nieko nepasirinkta = **bendrieji**. Pasirinktos zonos = tik reikšmės,
-  kurios skiriasi nuo bendrųjų, tampa **tų zonų** individualiais nustatymais. Jei atrodo, kad nustatymas
-  „grįžta atgal“, galbūt žiūrite į kitą apimtį nei išsaugojote, arba išsaugant bendruosius buvo pasirinkta
-  **Perrašyti zonas**. Žr. **[Pjovimo nustatymai](Cutting-Settings-Explained-lt)**.
+- **Patikrinkite, kur išsaugojote.** Nieko nepasirinkta = **visos zonos**. Pasirinkus zonas Išsaugoti klausia
+  **Pasirinktos zonos** (tik tos zonos) arba **Visos zonos** (kiekviena zona). Jei atrodo, kad nustatymas „grįžta atgal“,
+  galbūt žiūrite į kitą zoną nei tą, kurią išsaugojote. Žr. **[Pjovimo nustatymai](Cutting-Settings-Explained-lt)**.
 - **Individualūs zonų nustatymai saugomi vejapjovėje**, todėl jie galioja nepriklausomai nuo to, ar Toolkit
   veikia. **Map config scan** (Nustatymai → Išplėstinis) kiekvienai zonai parodo, ką ji saugo
   pati ir su kuo pjaus.

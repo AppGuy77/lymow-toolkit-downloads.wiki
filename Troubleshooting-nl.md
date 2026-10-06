@@ -393,10 +393,9 @@ Als het bestand niet gelezen kan worden, zegt de Toolkit dat in plaats van het s
 
 - **Kaartinstellingen vereisen een inactieve maaier.** Maaihoek, baanafstand, maaivolgorde, randrondes en
   dergelijke worden in de kaart geschreven, en de maaier mag dan niet aan het maaien zijn.
-- **Controleer de per-zone-regel.** Niets geselecteerd = **globaal**. Zones geselecteerd = alleen de waarden
-  die afwijken van de globale instelling worden de aangepaste instellingen van **die zones**. Als een instelling lijkt
-  "terug te springen", kijk je misschien naar een ander bereik dan je hebt opgeslagen, of heeft een globale opslag
-  **Zones overschrijven** gekozen. Zie **[Maai-instellingen](Cutting-Settings-Explained-nl)**.
+- **Controleer waar je hebt opgeslagen.** Niets geselecteerd = **alle zones**. Zones geselecteerd = Opslaan vraagt
+  **Geselecteerde zones** (alleen die zones) of **Alle zones** (elke zone). Als een instelling lijkt te "terugspringen",
+  kijk je misschien naar een andere zone dan die je hebt opgeslagen. Zie **[Maai-instellingen](Cutting-Settings-Explained-nl)**.
 - **Instellingen per zone staan op de maaier**, dus ze blijven staan of de Toolkit nu draait
   of niet. **Kaartconfiguratie scannen** (Instellingen → Geavanceerd) toont voor elke zone wat ze zelf
   opslaat en waarmee ze gaat maaien.

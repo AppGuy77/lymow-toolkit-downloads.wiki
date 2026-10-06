@@ -6,8 +6,8 @@ Apri **Impostazioni di taglio** dalla mappa nella scheda **[Panoramica](Overview
 cursori (comodo sul telefono), con un'**anteprima dal vivo dell'angolo di taglio** che disegna le strisce
 sulle tue zone mentre trascini.
 
-Un solo pulsante **Salva tutte le impostazioni** salva l'intero pannello, e le tue scelte vengono **ricordate** —
-non tornano ai valori vecchi e sopravvivono anche a un browser nuovo.
+Un solo pulsante **Salva** salva ciò che hai cambiato, e le tue scelte vengono **ricordate** —
+non tornano ai vecchi valori, e sopravvivono a un browser nuovo.
 
 > **Nulla di ciò che c'è qui cambia un taglio già in corso.** *(v1.47.1)* Il robot memorizza queste
 > impostazioni e le usa dal **prossimo** taglio — è così che funziona la macchina, non un limite del
@@ -31,14 +31,16 @@ zona, salvata sul robot), **Globale** (la zona segue il globale) o **Misto** (le
 la propria finché non cambi quell'impostazione). **↺ Usa globale** riporta un'impostazione delle zone selezionate al globale;
 prima chiede conferma.
 
-**Il salvataggio chiede dove va la modifica** *(v2.8.5)*: **Aggiorna le zone selezionate** — le zone selezionate ricevono i
-nuovi valori come impostazioni personalizzate; **Globale** — li riceve il globale e le impostazioni personalizzate di OGNI zona
-vengono cancellate; **Mantieni personalizzate** — li riceve il globale, e ogni zona conserva le proprie. Vengono scritte solo le
-impostazioni che hai cambiato, e la risposta del robot viene riletta.
+**Salva chiede una cosa sola** *(v2.10.3)*: con delle zone selezionate — **Zone selezionate** (solo quelle zone ricevono le impostazioni) o
+**Tutte le zone** (ogni zona riceve le impostazioni che hai cambiato, anche una zona che aveva un proprio valore per una di esse; le sue
+altre impostazioni restano). Con nulla selezionato, Salva va a tutte le zone senza chiedere. Vengono scritte solo le impostazioni che hai cambiato,
+e la risposta del robot viene riletta.
 
-**Tagliare una zona personalizzata chiede come tagliare** *(v2.8.5)*: con le impostazioni di ogni zona (la scelta predefinita),
-con le impostazioni globali (solo questa volta, oppure aggiornando il globale) o con le quattro **Impostazioni del robot**
-mostrate (solo questa volta, aggiornando il globale, oppure mantenendo le impostazioni personalizzate).
+**Tagliare con modifiche non salvate** *(v2.10.3)* chiede **Taglia con le modifiche** (solo questo taglio — le impostazioni salvate
+tornano dopo), **Taglia come salvato** (le tue modifiche restano non salvate), **Salva nelle zone selezionate e taglia** (solo con delle zone
+selezionate) o **Salva in tutte le zone e taglia**, e l'ultima riga nomina le zone che taglierà. Un salvataggio non cambia mai quali
+zone vengono tagliate: tutte le zone vengono tagliate solo quando nessuna è selezionata. Con nulla di non salvato, Taglia chiede semplicemente
+**Avviare il taglio?** e ogni zona taglia con le sue impostazioni salvate.
 
 **Fanno fede le impostazioni delle zone sul robot** *(v2.8.5)*. Il Toolkit e l'app ufficiale leggono e scrivono la stessa
 configurazione globale e le stesse configurazioni per zona sul robot. Una modifica fatta nell'app ufficiale compare da sola nel
@@ -238,10 +240,10 @@ Attiva **Regola lo scostamento dell'angolo di taglio** nella scheda Mappa e sceg
 tagli programmati, usa nella **[programmazione](Calendar-and-Scheduling-it)** l'opzione **Ruota l'angolo di taglio a ogni sessione**
 con la rotazione che vuoi.
 
-**«Una zona è grezza e l'altra è da esposizione.»**
-Seleziona la zona grezza → imposta un'altezza di taglio maggiore, lame Power, distanza più larga → Salva. Seleziona
-nulla → imposta le tue impostazioni normali come predefinite globali → Salva (scegli **Mantieni personalizzate** quando
-te lo chiede). Entrambe le zone vengono tagliate in un'unica sessione, ognuna con le proprie impostazioni.
+**"Una zona è trascurata e una è il fiore all'occhiello."**
+Seleziona la zona trascurata → imposta un'altezza di taglio più alta, lame Power, distanza più ampia → Salva → **Zone selezionate**.
+Seleziona l'altra zona → imposta le tue impostazioni normali → Salva → **Zone selezionate**. Entrambe le zone vengono tagliate in un'unica sessione, ciascuna con
+le proprie impostazioni.
 
 **«Rapa l'erba vicino al bordo.»**
 Prova **Segui il bordo: Offset** e meno giri perimetrali, e controlla l'altezza di taglio proprio in quella

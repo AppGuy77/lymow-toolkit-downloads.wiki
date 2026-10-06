@@ -50,9 +50,14 @@ Kalenteri listaa jokaisen leikkurin alueet. Valitse alueita miltä tahansa leikk
 - **Puhelimet:** ruudukko on pystyssä yksi sarake ja vaakasuunnassa kaksi; pyyhkäise loput. Koko näyttö on **vain vaakasuunnassa**: napauta ⛶ pystyasennossa, niin kuva näytetään sivuttain, kunnes käännät puhelimen; käännä takaisin pystyyn, niin koko näyttö päättyy.
 - 4G-syötteet käyttävät leikkurin omaa dataliittymää. Toolkitin puolella ei ole rajaa — jokainen ruutu päättää itse.
 
-## Leikkuuparametrien lähetys
+## Leikkuuasetusten tallentaminen ja lähettäminen
 
-**Asetukset → Lähetys** (tai yleinen Tallenna leikkuupaneelissa ilman valittuja alueita): yleiset leikkuuparametrit menevät valitsemillesi leikkureille — aluksi kaikki leikkurit ovat valittuina. **Säilytä mukautetut** jättää jokaisen leikkurin mukautetut alueet rauhaan; **Korvaa alueet** poistaa jokaisen mukautetun alueasetuksen valituilta leikkureilta. Jokaisen leikkurin kirjoitus luetaan takaisin ja vahvistetaan sen tapahtumalokissa. Aluekohtaisia asetuksia ei koskaan lähetetä: jokaisella leikkurilla on omat alueensa omalla kartallaan.
+Laivastotilassa **Tallenna** ilman valintaa tallentaa **kaikille kartalla olevien kaikkien leikkureiden alueille**; kun alueita on valittu,
+se kysyy **Valitut alueet** tai **Kaikki alueet**, ja kunkin alueen asetukset menevät leikkurille, joka omistaa sen *(v2.10.3)*.
+**Asetukset → Lähetä muille leikkureille** lähettää Yleiskatsauksessa näkyvät leikkuuasetukset valitsemiesi leikkureiden kaikille alueille
+(aluksi kaikki leikkurit on valittu) yhdellä painikkeella, **Lähetä kaikille alueille**. Jokaisen leikkurin kirjoitus luetaan takaisin ja
+vahvistetaan sen tapahtumalokissa. **Leikkaa** ilman valintaa kysyy edelleen ensin, mitkä leikkurit leikkaavat, joten voit leikata kaikki alueet
+vain yhdellä.
 
 ## Varoitukset ja virheet (leikkurikohtaisesti)
 

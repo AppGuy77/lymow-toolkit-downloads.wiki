@@ -253,21 +253,21 @@ confirmações aparecem no **centro do ecrã** para que não se possam esconder 
 
 ## Definições do robô — ao lado do mapa ✂️
 
-As quatro definições com que cada corte é feito ficam na sua própria coluna **à direita do mapa** num
-ecrã largo (por baixo dele num telemóvel): **Altura de corte**, **Velocidade das lâminas** (Eco / Normal / Potente / Turbo
-como quatro botões), **Velocidade de corte** e **Espaçamento das passagens**. Selecione uma ou mais zonas no mapa e **Aplicar**
-guarda-as só para essas zonas; sem nada selecionado tornam-se a definição global para todas as
-zonas. Aplicar lê os valores de volta do robô antes de dizer que foram aceites.
+As quatro definições com que cada corte é feito ficam na sua própria coluna **à direita do mapa** num ecrã
+largo (por baixo dele num telemóvel): **Altura de corte**, **Velocidade das lâminas** (Eco / Normal / Potente / Turbo
+como quatro botões), **Velocidade de corte** e **Espaçamento das passagens**. **Guardar** pergunta **Zonas selecionadas** ou **Todas as zonas**
+quando há zonas selecionadas; com nada selecionado guarda em todas as zonas *(v2.10.3)*. Lê os valores de volta do
+robô antes de dizer que foram aplicados.
 
 ## Definições de corte ✂️
 
-A caixa **Corte e agendamento** — por baixo do mapa num ecrã largo, a seguir a Definições do robô num telemóvel —
-tem o botão **Parâmetros de corte**, **Agendar um corte**, **Várias passagens (recuperação)** e **Ajustar o desvio do ângulo
-de corte**. Parâmetros de corte abre tudo o resto sobre *como* corta, em quatro grupos que se abrem
-ou recolhem com o ▸ ao lado dos seus nomes — **Padrão de corte** (padrão, ângulo,
-ordem de corte, pré-visualização das faixas em direto), **Obstáculos**, **Perímetro** (voltas de contorno e direção) e
-**Definições dos corredores**. Cada grupo lembra-se se o deixou aberto, neste dispositivo. Um único botão
-**Guardar todas as definições** guarda tudo, e o robô passa a usá-las a partir do seu próximo corte.
+A caixa **Corte e agendamento** — por baixo do mapa num ecrã largo, depois das definições do robô num telemóvel —
+contém o botão **Parâmetros de corte**, **Agendar um corte**, **Várias passagens (recuperação)** e **Ajustar o desvio do ângulo
+de corte**. Os parâmetros de corte abrem tudo o resto sobre *como* corta, em quatro grupos que se
+abrem ou fecham com o ▸ junto aos nomes — **Padrão de corte** (padrão, ângulo,
+ordem de corte, pré-visualização das faixas em direto), **Obstáculos**, **Perímetro** (voltas de bordo e direção) e
+**Definições dos corredores**. Cada grupo lembra-se se o deixou aberto, neste dispositivo. Um só
+botão **Guardar** mantém o que alterou, e o robô usa-o a partir do próximo corte.
 
 Há uma regra que decide se uma definição é guardada em zonas específicas ou em tudo, e vale a pena
 percebê-la antes de alterar seja o que for:

@@ -80,13 +80,14 @@ zonas“ kiekvienam vietos robotui. Tvarkaraštis saugomas kiekvienam robotui (p
   vertikaliai, viso ekrano režimas baigiasi.
 - 4G srautai naudoja paties roboto duomenų planą. Toolkit pusėje apribojimo nėra – kiekviena plytelė sprendžia pati.
 
-## Pjovimo parametrų transliavimas
+## Pjovimo nustatymų išsaugojimas ir siuntimas
 
-**Nustatymai → Transliuoti** (arba visuotinis Išsaugoti pjovimo skydelyje be pasirinktų zonų): visuotiniai pjovimo
-parametrai siunčiami jūsų pasirinktiems robotams – pradžioje pasirinkti visi robotai. **Palikti pritaikytus** nekeičia kiekvieno
-roboto pritaikytų zonų; **Perrašyti zonas** panaikina visus pritaikytus zonų nustatymus pasirinktuose robotuose. Kiekvieno
-roboto įrašymas perskaitomas ir patvirtinamas jo įvykių žurnale. Atskirų zonų nustatymai niekada netransliuojami: kiekvienas robotas turi
-savo zonas savo žemėlapyje.
+Fleet Mode režimu **Išsaugoti**, kai nieko nepasirinkta, taikoma **visoms kiekvienos žemėlapyje esančios vejapjovės zonoms**; pasirinkus zonas
+klausiama **Pasirinktos zonos** arba **Visos zonos**, o kiekvienos zonos nustatymai siunčiami ją valdančiai vejapjovei *(v2.10.3)*.
+**Nustatymai → Siųsti kitoms vejapjovėms** vienu mygtuku **Siųsti visoms zonoms** nusiunčia Apžvalgoje rodomus pjovimo nustatymus visoms jūsų pasirinktų vejapjovių zonoms
+(iš pradžių pasirinktos visos vejapjovės). Kiekvienos vejapjovės įrašymas perskaitomas atgal ir
+patvirtinamas jos įvykių žurnale. **Pjauti**, kai nieko nepasirinkta, vis tiek pirmiausia klausia, kurios vejapjovės, todėl galite nupjauti visas zonas
+tik vienos vejapjovės.
 
 ## Įspėjimai ir klaidos (kiekvienam robotui)
 

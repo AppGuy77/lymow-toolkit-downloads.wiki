@@ -50,9 +50,14 @@ Le calendrier liste les zones de chaque tondeuse. Choisissez des zones de n'impo
 - **Téléphones :** la grille est en une colonne à la verticale et deux à l'horizontale ; faites défiler pour le reste. Le plein écran est **horizontal uniquement** : touchez ⛶ à la verticale et l'image est présentée de côté jusqu'à ce que vous tourniez le téléphone ; revenez à la verticale et le plein écran se termine.
 - Les flux 4G utilisent le forfait de données de la tondeuse. Aucune limite côté Toolkit — chaque tuile décide pour elle-même.
 
-## Diffuser les paramètres de coupe
+## Enregistrement et envoi des réglages de coupe
 
-**Paramètres → Diffusion** (ou un enregistrement global dans le panneau de coupe sans zone choisie) : les paramètres de coupe globaux vont aux tondeuses que vous choisissez — toutes sont sélectionnées au départ. **Conserver personnalisé** laisse tranquilles les zones personnalisées de chaque tondeuse ; **Remplacer les zones** supprime tout réglage de zone personnalisé sur les tondeuses choisies. L'écriture de chaque tondeuse est relue et confirmée dans son journal des événements. Les réglages par zone ne sont jamais diffusés : chaque tondeuse a ses propres zones sur sa propre carte.
+En mode flotte, **Enregistrer** sans sélection s'applique à **toutes les zones de chaque tondeuse de la carte** ; avec des zones sélectionnées,
+il demande **Zones sélectionnées** ou **Toutes les zones**, et les réglages de chaque zone vont à la tondeuse qui la possède *(v2.10.3)*.
+**Réglages → Envoyer aux autres tondeuses** envoie les réglages de coupe affichés dans Aperçu à toutes les zones des tondeuses que vous choisissez
+(toutes sont sélectionnées au départ) avec un seul bouton, **Envoyer à toutes les zones**. L'écriture sur chaque tondeuse est relue et
+confirmée dans son journal des événements. **Tondre** sans sélection demande toujours d'abord quelles tondeuses, afin que vous puissiez tondre toutes les zones d'une
+seule.
 
 ## Avertissements et erreurs (par tondeuse)
 

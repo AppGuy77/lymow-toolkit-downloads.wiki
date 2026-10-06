@@ -186,20 +186,19 @@ Iga oluline toiming (Alusta, Tühista, Laadimisjaama) küsib enne kiiret kinnitu
 
 ## Niiduki seaded — kaardi kõrval ✂️
 
-Neli seadet, millega iga niitmine tehakse, asuvad laial ekraanil omaette veerus **kaardist paremal** (telefonis
-selle all): **Lõikekõrgus**, **Terade kiirus** (Eco / Standard / Power / Turbo nelja nupuna), **Niitmiskiirus**
-ja **Radade vahe**. Vali kaardil tsoon(id) ja **Rakenda** salvestab need ainult nende tsoonide jaoks; kui midagi
-valitud pole, saab neist iga tsooni globaalne seade. Rakenda loeb väärtused enne kinnitamist niidukist tagasi.
+Neli seadistust, millega iga niitmine tehakse, asuvad oma veerus **kaardist paremal** laial ekraanil (telefonis selle all): **Lõikekõrgus**, **Terade kiirus** (Eco / Standard / Power / Turbo
+neljal nupul), **Niitmiskiirus** ja **Radade vahe**. **Salvesta** küsib **Valitud tsoonid** või **Kõik tsoonid**,
+kui tsoonid on valitud; ilma valikuta salvestab see kõigile tsoonidele *(v2.10.3)*. See loeb väärtused niidukist tagasi,
+enne kui ütleb, et need rakendusid.
 
 ## Niitmise seaded ✂️
 
-Kast **Lõikamine ja ajastamine** — laial ekraanil kaardi all, telefonis pärast Niiduki seadeid — sisaldab nuppu
-**Lõikeparameetrid**, **Ajasta niitmine**, **Mitmekordne niitmine (järelejõudmine)** ja **Reguleeri niitmisnurga
-nihet**. Lõikeparameetrid avab kõik muu selle kohta, *kuidas* ta niidab, neljas rühmas, mis voltuvad lahti või
-kokku nime kõrval oleva ▸ abil — **Lõikemuster** (muster, nurk, niitmise järjekord, ribade elav eelvaade),
-**Takistused**, **Perimeeter** (servaringid ja suund) ja **Koridori seaded**. Iga rühm jätab selles seadmes
-meelde, kas jätsid ta lahti. Üks nupp **Salvesta kõik seaded** salvestab kõik korraga ja niiduk kasutab neid
-alates sinu järgmisest niitmisest.
+Kast **Niitmine ja ajastamine** — laial ekraanil kaardi all, telefonis pärast Niiduki seadeid —
+sisaldab nuppe **Lõikeparameetrid**, **Ajasta niitmine**, **Mitmekordne niitmine (järeleaitamine)** ja **Kohanda lõikenurga nihet**. Lõikeparameetrid avab kõik muu selle kohta, *kuidas* see niidab, neljas rühmas, mis
+käivad lahti ja kinni nende nimede kõrval oleva ▸ abil — **Niitmismuster** (muster, nurk,
+niitmisjärjekord, otseeelvaade triipudest), **Takistused**, **Perimeeter** (servaringid ja suund) ja
+**Koridori seaded**. Iga rühm jätab meelde, kas jätsid selle lahti, selles seadmes. Üks
+**Salvesta** nupp säilitab sinu muudatused ja niiduk kasutab neid alates järgmisest niitmisest.
 
 On üks reegel, mis otsustab, kas seade salvestub kindlatesse tsoonidesse või kõigisse, ja seda tasub mõista, enne kui midagi muudad:
 

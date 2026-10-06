@@ -50,9 +50,14 @@ Kalender loetleb iga niiduki tsoonid. Vali tsoone mis tahes niidukilt — iga ni
 - **Telefonid:** ruudustik on püstiasendis üks veerg ja rõhtasendis kaks; ülejäänu jaoks keri. Täisekraan on **ainult rõhtasendis**: puuduta ⛶ püstiasendis ja pilt kuvatakse külili, kuni pöörad telefoni; pööra tagasi püsti ja täisekraan lõpeb.
 - 4G-vood kasutavad niiduki enda andmepaketti. Tööriistakomplekti poolel piirangut pole — iga paan otsustab ise.
 
-## Niitmisparameetrite saatmine
+## Lõikeseadete salvestamine ja saatmine
 
-**Seaded → Saada** (või üldine Salvesta niitmispaneelis ilma valitud tsoonideta): üldised niitmisparameetrid lähevad valitud niidukitele — alguses on kõik niidukid valitud. **Säilita kohandatud** jätab iga niiduki kohandatud tsoonid rahule; **Kirjuta tsoonid üle** kustutab valitud niidukite iga kohandatud tsooniseade. Iga niiduki kirjutus loetakse tagasi ja kinnitatakse tema sündmuste logis. Tsooniseadeid ei saadeta kunagi: igal niidukil on oma tsoonid oma kaardil.
+Fleet Mode'is läheb **Salvesta** ilma valikuta **kaardil olevate kõigi niidukite kõigile tsoonidele**; kui tsoonid on valitud,
+küsib see **Valitud tsoonid** või **Kõik tsoonid** ning iga tsooni seaded lähevad niidukile, kellele see kuulub *(v2.10.3)*.
+**Seaded → Saada teistele niidukitele** saadab Ülevaates näidatud lõikeseaded ühe nupuga **Saada kõigile tsoonidele**
+sinu valitud niidukite kõigile tsoonidele (alguses on kõik niidukid valitud). Iga niiduki kirjutus loetakse tagasi ja
+kinnitatakse tema sündmuste logis. **Niida** ilma valikuta küsib endiselt kõigepealt, millised niidukid, nii et saad
+niita ainult ühe niiduki kõiki tsoone.
 
 ## Hoiatused ja vead (niiduki kaupa)
 

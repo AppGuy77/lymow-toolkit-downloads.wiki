@@ -6,8 +6,8 @@ Avaa **Leikkuuasetukset** kartalta **[Yleiskuva-välilehdellä](Overview-Tab-fi)
 liukusäätimillä (helppo puhelimella), ja **reaaliaikainen leikkuukulman esikatselu** piirtää leikkuuraidat
 alueillesi samalla kun vedät.
 
-Yksi **Tallenna kaikki asetukset** -painike tallentaa koko paneelin, ja valintasi **muistetaan** —
-ne eivät palaa vanhoihin arvoihin, ja ne säilyvät myös uudessa selaimessa.
+Yksi **Tallenna**-painike tallentaa muutoksesi, ja valintasi **muistetaan** —
+ne eivät palaa vanhoihin arvoihin, ja ne säilyvät tuoreessa selaimessa.
 
 > **Mikään täällä ei muuta jo käynnissä olevaa leikkuuta.** *(v1.47.1)* Leikkuri tallentaa nämä
 > asetukset ja käyttää niitä **seuraavasta** leikkuusta alkaen — näin kone toimii, ei Toolkitin
@@ -30,14 +30,16 @@ linjavälin, reunan ja esteasetukset.
 tallennettu leikkuriin), **Yleinen** (alue seuraa yleistä) tai **Vaihtelee** (valitut alueet eroavat toisistaan — kukin säilyttää
 omansa, kunnes muutat kyseistä asetusta). **↺ Käytä yleistä** palauttaa valittujen alueiden yhden asetuksen yleiseen; se kysyy ensin.
 
-**Tallennus kysyy, minne muutos menee** *(v2.8.5)*: **Päivitä valitut alueet** — valitut alueet saavat uudet arvot
-mukautetuiksi asetuksikseen; **Yleinen** — yleiset asetukset saavat ne, ja JOKAISEN alueen mukautetut asetukset poistetaan;
-**Säilytä mukautetut asetukset** — yleiset asetukset saavat ne, ja jokainen alue säilyttää omansa. Vain muuttamasi asetukset
+**Tallenna kysyy yhden asian** *(v2.10.3)*: kun alueita on valittu — **Valitut alueet** (vain nämä alueet saavat asetukset) tai
+**Kaikki alueet** (jokainen alue saa muuttamasi asetukset, myös alue, jolla oli oma arvo jollekin niistä; sen
+muut omat asetukset säilyvät). Ilman valintaa Tallenna menee kaikille alueille kysymättä. Vain muuttamasi asetukset
 kirjoitetaan, ja leikkurin vastaus luetaan takaisin.
 
-**Mukautetun alueen leikkuu kysyy, miten leikataan** *(v2.8.5)*: kunkin alueen omat asetukset (oletus), yleiset asetukset
-(vain tämän kerran tai päivitä yleiset) tai näytetyt neljä **Leikkurin asetukset** -arvoa (vain tämän kerran, päivitä yleiset
-tai säilytä mukautetut asetukset).
+**Leikkaaminen tallentamattomilla muutoksilla** *(v2.10.3)* kysyy **Leikkaa muutoksilla** (vain tämä leikkuu — tallennetut asetuksesi
+palaavat sen jälkeen), **Leikkaa tallennetuilla** (muutoksesi jäävät tallentamatta), **Tallenna valittuihin alueisiin & leikkaa** (vain kun alueita
+on valittu) tai **Tallenna kaikkiin alueisiin & leikkaa**, ja viimeinen rivi nimeää alueet, jotka se leikkaa. Tallennus ei koskaan muuta sitä, mitkä
+alueet leikataan: kaikki alueet leikataan vain, kun yhtäkään ei ole valittu. Kun mitään ei ole tallentamatta, Leikkaa kysyy yksinkertaisesti
+**Aloitetaanko leikkuu?** ja jokainen alue leikataan tallennetuilla asetuksillaan.
 
 **Leikkurin alueasetukset ovat totuus** *(v2.8.5)*. Toolkit ja virallinen sovellus lukevat ja kirjoittavat samoja
 yleisiä ja aluekohtaisia asetuksia leikkurissa. Virallisessa sovelluksessa tehty muutos näkyy Toolkitissa itsestään
@@ -236,10 +238,10 @@ Ota Kartta-välilehdellä käyttöön **Säädä leikkuukulman poikkeamaa** ja v
 ajastetuissa leikkuissa käytä **[aikatauluttajan](Calendar-and-Scheduling-fi)** **Käännä leikkuukulmaa joka ajolla** -asetusta
 haluamallasi käännöllä.
 
-**”Yksi alue on karkea ja yksi on näyteikkuna.”**
-Valitse karkea alue → aseta korkeampi leikkuukorkeus, Teho-terä, leveämpi väli → Tallenna. Älä valitse
-mitään → aseta normaalit asetuksesi yleiseksi oletukseksi → Tallenna (valitse **Säilytä mukautetut**, kun
-sitä kysytään). Molemmat alueet leikataan yhdellä ajolla, kummallakin omat asetuksensa.
+**"Yksi alue on karu ja toinen esittelykappale."**
+Valitse karu alue → aseta suurempi leikkuukorkeus, Teho-terät, leveämpi väli → Tallenna → **Valitut alueet**.
+Valitse toinen alue → aseta tavalliset asetuksesi → Tallenna → **Valitut alueet**. Molemmat alueet leikataan yhdellä ajolla, kumpikin
+omilla asetuksillaan.
 
 **”Se ajaa reunan lähellä liian lyhyeksi.”**
 Kokeile **Reunan seuranta: Siirtymä** ja vähemmän reunakierroksia, ja tarkista leikkuukorkeus juuri kyseisellä

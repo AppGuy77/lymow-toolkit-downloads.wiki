@@ -247,21 +247,21 @@ les confirmations apparaissent au **centre de l'écran** pour ne jamais se cache
 
 ## Réglages de la tondeuse — à côté de la carte ✂️
 
-Les quatre réglages avec lesquels chaque tonte est effectuée occupent leur propre colonne **à droite de la carte** sur un
-grand écran (sous la carte sur un téléphone) : **Hauteur de coupe**, **Vitesse des lames** (Eco / Standard / Power / Turbo
-en quatre boutons), **Vitesse de tonte** et **Espacement des passes**. Sélectionnez une ou plusieurs zones sur la carte et **Appliquer**
-les enregistre pour ces zones seulement ; sans sélection, ils deviennent le réglage global de toutes les
-zones. Appliquer relit les valeurs depuis la tondeuse avant d'annoncer qu'elles ont été prises en compte.
+Les quatre réglages avec lesquels chaque tonte est coupée se trouvent dans leur propre colonne **à droite de la carte** sur un
+grand écran (en dessous sur un téléphone) : **Hauteur de coupe**, **Vitesse des lames** (Éco / Standard / Puissance / Turbo
+en quatre boutons), **Vitesse de tonte** et **Espacement des passes**. **Enregistrer** demande **Zones sélectionnées** ou **Toutes les zones**
+quand des zones sont sélectionnées ; sans sélection, il enregistre sur toutes les zones *(v2.10.3)*. Il relit les valeurs depuis
+la tondeuse avant d'indiquer qu'elles ont été prises en compte.
 
 ## Réglages de tonte ✂️
 
 Le cadre **Coupe et programmation** — sous la carte sur un grand écran, après Réglages de la tondeuse sur un téléphone —
-contient le bouton **Paramètres de coupe**, **Programmer une tonte**, **Multi-passes (rattrapage)** et **Ajuster le décalage de
-l'angle de coupe**. Paramètres de coupe ouvre tout le reste sur la *façon* de couper, en quatre groupes qui se déplient
+regroupe le bouton **Paramètres de coupe**, **Programmer une tonte**, **Multi-passes (rattrapage)** et **Ajuster le décalage de l'angle
+de coupe**. Paramètres de coupe ouvre tout le reste de la *manière* de couper, en quatre groupes qui se déplient
 ou se replient avec le ▸ à côté de leur nom — **Motif de coupe** (motif, angle,
 ordre de tonte, aperçu des bandes en direct), **Obstacles**, **Périmètre** (tours de bordure et sens) et
-**Réglages des couloirs**. Chaque groupe se souvient, sur cet appareil, si vous l'avez laissé ouvert. Un seul bouton
-**Enregistrer tous les réglages** conserve le tout, et la tondeuse les utilise à partir de votre prochaine tonte.
+**Réglages des couloirs**. Chaque groupe mémorise s'il était ouvert ou fermé, sur cet appareil. Un seul
+bouton **Enregistrer** conserve ce que vous avez modifié, et la tondeuse l'utilise dès votre prochaine tonte.
 
 Une seule règle décide si un réglage s'enregistre pour des zones précises ou pour tout, et
 elle mérite d'être comprise avant de modifier quoi que ce soit :

@@ -280,7 +280,9 @@ Kan filen ikke læses, siger Toolkittet det i stedet for at ignorere den i det s
 ## ⚙️ En indstilling vil ikke blive hængende
 
 - **Kortindstillinger kræver en inaktiv plæneklipper.** Klippevinkel, baneafstand, klipperækkefølge, kantrunder og lignende skrives ind i kortet, og plæneklipperen må ikke være i gang med at klippe.
-- **Tjek per-zone-reglen.** Intet valgt = **globalt**. Zoner valgt = kun de værdier, der afviger fra det globale, bliver **de zoners** tilpassede indstillinger. Ser en indstilling ud til at „falde tilbage“, kigger du måske på et andet niveau end det, du gemte, eller en global gemning valgte **Overskriv zoner**. Se **[Klippeindstillinger](Cutting-Settings-Explained-da)**.
+- **Tjek, hvor du gemte.** Intet valgt = **alle zoner**. Valgte zoner = Gem spørger
+  **Valgte zoner** (kun disse zoner) eller **Alle zoner** (hver zone). Hvis en indstilling ser ud til at "gå tilbage",
+  kigger du måske på en anden zone end den, du gemte til. Se **[Klipperindstillinger](Cutting-Settings-Explained-da)**.
 - **Per-zone-indstillinger gemmes på plæneklipperen**, så de holder, uanset om Toolkittet kører eller ej. **Scanning af kortkonfiguration** (Indstillinger → Avanceret) viser for hver zone, hvad den selv gemmer, og hvad den vil klippe med.
 - Hver skrivning til kortet **læses tilbage og bekræftes**. Slog den ikke igennem, fortæller Toolkittet dig det i stedet for at påstå succes.
 

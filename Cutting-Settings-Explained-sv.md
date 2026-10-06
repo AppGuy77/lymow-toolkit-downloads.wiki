@@ -6,7 +6,7 @@
 reglage (enkelt på en telefon), med en **live-förhandsvisning av klippvinkeln** som ritar ut klippränderna på dina
 zoner medan du drar.
 
-En enda **Spara alla inställningar**-knapp sparar hela panelen, och dina val **kommer ihåg** —
+En **Spara**-knapp sparar det du ändrade, och dina val **kommer ihåg** —
 de studsar inte tillbaka till gamla värden, och de överlever en ny webbläsare.
 
 > **Ingenting här ändrar en klippning som redan pågår.** *(v1.47.1)* Klipparen lagrar dessa
@@ -30,14 +30,16 @@ banavstånd, kant och hinderinställningar.
 klipparen), **Global** (zonen följer den globala) eller **Blandad** (de markerade zonerna skiljer sig åt — var och en behåller sin egen tills
 du ändrar den inställningen). **↺ Använd global** sätter tillbaka en inställning för de markerade zonerna till den globala; den frågar först.
 
-**När du sparar får du frågan vart ändringen ska** *(v2.8.5)*: **Uppdatera valda zoner** — de markerade zonerna får de nya värdena som
-sina anpassade inställningar; **Global** — de globala inställningarna får dem och ALLA zoners anpassade inställningar rensas;
-**Behåll anpassade inställningar** — de globala inställningarna får dem, och varje zon behåller sina egna. Bara de inställningar du ändrat skrivs,
-och klipparens svar läses tillbaka.
+**Spara frågar en sak** *(v2.10.3)*: med valda zoner — **Valda zoner** (bara de zonerna får inställningarna) eller
+**Alla zoner** (varje zon får de inställningar du ändrade, även en zon som hade ett eget värde för någon av dem; dess
+övriga egna inställningar ligger kvar). Utan något valt går Spara till alla zoner utan att fråga. Bara de inställningar du
+ändrade skrivs, och klipparens svar läses tillbaka.
 
-**När du klipper en anpassad zon får du frågan hur den ska klippas** *(v2.8.5)*: varje zons egna inställningar (standard), de globala
-inställningarna (bara den här gången, eller uppdatera de globala) eller de fyra inställningarna under **Klipparinställningar** som visas (bara den
-här gången, uppdatera de globala eller behåll de anpassade inställningarna).
+**Klippning med ändringar du inte har sparat** *(v2.10.3)* frågar **Klipp med ändringar** (bara den här klippningen — dina sparade inställningar
+kommer tillbaka efter den), **Klipp som sparat** (dina ändringar förblir osparade), **Spara till valda zoner & klipp** (bara med valda
+zoner) eller **Spara till alla zoner & klipp**, och sista raden namnger de zoner den kommer att klippa. En sparning ändrar aldrig vilka
+zoner som klipps: alla zoner klipps bara när ingen är vald. När inget är osparat frågar Klipp bara
+**Starta klippning?** och varje zon klipps med sina sparade inställningar.
 
 **Klipparens zoninställningar är det som gäller** *(v2.8.5)*. Toolkit och den officiella appen läser och skriver samma
 globala konfiguration och konfigurationer per zon på klipparen. En ändring som görs i den officiella appen syns i Toolkit av sig själv
@@ -236,10 +238,10 @@ Slå på **Justera klippvinkelförskjutning** på Karta-fliken och välj hur må
 schemalagda klippningar **[schemaläggarens](Calendar-and-Scheduling-sv)** **Rotera klippvinkeln varje körning**
 med den rotation du vill ha.
 
-**”En zon är sträv och en är ett paradnummer.”**
-Markera den sträva zonen → sätt en högre klipphöjd, Power-kniv, bredare banavstånd → Spara. Markera
-inget → sätt dina vanliga inställningar som globalt standardvärde → Spara (välj **Behåll anpassade** när
-frågan kommer). Båda zonerna klipps i en och samma körning, var och en med sina egna inställningar.
+**"En zon är risig och en är ett praktexemplar."**
+Välj den risiga zonen → ställ in högre klipphöjd, Power-kniv, bredare avstånd → Spara → **Valda zoner**.
+Välj den andra zonen → ställ in dina vanliga inställningar → Spara → **Valda zoner**. Båda zonerna klipps i samma körning, var och en med
+sina egna inställningar.
 
 **”Den skalperar nära kanten.”**
 Prova **Kantföljning: Förskjutning** och färre kantvarv, och kontrollera klipphöjden i just den
