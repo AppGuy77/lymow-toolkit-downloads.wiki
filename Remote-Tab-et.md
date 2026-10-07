@@ -39,7 +39,7 @@ ja ilma otsepildita ei tee need üldse midagi. Akna või vahelehe vahetamine kla
 vajutus küsib nooleklahvide tundlikkust akna sees ning akna sulgemine või selle niiduki vahetamine klahvi all hoides
 peatab selle niiduki kohe.
 **Nooleklahvide tundlikkus** *(v2.9.2, Kaugjuhtimine → Kaugjuhtimise valikud)*: kui kaugele klahvid juhtkangi lükkavad — **1 Kerge** (kolmandik
-teest), **2 Keskmine** (pool) või **3 Täis** (lõpuni). Esimene noolevajutus pärast iga kaamera käivitamist küsib, milline (klõpsa või vajuta **1**, **2** või **3**); sõidu ajal muudavad seda
+teest), **2 Keskmine** (pool) või **3 Täis** (lõpuni). Esimene noolevajutus pärast seda, kui käivitad kaamera, küsib, milline (klõpsa või vajuta **1**, **2** või **3**) — taasühendus või WiFi/4G vahetus ei küsi uuesti; sõidu ajal muudavad seda
 samad klahvid ja ka see seade.
 
 **Sõida mängupuldiga** *(v2.10.0)*. Seo Xboxi, PlayStationi või MFi pult oma telefoni, tahvli või arvutiga ja sõida Kaugjuhtimise

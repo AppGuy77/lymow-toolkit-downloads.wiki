@@ -41,7 +41,7 @@ mitään. Ikkunan tai välilehden vaihtaminen näppäimen ollessa painettuna pys
 painallus kysyy nuolinäppäinten herkkyyden itse ikkunassa, ja ikkunan sulkeminen tai sen leikkurin vaihtaminen näppäimen ollessa
 painettuna pysäyttää kyseisen leikkurin heti.
 **Nuolinäppäinten herkkyys** *(v2.9.2, Kauko-ohjaus → Kauko-ohjauksen asetukset)*: kuinka pitkälle näppäimet työntävät ohjaussauvaa — **1 Kevyt** (kolmannes
-matkasta), **2 Keskitaso** (puolet) tai **3 Täysi** (koko matka). Ensimmäinen nuolinäppäimen painallus jokaisen kameran käynnistyksen jälkeen kysyy tason (napsauta tai paina **1**, **2** tai **3**); ajon aikana
+matkasta), **2 Keskitaso** (puolet) tai **3 Täysi** (koko matka). Ensimmäinen nuolinäppäimen painallus sen jälkeen, kun käynnistät kameran, kysyy tason (napsauta tai paina **1**, **2** tai **3**) — uudelleenyhdistäminen tai WiFi/4G-vaihto ei kysy sitä uudelleen; ajon aikana
 samat näppäimet vaihtavat sitä, samoin tämä asetus.
 
 **Aja peliohjaimella** *(v2.10.0)*. Yhdistä Xbox-, PlayStation- tai MFi-ohjain puhelimeesi, tablettiisi

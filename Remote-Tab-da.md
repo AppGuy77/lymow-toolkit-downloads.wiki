@@ -40,7 +40,7 @@ I **kameravinduet** *(v2.10.4, 📷 på kortet eller i Oversigt)* styrer pilene 
 tryk spørger om pilefølsomheden inde i vinduet, og lukker du vinduet eller skifter dets plæneklipper, mens en tast holdes nede,
 stopper den plæneklipper med det samme.
 **Pilefølsomhed** *(v2.9.2, Fjernstyring → Fjernstyringsindstillinger)*: hvor langt tasterne skubber joysticket — **1 Let** (en tredjedel
-af vejen), **2 Mellem** (halvdelen) eller **3 Fuld** (hele vejen). Det første piletryk efter hver kamerastart spørger hvilken (klik, eller tryk på **1**, **2** eller **3**); mens du kører, ændrer de
+af vejen), **2 Mellem** (halvdelen) eller **3 Fuld** (hele vejen). Det første piletryk, efter du har startet kameraet, spørger hvilken (klik, eller tryk på **1**, **2** eller **3**) — en genforbindelse eller et WiFi/4G-skift spørger ikke igen; mens du kører, ændrer de
 samme taster den, og det gør denne indstilling også.
 
 **Kør med en spilcontroller** *(v2.10.0)*. Par en Xbox-, PlayStation- eller MFi-controller med din telefon, tablet

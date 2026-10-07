@@ -40,7 +40,7 @@ Nella **finestra della telecamera** *(v2.10.4, il 📷 sulla mappa o nella Panor
 pressione chiede la Reattività delle frecce dentro la finestra, e chiudere la finestra o cambiarne il robot mentre tieni premuto un tasto
 ferma subito quel robot.
 **Reattività delle frecce** *(v2.9.2, Controllo remoto → Opzioni Controllo remoto)*: quanto i tasti spingono il joystick — **1 Leggera** (un terzo
-della corsa), **2 Media** (metà) o **3 Piena** (fino in fondo). La prima pressione di una freccia dopo ogni avvio della telecamera ti chiede quale (fai clic, oppure premi **1**, **2** o **3**); mentre guidi, gli
+della corsa), **2 Media** (metà) o **3 Piena** (fino in fondo). La prima pressione di una freccia dopo che avvii la telecamera ti chiede quale (fai clic, oppure premi **1**, **2** o **3**) — una riconnessione o un passaggio WiFi/4G non lo chiede di nuovo; mentre guidi, gli
 stessi tasti la cambiano, e lo fa anche questa impostazione.
 
 **Guida con un controller di gioco** *(v2.10.0)*. Abbina un controller Xbox, PlayStation o MFi al tuo telefono, tablet

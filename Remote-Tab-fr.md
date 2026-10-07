@@ -41,7 +41,7 @@ Dans la **fenêtre de la caméra** *(v2.10.4, le 📷 sur la carte ou dans l'Ape
 appui demande la Réactivité des flèches dans la fenêtre, et fermer la fenêtre ou changer sa tondeuse pendant qu'une touche est maintenue
 arrête aussitôt cette tondeuse.
 **Réactivité des flèches** *(v2.9.2, Télécommande → Options de la télécommande)* : jusqu'où les touches poussent le joystick — **1 Léger** (un tiers
-de la course), **2 Moyen** (la moitié) ou **3 Complet** (à fond). Le premier appui sur une flèche après chaque démarrage de la caméra demande quel niveau (cliquez, ou appuyez sur **1**, **2** ou **3**) ; pendant que vous pilotez, les
+de la course), **2 Moyen** (la moitié) ou **3 Complet** (à fond). Le premier appui sur une flèche après que vous avez démarré la caméra demande quel niveau (cliquez, ou appuyez sur **1**, **2** ou **3**) — une reconnexion ou un basculement WiFi/4G ne le redemande pas ; pendant que vous pilotez, les
 mêmes touches le changent, tout comme ce réglage.
 
 **Pilotez avec une manette de jeu** *(v2.10.0)*. Appairez une manette Xbox, PlayStation ou MFi à votre téléphone, votre tablette

@@ -41,7 +41,7 @@ Na **janela da câmara** *(v2.10.4, o 📷 no mapa ou na Visão geral)* as setas
 seta, a Sensibilidade das setas é perguntada dentro da janela, e fechar a janela ou mudar o seu robô com uma tecla premida
 faz parar esse robô de imediato.
 **Sensibilidade das setas** *(v2.9.2, Comando → Opções do Comando)*: até onde as teclas empurram o joystick — **1 Leve** (um terço
-do curso), **2 Médio** (metade) ou **3 Total** (até ao fim). A primeira vez que prime uma seta após cada arranque da câmara, é-lhe perguntado qual pretende (clique, ou prima **1**, **2** ou **3**); enquanto conduz, as
+do curso), **2 Médio** (metade) ou **3 Total** (até ao fim). A primeira vez que prime uma seta depois de iniciar a câmara, é-lhe perguntado qual pretende (clique, ou prima **1**, **2** ou **3**) — restabelecer a ligação ou alternar entre WiFi/4G não volta a perguntar; enquanto conduz, as
 mesmas teclas alteram-na, tal como esta definição.
 
 **Conduza com um comando de jogos** *(v2.10.0)*. Emparelhe um comando Xbox, PlayStation ou MFi com o seu telemóvel, tablet

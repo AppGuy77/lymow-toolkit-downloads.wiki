@@ -39,7 +39,7 @@ o be tiesioginio vaizdo jos visai nieko nedaro. Perjungus langą ar skirtuką la
 **Kameros lange** *(v2.10.4, 📷 žemėlapyje arba Apžvalgoje)* rodyklės vairuoja **to lango vejapjovę**: pirmą kartą paspaudus
 rodyklių jautrumo klausiama pačiame lange, o uždarius langą ar perjungus jo vejapjovę laikant nuspaustą klavišą, ta vejapjovė iškart sustoja.
 **Rodyklių jautrumas** *(v2.9.2, Nuotolinis valdymas → Nuotolinio valdymo parinktys)*: kiek klavišai pastumia vairalazdę — **1 Lengvas** (trečdalį
-eigos), **2 Vidutinis** (pusę) arba **3 Pilnas** (iki galo). Pirmą kartą paspaudus rodyklę po kiekvieno kameros paleidimo klausiama, kurį pasirinkti (spustelėkite arba paspauskite **1**, **2** ar **3**); kol važiuojate,
+eigos), **2 Vidutinis** (pusę) arba **3 Pilnas** (iki galo). Pirmą kartą paspaudus rodyklę po to, kai įjungiate kamerą, klausiama, kurį pasirinkti (spustelėkite arba paspauskite **1**, **2** ar **3**) — prisijungus iš naujo ar perjungus WiFi/4G, dar kartą neklausiama; kol važiuojate,
 tie patys klavišai jį pakeičia, kaip ir šis nustatymas.
 
 **Vairuokite žaidimų valdikliu** *(v2.10.0)*. Susiekite Xbox, PlayStation arba MFi valdiklį su savo telefonu, planšete

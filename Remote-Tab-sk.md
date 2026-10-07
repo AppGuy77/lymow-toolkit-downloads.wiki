@@ -39,7 +39,7 @@ a bez živého obrazu nerobia vôbec nič. Prepnutie okna alebo karty počas dr�
 V **okne kamery** *(v2.10.4, 📷 na mape alebo v Prehľade)* šípky riadia **kosačku tohto okna**: prvé stlačenie sa priamo v okne opýta na Citlivosť šípok
 a zatvorenie okna alebo prepnutie jeho kosačky počas držania klávesu túto kosačku okamžite zastaví.
 **Citlivosť šípok** *(v2.9.2, Ovládanie → Možnosti ovládania)*: ako ďaleko klávesy vychýlia joystick — **1 Jemne** (do tretiny
-dráhy), **2 Stredne** (do polovice) alebo **3 Naplno** (až na doraz). Prvé stlačenie šípky po každom spustení kamery sa opýta, ktorú úroveň chcete (kliknite alebo stlačte **1**, **2** alebo **3**); počas jazdy ju
+dráhy), **2 Stredne** (do polovice) alebo **3 Naplno** (až na doraz). Prvé stlačenie šípky po tom, ako spustíte kameru, sa opýta, ktorú úroveň chcete (kliknite alebo stlačte **1**, **2** alebo **3**) — opätovné pripojenie ani prepnutie WiFi/4G sa znova nepýta; počas jazdy ju
 menia tie isté klávesy a rovnako aj toto nastavenie.
 
 **Jazda s herným ovládačom** *(v2.10.0)*. Spárujte ovládač Xbox, PlayStation alebo MFi so svojím telefónom, tabletom

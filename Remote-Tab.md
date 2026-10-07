@@ -40,7 +40,7 @@ In the **camera window** *(v2.10.4, the 📷 on the map or the Overview)* the ar
 press asks the Arrow responsiveness inside the window, and closing the window or switching its mower while a key is held
 stops that mower at once.
 **Arrow responsiveness** *(v2.9.2, Remote → Remote options)*: how far the keys push the joystick — **1 Light** (a third
-of the way), **2 Middle** (half) or **3 Full** (all the way). The first arrow press after each camera start asks which (click, or press **1**, **2** or **3**); while you drive, the
+of the way), **2 Middle** (half) or **3 Full** (all the way). The first arrow press after you start the camera asks which (click, or press **1**, **2** or **3**) — a reconnect or a WiFi/4G switch does not ask again; while you drive, the
 same keys change it, and so does this setting.
 
 **Drive with a game controller** *(v2.10.0)*. Pair an Xbox, PlayStation or MFi controller to your phone, tablet

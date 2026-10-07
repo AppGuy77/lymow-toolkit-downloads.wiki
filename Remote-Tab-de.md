@@ -40,7 +40,7 @@ Im **Kamerafenster** *(v2.10.4, das 📷 auf der Karte oder in der Übersicht)* 
 Tastendruck fragt das Ansprechverhalten der Pfeiltasten im Fenster ab, und schließt du das Fenster oder wechselst seinen Mäher, während eine Taste gedrückt ist,
 stoppt dieser Mäher sofort.
 **Ansprechverhalten der Pfeiltasten** *(v2.9.2, Fernsteuerung → Fernsteuerungsoptionen)*: wie weit die Tasten den Joystick drücken — **1 Leicht** (ein Drittel
-des Wegs), **2 Mittel** (die Hälfte) oder **3 Voll** (ganz). Der erste Pfeiltastendruck nach jedem Kamerastart fragt, welche Stufe (klicken oder **1**, **2** oder **3** drücken); während du fährst, ändern
+des Wegs), **2 Mittel** (die Hälfte) oder **3 Voll** (ganz). Der erste Pfeiltastendruck, nachdem du die Kamera gestartet hast, fragt, welche Stufe (klicken oder **1**, **2** oder **3** drücken) — eine Neuverbindung oder ein WiFi/4G-Wechsel fragt nicht erneut; während du fährst, ändern
 dieselben Tasten sie, ebenso wie diese Einstellung.
 
 **Mit einem Spielecontroller fahren** *(v2.10.0)*. Koppel einen Xbox-, PlayStation- oder MFi-Controller mit deinem Handy,

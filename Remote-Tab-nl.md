@@ -40,7 +40,7 @@ In het **cameravenster** *(v2.10.4, de 📷 op de kaart of in het Overzicht)* be
 druk vraagt de Gevoeligheid pijltjestoetsen in het venster zelf, en sluit je het venster of wissel je de maaier ervan terwijl je een toets ingedrukt houdt,
 dan stopt die maaier meteen.
 **Gevoeligheid pijltjestoetsen** *(v2.9.2, Afstandsbediening → Afstandsbedieningsopties)*: hoe ver de toetsen de joystick duwen — **1 Licht** (een derde
-van de weg), **2 Midden** (de helft) of **3 Volledig** (helemaal). De eerste druk op een pijltjestoets na elke camerastart vraagt welke (klik, of druk op **1**, **2** of **3**); terwijl je rijdt,
+van de weg), **2 Midden** (de helft) of **3 Volledig** (helemaal). De eerste druk op een pijltjestoets nadat je de camera hebt gestart, vraagt welke (klik, of druk op **1**, **2** of **3**) — opnieuw verbinden of een wissel tussen WiFi en 4G vraagt het niet nog een keer; terwijl je rijdt,
 veranderen dezelfde toetsen het niveau, en deze instelling doet dat ook.
 
 **Rijden met een gamecontroller** *(v2.10.0)*. Koppel een Xbox-, PlayStation- of MFi-controller aan je telefoon, tablet

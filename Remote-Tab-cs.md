@@ -40,7 +40,7 @@ V **okně kamery** *(v2.10.4, 📷 na mapě nebo na Přehledu)* šipky řídí *
 stisk se zeptá na odezvu šipek přímo v okně a zavření okna nebo přepnutí jeho sekačky, zatímco držíte klávesu,
 tuto sekačku okamžitě zastaví.
 **Odezva šipek** *(v2.9.2, Ovládání → Možnosti ovládání)*: jak daleko klávesy vychýlí joystick — **1 Lehká** (do třetiny
-dráhy), **2 Střední** (do poloviny) nebo **3 Plná** (naplno). První stisk šipky po každém spuštění kamery se zeptá, kterou chcete (klikněte, nebo stiskněte **1**, **2** či **3**); během jízdy ji
+dráhy), **2 Střední** (do poloviny) nebo **3 Plná** (naplno). První stisk šipky poté, co spustíte kameru, se zeptá, kterou chcete (klikněte, nebo stiskněte **1**, **2** či **3**) — opětovné připojení ani přepnutí WiFi/4G se znovu neptá; během jízdy ji
 mění stejné klávesy a také toto nastavení.
 
 **Jízda s herním ovladačem** *(v2.10.0)*. Spárujte ovladač Xbox, PlayStation nebo MFi s telefonem, tabletem

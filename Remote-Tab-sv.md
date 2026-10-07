@@ -40,7 +40,7 @@ I **kamerafönstret** *(v2.10.4, 📷 på kartan eller i Översikt)* kör piltan
 tryckningen frågar efter Piltangenternas känslighet inne i fönstret, och stänger du fönstret eller byter dess klippare medan en tangent hålls ned
 stannar den klipparen direkt.
 **Piltangenternas känslighet** *(v2.9.2, Fjärrstyrning → Fjärrstyrningsalternativ)*: hur långt tangenterna trycker joysticken — **1 Lätt** (en tredjedel
-av vägen), **2 Mellan** (halvvägs) eller **3 Fullt** (hela vägen). Den första piltryckningen efter varje kamerastart frågar vilken (klicka, eller tryck på **1**, **2** eller **3**); medan du kör ändrar
+av vägen), **2 Mellan** (halvvägs) eller **3 Fullt** (hela vägen). Den första piltryckningen efter att du har startat kameran frågar vilken (klicka, eller tryck på **1**, **2** eller **3**) — en återanslutning eller ett WiFi/4G-byte frågar inte igen; medan du kör ändrar
 samma tangenter den, och det gör även den här inställningen.
 
 **Kör med en spelkontroll** *(v2.10.0)*. Para ihop en Xbox-, PlayStation- eller MFi-kontroll med din telefon, surfplatta

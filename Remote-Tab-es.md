@@ -41,7 +41,7 @@ En la **ventana de la cámara** *(v2.10.4, el 📷 del mapa o del Resumen)* las 
 pulsación pregunta la Respuesta de las flechas dentro de la ventana, y cerrar la ventana o cambiar su robot mientras mantienes una tecla pulsada
 detiene ese robot al instante.
 **Respuesta de las flechas** *(v2.9.2, Control remoto → Opciones de control remoto)*: cuánto empujan las teclas el joystick: **1 Suave** (un tercio
-del recorrido), **2 Media** (la mitad) o **3 Máxima** (hasta el fondo). La primera pulsación de una flecha tras cada inicio de la cámara pregunta cuál (haz clic, o pulsa **1**, **2** o **3**); mientras conduces, las
+del recorrido), **2 Media** (la mitad) o **3 Máxima** (hasta el fondo). La primera pulsación de una flecha después de que inicies la cámara pregunta cuál (haz clic, o pulsa **1**, **2** o **3**) — una reconexión o un cambio WiFi/4G no vuelve a preguntar; mientras conduces, las
 mismas teclas lo cambian, y también este ajuste.
 
 **Conduce con un mando de juego** *(v2.10.0)*. Empareja un mando Xbox, PlayStation o MFi con tu móvil, tablet

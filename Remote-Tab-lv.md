@@ -40,7 +40,7 @@ nospiests, pļāvējs apstājas.
 **Kameras logā** *(v2.10.4, 📷 kartē vai Pārskatā)* bulttaustiņi vada **šī loga pļāvēju**: pirmais nospiediens jautā bulttaustiņu jutību pašā logā, un, ja aizverat logu vai pārslēdzat tā pļāvēju, kamēr taustiņš ir nospiests,
 šis pļāvējs nekavējoties apstājas.
 **Bulttaustiņu jutība** *(v2.9.2, Tālvadība → Tālvadības opcijas)*: cik tālu taustiņi nospiež kursorsviru — **1 Viegli** (trešdaļa
-no gājiena), **2 Vidēji** (puse) vai **3 Pilnībā** (līdz galam). Pirmais bulttaustiņa nospiediens pēc katras kameras palaišanas jautā, kuru līmeni izmantot (noklikšķiniet vai nospiediet **1**, **2** vai **3**); braukšanas laikā
+no gājiena), **2 Vidēji** (puse) vai **3 Pilnībā** (līdz galam). Pirmais bulttaustiņa nospiediens pēc tam, kad ieslēdzat kameru, jautā, kuru līmeni izmantot (noklikšķiniet vai nospiediet **1**, **2** vai **3**) — atkārtota savienošanās vai WiFi/4G pārslēgšana vēlreiz nejautā; braukšanas laikā
 tie paši taustiņi to maina, un to maina arī šis iestatījums.
 
 **Brauciet ar spēļu kontrolieri** *(v2.10.0)*. Savienojiet Xbox, PlayStation vai MFi kontrolieri pārī ar savu tālruni,

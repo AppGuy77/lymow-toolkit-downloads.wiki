@@ -39,7 +39,7 @@ A **kamera ablakában** *(v2.10.4, a térképen vagy az Áttekintésben lévő �
 lenyomáskor az ablakon belül kérdez rá a nyílbillentyűk érzékenységére, és ha egy billentyű lenyomva tartása közben bezárja az ablakot vagy
 fűnyírót vált benne, a vezetett fűnyíró azonnal megáll.
 **Nyílbillentyűk érzékenysége** *(v2.9.2, Távirányító → Távirányító beállításai)*: mennyire tolják ki a billentyűk a joystickot — **1 Enyhe** (az út
-harmadáig), **2 Közepes** (félig) vagy **3 Teljes** (végig). A kamera minden indítása utáni első nyílbillentyű-lenyomáskor a rendszer megkérdezi, melyiket kéri (kattintson, vagy nyomja meg az **1**, **2** vagy **3** billentyűt); vezetés közben
+harmadáig), **2 Közepes** (félig) vagy **3 Teljes** (végig). A kamera indítása utáni első nyílbillentyű-lenyomáskor a rendszer megkérdezi, melyiket kéri (kattintson, vagy nyomja meg az **1**, **2** vagy **3** billentyűt) — újracsatlakozás vagy WiFi/4G-váltás után nem kérdez újra; vezetés közben
 ugyanezek a billentyűk módosítják, ahogy ez a beállítás is.
 
 **Vezetés játékvezérlővel** *(v2.10.0)*. Párosítson egy Xbox, PlayStation vagy MFi kontrollert a telefonjához, táblagépéhez
