@@ -1,5 +1,18 @@
 # Release History
 
+## v2.10.4 — 2026-10-07
+
+Processor, remote-control and camera fixes, and security patches. **Processor:** one core should no longer stay busy
+at 100% after a network drop (seen 1–2 hours after a restart, most often in Docker), and long-running installs should
+stay lighter on memory and on the cloud. **Remote control:** the arrow keys only drive — a focused drop-down, slider or
+the map no longer takes them — and the camera window now drives its own mower with them; a 4G or WiFi-direct picture
+more than a second behind now pauses driving and stops the blades until it catches up, as WiFi through the Toolkit
+already did; **Keep camera on** ends about 5 minutes after the page that switched it on is closed. **Camera:** when the
+camera cannot start, the reason is shown and the next way is tried at once; the WiFi picture moves to the mower's
+direct link only when that link is no further behind, and on Android, Mac and Linux browsers it should no longer jump
+backward. **Installs:** Docker cleans up finished helper processes, the settings snapshots kept before each change are
+capped at 100 per mower, and on macOS starting the Toolkit by hand from Terminal now needs `sudo`. Security patches.
+
 ## v2.10.3 — 2026-10-06
 
 Simpler cutting settings, camera Auto and remote-control fixes. **Cutting settings:** with zones selected, **Save** asks

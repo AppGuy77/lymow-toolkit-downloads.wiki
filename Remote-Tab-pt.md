@@ -33,9 +33,13 @@ telemóvel nunca altera o computador.
 
 **Teclas de seta** *(v2.9)*. Num computador, o teclado conduz como o joystick: **↑** para a frente, **↓** para trás, **←** e **→**
 para virar, duas teclas em simultâneo conduzem em arco, e soltar as teclas faz parar o robô. Velocidade = **Velocidade máxima de
-condução**. Tal como o joystick, só funcionam com imagem em direto, e nunca enquanto escreve num campo, tem um controlo
-deslizante ou uma lista pendente em foco, tem uma caixa de diálogo aberta ou mantém premido Ctrl / Alt / ⌘. Mudar de janela
+condução**. Tal como o joystick, só funcionam com imagem em direto, e nunca enquanto escreve num campo de texto, tem uma caixa de
+diálogo aberta ou mantém premido Ctrl / Alt / ⌘. Com a câmara ligada, as setas **apenas conduzem** *(v2.10.4)*: uma lista pendente,
+um controlo deslizante, uma caixa numérica ou o mapa em foco nunca as captam, e sem imagem em direto não fazem rigorosamente nada. Mudar de janela
 ou de separador com uma tecla premida faz parar o robô.
+Na **janela da câmara** *(v2.10.4, o 📷 no mapa ou na Visão geral)* as setas conduzem **o robô dessa janela**: a primeira vez que prime uma
+seta, a Sensibilidade das setas é perguntada dentro da janela, e fechar a janela ou mudar o seu robô com uma tecla premida
+faz parar esse robô de imediato.
 **Sensibilidade das setas** *(v2.9.2, Comando → Opções do Comando)*: até onde as teclas empurram o joystick — **1 Leve** (um terço
 do curso), **2 Médio** (metade) ou **3 Total** (até ao fim). A primeira vez que prime uma seta após cada arranque da câmara, é-lhe perguntado qual pretende (clique, ou prima **1**, **2** ou **3**); enquanto conduz, as
 mesmas teclas alteram-na, tal como esta definição.
@@ -61,14 +65,16 @@ imagem da câmara dos últimos 1,5 segundos. Uma paragem é sempre enviada.
 **Se a imagem cair, os controlos soltam-se** *(v2.9)*. Quando uma imagem por WiFi direto ou 4G cai, o joystick e as teclas
 soltam-se de imediato e o robô recebe uma única ordem de paragem.
 
-**Uma imagem atrasada põe a condução em pausa** *(v2.8.3)*. Se a imagem da câmara ficar mais de alguns segundos atrasada,
-a condução e as lâminas esperam até ela recuperar o atraso, e o ecrã indica-o — nunca conduz com base numa imagem antiga.
+**Uma imagem atrasada põe a condução em pausa** *(v2.8.3)*. Se a imagem da câmara ficar mais de um segundo atrasada,
+a condução e as lâminas esperam até ela recuperar o atraso, e o ecrã indica-o — nunca conduz com base numa imagem antiga. Desde a v2.10.4, isto abrange
+todas as imagens: WiFi através do Toolkit, WiFi direto e 4G, no separador Comando e na janela da câmara.
 
 **Manter a câmara ligada** *(v2.8.4)*. Para poupar dados 4G, a câmara normalmente para — e o robô sai do controlo remoto — quando a
 janela não está em primeiro plano (ao fim de 15 segundos) ou fica oculta (ao fim de 4 segundos). Ligue **Manter a câmara ligada**
 (por baixo de **Ligação da câmara**) e a câmara continua a funcionar quando a janela não está em primeiro plano, está minimizada
 ou o seu telemóvel está bloqueado. Ao ligá-la, é-lhe pedida confirmação: **tem de parar a câmara para terminar a sessão, caso
-contrário o robô fica em controlo remoto.** As lâminas só continuam a girar enquanto a imagem em direto continuar a chegar — um
+contrário o robô fica em controlo remoto.** Se a página que a ligou for fechada (e não apenas ocultada), a sessão termina cerca de 5 minutos depois
+*(v2.10.4)*. As lâminas só continuam a girar enquanto a imagem em direto continuar a chegar — um
 telemóvel bloqueado não mostra imagem, por isso aí as lâminas param. Em 4G, gasta dados móveis durante todo o tempo.
 
 **Num telemóvel, toque na imagem para iniciar a câmara** *(v2.7.1)*. Em vez de percorrer até um botão,

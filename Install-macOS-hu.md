@@ -33,14 +33,15 @@ nincs semmi, amit be lehetne kapcsolni. A kamera így egy tökéletesen működ�
 
 A `sudo`-val telepített háttérszolgáltatásokra ez a korlátozás nem vonatkozik. Ez a teljes indok.
 
-A `sudo` **kizárólag** a háttérszolgáltatás (a `/Library/LaunchDaemons` mappába) és az asztali alkalmazás
-telepítéséhez kell. Semmi nem kerül elküldésre sehová, más szoftver nem települ rendszerszinten, és a
+A `sudo` **kizárólag** a Toolkit és a háttérszolgáltatása (a `/Library/LaunchDaemons` mappába), valamint az asztali alkalmazás
+telepítéséhez kell. A Toolkit kézi indításához a Terminálból szintén `sudo` szükséges *(v2.10.4)*. Semmi nem kerül elküldésre sehová, más szoftver nem települ rendszerszinten, és a
 `sudo bash uninstall.sh` mindent eltávolít.
 
 ### Előfordulhat, hogy átköltözteti magát – ez szándékos
 
-Ha a **Letöltések**, az **Íróasztal** vagy a **Dokumentumok** mappába csomagolta ki, a telepítő átmásolja magát a
-`/usr/local/lymow-toolkit` mappába, és onnan folytatja. A macOS még root jogosultsággal is tiltja, hogy a
+Ha a **Letöltések**, az **Íróasztal** vagy a **Dokumentumok** mappába — vagy a v2.10.4 óta bárhová máshová a felhasználói
+mappáján belül — csomagolta ki, a telepítő átmásolja magát a
+`/usr/local/lymow-toolkit` mappába, és onnan folytatja; a bejelentkezése, a beállításai és a térképei is vele együtt átkerülnek. A macOS még root jogosultsággal is tiltja, hogy a
 háttérszolgáltatások ezekből a mappákból olvassanak, így az oda telepített Toolkit soha nem tudna elindulni.
 A telepítő jelzi, amikor költözik. Ezután a valódi telepítés ott él, a kicsomagolt példány pedig törölhető.
 

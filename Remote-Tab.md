@@ -33,8 +33,12 @@ the computer.
 
 **Arrow keys** *(v2.9)*. On a computer the keyboard drives like the joystick: **↑** forward, **↓** back, **←** and **→**
 turn, two keys together drive an arc, and letting go stops the mower. Speed = **Max drive speed**. Like the joystick they
-work only with a live picture, and never while you type in a field, have a slider or drop-down focused, have a dialog
-open or hold Ctrl / Alt / ⌘. Switching windows or tabs while a key is held stops the mower.
+work only with a live picture, and never while you type in a text field, have a dialog open or hold Ctrl / Alt / ⌘. With
+the camera on, the arrows **only drive** *(v2.10.4)*: a focused drop-down, slider, number box or the map never takes them,
+and without a live picture they do nothing at all. Switching windows or tabs while a key is held stops the mower.
+In the **camera window** *(v2.10.4, the 📷 on the map or the Overview)* the arrows drive **that window's mower**: the first
+press asks the Arrow responsiveness inside the window, and closing the window or switching its mower while a key is held
+stops that mower at once.
 **Arrow responsiveness** *(v2.9.2, Remote → Remote options)*: how far the keys push the joystick — **1 Light** (a third
 of the way), **2 Middle** (half) or **3 Full** (all the way). The first arrow press after each camera start asks which (click, or press **1**, **2** or **3**); while you drive, the
 same keys change it, and so does this setting.
@@ -59,14 +63,16 @@ camera picture from the last 1.5 seconds. A stop always goes through.
 **A dropped picture lets go** *(v2.9)*. When a direct-WiFi or 4G picture drops, the joystick and the keys let go at once
 and the mower gets one stop.
 
-**A late picture pauses driving** *(v2.8.3)*. If the camera picture falls more than a few seconds behind, driving and
-the blades wait until it catches up, and the screen says so — you never drive on an old picture.
+**A late picture pauses driving** *(v2.8.3)*. If the camera picture falls more than a second behind, driving and the
+blades wait until it catches up, and the screen says so — you never drive on an old picture. Since v2.10.4 this covers
+every picture: WiFi through the Toolkit, WiFi direct and 4G, in the Remote tab and in the camera window.
 
 **Keep camera on** *(v2.8.4)*. Normally the camera stops — and the mower leaves remote control — when the window is not
 in front (after 15 seconds) or is hidden (after 4 seconds), to save 4G data. Switch on **Keep camera on** (below
 **Camera link**) and the camera keeps running when the window is not in front, is minimized or your phone is locked.
 Turning it on asks you to confirm: **you must stop the camera to end the session, or the mower stays in remote
-control.** The blades keep spinning only while the live picture keeps arriving — a locked phone shows no picture, so the
+control.** If the page that switched it on is closed (not just hidden), the session ends about 5 minutes later
+*(v2.10.4)*. The blades keep spinning only while the live picture keeps arriving — a locked phone shows no picture, so the
 blades stop there. On 4G it uses cellular data the whole time.
 
 **On a phone, touch the picture to start the camera** *(v2.7.1)*. Instead of scrolling to a button,

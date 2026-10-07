@@ -33,8 +33,11 @@ kompiuterio nustatymų.
 
 **Rodyklių klavišai** *(v2.9)*. Kompiuteryje klaviatūra vairuoja kaip vairalazdė: **↑** pirmyn, **↓** atgal, **←** ir **→**
 suka, du klavišai kartu važiuoja lanku, o atleidus klavišus vejapjovė sustoja. Greitis = **Didžiausias važiavimo greitis**. Kaip ir vairalazdė, jie
-veikia tik esant tiesioginiam vaizdui ir niekada, kai rašote lauke, kai sufokusuotas slankiklis ar išskleidžiamasis sąrašas, kai atidarytas
-dialogo langas arba laikote Ctrl / Alt / ⌘. Perjungus langą ar skirtuką laikant nuspaustą klavišą, vejapjovė sustoja.
+veikia tik esant tiesioginiam vaizdui ir niekada, kai rašote teksto lauke, kai atidarytas dialogo langas arba laikote Ctrl / Alt / ⌘. Įjungus
+kamerą, rodyklės **tik vairuoja** *(v2.10.4)*: sufokusuotas išskleidžiamasis sąrašas, slankiklis, skaičiaus laukelis ar žemėlapis jų niekada neperima,
+o be tiesioginio vaizdo jos visai nieko nedaro. Perjungus langą ar skirtuką laikant nuspaustą klavišą, vejapjovė sustoja.
+**Kameros lange** *(v2.10.4, 📷 žemėlapyje arba Apžvalgoje)* rodyklės vairuoja **to lango vejapjovę**: pirmą kartą paspaudus
+rodyklių jautrumo klausiama pačiame lange, o uždarius langą ar perjungus jo vejapjovę laikant nuspaustą klavišą, ta vejapjovė iškart sustoja.
 **Rodyklių jautrumas** *(v2.9.2, Nuotolinis valdymas → Nuotolinio valdymo parinktys)*: kiek klavišai pastumia vairalazdę — **1 Lengvas** (trečdalį
 eigos), **2 Vidutinis** (pusę) arba **3 Pilnas** (iki galo). Pirmą kartą paspaudus rodyklę po kiekvieno kameros paleidimo klausiama, kurį pasirinkti (spustelėkite arba paspauskite **1**, **2** ar **3**); kol važiuojate,
 tie patys klavišai jį pakeičia, kaip ir šis nustatymas.
@@ -59,14 +62,16 @@ kameros vaizdo, gauto per paskutines 1,5 sekundės. Sustabdymo komanda išsiunč
 **Nutrūkęs vaizdas atleidžia valdymą** *(v2.9)*. Kai nutrūksta tiesioginio WiFi ryšio ar 4G vaizdas, vairalazdė ir klavišai iškart atleidžiami,
 o vejapjovė gauna vieną sustabdymo komandą.
 
-**Vėluojantis vaizdas pristabdo vairavimą** *(v2.8.3)*. Jei kameros vaizdas atsilieka daugiau nei keliomis sekundėmis, vairavimas ir
-peiliai laukia, kol jis pasivys, ir ekrane apie tai pranešama — niekada nevairuojate pagal seną vaizdą.
+**Vėluojantis vaizdas pristabdo vairavimą** *(v2.8.3)*. Jei kameros vaizdas atsilieka daugiau nei viena sekunde, vairavimas ir
+peiliai laukia, kol jis pasivys, ir ekrane apie tai pranešama — niekada nevairuojate pagal seną vaizdą. Nuo v2.10.4 tai taikoma
+kiekvienam vaizdui: WiFi per Toolkit, tiesioginiam WiFi ir 4G, Nuotolinio valdymo skirtuke ir kameros lange.
 
 **Palikti kamerą įjungtą** *(v2.8.4)*. Paprastai kamera išsijungia — o vejapjovė išeina iš nuotolinio valdymo — kai langas
 nėra pirmame plane (po 15 sekundžių) arba yra paslėptas (po 4 sekundžių), kad būtų taupomi 4G duomenys. Įjunkite
 **Palikti kamerą įjungtą** (po valdikliu **Kameros ryšys**), ir kamera veiks toliau, net kai langas nėra pirmame plane,
 yra sumažintas arba jūsų telefonas užrakintas. Įjungiant prašoma patvirtinti: **norėdami baigti seansą, turite išjungti
-kamerą, kitaip vejapjovė liks nuotolinio valdymo režime.** Peiliai sukasi tik tol, kol toliau atkeliauja tiesioginis
+kamerą, kitaip vejapjovė liks nuotolinio valdymo režime.** Jei puslapis, kuriame šis nustatymas buvo įjungtas, uždaromas (ne tik paslepiamas), seansas baigiasi maždaug po 5 minučių
+*(v2.10.4)*. Peiliai sukasi tik tol, kol toliau atkeliauja tiesioginis
 vaizdas — užrakintas telefonas vaizdo nerodo, todėl tada peiliai sustoja. Per 4G kamera visą laiką naudoja mobiliuosius duomenis.
 
 **Telefone bakstelėkite vaizdą, kad paleistumėte kamerą** *(v2.7.1)*. Užuot slinkę iki mygtuko, bakstelėkite kameros sritį — joje rašoma **bakstelėkite, kad paleistumėte kamerą** — ir ji pati pasileidžia bei pereina į viso ekrano režimą gulsčioje padėtyje. Vairalazdė visada yra virš visko kito. Padėties **mini žemėlapis pritaikytas jūsų ekrano dydžiui**, užsidaro bakstelėjus ir vėl atsidaro paspaudus **žemėlapio** mygtuką kampe, todėl niekada neuždengia vairalazdės ar peilių mygtukų.

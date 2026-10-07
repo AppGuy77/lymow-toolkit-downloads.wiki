@@ -26,11 +26,11 @@ macOS *frågar* bara om det godkännandet för vissa typer av anslutningar, och 
 
 Bakgrundstjänster som installeras med `sudo` omfattas inte av den begränsningen. Det är hela anledningen.
 
-`sudo` används **enbart** för att installera bakgrundstjänsten (i `/Library/LaunchDaemons`) och skrivbordsappen. Inget skickas någonstans, ingen annan programvara installeras systemövergripande, och `sudo bash uninstall.sh` tar bort alltihop.
+`sudo` används **enbart** för att installera Toolkit och dess bakgrundstjänst (i `/Library/LaunchDaemons`) och skrivbordsappen. Att starta Toolkit manuellt från Terminal kräver också `sudo` *(v2.10.4)*. Inget skickas någonstans, ingen annan programvara installeras systemövergripande, och `sudo bash uninstall.sh` tar bort alltihop.
 
 ### Det kan flytta sig självt, och det är avsiktligt
 
-Om du packade upp det i **Hämtade filer**, **Skrivbord** eller **Dokument** kopierar installationsprogrammet sig självt till `/usr/local/lymow-toolkit` och fortsätter därifrån. macOS hindrar bakgrundstjänster från att läsa de mapparna — även som root — så ett Toolkit installerat i en av dem skulle aldrig kunna starta. Det talar om när det flyttar. Efteråt finns den riktiga installationen där, och kopian du packade upp kan tas bort.
+Om du packade upp det i **Hämtade filer**, **Skrivbord** eller **Dokument** — eller, sedan v2.10.4, någon annanstans i din hemmapp — kopierar installationsprogrammet sig självt till `/usr/local/lymow-toolkit` och fortsätter därifrån; din inloggning, dina inställningar och kartor följer med. macOS hindrar bakgrundstjänster från att läsa de mapparna — även som root — så ett Toolkit installerat i en av dem skulle aldrig kunna starta. Det talar om när det flyttar. Efteråt finns den riktiga installationen där, och kopian du packade upp kan tas bort.
 
 Installationsprogrammet laddar också ner den lilla kamerahjälparen **go2rtc** (behövs för Wi-Fi-livekameran) och en Python-version som stöds, om din Mac saknar en. Inget annat installeras systemövergripande.
 

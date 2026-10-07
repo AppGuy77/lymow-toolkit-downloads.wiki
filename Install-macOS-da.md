@@ -26,11 +26,11 @@ macOS *spørger* kun om den godkendelse ved visse typer forbindelser, og kamerae
 
 Baggrundstjenester installeret med `sudo` er ikke underlagt den begrænsning. Det er hele grunden.
 
-`sudo` bruges **kun** til at installere baggrundstjenesten (i `/Library/LaunchDaemons`) og appen på skrivebordet. Intet sendes nogen steder hen, ingen anden software installeres på hele systemet, og `sudo bash uninstall.sh` fjerner det hele.
+`sudo` bruges **kun** til at installere Toolkittet og dets baggrundstjeneste (i `/Library/LaunchDaemons`) og appen på skrivebordet. Starter du Toolkittet manuelt fra Terminal, kræver det også `sudo` *(v2.10.4)*. Intet sendes nogen steder hen, ingen anden software installeres på hele systemet, og `sudo bash uninstall.sh` fjerner det hele.
 
 ### Det kan flytte sig selv, og det er med vilje
 
-Hvis du pakkede det ud i **Overførsler**, **Skrivebord** eller **Dokumenter**, kopierer installationsprogrammet sig selv til `/usr/local/lymow-toolkit` og fortsætter derfra. macOS forhindrer baggrundstjenester i at læse fra de mapper — selv som root — så et Toolkit installeret i en af dem ville aldrig kunne starte. Det fortæller dig, når det flytter. Bagefter ligger den rigtige installation dér, og den kopi, du pakkede ud, kan slettes.
+Hvis du pakkede det ud i **Overførsler**, **Skrivebord** eller **Dokumenter** — eller, siden v2.10.4, et hvilket som helst andet sted i din hjemmemappe — kopierer installationsprogrammet sig selv til `/usr/local/lymow-toolkit` og fortsætter derfra; dit login, dine indstillinger og dine kort kommer med. macOS forhindrer baggrundstjenester i at læse fra de mapper — selv som root — så et Toolkit installeret i en af dem ville aldrig kunne starte. Det fortæller dig, når det flytter. Bagefter ligger den rigtige installation dér, og den kopi, du pakkede ud, kan slettes.
 
 Installationsprogrammet henter også det lille kamerahjælpeprogram **go2rtc** (nødvendigt for livekameraet over Wi-Fi) og en understøttet **Python**, hvis din Mac ikke har en. Intet andet installeres på hele systemet.
 

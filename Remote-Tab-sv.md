@@ -33,8 +33,12 @@ datorn.
 
 **Piltangenter** *(v2.9)*. På en dator kör tangentbordet som joysticken: **↑** framåt, **↓** bakåt, **←** och **→**
 svänger, två tangenter samtidigt kör i en båge, och när du släpper stannar klipparen. Hastighet = **Maximal körhastighet**. Precis som joysticken
-fungerar de bara med en livebild, och aldrig medan du skriver i ett fält, har ett skjutreglage eller en rullgardinsmeny i fokus, har en dialogruta
-öppen eller håller ned Ctrl / Alt / ⌘. Byter du fönster eller flik medan en tangent hålls ned stannar klipparen.
+fungerar de bara med en livebild, och aldrig medan du skriver i ett textfält, har en dialogruta öppen eller håller ned Ctrl / Alt / ⌘. Med
+kameran på **kör piltangenterna bara** *(v2.10.4)*: en rullgardinsmeny, ett skjutreglage, en sifferruta eller kartan i fokus tar aldrig emot dem,
+och utan livebild gör de ingenting alls. Byter du fönster eller flik medan en tangent hålls ned stannar klipparen.
+I **kamerafönstret** *(v2.10.4, 📷 på kartan eller i Översikt)* kör piltangenterna **det fönstrets klippare**: den första
+tryckningen frågar efter Piltangenternas känslighet inne i fönstret, och stänger du fönstret eller byter dess klippare medan en tangent hålls ned
+stannar den klipparen direkt.
 **Piltangenternas känslighet** *(v2.9.2, Fjärrstyrning → Fjärrstyrningsalternativ)*: hur långt tangenterna trycker joysticken — **1 Lätt** (en tredjedel
 av vägen), **2 Mellan** (halvvägs) eller **3 Fullt** (hela vägen). Den första piltryckningen efter varje kamerastart frågar vilken (klicka, eller tryck på **1**, **2** eller **3**); medan du kör ändrar
 samma tangenter den, och det gör även den här inställningen.
@@ -59,14 +63,16 @@ kamerabild från de senaste 1,5 sekunderna. Ett stopp går alltid fram.
 **En tappad bild släpper taget** *(v2.9)*. När en bild via direkt-WiFi eller 4G tappas släpper joysticken och tangenterna taget direkt
 och klipparen får ett enda stoppkommando.
 
-**En försenad bild pausar körningen** *(v2.8.3)*. Om kamerabilden hamnar mer än några sekunder efter väntar körningen och
-knivarna tills den har kommit ikapp, och skärmen säger det — du kör aldrig på en gammal bild.
+**En försenad bild pausar körningen** *(v2.8.3)*. Om kamerabilden hamnar mer än en sekund efter väntar körningen och
+knivarna tills den har kommit ikapp, och skärmen säger det — du kör aldrig på en gammal bild. Sedan v2.10.4 gäller detta
+varje bild: WiFi via Toolkit, WiFi direkt och 4G, på fliken Fjärrstyrning och i kamerafönstret.
 
 **Håll kameran på** *(v2.8.4)*. Normalt stoppas kameran — och klipparen lämnar fjärrstyrningen — när fönstret inte
 ligger längst fram (efter 15 sekunder) eller är dolt (efter 4 sekunder), för att spara 4G-data. Slå på **Håll kameran på** (under
 **Kameralänk**) så fortsätter kameran att strömma när fönstret inte ligger längst fram, är minimerat eller telefonen är låst.
 När du slår på det ombeds du bekräfta: **du måste stoppa kameran för att avsluta sessionen, annars stannar klipparen kvar i
-fjärrstyrning.** Knivarna fortsätter bara att snurra medan livebilden fortsätter att komma fram — en låst telefon visar ingen bild, så
+fjärrstyrning.** Om sidan som slog på det stängs (inte bara döljs) avslutas sessionen ungefär 5 minuter senare
+*(v2.10.4)*. Knivarna fortsätter bara att snurra medan livebilden fortsätter att komma fram — en låst telefon visar ingen bild, så
 där stannar knivarna. På 4G förbrukar den mobildata hela tiden.
 
 **På en telefon trycker du på bilden för att starta kameran** *(v2.7.1)*. I stället för att

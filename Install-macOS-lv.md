@@ -35,14 +35,15 @@ strādā nevainojami.
 Fona pakalpojumiem, kas instalēti ar `sudo`, šis ierobežojums neattiecas. Tas ir viss
 iemesls.
 
-`sudo` tiek lietots **tikai**, lai instalētu fona pakalpojumu (mapē `/Library/LaunchDaemons`) un
-darbvirsmas lietotni. Nekas nekur netiek sūtīts, neviena cita programmatūra netiek instalēta sistēmas līmenī, un
+`sudo` tiek lietots **tikai**, lai instalētu Toolkit un tā fona pakalpojumu (mapē `/Library/LaunchDaemons`) un
+darbvirsmas lietotni. Arī Toolkit palaišanai ar roku no lietotnes Terminal ir nepieciešams `sudo` *(v2.10.4)*. Nekas nekur netiek sūtīts, neviena cita programmatūra netiek instalēta sistēmas līmenī, un
 `sudo bash uninstall.sh` to visu noņem.
 
 ### Tas var pats sevi pārvietot, un tas ir apzināti
 
-Ja izpakojāt to mapē **Downloads**, **Desktop** vai **Documents**, instalētājs nokopē sevi uz
-`/usr/local/lymow-toolkit` un turpina no turienes. macOS liedz fona pakalpojumiem
+Ja izpakojāt to mapē **Downloads**, **Desktop** vai **Documents** — vai, kopš v2.10.4, jebkurā citā vietā savā mājas
+mapē —, instalētājs nokopē sevi uz `/usr/local/lymow-toolkit` un turpina no turienes; jūsu pierakstīšanās, iestatījumi un
+kartes tiek pārnesti līdzi. macOS liedz fona pakalpojumiem
 lasīt šīs mapes — pat kā root — tāpēc tajās instalēts Toolkit nekad nevarētu startēt. Tas
 paziņo, kad pārvietojas. Pēc tam īstā instalācija atrodas tur, un izpakoto kopiju var
 dzēst.

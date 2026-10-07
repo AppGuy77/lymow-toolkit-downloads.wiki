@@ -33,8 +33,12 @@ modifica sul telefono non cambia mai il computer.
 
 **Tasti freccia** *(v2.9)*. Su un computer la tastiera guida come il joystick: **↑** avanti, **↓** indietro, **←** e **→**
 sterzano, due tasti insieme guidano in curva, e quando li rilasci il robot si ferma. Velocità = **Velocità di guida massima**. Come il
-joystick funzionano solo con un'immagine dal vivo, e mai mentre scrivi in un campo, hai un cursore o un menu a discesa selezionato, hai
-una finestra di dialogo aperta o tieni premuto Ctrl / Alt / ⌘. Cambiare finestra o scheda mentre tieni premuto un tasto ferma il robot.
+joystick funzionano solo con un'immagine dal vivo, e mai mentre scrivi in un campo di testo, hai una finestra di dialogo aperta o tieni premuto Ctrl / Alt / ⌘. Con
+la telecamera attiva, le frecce **servono solo a guidare** *(v2.10.4)*: un menu a discesa, un cursore, una casella numerica o la mappa selezionati non le intercettano mai,
+e senza un'immagine dal vivo non fanno proprio nulla. Cambiare finestra o scheda mentre tieni premuto un tasto ferma il robot.
+Nella **finestra della telecamera** *(v2.10.4, il 📷 sulla mappa o nella Panoramica)* le frecce guidano **il robot di quella finestra**: la prima
+pressione chiede la Reattività delle frecce dentro la finestra, e chiudere la finestra o cambiarne il robot mentre tieni premuto un tasto
+ferma subito quel robot.
 **Reattività delle frecce** *(v2.9.2, Controllo remoto → Opzioni Controllo remoto)*: quanto i tasti spingono il joystick — **1 Leggera** (un terzo
 della corsa), **2 Media** (metà) o **3 Piena** (fino in fondo). La prima pressione di una freccia dopo ogni avvio della telecamera ti chiede quale (fai clic, oppure premi **1**, **2** o **3**); mentre guidi, gli
 stessi tasti la cambiano, e lo fa anche questa impostazione.
@@ -59,14 +63,16 @@ un'immagine della telecamera degli ultimi 1,5 secondi. Uno stop passa sempre.
 **Un'immagine persa rilascia i comandi** *(v2.9)*. Quando un'immagine WiFi diretta o 4G si interrompe, il joystick e i tasti si
 rilasciano subito e il robot riceve un solo comando di arresto.
 
-**Un'immagine in ritardo mette in pausa la guida** *(v2.8.3)*. Se l'immagine della telecamera resta indietro di più di qualche
-secondo, la guida e le lame aspettano che si rimetta in pari, e lo schermo lo dice — non guidi mai su un'immagine vecchia.
+**Un'immagine in ritardo mette in pausa la guida** *(v2.8.3)*. Se l'immagine della telecamera resta indietro di più di un
+secondo, la guida e le lame aspettano che si rimetta in pari, e lo schermo lo dice — non guidi mai su un'immagine vecchia. Dalla v2.10.4 questo vale per
+ogni immagine: WiFi tramite il Toolkit, WiFi diretto e 4G, nella scheda Controllo remoto e nella finestra della telecamera.
 
 **Tieni la telecamera accesa** *(v2.8.4)*. Normalmente la telecamera si ferma — e il robot esce dal controllo remoto — quando la finestra non è
 in primo piano (dopo 15 secondi) o è nascosta (dopo 4 secondi), per risparmiare dati 4G. Attiva **Tieni la telecamera accesa** (sotto
 **Collegamento telecamera**) e la telecamera continua a funzionare quando la finestra non è in primo piano, è ridotta a icona o il telefono è bloccato.
 Quando lo attivi ti viene chiesta una conferma: **devi fermare la telecamera per chiudere la sessione, altrimenti il robot resta in controllo
-remoto.** Le lame continuano a girare solo finché arriva l'immagine dal vivo — un telefono bloccato non mostra alcuna immagine, quindi in quel caso le
+remoto.** Se la pagina che l'ha attivato viene chiusa (non solo nascosta), la sessione termina circa 5 minuti dopo
+*(v2.10.4)*. Le lame continuano a girare solo finché arriva l'immagine dal vivo — un telefono bloccato non mostra alcuna immagine, quindi in quel caso le
 lame si fermano. In 4G consuma dati cellulari per tutto il tempo.
 
 **Su un telefono, tocca l'immagine per avviare la telecamera** *(v2.7.1)*. Invece di scorrere fino a un pulsante, tocca l'area della telecamera — riporta **tocca per avviare la telecamera** — e parte e va a schermo intero in orizzontale da sola. Il joystick sta sempre sopra tutto il resto. La **mini-mappa della posizione è dimensionata sul tuo schermo**, si chiude con un tocco e si riapre dal pulsante **mappa** nell'angolo, così non copre mai il joystick o i pulsanti delle lame.

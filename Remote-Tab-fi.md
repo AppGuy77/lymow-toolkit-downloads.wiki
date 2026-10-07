@@ -33,9 +33,13 @@ tehty muutos ei koskaan muuta tietokoneen asetuksia.
 
 **Nuolinäppäimet** *(v2.9)*. Tietokoneella näppäimistö ajaa kuten ohjaussauva: **↑** eteenpäin, **↓** taaksepäin, **←** ja **→**
 kääntävät, kaksi näppäintä yhdessä ajaa kaarta, ja näppäimen vapauttaminen pysäyttää leikkurin. Nopeus = **Suurin ajonopeus**.
-Ohjaussauvan tavoin ne toimivat vain reaaliaikaisen kuvan kanssa, eivätkä koskaan, kun kirjoitat kenttään, liukusäädin tai
-pudotusvalikko on kohdistettuna, valintaikkuna on auki tai pidät pohjassa Ctrl / Alt / ⌘. Ikkunan tai välilehden
-vaihtaminen näppäimen ollessa painettuna pysäyttää leikkurin.
+Ohjaussauvan tavoin ne toimivat vain reaaliaikaisen kuvan kanssa, eivätkä koskaan, kun kirjoitat tekstikenttään, valintaikkuna on
+auki tai pidät pohjassa Ctrl / Alt / ⌘. Kun kamera on päällä, nuolinäppäimet **vain ajavat** *(v2.10.4)*: kohdistettu
+pudotusvalikko, liukusäädin, numerokenttä tai kartta ei koskaan ota niitä vastaan, ja ilman reaaliaikaista kuvaa ne eivät tee
+mitään. Ikkunan tai välilehden vaihtaminen näppäimen ollessa painettuna pysäyttää leikkurin.
+**Kameraikkunassa** *(v2.10.4, 📷 kartalla tai Yleiskuvassa)* nuolinäppäimet ajavat **kyseisen ikkunan leikkuria**: ensimmäinen
+painallus kysyy nuolinäppäinten herkkyyden itse ikkunassa, ja ikkunan sulkeminen tai sen leikkurin vaihtaminen näppäimen ollessa
+painettuna pysäyttää kyseisen leikkurin heti.
 **Nuolinäppäinten herkkyys** *(v2.9.2, Kauko-ohjaus → Kauko-ohjauksen asetukset)*: kuinka pitkälle näppäimet työntävät ohjaussauvaa — **1 Kevyt** (kolmannes
 matkasta), **2 Keskitaso** (puolet) tai **3 Täysi** (koko matka). Ensimmäinen nuolinäppäimen painallus jokaisen kameran käynnistyksen jälkeen kysyy tason (napsauta tai paina **1**, **2** tai **3**); ajon aikana
 samat näppäimet vaihtavat sitä, samoin tämä asetus.
@@ -60,14 +64,16 @@ kamerakuvan viimeisen 1,5 sekunnin ajalta. Pysäytys menee aina perille.
 **Katkennut kuva päästää irti** *(v2.9)*. Kun suoran WiFi-yhteyden tai 4G:n kuva katkeaa, ohjaussauva ja näppäimet päästävät
 heti irti, ja leikkuri saa yhden pysäytyskäskyn.
 
-**Myöhässä oleva kuva keskeyttää ajamisen** *(v2.8.3)*. Jos kameran kuva jää yli muutaman sekunnin jälkeen, ajaminen ja
-terät odottavat, kunnes kuva on taas ajan tasalla, ja näyttö kertoo siitä — et koskaan aja vanhan kuvan varassa.
+**Myöhässä oleva kuva keskeyttää ajamisen** *(v2.8.3)*. Jos kameran kuva jää yli sekunnin jälkeen, ajaminen ja
+terät odottavat, kunnes kuva on taas ajan tasalla, ja näyttö kertoo siitä — et koskaan aja vanhan kuvan varassa. Versiosta v2.10.4
+alkaen tämä koskee jokaista kuvaa: WiFiä Toolkitin kautta, suoraa WiFiä ja 4G:tä, Kauko-ohjaus-välilehdellä ja kameraikkunassa.
 
 **Pidä kamera päällä** *(v2.8.4)*. Tavallisesti kamera pysähtyy — ja leikkuri poistuu kauko-ohjauksesta — kun ikkuna ei
 ole etualalla (15 sekunnin jälkeen) tai se on piilossa (4 sekunnin jälkeen), jotta 4G-dataa säästyy. Kun otat
 **Pidä kamera päällä** -asetuksen käyttöön (**Kamerayhteys**-valinnan alla), kamera pysyy käynnissä myös silloin, kun
 ikkuna ei ole etualalla, se on pienennetty tai puhelimesi on lukittu. Käyttöönotto pyytää sinulta vahvistuksen: **sinun
-on pysäytettävä kamera istunnon lopettamiseksi, muuten leikkuri jää kauko-ohjaukseen.** Terät pyörivät vain niin kauan
+on pysäytettävä kamera istunnon lopettamiseksi, muuten leikkuri jää kauko-ohjaukseen.** Jos sivu, jolla asetus otettiin
+käyttöön, suljetaan (eikä vain piiloteta), istunto päättyy noin 5 minuuttia myöhemmin *(v2.10.4)*. Terät pyörivät vain niin kauan
 kuin livekuvaa saapuu — lukittu puhelin ei näytä kuvaa, joten terät pysähtyvät silloin. 4G-yhteydellä kamera kuluttaa
 mobiilidataa koko ajan.
 

@@ -35,14 +35,15 @@ funciona perfectamente.
 Los servicios en segundo plano instalados con `sudo` no están sujetos a esa restricción. Ese es todo
 el motivo.
 
-`sudo` se usa **únicamente** para instalar el servicio en segundo plano (en `/Library/LaunchDaemons`) y la
-aplicación del Escritorio. No se envía nada a ningún sitio, no se instala ningún otro software en el sistema y
+`sudo` se usa **únicamente** para instalar el Toolkit y su servicio en segundo plano (en `/Library/LaunchDaemons`) y la
+aplicación del Escritorio. Iniciar el Toolkit a mano desde Terminal también requiere `sudo` *(v2.10.4)*. No se envía nada a ningún sitio, no se instala ningún otro software en el sistema y
 `sudo bash uninstall.sh` lo elimina todo.
 
 ### Puede moverse a sí mismo, y es a propósito
 
-Si lo descomprimiste en **Descargas**, **Escritorio** o **Documentos**, el instalador se copia a
-`/usr/local/lymow-toolkit` y continúa desde allí. macOS impide que los servicios en segundo plano
+Si lo descomprimiste en **Descargas**, **Escritorio** o **Documentos** — o, desde la v2.10.4, en cualquier otro lugar de tu carpeta
+personal — el instalador se copia a `/usr/local/lymow-toolkit` y continúa desde allí; tu inicio de sesión, tus ajustes y tus
+mapas vienen con él. macOS impide que los servicios en segundo plano
 lean esas carpetas — incluso como root — así que un Toolkit instalado en una de ellas nunca podría arrancar. Te
 avisa cuando se mueve. Después, la instalación real vive allí, y la copia que descomprimiste se puede
 borrar.

@@ -33,8 +33,12 @@ nastavení na počítači.
 
 **Klávesy se šipkami** *(v2.9)*. Na počítači řídí klávesnice stejně jako joystick: **↑** vpřed, **↓** vzad, **←** a **→**
 zatáčí, dvě klávesy současně jedou po oblouku a po puštění se sekačka zastaví. Rychlost = **Max. rychlost jízdy**. Stejně jako
-joystick fungují jen s živým obrazem a nikdy, když píšete do pole, máte zaměřený posuvník nebo rozbalovací seznam, máte otevřený
-dialog nebo držíte Ctrl / Alt / ⌘. Přepnutí okna nebo karty, zatímco držíte klávesu, sekačku zastaví.
+joystick fungují jen s živým obrazem a nikdy, když píšete do textového pole, máte otevřený dialog nebo držíte Ctrl / Alt / ⌘. Se
+zapnutou kamerou šipky **pouze řídí** *(v2.10.4)*: zaměřený rozbalovací seznam, posuvník, číselné pole ani mapa je nikdy nepřevezmou,
+a bez živého obrazu nedělají vůbec nic. Přepnutí okna nebo karty, zatímco držíte klávesu, sekačku zastaví.
+V **okně kamery** *(v2.10.4, 📷 na mapě nebo na Přehledu)* šipky řídí **sekačku tohoto okna**: první
+stisk se zeptá na odezvu šipek přímo v okně a zavření okna nebo přepnutí jeho sekačky, zatímco držíte klávesu,
+tuto sekačku okamžitě zastaví.
 **Odezva šipek** *(v2.9.2, Ovládání → Možnosti ovládání)*: jak daleko klávesy vychýlí joystick — **1 Lehká** (do třetiny
 dráhy), **2 Střední** (do poloviny) nebo **3 Plná** (naplno). První stisk šipky po každém spuštění kamery se zeptá, kterou chcete (klikněte, nebo stiskněte **1**, **2** či **3**); během jízdy ji
 mění stejné klávesy a také toto nastavení.
@@ -59,14 +63,16 @@ obraz z kamery z posledních 1,5 sekundy. Zastavení projde vždy.
 **Výpadek obrazu uvolní ovládání** *(v2.9)*. Když vypadne obraz přes přímou WiFi nebo 4G, joystick i klávesy se okamžitě
 uvolní a sekačka dostane jeden povel k zastavení.
 
-**Zpožděný obraz pozastaví jízdu** *(v2.8.3)*. Pokud obraz z kamery zaostane o víc než pár sekund, jízda i
-nože počkají, dokud obraz nedožene zpoždění, a obrazovka to oznámí — nikdy neřídíte podle starého obrazu.
+**Zpožděný obraz pozastaví jízdu** *(v2.8.3)*. Pokud obraz z kamery zaostane o víc než sekundu, jízda i
+nože počkají, dokud obraz nedožene zpoždění, a obrazovka to oznámí — nikdy neřídíte podle starého obrazu. Od v2.10.4 to platí
+pro každý obraz: WiFi přes Toolkit, WiFi přímo i 4G, na kartě Ovládání i v okně kamery.
 
 **Ponechat kameru zapnutou** *(v2.8.4)*. Aby se šetřila data 4G, kamera se běžně zastaví — a sekačka opustí dálkové ovládání — když okno
 není v popředí (po 15 sekundách) nebo je skryté (po 4 sekundách). Zapněte **Ponechat kameru zapnutou** (pod
 **Spojení kamery**) a kamera poběží dál, i když okno není v popředí, je minimalizované nebo máte zamčený telefon.
 Při zapnutí budete požádáni o potvrzení: **relaci musíte ukončit zastavením kamery, jinak sekačka zůstane v dálkovém
-ovládání.** Nože se točí dál, jen dokud přichází živý obraz — zamčený telefon žádný obraz nezobrazuje, takže se tam
+ovládání.** Pokud se stránka, která tuto volbu zapnula, zavře (nejen skryje), relace skončí asi o 5 minut později
+*(v2.10.4)*. Nože se točí dál, jen dokud přichází živý obraz — zamčený telefon žádný obraz nezobrazuje, takže se tam
 nože zastaví. Na 4G se po celou dobu spotřebovávají mobilní data.
 
 **Na telefonu spustíte kameru klepnutím na obraz** *(v2.7.1)*. Místo posouvání k tlačítku klepněte na oblast kamery — je na ní **Klepnutím spustíte kameru** — a ta se sama spustí a přejde na celou obrazovku na šířku. Joystick vždy sedí nad vším ostatním. **Minimapa polohy je přizpůsobena velikosti vaší obrazovky**, zavře se klepnutím a znovu se otevře tlačítkem **mapy** v rohu, takže nikdy nezakrývá joystick ani tlačítka nožů.

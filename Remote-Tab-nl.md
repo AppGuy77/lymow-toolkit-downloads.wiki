@@ -33,8 +33,12 @@ de computer verandert.
 
 **Pijltjestoetsen** *(v2.9)*. Op een computer stuurt het toetsenbord net als de joystick: **↑** vooruit, **↓** achteruit, **←** en **→**
 draaien, twee toetsen tegelijk rijden een boog, en loslaten stopt de maaier. Snelheid = **Max. rijsnelheid**. Net als de joystick werken
-ze alleen met een live beeld, en nooit terwijl je in een veld typt, een schuifregelaar of keuzelijst geselecteerd hebt, een dialoogvenster
-open hebt of Ctrl / Alt / ⌘ ingedrukt houdt. Wissel je van venster of tabblad terwijl je een toets ingedrukt houdt, dan stopt de maaier.
+ze alleen met een live beeld, en nooit terwijl je in een tekstveld typt, een dialoogvenster open hebt of Ctrl / Alt / ⌘ ingedrukt houdt. Met
+de camera aan dienen de pijltjestoetsen **alleen om te rijden** *(v2.10.4)*: een geselecteerde keuzelijst, schuifregelaar, getalveld of de kaart vangt ze nooit af,
+en zonder live beeld doen ze helemaal niets. Wissel je van venster of tabblad terwijl je een toets ingedrukt houdt, dan stopt de maaier.
+In het **cameravenster** *(v2.10.4, de 📷 op de kaart of in het Overzicht)* besturen de pijltjestoetsen **de maaier van dat venster**: de eerste
+druk vraagt de Gevoeligheid pijltjestoetsen in het venster zelf, en sluit je het venster of wissel je de maaier ervan terwijl je een toets ingedrukt houdt,
+dan stopt die maaier meteen.
 **Gevoeligheid pijltjestoetsen** *(v2.9.2, Afstandsbediening → Afstandsbedieningsopties)*: hoe ver de toetsen de joystick duwen — **1 Licht** (een derde
 van de weg), **2 Midden** (de helft) of **3 Volledig** (helemaal). De eerste druk op een pijltjestoets na elke camerastart vraagt welke (klik, of druk op **1**, **2** of **3**); terwijl je rijdt,
 veranderen dezelfde toetsen het niveau, en deze instelling doet dat ook.
@@ -59,14 +63,16 @@ camerabeeld van de laatste 1,5 seconde. Een stop komt altijd door.
 **Een weggevallen beeld laat los** *(v2.9)*. Valt een beeld via direct WiFi of 4G weg, dan laten de joystick en de toetsen meteen los
 en krijgt de maaier één stopcommando.
 
-**Een vertraagd beeld pauzeert het rijden** *(v2.8.3)*. Loopt het camerabeeld meer dan een paar seconden achter, dan wachten het rijden en
-de messen tot het beeld weer bij is, en het scherm meldt dat — je rijdt nooit op een oud beeld.
+**Een vertraagd beeld pauzeert het rijden** *(v2.8.3)*. Loopt het camerabeeld meer dan een seconde achter, dan wachten het rijden en
+de messen tot het beeld weer bij is, en het scherm meldt dat — je rijdt nooit op een oud beeld. Sinds v2.10.4 geldt dit voor
+elk beeld: WiFi via de Toolkit, direct WiFi en 4G, in het tabblad Afstandsbediening en in het cameravenster.
 
 **Camera aan laten** *(v2.8.4)*. Normaal stopt de camera — en verlaat de maaier de afstandsbediening — als het venster niet
 op de voorgrond staat (na 15 seconden) of verborgen is (na 4 seconden), om 4G-data te sparen. Zet **Camera aan laten** aan (onder
 **Cameraverbinding**) en de camera blijft aan als het venster niet op de voorgrond staat, geminimaliseerd is of je telefoon vergrendeld is.
 Bij het aanzetten wordt om bevestiging gevraagd: **je moet de camera stoppen om de sessie te beëindigen, anders blijft de maaier in
-afstandsbediening.** De messen blijven alleen draaien zolang het livebeeld blijft binnenkomen — een vergrendelde telefoon toont geen beeld, dus
+afstandsbediening.** Wordt de pagina die het aanzette gesloten (niet alleen verborgen), dan eindigt de sessie ongeveer 5 minuten later
+*(v2.10.4)*. De messen blijven alleen draaien zolang het livebeeld blijft binnenkomen — een vergrendelde telefoon toont geen beeld, dus
 dan stoppen de messen. Op 4G verbruikt hij de hele tijd mobiele data.
 
 **Op een telefoon tik je op het beeld om de camera te starten** *(v2.7.1)*. In plaats van naar een knop te scrollen, tik je op het cameragebied — er staat **tik om de camera te starten** — en hij start en gaat vanzelf op volledig scherm in liggende stand. De joystick staat altijd boven al het andere. De **mini-kaart van de positie is op je scherm afgestemd**, sluit met een tik en gaat weer open via de **kaart**knop in de hoek, zodat hij nooit de joystick of de messenknoppen bedekt.

@@ -33,14 +33,15 @@ navždy selhává v síti, která funguje naprosto správně.
 
 Služby na pozadí nainstalované pomocí `sudo` tomuto omezení nepodléhají. To je celý důvod.
 
-`sudo` se používá **pouze** k instalaci služby na pozadí (v `/Library/LaunchDaemons`) a aplikace
-na Plochu. Nikam se nic neodesílá, žádný jiný software se do systému neinstaluje a
+`sudo` se používá **pouze** k instalaci Toolkitu a jeho služby na pozadí (v `/Library/LaunchDaemons`) a aplikace
+na Plochu. Ruční spuštění Toolkitu z Terminálu také vyžaduje `sudo` *(v2.10.4)*. Nikam se nic neodesílá, žádný jiný software se do systému neinstaluje a
 `sudo bash uninstall.sh` to celé zase odstraní.
 
 ### Může se sám přesunout, a to záměrně
 
-Pokud jste jej rozbalili do složky **Stahování**, **Plocha** nebo **Dokumenty**, instalátor se zkopíruje do
-`/usr/local/lymow-toolkit` a pokračuje odtud. macOS službám na pozadí brání číst z těchto složek —
+Pokud jste jej rozbalili do složky **Stahování**, **Plocha** nebo **Dokumenty** — nebo, od v2.10.4, kamkoli jinam ve své domovské
+složce — instalátor se zkopíruje do `/usr/local/lymow-toolkit` a pokračuje odtud; vaše přihlášení, nastavení a
+mapy se přenesou s ním. macOS službám na pozadí brání číst z těchto složek —
 i pod účtem root — takže Toolkit nainstalovaný v některé z nich by se nikdy nespustil. O přesunu vás
 informuje. Skutečná instalace pak žije tam a kopii, kterou jste rozbalili, můžete
 smazat.

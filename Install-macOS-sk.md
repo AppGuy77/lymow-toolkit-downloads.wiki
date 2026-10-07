@@ -33,14 +33,15 @@ nič, čo by sa dalo zapnúť. Kamera potom zlyháva navždy, hoci sieť funguje
 
 Služby na pozadí nainštalované cez `sudo` tomuto obmedzeniu nepodliehajú. To je celý dôvod.
 
-`sudo` sa používa **iba** na inštaláciu služby na pozadí (v `/Library/LaunchDaemons`) a
-aplikácie na ploche. Nič sa nikam neodosiela, žiadny iný softvér sa neinštaluje do systému a
+`sudo` sa používa **iba** na inštaláciu Toolkitu a jeho služby na pozadí (v `/Library/LaunchDaemons`) a
+aplikácie na ploche. Aj ručné spustenie Toolkitu z Terminálu vyžaduje `sudo` *(v2.10.4)*. Nič sa nikam neodosiela, žiadny iný softvér sa neinštaluje do systému a
 `sudo bash uninstall.sh` to všetko odstráni.
 
 ### Môže sa sám presunúť, a je to zámer
 
-Ak ste ho rozbalili v priečinku **Stiahnuté**, **Plocha** alebo **Dokumenty**, inštalátor sa
-skopíruje do `/usr/local/lymow-toolkit` a pokračuje odtiaľ. macOS bráni službám na pozadí čítať
+Ak ste ho rozbalili v priečinku **Stiahnuté**, **Plocha** alebo **Dokumenty** — alebo, od verzie v2.10.4, kdekoľvek inde vo vašom domovskom
+priečinku — inštalátor sa skopíruje do `/usr/local/lymow-toolkit` a pokračuje odtiaľ; vaše prihlásenie, nastavenia a
+mapy sa prenesú spolu s ním. macOS bráni službám na pozadí čítať
 z týchto priečinkov — aj ako root — takže Toolkit nainštalovaný v niektorom z nich by sa nikdy
 nespustil. Keď sa presúva, oznámi vám to. Skutočná inštalácia sa potom nachádza tam a kópiu, ktorú
 ste rozbalili, môžete vymazať.

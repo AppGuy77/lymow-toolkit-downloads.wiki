@@ -35,14 +35,14 @@ perfect werkt.
 Achtergrondservices die met `sudo` zijn geïnstalleerd vallen niet onder die beperking. Dat is de hele
 reden.
 
-`sudo` wordt **alleen** gebruikt om de achtergrondservice (in `/Library/LaunchDaemons`) en de
-Bureaublad-app te installeren. Er wordt niets verstuurd, er wordt geen andere software systeembreed
+`sudo` wordt **alleen** gebruikt om de Toolkit en zijn achtergrondservice (in `/Library/LaunchDaemons`) en de
+Bureaublad-app te installeren. Ook om de Toolkit met de hand vanuit Terminal te starten is `sudo` nodig *(v2.10.4)*. Er wordt niets verstuurd, er wordt geen andere software systeembreed
 geïnstalleerd, en `sudo bash uninstall.sh` verwijdert alles weer.
 
 ### Hij verplaatst zichzelf misschien, en dat is met opzet
 
-Als je het hebt uitgepakt in **Downloads**, **Bureaublad** of **Documenten**, kopieert het installatieprogramma
-zichzelf naar `/usr/local/lymow-toolkit` en gaat vandaar verder. macOS verbiedt achtergrondservices
+Als je het hebt uitgepakt in **Downloads**, **Bureaublad** of **Documenten** — of, sinds v2.10.4, ergens anders in je thuismap — kopieert het installatieprogramma
+zichzelf naar `/usr/local/lymow-toolkit` en gaat vandaar verder; je inloggegevens, instellingen en kaarten gaan mee. macOS verbiedt achtergrondservices
 om uit die mappen te lezen — zelfs als root — dus een Toolkit die daar geïnstalleerd staat zou nooit
 kunnen starten. Het meldt het wanneer het zich verplaatst. Daarna staat de echte installatie daar, en
 de kopie die je hebt uitgepakt kun je verwijderen.

@@ -33,8 +33,12 @@ computeren.
 
 **Piletaster** *(v2.9)*. På en computer styrer tastaturet ligesom joysticket: **↑** frem, **↓** tilbage, **←** og **→**
 drejer, to taster samtidig kører i en bue, og når du slipper, stopper plæneklipperen. Hastighed = **Maks. kørehastighed**. Ligesom joysticket
-virker de kun med et live billede, og aldrig mens du skriver i et felt, har en skyder eller rullemenu i fokus, har en dialog
-åben eller holder Ctrl / Alt / ⌘ nede. Skifter du vindue eller fane, mens en tast holdes nede, stopper plæneklipperen.
+virker de kun med et live billede, og aldrig mens du skriver i et tekstfelt, har en dialog åben eller holder Ctrl / Alt / ⌘ nede. Med
+kameraet tændt bruges pilene **kun til kørsel** *(v2.10.4)*: en rullemenu, skyder, talboks eller kortet i fokus tager dem aldrig,
+og uden et live billede gør de slet ingenting. Skifter du vindue eller fane, mens en tast holdes nede, stopper plæneklipperen.
+I **kameravinduet** *(v2.10.4, 📷 på kortet eller i Oversigt)* styrer pilene **det vindues plæneklipper**: det første
+tryk spørger om pilefølsomheden inde i vinduet, og lukker du vinduet eller skifter dets plæneklipper, mens en tast holdes nede,
+stopper den plæneklipper med det samme.
 **Pilefølsomhed** *(v2.9.2, Fjernstyring → Fjernstyringsindstillinger)*: hvor langt tasterne skubber joysticket — **1 Let** (en tredjedel
 af vejen), **2 Mellem** (halvdelen) eller **3 Fuld** (hele vejen). Det første piletryk efter hver kamerastart spørger hvilken (klik, eller tryk på **1**, **2** eller **3**); mens du kører, ændrer de
 samme taster den, og det gør denne indstilling også.
@@ -59,14 +63,16 @@ kamerabillede fra de seneste 1,5 sekunder. Et stop går altid igennem.
 **Et tabt billede slipper styringen** *(v2.9)*. Når et direkte WiFi- eller 4G-billede falder ud, slipper joysticket og tasterne med det samme,
 og plæneklipperen får ét stop.
 
-**Et forsinket billede sætter kørslen på pause** *(v2.8.3)*. Hvis kamerabilledet kommer mere end et par sekunder bagud, venter
-kørslen og knivene, indtil det har indhentet forsinkelsen, og skærmen siger det — du kører aldrig efter et gammelt billede.
+**Et forsinket billede sætter kørslen på pause** *(v2.8.3)*. Hvis kamerabilledet kommer mere end et sekund bagud, venter
+kørslen og knivene, indtil det har indhentet forsinkelsen, og skærmen siger det — du kører aldrig efter et gammelt billede. Siden v2.10.4 gælder det
+alle billeder: WiFi gennem Toolkittet, WiFi direkte og 4G, i fanen Fjernstyring og i kameravinduet.
 
 **Hold kameraet tændt** *(v2.8.4)*. Normalt stopper kameraet — og plæneklipperen går ud af fjernstyring — når vinduet ikke
 er i forgrunden (efter 15 sekunder) eller er skjult (efter 4 sekunder), for at spare på 4G-data. Slår du **Hold kameraet tændt**
 til (under **Kameraforbindelse**), bliver kameraet ved med at køre, når vinduet ikke er i forgrunden, er minimeret, eller
 din telefon er låst. Når du slår det til, bliver du bedt om at bekræfte: **du skal stoppe kameraet for at afslutte sessionen,
-ellers bliver plæneklipperen i fjernstyring.** Knivene drejer kun videre, så længe livebilledet bliver ved med at komme
+ellers bliver plæneklipperen i fjernstyring.** Lukkes den side, der slog det til (ikke bare skjules), slutter sessionen cirka 5 minutter senere
+*(v2.10.4)*. Knivene drejer kun videre, så længe livebilledet bliver ved med at komme
 — en låst telefon viser intet billede, så dér stopper knivene. På 4G bruger det mobildata hele tiden.
 
 **På en telefon starter du kameraet ved at trykke på billedet** *(v2.7.1)*. I stedet for at rulle ned til en knap trykker du på kameraområdet — der står **tryk for at starte kameraet** — og det starter og går selv i fuld skærm i liggende format. Joysticket sidder altid oven på alt andet. **Det lille positionskort tilpasses din skærm**, lukkes med et tryk og åbnes igen fra **kort**-knappen i hjørnet, så det aldrig dækker joysticket eller knivknapperne.

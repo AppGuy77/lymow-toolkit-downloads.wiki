@@ -33,14 +33,15 @@ lülitada. Kaamera ei hakka siis kunagi tööle, kuigi võrk töötab laitmatult
 
 `sudo`-ga paigaldatud taustateenustele see piirang ei kehti. See ongi kogu põhjus.
 
-`sudo`-t kasutatakse **ainult** taustateenuse (kaustas `/Library/LaunchDaemons`) ja
-töölauarakenduse paigaldamiseks. Midagi ei saadeta kuhugi, ühtki muud tarkvara süsteemi ei paigaldata ja
+`sudo`-t kasutatakse **ainult** Toolkiti ja selle taustateenuse (kaustas `/Library/LaunchDaemons`) ning
+töölauarakenduse paigaldamiseks. Toolkiti käsitsi käivitamine Terminalist vajab samuti `sudo`-t *(v2.10.4)*. Midagi ei saadeta kuhugi, ühtki muud tarkvara süsteemi ei paigaldata ja
 `sudo bash uninstall.sh` eemaldab selle kõik.
 
 ### See võib ennast ümber kolida ja see on tahtlik
 
-Kui pakkisid selle lahti kausta **Downloads**, **Desktop** või **Documents**, kopeerib paigaldaja end
-kausta `/usr/local/lymow-toolkit` ja jätkab sealt. macOS ei luba taustateenustel neid kaustu
+Kui pakkisid selle lahti kausta **Downloads**, **Desktop** või **Documents** — või alates v2.10.4 ükskõik kuhu mujale oma
+kodukaustas —, kopeerib paigaldaja end kausta `/usr/local/lymow-toolkit` ja jätkab sealt; sinu sisselogimine, seaded ja
+kaardid tulevad kaasa. macOS ei luba taustateenustel neid kaustu
 lugeda — isegi root-õigustes — nii et sinna paigaldatud Toolkit ei saaks kunagi käivituda. Ta ütleb
 sulle, kui ta kolib. Pärast seda asub päris paigaldus seal ja lahtipakitud koopia võib
 kustutada.

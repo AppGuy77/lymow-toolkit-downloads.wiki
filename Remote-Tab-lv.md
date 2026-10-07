@@ -33,9 +33,12 @@ datoru.
 
 **Bulttaustiņi** *(v2.9)*. Datorā tastatūra vada tāpat kā kursorsvira: **↑** uz priekšu, **↓** atpakaļ, **←** un **→**
 pagriež, divi taustiņi kopā brauc pa loku, un, tos atlaižot, pļāvējs apstājas. Ātrums = **Maks. braukšanas ātrums**. Tāpat kā
-kursorsvira, tie darbojas tikai ar tiešraides attēlu un nekad tad, kad rakstāt laukā, kad fokusā ir slīdnis vai nolaižamais
-saraksts, kad ir atvērts dialoglodziņš vai kad turat Ctrl / Alt / ⌘. Ja pārslēdzat logus vai cilnes, kamēr taustiņš ir
+kursorsvira, tie darbojas tikai ar tiešraides attēlu un nekad tad, kad rakstāt teksta laukā, kad ir atvērts dialoglodziņš vai kad turat Ctrl / Alt / ⌘. Kad
+kamera ir ieslēgta, bulttaustiņi **tikai vada braukšanu** *(v2.10.4)*: fokusā esošs nolaižamais saraksts, slīdnis, skaitļa lauks vai karte tos nekad nepārtver,
+un bez tiešraides attēla tie nedara neko. Ja pārslēdzat logus vai cilnes, kamēr taustiņš ir
 nospiests, pļāvējs apstājas.
+**Kameras logā** *(v2.10.4, 📷 kartē vai Pārskatā)* bulttaustiņi vada **šī loga pļāvēju**: pirmais nospiediens jautā bulttaustiņu jutību pašā logā, un, ja aizverat logu vai pārslēdzat tā pļāvēju, kamēr taustiņš ir nospiests,
+šis pļāvējs nekavējoties apstājas.
 **Bulttaustiņu jutība** *(v2.9.2, Tālvadība → Tālvadības opcijas)*: cik tālu taustiņi nospiež kursorsviru — **1 Viegli** (trešdaļa
 no gājiena), **2 Vidēji** (puse) vai **3 Pilnībā** (līdz galam). Pirmais bulttaustiņa nospiediens pēc katras kameras palaišanas jautā, kuru līmeni izmantot (noklikšķiniet vai nospiediet **1**, **2** vai **3**); braukšanas laikā
 tie paši taustiņi to maina, un to maina arī šis iestatījums.
@@ -60,14 +63,16 @@ kameras attēls no pēdējām 1,5 sekundēm. Apturēšanas komanda tiek nosūtī
 **Pazudis attēls atlaiž vadību** *(v2.9)*. Kad tiešā WiFi vai 4G attēls pazūd, kursorsvira un taustiņi uzreiz atlaiž
 vadību, un pļāvējs saņem vienu apturēšanas komandu.
 
-**Novēlots attēls pauzē braukšanu** *(v2.8.3)*. Ja kameras attēls atpaliek vairāk nekā par dažām sekundēm, braukšana un
-asmeņi gaida, līdz tas panāk, un ekrāns to paziņo — jūs nekad nebraucat pēc veca attēla.
+**Novēlots attēls pauzē braukšanu** *(v2.8.3)*. Ja kameras attēls atpaliek vairāk nekā par sekundi, braukšana un
+asmeņi gaida, līdz tas panāk, un ekrāns to paziņo — jūs nekad nebraucat pēc veca attēla. Kopš v2.10.4 tas attiecas uz
+katru attēlu: WiFi caur Toolkit, tiešo WiFi un 4G, cilnē Tālvadība un kameras logā.
 
 **Turēt kameru ieslēgtu** *(v2.8.4)*. Parasti kamera apstājas — un pļāvējs iziet no tālvadības —, kad logs nav
 priekšplānā (pēc 15 sekundēm) vai ir paslēpts (pēc 4 sekundēm), lai taupītu 4G datus. Ieslēdziet **Turēt kameru ieslēgtu** (zem
 **Kameras savienojums**), un kamera turpina darboties arī tad, kad logs nav priekšplānā, ir minimizēts vai jūsu tālrunis ir bloķēts.
 Ieslēdzot to, jums tiek lūgts apstiprināt: **lai beigtu sesiju, jums jāaptur kamera, citādi pļāvējs paliek
-tālvadībā.** Asmeņi turpina griezties tikai tik ilgi, kamēr pienāk tiešraides attēls — bloķēts tālrunis attēlu nerāda, tāpēc
+tālvadībā.** Ja lapa, kas to ieslēdza, tiek aizvērta (nevis tikai paslēpta), sesija beidzas apmēram 5 minūtes vēlāk
+*(v2.10.4)*. Asmeņi turpina griezties tikai tik ilgi, kamēr pienāk tiešraides attēls — bloķēts tālrunis attēlu nerāda, tāpēc
 tad asmeņi apstājas. Izmantojot 4G, kamera visu laiku tērē mobilos datus.
 
 **Tālrunī pieskarieties attēlam, lai sāktu kameru** *(v2.7.1)*. Tā vietā, lai ritinātu līdz pogai, pieskarieties kameras laukumam — tajā ir rakstīts **Pieskarieties, lai sāktu kameru** — un tā pati sākas un pāriet pilnekrānā ainavas režīmā. Kursorsvira vienmēr atrodas virs visa pārējā. Pozīcijas **minikarte ir pielāgota jūsu ekrāna izmēram**, aizveras ar pieskārienu un atkal atveras no **kartes** pogas stūrī, tāpēc tā nekad neaizsedz kursorsviru vai asmeņu pogas.

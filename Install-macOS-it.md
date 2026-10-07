@@ -26,11 +26,11 @@ macOS *chiede* quell'approvazione solo per certi tipi di connessione, e la telec
 
 I servizi in background installati con `sudo` non sono soggetti a quella restrizione. Il motivo è tutto qui.
 
-`sudo` viene usato **solo** per installare il servizio in background (in `/Library/LaunchDaemons`) e l'app sulla Scrivania. Nulla viene inviato da nessuna parte, nessun altro software viene installato a livello di sistema, e `sudo bash uninstall.sh` rimuove tutto.
+`sudo` viene usato **solo** per installare il Toolkit e il suo servizio in background (in `/Library/LaunchDaemons`) e l'app sulla Scrivania. Anche avviare il Toolkit a mano dal Terminale richiede `sudo` *(v2.10.4)*. Nulla viene inviato da nessuna parte, nessun altro software viene installato a livello di sistema, e `sudo bash uninstall.sh` rimuove tutto.
 
 ### Potrebbe spostarsi da solo, ed è voluto
 
-Se l'hai decompresso in **Download**, **Scrivania** o **Documenti**, l'installer si copia in `/usr/local/lymow-toolkit` e prosegue da lì. macOS impedisce ai servizi in background di leggere quelle cartelle — anche come root — quindi un Toolkit installato lì non potrebbe mai partire. Ti avvisa quando si sposta. Da quel momento l'installazione vera si trova lì, e la copia che avevi decompresso può essere eliminata.
+Se l'hai decompresso in **Download**, **Scrivania** o **Documenti** — oppure, dalla v2.10.4, in qualsiasi altro punto della tua cartella home — l'installer si copia in `/usr/local/lymow-toolkit` e prosegue da lì; il tuo accesso, le impostazioni e le mappe lo seguono. macOS impedisce ai servizi in background di leggere quelle cartelle — anche come root — quindi un Toolkit installato lì non potrebbe mai partire. Ti avvisa quando si sposta. Da quel momento l'installazione vera si trova lì, e la copia che avevi decompresso può essere eliminata.
 
 L'installer scarica anche il piccolo assistente per la telecamera **go2rtc** (necessario per la telecamera dal vivo via Wi-Fi) e una versione supportata di **Python** se il tuo Mac non ce l'ha. Nient'altro viene installato a livello di sistema.
 

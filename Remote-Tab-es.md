@@ -33,9 +33,13 @@ el del ordenador.
 
 **Teclas de flecha** *(v2.9)*. En un ordenador el teclado conduce como el joystick: **↑** adelante, **↓** atrás, **←** y **→**
 giran, dos teclas a la vez trazan un arco, y al soltarlas el robot se detiene. Velocidad = **Velocidad máx. de conducción**. Como el
-joystick, solo funcionan con una imagen en directo, y nunca mientras escribes en un campo, tienes un deslizador o un desplegable con el
-foco, tienes un diálogo abierto o mantienes pulsado Ctrl / Alt / ⌘. Cambiar de ventana o de pestaña mientras mantienes una tecla
+joystick, solo funcionan con una imagen en directo, y nunca mientras escribes en un campo de texto, tienes un diálogo abierto o mantienes pulsado Ctrl / Alt / ⌘. Con
+la cámara encendida, las flechas **solo conducen** *(v2.10.4)*: un desplegable, un deslizador, un campo numérico o el mapa con el foco nunca las capturan,
+y sin una imagen en directo no hacen nada en absoluto. Cambiar de ventana o de pestaña mientras mantienes una tecla
 pulsada detiene el robot.
+En la **ventana de la cámara** *(v2.10.4, el 📷 del mapa o del Resumen)* las flechas conducen **el robot de esa ventana**: la primera
+pulsación pregunta la Respuesta de las flechas dentro de la ventana, y cerrar la ventana o cambiar su robot mientras mantienes una tecla pulsada
+detiene ese robot al instante.
 **Respuesta de las flechas** *(v2.9.2, Control remoto → Opciones de control remoto)*: cuánto empujan las teclas el joystick: **1 Suave** (un tercio
 del recorrido), **2 Media** (la mitad) o **3 Máxima** (hasta el fondo). La primera pulsación de una flecha tras cada inicio de la cámara pregunta cuál (haz clic, o pulsa **1**, **2** o **3**); mientras conduces, las
 mismas teclas lo cambian, y también este ajuste.
@@ -60,14 +64,16 @@ imagen de cámara de los últimos 1,5 segundos. Una parada siempre se envía.
 **Si se pierde la imagen, los controles se sueltan** *(v2.9)*. Cuando se pierde una imagen por WiFi directa o por 4G, el joystick y
 las teclas se sueltan al instante y el robot recibe una sola orden de parada.
 
-**Una imagen con retraso pausa la conducción** *(v2.8.3)*. Si la imagen de la cámara va más de unos segundos con retraso, la conducción y
-las cuchillas esperan hasta que se ponga al día, y la pantalla lo indica — nunca conduces con una imagen antigua.
+**Una imagen con retraso pausa la conducción** *(v2.8.3)*. Si la imagen de la cámara va más de un segundo con retraso, la conducción y
+las cuchillas esperan hasta que se ponga al día, y la pantalla lo indica — nunca conduces con una imagen antigua. Desde la v2.10.4 esto abarca
+todas las imágenes: WiFi a través del Toolkit, WiFi directa y 4G, en la pestaña Control remoto y en la ventana de la cámara.
 
 **Mantener la cámara encendida** *(v2.8.4)*. Normalmente la cámara se detiene — y el robot sale del control remoto — cuando la ventana no está
 en primer plano (al cabo de 15 segundos) o está oculta (al cabo de 4 segundos), para ahorrar datos 4G. Activa **Mantener la cámara encendida** (debajo de
 **Enlace de cámara**) y la cámara sigue funcionando aunque la ventana no esté en primer plano, esté minimizada o tu móvil esté bloqueado.
 Al activarlo se te pide confirmación: **tienes que detener la cámara para terminar la sesión; si no, el robot se queda en control
-remoto.** Las cuchillas solo siguen girando mientras siga llegando la imagen en directo — un móvil bloqueado no muestra imagen, así que
+remoto.** Si la página que lo activó se cierra (no solo se oculta), la sesión termina unos 5 minutos después
+*(v2.10.4)*. Las cuchillas solo siguen girando mientras siga llegando la imagen en directo — un móvil bloqueado no muestra imagen, así que
 ahí las cuchillas se detienen. Con 4G gasta datos móviles todo el tiempo.
 
 **En el móvil, toca la imagen para iniciar la cámara** *(v2.7.1)*. En lugar de desplazarte hasta un botón, toca la zona de la cámara — dice **toca para iniciar la cámara** — y arranca y pasa a pantalla completa en horizontal por sí sola. El joystick siempre queda por encima de todo lo demás. El **minimapa de posición se ajusta al tamaño de tu pantalla**, se cierra con un toque y se vuelve a abrir desde el botón del **mapa** de la esquina, así que nunca tapa el joystick ni los botones de las cuchillas.

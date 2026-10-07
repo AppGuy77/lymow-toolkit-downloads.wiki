@@ -35,14 +35,15 @@ toimii täydellisesti.
 `sudo`-oikeuksilla asennetut taustapalvelut eivät ole tämän rajoituksen alaisia. Se on koko
 syy.
 
-`sudo`-oikeuksia käytetään **vain** taustapalvelun (kansioon `/Library/LaunchDaemons`) ja
-työpöytäsovelluksen asentamiseen. Mitään ei lähetetä minnekään, muita ohjelmistoja ei asenneta järjestelmänlaajuisesti, ja
+`sudo`-oikeuksia käytetään **vain** Toolkitin, sen taustapalvelun (kansioon `/Library/LaunchDaemons`) ja
+työpöytäsovelluksen asentamiseen. Myös Toolkitin käynnistäminen käsin Päätteestä vaatii `sudo`-oikeudet *(v2.10.4)*. Mitään ei lähetetä minnekään, muita ohjelmistoja ei asenneta järjestelmänlaajuisesti, ja
 `sudo bash uninstall.sh` poistaa kaiken.
 
 ### Se saattaa siirtää itsensä, ja se on tarkoituksellista
 
-Jos purit sen **Lataukset**-, **Työpöytä**- tai **Dokumentit**-kansioon, asennusohjelma kopioi itsensä kansioon
-`/usr/local/lymow-toolkit` ja jatkaa sieltä. macOS estää taustapalveluja
+Jos purit sen **Lataukset**-, **Työpöytä**- tai **Dokumentit**-kansioon — tai versiosta v2.10.4 alkaen minne tahansa muualle
+kotikansioosi — asennusohjelma kopioi itsensä kansioon `/usr/local/lymow-toolkit` ja jatkaa sieltä; kirjautumisesi, asetuksesi ja
+karttasi tulevat mukana. macOS estää taustapalveluja
 lukemasta noita kansioita — jopa root-oikeuksin — joten niihin asennettu Toolkit ei voisi koskaan käynnistyä. Se kertoo
 sinulle, kun se siirtyy. Sen jälkeen varsinainen asennus on siellä, ja purkamasi kopion voi
 poistaa.

@@ -33,9 +33,13 @@ jamais aux réglages de l'ordinateur.
 
 **Touches fléchées** *(v2.9)*. Sur un ordinateur, le clavier pilote comme le joystick : **↑** avance, **↓** recule, **←** et **→**
 tournent, deux touches ensemble décrivent une courbe, et les relâcher arrête la tondeuse. La vitesse suit le réglage **Vitesse de pilotage max.** ;
-comme le joystick, elles ne fonctionnent qu'avec une image en direct, et jamais pendant que vous tapez dans un champ, qu'un curseur ou une liste
-déroulante a le focus, qu'une boîte de dialogue est ouverte ou que vous maintenez Ctrl / Alt / ⌘. Changer de fenêtre ou d'onglet pendant qu'une
+comme le joystick, elles ne fonctionnent qu'avec une image en direct, et jamais pendant que vous tapez dans un champ de texte, qu'une boîte de
+dialogue est ouverte ou que vous maintenez Ctrl / Alt / ⌘. Caméra allumée, les flèches **servent uniquement à piloter** *(v2.10.4)* : une liste
+déroulante, un curseur, un champ numérique ou la carte qui a le focus ne les capte jamais, et sans image en direct elles ne font rien du tout. Changer de fenêtre ou d'onglet pendant qu'une
 touche est maintenue arrête la tondeuse.
+Dans la **fenêtre de la caméra** *(v2.10.4, le 📷 sur la carte ou dans l'Aperçu)*, les flèches pilotent **la tondeuse de cette fenêtre** : le premier
+appui demande la Réactivité des flèches dans la fenêtre, et fermer la fenêtre ou changer sa tondeuse pendant qu'une touche est maintenue
+arrête aussitôt cette tondeuse.
 **Réactivité des flèches** *(v2.9.2, Télécommande → Options de la télécommande)* : jusqu'où les touches poussent le joystick — **1 Léger** (un tiers
 de la course), **2 Moyen** (la moitié) ou **3 Complet** (à fond). Le premier appui sur une flèche après chaque démarrage de la caméra demande quel niveau (cliquez, ou appuyez sur **1**, **2** ou **3**) ; pendant que vous pilotez, les
 mêmes touches le changent, tout comme ce réglage.
@@ -60,14 +64,16 @@ image de la caméra datant de moins de 1,5 seconde. Un arrêt passe toujours.
 **Une image perdue relâche les commandes** *(v2.9)*. Quand une image en WiFi direct ou en 4G se coupe, le joystick et les touches se relâchent
 aussitôt et la tondeuse reçoit un seul ordre d'arrêt.
 
-**Une image en retard met le pilotage en pause** *(v2.8.3)*. Si l'image de la caméra prend plus de quelques secondes de retard, le pilotage et
-les lames attendent qu'elle rattrape son retard, et l'écran l'indique — vous ne pilotez jamais sur une image ancienne.
+**Une image en retard met le pilotage en pause** *(v2.8.3)*. Si l'image de la caméra prend plus d'une seconde de retard, le pilotage et
+les lames attendent qu'elle rattrape son retard, et l'écran l'indique — vous ne pilotez jamais sur une image ancienne. Depuis la v2.10.4, cela couvre
+toutes les images : WiFi via le Toolkit, WiFi direct et 4G, dans l'onglet Télécommande et dans la fenêtre de la caméra.
 
 **Garder la caméra allumée** *(v2.8.4)*. Normalement, la caméra s'arrête — et la tondeuse sort de la télécommande — quand la fenêtre n'est pas
 au premier plan (au bout de 15 secondes) ou qu'elle est masquée (au bout de 4 secondes), pour économiser les données 4G. Activez **Garder la caméra allumée** (sous
 **Liaison caméra**) et la caméra continue de fonctionner quand la fenêtre n'est pas au premier plan, qu'elle est réduite ou que votre téléphone est verrouillé.
 L'activer vous demande une confirmation : **vous devez arrêter la caméra pour mettre fin à la session, sinon la tondeuse reste en
-télécommande.** Les lames ne continuent de tourner que tant que l'image en direct arrive — un téléphone verrouillé n'affiche aucune image, les
+télécommande.** Si la page qui l'a activé est fermée (pas seulement masquée), la session prend fin environ 5 minutes plus tard
+*(v2.10.4)*. Les lames ne continuent de tourner que tant que l'image en direct arrive — un téléphone verrouillé n'affiche aucune image, les
 lames s'arrêtent donc dans ce cas. En 4G, elle consomme des données cellulaires pendant tout ce temps.
 
 **Sur un téléphone, touchez l'image pour démarrer la caméra** *(v2.7.1)*. Au lieu de faire défiler jusqu'à un bouton,

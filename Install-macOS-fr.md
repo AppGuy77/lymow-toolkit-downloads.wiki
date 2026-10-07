@@ -33,14 +33,15 @@ les Réglages Système. La caméra échoue alors indéfiniment sur un réseau qu
 
 Les services d'arrière-plan installés avec `sudo` ne sont pas soumis à cette restriction. C'est toute la raison.
 
-`sudo` sert **uniquement** à installer le service d'arrière-plan (dans `/Library/LaunchDaemons`) et l'application
-du Bureau. Rien n'est envoyé nulle part, aucun autre logiciel n'est installé au niveau du système, et
+`sudo` sert **uniquement** à installer le Toolkit et son service d'arrière-plan (dans `/Library/LaunchDaemons`) et l'application
+du Bureau. Démarrer le Toolkit à la main depuis le Terminal nécessite aussi `sudo` *(v2.10.4)*. Rien n'est envoyé nulle part, aucun autre logiciel n'est installé au niveau du système, et
 `sudo bash uninstall.sh` supprime tout cela.
 
 ### Il peut se déplacer tout seul, et c'est voulu
 
-Si vous l'avez décompressé dans **Téléchargements**, **Bureau** ou **Documents**, l'installateur se copie dans
-`/usr/local/lymow-toolkit` et poursuit depuis là. macOS interdit aux services d'arrière-plan de lire ces dossiers —
+Si vous l'avez décompressé dans **Téléchargements**, **Bureau** ou **Documents** — ou, depuis la v2.10.4, n'importe où ailleurs dans votre dossier
+personnel — l'installateur se copie dans `/usr/local/lymow-toolkit` et poursuit depuis là ; votre connexion, vos réglages et vos cartes
+suivent. macOS interdit aux services d'arrière-plan de lire ces dossiers —
 même en root — donc un Toolkit installé dans l'un d'eux ne pourrait jamais démarrer. Il vous prévient quand il se
 déplace. Ensuite, la vraie installation se trouve là, et la copie que vous avez décompressée peut être supprimée.
 

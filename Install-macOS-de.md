@@ -35,14 +35,14 @@ obwohl das Netzwerk einwandfrei funktioniert.
 Hintergrunddienste, die mit `sudo` installiert werden, unterliegen dieser Einschränkung nicht. Das ist der
 ganze Grund.
 
-`sudo` wird **nur** verwendet, um den Hintergrunddienst (in `/Library/LaunchDaemons`) und die Desktop-App
-zu installieren. Nichts wird irgendwohin gesendet, keine weitere Software wird systemweit installiert, und
+`sudo` wird **nur** verwendet, um das Toolkit und seinen Hintergrunddienst (in `/Library/LaunchDaemons`) und die Desktop-App
+zu installieren. Startest du das Toolkit von Hand im Terminal, brauchst du ebenfalls `sudo` *(v2.10.4)*. Nichts wird irgendwohin gesendet, keine weitere Software wird systemweit installiert, und
 `sudo bash uninstall.sh` entfernt alles wieder.
 
 ### Er verschiebt sich unter Umständen selbst — mit Absicht
 
-Wenn du es in **Downloads**, **Schreibtisch** oder **Dokumente** entpackt hast, kopiert sich der Installer
-nach `/usr/local/lymow-toolkit` und macht von dort weiter. macOS verwehrt Hintergrunddiensten das Lesen
+Wenn du es in **Downloads**, **Schreibtisch** oder **Dokumente** entpackt hast — oder, seit v2.10.4, irgendwo sonst in deinem Benutzerordner —, kopiert sich der Installer
+nach `/usr/local/lymow-toolkit` und macht von dort weiter; deine Anmeldung, Einstellungen und Karten kommen mit. macOS verwehrt Hintergrunddiensten das Lesen
 dieser Ordner — selbst als root —, ein dort installiertes Toolkit könnte also nie starten. Der Installer
 sagt dir Bescheid, wenn er umzieht. Danach liegt die eigentliche Installation dort, und die entpackte
 Kopie kann gelöscht werden.

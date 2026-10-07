@@ -33,9 +33,12 @@ den Computer verändert.
 
 **Pfeiltasten** *(v2.9)*. Am Computer fährt die Tastatur wie der Joystick: **↑** vorwärts, **↓** rückwärts, **←** und **→**
 lenken, zwei Tasten zusammen fahren einen Bogen, und Loslassen stoppt den Mäher. Geschwindigkeit = **Max. Fahrgeschwindigkeit**. Wie
-der Joystick funktionieren sie nur mit einem Live-Bild und nie, während du in ein Feld tippst, ein Schieberegler oder eine
-Auswahlliste den Fokus hat, ein Dialog offen ist oder du Strg / Alt / ⌘ gedrückt hältst. Wechselst du das Fenster oder den Tab,
-während eine Taste gedrückt ist, stoppt der Mäher.
+der Joystick funktionieren sie nur mit einem Live-Bild und nie, während du in ein Textfeld tippst, ein Dialog offen ist oder du Strg / Alt / ⌘ gedrückt hältst. Bei
+eingeschalteter Kamera dienen die Pfeiltasten **nur zum Fahren** *(v2.10.4)*: Eine Auswahlliste, ein Schieberegler, ein Zahlenfeld oder die Karte bekommt sie nie, auch nicht mit Fokus,
+und ohne Live-Bild tun sie gar nichts. Wechselst du das Fenster oder den Tab, während eine Taste gedrückt ist, stoppt der Mäher.
+Im **Kamerafenster** *(v2.10.4, das 📷 auf der Karte oder in der Übersicht)* fahren die Pfeiltasten **den Mäher dieses Fensters**: Der erste
+Tastendruck fragt das Ansprechverhalten der Pfeiltasten im Fenster ab, und schließt du das Fenster oder wechselst seinen Mäher, während eine Taste gedrückt ist,
+stoppt dieser Mäher sofort.
 **Ansprechverhalten der Pfeiltasten** *(v2.9.2, Fernsteuerung → Fernsteuerungsoptionen)*: wie weit die Tasten den Joystick drücken — **1 Leicht** (ein Drittel
 des Wegs), **2 Mittel** (die Hälfte) oder **3 Voll** (ganz). Der erste Pfeiltastendruck nach jedem Kamerastart fragt, welche Stufe (klicken oder **1**, **2** oder **3** drücken); während du fährst, ändern
 dieselben Tasten sie, ebenso wie diese Einstellung.
@@ -61,14 +64,16 @@ Kamerabild aus den letzten 1,5 Sekunden nötig. Ein Stopp geht immer durch.
 **Ein abgerissenes Bild lässt los** *(v2.9)*. Bricht ein direktes WLAN- oder 4G-Bild ab, lassen Joystick und Tasten sofort
 los, und der Mäher bekommt einen einzigen Stopp.
 
-**Ein verspätetes Bild pausiert das Fahren** *(v2.8.3)*. Hinkt das Kamerabild mehr als ein paar Sekunden hinterher, warten
-Fahren und Messer, bis es aufgeholt hat, und der Bildschirm sagt es dir — du fährst nie nach einem alten Bild.
+**Ein verspätetes Bild pausiert das Fahren** *(v2.8.3)*. Hinkt das Kamerabild mehr als eine Sekunde hinterher, warten
+Fahren und Messer, bis es aufgeholt hat, und der Bildschirm sagt es dir — du fährst nie nach einem alten Bild. Seit v2.10.4 gilt das
+für jedes Bild: WiFi über das Toolkit, WiFi direkt und 4G, im Tab Fernsteuerung und im Kamerafenster.
 
 **Kamera anlassen** *(v2.8.4)*. Normalerweise stoppt die Kamera — und der Mäher verlässt die Fernsteuerung —, wenn das
 Fenster nicht im Vordergrund ist (nach 15 Sekunden) oder nicht sichtbar ist (nach 4 Sekunden), um 4G-Daten zu sparen.
 Schalte **Kamera anlassen** (unter **Kameraverbindung**) ein, und die Kamera läuft weiter, wenn das Fenster nicht im
 Vordergrund ist, minimiert ist oder dein Handy gesperrt ist. Beim Einschalten wirst du um Bestätigung gebeten: **Du musst
-die Kamera stoppen, um die Sitzung zu beenden, sonst bleibt der Mäher in der Fernsteuerung.** Die Messer drehen nur weiter,
+die Kamera stoppen, um die Sitzung zu beenden, sonst bleibt der Mäher in der Fernsteuerung.** Wird die Seite, auf der du es eingeschaltet hast,
+geschlossen (nicht nur ausgeblendet), endet die Sitzung etwa 5 Minuten später *(v2.10.4)*. Die Messer drehen nur weiter,
 solange das Live-Bild ankommt — ein gesperrtes Handy zeigt kein Bild, dort stoppen die Messer also. Über 4G verbraucht
 sie die ganze Zeit Mobilfunkdaten.
 

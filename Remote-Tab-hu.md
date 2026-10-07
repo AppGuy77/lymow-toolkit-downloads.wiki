@@ -32,8 +32,12 @@ a számítógépen.
 
 **Nyílbillentyűk** *(v2.9)*. Számítógépen a billentyűzet úgy vezet, mint a joystick: **↑** előre, **↓** hátra, **←** és **→**
 kanyarodik, két billentyű együtt ívben halad, elengedésükkor pedig a fűnyíró megáll. Sebesség = **Maximális haladási sebesség**. A joystickhoz
-hasonlóan csak élő képpel működnek, és soha nem működnek, amíg egy mezőbe gépel, egy csúszka vagy legördülő lista van fókuszban, egy
-párbeszédablak nyitva van, vagy lenyomva tartja a Ctrl / Alt / ⌘ billentyűt. Ha egy billentyű lenyomva tartása közben ablakot vagy lapot vált, a fűnyíró megáll.
+hasonlóan csak élő képpel működnek, és soha nem működnek, amíg egy szövegmezőbe gépel, egy
+párbeszédablak nyitva van, vagy lenyomva tartja a Ctrl / Alt / ⌘ billentyűt. Bekapcsolt kamerával a nyilak **csak vezetnek** *(v2.10.4)*: a fókuszban lévő legördülő lista, csúszka,
+számmező vagy a térkép soha nem kapja meg őket, élő kép nélkül pedig egyáltalán semmit sem csinálnak. Ha egy billentyű lenyomva tartása közben ablakot vagy lapot vált, a fűnyíró megáll.
+A **kamera ablakában** *(v2.10.4, a térképen vagy az Áttekintésben lévő 📷)* a nyilak **az adott ablak fűnyíróját** vezetik: az első
+lenyomáskor az ablakon belül kérdez rá a nyílbillentyűk érzékenységére, és ha egy billentyű lenyomva tartása közben bezárja az ablakot vagy
+fűnyírót vált benne, a vezetett fűnyíró azonnal megáll.
 **Nyílbillentyűk érzékenysége** *(v2.9.2, Távirányító → Távirányító beállításai)*: mennyire tolják ki a billentyűk a joystickot — **1 Enyhe** (az út
 harmadáig), **2 Közepes** (félig) vagy **3 Teljes** (végig). A kamera minden indítása utáni első nyílbillentyű-lenyomáskor a rendszer megkérdezi, melyiket kéri (kattintson, vagy nyomja meg az **1**, **2** vagy **3** billentyűt); vezetés közben
 ugyanezek a billentyűk módosítják, ahogy ez a beállítás is.
@@ -58,14 +62,16 @@ az utolsó 1,5 másodpercből származó kamerakép szükséges. A leállítás 
 **A megszakadt kép elengedi a vezérlést** *(v2.9)*. Ha egy közvetlen WiFi-s vagy 4G-s kép megszakad, a joystick és a billentyűk azonnal
 elengednek, és a fűnyíró egyetlen leállítási parancsot kap.
 
-**A késve érkező kép szünetelteti a vezetést** *(v2.8.3)*. Ha a kamerakép néhány másodpercnél többet késik, a vezetés és
-a kések várnak, amíg be nem hozza a lemaradást, és ezt a képernyő ki is írja — soha nem vezet régi kép alapján.
+**A késve érkező kép szünetelteti a vezetést** *(v2.8.3)*. Ha a kamerakép egy másodpercnél többet késik, a vezetés és
+a kések várnak, amíg be nem hozza a lemaradást, és ezt a képernyő ki is írja — soha nem vezet régi kép alapján. A v2.10.4 óta ez
+minden képre vonatkozik: a Toolkiten keresztüli WiFi-s, a közvetlen WiFi-s és a 4G-s képre is, a Távirányító lapon és a kamera ablakában egyaránt.
 
 **Kamera bekapcsolva tartása** *(v2.8.4)*. Alapesetben a kamera leáll — és a fűnyíró kilép a távirányításból —, ha az
 ablak nincs előtérben (15 másodperc után) vagy el van rejtve (4 másodperc után), hogy kímélje a 4G-s mobiladatot.
 Kapcsolja be a **Kamera bekapcsolva tartása** lehetőséget (a **Kamerakapcsolat** alatt), és a kamera akkor is tovább fut,
 ha az ablak nincs előtérben, kis méretre van állítva, vagy a telefonja le van zárva. Bekapcsoláskor megerősítést kér:
-**a munkamenet befejezéséhez le kell állítania a kamerát, különben a fűnyíró távirányításban marad.** A kések csak addig
+**a munkamenet befejezéséhez le kell állítania a kamerát, különben a fűnyíró távirányításban marad.** Ha azt az oldalt, amelyen
+bekapcsolta, bezárja (nem csak elrejti), a munkamenet körülbelül 5 perccel később véget ér *(v2.10.4)*. A kések csak addig
 forognak tovább, amíg élő kamerakép érkezik — a lezárt telefon nem mutat képet, így ilyenkor a kések leállnak. 4G-n
 végig mobiladatot használ.
 

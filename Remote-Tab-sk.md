@@ -33,8 +33,11 @@ nastavenie na počítači.
 
 **Klávesy so šípkami** *(v2.9)*. Na počítači riadi klávesnica rovnako ako joystick: **↑** dopredu, **↓** dozadu, **←** a **→**
 otáčajú, dva klávesy naraz vedú kosačku po oblúku a po ich pustení sa kosačka zastaví. Rýchlosť = **Max. rýchlosť jazdy**. Rovnako ako
-joystick fungujú iba so živým obrazom a nikdy, keď píšete do poľa, máte zameraný posuvník alebo rozbaľovací zoznam, máte otvorené
-dialógové okno alebo držíte Ctrl / Alt / ⌘. Prepnutie okna alebo karty počas držania klávesu kosačku zastaví.
+joystick fungujú iba so živým obrazom a nikdy, keď píšete do textového poľa, máte otvorené
+dialógové okno alebo držíte Ctrl / Alt / ⌘. So zapnutou kamerou šípky slúžia **iba na jazdu** *(v2.10.4)*: zameraný rozbaľovací zoznam, posuvník, číselné pole ani mapa ich nikdy neprevezmú
+a bez živého obrazu nerobia vôbec nič. Prepnutie okna alebo karty počas držania klávesu kosačku zastaví.
+V **okne kamery** *(v2.10.4, 📷 na mape alebo v Prehľade)* šípky riadia **kosačku tohto okna**: prvé stlačenie sa priamo v okne opýta na Citlivosť šípok
+a zatvorenie okna alebo prepnutie jeho kosačky počas držania klávesu túto kosačku okamžite zastaví.
 **Citlivosť šípok** *(v2.9.2, Ovládanie → Možnosti ovládania)*: ako ďaleko klávesy vychýlia joystick — **1 Jemne** (do tretiny
 dráhy), **2 Stredne** (do polovice) alebo **3 Naplno** (až na doraz). Prvé stlačenie šípky po každom spustení kamery sa opýta, ktorú úroveň chcete (kliknite alebo stlačte **1**, **2** alebo **3**); počas jazdy ju
 menia tie isté klávesy a rovnako aj toto nastavenie.
@@ -59,14 +62,16 @@ obraz z kamery z posledných 1,5 sekundy. Zastavenie sa odošle vždy.
 **Prerušený obraz uvoľní ovládanie** *(v2.9)*. Keď sa obraz cez priamu WiFi alebo 4G preruší, joystick aj klávesy sa okamžite
 uvoľnia a kosačka dostane jeden príkaz na zastavenie.
 
-**Oneskorený obraz pozastaví jazdu** *(v2.8.3)*. Ak obraz z kamery zaostane o viac ako niekoľko sekúnd, jazda aj
-nože počkajú, kým obraz znova nebude aktuálny, a obrazovka to oznámi — nikdy nejazdíte podľa starého obrazu.
+**Oneskorený obraz pozastaví jazdu** *(v2.8.3)*. Ak obraz z kamery zaostane o viac ako sekundu, jazda aj
+nože počkajú, kým obraz znova nebude aktuálny, a obrazovka to oznámi — nikdy nejazdíte podľa starého obrazu. Od verzie v2.10.4 to platí pre
+každý obraz: WiFi cez Toolkit, WiFi priamo aj 4G, na karte Ovládanie aj v okne kamery.
 
 **Ponechať kameru zapnutú** *(v2.8.4)*. Za normálnych okolností sa kamera zastaví — a kosačka vystúpi z diaľkového ovládania —,
 keď okno nie je v popredí (po 15 sekundách) alebo je skryté (po 4 sekundách), aby sa šetrili dáta na 4G. Zapnite
 **Ponechať kameru zapnutú** (pod ovládacím prvkom **Spojenie kamery**) a kamera pobeží ďalej, aj keď okno nie je v popredí,
 je minimalizované alebo máte uzamknutý telefón. Pri zapnutí vás Toolkit požiada o potvrdenie: **reláciu musíte ukončiť
-zastavením kamery, inak kosačka zostane v diaľkovom ovládaní.** Nože sa točia iba dovtedy, kým prichádza živý obraz —
+zastavením kamery, inak kosačka zostane v diaľkovom ovládaní.** Ak sa stránka, ktorá túto možnosť zapla, zatvorí (nielen skryje), relácia sa skončí približne o 5 minút neskôr
+*(v2.10.4)*. Nože sa točia iba dovtedy, kým prichádza živý obraz —
 uzamknutý telefón žiadny obraz nezobrazuje, takže nože sa vtedy zastavia. Na 4G sa po celý čas spotrebúvajú mobilné dáta.
 
 **Na telefóne spustíte kameru ťuknutím na obrázok** *(v2.7.1)*. Namiesto posúvania k tlačidlu ťuknite na oblasť kamery — je na nej nápis **ťuknutím spustíte kameru** — a kamera sa sama spustí a prejde na celú obrazovku na šírku. Joystick vždy sedí nad všetkým ostatným. **Minimapa polohy má veľkosť podľa vašej obrazovky**, zatvorí sa ťuknutím a znova sa otvorí tlačidlom **mapy** v rohu, takže nikdy nezakrýva joystick ani tlačidlá nožov.

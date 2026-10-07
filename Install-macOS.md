@@ -35,14 +35,15 @@ working perfectly.
 Background services installed with `sudo` are not subject to that restriction. That is the whole
 reason.
 
-`sudo` is used **only** to install the background service (in `/Library/LaunchDaemons`) and the
-Desktop app. Nothing is sent anywhere, no other software is installed system-wide, and
+`sudo` is used **only** to install the Toolkit and its background service (in `/Library/LaunchDaemons`) and the
+Desktop app. Starting the Toolkit by hand from Terminal also needs `sudo` *(v2.10.4)*. Nothing is sent anywhere, no other software is installed system-wide, and
 `sudo bash uninstall.sh` removes all of it.
 
 ### It may move itself, and that is deliberate
 
-If you unpacked it in **Downloads**, **Desktop** or **Documents**, the installer copies itself to
-`/usr/local/lymow-toolkit` and carries on from there. macOS blocks background services from
+If you unpacked it in **Downloads**, **Desktop** or **Documents** — or, since v2.10.4, anywhere else in your home
+folder — the installer copies itself to `/usr/local/lymow-toolkit` and carries on from there; your sign-in, settings and
+maps come along. macOS blocks background services from
 reading those folders — even as root — so a Toolkit installed in one could never start. It tells
 you when it moves. Afterwards the real install lives there, and the copy you unpacked can be
 deleted.

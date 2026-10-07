@@ -35,14 +35,15 @@ veikia puikiai.
 Foninėms paslaugoms, įdiegtoms su `sudo`, šis apribojimas netaikomas. Tai ir yra visa
 priežastis.
 
-`sudo` naudojama **tik** foninei paslaugai (aplanke `/Library/LaunchDaemons`) ir
-darbalaukio programai įdiegti. Niekas niekur nesiunčiama, jokia kita programinė įranga nediegiama visoje sistemoje, o
+`sudo` naudojama **tik** Toolkit ir jo foninei paslaugai (aplanke `/Library/LaunchDaemons`) bei
+darbalaukio programai įdiegti. Paleidžiant Toolkit rankiniu būdu iš „Terminal“ taip pat reikia `sudo` *(v2.10.4)*. Niekas niekur nesiunčiama, jokia kita programinė įranga nediegiama visoje sistemoje, o
 `sudo bash uninstall.sh` viską pašalina.
 
 ### Jis gali pats persikelti, ir tai daroma tyčia
 
-Jei išpakavote aplanke **Downloads**, **Desktop** ar **Documents**, diegimo programa nusikopijuoja į
-`/usr/local/lymow-toolkit` ir tęsia darbą iš ten. „macOS“ neleidžia foninėms paslaugoms
+Jei išpakavote aplanke **Downloads**, **Desktop** ar **Documents** — arba, nuo v2.10.4, bet kur kitur savo namų
+aplanke — diegimo programa nusikopijuoja į `/usr/local/lymow-toolkit` ir tęsia darbą iš ten; jūsų prisijungimas, nustatymai ir
+žemėlapiai perkeliami kartu. „macOS“ neleidžia foninėms paslaugoms
 skaityti tų aplankų — net ir root teisėmis — todėl viename iš jų įdiegtas Toolkit niekada nepasileistų. Persikeldama ji
 jums apie tai praneša. Po to tikrasis diegimas yra ten, o išpakuotą kopiją galima
 ištrinti.

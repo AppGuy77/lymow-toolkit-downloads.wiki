@@ -32,8 +32,12 @@ kunagi arvutit.
 
 **Nooleklahvid** *(v2.9)*. Arvutis juhib klaviatuur nagu juhtkang: **↑** edasi, **↓** tagasi, **←** ja **→**
 pööravad, kaks klahvi koos sõidavad kaares ning lahti laskmine peatab niiduki. Kiirus = **Maksimaalne sõidukiirus**. Nagu juhtkang,
-töötavad need ainult otsepildiga ja mitte kunagi siis, kui kirjutad väljale, liugur või rippmenüü on fookuses, dialoog on
-avatud või hoiad all Ctrl / Alt / ⌘. Akna või vahelehe vahetamine klahvi all hoides peatab niiduki.
+töötavad need ainult otsepildiga ja mitte kunagi siis, kui kirjutad tekstiväljale, dialoog on avatud või hoiad all Ctrl / Alt / ⌘. Kui
+kaamera on sees, nooled **ainult juhivad** *(v2.10.4)*: fookuses olev rippmenüü, liugur, numbriväli ega kaart ei võta neid kunagi endale,
+ja ilma otsepildita ei tee need üldse midagi. Akna või vahelehe vahetamine klahvi all hoides peatab niiduki.
+**Kaameraaknas** *(v2.10.4, 📷 kaardil või Ülevaates)* juhivad nooled **selle akna niidukit**: esimene
+vajutus küsib nooleklahvide tundlikkust akna sees ning akna sulgemine või selle niiduki vahetamine klahvi all hoides
+peatab selle niiduki kohe.
 **Nooleklahvide tundlikkus** *(v2.9.2, Kaugjuhtimine → Kaugjuhtimise valikud)*: kui kaugele klahvid juhtkangi lükkavad — **1 Kerge** (kolmandik
 teest), **2 Keskmine** (pool) või **3 Täis** (lõpuni). Esimene noolevajutus pärast iga kaamera käivitamist küsib, milline (klõpsa või vajuta **1**, **2** või **3**); sõidu ajal muudavad seda
 samad klahvid ja ka see seade.
@@ -58,14 +62,16 @@ kaamerapilti viimase 1,5 sekundi seest. Peatamiskäsk läheb alati läbi.
 **Katkenud pilt vabastab juhtimise** *(v2.9)*. Kui otse-WiFi või 4G pilt katkeb, lasevad juhtkang ja klahvid kohe lahti
 ja niiduk saab ühe peatamiskäsu.
 
-**Hilinev pilt peatab sõitmise** *(v2.8.3)*. Kui kaamerapilt jääb rohkem kui mõne sekundi võrra maha, ootavad sõitmine ja
-terad, kuni see järele jõuab, ning ekraan ütleb seda — sa ei sõida kunagi vana pildi järgi.
+**Hilinev pilt peatab sõitmise** *(v2.8.3)*. Kui kaamerapilt jääb rohkem kui sekundi võrra maha, ootavad sõitmine ja
+terad, kuni see järele jõuab, ning ekraan ütleb seda — sa ei sõida kunagi vana pildi järgi. Alates v2.10.4 kehtib see
+iga pildi kohta: WiFi Toolkiti kaudu, otsene WiFi ja 4G, vahekaardil Kaugjuhtimine ja kaameraaknas.
 
 **Hoia kaamera sees** *(v2.8.4)*. Tavaliselt kaamera peatub — ja niiduk väljub kaugjuhtimisest —, kui aken pole
 esiplaanil (15 sekundi pärast) või on peidetud (4 sekundi pärast), et säästa 4G andmesidet. Lülita sisse **Hoia kaamera sees** (juhtelemendi
 **Kaamera ühendus** all) ja kaamera töötab edasi ka siis, kui aken pole esiplaanil, on minimeeritud või su telefon on lukus.
 Sisselülitamisel palutakse sul kinnitada: **seansi lõpetamiseks pead kaamera peatama, muidu jääb niiduk
-kaugjuhtimisele.** Terad keerlevad edasi ainult seni, kuni otsepilt kohale tuleb — lukus telefon pilti ei näita, nii et
+kaugjuhtimisele.** Kui leht, millelt see sisse lülitati, suletakse (mitte ainult peidetakse), lõpeb seanss umbes 5 minuti pärast
+*(v2.10.4)*. Terad keerlevad edasi ainult seni, kuni otsepilt kohale tuleb — lukus telefon pilti ei näita, nii et
 siis terad peatuvad. 4G-l kulutab see kogu aeg mobiilset andmesidet.
 
 **Telefonis puuduta pilti, et kaamera käivitada** *(v2.7.1)*. Nupuni kerimise asemel puuduta kaameraala — sellel on kiri **puuduta kaamera käivitamiseks** — ning see käivitub ja läheb ise täisekraanile rõhtpaigutuses. Juhtkang jääb alati kõige peale. Asukoha **minikaart on sinu ekraani suurune**, sulgub puudutusega ja avaneb uuesti nurgas olevast **kaardi**nupust, nii et see ei kata kunagi juhtkangi ega terade nuppe.
