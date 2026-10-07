@@ -1,5 +1,13 @@
 # Release History
 
+## v2.10.5 — 2026-10-07
+
+An update fix for Mac and Linux. v2.10.4 stopped with a Python version message on Macs and Linux machines running
+Python 3.10, and on Intel Macs; the in-app update and `install.sh` should install again there, and anyone still on
+v2.10.3 gets everything in v2.10.4 with it. On a Mac or Linux machine without Python 3.10 or newer, `install.sh` now
+always downloads Python 3.12. If an update cannot install its Python packages, the message names the Python version the
+install runs.
+
 ## v2.10.4 — 2026-10-07
 
 Processor, remote-control and camera fixes, and security patches. **Processor:** one core should no longer stay busy
