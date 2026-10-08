@@ -65,7 +65,8 @@ and the mower gets one stop.
 
 **A late picture pauses driving** *(v2.8.3)*. If the camera picture falls more than a second behind, driving and the
 blades wait until it catches up, and the screen says so — you never drive on an old picture. Since v2.10.4 this covers
-every picture: WiFi through the Toolkit, WiFi direct and 4G, in the Remote tab and in the camera window.
+every picture: WiFi through the Toolkit, WiFi direct and 4G, in the Remote tab and in the camera window. Driving resumes
+once the picture has been back under a second for a full second *(v2.10.6)*.
 
 **Keep camera on** *(v2.8.4)*. Normally the camera stops — and the mower leaves remote control — when the window is not
 in front (after 15 seconds) or is hidden (after 4 seconds), to save 4G data. Switch on **Keep camera on** (below

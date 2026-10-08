@@ -1,5 +1,13 @@
 # Release History
 
+## v2.10.6 — 2026-10-07
+
+A remote-control fix. When the camera picture falls more than a second behind, driving and the blades still wait;
+driving should now resume once the picture has been back under a second for a full second, in the Remote tab and the
+camera window. Before, the picture had to get under 0.7 s, and a phone whose picture stayed just under a second — most
+often on WiFi through the Toolkit away from home — could stay paused. Each pause and resume is recorded in the
+downloadable event log.
+
 ## v2.10.5 — 2026-10-07
 
 An update fix for Mac and Linux. v2.10.4 stopped with a Python version message on Macs and Linux machines running
