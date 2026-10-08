@@ -65,7 +65,7 @@ och klipparen får ett enda stoppkommando.
 
 **En försenad bild pausar körningen** *(v2.8.3)*. Om kamerabilden hamnar mer än en sekund efter väntar körningen och
 knivarna tills den har kommit ikapp, och skärmen säger det — du kör aldrig på en gammal bild. Sedan v2.10.4 gäller detta
-varje bild: WiFi via Toolkit, WiFi direkt och 4G, på fliken Fjärrstyrning och i kamerafönstret.
+varje bild: WiFi via Toolkit, WiFi direkt och 4G, på fliken Fjärrstyrning och i kamerafönstret. Körningen återupptas så snart bilden i en hel sekund åter har legat mindre än en sekund efter *(v2.10.6)*.
 
 **Håll kameran på** *(v2.8.4)*. Normalt stoppas kameran — och klipparen lämnar fjärrstyrningen — när fönstret inte
 ligger längst fram (efter 15 sekunder) eller är dolt (efter 4 sekunder), för att spara 4G-data. Slå på **Håll kameran på** (under

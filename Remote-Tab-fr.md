@@ -66,7 +66,7 @@ aussitôt et la tondeuse reçoit un seul ordre d'arrêt.
 
 **Une image en retard met le pilotage en pause** *(v2.8.3)*. Si l'image de la caméra prend plus d'une seconde de retard, le pilotage et
 les lames attendent qu'elle rattrape son retard, et l'écran l'indique — vous ne pilotez jamais sur une image ancienne. Depuis la v2.10.4, cela couvre
-toutes les images : WiFi via le Toolkit, WiFi direct et 4G, dans l'onglet Télécommande et dans la fenêtre de la caméra.
+toutes les images : WiFi via le Toolkit, WiFi direct et 4G, dans l'onglet Télécommande et dans la fenêtre de la caméra. La conduite reprend dès que l'image est revenue sous une seconde de retard pendant une seconde entière *(v2.10.6)*.
 
 **Garder la caméra allumée** *(v2.8.4)*. Normalement, la caméra s'arrête — et la tondeuse sort de la télécommande — quand la fenêtre n'est pas
 au premier plan (au bout de 15 secondes) ou qu'elle est masquée (au bout de 4 secondes), pour économiser les données 4G. Activez **Garder la caméra allumée** (sous

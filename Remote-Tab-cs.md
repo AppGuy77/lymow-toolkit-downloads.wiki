@@ -65,7 +65,7 @@ uvolní a sekačka dostane jeden povel k zastavení.
 
 **Zpožděný obraz pozastaví jízdu** *(v2.8.3)*. Pokud obraz z kamery zaostane o víc než sekundu, jízda i
 nože počkají, dokud obraz nedožene zpoždění, a obrazovka to oznámí — nikdy neřídíte podle starého obrazu. Od v2.10.4 to platí
-pro každý obraz: WiFi přes Toolkit, WiFi přímo i 4G, na kartě Ovládání i v okně kamery.
+pro každý obraz: WiFi přes Toolkit, WiFi přímo i 4G, na kartě Ovládání i v okně kamery. Jízda pokračuje, jakmile je obraz celou sekundu opět zpožděn o méně než sekundu *(v2.10.6)*.
 
 **Ponechat kameru zapnutou** *(v2.8.4)*. Aby se šetřila data 4G, kamera se běžně zastaví — a sekačka opustí dálkové ovládání — když okno
 není v popředí (po 15 sekundách) nebo je skryté (po 4 sekundách). Zapněte **Ponechat kameru zapnutou** (pod

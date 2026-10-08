@@ -65,7 +65,7 @@ og plæneklipperen får ét stop.
 
 **Et forsinket billede sætter kørslen på pause** *(v2.8.3)*. Hvis kamerabilledet kommer mere end et sekund bagud, venter
 kørslen og knivene, indtil det har indhentet forsinkelsen, og skærmen siger det — du kører aldrig efter et gammelt billede. Siden v2.10.4 gælder det
-alle billeder: WiFi gennem Toolkittet, WiFi direkte og 4G, i fanen Fjernstyring og i kameravinduet.
+alle billeder: WiFi gennem Toolkittet, WiFi direkte og 4G, i fanen Fjernstyring og i kameravinduet. Kørslen genoptages, så snart billedet i et helt sekund igen har været under et sekund bagud *(v2.10.6)*.
 
 **Hold kameraet tændt** *(v2.8.4)*. Normalt stopper kameraet — og plæneklipperen går ud af fjernstyring — når vinduet ikke
 er i forgrunden (efter 15 sekunder) eller er skjult (efter 4 sekunder), for at spare på 4G-data. Slår du **Hold kameraet tændt**

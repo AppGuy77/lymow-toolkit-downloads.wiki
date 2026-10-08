@@ -64,7 +64,7 @@ uvoľnia a kosačka dostane jeden príkaz na zastavenie.
 
 **Oneskorený obraz pozastaví jazdu** *(v2.8.3)*. Ak obraz z kamery zaostane o viac ako sekundu, jazda aj
 nože počkajú, kým obraz znova nebude aktuálny, a obrazovka to oznámi — nikdy nejazdíte podľa starého obrazu. Od verzie v2.10.4 to platí pre
-každý obraz: WiFi cez Toolkit, WiFi priamo aj 4G, na karte Ovládanie aj v okne kamery.
+každý obraz: WiFi cez Toolkit, WiFi priamo aj 4G, na karte Ovládanie aj v okne kamery. Jazda pokračuje, len čo je obraz celú sekundu opäť oneskorený o menej ako sekundu *(v2.10.6)*.
 
 **Ponechať kameru zapnutú** *(v2.8.4)*. Za normálnych okolností sa kamera zastaví — a kosačka vystúpi z diaľkového ovládania —,
 keď okno nie je v popredí (po 15 sekundách) alebo je skryté (po 4 sekundách), aby sa šetrili dáta na 4G. Zapnite

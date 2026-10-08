@@ -67,7 +67,7 @@ soltam-se de imediato e o robô recebe uma única ordem de paragem.
 
 **Uma imagem atrasada põe a condução em pausa** *(v2.8.3)*. Se a imagem da câmara ficar mais de um segundo atrasada,
 a condução e as lâminas esperam até ela recuperar o atraso, e o ecrã indica-o — nunca conduz com base numa imagem antiga. Desde a v2.10.4, isto abrange
-todas as imagens: WiFi através do Toolkit, WiFi direto e 4G, no separador Comando e na janela da câmara.
+todas as imagens: WiFi através do Toolkit, WiFi direto e 4G, no separador Comando e na janela da câmara. A condução é retomada assim que a imagem volta a estar menos de um segundo atrasada durante um segundo inteiro *(v2.10.6)*.
 
 **Manter a câmara ligada** *(v2.8.4)*. Para poupar dados 4G, a câmara normalmente para — e o robô sai do controlo remoto — quando a
 janela não está em primeiro plano (ao fim de 15 segundos) ou fica oculta (ao fim de 4 segundos). Ligue **Manter a câmara ligada**

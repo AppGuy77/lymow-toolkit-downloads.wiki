@@ -65,7 +65,7 @@ en krijgt de maaier één stopcommando.
 
 **Een vertraagd beeld pauzeert het rijden** *(v2.8.3)*. Loopt het camerabeeld meer dan een seconde achter, dan wachten het rijden en
 de messen tot het beeld weer bij is, en het scherm meldt dat — je rijdt nooit op een oud beeld. Sinds v2.10.4 geldt dit voor
-elk beeld: WiFi via de Toolkit, direct WiFi en 4G, in het tabblad Afstandsbediening en in het cameravenster.
+elk beeld: WiFi via de Toolkit, direct WiFi en 4G, in het tabblad Afstandsbediening en in het cameravenster. Het rijden gaat verder zodra het beeld een volle seconde lang weer minder dan een seconde achterloopt *(v2.10.6)*.
 
 **Camera aan laten** *(v2.8.4)*. Normaal stopt de camera — en verlaat de maaier de afstandsbediening — als het venster niet
 op de voorgrond staat (na 15 seconden) of verborgen is (na 4 seconden), om 4G-data te sparen. Zet **Camera aan laten** aan (onder

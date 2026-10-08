@@ -66,7 +66,7 @@ los, und der Mäher bekommt einen einzigen Stopp.
 
 **Ein verspätetes Bild pausiert das Fahren** *(v2.8.3)*. Hinkt das Kamerabild mehr als eine Sekunde hinterher, warten
 Fahren und Messer, bis es aufgeholt hat, und der Bildschirm sagt es dir — du fährst nie nach einem alten Bild. Seit v2.10.4 gilt das
-für jedes Bild: WiFi über das Toolkit, WiFi direkt und 4G, im Tab Fernsteuerung und im Kamerafenster.
+für jedes Bild: WiFi über das Toolkit, WiFi direkt und 4G, im Tab Fernsteuerung und im Kamerafenster. Das Fahren geht weiter, sobald das Bild eine volle Sekunde lang wieder weniger als eine Sekunde hinterherhinkt *(v2.10.6)*.
 
 **Kamera anlassen** *(v2.8.4)*. Normalerweise stoppt die Kamera — und der Mäher verlässt die Fernsteuerung —, wenn das
 Fenster nicht im Vordergrund ist (nach 15 Sekunden) oder nicht sichtbar ist (nach 4 Sekunden), um 4G-Daten zu sparen.

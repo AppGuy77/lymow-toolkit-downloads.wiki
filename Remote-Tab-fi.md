@@ -66,7 +66,7 @@ heti irti, ja leikkuri saa yhden pysäytyskäskyn.
 
 **Myöhässä oleva kuva keskeyttää ajamisen** *(v2.8.3)*. Jos kameran kuva jää yli sekunnin jälkeen, ajaminen ja
 terät odottavat, kunnes kuva on taas ajan tasalla, ja näyttö kertoo siitä — et koskaan aja vanhan kuvan varassa. Versiosta v2.10.4
-alkaen tämä koskee jokaista kuvaa: WiFiä Toolkitin kautta, suoraa WiFiä ja 4G:tä, Kauko-ohjaus-välilehdellä ja kameraikkunassa.
+alkaen tämä koskee jokaista kuvaa: WiFiä Toolkitin kautta, suoraa WiFiä ja 4G:tä, Kauko-ohjaus-välilehdellä ja kameraikkunassa. Ajo jatkuu, kun kuva on ollut kokonaisen sekunnin ajan taas alle sekunnin jäljessä *(v2.10.6)*.
 
 **Pidä kamera päällä** *(v2.8.4)*. Tavallisesti kamera pysähtyy — ja leikkuri poistuu kauko-ohjauksesta — kun ikkuna ei
 ole etualalla (15 sekunnin jälkeen) tai se on piilossa (4 sekunnin jälkeen), jotta 4G-dataa säästyy. Kun otat

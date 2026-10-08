@@ -64,7 +64,7 @@ o vejapjovė gauna vieną sustabdymo komandą.
 
 **Vėluojantis vaizdas pristabdo vairavimą** *(v2.8.3)*. Jei kameros vaizdas atsilieka daugiau nei viena sekunde, vairavimas ir
 peiliai laukia, kol jis pasivys, ir ekrane apie tai pranešama — niekada nevairuojate pagal seną vaizdą. Nuo v2.10.4 tai taikoma
-kiekvienam vaizdui: WiFi per Toolkit, tiesioginiam WiFi ir 4G, Nuotolinio valdymo skirtuke ir kameros lange.
+kiekvienam vaizdui: WiFi per Toolkit, tiesioginiam WiFi ir 4G, Nuotolinio valdymo skirtuke ir kameros lange. Vairavimas atnaujinamas, kai vaizdas visą sekundę vėl vėluoja mažiau nei sekundę *(v2.10.6)*.
 
 **Palikti kamerą įjungtą** *(v2.8.4)*. Paprastai kamera išsijungia — o vejapjovė išeina iš nuotolinio valdymo — kai langas
 nėra pirmame plane (po 15 sekundžių) arba yra paslėptas (po 4 sekundžių), kad būtų taupomi 4G duomenys. Įjunkite

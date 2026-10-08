@@ -65,7 +65,7 @@ vadību, un pļāvējs saņem vienu apturēšanas komandu.
 
 **Novēlots attēls pauzē braukšanu** *(v2.8.3)*. Ja kameras attēls atpaliek vairāk nekā par sekundi, braukšana un
 asmeņi gaida, līdz tas panāk, un ekrāns to paziņo — jūs nekad nebraucat pēc veca attēla. Kopš v2.10.4 tas attiecas uz
-katru attēlu: WiFi caur Toolkit, tiešo WiFi un 4G, cilnē Tālvadība un kameras logā.
+katru attēlu: WiFi caur Toolkit, tiešo WiFi un 4G, cilnē Tālvadība un kameras logā. Braukšana atsākas, tiklīdz attēls veselu sekundi atkal kavējas mazāk nekā par sekundi *(v2.10.6)*.
 
 **Turēt kameru ieslēgtu** *(v2.8.4)*. Parasti kamera apstājas — un pļāvējs iziet no tālvadības —, kad logs nav
 priekšplānā (pēc 15 sekundēm) vai ir paslēpts (pēc 4 sekundēm), lai taupītu 4G datus. Ieslēdziet **Turēt kameru ieslēgtu** (zem

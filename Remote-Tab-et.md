@@ -64,7 +64,7 @@ ja niiduk saab ühe peatamiskäsu.
 
 **Hilinev pilt peatab sõitmise** *(v2.8.3)*. Kui kaamerapilt jääb rohkem kui sekundi võrra maha, ootavad sõitmine ja
 terad, kuni see järele jõuab, ning ekraan ütleb seda — sa ei sõida kunagi vana pildi järgi. Alates v2.10.4 kehtib see
-iga pildi kohta: WiFi Toolkiti kaudu, otsene WiFi ja 4G, vahekaardil Kaugjuhtimine ja kaameraaknas.
+iga pildi kohta: WiFi Toolkiti kaudu, otsene WiFi ja 4G, vahekaardil Kaugjuhtimine ja kaameraaknas. Sõit jätkub, kui pilt on terve sekundi jälle vähem kui sekundi maas olnud *(v2.10.6)*.
 
 **Hoia kaamera sees** *(v2.8.4)*. Tavaliselt kaamera peatub — ja niiduk väljub kaugjuhtimisest —, kui aken pole
 esiplaanil (15 sekundi pärast) või on peidetud (4 sekundi pärast), et säästa 4G andmesidet. Lülita sisse **Hoia kaamera sees** (juhtelemendi

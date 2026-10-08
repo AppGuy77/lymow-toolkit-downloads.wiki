@@ -66,7 +66,7 @@ las teclas se sueltan al instante y el robot recibe una sola orden de parada.
 
 **Una imagen con retraso pausa la conducción** *(v2.8.3)*. Si la imagen de la cámara va más de un segundo con retraso, la conducción y
 las cuchillas esperan hasta que se ponga al día, y la pantalla lo indica — nunca conduces con una imagen antigua. Desde la v2.10.4 esto abarca
-todas las imágenes: WiFi a través del Toolkit, WiFi directa y 4G, en la pestaña Control remoto y en la ventana de la cámara.
+todas las imágenes: WiFi a través del Toolkit, WiFi directa y 4G, en la pestaña Control remoto y en la ventana de la cámara. La conducción se reanuda en cuanto la imagen lleva un segundo completo con menos de un segundo de retraso *(v2.10.6)*.
 
 **Mantener la cámara encendida** *(v2.8.4)*. Normalmente la cámara se detiene — y el robot sale del control remoto — cuando la ventana no está
 en primer plano (al cabo de 15 segundos) o está oculta (al cabo de 4 segundos), para ahorrar datos 4G. Activa **Mantener la cámara encendida** (debajo de

@@ -65,7 +65,7 @@ rilasciano subito e il robot riceve un solo comando di arresto.
 
 **Un'immagine in ritardo mette in pausa la guida** *(v2.8.3)*. Se l'immagine della telecamera resta indietro di più di un
 secondo, la guida e le lame aspettano che si rimetta in pari, e lo schermo lo dice — non guidi mai su un'immagine vecchia. Dalla v2.10.4 questo vale per
-ogni immagine: WiFi tramite il Toolkit, WiFi diretto e 4G, nella scheda Controllo remoto e nella finestra della telecamera.
+ogni immagine: WiFi tramite il Toolkit, WiFi diretto e 4G, nella scheda Controllo remoto e nella finestra della telecamera. La guida riprende non appena l'immagine è tornata per un secondo intero sotto un secondo di ritardo *(v2.10.6)*.
 
 **Tieni la telecamera accesa** *(v2.8.4)*. Normalmente la telecamera si ferma — e il robot esce dal controllo remoto — quando la finestra non è
 in primo piano (dopo 15 secondi) o è nascosta (dopo 4 secondi), per risparmiare dati 4G. Attiva **Tieni la telecamera accesa** (sotto
