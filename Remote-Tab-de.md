@@ -277,6 +277,24 @@ ohnehin schon die Sicht verdeckt.
 fährt, wenn du den Joystick bewegst. Sie ist nicht die Mähgeschwindigkeit — die wird pro Zone in den
 **[Schnitteinstellungen](Cutting-Settings-Explained-de)** festgelegt.
 
+## Die Karte ohne Bluetooth bearbeiten 🧰 *(v2.11.0)*
+
+Du kannst die Karte des Mähers per Cloud ändern — kein Handy per Bluetooth und ohne daneben zu stehen. Auf dem Tab „Fernsteuerung“
+kannst du **Zonen umbenennen, löschen, zusammenführen und teilen**. Mit der Schaltfläche **Karte bearbeiten** auf der Kamera (schalte sie mit
+**Im Kamerabild zeigen** ein oder aus) und demselben Eintrag in den **Fernsteuerungsoptionen** kannst du außerdem **eine neue Zone, Sperrzone oder einen
+Verbindungsweg erstellen** und **einen Umriss neu zeichnen**, indem du den Mäher mit dem Live-Bild und dem Joystick fährst:
+
+- Wähle, was du erstellen willst, und fahre dann los. Eine neue Fläche **speichert sich selbst, wenn sich ihre Form schließt**; ein **Verbindungsweg** speichert sich, wenn er
+  die nächste Zone oder die Ladestation erreicht; eine **Umriss**-Bearbeitung wird mit **Fertig** abgeschlossen. Während du fährst, zeichnet sich eine Spur auf der Minikarte.
+- Der Mäher muss **angedockt sein oder warten**. Die Karte wird **zuerst gesichert**, sodass du sie über
+  **[Karten, Zonen und Sicherungen](Maps-Zones-and-Backups-de)** wiederherstellen kannst.
+- **Beim Umbenennen erscheint derselbe Name in der offiziellen Lymow-App.** Eine Zone, die du in einem älteren Toolkit umbenannt hattest, zeigt ihren neuen
+  Namen in der App, sobald du sie noch einmal umbenennst.
+- **Beim Teilen einer Zone behalten beide Hälften ihre Schnitteinstellungen**; beim **Zusammenführen** zweier Zonen wird das Ergebnis auf deine
+  globalen Einstellungen zurückgesetzt.
+
+Die Schaltfläche „Karte bearbeiten“ blendet sich zusammen mit den anderen Bedienelementen aus, wenn die Vollbild-Kamera untätig ist, und tritt beiseite, während du fährst.
+
 ## Konnektivität ✅
 
 Auch in der offiziellen App, das sind also echte Mähereinstellungen:

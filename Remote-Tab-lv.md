@@ -269,6 +269,24 @@ jau aizsedz skatu.
 jūs spiežat kursorsviru. Tas nav pļaušanas ātrums — tas tiek iestatīts katrai zonai
 **[Pļaušanas iestatījumi](Cutting-Settings-Explained-lv)**.
 
+## Rediģējiet karti bez Bluetooth 🧰 *(v2.11.0)*
+
+Jūs varat mainīt pļāvēja karti caur mākoni — bez tālruņa pa Bluetooth un bez atrašanās tā tuvumā. Cilnē Tālvadība
+jūs varat **pārdēvēt, dzēst, apvienot un sadalīt zonas**. Poga **Rediģēt karti** kamerā (ieslēdziet vai izslēdziet to ar
+**Rādīt kamerā**), kā arī tāds pats ieraksts sadaļā **Tālvadības opcijas**, ļauj arī **izveidot jaunu zonu, aizliegto zonu vai
+kanālu** un **pārzīmēt robežu**, braucot ar pļāvēju, izmantojot tiešraides attēlu un kursorsviru:
+
+- Izvēlieties, ko veidot, pēc tam brauciet. Jauna zona **saglabājas pati, kad tās forma noslēdzas**; **kanāls** saglabājas, kad sasniedz
+  nākamo zonu vai staciju; **robežas** rediģēšana tiek pabeigta ar **Gatavs**. Braucot, minikartē tiek zīmēta taka.
+- Pļāvējam jābūt **stacijā vai gaidīšanā**. Vispirms **tiek izveidota kartes rezerves kopija**, tāpēc to varat atjaunot no
+  **[Kartes, zonas un rezerves kopijas](Maps-Zones-and-Backups-lv)**.
+- **Pārdēvēšana rāda to pašu nosaukumu oficiālajā Lymow lietotnē.** Zona, kuru bijāt pārdēvējis vecākā Toolkit versijā, lietotnē rāda savu jauno
+  nosaukumu, tiklīdz to pārdēvējat vēlreiz.
+- **Zonas sadalīšana saglabā tās pļaušanas iestatījumus** abās pusēs; **divu zonu apvienošana** atiestata rezultātu uz jūsu
+  globālajiem iestatījumiem.
+
+Poga «Rediģēt karti» pakāpeniski nozūd kopā ar pārējām vadīklām, kad pilnekrāna kamera ir dīkstāvē, un atkāpjas no ceļa, kamēr braucat.
+
 ## Savienojamība ✅
 
 Pieejams arī oficiālajā lietotnē, tāpēc šie ir īsti pļāvēja iestatījumi:

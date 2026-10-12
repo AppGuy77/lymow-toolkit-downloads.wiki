@@ -270,6 +270,24 @@ La **Velocità di guida massima** sta con le altre impostazioni del robot, ed è
 spingi il joystick. Non è la velocità di taglio — quella si imposta per zona in
 **[Impostazioni di taglio](Cutting-Settings-Explained-it)**.
 
+## Modifica la mappa senza Bluetooth 🧰 *(v2.11.0)*
+
+Puoi modificare la mappa del robot tramite il cloud — niente telefono sul Bluetooth e senza stargli accanto. Dalla scheda Controllo remoto
+puoi **rinominare, eliminare, unire e dividere le zone**. Il pulsante **Modifica mappa** sulla telecamera (attivalo o disattivalo con
+**Mostra sulla telecamera**), e la stessa voce nelle **Opzioni Controllo remoto**, consente inoltre di **creare una nuova zona, zona vietata o
+corridoio** e di **ridisegnare un confine** guidando il robot con l'immagine dal vivo e il joystick:
+
+- Scegli cosa creare, poi guida. Una nuova area **si salva da sola quando la sua forma si chiude**; un **corridoio** si salva quando raggiunge
+  la zona successiva o la base; la modifica di un **confine** si conclude con **Fatto**. Mentre procedi, una traccia viene disegnata sulla minimappa.
+- Il robot deve essere **alla base o in attesa**. La mappa **viene prima sottoposta a backup**, così puoi ripristinarla da
+  **[Mappe, zone e backup](Maps-Zones-and-Backups-it)**.
+- **La rinomina mostra lo stesso nome nell'app ufficiale Lymow.** Una zona che avevi rinominato in un Toolkit più vecchio mostra il suo nuovo
+  nome nell'app una volta che la rinomini ancora una volta.
+- **Dividere una zona ne mantiene le impostazioni di taglio** su entrambe le metà; **unire** due zone riporta il risultato alle tue
+  impostazioni globali.
+
+Il pulsante Modifica mappa svanisce insieme agli altri comandi quando la telecamera a schermo intero è inattiva, e si sposta di lato mentre guidi.
+
 ## Connettività ✅
 
 Presenti anche nell'app ufficiale, quindi sono vere impostazioni del robot:

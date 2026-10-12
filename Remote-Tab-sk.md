@@ -243,6 +243,24 @@ Tam, kde video nevyplní celú obrazovku, sedia prepínače mapy v čiernom pruh
 
 **Max. rýchlosť jazdy** patrí k ostatným nastaveniam kosačky a je to rýchlosť, ktorou kosačka jazdí, keď potlačíte joystick. Nie je to rýchlosť kosenia — tá sa nastavuje pre každú zónu v časti **[Nastavenia kosenia](Cutting-Settings-Explained-sk)**.
 
+## Úprava mapy bez Bluetooth 🧰 *(v2.11.0)*
+
+Mapu kosačky môžete meniť cez cloud — bez telefónu na Bluetooth a bez toho, aby ste stáli pri nej. Na karte Ovládanie
+môžete **premenovať, odstrániť, zlúčiť a rozdeliť zóny**. Tlačidlo **Upraviť mapu** na kamere (zapnete alebo vypnete ho cez
+**Zobraziť na kamere**) a tá istá položka v časti **Možnosti ovládania** vám navyše umožní **vytvoriť novú zónu, zakázanú oblasť alebo
+prechod** a **prekresliť hranicu** riadením kosačky so živým obrazom a joystickom:
+
+- Vyberte, čo chcete vytvoriť, a potom riaďte. Nová oblasť **sa uloží sama, keď sa jej tvar uzavrie**; **prechod** sa uloží, keď dosiahne
+  ďalšiu zónu alebo stanicu; úprava **hranice** sa dokončí tlačidlom **Hotovo**. Ako idete, na mini-mape sa kreslí stopa.
+- Kosačka musí byť **v stanici alebo čakať**. Mapa sa **najprv zálohuje**, takže ju môžete obnoviť z
+  **[Mapy, zóny a zálohy](Maps-Zones-and-Backups-sk)**.
+- **Premenovanie zobrazí rovnaký názov v oficiálnej aplikácii Lymow.** Zóna, ktorú ste premenovali v staršom Toolkite, zobrazí svoj nový
+  názov v aplikácii, len čo ju premenujete ešte raz.
+- **Rozdelenie zóny ponechá jej nastavenia kosenia** na oboch poloviciach; **zlúčenie** dvoch zón vráti výsledok na vaše
+  globálne nastavenia.
+
+Tlačidlo Upraviť mapu sa stráca spolu s ostatnými ovládacími prvkami, keď je celoobrazovková kamera nečinná, a počas jazdy ustúpi nabok.
+
 ## Pripojenie ✅
 
 Aj v oficiálnej aplikácii, takže toto sú skutočné nastavenia kosačky:

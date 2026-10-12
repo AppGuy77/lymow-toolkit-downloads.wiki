@@ -263,6 +263,24 @@ Jízda/Ústrojí sedí úplně u spodního okraje, kde už výhled blokuje samot
 zatlačíte na joystick. Není to rychlost sekání — ta se nastavuje pro každou zónu v
 **[Nastavení sekání](Cutting-Settings-Explained-cs)**.
 
+## Úprava mapy bez Bluetooth 🧰 *(v2.11.0)*
+
+Mapu sekačky můžete měnit přes cloud — bez telefonu na Bluetooth a bez toho, abyste stáli u ní. Na kartě Ovládání
+můžete **zóny přejmenovat, smazat, sloučit a rozdělit**. Tlačítko **Upravit mapu** na kameře (zapnete nebo vypnete ho pomocí
+**Zobrazit na kameře**) a stejná položka v **Možnostech ovládání** umožňují také **vytvořit novou zónu, zakázanou zónu nebo
+průchod** a **překreslit hranici** tak, že sekačku řídíte pomocí živého obrazu a joysticku:
+
+- Vyberte, co chcete vytvořit, a pak řiďte. Nová plocha **se uloží sama, jakmile se její tvar uzavře**; **průchod** se uloží,
+  jakmile dosáhne další zóny nebo stanice; úprava **hranice** se dokončí tlačítkem **Hotovo**. Při jízdě se na minimapě kreslí stopa.
+- Sekačka musí být **ve stanici nebo čekat**. Mapa se **nejprve zálohuje**, takže ji můžete obnovit z
+  **[Mapy, zóny a zálohy](Maps-Zones-and-Backups-cs)**.
+- **Přejmenování zobrazí stejný název v oficiální aplikaci Lymow.** Zóna, kterou jste přejmenovali ve starší verzi Toolkitu, zobrazí v aplikaci svůj nový
+  název, jakmile ji přejmenujete ještě jednou.
+- **Rozdělení zóny zachová její nastavení sekání** na obou polovinách; **sloučení** dvou zón vrátí výsledek na vaše
+  globální nastavení.
+
+Tlačítko Upravit mapu se ztlumí spolu s ostatními ovládacími prvky, když je celoobrazovková kamera nečinná, a během jízdy ustoupí stranou.
+
 ## Připojení ✅
 
 Také v oficiální aplikaci, takže tohle jsou skutečná nastavení sekačky:

@@ -264,6 +264,24 @@ het zicht toch al blokkeert.
 je de joystick induwt. Het is niet de maaisnelheid — die stel je per zone in onder
 **[Maai-instellingen](Cutting-Settings-Explained-nl)**.
 
+## De kaart bewerken zonder Bluetooth 🧰 *(v2.11.0)*
+
+Je kunt de kaart van de maaier via de cloud wijzigen — geen telefoon op Bluetooth en niet ernaast staan. Op het tabblad Afstandsbediening
+kun je **zones hernoemen, verwijderen, samenvoegen en splitsen**. Met de knop **Kaart bewerken** op de camera (aan of uit te zetten met
+**Tonen op camera**), en met dezelfde optie in de **Afstandsbedieningsopties**, kun je ook **een nieuwe zone, verboden zone of
+doorgang maken** en **een grens opnieuw tekenen** door de maaier te besturen met het livebeeld en de joystick:
+
+- Kies wat je wilt maken en rijd dan. Een nieuw gebied **slaat zichzelf op zodra zijn vorm sluit**; een **doorgang** slaat op zodra hij
+  de volgende zone of het laadstation bereikt; een **grens**bewerking rond je af met **Klaar**. Terwijl je rijdt, wordt er een spoor op de minikaart getekend.
+- De maaier moet **in het laadstation staan of wachten**. De kaart wordt **eerst geback-upt**, zodat je hem kunt herstellen vanuit
+  **[Kaarten, zones en back-ups](Maps-Zones-and-Backups-nl)**.
+- **Bij hernoemen verschijnt dezelfde naam in de officiële Lymow-app.** Een zone die je in een oudere Toolkit had hernoemd, toont zijn nieuwe
+  naam in de app zodra je hem nog één keer hernoemt.
+- **Bij het splitsen van een zone blijven de maai-instellingen behouden** op beide helften; **samenvoegen** van twee zones zet het resultaat terug op je
+  globale instellingen.
+
+De knop Kaart bewerken vervaagt samen met de andere bediening wanneer de camera op volledig scherm inactief is, en gaat opzij terwijl je rijdt.
+
 ## Verbindingen ✅
 
 Zitten ook in de officiële app, dus dit zijn echte maaierinstellingen:

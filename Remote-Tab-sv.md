@@ -285,6 +285,24 @@ redan skymmer sikten.
 du trycker joysticken. Det är inte klipphastigheten — den ställs in per zon i
 **[Klippinställningar](Cutting-Settings-Explained-sv)**.
 
+## Redigera kartan utan Bluetooth 🧰 *(v2.11.0)*
+
+Du kan ändra klipparens karta via molnet — ingen telefon på Bluetooth och utan att stå bredvid den. Från fliken Fjärrstyrning
+kan du **byta namn på, ta bort, slå ihop och dela zoner**. Knappen **Redigera karta** på kameran (slå på eller av den med
+**Visa på kameran**), och samma post i **Fjärrstyrningsalternativ**, låter dig också **skapa en ny zon, förbjuden zon eller
+passage** och **rita om en gräns** genom att köra klipparen med livebilden och joysticken:
+
+- Välj vad du vill skapa och kör sedan. Ett nytt område **sparar sig självt när dess form sluts**; en **passage** sparas när den
+  når nästa zon eller laddstationen; en **gräns**redigering avslutas med **Klart**. Ett spår ritas på minikartan medan du kör.
+- Klipparen måste vara **dockad eller i väntläge**. Kartan **säkerhetskopieras först**, så att du kan återställa den från
+  **[Kartor, zoner och säkerhetskopior](Maps-Zones-and-Backups-sv)**.
+- **Namnbyte visar samma namn i den officiella Lymow-appen.** En zon som du bytt namn på i en äldre Toolkit visar sitt nya
+  namn i appen när du byter namn på den en gång till.
+- **Att dela en zon behåller dess klippinställningar** på båda halvorna; **att slå ihop** två zoner återställer resultatet till
+  dina globala inställningar.
+
+Knappen Redigera karta tonas bort tillsammans med de andra reglagen när helskärmskameran är inaktiv, och går åt sidan medan du kör.
+
 ## Anslutningar ✅
 
 Finns även i den officiella appen, så det här är riktiga klipparinställningar:

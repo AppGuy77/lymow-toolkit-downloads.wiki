@@ -264,6 +264,24 @@ ya tapa la vista.
 empujas el joystick. No es la velocidad de corte — esa se fija por zona en
 **[Ajustes de corte](Cutting-Settings-Explained-es)**.
 
+## Edita el mapa sin Bluetooth 🧰 *(v2.11.0)*
+
+Puedes cambiar el mapa del robot por la nube — sin móvil por Bluetooth y sin tener que estar a su lado. Desde la pestaña Control remoto
+puedes **renombrar, eliminar, combinar y dividir zonas**. El botón **Editar mapa** de la cámara (actívalo o desactívalo con
+**Mostrar en la cámara**), y la misma opción en **Opciones de control remoto**, también te permite **crear una nueva zona, zona prohibida o
+pasillo** y **volver a dibujar un contorno** conduciendo el robot con la imagen en directo y el joystick:
+
+- Elige qué crear y luego conduce. Una zona nueva **se guarda sola cuando su forma se cierra**; un **pasillo** se guarda cuando llega
+  a la siguiente zona o a la estación; la edición de un **contorno** se finaliza con **Hecho**. A medida que avanzas, se dibuja un rastro en el minimapa.
+- El robot debe estar **en la estación o esperando**. El mapa **se guarda primero como copia de seguridad**, así que puedes restaurarlo desde
+  **[Mapas, zonas y copias de seguridad](Maps-Zones-and-Backups-es)**.
+- **Al renombrar se muestra el mismo nombre en la aplicación oficial de Lymow.** Una zona que habías renombrado en un Toolkit anterior muestra su nuevo
+  nombre en la aplicación una vez que la renombras una vez más.
+- **Al dividir una zona se conservan sus ajustes de corte** en las dos mitades; **combinar** dos zonas restablece el resultado a tus
+  ajustes globales.
+
+El botón Editar mapa se desvanece con los demás controles cuando la cámara a pantalla completa está inactiva, y se aparta mientras conduces.
+
 ## Conectividad ✅
 
 También están en la aplicación oficial, así que son ajustes reales del robot:

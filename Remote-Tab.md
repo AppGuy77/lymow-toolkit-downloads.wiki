@@ -284,6 +284,24 @@ already blocks the view.
 you push the joystick. It is not the mowing speed — that is set per zone in
 **[Cutting Settings](Cutting-Settings-Explained)**.
 
+## Edit the map without Bluetooth 🧰 *(v2.11.0)*
+
+You can change the mower's map over the cloud — no phone on Bluetooth and no standing next to it. From the Remote tab
+you can **rename, delete, merge and split zones**. The **Edit Map** button on the camera (turn it on or off with
+**Show on camera**), and the same entry in **Remote options**, also lets you **create a new zone, no-go area or
+channel** and **redraw a boundary** by driving the mower with the live picture and the joystick:
+
+- Pick what to make, then drive. A new area **saves itself when its shape closes**; a **channel** saves when it reaches
+  the next zone or the dock; a **boundary** edit finishes with **Done**. A trail draws on the mini-map as you go.
+- The mower must be **docked or waiting**. The map is **backed up first**, so you can restore it from
+  **[Maps, Zones and Backups](Maps-Zones-and-Backups)**.
+- **Renaming shows the same name in the official Lymow app.** A zone you had renamed in an older Toolkit shows its new
+  name in the app once you rename it one more time.
+- **Splitting a zone keeps its cutting settings** on both halves; **merging** two zones resets the result to your
+  global settings.
+
+The Edit Map button fades with the other controls when the fullscreen camera is idle, and steps aside while you drive.
+
 ## Connectivity ✅
 
 Also in the official app, so these are real mower settings:

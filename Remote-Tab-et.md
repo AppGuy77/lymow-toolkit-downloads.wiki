@@ -271,6 +271,17 @@ Sõidu/Lõikepea riba istub kõige alumises servas, kus niiduki enda lõikepea j
 kui sa juhtkangi lükkad. See ei ole niitmiskiirus — see määratakse tsoonipõhiselt vahelehel
 **[Lõikeseaded](Cutting-Settings-Explained-et)**.
 
+## Muuda kaarti ilma Bluetoothita 🧰 *(v2.11.0)*
+
+Saad muuta niiduki kaarti pilve kaudu — ilma Bluetoothiga ühendatud telefonita ja niiduki kõrval seismata. Kaugjuhtimise vahelehel saad **tsoone ümber nimetada, kustutada, ühendada ja jagada**. Kaameral olev nupp **Muuda kaarti** (lülita see sisse või välja valikuga **Näita kaamerapildil**) ja sama kirje **Kaugjuhtimise valikutes** lasevad sul ka **luua uue tsooni, keeluala või koridori** ning **piiri uuesti joonistada**, juhtides niidukit otsepildi ja juhtkangiga:
+
+- Vali, mida luua, ja seejärel juhi. Uus ala **salvestab end ise, kui selle kuju sulgub**; **koridor** salvestub, kui jõuab järgmise tsooni või laadimisjaamani; **piiri** muutmine lõpetatakse nupuga **Valmis**. Liikudes joonistub minikaardile jälg.
+- Niiduk peab olema **laadimisjaamas või ootel**. Kaardist tehakse **esmalt varukoopia**, nii et saad selle taastada lehel **[Kaardid, tsoonid ja varukoopiad](Maps-Zones-and-Backups-et)**.
+- **Ümbernimetamine kuvab sama nime ametlikus Lymow rakenduses.** Tsoon, mille vanemas Toolkitis ümber nimetasid, näitab rakenduses oma uut nime siis, kui nimetad selle veel korra ümber.
+- **Tsooni jagamine säilitab selle lõikeseaded** mõlemal poolel; kahe tsooni **ühendamine** lähtestab tulemuse sinu globaalsetele seadetele.
+
+Nupp „Muuda kaarti“ hääbub koos teiste juhtnuppudega, kui täisekraankaamera on jõude, ja astub sõidu ajal kõrvale.
+
 ## Ühenduvus ✅
 
 Ka ametlikus rakenduses, nii et need on päris niiduki seaded:

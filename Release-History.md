@@ -1,5 +1,18 @@
 # Release History
 
+## v2.11.0 — 2026-10-12
+
+Edit your map without Bluetooth, zone names that match the Lymow app, and smoother remote driving. From the Remote tab
+you can **rename, delete, merge and split zones** over the cloud, and an **Edit Map** button lets you **create new
+zones, no-go areas and channels and redraw boundaries** by driving the mower with the live camera and joystick — new
+areas save themselves when they close. **Zone names now match the official app** (a zone renamed in an older Toolkit
+shows its new name in the app after you rename it once more), **splitting a zone keeps its cutting settings** on both
+halves, and **saving cutting settings is quick and confirmed by the mower** (global, per-zone, Fleet and scheduled).
+**Remote driving** is smoother — lower latency, fewer dropped frames, a seamless WiFi→4G hand-off, and leaving remote
+control wakes the mower so it is never left stranded; **Fleet Mode** always reaches the right mower; **Adaptive Zigzag**
+mows the right pattern again; and a reported "warning code 0" (no fault) is no longer logged, shown as an alert, or
+pinned on the map. More of the Toolkit is translated into every supported language.
+
 ## v2.10.6 — 2026-10-07
 
 A remote-control fix. When the camera picture falls more than a second behind, driving and the blades still wait;

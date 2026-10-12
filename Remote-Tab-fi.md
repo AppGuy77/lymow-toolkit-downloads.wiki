@@ -270,6 +270,24 @@ peittää näkymän.
 työnnät ohjaussauvaa. Se ei ole leikkuunopeus — se asetetaan aluekohtaisesti sivulla
 **[Leikkuuasetukset](Cutting-Settings-Explained-fi)**.
 
+## Muokkaa karttaa ilman Bluetoothia 🧰 *(v2.11.0)*
+
+Voit muuttaa leikkurin karttaa pilven kautta — ilman puhelinta Bluetoothissa ja ilman sen vieressä seisomista. Kauko-ohjaus-välilehdeltä
+voit **nimetä uudelleen, poistaa, yhdistää ja jakaa alueita**. Kameran **Muokkaa karttaa** -painikkeella (kytke se päälle tai pois toiminnolla
+**Näytä kamerakuvassa**) ja samalla kohdalla **Kauko-ohjauksen asetuksissa** voit myös **luoda uuden alueen, kieltoalueen tai
+käytävän** ja **piirtää rajauksen uudelleen** ajamalla leikkuria livekuvan ja ohjaussauvan avulla:
+
+- Valitse mitä teet, ja aja sitten. Uusi alue **tallentuu itse, kun sen muoto sulkeutuu**; **käytävä** tallentuu, kun se saavuttaa
+  seuraavan alueen tai latausaseman; **rajauksen** muokkaus päättyy painikkeella **Valmis**. Minikartalle piirtyy jälki sitä mukaa kun ajat.
+- Leikkurin on oltava **latausasemalla tai odottamassa**. Kartta **varmuuskopioidaan ensin**, joten voit palauttaa sen kohdasta
+  **[Kartat, alueet ja varmuuskopiot](Maps-Zones-and-Backups-fi)**.
+- **Uudelleennimeäminen näyttää saman nimen virallisessa Lymow-sovelluksessa.** Alue, jonka olit nimennyt uudelleen vanhemmassa Toolkitissa, näyttää uuden
+  nimensä sovelluksessa, kun nimeät sen vielä kerran uudelleen.
+- **Alueen jakaminen säilyttää sen leikkuuasetukset** molemmilla puoliskoilla; kahden alueen **yhdistäminen** palauttaa tuloksen
+  yleisiin asetuksiisi.
+
+Muokkaa karttaa -painike häipyy muiden säätimien mukana, kun koko näytön kamera on käyttämättömänä, ja väistyy, kun ajat.
+
 ## Yhteydet ✅
 
 Nämä ovat myös virallisessa sovelluksessa, joten ne ovat oikeita leikkuriasetuksia:

@@ -281,6 +281,26 @@ bloque déjà la vue.
 vous poussez le joystick. Ce n'est pas la vitesse de tonte — celle-ci se règle par zone dans
 **[Réglages de coupe](Cutting-Settings-Explained-fr)**.
 
+## Modifier la carte sans Bluetooth 🧰 *(v2.11.0)*
+
+Vous pouvez modifier la carte de la tondeuse via le cloud — sans téléphone en Bluetooth et sans vous tenir à côté
+d'elle. Depuis l'onglet Télécommande, vous pouvez **renommer, supprimer, fusionner et diviser des zones**. Le bouton
+**Modifier la carte** sur la caméra (activez-le ou désactivez-le avec **Afficher sur la caméra**), ainsi que la même
+entrée dans les **Options de la télécommande**, permet aussi de **créer une nouvelle zone, zone interdite ou passage**
+et de **redessiner un contour** en pilotant la tondeuse avec l'image en direct et le joystick :
+
+- Choisissez ce que vous voulez créer, puis pilotez. Une nouvelle surface **s'enregistre d'elle-même quand sa forme se
+  referme** ; un **passage** s'enregistre quand il atteint la zone suivante ou la station ; la modification d'un
+  **contour** se termine avec **Terminé**. Une trace se dessine sur la mini-carte au fur et à mesure.
+- La tondeuse doit être **à la station ou en attente**. La carte est **d'abord sauvegardée**, vous pouvez donc la
+  restaurer depuis **[Cartes, zones et sauvegardes](Maps-Zones-and-Backups-fr)**.
+- **Renommer affiche le même nom dans l'application officielle Lymow.** Une zone que vous aviez renommée dans une
+  ancienne version du Toolkit affiche son nouveau nom dans l'application dès que vous la renommez une fois de plus.
+- **Diviser une zone conserve ses réglages de coupe** sur les deux moitiés ; **fusionner** deux zones réinitialise le
+  résultat à vos réglages globaux.
+
+Le bouton Modifier la carte s'estompe avec les autres commandes quand la caméra plein écran est inactive, et s'écarte pendant que vous pilotez.
+
 ## Connectivité ✅
 
 Aussi dans l'application officielle, ce sont donc de vrais réglages de la tondeuse :

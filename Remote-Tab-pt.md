@@ -281,6 +281,24 @@ já tapa a vista.
 empurra o joystick. Não é a velocidade de corte — essa é definida por zona em
 **[Definições de corte](Cutting-Settings-Explained-pt)**.
 
+## Editar o mapa sem Bluetooth 🧰 *(v2.11.0)*
+
+Pode alterar o mapa do robô pela nuvem — sem telemóvel por Bluetooth e sem ter de estar ao pé dele. No separador Comando
+pode **renomear, eliminar, combinar e dividir zonas**. O botão **Editar mapa** na câmara (ligue-o ou desligue-o com
+**Mostrar na câmara**), e a mesma entrada nas **Opções do Comando**, também lhe permite **criar uma nova zona, zona proibida ou
+corredor** e **redesenhar um limite** conduzindo o robô com a imagem em direto e o joystick:
+
+- Escolha o que criar e depois conduza. Uma nova área **guarda-se sozinha quando a sua forma fecha**; um **corredor** guarda-se quando chega
+  à zona seguinte ou à estação; a edição de um **limite** termina com **Concluído**. Um rasto desenha-se no minimapa à medida que avança.
+- O robô tem de estar **na estação ou em espera**. **É feita primeiro uma cópia de segurança do mapa**, por isso pode restaurá-lo a partir de
+  **[Mapas, zonas e cópias de segurança](Maps-Zones-and-Backups-pt)**.
+- **Renomear mostra o mesmo nome na aplicação oficial Lymow.** Uma zona que tenha renomeado num Toolkit mais antigo mostra o seu novo
+  nome na aplicação assim que a renomear mais uma vez.
+- **Dividir uma zona mantém as suas definições de corte** nas duas metades; **combinar** duas zonas repõe o resultado nas suas
+  definições globais.
+
+O botão Editar mapa desvanece-se com os outros controlos quando a câmara em ecrã inteiro está inativa, e afasta-se enquanto conduz.
+
 ## Conectividade ✅
 
 Também estão na aplicação oficial, por isso são definições reais do robô:

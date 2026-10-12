@@ -271,6 +271,24 @@ alligevel spærrer for udsynet.
 du skubber joysticket. Det er ikke klippehastigheden — den sættes per zone i
 **[Klippeindstillinger](Cutting-Settings-Explained-da)**.
 
+## Rediger kortet uden Bluetooth 🧰 *(v2.11.0)*
+
+Du kan ændre plæneklipperens kort over skyen — ingen telefon på Bluetooth og uden at stå ved siden af den. Fra fanen Fjernstyring
+kan du **omdøbe, slette, slå sammen og opdele zoner**. Knappen **Rediger kort** på kameraet (slå den til eller fra med
+**Vis på kameraet**), og den samme indgang i **Fjernstyringsindstillinger**, lader dig også **oprette en ny zone, forbudt zone eller
+kanal** og **gentegne en grænse** ved at køre plæneklipperen med livebilledet og joysticket:
+
+- Vælg hvad du vil lave, og kør så. Et nyt område **gemmer sig selv, når dets form lukker**; en **kanal** gemmes, når den når
+  den næste zone eller ladestationen; en redigering af en **grænse** afsluttes med **Færdig**. Et spor tegnes på minikortet, mens du kører.
+- Plæneklipperen skal være **dokket eller venter**. Kortet **sikkerhedskopieres først**, så du kan gendanne det fra
+  **[Kort, zoner og sikkerhedskopier](Maps-Zones-and-Backups-da)**.
+- **Omdøbning viser det samme navn i den officielle Lymow-app.** En zone, du havde omdøbt i et ældre Toolkit, viser sit nye
+  navn i appen, når du omdøber den en gang til.
+- **Opdeling af en zone beholder dens klippeindstillinger** på begge halvdele; **sammenlægning** af to zoner nulstiller resultatet til dine
+  globale indstillinger.
+
+Rediger kort-knappen toner ud sammen med de andre betjeningselementer, når kameraet i fuld skærm er inaktivt, og træder til side, mens du kører.
+
 ## Forbindelse ✅
 
 Findes også i den officielle app, så det er rigtige plæneklipperindstillinger:

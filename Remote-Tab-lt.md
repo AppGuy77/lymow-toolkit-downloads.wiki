@@ -262,6 +262,24 @@ jau užstoja vaizdą.
 kai stumiate vairalazdę. Tai nėra pjovimo greitis — jis nustatomas kiekvienai zonai
 **[Pjovimo nustatymuose](Cutting-Settings-Explained-lt)**.
 
+## Redaguokite žemėlapį be Bluetooth 🧰 *(v2.11.0)*
+
+Vejapjovės žemėlapį galite keisti per debesį — be telefono per Bluetooth ir nestovėdami šalia jos. **Nuotolinio valdymo kortelėje**
+galite **pervadinti, ištrinti, sujungti ir padalyti zonas**. Mygtukas **Redaguoti žemėlapį** kameroje (įjunkite arba išjunkite jį naudodami
+**Rodyti kameros vaizde**) bei tas pats įrašas **Nuotolinio valdymo parinktyse** taip pat leidžia **sukurti naują zoną, draudžiamą zoną ar
+koridorių** ir **perbraižyti ribą** vairuojant vejapjovę pagal tiesioginį vaizdą ir vairalazdę:
+
+- Pasirinkite, ką kurti, tada vairuokite. Naujas plotas **išsisaugo pats, kai jo forma užsidaro**; **koridorius** išsisaugo pasiekęs
+  kitą zoną ar stotelę; **ribos** redagavimas baigiamas paspaudus **Atlikta**. Važiuojant mini žemėlapyje piešiamas pėdsakas.
+- Vejapjovė turi būti **stotelėje arba laukti**. Žemėlapio **pirmiausia sukuriama atsarginė kopija**, todėl galite jį atkurti iš
+  **[Žemėlapiai, zonos ir atsarginės kopijos](Maps-Zones-and-Backups-lt)**.
+- **Pervadinimas parodo tą patį pavadinimą oficialioje Lymow programėlėje.** Zona, kurią pervadinote senesnėje Toolkit versijoje,
+  programėlėje parodys naująjį pavadinimą, kai ją pervadinsite dar kartą.
+- **Padalijus zoną, jos pjovimo nustatymai išlieka** abiejose pusėse; **sujungus** dvi zonas, rezultatui grąžinami jūsų
+  bendrieji nustatymai.
+
+Mygtukas „Redaguoti žemėlapį“ išnyksta kartu su kitais valdikliais, kai viso ekrano kamera neaktyvi, ir pasitraukia į šalį, kol vairuojate.
+
 ## Ryšys ✅
 
 Taip pat yra oficialioje programėlėje, todėl tai tikri vejapjovės nustatymai:
