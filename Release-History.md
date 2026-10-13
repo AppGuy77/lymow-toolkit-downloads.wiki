@@ -1,5 +1,11 @@
 # Release History
 
+## v2.11.1 — 2026-10-13
+
+A fix for the service log. When something goes wrong and the same messages repeat, the service log should now keep a
+short summary of them instead of writing every repeat, and it grows by at most 20 MB a day — on Windows, macOS, Linux,
+Docker and Home Assistant. Ordinary messages are written as before.
+
 ## v2.11.0 — 2026-10-12
 
 Edit your map without Bluetooth, zone names that match the Lymow app, and smoother remote driving. From the Remote tab
