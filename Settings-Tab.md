@@ -192,10 +192,12 @@ Toolkit holds a single offset from UTC all year: New York stays on UTC−05:00 e
 panel shows the offset it is on right now, and warns you when a fixed offset has drifted an hour
 away from your region's clocks.
 
-## 🔋 Recharge & Resume ✅
+## 🔋 Recharge & Resume (Do Not Disturb) ✅
 
 The official app's **Recharge & Resume**, with the Toolkit's own battery levels. It is a real mower setting, so
-the official app sees every change too.
+the official app sees every change too. The hours outside Start Time–End Time are the official app's **Do Not
+Disturb** hours (the app shows them the other way round): no mow is started then — from the Toolkit, its
+schedules or the official app — whether Recharge & Resume is on or off.
 
 - **Recharge & Resume** (switch) — on: the mower docks to charge at your return level and goes back out to finish
   the mow once it reaches your resume level. Off: it mows until the battery is low and stays docked.
@@ -203,6 +205,16 @@ the official app sees every change too.
   between them, and outside them it waits for the next start. A window can cross midnight (22:00 to 06:00);
   00:00 to 23:59 means any time.
 - **Return to dock at** / **Resume after charging to** — 5–95% in 5% steps; resume is always above return.
+- **Hours** *(v2.12.0)* — **Fixed times** = the Start Time and End Time as you set them. **Sun & dew (automatic)** = the
+  Toolkit works the hours out every day from the mower's position and writes them to the mower, so they hold with the
+  Toolkit closed. **Start mowing**: a set number of **Minutes after sunrise**, or **When the dew has dried** by the
+  weather forecast. **Stop mowing**: **At sunset** (minus **Minutes before sunset**), or **When dew sets in** by the
+  forecast — which can be well after dark on a dry evening. A forecast choice first asks you to agree to share your
+  mower's **area** (its position rounded to about 11 km, never the exact spot) with the free Open-Meteo weather
+  service; the forecast is asked only after you agree, every 3 hours and every day, and **Stop sharing** ends it. If
+  the forecast cannot be had that day, the hours go by sunrise + your minutes and sunset, and the status line says so.
+  The status line shows today's hours, sunrise and sunset, when the dew dries and sets in, and whether the mower
+  confirmed them.
 
 The panel shows what the mower itself reports. **Save** waits until the mower has reported its current setting,
 sends the whole setting and then says whether the mower confirmed it. The Toolkit keeps to the same hours when it
@@ -229,7 +241,7 @@ height, and so on.
 
 ## ⚙️ Mowing options ✅
 
-Three real mower settings, each showing **what your mower is currently set to** so you can compare
+Real mower settings, each showing **what your mower is currently set to** so you can compare
 them against the official app.
 
 | Setting | What it does |
@@ -237,6 +249,7 @@ them against the official app.
 | **Mow in rain** | Whether the mower will mow in the rain. When it's off and rain is detected, the mower returns to the dock and you get a notification — and a schedule that fires during rain won't start a mow. |
 | **Charging Handbrake** | A parking brake for the dock: **On** locks the mower's wheels while it is charging so it cannot roll or be pushed off the charging contacts. **Off** leaves them free. *(Called "Charging lock" before v1.48.1.)* |
 | **Return to dock path** | The route home. **Direct Route** drives straight back across the lawn; **Follow Perimeter** goes round the zone edge instead — longer, but it keeps to the border. *(New in v1.48.1.)* |
+| **Ignore weeds & saplings during navigation** | The official app's switch *(v2.12.0)*: with Smart obstacle avoidance on, **On** lets the mower drive through weeds and thin saplings instead of steering around them; **Off** treats them as obstacles. Stored on the mower; only shown while obstacle avoidance is Smart. |
 
 All three are stored **on the mower**, so they apply to scheduled mows and to mows started from the
 official app too. When you change one, the Toolkit reads it back off the mower and only reports it

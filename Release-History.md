@@ -1,5 +1,18 @@
 # Release History
 
+## v2.12.0 — 2026-10-19
+
+Official app 3.0.10 parity, Do Not Disturb by the sun and the dew, and your zones' custom settings kept. **Cross-cut
+at your own angle**: the checkered pattern now works with a stripe angle you choose, in the cutting settings and in
+schedules. **Ignore weeds & saplings** (Settings → Mowing options) is the official app's switch. **Settings → Recharge &
+Resume (Do Not Disturb)** is the official app's Do Not Disturb window; choose **Sun & dew** and the Toolkit sets the
+hours every day and writes them to the mower — start a set number of minutes after sunrise or when the forecast says
+the morning dew has dried, stop at sunset or when the forecast says dew sets in — with the Open-Meteo forecast asked
+only after you agree to share your mower's area (about 11 km, never the exact spot). **Mowing should no longer reset
+your zones' custom settings** (only Override zones does, on purpose); **the Home Assistant Remote card reloads itself
+after an update**; zone-settings saves show in the Event log with the mower's answer; the new Lymow notifications
+(app 3.0.10) are named correctly; and more of the Toolkit is translated into every supported language.
+
 ## v2.11.1 — 2026-10-13
 
 A fix for the service log. When something goes wrong and the same messages repeat, the service log should now keep a

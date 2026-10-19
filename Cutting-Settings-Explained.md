@@ -105,8 +105,8 @@ These are written into the map itself, the same careful way the official app doe
 
 | Setting | Options |
 |---|---|
-| **Cut angle** | **Optimized**, or a fixed angle 0–180° |
-| **Cross-cut angle** | The crossing angle used by Chess Board |
+| **Cut angle** | **Optimized**, or a fixed angle 0–180° — also with cross-cut on (v2.12.0) |
+| **Cross-cut angle** | The crossing angle used by Chess Board, relative to the first pass |
 | **Cross-cut paint color** | The color the map paints the crossing sweep (v1.47) |
 | **Cross-cut transparency** | How see-through that color is, so you can compare the two sweeps (v1.47) |
 | **Path spacing** | **25 / 30 / 35 cm** (the values the mower accepts) |
@@ -197,9 +197,9 @@ Set it **in the multi-pass panel itself**, under Perimeter (edge) — tick **Add
 - **First pass only**
 - **Every pass**
 
-The crossing angle is set right there too. A cross-cut pass is switched to the **Optimized** cut
-angle automatically, because the checkered pattern needs it on this mower — a fixed angle makes it
-mow one pass and dock. Your normal pattern is restored when the run finishes.
+The crossing angle is set right there too. Since v2.12.0 a cross-cut pass keeps the stripe angle you
+chose (Optimized or your own) — the crossing angle is relative to that first pass, the way the official app
+3.0.10 does it. Your normal pattern is restored when the run finishes.
 
 **Regular-pass cut angle** lets the non-cross passes use a fixed angle even while you're
 cross-cutting, and **Cut each pass at a different angle** fans the passes out *from* your angle (not
