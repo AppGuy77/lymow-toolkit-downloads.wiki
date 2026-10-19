@@ -105,8 +105,8 @@ Dessa skrivs in i själva kartan, på samma varsamma sätt som den officiella ap
 
 | Inställning | Alternativ |
 |---|---|
-| **Klippvinkel** | **Optimerad**, eller en fast vinkel 0–180° |
-| **Korsklippningsvinkel** | Korsningsvinkeln som Schackbräde använder |
+| **Klippvinkel** | **Optimerad**, eller en fast vinkel 0–180° — även med korsklippning på (v2.12.0) |
+| **Korsklippningsvinkel** | Korsningsvinkeln som Schackbräde använder, i förhållande till det första svepet |
 | **Färg för korsklippning** | Färgen som kartan målar korsningssvepet med (v1.47) |
 | **Genomskinlighet för korsklippning** | Hur genomskinlig den färgen är, så att du kan jämföra de två svepen (v1.47) |
 | **Banavstånd** | **25 / 30 / 35 cm** (de värden klipparen accepterar) |
@@ -197,9 +197,9 @@ Ställ in det **i själva panelen för flera omgångar**, under Kant — kryssa 
 - **Endast första omgången**
 - **Varje omgång**
 
-Korsningsvinkeln ställs in där också. En korsklippt omgång växlas automatiskt till klippvinkeln **Optimerad**,
-eftersom schackmönstret kräver det på den här klipparen — en fast vinkel gör att den
-klipper en omgång och dockar. Ditt vanliga mönster återställs när körningen är klar.
+Korsningsvinkeln ställs in på samma ställe. Sedan v2.12.0 behåller ett korsklippningssvep den randvinkel du
+valde (Optimerad eller din egen) — korsningsvinkeln är i förhållande till det första svepet, så som den officiella appen
+3.0.10 gör. Ditt vanliga mönster återställs när körningen är klar.
 
 **Klippvinkel för vanliga omgångar** låter de icke-korsande omgångarna använda en fast vinkel även medan du
 korsklipper, och **Klipp varje omgång i en annan vinkel** fördelar ut omgångarna *från* din vinkel (inte

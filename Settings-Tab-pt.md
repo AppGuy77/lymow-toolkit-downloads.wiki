@@ -180,10 +180,12 @@ Toolkit mantém um único desvio em relação ao UTC todo o ano: Nova Iorque fic
 painel mostra o desvio em que está neste momento e avisa-o quando um desvio fixo se afastou uma hora
 dos relógios da sua região.
 
-## 🔋 Recarregar e retomar ✅
+## 🔋 Recarregar e retomar (Não incomodar) ✅
 
 O **Recarregar e retomar** da aplicação oficial, com os níveis de bateria do próprio Toolkit. É uma definição real do robô, por isso
-a aplicação oficial também vê todas as alterações.
+a aplicação oficial também vê todas as alterações. As horas fora de Hora de início–Hora de fim são as horas de **Não
+incomodar** da aplicação oficial (a aplicação mostra-as ao contrário): nessas horas nenhum corte é iniciado — a partir do Toolkit, dos seus
+agendamentos ou da aplicação oficial — esteja o Recarregar e retomar ligado ou desligado.
 
 - **Recarregar e retomar** (interruptor) — ligado: o robô vai à estação carregar ao seu nível de regresso e volta a sair para terminar
   o corte assim que atinge o seu nível de retoma. Desligado: corta até a bateria estar fraca e fica na estação.
@@ -191,6 +193,16 @@ a aplicação oficial também vê todas as alterações.
   dentro desse intervalo e, fora dele, aguarda pelo próximo início. Um intervalo pode passar a meia-noite (22:00 às 06:00);
   00:00 a 23:59 significa a qualquer hora.
 - **Regressar à estação aos** / **Retomar após carregar até** — 5–95% em passos de 5%; a retoma fica sempre acima do regresso.
+- **Horário** *(v2.12.0)* — **Horas fixas** = a Hora de início e a Hora de fim conforme as definir. **Sol e orvalho (automático)** = o
+  Toolkit calcula o horário todos os dias a partir da posição do robô e grava-o no robô, por isso mantém-se com o
+  Toolkit fechado. **Começar a cortar**: um número definido de **Minutos depois do nascer do sol**, ou **Quando o orvalho tiver secado** segundo a
+  previsão meteorológica. **Parar de cortar**: **Ao pôr do sol** (menos os **Minutos antes do pôr do sol**), ou **Quando o orvalho se instala** segundo a
+  previsão — o que, numa noite seca, pode ser bem depois de escurecer. Uma opção de previsão pede-lhe primeiro que concorde em partilhar a
+  **área** do seu robô (a sua posição arredondada a cerca de 11 km, nunca o local exato) com o serviço meteorológico gratuito
+  Open-Meteo; a previsão só é pedida depois de concordar, a cada 3 horas e todos os dias, e **Parar de partilhar** termina-a. Se
+  não for possível obter a previsão nesse dia, o horário segue o nascer do sol + os seus minutos e o pôr do sol, e a linha de estado di-lo.
+  A linha de estado mostra o horário de hoje, o nascer e o pôr do sol, quando o orvalho seca e se instala, e se o robô
+  os confirmou.
 
 O painel mostra o que o próprio robô comunica. **Guardar** espera até o robô ter comunicado a sua definição atual,
 envia a definição completa e depois diz se o robô a confirmou. O Toolkit respeita o mesmo horário quando
@@ -217,7 +229,7 @@ de corte, e assim por diante.
 
 ## ⚙️ Opções de corte ✅
 
-Três definições reais do robô, cada uma a mostrar **o que o seu robô tem definido neste momento** para que possa
+Definições reais do robô, cada uma a mostrar **o que o seu robô tem definido neste momento** para que possa
 compará-las com a aplicação oficial.
 
 | Definição | O que faz |
@@ -225,6 +237,7 @@ compará-las com a aplicação oficial.
 | **Cortar à chuva** | Se o robô corta à chuva. Quando está desligado e é detetada chuva, o robô regressa à estação e você recebe uma notificação — e um agendamento que dispare durante a chuva não inicia um corte. |
 | **Travão de carregamento** | Um travão de estacionamento para a estação: **Ligado** bloqueia as rodas do robô enquanto está a carregar, para que não possa rolar nem ser empurrado para fora dos contactos de carregamento. **Desligado** deixa-as livres. *(Chamava-se «Bloqueio de carregamento» antes da v1.48.1.)* |
 | **Caminho de regresso à estação** | A rota para casa. **Rota direta** volta em linha reta através do relvado; **Seguir o perímetro** contorna a bordadura da zona — mais longo, mas mantém-se junto ao limite. *(Novo na v1.48.1.)* |
+| **Ignorar ervas daninhas e rebentos em deslocação** | O interruptor da aplicação oficial *(v2.12.0)*: com o desvio de obstáculos Inteligente ligado, **Ligado** deixa o robô passar por cima de ervas daninhas e rebentos finos em vez de os contornar; **Desligado** trata-os como obstáculos. Guardado no robô; só é mostrado enquanto o desvio de obstáculos estiver em Inteligente. |
 
 As três são guardadas **no robô**, por isso aplicam-se aos cortes agendados e também aos cortes iniciados a partir da
 aplicação oficial. Quando altera uma, o Toolkit lê-a de volta do robô e só a dá como

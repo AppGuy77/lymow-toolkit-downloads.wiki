@@ -173,10 +173,12 @@ Toolkit mantiene un unico scostamento da UTC tutto l'anno: New York resta su UTC
 pannello mostra lo scostamento in uso in questo momento e ti avvisa quando uno scostamento fisso si è allontanato di un'ora
 dagli orologi della tua regione.
 
-## 🔋 Ricarica e riprendi ✅
+## 🔋 Ricarica e riprendi (Non disturbare) ✅
 
 La funzione **Ricarica e riprendi** dell'app ufficiale, con i livelli di batteria propri del Toolkit. È una vera impostazione del robot, quindi
-anche l'app ufficiale vede ogni modifica.
+anche l'app ufficiale vede ogni modifica. Le ore al di fuori di Ora di inizio–Ora di fine sono le ore di **Non
+disturbare** dell'app ufficiale (l'app le mostra al contrario): in quelle ore non viene avviato nessun taglio — né dal Toolkit, né dalle sue
+programmazioni, né dall'app ufficiale — che Ricarica e riprendi sia attivo o no.
 
 - **Ricarica e riprendi** (interruttore) — attivo: il robot torna alla base a ricaricarsi al tuo livello di rientro e riparte a finire
   il taglio una volta raggiunto il tuo livello di ripresa. Disattivo: taglia finché la batteria è scarica e resta alla base.
@@ -184,6 +186,16 @@ anche l'app ufficiale vede ogni modifica.
   al loro interno, e al di fuori attende l'inizio successivo. Una fascia può superare la mezzanotte (dalle 22:00 alle 06:00);
   da 00:00 a 23:59 significa a qualsiasi ora.
 - **Torna alla base al** / **Riprendi dopo la ricarica al** — 5–95% a passi del 5%; la ripresa è sempre sopra il rientro.
+- **Orari** *(v2.12.0)* — **Orari fissi** = l'Ora di inizio e l'Ora di fine come le imposti tu. **Sole e rugiada (automatico)** = il
+  Toolkit calcola gli orari ogni giorno dalla posizione del robot e li scrive sul robot, così valgono anche con il
+  Toolkit chiuso. **Avvia il taglio**: un numero prestabilito di **Minuti dopo l'alba**, oppure **Quando la rugiada si è asciugata** secondo le
+  previsioni meteo. **Ferma il taglio**: **Al tramonto** (meno i **Minuti prima del tramonto**), oppure **Quando si forma la rugiada** secondo le
+  previsioni — che in una sera asciutta può essere ben dopo il buio. Una scelta basata sulle previsioni chiede prima il tuo consenso a condividere l'**area** del tuo
+  robot (la sua posizione arrotondata a circa 11 km, mai il punto esatto) con il servizio meteo gratuito Open-Meteo;
+  le previsioni vengono richieste solo dopo il tuo consenso, ogni 3 ore e ogni giorno, e **Interrompi condivisione** le termina. Se
+  quel giorno non si riescono a ottenere le previsioni, gli orari seguono alba + i tuoi minuti e tramonto, e la riga di stato lo dice.
+  La riga di stato mostra gli orari di oggi, alba e tramonto, quando la rugiada si asciuga e si forma, e se il robot
+  li ha confermati.
 
 Il pannello mostra ciò che segnala il robot stesso. **Salva** attende che il robot abbia segnalato la sua impostazione attuale,
 invia l'intera impostazione e poi dice se il robot l'ha confermata. Il Toolkit rispetta la stessa fascia oraria quando
@@ -210,7 +222,7 @@ di taglio e così via.
 
 ## ⚙️ Opzioni di taglio ✅
 
-Tre vere impostazioni del robot, ognuna con **il valore attualmente impostato sul tuo robot**, così puoi confrontarle
+Vere impostazioni del robot, ognuna con **il valore attualmente impostato sul tuo robot**, così puoi confrontarle
 con l'app ufficiale.
 
 | Impostazione | Cosa fa |
@@ -218,6 +230,7 @@ con l'app ufficiale.
 | **Taglio con la pioggia** | Se il robot taglia quando piove. Quando è disattivato e viene rilevata la pioggia, il robot torna alla base e ricevi una notifica — e una programmazione che scatta mentre piove non avvia il taglio. |
 | **Freno di stazionamento in carica** | Un freno di stazionamento per la base: **On** blocca le ruote del robot mentre è in carica, così non può rotolare né essere spinto via dai contatti di ricarica. **Off** le lascia libere. *(Si chiamava «Blocco in carica» prima della v1.48.1.)* |
 | **Percorso di rientro alla base** | La strada di casa. **Percorso diretto** attraversa il prato in linea retta; **Segui il perimetro** costeggia invece il bordo della zona — più lungo, ma resta lungo il confine. *(Novità della v1.48.1.)* |
+| **Ignora erbacce e alberelli negli spostamenti** | L'interruttore dell'app ufficiale *(v2.12.0)*: con l'evitamento ostacoli Smart attivo, **On** lascia che il robot passi sopra erbacce e alberelli sottili invece di aggirarli; **Off** li tratta come ostacoli. Memorizzato sul robot; mostrato solo quando l'evitamento ostacoli è Smart. |
 
 Tutte e tre sono memorizzate **sul robot**, quindi valgono anche per i tagli programmati e per quelli avviati
 dall'app ufficiale. Quando ne cambi una, il Toolkit la rilegge dal robot e la segnala come

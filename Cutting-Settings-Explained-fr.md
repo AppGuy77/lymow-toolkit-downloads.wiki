@@ -107,8 +107,8 @@ Ils sont écrits dans la carte elle-même, avec la même prudence que l'applicat
 
 | Réglage | Options |
 |---|---|
-| **Angle de coupe** | **Optimisé**, ou un angle fixe de 0 à 180° |
-| **Angle de croisement** | L'angle de croisement utilisé par le Damier |
+| **Angle de coupe** | **Optimisé**, ou un angle fixe de 0 à 180° — y compris avec la tonte croisée activée (v2.12.0) |
+| **Angle de croisement** | L'angle de croisement utilisé par le Damier, par rapport à la première passe |
 | **Couleur de la tonte croisée** | La couleur avec laquelle la carte peint le passage croisé (v1.47) |
 | **Transparence de la tonte croisée** | Le degré de transparence de cette couleur, pour comparer les deux passages (v1.47) |
 | **Espacement des passes** | **25 / 30 / 35 cm** (les valeurs que la tondeuse accepte) |
@@ -199,9 +199,9 @@ Réglez-la **dans le panneau multi-passes lui-même**, sous Périmètre (bordure
 - **Première passe seulement**
 - **Chaque passe**
 
-L'angle de croisement se règle là aussi. Une passe croisée est automatiquement basculée sur l'angle de coupe
-**Optimisé**, parce que le motif en damier l'exige sur cette tondeuse — avec un angle fixe, elle
-fait une passe et rentre à la station. Votre motif habituel est restauré à la fin de la tonte.
+L'angle de croisement se règle là aussi. Depuis la v2.12.0, une passe croisée conserve l'angle des bandes que vous
+avez choisi (Optimisé ou le vôtre) — l'angle de croisement est relatif à cette première passe, comme le fait l'application officielle
+3.0.10. Votre motif habituel est restauré à la fin de la tonte.
 
 **Angle de coupe des passes normales** permet aux passes non croisées d'utiliser un angle fixe même pendant une
 tonte croisée, et **Couper chaque passe à un angle différent** déploie les passes *à partir de* votre angle (et non

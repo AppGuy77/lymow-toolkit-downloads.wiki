@@ -173,10 +173,12 @@ drží celý rok jeden pevný posun od UTC: New York zostane na UTC−05:00 aj v
 Panel zobrazuje posun, na ktorom je práve teraz, a upozorní vás, keď sa pevný posun odchýli o hodinu
 od hodín vášho regiónu.
 
-## 🔋 Dobitie a pokračovanie ✅
+## 🔋 Dobitie a pokračovanie (Nerušiť) ✅
 
-Funkcia **Dobitie a pokračovanie** z oficiálnej aplikácie, s vlastnými úrovňami batérie Toolkitu. Je to skutočné nastavenie kosačky, takže
-aj oficiálna aplikácia vidí každú zmenu.
+**Dobitie a pokračovanie** z oficiálnej aplikácie s vlastnými úrovňami batérie Toolkitu. Je to skutočné nastavenie kosačky, takže
+každú zmenu vidí aj oficiálna aplikácia. Hodiny mimo Času začiatku – Času konca sú hodiny **Nerušiť** oficiálnej
+aplikácie (aplikácia ich zobrazuje naopak): vtedy sa nespustí žiadne kosenie — ani z Toolkitu, ani z jeho
+plánov, ani z oficiálnej aplikácie — bez ohľadu na to, či je Dobitie a pokračovanie zapnuté alebo vypnuté.
 
 - **Dobitie a pokračovanie** (prepínač) — zapnuté: kosačka pri vašej úrovni návratu zadokuje na nabitie a po dosiahnutí
   vašej úrovne pokračovania znova vyjde dokončiť kosenie. Vypnuté: kosí, kým nie je batéria slabá, a zostane v stanici.
@@ -184,6 +186,16 @@ aj oficiálna aplikácia vidí každú zmenu.
   medzi nimi a mimo nich čaká na ďalší začiatok. Okno môže prechádzať cez polnoc (22:00 až 06:00);
   00:00 až 23:59 znamená kedykoľvek.
 - **Návrat do stanice pri** / **Pokračovať po nabití na** — 5–95 % v krokoch po 5 %; úroveň pokračovania je vždy vyššia ako úroveň návratu.
+- **Hodiny** *(v2.12.0)* — **Pevné časy** = Čas začiatku a Čas konca, ako ich nastavíte. **Slnko a rosa (automaticky)** =
+  Toolkit vypočíta hodiny každý deň z polohy kosačky a zapíše ich do kosačky, takže platia aj pri zatvorenom
+  Toolkite. **Spustiť kosenie**: nastavený počet **Minút po východe slnka**, alebo **Keď rosa oschne** podľa
+  predpovede počasia. **Zastaviť kosenie**: **Pri západe slnka** (mínus **Minúty pred západom slnka**), alebo **Keď sa začne tvoriť rosa** podľa
+  predpovede — čo môže byť za suchého večera aj dlho po zotmení. Voľba s predpoveďou vás najprv požiada o súhlas so zdieľaním
+  **oblasti** vašej kosačky (jej polohy zaokrúhlenej približne na 11 km, nikdy nie presného miesta) s bezplatnou službou predpovede
+  počasia Open-Meteo; predpoveď sa vyžiada až po vašom súhlase, každé 3 hodiny a každý deň, a **Zastaviť zdieľanie** to ukončí. Ak
+  predpoveď v daný deň nemožno získať, hodiny sa riadia východom slnka + vašimi minútami a západom slnka a stavový riadok to uvedie.
+  Stavový riadok zobrazuje dnešné hodiny, východ a západ slnka, kedy rosa oschne a kedy sa začne tvoriť, a či ich kosačka
+  potvrdila.
 
 Panel ukazuje, čo hlási samotná kosačka. **Uložiť** počká, kým kosačka nenahlási svoje aktuálne nastavenie,
 odošle celé nastavenie a potom oznámi, či ho kosačka potvrdila. Toolkit dodržiava rovnaké hodiny, keď
@@ -210,7 +222,7 @@ kosenia a tak ďalej.
 
 ## ⚙️ Možnosti kosenia ✅
 
-Tri skutočné nastavenia kosačky, každé zobrazuje **na čo je vaša kosačka práve nastavená**, aby ste ich
+Skutočné nastavenia kosačky, každé zobrazuje **na čo je vaša kosačka práve nastavená**, aby ste ich
 mohli porovnať s oficiálnou aplikáciou.
 
 | Nastavenie | Čo robí |
@@ -218,6 +230,7 @@ mohli porovnať s oficiálnou aplikáciou.
 | **Kosenie v daždi** | Či bude kosačka kosiť v daždi. Keď je vypnuté a zistí sa dážď, kosačka sa vráti do stanice a dostanete upozornenie — a plán, ktorý sa spustí počas dažďa, kosenie nezačne. |
 | **Parkovacia brzda pri nabíjaní** | Parkovacia brzda pre stanicu: **Zapnuté** zamkne kolesá kosačky, kým sa nabíja, aby sa nemohla rozkotúľať ani byť odtlačená z nabíjacích kontaktov. **Vypnuté** ich ponechá voľné. *(Pred v1.48.1 nazvané „Charging lock“.)* |
 | **Trasa návratu do stanice** | Cesta domov. **Priama trasa** ide rovno naprieč trávnikom; **Po obvode** ide namiesto toho okolo okraja zóny — dlhšie, ale drží sa hranice. *(Nové vo v1.48.1.)* |
+| **Ignorovať burinu a mladé stromčeky počas presunu** | Prepínač z oficiálnej aplikácie *(v2.12.0)*: pri zapnutom inteligentnom vyhýbaní sa prekážkam **Zapnuté** nechá kosačku prechádzať cez burinu a tenké mladé stromčeky namiesto toho, aby ich obchádzala; **Vypnuté** s nimi zaobchádza ako s prekážkami. Uložené v kosačke; zobrazuje sa, iba kým je vyhýbanie sa prekážkam nastavené na Inteligentná. |
 
 Všetky tri sú uložené **v kosačke**, takže platia aj pre plánované kosenia a pre kosenia spustené z
 oficiálnej aplikácie. Keď niektoré zmeníte, Toolkit ho z kosačky načíta späť a nahlási ho ako uložený až

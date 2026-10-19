@@ -86,8 +86,8 @@ Need kirjutatakse kaardi endasse, sama hoolikalt, nagu teeb ametlik rakendus:
 
 | Seade | Valikud |
 |---|---|
-| **Niitmisnurk** | **Optimeeritud** või fikseeritud nurk 0–180° |
-| **Ristniitmise nurk** | Malelaua kasutatav ristsuunaline nurk |
+| **Niitmisnurk** | **Optimeeritud** või fikseeritud nurk 0–180° — ka siis, kui ristniitmine on sees (v2.12.0) |
+| **Ristniitmise nurk** | Malelaua kasutatav ristsuunaline nurk esimese läbimise suhtes |
 | **Ristniitmise värv** | Värv, millega kaart värvib ristsuunalise läbimise (v1.47) |
 | **Ristniitmise läbipaistvus** | Kui läbipaistev see värv on, et saaksid kahte läbimist võrrelda (v1.47) |
 | **Radade vahe** | **25 / 30 / 35 cm** (väärtused, mida niiduk aktsepteerib) |
@@ -158,7 +158,9 @@ Määra see **mitmekordse niitmise paneelis endas**, jaotise Perimeeter (serv) a
 - **Ainult esimene läbimine**
 - **Iga läbimine**
 
-Ristsuunaline nurk seatakse sealsamas ka. Ristniitmise läbimine lülitatakse automaatselt **Optimeeritud** niitmisnurgale, sest malelaua muster vajab seda sellel niidukil — fikseeritud nurk paneb ta niitma ühe läbimise ja sõitma laadimisjaama. Sinu tavamuster taastatakse, kui käik lõpeb.
+Ristsuunaline nurk seatakse sealsamas ka. Alates versioonist v2.12.0 jätab ristniitmise läbimine alles sinu valitud
+ribade nurga (Optimeeritud või sinu enda oma) — ristsuunaline nurk on selle esimese läbimise suhtes, nii nagu teeb
+ametlik rakendus 3.0.10. Sinu tavamuster taastatakse, kui käik lõpeb.
 
 **Tavaläbimise niitmisnurk** laseb mitte-ristuvatel läbimistel kasutada fikseeritud nurka isegi ajal, mil ristniidad, ja **Niida iga läbimine erineva nurga all** hajutab läbimised laiali *sinu* nurgast (mitte 0°-st). See ruut on kättesaamatu ainult siis, kui pole millestki pöörata — Optimeeritud nurk ilma ristniitmise läbimiseta.
 

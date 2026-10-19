@@ -107,8 +107,8 @@ Queste vengono scritte nella mappa stessa, con la stessa cura con cui lo fa l'ap
 
 | Impostazione | Opzioni |
 |---|---|
-| **Angolo di taglio** | **Ottimizzato**, oppure un angolo fisso 0–180° |
-| **Angolo di incrocio** | L'angolo di incrocio usato dalla Scacchiera |
+| **Angolo di taglio** | **Ottimizzato**, oppure un angolo fisso 0–180° — anche con il taglio incrociato attivo (v2.12.0) |
+| **Angolo di incrocio** | L'angolo di incrocio usato dalla Scacchiera, rispetto alla prima passata |
 | **Colore del taglio incrociato** | Il colore con cui la mappa dipinge la passata incrociata (v1.47) |
 | **Trasparenza del taglio incrociato** | Quanto è trasparente quel colore, così puoi confrontare le due passate (v1.47) |
 | **Distanza tra le passate** | **25 / 30 / 35 cm** (i valori che il robot accetta) |
@@ -199,9 +199,9 @@ incrociato (scacchiera)** e scegli:
 - **Solo prima passata**
 - **Ogni passata**
 
-Anche l'angolo di incrocio si imposta lì. Una passata a taglio incrociato viene portata automaticamente all'angolo di taglio
-**Ottimizzato**, perché su questo robot il motivo a scacchiera lo richiede — con un angolo fisso
-fa una sola passata e rientra alla base. Il tuo motivo normale viene ripristinato quando la sessione finisce.
+Anche l'angolo di incrocio si imposta lì. Dalla v2.12.0 una passata a taglio incrociato mantiene l'angolo delle strisce che
+hai scelto (Ottimizzato o il tuo) — l'angolo di incrocio è relativo a quella prima passata, come fa l'app ufficiale
+3.0.10. Il tuo motivo normale viene ripristinato quando la sessione finisce.
 
 **Angolo di taglio passate normali** permette alle passate non incrociate di usare un angolo fisso anche mentre stai
 facendo il taglio incrociato, e **Taglia ogni passata con un angolo diverso** distribuisce le passate a ventaglio *a partire* dal tuo angolo (non

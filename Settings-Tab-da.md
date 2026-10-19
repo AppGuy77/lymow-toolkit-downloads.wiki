@@ -179,10 +179,12 @@ Toolkittet holder én fast forskydning fra UTC hele året: New York bliver på U
 Panelet viser den forskydning, det står på lige nu, og advarer dig, når en fast forskydning er drevet en time
 væk fra din regions ure.
 
-## 🔋 Genoplad og genoptag ✅
+## 🔋 Genoplad og genoptag (Forstyr ikke) ✅
 
 Den officielle apps **Genoplad og genoptag**, med Toolkittets egne batteriniveauer. Det er en rigtig plæneklipper-indstilling, så
-den officielle app ser også hver ændring.
+den officielle app ser også hver ændring. Tiderne uden for Starttidspunkt–Sluttidspunkt er den officielle apps
+**Forstyr ikke**-tider (appen viser dem den anden vej rundt): ingen klipning startes da — hverken fra Toolkittet, dets
+tidsplaner eller den officielle app — uanset om Genoplad og genoptag er til eller fra.
 
 - **Genoplad og genoptag** (kontakt) — til: plæneklipperen kører til ladestationen for at lade op ved dit returniveau og kører ud igen for at gøre
   klipningen færdig, når den når dit genoptagelsesniveau. Fra: den klipper, til batteriet er lavt, og bliver på ladestationen.
@@ -190,6 +192,16 @@ den officielle app ser også hver ændring.
   mellem dem, og uden for dem venter den på næste start. Et vindue kan gå hen over midnat (22:00 til 06:00);
   00:00 til 23:59 betyder når som helst.
 - **Kør til ladestationen ved** / **Genoptag efter opladning til** — 5–95 % i trin på 5 %; genoptagelse ligger altid over retur.
+- **Tider** *(v2.12.0)* — **Faste tider** = Starttidspunktet og Sluttidspunktet, som du har sat dem. **Sol og dug (automatisk)** =
+  Toolkittet regner tiderne ud hver dag ud fra plæneklipperens position og skriver dem til plæneklipperen, så de holder, selv
+  når Toolkittet er lukket. **Start klipning**: et valgt antal **Minutter efter solopgang**, eller **Når duggen er tørret**
+  ifølge vejrudsigten. **Stop klipning**: **Ved solnedgang** (minus **Minutter før solnedgang**), eller **Når duggen falder**
+  ifølge vejrudsigten — hvilket kan være længe efter mørkets frembrud på en tør aften. Et prognosevalg beder dig først om at
+  acceptere at dele din plæneklippers **område** (dens position afrundet til cirka 11 km, aldrig det nøjagtige sted) med den
+  gratis vejrtjeneste Open-Meteo; prognosen hentes først, når du har accepteret, hver 3. time og hver dag, og **Stop deling**
+  afslutter det. Kan prognosen ikke hentes den dag, følger tiderne solopgang + dine minutter og solnedgang, og statuslinjen
+  siger det. Statuslinjen viser dagens tider, solopgang og solnedgang, hvornår duggen tørrer og falder, og om plæneklipperen
+  har bekræftet dem.
 
 Panelet viser det, plæneklipperen selv melder. **Gem** venter, til plæneklipperen har meldt sin nuværende indstilling,
 sender hele indstillingen og siger derefter, om plæneklipperen bekræftede den. Toolkittet holder sig til de samme tider, når det
@@ -216,7 +228,7 @@ og så videre.
 
 ## ⚙️ Klippeindstillinger ✅
 
-Tre rigtige plæneklipper-indstillinger, som hver viser, **hvad din plæneklipper er sat til lige nu**, så du kan sammenligne
+Rigtige plæneklipper-indstillinger, som hver viser, **hvad din plæneklipper er sat til lige nu**, så du kan sammenligne
 dem med den officielle app.
 
 | Indstilling | Hvad den gør |
@@ -224,6 +236,7 @@ dem med den officielle app.
 | **Klip i regnvejr** | Om plæneklipperen klipper i regnvejr. Når den er slået fra, og der registreres regn, kører plæneklipperen til ladestationen, og du får en notifikation — og en tidsplan, der udløses under regn, starter ikke en klipning. |
 | **Parkeringsbremse ved opladning** | En parkeringsbremse til ladestationen: **Til** låser plæneklipperens hjul, mens den lader, så den ikke kan rulle eller blive skubbet af ladekontakterne. **Fra** lader dem være fri. *(Hed „Ladelås“ før v1.48.1.)* |
 | **Rute til ladestationen** | Vejen hjem. **Direkte rute** kører lige tilbage over plænen; **Følg kanten** følger zonens kant i stedet — længere, men den holder sig til grænsen. *(Ny i v1.48.1.)* |
+| **Ignorer ukrudt og småtræer under kørsel** | Den officielle apps kontakt *(v2.12.0)*: med Smart undvigelse af forhindringer slået til lader **Til** plæneklipperen køre hen over ukrudt og tynde småtræer i stedet for at styre uden om dem; **Fra** behandler dem som forhindringer. Gemt på plæneklipperen; vises kun, mens undvigelse af forhindringer er sat til Smart. |
 
 Alle tre gemmes **på plæneklipperen**, så de gælder også for planlagte klipninger og klipninger startet fra den
 officielle app. Når du ændrer en af dem, læser Toolkittet den tilbage fra plæneklipperen og melder først, at den er

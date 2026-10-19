@@ -107,8 +107,8 @@ Disse skrives ind i selve kortet, på samme omhyggelige måde som den officielle
 
 | Indstilling | Muligheder |
 |---|---|
-| **Klippevinkel** | **Optimeret** eller en fast vinkel 0–180° |
-| **Krydsvinkel** | Den krydsende vinkel, Skakbræt bruger |
+| **Klippevinkel** | **Optimeret** eller en fast vinkel 0–180° — også med krydsklipning slået til (v2.12.0) |
+| **Krydsvinkel** | Den krydsende vinkel, Skakbræt bruger, i forhold til den første omgang |
 | **Farve på krydsklipning** | Den farve, kortet tegner den krydsende omgang med (v1.47) |
 | **Gennemsigtighed for krydsklipning** | Hvor gennemsigtig den farve er, så du kan sammenligne de to omgange (v1.47) |
 | **Baneafstand** | **25 / 30 / 35 cm** (de værdier, plæneklipperen accepterer) |
@@ -199,9 +199,9 @@ Indstil det **i selve panelet for flere omgange**, under Kant — sæt flueben v
 - **Kun første omgang**
 - **Hver omgang**
 
-Krydsvinklen indstilles også lige der. En krydsklipningsomgang skiftes automatisk til klippevinklen **Optimeret**,
-fordi skakbrætmønstret kræver det på denne plæneklipper — en fast vinkel får den til at
-klippe én omgang og køre til ladestationen. Dit normale mønster gendannes, når kørslen slutter.
+Krydsvinklen indstilles også lige der. Siden v2.12.0 beholder en krydsklipningsomgang den stribevinkel, du
+valgte (Optimeret eller din egen) — krydsvinklen er i forhold til den første omgang, sådan som den officielle app
+3.0.10 gør det. Dit normale mønster gendannes, når kørslen slutter.
 
 **Klippevinkel for almindelige omgange** lader de omgange, der ikke krydser, bruge en fast vinkel, selv mens du
 krydsklipper, og **Klip hver omgang i en anden vinkel** spreder omgangene ud *fra* din vinkel (ikke

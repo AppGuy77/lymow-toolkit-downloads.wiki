@@ -181,10 +181,12 @@ Toolkit visu gadu tur vienu nobīdi no UTC: Ņujorka paliek uz UTC−05:00 pat j
 rāda nobīdi, uz kuras tas ir tieši tagad, un brīdina jūs, kad fiksēta nobīde ir aizdreifējusi stundu
 prom no jūsu reģiona pulksteņiem.
 
-## 🔋 Uzlāde un turpināšana ✅
+## 🔋 Uzlāde un turpināšana (Netraucēt) ✅
 
 Oficiālās lietotnes **Uzlāde un turpināšana** ar paša Toolkit akumulatora līmeņiem. Tas ir īsts pļāvēja iestatījums, tāpēc
-arī oficiālā lietotne redz katru izmaiņu.
+arī oficiālā lietotne redz katru izmaiņu. Stundas ārpus Sākuma laika–Beigu laika ir oficiālās lietotnes **Netraucēt**
+stundas (lietotne tās rāda pretēji): tajās netiek sākta neviena pļaušana — ne no Toolkit, ne no tā
+grafikiem, ne no oficiālās lietotnes — neatkarīgi no tā, vai Uzlāde un turpināšana ir ieslēgta vai izslēgta.
 
 - **Uzlāde un turpināšana** (slēdzis) — ieslēgts: pļāvējs dodas uz staciju uzlādēties pie jūsu atgriešanās līmeņa un atkal izbrauc pabeigt
   pļaušanu, tiklīdz sasniedz jūsu turpināšanas līmeni. Izslēgts: tas pļauj, līdz akumulators ir zems, un paliek stacijā.
@@ -192,6 +194,16 @@ arī oficiālā lietotne redz katru izmaiņu.
   starp tiem, un ārpus tiem tas gaida nākamo sākumu. Laika logs var šķērsot pusnakti (no 22:00 līdz 06:00);
   no 00:00 līdz 23:59 nozīmē jebkurā laikā.
 - **Atgriezties stacijā pie** / **Turpināt pēc uzlādes līdz** — 5–95% ar 5% soli; turpināšanas līmenis vienmēr ir virs atgriešanās līmeņa.
+- **Stundas** *(v2.12.0)* — **Fiksēti laiki** = Sākuma laiks un Beigu laiks, kā jūs tos iestatāt. **Saule un rasa (automātiski)** =
+  Toolkit katru dienu aprēķina stundas pēc pļāvēja pozīcijas un ieraksta tās pļāvējā, tāpēc tās saglabājas arī tad, kad
+  Toolkit ir aizvērts. **Sākt pļaušanu**: noteikts skaits **Minūtes pēc saullēkta** vai **Kad rasa ir nožuvusi** pēc
+  laika prognozes. **Beigt pļaušanu**: **Saulrietā** (mīnus **Minūtes pirms saulrieta**) vai **Kad sāk veidoties rasa** pēc
+  prognozes — sausā vakarā tas var būt krietni pēc tumsas iestāšanās. Prognozes izvēle vispirms lūdz jūsu piekrišanu kopīgot jūsu
+  pļāvēja **apkārtni** (tā pozīciju, noapaļotu līdz aptuveni 11 km, nekad precīzu vietu) ar bezmaksas laikapstākļu pakalpojumu
+  Open-Meteo; prognoze tiek pieprasīta tikai pēc jūsu piekrišanas, ik pēc 3 stundām un katru dienu, un **Pārtraukt kopīgošanu** to beidz. Ja
+  prognozi tajā dienā nevar iegūt, stundas nosaka saullēkts + jūsu minūtes un saulriets, un statusa rinda to pasaka.
+  Statusa rinda rāda šodienas stundas, saullēktu un saulrietu, kad rasa nožūst un kad sāk veidoties, un to, vai pļāvējs
+  tās apstiprināja.
 
 Panelis rāda to, ko ziņo pats pļāvējs. **Saglabāt** gaida, līdz pļāvējs ir paziņojis savu pašreizējo iestatījumu,
 nosūta visu iestatījumu un pēc tam pasaka, vai pļāvējs to apstiprināja. Toolkit ievēro tās pašas stundas, kad
@@ -218,7 +230,7 @@ augstums un tā tālāk.
 
 ## ⚙️ Pļaušanas opcijas ✅
 
-Trīs īsti pļāvēja iestatījumi, katrs rāda **to, uz ko jūsu pļāvējs pašlaik ir iestatīts**, lai jūs varētu tos salīdzināt
+Īsti pļāvēja iestatījumi, katrs rāda **to, uz ko jūsu pļāvējs pašlaik ir iestatīts**, lai jūs varētu tos salīdzināt
 ar oficiālo lietotni.
 
 | Iestatījums | Ko tas dara |
@@ -226,6 +238,7 @@ ar oficiālo lietotni.
 | **Pļaut lietū** | Vai pļāvējs pļaus lietū. Kad tas ir izslēgts un tiek konstatēts lietus, pļāvējs atgriežas stacijā un jūs saņemat paziņojumu — un grafiks, kas izpildās lietus laikā, nesāks pļaušanu. |
 | **Uzlādes stāvbremze** | Stāvbremze stacijai: **Ieslēgts** bloķē pļāvēja riteņus, kamēr tas uzlādējas, lai tas nevarētu aizripot vai tikt nostumts no uzlādes kontaktiem. **Izslēgts** atstāj tos brīvus. *(Pirms v1.48.1 saukta par “Charging lock”.)* |
 | **Ceļš atpakaļ uz staciju** | Ceļš mājās. **Tiešais ceļš** brauc taisni atpakaļ pāri zālienam; **Pa perimetru** tā vietā iet gar zonas malu — garāk, taču tas turas pie robežas. *(Jaunums v1.48.1.)* |
+| **Ignorēt nezāles un jaunos kociņus pārvietojoties** | Oficiālās lietotnes slēdzis *(v2.12.0)*: ar ieslēgtu viedo šķēršļu apbraukšanu **Ieslēgts** ļauj pļāvējam braukt cauri nezālēm un tieviem jaunajiem kociņiem, nevis tos apbraukt; **Izslēgts** uzskata tos par šķēršļiem. Glabājas pļāvējā; tiek rādīts tikai tad, kamēr šķēršļu apbraukšana ir «Viedā». |
 
 Visi trīs tiek glabāti **pļāvējā**, tāpēc tie attiecas arī uz plānotajām pļaušanām un uz pļaušanām, kas sāktas no
 oficiālās lietotnes. Kad kādu maināt, Toolkit to nolasa atpakaļ no pļāvēja un ziņo par to kā

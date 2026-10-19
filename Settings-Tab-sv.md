@@ -181,10 +181,12 @@ Toolkit en och samma UTC-förskjutning hela året: New York stannar på UTC−05
 visar förskjutningen den använder just nu och varnar dig när en fast förskjutning har glidit en timme
 ifrån klockorna i din region.
 
-## 🔋 Ladda & återuppta ✅
+## 🔋 Ladda & återuppta (Stör ej) ✅
 
 Den officiella appens **Ladda & återuppta**, med Toolkits egna batterinivåer. Det är en riktig klipparinställning, så
-den officiella appen ser också varje ändring.
+den officiella appen ser också varje ändring. Timmarna utanför Starttid–Sluttid är den officiella appens **Stör
+ej**-timmar (appen visar dem omvänt): ingen klippning startas då — vare sig från Toolkit, dess
+scheman eller den officiella appen — oavsett om Ladda & återuppta är på eller av.
 
 - **Ladda & återuppta** (reglage) — på: klipparen dockar för att ladda vid din återgångsnivå och ger sig ut igen för att slutföra
   klippningen när den når din återupptagningsnivå. Av: den klipper tills batteriet är lågt och stannar sedan kvar i laddstationen.
@@ -192,6 +194,16 @@ den officiella appen ser också varje ändring.
   mellan dem, och utanför dem väntar den på nästa start. Ett fönster kan sträcka sig över midnatt (22:00 till 06:00);
   00:00 till 23:59 betyder när som helst.
 - **Återgå till laddstationen vid** / **Återuppta efter laddning till** — 5–95% i steg om 5%; återupptagningsnivån ligger alltid över återgångsnivån.
+- **Tider** *(v2.12.0)* — **Fasta tider** = den Starttid och Sluttid du själv ställer in. **Sol & dagg (automatiskt)** = Toolkit
+  räknar ut tiderna varje dag utifrån klipparens position och skriver dem till klipparen, så att de gäller även när
+  Toolkit är stängd. **Börja klippa**: ett valt antal **Minuter efter soluppgången**, eller **När daggen har torkat** enligt
+  väderprognosen. **Sluta klippa**: **Vid solnedgången** (minus **Minuter före solnedgången**), eller **När daggen faller** enligt
+  prognosen — vilket kan vara långt efter mörkrets inbrott en torr kväll. Ett prognosval ber dig först godkänna att din
+  klippares **område** (dess position avrundad till ungefär 11 km, aldrig den exakta platsen) delas med den kostnadsfria
+  vädertjänsten Open-Meteo; prognosen hämtas först när du har godkänt, var 3:e timme och varje dag, och **Sluta dela** avslutar det. Om
+  prognosen inte kan hämtas den dagen följer tiderna soluppgången + dina minuter och solnedgången, och statusraden säger det.
+  Statusraden visar dagens tider, soluppgång och solnedgång, när daggen torkar och faller, och om klipparen
+  har bekräftat dem.
 
 Panelen visar vad klipparen själv rapporterar. **Spara** väntar tills klipparen har rapporterat sin nuvarande inställning,
 skickar hela inställningen och talar sedan om huruvida klipparen bekräftade den. Toolkit håller sig till samma tider när det
@@ -218,7 +230,7 @@ och så vidare.
 
 ## ⚙️ Klippalternativ ✅
 
-Tre riktiga klipparinställningar som var och en visar **vad din klippare är inställd på just nu**, så att du kan jämföra
+Riktiga klipparinställningar som var och en visar **vad din klippare är inställd på just nu**, så att du kan jämföra
 dem med den officiella appen.
 
 | Inställning | Vad den gör |
@@ -226,6 +238,7 @@ dem med den officiella appen.
 | **Klipp i regn** | Om klipparen ska klippa i regn. När den är av och regn upptäcks återgår klipparen till laddstationen och du får en avisering — och ett schema som startar under regn drar inte igång någon klippning. |
 | **Parkeringsbroms vid laddning** | En parkeringsbroms för laddstationen: **På** låser klipparens hjul medan den laddar så att den inte kan rulla eller knuffas bort från laddkontakterna. **Av** lämnar dem fria. *(Hette ”Laddningslås” före v1.48.1.)* |
 | **Väg tillbaka till laddstationen** | Vägen hem. **Direkt väg** kör rakt tillbaka över gräsmattan; **Följ kanten** går längs zonens kant i stället — längre, men den håller sig till gränsen. *(Ny i v1.48.1.)* |
+| **Ignorera ogräs & sly under förflyttning** | Den officiella appens omkopplare *(v2.12.0)*: med Smart hinderundvikning på låter **På** klipparen köra genom ogräs och tunn sly i stället för att styra runt dem; **Av** behandlar dem som hinder. Lagras på klipparen; visas bara när hinderundvikningen är Smart. |
 
 Alla tre lagras **på klipparen**, så de gäller även schemalagda klippningar och klippningar som startas från den
 officiella appen. När du ändrar en läser Toolkit tillbaka den från klipparen och rapporterar den som

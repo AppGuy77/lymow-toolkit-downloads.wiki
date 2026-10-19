@@ -105,8 +105,8 @@ Estas são escritas no próprio mapa, da mesma forma cuidadosa com que a aplica�
 
 | Definição | Opções |
 |---|---|
-| **Ângulo de corte** | **Otimizado**, ou um ângulo fixo de 0–180° |
-| **Ângulo do corte cruzado** | O ângulo de cruzamento usado pelo Xadrez |
+| **Ângulo de corte** | **Otimizado**, ou um ângulo fixo de 0–180° — também com o corte cruzado ligado (v2.12.0) |
+| **Ângulo do corte cruzado** | O ângulo de cruzamento usado pelo Xadrez, relativo à primeira passagem |
 | **Cor da pintura do corte cruzado** | A cor com que o mapa pinta a passagem cruzada (v1.47) |
 | **Transparência do corte cruzado** | Quão translúcida é essa cor, para poder comparar as duas passagens (v1.47) |
 | **Espaçamento das passagens** | **25 / 30 / 35 cm** (os valores que o robô aceita) |
@@ -197,9 +197,9 @@ cruzada (xadrez)** e escolha:
 - **Apenas na primeira passagem**
 - **Todas as passagens**
 
-O ângulo de cruzamento também é definido ali mesmo. Uma passagem de corte cruzado passa automaticamente para o ângulo de corte
-**Otimizado**, porque o padrão em xadrez precisa dele neste robô — um ângulo fixo fá-lo
-cortar uma passagem e acoplar. O seu padrão normal é reposto quando a corrida termina.
+O ângulo de cruzamento também se define aí mesmo. Desde a v2.12.0 uma passagem de corte cruzado mantém o ângulo das faixas que
+escolheu (Otimizado ou o seu próprio) — o ângulo de cruzamento é relativo a essa primeira passagem, tal como a aplicação oficial
+3.0.10 o faz. O seu padrão normal é reposto quando a corrida termina.
 
 O **Ângulo de corte da passagem normal** permite que as passagens sem cruzamento usem um ângulo fixo mesmo enquanto está a
 fazer corte cruzado, e **Cortar cada passagem com um ângulo diferente** abre as passagens em leque *a partir do* seu ângulo (não

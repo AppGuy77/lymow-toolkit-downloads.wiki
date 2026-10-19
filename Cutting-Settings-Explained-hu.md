@@ -105,8 +105,8 @@ Ezek magába a térképbe íródnak, ugyanolyan gondosan, ahogy a hivatalos alka
 
 | Beállítás | Lehetőségek |
 |---|---|
-| **Nyírási szög** | **Optimalizált**, vagy egy rögzített szög 0–180° között |
-| **Keresztnyírási szög** | A Sakktábla által használt keresztezési szög |
+| **Nyírási szög** | **Optimalizált**, vagy egy rögzített szög 0–180° között — bekapcsolt keresztnyírás mellett is (v2.12.0) |
+| **Keresztnyírási szög** | A Sakktábla által használt keresztezési szög, az első menethez viszonyítva |
 | **Keresztnyírás festékszíne** | A szín, amellyel a térkép a keresztező menetet festi (v1.47) |
 | **Keresztnyírás átlátszósága** | Mennyire átlátszó ez a szín, hogy össze tudja hasonlítani a két menetet (v1.47) |
 | **Sávtávolság** | **25 / 30 / 35 cm** (ezeket az értékeket fogadja el a fűnyíró) |
@@ -198,9 +198,9 @@ hozzáadása** lehetőséget, és válasszon:
 - **Csak az első menet**
 - **Minden menet**
 
-A keresztezési szög is itt állítható. Egy keresztnyírási menet automatikusan az **Optimalizált** nyírási szögre
-vált, mert ezen a fűnyírón a sakktáblamintához erre van szükség – rögzített szög esetén egy menetet nyír, majd
-dokkol. A szokásos mintája visszaáll, amikor a nyírás befejeződik.
+A keresztezési szög is itt állítható. A v2.12.0 óta a keresztnyírási menet megtartja az Ön által választott sávszöget
+(Optimalizált vagy saját) — a keresztezési szög ehhez az első menethez viszonyított, ahogyan a hivatalos alkalmazás
+3.0.10-es verziója is teszi. A szokásos mintája visszaáll, amikor a nyírás befejeződik.
 
 A **Normál menet nyírási szöge** lehetővé teszi, hogy a nem keresztező menetek rögzített szöget használjanak
 akkor is, amikor keresztnyírást végez, a **Minden menet más szögben** pedig a meneteket az Ön szögéből (nem

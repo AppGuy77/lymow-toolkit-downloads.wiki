@@ -173,10 +173,12 @@ Toolkit mantiene un único desfase respecto a UTC todo el año: Nueva York se qu
 panel muestra el desfase en el que está ahora mismo y te avisa cuando un desfase fijo se ha desviado una hora
 respecto a los relojes de tu región.
 
-## 🔋 Recargar y reanudar ✅
+## 🔋 Recargar y reanudar (No molestar) ✅
 
 La función **Recargar y reanudar** de la aplicación oficial, con los niveles de batería propios del Toolkit. Es un ajuste real del robot, así que
-la aplicación oficial también ve cada cambio.
+la aplicación oficial también ve cada cambio. Las horas fuera de Hora de inicio–Hora de finalización son las horas de **No
+molestar** de la aplicación oficial (la aplicación las muestra al revés): en ese tiempo no se inicia ningún corte —desde el Toolkit, sus
+programaciones o la aplicación oficial—, esté Recargar y reanudar activado o desactivado.
 
 - **Recargar y reanudar** (interruptor) — activado: el robot vuelve a la estación a cargar al llegar a tu nivel de retorno y vuelve a salir a terminar
   el corte en cuanto alcanza tu nivel de reanudación. Desactivado: corta hasta que la batería está baja y se queda en la estación.
@@ -184,6 +186,16 @@ la aplicación oficial también ve cada cambio.
   entre esas dos horas, y fuera de ellas espera al siguiente inicio. Una franja puede cruzar la medianoche (de 22:00 a 06:00);
   de 00:00 a 23:59 significa a cualquier hora.
 - **Volver a la estación al** / **Reanudar tras cargar hasta** — del 5 al 95 % en pasos del 5 %; la reanudación siempre queda por encima del retorno.
+- **Horario** *(v2.12.0)* — **Horas fijas** = la Hora de inicio y la Hora de finalización tal como las fijes. **Sol y rocío (automático)** = el
+  Toolkit calcula el horario cada día a partir de la posición del robot y lo escribe en el robot, así que se mantiene con el
+  Toolkit cerrado. **Empezar a cortar**: un número fijo de **Minutos después del amanecer**, o **Cuando el rocío se ha secado** según la
+  previsión meteorológica. **Dejar de cortar**: **Al anochecer** (menos los **Minutos antes del anochecer**), o **Cuando se forma el rocío** según la
+  previsión, lo que en una tarde seca puede ser bastante después de oscurecer. Una opción basada en la previsión te pide primero que aceptes compartir el
+  **área** de tu robot (su posición redondeada a unos 11 km, nunca el punto exacto) con el servicio meteorológico gratuito
+  Open-Meteo; la previsión solo se consulta después de que aceptes, cada 3 horas y cada día, y **Dejar de compartir** lo termina. Si
+  ese día no se puede obtener la previsión, el horario se rige por el amanecer + tus minutos y el anochecer, y la línea de estado lo indica.
+  La línea de estado muestra el horario de hoy, el amanecer y el anochecer, cuándo se seca y cuándo se forma el rocío, y si el robot
+  lo ha confirmado.
 
 El panel muestra lo que informa el propio robot. **Guardar** espera a que el robot haya informado de su ajuste actual,
 envía el ajuste completo y luego indica si el robot lo ha confirmado. El Toolkit respeta el mismo horario cuando
@@ -210,7 +222,7 @@ de corte, etc.
 
 ## ⚙️ Opciones de corte ✅
 
-Tres ajustes reales del robot, cada uno mostrando **a qué está configurado tu robot ahora mismo** para que puedas compararlos
+Ajustes reales del robot, cada uno mostrando **a qué está configurado tu robot ahora mismo** para que puedas compararlos
 con la aplicación oficial.
 
 | Ajuste | Qué hace |
@@ -218,6 +230,7 @@ con la aplicación oficial.
 | **Cortar con lluvia** | Si el robot cortará bajo la lluvia. Cuando está desactivado y se detecta lluvia, el robot vuelve a la estación y recibes una notificación; y una programación que se dispare durante la lluvia no iniciará un corte. |
 | **Freno de estacionamiento en carga** | Un freno de estacionamiento para la estación: **Activado** bloquea las ruedas del robot mientras carga para que no pueda rodar ni ser empujado fuera de los contactos de carga. **Desactivado** las deja libres. *(Se llamaba «Bloqueo de carga» antes de la v1.48.1.)* |
 | **Ruta de vuelta a la estación** | La ruta de vuelta a casa. **Ruta directa** vuelve recto cruzando el césped; **Seguir perímetro** va por el borde de la zona en su lugar: más largo, pero se mantiene junto al límite. *(Nuevo en la v1.48.1.)* |
+| **Ignorar malas hierbas y plantones en los desplazamientos** | El interruptor de la aplicación oficial *(v2.12.0)*: con Evitar obstáculos en Inteligente, **Activado** deja que el robot pase por encima de malas hierbas y plantones finos en lugar de esquivarlos; **Desactivado** los trata como obstáculos. Se guarda en el robot; solo se muestra mientras Evitar obstáculos esté en Inteligente. |
 
 Los tres se guardan **en el robot**, así que se aplican también a los cortes programados y a los cortes iniciados desde la
 aplicación oficial. Cuando cambias uno, el Toolkit lo vuelve a leer del robot y solo lo da por

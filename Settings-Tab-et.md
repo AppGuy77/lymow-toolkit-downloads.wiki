@@ -155,10 +155,12 @@ Määra see vöönd, kus su **niiduk** asub. See ei ole alati selle telefoni võ
 
 **Arvesta suveajaga** — jäta see **sisse** ja kell liigub aastaaegadega nii, nagu su piirkonnas kombeks, nii et 20:00 jääb 20:00-ks nii suvel kui talvel. Lülita see **välja** ja Toolkit hoiab terve aasta ühte ja sama nihet UTC suhtes: New York jääb UTC−05:00-le ka juulis. Paneel näitab, millisel nihkel see praegu on, ja hoiatab, kui fikseeritud nihe on su piirkonna kelladest tunni võrra eemale triivinud.
 
-## 🔋 Laadimine ja jätkamine ✅
+## 🔋 Laadimine ja jätkamine (Mitte segada) ✅
 
-Ametliku rakenduse **Laadimine ja jätkamine** koos Toolkiti enda akutasemetega. See on päris niidukiseade, seega näeb
-ametlik rakendus ka iga muudatust.
+Ametliku rakenduse **Laadimine ja jätkamine** koos Toolkiti enda akutasemetega. See on päris niidukiseade, seega
+näeb ametlik rakendus ka iga muudatust. Tunnid väljaspool vahemikku Algusaeg–Lõpuaeg on ametliku rakenduse **Mitte
+segada** tunnid (rakendus näitab neid vastupidi): siis ei alustata ühtegi niitmist — ei Toolkitist, selle
+ajakavadest ega ametlikust rakendusest — olenemata sellest, kas Laadimine ja jätkamine on sees või väljas.
 
 - **Laadimine ja jätkamine** (lüliti) — sees: niiduk sõidab sinu naasmistasemel laadimisjaama laadima ja läheb
   tagasi välja niitmist lõpetama, kui jõuab sinu jätkamistasemeni. Väljas: ta niidab, kuni aku on tühjenemas, ja jääb siis laadimisjaama.
@@ -166,6 +168,16 @@ ametlik rakendus ka iga muudatust.
   nende vahel ja väljaspool neid ootab järgmist algust. Aken võib ületada keskööd (22:00 kuni 06:00);
   00:00 kuni 23:59 tähendab ükskõik millal.
 - **Naase laadimisjaama tasemel** / **Jätka, kui laetud kuni** — 5–95% 5% sammuga; jätkamistase on alati naasmistasemest kõrgem.
+- **Tunnid** *(v2.12.0)* — **Fikseeritud ajad** = algusaeg ja lõpuaeg, nagu sina need määrasid. **Päike ja kaste (automaatne)** =
+  Toolkit arvutab tunnid iga päev niiduki asukohast ja kirjutab need niidukisse, nii et need kehtivad ka suletud
+  Toolkitiga. **Alusta niitmist**: sinu määratud **Minutid pärast päikesetõusu** või **Kui kaste on kuivanud**
+  ilmaprognoosi järgi. **Lõpeta niitmine**: **Päikeseloojangul** (miinus **Minutid enne päikeseloojangut**) või **Kui kaste tekib**
+  prognoosi järgi — kuival õhtul võib see olla tükk aega pärast pimeduse saabumist. Prognoosi valik küsib kõigepealt sinu
+  nõusolekut jagada oma niiduki **piirkonda** (asukoht ümardatuna umbes 11 km täpsusele, mitte kunagi täpne koht) tasuta
+  ilmateenusega Open-Meteo; prognoosi küsitakse alles pärast sinu nõusolekut, iga 3 tunni järel ja iga päev, ning
+  **Lõpeta jagamine** lõpetab selle. Kui prognoosi sel päeval ei saada, käivad tunnid päikesetõusu + sinu minutite ja
+  päikeseloojangu järgi ning olekurida ütleb seda. Olekurida näitab tänaseid tunde, päikesetõusu ja -loojangut, millal kaste
+  kuivab ja tekib, ning kas niiduk need kinnitas.
 
 Paneel näitab seda, mida niiduk ise teatab. **Salvesta** ootab, kuni niiduk on oma praegusest seadest teatanud,
 saadab kogu seade ja ütleb seejärel, kas niiduk selle kinnitas. Toolkit peab kinni samadest kellaaegadest, kui ta
@@ -185,13 +197,15 @@ Tõlkeid vaatavad üle kogukonna omanikud. Kui mõni fraas kõlab valesti, kasut
 
 ## ⚙️ Niitmise valikud ✅
 
-Kolm päris niidukiseadet, millest igaüks näitab, **millele su niiduk on praegu seatud**, et saaksid neid ametliku rakendusega võrrelda.
+Päris niidukiseaded, millest igaüks näitab, **millele su niiduk on praegu seatud**, et saaksid neid
+ametliku rakendusega võrrelda.
 
 | Seade | Mida see teeb |
 |---|---|
 | **Niida vihmaga** | Kas niiduk niidab vihma käes. Kui see on väljas ja tuvastatakse vihma, naaseb niiduk laadimisjaama ja saad teate — ning vihma ajal käivituv ajakava ei alusta niitmist. |
 | **Laadimispidur** | Seisupidur laadimisjaama jaoks: **Sees** lukustab niiduki rattad laadimise ajaks, nii et see ei saa veereda ega laadimiskontaktidelt maha lükatud saada. **Väljas** jätab need vabaks. *(Enne v1.48.1-t nimega „Charging lock“.)* |
 | **Laadimisjaama naasmise tee** | Koduteekond. **Otsetee** sõidab otse üle muru tagasi; **Mööda perimeetrit** läheb selle asemel mööda tsooni serva — pikem, aga püsib piiril. *(Uus v1.48.1-s.)* |
+| **Eira umbrohtu ja võsusid liikumise ajal** | Ametliku rakenduse lüliti *(v2.12.0)*: kui nutikas takistuste vältimine on sees, laseb **Sees** niidukil sõita läbi umbrohu ja peenikeste võsude, selle asemel et neist ümber sõita; **Väljas** käsitleb neid takistustena. Salvestatakse niidukisse; kuvatakse ainult siis, kui takistuste vältimine on „Nutikas“. |
 
 Kõik kolm salvestatakse **niidukisse**, seega kehtivad need ka ajastatud niitmistele ja ametlikust rakendusest alustatud niitmistele. Kui muudad ühte, loeb Toolkit selle niidukist tagasi ja teatab salvestamisest alles siis, kui niiduk on seda kinnitanud.
 

@@ -108,8 +108,8 @@ Diese werden in die Karte selbst geschrieben, genauso sorgfältig, wie es die of
 
 | Einstellung | Optionen |
 |---|---|
-| **Schnittwinkel** | **Optimiert** oder ein fester Winkel 0–180° |
-| **Kreuzschnittwinkel** | Der Kreuzungswinkel, den das Schachbrett verwendet |
+| **Schnittwinkel** | **Optimiert** oder ein fester Winkel 0–180° — auch bei eingeschaltetem Kreuzschnitt (v2.12.0) |
+| **Kreuzschnittwinkel** | Der Kreuzungswinkel, den das Schachbrett verwendet, relativ zum ersten Durchgang |
 | **Kreuzschnitt-Farbe** | Die Farbe, in der die Karte den kreuzenden Durchgang malt (v1.47) |
 | **Kreuzschnitt-Transparenz** | Wie durchsichtig diese Farbe ist, damit du die beiden Durchgänge vergleichen kannst (v1.47) |
 | **Bahnabstand** | **25 / 30 / 35 cm** (die Werte, die der Mäher akzeptiert) |
@@ -200,9 +200,9 @@ Stell das **direkt im Mehrfach-Durchgang-Panel** ein, unter Rand (Kante) — set
 - **Nur erster Durchgang**
 - **Jeder Durchgang**
 
-Der Kreuzungswinkel wird ebenfalls genau dort eingestellt. Ein Kreuzschnitt-Durchgang wird automatisch auf den Schnittwinkel **Optimiert**
-umgeschaltet, weil das Schachbrettmuster ihn auf diesem Mäher braucht — mit einem festen Winkel mäht er
-einen Durchgang und fährt zur Ladestation. Dein normales Muster wird wiederhergestellt, wenn der Durchlauf endet.
+Der Kreuzungswinkel wird ebenfalls direkt dort eingestellt. Seit v2.12.0 behält ein Kreuzschnitt-Durchgang den Streifenwinkel, den du
+gewählt hast (Optimiert oder dein eigener) — der Kreuzungswinkel ist relativ zu diesem ersten Durchgang, so wie es die offizielle App
+3.0.10 macht. Dein normales Muster wird wiederhergestellt, wenn der Lauf beendet ist.
 
 **Schnittwinkel der regulären Durchgänge** lässt die Nicht-Kreuz-Durchgänge einen festen Winkel verwenden, auch während du
 kreuzschneidest, und **Jeden Durchgang in einem anderen Winkel mähen** fächert die Durchgänge *ausgehend von* deinem Winkel auf (nicht

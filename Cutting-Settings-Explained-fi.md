@@ -106,8 +106,8 @@ Nämä kirjoitetaan itse karttaan, samalla huolellisella tavalla kuin virallinen
 
 | Asetus | Vaihtoehdot |
 |---|---|
-| **Leikkuukulma** | **Optimoitu** tai kiinteä kulma 0–180° |
-| **Ristileikkuun kulma** | Ristikkäiskulma, jota Shakkiruutu käyttää |
+| **Leikkuukulma** | **Optimoitu** tai kiinteä kulma 0–180° — myös ristileikkuun ollessa päällä (v2.12.0) |
+| **Ristileikkuun kulma** | Ristikkäiskulma, jota Shakkiruutu käyttää, suhteessa ensimmäiseen kertaan |
 | **Ristileikkuun väri** | Väri, jolla kartta maalaa ristikkäisen kerran (v1.47) |
 | **Ristileikkuun läpinäkyvyys** | Kuinka läpinäkyvä väri on, jotta voit verrata kahta kertaa (v1.47) |
 | **Leikkuulinjojen väli** | **25 / 30 / 35 cm** (arvot, jotka leikkuri hyväksyy) |
@@ -197,9 +197,9 @@ Aseta se **itse monikertaleikkuun paneelissa**, kohdassa Reuna — rastita **Lis
 - **Vain ensimmäinen kerta**
 - **Joka kerta**
 
-Ristikkäiskulma asetetaan myös siinä samalla. Ristileikkuukerta vaihdetaan automaattisesti **Optimoituun** leikkuu-
-kulmaan, koska shakkiruutukuvio vaatii sen tällä leikkurilla — kiinteä kulma saa sen
-leikkaamaan yhden kerran ja palaamaan latausasemalle. Normaali kuviosi palautetaan, kun ajo päättyy.
+Ristikkäiskulma asetetaan myös siinä samalla. Versiosta v2.12.0 alkaen ristileikkuukerta säilyttää valitsemasi raitakulman
+(Optimoidun tai oman kulmasi) — ristikkäiskulma on suhteessa tuohon ensimmäiseen kertaan, kuten virallinen sovellus
+3.0.10 sen tekee. Normaali kuviosi palautetaan, kun ajo päättyy.
 
 **Tavallisten kertojen leikkuukulma** antaa ei-ristikkäisten kertojen käyttää kiinteää kulmaa silloinkin, kun
 ristileikkaat, ja **Leikkaa jokainen kerta eri kulmassa** viuhkoo kerrat *kulmastasi* (ei

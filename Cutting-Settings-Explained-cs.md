@@ -106,8 +106,8 @@ Tato se zapisují do samotné mapy, stejně opatrně, jak to dělá oficiální 
 
 | Nastavení | Možnosti |
 |---|---|
-| **Úhel sekání** | **Optimalizovaný**, nebo pevný úhel 0–180° |
-| **Úhel křížového sekání** | Křížový úhel používaný Šachovnicí |
+| **Úhel sekání** | **Optimalizovaný**, nebo pevný úhel 0–180° — také se zapnutým křížovým sekáním (v2.12.0) |
+| **Úhel křížového sekání** | Křížový úhel používaný Šachovnicí, vztažený k prvnímu průjezdu |
 | **Barva křížového sekání** | Barva, kterou mapa vykresluje křížový průjezd (v1.47) |
 | **Průhlednost křížového sekání** | Jak průhledná ta barva je, abyste mohli oba průjezdy porovnat (v1.47) |
 | **Rozestup drah** | **25 / 30 / 35 cm** (hodnoty, které sekačka přijímá) |
@@ -198,9 +198,9 @@ křížový (šachovnicový) průjezd** a zvolte:
 - **Pouze první průjezd**
 - **Každý průjezd**
 
-Křížový úhel se nastavuje rovnou tam. Křížový průjezd se automaticky přepne na **Optimalizovaný** úhel
-sekání, protože šachovnicový vzor ho na této sekačce potřebuje — pevný úhel způsobí, že seká jen
-jeden průjezd a zadokuje. Váš běžný vzor se po skončení běhu obnoví.
+Křížový úhel se nastavuje také přímo tam. Od v2.12.0 si křížový průjezd zachová úhel pruhů, který jste
+zvolili (Optimalizovaný nebo vlastní) — křížový úhel je vztažený k tomuto prvnímu průjezdu, stejně jako to dělá oficiální
+aplikace 3.0.10. Po skončení běhu se obnoví váš běžný vzor.
 
 **Úhel sekání běžného průjezdu** umožní nekřížovým průjezdům používat pevný úhel i během křížového
 sekání a **Každý průjezd sekat pod jiným úhlem** rozvějíří průjezdy *z* vašeho úhlu (ne z 0°). Toto

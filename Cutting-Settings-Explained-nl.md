@@ -107,8 +107,8 @@ Deze worden in de kaart zelf geschreven, op dezelfde zorgvuldige manier als de o
 
 | Instelling | Opties |
 |---|---|
-| **Maaihoek** | **Geoptimaliseerd**, of een vaste hoek van 0–180° |
-| **Kruishoek** | De kruisingshoek die Schaakbord gebruikt |
+| **Maaihoek** | **Geoptimaliseerd**, of een vaste hoek van 0–180° — ook met kruismaaien aan (v2.12.0) |
+| **Kruishoek** | De kruisingshoek die Schaakbord gebruikt, ten opzichte van de eerste beurt |
 | **Kleur kruismaaispoor** | De kleur waarmee de kaart de kruisende beurt tekent (v1.47) |
 | **Transparantie kruismaaispoor** | Hoe doorzichtig die kleur is, zodat je de twee beurten kunt vergelijken (v1.47) |
 | **Baanafstand** | **25 / 30 / 35 cm** (de waarden die de maaier accepteert) |
@@ -199,9 +199,9 @@ toevoegen** aan en kies:
 - **Alleen eerste beurt**
 - **Elke beurt**
 
-De kruisingshoek stel je daar ook meteen in. Een kruismaaibeurt wordt automatisch op de maaihoek **Geoptimaliseerd**
-gezet, omdat het schaakbordpatroon dat op deze maaier nodig heeft — met een vaste hoek maait hij
-één beurt en gaat hij naar het laadstation. Je normale patroon wordt hersteld als de run klaar is.
+De kruisingshoek stel je daar ook in. Sinds v2.12.0 houdt een kruismaaibeurt de streephoek die je
+hebt gekozen (Geoptimaliseerd of je eigen hoek) — de kruisingshoek is ten opzichte van die eerste beurt, zoals de officiële app
+3.0.10 het doet. Je normale patroon wordt hersteld zodra de run klaar is.
 
 **Maaihoek gewone beurt** laat de niet-kruisende beurten een vaste hoek gebruiken, ook terwijl je
 kruismaait, en **Elke beurt onder een andere hoek maaien** waaiert de beurten uit *vanaf* jouw hoek (niet

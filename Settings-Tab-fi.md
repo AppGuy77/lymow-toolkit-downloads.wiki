@@ -175,10 +175,12 @@ kiinteää poikkeamaa UTC:stä ympäri vuoden: New York pysyy vyöhykkeessä UTC
 millä poikkeamalla se juuri nyt on, ja varoittaa, kun kiinteä poikkeama on ajautunut tunnin päähän alueesi
 kelloista.
 
-## 🔋 Lataa ja jatka ✅
+## 🔋 Lataa ja jatka (Älä häiritse) ✅
 
 Virallisen sovelluksen **Lataa ja jatka** Toolkitin omilla akkutasoilla. Se on oikea leikkurin asetus, joten
-virallinen sovellus näkee myös jokaisen muutoksen.
+myös virallinen sovellus näkee jokaisen muutoksen. Aloitusajan ja päättymisajan ulkopuoliset tunnit ovat virallisen
+sovelluksen **Älä häiritse** -ajat (sovellus näyttää ne toisin päin): silloin ei aloiteta yhtään leikkuuta — ei
+Toolkitista, sen aikatauluista eikä virallisesta sovelluksesta — olipa Lataa ja jatka päällä tai pois.
 
 - **Lataa ja jatka** (kytkin) — päällä: leikkuri menee latausasemalle latautumaan paluutasollasi ja lähtee takaisin ulos
   viimeistelemään leikkuun, kun akku saavuttaa jatkamistasosi. Pois: se leikkaa, kunnes akku on vähissä, ja jää latausasemalle.
@@ -186,6 +188,15 @@ virallinen sovellus näkee myös jokaisen muutoksen.
   vain näiden aikojen välillä, ja niiden ulkopuolella se odottaa seuraavaa alkamisaikaa. Ikkuna voi ylittää keskiyön (22:00–06:00);
   00:00–23:59 tarkoittaa milloin tahansa.
 - **Palaa latausasemalle, kun** / **Jatka, kun ladattu** — 5–95 % 5 %:n askelin; jatkamistaso on aina paluutason yläpuolella.
+- **Ajat** *(v2.12.0)* — **Kiinteät ajat** = Aloitusaika ja Päättymisaika sellaisina kuin olet ne asettanut. **Aurinko ja kaste (automaattinen)** =
+  Toolkit laskee ajat joka päivä leikkurin sijainnista ja kirjoittaa ne leikkuriin, joten ne pysyvät voimassa myös
+  Toolkitin ollessa suljettuna. **Aloita leikkuu**: valittu määrä **Minuutteja auringonnousun jälkeen** tai **Kun kaste on kuivunut**
+  sääennusteen mukaan. **Lopeta leikkuu**: **Auringonlaskun aikaan** (miinus **Minuutteja ennen auringonlaskua**) tai **Kun kaste laskeutuu**
+  ennusteen mukaan — mikä kuivana iltana voi olla reilusti pimeän tulon jälkeen. Ennustevalinta pyytää ensin suostumuksesi leikkurisi
+  **alueen** (sen sijainti pyöristettynä noin 11 km:n tarkkuuteen, ei koskaan tarkka paikka) jakamiseen ilmaisen Open-Meteo-sääpalvelun
+  kanssa; ennuste haetaan vasta suostumuksesi jälkeen, 3 tunnin välein ja joka päivä, ja **Lopeta jakaminen** päättää sen. Jos
+  ennustetta ei sinä päivänä saada, ajat määräytyvät auringonnousun + minuuttiesi ja auringonlaskun mukaan, ja tilarivi kertoo sen.
+  Tilarivi näyttää tämän päivän ajat, auringonnousun ja -laskun, milloin kaste kuivuu ja laskeutuu sekä vahvistiko leikkuri ne.
 
 Paneeli näyttää sen, mitä leikkuri itse ilmoittaa. **Tallenna** odottaa, kunnes leikkuri on ilmoittanut nykyisen asetuksensa,
 lähettää koko asetuksen ja kertoo sitten, vahvistiko leikkuri sen. Toolkit noudattaa samoja aikoja, kun se
@@ -212,14 +223,15 @@ niin edelleen.
 
 ## ⚙️ Leikkuuvalinnat ✅
 
-Kolme oikeaa leikkurin asetusta, joista kukin näyttää **mihin leikkurisi on tällä hetkellä asetettu**, jotta
-voit verrata niitä viralliseen sovellukseen.
+Oikeita leikkurin asetuksia, joista jokainen näyttää, **mihin leikkurisi on tällä hetkellä asetettu**, jotta voit verrata
+niitä viralliseen sovellukseen.
 
 | Asetus | Mitä se tekee |
 |---|---|
 | **Leikkaa sateella** | Leikkaako leikkuri sateella. Kun se on pois ja sadetta havaitaan, leikkuri palaa latausasemalle ja saat ilmoituksen — eikä sateen aikana laukeava aikataulu aloita leikkuuta. |
 | **Latauksen seisontajarru** | Latausaseman seisontajarru: **Päällä** lukitsee leikkurin pyörät latauksen ajaksi, jottei se voi vieriä eikä sitä voi työntää pois latauskoskettimilta. **Pois** jättää ne vapaiksi. *(Nimeltään ”Charging lock” ennen versiota v1.48.1.)* |
 | **Paluureitti latausasemalle** | Kotireitti. **Suora reitti** ajaa suoraan nurmikon yli takaisin; **Reunaa pitkin** kiertää sen sijaan alueen reunaa — pidempi, mutta pysyy rajalla. *(Uusi versiossa v1.48.1.)* |
+| **Ohita rikkaruohot ja taimet siirtyessä** | Virallisen sovelluksen kytkin *(v2.12.0)*: kun Älykäs esteiden väistö on käytössä, **Päällä** antaa leikkurin ajaa rikkaruohojen ja ohuiden taimien läpi sen sijaan, että se väistäisi ne; **Pois** käsittelee ne esteinä. Tallennetaan leikkuriin; näytetään vain, kun esteiden väistö on Älykäs. |
 
 Kaikki kolme tallennetaan **leikkuriin**, joten ne koskevat myös aikataulutettuja leikkuita ja virallisesta
 sovelluksesta aloitettuja leikkuita. Kun muutat jotakin, Toolkit lukee sen takaisin leikkurilta ja ilmoittaa

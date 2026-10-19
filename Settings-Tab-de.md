@@ -181,10 +181,12 @@ Region tut, und 20:00 Uhr bleibt 20:00 Uhr im Sommer wie im Winter. Schalte es *
 Jahr über einen festen Versatz zu UTC: New York bleibt auch im Juli auf UTC−05:00. Das Panel zeigt den Versatz, auf
 dem es gerade steht, und warnt dich, wenn ein fester Versatz eine Stunde von den Uhren deiner Region abgedriftet ist.
 
-## 🔋 Aufladen & Fortsetzen ✅
+## 🔋 Aufladen & Fortsetzen (Nicht stören) ✅
 
 Das **Aufladen & Fortsetzen** der offiziellen App, mit den eigenen Akkuständen des Toolkits. Das ist eine echte
-Mäher-Einstellung, die offizielle App sieht also auch jede Änderung.
+Mäher-Einstellung, die offizielle App sieht also auch jede Änderung. Die Stunden außerhalb von Startzeit–Endzeit sind die
+**Nicht stören**-Zeiten der offiziellen App (die App zeigt sie andersherum an): In dieser Zeit wird kein Mähvorgang
+gestartet — weder vom Toolkit, seinen Zeitplänen noch von der offiziellen App — egal, ob Aufladen & Fortsetzen an oder aus ist.
 
 - **Aufladen & Fortsetzen** (Schalter) — ein: Der Mäher fährt bei deinem Rückkehr-Wert zum Laden an die Ladestation und
   fährt wieder hinaus, um den Mähvorgang zu beenden, sobald er deinen Fortsetzen-Wert erreicht. Aus: Er mäht, bis der
@@ -193,6 +195,16 @@ Mäher-Einstellung, die offizielle App sieht also auch jede Änderung.
   dazwischen wieder hinaus, und außerhalb davon wartet er auf den nächsten Start. Ein Zeitfenster kann über Mitternacht
   gehen (22:00 bis 06:00); 00:00 bis 23:59 bedeutet jederzeit.
 - **Zur Ladestation bei** / **Fortsetzen nach Laden auf** — 5–95 % in Schritten von 5 %; der Fortsetzen-Wert liegt immer über dem Rückkehr-Wert.
+- **Zeitfenster** *(v2.12.0)* — **Feste Zeiten** = die Startzeit und Endzeit, wie du sie einstellst. **Sonne & Tau (automatisch)** = das
+  Toolkit berechnet die Zeiten jeden Tag aus der Position des Mähers und schreibt sie auf den Mäher, sodass sie auch bei
+  geschlossenem Toolkit gelten. **Mähen starten**: eine feste Anzahl **Minuten nach Sonnenaufgang** oder **Wenn der Tau abgetrocknet ist**
+  laut Wettervorhersage. **Mähen stoppen**: **Bei Sonnenuntergang** (abzüglich **Minuten vor Sonnenuntergang**) oder **Wenn Tau einsetzt**
+  laut Vorhersage — was an einem trockenen Abend deutlich nach Einbruch der Dunkelheit sein kann. Eine Vorhersage-Wahl fragt dich zuerst,
+  ob du die **Gegend** deines Mähers (seine Position auf etwa 11 km gerundet, nie der genaue Ort) mit dem kostenlosen Wetterdienst
+  Open-Meteo teilen möchtest; die Vorhersage wird erst nach deiner Zustimmung abgerufen, alle 3 Stunden und jeden Tag, und
+  **Teilen beenden** beendet es. Ist die Vorhersage an einem Tag nicht zu bekommen, gelten Sonnenaufgang + deine Minuten und
+  Sonnenuntergang, und die Statuszeile sagt das. Die Statuszeile zeigt die heutigen Zeiten, Sonnenauf- und -untergang, wann der Tau
+  abtrocknet und einsetzt, und ob der Mäher sie bestätigt hat.
 
 Das Panel zeigt, was der Mäher selbst meldet. **Speichern** wartet, bis der Mäher seine aktuelle Einstellung gemeldet hat,
 sendet die ganze Einstellung und sagt dann, ob der Mäher sie bestätigt hat. Das Toolkit hält sich an dieselben Zeiten, wenn
@@ -219,7 +231,7 @@ und so weiter.
 
 ## ⚙️ Mähoptionen ✅
 
-Drei echte Mäher-Einstellungen, jede zeigt, **worauf dein Mäher gerade eingestellt ist**, damit du sie mit der
+Echte Mäher-Einstellungen, jede zeigt, **worauf dein Mäher gerade eingestellt ist**, damit du sie mit der
 offiziellen App vergleichen kannst.
 
 | Einstellung | Was sie tut |
@@ -227,6 +239,7 @@ offiziellen App vergleichen kannst.
 | **Bei Regen mähen** | Ob der Mäher bei Regen mäht. Ist es aus und wird Regen erkannt, kehrt der Mäher zur Ladestation zurück und du bekommst eine Benachrichtigung — und ein Zeitplan, der während Regen startet, beginnt keinen Mähvorgang. |
 | **Lade-Handbremse** | Eine Parkbremse für die Ladestation: **Ein** blockiert die Räder des Mähers, während er lädt, damit er nicht von den Ladekontakten rollen oder geschoben werden kann. **Aus** lässt sie frei. *(Hieß vor v1.48.1 „Ladesperre“.)* |
 | **Weg zur Ladestation** | Die Route nach Hause. **Direkter Weg** fährt geradewegs über den Rasen zurück; **Am Rand entlang** folgt stattdessen der Zonengrenze — länger, bleibt aber am Rand. *(Neu in v1.48.1.)* |
+| **Unkraut & Schösslinge beim Fahren ignorieren** | Der Schalter der offiziellen App *(v2.12.0)*: Bei der Hindernisvermeidung Smart lässt **Ein** den Mäher durch Unkraut und dünne Schösslinge hindurchfahren, statt sie zu umfahren; **Aus** behandelt sie als Hindernisse. Auf dem Mäher gespeichert; wird nur angezeigt, solange die Hindernisvermeidung auf Smart steht. |
 
 Alle drei sind **auf dem Mäher** gespeichert, gelten also auch für geplante Mähvorgänge und für Mähvorgänge, die aus
 der offiziellen App gestartet werden. Wenn du eine änderst, liest das Toolkit sie vom Mäher zurück und meldet sie erst

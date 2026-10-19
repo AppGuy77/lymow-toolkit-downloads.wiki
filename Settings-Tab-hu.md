@@ -183,10 +183,12 @@ ahogy a régiójában szokás, így este 8:00 este 8:00 marad nyáron és télen
 egész évben egyetlen UTC-hez képesti eltolást tart: New York júliusban is UTC−05:00 marad. A panel mutatja az éppen
 érvényes eltolást, és figyelmeztet, ha egy rögzített eltolás egy órányira elcsúszott a régiója óráitól.
 
-## 🔋 Töltés és folytatás ✅
+## 🔋 Töltés és folytatás (Ne zavarjanak) ✅
 
 A hivatalos alkalmazás **Töltés és folytatás** funkciója, a Toolkit saját akkumulátorszintjeivel. Ez egy valódi fűnyíró-beállítás, így
-a hivatalos alkalmazás is lát minden módosítást.
+a hivatalos alkalmazás is lát minden módosítást. A Kezdési idő–Befejezési idő időszakon kívüli órák a hivatalos alkalmazás **Ne
+zavarjanak** időszaka (az alkalmazás fordítva jeleníti meg őket): ilyenkor nem indul nyírás — sem a Toolkitből, sem annak
+ütemezéseiből, sem a hivatalos alkalmazásból — függetlenül attól, hogy a Töltés és folytatás be vagy ki van kapcsolva.
 
 - **Töltés és folytatás** (kapcsoló) — be: a fűnyíró a visszatérési szintnél dokkol tölteni, és visszaindul befejezni
   a nyírást, amint eléri a folytatási szintet. Ki: addig nyír, amíg az akkumulátor le nem merül, majd dokkolva marad.
@@ -194,6 +196,16 @@ a hivatalos alkalmazás is lát minden módosítást.
   megy vissza, ezen kívül a következő kezdésig vár. Az időszak átnyúlhat éjfélen (22:00-tól 06:00-ig);
   a 00:00-tól 23:59-ig tartó időszak a nap bármely szakát jelenti.
 - **Vissza a töltőállomásra ennél** / **Folytatás, ha feltöltve eddig** — 5–95%, 5%-os lépésekben; a folytatási szint mindig a visszatérési szint felett van.
+- **Időszak** *(v2.12.0)* — **Rögzített időpontok** = a Kezdési idő és a Befejezési idő, ahogy Ön beállította. **Nap és harmat (automatikus)** = a
+  Toolkit minden nap kiszámítja az időszakot a fűnyíró helyzetéből, és a fűnyíróra írja, így az bezárt
+  Toolkit mellett is érvényben marad. **Nyírás indítása**: megadott számú **Perccel napkelte után**, vagy **Amikor felszáradt a harmat** az
+  időjárás-előrejelzés szerint. **Nyírás leállítása**: **Napnyugtakor** (mínusz a **Perccel napnyugta előtt** érték), vagy **Amikor kicsapódik a harmat** az
+  előrejelzés szerint — ami egy száraz estén jóval sötétedés utánra is eshet. Az előrejelzésen alapuló választás először kéri az Ön beleegyezését ahhoz, hogy a
+  fűnyíró **környékét** (a helyzetét körülbelül 11 km-re kerekítve, soha nem a pontos helyet) megossza az ingyenes Open-Meteo időjárás-
+  szolgáltatással; az előrejelzés lekérése csak a beleegyezése után történik, 3 óránként és minden nap, a **Megosztás leállítása** pedig véget vet neki. Ha
+  az előrejelzés aznap nem érhető el, az időszak a napkelte + az Ön percei és a napnyugta szerint alakul, és az állapotsor ezt jelzi.
+  Az állapotsor mutatja a mai időszakot, a napkeltét és a napnyugtát, hogy mikor szárad fel és mikor csapódik ki a harmat, valamint hogy a fűnyíró
+  megerősítette-e őket.
 
 A panel azt mutatja, amit maga a fűnyíró jelent. A **Mentés** megvárja, amíg a fűnyíró jelenti a jelenlegi beállítását,
 elküldi a teljes beállítást, majd közli, hogy a fűnyíró megerősítette-e. A Toolkit ugyanezeket az időket tartja, amikor
@@ -221,7 +233,7 @@ szöveggel.
 
 ## ⚙️ Nyírási opciók ✅
 
-Három valódi fűnyíró-beállítás, mindegyik mutatja, **mire van a fűnyíró jelenleg állítva**, így összevetheti
+Valódi fűnyíró-beállítások, mindegyik mutatja, **mire van a fűnyíró jelenleg állítva**, így összevetheti
 őket a hivatalos alkalmazással.
 
 | Beállítás | Mit csinál |
@@ -229,6 +241,7 @@ Három valódi fűnyíró-beállítás, mindegyik mutatja, **mire van a fűnyír
 | **Nyírás esőben** | Nyír-e a fűnyíró az esőben. Amikor ki van kapcsolva, és esőt észlel, a fűnyíró visszatér a töltőállomásra, és értesítést kap – és egy eső közben induló ütemezés nem indít nyírást. |
 | **Töltési rögzítőfék** | Rögzítőfék a töltőállomáshoz: **Be** rögzíti a fűnyíró kerekeit töltés közben, hogy ne tudjon elgurulni vagy letolni a töltőérintkezőkről. **Ki** szabadon hagyja őket. *(A v1.48.1 előtt „Charging lock” néven.)* |
 | **Visszatérési útvonal a töltőállomásra** | A hazaút. A **Közvetlen útvonal** egyenesen vissza hajt a gyepen át; a **Határvonal mentén** ehelyett a zóna szélén körbe megy – hosszabb, de a szegélyhez tart. *(Új a v1.48.1-ben.)* |
+| **Gyomok és facsemeték figyelmen kívül hagyása haladás közben** | A hivatalos alkalmazás kapcsolója *(v2.12.0)*: Intelligens akadálykerülés mellett a **Be** engedi, hogy a fűnyíró áthajtson a gyomokon és a vékony facsemetéken ahelyett, hogy kikerülné őket; a **Ki** akadályként kezeli őket. A fűnyírón tárolódik; csak akkor jelenik meg, amíg az akadálykerülés Intelligens. |
 
 Mindhárom **a fűnyírón** van tárolva, így az ütemezett nyírásokra és a hivatalos alkalmazásból indított
 nyírásokra is vonatkoznak. Amikor módosít egyet, a Toolkit visszaolvassa a fűnyíróról, és csak akkor jelenti

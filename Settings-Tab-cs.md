@@ -179,10 +179,12 @@ dělá vaše oblast, takže 8:00 večer zůstane 8:00 večer v létě i v zimě.
 celý rok jediný posun oproti UTC: New York zůstane na UTC−05:00 i v červenci. Panel ukazuje posun, na
 kterém je právě teď, a upozorní vás, když se pevný posun o hodinu rozejde s hodinami vaší oblasti.
 
-## 🔋 Nabít a pokračovat ✅
+## 🔋 Nabít a pokračovat (Nerušit) ✅
 
 Funkce **Nabít a pokračovat** z oficiální aplikace, s vlastními úrovněmi baterie Toolkitu. Je to skutečné nastavení sekačky,
-takže každou změnu vidí i oficiální aplikace.
+takže každou změnu vidí i oficiální aplikace. Hodiny mimo Čas spuštění–Čas ukončení jsou hodiny **Nerušit**
+oficiální aplikace (aplikace je zobrazuje obráceně): v tu dobu se žádné sekání nespustí — z Toolkitu, z jeho
+plánů ani z oficiální aplikace — ať je Nabít a pokračovat zapnuté, nebo vypnuté.
 
 - **Nabít a pokračovat** (přepínač) — zapnuto: sekačka zajede nabíjet do stanice při vaší úrovni návratu, a jakmile dosáhne vaší úrovně
   pro pokračování, znovu vyjede sekání dokončit. Vypnuto: seká, dokud není baterie slabá, a zůstane ve stanici.
@@ -190,6 +192,16 @@ takže každou změnu vidí i oficiální aplikace.
   nimi a mimo ně čeká na další začátek. Okno může přesahovat půlnoc (22:00 až 06:00);
   00:00 až 23:59 znamená kdykoli.
 - **Vrátit do stanice při** / **Pokračovat po nabití na** — 5–95 % v krocích po 5 %; pokračování je vždy nad návratem.
+- **Hodiny** *(v2.12.0)* — **Pevné časy** = Čas spuštění a Čas ukončení, jak je nastavíte. **Slunce a rosa (automaticky)** =
+  Toolkit každý den spočítá hodiny z polohy sekačky a zapíše je do sekačky, takže platí i při zavřeném
+  Toolkitu. **Spustit sekání**: **Minuty po východu slunce** v nastaveném počtu, nebo **Když oschne rosa** podle
+  předpovědi počasí. **Zastavit sekání**: **Při západu slunce** (minus **Minuty před západem slunce**), nebo **Když začne padat rosa** podle
+  předpovědi — což může být za suchého večera dlouho po setmění. Volba podle předpovědi vás nejprve požádá o souhlas se sdílením
+  **oblasti** vaší sekačky (její poloha zaokrouhlená zhruba na 11 km, nikdy přesné místo) s bezplatnou meteorologickou
+  službou Open-Meteo; předpověď se stahuje až po vašem souhlasu, každé 3 hodiny a každý den, a **Ukončit sdílení** to ukončí. Pokud
+  předpověď ten den nelze získat, hodiny se řídí východem slunce + vašimi minutami a západem slunce a stavový řádek to uvede.
+  Stavový řádek ukazuje dnešní hodiny, východ a západ slunce, kdy rosa oschne a kdy začne padat, a zda je sekačka
+  potvrdila.
 
 Panel ukazuje, co hlásí sama sekačka. **Uložit** počká, dokud sekačka nenahlásí své aktuální nastavení,
 odešle celé nastavení a pak oznámí, zda ho sekačka potvrdila. Toolkit dodržuje stejné hodiny, když
@@ -216,7 +228,7 @@ sekání a tak dále.
 
 ## ⚙️ Možnosti sekání ✅
 
-Tři skutečná nastavení sekačky, každé ukazuje, **na co je vaše sekačka právě nastavená**, abyste je
+Skutečná nastavení sekačky, každé ukazuje, **na co je vaše sekačka právě nastavená**, abyste je
 mohli porovnat s oficiální aplikací.
 
 | Nastavení | Co dělá |
@@ -224,6 +236,7 @@ mohli porovnat s oficiální aplikací.
 | **Sekání v dešti** | Jestli bude sekačka sekat v dešti. Když je vypnuté a je detekován déšť, sekačka se vrátí do stanice a vy dostanete upozornění — a plán, který se spustí za deště, sekání nezahájí. |
 | **Parkovací brzda při nabíjení** | Parkovací brzda pro stanici: **Zapnuto** při nabíjení zablokuje kola sekačky, aby se nemohla rozjet ani být stlačena z nabíjecích kontaktů. **Vypnuto** je nechá volná. *(Před v1.48.1 se jmenovala „Charging lock“.)* |
 | **Cesta návratu do stanice** | Trasa domů. **Přímá cesta** jede rovnou přes trávník; **Po obvodu** jede místo toho podél okraje zóny — delší, ale drží se hranice. *(Nové ve v1.48.1.)* |
+| **Ignorovat plevel a mladé stromky při přejezdu** | Přepínač z oficiální aplikace *(v2.12.0)*: když je vyhýbání překážkám nastavené na Chytrý, **Zapnuto** nechá sekačku projet plevelem a tenkými mladými stromky, místo aby je objížděla; **Vypnuto** s nimi zachází jako s překážkami. Uloženo v sekačce; zobrazuje se jen tehdy, když je vyhýbání překážkám Chytrý. |
 
 Všechna tři jsou uložená **v sekačce**, takže platí i pro naplánovaná sekání a pro sekání spuštěná z
 oficiální aplikace. Když některé změníte, Toolkit ho ze sekačky zpětně načte a nahlásí ho jako

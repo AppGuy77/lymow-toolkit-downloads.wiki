@@ -105,8 +105,8 @@ Tie tiek ierakstīti pašā kartē, tikpat rūpīgi, kā to dara oficiālā liet
 
 | Iestatījums | Iespējas |
 |---|---|
-| **Pļaušanas leņķis** | **Optimizēts** vai fiksēts leņķis 0–180° |
-| **Šķērspļaušanas leņķis** | Šķērsojošais leņķis, ko izmanto šaha raksts |
+| **Pļaušanas leņķis** | **Optimizēts** vai fiksēts leņķis 0–180° — arī ar ieslēgtu šķērspļaušanu (v2.12.0) |
+| **Šķērspļaušanas leņķis** | Šķērsojošais leņķis, ko izmanto šaha raksts, attiecībā pret pirmo gājienu |
 | **Šķērspļaušanas krāsa** | Krāsa, ar kādu karte iekrāso šķērsojošo gājienu (v1.47) |
 | **Šķērspļaušanas caurspīdīgums** | Cik caurspīdīga ir šī krāsa, lai varētu salīdzināt abus gājienus (v1.47) |
 | **Joslu attālums** | **25 / 30 / 35 cm** (vērtības, ko pļāvējs pieņem) |
@@ -197,9 +197,9 @@ Iestatiet to **pašā vairāku gājienu panelī**, zem Perimetra (malas) — atz
 - **Tikai pirmajā gājienā**
 - **Katrā gājienā**
 
-Šķērsojuma leņķis tiek iestatīts tepat arī. Šķērspļaušanas gājiens tiek automātiski pārslēgts uz **Optimizēto** pļaušanas
-leņķi, jo šaha rakstam tas uz šī pļāvēja ir nepieciešams — fiksēts leņķis liek tam
-nopļaut vienu gājienu un doties uz staciju. Jūsu parastais raksts tiek atjaunots, kad gājiens beidzas.
+Šķērsojuma leņķis tiek iestatīts tepat arī. Kopš v2.12.0 šķērspļaušanas gājiens patur jūsu izvēlēto joslu leņķi
+(Optimizēto vai jūsu pašu) — šķērsojuma leņķis ir attiecībā pret šo pirmo gājienu, tāpat kā to dara oficiālā lietotne
+3.0.10. Jūsu parastais raksts tiek atjaunots, kad gājiens beidzas.
 
 **Parastā gājiena pļaušanas leņķis** ļauj gājieniem, kas nav šķērspļaušana, izmantot fiksētu leņķi pat tad, kad
 šķērspļaujat, un **Katru gājienu pļaut citā leņķī** izvērš gājienus vēdeklī *no* jūsu leņķa (nevis

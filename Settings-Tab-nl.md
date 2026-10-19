@@ -179,10 +179,12 @@ Toolkit het hele jaar één vaste afwijking van UTC aan: New York blijft op UTC�
 paneel toont de afwijking waarop hij nu staat, en waarschuwt je wanneer een vaste afwijking een uur
 is gaan afwijken van de klokken in jouw regio.
 
-## 🔋 Opladen & hervatten ✅
+## 🔋 Opladen & hervatten (Niet storen) ✅
 
 **Opladen & hervatten** uit de officiële app, met de eigen accuniveaus van de Toolkit. Het is een echte maaierinstelling, dus
-de officiële app ziet ook elke wijziging.
+de officiële app ziet ook elke wijziging. De uren buiten Starttijd–Eindtijd zijn de **Niet storen**-uren van de officiële
+app (de app toont ze andersom): dan wordt er geen maaibeurt gestart — niet vanuit de Toolkit, zijn
+schema's of de officiële app — of Opladen & hervatten nu aan- of uitstaat.
 
 - **Opladen & hervatten** (schakelaar) — aan: de maaier gaat bij je terugkeerniveau naar het laadstation om op te laden en gaat weer naar buiten
   om de maaibeurt af te maken zodra hij je hervatniveau bereikt. Uit: hij maait tot de accu bijna leeg is en blijft op het laadstation.
@@ -190,6 +192,16 @@ de officiële app ziet ook elke wijziging.
   en daarbuiten wacht hij op de volgende starttijd. Een venster mag over middernacht heen lopen (22:00 tot 06:00);
   00:00 tot 23:59 betekent op elk moment.
 - **Terug naar het laadstation bij** / **Hervatten na opladen tot** — 5–95% in stappen van 5%; hervatten ligt altijd boven terugkeren.
+- **Uren** *(v2.12.0)* — **Vaste tijden** = de Starttijd en Eindtijd zoals jij ze instelt. **Zon & dauw (automatisch)** = de
+  Toolkit berekent de uren elke dag uit de positie van de maaier en schrijft ze naar de maaier, zodat ze ook gelden als de
+  Toolkit gesloten is. **Beginnen met maaien**: een ingesteld aantal **Minuten na zonsopgang**, of **Wanneer de dauw is opgedroogd** volgens de
+  weersverwachting. **Stoppen met maaien**: **Bij zonsondergang** (min **Minuten vóór zonsondergang**), of **Wanneer er dauw valt** volgens de
+  verwachting — wat op een droge avond ruim na het donker kan zijn. Een verwachtingskeuze vraagt je eerst om akkoord te gaan met het delen van de
+  **omgeving** van je maaier (zijn positie afgerond op ongeveer 11 km, nooit de exacte plek) met de gratis weerdienst
+  Open-Meteo; de verwachting wordt pas opgevraagd nadat je akkoord bent gegaan, elke 3 uur en elke dag, en **Delen stoppen** beëindigt het. Als
+  de verwachting die dag niet beschikbaar is, volgen de uren zonsopgang + jouw minuten en zonsondergang, en zegt de statusregel dat.
+  De statusregel toont de uren van vandaag, zonsopgang en zonsondergang, wanneer de dauw opdroogt en valt, en of de maaier
+  ze heeft bevestigd.
 
 Het paneel toont wat de maaier zelf meldt. **Opslaan** wacht tot de maaier zijn huidige instelling heeft gemeld,
 verstuurt de hele instelling en zegt daarna of de maaier die heeft bevestigd. De Toolkit houdt zich aan dezelfde uren als hij
@@ -216,7 +228,7 @@ enzovoort.
 
 ## ⚙️ Maaiopties ✅
 
-Drie echte maaierinstellingen, elk met **waarop je maaier nu staat**, zodat je ze kunt vergelijken
+Echte maaierinstellingen, elk met **waarop je maaier nu staat**, zodat je ze kunt vergelijken
 met de officiële app.
 
 | Instelling | Wat hij doet |
@@ -224,6 +236,7 @@ met de officiële app.
 | **Maaien in de regen** | Of de maaier in de regen maait. Staat dit uit en wordt er regen gedetecteerd, dan gaat de maaier terug naar het laadstation en krijg je een melding — en een schema dat tijdens regen afgaat, start geen maaibeurt. |
 | **Parkeerrem bij opladen** | Een parkeerrem voor het laadstation: **Aan** blokkeert de wielen van de maaier terwijl hij oplaadt, zodat hij niet van de laadcontacten kan rollen of worden geduwd. **Uit** laat ze vrij. *(Heette "Laadvergrendeling" vóór v1.48.1.)* |
 | **Route terug naar het laadstation** | De weg naar huis. **Directe route** rijdt rechtstreeks over het gazon terug; **Rand volgen** gaat in plaats daarvan langs de rand van de zone — langer, maar hij blijft bij de grens. *(Nieuw in v1.48.1.)* |
+| **Onkruid & jonge boompjes negeren tijdens het rijden** | De schakelaar uit de officiële app *(v2.12.0)*: met Slim obstakels ontwijken aan laat **Aan** de maaier door onkruid en dunne jonge boompjes heen rijden in plaats van eromheen te sturen; **Uit** behandelt ze als obstakels. Opgeslagen op de maaier; alleen getoond zolang obstakels ontwijken op Slim staat. |
 
 Alle drie worden **op de maaier** opgeslagen, dus ze gelden ook voor geplande maaibeurten en voor maaibeurten die vanuit de
 officiële app worden gestart. Als je er een verandert, leest de Toolkit hem terug van de maaier en meldt hij pas

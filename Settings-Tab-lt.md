@@ -180,10 +180,12 @@ Toolkit ištisus metus laiko vieną poslinkį nuo UTC: Niujorkas lieka UTC−05:
 Skydelis rodo poslinkį, kuriuo jis dabar veikia, ir įspėja, kai fiksuotas poslinkis valanda nukrypo
 nuo jūsų regiono laikrodžių.
 
-## 🔋 Įkrovimas ir tęsimas ✅
+## 🔋 Įkrovimas ir tęsimas (Netrukdyti) ✅
 
 Oficialios programėlės **Įkrovimas ir tęsimas**, tik su Toolkit savais akumuliatoriaus lygiais. Tai tikras vejapjovės nustatymas, todėl
-oficiali programėlė irgi mato kiekvieną pakeitimą.
+oficiali programėlė irgi mato kiekvieną pakeitimą. Valandos už Pradžios laiko–Pabaigos laiko ribų yra oficialios programėlės režimo **Netrukdyti**
+valandos (programėlė jas rodo atvirkščiai): tuo metu joks pjovimas nepradedamas — nei iš Toolkit, nei pagal jo
+tvarkaraščius, nei iš oficialios programėlės — nesvarbu, ar „Įkrovimas ir tęsimas“ įjungtas, ar išjungtas.
 
 - **Įkrovimas ir tęsimas** (jungiklis) — įjungta: vejapjovė grįžta į stotelę įsikrauti, kai pasiekiamas jūsų grįžimo lygis, ir vėl išvažiuoja baigti
   pjovimo, kai pasiekia jūsų tęsimo lygį. Išjungta: ji pjauna, kol akumuliatorius nusenka, ir lieka stotelėje.
@@ -191,6 +193,16 @@ oficiali programėlė irgi mato kiekvieną pakeitimą.
   tarp jų, o už jų ribų laukia kitos pradžios. Langas gali kirsti vidurnaktį (nuo 22:00 iki 06:00);
   nuo 00:00 iki 23:59 reiškia bet kuriuo metu.
 - **Grįžti į stotelę, kai** / **Tęsti įkrovus iki** — 5–95% 5% žingsniais; tęsimo lygis visada didesnis už grįžimo lygį.
+- **Valandos** *(v2.12.0)* — **Fiksuotas laikas** = Pradžios laikas ir Pabaigos laikas, kaip juos nustatėte. **Saulė ir rasa (automatiškai)** =
+  Toolkit kasdien apskaičiuoja valandas pagal vejapjovės padėtį ir įrašo jas į vejapjovę, todėl jos galioja ir
+  uždarius Toolkit. **Pradėti pjauti**: nustatytas skaičius **Minutės po saulėtekio** arba **Kai rasa nudžiūvo** pagal
+  orų prognozę. **Baigti pjauti**: **Saulėlydžio metu** (atėmus **Minutės iki saulėlydžio**) arba **Kai iškrinta rasa** pagal
+  prognozę — sausą vakarą tai gali būti gerokai po sutemų. Pasirinkus prognozę, pirmiausia prašoma sutikti dalytis savo
+  vejapjovės **vietove** (jos padėtimi, suapvalinta maždaug iki 11 km, niekada ne tikslia vieta) su nemokama orų tarnyba
+  Open-Meteo; prognozės klausiama tik jums sutikus, kas 3 valandas ir kasdien, o **Nebesidalyti** tai nutraukia. Jei
+  tą dieną prognozės gauti nepavyksta, valandos nustatomos pagal saulėtekį + jūsų minutes ir saulėlydį, ir būsenos eilutė tai praneša.
+  Būsenos eilutė rodo šiandienos valandas, saulėtekį ir saulėlydį, kada rasa nudžiūsta ir iškrinta, ir ar vejapjovė
+  jas patvirtino.
 
 Skydelis rodo tai, ką praneša pati vejapjovė. **Išsaugoti** laukia, kol vejapjovė praneš savo dabartinį nustatymą,
 išsiunčia visą nustatymą ir tada praneša, ar vejapjovė jį patvirtino. Toolkit laikosi tų pačių valandų, kai
@@ -217,7 +229,7 @@ aukštis ir t. t.
 
 ## ⚙️ Pjovimo parinktys ✅
 
-Trys tikri vejapjovės nustatymai, kiekvienas rodantis, **į ką jūsų vejapjovė šiuo metu nustatyta**, kad galėtumėte juos
+Tikri vejapjovės nustatymai, kiekvienas rodantis, **į ką jūsų vejapjovė šiuo metu nustatyta**, kad galėtumėte juos
 palyginti su oficialia programėle.
 
 | Nustatymas | Ką jis daro |
@@ -225,6 +237,7 @@ palyginti su oficialia programėle.
 | **Pjauti lyjant** | Ar vejapjovė pjaus lyjant. Kai tai išjungta ir aptinkamas lietus, vejapjovė grįžta į stotelę ir gaunate pranešimą — o tvarkaraštis, suveikiantis lyjant, pjovimo nepradės. |
 | **Stovėjimo stabdys įkrovimo metu** | Stovėjimo stabdys stotelei: **Įjungta** užrakina vejapjovės ratus, kol ji kraunasi, kad ji negalėtų nuriedėti ar būti nustumta nuo įkrovimo kontaktų. **Išjungta** palieka juos laisvus. *(Iki v1.48.1 vadinta „Charging lock“.)* |
 | **Grįžimo į stotelę kelias** | Kelias namo. **Tiesus kelias** važiuoja tiesiai atgal per veją; **Palei perimetrą** vietoj to eina aplink zonos kraštą — ilgiau, bet laikosi ribos. *(Nauja v1.48.1.)* |
+| **Važiuojant nepaisyti piktžolių ir sodinukų** | Oficialios programėlės jungiklis *(v2.12.0)*: kai įjungtas išmanus kliūčių vengimas, **Įjungta** leidžia vejapjovei pervažiuoti piktžoles ir plonus sodinukus, užuot juos apvažiavus; **Išjungta** laiko juos kliūtimis. Saugomas vejapjovėje; rodomas tik tada, kai kliūčių vengimas yra „Išmanus“. |
 
 Visi trys saugomi **vejapjovėje**, todėl jie galioja ir suplanuotiems pjovimams, ir pjovimams, pradėtiems iš
 oficialios programėlės. Kai vieną pakeičiate, Toolkit nuskaito jį atgal iš vejapjovės ir praneša jį

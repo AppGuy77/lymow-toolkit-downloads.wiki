@@ -107,8 +107,8 @@ Tieto sa zapisujú do samotnej mapy, rovnako obozretne, ako to robí oficiálna 
 
 | Nastavenie | Možnosti |
 |---|---|
-| **Uhol kosenia** | **Optimalizovaný**, alebo pevný uhol 0 – 180° |
-| **Uhol krížového kosenia** | Uhol kríženia, ktorý používa Šachovnica |
+| **Uhol kosenia** | **Optimalizovaný**, alebo pevný uhol 0 – 180° — aj so zapnutým krížovým kosením (v2.12.0) |
+| **Uhol krížového kosenia** | Uhol kríženia, ktorý používa Šachovnica, vzhľadom na prvý prejazd |
 | **Farba maľby krížového kosenia** | Farba, ktorou mapa vykresľuje krížový prejazd (v1.47) |
 | **Priehľadnosť krížového kosenia** | Ako priehľadná je táto farba, aby ste mohli porovnať oba prejazdy (v1.47) |
 | **Rozostup dráh** | **25 / 30 / 35 cm** (hodnoty, ktoré kosačka akceptuje) |
@@ -199,9 +199,9 @@ Nastavte ho **priamo v paneli viacnásobného kosenia**, pod Obvodom (okrajom) �
 - **Iba prvý prejazd**
 - **Každý prejazd**
 
-Uhol kríženia sa nastavuje rovno tam. Krížový prejazd sa automaticky prepne na **Optimalizovaný** uhol
-kosenia, pretože šachovnicový vzor to na tejto kosačke potrebuje — pevný uhol spôsobí, že pokosí
-jeden prejazd a zadokuje. Váš bežný vzor sa po skončení behu obnoví.
+Uhol kríženia sa nastavuje rovno tam. Od verzie v2.12.0 si krížový prejazd ponechá uhol pruhov, ktorý ste
+zvolili (Optimalizovaný alebo váš vlastný) — uhol kríženia je vzhľadom na tento prvý prejazd, tak ako to robí oficiálna aplikácia
+3.0.10. Váš bežný vzor sa po skončení behu obnoví.
 
 **Uhol kosenia bežného prejazdu** umožňuje nekrížovým prejazdom použiť pevný uhol aj počas
 krížového kosenia a **Každý prejazd kosiť pod iným uhlom** rozprestrie prejazdy *od* vášho uhla (nie

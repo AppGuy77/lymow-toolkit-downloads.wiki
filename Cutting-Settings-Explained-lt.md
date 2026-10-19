@@ -106,8 +106,8 @@ nustatymais, paruoštas kitam tos zonos pjovimui.
 
 | Nustatymas | Parinktys |
 |---|---|
-| **Pjovimo kampas** | **Optimizuotas** arba fiksuotas kampas 0–180° |
-| **Kryžminio pjovimo kampas** | Kirtimo kampas, naudojamas Šachmatų lentos rašte |
+| **Pjovimo kampas** | **Optimizuotas** arba fiksuotas kampas 0–180° — taip pat ir su įjungtu kryžminiu pjovimu (v2.12.0) |
+| **Kryžminio pjovimo kampas** | Kirtimo kampas, naudojamas Šachmatų lentos rašte, pirmojo praėjimo atžvilgiu |
 | **Kryžminio pjovimo spalva** | Spalva, kuria žemėlapis nudažo kertantį ėjimą (v1.47) |
 | **Kryžminio pjovimo permatomumas** | Kiek ta spalva permatoma, kad galėtumėte palyginti abu ėjimus (v1.47) |
 | **Juostų tarpas** | **25 / 30 / 35 cm** (reikšmės, kurias vejapjovė priima) |
@@ -198,9 +198,9 @@ Nustatykite jį **pačiame kelių praėjimų skydelyje**, po Perimetru (kraštu)
 - **Tik pirmas praėjimas**
 - **Kiekvienas praėjimas**
 
-Kirtimo kampas nustatomas čia pat. Kryžminis praėjimas automatiškai perjungiamas į **Optimizuotą** pjovimo
-kampą, nes šachmatų raštui to reikia šioje vejapjovėje — su fiksuotu kampu ji nupjauna vieną praėjimą ir grįžta į stotelę.
-Jūsų įprastas raštas atkuriamas, kai ėjimas baigiasi.
+Kirtimo kampas nustatomas čia pat. Nuo v2.12.0 kryžminis praėjimas išlaiko jūsų pasirinktą juostų kampą
+(Optimizuotą arba savą) — kirtimo kampas skaičiuojamas to pirmojo praėjimo atžvilgiu, taip, kaip tai daro oficiali programėlė
+3.0.10. Jūsų įprastas raštas atkuriamas, kai pjovimas baigiasi.
 
 **Įprasto praėjimo pjovimo kampas** leidžia nekryžminiams praėjimams naudoti fiksuotą kampą net kai
 kryžmiškai pjaunate, o **Kiekvieną praėjimą pjauti kitu kampu** išskleidžia praėjimus *nuo* jūsų kampo (o ne

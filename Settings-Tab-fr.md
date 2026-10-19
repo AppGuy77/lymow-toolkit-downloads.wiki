@@ -180,10 +180,12 @@ Toolkit garde un seul décalage par rapport à UTC toute l'année : New York res
 panneau affiche le décalage en vigueur en ce moment et vous prévient lorsqu'un décalage fixe s'est écarté d'une heure
 des horloges de votre région.
 
-## 🔋 Recharger et reprendre ✅
+## 🔋 Recharger et reprendre (Ne pas déranger) ✅
 
 La fonction **Recharger et reprendre** de l'application officielle, avec les niveaux de batterie propres au Toolkit. C'est un vrai réglage de la tondeuse, donc
-l'application officielle voit aussi chaque modification.
+l'application officielle voit aussi chaque modification. Les heures en dehors de Heure de début–Heure de fin sont les heures **Ne pas
+déranger** de l'application officielle (l'application les affiche dans l'autre sens) : aucune tonte n'est démarrée à ce moment-là — depuis le Toolkit, ses
+programmations ou l'application officielle — que Recharger et reprendre soit activé ou non.
 
 - **Recharger et reprendre** (interrupteur) — activé : la tondeuse rentre se recharger à la station à votre niveau de retour et repart terminer
   la tonte une fois votre niveau de reprise atteint. Désactivé : elle tond jusqu'à ce que la batterie soit faible et reste à la station.
@@ -191,6 +193,16 @@ l'application officielle voit aussi chaque modification.
   qu'entre ces deux heures, et en dehors elle attend la prochaine heure de début. Une plage peut passer minuit (22:00 à 06:00) ;
   00:00 à 23:59 signifie à toute heure.
 - **Retour à la station à** / **Reprendre après une charge à** — 5–95 % par paliers de 5 % ; la reprise est toujours au-dessus du retour.
+- **Heures** *(v2.12.0)* — **Heures fixes** = l'Heure de début et l'Heure de fin telles que vous les avez réglées. **Soleil et rosée (automatique)** = le
+  Toolkit calcule les heures chaque jour à partir de la position de la tondeuse et les écrit sur la tondeuse, de sorte qu'elles restent valables
+  Toolkit fermé. **Démarrer la tonte** : un nombre défini de **Minutes après le lever du soleil**, ou **Quand la rosée a séché** selon la
+  prévision météo. **Arrêter la tonte** : **Au coucher du soleil** (moins les **Minutes avant le coucher du soleil**), ou **Quand la rosée se dépose** selon la
+  prévision — ce qui peut être bien après la tombée de la nuit par soirée sèche. Un choix basé sur la prévision vous demande d'abord d'accepter de partager le
+  **secteur** de votre tondeuse (sa position arrondie à environ 11 km, jamais l'emplacement exact) avec le service météo gratuit
+  Open-Meteo ; la prévision n'est demandée qu'après votre accord, toutes les 3 heures et chaque jour, et **Arrêter le partage** y met fin. Si
+  la prévision ne peut pas être obtenue ce jour-là, les heures suivent le lever du soleil + vos minutes et le coucher du soleil, et la ligne d'état le dit.
+  La ligne d'état affiche les heures du jour, le lever et le coucher du soleil, le moment où la rosée sèche et se dépose, et si la tondeuse
+  les a confirmées.
 
 Le panneau affiche ce que la tondeuse elle-même rapporte. **Enregistrer** attend que la tondeuse ait rapporté son réglage actuel,
 envoie le réglage complet, puis indique si la tondeuse l'a confirmé. Le Toolkit respecte les mêmes heures quand il
@@ -217,7 +229,7 @@ coupe, etc.
 
 ## ⚙️ Options de tonte ✅
 
-Trois vrais réglages de la tondeuse, chacun affichant **le réglage actuel de votre tondeuse** pour que vous puissiez les comparer
+De vrais réglages de la tondeuse, chacun affichant **le réglage actuel de votre tondeuse** pour que vous puissiez les comparer
 avec l'application officielle.
 
 | Réglage | Ce qu'il fait |
@@ -225,6 +237,7 @@ avec l'application officielle.
 | **Tondre sous la pluie** | Si la tondeuse tond sous la pluie. Lorsqu'il est désactivé et que de la pluie est détectée, la tondeuse rentre à la station et vous recevez une notification — et une programmation qui se déclenche pendant la pluie ne démarre pas de tonte. |
 | **Frein de stationnement en charge** | Un frein de parking pour la station : **Activé** verrouille les roues de la tondeuse pendant la charge pour qu'elle ne puisse pas rouler ni être poussée hors des contacts de charge. **Désactivé** les laisse libres. *(Appelé « Verrouillage en charge » avant la v1.48.1.)* |
 | **Chemin de retour à la station** | L'itinéraire de retour. **Trajet direct** rentre tout droit à travers la pelouse ; **Suivre le périmètre** longe plutôt la bordure de la zone — plus long, mais il reste le long de la limite. *(Nouveau dans la v1.48.1.)* |
+| **Ignorer les mauvaises herbes et les jeunes pousses en déplacement** | L'interrupteur de l'application officielle *(v2.12.0)* : avec l'évitement d'obstacles Intelligente, **Activé** laisse la tondeuse rouler sur les mauvaises herbes et les jeunes pousses fines au lieu de les contourner ; **Désactivé** les traite comme des obstacles. Stocké sur la tondeuse ; affiché uniquement quand l'évitement d'obstacles est sur Intelligente. |
 
 Tous trois sont stockés **sur la tondeuse**, ils s'appliquent donc aussi aux tontes programmées et à celles lancées depuis
 l'application officielle. Lorsque vous en modifiez un, le Toolkit le relit sur la tondeuse et ne le déclare

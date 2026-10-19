@@ -105,8 +105,8 @@ Se escriben en el propio mapa, del mismo modo cuidadoso que lo hace la aplicaci�
 
 | Ajuste | Opciones |
 |---|---|
-| **Ángulo de corte** | **Optimizado**, o un ángulo fijo de 0–180° |
-| **Ángulo de corte cruzado** | El ángulo de cruce que usa el Damero |
+| **Ángulo de corte** | **Optimizado**, o un ángulo fijo de 0–180° — también con el corte cruzado activado (v2.12.0) |
+| **Ángulo de corte cruzado** | El ángulo de cruce que usa el Damero, relativo a la primera pasada |
 | **Color de pintado del corte cruzado** | El color con el que el mapa pinta el barrido de cruce (v1.47) |
 | **Transparencia del corte cruzado** | Cómo de transparente es ese color, para que puedas comparar los dos barridos (v1.47) |
 | **Separación entre pasadas** | **25 / 30 / 35 cm** (los valores que acepta el robot) |
@@ -197,9 +197,9 @@ Configúralo **en el propio panel de multipasada**, bajo Perímetro (borde): mar
 - **Solo la primera pasada**
 - **Cada pasada**
 
-El ángulo de cruce se ajusta ahí mismo también. Una pasada de corte cruzado cambia automáticamente al ángulo de corte
-**Optimizado**, porque el patrón a cuadros lo necesita en este robot: un ángulo fijo hace que
-corte una pasada y se acople. Tu patrón normal se restablece cuando la ejecución termina.
+El ángulo de cruce también se fija ahí mismo. Desde la v2.12.0, una pasada de corte cruzado conserva el ángulo de franjas que
+elegiste (Optimizado o el tuyo propio): el ángulo de cruce es relativo a esa primera pasada, tal como lo hace la aplicación oficial
+3.0.10. Tu patrón normal se restaura cuando termina la ejecución.
 
 El **ángulo de corte de la pasada normal** permite que las pasadas no cruzadas usen un ángulo fijo incluso mientras estás
 haciendo corte cruzado, y **Cortar cada pasada con un ángulo distinto** despliega las pasadas *a partir de* tu ángulo (no
