@@ -53,6 +53,8 @@ analogica è proporzionale; il **D-pad** guida alla Reattività delle frecce. Al
 puoi rispondere dal controller. Guida solo mentre l'immagine della telecamera dal vivo è attiva, come il joystick. La maggior parte dei
 controller Xbox, PlayStation e MFi funziona senza configurazione.
 
+**Quale controller** *(v2.12.2)*. Alcuni auricolari Bluetooth compaiono nel browser come un controller di gioco. Il controller su cui preme un pulsante in **Configura controller** è quello che il telecomando legge, e viene ricordato per questo tipo di dispositivo; passi il cursore su **Connesso** o **Nessuno** nella scheda Telecomando per vedere quale controller il Toolkit ascolta. Se il controller ricordato è spento, il telecomando mostra Nessuno anche con l'auricolare acceso.
+
 **L'immagine WiFi resta pronta** *(v2.9.2)*: dopo che esci dal Controllo remoto o chiudi una vista della telecamera, l'immagine WiFi resta
 pronta per 5 minuti sulla tua rete di casa, così si riapre subito. **Ferma telecamera** la termina immediatamente. Non usa dati cloud
 né dati cellulare.

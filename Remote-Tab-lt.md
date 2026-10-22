@@ -52,6 +52,8 @@ svirtis yra proporcinga; **D-pad** vairuoja pagal Rodyklių jautrumą. Į ekrane
 galima atsakyti valdikliu. Jis vairuoja tik tada, kai rodomas tiesioginis kameros vaizdas, lygiai kaip vairasvirtė. Dauguma
 Xbox, PlayStation ir MFi valdiklių veikia be jokio nustatymo.
 
+**Kuris valdiklis** *(v2.12.2)*. Kai kurios „Bluetooth“ ausinės naršyklėje rodomos kaip žaidimų valdiklis. Valdiklis, kurio mygtuką paspaudžiate skiltyje **Nustatyti valdiklį**, yra tas, kurį skaito nuotolinis valdymas, ir jis įsimenamas šio tipo įrenginiui; nuotolinio valdymo kortelėje užveskite žymeklį ant **Prijungta** arba **Nėra**, kad pamatytumėte, kurio valdiklio Toolkit klauso. Jei įsimintas valdiklis išjungtas, nuotolinis valdymas rodo Nėra, net kai ausinės įjungtos.
+
 **WiFi vaizdas lieka paruoštas** *(v2.9.2)*: kai išeinate iš nuotolinio valdymo arba uždarote kameros vaizdą, WiFi vaizdas
 jūsų namų tinkle lieka paruoštas 5 minutes, todėl vėl atsidaro iš karto. **Išjungti kamerą** jį užbaigia iš karto. Jis nenaudoja debesies
 ar mobiliųjų duomenų.

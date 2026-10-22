@@ -52,6 +52,8 @@ kar arányos; a **D-pad** a Nyílbillentyűk érzékenysége szerint vezet. A k�
 megválaszolhatók a kontrollerről. Csak addig vezet, amíg él a kamerakép, ugyanúgy, mint a joystick. A legtöbb
 Xbox, PlayStation és MFi kontroller beállítás nélkül működik.
 
+**Melyik kontroller** *(v2.12.2)*. Egyes Bluetooth-fejhallgatók játékkontrollerként jelennek meg a böngészőben. Az a kontroller, amelyen a **Kontroller beállítása** alatt megnyom egy gombot, az, amelyet a távirányító olvas, és ezt a fajta eszközhöz megjegyzi; a Távirányító lapon vigye az egeret a **Csatlakozva** vagy a **Nincs** felirat fölé, hogy lássa, melyik kontrollerre figyel a Toolkit. Ha a megjegyzett kontroller ki van kapcsolva, a távirányító Nincs feliratot mutat akkor is, ha a fejhallgató be van kapcsolva.
+
 **A WiFi-kép készenlétben marad** *(v2.9.2)*: miután elhagyja a Távirányítót vagy bezár egy kameranézetet, a WiFi-kép
 az otthoni hálózaton 5 percig készenlétben marad, így azonnal újra megnyílik. A **Kamera leállítása** rögtön véget vet ennek. Nem használ felhő-
 vagy mobiladatot.

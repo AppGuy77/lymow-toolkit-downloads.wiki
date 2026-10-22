@@ -53,6 +53,8 @@ stick is proportioneel; de **D-pad** rijdt op de Gevoeligheid pijltjestoetsen. M
 kun je met de controller beantwoorden. Hij rijdt alleen zolang het livebeeld van de camera er is, net als de joystick. De meeste
 Xbox-, PlayStation- en MFi-controllers werken zonder instellen.
 
+**Welke controller** *(v2.12.2)*. Sommige Bluetooth-headsets verschijnen in de browser als gamecontroller. De controller waarop u in **Controller instellen** een knop indrukt, is de controller die de afstandsbediening leest, en die wordt onthouden voor dit soort apparaat; beweeg de muis op het tabblad Afstandsbediening over **Verbonden** of **Geen** om te zien naar welke controller de Toolkit luistert. Staat de onthouden controller uit, dan toont de afstandsbediening Geen, ook als de headset aanstaat.
+
 **Het WiFi-beeld blijft klaarstaan** *(v2.9.2)*: nadat je de Afstandsbediening verlaat of een cameraweergave sluit, blijft het WiFi-beeld
 5 minuten klaarstaan op je thuisnetwerk, zodat het meteen weer opent. **Camera stoppen** beëindigt het direct. Het gebruikt geen cloud-
 of mobiele data.

@@ -1,5 +1,13 @@
 # Release History
 
+## v2.12.2 — 2026-10-22
+
+A game-controller fix. **The controller you press is the one the Remote reads**: some Bluetooth headsets show up to the
+browser as a game controller, and the Remote used to read whichever device was listed first — an Xbox pad could be
+"identified" as the headset, and a restart did not help. Set up controller now waits for a button press on the controller
+you want and remembers it for this kind of device; hover Connected or None on the Remote tab to see which controller the
+Toolkit is listening to.
+
 ## v2.12.1 — 2026-10-21
 
 Zone saves that reach every zone, edits that stay put, and Do Not Disturb as its own switch. **Saving to All zones now

@@ -54,6 +54,8 @@ analógica es proporcional; el **D-pad** conduce con la Respuesta de las flechas
 se pueden responder desde el mando. Solo conduce mientras hay imagen de la cámara en directo, igual que el joystick. La mayoría de los
 mandos Xbox, PlayStation y MFi funcionan sin configuración.
 
+**Qué mando** *(v2.12.2)*. Algunos auriculares Bluetooth aparecen en el navegador como un mando de juego. El mando en el que pulsa un botón en **Configurar el mando** es el que lee el mando a distancia, y se recuerda para este tipo de dispositivo; pase el cursor sobre **Conectado** o **Ninguna** en la pestaña Mando a distancia para ver qué mando escucha el Toolkit. Si el mando recordado está apagado, el mando a distancia muestra Ninguna aunque el auricular esté encendido.
+
 **La imagen por WiFi se mantiene lista** *(v2.9.2)*: después de salir del Control remoto o de cerrar una vista de cámara, la imagen por WiFi se mantiene
 lista durante 5 minutos en tu red doméstica, así que se vuelve a abrir al instante. **Detener cámara** la termina de inmediato. No usa datos de la nube
 ni datos móviles.

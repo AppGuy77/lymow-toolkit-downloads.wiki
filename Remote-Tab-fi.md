@@ -54,6 +54,8 @@ laitetyyppi on määritetty. Analoginen sauva on portaaton; **D-pad** ajaa Nuoli
 kehotteisiin (kuten ”Kytketäänkö terät päälle?”) voi vastata ohjaimella. Se ajaa vain, kun livekameran kuva on näkyvissä,
 aivan kuten ohjaussauva. Useimmat Xbox-, PlayStation- ja MFi-ohjaimet toimivat ilman määritystä.
 
+**Mikä ohjain** *(v2.12.2)*. Jotkin Bluetooth-kuulokkeet näkyvät selaimessa peliohjaimena. Ohjain, jonka painiketta painetaan kohdassa **Määritä ohjain**, on se, jota kauko-ohjaus lukee, ja se muistetaan tämäntyyppiselle laitteelle; kun osoitin viedään Kauko-ohjaus-välilehdellä kohdan **Yhdistetty** tai **Ei mitään** päälle, näkyy, mitä ohjainta Toolkit kuuntelee. Jos muistettu ohjain on pois päältä, kauko-ohjaus näyttää Ei mitään, vaikka kuulokkeet olisivat päällä.
+
 **WiFi-kuva pysyy valmiina** *(v2.9.2)*: kun poistut Kauko-ohjauksesta tai suljet kameranäkymän, WiFi-kuva pysyy
 valmiina 5 minuuttia kotiverkossasi, joten se avautuu heti uudelleen. **Pysäytä kamera** lopettaa sen välittömästi. Se ei käytä pilvi-
 eikä mobiilidataa.

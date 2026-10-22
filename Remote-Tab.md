@@ -53,6 +53,11 @@ stick is proportional; the **D-pad** drives at the Arrow responsiveness. On-scre
 can be answered from the controller. It drives only while the live camera picture is up, the same as the joystick. Most
 Xbox, PlayStation and MFi controllers work with no setup.
 
+**Which controller** *(v2.12.2)*. Some Bluetooth headsets show up to the browser as a game controller. The controller
+you press a button on in **Set up controller** is the one the Remote reads, and it is remembered for this kind of device;
+hover **Connected** or **None** on the Remote tab to see which controller the Toolkit is listening to. If the remembered
+controller is off, the Remote shows None even while the headset is on.
+
 **The WiFi picture stays ready** *(v2.9.2)*: after you leave the Remote or close a camera view, the WiFi picture stays
 ready for 5 minutes on your home network, so it reopens at once. **Stop camera** ends it right away. It uses no cloud
 or cellular data.

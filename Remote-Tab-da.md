@@ -53,6 +53,8 @@ enhed er opsat. Den analoge pind er proportional; **D-pad'en** kører ved Pilef�
 kan besvares fra controlleren. Den kører kun, mens livekamerabilledet er oppe, det samme som joysticket. De fleste
 Xbox-, PlayStation- og MFi-controllere virker uden opsætning.
 
+**Hvilken controller** *(v2.12.2)*. Nogle Bluetooth-headsets vises i browseren som en spilcontroller. Den controller, du trykker på en knap på under **Opsæt controller**, er den, fjernbetjeningen læser, og den huskes for denne slags enhed; hold musen over **Tilsluttet** eller **Ingen** på fanen Fjernbetjening for at se, hvilken controller Toolkit lytter til. Er den huskede controller slukket, viser fjernbetjeningen Ingen, selv om headsettet er tændt.
+
 **WiFi-billedet forbliver klar** *(v2.9.2)*: når du forlader Fjernstyring eller lukker en kameravisning, forbliver WiFi-billedet
 klar i 5 minutter på dit hjemmenetværk, så det åbner igen med det samme. **Stop kamera** afslutter det med det samme. Det bruger hverken cloud-
 eller mobildata.

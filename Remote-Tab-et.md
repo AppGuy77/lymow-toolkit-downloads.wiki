@@ -52,6 +52,8 @@ nooleklahvide tundlikkuse järgi. Ekraanil kuvatavatele küsimustele (näiteks �
 See sõidab ainult siis, kui otsekaamera pilt on näha, samamoodi nagu juhtkang. Enamik Xboxi, PlayStationi ja MFi pulte töötab
 ilma seadistamiseta.
 
+**Milline pult** *(v2.12.2)*. Mõned Bluetooth-peakomplektid kuvatakse brauseris mängupuldina. Pult, millel vajutate jaotises **Seadista pult** nuppu, on see, mida kaugjuhtimine loeb, ja see jäetakse selle seadmetüübi jaoks meelde; viige kaugjuhtimise vahekaardil kursor **Ühendatud** või **Puudub** kohale, et näha, millist pulti Toolkit kuulab. Kui meelde jäetud pult on välja lülitatud, näitab kaugjuhtimine Puudub ka siis, kui peakomplekt on sisse lülitatud.
+
 **WiFi-pilt püsib valmis** *(v2.9.2)*: pärast seda, kui lahkud kaugjuhtimisest või sulged kaameravaate, püsib WiFi-pilt
 sinu koduvõrgus 5 minutit valmis, nii et see avaneb uuesti kohe. **Peata kaamera** lõpetab selle kohe. See ei kasuta pilve-
 ega mobiilset andmesidet.

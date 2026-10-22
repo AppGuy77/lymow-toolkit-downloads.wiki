@@ -54,6 +54,8 @@ analogique est proportionnel ; le **D-pad** pilote à la Réactivité des flèch
 peuvent être confirmées ou annulées depuis la manette. Elle ne pilote que lorsque l'image de la caméra en direct est affichée, comme le joystick. La plupart des manettes
 Xbox, PlayStation et MFi fonctionnent sans configuration.
 
+**Quelle manette** *(v2.12.2)*. Certains casques Bluetooth apparaissent dans le navigateur comme une manette de jeu. La manette sur laquelle vous appuyez sur un bouton dans **Configurer la manette** est celle que la télécommande lit, et elle est mémorisée pour ce type d'appareil ; survolez **Connecté** ou **Aucune** dans l'onglet Télécommande pour voir quelle manette le Toolkit écoute. Si la manette mémorisée est éteinte, la télécommande affiche Aucune même si le casque est allumé.
+
 **L'image WiFi reste prête** *(v2.9.2)* : après que vous avez quitté la Télécommande ou fermé une vue caméra, l'image WiFi reste
 prête pendant 5 minutes sur votre réseau domestique, de sorte qu'elle se rouvre aussitôt. **Arrêter la caméra** y met fin immédiatement. Elle n'utilise aucune donnée
 cloud ni cellulaire.

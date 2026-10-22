@@ -53,6 +53,8 @@ zařízení nastaven. Analogová páčka je proporcionální; **D-pad** řídí 
 (například „Zapnout nože?“) lze zodpovědět z ovladače. Řídí jen tehdy, když běží obraz živé kamery, stejně jako joystick.
 Většina ovladačů Xbox, PlayStation a MFi funguje bez nastavování.
 
+**Který ovladač** *(v2.12.2)*. Některé Bluetooth náhlavní soupravy se v prohlížeči zobrazí jako herní ovladač. Ovladač, na kterém v **Nastavit ovladač** stisknete tlačítko, je ten, který dálkové ovládání čte, a pro tento druh zařízení se zapamatuje; na kartě Dálkové ovládání najeďte myší na **Připojeno** nebo **Žádné**, abyste viděli, kterému ovladači Toolkit naslouchá. Je-li zapamatovaný ovladač vypnutý, dálkové ovládání ukazuje Žádné, i když je náhlavní souprava zapnutá.
+
 **Obraz přes WiFi zůstává připravený** *(v2.9.2)*: poté, co opustíte Ovládání nebo zavřete zobrazení kamery, zůstává obraz přes WiFi
 ve vaší domácí síti připravený ještě 5 minut, takže se znovu otevře okamžitě. **Zastavit kameru** jej ukončí ihned. Nevyužívá žádná cloudová
 ani mobilní data.

@@ -52,6 +52,8 @@ druh zariadenia nastavený. Analógová páčka je proporcionálna; **D-pad** ja
 obrazovke (napríklad „Zapnúť nože?“) môžete zodpovedať z ovládača. Kosačku riadi iba vtedy, keď je zobrazený živý obraz
 z kamery, rovnako ako joystick. Väčšina ovládačov Xbox, PlayStation a MFi funguje bez nastavovania.
 
+**Ktorý ovládač** *(v2.12.2)*. Niektoré Bluetooth náhlavné súpravy sa v prehliadači zobrazia ako herný ovládač. Ovládač, na ktorom v **Nastaviť ovládač** stlačíte tlačidlo, je ten, ktorý diaľkové ovládanie číta, a pre tento druh zariadenia sa zapamätá; na karte Diaľkové ovládanie prejdite myšou na **Pripojené** alebo **Žiadne**, aby ste videli, ktorý ovládač Toolkit počúva. Ak je zapamätaný ovládač vypnutý, diaľkové ovládanie ukazuje Žiadne, aj keď je náhlavná súprava zapnutá.
+
 **Obraz cez WiFi zostáva pripravený** *(v2.9.2)*: keď opustíte Ovládanie alebo zatvoríte zobrazenie kamery, obraz cez WiFi zostáva
 vo vašej domácej sieti pripravený ešte 5 minút, takže sa znova otvorí okamžite. **Zastaviť kameru** ho ukončí ihneď. Nepoužíva žiadne cloudové
 ani mobilné dáta.

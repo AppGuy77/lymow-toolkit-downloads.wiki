@@ -54,6 +54,8 @@ rechts, weise die Tasten zu — und ein ✓ zeigt, wenn eine Geräteart eingeric
 vom Controller aus beantwortet werden. Er fährt nur, solange das Live-Kamerabild zu sehen ist, genau wie der Joystick. Die
 meisten Xbox-, PlayStation- und MFi-Controller funktionieren ohne Einrichtung.
 
+**Welcher Controller** *(v2.12.2)*. Manche Bluetooth-Headsets erscheinen im Browser als Game-Controller. Der Controller, auf dem Sie unter **Controller einrichten** eine Taste drücken, ist der, den die Fernbedienung liest, und er wird für diese Art von Gerät gemerkt; zeigen Sie auf der Fernbedienungs-Registerkarte auf **Verbunden** oder **Keine**, um zu sehen, auf welchen Controller das Toolkit hört. Ist der gemerkte Controller ausgeschaltet, zeigt die Fernbedienung Keine, auch wenn das Headset eingeschaltet ist.
+
 **Das WiFi-Bild bleibt bereit** *(v2.9.2)*: Nachdem du die Fernsteuerung verlassen oder eine Kameraansicht geschlossen hast, bleibt das WiFi-Bild
 in deinem Heimnetzwerk 5 Minuten lang bereit, sodass es sofort wieder öffnet. **Kamera stoppen** beendet es sofort. Es verbraucht keine Cloud-
 oder Mobilfunkdaten.

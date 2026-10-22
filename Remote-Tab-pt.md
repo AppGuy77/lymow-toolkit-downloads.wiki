@@ -55,6 +55,8 @@ atribua os botões — e um ✓ aparece quando um tipo de dispositivo está conf
 comando. Só conduz enquanto a imagem da câmara em direto está ativa, tal como o joystick. A maioria dos comandos Xbox,
 PlayStation e MFi funciona sem configuração.
 
+**Qual comando** *(v2.12.2)*. Alguns auriculares Bluetooth aparecem no navegador como um comando de jogo. O comando em que carrega num botão em **Configurar comando** é o que o controlo remoto lê, e fica memorizado para este tipo de dispositivo; passe o cursor sobre **Ligado** ou **Nenhuma** no separador Controlo remoto para ver que comando o Toolkit escuta. Se o comando memorizado estiver desligado, o controlo remoto mostra Nenhuma mesmo com o auricular ligado.
+
 **A imagem por WiFi fica pronta** *(v2.9.2)*: depois de sair do Comando ou de fechar uma vista da câmara, a imagem por WiFi fica
 pronta durante 5 minutos na sua rede doméstica, pelo que volta a abrir de imediato. **Parar câmara** termina-a logo. Não utiliza dados da nuvem
 nem dados móveis.

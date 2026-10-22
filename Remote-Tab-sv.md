@@ -53,6 +53,8 @@ spaken är proportionell; **D-paden** kör med Piltangenternas känslighet. Frå
 kan besvaras från spelkontrollen. Den kör bara medan livekamerabilden visas, precis som joysticken. De flesta
 Xbox-, PlayStation- och MFi-kontroller fungerar utan någon inställning.
 
+**Vilken kontroll** *(v2.12.2)*. Vissa Bluetooth-headset visas i webbläsaren som en spelkontroll. Den kontroll du trycker på en knapp på under **Ställ in spelkontrollen** är den som fjärrkontrollen läser, och den kommer ihåg för den här sortens enhet; håll muspekaren över **Ansluten** eller **Ingen** på fliken Fjärrkontroll för att se vilken kontroll Toolkit lyssnar på. Är den ihågkomna kontrollen avstängd visar fjärrkontrollen Ingen även när headsetet är på.
+
 **WiFi-bilden hålls redo** *(v2.9.2)*: när du har lämnat Fjärrstyrning eller stängt en kameravy hålls WiFi-bilden
 redo i 5 minuter i ditt hemnätverk, så att den öppnas igen direkt. **Stoppa kamera** avslutar den omedelbart. Den använder ingen moln-
 eller mobildata.

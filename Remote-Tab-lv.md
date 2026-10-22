@@ -53,6 +53,8 @@ cauri vienu reizi katram ierīces veidam — atrodiet to, izvēlieties augšup /
 uzvednēm (piemēram, «Ieslēgt asmeņus?») var atbildēt no kontroliera. Tas brauc tikai tad, kad ir tiešraides kameras attēls,
 tāpat kā kursorsvira. Lielākā daļa Xbox, PlayStation un MFi kontrolieru darbojas bez iestatīšanas.
 
+**Kurš kontrolieris** *(v2.12.2)*. Dažas Bluetooth austiņas pārlūkprogrammā tiek parādītas kā spēļu kontrolieris. Kontrolieris, uz kura sadaļā **Iestatīt kontrolieri** nospiežat pogu, ir tas, ko lasa tālvadība, un tas tiek atcerēts šāda veida ierīcei; cilnē Tālvadība turiet kursoru virs **Savienots** vai **Nav**, lai redzētu, kuru kontrolieri Toolkit klausās. Ja atcerētais kontrolieris ir izslēgts, tālvadība rāda Nav arī tad, kad austiņas ir ieslēgtas.
+
 **WiFi attēls paliek gatavs** *(v2.9.2)*: kad pametat Tālvadību vai aizverat kameras skatu, WiFi attēls jūsu mājas tīklā
 paliek gatavs 5 minūtes, tāpēc tas atveras uzreiz. **Apturēt kameru** to beidz nekavējoties. Tas neizmanto ne mākoņa,
 ne mobilos datus.
