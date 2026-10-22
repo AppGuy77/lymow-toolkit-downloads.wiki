@@ -36,6 +36,11 @@ til den globale; den spørger først.
 øvrige egne indstillinger bliver). Uden valg går Gem til alle zoner uden at spørge. Kun de indstillinger, du ændrede,
 skrives, og plæneklipperens svar aflæses.
 
+**Det, du ændrer, bliver, som du satte det** *(v2.12.1)*: panelet opdateres ofte — en ny melding fra plæneklipperen, et nyt
+valg — og det maler aldrig hen over en kontrol, du er ved at redigere; de øvrige kontroller følger stadig plæneklipperen. Kun Gem,
+eller en genindlæsning af siden, slipper din redigering. En **Alle zoner**-gemning bekræftes med plæneklipperen zone for zone, og panelet
+viser den nye værdi med det samme.
+
 **Klipning med ændringer, du ikke har gemt** *(v2.10.3)* spørger **Klip med ændringer** (kun denne klipning — dine gemte indstillinger
 kommer tilbage efter den), **Klip som gemt** (dine ændringer forbliver ugemte), **Gem til valgte zoner og klip** (kun med valgte
 zoner) eller **Gem til alle zoner og klip**, og den sidste linje nævner de zoner, den vil klippe. En gemning ændrer aldrig, hvilke

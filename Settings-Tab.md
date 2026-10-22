@@ -192,18 +192,20 @@ Toolkit holds a single offset from UTC all year: New York stays on UTC−05:00 e
 panel shows the offset it is on right now, and warns you when a fixed offset has drifted an hour
 away from your region's clocks.
 
-## 🔋 Recharge & Resume (Do Not Disturb) ✅
+## 🔋 Recharge & Resume ✅
 
-The official app's **Recharge & Resume**, with the Toolkit's own battery levels. It is a real mower setting, so
-the official app sees every change too. The hours outside Start Time–End Time are the official app's **Do Not
-Disturb** hours (the app shows them the other way round): no mow is started then — from the Toolkit, its
-schedules or the official app — whether Recharge & Resume is on or off.
+Two switches, both real mower settings — the official app sees every change too. The mower applies the Do Not Disturb
+hours whether Auto Recharge & Resume is on or off (the official app does the same), so each switch is independent
+*(v2.12.1)*.
 
-- **Recharge & Resume** (switch) — on: the mower docks to charge at your return level and goes back out to finish
-  the mow once it reaches your resume level. Off: it mows until the battery is low and stays docked.
-- **Start Time / End Time** — the mower's resume hours, in your local time: after recharging it only goes back out
-  between them, and outside them it waits for the next start. A window can cross midnight (22:00 to 06:00);
-  00:00 to 23:59 means any time.
+- **Auto Recharge & Resume** (switch) — the official app's Recharge & Resume switch. On: the mower docks to charge at your
+  return level and goes back out to finish the mow once it reaches your resume level, inside the Do Not Disturb hours.
+  Off: it mows until the battery is low and stays docked, and the Toolkit never sends it back out either.
+- **Do Not Disturb** (switch) — the official app's Do Not Disturb. On: mows may start only between **Start Time** and
+  **End Time** (in your local time; the app shows the same hours the other way round) — no mow is started outside them,
+  from the Toolkit, its schedules or the official app, and the mower only goes back out after a charge inside them. The
+  hours can cross midnight (06:00 to 23:00 leaves 23:00–06:00 quiet). Off: mows may start at any hour — the Toolkit
+  writes the same Start and End Time to the mower, which is what the official app writes for Do Not Disturb off.
 - **Return to dock at** / **Resume after charging to** — 5–95% in 5% steps; resume is always above return.
 - **Hours** *(v2.12.0)* — **Fixed times** = the Start Time and End Time as you set them. **Sun & dew (automatic)** = the
   Toolkit works the hours out every day from the mower's position and writes them to the mower, so they hold with the

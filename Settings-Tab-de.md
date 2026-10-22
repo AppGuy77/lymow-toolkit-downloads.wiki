@@ -181,19 +181,22 @@ Region tut, und 20:00 Uhr bleibt 20:00 Uhr im Sommer wie im Winter. Schalte es *
 Jahr über einen festen Versatz zu UTC: New York bleibt auch im Juli auf UTC−05:00. Das Panel zeigt den Versatz, auf
 dem es gerade steht, und warnt dich, wenn ein fester Versatz eine Stunde von den Uhren deiner Region abgedriftet ist.
 
-## 🔋 Aufladen & Fortsetzen (Nicht stören) ✅
+## 🔋 Aufladen & Fortsetzen ✅
 
-Das **Aufladen & Fortsetzen** der offiziellen App, mit den eigenen Akkuständen des Toolkits. Das ist eine echte
-Mäher-Einstellung, die offizielle App sieht also auch jede Änderung. Die Stunden außerhalb von Startzeit–Endzeit sind die
-**Nicht stören**-Zeiten der offiziellen App (die App zeigt sie andersherum an): In dieser Zeit wird kein Mähvorgang
-gestartet — weder vom Toolkit, seinen Zeitplänen noch von der offiziellen App — egal, ob Aufladen & Fortsetzen an oder aus ist.
+Zwei Schalter, beides echte Mäher-Einstellungen — die offizielle App sieht also auch jede Änderung. Der Mäher hält sich
+an die Nicht-stören-Zeiten, egal ob Auto-Aufladen & Fortsetzen an oder aus ist (die offizielle App macht es genauso),
+jeder Schalter ist also unabhängig *(v2.12.1)*.
 
-- **Aufladen & Fortsetzen** (Schalter) — ein: Der Mäher fährt bei deinem Rückkehr-Wert zum Laden an die Ladestation und
-  fährt wieder hinaus, um den Mähvorgang zu beenden, sobald er deinen Fortsetzen-Wert erreicht. Aus: Er mäht, bis der
-  Akku schwach ist, und bleibt an der Ladestation.
-- **Startzeit / Endzeit** — die Fortsetzungszeiten des Mähers, in deiner Ortszeit: Nach dem Aufladen fährt er nur
-  dazwischen wieder hinaus, und außerhalb davon wartet er auf den nächsten Start. Ein Zeitfenster kann über Mitternacht
-  gehen (22:00 bis 06:00); 00:00 bis 23:59 bedeutet jederzeit.
+- **Auto-Aufladen & Fortsetzen** (Schalter) — der Schalter „Aufladen & Fortsetzen“ der offiziellen App. Ein: Der Mäher
+  fährt bei deinem Rückkehr-Wert zum Laden an die Ladestation und fährt wieder hinaus, um den Mähvorgang zu beenden,
+  sobald er deinen Fortsetzen-Wert erreicht — innerhalb der Nicht-stören-Zeiten. Aus: Er mäht, bis der Akku schwach ist,
+  und bleibt an der Ladestation; auch das Toolkit schickt ihn dann nicht wieder hinaus.
+- **Nicht stören** (Schalter) — das „Nicht stören“ der offiziellen App. Ein: Mähvorgänge dürfen nur zwischen **Startzeit**
+  und **Endzeit** starten (in deiner Ortszeit; die App zeigt dieselben Stunden andersherum an) — außerhalb davon wird kein
+  Mähvorgang gestartet, weder vom Toolkit, seinen Zeitplänen noch von der offiziellen App, und nach dem Aufladen fährt
+  der Mäher nur innerhalb davon wieder hinaus. Das Zeitfenster kann über Mitternacht gehen (06:00 bis 23:00 lässt
+  23:00–06:00 ruhig). Aus: Mähvorgänge dürfen zu jeder Stunde starten — das Toolkit schreibt dieselbe Startzeit und
+  Endzeit auf den Mäher, die auch die offizielle App bei ausgeschaltetem „Nicht stören“ schreibt.
 - **Zur Ladestation bei** / **Fortsetzen nach Laden auf** — 5–95 % in Schritten von 5 %; der Fortsetzen-Wert liegt immer über dem Rückkehr-Wert.
 - **Zeitfenster** *(v2.12.0)* — **Feste Zeiten** = die Startzeit und Endzeit, wie du sie einstellst. **Sonne & Tau (automatisch)** = das
   Toolkit berechnet die Zeiten jeden Tag aus der Position des Mähers und schreibt sie auf den Mäher, sodass sie auch bei

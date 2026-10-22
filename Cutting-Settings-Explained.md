@@ -35,6 +35,11 @@ you change that setting). **↺ Use global** puts one setting of the selected zo
 other own settings stay). With nothing selected, Save goes to all zones without asking. Only the settings you changed
 are written, and the mower's answer is read back.
 
+**What you change stays as you set it** *(v2.12.1)*: the panel refreshes often — a new report from the mower, a new
+selection — and it never paints over a control you are editing; the other controls keep following the mower. Only Save,
+or reloading the page, lets go of your edit. An **All zones** save is confirmed with the mower zone by zone, and the panel
+shows the new value right away.
+
 **Mowing with changes you have not saved** *(v2.10.3)* asks **Mow with changes** (this mow only — your saved settings
 come back after it), **Mow as saved** (your changes stay unsaved), **Save to selected zones & mow** (only with zones
 selected) or **Save to all zones & mow**, and the last line names the zones it will mow. A save never changes which

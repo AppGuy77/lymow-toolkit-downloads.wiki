@@ -179,18 +179,20 @@ Toolkit het hele jaar één vaste afwijking van UTC aan: New York blijft op UTC�
 paneel toont de afwijking waarop hij nu staat, en waarschuwt je wanneer een vaste afwijking een uur
 is gaan afwijken van de klokken in jouw regio.
 
-## 🔋 Opladen & hervatten (Niet storen) ✅
+## 🔋 Opladen & hervatten ✅
 
-**Opladen & hervatten** uit de officiële app, met de eigen accuniveaus van de Toolkit. Het is een echte maaierinstelling, dus
-de officiële app ziet ook elke wijziging. De uren buiten Starttijd–Eindtijd zijn de **Niet storen**-uren van de officiële
-app (de app toont ze andersom): dan wordt er geen maaibeurt gestart — niet vanuit de Toolkit, zijn
-schema's of de officiële app — of Opladen & hervatten nu aan- of uitstaat.
+Twee schakelaars, allebei echte maaierinstellingen — de officiële app ziet ook elke wijziging. De maaier past de Niet storen-uren
+toe of Automatisch opladen & hervatten nu aan- of uitstaat (de officiële app doet hetzelfde), dus elke schakelaar is onafhankelijk
+*(v2.12.1)*.
 
-- **Opladen & hervatten** (schakelaar) — aan: de maaier gaat bij je terugkeerniveau naar het laadstation om op te laden en gaat weer naar buiten
-  om de maaibeurt af te maken zodra hij je hervatniveau bereikt. Uit: hij maait tot de accu bijna leeg is en blijft op het laadstation.
-- **Starttijd / Eindtijd** — de hervattijden van de maaier, in je lokale tijd: na het opladen gaat hij alleen daartussen weer naar buiten,
-  en daarbuiten wacht hij op de volgende starttijd. Een venster mag over middernacht heen lopen (22:00 tot 06:00);
-  00:00 tot 23:59 betekent op elk moment.
+- **Automatisch opladen & hervatten** (schakelaar) — de schakelaar Opladen & hervatten van de officiële app. Aan: de maaier gaat bij je
+  terugkeerniveau naar het laadstation om op te laden en gaat weer naar buiten om de maaibeurt af te maken zodra hij je hervatniveau bereikt,
+  binnen de Niet storen-uren. Uit: hij maait tot de accu bijna leeg is en blijft op het laadstation, en ook de Toolkit stuurt hem nooit weer naar buiten.
+- **Niet storen** (schakelaar) — de Niet storen-functie van de officiële app. Aan: maaibeurten mogen alleen starten tussen **Starttijd** en
+  **Eindtijd** (in je lokale tijd; de app toont dezelfde uren andersom) — daarbuiten wordt geen maaibeurt gestart, niet vanuit
+  de Toolkit, zijn schema's of de officiële app, en de maaier gaat na het opladen alleen daarbinnen weer naar buiten. De
+  uren mogen over middernacht heen lopen (06:00 tot 23:00 houdt 23:00–06:00 rustig). Uit: maaibeurten mogen op elk uur starten — de Toolkit
+  schrijft dezelfde Starttijd en Eindtijd naar de maaier, en dat is precies wat de officiële app schrijft als Niet storen uitstaat.
 - **Terug naar het laadstation bij** / **Hervatten na opladen tot** — 5–95% in stappen van 5%; hervatten ligt altijd boven terugkeren.
 - **Uren** *(v2.12.0)* — **Vaste tijden** = de Starttijd en Eindtijd zoals jij ze instelt. **Zon & dauw (automatisch)** = de
   Toolkit berekent de uren elke dag uit de positie van de maaier en schrijft ze naar de maaier, zodat ze ook gelden als de

@@ -36,6 +36,11 @@ prima chiede conferma.
 altre impostazioni restano). Con nulla selezionato, Salva va a tutte le zone senza chiedere. Vengono scritte solo le impostazioni che hai cambiato,
 e la risposta del robot viene riletta.
 
+**Ciò che cambi resta come l'hai impostato** *(v2.12.1)*: il pannello si aggiorna spesso — un nuovo rapporto dal robot, una nuova
+selezione — e non sovrascrive mai un controllo che stai modificando; gli altri controlli continuano a seguire il robot. Solo Salva,
+o ricaricare la pagina, lascia andare la tua modifica. Un salvataggio **Tutte le zone** viene confermato con il robot zona per zona, e il pannello
+mostra subito il nuovo valore.
+
 **Tagliare con modifiche non salvate** *(v2.10.3)* chiede **Taglia con le modifiche** (solo questo taglio — le impostazioni salvate
 tornano dopo), **Taglia come salvato** (le tue modifiche restano non salvate), **Salva nelle zone selezionate e taglia** (solo con delle zone
 selezionate) o **Salva in tutte le zone e taglia**, e l'ultima riga nomina le zone che taglierà. Un salvataggio non cambia mai quali

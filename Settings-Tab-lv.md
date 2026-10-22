@@ -181,18 +181,20 @@ Toolkit visu gadu tur vienu nobīdi no UTC: Ņujorka paliek uz UTC−05:00 pat j
 rāda nobīdi, uz kuras tas ir tieši tagad, un brīdina jūs, kad fiksēta nobīde ir aizdreifējusi stundu
 prom no jūsu reģiona pulksteņiem.
 
-## 🔋 Uzlāde un turpināšana (Netraucēt) ✅
+## 🔋 Uzlāde un turpināšana ✅
 
-Oficiālās lietotnes **Uzlāde un turpināšana** ar paša Toolkit akumulatora līmeņiem. Tas ir īsts pļāvēja iestatījums, tāpēc
-arī oficiālā lietotne redz katru izmaiņu. Stundas ārpus Sākuma laika–Beigu laika ir oficiālās lietotnes **Netraucēt**
-stundas (lietotne tās rāda pretēji): tajās netiek sākta neviena pļaušana — ne no Toolkit, ne no tā
-grafikiem, ne no oficiālās lietotnes — neatkarīgi no tā, vai Uzlāde un turpināšana ir ieslēgta vai izslēgta.
+Divi slēdži, abi ir īsti pļāvēja iestatījumi — arī oficiālā lietotne redz katru izmaiņu. Pļāvējs piemēro Netraucēt
+stundas neatkarīgi no tā, vai Automātiskā uzlāde un turpināšana ir ieslēgta vai izslēgta (oficiālā lietotne dara tāpat), tāpēc katrs
+slēdzis ir neatkarīgs *(v2.12.1)*.
 
-- **Uzlāde un turpināšana** (slēdzis) — ieslēgts: pļāvējs dodas uz staciju uzlādēties pie jūsu atgriešanās līmeņa un atkal izbrauc pabeigt
-  pļaušanu, tiklīdz sasniedz jūsu turpināšanas līmeni. Izslēgts: tas pļauj, līdz akumulators ir zems, un paliek stacijā.
-- **Sākuma laiks / Beigu laiks** — pļāvēja turpināšanas stundas jūsu vietējā laikā: pēc uzlādes tas atkal izbrauc tikai
-  starp tiem, un ārpus tiem tas gaida nākamo sākumu. Laika logs var šķērsot pusnakti (no 22:00 līdz 06:00);
-  no 00:00 līdz 23:59 nozīmē jebkurā laikā.
+- **Automātiskā uzlāde un turpināšana** (slēdzis) — oficiālās lietotnes slēdzis Uzlāde un turpināšana. Ieslēgts: pļāvējs dodas uz
+  staciju uzlādēties pie jūsu atgriešanās līmeņa un atkal izbrauc pabeigt pļaušanu, tiklīdz sasniedz jūsu turpināšanas līmeni,
+  Netraucēt stundu ietvaros. Izslēgts: tas pļauj, līdz akumulators ir zems, un paliek stacijā, un arī Toolkit to nekad nesūta atkal ārā.
+- **Netraucēt** (slēdzis) — oficiālās lietotnes Netraucēt. Ieslēgts: pļaušanu var sākt tikai starp **Sākuma laiku** un
+  **Beigu laiku** (jūsu vietējā laikā; lietotne tās pašas stundas rāda pretēji) — ārpus tām netiek sākta neviena pļaušana,
+  ne no Toolkit, ne no tā grafikiem, ne no oficiālās lietotnes, un pēc uzlādes pļāvējs atkal izbrauc tikai to ietvaros. Stundas
+  var šķērsot pusnakti (06:00 līdz 23:00 atstāj 23:00–06:00 klusu). Izslēgts: pļaušanu var sākt jebkurā stundā — Toolkit
+  ieraksta pļāvējā tos pašus Sākuma un Beigu laikus, ko oficiālā lietotne ieraksta, kad Netraucēt ir izslēgts.
 - **Atgriezties stacijā pie** / **Turpināt pēc uzlādes līdz** — 5–95% ar 5% soli; turpināšanas līmenis vienmēr ir virs atgriešanās līmeņa.
 - **Stundas** *(v2.12.0)* — **Fiksēti laiki** = Sākuma laiks un Beigu laiks, kā jūs tos iestatāt. **Saule un rasa (automātiski)** =
   Toolkit katru dienu aprēķina stundas pēc pļāvēja pozīcijas un ieraksta tās pļāvējā, tāpēc tās saglabājas arī tad, kad

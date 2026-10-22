@@ -1,5 +1,16 @@
 # Release History
 
+## v2.12.1 — 2026-10-21
+
+Zone saves that reach every zone, edits that stay put, and Do Not Disturb as its own switch. **Saving to All zones now
+reaches every zone**: with several zones selected and a setting showing "Mixed", Save → All zones writes the change into
+every zone and confirms it with the mower; the panel shows the new value right away instead of the zones' old values.
+**A setting you change stays as you set it** until you press Save or reload the page — the panel no longer paints over
+your edit when it refreshes or when you select another zone. **Do Not Disturb has its own switch**: Settings → Recharge &
+Resume now has **Auto Recharge & Resume** (the mower docks to charge and goes back out on its own, with the battery
+levels) and **Do Not Disturb** (the hours in which no mow may start); each can be turned off on its own, and Do Not
+Disturb off means mows may start at any hour. More of the Toolkit in your language.
+
 ## v2.12.0 — 2026-10-19
 
 Official app 3.0.10 parity, Do Not Disturb by the sun and the dew, and your zones' custom settings kept. **Cross-cut

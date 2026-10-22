@@ -35,6 +35,11 @@ omansa, kunnes muutat kyseistä asetusta). **↺ Käytä yleistä** palauttaa va
 muut omat asetukset säilyvät). Ilman valintaa Tallenna menee kaikille alueille kysymättä. Vain muuttamasi asetukset
 kirjoitetaan, ja leikkurin vastaus luetaan takaisin.
 
+**Muutoksesi pysyy sellaisena kuin asetit sen** *(v2.12.1)*: paneeli päivittyy usein — uusi raportti leikkurilta, uusi
+valinta — eikä se koskaan kirjoita yli säädintä, jota olet muokkaamassa; muut säätimet seuraavat edelleen leikkuria. Vain
+Tallenna tai sivun lataaminen uudelleen päästää muokkauksestasi irti. **Kaikki alueet** -tallennus vahvistetaan leikkurin
+kanssa alue alueelta, ja paneeli näyttää uuden arvon heti.
+
 **Leikkaaminen tallentamattomilla muutoksilla** *(v2.10.3)* kysyy **Leikkaa muutoksilla** (vain tämä leikkuu — tallennetut asetuksesi
 palaavat sen jälkeen), **Leikkaa tallennetuilla** (muutoksesi jäävät tallentamatta), **Tallenna valittuihin alueisiin & leikkaa** (vain kun alueita
 on valittu) tai **Tallenna kaikkiin alueisiin & leikkaa**, ja viimeinen rivi nimeää alueet, jotka se leikkaa. Tallennus ei koskaan muuta sitä, mitkä

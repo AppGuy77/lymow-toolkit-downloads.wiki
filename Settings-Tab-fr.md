@@ -180,18 +180,20 @@ Toolkit garde un seul décalage par rapport à UTC toute l'année : New York res
 panneau affiche le décalage en vigueur en ce moment et vous prévient lorsqu'un décalage fixe s'est écarté d'une heure
 des horloges de votre région.
 
-## 🔋 Recharger et reprendre (Ne pas déranger) ✅
+## 🔋 Recharger et reprendre ✅
 
-La fonction **Recharger et reprendre** de l'application officielle, avec les niveaux de batterie propres au Toolkit. C'est un vrai réglage de la tondeuse, donc
-l'application officielle voit aussi chaque modification. Les heures en dehors de Heure de début–Heure de fin sont les heures **Ne pas
-déranger** de l'application officielle (l'application les affiche dans l'autre sens) : aucune tonte n'est démarrée à ce moment-là — depuis le Toolkit, ses
-programmations ou l'application officielle — que Recharger et reprendre soit activé ou non.
+Deux interrupteurs, tous deux de vrais réglages de la tondeuse — l'application officielle voit aussi chaque modification. La tondeuse applique les heures
+Ne pas déranger que Recharger et reprendre automatique soit activé ou non (l'application officielle fait de même), chaque interrupteur est donc indépendant
+*(v2.12.1)*.
 
-- **Recharger et reprendre** (interrupteur) — activé : la tondeuse rentre se recharger à la station à votre niveau de retour et repart terminer
-  la tonte une fois votre niveau de reprise atteint. Désactivé : elle tond jusqu'à ce que la batterie soit faible et reste à la station.
-- **Heure de début / Heure de fin** — les heures de reprise de la tondeuse, à votre heure locale : après la recharge, elle ne repart
-  qu'entre ces deux heures, et en dehors elle attend la prochaine heure de début. Une plage peut passer minuit (22:00 à 06:00) ;
-  00:00 à 23:59 signifie à toute heure.
+- **Recharger et reprendre automatique** (interrupteur) — l'interrupteur Recharger et reprendre de l'application officielle. Activé : la tondeuse rentre se recharger à la station à votre
+  niveau de retour et repart terminer la tonte une fois votre niveau de reprise atteint, dans les heures Ne pas déranger.
+  Désactivé : elle tond jusqu'à ce que la batterie soit faible et reste à la station, et le Toolkit ne la renvoie jamais tondre non plus.
+- **Ne pas déranger** (interrupteur) — la fonction Ne pas déranger de l'application officielle. Activé : les tontes ne peuvent démarrer qu'entre **Heure de début** et
+  **Heure de fin** (à votre heure locale ; l'application affiche les mêmes heures dans l'autre sens) — aucune tonte n'est démarrée en dehors,
+  ni depuis le Toolkit, ni par ses programmations, ni par l'application officielle, et la tondeuse ne repart après une recharge qu'à l'intérieur de ces heures. La
+  plage peut passer minuit (06:00 à 23:00 laisse 23:00–06:00 au calme). Désactivé : les tontes peuvent démarrer à toute heure — le Toolkit
+  écrit les mêmes Heure de début et Heure de fin sur la tondeuse, ce que l'application officielle écrit elle aussi pour Ne pas déranger désactivé.
 - **Retour à la station à** / **Reprendre après une charge à** — 5–95 % par paliers de 5 % ; la reprise est toujours au-dessus du retour.
 - **Heures** *(v2.12.0)* — **Heures fixes** = l'Heure de début et l'Heure de fin telles que vous les avez réglées. **Soleil et rosée (automatique)** = le
   Toolkit calcule les heures chaque jour à partir de la position de la tondeuse et les écrit sur la tondeuse, de sorte qu'elles restent valables

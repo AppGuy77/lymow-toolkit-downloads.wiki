@@ -35,6 +35,11 @@ du ändrar den inställningen). **↺ Använd global** sätter tillbaka en inst�
 övriga egna inställningar ligger kvar). Utan något valt går Spara till alla zoner utan att fråga. Bara de inställningar du
 ändrade skrivs, och klipparens svar läses tillbaka.
 
+**Det du ändrar stannar som du ställde in det** *(v2.12.1)*: panelen uppdateras ofta — en ny rapport från klipparen, ett nytt
+val — och den målar aldrig över en kontroll du håller på att redigera; de andra kontrollerna fortsätter följa klipparen. Bara Spara,
+eller att ladda om sidan, släpper din ändring. En **Alla zoner**-sparning bekräftas med klipparen zon för zon, och panelen
+visar det nya värdet direkt.
+
 **Klippning med ändringar du inte har sparat** *(v2.10.3)* frågar **Klipp med ändringar** (bara den här klippningen — dina sparade inställningar
 kommer tillbaka efter den), **Klipp som sparat** (dina ändringar förblir osparade), **Spara till valda zoner & klipp** (bara med valda
 zoner) eller **Spara till alla zoner & klipp**, och sista raden namnger de zoner den kommer att klippa. En sparning ändrar aldrig vilka

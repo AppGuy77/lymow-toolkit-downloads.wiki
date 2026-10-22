@@ -179,18 +179,20 @@ Toolkittet holder én fast forskydning fra UTC hele året: New York bliver på U
 Panelet viser den forskydning, det står på lige nu, og advarer dig, når en fast forskydning er drevet en time
 væk fra din regions ure.
 
-## 🔋 Genoplad og genoptag (Forstyr ikke) ✅
+## 🔋 Genoplad og genoptag ✅
 
-Den officielle apps **Genoplad og genoptag**, med Toolkittets egne batteriniveauer. Det er en rigtig plæneklipper-indstilling, så
-den officielle app ser også hver ændring. Tiderne uden for Starttidspunkt–Sluttidspunkt er den officielle apps
-**Forstyr ikke**-tider (appen viser dem den anden vej rundt): ingen klipning startes da — hverken fra Toolkittet, dets
-tidsplaner eller den officielle app — uanset om Genoplad og genoptag er til eller fra.
+To kontakter, begge rigtige plæneklipper-indstillinger — den officielle app ser også hver ændring. Plæneklipperen anvender Forstyr ikke-
+tiderne, uanset om Automatisk genoplad og genoptag er til eller fra (den officielle app gør det samme), så hver kontakt er uafhængig
+*(v2.12.1)*.
 
-- **Genoplad og genoptag** (kontakt) — til: plæneklipperen kører til ladestationen for at lade op ved dit returniveau og kører ud igen for at gøre
-  klipningen færdig, når den når dit genoptagelsesniveau. Fra: den klipper, til batteriet er lavt, og bliver på ladestationen.
-- **Starttidspunkt / Sluttidspunkt** — plæneklipperens genoptagelsestider i din lokale tid: efter opladning kører den kun ud igen
-  mellem dem, og uden for dem venter den på næste start. Et vindue kan gå hen over midnat (22:00 til 06:00);
-  00:00 til 23:59 betyder når som helst.
+- **Automatisk genoplad og genoptag** (kontakt) — den officielle apps Genoplad og genoptag-kontakt. Til: plæneklipperen kører til ladestationen for at lade op ved dit
+  returniveau og kører ud igen for at gøre klipningen færdig, når den når dit genoptagelsesniveau, inden for Forstyr ikke-tiderne.
+  Fra: den klipper, til batteriet er lavt, og bliver på ladestationen, og Toolkittet sender den heller aldrig ud igen.
+- **Forstyr ikke** (kontakt) — den officielle apps Forstyr ikke. Til: klipninger må kun startes mellem **Starttidspunkt** og
+  **Sluttidspunkt** (i din lokale tid; appen viser de samme tider den anden vej rundt) — ingen klipning startes uden for dem,
+  hverken fra Toolkittet, dets tidsplaner eller den officielle app, og plæneklipperen kører kun ud igen efter en opladning inden for dem. Tiderne
+  kan gå hen over midnat (06:00 til 23:00 holder 23:00–06:00 stille). Fra: klipninger må startes på alle tidspunkter — Toolkittet
+  skriver de samme Start- og Sluttidspunkter til plæneklipperen, hvilket er det, den officielle app skriver, når Forstyr ikke er fra.
 - **Kør til ladestationen ved** / **Genoptag efter opladning til** — 5–95 % i trin på 5 %; genoptagelse ligger altid over retur.
 - **Tider** *(v2.12.0)* — **Faste tider** = Starttidspunktet og Sluttidspunktet, som du har sat dem. **Sol og dug (automatisk)** =
   Toolkittet regner tiderne ud hver dag ud fra plæneklipperens position og skriver dem til plæneklipperen, så de holder, selv

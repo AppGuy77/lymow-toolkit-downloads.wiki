@@ -173,18 +173,20 @@ Toolkit mantiene un unico scostamento da UTC tutto l'anno: New York resta su UTC
 pannello mostra lo scostamento in uso in questo momento e ti avvisa quando uno scostamento fisso si è allontanato di un'ora
 dagli orologi della tua regione.
 
-## 🔋 Ricarica e riprendi (Non disturbare) ✅
+## 🔋 Ricarica e riprendi ✅
 
-La funzione **Ricarica e riprendi** dell'app ufficiale, con i livelli di batteria propri del Toolkit. È una vera impostazione del robot, quindi
-anche l'app ufficiale vede ogni modifica. Le ore al di fuori di Ora di inizio–Ora di fine sono le ore di **Non
-disturbare** dell'app ufficiale (l'app le mostra al contrario): in quelle ore non viene avviato nessun taglio — né dal Toolkit, né dalle sue
-programmazioni, né dall'app ufficiale — che Ricarica e riprendi sia attivo o no.
+Due interruttori, entrambi vere impostazioni del robot — anche l'app ufficiale vede ogni modifica. Il robot applica le ore di Non disturbare
+che Ricarica e riprendi automatica sia attiva o no (l'app ufficiale fa lo stesso), quindi ogni interruttore è indipendente
+*(v2.12.1)*.
 
-- **Ricarica e riprendi** (interruttore) — attivo: il robot torna alla base a ricaricarsi al tuo livello di rientro e riparte a finire
-  il taglio una volta raggiunto il tuo livello di ripresa. Disattivo: taglia finché la batteria è scarica e resta alla base.
-- **Ora di inizio / Ora di fine** — la fascia oraria di ripresa del robot, nella tua ora locale: dopo la ricarica riparte solo
-  al loro interno, e al di fuori attende l'inizio successivo. Una fascia può superare la mezzanotte (dalle 22:00 alle 06:00);
-  da 00:00 a 23:59 significa a qualsiasi ora.
+- **Ricarica e riprendi automatica** (interruttore) — l'interruttore Ricarica e riprendi dell'app ufficiale. Attivo: il robot torna alla base a
+  ricaricarsi al tuo livello di rientro e riparte a finire il taglio una volta raggiunto il tuo livello di ripresa, entro le ore di Non disturbare.
+  Disattivo: taglia finché la batteria è scarica e resta alla base, e nemmeno il Toolkit lo manda più fuori.
+- **Non disturbare** (interruttore) — il Non disturbare dell'app ufficiale. Attivo: i tagli possono partire solo tra **Ora di inizio** e
+  **Ora di fine** (nella tua ora locale; l'app mostra le stesse ore al contrario) — al di fuori non viene avviato nessun taglio,
+  né dal Toolkit, né dalle sue programmazioni, né dall'app ufficiale, e dopo una ricarica il robot riparte solo al loro interno. La
+  fascia può superare la mezzanotte (dalle 06:00 alle 23:00 lascia tranquille le 23:00–06:00). Disattivo: i tagli possono partire a qualsiasi ora — il Toolkit
+  scrive sul robot le stesse Ora di inizio e Ora di fine, che è ciò che l'app ufficiale scrive con Non disturbare disattivo.
 - **Torna alla base al** / **Riprendi dopo la ricarica al** — 5–95% a passi del 5%; la ripresa è sempre sopra il rientro.
 - **Orari** *(v2.12.0)* — **Orari fissi** = l'Ora di inizio e l'Ora di fine come le imposti tu. **Sole e rugiada (automatico)** = il
   Toolkit calcola gli orari ogni giorno dalla posizione del robot e li scrive sul robot, così valgono anche con il

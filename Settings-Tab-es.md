@@ -173,18 +173,20 @@ Toolkit mantiene un único desfase respecto a UTC todo el año: Nueva York se qu
 panel muestra el desfase en el que está ahora mismo y te avisa cuando un desfase fijo se ha desviado una hora
 respecto a los relojes de tu región.
 
-## 🔋 Recargar y reanudar (No molestar) ✅
+## 🔋 Recargar y reanudar ✅
 
-La función **Recargar y reanudar** de la aplicación oficial, con los niveles de batería propios del Toolkit. Es un ajuste real del robot, así que
-la aplicación oficial también ve cada cambio. Las horas fuera de Hora de inicio–Hora de finalización son las horas de **No
-molestar** de la aplicación oficial (la aplicación las muestra al revés): en ese tiempo no se inicia ningún corte —desde el Toolkit, sus
-programaciones o la aplicación oficial—, esté Recargar y reanudar activado o desactivado.
+Dos interruptores, ambos ajustes reales del cortacésped: la aplicación oficial también ve cada cambio. El cortacésped aplica las horas de No
+molestar esté Recargar y reanudar automático activado o desactivado (la aplicación oficial hace lo mismo), así que cada interruptor es independiente
+*(v2.12.1)*.
 
-- **Recargar y reanudar** (interruptor) — activado: el robot vuelve a la estación a cargar al llegar a tu nivel de retorno y vuelve a salir a terminar
-  el corte en cuanto alcanza tu nivel de reanudación. Desactivado: corta hasta que la batería está baja y se queda en la estación.
-- **Hora de inicio / Hora de finalización** — el horario de reanudación del robot, en tu hora local: tras recargar solo vuelve a salir
-  entre esas dos horas, y fuera de ellas espera al siguiente inicio. Una franja puede cruzar la medianoche (de 22:00 a 06:00);
-  de 00:00 a 23:59 significa a cualquier hora.
+- **Recargar y reanudar automático** (interruptor) — el interruptor Recargar y reanudar de la aplicación oficial. Activado: el cortacésped vuelve a la estación a cargar al llegar a tu
+  nivel de retorno y vuelve a salir a terminar el corte en cuanto alcanza tu nivel de reanudación, dentro de las horas de No molestar.
+  Desactivado: corta hasta que la batería está baja y se queda en la estación, y el Toolkit tampoco vuelve a sacarlo.
+- **No molestar** (interruptor) — el No molestar de la aplicación oficial. Activado: los cortes solo pueden empezar entre la **Hora de inicio** y la
+  **Hora de finalización** (en tu hora local; la aplicación muestra las mismas horas al revés) — fuera de ellas no se inicia ningún corte,
+  ni desde el Toolkit, ni desde sus programaciones ni desde la aplicación oficial, y el cortacésped solo vuelve a salir tras una carga dentro de ellas. Las
+  horas pueden cruzar la medianoche (de 06:00 a 23:00 deja en silencio de 23:00–06:00). Desactivado: los cortes pueden empezar a cualquier hora — el Toolkit
+  escribe en el cortacésped la misma Hora de inicio y Hora de finalización, que es lo que la aplicación oficial escribe cuando No molestar está desactivado.
 - **Volver a la estación al** / **Reanudar tras cargar hasta** — del 5 al 95 % en pasos del 5 %; la reanudación siempre queda por encima del retorno.
 - **Horario** *(v2.12.0)* — **Horas fijas** = la Hora de inicio y la Hora de finalización tal como las fijes. **Sol y rocío (automático)** = el
   Toolkit calcula el horario cada día a partir de la posición del robot y lo escribe en el robot, así que se mantiene con el

@@ -36,6 +36,11 @@ predtým sa spýta.
 ostatné vlastné nastavenia zostanú). Bez výberu ukladá Uložiť do všetkých zón bez pýtania. Zapíšu sa len
 nastavenia, ktoré ste zmenili, a odpoveď kosačky sa načíta späť.
 
+**Čo zmeníte, zostane tak, ako ste to nastavili** *(v2.12.1)*: panel sa často obnovuje — nové hlásenie z kosačky, nový
+výber — a nikdy neprepíše ovládací prvok, ktorý práve upravujete; ostatné ovládacie prvky ďalej sledujú kosačku. Vašu úpravu uvoľní
+len Uložiť alebo opätovné načítanie stránky. Uloženie **Všetky zóny** sa potvrdzuje s kosačkou zóna po zóne a panel
+hneď zobrazí novú hodnotu.
+
 **Kosenie so zmenami, ktoré ste neuložili** *(v2.10.3)* sa opýta **Kosiť so zmenami** (len toto kosenie — uložené nastavenia
 sa po ňom vrátia), **Kosiť podľa uložených** (zmeny zostanú neuložené), **Uložiť do vybraných zón a kosiť** (iba pri vybraných
 zónach) alebo **Uložiť do všetkých zón a kosiť** a posledný riadok uvádza zóny, ktoré sa budú kosiť. Uloženie nikdy nezmení, ktoré

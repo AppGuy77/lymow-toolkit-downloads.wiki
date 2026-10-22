@@ -36,6 +36,11 @@ van de geselecteerde zones terug naar de globale; er wordt eerst om bevestiging 
 overige eigen instellingen blijven). Zonder selectie gaat Opslaan zonder vragen naar alle zones. Alleen de instellingen die je hebt gewijzigd
 worden geschreven, en het antwoord van de maaier wordt teruggelezen.
 
+**Wat je wijzigt blijft zoals je het instelt** *(v2.12.1)*: het paneel wordt vaak ververst — een nieuwe melding van de maaier, een nieuwe
+selectie — en het schildert nooit over een instelling heen die je aan het bewerken bent; de andere instellingen blijven de maaier volgen. Alleen Opslaan,
+of de pagina opnieuw laden, laat je bewerking los. Een opslag voor **Alle zones** wordt zone voor zone met de maaier bevestigd, en het paneel
+toont de nieuwe waarde meteen.
+
 **Maaien met wijzigingen die je niet hebt opgeslagen** *(v2.10.3)* vraagt **Maaien met wijzigingen** (alleen deze maaibeurt — je opgeslagen instellingen
 komen daarna terug), **Maaien zoals opgeslagen** (je wijzigingen blijven onopgeslagen), **Opslaan voor geselecteerde zones & maaien** (alleen met geselecteerde
 zones) of **Opslaan voor alle zones & maaien**, en de laatste regel noemt de zones die hij gaat maaien. Een opslag verandert nooit welke

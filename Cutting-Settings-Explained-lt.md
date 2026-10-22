@@ -36,6 +36,11 @@ pirmiausia paklausiama.
 jos nustatymai lieka). Kai nieko nepasirinkta, Išsaugoti taikoma visoms zonoms be klausimo. Įrašomi tik jūsų pakeisti nustatymai,
 ir vejapjovės atsakymas perskaitomas atgal.
 
+**Tai, ką pakeičiate, lieka taip, kaip nustatėte** *(v2.12.1)*: skydelis dažnai atsinaujina — naujas vejapjovės pranešimas, naujas
+pasirinkimas — ir jis niekada neperrašo valdiklio, kurį redaguojate; kiti valdikliai toliau seka vejapjovę. Tik Išsaugoti
+arba puslapio įkėlimas iš naujo paleidžia jūsų redagavimą. Išsaugojimas **Visos zonos** patvirtinamas su vejapjove zona po zonos, o skydelis
+iš karto rodo naują reikšmę.
+
 **Pjovimas su neišsaugotais pakeitimais** *(v2.10.3)* klausia: **Pjauti su pakeitimais** (tik šis pjovimas — išsaugoti nustatymai
 grįžta po jo), **Pjauti kaip išsaugota** (pakeitimai lieka neišsaugoti), **Išsaugoti pasirinktoms zonoms ir pjauti** (tik kai zonos
 pasirinktos) arba **Išsaugoti visoms zonoms ir pjauti**, o paskutinė eilutė nurodo zonas, kurias pjaus. Išsaugojimas niekada nekeičia, kurios

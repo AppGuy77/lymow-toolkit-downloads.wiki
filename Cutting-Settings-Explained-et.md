@@ -32,6 +32,11 @@ sa seda seadet muudad). **↺ Kasuta globaalset** taastab valitud tsoonides ühe
 ülejäänud oma seaded jäävad). Ilma valikuta läheb Salvesta kõigile tsoonidele küsimata. Kirjutatakse ainult need seaded,
 mida muutsid, ja niiduki vastus loetakse tagasi.
 
+**See, mida sa muudad, jääb nii, nagu sa selle seadsid** *(v2.12.1)*: paneel värskendub sageli — uus teade niidukilt, uus
+valik — ja see ei kirjuta kunagi üle juhtelementi, mida sa parajasti muudad; teised juhtelemendid järgivad edasi niidukit. Ainult Salvesta
+või lehe uuesti laadimine laseb sinu muudatusest lahti. Salvestus **Kõik tsoonid** kinnitatakse niidukiga tsoon tsooni haaval ja paneel
+näitab uut väärtust kohe.
+
 **Niitmine salvestamata muudatustega** *(v2.10.3)* küsib **Niida muudatustega** (ainult see niitmine — sinu salvestatud seaded
 tulevad pärast seda tagasi), **Niida nagu salvestatud** (sinu muudatused jäävad salvestamata), **Salvesta valitud tsoonidele ja niida** (ainult siis, kui tsoonid
 on valitud) või **Salvesta kõigile tsoonidele ja niida**, ning viimane rida nimetab tsoonid, mida see niidab. Salvestamine ei muuda kunagi, millised

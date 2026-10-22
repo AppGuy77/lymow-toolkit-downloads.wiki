@@ -173,18 +173,20 @@ drží celý rok jeden pevný posun od UTC: New York zostane na UTC−05:00 aj v
 Panel zobrazuje posun, na ktorom je práve teraz, a upozorní vás, keď sa pevný posun odchýli o hodinu
 od hodín vášho regiónu.
 
-## 🔋 Dobitie a pokračovanie (Nerušiť) ✅
+## 🔋 Dobitie a pokračovanie ✅
 
-**Dobitie a pokračovanie** z oficiálnej aplikácie s vlastnými úrovňami batérie Toolkitu. Je to skutočné nastavenie kosačky, takže
-každú zmenu vidí aj oficiálna aplikácia. Hodiny mimo Času začiatku – Času konca sú hodiny **Nerušiť** oficiálnej
-aplikácie (aplikácia ich zobrazuje naopak): vtedy sa nespustí žiadne kosenie — ani z Toolkitu, ani z jeho
-plánov, ani z oficiálnej aplikácie — bez ohľadu na to, či je Dobitie a pokračovanie zapnuté alebo vypnuté.
+Dva prepínače, oba skutočné nastavenia kosačky — každú zmenu vidí aj oficiálna aplikácia. Kosačka uplatňuje hodiny Nerušiť
+bez ohľadu na to, či je Automatické dobitie a pokračovanie zapnuté alebo vypnuté (oficiálna aplikácia to robí rovnako), takže každý prepínač je nezávislý
+*(v2.12.1)*.
 
-- **Dobitie a pokračovanie** (prepínač) — zapnuté: kosačka pri vašej úrovni návratu zadokuje na nabitie a po dosiahnutí
-  vašej úrovne pokračovania znova vyjde dokončiť kosenie. Vypnuté: kosí, kým nie je batéria slabá, a zostane v stanici.
-- **Čas začiatku / Čas konca** — hodiny pokračovania kosačky vo vašom miestnom čase: po dobití vyjde znova von len
-  medzi nimi a mimo nich čaká na ďalší začiatok. Okno môže prechádzať cez polnoc (22:00 až 06:00);
-  00:00 až 23:59 znamená kedykoľvek.
+- **Automatické dobitie a pokračovanie** (prepínač) — prepínač Dobitie a pokračovanie oficiálnej aplikácie. Zapnuté: kosačka pri vašej
+  úrovni návratu zadokuje na nabitie a po dosiahnutí vašej úrovne pokračovania znova vyjde dokončiť kosenie, v rámci hodín Nerušiť.
+  Vypnuté: kosí, kým nie je batéria slabá, a zostane v stanici — ani Toolkit ju znova von nepošle.
+- **Nerušiť** (prepínač) — Nerušiť z oficiálnej aplikácie. Zapnuté: kosenia sa môžu spustiť iba medzi **Časom začiatku** a
+  **Časom konca** (vo vašom miestnom čase; aplikácia zobrazuje tie isté hodiny naopak) — mimo nich sa nespustí žiadne kosenie,
+  ani z Toolkitu, ani z jeho plánov, ani z oficiálnej aplikácie, a kosačka po dobití vyjde znova von len v rámci nich. Hodiny
+  môžu prechádzať cez polnoc (06:00 až 23:00 ponechá 23:00–06:00 ako tichý čas). Vypnuté: kosenia sa môžu spustiť v ktorúkoľvek hodinu — Toolkit
+  zapíše do kosačky rovnaký Čas začiatku a Čas konca, aký zapisuje oficiálna aplikácia pri vypnutom Nerušiť.
 - **Návrat do stanice pri** / **Pokračovať po nabití na** — 5–95 % v krokoch po 5 %; úroveň pokračovania je vždy vyššia ako úroveň návratu.
 - **Hodiny** *(v2.12.0)* — **Pevné časy** = Čas začiatku a Čas konca, ako ich nastavíte. **Slnko a rosa (automaticky)** =
   Toolkit vypočíta hodiny každý deň z polohy kosačky a zapíše ich do kosačky, takže platia aj pri zatvorenom

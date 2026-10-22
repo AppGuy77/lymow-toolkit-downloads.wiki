@@ -36,6 +36,11 @@ zónák egy beállítását visszaállítja a globálisra; előtte rákérdez.
 saját többi beállítása megmarad). Ha nincs semmi kijelölve, a Mentés kérdés nélkül minden zónába ment. Csak a módosított
 beállítások íródnak, és a fűnyíró válaszát visszaolvassa.
 
+**Amit módosít, úgy marad, ahogy beállította** *(v2.12.1)*: a panel gyakran frissül — új jelentés érkezik a fűnyírótól, új
+kijelölés történik —, de soha nem írja felül azt a vezérlőt, amelyet éppen szerkeszt; a többi vezérlő továbbra is a fűnyírót
+követi. Csak a Mentés vagy az oldal újratöltése engedi el a módosítását. A **Minden zóna** mentést a fűnyíró zónánként
+erősíti meg, és a panel azonnal az új értéket mutatja.
+
 **Nyírás mentetlen módosításokkal** *(v2.10.3)* rákérdez: **Nyírás a módosításokkal** (csak erre a nyírásra — a mentett beállításai
 visszatérnek utána), **Nyírás a mentett beállításokkal** (a módosítások mentetlenek maradnak), **Mentés a kijelölt zónákba és nyírás** (csak kijelölt zónák
 esetén) vagy **Mentés az összes zónába és nyírás**, az utolsó sor pedig megnevezi a nyírandó zónákat. A mentés sosem változtatja meg, mely

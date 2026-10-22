@@ -35,6 +35,11 @@ své, dokud to nastavení nezměníte). **↺ Použít globální** vrátí jedn
 ostatní vlastní nastavení zůstanou). Bez výběru se Uložit odešle do všech zón bez dotazu. Zapíšou se jen nastavení, která jste změnili,
 a odpověď sekačky se přečte zpět.
 
+**Co změníte, zůstane tak, jak jste to nastavili** *(v2.12.1)*: panel se často obnovuje — nové hlášení ze sekačky, nový
+výběr — a nikdy nepřepíše ovládací prvek, který právě upravujete; ostatní ovládací prvky dál sledují sekačku. Vaší úpravy se
+vzdá jen Uložit nebo nové načtení stránky. Uložení volbou **Všechny zóny** se potvrdí se sekačkou zónu po zóně a panel
+hned ukáže novou hodnotu.
+
 **Sekání s neuloženými změnami** *(v2.10.3)* se zeptá na **Sekat se změnami** (jen toto sekání — vaše uložená nastavení
 se po něm vrátí), **Sekat podle uloženého** (vaše změny zůstanou neuložené), **Uložit do vybraných zón a sekat** (jen s vybranými
 zónami) nebo **Uložit do všech zón a sekat** a poslední řádek uvádí zóny, které se budou sekat. Uložení nikdy nemění, které

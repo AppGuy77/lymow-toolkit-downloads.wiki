@@ -179,18 +179,20 @@ dělá vaše oblast, takže 8:00 večer zůstane 8:00 večer v létě i v zimě.
 celý rok jediný posun oproti UTC: New York zůstane na UTC−05:00 i v červenci. Panel ukazuje posun, na
 kterém je právě teď, a upozorní vás, když se pevný posun o hodinu rozejde s hodinami vaší oblasti.
 
-## 🔋 Nabít a pokračovat (Nerušit) ✅
+## 🔋 Nabít a pokračovat ✅
 
-Funkce **Nabít a pokračovat** z oficiální aplikace, s vlastními úrovněmi baterie Toolkitu. Je to skutečné nastavení sekačky,
-takže každou změnu vidí i oficiální aplikace. Hodiny mimo Čas spuštění–Čas ukončení jsou hodiny **Nerušit**
-oficiální aplikace (aplikace je zobrazuje obráceně): v tu dobu se žádné sekání nespustí — z Toolkitu, z jeho
-plánů ani z oficiální aplikace — ať je Nabít a pokračovat zapnuté, nebo vypnuté.
+Dva přepínače, oba skutečná nastavení sekačky — každou změnu vidí i oficiální aplikace. Sekačka dodržuje hodiny Nerušit
+bez ohledu na to, zda je Automaticky nabít a pokračovat zapnuté, nebo vypnuté (oficiální aplikace se chová stejně), takže každý
+přepínač je nezávislý *(v2.12.1)*.
 
-- **Nabít a pokračovat** (přepínač) — zapnuto: sekačka zajede nabíjet do stanice při vaší úrovni návratu, a jakmile dosáhne vaší úrovně
-  pro pokračování, znovu vyjede sekání dokončit. Vypnuto: seká, dokud není baterie slabá, a zůstane ve stanici.
-- **Čas spuštění / Čas ukončení** — hodiny pokračování sekačky ve vašem místním čase: po nabití vyjede zpět jen mezi
-  nimi a mimo ně čeká na další začátek. Okno může přesahovat půlnoc (22:00 až 06:00);
-  00:00 až 23:59 znamená kdykoli.
+- **Automaticky nabít a pokračovat** (přepínač) — přepínač Nabít a pokračovat z oficiální aplikace. Zapnuto: sekačka zajede nabíjet
+  do stanice při vaší úrovni návratu, a jakmile dosáhne vaší úrovně pro pokračování, znovu vyjede sekání dokončit, v rámci hodin Nerušit.
+  Vypnuto: seká, dokud není baterie slabá, a zůstane ve stanici — ani Toolkit ji pak znovu ven nepošle.
+- **Nerušit** (přepínač) — funkce Nerušit z oficiální aplikace. Zapnuto: sekání se smí spustit jen mezi **Časem spuštění** a
+  **Časem ukončení** (ve vašem místním čase; aplikace zobrazuje tytéž hodiny obráceně) — mimo ně se žádné sekání nespustí,
+  z Toolkitu, z jeho plánů ani z oficiální aplikace, a sekačka po nabití vyjede zpět jen v jejich rámci. Hodiny mohou
+  přesahovat půlnoc (06:00 až 23:00 ponechá klid 23:00–06:00). Vypnuto: sekání se smí spustit v kteroukoli hodinu — Toolkit
+  zapíše do sekačky stejný Čas spuštění a Čas ukončení, jaký zapisuje oficiální aplikace při vypnutém Nerušit.
 - **Vrátit do stanice při** / **Pokračovat po nabití na** — 5–95 % v krocích po 5 %; pokračování je vždy nad návratem.
 - **Hodiny** *(v2.12.0)* — **Pevné časy** = Čas spuštění a Čas ukončení, jak je nastavíte. **Slunce a rosa (automaticky)** =
   Toolkit každý den spočítá hodiny z polohy sekačky a zapíše je do sekačky, takže platí i při zavřeném

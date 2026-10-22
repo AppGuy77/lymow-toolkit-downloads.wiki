@@ -183,18 +183,21 @@ ahogy a régiójában szokás, így este 8:00 este 8:00 marad nyáron és télen
 egész évben egyetlen UTC-hez képesti eltolást tart: New York júliusban is UTC−05:00 marad. A panel mutatja az éppen
 érvényes eltolást, és figyelmeztet, ha egy rögzített eltolás egy órányira elcsúszott a régiója óráitól.
 
-## 🔋 Töltés és folytatás (Ne zavarjanak) ✅
+## 🔋 Töltés és folytatás ✅
 
-A hivatalos alkalmazás **Töltés és folytatás** funkciója, a Toolkit saját akkumulátorszintjeivel. Ez egy valódi fűnyíró-beállítás, így
-a hivatalos alkalmazás is lát minden módosítást. A Kezdési idő–Befejezési idő időszakon kívüli órák a hivatalos alkalmazás **Ne
-zavarjanak** időszaka (az alkalmazás fordítva jeleníti meg őket): ilyenkor nem indul nyírás — sem a Toolkitből, sem annak
-ütemezéseiből, sem a hivatalos alkalmazásból — függetlenül attól, hogy a Töltés és folytatás be vagy ki van kapcsolva.
+Két kapcsoló, mindkettő valódi fűnyíró-beállítás — a hivatalos alkalmazás is lát minden módosítást. A fűnyíró a Ne
+zavarjanak időszakot attól függetlenül alkalmazza, hogy az Automatikus töltés és folytatás be vagy ki van kapcsolva (a hivatalos
+alkalmazás ugyanígy tesz), így a két kapcsoló független egymástól *(v2.12.1)*.
 
-- **Töltés és folytatás** (kapcsoló) — be: a fűnyíró a visszatérési szintnél dokkol tölteni, és visszaindul befejezni
-  a nyírást, amint eléri a folytatási szintet. Ki: addig nyír, amíg az akkumulátor le nem merül, majd dokkolva marad.
-- **Kezdési idő / Befejezési idő** — a fűnyíró folytatási időszaka, helyi idő szerint: töltés után csak e kettő között
-  megy vissza, ezen kívül a következő kezdésig vár. Az időszak átnyúlhat éjfélen (22:00-tól 06:00-ig);
-  a 00:00-tól 23:59-ig tartó időszak a nap bármely szakát jelenti.
+- **Automatikus töltés és folytatás** (kapcsoló) — a hivatalos alkalmazás Töltés és folytatás kapcsolója. Be: a fűnyíró a
+  visszatérési szintnél dokkol tölteni, és a Ne zavarjanak időszakon belül visszaindul befejezni a nyírást, amint eléri a
+  folytatási szintet. Ki: addig nyír, amíg az akkumulátor le nem merül, majd dokkolva marad, és a Toolkit sem küldi vissza.
+- **Ne zavarjanak** (kapcsoló) — a hivatalos alkalmazás Ne zavarjanak funkciója. Be: nyírás csak a **Kezdési idő** és a
+  **Befejezési idő** között indulhat (helyi idő szerint; az alkalmazás ugyanezeket az órákat fordítva jeleníti meg) — ezen
+  kívül nem indul nyírás, sem a Toolkitből, sem annak ütemezéseiből, sem a hivatalos alkalmazásból, és a fűnyíró töltés után
+  is csak ezen belül indul vissza. Az időszak átnyúlhat éjfélen (06:00-tól 23:00-ig esetén 23:00–06:00 a csendes időszak).
+  Ki: nyírás bármely órában indulhat — a Toolkit ugyanazt a Kezdési és Befejezési időt írja a fűnyíróra, amit a hivatalos
+  alkalmazás is ír kikapcsolt Ne zavarjanak esetén.
 - **Vissza a töltőállomásra ennél** / **Folytatás, ha feltöltve eddig** — 5–95%, 5%-os lépésekben; a folytatási szint mindig a visszatérési szint felett van.
 - **Időszak** *(v2.12.0)* — **Rögzített időpontok** = a Kezdési idő és a Befejezési idő, ahogy Ön beállította. **Nap és harmat (automatikus)** = a
   Toolkit minden nap kiszámítja az időszakot a fűnyíró helyzetéből, és a fűnyíróra írja, így az bezárt

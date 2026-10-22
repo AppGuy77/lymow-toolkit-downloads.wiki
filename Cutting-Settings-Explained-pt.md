@@ -35,6 +35,11 @@ alterar essa definição). **↺ Usar global** devolve uma definição das zonas
 outras definições próprias mantêm-se). Com nada selecionado, Guardar aplica-se a todas as zonas sem perguntar. Só as definições que alterou
 são escritas, e a resposta do robô é lida de volta.
 
+**O que você altera fica como definiu** *(v2.12.1)*: o painel atualiza-se com frequência — um novo relatório do robô, uma nova
+seleção — e nunca pinta por cima de um controlo que você está a editar; os outros controlos continuam a seguir o robô. Só Guardar,
+ou recarregar a página, larga a sua alteração. Uma gravação em **Todas as zonas** é confirmada com o robô zona a zona, e o painel
+mostra o novo valor de imediato.
+
 **Cortar com alterações que não guardou** *(v2.10.3)* pergunta **Cortar com alterações** (só este corte — as suas definições guardadas
 voltam depois), **Cortar como guardado** (as suas alterações ficam por guardar), **Guardar nas zonas selecionadas e cortar** (só com zonas
 selecionadas) ou **Guardar em todas as zonas e cortar**, e a última linha indica as zonas que vai cortar. Guardar nunca altera quais as

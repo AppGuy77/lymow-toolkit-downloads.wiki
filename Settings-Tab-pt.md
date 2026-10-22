@@ -180,18 +180,20 @@ Toolkit mantém um único desvio em relação ao UTC todo o ano: Nova Iorque fic
 painel mostra o desvio em que está neste momento e avisa-o quando um desvio fixo se afastou uma hora
 dos relógios da sua região.
 
-## 🔋 Recarregar e retomar (Não incomodar) ✅
+## 🔋 Recarregar e retomar ✅
 
-O **Recarregar e retomar** da aplicação oficial, com os níveis de bateria do próprio Toolkit. É uma definição real do robô, por isso
-a aplicação oficial também vê todas as alterações. As horas fora de Hora de início–Hora de fim são as horas de **Não
-incomodar** da aplicação oficial (a aplicação mostra-as ao contrário): nessas horas nenhum corte é iniciado — a partir do Toolkit, dos seus
-agendamentos ou da aplicação oficial — esteja o Recarregar e retomar ligado ou desligado.
+Dois interruptores, ambos definições reais do robô — a aplicação oficial também vê todas as alterações. O robô aplica as horas de
+Não incomodar quer o Recarregar e retomar automático esteja ligado ou desligado (a aplicação oficial faz o mesmo), por isso cada
+interruptor é independente *(v2.12.1)*.
 
-- **Recarregar e retomar** (interruptor) — ligado: o robô vai à estação carregar ao seu nível de regresso e volta a sair para terminar
-  o corte assim que atinge o seu nível de retoma. Desligado: corta até a bateria estar fraca e fica na estação.
-- **Hora de início / Hora de fim** — o horário de retoma do robô, na sua hora local: depois de recarregar só volta a sair
-  dentro desse intervalo e, fora dele, aguarda pelo próximo início. Um intervalo pode passar a meia-noite (22:00 às 06:00);
-  00:00 a 23:59 significa a qualquer hora.
+- **Recarregar e retomar automático** (interruptor) — o interruptor Recarregar e retomar da aplicação oficial. Ligado: o robô vai à estação
+  carregar ao seu nível de regresso e volta a sair para terminar o corte assim que atinge o seu nível de retoma, dentro das horas de
+  Não incomodar. Desligado: corta até a bateria estar fraca e fica na estação, e o Toolkit também nunca o manda voltar a sair.
+- **Não incomodar** (interruptor) — o Não incomodar da aplicação oficial. Ligado: os cortes só podem começar entre a **Hora de início** e a
+  **Hora de fim** (na sua hora local; a aplicação mostra as mesmas horas ao contrário) — nenhum corte é iniciado fora delas,
+  a partir do Toolkit, dos seus agendamentos ou da aplicação oficial, e o robô só volta a sair depois de uma carga dentro delas. As
+  horas podem passar a meia-noite (06:00 às 23:00 deixa 23:00–06:00 em silêncio). Desligado: os cortes podem começar a qualquer hora — o Toolkit
+  grava no robô a mesma Hora de início e Hora de fim que a aplicação oficial grava quando o Não incomodar está desligado.
 - **Regressar à estação aos** / **Retomar após carregar até** — 5–95% em passos de 5%; a retoma fica sempre acima do regresso.
 - **Horário** *(v2.12.0)* — **Horas fixas** = a Hora de início e a Hora de fim conforme as definir. **Sol e orvalho (automático)** = o
   Toolkit calcula o horário todos os dias a partir da posição do robô e grava-o no robô, por isso mantém-se com o

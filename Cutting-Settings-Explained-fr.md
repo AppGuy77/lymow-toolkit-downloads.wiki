@@ -36,6 +36,11 @@ un réglage des zones sélectionnées sur le global ; il vous demande d'abord co
 autres réglages propres restent). Sans sélection, Enregistrer s'applique à toutes les zones sans poser de question. Seuls les réglages que vous avez modifiés
 sont écrits, et la réponse de la tondeuse est relue.
 
+**Ce que vous modifiez reste tel que vous l'avez réglé** *(v2.12.1)* : le panneau se rafraîchit souvent — un nouveau rapport de la tondeuse, une nouvelle
+sélection — et il ne repeint jamais un contrôle que vous êtes en train de modifier ; les autres contrôles continuent de suivre la tondeuse. Seul Enregistrer,
+ou le rechargement de la page, abandonne votre modification. Un enregistrement **Toutes les zones** est confirmé avec la tondeuse zone par zone, et le panneau
+affiche tout de suite la nouvelle valeur.
+
 **Tondre avec des modifications non enregistrées** *(v2.10.3)* demande **Tondre avec les modifications** (cette tonte uniquement — vos réglages enregistrés
 reviennent ensuite), **Tondre comme enregistré** (vos modifications restent non enregistrées), **Enregistrer sur les zones sélectionnées et tondre** (seulement avec des zones
 sélectionnées) ou **Enregistrer sur toutes les zones et tondre**, et la dernière ligne indique les zones qui seront tondues. Un enregistrement ne change jamais les

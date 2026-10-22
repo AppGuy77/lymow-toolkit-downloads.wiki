@@ -35,6 +35,11 @@ cambies ese ajuste). **↺ Usar global** devuelve un ajuste de las zonas selecci
 otros ajustes propios se quedan). Con nada seleccionado, Guardar va a todas las zonas sin preguntar. Solo se escriben los ajustes
 que cambiaste, y la respuesta del cortacésped se lee de vuelta.
 
+**Lo que cambias se queda como lo pusiste** *(v2.12.1)*: el panel se actualiza a menudo —un informe nuevo del cortacésped, una nueva
+selección— y nunca pinta encima de un control que estés editando; los demás controles siguen al cortacésped. Solo Guardar,
+o recargar la página, suelta tu edición. Un guardado en **Todas las zonas** se confirma con el cortacésped zona por zona, y el panel
+muestra el nuevo valor de inmediato.
+
 **Cortar con cambios sin guardar** *(v2.10.3)* pregunta **Cortar con los cambios** (solo este corte — tus ajustes guardados
 vuelven después), **Cortar como está guardado** (tus cambios siguen sin guardar), **Guardar en zonas seleccionadas y cortar** (solo con zonas
 seleccionadas) o **Guardar en todas las zonas y cortar**, y la última línea nombra las zonas que cortará. Guardar nunca cambia qué

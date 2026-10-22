@@ -180,18 +180,20 @@ Toolkit ištisus metus laiko vieną poslinkį nuo UTC: Niujorkas lieka UTC−05:
 Skydelis rodo poslinkį, kuriuo jis dabar veikia, ir įspėja, kai fiksuotas poslinkis valanda nukrypo
 nuo jūsų regiono laikrodžių.
 
-## 🔋 Įkrovimas ir tęsimas (Netrukdyti) ✅
+## 🔋 Įkrovimas ir tęsimas ✅
 
-Oficialios programėlės **Įkrovimas ir tęsimas**, tik su Toolkit savais akumuliatoriaus lygiais. Tai tikras vejapjovės nustatymas, todėl
-oficiali programėlė irgi mato kiekvieną pakeitimą. Valandos už Pradžios laiko–Pabaigos laiko ribų yra oficialios programėlės režimo **Netrukdyti**
-valandos (programėlė jas rodo atvirkščiai): tuo metu joks pjovimas nepradedamas — nei iš Toolkit, nei pagal jo
-tvarkaraščius, nei iš oficialios programėlės — nesvarbu, ar „Įkrovimas ir tęsimas“ įjungtas, ar išjungtas.
+Du jungikliai, abu tikri vejapjovės nustatymai — oficiali programėlė irgi mato kiekvieną pakeitimą. Vejapjovė taiko režimo „Netrukdyti“
+valandas nepriklausomai nuo to, ar „Automatinis įkrovimas ir tęsimas“ įjungtas, ar išjungtas (oficiali programėlė daro tą patį), todėl kiekvienas jungiklis yra nepriklausomas
+*(v2.12.1)*.
 
-- **Įkrovimas ir tęsimas** (jungiklis) — įjungta: vejapjovė grįžta į stotelę įsikrauti, kai pasiekiamas jūsų grįžimo lygis, ir vėl išvažiuoja baigti
-  pjovimo, kai pasiekia jūsų tęsimo lygį. Išjungta: ji pjauna, kol akumuliatorius nusenka, ir lieka stotelėje.
-- **Pradžios laikas / Pabaigos laikas** — vejapjovės tęsimo valandos, jūsų vietos laiku: įsikrovusi ji vėl išvažiuoja tik
-  tarp jų, o už jų ribų laukia kitos pradžios. Langas gali kirsti vidurnaktį (nuo 22:00 iki 06:00);
-  nuo 00:00 iki 23:59 reiškia bet kuriuo metu.
+- **Automatinis įkrovimas ir tęsimas** (jungiklis) — oficialios programėlės jungiklis „Įkrovimas ir tęsimas“. Įjungta: vejapjovė grįžta į stotelę įsikrauti, kai pasiekiamas jūsų
+  grįžimo lygis, ir vėl išvažiuoja baigti pjovimo, kai pasiekia jūsų tęsimo lygį, režimo „Netrukdyti“ valandų ribose.
+  Išjungta: ji pjauna, kol akumuliatorius nusenka, ir lieka stotelėje, o Toolkit jos irgi niekada nebesiunčia atgal.
+- **Netrukdyti** (jungiklis) — oficialios programėlės režimas „Netrukdyti“. Įjungta: pjovimai gali prasidėti tik tarp **Pradžios laiko** ir
+  **Pabaigos laiko** (jūsų vietos laiku; programėlė tas pačias valandas rodo atvirkščiai) — už jų ribų joks pjovimas nepradedamas
+  nei iš Toolkit, nei pagal jo tvarkaraščius, nei iš oficialios programėlės, o vejapjovė po įkrovimo vėl išvažiuoja tik jų ribose.
+  Valandos gali kirsti vidurnaktį (nuo 06:00 iki 23:00 palieka ramybę 23:00–06:00). Išjungta: pjovimai gali prasidėti bet kurią valandą — Toolkit
+  į vejapjovę įrašo tuos pačius Pradžios ir Pabaigos laikus, kuriuos oficiali programėlė įrašo, kai „Netrukdyti“ išjungtas.
 - **Grįžti į stotelę, kai** / **Tęsti įkrovus iki** — 5–95% 5% žingsniais; tęsimo lygis visada didesnis už grįžimo lygį.
 - **Valandos** *(v2.12.0)* — **Fiksuotas laikas** = Pradžios laikas ir Pabaigos laikas, kaip juos nustatėte. **Saulė ir rasa (automatiškai)** =
   Toolkit kasdien apskaičiuoja valandas pagal vejapjovės padėtį ir įrašo jas į vejapjovę, todėl jos galioja ir

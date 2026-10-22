@@ -181,18 +181,20 @@ Toolkit en och samma UTC-förskjutning hela året: New York stannar på UTC−05
 visar förskjutningen den använder just nu och varnar dig när en fast förskjutning har glidit en timme
 ifrån klockorna i din region.
 
-## 🔋 Ladda & återuppta (Stör ej) ✅
+## 🔋 Ladda & återuppta ✅
 
-Den officiella appens **Ladda & återuppta**, med Toolkits egna batterinivåer. Det är en riktig klipparinställning, så
-den officiella appen ser också varje ändring. Timmarna utanför Starttid–Sluttid är den officiella appens **Stör
-ej**-timmar (appen visar dem omvänt): ingen klippning startas då — vare sig från Toolkit, dess
-scheman eller den officiella appen — oavsett om Ladda & återuppta är på eller av.
+Två reglage, båda riktiga klipparinställningar — den officiella appen ser också varje ändring. Klipparen tillämpar Stör ej-timmarna
+oavsett om Ladda & återuppta automatiskt är på eller av (den officiella appen gör likadant), så varje reglage är oberoende
+*(v2.12.1)*.
 
-- **Ladda & återuppta** (reglage) — på: klipparen dockar för att ladda vid din återgångsnivå och ger sig ut igen för att slutföra
-  klippningen när den når din återupptagningsnivå. Av: den klipper tills batteriet är lågt och stannar sedan kvar i laddstationen.
-- **Starttid / Sluttid** — klipparens återupptagningstider, i din lokala tid: efter laddning ger den sig bara ut igen
-  mellan dem, och utanför dem väntar den på nästa start. Ett fönster kan sträcka sig över midnatt (22:00 till 06:00);
-  00:00 till 23:59 betyder när som helst.
+- **Ladda & återuppta automatiskt** (reglage) — den officiella appens reglage Ladda & återuppta. På: klipparen dockar för att ladda vid din
+  återgångsnivå och ger sig ut igen för att slutföra klippningen när den når din återupptagningsnivå, inom Stör ej-timmarna.
+  Av: den klipper tills batteriet är lågt och stannar dockad, och Toolkit skickar heller aldrig ut den igen.
+- **Stör ej** (reglage) — den officiella appens Stör ej. På: klippningar får bara starta mellan **Starttid** och
+  **Sluttid** (i din lokala tid; appen visar samma timmar omvänt) — ingen klippning startas utanför dem,
+  vare sig från Toolkit, dess scheman eller den officiella appen, och klipparen ger sig bara ut igen efter en laddning inom dem. Timmarna
+  kan passera midnatt (06:00 till 23:00 lämnar 23:00–06:00 tyst). Av: klippningar får starta när som helst på dygnet — Toolkit
+  skriver samma Starttid och Sluttid till klipparen, vilket är vad den officiella appen skriver för Stör ej av.
 - **Återgå till laddstationen vid** / **Återuppta efter laddning till** — 5–95% i steg om 5%; återupptagningsnivån ligger alltid över återgångsnivån.
 - **Tider** *(v2.12.0)* — **Fasta tider** = den Starttid och Sluttid du själv ställer in. **Sol & dagg (automatiskt)** = Toolkit
   räknar ut tiderna varje dag utifrån klipparens position och skriver dem till klipparen, så att de gäller även när

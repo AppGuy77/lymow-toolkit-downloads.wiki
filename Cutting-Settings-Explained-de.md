@@ -36,6 +36,11 @@ eigene Einstellung der Zone, auf dem Mäher gespeichert), **Global** (die Zone f
 anderen eigenen Einstellungen bleiben). Ohne Auswahl geht Speichern ohne Nachfrage an alle Zonen. Nur die Einstellungen, die du geändert hast,
 werden geschrieben, und die Antwort des Mähers wird zurückgelesen.
 
+**Was du änderst, bleibt so, wie du es eingestellt hast** *(v2.12.1)*: Das Panel aktualisiert sich oft — ein neuer Bericht
+vom Mäher, eine neue Auswahl — und übermalt dabei nie ein Steuerelement, das du gerade bearbeitest; die anderen
+Steuerelemente folgen weiter dem Mäher. Nur Speichern oder ein Neuladen der Seite lässt deine Änderung los. Ein Speichern
+für **Alle Zonen** wird Zone für Zone mit dem Mäher bestätigt, und das Panel zeigt den neuen Wert sofort an.
+
 **Mähen mit nicht gespeicherten Änderungen** *(v2.10.3)* fragt **Mit Änderungen mähen** (nur dieser Mähvorgang — deine gespeicherten Einstellungen
 kommen danach zurück), **Wie gespeichert mähen** (deine Änderungen bleiben ungespeichert), **In ausgewählten Zonen speichern & mähen** (nur bei ausgewählten
 Zonen) oder **In allen Zonen speichern & mähen**, und die letzte Zeile nennt die Zonen, die gemäht werden. Ein Speichern ändert nie, welche

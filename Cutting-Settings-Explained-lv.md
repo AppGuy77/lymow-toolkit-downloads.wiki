@@ -35,6 +35,11 @@ līdz jūs maināt šo iestatījumu). **↺ Lietot globālo** atgriež vienu atl
 pārējie savi iestatījumi paliek). Ja nekas nav izvēlēts, Saglabāt nosūta visām zonām, nejautājot. Tiek ierakstīti tikai jūsu mainītie iestatījumi,
 un pļaujmašīnas atbilde tiek nolasīta atpakaļ.
 
+**Tas, ko maināt, paliek tā, kā iestatījāt** *(v2.12.1)*: panelis bieži atjaunojas — jauns ziņojums no pļāvēja, jauna
+atlase — un tas nekad nepārraksta vadīklu, ko tieši rediģējat; pārējās vadīklas turpina sekot pļāvējam. Tikai Saglabāt
+vai lapas pārlādēšana atlaiž jūsu labojumu. **Visas zonas** saglabāšana tiek apstiprināta ar pļāvēju zonu pēc zonas, un panelis
+uzreiz rāda jauno vērtību.
+
 **Pļaušana ar nesaglabātām izmaiņām** *(v2.10.3)* jautā **Pļaut ar izmaiņām** (tikai šis pļāviens — jūsu saglabātie iestatījumi
 atgriežas pēc tā), **Pļaut kā saglabāts** (jūsu izmaiņas paliek nesaglabātas), **Saglabāt atlasītajām zonām un pļaut** (tikai ja zonas
 ir atlasītas) vai **Saglabāt visām zonām un pļaut**, un pēdējā rindā ir nosauktas zonas, kuras tiks pļautas. Saglabāšana nekad nemaina, kuras

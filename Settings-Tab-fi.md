@@ -175,18 +175,22 @@ kiinteää poikkeamaa UTC:stä ympäri vuoden: New York pysyy vyöhykkeessä UTC
 millä poikkeamalla se juuri nyt on, ja varoittaa, kun kiinteä poikkeama on ajautunut tunnin päähän alueesi
 kelloista.
 
-## 🔋 Lataa ja jatka (Älä häiritse) ✅
+## 🔋 Lataa ja jatka ✅
 
-Virallisen sovelluksen **Lataa ja jatka** Toolkitin omilla akkutasoilla. Se on oikea leikkurin asetus, joten
-myös virallinen sovellus näkee jokaisen muutoksen. Aloitusajan ja päättymisajan ulkopuoliset tunnit ovat virallisen
-sovelluksen **Älä häiritse** -ajat (sovellus näyttää ne toisin päin): silloin ei aloiteta yhtään leikkuuta — ei
-Toolkitista, sen aikatauluista eikä virallisesta sovelluksesta — olipa Lataa ja jatka päällä tai pois.
+Kaksi kytkintä, molemmat oikeita leikkurin asetuksia — myös virallinen sovellus näkee jokaisen muutoksen. Leikkuri noudattaa
+Älä häiritse -aikoja riippumatta siitä, onko Automaattinen lataa ja jatka päällä vai pois (virallinen sovellus tekee samoin),
+joten kumpikin kytkin on riippumaton *(v2.12.1)*.
 
-- **Lataa ja jatka** (kytkin) — päällä: leikkuri menee latausasemalle latautumaan paluutasollasi ja lähtee takaisin ulos
-  viimeistelemään leikkuun, kun akku saavuttaa jatkamistasosi. Pois: se leikkaa, kunnes akku on vähissä, ja jää latausasemalle.
-- **Aloitusaika / Päättymisaika** — leikkurin jatkamisaika paikallisessa ajassasi: latauksen jälkeen se lähtee takaisin ulos
-  vain näiden aikojen välillä, ja niiden ulkopuolella se odottaa seuraavaa alkamisaikaa. Ikkuna voi ylittää keskiyön (22:00–06:00);
-  00:00–23:59 tarkoittaa milloin tahansa.
+- **Automaattinen lataa ja jatka** (kytkin) — virallisen sovelluksen Lataa ja jatka -kytkin. Päällä: leikkuri menee latausasemalle
+  latautumaan paluutasollasi ja lähtee takaisin ulos viimeistelemään leikkuun, kun akku saavuttaa jatkamistasosi, Älä häiritse
+  -aikojen sallimissa rajoissa. Pois: se leikkaa, kunnes akku on vähissä, ja jää latausasemalle, eikä Toolkitkaan lähetä sitä
+  koskaan takaisin ulos.
+- **Älä häiritse** (kytkin) — virallisen sovelluksen Älä häiritse. Päällä: leikkuut voivat alkaa vain **Aloitusajan** ja
+  **Päättymisajan** välillä (paikallisessa ajassasi; sovellus näyttää samat ajat toisin päin) — niiden ulkopuolella ei aloiteta
+  yhtään leikkuuta, ei Toolkitista, sen aikatauluista eikä virallisesta sovelluksesta, ja leikkuri lähtee latauksen jälkeen
+  takaisin ulos vain niiden sisällä. Ajat voivat ylittää keskiyön (06:00–23:00 jättää ajan 23:00–06:00 rauhaan). Pois: leikkuut
+  voivat alkaa mihin aikaan tahansa — Toolkit kirjoittaa leikkuriin saman Aloitus- ja Päättymisajan, jonka virallinen sovellus
+  kirjoittaa, kun Älä häiritse on pois.
 - **Palaa latausasemalle, kun** / **Jatka, kun ladattu** — 5–95 % 5 %:n askelin; jatkamistaso on aina paluutason yläpuolella.
 - **Ajat** *(v2.12.0)* — **Kiinteät ajat** = Aloitusaika ja Päättymisaika sellaisina kuin olet ne asettanut. **Aurinko ja kaste (automaattinen)** =
   Toolkit laskee ajat joka päivä leikkurin sijainnista ja kirjoittaa ne leikkuriin, joten ne pysyvät voimassa myös

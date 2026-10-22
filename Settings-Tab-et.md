@@ -155,18 +155,20 @@ Määra see vöönd, kus su **niiduk** asub. See ei ole alati selle telefoni võ
 
 **Arvesta suveajaga** — jäta see **sisse** ja kell liigub aastaaegadega nii, nagu su piirkonnas kombeks, nii et 20:00 jääb 20:00-ks nii suvel kui talvel. Lülita see **välja** ja Toolkit hoiab terve aasta ühte ja sama nihet UTC suhtes: New York jääb UTC−05:00-le ka juulis. Paneel näitab, millisel nihkel see praegu on, ja hoiatab, kui fikseeritud nihe on su piirkonna kelladest tunni võrra eemale triivinud.
 
-## 🔋 Laadimine ja jätkamine (Mitte segada) ✅
+## 🔋 Laadimine ja jätkamine ✅
 
-Ametliku rakenduse **Laadimine ja jätkamine** koos Toolkiti enda akutasemetega. See on päris niidukiseade, seega
-näeb ametlik rakendus ka iga muudatust. Tunnid väljaspool vahemikku Algusaeg–Lõpuaeg on ametliku rakenduse **Mitte
-segada** tunnid (rakendus näitab neid vastupidi): siis ei alustata ühtegi niitmist — ei Toolkitist, selle
-ajakavadest ega ametlikust rakendusest — olenemata sellest, kas Laadimine ja jätkamine on sees või väljas.
+Kaks lülitit, mõlemad päris niidukiseaded — ametlik rakendus näeb samuti iga muudatust. Niiduk rakendab Mitte segada
+tunde olenemata sellest, kas Automaatne laadimine ja jätkamine on sees või väljas (ametlik rakendus teeb sama), seega on kumbki lüliti sõltumatu
+*(v2.12.1)*.
 
-- **Laadimine ja jätkamine** (lüliti) — sees: niiduk sõidab sinu naasmistasemel laadimisjaama laadima ja läheb
-  tagasi välja niitmist lõpetama, kui jõuab sinu jätkamistasemeni. Väljas: ta niidab, kuni aku on tühjenemas, ja jääb siis laadimisjaama.
-- **Algusaeg / Lõpuaeg** — niiduki jätkamisaeg sinu kohalikus ajas: pärast laadimist läheb ta tagasi välja ainult
-  nende vahel ja väljaspool neid ootab järgmist algust. Aken võib ületada keskööd (22:00 kuni 06:00);
-  00:00 kuni 23:59 tähendab ükskõik millal.
+- **Automaatne laadimine ja jätkamine** (lüliti) — ametliku rakenduse lüliti Laadimine ja jätkamine. Sees: niiduk sõidab sinu
+  naasmistasemel laadimisjaama laadima ja läheb tagasi välja niitmist lõpetama, kui jõuab sinu jätkamistasemeni, Mitte segada tundide sees.
+  Väljas: ta niidab, kuni aku on tühjenemas, ja jääb laadimisjaama, ning ka Toolkit ei saada teda kunagi tagasi välja.
+- **Mitte segada** (lüliti) — ametliku rakenduse Mitte segada. Sees: niitmised võivad alata ainult vahemikus **Algusaeg** kuni
+  **Lõpuaeg** (sinu kohalikus ajas; rakendus näitab samu tunde vastupidi) — väljaspool neid ei alustata ühtegi niitmist,
+  ei Toolkitist, selle ajakavadest ega ametlikust rakendusest, ja niiduk läheb pärast laadimist tagasi välja ainult nende sees. Tunnid
+  võivad ületada keskööd (06:00 kuni 23:00 jätab vaikseks 23:00–06:00). Väljas: niitmised võivad alata igal kellaajal — Toolkit
+  kirjutab niidukile sama Algusaja ja Lõpuaja, mille ametlik rakendus kirjutab, kui Mitte segada on väljas.
 - **Naase laadimisjaama tasemel** / **Jätka, kui laetud kuni** — 5–95% 5% sammuga; jätkamistase on alati naasmistasemest kõrgem.
 - **Tunnid** *(v2.12.0)* — **Fikseeritud ajad** = algusaeg ja lõpuaeg, nagu sina need määrasid. **Päike ja kaste (automaatne)** =
   Toolkit arvutab tunnid iga päev niiduki asukohast ja kirjutab need niidukisse, nii et need kehtivad ka suletud
