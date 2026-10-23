@@ -292,6 +292,15 @@ corredor** e **redesenhar um limite** conduzindo o robô com a imagem em direto 
 
 - Escolha o que criar e depois conduza. Uma nova área **guarda-se sozinha quando a sua forma fecha**; um **corredor** guarda-se quando chega
   à zona seguinte ou à estação; a edição de um **limite** termina com **Concluído**. Um rasto desenha-se no minimapa à medida que avança.
+- **Cada passo é a resposta do próprio robô** *(v2.13.1)*. Iniciar espera que o robô aceite a gravação. Concluído diz
+  se o robô **guardou** a forma ou a **recusou**, nas palavras da aplicação Lymow — por exemplo «esta alteração
+  tornaria inválido o corredor ligado» quando o limite que redesenhou tem um corredor — e uma forma recusada **fica aberta**
+  para poder continuar a conduzir e premir Concluído de novo, ou Cancelar. O registo de eventos mantém as mesmas linhas.
+- **A edição de um limite tem dois passos** *(v2.13.1)*: escolha a zona, **conduza o robô até ao limite existente**, prima
+  **Iniciar**, redesenhe o contorno, termine de volta no limite antigo e prima **Concluído**. O robô mede onde a sua condução
+  começa e termina em relação ao limite antigo, por isso comece e termine perto dele.
+- **Um corredor que leva à estação guarda-se sozinho** quando o robô chega à estação e a lê *(v2.13.1)*; o
+  Toolkit repara e fecha a gravação por si.
 - O robô tem de estar **na estação ou em espera**. **É feita primeiro uma cópia de segurança do mapa**, por isso pode restaurá-lo a partir de
   **[Mapas, zonas e cópias de segurança](Maps-Zones-and-Backups-pt)**.
 - **Renomear mostra o mesmo nome na aplicação oficial Lymow.** Uma zona que tenha renomeado num Toolkit mais antigo mostra o seu novo
@@ -299,7 +308,9 @@ corredor** e **redesenhar um limite** conduzindo o robô com a imagem em direto 
 - **Dividir uma zona mantém as suas definições de corte** nas duas metades; **combinar** duas zonas repõe o resultado nas suas
   definições globais.
 
-O botão Editar mapa desvanece-se com os outros controlos quando a câmara em ecrã inteiro está inativa, e afasta-se enquanto conduz.
+O botão Editar mapa desvanece-se com os outros controlos quando a câmara em ecrã inteiro está inativa, e afasta-se enquanto conduz. Enquanto
+uma gravação está aberta, a entrada nas Opções do Comando diz **A editar… (Concluído / Cancelar)** e abre-os; uma página que recarrega retoma
+a gravação *(v2.13.1)*.
 
 ## Conectividade ✅
 

@@ -281,6 +281,15 @@ corridoio** e di **ridisegnare un confine** guidando il robot con l'immagine dal
 
 - Scegli cosa creare, poi guida. Una nuova area **si salva da sola quando la sua forma si chiude**; un **corridoio** si salva quando raggiunge
   la zona successiva o la base; la modifica di un **confine** si conclude con **Fatto**. Mentre procedi, una traccia viene disegnata sulla minimappa.
+- **Ogni passo è la risposta del robot stesso** *(v2.13.1)*. Avvia aspetta che il robot accetti la registrazione. Fatto dice
+  se il robot ha **salvato** la forma o l'ha **rifiutata**, con le parole dell'app Lymow — per esempio «questa modifica
+  renderebbe non valido il corridoio collegato» quando il bordo che hai ridisegnato porta un corridoio — e una forma rifiutata **resta aperta**
+  così puoi continuare a guidare e premere di nuovo Fatto, oppure Annulla. Il registro eventi riporta le stesse righe.
+- **La modifica di un confine avviene in due passi** *(v2.13.1)*: scegli la zona, **guida il robot sul confine esistente**, premi
+  **Avvia**, ridisegna il bordo, concludi di nuovo sul vecchio confine, premi **Fatto**. Il robot misura dove la tua guida
+  inizia e finisce rispetto al vecchio confine, quindi parti e concludi vicino a esso.
+- **Un corridoio che porta alla base si salva da solo** quando il robot raggiunge e legge la base *(v2.13.1)*; il
+  Toolkit se ne accorge e chiude la registrazione per te.
 - Il robot deve essere **alla base o in attesa**. La mappa **viene prima sottoposta a backup**, così puoi ripristinarla da
   **[Mappe, zone e backup](Maps-Zones-and-Backups-it)**.
 - **La rinomina mostra lo stesso nome nell'app ufficiale Lymow.** Una zona che avevi rinominato in un Toolkit più vecchio mostra il suo nuovo
@@ -288,7 +297,9 @@ corridoio** e di **ridisegnare un confine** guidando il robot con l'immagine dal
 - **Dividere una zona ne mantiene le impostazioni di taglio** su entrambe le metà; **unire** due zone riporta il risultato alle tue
   impostazioni globali.
 
-Il pulsante Modifica mappa svanisce insieme agli altri comandi quando la telecamera a schermo intero è inattiva, e si sposta di lato mentre guidi.
+Il pulsante Modifica mappa svanisce insieme agli altri comandi quando la telecamera a schermo intero è inattiva, e si sposta di lato mentre guidi. Mentre
+una registrazione è aperta, la voce nelle Opzioni Controllo remoto riporta **Modifica… (Fatto / Annulla)** e le apre; una pagina che si ricarica riprende
+la registrazione *(v2.13.1)*.
 
 ## Connettività ✅
 

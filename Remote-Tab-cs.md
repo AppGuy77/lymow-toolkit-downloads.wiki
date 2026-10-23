@@ -274,6 +274,15 @@ průchod** a **překreslit hranici** tak, že sekačku řídíte pomocí živéh
 
 - Vyberte, co chcete vytvořit, a pak řiďte. Nová plocha **se uloží sama, jakmile se její tvar uzavře**; **průchod** se uloží,
   jakmile dosáhne další zóny nebo stanice; úprava **hranice** se dokončí tlačítkem **Hotovo**. Při jízdě se na minimapě kreslí stopa.
+- **Každý krok je vlastní odpověď sekačky** *(v2.13.1)*. Spustit čeká, až sekačka záznam přijme. Hotovo řekne,
+  zda sekačka tvar **uložila**, nebo ho **odmítla**, slovy aplikace Lymow — například „tato změna by
+  zneplatnila připojený průchod“, když hrana, kterou jste překreslili, nese průchod — a odmítnutý tvar **zůstane otevřený**,
+  takže můžete jet dál a znovu stisknout Hotovo, nebo Zrušit. Protokol událostí uchovává stejné řádky.
+- **Úprava hranice má dva kroky** *(v2.13.1)*: vyberte zónu, **dojeďte sekačkou na stávající hranici**, stiskněte
+  **Spustit**, překreslete hranu, skončete zpět na staré hranici a stiskněte **Hotovo**. Sekačka měří, kde vaše jízda
+  začíná a končí vůči staré hranici, takže začněte i skončete blízko ní.
+- **Průchod, který vede do stanice, se uloží sám**, jakmile sekačka dojede ke stanici a přečte ji *(v2.13.1)*;
+  Toolkit si toho všimne a záznam za vás uzavře.
 - Sekačka musí být **ve stanici nebo čekat**. Mapa se **nejprve zálohuje**, takže ji můžete obnovit z
   **[Mapy, zóny a zálohy](Maps-Zones-and-Backups-cs)**.
 - **Přejmenování zobrazí stejný název v oficiální aplikaci Lymow.** Zóna, kterou jste přejmenovali ve starší verzi Toolkitu, zobrazí v aplikaci svůj nový
@@ -281,7 +290,9 @@ průchod** a **překreslit hranici** tak, že sekačku řídíte pomocí živéh
 - **Rozdělení zóny zachová její nastavení sekání** na obou polovinách; **sloučení** dvou zón vrátí výsledek na vaše
   globální nastavení.
 
-Tlačítko Upravit mapu se ztlumí spolu s ostatními ovládacími prvky, když je celoobrazovková kamera nečinná, a během jízdy ustoupí stranou.
+Tlačítko Upravit mapu se ztlumí spolu s ostatními ovládacími prvky, když je celoobrazovková kamera nečinná, a během jízdy ustoupí stranou. Dokud
+je záznam otevřený, zní položka v Možnostech ovládání **Úprava… (Hotovo / Zrušit)** a otevře je; stránka, která se znovu načte,
+záznam zase převezme *(v2.13.1)*.
 
 ## Připojení ✅
 

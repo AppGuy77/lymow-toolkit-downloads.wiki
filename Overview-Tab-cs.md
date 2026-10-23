@@ -256,6 +256,15 @@ uplatnily, je načte zpět ze sekačky. Když se zobrazuje zobrazení **Tabulka*
 ustoupí — jeho čtyři nastavení jsou prvními sloupci tabulky — a mapa s tabulkou zaberou celou šířku; vrátí se,
 jakmile přepnete na Formulář nebo panel zavřete.
 
+### Jen toto sekání *(v2.13.1)* ✅
+
+Dokud probíhá sekání, je nahoře v Nastavení sekačky panel **Jen toto sekání**: **Výška sekání**, **Rychlost nožů**
+a **Rychlost sekání** pro právě běžící sekání — pro každou zónu v něm — aniž by se sáhlo na vaše uložená nastavení zón. Jsou to
+nastavení „probíhající úlohy“ z oficiální aplikace. Stiskněte **Použít pro toto sekání**: pokud sekačka seká, Toolkit
+**ji pozastaví, provede změnu a pokračuje**; pokud je už pozastavená, změna se použije a sekačka **zůstane pozastavená**, dokud
+ji sami nenecháte pokračovat, až budete připraveni. Panel řekne, zda sekačka změnu **přijala, nebo odmítla** — rozhoduje sekačka,
+Toolkit nikdy neřekne jen „odesláno“. U sekačky zastavené kvůli poruše je třeba poruchu nejprve vymazat.
+
 ## Nastavení sekání ✂️
 
 Rámeček **Sekání a plánování** — pod mapou na širokém displeji, na telefonu za Nastavením sekačky —

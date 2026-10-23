@@ -261,6 +261,15 @@ robô antes de dizer que foram aplicados. Enquanto a vista **Tabela** das Defini
 afasta-se — as suas quatro definições são as primeiras colunas da tabela — e o mapa e a tabela ocupam toda a largura;
 volta quando muda para Formulário ou fecha o painel.
 
+### Só este corte *(v2.13.1)* ✅
+
+Enquanto um corte está em curso, um painel **Só este corte** fica no topo das Definições do robô: **Altura de corte**, **Velocidade das lâminas**
+e **Velocidade de corte** para o corte que está a decorrer — todas as zonas dele — sem tocar nas definições de zona que tem guardadas. São
+as definições de «tarefa em curso» da aplicação oficial. Prima **Aplicar a este corte**: se o robô estiver a cortar, o Toolkit
+**pausa-o, faz a alteração e retoma**; se já estiver em pausa, a alteração é aplicada e ele **fica em pausa** para que
+o retome quando estiver pronto. O painel diz se o robô **aceitou ou recusou** a alteração — é o robô que decide,
+o Toolkit nunca diz apenas «enviado». Um robô parado por uma falha tem de ser limpo primeiro.
+
 ## Definições de corte ✂️
 
 A caixa **Corte e agendamento** — por baixo do mapa num ecrã largo, depois das definições do robô num telemóvel —

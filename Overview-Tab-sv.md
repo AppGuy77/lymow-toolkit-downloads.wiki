@@ -255,6 +255,15 @@ klipparen innan den säger att de tog. Medan **Tabell**-vyn i Klippinställninga
 åt sidan — dess fyra inställningar är tabellens första kolumner — och kartan och tabellen tar hela bredden; den
 kommer tillbaka när du byter till Formulär eller stänger panelen.
 
+### Bara den här klippningen *(v2.13.1)* ✅
+
+Medan en klippning pågår sitter en panel **Bara den här klippningen** överst i Klipparinställningar: **Klipphöjd**, **Knivhastighet**
+och **Klipphastighet** för den klippning som körs — varje zon i den — utan att röra dina sparade zoninställningar. Det är
+den officiella appens inställningar för ”pågående uppdrag”. Tryck på **Tillämpa på den här klippningen**: om klipparen klipper
+**pausar Toolkit den, gör ändringen och återupptar**; om den redan är pausad tillämpas ändringen och den **förblir pausad** tills
+du återupptar när du är redo. Panelen säger om klipparen **godtog eller nekade** ändringen — klipparen bestämmer,
+Toolkit säger aldrig bara ”skickat”. En klippare som stannat på ett fel måste kvitteras först.
+
 ## Klippinställningar ✂️
 
 Rutan **Klippning & schemaläggning** — under kartan på en bred skärm, efter Klipparinställningar på en telefon —

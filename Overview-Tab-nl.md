@@ -256,6 +256,15 @@ de maaier voordat het zegt dat ze zijn overgenomen. Zolang de **Tabel**-weergave
 opzij — haar vier instellingen zijn de eerste kolommen van de tabel — en nemen de kaart en de tabel de volle breedte; ze
 komt terug zodra je naar Formulier wisselt of het paneel sluit.
 
+### Alleen deze maaibeurt *(v2.13.1)* ✅
+
+Terwijl een maaibeurt bezig is, staat bovenaan Maaierinstellingen een vak **Alleen deze maaibeurt**: **Maaihoogte**, **Messnelheid**
+en **Maaisnelheid** voor de maaibeurt die loopt — elke zone erin — zonder je opgeslagen zone-instellingen aan te raken. Het zijn
+de instellingen „taak in uitvoering” van de officiële app. Druk op **Toepassen op deze maaibeurt**: is de maaier aan het maaien, dan
+**pauzeert de Toolkit hem, voert de wijziging door en hervat**; is hij al gepauzeerd, dan wordt de wijziging doorgevoerd en **blijft hij gepauzeerd**
+tot jij hem hervat wanneer je er klaar voor bent. Het vak zegt of de maaier de wijziging **heeft geaccepteerd of geweigerd** — de maaier beslist,
+de Toolkit zegt nooit zomaar „verzonden”. Een maaier die op een storing is gestopt, moet eerst worden gewist.
+
 ## Maai-instellingen ✂️
 
 Het vak **Maaien & plannen** — onder de kaart op een breed scherm, na Maaierinstellingen op een telefoon —

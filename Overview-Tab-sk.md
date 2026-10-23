@@ -257,6 +257,15 @@ načíta späť z kosačky. Kým sa zobrazuje zobrazenie **Tabuľka** v Nastaven
 ustúpi — jeho štyri nastavenia sú prvými stĺpcami tabuľky — a mapa s tabuľkou zaberú celú šírku; vráti sa,
 keď prepnete na Formulár alebo panel zavriete.
 
+### Len toto kosenie *(v2.13.1)* ✅
+
+Kým prebieha kosenie, v hornej časti Nastavení kosačky sedí panel **Len toto kosenie**: **Výška kosenia**, **Rýchlosť nožov**
+a **Rýchlosť kosenia** pre kosenie, ktoré práve beží — pre každú zónu v ňom — bez zásahu do vašich uložených nastavení zón. Sú to
+nastavenia „prebiehajúcej úlohy“ z oficiálnej aplikácie. Stlačte **Použiť na toto kosenie**: ak kosačka kosí, Toolkit
+**ju pozastaví, vykoná zmenu a pokračuje**; ak je už pozastavená, zmena sa použije a kosačka **zostane pozastavená**, kým
+v nej nebudete chcieť pokračovať vy. Panel oznámi, či kosačka zmenu **prijala alebo odmietla** — rozhoduje kosačka,
+Toolkit nikdy nepovie len „odoslané“. Kosačku zastavenú pre chybu treba najprv vymazať.
+
 ## Nastavenia kosenia ✂️
 
 Box **Kosenie a plánovanie** — pod mapou na širokej obrazovke, na telefóne za Nastaveniami kosačky —

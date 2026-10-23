@@ -188,6 +188,15 @@ Iga oluline toiming (Alusta, Tühista, Laadimisjaama) küsib enne kiiret kinnitu
 
 Neli seadet, millega iga niitmine niidetakse, asuvad laial ekraanil omaette veerus **kaardist paremal** (telefonis selle all): **Lõikekõrgus**, **Terade kiirus** (Eco / Standard / Power / Turbo nelja nupuna), **Niitmiskiirus** ja **Radade vahe**. **Salvesta** küsib **Valitud tsoonid** või **Kõik tsoonid**, kui tsoonid on valitud; kui midagi pole valitud, salvestab see kõigisse tsoonidesse *(v2.10.3)*. Enne kui ta ütleb, et väärtused rakendusid, loeb ta need niidukilt tagasi. Kuni Niitmise seadete **Tabeli** vaade on näha *(v2.13)*, astub see veerg kõrvale — selle neli seadet on tabeli esimesed veerud — ja kaart ning tabel võtavad kogu laiuse; veerg tuleb tagasi, kui lülitud Vormile või sulged paneeli.
 
+### Ainult see niitmine *(v2.13.1)* ✅
+
+Kui niitmine on pooleli, asub Niiduki seadete ülaosas paneel **Ainult see niitmine**: **Lõikekõrgus**, **Terade kiirus**
+ja **Niitmiskiirus** käimasoleva niitmise jaoks — selle iga tsooni jaoks — puutumata sinu salvestatud tsooniseadeid. Need on
+ametliku rakenduse „pooleli oleva töö“ seaded. Vajuta **Rakenda sellele niitmisele**: kui niiduk niidab, Toolkit
+**paneb ta pausile, teeb muudatuse ja jätkab**; kui ta on juba pausil, muudatus rakendub ja ta **jääb pausile**, kuni
+sa ise jätkad, kui oled valmis. Paneel ütleb, kas niiduk muudatuse **vastu võttis või tagasi lükkas** — otsustab niiduk,
+Toolkit ei ütle kunagi lihtsalt „saadetud“. Rikke tõttu peatunud niidukil tuleb rike kõigepealt kustutada.
+
 ## Niitmise seaded ✂️
 
 Kast **Niitmine ja ajastamine** — laial ekraanil kaardi all, telefonis pärast Niiduki seadeid —

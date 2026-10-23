@@ -257,6 +257,15 @@ nolasa atpakaļ no pļāvēja. Kamēr redzams Pļaušanas iestatījumu skats **T
 tās četri iestatījumi ir tabulas pirmās kolonnas — un karte un tabula aizņem visu platumu; tā atgriežas, kad pārslēdzaties
 uz Formu vai aizverat paneli.
 
+### Tikai šī pļaušana *(v2.13.1)* ✅
+
+Kamēr notiek pļaušana, Pļāvēja iestatījumu augšpusē atrodas panelis **Tikai šī pļaušana**: **Pļaušanas augstums**, **Asmeņu ātrums**
+un **Pļaušanas ātrums** pļaušanai, kas notiek pašlaik — visām tās zonām —, neaiztiekot jūsu saglabātos zonu iestatījumus. Tie ir
+oficiālās lietotnes iestatījumi «uzdevums norisē». Nospiediet **Lietot šai pļaušanai**: ja pļāvējs pļauj, Toolkit
+**to pauzē, veic izmaiņu un turpina**; ja tas jau ir pauzē, izmaiņa tiek piemērota un tas **paliek pauzē**, lai jūs
+to turpinātu, kad esat gatavs. Panelis pasaka, vai pļāvējs izmaiņu **pieņēma vai noraidīja** — lemj pļāvējs,
+Toolkit nekad nesaka vienkārši «nosūtīts». Pļāvējam, kas apstājies kļūmes dēļ, kļūme vispirms jānotīra.
+
 ## Pļaušanas iestatījumi ✂️
 
 Lodziņš **Pļaušana un plānošana** — zem kartes platā ekrānā, pēc Pļāvēja iestatījumiem tālrunī —

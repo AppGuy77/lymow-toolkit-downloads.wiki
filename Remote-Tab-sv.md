@@ -296,6 +296,15 @@ passage** och **rita om en gräns** genom att köra klipparen med livebilden och
 
 - Välj vad du vill skapa och kör sedan. Ett nytt område **sparar sig självt när dess form sluts**; en **passage** sparas när den
   når nästa zon eller laddstationen; en **gräns**redigering avslutas med **Klart**. Ett spår ritas på minikartan medan du kör.
+- **Varje steg är klipparens eget svar** *(v2.13.1)*. Starta väntar på att klipparen godtar inspelningen. Klart säger
+  om klipparen **sparade** formen eller **nekade** den, med Lymow-appens egna ord — till exempel ”den här ändringen skulle
+  göra den anslutna passagen ogiltig” när kanten du ritade om bär en passage — och en nekad form **förblir öppen**
+  så att du kan köra vidare och trycka på Klart igen, eller Avbryt. Händelseloggen behåller samma rader.
+- **En gränsändring är två steg** *(v2.13.1)*: välj zonen, **kör klipparen till den befintliga gränsen**, tryck på
+  **Starta**, rita om kanten, avsluta tillbaka på den gamla gränsen, tryck på **Klart**. Klipparen mäter var din körning
+  börjar och slutar mot den gamla gränsen, så börja och avsluta nära den.
+- **En passage som leder till laddstationen sparar sig själv** när klipparen når och läser av laddstationen *(v2.13.1)*;
+  Toolkit märker det och stänger inspelningen åt dig.
 - Klipparen måste vara **dockad eller i väntläge**. Kartan **säkerhetskopieras först**, så att du kan återställa den från
   **[Kartor, zoner och säkerhetskopior](Maps-Zones-and-Backups-sv)**.
 - **Namnbyte visar samma namn i den officiella Lymow-appen.** En zon som du bytt namn på i en äldre Toolkit visar sitt nya
@@ -303,7 +312,9 @@ passage** och **rita om en gräns** genom att köra klipparen med livebilden och
 - **Att dela en zon behåller dess klippinställningar** på båda halvorna; **att slå ihop** två zoner återställer resultatet till
   dina globala inställningar.
 
-Knappen Redigera karta tonas bort tillsammans med de andra reglagen när helskärmskameran är inaktiv, och går åt sidan medan du kör.
+Knappen Redigera karta tonas bort tillsammans med de andra reglagen när helskärmskameran är inaktiv, och går åt sidan medan du kör. Medan
+en inspelning är öppen står det **Redigerar… (Klart / Avbryt)** på posten i Fjärrstyrningsalternativ, och den öppnar dem; en sida som laddas om tar
+upp inspelningen igen *(v2.13.1)*.
 
 ## Anslutningar ✅
 

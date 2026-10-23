@@ -256,6 +256,15 @@ robot antes de decir que se han aplicado. Mientras se muestra la vista **Tabla**
 se aparta — sus cuatro ajustes son las primeras columnas de la tabla — y el mapa y la tabla ocupan todo el ancho; vuelve
 cuando cambias a Formulario o cierras el panel.
 
+### Solo este corte *(v2.13.1)* ✅
+
+Mientras hay un corte en marcha, un panel **Solo este corte** aparece en la parte superior de Ajustes del robot: **Altura de corte**, **Velocidad de las cuchillas**
+y **Velocidad de corte** para el corte que se está ejecutando — todas sus zonas — sin tocar los ajustes de zona que tienes guardados. Son
+los ajustes de «tarea en curso» de la aplicación oficial. Pulsa **Aplicar a este corte**: si el robot está cortando, el Toolkit
+**lo pausa, hace el cambio y lo reanuda**; si ya está en pausa, el cambio se aplica y **sigue en pausa** hasta que
+lo reanudes cuando estés listo. El panel dice si el robot **aceptó o rechazó** el cambio — decide el robot,
+el Toolkit nunca se limita a decir «enviado». Un robot detenido por un error debe borrarse primero.
+
 ## Ajustes de corte ✂️
 
 El recuadro **Corte y programación** — bajo el mapa en una pantalla ancha, después de Ajustes del robot en un móvil —

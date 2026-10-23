@@ -275,6 +275,15 @@ doorgang maken** en **een grens opnieuw tekenen** door de maaier te besturen met
 
 - Kies wat je wilt maken en rijd dan. Een nieuw gebied **slaat zichzelf op zodra zijn vorm sluit**; een **doorgang** slaat op zodra hij
   de volgende zone of het laadstation bereikt; een **grens**bewerking rond je af met **Klaar**. Terwijl je rijdt, wordt er een spoor op de minikaart getekend.
+- **Elke stap is het eigen antwoord van de maaier** *(v2.13.1)*. Start wacht tot de maaier de opname accepteert. Klaar zegt
+  of de maaier de vorm **heeft opgeslagen** of **geweigerd**, in de woorden van de Lymow-app — bijvoorbeeld „deze wijziging zou
+  de aangesloten doorgang ongeldig maken” wanneer de rand die je opnieuw tekende een doorgang draagt — en een geweigerde vorm **blijft open**,
+  zodat je verder kunt rijden en nogmaals op Klaar kunt drukken, of op Annuleren. Het gebeurtenislogboek houdt dezelfde regels bij.
+- **Een grensbewerking bestaat uit twee stappen** *(v2.13.1)*: kies de zone, **rijd de maaier op de bestaande grens**, druk op
+  **Start**, teken de rand opnieuw, eindig weer op de oude grens en druk op **Klaar**. De maaier meet waar je rit begint
+  en eindigt ten opzichte van de oude grens, dus begin en eindig er dicht bij.
+- **Een doorgang die naar het laadstation leidt, slaat zichzelf op** zodra de maaier het laadstation bereikt en uitleest *(v2.13.1)*; de
+  Toolkit merkt dat en sluit de opname voor je af.
 - De maaier moet **in het laadstation staan of wachten**. De kaart wordt **eerst geback-upt**, zodat je hem kunt herstellen vanuit
   **[Kaarten, zones en back-ups](Maps-Zones-and-Backups-nl)**.
 - **Bij hernoemen verschijnt dezelfde naam in de officiële Lymow-app.** Een zone die je in een oudere Toolkit had hernoemd, toont zijn nieuwe
@@ -282,7 +291,9 @@ doorgang maken** en **een grens opnieuw tekenen** door de maaier te besturen met
 - **Bij het splitsen van een zone blijven de maai-instellingen behouden** op beide helften; **samenvoegen** van twee zones zet het resultaat terug op je
   globale instellingen.
 
-De knop Kaart bewerken vervaagt samen met de andere bediening wanneer de camera op volledig scherm inactief is, en gaat opzij terwijl je rijdt.
+De knop Kaart bewerken vervaagt samen met de andere bediening wanneer de camera op volledig scherm inactief is, en gaat opzij terwijl je rijdt. Zolang
+een opname open is, luidt de optie in de Afstandsbedieningsopties **Bewerken… (Klaar / Annuleren)** en opent ze die; een pagina die herlaadt, pakt
+de opname weer op *(v2.13.1)*.
 
 ## Verbindingen ✅
 

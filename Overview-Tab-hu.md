@@ -194,6 +194,15 @@ fűnyíróról, mielőtt sikeresnek jelentené. Amíg a Nyírási beállítások
 félreáll — négy beállítása a táblázat első oszlopa —, a térkép és a táblázat pedig a teljes szélességet elfoglalja;
 visszatér, amikor Űrlapra vált, vagy bezárja a panelt.
 
+### Csak ez a nyírás *(v2.13.1)* ✅
+
+Amíg egy nyírás folyamatban van, a Fűnyíró beállításai tetején egy **Csak ez a nyírás** panel ül: **Vágásmagasság**, **Késsebesség**
+és **Nyírási sebesség** az éppen futó nyíráshoz — annak minden zónájára — anélkül, hogy a mentett zónabeállításaihoz hozzányúlna. Ez
+a hivatalos alkalmazás „folyamatban lévő feladat” beállításainak felel meg. Nyomja meg az **Alkalmazás erre a nyírásra** gombot: ha a fűnyíró éppen nyír, a Toolkit
+**szünetelteti, elvégzi a módosítást, majd folytatja**; ha már szünetel, a módosítás érvénybe lép, és a fűnyíró **szünetben marad**, amíg
+Ön készen nem áll a folytatásra. A panel megmondja, hogy a fűnyíró **elfogadta vagy elutasította** a módosítást — a fűnyíró dönt,
+a Toolkit soha nem mondja csak azt, hogy „elküldve”. A hiba miatt megállt fűnyíró hibáját előbb törölni kell.
+
 ## Nyírási beállítások ✂️
 
 A **Vágás és ütemezés** doboz — széles képernyőn a térkép alatt, telefonon a Fűnyíró beállításai után —

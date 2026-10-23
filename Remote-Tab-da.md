@@ -282,6 +282,15 @@ kanal** og **gentegne en grænse** ved at køre plæneklipperen med livebilledet
 
 - Vælg hvad du vil lave, og kør så. Et nyt område **gemmer sig selv, når dets form lukker**; en **kanal** gemmes, når den når
   den næste zone eller ladestationen; en redigering af en **grænse** afsluttes med **Færdig**. Et spor tegnes på minikortet, mens du kører.
+- **Hvert trin er plæneklipperens eget svar** *(v2.13.1)*. Start venter på, at plæneklipperen accepterer optagelsen. Færdig siger,
+  om plæneklipperen **gemte** formen eller **afviste** den, med Lymow-appens ord — for eksempel "denne ændring ville
+  gøre den tilsluttede kanal ugyldig", når den kant, du gentegnede, bærer en kanal — og en afvist form **forbliver åben**,
+  så du kan køre videre og trykke på Færdig igen, eller Annuller. Hændelsesloggen fører de samme linjer.
+- **En grænseredigering er to trin** *(v2.13.1)*: vælg zonen, **kør plæneklipperen ud på den eksisterende grænse**, tryk på
+  **Start**, gentegn kanten, slut tilbage på den gamle grænse, tryk på **Færdig**. Plæneklipperen måler, hvor din kørsel
+  starter og slutter, mod den gamle grænse, så start og slut tæt på den.
+- **En kanal, der fører til ladestationen, gemmer sig selv**, når plæneklipperen når og aflæser ladestationen *(v2.13.1)*;
+  Toolkittet opdager det og lukker optagelsen for dig.
 - Plæneklipperen skal være **dokket eller venter**. Kortet **sikkerhedskopieres først**, så du kan gendanne det fra
   **[Kort, zoner og sikkerhedskopier](Maps-Zones-and-Backups-da)**.
 - **Omdøbning viser det samme navn i den officielle Lymow-app.** En zone, du havde omdøbt i et ældre Toolkit, viser sit nye
@@ -289,7 +298,9 @@ kanal** og **gentegne en grænse** ved at køre plæneklipperen med livebilledet
 - **Opdeling af en zone beholder dens klippeindstillinger** på begge halvdele; **sammenlægning** af to zoner nulstiller resultatet til dine
   globale indstillinger.
 
-Rediger kort-knappen toner ud sammen med de andre betjeningselementer, når kameraet i fuld skærm er inaktivt, og træder til side, mens du kører.
+Rediger kort-knappen toner ud sammen med de andre betjeningselementer, når kameraet i fuld skærm er inaktivt, og træder til side, mens du kører. Mens
+en optagelse er åben, står der **Redigerer… (Færdig / Annuller)** på indgangen i Fjernstyringsindstillinger, og den åbner dem; en side, der genindlæses, samler
+optagelsen op igen *(v2.13.1)*.
 
 ## Forbindelse ✅
 

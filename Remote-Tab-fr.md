@@ -294,6 +294,15 @@ et de **redessiner un contour** en pilotant la tondeuse avec l'image en direct e
 - Choisissez ce que vous voulez créer, puis pilotez. Une nouvelle surface **s'enregistre d'elle-même quand sa forme se
   referme** ; un **passage** s'enregistre quand il atteint la zone suivante ou la station ; la modification d'un
   **contour** se termine avec **Terminé**. Une trace se dessine sur la mini-carte au fur et à mesure.
+- **Chaque étape est la réponse de la tondeuse elle-même** *(v2.13.1)*. Démarrer attend que la tondeuse accepte l'enregistrement. Terminé indique
+  si la tondeuse a **enregistré** la forme ou l'a **refusée**, dans les termes de l'application Lymow — par exemple « cette modification
+  rendrait le passage connecté invalide » quand le bord que vous avez redessiné porte un passage — et une forme refusée **reste ouverte**
+  pour que vous puissiez continuer à piloter et appuyer de nouveau sur Terminé, ou sur Annuler. Le journal des événements garde les mêmes lignes.
+- **La modification d'un contour se fait en deux étapes** *(v2.13.1)* : choisissez la zone, **conduisez la tondeuse sur le contour existant**, appuyez sur
+  **Démarrer**, redessinez le bord, revenez terminer sur l'ancien contour, appuyez sur **Terminé**. La tondeuse mesure où votre trajet
+  commence et se termine par rapport à l'ancien contour, donc commencez et terminez tout près de lui.
+- **Un passage qui mène à la station s'enregistre de lui-même** quand la tondeuse atteint et lit la station *(v2.13.1)* ; le
+  Toolkit s'en aperçoit et ferme l'enregistrement pour vous.
 - La tondeuse doit être **à la station ou en attente**. La carte est **d'abord sauvegardée**, vous pouvez donc la
   restaurer depuis **[Cartes, zones et sauvegardes](Maps-Zones-and-Backups-fr)**.
 - **Renommer affiche le même nom dans l'application officielle Lymow.** Une zone que vous aviez renommée dans une
@@ -301,7 +310,9 @@ et de **redessiner un contour** en pilotant la tondeuse avec l'image en direct e
 - **Diviser une zone conserve ses réglages de coupe** sur les deux moitiés ; **fusionner** deux zones réinitialise le
   résultat à vos réglages globaux.
 
-Le bouton Modifier la carte s'estompe avec les autres commandes quand la caméra plein écran est inactive, et s'écarte pendant que vous pilotez.
+Le bouton Modifier la carte s'estompe avec les autres commandes quand la caméra plein écran est inactive, et s'écarte pendant que vous pilotez. Tant
+qu'un enregistrement est ouvert, l'entrée des Options de la télécommande affiche **Modification… (Terminé / Annuler)** et les ouvre ; une page qui se recharge reprend
+l'enregistrement là où il en était *(v2.13.1)*.
 
 ## Connectivité ✅
 

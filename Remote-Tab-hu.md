@@ -256,13 +256,24 @@ beállítással kapcsolhatja be vagy ki), valamint a **Távirányító beállít
 
 - Válassza ki, mit szeretne létrehozni, majd vezessen. Egy új terület **magától elmentődik, amikor az alakzata bezárul**; egy **átjáró** akkor mentődik,
   amikor eléri a következő zónát vagy a töltőállomást; egy **határvonal**-szerkesztést a **Kész** gombbal fejez be. Menet közben nyomvonal rajzolódik a minitérképre.
+- **Minden lépés a fűnyíró saját válasza** *(v2.13.1)*. Az Indítás megvárja, hogy a fűnyíró elfogadja a rögzítést. A Kész megmondja,
+  hogy a fűnyíró **elmentette** vagy **elutasította** az alakzatot, a Lymow-alkalmazás szavaival — például „ez a módosítás
+  érvénytelenné tenné a csatlakozó átjárót”, ha az újrarajzolt szél átjárót hordoz —, és az elutasított alakzat **nyitva marad**,
+  így tovább vezethet, és újra megnyomhatja a Kész gombot, vagy a Mégse gombot. Az eseménynapló ugyanezeket a sorokat őrzi meg.
+- **A határvonal szerkesztése két lépés** *(v2.13.1)*: válassza ki a zónát, **vezesse a fűnyírót a meglévő határvonalra**, nyomja meg az
+  **Indítás** gombot, rajzolja újra a szélét, fejezze be ismét a régi határvonalon, és nyomja meg a **Kész** gombot. A fűnyíró a régi határvonalhoz méri,
+  hol kezdődik és hol ér véget a vezetése, ezért induljon és fejezze be annak közelében.
+- **A töltőállomáshoz vezető átjáró magától elmentődik**, amikor a fűnyíró eléri és beolvassa a töltőállomást *(v2.13.1)*; a
+  Toolkit ezt észleli, és bezárja Ön helyett a rögzítést.
 - A fűnyírónak **dokkolva vagy várakozó állapotban** kell lennie. A térkép **előbb mentésre kerül**, így visszaállíthatja a
   **[Térképek, zónák és mentések](Maps-Zones-and-Backups-hu)** oldalról.
 - **Az átnevezés ugyanazt a nevet jeleníti meg a hivatalos Lymow-alkalmazásban.** Egy zóna, amelyet egy régebbi Toolkitben nevezett át, akkor jeleníti meg
   az új nevét az alkalmazásban, ha még egyszer átnevezi.
 - **Egy zóna felosztása megtartja a nyírási beállításait** mindkét félen; két zóna **egyesítése** visszaállítja az eredményt a globális beállításokra.
 
-A Térkép szerkesztése gomb a többi vezérlővel együtt elhalványul, amikor a teljes képernyős kamera tétlen, és félreáll, amíg vezet.
+A Térkép szerkesztése gomb a többi vezérlővel együtt elhalványul, amikor a teljes képernyős kamera tétlen, és félreáll, amíg vezet. Amíg
+egy rögzítés nyitva van, a Távirányító beállításai bejegyzése **Szerkesztés… (Kész / Mégse)** feliratot mutat, és megnyitja őket; az újratöltött oldal
+újra felveszi a rögzítést *(v2.13.1)*.
 
 ## Kapcsolat ✅
 

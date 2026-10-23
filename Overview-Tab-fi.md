@@ -259,6 +259,15 @@ leikkurilta, ennen kuin se sanoo niiden menneen perille. Kun Leikkuuasetusten **
 väistyy — sen neljä asetusta ovat taulukon ensimmäiset sarakkeet — ja kartta sekä taulukko saavat koko leveyden; se
 palaa, kun vaihdat Lomakkeeseen tai suljet paneelin.
 
+### Vain tämä leikkuu *(v2.13.1)* ✅
+
+Kun leikkuu on käynnissä, Leikkurin asetusten yläreunassa on **Vain tämä leikkuu** -paneeli: **Leikkuukorkeus**, **Terien nopeus**
+ja **Leikkuunopeus** käynnissä olevalle leikkuulle — sen jokaiselle alueelle — koskematta tallennettuihin alueasetuksiisi. Se on
+virallisen sovelluksen ”tehtävä käynnissä” -asetukset. Paina **Käytä tähän leikkuuseen**: jos leikkuri leikkaa, Toolkit
+**keskeyttää sen, tekee muutoksen ja jatkaa**; jos se on jo keskeytettynä, muutos tulee voimaan ja leikkuri **pysyy keskeytettynä**, kunnes
+jatkat sitä itse, kun olet valmis. Paneeli kertoo, **hyväksyikö vai hylkäsikö** leikkuri muutoksen — leikkuri päättää,
+Toolkit ei koskaan sano pelkkää ”lähetetty”. Vikaan pysähtynyt leikkuri on ensin kuitattava.
+
 ## Leikkuuasetukset ✂️
 
 **Leikkuu ja ajastus** -ruutu — kartan alla leveällä näytöllä, Leikkurin asetusten jälkeen puhelimella —

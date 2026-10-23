@@ -278,11 +278,22 @@ kui sa juhtkangi lükkad. See ei ole niitmiskiirus — see määratakse tsoonip�
 Saad muuta niiduki kaarti pilve kaudu — ilma Bluetoothiga ühendatud telefonita ja niiduki kõrval seismata. Kaugjuhtimise vahelehel saad **tsoone ümber nimetada, kustutada, ühendada ja jagada**. Kaameral olev nupp **Muuda kaarti** (lülita see sisse või välja valikuga **Näita kaamerapildil**) ja sama kirje **Kaugjuhtimise valikutes** lasevad sul ka **luua uue tsooni, keeluala või koridori** ning **piiri uuesti joonistada**, juhtides niidukit otsepildi ja juhtkangiga:
 
 - Vali, mida luua, ja seejärel juhi. Uus ala **salvestab end ise, kui selle kuju sulgub**; **koridor** salvestub, kui jõuab järgmise tsooni või laadimisjaamani; **piiri** muutmine lõpetatakse nupuga **Valmis**. Liikudes joonistub minikaardile jälg.
+- **Iga samm on niiduki enda vastus** *(v2.13.1)*. Alusta ootab, kuni niiduk salvestamise vastu võtab. Valmis ütleb,
+  kas niiduk kujundi **salvestas** või **tagasi lükkas**, Lymow rakenduse sõnadega — näiteks „see muudatus
+  muudaks ühendatud koridori kehtetuks“, kui ümber joonistatud serval on koridor — ja tagasi lükatud kujund **jääb avatuks**,
+  nii et saad edasi sõita ja uuesti Valmis vajutada või Tühista. Sündmuste logi hoiab samu ridu.
+- **Piiri muutmine käib kahes sammus** *(v2.13.1)*: vali tsoon, **sõida niiduk olemasolevale piirile**, vajuta
+  **Alusta**, joonista serv ümber, lõpeta tagasi vanal piiril, vajuta **Valmis**. Niiduk mõõdab, kus sinu sõit vana
+  piiri suhtes algab ja lõpeb, seega alusta ja lõpeta selle lähedal.
+- **Laadimisjaama viiv koridor salvestab end ise**, kui niiduk jõuab laadimisjaama ja loeb selle sisse *(v2.13.1)*;
+  Toolkit märkab seda ja sulgeb salvestamise sinu eest.
 - Niiduk peab olema **laadimisjaamas või ootel**. Kaardist tehakse **esmalt varukoopia**, nii et saad selle taastada lehel **[Kaardid, tsoonid ja varukoopiad](Maps-Zones-and-Backups-et)**.
 - **Ümbernimetamine kuvab sama nime ametlikus Lymow rakenduses.** Tsoon, mille vanemas Toolkitis ümber nimetasid, näitab rakenduses oma uut nime siis, kui nimetad selle veel korra ümber.
 - **Tsooni jagamine säilitab selle lõikeseaded** mõlemal poolel; kahe tsooni **ühendamine** lähtestab tulemuse sinu globaalsetele seadetele.
 
-Nupp „Muuda kaarti“ hääbub koos teiste juhtnuppudega, kui täisekraankaamera on jõude, ja astub sõidu ajal kõrvale.
+Nupp „Muuda kaarti“ hääbub koos teiste juhtnuppudega, kui täisekraankaamera on jõude, ja astub sõidu ajal kõrvale. Kuni
+salvestamine on avatud, on Kaugjuhtimise valikute kirjeks **Muudan… (Valmis / Tühista)** ja see avab need; uuesti laaditud leht
+võtab salvestamise uuesti üles *(v2.13.1)*.
 
 ## Ühenduvus ✅
 

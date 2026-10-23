@@ -273,6 +273,15 @@ koridorių** ir **perbraižyti ribą** vairuojant vejapjovę pagal tiesioginį v
 
 - Pasirinkite, ką kurti, tada vairuokite. Naujas plotas **išsisaugo pats, kai jo forma užsidaro**; **koridorius** išsisaugo pasiekęs
   kitą zoną ar stotelę; **ribos** redagavimas baigiamas paspaudus **Atlikta**. Važiuojant mini žemėlapyje piešiamas pėdsakas.
+- **Kiekvienas žingsnis — pačios vejapjovės atsakymas** *(v2.13.1)*. „Pradėti“ laukia, kol vejapjovė priims įrašymą. „Atlikta“ praneša,
+  ar vejapjovė formą **išsaugojo**, ar **atmetė**, Lymow programėlės žodžiais — pavyzdžiui, „šis pakeitimas padarytų
+  prijungtą koridorių negaliojantį“, kai jūsų perbraižytas kraštas turi koridorių — o atmesta forma **lieka atvira**,
+  kad galėtumėte važiuoti toliau ir dar kartą paspausti „Atlikta“ arba „Atšaukti“. Įvykių žurnale rašomos tos pačios eilutės.
+- **Ribos redagavimas — du žingsniai** *(v2.13.1)*: pasirinkite zoną, **privažiuokite vejapjove ant esamos ribos**, paspauskite
+  **Pradėti**, perbraižykite kraštą, užbaikite vėl ant senosios ribos, paspauskite **Atlikta**. Vejapjovė matuoja, kur jūsų važiavimas
+  prasideda ir baigiasi senosios ribos atžvilgiu, todėl pradėkite ir užbaikite arti jos.
+- **Į stotelę vedantis koridorius išsisaugo pats**, kai vejapjovė pasiekia stotelę ir ją nuskaito *(v2.13.1)*;
+  Toolkit tai pastebi ir užbaigia įrašymą už jus.
 - Vejapjovė turi būti **stotelėje arba laukti**. Žemėlapio **pirmiausia sukuriama atsarginė kopija**, todėl galite jį atkurti iš
   **[Žemėlapiai, zonos ir atsarginės kopijos](Maps-Zones-and-Backups-lt)**.
 - **Pervadinimas parodo tą patį pavadinimą oficialioje Lymow programėlėje.** Zona, kurią pervadinote senesnėje Toolkit versijoje,
@@ -280,7 +289,9 @@ koridorių** ir **perbraižyti ribą** vairuojant vejapjovę pagal tiesioginį v
 - **Padalijus zoną, jos pjovimo nustatymai išlieka** abiejose pusėse; **sujungus** dvi zonas, rezultatui grąžinami jūsų
   bendrieji nustatymai.
 
-Mygtukas „Redaguoti žemėlapį“ išnyksta kartu su kitais valdikliais, kai viso ekrano kamera neaktyvi, ir pasitraukia į šalį, kol vairuojate.
+Mygtukas „Redaguoti žemėlapį“ išnyksta kartu su kitais valdikliais, kai viso ekrano kamera neaktyvi, ir pasitraukia į šalį, kol vairuojate. Kol
+įrašymas atviras, įrašas Nuotolinio valdymo parinktyse rodo **Redaguojama… („Atlikta“ / „Atšaukti“)** ir juos atveria; iš naujo įkeltas puslapis
+vėl perima įrašymą *(v2.13.1)*.
 
 ## Ryšys ✅
 

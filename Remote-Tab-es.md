@@ -275,6 +275,15 @@ pasillo** y **volver a dibujar un contorno** conduciendo el robot con la imagen 
 
 - Elige qué crear y luego conduce. Una zona nueva **se guarda sola cuando su forma se cierra**; un **pasillo** se guarda cuando llega
   a la siguiente zona o a la estación; la edición de un **contorno** se finaliza con **Hecho**. A medida que avanzas, se dibuja un rastro en el minimapa.
+- **Cada paso es la respuesta del propio robot** *(v2.13.1)*. Iniciar espera a que el robot acepte la grabación. Hecho dice
+  si el robot **guardó** la forma o la **rechazó**, con las palabras de la aplicación de Lymow — por ejemplo «este cambio
+  invalidaría el pasillo conectado» cuando el borde que has vuelto a dibujar lleva un pasillo — y una forma rechazada **sigue abierta**
+  para que puedas seguir conduciendo y pulsar Hecho otra vez, o Cancelar. El registro de eventos recoge las mismas líneas.
+- **La edición de un contorno son dos pasos** *(v2.13.1)*: elige la zona, **conduce el robot hasta el contorno existente**, pulsa
+  **Iniciar**, vuelve a dibujar el borde, termina de nuevo sobre el contorno antiguo y pulsa **Hecho**. El robot mide dónde empieza
+  y dónde acaba tu recorrido respecto al contorno antiguo, así que empieza y termina cerca de él.
+- **Un pasillo que lleva a la estación se guarda solo** cuando el robot llega a la estación y la lee *(v2.13.1)*; el
+  Toolkit se da cuenta y cierra la grabación por ti.
 - El robot debe estar **en la estación o esperando**. El mapa **se guarda primero como copia de seguridad**, así que puedes restaurarlo desde
   **[Mapas, zonas y copias de seguridad](Maps-Zones-and-Backups-es)**.
 - **Al renombrar se muestra el mismo nombre en la aplicación oficial de Lymow.** Una zona que habías renombrado en un Toolkit anterior muestra su nuevo
@@ -282,7 +291,9 @@ pasillo** y **volver a dibujar un contorno** conduciendo el robot con la imagen 
 - **Al dividir una zona se conservan sus ajustes de corte** en las dos mitades; **combinar** dos zonas restablece el resultado a tus
   ajustes globales.
 
-El botón Editar mapa se desvanece con los demás controles cuando la cámara a pantalla completa está inactiva, y se aparta mientras conduces.
+El botón Editar mapa se desvanece con los demás controles cuando la cámara a pantalla completa está inactiva, y se aparta mientras conduces. Mientras
+hay una grabación abierta, la entrada de Opciones de control remoto dice **Editando… (Hecho / Cancelar)** y los abre; una página que se recarga
+retoma la grabación *(v2.13.1)*.
 
 ## Conectividad ✅
 

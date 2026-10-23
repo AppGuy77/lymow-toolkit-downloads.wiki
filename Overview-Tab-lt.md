@@ -255,6 +255,15 @@ jis nuskaito jas atgal iš vejapjovės. Kol rodomas Pjovimo nustatymų **Lentel�
 pasitraukia — jo keturi nustatymai yra pirmieji lentelės stulpeliai — o žemėlapis ir lentelė užima visą plotį; jis
 grįžta perjungus į Formą arba uždarius skydelį.
 
+### Tik šiam pjovimui *(v2.13.1)* ✅
+
+Kol vyksta pjovimas, Vejapjovės nustatymų viršuje rodomas skydelis **Tik šiam pjovimui**: **Pjovimo aukštis**, **Peilių greitis**
+ir **Pjovimo greitis** vykstančiam pjovimui — visoms jo zonoms — neliečiant jūsų išsaugotų zonų nustatymų. Tai
+oficialios programėlės „vykstančios užduoties“ nustatymai. Paspauskite **Taikyti šiam pjovimui**: jei vejapjovė pjauna, Toolkit
+**ją pristabdo, atlieka pakeitimą ir tęsia**; jei ji jau pristabdyta, pakeitimas pritaikomas ir ji **lieka pristabdyta**, kol
+būsite pasiruošę ją tęsti. Skydelis praneša, ar vejapjovė pakeitimą **priėmė, ar atmetė** — sprendžia vejapjovė,
+Toolkit niekada nesako tiesiog „išsiųsta“. Dėl gedimo sustojusios vejapjovės gedimą pirmiausia reikia pašalinti.
+
 ## Pjovimo nustatymai ✂️
 
 Langelis **Pjovimas ir planavimas** — po žemėlapiu plačiame ekrane, telefone po Vejapjovės nustatymų —

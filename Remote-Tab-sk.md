@@ -254,6 +254,15 @@ prechod** a **prekresliť hranicu** riadením kosačky so živým obrazom a joys
 
 - Vyberte, čo chcete vytvoriť, a potom riaďte. Nová oblasť **sa uloží sama, keď sa jej tvar uzavrie**; **prechod** sa uloží, keď dosiahne
   ďalšiu zónu alebo stanicu; úprava **hranice** sa dokončí tlačidlom **Hotovo**. Ako idete, na mini-mape sa kreslí stopa.
+- **Každý krok je vlastná odpoveď kosačky** *(v2.13.1)*. Spustiť počká, kým kosačka nahrávanie prijme. Hotovo oznámi,
+  či kosačka tvar **uložila** alebo **odmietla**, slovami aplikácie Lymow — napríklad „táto zmena by
+  znehodnotila pripojený prechod“, keď okraj, ktorý ste prekreslili, nesie prechod — a odmietnutý tvar **zostane otvorený**,
+  takže môžete pokračovať v jazde a stlačiť Hotovo znova, alebo Zrušiť. Denník udalostí uvádza tie isté riadky.
+- **Úprava hranice má dva kroky** *(v2.13.1)*: vyberte zónu, **zájdite s kosačkou na existujúcu hranicu**, stlačte
+  **Spustiť**, prekreslite okraj, skončite späť na starej hranici a stlačte **Hotovo**. Kosačka meria, kde sa vaša jazda
+  začína a končí voči starej hranici, takže začnite aj skončite blízko nej.
+- **Prechod, ktorý vedie do stanice, sa uloží sám**, keď kosačka dosiahne stanicu a načíta ju *(v2.13.1)*;
+  Toolkit si to všimne a nahrávanie za vás ukončí.
 - Kosačka musí byť **v stanici alebo čakať**. Mapa sa **najprv zálohuje**, takže ju môžete obnoviť z
   **[Mapy, zóny a zálohy](Maps-Zones-and-Backups-sk)**.
 - **Premenovanie zobrazí rovnaký názov v oficiálnej aplikácii Lymow.** Zóna, ktorú ste premenovali v staršom Toolkite, zobrazí svoj nový
@@ -261,7 +270,9 @@ prechod** a **prekresliť hranicu** riadením kosačky so živým obrazom a joys
 - **Rozdelenie zóny ponechá jej nastavenia kosenia** na oboch poloviciach; **zlúčenie** dvoch zón vráti výsledok na vaše
   globálne nastavenia.
 
-Tlačidlo Upraviť mapu sa stráca spolu s ostatnými ovládacími prvkami, keď je celoobrazovková kamera nečinná, a počas jazdy ustúpi nabok.
+Tlačidlo Upraviť mapu sa stráca spolu s ostatnými ovládacími prvkami, keď je celoobrazovková kamera nečinná, a počas jazdy ustúpi nabok. Kým
+je nahrávanie otvorené, položka v Možnostiach ovládania znie **Úprava… (Hotovo / Zrušiť)** a otvorí ich; stránka, ktorá sa znova načíta,
+nahrávanie prevezme späť *(v2.13.1)*.
 
 ## Pripojenie ✅
 

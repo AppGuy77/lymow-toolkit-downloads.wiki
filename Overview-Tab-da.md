@@ -255,6 +255,15 @@ plæneklipperen, før den siger, at de er slået igennem. Mens **Tabel**-visning
 til side — dens fire indstillinger er tabellens første kolonner — og kortet og tabellen fylder hele bredden; den
 kommer tilbage, når du skifter til Formular eller lukker panelet.
 
+### Kun denne klipning *(v2.13.1)* ✅
+
+Mens en klipning er i gang, sidder et **Kun denne klipning**-panel øverst i Plæneklipperindstillinger: **Klippehøjde**, **Knivhastighed**
+og **Klippehastighed** for den klipning, der kører — hver zone i den — uden at røre dine gemte zoneindstillinger. Det er
+den officielle apps indstillinger for "opgave i gang". Tryk på **Anvend på denne klipning**: klipper plæneklipperen, så
+**sætter Toolkittet den på pause, laver ændringen og genoptager**; er den allerede på pause, anvendes ændringen, og den **forbliver på pause**, så du
+kan genoptage, når du er klar. Panelet siger, om plæneklipperen **accepterede eller afviste** ændringen — plæneklipperen bestemmer,
+Toolkittet siger aldrig bare "sendt". En plæneklipper, der er stoppet på en fejl, skal ryddes først.
+
 ## Klippeindstillinger ✂️
 
 Boksen **Klipning & planlægning** — under kortet på en bred skærm, efter Plæneklipperindstillinger på en telefon —

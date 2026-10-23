@@ -256,6 +256,15 @@ bevor es meldet, dass sie übernommen wurden. Während die **Tabellen**-Ansicht 
 diese Spalte zur Seite — ihre vier Einstellungen sind die ersten Spalten der Tabelle — und Karte und Tabelle nehmen die volle Breite
 ein; sie kommt zurück, wenn du auf Formular umschaltest oder das Panel schließt.
 
+### Nur dieser Mähvorgang *(v2.13.1)* ✅
+
+Während ein Mähvorgang läuft, sitzt oben in den Mähereinstellungen ein Kasten **Nur dieser Mähvorgang**: **Schnitthöhe**, **Messerdrehzahl**
+und **Mähgeschwindigkeit** für den laufenden Mähvorgang — jede Zone darin — ohne deine gespeicherten Zoneneinstellungen anzutasten. Das sind
+die Einstellungen „Aufgabe läuft“ der offiziellen App. Drücke **Auf diesen Mähvorgang anwenden**: Mäht der Mäher gerade, **pausiert ihn das Toolkit,
+nimmt die Änderung vor und setzt fort**; ist er bereits pausiert, wird die Änderung übernommen und er **bleibt pausiert**, bis du
+ihn fortsetzt, wenn du so weit bist. Der Kasten sagt, ob der Mäher die Änderung **angenommen oder abgelehnt** hat — der Mäher entscheidet,
+das Toolkit sagt nie bloß „gesendet“. Ein Mäher, der auf einem Fehler stehen geblieben ist, muss zuerst gelöscht werden.
+
 ## Mäheinstellungen ✂️
 
 Der Kasten **Schneiden & Planen** — unter der Karte auf einem breiten Bildschirm, auf dem Handy nach den Mähereinstellungen —

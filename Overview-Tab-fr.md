@@ -255,6 +255,15 @@ la tondeuse avant de dire qu'elles ont été prises en compte. Pendant que la vu
 s'efface — ses quatre réglages sont les premières colonnes du tableau — et la carte et le tableau prennent toute la largeur ; elle
 revient quand vous repassez en Formulaire ou fermez le panneau.
 
+### Cette tonte seulement *(v2.13.1)* ✅
+
+Pendant qu'une tonte est en cours, un cadre **Cette tonte seulement** se trouve en haut des Réglages de la tondeuse : **Hauteur de coupe**, **Vitesse des lames**
+et **Vitesse de tonte** pour la tonte en cours — chacune de ses zones — sans toucher aux réglages de zone que vous avez enregistrés. Ce sont
+les réglages « tâche en cours » de l'application officielle. Appuyez sur **Appliquer à cette tonte** : si la tondeuse est en train de couper, le Toolkit
+**la met en pause, applique la modification et reprend** ; si elle est déjà en pause, la modification s'applique et elle **reste en pause** jusqu'à ce que
+vous la fassiez reprendre quand vous êtes prêt. Le cadre indique si la tondeuse a **accepté ou refusé** la modification — c'est la tondeuse qui décide,
+le Toolkit ne se contente jamais de dire « envoyé ». Une tondeuse arrêtée sur une erreur doit d'abord être effacée.
+
 ## Réglages de tonte ✂️
 
 Le cadre **Coupe et programmation** — sous la carte sur un grand écran, après Réglages de la tondeuse sur un téléphone —

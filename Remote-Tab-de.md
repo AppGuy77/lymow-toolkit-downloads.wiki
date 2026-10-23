@@ -288,6 +288,15 @@ Verbindungsweg erstellen** und **einen Umriss neu zeichnen**, indem du den Mähe
 
 - Wähle, was du erstellen willst, und fahre dann los. Eine neue Fläche **speichert sich selbst, wenn sich ihre Form schließt**; ein **Verbindungsweg** speichert sich, wenn er
   die nächste Zone oder die Ladestation erreicht; eine **Umriss**-Bearbeitung wird mit **Fertig** abgeschlossen. Während du fährst, zeichnet sich eine Spur auf der Minikarte.
+- **Jeder Schritt ist die eigene Antwort des Mähers** *(v2.13.1)*. Start wartet, bis der Mäher die Aufzeichnung annimmt. Fertig sagt,
+  ob der Mäher die Form **gespeichert** oder **abgelehnt** hat, mit den Worten der Lymow-App — zum Beispiel „diese Änderung würde
+  den verbundenen Verbindungsweg ungültig machen“, wenn an der neu gezeichneten Kante ein Verbindungsweg hängt — und eine abgelehnte Form **bleibt offen**,
+  sodass du weiterfahren und noch einmal Fertig drücken kannst, oder Abbrechen. Das Ereignisprotokoll führt dieselben Zeilen.
+- **Eine Umriss-Bearbeitung hat zwei Schritte** *(v2.13.1)*: Wähle die Zone, **fahre den Mäher auf den bestehenden Umriss**, drücke
+  **Start**, zeichne die Kante neu, beende die Fahrt wieder auf dem alten Umriss, drücke **Fertig**. Der Mäher misst, wo deine Fahrt
+  gegenüber dem alten Umriss beginnt und endet — starte und ende also dicht daran.
+- **Ein Verbindungsweg, der zur Ladestation führt, speichert sich selbst**, sobald der Mäher die Ladestation erreicht und erkennt *(v2.13.1)*; das
+  Toolkit bemerkt das und schließt die Aufzeichnung für dich.
 - Der Mäher muss **angedockt sein oder warten**. Die Karte wird **zuerst gesichert**, sodass du sie über
   **[Karten, Zonen und Sicherungen](Maps-Zones-and-Backups-de)** wiederherstellen kannst.
 - **Beim Umbenennen erscheint derselbe Name in der offiziellen Lymow-App.** Eine Zone, die du in einem älteren Toolkit umbenannt hattest, zeigt ihren neuen
@@ -295,7 +304,9 @@ Verbindungsweg erstellen** und **einen Umriss neu zeichnen**, indem du den Mähe
 - **Beim Teilen einer Zone behalten beide Hälften ihre Schnitteinstellungen**; beim **Zusammenführen** zweier Zonen wird das Ergebnis auf deine
   globalen Einstellungen zurückgesetzt.
 
-Die Schaltfläche „Karte bearbeiten“ blendet sich zusammen mit den anderen Bedienelementen aus, wenn die Vollbild-Kamera untätig ist, und tritt beiseite, während du fährst.
+Die Schaltfläche „Karte bearbeiten“ blendet sich zusammen mit den anderen Bedienelementen aus, wenn die Vollbild-Kamera untätig ist, und tritt beiseite, während du fährst. Solange
+eine Aufzeichnung offen ist, lautet der Eintrag in den Fernsteuerungsoptionen **Wird bearbeitet… (Fertig / Abbrechen)** und öffnet sie; eine Seite, die neu lädt, nimmt
+die Aufzeichnung wieder auf *(v2.13.1)*.
 
 ## Konnektivität ✅
 

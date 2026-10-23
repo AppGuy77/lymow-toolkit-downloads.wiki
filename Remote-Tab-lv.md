@@ -280,6 +280,15 @@ kanālu** un **pārzīmēt robežu**, braucot ar pļāvēju, izmantojot tiešrai
 
 - Izvēlieties, ko veidot, pēc tam brauciet. Jauna zona **saglabājas pati, kad tās forma noslēdzas**; **kanāls** saglabājas, kad sasniedz
   nākamo zonu vai staciju; **robežas** rediģēšana tiek pabeigta ar **Gatavs**. Braucot, minikartē tiek zīmēta taka.
+- **Katrs solis ir paša pļāvēja atbilde** *(v2.13.1)*. Sākt gaida, līdz pļāvējs pieņem ierakstīšanu. Gatavs pasaka,
+  vai pļāvējs formu **saglabāja** vai **noraidīja**, Lymow lietotnes vārdiem — piemēram, «šī izmaiņa padarītu
+  pievienoto kanālu nederīgu», ja pārzīmētajā malā ir kanāls —, un noraidīta forma **paliek atvērta**,
+  lai jūs varētu braukt tālāk un vēlreiz nospiest Gatavs vai Atcelt. Notikumu žurnālā ir tās pašas rindas.
+- **Robežas rediģēšana notiek divos soļos** *(v2.13.1)*: izvēlieties zonu, **uzbrauciet ar pļāvēju uz esošās robežas**, nospiediet
+  **Sākt**, pārzīmējiet malu, pabeidziet atpakaļ uz vecās robežas, nospiediet **Gatavs**. Pļāvējs mēra, kur jūsu brauciens
+  sākas un beidzas attiecībā pret veco robežu, tāpēc sāciet un pabeidziet tai tuvu.
+- **Kanāls, kas ved uz staciju, saglabājas pats**, kad pļāvējs sasniedz un nolasa staciju *(v2.13.1)*;
+  Toolkit to pamana un aizver ierakstīšanu jūsu vietā.
 - Pļāvējam jābūt **stacijā vai gaidīšanā**. Vispirms **tiek izveidota kartes rezerves kopija**, tāpēc to varat atjaunot no
   **[Kartes, zonas un rezerves kopijas](Maps-Zones-and-Backups-lv)**.
 - **Pārdēvēšana rāda to pašu nosaukumu oficiālajā Lymow lietotnē.** Zona, kuru bijāt pārdēvējis vecākā Toolkit versijā, lietotnē rāda savu jauno
@@ -287,7 +296,9 @@ kanālu** un **pārzīmēt robežu**, braucot ar pļāvēju, izmantojot tiešrai
 - **Zonas sadalīšana saglabā tās pļaušanas iestatījumus** abās pusēs; **divu zonu apvienošana** atiestata rezultātu uz jūsu
   globālajiem iestatījumiem.
 
-Poga «Rediģēt karti» pakāpeniski nozūd kopā ar pārējām vadīklām, kad pilnekrāna kamera ir dīkstāvē, un atkāpjas no ceļa, kamēr braucat.
+Poga «Rediģēt karti» pakāpeniski nozūd kopā ar pārējām vadīklām, kad pilnekrāna kamera ir dīkstāvē, un atkāpjas no ceļa, kamēr braucat. Kamēr
+ierakstīšana ir atvērta, ieraksts sadaļā Tālvadības opcijas skan **Rediģē… (Gatavs / Atcelt)** un tos atver; lapa, kas tiek pārlādēta,
+ierakstīšanu atsāk no turienes, kur tā bija *(v2.13.1)*.
 
 ## Savienojamība ✅
 

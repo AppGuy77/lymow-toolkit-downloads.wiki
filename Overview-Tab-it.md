@@ -255,6 +255,15 @@ robot prima di dire che sono stati applicati. Mentre è visibile la vista **Tabe
 si fa da parte — le sue quattro impostazioni sono le prime colonne della tabella — e la mappa e la tabella occupano tutta la larghezza;
 torna quando passi a Modulo o chiudi il pannello.
 
+### Solo questo taglio *(v2.13.1)* ✅
+
+Mentre un taglio è in corso, un riquadro **Solo questo taglio** sta in cima alle Impostazioni del robot: **Altezza di taglio**, **Velocità delle lame**
+e **Velocità di taglio** per il taglio in corso — ogni sua zona — senza toccare le impostazioni salvate delle tue zone. Sono
+le impostazioni «attività in corso» dell'app ufficiale. Premi **Applica a questo taglio**: se il robot sta tagliando, il Toolkit
+**lo mette in pausa, applica la modifica e lo fa riprendere**; se è già in pausa, la modifica viene applicata e il robot **resta in pausa** finché
+non lo fai riprendere tu quando sei pronto. Il riquadro dice se il robot ha **accettato o rifiutato** la modifica — decide il robot,
+il Toolkit non dice mai soltanto «inviato». Un robot fermo per un errore va prima sbloccato cancellando l'errore.
+
 ## Impostazioni di taglio ✂️
 
 Il riquadro **Taglio e programmazione** — sotto la mappa su uno schermo largo, dopo le impostazioni del robot su un telefono —

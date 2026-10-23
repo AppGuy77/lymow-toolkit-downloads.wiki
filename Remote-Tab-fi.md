@@ -281,6 +281,15 @@ käytävän** ja **piirtää rajauksen uudelleen** ajamalla leikkuria livekuvan 
 
 - Valitse mitä teet, ja aja sitten. Uusi alue **tallentuu itse, kun sen muoto sulkeutuu**; **käytävä** tallentuu, kun se saavuttaa
   seuraavan alueen tai latausaseman; **rajauksen** muokkaus päättyy painikkeella **Valmis**. Minikartalle piirtyy jälki sitä mukaa kun ajat.
+- **Jokainen vaihe on leikkurin oma vastaus** *(v2.13.1)*. Aloita odottaa, että leikkuri hyväksyy tallennuksen. Valmis kertoo,
+  **tallensiko** leikkuri muodon vai **hylkäsikö** sen, Lymow-sovelluksen sanoin — esimerkiksi ”tämä muutos tekisi
+  siihen liittyvästä käytävästä virheellisen”, kun uudelleen piirtämälläsi reunalla kulkee käytävä — ja hylätty muoto **pysyy auki**,
+  jotta voit jatkaa ajamista ja painaa Valmis uudelleen tai Peruuta. Tapahtumalokiin kirjataan samat rivit.
+- **Rajauksen muokkaus on kaksi vaihetta** *(v2.13.1)*: valitse alue, **aja leikkuri nykyisen rajauksen päälle**, paina
+  **Aloita**, piirrä reuna uudelleen, päätä ajo takaisin vanhalle rajaukselle, paina **Valmis**. Leikkuri mittaa, missä ajosi
+  alkaa ja päättyy suhteessa vanhaan rajaukseen, joten aloita ja lopeta lähellä sitä.
+- **Latausasemalle johtava käytävä tallentuu itse**, kun leikkuri saapuu latausasemalle ja lukee sen *(v2.13.1)*;
+  Toolkit huomaa sen ja sulkee tallennuksen puolestasi.
 - Leikkurin on oltava **latausasemalla tai odottamassa**. Kartta **varmuuskopioidaan ensin**, joten voit palauttaa sen kohdasta
   **[Kartat, alueet ja varmuuskopiot](Maps-Zones-and-Backups-fi)**.
 - **Uudelleennimeäminen näyttää saman nimen virallisessa Lymow-sovelluksessa.** Alue, jonka olit nimennyt uudelleen vanhemmassa Toolkitissa, näyttää uuden
@@ -288,7 +297,9 @@ käytävän** ja **piirtää rajauksen uudelleen** ajamalla leikkuria livekuvan 
 - **Alueen jakaminen säilyttää sen leikkuuasetukset** molemmilla puoliskoilla; kahden alueen **yhdistäminen** palauttaa tuloksen
   yleisiin asetuksiisi.
 
-Muokkaa karttaa -painike häipyy muiden säätimien mukana, kun koko näytön kamera on käyttämättömänä, ja väistyy, kun ajat.
+Muokkaa karttaa -painike häipyy muiden säätimien mukana, kun koko näytön kamera on käyttämättömänä, ja väistyy, kun ajat. Kun
+tallennus on auki, Kauko-ohjauksen asetusten kohdassa lukee **Muokataan… (Valmis / Peruuta)** ja se avaa ne; uudelleen latautuva sivu
+poimii tallennuksen takaisin *(v2.13.1)*.
 
 ## Yhteydet ✅
 
