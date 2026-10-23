@@ -248,11 +248,13 @@ Bestätigungen erscheinen in der **Bildschirmmitte**, damit sie sich hinter nich
 
 ## Mähereinstellungen — neben der Karte ✂️
 
-Die vier Einstellungen, mit denen jeder Mähvorgang geschnitten wird, stehen auf einem breiten Bildschirm in einer eigenen Spalte **rechts neben der Karte**
-(auf dem Handy darunter): **Schnitthöhe**, **Messerdrehzahl** (Eco / Standard / Power / Turbo
-als vier Knöpfe), **Mähgeschwindigkeit** und **Bahnabstand**. **Speichern** fragt **Ausgewählte Zonen** oder **Alle Zonen**,
-wenn Zonen ausgewählt sind; ohne Auswahl wird für alle Zonen gespeichert *(v2.10.3)*. Es liest die Werte vom
-Mäher zurück, bevor es sagt, dass sie übernommen wurden.
+Die vier Einstellungen, mit denen jeder Mähvorgang geschnitten wird, sitzen auf einem breiten Bildschirm in ihrer eigenen Spalte
+**rechts neben der Karte** (auf dem Handy darunter): **Schnitthöhe**, **Messerdrehzahl** (Eco / Standard / Power / Turbo
+als vier Schaltflächen), **Mähgeschwindigkeit** und **Bahnabstand**. **Speichern** fragt **Ausgewählte Zonen** oder **Alle Zonen**,
+wenn Zonen ausgewählt sind; ohne Auswahl speichert es in alle Zonen *(v2.10.3)*. Es liest die Werte vom Mäher zurück,
+bevor es meldet, dass sie übernommen wurden. Während die **Tabellen**-Ansicht der Mäheinstellungen angezeigt wird *(v2.13)*, tritt
+diese Spalte zur Seite — ihre vier Einstellungen sind die ersten Spalten der Tabelle — und Karte und Tabelle nehmen die volle Breite
+ein; sie kommt zurück, wenn du auf Formular umschaltest oder das Panel schließt.
 
 ## Mäheinstellungen ✂️
 
@@ -262,6 +264,15 @@ Die Schnittparameter öffnen alles andere dazu, *wie* geschnitten wird, in vier 
 Mähreihenfolge, Live-Streifenvorschau), **Hindernisse**, **Rand** (Randrunden und Richtung) und
 **Kanal-Einstellungen**. Jede Gruppe merkt sich auf diesem Gerät, ob du sie offen gelassen hast. Ein
 **Speichern**-Knopf behält, was du geändert hast, und der Mäher verwendet es ab deinem nächsten Mähvorgang.
+
+**Formular oder Tabelle** *(v2.13)*: der Schalter oben in den Mäheinstellungen. **Formular** ist das oben beschriebene Panel.
+**Tabelle** zeigt jede Zone als Zeile und jede Schnitteinstellung als Spalte, mit einer Zeile **Alle Zonen** ganz oben, damit
+du Zonen vergleichen und mehrere auf einmal ändern kannst — drücke Speichern und jede geänderte Zelle geht an ihre Zone, eine
+Änderung in der Zeile „Alle Zonen“ an jede Zone. Der eigene Wert einer Zone ist grün markiert, eine ungespeicherte Zelle orange
+(ein Zähler neben dem Schalter sagt, wie viele), und der Kreuzschnittwinkel wird nur in einer Schachbrett-Zeile angezeigt. Ziehe
+eine Zone an ihrem **⇅**-Griff, um sie in der Tabelle dorthin zu setzen, wo du sie haben willst; die Reihenfolge wird für jeden
+Browser und jedes Handy gemerkt und ändert nicht die Reihenfolge, in der der Mäher mäht. Auf dem Handy dreht sich das Raster
+quer, mit angehefteten Einstellungsnamen; im Flottenmodus bekommt jeder Mäher seine eigene Tabelle. Die Wahl wird gemerkt.
 
 Es gibt eine Regel, die entscheidet, ob eine Einstellung für bestimmte Zonen oder für alles gespeichert wird, und
 die solltest du verstehen, bevor du etwas änderst:
@@ -289,6 +300,10 @@ Für hohes oder verwildertes Gras: Die ausgewählten Zonen **mehrmals in einem L
   nächsten Durchgang dort auf, wo der Mäher steht. Ist der Akku wirklich niedrig, darf er wie gewohnt laden gehen.
 - Deine gespeicherte Schnitthöhe und dein Winkel werden **automatisch wiederhergestellt**, wenn der Lauf endet oder
   abgebrochen wird.
+- **„Nicht stören“-Zeiten** *(v2.13)*: Beginnen sie mitten im Lauf, bleibt die eigene Aufgabe des Mähers unangetastet (der Mäher
+  parkt für die Zeiten), der nächste Durchgang wartet, bis sie enden, und wenn der Mäher ein paar Minuten nach ihrem Ende nicht
+  von selbst weitergemacht hat, schickt ihn das Toolkit wieder los, um fertig zu mähen. Das Ereignisprotokoll sagt, wann die Zeiten
+  begonnen haben.
 
 ## Mehrere Karten verwenden 🧩 🧰
 

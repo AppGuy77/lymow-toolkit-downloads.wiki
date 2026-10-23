@@ -9,6 +9,11 @@ vykresluje pruhy sekání.
 Jedno tlačítko **Uložit** uloží, co jste změnili, a vaše volby se **pamatují** —
 nevracejí se ke starým hodnotám a přežijí i nový prohlížeč.
 
+**Zobrazení Tabulka** *(v2.13)*: přepínač **Formulář / Tabulka** nahoře zobrazí každou zónu jako řádek a každé nastavení jako
+sloupec, s řádkem **Všechny zóny** nahoře. Změňte buňky, které chcete, a stiskněte Uložit — každá změněná buňka jde do své
+zóny, změna v řádku Všechny zóny do každé zóny. Vlastní hodnota zóny je označena zeleně, neuložená buňka oranžově. Tažením
+zóny za její úchyt **⇅** tabulku přeuspořádáte (jde o pořadí zobrazení; nemění pořadí, ve kterém sekačka seká).
+
 > **Nic zde nemění sekání, které už běží.** *(v1.47.1)* Sekačka si tato nastavení
 > uloží a použije je od **příštího** sekání — tak stroj funguje, není to omezení
 > Toolkitu. Chcete-li vyzkoušet jiné nastavení na trávě, kterou sečete teď: zastavte sekání, uložte a
@@ -192,6 +197,11 @@ dobije a ten průjezd si dokončí sama (chování její funkce Nabít a pokrač
 další průjezd se odešle až tehdy, když ten aktuální opravdu skončí. Přehled během čekání ukazuje
 „Průjezd 1 z 2 pozastaven — dobíjí se“. Pokud je funkce Nabít a pokračovat na sekačce
 vypnutá, běh čeká u stanice, dokud nedokončený průjezd neobnovíte sami.
+
+**Hodiny Nerušit fungují také** *(v2.13)*. Pokud začnou uprostřed běhu, sekačka na ně zaparkuje s nedokončeným
+sekáním; Toolkit tuto úlohu nechá být, další průjezd podrží, dokud hodiny neskončí, a pokud sekačka pár minut po
+jejich skončení sama nepokračovala, pošle ji zpět, aby dokončila. Protokol událostí říká, kdy hodiny
+začaly.
 
 ### Křížové sekání u průjezdu
 

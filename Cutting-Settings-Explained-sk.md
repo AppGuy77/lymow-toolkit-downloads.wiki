@@ -9,6 +9,11 @@ na vaše zóny.
 Jedno tlačidlo **Uložiť** uloží, čo ste zmenili, a vaše voľby sa **pamätajú** —
 nevrátia sa k starým hodnotám a prežijú aj nový prehliadač.
 
+**Zobrazenie Tabuľka** *(v2.13)*: prepínač **Formulár / Tabuľka** navrchu zobrazí každú zónu ako riadok a každé nastavenie ako
+stĺpec, s riadkom **Všetky zóny** navrchu. Zmeňte bunky, ktoré chcete, a stlačte Uložiť — každá zmenená bunka ide do svojej
+zóny, zmena v riadku Všetky zóny do každej zóny. Vlastná hodnota zóny je označená zelenou, neuložená bunka oranžovou. Potiahnutím
+zóny za úchyt **⇅** tabuľku preusporiadate (ide o poradie zobrazenia; nemení poradie, v akom kosačka kosí).
+
 > **Nič tu nemení kosenie, ktoré už beží.** *(v1.47.1)* Kosačka si tieto
 > nastavenia uloží a použije ich od **nasledujúceho** kosenia — takto stroj funguje, nie je to obmedzenie
 > Toolkitu. Ak chcete vyskúšať iné nastavenie na tráve, ktorú kosíte práve teraz: kosenie zastavte, uložte a
@@ -193,6 +198,11 @@ dobije sa a tento prejazd dokončí sama (jej správanie Dobitie a pokračovanie
 a nasledujúci prejazd sa odošle až vtedy, keď aktuálny prejazd naozaj skončí. Prehľad počas čakania zobrazuje
 „Prejazd 1 z 2 podržaný — dobíja sa“. Ak je Dobitie a pokračovanie na kosačke vypnuté,
 beh čaká pri stanici, kým nedokončený prejazd neobnovíte sami.
+
+**Fungujú aj hodiny Nerušiť** *(v2.13)*. Ak začnú uprostred behu, kosačka na ne zaparkuje s nedokončeným
+kosením; Toolkit nechá túto úlohu na pokoji, podrží ďalší prejazd, kým hodiny neskončia, a ak kosačka pár minút po ich
+skončení sama nepokračovala, pošle ju späť von dokončiť kosenie. Denník udalostí uvedie, kedy hodiny
+začali.
 
 ### Krížové kosenie prejazdu
 

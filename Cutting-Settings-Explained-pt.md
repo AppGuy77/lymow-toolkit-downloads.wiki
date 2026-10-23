@@ -9,6 +9,11 @@ suas zonas à medida que arrasta.
 Um só botão **Guardar** guarda o que alterou, e as suas escolhas ficam **memorizadas** —
 não voltam aos valores antigos e sobrevivem a um navegador novo.
 
+**Vista Tabela** *(v2.13)*: o comutador **Formulário / Tabela** no topo mostra cada zona como uma linha e cada definição como uma
+coluna, com uma linha **Todas as zonas** no topo. Altere as células que quiser e prima Guardar — cada célula alterada vai para a sua
+zona, uma alteração na linha Todas as zonas para todas as zonas. O valor próprio de uma zona fica marcado a verde, uma célula por guardar a laranja. Arraste
+uma zona pela sua pega **⇅** para reordenar a tabela (uma ordem de apresentação; não altera a ordem pela qual o robô corta).
+
 > **Nada aqui altera um corte que já esteja a decorrer.** *(v1.47.1)* O robô guarda estas
 > definições e usa-as a partir do **próximo** corte — é assim que a máquina funciona, não é uma limitação do
 > Toolkit. Para experimentar uma definição diferente na relva que está a cortar agora: pare o corte, guarde e
@@ -191,6 +196,11 @@ recarrega e termina essa passagem sozinho (o seu comportamento de Recarregar e r
 e a passagem seguinte só é enviada quando a passagem atual termina genuinamente. A Visão geral mostra
 «Passagem 1 de 2 em espera — a recarregar» enquanto aguarda. Se o Recarregar e retomar estiver desligado no robô,
 a corrida aguarda na estação até que retome você mesmo a passagem inacabada.
+
+**O horário Não incomodar também é respeitado** *(v2.13)*. Se começar a meio de um corte, o robô para durante esse período com o corte
+inacabado; o Toolkit deixa essa tarefa intocada, retém a passagem seguinte até o horário terminar e, se o robô não tiver
+continuado sozinho alguns minutos depois de terminar, envia-o de volta para acabar. O Registo de eventos diz quando o horário
+começou.
 
 ### Corte cruzado numa passagem
 

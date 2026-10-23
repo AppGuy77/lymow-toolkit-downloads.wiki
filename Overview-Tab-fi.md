@@ -251,11 +251,13 @@ vahvistukset ilmestyvät **näytön keskelle**, jotta ne eivät voi piiloutua mi
 
 ## Leikkurin asetukset — kartan vieressä ✂️
 
-Neljä asetusta, joilla jokainen leikkuu tehdään, ovat omassa sarakkeessaan **kartan oikealla puolella** leveällä
-näytöllä (puhelimella sen alapuolella): **Leikkuukorkeus**, **Terien nopeus** (Eco / Vakio / Teho / Turbo
-neljänä painikkeena), **Leikkuunopeus** ja **Leikkuulinjojen väli**. **Tallenna** kysyy **Valitut alueet** tai **Kaikki alueet**,
+Neljä asetusta, joilla jokainen leikkuu leikataan, ovat omassa sarakkeessaan **kartan oikealla puolella** leveällä
+näytöllä (puhelimessa sen alla): **Leikkuukorkeus**, **Terien nopeus** (Eco / Vakio / Teho / Turbo
+neljänä painikkeena), **Leikkuunopeus** ja **Leikkuulinjojen väli**. **Tallenna** kysyy **Valitut alueet** vai **Kaikki alueet**,
 kun alueita on valittu; ilman valintaa se tallentaa kaikille alueille *(v2.10.3)*. Se lukee arvot takaisin
-leikkurilta, ennen kuin kertoo niiden tulleen käyttöön.
+leikkurilta, ennen kuin se sanoo niiden menneen perille. Kun Leikkuuasetusten **Taulukko**-näkymä näkyy *(v2.13)*, tämä sarake
+väistyy — sen neljä asetusta ovat taulukon ensimmäiset sarakkeet — ja kartta sekä taulukko saavat koko leveyden; se
+palaa, kun vaihdat Lomakkeeseen tai suljet paneelin.
 
 ## Leikkuuasetukset ✂️
 
@@ -266,6 +268,15 @@ ja sulkeutuvat niiden nimien vieressä olevasta ▸-merkistä — **Leikkuukuvio
 leikkuujärjestys, raitojen live-esikatselu), **Esteet**, **Reuna** (reunakierrokset ja suunta) ja
 **Käytävien asetukset**. Jokainen ryhmä muistaa, jätitkö sen auki, tällä laitteella. Yksi
 **Tallenna**-painike säilyttää muutoksesi, ja leikkuri käyttää niitä seuraavasta leikkuusta alkaen.
+
+**Lomake tai Taulukko** *(v2.13)*: Leikkuuasetusten yläreunan kytkin. **Lomake** on yllä kuvattu paneeli.
+**Taulukko** näyttää jokaisen alueen rivinä ja jokaisen leikkuuasetuksen sarakkeena, ylimpänä **Kaikki alueet** -rivi, joten
+voit vertailla alueita ja muuttaa useita kerralla — paina Tallenna, niin jokainen muutettu solu menee omalle alueelleen ja muutos
+Kaikki alueet -rivillä jokaiselle alueelle. Alueen oma arvo merkitään vihreällä, tallentamaton solu oranssilla (kytkimen
+vieressä oleva luku kertoo, montako), ja ristileikkuun kulma näkyy vain Shakkiruutu-rivillä. Vedä aluetta sen **⇅**-kahvasta
+haluamaasi kohtaan taulukossa; järjestys muistetaan kaikille selaimille ja puhelimille, eikä se muuta
+järjestystä, jossa leikkuri leikkaa. Puhelimessa ruudukko kääntyy vaakaan ja asetusten nimet pysyvät kiinnitettyinä; Laivastotilassa jokainen
+leikkuri saa oman taulukkonsa. Valinta muistetaan.
 
 On yksi sääntö, joka ratkaisee, tallentuuko asetus tietyille alueille vai kaikkeen, ja se kannattaa
 ymmärtää ennen kuin muutat mitään:
@@ -292,6 +303,9 @@ Pitkälle tai ylikasvaneelle ruoholle: leikkaa valitut alueet **useaan kertaan y
   kertojen välissä tuo reissu ei leikkaisi mitään, joten Toolkit jatkaa seuraavaa kertaa siitä, missä leikkuri
   seisoo. Jos akku on oikeasti vähissä, sen sallitaan lähteä lataamaan tavalliseen tapaan.
 - Tallennettu leikkuukorkeutesi ja -kulmasi **palautetaan automaattisesti**, kun ajo päättyy tai peruutetaan.
+- **Älä häiritse -ajat** *(v2.13)*: jos ne alkavat kesken ajon, leikkurin omaan tehtävään ei kosketa (leikkuri pysäköityy
+  aikojen ajaksi), seuraava leikkuukerta odottaa niiden päättymistä, ja jos leikkuri ei ole jatkanut itsestään muutaman minuutin
+  kuluessa niiden päättymisestä, Toolkit lähettää sen takaisin viimeistelemään. Tapahtumaloki kertoo, milloin ajat alkoivat.
 
 ## Käytä useita karttoja 🧩 🧰
 

@@ -269,7 +269,9 @@ The four settings every mow is cut with sit in their own column **to the right o
 wide screen (under it on a phone): **Cut height**, **Blade speed** (Eco / Standard / Power / Turbo
 as four buttons), **Mowing speed** and **Path spacing**. **Save** asks **Selected zones** or **All zones**
 when zones are selected; with nothing selected it saves to all zones *(v2.10.3)*. It reads the values back from
-the mower before it says they took.
+the mower before it says they took. While the **Table** view of Mowing settings is showing *(v2.13)*, this column
+steps aside — its four settings are the table's first columns — and the map and the table take the full width; it
+comes back when you switch to Form or close the panel.
 
 ## Mowing settings ✂️
 
@@ -280,6 +282,15 @@ open or closed with the ▸ beside their names — **Cut pattern** (pattern, ang
 mow order, live stripe preview), **Obstacles**, **Perimeter** (edge laps and direction) and
 **Channel settings**. Each group remembers whether you left it open, on this device. One
 **Save** button keeps what you changed, and the mower uses it from your next mow.
+
+**Form or Table** *(v2.13)*: the switch at the top of Mowing settings. **Form** is the panel described above.
+**Table** shows every zone as a row and every cutting setting as a column, with an **All zones** row on top, so
+you can compare zones and change several at once — press Save and each changed cell goes to its zone, a change in
+the All zones row to every zone. A zone's own value is marked green, an unsaved cell orange (a count beside the
+switch says how many), and the cross-cut angle shows only on a Chess Board row. Drag a zone by its **⇅** handle to
+put it where you want in the table; the order is remembered for every browser and phone and does not change the
+order the mower mows in. On a phone the grid turns sideways with the setting names pinned; in Fleet Mode each
+mower gets its own table. The choice is remembered.
 
 There's one rule that decides whether a setting saves to specific zones or to everything, and
 it's worth understanding before you change anything:
@@ -307,6 +318,9 @@ its **own cut height**, so you bring the grass down gradually instead of scalpin
   the mower stands. If the battery is genuinely low it is allowed to go and charge as usual.
 - Your saved cut height and angle are **put back automatically** when the run finishes or is
   canceled.
+- **Do Not Disturb hours** *(v2.13)*: if they begin mid-run, the mower's own task is left alone (the mower parks
+  for the hours), the next pass waits until they end, and if the mower has not carried on by itself a few minutes
+  after they end, the Toolkit sends it back out to finish. The Event log says when the hours began.
 
 ## Use Multiple Maps 🧩 🧰
 

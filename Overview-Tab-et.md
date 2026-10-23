@@ -186,10 +186,7 @@ Iga oluline toiming (Alusta, Tühista, Laadimisjaama) küsib enne kiiret kinnitu
 
 ## Niiduki seaded — kaardi kõrval ✂️
 
-Neli seadistust, millega iga niitmine tehakse, asuvad oma veerus **kaardist paremal** laial ekraanil (telefonis selle all): **Lõikekõrgus**, **Terade kiirus** (Eco / Standard / Power / Turbo
-neljal nupul), **Niitmiskiirus** ja **Radade vahe**. **Salvesta** küsib **Valitud tsoonid** või **Kõik tsoonid**,
-kui tsoonid on valitud; ilma valikuta salvestab see kõigile tsoonidele *(v2.10.3)*. See loeb väärtused niidukist tagasi,
-enne kui ütleb, et need rakendusid.
+Neli seadet, millega iga niitmine niidetakse, asuvad laial ekraanil omaette veerus **kaardist paremal** (telefonis selle all): **Lõikekõrgus**, **Terade kiirus** (Eco / Standard / Power / Turbo nelja nupuna), **Niitmiskiirus** ja **Radade vahe**. **Salvesta** küsib **Valitud tsoonid** või **Kõik tsoonid**, kui tsoonid on valitud; kui midagi pole valitud, salvestab see kõigisse tsoonidesse *(v2.10.3)*. Enne kui ta ütleb, et väärtused rakendusid, loeb ta need niidukilt tagasi. Kuni Niitmise seadete **Tabeli** vaade on näha *(v2.13)*, astub see veerg kõrvale — selle neli seadet on tabeli esimesed veerud — ja kaart ning tabel võtavad kogu laiuse; veerg tuleb tagasi, kui lülitud Vormile või sulged paneeli.
 
 ## Niitmise seaded ✂️
 
@@ -199,6 +196,8 @@ käivad lahti ja kinni nende nimede kõrval oleva ▸ abil — **Niitmismuster**
 niitmisjärjekord, otseeelvaade triipudest), **Takistused**, **Perimeeter** (servaringid ja suund) ja
 **Koridori seaded**. Iga rühm jätab meelde, kas jätsid selle lahti, selles seadmes. Üks
 **Salvesta** nupp säilitab sinu muudatused ja niiduk kasutab neid alates järgmisest niitmisest.
+
+**Vorm või Tabel** *(v2.13)*: lüliti Niitmise seadete ülaosas. **Vorm** on ülal kirjeldatud paneel. **Tabel** näitab iga tsooni reana ja iga niitmisseadet veeruna, kõige peal rida **Kõik tsoonid**, nii et saad tsoone võrrelda ja mitut korraga muuta — vajuta Salvesta ja iga muudetud lahter läheb oma tsooni, muudatus real Kõik tsoonid igasse tsooni. Tsooni oma väärtus on märgitud roheliselt, salvestamata lahter oranžilt (lüliti kõrval olev arv ütleb, mitu neid on) ja ristniitmise nurk kuvatakse ainult Malelaua real. Lohista tsooni selle **⇅** pidemest, et panna see tabelis sinna, kuhu soovid; järjekord jäetakse meelde iga brauseri ja telefoni jaoks ega muuda järjekorda, milles niiduk niidab. Telefonis pöördub ruudustik külili ja seadete nimed on kinnitatud; Pargirežiimis saab iga niiduk oma tabeli. Valik jäetakse meelde.
 
 On üks reegel, mis otsustab, kas seade salvestub kindlatesse tsoonidesse või kõigisse, ja seda tasub mõista, enne kui midagi muudad:
 
@@ -216,6 +215,7 @@ Kõrge või kinnikasvanud muru jaoks: niida valitud tsoonid **ühe käiguga mitu
 - Vajuta **Alusta niitmist**. See töötab **sinu arvutis** — lehe võid sulgeda. Edenemise kaart näitab **Läbimine X/N** ja üldist protsenti.
 - **Läbimiste vahel ta koju ei sõida.** Niiduk naaseb tavaliselt laadimisjaama sel hetkel, kui niitmine lõpeb; läbimiste vahel see sõit ei niidaks midagi, seega võtab Toolkit järgmise läbimise sealt, kus niiduk seisab. Kui aku on päriselt tühjaks saamas, on tal lubatud tavapäraselt laadima minna.
 - Sinu salvestatud lõikekõrgus ja nurk **pannakse automaatselt tagasi**, kui käik lõpeb või tühistatakse.
+- **„Mitte segada“ tunnid** *(v2.13)*: kui need algavad niitmise keskel, jäetakse niiduki enda töö puutumata (niiduk pargib nendeks tundideks), järgmine läbimine ootab nende lõpuni, ja kui niiduk pole mõni minut pärast nende lõppu ise jätkanud, saadab Toolkit ta lõpetama tagasi välja. Sündmuste logi ütleb, millal tunnid algasid.
 
 ## Kasuta mitut kaarti 🧩 🧰
 

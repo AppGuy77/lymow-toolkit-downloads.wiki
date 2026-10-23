@@ -9,6 +9,11 @@ alueillesi samalla kun vedät.
 Yksi **Tallenna**-painike tallentaa muutoksesi, ja valintasi **muistetaan** —
 ne eivät palaa vanhoihin arvoihin, ja ne säilyvät tuoreessa selaimessa.
 
+**Taulukkonäkymä** *(v2.13)*: yläreunan **Lomake / Taulukko** -kytkin näyttää jokaisen alueen rivinä ja jokaisen asetuksen
+sarakkeena, ylimpänä **Kaikki alueet** -rivi. Muuta haluamiasi soluja ja paina Tallenna — jokainen muutettu solu menee omalle
+alueelleen, muutos Kaikki alueet -rivillä jokaiselle alueelle. Alueen oma arvo merkitään vihreällä, tallentamaton solu oranssilla. Vedä
+aluetta sen **⇅**-kahvasta järjestääksesi taulukon uudelleen (näyttöjärjestys; se ei muuta järjestystä, jossa leikkuri leikkaa).
+
 > **Mikään täällä ei muuta jo käynnissä olevaa leikkuuta.** *(v1.47.1)* Leikkuri tallentaa nämä
 > asetukset ja käyttää niitä **seuraavasta** leikkuusta alkaen — näin kone toimii, ei Toolkitin
 > rajoitus. Kokeillaksesi eri asetusta nyt leikattavaan nurmeen: pysäytä leikkuu, tallenna ja
@@ -192,6 +197,11 @@ lataa ja viimeistelee kyseisen kerran itse (sen Lataa ja jatka -toiminto) — aj
 ja seuraava kerta lähetetään vasta, kun nykyinen kerta oikeasti päättyy. Yleiskuva näyttää
 ”Kerta 1/2 odottaa — ladataan”, kun se odottaa. Jos Lataa ja jatka on kytketty pois leikkurista,
 ajo odottaa latausasemalla, kunnes jatkat keskeneräisen kerran itse.
+
+**Myös Älä häiritse -ajat toimivat** *(v2.13)*. Jos ne alkavat kesken ajon, leikkuri pysäköityy niiden ajaksi leikkuu
+kesken; Toolkit jättää sen tehtävän rauhaan, pidättää seuraavaa leikkuukertaa aikojen päättymiseen asti, ja jos leikkuri ei ole
+jatkanut itsestään muutaman minuutin kuluessa niiden päättymisestä, lähettää sen takaisin viimeistelemään. Tapahtumaloki kertoo, milloin ajat
+alkoivat.
 
 ### Ristileikkaa kerta
 

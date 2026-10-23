@@ -249,11 +249,13 @@ a potvrdenia sa zobrazujú v **strede obrazovky**, takže sa nemôžu za ničím
 
 ## Nastavenia kosačky — vedľa mapy ✂️
 
-Štyri nastavenia, s ktorými sa každé kosenie koná, sú vo vlastnom stĺpci **vpravo od mapy** na
-širokej obrazovke (pod ňou na telefóne): **Výška kosenia**, **Rýchlosť nožov** (Eco / Standard / Power / Turbo
+Štyri nastavenia, s ktorými sa kosí každé kosenie, majú na širokej obrazovke vlastný stĺpec **napravo od mapy**
+(na telefóne pod ňou): **Výška kosenia**, **Rýchlosť nožov** (Eco / Standard / Power / Turbo
 ako štyri tlačidlá), **Rýchlosť kosenia** a **Rozostup dráh**. **Uložiť** sa opýta **Vybrané zóny** alebo **Všetky zóny**,
-ak sú zóny vybrané; bez výberu ukladá do všetkých zón *(v2.10.3)*. Hodnoty načíta späť z
-kosačky, až potom povie, že sa prijali.
+keď sú zóny vybrané; bez výberu uloží do všetkých zón *(v2.10.3)*. Hodnoty si pred tým, než oznámi, že sa použili,
+načíta späť z kosačky. Kým sa zobrazuje zobrazenie **Tabuľka** v Nastaveniach kosenia *(v2.13)*, tento stĺpec
+ustúpi — jeho štyri nastavenia sú prvými stĺpcami tabuľky — a mapa s tabuľkou zaberú celú šírku; vráti sa,
+keď prepnete na Formulár alebo panel zavriete.
 
 ## Nastavenia kosenia ✂️
 
@@ -264,6 +266,15 @@ a zbaľujú pomocou ▸ vedľa ich názvov — **Vzor kosenia** (vzor, uhol,
 poradie kosenia, živý náhľad pruhov), **Prekážky**, **Obvod** (okrajové kolá a smer) a
 **Nastavenia prejazdov**. Každá skupina si na tomto zariadení pamätá, či ste ju nechali otvorenú. Jedno
 tlačidlo **Uložiť** zachová, čo ste zmenili, a kosačka to použije od nasledujúceho kosenia.
+
+**Formulár alebo Tabuľka** *(v2.13)*: prepínač v hornej časti Nastavení kosenia. **Formulár** je panel opísaný vyššie.
+**Tabuľka** zobrazí každú zónu ako riadok a každé nastavenie kosenia ako stĺpec, s riadkom **Všetky zóny** navrchu, takže
+môžete zóny porovnávať a meniť viaceré naraz — stlačte Uložiť a každá zmenená bunka ide do svojej zóny, zmena v
+riadku Všetky zóny do každej zóny. Vlastná hodnota zóny je označená zelenou, neuložená bunka oranžovou (počet vedľa
+prepínača hovorí koľko) a uhol krížového kosenia sa zobrazuje iba na riadku so Šachovnicou. Potiahnutím zóny za úchyt **⇅** ju
+umiestnite v tabuľke tam, kam chcete; poradie sa zapamätá pre každý prehliadač aj telefón a nemení
+poradie, v akom kosačka kosí. Na telefóne sa mriežka otočí nabok s pripnutými názvami nastavení; v Režime flotily dostane každá
+kosačka vlastnú tabuľku. Voľba sa zapamätá.
 
 Existuje jedno pravidlo, ktoré rozhoduje o tom, či sa nastavenie uloží pre konkrétne zóny alebo
 pre všetko, a oplatí sa mu porozumieť skôr, než čokoľvek zmeníte:
@@ -292,6 +303,9 @@ zoškrabali.
   skončí; medzi prejazdmi táto cesta nič nepokosí, takže Toolkit nadviaže ďalší prejazd tam, kde
   kosačka stojí. Ak je batéria naozaj slabá, smie sa ako obvykle ísť nabiť.
 - Vaša uložená výška kosenia a uhol sa **automaticky vrátia späť**, keď beh skončí alebo sa zruší.
+- **Hodiny Nerušiť** *(v2.13)*: ak začnú uprostred behu, vlastná úloha kosačky sa nechá na pokoji (kosačka na tie hodiny
+  zaparkuje), ďalší prejazd počká, kým neskončia, a ak kosačka pár minút po ich skončení sama nepokračovala,
+  Toolkit ju pošle späť von dokončiť kosenie. Denník udalostí uvedie, kedy hodiny začali.
 
 ## Použiť viac máp 🧩 🧰
 

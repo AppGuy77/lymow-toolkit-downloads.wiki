@@ -247,11 +247,13 @@ patvirtinimai rodomi **ekrano centre**, kad negalėtų pasislėpti už nieko.
 
 ## Vejapjovės nustatymai — šalia žemėlapio ✂️
 
-Keturi nustatymai, pagal kuriuos atliekamas kiekvienas pjovimas, yra atskirame stulpelyje **dešinėje nuo žemėlapio**
-plačiame ekrane (po juo telefone): **Pjovimo aukštis**, **Peilių greitis** (Eco / Standard / Power / Turbo
-kaip keturi mygtukai), **Pjovimo greitis** ir **Juostų tarpas**. **Išsaugoti** klausia **Pasirinktos zonos** arba **Visos zonos**,
-kai zonos pasirinktos; kai nieko nepasirinkta, išsaugo visoms zonoms *(v2.10.3)*. Prieš pranešdama, kad reikšmės pritaikytos, ji perskaito jas atgal
-iš vejapjovės.
+Keturi nustatymai, kuriais pjaunamas kiekvienas pjovimas, plačiame ekrane yra savame stulpelyje **žemėlapio dešinėje**
+(telefone — po juo): **Pjovimo aukštis**, **Peilių greitis** (Eco / Standard / Power / Turbo
+keturiais mygtukais), **Pjovimo greitis** ir **Juostų tarpas**. **Išsaugoti** paklausia **Pasirinktos zonos** ar **Visos zonos**,
+kai zonos pasirinktos; nieko nepasirinkus išsaugoma visoms zonoms *(v2.10.3)*. Prieš pasakydamas, kad reikšmės pritaikytos,
+jis nuskaito jas atgal iš vejapjovės. Kol rodomas Pjovimo nustatymų **Lentelės** rodinys *(v2.13)*, šis stulpelis
+pasitraukia — jo keturi nustatymai yra pirmieji lentelės stulpeliai — o žemėlapis ir lentelė užima visą plotį; jis
+grįžta perjungus į Formą arba uždarius skydelį.
 
 ## Pjovimo nustatymai ✂️
 
@@ -261,6 +263,15 @@ išsiskleidžia ar susitraukia paspaudus ▸ šalia jų pavadinimų — **Pjovim
 pjovimo tvarka, tiesioginė juostų peržiūra), **Kliūtys**, **Perimetras** (kraštų ratai ir kryptis) ir
 **Koridoriaus nustatymai**. Kiekviena grupė šiame įrenginyje prisimena, ar palikote ją atvirą. Vienas
 mygtukas **Išsaugoti** išsaugo jūsų pakeitimus, o vejapjovė juos naudoja nuo kito pjovimo.
+
+**Forma ar Lentelė** *(v2.13)*: jungiklis Pjovimo nustatymų viršuje. **Forma** — tai aukščiau aprašytas skydelis.
+**Lentelė** rodo kiekvieną zoną kaip eilutę, o kiekvieną pjovimo nustatymą kaip stulpelį, su eilute **Visos zonos** viršuje, kad
+galėtumėte palyginti zonas ir pakeisti kelias iš karto — paspauskite Išsaugoti, ir kiekvienas pakeistas langelis nukeliauja į savo zoną,
+o pakeitimas eilutėje Visos zonos — į kiekvieną zoną. Zonos sava reikšmė pažymėta žaliai, neišsaugotas langelis — oranžiškai
+(skaičius šalia jungiklio sako, kiek jų), o kryžminio pjovimo kampas rodomas tik Šachmatų lentos eilutėje. Tempkite zoną už jos **⇅** rankenėlės,
+kad padėtumėte ją lentelėje ten, kur norite; tvarka įsimenama visoms naršyklėms ir telefonams ir nekeičia tvarkos,
+kuria vejapjovė pjauna. Telefone tinklelis pasisuka šonu, o nustatymų pavadinimai prisegami; Parko režime kiekviena
+vejapjovė gauna savo lentelę. Pasirinkimas įsimenamas.
 
 Yra viena taisyklė, kuri nulemia, ar nustatymas išsaugomas konkrečioms zonoms, ar viskam, ir
 ją verta suprasti prieš ką nors keičiant:
@@ -288,6 +299,9 @@ savo **pjovimo aukščiu**, kad žolę nuleistumėte palaipsniui, o ne nuskustum
   vejapjovė stovi. Jei akumuliatorius tikrai išsikrovęs, jai leidžiama nuvažiuoti įsikrauti kaip įprasta.
 - Jūsų išsaugotas pjovimo aukštis ir kampas **automatiškai grąžinami**, kai paleidimas baigiasi arba
   atšaukiamas.
+- **Režimo „Netrukdyti“ valandos** *(v2.13)*: jei jos prasideda vidury darbo, vejapjovės užduotis neliečiama (vejapjovė
+  joms sustoja stotelėje), kitas praėjimas laukia, kol jos baigsis, o jei vejapjovė pati netęsia darbo praėjus kelioms minutėms
+  po jų pabaigos, Toolkit išsiunčia ją užbaigti. Įvykių žurnalas pasako, kada valandos prasidėjo.
 
 ## Kelių žemėlapių naudojimas 🧩 🧰
 

@@ -9,6 +9,11 @@ sulle tue zone mentre trascini.
 Un solo pulsante **Salva** salva ciò che hai cambiato, e le tue scelte vengono **ricordate** —
 non tornano ai vecchi valori, e sopravvivono a un browser nuovo.
 
+**Vista Tabella** *(v2.13)*: l'interruttore **Modulo / Tabella** in cima mostra ogni zona come una riga e ogni impostazione come una
+colonna, con una riga **Tutte le zone** in alto. Modifica le celle che vuoi e premi Salva — ogni cella modificata va alla sua
+zona, una modifica nella riga Tutte le zone a ogni zona. Il valore proprio di una zona è segnato in verde, una cella non salvata in arancione. Trascina
+una zona dalla sua maniglia **⇅** per riordinare la tabella (un ordine di visualizzazione; non cambia l'ordine in cui il robot taglia).
+
 > **Nulla di ciò che c'è qui cambia un taglio già in corso.** *(v1.47.1)* Il robot memorizza queste
 > impostazioni e le usa dal **prossimo** taglio — è così che funziona la macchina, non un limite del
 > Toolkit. Per provare un'impostazione diversa sull'erba che stai tagliando adesso: ferma il taglio, salva e
@@ -193,6 +198,11 @@ si ricarica e finisce quella passata da solo (il suo comportamento Ricarica e ri
 valida e la passata successiva viene inviata solo quando quella in corso finisce davvero. La Panoramica mostra
 «Passata 1 di 2 in attesa — in ricarica» mentre aspetta. Se Ricarica e riprendi è disattivata sul robot,
 la sessione aspetta alla base finché non riprendi tu stesso la passata incompiuta.
+
+**Funzionano anche le ore di Non disturbare** *(v2.13)*. Se iniziano a metà sessione il robot si mette in sosta per quelle ore con il taglio
+non finito; il Toolkit lascia quell'attività com'è, trattiene la passata successiva finché le ore non finiscono, e se il robot non ha
+proseguito da solo qualche minuto dopo la loro fine, lo rimanda fuori a finire. Il Registro eventi dice quando le ore
+sono iniziate.
 
 ### Taglio incrociato di una passata
 

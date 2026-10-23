@@ -253,11 +253,13 @@ confirmações aparecem no **centro do ecrã** para que não se possam esconder 
 
 ## Definições do robô — ao lado do mapa ✂️
 
-As quatro definições com que cada corte é feito ficam na sua própria coluna **à direita do mapa** num ecrã
-largo (por baixo dele num telemóvel): **Altura de corte**, **Velocidade das lâminas** (Eco / Normal / Potente / Turbo
-como quatro botões), **Velocidade de corte** e **Espaçamento das passagens**. **Guardar** pergunta **Zonas selecionadas** ou **Todas as zonas**
-quando há zonas selecionadas; com nada selecionado guarda em todas as zonas *(v2.10.3)*. Lê os valores de volta do
-robô antes de dizer que foram aplicados.
+As quatro definições com que todos os cortes são feitos ficam na sua própria coluna **à direita do mapa** num
+ecrã largo (por baixo dele num telemóvel): **Altura de corte**, **Velocidade das lâminas** (Eco / Normal / Potente / Turbo
+em quatro botões), **Velocidade de corte** e **Espaçamento das passagens**. **Guardar** pergunta **Zonas selecionadas** ou **Todas as zonas**
+quando há zonas selecionadas; sem nada selecionado guarda em todas as zonas *(v2.10.3)*. Lê os valores de volta do
+robô antes de dizer que foram aplicados. Enquanto a vista **Tabela** das Definições de corte está visível *(v2.13)*, esta coluna
+afasta-se — as suas quatro definições são as primeiras colunas da tabela — e o mapa e a tabela ocupam toda a largura;
+volta quando muda para Formulário ou fecha o painel.
 
 ## Definições de corte ✂️
 
@@ -268,6 +270,15 @@ abrem ou fecham com o ▸ junto aos nomes — **Padrão de corte** (padrão, ân
 ordem de corte, pré-visualização das faixas em direto), **Obstáculos**, **Perímetro** (voltas de bordo e direção) e
 **Definições dos corredores**. Cada grupo lembra-se se o deixou aberto, neste dispositivo. Um só
 botão **Guardar** mantém o que alterou, e o robô usa-o a partir do próximo corte.
+
+**Formulário ou Tabela** *(v2.13)*: o comutador no topo das Definições de corte. **Formulário** é o painel descrito acima.
+**Tabela** mostra cada zona como uma linha e cada definição de corte como uma coluna, com uma linha **Todas as zonas** no topo, para
+poder comparar zonas e alterar várias de uma vez — prima Guardar e cada célula alterada vai para a sua zona, uma alteração na
+linha Todas as zonas para todas as zonas. O valor próprio de uma zona fica marcado a verde, uma célula por guardar a laranja (um contador ao lado do
+comutador diz quantas), e o ângulo do corte cruzado só aparece numa linha em Xadrez. Arraste uma zona pela sua pega **⇅** para
+a pôr onde quiser na tabela; a ordem é memorizada para todos os navegadores e telemóveis e não altera a
+ordem pela qual o robô corta. Num telemóvel a grelha fica de lado com os nomes das definições fixos; em Modo frota cada
+robô tem a sua própria tabela. A escolha é memorizada.
 
 Há uma regra que decide se uma definição é guardada em zonas específicas ou em tudo, e vale a pena
 percebê-la antes de alterar seja o que for:
@@ -298,6 +309,9 @@ passagem à sua **própria altura de corte**, para baixar a relva gradualmente e
   costume.
 - A sua altura e ângulo de corte guardados são **repostos automaticamente** quando a execução termina
   ou é cancelada.
+- **Horário Não incomodar** *(v2.13)*: se começar a meio de um corte, a própria tarefa do robô fica intocada (o robô para
+  durante esse período), a passagem seguinte espera até ele terminar e, se o robô não tiver continuado sozinho alguns minutos
+  depois de terminar, o Toolkit envia-o de volta para acabar. O Registo de eventos diz quando o horário começou.
 
 ## Usar vários mapas 🧩 🧰
 

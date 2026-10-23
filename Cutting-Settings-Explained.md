@@ -9,6 +9,11 @@ zones as you drag.
 One **Save** button saves what you changed, and your choices are **remembered** —
 they don't bounce back to old values, and they survive a fresh browser.
 
+**Table view** *(v2.13)*: the **Form / Table** switch at the top shows every zone as a row and every setting as a
+column, with an **All zones** row on top. Change the cells you want and press Save — each changed cell goes to its
+zone, a change in the All zones row to every zone. A zone's own value is marked green, an unsaved cell orange. Drag
+a zone by its **⇅** handle to reorder the table (a display order; it does not change the order the mower mows in).
+
 > **Nothing here changes a mow that is already running.** *(v1.47.1)* The mower stores these
 > settings and uses them from the **next** mow — that is how the machine works, not a Toolkit
 > limitation. To try a different setting on grass you are cutting now: stop the mow, save, and
@@ -191,6 +196,11 @@ recharges, and finishes that pass by itself (its Recharge & Resume behavior) —
 and the next pass is sent only when the current pass genuinely ends. The Overview shows
 "Pass 1 of 2 on hold — recharging" while it waits. If Recharge & Resume is off on the mower,
 the run waits at the dock until you resume the unfinished pass yourself.
+
+**Do Not Disturb hours work too** *(v2.13)*. If they begin mid-run the mower parks for them with its mow
+unfinished; the Toolkit leaves that task alone, holds the next pass until the hours end, and if the mower has not
+carried on by itself a few minutes after they end, sends it back out to finish. The Event log says when the hours
+began.
 
 ### Cross-cut a pass
 

@@ -186,10 +186,13 @@ Minden fontos művelet (Nyírás indítása, Megszakítás, Dokkolás) előbb gy
 
 ## Fűnyíró beállításai — a térkép mellett ✂️
 
-A négy beállítás, amellyel minden nyírás történik, külön oszlopban van **a térkép jobb oldalán** széles képernyőn (telefonon alatta): **Vágásmagasság**, **Késsebesség** (Eco / Normál / Erős / Turbo
-négy gombként), **Nyírási sebesség** és **Sávtávolság**. A **Mentés** rákérdez: **Kijelölt zónák** vagy **Minden zóna**,
-ha vannak kijelölt zónák; ha nincs semmi kijelölve, minden zónába ment *(v2.10.3)*. Visszaolvassa az értékeket
-a fűnyíróról, mielőtt azt mondja, hogy érvénybe léptek.
+A négy beállítás, amellyel minden nyírás készül, széles képernyőn saját oszlopban ül **a térképtől jobbra**
+(telefonon alatta): **Vágásmagasság**, **Késsebesség** (Eco / Normál / Erős / Turbo négy gombként),
+**Nyírási sebesség** és **Sávtávolság**. A **Mentés** megkérdezi: **Kijelölt zónák** vagy **Minden zóna**,
+ha vannak kijelölt zónák; kijelölés nélkül minden zónába ment *(v2.10.3)*. Az értékeket visszaolvassa a
+fűnyíróról, mielőtt sikeresnek jelentené. Amíg a Nyírási beállítások **Táblázat** nézete látszik *(v2.13)*, ez az oszlop
+félreáll — négy beállítása a táblázat első oszlopa —, a térkép és a táblázat pedig a teljes szélességet elfoglalja;
+visszatér, amikor Űrlapra vált, vagy bezárja a panelt.
 
 ## Nyírási beállítások ✂️
 
@@ -199,6 +202,15 @@ ki vagy csukódnak össze — **Vágási minta** (minta, szög,
 nyírási sorrend, élő csíkelőnézet), **Akadályok**, **Szegély** (szegélykörök és irány) és
 **Átjáró-beállítások**. Minden csoport megjegyzi, hogy nyitva hagyta-e, ezen az eszközön. Egyetlen
 **Mentés** gomb megőrzi a módosításokat, és a fűnyíró a következő nyírástól azt használja.
+
+**Űrlap vagy Táblázat** *(v2.13)*: a Nyírási beállítások tetején lévő kapcsoló. Az **Űrlap** a fent leírt panel.
+A **Táblázat** minden zónát sorként, minden nyírási beállítást oszlopként mutat, felül egy **Minden zóna** sorral, így
+összehasonlíthatja a zónákat, és egyszerre többet is módosíthat — nyomja meg a Mentést, és minden módosított cella a saját
+zónájába kerül, a Minden zóna sor módosítása pedig minden zónába. A zóna saját értéke zöld jelölést kap, a mentetlen cella
+narancssárgát (a kapcsoló melletti szám mutatja, hány van), a keresztnyírási szög pedig csak Sakktábla soron látszik. Húzza a
+zónát a **⇅** fogantyújánál fogva oda, ahová a táblázatban szeretné; a sorrendet minden böngésző és telefon megjegyzi, és
+nem változtatja meg a sorrendet, amelyben a fűnyíró nyír. Telefonon a rács oldalra fordul, a beállítások nevei rögzítve;
+Flottamódban minden fűnyíró saját táblázatot kap. A választás megjegyzésre kerül.
 
 Van egy szabály, amely eldönti, hogy egy beállítás bizonyos zónákra vagy mindenre mentődik-e, és érdemes megérteni, mielőtt bármit módosítana:
 
@@ -216,6 +228,9 @@ Magas vagy elburjánzott fűhöz: nyírja le a kiválasztott zónákat **egy men
 - Nyomja meg a **Nyírás indítása** gombot. **A számítógépén** fut – bezárhatja az oldalt. A folyamatkártya a **X/N. menetet** és az összesített százalékot mutatja.
 - **A menetek között nem megy haza.** A fűnyíró normál esetben visszatér a töltőállomásra abban a pillanatban, hogy egy nyírás befejeződik; a menetek között az az út nem nyírna semmit, ezért a Toolkit onnan folytatja a következő menetet, ahol a fűnyíró áll. Ha az akkumulátor valóban lemerült, a szokásos módon elmehet tölteni.
 - A mentett vágásmagassága és szöge **automatikusan visszaáll**, amikor a folyamat befejeződik vagy megszakad.
+- **Ne zavarjanak időszak** *(v2.13)*: ha nyírás közben kezdődik, a fűnyíró saját feladata érintetlen marad (a fűnyíró
+  parkol az időszakra), a következő menet megvárja a végét, és ha a fűnyíró néhány perccel az időszak vége után sem ment
+  tovább magától, a Toolkit újra kiküldi, hogy befejezze. Az Eseménynapló jelzi, mikor kezdődött az időszak.
 
 ## Több térkép használata 🧩 🧰
 

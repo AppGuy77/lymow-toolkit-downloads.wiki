@@ -9,6 +9,12 @@ Mähstreifen auf deine Zonen zeichnet.
 Ein **Speichern**-Knopf speichert, was du geändert hast, und deine Entscheidungen werden **gemerkt** —
 sie springen nicht auf alte Werte zurück und überleben einen frischen Browser.
 
+**Tabellenansicht** *(v2.13)*: der Schalter **Formular / Tabelle** oben zeigt jede Zone als Zeile und jede Einstellung als
+Spalte, mit einer Zeile **Alle Zonen** ganz oben. Ändere die gewünschten Zellen und drücke Speichern — jede geänderte Zelle geht an
+ihre Zone, eine Änderung in der Zeile „Alle Zonen“ an jede Zone. Der eigene Wert einer Zone ist grün markiert, eine ungespeicherte
+Zelle orange. Ziehe eine Zone an ihrem **⇅**-Griff, um die Tabelle neu zu ordnen (eine Anzeigereihenfolge; sie ändert nicht die
+Reihenfolge, in der der Mäher mäht).
+
 > **Nichts hier ändert einen Mähvorgang, der bereits läuft.** *(v1.47.1)* Der Mäher speichert diese
 > Einstellungen und verwendet sie ab dem **nächsten** Mähvorgang — so funktioniert die Maschine, das ist keine
 > Einschränkung des Toolkits. Um eine andere Einstellung auf dem Gras auszuprobieren, das du gerade mähst: Mähvorgang stoppen, speichern und
@@ -194,6 +200,11 @@ lädt und beendet diesen Durchgang von selbst (sein Verhalten „Aufladen & Fort
 und der nächste Durchgang wird erst gesendet, wenn der aktuelle wirklich zu Ende ist. Die Übersicht zeigt
 „Durchgang 1 von 2 pausiert — lädt“, solange er wartet. Ist „Aufladen & Fortsetzen“ am Mäher ausgeschaltet,
 wartet der Durchlauf an der Ladestation, bis du den unfertigen Durchgang selbst fortsetzt.
+
+**„Nicht stören“-Zeiten funktionieren ebenfalls** *(v2.13)*. Beginnen sie mitten im Lauf, parkt der Mäher dafür mit
+unvollendetem Mähvorgang; das Toolkit lässt diese Aufgabe in Ruhe, hält den nächsten Durchgang zurück, bis die Zeiten enden, und
+schickt den Mäher, wenn er ein paar Minuten nach ihrem Ende nicht von selbst weitergemacht hat, wieder los, um fertig zu mähen.
+Das Ereignisprotokoll sagt, wann die Zeiten begonnen haben.
 
 ### Einen Durchgang als Kreuzschnitt
 

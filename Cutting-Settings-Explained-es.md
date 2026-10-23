@@ -9,6 +9,11 @@ zonas mientras arrastras.
 Un solo botón **Guardar** guarda lo que cambiaste, y tus elecciones se **recuerdan** —
 no vuelven a los valores antiguos y sobreviven a un navegador nuevo.
 
+**Vista Tabla** *(v2.13)*: el conmutador **Formulario / Tabla** de la parte superior muestra cada zona como una fila y cada ajuste como una
+columna, con una fila **Todas las zonas** arriba. Cambia las celdas que quieras y pulsa Guardar — cada celda cambiada va a su
+zona, y un cambio en la fila Todas las zonas, a todas las zonas. El valor propio de una zona se marca en verde, una celda sin guardar en naranja. Arrastra
+una zona por su tirador **⇅** para reordenar la tabla (es un orden de presentación; no cambia el orden en que corta el robot).
+
 > **Nada de aquí cambia un corte que ya está en marcha.** *(v1.47.1)* El robot guarda estos
 > ajustes y los usa a partir del **siguiente** corte: así funciona la máquina, no es una limitación
 > del Toolkit. Para probar un ajuste distinto en la hierba que estás cortando ahora: detén el corte, guarda y
@@ -191,6 +196,11 @@ recarga y termina esa pasada por sí solo (su comportamiento de Recargar y reanu
 y la siguiente pasada se envía solo cuando la pasada actual termina de verdad. El Resumen muestra
 «Pasada 1 de 2 en espera — recargando» mientras aguarda. Si Recargar y reanudar está desactivado en el robot,
 la ejecución espera en la estación hasta que reanudes tú mismo la pasada sin terminar.
+
+**El horario de No molestar también se respeta** *(v2.13)*. Si empieza a mitad de ejecución, el robot aparca durante ese horario con el corte
+sin terminar; el Toolkit deja esa tarea en paz, retiene la siguiente pasada hasta que termine el horario y, si el robot no ha
+continuado por su cuenta unos minutos después de terminar, lo envía de nuevo a acabar. El Registro de eventos dice cuándo empezó
+el horario.
 
 ### Corte cruzado en una pasada
 

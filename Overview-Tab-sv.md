@@ -247,11 +247,13 @@ bekräftelserna visas **mitt på skärmen** så att de inte kan gömma sig bakom
 
 ## Klipparinställningar — bredvid kartan ✂️
 
-De fyra inställningar som varje klippning görs med ligger i en egen kolumn **till höger om kartan** på en
+De fyra inställningar varje klippning klipps med ligger i en egen kolumn **till höger om kartan** på en
 bred skärm (under den på en telefon): **Klipphöjd**, **Knivhastighet** (Eco / Standard / Power / Turbo
 som fyra knappar), **Klipphastighet** och **Banavstånd**. **Spara** frågar **Valda zoner** eller **Alla zoner**
-när zoner är valda; utan något valt sparar den till alla zoner *(v2.10.3)*. Den läser tillbaka värdena från
-klipparen innan den säger att de tog.
+när zoner är markerade; utan något markerat sparar den till alla zoner *(v2.10.3)*. Den läser tillbaka värdena från
+klipparen innan den säger att de tog. Medan **Tabell**-vyn i Klippinställningar visas *(v2.13)* kliver den här kolumnen
+åt sidan — dess fyra inställningar är tabellens första kolumner — och kartan och tabellen tar hela bredden; den
+kommer tillbaka när du byter till Formulär eller stänger panelen.
 
 ## Klippinställningar ✂️
 
@@ -261,6 +263,15 @@ Klippparametrar öppnar allt annat om *hur* den klipper, i fyra grupper som viks
 namnen — **Klippmönster** (mönster, vinkel, klippordning, live-förhandsvisning av ränderna), **Hinder**, **Kant** (kantvarv och riktning) och
 **Passageinställningar**. Varje grupp kommer ihåg om du lämnade den öppen, på den här enheten. En
 **Spara**-knapp behåller det du ändrade, och klipparen använder det från din nästa klippning.
+
+**Formulär eller Tabell** *(v2.13)*: knappen högst upp i Klippinställningar. **Formulär** är panelen som beskrivs ovan.
+**Tabell** visar varje zon som en rad och varje klippinställning som en kolumn, med en rad **Alla zoner** överst, så att
+du kan jämföra zoner och ändra flera på en gång — tryck på Spara så går varje ändrad cell till sin zon, en ändring på
+raden Alla zoner till alla zoner. En zons eget värde markeras grönt, en osparad cell orange (en siffra bredvid
+knappen säger hur många), och korsklippningsvinkeln visas bara på en Schackbräde-rad. Dra en zon i dess **⇅**-handtag för att
+lägga den där du vill i tabellen; ordningen kommer ihåg för alla webbläsare och telefoner och ändrar inte
+ordningen klipparen klipper i. På en telefon vänds rutnätet på sidan med inställningsnamnen fastnålade; i Flottläge får varje
+klippare en egen tabell. Valet kommer ihåg.
 
 Det finns en regel som avgör om en inställning sparas till specifika zoner eller till allt, och
 den är värd att förstå innan du ändrar något:
@@ -288,6 +299,9 @@ sin **egen klipphöjd**, så att du tar ned gräset gradvis i stället för att 
   klipparen står. Om batteriet verkligen är lågt får den åka och ladda som vanligt.
 - Din sparade klipphöjd och vinkel **återställs automatiskt** när körningen är klar eller
   avbryts.
+- **Stör ej-tiderna** *(v2.13)*: om de börjar mitt under en körning lämnas klipparens eget uppdrag i fred (klipparen parkerar
+  under tiderna), nästa omgång väntar tills de är slut, och om klipparen inte har fortsatt av sig själv några minuter
+  efter att de är slut skickar Toolkit ut den igen för att avsluta. Händelseloggen säger när tiderna började.
 
 ## Använd flera kartor 🧩 🧰
 

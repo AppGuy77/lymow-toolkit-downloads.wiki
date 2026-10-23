@@ -248,11 +248,13 @@ potvrzení se objevují **uprostřed obrazovky**, takže se za nic nemohou schov
 
 ## Nastavení sekačky — vedle mapy ✂️
 
-Čtyři nastavení, kterými se každé sekání provádí, jsou ve vlastním sloupci **vpravo od mapy** na
-širokém displeji (pod ní na telefonu): **Výška sekání**, **Rychlost nožů** (Eco / Standard / Power / Turbo
-jako čtyři tlačítka), **Rychlost sekání** a **Rozestup drah**. **Uložit** se zeptá na **Vybrané zóny** nebo **Všechny zóny**,
-pokud jsou zóny vybrané; bez výběru uloží do všech zón *(v2.10.3)*. Hodnoty si přečte zpět ze
-sekačky, než oznámí, že se ujaly.
+Čtyři nastavení, se kterými se seká každé sekání, mají vlastní sloupec **napravo od mapy** na
+široké obrazovce (na telefonu pod ní): **Výška sekání**, **Rychlost nožů** (Eco / Standard / Power / Turbo
+jako čtyři tlačítka), **Rychlost sekání** a **Rozestup drah**. **Uložit** se zeptá **Vybrané zóny** nebo **Všechny zóny**,
+když jsou zóny vybrané; když není vybráno nic, uloží do všech zón *(v2.10.3)*. Před tím, než řekne, že se hodnoty
+uplatnily, je načte zpět ze sekačky. Když se zobrazuje zobrazení **Tabulka** Nastavení sekání *(v2.13)*, tento sloupec
+ustoupí — jeho čtyři nastavení jsou prvními sloupci tabulky — a mapa s tabulkou zaberou celou šířku; vrátí se,
+jakmile přepnete na Formulář nebo panel zavřete.
 
 ## Nastavení sekání ✂️
 
@@ -263,6 +265,15 @@ a sbalují pomocí ▸ vedle jejich názvů — **Vzor sekání** (vzor, úhel,
 pořadí sekání, živý náhled pruhů), **Překážky**, **Obvod** (okrajová kola a směr) a
 **Nastavení průjezdů**. Každá skupina si na tomto zařízení pamatuje, zda jste ji nechali otevřenou. Jedno
 tlačítko **Uložit** ponechá, co jste změnili, a sekačka to použije od příštího sekání.
+
+**Formulář nebo Tabulka** *(v2.13)*: přepínač v horní části Nastavení sekání. **Formulář** je panel popsaný výše.
+**Tabulka** zobrazuje každou zónu jako řádek a každé nastavení sekání jako sloupec, s řádkem **Všechny zóny** nahoře, takže
+můžete zóny porovnat a změnit několik najednou — stiskněte Uložit a každá změněná buňka jde do své zóny, změna v
+řádku Všechny zóny do každé zóny. Vlastní hodnota zóny je označena zeleně, neuložená buňka oranžově (počet vedle
+přepínače říká kolik) a úhel křížového sekání se zobrazuje jen na řádku se Šachovnicí. Tažením zóny za její úchyt **⇅** ji
+umístíte v tabulce, kam chcete; pořadí se pamatuje pro každý prohlížeč a telefon a nemění pořadí, ve kterém
+sekačka seká. Na telefonu se mřížka otočí na šířku s připnutými názvy nastavení; v Režimu flotily dostane každá
+sekačka vlastní tabulku. Volba se pamatuje.
 
 Existuje jedno pravidlo, které rozhoduje, zda se nastavení uloží pro konkrétní zóny, nebo pro vše,
 a než cokoli změníte, vyplatí se mu porozumět:
@@ -289,6 +300,9 @@ Pro vysokou nebo přerostlou trávu: posekejte vybrané zóny **několikrát v j
   skončí; mezi průjezdy by ta cesta nic neposekala, takže Toolkit navazuje dalším průjezdem tam, kde
   sekačka stojí. Pokud je baterie opravdu slabá, smí jet nabít jako obvykle.
 - Vaše uložená výška a úhel sekání se po dokončení nebo zrušení běhu **automaticky vrátí zpět**.
+- **Hodiny Nerušit** *(v2.13)*: pokud začnou uprostřed běhu, vlastní úloha sekačky zůstane nedotčena (sekačka na
+  tyto hodiny zaparkuje), další průjezd počká, až skončí, a pokud sekačka pár minut po jejich skončení sama
+  nepokračovala, Toolkit ji pošle zpět, aby dokončila. Protokol událostí říká, kdy hodiny začaly.
 
 ## Použít více map 🧩 🧰
 

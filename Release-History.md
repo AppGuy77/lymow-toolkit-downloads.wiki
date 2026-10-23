@@ -1,5 +1,19 @@
 # Release History
 
+## v2.13.0 — 2026-10-22
+
+A table of every zone's settings, and a catch-up mow fix for Do Not Disturb hours. **Every zone and every setting in one
+table**: Mowing settings has a **Form / Table** switch; Table shows every zone as a row and every cutting setting as a
+column, with an **All zones** row on top, so you can compare zones and change several at once — press Save and each
+changed cell goes to its zone, a change in the All zones row to every zone. A zone's own value is marked green, an unsaved
+cell orange, and the cross-cut angle shows only on a Chess Board row. Drag a zone by its ⇅ handle to put it where you want
+(remembered on every browser and phone; it does not change the order the mower mows in). On a phone the grid turns
+sideways with the setting names pinned; in Fleet Mode each mower gets its own table. **While the table shows, the Mower
+settings column steps aside** and the map and the table take the full width. **A catch-up (multi-pass) mow should no
+longer be cut off by Do Not Disturb hours**: the Toolkit leaves the mower's own task alone, holds the next pass until the
+hours end, and if the mower has not carried on by itself a few minutes after they end, sends it back out to finish; the
+Event log says when the hours began. More of the Toolkit in your language.
+
 ## v2.12.2 — 2026-10-22
 
 A game-controller fix. **The controller you press is the one the Remote reads**: some Bluetooth headsets show up to the

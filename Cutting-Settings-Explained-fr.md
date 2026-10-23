@@ -9,6 +9,11 @@ de tonte sur vos zones pendant que vous faites glisser.
 Un seul bouton **Enregistrer** enregistre ce que vous avez modifié, et vos choix sont **mémorisés** —
 ils ne reviennent pas aux anciennes valeurs, et ils survivent à un nouveau navigateur.
 
+**Vue Tableau** *(v2.13)* : le sélecteur **Formulaire / Tableau** en haut affiche chaque zone en ligne et chaque réglage en
+colonne, avec une ligne **Toutes les zones** en haut. Modifiez les cellules voulues et appuyez sur Enregistrer — chaque cellule modifiée va à sa
+zone, une modification dans la ligne Toutes les zones à toutes les zones. La valeur propre d'une zone est marquée en vert, une cellule non enregistrée en orange. Faites glisser
+une zone par sa poignée **⇅** pour réordonner le tableau (un ordre d'affichage ; il ne change pas l'ordre dans lequel la tondeuse tond).
+
 > **Rien ici ne modifie une tonte déjà en cours.** *(v1.47.1)* La tondeuse mémorise ces
 > réglages et les utilise à partir de la **prochaine** tonte — c'est ainsi que la machine fonctionne, ce n'est pas une
 > limitation du Toolkit. Pour essayer un autre réglage sur l'herbe que vous coupez en ce moment : arrêtez la tonte, enregistrez, et
@@ -193,6 +198,11 @@ se recharge et termine cette passe toute seule (son comportement « Recharger et
 en cours et la passe suivante n'est envoyée que lorsque la passe actuelle se termine réellement. L'Aperçu affiche
 « Passe 1/2 en attente — recharge » pendant qu'elle attend. Si « Recharger et reprendre » est désactivé sur la tondeuse,
 la tonte attend à la station jusqu'à ce que vous repreniez vous-même la passe inachevée.
+
+**Les heures Ne pas déranger sont aussi respectées** *(v2.13)*. Si elles commencent en pleine tonte, la tondeuse se gare pour ces heures avec sa tonte
+inachevée ; le Toolkit laisse cette tâche telle quelle, retient la passe suivante jusqu'à la fin des heures, et si la tondeuse n'a pas
+continué d'elle-même quelques minutes après leur fin, la renvoie terminer. Le Journal des événements indique quand les heures
+ont commencé.
 
 ### Tonte croisée sur une passe
 

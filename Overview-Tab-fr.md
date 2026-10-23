@@ -247,11 +247,13 @@ les confirmations apparaissent au **centre de l'écran** pour ne jamais se cache
 
 ## Réglages de la tondeuse — à côté de la carte ✂️
 
-Les quatre réglages avec lesquels chaque tonte est coupée se trouvent dans leur propre colonne **à droite de la carte** sur un
-grand écran (en dessous sur un téléphone) : **Hauteur de coupe**, **Vitesse des lames** (Éco / Standard / Puissance / Turbo
+Les quatre réglages avec lesquels chaque tonte est coupée ont leur propre colonne **à droite de la carte** sur un
+grand écran (sous la carte sur un téléphone) : **Hauteur de coupe**, **Vitesse des lames** (Éco / Standard / Puissance / Turbo
 en quatre boutons), **Vitesse de tonte** et **Espacement des passes**. **Enregistrer** demande **Zones sélectionnées** ou **Toutes les zones**
-quand des zones sont sélectionnées ; sans sélection, il enregistre sur toutes les zones *(v2.10.3)*. Il relit les valeurs depuis
-la tondeuse avant d'indiquer qu'elles ont été prises en compte.
+quand des zones sont sélectionnées ; sans sélection, il enregistre pour toutes les zones *(v2.10.3)*. Il relit les valeurs depuis
+la tondeuse avant de dire qu'elles ont été prises en compte. Pendant que la vue **Tableau** des Réglages de tonte est affichée *(v2.13)*, cette colonne
+s'efface — ses quatre réglages sont les premières colonnes du tableau — et la carte et le tableau prennent toute la largeur ; elle
+revient quand vous repassez en Formulaire ou fermez le panneau.
 
 ## Réglages de tonte ✂️
 
@@ -262,6 +264,15 @@ ou se replient avec le ▸ à côté de leur nom — **Motif de coupe** (motif, 
 ordre de tonte, aperçu des bandes en direct), **Obstacles**, **Périmètre** (tours de bordure et sens) et
 **Réglages des couloirs**. Chaque groupe mémorise s'il était ouvert ou fermé, sur cet appareil. Un seul
 bouton **Enregistrer** conserve ce que vous avez modifié, et la tondeuse l'utilise dès votre prochaine tonte.
+
+**Formulaire ou Tableau** *(v2.13)* : le sélecteur en haut des Réglages de tonte. **Formulaire** est le panneau décrit ci-dessus.
+**Tableau** affiche chaque zone en ligne et chaque réglage de coupe en colonne, avec une ligne **Toutes les zones** en haut, pour
+comparer les zones et en modifier plusieurs à la fois — appuyez sur Enregistrer et chaque cellule modifiée va à sa zone, une modification dans
+la ligne Toutes les zones à toutes les zones. La valeur propre d'une zone est marquée en vert, une cellule non enregistrée en orange (un compteur à côté du
+sélecteur indique combien), et l'angle de croisement n'apparaît que sur une ligne en Damier. Faites glisser une zone par sa poignée **⇅** pour
+la placer où vous voulez dans le tableau ; l'ordre est mémorisé pour tous les navigateurs et téléphones et ne change pas
+l'ordre dans lequel la tondeuse tond. Sur un téléphone, la grille se met en travers avec les noms des réglages épinglés ; en Mode flotte, chaque
+tondeuse a son propre tableau. Le choix est mémorisé.
 
 Une seule règle décide si un réglage s'enregistre pour des zones précises ou pour tout, et
 elle mérite d'être comprise avant de modifier quoi que ce soit :
@@ -289,6 +300,9 @@ sa **propre hauteur de coupe**, afin de rabattre l'herbe progressivement au lieu
   la tondeuse se trouve. Si la batterie est vraiment faible, elle est autorisée à aller se recharger comme d'habitude.
 - Votre hauteur de coupe et votre angle enregistrés sont **remis en place automatiquement** quand la session se termine ou est
   annulée.
+- **Heures Ne pas déranger** *(v2.13)* : si elles commencent en pleine tonte, la tâche propre de la tondeuse est laissée telle quelle (la tondeuse se gare
+  pour ces heures), la passe suivante attend leur fin, et si la tondeuse n'a pas continué d'elle-même quelques minutes
+  après leur fin, le Toolkit la renvoie terminer. Le Journal des événements indique quand les heures ont commencé.
 
 ## Utiliser plusieurs cartes 🧩 🧰
 

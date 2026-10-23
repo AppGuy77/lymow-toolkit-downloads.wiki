@@ -9,6 +9,11 @@ zonų, kol tempiate slankiklį.
 Vienas mygtukas **Išsaugoti** išsaugo tai, ką pakeitėte, o jūsų pasirinkimai **įsimenami** —
 jie negrįžta prie senų reikšmių ir išlieka net atsidarius naują naršyklę.
 
+**Lentelės rodinys** *(v2.13)*: jungiklis **Forma / Lentelė** viršuje rodo kiekvieną zoną kaip eilutę, o kiekvieną nustatymą kaip
+stulpelį, su eilute **Visos zonos** viršuje. Pakeiskite norimus langelius ir paspauskite Išsaugoti — kiekvienas pakeistas langelis nukeliauja į savo
+zoną, o pakeitimas eilutėje Visos zonos — į kiekvieną zoną. Zonos sava reikšmė pažymėta žaliai, neišsaugotas langelis — oranžiškai. Tempkite
+zoną už jos **⇅** rankenėlės, kad pertvarkytumėte lentelę (tai rodymo tvarka; ji nekeičia tvarkos, kuria vejapjovė pjauna).
+
 > **Niekas čia nekeičia jau vykstančio pjovimo.** *(v1.47.1)* Vejapjovė saugo šiuos
 > nustatymus ir naudoja juos nuo **kito** pjovimo — taip veikia pati mašina, tai ne Toolkit
 > apribojimas. Jei norite išbandyti kitokį nustatymą ant vejos, kurią pjaunate dabar: sustabdykite pjovimą, išsaugokite ir
@@ -192,6 +197,11 @@ ties 2". Jūsų įprasti nustatymai automatiškai grąžinami, kai ėjimas baigi
 kitas praėjimas siunčiamas tik tada, kai dabartinis praėjimas tikrai baigiasi. Apžvalgoje rodoma
 „1 praėjimas iš 2 sulaikytas — kraunasi“, kol ji laukia. Jei vejapjovėje nustatymas „Įkrovimas ir tęsimas“ išjungtas,
 ėjimas laukia prie stotelės, kol patys tęsite nebaigtą praėjimą.
+
+**Režimo „Netrukdyti“ valandos taip pat veikia** *(v2.13)*. Jei jos prasideda vidury darbo, vejapjovė joms sustoja su nebaigtu
+pjovimu; Toolkit tos užduoties neliečia, sulaiko kitą praėjimą, kol valandos baigsis, o jei vejapjovė pati netęsia darbo
+praėjus kelioms minutėms po jų pabaigos, išsiunčia ją užbaigti. Įvykių žurnalas pasako, kada valandos
+prasidėjo.
 
 ### Kryžminis praėjimas
 

@@ -9,6 +9,11 @@ zonām, kamēr velkat.
 Viena poga **Saglabāt** saglabā jūsu izmaiņas, un jūsu izvēles tiek **atcerētas** —
 tās neatgriežas pie vecajām vērtībām un saglabājas arī jaunā pārlūkā.
 
+**Tabulas skats** *(v2.13)*: slēdzis **Forma / Tabula** augšpusē rāda katru zonu kā rindu un katru iestatījumu kā
+kolonnu ar rindu **Visas zonas** augšpusē. Mainiet vajadzīgās šūnas un nospiediet Saglabāt — katra mainītā šūna nonāk savā
+zonā, izmaiņa rindā Visas zonas — katrā zonā. Zonas sava vērtība ir atzīmēta zaļā krāsā, nesaglabāta šūna — oranžā. Velciet
+zonu aiz tās **⇅** roktura, lai pārkārtotu tabulu (tā ir attēlošanas secība; tā nemaina secību, kādā pļāvējs pļauj).
+
 > **Nekas šeit nemaina jau notiekošu pļaušanu.** *(v1.47.1)* Pļāvējs saglabā šos
 > iestatījumus un izmanto tos no **nākamās** pļaušanas — tā mašīna darbojas, tas nav Toolkit
 > ierobežojums. Lai izmēģinātu citu iestatījumu uz zāles, ko pļaujat tagad: apturiet pļaušanu, saglabājiet un
@@ -191,6 +196,11 @@ uzlādējas un pabeidz šo gājienu pats (tā „Uzlāde un turpināšana” uzv
 un nākamais gājiens tiek nosūtīts tikai tad, kad pašreizējais gājiens patiešām beidzas. Pārskatā redzams
 „Gājiens 1 no 2 pauzē — uzlādējas”, kamēr tas gaida. Ja „Uzlāde un turpināšana” uz pļāvēja ir izslēgta,
 gājiens gaida stacijā, līdz jūs pats turpināt nepabeigto gājienu.
+
+**Darbojas arī «Netraucēt» stundas** *(v2.13)*. Ja tās sākas pļaušanas vidū, pļāvējs uz šīm stundām novietojas stacijā ar
+nepabeigtu pļaušanu; Toolkit šo uzdevumu neaiztiek, aiztur nākamo gājienu, līdz stundas beidzas, un, ja pļāvējs dažas
+minūtes pēc to beigām pats nav turpinājis, nosūta to atpakaļ pabeigt. Notikumu žurnāls norāda, kad stundas
+sākās.
 
 ### Šķērspļaut kādu gājienu
 

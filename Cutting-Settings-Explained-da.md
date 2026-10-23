@@ -9,6 +9,11 @@ zoner, mens du trækker.
 Én **Gem**-knap gemmer det, du ændrede, og dine valg **huskes** —
 de springer ikke tilbage til gamle værdier, og de overlever en ny browser.
 
+**Tabelvisning** *(v2.13)*: kontakten **Formular / Tabel** øverst viser hver zone som en række og hver indstilling som en
+kolonne med en række **Alle zoner** øverst. Ændr de celler, du vil, og tryk på Gem — hver ændret celle går til sin
+zone, en ændring i rækken Alle zoner til alle zoner. En zones egen værdi er markeret grøn, en ugemt celle orange. Træk
+en zone i dens **⇅**-håndtag for at ændre tabellens rækkefølge (en visningsrækkefølge; den ændrer ikke den rækkefølge, plæneklipperen klipper i).
+
 > **Intet her ændrer en klipning, der allerede er i gang.** *(v1.47.1)* Plæneklipperen gemmer disse
 > indstillinger og bruger dem fra den **næste** klipning — sådan fungerer maskinen, ikke en Toolkit-
 > begrænsning. Vil du prøve en anden indstilling på græs, du klipper lige nu: stop klipningen, gem, og
@@ -193,6 +198,11 @@ lader op og afslutter selv den omgang (dens Genoplad og genoptag-adfærd) — k�
 og den næste omgang sendes først, når den aktuelle omgang reelt slutter. Oversigten viser
 „Omgang 1 af 2 på hold — lader op“, mens den venter. Er Genoplad og genoptag slået fra på plæneklipperen,
 venter kørslen ved ladestationen, indtil du selv genoptager den uafsluttede omgang.
+
+**Forstyr ikke-tiderne virker også** *(v2.13)*. Begynder de midt i en kørsel, parkerer plæneklipperen imens med klipningen
+ufærdig; Toolkittet lader den opgave være i fred, holder næste omgang tilbage, til tiderne er slut, og er plæneklipperen ikke
+fortsat af sig selv et par minutter efter, at de er slut, sender det den ud igen for at gøre arbejdet færdigt. Hændelsesloggen siger, hvornår tiderne
+begyndte.
 
 ### Krydsklip en omgang
 

@@ -247,11 +247,13 @@ conferme compaiono al **centro dello schermo** così non possono nascondersi die
 
 ## Impostazioni del robot — accanto alla mappa ✂️
 
-Le quattro impostazioni con cui viene tagliato ogni taglio stanno in una colonna a parte **a destra della mappa** su uno schermo
-largo (sotto di essa su un telefono): **Altezza di taglio**, **Velocità delle lame** (Eco / Standard / Power / Turbo
+Le quattro impostazioni con cui viene eseguito ogni taglio stanno in una colonna tutta loro **a destra della mappa** su uno
+schermo largo (sotto di essa sul telefono): **Altezza di taglio**, **Velocità delle lame** (Eco / Standard / Power / Turbo
 come quattro pulsanti), **Velocità di taglio** e **Distanza tra le passate**. **Salva** chiede **Zone selezionate** o **Tutte le zone**
-quando ci sono zone selezionate; con nulla selezionato salva in tutte le zone *(v2.10.3)*. Rilegge i valori dal
-robot prima di dirti che sono stati applicati.
+quando ci sono zone selezionate; senza nulla di selezionato salva in tutte le zone *(v2.10.3)*. Rilegge i valori dal
+robot prima di dire che sono stati applicati. Mentre è visibile la vista **Tabella** delle Impostazioni di taglio *(v2.13)*, questa colonna
+si fa da parte — le sue quattro impostazioni sono le prime colonne della tabella — e la mappa e la tabella occupano tutta la larghezza;
+torna quando passi a Modulo o chiudi il pannello.
 
 ## Impostazioni di taglio ✂️
 
@@ -262,6 +264,15 @@ aprono e si chiudono con il ▸ accanto al loro nome — **Schema di taglio** (s
 ordine di taglio, anteprima dal vivo delle strisce), **Ostacoli**, **Perimetro** (giri del bordo e direzione) e
 **Impostazioni dei corridoi**. Ogni gruppo ricorda se l'hai lasciato aperto, su questo dispositivo. Un solo
 pulsante **Salva** conserva ciò che hai cambiato, e il robot lo usa dal tuo prossimo taglio.
+
+**Modulo o Tabella** *(v2.13)*: l'interruttore in cima a Impostazioni di taglio. **Modulo** è il pannello descritto sopra.
+**Tabella** mostra ogni zona come una riga e ogni impostazione di taglio come una colonna, con una riga **Tutte le zone** in alto, così
+puoi confrontare le zone e cambiarne diverse insieme — premi Salva e ogni cella modificata va alla sua zona, una modifica nella
+riga Tutte le zone a ogni zona. Il valore proprio di una zona è segnato in verde, una cella non salvata in arancione (un conteggio accanto
+all'interruttore dice quante sono), e l'angolo di incrocio compare solo su una riga Scacchiera. Trascina una zona dalla sua maniglia **⇅** per
+metterla dove vuoi nella tabella; l'ordine viene ricordato per ogni browser e telefono e non cambia
+l'ordine in cui il robot taglia. Sul telefono la griglia si gira di lato con i nomi delle impostazioni fissati; in Modalità flotta ogni
+robot ha la sua tabella. La scelta viene ricordata.
 
 C'è una regola che decide se un'impostazione viene salvata su zone specifiche o su tutto, e
 vale la pena capirla prima di cambiare qualsiasi cosa:
@@ -289,6 +300,9 @@ Per erba alta o trascurata: taglia le zone selezionate **più volte in un'unica 
   si trova il robot. Se la batteria è davvero scarica, gli è permesso andare a ricaricarsi come al solito.
 - L'altezza di taglio e l'angolo salvati vengono **ripristinati automaticamente** quando la sessione finisce o viene
   annullata.
+- **Ore di Non disturbare** *(v2.13)*: se iniziano a metà sessione, l'attività del robot viene lasciata com'è (il robot si mette in sosta
+  per quelle ore), la passata successiva aspetta che finiscano, e se il robot non ha proseguito da solo qualche minuto
+  dopo la loro fine, il Toolkit lo rimanda fuori a finire. Il Registro eventi dice quando le ore sono iniziate.
 
 ## Usa più mappe 🧩 🧰
 

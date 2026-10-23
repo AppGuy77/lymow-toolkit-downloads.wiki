@@ -249,10 +249,13 @@ apstiprinājumi parādās **ekrāna centrā**, lai tie nevarētu paslēpties aiz
 
 ## Pļāvēja iestatījumi — blakus kartei ✂️
 
-Četri iestatījumi, ar kuriem tiek pļauts katrs pļāvums, atrodas savā kolonnā **pa labi no kartes** platā ekrānā (zem tās tālrunī): **Pļaušanas augstums**, **Asmeņu ātrums** (Eco / Standard / Power / Turbo
+Četri iestatījumi, ar kuriem tiek pļauts katrs pļāvums, atrodas savā kolonnā **pa labi no kartes** platā
+ekrānā (zem tās tālrunī): **Pļaušanas augstums**, **Asmeņu ātrums** (Eco / Standard / Power / Turbo
 kā četras pogas), **Pļaušanas ātrums** un **Joslu attālums**. **Saglabāt** jautā **Atlasītās zonas** vai **Visas zonas**,
-ja zonas ir izvēlētas; bez izvēles tas saglabā visām zonām *(v2.10.3)*. Pirms paziņo, ka vērtības ir pieņemtas, tas tās nolasa atpakaļ
-no pļaujmašīnas.
+ja zonas ir izvēlētas; bez izvēles tas saglabā visām zonām *(v2.10.3)*. Pirms paziņo, ka vērtības ir pieņemtas, tas tās
+nolasa atpakaļ no pļāvēja. Kamēr redzams Pļaušanas iestatījumu skats **Tabula** *(v2.13)*, šī kolonna paiet malā —
+tās četri iestatījumi ir tabulas pirmās kolonnas — un karte un tabula aizņem visu platumu; tā atgriežas, kad pārslēdzaties
+uz Formu vai aizverat paneli.
 
 ## Pļaušanas iestatījumi ✂️
 
@@ -261,6 +264,15 @@ satur pogu **Pļaušanas parametri**, **Plānot pļaušanu**, **Vairāku gājien
 pļaušanas secība, tiešraides joslu priekšskatījums), **Šķēršļi**, **Perimetrs** (malas apļi un virziens) un
 **Kanālu iestatījumi**. Katra grupa atceras, vai atstājāt to atvērtu, šajā ierīcē. Viena
 poga **Saglabāt** saglabā jūsu izmaiņas, un pļaujmašīna tās izmanto no nākamā pļāviena.
+
+**Forma vai Tabula** *(v2.13)*: slēdzis Pļaušanas iestatījumu augšpusē. **Forma** ir iepriekš aprakstītais panelis.
+**Tabula** rāda katru zonu kā rindu un katru pļaušanas iestatījumu kā kolonnu ar rindu **Visas zonas** augšpusē, lai
+jūs varētu salīdzināt zonas un mainīt vairākas uzreiz — nospiediet Saglabāt, un katra mainītā šūna nonāk savā zonā, izmaiņa
+rindā Visas zonas — katrā zonā. Zonas sava vērtība ir atzīmēta zaļā krāsā, nesaglabāta šūna — oranžā (skaitlis blakus
+slēdzim norāda, cik to ir), un šķērspļaušanas leņķis rādās tikai Šaha raksta rindā. Velciet zonu aiz tās **⇅** roktura, lai
+novietotu to tabulā, kur vēlaties; secība tiek atcerēta visām pārlūkprogrammām un tālruņiem un nemaina secību, kādā
+pļāvējs pļauj. Tālrunī režģis pagriežas sāniski ar piespraustiem iestatījumu nosaukumiem; Flotes režīmā katram
+pļāvējam ir sava tabula. Izvēle tiek atcerēta.
 
 Ir viens noteikums, kas izlemj, vai iestatījums tiek saglabāts konkrētām zonām vai visam, un
 to ir vērts saprast, pirms jūs kaut ko maināt:
@@ -288,6 +300,9 @@ tā **savā pļaušanas augstumā**, lai jūs pakāpeniski notiektu zāli, nevis
   pļāvējs stāv. Ja akumulators tiešām ir zems, tam ir atļauts doties uzlādēties kā parasti.
 - Jūsu saglabātais pļaušanas augstums un leņķis tiek **automātiski atlikti atpakaļ**, kad piegājiens beidzas vai tiek
   atcelts.
+- **«Netraucēt» stundas** *(v2.13)*: ja tās sākas pļaušanas vidū, pļāvēja paša uzdevums netiek aiztikts (pļāvējs uz šīm
+  stundām novietojas stacijā), nākamais gājiens gaida, līdz tās beidzas, un, ja pļāvējs dažas minūtes pēc to beigām pats
+  nav turpinājis, Toolkit to nosūta atpakaļ pabeigt. Notikumu žurnāls norāda, kad stundas sākās.
 
 ## Izmantot vairākas kartes 🧩 🧰
 

@@ -9,6 +9,11 @@ zoner medan du drar.
 En **Spara**-knapp sparar det du ändrade, och dina val **kommer ihåg** —
 de studsar inte tillbaka till gamla värden, och de överlever en ny webbläsare.
 
+**Tabellvy** *(v2.13)*: knappen **Formulär / Tabell** högst upp visar varje zon som en rad och varje inställning som en
+kolumn, med en rad **Alla zoner** överst. Ändra de celler du vill och tryck på Spara — varje ändrad cell går till sin
+zon, en ändring på raden Alla zoner till alla zoner. En zons eget värde markeras grönt, en osparad cell orange. Dra
+en zon i dess **⇅**-handtag för att ändra ordningen i tabellen (en visningsordning; den ändrar inte ordningen klipparen klipper i).
+
 > **Ingenting här ändrar en klippning som redan pågår.** *(v1.47.1)* Klipparen lagrar dessa
 > inställningar och använder dem från **nästa** klippning — så fungerar maskinen, det är inte en begränsning
 > i Toolkit. Vill du prova en annan inställning på gräs du klipper just nu: stoppa klippningen, spara och
@@ -191,6 +196,11 @@ laddar och slutför den omgången själv (dess beteende Ladda & återuppta) — 
 och nästa omgång skickas först när den nuvarande omgången verkligen tar slut. Översikten visar
 ”Omgång 1 av 2 pausad — laddar” medan den väntar. Om Ladda & återuppta är avstängt på klipparen
 väntar körningen vid laddstationen tills du själv återupptar den oavslutade omgången.
+
+**Stör ej-tiderna fungerar också** *(v2.13)*. Om de börjar mitt under en körning parkerar klipparen under dem med klippningen
+oavslutad; Toolkit lämnar det uppdraget i fred, håller nästa omgång tills tiderna är slut, och om klipparen inte har
+fortsatt av sig själv några minuter efter att de är slut skickar den ut klipparen igen för att avsluta. Händelseloggen säger när tiderna
+började.
 
 ### Korsklippa en omgång
 

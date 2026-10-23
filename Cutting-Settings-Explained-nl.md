@@ -9,6 +9,11 @@ zones tekent terwijl je sleept.
 Eén **Opslaan**-knop slaat op wat je hebt gewijzigd, en je keuzes worden **onthouden** —
 ze springen niet terug naar oude waarden en overleven een nieuwe browser.
 
+**Tabelweergave** *(v2.13)*: de schakelaar **Formulier / Tabel** bovenaan toont elke zone als een rij en elke instelling als een
+kolom, met bovenaan een rij **Alle zones**. Wijzig de cellen die je wilt en druk op Opslaan — elke gewijzigde cel gaat naar zijn
+zone, een wijziging in de rij Alle zones naar elke zone. De eigen waarde van een zone is groen gemarkeerd, een niet-opgeslagen cel oranje. Sleep
+een zone aan haar **⇅**-greep om de tabel anders te ordenen (een weergavevolgorde; het verandert niet de volgorde waarin de maaier maait).
+
 > **Niets hier verandert een maaibeurt die al bezig is.** *(v1.47.1)* De maaier slaat deze
 > instellingen op en gebruikt ze vanaf de **volgende** maaibeurt — zo werkt de machine, het is geen beperking
 > van de Toolkit. Wil je een andere instelling proberen op gras dat je nu aan het maaien bent: stop de maaibeurt, sla op en
@@ -193,6 +198,11 @@ laadt op en maakt die beurt zelf af (zijn gedrag Opladen & hervatten) — de run
 en de volgende beurt wordt pas verstuurd als de huidige beurt echt is afgelopen. Het Overzicht toont
 „Beurt 1 van 2 in de wacht — aan het opladen” zolang hij wacht. Staat Opladen & hervatten uit op de maaier,
 dan wacht de run bij het laadstation tot je de onafgemaakte beurt zelf hervat.
+
+**Niet storen-uren werken ook** *(v2.13)*. Als ze midden in een run beginnen, parkeert de maaier ervoor met zijn maaibeurt
+onafgemaakt; de Toolkit laat die taak met rust, houdt de volgende beurt vast tot de uren voorbij zijn, en als de maaier een paar minuten
+nadat ze voorbij zijn niet uit zichzelf is verdergegaan, stuurt hij hem weer op pad om af te maken. Het Gebeurtenislogboek zegt wanneer de uren
+begonnen.
 
 ### Een beurt kruismaaien
 

@@ -247,11 +247,13 @@ bekræftelser vises **midt på skærmen**, så de ikke kan gemme sig bag noget.
 
 ## Plæneklipperindstillinger — ved siden af kortet ✂️
 
-De fire indstillinger, hver klipning udføres med, sidder i deres egen kolonne **til højre for kortet** på en
+De fire indstillinger, enhver klipning klippes med, står i deres egen kolonne **til højre for kortet** på en
 bred skærm (under det på en telefon): **Klippehøjde**, **Knivhastighed** (Eco / Standard / Power / Turbo
 som fire knapper), **Klippehastighed** og **Baneafstand**. **Gem** spørger **Valgte zoner** eller **Alle zoner**,
-når der er valgt zoner; uden valg gemmer den til alle zoner *(v2.10.3)*. Den aflæser værdierne fra
-plæneklipperen, før den siger, at de er trådt i kraft.
+når der er valgt zoner; uden noget valgt gemmer den til alle zoner *(v2.10.3)*. Den læser værdierne tilbage fra
+plæneklipperen, før den siger, at de er slået igennem. Mens **Tabel**-visningen af Klippeindstillinger vises *(v2.13)*, træder denne kolonne
+til side — dens fire indstillinger er tabellens første kolonner — og kortet og tabellen fylder hele bredden; den
+kommer tilbage, når du skifter til Formular eller lukker panelet.
 
 ## Klippeindstillinger ✂️
 
@@ -261,6 +263,15 @@ ud eller ind med ▸ ved siden af deres navne — **Klippemønster** (mønster, 
 klipperækkefølge, live-forhåndsvisning af striber), **Forhindringer**, **Kant** (kantomgange og retning) og
 **Indstillinger for passager**. Hver gruppe husker, om du lod den stå åben, på denne enhed. Én
 **Gem**-knap beholder det, du ændrede, og plæneklipperen bruger det fra din næste klipning.
+
+**Formular eller Tabel** *(v2.13)*: kontakten øverst i Klippeindstillinger. **Formular** er panelet beskrevet ovenfor.
+**Tabel** viser hver zone som en række og hver klippeindstilling som en kolonne med en række **Alle zoner** øverst, så
+du kan sammenligne zoner og ændre flere på én gang — tryk på Gem, og hver ændret celle går til sin zone, en ændring i
+rækken Alle zoner til alle zoner. En zones egen værdi er markeret grøn, en ugemt celle orange (et tal ved siden af
+kontakten siger hvor mange), og krydsvinklen vises kun på en Skakbræt-række. Træk en zone i dens **⇅**-håndtag for at
+placere den, hvor du vil i tabellen; rækkefølgen huskes for alle browsere og telefoner og ændrer ikke den
+rækkefølge, plæneklipperen klipper i. På en telefon vendes gitteret sidelæns med indstillingsnavnene fastgjort; i Flådetilstand får hver
+plæneklipper sin egen tabel. Valget huskes.
 
 Der er én regel, der afgør, om en indstilling gemmes til bestemte zoner eller til det hele, og
 den er værd at forstå, før du ændrer noget:
@@ -288,6 +299,9 @@ sin **egen klippehøjde**, så du tager græsset gradvist ned i stedet for at sk
   plæneklipperen står. Er batteriet reelt lavt, får den lov til at køre hjem og lade op som sædvanlig.
 - Din gemte klippehøjde og vinkel **sættes automatisk tilbage**, når kørslen er færdig eller
   annulleres.
+- **Forstyr ikke-tiderne** *(v2.13)*: begynder de midt i en kørsel, lades plæneklipperens egen opgave i fred (plæneklipperen parkerer
+  imens), næste omgang venter, til de er slut, og er plæneklipperen ikke fortsat af sig selv et par minutter
+  efter, at de er slut, sender Toolkittet den ud igen for at gøre arbejdet færdigt. Hændelsesloggen siger, hvornår tiderne begyndte.
 
 ## Brug flere kort 🧩 🧰
 

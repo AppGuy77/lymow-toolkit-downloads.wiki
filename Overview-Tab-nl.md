@@ -252,7 +252,9 @@ De vier instellingen waarmee elke maaibeurt wordt gemaaid staan in hun eigen kol
 breed scherm (eronder op een telefoon): **Maaihoogte**, **Messnelheid** (Eco / Standaard / Power / Turbo
 als vier knoppen), **Maaisnelheid** en **Baanafstand**. **Opslaan** vraagt **Geselecteerde zones** of **Alle zones**
 als er zones geselecteerd zijn; zonder selectie slaat het op voor alle zones *(v2.10.3)*. Het leest de waarden terug van
-de maaier voordat het zegt dat ze zijn overgenomen.
+de maaier voordat het zegt dat ze zijn overgenomen. Zolang de **Tabel**-weergave van Maai-instellingen wordt getoond *(v2.13)*, stapt deze kolom
+opzij — haar vier instellingen zijn de eerste kolommen van de tabel — en nemen de kaart en de tabel de volle breedte; ze
+komt terug zodra je naar Formulier wisselt of het paneel sluit.
 
 ## Maai-instellingen ✂️
 
@@ -263,6 +265,15 @@ open- of dichtklappen met de ▸ naast hun namen — **Maaipatroon** (patroon, h
 maaivolgorde, live streeppatroonvoorbeeld), **Obstakels**, **Rand** (randrondes en richting) en
 **Doorgang-instellingen**. Elke groep onthoudt of je hem open hebt gelaten, op dit apparaat. Eén
 **Opslaan**-knop bewaart wat je hebt gewijzigd, en de maaier gebruikt het vanaf je volgende maaibeurt.
+
+**Formulier of Tabel** *(v2.13)*: de schakelaar bovenaan Maai-instellingen. **Formulier** is het paneel dat hierboven is beschreven.
+**Tabel** toont elke zone als een rij en elke maai-instelling als een kolom, met bovenaan een rij **Alle zones**, zodat
+je zones kunt vergelijken en er meerdere tegelijk kunt wijzigen — druk op Opslaan en elke gewijzigde cel gaat naar zijn zone, een wijziging in
+de rij Alle zones naar elke zone. De eigen waarde van een zone is groen gemarkeerd, een niet-opgeslagen cel oranje (een teller naast de
+schakelaar zegt hoeveel), en de kruishoek wordt alleen op een Schaakbord-rij getoond. Sleep een zone aan haar **⇅**-greep om
+haar in de tabel te zetten waar je wilt; de volgorde wordt onthouden voor elke browser en telefoon en verandert niet de
+volgorde waarin de maaier maait. Op een telefoon kantelt het raster zijwaarts met de namen van de instellingen vastgezet; in de Vlootmodus krijgt elke
+maaier zijn eigen tabel. De keuze wordt onthouden.
 
 Er is één regel die bepaalt of een instelling voor specifieke zones of voor alles wordt opgeslagen, en
 die is de moeite waard om te begrijpen voordat je iets verandert:
@@ -290,6 +301,9 @@ zijn **eigen maaihoogte**, zodat je het gras stap voor stap omlaag brengt in pla
   de maaier staat. Als de accu echt bijna leeg is, mag hij zoals gewoonlijk gaan opladen.
 - Je opgeslagen maaihoogte en hoek worden **automatisch teruggezet** wanneer de run klaar is of wordt
   geannuleerd.
+- **Niet storen-uren** *(v2.13)*: als ze midden in een run beginnen, wordt de eigen taak van de maaier met rust gelaten (de maaier parkeert
+  voor de uren), de volgende beurt wacht tot ze voorbij zijn, en als de maaier een paar minuten nadat ze voorbij zijn niet uit zichzelf
+  is verdergegaan, stuurt de Toolkit hem weer op pad om af te maken. Het Gebeurtenislogboek zegt wanneer de uren begonnen.
 
 ## Meerdere kaarten gebruiken 🧩 🧰
 

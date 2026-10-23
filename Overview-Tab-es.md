@@ -251,8 +251,10 @@ confirmaciones aparecen en el **centro de la pantalla** para que nada pueda tapa
 Los cuatro ajustes con los que se corta cada vez están en su propia columna **a la derecha del mapa** en una
 pantalla ancha (debajo en un móvil): **Altura de corte**, **Velocidad de las cuchillas** (Eco / Estándar / Potencia / Turbo
 como cuatro botones), **Velocidad de corte** y **Separación entre pasadas**. **Guardar** pregunta **Zonas seleccionadas** o **Todas las zonas**
-cuando hay zonas seleccionadas; con nada seleccionado guarda en todas las zonas *(v2.10.3)*. Lee los valores de vuelta desde
-el cortacésped antes de decir que se aplicaron.
+cuando hay zonas seleccionadas; sin nada seleccionado guarda en todas las zonas *(v2.10.3)*. Vuelve a leer los valores del
+robot antes de decir que se han aplicado. Mientras se muestra la vista **Tabla** de Ajustes de corte *(v2.13)*, esta columna
+se aparta — sus cuatro ajustes son las primeras columnas de la tabla — y el mapa y la tabla ocupan todo el ancho; vuelve
+cuando cambias a Formulario o cierras el panel.
 
 ## Ajustes de corte ✂️
 
@@ -263,6 +265,15 @@ o se despliegan con el ▸ junto a su nombre — **Patrón de corte** (patrón, 
 orden de corte, vista previa en vivo de las franjas), **Obstáculos**, **Perímetro** (vueltas del borde y dirección) y
 **Ajustes de pasillos**. Cada grupo recuerda si lo dejaste abierto o cerrado, en este dispositivo. Un
 solo botón **Guardar** conserva lo que cambiaste, y el cortacésped lo usa desde el siguiente corte.
+
+**Formulario o Tabla** *(v2.13)*: el conmutador de la parte superior de Ajustes de corte. **Formulario** es el panel descrito arriba.
+**Tabla** muestra cada zona como una fila y cada ajuste de corte como una columna, con una fila **Todas las zonas** arriba, para
+que compares zonas y cambies varias a la vez — pulsa Guardar y cada celda cambiada va a su zona, y un cambio en
+la fila Todas las zonas, a todas las zonas. El valor propio de una zona se marca en verde, una celda sin guardar en naranja (un contador junto al
+conmutador dice cuántas), y el ángulo de corte cruzado solo aparece en una fila con Damero. Arrastra una zona por su tirador **⇅** para
+ponerla donde quieras en la tabla; el orden se recuerda para todos los navegadores y móviles y no cambia el
+orden en que corta el robot. En un móvil la cuadrícula se gira de lado con los nombres de los ajustes fijos; en Modo flota cada
+robot tiene su propia tabla. La elección se recuerda.
 
 Hay una regla que decide si un ajuste se guarda en zonas concretas o en todo, y
 conviene entenderla antes de cambiar nada:
@@ -290,6 +301,9 @@ Para hierba alta o descuidada: corta las zonas seleccionadas **varias veces en u
   está el robot. Si la batería está realmente baja, se le permite ir a cargar como de costumbre.
 - Tu altura de corte y tu ángulo guardados se **restauran automáticamente** cuando la ejecución termina o se
   cancela.
+- **Horario de No molestar** *(v2.13)*: si empieza a mitad de ejecución, la tarea propia del robot se deja en paz (el robot aparca
+  durante ese horario), la siguiente pasada espera a que termine y, si el robot no ha continuado por su cuenta unos minutos
+  después de terminar, el Toolkit lo envía de nuevo a acabar. El Registro de eventos dice cuándo empezó el horario.
 
 ## Usar varios mapas 🧩 🧰
 

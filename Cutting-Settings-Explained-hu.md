@@ -9,6 +9,12 @@ zónáira, ahogy húzza a csúszkát.
 Egyetlen **Mentés** gomb elmenti a módosításait, és a választásai **megmaradnak** —
 nem ugranak vissza a régi értékekre, és friss böngészőben is megmaradnak.
 
+**Táblázat nézet** *(v2.13)*: a felül lévő **Űrlap / Táblázat** kapcsoló minden zónát sorként, minden beállítást
+oszlopként mutat, felül egy **Minden zóna** sorral. Módosítsa a kívánt cellákat, és nyomja meg a Mentést — minden módosított
+cella a saját zónájába kerül, a Minden zóna sor módosítása pedig minden zónába. A zóna saját értéke zöld jelölést kap, a
+mentetlen cella narancssárgát. Húzza a zónát a **⇅** fogantyújánál fogva a táblázat átrendezéséhez (megjelenítési sorrend;
+nem változtatja meg a sorrendet, amelyben a fűnyíró nyír).
+
 > **Itt semmi nem változtat meg egy már futó nyírást.** *(v1.47.1)* A fűnyíró eltárolja ezeket a
 > beállításokat, és a **következő** nyírástól használja őket – így működik a gép, nem a Toolkit
 > korlátozása. Ha másik beállítást szeretne kipróbálni az éppen nyírt füvön: állítsa le a nyírást, mentsen, és
@@ -192,6 +198,11 @@ feltölt, és magától befejezi azt a menetet (a saját Töltés és folytatás
 függőben marad, és a következő menet csak akkor indul, ha az aktuális menet valóban véget ért. Az Áttekintésen
 ezt látja: „1/2. menet felfüggesztve – töltés”, amíg vár. Ha a Töltés és folytatás ki van
 kapcsolva a fűnyírón, a nyírás a töltőállomásnál vár, amíg Ön maga nem folytatja a befejezetlen menetet.
+
+**A Ne zavarjanak időszak is működik** *(v2.13)*. Ha nyírás közben kezdődik, a fűnyíró befejezetlen nyírással
+parkol az időszakra; a Toolkit érintetlenül hagyja azt a feladatot, visszatartja a következő menetet az időszak végéig, és
+ha a fűnyíró néhány perccel az időszak vége után sem ment tovább magától, újra kiküldi, hogy befejezze. Az Eseménynapló
+jelzi, mikor kezdődött az időszak.
 
 ### Egy menet keresztnyírása
 

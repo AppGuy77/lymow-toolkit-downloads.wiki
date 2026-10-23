@@ -7,6 +7,8 @@ Ava **[Ülevaate vahelehel](Overview-Tab-et)** kaardilt **Niitmise seaded**. Kõ
 Üks **Salvesta** nupp salvestab sinu muudatused ja sinu valikud **jäävad meelde** —
 need ei hüppa tagasi vanadele väärtustele ja jäävad alles ka uues brauseris.
 
+**Tabelivaade** *(v2.13)*: ülaosas olev **Vorm / Tabel** lüliti näitab iga tsooni reana ja iga seadet veeruna, kõige peal rida **Kõik tsoonid**. Muuda soovitud lahtreid ja vajuta Salvesta — iga muudetud lahter läheb oma tsooni, muudatus real Kõik tsoonid igasse tsooni. Tsooni oma väärtus on märgitud roheliselt, salvestamata lahter oranžilt. Lohista tsooni selle **⇅** pidemest, et tabelit ümber järjestada (kuvamisjärjekord; see ei muuda järjekorda, milles niiduk niidab).
+
 > **Miski siin ei muuda juba käimasolevat niitmist.** *(v1.47.1)* Niiduk salvestab need
 > seaded ja kasutab neid alates **järgmisest** niitmisest — nii masin töötab, mitte Toolkiti
 > piirang. Et proovida teistsugust seadet murul, mida praegu niidad: peata niitmine, salvesta ja
@@ -154,6 +156,8 @@ Kõrge või kinnikasvanud muru jaoks — niida samu tsoone ühe käiguga mitu ko
 Nii saab kaheläbimiseline käik roomata läbi esimese läbimise Turbo peal ja 4 tolli kõrgusel ning seejärel lõpetada kiiremini ja vaiksemalt 2 tolli peal. Sinu tavaseaded pannakse käigu lõppedes automaatselt tagasi.
 
 **Ühest laadimisest suuremad tsoonid toimivad.** Kui aku saab poole läbimise pealt tühjaks, sõidab niiduk laadimisjaama, laeb end täis ja lõpetab selle läbimise ise (nii toimib tema „Laadimine ja jätkamine“) — käik jääb ootele ja järgmine läbimine saadetakse alles siis, kui praegune läbimine päriselt lõpeb. Ülevaade näitab „Läbimine 1/2 ootel — laeb“, kuni ta ootab. Kui „Laadimine ja jätkamine“ on niidukil väljas, ootab käik laadimisjaamas, kuni jätkad lõpetamata läbimist ise.
+
+**Ka „Mitte segada“ tunnid toimivad** *(v2.13)*. Kui need algavad niitmise keskel, pargib niiduk nendeks tundideks, niitmine lõpetamata; Toolkit jätab selle töö puutumata, hoiab järgmist läbimist tundide lõpuni kinni, ja kui niiduk pole mõni minut pärast nende lõppu ise jätkanud, saadab ta lõpetama tagasi välja. Sündmuste logi ütleb, millal tunnid algasid.
 
 ### Läbimise ristniitmine
 
