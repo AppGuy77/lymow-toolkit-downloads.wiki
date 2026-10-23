@@ -1,5 +1,19 @@
 # Release History
 
+## v2.13.1 — 2026-10-23
+
+A way to change the mow that is running, and map editing that reports the mower's decision. **This mow only**: while a
+mow is in progress, Mower settings shows a panel with cut height, mowing speed and blade speed for the current mow — every
+zone in it — without touching your saved zone settings; apply while the mower is cutting and it pauses, makes the change
+and resumes, apply while it is paused and it stays paused for you to resume; the panel says whether the mower accepted or
+refused the change. **Map editing by driving now reports what the mower decided**: Start waits for the mower to accept
+the recording, Done says whether the mower saved the shape or refused it in the Lymow app's words, and a refused shape
+stays open so you can drive on and press Done again, or Cancel. **A boundary edit is two steps**: drive onto the existing
+boundary, press Start, redraw, finish on the old boundary, press Done. A docking channel the mower saves itself at the
+dock should now close the recording; remote control no longer sends a Pause while the mower records a map shape; on a
+phone held sideways the camera's ✏️ Edit Map button is no longer hidden under the overlay toggles. The new panel and
+messages are translated in all 15 languages.
+
 ## v2.13.0 — 2026-10-22
 
 A table of every zone's settings, and a catch-up mow fix for Do Not Disturb hours. **Every zone and every setting in one

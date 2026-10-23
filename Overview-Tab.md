@@ -273,6 +273,15 @@ the mower before it says they took. While the **Table** view of Mowing settings 
 steps aside — its four settings are the table's first columns — and the map and the table take the full width; it
 comes back when you switch to Form or close the panel.
 
+### This mow only *(v2.13.1)* ✅
+
+While a mow is in progress, a **This mow only** panel sits at the top of Mower settings: **Cut height**, **Blade speed**
+and **Mowing speed** for the mow that is running — every zone in it — without touching your saved zone settings. It is
+the official app's "task in progress" settings. Press **Apply to this mow**: if the mower is cutting, the Toolkit
+**pauses it, makes the change, and resumes**; if it is already paused, the change applies and it **stays paused** for you
+to resume when you are ready. The panel says whether the mower **accepted or refused** the change — the mower decides,
+the Toolkit never just says "sent". A mower stopped on a fault must be cleared first.
+
 ## Mowing settings ✂️
 
 The **Cutting & scheduling** box — under the map on a wide screen, after Mower settings on a phone —

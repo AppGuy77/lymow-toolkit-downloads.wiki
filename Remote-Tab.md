@@ -298,6 +298,15 @@ channel** and **redraw a boundary** by driving the mower with the live picture a
 
 - Pick what to make, then drive. A new area **saves itself when its shape closes**; a **channel** saves when it reaches
   the next zone or the dock; a **boundary** edit finishes with **Done**. A trail draws on the mini-map as you go.
+- **Every step is the mower's own answer** *(v2.13.1)*. Start waits for the mower to accept the recording. Done says
+  whether the mower **saved** the shape or **refused** it, in the Lymow app's words — for example "this change would
+  make the connected channel invalid" when the edge you redrew carries a channel — and a refused shape **stays open**
+  so you can drive on and press Done again, or Cancel. The event log keeps the same lines.
+- **A boundary edit is two steps** *(v2.13.1)*: pick the zone, **drive the mower onto the existing boundary**, press
+  **Start**, redraw the edge, finish back on the old boundary, press **Done**. The mower measures where your drive
+  starts and ends against the old boundary, so start and finish close to it.
+- **A channel that leads to the dock saves itself** when the mower reaches and reads the dock *(v2.13.1)*; the
+  Toolkit notices and closes the recording for you.
 - The mower must be **docked or waiting**. The map is **backed up first**, so you can restore it from
   **[Maps, Zones and Backups](Maps-Zones-and-Backups)**.
 - **Renaming shows the same name in the official Lymow app.** A zone you had renamed in an older Toolkit shows its new
@@ -305,7 +314,9 @@ channel** and **redraw a boundary** by driving the mower with the live picture a
 - **Splitting a zone keeps its cutting settings** on both halves; **merging** two zones resets the result to your
   global settings.
 
-The Edit Map button fades with the other controls when the fullscreen camera is idle, and steps aside while you drive.
+The Edit Map button fades with the other controls when the fullscreen camera is idle, and steps aside while you drive. While
+a recording is open, the Remote options entry reads **Editing… (Done / Cancel)** and opens them; a page that reloads picks
+the recording back up *(v2.13.1)*.
 
 ## Connectivity ✅
 
