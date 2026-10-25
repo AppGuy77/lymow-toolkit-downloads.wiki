@@ -1,5 +1,9 @@
 # Release History
 
+## v2.14.2 — 2026-10-25
+
+Security patches.
+
 ## v2.14.1 — 2026-10-25
 
 Security patches, and clearer wording in every language: each control and setting now has one name throughout the
