@@ -186,7 +186,7 @@ Toolkit dabar rodo **tikrąją** būseną, kol vairuojate:
 - **Kraunasi** arba **Įkrauta**, kai ji stovi ant stotelės ir naudoja energiją.
 - **Grįžta į stotelę**, kai ji keliauja namo pasikrauti.
 - **Pjovimas sulaikytas**, kai apačioje yra nebaigtas pjovimas — su vis dar pasiekiama komanda **Tęsti**.
-- **Laukia**, kai iš tikrųjų nieko kito nevyksta.
+- **Neveikia**, kai iš tikrųjų nieko kito nevyksta.
 
 Neapdorotas būsenos kodas vis tiek rodomas apačioje, todėl nuo jūsų niekas neslepiama.
 
@@ -304,7 +304,7 @@ Taip pat yra oficialioje programėlėje, todėl tai tikri vejapjovės nustatymai
   būseną bei pažymi tai įvykių žurnale. Greiti paspaudimai baigiasi ten, kur paliko paskutinis jūsų paspaudimas, o mygtukas
   pulsuoja, kol komanda keliauja. Brūkšniuotas mygtukas reiškia, kad vejapjovė dar nepranešė savo šviesos
   būsenos ir jos to klausiama. **Kol vejapjovė kraunasi stotelėje, ji pati laiko savo šviesą išjungtą**, todėl
-  paspaudimas tada atsako „Įkrovimo metu šviesos lieka išjungtos“, užuot siuntęs komandą; būsenoje „Laukia“, pjaunant
+  paspaudimas tada atsako „Įkrovimo metu šviesos lieka išjungtos“, užuot siuntęs komandą; būsenoje „Neveikia“, pjaunant
   ir nuotolinio valdymo metu šviesa veikia. Vejapjovė pati įsijungia šviesą kiekvieną kartą grįždama į
   stotelę; Toolkit niekada jos neišjungia — vejapjovei jos reikia, kad matytų stotelę. *(v2.7)*
   *(v2.8.5)* Vejapjovė savo šviesą praneša kaip ryškumą — mažas, vidutinis ar didelis ryškumas reiškia, kad šviesa **įjungta** (užveskite

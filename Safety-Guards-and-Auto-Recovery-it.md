@@ -169,7 +169,7 @@ proprio alla base, e senza la tolleranza il robot non potrebbe mai uscire). Vedi
 
 Ogni pausa e ogni ripresa vengono **registrate con la posizione e la precisione** di quel momento.
 
-**Vinci sempre tu** *(v2.8.1)*: quando premi **Annulla**, **Pausa** o **Base** mentre la protezione RTK o quella del collegamento
+**Vinci sempre tu** *(v2.8.1)*: quando premi **Annulla**, **Pausa** o **Alla base** mentre la protezione RTK o quella del collegamento
 mantiene una propria pausa, la protezione si fa da parte — non farà ripartire il robot più tardi, quando il segnale torna. Il
 registro eventi lo indica («Ripresa automatica della protezione abbandonata»).
 

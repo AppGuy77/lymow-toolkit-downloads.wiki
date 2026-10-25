@@ -257,7 +257,7 @@ revient quand vous repassez en Formulaire ou fermez le panneau.
 
 ### Cette tonte seulement *(v2.13.1)* ✅
 
-Pendant qu'une tonte est en cours, un cadre **Cette tonte seulement** se trouve en haut des Réglages de la tondeuse : **Hauteur de coupe**, **Vitesse des lames**
+Pendant qu'une tonte est en cours, un cadre **Cette tonte uniquement** se trouve en haut des Réglages de la tondeuse : **Hauteur de coupe**, **Vitesse des lames**
 et **Vitesse de tonte** pour la tonte en cours — chacune de ses zones — sans toucher aux réglages de zone que vous avez enregistrés. Ce sont
 les réglages « tâche en cours » de l'application officielle. Appuyez sur **Appliquer à cette tonte** : si la tondeuse est en train de couper, le Toolkit
 **la met en pause, applique la modification et reprend** ; si elle est déjà en pause, la modification s'applique et elle **reste en pause** jusqu'à ce que
@@ -271,7 +271,7 @@ regroupe le bouton **Paramètres de coupe**, **Programmer une tonte**, **Multi-p
 de coupe**. Paramètres de coupe ouvre tout le reste de la *manière* de couper, en quatre groupes qui se déplient
 ou se replient avec le ▸ à côté de leur nom — **Motif de coupe** (motif, angle,
 ordre de tonte, aperçu des bandes en direct), **Obstacles**, **Périmètre** (tours de bordure et sens) et
-**Réglages des couloirs**. Chaque groupe mémorise s'il était ouvert ou fermé, sur cet appareil. Un seul
+**Réglages des passages**. Chaque groupe mémorise s'il était ouvert ou fermé, sur cet appareil. Un seul
 bouton **Enregistrer** conserve ce que vous avez modifié, et la tondeuse l'utilise dès votre prochaine tonte.
 
 **Formulaire ou Tableau** *(v2.13)* : le sélecteur en haut des Réglages de tonte. **Formulaire** est le panneau décrit ci-dessus.

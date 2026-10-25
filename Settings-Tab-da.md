@@ -26,7 +26,7 @@ Sæt flueben ved det, der skal med:
 | **Zone- og klippeindstillinger** | præcisionsgrænser per zone, forbindelsesvagtens tilstande og klippeindstillinger (højde, klippehastighed, kniv, mønster, afstand, kant) samt dine globale klippeindstillinger |
 | **Sikkerhed, vagter, varmebånd og friskhed** | hele panelet Advarsler og fejl (inklusive annullering af klipninger, Toolkittet ikke startede) samt varmekortenes båndtærskler og friskhedens dagstærskler — nedtonet, mens **Samme indstillinger for alle plæneklippere** er slået til, fordi alle plæneklippere allerede har de samme |
 | **Kørselsindstillinger for kanaler** | forhindringstilstand, klippedækkets højde i kanaler, hjulløft |
-| **Justering af satellitbillede** | den billedforskydning, du trak på plads |
+| **Justering af luftfoto** | den billedforskydning, du trak på plads |
 
 **Se, hvad der kopieres** viser planen, før du bekræfter. Intet sendes til nogen plæneklipper — en plæneklipper,
 der ikke er tilsluttet, samler indstillingerne op, næste gang den tilslutter. Ladestationen, fjernlinket, login,

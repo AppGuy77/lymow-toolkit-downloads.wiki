@@ -102,7 +102,7 @@ o configurar de novo.
 - O restauro aguarda enquanto um robô estiver a cortar ou estiver a decorrer um corte em várias passagens ou multi-mapa.
 - Encerre primeiro o Toolkit antigo: dois Toolkits na mesma conta disputam o endereço fora de casa.
 
-## 🛰 Multiple RTK 🧰 *(v2.7.1)*
+## 🛰 RTK múltiplo 🧰 *(v2.7.1)*
 
 Para um jardim com **mais do que uma estação base RTK**. Dê um nome a cada base e atribua cada mapa guardado à
 base em que foi levantado, para que restaurar um mapa vincule a base certa antes de o robô cortar e a sua

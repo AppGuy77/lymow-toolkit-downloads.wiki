@@ -80,7 +80,7 @@ seuraavasta leikkuustasi alkaen.
 | **Leikkuulinjojen väli** | **25 / 30 / 35 cm** — arvot, jotka leikkuri hyväksyy. |
 | **Terien nopeus** | **Eco · Vakio · Teho · Turbo**, näytetään neljänä painikkeena, joista asetuksesi on korostettuna *(v1.47.1)* — katso alta. |
 
-**Käytäväajo** on paneelin alaosassa omalla otsikollaan: **Leikkuukorkeus käytävillä**,
+**Käytäväajo** on paneelin alaosassa omalla otsikollaan: **Käytävän leikkuuyksikön korkeus**,
 **Esteiden tunnistus käytävillä** (oletuksena **Älykäs**) ja **Nosta omnipyörät käytävillä**. Nämä määrittävät
 käytävät itse, joten ne koskevat koko laitetta — ne ovat voimassa riippumatta siitä, onko alueita
 valittuna. Toolkit tallentaa ne ja **ottaa ne käyttöön joka leikkuun alussa**, joten ne eivät voi
@@ -127,7 +127,7 @@ Nämä kirjoitetaan itse karttaan, samalla huolellisella tavalla kuin virallinen
 | **Kieltoalueen reunakierrokset** | Kierrokset kieltoalueiden ympäri |
 | **Esteiden väistö** | Päällä/pois |
 | **Esteiden tunnistus reunalla** | Päällä/pois |
-| **Reunan seuranta** | **Tarkka** tai **Siirtymä** |
+| **Reunan seuranta** | **Tarkka** tai **Siirretty** |
 | **Ulompi purkaus** | Päällä/pois |
 
 **Jokainen näistä vahvistetaan leikkurilta kirjoituksen jälkeen** — mukaan lukien asetukset, jotka on asetettu

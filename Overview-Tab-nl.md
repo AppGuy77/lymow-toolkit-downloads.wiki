@@ -79,7 +79,7 @@ ene verbinding heeft ingenomen die je account mag hebben (zie **[Problemen oplos
 
 Je echte RTK-zones, getekend over een satellietfoto of stratenkaart.
 
-- **Satelliet** en **Stratenkaart** schakel je onafhankelijk van elkaar in en uit. Zet ze **allebei uit** om de
+- **Luchtfoto** en **Stratenkaart** schakel je onafhankelijk van elkaar in en uit. Zet ze **allebei uit** om de
   achtergrond helemaal te verbergen en alleen je zones te tonen — volledig offline, en een stuk rustiger op een trage
   verbinding. Dezelfde keuze geldt voor de minikaart in de cameraweergaven.
 - **🔓 Beeld vastzetten / uitlijnen** — satellietfoto's zitten er meestal een meter of wat naast. Ontgrendel,
@@ -268,7 +268,7 @@ de Toolkit zegt nooit zomaar „verzonden”. Een maaier die op een storing is g
 ## Maai-instellingen ✂️
 
 Het vak **Maaien & plannen** — onder de kaart op een breed scherm, na Maaierinstellingen op een telefoon —
-bevat de knop **Maaiparameters**, **Maaibeurt inplannen**, **Meerdere beurten (inhaalbeurt)** en **Maaihoekverschuiving
+bevat de knop **Maaiparameters**, **Maaibeurt inplannen**, **Multi-pass (inhalen)** en **Maaihoekverschuiving
 aanpassen**. Maaiparameters opent al het andere over *hoe* hij maait, in vier groepen die
 open- of dichtklappen met de ▸ naast hun namen — **Maaipatroon** (patroon, hoek,
 maaivolgorde, live streeppatroonvoorbeeld), **Obstakels**, **Rand** (randrondes en richting) en

@@ -47,7 +47,7 @@ laden — klus nog niet af* (een laadpauze; „hervat niet vanzelf” als hij ni
 handmatige actie vereist, en **Volledig opgeladen**. **Klus klaar** alleen als de klus echt klaar is (de eigen
 voortgang van de maaier heeft het einde bereikt); anders **Klus beëindigd bij N% — onafgemaakt**. De eigen berichten
 van Lymow over dezelfde gebeurtenissen worden niet herhaald. **Gepauzeerd**, **Gestopt in de tuin**, **Fout gewist**,
-**Toolkit bijgewerkt** en **Meerdere beurten** zijn in v2.8.5 eenmalig uitgezet — zet ze weer aan in
+**Toolkit bijgewerkt** en **Multi-pass** zijn in v2.8.5 eenmalig uitgezet — zet ze weer aan in
 **Welke meldingen**.
 
 ## Eigen berichten van Lymow *(v2.8.1)*

@@ -1,5 +1,10 @@
 # Release History
 
+## v2.14.1 — 2026-10-25
+
+Security patches, and clearer wording in every language: each control and setting now has one name throughout the
+Toolkit in all 15 languages, and a few mistranslations are corrected.
+
 ## v2.14.0 — 2026-10-25
 
 Settings backup and restore, Lymow One deck handling, and a Donate button. **Back up and restore your settings**:

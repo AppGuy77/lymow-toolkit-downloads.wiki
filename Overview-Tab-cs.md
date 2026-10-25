@@ -272,7 +272,7 @@ obsahuje tlačítko **Parametry sekání**, **Naplánovat sekání**, **Vícená
 sekání**. Parametry sekání otevřou vše ostatní o tom, *jak* seká, ve čtyřech skupinách, které se rozbalují
 a sbalují pomocí ▸ vedle jejich názvů — **Vzor sekání** (vzor, úhel,
 pořadí sekání, živý náhled pruhů), **Překážky**, **Obvod** (okrajová kola a směr) a
-**Nastavení průjezdů**. Každá skupina si na tomto zařízení pamatuje, zda jste ji nechali otevřenou. Jedno
+**Nastavení průchodů**. Každá skupina si na tomto zařízení pamatuje, zda jste ji nechali otevřenou. Jedno
 tlačítko **Uložit** ponechá, co jste změnili, a sekačka to použije od příštího sekání.
 
 **Formulář nebo Tabulka** *(v2.13)*: přepínač v horní části Nastavení sekání. **Formulář** je panel popsaný výše.

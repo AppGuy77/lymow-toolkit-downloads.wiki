@@ -270,7 +270,7 @@ Boksen **Klipning & planlægning** — under kortet på en bred skærm, efter Pl
 indeholder knappen **Klippeparametre**, **Planlæg en klipning**, **Flere omgange (indhentning)** og **Juster klippevinkelforskydning**. Klippeparametre åbner alt andet om, *hvordan* den klipper, i fire grupper, der folder
 ud eller ind med ▸ ved siden af deres navne — **Klippemønster** (mønster, vinkel,
 klipperækkefølge, live-forhåndsvisning af striber), **Forhindringer**, **Kant** (kantomgange og retning) og
-**Indstillinger for passager**. Hver gruppe husker, om du lod den stå åben, på denne enhed. Én
+**Indstillinger for kanaler**. Hver gruppe husker, om du lod den stå åben, på denne enhed. Én
 **Gem**-knap beholder det, du ændrede, og plæneklipperen bruger det fra din næste klipning.
 
 **Formular eller Tabel** *(v2.13)*: kontakten øverst i Klippeindstillinger. **Formular** er panelet beskrevet ovenfor.

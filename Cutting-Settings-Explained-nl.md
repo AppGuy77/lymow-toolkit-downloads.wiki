@@ -128,7 +128,7 @@ Deze worden in de kaart zelf geschreven, op dezelfde zorgvuldige manier als de o
 | **Randrondes verboden zone** | Rondes om verboden zones |
 | **Obstakels ontwijken** | Aan/uit |
 | **Obstakeldetectie langs de rand** | Aan/uit |
-| **Rand volgen** | **Nauwkeurig** of **Offset** |
+| **Rand volgen** | **Nauwkeurig** of **Verschuiving** |
 | **Ontlading buiten het station** | Aan/uit |
 
 **Elk van deze wordt na het schrijven op de maaier bevestigd** — ook instellingen die op „uit" of nul

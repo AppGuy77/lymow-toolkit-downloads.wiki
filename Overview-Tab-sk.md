@@ -273,7 +273,7 @@ obsahuje tlačidlo **Parametre kosenia**, **Naplánovať kosenie**, **Viacnásob
 kosenia**. Parametre kosenia otvoria všetko ostatné o tom, *ako* kosí, v štyroch skupinách, ktoré sa rozbaľujú
 a zbaľujú pomocou ▸ vedľa ich názvov — **Vzor kosenia** (vzor, uhol,
 poradie kosenia, živý náhľad pruhov), **Prekážky**, **Obvod** (okrajové kolá a smer) a
-**Nastavenia prejazdov**. Každá skupina si na tomto zariadení pamätá, či ste ju nechali otvorenú. Jedno
+**Nastavenia prechodov**. Každá skupina si na tomto zariadení pamätá, či ste ju nechali otvorenú. Jedno
 tlačidlo **Uložiť** zachová, čo ste zmenili, a kosačka to použije od nasledujúceho kosenia.
 
 **Formulár alebo Tabuľka** *(v2.13)*: prepínač v hornej časti Nastavení kosenia. **Formulár** je panel opísaný vyššie.

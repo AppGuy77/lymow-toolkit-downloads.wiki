@@ -16,7 +16,7 @@ regista qual, por isso restaurar um mapa pode deixar o robô vinculado à base e
 **desviado pela distância entre as duas bases**, daria um erro de incompatibilidade de base e pintaria os
 mapas de calor no sítio errado.
 
-**Definições → Multiple RTK** resolve isso:
+**Definições → RTK múltiplo** resolve isso:
 
 - Lista as suas **bases**. A que o robô reporta já lá está — dê-lhe um **nome** que reconheça (os campos do
   número de série são largos o suficiente para se lerem). Adicione as outras por número de série e nome.

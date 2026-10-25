@@ -24,7 +24,7 @@ Rastita, mikä siirtyy:
 | | |
 |---|---|
 | **Alue- ja leikkuuasetukset** | aluekohtaiset tarkkuusrajat, yhteysvahtien tilat ja leikkuuasetukset (korkeus, leikkuunopeus, terät, kuvio, väli, reuna) sekä yleiset leikkuuasetuksesi |
-| **Turvallisuus, vahdit, karttakaistat ja tuoreus** | koko Varoitukset ja virheet -paneeli (myös sellaisten leikkuiden peruutus, joita Toolkit ei aloittanut) sekä lämpökarttojen kaistarajat ja tuoreuden päivärajat — harmaana, kun **Samat asetukset kaikille leikkureille** on päällä, koska jokaisella leikkurilla on jo samat |
+| **Turvallisuus, vahdit, lämpökarttojen kaistat ja tuoreus** | koko Varoitukset ja virheet -paneeli (myös sellaisten leikkuiden peruutus, joita Toolkit ei aloittanut) sekä lämpökarttojen kaistarajat ja tuoreuden päivärajat — harmaana, kun **Samat asetukset kaikille leikkureille** on päällä, koska jokaisella leikkurilla on jo samat |
 | **Käytävän ajoasetukset** | esteiden tila, käytävän leikkuukorkeus, pyörien nosto |
 | **Satelliittikuvan kohdistus** | paikalleen raahaamasi kuvasiirtymä |
 

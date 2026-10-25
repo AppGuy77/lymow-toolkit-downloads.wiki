@@ -270,7 +270,7 @@ Langelis **Pjovimas ir planavimas** — po žemėlapiu plačiame ekrane, telefon
 turi mygtuką **Pjovimo parametrai**, **Suplanuoti pjovimą**, **Kelių praėjimų pjovimas (peraugusiai vejai)** ir **Reguliuoti pjovimo kampo poslinkį**. Pjovimo parametrai atveria viską kita apie tai, *kaip* pjaunama, keturiose grupėse, kurios
 išsiskleidžia ar susitraukia paspaudus ▸ šalia jų pavadinimų — **Pjovimo raštas** (raštas, kampas,
 pjovimo tvarka, tiesioginė juostų peržiūra), **Kliūtys**, **Perimetras** (kraštų ratai ir kryptis) ir
-**Koridoriaus nustatymai**. Kiekviena grupė šiame įrenginyje prisimena, ar palikote ją atvirą. Vienas
+**Koridorių nustatymai**. Kiekviena grupė šiame įrenginyje prisimena, ar palikote ją atvirą. Vienas
 mygtukas **Išsaugoti** išsaugo jūsų pakeitimus, o vejapjovė juos naudoja nuo kito pjovimo.
 
 **Forma ar Lentelė** *(v2.13)*: jungiklis Pjovimo nustatymų viršuje. **Forma** — tai aukščiau aprašytas skydelis.

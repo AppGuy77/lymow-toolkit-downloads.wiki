@@ -117,7 +117,7 @@ Ursache und Wirkung sind ein Push: Pausiert das Toolkit den Mäher wegen der RTK
 Zeile Pausiert den Grund, und das eigene Pausiert des Mähers einen Moment später wird nicht wiederholt; ein Fortsetzen, das das Toolkit veranlasst hat, fährt
 in der Zeile Auftrag wird fortgesetzt mit („Auftrag wird fortgesetzt: Hinterer Rasen, RTK zurück“). **Auftrag wird fortgesetzt** nennt die erste Zone des Auftrags, die der
 Mäher noch nicht beendet hat — wohin er unterwegs ist, auch wenn er von der Ladestation aus losfährt. Eine Nachladepause mitten im Auftrag sind zwei
-Pushes, „Docken zum Nachladen“ und „Auftrag wird fortgesetzt“; Angedockt und Vollständig geladen werden dafür nicht wiederholt. Ist jede Zone des
+Pushes, „Docken zum Aufladen“ und „Auftrag wird fortgesetzt“; Angedockt und Vollständig geladen werden dafür nicht wiederholt. Ist jede Zone des
 Auftrags fertig, ist die Rückfahrt „Auftrag abgeschlossen“ mit den Gesamtwerten. „Fehler“ wartet zehn Sekunden auf den Namen der Störung.
 
 **Jede Benachrichtigung hat ihren eigenen Schalter.** **Benachrichtigungen wählen…** öffnet die vollständige Liste der 31 Nachrichten — eine Zeile

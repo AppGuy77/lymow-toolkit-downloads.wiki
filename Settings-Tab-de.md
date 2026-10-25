@@ -26,7 +26,7 @@ Hake an, was übernommen wird:
 | **Zonen- & Schnitteinstellungen** | Präzisionsgrenzen pro Zone, Verbindungsschutz-Modi und Schnitteinstellungen (Höhe, Mähgeschwindigkeit, Messer, Muster, Bahnabstand, Rand), plus deine globalen Schnitteinstellungen |
 | **Sicherheit, Schutz, Heatmap-Bänder & Zonenfrische** | das ganze Panel „Warnungen & Fehler“ (einschließlich des Abbrechens nicht vom Toolkit gestarteter Mähvorgänge), plus die Schwellenwerte der Heatmap-Bänder und die Tages-Schwellenwerte der Zonenfrische — ausgegraut, solange **Gleiche Einstellungen für alle Mäher** an ist, weil dann ohnehin jeder Mäher dieselben hat |
 | **Fahreinstellungen für Verbindungswege** | Hindernismodus, Mähwerkhöhe im Verbindungsweg, Radanheben |
-| **Satellitenbild-Ausrichtung** | der Bildversatz, den du zurechtgezogen hast |
+| **Luftbild-Ausrichtung** | der Bildversatz, den du zurechtgezogen hast |
 
 **Prüfen, was kopiert wird** zeigt den Plan, bevor du es auslöst. An keinen Mäher wird etwas gesendet — ein Mäher,
 der nicht verbunden ist, übernimmt die Einstellungen bei der nächsten Verbindung. Ladestation, Fernzugriffs-Link,

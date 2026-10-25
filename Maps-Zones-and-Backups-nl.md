@@ -123,7 +123,7 @@ maaier onthouden.
 
 ### 🗺️ Straatnamen op de satellietkaart *(v1.46)*
 
-Met **Satelliet** en **Stratenkaart** allebei aan krijg je een hybride weergave: wegen en plaatsnamen
+Met **Luchtfoto** en **Stratenkaart** allebei aan krijg je een hybride weergave: wegen en plaatsnamen
 getekend over de luchtfoto, zodat je het gazon ziet en toch weet welke weg welke is. Met
 satelliet uit is de Stratenkaart de achtergrond, zoals voorheen. Met allebei uit krijg je een kale achtergrond die
 volledig offline werkt.

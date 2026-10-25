@@ -128,7 +128,7 @@ Queste vengono scritte nella mappa stessa, con la stessa cura con cui lo fa l'ap
 | **Giri bordo aree vietate** | Giri attorno alle aree vietate |
 | **Evitamento ostacoli** | On/Off |
 | **Rilevamento ostacoli sul perimetro** | On/Off |
-| **Segui il bordo** | **Precisa** oppure **Offset** |
+| **Segui il bordo** | **Precisa** oppure **Con scostamento** |
 | **Scarica in uscita** | On/Off |
 
 **Ognuna di queste viene confermata sul robot dopo la scrittura** — comprese le impostazioni messe

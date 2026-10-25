@@ -131,7 +131,7 @@ adivinha. Um corte interrompido não conta.
 As imagens de satélite costumam estar desviadas cerca de um metro. Use **🔓 Bloquear / alinhar imagens** para arrastar a
 *fotografia* para o sítio — **as suas zonas nunca se movem**. O alinhamento é uma única definição por local e fornecedor
 de imagens, partilhada por todos os robôs que lá estão, todos os navegadores e os minimapas da câmara. Com duas ou mais bases
-RTK, cada base tem o seu próprio: **Definições → Multiple RTK → Alinhar imagens** *(v2.8.0)*.
+RTK, cada base tem o seu próprio: **Definições → RTK múltiplo → Alinhar imagens** *(v2.8.0)*.
 
 **Posso cortar zonas de dois mapas diferentes numa só execução?**
 Sim — **Usar vários mapas**. Ambos os mapas têm de partilhar a mesma estação e a mesma base RTK. A aplicação oficial

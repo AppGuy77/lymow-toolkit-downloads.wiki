@@ -112,8 +112,8 @@ rovno späť do miesta, ktoré ho zablokovalo.
 
 | Nastavenie | |
 |---|---|
-| **Zdvihnúť mechanizmus pri uviaznutí** | Zap./vyp. — **predvolene vypnuté**, keďže mení výšku kosenia na vašom trávniku |
-| **Pokusy o zdvihnutie mechanizmu** | 1–5, predvolene **2** |
+| **Zdvihnúť kosiaci mechanizmus pri uviaznutí** | Zap./vyp. — **predvolene vypnuté**, keďže mení výšku kosenia na vašom trávniku |
+| **Pokusy o zdvihnutie kosiaceho mechanizmu** | 1–5, predvolene **2** |
 | **Návrat na bežnú výšku po** | Sekundy čistého kosenia, predvolene **90** |
 
 - Používa sa **len** pri chybách zablokovania / uviaznutia / preklzu. Chyba nárazníka, batérie, GPS

@@ -166,7 +166,7 @@ Il collegamento da fuori casa ha bisogno di un piccolo programma di supporto. È
 
 **Aggiorna alla v1.46.3 o successiva.** Il Toolkit installa l'assistente da solo all'avvio e ogni volta che riattivi l'accesso da fuori casa, verifica che funzioni prima di usarlo, e la schermata per il telefono ora ti dice se lo sta scaricando o perché non riesce a partire. Non c'è nulla da installare a mano.
 
-Altre due cose da controllare: devi essere **connesso al tuo account Lymow** perché il collegamento venga creato, e l'interruttore **Accesso da fuori** (accanto al pulsante QR) deve essere attivo. Tutti i dettagli in **[Accesso remoto e telefono](Remote-Access-and-Phone-it)**.
+Altre due cose da controllare: devi essere **connesso al tuo account Lymow** perché il collegamento venga creato, e l'interruttore **Accesso da fuori casa** (accanto al pulsante QR) deve essere attivo. Tutti i dettagli in **[Accesso remoto e telefono](Remote-Access-and-Phone-it)**.
 
 ---
 
