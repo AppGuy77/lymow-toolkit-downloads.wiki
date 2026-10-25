@@ -86,6 +86,22 @@ jas atkurti į tą pačią vejapjovę arba į kitą, kuri jums priklauso.
 
 👉 **[Žemėlapiai, zonos ir atsarginės kopijos](Maps-Zones-and-Backups-lt)**
 
+## 💾 Nustatymai — atsarginė kopija ir atkūrimas 🧰 *(v2.14.0)*
+
+Perkelkite Toolkit į kitą kompiuterį ar platformą (Windows, Mac, Linux, Docker arba Home Assistant priedą)
+nekonfigūruodami jo iš naujo.
+
+- **Atsisiųsti nustatymus** išsaugo vieną failą su visais jūsų nustatymais — nuostatomis, „Įspėjimai ir klaidos“, tvarkaraščiais,
+  zonų pjovimo nustatymais, pjovimo kampo poslinkiu, koridorių nustatymais, vietomis, RTK bazių pavadinimais, palydovinio vaizdo
+  sulygiavimu ir jūsų Home Assistant pasirinkimais — plius tuo, ką rodo žemėlapis: nupjautų vietų dažais, šviežumo įrašu ir
+  RTK bei ryšio šilumos žemėlapiais. Jūsų prisijungimo duomenų, slaptažodžių ir prieigos raktų jame niekada nėra.
+- Naujame Toolkit **prisijunkite tuo pačiu būdu kaip anksčiau** (el. paštu, per Google arba Apple — jūsų nuotolinės prieigos
+  adresas seka paskui jūsų paskyrą), tada spauskite **Atkurti iš failo**. Toolkit parodo, ką failas pakeis ir ar jo vejapjovės
+  priklauso šiai paskyrai, išsaugo dabartinių nustatymų kopiją, įrašo failo nustatymus ir po to patikrina kiekvieną vertę.
+- **Nustatymai prieš atkūrimą** atsisiunčia tą kopiją, todėl atkūrimą galima atšaukti ją atkuriant.
+- Kol vejapjovė pjauna arba vyksta kelių praėjimų ar kelių žemėlapių pjovimas, atkūrimas laukia.
+- Pirmiausia išjunkite senąjį Toolkit: du Toolkit vienoje paskyroje varžosi dėl nuotolinės prieigos adreso.
+
 ## 🛰 Multiple RTK 🧰 *(v2.7.1)*
 
 Skirta kiemui su **daugiau nei viena RTK bazine stotimi**. Pavadinkite kiekvieną bazę ir priskirkite kiekvieną išsaugotą žemėlapį

@@ -86,6 +86,22 @@ takže ich môžete obnoviť na tú istú kosačku alebo na inú, ktorú vlastn�
 
 👉 **[Mapy, zóny a zálohy](Maps-Zones-and-Backups-sk)**
 
+## 💾 Nastavenia — zálohovanie a obnovenie 🧰 *(v2.14.0)*
+
+Presuňte Toolkit na iný počítač alebo platformu (Windows, Mac, Linux, Docker alebo doplnok Home Assistant) bez
+toho, aby ste ho museli znova nastavovať.
+
+- **Stiahnuť nastavenia** uloží jeden súbor so všetkými nastaveniami, ktoré ste urobili — predvoľby, Upozornenia a chyby, plány,
+  nastavenia kosenia pre jednotlivé zóny, posun uhla kosenia, nastavenia prejazdov, lokality, názvy základní RTK, zarovnanie
+  satelitných snímok a vaše voľby pre Home Assistant — plus to, čo ukazuje mapa: pokosenú plochu, záznam čerstvosti a
+  teplotné mapy RTK a spojenia. Vaše prihlásenie, heslá a tokeny v ňom nikdy nie sú.
+- V novom Toolkite sa **prihláste rovnakým spôsobom ako predtým** (e-mail, Google alebo Apple — vaša vzdialená adresa
+  ide s vaším účtom), potom zvoľte **Obnoviť zo súboru**. Toolkit ukáže, čo súbor zmení a či sú jeho kosačky na
+  tomto účte, uloží si kópiu vašich aktuálnych nastavení, zapíše nastavenia zo súboru a potom skontroluje každú hodnotu.
+- **Nastavenia spred obnovenia** stiahne túto kópiu, takže obnovenie sa dá vrátiť späť jej obnovením.
+- Obnovenie počká, kým kosačka kosí alebo kým prebieha viacnásobné kosenie či kosenie na viacerých mapách.
+- Starý Toolkit najprv vypnite: dva Toolkity na jednom účte si konkurujú o vzdialenú adresu.
+
 ## 🛰 Multiple RTK 🧰 *(v2.7.1)*
 
 Pre pozemok s **viac ako jednou základňovou stanicou RTK**. Pomenujte každú základňu a priraďte každú uloženú mapu k tej

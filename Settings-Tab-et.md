@@ -68,6 +68,22 @@ need taastada samale niidukile või mõnele teisele, mis sulle kuulub.
 
 👉 **[Kaardid, tsoonid ja varukoopiad](Maps-Zones-and-Backups-et)**
 
+## 💾 Seaded — varunda ja taasta 🧰 *(v2.14.0)*
+
+Vii Toolkit teise arvutisse või platvormile (Windows, Mac, Linux, Docker või Home Assistanti lisandmoodul) ilma
+seda uuesti seadistamata.
+
+- **Laadi seaded alla** salvestab ühte faili kõik sinu tehtud seaded — eelistused, „Hoiatused ja vead“, ajakavad,
+  tsoonipõhised lõikeseaded, niitmisnurga nihe, koridori seaded, asukohad, RTK tugijaamade nimed, satelliidipildi
+  joondus ja sinu Home Assistanti valikud — ning selle, mida kaart näitab: niidetud ala värvingu, värskuse ajaloo ning
+  RTK ja ühenduse soojuskaardid. Sinu sisselogimist, paroole ja võtmeid selles kunagi pole.
+- Uues Toolkitis **logi sisse samal viisil nagu varem** (e-post, Google või Apple — sinu kaugaadress järgneb
+  sinu kontole), seejärel vali **Taasta failist**. Toolkit näitab, mida fail muudab ja kas selle niidukid on sellel
+  kontol, jätab alles koopia sinu praegustest seadetest, kirjutab faili seaded ja kontrollib pärast iga väärtust.
+- **Seaded enne taastamist** laadib selle koopia alla, nii et taastamise saab tagasi võtta, kui taastad selle koopia.
+- Taastamine ootab, kui mõni niiduk parajasti niidab või kui käib mitme läbimise või mitme kaardi niitmine.
+- Lülita vana Toolkit enne välja: kaks Toolkiti ühel kontol võistlevad kaugaadressi pärast.
+
 ## 🛰 Multiple RTK 🧰 *(v2.7.1)*
 
 Kinnistule, kus on **rohkem kui üks RTK tugijaam**. Anna igale tugijaamale nimi ja määra iga salvestatud

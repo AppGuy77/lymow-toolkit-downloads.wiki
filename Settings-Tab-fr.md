@@ -87,6 +87,22 @@ les restaurer sur la même tondeuse ou sur une autre vous appartenant.
 
 👉 **[Cartes, zones et sauvegardes](Maps-Zones-and-Backups-fr)**
 
+## 💾 Réglages — sauvegarde et restauration 🧰 *(v2.14.0)*
+
+Déplacez le Toolkit vers un autre ordinateur ou une autre plateforme (Windows, Mac, Linux, Docker ou l'add-on Home Assistant) sans
+avoir à le reconfigurer.
+
+- **Télécharger les réglages** enregistre un seul fichier avec tous les réglages que vous avez faits — préférences, Avertissements et erreurs, programmations,
+  réglages de coupe par zone, le décalage de l'angle de coupe, réglages des passages, emplacements, noms des bases RTK, l'alignement de l'image
+  satellite et vos choix Home Assistant — plus ce que montre la carte : la peinture des zones tondues, l'historique de fraîcheur et les
+  cartes de chaleur RTK et de liaison. Votre connexion, vos mots de passe et vos jetons n'y figurent jamais.
+- Sur le nouveau Toolkit, **connectez-vous avec la même méthode qu'avant** (e-mail, Google ou Apple — votre adresse à distance suit
+  votre compte), puis **Restaurer depuis un fichier**. Le Toolkit montre ce que le fichier va changer et si ses tondeuses sont sur
+  ce compte, garde une copie de vos réglages actuels, écrit les réglages du fichier et vérifie chaque valeur ensuite.
+- **Réglages d'avant la restauration** télécharge cette copie : une restauration peut donc être annulée en restaurant cette copie.
+- La restauration attend tant qu'une tondeuse tond ou qu'une tonte multi-passes ou multi-cartes est en cours.
+- Arrêtez d'abord l'ancien Toolkit : deux Toolkits sur un même compte se disputent l'adresse à distance.
+
 ## 🛰 Multiple RTK 🧰 *(v2.7.1)*
 
 Pour un jardin doté de **plus d'une station de base RTK**. Nommez chaque base et attribuez chaque carte enregistrée à la

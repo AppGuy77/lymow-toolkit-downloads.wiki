@@ -90,6 +90,23 @@ visszaállíthatja őket ugyanarra a fűnyíróra vagy egy másik, saját fűny�
 
 👉 **[Térképek, zónák és mentések](Maps-Zones-and-Backups-hu)**
 
+## 💾 Beállítások — mentés és visszaállítás 🧰 *(v2.14.0)*
+
+Helyezze át a Toolkitet egy másik számítógépre vagy platformra (Windows, Mac, Linux, Docker vagy a Home Assistant-bővítmény)
+újrabeállítás nélkül.
+
+- A **Beállítások letöltése** egyetlen fájlba menti minden beállítását – általános beállítások, Figyelmeztetések és hibák,
+  ütemezések, zónánkénti vágási beállítások, a nyírási szög eltolása, átjáró-beállítások, helyszínek, RTK-bázisnevek, a
+  műholdkép igazítása és a Home Assistant-beállításai –, valamint azt, amit a térkép mutat: a lenyírt terület színezését,
+  a frissességi nyilvántartást, valamint az RTK- és kapcsolati hőtérképeket. A bejelentkezése, jelszavai és tokenjei soha nincsenek benne.
+- Az új Toolkiten **jelentkezzen be ugyanazzal a módszerrel, mint korábban** (e-mail, Google vagy Apple – a távoli cím
+  követi a fiókját), majd válassza a **Visszaállítás fájlból** lehetőséget. A Toolkit megmutatja, mi fog változni, és hogy a
+  fájlban szereplő fűnyírók ehhez a fiókhoz tartoznak-e, másolatot készít a jelenlegi beállításairól, beírja a fájl
+  beállításait, majd utána minden értéket ellenőriz.
+- **A visszaállítás előtti beállítások** letölti ezt a másolatot, így egy visszaállítás visszavonható e másolat visszaállításával.
+- A visszaállítás vár, amíg egy fűnyíró nyír, vagy amíg egy többmenetes vagy több térképes futás folyamatban van.
+- Előbb állítsa le a régi Toolkitet: két Toolkit egy fiókon egymással versenyez a távoli címért.
+
 ## 🛰 Multiple RTK 🧰 *(v2.7.1)*
 
 Olyan kertekhez, amelyekben **egynél több RTK-bázisállomás** van. Nevezze el az egyes bázisokat, és rendelje hozzá minden mentett térképet

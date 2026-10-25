@@ -86,6 +86,22 @@ restaurarlas en el mismo robot o en otro que tengas.
 
 👉 **[Mapas, zonas y copias de seguridad](Maps-Zones-and-Backups-es)**
 
+## 💾 Ajustes: copia de seguridad y restauración 🧰 *(v2.14.0)*
+
+Pasa el Toolkit a otro ordenador o plataforma (Windows, Mac, Linux, Docker o el complemento de Home Assistant) sin
+tener que configurarlo de nuevo.
+
+- **Descargar ajustes** guarda un único archivo con todos los ajustes que hiciste —preferencias, Avisos y errores, programaciones,
+  ajustes de corte por zona, el desplazamiento del ángulo de corte, ajustes de canales, ubicaciones, nombres de las bases RTK, la
+  alineación de la imagen de satélite y tus opciones de Home Assistant— además de lo que muestra el mapa: la pintura de lo cortado,
+  el registro de frescura y los mapas de calor de RTK y del enlace. Tu inicio de sesión, contraseñas y tokens nunca van en él.
+- En el nuevo Toolkit, **inicia sesión con el mismo método que antes** (correo electrónico, Google o Apple: tu dirección remota sigue
+  a tu cuenta) y luego pulsa **Restaurar desde archivo**. El Toolkit te muestra qué va a cambiar el archivo y si sus robots están en
+  esta cuenta, guarda una copia de tus ajustes actuales, escribe los ajustes del archivo y comprueba cada valor después.
+- **Ajustes de antes de la restauración** descarga esa copia, así que puedes deshacer una restauración restaurándola.
+- La restauración espera mientras un robot está cortando o hay en curso un corte multipasada o multimapa.
+- Apaga primero el Toolkit antiguo: dos Toolkits en la misma cuenta se disputan la dirección remota.
+
 ## 🛰 Multiple RTK 🧰 *(v2.7.1)*
 
 Para un jardín con **más de una estación base RTK**. Da nombre a cada base y asigna cada mapa guardado a la

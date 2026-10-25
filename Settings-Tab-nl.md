@@ -86,6 +86,22 @@ ze herstellen op dezelfde maaier of op een andere die je bezit.
 
 👉 **[Kaarten, zones en back-ups](Maps-Zones-and-Backups-nl)**
 
+## 💾 Instellingen — back-up & herstellen 🧰 *(v2.14.0)*
+
+Verhuis de Toolkit naar een andere computer of een ander platform (Windows, Mac, Linux, Docker of de Home Assistant-add-on)
+zonder alles opnieuw in te stellen.
+
+- **Instellingen downloaden** bewaart één bestand met elke instelling die je hebt gemaakt — voorkeuren, Waarschuwingen & fouten, schema's,
+  maai-instellingen per zone, de maaihoekverschuiving, doorgang-instellingen, locaties, namen van RTK-basisstations, de uitlijning van het
+  satellietbeeld en je Home Assistant-keuzes — plus wat de kaart toont: de gemaaide verf, de versheidsgegevens en de
+  RTK- en verbindingsheatmaps. Je login, wachtwoorden en tokens staan er nooit in.
+- Log op de nieuwe Toolkit **in op dezelfde manier als eerst** (e-mail, Google of Apple — je adres voor onderweg volgt
+  je account) en kies daarna **Herstellen uit bestand**. De Toolkit laat zien wat het bestand gaat veranderen en of de maaiers erin bij
+  dit account horen, bewaart een kopie van je huidige instellingen, schrijft de instellingen uit het bestand en controleert daarna elke waarde.
+- **Instellingen van vóór het herstel** downloadt die kopie, zodat je een herstel ongedaan maakt door die kopie te herstellen.
+- Herstellen wacht zolang een maaier aan het maaien is of er een Multi-pass- of Meerdere kaarten-maaibeurt bezig is.
+- Zet de oude Toolkit eerst uit: twee Toolkits op één account vechten om het adres voor onderweg.
+
 ## 🛰 Multiple RTK 🧰 *(v2.7.1)*
 
 Voor een tuin met **meer dan één RTK-basisstation**. Geef elk basisstation een naam en wijs elke opgeslagen kaart toe aan het

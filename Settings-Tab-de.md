@@ -88,6 +88,25 @@ Sichere deine aktuelle Karte, **benenne** deine Sicherungen, **stelle** eine ges
 
 👉 **[Karten, Zonen und Sicherungen](Maps-Zones-and-Backups-de)**
 
+## 💾 Einstellungen — sichern & wiederherstellen 🧰 *(v2.14.0)*
+
+Zieh mit dem Toolkit auf einen anderen Computer oder eine andere Plattform um (Windows, Mac, Linux, Docker oder das
+Home Assistant-Add-on), ohne es neu einzurichten.
+
+- **Einstellungen herunterladen** speichert eine Datei mit jeder Einstellung, die du vorgenommen hast — Voreinstellungen,
+  Warnungen & Fehler, Zeitpläne, Schnitteinstellungen pro Zone, der Schnittwinkel-Versatz, Kanal-Einstellungen, Standorte,
+  RTK-Basisnamen, die Satellitenbild-Ausrichtung und deine Home Assistant-Auswahl — sowie das, was die Karte zeigt: die
+  Färbung der gemähten Flächen, den Zonenfrische-Verlauf und die RTK- und Verbindungs-Heatmaps. Deine Anmeldung,
+  Passwörter und Tokens sind nie darin enthalten.
+- Melde dich auf dem neuen Toolkit **mit derselben Methode wie zuvor an** (E-Mail, Google oder Apple — deine Adresse für
+  unterwegs folgt deinem Konto), dann **Aus Datei wiederherstellen**. Das Toolkit zeigt, was die Datei ändern wird und ob
+  ihre Mäher zu diesem Konto gehören, bewahrt eine Kopie deiner aktuellen Einstellungen auf, schreibt die Einstellungen
+  der Datei und prüft danach jeden Wert.
+- **Einstellungen von vor der Wiederherstellung** lädt diese Kopie herunter, sodass sich eine Wiederherstellung rückgängig
+  machen lässt, indem du sie wiederherstellst.
+- Die Wiederherstellung wartet, solange ein Mäher mäht oder ein Mehrfach-Durchgang oder Multi-Karten-Lauf im Gange ist.
+- Fahre zuerst das alte Toolkit herunter: Zwei Toolkits auf einem Konto streiten sich um die Adresse für unterwegs.
+
 ## 🛰 Multiple RTK 🧰 *(v2.7.1)*
 
 Für einen Garten mit **mehr als einer RTK-Basisstation**. Benenne jede Basis und ordne jede gespeicherte Karte der

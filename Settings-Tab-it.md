@@ -86,6 +86,22 @@ ripristinarli sullo stesso robot o su un altro che possiedi.
 
 👉 **[Mappe, zone e backup](Maps-Zones-and-Backups-it)**
 
+## 💾 Impostazioni — backup e ripristino 🧰 *(v2.14.0)*
+
+Sposta il Toolkit su un altro computer o un'altra piattaforma (Windows, Mac, Linux, Docker o l'add-on di Home Assistant)
+senza configurarlo di nuovo.
+
+- **Scarica impostazioni** salva un unico file con ogni impostazione che hai fatto — preferenze, Avvisi ed errori, programmazioni,
+  impostazioni di taglio per zona, lo scostamento dell'angolo di taglio, impostazioni dei corridoi, posizioni, nomi delle basi RTK, l'allineamento
+  delle immagini satellitari e le tue scelte di Home Assistant — più ciò che mostra la mappa: la colorazione delle aree tagliate, lo storico della freschezza e
+  le mappe di calore RTK e del collegamento. L'accesso, le password e i token non ci sono mai.
+- Sul nuovo Toolkit **accedi con lo stesso metodo di prima** (email, Google o Apple — il tuo indirizzo remoto segue
+  il tuo account), poi **Ripristina da file**. Il Toolkit mostra cosa cambierà il file e se i suoi robot sono su
+  questo account, conserva una copia delle impostazioni attuali, scrive le impostazioni del file e poi controlla ogni valore.
+- **Impostazioni di prima del ripristino** scarica quella copia, così puoi annullare un ripristino ripristinandola.
+- Il ripristino attende mentre un robot sta tagliando o è in corso una sequenza multipassata o multi-mappa.
+- Prima spegni il vecchio Toolkit: due Toolkit sullo stesso account si contendono l'indirizzo remoto.
+
 ## 🛰 Multiple RTK 🧰 *(v2.7.1)*
 
 Per un giardino con **più di una stazione base RTK**. Dai un nome a ciascuna base e assegna ogni mappa salvata alla

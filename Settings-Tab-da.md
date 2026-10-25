@@ -86,6 +86,22 @@ gendanne dem på den samme plæneklipper eller på en anden, du ejer.
 
 👉 **[Kort, zoner og sikkerhedskopier](Maps-Zones-and-Backups-da)**
 
+## 💾 Indstillinger — sikkerhedskopiér og gendan 🧰 *(v2.14.0)*
+
+Flyt Toolkittet til en anden computer eller platform (Windows, Mac, Linux, Docker eller Home Assistant-add-on'et) uden
+at sætte det op igen.
+
+- **Download indstillinger** gemmer én fil med alle de indstillinger, du har lavet — præferencer, Advarsler og fejl, tidsplaner,
+  klippeindstillinger pr. zone, klippevinkelforskydningen, kanalindstillinger, lokationer, RTK-basenavne, justeringen af
+  satellitbilledet og dine Home Assistant-valg — plus det, kortet viser: klippet-farvelægningen, friskhedsoversigten og
+  RTK- og forbindelsesvarmekortene. Dit login, dine adgangskoder og tokens er aldrig med.
+- På det nye Toolkit **logger du ind med samme metode som før** (e-mail, Google eller Apple — adressen til dit fjernlink følger
+  din konto) og vælger derefter **Gendan fra fil**. Toolkittet viser, hvad filen vil ændre, og om dens plæneklippere er på
+  denne konto, gemmer en kopi af dine nuværende indstillinger, skriver filens indstillinger og tjekker hver værdi bagefter.
+- **Indstillinger fra før gendannelsen** downloader den kopi, så en gendannelse kan fortrydes ved at gendanne den.
+- Gendannelsen venter, mens en plæneklipper klipper, eller mens en klipning i flere omgange eller en flerkortskørsel er i gang.
+- Luk det gamle Toolkit ned først: to Toolkits på én konto kæmper om adressen til fjernlinket.
+
 ## 🛰 Multiple RTK 🧰 *(v2.7.1)*
 
 Til en have med **mere end én RTK-basestation**. Navngiv hver basestation, og tildel hvert gemt kort den

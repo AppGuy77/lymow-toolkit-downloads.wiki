@@ -86,6 +86,22 @@ restore them to the same mower or another one you own.
 
 👉 **[Maps, Zones and Backups](Maps-Zones-and-Backups)**
 
+## 💾 Settings — back up & restore 🧰 *(v2.14.0)*
+
+Move the Toolkit to another computer or platform (Windows, Mac, Linux, Docker or the Home Assistant add-on) without
+setting it up again.
+
+- **Download settings** saves one file with every setting you made — preferences, Warnings & errors, schedules,
+  per-zone cut settings, the cut-angle offset, channel settings, locations, RTK base names, the satellite-imagery
+  alignment and your Home Assistant choices — plus what the map shows: the mowed paint, the freshness record and the
+  RTK and link heat maps. Your sign-in, passwords and tokens are never in it.
+- On the new Toolkit, **sign in with the same method as before** (email, Google or Apple — your away address follows
+  your account), then **Restore from file**. The Toolkit shows what the file will change and whether its mowers are on
+  this account, keeps a copy of your current settings, writes the file's settings and checks every value afterwards.
+- **Settings from before the restore** downloads that copy, so a restore can be undone by restoring it.
+- Restore waits while a mower is mowing or a multi-pass or multi-map run is in progress.
+- Shut the old Toolkit down first: two Toolkits on one account compete for the away address.
+
 ## 🛰 Multiple RTK 🧰 *(v2.7.1)*
 
 For a yard with **more than one RTK base station**. Name each base and assign each saved map to the

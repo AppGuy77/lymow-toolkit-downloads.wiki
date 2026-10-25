@@ -87,6 +87,22 @@ v cloudu, takže je můžete obnovit na stejnou sekačku nebo na jinou, kterou v
 
 👉 **[Mapy, zóny a zálohy](Maps-Zones-and-Backups-cs)**
 
+## 💾 Nastavení — zálohování a obnovení 🧰 *(v2.14.0)*
+
+Přeneste Toolkit na jiný počítač nebo platformu (Windows, Mac, Linux, Docker nebo doplněk Home Assistant), aniž byste
+ho museli znovu nastavovat.
+
+- **Stáhnout nastavení** uloží jeden soubor se všemi nastaveními, která jste provedli — předvolby, Varování a chyby, plány,
+  nastavení sekání pro jednotlivé zóny, posun úhlu sekání, nastavení průjezdů, lokality, názvy základen RTK, zarovnání
+  satelitních snímků a vaše volby pro Home Assistant — a navíc to, co ukazuje mapa: vykreslení posekané plochy, záznam
+  čerstvosti a teplotní mapy RTK a spojení. Vaše přihlášení, hesla a tokeny v něm nikdy nejsou.
+- V novém Toolkitu se **přihlaste stejným způsobem jako dříve** (e-mail, Google nebo Apple — vaše vzdálená adresa patří
+  k vašemu účtu) a pak použijte **Obnovit ze souboru**. Toolkit ukáže, co soubor změní a zda jsou jeho sekačky na tomto
+  účtu, uloží kopii vašeho současného nastavení, zapíše nastavení ze souboru a poté každou hodnotu ověří.
+- **Nastavení před obnovením** stáhne tuto kopii, takže obnovení lze vrátit tím, že ji obnovíte.
+- Obnovení počká, dokud některá sekačka seká nebo dokud probíhá sekání na více průchodů či na více map.
+- Starý Toolkit nejprve vypněte: dva Toolkity na jednom účtu si konkurují o vzdálenou adresu.
+
 ## 🛰 Multiple RTK 🧰 *(v2.7.1)*
 
 Pro zahradu s **více než jednou základnovou stanicí RTK**. Pojmenujte každou základnu a přiřaďte každou uloženou mapu k

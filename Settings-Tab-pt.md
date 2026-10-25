@@ -86,6 +86,22 @@ restaurá-las no mesmo robô ou noutro que possua.
 
 👉 **[Mapas, zonas e cópias de segurança](Maps-Zones-and-Backups-pt)**
 
+## 💾 Definições — cópia de segurança e restauro 🧰 *(v2.14.0)*
+
+Mude o Toolkit para outro computador ou plataforma (Windows, Mac, Linux, Docker ou o add-on do Home Assistant) sem
+o configurar de novo.
+
+- **Transferir definições** guarda um único ficheiro com todas as definições que fez — preferências, Avisos e erros, agendamentos,
+  definições de corte por zona, o desvio do ângulo de corte, definições dos corredores, localizações, nomes das bases RTK, o alinhamento
+  das imagens de satélite e as suas opções do Home Assistant — e ainda o que o mapa mostra: a pintura da área cortada, o registo de frescura e os
+  mapas de calor RTK e da ligação. O seu início de sessão, palavras-passe e tokens nunca estão incluídos.
+- No novo Toolkit, **inicie sessão com o mesmo método de antes** (e-mail, Google ou Apple — o seu endereço fora de casa acompanha
+  a sua conta) e depois use **Restaurar a partir de ficheiro**. O Toolkit mostra o que o ficheiro vai mudar e se os robôs dele estão
+  nesta conta, guarda uma cópia das suas definições atuais, grava as definições do ficheiro e confirma cada valor no fim.
+- **Definições de antes do restauro** transfere essa cópia, por isso um restauro pode ser desfeito restaurando-a.
+- O restauro aguarda enquanto um robô estiver a cortar ou estiver a decorrer um corte em várias passagens ou multi-mapa.
+- Encerre primeiro o Toolkit antigo: dois Toolkits na mesma conta disputam o endereço fora de casa.
+
 ## 🛰 Multiple RTK 🧰 *(v2.7.1)*
 
 Para um jardim com **mais do que uma estação base RTK**. Dê um nome a cada base e atribua cada mapa guardado à

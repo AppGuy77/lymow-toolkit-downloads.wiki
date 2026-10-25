@@ -88,6 +88,22 @@ tās atjaunot tajā pašā pļāvējā vai citā, kas jums pieder.
 
 👉 **[Kartes, zonas un rezerves kopijas](Maps-Zones-and-Backups-lv)**
 
+## 💾 Iestatījumi — rezerves kopija un atjaunošana 🧰 *(v2.14.0)*
+
+Pārceliet Toolkit uz citu datoru vai platformu (Windows, Mac, Linux, Docker vai Home Assistant pievienojumprogrammu),
+neiestatot to no jauna.
+
+- **Lejupielādēt iestatījumus** saglabā vienu failu ar visiem jūsu veiktajiem iestatījumiem — preferencēm, «Brīdinājumi un kļūdas»,
+  grafikiem, katras zonas pļaušanas iestatījumiem, pļaušanas leņķa nobīdi, kanāla iestatījumiem, atrašanās vietām, RTK bāzu nosaukumiem,
+  satelīta attēla izlīdzināšanu un jūsu Home Assistant izvēlēm — plus to, ko rāda karte: nopļauto krāsojumu, svaiguma ierakstu
+  un RTK un savienojuma karstuma kartes. Jūsu pierakstīšanās, paroles un marķieri tajā nekad nav iekļauti.
+- Jaunajā Toolkit **pierakstieties ar to pašu metodi kā iepriekš** (e-pasts, Google vai Apple — jūsu attālās piekļuves adrese
+  seko jūsu kontam), pēc tam **Atjaunot no faila**. Toolkit parāda, ko fails mainīs un vai tā pļāvēji ir šajā kontā,
+  saglabā jūsu pašreizējo iestatījumu kopiju, ieraksta faila iestatījumus un pēc tam pārbauda katru vērtību.
+- **Iestatījumi pirms atjaunošanas** lejupielādē šo kopiju, tāpēc atjaunošanu var atsaukt, atjaunojot to.
+- Atjaunošana gaida, kamēr pļāvējs pļauj vai notiek vairāku gājienu vai vairāku karšu pļaušana.
+- Vispirms izslēdziet veco Toolkit: divi Toolkit vienā kontā sacenšas par attālās piekļuves adresi.
+
 ## 🛰 Multiple RTK 🧰 *(v2.7.1)*
 
 Dārzam ar **vairāk nekā vienu RTK bāzes staciju**. Nosauciet katru bāzi un piešķiriet katru saglabāto karti

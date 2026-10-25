@@ -88,6 +88,22 @@ palauttaa ne samaan leikkuriin tai toiseen omistamaasi leikkuriin.
 
 👉 **[Kartat, alueet ja varmuuskopiot](Maps-Zones-and-Backups-fi)**
 
+## 💾 Asetukset — varmuuskopio ja palautus 🧰 *(v2.14.0)*
+
+Siirrä Toolkit toiseen tietokoneeseen tai alustaan (Windows, Mac, Linux, Docker tai Home Assistant -lisäosa) ilman,
+että sitä tarvitsee asettaa uudelleen.
+
+- **Lataa asetukset** tallentaa yhteen tiedostoon jokaisen tekemäsi asetuksen — valinnat, Varoitukset ja virheet, aikataulut,
+  aluekohtaiset leikkuuasetukset, leikkuukulman poikkeaman, käytävän asetukset, sijainnit, RTK-tukiasemien nimet,
+  satelliittikuvan kohdistuksen ja Home Assistant -valintasi — sekä sen, mitä kartta näyttää: leikatun maalauksen,
+  tuoreustiedot sekä RTK- ja yhteyslämpökartat. Kirjautumisesi, salasanasi ja tunnisteesi eivät ole siinä koskaan.
+- Uudessa Toolkitissa **kirjaudu samalla tavalla kuin ennen** (sähköposti, Google tai Apple — etäosoitteesi seuraa
+  tiliäsi) ja valitse sitten **Palauta tiedostosta**. Toolkit näyttää, mitä tiedosto muuttaa ja ovatko sen leikkurit
+  tällä tilillä, säilyttää kopion nykyisistä asetuksistasi, kirjoittaa tiedoston asetukset ja tarkistaa sen jälkeen jokaisen arvon.
+- **Asetukset ennen palautusta** lataa tämän kopion, joten palautuksen voi perua palauttamalla sen.
+- Palautus odottaa, kun leikkuri leikkaa tai monikerta- tai monikarttaleikkuu on käynnissä.
+- Sammuta vanha Toolkit ensin: kaksi Toolkitia samalla tilillä kilpailevat etäosoitteesta.
+
 ## 🛰 Multiple RTK 🧰 *(v2.7.1)*
 
 Pihalle, jossa on **useampi kuin yksi RTK-tukiasema**. Nimeä kukin tukiasema ja liitä kukin tallennettu kartta siihen

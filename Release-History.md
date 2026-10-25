@@ -1,5 +1,17 @@
 # Release History
 
+## v2.14.0 — 2026-10-25
+
+Settings backup and restore, Lymow One deck handling, and a Donate button. **Back up and restore your settings**:
+Settings → Back up & restore saves every setting in one file — preferences, Warnings & errors, schedules, zone cut
+settings, locations, RTK base names, the satellite-imagery alignment and your Home Assistant choices, plus the mowed
+paint, the freshness record and the RTK and link heat maps — and restores it on another computer or platform after you
+sign in with the same method as before; the Toolkit shows what will change, keeps a copy of your current settings and
+checks every value afterwards. Your sign-in and passwords are never in the file. **Lymow One**: This mow only changes
+and the cut height after Recharge & Resume should now take effect, and the channel settings have a **Same as cut
+height** button. Saving settings to all zones should no longer change your channel deck height. A **☕ Donate** button at
+the top of the page opens the Toolkit's Ko-fi page. The new section and messages are translated in all 15 languages.
+
 ## v2.13.1 — 2026-10-23
 
 A way to change the mow that is running, and map editing that reports the mower's decision. **This mow only**: while a

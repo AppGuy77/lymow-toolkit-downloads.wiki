@@ -87,6 +87,22 @@ mellan två klippare** som delar samma RTK-basstation. Säkerhetskopior är åte
 
 👉 **[Kartor, zoner och säkerhetskopior](Maps-Zones-and-Backups-sv)**
 
+## 💾 Inställningar — säkerhetskopiera och återställ 🧰 *(v2.14.0)*
+
+Flytta Toolkit till en annan dator eller plattform (Windows, Mac, Linux, Docker eller Home Assistant-tillägget) utan
+att ställa in det igen.
+
+- **Ladda ner inställningar** sparar en fil med alla inställningar du har gjort — preferenser, Varningar och fel, scheman,
+  klippinställningar per zon, klippvinkelförskjutningen, inställningar för passager, platser, namn på RTK-baser, inriktningen av
+  satellitbilden och dina val för Home Assistant — plus det som kartan visar: den klippta färgen, fräschhetshistoriken och
+  RTK- och länkvärmekartorna. Din inloggning, dina lösenord och tokens finns aldrig med i den.
+- På det nya Toolkit **loggar du in med samma metod som tidigare** (e-post, Google eller Apple — din bortaadress följer
+  ditt konto) och väljer sedan **Återställ från fil**. Toolkit visar vad filen kommer att ändra och om dess klippare finns på
+  det här kontot, sparar en kopia av dina nuvarande inställningar, skriver filens inställningar och kontrollerar varje värde efteråt.
+- **Inställningar från före återställningen** laddar ner den kopian, så att en återställning kan ångras genom att du återställer den.
+- Återställningen väntar medan en klippare klipper eller en körning med flera passager eller flera kartor pågår.
+- Stäng av det gamla Toolkit först: två Toolkit på samma konto konkurrerar om bortaadressen.
+
 ## 🛰 Multiple RTK 🧰 *(v2.7.1)*
 
 För en tomt med **fler än en RTK-basstation**. Namnge varje bas och tilldela varje sparad karta
