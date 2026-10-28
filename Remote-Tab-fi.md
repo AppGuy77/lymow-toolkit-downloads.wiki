@@ -297,7 +297,8 @@ käytävän** ja **piirtää rajauksen uudelleen** ajamalla leikkuria livekuvan 
 - **Alueen jakaminen säilyttää sen leikkuuasetukset** molemmilla puoliskoilla; kahden alueen **yhdistäminen** palauttaa tuloksen
   yleisiin asetuksiisi.
 
-Muokkaa karttaa -painike häipyy muiden säätimien mukana, kun koko näytön kamera on käyttämättömänä, ja väistyy, kun ajat. Kun
+Koko näytön tilassa Muokkaa karttaa -painike on **✕ Poistu -painikkeen vieressä**, ja ohjaussauvoja on yksi tai kaksi *(v2.14.4)*. Se häipyy muiden
+säätimien mukana, kun koko näytön kamera on käyttämättömänä, ja väistyy, kun ajat. Kun
 tallennus on auki, Kauko-ohjauksen asetusten kohdassa lukee **Muokataan… (Valmis / Peruuta)** ja se avaa ne; uudelleen latautuva sivu
 poimii tallennuksen takaisin *(v2.13.1)*.
 

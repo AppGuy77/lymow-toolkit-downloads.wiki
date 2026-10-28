@@ -291,7 +291,8 @@ doorgang maken** en **een grens opnieuw tekenen** door de maaier te besturen met
 - **Bij het splitsen van een zone blijven de maai-instellingen behouden** op beide helften; **samenvoegen** van twee zones zet het resultaat terug op je
   globale instellingen.
 
-De knop Kaart bewerken vervaagt samen met de andere bediening wanneer de camera op volledig scherm inactief is, en gaat opzij terwijl je rijdt. Zolang
+Op volledig scherm staat de knop Kaart bewerken **naast ✕ Afsluiten**, met één joystick of twee *(v2.14.4)*. Hij vervaagt samen met de andere
+bediening wanneer de camera op volledig scherm inactief is, en gaat opzij terwijl je rijdt. Zolang
 een opname open is, luidt de optie in de Afstandsbedieningsopties **Bewerken… (Klaar / Annuleren)** en opent ze die; een pagina die herlaadt, pakt
 de opname weer op *(v2.13.1)*.
 

@@ -297,7 +297,8 @@ corridoio** e di **ridisegnare un confine** guidando il robot con l'immagine dal
 - **Dividere una zona ne mantiene le impostazioni di taglio** su entrambe le metà; **unire** due zone riporta il risultato alle tue
   impostazioni globali.
 
-Il pulsante Modifica mappa svanisce insieme agli altri comandi quando la telecamera a schermo intero è inattiva, e si sposta di lato mentre guidi. Mentre
+A schermo intero il pulsante Modifica mappa si trova **accanto a ✕ Esci**, con uno o due joystick *(v2.14.4)*. Svanisce insieme agli altri
+comandi quando la telecamera a schermo intero è inattiva, e si sposta di lato mentre guidi. Mentre
 una registrazione è aperta, la voce nelle Opzioni Controllo remoto riporta **Modifica… (Fatto / Annulla)** e le apre; una pagina che si ricarica riprende
 la registrazione *(v2.13.1)*.
 

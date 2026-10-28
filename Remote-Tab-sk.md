@@ -270,7 +270,8 @@ prechod** a **prekresliť hranicu** riadením kosačky so živým obrazom a joys
 - **Rozdelenie zóny ponechá jej nastavenia kosenia** na oboch poloviciach; **zlúčenie** dvoch zón vráti výsledok na vaše
   globálne nastavenia.
 
-Tlačidlo Upraviť mapu sa stráca spolu s ostatnými ovládacími prvkami, keď je celoobrazovková kamera nečinná, a počas jazdy ustúpi nabok. Kým
+Na celej obrazovke je tlačidlo Upraviť mapu **vedľa ✕ Ukončiť**, s jedným joystickom alebo dvoma *(v2.14.4)*. Stráca sa spolu s ostatnými
+ovládacími prvkami, keď je celoobrazovková kamera nečinná, a počas jazdy ustúpi nabok. Kým
 je nahrávanie otvorené, položka v Možnostiach ovládania znie **Úprava… (Hotovo / Zrušiť)** a otvorí ich; stránka, ktorá sa znova načíta,
 nahrávanie prevezme späť *(v2.13.1)*.
 

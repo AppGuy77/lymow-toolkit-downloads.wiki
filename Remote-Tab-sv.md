@@ -312,7 +312,8 @@ passage** och **rita om en gräns** genom att köra klipparen med livebilden och
 - **Att dela en zon behåller dess klippinställningar** på båda halvorna; **att slå ihop** två zoner återställer resultatet till
   dina globala inställningar.
 
-Knappen Redigera karta tonas bort tillsammans med de andra reglagen när helskärmskameran är inaktiv, och går åt sidan medan du kör. Medan
+I helskärm sitter knappen Redigera karta **bredvid ✕ Avsluta**, med en joystick eller två *(v2.14.4)*. Den tonas bort tillsammans med de andra
+reglagen när helskärmskameran är inaktiv, och går åt sidan medan du kör. Medan
 en inspelning är öppen står det **Redigerar… (Klart / Avbryt)** på posten i Fjärrstyrningsalternativ, och den öppnar dem; en sida som laddas om tar
 upp inspelningen igen *(v2.13.1)*.
 

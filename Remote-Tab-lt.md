@@ -289,7 +289,8 @@ koridorių** ir **perbraižyti ribą** vairuojant vejapjovę pagal tiesioginį v
 - **Padalijus zoną, jos pjovimo nustatymai išlieka** abiejose pusėse; **sujungus** dvi zonas, rezultatui grąžinami jūsų
   bendrieji nustatymai.
 
-Mygtukas „Redaguoti žemėlapį“ išnyksta kartu su kitais valdikliais, kai viso ekrano kamera neaktyvi, ir pasitraukia į šalį, kol vairuojate. Kol
+Viso ekrano režimu mygtukas „Redaguoti žemėlapį“ yra **šalia ✕ Išeiti**, su viena arba dviem vairasvirtėmis *(v2.14.4)*. Jis išnyksta kartu su
+kitais valdikliais, kai viso ekrano kamera neaktyvi, ir pasitraukia į šalį, kol vairuojate. Kol
 įrašymas atviras, įrašas Nuotolinio valdymo parinktyse rodo **Redaguojama… („Atlikta“ / „Atšaukti“)** ir juos atveria; iš naujo įkeltas puslapis
 vėl perima įrašymą *(v2.13.1)*.
 

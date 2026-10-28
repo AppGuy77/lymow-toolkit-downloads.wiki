@@ -290,7 +290,8 @@ průchod** a **překreslit hranici** tak, že sekačku řídíte pomocí živéh
 - **Rozdělení zóny zachová její nastavení sekání** na obou polovinách; **sloučení** dvou zón vrátí výsledek na vaše
   globální nastavení.
 
-Tlačítko Upravit mapu se ztlumí spolu s ostatními ovládacími prvky, když je celoobrazovková kamera nečinná, a během jízdy ustoupí stranou. Dokud
+V režimu celé obrazovky je tlačítko Upravit mapu **vedle ✕ Ukončit**, s jedním joystickem nebo dvěma *(v2.14.4)*. Ztlumí se spolu s ostatními
+ovládacími prvky, když je celoobrazovková kamera nečinná, a během jízdy ustoupí stranou. Dokud
 je záznam otevřený, zní položka v Možnostech ovládání **Úprava… (Hotovo / Zrušit)** a otevře je; stránka, která se znovu načte,
 záznam zase převezme *(v2.13.1)*.
 

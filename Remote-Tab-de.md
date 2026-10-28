@@ -304,7 +304,8 @@ Verbindungsweg erstellen** und **einen Umriss neu zeichnen**, indem du den Mähe
 - **Beim Teilen einer Zone behalten beide Hälften ihre Schnitteinstellungen**; beim **Zusammenführen** zweier Zonen wird das Ergebnis auf deine
   globalen Einstellungen zurückgesetzt.
 
-Die Schaltfläche „Karte bearbeiten“ blendet sich zusammen mit den anderen Bedienelementen aus, wenn die Vollbild-Kamera untätig ist, und tritt beiseite, während du fährst. Solange
+Im Vollbild sitzt die Schaltfläche „Karte bearbeiten“ **neben ✕ Beenden**, mit einem Joystick oder zwei *(v2.14.4)*. Sie blendet sich zusammen mit den anderen
+Bedienelementen aus, wenn die Vollbild-Kamera untätig ist, und tritt beiseite, während du fährst. Solange
 eine Aufzeichnung offen ist, lautet der Eintrag in den Fernsteuerungsoptionen **Wird bearbeitet… (Fertig / Abbrechen)** und öffnet sie; eine Seite, die neu lädt, nimmt
 die Aufzeichnung wieder auf *(v2.13.1)*.
 

@@ -291,7 +291,8 @@ pasillo** y **volver a dibujar un contorno** conduciendo el robot con la imagen 
 - **Al dividir una zona se conservan sus ajustes de corte** en las dos mitades; **combinar** dos zonas restablece el resultado a tus
   ajustes globales.
 
-El botón Editar mapa se desvanece con los demás controles cuando la cámara a pantalla completa está inactiva, y se aparta mientras conduces. Mientras
+En pantalla completa el botón Editar mapa está **junto a ✕ Salir**, con uno o dos joysticks *(v2.14.4)*. Se desvanece con los demás
+controles cuando la cámara a pantalla completa está inactiva, y se aparta mientras conduces. Mientras
 hay una grabación abierta, la entrada de Opciones de control remoto dice **Editando… (Hecho / Cancelar)** y los abre; una página que se recarga
 retoma la grabación *(v2.13.1)*.
 

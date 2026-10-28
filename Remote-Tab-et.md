@@ -291,7 +291,8 @@ Saad muuta niiduki kaarti pilve kaudu — ilma Bluetoothiga ühendatud telefonit
 - **Ümbernimetamine kuvab sama nime ametlikus Lymow rakenduses.** Tsoon, mille vanemas Toolkitis ümber nimetasid, näitab rakenduses oma uut nime siis, kui nimetad selle veel korra ümber.
 - **Tsooni jagamine säilitab selle lõikeseaded** mõlemal poolel; kahe tsooni **ühendamine** lähtestab tulemuse sinu globaalsetele seadetele.
 
-Nupp „Muuda kaarti“ hääbub koos teiste juhtnuppudega, kui täisekraankaamera on jõude, ja astub sõidu ajal kõrvale. Kuni
+Täisekraanil asub nupp „Muuda kaarti“ **nupu ✕ Välju kõrval**, ühe või kahe juhtkangiga *(v2.14.4)*. See hääbub koos teiste
+juhtnuppudega, kui täisekraankaamera on jõude, ja astub sõidu ajal kõrvale. Kuni
 salvestamine on avatud, on Kaugjuhtimise valikute kirjeks **Muudan… (Valmis / Tühista)** ja see avab need; uuesti laaditud leht
 võtab salvestamise uuesti üles *(v2.13.1)*.
 

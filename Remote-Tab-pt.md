@@ -308,7 +308,8 @@ corredor** e **redesenhar um limite** conduzindo o robô com a imagem em direto 
 - **Dividir uma zona mantém as suas definições de corte** nas duas metades; **combinar** duas zonas repõe o resultado nas suas
   definições globais.
 
-O botão Editar mapa desvanece-se com os outros controlos quando a câmara em ecrã inteiro está inativa, e afasta-se enquanto conduz. Enquanto
+Em ecrã inteiro, o botão Editar mapa fica **ao lado de ✕ Sair**, com um joystick ou dois *(v2.14.4)*. Desvanece-se com os outros
+controlos quando a câmara em ecrã inteiro está inativa, e afasta-se enquanto conduz. Enquanto
 uma gravação está aberta, a entrada nas Opções do Comando diz **A editar… (Concluído / Cancelar)** e abre-os; uma página que recarrega retoma
 a gravação *(v2.13.1)*.
 

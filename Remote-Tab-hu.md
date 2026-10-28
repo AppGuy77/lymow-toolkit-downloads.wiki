@@ -271,7 +271,8 @@ beállítással kapcsolhatja be vagy ki), valamint a **Távirányító beállít
   az új nevét az alkalmazásban, ha még egyszer átnevezi.
 - **Egy zóna felosztása megtartja a nyírási beállításait** mindkét félen; két zóna **egyesítése** visszaállítja az eredményt a globális beállításokra.
 
-A Térkép szerkesztése gomb a többi vezérlővel együtt elhalványul, amikor a teljes képernyős kamera tétlen, és félreáll, amíg vezet. Amíg
+Teljes képernyőn a Térkép szerkesztése gomb **a ✕ Kilépés mellett** található, egy vagy két joystickkal *(v2.14.4)*. A többi vezérlővel
+együtt elhalványul, amikor a teljes képernyős kamera tétlen, és félreáll, amíg vezet. Amíg
 egy rögzítés nyitva van, a Távirányító beállításai bejegyzése **Szerkesztés… (Kész / Mégse)** feliratot mutat, és megnyitja őket; az újratöltött oldal
 újra felveszi a rögzítést *(v2.13.1)*.
 

@@ -296,7 +296,8 @@ kanālu** un **pārzīmēt robežu**, braucot ar pļāvēju, izmantojot tiešrai
 - **Zonas sadalīšana saglabā tās pļaušanas iestatījumus** abās pusēs; **divu zonu apvienošana** atiestata rezultātu uz jūsu
   globālajiem iestatījumiem.
 
-Poga «Rediģēt karti» pakāpeniski nozūd kopā ar pārējām vadīklām, kad pilnekrāna kamera ir dīkstāvē, un atkāpjas no ceļa, kamēr braucat. Kamēr
+Pilnekrāna režīmā poga «Rediģēt karti» atrodas **blakus ✕ Iziet**, ar vienu vai divām kursorsvirām *(v2.14.4)*. Tā pakāpeniski nozūd kopā ar
+pārējām vadīklām, kad pilnekrāna kamera ir dīkstāvē, un atkāpjas no ceļa, kamēr braucat. Kamēr
 ierakstīšana ir atvērta, ieraksts sadaļā Tālvadības opcijas skan **Rediģē… (Gatavs / Atcelt)** un tos atver; lapa, kas tiek pārlādēta,
 ierakstīšanu atsāk no turienes, kur tā bija *(v2.13.1)*.
 

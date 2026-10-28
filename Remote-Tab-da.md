@@ -298,7 +298,8 @@ kanal** og **gentegne en grænse** ved at køre plæneklipperen med livebilledet
 - **Opdeling af en zone beholder dens klippeindstillinger** på begge halvdele; **sammenlægning** af to zoner nulstiller resultatet til dine
   globale indstillinger.
 
-Rediger kort-knappen toner ud sammen med de andre betjeningselementer, når kameraet i fuld skærm er inaktivt, og træder til side, mens du kører. Mens
+I fuld skærm sidder Rediger kort-knappen **ved siden af ✕ Afslut**, med ét joystick eller to *(v2.14.4)*. Den toner ud sammen med de andre
+betjeningselementer, når kameraet i fuld skærm er inaktivt, og træder til side, mens du kører. Mens
 en optagelse er åben, står der **Redigerer… (Færdig / Annuller)** på indgangen i Fjernstyringsindstillinger, og den åbner dem; en side, der genindlæses, samler
 optagelsen op igen *(v2.13.1)*.
 

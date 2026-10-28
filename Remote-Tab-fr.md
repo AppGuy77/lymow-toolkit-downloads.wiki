@@ -310,7 +310,8 @@ et de **redessiner un contour** en pilotant la tondeuse avec l'image en direct e
 - **Diviser une zone conserve ses réglages de coupe** sur les deux moitiés ; **fusionner** deux zones réinitialise le
   résultat à vos réglages globaux.
 
-Le bouton Modifier la carte s'estompe avec les autres commandes quand la caméra plein écran est inactive, et s'écarte pendant que vous pilotez. Tant
+En plein écran, le bouton Modifier la carte se trouve **à côté de ✕ Quitter**, avec un joystick ou deux *(v2.14.4)*. Il s'estompe avec les autres
+commandes quand la caméra plein écran est inactive, et s'écarte pendant que vous pilotez. Tant
 qu'un enregistrement est ouvert, l'entrée des Options de la télécommande affiche **Modification… (Terminé / Annuler)** et les ouvre ; une page qui se recharge reprend
 l'enregistrement là où il en était *(v2.13.1)*.
 
