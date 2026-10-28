@@ -7,7 +7,7 @@ One's firmware raises its deck for channels and does not lower it again; after R
 the deck at the exact spot where the mower stopped mowing, and after a channel crossing as soon as the mower is in the
 mow's next zone — pause, the deck all the way down, Resume. Zones it only drives through are left alone, and the Event
 log says if the mow ends before the mower gets back to that spot. **Remote control on a phone**: ✏️ Edit Map is back
-with two joysticks — in fullscreen it sits next to ✕ Exit. The new messages are translated in all 15 languages.
+with two joysticks — in fullscreen it sits next to ✕ Exit.
 
 ## v2.14.3 — 2026-10-28
 
@@ -18,8 +18,7 @@ deck reset**). **Remote control**: the "mower did not move" notice should no lon
 over 4G or WiFi; it waits 3 seconds and shows in the camera's status line instead of over the picture. The remote
 control's small map follows the mower again. No more false "resumed — not commanded by the Toolkit" entries in the Event
 log. **Cutting & scheduling** grows to show everything while Cutting parameters, Multi-pass or Adjust cut angle offset is
-open in a layout you arranged, and returns to its set size when closed. The new messages are translated in all 15
-languages.
+open in a layout you arranged, and returns to its set size when closed.
 
 ## v2.14.2 — 2026-10-25
 
