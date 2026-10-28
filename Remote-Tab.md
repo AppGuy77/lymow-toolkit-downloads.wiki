@@ -314,7 +314,8 @@ channel** and **redraw a boundary** by driving the mower with the live picture a
 - **Splitting a zone keeps its cutting settings** on both halves; **merging** two zones resets the result to your
   global settings.
 
-The Edit Map button fades with the other controls when the fullscreen camera is idle, and steps aside while you drive. While
+In fullscreen the Edit Map button sits **next to ✕ Exit**, with one joystick or two *(v2.14.4)*. It fades with the other
+controls when the fullscreen camera is idle, and steps aside while you drive. While
 a recording is open, the Remote options entry reads **Editing… (Done / Cancel)** and opens them; a page that reloads picks
 the recording back up *(v2.13.1)*.
 

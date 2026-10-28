@@ -1,5 +1,14 @@
 # Release History
 
+## v2.14.4 — 2026-10-28
+
+A Lymow One deck reset where the mow resumes, and the Edit Map button back on the phone's Remote. **Lymow One**: the
+One's firmware raises its deck for channels and does not lower it again; after Recharge & Resume the Toolkit now resets
+the deck at the exact spot where the mower stopped mowing, and after a channel crossing as soon as the mower is in the
+mow's next zone — pause, the deck all the way down, Resume. Zones it only drives through are left alone, and the Event
+log says if the mow ends before the mower gets back to that spot. **Remote control on a phone**: ✏️ Edit Map is back
+with two joysticks — in fullscreen it sits next to ✕ Exit. The new messages are translated in all 15 languages.
+
 ## v2.14.3 — 2026-10-28
 
 Lymow One deck handling, remote control and layout fixes, and security patches. **Lymow One**: after Recharge & Resume,
