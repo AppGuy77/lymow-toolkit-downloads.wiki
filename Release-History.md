@@ -1,5 +1,17 @@
 # Release History
 
+## v2.14.3 — 2026-10-28
+
+Lymow One deck handling, remote control and layout fixes, and security patches. **Lymow One**: after Recharge & Resume,
+and after a channel crossing into the next zone, the deck should go back to your mowing height — once the mower is in the
+zone the Toolkit pauses it, lowers the deck all the way, lets it settle and resumes (the Event log shows **🛞 Lymow One
+deck reset**). **Remote control**: the "mower did not move" notice should no longer pop up while the mower drives fine
+over 4G or WiFi; it waits 3 seconds and shows in the camera's status line instead of over the picture. The remote
+control's small map follows the mower again. No more false "resumed — not commanded by the Toolkit" entries in the Event
+log. **Cutting & scheduling** grows to show everything while Cutting parameters, Multi-pass or Adjust cut angle offset is
+open in a layout you arranged, and returns to its set size when closed. The new messages are translated in all 15
+languages.
+
 ## v2.14.2 — 2026-10-25
 
 Security patches.
