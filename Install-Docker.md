@@ -8,6 +8,8 @@ NVIDIA Jetson (arm64, armv7), and Apple Silicon.
 
 Running Home Assistant OS? Use the **[Home Assistant add-on](Install-Home-Assistant)** instead.
 
+No computer that stays on? **[Run the Toolkit online (Northflank)](Install-Northflank)** — free, with a ready template.
+
 ## The one thing to get right: which compose file
 
 There are **two** compose files, and picking the wrong one is the single most common Docker

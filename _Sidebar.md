@@ -12,6 +12,7 @@
 - [Linux / Ubuntu](Install-Linux)
 - [Docker](Install-Docker)
 - [Home Assistant](Install-Home-Assistant)
+- [Online (Northflank)](Install-Northflank)
 - [First Run and Sign-In](First-Run-and-Sign-In)
 - [Two-Factor Authentication](Two-Factor-Authentication)
 - [Updating](Updating)

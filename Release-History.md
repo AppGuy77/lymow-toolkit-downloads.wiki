@@ -1,5 +1,18 @@
 # Release History
 
+## v2.14.6 — 2026-10-29
+
+Run the Toolkit online, one phone link for every QR code and notification, and Settings restore fixes. **Online**:
+Northflank's free plan can host the Toolkit — the new page [Run the Toolkit online (Northflank)](Install-Northflank)
+shows every screen, and a ready template for each region creates it with its own storage, so the password, sign-in and
+settings are kept, and it updates itself every night at about 3 AM your time; online, Google sign-in should work on a
+small plan, the WiFi camera uses the direct link and the away link turns itself off. **Phone link**: the 📱 window, the sign-in screen,
+Settings → Remote access and the push notifications' Address for phones all use one address you choose — Automatic,
+This address, Home network (for a VPN), Away link or your own https address; a tap on a notification opens it, and the
+list of phones shows any that turned notifications on at another address. **Back up & restore** should no longer fail
+with "MemoryError" on a machine that limits memory, restoring a backup should keep your notification switches, and a
+fresh install should open on the first mower in your list.
+
 ## v2.14.5 — 2026-10-28
 
 Sorting and cut-line previews in the Cutting parameters Table, a Table that works on a phone, and the Lymow One's own
