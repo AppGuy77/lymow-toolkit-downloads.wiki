@@ -252,9 +252,9 @@ De vier instellingen waarmee elke maaibeurt wordt gemaaid staan in hun eigen kol
 breed scherm (eronder op een telefoon): **Maaihoogte**, **Messnelheid** (Eco / Standaard / Power / Turbo
 als vier knoppen), **Maaisnelheid** en **Baanafstand**. **Opslaan** vraagt **Geselecteerde zones** of **Alle zones**
 als er zones geselecteerd zijn; zonder selectie slaat het op voor alle zones *(v2.10.3)*. Het leest de waarden terug van
-de maaier voordat het zegt dat ze zijn overgenomen. Zolang de **Tabel**-weergave van Maai-instellingen wordt getoond *(v2.13)*, stapt deze kolom
-opzij — haar vier instellingen zijn de eerste kolommen van de tabel — en nemen de kaart en de tabel de volle breedte; ze
-komt terug zodra je naar Formulier wisselt of het paneel sluit.
+de maaier voordat het zegt dat ze zijn overgenomen. Zolang de **Tabel**-weergave van Maai-instellingen wordt getoond *(v2.14.5)*, is deze kolom
+verborgen — haar vier instellingen zijn de eerste kolommen van de tabel — en nemen de kaart en de tabel de volle breedte; tijdens
+een maaibeurt blijft alleen **Alleen deze maaibeurt** staan. Ze komt terug zodra je naar Formulier wisselt of het paneel sluit.
 
 ### Alleen deze maaibeurt *(v2.13.1)* ✅
 
@@ -279,9 +279,12 @@ maaivolgorde, live streeppatroonvoorbeeld), **Obstakels**, **Rand** (randrondes 
 **Tabel** toont elke zone als een rij en elke maai-instelling als een kolom, met bovenaan een rij **Alle zones**, zodat
 je zones kunt vergelijken en er meerdere tegelijk kunt wijzigen — druk op Opslaan en elke gewijzigde cel gaat naar zijn zone, een wijziging in
 de rij Alle zones naar elke zone. De eigen waarde van een zone is groen gemarkeerd, een niet-opgeslagen cel oranje (een teller naast de
-schakelaar zegt hoeveel), en de kruishoek wordt alleen op een Schaakbord-rij getoond. Sleep een zone aan haar **⇅**-greep om
-haar in de tabel te zetten waar je wilt; de volgorde wordt onthouden voor elke browser en telefoon en verandert niet de
-volgorde waarin de maaier maait. Op een telefoon kantelt het raster zijwaarts met de namen van de instellingen vastgezet; in de Vlootmodus krijgt elke
+schakelaar zegt hoeveel), en de kruishoek wordt alleen op een Schaakbord-rij getoond. Tik op de naam van een kolom (op een telefoon de naam van een
+instelling) om de zones daarop te **sorteren**, en tik nog eens om de volgorde om te keren *(v2.14.5)*; of sleep een zone aan haar **⇅**-greep om
+haar te zetten waar je wilt. De volgorde wordt onthouden voor elke browser en telefoon en verandert niet de volgorde waarin de maaier
+maait. Houd de muis boven de naam van een zone of tik erop om **haar maailijnen** te zien onder de hoek die de tabel toont; terwijl je haar Maaihoek,
+Patroon of Kruishoek wijzigt, staat de afbeelding naast het vak en volgt ze wat je typt — op een telefoon boven het
+toetsenbord *(v2.14.5)*. Op een telefoon kantelt het raster zijwaarts met de namen van de instellingen vastgezet; in de Vlootmodus krijgt elke
 maaier zijn eigen tabel. De keuze wordt onthouden.
 
 Er is één regel die bepaalt of een instelling voor specifieke zones of voor alles wordt opgeslagen, en

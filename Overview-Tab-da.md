@@ -251,9 +251,9 @@ De fire indstillinger, enhver klipning klippes med, står i deres egen kolonne *
 bred skærm (under det på en telefon): **Klippehøjde**, **Knivhastighed** (Eco / Standard / Power / Turbo
 som fire knapper), **Klippehastighed** og **Baneafstand**. **Gem** spørger **Valgte zoner** eller **Alle zoner**,
 når der er valgt zoner; uden noget valgt gemmer den til alle zoner *(v2.10.3)*. Den læser værdierne tilbage fra
-plæneklipperen, før den siger, at de er slået igennem. Mens **Tabel**-visningen af Klippeindstillinger vises *(v2.13)*, træder denne kolonne
-til side — dens fire indstillinger er tabellens første kolonner — og kortet og tabellen fylder hele bredden; den
-kommer tilbage, når du skifter til Formular eller lukker panelet.
+plæneklipperen, før den siger, at de er slået igennem. Mens **Tabel**-visningen af Klippeindstillinger vises *(v2.14.5)*, er denne kolonne
+skjult — dens fire indstillinger er tabellens første kolonner — og kortet og tabellen fylder hele bredden; under
+en klipning bliver kun **Kun denne klipning** stående. Den kommer tilbage, når du skifter til Formular eller lukker panelet.
 
 ### Kun denne klipning *(v2.13.1)* ✅
 
@@ -277,9 +277,12 @@ klipperækkefølge, live-forhåndsvisning af striber), **Forhindringer**, **Kant
 **Tabel** viser hver zone som en række og hver klippeindstilling som en kolonne med en række **Alle zoner** øverst, så
 du kan sammenligne zoner og ændre flere på én gang — tryk på Gem, og hver ændret celle går til sin zone, en ændring i
 rækken Alle zoner til alle zoner. En zones egen værdi er markeret grøn, en ugemt celle orange (et tal ved siden af
-kontakten siger hvor mange), og krydsvinklen vises kun på en Skakbræt-række. Træk en zone i dens **⇅**-håndtag for at
-placere den, hvor du vil i tabellen; rækkefølgen huskes for alle browsere og telefoner og ændrer ikke den
-rækkefølge, plæneklipperen klipper i. På en telefon vendes gitteret sidelæns med indstillingsnavnene fastgjort; i Flådetilstand får hver
+kontakten siger hvor mange), og krydsvinklen vises kun på en Skakbræt-række. Tryk på en kolonnes navn (på en telefon en
+indstillings navn) for at **sortere** zonerne efter den, og tryk igen for at vende rækkefølgen *(v2.14.5)*; eller træk en zone i dens **⇅**-håndtag for at
+placere den, hvor du vil. Rækkefølgen huskes for alle browsere og telefoner og ændrer ikke den rækkefølge, plæneklipperen
+klipper i. Hold musen over eller tryk på en zones navn for at se **dens klippelinjer** i den vinkel, tabellen viser; mens du ændrer dens Stribevinkel,
+Mønster eller Krydsvinkel, står billedet ved siden af feltet og følger det, du skriver — på en telefon over
+tastaturet *(v2.14.5)*. På en telefon vendes gitteret sidelæns med indstillingsnavnene fastgjort; i Flådetilstand får hver
 plæneklipper sin egen tabel. Valget huskes.
 
 Der er én regel, der afgør, om en indstilling gemmes til bestemte zoner eller til det hele, og

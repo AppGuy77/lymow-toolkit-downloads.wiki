@@ -11,8 +11,10 @@ não voltam aos valores antigos e sobrevivem a um navegador novo.
 
 **Vista Tabela** *(v2.13)*: o comutador **Formulário / Tabela** no topo mostra cada zona como uma linha e cada definição como uma
 coluna, com uma linha **Todas as zonas** no topo. Altere as células que quiser e prima Guardar — cada célula alterada vai para a sua
-zona, uma alteração na linha Todas as zonas para todas as zonas. O valor próprio de uma zona fica marcado a verde, uma célula por guardar a laranja. Arraste
-uma zona pela sua pega **⇅** para reordenar a tabela (uma ordem de apresentação; não altera a ordem pela qual o robô corta).
+zona, uma alteração na linha Todas as zonas para todas as zonas. O valor próprio de uma zona fica marcado a verde, uma célula por guardar a laranja. Toque no
+nome de uma coluna (num telemóvel, no nome de uma definição) para ordenar as zonas por ela, ou arraste uma zona pela sua pega **⇅** (uma ordem
+de apresentação; não altera a ordem pela qual o robô corta). Passe o rato ou toque no nome de uma zona para ver as suas linhas de corte; acompanham
+o ângulo enquanto o escreve *(v2.14.5)*.
 
 > **Nada aqui altera um corte que já esteja a decorrer.** *(v1.47.1)* O robô guarda estas
 > definições e usa-as a partir do **próximo** corte — é assim que a máquina funciona, não é uma limitação do

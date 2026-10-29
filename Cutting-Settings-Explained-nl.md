@@ -11,8 +11,10 @@ ze springen niet terug naar oude waarden en overleven een nieuwe browser.
 
 **Tabelweergave** *(v2.13)*: de schakelaar **Formulier / Tabel** bovenaan toont elke zone als een rij en elke instelling als een
 kolom, met bovenaan een rij **Alle zones**. Wijzig de cellen die je wilt en druk op Opslaan — elke gewijzigde cel gaat naar zijn
-zone, een wijziging in de rij Alle zones naar elke zone. De eigen waarde van een zone is groen gemarkeerd, een niet-opgeslagen cel oranje. Sleep
-een zone aan haar **⇅**-greep om de tabel anders te ordenen (een weergavevolgorde; het verandert niet de volgorde waarin de maaier maait).
+zone, een wijziging in de rij Alle zones naar elke zone. De eigen waarde van een zone is groen gemarkeerd, een niet-opgeslagen cel oranje. Tik op de
+naam van een kolom (op een telefoon de naam van een instelling) om de zones daarop te sorteren, of sleep een zone aan haar **⇅**-greep (een
+weergavevolgorde; het verandert niet de volgorde waarin de maaier maait). Houd de muis boven de naam van een zone of tik erop om haar maailijnen te zien; ze volgen
+de hoek terwijl je die typt *(v2.14.5)*.
 
 > **Niets hier verandert een maaibeurt die al bezig is.** *(v1.47.1)* De maaier slaat deze
 > instellingen op en gebruikt ze vanaf de **volgende** maaibeurt — zo werkt de machine, het is geen beperking

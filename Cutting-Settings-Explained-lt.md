@@ -11,8 +11,10 @@ jie negrįžta prie senų reikšmių ir išlieka net atsidarius naują naršykl�
 
 **Lentelės rodinys** *(v2.13)*: jungiklis **Forma / Lentelė** viršuje rodo kiekvieną zoną kaip eilutę, o kiekvieną nustatymą kaip
 stulpelį, su eilute **Visos zonos** viršuje. Pakeiskite norimus langelius ir paspauskite Išsaugoti — kiekvienas pakeistas langelis nukeliauja į savo
-zoną, o pakeitimas eilutėje Visos zonos — į kiekvieną zoną. Zonos sava reikšmė pažymėta žaliai, neišsaugotas langelis — oranžiškai. Tempkite
-zoną už jos **⇅** rankenėlės, kad pertvarkytumėte lentelę (tai rodymo tvarka; ji nekeičia tvarkos, kuria vejapjovė pjauna).
+zoną, o pakeitimas eilutėje Visos zonos — į kiekvieną zoną. Zonos sava reikšmė pažymėta žaliai, neišsaugotas langelis — oranžiškai. Bakstelėkite
+stulpelio pavadinimą (telefone — nustatymo pavadinimą), kad surūšiuotumėte zonas pagal jį, arba tempkite zoną už jos **⇅** rankenėlės (tai rodymo
+tvarka; ji nekeičia tvarkos, kuria vejapjovė pjauna). Užveskite pelę arba bakstelėkite zonos pavadinimą, kad pamatytumėte jos pjovimo linijas; jos seka
+kampą, kol jį rašote *(v2.14.5)*.
 
 > **Niekas čia nekeičia jau vykstančio pjovimo.** *(v1.47.1)* Vejapjovė saugo šiuos
 > nustatymus ir naudoja juos nuo **kito** pjovimo — taip veikia pati mašina, tai ne Toolkit

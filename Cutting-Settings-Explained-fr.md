@@ -11,8 +11,10 @@ ils ne reviennent pas aux anciennes valeurs, et ils survivent à un nouveau navi
 
 **Vue Tableau** *(v2.13)* : le sélecteur **Formulaire / Tableau** en haut affiche chaque zone en ligne et chaque réglage en
 colonne, avec une ligne **Toutes les zones** en haut. Modifiez les cellules voulues et appuyez sur Enregistrer — chaque cellule modifiée va à sa
-zone, une modification dans la ligne Toutes les zones à toutes les zones. La valeur propre d'une zone est marquée en vert, une cellule non enregistrée en orange. Faites glisser
-une zone par sa poignée **⇅** pour réordonner le tableau (un ordre d'affichage ; il ne change pas l'ordre dans lequel la tondeuse tond).
+zone, une modification dans la ligne Toutes les zones à toutes les zones. La valeur propre d'une zone est marquée en vert, une cellule non enregistrée en orange. Touchez le nom d'une
+colonne (sur un téléphone, le nom d'un réglage) pour trier les zones selon celui-ci, ou faites glisser une zone par sa poignée **⇅** (un ordre
+d'affichage ; il ne change pas l'ordre dans lequel la tondeuse tond). Survolez ou touchez le nom d'une zone pour voir ses lignes de coupe ; elles suivent
+l'angle pendant que vous le tapez *(v2.14.5)*.
 
 > **Rien ici ne modifie une tonte déjà en cours.** *(v1.47.1)* La tondeuse mémorise ces
 > réglages et les utilise à partir de la **prochaine** tonte — c'est ainsi que la machine fonctionne, ce n'est pas une

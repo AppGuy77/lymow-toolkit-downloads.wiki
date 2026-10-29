@@ -251,9 +251,9 @@ Les quatre réglages avec lesquels chaque tonte est coupée ont leur propre colo
 grand écran (sous la carte sur un téléphone) : **Hauteur de coupe**, **Vitesse des lames** (Éco / Standard / Puissance / Turbo
 en quatre boutons), **Vitesse de tonte** et **Espacement des passes**. **Enregistrer** demande **Zones sélectionnées** ou **Toutes les zones**
 quand des zones sont sélectionnées ; sans sélection, il enregistre pour toutes les zones *(v2.10.3)*. Il relit les valeurs depuis
-la tondeuse avant de dire qu'elles ont été prises en compte. Pendant que la vue **Tableau** des Réglages de tonte est affichée *(v2.13)*, cette colonne
-s'efface — ses quatre réglages sont les premières colonnes du tableau — et la carte et le tableau prennent toute la largeur ; elle
-revient quand vous repassez en Formulaire ou fermez le panneau.
+la tondeuse avant de dire qu'elles ont été prises en compte. Pendant que la vue **Tableau** des Réglages de tonte est affichée *(v2.14.5)*, cette colonne
+est masquée — ses quatre réglages sont les premières colonnes du tableau — et la carte et le tableau prennent toute la largeur ; pendant
+une tonte, seul **Cette tonte uniquement** reste. Elle revient quand vous repassez en Formulaire ou fermez le panneau.
 
 ### Cette tonte seulement *(v2.13.1)* ✅
 
@@ -278,9 +278,12 @@ bouton **Enregistrer** conserve ce que vous avez modifié, et la tondeuse l'util
 **Tableau** affiche chaque zone en ligne et chaque réglage de coupe en colonne, avec une ligne **Toutes les zones** en haut, pour
 comparer les zones et en modifier plusieurs à la fois — appuyez sur Enregistrer et chaque cellule modifiée va à sa zone, une modification dans
 la ligne Toutes les zones à toutes les zones. La valeur propre d'une zone est marquée en vert, une cellule non enregistrée en orange (un compteur à côté du
-sélecteur indique combien), et l'angle de croisement n'apparaît que sur une ligne en Damier. Faites glisser une zone par sa poignée **⇅** pour
-la placer où vous voulez dans le tableau ; l'ordre est mémorisé pour tous les navigateurs et téléphones et ne change pas
-l'ordre dans lequel la tondeuse tond. Sur un téléphone, la grille se met en travers avec les noms des réglages épinglés ; en Mode flotte, chaque
+sélecteur indique combien), et l'angle de croisement n'apparaît que sur une ligne en Damier. Touchez le nom d'une colonne (sur un téléphone, le nom d'un
+réglage) pour **trier** les zones selon celui-ci, et touchez à nouveau pour inverser *(v2.14.5)* ; ou faites glisser une zone par sa poignée **⇅** pour
+la placer où vous voulez. L'ordre est mémorisé pour tous les navigateurs et téléphones et ne change pas l'ordre dans lequel la tondeuse
+tond. Survolez ou touchez le nom d'une zone pour voir **ses lignes de coupe** à l'angle indiqué par le tableau ; pendant que vous modifiez son angle
+de bande, son motif ou son angle de croisement, l'image se place à côté de la case et suit ce que vous tapez — sur un téléphone, au-dessus du
+clavier *(v2.14.5)*. Sur un téléphone, la grille se met en travers avec les noms des réglages épinglés ; en Mode flotte, chaque
 tondeuse a son propre tableau. Le choix est mémorisé.
 
 Une seule règle décide si un réglage s'enregistre pour des zones précises ou pour tout, et

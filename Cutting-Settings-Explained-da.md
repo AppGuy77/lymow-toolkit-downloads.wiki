@@ -11,8 +11,10 @@ de springer ikke tilbage til gamle værdier, og de overlever en ny browser.
 
 **Tabelvisning** *(v2.13)*: kontakten **Formular / Tabel** øverst viser hver zone som en række og hver indstilling som en
 kolonne med en række **Alle zoner** øverst. Ændr de celler, du vil, og tryk på Gem — hver ændret celle går til sin
-zone, en ændring i rækken Alle zoner til alle zoner. En zones egen værdi er markeret grøn, en ugemt celle orange. Træk
-en zone i dens **⇅**-håndtag for at ændre tabellens rækkefølge (en visningsrækkefølge; den ændrer ikke den rækkefølge, plæneklipperen klipper i).
+zone, en ændring i rækken Alle zoner til alle zoner. En zones egen værdi er markeret grøn, en ugemt celle orange. Tryk på en
+kolonnes navn (på en telefon en indstillings navn) for at sortere zonerne efter den, eller træk en zone i dens **⇅**-håndtag (en visningsrækkefølge;
+den ændrer ikke den rækkefølge, plæneklipperen klipper i). Hold musen over eller tryk på en zones navn for at se dens klippelinjer; de følger
+vinklen, mens du skriver den *(v2.14.5)*.
 
 > **Intet her ændrer en klipning, der allerede er i gang.** *(v1.47.1)* Plæneklipperen gemmer disse
 > indstillinger og bruger dem fra den **næste** klipning — sådan fungerer maskinen, ikke en Toolkit-

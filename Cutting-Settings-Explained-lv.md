@@ -11,8 +11,10 @@ tās neatgriežas pie vecajām vērtībām un saglabājas arī jaunā pārlūkā
 
 **Tabulas skats** *(v2.13)*: slēdzis **Forma / Tabula** augšpusē rāda katru zonu kā rindu un katru iestatījumu kā
 kolonnu ar rindu **Visas zonas** augšpusē. Mainiet vajadzīgās šūnas un nospiediet Saglabāt — katra mainītā šūna nonāk savā
-zonā, izmaiņa rindā Visas zonas — katrā zonā. Zonas sava vērtība ir atzīmēta zaļā krāsā, nesaglabāta šūna — oranžā. Velciet
-zonu aiz tās **⇅** roktura, lai pārkārtotu tabulu (tā ir attēlošanas secība; tā nemaina secību, kādā pļāvējs pļauj).
+zonā, izmaiņa rindā Visas zonas — katrā zonā. Zonas sava vērtība ir atzīmēta zaļā krāsā, nesaglabāta šūna — oranžā. Pieskarieties
+kolonnas nosaukumam (tālrunī — iestatījuma nosaukumam), lai kārtotu zonas pēc tā, vai velciet zonu aiz tās **⇅** roktura (tā ir attēlošanas
+secība; tā nemaina secību, kādā pļāvējs pļauj). Novietojiet peli virs zonas nosaukuma vai pieskarieties tam, lai redzētu tās pļaušanas līnijas; tās seko
+leņķim, kamēr to rakstāt *(v2.14.5)*.
 
 > **Nekas šeit nemaina jau notiekošu pļaušanu.** *(v1.47.1)* Pļāvējs saglabā šos
 > iestatījumus un izmanto tos no **nākamās** pļaušanas — tā mašīna darbojas, tas nav Toolkit

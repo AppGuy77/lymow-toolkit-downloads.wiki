@@ -253,9 +253,9 @@ apstiprinājumi parādās **ekrāna centrā**, lai tie nevarētu paslēpties aiz
 ekrānā (zem tās tālrunī): **Pļaušanas augstums**, **Asmeņu ātrums** (Eco / Standard / Power / Turbo
 kā četras pogas), **Pļaušanas ātrums** un **Joslu attālums**. **Saglabāt** jautā **Atlasītās zonas** vai **Visas zonas**,
 ja zonas ir izvēlētas; bez izvēles tas saglabā visām zonām *(v2.10.3)*. Pirms paziņo, ka vērtības ir pieņemtas, tas tās
-nolasa atpakaļ no pļāvēja. Kamēr redzams Pļaušanas iestatījumu skats **Tabula** *(v2.13)*, šī kolonna paiet malā —
-tās četri iestatījumi ir tabulas pirmās kolonnas — un karte un tabula aizņem visu platumu; tā atgriežas, kad pārslēdzaties
-uz Formu vai aizverat paneli.
+nolasa atpakaļ no pļāvēja. Kamēr redzams Pļaušanas iestatījumu skats **Tabula** *(v2.14.5)*, šī kolonna ir paslēpta —
+tās četri iestatījumi ir tabulas pirmās kolonnas — un karte un tabula aizņem visu platumu; pļaušanas laikā
+paliek vienīgi **Tikai šī pļaušana**. Tā atgriežas, kad pārslēdzaties uz Formu vai aizverat paneli.
 
 ### Tikai šī pļaušana *(v2.13.1)* ✅
 
@@ -278,9 +278,12 @@ poga **Saglabāt** saglabā jūsu izmaiņas, un pļaujmašīna tās izmanto no n
 **Tabula** rāda katru zonu kā rindu un katru pļaušanas iestatījumu kā kolonnu ar rindu **Visas zonas** augšpusē, lai
 jūs varētu salīdzināt zonas un mainīt vairākas uzreiz — nospiediet Saglabāt, un katra mainītā šūna nonāk savā zonā, izmaiņa
 rindā Visas zonas — katrā zonā. Zonas sava vērtība ir atzīmēta zaļā krāsā, nesaglabāta šūna — oranžā (skaitlis blakus
-slēdzim norāda, cik to ir), un šķērspļaušanas leņķis rādās tikai Šaha raksta rindā. Velciet zonu aiz tās **⇅** roktura, lai
-novietotu to tabulā, kur vēlaties; secība tiek atcerēta visām pārlūkprogrammām un tālruņiem un nemaina secību, kādā
-pļāvējs pļauj. Tālrunī režģis pagriežas sāniski ar piespraustiem iestatījumu nosaukumiem; Flotes režīmā katram
+slēdzim norāda, cik to ir), un šķērspļaušanas leņķis rādās tikai Šaha raksta rindā. Pieskarieties kolonnas nosaukumam (tālrunī —
+iestatījuma nosaukumam), lai **kārtotu** zonas pēc tā, un pieskarieties vēlreiz, lai secību apgrieztu *(v2.14.5)*; vai velciet zonu aiz tās **⇅** roktura, lai
+novietotu to, kur vēlaties. Secība tiek atcerēta visām pārlūkprogrammām un tālruņiem un nemaina secību, kādā
+pļāvējs pļauj. Novietojiet peli virs zonas nosaukuma vai pieskarieties tam, lai redzētu **tās pļaušanas līnijas** tabulā rādītajā leņķī; kamēr maināt tās Joslu
+leņķi, Rakstu vai Šķērspļaušanas leņķi, attēls atrodas blakus laukam un seko tam, ko rakstāt — tālrunī virs
+tastatūras *(v2.14.5)*. Tālrunī režģis pagriežas sāniski ar piespraustiem iestatījumu nosaukumiem; Flotes režīmā katram
 pļāvējam ir sava tabula. Izvēle tiek atcerēta.
 
 Ir viens noteikums, kas izlemj, vai iestatījums tiek saglabāts konkrētām zonām vai visam, un

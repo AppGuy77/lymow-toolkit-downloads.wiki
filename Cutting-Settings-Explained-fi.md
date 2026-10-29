@@ -11,8 +11,10 @@ ne eivät palaa vanhoihin arvoihin, ja ne säilyvät tuoreessa selaimessa.
 
 **Taulukkonäkymä** *(v2.13)*: yläreunan **Lomake / Taulukko** -kytkin näyttää jokaisen alueen rivinä ja jokaisen asetuksen
 sarakkeena, ylimpänä **Kaikki alueet** -rivi. Muuta haluamiasi soluja ja paina Tallenna — jokainen muutettu solu menee omalle
-alueelleen, muutos Kaikki alueet -rivillä jokaiselle alueelle. Alueen oma arvo merkitään vihreällä, tallentamaton solu oranssilla. Vedä
-aluetta sen **⇅**-kahvasta järjestääksesi taulukon uudelleen (näyttöjärjestys; se ei muuta järjestystä, jossa leikkuri leikkaa).
+alueelleen, muutos Kaikki alueet -rivillä jokaiselle alueelle. Alueen oma arvo merkitään vihreällä, tallentamaton solu oranssilla. Napauta
+sarakkeen nimeä (puhelimessa asetuksen nimeä) lajitellaksesi alueet sen mukaan, tai vedä aluetta sen **⇅**-kahvasta (näyttöjärjestys;
+se ei muuta järjestystä, jossa leikkuri leikkaa). Vie osoitin alueen nimen päälle tai napauta sitä nähdäksesi sen leikkuulinjat; ne seuraavat
+kulmaa, kun kirjoitat sitä *(v2.14.5)*.
 
 > **Mikään täällä ei muuta jo käynnissä olevaa leikkuuta.** *(v1.47.1)* Leikkuri tallentaa nämä
 > asetukset ja käyttää niitä **seuraavasta** leikkuusta alkaen — näin kone toimii, ei Toolkitin

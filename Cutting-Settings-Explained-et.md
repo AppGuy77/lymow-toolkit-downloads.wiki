@@ -7,7 +7,7 @@ Ava **[Ülevaate vahelehel](Overview-Tab-et)** kaardilt **Niitmise seaded**. Kõ
 Üks **Salvesta** nupp salvestab sinu muudatused ja sinu valikud **jäävad meelde** —
 need ei hüppa tagasi vanadele väärtustele ja jäävad alles ka uues brauseris.
 
-**Tabelivaade** *(v2.13)*: ülaosas olev **Vorm / Tabel** lüliti näitab iga tsooni reana ja iga seadet veeruna, kõige peal rida **Kõik tsoonid**. Muuda soovitud lahtreid ja vajuta Salvesta — iga muudetud lahter läheb oma tsooni, muudatus real Kõik tsoonid igasse tsooni. Tsooni oma väärtus on märgitud roheliselt, salvestamata lahter oranžilt. Lohista tsooni selle **⇅** pidemest, et tabelit ümber järjestada (kuvamisjärjekord; see ei muuda järjekorda, milles niiduk niidab).
+**Tabelivaade** *(v2.13)*: ülaosas olev **Vorm / Tabel** lüliti näitab iga tsooni reana ja iga seadet veeruna, kõige peal rida **Kõik tsoonid**. Muuda soovitud lahtreid ja vajuta Salvesta — iga muudetud lahter läheb oma tsooni, muudatus real Kõik tsoonid igasse tsooni. Tsooni oma väärtus on märgitud roheliselt, salvestamata lahter oranžilt. Puuduta veeru nime (telefonis seade nime), et tsoonid selle järgi sorteerida, või lohista tsooni selle **⇅** pidemest (kuvamisjärjekord; see ei muuda järjekorda, milles niiduk niidab). Hõljuta kursorit tsooni nime kohal või puuduta seda, et näha selle niitmisjooni; need järgivad nurka, kui seda sisestad *(v2.14.5)*.
 
 > **Miski siin ei muuda juba käimasolevat niitmist.** *(v1.47.1)* Niiduk salvestab need
 > seaded ja kasutab neid alates **järgmisest** niitmisest — nii masin töötab, mitte Toolkiti

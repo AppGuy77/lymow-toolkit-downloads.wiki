@@ -11,8 +11,10 @@ de studsar inte tillbaka till gamla värden, och de överlever en ny webbläsare
 
 **Tabellvy** *(v2.13)*: knappen **Formulär / Tabell** högst upp visar varje zon som en rad och varje inställning som en
 kolumn, med en rad **Alla zoner** överst. Ändra de celler du vill och tryck på Spara — varje ändrad cell går till sin
-zon, en ändring på raden Alla zoner till alla zoner. En zons eget värde markeras grönt, en osparad cell orange. Dra
-en zon i dess **⇅**-handtag för att ändra ordningen i tabellen (en visningsordning; den ändrar inte ordningen klipparen klipper i).
+zon, en ändring på raden Alla zoner till alla zoner. En zons eget värde markeras grönt, en osparad cell orange. Tryck på
+en kolumns namn (på en telefon, en inställnings namn) för att sortera zonerna efter den, eller dra en zon i dess **⇅**-handtag (en visningsordning;
+den ändrar inte ordningen klipparen klipper i). Håll muspekaren över eller tryck på en zons namn för att se dess klipplinjer; de följer
+vinkeln medan du skriver den *(v2.14.5)*.
 
 > **Ingenting här ändrar en klippning som redan pågår.** *(v1.47.1)* Klipparen lagrar dessa
 > inställningar och använder dem från **nästa** klippning — så fungerar maskinen, det är inte en begränsning

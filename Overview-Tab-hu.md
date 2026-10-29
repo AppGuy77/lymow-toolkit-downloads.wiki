@@ -190,9 +190,9 @@ A négy beállítás, amellyel minden nyírás készül, széles képernyőn saj
 (telefonon alatta): **Vágásmagasság**, **Késsebesség** (Eco / Normál / Erős / Turbo négy gombként),
 **Nyírási sebesség** és **Sávtávolság**. A **Mentés** megkérdezi: **Kijelölt zónák** vagy **Minden zóna**,
 ha vannak kijelölt zónák; kijelölés nélkül minden zónába ment *(v2.10.3)*. Az értékeket visszaolvassa a
-fűnyíróról, mielőtt sikeresnek jelentené. Amíg a Nyírási beállítások **Táblázat** nézete látszik *(v2.13)*, ez az oszlop
-félreáll — négy beállítása a táblázat első oszlopa —, a térkép és a táblázat pedig a teljes szélességet elfoglalja;
-visszatér, amikor Űrlapra vált, vagy bezárja a panelt.
+fűnyíróról, mielőtt sikeresnek jelentené. Amíg a Nyírási beállítások **Táblázat** nézete látszik *(v2.14.5)*, ez az oszlop
+rejtve van — négy beállítása a táblázat első oszlopa —, a térkép és a táblázat pedig a teljes szélességet elfoglalja; nyírás
+közben csak a **Csak ez a nyírás** marad. Visszatér, amikor Űrlapra vált, vagy bezárja a panelt.
 
 ### Csak ez a nyírás *(v2.13.1)* ✅
 
@@ -216,9 +216,12 @@ nyírási sorrend, élő csíkelőnézet), **Akadályok**, **Szegély** (szegél
 A **Táblázat** minden zónát sorként, minden nyírási beállítást oszlopként mutat, felül egy **Minden zóna** sorral, így
 összehasonlíthatja a zónákat, és egyszerre többet is módosíthat — nyomja meg a Mentést, és minden módosított cella a saját
 zónájába kerül, a Minden zóna sor módosítása pedig minden zónába. A zóna saját értéke zöld jelölést kap, a mentetlen cella
-narancssárgát (a kapcsoló melletti szám mutatja, hány van), a keresztnyírási szög pedig csak Sakktábla soron látszik. Húzza a
-zónát a **⇅** fogantyújánál fogva oda, ahová a táblázatban szeretné; a sorrendet minden böngésző és telefon megjegyzi, és
-nem változtatja meg a sorrendet, amelyben a fűnyíró nyír. Telefonon a rács oldalra fordul, a beállítások nevei rögzítve;
+narancssárgát (a kapcsoló melletti szám mutatja, hány van), a keresztnyírási szög pedig csak Sakktábla soron látszik. Koppintson egy
+oszlop nevére (telefonon egy beállítás nevére), hogy aszerint **rendezze** a zónákat, és koppintson újra a megfordításhoz *(v2.14.5)*; vagy húzza a
+zónát a **⇅** fogantyújánál fogva oda, ahová szeretné. A sorrendet minden böngésző és telefon megjegyzi, és nem változtatja meg
+a sorrendet, amelyben a fűnyíró nyír. Vigye az egeret egy zóna nevére, vagy koppintson rá, hogy lássa **a vágási vonalait** a táblázatban
+látható szögben; amíg a Sávszöget, a Mintát vagy a Keresztnyírási szöget módosítja, a kép a mező mellett áll, és követi, amit beír — telefonon a
+billentyűzet felett *(v2.14.5)*. Telefonon a rács oldalra fordul, a beállítások nevei rögzítve;
 Flottamódban minden fűnyíró saját táblázatot kap. A választás megjegyzésre kerül.
 
 Van egy szabály, amely eldönti, hogy egy beállítás bizonyos zónákra vagy mindenre mentődik-e, és érdemes megérteni, mielőtt bármit módosítana:

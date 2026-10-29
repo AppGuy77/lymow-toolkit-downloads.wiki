@@ -252,9 +252,9 @@ Los cuatro ajustes con los que se corta cada vez están en su propia columna **a
 pantalla ancha (debajo en un móvil): **Altura de corte**, **Velocidad de las cuchillas** (Eco / Estándar / Potencia / Turbo
 como cuatro botones), **Velocidad de corte** y **Separación entre pasadas**. **Guardar** pregunta **Zonas seleccionadas** o **Todas las zonas**
 cuando hay zonas seleccionadas; sin nada seleccionado guarda en todas las zonas *(v2.10.3)*. Vuelve a leer los valores del
-robot antes de decir que se han aplicado. Mientras se muestra la vista **Tabla** de Ajustes de corte *(v2.13)*, esta columna
-se aparta — sus cuatro ajustes son las primeras columnas de la tabla — y el mapa y la tabla ocupan todo el ancho; vuelve
-cuando cambias a Formulario o cierras el panel.
+robot antes de decir que se han aplicado. Mientras se muestra la vista **Tabla** de Ajustes de corte *(v2.14.5)*, esta columna
+se oculta — sus cuatro ajustes son las primeras columnas de la tabla — y el mapa y la tabla ocupan todo el ancho; durante
+un corte solo queda **Solo este corte**. Vuelve cuando cambias a Formulario o cierras el panel.
 
 ### Solo este corte *(v2.13.1)* ✅
 
@@ -279,9 +279,12 @@ solo botón **Guardar** conserva lo que cambiaste, y el cortacésped lo usa desd
 **Tabla** muestra cada zona como una fila y cada ajuste de corte como una columna, con una fila **Todas las zonas** arriba, para
 que compares zonas y cambies varias a la vez — pulsa Guardar y cada celda cambiada va a su zona, y un cambio en
 la fila Todas las zonas, a todas las zonas. El valor propio de una zona se marca en verde, una celda sin guardar en naranja (un contador junto al
-conmutador dice cuántas), y el ángulo de corte cruzado solo aparece en una fila con Damero. Arrastra una zona por su tirador **⇅** para
-ponerla donde quieras en la tabla; el orden se recuerda para todos los navegadores y móviles y no cambia el
-orden en que corta el robot. En un móvil la cuadrícula se gira de lado con los nombres de los ajustes fijos; en Modo flota cada
+conmutador dice cuántas), y el ángulo de corte cruzado solo aparece en una fila con Damero. Toca el nombre de una columna (en un móvil, el nombre de
+un ajuste) para **ordenar** las zonas por él, y vuelve a tocarlo para invertir el orden *(v2.14.5)*; o arrastra una zona por su tirador **⇅** para
+ponerla donde quieras. El orden se recuerda para todos los navegadores y móviles y no cambia el orden en que
+corta el robot. Pasa el ratón o toca el nombre de una zona para ver **sus líneas de corte** con el ángulo que muestra la tabla; mientras cambias su Ángulo
+de franja, Patrón o Ángulo de corte cruzado, la imagen se coloca junto a la casilla y sigue lo que escribes — en un móvil, encima del
+teclado *(v2.14.5)*. En un móvil la cuadrícula se gira de lado con los nombres de los ajustes fijos; en Modo flota cada
 robot tiene su propia tabla. La elección se recuerda.
 
 Hay una regla que decide si un ajuste se guarda en zonas concretas o en todo, y

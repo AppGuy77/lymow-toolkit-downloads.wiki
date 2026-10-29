@@ -251,9 +251,9 @@ Keturi nustatymai, kuriais pjaunamas kiekvienas pjovimas, plačiame ekrane yra s
 (telefone — po juo): **Pjovimo aukštis**, **Peilių greitis** (Eco / Standard / Power / Turbo
 keturiais mygtukais), **Pjovimo greitis** ir **Juostų tarpas**. **Išsaugoti** paklausia **Pasirinktos zonos** ar **Visos zonos**,
 kai zonos pasirinktos; nieko nepasirinkus išsaugoma visoms zonoms *(v2.10.3)*. Prieš pasakydamas, kad reikšmės pritaikytos,
-jis nuskaito jas atgal iš vejapjovės. Kol rodomas Pjovimo nustatymų **Lentelės** rodinys *(v2.13)*, šis stulpelis
-pasitraukia — jo keturi nustatymai yra pirmieji lentelės stulpeliai — o žemėlapis ir lentelė užima visą plotį; jis
-grįžta perjungus į Formą arba uždarius skydelį.
+jis nuskaito jas atgal iš vejapjovės. Kol rodomas Pjovimo nustatymų **Lentelės** rodinys *(v2.14.5)*, šis stulpelis
+paslepiamas — jo keturi nustatymai yra pirmieji lentelės stulpeliai — o žemėlapis ir lentelė užima visą plotį; pjovimo
+metu lieka tik **Tik šiam pjovimui**. Jis grįžta perjungus į Formą arba uždarius skydelį.
 
 ### Tik šiam pjovimui *(v2.13.1)* ✅
 
@@ -277,9 +277,12 @@ mygtukas **Išsaugoti** išsaugo jūsų pakeitimus, o vejapjovė juos naudoja nu
 **Lentelė** rodo kiekvieną zoną kaip eilutę, o kiekvieną pjovimo nustatymą kaip stulpelį, su eilute **Visos zonos** viršuje, kad
 galėtumėte palyginti zonas ir pakeisti kelias iš karto — paspauskite Išsaugoti, ir kiekvienas pakeistas langelis nukeliauja į savo zoną,
 o pakeitimas eilutėje Visos zonos — į kiekvieną zoną. Zonos sava reikšmė pažymėta žaliai, neišsaugotas langelis — oranžiškai
-(skaičius šalia jungiklio sako, kiek jų), o kryžminio pjovimo kampas rodomas tik Šachmatų lentos eilutėje. Tempkite zoną už jos **⇅** rankenėlės,
-kad padėtumėte ją lentelėje ten, kur norite; tvarka įsimenama visoms naršyklėms ir telefonams ir nekeičia tvarkos,
-kuria vejapjovė pjauna. Telefone tinklelis pasisuka šonu, o nustatymų pavadinimai prisegami; Parko režime kiekviena
+(skaičius šalia jungiklio sako, kiek jų), o kryžminio pjovimo kampas rodomas tik Šachmatų lentos eilutėje. Bakstelėkite stulpelio pavadinimą (telefone — nustatymo
+pavadinimą), kad **rūšiuotumėte** zonas pagal jį, ir bakstelėkite dar kartą, kad apverstumėte tvarką *(v2.14.5)*; arba tempkite zoną už jos **⇅** rankenėlės,
+kad padėtumėte ją ten, kur norite. Tvarka įsimenama visoms naršyklėms ir telefonams ir nekeičia tvarkos, kuria vejapjovė
+pjauna. Užveskite pelę arba bakstelėkite zonos pavadinimą, kad pamatytumėte **jos pjovimo linijas** lentelėje rodomu kampu; kol keičiate jos Juostų
+kampą, Raštą ar Kryžminio pjovimo kampą, vaizdas yra šalia laukelio ir seka tai, ką rašote — telefone — virš
+klaviatūros *(v2.14.5)*. Telefone tinklelis pasisuka šonu, o nustatymų pavadinimai prisegami; Parko režime kiekviena
 vejapjovė gauna savo lentelę. Pasirinkimas įsimenamas.
 
 Yra viena taisyklė, kuri nulemia, ar nustatymas išsaugomas konkrečioms zonoms, ar viskam, ir

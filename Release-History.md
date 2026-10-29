@@ -1,5 +1,17 @@
 # Release History
 
+## v2.14.5 — 2026-10-28
+
+Sorting and cut-line previews in the Cutting parameters Table, a Table that works on a phone, and the Lymow One's own
+zone settings after charging and between zones. **Cutting parameters Table**: tap a column's name (on a phone, a
+setting's name) to sort the zones by it, tap again to reverse — remembered on every browser and phone. Hover or tap a
+zone's name to see its cut lines; while you change its angle the picture follows what you type, also above a phone's
+keypad. On a phone, tapping a box should no longer zoom the page, the box is moved fully into view, and the table keeps
+its place after a change. While the Table shows, Mower settings is hidden (during a mow, This mow only stays).
+**Lymow One**: once the mower stops in the zone it was mowing after charging, or in the mow's next zone after a channel,
+the Toolkit should pause it, lower the deck all the way, put back that zone's own cut height, blade speed and mowing
+speed, and resume; the Event log shows each step.
+
 ## v2.14.4 — 2026-10-28
 
 A Lymow One deck reset where the mow resumes, and the Edit Map button back on the phone's Remote. **Lymow One**: the

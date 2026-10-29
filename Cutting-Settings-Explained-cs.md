@@ -11,8 +11,10 @@ nevracejí se ke starým hodnotám a přežijí i nový prohlížeč.
 
 **Zobrazení Tabulka** *(v2.13)*: přepínač **Formulář / Tabulka** nahoře zobrazí každou zónu jako řádek a každé nastavení jako
 sloupec, s řádkem **Všechny zóny** nahoře. Změňte buňky, které chcete, a stiskněte Uložit — každá změněná buňka jde do své
-zóny, změna v řádku Všechny zóny do každé zóny. Vlastní hodnota zóny je označena zeleně, neuložená buňka oranžově. Tažením
-zóny za její úchyt **⇅** tabulku přeuspořádáte (jde o pořadí zobrazení; nemění pořadí, ve kterém sekačka seká).
+zóny, změna v řádku Všechny zóny do každé zóny. Vlastní hodnota zóny je označena zeleně, neuložená buňka oranžově. Klepnutím na
+název sloupce (na telefonu na název nastavení) podle něj zóny seřadíte, nebo zónu přetáhněte za její úchyt **⇅** (jde o pořadí
+zobrazení; nemění pořadí, ve kterém sekačka seká). Najeďte myší na název zóny nebo na něj klepněte a uvidíte její linie sekání; sledují
+úhel, zatímco ho píšete *(v2.14.5)*.
 
 > **Nic zde nemění sekání, které už běží.** *(v1.47.1)* Sekačka si tato nastavení
 > uloží a použije je od **příštího** sekání — tak stroj funguje, není to omezení

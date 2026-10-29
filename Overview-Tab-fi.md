@@ -255,9 +255,9 @@ Neljä asetusta, joilla jokainen leikkuu leikataan, ovat omassa sarakkeessaan **
 näytöllä (puhelimessa sen alla): **Leikkuukorkeus**, **Terien nopeus** (Eco / Vakio / Teho / Turbo
 neljänä painikkeena), **Leikkuunopeus** ja **Leikkuulinjojen väli**. **Tallenna** kysyy **Valitut alueet** vai **Kaikki alueet**,
 kun alueita on valittu; ilman valintaa se tallentaa kaikille alueille *(v2.10.3)*. Se lukee arvot takaisin
-leikkurilta, ennen kuin se sanoo niiden menneen perille. Kun Leikkuuasetusten **Taulukko**-näkymä näkyy *(v2.13)*, tämä sarake
-väistyy — sen neljä asetusta ovat taulukon ensimmäiset sarakkeet — ja kartta sekä taulukko saavat koko leveyden; se
-palaa, kun vaihdat Lomakkeeseen tai suljet paneelin.
+leikkurilta, ennen kuin se sanoo niiden menneen perille. Kun Leikkuuasetusten **Taulukko**-näkymä näkyy *(v2.14.5)*, tämä sarake
+on piilotettu — sen neljä asetusta ovat taulukon ensimmäiset sarakkeet — ja kartta sekä taulukko saavat koko leveyden; leikkuun
+aikana näkyviin jää vain **Vain tämä leikkuu**. Sarake palaa, kun vaihdat Lomakkeeseen tai suljet paneelin.
 
 ### Vain tämä leikkuu *(v2.13.1)* ✅
 
@@ -282,9 +282,12 @@ leikkuujärjestys, raitojen live-esikatselu), **Esteet**, **Reuna** (reunakierro
 **Taulukko** näyttää jokaisen alueen rivinä ja jokaisen leikkuuasetuksen sarakkeena, ylimpänä **Kaikki alueet** -rivi, joten
 voit vertailla alueita ja muuttaa useita kerralla — paina Tallenna, niin jokainen muutettu solu menee omalle alueelleen ja muutos
 Kaikki alueet -rivillä jokaiselle alueelle. Alueen oma arvo merkitään vihreällä, tallentamaton solu oranssilla (kytkimen
-vieressä oleva luku kertoo, montako), ja ristileikkuun kulma näkyy vain Shakkiruutu-rivillä. Vedä aluetta sen **⇅**-kahvasta
-haluamaasi kohtaan taulukossa; järjestys muistetaan kaikille selaimille ja puhelimille, eikä se muuta
-järjestystä, jossa leikkuri leikkaa. Puhelimessa ruudukko kääntyy vaakaan ja asetusten nimet pysyvät kiinnitettyinä; Laivastotilassa jokainen
+vieressä oleva luku kertoo, montako), ja ristileikkuun kulma näkyy vain Shakkiruutu-rivillä. Napauta sarakkeen nimeä (puhelimessa
+asetuksen nimeä) **lajitellaksesi** alueet sen mukaan, ja napauta uudelleen kääntääksesi järjestyksen *(v2.14.5)*; tai vedä aluetta sen **⇅**-kahvasta
+haluamaasi kohtaan. Järjestys muistetaan kaikille selaimille ja puhelimille, eikä se muuta järjestystä, jossa leikkuri
+leikkaa. Vie osoitin alueen nimen päälle tai napauta sitä nähdäksesi **sen leikkuulinjat** taulukon näyttämässä kulmassa; kun muutat sen Raitakulmaa,
+Kuviota tai Ristileikkuun kulmaa, kuva on kentän vieressä ja seuraa kirjoittamaasi — puhelimessa näppäimistön
+yläpuolella *(v2.14.5)*. Puhelimessa ruudukko kääntyy vaakaan ja asetusten nimet pysyvät kiinnitettyinä; Laivastotilassa jokainen
 leikkuri saa oman taulukkonsa. Valinta muistetaan.
 
 On yksi sääntö, joka ratkaisee, tallentuuko asetus tietyille alueille vai kaikkeen, ja se kannattaa

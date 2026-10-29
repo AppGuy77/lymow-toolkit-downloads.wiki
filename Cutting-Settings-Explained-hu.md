@@ -12,8 +12,9 @@ nem ugranak vissza a régi értékekre, és friss böngészőben is megmaradnak.
 **Táblázat nézet** *(v2.13)*: a felül lévő **Űrlap / Táblázat** kapcsoló minden zónát sorként, minden beállítást
 oszlopként mutat, felül egy **Minden zóna** sorral. Módosítsa a kívánt cellákat, és nyomja meg a Mentést — minden módosított
 cella a saját zónájába kerül, a Minden zóna sor módosítása pedig minden zónába. A zóna saját értéke zöld jelölést kap, a
-mentetlen cella narancssárgát. Húzza a zónát a **⇅** fogantyújánál fogva a táblázat átrendezéséhez (megjelenítési sorrend;
-nem változtatja meg a sorrendet, amelyben a fűnyíró nyír).
+mentetlen cella narancssárgát. Koppintson egy oszlop nevére (telefonon egy beállítás nevére), hogy aszerint rendezze a zónákat, vagy húzza a
+zónát a **⇅** fogantyújánál fogva (megjelenítési sorrend; nem változtatja meg a sorrendet, amelyben a fűnyíró nyír). Vigye az egeret
+egy zóna nevére, vagy koppintson rá, hogy lássa a vágási vonalait; ezek követik a szöget, miközben beírja *(v2.14.5)*.
 
 > **Itt semmi nem változtat meg egy már futó nyírást.** *(v1.47.1)* A fűnyíró eltárolja ezeket a
 > beállításokat, és a **következő** nyírástól használja őket – így működik a gép, nem a Toolkit

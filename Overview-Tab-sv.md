@@ -251,9 +251,9 @@ De fyra inställningar varje klippning klipps med ligger i en egen kolumn **till
 bred skärm (under den på en telefon): **Klipphöjd**, **Knivhastighet** (Eco / Standard / Power / Turbo
 som fyra knappar), **Klipphastighet** och **Banavstånd**. **Spara** frågar **Valda zoner** eller **Alla zoner**
 när zoner är markerade; utan något markerat sparar den till alla zoner *(v2.10.3)*. Den läser tillbaka värdena från
-klipparen innan den säger att de tog. Medan **Tabell**-vyn i Klippinställningar visas *(v2.13)* kliver den här kolumnen
-åt sidan — dess fyra inställningar är tabellens första kolumner — och kartan och tabellen tar hela bredden; den
-kommer tillbaka när du byter till Formulär eller stänger panelen.
+klipparen innan den säger att de tog. Medan **Tabell**-vyn i Klippinställningar visas *(v2.14.5)* är den här kolumnen
+dold — dess fyra inställningar är tabellens första kolumner — och kartan och tabellen tar hela bredden; under
+en klippning stannar bara **Bara den här klippningen** kvar. Den kommer tillbaka när du byter till Formulär eller stänger panelen.
 
 ### Bara den här klippningen *(v2.13.1)* ✅
 
@@ -277,9 +277,12 @@ namnen — **Klippmönster** (mönster, vinkel, klippordning, live-förhandsvisn
 **Tabell** visar varje zon som en rad och varje klippinställning som en kolumn, med en rad **Alla zoner** överst, så att
 du kan jämföra zoner och ändra flera på en gång — tryck på Spara så går varje ändrad cell till sin zon, en ändring på
 raden Alla zoner till alla zoner. En zons eget värde markeras grönt, en osparad cell orange (en siffra bredvid
-knappen säger hur många), och korsklippningsvinkeln visas bara på en Schackbräde-rad. Dra en zon i dess **⇅**-handtag för att
-lägga den där du vill i tabellen; ordningen kommer ihåg för alla webbläsare och telefoner och ändrar inte
-ordningen klipparen klipper i. På en telefon vänds rutnätet på sidan med inställningsnamnen fastnålade; i Flottläge får varje
+knappen säger hur många), och korsklippningsvinkeln visas bara på en Schackbräde-rad. Tryck på en kolumns namn (på en telefon, en
+inställnings namn) för att **sortera** zonerna efter den, och tryck igen för att vända ordningen *(v2.14.5)*; eller dra en zon i dess **⇅**-handtag för att
+lägga den där du vill. Ordningen kommer ihåg för alla webbläsare och telefoner och ändrar inte ordningen klipparen
+klipper i. Håll muspekaren över eller tryck på en zons namn för att se **dess klipplinjer** i den vinkel tabellen visar; medan du ändrar dess Randvinkel,
+Mönster eller Korsklippningsvinkel ligger bilden bredvid rutan och följer det du skriver — på en telefon, ovanför
+tangentbordet *(v2.14.5)*. På en telefon vänds rutnätet på sidan med inställningsnamnen fastnålade; i Flottläge får varje
 klippare en egen tabell. Valet kommer ihåg.
 
 Det finns en regel som avgör om en inställning sparas till specifika zoner eller till allt, och

@@ -11,8 +11,10 @@ nevrátia sa k starým hodnotám a prežijú aj nový prehliadač.
 
 **Zobrazenie Tabuľka** *(v2.13)*: prepínač **Formulár / Tabuľka** navrchu zobrazí každú zónu ako riadok a každé nastavenie ako
 stĺpec, s riadkom **Všetky zóny** navrchu. Zmeňte bunky, ktoré chcete, a stlačte Uložiť — každá zmenená bunka ide do svojej
-zóny, zmena v riadku Všetky zóny do každej zóny. Vlastná hodnota zóny je označená zelenou, neuložená bunka oranžovou. Potiahnutím
-zóny za úchyt **⇅** tabuľku preusporiadate (ide o poradie zobrazenia; nemení poradie, v akom kosačka kosí).
+zóny, zmena v riadku Všetky zóny do každej zóny. Vlastná hodnota zóny je označená zelenou, neuložená bunka oranžovou. Ťuknutím na
+názov stĺpca (na telefóne na názov nastavenia) podľa neho zóny zoradíte, alebo zónu potiahnite za úchyt **⇅** (ide o poradie
+zobrazenia; nemení poradie, v akom kosačka kosí). Prejdením myšou alebo ťuknutím na názov zóny uvidíte jej línie kosenia; sledujú
+uhol, kým ho píšete *(v2.14.5)*.
 
 > **Nič tu nemení kosenie, ktoré už beží.** *(v1.47.1)* Kosačka si tieto
 > nastavenia uloží a použije ich od **nasledujúceho** kosenia — takto stroj funguje, nie je to obmedzenie

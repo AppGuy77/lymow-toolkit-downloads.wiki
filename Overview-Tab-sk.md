@@ -253,9 +253,9 @@ a potvrdenia sa zobrazujú v **strede obrazovky**, takže sa nemôžu za ničím
 (na telefóne pod ňou): **Výška kosenia**, **Rýchlosť nožov** (Eco / Standard / Power / Turbo
 ako štyri tlačidlá), **Rýchlosť kosenia** a **Rozostup dráh**. **Uložiť** sa opýta **Vybrané zóny** alebo **Všetky zóny**,
 keď sú zóny vybrané; bez výberu uloží do všetkých zón *(v2.10.3)*. Hodnoty si pred tým, než oznámi, že sa použili,
-načíta späť z kosačky. Kým sa zobrazuje zobrazenie **Tabuľka** v Nastaveniach kosenia *(v2.13)*, tento stĺpec
-ustúpi — jeho štyri nastavenia sú prvými stĺpcami tabuľky — a mapa s tabuľkou zaberú celú šírku; vráti sa,
-keď prepnete na Formulár alebo panel zavriete.
+načíta späť z kosačky. Kým sa zobrazuje zobrazenie **Tabuľka** v Nastaveniach kosenia *(v2.14.5)*, tento stĺpec
+je skrytý — jeho štyri nastavenia sú prvými stĺpcami tabuľky — a mapa s tabuľkou zaberú celú šírku; počas
+kosenia zostane iba **Len toto kosenie**. Vráti sa, keď prepnete na Formulár alebo panel zavriete.
 
 ### Len toto kosenie *(v2.13.1)* ✅
 
@@ -280,9 +280,12 @@ tlačidlo **Uložiť** zachová, čo ste zmenili, a kosačka to použije od nasl
 **Tabuľka** zobrazí každú zónu ako riadok a každé nastavenie kosenia ako stĺpec, s riadkom **Všetky zóny** navrchu, takže
 môžete zóny porovnávať a meniť viaceré naraz — stlačte Uložiť a každá zmenená bunka ide do svojej zóny, zmena v
 riadku Všetky zóny do každej zóny. Vlastná hodnota zóny je označená zelenou, neuložená bunka oranžovou (počet vedľa
-prepínača hovorí koľko) a uhol krížového kosenia sa zobrazuje iba na riadku so Šachovnicou. Potiahnutím zóny za úchyt **⇅** ju
-umiestnite v tabuľke tam, kam chcete; poradie sa zapamätá pre každý prehliadač aj telefón a nemení
-poradie, v akom kosačka kosí. Na telefóne sa mriežka otočí nabok s pripnutými názvami nastavení; v Režime flotily dostane každá
+prepínača hovorí koľko) a uhol krížového kosenia sa zobrazuje iba na riadku so Šachovnicou. Ťuknutím na názov stĺpca (na telefóne na názov
+nastavenia) podľa neho zóny **zoradíte** a ďalším ťuknutím poradie obrátite *(v2.14.5)*; alebo potiahnutím zóny za úchyt **⇅** ju
+umiestnite tam, kam chcete. Poradie sa zapamätá pre každý prehliadač aj telefón a nemení poradie, v akom kosačka
+kosí. Prejdením myšou alebo ťuknutím na názov zóny uvidíte **jej línie kosenia** v uhle, ktorý ukazuje tabuľka; kým meníte jej Uhol pruhov,
+Vzor alebo Uhol krížového kosenia, obrázok je vedľa poľa a sleduje, čo píšete — na telefóne nad
+klávesnicou *(v2.14.5)*. Na telefóne sa mriežka otočí nabok s pripnutými názvami nastavení; v Režime flotily dostane každá
 kosačka vlastnú tabuľku. Voľba sa zapamätá.
 
 Existuje jedno pravidlo, ktoré rozhoduje o tom, či sa nastavenie uloží pre konkrétne zóny alebo

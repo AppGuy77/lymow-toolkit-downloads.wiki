@@ -12,8 +12,9 @@ sie springen nicht auf alte Werte zurück und überleben einen frischen Browser.
 **Tabellenansicht** *(v2.13)*: der Schalter **Formular / Tabelle** oben zeigt jede Zone als Zeile und jede Einstellung als
 Spalte, mit einer Zeile **Alle Zonen** ganz oben. Ändere die gewünschten Zellen und drücke Speichern — jede geänderte Zelle geht an
 ihre Zone, eine Änderung in der Zeile „Alle Zonen“ an jede Zone. Der eigene Wert einer Zone ist grün markiert, eine ungespeicherte
-Zelle orange. Ziehe eine Zone an ihrem **⇅**-Griff, um die Tabelle neu zu ordnen (eine Anzeigereihenfolge; sie ändert nicht die
-Reihenfolge, in der der Mäher mäht).
+Zelle orange. Tippe auf den Namen einer Spalte (auf dem Handy auf den Namen einer Einstellung), um die Zonen danach zu sortieren, oder ziehe
+eine Zone an ihrem **⇅**-Griff (eine Anzeigereihenfolge; sie ändert nicht die Reihenfolge, in der der Mäher mäht). Fahre mit der Maus
+über den Namen einer Zone oder tippe darauf, um ihre Mähbahnen zu sehen; sie folgen dem Winkel, während du ihn eingibst *(v2.14.5)*.
 
 > **Nichts hier ändert einen Mähvorgang, der bereits läuft.** *(v1.47.1)* Der Mäher speichert diese
 > Einstellungen und verwendet sie ab dem **nächsten** Mähvorgang — so funktioniert die Maschine, das ist keine

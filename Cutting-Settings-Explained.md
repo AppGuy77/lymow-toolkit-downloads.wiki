@@ -11,8 +11,10 @@ they don't bounce back to old values, and they survive a fresh browser.
 
 **Table view** *(v2.13)*: the **Form / Table** switch at the top shows every zone as a row and every setting as a
 column, with an **All zones** row on top. Change the cells you want and press Save — each changed cell goes to its
-zone, a change in the All zones row to every zone. A zone's own value is marked green, an unsaved cell orange. Drag
-a zone by its **⇅** handle to reorder the table (a display order; it does not change the order the mower mows in).
+zone, a change in the All zones row to every zone. A zone's own value is marked green, an unsaved cell orange. Tap a
+column's name (on a phone, a setting's name) to sort the zones by it, or drag a zone by its **⇅** handle (a display
+order; it does not change the order the mower mows in). Hover or tap a zone's name to see its cut lines; they follow
+the angle while you type it *(v2.14.5)*.
 
 > **Nothing here changes a mow that is already running.** *(v1.47.1)* The mower stores these
 > settings and uses them from the **next** mow — that is how the machine works, not a Toolkit

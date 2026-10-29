@@ -11,8 +11,10 @@ no vuelven a los valores antiguos y sobreviven a un navegador nuevo.
 
 **Vista Tabla** *(v2.13)*: el conmutador **Formulario / Tabla** de la parte superior muestra cada zona como una fila y cada ajuste como una
 columna, con una fila **Todas las zonas** arriba. Cambia las celdas que quieras y pulsa Guardar — cada celda cambiada va a su
-zona, y un cambio en la fila Todas las zonas, a todas las zonas. El valor propio de una zona se marca en verde, una celda sin guardar en naranja. Arrastra
-una zona por su tirador **⇅** para reordenar la tabla (es un orden de presentación; no cambia el orden en que corta el robot).
+zona, y un cambio en la fila Todas las zonas, a todas las zonas. El valor propio de una zona se marca en verde, una celda sin guardar en naranja. Toca el
+nombre de una columna (en un móvil, el nombre de un ajuste) para ordenar las zonas por él, o arrastra una zona por su tirador **⇅** (es un orden
+de presentación; no cambia el orden en que corta el robot). Pasa el ratón o toca el nombre de una zona para ver sus líneas de corte; siguen
+el ángulo mientras lo escribes *(v2.14.5)*.
 
 > **Nada de aquí cambia un corte que ya está en marcha.** *(v1.47.1)* El robot guarda estos
 > ajustes y los usa a partir del **siguiente** corte: así funciona la máquina, no es una limitación

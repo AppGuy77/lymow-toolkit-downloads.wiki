@@ -251,9 +251,9 @@ Le quattro impostazioni con cui viene eseguito ogni taglio stanno in una colonna
 schermo largo (sotto di essa sul telefono): **Altezza di taglio**, **Velocità delle lame** (Eco / Standard / Power / Turbo
 come quattro pulsanti), **Velocità di taglio** e **Distanza tra le passate**. **Salva** chiede **Zone selezionate** o **Tutte le zone**
 quando ci sono zone selezionate; senza nulla di selezionato salva in tutte le zone *(v2.10.3)*. Rilegge i valori dal
-robot prima di dire che sono stati applicati. Mentre è visibile la vista **Tabella** delle Impostazioni di taglio *(v2.13)*, questa colonna
-si fa da parte — le sue quattro impostazioni sono le prime colonne della tabella — e la mappa e la tabella occupano tutta la larghezza;
-torna quando passi a Modulo o chiudi il pannello.
+robot prima di dire che sono stati applicati. Mentre è visibile la vista **Tabella** delle Impostazioni di taglio *(v2.14.5)*, questa colonna
+è nascosta — le sue quattro impostazioni sono le prime colonne della tabella — e la mappa e la tabella occupano tutta la larghezza; durante
+un taglio resta solo **Solo questo taglio**. Torna quando passi a Modulo o chiudi il pannello.
 
 ### Solo questo taglio *(v2.13.1)* ✅
 
@@ -278,9 +278,12 @@ pulsante **Salva** conserva ciò che hai cambiato, e il robot lo usa dal tuo pro
 **Tabella** mostra ogni zona come una riga e ogni impostazione di taglio come una colonna, con una riga **Tutte le zone** in alto, così
 puoi confrontare le zone e cambiarne diverse insieme — premi Salva e ogni cella modificata va alla sua zona, una modifica nella
 riga Tutte le zone a ogni zona. Il valore proprio di una zona è segnato in verde, una cella non salvata in arancione (un conteggio accanto
-all'interruttore dice quante sono), e l'angolo di incrocio compare solo su una riga Scacchiera. Trascina una zona dalla sua maniglia **⇅** per
-metterla dove vuoi nella tabella; l'ordine viene ricordato per ogni browser e telefono e non cambia
-l'ordine in cui il robot taglia. Sul telefono la griglia si gira di lato con i nomi delle impostazioni fissati; in Modalità flotta ogni
+all'interruttore dice quante sono), e l'angolo di incrocio compare solo su una riga Scacchiera. Tocca il nome di una colonna (sul telefono, il nome di
+un'impostazione) per **ordinare** le zone in base a essa, e tocca di nuovo per invertire l'ordine *(v2.14.5)*; oppure trascina una zona dalla sua maniglia **⇅** per
+metterla dove vuoi. L'ordine viene ricordato per ogni browser e telefono e non cambia l'ordine in cui il robot
+taglia. Passa sopra o tocca il nome di una zona per vedere **le sue linee di taglio** con l'angolo mostrato dalla tabella; mentre cambi il suo Angolo delle
+strisce, il Motivo o l'Angolo di incrocio, l'immagine sta accanto alla casella e segue quello che scrivi — sul telefono, sopra la
+tastiera *(v2.14.5)*. Sul telefono la griglia si gira di lato con i nomi delle impostazioni fissati; in Modalità flotta ogni
 robot ha la sua tabella. La scelta viene ricordata.
 
 C'è una regola che decide se un'impostazione viene salvata su zone specifiche o su tutto, e

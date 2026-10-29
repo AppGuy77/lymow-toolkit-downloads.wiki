@@ -252,9 +252,9 @@ Die vier Einstellungen, mit denen jeder Mähvorgang geschnitten wird, sitzen auf
 **rechts neben der Karte** (auf dem Handy darunter): **Schnitthöhe**, **Messerdrehzahl** (Eco / Standard / Power / Turbo
 als vier Schaltflächen), **Mähgeschwindigkeit** und **Bahnabstand**. **Speichern** fragt **Ausgewählte Zonen** oder **Alle Zonen**,
 wenn Zonen ausgewählt sind; ohne Auswahl speichert es in alle Zonen *(v2.10.3)*. Es liest die Werte vom Mäher zurück,
-bevor es meldet, dass sie übernommen wurden. Während die **Tabellen**-Ansicht der Mäheinstellungen angezeigt wird *(v2.13)*, tritt
-diese Spalte zur Seite — ihre vier Einstellungen sind die ersten Spalten der Tabelle — und Karte und Tabelle nehmen die volle Breite
-ein; sie kommt zurück, wenn du auf Formular umschaltest oder das Panel schließt.
+bevor es meldet, dass sie übernommen wurden. Während die **Tabellen**-Ansicht der Mäheinstellungen angezeigt wird *(v2.14.5)*, ist
+diese Spalte ausgeblendet — ihre vier Einstellungen sind die ersten Spalten der Tabelle — und Karte und Tabelle nehmen die volle Breite
+ein; während eines Mähvorgangs bleibt nur **Nur dieser Mähvorgang**. Sie kommt zurück, wenn du auf Formular umschaltest oder das Panel schließt.
 
 ### Nur dieser Mähvorgang *(v2.13.1)* ✅
 
@@ -278,10 +278,14 @@ Mähreihenfolge, Live-Streifenvorschau), **Hindernisse**, **Rand** (Randrunden u
 **Tabelle** zeigt jede Zone als Zeile und jede Schnitteinstellung als Spalte, mit einer Zeile **Alle Zonen** ganz oben, damit
 du Zonen vergleichen und mehrere auf einmal ändern kannst — drücke Speichern und jede geänderte Zelle geht an ihre Zone, eine
 Änderung in der Zeile „Alle Zonen“ an jede Zone. Der eigene Wert einer Zone ist grün markiert, eine ungespeicherte Zelle orange
-(ein Zähler neben dem Schalter sagt, wie viele), und der Kreuzschnittwinkel wird nur in einer Schachbrett-Zeile angezeigt. Ziehe
-eine Zone an ihrem **⇅**-Griff, um sie in der Tabelle dorthin zu setzen, wo du sie haben willst; die Reihenfolge wird für jeden
-Browser und jedes Handy gemerkt und ändert nicht die Reihenfolge, in der der Mäher mäht. Auf dem Handy dreht sich das Raster
-quer, mit angehefteten Einstellungsnamen; im Flottenmodus bekommt jeder Mäher seine eigene Tabelle. Die Wahl wird gemerkt.
+(ein Zähler neben dem Schalter sagt, wie viele), und der Kreuzschnittwinkel wird nur in einer Schachbrett-Zeile angezeigt. Tippe
+auf den Namen einer Spalte (auf dem Handy auf den Namen einer Einstellung), um die Zonen danach zu **sortieren**, und tippe erneut, um die
+Reihenfolge umzukehren *(v2.14.5)*; oder ziehe eine Zone an ihrem **⇅**-Griff, um sie dorthin zu setzen, wo du sie haben willst. Die
+Reihenfolge wird für jeden Browser und jedes Handy gemerkt und ändert nicht die Reihenfolge, in der der Mäher mäht. Fahre mit der
+Maus über den Namen einer Zone oder tippe darauf, um **ihre Mähbahnen** in dem Winkel zu sehen, den die Tabelle zeigt; während du ihren
+Streifenwinkel, ihr Muster oder ihren Kreuzschnittwinkel änderst, sitzt das Bild neben dem Feld und folgt dem, was du eingibst — auf dem
+Handy über der Tastatur *(v2.14.5)*. Auf dem Handy dreht sich das Raster quer, mit angehefteten Einstellungsnamen; im Flottenmodus
+bekommt jeder Mäher seine eigene Tabelle. Die Wahl wird gemerkt.
 
 Es gibt eine Regel, die entscheidet, ob eine Einstellung für bestimmte Zonen oder für alles gespeichert wird, und
 die solltest du verstehen, bevor du etwas änderst:

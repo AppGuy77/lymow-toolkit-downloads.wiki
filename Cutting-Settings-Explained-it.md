@@ -11,8 +11,10 @@ non tornano ai vecchi valori, e sopravvivono a un browser nuovo.
 
 **Vista Tabella** *(v2.13)*: l'interruttore **Modulo / Tabella** in cima mostra ogni zona come una riga e ogni impostazione come una
 colonna, con una riga **Tutte le zone** in alto. Modifica le celle che vuoi e premi Salva — ogni cella modificata va alla sua
-zona, una modifica nella riga Tutte le zone a ogni zona. Il valore proprio di una zona è segnato in verde, una cella non salvata in arancione. Trascina
-una zona dalla sua maniglia **⇅** per riordinare la tabella (un ordine di visualizzazione; non cambia l'ordine in cui il robot taglia).
+zona, una modifica nella riga Tutte le zone a ogni zona. Il valore proprio di una zona è segnato in verde, una cella non salvata in arancione. Tocca il
+nome di una colonna (sul telefono, il nome di un'impostazione) per ordinare le zone in base a essa, oppure trascina una zona dalla sua maniglia **⇅** (un ordine di
+visualizzazione; non cambia l'ordine in cui il robot taglia). Passa sopra o tocca il nome di una zona per vedere le sue linee di taglio; seguono
+l'angolo mentre lo scrivi *(v2.14.5)*.
 
 > **Nulla di ciò che c'è qui cambia un taglio già in corso.** *(v1.47.1)* Il robot memorizza queste
 > impostazioni e le usa dal **prossimo** taglio — è così che funziona la macchina, non un limite del

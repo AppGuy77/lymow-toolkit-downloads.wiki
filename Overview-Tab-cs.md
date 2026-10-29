@@ -252,9 +252,9 @@ potvrzení se objevují **uprostřed obrazovky**, takže se za nic nemohou schov
 široké obrazovce (na telefonu pod ní): **Výška sekání**, **Rychlost nožů** (Eco / Standard / Power / Turbo
 jako čtyři tlačítka), **Rychlost sekání** a **Rozestup drah**. **Uložit** se zeptá **Vybrané zóny** nebo **Všechny zóny**,
 když jsou zóny vybrané; když není vybráno nic, uloží do všech zón *(v2.10.3)*. Před tím, než řekne, že se hodnoty
-uplatnily, je načte zpět ze sekačky. Když se zobrazuje zobrazení **Tabulka** Nastavení sekání *(v2.13)*, tento sloupec
-ustoupí — jeho čtyři nastavení jsou prvními sloupci tabulky — a mapa s tabulkou zaberou celou šířku; vrátí se,
-jakmile přepnete na Formulář nebo panel zavřete.
+uplatnily, je načte zpět ze sekačky. Když se zobrazuje zobrazení **Tabulka** Nastavení sekání *(v2.14.5)*, tento sloupec
+je skrytý — jeho čtyři nastavení jsou prvními sloupci tabulky — a mapa s tabulkou zaberou celou šířku; během
+sekání zůstane jen **Jen toto sekání**. Sloupec se vrátí, jakmile přepnete na Formulář nebo panel zavřete.
 
 ### Jen toto sekání *(v2.13.1)* ✅
 
@@ -279,9 +279,12 @@ tlačítko **Uložit** ponechá, co jste změnili, a sekačka to použije od př
 **Tabulka** zobrazuje každou zónu jako řádek a každé nastavení sekání jako sloupec, s řádkem **Všechny zóny** nahoře, takže
 můžete zóny porovnat a změnit několik najednou — stiskněte Uložit a každá změněná buňka jde do své zóny, změna v
 řádku Všechny zóny do každé zóny. Vlastní hodnota zóny je označena zeleně, neuložená buňka oranžově (počet vedle
-přepínače říká kolik) a úhel křížového sekání se zobrazuje jen na řádku se Šachovnicí. Tažením zóny za její úchyt **⇅** ji
-umístíte v tabulce, kam chcete; pořadí se pamatuje pro každý prohlížeč a telefon a nemění pořadí, ve kterém
-sekačka seká. Na telefonu se mřížka otočí na šířku s připnutými názvy nastavení; v Režimu flotily dostane každá
+přepínače říká kolik) a úhel křížového sekání se zobrazuje jen na řádku se Šachovnicí. Klepnutím na název sloupce (na telefonu na
+název nastavení) podle něj zóny **seřadíte** a dalším klepnutím pořadí obrátíte *(v2.14.5)*; nebo zónu přetáhněte za její úchyt **⇅** tam,
+kam chcete. Pořadí se pamatuje pro každý prohlížeč a telefon a nemění pořadí, ve kterém sekačka
+seká. Najeďte myší na název zóny nebo na něj klepněte a uvidíte **její linie sekání** v úhlu, který tabulka ukazuje; zatímco měníte její Úhel
+pruhů, Vzor nebo Úhel křížového sekání, obrázek je vedle pole a sleduje, co píšete — na telefonu nad
+klávesnicí *(v2.14.5)*. Na telefonu se mřížka otočí na šířku s připnutými názvy nastavení; v Režimu flotily dostane každá
 sekačka vlastní tabulku. Volba se pamatuje.
 
 Existuje jedno pravidlo, které rozhoduje, zda se nastavení uloží pro konkrétní zóny, nebo pro vše,
