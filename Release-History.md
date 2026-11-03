@@ -1,5 +1,13 @@
 # Release History
 
+## v2.14.7 — 2026-11-03
+
+The phone's Back button asks before it closes the Toolkit. **Back on a phone or tablet** (Android and iPhone, in the
+browser and as a Home Screen app) asks "Leave the Toolkit?" instead of closing it: **Stay** keeps the page exactly as
+it was — nothing reloads, and a popup or the camera stays open — and **Leave** goes back to where you came from (if
+the Toolkit was the first page you opened, press Back once more to close it). In Home Assistant, Home Assistant's
+own Back applies.
+
 ## v2.14.6 — 2026-10-29
 
 Run the Toolkit online, one phone link for every QR code and notification, and Settings restore fixes. **Online**:
