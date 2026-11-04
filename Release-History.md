@@ -1,5 +1,13 @@
 # Release History
 
+## v2.14.8 — 2026-11-04
+
+Android Back button fixes. **Back on Android** should ask "Leave the Toolkit?" every time, right from opening the
+Toolkit, with the Back button and the edge swipe, and with no tap needed first; two Backs in a row without a tap still
+leave. **Leave** should now close the Toolkit, or go back to the page before it, and Back asks again the next time you
+open it. On an iPhone there is no question when the Toolkit is the first page of the tab, because Back has nothing to
+go back to there. A phone in "Desktop site" mode gets the question too.
+
 ## v2.14.7 — 2026-11-03
 
 The phone's Back button asks before it closes the Toolkit. **Back on a phone or tablet** (Android and iPhone, in the
