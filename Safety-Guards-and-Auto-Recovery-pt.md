@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Safety-Guards-and-Auto-Recovery) · [🇳🇱 Nederlands](Safety-Guards-and-Auto-Recovery-nl) · [🇩🇪 Deutsch](Safety-Guards-and-Auto-Recovery-de) · [🇫🇷 Français](Safety-Guards-and-Auto-Recovery-fr) · [🇪🇸 Español](Safety-Guards-and-Auto-Recovery-es) · [🇩🇰 Dansk](Safety-Guards-and-Auto-Recovery-da) · [🇫🇮 Suomi](Safety-Guards-and-Auto-Recovery-fi) · [🇸🇪 Svenska](Safety-Guards-and-Auto-Recovery-sv) · [🇨🇿 Čeština](Safety-Guards-and-Auto-Recovery-cs) · [🇸🇰 Slovenčina](Safety-Guards-and-Auto-Recovery-sk) · [🇭🇺 Magyar](Safety-Guards-and-Auto-Recovery-hu) · [🇪🇪 Eesti](Safety-Guards-and-Auto-Recovery-et) · [🇱🇻 Latviešu](Safety-Guards-and-Auto-Recovery-lv) · [🇱🇹 Lietuvių](Safety-Guards-and-Auto-Recovery-lt) · [🇮🇹 Italiano](Safety-Guards-and-Auto-Recovery-it) · **🇵🇹 Português**
+🌐 [🇬🇧 English](Safety-Guards-and-Auto-Recovery) · [🇳🇱 Nederlands](Safety-Guards-and-Auto-Recovery-nl) · [🇩🇪 Deutsch](Safety-Guards-and-Auto-Recovery-de) · [🇫🇷 Français](Safety-Guards-and-Auto-Recovery-fr) · [🇪🇸 Español](Safety-Guards-and-Auto-Recovery-es) · [🇩🇰 Dansk](Safety-Guards-and-Auto-Recovery-da) · [🇫🇮 Suomi](Safety-Guards-and-Auto-Recovery-fi) · [🇸🇪 Svenska](Safety-Guards-and-Auto-Recovery-sv) · [🇨🇿 Čeština](Safety-Guards-and-Auto-Recovery-cs) · [🇸🇰 Slovenčina](Safety-Guards-and-Auto-Recovery-sk) · [🇭🇺 Magyar](Safety-Guards-and-Auto-Recovery-hu) · [🇪🇪 Eesti](Safety-Guards-and-Auto-Recovery-et) · [🇱🇻 Latviešu](Safety-Guards-and-Auto-Recovery-lv) · [🇱🇹 Lietuvių](Safety-Guards-and-Auto-Recovery-lt) · [🇮🇹 Italiano](Safety-Guards-and-Auto-Recovery-it) · **🇵🇹 Português** · [🇨🇳 简体中文](Safety-Guards-and-Auto-Recovery-zh) · [🇵🇱 Polski](Safety-Guards-and-Auto-Recovery-pl) · [🇭🇷 Hrvatski](Safety-Guards-and-Auto-Recovery-hr) · [🇸🇮 Slovenščina](Safety-Guards-and-Auto-Recovery-sl) · [🇳🇴 Norsk bokmål](Safety-Guards-and-Auto-Recovery-nb) · [🇲🇾 Bahasa Melayu](Safety-Guards-and-Auto-Recovery-ms) · [🇮🇳 தமிழ்](Safety-Guards-and-Auto-Recovery-ta)
 
 # Proteções de segurança e recuperação automática
 
@@ -27,7 +27,7 @@ destas definições; desligado, escolhe numa lista os robôs que está a alterar
 *(v1.46)* Em **Definições → Avisos e erros**, os erros e avisos que o robô pode comunicar estão
 agrupados pela parte da máquina de onde vêm — **Lâminas e corte, Tração e rodas, Preso, patinagem e
 obstáculos, Acoplamento, carregamento e bateria, Navegação e trajeto, RTK e posicionamento, Sensores e câmara, Paragens
-internas e desconhecidas**, e um grupo bloqueado **Crítico para a segurança (nunca reiniciado)**.
+internas e desconhecidas**, **Outras falhas** (todos os restantes códigos que o robô pode comunicar) e um grupo bloqueado **Crítico para a segurança (nunca reiniciado)**.
 Abra uma categoria para ver o que cada falha significa e escolher duas coisas: se o Toolkit reinicia o
 corte nesse caso, e **quantas vezes**.
 
@@ -40,10 +40,10 @@ robô se comporta sem o Toolkit instalado.
 
 ### Ligadas por predefinição
 
-Todas as falhas que o Toolkit consegue nomear reiniciam por predefinição — **desligue** as que prefere ver
-você mesmo. Seis linhas começam **desligadas**: **Parado, sem código de falha reportado**, **Um código que o Toolkit não
-reconhece** *(v2.8.0)*, **Sobrecorrente das lâminas (#78)**, **A inicialização falhou repetidamente (#85)**, **Lâminas
-presas em relva densa (#89)** e **Sobreaquecimento das lâminas (#90)**.
+A maioria das falhas reinicia por predefinição — **desligue** as que prefere ver
+você mesmo. Estas começam **desligadas**: **Parado, sem código de falha reportado**, **Um código que o Toolkit não
+reconhece** *(v2.8.0)*, **Sobrecorrente das lâminas (E#78)**, **A inicialização falhou repetidamente (E#85)**, **Lâminas
+presas em relva densa (E#89)**, **Sobreaquecimento das lâminas (E#90)**, e os códigos que o Toolkit passou a nomear na v2.8.6 — falhas de bateria, de atualização, de WiFi, de Bluetooth, de mapa, de corredor e de sensores em **Outras falhas** — que continuam a comportar-se como um código não reconhecido (por isso só são reiniciados se tiver ligado **Um código que o Toolkit não reconhece**). Cada linha mostra se está ligada.
 
 **Um código que o Toolkit não reconhece** abrange qualquer código de falha a que o Toolkit não sabe dar nome. Ninguém sabe dizer se
 reiniciar com um código destes é seguro — dois deles acabaram por significar «fora do mapa» e levaram um robô contra uma
@@ -59,7 +59,7 @@ mãos. Não aparecem nas categorias, porque não há nada para configurar.
 
 ### Como funciona um reinício
 
-O Toolkit **limpa o erro**, aguarda a contagem decrescente de **Aguardar antes de reiniciar**, envia **Retomar**, e
+O Toolkit **limpa o erro**, aguarda a contagem decrescente de **Esperar antes de reiniciar**, envia **Retomar**, e
 repete até à contagem própria dessa falha antes de desistir e o alertar. Os alertas nomeiam a falha real —
 p. ex. *«Sinal da câmara perdido (#32)»*.
 
@@ -87,16 +87,16 @@ existentes foram mantidas.
 | Era | Agora |
 |---|---|
 | Incluir avisos das lâminas na monitorização | As linhas W#11 / W#12 / W#13 / W#32 em **Lâminas e corte** |
-| Limpar automaticamente o encravamento do para-choques (E44) + Máx. de limpezas E44 | A linha **Para-choques encravado (#44)** em Obstáculos e para-choques |
+| Limpar automaticamente o encravamento do para-choques (E44) + Máx. de limpezas E44 | A linha **Para-choques encravado (E#44)** em Obstáculos e para-choques |
 | Máx. de tentativas de reinício (um limite para tudo) | A contagem própria de cada falha |
-| Com bateria fraca (#31), regressar à estação | A linha **Bateria fraca (#31)** — regressa para carregar, por isso não tem contagem de tentativas |
+| Com bateria fraca (#31), regressar à estação | A linha **Bateria fraca (E#31)** — regressa para carregar, por isso não tem contagem de tentativas |
 
-**Motor sobreaquecido (#2)** e **Sobreaquecimento das lâminas (W#11)** eram reiniciados como tudo o resto antes
-da v1.46 e agora esperam por si, a menos que os ligue.
+**Motor sobreaquecido (E#2)** e **Sobreaquecimento das lâminas (W#11)** ficavam à sua espera desde a v1.46; desde a v1.55.0
+reiniciam por predefinição como as outras falhas com nome — desligue as respetivas linhas se preferir verificá-las você mesmo.
 
 ### Recuperação de falhas RTK
 
-Os **erros** de RTK e posicionamento do próprio firmware são agora linhas normais na lista de falhas, em **RTK e posicionamento**, reiniciados a menos que os exclua — já não há um interruptor separado no separador Mapa. O que têm de especial não muda: um fix mau é uma **condição, não um evento**, portanto limpar um enquanto o fix ainda está mau apenas o volta a levantar. O Toolkit espera por isso que o fix volte e **fique** antes de cada tentativa, e uma tentativa retida não custa nada. É algo diferente das guardas de precisão e de ligação abaixo — essas vigiam a qualidade medida e esperam que **recupere**, sem contar.
+Os **erros** de RTK e posicionamento do próprio firmware são agora linhas normais na lista de falhas, em **RTK e posicionamento**, reiniciados a menos que os exclua — já não há um interruptor separado no separador Mapa *(v1.55.0)*. O que têm de especial não muda: um fix mau é uma **condição, não um evento**, portanto limpar um enquanto o fix ainda está mau apenas o volta a levantar. O Toolkit espera por isso que o fix volte e **fique** antes de cada tentativa, e uma tentativa retida não custa nada. É algo diferente das guardas de precisão e de ligação abaixo — essas vigiam a qualidade medida e esperam que **recupere**, sem contar.
 
 ## 🛟 Levantar a plataforma para desprender
 
@@ -131,12 +131,13 @@ Pausa o robô e recupera com as mesmas definições de cima.
 
 Esta é a que salva um motor das lâminas de se cozinhar a si próprio em relva molhada e densa.
 
-## Encravamento do para-choques (erro 44 / «E44»)
+## Para-choques encravado (E#44)
 
-O **falso alarme** mais comum nestas máquinas. Quando ativado, o Toolkit **limpa-o e
-retoma**, voltando a tentar de poucos em poucos segundos — você define quantas tentativas, ou ilimitadas.
+O **falso alarme** mais comum nestas máquinas. A sua linha é **Para-choques encravado (E#44)** em **Preso,
+patinagem e obstáculos → Obstáculos e para-choques**, ligada por predefinição: o toolkit **limpa-o e retoma**, até ao
+número de tentativas dessa linha (1–100; em branco usa as **Tentativas** globais).
 
-Desde a v1.45.0, espera primeiro por **Aguardar antes de reiniciar (segundos)**, como todas as outras falhas. Antes
+Desde a v1.45.0, espera primeiro por **Esperar antes de reiniciar (segundos)**, como todas as outras falhas. Antes
 limpava instantaneamente, fosse qual fosse o valor que aí tivesse definido, o que fazia a definição parecer avariada.
 
 ## Preso / resistência («A libertar-se»)
@@ -158,9 +159,9 @@ o que o robô reporta.
 
 A proteção funciona sozinha: nada nas Definições precisa de estar ligado. Você escolhe os gatilhos:
 
-- um cursor de **precisão «pior do que»**
-- **pausar com fix Float** (a leitura Float do robô, cerca de 40 cm)
-- **pausa em Sem posição** (nenhuma posição por satélite, ou só GPS simples com precisão de metros). Avaliada com duas leituras: o indicador de posicionamento do corta-relva e o estado do próprio recetor RTK, que a proteção pede a cada poucos segundos — uma leitura recente Fixo ou Flutuante do recetor conta como posição, porque o indicador sozinho mostra Só GPS durante 5 a 30 segundos após cada saída da base enquanto o recetor continua Fixo com precisão centimétrica (v2.2.2)
+- um cursor **Pausar se a precisão for pior do que**
+- **Pausar também em RTK flutuante** (a leitura Float do robô, cerca de 40 cm)
+- **Pausar também sem posição** (nenhuma posição por satélite, ou só GPS simples com precisão de metros). Avaliada com duas leituras: o indicador de posicionamento do robô e o estado do próprio recetor RTK, que a proteção pede a cada poucos segundos — uma leitura recente Fixo ou Flutuante do recetor conta como posição, porque o indicador sozinho mostra Só GPS durante 5 a 30 segundos após cada saída da base enquanto o recetor continua Fixo com precisão centimétrica (v2.2.2)
 
 As duas regras extra ficam a cinzento até a própria proteção estar ligada — uma opção nunca é ativável sem o
 interruptor de que precisa, e um toque numa opção a cinzento nomeia esse interruptor. A janela mostra em direto o que
@@ -191,11 +192,10 @@ e é um problema diferente de uma má posição por satélite — que é por iss
 - Deliberadamente **não acopla automaticamente**, porque o acoplamento também precisa da ligação.
 - Opcional: *pausar também quando a ligação está apenas fraca*, não só totalmente caída.
 - **Por zona e por corredor:** os pontos mortos LoRa acompanham o terreno, e em muitos deles o robô
-  orienta-se bem pela câmara — por isso cada zona ou corredor pode ser definido para **pausar normalmente**, **só numa
-  perda total** (ignorar aí uma ligação fraca), ou **nunca pausar aqui**. O mais rigoroso vence onde se
+  orienta-se bem pela câmara — por isso cada zona ou corredor pode manter a sua definição global (sem substituição, a predefinição) ou ser definido para **Só em queda total (ignorar sinal fraco)** ou **Nunca pausar aqui**. O mais rigoroso vence onde se
   sobrepõem, e uma definição por zona só pode alguma vez ser mais folgada do que a sua global.
-- **Ignorar junto à estação:** uma estação numa garagem ou barracão é um ponto morto permanente; pode dizer à
-  proteção para deixar o robô em paz dentro de uma distância definida dela, para que deixe de ficar preso no
+- **Ignorar perto da estação:** uma estação numa garagem ou barracão é um ponto morto permanente; pode dizer à
+  proteção para deixar o robô em paz dentro de uma distância definida dela (até 15 m), para que deixe de ficar preso no
   único sítio de onde tem de conseguir sair.
 
 Ambas se definem no 📡 **Calor da ligação ⚙️** do mapa — consulte
@@ -215,7 +215,7 @@ preso algures no quintal.
 ## O próprio «regressar à estação num erro» do robô 🏠
 
 O seu robô tem a sua **própria** definição que o manda para casa no momento em que embate em qualquer erro. É a mesma
-definição da aplicação oficial Lymow, e o Toolkit agora mostra-a e define-a (**Definições → Segurança**)
+definição da aplicação oficial Lymow, e o Toolkit agora mostra-a e define-a (**Definições → Avisos e erros**)
 para que as duas nunca possam discordar.
 
 **Sobrepõe-se à retoma automática, e vence sempre.** O robô age em segundos após um erro, enquanto
@@ -236,25 +236,25 @@ De qualquer forma, o Toolkit regista a passagem de controlo no registo de evento
 **Se depois manda o robô sair de novo é decisão sua, não do Toolkit.** A partir da v1.46.2, um
 corte por terminar só é retomado depois de carregar quando **Recarregar e retomar** está ligado
 (**Definições → Recarregar e retomar**, guardado no robô) — sai ao **seu** nível de «Retomar após
-carregar até» e, a partir da v2.7.4, só entre a Hora de início e a Hora de fim do robô, tal como o próprio robô.
+carregar até» e, com **Não incomodar** ligado, só entre a Hora de início e a Hora de fim do robô, tal como o próprio robô.
 Com essa definição desligada, o corte fica estacionado até que o retome você mesmo.
 
-**Acoplar é uma instrução.** Se mandar o robô para casa com o botão Acoplar, ele fica em casa mesmo
+**Acoplar é uma instrução.** Se mandar o robô para casa com o botão Estação, ele fica em casa mesmo
 com o Recarregar e retomar ligado — a partir da v2.7.4 também depois de o Toolkit reiniciar ou ser atualizado, e um código
 de falha na estação nunca é «limpo e retomado» para o tirar de lá. Só **Retomar**, ou iniciar um novo corte, o manda sair
 de novo. Quando outro Toolkit ou aplicação continua a usar a mesma conta Lymow, o Toolkit não reinicia nada por si próprio
 até isso terminar (uma faixa de aviso indica-o). Antes da v1.46.2 o Toolkit podia mandá-lo sair por si próprio depois de carregar — incluindo
 quando o tinha acoplado de propósito, para o pôr fora da chuva.
 
-## 📡 Sinal RTK fraco (#15)
+## 📡 Sinal RTK fraco (E#15)
 
 Um sinal RTK fraco é uma **condição, não um evento pontual**. Limpar a falha enquanto o sinal ainda está
 fraco simplesmente volta a levantá-la, por isso a partir da v1.46.2 a recuperação **espera que a posição volte e se mantenha**
 antes de limpar. As tentativas retidas durante a espera **não contam para o seu limite de tentativas**, por isso um
 robô que perde a posição debaixo de uma árvore durante alguns minutos não é dado como perdido ao fim de três tentativas.
 
-O seu interruptor e a contagem de tentativas ficam com os outros controlos RTK, em **Calor de precisão** no Mapa — e não
-na lista de Avisos e erros.
+Desde a v1.55.0, o seu interruptor e a contagem de tentativas são uma linha normal, **Sinal RTK fraco (E#15)**, em **RTK e posicionamento**
+em **Definições → Avisos e erros**.
 
 ## 🚫 Cancelar cortes não iniciados pelo Toolkit *(v2.8.1)*
 
@@ -297,12 +297,12 @@ O **⬇️ Transferir (.txt)** nesse registo é o que deve anexar a um relatóri
 
 | Proteção | Sugerido |
 |---|---|
-| Limpeza automática do encravamento do para-choques (E44) | **Ligado** — é quase sempre um falso alarme |
+| Linha **Para-choques encravado (E#44)** | **Ligado** (a predefinição) — é quase sempre um falso alarme |
 | Reinícios de falha | Agora tudo reinicia por predefinição — desligue as falhas que prefere ver você mesmo, e mantenha as **Tentativas** globais modestas (um punhado, não dezenas) |
-| Resistência das lâminas | **Ligado** |
+| Resistência das lâminas (**Parar o robô quando surge uma falha a meio do corte** / **…quando encontra resistência**) | **Ligado** |
 | Proteção de precisão RTK | **Ligada**, folgada globalmente, rigorosa em zonas junto a estradas ou desníveis |
 | Proteção da ligação RTK | **Ligada** se alguma vez teve o robô a ficar offline a meio de um corte — depois isente os pontos mortos específicos que confirmou no mapa de calor da ligação |
-| Bateria fraca → estação | **Ligado** |
+| Linha **Bateria fraca (E#31)** — regressar à estação | **Ligado** |
 | Levantar a plataforma para desprender | **Ligado** se corta relva alta ou terreno irregular — 2 tentativas, regresso a 90 s |
 
 Comece conservador e depois olhe para o **Registo de eventos** ao fim de uma semana. Se uma proteção está a

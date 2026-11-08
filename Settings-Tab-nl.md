@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Settings-Tab) · **🇳🇱 Nederlands** · [🇩🇪 Deutsch](Settings-Tab-de) · [🇫🇷 Français](Settings-Tab-fr) · [🇪🇸 Español](Settings-Tab-es) · [🇩🇰 Dansk](Settings-Tab-da) · [🇫🇮 Suomi](Settings-Tab-fi) · [🇸🇪 Svenska](Settings-Tab-sv) · [🇨🇿 Čeština](Settings-Tab-cs) · [🇸🇰 Slovenčina](Settings-Tab-sk) · [🇭🇺 Magyar](Settings-Tab-hu) · [🇪🇪 Eesti](Settings-Tab-et) · [🇱🇻 Latviešu](Settings-Tab-lv) · [🇱🇹 Lietuvių](Settings-Tab-lt) · [🇮🇹 Italiano](Settings-Tab-it) · [🇵🇹 Português](Settings-Tab-pt)
+🌐 [🇬🇧 English](Settings-Tab) · **🇳🇱 Nederlands** · [🇩🇪 Deutsch](Settings-Tab-de) · [🇫🇷 Français](Settings-Tab-fr) · [🇪🇸 Español](Settings-Tab-es) · [🇩🇰 Dansk](Settings-Tab-da) · [🇫🇮 Suomi](Settings-Tab-fi) · [🇸🇪 Svenska](Settings-Tab-sv) · [🇨🇿 Čeština](Settings-Tab-cs) · [🇸🇰 Slovenčina](Settings-Tab-sk) · [🇭🇺 Magyar](Settings-Tab-hu) · [🇪🇪 Eesti](Settings-Tab-et) · [🇱🇻 Latviešu](Settings-Tab-lv) · [🇱🇹 Lietuvių](Settings-Tab-lt) · [🇮🇹 Italiano](Settings-Tab-it) · [🇵🇹 Português](Settings-Tab-pt) · [🇨🇳 简体中文](Settings-Tab-zh) · [🇵🇱 Polski](Settings-Tab-pl) · [🇭🇷 Hrvatski](Settings-Tab-hr) · [🇸🇮 Slovenščina](Settings-Tab-sl) · [🇳🇴 Norsk bokmål](Settings-Tab-nb) · [🇲🇾 Bahasa Melayu](Settings-Tab-ms) · [🇮🇳 தமிழ்](Settings-Tab-ta)
 
 # ⚙️ Tabblad Instellingen
 
@@ -81,7 +81,7 @@ andere installatie (de Home Assistant-add-on, een andere computer) houdt zijn ei
 ## 💾 Kaarten — back-up & herstel ✅
 
 Maak een back-up van je huidige kaart, geef je back-ups een **naam**, **herstel** een opgeslagen kaart en **kopieer een kaart
-tussen twee maaiers** die hetzelfde RTK-basisstation delen. Back-ups zijn cloudherstelpunten, dus je kunt
+tussen twee maaiers** die hetzelfde RTK-basisstation delen (toon de back-ups van de andere maaier en herstel er een). Back-ups zijn cloudherstelpunten, dus je kunt
 ze herstellen op dezelfde maaier of op een andere die je bezit.
 
 👉 **[Kaarten, zones en back-ups](Maps-Zones-and-Backups-nl)**
@@ -114,18 +114,18 @@ een eigen uitlijning van de satellietfoto: druk bij elk basisstation één keer 
 
 ## 📷 Camera — signaalniveaus 🧰
 
-Als de livecamera haar beeld verliest, verbindt ze vanzelf opnieuw, en Auto schakelt zelf tussen wifi en 4G. De niveaus die beide sturen stelt u hier in, **per maaier**, en ze worden op de Toolkit zelf opgeslagen, zodat elke browser en elk apparaat waarop u zich aanmeldt dezelfde niveaus gebruikt en een update ze bewaart. De standaardwaarden zijn precies wat de Toolkit deed voordat deze regelaars bestonden.
+Als de livecamera haar beeld verliest, verbindt ze vanzelf opnieuw, en Auto schakelt zelf tussen wifi en 4G. De niveaus die beide sturen stel je hier in, **per maaier**, en ze worden op de Toolkit zelf opgeslagen, zodat elke browser en elk apparaat waarop je je aanmeldt dezelfde niveaus gebruikt en een update ze bewaart. De standaardwaarden zijn precies wat de Toolkit deed voordat deze regelaars bestonden.
 
-- **Alleen WiFi — opnieuw verbinden als het WiFi-signaal minstens** (standaard -70 dBm). Verlaag het richting -95 dBm als uw maaier in een deel van de tuin met een zwak signaal werkt en de camera daar nooit vanzelf terugkwam.
+- **Alleen WiFi — opnieuw verbinden als het WiFi-signaal minstens** (standaard -70 dBm). Verlaag het richting -95 dBm als je maaier in een deel van de tuin met een zwak signaal werkt en de camera daar nooit vanzelf terugkwam.
 - **Wacht op een minimum 4G-signaal vóór elke 4G-poging** (standaard uit: een verloren 4G-beeld wordt elke 5 seconden opnieuw geprobeerd). Zet het aan om elke poging te laten wachten op het 4G-niveau van de schuifregelaar die verschijnt.
 - **Auto — WiFi verlaten voor 4G op**: **Verloren beelden** (standaard, 5 per seconde ten opzichte van de normale snelheid van het beeld) of **WiFi-signaal (dBm)**. Elke keuze toont zijn eigen schuifregelaar. Een beeld onder 3 beelden per seconde is altijd een reden om te schakelen.
 - **Auto — terug naar WiFi als het WiFi-signaal minstens** (standaard -70 dBm). Het blijft altijd minstens 5 dBm boven het verlaatniveau, zodat Auto niet heen en weer kan springen; de Toolkit zegt het wanneer hij er een verplaatst om de afstand te bewaren.
 
-Een live regel boven de regelaars toont het huidige wifi- en 4G-signaal van de maaier en, zolang een Auto-wifi-beeld loopt, zijn beeldsnelheid en verloren beelden, zodat u een niveau kiest met het echte getal voor u. **Standaardwaarden herstellen** zet één maaier terug naar het gedrag van vóór 2.1.5. dBm is signaalsterkte: dichter bij 0 is sterker, -65 dBm sterk, -95 dBm heel zwak.
+Een live regel boven de regelaars toont het huidige wifi- en 4G-signaal van de maaier en, zolang een Auto-wifi-beeld loopt, zijn beeldsnelheid en verloren beelden, zodat je een niveau kiest met het echte getal voor je. **Standaardwaarden herstellen** zet één maaier terug naar het gedrag van vóór 2.1.5. dBm is signaalsterkte: dichter bij 0 is sterker, -65 dBm sterk, -95 dBm heel zwak.
 
 ## 🌍 Account ✅
 
-Log in vanuit **elke regio** — VS, Europa, Sydney, Hongkong, Singapore — en er zit een knop **Uitloggen**
+Log in vanuit **elke regio** — **VS Oost (Ohio) — Amerika**, **Europa (Ierland)**, **Azië en Stille Oceaan (Sydney)**, **Azië en Stille Oceaan (Hongkong)**, **Azië en Stille Oceaan (Singapore)** — en er zit een knop **Uitloggen**
 in de kop: **Uitloggen op dit apparaat** om van regio of account te wisselen, of **Uitloggen op alle apparaten**
 *(v2.8.0)* om in één keer elke sessie op je Lymow-account te beëindigen — de officiële app op elke telefoon, elke
 Toolkit en elke Home Assistant-add-on. Daarna logt iedereen opnieuw in met je wachtwoord. Als je maaier niet in de lijst verschijnt, is de
@@ -136,7 +136,7 @@ regio bijna altijd de oorzaak. Zie **[Eerste keer starten en inloggen](First-Run
 De sectie **Verlichting** (vóór v2.7.2 *Nachtlampjes* genoemd) bestuurt twee aparte lampen op de
 maaier: de **koplamp** waarmee hij 's nachts rijdt, en de rode/groene **indicator-LED's** op zijn behuizing.
 
-### 🌙 's Nachts rijden
+### 🌙 's Nachts rijden met verlichting
 
 Dit is de eigen **Headlight Mode** (koplampmodus) van de maaier (dezelfde instelling als in de Lymow-app), vanaf hier ingesteld.
 De Toolkit schrijft het venster **naar de maaier**, controleert of de maaier het heeft overgenomen, en de maaier voert het
@@ -171,8 +171,8 @@ Een **handmatige** tik op de koplamp schakelt hem meteen, op de camera of het **
 De rode en groene **status-LED's op de behuizing** van de maaier — wat de Lymow-app **Vehicle LED** noemt. De
 schakelaar zet ze **aan of uit** en toont altijd de toestand die de maaier zelf meldt, dus een wijziging hier is
 ook in de officiële app te zien. Uit houdt ze donker; aan laat ze branden. Gebruik **Indicator-LED's meenemen**
-onder *'s Nachts rijden* (hierboven) als u ze alleen tijdens uw nachtlampuren wilt laten branden. In de
-**Vlootmodus** kiest u de maaier via de keuzelijst van de sectie — elke maaier heeft zijn eigen LED's.
+onder *'s Nachts rijden met verlichting* (hierboven) als je ze alleen tijdens je nachtlampuren wilt laten branden. In de
+**Vlootmodus** kies je de maaier via de keuzelijst van de sectie — elke maaier heeft zijn eigen LED's.
 
 ## 🕐 Tijdzone 🧰
 
@@ -222,9 +222,8 @@ toe of Automatisch opladen & hervatten nu aan- of uitstaat (de officiële app do
 - **Terug naar het laadstation bij** / **Hervatten na opladen tot** — 5–95% in stappen van 5%; hervatten ligt altijd boven terugkeren.
 - **Uren** *(v2.12.0)* — **Vaste tijden** = de Starttijd en Eindtijd zoals jij ze instelt. **Zon & dauw (automatisch)** = de
   Toolkit berekent de uren elke dag uit de positie van de maaier en schrijft ze naar de maaier, zodat ze ook gelden als de
-  Toolkit gesloten is. **Beginnen met maaien**: een ingesteld aantal **Minuten na zonsopgang**, of **Wanneer de dauw is opgedroogd** volgens de
-  weersverwachting. **Stoppen met maaien**: **Bij zonsondergang** (min **Minuten vóór zonsondergang**), of **Wanneer er dauw valt** volgens de
-  verwachting — wat op een droge avond ruim na het donker kan zijn. Een verwachtingskeuze vraagt je eerst om akkoord te gaan met het delen van de
+  Toolkit gesloten is. **Beginnen met maaien**: een ingesteld aantal **Minuten na zonsopgang**, of **Wanneer de dauw is opgedroogd (weersverwachting)**. **Stoppen met maaien**: **Bij zonsondergang** (min **Minuten vóór zonsondergang**), of **Wanneer er dauw valt (weersverwachting)**
+  — wat op een droge avond ruim na het donker kan zijn. Een verwachtingskeuze vraagt je eerst om akkoord te gaan met het delen van de
   **omgeving** van je maaier (zijn positie afgerond op ongeveer 11 km, nooit de exacte plek) met de gratis weerdienst
   Open-Meteo; de verwachting wordt pas opgevraagd nadat je akkoord bent gegaan, elke 3 uur en elke dag, en **Delen stoppen** beëindigt het. Als
   de verwachting die dag niet beschikbaar is, volgen de uren zonsopgang + jouw minuten en zonsondergang, en zegt de statusregel dat.
@@ -237,9 +236,9 @@ de maaier na het opladen weer naar buiten stuurt. Zien de tijden er in de Lymow-
 
 ## 🌐 Taal 🧰
 
-**Toolkit weergeven in** een van 17 talen: Engels (VS), Engels (VK), Nederlands, Duits, Frans,
-Spaans, Deens, Fins, Zweeds, Tsjechisch, Slowaaks, Hongaars, Ests, Lets, Litouws, Italiaans
-en Portugees. Elk tabblad, elke hulp-hover, elke melding en de wikilinks volgen die keuze, en datums en tijden worden
+**Toolkit weergeven in** een van 24 talen: Engels (VS), Engels (VK), Nederlands, Duits, Frans,
+Spaans, Deens, Fins, Zweeds, Tsjechisch, Slowaaks, Hongaars, Ests, Lets, Litouws, Italiaans,
+Portugees, Vereenvoudigd Chinees, Pools, Kroatisch, Sloveens, Noors, Maleis en Tamil. Elk tabblad, elke hulp-hover, elke melding en de wikilinks volgen die keuze, en datums en tijden worden
 geschreven zoals jouw taal dat doet.
 
 De keuze wordt **op de server opgeslagen**, dus hij geldt voor de hele installatie — elke
@@ -264,9 +263,9 @@ met de officiële app.
 | **Maaien in de regen** | Of de maaier in de regen maait. Staat dit uit en wordt er regen gedetecteerd, dan gaat de maaier terug naar het laadstation en krijg je een melding — en een schema dat tijdens regen afgaat, start geen maaibeurt. |
 | **Parkeerrem bij opladen** | Een parkeerrem voor het laadstation: **Aan** blokkeert de wielen van de maaier terwijl hij oplaadt, zodat hij niet van de laadcontacten kan rollen of worden geduwd. **Uit** laat ze vrij. *(Heette "Laadvergrendeling" vóór v1.48.1.)* |
 | **Route terug naar het laadstation** | De weg naar huis. **Directe route** rijdt rechtstreeks over het gazon terug; **Rand volgen** gaat in plaats daarvan langs de rand van de zone — langer, maar hij blijft bij de grens. *(Nieuw in v1.48.1.)* |
-| **Onkruid & jonge boompjes negeren tijdens het rijden** | De schakelaar uit de officiële app *(v2.12.0)*: met Slim obstakels ontwijken aan laat **Aan** de maaier door onkruid en dunne jonge boompjes heen rijden in plaats van eromheen te sturen; **Uit** behandelt ze als obstakels. Opgeslagen op de maaier; alleen getoond zolang obstakels ontwijken op Slim staat. |
+| **Onkruid & jonge boompjes negeren tijdens het rijden** | De schakelaar uit de officiële app *(v2.12.0)*: met Slim obstakels ontwijken aan laat **Aan** de maaier over onkruid en jonge boompjes heen rijden terwijl hij met de messen uit onderweg is (naar een andere zone of terug naar het laadstation), in plaats van eromheen te sturen; **Uit** stuurt eromheen. Opgeslagen op de maaier; alleen te gebruiken zolang obstakels ontwijken op Slim staat, en de maaier moet stilstaan om het te wijzigen. |
 
-Alle drie worden **op de maaier** opgeslagen, dus ze gelden ook voor geplande maaibeurten en voor maaibeurten die vanuit de
+Alle vier worden **op de maaier** opgeslagen, dus ze gelden ook voor geplande maaibeurten en voor maaibeurten die vanuit de
 officiële app worden gestart. Als je er een verandert, leest de Toolkit hem terug van de maaier en meldt hij pas
 dat hij is opgeslagen zodra de maaier het bevestigt.
 
@@ -327,48 +326,25 @@ op de kaart, waar je de zones kunt zien en selecteren.
 
 👉 **[RTK- en verbindingskaarten](RTK-and-Link-Heat-Maps-nl)**
 
-## 🔑 Dashboardwachtwoord
+## 🔑 Dashboardwachtwoord — niet in Instellingen
 
 Het wachtwoord dat de webpagina zelf beschermt — los van je Lymow-account. Het is wat
 voorkomt dat iemand anders op je netwerk (of op internet, als je de externe link hebt ingeschakeld) je maaier
 kan besturen. Kies een sterk wachtwoord.
 
-## 🔔 Updates ✅
+Er is geen wachtwoordinstelling in Instellingen. Je stelt het in op het eerste scherm van de Toolkit (**Maak een
+app-wachtwoord**, minstens 4 tekens). Om het te wijzigen gebruik je **Wachtwoord vergeten?** op het ontgrendelscherm: dat wist
+het wachtwoord zodat je een nieuw kunt instellen, en voor de veiligheid logt het de Toolkit ook uit bij je Lymow-account,
+dus daarna log je opnieuw in bij Lymow — tot je dat doet, stoppen geplande maaibeurten en de veiligheidsbewakingen. Je
+kaarten, back-ups en instellingen blijven bewaard. Zie **[Eerste keer starten en inloggen](First-Run-and-Sign-In-nl)**.
 
-Nieuw in **v1.44.0**. Laat je weten wanneer er een nieuwe versie uit is en kan die op Windows, macOS en Linux
-voor je installeren.
+Een tweede slot voor hetzelfde scherm, **Tweestapsverificatie**, staat in de sectie **Beveiliging** —
+zie **[Tweestapsverificatie](Two-Factor-Authentication-nl)**.
 
-| Instelling | Wat hij doet |
-|---|---|
-| **Controleren op updates** | Nu meteen kijken in plaats van op de volgende geplande controle te wachten |
-| **Hoe vaak** | Uren, dagen, wekelijks, maandelijks — of nooit |
-| **Updates automatisch installeren** | Standaard uit. Installeert op het tijdstip dat je hieronder instelt |
-| **Installeren om** | Tijdstip voor automatische installaties — kies er een waarop de maaier normaal op het laadstation staat |
-| **Versie om naar terug te draaien** | Terug naar een eerdere versie (alleen v1.44.0 en nieuwer) |
+## 🔔 Updates — een eigen tabblad
 
-Hij installeert **nooit terwijl er een maaier bezig is** — als **ook maar één** maaier op het account aan het maaien is, gepauzeerd is,
-naar het laadstation gaat of terugkeert, wacht de update tot ze allemaal in het laadstation staan of inactief zijn, in plaats van de dag over
-te slaan (sinds v2.8.1 elke maaier, niet alleen die op het scherm).
-
-**v2.8.1 zet automatische updates eenmalig aan voor elke installatie** (op het tijdstip dat hier is ingesteld, als elke maaier
-inactief is), met een melding; zet je ze hier uit, dan blijven ze uit. Op Linux en macOS installeert een update de pakketten van de nieuwe
-versie voordat er een bestand wordt vervangen.
-
-**Installeren om** gebruikt je sectie **Tijdzone** hierboven, niet de
-klok van de machine waarop hij draait — een NAS of server staat heel vaak op UTC. Opgelost in v1.45.0.
-
-Op **Docker** en **Home Assistant** kan de Toolkit zichzelf niet vervangen, dus zijn zijn eigen instellingen voor automatisch
-installeren daar verborgen: Docker werk je bij met `docker compose pull` (het tabblad Updates heeft stap-voor-stap-instructies
-**Automatische updates aanzetten** met Watchtower, v2.8.1), en op Home Assistant zet de Toolkit de eigen schakelaars
-**Automatisch bijwerken** en **Watchdog** van Home Assistant voor de add-on aan (v2.8.1) en toont hij beide
-schakelaars hier.
-
-Alleen echte releases worden aangeboden; testbuilds worden nooit aangekondigd. Bij het controleren wordt aan de openbare
-releasepagina van GitHub gevraagd wat de nieuwste versie is — er wordt niets over jou of je maaier verstuurd, en je kunt
-het helemaal uitzetten.
-
-Docker en Home Assistant tonen de melding wel, maar worden op hun eigen manier bijgewerkt — zie
-**[Bijwerken](Updating-nl)**.
+Updates is geen sectie van Instellingen: sinds **v2.7.1** is het een eigen tabblad **Updates**, na Instellingen. Zoeken naar
+updates, automatisch installeren, het installatietijdstip en **Versie om naar terug te draaien** staan daar allemaal — zie **[Bijwerken](Updating-nl)**.
 
 ## Kun je een instelling niet vinden?
 

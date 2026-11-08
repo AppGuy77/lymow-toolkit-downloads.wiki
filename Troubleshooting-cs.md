@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Troubleshooting) · [🇳🇱 Nederlands](Troubleshooting-nl) · [🇩🇪 Deutsch](Troubleshooting-de) · [🇫🇷 Français](Troubleshooting-fr) · [🇪🇸 Español](Troubleshooting-es) · [🇩🇰 Dansk](Troubleshooting-da) · [🇫🇮 Suomi](Troubleshooting-fi) · [🇸🇪 Svenska](Troubleshooting-sv) · **🇨🇿 Čeština** · [🇸🇰 Slovenčina](Troubleshooting-sk) · [🇭🇺 Magyar](Troubleshooting-hu) · [🇪🇪 Eesti](Troubleshooting-et) · [🇱🇻 Latviešu](Troubleshooting-lv) · [🇱🇹 Lietuvių](Troubleshooting-lt) · [🇮🇹 Italiano](Troubleshooting-it) · [🇵🇹 Português](Troubleshooting-pt)
+🌐 [🇬🇧 English](Troubleshooting) · [🇳🇱 Nederlands](Troubleshooting-nl) · [🇩🇪 Deutsch](Troubleshooting-de) · [🇫🇷 Français](Troubleshooting-fr) · [🇪🇸 Español](Troubleshooting-es) · [🇩🇰 Dansk](Troubleshooting-da) · [🇫🇮 Suomi](Troubleshooting-fi) · [🇸🇪 Svenska](Troubleshooting-sv) · **🇨🇿 Čeština** · [🇸🇰 Slovenčina](Troubleshooting-sk) · [🇭🇺 Magyar](Troubleshooting-hu) · [🇪🇪 Eesti](Troubleshooting-et) · [🇱🇻 Latviešu](Troubleshooting-lv) · [🇱🇹 Lietuvių](Troubleshooting-lt) · [🇮🇹 Italiano](Troubleshooting-it) · [🇵🇹 Português](Troubleshooting-pt) · [🇨🇳 简体中文](Troubleshooting-zh) · [🇵🇱 Polski](Troubleshooting-pl) · [🇭🇷 Hrvatski](Troubleshooting-hr) · [🇸🇮 Slovenščina](Troubleshooting-sl) · [🇳🇴 Norsk bokmål](Troubleshooting-nb) · [🇲🇾 Bahasa Melayu](Troubleshooting-ms) · [🇮🇳 தமிழ்](Troubleshooting-ta)
 
 # Řešení potíží
 
@@ -97,7 +97,7 @@ Docker Desktop na macOS/Windows používá `docker-compose.desktop.yml`. Viz
 
 **Moje sekačka se nezobrazuje v seznamu.**
 V devíti případech z deseti jde o **špatnou oblast**. Použijte **Odhlásit se** → **Odhlásit se z tohoto zařízení** v záhlaví a poté se přihlaste
-znovu s volbou **USA**, **Evropa**, **Sydney**, **Hongkong** nebo **Singapur** — podle toho, kde byl váš účet Lymow
+znovu s volbou **USA – východ (Ohio) — Amerika**, **Evropa (Irsko)**, **Asie a Tichomoří (Sydney)**, **Asie a Tichomoří (Hongkong)** nebo **Asie a Tichomoří (Singapur)** — podle toho, kde byl váš účet Lymow
 vytvořen.
 
 **Přihlášení přes Google nebo Apple se nedokončí.**
@@ -134,7 +134,7 @@ jako přepnutí světla krátký výpadek přečkají, místo aby selhaly.
 **Řešení:** provozujte **jednu** instanci Toolkitu a oficiální aplikaci Lymow zavírejte, když ji
 zrovna aktivně nepoužíváte.
 
-Záhlaví také rozlišuje **„znovu se připojuje…“** od zdravého nečinného spojení, takže
+Záhlaví také rozlišuje **„znovu se připojuje k sekačce…“** od zdravého nečinného spojení, takže
 poznáte rozdíl mezi skutečným problémem a pouhým klidem.
 
 ---
@@ -180,26 +180,25 @@ the mower“ se vším, co zóna skutečně použije.
    Když se to stane, s vaší sekačkou ani s Toolkitem není nic v nepořádku: **4G funguje dál**, protože
    jde ven přes cloud místo přes vaši vlastní síť.
 
-2c. **SLABÝ signál Wi-Fi je jiný problém.** Pokud Toolkit hlásí *„Wi-Fi signal too weak for
-   video“* s hodnotou **-75 dBm** nebo nižší, žádné nastavení routeru nepomůže — vlastní Wi-Fi
+2c. **SLABÝ signál Wi-Fi je jiný problém.** Pokud Toolkit hlásí *„Slabá WiFi (… dBm)“* s hodnotou **-75 dBm** nebo nižší, žádné nastavení routeru nepomůže — vlastní Wi-Fi
    sekačky je z místa, kde stojí, příliš slabá na přenos videa. Přesuňte sekačku blíž, přidejte
    přístupový bod / opakovač poblíž trávníku, nebo použijte pro kameru 4G. (Telemetrie a příkazy jsou
    drobné a slabé spojení přežijí dlouho poté, co video přestane fungovat.)
-3. **Vynucení.** Ovládací prvek **Spojení kamery** (Auto / Wi-Fi / 4G) vám umožní vybrat. Pokud vaše
+3. **Vynucení.** Ovládací prvek **Spojení kamery** (Auto / WiFi / 4G) vám umožní vybrat. Pokud vaše
    sekačka běží vždy jen na mobilní síti, nastavte **4G**. Volba platí pro každou sekačku zvlášť a je společná
    pro záložku Ovládání, kameru Přehledu i mřížku, na každém zařízení, ze kterého se přihlásíte.
 3b. **Odmítnutý obraz řekne proč.** Když Toolkit WiFi obraz nezobrazí, stav uvede důvod — například že sekačka
    ještě nenahlásila svou vlastní adresu a záznam v cloudu pro ni je adresou jiné sekačky — a zkusí to znovu sám,
    jakmile sekačka odpoví. Obecná rada „stejná síť / multicast“ se objeví jen tehdy, když neodpovědělo vůbec nic.
-3c. **„Přes Toolkit“ je relé** (v2.1.8). Mimo domov, přes Home Assistant nebo Nabu Casa a také tehdy, když se
+3c. **„WiFi přes Toolkit“ je relé** (v2.1.8). Mimo domov, přes Home Assistant nebo Nabu Casa a také tehdy, když se
    přímé spojení nepodařilo navázat, si Toolkit vyzvedne obraz z kamery přes vaši domácí síť a přepošle vám ho.
-   Pokud stav hlásí *„WiFi přes Toolkit odmítnuto: …“*, slova za dvojtečkou jsou vlastní důvod Toolkitu —
+   Pokud je odmítnuto, stav ukáže vlastní důvod Toolkitu —
    například zaplněný datový disk (Toolkit uvede, kolik na něm zbývá místa). Když iPhone ukazuje **„Klepnutím
    spustíte živý obraz“**, automatické přehrávání zablokoval sám telefon (režim nízké spotřeby): klepněte na něj.
    Počítač s Windows, iPhone nebo iPad na běžné stránce `http://` dekóduje relé vlastním dekodérem Toolkitu
    přímo ve stránce *(v2.9)*, přes stejné spojení jako stránka — není potřeba otevírat žádný další port.
 4. **Na 4G to jednou samo zopakuje** a poté jasně řekne, že se nepodařilo spustit, místo aby se
-   točilo donekonečna. Přenos, který vypadne uprostřed streamu, hlásí **„spojení ztraceno“**.
+   točilo donekonečna. Přenos, který vypadne uprostřed streamu, hlásí **„Spojení ztraceno · čeká se…“**.
 5. **Na macOS nebo Linuxu před verzí v1.44.0 Wi-Fi kamera nikdy vůbec nefungovala.** Nebyla nainstalována
    potřebná součást (ffmpeg), takže při každé relaci tiše spadla na **4G — mobilní data**.
    Aktualizace to opravuje — a od v1.50.2 se ffmpeg nepoužívá vůbec: Wi-Fi kamera běží na
@@ -235,9 +234,9 @@ a přepínač **Vzdálený přístup** (vedle tlačítka QR) musí být zapnutý
 
 ---
 
-## 🔁 Značka u Přístupu mimo domov neustále přeskakuje mezi Spouští se a Služba neběží
+## 🔁 Značka u Vzdáleného přístupu neustále přeskakuje mezi Spouští se a Služba neběží
 
-Značka vedle přepínače **Přístup mimo domov** každých pár sekund přeskakuje mezi ⌛ Spouští se a ❌ Služba neběží — a přesto se adresa mower-xxxx na vašem telefonu stále otevře.
+Značka vedle přepínače **Vzdálený přístup** každých pár sekund přeskakuje mezi ⌛ Spouští se a ❌ Služba neběží — a přesto se adresa mower-xxxx na vašem telefonu stále otevře.
 
 Před verzí **v2.7.0** si relay uchovával jen jeden klíč na účet Lymow. Se dvěma Toolkity přihlášenými ke stejnému
 účtu — doplněk Home Assistant a PC, nebo nové PC, zatímco to staré ještě běží — vyhazoval každý z nich ten druhý
@@ -316,7 +315,7 @@ neobarví nic. Je to záměr: příliš optimistická zelená je horší než za
 
 **Neustále se pozastavuje na jednom místě.** To místo vám říká něco skutečného — podívejte se na něj v
 **[Teplotní mapě spojení a Teplotní mapě přesnosti](RTK-and-Link-Heat-Maps-cs)**. Pokud tam sekačka na kameru
-opravdu jede dobře, nastavte pro tu zónu nebo průchod **Jen při úplném výpadku** nebo **Zde nikdy
+opravdu jede dobře, nastavte pro tu zónu nebo průchod **Jen při úplném výpadku (ignorovat slabý)** nebo **Zde nikdy
 nepozastavovat** (pojistka spojení), nebo jí dejte volnější limit přesnosti. Nastavte to pro *to místo*, ne globálně.
 
 **Pozastaví se hned při startu sekání, i když je nastaveno „Přeskočit u stanice“.** Opraveno ve v1.41. Dvě
@@ -326,7 +325,7 @@ po restartu stále platí.
 
 **Neopustí stanici.** Pokud stanice stojí v garáži, stodole nebo těsně u domu, fix i
 rádiové spojení jsou právě tam špatné. Zvyšte **Přeskočit u stanice** — obě pojistky ho mají,
-až do 100 m.
+až do 15 m.
 
 **Pár sekund po odjezdu z nabíjecí stanice se pozastavila s „Jen GPS“ na obrazovce a oficiální aplikace hlásila Fixed.** Před v2.2.2 hlídač přesnosti posuzoval jen příznak polohování sekačky a ten příznak ukazuje Jen GPS 5 až 30 sekund po každém odjezdu, zatímco RTK přijímač zůstává na Fixed s centimetrovou přesností. Od v2.2.2 verdikt vychází z obou údajů, takže aktualizujte. Pokud se to děje dál, otevřete RTK logy: řádek s **Kval. fixu** 1 a **RTK** 2 je právě ten výpadek, za který se přijímač zaručil; řádek s **Fix** 0 nebo 1 a **RTK** 0 je skutečná ztráta fixu na tom místě.
 
@@ -345,7 +344,7 @@ manévr, který by sekačka sama dokončila — a při vypnutém automatickém p
 bez kódu poruchy (tedy bez upozornění v aplikaci). Místa se špatným RTK to zhoršují: sekačka tam více
 uhýbá a prokluzuje. Od v2.2.3 dává pravidlo sekačce nejprve **30 sekund**, aby se uvolnila sama, jako to dělá oficiální
 aplikace. Aktualizujte a pak otevřete protokol událostí: každý řádek **Sekání pozastaveno** (🟡) říká, **kdo ho pozastavil**
-— Toolkit (a které pravidlo, hlídač nebo tlačítko), nebo „bez pokynu z Toolkitu“, což znamená, že se
+— Toolkit (a které pravidlo, hlídač nebo tlačítko), nebo „BEZ pokynu z Toolkitu“, což znamená, že se
 sekačka pozastavila sama nebo to udělala jiná aplikace. Od v2.8.0 totéž říká i každé spuštění (🟢) a obnovení (🟣). Tento řádek je první, co si u každé
 nečekané pauzy přečíst.
 
@@ -354,12 +353,12 @@ nečekané pauzy přečíst.
 Opraveno ve v1.41. Opuštění ručního ovládání dříve sekání zrušilo a zahodilo jeho průběh. Nyní
 sekání místo toho **pozastaví**, takže stisknete **Pokračovat** a pokračuje dál.
 
-Od v2.2.3 k této pauze dochází jen tehdy, když sekačka skutečně byla dálkově ovládána. Akce zastavit, dokovat a zrušit z Home Assistantu také pro jistotu vyvedou sekačku z režimu dálkového ovládání, a před v2.2.3 tento krok pozastavil sekačku, která prostě jen sekala. Protokol událostí říká buď **Dálkové ovládání opuštěno — sekání pozastaveno**, nebo **Dálkové ovládání opuštěno — sekání nebylo pozastaveno**.
+Od v2.2.3 k této pauze dochází jen tehdy, když sekačka skutečně byla dálkově ovládána. Akce zastavit, dokovat a zrušit z Home Assistantu také pro jistotu vyvedou sekačku z režimu dálkového ovládání, a před v2.2.3 tento krok pozastavil sekačku, která prostě jen sekala. Protokol událostí říká buď **Dálkové ovládání opuštěno — sekání pozastaveno (ne zrušeno), stiskněte Pokračovat**, nebo **Dálkové ovládání opuštěno — sekání nebylo pozastaveno**.
 
 **Od verze v2.8.2** vyvede sekačku z dálkového ovládání jen opuštění **karty Ovládání** — přecházení mezi
 ostatními kartami už ne, takže sekačku, kterou někdo řídí z oficiální aplikace, Toolkit nechá být. Sekačka,
 kterou Toolkit uvedl do dálkového ovládání a která pak zůstala opuštěná (stránka se zavřela, telefon se zamkl,
-síť vypadla), je z něj asi po minutě vyvedena: **Dálkové ovládání opuštěno — sekačku nic neřídilo ani nesledovalo její kameru**,
+síť vypadla), je z něj asi po minutě vyvedena: **Dálkové ovládání opuštěno — sekačku nic neřídilo ani nesledovalo její kameru (stránka, která ji ovládala, už není otevřená)**,
 a probíhající sekání se pozastaví, nikdy nezruší.
 
 ## 🔒 „Update check failed — certificate verify failed“
@@ -395,7 +394,7 @@ Pokud soubor nelze přečíst, Toolkit to oznámí, místo aby ho tiše ignorova
   **Vybrané zóny** (jen tyto zóny) nebo **Všechny zóny** (každá zóna). Pokud se nastavení zdánlivě „vrací“,
   možná se díváte na jinou zónu, než jste uložili. Viz **[Nastavení sekání](Cutting-Settings-Explained-cs)**.
 - **Nastavení jednotlivých zón jsou uložena v sekačce**, takže platí bez ohledu na to, zda Toolkit
-  běží. **Sken konfigurace mapy** (Nastavení → Pokročilé) vypíše pro každou zónu, co si sama ukládá
+  běží. **Skenovat konfiguraci mapy (rozestup drah atd.)** (Pokročilá data → Sken polí firmwaru) vypíše pro každou zónu, co si sama ukládá
   a s čím bude sekat.
 - Každý zápis do mapy se **zpětně načte a ověří**. Pokud se nepoužil, Toolkit vám to řekne,
   místo aby hlásil úspěch.
@@ -404,9 +403,9 @@ Pokud soubor nelze přečíst, Toolkit to oznámí, místo aby ho tiše ignorova
 
 ## 🪟 Windows Defender označil instalátor
 
-Nepodepsaný **`.exe`** může vyvolat falešný poplach (často `Trojan:Script/Wacatac.H!ml`). Jde o
-známou zvláštnost strojového učení, která postihuje nepodepsané instalátory napříč celým oborem. **Použijte `.msi`**
-— přesně proto je výchozí. Viz **[Instalace na Windows](Install-Windows-cs)**.
+Starý nepodepsaný instalátor **`.exe`** mohl vyvolat falešný poplach (často `Trojan:Script/Wacatac.H!ml`), známou
+zvláštnost strojového učení, která postihuje nepodepsané instalátory napříč celým oborem. Soubor `.exe` se už nevydává: stáhněte
+**`.msi`**, který Defender nechává na pokoji. Viz **[Instalace na Windows](Install-Windows-cs)**.
 
 ---
 

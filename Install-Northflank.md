@@ -1,4 +1,4 @@
-🌐 **🇬🇧 English** · [🇳🇱 Nederlands](Install-Northflank-nl) · [🇩🇪 Deutsch](Install-Northflank-de) · [🇫🇷 Français](Install-Northflank-fr) · [🇪🇸 Español](Install-Northflank-es) · [🇩🇰 Dansk](Install-Northflank-da) · [🇫🇮 Suomi](Install-Northflank-fi) · [🇸🇪 Svenska](Install-Northflank-sv) · [🇨🇿 Čeština](Install-Northflank-cs) · [🇸🇰 Slovenčina](Install-Northflank-sk) · [🇭🇺 Magyar](Install-Northflank-hu) · [🇪🇪 Eesti](Install-Northflank-et) · [🇱🇻 Latviešu](Install-Northflank-lv) · [🇱🇹 Lietuvių](Install-Northflank-lt) · [🇮🇹 Italiano](Install-Northflank-it) · [🇵🇹 Português](Install-Northflank-pt)
+🌐 **🇬🇧 English** · [🇳🇱 Nederlands](Install-Northflank-nl) · [🇩🇪 Deutsch](Install-Northflank-de) · [🇫🇷 Français](Install-Northflank-fr) · [🇪🇸 Español](Install-Northflank-es) · [🇩🇰 Dansk](Install-Northflank-da) · [🇫🇮 Suomi](Install-Northflank-fi) · [🇸🇪 Svenska](Install-Northflank-sv) · [🇨🇿 Čeština](Install-Northflank-cs) · [🇸🇰 Slovenčina](Install-Northflank-sk) · [🇭🇺 Magyar](Install-Northflank-hu) · [🇪🇪 Eesti](Install-Northflank-et) · [🇱🇻 Latviešu](Install-Northflank-lv) · [🇱🇹 Lietuvių](Install-Northflank-lt) · [🇮🇹 Italiano](Install-Northflank-it) · [🇵🇹 Português](Install-Northflank-pt) · [🇨🇳 简体中文](Install-Northflank-zh) · [🇵🇱 Polski](Install-Northflank-pl) · [🇭🇷 Hrvatski](Install-Northflank-hr) · [🇸🇮 Slovenščina](Install-Northflank-sl) · [🇳🇴 Norsk bokmål](Install-Northflank-nb) · [🇲🇾 Bahasa Melayu](Install-Northflank-ms) · [🇮🇳 தமிழ்](Install-Northflank-ta)
 
 # Run the Toolkit online (Northflank)
 
@@ -2305,7 +2305,7 @@ could set it — and press **Set password**.
 
 ## F. Your phone
 
-**Step 22.** In the Toolkit press **📱** and scan the QR code with your phone. It is your permanent link.
+**Step 22.** In the Toolkit open **Settings → Phone Access & Notifications**, press **📱 Show phone QR & remote link** and scan the QR code with your phone. It is your permanent link.
 
 **Step 23.** Add it to your home screen: **iPhone** — Share **⬆️** → **Add to Home Screen**; **Android** — **⋮** →
 **Add to Home screen**.

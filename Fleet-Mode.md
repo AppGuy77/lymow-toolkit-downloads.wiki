@@ -1,4 +1,4 @@
-🌐 **🇬🇧 English** · [🇳🇱 Nederlands](Fleet-Mode-nl) · [🇩🇪 Deutsch](Fleet-Mode-de) · [🇫🇷 Français](Fleet-Mode-fr) · [🇪🇸 Español](Fleet-Mode-es) · [🇩🇰 Dansk](Fleet-Mode-da) · [🇫🇮 Suomi](Fleet-Mode-fi) · [🇸🇪 Svenska](Fleet-Mode-sv) · [🇨🇿 Čeština](Fleet-Mode-cs) · [🇸🇰 Slovenčina](Fleet-Mode-sk) · [🇭🇺 Magyar](Fleet-Mode-hu) · [🇪🇪 Eesti](Fleet-Mode-et) · [🇱🇻 Latviešu](Fleet-Mode-lv) · [🇱🇹 Lietuvių](Fleet-Mode-lt) · [🇮🇹 Italiano](Fleet-Mode-it) · [🇵🇹 Português](Fleet-Mode-pt)
+🌐 **🇬🇧 English** · [🇳🇱 Nederlands](Fleet-Mode-nl) · [🇩🇪 Deutsch](Fleet-Mode-de) · [🇫🇷 Français](Fleet-Mode-fr) · [🇪🇸 Español](Fleet-Mode-es) · [🇩🇰 Dansk](Fleet-Mode-da) · [🇫🇮 Suomi](Fleet-Mode-fi) · [🇸🇪 Svenska](Fleet-Mode-sv) · [🇨🇿 Čeština](Fleet-Mode-cs) · [🇸🇰 Slovenčina](Fleet-Mode-sk) · [🇭🇺 Magyar](Fleet-Mode-hu) · [🇪🇪 Eesti](Fleet-Mode-et) · [🇱🇻 Latviešu](Fleet-Mode-lv) · [🇱🇹 Lietuvių](Fleet-Mode-lt) · [🇮🇹 Italiano](Fleet-Mode-it) · [🇵🇹 Português](Fleet-Mode-pt) · [🇨🇳 简体中文](Fleet-Mode-zh) · [🇵🇱 Polski](Fleet-Mode-pl) · [🇭🇷 Hrvatski](Fleet-Mode-hr) · [🇸🇮 Slovenščina](Fleet-Mode-sl) · [🇳🇴 Norsk bokmål](Fleet-Mode-nb) · [🇲🇾 Bahasa Melayu](Fleet-Mode-ms) · [🇮🇳 தமிழ்](Fleet-Mode-ta)
 
 # Fleet Mode
 
@@ -40,7 +40,7 @@ Fault or Remote when a mower is in that state.
 
 The float bar stays. What changes is where a command goes:
 
-- **Start mow:** the Mow button is always on the bar, even while another mower is out mowing or paused, so you
+- **Start mow:** the Start mow button is always on the bar, even while another mower is out mowing or paused, so you
   can send mowers out one at a time. Pick zones on the fleet map — from any mower — and each zone is sent to the
   mower that owns it. Nothing picked = you choose which mowers mow all their zones. Either way the picker offers
   only mowers that can start right now — one that is already mowing, heading to its dock, or holding an
@@ -53,21 +53,21 @@ The float bar stays. What changes is where a command goes:
 - **Multi-pass** in Fleet Mode: pick zones, set the passes, Start — each mower runs its own multi-pass with its
   zones.
 
-Every command the fleet sends is logged in that mower's event log: "Command sent: Clear Fault (fleet picker)".
+Every command the fleet sends is logged in that mower's event log: "🧹 Clear fault sent — by the Fleet picker".
 
 ## Per-mower tabs
 
 In Fleet Mode **Remote**, **Advanced Data** and **Settings** get a **Mower** selector at the top, listing the
 mowers at the selected location. Pick a mower and everything on the tab reloads for it: Remote reconnects its
 socket and camera, Advanced Data reloads every log and panel, Settings reloads its per-mower sections (Warnings &
-errors, Recharge & Resume, Parameters, Maps). Changing the header location re-lists the selectors and moves each tab
+errors, Recharge & Resume, Mowing options, Maps). Changing the header location re-lists the selectors and moves each tab
 to a mower at that location.
 
 ## The Calendar
 
 The Calendar lists every mower's zones. Pick zones from any mower — each mower runs its own — or schedule "all
 zones" for every mower at the location. The schedule is stored per mower (one copy each, tied together), so
-Enable, Run now, Skip and Delete act on every mower's copy. Multi-map picks are grouped per mower too.
+Enable / disable, ▶ Now, Skip and Delete act on every mower's copy. Multi-map picks are grouped per mower too.
 
 ## Cameras
 
@@ -90,13 +90,13 @@ In Fleet Mode, **Save** with nothing selected goes to **all zones of every mower
 it asks **Selected zones** or **All zones**, and each zone's settings go to the mower that owns it *(v2.10.3)*.
 **Settings → Send to other mowers** sends the cutting settings shown in Overview to all zones of the mowers you pick
 (every mower is selected to start with) with one button, **Send to all zones**. Each mower's write is read back and
-confirmed in its event log. **Mow** with nothing selected still asks which mowers first, so you can mow all zones of
+confirmed in its event log. **Start mow** with nothing selected still asks which mowers first, so you can mow all zones of
 just one.
 
 ## Warnings & errors (per mower)
 
 **Auto-resume after a stop** works on its own now. A fault stops the mower, the Toolkit waits your delay, clears
-the fault and sends Resume, up to **Attempts per fault** times. The fault list is where you **switch a fault
+the fault and sends Resume, up to **Attempts** times. The fault list is where you **switch a fault
 off** (the mower then waits for you) or give one its own attempt count. **Enable safety auto-pause** only governs
 whether the Toolkit stops the mower itself when a fault or resistance appears mid-mow. Every fault is logged by
 name whatever the switches say, with what the Toolkit did about it.

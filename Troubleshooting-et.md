@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Troubleshooting) · [🇳🇱 Nederlands](Troubleshooting-nl) · [🇩🇪 Deutsch](Troubleshooting-de) · [🇫🇷 Français](Troubleshooting-fr) · [🇪🇸 Español](Troubleshooting-es) · [🇩🇰 Dansk](Troubleshooting-da) · [🇫🇮 Suomi](Troubleshooting-fi) · [🇸🇪 Svenska](Troubleshooting-sv) · [🇨🇿 Čeština](Troubleshooting-cs) · [🇸🇰 Slovenčina](Troubleshooting-sk) · [🇭🇺 Magyar](Troubleshooting-hu) · **🇪🇪 Eesti** · [🇱🇻 Latviešu](Troubleshooting-lv) · [🇱🇹 Lietuvių](Troubleshooting-lt) · [🇮🇹 Italiano](Troubleshooting-it) · [🇵🇹 Português](Troubleshooting-pt)
+🌐 [🇬🇧 English](Troubleshooting) · [🇳🇱 Nederlands](Troubleshooting-nl) · [🇩🇪 Deutsch](Troubleshooting-de) · [🇫🇷 Français](Troubleshooting-fr) · [🇪🇸 Español](Troubleshooting-es) · [🇩🇰 Dansk](Troubleshooting-da) · [🇫🇮 Suomi](Troubleshooting-fi) · [🇸🇪 Svenska](Troubleshooting-sv) · [🇨🇿 Čeština](Troubleshooting-cs) · [🇸🇰 Slovenčina](Troubleshooting-sk) · [🇭🇺 Magyar](Troubleshooting-hu) · **🇪🇪 Eesti** · [🇱🇻 Latviešu](Troubleshooting-lv) · [🇱🇹 Lietuvių](Troubleshooting-lt) · [🇮🇹 Italiano](Troubleshooting-it) · [🇵🇹 Português](Troubleshooting-pt) · [🇨🇳 简体中文](Troubleshooting-zh) · [🇵🇱 Polski](Troubleshooting-pl) · [🇭🇷 Hrvatski](Troubleshooting-hr) · [🇸🇮 Slovenščina](Troubleshooting-sl) · [🇳🇴 Norsk bokmål](Troubleshooting-nb) · [🇲🇾 Bahasa Melayu](Troubleshooting-ms) · [🇮🇳 தமிழ்](Troubleshooting-ta)
 
 # Tõrkeotsing
 
@@ -97,7 +97,7 @@ macOS/Windows Docker Desktop kasutab faili `docker-compose.desktop.yml`. Vaata
 
 **Minu niidukit ei ole loendis.**
 Üheksal juhul kümnest on tegu **vale piirkonnaga**. Vajuta päises **Logi välja** → **Logi sellest seadmest välja** ja logi seejärel
-uuesti sisse, valides **US**, **Euroopa**, **Sydney**, **Hong Kong** või **Singapur** — olenevalt sellest, kus sinu Lymow konto
+uuesti sisse, valides **USA ida (Ohio) — Ameerika**, **Euroopa (Iirimaa)**, **Aasia ja Vaikse ookeani piirkond (Sydney)**, **Aasia ja Vaikse ookeani piirkond (Hongkong)** või **Aasia ja Vaikse ookeani piirkond (Singapur)** — olenevalt sellest, kus sinu Lymow konto
 loodi.
 
 **Logi sisse Google'iga või Apple'iga ei jõua lõpuni.**
@@ -134,7 +134,7 @@ nagu valgusti lülitamine, elavad lühikese katkestuse üle, selle asemel et eba
 **Lahendus:** käita **ühte** Toolkiti eksemplari ja sulge ametlik Lymow rakendus, kui sa seda parajasti
 ei kasuta.
 
-Päis eristab ka olekut **„ühendus taastub…”** tervest ootel ühendusest, nii et saad
+Päis eristab ka olekut **„ühendan niidukiga uuesti…”** tervest ootel ühendusest, nii et saad
 vahet teha tõelisel probleemil ja lihtsalt vaiksel hetkel.
 
 ---
@@ -180,26 +180,25 @@ the mower” koos kõigega, mida tsoon tegelikult kasutab.
    Sinu niiduki ega Toolkitiga pole sel juhul midagi valesti: **4G töötab edasi**, sest
    see käib läbi pilve, mitte üle sinu enda võrgu.
 
-2c. **NÕRK Wi-Fi signaal on hoopis teine probleem.** Kui Toolkit ütleb *„Wi-Fi signal too weak for
-   video”* näiduga **-75 dBm** või alla selle, ei aita ükski ruuteri seade — niiduki enda
+2c. **NÕRK Wi-Fi signaal on hoopis teine probleem.** Kui Toolkit ütleb *„WiFi nõrk (… dBm)”* näiduga **-75 dBm** või alla selle, ei aita ükski ruuteri seade — niiduki enda
    Wi-Fi on seal, kus ta seisab, videovoo edastamiseks liiga nõrk. Vii niiduk lähemale, lisa
    muru lähedale pääsupunkt / leviala laiendaja või kasuta kaamera jaoks 4G-d. (Telemeetria ja käsud on
    tillukesed ja elavad nõrga ühenduse üle veel kaua pärast seda, kui video seiskub.)
-3. **Sundimine.** Juhtelement **Kaamera ühendus** (Auto / Wi-Fi / 4G) laseb sul ise valida. Kui sinu
+3. **Sundimine.** Juhtelement **Kaamera ühendus** (Auto / WiFi / 4G) laseb sul ise valida. Kui sinu
    niiduk töötab alati ainult mobiilsidel, vali **4G**. Valik kehtib niiduki kohta ja on ühine Kaugjuhtimise
    vahekaardil, Ülevaate kaameras ja ruudustikus, igal seadmel, millega sisse logid.
 3b. **Keeldutud pilt ütleb, miks.** Kui Toolkit WiFi-pilti ei näita, nimetab olek põhjuse — näiteks et niiduk
    pole veel oma aadressi teatanud ja pilve kirje tema kohta on teise niiduki aadress — ning proovib ise uuesti
    niipea, kui niiduk vastab. Üldine soovitus „sama võrk / multicast“ ilmub ainult siis, kui üldse midagi ei vastanud.
-3c. **„Toolkiti kaudu“ on relee** (v2.1.8). Kodust eemal, Home Assistanti või Nabu Casa kaudu või siis, kui
+3c. **„WiFi Toolkiti kaudu“ on relee** (v2.1.8). Kodust eemal, Home Assistanti või Nabu Casa kaudu või siis, kui
    otseühendust ei tekkinud, toob Toolkit kaamerapildi sinu koduvõrgu kaudu ja edastab selle sulle.
-   Kui olek ütleb *„WiFi Toolkiti kaudu keelduti: …“*, on sellele järgnevad sõnad Toolkiti enda põhjus —
+   Kui sellest keeldutakse, näitab olek Toolkiti enda põhjust —
    näiteks et andmeketas on täis (Toolkit nimetab oma vaba ruumi). Kui iPhone näitab **„Puuduta
    otsepildi käivitamiseks“**, blokeeris automaatse esituse telefon ise (Low Power Mode ehk energiasäästurežiim):
    puuduta seda. Windowsi arvuti, iPhone või iPad tavalisel `http://` lehel dekodeerib relee Toolkiti enda
    dekoodriga lehe sees *(v2.9)*, sama ühenduse kaudu nagu leht — lisaporti pole vaja avada.
 4. **4G-l proovib ta ise ühe korra uuesti** ja ütleb seejärel selgelt, et käivitamine ei õnnestunud, selle asemel et
-   lõputult keerelda. Poole pealt katkev voog ütleb **„connection lost”**.
+   lõputult keerelda. Poole pealt katkev voog ütleb **„Ühendus kadus · ootan…”**.
 5. **macOS-is ja Linuxis ei töötanud Wi-Fi kaamera enne versiooni v1.44.0 üldse.** Vajalik komponent
    (ffmpeg) polnud paigaldatud, seega läks see igal seansil vaikselt üle **4G-le — mobiilsele andmesidele**.
    Uuendamine parandab selle — ja alates versioonist v1.50.2 ei kasutata ffmpegi üldse: Wi-Fi kaamera töötab
@@ -235,9 +234,9 @@ ja lüliti **Juurdepääs eemalt** (QR-nupu kõrval) peab olema sees. Täpsemalt
 
 ---
 
-## 🔁 Eemal-juurdepääsu märk vaheldub pidevalt olekute Käivitub ja Teenus ei tööta vahel
+## 🔁 Lüliti „Juurdepääs eemalt“ märk vaheldub pidevalt olekute Käivitub ja Teenus ei tööta vahel
 
-Lüliti **Eemal-juurdepääs** kõrval olev märk vaheldub iga paari sekundi tagant ⌛ Käivitub ja ❌ Teenus ei tööta vahel — ja ometi avaneb mower-xxxx aadress sinu telefonis endiselt.
+Lüliti **Juurdepääs eemalt** kõrval olev märk vaheldub iga paari sekundi tagant ⌛ Käivitub ja ❌ Teenus ei tööta vahel — ja ometi avaneb mower-xxxx aadress sinu telefonis endiselt.
 
 Enne versiooni **v2.7.0** hoidis relee ühe Lymow konto kohta vaid ühte võtit. Kui samasse kontosse oli sisse
 logitud kaks Toolkitit — Home Assistanti lisandmoodul ja PC, või uus PC, kui vana veel töötas —, viskas kumbki
@@ -317,7 +316,7 @@ niidukid). Kui see on ikka selgelt vale, tasub sellest
 
 **Ta jääb ühes kohas pidevalt pausile.** See koht ütleb sulle midagi tõelist — vaata selle kohta
 **[Ühenduse soojuskaart ja Täpsuse soojuskaart](RTK-and-Link-Heat-Maps-et)**. Kui niiduk seal kaameraga
-tõesti hästi hakkama saab, määra sellele tsoonile või koridorile **Ainult täieliku katkestuse korral** või **Ära siin kunagi
+tõesti hästi hakkama saab, määra sellele tsoonile või koridorile **Ainult täieliku katkestuse korral (eira nõrka)** või **Ära siin kunagi
 peata** (ühenduse kaitse) või anna talle lõdvem täpsuse piirmäär. Määra see *selle koha* jaoks, mitte globaalselt.
 
 **Ta jääb pausile kohe niitmise alguses, isegi kui „Jäta laadimisjaama lähedal vahele” on määratud.** Parandatud versioonis v1.41. Kaks
@@ -327,7 +326,7 @@ ikka alles.
 
 **Ta ei lahku laadimisjaamast.** Kui laadimisjaam asub garaažis, kuuris või tihedalt vastu maja, on nii
 fikseering kui ka raadioühendus just seal kehvad. Suurenda väärtust **Jäta laadimisjaama lähedal vahele** — see on mõlemal kaitsel
-olemas, kuni 100 m.
+olemas, kuni 15 m.
 
 **See jäi mõni sekund pärast laadimisjaamast lahkumist pausile, ekraanil „Ainult GPS“, ja ametlik rakendus ütles Fikseeritud.** Enne versiooni v2.2.2 hindas täpsusvalvur ainult niiduki positsioneerimislippu ja see lipp näitab pärast iga lahkumist 5–30 sekundit Ainult GPS-i, samal ajal kui RTK-vastuvõtja jääb sentimeetritäpsusega fikseerituks. Alates v2.2.2 tuleb otsus mõlemast näidust, seega uuenda. Kui see kordub, ava RTK-logid: rida, kus **Fiks. kval.** on 1 ja **RTK** 2, on see auk, mille eest vastuvõtja vastutas; rida, kus **Fikseering** on 0 või 1 ja **RTK** 0, on tõeline fikseeringu kadu selles kohas.
 
@@ -340,7 +339,7 @@ ala pole rangema seadega — kõige rangem võidab alati.
 tõesti töötab — kaitsed töötavad ainult siis, kui see töötab.
 
 **Juhuslikud pausid, mõlemad RTK valvurid väljas, ametlikust rakendusest ei midagi, Jätka töötab alati.** See oli
-takistuse reegel. Niiduk teatab „kinni – vabastab end“ iga kord, kui ta tagurdab ja pöörab, et millestki
+takistuse reegel. Niiduk teatab „kinni jäänud — vabaneb“ iga kord, kui ta tagurdab ja pöörab, et millestki
 mööda pääseda, ja iga versioon enne v2.2.3 pani ta pausile hetkel, mil see olek ilmus — katkestades
 manöövri, mille niiduk oleks ise lõpetanud — ja kui automaatne jätkamine oli välja lülitatud, seisis ta seejärel pausil
 ilma veakoodita (seega ilma rakenduse teavituseta). Halva RTK-ga kohad teevad asja hullemaks: seal kaldub niiduk
@@ -355,12 +354,12 @@ pausi puhul lugeda.
 Parandatud versioonis v1.41. Käsitsi juhtimisest lahkumine tühistas varem niitmise ja kaotas selle edenemise. Nüüd
 paneb see niitmise hoopis **pausile**, nii et vajutad **Jätka** ja see läheb edasi.
 
-Alates v2.2.3 toimub see paus ainult siis, kui niiduk oli tõesti kaugjuhtimise all. Home Assistanti toimingud peata, dokki ja tühista viivad niiduki kindluse mõttes samuti kaugjuhtimisrežiimist välja, ja enne v2.2.3 pani see samm pausile niiduki, mis lihtsalt niitis. Sündmuste logi ütleb kas **Kaugjuhtimisest väljutud — niitmine pausil** või **Kaugjuhtimisest väljutud — niitmist ei pandud pausile**.
+Alates v2.2.3 toimub see paus ainult siis, kui niiduk oli tõesti kaugjuhtimise all. Home Assistanti toimingud peata, laadimisjaama ja tühista viivad niiduki kindluse mõttes samuti kaugjuhtimisrežiimist välja, ja enne v2.2.3 pani see samm pausile niiduki, mis lihtsalt niitis. Sündmuste logi ütleb kas **Kaugjuhtimisest väljutud — niitmine pausil (mitte tühistatud), vajuta Jätka** või **Kaugjuhtimisest väljutud — niitmist ei pandud pausile**.
 
 **Alates versioonist v2.8.2** viib niiduki kaugjuhtimisest välja ainult **Kaugjuhtimise vahekaardilt** lahkumine — teiste
 vahekaartide vahel liikumine seda enam ei tee, nii et niidukit, mida keegi ametlikust rakendusest juhib, ei segata. Niiduk,
 mille Toolkit kaugjuhtimisele pani ja seejärel hülgas (leht suleti, telefon lukustus, võrk katkes), viiakse sellest
-umbes minuti pärast välja: **Kaugjuhtimisest väljutud — miski ei juhtinud niidukit ega vaadanud selle kaamerat**,
+umbes minuti pärast välja: **Kaugjuhtimisest väljutud — miski ei juhtinud niidukit ega vaadanud selle kaamerat (seda juhtinud leht on kadunud)**,
 ja käimasolev niitmine pannakse pausile, seda ei tühistata kunagi.
 
 ## 🔒 „Update check failed — certificate verify failed”
@@ -396,7 +395,7 @@ Kui faili ei saa lugeda, ütleb Toolkit seda, selle asemel et seda vaikselt eira
   **Valitud tsoonid** (ainult need tsoonid) või **Kõik tsoonid** (iga tsoon). Kui mõni seadistus näib "tagasi minevat",
   vaatad võib-olla teist tsooni kui see, kuhu salvestasid. Vaata **[Lõikeseaded](Cutting-Settings-Explained-et)**.
 - **Tsoonipõhised seaded salvestatakse niidukisse**, seega need püsivad olenemata sellest, kas Toolkit
-  töötab või mitte. **Kaardi seadistuse skann** (Seaded → Täpsem) loetleb iga tsooni kohta, mida see ise
+  töötab või mitte. **Skanni kaardiseadeid (radade vahe jne)** (Täpsemad andmed → Püsivara väljade skann) loetleb iga tsooni kohta, mida see ise
   salvestab ja millega see niitma hakkab.
 - Iga kaardikirjutus **loetakse tagasi ja kinnitatakse**. Kui see ei rakendunud, ütleb Toolkit seda,
   selle asemel et edu väita.
@@ -405,9 +404,9 @@ Kui faili ei saa lugeda, ütleb Toolkit seda, selle asemel et seda vaikselt eira
 
 ## 🪟 Windows Defender märgistas paigaldaja
 
-Allkirjastamata **`.exe`** võib põhjustada valepositiivse tulemuse (sageli `Trojan:Script/Wacatac.H!ml`). See on
-teadaolev masinõppe iseärasus, mis mõjutab allkirjastamata paigaldajaid kogu tööstusharus. **Kasuta `.msi`-faili**
-— just seepärast on see vaikevalik. Vaata **[Paigaldamine Windowsile](Install-Windows-et)**.
+Vana allkirjastamata **`.exe`**-paigaldaja võis põhjustada valepositiivse tulemuse (sageli `Trojan:Script/Wacatac.H!ml`) — see on
+teadaolev masinõppe iseärasus, mis mõjutab allkirjastamata paigaldajaid kogu tööstusharus. `.exe`-faili enam ei avaldata: laadi alla
+**`.msi`**, mida Defender rahule jätab. Vaata **[Paigaldamine Windowsile](Install-Windows-et)**.
 
 ---
 

@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Updating) · [🇳🇱 Nederlands](Updating-nl) · [🇩🇪 Deutsch](Updating-de) · [🇫🇷 Français](Updating-fr) · [🇪🇸 Español](Updating-es) · [🇩🇰 Dansk](Updating-da) · [🇫🇮 Suomi](Updating-fi) · [🇸🇪 Svenska](Updating-sv) · [🇨🇿 Čeština](Updating-cs) · [🇸🇰 Slovenčina](Updating-sk) · [🇭🇺 Magyar](Updating-hu) · **🇪🇪 Eesti** · [🇱🇻 Latviešu](Updating-lv) · [🇱🇹 Lietuvių](Updating-lt) · [🇮🇹 Italiano](Updating-it) · [🇵🇹 Português](Updating-pt)
+🌐 [🇬🇧 English](Updating) · [🇳🇱 Nederlands](Updating-nl) · [🇩🇪 Deutsch](Updating-de) · [🇫🇷 Français](Updating-fr) · [🇪🇸 Español](Updating-es) · [🇩🇰 Dansk](Updating-da) · [🇫🇮 Suomi](Updating-fi) · [🇸🇪 Svenska](Updating-sv) · [🇨🇿 Čeština](Updating-cs) · [🇸🇰 Slovenčina](Updating-sk) · [🇭🇺 Magyar](Updating-hu) · **🇪🇪 Eesti** · [🇱🇻 Latviešu](Updating-lv) · [🇱🇹 Lietuvių](Updating-lt) · [🇮🇹 Italiano](Updating-it) · [🇵🇹 Português](Updating-pt) · [🇨🇳 简体中文](Updating-zh) · [🇵🇱 Polski](Updating-pl) · [🇭🇷 Hrvatski](Updating-hr) · [🇸🇮 Slovenščina](Updating-sl) · [🇳🇴 Norsk bokmål](Updating-nb) · [🇲🇾 Bahasa Melayu](Updating-ms) · [🇮🇳 தமிழ்](Updating-ta)
 
 # Uuendamine
 
@@ -22,7 +22,7 @@ Sinu andmed säilivad mõlemal juhul.
 
 ## Uuenduse teade
 
-Kui uus versioon on saadaval, ilmub päises **📖** kõrvale vilkuv **⚠️**.
+Kui uus versioon on saadaval, ilmub päises nupu **☕ Toeta** järele vilkuv **⚠️**.
 Klõpsa sellel, et näha, mis muutus, ja seejärel **Uuenda kohe** (Windows, macOS, Linux).
 
 Teade on näha ka siis, kui niiduk pole võrgus või ükski niiduk pole ühendatud *(v2.8.4)*: Toolkit kontrollib uuendusi lehe avamisel,
@@ -44,8 +44,8 @@ Alates **v2.7.1**-st on Uuendused **omaette vaheleht** Ülevaate, Kaugjuhtimise 
 
 | Seade | Mida see teeb |
 |---|---|
-| **Kontrolli uuendusi** | Kontrollib kohe, mitte ei oota järgmist plaanitud kontrolli |
-| **Kui tihti** | Tunnid, päevad, iga nädal, iga kuu — või mitte kunagi |
+| **Kontrolli uuendusi** (rippmenüü) | Kui tihti vaadata: iga 4 või 12 tunni järel, iga päev, iga nädal, iga kuu — või mitte kunagi |
+| **Kontrolli uuendusi** (nupp) | Kontrollib kohe, mitte ei oota järgmist plaanitud kontrolli |
 | **Paigalda uuendused automaatselt** | Paigaldab sinu valitud kellaajal. **v2.8.1 lülitab selle igas paigalduses ühe korra sisse** ja annab sellest teada — lülita see siin välja ja see jääb väljas |
 | **Paigalda kell** | Automaatse paigaldamise kellaaeg — vali aeg, mil niiduk on tavaliselt laadimisjaamas |
 | **Tagasipööramise versioon** | Mine tagasi varasemale versioonile |
@@ -77,8 +77,8 @@ Kasuta nuppu **Uuenda kohe** või laadi alla uuem **`.msi`** ja käivita see. Se
 peale — ükskõik milline versioon ükskõik millise peale — ja koristab enda järelt. Teenus taaskäivitub ise
 ja süsteemisalve ikoon tuleb tagasi.
 
-Tuled vanalt **`.exe`** paigalduselt? Eemalda see kõigepealt jaotises Seaded → Rakendused ja paigalda
-seejärel `.msi`.
+Tuled vanalt **`.exe`**-paigalduselt? Kasuta **Uuenda kohe** või käivita `.msi` — see võtab üle sama teenuse ja
+paigalduskausta ning eemaldab vana `.exe` kirje loendist Add/Remove Programs. Eelnevalt eemaldada pole vaja.
 
 **Kettaruum.** Kuni versioonini v1.46.1 hoidis iga kunagi uuendanud arvuti alles viimati kasutatud paigaldaja —
 umbes **143 MB** koos paigalduslogiga — ja miski ei eemaldanud seda kunagi. Alates versioonist v1.46.2
@@ -140,12 +140,12 @@ services:
 Seejärel `docker compose pull && docker compose up -d`. Sellest alates on uuendus lihtsalt allalaadimine.
 Sinu `./data` — sisselogimine, seaded, kaardi varukoopiad — jääb puutumata.
 
-**Automaatseks uuendamiseks** käivita selle kõrval [Watchtower](https://containrrr.dev/watchtower/):
+**Automaatseks uuendamiseks** käivita selle kõrval [Watchtower](https://hub.docker.com/r/nickfedor/watchtower) (hooldatud haru, mida vahekaart Uuendused kasutab):
 
 ```bash
 docker run -d --name watchtower --restart unless-stopped \
   -v /var/run/docker.sock:/var/run/docker.sock \
-  containrrr/watchtower --cleanup lymow-toolkit
+  nickfedor/watchtower --cleanup lymow-toolkit
 ```
 
 Sinu kausta `./data` ei puuduta miski sellest.

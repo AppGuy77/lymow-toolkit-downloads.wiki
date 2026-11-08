@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Cutting-Settings-Explained) · [🇳🇱 Nederlands](Cutting-Settings-Explained-nl) · [🇩🇪 Deutsch](Cutting-Settings-Explained-de) · [🇫🇷 Français](Cutting-Settings-Explained-fr) · [🇪🇸 Español](Cutting-Settings-Explained-es) · [🇩🇰 Dansk](Cutting-Settings-Explained-da) · [🇫🇮 Suomi](Cutting-Settings-Explained-fi) · [🇸🇪 Svenska](Cutting-Settings-Explained-sv) · [🇨🇿 Čeština](Cutting-Settings-Explained-cs) · [🇸🇰 Slovenčina](Cutting-Settings-Explained-sk) · [🇭🇺 Magyar](Cutting-Settings-Explained-hu) · [🇪🇪 Eesti](Cutting-Settings-Explained-et) · [🇱🇻 Latviešu](Cutting-Settings-Explained-lv) · [🇱🇹 Lietuvių](Cutting-Settings-Explained-lt) · **🇮🇹 Italiano** · [🇵🇹 Português](Cutting-Settings-Explained-pt)
+🌐 [🇬🇧 English](Cutting-Settings-Explained) · [🇳🇱 Nederlands](Cutting-Settings-Explained-nl) · [🇩🇪 Deutsch](Cutting-Settings-Explained-de) · [🇫🇷 Français](Cutting-Settings-Explained-fr) · [🇪🇸 Español](Cutting-Settings-Explained-es) · [🇩🇰 Dansk](Cutting-Settings-Explained-da) · [🇫🇮 Suomi](Cutting-Settings-Explained-fi) · [🇸🇪 Svenska](Cutting-Settings-Explained-sv) · [🇨🇿 Čeština](Cutting-Settings-Explained-cs) · [🇸🇰 Slovenčina](Cutting-Settings-Explained-sk) · [🇭🇺 Magyar](Cutting-Settings-Explained-hu) · [🇪🇪 Eesti](Cutting-Settings-Explained-et) · [🇱🇻 Latviešu](Cutting-Settings-Explained-lv) · [🇱🇹 Lietuvių](Cutting-Settings-Explained-lt) · **🇮🇹 Italiano** · [🇵🇹 Português](Cutting-Settings-Explained-pt) · [🇨🇳 简体中文](Cutting-Settings-Explained-zh) · [🇵🇱 Polski](Cutting-Settings-Explained-pl) · [🇭🇷 Hrvatski](Cutting-Settings-Explained-hr) · [🇸🇮 Slovenščina](Cutting-Settings-Explained-sl) · [🇳🇴 Norsk bokmål](Cutting-Settings-Explained-nb) · [🇲🇾 Bahasa Melayu](Cutting-Settings-Explained-ms) · [🇮🇳 தமிழ்](Cutting-Settings-Explained-ta)
 
 # Le impostazioni di taglio spiegate
 
@@ -66,8 +66,8 @@ sul robot, quindi la sessione non deve essere spezzata.
 Le impostazioni per zona sono ✅ **memorizzate sul robot**: distanza tra le passate, motivo, angolo di incrocio, ordine
 di taglio, giri e direzione del perimetro, giri delle aree vietate, rilevamento ostacoli, segui il bordo, scarica
 in uscita, altezza di taglio, velocità di taglio e velocità delle lame si salvano tutte nella zona che hai selezionato. Le zone che
-non hai personalizzato seguono le tue impostazioni globali e cambiano con loro. **Scansione config mappa**
-(Impostazioni → Avanzate) elenca, per ogni zona, cosa memorizza per conto proprio e con cosa taglierà.
+non hai personalizzato seguono le tue impostazioni globali e cambiano con loro. **Scansiona config mappa (distanza passate ecc.)**
+(Dati avanzati → Scansione campi firmware) elenca, per ogni zona, cosa memorizza per conto proprio e con cosa taglierà.
 
 ---
 
@@ -83,8 +83,8 @@ tuo prossimo taglio.
 | **Distanza tra le passate** | **25 / 30 / 35 cm** — i valori che il robot accetta. |
 | **Velocità delle lame** | **Eco · Standard · Power · Turbo**, mostrati come quattro pulsanti con il tuo valore evidenziato *(v1.47.1)* — vedi sotto. |
 
-**Transito nei corridoi** sta in fondo al pannello sotto un titolo tutto suo: **altezza piatto nei corridoi**,
-**rilevamento ostacoli nei corridoi** (predefinito **Smart**) e **alza le ruote omnidirezionali**. Queste configurano
+**Transito nei corridoi** sta in fondo al pannello sotto un titolo tutto suo: **Altezza piatto nei corridoi**,
+**Rilevamento ostacoli nei corridoi** (predefinito **Smart**) e **Alza le ruote omnidirezionali nei corridoi**. Queste configurano
 i corridoi stessi, quindi valgono per tutta la macchina — si applicano che tu abbia zone
 selezionate o no. Vengono salvate dal Toolkit e **riapplicate a ogni avvio del taglio**, così non possono
 tornare di nascosto ai valori predefiniti del robot.
@@ -122,16 +122,16 @@ Queste vengono scritte nella mappa stessa, con la stessa cura con cui lo fa l'ap
 | **Angolo di taglio** | **Ottimizzato**, oppure un angolo fisso 0–180° — anche con il taglio incrociato attivo (v2.12.0) |
 | **Angolo di incrocio** | L'angolo di incrocio usato dalla Scacchiera, rispetto alla prima passata |
 | **Colore del taglio incrociato** | Il colore con cui la mappa dipinge la passata incrociata (v1.47) |
-| **Trasparenza del taglio incrociato** | Quanto è trasparente quel colore, così puoi confrontare le due passate (v1.47) |
+| **Opacità vernice** | Quanto è trasparente quel colore (20–100%), così puoi confrontare le due passate (v1.47) |
 | **Distanza tra le passate** | **25 / 30 / 35 cm** (i valori che il robot accetta) |
-| **Ordine di taglio** | **Prima l'interno**, **Prima il perimetro** o **Solo interno** |
+| **Ordine di taglio** | **Prima l’interno**, **Prima il perimetro** o **Solo interno** |
 | **Giri perimetrali** | Quanti giri di bordo |
 | **Direzione perimetro** | **Orario**, **Antiorario** o **Casuale** |
 | **Giri bordo aree vietate** | Giri attorno alle aree vietate |
-| **Evitamento ostacoli** | On/Off |
-| **Rilevamento ostacoli sul perimetro** | On/Off |
-| **Segui il bordo** | **Precisa** oppure **Con scostamento** |
-| **Scarica in uscita** | On/Off |
+| **Evitamento ostacoli** | **Nessuno**, **Solo contatto**, **Smart** o **Smart (evita le erbacce negli spostamenti)** |
+| **Rilevamento ostacoli sul perimetro** | **Nessuno**, **Solo contatto** o **Smart** |
+| **Bordi di precisione** | On/Off |
+| **Disattiva scarico esterno** | On/Off |
 
 **Ognuna di queste viene confermata sul robot dopo la scrittura** — comprese le impostazioni messe
 sul valore «off» o zero. È importante: prima venivano scartate in silenzio lungo la strada verso il
@@ -145,7 +145,7 @@ mai applicato davvero. Se una scrittura non viene confermata, il Toolkit te lo d
 | Motivo | Cosa fa |
 |---|---|
 | **Zigzag** | Il classico avanti e indietro. |
-| **Scacchiera** | Taglio incrociato / a scacchi — due passate che si incrociano, all'angolo di incrocio che scegli. |
+| **Scacchiera (taglio incrociato)** | Taglio incrociato / a scacchi — due passate che si incrociano, all'angolo di incrocio che scegli. |
 | **Zigzag adattivo** | Zigzag che si adatta alla forma della zona. |
 
 Il motivo a scacchiera viene inviato con l'esatta combinazione di impostazioni di cui il robot ha bisogno per eseguire
@@ -161,9 +161,9 @@ La passata incrociata ora viene dipinta con **un colore tutto suo** — arancion
 Dove non è ancora arrivata resta visibile sotto come tagliato, quindi una striscia saltata salta all'occhio finché
 vale ancora la pena fare qualcosa.
 
-Sia il colore che **quanto è trasparente** stanno proprio accanto alla casella **Taglio incrociato**, qui e
+Sia il colore che l'**Opacità vernice** (quanto è trasparente) stanno proprio accanto alla casella **Taglio incrociato**, qui e
 nel pannello multipassata. È un'unica impostazione: cambiala in uno dei due posti e l'altro segue. Abbassa
-la trasparenza per vedere la prima passata attraverso la seconda e confrontarle.
+l'**Opacità vernice** per vedere la prima passata attraverso la seconda e confrontarle.
 
 Entrambi i colori restano sulla mappa dopo il taglio — dopo un taglio completato, uno annullato e un rientro
 alla base. Avviare un nuovo taglio cancella il colore **solo per le zone che quel taglio taglierà davvero**;
@@ -198,7 +198,7 @@ a 2". Le tue impostazioni normali vengono rimesse a posto automaticamente quando
 **Le zone più grandi di una carica funzionano.** Se la batteria si scarica a metà passata, il robot rientra alla base,
 si ricarica e finisce quella passata da solo (il suo comportamento Ricarica e riprendi) — la sessione resta
 valida e la passata successiva viene inviata solo quando quella in corso finisce davvero. La Panoramica mostra
-«Passata 1 di 2 in attesa — in ricarica» mentre aspetta. Se Ricarica e riprendi è disattivata sul robot,
+«Multipassata · Passata 1/2 in attesa» mentre aspetta. Se Ricarica e riprendi è disattivata sul robot,
 la sessione aspetta alla base finché non riprendi tu stesso la passata incompiuta.
 
 **Funzionano anche le ore di Non disturbare** *(v2.13)*. Se iniziano a metà sessione il robot si mette in sosta per quelle ore con il taglio
@@ -220,7 +220,7 @@ Anche l'angolo di incrocio si imposta lì. Dalla v2.12.0 una passata a taglio in
 hai scelto (Ottimizzato o il tuo) — l'angolo di incrocio è relativo a quella prima passata, come fa l'app ufficiale
 3.0.10. Il tuo motivo normale viene ripristinato quando la sessione finisce.
 
-**Angolo di taglio passate normali** permette alle passate non incrociate di usare un angolo fisso anche mentre stai
+**Angolo di taglio** permette alle passate non incrociate di usare un angolo fisso anche mentre stai
 facendo il taglio incrociato, e **Taglia ogni passata con un angolo diverso** distribuisce le passate a ventaglio *a partire* dal tuo angolo (non
 da 0°). Quella casella non è disponibile solo quando non c'è nulla da cui ruotare — un angolo Ottimizzato
 senza passata incrociata.
@@ -263,11 +263,11 @@ Seleziona l'altra zona → imposta le tue impostazioni normali → Salva → **Z
 le proprie impostazioni.
 
 **«Rapa l'erba vicino al bordo.»**
-Prova **Segui il bordo: Offset** e meno giri perimetrali, e controlla l'altezza di taglio proprio in quella
+Prova a disattivare **Bordi di precisione** e meno giri perimetrali, e controlla l'altezza di taglio proprio in quella
 zona.
 
 **«L'effetto scacchiera non si vede.»**
-Motivo = **Scacchiera**, e imposta un **angolo di incrocio** ben diverso dall'angolo di taglio
+**Motivo di taglio** = **Scacchiera (taglio incrociato)**, e imposta un **angolo di incrocio** ben diverso dall'angolo di taglio
 principale (45–90° di differenza rende meglio).
 
 

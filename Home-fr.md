@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Home) · [🇳🇱 Nederlands](Home-nl) · [🇩🇪 Deutsch](Home-de) · **🇫🇷 Français** · [🇪🇸 Español](Home-es) · [🇩🇰 Dansk](Home-da) · [🇫🇮 Suomi](Home-fi) · [🇸🇪 Svenska](Home-sv) · [🇨🇿 Čeština](Home-cs) · [🇸🇰 Slovenčina](Home-sk) · [🇭🇺 Magyar](Home-hu) · [🇪🇪 Eesti](Home-et) · [🇱🇻 Latviešu](Home-lv) · [🇱🇹 Lietuvių](Home-lt) · [🇮🇹 Italiano](Home-it) · [🇵🇹 Português](Home-pt)
+🌐 [🇬🇧 English](Home) · [🇳🇱 Nederlands](Home-nl) · [🇩🇪 Deutsch](Home-de) · **🇫🇷 Français** · [🇪🇸 Español](Home-es) · [🇩🇰 Dansk](Home-da) · [🇫🇮 Suomi](Home-fi) · [🇸🇪 Svenska](Home-sv) · [🇨🇿 Čeština](Home-cs) · [🇸🇰 Slovenčina](Home-sk) · [🇭🇺 Magyar](Home-hu) · [🇪🇪 Eesti](Home-et) · [🇱🇻 Latviešu](Home-lv) · [🇱🇹 Lietuvių](Home-lt) · [🇮🇹 Italiano](Home-it) · [🇵🇹 Português](Home-pt) · [🇨🇳 简体中文](Home-zh) · [🇵🇱 Polski](Home-pl) · [🇭🇷 Hrvatski](Home-hr) · [🇸🇮 Slovenščina](Home-sl) · [🇳🇴 Norsk bokmål](Home-nb) · [🇲🇾 Bahasa Melayu](Home-ms) · [🇮🇳 தமிழ்](Home-ta)
 
 # Wiki du Lymow Toolkit
 
@@ -58,17 +58,18 @@ Voir aussi : **[Mise à jour](Updating-fr)** · **[Désinstallation](Uninstallin
 
 Faire fonctionner deux tondeuses ou plus comme une seule : **[Mode flotte](Fleet-Mode-fr)** — emplacements, carte de flotte, commandes de flotte, onglets par tondeuse, calendrier de flotte, grille des caméras et diffusion des réglages.
 
-## Utilisation — les cinq onglets
+## Utilisation — les six onglets
 
-Le tableau de bord comporte cinq onglets. Chacun a sa propre page ici :
+Le tableau de bord comporte six onglets. Chacun a sa propre page ici :
 
 | Onglet | Ce qu'on y trouve |
 |---|---|
 | 📊 **[Aperçu](Overview-Tab-fr)** | État en direct, la carte, les calques et les commandes Tondre / Pause / Station |
-| 📷 **[Télécommande](Remote-Tab-fr)** | Caméra en direct, pilotage manuel, rotation des lames, LED, 4G activée/désactivée |
+| 📷 **[Télécommande](Remote-Tab-fr)** | Caméra en direct, pilotage manuel, rotation des lames, éclairage, liaison caméra WiFi / 4G, Modifier la carte |
 | 🗓️ **[Calendrier et programmation](Calendar-and-Scheduling-fr)** | Calendrier de l'historique des tontes, fraîcheur et programmation |
 | 📜 **[Données avancées](Advanced-Data-Tab-fr)** | Journal des événements, diagnostics, journaux RTK, exports |
 | ⚙️ **[Réglages](Settings-Tab-fr)** | Protections de sécurité, sauvegardes de carte, compte, éclairage de nuit, **fuseau horaire**, unités, accès à distance |
+| ⬆️ **[Mises à jour](Updating-fr)** | Rechercher des mises à jour, mises à jour automatiques, retour en arrière |
 
 ## Pour aller plus loin
 
@@ -87,7 +88,7 @@ Le tableau de bord comporte cinq onglets. Chacun a sa propre page ici :
 
 Chaque terme de l'application est défini **dans l'application elle-même** — touchez **📖** à côté du numéro de
 version. Il est classé par onglet, consultable par recherche, développe chaque abréviation, explique ce que font les
-options de chaque réglage et couvre les 113 codes d'erreur et d'avertissement de la tondeuse. Il s'ouvre sur
+options de chaque réglage et couvre les 152 codes d'erreur et d'avertissement de la tondeuse. Il s'ouvre sur
 l'onglet que vous êtes en train de consulter.
 
 ## Quand quelque chose ne va pas
@@ -118,5 +119,4 @@ de bugs sont plus utiles sous forme d'[issues](https://github.com/AppGuy77/lymow
 ## Remerciements
 
 **[d3dfantasy99/Lymow-HA](https://github.com/d3dfantasy99/Lymow-HA)** — l'intégration Home Assistant
-pour la Lymow One, et la référence qui fait autorité pour le protocole de l'appareil sur lequel ce projet
-repose. Un immense merci à ce projet et à ses auteurs.
+pour la Lymow One, qui a aidé ce projet à démarrer. Un immense merci à ce projet et à ses auteurs.

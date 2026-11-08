@@ -1,4 +1,4 @@
-🌐 **🇬🇧 English** · [🇳🇱 Nederlands](Home-Assistant-Entities-nl) · [🇩🇪 Deutsch](Home-Assistant-Entities-de) · [🇫🇷 Français](Home-Assistant-Entities-fr) · [🇪🇸 Español](Home-Assistant-Entities-es) · [🇩🇰 Dansk](Home-Assistant-Entities-da) · [🇫🇮 Suomi](Home-Assistant-Entities-fi) · [🇸🇪 Svenska](Home-Assistant-Entities-sv) · [🇨🇿 Čeština](Home-Assistant-Entities-cs) · [🇸🇰 Slovenčina](Home-Assistant-Entities-sk) · [🇭🇺 Magyar](Home-Assistant-Entities-hu) · [🇪🇪 Eesti](Home-Assistant-Entities-et) · [🇱🇻 Latviešu](Home-Assistant-Entities-lv) · [🇱🇹 Lietuvių](Home-Assistant-Entities-lt) · [🇮🇹 Italiano](Home-Assistant-Entities-it) · [🇵🇹 Português](Home-Assistant-Entities-pt)
+🌐 **🇬🇧 English** · [🇳🇱 Nederlands](Home-Assistant-Entities-nl) · [🇩🇪 Deutsch](Home-Assistant-Entities-de) · [🇫🇷 Français](Home-Assistant-Entities-fr) · [🇪🇸 Español](Home-Assistant-Entities-es) · [🇩🇰 Dansk](Home-Assistant-Entities-da) · [🇫🇮 Suomi](Home-Assistant-Entities-fi) · [🇸🇪 Svenska](Home-Assistant-Entities-sv) · [🇨🇿 Čeština](Home-Assistant-Entities-cs) · [🇸🇰 Slovenčina](Home-Assistant-Entities-sk) · [🇭🇺 Magyar](Home-Assistant-Entities-hu) · [🇪🇪 Eesti](Home-Assistant-Entities-et) · [🇱🇻 Latviešu](Home-Assistant-Entities-lv) · [🇱🇹 Lietuvių](Home-Assistant-Entities-lt) · [🇮🇹 Italiano](Home-Assistant-Entities-it) · [🇵🇹 Português](Home-Assistant-Entities-pt) · [🇨🇳 简体中文](Home-Assistant-Entities-zh) · [🇵🇱 Polski](Home-Assistant-Entities-pl) · [🇭🇷 Hrvatski](Home-Assistant-Entities-hr) · [🇸🇮 Slovenščina](Home-Assistant-Entities-sl) · [🇳🇴 Norsk bokmål](Home-Assistant-Entities-nb) · [🇲🇾 Bahasa Melayu](Home-Assistant-Entities-ms) · [🇮🇳 தமிழ்](Home-Assistant-Entities-ta)
 
 # Your Mower in Home Assistant
 
@@ -33,7 +33,7 @@ zone being mowed — the zone the running mow selected and has not finished — 
 happens to contain the mower. **In dock channel** turning on is a clean garage-door trigger, far better
 than guessing from status alone.
 
-Turning **control** on adds the mower entity (start, pause, dock), Dock, Dock & cancel task, Cancel task, Clear error, Self-check and a Lights switch, so your automations and the notification buttons can act on the mower. Switching it on asks whether the mower should stay connected to the cloud or just respond to commands *(v2.8.6)* — see **Stay connected all the time** in **[Settings](Settings-Tab)**. Remote driving is not a Home Assistant entity: it is the Toolkit's own remote view on the dashboard. **Factory reset is never exposed.**
+Turning **Allow Home Assistant to control the mower** on adds the mower entity (start, pause, dock), Dock (keep task), Dock & cancel task, Cancel task, Clear error, Self-check and a Lights switch, so your automations and the notification buttons can act on the mower. Switching it on asks whether the mower should stay connected to the cloud or just respond to commands *(v2.8.6)* — see **Stay connected all the time** in **[Settings](Settings-Tab)**. Remote driving is not a Home Assistant entity: it is the Toolkit's own remote view on the dashboard. **Factory reset is never exposed.**
 
 > From v1.50.2 there is no separate camera entity or Camera switch — the live camera lives in the
 > dashboard's remote-control card (the Toolkit's own Remote tab, embedded below). If you had the old
@@ -66,12 +66,12 @@ needs nothing else. **Home Assistant & automations** is below it: one switch, **
 Home Assistant talks to devices like this over MQTT, so it needs a broker: the **Mosquitto broker** add-on.
 
 - **On the Home Assistant add-on:** if Mosquitto is not installed yet, an **Install Mosquitto** button sits above the
-  switch and opens the add-on's page in a new window; the switch stays greyed until Mosquitto is running, then comes
+  switch and opens the add-on's page in a new window; the switch stays grayed until Mosquitto is running, then comes
   alive by itself with no refresh. Once it is on, the add-on takes the broker login from Home Assistant's Supervisor,
   adds the MQTT integration, the Lawn area and the dashboard by itself. No address, no password, no access token.
   If Mosquitto stops later, setup says to start (or install) it in Settings → Add-ons → Mosquitto broker — Home
   Assistant does not let an add-on start other add-ons *(v2.8.1)*.
-- **On Windows, Docker, Linux or macOS:** open **Home Assistant address & access token** above the switch and enter
+- **On Windows, Docker, Linux or macOS:** open **Home Assistant address & access token (required off the add-on)** above the switch and enter
   them first (the token comes from your Home Assistant profile → Security → Long-lived access tokens). The switch
   then sets everything up, installing and starting Mosquitto through that token when your Home Assistant has add-ons.
 
@@ -98,43 +98,47 @@ the sidebar entry is the Toolkit itself, so the dashboard is reached from Overvi
 ## Phone notifications
 
 **Settings → Home Assistant → Phone notifications** — its own container with its own switch (v1.60.2). It does
-**not** need Publish to Home Assistant, a broker or any setup: the pushes go through Home Assistant itself, to
+**not** need Enable Home Assistant & automations, a broker or any setup: the pushes go through Home Assistant itself, to
 every phone that has the Home Assistant Companion app. On the add-on there is nothing to set up at all; on Windows,
-Docker or Linux it uses the Home Assistant address and access token from the Entities & dashboard container below.
+Docker or Linux it uses the Home Assistant address and access token from the Home Assistant & automations container below.
 
 The messages are short on purpose — the phone shows the mower's name as the title, the body says what it is doing:
 
 | Mowing | Docking & charging | Problems | Toolkit actions |
 |---|---|---|---|
-| Job started (with the schedule's name) | Docking (41%) | Error: Blade motor stalled | Schedule Weekdays failed: … |
-| Resuming job: Back Lawn | Docking to recharge (18%) | EMERGENCY STOP | Toolkit updated to 1.60.2 |
-| Back Lawn done | Docked, charging (41%) | Error cleared | Toolkit update failed |
-| Job complete: 3 zones, 412 m², 58 min (41%) | Fully charged | Stuck in Back Lawn | Needs you: auto-resume gave up |
-| Paused in Back Lawn / Paused: RTK low | Stopped in the yard | Lifted | PAUSE NOT CONFIRMED, still Mowing |
-| | Rain, docking | Offline / Back online | Safety guard RTK precision failed |
-| | | Geo-fence lock | Docking, battery 15% |
+| Mowing started: Front, Back Lawn | Returning to dock to charge — job remaining | Error: Blade motor stalled | Schedule Weekdays failed: … |
+| Resuming job: Back Lawn | Returning to dock to charge — job complete | EMERGENCY STOP | Schedule Weekdays skipped: … |
+| Zone complete: Back Lawn | Fully charged | Error cleared | Toolkit updated to 1.60.2 |
+| Job complete: 3 zones, 412 m², 58 min (41%) | Stopped in the yard | Stuck in Back Lawn | Toolkit update failed |
+| Job canceled / Job ended at 41% — unfinished | | Lifted | Needs you: auto-resume gave up |
+| Paused in Back Lawn / Paused: RTK low | | Offline / Back online | PAUSE NOT CONFIRMED, still Mowing |
+| | | Geo-fence lock | Safety guard RTK precision failed |
 | | | Charging fault | Safety stop: … |
-| | | Mower message #14 | Pass 1 of 2 done / Multi-pass stopped: … |
+| | | Mower message #15 | Pass 1 of 2 done / Multi-pass stopped: … |
 | | | | Sign in to Lymow again |
+| | | | Mow canceled: not started by the Toolkit |
 
 Cause and effect are one push: when the Toolkit pauses the mower for RTK precision or a lost base link, the Paused
 line carries the reason and the mower's own Paused a moment later is not repeated; a resume the Toolkit made rides
 in the Resuming job line ("Resuming job: Back Lawn, RTK back"). **Resuming job** names the first zone of the job the
-mower has not finished — where it is heading, even when it sets off from the dock. A mid-job recharge break is two
-pushes, "Docking to recharge" and "Resuming job"; Docked and Fully charged are not repeated for it. When every zone of
-the job is done, the drive back is "Job complete" with the totals. "Error" waits ten seconds for the fault's name.
+mower has not finished — where it is heading, even when it sets off from the dock. **Each trip to the dock is one
+push** *(v2.8.5)*, sent once its outcome is known: "Returning to dock to charge — job remaining" (or "job remaining,
+won't resume on its own" with Recharge & Resume off, plus "(rain)" for a rain return), "— job complete", "— job
+canceled" or "— job ended at 41%". A recharge break is that push and then "Resuming job"; Fully charged is not sent
+for it. An error's drive home is told by the error's own push. Docking, Docked, Rain and low-battery docking still
+fire the Home Assistant event, but are not pushed to the phone. "Error" waits ten seconds for the fault's name.
 
 **Every notification has its own switch.** **Choose notifications…** opens the full list of the 31 messages — one row
 per message, each with an on/off switch, the exact text the phone will show, and a **Test** button that sends that one
 message to your phones now. All on / All off per group, Defaults, and a search box; the count beside the button shows
 how many are on. It is one list for the whole account, saved on the Toolkit, so every browser sees the same. A message
-is pushed only when Push notifications is on, its group is on and its own switch is on; the event entity still fires
-for every event. The messages and their buttons arrive in the language set in Settings. **Pause, Resume, Dock, Cancel
-task and Clear error** buttons ride on the notification and use the same command path as the dashboard's buttons, so
+is pushed only when Push notifications to the Home Assistant app is on, its group is on and its own switch is on; the event entity still fires
+for every event. The messages and their buttons arrive in the language set in Settings. **Pause, Resume, Dock, Stop and
+dock, Cancel task and Clear error** buttons ride on the notification and use the same command path as the dashboard's buttons, so
 they need **Allow Home Assistant to control the mower**. Each event also fires a Home Assistant **event entity** per
 mower, for your own automations and speaker announcements.
 
-Notifications do not depend on the event log: they are sent even with Log events switched off.
+Notifications do not depend on the event log: they are sent even with Record events switched off.
 
 ---
 
@@ -152,11 +156,11 @@ switching on again is one click. Off stays off, on the add-on too.
 
 **"Home Assistant already has an MQTT integration…"** — Home Assistant allows only one MQTT
 integration, and none of your mower's entities arrived through the one it has, so it points at a
-different broker. Remove it under **Settings → Devices & Services → MQTT** and press Set up again.
+different broker. Remove it under **Settings → Devices & Services → MQTT**, then switch **Enable Home Assistant & automations** off and back on, with the removals unticked.
 If you only just turned the feed on, wait a few seconds and retry first.
 
-**Nothing appears in Home Assistant** — check **Publish to Home Assistant** is on and the panel
-says connected. Broker address, username and password are the usual culprits.
+**Nothing appears in Home Assistant** — check **Enable Home Assistant & automations** is on and the panel
+says **On.** with a number of entities. Broker address, username and password are the usual culprits.
 
 **The buttons and switches are missing** — **Allow Home Assistant to control the mower** is off.
 With it off they are not published at all, so there is nothing in Home Assistant to find.
@@ -164,8 +168,8 @@ With it off they are not published at all, so there is nothing in Home Assistant
 **"Home Assistant rejected the token"** — tokens can be revoked and do not survive some restores.
 Create a new one and paste it again.
 
-**"Not connected. Check the address, port, username and password."** — usually the broker login has
-been deleted in Home Assistant. Press **Setup Home Assistant** again: it notices the login no longer
+**"This Toolkit is not publishing: broker did not acknowledge the connection."** — usually the broker login has
+been deleted in Home Assistant. Switch **Enable Home Assistant & automations** off and back on, with the removals unticked: it notices the login no longer
 works, creates a new one and reconnects. A broker of your own is never touched.
 
 More in **[Troubleshooting](Troubleshooting)**.

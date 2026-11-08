@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Updating) · [🇳🇱 Nederlands](Updating-nl) · [🇩🇪 Deutsch](Updating-de) · [🇫🇷 Français](Updating-fr) · **🇪🇸 Español** · [🇩🇰 Dansk](Updating-da) · [🇫🇮 Suomi](Updating-fi) · [🇸🇪 Svenska](Updating-sv) · [🇨🇿 Čeština](Updating-cs) · [🇸🇰 Slovenčina](Updating-sk) · [🇭🇺 Magyar](Updating-hu) · [🇪🇪 Eesti](Updating-et) · [🇱🇻 Latviešu](Updating-lv) · [🇱🇹 Lietuvių](Updating-lt) · [🇮🇹 Italiano](Updating-it) · [🇵🇹 Português](Updating-pt)
+🌐 [🇬🇧 English](Updating) · [🇳🇱 Nederlands](Updating-nl) · [🇩🇪 Deutsch](Updating-de) · [🇫🇷 Français](Updating-fr) · **🇪🇸 Español** · [🇩🇰 Dansk](Updating-da) · [🇫🇮 Suomi](Updating-fi) · [🇸🇪 Svenska](Updating-sv) · [🇨🇿 Čeština](Updating-cs) · [🇸🇰 Slovenčina](Updating-sk) · [🇭🇺 Magyar](Updating-hu) · [🇪🇪 Eesti](Updating-et) · [🇱🇻 Latviešu](Updating-lv) · [🇱🇹 Lietuvių](Updating-lt) · [🇮🇹 Italiano](Updating-it) · [🇵🇹 Português](Updating-pt) · [🇨🇳 简体中文](Updating-zh) · [🇵🇱 Polski](Updating-pl) · [🇭🇷 Hrvatski](Updating-hr) · [🇸🇮 Slovenščina](Updating-sl) · [🇳🇴 Norsk bokmål](Updating-nb) · [🇲🇾 Bahasa Melayu](Updating-ms) · [🇮🇳 தமிழ்](Updating-ta)
 
 # Actualizar
 
@@ -22,7 +22,7 @@ Tus datos se conservan en cualquier caso.
 
 ## El aviso de actualización
 
-Un **⚠️** parpadeante aparece junto al **📖** de la cabecera cuando hay una versión nueva disponible.
+Un **⚠️** parpadeante aparece en la cabecera, después de **☕ Donar**, cuando hay una versión nueva disponible.
 Haz clic en él para ver qué ha cambiado y luego en **Actualizar ahora** (Windows, macOS, Linux).
 
 Aparece incluso cuando el robot está desconectado o no hay ningún robot conectado *(v2.8.4)*: el Toolkit lo comprueba al abrirse la página,
@@ -44,8 +44,8 @@ Desde la **v2.7.1**, Actualizaciones es **su propia pestaña**, junto a Resumen,
 
 | Ajuste | Qué hace |
 |---|---|
-| **Buscar actualizaciones** | Comprueba ahora mismo, en lugar de esperar a la siguiente comprobación programada |
-| **Con qué frecuencia** | Horas, días, semanal, mensual — o nunca |
+| **Buscar actualizaciones** (desplegable) | Con qué frecuencia mirar: cada 4 o 12 horas, a diario, semanal, mensual — o nunca |
+| **Buscar actualizaciones** (botón) | Comprueba ahora mismo, en lugar de esperar a la siguiente comprobación programada |
 | **Instalar actualizaciones automáticamente** | Instala a la hora que elijas. **La v2.8.1 lo activa una vez en todas las instalaciones**, con un aviso — desactívalo aquí y se queda desactivado |
 | **Instalar a las** | La hora del día para las instalaciones automáticas — elige una en la que el robot esté normalmente acoplado |
 | **Versión a la que volver** | Volver a una versión anterior |
@@ -77,8 +77,8 @@ Usa **Actualizar ahora**, o descarga el **`.msi`** más reciente y ejecútalo. S
 encima — cualquier versión sobre cualquier otra — y limpia tras de sí. El servicio se reinicia por sí solo,
 y tu icono de la bandeja vuelve.
 
-¿Vienes de una instalación antigua en **`.exe`**? Desinstálala primero en Configuración → Aplicaciones y luego instala
-el `.msi`.
+¿Vienes de una instalación antigua con **`.exe`**? Usa **Actualizar ahora** o ejecuta el `.msi`: se queda con el mismo servicio y
+la misma carpeta de instalación y elimina la entrada antigua del `.exe` de Agregar o quitar programas. No hace falta desinstalar antes.
 
 **Espacio en disco.** Hasta la v1.46.1, cada máquina que se hubiera actualizado alguna vez conservaba el último instalador que había usado —
 unos **143 MB**, con el registro de instalación — y nada lo eliminaba nunca. Desde la v1.46.2 ambos se
@@ -141,12 +141,12 @@ services:
 Luego `docker compose pull && docker compose up -d`. A partir de entonces las actualizaciones son una descarga.
 Tu `./data` — inicio de sesión, ajustes, copias de seguridad del mapa — no se toca.
 
-**Para actualizar automáticamente**, ejecuta [Watchtower](https://containrrr.dev/watchtower/) junto a él:
+**Para actualizar automáticamente**, ejecuta [Watchtower](https://hub.docker.com/r/nickfedor/watchtower) (la bifurcación mantenida que usa la pestaña Actualizaciones) junto a él:
 
 ```bash
 docker run -d --name watchtower --restart unless-stopped \
   -v /var/run/docker.sock:/var/run/docker.sock \
-  containrrr/watchtower --cleanup lymow-toolkit
+  nickfedor/watchtower --cleanup lymow-toolkit
 ```
 
 Tu carpeta `./data` no se toca en ningún caso.

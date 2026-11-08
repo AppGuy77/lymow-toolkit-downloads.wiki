@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Advanced-Data-Tab) · [🇳🇱 Nederlands](Advanced-Data-Tab-nl) · [🇩🇪 Deutsch](Advanced-Data-Tab-de) · [🇫🇷 Français](Advanced-Data-Tab-fr) · [🇪🇸 Español](Advanced-Data-Tab-es) · [🇩🇰 Dansk](Advanced-Data-Tab-da) · **🇫🇮 Suomi** · [🇸🇪 Svenska](Advanced-Data-Tab-sv) · [🇨🇿 Čeština](Advanced-Data-Tab-cs) · [🇸🇰 Slovenčina](Advanced-Data-Tab-sk) · [🇭🇺 Magyar](Advanced-Data-Tab-hu) · [🇪🇪 Eesti](Advanced-Data-Tab-et) · [🇱🇻 Latviešu](Advanced-Data-Tab-lv) · [🇱🇹 Lietuvių](Advanced-Data-Tab-lt) · [🇮🇹 Italiano](Advanced-Data-Tab-it) · [🇵🇹 Português](Advanced-Data-Tab-pt)
+🌐 [🇬🇧 English](Advanced-Data-Tab) · [🇳🇱 Nederlands](Advanced-Data-Tab-nl) · [🇩🇪 Deutsch](Advanced-Data-Tab-de) · [🇫🇷 Français](Advanced-Data-Tab-fr) · [🇪🇸 Español](Advanced-Data-Tab-es) · [🇩🇰 Dansk](Advanced-Data-Tab-da) · **🇫🇮 Suomi** · [🇸🇪 Svenska](Advanced-Data-Tab-sv) · [🇨🇿 Čeština](Advanced-Data-Tab-cs) · [🇸🇰 Slovenčina](Advanced-Data-Tab-sk) · [🇭🇺 Magyar](Advanced-Data-Tab-hu) · [🇪🇪 Eesti](Advanced-Data-Tab-et) · [🇱🇻 Latviešu](Advanced-Data-Tab-lv) · [🇱🇹 Lietuvių](Advanced-Data-Tab-lt) · [🇮🇹 Italiano](Advanced-Data-Tab-it) · [🇵🇹 Português](Advanced-Data-Tab-pt) · [🇨🇳 简体中文](Advanced-Data-Tab-zh) · [🇵🇱 Polski](Advanced-Data-Tab-pl) · [🇭🇷 Hrvatski](Advanced-Data-Tab-hr) · [🇸🇮 Slovenščina](Advanced-Data-Tab-sl) · [🇳🇴 Norsk bokmål](Advanced-Data-Tab-nb) · [🇲🇾 Bahasa Melayu](Advanced-Data-Tab-ms) · [🇮🇳 தமிழ்](Advanced-Data-Tab-ta)
 
 # 📜 Lisätiedot-välilehti
 
@@ -12,7 +12,7 @@ Valmiit leikkuusi ja juoksevat kokonaismäärät: leikattu pinta-ala, käytetty 
 
 ## Reaaliaikainen diagnostiikka 🧰
 
-- **Moottori ja terä** — ajo- ja teräongelmat, joita leikkuri ilmoittaa, selkokielellä:
+- **Moottorin ja terien tila** — ajo- ja teräongelmat, joita leikkuri ilmoittaa, selkokielellä:
   ylikuumeneminen, jumi/vastus, ylivirta, jumissa, nosto/kallistus. Myös moottorin lämpötila ja virrankulutus
   ovat täällä; suuri virta tarkoittaa, että moottori kamppailee jotakin vastaan.
 - **Toolkit-tietokone** — vapaa tila asemalla, jolla Toolkitin data on, reaaliajassa. Muuttuu punaiseksi alle
@@ -23,7 +23,7 @@ Valmiit leikkuusi ja juoksevat kokonaismäärät: leikattu pinta-ala, käytetty 
 - **RTK / GPS** — paikannuksen laatu (Ei paikannusta / Kelluva / RTK kiinnitetty) Toolkitin tuomiona leikkurin paikannuslipusta ja RTK-vastaanottimen omasta tuoreesta lukemasta (huomautus kertoo, kumpi ratkaisi, kun ne ovat eri mieltä), vaakasuuntainen tarkkuus metreinä, seuratut satelliitit taajuusalueittain, signaali-kohinasuhde ja tukiaseman korjaustiedon ikä (pienempi on tuoreempi ja parempi).
 - **Verkko / mobiiliverkko** — millä yhteydellä leikkuri on, Wi-Fi-verkon nimi ja signaali, LTE-signaali, SIM-kortin
   tila.
-- **”Kaikki”** — jokainen arvo, jonka leikkuri lähettää, raakana. Hyödyllinen, kun joku pyytää sinua tarkistamaan
+- **Kaikki (kaikki tulkitut kentät)** — jokainen arvo, jonka leikkuri lähettää, raakana. Hyödyllinen, kun joku pyytää sinua tarkistamaan
   jotain tiettyä.
 
 Vie osoitin minkä tahansa arvon vieressä olevan **?**-merkin päälle saadaksesi selkokielisen selityksen siitä, mitä se tarkoittaa.
@@ -77,7 +77,7 @@ Kuinka paljon Toolkit viestii tämän leikkurin kanssa Lymow-pilven kautta:
 - **Tila** — mitä se tekee juuri nyt, yhdellä rivillä:
   - **Lepotilassa** — ei yhteyttä, mitään ei lähetetä, kuten virallinen sovellus suljettuna; Lymow'n seuraava viesti herättää sen.
   - **Pysähdyksissä** — ei tallennettavaa, mitään ei lähetetä; lepotilaan minuutin kuluessa.
-  - **Lataa** — akku luetaan 5 minuutin välein *Täyteen ladattu* -ilmoitustasi varten.
+  - **Lataus** — akku luetaan 5 minuutin välein *Täyteen ladattu* -ilmoitustasi varten.
   - **Leikkaa** — yksi viesti 30 sekunnin välein (leikkuri ilmoittaa sijaintinsa ja tilansa itse); kun lämpökartta
     on päällä, jokainen leikkurin vastaanottimen tekemä RTK-lukema; kun vain vahti on päällä, yksi 15 sekunnin välein.
   - **Tämä sivu on auki** — tila 3 sekunnin välein ja leikatun alueen väritys 3 sekunnin välein leikkuun aikana.
@@ -111,8 +111,8 @@ Päivätty historia kaikesta olennaisesta:
   sen laukaisivat.
 - Jokainen **virhe ja varoitus, jonka leikkuri ilmoittaa, käännettynä selkokielelle** — ”Terän
   ylivirta”, ”Leikkuri jumissa”, ”Heikko RTK-signaali” ja niin edelleen.
-- **Yhteystapahtumat** — yhteyden katkeamiset, uudelleenyhdistämiset ja tilin päällekkäiskäyttö (”toinen
-  sovellus käyttää tätä tiliä”).
+- **Yhteystapahtumat** — yhteyden katkeamiset, uudelleenyhdistämiset ja tilin päällekkäiskäyttö (”Toinen
+  sovellus käyttää tämän Lymow-tilin yhteyttä”).
 - **RTK-tukiaseman vaihdot**, mukana kunkin sarjanumeron 4 viimeistä merkkiä ja tieto siitä, kuka tukiaseman vaihtoi.
 - *(v2.8.1)* **📤 Lähetetty leikkurille** — jokainen Toolkitin lähettämä komento ja se, mikä sen lähetti, joten ”EI Toolkitin
   antama komento” voidaan tarkistaa luettelosta. Jokainen muutos siinä, mitä leikkuri tekee, kirjataan nyt heti sen
@@ -120,7 +120,7 @@ Päivätty historia kaikesta olennaisesta:
   merkitään Toolkitin tekemäksi, leikkurin oman ajastuksen aloittama leikkuu nimetään sellaiseksi joka kerta, ja aloitus,
   josta leikkuri ilmoittaa hetken myöhemmin, saa jatkorivin.
 - *(v2.8.1)* Rivit **Lymow'n omat viestit** (📲 ”Leikkuu on alkanut…”), **Varoitukset ja virheet tallennettu** ja **Peruuta
-  leikkuut, joita Toolkit ei aloittanut: päällä/pois** sekä rivit **😴 Yhteys pilveen katkaistu / ⏰ Yhdistetty uudelleen pilveen** syineen.
+  leikkuut, joita Toolkit ei aloittanut: päällä/pois** sekä rivit **😴 Yhteys pilveen katkaistu, kunnes sitä tarvitaan / ⏰ Yhdistetty uudelleen pilveen** syineen.
 
 Jokaisella rivillä on kellonajan lisäksi myös **päivämäärä**.
 
@@ -148,7 +148,7 @@ LoRa-radion tai GPS-navigoinnin ongelmien jäljittämiseen.
   merkitystä: aiemmin loki näytti, kuinka usein *Toolkit* kysyi, eikä sitä, kuinka usein *leikkurisi* ilmoitti
   tiedot, joten nopeasti ilmoittava leikkuri näytti samalta kuin hitaasti ilmoittava. **Se käyttää huomattavasti
   enemmän dataa ollessaan päällä — kytke se pois, kun olet saanut kaappauksen valmiiksi.**
-- Lajittele se, suodata GPS:n tai LoRan mukaan, **📋 kopioi** se tai **vie CSV- tai TXT-muotoon** — lataus
+- Lajittele se, suodata GNSS:n tai LoRan mukaan, **📋 kopioi** se tai **vie CSV- tai TXT-muotoon** — lataus
   vastaa sitä välilehteä, jolla olet.
 - Jokainen rivi alkaa sarakkeella **Leikkuri** — mikä laite sen tuotti, jotta useiden laitteiden lokit pysyvät
   tunnistettavina — jota seuraa **Tila**: mitä tuo leikkuri teki sillä hetkellä (Leikkaa, Keskeytetty,

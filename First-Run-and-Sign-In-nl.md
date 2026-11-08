@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](First-Run-and-Sign-In) · **🇳🇱 Nederlands** · [🇩🇪 Deutsch](First-Run-and-Sign-In-de) · [🇫🇷 Français](First-Run-and-Sign-In-fr) · [🇪🇸 Español](First-Run-and-Sign-In-es) · [🇩🇰 Dansk](First-Run-and-Sign-In-da) · [🇫🇮 Suomi](First-Run-and-Sign-In-fi) · [🇸🇪 Svenska](First-Run-and-Sign-In-sv) · [🇨🇿 Čeština](First-Run-and-Sign-In-cs) · [🇸🇰 Slovenčina](First-Run-and-Sign-In-sk) · [🇭🇺 Magyar](First-Run-and-Sign-In-hu) · [🇪🇪 Eesti](First-Run-and-Sign-In-et) · [🇱🇻 Latviešu](First-Run-and-Sign-In-lv) · [🇱🇹 Lietuvių](First-Run-and-Sign-In-lt) · [🇮🇹 Italiano](First-Run-and-Sign-In-it) · [🇵🇹 Português](First-Run-and-Sign-In-pt)
+🌐 [🇬🇧 English](First-Run-and-Sign-In) · **🇳🇱 Nederlands** · [🇩🇪 Deutsch](First-Run-and-Sign-In-de) · [🇫🇷 Français](First-Run-and-Sign-In-fr) · [🇪🇸 Español](First-Run-and-Sign-In-es) · [🇩🇰 Dansk](First-Run-and-Sign-In-da) · [🇫🇮 Suomi](First-Run-and-Sign-In-fi) · [🇸🇪 Svenska](First-Run-and-Sign-In-sv) · [🇨🇿 Čeština](First-Run-and-Sign-In-cs) · [🇸🇰 Slovenčina](First-Run-and-Sign-In-sk) · [🇭🇺 Magyar](First-Run-and-Sign-In-hu) · [🇪🇪 Eesti](First-Run-and-Sign-In-et) · [🇱🇻 Latviešu](First-Run-and-Sign-In-lv) · [🇱🇹 Lietuvių](First-Run-and-Sign-In-lt) · [🇮🇹 Italiano](First-Run-and-Sign-In-it) · [🇵🇹 Português](First-Run-and-Sign-In-pt) · [🇨🇳 简体中文](First-Run-and-Sign-In-zh) · [🇵🇱 Polski](First-Run-and-Sign-In-pl) · [🇭🇷 Hrvatski](First-Run-and-Sign-In-hr) · [🇸🇮 Slovenščina](First-Run-and-Sign-In-sl) · [🇳🇴 Norsk bokmål](First-Run-and-Sign-In-nb) · [🇲🇾 Bahasa Melayu](First-Run-and-Sign-In-ms) · [🇮🇳 தமிழ்](First-Run-and-Sign-In-ta)
 
 # Eerste keer starten en inloggen
 
@@ -22,7 +22,7 @@ Er zijn **twee aparte logins**, en die door elkaar halen is de meest voorkomende
 Vanaf een telefoon of een andere computer gebruik je `http://<that-computer's-IP>:8787`.
 
 *(v2.9)* Als een ander programma 8787 al gebruikt, neemt de Toolkit de volgende vrije poort (8788, 8789, daarna 8792–8799) en
-houdt die vanaf dat moment vast; de snelkoppelingen, het systeemvak, de QR-code voor je telefoon en **Instellingen → Toegang op afstand** tonen
+houdt die vanaf dat moment vast; de snelkoppelingen, het systeemvak, de QR-code voor je telefoon en **Instellingen → Telefoontoegang & meldingen** tonen
 de echte link.
 
 ## Stap 2 — Stel je dashboardwachtwoord in
@@ -52,11 +52,11 @@ met alleen een nieuw wachtwoord bij je maaier kan.
 Kies je **regio** en log in. De regio moet overeenkomen met de regio waarin je Lymow-account is
 aangemaakt:
 
-- **VS**
-- **Europa**
-- **Sydney**
-- **Hongkong**
-- **Singapore**
+- **VS Oost (Ohio) — Amerika**
+- **Europa (Ierland)**
+- **Azië en Stille Oceaan (Sydney)**
+- **Azië en Stille Oceaan (Hongkong)**
+- **Azië en Stille Oceaan (Singapore)**
 
 > **Zie je je maaier niet?** Negen van de tien keer is het de verkeerde regio. Gebruik **Uitloggen** →
 > **Uitloggen op dit apparaat** in de kopbalk en log opnieuw in met een andere regio.

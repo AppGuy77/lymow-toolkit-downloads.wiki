@@ -1,4 +1,4 @@
-🌐 **🇬🇧 English** · [🇳🇱 Nederlands](Remote-Tab-nl) · [🇩🇪 Deutsch](Remote-Tab-de) · [🇫🇷 Français](Remote-Tab-fr) · [🇪🇸 Español](Remote-Tab-es) · [🇩🇰 Dansk](Remote-Tab-da) · [🇫🇮 Suomi](Remote-Tab-fi) · [🇸🇪 Svenska](Remote-Tab-sv) · [🇨🇿 Čeština](Remote-Tab-cs) · [🇸🇰 Slovenčina](Remote-Tab-sk) · [🇭🇺 Magyar](Remote-Tab-hu) · [🇪🇪 Eesti](Remote-Tab-et) · [🇱🇻 Latviešu](Remote-Tab-lv) · [🇱🇹 Lietuvių](Remote-Tab-lt) · [🇮🇹 Italiano](Remote-Tab-it) · [🇵🇹 Português](Remote-Tab-pt)
+🌐 **🇬🇧 English** · [🇳🇱 Nederlands](Remote-Tab-nl) · [🇩🇪 Deutsch](Remote-Tab-de) · [🇫🇷 Français](Remote-Tab-fr) · [🇪🇸 Español](Remote-Tab-es) · [🇩🇰 Dansk](Remote-Tab-da) · [🇫🇮 Suomi](Remote-Tab-fi) · [🇸🇪 Svenska](Remote-Tab-sv) · [🇨🇿 Čeština](Remote-Tab-cs) · [🇸🇰 Slovenčina](Remote-Tab-sk) · [🇭🇺 Magyar](Remote-Tab-hu) · [🇪🇪 Eesti](Remote-Tab-et) · [🇱🇻 Latviešu](Remote-Tab-lv) · [🇱🇹 Lietuvių](Remote-Tab-lt) · [🇮🇹 Italiano](Remote-Tab-it) · [🇵🇹 Português](Remote-Tab-pt) · [🇨🇳 简体中文](Remote-Tab-zh) · [🇵🇱 Polski](Remote-Tab-pl) · [🇭🇷 Hrvatski](Remote-Tab-hr) · [🇸🇮 Slovenščina](Remote-Tab-sl) · [🇳🇴 Norsk bokmål](Remote-Tab-nb) · [🇲🇾 Bahasa Melayu](Remote-Tab-ms) · [🇮🇳 தமிழ்](Remote-Tab-ta)
 
 # 📷 Remote Tab
 
@@ -49,7 +49,7 @@ buttons handle blade speed, deck height, drive speed, stop and more. On the Remo
 camera at fullscreen** by itself, so on a phone you don't switch between the two; the **Start** button turns the camera and
 the controls on and off. **Set up controller** (Remote → Remote options) walks you through it once per kind of device —
 find it, choose up / down / left / right, assign the buttons — and a ✓ shows when a kind of device is set up. The analog
-stick is proportional; the **D-pad** drives at the Arrow responsiveness. On-screen prompts (like "Turn on the blades?")
+stick is proportional; the **D-pad** drives at the Arrow responsiveness. On-screen prompts (like "Turn on the mower blades?")
 can be answered from the controller. It drives only while the live camera picture is up, the same as the joystick. Most
 Xbox, PlayStation and MFi controllers work with no setup.
 
@@ -87,7 +87,7 @@ landscape by itself. The joystick always sits on top of everything else. The pos
 sized to your screen**, closes with a tap and reopens from the **map** button in the corner, so it
 never covers the joystick or the blade buttons.
 
-**Drive speed** is adjustable right there in the Remote tab.
+**Max drive speed** is adjustable right there in the Remote tab.
 
 > **Note on "moving speed":** the mower's *mowing* speed is set at the start of a mow, not
 > live. There is no cloud command to change how fast it drives mid-mow — that one is
@@ -101,8 +101,8 @@ never covers the joystick or the blade buttons.
   the mower — first stops the camera and the blades and takes the first mower out of remote control, so
   the joystick can never drive one mower on another mower's picture.
 - **A page that disappears mid-drive** (tab closed, phone locked, network lost) cannot send its stop, so
-  the Toolkit sends it: the mower is stopped within a second, and the event log says **Remote control: the
-  mower was stopped — the page driving it went quiet**.
+  the Toolkit sends it: the mower is stopped within a second, and the event log says **🛑 Remote control: the
+  mower was stopped** (… the controlling page went quiet mid-drive).
 - **A mower left in remote control** by the Toolkit — blades off, nobody driving it or watching its
   camera — is taken out of it after about a minute; a running mow is paused, never canceled. Remote control
   started from the official app is never touched. With **Keep camera on** switched on *(v2.8.4)*, only **Stop
@@ -129,7 +129,7 @@ The camera streams whether the mower is on your home **Wi-Fi** or out on **4G/ce
 - The status **always tells you which one you're on**, so you know when you're spending
   cellular data. On a phone it is short — **🛜** for Wi-Fi, **4G** for cellular — instead of a long
   line that used to run off the edge of the screen *(v2.7.1)*.
-- **Away from home, or when the direct link does not form, the picture comes "via Toolkit"** (v2.1.8): the
+- **Away from home, or when the direct link does not form, the picture comes "WiFi through the Toolkit"** (v2.1.8): the
   Toolkit fetches the mower's camera over your home network and relays it to you over its own signed-in
   connection — through the away link, Home Assistant and Nabu Casa. When the relay cannot show a picture the status
   says exactly why.
@@ -141,7 +141,7 @@ The camera streams whether the mower is on your home **Wi-Fi** or out on **4G/ce
   fast, then switches to the mower's own **direct Wi-Fi link** as soon as that connects — with the same delay, never
   through the cloud. If the direct link can't connect, the picture stays as it was, the **Event log** says why, and it
   isn't tried again on that browser for 30 minutes.
-- A **Camera link** control (**Auto / Wi-Fi / 4G**) lets you force it. Leave it on **Auto**,
+- A **Camera link** control (**Auto / WiFi / 4G**) lets you force it. Leave it on **Auto**,
   or pick **4G** if your mower only ever runs on cellular. It's on both camera views, in
   fullscreen and on every grid camera — one setting per mower, saved on the server, so it is
   the same on every device you sign in from and always comes back to your last choice. A
@@ -180,7 +180,7 @@ The camera streams whether the mower is on your home **Wi-Fi** or out on **4G/ce
   mower off the dock.
 - 4G start-up is watched: if no video arrives, it retries **once** automatically and then
   tells you plainly that it couldn't start, instead of spinning forever.
-- A feed that drops mid-stream says **"connection lost"** rather than looking like it's still
+- A feed that drops mid-stream says **"Link lost · waiting…"** rather than looking like it's still
   starting.
 
 More in **[Troubleshooting](Troubleshooting)**.
@@ -224,7 +224,7 @@ Power, Turbo — so the toolkit shows names rather than made-up RPM values. (The
 RPM the blade is really turning at is visible in
 **[Advanced Data](Advanced-Data-Tab)** diagnostics.)
 
-**Blade speed is four buttons** — Eco, Standard, Power, Turbo. Pick one, then press **Apply**.
+**Blade speed is four buttons** — Eco, Standard, Power, Turbo. Pick one, then press **Apply settings**.
 
 **What you see is what the blades are doing.** While the blades spin, the lit button is the speed
 they are actually running at, not the one you picked — pressing Turbo and not pressing Apply does
@@ -239,9 +239,9 @@ Driving by hand no longer means leaving the picture. In this tab's fullscreen vi
   **centered just under the status bar**, so they no longer cover the map button in the corner. If the
   blades are already spinning, tapping a speed changes it straight away. If they are off, tapping one
   **starts them**, so it asks first and still needs the live camera.
-- **Drive speed** and **cut height** along the bottom. Drive speed applies instantly (nothing is
+- **Drive** (drive speed) and **Deck** (cut height) along the bottom. Drive speed applies instantly (nothing is
   sent to the mower until you actually steer); cut height is sent when you let go of the slider.
-- **Task buttons** — **Resume / Pause**, **Dock** and **Cancel Task** — so you can stop, dock or
+- **Task buttons** — **Start mow / Pause / Resume**, **Dock** and **Cancel Task** — so you can stop, dock or
   resume the mower without leaving the video. If the mower has stopped on a fault, a banner tells you
   why and the Dock button becomes **⚠ Clear Fault**. These same buttons are also on the Overview
   page's pop-up camera, which is no longer view-only.
@@ -253,7 +253,7 @@ saying it happened.
 
 From **v1.50.2** the cut height slider **follows the mower's state** — it shows the mow, channel or
 docked height the mower is actually using, and is set on the mower when the remote camera starts. An
-optional **Remember my Remote settings** switch uses the height you last applied here instead. The
+optional **Save my settings** switch uses the height you last applied here instead. The
 deck is never moved while a mow is actively running.
 
 **Off** stops the blades and steps out of remote control — the camera keeps streaming and the
@@ -326,7 +326,10 @@ the recording back up *(v2.13.1)*.
 
 Also in the official app, so these are real mower settings:
 
-- **4G / cellular backup link** — turn the mower's cellular link on or off.
+- **Network priority** — in **Settings → Connectivity** (there is no 4G on/off switch): **WiFi preferred** — the
+  mower uses Wi-Fi when it is available and switches to 4G by itself if Wi-Fi drops — or **4G preferred** — it always
+  uses cellular data when 4G is available, and cellular data charges may apply. It is the same setting as the official
+  app's Settings → Network → Network Priority. Which link the *camera* uses is the **Camera link** choice above.
 - **Light** — the round 💡 button on the camera turns the lights on or off. It shows what the
   **mower itself** reports: your tap is held until the mower's own later report agrees, and if the
   mower drops the command the Toolkit re-sends it, up to three times, before showing the mower's

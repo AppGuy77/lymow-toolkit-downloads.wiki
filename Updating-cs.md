@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Updating) · [🇳🇱 Nederlands](Updating-nl) · [🇩🇪 Deutsch](Updating-de) · [🇫🇷 Français](Updating-fr) · [🇪🇸 Español](Updating-es) · [🇩🇰 Dansk](Updating-da) · [🇫🇮 Suomi](Updating-fi) · [🇸🇪 Svenska](Updating-sv) · **🇨🇿 Čeština** · [🇸🇰 Slovenčina](Updating-sk) · [🇭🇺 Magyar](Updating-hu) · [🇪🇪 Eesti](Updating-et) · [🇱🇻 Latviešu](Updating-lv) · [🇱🇹 Lietuvių](Updating-lt) · [🇮🇹 Italiano](Updating-it) · [🇵🇹 Português](Updating-pt)
+🌐 [🇬🇧 English](Updating) · [🇳🇱 Nederlands](Updating-nl) · [🇩🇪 Deutsch](Updating-de) · [🇫🇷 Français](Updating-fr) · [🇪🇸 Español](Updating-es) · [🇩🇰 Dansk](Updating-da) · [🇫🇮 Suomi](Updating-fi) · [🇸🇪 Svenska](Updating-sv) · **🇨🇿 Čeština** · [🇸🇰 Slovenčina](Updating-sk) · [🇭🇺 Magyar](Updating-hu) · [🇪🇪 Eesti](Updating-et) · [🇱🇻 Latviešu](Updating-lv) · [🇱🇹 Lietuvių](Updating-lt) · [🇮🇹 Italiano](Updating-it) · [🇵🇹 Português](Updating-pt) · [🇨🇳 简体中文](Updating-zh) · [🇵🇱 Polski](Updating-pl) · [🇭🇷 Hrvatski](Updating-hr) · [🇸🇮 Slovenščina](Updating-sl) · [🇳🇴 Norsk bokmål](Updating-nb) · [🇲🇾 Bahasa Melayu](Updating-ms) · [🇮🇳 தமிழ்](Updating-ta)
 
 # Aktualizace
 
@@ -22,7 +22,7 @@ Vaše data zůstávají v každém případě zachována.
 
 ## Oznámení o aktualizaci
 
-Když je k dispozici nová verze, vedle **📖** v záhlaví se objeví blikající **⚠️**.
+Když je k dispozici nová verze, v záhlaví za **☕ Přispět** se objeví blikající **⚠️**.
 Kliknutím zobrazíte, co se změnilo, a poté **Aktualizovat nyní** (Windows, macOS, Linux).
 
 Zobrazí se, i když je sekačka offline nebo není připojena žádná sekačka *(v2.8.4)*: Toolkit kontroluje aktualizace při otevření stránky,
@@ -44,8 +44,8 @@ Od verze **v2.7.1** je Aktualizace **samostatná karta**, vedle Přehledu, Ovlá
 
 | Nastavení | Co dělá |
 |---|---|
-| **Zkontrolovat aktualizace** | Podívá se hned teď, místo čekání na příští naplánovanou kontrolu |
-| **Jak často** | Hodiny, dny, týdně, měsíčně — nebo nikdy |
+| **Zkontrolovat aktualizace** (rozbalovací seznam) | Jak často hledat: každé 4 nebo 12 hodin, denně, týdně, měsíčně — nebo nikdy |
+| **Zkontrolovat aktualizace** (tlačítko) | Podívá se hned teď, místo čekání na příští naplánovanou kontrolu |
 | **Instalovat aktualizace automaticky** | Instaluje v čase, který si zvolíte. **Verze v2.8.1 tuto volbu jednou zapne u každé instalace**, s upozorněním — když ji zde vypnete, zůstane vypnutá |
 | **Instalovat v** | Denní doba pro automatické instalace — zvolte takovou, kdy je sekačka obvykle ve stanici |
 | **Verze pro návrat** | Návrat na dřívější verzi |
@@ -77,8 +77,8 @@ Použijte **Aktualizovat nyní**, nebo stáhněte novější **`.msi`** a spusť
 stávající verzi — jakákoli verze přes jakoukoli jinou — a po sobě uklidí. Služba se sama restartuje
 a ikona v oznamovací oblasti se vrátí.
 
-Přecházíte ze staré instalace **`.exe`**? Nejprve ji odinstalujte v Nastavení → Aplikace a poté nainstalujte
-`.msi`.
+Přecházíte ze staré instalace **`.exe`**? Použijte **Aktualizovat nyní** nebo spusťte `.msi` — převezme stejnou službu i
+instalační složku a odstraní starou položku `.exe` z Přidat nebo odebrat programy. Nejprve nic odinstalovávat nemusíte.
 
 **Místo na disku.** Až do v1.46.1 si každý stroj, který kdy aktualizoval, ponechával naposledy použitý instalátor —
 zhruba **143 MB**, spolu s instalačním protokolem — a nikdy je nic neodstranilo. Od v1.46.2 se oboje
@@ -141,12 +141,12 @@ services:
 Poté `docker compose pull && docker compose up -d`. Od té chvíle je aktualizace jen stažení.
 Váš adresář `./data` — přihlášení, nastavení, zálohy map — zůstává nedotčen.
 
-**Pro automatickou aktualizaci** spusťte vedle něj [Watchtower](https://containrrr.dev/watchtower/):
+**Pro automatickou aktualizaci** spusťte vedle něj [Watchtower](https://hub.docker.com/r/nickfedor/watchtower) (udržovanou odnož, kterou používá karta Aktualizace):
 
 ```bash
 docker run -d --name watchtower --restart unless-stopped \
   -v /var/run/docker.sock:/var/run/docker.sock \
-  containrrr/watchtower --cleanup lymow-toolkit
+  nickfedor/watchtower --cleanup lymow-toolkit
 ```
 
 Vaší složky `./data` se nic z toho nedotkne.

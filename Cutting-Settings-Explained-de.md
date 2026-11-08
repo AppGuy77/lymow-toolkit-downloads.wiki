@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Cutting-Settings-Explained) · [🇳🇱 Nederlands](Cutting-Settings-Explained-nl) · **🇩🇪 Deutsch** · [🇫🇷 Français](Cutting-Settings-Explained-fr) · [🇪🇸 Español](Cutting-Settings-Explained-es) · [🇩🇰 Dansk](Cutting-Settings-Explained-da) · [🇫🇮 Suomi](Cutting-Settings-Explained-fi) · [🇸🇪 Svenska](Cutting-Settings-Explained-sv) · [🇨🇿 Čeština](Cutting-Settings-Explained-cs) · [🇸🇰 Slovenčina](Cutting-Settings-Explained-sk) · [🇭🇺 Magyar](Cutting-Settings-Explained-hu) · [🇪🇪 Eesti](Cutting-Settings-Explained-et) · [🇱🇻 Latviešu](Cutting-Settings-Explained-lv) · [🇱🇹 Lietuvių](Cutting-Settings-Explained-lt) · [🇮🇹 Italiano](Cutting-Settings-Explained-it) · [🇵🇹 Português](Cutting-Settings-Explained-pt)
+🌐 [🇬🇧 English](Cutting-Settings-Explained) · [🇳🇱 Nederlands](Cutting-Settings-Explained-nl) · **🇩🇪 Deutsch** · [🇫🇷 Français](Cutting-Settings-Explained-fr) · [🇪🇸 Español](Cutting-Settings-Explained-es) · [🇩🇰 Dansk](Cutting-Settings-Explained-da) · [🇫🇮 Suomi](Cutting-Settings-Explained-fi) · [🇸🇪 Svenska](Cutting-Settings-Explained-sv) · [🇨🇿 Čeština](Cutting-Settings-Explained-cs) · [🇸🇰 Slovenčina](Cutting-Settings-Explained-sk) · [🇭🇺 Magyar](Cutting-Settings-Explained-hu) · [🇪🇪 Eesti](Cutting-Settings-Explained-et) · [🇱🇻 Latviešu](Cutting-Settings-Explained-lv) · [🇱🇹 Lietuvių](Cutting-Settings-Explained-lt) · [🇮🇹 Italiano](Cutting-Settings-Explained-it) · [🇵🇹 Português](Cutting-Settings-Explained-pt) · [🇨🇳 简体中文](Cutting-Settings-Explained-zh) · [🇵🇱 Polski](Cutting-Settings-Explained-pl) · [🇭🇷 Hrvatski](Cutting-Settings-Explained-hr) · [🇸🇮 Slovenščina](Cutting-Settings-Explained-sl) · [🇳🇴 Norsk bokmål](Cutting-Settings-Explained-nb) · [🇲🇾 Bahasa Melayu](Cutting-Settings-Explained-ms) · [🇮🇳 தமிழ்](Cutting-Settings-Explained-ta)
 
 # Schnitteinstellungen erklärt
 
@@ -65,10 +65,10 @@ Zonen mit unterschiedlichen Einstellungen **mähen zusammen in einem Durchlauf**
 auf dem Mäher, der Durchlauf muss also nicht aufgeteilt werden.
 
 Individuelle Zoneneinstellungen werden ✅ **auf dem Mäher gespeichert**: Bahnabstand, Muster, Kreuzschnittwinkel,
-Mähreihenfolge, Randrunden und -richtung, Sperrzonen-Runden, Hinderniserkennung, Randverfolgung, Entladung
-draußen, Schnitthöhe, Mähgeschwindigkeit und Messerdrehzahl werden alle in der Zone gespeichert, die du ausgewählt hast. Zonen, die du
-nicht individuell eingestellt hast, folgen deinen globalen Einstellungen und ändern sich mit ihnen. **Karten-Konfigurationsscan**
-(Einstellungen → Erweitert) listet für jede Zone auf, was sie selbst speichert und womit sie mähen wird.
+Mähreihenfolge, Randrunden und -richtung, Sperrzonen-Runden, Hinderniserkennung, Randverfolgung, Auswurf
+nach außen, Schnitthöhe, Mähgeschwindigkeit und Messerdrehzahl werden alle in der Zone gespeichert, die du ausgewählt hast. Zonen, die du
+nicht individuell eingestellt hast, folgen deinen globalen Einstellungen und ändern sich mit ihnen. **Kartenkonfiguration scannen (Bahnabstand usw.)**
+(Erweiterte Daten → Firmware-Feldscan) listet für jede Zone auf, was sie selbst speichert und womit sie mähen wird.
 
 ---
 
@@ -85,7 +85,7 @@ deinem nächsten Mähvorgang.
 | **Messerdrehzahl** | **Eco · Standard · Power · Turbo**, als vier Schaltflächen mit deiner Einstellung hervorgehoben *(v1.47.1)* — siehe unten. |
 
 **Verbindungswege** stehen unten im Panel unter einer eigenen Überschrift: **Mähwerkshöhe auf Verbindungswegen**,
-**Hinderniserkennung auf Verbindungswegen** (Standard **Smart**) und **Omniräder anheben**. Diese konfigurieren
+**Hinderniserkennung auf Verbindungswegen** (Standard **Smart**) und **Omniräder auf Verbindungswegen anheben**. Diese konfigurieren
 die Verbindungswege selbst, gelten also für die ganze Maschine — egal, ob du Zonen ausgewählt hast
 oder nicht. Sie werden vom Toolkit gespeichert und **bei jedem Mähstart erneut angewendet**, damit sie nicht
 unbemerkt auf die Standardwerte des Mähers zurückfallen.
@@ -123,16 +123,16 @@ Diese werden in die Karte selbst geschrieben, genauso sorgfältig, wie es die of
 | **Schnittwinkel** | **Optimiert** oder ein fester Winkel 0–180° — auch bei eingeschaltetem Kreuzschnitt (v2.12.0) |
 | **Kreuzschnittwinkel** | Der Kreuzungswinkel, den das Schachbrett verwendet, relativ zum ersten Durchgang |
 | **Kreuzschnitt-Farbe** | Die Farbe, in der die Karte den kreuzenden Durchgang malt (v1.47) |
-| **Kreuzschnitt-Transparenz** | Wie durchsichtig diese Farbe ist, damit du die beiden Durchgänge vergleichen kannst (v1.47) |
+| **Farbdeckkraft** | Wie durchsichtig diese Farbe ist (20–100 %), damit du die beiden Durchgänge vergleichen kannst (v1.47) |
 | **Bahnabstand** | **25 / 30 / 35 cm** (die Werte, die der Mäher akzeptiert) |
 | **Mähreihenfolge** | **Innenfläche zuerst**, **Rand zuerst** oder **Nur Innenfläche** |
 | **Randrunden** | Wie viele Randrunden |
 | **Randrichtung** | **Im Uhrzeigersinn**, **Gegen den Uhrzeigersinn** oder **Zufällig** |
 | **Sperrzonen-Randrunden** | Runden um Sperrzonen |
-| **Hindernisvermeidung** | Ein/Aus |
-| **Hinderniserkennung am Rand** | Ein/Aus |
-| **Randverfolgung** | **Präzise** oder **Versatz** |
-| **Entladung draußen** | Ein/Aus |
+| **Hindernisvermeidung** | **Keine**, **Nur Berührung**, **Smart** oder **Smart (Unkraut beim Fahren umfahren)** |
+| **Hinderniserkennung am Rand** | **Keine**, **Nur Berührung** oder **Smart** |
+| **Präzise Randverfolgung** | Ein/Aus |
+| **Auswurf nach außen deaktivieren** | Ein/Aus |
 
 **Jede einzelne davon wird nach dem Schreiben auf dem Mäher bestätigt** — auch Einstellungen, die auf
 „Aus“ oder null stehen. Das ist wichtig: Genau die gingen früher auf dem Weg zum Mäher stillschweigend
@@ -146,7 +146,7 @@ wirklich ankam. Bestätigt sich ein Schreibvorgang nicht, sagt dir das Toolkit d
 | Muster | Was es macht |
 |---|---|
 | **Zickzack** | Das normale Hin und Her. |
-| **Schachbrett** | Kreuzschnitt / kariert — zwei sich kreuzende Durchgänge im Kreuzungswinkel deiner Wahl. |
+| **Schachbrett (Kreuzschnitt)** | Kreuzschnitt / kariert — zwei sich kreuzende Durchgänge im Kreuzungswinkel deiner Wahl. |
 | **Adaptives Zickzack** | Zickzack, das sich an die Zonenform anpasst. |
 
 Das Schachbrettmuster wird mit genau der Kombination von Einstellungen gesendet, die der Mäher braucht, um
@@ -162,9 +162,9 @@ Der kreuzende Durchgang wird jetzt in **einer eigenen Farbe** gemalt — standar
 Wo er noch nicht war, ist darunter weiterhin gemäht zu sehen, sodass eine Lücke auffällt, solange es sich
 noch lohnt, etwas dagegen zu tun.
 
-Sowohl die Farbe als auch **ihre Durchsichtigkeit** stehen direkt neben dem Kontrollkästchen **Kreuzschnitt**, hier und
+Sowohl die Farbe als auch die **Farbdeckkraft** (wie durchsichtig sie ist) stehen direkt neben dem Kontrollkästchen **Kreuzschnitt**, hier und
 im Mehrfach-Durchgang-Panel. Es ist eine einzige Einstellung: Änderst du sie an einer Stelle, folgt die andere. Dreh
-die Transparenz herunter, um den ersten Durchgang durch den zweiten hindurch zu sehen und beide zu vergleichen.
+die **Farbdeckkraft** herunter, um den ersten Durchgang durch den zweiten hindurch zu sehen und beide zu vergleichen.
 
 Beide Farben bleiben nach dem Mähen auf der Karte — nach einem abgeschlossenen Mähvorgang, einem abgebrochenen und einer Rückkehr
 zur Ladestation. Ein neuer Mähvorgang löscht die Farbe **nur für die Zonen, die dieser Mähvorgang tatsächlich mäht**;
@@ -199,7 +199,7 @@ auf 2 Zoll (ca. 5 cm) abschließen. Deine normalen Einstellungen werden am Ende 
 **Zonen, die größer sind als eine Akkuladung, funktionieren.** Ist der Akku mitten im Durchgang leer, fährt der Mäher zur Ladestation,
 lädt und beendet diesen Durchgang von selbst (sein Verhalten „Aufladen & Fortsetzen“) — der Durchlauf bleibt bestehen,
 und der nächste Durchgang wird erst gesendet, wenn der aktuelle wirklich zu Ende ist. Die Übersicht zeigt
-„Durchgang 1 von 2 pausiert — lädt“, solange er wartet. Ist „Aufladen & Fortsetzen“ am Mäher ausgeschaltet,
+„Mehrfach-Durchgang · Durchgang 1/2 pausiert“, solange er wartet. Ist „Aufladen & Fortsetzen“ am Mäher ausgeschaltet,
 wartet der Durchlauf an der Ladestation, bis du den unfertigen Durchgang selbst fortsetzt.
 
 **„Nicht stören“-Zeiten funktionieren ebenfalls** *(v2.13)*. Beginnen sie mitten im Lauf, parkt der Mäher dafür mit
@@ -221,7 +221,7 @@ Der Kreuzungswinkel wird ebenfalls direkt dort eingestellt. Seit v2.12.0 behält
 gewählt hast (Optimiert oder dein eigener) — der Kreuzungswinkel ist relativ zu diesem ersten Durchgang, so wie es die offizielle App
 3.0.10 macht. Dein normales Muster wird wiederhergestellt, wenn der Lauf beendet ist.
 
-**Schnittwinkel der regulären Durchgänge** lässt die Nicht-Kreuz-Durchgänge einen festen Winkel verwenden, auch während du
+**Schnittwinkel** lässt die Nicht-Kreuz-Durchgänge einen festen Winkel verwenden, auch während du
 kreuzschneidest, und **Jeden Durchgang in einem anderen Winkel mähen** fächert die Durchgänge *ausgehend von* deinem Winkel auf (nicht
 von 0°). Dieses Kästchen ist nur dann nicht verfügbar, wenn es nichts gibt, wovon aus gedreht werden könnte — ein optimierter Winkel ohne
 Kreuzschnitt-Durchgang.
@@ -244,7 +244,7 @@ die du individuell eingestellt hast, gewinnt immer über den Standard.
 - **Drehung zurücksetzen** setzt jede betroffene Zone auf ihren ursprünglichen Winkel zurück; die Drehung läuft dann von dort weiter.
 
 Es läuft **anstelle** eines Mehrfach-Durchgang-Aufholens, nicht zusätzlich dazu. Der **[Zeitplaner](Calendar-and-Scheduling-de)**
-hat für wiederkehrende Mähvorgänge dieselbe Idee: **Den Schnittwinkel bei jedem Durchlauf drehen** lässt dich jetzt die Drehung
+hat für wiederkehrende Mähvorgänge dieselbe Idee: **Schnittwinkel pro Durchlauf drehen** lässt dich jetzt die Drehung
 pro Durchlauf wählen (1–179°) statt fester 30°.
 
 ## Praktische Rezepte
@@ -255,7 +255,7 @@ Mehrfach-Durchgang, 3 Durchgänge, Höhen stufenweise nach unten (z. B. hoch →
 
 **„Ich will Streifen, die kein Muster in den Rasen fahren.“**
 Schalte im Tab „Karte“ **Schnittwinkel-Versatz anpassen** ein und wähle, um wie viele Grad jeder Mähvorgang verschoben werden soll;
-oder verwende für geplante Mähvorgänge im **[Zeitplaner](Calendar-and-Scheduling-de)** **Den Schnittwinkel bei jedem Durchlauf drehen**
+oder verwende für geplante Mähvorgänge im **[Zeitplaner](Calendar-and-Scheduling-de)** **Schnittwinkel pro Durchlauf drehen**
 mit der gewünschten Drehung.
 
 **"Eine Zone ist grob und eine ein Schmuckstück."**
@@ -264,11 +264,11 @@ Wähle die andere Zone aus → stelle deine normalen Einstellungen ein → Speic
 ihren eigenen Einstellungen.
 
 **„Er skalpiert in Randnähe.“**
-Probiere **Randverfolgung: Versatz** und weniger Randrunden, und prüfe die Schnitthöhe gezielt in dieser
+Probiere **Präzise Randverfolgung** aus und weniger Randrunden, und prüfe die Schnitthöhe gezielt in dieser
 Zone.
 
 **„Das Schachbrettmuster ist nicht zu sehen.“**
-Muster = **Schachbrett**, und setze einen **Kreuzschnittwinkel**, der sich deutlich vom Haupt-Schnittwinkel
+**Mähmuster** = **Schachbrett (Kreuzschnitt)**, und setze einen **Kreuzschnittwinkel**, der sich deutlich vom Haupt-Schnittwinkel
 unterscheidet (45–90° Abstand sieht am besten aus).
 
 

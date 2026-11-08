@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Cutting-Settings-Explained) · [🇳🇱 Nederlands](Cutting-Settings-Explained-nl) · [🇩🇪 Deutsch](Cutting-Settings-Explained-de) · [🇫🇷 Français](Cutting-Settings-Explained-fr) · [🇪🇸 Español](Cutting-Settings-Explained-es) · [🇩🇰 Dansk](Cutting-Settings-Explained-da) · **🇫🇮 Suomi** · [🇸🇪 Svenska](Cutting-Settings-Explained-sv) · [🇨🇿 Čeština](Cutting-Settings-Explained-cs) · [🇸🇰 Slovenčina](Cutting-Settings-Explained-sk) · [🇭🇺 Magyar](Cutting-Settings-Explained-hu) · [🇪🇪 Eesti](Cutting-Settings-Explained-et) · [🇱🇻 Latviešu](Cutting-Settings-Explained-lv) · [🇱🇹 Lietuvių](Cutting-Settings-Explained-lt) · [🇮🇹 Italiano](Cutting-Settings-Explained-it) · [🇵🇹 Português](Cutting-Settings-Explained-pt)
+🌐 [🇬🇧 English](Cutting-Settings-Explained) · [🇳🇱 Nederlands](Cutting-Settings-Explained-nl) · [🇩🇪 Deutsch](Cutting-Settings-Explained-de) · [🇫🇷 Français](Cutting-Settings-Explained-fr) · [🇪🇸 Español](Cutting-Settings-Explained-es) · [🇩🇰 Dansk](Cutting-Settings-Explained-da) · **🇫🇮 Suomi** · [🇸🇪 Svenska](Cutting-Settings-Explained-sv) · [🇨🇿 Čeština](Cutting-Settings-Explained-cs) · [🇸🇰 Slovenčina](Cutting-Settings-Explained-sk) · [🇭🇺 Magyar](Cutting-Settings-Explained-hu) · [🇪🇪 Eesti](Cutting-Settings-Explained-et) · [🇱🇻 Latviešu](Cutting-Settings-Explained-lv) · [🇱🇹 Lietuvių](Cutting-Settings-Explained-lt) · [🇮🇹 Italiano](Cutting-Settings-Explained-it) · [🇵🇹 Português](Cutting-Settings-Explained-pt) · [🇨🇳 简体中文](Cutting-Settings-Explained-zh) · [🇵🇱 Polski](Cutting-Settings-Explained-pl) · [🇭🇷 Hrvatski](Cutting-Settings-Explained-hr) · [🇸🇮 Slovenščina](Cutting-Settings-Explained-sl) · [🇳🇴 Norsk bokmål](Cutting-Settings-Explained-nb) · [🇲🇾 Bahasa Melayu](Cutting-Settings-Explained-ms) · [🇮🇳 தமிழ்](Cutting-Settings-Explained-ta)
 
 # Leikkuuasetukset selitettynä
 
@@ -65,8 +65,8 @@ leikkurissa, joten ajoa ei tarvitse jakaa osiin.
 Aluekohtaiset asetukset ✅ **tallentuvat leikkuriin**: leikkuulinjojen väli, kuvio, ristileikkuun kulma, leikkuu-
 järjestys, reunakierrokset ja niiden suunta, kieltoalueen kierrokset, esteiden tunnistus, reunan seuranta, ulompi
 purkaus, leikkuukorkeus, leikkuunopeus ja terien nopeus tallentuvat kaikki valitsemallesi alueelle. Alueet, joita
-et ole mukauttanut, seuraavat yleisiä asetuksiasi ja muuttuvat niiden mukana. **Kartta-asetusten skannaus**
-(Asetukset → Lisäasetukset) luettelee jokaiselle alueelle, mitä se itse tallentaa ja millä asetuksilla se leikkaa.
+et ole mukauttanut, seuraavat yleisiä asetuksiasi ja muuttuvat niiden mukana. **Skannaa kartta-asetukset (leikkuulinjojen väli ym.)**
+(Lisätiedot → Laiteohjelmiston kenttäskannaus) luettelee jokaiselle alueelle, mitä se itse tallentaa ja millä asetuksilla se leikkaa.
 
 ---
 
@@ -121,16 +121,16 @@ Nämä kirjoitetaan itse karttaan, samalla huolellisella tavalla kuin virallinen
 | **Leikkuukulma** | **Optimoitu** tai kiinteä kulma 0–180° — myös ristileikkuun ollessa päällä (v2.12.0) |
 | **Ristileikkuun kulma** | Ristikkäiskulma, jota Shakkiruutu käyttää, suhteessa ensimmäiseen kertaan |
 | **Ristileikkuun väri** | Väri, jolla kartta maalaa ristikkäisen kerran (v1.47) |
-| **Ristileikkuun läpinäkyvyys** | Kuinka läpinäkyvä väri on, jotta voit verrata kahta kertaa (v1.47) |
+| **Värin peittävyys** | Kuinka läpinäkyvä väri on (20–100 %), jotta voit verrata kahta kertaa (v1.47) |
 | **Leikkuulinjojen väli** | **25 / 30 / 35 cm** (arvot, jotka leikkuri hyväksyy) |
 | **Leikkuujärjestys** | **Keskiosa ensin**, **Reuna ensin** tai **Vain keskiosa** |
 | **Reunakierrokset** | Kuinka monta reunakierrosta |
 | **Reunan suunta** | **Myötäpäivään**, **Vastapäivään** tai **Satunnainen** |
 | **Kieltoalueen reunakierrokset** | Kierrokset kieltoalueiden ympäri |
-| **Esteiden väistö** | Päällä/pois |
-| **Esteiden tunnistus reunalla** | Päällä/pois |
-| **Reunan seuranta** | **Tarkka** tai **Siirretty** |
-| **Ulompi purkaus** | Päällä/pois |
+| **Esteiden väistö** | **Ei mitään**, **Vain kosketus**, **Älykäs** tai **Älykäs (väistä rikkaruohot siirtyessä)** |
+| **Esteiden tunnistus reunalla** | **Ei mitään**, **Vain kosketus** tai **Älykäs** |
+| **Tarkka reunan seuranta** | Päällä/pois |
+| **Estä heitto ulospäin** | Päällä/pois |
 
 **Jokainen näistä vahvistetaan leikkurilta kirjoituksen jälkeen** — mukaan lukien asetukset, jotka on asetettu
 ”pois”- tai nolla-arvoon. Sillä on merkitystä: ne katosivat ennen hiljaa matkalla
@@ -144,7 +144,7 @@ tullut oikeasti voimaan. Jos kirjoitus ei vahvistu, Toolkit kertoo sinulle onnis
 | Kuvio | Mitä se tekee |
 |---|---|
 | **Siksak** | Tavallinen edestakainen. |
-| **Shakkiruutu** | Ristileikkuu / shakkiruutu — kaksi ristikkäistä kertaa valitsemallasi ristikkäiskulmalla. |
+| **Shakkiruutu (ristileikkuu)** | Ristileikkuu / shakkiruutu — kaksi ristikkäistä kertaa valitsemallasi ristikkäiskulmalla. |
 | **Mukautuva siksak** | Siksak, joka mukautuu alueen muotoon. |
 
 Shakkiruutukuvio lähetetään täsmälleen sillä asetusten yhdistelmällä, jonka leikkuri tarvitsee
@@ -160,9 +160,9 @@ Ristikkäinen kerta maalataan nyt **omalla värillään** — oletuksena oranssi
 Missä tahansa se ei ole vielä ehtinyt, alla näkyy silti leikattu jälki, joten väliin jäänyt kohta erottuu, kun sille
 vielä kannattaa tehdä jotain.
 
-Sekä väri että **kuinka läpinäkyvä se on** ovat aivan **Ristileikkuu**-valintaruudun vieressä, sekä täällä että
+Sekä väri että **Värin peittävyys** (kuinka läpinäkyvä se on) ovat aivan **Ristileikkuu**-valintaruudun vieressä, sekä täällä että
 monikertaleikkuun paneelissa. Se on yksi asetus: muuta sitä kummassa tahansa paikassa, niin toinen seuraa. Laske
-läpinäkyvyyttä nähdäksesi ensimmäisen kerran toisen läpi ja verrataksesi niitä.
+**Värin peittävyys** -arvoa nähdäksesi ensimmäisen kerran toisen läpi ja verrataksesi niitä.
 
 Molemmat värit pysyvät kartalla leikkuun jälkeen — valmiin leikkuun, peruutetun leikkuun ja
 latausasemalle paluun läpi. Uuden leikkuun aloittaminen tyhjentää maalin **vain niiltä alueilta, jotka leikkuu oikeasti leikkaa**;
@@ -197,7 +197,7 @@ korkeudella 2". Normaalit asetuksesi palautetaan automaattisesti, kun ajo päät
 **Yhtä lataussykliä suuremmat alueet toimivat.** Jos akku tyhjenee kesken kerran, leikkuri palaa latausasemalle,
 lataa ja viimeistelee kyseisen kerran itse (sen Lataa ja jatka -toiminto) — ajo pysyy odottamassa,
 ja seuraava kerta lähetetään vasta, kun nykyinen kerta oikeasti päättyy. Yleiskuva näyttää
-”Kerta 1/2 odottaa — ladataan”, kun se odottaa. Jos Lataa ja jatka on kytketty pois leikkurista,
+”Monikertaleikkuu · Kerta 1/2 odottaa”, kun se odottaa. Jos Lataa ja jatka on kytketty pois leikkurista,
 ajo odottaa latausasemalla, kunnes jatkat keskeneräisen kerran itse.
 
 **Myös Älä häiritse -ajat toimivat** *(v2.13)*. Jos ne alkavat kesken ajon, leikkuri pysäköityy niiden ajaksi leikkuu
@@ -218,7 +218,7 @@ Ristikkäiskulma asetetaan myös siinä samalla. Versiosta v2.12.0 alkaen ristil
 (Optimoidun tai oman kulmasi) — ristikkäiskulma on suhteessa tuohon ensimmäiseen kertaan, kuten virallinen sovellus
 3.0.10 sen tekee. Normaali kuviosi palautetaan, kun ajo päättyy.
 
-**Tavallisten kertojen leikkuukulma** antaa ei-ristikkäisten kertojen käyttää kiinteää kulmaa silloinkin, kun
+**Leikkuukulma** antaa ei-ristikkäisten kertojen käyttää kiinteää kulmaa silloinkin, kun
 ristileikkaat, ja **Leikkaa jokainen kerta eri kulmassa** viuhkoo kerrat *kulmastasi* (ei
 0°:sta). Tuo valintaruutu ei ole käytettävissä vain silloin, kun mistään ei ole kääntää — Optimoitu kulma ilman
 ristileikkuukertaa.
@@ -261,11 +261,11 @@ Valitse toinen alue → aseta tavalliset asetuksesi → Tallenna → **Valitut a
 omilla asetuksillaan.
 
 **”Se ajaa reunan lähellä liian lyhyeksi.”**
-Kokeile **Reunan seuranta: Siirtymä** ja vähemmän reunakierroksia, ja tarkista leikkuukorkeus juuri kyseisellä
+Kokeile kytkeä **Tarkka reunan seuranta** pois ja vähentää reunakierroksia, ja tarkista leikkuukorkeus juuri kyseisellä
 alueella.
 
 **”Shakkiruutukuvio ei näy.”**
-Kuvio = **Shakkiruutu**, ja aseta **ristileikkuun kulma** selvästi eri kuin pää-
+**Leikkuukuvio** = **Shakkiruutu (ristileikkuu)**, ja aseta **Ristileikkuun kulma** selvästi eri kuin pää-
 leikkuukulma (45–90° ero näyttää parhaalta).
 
 

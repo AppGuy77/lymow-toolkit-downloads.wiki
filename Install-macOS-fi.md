@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Install-macOS) · [🇳🇱 Nederlands](Install-macOS-nl) · [🇩🇪 Deutsch](Install-macOS-de) · [🇫🇷 Français](Install-macOS-fr) · [🇪🇸 Español](Install-macOS-es) · [🇩🇰 Dansk](Install-macOS-da) · **🇫🇮 Suomi** · [🇸🇪 Svenska](Install-macOS-sv) · [🇨🇿 Čeština](Install-macOS-cs) · [🇸🇰 Slovenčina](Install-macOS-sk) · [🇭🇺 Magyar](Install-macOS-hu) · [🇪🇪 Eesti](Install-macOS-et) · [🇱🇻 Latviešu](Install-macOS-lv) · [🇱🇹 Lietuvių](Install-macOS-lt) · [🇮🇹 Italiano](Install-macOS-it) · [🇵🇹 Português](Install-macOS-pt)
+🌐 [🇬🇧 English](Install-macOS) · [🇳🇱 Nederlands](Install-macOS-nl) · [🇩🇪 Deutsch](Install-macOS-de) · [🇫🇷 Français](Install-macOS-fr) · [🇪🇸 Español](Install-macOS-es) · [🇩🇰 Dansk](Install-macOS-da) · **🇫🇮 Suomi** · [🇸🇪 Svenska](Install-macOS-sv) · [🇨🇿 Čeština](Install-macOS-cs) · [🇸🇰 Slovenčina](Install-macOS-sk) · [🇭🇺 Magyar](Install-macOS-hu) · [🇪🇪 Eesti](Install-macOS-et) · [🇱🇻 Latviešu](Install-macOS-lv) · [🇱🇹 Lietuvių](Install-macOS-lt) · [🇮🇹 Italiano](Install-macOS-it) · [🇵🇹 Português](Install-macOS-pt) · [🇨🇳 简体中文](Install-macOS-zh) · [🇵🇱 Polski](Install-macOS-pl) · [🇭🇷 Hrvatski](Install-macOS-hr) · [🇸🇮 Slovenščina](Install-macOS-sl) · [🇳🇴 Norsk bokmål](Install-macOS-nb) · [🇲🇾 Bahasa Melayu](Install-macOS-ms) · [🇮🇳 தமிழ்](Install-macOS-ta)
 
 # Asennus macOS:ään
 
@@ -60,9 +60,9 @@ Kaksoisnapsauta **Lymow Toolkit** -kuvaketta työpöydälläsi. Se avaa osoittee
 ensin palvelun, jos se on pysäytetty. Jatka sitten kohtaan
 **[Ensimmäinen käyttökerta ja kirjautuminen](First-Run-and-Sign-In-fi)**.
 
-**iPhonesta/iPadista** samassa WiFi-verkossa käytä `http://<Macisi-IP>:8787`-linkkiä, jonka
+**iPhonesta/iPadista** samassa WiFi-verkossa käytä `http://<your-Mac's-IP>:8787`-linkkiä, jonka
 `install.sh` tulosti, ja käytä sitten sovelluksen QR-koodia → **Lisää Koti-valikkoon**, niin saat sen sovelluspainikkeeksi.
-(IP-osoite löytyy kohdasta  → Järjestelmäasetukset → Wi-Fi → Lisätiedot.) Jos macOS pyytää sallimaan
+(IP-osoite löytyy kohdasta Omenavalikko → Järjestelmäasetukset → Wi-Fi → Lisätiedot.) Jos macOS pyytää sallimaan
 saapuvat yhteydet, valitse **Salli**.
 
 ## Pysäyttäminen
@@ -134,7 +134,7 @@ Haluatko mieluummin kontin? Käytä sen sijaan **[Docker](Install-Docker-fi)**-l
 ## Päivittäminen
 
 Versiosta v1.44.0 alkaen Toolkit kertoo, kun uusi versio on julkaistu, ja voi asentaa sen puolestasi —
-**Asetukset → Päivitykset** tai ⚠️ yläpalkissa. Jos haluat päivittää käsin, lataa uudempi
+**Päivitykset**-välilehti tai ⚠️ yläpalkissa. Jos haluat päivittää käsin, lataa uudempi
 `lymow-mac`-julkaisu ja aja `sudo bash install.sh` uudelleen; se käyttää olemassa olevaa kirjautumistasi ja varmuuskopioitasi.
 Katso **[Päivittäminen](Updating-fi)**.
 

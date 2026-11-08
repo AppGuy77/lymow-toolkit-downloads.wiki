@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](RTK-and-Link-Heat-Maps) · [🇳🇱 Nederlands](RTK-and-Link-Heat-Maps-nl) · [🇩🇪 Deutsch](RTK-and-Link-Heat-Maps-de) · [🇫🇷 Français](RTK-and-Link-Heat-Maps-fr) · [🇪🇸 Español](RTK-and-Link-Heat-Maps-es) · [🇩🇰 Dansk](RTK-and-Link-Heat-Maps-da) · [🇫🇮 Suomi](RTK-and-Link-Heat-Maps-fi) · [🇸🇪 Svenska](RTK-and-Link-Heat-Maps-sv) · [🇨🇿 Čeština](RTK-and-Link-Heat-Maps-cs) · [🇸🇰 Slovenčina](RTK-and-Link-Heat-Maps-sk) · [🇭🇺 Magyar](RTK-and-Link-Heat-Maps-hu) · [🇪🇪 Eesti](RTK-and-Link-Heat-Maps-et) · [🇱🇻 Latviešu](RTK-and-Link-Heat-Maps-lv) · **🇱🇹 Lietuvių** · [🇮🇹 Italiano](RTK-and-Link-Heat-Maps-it) · [🇵🇹 Português](RTK-and-Link-Heat-Maps-pt)
+🌐 [🇬🇧 English](RTK-and-Link-Heat-Maps) · [🇳🇱 Nederlands](RTK-and-Link-Heat-Maps-nl) · [🇩🇪 Deutsch](RTK-and-Link-Heat-Maps-de) · [🇫🇷 Français](RTK-and-Link-Heat-Maps-fr) · [🇪🇸 Español](RTK-and-Link-Heat-Maps-es) · [🇩🇰 Dansk](RTK-and-Link-Heat-Maps-da) · [🇫🇮 Suomi](RTK-and-Link-Heat-Maps-fi) · [🇸🇪 Svenska](RTK-and-Link-Heat-Maps-sv) · [🇨🇿 Čeština](RTK-and-Link-Heat-Maps-cs) · [🇸🇰 Slovenčina](RTK-and-Link-Heat-Maps-sk) · [🇭🇺 Magyar](RTK-and-Link-Heat-Maps-hu) · [🇪🇪 Eesti](RTK-and-Link-Heat-Maps-et) · [🇱🇻 Latviešu](RTK-and-Link-Heat-Maps-lv) · **🇱🇹 Lietuvių** · [🇮🇹 Italiano](RTK-and-Link-Heat-Maps-it) · [🇵🇹 Português](RTK-and-Link-Heat-Maps-pt) · [🇨🇳 简体中文](RTK-and-Link-Heat-Maps-zh) · [🇵🇱 Polski](RTK-and-Link-Heat-Maps-pl) · [🇭🇷 Hrvatski](RTK-and-Link-Heat-Maps-hr) · [🇸🇮 Slovenščina](RTK-and-Link-Heat-Maps-sl) · [🇳🇴 Norsk bokmål](RTK-and-Link-Heat-Maps-nb) · [🇲🇾 Bahasa Melayu](RTK-and-Link-Heat-Maps-ms) · [🇮🇳 தமிழ்](RTK-and-Link-Heat-Maps-ta)
 
 # RTK ir ryšio žemėlapiai
 
@@ -125,7 +125,7 @@ Limitas ir stotelės spindulys naudoja **▼ ▲ mygtukus su langeliu, į kurį 
 mygtuką, kad judėtumėte greitai; žingsnis darosi smulkesnis, kuo skaičius mažesnis, todėl į 0,05 m pataikyti
 taip pat lengva kaip į 87 m — o slankiklis, apimantis visą intervalą, to niekada negalėtų, ypač pirštu.
 
-**Abu siekia iki 100 m.** Vejai tai skamba absurdiškai, ir vejai tai tikrai absurdiška. Tai skirta stotelėms
+**Limitas siekia iki 100 m; stotelės spindulys — iki 15 m.** 100 m limitas vejai skamba absurdiškai, ir vejai tai tikrai absurdiška. Jis skirtas stotelėms
 garaže, klojime ar už namo pasislėpusioms, kur vejapjovė gali rodyti *dešimtis metrų* neapibrėžtumo, kol
 išvažiuoja į atvirą vietą. Nustatyti tokį aukštą limitą iš esmės reiškia sakyti „čia nesaugoti“ — o tai
 tiksliai teisinga vietoje, kurioje vejapjovė ir taip orientuojasi pagal savo kamerą.
@@ -144,15 +144,15 @@ sienos: ryšys ten nutrūksta kaskart, o daugelyje tų vietų vejapjovė puikiai
 Pjovimo sustabdymas ten nėra sauga, tai tiesiog pertraukimas. Bet už dviejų zonų, prie kelio, nutrūkęs ryšys
 iš tikrųjų yra priežastis sustoti.
 
-Todėl kiekvienai zonai ir koridoriui galima nustatyti vieną iš trijų elgsenų:
+Todėl kiekviena zona ir koridorius laikosi jūsų bendrosios elgsenos, nebent jiems nustatote vieną iš dviejų perrašymų:
 
 | Elgsena | Kas ten įvyksta |
 |---|---|
-| **Pristabdyti kaip įprasta** (numatytoji) | Naudoja jūsų bendrą ryšio apsaugos nustatymą |
-| **Tik visiškai nutrūkus** | Tikras nutrūkimas vis tiek pristabdo; vien *silpnas* ryšys **čia** ignoruojamas |
+| *Be perrašymo* (numatytoji) | Naudoja jūsų bendrą ryšio apsaugos nustatymą. **Pašalinti pasirinktų perrašymą** grąžina vietą į šią būseną |
+| **Tik visiškai nutrūkus (ignoruoti silpną)** | Tikras nutrūkimas vis tiek pristabdo; vien *silpnas* ryšys **čia** ignoruojamas |
 | **Čia niekada nepristabdyti** | Ryšio apsauga toje vietoje visiškai išjungta |
 
-- Pasirinkite zonas / koridorius žemėlapyje, atidarykite 📡 **Ryšio žemėlapio ⚙️**, pasirinkite elgseną, spauskite
+- Pasirinkite zonas / koridorius žemėlapyje, atidarykite 📡 **Ryšio žemėlapio ⚙️**, pasirinkite **Elgsena pasirinktoms**, spauskite
   **Išsaugoti elgseną pasirinktoms**. Išsaugotos vietos, užvedus pelę, rodo 📡 ženkliuką.
 - Ten, kur vejapjovė gali būti keliose iš karto, galioja **griežčiausias** pasirinkimas — išimtis niekada
   nenusveria griežtesnio kaimyno.
@@ -177,7 +177,7 @@ Apsaugos, kurios veikia pagal visa tai — pristabdo ir tęsia pjovimą — yra
    fizika; planuokite jas apeidami.
 4. **Nustatykite tikslumo limitus pagal zonas** — griežtai, kur klaida brangi, laisvai, kur ne.
 5. **Padarykite išimtis patvirtintoms LoRa negyvosioms vietoms** — toms, kurias Ryšio žemėlapis kaskart rodo
-   raudonai ir kur žinote, kad vejapjovė toliau puikiai važiuoja. Pirmiausia naudokite *Tik visiškai nutrūkus*;
+   raudonai ir kur žinote, kad vejapjovė toliau puikiai važiuoja. Pirmiausia naudokite *Tik visiškai nutrūkus (ignoruoti silpną)*;
    *Čia niekada nepristabdyti* imkitės tik ten, kur net visiškas nutrūkimas nesukelia bėdų.
 6. **Įjunkite apsaugas** kiekvieno šilumos žemėlapio ⚙️ lange, kad vejapjovė tikrai pristabdytų, o ne pjautų aklai.
    Kiekviena apsauga veikia savarankiškai — Nustatymuose niekas neturi būti įjungta, o langas gyvai rodo, ką apsauga
@@ -198,7 +198,7 @@ plotus**. Jos atsako į kitokį klausimą nei tikslumo spalvos: ne *kiek tiksli 
 
 - **Float pozicija** — vejapjovė ten pasiekė tik dalinę poziciją, maždaug 40 cm vietoj centimetrų.
   Paprastai medžiai, siena ar stogas, ribojantys jos dangaus matomumą.
-- **Nėra fiksacijos** — nėra RTK sprendimo: arba iš palydovų visai nieko, arba tik įprastas GPS,
+- **Nėra pozicijos** — nėra RTK sprendimo: arba iš palydovų visai nieko, arba tik įprastas GPS,
   metrų tikslumu — pjauti iki ribos toks pat nenaudingas.
 
 **Be pozicijos vietos iki v1.46 niekada nebuvo įrašomos.** Jos neturi tikslumo rodmens, kurį būtų galima

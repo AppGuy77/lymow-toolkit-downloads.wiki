@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Install-Linux) · [🇳🇱 Nederlands](Install-Linux-nl) · [🇩🇪 Deutsch](Install-Linux-de) · [🇫🇷 Français](Install-Linux-fr) · **🇪🇸 Español** · [🇩🇰 Dansk](Install-Linux-da) · [🇫🇮 Suomi](Install-Linux-fi) · [🇸🇪 Svenska](Install-Linux-sv) · [🇨🇿 Čeština](Install-Linux-cs) · [🇸🇰 Slovenčina](Install-Linux-sk) · [🇭🇺 Magyar](Install-Linux-hu) · [🇪🇪 Eesti](Install-Linux-et) · [🇱🇻 Latviešu](Install-Linux-lv) · [🇱🇹 Lietuvių](Install-Linux-lt) · [🇮🇹 Italiano](Install-Linux-it) · [🇵🇹 Português](Install-Linux-pt)
+🌐 [🇬🇧 English](Install-Linux) · [🇳🇱 Nederlands](Install-Linux-nl) · [🇩🇪 Deutsch](Install-Linux-de) · [🇫🇷 Français](Install-Linux-fr) · **🇪🇸 Español** · [🇩🇰 Dansk](Install-Linux-da) · [🇫🇮 Suomi](Install-Linux-fi) · [🇸🇪 Svenska](Install-Linux-sv) · [🇨🇿 Čeština](Install-Linux-cs) · [🇸🇰 Slovenčina](Install-Linux-sk) · [🇭🇺 Magyar](Install-Linux-hu) · [🇪🇪 Eesti](Install-Linux-et) · [🇱🇻 Latviešu](Install-Linux-lv) · [🇱🇹 Lietuvių](Install-Linux-lt) · [🇮🇹 Italiano](Install-Linux-it) · [🇵🇹 Português](Install-Linux-pt) · [🇨🇳 简体中文](Install-Linux-zh) · [🇵🇱 Polski](Install-Linux-pl) · [🇭🇷 Hrvatski](Install-Linux-hr) · [🇸🇮 Slovenščina](Install-Linux-sl) · [🇳🇴 Norsk bokmål](Install-Linux-nb) · [🇲🇾 Bahasa Melayu](Install-Linux-ms) · [🇮🇳 தமிழ்](Install-Linux-ta)
 
 # Instalar en Linux / Ubuntu / Raspberry Pi
 
@@ -43,7 +43,7 @@ Se puede volver a ejecutar sin problema — es idempotente, y volver a ejecutarl
 - Desde un móvil u otro dispositivo en la misma WiFi: el enlace `http://<esta-ip>:8787` que
   mostró `install.sh`.
 
-En el móvil, usa **Añadir a la pantalla de inicio** para tenerlo como un botón de aplicación. Luego sigue
+En el móvil, usa **Añadir a pantalla de inicio** para tenerlo como un botón de aplicación. Luego sigue
 **[Primer arranque e inicio de sesión](First-Run-and-Sign-In-es)**.
 
 ## Iniciar sesión con Google — escritorio *y* servidor sin pantalla
@@ -91,7 +91,7 @@ Por ejemplo: `sudo LYMOW_NO_REMOTE=1 bash install.sh`
 ## Actualizar
 
 Desde la **v1.44.0**, el Toolkit te avisa cuando hay una versión nueva y puede instalarla por ti —
-**Ajustes → Actualizaciones**, o el ⚠️ de la cabecera. Para actualizar a mano, descarga la versión
+la pestaña **Actualizaciones**, o el ⚠️ de la cabecera. Para actualizar a mano, descarga la versión
 más reciente, descomprímela encima o junto a la carpeta antigua y vuelve a ejecutar `sudo bash install.sh`. Reutiliza
 tu inicio de sesión y tus copias de seguridad. Consulta **[Actualizar](Updating-es)**.
 

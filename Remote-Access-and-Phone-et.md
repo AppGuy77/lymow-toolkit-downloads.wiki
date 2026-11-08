@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Remote-Access-and-Phone) · [🇳🇱 Nederlands](Remote-Access-and-Phone-nl) · [🇩🇪 Deutsch](Remote-Access-and-Phone-de) · [🇫🇷 Français](Remote-Access-and-Phone-fr) · [🇪🇸 Español](Remote-Access-and-Phone-es) · [🇩🇰 Dansk](Remote-Access-and-Phone-da) · [🇫🇮 Suomi](Remote-Access-and-Phone-fi) · [🇸🇪 Svenska](Remote-Access-and-Phone-sv) · [🇨🇿 Čeština](Remote-Access-and-Phone-cs) · [🇸🇰 Slovenčina](Remote-Access-and-Phone-sk) · [🇭🇺 Magyar](Remote-Access-and-Phone-hu) · **🇪🇪 Eesti** · [🇱🇻 Latviešu](Remote-Access-and-Phone-lv) · [🇱🇹 Lietuvių](Remote-Access-and-Phone-lt) · [🇮🇹 Italiano](Remote-Access-and-Phone-it) · [🇵🇹 Português](Remote-Access-and-Phone-pt)
+🌐 [🇬🇧 English](Remote-Access-and-Phone) · [🇳🇱 Nederlands](Remote-Access-and-Phone-nl) · [🇩🇪 Deutsch](Remote-Access-and-Phone-de) · [🇫🇷 Français](Remote-Access-and-Phone-fr) · [🇪🇸 Español](Remote-Access-and-Phone-es) · [🇩🇰 Dansk](Remote-Access-and-Phone-da) · [🇫🇮 Suomi](Remote-Access-and-Phone-fi) · [🇸🇪 Svenska](Remote-Access-and-Phone-sv) · [🇨🇿 Čeština](Remote-Access-and-Phone-cs) · [🇸🇰 Slovenčina](Remote-Access-and-Phone-sk) · [🇭🇺 Magyar](Remote-Access-and-Phone-hu) · **🇪🇪 Eesti** · [🇱🇻 Latviešu](Remote-Access-and-Phone-lv) · [🇱🇹 Lietuvių](Remote-Access-and-Phone-lt) · [🇮🇹 Italiano](Remote-Access-and-Phone-it) · [🇵🇹 Português](Remote-Access-and-Phone-pt) · [🇨🇳 简体中文](Remote-Access-and-Phone-zh) · [🇵🇱 Polski](Remote-Access-and-Phone-pl) · [🇭🇷 Hrvatski](Remote-Access-and-Phone-hr) · [🇸🇮 Slovenščina](Remote-Access-and-Phone-sl) · [🇳🇴 Norsk bokmål](Remote-Access-and-Phone-nb) · [🇲🇾 Bahasa Melayu](Remote-Access-and-Phone-ms) · [🇮🇳 தமிழ்](Remote-Access-and-Phone-ta)
 
 # Kaugjuurdepääs ja sinu telefon
 
@@ -16,7 +16,7 @@ Leia Toolkitit käitava arvuti aadress:
 | OS | Kuidas |
 |---|---|
 | Windows | `ipconfig` PowerShellis → **IPv4 Address** |
-| macOS |  → System Settings → Wi-Fi → Details |
+| macOS | Apple'i menüü → System Settings → Wi-Fi → Details |
 | Linux | `hostname -I` või `ip addr` |
 | Home Assistant | sinu Home Assistanti masina IP |
 
@@ -27,7 +27,7 @@ Kui ühendus ei õnnestu, on peaaegu alati süüdi hosti **tulemüür** — vaat
 
 ## Kodust eemal — püsiv link
 
-Jaotises **[Seaded](Settings-Tab-et)** → telefon ja kaugjuurdepääs annab Toolkit sulle lingi, mis
+Jaotises **[Seaded](Settings-Tab-et)** → Telefoni juurdepääs ja teavitused annab Toolkit sulle lingi, mis
 töötab kõikjalt üle interneti.
 
 - **Püsiv.** Aadress **jääb samaks** pärast niiduki või Toolkiti taaskäivitust. (Vanemates
@@ -58,7 +58,7 @@ oma VPN-i kaudu.
 
 **Tagasi sisselülitamine töötab kõikjalt** — eemallink tuleb mõne sekundi jooksul iseenesest tagasi.
 
-**Mida lüliti kõrval olev märk tähendab.** ✅ eemal-link töötab. ⌛ **Käivitub** — ühendust luuakse. Punane ❌ tuleb lühikese põhjusega: **Relee lükkas võtme tagasi — registreeritakse uuesti** paraneb ise umbes 30 sekundiga. **Aadressi kasutab selle konto teine Toolkit** tähendab, et samasse Lymow kontosse sisse logitud teine Toolkit — näiteks Home Assistanti lisandmoodul ja PC — hoiab sinu aadressi juba enda käes; korraga saab seda hoida vaid üks, ja see siin kontrollib iga 30 sekundi järel uuesti ning võtab üle, kui teine kaob. **Aadress võetakse selle Toolkiti vanalt koopialt tagasi** tähendab, et eelmise versiooni poolt sellesse arvutisse maha jäetud tunnel hoidis aadressi endiselt kinni ja uus versioon võtab selle tagasi, mis võtab mõne sekundi. **Relee keeldus sellest aadressist — registreeritakse uuesti** tähendab, et aadressi taga pole kedagi ja relee ei tunne veel selle Toolkiti võtit selle jaoks; see registreerib end ise uuesti. **Relee pole kättesaadav** tähendab, et see arvuti ei saa praegu releeserveriga ühendust. **Teenus ei tööta** tähendab, et eemal-juurdepääs on väljas või selle abiprogramm ei tööta selles arvutis.
+**Mida lüliti kõrval olev märk tähendab.** ✅ eemal-link töötab. ⌛ **Käivitub** — ühendust luuakse. Punane ❌ tuleb lühikese põhjusega: **Relee lükkas võtme tagasi — registreeritakse uuesti** paraneb ise umbes 30 sekundiga. **Aadressi kasutab selle konto teine Toolkit** tähendab, et samasse Lymow kontosse sisse logitud teine Toolkit — näiteks Home Assistanti lisandmoodul ja PC — hoiab sinu aadressi juba enda käes; korraga saab seda hoida vaid üks, ja see siin kontrollib iga 30 sekundi järel uuesti ning võtab üle, kui teine kaob. **Aadress võetakse selle Toolkiti vanalt koopialt tagasi** tähendab, et eelmise versiooni poolt sellesse arvutisse maha jäetud tunnel hoidis aadressi endiselt kinni ja uus versioon võtab selle tagasi, mis võtab mõne sekundi. **Relee keeldus sellest aadressist — registreeritakse uuesti** tähendab, et aadressi taga pole kedagi ja relee ei tunne veel selle Toolkiti võtit selle jaoks; see registreerib end ise uuesti. **Relee pole kättesaadav** tähendab, et see arvuti ei saa praegu releeserveriga ühendust. **Teenus ei tööta** tähendab, et juurdepääs eemalt on väljas või selle abiprogramm ei tööta selles arvutis.
 
 **See jäetakse meelde.** Seade püsib üle taaskäivituste, alglaadimiste ja uuenduste. Kui lülitad selle
 välja, jääb see väljas, kuni lülitad tagasi sisse.
@@ -83,7 +83,7 @@ juhtpaneeli parool, kuid see parool on nüüd ainus asi interneti ja teradega ma
   eemallinki sisse lülita. Kui oled VPN-iga oma koduvõrku sisenemisega rahul, on see kõige
   turvalisem valik.
 - **Lülita see välja, kui seda vaja pole.** Kasuta QR-nupu kõrval olevat **Juurdepääs eemalt** lülitit
-  (vaata [ülal](#turning-away-from-home-access-off)) — väljas paneb tunneli täielikult kinni ja VPN
+  (vaata [ülal](#kodust-eemal-juurdepääsu-väljalülitamine)) — väljas paneb tunneli täielikult kinni ja VPN
   saab su ikka sisse.
 - **Valed paroolid on sageduspiiratud.** Viis ebaõnnestunud sisselogimist lukustab selle seadme 15
   minutiks välja. See on seadmepõhine, nii et keegi sinu eemallinki ära arvata püüdev ei saa *sind*

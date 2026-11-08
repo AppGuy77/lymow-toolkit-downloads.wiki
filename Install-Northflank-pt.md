@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Install-Northflank) · [🇳🇱 Nederlands](Install-Northflank-nl) · [🇩🇪 Deutsch](Install-Northflank-de) · [🇫🇷 Français](Install-Northflank-fr) · [🇪🇸 Español](Install-Northflank-es) · [🇩🇰 Dansk](Install-Northflank-da) · [🇫🇮 Suomi](Install-Northflank-fi) · [🇸🇪 Svenska](Install-Northflank-sv) · [🇨🇿 Čeština](Install-Northflank-cs) · [🇸🇰 Slovenčina](Install-Northflank-sk) · [🇭🇺 Magyar](Install-Northflank-hu) · [🇪🇪 Eesti](Install-Northflank-et) · [🇱🇻 Latviešu](Install-Northflank-lv) · [🇱🇹 Lietuvių](Install-Northflank-lt) · [🇮🇹 Italiano](Install-Northflank-it) · **🇵🇹 Português**
+🌐 [🇬🇧 English](Install-Northflank) · [🇳🇱 Nederlands](Install-Northflank-nl) · [🇩🇪 Deutsch](Install-Northflank-de) · [🇫🇷 Français](Install-Northflank-fr) · [🇪🇸 Español](Install-Northflank-es) · [🇩🇰 Dansk](Install-Northflank-da) · [🇫🇮 Suomi](Install-Northflank-fi) · [🇸🇪 Svenska](Install-Northflank-sv) · [🇨🇿 Čeština](Install-Northflank-cs) · [🇸🇰 Slovenčina](Install-Northflank-sk) · [🇭🇺 Magyar](Install-Northflank-hu) · [🇪🇪 Eesti](Install-Northflank-et) · [🇱🇻 Latviešu](Install-Northflank-lv) · [🇱🇹 Lietuvių](Install-Northflank-lt) · [🇮🇹 Italiano](Install-Northflank-it) · **🇵🇹 Português** · [🇨🇳 简体中文](Install-Northflank-zh) · [🇵🇱 Polski](Install-Northflank-pl) · [🇭🇷 Hrvatski](Install-Northflank-hr) · [🇸🇮 Slovenščina](Install-Northflank-sl) · [🇳🇴 Norsk bokmål](Install-Northflank-nb) · [🇲🇾 Bahasa Melayu](Install-Northflank-ms) · [🇮🇳 தமிழ்](Install-Northflank-ta)
 
 # Executar o Toolkit online (Northflank)
 
@@ -2305,7 +2305,7 @@ poderia defini-la — e prima **Definir palavra-passe**.
 
 ## F. O seu telemóvel
 
-**Passo 22.** No Toolkit, prima **📱** e leia o código QR com o seu telemóvel. É a sua ligação permanente.
+**Passo 22.** No Toolkit, abra **Definições → Acesso pelo telemóvel e notificações**, prima **📱 Mostrar QR do telemóvel e ligação remota** e leia o código QR com o seu telemóvel. É a sua ligação permanente.
 
 **Passo 23.** Adicione-a ao ecrã principal: **iPhone** — Partilhar **⬆️** → **Adicionar ao ecrã principal**; **Android** — **⋮** →
 **Adicionar ao ecrã principal**.

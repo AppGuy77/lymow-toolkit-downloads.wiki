@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Two-Factor-Authentication) · [🇳🇱 Nederlands](Two-Factor-Authentication-nl) · [🇩🇪 Deutsch](Two-Factor-Authentication-de) · [🇫🇷 Français](Two-Factor-Authentication-fr) · [🇪🇸 Español](Two-Factor-Authentication-es) · [🇩🇰 Dansk](Two-Factor-Authentication-da) · [🇫🇮 Suomi](Two-Factor-Authentication-fi) · [🇸🇪 Svenska](Two-Factor-Authentication-sv) · [🇨🇿 Čeština](Two-Factor-Authentication-cs) · [🇸🇰 Slovenčina](Two-Factor-Authentication-sk) · [🇭🇺 Magyar](Two-Factor-Authentication-hu) · **🇪🇪 Eesti** · [🇱🇻 Latviešu](Two-Factor-Authentication-lv) · [🇱🇹 Lietuvių](Two-Factor-Authentication-lt) · [🇮🇹 Italiano](Two-Factor-Authentication-it) · [🇵🇹 Português](Two-Factor-Authentication-pt)
+🌐 [🇬🇧 English](Two-Factor-Authentication) · [🇳🇱 Nederlands](Two-Factor-Authentication-nl) · [🇩🇪 Deutsch](Two-Factor-Authentication-de) · [🇫🇷 Français](Two-Factor-Authentication-fr) · [🇪🇸 Español](Two-Factor-Authentication-es) · [🇩🇰 Dansk](Two-Factor-Authentication-da) · [🇫🇮 Suomi](Two-Factor-Authentication-fi) · [🇸🇪 Svenska](Two-Factor-Authentication-sv) · [🇨🇿 Čeština](Two-Factor-Authentication-cs) · [🇸🇰 Slovenčina](Two-Factor-Authentication-sk) · [🇭🇺 Magyar](Two-Factor-Authentication-hu) · **🇪🇪 Eesti** · [🇱🇻 Latviešu](Two-Factor-Authentication-lv) · [🇱🇹 Lietuvių](Two-Factor-Authentication-lt) · [🇮🇹 Italiano](Two-Factor-Authentication-it) · [🇵🇹 Português](Two-Factor-Authentication-pt) · [🇨🇳 简体中文](Two-Factor-Authentication-zh) · [🇵🇱 Polski](Two-Factor-Authentication-pl) · [🇭🇷 Hrvatski](Two-Factor-Authentication-hr) · [🇸🇮 Slovenščina](Two-Factor-Authentication-sl) · [🇳🇴 Norsk bokmål](Two-Factor-Authentication-nb) · [🇲🇾 Bahasa Melayu](Two-Factor-Authentication-ms) · [🇮🇳 தமிழ்](Two-Factor-Authentication-ta)
 
 # Kaheastmeline autentimine
 
@@ -36,7 +36,7 @@ juhtpaneeli näed. Kui jätad lüliti välja, saad selle alati hiljem stsenaariu
 
 ## Igapäevaselt
 
-- **Jäta see seade 30 päevaks meelde** — märgi see sisselogimisel oma arvutis või telefonis ja see
+- **Pea see seade 30 päeva meeles** — märgi see sisselogimisel oma arvutis või telefonis ja see
   brauser jätab koodi kuuks ajaks vahele. Ära märgi seda kunagi jagatud või avalikus masinas.
 - **Kaotasid telefoni?** Tipi 6-kohalise koodi asemel üks oma **taastekoodidest**. Igaüks töötab
   täpselt üks kord. Menüüs Seaded → Turvalisus saad luua uue 8-koodilise komplekti (mis kõrvaldab

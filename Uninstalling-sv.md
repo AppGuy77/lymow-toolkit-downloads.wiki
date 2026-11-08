@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Uninstalling) · [🇳🇱 Nederlands](Uninstalling-nl) · [🇩🇪 Deutsch](Uninstalling-de) · [🇫🇷 Français](Uninstalling-fr) · [🇪🇸 Español](Uninstalling-es) · [🇩🇰 Dansk](Uninstalling-da) · [🇫🇮 Suomi](Uninstalling-fi) · **🇸🇪 Svenska** · [🇨🇿 Čeština](Uninstalling-cs) · [🇸🇰 Slovenčina](Uninstalling-sk) · [🇭🇺 Magyar](Uninstalling-hu) · [🇪🇪 Eesti](Uninstalling-et) · [🇱🇻 Latviešu](Uninstalling-lv) · [🇱🇹 Lietuvių](Uninstalling-lt) · [🇮🇹 Italiano](Uninstalling-it) · [🇵🇹 Português](Uninstalling-pt)
+🌐 [🇬🇧 English](Uninstalling) · [🇳🇱 Nederlands](Uninstalling-nl) · [🇩🇪 Deutsch](Uninstalling-de) · [🇫🇷 Français](Uninstalling-fr) · [🇪🇸 Español](Uninstalling-es) · [🇩🇰 Dansk](Uninstalling-da) · [🇫🇮 Suomi](Uninstalling-fi) · **🇸🇪 Svenska** · [🇨🇿 Čeština](Uninstalling-cs) · [🇸🇰 Slovenčina](Uninstalling-sk) · [🇭🇺 Magyar](Uninstalling-hu) · [🇪🇪 Eesti](Uninstalling-et) · [🇱🇻 Latviešu](Uninstalling-lv) · [🇱🇹 Lietuvių](Uninstalling-lt) · [🇮🇹 Italiano](Uninstalling-it) · [🇵🇹 Português](Uninstalling-pt) · [🇨🇳 简体中文](Uninstalling-zh) · [🇵🇱 Polski](Uninstalling-pl) · [🇭🇷 Hrvatski](Uninstalling-hr) · [🇸🇮 Slovenščina](Uninstalling-sl) · [🇳🇴 Norsk bokmål](Uninstalling-nb) · [🇲🇾 Bahasa Melayu](Uninstalling-ms) · [🇮🇳 தமிழ்](Uninstalling-ta)
 
 # Avinstallera
 
@@ -80,6 +80,6 @@ För att även sluta följa arkivet: **Inställningar → Appar → Installera a
 ## Säkerhetskopiera först
 
 Om det finns minsta chans att du kommer tillbaka är det dina **kartsäkerhetskopior** som är värda att spara. I
-**[Inställningar](Settings-Tab-sv)** → Kartor använder du **Säkerhetskopiera aktuell karta** för att spara en återställningspunkt i molnet
+**[Inställningar](Settings-Tab-sv)** → Kartor använder du **Säkerhetskopiera ansluten klippare** för att spara en återställningspunkt i molnet
 för varje karta innan du raderar något — de stannar på ditt konto och kan återställas senare,
 till och med på en ny installation. Se **[Kartor, zoner och säkerhetskopior](Maps-Zones-and-Backups-sv)**.

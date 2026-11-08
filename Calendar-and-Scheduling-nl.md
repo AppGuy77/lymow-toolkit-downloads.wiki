@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Calendar-and-Scheduling) · **🇳🇱 Nederlands** · [🇩🇪 Deutsch](Calendar-and-Scheduling-de) · [🇫🇷 Français](Calendar-and-Scheduling-fr) · [🇪🇸 Español](Calendar-and-Scheduling-es) · [🇩🇰 Dansk](Calendar-and-Scheduling-da) · [🇫🇮 Suomi](Calendar-and-Scheduling-fi) · [🇸🇪 Svenska](Calendar-and-Scheduling-sv) · [🇨🇿 Čeština](Calendar-and-Scheduling-cs) · [🇸🇰 Slovenčina](Calendar-and-Scheduling-sk) · [🇭🇺 Magyar](Calendar-and-Scheduling-hu) · [🇪🇪 Eesti](Calendar-and-Scheduling-et) · [🇱🇻 Latviešu](Calendar-and-Scheduling-lv) · [🇱🇹 Lietuvių](Calendar-and-Scheduling-lt) · [🇮🇹 Italiano](Calendar-and-Scheduling-it) · [🇵🇹 Português](Calendar-and-Scheduling-pt)
+🌐 [🇬🇧 English](Calendar-and-Scheduling) · **🇳🇱 Nederlands** · [🇩🇪 Deutsch](Calendar-and-Scheduling-de) · [🇫🇷 Français](Calendar-and-Scheduling-fr) · [🇪🇸 Español](Calendar-and-Scheduling-es) · [🇩🇰 Dansk](Calendar-and-Scheduling-da) · [🇫🇮 Suomi](Calendar-and-Scheduling-fi) · [🇸🇪 Svenska](Calendar-and-Scheduling-sv) · [🇨🇿 Čeština](Calendar-and-Scheduling-cs) · [🇸🇰 Slovenčina](Calendar-and-Scheduling-sk) · [🇭🇺 Magyar](Calendar-and-Scheduling-hu) · [🇪🇪 Eesti](Calendar-and-Scheduling-et) · [🇱🇻 Latviešu](Calendar-and-Scheduling-lv) · [🇱🇹 Lietuvių](Calendar-and-Scheduling-lt) · [🇮🇹 Italiano](Calendar-and-Scheduling-it) · [🇵🇹 Português](Calendar-and-Scheduling-pt) · [🇨🇳 简体中文](Calendar-and-Scheduling-zh) · [🇵🇱 Polski](Calendar-and-Scheduling-pl) · [🇭🇷 Hrvatski](Calendar-and-Scheduling-hr) · [🇸🇮 Slovenščina](Calendar-and-Scheduling-sl) · [🇳🇴 Norsk bokmål](Calendar-and-Scheduling-nb) · [🇲🇾 Bahasa Melayu](Calendar-and-Scheduling-ms) · [🇮🇳 தமிழ்](Calendar-and-Scheduling-ta)
 
 # 🗓️ Kalender en planning
 
@@ -66,8 +66,8 @@ Je aan/uit-keuze wordt onthouden en opnieuw gecontroleerd elke keer dat je verbi
 Begin met **Maaibeurt inplannen** op het tabblad Overzicht of Kalender.
 
 **Wanneer hij start** *(v2.9.2)*: een geplande maaibeurt wacht tot de accu het hervatniveau van **Opladen & hervatten** bereikt
-(**80%** als Opladen & hervatten uit staat) en start, met Opladen & hervatten aan, alleen binnen de uren van **Starttijd – Eindtijd**.
-Als die voor die dag op zijn, wordt de maaibeurt **overgeslagen** en krijg je een melding (gebeurtenislogboek en telefoonmelding). Een
+(**80%** als automatisch Opladen & hervatten uit staat) en start, met **Niet storen** aan, alleen binnen de uren van **Starttijd – Eindtijd**
+— of automatisch Opladen & hervatten nu aan of uit staat *(v2.12)*. Met Niet storen uit mag hij op elk uur starten. Als die uren voor die dag op zijn, wordt de maaibeurt **overgeslagen** en krijg je een melding (gebeurtenislogboek en telefoonmelding). Een
 start waar de maaier niet op reageert, wordt opnieuw geprobeerd.
 
 **Zonevolgorde** *(v2.9.2)*: **Zones kiezen…** zet je zones in de **Maaivolgorde** waarin je ze aanvinkt; sleep er een om hem te verplaatsen.
@@ -75,7 +75,7 @@ Zones op andere opgeslagen kaarten worden kaart voor kaart gemaaid, in de volgor
 
 ### Herhaalregels
 
-- **Eenmalig**, **wekelijks** of **even/oneven dagen**.
+- **Eenmalig (een datum)**, **Wekelijks (dagen)** of **Even dagen** / **Oneven dagen**.
 - **Meerdere maaibeurten op dezelfde dag**, die **na elkaar** draaien — de volgende start wanneer
   de vorige klaar is. (De duur van een maaibeurt is vooraf niet te weten, dus aaneenschakelen is de
   enige manier om dit correct te doen.)
@@ -94,7 +94,7 @@ hebben — of gewoon je opgeslagen instellingen gebruiken. Zie
 
 ### Handige extra's
 
-- **De maaihoek elke beurt draaien** met een waarde die jij kiest (1–179°, was vast 30°),
+- **Maaihoek elke beurt draaien** met een waarde die jij kiest (1–179°, was vast 30°),
   zodat hij niet elke keer precies dezelfde strepen legt — beter voor het gazon en minder zichtbare slijtage.
 - **Plan over meerdere kaarten** in één taak.
 - **Sla** één keer over, of **verwijder** een hele reeks.
@@ -133,7 +133,7 @@ opent het de planner **al ingevuld** met de zones en instellingen van die maaibe
    v1.45.0 een eigen sectie, en de moeite waard om als eerste te controleren. Die zone bepaalt ook **onder welke dag** elke
    maaibeurt op deze kalender wordt gezet; vóór v1.45.0 werd de zone van de browser gebruikt, zodat een
    maaibeurt laat op de avond op de verkeerde dag kon verschijnen.
-3. **De maaier kon niet starten** — op het laadstation met een storing, lage accu, of „maaien in de regen”
+3. **De maaier kon niet starten** — op het laadstation met een storing, lage accu, of „Maaien in de regen”
    uitgeschakeld terwijl het regende. Bekijk het **Gebeurtenislogboek** in **[Geavanceerde gegevens](Advanced-Data-Tab-nl)**.
 4. **Een eerdere taak van dezelfde dag was nog niet klaar** — aaneengeschakelde taken wachten op de vorige.
 5. **Verbindingsconflict** — als de officiële app of een tweede Toolkit-installatie de enige toegestane

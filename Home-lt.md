@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Home) · [🇳🇱 Nederlands](Home-nl) · [🇩🇪 Deutsch](Home-de) · [🇫🇷 Français](Home-fr) · [🇪🇸 Español](Home-es) · [🇩🇰 Dansk](Home-da) · [🇫🇮 Suomi](Home-fi) · [🇸🇪 Svenska](Home-sv) · [🇨🇿 Čeština](Home-cs) · [🇸🇰 Slovenčina](Home-sk) · [🇭🇺 Magyar](Home-hu) · [🇪🇪 Eesti](Home-et) · [🇱🇻 Latviešu](Home-lv) · **🇱🇹 Lietuvių** · [🇮🇹 Italiano](Home-it) · [🇵🇹 Português](Home-pt)
+🌐 [🇬🇧 English](Home) · [🇳🇱 Nederlands](Home-nl) · [🇩🇪 Deutsch](Home-de) · [🇫🇷 Français](Home-fr) · [🇪🇸 Español](Home-es) · [🇩🇰 Dansk](Home-da) · [🇫🇮 Suomi](Home-fi) · [🇸🇪 Svenska](Home-sv) · [🇨🇿 Čeština](Home-cs) · [🇸🇰 Slovenčina](Home-sk) · [🇭🇺 Magyar](Home-hu) · [🇪🇪 Eesti](Home-et) · [🇱🇻 Latviešu](Home-lv) · **🇱🇹 Lietuvių** · [🇮🇹 Italiano](Home-it) · [🇵🇹 Português](Home-pt) · [🇨🇳 简体中文](Home-zh) · [🇵🇱 Polski](Home-pl) · [🇭🇷 Hrvatski](Home-hr) · [🇸🇮 Slovenščina](Home-sl) · [🇳🇴 Norsk bokmål](Home-nb) · [🇲🇾 Bahasa Melayu](Home-ms) · [🇮🇳 தமிழ்](Home-ta)
 
 # Lymow Toolkit Wiki
 
@@ -52,22 +52,23 @@ Taip pat: **[Atnaujinimas](Updating-lt)** · **[Pašalinimas](Uninstalling-lt)**
 
 ---
 
-## Fleet Mode (v2)
+## Parko režimas (v2)
 
-Dviejų ar daugiau robotų valdymas kaip vieno: **[Fleet Mode](Fleet-Mode-lt)** – vietos, parko žemėlapis, parko valdikliai,
-atskirų robotų skirtukai, parko Kalendorius, kamerų tinklelis ir transliuojami nustatymai.
+Dviejų ar daugiau vejapjovių valdymas kaip vienos: **[Parko režimas](Fleet-Mode-lt)** – vietos, parko žemėlapis, parko valdikliai,
+atskirų vejapjovių skirtukai, parko Kalendorius, kamerų tinklelis ir transliuojami nustatymai.
 
-## Naudojimas — penkios kortelės
+## Naudojimas — šešios kortelės
 
-Valdymo skydelyje yra penkios kortelės. Kiekviena turi savo puslapį čia:
+Valdymo skydelyje yra šešios kortelės. Kiekviena turi savo puslapį čia:
 
 | Kortelė | Kas joje yra |
 |---|---|
 | 📊 **[Apžvalga](Overview-Tab-lt)** | Tiesioginė būsena, žemėlapis, sluoksniai ir valdikliai Pjauti / Pristabdyti / Į stotelę |
-| 📷 **[Nuotolinis valdymas](Remote-Tab-lt)** | Tiesioginė kamera, vairavimas patiems, peilių sukimas, LED, 4G įjungimas / išjungimas |
+| 📷 **[Nuotolinis valdymas](Remote-Tab-lt)** | Tiesioginė kamera, vairavimas patiems, peilių sukimas, šviesa, WiFi / 4G kameros ryšys, Redaguoti žemėlapį |
 | 🗓️ **[Kalendorius ir tvarkaraščiai](Calendar-and-Scheduling-lt)** | Pjovimo istorijos kalendorius, šviežumas ir tvarkaraštis |
 | 📜 **[Išplėstiniai duomenys](Advanced-Data-Tab-lt)** | Įvykių žurnalas, diagnostika, RTK žurnalai, eksportas |
 | ⚙️ **[Nustatymai](Settings-Tab-lt)** | Saugos apsaugos, žemėlapio atsarginės kopijos, paskyra, naktinė šviesa, **laiko juosta**, vienetai, nuotolinė prieiga |
+| ⬆️ **[Atnaujinimai](Updating-lt)** | Atnaujinimų tikrinimas, automatiniai atnaujinimai, ankstesnės versijos grąžinimas |
 
 ## Gilyn
 
@@ -86,7 +87,7 @@ Valdymo skydelyje yra penkios kortelės. Kiekviena turi savo puslapį čia:
 
 Kiekvienas programėlės terminas paaiškintas **pačioje programėlėje** — bakstelėkite **📖** šalia versijos. Jis
 sugrupuotas pagal korteles, jame galima ieškoti, iššifruotos visos santrumpos, paaiškinta, ką daro kiekvieno nustatymo
-parinktys, ir aprašyti visi 113 vejapjovės klaidų ir įspėjimų kodai. Jis atsidaro toje kortelėje, kurią tuo metu žiūrite.
+parinktys, ir aprašyti visi 152 vejapjovės klaidų ir įspėjimų kodai. Jis atsidaro toje kortelėje, kurią tuo metu žiūrite.
 
 ## Kai kas nors negerai
 
@@ -116,5 +117,4 @@ geriau teikti kaip [problemas (issues)](https://github.com/AppGuy77/lymow-toolki
 ## Padėka
 
 **[d3dfantasy99/Lymow-HA](https://github.com/d3dfantasy99/Lymow-HA)** — Home Assistant integracija
-Lymow One vejapjovei ir autoritetingas įrenginio protokolo šaltinis, kuriuo remiasi šis projektas.
-Didžiulis ačiū tam projektui ir jo autoriams.
+Lymow One vejapjovei, padėjusi šiam projektui pradėti. Didžiulis ačiū tam projektui ir jo autoriams.

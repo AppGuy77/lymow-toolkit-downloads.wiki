@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Uninstalling) · [🇳🇱 Nederlands](Uninstalling-nl) · **🇩🇪 Deutsch** · [🇫🇷 Français](Uninstalling-fr) · [🇪🇸 Español](Uninstalling-es) · [🇩🇰 Dansk](Uninstalling-da) · [🇫🇮 Suomi](Uninstalling-fi) · [🇸🇪 Svenska](Uninstalling-sv) · [🇨🇿 Čeština](Uninstalling-cs) · [🇸🇰 Slovenčina](Uninstalling-sk) · [🇭🇺 Magyar](Uninstalling-hu) · [🇪🇪 Eesti](Uninstalling-et) · [🇱🇻 Latviešu](Uninstalling-lv) · [🇱🇹 Lietuvių](Uninstalling-lt) · [🇮🇹 Italiano](Uninstalling-it) · [🇵🇹 Português](Uninstalling-pt)
+🌐 [🇬🇧 English](Uninstalling) · [🇳🇱 Nederlands](Uninstalling-nl) · **🇩🇪 Deutsch** · [🇫🇷 Français](Uninstalling-fr) · [🇪🇸 Español](Uninstalling-es) · [🇩🇰 Dansk](Uninstalling-da) · [🇫🇮 Suomi](Uninstalling-fi) · [🇸🇪 Svenska](Uninstalling-sv) · [🇨🇿 Čeština](Uninstalling-cs) · [🇸🇰 Slovenčina](Uninstalling-sk) · [🇭🇺 Magyar](Uninstalling-hu) · [🇪🇪 Eesti](Uninstalling-et) · [🇱🇻 Latviešu](Uninstalling-lv) · [🇱🇹 Lietuvių](Uninstalling-lt) · [🇮🇹 Italiano](Uninstalling-it) · [🇵🇹 Português](Uninstalling-pt) · [🇨🇳 简体中文](Uninstalling-zh) · [🇵🇱 Polski](Uninstalling-pl) · [🇭🇷 Hrvatski](Uninstalling-hr) · [🇸🇮 Slovenščina](Uninstalling-sl) · [🇳🇴 Norsk bokmål](Uninstalling-nb) · [🇲🇾 Bahasa Melayu](Uninstalling-ms) · [🇮🇳 தமிழ்](Uninstalling-ta)
 
 # Deinstallieren
 
@@ -91,6 +91,6 @@ Um auch das Repository nicht mehr zu verfolgen: **Einstellungen → Apps → App
 ## Vorher sichern
 
 Falls du irgendwann zurückkommen könntest, lohnt es sich vor allem, deine **Kartensicherungen** aufzuheben. Verwende in
-**[Einstellungen](Settings-Tab-de)** → Karten die Funktion **Aktuelle Karte sichern**, um für jede Karte einen Cloud-Wiederherstellungspunkt
+**[Einstellungen](Settings-Tab-de)** → Karten die Funktion **Verbundenen Mäher sichern**, um für jede Karte einen Cloud-Wiederherstellungspunkt
 anzulegen, bevor du irgendetwas löschst — sie bleiben in deinem Konto und lassen sich später wiederherstellen,
 sogar auf einer Neuinstallation. Siehe **[Karten, Zonen und Sicherungen](Maps-Zones-and-Backups-de)**.

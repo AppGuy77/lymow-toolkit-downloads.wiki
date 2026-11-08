@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Remote-Tab) · [🇳🇱 Nederlands](Remote-Tab-nl) · [🇩🇪 Deutsch](Remote-Tab-de) · [🇫🇷 Français](Remote-Tab-fr) · [🇪🇸 Español](Remote-Tab-es) · [🇩🇰 Dansk](Remote-Tab-da) · [🇫🇮 Suomi](Remote-Tab-fi) · [🇸🇪 Svenska](Remote-Tab-sv) · [🇨🇿 Čeština](Remote-Tab-cs) · [🇸🇰 Slovenčina](Remote-Tab-sk) · [🇭🇺 Magyar](Remote-Tab-hu) · [🇪🇪 Eesti](Remote-Tab-et) · [🇱🇻 Latviešu](Remote-Tab-lv) · [🇱🇹 Lietuvių](Remote-Tab-lt) · [🇮🇹 Italiano](Remote-Tab-it) · **🇵🇹 Português**
+🌐 [🇬🇧 English](Remote-Tab) · [🇳🇱 Nederlands](Remote-Tab-nl) · [🇩🇪 Deutsch](Remote-Tab-de) · [🇫🇷 Français](Remote-Tab-fr) · [🇪🇸 Español](Remote-Tab-es) · [🇩🇰 Dansk](Remote-Tab-da) · [🇫🇮 Suomi](Remote-Tab-fi) · [🇸🇪 Svenska](Remote-Tab-sv) · [🇨🇿 Čeština](Remote-Tab-cs) · [🇸🇰 Slovenčina](Remote-Tab-sk) · [🇭🇺 Magyar](Remote-Tab-hu) · [🇪🇪 Eesti](Remote-Tab-et) · [🇱🇻 Latviešu](Remote-Tab-lv) · [🇱🇹 Lietuvių](Remote-Tab-lt) · [🇮🇹 Italiano](Remote-Tab-it) · **🇵🇹 Português** · [🇨🇳 简体中文](Remote-Tab-zh) · [🇵🇱 Polski](Remote-Tab-pl) · [🇭🇷 Hrvatski](Remote-Tab-hr) · [🇸🇮 Slovenščina](Remote-Tab-sl) · [🇳🇴 Norsk bokmål](Remote-Tab-nb) · [🇲🇾 Bahasa Melayu](Remote-Tab-ms) · [🇮🇳 தமிழ்](Remote-Tab-ta)
 
 # 📷 Separador Comando
 
@@ -51,7 +51,7 @@ mais. No separador Comando, **usar o comando inicia a câmara em ecrã inteiro**
 alternar entre as duas; o botão **Start** liga e desliga a câmara e os controlos. **Configurar comando** (Comando → Opções do
 Comando) orienta-o passo a passo uma vez por tipo de dispositivo — encontre-o, escolha cima / baixo / esquerda / direita,
 atribua os botões — e um ✓ aparece quando um tipo de dispositivo está configurado. O manípulo analógico é proporcional; o
-**D-pad** conduz à Sensibilidade das setas. As mensagens no ecrã (como «Ligar as lâminas?») podem ser respondidas a partir do
+**D-pad** conduz à Sensibilidade das setas. As mensagens no ecrã (como «Ligar as lâminas do robô?») podem ser respondidas a partir do
 comando. Só conduz enquanto a imagem da câmara em direto está ativa, tal como o joystick. A maioria dos comandos Xbox,
 PlayStation e MFi funciona sem configuração.
 
@@ -85,7 +85,7 @@ horizontal sozinha. O joystick fica sempre por cima de tudo o resto. O minimapa 
 dimensionado ao seu ecrã**, fecha-se com um toque e reabre a partir do botão **mapa** no canto, por isso
 nunca tapa o joystick nem os botões das lâminas.
 
-**Velocidade de condução** — ajusta-se ali mesmo, no separador Comando.
+**Velocidade máxima de condução** — ajusta-se ali mesmo, no separador Comando.
 
 > **Nota sobre a «velocidade de deslocação»:** a velocidade de *corte* do robô é definida no início de um corte, não
 > em direto. Não existe nenhum comando na nuvem para mudar a rapidez com que ele se desloca a meio de um corte — esse comando é
@@ -99,8 +99,8 @@ nunca tapa o joystick nem os botões das lâminas.
   contém o robô — pára primeiro a câmara e as lâminas e tira o primeiro robô do controlo remoto, para que
   o joystick nunca possa conduzir um robô com a imagem de outro robô.
 - **Uma página que desaparece a meio da condução** (separador fechado, telemóvel bloqueado, rede perdida) não consegue enviar a ordem de paragem, por isso
-  o Toolkit envia-a: o robô é parado em menos de um segundo, e o registo de eventos diz **Controlo remoto: o
-  robô foi parado — a página que o conduzia deixou de responder**.
+  o Toolkit envia-a: o robô é parado em menos de um segundo, e o registo de eventos diz **🛑 Controlo remoto: o
+  robô foi parado** (… a página que o controlava deixou de responder a meio da condução).
 - **Um robô deixado em controlo remoto** pelo Toolkit — lâminas desligadas, ninguém a conduzi-lo nem a ver a sua
   câmara — é tirado dele ao fim de cerca de um minuto; um corte em curso é colocado em pausa, nunca cancelado. O controlo remoto
   iniciado a partir da aplicação oficial nunca é tocado. Com a opção **Manter a câmara ligada** ativa *(v2.8.4)*, só
@@ -128,8 +128,8 @@ A câmara transmite quer o robô esteja no **Wi-Fi** de sua casa quer esteja lá
 - O estado **diz-lhe sempre em qual das duas está**, para que saiba quando está a gastar dados
   móveis. Num telemóvel é curto — **🛜** para Wi-Fi, **4G** para rede móvel — em vez de uma linha longa
   que costumava sair para fora da margem do ecrã *(v2.7.1)*.
-- **Fora de casa, ou quando a ligação direta não se estabelece, a imagem chega «via Toolkit»** (v2.1.8): o
-  Toolkit vai buscar a câmara do corta-relva pela sua rede doméstica e retransmite-a para si pela sua própria
+- **Fora de casa, ou quando a ligação direta não se estabelece, a imagem chega «WiFi através do Toolkit»** (v2.1.8): o
+  Toolkit vai buscar a câmara do robô pela sua rede doméstica e retransmite-a para si pela sua própria
   ligação com sessão iniciada — através da ligação de acesso remoto, do Home Assistant e do Nabu Casa. Quando a retransmissão
   não consegue mostrar imagem, o estado diz exatamente porquê.
 - **Numa página `http://` simples** — o Home Assistant na sua rede, ou `http://<address>:8787` — *(v2.9)* um navegador
@@ -140,11 +140,11 @@ A câmara transmite quer o robô esteja no **Wi-Fi** de sua casa quer esteja lá
   é rápido, e depois muda para a **ligação Wi-Fi direta** do próprio robô assim que esta se estabelece — com o mesmo atraso,
   nunca através da nuvem. Se a ligação direta não se conseguir estabelecer, a imagem fica como estava, o **Registo de eventos**
   diz porquê, e a ligação direta não volta a ser tentada nesse navegador durante 30 minutos.
-- Um controlo **Ligação da câmara** (**Auto / Wi-Fi / 4G**) permite forçá-la. Deixe-o em **Auto**,
-  ou escolha **4G** se o seu corta-relva só funciona por dados móveis. Está em ambas as vistas da câmara, em
-  ecrã inteiro e em cada câmara da grelha — uma definição por corta-relva, guardada no servidor, por isso igual
-  em todos os dispositivos em que iniciar sessão, e volta sempre à sua última escolha. Um corta-relva nunca
-  definido usa Auto.
+- Um controlo **Ligação da câmara** (**Automático / WiFi / 4G**) permite forçá-la. Deixe-o em **Automático**,
+  ou escolha **4G** se o seu robô só funciona por dados móveis. Está em ambas as vistas da câmara, em
+  ecrã inteiro e em cada câmara da grelha — uma definição por robô, guardada no servidor, por isso igual
+  em todos os dispositivos em que iniciar sessão, e volta sempre à sua última escolha. Um robô nunca
+  definido usa Automático.
 - **Os níveis de sinal são seus** (v2.1.5). Por predefinição a imagem volta a ligar-se quando o Wi-Fi do robô
   marca -70 dBm ou melhor, e o Auto sai do Wi-Fi quando a imagem perde cerca de metade dos fotogramas.
   Se o seu robô trabalha com sinal mais fraco numa parte do jardim, abra **Definições → Câmara** e mova
@@ -179,7 +179,7 @@ A câmara transmite quer o robô esteja no **Wi-Fi** de sua casa quer esteja lá
   robô fora da estação.
 - O arranque por 4G é vigiado: se não chegar vídeo, tenta novamente **uma vez** de forma automática e depois
   diz-lhe claramente que não conseguiu arrancar, em vez de ficar a rodar para sempre.
-- Uma transmissão que cai a meio indica **«ligação perdida»** em vez de parecer que ainda está
+- Uma transmissão que cai a meio indica **«Ligação perdida · a aguardar…»** em vez de parecer que ainda está
   a arrancar.
 
 Mais em **[Resolução de problemas](Troubleshooting-pt)**.
@@ -223,7 +223,7 @@ Potente, Turbo — por isso o Toolkit mostra nomes em vez de valores de rpm inve
 a que as lâminas estão realmente a girar podem ser vistas no diagnóstico de
 **[Dados avançados](Advanced-Data-Tab-pt)**.)
 
-**A velocidade das lâminas são quatro botões** — Eco, Normal, Potente, Turbo. Escolha um e depois prima **Aplicar**.
+**A velocidade das lâminas são quatro botões** — Eco, Normal, Potente, Turbo. Escolha um e depois prima **Aplicar definições**.
 
 **O que vê é o que as lâminas estão a fazer.** Enquanto as lâminas rodam, o botão aceso é a velocidade
 a que estão realmente a rodar, não a que escolheu — premir Turbo sem premir Aplicar não
@@ -238,15 +238,15 @@ Conduzir manualmente já não significa sair da imagem. Na vista em ecrã inteir
   formam uma fila compacta **centrada mesmo por baixo da barra de estado**, por isso já não tapam o botão do
   mapa no canto. Se as lâminas já estiverem a girar, tocar numa velocidade muda-a de imediato. Se estiverem
   desligadas, tocar numa **liga-as**, por isso pede confirmação primeiro e continua a exigir a câmara em direto.
-- **Velocidade de condução** e **altura de corte** ao longo da parte inferior. A velocidade de condução aplica-se de imediato (nada é
+- **Condução** (velocidade de condução) e **Plataforma** (altura de corte) ao longo da parte inferior. A velocidade de condução aplica-se de imediato (nada é
   enviado ao robô até realmente o dirigir); a altura de corte é enviada quando larga o controlo deslizante.
-- **Botões de tarefa** — **Retomar / Pausa**, **Estação** e **Cancelar tarefa** — para que possa parar, enviar para a estação ou retomar o robô sem sair do vídeo. Se o robô parou devido a um erro, um aviso diz-lhe porquê e o botão Estação passa a **⚠ Limpar falha**. Estes mesmos botões estão também na câmara emergente da página Vista geral, que já não é apenas para visualização.
+- **Botões de tarefa** — **Iniciar corte / Pausa / Retomar**, **Estação** e **Cancelar tarefa** — para que possa parar, enviar para a estação ou retomar o robô sem sair do vídeo. Se o robô parou devido a um erro, um aviso diz-lhe porquê e o botão Estação passa a **⚠ Limpar falha**. Estes mesmos botões estão também na câmara emergente da página Visão geral, que já não é apenas para visualização.
 
 **O controlo remoto limpa um erro por si.** Um robô parado por um erro não se move quando mexe no joystick até o erro ser limpo. A partir da **v1.53.0**, abrir a câmara para conduzir o robô manualmente limpa automaticamente um erro que o tinha parado, por isso ele move-se assim que o dirige — recebe uma mensagem a avisar que aconteceu.
 
 A partir da **v1.50.2**, o controlo deslizante da altura de corte **segue o estado do robô** — mostra a altura de corte, de corredor ou
 de estação que o robô está realmente a usar, e é definida no robô quando a câmara do comando arranca. Um
-interruptor opcional **Memorizar as minhas definições do Comando** usa, em vez disso, a altura que aplicou aqui da última vez. A
+interruptor opcional **Guardar as minhas definições** usa, em vez disso, a altura que aplicou aqui da última vez. A
 plataforma de corte nunca é movida enquanto um corte está ativamente a decorrer.
 
 **Desligado** pára as lâminas e sai do controlo remoto — a câmara continua a transmitir e o
@@ -319,7 +319,10 @@ a gravação *(v2.13.1)*.
 
 Também estão na aplicação oficial, por isso são definições reais do robô:
 
-- **Ligação de reserva 4G / rede móvel** — ligue ou desligue a ligação móvel do robô.
+- **Prioridade de rede** — em **Definições → Conectividade** (não há nenhum interruptor para ligar/desligar o 4G): **WiFi preferencial** — o
+  robô usa o Wi-Fi quando está disponível e muda sozinho para 4G se o Wi-Fi cair — ou **4G preferencial** — usa sempre
+  dados móveis quando o 4G está disponível, e podem aplicar-se custos de dados móveis. É a mesma definição que
+  Definições → Rede → Prioridade de rede na aplicação oficial. A ligação que a *câmara* usa é a escolha **Ligação da câmara** acima.
 - **Luz** — o botão redondo 💡 na câmara liga ou desliga as luzes. Mostra o que o
   **próprio robô** reporta: o seu toque fica em espera até o relatório posterior do próprio robô concordar, e se o
   robô deixar cair o comando o Toolkit reenvia-o, até três vezes, antes de mostrar o estado do

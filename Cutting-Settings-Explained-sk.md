@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Cutting-Settings-Explained) · [🇳🇱 Nederlands](Cutting-Settings-Explained-nl) · [🇩🇪 Deutsch](Cutting-Settings-Explained-de) · [🇫🇷 Français](Cutting-Settings-Explained-fr) · [🇪🇸 Español](Cutting-Settings-Explained-es) · [🇩🇰 Dansk](Cutting-Settings-Explained-da) · [🇫🇮 Suomi](Cutting-Settings-Explained-fi) · [🇸🇪 Svenska](Cutting-Settings-Explained-sv) · [🇨🇿 Čeština](Cutting-Settings-Explained-cs) · **🇸🇰 Slovenčina** · [🇭🇺 Magyar](Cutting-Settings-Explained-hu) · [🇪🇪 Eesti](Cutting-Settings-Explained-et) · [🇱🇻 Latviešu](Cutting-Settings-Explained-lv) · [🇱🇹 Lietuvių](Cutting-Settings-Explained-lt) · [🇮🇹 Italiano](Cutting-Settings-Explained-it) · [🇵🇹 Português](Cutting-Settings-Explained-pt)
+🌐 [🇬🇧 English](Cutting-Settings-Explained) · [🇳🇱 Nederlands](Cutting-Settings-Explained-nl) · [🇩🇪 Deutsch](Cutting-Settings-Explained-de) · [🇫🇷 Français](Cutting-Settings-Explained-fr) · [🇪🇸 Español](Cutting-Settings-Explained-es) · [🇩🇰 Dansk](Cutting-Settings-Explained-da) · [🇫🇮 Suomi](Cutting-Settings-Explained-fi) · [🇸🇪 Svenska](Cutting-Settings-Explained-sv) · [🇨🇿 Čeština](Cutting-Settings-Explained-cs) · **🇸🇰 Slovenčina** · [🇭🇺 Magyar](Cutting-Settings-Explained-hu) · [🇪🇪 Eesti](Cutting-Settings-Explained-et) · [🇱🇻 Latviešu](Cutting-Settings-Explained-lv) · [🇱🇹 Lietuvių](Cutting-Settings-Explained-lt) · [🇮🇹 Italiano](Cutting-Settings-Explained-it) · [🇵🇹 Português](Cutting-Settings-Explained-pt) · [🇨🇳 简体中文](Cutting-Settings-Explained-zh) · [🇵🇱 Polski](Cutting-Settings-Explained-pl) · [🇭🇷 Hrvatski](Cutting-Settings-Explained-hr) · [🇸🇮 Slovenščina](Cutting-Settings-Explained-sl) · [🇳🇴 Norsk bokmål](Cutting-Settings-Explained-nb) · [🇲🇾 Bahasa Melayu](Cutting-Settings-Explained-ms) · [🇮🇳 தமிழ்](Cutting-Settings-Explained-ta)
 
 # Nastavenia kosenia — vysvetlené
 
@@ -64,10 +64,10 @@ Zóny s odlišnými nastaveniami **kosia spolu v jednom behu** — každá zóna
 v kosačke, takže beh netreba deliť.
 
 Nastavenia jednotlivých zón sú ✅ **uložené v kosačke**: rozostup dráh, vzor, uhol krížového kosenia, poradie
-kosenia, obvodové kolá a smer, kolá zakázaných zón, detekcia prekážok, sledovanie okraja, vonkajšie
-vybíjanie, výška kosenia, rýchlosť kosenia a rýchlosť nožov — všetko sa uloží do zóny, ktorú ste vybrali. Zóny, ktoré ste
-neprispôsobili, sa riadia vašimi globálnymi nastaveniami a menia sa s nimi. **Sken konfigurácie mapy**
-(Nastavenia → Rozšírené) pre každú zónu vypíše, čo si ukladá sama a s čím bude kosiť.
+kosenia, obvodové kolá a smer, kolá zakázaných zón, detekcia prekážok, sledovanie okraja, vonkajší
+výhoz, výška kosenia, rýchlosť kosenia a rýchlosť nožov — všetko sa uloží do zóny, ktorú ste vybrali. Zóny, ktoré ste
+neprispôsobili, sa riadia vašimi globálnymi nastaveniami a menia sa s nimi. **Skenovať konfiguráciu mapy (rozostup dráh atď.)**
+(Rozšírené údaje → Sken polí firmvéru) pre každú zónu vypíše, čo si ukladá sama a s čím bude kosiť.
 
 ---
 
@@ -81,10 +81,10 @@ vášho nasledujúceho kosenia.
 | **Výška kosenia** | Výška mechanizmu. |
 | **Rýchlosť kosenia** | Ako rýchlo jazdí počas kosenia. |
 | **Rozostup dráh** | **25 / 30 / 35 cm** — hodnoty, ktoré kosačka akceptuje. |
-| **Rýchlosť nožov** | **Eco · Standard · Power · Turbo**, zobrazené ako štyri tlačidlá s vaším nastavením zvýrazneným *(v1.47.1)* — pozri nižšie. |
+| **Rýchlosť nožov** | **Eco · Standard · Power · Turbo**, zobrazené ako štyri tlačidlá s vaším nastavením zvýrazneným *(v1.47.1)* — pozrite nižšie. |
 
-**Jazda prechodmi** sídli na spodku panela pod vlastným nadpisom: **výška mechanizmu v prechode**,
-**detekcia prekážok v prechode** (predvolene **Inteligentná**) a **zdvihnúť všesmerové kolieska**. Tieto nastavujú
+**Jazda prechodmi** sídli na spodku panela pod vlastným nadpisom: **Výška kosiaceho mechanizmu v prechode**,
+**Detekcia prekážok v prechode** (predvolene **Inteligentná**) a **Zdvihnúť všesmerové kolieska v prechodoch**. Tieto nastavujú
 samotné prechody, takže platia pre celý stroj — použijú sa bez ohľadu na to, či máte vybrané zóny.
 Ukladá ich Toolkit a **znova sa použijú pri každom spustení kosenia**, takže sa nemôžu potichu vrátiť na
 predvolené hodnoty kosačky.
@@ -122,16 +122,16 @@ Tieto sa zapisujú do samotnej mapy, rovnako obozretne, ako to robí oficiálna 
 | **Uhol kosenia** | **Optimalizovaný**, alebo pevný uhol 0 – 180° — aj so zapnutým krížovým kosením (v2.12.0) |
 | **Uhol krížového kosenia** | Uhol kríženia, ktorý používa Šachovnica, vzhľadom na prvý prejazd |
 | **Farba maľby krížového kosenia** | Farba, ktorou mapa vykresľuje krížový prejazd (v1.47) |
-| **Priehľadnosť krížového kosenia** | Ako priehľadná je táto farba, aby ste mohli porovnať oba prejazdy (v1.47) |
+| **Krytie farby** | Ako silno táto farba kryje (20–100 %), aby ste mohli porovnať oba prejazdy (v1.47) |
 | **Rozostup dráh** | **25 / 30 / 35 cm** (hodnoty, ktoré kosačka akceptuje) |
 | **Poradie kosenia** | **Najprv vnútro**, **Najprv okraj**, alebo **Iba vnútro** |
 | **Obvodové kolá** | Koľko okrajových kôl |
 | **Smer obvodu** | **V smere hodinových ručičiek**, **Proti smeru hodinových ručičiek**, alebo **Náhodne** |
 | **Kolá okolo zakázaných zón** | Kolá okolo zakázaných oblastí |
-| **Vyhýbanie sa prekážkam** | Zapnuté/vypnuté |
-| **Detekcia prekážok na obvode** | Zapnuté/vypnuté |
-| **Sledovanie okraja** | **Presné** alebo **Posun** |
-| **Vybíjanie mimo stanice** | Zapnuté/vypnuté |
+| **Vyhýbanie sa prekážkam** | **Žiadne**, **Iba dotykom**, **Inteligentná** alebo **Inteligentná (vyhýbať sa burine počas presunu)** |
+| **Detekcia prekážok na obvode** | **Žiadne**, **Iba dotykom** alebo **Inteligentná** |
+| **Presné sledovanie okraja** | Zapnuté/vypnuté |
+| **Vypnúť vonkajší výhoz** | Zapnuté/vypnuté |
 
 **Každé z týchto sa po zápise v kosačke potvrdí** — vrátane nastavení nastavených na
 ich hodnotu „vypnuté“ alebo nulu. Na tom záleží: tie sa kedysi cestou do kosačky potichu zahadzovali,
@@ -145,7 +145,7 @@ reálne neuplatnila. Ak sa zápis nepotvrdí, Toolkit vám to povie namiesto toh
 | Vzor | Čo robí |
 |---|---|
 | **Cikcak** | Štandardné tam a späť. |
-| **Šachovnica** | Krížové kosenie / šachovnicový vzor — dva krížiace sa prejazdy pod vami zvoleným uhlom kríženia. |
+| **Šachovnica (krížové kosenie)** | Krížové kosenie / šachovnicový vzor — dva krížiace sa prejazdy pod vami zvoleným uhlom kríženia. |
 | **Adaptívny cikcak** | Cikcak, ktorý sa prispôsobuje tvaru zóny. |
 
 Šachovnicový vzor sa odosiela s presnou kombináciou nastavení, ktorú kosačka potrebuje, aby oba
@@ -161,9 +161,9 @@ Krížový prejazd sa teraz maľuje **vlastnou farbou** — predvolene oranžovo
 Všade tam, kam sa ešte nedostal, sa pod ním stále zobrazuje pokosené, takže vynechané miesto vynikne, kým
 sa s ním ešte oplatí niečo urobiť.
 
-Farba aj **jej priehľadnosť** sídlia hneď vedľa políčka **Krížové kosenie**, tu aj
+Farba aj **Krytie farby** (ako silno kryje) sídlia hneď vedľa políčka **Krížové kosenie**, tu aj
 v paneli viacnásobného kosenia. Je to jedno nastavenie: zmeňte ho na jednom mieste a druhé sa prispôsobí. Znížte
-priehľadnosť, aby ste cez druhý prejazd videli prvý a porovnali ich.
+**Krytie farby**, aby ste cez druhý prejazd videli prvý a porovnali ich.
 
 Obe farby zostanú na mape aj po kosení — po dokončenom kosení, po zrušenom aj po návrate
 do stanice. Spustenie nového kosenia vymaže maľbu **iba pre zóny, ktoré toto kosenie naozaj pokosí**;
@@ -198,7 +198,7 @@ na 2". Vaše bežné nastavenia sa po skončení behu automaticky vrátia.
 **Zóny väčšie ako jedno nabitie fungujú.** Ak sa batéria minie uprostred prejazdu, kosačka zadokuje,
 dobije sa a tento prejazd dokončí sama (jej správanie Dobitie a pokračovanie) — beh sa podrží
 a nasledujúci prejazd sa odošle až vtedy, keď aktuálny prejazd naozaj skončí. Prehľad počas čakania zobrazuje
-„Prejazd 1 z 2 podržaný — dobíja sa“. Ak je Dobitie a pokračovanie na kosačke vypnuté,
+„Viacnásobné kosenie · Prejazd 1/2 pozastavený“. Ak je Dobitie a pokračovanie na kosačke vypnuté,
 beh čaká pri stanici, kým nedokončený prejazd neobnovíte sami.
 
 **Fungujú aj hodiny Nerušiť** *(v2.13)*. Ak začnú uprostred behu, kosačka na ne zaparkuje s nedokončeným
@@ -220,7 +220,7 @@ Uhol kríženia sa nastavuje rovno tam. Od verzie v2.12.0 si krížový prejazd 
 zvolili (Optimalizovaný alebo váš vlastný) — uhol kríženia je vzhľadom na tento prvý prejazd, tak ako to robí oficiálna aplikácia
 3.0.10. Váš bežný vzor sa po skončení behu obnoví.
 
-**Uhol kosenia bežného prejazdu** umožňuje nekrížovým prejazdom použiť pevný uhol aj počas
+**Uhol kosenia** umožňuje nekrížovým prejazdom použiť pevný uhol aj počas
 krížového kosenia a **Každý prejazd kosiť pod iným uhlom** rozprestrie prejazdy *od* vášho uhla (nie
 od 0°). Toto políčko je nedostupné iba vtedy, keď nie je od čoho otáčať — Optimalizovaný uhol bez
 krížového prejazdu.
@@ -263,11 +263,11 @@ Vyberte druhú zónu → nastavte svoje bežné nastavenia → Uložiť → **Vy
 s vlastnými nastaveniami.
 
 **„Pri okraji to oholí.“**
-Skúste **Sledovanie okraja: Posun** a menej obvodových kôl a skontrolujte výšku kosenia práve
+Skúste vypnúť **Presné sledovanie okraja** a znížiť počet obvodových kôl a skontrolujte výšku kosenia práve
 v tejto zóne.
 
 **„Šachovnicový vzhľad sa neukazuje.“**
-Vzor = **Šachovnica** a nastavte **uhol krížového kosenia** zreteľne odlišný od hlavného uhla
+**Vzor kosenia** = **Šachovnica (krížové kosenie)** a nastavte **uhol krížového kosenia** zreteľne odlišný od hlavného uhla
 kosenia (najlepšie vyzerá 45 – 90° rozdiel).
 
 

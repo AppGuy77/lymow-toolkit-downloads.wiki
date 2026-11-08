@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Install-Home-Assistant) · [🇳🇱 Nederlands](Install-Home-Assistant-nl) · [🇩🇪 Deutsch](Install-Home-Assistant-de) · [🇫🇷 Français](Install-Home-Assistant-fr) · [🇪🇸 Español](Install-Home-Assistant-es) · [🇩🇰 Dansk](Install-Home-Assistant-da) · **🇫🇮 Suomi** · [🇸🇪 Svenska](Install-Home-Assistant-sv) · [🇨🇿 Čeština](Install-Home-Assistant-cs) · [🇸🇰 Slovenčina](Install-Home-Assistant-sk) · [🇭🇺 Magyar](Install-Home-Assistant-hu) · [🇪🇪 Eesti](Install-Home-Assistant-et) · [🇱🇻 Latviešu](Install-Home-Assistant-lv) · [🇱🇹 Lietuvių](Install-Home-Assistant-lt) · [🇮🇹 Italiano](Install-Home-Assistant-it) · [🇵🇹 Português](Install-Home-Assistant-pt)
+🌐 [🇬🇧 English](Install-Home-Assistant) · [🇳🇱 Nederlands](Install-Home-Assistant-nl) · [🇩🇪 Deutsch](Install-Home-Assistant-de) · [🇫🇷 Français](Install-Home-Assistant-fr) · [🇪🇸 Español](Install-Home-Assistant-es) · [🇩🇰 Dansk](Install-Home-Assistant-da) · **🇫🇮 Suomi** · [🇸🇪 Svenska](Install-Home-Assistant-sv) · [🇨🇿 Čeština](Install-Home-Assistant-cs) · [🇸🇰 Slovenčina](Install-Home-Assistant-sk) · [🇭🇺 Magyar](Install-Home-Assistant-hu) · [🇪🇪 Eesti](Install-Home-Assistant-et) · [🇱🇻 Latviešu](Install-Home-Assistant-lv) · [🇱🇹 Lietuvių](Install-Home-Assistant-lt) · [🇮🇹 Italiano](Install-Home-Assistant-it) · [🇵🇹 Português](Install-Home-Assistant-pt) · [🇨🇳 简体中文](Install-Home-Assistant-zh) · [🇵🇱 Polski](Install-Home-Assistant-pl) · [🇭🇷 Hrvatski](Install-Home-Assistant-hr) · [🇸🇮 Slovenščina](Install-Home-Assistant-sl) · [🇳🇴 Norsk bokmål](Install-Home-Assistant-nb) · [🇲🇾 Bahasa Melayu](Install-Home-Assistant-ms) · [🇮🇳 தமிழ்](Install-Home-Assistant-ta)
 
 # Asenna Home Assistant -sovellus (lisäosa)
 
@@ -62,8 +62,8 @@ se valmistuu itsestään. Ei kopiointia/liittämistä. Applella käytät Apple-t
 > siitä selaimesta.
 
 > **Ensimmäinen käyttöönotto v1.50.0-päivityksen jälkeen** (julkaisu, joka lisäsi sivupalkin paneelin): jos
-> paneeli tai leikkurisi entiteetit näyttävät väärältä heti päivityksen jälkeen, avaa Toolkitin **Home
-> Assistant** -määritys, valitse **Tyhjennä tiedot** ja sitten **Määritä Home Assistant** uudelleen — ja **toista tämä
+> paneeli tai leikkurisi entiteetit näyttävät väärältä heti päivityksen jälkeen, avaa **Asetukset → Home
+> Assistant → Home Assistant ja automaatiot**, kytke **Ota Home Assistant ja automaatiot käyttöön** pois niin, että **leikkurilaitteet ja niiden entiteetit** ja **kojelaudat ja Lawn-alue** on valittu, kytke se sitten uudelleen päälle — ja **toista tämä
 > tarvittaessa pari kertaa**, kunnes se tulee esiin puhtaana. Tämä on kertaluonteinen asettuminen ingress-
 > muutoksen jälkeen, ei leikkurisi vika.
 

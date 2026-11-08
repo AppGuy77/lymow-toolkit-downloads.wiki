@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Troubleshooting) · [🇳🇱 Nederlands](Troubleshooting-nl) · [🇩🇪 Deutsch](Troubleshooting-de) · [🇫🇷 Français](Troubleshooting-fr) · [🇪🇸 Español](Troubleshooting-es) · [🇩🇰 Dansk](Troubleshooting-da) · [🇫🇮 Suomi](Troubleshooting-fi) · [🇸🇪 Svenska](Troubleshooting-sv) · [🇨🇿 Čeština](Troubleshooting-cs) · **🇸🇰 Slovenčina** · [🇭🇺 Magyar](Troubleshooting-hu) · [🇪🇪 Eesti](Troubleshooting-et) · [🇱🇻 Latviešu](Troubleshooting-lv) · [🇱🇹 Lietuvių](Troubleshooting-lt) · [🇮🇹 Italiano](Troubleshooting-it) · [🇵🇹 Português](Troubleshooting-pt)
+🌐 [🇬🇧 English](Troubleshooting) · [🇳🇱 Nederlands](Troubleshooting-nl) · [🇩🇪 Deutsch](Troubleshooting-de) · [🇫🇷 Français](Troubleshooting-fr) · [🇪🇸 Español](Troubleshooting-es) · [🇩🇰 Dansk](Troubleshooting-da) · [🇫🇮 Suomi](Troubleshooting-fi) · [🇸🇪 Svenska](Troubleshooting-sv) · [🇨🇿 Čeština](Troubleshooting-cs) · **🇸🇰 Slovenčina** · [🇭🇺 Magyar](Troubleshooting-hu) · [🇪🇪 Eesti](Troubleshooting-et) · [🇱🇻 Latviešu](Troubleshooting-lv) · [🇱🇹 Lietuvių](Troubleshooting-lt) · [🇮🇹 Italiano](Troubleshooting-it) · [🇵🇹 Português](Troubleshooting-pt) · [🇨🇳 简体中文](Troubleshooting-zh) · [🇵🇱 Polski](Troubleshooting-pl) · [🇭🇷 Hrvatski](Troubleshooting-hr) · [🇸🇮 Slovenščina](Troubleshooting-sl) · [🇳🇴 Norsk bokmål](Troubleshooting-nb) · [🇲🇾 Bahasa Melayu](Troubleshooting-ms) · [🇮🇳 தமிழ்](Troubleshooting-ta)
 
 # Riešenie problémov
 
@@ -97,7 +97,7 @@ Docker Desktop na macOS/Windows používa `docker-compose.desktop.yml`. Pozrite
 
 **Moja kosačka sa nezobrazuje v zozname.**
 V deviatich prípadoch z desiatich je to **nesprávny región**. Použite **Odhlásiť sa** → **Odhlásiť sa z tohto zariadenia** v hlavičke a potom sa
-prihláste znova s výberom **US**, **Európa**, **Sydney**, **Hongkong** alebo **Singapur** – podľa toho, v ktorom bol váš účet Lymow
+prihláste znova s výberom **USA – východ (Ohio) — Amerika**, **Európa (Írsko)**, **Ázia a Tichomorie (Sydney)**, **Ázia a Tichomorie (Hongkong)** alebo **Ázia a Tichomorie (Singapur)** – podľa toho, kde bol váš účet Lymow
 vytvorený.
 
 **Prihlásenie cez Google alebo Apple sa nedokončí.**
@@ -134,7 +134,7 @@ ako prepnutie svetla krátky výpadok prečkajú namiesto toho, aby zlyhali.
 **Riešenie:** spúšťajte **jednu** inštanciu Toolkitu a oficiálnu aplikáciu Lymow zatvorte, keď ju práve
 aktívne nepoužívate.
 
-Hlavička tiež rozlišuje **„znova sa pripája…“** od zdravého nečinného spojenia, takže
+Hlavička tiež rozlišuje **„znova sa pripája ku kosačke…“** od zdravého nečinného spojenia, takže
 rozoznáte skutočný problém od pokojného stavu.
 
 ---
@@ -180,26 +180,25 @@ the mower“ so všetkým, čo zóna naozaj použije.
    Keď sa to stane, s kosačkou ani s Toolkitom nie je nič v neporiadku: **4G funguje ďalej**, pretože
    ide von cez cloud namiesto cez vašu vlastnú sieť.
 
-2c. **SLABÝ signál Wi-Fi je iný problém.** Ak Toolkit hlási *„Wi-Fi signal too weak for
-   video“* s hodnotou **-75 dBm** alebo nižšou, žiadne nastavenie routera nepomôže – vlastná Wi-Fi kosačky
+2c. **SLABÝ signál Wi-Fi je iný problém.** Ak Toolkit hlási *„Slabá WiFi (… dBm)“* s hodnotou **-75 dBm** alebo nižšou, žiadne nastavenie routera nepomôže – vlastná Wi-Fi kosačky
    je z miesta, kde stojí, príliš slabá na prenos videa. Presuňte kosačku bližšie, pridajte
    prístupový bod / extender pri trávniku, alebo použite pre kameru 4G. (Telemetria a príkazy sú
    malé a prežijú slabé spojenie dlho po tom, čo video zlyhá.)
-3. **Vynútenie.** Ovládací prvok **Spojenie kamery** (Auto / Wi-Fi / 4G) vám umožní vybrať. Ak vaša
+3. **Vynútenie.** Ovládací prvok **Spojenie kamery** (Auto / WiFi / 4G) vám umožní vybrať. Ak vaša
    kosačka beží výhradne na mobilnej sieti, nastavte **4G**. Voľba platí pre každú kosačku zvlášť a je spoločná
    pre kartu Ovládanie, kameru Prehľadu aj mriežku, na každom zariadení, z ktorého sa prihlásite.
 3b. **Odmietnutý obraz povie prečo.** Keď Toolkit WiFi obraz nezobrazí, stav uvedie dôvod — napríklad že kosačka
    ešte nenahlásila svoju vlastnú adresu a záznam v cloude pre ňu je adresou inej kosačky — a skúsi to znova sám,
    len čo kosačka odpovie. Všeobecná rada „rovnaká sieť / multicast“ sa objaví len vtedy, keď neodpovedalo vôbec nič.
-3c. **„Cez Toolkit“ je relé** (v2.1.8). Mimo domova, cez Home Assistant alebo Nabu Casa, prípadne keď sa priame
+3c. **„WiFi cez Toolkit“ je relé** (v2.1.8). Mimo domova, cez Home Assistant alebo Nabu Casa, prípadne keď sa priame
    spojenie nepodarilo nadviazať, Toolkit načíta kameru cez vašu domácu sieť a prenesie vám ju.
-   Ak stav hovorí *„WiFi cez Toolkit odmietnuté: …“*, slová za tým sú vlastný dôvod Toolkitu — napríklad
+   Ak je relé odmietnuté, stav uvedie vlastný dôvod Toolkitu — napríklad
    plný dátový disk (Toolkit uvedie, koľko voľného miesta na ňom zostáva). Ak iPhone ukazuje **„Ťuknutím
    spustíte živý obraz“**, automatické prehrávanie zablokoval samotný telefón (režim nízkej spotreby): ťuknite naň.
    Počítač s Windowsom, iPhone alebo iPad na obyčajnej stránke `http://` dekóduje relé vlastným dekodérom Toolkitu
    priamo v stránke *(v2.9)*, cez to isté spojenie ako stránka — netreba otvárať žiadny ďalší port.
 4. **Na 4G to raz skúsi znova samo** a potom jasne oznámi, že sa kameru nepodarilo spustiť, namiesto
-   nekonečného načítavania. Prenos, ktorý vypadne uprostred, hlási **„connection lost“**.
+   nekonečného načítavania. Prenos, ktorý vypadne uprostred, hlási **„Spojenie stratené · čaká sa…“**.
 5. **Na macOS alebo Linuxe pred verziou v1.44.0 kamera cez Wi-Fi vôbec nefungovala.** Komponent, ktorý
    potrebuje (ffmpeg), nebol nainštalovaný, takže potichu prepla na **4G – mobilné dáta** v každej
    relácii. Aktualizácia to opraví – a od v1.50.2 sa ffmpeg vôbec nepoužíva: kamera cez Wi-Fi beží na
@@ -316,7 +315,7 @@ nezafarbí nič. Je to zámer: príliš optimistická zelená je horšia než za
 
 **Neustále sa pozastavuje na jednom mieste.** To miesto vám hovorí niečo skutočné – pozrite si ho v
 **[Teplotnej mape spojenia a Teplotnej mape presnosti](RTK-and-Link-Heat-Maps-sk)**. Ak sa tam kosačka podľa svojej
-kamery naozaj orientuje dobre, nastavte pre tú zónu alebo prechod **Iba pri úplnom výpadku** alebo **Tu nikdy
+kamery naozaj orientuje dobre, nastavte pre tú zónu alebo prechod **Iba pri úplnom výpadku (ignorovať slabé)** alebo **Tu nikdy
 nepozastaviť** (ochrana spojenia), alebo jej dajte voľnejší limit presnosti. Nastavte to pre *to miesto*, nie globálne.
 
 **Pozastaví sa hneď po spustení kosenia, aj keď je nastavené „Preskočiť blízko stanice“.** Opravené vo v1.41. Dve
@@ -326,7 +325,7 @@ po reštarte stále zostala.
 
 **Neopustí stanicu.** Ak stanica stojí v garáži, v stodole alebo tesne pri dome, fix aj
 rádiové spojenie sú práve tam slabé. Zvýšte **Preskočiť blízko stanice** – obe ochrany to majú,
-až do 100 m.
+až do 15 m.
 
 **Pár sekúnd po odchode z nabíjacej stanice sa pozastavila s „Len GPS“ na obrazovke a oficiálna aplikácia hlásila Fixed.** Pred v2.2.2 strážca presnosti posudzoval len príznak polohovania kosačky a ten príznak ukazuje Len GPS 5 až 30 sekúnd po každom odchode, kým RTK prijímač zostáva na Fixed s centimetrovou presnosťou. Od v2.2.2 verdikt vychádza z oboch údajov, takže aktualizujte. Ak sa to deje ďalej, otvorte RTK logy: riadok s **Kval. fixu** 1 a **RTK** 2 je práve ten výpadok, za ktorý sa prijímač zaručil; riadok s **Fix** 0 alebo 1 a **RTK** 0 je skutočná strata fixu na tom mieste.
 
@@ -345,7 +344,7 @@ manéver, ktorý by kosačka sama dokončila — a pri vypnutom automatickom pok
 bez kódu poruchy (teda bez upozornenia v aplikácii). Miesta so zlým RTK to zhoršujú: kosačka tam viac uhýba a prešmykuje.
 Od v2.2.3 dáva pravidlo kosačke najprv **30 sekúnd**, aby sa uvoľnila sama, ako to robí oficiálna
 aplikácia. Aktualizujte a potom otvorte denník udalostí: každý riadok **Kosenie pozastavené** (🟡) hovorí, **kto pozastavil**
-— Toolkit (a ktoré pravidlo, strážca alebo tlačidlo), alebo „bez pokynu z Toolkitu“, čo znamená, že sa
+— Toolkit (a ktoré pravidlo, strážca alebo tlačidlo), alebo „BEZ pokynu z Toolkitu“, čo znamená, že sa
 kosačka pozastavila sama alebo to urobila iná aplikácia. Od v2.8.0 to isté hovorí aj každé spustenie (🟢) a pokračovanie (🟣). Tento riadok je prvé, čo si treba pri každej
 nečakanej pauze prečítať.
 
@@ -354,12 +353,12 @@ nečakanej pauze prečítať.
 Opravené vo v1.41. Opustenie ručného ovládania predtým zrušilo kosenie a zahodilo jeho priebeh. Teraz
 kosenie namiesto toho **pozastaví**, takže stlačíte **Pokračovať** a kosačka pokračuje ďalej.
 
-Od v2.2.3 k tejto pauze dochádza len vtedy, keď kosačka skutočne bola diaľkovo ovládaná. Akcie zastaviť, dokovať a zrušiť z Home Assistantu tiež pre istotu vyvedú kosačku z režimu diaľkového ovládania, a pred v2.2.3 tento krok pozastavil kosačku, ktorá jednoducho len kosila. Protokol udalostí hovorí buď **Diaľkové ovládanie opustené — kosenie pozastavené**, alebo **Diaľkové ovládanie opustené — kosenie nebolo pozastavené**.
+Od v2.2.3 k tejto pauze dochádza len vtedy, keď kosačka skutočne bola diaľkovo ovládaná. Akcie zastaviť, dokovať a zrušiť z Home Assistantu tiež pre istotu vyvedú kosačku z režimu diaľkového ovládania, a pred v2.2.3 tento krok pozastavil kosačku, ktorá jednoducho len kosila. Denník udalostí hovorí buď **Diaľkové ovládanie opustené — kosenie pozastavené (nie zrušené), stlačte Pokračovať**, alebo **Diaľkové ovládanie opustené — kosenie nebolo pozastavené**.
 
 **Od verzie v2.8.2** vyvedie kosačku z diaľkového ovládania iba opustenie **karty Ovládanie** — prechádzanie medzi
 ostatnými kartami už nie, takže kosačka, ktorú niekto riadi z oficiálnej aplikácie, zostane nedotknutá. Kosačka, ktorú
 Toolkit prepol do diaľkového ovládania a potom ju opustil (stránka sa zavrela, telefón sa uzamkol, sieť vypadla),
-sa z neho po približne minúte vyvedie: **Diaľkové ovládanie opustené — kosačku nič neriadilo ani nesledovalo jej kameru**,
+sa z neho po približne minúte vyvedie: **Diaľkové ovládanie opustené — kosačku nič neriadilo ani nesledovalo jej kameru (stránka, ktorá ju ovládala, zmizla)**,
 a prebiehajúce kosenie sa pozastaví, nikdy sa nezruší.
 
 ## 🔒 „Update check failed — certificate verify failed“
@@ -395,7 +394,7 @@ Ak sa súbor nedá prečítať, Toolkit to oznámi, namiesto toho, aby ho potich
   **Vybrané zóny** (iba tieto zóny) alebo **Všetky zóny** (každá zóna). Ak sa vám zdá, že sa nastavenie „vracia späť“,
   možno sa pozeráte na inú zónu, než ste uložili. Pozrite **[Nastavenia kosenia](Cutting-Settings-Explained-sk)**.
 - **Nastavenia jednotlivých zón sú uložené v kosačke**, takže platia bez ohľadu na to, či Toolkit
-  beží. **Sken konfigurácie mapy** (Nastavenia → Rozšírené) uvádza pre každú zónu, čo má uložené
+  beží. **Skenovať konfiguráciu mapy (rozostup dráh atď.)** (Rozšírené údaje → Sken polí firmvéru) uvádza pre každú zónu, čo má uložené
   sama a s čím bude kosiť.
 - Každý zápis do mapy sa **spätne prečíta a potvrdí**. Ak sa neuplatnil, Toolkit vám to povie,
   namiesto toho, aby hlásil úspech.
@@ -404,9 +403,9 @@ Ak sa súbor nedá prečítať, Toolkit to oznámi, namiesto toho, aby ho potich
 
 ## 🪟 Windows Defender označil inštalátor
 
-Nepodpísaný **`.exe`** môže vyvolať falošný poplach (často `Trojan:Script/Wacatac.H!ml`). Je to
-známa zvláštnosť strojového učenia, ktorá postihuje nepodpísané inštalátory v celom odvetví. **Použite `.msi`**
-– presne preto je predvolený. Pozrite **[Inštalácia na Windows](Install-Windows-sk)**.
+Starý nepodpísaný inštalátor **`.exe`** mohol vyvolať falošný poplach (často `Trojan:Script/Wacatac.H!ml`), známu
+zvláštnosť strojového učenia, ktorá postihuje nepodpísané inštalátory v celom odvetví. Súbor `.exe` sa už nezverejňuje: stiahnite
+**`.msi`**, ktorý Defender nechá na pokoji. Pozrite **[Inštalácia na Windows](Install-Windows-sk)**.
 
 ---
 

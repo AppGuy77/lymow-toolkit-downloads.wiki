@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](First-Run-and-Sign-In) · [🇳🇱 Nederlands](First-Run-and-Sign-In-nl) · [🇩🇪 Deutsch](First-Run-and-Sign-In-de) · [🇫🇷 Français](First-Run-and-Sign-In-fr) · [🇪🇸 Español](First-Run-and-Sign-In-es) · [🇩🇰 Dansk](First-Run-and-Sign-In-da) · [🇫🇮 Suomi](First-Run-and-Sign-In-fi) · [🇸🇪 Svenska](First-Run-and-Sign-In-sv) · [🇨🇿 Čeština](First-Run-and-Sign-In-cs) · [🇸🇰 Slovenčina](First-Run-and-Sign-In-sk) · **🇭🇺 Magyar** · [🇪🇪 Eesti](First-Run-and-Sign-In-et) · [🇱🇻 Latviešu](First-Run-and-Sign-In-lv) · [🇱🇹 Lietuvių](First-Run-and-Sign-In-lt) · [🇮🇹 Italiano](First-Run-and-Sign-In-it) · [🇵🇹 Português](First-Run-and-Sign-In-pt)
+🌐 [🇬🇧 English](First-Run-and-Sign-In) · [🇳🇱 Nederlands](First-Run-and-Sign-In-nl) · [🇩🇪 Deutsch](First-Run-and-Sign-In-de) · [🇫🇷 Français](First-Run-and-Sign-In-fr) · [🇪🇸 Español](First-Run-and-Sign-In-es) · [🇩🇰 Dansk](First-Run-and-Sign-In-da) · [🇫🇮 Suomi](First-Run-and-Sign-In-fi) · [🇸🇪 Svenska](First-Run-and-Sign-In-sv) · [🇨🇿 Čeština](First-Run-and-Sign-In-cs) · [🇸🇰 Slovenčina](First-Run-and-Sign-In-sk) · **🇭🇺 Magyar** · [🇪🇪 Eesti](First-Run-and-Sign-In-et) · [🇱🇻 Latviešu](First-Run-and-Sign-In-lv) · [🇱🇹 Lietuvių](First-Run-and-Sign-In-lt) · [🇮🇹 Italiano](First-Run-and-Sign-In-it) · [🇵🇹 Português](First-Run-and-Sign-In-pt) · [🇨🇳 简体中文](First-Run-and-Sign-In-zh) · [🇵🇱 Polski](First-Run-and-Sign-In-pl) · [🇭🇷 Hrvatski](First-Run-and-Sign-In-hr) · [🇸🇮 Slovenščina](First-Run-and-Sign-In-sl) · [🇳🇴 Norsk bokmål](First-Run-and-Sign-In-nb) · [🇲🇾 Bahasa Melayu](First-Run-and-Sign-In-ms) · [🇮🇳 தமிழ்](First-Run-and-Sign-In-ta)
 
 # Első indítás és bejelentkezés
 
@@ -22,7 +22,7 @@
 Telefonról vagy másik számítógépről a `http://<that-computer's-IP>:8787` címet használja.
 
 *(v2.9)* Ha egy másik program már használja a 8787-es portot, a Toolkit a következő szabad portot veszi igénybe (8788, 8789, majd 8792–8799), és
-attól kezdve megtartja; a parancsikonok, a tálca, a telefonos QR-kód és a **Beállítások → Távoli elérés** a valódi
+attól kezdve megtartja; a parancsikonok, a tálca, a telefonos QR-kód és a **Beállítások → Telefonos elérés és értesítések** a valódi
 hivatkozást mutatja.
 
 ## 2. lépés – Az irányítópult-jelszó beállítása
@@ -51,11 +51,11 @@ hogy egy idegen ne juthasson a fűnyíróhoz pusztán egy új jelszóval.
 Válassza ki a **régiót**, és jelentkezzen be. A régiónak meg kell egyeznie azzal, amelyben a Lymow-fiók
 létrejött:
 
-- **USA**
-- **Európa**
-- **Sydney**
-- **Hongkong**
-- **Szingapúr**
+- **USA keleti régió (Ohio) — Amerika**
+- **Európa (Írország)**
+- **Ázsia és a csendes-óceáni térség (Sydney)**
+- **Ázsia és a csendes-óceáni térség (Hongkong)**
+- **Ázsia és a csendes-óceáni térség (Szingapúr)**
 
 > **Nem jelenik meg a fűnyíró?** Tízből kilencszer rossz a régió. Használja a **Kijelentkezés** →
 > **Kijelentkezés erről az eszközről** lehetőséget a fejlécben, és jelentkezzen be újra egy másikkal.

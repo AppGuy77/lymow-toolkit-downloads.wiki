@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Install-Windows) · [🇳🇱 Nederlands](Install-Windows-nl) · [🇩🇪 Deutsch](Install-Windows-de) · [🇫🇷 Français](Install-Windows-fr) · [🇪🇸 Español](Install-Windows-es) · [🇩🇰 Dansk](Install-Windows-da) · [🇫🇮 Suomi](Install-Windows-fi) · [🇸🇪 Svenska](Install-Windows-sv) · **🇨🇿 Čeština** · [🇸🇰 Slovenčina](Install-Windows-sk) · [🇭🇺 Magyar](Install-Windows-hu) · [🇪🇪 Eesti](Install-Windows-et) · [🇱🇻 Latviešu](Install-Windows-lv) · [🇱🇹 Lietuvių](Install-Windows-lt) · [🇮🇹 Italiano](Install-Windows-it) · [🇵🇹 Português](Install-Windows-pt)
+🌐 [🇬🇧 English](Install-Windows) · [🇳🇱 Nederlands](Install-Windows-nl) · [🇩🇪 Deutsch](Install-Windows-de) · [🇫🇷 Français](Install-Windows-fr) · [🇪🇸 Español](Install-Windows-es) · [🇩🇰 Dansk](Install-Windows-da) · [🇫🇮 Suomi](Install-Windows-fi) · [🇸🇪 Svenska](Install-Windows-sv) · **🇨🇿 Čeština** · [🇸🇰 Slovenčina](Install-Windows-sk) · [🇭🇺 Magyar](Install-Windows-hu) · [🇪🇪 Eesti](Install-Windows-et) · [🇱🇻 Latviešu](Install-Windows-lv) · [🇱🇹 Lietuvių](Install-Windows-lt) · [🇮🇹 Italiano](Install-Windows-it) · [🇵🇹 Português](Install-Windows-pt) · [🇨🇳 简体中文](Install-Windows-zh) · [🇵🇱 Polski](Install-Windows-pl) · [🇭🇷 Hrvatski](Install-Windows-hr) · [🇸🇮 Slovenščina](Install-Windows-sl) · [🇳🇴 Norsk bokmål](Install-Windows-nb) · [🇲🇾 Bahasa Melayu](Install-Windows-ms) · [🇮🇳 தமிழ்](Install-Windows-ta)
 
 # Instalace na Windows
 
@@ -10,18 +10,11 @@ trvale běžící služba na pozadí.
 Z **[nejnovější verze](https://github.com/AppGuy77/lymow-toolkit-downloads/releases/latest)**
 si stáhněte:
 
-### ✅ `LymowToolkitSetup-vX.Y.Z.msi` — použijte tento
+### ✅ `LymowToolkitSetup-vX.Y.Z.msi`
 
-Soubor `.msi` je doporučený instalátor. Windows Defender ho nechává na pokoji.
-
-### `LymowToolkitSetup-vX.Y.Z.exe` — alternativa
-
-Stejný program, jiný formát instalátoru. Je **nepodepsaný**, takže Windows Defender může zobrazit
-varování před virem (často `Trojan:Script/Wacatac.H!ml`). **Jde o falešný poplach.** Je to
-známá zvláštnost strojového učení, která postihuje nepodepsané instalátory tohoto typu v celém
-oboru — netýká se konkrétně tohoto programu a nic v něm není škodlivé. Jediným skutečným
-řešením je placený certifikát pro podepisování kódu. Soubor `.msi` se varování zcela vyhne, a přesně
-proto je výchozí volbou. Pokud nemáte důvod dávat přednost `.exe`, použijte `.msi`.
+Soubor `.msi` je instalátor pro Windows — jediný, který se vydává. Windows Defender ho nechává na pokoji.
+Starší instalátor `.exe` se už nevydává; stávající instalace `.exe` přejde na `.msi` sama
+(viz **Aktualizace** níže).
 
 ## 2. Instalace
 
@@ -37,7 +30,7 @@ Co ve skutečnosti udělá:
 | Protokol služby | `C:\ProgramData\Lymow\logs\service.log` |
 | Služba Windows | **`LymowToolkit`** — spouští se automaticky při startu systému |
 | Firewall | Příchozí pravidla pro **TCP 8787-8789 a 8792-8799** (dashboard: 8787, nebo další volný port) a **UDP + TCP 18788-18799** (obraz WiFi kamery pro prohlížeče na dalších počítačích ve vaší síti), aby se k němu dostaly telefony a další počítače ve vaší Wi-Fi *(v2.9)* |
-| Zástupci | Plocha + nabídka Start: **Lymow Toolkit** (otevře dashboard), **Lymow Tray** |
+| Zástupci | Plocha: **Lymow Toolkit** (otevře dashboard). Nabídka Start: **Lymow Toolkit** a **Lymow Toolkit — Read Me**. Složka Po spuštění: **Lymow Tray**, takže se ikona v oznamovací oblasti spustí, když se přihlásíte do Windows |
 
 Obsahuje vlastní Python, `go2rtc` (živá kamera) a `cloudflared` — nic dalšího neinstalujete.
 
@@ -57,7 +50,7 @@ Viz **[Vzdálený přístup a váš telefon](Remote-Access-and-Phone-cs)**.
 
 ## Ikona v oznamovací oblasti
 
-**Lymow Tray** je malý správce v oznamovací oblasti — spouští se s Windows a umožňuje službu spustit,
+**Lymow Tray** je malý správce v oznamovací oblasti — spouští se, když se přihlásíte do Windows, a umožňuje službu spustit,
 zastavit a restartovat a otevřít dashboard, aniž byste sahali na konzoli Služby.
 Je to jen ovládací panel: **Toolkit běží bez ohledu na to, zda je Lymow Tray otevřený**,
 protože skutečnou práci dělá služba `LymowToolkit`.
@@ -88,8 +81,9 @@ Stáhněte novější `.msi` a spusťte ho — instalujte rovnou přes stávají
 libovolnou jinou. Vaše přihlášení, mapy a nastavení v `C:\ProgramData\Lymow` zůstanou zachovány. Viz
 **[Aktualizace](Updating-cs)**.
 
-> **Přecházíte ze staré verze `.exe`?** Nejprve odinstalujte starou instalaci `.exe` přes
-> Přidat nebo odebrat programy a poté nainstalujte `.msi`.
+> **Přecházíte ze staré verze `.exe`?** Stačí spustit `.msi` (nebo stisknout **Aktualizovat nyní**, které ho stáhne). Ten
+> převezme stejnou službu `LymowToolkit` i instalační složku a odstraní starou položku `.exe` z
+> Přidat nebo odebrat programy; vaše data zůstanou zachována. Nejprve nic odinstalovávat nemusíte.
 
 ## Odinstalace
 
@@ -102,4 +96,3 @@ včetně toho, jak smazat uložená data, která odinstalátor záměrně ponech
   `Get-Service LymowToolkit` a podívejte se do **[Řešení potíží](Troubleshooting-cs)**.
 - **Funguje na tomto počítači, ale ne z telefonu** → firewall nebo špatná IP adresa.
   **[Řešení potíží](Troubleshooting-cs)** provede obojím.
-- **Defender označil `.exe`** → viz poznámka v kroku 1; použijte `.msi`.

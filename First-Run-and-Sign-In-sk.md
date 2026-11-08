@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](First-Run-and-Sign-In) · [🇳🇱 Nederlands](First-Run-and-Sign-In-nl) · [🇩🇪 Deutsch](First-Run-and-Sign-In-de) · [🇫🇷 Français](First-Run-and-Sign-In-fr) · [🇪🇸 Español](First-Run-and-Sign-In-es) · [🇩🇰 Dansk](First-Run-and-Sign-In-da) · [🇫🇮 Suomi](First-Run-and-Sign-In-fi) · [🇸🇪 Svenska](First-Run-and-Sign-In-sv) · [🇨🇿 Čeština](First-Run-and-Sign-In-cs) · **🇸🇰 Slovenčina** · [🇭🇺 Magyar](First-Run-and-Sign-In-hu) · [🇪🇪 Eesti](First-Run-and-Sign-In-et) · [🇱🇻 Latviešu](First-Run-and-Sign-In-lv) · [🇱🇹 Lietuvių](First-Run-and-Sign-In-lt) · [🇮🇹 Italiano](First-Run-and-Sign-In-it) · [🇵🇹 Português](First-Run-and-Sign-In-pt)
+🌐 [🇬🇧 English](First-Run-and-Sign-In) · [🇳🇱 Nederlands](First-Run-and-Sign-In-nl) · [🇩🇪 Deutsch](First-Run-and-Sign-In-de) · [🇫🇷 Français](First-Run-and-Sign-In-fr) · [🇪🇸 Español](First-Run-and-Sign-In-es) · [🇩🇰 Dansk](First-Run-and-Sign-In-da) · [🇫🇮 Suomi](First-Run-and-Sign-In-fi) · [🇸🇪 Svenska](First-Run-and-Sign-In-sv) · [🇨🇿 Čeština](First-Run-and-Sign-In-cs) · **🇸🇰 Slovenčina** · [🇭🇺 Magyar](First-Run-and-Sign-In-hu) · [🇪🇪 Eesti](First-Run-and-Sign-In-et) · [🇱🇻 Latviešu](First-Run-and-Sign-In-lv) · [🇱🇹 Lietuvių](First-Run-and-Sign-In-lt) · [🇮🇹 Italiano](First-Run-and-Sign-In-it) · [🇵🇹 Português](First-Run-and-Sign-In-pt) · [🇨🇳 简体中文](First-Run-and-Sign-In-zh) · [🇵🇱 Polski](First-Run-and-Sign-In-pl) · [🇭🇷 Hrvatski](First-Run-and-Sign-In-hr) · [🇸🇮 Slovenščina](First-Run-and-Sign-In-sl) · [🇳🇴 Norsk bokmål](First-Run-and-Sign-In-nb) · [🇲🇾 Bahasa Melayu](First-Run-and-Sign-In-ms) · [🇮🇳 தமிழ்](First-Run-and-Sign-In-ta)
 
 # Prvé spustenie a prihlásenie
 
@@ -23,7 +23,7 @@ Z telefónu alebo iného počítača použite `http://<that-computer's-IP>:8787`
 
 *(v2.9)* Ak port 8787 už používa iný program, Toolkit použije nasledujúci voľný port (8788, 8789, potom 8792–8799) a
 odvtedy si ho ponechá; skutočnú adresu zobrazia odkazy na pracovnej ploche, ikona v oblasti oznámení, QR kód pre telefón aj
-**Nastavenia → Vzdialený prístup**.
+**Nastavenia → Prístup z telefónu a upozornenia**.
 
 ## Krok 2 — Nastavte heslo panela
 
@@ -52,11 +52,11 @@ nedostane iba pomocou nového hesla.
 Vyberte svoj **región** a prihláste sa. Región musí zodpovedať tomu, v ktorom bol váš účet Lymow
 vytvorený:
 
-- **US**
-- **Európa**
-- **Sydney**
-- **Hongkong**
-- **Singapur**
+- **USA – východ (Ohio) — Amerika**
+- **Európa (Írsko)**
+- **Ázia a Tichomorie (Sydney)**
+- **Ázia a Tichomorie (Hongkong)**
+- **Ázia a Tichomorie (Singapur)**
 
 > **Kosačka sa nezobrazuje?** V deviatich prípadoch z desiatich ide o nesprávny región. Použite **Odhlásiť sa** →
 > **Odhlásiť sa z tohto zariadenia** v hlavičke a prihláste sa znova s iným regiónom.

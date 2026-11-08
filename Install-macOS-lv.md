@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Install-macOS) · [🇳🇱 Nederlands](Install-macOS-nl) · [🇩🇪 Deutsch](Install-macOS-de) · [🇫🇷 Français](Install-macOS-fr) · [🇪🇸 Español](Install-macOS-es) · [🇩🇰 Dansk](Install-macOS-da) · [🇫🇮 Suomi](Install-macOS-fi) · [🇸🇪 Svenska](Install-macOS-sv) · [🇨🇿 Čeština](Install-macOS-cs) · [🇸🇰 Slovenčina](Install-macOS-sk) · [🇭🇺 Magyar](Install-macOS-hu) · [🇪🇪 Eesti](Install-macOS-et) · **🇱🇻 Latviešu** · [🇱🇹 Lietuvių](Install-macOS-lt) · [🇮🇹 Italiano](Install-macOS-it) · [🇵🇹 Português](Install-macOS-pt)
+🌐 [🇬🇧 English](Install-macOS) · [🇳🇱 Nederlands](Install-macOS-nl) · [🇩🇪 Deutsch](Install-macOS-de) · [🇫🇷 Français](Install-macOS-fr) · [🇪🇸 Español](Install-macOS-es) · [🇩🇰 Dansk](Install-macOS-da) · [🇫🇮 Suomi](Install-macOS-fi) · [🇸🇪 Svenska](Install-macOS-sv) · [🇨🇿 Čeština](Install-macOS-cs) · [🇸🇰 Slovenčina](Install-macOS-sk) · [🇭🇺 Magyar](Install-macOS-hu) · [🇪🇪 Eesti](Install-macOS-et) · **🇱🇻 Latviešu** · [🇱🇹 Lietuvių](Install-macOS-lt) · [🇮🇹 Italiano](Install-macOS-it) · [🇵🇹 Português](Install-macOS-pt) · [🇨🇳 简体中文](Install-macOS-zh) · [🇵🇱 Polski](Install-macOS-pl) · [🇭🇷 Hrvatski](Install-macOS-hr) · [🇸🇮 Slovenščina](Install-macOS-sl) · [🇳🇴 Norsk bokmål](Install-macOS-nb) · [🇲🇾 Bahasa Melayu](Install-macOS-ms) · [🇮🇳 தமிழ்](Install-macOS-ta)
 
 # Instalēšana macOS
 
@@ -60,9 +60,9 @@ Veiciet dubultklikšķi uz **Lymow Toolkit** darbvirsmā. Tas atver **http://127
 startē pakalpojumu, ja tas ir apturēts. Pēc tam sekojiet
 **[Pirmā palaišana un pierakstīšanās](First-Run-and-Sign-In-lv)**.
 
-No **iPhone/iPad** tajā pašā Wi-Fi tīklā lietojiet saiti `http://<jūsu-Mac-IP>:8787`, ko
+No **iPhone/iPad** tajā pašā WiFi tīklā lietojiet saiti `http://<your-Mac's-IP>:8787`, ko
 izdrukāja `install.sh`, pēc tam lietotnē izmantojiet QR → **Add to Home Screen**, lai paturētu to kā lietotnes
-pogu. (IP atradīsiet  → System Settings → Wi-Fi → Details.) Ja macOS jautā, vai atļaut
+pogu. (IP atradīsiet Apple izvēlnē → System Settings → Wi-Fi → Details.) Ja macOS jautā, vai atļaut
 ienākošos savienojumus, spiediet **Allow**.
 
 ## Apturēšana
@@ -134,7 +134,7 @@ Dodat priekšroku konteineram? Tā vietā lietojiet **[Docker](Install-Docker-lv
 ## Atjaunināšana
 
 Kopš v1.44.0 Toolkit paziņo, kad iznākusi jauna versija, un var to instalēt jūsu vietā —
-**Iestatījumi → Atjauninājumi** vai ⚠️ galvenē. Lai tā vietā atjauninātu manuāli, lejupielādējiet jaunāko
+cilne **Atjauninājumi** vai ⚠️ galvenē. Lai tā vietā atjauninātu manuāli, lejupielādējiet jaunāko
 `lymow-mac` laidienu un vēlreiz palaidiet `sudo bash install.sh`; tas atkārtoti izmanto jūsu pieteikšanās datus un rezerves kopijas.
 Skatiet **[Atjaunināšana](Updating-lv)**.
 

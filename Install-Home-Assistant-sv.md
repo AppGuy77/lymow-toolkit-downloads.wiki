@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Install-Home-Assistant) · [🇳🇱 Nederlands](Install-Home-Assistant-nl) · [🇩🇪 Deutsch](Install-Home-Assistant-de) · [🇫🇷 Français](Install-Home-Assistant-fr) · [🇪🇸 Español](Install-Home-Assistant-es) · [🇩🇰 Dansk](Install-Home-Assistant-da) · [🇫🇮 Suomi](Install-Home-Assistant-fi) · **🇸🇪 Svenska** · [🇨🇿 Čeština](Install-Home-Assistant-cs) · [🇸🇰 Slovenčina](Install-Home-Assistant-sk) · [🇭🇺 Magyar](Install-Home-Assistant-hu) · [🇪🇪 Eesti](Install-Home-Assistant-et) · [🇱🇻 Latviešu](Install-Home-Assistant-lv) · [🇱🇹 Lietuvių](Install-Home-Assistant-lt) · [🇮🇹 Italiano](Install-Home-Assistant-it) · [🇵🇹 Português](Install-Home-Assistant-pt)
+🌐 [🇬🇧 English](Install-Home-Assistant) · [🇳🇱 Nederlands](Install-Home-Assistant-nl) · [🇩🇪 Deutsch](Install-Home-Assistant-de) · [🇫🇷 Français](Install-Home-Assistant-fr) · [🇪🇸 Español](Install-Home-Assistant-es) · [🇩🇰 Dansk](Install-Home-Assistant-da) · [🇫🇮 Suomi](Install-Home-Assistant-fi) · **🇸🇪 Svenska** · [🇨🇿 Čeština](Install-Home-Assistant-cs) · [🇸🇰 Slovenčina](Install-Home-Assistant-sk) · [🇭🇺 Magyar](Install-Home-Assistant-hu) · [🇪🇪 Eesti](Install-Home-Assistant-et) · [🇱🇻 Latviešu](Install-Home-Assistant-lv) · [🇱🇹 Lietuvių](Install-Home-Assistant-lt) · [🇮🇹 Italiano](Install-Home-Assistant-it) · [🇵🇹 Português](Install-Home-Assistant-pt) · [🇨🇳 简体中文](Install-Home-Assistant-zh) · [🇵🇱 Polski](Install-Home-Assistant-pl) · [🇭🇷 Hrvatski](Install-Home-Assistant-hr) · [🇸🇮 Slovenščina](Install-Home-Assistant-sl) · [🇳🇴 Norsk bokmål](Install-Home-Assistant-nb) · [🇲🇾 Bahasa Melayu](Install-Home-Assistant-ms) · [🇮🇳 தமிழ்](Install-Home-Assistant-ta)
 
 # Installera Home Assistant-appen (tillägg)
 
@@ -53,8 +53,8 @@ Klicka på **Starta**, sedan **Öppna webbgränssnitt**, och logga in med ditt L
 > den webbläsaren.
 
 > **Första konfigurationen efter uppdatering till v1.50.0** (versionen som lade till sidopanelen): om
-> panelen eller dina klipparentiteter ser fel ut direkt efter uppdateringen, öppna Toolkits **Home
-> Assistant**-konfiguration, välj **Rensa data**, sedan **Konfigurera Home Assistant** igen — och **upprepa det
+> panelen eller dina klipparentiteter ser fel ut direkt efter uppdateringen, öppna **Inställningar → Home
+> Assistant → Home Assistant & automationer**, slå av **Aktivera Home Assistant & automationer** med **klipparenheterna och deras entiteter** och **instrumentpanelerna och området Lawn** markerade, och slå sedan på den igen — och **upprepa det
 > ett par gånger om det behövs** tills det kommer upp rent. Det är en engångsinkörning efter ingress-
 > ändringen, inte ett fel på din klippare.
 

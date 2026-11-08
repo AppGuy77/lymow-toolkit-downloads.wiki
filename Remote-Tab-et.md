@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Remote-Tab) · [🇳🇱 Nederlands](Remote-Tab-nl) · [🇩🇪 Deutsch](Remote-Tab-de) · [🇫🇷 Français](Remote-Tab-fr) · [🇪🇸 Español](Remote-Tab-es) · [🇩🇰 Dansk](Remote-Tab-da) · [🇫🇮 Suomi](Remote-Tab-fi) · [🇸🇪 Svenska](Remote-Tab-sv) · [🇨🇿 Čeština](Remote-Tab-cs) · [🇸🇰 Slovenčina](Remote-Tab-sk) · [🇭🇺 Magyar](Remote-Tab-hu) · **🇪🇪 Eesti** · [🇱🇻 Latviešu](Remote-Tab-lv) · [🇱🇹 Lietuvių](Remote-Tab-lt) · [🇮🇹 Italiano](Remote-Tab-it) · [🇵🇹 Português](Remote-Tab-pt)
+🌐 [🇬🇧 English](Remote-Tab) · [🇳🇱 Nederlands](Remote-Tab-nl) · [🇩🇪 Deutsch](Remote-Tab-de) · [🇫🇷 Français](Remote-Tab-fr) · [🇪🇸 Español](Remote-Tab-es) · [🇩🇰 Dansk](Remote-Tab-da) · [🇫🇮 Suomi](Remote-Tab-fi) · [🇸🇪 Svenska](Remote-Tab-sv) · [🇨🇿 Čeština](Remote-Tab-cs) · [🇸🇰 Slovenčina](Remote-Tab-sk) · [🇭🇺 Magyar](Remote-Tab-hu) · **🇪🇪 Eesti** · [🇱🇻 Latviešu](Remote-Tab-lv) · [🇱🇹 Lietuvių](Remote-Tab-lt) · [🇮🇹 Italiano](Remote-Tab-it) · [🇵🇹 Português](Remote-Tab-pt) · [🇨🇳 简体中文](Remote-Tab-zh) · [🇵🇱 Polski](Remote-Tab-pl) · [🇭🇷 Hrvatski](Remote-Tab-hr) · [🇸🇮 Slovenščina](Remote-Tab-sl) · [🇳🇴 Norsk bokmål](Remote-Tab-nb) · [🇲🇾 Bahasa Melayu](Remote-Tab-ms) · [🇮🇳 தமிழ்](Remote-Tab-ta)
 
 # 📷 Kaugjuhtimise vaheleht
 
@@ -48,11 +48,11 @@ kõrgust, sõidukiirust, peatamist ja muud. Kaugjuhtimise vahelehel **käivitab 
 telefonis ei pea sa nende kahe vahel ümber lülituma; nupp **Start** lülitab kaamera ja juhtnupud sisse ja välja. **Seadista pult**
 (Kaugjuhtimine → Kaugjuhtimise valikud) juhatab sind sellest läbi üks kord iga seadmetüübi kohta — leia see, vali üles / alla /
 vasak / parem, määra nupud — ja ✓ näitab, kui seda tüüpi seade on seadistatud. Analoogkang on proportsionaalne; **D-pad** sõidab
-nooleklahvide tundlikkuse järgi. Ekraanil kuvatavatele küsimustele (näiteks „Kas lülitada terad sisse?“) saab vastata puldiga.
+nooleklahvide tundlikkuse järgi. Ekraanil kuvatavatele küsimustele (näiteks „Lülita niiduki terad sisse?“) saab vastata puldiga.
 See sõidab ainult siis, kui otsekaamera pilt on näha, samamoodi nagu juhtkang. Enamik Xboxi, PlayStationi ja MFi pulte töötab
 ilma seadistamiseta.
 
-**Milline pult** *(v2.12.2)*. Mõned Bluetooth-peakomplektid kuvatakse brauseris mängupuldina. Pult, millel vajutate jaotises **Seadista pult** nuppu, on see, mida kaugjuhtimine loeb, ja see jäetakse selle seadmetüübi jaoks meelde; viige kaugjuhtimise vahekaardil kursor **Ühendatud** või **Puudub** kohale, et näha, millist pulti Toolkit kuulab. Kui meelde jäetud pult on välja lülitatud, näitab kaugjuhtimine Puudub ka siis, kui peakomplekt on sisse lülitatud.
+**Milline pult** *(v2.12.2)*. Mõned Bluetooth-peakomplektid kuvatakse brauseris mängupuldina. Pult, millel vajutad jaotises **Seadista pult** nuppu, on see, mida kaugjuhtimine loeb, ja see jäetakse selle seadmetüübi jaoks meelde; vii kaugjuhtimise vahekaardil kursor **Ühendatud** või **Puudub** kohale, et näha, millist pulti Toolkit kuulab. Kui meelde jäetud pult on välja lülitatud, näitab kaugjuhtimine Puudub ka siis, kui peakomplekt on sisse lülitatud.
 
 **WiFi-pilt püsib valmis** *(v2.9.2)*: pärast seda, kui lahkud kaugjuhtimisest või sulged kaameravaate, püsib WiFi-pilt
 sinu koduvõrgus 5 minutit valmis, nii et see avaneb uuesti kohe. **Peata kaamera** lõpetab selle kohe. See ei kasuta pilve-
@@ -78,7 +78,7 @@ siis terad peatuvad. 4G-l kulutab see kogu aeg mobiilset andmesidet.
 
 **Telefonis puuduta pilti, et kaamera käivitada** *(v2.7.1)*. Nupuni kerimise asemel puuduta kaameraala — sellel on kiri **puuduta kaamera käivitamiseks** — ning see käivitub ja läheb ise täisekraanile rõhtpaigutuses. Juhtkang jääb alati kõige peale. Asukoha **minikaart on sinu ekraani suurune**, sulgub puudutusega ja avaneb uuesti nurgas olevast **kaardi**nupust, nii et see ei kata kunagi juhtkangi ega terade nuppe.
 
-**Sõidukiirust** saab reguleerida kohe siinsamas kaugjuhtimise vahelehel.
+**Maksimaalset sõidukiirust** saab reguleerida kohe siinsamas kaugjuhtimise vahelehel.
 
 > **Märkus „niitmiskiiruse“ kohta:** niiduki *niitmis*kiirus määratakse niitmise alguses, mitte
 > reaalajas. Puudub pilvekäsk, mis muudaks selle sõidukiirust keset niitmist — see on
@@ -92,8 +92,8 @@ siis terad peatuvad. 4G-l kulutab see kogu aeg mobiilset andmesidet.
   kuulu — peatab kõigepealt kaamera ja terad ning viib esimese niiduki kaugjuhtimisest välja, nii et juhtkang ei saa
   kunagi juhtida üht niidukit teise niiduki pildi järgi.
 - **Keset sõitu kaduv leht** (vahekaart suleti, telefon lukustus, võrk kadus) ei saa oma peatamiskäsku saata, seega
-  saadab selle Toolkit: niiduk peatatakse sekundi jooksul ja sündmuste logis seisab **Kaugjuhtimine: niiduk peatati —
-  seda juhtinud leht vaikis**.
+  saadab selle Toolkit: niiduk peatatakse sekundi jooksul ja sündmuste logis seisab **🛑 Kaugjuhtimine: niiduk
+  peatati** (… juhtinud leht vaikis keset sõitu).
 - **Niiduk, mille Toolkit kaugjuhtimisele jättis** — terad väljas, keegi ei juhi seda ega vaata selle
   kaamerat — viiakse sellest umbes minuti pärast välja; käimasolev niitmine pannakse pausile, seda ei tühistata kunagi.
   Ametlikust rakendusest käivitatud kaugjuhtimist ei puututa kunagi. Kui **Hoia kaamera sees** on sisse lülitatud *(v2.8.4)*,
@@ -121,7 +121,7 @@ Kaamera edastab pilti olenemata sellest, kas niiduk on sinu kodusel **Wi-Fi**-l 
 - Olek **näitab alati, kumba sa parasjagu kasutad**, nii et tead, millal kulutad mobiilset
   andmesidet. Telefonis on see lühike — **🛜** Wi-Fi ja **4G** mobiilside jaoks — pika rea asemel,
   mis varem ekraani servast välja jooksis *(v2.7.1)*.
-- **Kodust eemal või siis, kui otseühendust ei teki, tuleb pilt „Toolkiti kaudu“** (v2.1.8): Toolkit
+- **Kodust eemal või siis, kui otseühendust ei teki, tuleb pilt „WiFi Toolkiti kaudu“** (v2.1.8): Toolkit
   toob niiduki kaamerapildi sinu koduvõrgu kaudu ja edastab selle sulle oma sisselogitud ühenduse
   kaudu — läbi eemallingi, Home Assistanti ja Nabu Casa. Kui relee pilti näidata ei suuda, ütleb olek
   täpselt, miks.
@@ -133,7 +133,7 @@ Kaamera edastab pilti olenemata sellest, kas niiduk on sinu kodusel **Wi-Fi**-l 
   kiire, ja lülitub seejärel niiduki enda **otsesele Wi-Fi ühendusele** kohe, kui see ühendub — sama viivitusega, mitte kunagi
   läbi pilve. Kui otseühendust ei õnnestu luua, jääb pilt selliseks, nagu oli, **Sündmuste logi** ütleb, miks, ja seda
   selles brauseris 30 minuti jooksul uuesti ei proovita.
-- Juhtelement **Kaamera ühendus** (**Auto / Wi-Fi / 4G**) laseb sul selle peale sundida. Jäta see **Auto** peale
+- Juhtelement **Kaamera ühendus** (**Auto / WiFi / 4G**) laseb sul selle peale sundida. Jäta see **Auto** peale
   või vali **4G**, kui sinu niiduk töötab alati ainult mobiilsidel. See on mõlemas kaameravaates, täisekraanil ja
   ruudustiku igal kaameral — üks seadistus niiduki kohta, salvestatud serverisse, seega sama igal seadmel,
   millega sisse logid, ja alati sinu viimane valik. Niiduk, mida sa pole kunagi seadistanud, kasutab Auto-režiimi.
@@ -167,12 +167,12 @@ Kaamera edastab pilti olenemata sellest, kas niiduk on sinu kodusel **Wi-Fi**-l 
   (Wireless → Professional). Kui kumbki neist on väljas, ei saa Wi-Fi kaamera kunagi ühenduda —
   ei Toolkitis *ega* ametlikus Lymow rakenduses — samal ajal kui 4G töötab edasi. Vaata
   **[Tõrkeotsing](Troubleshooting-et)** teadaolevalt toimiva näite jaoks.
-- Niiduk peab olema **ärkvel**. Kaamera, mis teatab „starting…“ ega jõua kunagi kohale, on kõige
+- Niiduk peab olema **ärkvel**. Kaamera, mis teatab „käivitan…“ ega jõua kunagi kohale, on kõige
   sagedamini niiduk, mis magab või on laadimisjaamas ja kaamera on vooluta — ärata see üles ja
   proovi laadimisjaamast eemal oleva niidukiga.
 - 4G käivitust jälgitakse: kui videot ei tule, proovib see automaatselt **üks kord** uuesti ja
   ütleb siis selgelt, et ei suutnud käivituda, selle asemel et lõputult keerelda.
-- Pilt, mis katkeb keset edastust, ütleb **„connection lost“** selle asemel, et näida, nagu see
+- Pilt, mis katkeb keset edastust, ütleb **„Ühendus kadus · ootan…“** selle asemel, et näida, nagu see
   alles käivituks.
 
 Rohkem vaata **[Tõrkeotsing](Troubleshooting-et)**.
@@ -180,7 +180,7 @@ Rohkem vaata **[Tõrkeotsing](Troubleshooting-et)**.
 ## Sa näed ikkagi, mida niiduk teeb 🧰
 
 Niiduk teatab korraga ainult **ühe** oleku, nii et hetkel, mil võtad kaugjuhtimise üle, teatab see
-„Remote control“ ja mitte midagi muud — see varjas varem, kas ta laeb või kas mõni niitmine ootab
+„Kaugjuhtimine“ ja mitte midagi muud — see varjas varem, kas ta laeb või kas mõni niitmine ootab
 pooleliolevana sinu järele.
 
 Toolkit näitab nüüd **päris** olekut, samal ajal kui sina sõidad:
@@ -215,7 +215,7 @@ korrasoleku testimiseks.
 Power, Turbo — nii et Toolkit näitab nimesid, mitte väljamõeldud RPM-väärtusi. (*Mõõdetud* RPM,
 millega tera tegelikult keerleb, on näha **[Täpsemate andmete](Advanced-Data-Tab-et)** diagnostikas.)
 
-**Terade kiirus on neli nuppu** — Eco, Standard, Power, Turbo. Vali üks ja vajuta seejärel **Rakenda**.
+**Terade kiirus on neli nuppu** — Eco, Standard, Power, Turbo. Vali üks ja vajuta seejärel **Rakenda seaded**.
 
 **Näed seda, mida terad tegelikult teevad.** Kui terad pöörlevad, on põlev nupp see kiirus, millel need
 tegelikult töötavad, mitte see, mille valisid — Turbo vajutamine ilma Rakenda vajutamata ei väida, et terad on
@@ -230,15 +230,15 @@ Käsitsi sõitmine ei tähenda enam pildilt lahkumist. Selle vahelehe täisekraa
   **otse olekuriba all keskel**, nii et need ei kata enam nurgas olevat kaardinuppu. Kui terad juba
   keerlevad, muudab kiiruse puudutamine seda kohe. Kui need on väljas, **käivitab** ühe puudutamine need,
   nii et see küsib enne üle ja vajab endiselt otsekaamerat.
-- **Sõidukiirus** ja **lõikekõrgus** all ääres. Sõidukiirus rakendub kohe (niidukile ei saadeta
+- **Sõida** (sõidukiirus) ja **Lõikepea** (lõikekõrgus) all ääres. Sõidukiirus rakendub kohe (niidukile ei saadeta
   midagi enne, kui sa tegelikult juhtima hakkad); lõikekõrgus saadetakse siis, kui liuguri lahti lased.
-- **Töönupud** — **Jätka / Paus**, **Laadimisjaama** ja **Tühista töö** — nii saad niiduki peatada, laadimisjaama saata või selle tööd jätkata videost lahkumata. Kui niiduk on tõrke tõttu peatunud, ütleb bänner sulle põhjuse ja nupp Laadimisjaama muutub nupuks **⚠ Kustuta rike**. Needsamad nupud on ka Ülevaate lehe hüpikkaameras, mis ei ole enam ainult vaatamiseks.
+- **Töönupud** — **Alusta niitmist / Paus / Jätka**, **Laadimisjaama** ja **Tühista töö** — nii saad niiduki peatada, laadimisjaama saata või selle tööd jätkata videost lahkumata. Kui niiduk on tõrke tõttu peatunud, ütleb bänner sulle põhjuse ja nupp Laadimisjaama muutub nupuks **⚠ Kustuta rike**. Needsamad nupud on ka Ülevaate lehe hüpikkaameras, mis ei ole enam ainult vaatamiseks.
 
 **Kaugjuhtimine kustutab rikke sinu eest.** Vea tõttu peatunud niiduk ei liigu juhtkangi lükkamisel enne, kui viga on kustutatud. Alates **v1.53.0** kustutab käsitsi sõitmiseks kaamera avamine automaatselt rikke, mis oli niiduki peatanud, nii et see liigub kohe, kui hakkad rooli keerama — sa saad selle kohta teate.
 
 Alates **v1.50.2** **järgib lõikekõrguse liugur niiduki olekut** — see näitab niitmis-, koridori- või
 laadimisjaama kõrgust, mida niiduk tegelikult kasutab, ja seatakse niidukile, kui kaugkaamera käivitub.
-Valikuline lüliti **Jäta kaugjuhtimise seaded meelde** kasutab selle asemel kõrgust, mille siin viimati
+Valikuline lüliti **Salvesta mu seaded** kasutab selle asemel kõrgust, mille siin viimati
 rakendasid. Lõikepead ei liigutata kunagi, kui niitmine aktiivselt käib.
 
 **Väljas** peatab terad ja astub kaugjuhtimisest välja — kaamera edastab edasi ja juhtkang jääb
@@ -303,7 +303,10 @@ võtab salvestamise uuesti üles *(v2.13.1)*.
 
 Ka ametlikus rakenduses, nii et need on päris niiduki seaded:
 
-- **4G / mobiilne varuühendus** — lülita niiduki mobiilne ühendus sisse või välja.
+- **Võrgu eelistus** — jaotises **Seaded → Ühendus** (4G sisse/välja lülitit pole): **WiFi eelistatud** — niiduk
+  kasutab Wi-Fi-t, kui see on saadaval, ja lülitub ise 4G-le, kui Wi-Fi katkeb — või **4G eelistatud** — ta kasutab alati
+  mobiilset andmesidet, kui 4G on saadaval, ja mobiilse andmeside eest võidakse tasu võtta. See on sama seade nagu ametliku
+  rakenduse Settings → Network → Network Priority. Seda, millist ühendust *kaamera* kasutab, määrab ülalolev valik **Kaamera ühendus**.
 - **Tuli** — ümmargune 💡 nupp kaameral lülitab tuled sisse või välja. See näitab seda, mida
   **niiduk ise** teatab: sinu puudutust hoitakse, kuni niiduki enda hilisem teade sellega nõustub, ja kui
   niiduk käsu maha jätab, saadab Toolkit selle uuesti, kuni kolm korda, enne kui näitab niiduki

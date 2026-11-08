@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Install-Windows) · [🇳🇱 Nederlands](Install-Windows-nl) · [🇩🇪 Deutsch](Install-Windows-de) · **🇫🇷 Français** · [🇪🇸 Español](Install-Windows-es) · [🇩🇰 Dansk](Install-Windows-da) · [🇫🇮 Suomi](Install-Windows-fi) · [🇸🇪 Svenska](Install-Windows-sv) · [🇨🇿 Čeština](Install-Windows-cs) · [🇸🇰 Slovenčina](Install-Windows-sk) · [🇭🇺 Magyar](Install-Windows-hu) · [🇪🇪 Eesti](Install-Windows-et) · [🇱🇻 Latviešu](Install-Windows-lv) · [🇱🇹 Lietuvių](Install-Windows-lt) · [🇮🇹 Italiano](Install-Windows-it) · [🇵🇹 Português](Install-Windows-pt)
+🌐 [🇬🇧 English](Install-Windows) · [🇳🇱 Nederlands](Install-Windows-nl) · [🇩🇪 Deutsch](Install-Windows-de) · **🇫🇷 Français** · [🇪🇸 Español](Install-Windows-es) · [🇩🇰 Dansk](Install-Windows-da) · [🇫🇮 Suomi](Install-Windows-fi) · [🇸🇪 Svenska](Install-Windows-sv) · [🇨🇿 Čeština](Install-Windows-cs) · [🇸🇰 Slovenčina](Install-Windows-sk) · [🇭🇺 Magyar](Install-Windows-hu) · [🇪🇪 Eesti](Install-Windows-et) · [🇱🇻 Latviešu](Install-Windows-lv) · [🇱🇹 Lietuvių](Install-Windows-lt) · [🇮🇹 Italiano](Install-Windows-it) · [🇵🇹 Português](Install-Windows-pt) · [🇨🇳 简体中文](Install-Windows-zh) · [🇵🇱 Polski](Install-Windows-pl) · [🇭🇷 Hrvatski](Install-Windows-hr) · [🇸🇮 Slovenščina](Install-Windows-sl) · [🇳🇴 Norsk bokmål](Install-Windows-nb) · [🇲🇾 Bahasa Melayu](Install-Windows-ms) · [🇮🇳 தமிழ்](Install-Windows-ta)
 
 # Installer sur Windows
 
@@ -10,18 +10,11 @@ lui-même comme service d'arrière-plan permanent.
 Depuis la **[dernière version](https://github.com/AppGuy77/lymow-toolkit-downloads/releases/latest)**,
 récupérez :
 
-### ✅ `LymowToolkitSetup-vX.Y.Z.msi` — utilisez celui-ci
+### ✅ `LymowToolkitSetup-vX.Y.Z.msi`
 
-Le `.msi` est l'installateur recommandé. Windows Defender le laisse tranquille.
-
-### `LymowToolkitSetup-vX.Y.Z.exe` — alternative
-
-Même programme, format d'installateur différent. Il est **non signé**, donc Windows Defender peut afficher
-un avertissement de virus (souvent `Trojan:Script/Wacatac.H!ml`). **C'est un faux positif.** C'est un travers
-connu de l'apprentissage automatique qui touche les installateurs non signés de ce type dans toute l'industrie —
-ce n'est pas propre à ce programme et rien dedans n'est malveillant. Le seul vrai remède est un certificat de
-signature de code payant. Le `.msi` évite complètement l'avertissement, et c'est exactement pour cela qu'il est
-le choix par défaut. Si vous n'avez pas de raison de préférer le `.exe`, utilisez le `.msi`.
+Le `.msi` est l'installateur Windows — le seul publié. Windows Defender le laisse tranquille.
+L'ancien installateur `.exe` n'est plus publié ; une installation `.exe` existante passe d'elle-même au `.msi`
+(voir **Mise à jour** ci-dessous).
 
 ## 2. Installer
 
@@ -36,8 +29,8 @@ Voici ce qu'il fait concrètement :
 | Vos données (identifiants, cartes, sauvegardes, réglages) | `C:\ProgramData\Lymow` |
 | Journal du service | `C:\ProgramData\Lymow\logs\service.log` |
 | Service Windows | **`LymowToolkit`** — démarre automatiquement au démarrage de l'ordinateur |
-| Pare-feu | Des règles entrantes pour **TCP 8787-8789 et 8792-8799** (le tableau de bord : 8787, ou le port libre suivant) et **UDP + TCP 18788-18799** (l'image de la caméra WiFi pour les navigateurs des autres PC de votre réseau), pour que les téléphones et autres PC de votre Wi-Fi puissent y accéder *(v2.9)* |
-| Raccourcis | Bureau + menu Démarrer : **Lymow Toolkit** (ouvre le tableau de bord), **Lymow Tray** |
+| Pare-feu | Des règles entrantes pour **TCP 8787-8789 et 8792-8799** (le tableau de bord : 8787, ou le port libre suivant) et **UDP + TCP 18788-18799** (l'image de la caméra WiFi pour les navigateurs des autres PC de votre réseau), pour que les téléphones et autres PC de votre WiFi puissent y accéder *(v2.9)* |
+| Raccourcis | Bureau : **Lymow Toolkit** (ouvre le tableau de bord). Menu Démarrer : **Lymow Toolkit** et **Lymow Toolkit — Read Me**. Dossier Démarrage : **Lymow Tray**, pour que la barre d'état démarre quand vous ouvrez votre session Windows |
 
 Il embarque son propre Python, `go2rtc` (la caméra en direct) et `cloudflared` — vous n'avez rien d'autre à installer.
 
@@ -51,13 +44,13 @@ http://localhost:8787
 
 Puis suivez **[Premier démarrage et connexion](First-Run-and-Sign-In-fr)**.
 
-Depuis votre **téléphone ou un autre PC** sur le même Wi-Fi, utilisez plutôt l'adresse locale de l'ordinateur —
+Depuis votre **téléphone ou un autre PC** sur le même WiFi, utilisez plutôt l'adresse locale de l'ordinateur —
 lancez `ipconfig` dans PowerShell et utilisez l'**adresse IPv4**, par ex. `http://192.168.1.50:8787`.
 Voir **[Accès à distance et votre téléphone](Remote-Access-and-Phone-fr)**.
 
 ## L'icône de la barre d'état
 
-**Lymow Tray** est un petit gestionnaire dans la barre d'état système — il démarre avec Windows et vous permet
+**Lymow Tray** est un petit gestionnaire dans la barre d'état système — il démarre quand vous ouvrez votre session Windows et vous permet
 de démarrer, arrêter et redémarrer le service, et d'ouvrir le tableau de bord, sans passer par la console des
 services. Ce n'est qu'un panneau de commande : **le toolkit continue de tourner que la barre d'état soit ouverte
 ou non**, parce que le vrai travail est fait par le service `LymowToolkit`.
@@ -88,8 +81,9 @@ Téléchargez le `.msi` plus récent et lancez-le — installez directement par-
 n'importe quelle autre. Vos identifiants, cartes et réglages dans `C:\ProgramData\Lymow` sont conservés. Voir
 **[Mise à jour](Updating-fr)**.
 
-> **Vous venez d'une ancienne version `.exe` ?** Désinstallez d'abord l'ancienne installation `.exe` depuis
-> Ajouter/Supprimer des programmes, puis installez le `.msi`.
+> **Vous venez d'une ancienne version `.exe` ?** Lancez simplement le `.msi` (ou appuyez sur **Mettre à jour maintenant**, qui le télécharge). Il
+> reprend le même service `LymowToolkit` et le même dossier d'installation, et retire l'ancienne entrée `.exe` de
+> Ajouter/Supprimer des programmes ; vos données sont conservées. Inutile de désinstaller d'abord.
 
 ## Désinstallation
 
@@ -102,4 +96,3 @@ y compris comment supprimer vos données enregistrées, que le désinstallateur 
   avec `Get-Service LymowToolkit`, et consultez **[Dépannage](Troubleshooting-fr)**.
 - **Ça marche sur ce PC mais pas depuis votre téléphone** → pare-feu ou mauvaise adresse IP.
   **[Dépannage](Troubleshooting-fr)** passe les deux en revue.
-- **Defender a signalé le `.exe`** → voir la remarque de l'étape 1 ; utilisez le `.msi`.

@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](First-Run-and-Sign-In) · [🇳🇱 Nederlands](First-Run-and-Sign-In-nl) · [🇩🇪 Deutsch](First-Run-and-Sign-In-de) · [🇫🇷 Français](First-Run-and-Sign-In-fr) · **🇪🇸 Español** · [🇩🇰 Dansk](First-Run-and-Sign-In-da) · [🇫🇮 Suomi](First-Run-and-Sign-In-fi) · [🇸🇪 Svenska](First-Run-and-Sign-In-sv) · [🇨🇿 Čeština](First-Run-and-Sign-In-cs) · [🇸🇰 Slovenčina](First-Run-and-Sign-In-sk) · [🇭🇺 Magyar](First-Run-and-Sign-In-hu) · [🇪🇪 Eesti](First-Run-and-Sign-In-et) · [🇱🇻 Latviešu](First-Run-and-Sign-In-lv) · [🇱🇹 Lietuvių](First-Run-and-Sign-In-lt) · [🇮🇹 Italiano](First-Run-and-Sign-In-it) · [🇵🇹 Português](First-Run-and-Sign-In-pt)
+🌐 [🇬🇧 English](First-Run-and-Sign-In) · [🇳🇱 Nederlands](First-Run-and-Sign-In-nl) · [🇩🇪 Deutsch](First-Run-and-Sign-In-de) · [🇫🇷 Français](First-Run-and-Sign-In-fr) · **🇪🇸 Español** · [🇩🇰 Dansk](First-Run-and-Sign-In-da) · [🇫🇮 Suomi](First-Run-and-Sign-In-fi) · [🇸🇪 Svenska](First-Run-and-Sign-In-sv) · [🇨🇿 Čeština](First-Run-and-Sign-In-cs) · [🇸🇰 Slovenčina](First-Run-and-Sign-In-sk) · [🇭🇺 Magyar](First-Run-and-Sign-In-hu) · [🇪🇪 Eesti](First-Run-and-Sign-In-et) · [🇱🇻 Latviešu](First-Run-and-Sign-In-lv) · [🇱🇹 Lietuvių](First-Run-and-Sign-In-lt) · [🇮🇹 Italiano](First-Run-and-Sign-In-it) · [🇵🇹 Português](First-Run-and-Sign-In-pt) · [🇨🇳 简体中文](First-Run-and-Sign-In-zh) · [🇵🇱 Polski](First-Run-and-Sign-In-pl) · [🇭🇷 Hrvatski](First-Run-and-Sign-In-hr) · [🇸🇮 Slovenščina](First-Run-and-Sign-In-sl) · [🇳🇴 Norsk bokmål](First-Run-and-Sign-In-nb) · [🇲🇾 Bahasa Melayu](First-Run-and-Sign-In-ms) · [🇮🇳 தமிழ்](First-Run-and-Sign-In-ta)
 
 # Primer arranque e inicio de sesión
 
@@ -22,7 +22,7 @@ Hay **dos inicios de sesión distintos**, y confundirlos es la duda más común 
 Desde un móvil u otro ordenador, usa `http://<IP-de-ese-ordenador>:8787`.
 
 *(v2.9)* Si otro programa ya usa el 8787, el Toolkit toma el siguiente puerto libre (8788, 8789 y después 8792–8799) y
-lo conserva a partir de entonces; los accesos directos, la bandeja del sistema, el código QR para el móvil y **Ajustes → Acceso remoto**
+lo conserva a partir de entonces; los accesos directos, la bandeja del sistema, el código QR para el móvil y **Ajustes → Acceso desde el móvil y notificaciones**
 muestran el enlace real.
 
 ## Paso 2 — Establecer la contraseña del panel
@@ -52,11 +52,11 @@ llegar a tu robot solo con una contraseña nueva.
 Elige tu **región** e inicia sesión. La región tiene que coincidir con aquella en la que se creó tu cuenta de
 Lymow:
 
-- **Estados Unidos**
-- **Europa**
-- **Sídney**
-- **Hong Kong**
-- **Singapur**
+- **EE. UU. Este (Ohio) — América**
+- **Europa (Irlanda)**
+- **Asia-Pacífico (Sídney)**
+- **Asia-Pacífico (Hong Kong)**
+- **Asia-Pacífico (Singapur)**
 
 > **¿No aparece el robot?** Nueve de cada diez veces es la región equivocada. Usa **Cerrar sesión** →
 > **Cerrar sesión en este dispositivo** en la cabecera y vuelve a iniciar sesión con otra distinta.

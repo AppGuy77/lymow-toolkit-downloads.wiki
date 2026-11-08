@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Fleet-Mode) · [🇳🇱 Nederlands](Fleet-Mode-nl) · [🇩🇪 Deutsch](Fleet-Mode-de) · [🇫🇷 Français](Fleet-Mode-fr) · [🇪🇸 Español](Fleet-Mode-es) · [🇩🇰 Dansk](Fleet-Mode-da) · [🇫🇮 Suomi](Fleet-Mode-fi) · [🇸🇪 Svenska](Fleet-Mode-sv) · **🇨🇿 Čeština** · [🇸🇰 Slovenčina](Fleet-Mode-sk) · [🇭🇺 Magyar](Fleet-Mode-hu) · [🇪🇪 Eesti](Fleet-Mode-et) · [🇱🇻 Latviešu](Fleet-Mode-lv) · [🇱🇹 Lietuvių](Fleet-Mode-lt) · [🇮🇹 Italiano](Fleet-Mode-it) · [🇵🇹 Português](Fleet-Mode-pt)
+🌐 [🇬🇧 English](Fleet-Mode) · [🇳🇱 Nederlands](Fleet-Mode-nl) · [🇩🇪 Deutsch](Fleet-Mode-de) · [🇫🇷 Français](Fleet-Mode-fr) · [🇪🇸 Español](Fleet-Mode-es) · [🇩🇰 Dansk](Fleet-Mode-da) · [🇫🇮 Suomi](Fleet-Mode-fi) · [🇸🇪 Svenska](Fleet-Mode-sv) · **🇨🇿 Čeština** · [🇸🇰 Slovenčina](Fleet-Mode-sk) · [🇭🇺 Magyar](Fleet-Mode-hu) · [🇪🇪 Eesti](Fleet-Mode-et) · [🇱🇻 Latviešu](Fleet-Mode-lv) · [🇱🇹 Lietuvių](Fleet-Mode-lt) · [🇮🇹 Italiano](Fleet-Mode-it) · [🇵🇹 Português](Fleet-Mode-pt) · [🇨🇳 简体中文](Fleet-Mode-zh) · [🇵🇱 Polski](Fleet-Mode-pl) · [🇭🇷 Hrvatski](Fleet-Mode-hr) · [🇸🇮 Slovenščina](Fleet-Mode-sl) · [🇳🇴 Norsk bokmål](Fleet-Mode-nb) · [🇲🇾 Bahasa Melayu](Fleet-Mode-ms) · [🇮🇳 தமிழ்](Fleet-Mode-ta)
 
 # Režim flotily
 
@@ -16,7 +16,7 @@ Režim flotily provozuje **dvě a více sekaček jako jednu**. Je důvodem, pro�
 
 ## Mapa flotily
 
-Zóny každé sekačky na jedné mapě, obrys každé sekačky ve **vlastní barvě**, plus její živá poloha při sečení nebo dok v klidu. Mapa se při otevření přiblíží na lokalitu. Překryvy, které zapnete — posečená plocha, čerstvost, teplotní mapa přesnosti, teplotní mapa spojení — se kreslí pro každou sekačku. Posečená plocha a čerstvost pocházejí z vlastní cloudové historie každé sekačky, takže každá instalace ukazuje stejný obraz.
+Zóny každé sekačky na jedné mapě, obrys každé sekačky ve **vlastní barvě**, plus její živá poloha při sečení nebo stanice v klidu. Mapa se při otevření přiblíží na lokalitu. Překryvy, které zapnete — posečená plocha, čerstvost, teplotní mapa přesnosti, teplotní mapa spojení — se kreslí pro každou sekačku. Posečená plocha a čerstvost pocházejí z vlastní cloudové historie každé sekačky, takže každá instalace ukazuje stejný obraz.
 
 **Barvy sekaček:** tečka vedle názvu sekačky v přehledu je výběr barvy. Barva, kterou už používá jiná sekačka, je odmítnuta. Barva se ukládá na serveru a používá se na mapě, v legendě, v kalendáři a v mřížce kamer.
 
@@ -26,20 +26,20 @@ Zóny každé sekačky na jedné mapě, obrys každé sekačky ve **vlastní bar
 
 Plovoucí lišta zůstává. Mění se to, kam příkaz míří:
 
-- **Spustit sečení:** tlačítko Sekat je vždy v liště, i když je jiná sekačka venku nebo pozastavená, takže můžete sekačky posílat ven jednu po druhé. Vyberte zóny na mapě flotily — od kterékoli sekačky — a každá zóna se pošle sekačce, které patří. Nic nevybráno = vyberete, které sekačky posekají všechny své zóny. Tak či tak nabídne výběr jen sekačky, které mohou právě teď začít — ta, která už seká, míří do stanice nebo má nedokončené sečení k pokračování, se neuvádí.
-- **Pozastavit, Pokračovat, Dok, Zrušit úlohu, Vymazat závadu:** otevře se výběr se **jen těmi sekačkami, na které se akce právě vztahuje** — sekající pro Pozastavit, pozastavené pro Pokračovat, se závadou pro Vymazat závadu. Klepnutím vyberte, potvrďte. Pozastavená sekačka má vždy tlačítko **Pokračovat**, na každé stránce, i když jiná sekačka seče.
-- Nabíjející se sekačce s **nedokončeným sečením** je nabídnuto **Pokračovat**, nikdy Spustit sečení (Spuštění by zbytek sečení zahodilo). Dok je skrytý, dokud sekačka dokuje, nabíjí se nebo je nabitá.
-- **Vícefázové sečení** v režimu flotily: vyberte zóny, nastavte fáze, Spustit — každá sekačka provede vlastní vícefázové sečení se svými zónami.
+- **Spustit sekání:** tlačítko Spustit sekání je vždy v liště, i když je jiná sekačka venku nebo pozastavená, takže můžete sekačky posílat ven jednu po druhé. Vyberte zóny na mapě flotily — od kterékoli sekačky — a každá zóna se pošle sekačce, které patří. Nic nevybráno = vyberete, které sekačky posekají všechny své zóny. Tak či tak nabídne výběr jen sekačky, které mohou právě teď začít — ta, která už seká, míří do stanice nebo má nedokončené sečení k pokračování, se neuvádí.
+- **Pozastavit, Pokračovat, Do stanice, Zrušit úlohu, Vymazat poruchu:** otevře se výběr se **jen těmi sekačkami, na které se akce právě vztahuje** — sekající pro Pozastavit, pozastavené pro Pokračovat, se závadou pro Vymazat poruchu. Klepnutím vyberte, potvrďte. Pozastavená sekačka má vždy tlačítko **Pokračovat**, na každé stránce, i když jiná sekačka seče.
+- Nabíjející se sekačce s **nedokončeným sečením** je nabídnuto **Pokračovat**, nikdy Spustit sečení (Spuštění by zbytek sečení zahodilo). Tlačítko Do stanice je skryté, dokud sekačka dokuje, nabíjí se nebo je nabitá.
+- **Vícenásobné sekání** v režimu flotily: vyberte zóny, nastavte průjezdy, Spustit — každá sekačka provede vlastní vícenásobné sekání se svými zónami.
 
-Každý příkaz, který flotila pošle, se zapíše do protokolu událostí dané sekačky: "Příkaz odeslán: Vymazat závadu (výběr flotily)".
+Každý příkaz, který flotila pošle, se zapíše do protokolu událostí dané sekačky: „🧹 Vymazat poruchu odesláno — přes Výběr flotily“.
 
 ## Karty pro jednotlivé sekačky
 
-V režimu flotily získají **Dálkové ovládání**, **Pokročilá data** a **Nastavení** nahoře výběr **Sekačka** se sekačkami ve zvolené lokalitě. Vyberte sekačku a vše na kartě se pro ni znovu načte: Dálkové ovládání znovu připojí socket a kameru, Pokročilá data znovu načtou každý protokol a panel, Nastavení znovu načte své sekce pro danou sekačku (Varování a chyby, Nabít a pokračovat, Parametry, Mapy). Změna lokality v záhlaví znovu naplní výběry a přepne každou kartu na sekačku z této lokality.
+V režimu flotily získají **Ovládání**, **Pokročilá data** a **Nastavení** nahoře výběr **Sekačka** se sekačkami ve zvolené lokalitě. Vyberte sekačku a vše na kartě se pro ni znovu načte: Ovládání znovu připojí socket a kameru, Pokročilá data znovu načtou každý protokol a panel, Nastavení znovu načte své sekce pro danou sekačku (Varování a chyby, Nabít a pokračovat, Možnosti sekání, Mapy). Změna lokality v záhlaví znovu naplní výběry a přepne každou kartu na sekačku z této lokality.
 
 ## Kalendář
 
-Kalendář uvádí zóny každé sekačky. Vyberte zóny kterékoli sekačky — každá seče své vlastní — nebo naplánujte "všechny zóny" pro každou sekačku v lokalitě. Plán se ukládá pro každou sekačku (jedna kopie pro každou, svázané dohromady), takže Povolit, Spustit nyní, Přeskočit a Smazat působí na kopii každé sekačky. Výběry přes více map se také seskupují podle sekaček.
+Kalendář uvádí zóny každé sekačky. Vyberte zóny kterékoli sekačky — každá seče své vlastní — nebo naplánujte „všechny zóny“ pro každou sekačku v lokalitě. Plán se ukládá pro každou sekačku (jedna kopie pro každou, svázané dohromady), takže Zapnout / vypnout, ▶ Teď, Přeskočit a Smazat působí na kopii každé sekačky. Výběry přes více map se také seskupují podle sekaček.
 
 ## Kamery
 
@@ -56,9 +56,9 @@ V režimu flotily (Fleet Mode) míří **Uložit** bez výběru do **všech zón
 se zeptá na **Vybrané zóny** nebo **Všechny zóny** a nastavení každé zóny jde té sekačce, které patří *(v2.10.3)*.
 **Nastavení → Odeslat na jiné sekačky** jedním tlačítkem **Odeslat do všech zón** odešle nastavení sekání zobrazená v Přehledu
 do všech zón sekaček, které vyberete (na začátku je vybraná každá sekačka). Zápis každé sekačky se přečte zpět a
-potvrdí v jejím protokolu událostí. **Sekat** bez výběru se stále nejdřív zeptá, které sekačky mají sekat, takže můžete sekat všechny zóny
+potvrdí v jejím protokolu událostí. **Spustit sekání** bez výběru se stále nejdřív zeptá, které sekačky mají sekat, takže můžete sekat všechny zóny
 jen jedné.
 
 ## Varování a chyby (pro každou sekačku)
 
-**Automatické pokračování po zastavení** nyní funguje samostatně. Závada sekačku zastaví, Toolkit počká vaši prodlevu, vymaže závadu a pošle Pokračovat, až **Pokusů na poruchu**krát. V seznamu závad **závadu vypnete** (sekačka pak na vás čeká) nebo jí dáte vlastní počet pokusů. **Povolit bezpečnostní auto-pauzu** určuje jen to, zda Toolkit sekačku sám zastaví, když se uprostřed sečení objeví závada nebo odpor. Každá závada se zaznamená jménem bez ohledu na přepínače, spolu s tím, co Toolkit udělal.
+**Automaticky pokračovat po zastavení** nyní funguje samostatně. Porucha sekačku zastaví, Toolkit počká vaši prodlevu, vymaže poruchu a pošle Pokračovat, nejvýše tolikrát, kolik je nastaveno v **Pokusy**. V seznamu poruch **poruchu vypnete** (sekačka pak na vás čeká) nebo jí dáte vlastní počet pokusů. **Zapnout bezpečnostní automatickou pauzu** určuje jen to, zda Toolkit sekačku sám zastaví, když se uprostřed sečení objeví porucha nebo odpor. Každá porucha se zaznamená jménem bez ohledu na přepínače, spolu s tím, co Toolkit udělal.

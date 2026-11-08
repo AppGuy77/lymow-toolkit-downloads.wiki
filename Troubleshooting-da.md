@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Troubleshooting) · [🇳🇱 Nederlands](Troubleshooting-nl) · [🇩🇪 Deutsch](Troubleshooting-de) · [🇫🇷 Français](Troubleshooting-fr) · [🇪🇸 Español](Troubleshooting-es) · **🇩🇰 Dansk** · [🇫🇮 Suomi](Troubleshooting-fi) · [🇸🇪 Svenska](Troubleshooting-sv) · [🇨🇿 Čeština](Troubleshooting-cs) · [🇸🇰 Slovenčina](Troubleshooting-sk) · [🇭🇺 Magyar](Troubleshooting-hu) · [🇪🇪 Eesti](Troubleshooting-et) · [🇱🇻 Latviešu](Troubleshooting-lv) · [🇱🇹 Lietuvių](Troubleshooting-lt) · [🇮🇹 Italiano](Troubleshooting-it) · [🇵🇹 Português](Troubleshooting-pt)
+🌐 [🇬🇧 English](Troubleshooting) · [🇳🇱 Nederlands](Troubleshooting-nl) · [🇩🇪 Deutsch](Troubleshooting-de) · [🇫🇷 Français](Troubleshooting-fr) · [🇪🇸 Español](Troubleshooting-es) · **🇩🇰 Dansk** · [🇫🇮 Suomi](Troubleshooting-fi) · [🇸🇪 Svenska](Troubleshooting-sv) · [🇨🇿 Čeština](Troubleshooting-cs) · [🇸🇰 Slovenčina](Troubleshooting-sk) · [🇭🇺 Magyar](Troubleshooting-hu) · [🇪🇪 Eesti](Troubleshooting-et) · [🇱🇻 Latviešu](Troubleshooting-lv) · [🇱🇹 Lietuvių](Troubleshooting-lt) · [🇮🇹 Italiano](Troubleshooting-it) · [🇵🇹 Português](Troubleshooting-pt) · [🇨🇳 简体中文](Troubleshooting-zh) · [🇵🇱 Polski](Troubleshooting-pl) · [🇭🇷 Hrvatski](Troubleshooting-hr) · [🇸🇮 Slovenščina](Troubleshooting-sl) · [🇳🇴 Norsk bokmål](Troubleshooting-nb) · [🇲🇾 Bahasa Melayu](Troubleshooting-ms) · [🇮🇳 தமிழ்](Troubleshooting-ta)
 
 # Fejlfinding
 
@@ -79,7 +79,7 @@ Du bruger næsten helt sikkert den forkerte compose-fil. Linux/NAS/Pi bruger `do
 
 **Min plæneklipper dukker ikke op på listen.**
 Ni ud af ti gange er det den **forkerte region**. Brug **Log ud** → **Log ud på denne enhed** i toppen, og log derefter ind
-igen med **US**, **Europa**, **Sydney**, **Hongkong** eller **Singapore** — alt efter hvilken din Lymow-konto
+igen med **USA Øst (Ohio) — Amerika**, **Europa (Irland)**, **Asien og Stillehavet (Sydney)**, **Asien og Stillehavet (Hongkong)** eller **Asien og Stillehavet (Singapore)** — alt efter hvilken din Lymow-konto
 blev oprettet i.
 
 **Log ind med Google eller Apple bliver ikke færdig.**
@@ -104,7 +104,7 @@ Toolkittet opdager det og håndterer det pænt — det siger det i toppen, træk
 
 **Løsningen:** kør **én** Toolkit-instans, og luk den officielle Lymow-app, når du ikke aktivt bruger den.
 
-Toppen skelner også mellem **„tilslutter igen…“** og en sund, inaktiv forbindelse, så du kan se forskel på et reelt problem og en stille forbindelse.
+Toppen skelner også mellem **„tilslutter til plæneklipperen igen…“** og en sund, inaktiv forbindelse, så du kan se forskel på et reelt problem og en stille forbindelse.
 
 ---
 
@@ -132,22 +132,21 @@ Før v1.50.3 kunne start af en klipning i det stille slette en del af en zones g
 
    Der er intet galt med din plæneklipper eller Toolkittet, når det sker: **4G virker stadig**, fordi det går ud gennem skyen i stedet for hen over dit eget netværk.
 
-2c. **Et SVAGT Wi-Fi-signal er et andet problem.** Siger Toolkittet *„WiFi-signalet er for svagt til video“* med en måling på eller under **-75 dBm**, hjælper ingen routerindstilling — plæneklipperens eget Wi-Fi er for svagt til at bære en videostream fra der, hvor den står. Flyt plæneklipperen tættere på, tilføj et adgangspunkt/en forstærker nær plænen, eller brug 4G til kameraet. (Telemetri og kommandoer fylder næsten intet og overlever en svag forbindelse længe efter, at videoen stopper.)
-3. **Tving det.** Kontrollen **Kameraforbindelse** (Auto / Wi-Fi / 4G) lader dig vælge. Kører din
-   plæneklipper kun nogensinde på mobilnettet, så sæt **4G**. Valget er pr. klipper og deles af fanen
+2c. **Et SVAGT Wi-Fi-signal er et andet problem.** Siger Toolkittet *„Svagt WiFi (… dBm)“* med en måling på eller under **-75 dBm**, hjælper ingen routerindstilling — plæneklipperens eget Wi-Fi er for svagt til at bære en videostream fra der, hvor den står. Flyt plæneklipperen tættere på, tilføj et adgangspunkt/en forstærker nær plænen, eller brug 4G til kameraet. (Telemetri og kommandoer fylder næsten intet og overlever en svag forbindelse længe efter, at videoen stopper.)
+3. **Tving det.** Kontrollen **Kameraforbindelse** (Auto / WiFi / 4G) lader dig vælge. Kører din
+   plæneklipper kun nogensinde på mobilnettet, så sæt **4G**. Valget er pr. plæneklipper og deles af fanen
    Fjernstyring, Oversigtskameraet og gitteret, på alle enheder du logger ind fra.
 3b. **Et afvist billede fortæller hvorfor.** Når Toolkittet ikke vil vise et WiFi-billede, nævner status
-   årsagen — for eksempel at klipperen endnu ikke har meldt sin egen adresse, og at cloud-posten for den er
-   en anden klippers adresse — og den prøver igen af sig selv, så snart klipperen svarer. Det generelle råd
+   årsagen — for eksempel at plæneklipperen endnu ikke har meldt sin egen adresse, og at cloud-posten for den er
+   en anden plæneklippers adresse — og den prøver igen af sig selv, så snart plæneklipperen svarer. Det generelle råd
    "samme netværk / multicast" vises kun, når intet svarede overhovedet.
-3c. **„Via Toolkit“ er relæet** (v2.1.8). Uden for hjemmet, gennem Home Assistant eller Nabu Casa, eller når
+3c. **„WiFi via Toolkittet“ er relæet** (v2.1.8). Uden for hjemmet, gennem Home Assistant eller Nabu Casa, eller når
    den direkte forbindelse ikke blev oprettet, henter Toolkittet kameraet over dit hjemmenetværk og sender det
-   videre til dig. Siger status *„WiFi via Toolkit afvist: …“*, er ordene efter Toolkittets egen årsag —
-   for eksempel at datadrevet er fuldt (Toolkittet oplyser sin ledige plads). Viser en iPhone **„Tryk for at
-   starte livebilledet“**, har telefonen selv blokeret automatisk afspilning (Low Power Mode): tryk på det. En
+   videre til dig. Bliver det afvist, viser status Toolkittets egen årsag —
+   for eksempel at datadrevet er fuldt (Toolkittet oplyser sin ledige plads). Viser en iPhone **„Tryk for at starte livebilledet“**, har telefonen selv blokeret automatisk afspilning (Low Power Mode): tryk på det. En
    Windows-pc, iPhone eller iPad på en almindelig `http://`-side afkoder relæet med Toolkittets egen dekoder
    inde på siden *(v2.9)*, gennem den samme forbindelse som siden — ingen ekstra port at åbne.
-4. **Det prøver én gang igen af sig selv** på 4G og siger derefter ligeud, at det ikke kunne starte, i stedet for at snurre for evigt. En stream, der falder ud undervejs, siger **„forbindelsen blev afbrudt“**.
+4. **Det prøver én gang igen af sig selv** på 4G og siger derefter ligeud, at det ikke kunne starte, i stedet for at snurre for evigt. En stream, der falder ud undervejs, siger **„Forbindelse mistet · venter…“**.
 5. **På macOS eller Linux, før v1.44.0, virkede Wi-Fi-kameraet aldrig overhovedet.** En komponent, det har brug for (ffmpeg), var ikke installeret, så det faldt i det stille tilbage til **4G — mobildata**, hver eneste gang. En opdatering løser det — og fra v1.50.2 bruges ffmpeg slet ikke: Wi-Fi-kameraet kører på et meget mindre hjælpeprogram (go2rtc), som installationsprogrammet sætter op for dig og fortæller dig, hvis det ikke kan.
 6. **På macOS: installer med `sudo`.** Uden det kører Toolkittet som en almindelig baggrundsapp, og macOS forhindrer sådanne i at nå enheder på dit eget netværk — kameraet fejler med **„No route to host“**, selvom plæneklipperen kan nås. Se **[Installer på macOS](Install-macOS-da)**.
 
@@ -226,26 +225,26 @@ I rækkefølge efter sandsynlighed:
 
 ## ⏸️ Plæneklipperen bliver ved med at gå på pause (eller går aldrig på pause)
 
-**Den går konstant på pause på ét sted.** Det sted fortæller dig noget reelt — tjek **[Forbindelsesvarmekort og Præcisionsvarmekort](RTK-and-Link-Heat-Maps-da)** for det. Hvis plæneklipperen virkelig finder vej fint dér på sit kamera, så sæt den zone eller kanal til **Kun ved fuldt udfald** eller **Sæt aldrig på pause her** (forbindelsesvagten), eller giv den en løsere præcisionsgrænse. Sæt det for *det sted*, ikke globalt.
+**Den går konstant på pause på ét sted.** Det sted fortæller dig noget reelt — tjek **[Forbindelsesvarmekort og Præcisionsvarmekort](RTK-and-Link-Heat-Maps-da)** for det. Hvis plæneklipperen virkelig finder vej fint dér på sit kamera, så sæt den zone eller kanal til **Kun ved fuldt udfald (ignorer svagt)** eller **Sæt aldrig på pause her** (forbindelsesvagten), eller giv den en løsere præcisionsgrænse. Sæt det for *det sted*, ikke globalt.
 
 **Den går på pause, i det øjeblik en klipning starter, selv med „Spring over nær ladestationen“ sat.** Rettet i v1.41. To separate fejl: indstillingen blev aldrig anvendt ved ladestationen, og præcisionsvagtens værdi blev aldrig gemt, så den blev nulstillet til 0 ved hver gentilslutning og genstart. Opdater, og tjek derefter, at værdien stadig er der efter en genstart.
 
-**Den vil ikke forlade ladestationen.** Står ladestationen i en garage, en lade eller helt op ad huset, er både fixet og radioforbindelsen dårlige lige dér. Skru op for **Spring over nær ladestationen** — begge vagter har en, op til 100 m.
+**Den vil ikke forlade ladestationen.** Står ladestationen i en garage, en lade eller helt op ad huset, er både fixet og radioforbindelsen dårlige lige dér. Skru op for **Spring over nær ladestationen** — begge vagter har en, op til 15 m.
 
-**Den gik på pause få sekunder efter at have forladt ladestationen med „Kun GPS“ på skærmen, og den officielle app sagde Fast.** Før v2.2.2 bedømte præcisionsovervågningen kun robottens positioneringsflag, og det flag viser Kun GPS i 5 til 30 sekunder efter hver afgang, mens RTK-modtageren bliver på Fast med centimeterpræcision. Fra v2.2.2 kommer dommen fra begge målinger, så opdater. Sker det stadig, så åbn RTK-loggene: en række med **Fix-kv.** 1 og **RTK** 2 er det dyk, som modtageren stod inde for; en række med **Fix** 0 eller 1 og **RTK** 0 er et reelt tab af fix på det sted.
+**Den gik på pause få sekunder efter at have forladt ladestationen med „Kun GPS“ på skærmen, og den officielle app sagde Fast.** Før v2.2.2 bedømte præcisionsovervågningen kun plæneklipperens positioneringsflag, og det flag viser Kun GPS i 5 til 30 sekunder efter hver afgang, mens RTK-modtageren bliver på Fast med centimeterpræcision. Fra v2.2.2 kommer dommen fra begge målinger, så opdater. Sker det stadig, så åbn RTK-loggene: en række med **Fix-kv.** 1 og **RTK** 2 er det dyk, som modtageren stod inde for; en række med **Fix** 0 eller 1 og **RTK** 0 er et reelt tab af fix på det sted.
 
 **Jeg har sat en løs grænse, og den går stadig på pause.** På versioner før v1.39 fik en meget dårlig måling Toolkittet til at vægte det meste af ejendommen på én gang og anvende den strengeste grænse, det fandt nogen steder, så en løs grænse sat for lige det sted kunne aldrig slå igennem. Opdater. Tjek også, at intet, der *overlapper* det sted, har en strengere indstilling — strengeste vinder altid.
 
 **Den går aldrig på pause.** Bekræft, at vagtens hovedkontakt er slået til i ⚙️-vinduet, og at Toolkittet faktisk kører — vagterne virker kun, mens det gør.
 
 **Tilfældige pauser, begge RTK-vagter slået fra, intet fra den officielle app, Genoptag virker altid.** Det var
-modstandsreglen. Plæneklipperen melder »sidder fast – slipper fri«, hver gang den bakker og drejer for at komme forbi
+modstandsreglen. Plæneklipperen melder »Sidder fast — frigør sig«, hver gang den bakker og drejer for at komme forbi
 noget, og alle versioner før v2.2.3 satte den på pause i samme øjeblik, den tilstand dukkede op — og afbrød dermed en
 manøvre, plæneklipperen selv ville have fuldført — og med automatisk genoptagelse slået fra stod den derefter på pause uden
 fejlkode (og dermed uden app-besked). Steder med dårlig RTK gør det værre: der afviger og glider plæneklipperen
 mere. Siden v2.2.3 giver reglen først plæneklipperen **30 sekunder** til at slippe fri selv, som den officielle
 app gør. Opdatér, og åbn så hændelsesloggen: hver linje **Klipning på pause** (🟡) siger, **hvem der satte den på pause**
-— Toolkit (og hvilken regel, vagt eller knap), eller »ikke udløst af Toolkittet«, som betyder, at
+— Toolkit (og hvilken regel, vagt eller knap), eller »IKKE udløst af Toolkittet«, som betyder, at
 plæneklipperen selv holdt pause, eller at en anden app gjorde det. Siden v2.8.0 siger hver start (🟢) og genoptagelse (🟣) det samme. Den linje er det første, man læser ved enhver
 uventet pause.
 
@@ -253,12 +252,12 @@ uventet pause.
 
 Rettet i v1.41. At forlade manuel styring annullerede tidligere klipningen og smed dens fremgang væk. Nu sætter det i stedet klipningen **på pause**, så du trykker på **Genoptag**, og den fortsætter.
 
-Siden v2.2.3 sker den pause kun, når plæneklipperen virkelig var under fjernstyring. Home Assistants handlinger stop, dock og annullér tager også plæneklipperen ud af fjernstyringstilstand for en sikkerheds skyld, og før v2.2.3 satte det trin en plæneklipper på pause, som blot klippede. Hændelsesloggen siger enten **Forlod fjernstyring — klipning på pause** eller **Forlod fjernstyring — klipningen blev ikke sat på pause**.
+Siden v2.2.3 sker den pause kun, når plæneklipperen virkelig var under fjernstyring. Home Assistants handlinger stop, dock og annullér tager også plæneklipperen ud af fjernstyringstilstand for en sikkerheds skyld, og før v2.2.3 satte det trin en plæneklipper på pause, som blot klippede. Hændelsesloggen siger enten **Forlod fjernstyring — klipning på pause (ikke annulleret), tryk Genoptag** eller **Forlod fjernstyring — klipningen blev ikke sat på pause**.
 
 **Fra v2.8.2** er det kun, når du forlader **fanen Fjernstyring**, at en plæneklipper tages ud af fjernstyring — at skifte mellem
 de andre faner gør det ikke længere, så en plæneklipper, som nogen kører fra den officielle app, får lov at være i fred. En plæneklipper, som
 Toolkittet satte i fjernstyring og derefter efterlod (siden lukket, telefonen låst, netværket faldt ud),
-tages ud af den efter cirka et minut: **Forlod fjernstyring — intet kørte den eller så på dens kamera**,
+tages ud af den efter cirka et minut: **Forlod fjernstyring — intet kørte den eller så på dens kamera (siden, der styrede den, er væk)**,
 og en igangværende klipning sættes på pause, annulleres aldrig.
 
 ## 🔒 „Opdateringstjek mislykkedes — certificate verify failed“
@@ -282,15 +281,15 @@ Kan filen ikke læses, siger Toolkittet det i stedet for at ignorere den i det s
 - **Kortindstillinger kræver en inaktiv plæneklipper.** Klippevinkel, baneafstand, klipperækkefølge, kantrunder og lignende skrives ind i kortet, og plæneklipperen må ikke være i gang med at klippe.
 - **Tjek, hvor du gemte.** Intet valgt = **alle zoner**. Valgte zoner = Gem spørger
   **Valgte zoner** (kun disse zoner) eller **Alle zoner** (hver zone). Hvis en indstilling ser ud til at "gå tilbage",
-  kigger du måske på en anden zone end den, du gemte til. Se **[Klipperindstillinger](Cutting-Settings-Explained-da)**.
-- **Per-zone-indstillinger gemmes på plæneklipperen**, så de holder, uanset om Toolkittet kører eller ej. **Scanning af kortkonfiguration** (Indstillinger → Avanceret) viser for hver zone, hvad den selv gemmer, og hvad den vil klippe med.
+  kigger du måske på en anden zone end den, du gemte til. Se **[Klippeindstillinger](Cutting-Settings-Explained-da)**.
+- **Per-zone-indstillinger gemmes på plæneklipperen**, så de holder, uanset om Toolkittet kører eller ej. **Scan kortkonfiguration (baneafstand osv.)** (Avancerede data → Scanning af firmwarefelter) viser for hver zone, hvad den selv gemmer, og hvad den vil klippe med.
 - Hver skrivning til kortet **læses tilbage og bekræftes**. Slog den ikke igennem, fortæller Toolkittet dig det i stedet for at påstå succes.
 
 ---
 
 ## 🪟 Windows Defender markerede installationsprogrammet
 
-Den usignerede **`.exe`** kan udløse en falsk alarm (ofte `Trojan:Script/Wacatac.H!ml`). Det er en kendt særhed i maskinlæringsmodellen, som rammer usignerede installationsprogrammer i hele branchen. **Brug `.msi`-filen** — det er præcis derfor, den er standardvalget. Se **[Installer på Windows](Install-Windows-da)**.
+Det gamle usignerede **`.exe`**-installationsprogram kunne udløse en falsk alarm (ofte `Trojan:Script/Wacatac.H!ml`), en kendt særhed i maskinlæringsmodellen, som rammer usignerede installationsprogrammer i hele branchen. `.exe`-filen udgives ikke længere: hent **`.msi`**-filen, som Defender lader være. Se **[Installer på Windows](Install-Windows-da)**.
 
 ---
 

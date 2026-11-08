@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Install-Northflank) · **🇳🇱 Nederlands** · [🇩🇪 Deutsch](Install-Northflank-de) · [🇫🇷 Français](Install-Northflank-fr) · [🇪🇸 Español](Install-Northflank-es) · [🇩🇰 Dansk](Install-Northflank-da) · [🇫🇮 Suomi](Install-Northflank-fi) · [🇸🇪 Svenska](Install-Northflank-sv) · [🇨🇿 Čeština](Install-Northflank-cs) · [🇸🇰 Slovenčina](Install-Northflank-sk) · [🇭🇺 Magyar](Install-Northflank-hu) · [🇪🇪 Eesti](Install-Northflank-et) · [🇱🇻 Latviešu](Install-Northflank-lv) · [🇱🇹 Lietuvių](Install-Northflank-lt) · [🇮🇹 Italiano](Install-Northflank-it) · [🇵🇹 Português](Install-Northflank-pt)
+🌐 [🇬🇧 English](Install-Northflank) · **🇳🇱 Nederlands** · [🇩🇪 Deutsch](Install-Northflank-de) · [🇫🇷 Français](Install-Northflank-fr) · [🇪🇸 Español](Install-Northflank-es) · [🇩🇰 Dansk](Install-Northflank-da) · [🇫🇮 Suomi](Install-Northflank-fi) · [🇸🇪 Svenska](Install-Northflank-sv) · [🇨🇿 Čeština](Install-Northflank-cs) · [🇸🇰 Slovenčina](Install-Northflank-sk) · [🇭🇺 Magyar](Install-Northflank-hu) · [🇪🇪 Eesti](Install-Northflank-et) · [🇱🇻 Latviešu](Install-Northflank-lv) · [🇱🇹 Lietuvių](Install-Northflank-lt) · [🇮🇹 Italiano](Install-Northflank-it) · [🇵🇹 Português](Install-Northflank-pt) · [🇨🇳 简体中文](Install-Northflank-zh) · [🇵🇱 Polski](Install-Northflank-pl) · [🇭🇷 Hrvatski](Install-Northflank-hr) · [🇸🇮 Slovenščina](Install-Northflank-sl) · [🇳🇴 Norsk bokmål](Install-Northflank-nb) · [🇲🇾 Bahasa Melayu](Install-Northflank-ms) · [🇮🇳 தமிழ்](Install-Northflank-ta)
 
 # De Toolkit online draaien (Northflank)
 
@@ -2305,7 +2305,7 @@ het instellen — en druk op **Wachtwoord instellen**.
 
 ## F. Je telefoon
 
-**Stap 22.** Druk in de Toolkit op **📱** en scan de QR-code met je telefoon. Dit is je permanente link.
+**Stap 22.** Open in de Toolkit **Instellingen → Telefoontoegang & meldingen**, druk op **📱 QR & link voor je telefoon tonen** en scan de QR-code met je telefoon. Dit is je permanente link.
 
 **Stap 23.** Zet hem op je beginscherm: **iPhone** — Delen **⬆️** → **Zet op beginscherm**; **Android** — **⋮** →
 **Toevoegen aan startscherm**.

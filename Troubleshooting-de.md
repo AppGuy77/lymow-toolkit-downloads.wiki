@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Troubleshooting) · [🇳🇱 Nederlands](Troubleshooting-nl) · **🇩🇪 Deutsch** · [🇫🇷 Français](Troubleshooting-fr) · [🇪🇸 Español](Troubleshooting-es) · [🇩🇰 Dansk](Troubleshooting-da) · [🇫🇮 Suomi](Troubleshooting-fi) · [🇸🇪 Svenska](Troubleshooting-sv) · [🇨🇿 Čeština](Troubleshooting-cs) · [🇸🇰 Slovenčina](Troubleshooting-sk) · [🇭🇺 Magyar](Troubleshooting-hu) · [🇪🇪 Eesti](Troubleshooting-et) · [🇱🇻 Latviešu](Troubleshooting-lv) · [🇱🇹 Lietuvių](Troubleshooting-lt) · [🇮🇹 Italiano](Troubleshooting-it) · [🇵🇹 Português](Troubleshooting-pt)
+🌐 [🇬🇧 English](Troubleshooting) · [🇳🇱 Nederlands](Troubleshooting-nl) · **🇩🇪 Deutsch** · [🇫🇷 Français](Troubleshooting-fr) · [🇪🇸 Español](Troubleshooting-es) · [🇩🇰 Dansk](Troubleshooting-da) · [🇫🇮 Suomi](Troubleshooting-fi) · [🇸🇪 Svenska](Troubleshooting-sv) · [🇨🇿 Čeština](Troubleshooting-cs) · [🇸🇰 Slovenčina](Troubleshooting-sk) · [🇭🇺 Magyar](Troubleshooting-hu) · [🇪🇪 Eesti](Troubleshooting-et) · [🇱🇻 Latviešu](Troubleshooting-lv) · [🇱🇹 Lietuvių](Troubleshooting-lt) · [🇮🇹 Italiano](Troubleshooting-it) · [🇵🇹 Português](Troubleshooting-pt) · [🇨🇳 简体中文](Troubleshooting-zh) · [🇵🇱 Polski](Troubleshooting-pl) · [🇭🇷 Hrvatski](Troubleshooting-hr) · [🇸🇮 Slovenščina](Troubleshooting-sl) · [🇳🇴 Norsk bokmål](Troubleshooting-nb) · [🇲🇾 Bahasa Melayu](Troubleshooting-ms) · [🇮🇳 தமிழ்](Troubleshooting-ta)
 
 # Fehlerbehebung
 
@@ -98,7 +98,7 @@ Docker Desktop unter macOS/Windows verwendet `docker-compose.desktop.yml`. Siehe
 
 **Mein Mäher taucht nicht in der Liste auf.**
 In neun von zehn Fällen ist es die **falsche Region**. Nutze **Abmelden** → **Auf diesem Gerät abmelden** in der Kopfzeile und melde dich dann
-erneut an, mit **USA**, **Europa**, **Sydney**, **Hongkong** oder **Singapur** — je nachdem, wo dein Lymow-Konto angelegt
+erneut an, mit **USA Ost (Ohio) — Amerika**, **Europa (Irland)**, **Asien-Pazifik (Sydney)**, **Asien-Pazifik (Hongkong)** oder **Asien-Pazifik (Singapur)** — je nachdem, wo dein Lymow-Konto angelegt
 wurde.
 
 **„Mit Google anmelden“ oder „Mit Apple anmelden“ wird nicht abgeschlossen.**
@@ -137,7 +137,7 @@ Umschalten des Lichts überstehen einen kurzen Abbruch, statt fehlzuschlagen.
 **Die Lösung:** Lass **eine** Toolkit-Instanz laufen und schließe die offizielle Lymow-App, wenn du sie nicht
 gerade aktiv benutzt.
 
-Die Kopfzeile unterscheidet auch **„Verbindung wird neu aufgebaut…“** von einer gesunden Verbindung im
+Die Kopfzeile unterscheidet auch **„Verbindung zum Mäher wird neu aufgebaut…“** von einer gesunden Verbindung im
 Ruhezustand, sodass du ein echtes Problem von einer stillen Phase unterscheiden kannst.
 
 ---
@@ -184,28 +184,27 @@ tatsächlich verwenden wird.
    Mit deinem Mäher oder dem Toolkit ist nichts verkehrt, wenn das passiert: **4G funktioniert weiter**, weil
    es über die Cloud hinausgeht statt durch dein eigenes Netzwerk.
 
-2c. **Ein SCHWACHES WLAN-Signal ist ein anderes Problem.** Sagt das Toolkit *„WLAN-Signal zu schwach für
-   Video“* mit einem Wert von **-75 dBm** oder darunter, hilft keine Router-Einstellung — das WLAN des Mähers
+2c. **Ein SCHWACHES WLAN-Signal ist ein anderes Problem.** Sagt das Toolkit *„WiFi schwach (… dBm)“* mit einem Wert von **-75 dBm** oder darunter, hilft keine Router-Einstellung — das WLAN des Mähers
    selbst ist an seinem Standort zu schwach für einen Videostream. Stell den Mäher näher heran, setze einen
    Access Point / Repeater in der Nähe des Rasens oder nutze 4G für die Kamera. (Telemetrie und Befehle sind
    winzig und überleben eine schwache Verbindung noch lange, nachdem das Video aufgehört hat.)
-3. **Erzwingen.** Mit der Einstellung **Kameraverbindung** (Auto / Wi-Fi / 4G) wählst du selbst. Läuft dein
+3. **Erzwingen.** Mit der Einstellung **Kameraverbindung** (Auto / WiFi / 4G) wählst du selbst. Läuft dein
    Mäher ohnehin nur über Mobilfunk, stelle **4G** ein. Die Wahl gilt pro Mäher und ist in der Fernsteuerung, der
    Übersichtskamera und im Raster dieselbe, auf jedem Gerät, mit dem du dich anmeldest.
 3b. **Ein abgelehntes Bild sagt, warum.** Wenn das Toolkit kein WiFi-Bild zeigt, nennt die Statuszeile den
    Grund — zum Beispiel, dass der Mäher seine eigene Adresse noch nicht gemeldet hat und der Cloud-Eintrag für ihn
    die Adresse eines anderen Mähers ist — und es versucht es von selbst erneut, sobald der Mäher antwortet. Der
    allgemeine Hinweis „gleiches Netzwerk / Multicast“ erscheint nur, wenn gar nichts geantwortet hat.
-3c. **„Über das Toolkit“ ist das Relais** (v2.1.8). Von unterwegs, über Home Assistant oder Nabu Casa, oder wenn
+3c. **„WiFi über das Toolkit“ ist das Relais** (v2.1.8). Von unterwegs, über Home Assistant oder Nabu Casa, oder wenn
    die direkte Verbindung nicht zustande kam, holt das Toolkit die Kamera über dein Heimnetz und leitet sie an dich
-   weiter. Steht in der Statuszeile *„WiFi über das Toolkit abgelehnt: …“*, sind die Worte danach der Grund des
+   weiter. Wird es abgelehnt, zeigt die Statuszeile den Grund des
    Toolkits selbst — zum Beispiel ein volles Datenlaufwerk (das Toolkit nennt seinen freien Platz). Zeigt ein
    iPhone **„Tippen, um das Live-Bild zu starten“**, hat das Telefon selbst die automatische Wiedergabe blockiert
    (Stromsparmodus): tippe darauf. Ein Windows-PC, iPhone oder iPad auf einer
    einfachen `http://`-Seite dekodiert das Relais mit dem eigenen Decoder des Toolkits direkt in der Seite
    *(v2.9)*, über dieselbe Verbindung wie die Seite — kein zusätzlicher Port zu öffnen.
 4. **Es versucht es auf 4G einmal von selbst erneut** und sagt dann klar, dass es nicht starten konnte, statt
-   ewig zu drehen. Ein Stream, der mittendrin abbricht, meldet **„Verbindung verloren“**.
+   ewig zu drehen. Ein Stream, der mittendrin abbricht, meldet **„Verbindung verloren · warte…“**.
 5. **Unter macOS oder Linux funktionierte die WLAN-Kamera vor v1.44.0 überhaupt nicht.** Eine benötigte
    Komponente (ffmpeg) war nicht installiert, sodass sie in jeder Sitzung stillschweigend auf **4G —
    Mobilfunkdaten** auswich. Ein Update behebt das — und ab v1.50.2 wird ffmpeg gar nicht mehr verwendet: Die
@@ -243,9 +242,9 @@ unter **[Fernzugriff und dein Handy](Remote-Access-and-Phone-de)**.
 
 ---
 
-## 🔁 Die Markierung bei „Unterwegs-Zugriff“ wechselt ständig zwischen „Startet“ und „Dienst läuft nicht“
+## 🔁 Die Markierung bei „Fernzugriff“ wechselt ständig zwischen „Startet“ und „Dienst läuft nicht“
 
-Die Markierung neben dem Schalter **Unterwegs-Zugriff** wechselt alle paar Sekunden zwischen ⌛ Startet und ❌ Dienst läuft nicht — und trotzdem öffnet sich die mower-xxxx-Adresse auf deinem Handy.
+Die Markierung neben dem Schalter **Fernzugriff** wechselt alle paar Sekunden zwischen ⌛ Startet und ❌ Dienst läuft nicht — und trotzdem öffnet sich die mower-xxxx-Adresse auf deinem Handy.
 
 Vor **v2.7.0** hielt das Relay nur einen Schlüssel pro Lymow-Konto. Waren zwei Toolkits mit demselben Konto
 angemeldet — ein Home-Assistant-Add-on und ein PC, oder ein neuer PC, während der alte noch lief —, warf jedes das
@@ -327,7 +326,7 @@ Kontos ein). Ist es dann immer noch eindeutig falsch, lohnt sich eine
 
 **Er pausiert ständig an einer Stelle.** Diese Stelle verrät dir etwas Echtes — sieh dir
 **[Verbindungs-Heatmap und Präzisions-Heatmap](RTK-and-Link-Heat-Maps-de)** dafür an. Hält der Mäher dort per
-Kamera wirklich sauber die Spur, stelle diese Zone oder diesen Verbindungsweg auf **Nur bei komplettem Abriss**
+Kamera wirklich sauber die Spur, stelle diese Zone oder diesen Verbindungsweg auf **Nur bei komplettem Abbruch (schwach ignorieren)**
 oder **Hier nie pausieren** (Verbindungsschutz), oder gib ihm eine lockerere Präzisionsgrenze. Stell es für
 *diese Stelle* ein, nicht global.
 
@@ -338,7 +337,7 @@ Neustart auf 0 zurückfiel. Aktualisiere und prüfe dann, ob der Wert nach einem
 
 **Er verlässt die Ladestation nicht.** Steht die Ladestation in einer Garage, einer Scheune oder dicht am
 Haus, sind Fix und Funkverbindung genau dort beide schlecht. Erhöhe **Nahe der Ladestation überspringen** —
-beide Schutzfunktionen haben die Einstellung, bis zu 100 m.
+beide Schutzfunktionen haben die Einstellung, bis zu 15 m.
 
 **Der Mäher hat Sekunden nach der Abfahrt von der Ladestation mit „Nur GPS“ auf dem Bildschirm pausiert, und die offizielle App sagte Fixed.** Vor v2.2.2 hat die Präzisionsüberwachung nur das Positionierungs-Flag des Mähers beurteilt, und dieses Flag zeigt nach jeder Abfahrt 5 bis 30 Sekunden lang Nur GPS, während der RTK-Empfänger mit Zentimetergenauigkeit auf Fixed bleibt. Seit v2.2.2 kommt das Urteil aus beiden Messwerten — also aktualisieren. Passiert es weiterhin, öffne die RTK-Logs: eine Zeile mit **Fix-Qual.** 1 und **RTK** 2 ist genau dieser Aussetzer, für den der Empfänger gebürgt hat; eine Zeile mit **Fix** 0 oder 1 und **RTK** 0 ist ein echter Fixverlust an dieser Stelle.
 
@@ -352,13 +351,13 @@ strengste gewinnt immer.
 überhaupt läuft — Schutzfunktionen arbeiten nur, solange es läuft.
 
 **Zufällige Pausen, beide RTK-Wächter aus, nichts von der offiziellen App, Fortsetzen funktioniert immer.** Das war
-die Widerstandsregel. Der Mäher meldet „festgefahren – befreit sich“, sobald er zurücksetzt und dreht, um an etwas
+die Widerstandsregel. Der Mäher meldet „festgefahren — befreit sich“, sobald er zurücksetzt und dreht, um an etwas
 vorbeizukommen, und jede Version vor v2.2.3 hat ihn in dem Moment pausiert, in dem dieser Zustand auftrat — und damit ein
 Manöver abgebrochen, das der Mäher selbst beendet hätte —, und bei ausgeschalteter Auto-Wiederaufnahme stand er dann pausiert
 ohne Fehlercode da (also ohne App-Benachrichtigung). Stellen mit schlechtem RTK verschlimmern es: Dort weicht der Mäher öfter ab
 und rutscht mehr. Seit v2.2.3 gibt die Regel dem Mäher zuerst **30 Sekunden**, um sich selbst zu befreien, so wie die offizielle
 App. Aktualisieren, dann das Ereignisprotokoll öffnen: Jede Zeile **Mähvorgang pausiert** (🟡) sagt, **wer pausiert hat**
-— das Toolkit (und welche Regel, welcher Wächter oder welche Schaltfläche) oder „nicht vom Toolkit befohlen“, was bedeutet, dass der
+— das Toolkit (und welche Regel, welcher Wächter oder welche Schaltfläche) oder „NICHT vom Toolkit befohlen“, was bedeutet, dass der
 Mäher selbst pausiert hat oder eine andere App. Seit v2.8.0 sagen jeder Start (🟢) und jedes Fortsetzen (🟣) dasselbe. Diese Zeile ist das Erste, was man bei jeder Pause liest, die man nicht
 erwartet hat.
 
@@ -368,12 +367,12 @@ Behoben in v1.41. Das Verlassen der manuellen Steuerung brach den Mähvorgang fr
 Fortschritt. Jetzt wird der Mähvorgang stattdessen **pausiert**, du drückst also **Fortsetzen**, und er macht
 weiter.
 
-Seit v2.2.3 passiert diese Pause nur, wenn der Mäher wirklich ferngesteuert war. Die Aktionen Stopp, Andocken und Abbrechen von Home Assistant holen den Mäher sicherheitshalber ebenfalls aus dem Fernsteuerungsmodus, und vor v2.2.3 hat dieser Schritt einen Mäher pausiert, der einfach nur gemäht hat. Das Ereignisprotokoll sagt entweder **Fernsteuerung verlassen — Mähen pausiert** oder **Fernsteuerung verlassen — das Mähen wurde nicht pausiert**.
+Seit v2.2.3 passiert diese Pause nur, wenn der Mäher wirklich ferngesteuert war. Die Aktionen Stopp, Andocken und Abbrechen von Home Assistant holen den Mäher sicherheitshalber ebenfalls aus dem Fernsteuerungsmodus, und vor v2.2.3 hat dieser Schritt einen Mäher pausiert, der einfach nur gemäht hat. Das Ereignisprotokoll sagt entweder **Fernsteuerung verlassen — Mähen pausiert (nicht abgebrochen), Fortsetzen drücken** oder **Fernsteuerung verlassen — das Mähen wurde nicht pausiert**.
 
 **Ab v2.8.2** holt nur noch das Verlassen des **Tabs Fernsteuerung** einen Mäher aus der Fernsteuerung — der Wechsel zwischen den
 anderen Tabs tut das nicht mehr, sodass ein Mäher, den jemand über die offizielle App fährt, in Ruhe gelassen wird. Ein Mäher, den das
 Toolkit in die Fernsteuerung versetzt und dann sich selbst überlassen hat (Seite geschlossen, Handy gesperrt, Netzwerk weg),
-wird nach etwa einer Minute daraus geholt: **Fernsteuerung verlassen — niemand hat ihn gefahren oder seine Kamera angesehen**,
+wird nach etwa einer Minute daraus geholt: **Fernsteuerung verlassen — niemand hat ihn gefahren oder seine Kamera angesehen (die steuernde Seite ist weg)**,
 und ein laufender Mähvorgang wird pausiert, nie abgebrochen.
 
 ## 🔒 „Update-Prüfung fehlgeschlagen — certificate verify failed“
@@ -411,7 +410,7 @@ Kann die Datei nicht gelesen werden, sagt das Toolkit das, statt sie stillschwei
   **Ausgewählte Zonen** (nur diese Zonen) oder **Alle Zonen** (jede Zone). Wenn eine Einstellung scheinbar "zurückspringt",
   siehst du vielleicht eine andere Zone als die, in der du gespeichert hast. Siehe **[Schnitteinstellungen](Cutting-Settings-Explained-de)**.
 - **Zoneneinstellungen werden auf dem Mäher gespeichert**, sie gelten also, egal ob das Toolkit läuft oder
-  nicht. **Kartenkonfigurations-Scan** (Einstellungen → Erweitert) listet für jede Zone auf, was sie selbst
+  nicht. **Kartenkonfiguration scannen (Bahnabstand usw.)** (Erweiterte Daten → Firmware-Feldscan) listet für jede Zone auf, was sie selbst
   speichert und womit sie mähen wird.
 - Jeder Kartenschreibvorgang wird **zurückgelesen und bestätigt**. Wurde er nicht übernommen, sagt dir das
   Toolkit das, statt Erfolg zu behaupten.
@@ -420,9 +419,9 @@ Kann die Datei nicht gelesen werden, sagt das Toolkit das, statt sie stillschwei
 
 ## 🪟 Windows Defender hat den Installer gemeldet
 
-Die unsignierte **`.exe`** kann einen Fehlalarm auslösen (oft `Trojan:Script/Wacatac.H!ml`). Das ist eine
-bekannte Eigenheit der Machine-Learning-Erkennung, die unsignierte Installer branchenweit trifft. **Nimm die
-`.msi`** — genau deshalb ist sie der Standard. Siehe **[Installation unter Windows](Install-Windows-de)**.
+Der alte unsignierte **`.exe`**-Installer konnte einen Fehlalarm auslösen (oft `Trojan:Script/Wacatac.H!ml`), eine
+bekannte Eigenheit der Machine-Learning-Erkennung, die unsignierte Installer branchenweit trifft. Die `.exe` wird nicht mehr veröffentlicht: Lade die
+**`.msi`** herunter, die Defender in Ruhe lässt. Siehe **[Installation unter Windows](Install-Windows-de)**.
 
 ---
 

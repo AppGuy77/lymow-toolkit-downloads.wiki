@@ -1,5 +1,14 @@
 # Release History
 
+## v2.14.10 — 2026-11-08
+
+**The user wiki is in all 24 languages**, and every page names each switch, button and section as the Toolkit shows
+it today. Fixed: messages that give a count read correctly in every language ("1 mower device", not a stray English
+"s"); the sign-in region list is in your language; help and messages name the Home Assistant switch that exists today
+(to run setup again, switch **Enable Home Assistant & automations** off and back on); a few labels whose translation
+said the wrong thing now say what they mean (the update time, the battery log's charging rows, the edge-pass clippings
+setting); the "Skip near the dock" help gives the real range, 0–15 m.
+
 ## v2.14.9 — 2026-11-07
 
 Mower settings in step with the official Lymow app, mower clocks that follow daylight saving, the camera readings bar

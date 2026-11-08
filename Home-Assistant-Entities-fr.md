@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Home-Assistant-Entities) · [🇳🇱 Nederlands](Home-Assistant-Entities-nl) · [🇩🇪 Deutsch](Home-Assistant-Entities-de) · **🇫🇷 Français** · [🇪🇸 Español](Home-Assistant-Entities-es) · [🇩🇰 Dansk](Home-Assistant-Entities-da) · [🇫🇮 Suomi](Home-Assistant-Entities-fi) · [🇸🇪 Svenska](Home-Assistant-Entities-sv) · [🇨🇿 Čeština](Home-Assistant-Entities-cs) · [🇸🇰 Slovenčina](Home-Assistant-Entities-sk) · [🇭🇺 Magyar](Home-Assistant-Entities-hu) · [🇪🇪 Eesti](Home-Assistant-Entities-et) · [🇱🇻 Latviešu](Home-Assistant-Entities-lv) · [🇱🇹 Lietuvių](Home-Assistant-Entities-lt) · [🇮🇹 Italiano](Home-Assistant-Entities-it) · [🇵🇹 Português](Home-Assistant-Entities-pt)
+🌐 [🇬🇧 English](Home-Assistant-Entities) · [🇳🇱 Nederlands](Home-Assistant-Entities-nl) · [🇩🇪 Deutsch](Home-Assistant-Entities-de) · **🇫🇷 Français** · [🇪🇸 Español](Home-Assistant-Entities-es) · [🇩🇰 Dansk](Home-Assistant-Entities-da) · [🇫🇮 Suomi](Home-Assistant-Entities-fi) · [🇸🇪 Svenska](Home-Assistant-Entities-sv) · [🇨🇿 Čeština](Home-Assistant-Entities-cs) · [🇸🇰 Slovenčina](Home-Assistant-Entities-sk) · [🇭🇺 Magyar](Home-Assistant-Entities-hu) · [🇪🇪 Eesti](Home-Assistant-Entities-et) · [🇱🇻 Latviešu](Home-Assistant-Entities-lv) · [🇱🇹 Lietuvių](Home-Assistant-Entities-lt) · [🇮🇹 Italiano](Home-Assistant-Entities-it) · [🇵🇹 Português](Home-Assistant-Entities-pt) · [🇨🇳 简体中文](Home-Assistant-Entities-zh) · [🇵🇱 Polski](Home-Assistant-Entities-pl) · [🇭🇷 Hrvatski](Home-Assistant-Entities-hr) · [🇸🇮 Slovenščina](Home-Assistant-Entities-sl) · [🇳🇴 Norsk bokmål](Home-Assistant-Entities-nb) · [🇲🇾 Bahasa Melayu](Home-Assistant-Entities-ms) · [🇮🇳 தமிழ்](Home-Assistant-Entities-ta)
 
 # Votre tondeuse dans Home Assistant
 
@@ -29,7 +29,7 @@ Les deux plus utiles sont **Zone actuelle** et **Passage actuel**. La tondeuse n
 Toolkit les déduit de sa position par rapport à votre carte. Là où des zones se chevauchent, Zone actuelle est la zone en cours de tonte — la zone que la tonte en cours a sélectionnée et n'a pas encore terminée — et non n'importe quel polygone qui contient la tondeuse par hasard. Le passage à l'état actif de **Dans le passage d'accostage** est un
 déclencheur propre pour une porte de garage, bien meilleur qu'une supposition à partir du seul état.
 
-Activer le **contrôle** ajoute l'entité tondeuse (démarrer, pause, station), Station, Rentrer et annuler, Annuler la tâche, Effacer l'erreur, Autocontrôle et un interrupteur Éclairage, pour que vos automatisations et les boutons des notifications puissent agir sur la tondeuse. L'activer demande si la tondeuse doit rester connectée au cloud ou simplement répondre aux commandes *(v2.8.6)* — voir **Rester connecté en permanence** dans **[Réglages](Settings-Tab-fr)**. La conduite à distance n'est pas une entité Home Assistant : c'est la vue télécommande du Toolkit lui-même sur le tableau de bord. **La réinitialisation d'usine n'est jamais exposée.**
+Activer **Autoriser Home Assistant à contrôler la tondeuse** ajoute l'entité tondeuse (démarrer, pause, station), Station (garder la tâche), Rentrer et annuler la tâche, Annuler la tâche, Effacer l'erreur, Autocontrôle et un interrupteur Éclairage, pour que vos automatisations et les boutons des notifications puissent agir sur la tondeuse. L'activer demande si la tondeuse doit rester connectée au cloud ou simplement répondre aux commandes *(v2.8.6)* — voir **Rester connecté en permanence** dans **[Réglages](Settings-Tab-fr)**. La conduite à distance n'est pas une entité Home Assistant : c'est la vue télécommande du Toolkit lui-même sur le tableau de bord. **La réinitialisation d'usine n'est jamais exposée.**
 
 > Depuis la v1.50.2, il n'y a plus d'entité caméra ni d'interrupteur Caméra séparés — la caméra en direct vit dans la
 > carte de télécommande du tableau de bord (l'onglet Télécommande du Toolkit lui-même, intégré ci-dessous). Si vous aviez l'ancienne
@@ -67,7 +67,7 @@ Home Assistant communique avec ce type d'appareils via MQTT, il lui faut donc un
   et ajoute tout seul l'intégration MQTT, la pièce Lawn et le tableau de bord. Ni adresse, ni mot de passe, ni jeton d'accès.
   Si Mosquitto s'arrête plus tard, la configuration indique de le démarrer (ou de l'installer) dans Paramètres → Modules complémentaires → Mosquitto broker —
   Home Assistant ne permet pas à un module complémentaire de démarrer d'autres modules complémentaires *(v2.8.1)*.
-- **Sur Windows, Docker, Linux ou macOS :** ouvrez **Adresse Home Assistant et jeton d'accès** au-dessus de l'interrupteur et renseignez-les
+- **Sur Windows, Docker, Linux ou macOS :** ouvrez **Adresse Home Assistant et jeton d'accès (requis hors du module complémentaire)** au-dessus de l'interrupteur et renseignez-les
   d'abord (le jeton vient de votre profil Home Assistant → Sécurité → Jetons d'accès de longue durée). L'interrupteur
   configure ensuite tout, en installant et démarrant Mosquitto grâce à ce jeton quand votre Home Assistant a des modules complémentaires.
 
@@ -94,43 +94,47 @@ complémentaire, l'entrée de la barre latérale est le Toolkit lui-même, le ta
 ## Notifications sur téléphone
 
 **Réglages → Home Assistant → Notifications sur téléphone** — son propre cadre avec son propre interrupteur (v1.60.2). Il n'a
-**pas** besoin de Publier vers Home Assistant, d'un broker ni d'aucune configuration : les notifications push passent par Home Assistant lui-même, vers
+**pas** besoin de Activer Home Assistant et les automatisations, d'un broker ni d'aucune configuration : les notifications push passent par Home Assistant lui-même, vers
 chaque téléphone qui a l'application Home Assistant Companion. Sur le module complémentaire, il n'y a rien à configurer du tout ; sur Windows,
-Docker ou Linux, il utilise l'adresse Home Assistant et le jeton d'accès du cadre Entités et tableau de bord en dessous.
+Docker ou Linux, il utilise l'adresse Home Assistant et le jeton d'accès du cadre Home Assistant et automatisations en dessous.
 
 Les messages sont courts à dessein — le téléphone affiche le nom de la tondeuse en titre, le corps dit ce qu'elle fait :
 
 | Tonte | Retour à la station & charge | Problèmes | Actions du Toolkit |
 |---|---|---|---|
-| Tâche démarrée (avec le nom du programme) | Retour à la station (41 %) | Erreur : Moteur de lames bloqué | Le programme Jours de semaine a échoué : … |
-| Reprise de la tâche : Pelouse arrière | Retour pour recharger (18 %) | ARRÊT D'URGENCE | Toolkit mis à jour en 1.60.2 |
-| Pelouse arrière terminée | À la station, en charge (41 %) | Erreur effacée | Échec de la mise à jour du Toolkit |
-| Tâche terminée : 3 zones, 412 m², 58 min (41 %) | Charge complète | Bloquée dans Pelouse arrière | A besoin de vous : la reprise automatique a abandonné |
-| En pause dans Pelouse arrière / En pause : RTK faible | Arrêtée dans le jardin | Soulevée | PAUSE NON CONFIRMÉE, toujours En tonte |
-| | Pluie, retour à la station | Hors ligne / De nouveau en ligne | Échec de la protection précision RTK |
-| | | Verrouillage géo-clôture | Retour à la station, batterie 15 % |
+| Tonte démarrée : Avant, Pelouse arrière | Retour à la station pour charger — tâche restante | Erreur : Moteur de lames bloqué | Le programme Jours de semaine a échoué : … |
+| Reprise de la tâche : Pelouse arrière | Retour à la station pour charger — tâche terminée | ARRÊT D'URGENCE | Programmation Jours de semaine sautée : … |
+| Zone terminée : Pelouse arrière | Charge complète | Erreur effacée | Toolkit mis à jour en 1.60.2 |
+| Tâche terminée : 3 zones, 412 m², 58 min (41 %) | Arrêtée dans le jardin | Bloquée dans Pelouse arrière | Échec de la mise à jour du Toolkit |
+| Tâche annulée / Fin de la tâche à 41 % — inachevée | | Soulevée | A besoin de vous : la reprise automatique a abandonné |
+| En pause dans Pelouse arrière / En pause : RTK faible | | Hors ligne / De nouveau en ligne | PAUSE NON CONFIRMÉE, toujours En tonte |
+| | | Verrouillage géo-clôture | Échec de la protection précision RTK |
 | | | Défaut de charge | Arrêt de sécurité : … |
-| | | Message de la tondeuse n° 14 | Passe 1 sur 2 terminée / Multi-passes arrêté : … |
+| | | Message de la tondeuse n° 15 | Passe 1 sur 2 terminée / Multi-passes arrêté : … |
 | | | | Reconnectez-vous à Lymow |
+| | | | Tonte annulée : non lancée par le Toolkit |
 
 Cause et effet ne font qu'une notification : quand le Toolkit met la tondeuse en pause pour la précision RTK ou une liaison avec la base perdue, la ligne
 En pause porte la raison, et le propre « En pause » de la tondeuse un instant plus tard n'est pas répété ; une reprise faite par le Toolkit
 voyage dans la ligne Reprise de la tâche (« Reprise de la tâche : Pelouse arrière, RTK revenu »). **Reprise de la tâche** nomme la première zone de la tâche que la
-tondeuse n'a pas terminée — là où elle se dirige, même quand elle part de la station. Une pause de recharge en cours de tâche fait deux
-notifications, « Retour pour recharger » et « Reprise de la tâche » ; À la station et Charge complète ne sont pas répétés pour elle. Quand chaque zone de
-la tâche est faite, le trajet de retour est « Tâche terminée » avec les totaux. « Erreur » attend dix secondes le nom du défaut.
+tondeuse n'a pas terminée — là où elle se dirige, même quand elle part de la station. **Chaque trajet vers la station fait une seule
+notification** *(v2.8.5)*, envoyée dès que son issue est connue : « Retour à la station pour charger — tâche restante » (ou « tâche restante,
+ne reprendra pas d'elle-même » avec Recharger et reprendre désactivé, plus « (pluie) » pour un retour à cause de la pluie), « — tâche terminée », « — tâche
+annulée » ou « — fin de la tâche à 41 % ». Une pause de recharge, c'est cette notification puis « Reprise de la tâche » ; Charge complète n'est pas envoyé
+pour elle. Le retour à la station après une erreur est annoncé par la notification de l'erreur elle-même. Retour à la station, À la station, Pluie et retour sur batterie faible déclenchent toujours
+l'événement Home Assistant, mais ne sont pas envoyés au téléphone. « Erreur » attend dix secondes le nom du défaut.
 
 **Chaque notification a son propre interrupteur.** **Choisir les notifications…** ouvre la liste complète des 31 messages — une ligne
 par message, chacune avec un interrupteur, le texte exact que le téléphone affichera, et un bouton **Tester** qui envoie ce seul
 message à vos téléphones tout de suite. Tout activer / Tout désactiver par groupe, Valeurs par défaut, et un champ de recherche ; le compteur à côté du bouton indique
 combien sont activées. C'est une seule liste pour tout le compte, enregistrée sur le Toolkit, chaque navigateur voit donc la même. Un message
-n'est envoyé que si Notifications push est activé, si son groupe est activé et si son propre interrupteur est activé ; l'entité événement se déclenche quand même
-pour chaque événement. Les messages et leurs boutons arrivent dans la langue définie dans les Réglages. Les boutons **Pause, Reprendre, Station, Annuler
-la tâche et Effacer l'erreur** accompagnent la notification et empruntent le même chemin de commande que les boutons du tableau de bord, ils
+n'est envoyé que si Notifications push vers l’application Home Assistant est activé, si son groupe est activé et si son propre interrupteur est activé ; l'entité événement se déclenche quand même
+pour chaque événement. Les messages et leurs boutons arrivent dans la langue définie dans les Réglages. Les boutons **Pause, Reprendre, Station, Arrêter et
+rentrer, Annuler la tâche et Effacer l'erreur** accompagnent la notification et empruntent le même chemin de commande que les boutons du tableau de bord, ils
 ont donc besoin de **Autoriser Home Assistant à contrôler la tondeuse**. Chaque événement déclenche aussi une **entité événement** Home Assistant par
 tondeuse, pour vos propres automatisations et annonces sur enceinte.
 
-Les notifications ne dépendent pas du journal des événements : elles sont envoyées même quand « Journaliser les événements » est désactivé.
+Les notifications ne dépendent pas du journal des événements : elles sont envoyées même quand « Enregistrer les événements » est désactivé.
 
 ---
 
@@ -148,11 +152,11 @@ réactiver se fait en un clic. Désactivé reste désactivé, sur le module comp
 
 **« Home Assistant already has an MQTT integration… »** — Home Assistant n'autorise qu'une seule intégration
 MQTT, et aucune des entités de votre tondeuse n'est arrivée par celle qu'il a, elle pointe donc vers un
-autre broker. Supprimez-la sous **Paramètres → Appareils et services → MQTT** et appuyez de nouveau sur Configurer.
+autre broker. Supprimez-la sous **Paramètres → Appareils et services → MQTT**, puis désactivez et réactivez **Activer Home Assistant et les automatisations**, en laissant les suppressions décochées.
 Si vous venez tout juste d'activer la publication, attendez quelques secondes et réessayez d'abord.
 
-**Rien n'apparaît dans Home Assistant** — vérifiez que **Publier vers Home Assistant** est activé et que le panneau
-indique « connecté ». L'adresse du broker, le nom d'utilisateur et le mot de passe sont les coupables habituels.
+**Rien n'apparaît dans Home Assistant** — vérifiez que **Activer Home Assistant et les automatisations** est activé et que le panneau
+indique **Activé.** avec un nombre d'entités. L'adresse du broker, le nom d'utilisateur et le mot de passe sont les coupables habituels.
 
 **Les boutons et interrupteurs manquent** — **Autoriser Home Assistant à contrôler la tondeuse** est désactivé.
 Désactivé, ils ne sont pas publiés du tout, il n'y a donc rien à trouver dans Home Assistant.
@@ -160,8 +164,8 @@ Désactivé, ils ne sont pas publiés du tout, il n'y a donc rien à trouver dan
 **« Home Assistant rejected the token »** — les jetons peuvent être révoqués et ne survivent pas à certaines restaurations.
 Créez-en un nouveau et collez-le de nouveau.
 
-**« Not connected. Check the address, port, username and password. »** — en général, l'identifiant du broker a
-été supprimé dans Home Assistant. Appuyez de nouveau sur **Configurer Home Assistant** : il remarque que l'identifiant ne
+**« Ce Toolkit ne publie pas : le broker n'a pas confirmé la connexion. »** — en général, l'identifiant du broker a
+été supprimé dans Home Assistant. Désactivez puis réactivez **Activer Home Assistant et les automatisations**, en laissant les suppressions décochées : il remarque que l'identifiant ne
 fonctionne plus, en crée un nouveau et se reconnecte. Un broker qui vous appartient n'est jamais touché.
 
 Plus d'informations dans **[Dépannage](Troubleshooting-fr)**.

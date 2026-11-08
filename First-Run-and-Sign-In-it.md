@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](First-Run-and-Sign-In) · [🇳🇱 Nederlands](First-Run-and-Sign-In-nl) · [🇩🇪 Deutsch](First-Run-and-Sign-In-de) · [🇫🇷 Français](First-Run-and-Sign-In-fr) · [🇪🇸 Español](First-Run-and-Sign-In-es) · [🇩🇰 Dansk](First-Run-and-Sign-In-da) · [🇫🇮 Suomi](First-Run-and-Sign-In-fi) · [🇸🇪 Svenska](First-Run-and-Sign-In-sv) · [🇨🇿 Čeština](First-Run-and-Sign-In-cs) · [🇸🇰 Slovenčina](First-Run-and-Sign-In-sk) · [🇭🇺 Magyar](First-Run-and-Sign-In-hu) · [🇪🇪 Eesti](First-Run-and-Sign-In-et) · [🇱🇻 Latviešu](First-Run-and-Sign-In-lv) · [🇱🇹 Lietuvių](First-Run-and-Sign-In-lt) · **🇮🇹 Italiano** · [🇵🇹 Português](First-Run-and-Sign-In-pt)
+🌐 [🇬🇧 English](First-Run-and-Sign-In) · [🇳🇱 Nederlands](First-Run-and-Sign-In-nl) · [🇩🇪 Deutsch](First-Run-and-Sign-In-de) · [🇫🇷 Français](First-Run-and-Sign-In-fr) · [🇪🇸 Español](First-Run-and-Sign-In-es) · [🇩🇰 Dansk](First-Run-and-Sign-In-da) · [🇫🇮 Suomi](First-Run-and-Sign-In-fi) · [🇸🇪 Svenska](First-Run-and-Sign-In-sv) · [🇨🇿 Čeština](First-Run-and-Sign-In-cs) · [🇸🇰 Slovenčina](First-Run-and-Sign-In-sk) · [🇭🇺 Magyar](First-Run-and-Sign-In-hu) · [🇪🇪 Eesti](First-Run-and-Sign-In-et) · [🇱🇻 Latviešu](First-Run-and-Sign-In-lv) · [🇱🇹 Lietuvių](First-Run-and-Sign-In-lt) · **🇮🇹 Italiano** · [🇵🇹 Português](First-Run-and-Sign-In-pt) · [🇨🇳 简体中文](First-Run-and-Sign-In-zh) · [🇵🇱 Polski](First-Run-and-Sign-In-pl) · [🇭🇷 Hrvatski](First-Run-and-Sign-In-hr) · [🇸🇮 Slovenščina](First-Run-and-Sign-In-sl) · [🇳🇴 Norsk bokmål](First-Run-and-Sign-In-nb) · [🇲🇾 Bahasa Melayu](First-Run-and-Sign-In-ms) · [🇮🇳 தமிழ்](First-Run-and-Sign-In-ta)
 
 # Primo avvio e accesso
 
@@ -20,7 +20,7 @@ Ci sono **due accessi separati**, e confonderli è l'equivoco più comune al pri
 Da un telefono o da un altro computer usa `http://<IP-di-quel-computer>:8787`.
 
 *(v2.9)* Se un altro programma usa già la 8787, il Toolkit prende la porta libera successiva (8788, 8789, poi 8792–8799) e
-da quel momento la tiene; i collegamenti sul desktop, l'area di notifica, il codice QR per il telefono e **Impostazioni → Accesso remoto**
+da quel momento la tiene; i collegamenti sul desktop, l'area di notifica, il codice QR per il telefono e **Impostazioni → Accesso dal telefono e notifiche**
 mostrano il link reale.
 
 ## Passo 2 — Imposta la password della dashboard
@@ -39,11 +39,11 @@ Dopo, su quel browser resti connesso; non devi digitarla in continuazione.
 
 Scegli la tua **regione** e accedi. La regione deve corrispondere a quella in cui è stato creato il tuo account Lymow:
 
-- **US**
-- **Europa**
-- **Sydney**
-- **Hong Kong**
-- **Singapore**
+- **Stati Uniti orientali (Ohio) — Americhe**
+- **Europa (Irlanda)**
+- **Asia Pacifico (Sydney)**
+- **Asia Pacifico (Hong Kong)**
+- **Asia Pacifico (Singapore)**
 
 > **Il robot non compare?** Nove volte su dieci è la regione sbagliata. Usa **Esci** →
 > **Esci da questo dispositivo** nell'intestazione e accedi di nuovo scegliendone un'altra.
@@ -119,4 +119,4 @@ Un primo giro sensato:
 
 ## Autenticazione a due fattori al primo avvio
 
-La schermata **Crea una password dell'app** ha un interruttore **Attiva l'autenticazione a due fattori** (v1.51.0). Attivalo e la configurazione con QR per la tua app di autenticazione parte subito dopo aver impostato la password — vedi **[Autenticazione a due fattori](Two-Factor-Authentication-it)** per la guida completa, codici di recupero compresi.
+La schermata **Crea una password dell'app** ha un interruttore **Attiva l’autenticazione a due fattori** (v1.51.0). Attivalo e la configurazione con QR per la tua app di autenticazione parte subito dopo aver impostato la password — vedi **[Autenticazione a due fattori](Two-Factor-Authentication-it)** per la guida completa, codici di recupero compresi.

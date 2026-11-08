@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Troubleshooting) · [🇳🇱 Nederlands](Troubleshooting-nl) · [🇩🇪 Deutsch](Troubleshooting-de) · [🇫🇷 Français](Troubleshooting-fr) · [🇪🇸 Español](Troubleshooting-es) · [🇩🇰 Dansk](Troubleshooting-da) · **🇫🇮 Suomi** · [🇸🇪 Svenska](Troubleshooting-sv) · [🇨🇿 Čeština](Troubleshooting-cs) · [🇸🇰 Slovenčina](Troubleshooting-sk) · [🇭🇺 Magyar](Troubleshooting-hu) · [🇪🇪 Eesti](Troubleshooting-et) · [🇱🇻 Latviešu](Troubleshooting-lv) · [🇱🇹 Lietuvių](Troubleshooting-lt) · [🇮🇹 Italiano](Troubleshooting-it) · [🇵🇹 Português](Troubleshooting-pt)
+🌐 [🇬🇧 English](Troubleshooting) · [🇳🇱 Nederlands](Troubleshooting-nl) · [🇩🇪 Deutsch](Troubleshooting-de) · [🇫🇷 Français](Troubleshooting-fr) · [🇪🇸 Español](Troubleshooting-es) · [🇩🇰 Dansk](Troubleshooting-da) · **🇫🇮 Suomi** · [🇸🇪 Svenska](Troubleshooting-sv) · [🇨🇿 Čeština](Troubleshooting-cs) · [🇸🇰 Slovenčina](Troubleshooting-sk) · [🇭🇺 Magyar](Troubleshooting-hu) · [🇪🇪 Eesti](Troubleshooting-et) · [🇱🇻 Latviešu](Troubleshooting-lv) · [🇱🇹 Lietuvių](Troubleshooting-lt) · [🇮🇹 Italiano](Troubleshooting-it) · [🇵🇹 Português](Troubleshooting-pt) · [🇨🇳 简体中文](Troubleshooting-zh) · [🇵🇱 Polski](Troubleshooting-pl) · [🇭🇷 Hrvatski](Troubleshooting-hr) · [🇸🇮 Slovenščina](Troubleshooting-sl) · [🇳🇴 Norsk bokmål](Troubleshooting-nb) · [🇲🇾 Bahasa Melayu](Troubleshooting-ms) · [🇮🇳 தமிழ்](Troubleshooting-ta)
 
 # Vianmääritys
 
@@ -97,7 +97,7 @@ macOS/Windows Docker Desktop käyttävät tiedostoa `docker-compose.desktop.yml`
 
 **Leikkurini ei näy luettelossa.**
 Yhdeksän kertaa kymmenestä syy on **väärä alue**. Käytä yläpalkin **Kirjaudu ulos** → **Kirjaudu ulos tältä laitteelta** -toimintoa ja kirjaudu sitten
-uudelleen valiten **US**, **Eurooppa**, **Sydney**, **Hongkong** tai **Singapore** — se, jolle Lymow-tilisi
+uudelleen valiten **Yhdysvaltain itäosa (Ohio) — Amerikka**, **Eurooppa (Irlanti)**, **Aasia ja Tyynenmeren alue (Sydney)**, **Aasia ja Tyynenmeren alue (Hongkong)** tai **Aasia ja Tyynenmeren alue (Singapore)** — se, jolle Lymow-tilisi
 luotiin.
 
 **Kirjaudu Googlella tai Applella ei valmistu.**
@@ -134,7 +134,7 @@ kuten valon kytkin, kestävät lyhyen katkoksen epäonnistumisen sijaan.
 **Ratkaisu:** aja **yhtä** Toolkit-instanssia ja sulje virallinen Lymow-sovellus, kun et
 aktiivisesti käytä sitä.
 
-Yläpalkki erottaa myös tilan **”yhdistetään uudelleen…”** terveestä valmiustilan yhteydestä, joten
+Yläpalkki erottaa myös tilan **”yhdistetään leikkuriin uudelleen…”** terveestä valmiustilan yhteydestä, joten
 näet eron todellisen ongelman ja hiljaisen hetken välillä.
 
 ---
@@ -180,27 +180,26 @@ leikkurilla” kaikkine arvoineen, joita alue oikeasti käyttää.
    Leikkurissasi tai Toolkitissa ei ole mitään vikaa, kun näin käy: **4G toimii edelleen**, koska
    se kulkee pilven kautta eikä oman verkkosi läpi.
 
-2c. **HEIKKO WiFi-signaali on eri ongelma.** Jos Toolkit sanoo *”WiFi-signaali liian heikko
-   videolle”* lukemalla **-75 dBm** tai sen alle, mikään reitittimen asetus ei auta — leikkurin oma
+2c. **HEIKKO WiFi-signaali on eri ongelma.** Jos Toolkit sanoo *”WiFi heikko (… dBm)”* lukemalla **-75 dBm** tai sen alle, mikään reitittimen asetus ei auta — leikkurin oma
    WiFi on liian heikko välittämään videokuvaa sieltä, missä se seisoo. Siirrä leikkuri lähemmäs, lisää
    tukiasema/toistin nurmikon lähelle tai käytä kameralle 4G:tä. (Telemetria ja komennot ovat
    pieniä ja kestävät heikon yhteyden vielä pitkään videon katkettua.)
-3. **Pakottaminen.** **Kamerayhteys**-valinnalla (Auto / Wi-Fi / 4G) valitset itse. Jos leikkurisi toimii
+3. **Pakottaminen.** **Kamerayhteys**-valinnalla (Auto / WiFi / 4G) valitset itse. Jos leikkurisi toimii
    aina vain mobiiliverkossa, aseta **4G**. Valinta on leikkurikohtainen ja sama Kauko-ohjaus-välilehdellä,
    Yleiskuvan kamerassa ja ruudukossa, jokaisella laitteella jolla kirjaudut sisään.
 3b. **Hylätty kuva kertoo syyn.** Kun Toolkit ei näytä WiFi-kuvaa, tila nimeää syyn — esimerkiksi että leikkuri
    ei ole vielä ilmoittanut omaa osoitettaan ja pilven tieto siitä on toisen leikkurin osoite — ja se yrittää
    uudelleen itsestään heti kun leikkuri vastaa. Yleinen neuvo ”sama verkko / multicast” näkyy vain, kun mikään
    ei vastannut lainkaan.
-3c. **”Toolkitin kautta” tarkoittaa välitystä** (v2.1.8). Kodin ulkopuolella, Home Assistantin tai Nabu Casan
+3c. **”WiFi Toolkitin kautta” tarkoittaa välitystä** (v2.1.8). Kodin ulkopuolella, Home Assistantin tai Nabu Casan
    kautta tai kun suora yhteys ei muodostunut, Toolkit hakee kameran kuvan kotiverkkosi kautta ja välittää sen sinulle.
-   Jos tila sanoo *”WiFi Toolkitin kautta hylättiin: …”*, sen perässä tulevat sanat ovat Toolkitin oma syy —
+   Jos se hylätään, tila näyttää Toolkitin oman syyn —
    esimerkiksi että data-asema on täynnä (Toolkit kertoo vapaan tilansa). Jos iPhone näyttää **”Napauta
    käynnistääksesi livekuvan”**, puhelin itse esti automaattisen toiston (vähävirtatila): napauta sitä.
    Windows-tietokone, iPhone tai iPad tavallisella `http://`-sivulla purkaa välityksen Toolkitin omalla purkajalla sivun sisällä
    *(v2.9)*, saman yhteyden kautta kuin sivu — erillistä porttia ei tarvitse avata.
 4. **Se yrittää itse kerran uudelleen** 4G:llä ja sanoo sitten suoraan, ettei se käynnistynyt, sen sijaan
-   että pyörisi loputtomiin. Kesken lähetyksen katkeava kuva ilmoittaa **”yhteys katkesi”**.
+   että pyörisi loputtomiin. Kesken lähetyksen katkeava kuva ilmoittaa **”Yhteys katkesi · odotetaan…”**.
 5. **macOS:ssä tai Linuxissa WiFi-kamera ei toiminut ennen versiota v1.44.0 lainkaan.** Sen tarvitsemaa
    komponenttia (ffmpeg) ei ollut asennettu, joten se turvautui hiljaa **4G:hen — mobiilidataan** jokaisessa
    istunnossa. Päivitys korjaa sen — ja versiosta v1.50.2 alkaen ffmpegiä ei käytetä lainkaan: WiFi-kamera toimii
@@ -318,7 +317,7 @@ rehellisesti. Itse täytetty leikattu alue ei ole muuttunut; se tulee suoraan le
 
 **Se keskeyttää jatkuvasti yhdessä kohdassa.** Se kohta kertoo sinulle jotakin todellista — tarkista
 **[Yhteyskartta ja Tarkkuuskartta](RTK-and-Link-Heat-Maps-fi)** sen osalta. Jos leikkuri oikeasti seuraa
-reittiään siellä hyvin kameran avulla, aseta sille alueelle tai käytävälle **Vain täydessä katkoksessa** tai **Älä koskaan keskeytä
+reittiään siellä hyvin kameran avulla, aseta sille alueelle tai käytävälle **Vain täydellä katkolla (ohita heikko)** tai **Älä koskaan keskeytä
 tässä** (yhteysvahti) tai anna sille löysempi tarkkuusraja. Aseta se *sille kohdalle*, ei yleisesti.
 
 **Se keskeyttää heti leikkuun alkaessa, vaikka ”Ohita latausaseman lähellä” on asetettu.** Korjattu versiossa v1.41. Kaksi
@@ -328,7 +327,7 @@ uudelleenkäynnistyksen jälkeen.
 
 **Se ei lähde latausasemalta.** Jos latausasema on autotallissa, ladossa tai tiukasti talon vieressä,
 sekä paikannus että radioyhteys ovat juuri siinä heikkoja. Nosta **Ohita latausaseman lähellä** -arvoa — molemmilla vahdeilla on
-sellainen, enintään 100 m.
+sellainen, enintään 15 m.
 
 **Se keskeytyi muutama sekunti latausasemalta lähdön jälkeen ”Vain GPS” näytöllä, ja virallinen sovellus sanoi Kiinnitetty.** Ennen versiota v2.2.2 tarkkuusvalvonta arvioi vain leikkurin paikannuslippua, ja se lippu näyttää Vain GPS 5–30 sekuntia jokaisen lähdön jälkeen, vaikka RTK-vastaanotin pysyy kiinnitettynä senttimetritarkkuudella. Versiosta v2.2.2 alkaen tuomio tulee molemmista lukemista, joten päivitä. Jos se toistuu, avaa RTK-lokit: rivi, jossa **Paik. laatu** on 1 ja **RTK** 2, on tuo notkahdus, jonka vastaanotin takasi; rivi, jossa **Paikannus** on 0 tai 1 ja **RTK** 0, on todellinen paikannuksen menetys siinä kohdassa.
 
@@ -347,7 +346,7 @@ leikkuri olisi saanut itse päätökseen — ja kun automaattinen jatkaminen oli
 ilman vikakoodia (siis ilman sovelluksen ilmoitusta). Huonon RTK:n paikat pahentavat asiaa: siellä leikkuri poikkeaa ja luistaa
 enemmän. Versiosta v2.2.3 alkaen sääntö antaa leikkurille ensin **30 sekuntia** irrottautua itse, kuten virallinen
 sovellus tekee. Päivitä ja avaa sitten tapahtumaloki: jokainen **Leikkuu keskeytetty** -rivi (🟡) kertoo, **kuka sen keskeytti**
-— Toolkit (ja mikä sääntö, vahti tai painike) tai ”ei Toolkitin antama komento”, mikä tarkoittaa, että
+— Toolkit (ja mikä sääntö, vahti tai painike) tai ”EI Toolkitin antama komento”, mikä tarkoittaa, että
 leikkuri keskeytti itse tai toinen sovellus teki sen. Versiosta v2.8.0 alkaen jokainen aloitus (🟢) ja jatko (🟣) kertoo saman. Se rivi on ensimmäinen luettava asia missä tahansa
 odottamattomassa keskeytyksessä.
 
@@ -356,12 +355,12 @@ odottamattomassa keskeytyksessä.
 Korjattu versiossa v1.41. Manuaaliohjauksesta poistuminen peruutti aiemmin leikkuun ja hylkäsi sen edistymisen. Nyt se
 **keskeyttää** leikkuun sen sijaan, joten painat **Jatka**, ja se jatkaa siitä.
 
-Versiosta v2.2.3 alkaen tuo keskeytys tapahtuu vain, kun leikkuri todella oli kauko-ohjauksessa. Home Assistantin pysäytys-, telakointi- ja peruutustoiminnot vievät leikkurin varmuuden vuoksi myös pois kauko-ohjaustilasta, ja ennen v2.2.3:a tuo vaihe keskeytti leikkurin, joka vain leikkasi. Tapahtumaloki sanoo joko **Kauko-ohjaus lopetettu — leikkuu keskeytetty** tai **Kauko-ohjaus lopetettu — leikkuuta ei keskeytetty**.
+Versiosta v2.2.3 alkaen tuo keskeytys tapahtuu vain, kun leikkuri todella oli kauko-ohjauksessa. Home Assistantin pysäytys-, telakointi- ja peruutustoiminnot vievät leikkurin varmuuden vuoksi myös pois kauko-ohjaustilasta, ja ennen v2.2.3:a tuo vaihe keskeytti leikkurin, joka vain leikkasi. Tapahtumaloki sanoo joko **Kauko-ohjaus lopetettu — leikkuu keskeytetty (ei peruttu), paina Jatka** tai **Kauko-ohjaus lopetettu — leikkuuta ei keskeytetty**.
 
 **Versiosta v2.8.2** alkaen leikkurin vie pois kauko-ohjauksesta vain **Kauko-ohjaus-välilehdeltä** poistuminen —
 muiden välilehtien välillä siirtyminen ei enää tee sitä, joten leikkuri, jota joku ajaa virallisesta sovelluksesta, jätetään
 rauhaan. Leikkuri, jonka Toolkit laittoi kauko-ohjaukseen ja sitten hylkäsi (sivu suljettiin, puhelin lukittui, verkko
-katkesi), otetaan pois kauko-ohjauksesta noin minuutin kuluttua: **Kauko-ohjaus lopetettu — mikään ei ajanut leikkuria eikä katsonut sen kameraa**,
+katkesi), otetaan pois kauko-ohjauksesta noin minuutin kuluttua: **Kauko-ohjaus lopetettu — mikään ei ajanut leikkuria eikä katsonut sen kameraa (sitä ohjannut sivu on poissa)**,
 ja käynnissä oleva leikkuu keskeytetään, ei koskaan peruta.
 
 ## 🔒 ”Update check failed — certificate verify failed”
@@ -397,7 +396,7 @@ Jos tiedostoa ei voida lukea, Toolkit sanoo sen sen sijaan, että jättäisi sen
   **Valitut alueet** (vain ne alueet) tai **Kaikki alueet** (jokainen alue). Jos asetus näyttää "palautuvan",
   saatat katsoa eri aluetta kuin mihin tallensit. Katso **[Leikkuuasetukset](Cutting-Settings-Explained-fi)**.
 - **Aluekohtaiset asetukset tallennetaan leikkurille**, joten ne pysyvät riippumatta siitä, onko Toolkit
-  käynnissä. **Karttamääritysten skannaus** (Asetukset → Lisäasetukset) luettelee jokaiselle alueelle, mitä se tallentaa
+  käynnissä. **Skannaa kartta-asetukset (leikkuulinjojen väli ym.)** (Lisätiedot → Laiteohjelmiston kenttäskannaus) luettelee jokaiselle alueelle, mitä se tallentaa
   itse ja millä se leikkaa.
 - Jokainen karttakirjoitus **luetaan takaisin ja vahvistetaan**. Jos se ei mennyt perille, Toolkit kertoo sen
   sen sijaan, että väittäisi onnistuneensa.
@@ -406,9 +405,9 @@ Jos tiedostoa ei voida lukea, Toolkit sanoo sen sen sijaan, että jättäisi sen
 
 ## 🪟 Windows Defender merkitsi asennusohjelman
 
-Allekirjoittamaton **`.exe`** voi laukaista väärän hälytyksen (usein `Trojan:Script/Wacatac.H!ml`). Se on
-tunnettu koneoppimisen oikku, joka koskee allekirjoittamattomia asennusohjelmia koko alalla. **Käytä `.msi`-tiedostoa**
-— juuri siksi se on oletus. Katso **[Asennus Windowsiin](Install-Windows-fi)**.
+Vanha allekirjoittamaton **`.exe`**-asennusohjelma saattoi laukaista väärän hälytyksen (usein `Trojan:Script/Wacatac.H!ml`), tunnetun
+koneoppimisen oikun, joka koskee allekirjoittamattomia asennusohjelmia koko alalla. `.exe`-tiedostoa ei enää julkaista: lataa
+**`.msi`**, johon Defender ei puutu. Katso **[Asennus Windowsiin](Install-Windows-fi)**.
 
 ---
 

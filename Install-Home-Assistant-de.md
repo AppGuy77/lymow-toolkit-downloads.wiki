@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Install-Home-Assistant) · [🇳🇱 Nederlands](Install-Home-Assistant-nl) · **🇩🇪 Deutsch** · [🇫🇷 Français](Install-Home-Assistant-fr) · [🇪🇸 Español](Install-Home-Assistant-es) · [🇩🇰 Dansk](Install-Home-Assistant-da) · [🇫🇮 Suomi](Install-Home-Assistant-fi) · [🇸🇪 Svenska](Install-Home-Assistant-sv) · [🇨🇿 Čeština](Install-Home-Assistant-cs) · [🇸🇰 Slovenčina](Install-Home-Assistant-sk) · [🇭🇺 Magyar](Install-Home-Assistant-hu) · [🇪🇪 Eesti](Install-Home-Assistant-et) · [🇱🇻 Latviešu](Install-Home-Assistant-lv) · [🇱🇹 Lietuvių](Install-Home-Assistant-lt) · [🇮🇹 Italiano](Install-Home-Assistant-it) · [🇵🇹 Português](Install-Home-Assistant-pt)
+🌐 [🇬🇧 English](Install-Home-Assistant) · [🇳🇱 Nederlands](Install-Home-Assistant-nl) · **🇩🇪 Deutsch** · [🇫🇷 Français](Install-Home-Assistant-fr) · [🇪🇸 Español](Install-Home-Assistant-es) · [🇩🇰 Dansk](Install-Home-Assistant-da) · [🇫🇮 Suomi](Install-Home-Assistant-fi) · [🇸🇪 Svenska](Install-Home-Assistant-sv) · [🇨🇿 Čeština](Install-Home-Assistant-cs) · [🇸🇰 Slovenčina](Install-Home-Assistant-sk) · [🇭🇺 Magyar](Install-Home-Assistant-hu) · [🇪🇪 Eesti](Install-Home-Assistant-et) · [🇱🇻 Latviešu](Install-Home-Assistant-lv) · [🇱🇹 Lietuvių](Install-Home-Assistant-lt) · [🇮🇹 Italiano](Install-Home-Assistant-it) · [🇵🇹 Português](Install-Home-Assistant-pt) · [🇨🇳 简体中文](Install-Home-Assistant-zh) · [🇵🇱 Polski](Install-Home-Assistant-pl) · [🇭🇷 Hrvatski](Install-Home-Assistant-hr) · [🇸🇮 Slovenščina](Install-Home-Assistant-sl) · [🇳🇴 Norsk bokmål](Install-Home-Assistant-nb) · [🇲🇾 Bahasa Melayu](Install-Home-Assistant-ms) · [🇮🇳 தமிழ்](Install-Home-Assistant-ta)
 
 # Die Home-Assistant-App (Add-on) installieren
 
@@ -62,8 +62,8 @@ das Passwort deines Apple-Accounts plus den 6-stelligen Code. Dann weiter mit **
 > **melde dich stattdessen mit E-Mail und Passwort an** — das braucht diesen Browser gar nicht.
 
 > **Ersteinrichtung nach dem Update auf v1.50.0** (die Version, die das Seitenleisten-Panel eingeführt hat): Wenn
-> das Panel oder deine Mäher-Entitäten direkt nach dem Update falsch aussehen, öffne im Toolkit die Einrichtung
-> für **Home Assistant**, wähle **Daten löschen** und dann erneut **Home Assistant einrichten** — und **wiederhole das
+> das Panel oder deine Mäher-Entitäten direkt nach dem Update falsch aussehen, öffne **Einstellungen → Home
+> Assistant → Home Assistant & Automationen**, schalte **Home Assistant & Automationen aktivieren** aus, mit Haken bei **die Mäher-Geräte und ihre Entitäten** und **die Dashboards und den Bereich „Lawn“**, und schalte es dann wieder ein — und **wiederhole das
 > bei Bedarf ein paar Mal**, bis alles sauber erscheint. Das ist ein einmaliges Einpendeln nach der
 > Ingress-Umstellung, kein Fehler deines Mähers.
 

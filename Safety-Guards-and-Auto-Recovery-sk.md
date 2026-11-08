@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Safety-Guards-and-Auto-Recovery) · [🇳🇱 Nederlands](Safety-Guards-and-Auto-Recovery-nl) · [🇩🇪 Deutsch](Safety-Guards-and-Auto-Recovery-de) · [🇫🇷 Français](Safety-Guards-and-Auto-Recovery-fr) · [🇪🇸 Español](Safety-Guards-and-Auto-Recovery-es) · [🇩🇰 Dansk](Safety-Guards-and-Auto-Recovery-da) · [🇫🇮 Suomi](Safety-Guards-and-Auto-Recovery-fi) · [🇸🇪 Svenska](Safety-Guards-and-Auto-Recovery-sv) · [🇨🇿 Čeština](Safety-Guards-and-Auto-Recovery-cs) · **🇸🇰 Slovenčina** · [🇭🇺 Magyar](Safety-Guards-and-Auto-Recovery-hu) · [🇪🇪 Eesti](Safety-Guards-and-Auto-Recovery-et) · [🇱🇻 Latviešu](Safety-Guards-and-Auto-Recovery-lv) · [🇱🇹 Lietuvių](Safety-Guards-and-Auto-Recovery-lt) · [🇮🇹 Italiano](Safety-Guards-and-Auto-Recovery-it) · [🇵🇹 Português](Safety-Guards-and-Auto-Recovery-pt)
+🌐 [🇬🇧 English](Safety-Guards-and-Auto-Recovery) · [🇳🇱 Nederlands](Safety-Guards-and-Auto-Recovery-nl) · [🇩🇪 Deutsch](Safety-Guards-and-Auto-Recovery-de) · [🇫🇷 Français](Safety-Guards-and-Auto-Recovery-fr) · [🇪🇸 Español](Safety-Guards-and-Auto-Recovery-es) · [🇩🇰 Dansk](Safety-Guards-and-Auto-Recovery-da) · [🇫🇮 Suomi](Safety-Guards-and-Auto-Recovery-fi) · [🇸🇪 Svenska](Safety-Guards-and-Auto-Recovery-sv) · [🇨🇿 Čeština](Safety-Guards-and-Auto-Recovery-cs) · **🇸🇰 Slovenčina** · [🇭🇺 Magyar](Safety-Guards-and-Auto-Recovery-hu) · [🇪🇪 Eesti](Safety-Guards-and-Auto-Recovery-et) · [🇱🇻 Latviešu](Safety-Guards-and-Auto-Recovery-lv) · [🇱🇹 Lietuvių](Safety-Guards-and-Auto-Recovery-lt) · [🇮🇹 Italiano](Safety-Guards-and-Auto-Recovery-it) · [🇵🇹 Português](Safety-Guards-and-Auto-Recovery-pt) · [🇨🇳 简体中文](Safety-Guards-and-Auto-Recovery-zh) · [🇵🇱 Polski](Safety-Guards-and-Auto-Recovery-pl) · [🇭🇷 Hrvatski](Safety-Guards-and-Auto-Recovery-hr) · [🇸🇮 Slovenščina](Safety-Guards-and-Auto-Recovery-sl) · [🇳🇴 Norsk bokmål](Safety-Guards-and-Auto-Recovery-nb) · [🇲🇾 Bahasa Melayu](Safety-Guards-and-Auto-Recovery-ms) · [🇮🇳 தமிழ்](Safety-Guards-and-Auto-Recovery-ta)
 
 # Bezpečnostné ochrany a automatické obnovenie
 
@@ -27,7 +27,7 @@ týchto nastavení; keď je to vypnuté, kosačky, ktoré meníte, si vyberiete 
 *(v1.46)* V časti **Nastavenia → Upozornenia a chyby** sú chyby a upozornenia, ktoré kosačka môže
 nahlásiť, zoskupené podľa časti stroja, z ktorej pochádzajú — **Nože a kosenie, Pohon a kolesá, Uviaznutie, preklz a
 prekážky, Stanica, nabíjanie a batéria, Navigácia a trasa, RTK a polohovanie, Senzory a kamera, Vnútorné a
-neznáme zastavenia** a zamknutá skupina **Bezpečnostne kritické (nikdy sa nereštartujú)**.
+neznáme zastavenia**, **Iné poruchy** (každý ďalší kód, ktorý kosačka môže nahlásiť) a zamknutá skupina **Bezpečnostne kritické (nikdy sa nereštartujú)**.
 Otvorte kategóriu, aby ste videli, čo jednotlivé chyby znamenajú, a vyberte dve veci: či Toolkit
 kvôli nim reštartuje kosenie a **koľkokrát**.
 
@@ -41,10 +41,13 @@ ako sa kosačka správa bez nainštalovaného Toolkitu.
 
 ### Predvolene zapnuté
 
-Každá chyba, ktorú Toolkit dokáže pomenovať, sa predvolene reštartuje — **vypnite** tie, na ktoré sa chcete radšej pozrieť
-sami. Šesť riadkov je na začiatku **vypnutých**: **Zastavená, bez nahláseného kódu poruchy**, **Kód, ktorý Toolkit
-nepozná** *(v2.8.0)*, **Nadprúd motora nožov (#78)**, **Inicializácia opakovane zlyhala (#85)**, **Nože
-zaseknuté v hustej tráve (#89)** a **Prehriatie motora nožov (#90)**.
+Väčšina porúch sa predvolene reštartuje — **vypnite** tie, na ktoré sa chcete radšej pozrieť sami. Na začiatku sú
+**vypnuté**: **Zastavená, bez nahláseného kódu poruchy**, **Kód, ktorý Toolkit nepozná** *(v2.8.0)*, **Nadprúd
+motora nožov (E#78)**, **Inicializácia opakovane zlyhala (E#85)**, **Nože zaseknuté v hustej tráve (E#89)**,
+**Prehriatie motora nožov (E#90)** a kódy, ktoré Toolkit prvýkrát pomenoval vo verzii v2.8.6 — poruchy batérie, aktualizácie, WiFi,
+Bluetooth, mapy, prechodu a senzorov v časti **Iné poruchy** — ktoré sa naďalej správajú ako nerozpoznaný
+kód (reštartujú sa teda iba vtedy, ak ste zapli **Kód, ktorý Toolkit nepozná**). Každý riadok
+ukazuje, či je zapnutý.
 
 **Kód, ktorý Toolkit nepozná** zahŕňa akýkoľvek kód chyby, pre ktorý Toolkit nemá názov. Nikto nevie povedať, či je
 reštart pri takom kóde bezpečný — dva z nich sa ukázali ako „mimo mapy“ a opakovane poslali kosačku do
@@ -88,16 +91,16 @@ preniesli.
 | Bolo | Teraz |
 |---|---|
 | Zahrnúť upozornenia nožov do sledovania | Riadky W#11 / W#12 / W#13 / W#32 v časti **Nože a kosenie** |
-| Automaticky vymazať zaseknutie nárazníka (E44) + Max. počet pokusov o vymazanie E44 | Riadok **Nárazník zaseknutý (#44)** v časti Prekážky a nárazník |
+| Automaticky vymazať zaseknutie nárazníka (E44) + Max. počet pokusov o vymazanie E44 | Riadok **Nárazník zaseknutý (E#44)** v časti Prekážky a nárazník |
 | Max. počet pokusov o reštart (jeden strop pre všetko) | Vlastný počet každej chyby |
-| Pri slabej batérii (#31) návrat do stanice | Riadok **Slabá batéria (#31)** — vracia sa nabíjať, takže nemá počet opakovaní |
+| Pri slabej batérii (#31) návrat do stanice | Riadok **Slabá batéria (E#31)** — vracia sa nabíjať, takže nemá počet opakovaní |
 
-**Prehriatie motora (#2)** a **Prehriatie nožov (W#11)** sa pred verziou v1.46 opakovali ako
-čokoľvek iné a teraz čakajú na vás, kým ich nezapnete.
+**Prehriatie motora (E#2)** a **Prehriatie motora nožov (W#11)** od verzie v1.46 čakali na vás; od verzie v1.55.0 sa
+predvolene reštartujú ako ostatné pomenované poruchy — ak ich chcete radšej kontrolovať sami, vypnite ich riadky.
 
 ### Obnovenie po chybe RTK
 
-Vlastné RTK a polohovacie **chyby** firmvéru sú teraz bežné riadky v zozname porúch pod **RTK a polohovanie**, reštartované, pokiaľ ich nevylúčite — na karte Mapa už nie je samostatný prepínač. Čo je na nich zvláštne, sa nemení: zlý fix je **stav, nie udalosť**, takže jeho vymazanie, keď je fix stále zlý, ho len znova vyvolá. Toolkit preto pred každým pokusom čaká, kým sa fix vráti a **zostane**, a zadržaný pokus nič nestojí. To je niečo iné než strážcovia presnosti a spojenia nižšie — tí sledujú nameranú kvalitu a čakajú, kým sa **obnoví**, bez počítania.
+Vlastné RTK a polohovacie **chyby** firmvéru sú teraz bežné riadky v zozname porúch pod **RTK a polohovanie**, reštartované, pokiaľ ich nevylúčite — na karte Mapa už nie je samostatný prepínač *(v1.55.0)*. Čo je na nich zvláštne, sa nemení: zlý fix je **stav, nie udalosť**, takže jeho vymazanie, keď je fix stále zlý, ho len znova vyvolá. Toolkit preto pred každým pokusom čaká, kým sa fix vráti a **zostane**, a zadržaný pokus nič nestojí. To je niečo iné než strážcovia presnosti a spojenia nižšie — tí sledujú nameranú kvalitu a čakajú, kým sa **obnoví**, bez počítania.
 
 ## 🛟 Zdvihnutie mechanizmu na vyslobodenie
 
@@ -132,10 +135,11 @@ a obnoví ju s rovnakými nastaveniami ako vyššie.
 
 Práve toto zachráni motor nožov pred uvarením v mokrej, hustej tráve.
 
-## Zaseknutie nárazníka (chyba 44 / „E44“)
+## Nárazník zaseknutý (E#44)
 
-Najbežnejší **falošný poplach** na týchto strojoch. Keď je zapnuté, Toolkit ho **vymaže a pokračuje**
-a opakuje to každých pár sekúnd — nastavíte si počet pokusov, alebo neobmedzene.
+Najbežnejší **falošný poplach** na týchto strojoch. Jeho riadok je **Nárazník zaseknutý (E#44)** v časti **Uviaznutie,
+preklz a prekážky → Prekážky a nárazník**, predvolene zapnutý: Toolkit ho **vymaže a pokračuje**, až do počtu pokusov
+nastaveného v tomto riadku (1–100; prázdne pole použije globálne **Pokusy**).
 
 Od verzie v1.45.0 najprv vyčká **Čakať pred reštartom (sekundy)**, ako každá iná chyba. Predtým sa
 vymazal okamžite bez ohľadu na to, čo ste tam nastavili, čo pôsobilo, akoby nastavenie nefungovalo.
@@ -159,9 +163,9 @@ len čo presnosť klesne pod limity nižšie, a pokračuje v ňom, keď je RTK o
 
 Ochrana funguje sama o sebe: v Nastaveniach nemusí byť nič zapnuté. Spúšťače si volíte vy:
 
-- posúvač **„horšie ako“ presnosť**
-- **pauza pri fixe Float** (údaj Float z kosačky, zhruba 40 cm)
-- **pauza pri Bez fixu** (vôbec žiadny satelitný fix, alebo len prosté GPS s presnosťou na metre). Posudzuje sa z dvoch údajov: z príznaku polohovania kosačky a z vlastného stavu RTK prijímača, na ktorý sa strážca pýta každých pár sekúnd — čerstvý údaj Fixed alebo Float z prijímača sa počíta ako fix, pretože samotný príznak ukazuje Len GPS 5 až 30 sekúnd po každom odchode z nabíjacej stanice, kým prijímač zostáva na Fixed s centimetrovou presnosťou (v2.2.2)
+- posúvač **Pozastaviť, ak je presnosť horšia než**
+- **Pozastaviť aj pri fixe Float** (údaj Float z kosačky, zhruba 40 cm)
+- **Pozastaviť aj bez fixu** (vôbec žiadny satelitný fix, alebo len prosté GPS s presnosťou na metre). Posudzuje sa z dvoch údajov: z príznaku polohovania kosačky a z vlastného stavu RTK prijímača, na ktorý sa strážca pýta každých pár sekúnd — čerstvý údaj Fixed alebo Float z prijímača sa počíta ako fix, pretože samotný príznak ukazuje Len GPS 5 až 30 sekúnd po každom odchode z nabíjacej stanice, kým prijímač zostáva na Fixed s centimetrovou presnosťou (v2.2.2)
 
 Dve doplnkové pravidlá sú sivé, kým nie je zapnutá samotná ochrana — voľbu nikdy nemožno zapnúť bez prepínača,
 ktorý potrebuje, a ťuknutie na sivú voľbu tento prepínač pomenuje. Okno naživo ukazuje, čo ochrana vidí a čo by
@@ -191,12 +195,12 @@ problém než slabý satelitný fix — preto je to iná ochrana.
 - Zámerne sa **nevráti automaticky do stanice**, pretože dokovanie tiež potrebuje spojenie.
 - Voliteľné: *pozastaviť aj vtedy, keď je spojenie len slabé*, nielen úplne vypadnuté.
 - **Pre jednotlivé zóny a prechody:** hluché miesta LoRa kopírujú terén a v mnohých z nich sa kosačka
-  dobre orientuje kamerou — takže každú zónu alebo prechod možno nastaviť na **pozastaviť ako obvykle**,
-  **iba pri úplnom výpadku** (slabé spojenie tam ignorovať) alebo **tu nikdy nepozastavovať**. Tam, kde
+  dobre orientuje kamerou — takže každá zóna alebo prechod si môže ponechať vaše globálne nastavenie (bez prepísania, predvolené) alebo
+  ju možno nastaviť na **Iba pri úplnom výpadku (ignorovať slabé)** alebo **Tu nikdy nepozastaviť**. Tam, kde
   sa prekrývajú, vyhráva najprísnejšie a nastavenie pre zónu môže byť vždy len voľnejšie než vaše
   globálne.
-- **Preskočiť pri stanici:** stanica v garáži alebo stodole je trvalé hluché miesto; ochrane môžete
-  povedať, aby kosačku nechala na pokoji v nastavenej vzdialenosti od nej, takže neuviazne na jedinom
+- **Preskočiť blízko stanice:** stanica v garáži alebo stodole je trvalé hluché miesto; ochrane môžete
+  povedať, aby kosačku nechala na pokoji v nastavenej vzdialenosti od nej (až do 15 m), takže neuviazne na jedinom
   mieste, z ktorého musí byť schopná odísť.
 
 Oboje sa nastavuje v 📡 **Teplotná mapa spojenia ⚙️** na mape — pozrite
@@ -217,7 +221,7 @@ nechala uviaznutú niekde na dvore.
 
 Vaša kosačka má **vlastné** nastavenie, ktoré ju pošle domov v okamihu, keď narazí na akúkoľvek
 chybu. Je to rovnaké nastavenie ako v oficiálnej aplikácii Lymow a Toolkit ho teraz zobrazuje
-a nastavuje (**Nastavenia → Bezpečnosť**), takže tieto dve sa nikdy nemôžu rozísť.
+a nastavuje (**Nastavenia → Upozornenia a chyby**), takže tieto dve sa nikdy nemôžu rozísť.
 
 **Má prednosť pred automatickým pokračovaním a vždy vyhráva.** Kosačka koná v priebehu sekúnd od
 chyby, kým automatické pokračovanie zámerne čaká (predvolene 15 sekúnd), než vymaže chybu
@@ -237,7 +241,7 @@ Tak či onak, Toolkit zaznamená toto odovzdanie do denníka udalostí.
 **Či potom kosačku znova pošle von, je vaše rozhodnutie, nie Toolkitu.** Od verzie v1.46.2 sa
 nedokončené kosenie po nabití obnoví len vtedy, keď je zapnuté **Dobitie a pokračovanie**
 (**Nastavenia → Dobitie a pokračovanie**, uložené na kosačke) — vyjde na **vašej** úrovni „Pokračovať po
-nabití na“ a od verzie v2.7.4 len v rámci Času začiatku až Času konca kosačky, rovnako ako samotná kosačka.
+nabití na“ a pri zapnutom **Nerušiť** len v rámci Času začiatku až Času konca kosačky, rovnako ako samotná kosačka.
 S vypnutým týmto nastavením zostane kosenie zaparkované, kým ho sami neobnovíte.
 
 **Dokovanie je pokyn.** Ak pošlete kosačku domov tlačidlom Do stanice, zostane doma aj so zapnutým
@@ -247,15 +251,15 @@ kosenia. Keď iný Toolkit alebo aplikácia naďalej používa rovnaký účet L
 kým to neskončí (oznámi to pruh s upozornením). Pred verziou v1.46.2 mohol Toolkit vyviezť kosačku von sám, len čo sa nabila — vrátane
 prípadu, keď ste ju zadokovali zámerne, aby ste ju dostali z dažďa.
 
-## 📡 Slabý signál RTK (#15)
+## 📡 Slabý signál RTK (E#15)
 
 Slabý signál RTK je **stav, nie jednorazová udalosť**. Vymazanie chyby, kým je signál stále slabý,
 ju jednoducho vyvolá znova, takže od verzie v1.46.2 obnovenie **čaká, kým sa fix vráti a zostane**,
 než ju vymaže. Pokusy zadržané počas čakania sa **nepočítajú do vášho limitu opakovaní**, takže
 kosačka, ktorá pod stromom na pár minút stratí fix, nie je odpísaná po troch pokusoch.
 
-Jej vypínač a počet opakovaní sú spolu s ostatnými ovládacími prvkami RTK v **Teplotnej mape
-presnosti** na mape — nie v zozname Upozornenia a chyby.
+Od verzie v1.55.0 sú jej vypínač a počet opakovaní bežným riadkom **Slabý signál RTK (E#15)** v časti **RTK a
+polohovanie** v **Nastavenia → Upozornenia a chyby**.
 
 ## 🚫 Zrušiť kosenia, ktoré Toolkit nespustil *(v2.8.1)*
 
@@ -297,12 +301,12 @@ kódy chýb a varovaní kosačky; všetko ostatné sa zaznamenáva **vždy**.
 
 | Ochrana | Odporúčané |
 |---|---|
-| Automatické vymazanie zaseknutia nárazníka (E44) | **Zapnuté** — takmer vždy je to falošný poplach |
+| Riadok **Nárazník zaseknutý (E#44)** | **Zapnuté** (predvolené) — takmer vždy je to falošný poplach |
 | Reštarty porúch | Všetko sa teraz predvolene reštartuje — vypnite poruchy, na ktoré sa radšej pozriete sami, a udržujte globálne **Pokusy** mierne (hrsť, nie desiatky) |
-| Odpor nožov | **Zapnuté** |
+| Odpor nožov (**Zastaviť kosačku, keď sa počas kosenia objaví porucha** / **…keď narazí na odpor**) | **Zapnuté** |
 | Ochrana presnosti RTK | **Zapnuté**, globálne voľne, prísne v zónach pri cestách alebo zrázoch |
 | Ochrana spojenia RTK | **Zapnuté**, ak sa vám niekedy stalo, že kosačka počas kosenia prešla do offline — potom vyňmite konkrétne hluché miesta, ktoré ste potvrdili na Teplotnej mape spojenia |
-| Slabá batéria → stanica | **Zapnuté** |
+| Riadok **Slabá batéria (E#31)** — návrat do stanice | **Zapnuté** |
 | Zdvihnúť mechanizmus pri uviaznutí | **Zapnuté**, ak kosíte vysoký alebo nerovný terén — 2 pokusy, návrat po 90 s |
 
 Začnite konzervatívne a po týždni sa pozrite do **Denníka udalostí**. Ak niektorá ochrana pozastavuje

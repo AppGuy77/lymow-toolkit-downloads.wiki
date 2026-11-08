@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Troubleshooting) · [🇳🇱 Nederlands](Troubleshooting-nl) · [🇩🇪 Deutsch](Troubleshooting-de) · [🇫🇷 Français](Troubleshooting-fr) · **🇪🇸 Español** · [🇩🇰 Dansk](Troubleshooting-da) · [🇫🇮 Suomi](Troubleshooting-fi) · [🇸🇪 Svenska](Troubleshooting-sv) · [🇨🇿 Čeština](Troubleshooting-cs) · [🇸🇰 Slovenčina](Troubleshooting-sk) · [🇭🇺 Magyar](Troubleshooting-hu) · [🇪🇪 Eesti](Troubleshooting-et) · [🇱🇻 Latviešu](Troubleshooting-lv) · [🇱🇹 Lietuvių](Troubleshooting-lt) · [🇮🇹 Italiano](Troubleshooting-it) · [🇵🇹 Português](Troubleshooting-pt)
+🌐 [🇬🇧 English](Troubleshooting) · [🇳🇱 Nederlands](Troubleshooting-nl) · [🇩🇪 Deutsch](Troubleshooting-de) · [🇫🇷 Français](Troubleshooting-fr) · **🇪🇸 Español** · [🇩🇰 Dansk](Troubleshooting-da) · [🇫🇮 Suomi](Troubleshooting-fi) · [🇸🇪 Svenska](Troubleshooting-sv) · [🇨🇿 Čeština](Troubleshooting-cs) · [🇸🇰 Slovenčina](Troubleshooting-sk) · [🇭🇺 Magyar](Troubleshooting-hu) · [🇪🇪 Eesti](Troubleshooting-et) · [🇱🇻 Latviešu](Troubleshooting-lv) · [🇱🇹 Lietuvių](Troubleshooting-lt) · [🇮🇹 Italiano](Troubleshooting-it) · [🇵🇹 Português](Troubleshooting-pt) · [🇨🇳 简体中文](Troubleshooting-zh) · [🇵🇱 Polski](Troubleshooting-pl) · [🇭🇷 Hrvatski](Troubleshooting-hr) · [🇸🇮 Slovenščina](Troubleshooting-sl) · [🇳🇴 Norsk bokmål](Troubleshooting-nb) · [🇲🇾 Bahasa Melayu](Troubleshooting-ms) · [🇮🇳 தமிழ்](Troubleshooting-ta)
 
 # Solución de problemas
 
@@ -97,7 +97,7 @@ Docker Desktop en macOS/Windows usa `docker-compose.desktop.yml`. Consulta
 
 **Mi robot no aparece en la lista.**
 Nueve de cada diez veces es la **región equivocada**. Usa **Cerrar sesión** → **Cerrar sesión en este dispositivo** en la cabecera y vuelve a iniciar
-sesión eligiendo **Estados Unidos**, **Europa**, **Sídney**, **Hong Kong** o **Singapur** — la que corresponda a donde se creó tu cuenta
+sesión eligiendo **EE. UU. Este (Ohio) — América**, **Europa (Irlanda)**, **Asia-Pacífico (Sídney)**, **Asia-Pacífico (Hong Kong)** o **Asia-Pacífico (Singapur)** — la que corresponda a donde se creó tu cuenta
 de Lymow.
 
 **Iniciar sesión con Google o con Apple no termina.**
@@ -134,7 +134,7 @@ como el interruptor de la luz aguantan una caída breve en lugar de fallar.
 **La solución:** ejecuta **una** sola instancia del toolkit y cierra la aplicación oficial de Lymow cuando no la estés
 usando activamente.
 
-La cabecera también distingue **«reconectando…»** de una conexión sana en reposo, para que puedas
+La cabecera también distingue **«reconectando con el robot…»** de una conexión sana en reposo, para que puedas
 diferenciar un problema real de una simple calma.
 
 ---
@@ -180,28 +180,26 @@ el robot» con todo lo que la zona usará realmente.
    Cuando esto ocurre no le pasa nada a tu robot ni al Toolkit: **el 4G sigue funcionando** porque
    sale a través de la nube en lugar de cruzar tu propia red.
 
-2c. **Una señal WiFi DÉBIL es un problema distinto.** Si el Toolkit dice *«Señal WiFi demasiado débil para
-   vídeo»* con una lectura igual o inferior a **-75 dBm**, ningún ajuste del router ayudará — la propia WiFi del robot
+2c. **Una señal WiFi DÉBIL es un problema distinto.** Si el Toolkit dice *«WiFi débil (… dBm)»* con una lectura igual o inferior a **-75 dBm**, ningún ajuste del router ayudará — la propia WiFi del robot
    es demasiado débil para transportar un flujo de vídeo desde donde está. Acerca el robot, añade
    un punto de acceso / repetidor cerca del césped, o usa el 4G para la cámara. (La telemetría y los comandos son
    minúsculos y sobreviven a un enlace débil mucho después de que el vídeo se detenga).
-3. **Forzarlo.** El control **Enlace de cámara** (Auto / Wi-Fi / 4G) te deja elegir. Si tu
-   robot solo funciona con datos móviles, pon **4G**. La elección es por cortacésped y la comparten la pestaña
+3. **Forzarlo.** El control **Enlace de cámara** (Auto / WiFi / 4G) te deja elegir. Si tu
+   robot solo funciona con datos móviles, pon **4G**. La elección es por robot y la comparten la pestaña
    Control remoto, la cámara de Resumen y la cuadrícula, en cada dispositivo desde el que inicies sesión.
 3b. **Una imagen rechazada dice por qué.** Cuando el Toolkit no muestra una imagen WiFi, el estado indica el
-   motivo — por ejemplo, que el cortacésped aún no ha informado de su propia dirección y el registro de la nube
-   para él es la dirección de otro cortacésped — y lo reintenta solo en cuanto el cortacésped responde. El
+   motivo — por ejemplo, que el robot aún no ha informado de su propia dirección y el registro de la nube
+   para él es la dirección de otro robot — y lo reintenta solo en cuanto el robot responde. El
    consejo genérico de «misma red / multicast» solo aparece cuando nada respondió en absoluto.
-3c. **«A través del Toolkit» es el relé** (v2.1.8). Fuera de casa, a través de Home Assistant o Nabu Casa, o cuando
+3c. **«WiFi a través del Toolkit» es el relé** (v2.1.8). Fuera de casa, a través de Home Assistant o Nabu Casa, o cuando
    el enlace directo no llegó a formarse, el Toolkit toma la cámara por tu red de casa y te la retransmite.
-   Si el estado dice *«WiFi a través del Toolkit rechazado: …»*, las palabras que siguen son el motivo del propio
-   Toolkit — por ejemplo, que la unidad de datos está llena (el Toolkit indica su espacio libre). Un iPhone que
+   Si se rechaza, el estado muestra el motivo del propio Toolkit — por ejemplo, que la unidad de datos está llena (el Toolkit indica su espacio libre). Un iPhone que
    muestra **«Toca para iniciar la imagen en directo»** significa que el propio teléfono bloqueó la reproducción
    automática (modo de bajo consumo): tócalo. Un PC con Windows, un iPhone o un iPad en una
    página `http://` normal decodifica el relé con el propio decodificador del Toolkit dentro de la página
    *(v2.9)*, a través de la misma conexión que la página — sin ningún puerto adicional que abrir.
 4. **Reintenta una vez por sí solo** en 4G, y luego dice claramente que no pudo arrancar en lugar de
-   quedarse girando para siempre. Un vídeo que se corta a mitad de emisión dice **«conexión perdida»**.
+   quedarse girando para siempre. Un vídeo que se corta a mitad de emisión dice **«Enlace perdido · esperando…»**.
 5. **En macOS o Linux, antes de la v1.44.0, la cámara por WiFi nunca funcionó.** Un componente que
    necesita (ffmpeg) no estaba instalado, así que recurría en silencio al **4G — datos móviles**, en todas las
    sesiones. Actualizar lo arregla — y desde la v1.50.2 ffmpeg ya no se usa en absoluto: la cámara por WiFi funciona con
@@ -232,14 +230,14 @@ vuelves a activar el acceso fuera de casa, comprueba que funciona antes de usarl
 si se está descargando o por qué no puede arrancar. No hay nada que instalar a mano.
 
 Otras dos cosas que conviene comprobar: debes tener **la sesión iniciada en tu cuenta de Lymow** para que se cree el
-enlace, y el interruptor **Acceso fuera de casa** (junto al botón QR) debe estar activado. Todos los detalles en
+enlace, y el interruptor **Acceso remoto** (junto al botón QR) debe estar activado. Todos los detalles en
 **[Acceso remoto y tu móvil](Remote-Access-and-Phone-es)**.
 
 ---
 
-## 🔁 La marca de Acceso fuera de casa alterna sin parar entre Iniciando y El servicio no está en marcha
+## 🔁 La marca de Acceso remoto alterna sin parar entre Iniciando y El servicio no está en marcha
 
-La marca junto al interruptor **Acceso fuera de casa** alterna cada pocos segundos entre ⌛ Iniciando y ❌ El servicio no está en marcha, y sin embargo la dirección mower-xxxx sigue abriéndose en tu móvil.
+La marca junto al interruptor **Acceso remoto** alterna cada pocos segundos entre ⌛ Iniciando y ❌ El servicio no está en marcha, y sin embargo la dirección mower-xxxx sigue abriéndose en tu móvil.
 
 Antes de la **v2.7.0** el relay guardaba una sola clave por cuenta Lymow. Con dos toolkits con sesión en la misma
 cuenta — un complemento de Home Assistant y un PC, o un PC nuevo mientras el viejo sigue en marcha — cada uno echaba al
@@ -319,7 +317,7 @@ cuenta). Si sigue estando claramente mal, merece la pena
 
 **Se pausa constantemente en un mismo punto.** Ese punto te está diciendo algo real — mira
 **[Mapa de calor del enlace y Mapa de calor de precisión](RTK-and-Link-Heat-Maps-es)** ahí. Si el robot realmente se orienta
-bien en ese sitio con su cámara, pon esa zona o pasillo en **Solo con una caída total** o **Nunca pausar
+bien en ese sitio con su cámara, pon esa zona o pasillo en **Solo con caída total (ignorar débil)** o **Nunca pausar
 aquí** (protección de enlace), o dale un límite de precisión más laxo. Configúralo para *ese punto*, no globalmente.
 
 **Se pausa en cuanto empieza un corte, incluso con «Omitir cerca de la estación» configurado.** Corregido en la v1.41. Dos
@@ -329,9 +327,9 @@ tras un reinicio.
 
 **No sale de la estación.** Si la estación está en un garaje, un cobertizo o pegada a la casa, la
 posición y el enlace de radio son malos justo ahí. Sube **Omitir cerca de la estación** — las dos protecciones lo
-tienen, hasta 100 m.
+tienen, hasta 15 m.
 
-**Se pausó segundos después de salir de la base con «Solo GPS» en pantalla, y la app oficial decía Fijo.** Antes de la v2.2.2 la protección de precisión juzgaba solo el indicador de posicionamiento del cortacésped, y ese indicador muestra Solo GPS durante 5 a 30 segundos tras cada salida mientras el receptor RTK sigue en Fijo con precisión centimétrica. Desde la v2.2.2 el veredicto sale de ambas lecturas, así que actualiza. Si sigue pasando, abre los registros RTK: una fila con **Cal. pos.** 1 y **RTK** 2 es ese bache, avalado por el receptor; una fila con **Posición** 0 o 1 y **RTK** 0 es una pérdida real de posición en ese punto.
+**Se pausó segundos después de salir de la base con «Solo GPS» en pantalla, y la app oficial decía Fijo.** Antes de la v2.2.2 la protección de precisión juzgaba solo el indicador de posicionamiento del robot, y ese indicador muestra Solo GPS durante 5 a 30 segundos tras cada salida mientras el receptor RTK sigue en Fijo con precisión centimétrica. Desde la v2.2.2 el veredicto sale de ambas lecturas, así que actualiza. Si sigue pasando, abre los registros RTK: una fila con **Cal. pos.** 1 y **RTK** 2 es ese bache, avalado por el receptor; una fila con **Posición** 0 o 1 y **RTK** 0 es una pérdida real de posición en ese punto.
 
 **He puesto un límite laxo y aun así se pausa.** En versiones anteriores a la v1.39, una lectura muy mala hacía que el
 toolkit evaluara la mayor parte de la propiedad a la vez y aplicara el límite más estricto que encontrara en cualquier sitio, así que un
@@ -341,14 +339,14 @@ con ese punto tenga un ajuste más estricto — el más estricto siempre gana.
 **No se pausa nunca.** Confirma que el interruptor principal de la protección está activado en la ventana ⚙️, y que el toolkit
 está realmente en ejecución — las protecciones solo funcionan mientras lo está.
 
-**Pausas aleatorias, ambas guardias RTK apagadas, nada de la app oficial, Reanudar siempre funciona.** Era
+**Pausas aleatorias, ambas protecciones RTK apagadas, nada de la app oficial, Reanudar siempre funciona.** Era
 la regla de resistencia. El robot informa «atascado: liberándose» cada vez que retrocede y gira para pasar
 algo, y todas las versiones anteriores a v2.2.3 lo pausaban en el instante en que aparecía ese estado — interrumpiendo una
 maniobra que el robot habría terminado solo — y, con la reanudación automática apagada, quedaba en pausa sin
-código de fallo (y por tanto sin notificación de la app). Los puntos con mal RTK lo empeoran: allí el robot se desvía y patina
+código de error (y por tanto sin notificación de la app). Los puntos con mal RTK lo empeoran: allí el robot se desvía y patina
 más. Desde v2.2.3 la regla da primero al robot **30 segundos** para liberarse solo, como hace la app
 oficial. Actualiza y abre el registro de eventos: cada línea **Corte en pausa** (🟡) dice **quién lo pausó**
-— el Toolkit (y qué regla, guardia o botón) o «sin orden del Toolkit», que significa que el
+— el Toolkit (y qué regla, protección o botón) o «NO ordenado por el Toolkit», que significa que el
 robot se pausó solo u otra app lo hizo. Desde v2.8.0, cada inicio (🟢) y cada reanudación (🟣) dicen lo mismo. Esa línea es lo primero que hay que leer ante cualquier pausa
 inesperada.
 
@@ -357,12 +355,12 @@ inesperada.
 Corregido en la v1.41. Salir del control manual antes cancelaba el corte y descartaba su progreso. Ahora
 **pausa** el corte en su lugar, así que pulsas **Reanudar** y continúa.
 
-Desde v2.2.3 esa pausa solo ocurre cuando el robot estaba realmente bajo control remoto. Las acciones de parar, volver a la base y cancelar de Home Assistant también sacan al robot del modo remoto por seguridad, y antes de v2.2.3 ese paso pausaba un robot que simplemente estaba cortando. El registro de eventos dice **Control remoto abandonado — corte en pausa** o **Control remoto abandonado — el corte no se pausó**.
+Desde v2.2.3 esa pausa solo ocurre cuando el robot estaba realmente bajo control remoto. Las acciones de parar, volver a la estación y cancelar de Home Assistant también sacan al robot del modo remoto por seguridad, y antes de v2.2.3 ese paso pausaba un robot que simplemente estaba cortando. El registro de eventos dice **Control remoto abandonado — corte en pausa (no cancelado), pulsa Reanudar** o **Control remoto abandonado — el corte no se pausó**.
 
 **Desde la v2.8.2** solo salir de la **pestaña Control remoto** saca a un robot del control remoto — moverse entre las
 demás pestañas ya no lo hace, así que un robot que alguien está conduciendo desde la aplicación oficial se deja en paz. Un robot que el
 Toolkit puso en control remoto y luego abandonó (la página se cerró, el móvil se bloqueó, la red se cayó)
-sale de él al cabo de un minuto aproximadamente: **Control remoto abandonado — nada lo conducía ni veía su cámara**,
+sale de él al cabo de un minuto aproximadamente: **Control remoto abandonado — nada lo conducía ni veía su cámara (la página que lo controlaba ya no está)**,
 y un corte en curso se pausa, nunca se cancela.
 
 ## 🔒 «La comprobación de actualizaciones ha fallado — certificate verify failed»
@@ -397,8 +395,8 @@ Si el archivo no se puede leer, el Toolkit lo dice en lugar de ignorarlo en sile
 - **Comprueba dónde guardaste.** Nada seleccionado = **todas las zonas**. Con zonas seleccionadas, Guardar pregunta
   **Zonas seleccionadas** (solo esas zonas) o **Todas las zonas** (todas las zonas). Si un ajuste parece "revertirse",
   puede que estés mirando una zona distinta de la que guardaste. Consulta **[Ajustes de corte](Cutting-Settings-Explained-es)**.
-- **Los ajustes por zona se guardan en el robot**, así que se mantienen esté o no el toolkit en
-  ejecución. **Escaneo de configuración del mapa** (Ajustes → Avanzado) lista, para cada zona, lo que guarda por su
+- **Los ajustes por zona se guardan en el robot**, así que se mantienen esté o no el Toolkit en
+  ejecución. **Escanear configuración del mapa (separación entre pasadas, etc.)** (Datos avanzados → Escaneo de campos del firmware) lista, para cada zona, lo que guarda por su
   cuenta y con qué va a cortar.
 - Cada escritura en el mapa se **vuelve a leer y se confirma**. Si no se aplicó, el toolkit te lo dice
   en lugar de proclamar el éxito.
@@ -407,9 +405,9 @@ Si el archivo no se puede leer, el Toolkit lo dice en lugar de ignorarlo en sile
 
 ## 🪟 Windows Defender ha marcado el instalador
 
-El **`.exe`** sin firmar puede provocar un falso positivo (a menudo `Trojan:Script/Wacatac.H!ml`). Es
-una peculiaridad conocida del aprendizaje automático que afecta a los instaladores sin firmar en todo el sector. **Usa el `.msi`**
-— precisamente por eso es el predeterminado. Consulta **[Instalar en Windows](Install-Windows-es)**.
+El antiguo instalador **`.exe`** sin firmar podía provocar un falso positivo (a menudo `Trojan:Script/Wacatac.H!ml`), una
+peculiaridad conocida del aprendizaje automático que afecta a los instaladores sin firmar en todo el sector. El `.exe` ya no se publica: descarga el
+**`.msi`**, que Defender deja en paz. Consulta **[Instalar en Windows](Install-Windows-es)**.
 
 ---
 

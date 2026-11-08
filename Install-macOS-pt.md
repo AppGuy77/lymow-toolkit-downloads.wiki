@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Install-macOS) · [🇳🇱 Nederlands](Install-macOS-nl) · [🇩🇪 Deutsch](Install-macOS-de) · [🇫🇷 Français](Install-macOS-fr) · [🇪🇸 Español](Install-macOS-es) · [🇩🇰 Dansk](Install-macOS-da) · [🇫🇮 Suomi](Install-macOS-fi) · [🇸🇪 Svenska](Install-macOS-sv) · [🇨🇿 Čeština](Install-macOS-cs) · [🇸🇰 Slovenčina](Install-macOS-sk) · [🇭🇺 Magyar](Install-macOS-hu) · [🇪🇪 Eesti](Install-macOS-et) · [🇱🇻 Latviešu](Install-macOS-lv) · [🇱🇹 Lietuvių](Install-macOS-lt) · [🇮🇹 Italiano](Install-macOS-it) · **🇵🇹 Português**
+🌐 [🇬🇧 English](Install-macOS) · [🇳🇱 Nederlands](Install-macOS-nl) · [🇩🇪 Deutsch](Install-macOS-de) · [🇫🇷 Français](Install-macOS-fr) · [🇪🇸 Español](Install-macOS-es) · [🇩🇰 Dansk](Install-macOS-da) · [🇫🇮 Suomi](Install-macOS-fi) · [🇸🇪 Svenska](Install-macOS-sv) · [🇨🇿 Čeština](Install-macOS-cs) · [🇸🇰 Slovenčina](Install-macOS-sk) · [🇭🇺 Magyar](Install-macOS-hu) · [🇪🇪 Eesti](Install-macOS-et) · [🇱🇻 Latviešu](Install-macOS-lv) · [🇱🇹 Lietuvių](Install-macOS-lt) · [🇮🇹 Italiano](Install-macOS-it) · **🇵🇹 Português** · [🇨🇳 简体中文](Install-macOS-zh) · [🇵🇱 Polski](Install-macOS-pl) · [🇭🇷 Hrvatski](Install-macOS-hr) · [🇸🇮 Slovenščina](Install-macOS-sl) · [🇳🇴 Norsk bokmål](Install-macOS-nb) · [🇲🇾 Bahasa Melayu](Install-macOS-ms) · [🇮🇳 தமிழ்](Install-macOS-ta)
 
 # Instalar no macOS
 
@@ -60,9 +60,9 @@ Faça duplo clique em **Lymow Toolkit** na sua Secretária. Abre **http://127.0.
 estiver parado, inicia-o primeiro. Depois siga
 **[Primeira execução e início de sessão](First-Run-and-Sign-In-pt)**.
 
-A partir do seu **iPhone/iPad** no mesmo Wi-Fi, use a ligação `http://<IP-do-seu-Mac>:8787` que o
+A partir do seu **iPhone/iPad** no mesmo Wi-Fi, use a ligação `http://<your-Mac's-IP>:8787` que o
 `install.sh` imprimiu e depois use o QR na aplicação → **Adicionar ao ecrã principal** para o manter como um botão
-de aplicação. (Encontre o IP em  → Definições do Sistema → Wi-Fi → Detalhes.) Se o macOS pedir para permitir
+de aplicação. (Encontre o IP em menu Apple → Definições do Sistema → Wi-Fi → Detalhes.) Se o macOS pedir para permitir
 ligações recebidas, clique em **Permitir**.
 
 ## Parar
@@ -134,7 +134,7 @@ Prefere um contentor? Use antes a transferência **[Docker](Install-Docker-pt)**
 ## Atualizar
 
 A partir da v1.44.0 o Toolkit avisa-o quando sai uma nova versão e pode instalá-la por si —
-**Definições → Atualizações**, ou o ⚠️ no cabeçalho. Para atualizar manualmente, transfira a versão
+o separador **Atualizações**, ou o ⚠️ no cabeçalho. Para atualizar manualmente, transfira a versão
 `lymow-mac` mais recente e execute de novo `sudo bash install.sh`; reutiliza o seu início de sessão e as cópias de segurança.
 Consulte **[Atualizar](Updating-pt)**.
 

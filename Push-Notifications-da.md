@@ -1,8 +1,8 @@
-🌐 [🇬🇧 English](Push-Notifications) · [🇳🇱 Nederlands](Push-Notifications-nl) · [🇩🇪 Deutsch](Push-Notifications-de) · [🇫🇷 Français](Push-Notifications-fr) · [🇪🇸 Español](Push-Notifications-es) · **🇩🇰 Dansk** · [🇫🇮 Suomi](Push-Notifications-fi) · [🇸🇪 Svenska](Push-Notifications-sv) · [🇨🇿 Čeština](Push-Notifications-cs) · [🇸🇰 Slovenčina](Push-Notifications-sk) · [🇭🇺 Magyar](Push-Notifications-hu) · [🇪🇪 Eesti](Push-Notifications-et) · [🇱🇻 Latviešu](Push-Notifications-lv) · [🇱🇹 Lietuvių](Push-Notifications-lt) · [🇮🇹 Italiano](Push-Notifications-it) · [🇵🇹 Português](Push-Notifications-pt)
+🌐 [🇬🇧 English](Push-Notifications) · [🇳🇱 Nederlands](Push-Notifications-nl) · [🇩🇪 Deutsch](Push-Notifications-de) · [🇫🇷 Français](Push-Notifications-fr) · [🇪🇸 Español](Push-Notifications-es) · **🇩🇰 Dansk** · [🇫🇮 Suomi](Push-Notifications-fi) · [🇸🇪 Svenska](Push-Notifications-sv) · [🇨🇿 Čeština](Push-Notifications-cs) · [🇸🇰 Slovenčina](Push-Notifications-sk) · [🇭🇺 Magyar](Push-Notifications-hu) · [🇪🇪 Eesti](Push-Notifications-et) · [🇱🇻 Latviešu](Push-Notifications-lv) · [🇱🇹 Lietuvių](Push-Notifications-lt) · [🇮🇹 Italiano](Push-Notifications-it) · [🇵🇹 Português](Push-Notifications-pt) · [🇨🇳 简体中文](Push-Notifications-zh) · [🇵🇱 Polski](Push-Notifications-pl) · [🇭🇷 Hrvatski](Push-Notifications-hr) · [🇸🇮 Slovenščina](Push-Notifications-sl) · [🇳🇴 Norsk bokmål](Push-Notifications-nb) · [🇲🇾 Bahasa Melayu](Push-Notifications-ms) · [🇮🇳 தமிழ்](Push-Notifications-ta)
 
 # Push-notifikationer 🔔
 
-Notifikationer på din telefons låseskærm — **Job startet**, **Forhaven færdig**, **I ladestationen, lader**,
+Notifikationer på din telefons låseskærm — **Klipning startet**, **Zone fuldført: Forhaven**, **Kører til ladestationen for at lade — job resterer**,
 **Fejl: …** — **uden app at installere og uden Home Assistant**. De går gennem din telefons egen
 browser, og det er gratis. *(v2.7.0)*
 
@@ -15,15 +15,15 @@ konto hos nogen og ingen tredjepartstjeneste fra os imellem.
 Åbn **Indstillinger → Telefonadgang & notifikationer** *på telefonen*, og rul ned til **Push-notifikationer**. Siden tjekker fire ting og viser ✅ eller
 ❌ med, hvad du skal gøre ved hver:
 
-1. **En sikker adresse (https).** Browsere tillader kun push på en https-side, så åbn Toolkittet fra
+1. **Sikker adresse (https).** Browsere tillader kun push på en https-side, så åbn Toolkittet fra
    dets **fjernlink** (adressen `mower-xxxx.lymowtk.cc` — se **[Fjernadgang og din telefon](Remote-Access-and-Phone-da)**),
    ikke hjemmeadressen `http://192.168…`. En VPN ændrer ikke på det: du lander stadig på http.
-2. **Installeret på hjemmeskærmen.** Telefoner skal køre Toolkittet fra dets ikon.
+2. **Åbnet fra startskærmsikonet.** Telefoner skal køre Toolkittet fra dets ikon.
    - **Android:** tryk på **Installer på denne telefon** — ét tryk, og telefonen spørger, om den må installere.
    - **iPhone:** Apple har ingen installationsknap. Tryk på **Vis mig, hvordan jeg tilføjer ikonet** for de to tryk
      (Del ⬆️ → **Føj til hjemmeskærm**), og åbn derefter Toolkittet fra det nye ikon. Kontakten
      låses op af sig selv.
-3. **En browser, der understøtter push.** iPhone kræver iOS 16.4 eller nyere.
+3. **Denne browser understøtter push.** iPhone kræver iOS 16.4 eller nyere.
 4. **Ikke inde i Home Assistant.** Fra add-on'et åbner du fjernlinket i stedet.
 
 Siden viser kun det, der passer til den enhed, du er på: en telefon ser sit eget kort til at slå til og
@@ -56,7 +56,7 @@ frem her, på den kanal, der er slået til, med plæneklipperens navn som titel 
 **én** notifikation: når Lymow sender en besked om noget, sendes Toolkittets egen besked om den samme hændelse ikke
 også. Der er ingen separat kontakt — notifikationer er slået til eller fra.
 
-Til det formål holder Toolkittet din plæneklippers **Lymows notifikationsniveau** på **Alle** (Indstillinger → Telefonadgang &
+Til det formål holder Toolkittet din plæneklippers **Notifikationsniveau** på **Alle** (Indstillinger → Telefonadgang &
 notifikationer → **Lymows egne notifikationer**). Det er den samme indstilling som i den officielle app, så begge altid viser
 den samme værdi, og den er låst dér, fordi Toolkittet også bruger disse beskeder til at vågne op og reagere (se
 **[Avancerede data](Advanced-Data-Tab-da)** → Cloudtrafik). Hvad der når frem til din telefon, vælges stadig under **Hvilke
@@ -81,7 +81,7 @@ notifikationer**.
 ## Fejlfinding
 
 - **Knappen forbliver grå.** Læs ❌-linjen over den: den nævner den ene ting, der skal rettes.
-- **„Notifikationer er blokeret for dette websted“.** Du svarede Tillad ikke én gang. Tillad dem i
+- **„Notifikationer er blokeret for dette websted i browserens indstillinger — tillad dem, og prøv igen“.** Du svarede Tillad ikke én gang. Tillad dem i
   telefonens browserindstillinger for Toolkittets adresse, og kom så tilbage.
 - **En telefon får ikke længere beskeder.** Se på dens række: en besked, der ikke kunne leveres, viser
   årsagen der. Hvis push-tjenesten afviste telefonens abonnement (Apple siger

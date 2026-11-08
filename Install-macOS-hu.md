@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Install-macOS) · [🇳🇱 Nederlands](Install-macOS-nl) · [🇩🇪 Deutsch](Install-macOS-de) · [🇫🇷 Français](Install-macOS-fr) · [🇪🇸 Español](Install-macOS-es) · [🇩🇰 Dansk](Install-macOS-da) · [🇫🇮 Suomi](Install-macOS-fi) · [🇸🇪 Svenska](Install-macOS-sv) · [🇨🇿 Čeština](Install-macOS-cs) · [🇸🇰 Slovenčina](Install-macOS-sk) · **🇭🇺 Magyar** · [🇪🇪 Eesti](Install-macOS-et) · [🇱🇻 Latviešu](Install-macOS-lv) · [🇱🇹 Lietuvių](Install-macOS-lt) · [🇮🇹 Italiano](Install-macOS-it) · [🇵🇹 Português](Install-macOS-pt)
+🌐 [🇬🇧 English](Install-macOS) · [🇳🇱 Nederlands](Install-macOS-nl) · [🇩🇪 Deutsch](Install-macOS-de) · [🇫🇷 Français](Install-macOS-fr) · [🇪🇸 Español](Install-macOS-es) · [🇩🇰 Dansk](Install-macOS-da) · [🇫🇮 Suomi](Install-macOS-fi) · [🇸🇪 Svenska](Install-macOS-sv) · [🇨🇿 Čeština](Install-macOS-cs) · [🇸🇰 Slovenčina](Install-macOS-sk) · **🇭🇺 Magyar** · [🇪🇪 Eesti](Install-macOS-et) · [🇱🇻 Latviešu](Install-macOS-lv) · [🇱🇹 Lietuvių](Install-macOS-lt) · [🇮🇹 Italiano](Install-macOS-it) · [🇵🇹 Português](Install-macOS-pt) · [🇨🇳 简体中文](Install-macOS-zh) · [🇵🇱 Polski](Install-macOS-pl) · [🇭🇷 Hrvatski](Install-macOS-hr) · [🇸🇮 Slovenščina](Install-macOS-sl) · [🇳🇴 Norsk bokmål](Install-macOS-nb) · [🇲🇾 Bahasa Melayu](Install-macOS-ms) · [🇮🇳 தமிழ்](Install-macOS-ta)
 
 # Telepítés macOS-re
 
@@ -59,7 +59,7 @@ Kattintson duplán az Íróasztalon lévő **Lymow Toolkit** ikonra. Megnyitja a
 
 **iPhone-ról/iPadről** ugyanazon a WiFi-n használja az `install.sh` által kiírt `http://<your-Mac's-IP>:8787`
 hivatkozást, majd az alkalmazáson belüli QR → **Hozzáadás a kezdőképernyőhöz** funkcióval tegye ki
-alkalmazásgombként. (Az IP-cím itt található:  → Rendszerbeállítások → Wi-Fi → Részletek.) Ha a macOS
+alkalmazásgombként. (Az IP-cím itt található: Apple menü → Rendszerbeállítások → Wi-Fi → Részletek.) Ha a macOS
 engedélyt kér a bejövő kapcsolatokhoz, kattintson az **Engedélyezés** gombra.
 
 ## Leállítás
@@ -130,7 +130,7 @@ Inkább konténert használna? Használja a **[Docker](Install-Docker-hu)** let�
 ## Frissítés
 
 A v1.44.0 verziótól a Toolkit jelzi, ha új verzió jelent meg, és telepíteni is tudja –
-**Beállítások → Frissítések**, vagy a ⚠️ a fejlécben. Kézi frissítéshez töltse le az újabb `lymow-mac` kiadást,
+a **Frissítések** lapon, vagy a ⚠️ a fejlécben. Kézi frissítéshez töltse le az újabb `lymow-mac` kiadást,
 és futtassa újra a `sudo bash install.sh` parancsot; a bejelentkezést és a mentéseket újrahasználja.
 Lásd: **[Frissítés](Updating-hu)**.
 

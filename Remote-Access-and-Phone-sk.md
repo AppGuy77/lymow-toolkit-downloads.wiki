@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Remote-Access-and-Phone) · [🇳🇱 Nederlands](Remote-Access-and-Phone-nl) · [🇩🇪 Deutsch](Remote-Access-and-Phone-de) · [🇫🇷 Français](Remote-Access-and-Phone-fr) · [🇪🇸 Español](Remote-Access-and-Phone-es) · [🇩🇰 Dansk](Remote-Access-and-Phone-da) · [🇫🇮 Suomi](Remote-Access-and-Phone-fi) · [🇸🇪 Svenska](Remote-Access-and-Phone-sv) · [🇨🇿 Čeština](Remote-Access-and-Phone-cs) · **🇸🇰 Slovenčina** · [🇭🇺 Magyar](Remote-Access-and-Phone-hu) · [🇪🇪 Eesti](Remote-Access-and-Phone-et) · [🇱🇻 Latviešu](Remote-Access-and-Phone-lv) · [🇱🇹 Lietuvių](Remote-Access-and-Phone-lt) · [🇮🇹 Italiano](Remote-Access-and-Phone-it) · [🇵🇹 Português](Remote-Access-and-Phone-pt)
+🌐 [🇬🇧 English](Remote-Access-and-Phone) · [🇳🇱 Nederlands](Remote-Access-and-Phone-nl) · [🇩🇪 Deutsch](Remote-Access-and-Phone-de) · [🇫🇷 Français](Remote-Access-and-Phone-fr) · [🇪🇸 Español](Remote-Access-and-Phone-es) · [🇩🇰 Dansk](Remote-Access-and-Phone-da) · [🇫🇮 Suomi](Remote-Access-and-Phone-fi) · [🇸🇪 Svenska](Remote-Access-and-Phone-sv) · [🇨🇿 Čeština](Remote-Access-and-Phone-cs) · **🇸🇰 Slovenčina** · [🇭🇺 Magyar](Remote-Access-and-Phone-hu) · [🇪🇪 Eesti](Remote-Access-and-Phone-et) · [🇱🇻 Latviešu](Remote-Access-and-Phone-lv) · [🇱🇹 Lietuvių](Remote-Access-and-Phone-lt) · [🇮🇹 Italiano](Remote-Access-and-Phone-it) · [🇵🇹 Português](Remote-Access-and-Phone-pt) · [🇨🇳 简体中文](Remote-Access-and-Phone-zh) · [🇵🇱 Polski](Remote-Access-and-Phone-pl) · [🇭🇷 Hrvatski](Remote-Access-and-Phone-hr) · [🇸🇮 Slovenščina](Remote-Access-and-Phone-sl) · [🇳🇴 Norsk bokmål](Remote-Access-and-Phone-nb) · [🇲🇾 Bahasa Melayu](Remote-Access-and-Phone-ms) · [🇮🇳 தமிழ்](Remote-Access-and-Phone-ta)
 
 # Vzdialený prístup a váš telefón
 
@@ -16,18 +16,18 @@ Zistite adresu počítača, na ktorom beží Toolkit:
 | OS | Ako |
 |---|---|
 | Windows | `ipconfig` v PowerShell → **IPv4 Address** |
-| macOS |  → System Settings → Wi-Fi → Details |
+| macOS | ponuka Apple → Nastavenia systému → Wi-Fi → Podrobnosti |
 | Linux | `hostname -I` alebo `ip addr` |
 | Home Assistant | IP adresa vášho počítača s Home Assistant |
 
 Potom v telefóne (rovnaká Wi-Fi): `http://<that-IP>:8787`.
 
-Ak sa nepripojí, takmer vždy je na vine **brána firewall** na hostiteľovi — pozri
+Ak sa nepripojí, takmer vždy je na vine **brána firewall** na hostiteľovi — pozrite
 **[Riešenie problémov](Troubleshooting-sk)**.
 
 ## Mimo domova — trvalý odkaz
 
-V **[Nastaveniach](Settings-Tab-sk)** → telefón a vzdialený prístup vám Toolkit poskytne odkaz, ktorý
+V **[Nastaveniach](Settings-Tab-sk)** → Prístup z telefónu a upozornenia vám Toolkit poskytne odkaz, ktorý
 funguje odkiaľkoľvek cez internet.
 
 - **Trvalý.** Adresa **zostáva rovnaká** aj po reštarte kosačky alebo Toolkitu. (V
@@ -84,7 +84,7 @@ internetom a strojom s nožmi.
   odkaz nezapínajte. Ak vám vyhovuje VPN do vašej domácej siete, je to zo všetkého
   najbezpečnejšia možnosť.
 - **Vypnite ho, keď ho nepotrebujete.** Použite prepínač **Prístup mimo domova** vedľa tlačidla
-  QR (pozri [vyššie](#turning-away-from-home-access-off)) — vypnutie tunel úplne
+  QR (pozrite [vyššie](#vypnutie-prístupu-mimo-domova)) — vypnutie tunel úplne
   vypne a cez VPN sa dnu aj tak dostanete.
 - **Nesprávne heslá majú obmedzenú frekvenciu.** Päť neúspešných prihlásení uzamkne dané zariadenie na 15
   minút. Je to na jednotlivé zariadenie, takže niekto, kto háda pri vašom odkaze mimo domova, nedokáže uzamknúť *vás*.
@@ -161,6 +161,6 @@ Skontrolujte, či Toolkit stále beží a či má počítač internet. Ak vám v
 odkaz sa po jeho obnovení nadviaže sám.
 
 **Radšej by som to vôbec nepoužíval.**
-Pozri „Vypnutie" vyššie — prístup cez LAN aj naďalej funguje bez problémov.
+Pozrite „Vypnutie" vyššie — prístup cez LAN aj naďalej funguje bez problémov.
 
 Viac v **[Riešení problémov](Troubleshooting-sk)**.

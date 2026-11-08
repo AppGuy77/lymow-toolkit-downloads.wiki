@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](First-Run-and-Sign-In) · [🇳🇱 Nederlands](First-Run-and-Sign-In-nl) · [🇩🇪 Deutsch](First-Run-and-Sign-In-de) · [🇫🇷 Français](First-Run-and-Sign-In-fr) · [🇪🇸 Español](First-Run-and-Sign-In-es) · [🇩🇰 Dansk](First-Run-and-Sign-In-da) · [🇫🇮 Suomi](First-Run-and-Sign-In-fi) · **🇸🇪 Svenska** · [🇨🇿 Čeština](First-Run-and-Sign-In-cs) · [🇸🇰 Slovenčina](First-Run-and-Sign-In-sk) · [🇭🇺 Magyar](First-Run-and-Sign-In-hu) · [🇪🇪 Eesti](First-Run-and-Sign-In-et) · [🇱🇻 Latviešu](First-Run-and-Sign-In-lv) · [🇱🇹 Lietuvių](First-Run-and-Sign-In-lt) · [🇮🇹 Italiano](First-Run-and-Sign-In-it) · [🇵🇹 Português](First-Run-and-Sign-In-pt)
+🌐 [🇬🇧 English](First-Run-and-Sign-In) · [🇳🇱 Nederlands](First-Run-and-Sign-In-nl) · [🇩🇪 Deutsch](First-Run-and-Sign-In-de) · [🇫🇷 Français](First-Run-and-Sign-In-fr) · [🇪🇸 Español](First-Run-and-Sign-In-es) · [🇩🇰 Dansk](First-Run-and-Sign-In-da) · [🇫🇮 Suomi](First-Run-and-Sign-In-fi) · **🇸🇪 Svenska** · [🇨🇿 Čeština](First-Run-and-Sign-In-cs) · [🇸🇰 Slovenčina](First-Run-and-Sign-In-sk) · [🇭🇺 Magyar](First-Run-and-Sign-In-hu) · [🇪🇪 Eesti](First-Run-and-Sign-In-et) · [🇱🇻 Latviešu](First-Run-and-Sign-In-lv) · [🇱🇹 Lietuvių](First-Run-and-Sign-In-lt) · [🇮🇹 Italiano](First-Run-and-Sign-In-it) · [🇵🇹 Português](First-Run-and-Sign-In-pt) · [🇨🇳 简体中文](First-Run-and-Sign-In-zh) · [🇵🇱 Polski](First-Run-and-Sign-In-pl) · [🇭🇷 Hrvatski](First-Run-and-Sign-In-hr) · [🇸🇮 Slovenščina](First-Run-and-Sign-In-sl) · [🇳🇴 Norsk bokmål](First-Run-and-Sign-In-nb) · [🇲🇾 Bahasa Melayu](First-Run-and-Sign-In-ms) · [🇮🇳 தமிழ்](First-Run-and-Sign-In-ta)
 
 # Första start och inloggning
 
@@ -20,7 +20,7 @@ Det finns **två separata inloggningar**, och att blanda ihop dem är den vanlig
 Från en telefon eller en annan dator använder du `http://<den-datorns-IP>:8787`.
 
 *(v2.9)* Om ett annat program redan använder 8787 tar Toolkit nästa lediga port (8788, 8789, sedan 8792–8799) och
-behåller den från och med då; genvägarna, ikonen i systemfältet, telefonens QR-kod och **Inställningar → Fjärråtkomst** visar den verkliga
+behåller den från och med då; genvägarna, ikonen i systemfältet, telefonens QR-kod och **Inställningar → Telefonåtkomst & aviseringar** visar den verkliga
 länken.
 
 ## Steg 2 — Ange ditt lösenord för instrumentpanelen
@@ -39,11 +39,11 @@ Du förblir inloggad i den webbläsaren efteråt; du behöver inte skriva det he
 
 Välj din **region** och logga in. Regionen måste stämma med den som ditt Lymow-konto skapades i:
 
-- **US**
-- **Europa**
-- **Sydney**
-- **Hong Kong**
-- **Singapore**
+- **USA, östra (Ohio) — Amerika**
+- **Europa (Irland)**
+- **Asien och Stillahavsområdet (Sydney)**
+- **Asien och Stillahavsområdet (Hongkong)**
+- **Asien och Stillahavsområdet (Singapore)**
 
 > **Klipparen dyker inte upp?** Nio gånger av tio är det fel region. Använd **Logga ut** →
 > **Logga ut från den här enheten** i sidhuvudet och logga in igen med en annan.

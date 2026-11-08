@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Cutting-Settings-Explained) · [🇳🇱 Nederlands](Cutting-Settings-Explained-nl) · [🇩🇪 Deutsch](Cutting-Settings-Explained-de) · [🇫🇷 Français](Cutting-Settings-Explained-fr) · [🇪🇸 Español](Cutting-Settings-Explained-es) · **🇩🇰 Dansk** · [🇫🇮 Suomi](Cutting-Settings-Explained-fi) · [🇸🇪 Svenska](Cutting-Settings-Explained-sv) · [🇨🇿 Čeština](Cutting-Settings-Explained-cs) · [🇸🇰 Slovenčina](Cutting-Settings-Explained-sk) · [🇭🇺 Magyar](Cutting-Settings-Explained-hu) · [🇪🇪 Eesti](Cutting-Settings-Explained-et) · [🇱🇻 Latviešu](Cutting-Settings-Explained-lv) · [🇱🇹 Lietuvių](Cutting-Settings-Explained-lt) · [🇮🇹 Italiano](Cutting-Settings-Explained-it) · [🇵🇹 Português](Cutting-Settings-Explained-pt)
+🌐 [🇬🇧 English](Cutting-Settings-Explained) · [🇳🇱 Nederlands](Cutting-Settings-Explained-nl) · [🇩🇪 Deutsch](Cutting-Settings-Explained-de) · [🇫🇷 Français](Cutting-Settings-Explained-fr) · [🇪🇸 Español](Cutting-Settings-Explained-es) · **🇩🇰 Dansk** · [🇫🇮 Suomi](Cutting-Settings-Explained-fi) · [🇸🇪 Svenska](Cutting-Settings-Explained-sv) · [🇨🇿 Čeština](Cutting-Settings-Explained-cs) · [🇸🇰 Slovenčina](Cutting-Settings-Explained-sk) · [🇭🇺 Magyar](Cutting-Settings-Explained-hu) · [🇪🇪 Eesti](Cutting-Settings-Explained-et) · [🇱🇻 Latviešu](Cutting-Settings-Explained-lv) · [🇱🇹 Lietuvių](Cutting-Settings-Explained-lt) · [🇮🇹 Italiano](Cutting-Settings-Explained-it) · [🇵🇹 Português](Cutting-Settings-Explained-pt) · [🇨🇳 简体中文](Cutting-Settings-Explained-zh) · [🇵🇱 Polski](Cutting-Settings-Explained-pl) · [🇭🇷 Hrvatski](Cutting-Settings-Explained-hr) · [🇸🇮 Slovenščina](Cutting-Settings-Explained-sl) · [🇳🇴 Norsk bokmål](Cutting-Settings-Explained-nb) · [🇲🇾 Bahasa Melayu](Cutting-Settings-Explained-ms) · [🇮🇳 தமிழ்](Cutting-Settings-Explained-ta)
 
 # Klippeindstillinger forklaret
 
@@ -64,10 +64,10 @@ Zoner med forskellige indstillinger **klippes sammen i én kørsel** — hver zo
 på plæneklipperen, så kørslen ikke skal deles op.
 
 Zonevise indstillinger ✅ **gemmes på plæneklipperen**: baneafstand, mønster, krydsvinkel, klippe-
-rækkefølge, kantrunder og -retning, runder langs forbudte zoner, forhindringsregistrering, kantfølgning, ydre
-afladning, klippehøjde, klippehastighed og knivhastighed gemmes alle til den zone, du valgte. Zoner, du
-ikke har tilpasset, følger dine globale indstillinger og ændres med dem. **Kortkonfigurationsscanning**
-(Indstillinger → Avanceret) viser for hver zone, hvad den selv gemmer, og hvad den vil klippe med.
+rækkefølge, kantrunder og -retning, runder langs forbudte zoner, forhindringsregistrering, kantfølgning, udkast
+udad, klippehøjde, klippehastighed og knivhastighed gemmes alle til den zone, du valgte. Zoner, du
+ikke har tilpasset, følger dine globale indstillinger og ændres med dem. **Scan kortkonfiguration (baneafstand osv.)**
+(Avancerede data → Scanning af firmwarefelter) viser for hver zone, hvad den selv gemmer, og hvad den vil klippe med.
 
 ---
 
@@ -83,8 +83,8 @@ din næste klipning.
 | **Baneafstand** | **25 / 30 / 35 cm** — de værdier, plæneklipperen accepterer. |
 | **Knivhastighed** | **Eco · Standard · Power · Turbo**, vist som fire knapper med din indstilling fremhævet *(v1.47.1)* — se nedenfor. |
 
-**Kanalkørsel** ligger nederst i panelet under sin egen overskrift: **klippehøjde i kanal**,
-**forhindringsregistrering i kanal** (standard **Smart**) og **hæv omnihjulene**. Disse konfigurerer
+**Kanalkørsel** ligger nederst i panelet under sin egen overskrift: **Klippedækhøjde i kanaler**,
+**Forhindringsregistrering i kanaler** (standard **Smart**) og **Hæv omnihjulene i kanaler**. Disse konfigurerer
 selve kanalerne, så de gælder for hele maskinen — de gælder, uanset om du har zoner
 valgt eller ej. De gemmes af Toolkit og **anvendes igen ved hver klipnings start**, så de kan ikke
 stille og roligt falde tilbage til plæneklipperens standardværdier.
@@ -122,16 +122,16 @@ Disse skrives ind i selve kortet, på samme omhyggelige måde som den officielle
 | **Klippevinkel** | **Optimeret** eller en fast vinkel 0–180° — også med krydsklipning slået til (v2.12.0) |
 | **Krydsvinkel** | Den krydsende vinkel, Skakbræt bruger, i forhold til den første omgang |
 | **Farve på krydsklipning** | Den farve, kortet tegner den krydsende omgang med (v1.47) |
-| **Gennemsigtighed for krydsklipning** | Hvor gennemsigtig den farve er, så du kan sammenligne de to omgange (v1.47) |
+| **Farveopacitet** | Hvor gennemsigtig den farve er (20–100%), så du kan sammenligne de to omgange (v1.47) |
 | **Baneafstand** | **25 / 30 / 35 cm** (de værdier, plæneklipperen accepterer) |
 | **Klipperækkefølge** | **Midten først**, **Kanten først** eller **Kun midten** |
 | **Kantrunder** | Antal kantrunder |
 | **Kantretning** | **Med uret**, **Mod uret** eller **Tilfældig** |
 | **Runder langs forbudte zoner** | Runder omkring forbudte områder |
-| **Undvig forhindringer** | Til/fra |
-| **Forhindringsregistrering på kanten** | Til/fra |
-| **Kantfølgning** | **Præcis** eller **Forskydning** |
-| **Ydre afladning** | Til/fra |
+| **Undvig forhindringer** | **Ingen**, **Kun berøring**, **Smart** eller **Smart (undvig ukrudt under kørsel)** |
+| **Forhindringsregistrering på kanten** | **Ingen**, **Kun berøring** eller **Smart** |
+| **Præcis kantfølgning** | Til/fra |
+| **Slå udkast udad fra** | Til/fra |
 
 **Hver eneste af disse bekræftes på plæneklipperen, efter den er skrevet** — inklusive indstillinger sat til
 deres „fra“- eller nulværdi. Det betyder noget: de blev tidligere stille og roligt droppet på vej til
@@ -145,7 +145,7 @@ rigtigt anvendt. Hvis en skrivning ikke bekræftes, siger Toolkit det til dig i 
 | Mønster | Hvad det gør |
 |---|---|
 | **Zigzag** | Den almindelige frem-og-tilbage. |
-| **Skakbræt** | Krydsklipning / skakbræt — to krydsende omgange, i din valgte krydsvinkel. |
+| **Skakbræt (krydsklipning)** | Krydsklipning / skakbræt — to krydsende omgange, i din valgte krydsvinkel. |
 | **Adaptiv zigzag** | Zigzag, der tilpasser sig zonens form. |
 
 Skakbrætmønstret sendes med den præcise kombination af indstillinger, plæneklipperen skal bruge for at lægge
@@ -161,9 +161,9 @@ Den krydsende omgang tegnes nu i **sin egen farve** — orange som standard — 
 Steder, den endnu ikke har nået, vises stadig som klippet nedenunder, så et sprunget stykke er tydeligt, mens det
 stadig er værd at gøre noget ved.
 
-Både farven og **hvor gennemsigtig den er** ligger lige ved siden af afkrydsningsfeltet **Krydsklipning**, både her og
+Både farven og **Farveopacitet** (hvor gennemsigtig den er) ligger lige ved siden af afkrydsningsfeltet **Krydsklipning**, både her og
 i panelet for flere omgange. Det er én indstilling: ændr den ét sted, og det andet følger med. Skru
-gennemsigtigheden ned for at se den første omgang gennem den anden og sammenligne dem.
+**Farveopacitet** ned for at se den første omgang gennem den anden og sammenligne dem.
 
 Begge farver bliver på kortet efter klipningen — gennem en fuldført klipning, en annulleret og en tur
 tilbage til ladestationen. Når du starter en ny klipning, ryddes farven **kun for de zoner, den klipning faktisk klipper**;
@@ -198,7 +198,7 @@ på 2". Dine normale indstillinger sættes automatisk tilbage, når kørslen slu
 **Zoner større end én opladning virker.** Løber batteriet tør midt i en omgang, kører plæneklipperen til ladestationen,
 lader op og afslutter selv den omgang (dens Genoplad og genoptag-adfærd) — kørslen holdes,
 og den næste omgang sendes først, når den aktuelle omgang reelt slutter. Oversigten viser
-„Omgang 1 af 2 på hold — lader op“, mens den venter. Er Genoplad og genoptag slået fra på plæneklipperen,
+„Flere omgange · Omgang 1/2 på hold“, mens den venter. Er Genoplad og genoptag slået fra på plæneklipperen,
 venter kørslen ved ladestationen, indtil du selv genoptager den uafsluttede omgang.
 
 **Forstyr ikke-tiderne virker også** *(v2.13)*. Begynder de midt i en kørsel, parkerer plæneklipperen imens med klipningen
@@ -220,7 +220,7 @@ Krydsvinklen indstilles også lige der. Siden v2.12.0 beholder en krydsklipnings
 valgte (Optimeret eller din egen) — krydsvinklen er i forhold til den første omgang, sådan som den officielle app
 3.0.10 gør det. Dit normale mønster gendannes, når kørslen slutter.
 
-**Klippevinkel for almindelige omgange** lader de omgange, der ikke krydser, bruge en fast vinkel, selv mens du
+**Klippevinkel** lader de omgange, der ikke krydser, bruge en fast vinkel, selv mens du
 krydsklipper, og **Klip hver omgang i en anden vinkel** spreder omgangene ud *fra* din vinkel (ikke
 fra 0°). Det felt er kun utilgængeligt, når der ikke er noget at dreje fra — en Optimeret vinkel uden
 nogen krydsklipningsomgang.
@@ -263,11 +263,11 @@ Vælg den anden zone → sæt dine normale indstillinger → Gem → **Valgte zo
 sine egne indstillinger.
 
 **„Den skalperer nær kanten.“**
-Prøv **Kantfølgning: Forskydning** og færre kantrunder, og tjek klippehøjden i netop den
+Prøv at slå **Præcis kantfølgning** fra og færre kantrunder, og tjek klippehøjden i netop den
 zone.
 
 **„Skakbrætlooket vises ikke.“**
-Mønster = **Skakbræt**, og sæt en **krydsvinkel**, der er tydeligt forskellig fra hovedklippe-
+**Klippemønster** = **Skakbræt (krydsklipning)**, og sæt en **krydsvinkel**, der er tydeligt forskellig fra hovedklippe-
 vinklen (45–90° imellem ser bedst ud).
 
 

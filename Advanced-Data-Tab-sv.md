@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Advanced-Data-Tab) · [🇳🇱 Nederlands](Advanced-Data-Tab-nl) · [🇩🇪 Deutsch](Advanced-Data-Tab-de) · [🇫🇷 Français](Advanced-Data-Tab-fr) · [🇪🇸 Español](Advanced-Data-Tab-es) · [🇩🇰 Dansk](Advanced-Data-Tab-da) · [🇫🇮 Suomi](Advanced-Data-Tab-fi) · **🇸🇪 Svenska** · [🇨🇿 Čeština](Advanced-Data-Tab-cs) · [🇸🇰 Slovenčina](Advanced-Data-Tab-sk) · [🇭🇺 Magyar](Advanced-Data-Tab-hu) · [🇪🇪 Eesti](Advanced-Data-Tab-et) · [🇱🇻 Latviešu](Advanced-Data-Tab-lv) · [🇱🇹 Lietuvių](Advanced-Data-Tab-lt) · [🇮🇹 Italiano](Advanced-Data-Tab-it) · [🇵🇹 Português](Advanced-Data-Tab-pt)
+🌐 [🇬🇧 English](Advanced-Data-Tab) · [🇳🇱 Nederlands](Advanced-Data-Tab-nl) · [🇩🇪 Deutsch](Advanced-Data-Tab-de) · [🇫🇷 Français](Advanced-Data-Tab-fr) · [🇪🇸 Español](Advanced-Data-Tab-es) · [🇩🇰 Dansk](Advanced-Data-Tab-da) · [🇫🇮 Suomi](Advanced-Data-Tab-fi) · **🇸🇪 Svenska** · [🇨🇿 Čeština](Advanced-Data-Tab-cs) · [🇸🇰 Slovenčina](Advanced-Data-Tab-sk) · [🇭🇺 Magyar](Advanced-Data-Tab-hu) · [🇪🇪 Eesti](Advanced-Data-Tab-et) · [🇱🇻 Latviešu](Advanced-Data-Tab-lv) · [🇱🇹 Lietuvių](Advanced-Data-Tab-lt) · [🇮🇹 Italiano](Advanced-Data-Tab-it) · [🇵🇹 Português](Advanced-Data-Tab-pt) · [🇨🇳 简体中文](Advanced-Data-Tab-zh) · [🇵🇱 Polski](Advanced-Data-Tab-pl) · [🇭🇷 Hrvatski](Advanced-Data-Tab-hr) · [🇸🇮 Slovenščina](Advanced-Data-Tab-sl) · [🇳🇴 Norsk bokmål](Advanced-Data-Tab-nb) · [🇲🇾 Bahasa Melayu](Advanced-Data-Tab-ms) · [🇮🇳 தமிழ்](Advanced-Data-Tab-ta)
 
 # 📜 Fliken Avancerade data
 
@@ -10,11 +10,11 @@ en bra felrapport.
 
 Dina slutförda klippningar och de löpande totalsummorna: klippt yta, nedlagd tid, slutförda klippningar.
 
-**Ladda ner den.** Avsnittet Klipphistorik har ett **Exportintervall** — I dag, Denna vecka, Senaste 30 dagarna, Alla eller ett anpassat från/till — med **📋 Copy · ⬇ CSV · ⬇ TXT**. Filen är indelad i tre delar: dina **löpande totalsummor**, **varje klippning** i intervallet (datum, zoner, yta, %, tid och förbrukat batteri) och en **uppdelning per zon**. Inställningarna per zon är dina **nuvarande** kartinställningar, eftersom klipparen lagrar vilka zoner varje klippning klippte och dess yta/tid/%, men inte de inställningar den använde vid tillfället. En stor **Alla**-export läser hela molnhistoriken, så den kan ta en stund — knapparna visar en spinner och förblir inaktiverade tills filen är klar, så en tryckning räcker.
+**Ladda ner den.** Avsnittet Klipphistorik har ett **Exportperiod** — I dag, Denna vecka, Senaste 30 dagarna, Alla eller ett anpassat från/till — med **📋 Copy · ⬇ CSV · ⬇ TXT**. Filen är indelad i tre delar: dina **löpande totalsummor**, **varje klippning** i perioden (datum, zoner, yta, %, tid och förbrukat batteri) och en **uppdelning per zon**. Inställningarna per zon är dina **nuvarande** kartinställningar, eftersom klipparen lagrar vilka zoner varje klippning klippte och dess yta/tid/%, men inte de inställningar den använde vid tillfället. En stor **Alla**-export läser hela molnhistoriken, så den kan ta en stund — knapparna visar en spinner och förblir inaktiverade tills filen är klar, så en tryckning räcker.
 
 ## Livediagnostik 🧰
 
-- **Motor och kniv** — drivnings- och knivproblem som klipparen rapporterar, på vanlig svenska:
+- **Motor- och knivstatus** — drivnings- och knivproblem som klipparen rapporterar, på vanlig svenska:
   överhettning, stopp/motstånd, överström, fastkörd, lyft/lutning. Motortemperatur och strömförbrukning
   finns också här; hög ström betyder att motorn kämpar mot något.
 - **Toolkit-datorn** — ledigt utrymme på enheten där Toolkits data ligger, live. Blir röd under 2 GB: på Home
@@ -22,10 +22,10 @@ Dina slutförda klippningar och de löpande totalsummorna: klippt yta, nedlagd t
   öppnas även när Home Assistants egen Lagring-sida inte gör det.
   Den säger också när disken är **skrivskyddad** (det gör Linux efter ett diskfel — disken kan vara på väg att gå
   sönder): då kan inget sparas, och kommandon till klipparen skickas ändå men rapporterar att ingen säkerhetskopia sparades.
-- **RTK / GPS** — fixkvalitet (Ingen fix / Flytande / RTK fast) som Toolkitens utslag från robotens positioneringsflagga och RTK-mottagarens egen färska avläsning (en notering säger vilken som avgjorde när de inte stämmer överens), horisontell precision i meter, följda satelliter per band, signal-brus-förhållande och åldern på korrektionsdata från basen (lägre är färskare och bättre).
+- **RTK / GPS** — fixkvalitet (Ingen fix / Flytande / RTK fast) som Toolkits utslag från klipparens positioneringsflagga och RTK-mottagarens egen färska avläsning (en notering säger vilken som avgjorde när de inte stämmer överens), horisontell precision i meter, följda satelliter per band, signal-brus-förhållande och åldern på korrektionsdata från basen (lägre är färskare och bättre).
 - **Nätverk / mobildata** — vilken länk klipparen använder, Wi-Fi-namn och signal, LTE-signal, SIM-
   status.
-- **”Allt”** — varje värde klipparen skickar, i råformat. Användbart när någon ber dig kontrollera
+- **Allt (alla avkodade fält)** — varje värde klipparen skickar, i råformat. Användbart när någon ber dig kontrollera
   något specifikt.
 
 Håll muspekaren över **?** bredvid ett värde för en förklaring på vanlig svenska av vad det betyder.
@@ -112,10 +112,8 @@ En daterad historik över allt som spelade roll:
   🟢 startad, 🟡 pausad, 🟣 återupptagen.
 - Varje **säkerhetspaus, automatisk återupptagning och nytt försök** — med platsen och avläsningarna som
   utlöste den.
-- Varje **fel och varning klipparen rapporterar, översatt till vanlig svenska** — ”Blade
-  Over-Current”, ”Mower Stuck”, ”Weak RTK Signal” och så vidare.
-- **Anslutningshändelser** — tappade länkar, återanslutningar och kontokonflikter (”en annan app
-  använder det här kontot”).
+- Varje **fel och varning klipparen rapporterar, översatt till vanlig svenska** — ”Överström i kniv”, ”Klippare fastkörd”, ”Svag RTK-signal” och så vidare.
+- **Anslutningshändelser** — tappade länkar, återanslutningar och kontokonflikter (”En annan app använder anslutningen för det här Lymow-kontot”).
 - **Byten av RTK-bas**, med de sista 4 tecknen i varje serienummer och vem som bytte den.
 - *(v2.8.1)* **📤 Skickat till klipparen** — varje kommando som Toolkit skickar, med vad som skickade det, så att
   ”inte begärt av Toolkit” kan kontrolleras mot listan. Varje ändring i vad klipparen gör registreras nu när den
@@ -123,7 +121,7 @@ En daterad historik över allt som spelade roll:
   Toolkit, en klippning som klipparens eget schema startade namnges varje gång, och en start som klipparen
   meddelar en stund senare får en uppföljningsrad.
 - *(v2.8.1)* Raderna **Lymows egna meddelanden** (📲 ”Klippningen har startat…”), **Varningar och fel sparade** och **Avbryt
-  klippningar som Toolkit inte startade: på/av**, samt raderna **😴 Frånkopplad / ⏰ Återansluten** med orsaken.
+  klippningar som Toolkit inte startade: på/av**, samt raderna **😴 Frånkopplad från molnet tills det behövs / ⏰ Återansluten till molnet** med orsaken.
 
 Varje rad har både sitt **datum** och sitt klockslag.
 
@@ -151,7 +149,7 @@ För att spåra problem med LoRa-radion eller GPS-navigeringen.
   förut visade loggen hur ofta *Toolkit* frågade snarare än hur ofta *din klippare*
   rapporterade, så en klippare som rapporterade snabbt såg likadan ut som en som rapporterade långsamt. **Den använder
   märkbart mer data medan den är påslagen — stäng av den när du är klar med inspelningen.**
-- Sortera den, filtrera på GPS eller LoRa, **📋 kopiera** den eller **exportera till CSV eller TXT** — nedladdningen motsvarar
+- Sortera den, filtrera på GNSS eller LoRa, **📋 kopiera** den eller **exportera till CSV eller TXT** — nedladdningen motsvarar
   den flik du står på.
 - Varje rad börjar med **Klippare** — vilken maskin som producerade den, så att loggar från flera maskiner går
   att skilja åt — följt av **Status**: vad den klipparen gjorde i det ögonblicket (Klipper, Pausad,
@@ -159,7 +157,7 @@ För att spåra problem med LoRa-radion eller GPS-navigeringen.
   svag fix medan klipparen står på laddstationen under takfoten är normalt; samma siffror under
   **Klipper** är felet du jagar. Båda kolumnerna finns även i CSV- och TXT-nedladdningarna, med
   statusen utskriven i ord.
-- Sedan provtidpunkten och avläsningarna: fixkvalitet som robotens egen flagga (**Fixkval.**) och som Toolkitens utslag (**Fix** — flaggan höjd av en färsk avläsning från RTK-mottagaren, värdet som precisionsskyddet bedömer) sida vid sida, precision, korrektionsålder, LoRa-genomströmning per kanal, basstatus och felfrekvens, **satelliter totalt och antal per band (L1/L2/L5)**, **signal-brus-förhållande per band**, **radiostörning (CW)** och **mottagarförstärkning (PAG)** per kanal, samt position.
+- Sedan provtidpunkten och avläsningarna: fixkvalitet som klipparens egen flagga (**Fixkval.**) och som Toolkits utslag (**Fix** — flaggan höjd av en färsk avläsning från RTK-mottagaren, värdet som precisionsskyddet bedömer) sida vid sida, precision, korrektionsålder, LoRa-genomströmning per kanal, basstatus och felfrekvens, **satelliter totalt och antal per band (L1/L2/L5)**, **signal-brus-förhållande per band**, **radiostörning (CW)** och **mottagarförstärkning (PAG)** per kanal, samt position.
 - Loggar du spelade in **före v1.41.1** visar också båda kolumnerna — statusen registrerades alltid,
   den visades bara inte. Inget behöver spelas in på nytt.
 

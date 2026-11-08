@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Uninstalling) · [🇳🇱 Nederlands](Uninstalling-nl) · [🇩🇪 Deutsch](Uninstalling-de) · [🇫🇷 Français](Uninstalling-fr) · [🇪🇸 Español](Uninstalling-es) · [🇩🇰 Dansk](Uninstalling-da) · [🇫🇮 Suomi](Uninstalling-fi) · [🇸🇪 Svenska](Uninstalling-sv) · [🇨🇿 Čeština](Uninstalling-cs) · **🇸🇰 Slovenčina** · [🇭🇺 Magyar](Uninstalling-hu) · [🇪🇪 Eesti](Uninstalling-et) · [🇱🇻 Latviešu](Uninstalling-lv) · [🇱🇹 Lietuvių](Uninstalling-lt) · [🇮🇹 Italiano](Uninstalling-it) · [🇵🇹 Português](Uninstalling-pt)
+🌐 [🇬🇧 English](Uninstalling) · [🇳🇱 Nederlands](Uninstalling-nl) · [🇩🇪 Deutsch](Uninstalling-de) · [🇫🇷 Français](Uninstalling-fr) · [🇪🇸 Español](Uninstalling-es) · [🇩🇰 Dansk](Uninstalling-da) · [🇫🇮 Suomi](Uninstalling-fi) · [🇸🇪 Svenska](Uninstalling-sv) · [🇨🇿 Čeština](Uninstalling-cs) · **🇸🇰 Slovenčina** · [🇭🇺 Magyar](Uninstalling-hu) · [🇪🇪 Eesti](Uninstalling-et) · [🇱🇻 Latviešu](Uninstalling-lv) · [🇱🇹 Lietuvių](Uninstalling-lt) · [🇮🇹 Italiano](Uninstalling-it) · [🇵🇹 Português](Uninstalling-pt) · [🇨🇳 简体中文](Uninstalling-zh) · [🇵🇱 Polski](Uninstalling-pl) · [🇭🇷 Hrvatski](Uninstalling-hr) · [🇸🇮 Slovenščina](Uninstalling-sl) · [🇳🇴 Norsk bokmål](Uninstalling-nb) · [🇲🇾 Bahasa Melayu](Uninstalling-ms) · [🇮🇳 தமிழ்](Uninstalling-ta)
 
 # Odinštalovanie
 
@@ -91,6 +91,6 @@ odstráňte `https://github.com/AppGuy77/lymow-toolkit-downloads`.
 ## Najprv si spravte zálohu
 
 Ak je čo i len malá šanca, že sa vrátite, oplatí sa uložiť si vaše **zálohy máp**. V
-**[Nastaveniach](Settings-Tab-sk)** → Mapy použite **Zálohovať aktuálnu mapu** a uložte pre každú mapu bod
+**[Nastaveniach](Settings-Tab-sk)** → Mapy použite **Zálohovať pripojenú kosačku** a uložte pre každú mapu bod
 obnovy v cloude, skôr než čokoľvek vymažete — zostávajú na vašom účte a možno ich obnoviť neskôr, aj do
-novej inštalácie. Pozri **[Mapy, zóny a zálohy](Maps-Zones-and-Backups-sk)**.
+novej inštalácie. Pozrite **[Mapy, zóny a zálohy](Maps-Zones-and-Backups-sk)**.

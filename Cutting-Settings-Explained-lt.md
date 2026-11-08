@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Cutting-Settings-Explained) · [🇳🇱 Nederlands](Cutting-Settings-Explained-nl) · [🇩🇪 Deutsch](Cutting-Settings-Explained-de) · [🇫🇷 Français](Cutting-Settings-Explained-fr) · [🇪🇸 Español](Cutting-Settings-Explained-es) · [🇩🇰 Dansk](Cutting-Settings-Explained-da) · [🇫🇮 Suomi](Cutting-Settings-Explained-fi) · [🇸🇪 Svenska](Cutting-Settings-Explained-sv) · [🇨🇿 Čeština](Cutting-Settings-Explained-cs) · [🇸🇰 Slovenčina](Cutting-Settings-Explained-sk) · [🇭🇺 Magyar](Cutting-Settings-Explained-hu) · [🇪🇪 Eesti](Cutting-Settings-Explained-et) · [🇱🇻 Latviešu](Cutting-Settings-Explained-lv) · **🇱🇹 Lietuvių** · [🇮🇹 Italiano](Cutting-Settings-Explained-it) · [🇵🇹 Português](Cutting-Settings-Explained-pt)
+🌐 [🇬🇧 English](Cutting-Settings-Explained) · [🇳🇱 Nederlands](Cutting-Settings-Explained-nl) · [🇩🇪 Deutsch](Cutting-Settings-Explained-de) · [🇫🇷 Français](Cutting-Settings-Explained-fr) · [🇪🇸 Español](Cutting-Settings-Explained-es) · [🇩🇰 Dansk](Cutting-Settings-Explained-da) · [🇫🇮 Suomi](Cutting-Settings-Explained-fi) · [🇸🇪 Svenska](Cutting-Settings-Explained-sv) · [🇨🇿 Čeština](Cutting-Settings-Explained-cs) · [🇸🇰 Slovenčina](Cutting-Settings-Explained-sk) · [🇭🇺 Magyar](Cutting-Settings-Explained-hu) · [🇪🇪 Eesti](Cutting-Settings-Explained-et) · [🇱🇻 Latviešu](Cutting-Settings-Explained-lv) · **🇱🇹 Lietuvių** · [🇮🇹 Italiano](Cutting-Settings-Explained-it) · [🇵🇹 Português](Cutting-Settings-Explained-pt) · [🇨🇳 简体中文](Cutting-Settings-Explained-zh) · [🇵🇱 Polski](Cutting-Settings-Explained-pl) · [🇭🇷 Hrvatski](Cutting-Settings-Explained-hr) · [🇸🇮 Slovenščina](Cutting-Settings-Explained-sl) · [🇳🇴 Norsk bokmål](Cutting-Settings-Explained-nb) · [🇲🇾 Bahasa Melayu](Cutting-Settings-Explained-ms) · [🇮🇳 தமிழ்](Cutting-Settings-Explained-ta)
 
 # Pjovimo nustatymai paaiškinti
 
@@ -63,10 +63,10 @@ Skirtingus nustatymus turinčios zonos **pjaunamos kartu vienu ėjimu** — kiek
 nustatymus, todėl ėjimo nereikia skaidyti.
 
 Atskirų zonų nustatymai ✅ **saugomi vejapjovėje**: juostų tarpas, raštas, kryžminio pjovimo kampas, pjovimo
-tvarka, perimetro ratai ir kryptis, draudžiamų zonų ratai, kliūčių aptikimas, kraštų sekimas, išorinis
-išsikrovimas, pjovimo aukštis, pjovimo greitis ir peilių greitis — visi jie išsaugomi pasirinktoje zonoje. Zonos, kurių
-neindividualizavote, seka jūsų bendruosius nustatymus ir keičiasi kartu su jais. **Žemėlapio konfigūracijos peržiūra**
-(Nustatymai → Išplėstiniai) kiekvienai zonai išvardija, ką ji saugo savarankiškai ir su kokiais nustatymais pjaus.
+tvarka, perimetro ratai ir kryptis, draudžiamų zonų ratai, kliūčių aptikimas, kraštų sekimas, išmetimas
+į išorę, pjovimo aukštis, pjovimo greitis ir peilių greitis — visi jie išsaugomi pasirinktoje zonoje. Zonos, kurių
+neindividualizavote, seka jūsų bendruosius nustatymus ir keičiasi kartu su jais. **Nuskaityti žemėlapio konfigūraciją (juostų tarpą ir kt.)**
+(Išplėstiniai duomenys → Programinės įrangos laukų nuskaitymas) kiekvienai zonai išvardija, ką ji saugo savarankiškai ir su kokiais nustatymais pjaus.
 
 ---
 
@@ -82,8 +82,8 @@ jūsų kito pjovimo.
 | **Juostų tarpas** | **25 / 30 / 35 cm** — reikšmės, kurias vejapjovė priima. |
 | **Peilių greitis** | **Eco · Standard · Power · Turbo**, rodomi keturiais mygtukais su paryškintu jūsų nustatymu *(v1.47.1)* — žr. žemiau. |
 
-**Koridorių pravažiavimas** yra skydelio apačioje po savo antrašte: **koridoriaus deko aukštis**,
-**koridoriaus kliūčių aptikimas** (numatytasis **Išmanus**) ir **pakelti visakryptius ratukus**. Šie nustato
+**Koridorių pravažiavimas** yra skydelio apačioje po savo antrašte: **Deko aukštis koridoriuose**,
+**Kliūčių aptikimas koridoriuose** (numatytasis **Išmanus**) ir **Koridoriuose pakelti omni ratukus**. Šie nustato
 pačius koridorius, todėl galioja visai mašinai — jie taikomi nepriklausomai nuo to, ar pasirinktos zonos.
 Juos išsaugo Toolkit ir **iš naujo pritaiko kiekvieno pjovimo pradžioje**, todėl jie negali tyliai
 sugrįžti į gamyklinius vejapjovės nustatymus.
@@ -121,16 +121,16 @@ nustatymais, paruoštas kitam tos zonos pjovimui.
 | **Pjovimo kampas** | **Optimizuotas** arba fiksuotas kampas 0–180° — taip pat ir su įjungtu kryžminiu pjovimu (v2.12.0) |
 | **Kryžminio pjovimo kampas** | Kirtimo kampas, naudojamas Šachmatų lentos rašte, pirmojo praėjimo atžvilgiu |
 | **Kryžminio pjovimo spalva** | Spalva, kuria žemėlapis nudažo kertantį ėjimą (v1.47) |
-| **Kryžminio pjovimo permatomumas** | Kiek ta spalva permatoma, kad galėtumėte palyginti abu ėjimus (v1.47) |
+| **Dažų nepermatomumas** | Kiek ta spalva permatoma (20–100%), kad galėtumėte palyginti abu ėjimus (v1.47) |
 | **Juostų tarpas** | **25 / 30 / 35 cm** (reikšmės, kurias vejapjovė priima) |
 | **Pjovimo tvarka** | **Pirmiausia vidus**, **Pirmiausia perimetras** arba **Tik vidus** |
 | **Perimetro ratai** | Kiek kraštų ratų |
 | **Perimetro kryptis** | **Pagal laikrodžio rodyklę**, **Prieš laikrodžio rodyklę** arba **Atsitiktinė** |
 | **Draudžiamų zonų kraštų ratai** | Ratai aplink draudžiamas zonas |
-| **Kliūčių vengimas** | Įjungta/išjungta |
-| **Perimetro kliūčių aptikimas** | Įjungta/išjungta |
-| **Kraštų sekimas** | **Tiksli** arba **Poslinkis** |
-| **Išorinis išsikrovimas** | Įjungta/išjungta |
+| **Kliūčių vengimas** | **Nėra**, **Tik lietimas**, **Išmanus** arba **Išmanus (važiuojant vengti piktžolių)** |
+| **Kliūčių aptikimas perimetre** | **Nėra**, **Tik lietimas** arba **Išmanus** |
+| **Tikslus kraštų sekimas** | Įjungta/išjungta |
+| **Išjungti išmetimą į išorę** | Įjungta/išjungta |
 
 **Kiekvienas iš šių nustatymų patvirtinamas vejapjovėje po įrašymo** — įskaitant nustatymus, kuriems parinkta
 jų „išjungta“ ar nulinė reikšmė. Tai svarbu: anksčiau jie būdavo tyliai prarandami pakeliui į
@@ -144,7 +144,7 @@ iš tikrųjų nebūdavo pritaikyta. Jei įrašymas nepatvirtinamas, Toolkit jums
 | Raštas | Ką jis daro |
 |---|---|
 | **Zigzagas** | Standartinis pirmyn-atgal. |
-| **Šachmatų lenta** | Kryžminis / šachmatų raštas — du kertantys ėjimai jūsų pasirinktu kirtimo kampu. |
+| **Šachmatų lenta (kryžminis pjovimas)** | Kryžminis / šachmatų raštas — du kertantys ėjimai jūsų pasirinktu kirtimo kampu. |
 | **Adaptyvus zigzagas** | Zigzagas, prisitaikantis prie zonos formos. |
 
 Šachmatų raštas siunčiamas su tiksliu nustatymų deriniu, kurio vejapjovei reikia, kad teisingai išklotų
@@ -160,9 +160,9 @@ Kertantis ėjimas dabar nudažomas **sava spalva** — pagal numatymą oranžine
 Bet kur, kur jis dar nepasiekė, po apačia vis tiek matosi kaip nupjauta, todėl praleista vieta išryškėja, kol
 dar verta ką nors dėl to daryti.
 
-Ir spalva, ir **kiek ji permatoma** yra tiesiai šalia žymimojo langelio **Kryžminis pjovimas**, čia ir
+Ir spalva, ir **Dažų nepermatomumas** (kiek ji permatoma) yra tiesiai šalia žymimojo langelio **Kryžminis pjovimas**, čia ir
 kelių praėjimų skydelyje. Tai vienas nustatymas: pakeiskite jį bet kurioje vietoje ir kita seks. Sumažinkite
-permatomumą, kad pro antrąjį ėjimą matytumėte pirmąjį ir juos palygintumėte.
+**Dažų nepermatomumas**, kad pro antrąjį ėjimą matytumėte pirmąjį ir juos palygintumėte.
 
 Abi spalvos lieka žemėlapyje po pjovimo — po baigto pjovimo, atšaukto ir grįžimo
 į stotelę. Naujo pjovimo pradžia išvalo dažus **tik toms zonoms, kurias tas pjovimas iš tikrųjų pjaus**;
@@ -197,7 +197,7 @@ ties 2". Jūsų įprasti nustatymai automatiškai grąžinami, kai ėjimas baigi
 **Už vieną įkrovimą didesnės zonos veikia.** Jei akumuliatorius išsikrauna praėjimo viduryje, vejapjovė grįžta į stotelę,
 įsikrauna ir baigia tą praėjimą pati (jos nustatymo „Įkrovimas ir tęsimas“ elgsena) — ėjimas laikomas, o
 kitas praėjimas siunčiamas tik tada, kai dabartinis praėjimas tikrai baigiasi. Apžvalgoje rodoma
-„1 praėjimas iš 2 sulaikytas — kraunasi“, kol ji laukia. Jei vejapjovėje nustatymas „Įkrovimas ir tęsimas“ išjungtas,
+„Kelių praėjimų pjovimas · praėjimas 1/2 sulaikytas“, kol ji laukia. Jei vejapjovėje nustatymas „Įkrovimas ir tęsimas“ išjungtas,
 ėjimas laukia prie stotelės, kol patys tęsite nebaigtą praėjimą.
 
 **Režimo „Netrukdyti“ valandos taip pat veikia** *(v2.13)*. Jei jos prasideda vidury darbo, vejapjovė joms sustoja su nebaigtu
@@ -219,7 +219,7 @@ Kirtimo kampas nustatomas čia pat. Nuo v2.12.0 kryžminis praėjimas išlaiko j
 (Optimizuotą arba savą) — kirtimo kampas skaičiuojamas to pirmojo praėjimo atžvilgiu, taip, kaip tai daro oficiali programėlė
 3.0.10. Jūsų įprastas raštas atkuriamas, kai pjovimas baigiasi.
 
-**Įprasto praėjimo pjovimo kampas** leidžia nekryžminiams praėjimams naudoti fiksuotą kampą net kai
+**Pjovimo kampas** leidžia nekryžminiams praėjimams naudoti fiksuotą kampą net kai
 kryžmiškai pjaunate, o **Kiekvieną praėjimą pjauti kitu kampu** išskleidžia praėjimus *nuo* jūsų kampo (o ne
 nuo 0°). Tas langelis nepasiekiamas tik tada, kai nėra nuo ko sukti — Optimizuotas kampas be
 kryžminio praėjimo.
@@ -235,7 +235,7 @@ nustatytumėte tik toms zonoms, arba **nieko nepasirinkite**, kad nustatytumėte
 tinkinote, visada nusveria numatytąją reikšmę.
 
 - **Pasukti kiekvieną pjovimą** — kiek laipsnių paslinkti kiekvieną pjovimą (**1–179°**). Kampas apsisuka ties 180°.
-- Zona, nustatyta kaip **Optimizuota**, sukasi nuo krypties, kurią pasirinktų vejapjovė, todėl net automatinio kampo
+- Zona su nustatymu **Optimizuotas** sukasi nuo krypties, kurią pasirinktų vejapjovė, todėl net automatinio kampo
   zonos kinta.
 - **Šachmatų lentos** ir **Adaptyvaus zigzago** zonos paliekamos nepaliestos — šie raštai patys pasirenka savo
   kryptį.
@@ -262,11 +262,11 @@ Pasirinkite kitą zoną → nustatykite įprastus nustatymus → Išsaugoti → 
 pagal savo nustatymus.
 
 **„Nuskuta prie krašto.“**
-Išbandykite **Kraštų sekimas: Poslinkis** ir mažiau perimetro ratų, taip pat patikrinkite pjovimo aukštį būtent
+Išbandykite išjungti **Tikslus kraštų sekimas** ir mažiau perimetro ratų, taip pat patikrinkite pjovimo aukštį būtent
 toje zonoje.
 
 **„Šachmatų raštas nesimato.“**
-Raštas = **Šachmatų lenta**, ir nustatykite **kryžminio pjovimo kampą**, aiškiai besiskiriantį nuo pagrindinio pjovimo
+**Pjovimo raštas** = **Šachmatų lenta (kryžminis pjovimas)**, ir nustatykite **kryžminio pjovimo kampą**, aiškiai besiskiriantį nuo pagrindinio pjovimo
 kampo (geriausiai atrodo 45–90° skirtumas).
 
 

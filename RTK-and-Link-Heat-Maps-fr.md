@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](RTK-and-Link-Heat-Maps) · [🇳🇱 Nederlands](RTK-and-Link-Heat-Maps-nl) · [🇩🇪 Deutsch](RTK-and-Link-Heat-Maps-de) · **🇫🇷 Français** · [🇪🇸 Español](RTK-and-Link-Heat-Maps-es) · [🇩🇰 Dansk](RTK-and-Link-Heat-Maps-da) · [🇫🇮 Suomi](RTK-and-Link-Heat-Maps-fi) · [🇸🇪 Svenska](RTK-and-Link-Heat-Maps-sv) · [🇨🇿 Čeština](RTK-and-Link-Heat-Maps-cs) · [🇸🇰 Slovenčina](RTK-and-Link-Heat-Maps-sk) · [🇭🇺 Magyar](RTK-and-Link-Heat-Maps-hu) · [🇪🇪 Eesti](RTK-and-Link-Heat-Maps-et) · [🇱🇻 Latviešu](RTK-and-Link-Heat-Maps-lv) · [🇱🇹 Lietuvių](RTK-and-Link-Heat-Maps-lt) · [🇮🇹 Italiano](RTK-and-Link-Heat-Maps-it) · [🇵🇹 Português](RTK-and-Link-Heat-Maps-pt)
+🌐 [🇬🇧 English](RTK-and-Link-Heat-Maps) · [🇳🇱 Nederlands](RTK-and-Link-Heat-Maps-nl) · [🇩🇪 Deutsch](RTK-and-Link-Heat-Maps-de) · **🇫🇷 Français** · [🇪🇸 Español](RTK-and-Link-Heat-Maps-es) · [🇩🇰 Dansk](RTK-and-Link-Heat-Maps-da) · [🇫🇮 Suomi](RTK-and-Link-Heat-Maps-fi) · [🇸🇪 Svenska](RTK-and-Link-Heat-Maps-sv) · [🇨🇿 Čeština](RTK-and-Link-Heat-Maps-cs) · [🇸🇰 Slovenčina](RTK-and-Link-Heat-Maps-sk) · [🇭🇺 Magyar](RTK-and-Link-Heat-Maps-hu) · [🇪🇪 Eesti](RTK-and-Link-Heat-Maps-et) · [🇱🇻 Latviešu](RTK-and-Link-Heat-Maps-lv) · [🇱🇹 Lietuvių](RTK-and-Link-Heat-Maps-lt) · [🇮🇹 Italiano](RTK-and-Link-Heat-Maps-it) · [🇵🇹 Português](RTK-and-Link-Heat-Maps-pt) · [🇨🇳 简体中文](RTK-and-Link-Heat-Maps-zh) · [🇵🇱 Polski](RTK-and-Link-Heat-Maps-pl) · [🇭🇷 Hrvatski](RTK-and-Link-Heat-Maps-hr) · [🇸🇮 Slovenščina](RTK-and-Link-Heat-Maps-sl) · [🇳🇴 Norsk bokmål](RTK-and-Link-Heat-Maps-nb) · [🇲🇾 Bahasa Melayu](RTK-and-Link-Heat-Maps-ms) · [🇮🇳 தமிழ்](RTK-and-Link-Heat-Maps-ta)
 
 # Cartes de chaleur RTK et de liaison
 
@@ -135,7 +135,7 @@ La limite et le rayon de la station utilisent des **boutons ▼ ▲ avec une cas
 bouton pour avancer vite ; le pas devient plus fin à mesure que le nombre diminue, si bien que 0,05 m est aussi facile à
 atteindre que 87 m — ce qu'un curseur couvrant toute la plage ne pourrait jamais offrir, surtout avec un pouce.
 
-**Les deux montent jusqu'à 100 m.** Cela paraît absurde pour une pelouse, et pour une pelouse ça l'est. Cela existe pour les stations
+**La limite monte jusqu'à 100 m ; le rayon autour de la station monte jusqu'à 15 m.** Une limite de 100 m paraît absurde pour une pelouse, et pour une pelouse elle l'est. Elle existe pour les stations
 dans un garage, une grange, ou cachées derrière la maison, où la tondeuse peut signaler *des dizaines de mètres*
 d'incertitude jusqu'à ce qu'elle recule à découvert. Régler une limite aussi haute revient en fait à dire
 « ne pas protéger ici » — ce qui est exactement ce qu'il faut à un endroit où la tondeuse navigue de toute façon avec sa caméra.
@@ -154,15 +154,15 @@ pierre : la liaison y tombe à chaque fois, et dans beaucoup de ces endroits la 
 se repérer parfaitement avec sa caméra. Arrêter la tonte là n'est pas de la sécurité, c'est juste une
 interruption. Mais deux zones plus loin, près d'une route, une liaison coupée est vraiment une raison de s'arrêter.
 
-Chaque zone et chaque passage peut donc être réglé sur l'un de ces trois comportements :
+Chaque zone et chaque passage garde donc votre comportement global, sauf si vous lui donnez l'un de ces deux remplacements :
 
 | Comportement | Ce qui se passe à cet endroit |
 |---|---|
-| **Pause normale** (par défaut) | Utilise votre réglage global de protection de liaison |
-| **Seulement sur une coupure totale** | Une vraie coupure met toujours en pause ; une liaison simplement *faible* est ignorée **ici** |
+| *Aucun remplacement* (par défaut) | Utilise votre réglage global de protection de liaison. **Effacer le remplacement sur la sélection** ramène un endroit ici |
+| **Seulement sur coupure totale (ignorer faible)** | Une vraie coupure met toujours en pause ; une liaison simplement *faible* est ignorée **ici** |
 | **Ne jamais mettre en pause ici** | La protection de liaison est entièrement désactivée à cet endroit |
 
-- Sélectionnez des zones/passages sur la carte, ouvrez le 📡 **Chaleur de liaison ⚙️**, choisissez le comportement, appuyez
+- Sélectionnez des zones/passages sur la carte, ouvrez le 📡 **Chaleur de liaison ⚙️**, choisissez **Comportement pour la sélection**, appuyez
   sur **Enregistrer le comportement sur la sélection**. Les endroits enregistrés affichent un badge 📡 au survol.
 - Là où la tondeuse pourrait se trouver dans plusieurs à la fois, le choix **le plus strict** s'applique — une
   exemption ne prend jamais le pas sur un voisin plus strict.
@@ -187,7 +187,7 @@ Les protections qui agissent sur tout cela — mettre la tonte en pause et la re
    de la physique ; composez avec.
 4. **Définissez des limites de précision par zone** — strictes là où une erreur coûte cher, souples là où ce n'est pas le cas.
 5. **Exemptez les zones mortes LoRa confirmées** — celles que la chaleur de liaison montre rouges à chaque fois, où vous
-   savez que la tondeuse continue sans problème. Utilisez d'abord *Seulement sur une coupure totale* ; ne passez à *Ne jamais mettre en pause ici*
+   savez que la tondeuse continue sans problème. Utilisez d'abord *Seulement sur coupure totale (ignorer faible)* ; ne passez à *Ne jamais mettre en pause ici*
    que là où même une coupure totale ne pose aucun problème.
 6. **Activez les protections** dans la fenêtre ⚙️ de chaque carte de chaleur, pour que la tondeuse se mette vraiment
    en pause au lieu de tondre à l’aveugle. Chaque protection fonctionne seule — rien dans les Réglages n’a besoin
@@ -208,7 +208,7 @@ position**. Elles répondent à une autre question que les couleurs de précisio
 
 - **Position flottante** — la tondeuse n'a obtenu qu'une position partielle à cet endroit, environ 40 cm au lieu de quelques centimètres.
   En général des arbres, un mur ou un toit qui réduisent sa vue du ciel.
-- **Aucun fix** — pas de solution RTK : soit rien du tout des satellites, soit seulement du GPS ordinaire,
+- **Aucune position** — pas de solution RTK : soit rien du tout des satellites, soit seulement du GPS ordinaire,
   précis à quelques mètres — tout aussi inutilisable pour tondre jusqu’à une limite.
 
 **Les points sans position n'étaient jamais enregistrés avant la v1.46.** Ils n'ont aucune mesure de précision à stocker, la

@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Cutting-Settings-Explained) · [🇳🇱 Nederlands](Cutting-Settings-Explained-nl) · [🇩🇪 Deutsch](Cutting-Settings-Explained-de) · [🇫🇷 Français](Cutting-Settings-Explained-fr) · [🇪🇸 Español](Cutting-Settings-Explained-es) · [🇩🇰 Dansk](Cutting-Settings-Explained-da) · [🇫🇮 Suomi](Cutting-Settings-Explained-fi) · [🇸🇪 Svenska](Cutting-Settings-Explained-sv) · [🇨🇿 Čeština](Cutting-Settings-Explained-cs) · [🇸🇰 Slovenčina](Cutting-Settings-Explained-sk) · [🇭🇺 Magyar](Cutting-Settings-Explained-hu) · **🇪🇪 Eesti** · [🇱🇻 Latviešu](Cutting-Settings-Explained-lv) · [🇱🇹 Lietuvių](Cutting-Settings-Explained-lt) · [🇮🇹 Italiano](Cutting-Settings-Explained-it) · [🇵🇹 Português](Cutting-Settings-Explained-pt)
+🌐 [🇬🇧 English](Cutting-Settings-Explained) · [🇳🇱 Nederlands](Cutting-Settings-Explained-nl) · [🇩🇪 Deutsch](Cutting-Settings-Explained-de) · [🇫🇷 Français](Cutting-Settings-Explained-fr) · [🇪🇸 Español](Cutting-Settings-Explained-es) · [🇩🇰 Dansk](Cutting-Settings-Explained-da) · [🇫🇮 Suomi](Cutting-Settings-Explained-fi) · [🇸🇪 Svenska](Cutting-Settings-Explained-sv) · [🇨🇿 Čeština](Cutting-Settings-Explained-cs) · [🇸🇰 Slovenčina](Cutting-Settings-Explained-sk) · [🇭🇺 Magyar](Cutting-Settings-Explained-hu) · **🇪🇪 Eesti** · [🇱🇻 Latviešu](Cutting-Settings-Explained-lv) · [🇱🇹 Lietuvių](Cutting-Settings-Explained-lt) · [🇮🇹 Italiano](Cutting-Settings-Explained-it) · [🇵🇹 Português](Cutting-Settings-Explained-pt) · [🇨🇳 简体中文](Cutting-Settings-Explained-zh) · [🇵🇱 Polski](Cutting-Settings-Explained-pl) · [🇭🇷 Hrvatski](Cutting-Settings-Explained-hr) · [🇸🇮 Slovenščina](Cutting-Settings-Explained-sl) · [🇳🇴 Norsk bokmål](Cutting-Settings-Explained-nb) · [🇲🇾 Bahasa Melayu](Cutting-Settings-Explained-ms) · [🇮🇳 தமிழ்](Cutting-Settings-Explained-ta)
 
 # Lõikeseaded selgitatuna
 
@@ -53,7 +53,7 @@ kohta ja seda ei muudeta niitmise ajal.
 
 Erinevate seadetega tsoonid **niidetakse koos ühe käiguga** — iga tsoon kannab niidukil oma seadeid, seega ei pea käiku tükeldama.
 
-Tsoonipõhised seaded ✅ **salvestatakse niidukile**: radade vahe, muster, ristniitmise nurk, niitmise järjekord, servaringid ja -suund, keeluala servaringid, takistuste tuvastus, serva järgimine, väline tühjenemine, lõikekõrgus, niitmiskiirus ja terade kiirus — kõik salvestuvad valitud tsooni. Tsoonid, mida sa pole kohandanud, järgivad su globaalseid seadeid ja muutuvad koos nendega. **Kaardiseadete skann** (Seaded → Täpsem) loetleb iga tsooni kohta, mida ta ise salvestab ja millega ta niidab.
+Tsoonipõhised seaded ✅ **salvestatakse niidukile**: radade vahe, muster, ristniitmise nurk, niitmise järjekord, servaringid ja -suund, keeluala servaringid, takistuste tuvastus, serva järgimine, väline tühjenemine, lõikekõrgus, niitmiskiirus ja terade kiirus — kõik salvestuvad valitud tsooni. Tsoonid, mida sa pole kohandanud, järgivad su globaalseid seadeid ja muutuvad koos nendega. **Skanni kaardiseadeid (radade vahe jne)** (Täpsemad andmed → Püsivara väljade skann) loetleb iga tsooni kohta, mida ta ise salvestab ja millega ta niidab.
 
 ---
 
@@ -68,7 +68,7 @@ Need on päris niiduki seaded, seega näeb neid ka ametlik Lymow rakendus. Kõik
 | **Radade vahe** | **25 / 30 / 35 cm** — väärtused, mida niiduk aktsepteerib. |
 | **Terade kiirus** | **Eco · Standard · Power · Turbo**, näidatud nelja nupuna, kus su seade on esile tõstetud *(v1.47.1)* — vaata allpool. |
 
-**Koridori läbimine** asub paneeli allservas oma pealkirja all: **koridori lõikepea kõrgus**, **koridori takistuste tuvastus** (vaikimisi **Nutikas**) ja **omnirataste tõstmine**. Need seadistavad koridorid ise, seega on need kogu niiduki ülesed — need kehtivad, olgu sul tsoone valitud või mitte. Toolkit salvestab need ja **rakendab uuesti iga niitmise alguses**, nii et need ei saa vaikselt niiduki vaikeseadetele tagasi pöörduda.
+**Koridori läbimine** asub paneeli allservas oma pealkirja all: **Lõikepea kõrgus koridoris**, **Takistuste tuvastus koridoris** (vaikimisi **Nutikas**) ja **Tõsta omnirattad koridorides**. Need seadistavad koridorid ise, seega on need kogu niiduki ülesed — need kehtivad, olgu sul tsoone valitud või mitte. Toolkit salvestab need ja **rakendab uuesti iga niitmise alguses**, nii et need ei saa vaikselt niiduki vaikeseadetele tagasi pöörduda.
 
 ### Terade kiirus on tase, mitte RPM
 
@@ -96,16 +96,16 @@ Need kirjutatakse kaardi endasse, sama hoolikalt, nagu teeb ametlik rakendus:
 | **Niitmisnurk** | **Optimeeritud** või fikseeritud nurk 0–180° — ka siis, kui ristniitmine on sees (v2.12.0) |
 | **Ristniitmise nurk** | Malelaua kasutatav ristsuunaline nurk esimese läbimise suhtes |
 | **Ristniitmise värv** | Värv, millega kaart värvib ristsuunalise läbimise (v1.47) |
-| **Ristniitmise läbipaistvus** | Kui läbipaistev see värv on, et saaksid kahte läbimist võrrelda (v1.47) |
+| **Värvi katvus** | Kui läbipaistev see värv on (20–100%), et saaksid kahte läbimist võrrelda (v1.47) |
 | **Radade vahe** | **25 / 30 / 35 cm** (väärtused, mida niiduk aktsepteerib) |
 | **Niitmise järjekord** | **Sisemus enne**, **Perimeeter enne** või **Ainult sisemus** |
 | **Servaringid** | Mitu servaringi |
 | **Perimeetri suund** | **Päripäeva**, **Vastupäeva** või **Juhuslik** |
 | **Keeluala servaringid** | Ringid ümber keelualade |
-| **Takistuste vältimine** | Sees/väljas |
-| **Takistuste tuvastus perimeetril** | Sees/väljas |
-| **Serva järgimine** | **Täpne** või **Nihe** |
-| **Väline tühjenemine** | Sees/väljas |
+| **Takistuste vältimine** | **Puudub**, **Ainult puude**, **Nutikas** või **Nutikas (väldi umbrohtu liikumise ajal)** |
+| **Takistuste tuvastus perimeetril** | **Puudub**, **Ainult puude** või **Nutikas** |
+| **Täpne serva järgimine** | Sees/väljas |
+| **Keela väljapoole paiskamine** | Sees/väljas |
 
 **Iga üht neist kinnitatakse niidukil pärast selle kirjutamist** — sealhulgas seadeid, mis on seatud oma „väljas“ või nullväärtusele. See on oluline: neid loobiti varem vaikselt teel niidukini ära, nii et „Perimeeter enne“ valimine (või millegi väljalülitamine) näis salvestuvat, kuid ei rakendunud kunagi tegelikult. Kui kirjutamine ei kinnitu, ütleb Toolkit seda sulle, selle asemel et väita edukust.
 
@@ -116,7 +116,7 @@ Need kirjutatakse kaardi endasse, sama hoolikalt, nagu teeb ametlik rakendus:
 | Muster | Mida see teeb |
 |---|---|
 | **Siksak** | Tavaline edasi-tagasi. |
-| **Malelaud** | Ristniitmine / malelaud — kaks ristuvat läbimist sinu valitud ristsuunalise nurga all. |
+| **Malelaud (ristniitmine)** | Ristniitmine / malelaud — kaks ristuvat läbimist sinu valitud ristsuunalise nurga all. |
 | **Kohanduv siksak** | Siksak, mis kohandub tsooni kujule. |
 
 Malelaua muster saadetakse täpselt selle seadete kombinatsiooniga, mida niiduk vajab, et mõlemad ristuvad läbimised õigesti maha panna — kontrollitud päris masinal. Kui Malelaud ei tundunud sul varem kunagi toimivat, siis see on põhjus.
@@ -127,7 +127,7 @@ Ristniitmine niidab sama tsooni **kaks korda, kahes suunas**. Mõlemat värviti 
 
 Ristsuunaline läbimine värvitakse nüüd **oma värviga** — vaikimisi oranž — esimese peale. Kõikjal, kuhu ta pole veel jõudnud, näitab all endiselt niidetuna, nii et vahelejäämine paistab silma, kuni sellega on veel mõtet midagi ette võtta.
 
-Nii värv kui ka **see, kui läbipaistev ta on** asuvad otse ruudu **Ristniitmine** kõrval, siin ja mitmekordse niitmise paneelis. See on üks seade: muuda seda ühes kohas ja teine järgib. Keera läbipaistvus alla, et näha esimest läbimist läbi teise ja neid võrrelda.
+Nii värv kui ka **Värvi katvus** (kui läbipaistev see on) asuvad otse ruudu **Ristniitmine** kõrval, siin ja mitmekordse niitmise paneelis. See on üks seade: muuda seda ühes kohas ja teine järgib. Keera **Värvi katvus** alla, et näha esimest läbimist läbi teise ja neid võrrelda.
 
 Mõlemad värvid jäävad pärast niitmist kaardile — üle lõpetatud niitmise, tühistatud niitmise ja laadimisjaama naasmise. Uue niitmise alustamine tühjendab värvi **ainult nende tsoonide osas, mida see niitmine tegelikult niidab**; kõik muu jääb nii, nagu jätsid. 🗑️ nupp tühjendab endiselt selle niiduki jaoks kõik.
 
@@ -155,7 +155,7 @@ Kõrge või kinnikasvanud muru jaoks — niida samu tsoone ühe käiguga mitu ko
 
 Nii saab kaheläbimiseline käik roomata läbi esimese läbimise Turbo peal ja 4 tolli kõrgusel ning seejärel lõpetada kiiremini ja vaiksemalt 2 tolli peal. Sinu tavaseaded pannakse käigu lõppedes automaatselt tagasi.
 
-**Ühest laadimisest suuremad tsoonid toimivad.** Kui aku saab poole läbimise pealt tühjaks, sõidab niiduk laadimisjaama, laeb end täis ja lõpetab selle läbimise ise (nii toimib tema „Laadimine ja jätkamine“) — käik jääb ootele ja järgmine läbimine saadetakse alles siis, kui praegune läbimine päriselt lõpeb. Ülevaade näitab „Läbimine 1/2 ootel — laeb“, kuni ta ootab. Kui „Laadimine ja jätkamine“ on niidukil väljas, ootab käik laadimisjaamas, kuni jätkad lõpetamata läbimist ise.
+**Ühest laadimisest suuremad tsoonid toimivad.** Kui aku saab poole läbimise pealt tühjaks, sõidab niiduk laadimisjaama, laeb end täis ja lõpetab selle läbimise ise (nii toimib tema „Laadimine ja jätkamine“) — käik jääb ootele ja järgmine läbimine saadetakse alles siis, kui praegune läbimine päriselt lõpeb. Ülevaade näitab „Mitmekordne · läbimine 1/2 ootel“, kuni ta ootab. Kui „Laadimine ja jätkamine“ on niidukil väljas, ootab käik laadimisjaamas, kuni jätkad lõpetamata läbimist ise.
 
 **Ka „Mitte segada“ tunnid toimivad** *(v2.13)*. Kui need algavad niitmise keskel, pargib niiduk nendeks tundideks, niitmine lõpetamata; Toolkit jätab selle töö puutumata, hoiab järgmist läbimist tundide lõpuni kinni, ja kui niiduk pole mõni minut pärast nende lõppu ise jätkanud, saadab ta lõpetama tagasi välja. Sündmuste logi ütleb, millal tunnid algasid.
 
@@ -171,7 +171,7 @@ Ristsuunaline nurk seatakse sealsamas ka. Alates versioonist v2.12.0 jätab rist
 ribade nurga (Optimeeritud või sinu enda oma) — ristsuunaline nurk on selle esimese läbimise suhtes, nii nagu teeb
 ametlik rakendus 3.0.10. Sinu tavamuster taastatakse, kui käik lõpeb.
 
-**Tavaläbimise niitmisnurk** laseb mitte-ristuvatel läbimistel kasutada fikseeritud nurka isegi ajal, mil ristniidad, ja **Niida iga läbimine erineva nurga all** hajutab läbimised laiali *sinu* nurgast (mitte 0°-st). See ruut on kättesaamatu ainult siis, kui pole millestki pöörata — Optimeeritud nurk ilma ristniitmise läbimiseta.
+**Niitmisnurk** laseb mitte-ristuvatel läbimistel kasutada fikseeritud nurka isegi ajal, mil ristniidad, ja **Niida iga läbimine erineva nurga all** hajutab läbimised laiali *sinu* nurgast (mitte 0°-st). See ruut on kättesaamatu ainult siis, kui pole millestki pöörata — Optimeeritud nurk ilma ristniitmise läbimiseta.
 
 ## 🔄 Reguleeri niitmisnurga nihet — ära kunagi tee samu ribasid kaks korda 🧰
 
@@ -210,10 +210,10 @@ Vali teine tsoon → sea oma tavalised seaded → Salvesta → **Valitud tsoonid
 oma seadetega.
 
 **„See niidab servas paljaks.“**
-Proovi **Serva järgimine: Nihe** ja vähem servaringe ning kontrolli lõikekõrgust just selles tsoonis.
+Proovi lülitada **Täpne serva järgimine** välja ja vähem servaringe ning kontrolli lõikekõrgust just selles tsoonis.
 
 **„Malelaua ilme ei paista.“**
-Muster = **Malelaud** ja sea **ristniitmise nurk** selgelt erinevaks põhilisest niitmisnurgast (45–90° vahe loeb kõige paremini).
+**Niitmismuster** = **Malelaud (ristniitmine)** ja sea **ristniitmise nurk** selgelt erinevaks põhilisest niitmisnurgast (45–90° vahe loeb kõige paremini).
 
 
 ## Eelvaadetes paistab muster, mida sa kunagi ei valinud?

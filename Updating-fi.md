@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Updating) · [🇳🇱 Nederlands](Updating-nl) · [🇩🇪 Deutsch](Updating-de) · [🇫🇷 Français](Updating-fr) · [🇪🇸 Español](Updating-es) · [🇩🇰 Dansk](Updating-da) · **🇫🇮 Suomi** · [🇸🇪 Svenska](Updating-sv) · [🇨🇿 Čeština](Updating-cs) · [🇸🇰 Slovenčina](Updating-sk) · [🇭🇺 Magyar](Updating-hu) · [🇪🇪 Eesti](Updating-et) · [🇱🇻 Latviešu](Updating-lv) · [🇱🇹 Lietuvių](Updating-lt) · [🇮🇹 Italiano](Updating-it) · [🇵🇹 Português](Updating-pt)
+🌐 [🇬🇧 English](Updating) · [🇳🇱 Nederlands](Updating-nl) · [🇩🇪 Deutsch](Updating-de) · [🇫🇷 Français](Updating-fr) · [🇪🇸 Español](Updating-es) · [🇩🇰 Dansk](Updating-da) · **🇫🇮 Suomi** · [🇸🇪 Svenska](Updating-sv) · [🇨🇿 Čeština](Updating-cs) · [🇸🇰 Slovenčina](Updating-sk) · [🇭🇺 Magyar](Updating-hu) · [🇪🇪 Eesti](Updating-et) · [🇱🇻 Latviešu](Updating-lv) · [🇱🇹 Lietuvių](Updating-lt) · [🇮🇹 Italiano](Updating-it) · [🇵🇹 Português](Updating-pt) · [🇨🇳 简体中文](Updating-zh) · [🇵🇱 Polski](Updating-pl) · [🇭🇷 Hrvatski](Updating-hr) · [🇸🇮 Slovenščina](Updating-sl) · [🇳🇴 Norsk bokmål](Updating-nb) · [🇲🇾 Bahasa Melayu](Updating-ms) · [🇮🇳 தமிழ்](Updating-ta)
 
 # Päivittäminen
 
@@ -22,7 +22,7 @@ Tietosi säilyvät joka tapauksessa.
 
 ## Päivitysilmoitus
 
-Vilkkuva **⚠️** ilmestyy yläpalkkiin **📖**-kuvakkeen viereen, kun uusi versio on saatavilla.
+Vilkkuva **⚠️** ilmestyy yläpalkkiin **☕ Lahjoita** -painikkeen jälkeen, kun uusi versio on saatavilla.
 Napsauta sitä nähdäksesi, mikä muuttui, ja sitten **Päivitä nyt** (Windows, macOS, Linux).
 
 Se näkyy silloinkin, kun leikkuri on offline-tilassa tai yhtään leikkuria ei ole yhdistetty *(v2.8.4)*: Toolkit tarkistaa
@@ -45,8 +45,8 @@ Versiosta **v2.7.1** alkaen Päivitykset on **oma välilehtensä** Yleiskuvan, K
 
 | Asetus | Mitä se tekee |
 |---|---|
-| **Tarkista päivitykset** | Tarkista heti sen sijaan, että odotettaisiin seuraavaa aikataulutettua tarkistusta |
-| **Kuinka usein** | Tunneittain, päivittäin, viikoittain, kuukausittain — tai ei koskaan |
+| **Tarkista päivitykset** (pudotusvalikko) | Kuinka usein tarkistetaan: 4 tai 12 tunnin välein, päivittäin, viikoittain, kuukausittain — tai ei koskaan |
+| **Tarkista päivitykset** (painike) | Tarkista heti sen sijaan, että odotettaisiin seuraavaa aikataulutettua tarkistusta |
 | **Asenna päivitykset automaattisesti** | Asentaa valitsemaasi aikaan. **v2.8.1 kytkee sen kerran päälle jokaisessa asennuksessa** ja näyttää ilmoituksen — kytke se tässä pois, niin se pysyy pois päältä |
 | **Asenna klo** | Automaattisten asennusten kellonaika — valitse sellainen, jolloin leikkuri on yleensä latausasemalla |
 | **Palautettava versio** | Palaa aiempaan versioon |
@@ -78,8 +78,8 @@ Käytä **Päivitä nyt** -painiketta tai lataa uudempi **`.msi`** ja aja se. Se
 päälle — mikä tahansa versio minkä tahansa muun päälle — ja siivoaa jälkensä. Palvelu käynnistyy uudelleen itsestään,
 ja ilmaisinalueen kuvakkeesi palaa.
 
-Tuletko vanhasta **`.exe`**-asennuksesta? Poista se ensin kohdasta Asetukset → Sovellukset ja asenna sitten
-`.msi`.
+Tuletko vanhasta **`.exe`**-asennuksesta? Käytä **Päivitä nyt** -painiketta tai aja `.msi` — se ottaa haltuunsa saman palvelun ja
+asennuskansion ja poistaa vanhan `.exe`-merkinnän kohdasta Lisää tai poista sovellus. Ensin ei tarvitse poistaa asennusta.
 
 **Levytila.** Versioon v1.46.1 asti jokainen koskaan päivittänyt kone säilytti viimeksi käyttämänsä asennusohjelman —
 noin **143 MB** asennuslokin kanssa — eikä mikään koskaan poistanut sitä. Versiosta v1.46.2 alkaen molemmat
@@ -142,12 +142,12 @@ services:
 Sitten `docker compose pull && docker compose up -d`. Siitä lähtien päivitykset ovat pelkkä lataus.
 `./data`-kansioosi — kirjautuminen, asetukset, kartan varmuuskopiot — ei kosketa.
 
-**Automaattista päivitystä varten** aja [Watchtower](https://containrrr.dev/watchtower/) sen rinnalla:
+**Automaattista päivitystä varten** aja [Watchtower](https://hub.docker.com/r/nickfedor/watchtower) (ylläpidetty haara, jota Päivitykset-välilehti käyttää) sen rinnalla:
 
 ```bash
 docker run -d --name watchtower --restart unless-stopped \
   -v /var/run/docker.sock:/var/run/docker.sock \
-  containrrr/watchtower --cleanup lymow-toolkit
+  nickfedor/watchtower --cleanup lymow-toolkit
 ```
 
 `./data`-kansioosi mikään näistä ei koske.

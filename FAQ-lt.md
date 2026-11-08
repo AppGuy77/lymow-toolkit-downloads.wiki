@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](FAQ) · [🇳🇱 Nederlands](FAQ-nl) · [🇩🇪 Deutsch](FAQ-de) · [🇫🇷 Français](FAQ-fr) · [🇪🇸 Español](FAQ-es) · [🇩🇰 Dansk](FAQ-da) · [🇫🇮 Suomi](FAQ-fi) · [🇸🇪 Svenska](FAQ-sv) · [🇨🇿 Čeština](FAQ-cs) · [🇸🇰 Slovenčina](FAQ-sk) · [🇭🇺 Magyar](FAQ-hu) · [🇪🇪 Eesti](FAQ-et) · [🇱🇻 Latviešu](FAQ-lv) · **🇱🇹 Lietuvių** · [🇮🇹 Italiano](FAQ-it) · [🇵🇹 Português](FAQ-pt)
+🌐 [🇬🇧 English](FAQ) · [🇳🇱 Nederlands](FAQ-nl) · [🇩🇪 Deutsch](FAQ-de) · [🇫🇷 Français](FAQ-fr) · [🇪🇸 Español](FAQ-es) · [🇩🇰 Dansk](FAQ-da) · [🇫🇮 Suomi](FAQ-fi) · [🇸🇪 Svenska](FAQ-sv) · [🇨🇿 Čeština](FAQ-cs) · [🇸🇰 Slovenčina](FAQ-sk) · [🇭🇺 Magyar](FAQ-hu) · [🇪🇪 Eesti](FAQ-et) · [🇱🇻 Latviešu](FAQ-lv) · **🇱🇹 Lietuvių** · [🇮🇹 Italiano](FAQ-it) · [🇵🇹 Português](FAQ-pt) · [🇨🇳 简体中文](FAQ-zh) · [🇵🇱 Polski](FAQ-pl) · [🇭🇷 Hrvatski](FAQ-hr) · [🇸🇮 Slovenščina](FAQ-sl) · [🇳🇴 Norsk bokmål](FAQ-nb) · [🇲🇾 Bahasa Melayu](FAQ-ms) · [🇮🇳 தமிழ்](FAQ-ta)
 
 # DUK
 
@@ -17,8 +17,9 @@ nepalaikomas**. Neklauskite apie jį Lymow pagalbos tarnybos.
 Ne. Jis nemokamas ir atvirojo kodo (GNU AGPL v3).
 
 **Ar jis pakeičia oficialią programėlę?**
-Ne — jis ją papildo. Žemėlapio kūrimas (zonų braižymas, skaidymas, sujungimas) vis dar atliekamas
-oficialioje programėlėje. Visa kita čia paprastai patogiau.
+Ne — jis ją papildo. Kai kurie dalykai, pavyzdžiui, programinės įrangos atnaujinimai, vis dar atliekami oficialioje programėlėje. Žemėlapį
+redaguoti galima abiejose: nuo v2.11.0 Toolkit **[Nuotolinio valdymo skirtukas](Remote-Tab-lt)** pervadina, ištrina, sujungia ir skaido
+zonas, o su **✏️ Redaguoti žemėlapį** sukuria zonas, draudžiamas zonas ir koridorius vairuojant vejapjovę.
 
 **Ar dėl jo prarasiu garantiją?**
 Su vejapjove jis bendrauja lygiai taip pat, kaip oficiali programėlė, naudodamas jūsų pačių paskyrą. Tačiau už
@@ -29,10 +30,10 @@ garantijos sąlygų ir vietos įstatymų laikymąsi atsakote jūs. Žr.
 
 ### Ar galiu naudoti Toolkit savo kalba?
 
-Taip. Nustatymai → **Kalba** siūlo 17 kalbų, o prisijungimo ekrane yra toks pat pasirinkimas.
+Taip. Nustatymai → **Kalba** siūlo 24 kalbas, o prisijungimo ekrane yra toks pat pasirinkimas.
 Pasirinkimas išsaugomas serveryje, todėl jo laikosi kiekvienas įrenginys, kuriame atidaromas Toolkit. Wiki puslapiai,
 kurie yra jūsų kalba, iš 📚 mygtuko atidaromi jūsų kalba; dar neišversti puslapiai
-atidaromi anglų kalba. Žr. [Nustatymai](Settings-Tab#-language-).
+atidaromi anglų kalba. Žr. [Nustatymai](Settings-Tab-lt#-kalba-).
 
 ## Naudojimas
 
@@ -59,7 +60,7 @@ Taip. Pasirinkite vejapjovę antraštėje. Kiekvienos vejapjovės žemėlapis la
 niekada nepasiektų ne tos vejapjovės.
 
 **Kurie regionai palaikomi?**
-JAV, Europa, Sidnėjus, Honkongas ir Singapūras — pasirinkite tą, kuriam priklauso jūsų Lymow paskyra.
+JAV rytai (Ohajas) — Amerika, Europa (Airija), Azija ir Ramusis vandenynas (Sidnėjus), Azija ir Ramusis vandenynas (Honkongas) ir Azija ir Ramusis vandenynas (Singapūras) — pasirinkite tą, kuriam priklauso jūsų Lymow paskyra.
 
 ---
 
@@ -95,10 +96,10 @@ skaičių, kurį vejapjovė apribodavo iki maksimumo, tad peiliai **visą laiką
 Rodyti pavadinimus yra sąžininga. *Išmatuotas* rpm yra
 **[Išplėstiniai duomenys](Advanced-Data-Tab-lt)** diagnostikoje.
 
-**Kodėl negaliu keisti pjovimo greičio pjovimo metu?**
-Tam nėra debesies komandos — oficialioje programėlėje šis valdiklis veikia tik per Bluetooth. Pjovimo
-greitis pritaikomas pjovimo **pradžioje**. Toolkit nerodo slankiklio, kuris nieko
-nedarytų.
+**Ar galiu pakeisti pjovimo greitį pjovimo metu?**
+Taip, nuo v2.13: kol vyksta pjovimas, **Vejapjovės nustatymai** rodo skydelį **Tik šiam pjovimui** — pjovimo aukštis,
+pjovimo greitis ir peilių greitis dabartiniam pjovimui, neliečiant jūsų išsaugotų zonų nustatymų. Jei pritaikote, kai
+vejapjovė pjauna, ji pristabdo, atlieka pakeitimą ir tęsia; skydelyje parašyta, ar vejapjovė pakeitimą priėmė.
 
 **Kodėl rašoma „tikslumas“ (precision), o ne „taiklumas“ (accuracy)?**
 Nes tai skirtingi dalykai, o vejapjovės pateikiamas skaičius yra pirmasis. **Tikslumas**
@@ -128,7 +129,7 @@ tempiant atsinaujintų žemėlapio peržiūra — būtent todėl ir yra „Atša
 nespėlioja. Nutrauktas pjovimas neįskaitomas.
 
 **Kodėl palydovinė nuotrauka pasislinkusi mano zonų atžvilgiu?**
-Palydoviniai vaizdai paprastai pasislinkę per metrą kitą. Naudokite **🔓 Užrakinti / sulygiuoti vaizdą** ir vilkite
+Palydoviniai vaizdai paprastai pasislinkę per metrą kitą. Naudokite **🔓 Atrakinti vaizdą** ir vilkite
 *nuotrauką* į vietą — **jūsų zonos niekada nejuda**. Sulygiavimas yra vienas nustatymas vienai vietai ir vaizdų
 teikėjui, bendras visoms ten esančioms vejapjovėms, kiekvienai naršyklei ir kamerų mini žemėlapiams. Turint dvi ar daugiau RTK
 bazių, kiekviena bazė turi savo: **Nustatymai → Multiple RTK → Sulygiuoti vaizdą** *(v2.8.0)*.
@@ -139,15 +140,18 @@ to apskritai nemoka.
 
 **Ar galiu pervadinti zoną be Bluetooth?**
 Taip, per debesį, o Toolkit nuskaito žemėlapį atgal ir patikrina, ar pakeitimas pritaikytas. Naujas pavadinimas
-matomas ir oficialioje programėlėje.
+matomas ir oficialioje programėlėje. Nuo v2.11.0 **[Nuotolinio valdymo skirtukas](Remote-Tab-lt)** taip pat ištrina, sujungia ir skaido
+zonas, o **✏️ Redaguoti žemėlapį** sukuria naujas zonas, draudžiamas zonas ir koridorius bei perbraižo ribas vairuojant
+vejapjovę su gyvu vaizdu — viskas be Bluetooth.
 
 **Ar palaikomas tik perimetro arba tik vidaus pjovimas?**
 Pjovimo tvarka siūlo **Pirmiausia vidus**, **Pirmiausia perimetras** ir **Tik vidus**. Žr.
 **[Pjovimo nustatymai](Cutting-Settings-Explained-lt)**.
 
 **Ar galiu eksportuoti savo duomenis?**
-Taip — RTK žurnalai eksportuojami į CSV/TXT, Įvykių žurnalas turi **📋 Kopijuoti** ir **⬇️ Atsisiųsti (.txt)**, o žemėlapio atsargines kopijas galima
-atsisiųsti kaip `.zip` iš stalinio kompiuterio naršyklės.
+Taip — RTK žurnalai eksportuojami į CSV/TXT, Įvykių žurnalas turi **📋 Kopijuoti** ir **⬇️ Atsisiųsti (.txt)**, o **Nustatymai → Atsarginė
+kopija ir atkūrimas → Atsisiųsti nustatymus** viename faile išsaugo visus nustatymus, nupjautų plotų dažus, šviežumo įrašus ir šilumos žemėlapius.
+Žemėlapio atsarginės kopijos yra atkūrimo taškai, laikomi jūsų Lymow paskyroje (**Nustatymai → Žemėlapiai**).
 
 ---
 
@@ -179,12 +183,13 @@ Toolkit duomenų aplanke jūsų kompiuteryje.
 
 **Ar nuotolinė nuoroda saugi?**
 Ji atveria jūsų valdymo skydelį internetui, apsaugotą jūsų valdymo skydelio slaptažodžiu. Naudokite stiprų,
-unikalų slaptažodį arba likite prie LAN / VPN prieigos. Ji išjungta, kol jos neįjungiate. Žr.
+unikalų slaptažodį arba likite prie LAN / VPN prieigos. Ji įjungta pagal numatytuosius nustatymus; išjunkite **Prieiga iš išorės** (juostoje valdymo
+skydelio viršuje), ir nuoroda bus uždaryta, o ne tik paslėpta. Žr.
 **[Nuotolinė prieiga](Remote-Access-and-Phone-lt)**.
 
-**Kodėl Windows Defender žymi .exe failą?**
-Klaidingas nepasirašyto diegimo failo aptikimas. Naudokite **`.msi`**. Išsamiau —
-**[Diegimas „Windows“](Install-Windows-lt)**.
+**Kodėl Windows Defender pažymėjo .exe failą?**
+Klaidingas nepasirašyto diegimo failo aptikimas. `.exe` nebeskelbiamas — Windows diegimo failas yra **`.msi`**,
+ir Defender jo neliečia. Išsamiau — **[Diegimas „Windows“](Install-Windows-lt)**.
 
 ---
 

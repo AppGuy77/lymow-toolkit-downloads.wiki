@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Calendar-and-Scheduling) · [🇳🇱 Nederlands](Calendar-and-Scheduling-nl) · [🇩🇪 Deutsch](Calendar-and-Scheduling-de) · [🇫🇷 Français](Calendar-and-Scheduling-fr) · [🇪🇸 Español](Calendar-and-Scheduling-es) · [🇩🇰 Dansk](Calendar-and-Scheduling-da) · [🇫🇮 Suomi](Calendar-and-Scheduling-fi) · [🇸🇪 Svenska](Calendar-and-Scheduling-sv) · **🇨🇿 Čeština** · [🇸🇰 Slovenčina](Calendar-and-Scheduling-sk) · [🇭🇺 Magyar](Calendar-and-Scheduling-hu) · [🇪🇪 Eesti](Calendar-and-Scheduling-et) · [🇱🇻 Latviešu](Calendar-and-Scheduling-lv) · [🇱🇹 Lietuvių](Calendar-and-Scheduling-lt) · [🇮🇹 Italiano](Calendar-and-Scheduling-it) · [🇵🇹 Português](Calendar-and-Scheduling-pt)
+🌐 [🇬🇧 English](Calendar-and-Scheduling) · [🇳🇱 Nederlands](Calendar-and-Scheduling-nl) · [🇩🇪 Deutsch](Calendar-and-Scheduling-de) · [🇫🇷 Français](Calendar-and-Scheduling-fr) · [🇪🇸 Español](Calendar-and-Scheduling-es) · [🇩🇰 Dansk](Calendar-and-Scheduling-da) · [🇫🇮 Suomi](Calendar-and-Scheduling-fi) · [🇸🇪 Svenska](Calendar-and-Scheduling-sv) · **🇨🇿 Čeština** · [🇸🇰 Slovenčina](Calendar-and-Scheduling-sk) · [🇭🇺 Magyar](Calendar-and-Scheduling-hu) · [🇪🇪 Eesti](Calendar-and-Scheduling-et) · [🇱🇻 Latviešu](Calendar-and-Scheduling-lv) · [🇱🇹 Lietuvių](Calendar-and-Scheduling-lt) · [🇮🇹 Italiano](Calendar-and-Scheduling-it) · [🇵🇹 Português](Calendar-and-Scheduling-pt) · [🇨🇳 简体中文](Calendar-and-Scheduling-zh) · [🇵🇱 Polski](Calendar-and-Scheduling-pl) · [🇭🇷 Hrvatski](Calendar-and-Scheduling-hr) · [🇸🇮 Slovenščina](Calendar-and-Scheduling-sl) · [🇳🇴 Norsk bokmål](Calendar-and-Scheduling-nb) · [🇲🇾 Bahasa Melayu](Calendar-and-Scheduling-ms) · [🇮🇳 தமிழ்](Calendar-and-Scheduling-ta)
 
 # 🗓️ Kalendář a plánování
 
@@ -44,7 +44,7 @@ Na mapě přepínač **Čerstvost** obarví každou zónu podle toho, **jak dlou
 Prahy ve dnech si nastavíte sami. Je to nejrychlejší způsob, jak zjistit, co je třeba posekat příště.
 Najeďte na zónu myší pro datum 🗓 **„Naposledy posekáno“**.
 
-Zapněte **Pokročilá data**, abyste zahrnuli **všechny sekačky na svém účtu**, takže sdílená zóna se
+Zapněte **Pokročilé**, abyste zahrnuli **všechny sekačky na svém účtu**, takže sdílená zóna se
 počítá podle toho, která sekačka ji posekala naposledy.
 
 > **Nikdy nehádá.** Čerstvost připisuje jen zóny, jejichž posekání **dokončené** sekání
@@ -67,8 +67,8 @@ Vaše volba zapnuto/vypnuto se pamatuje a znovu se ověří pokaždé, když se 
 Začněte tlačítkem **Naplánovat sekání** na kartě Přehled nebo Kalendář.
 
 **Kdy se spustí** *(v2.9.2)*: naplánované sekání počká, až baterie dosáhne úrovně pro pokračování z **Nabít a pokračovat**
-(**80 %**, když je Nabít a pokračovat vypnuté), a se zapnutým Nabít a pokračovat se spustí jen v rámci svých hodin
-**Čas spuštění – Čas ukončení**. Pokud tyto hodiny pro daný den uplynou, sekání se **přeskočí** a dostanete o tom zprávu
+(**80 %**, když je Automatické Nabít a pokračovat vypnuté), a se zapnutým **Nerušit** se spustí jen v rámci svých hodin
+**Čas spuštění – Čas ukončení** — ať je Automatické Nabít a pokračovat zapnuté, nebo vypnuté *(v2.12)*. Při vypnutém Nerušit se může spustit v kteroukoli hodinu. Pokud tyto hodiny pro daný den uplynou, sekání se **přeskočí** a dostanete o tom zprávu
 (protokol událostí a oznámení v telefonu). Spuštění, na které sekačka nezareaguje, se zkusí znovu.
 
 **Pořadí zón** *(v2.9.2)*: **Vybrat zóny…** uvádí vaše zóny v seznamu **Pořadí sekání** tak, jak je postupně zaškrtáváte;
@@ -77,7 +77,7 @@ poprvé objeví.
 
 ### Pravidla opakování
 
-- **Jednou**, **týdně**, nebo **sudé/liché dny**.
+- **Jednou (datum)**, **Týdně (dny)**, nebo **Sudé dny** / **Liché dny**.
 - **Více sekání ve stejný den**, která běží **jedno po druhém** — další začne, když předchozí
   skončí. (Délka sekání se nedá dopředu zjistit, takže řetězení je jediný způsob, jak to udělat
   správně.)
@@ -136,7 +136,7 @@ nebo otevře plánovač **předvyplněný** zónami a nastavením daného sekán
    pásmo** — od verze v1.45.0 vlastní sekce, a stojí za to ji zkontrolovat jako první. To pásmo také
    určuje, pod **který den** se každé sekání v tomto kalendáři zařadí; před verzí v1.45.0 se používalo
    pásmo prohlížeče, takže se sekání pozdě večer mohlo objevit ve špatný den.
-3. **Sekačka se nemohla spustit** — v nabíjecí stanici s poruchou, slabá baterie nebo „sekání v dešti“
+3. **Sekačka se nemohla spustit** — v nabíjecí stanici s poruchou, slabá baterie nebo „Sekání v dešti“
    vypnuté během deště. Zkontrolujte **Protokol událostí** v **[Pokročilá data](Advanced-Data-Tab-cs)**.
 4. **Předchozí úloha ve stejný den neskončila** — zřetězené úlohy čekají na tu předchozí.
 5. **Soupeření o spojení** — pokud oficiální aplikace nebo druhá instalace Toolkitu držela jediné

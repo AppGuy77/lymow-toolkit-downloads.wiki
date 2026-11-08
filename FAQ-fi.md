@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](FAQ) · [🇳🇱 Nederlands](FAQ-nl) · [🇩🇪 Deutsch](FAQ-de) · [🇫🇷 Français](FAQ-fr) · [🇪🇸 Español](FAQ-es) · [🇩🇰 Dansk](FAQ-da) · **🇫🇮 Suomi** · [🇸🇪 Svenska](FAQ-sv) · [🇨🇿 Čeština](FAQ-cs) · [🇸🇰 Slovenčina](FAQ-sk) · [🇭🇺 Magyar](FAQ-hu) · [🇪🇪 Eesti](FAQ-et) · [🇱🇻 Latviešu](FAQ-lv) · [🇱🇹 Lietuvių](FAQ-lt) · [🇮🇹 Italiano](FAQ-it) · [🇵🇹 Português](FAQ-pt)
+🌐 [🇬🇧 English](FAQ) · [🇳🇱 Nederlands](FAQ-nl) · [🇩🇪 Deutsch](FAQ-de) · [🇫🇷 Français](FAQ-fr) · [🇪🇸 Español](FAQ-es) · [🇩🇰 Dansk](FAQ-da) · **🇫🇮 Suomi** · [🇸🇪 Svenska](FAQ-sv) · [🇨🇿 Čeština](FAQ-cs) · [🇸🇰 Slovenčina](FAQ-sk) · [🇭🇺 Magyar](FAQ-hu) · [🇪🇪 Eesti](FAQ-et) · [🇱🇻 Latviešu](FAQ-lv) · [🇱🇹 Lietuvių](FAQ-lt) · [🇮🇹 Italiano](FAQ-it) · [🇵🇹 Português](FAQ-pt) · [🇨🇳 简体中文](FAQ-zh) · [🇵🇱 Polski](FAQ-pl) · [🇭🇷 Hrvatski](FAQ-hr) · [🇸🇮 Slovenščina](FAQ-sl) · [🇳🇴 Norsk bokmål](FAQ-nb) · [🇲🇾 Bahasa Melayu](FAQ-ms) · [🇮🇳 தமிழ்](FAQ-ta)
 
 # UKK
 
@@ -17,8 +17,9 @@ Ei. Se on riippumaton yhteisöprojekti — **ei Lymow'n yhteydessä, hyväksymä
 Ei. Se on ilmainen ja avointa lähdekoodia (GNU AGPL v3).
 
 **Korvaako se virallisen sovelluksen?**
-Ei — se täydentää sitä. Kartoitus (alueiden piirtäminen, jakaminen, yhdistäminen) tehdään edelleen
-virallisessa sovelluksessa. Kaikki muu on yleensä mukavampaa täällä.
+Ei — se täydentää sitä. Jotkin asiat, kuten laiteohjelmistopäivitykset, tehdään yhä virallisessa sovelluksessa. Kartan
+muokkaus toimii molemmissa: versiosta v2.11.0 alkaen Toolkitin **[Kauko-ohjaus-välilehti](Remote-Tab-fi)** nimeää uudelleen, poistaa, yhdistää ja jakaa
+alueita, ja **✏️ Muokkaa karttaa** -toiminnolla se luo alueita, kieltoalueita ja käytäviä ajamalla leikkuria.
 
 **Mitätöikö se takuuni?**
 Se keskustelee leikkurisi kanssa samalla tavalla kuin virallinen sovellus, omalla tililläsi. Mutta sinä olet
@@ -29,10 +30,10 @@ vastuussa takuuehtojesi ja paikallisten lakien noudattamisesta. Katso
 
 ### Voinko käyttää Toolkitia omalla kielelläni?
 
-Kyllä. Asetukset → **Kieli** tarjoaa 17 kieltä, ja kirjautumisruudussa on sama valitsin.
+Kyllä. Asetukset → **Kieli** tarjoaa 24 kieltä, ja kirjautumisruudussa on sama valitsin.
 Valinta tallennetaan palvelimelle, joten jokainen Toolkitin avaava laite noudattaa sitä. Wiki-sivut,
 jotka ovat olemassa kielelläsi, linkitetään 📚-painikkeesta kielelläsi; vielä kääntämättömät sivut
-avautuvat englanniksi. Katso [Asetukset](Settings-Tab#-language-).
+avautuvat englanniksi. Katso [Asetukset](Settings-Tab-fi#-kieli-).
 
 ## Käyttö
 
@@ -59,7 +60,7 @@ Kyllä. Valitse leikkuri yläpalkista. Jokaisen leikkurin kartta pidetään tiuk
 voi koskaan osua väärään.
 
 **Mitä alueita tuetaan?**
-US, Eurooppa, Sydney, Hongkong ja Singapore — valitse se, johon Lymow-tilisi kuuluu.
+Yhdysvaltain itäosa (Ohio) — Amerikka, Eurooppa (Irlanti), Aasia ja Tyynenmeren alue (Sydney), Aasia ja Tyynenmeren alue (Hongkong) ja Aasia ja Tyynenmeren alue (Singapore) — valitse se, johon Lymow-tilisi kuuluu.
 
 ---
 
@@ -95,10 +96,10 @@ jonka leikkuri rajasi maksimiin, eli terä pyöri **koko ajan Turbolla**.
 Nimien näyttäminen on rehellistä. *Mitattu* kierrosluku löytyy
 **[Lisätiedot](Advanced-Data-Tab-fi)**-välilehden diagnostiikasta.
 
-**Miksi en voi muuttaa leikkuunopeutta leikkuun aikana?**
-Sille ei ole pilvikomentoa — virallisessa sovelluksessa se säädin toimii vain Bluetoothilla. Leikkuunopeus
-otetaan käyttöön leikkuun **alussa**. Toolkit ei näytä liukusäädintä, joka ei tekisi
-mitään.
+**Voinko muuttaa leikkuunopeutta kesken leikkuun?**
+Kyllä, versiosta v2.13 alkaen: kun leikkuu on käynnissä, **Leikkurin asetukset** näyttää **Vain tämä leikkuu** -paneelin — leikkuukorkeus,
+leikkuunopeus ja terien nopeus nykyiselle leikkuulle koskematta tallennettuihin alueasetuksiisi. Jos otat muutokset käyttöön, kun
+leikkuri leikkaa, se keskeyttää, tekee muutoksen ja jatkaa; paneeli kertoo, hyväksyikö leikkuri sen.
 
 **Miksi siinä lukee ”tarkkuus” (precision) eikä ”osuvuus” (accuracy)?**
 Koska ne ovat eri asioita, ja leikkurin ilmoittama luku on ensin mainittu. **Tarkkuus (precision)**
@@ -128,7 +129,7 @@ Tuoreus hyvittää vain alueet, jotka **valmiiksi saatu** leikkuu on oikeasti il
 arvaa. Keskeytynyt leikkuu ei laske.
 
 **Miksi satelliittikuva on siirtynyt alueisiini nähden?**
-Satelliittikuvat ovat yleensä noin metrin verran väärässä paikassa. Käytä **🔓 Lukitse / kohdista kuva** ja vedä
+Satelliittikuvat ovat yleensä noin metrin verran väärässä paikassa. Käytä **🔓 Vapauta satelliittikuva** ja vedä
 *kuva* paikoilleen — **alueesi eivät koskaan liiku**. Kohdistus on yksi asetus sijaintia ja satelliittikuvapalvelua
 kohden, ja sitä käyttävät kaikki sen leikkurit, jokainen selain ja kameran pienoiskartat. Jos RTK-tukiasemia on kaksi tai
 enemmän, jokainen tukiasema saa omansa: **Asetukset → Multiple RTK → Kohdista satelliittikuva** *(v2.8.0)*.
@@ -139,15 +140,18 @@ ei pysty tähän lainkaan.
 
 **Voinko nimetä alueen uudelleen ilman Bluetoothia?**
 Kyllä, pilven kautta, ja Toolkit lukee kartan takaisin vahvistaakseen, että muutos meni perille. Uusi nimi
-näkyy myös virallisessa sovelluksessa.
+näkyy myös virallisessa sovelluksessa. Versiosta v2.11.0 alkaen **[Kauko-ohjaus-välilehti](Remote-Tab-fi)** myös poistaa, yhdistää ja jakaa
+alueita, ja **✏️ Muokkaa karttaa** luo uusia alueita, kieltoalueita ja käytäviä ja piirtää rajoja uudelleen ajamalla
+leikkuria livekuvan avulla — kaikki ilman Bluetoothia.
 
 **Tukeeko se pelkän reunan tai pelkän keskiosan leikkaamista?**
 Leikkuujärjestys tarjoaa vaihtoehdot **Keskiosa ensin**, **Reuna ensin** ja **Vain keskiosa**. Katso
 **[Leikkuuasetukset](Cutting-Settings-Explained-fi)**.
 
 **Voinko viedä tietoni?**
-Kyllä — RTK-lokit viedään CSV/TXT-muotoon, Tapahtumalokissa on **📋 Kopioi** ja **⬇️ Lataa (.txt)**, ja kartan varmuuskopiot voi
-ladata `.zip`-tiedostona työpöytäselaimella.
+Kyllä — RTK-lokit viedään CSV/TXT-muotoon, Tapahtumalokissa on **📋 Kopioi** ja **⬇️ Lataa (.txt)**, ja **Asetukset → Varmuuskopio
+ja palautus → Lataa asetukset** tallentaa jokaisen asetuksen sekä leikkuujäljen, tuoreustiedot ja lämpökartat yhteen
+tiedostoon. Kartan varmuuskopiot ovat Lymow-tililläsi säilytettäviä palautuspisteitä (**Asetukset → Kartat**).
 
 ---
 
@@ -179,12 +183,13 @@ Toolkitin datakansiossa tietokoneellasi.
 
 **Onko etälinkki turvallinen?**
 Se avaa ohjauspaneelisi internetiin, ohjauspaneelin salasanasi suojaamana. Käytä vahvaa,
-ainutlaatuista salasanaa tai pitäydy lähiverkko-/VPN-käytössä. Se on pois päältä, ellet ota sitä käyttöön. Katso
+ainutlaatuista salasanaa tai pitäydy lähiverkko-/VPN-käytössä. Se on oletuksena päällä; kytke **Etäkäyttö** pois (ohjauspaneelin
+yläreunan palkissa), niin linkki suljetaan eikä vain piiloteta. Katso
 **[Etäkäyttö](Remote-Access-and-Phone-fi)**.
 
-**Miksi Windows Defender merkitsee .exe-tiedoston?**
-Allekirjoittamattoman asennusohjelman väärä hälytys. Käytä **`.msi`**-tiedostoa. Tarkemmin kohdassa
-**[Asennus Windowsiin](Install-Windows-fi)**.
+**Miksi Windows Defender merkitsi .exe-tiedoston?**
+Allekirjoittamattoman asennusohjelman väärä hälytys. `.exe`-tiedostoa ei enää julkaista — **`.msi`** on Windowsin asennusohjelma,
+eikä Defender puutu siihen. Tarkemmin kohdassa **[Asennus Windowsiin](Install-Windows-fi)**.
 
 ---
 

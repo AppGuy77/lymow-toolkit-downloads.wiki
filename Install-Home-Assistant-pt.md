@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Install-Home-Assistant) · [🇳🇱 Nederlands](Install-Home-Assistant-nl) · [🇩🇪 Deutsch](Install-Home-Assistant-de) · [🇫🇷 Français](Install-Home-Assistant-fr) · [🇪🇸 Español](Install-Home-Assistant-es) · [🇩🇰 Dansk](Install-Home-Assistant-da) · [🇫🇮 Suomi](Install-Home-Assistant-fi) · [🇸🇪 Svenska](Install-Home-Assistant-sv) · [🇨🇿 Čeština](Install-Home-Assistant-cs) · [🇸🇰 Slovenčina](Install-Home-Assistant-sk) · [🇭🇺 Magyar](Install-Home-Assistant-hu) · [🇪🇪 Eesti](Install-Home-Assistant-et) · [🇱🇻 Latviešu](Install-Home-Assistant-lv) · [🇱🇹 Lietuvių](Install-Home-Assistant-lt) · [🇮🇹 Italiano](Install-Home-Assistant-it) · **🇵🇹 Português**
+🌐 [🇬🇧 English](Install-Home-Assistant) · [🇳🇱 Nederlands](Install-Home-Assistant-nl) · [🇩🇪 Deutsch](Install-Home-Assistant-de) · [🇫🇷 Français](Install-Home-Assistant-fr) · [🇪🇸 Español](Install-Home-Assistant-es) · [🇩🇰 Dansk](Install-Home-Assistant-da) · [🇫🇮 Suomi](Install-Home-Assistant-fi) · [🇸🇪 Svenska](Install-Home-Assistant-sv) · [🇨🇿 Čeština](Install-Home-Assistant-cs) · [🇸🇰 Slovenčina](Install-Home-Assistant-sk) · [🇭🇺 Magyar](Install-Home-Assistant-hu) · [🇪🇪 Eesti](Install-Home-Assistant-et) · [🇱🇻 Latviešu](Install-Home-Assistant-lv) · [🇱🇹 Lietuvių](Install-Home-Assistant-lt) · [🇮🇹 Italiano](Install-Home-Assistant-it) · **🇵🇹 Português** · [🇨🇳 简体中文](Install-Home-Assistant-zh) · [🇵🇱 Polski](Install-Home-Assistant-pl) · [🇭🇷 Hrvatski](Install-Home-Assistant-hr) · [🇸🇮 Slovenščina](Install-Home-Assistant-sl) · [🇳🇴 Norsk bokmål](Install-Home-Assistant-nb) · [🇲🇾 Bahasa Melayu](Install-Home-Assistant-ms) · [🇮🇳 தமிழ்](Install-Home-Assistant-ta)
 
 # Instalar a aplicação para Home Assistant (add-on)
 
@@ -62,8 +62,8 @@ termina por si só. Sem copiar/colar. Para a Apple, use o e-mail e a palavra-pas
 > desse navegador.
 
 > **Configuração inicial depois de atualizar para a v1.50.0** (a versão que adicionou o painel na barra lateral): se o
-> painel ou as entidades do seu robô parecerem errados logo após a atualização, abra a configuração **Home
-> Assistant** do Toolkit, escolha **Limpar dados** e depois **Configurar Home Assistant** de novo — e **repita isto
+> painel ou as entidades do seu robô parecerem errados logo após a atualização, abra **Definições → Home
+> Assistant → Home Assistant e automações**, desligue **Ativar Home Assistant e automações** com **os dispositivos do robô e as suas entidades** e **os painéis e a área Lawn** assinalados, depois volte a ligá-lo — e **repita isto uma
 > algumas vezes se necessário** até ficar tudo limpo. É um acerto único depois da mudança de
 > ingress, não uma avaria do seu robô.
 

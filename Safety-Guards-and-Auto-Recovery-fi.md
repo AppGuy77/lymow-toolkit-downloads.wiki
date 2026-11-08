@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Safety-Guards-and-Auto-Recovery) · [🇳🇱 Nederlands](Safety-Guards-and-Auto-Recovery-nl) · [🇩🇪 Deutsch](Safety-Guards-and-Auto-Recovery-de) · [🇫🇷 Français](Safety-Guards-and-Auto-Recovery-fr) · [🇪🇸 Español](Safety-Guards-and-Auto-Recovery-es) · [🇩🇰 Dansk](Safety-Guards-and-Auto-Recovery-da) · **🇫🇮 Suomi** · [🇸🇪 Svenska](Safety-Guards-and-Auto-Recovery-sv) · [🇨🇿 Čeština](Safety-Guards-and-Auto-Recovery-cs) · [🇸🇰 Slovenčina](Safety-Guards-and-Auto-Recovery-sk) · [🇭🇺 Magyar](Safety-Guards-and-Auto-Recovery-hu) · [🇪🇪 Eesti](Safety-Guards-and-Auto-Recovery-et) · [🇱🇻 Latviešu](Safety-Guards-and-Auto-Recovery-lv) · [🇱🇹 Lietuvių](Safety-Guards-and-Auto-Recovery-lt) · [🇮🇹 Italiano](Safety-Guards-and-Auto-Recovery-it) · [🇵🇹 Português](Safety-Guards-and-Auto-Recovery-pt)
+🌐 [🇬🇧 English](Safety-Guards-and-Auto-Recovery) · [🇳🇱 Nederlands](Safety-Guards-and-Auto-Recovery-nl) · [🇩🇪 Deutsch](Safety-Guards-and-Auto-Recovery-de) · [🇫🇷 Français](Safety-Guards-and-Auto-Recovery-fr) · [🇪🇸 Español](Safety-Guards-and-Auto-Recovery-es) · [🇩🇰 Dansk](Safety-Guards-and-Auto-Recovery-da) · **🇫🇮 Suomi** · [🇸🇪 Svenska](Safety-Guards-and-Auto-Recovery-sv) · [🇨🇿 Čeština](Safety-Guards-and-Auto-Recovery-cs) · [🇸🇰 Slovenčina](Safety-Guards-and-Auto-Recovery-sk) · [🇭🇺 Magyar](Safety-Guards-and-Auto-Recovery-hu) · [🇪🇪 Eesti](Safety-Guards-and-Auto-Recovery-et) · [🇱🇻 Latviešu](Safety-Guards-and-Auto-Recovery-lv) · [🇱🇹 Lietuvių](Safety-Guards-and-Auto-Recovery-lt) · [🇮🇹 Italiano](Safety-Guards-and-Auto-Recovery-it) · [🇵🇹 Português](Safety-Guards-and-Auto-Recovery-pt) · [🇨🇳 简体中文](Safety-Guards-and-Auto-Recovery-zh) · [🇵🇱 Polski](Safety-Guards-and-Auto-Recovery-pl) · [🇭🇷 Hrvatski](Safety-Guards-and-Auto-Recovery-hr) · [🇸🇮 Slovenščina](Safety-Guards-and-Auto-Recovery-sl) · [🇳🇴 Norsk bokmål](Safety-Guards-and-Auto-Recovery-nb) · [🇲🇾 Bahasa Melayu](Safety-Guards-and-Auto-Recovery-ms) · [🇮🇳 தமிழ்](Safety-Guards-and-Auto-Recovery-ta)
 
 # Turvavahdit ja automaattinen palautuminen
 
@@ -27,7 +27,7 @@ yhteiset asetukset; kun se on pois päältä, valitset luettelosta leikkurit, jo
 *(v1.46)* Kohdassa **Asetukset → Varoitukset ja virheet** leikkurin ilmoittamat virheet ja varoitukset on
 ryhmitelty sen koneen osan mukaan, mistä ne tulevat — **Terä ja leikkuu, Veto ja pyörät, Jumi, luisto ja
 esteet, Latausasema, lataus ja akku, Navigointi ja reitti, RTK ja paikannus, Anturit ja kamera, Sisäiset ja
-tuntemattomat pysähdykset** sekä lukittu ryhmä **Turvallisuuskriittiset (ei käynnistetä uudelleen)**.
+tuntemattomat pysähdykset**, **Muut viat** (kaikki loput koodit, joita leikkuri voi ilmoittaa) sekä lukittu ryhmä **Turvallisuuskriittiset (ei käynnistetä uudelleen)**.
 Avaa luokka nähdäksesi, mitä kukin vika tarkoittaa, ja valitse kaksi asiaa: käynnistääkö toolkit
 leikkuun uudelleen sen takia, ja **kuinka monta kertaa**.
 
@@ -40,10 +40,13 @@ leikkuri käyttäytyy ilman asennettua toolkitia.
 
 ### Oletuksena päällä
 
-Jokainen vika, jonka Toolkit osaa nimetä, käynnistetään oletuksena uudelleen — kytke **pois** ne, jotka katsot
-mieluummin itse. Kuusi riviä on aluksi **pois**: **Pysähtyi, vikakoodia ei ilmoitettu**, **Koodi, jota Toolkit ei
-tunnista** *(v2.8.0)*, **Terän ylivirta (#78)**, **Alustus epäonnistui toistuvasti (#85)**, **Terä
-juuttunut paksuun ruohoon (#89)** ja **Terän ylikuumeneminen (#90)**.
+Useimmat viat käynnistetään oletuksena uudelleen — kytke **pois** ne, jotka katsot
+mieluummin itse. Nämä ovat aluksi **pois**: **Pysähtyi, vikakoodia ei ilmoitettu**, **Koodi, jota Toolkit ei
+tunnista** *(v2.8.0)*, **Terän ylivirta (E#78)**, **Alustus epäonnistui toistuvasti (E#85)**, **Terä
+juuttunut paksuun ruohoon (E#89)**, **Terän ylikuumeneminen (E#90)** sekä koodit, jotka Toolkit nimesi ensimmäisen kerran versiossa v2.8.6 — akku-, päivitys-, WiFi-,
+Bluetooth-, kartta-, käytävä- ja anturiviat kohdassa **Muut viat** — jotka toimivat edelleen kuin tunnistamaton
+koodi (eli ne käynnistetään uudelleen vain, jos olit kytkenyt **Koodi, jota Toolkit ei tunnista** päälle). Jokainen rivi
+näyttää, onko se päällä.
 
 **Koodi, jota Toolkit ei tunnista** kattaa minkä tahansa vikakoodin, jolle sillä ei ole nimeä. Kukaan ei voi sanoa, onko
 uudelleenkäynnistys sellaisen koodin kohdalla turvallista — kaksi niistä osoittautui tarkoittavan ”kartan ulkopuolella” ja ajoi leikkurin
@@ -87,16 +90,16 @@ siirtyivät mukana.
 | Ennen | Nyt |
 |---|---|
 | Sisällytä terävaroitukset valvontaan | W#11 / W#12 / W#13 / W#32 -rivit kohdassa **Terä ja leikkuu** |
-| Kuittaa puskurijumi automaattisesti (E44) + E44:n kuittausyritysten enimmäismäärä | **Puskuri jumissa (#44)** -rivi kohdassa Esteet ja puskuri |
+| Kuittaa puskurijumi automaattisesti (E44) + E44:n kuittausyritysten enimmäismäärä | **Puskuri jumissa (E#44)** -rivi kohdassa Esteet ja puskuri |
 | Uudelleenyritysten enimmäismäärä (yksi katto kaikelle) | Kunkin vian oma määrä |
-| Akun ollessa vähissä (#31) palaa latausasemalle | **Akku vähissä (#31)** -rivi — se palaa lataukseen, joten sillä ei ole uudelleenyritysten määrää |
+| Akun ollessa vähissä (#31) palaa latausasemalle | **Akku vähissä (E#31)** -rivi — se palaa lataukseen, joten sillä ei ole uudelleenyritysten määrää |
 
-**Moottori ylikuumentunut (#2)** ja **Terän ylikuumeneminen (W#11)** yritettiin ennen versiota v1.46 uudelleen kuten mitä tahansa muutakin
-ja nyt ne odottavat sinua, ellet kytke niitä päälle.
+**Moottori ylikuumentunut (E#2)** ja **Terän ylikuumeneminen (W#11)** odottivat sinua versiosta v1.46 alkaen; versiosta v1.55.0 alkaen
+ne käynnistetään oletuksena uudelleen kuten muutkin nimetyt viat — kytke niiden rivit pois, jos tarkistat ne mieluummin itse.
 
 ### RTK-vikojen palautuminen
 
-Laiteohjelmiston omat RTK- ja paikannus-**virheet** ovat nyt tavallisia rivejä vikaluettelossa kohdassa **RTK & paikannus**, ja ne käynnistetään uudelleen, ellet sulje niitä pois — Kartta-välilehdellä ei ole enää erillistä kytkintä. Se, mikä niissä on erityistä, ei muutu: huono fix on **tila, ei tapahtuma**, joten sen kuittaaminen fixin ollessa yhä huono vain nostaa sen uudelleen. Siksi Toolkit odottaa, että fix palaa ja **pysyy**, ennen jokaista yritystä, eikä pidätetty yritys maksa mitään. Se on eri asia kuin alla olevat tarkkuus- ja linkkivahdit — ne tarkkailevat mitattua laatua ja odottavat sen **palautumista** laskematta.
+Laiteohjelmiston omat RTK- ja paikannus-**virheet** ovat nyt tavallisia rivejä vikaluettelossa kohdassa **RTK ja paikannus**, ja ne käynnistetään uudelleen, ellet sulje niitä pois — Kartta-välilehdellä ei ole enää erillistä kytkintä *(v1.55.0)*. Se, mikä niissä on erityistä, ei muutu: huono fix on **tila, ei tapahtuma**, joten sen kuittaaminen fixin ollessa yhä huono vain nostaa sen uudelleen. Siksi Toolkit odottaa, että fix palaa ja **pysyy**, ennen jokaista yritystä, eikä pidätetty yritys maksa mitään. Se on eri asia kuin alla olevat tarkkuus- ja linkkivahdit — ne tarkkailevat mitattua laatua ja odottavat sen **palautumista** laskematta.
 
 ## 🛟 Nosta leikkuuyksikkö irrottautumiseen
 
@@ -131,10 +134,11 @@ Se keskeyttää leikkurin ja palautuu samoilla asetuksilla kuin yllä.
 
 Tämä on se, joka pelastaa terämoottorin kypsymästä märässä, tuuheassa ruohossa.
 
-## Puskurin jumi (virhe 44 / ”E44”)
+## Puskuri jumissa (E#44)
 
-Yleisin **väärä hälytys** näissä koneissa. Kun käytössä, toolkit **kuittaa sen ja
-jatkaa**, yrittäen uudelleen muutaman sekunnin välein — asetat, kuinka monta yritystä, tai rajattomasti.
+Näiden koneiden yleisin **väärä hälytys**. Sen rivi on **Puskuri jumissa (E#44)** kohdassa **Jumi,
+luisto ja esteet → Esteet ja puskuri**, oletuksena päällä: toolkit **kuittaa sen ja jatkaa**, enintään
+kyseisen rivin yritysmäärän verran (1–100; tyhjä käyttää yleistä **Yritykset**-arvoa).
 
 Versiosta v1.45.0 alkaen se odottaa ensin **Odotus ennen uudelleenkäynnistystä (sekuntia)** -ajan loppuun, kuten jokainen muukin vika. Se
 tapasi kuitata heti riippumatta siitä, mitä olit sinne asettanut, mikä sai asetuksen näyttämään rikkinäiseltä.
@@ -158,9 +162,9 @@ mitä leikkuri ilmoittaa.
 
 Vartija toimii itsenäisesti: Asetuksissa ei tarvitse olla mitään päällä. Valitset laukaisijat:
 
-- **”huonompi kuin” -tarkkuus** -liukusäädin
-- **tauko Float**-kiinnityksellä (leikkurin Float-lukema, noin 40 cm)
-- **tauko, kun Ei paikannusta** (ei lainkaan satelliittipaikannusta tai vain pelkkä GPS metrien tarkkuudella). Arvioidaan kahdesta lukemasta: leikkurin paikannuslipusta ja RTK-vastaanottimen omasta tilasta, jota valvonta kysyy muutaman sekunnin välein — vastaanottimen tuore Kiinnitetty- tai Kelluva-lukema lasketaan paikannukseksi, koska lippu yksin näyttää Vain GPS 5–30 sekuntia jokaisen latausasemalta lähdön jälkeen, vaikka vastaanotin pysyy kiinnitettynä senttimetritarkkuudella (v2.2.2)
+- **Keskeytä, jos tarkkuus on huonompi kuin** -liukusäädin
+- **Keskeytä myös kelluvalla paikannuksella** (leikkurin Float-lukema, noin 40 cm)
+- **Keskeytä myös, kun ei paikannusta** (ei lainkaan satelliittipaikannusta tai vain pelkkä GPS metrien tarkkuudella). Arvioidaan kahdesta lukemasta: leikkurin paikannuslipusta ja RTK-vastaanottimen omasta tilasta, jota valvonta kysyy muutaman sekunnin välein — vastaanottimen tuore Kiinnitetty- tai Kelluva-lukema lasketaan paikannukseksi, koska lippu yksin näyttää Vain GPS 5–30 sekuntia jokaisen latausasemalta lähdön jälkeen, vaikka vastaanotin pysyy kiinnitettynä senttimetritarkkuudella (v2.2.2)
 
 Kaksi lisäsääntöä ovat harmaina, kunnes itse vartija on päällä — asetusta ei koskaan voi kytkeä ilman kytkintä, jota
 se tarvitsee, ja harmaan asetuksen napautus nimeää sen kytkimen. Ikkuna näyttää livenä, mitä vartija näkee ja tekisi,
@@ -190,11 +194,11 @@ ja se on eri ongelma kuin huono satelliittipaikannus — minkä vuoksi se on eri
 - Se tarkoituksella **ei palaa latausasemalle automaattisesti**, koska latausasemalle palaaminen tarvitsee myös yhteyden.
 - Valinnainen: *keskeytä myös silloin, kun yhteys on vain heikko*, ei vain täysin katkennut.
 - **Alue- ja käytäväkohtaisesti:** LoRa-katvealueet seuraavat maastoa, ja monissa niistä leikkuri
-  seuraa reittiään hyvin kameransa avulla — joten jokainen alue tai käytävä voidaan asettaa **keskeyttämään normaalisti**, **vain
-  täydessä katkoksessa** (ohita heikko yhteys siellä) tai **ei koskaan keskeyttämään täällä**. Tiukin voittaa siellä missä ne
+  seuraa reittiään hyvin kameransa avulla — joten jokainen alue tai käytävä voi pitää yleisen asetuksesi (ei ohitusta, oletus) tai
+  se voidaan asettaa tilaan **Vain täydellä katkolla (ohita heikko)** tai **Älä koskaan keskeytä tässä**. Tiukin voittaa siellä missä ne
   menevät päällekkäin, ja aluekohtainen asetus voi olla vain löysempi kuin yleinen asetuksesi.
 - **Ohita latausaseman lähellä:** autotallissa tai ladossa oleva latausasema on pysyvä katvealue; voit käskeä
-  vahdin jättämään leikkurin rauhaan tietyn etäisyyden sisällä siitä, jottei se jää jumiin siihen
+  vahdin jättämään leikkurin rauhaan tietyn etäisyyden sisällä siitä (enintään 15 m), jottei se jää jumiin siihen
   yhteen paikkaan, josta sen on päästävä ajamaan pois.
 
 Molemmat asetetaan kartan 📡 **Yhteyskartta ⚙️** -valikossa — katso
@@ -214,7 +218,7 @@ jumiin jonnekin pihalle.
 ## 🏠 Leikkurin oma ”palaa latausasemalle virheen sattuessa”
 
 Leikkurillasi on **oma** asetuksensa, joka lähettää sen kotiin heti kun se kohtaa minkä tahansa virheen. Se on sama
-asetus kuin virallisessa Lymow-sovelluksessa, ja Toolkit näyttää ja asettaa sen nyt (**Asetukset → Turvallisuus**),
+asetus kuin virallisessa Lymow-sovelluksessa, ja Toolkit näyttää ja asettaa sen nyt (**Asetukset → Varoitukset ja virheet**),
 jottei näiden kahden tarvitse koskaan olla eri mieltä.
 
 **Se ohittaa automaattisen jatkon, ja se voittaa aina.** Leikkuri toimii sekunneissa virheestä, kun taas
@@ -235,7 +239,7 @@ Kummassakin tapauksessa Toolkit kirjaa vaihdon tapahtumalokiin.
 **Se, lähettääkö se leikkurin sen jälkeen taas ulos, on sinun päätöksesi, ei Toolkitin.** Versiosta v1.46.2 alkaen
 kesken jäänyt leikkuu jatketaan latauksen jälkeen vain, kun **Lataa ja jatka** on kytketty päälle
 (**Asetukset → Lataa ja jatka**, tallennettu leikkurille) — se lähtee ulos **sinun** ”Jatka, kun ladattu”
--tasollasi, ja versiosta v2.7.4 alkaen vain leikkurin Aloitusajan ja Päättymisajan välillä, kuten leikkuri itsekin.
+-tasollasi, ja kun **Älä häiritse** on päällä, vain leikkurin Aloitusajan ja Päättymisajan välillä, kuten leikkuri itsekin.
 Tuon asetuksen ollessa pois leikkuu pysyy pysäköitynä, kunnes jatkat sitä itse.
 
 **Latausasemalle palauttaminen on käsky.** Jos lähetät leikkurin kotiin Latausasemalle-painikkeella, se pysyy kotona myös
@@ -245,15 +249,15 @@ taas ulos. Kun toinen Toolkit tai sovellus käyttää jatkuvasti samaa Lymow-til
 ennen kuin se loppuu (ilmoituspalkki kertoo siitä). Ennen versiota v1.46.2 Toolkit saattoi tuoda sen itse takaisin ulos, kun se oli latautunut — myös silloin,
 kun olit latausasemalle laittanut sen tarkoituksella, saadaksesi sen pois sateesta.
 
-## 📡 Heikko RTK-signaali (#15)
+## 📡 Heikko RTK-signaali (E#15)
 
 Heikko RTK-signaali on **tila, ei kertaluonteinen tapahtuma**. Vian kuittaaminen signaalin ollessa yhä
 heikko vain nostaa sen uudelleen, joten versiosta v1.46.2 alkaen palautuminen **odottaa, että paikannus palaa ja pysyy
 paikallaan** ennen kuittaamista. Odotellessa pidätetyt yritykset **eivät vähennä uudelleenyritysrajaasi**, joten
 leikkuria, joka menettää paikannuksensa puun alla muutamaksi minuutiksi, ei hylätä kolmen yrityksen jälkeen.
 
-Sen kytkin ja uudelleenyritysten määrä ovat muiden RTK-säätimien kanssa, kohdassa **Tarkkuuskartta** kartalla — ei
-Varoitukset ja virheet -listassa.
+Versiosta v1.55.0 alkaen sen kytkin ja uudelleenyritysten määrä ovat tavallinen rivi, **Heikko RTK-signaali (E#15)**, kohdassa **RTK ja
+paikannus** valikossa **Asetukset → Varoitukset ja virheet**.
 
 ## 🚫 Peruuta leikkuut, joita Toolkit ei aloittanut *(v2.8.1)*
 
@@ -295,12 +299,12 @@ Kyseisen lokin **⬇️ Lataa (.txt)** on se, mikä kannattaa liittää virheilm
 
 | Vahti | Ehdotus |
 |---|---|
-| Puskurin jumi (E44) automaattinen kuittaus | **Päällä** — se on lähes aina väärä hälytys |
+| **Puskuri jumissa (E#44)** -rivi | **Päällä** (oletus) — se on lähes aina väärä hälytys |
 | Vikojen uudelleenkäynnistykset | Kaikki käynnistyy nyt oletuksena uudelleen — kytke **pois** ne viat, jotka katsot mieluummin itse, ja pidä globaalit **Yritykset** maltillisina (kourallinen, ei kymmeniä) |
-| Terän vastus | **Päällä** |
+| Terän vastus (**Pysäytä leikkuri, kun vika ilmenee kesken leikkuun** / **…kun se kohtaa vastusta**) | **Päällä** |
 | RTK-tarkkuusvahti | **Päällä**, löysä yleisesti, tiukka teiden tai pudotusten lähellä olevilla alueilla |
 | RTK-yhteysvahti | **Päällä**, jos leikkuri on koskaan mennyt offline-tilaan kesken leikkuun — sitten vapauta ne tietyt katvealueet, jotka olet vahvistanut Yhteyskartalla |
-| Akku vähissä → latausasemalle | **Päällä** |
+| **Akku vähissä (E#31)** -rivi — palaa latausasemalle | **Päällä** |
 | Nosta leikkuuyksikkö irrottautumiseen | **Päällä**, jos leikkaat korkeaa tai epätasaista maastoa — 2 yritystä, 90 s palautus |
 
 Aloita varovaisesti, katso sitten **Tapahtumalokia** viikon jälkeen. Jos vahti keskeyttää

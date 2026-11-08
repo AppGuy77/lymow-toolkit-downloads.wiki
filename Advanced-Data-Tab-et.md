@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Advanced-Data-Tab) · [🇳🇱 Nederlands](Advanced-Data-Tab-nl) · [🇩🇪 Deutsch](Advanced-Data-Tab-de) · [🇫🇷 Français](Advanced-Data-Tab-fr) · [🇪🇸 Español](Advanced-Data-Tab-es) · [🇩🇰 Dansk](Advanced-Data-Tab-da) · [🇫🇮 Suomi](Advanced-Data-Tab-fi) · [🇸🇪 Svenska](Advanced-Data-Tab-sv) · [🇨🇿 Čeština](Advanced-Data-Tab-cs) · [🇸🇰 Slovenčina](Advanced-Data-Tab-sk) · [🇭🇺 Magyar](Advanced-Data-Tab-hu) · **🇪🇪 Eesti** · [🇱🇻 Latviešu](Advanced-Data-Tab-lv) · [🇱🇹 Lietuvių](Advanced-Data-Tab-lt) · [🇮🇹 Italiano](Advanced-Data-Tab-it) · [🇵🇹 Português](Advanced-Data-Tab-pt)
+🌐 [🇬🇧 English](Advanced-Data-Tab) · [🇳🇱 Nederlands](Advanced-Data-Tab-nl) · [🇩🇪 Deutsch](Advanced-Data-Tab-de) · [🇫🇷 Français](Advanced-Data-Tab-fr) · [🇪🇸 Español](Advanced-Data-Tab-es) · [🇩🇰 Dansk](Advanced-Data-Tab-da) · [🇫🇮 Suomi](Advanced-Data-Tab-fi) · [🇸🇪 Svenska](Advanced-Data-Tab-sv) · [🇨🇿 Čeština](Advanced-Data-Tab-cs) · [🇸🇰 Slovenčina](Advanced-Data-Tab-sk) · [🇭🇺 Magyar](Advanced-Data-Tab-hu) · **🇪🇪 Eesti** · [🇱🇻 Latviešu](Advanced-Data-Tab-lv) · [🇱🇹 Lietuvių](Advanced-Data-Tab-lt) · [🇮🇹 Italiano](Advanced-Data-Tab-it) · [🇵🇹 Português](Advanced-Data-Tab-pt) · [🇨🇳 简体中文](Advanced-Data-Tab-zh) · [🇵🇱 Polski](Advanced-Data-Tab-pl) · [🇭🇷 Hrvatski](Advanced-Data-Tab-hr) · [🇸🇮 Slovenščina](Advanced-Data-Tab-sl) · [🇳🇴 Norsk bokmål](Advanced-Data-Tab-nb) · [🇲🇾 Bahasa Melayu](Advanced-Data-Tab-ms) · [🇮🇳 தமிழ்](Advanced-Data-Tab-ta)
 
 # 📜 Täpsemate andmete vaheleht
 
@@ -9,11 +9,11 @@ vajalik — kuid siit vaatad siis, kui midagi läks valesti, ja just see teeb he
 
 Sinu lõpetatud niitmised ja jooksvad kogusummad: niidetud pindala, kulunud aeg, lõpetatud niitmiste arv.
 
-**Laadi see alla.** Niitmisajaloo sektsioonis on **ekspordivahemik** — Täna, See nädal, Viimased 30 päeva, Kõik või kohandatud alates/kuni — koos valikutega **📋 Copy · ⬇ CSV · ⬇ TXT**. Fail on jaotatud kolme ossa: sinu **kogusummad**, **iga niitmine** vahemikus (kuupäev, tsoonid, pindala, %, aeg ja kulutatud aku) ning **tsoonipõhine jaotus**. Tsoonipõhised seaded on sinu **praegused** kaardiseaded, sest niiduk salvestab, millised tsoonid iga niitmine niitis, ning selle pindala/aja/%, aga mitte seadeid, mida ta tol ajal kasutas. Suur **Kõik**-eksport loeb kogu pilveajaloo, seega võib see veidi aega võtta — nupud näitavad laadimisikooni ja jäävad keelatuks, kuni fail on valmis, nii et üks puudutus on piisav.
+**Laadi see alla.** Niitmisajaloo sektsioonis on **Ekspordi vahemik** — Täna, See nädal, Viimased 30 päeva, Kõik või kohandatud alates/kuni — koos valikutega **📋 Copy · ⬇ CSV · ⬇ TXT**. Fail on jaotatud kolme ossa: sinu **kogusummad**, **iga niitmine** vahemikus (kuupäev, tsoonid, pindala, %, aeg ja kulutatud aku) ning **tsoonipõhine jaotus**. Tsoonipõhised seaded on sinu **praegused** kaardiseaded, sest niiduk salvestab, millised tsoonid iga niitmine niitis, ning selle pindala/aja/%, aga mitte seadeid, mida ta tol ajal kasutas. Suur **Kõik**-eksport loeb kogu pilveajaloo, seega võib see veidi aega võtta — nupud näitavad laadimisikooni ja jäävad keelatuks, kuni fail on valmis, nii et üks puudutus on piisav.
 
 ## Reaalaja diagnostika 🧰
 
-- **Mootor ja terad** — veo- ja teraprobleemid, millest niiduk teatab, lihtsas keeles:
+- **Mootori ja terade olek** — veo- ja teraprobleemid, millest niiduk teatab, lihtsas keeles:
   ülekuumenemine, kinnijäämine/takistus, ülevool, kinni jäänud, tõstmine/kalle. Siin on ka mootori
   temperatuur ja voolutarve; kõrge vool tähendab, et mootor võitleb millegagi.
 - **Toolkiti arvuti** — vaba ruum kettal, kus on Toolkiti andmed, reaalajas. Alla 2 GB muutub punaseks: Home
@@ -22,8 +22,8 @@ Sinu lõpetatud niitmised ja jooksvad kogusummad: niidetud pindala, kulunud aeg,
   See ütleb ka, kui ketas on **kirjutuskaitstud** (Linux teeb seda pärast kettaviga — ketas võib olla rikkis):
   siis ei saa midagi salvestada, niiduki käsud lähevad ikka välja, aga teatavad, et varukoopiat ei tehtud.
 - **RTK / GPS** — fikseeringu kvaliteet (Fikseering puudub / Ujuv / RTK fikseeritud) Toolkiti otsusena niiduki positsioneerimislipu ja RTK-vastuvõtja enda värske näidu põhjal (märkus ütleb, kumb otsustas, kui need lahku lähevad), horisontaalne täpsus meetrites, jälgitavad satelliidid sageduste kaupa, signaali-müra suhe ja tugijaama parandusandmete vanus (väiksem on värskem ja parem).
-- **Võrk / mobiilne** — millisel ühendusel niiduk on, WiFi nimi ja signaal, LTE signaal, SIM-i olek.
-- **„Kõik“** — kõik niiduki saadetud väärtused, töötlemata kujul. Kasulik, kui keegi palub sul midagi
+- **Võrk / mobiilside** — millisel ühendusel niiduk on, WiFi nimi ja signaal, LTE signaal, SIM-i olek.
+- **Kõik (kõik dekodeeritud väljad)** — kõik niiduki saadetud väärtused, töötlemata kujul. Kasulik, kui keegi palub sul midagi
   konkreetset kontrollida.
 
 Hoia kursorit iga väärtuse kõrval oleval **?**-il, et saada lihtne selgitus, mida see tähendab.
@@ -111,8 +111,7 @@ Kuupäevaga ajalugu kõigest, mis oli oluline:
 - Iga **turvapaus, automaatne jätkamine ja korduskatse** — koos asukoha ja seda vallandanud lugemitega.
 - Iga **viga ja hoiatus, millest niiduk teatab, lihtsasse keelde tõlgituna** — „Tera ülevool“,
   „Niiduk kinni“, „Nõrk RTK signaal“ jne.
-- **Ühendussündmused** — ühenduse katkemised, taasühendumised ja konto konkurents („mõni teine
-  rakendus kasutab seda kontot“).
+- **Ühendussündmused** — ühenduse katkemised, taasühendumised ja konto konkurents („Mõni teine rakendus kasutab selle Lymow konto ühendust“).
 - **RTK tugijaama vahetused** koos iga seerianumbri 4 viimase märgiga ja sellega, kes vahetuse tegi.
 - *(v2.8.1)* **📤 Niidukile saadetud** — iga käsk, mille Toolkit saadab, koos sellega, mis selle saatis, nii et rida „MITTE
   Toolkiti käsul“ saab loendiga kontrollida. Iga muutus selles, mida niiduk teeb, salvestatakse nüüd kohe, kui see
@@ -120,7 +119,7 @@ Kuupäevaga ajalugu kõigest, mis oli oluline:
   Toolkitile, niiduki enda ajakava alustatud niitmine nimetatakse iga kord sellisena ja alustamine, millest niiduk
   teatab hetk hiljem, saab järelrea.
 - *(v2.8.1)* **Lymow' enda sõnumid** (📲 „Niitmine on alanud…“), read **Hoiatused ja vead salvestatud** ja **Tühista
-  niitmised, mida Toolkit ei alustanud: sees/väljas** ning read **😴 Pilveühendus katkestatud / ⏰ Pilveühendus taastatud** koos põhjusega.
+  niitmised, mida Toolkit ei alustanud: sees/väljas** ning read **😴 Pilveühendus katkestatud, kuni seda vaja läheb / ⏰ Pilveühendus taastatud** koos põhjusega.
 
 Igal real on nii **kuupäev** kui ka kellaaeg.
 
@@ -148,7 +147,7 @@ LoRa raadio või GPS-navigatsiooni probleemide jälitamiseks.
   näitas logi, kui tihti *Toolkit* küsis, mitte kui tihti *sinu niiduk* teatas, nii et kiiresti teatav
   niiduk nägi välja täpselt nagu aeglaselt teatav. **See kasutab sisselülitatuna märgatavalt rohkem
   andmesidet — lülita see välja, kui oled salvestamise lõpetanud.**
-- Sordi seda, filtreeri GPS-i või LoRa järgi, **📋 kopeeri** see või **ekspordi CSV- või TXT-vormingus** —
+- Sordi seda, filtreeri GNSS-i või LoRa järgi, **📋 kopeeri** see või **ekspordi CSV- või TXT-vormingus** —
   allalaadimine vastab sellele, millisel vahelehel parasjagu oled.
 - Iga rida algab veeruga **Mower** — milline masin selle tekitas, nii et mitme masina logid jäävad
   eristatavaks —, millele järgneb **Status**: mida see niiduk sel hetkel tegi (Niidab, Pausil, Sõidab

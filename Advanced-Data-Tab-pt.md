@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Advanced-Data-Tab) · [🇳🇱 Nederlands](Advanced-Data-Tab-nl) · [🇩🇪 Deutsch](Advanced-Data-Tab-de) · [🇫🇷 Français](Advanced-Data-Tab-fr) · [🇪🇸 Español](Advanced-Data-Tab-es) · [🇩🇰 Dansk](Advanced-Data-Tab-da) · [🇫🇮 Suomi](Advanced-Data-Tab-fi) · [🇸🇪 Svenska](Advanced-Data-Tab-sv) · [🇨🇿 Čeština](Advanced-Data-Tab-cs) · [🇸🇰 Slovenčina](Advanced-Data-Tab-sk) · [🇭🇺 Magyar](Advanced-Data-Tab-hu) · [🇪🇪 Eesti](Advanced-Data-Tab-et) · [🇱🇻 Latviešu](Advanced-Data-Tab-lv) · [🇱🇹 Lietuvių](Advanced-Data-Tab-lt) · [🇮🇹 Italiano](Advanced-Data-Tab-it) · **🇵🇹 Português**
+🌐 [🇬🇧 English](Advanced-Data-Tab) · [🇳🇱 Nederlands](Advanced-Data-Tab-nl) · [🇩🇪 Deutsch](Advanced-Data-Tab-de) · [🇫🇷 Français](Advanced-Data-Tab-fr) · [🇪🇸 Español](Advanced-Data-Tab-es) · [🇩🇰 Dansk](Advanced-Data-Tab-da) · [🇫🇮 Suomi](Advanced-Data-Tab-fi) · [🇸🇪 Svenska](Advanced-Data-Tab-sv) · [🇨🇿 Čeština](Advanced-Data-Tab-cs) · [🇸🇰 Slovenčina](Advanced-Data-Tab-sk) · [🇭🇺 Magyar](Advanced-Data-Tab-hu) · [🇪🇪 Eesti](Advanced-Data-Tab-et) · [🇱🇻 Latviešu](Advanced-Data-Tab-lv) · [🇱🇹 Lietuvių](Advanced-Data-Tab-lt) · [🇮🇹 Italiano](Advanced-Data-Tab-it) · **🇵🇹 Português** · [🇨🇳 简体中文](Advanced-Data-Tab-zh) · [🇵🇱 Polski](Advanced-Data-Tab-pl) · [🇭🇷 Hrvatski](Advanced-Data-Tab-hr) · [🇸🇮 Slovenščina](Advanced-Data-Tab-sl) · [🇳🇴 Norsk bokmål](Advanced-Data-Tab-nb) · [🇲🇾 Bahasa Melayu](Advanced-Data-Tab-ms) · [🇮🇳 தமிழ்](Advanced-Data-Tab-ta)
 
 # 📜 Separador Dados avançados
 
@@ -14,18 +14,18 @@ Os seus cortes concluídos e os totais acumulados: área cortada, tempo gasto, c
 
 ## Diagnóstico em direto 🧰
 
-- **Motor e lâminas** — problemas de tração e de lâminas comunicados pelo robô, em linguagem simples:
+- **Estado do motor e das lâminas** — problemas de tração e de lâminas comunicados pelo robô, em linguagem simples:
   sobreaquecimento, encravamento/resistência, sobrecorrente, preso, elevação/inclinação. A temperatura do motor e o consumo
   de corrente também estão aqui; corrente elevada significa que o motor está a lutar contra algo.
 - **Computador do Toolkit** — espaço livre no disco onde estão os dados do Toolkit, em direto. Fica vermelho
   abaixo de 2 GB: no Home Assistant é o ponto em que as atualizações de add-ons deixam de ser oferecidas e a base
   de dados pode falhar. Este painel abre mesmo quando a página Armazenamento do Home Assistant não abre.
   Também indica quando a unidade está **só de leitura** (o Linux faz isso após um erro de disco — a unidade pode
-  estar a falhar): nada pode então ser guardado, e os comandos para o corta-relva continuam a sair, mas avisam que não foi guardada nenhuma cópia de segurança.
-- **RTK / GPS** — qualidade da posição (Sem posição / Flutuante / RTK fixo) como veredicto do Toolkit a partir do indicador de posicionamento do corta-relva e da leitura recente do próprio recetor RTK (uma nota diz qual decidiu quando discordam), precisão horizontal em metros, satélites seguidos por banda, relação sinal/ruído e idade dos dados de correção da base (mais baixa = mais recente e melhor).
+  estar a falhar): nada pode então ser guardado, e os comandos para o robô continuam a sair, mas avisam que não foi guardada nenhuma cópia de segurança.
+- **RTK / GPS** — qualidade da posição (Sem posição / Flutuante / RTK fixo) como veredicto do Toolkit a partir do indicador de posicionamento do robô e da leitura recente do próprio recetor RTK (uma nota diz qual decidiu quando discordam), precisão horizontal em metros, satélites seguidos por banda, relação sinal/ruído e idade dos dados de correção da base (mais baixa = mais recente e melhor).
 - **Rede / rede móvel** — em que ligação está o robô, nome e sinal do Wi-Fi, sinal LTE, estado do
   cartão SIM.
-- **«Tudo»** — todos os valores que o robô envia, em bruto. Útil quando alguém lhe pede para verificar
+- **Tudo (todos os campos descodificados)** — todos os valores que o robô envia, em bruto. Útil quando alguém lhe pede para verificar
   algo em concreto.
 
 Passe o rato sobre o **?** junto a qualquer valor para uma explicação simples do que significa.
@@ -113,8 +113,8 @@ Um histórico datado de tudo o que teve importância:
   a desencadearam.
 - Cada **erro e aviso comunicado pelo robô, traduzido para linguagem simples** — «Sobrecorrente
   das lâminas», «Robô preso», «Sinal RTK fraco», e assim por diante.
-- **Eventos de ligação** — quedas de ligação, religações e disputa da conta («outra aplicação está
-  a usar esta conta»).
+- **Eventos de ligação** — quedas de ligação, religações e disputa da conta («Outra aplicação está
+  a usar a ligação desta conta Lymow»).
 - **Mudanças de base RTK**, com os últimos 4 caracteres de cada número de série e quem a trocou.
 - *(v2.8.1)* **📤 Enviado ao robô** — cada comando que o Toolkit envia, com aquilo que o enviou, para que «sem ordem
   do Toolkit» possa ser confirmado com a lista. Cada mudança no que o robô está a fazer passa a ser registada no momento
@@ -122,7 +122,7 @@ Um histórico datado de tudo o que teve importância:
   atribuído ao Toolkit, um corte iniciado pelo próprio agendamento do robô é identificado sempre, e um início que o robô
   anuncia um momento depois recebe uma linha de seguimento.
 - *(v2.8.1)* Linhas **As próprias mensagens da Lymow** (📲 «O corte começou…»), **Avisos e erros guardados** e **Cancelar
-  cortes não iniciados pelo Toolkit: ligado/desligado**, e linhas **😴 Desligado / ⏰ Novamente ligado** com o motivo.
+  cortes não iniciados pelo Toolkit: ligado/desligado**, e linhas **😴 Desligado da nuvem até ser necessário / ⏰ Novamente ligado à nuvem** com o motivo.
 
 Cada linha tem a sua **data**, além da hora.
 
@@ -150,7 +150,7 @@ Para localizar problemas de rádio LoRa ou de navegação GPS.
   antes, o registo mostrava com que frequência *o Toolkit* perguntava e não com que frequência *o seu robô*
   comunicava, por isso um robô que comunicava depressa parecia idêntico a um que comunicava devagar. **Usa
   bastante mais dados enquanto está ligado — desligue-o quando terminar a captura.**
-- Ordene-o, filtre por GPS ou LoRa, **📋 copie-o** ou **exporte para CSV ou TXT** — a transferência corresponde
+- Ordene-o, filtre por GNSS ou LoRa, **📋 copie-o** ou **exporte para CSV ou TXT** — a transferência corresponde
   ao separador em que estiver.
 - Cada linha começa com **Robô** — a máquina que a produziu, para que os registos de várias máquinas continuem
   identificáveis — seguido de **Estado**: o que esse robô estava a fazer nesse momento (A cortar, Em pausa,
@@ -158,7 +158,7 @@ Para localizar problemas de rádio LoRa ou de navegação GPS.
   posição fraca enquanto o robô está na estação debaixo do beiral é normal; os mesmos números durante
   **A cortar** são a falha que anda a perseguir. Ambas as colunas estão também nas transferências CSV e TXT, com
   o estado escrito por extenso.
-- Depois a hora da amostra e as leituras: a qualidade da posição como indicador próprio do corta-relva (**Qual. pos.**) e como veredicto do Toolkit (**Posição** — o indicador elevado por uma leitura recente do recetor RTK, o valor que a proteção de precisão avalia) lado a lado, precisão, idade das correções, débito LoRa por canal, estado da base e taxa de erro, **total de satélites e contagem por banda (L1/L2/L5)**, **relação sinal/ruído por banda**, **interferência de rádio (CW)** e **ganho do recetor (PAG)** por canal, e posição.
+- Depois a hora da amostra e as leituras: a qualidade da posição como indicador próprio do robô (**Qual. pos.**) e como veredicto do Toolkit (**Posição** — o indicador elevado por uma leitura recente do recetor RTK, o valor que a proteção de precisão avalia) lado a lado, precisão, idade das correções, débito LoRa por canal, estado da base e taxa de erro, **total de satélites e contagem por banda (L1/L2/L5)**, **relação sinal/ruído por banda**, **interferência de rádio (CW)** e **ganho do recetor (PAG)** por canal, e posição.
 - Os registos que gravou **antes da v1.41.1** mostram também ambas as colunas — o estado esteve sempre a ser
   gravado, só não era apresentado. Não é preciso gravar nada de novo.
 

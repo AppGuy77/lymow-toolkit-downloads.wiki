@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Settings-Tab) · [🇳🇱 Nederlands](Settings-Tab-nl) · [🇩🇪 Deutsch](Settings-Tab-de) · [🇫🇷 Français](Settings-Tab-fr) · [🇪🇸 Español](Settings-Tab-es) · [🇩🇰 Dansk](Settings-Tab-da) · [🇫🇮 Suomi](Settings-Tab-fi) · [🇸🇪 Svenska](Settings-Tab-sv) · **🇨🇿 Čeština** · [🇸🇰 Slovenčina](Settings-Tab-sk) · [🇭🇺 Magyar](Settings-Tab-hu) · [🇪🇪 Eesti](Settings-Tab-et) · [🇱🇻 Latviešu](Settings-Tab-lv) · [🇱🇹 Lietuvių](Settings-Tab-lt) · [🇮🇹 Italiano](Settings-Tab-it) · [🇵🇹 Português](Settings-Tab-pt)
+🌐 [🇬🇧 English](Settings-Tab) · [🇳🇱 Nederlands](Settings-Tab-nl) · [🇩🇪 Deutsch](Settings-Tab-de) · [🇫🇷 Français](Settings-Tab-fr) · [🇪🇸 Español](Settings-Tab-es) · [🇩🇰 Dansk](Settings-Tab-da) · [🇫🇮 Suomi](Settings-Tab-fi) · [🇸🇪 Svenska](Settings-Tab-sv) · **🇨🇿 Čeština** · [🇸🇰 Slovenčina](Settings-Tab-sk) · [🇭🇺 Magyar](Settings-Tab-hu) · [🇪🇪 Eesti](Settings-Tab-et) · [🇱🇻 Latviešu](Settings-Tab-lv) · [🇱🇹 Lietuvių](Settings-Tab-lt) · [🇮🇹 Italiano](Settings-Tab-it) · [🇵🇹 Português](Settings-Tab-pt) · [🇨🇳 简体中文](Settings-Tab-zh) · [🇵🇱 Polski](Settings-Tab-pl) · [🇭🇷 Hrvatski](Settings-Tab-hr) · [🇸🇮 Slovenščina](Settings-Tab-sl) · [🇳🇴 Norsk bokmål](Settings-Tab-nb) · [🇲🇾 Bahasa Melayu](Settings-Tab-ms) · [🇮🇳 தமிழ்](Settings-Tab-ta)
 
 # ⚙️ Karta Nastavení
 
@@ -25,7 +25,7 @@ Zaškrtněte, co se přenese:
 |---|---|
 | **Nastavení zón a sekání** | limity přesnosti jednotlivých zón, režimy pojistky spojení a nastavení sekání (výška, rychlost sekání, nože, vzor, rozestup, obvod), plus vaše globální nastavení sekání |
 | **Bezpečnost, pojistky, teplotní pásma a čerstvost** | celý panel Varování a chyby (včetně rušení sekání, která Toolkit nespustil), plus prahy pásem teplotní mapy a prahy čerstvosti ve dnech — zašedlé, dokud je zapnuto **Stejné nastavení pro všechny sekačky**, protože všechny sekačky už mají totéž |
-| **Nastavení průjezdu průchody** | režim překážek, výška žacího ústrojí v průchodu, zvednutí kol |
+| **Nastavení průjezdu průchodem** | režim překážek, výška žacího ústrojí v průchodu, zvednutí kol |
 | **Zarovnání satelitního snímku** | posun snímku, který jste přetáhli na místo |
 
 **Zkontrolovat, co se zkopíruje** ukáže plán dřív, než ho potvrdíte. Na žádnou sekačku se nic
@@ -55,7 +55,7 @@ Funguje jen, dokud Toolkit běží, a proto je důležitá stále běžící slu
 Tady také najdete **🛟 Zvednout žací ústrojí pro vyproštění** — při zaseknutí nožů, uvíznuté sekačce
 nebo prokluzu kol zvedne žací ústrojí, pokračuje a po čistém průjezdu se vrátí na vaši výšku, s omezením počtu pokusů.
 
-**🏠 Při chybě se sekačka vrací do stanice** je také tady. To je nastavení **v samotné sekačce** —
+**🏠 Sekačka se při chybě vrátí do stanice** je také tady. To je nastavení **v samotné sekačce** —
 stejné, jaké má oficiální aplikace Lymow — zobrazené a nastavitelné zde, aby se obě aplikace vždy
 shodovaly. V praxi má přednost před automatickým pokračováním: sekačka zamíří domů během několika
 sekund od chyby, dávno předtím, než uplyne čekání automatického pokračování. Vypněte ho, pokud byste
@@ -82,7 +82,7 @@ nastavení tohoto Toolkitu: jiná instalace (doplněk Home Assistant, jiný poč
 ## 💾 Mapy — zálohování a obnova ✅
 
 Zálohujte svou aktuální mapu, **pojmenujte** své zálohy, **obnovte** uloženou mapu a **zkopírujte
-mapu mezi dvěma sekačkami**, které sdílejí stejnou základnovou stanici RTK. Zálohy jsou body obnovy
+mapu mezi dvěma sekačkami**, které sdílejí stejnou základnovou stanici RTK (zobrazte zálohy druhé sekačky a jednu obnovte). Zálohy jsou body obnovy
 v cloudu, takže je můžete obnovit na stejnou sekačku nebo na jinou, kterou vlastníte.
 
 👉 **[Mapy, zóny a zálohy](Maps-Zones-and-Backups-cs)**
@@ -93,14 +93,14 @@ Přeneste Toolkit na jiný počítač nebo platformu (Windows, Mac, Linux, Docke
 ho museli znovu nastavovat.
 
 - **Stáhnout nastavení** uloží jeden soubor se všemi nastaveními, která jste provedli — předvolby, Varování a chyby, plány,
-  nastavení sekání pro jednotlivé zóny, posun úhlu sekání, nastavení průjezdů, lokality, názvy základen RTK, zarovnání
+  nastavení sekání pro jednotlivé zóny, posun úhlu sekání, nastavení průchodů, lokality, názvy základen RTK, zarovnání
   satelitních snímků a vaše volby pro Home Assistant — a navíc to, co ukazuje mapa: vykreslení posekané plochy, záznam
   čerstvosti a teplotní mapy RTK a spojení. Vaše přihlášení, hesla a tokeny v něm nikdy nejsou.
 - V novém Toolkitu se **přihlaste stejným způsobem jako dříve** (e-mail, Google nebo Apple — vaše vzdálená adresa patří
   k vašemu účtu) a pak použijte **Obnovit ze souboru**. Toolkit ukáže, co soubor změní a zda jsou jeho sekačky na tomto
   účtu, uloží kopii vašeho současného nastavení, zapíše nastavení ze souboru a poté každou hodnotu ověří.
 - **Nastavení před obnovením** stáhne tuto kopii, takže obnovení lze vrátit tím, že ji obnovíte.
-- Obnovení počká, dokud některá sekačka seká nebo dokud probíhá sekání na více průchodů či na více map.
+- Obnovení počká, dokud některá sekačka seká nebo dokud probíhá sekání na více průjezdů či na více map.
 - Starý Toolkit nejprve vypněte: dva Toolkity na jednom účtu si konkurují o vzdálenou adresu.
 
 ## 🛰 Multiple RTK 🧰 *(v2.7.1)*
@@ -126,7 +126,7 @@ Když živá kamera ztratí obraz, znovu se připojí sama a Auto samo přepín�
 
 ## 🌍 Účet ✅
 
-Přihlaste se z **kterékoli oblasti** — USA, Evropa, Sydney, Hongkong, Singapur — a v záhlaví je tlačítko
+Přihlaste se z **kterékoli oblasti** — **USA – východ (Ohio) — Amerika**, **Evropa (Irsko)**, **Asie a Tichomoří (Sydney)**, **Asie a Tichomoří (Hongkong)**, **Asie a Tichomoří (Singapur)** — a v záhlaví je tlačítko
 **Odhlásit se**: **Odhlásit se z tohoto zařízení** pro přepnutí oblasti nebo účtu, nebo **Odhlásit se ze všech zařízení**
 *(v2.8.0)* pro ukončení všech relací na vašem účtu Lymow najednou — v oficiální aplikaci na každém telefonu, v každém
 Toolkitu i doplňku Home Assistant. Všichni se pak znovu přihlásí vaším heslem. Pokud se vaše sekačka v seznamu neobjeví, téměř vždy
@@ -137,7 +137,7 @@ je na vině oblast. Viz **[První spuštění a přihlášení](First-Run-and-Si
 Sekce **Světla** (do verze v2.7.2 nazvaná *Noční světla*) ovládá dvě samostatná světla na
 sekačce: **světlomet**, se kterým jezdí v noci, a červené/zelené **indikační LED** na jejím těle.
 
-### 🌙 Jízda v noci
+### 🌙 V noci jezdit se světly
 
 Je to vlastní **Headlight Mode** (režim světlometů) sekačky — stejné nastavení jako v aplikaci Lymow — nastavovaný odsud.
 Toolkit zapíše okno **do sekačky**, ověří, že ho sekačka převzala, a sekačka ho pak dodržuje
@@ -172,8 +172,8 @@ těle (níže), dokud sekačka pracuje — zajišťuje to Toolkit, takže musí 
 Červené a zelené **stavové LED na těle** sekačky — to, co aplikace Lymow nazývá **Vehicle LED**.
 Přepínač je **zapíná nebo vypíná** a vždy ukazuje stav, který nahlásí sama sekačka, takže se změna
 zde projeví i v oficiální aplikaci. Vypnuto je nechá zhasnuté; zapnuto je rozsvítí. Chcete-li je
-rozsvítit jen během hodin nočního světla, použijte **Zahrnout indikační LED** v části *Jízda v noci*
-(výše). V **režimu flotily** vyberte sekačku ve výběru dané sekce — LED každé sekačky jsou její vlastní.
+rozsvítit jen během hodin nočního světla, použijte **Zahrnout indikační LED** v části *V noci jezdit se světly*
+(výše). V **Režimu flotily** vyberte sekačku ve výběru dané sekce — LED každé sekačky jsou její vlastní.
 
 ## 🕐 Časové pásmo 🧰
 
@@ -208,10 +208,10 @@ kterém je právě teď, a upozorní vás, když se pevný posun o hodinu rozejd
 ## 🔋 Nabít a pokračovat ✅
 
 Dva přepínače, oba skutečná nastavení sekačky — každou změnu vidí i oficiální aplikace. Sekačka dodržuje hodiny Nerušit
-bez ohledu na to, zda je Automaticky nabít a pokračovat zapnuté, nebo vypnuté (oficiální aplikace se chová stejně), takže každý
+bez ohledu na to, zda je Automatické Nabít a pokračovat zapnuté, nebo vypnuté (oficiální aplikace se chová stejně), takže každý
 přepínač je nezávislý *(v2.12.1)*.
 
-- **Automaticky nabít a pokračovat** (přepínač) — přepínač Nabít a pokračovat z oficiální aplikace. Zapnuto: sekačka zajede nabíjet
+- **Automatické Nabít a pokračovat** (přepínač) — přepínač Nabít a pokračovat z oficiální aplikace. Zapnuto: sekačka zajede nabíjet
   do stanice při vaší úrovni návratu, a jakmile dosáhne vaší úrovně pro pokračování, znovu vyjede sekání dokončit, v rámci hodin Nerušit.
   Vypnuto: seká, dokud není baterie slabá, a zůstane ve stanici — ani Toolkit ji pak znovu ven nepošle.
 - **Nerušit** (přepínač) — funkce Nerušit z oficiální aplikace. Zapnuto: sekání se smí spustit jen mezi **Časem spuštění** a
@@ -222,9 +222,8 @@ přepínač je nezávislý *(v2.12.1)*.
 - **Vrátit do stanice při** / **Pokračovat po nabití na** — 5–95 % v krocích po 5 %; pokračování je vždy nad návratem.
 - **Hodiny** *(v2.12.0)* — **Pevné časy** = Čas spuštění a Čas ukončení, jak je nastavíte. **Slunce a rosa (automaticky)** =
   Toolkit každý den spočítá hodiny z polohy sekačky a zapíše je do sekačky, takže platí i při zavřeném
-  Toolkitu. **Spustit sekání**: **Minuty po východu slunce** v nastaveném počtu, nebo **Když oschne rosa** podle
-  předpovědi počasí. **Zastavit sekání**: **Při západu slunce** (minus **Minuty před západem slunce**), nebo **Když začne padat rosa** podle
-  předpovědi — což může být za suchého večera dlouho po setmění. Volba podle předpovědi vás nejprve požádá o souhlas se sdílením
+  Toolkitu. **Spustit sekání**: **Minuty po východu slunce** v nastaveném počtu, nebo **Když oschne rosa (předpověď počasí)**. **Zastavit sekání**: **Při západu slunce** (minus **Minuty před západem slunce**), nebo **Když začne padat rosa (předpověď počasí)**
+  — což může být za suchého večera dlouho po setmění. Volba podle předpovědi vás nejprve požádá o souhlas se sdílením
   **oblasti** vaší sekačky (její poloha zaokrouhlená zhruba na 11 km, nikdy přesné místo) s bezplatnou meteorologickou
   službou Open-Meteo; předpověď se stahuje až po vašem souhlasu, každé 3 hodiny a každý den, a **Ukončit sdílení** to ukončí. Pokud
   předpověď ten den nelze získat, hodiny se řídí východem slunce + vašimi minutami a západem slunce a stavový řádek to uvede.
@@ -237,9 +236,10 @@ sekačku po nabití posílá zpět ven. Pokud by časy v aplikaci Lymow někdy v
 
 ## 🌐 Jazyk 🧰
 
-**Zobrazit Toolkit v** jednom ze 17 jazyků: angličtina (US), angličtina (UK), nizozemština,
+**Zobrazit Toolkit v jazyce** — jednom z 24 jazyků: angličtina (US), angličtina (UK), nizozemština,
 němčina, francouzština, španělština, dánština, finština, švédština, čeština, slovenština,
-maďarština, estonština, lotyština, litevština, italština a portugalština. Každá karta, nápověda,
+maďarština, estonština, lotyština, litevština, italština, portugalština, zjednodušená čínština, polština,
+chorvatština, slovinština, norština, malajština a tamilština. Každá karta, nápověda,
 zpráva i odkazy na wiki se jím řídí a data a časy se píšou tak, jak je píše váš jazyk.
 
 Volba se **uloží na server**, takže je standardem pro celou instalaci — každý prohlížeč, telefon i
@@ -264,11 +264,11 @@ mohli porovnat s oficiální aplikací.
 | **Sekání v dešti** | Jestli bude sekačka sekat v dešti. Když je vypnuté a je detekován déšť, sekačka se vrátí do stanice a vy dostanete upozornění — a plán, který se spustí za deště, sekání nezahájí. |
 | **Parkovací brzda při nabíjení** | Parkovací brzda pro stanici: **Zapnuto** při nabíjení zablokuje kola sekačky, aby se nemohla rozjet ani být stlačena z nabíjecích kontaktů. **Vypnuto** je nechá volná. *(Před v1.48.1 se jmenovala „Charging lock“.)* |
 | **Cesta návratu do stanice** | Trasa domů. **Přímá cesta** jede rovnou přes trávník; **Po obvodu** jede místo toho podél okraje zóny — delší, ale drží se hranice. *(Nové ve v1.48.1.)* |
-| **Ignorovat plevel a mladé stromky při přejezdu** | Přepínač z oficiální aplikace *(v2.12.0)*: když je vyhýbání překážkám nastavené na Chytrý, **Zapnuto** nechá sekačku projet plevelem a tenkými mladými stromky, místo aby je objížděla; **Vypnuto** s nimi zachází jako s překážkami. Uloženo v sekačce; zobrazuje se jen tehdy, když je vyhýbání překážkám Chytrý. |
+| **Ignorovat plevel a mladé stromky při přejezdu** | Přepínač z oficiální aplikace *(v2.12.0)*: když je vyhýbání překážkám nastavené na Chytrý, **Zapnuto** nechá sekačku přejet přes plevel a mladé stromky, když jede s vypnutými noži (do jiné zóny nebo zpět do stanice), místo aby je objížděla; **Vypnuto** je objíždí. Uloženo v sekačce; použitelné jen tehdy, když je vyhýbání překážkám Chytrý, a ke změně musí sekačka nečinně stát. |
 
-Všechna tři jsou uložená **v sekačce**, takže platí i pro naplánovaná sekání a pro sekání spuštěná z
-oficiální aplikace. Když některé změníte, Toolkit ho ze sekačky zpětně načte a nahlásí ho jako
-uložené teprve poté, co ho sekačka potvrdí.
+Všechna čtyři jsou uložena **v sekačce**, takže platí i pro naplánovaná sekání a pro sekání spuštěná z
+oficiální aplikace. Když jedno z nich změníte, Toolkit ho ze sekačky zpětně načte a jako
+uložené ho ohlásí, až když ho sekačka potvrdí.
 
 > **Opraveno ve v1.48.1:** kterékoli z těchto nastavení, jehož hodnotou je „nula“ — **Sekání v dešti → Vypnuto**,
 > **Parkovací brzda při nabíjení** a **Po obvodu** — se cestou k sekačce zahazovalo, takže sekačka
@@ -327,47 +327,25 @@ stanice“ pro každé. Tyto ovládací prvky najdete v nastavení **Teplotní m
 
 👉 **[Teplotní mapy RTK a spojení](RTK-and-Link-Heat-Maps-cs)**
 
-## 🔑 Heslo k dashboardu
+## 🔑 Heslo k dashboardu — není v Nastavení
 
 Heslo chránící samotnou webovou stránku — oddělené od vašeho účtu Lymow. Je to to, co brání komukoli
 jinému ve vaší síti (nebo na internetu, pokud jste zapnuli vzdálený odkaz) řídit vaši sekačku.
 Zvolte silné.
 
-## 🔔 Aktualizace ✅
+V Nastavení žádný ovládací prvek pro heslo není. Nastavíte ho na první obrazovce Toolkitu (**Vytvořit heslo
+aplikace**, alespoň 4 znaky). Chcete-li ho změnit, použijte na odemykací obrazovce **Zapomněli jste heslo?**: heslo se
+smaže, abyste mohli nastavit nové, a z bezpečnostních důvodů se Toolkit zároveň odhlásí z vašeho účtu Lymow,
+takže se poté do Lymow znovu přihlásíte — dokud to neuděláte, naplánovaná sekání a bezpečnostní pojistky se zastaví. Vaše
+mapy, zálohy a nastavení zůstanou zachovány. Viz **[První spuštění a přihlášení](First-Run-and-Sign-In-cs)**.
 
-Novinka ve **v1.44.0**. Řekne vám, když vyjde nová verze, a na Windows, macOS a Linuxu ji za vás umí
-nainstalovat.
+Druhý zámek pro stejnou obrazovku, **Dvoufázové ověření**, je v sekci **Zabezpečení** —
+viz **[Dvoufázové ověření](Two-Factor-Authentication-cs)**.
 
-| Ovládací prvek | Co dělá |
-|---|---|
-| **Zkontrolovat aktualizace** | Podívat se hned místo čekání na příští naplánovanou kontrolu |
-| **Jak často** | Hodiny, dny, týdně, měsíčně — nebo nikdy |
-| **Instalovat aktualizace automaticky** | Ve výchozím stavu vypnuto. Instaluje v čase, který nastavíte níže |
-| **Instalovat v** | Denní čas pro automatické instalace — zvolte dobu, kdy je sekačka obvykle zadokovaná |
-| **Verze pro návrat** | Vrátit se na starší verzi (jen v1.44.0 a novější) |
+## 🔔 Aktualizace — vlastní karta
 
-Automatická instalace **nikdy neproběhne, když sekačka pracuje** — pokud **kterákoli** sekačka na účtu seká, je
-pozastavená, dokuje nebo se vrací, aktualizace počká, dokud nejsou všechny ve stanici nebo nečinné, místo aby ten den
-přeskočila (od v2.8.1 platí pro každou sekačku, nejen pro tu na obrazovce).
-
-**Verze v2.8.1 jednou zapne automatické aktualizace u každé instalace** (v čase nastaveném zde, když jsou všechny
-sekačky nečinné), s upozorněním; když je zde vypnete, zůstanou vypnuté. Na Linuxu a macOS aktualizace nainstaluje
-balíčky nové verze dřív, než vymění jakýkoli soubor.
-
-**Instalovat v** běží podle vaší sekce **Časové pásmo** výše, ne podle hodin stroje, který Toolkit
-hostuje — NAS nebo server je velmi často nastavený na UTC. Opraveno ve v1.45.0.
-
-Na **Dockeru** a **Home Assistantu** se Toolkit nemůže sám nahradit, takže jeho vlastní ovládací prvky automatické
-instalace jsou tam skryté: Docker se aktualizuje přes `docker compose pull` (karta Aktualizace má podrobný návod
-**Zapnout automatické aktualizace** s nástrojem Watchtower, v2.8.1) a v Home Assistantu Toolkit zapne pro doplněk
-vlastní přepínače Home Assistantu **Auto update** a **Watchdog** (v2.8.1) a zobrazí oba přepínače zde.
-
-Nabízejí se jen skutečná vydání; testovací sestavení se nikdy neinzerují. Kontrola se ptá veřejné
-stránky vydání na GitHubu, jaká je nejnovější verze — nic o vás ani o vaší sekačce se neodesílá a
-můžete ji úplně vypnout.
-
-Docker a Home Assistant upozornění zobrazí, ale aktualizují se svým vlastním způsobem — viz
-**[Aktualizace](Updating-cs)**.
+Aktualizace nejsou sekcí Nastavení: od **v2.7.1** jsou samostatnou kartou **Aktualizace** za Nastavením. Kontrola
+aktualizací, automatické instalace, čas instalace i **Verze pro návrat** jsou tam — viz **[Aktualizace](Updating-cs)**.
 
 ## Nemůžete najít nějaké nastavení?
 

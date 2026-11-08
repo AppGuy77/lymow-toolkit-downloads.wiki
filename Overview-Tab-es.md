@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Overview-Tab) · [🇳🇱 Nederlands](Overview-Tab-nl) · [🇩🇪 Deutsch](Overview-Tab-de) · [🇫🇷 Français](Overview-Tab-fr) · **🇪🇸 Español** · [🇩🇰 Dansk](Overview-Tab-da) · [🇫🇮 Suomi](Overview-Tab-fi) · [🇸🇪 Svenska](Overview-Tab-sv) · [🇨🇿 Čeština](Overview-Tab-cs) · [🇸🇰 Slovenčina](Overview-Tab-sk) · [🇭🇺 Magyar](Overview-Tab-hu) · [🇪🇪 Eesti](Overview-Tab-et) · [🇱🇻 Latviešu](Overview-Tab-lv) · [🇱🇹 Lietuvių](Overview-Tab-lt) · [🇮🇹 Italiano](Overview-Tab-it) · [🇵🇹 Português](Overview-Tab-pt)
+🌐 [🇬🇧 English](Overview-Tab) · [🇳🇱 Nederlands](Overview-Tab-nl) · [🇩🇪 Deutsch](Overview-Tab-de) · [🇫🇷 Français](Overview-Tab-fr) · **🇪🇸 Español** · [🇩🇰 Dansk](Overview-Tab-da) · [🇫🇮 Suomi](Overview-Tab-fi) · [🇸🇪 Svenska](Overview-Tab-sv) · [🇨🇿 Čeština](Overview-Tab-cs) · [🇸🇰 Slovenčina](Overview-Tab-sk) · [🇭🇺 Magyar](Overview-Tab-hu) · [🇪🇪 Eesti](Overview-Tab-et) · [🇱🇻 Latviešu](Overview-Tab-lv) · [🇱🇹 Lietuvių](Overview-Tab-lt) · [🇮🇹 Italiano](Overview-Tab-it) · [🇵🇹 Português](Overview-Tab-pt) · [🇨🇳 简体中文](Overview-Tab-zh) · [🇵🇱 Polski](Overview-Tab-pl) · [🇭🇷 Hrvatski](Overview-Tab-hr) · [🇸🇮 Slovenščina](Overview-Tab-sl) · [🇳🇴 Norsk bokmål](Overview-Tab-nb) · [🇲🇾 Bahasa Melayu](Overview-Tab-ms) · [🇮🇳 தமிழ்](Overview-Tab-ta)
 
 # 📊 Pestaña Resumen
 
@@ -24,7 +24,7 @@ vuelve a bloquear.
 - Arrastra el **borde entre dos columnas** para fijar sus anchos, y el **borde inferior** de una sección para fijar su altura
   (haz doble clic en ese borde para deshacerlo).
 - **Los elementos de la barra de estado** *(v2.9.2)*: con el diseño desbloqueado, la barra de estado del mapa muestra cada elemento como una
-  etiqueta — tócala para mostrarlo (✓) u ocultarlo (+): RTK, Batería, WiFi, 4G, Estado, Progreso del corte, Posición, Último corte terminado.
+  etiqueta — tócala para mostrarlo (✓) u ocultarlo (+): GPS / RTK, Batería, WiFi, 4G, Estado, Progreso del corte, Posición, Último corte terminado.
   El Control remoto guarda su propia elección para sus vistas de cámara; un móvil y un ordenador guardan cada uno la suya.
 - El diseño se guarda en el Toolkit, así que todos los navegadores muestran la misma página. Un móvil muestra una sola columna,
   en el mismo orden; en horizontal aprovecha todo su ancho.
@@ -38,13 +38,13 @@ esta red — así la página empieza arriba del todo.
 
 Una barra compacta en la parte superior, que también se superpone a la cámara a pantalla completa y al mapa:
 
-- **Pin de precisión RTK** — verde = Fijo (precisión centimétrica), naranja = Flotante (aproximada), rojo = sin posición — con el valor en vivo, p. ej. ±0,02 m. El color es el veredicto del Toolkit a partir de dos lecturas, el indicador de posicionamiento del cortacésped y el estado reciente del propio receptor RTK; cuando discrepan, el texto al pasar el ratón por el pin dice cuál decidió.
+- **Marcador de precisión RTK** — verde = Fijo (precisión centimétrica), naranja = Flotante (aproximada), rojo = sin posición — con el valor en vivo, p. ej. ±0,02 m. El color es el veredicto del Toolkit a partir de dos lecturas, el indicador de posicionamiento del robot y el estado reciente del propio receptor RTK; cuando discrepan, el texto al pasar el ratón por el pin dice cuál decidió.
 - Indicador de **batería** y porcentaje.
 - La palabra de **estado** — Cortando, En pausa, Volviendo a la estación, Cargando, Error, etc.
-- Iconos de **Wi-Fi** y **4G** — qué enlace está usando realmente el robot.
+- Iconos de **WiFi** y **4G** — qué enlace está usando realmente el robot.
 
 - **% de progreso** del corte actual.
-- **📡 velocidad del enlace** — bits por segundo en directo en el enlace de radio RTK.
+- **📡 tasa del enlace** — bits por segundo en directo en el enlace de radio RTK.
 
 ## Panel 🧰
 
@@ -82,7 +82,7 @@ Tus zonas RTK reales, dibujadas sobre imágenes de satélite o de callejero.
 - **Satélite** y **Mapa de calles** se activan por separado. Desactiva **los dos** para ocultar el
   fondo por completo y ver solo tus zonas — totalmente sin conexión, y mucho más limpio con una
   conexión lenta. La misma elección se aplica al minimapa de las vistas de cámara.
-- **🔓 Bloquear / alinear imágenes** — las fotos de satélite suelen estar desplazadas un metro o dos. Desbloquea,
+- **🔓 Desbloquear imágenes** / **🔒 Bloquear imágenes** — las fotos de satélite suelen estar desplazadas un metro o dos. Desbloquea,
   **arrastra la foto** hasta que encaje con tus zonas reales y vuelve a bloquearla. **Tus zonas
   nunca se mueven — solo la imagen de fondo**. La alineación es **un solo ajuste por ubicación y
   proveedor de imágenes**: todos los robots de ese jardín, todos los navegadores, los minimapas de la cámara y el enlace del teléfono usan
@@ -93,7 +93,7 @@ Tus zonas RTK reales, dibujadas sobre imágenes de satélite o de callejero.
 - El robot, la estación y la base RTK se dibujan a **tamaño real** (el robot mide 56 cm
   de ancho) y conservan su tamaño correcto al hacer zoom. El robot se desliza suavemente entre actualizaciones de GPS
   en lugar de dar saltos.
-- **📷 Icono de cámara** (arriba a la derecha) abre la vista en directo sin salir del mapa. La cámara ya no es solo de visualización: **Reanudar / Pausar**, **Estación** (que se convierte en **⚠ Borrar error** cuando hay un error) y **Cancelar tarea** están justo sobre la imagen, así que puedes actuar sobre lo que ves — borrar un error, enviar a la estación, cancelar — sin cerrar la cámara. Un banner te avisa si el robot se ha detenido por un error. Un interruptor **Mantener la cámara encendida** (en la ventana emergente y en su pantalla completa) mantiene la vista en directo funcionando cuando haces clic en otra ventana o la minimizas, en lugar de detenerse para ahorrar datos — solo afecta a esta cámara, nunca al control remoto, y en 4G sigue usando datos móviles mientras la ventana está oculta.
+- **📷 Icono de cámara** (arriba a la derecha) abre la vista en directo sin salir del mapa. La cámara ya no es solo de visualización: **Iniciar corte / Pausar / Reanudar**, **Estación** (que se convierte en **⚠ Borrar error** cuando hay un error) y **Cancelar tarea** están justo sobre la imagen, así que puedes actuar sobre lo que ves — borrar un error, enviar a la estación, cancelar — sin cerrar la cámara. Un banner te avisa si el robot se ha detenido por un error. Un interruptor **Mantener la cámara encendida** (en la ventana emergente y en su pantalla completa) mantiene la vista en directo funcionando cuando haces clic en otra ventana o la minimizas, en lugar de detenerse para ahorrar datos — solo afecta a esta cámara, nunca al control remoto, y en 4G sigue usando datos móviles mientras la ventana está oculta.
 - **🎯 Centrar en el robot** (justo debajo del icono de cámara) lleva el mapa hasta el robot y hace zoom
   sobre él — para cuando te has desplazado mirando toda la finca, o estás ampliando una zona
   y no encuentras la máquina. En el modo flota, con varios robots en el mismo mapa, abre un selector para que elijas en qué robot centrar; un robot que aún no ha informado de una posición en vivo se muestra, pero en gris. Solo mueve el mapa: el robot no se toca, y tus capas y la
@@ -127,8 +127,8 @@ Una fila de interruptores controla lo que se pinta encima. Cada uno recuerda si 
 | **Cortado** | El área realmente cortada, tal como la informa el propio robot — incluidos los parches que se ha saltado |
 | **🛰 Mapa de calor de precisión** | Cómo de buena es la posición GPS/RTK en cada punto de tu finca |
 | **📡 Mapa de calor del enlace** | Cómo de sano está el enlace de radio entre la base RTK y el robot en cada punto |
-| **🌱 Frescura** | Cada zona coloreada según el tiempo transcurrido desde su último corte completo |
-| **📍 Marcar en error** | Coloca un marcador allí donde un robot encontró un código de fallo que usted eligió — en toda la flota |
+| **Frescura** | Cada zona coloreada según el tiempo transcurrido desde su último corte completo |
+| **📍 Marcar en error** | Coloca un marcador allí donde un robot encontró un código de fallo que elegiste — en toda la flota |
 
 El **Mapa de calor de precisión** y el **Mapa de calor del enlace** tienen su propia página:
 **[Mapas de calor de RTK y del enlace](RTK-and-Link-Heat-Maps-es)**. La **Frescura** se explica en
@@ -145,7 +145,7 @@ Es la que te muestra **franjas sin cortar y solapamientos**.
 - **Se mantiene al día mientras el corte sigue en marcha**, así que puedes ver cómo se va llenando el césped en lugar de
   esperar a que termine el corte.
 - Solo donde el robot corta de verdad (dentro de tus zonas), en **azul** donde atraviesa un
-  canal, y **nunca** dentro de las zonas de exclusión ni por terreno abierto.
+  pasillo, y **nunca** dentro de las zonas prohibidas ni por terreno abierto.
 - **La pintura muestra únicamente lo que tu robot ha informado haber cortado.** Hasta la v1.48.1 una zona se rellenaba
   entera en cuanto el robot decía que la había terminado — lo que cubría terreno al que el robot nunca llegó:
   alrededor de obstáculos, franjas que se saltó, esquinas en las que no pudo entrar. Desde la **v1.48.2** ese
@@ -177,10 +177,10 @@ correctamente en cualquier caso.
 
 ### Marcar en error en detalle 🧰
 
-El interruptor **📍 Marcar en error** coloca un **marcador de color, tocable, en el mapa en el punto exacto donde un robot encontró un fallo** — así puede ir directamente al punto problemático de su césped en lugar de adivinar dónde se produjo un error.
+El interruptor **📍 Marcar en error** coloca un **marcador de color, tocable, en el mapa en el punto exacto donde un robot encontró un fallo** — así puedes ir directamente al punto problemático de tu césped en lugar de adivinar dónde se produjo un error.
 
-- Abra su **⚙️** y elija los **códigos de error o de aviso** que le interesen (por ejemplo *E44 — Parachoques bloqueado*). La lista es el mismo catálogo de fallos que informa el robot, por lo que nunca se desvía. Pulse **＋** para añadir un código, **✕** para quitar uno y, a continuación, **Guardar**.
-- Los códigos y el color del marcador son **globales: se aplican a todos los robots**. Esto es el Modo flota: los fallos de cada robot aparecen **en directo** en el único mapa compartido, y cada marcador está **etiquetado con el robot** que lo generó (pase el cursor por encima de un marcador, o tóquelo, para ver cuál es), de modo que los marcadores superpuestos nunca resultan ambiguos.
+- Abre su **⚙️** y elige los **códigos de error o de aviso** que te interesen (por ejemplo *E#44 — Parachoques bloqueado*). La lista es el mismo catálogo de errores que informa el robot, por lo que nunca se desvía. Pulsa **＋** para añadir un código, **✕** para quitar uno y, a continuación, **Guardar**.
+- Los códigos y el color del marcador son **globales: se aplican a todos los robots**. Esto es el Modo flota: los fallos de cada robot aparecen **en directo** en el único mapa compartido, y cada marcador está **etiquetado con el robot** que lo generó (pasa el cursor por encima de un marcador, o tócalo, para ver cuál es), de modo que los marcadores superpuestos nunca resultan ambiguos.
 - Cada fallo se marca **donde estaba el robot** cuando ocurrió — la misma posición que su icono en el mapa *(v2.9)*. Cuando
   ese momento no traía ninguna posición, el marcador usa la **última posición conocida** del robot y se señala como **aproximado**
   (un contorno discontinuo y una `~` en la etiqueta). Nunca inventa una posición.
@@ -190,7 +190,7 @@ El interruptor **📍 Marcar en error** coloca un **marcador de color, tocable, 
   **se mantienen tras recargas y reinicios**, también para los robots que no están conectados.
 - En el modo flota con dos o más bases RTK, los marcadores se mueven con las zonas de su robot. Un mapa sin posición GPS dice por
   qué no puede marcar, y si la fuente de fallos falla, lo indica.
-- Un único **color de marcador** para todos los fallos, configurado en el ⚙️ como los demás colores del mapa, y guardado entre navegadores. Toque un marcador para ver el robot, el código, la hora y la posición exacta.
+- Un único **color de marcador** para todos los fallos, configurado en el ⚙️ como los demás colores del mapa, y guardado entre navegadores. Toca un marcador para ver el robot, el código, la hora y la posición exacta.
 
 ### El mapa recuerda dónde lo dejaste *(v1.47)*
 
@@ -214,7 +214,7 @@ Toca las zonas en el mapa para seleccionarlas.
   el **robot** la tenga habilitada, que es la misma regla que usa la aplicación oficial. Si el robot
   de verdad no puede llegar a un sitio, *él* informa «Zona inaccesible» — esa decisión es del
   firmware de Lymow, no del Toolkit.
-- **Renombrar una zona — sin Bluetooth.** Selecciona una zona y pulsa **Renombrar…**. El nombre nuevo
+- **Renombrar una zona — sin Bluetooth.** Selecciona una zona y pulsa **Renombrar zona**. El nombre nuevo
   llega al robot por la nube (el mismo canal que usa la aplicación oficial), y el Toolkit
   **vuelve a leer el mapa** para confirmar que se ha aplicado antes de dar por hecho. Muy útil para nombrar una zona
   recién fusionada. El nuevo nombre también aparece en la aplicación oficial.
@@ -225,12 +225,12 @@ Más: **[Mapas, zonas y copias de seguridad](Maps-Zones-and-Backups-es)**.
 
 Tres botones grandes fijados en la parte inferior de la pantalla, para que no se muevan mientras te desplazas:
 
-- **Cortar / Pausar / Reanudar** — un único botón que sigue el estado del robot. Si un corte **se interrumpió
+- **Iniciar corte / Pausar / Reanudar** — un único botón que sigue el estado del robot. Si un corte **se interrumpió
   a medias** — volvió a cargar, o su propio retorno por error lo llevó a casa — aquí pone
   **Reanudar**, no Iniciar corte, porque la tarea no ha terminado. (Iniciar corte ahí empezaría un
   corte totalmente nuevo y tiraría el resto del corte pendiente.) Mientras el robot está **conduciendo hacia la estación**
   la única opción es **Pausar**.
-- **🏠 Estación** — lo manda a casa, ofreciendo *recargar y reanudar* o *volver y cancelar*. Se
+- **🏠 Estación** — lo manda a casa, ofreciendo *Estación: recargar y reanudar* o *Volver y cancelar: ir a casa y abandonar*. Se
   convierte automáticamente en **⚠ Borrar error** cuando el robot tiene un error, para que puedas borrarlo
   desde el mismo sitio.
 - **Cancelar tarea** — detiene el corte donde está, sin volver a la estación. Sigue disponible para un
@@ -273,7 +273,7 @@ del ángulo de corte**. Parámetros de corte abre todo lo demás sobre *cómo* c
 o se despliegan con el ▸ junto a su nombre — **Patrón de corte** (patrón, ángulo,
 orden de corte, vista previa en vivo de las franjas), **Obstáculos**, **Perímetro** (vueltas del borde y dirección) y
 **Ajustes de pasillos**. Cada grupo recuerda si lo dejaste abierto o cerrado, en este dispositivo. Un
-solo botón **Guardar** conserva lo que cambiaste, y el cortacésped lo usa desde el siguiente corte.
+solo botón **Guardar** conserva lo que cambiaste, y el robot lo usa desde el siguiente corte.
 
 **Formulario o Tabla** *(v2.13)*: el conmutador de la parte superior de Ajustes de corte. **Formulario** es el panel descrito arriba.
 **Tabla** muestra cada zona como una fila y cada ajuste de corte como una columna, con una fila **Todas las zonas** arriba, para
@@ -300,7 +300,7 @@ Para hierba alta o descuidada: corta las zonas seleccionadas **varias veces en u
 - Activa **⧉ Multipasada (recuperación)** bajo los controles del mapa.
 - Arrastra **Número de pasadas** (1–9) — aparecen tantas barras de altura de corte como pasadas, una por cada una.
 - Si quieres, marca **Cortar cada pasada con un ángulo distinto** para un acabado cruzado más limpio.
-- **Perímetro (borde)** controla cuándo se corta el borde: **Cada pasada** (por defecto),
+- **Perímetro (borde)** controla cuándo se corta el borde: **Cada pasada (recomendado)** (por defecto),
   **Solo la primera pasada** o **Solo la última pasada**.
 - Cada pasada puede llevar también su propia **separación entre pasadas**, **velocidad de corte**, **velocidad de las cuchillas** y
   **patrón** — no solo la altura. Cada pasada se configura en el robot y se confirma antes de que empiece a

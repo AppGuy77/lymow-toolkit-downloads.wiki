@@ -1,4 +1,4 @@
-🌐 **🇬🇧 English** · [🇳🇱 Nederlands](Updating-nl) · [🇩🇪 Deutsch](Updating-de) · [🇫🇷 Français](Updating-fr) · [🇪🇸 Español](Updating-es) · [🇩🇰 Dansk](Updating-da) · [🇫🇮 Suomi](Updating-fi) · [🇸🇪 Svenska](Updating-sv) · [🇨🇿 Čeština](Updating-cs) · [🇸🇰 Slovenčina](Updating-sk) · [🇭🇺 Magyar](Updating-hu) · [🇪🇪 Eesti](Updating-et) · [🇱🇻 Latviešu](Updating-lv) · [🇱🇹 Lietuvių](Updating-lt) · [🇮🇹 Italiano](Updating-it) · [🇵🇹 Português](Updating-pt)
+🌐 **🇬🇧 English** · [🇳🇱 Nederlands](Updating-nl) · [🇩🇪 Deutsch](Updating-de) · [🇫🇷 Français](Updating-fr) · [🇪🇸 Español](Updating-es) · [🇩🇰 Dansk](Updating-da) · [🇫🇮 Suomi](Updating-fi) · [🇸🇪 Svenska](Updating-sv) · [🇨🇿 Čeština](Updating-cs) · [🇸🇰 Slovenčina](Updating-sk) · [🇭🇺 Magyar](Updating-hu) · [🇪🇪 Eesti](Updating-et) · [🇱🇻 Latviešu](Updating-lv) · [🇱🇹 Lietuvių](Updating-lt) · [🇮🇹 Italiano](Updating-it) · [🇵🇹 Português](Updating-pt) · [🇨🇳 简体中文](Updating-zh) · [🇵🇱 Polski](Updating-pl) · [🇭🇷 Hrvatski](Updating-hr) · [🇸🇮 Slovenščina](Updating-sl) · [🇳🇴 Norsk bokmål](Updating-nb) · [🇲🇾 Bahasa Melayu](Updating-ms) · [🇮🇳 தமிழ்](Updating-ta)
 
 # Updating
 
@@ -22,7 +22,7 @@ Your data is kept either way.
 
 ## The update notice
 
-A blinking **⚠️** appears next to the **📖** in the header when a new version is available.
+A blinking **⚠️** appears in the header, after **☕ Donate**, when a new version is available.
 Click it to see what changed, then **Update Now** (Windows, macOS, Linux).
 
 It shows even when the mower is offline or no mower is connected *(v2.8.4)*: the Toolkit looks when the page opens,
@@ -45,8 +45,8 @@ section inside Settings — so it is easy to find. Everything below is on that t
 
 | Setting | What it does |
 |---|---|
-| **Check for updates** | Look right now, instead of waiting for the next scheduled check |
-| **How often** | Hours, days, weekly, monthly — or never |
+| **Check for updates** (drop-down) | How often to look: every 4 or 12 hours, daily, weekly, monthly — or never |
+| **Check for updates** (button) | Look right now, instead of waiting for the next scheduled check |
 | **Install updates automatically** | Installs at a time you choose. **v2.8.1 switches it on once for every install**, with a notice — turn it off here and it stays off |
 | **Install at** | The time of day for automatic installs — pick one when the mower is normally docked |
 | **Rollback Version** | Go back to an earlier version |
@@ -78,8 +78,8 @@ Use **Update Now**, or download the newer **`.msi`** and run it. It installs str
 top — any version over any other — and cleans up after itself. The service restarts on its own,
 and your tray icon comes back.
 
-Coming from an old **`.exe`** install? Uninstall that first in Settings → Apps, then install
-the `.msi`.
+Coming from an old **`.exe`** install? Use **Update Now** or run the `.msi` — it takes over the same service and
+install folder and removes the old `.exe` entry from Add/Remove Programs. No need to uninstall first.
 
 **Disk space.** Up to v1.46.1 every machine that had ever updated kept the installer it last used —
 about **143 MB**, with the installation log — and nothing ever removed it. From v1.46.2 both are
@@ -142,12 +142,12 @@ services:
 Then `docker compose pull && docker compose up -d`. From then on updates are a download.
 Your `./data` — login, settings, map backups — is untouched.
 
-**To update automatically**, run [Watchtower](https://containrrr.dev/watchtower/) alongside it:
+**To update automatically**, run [Watchtower](https://hub.docker.com/r/nickfedor/watchtower) (the maintained fork the Updates tab uses) alongside it:
 
 ```bash
 docker run -d --name watchtower --restart unless-stopped \
   -v /var/run/docker.sock:/var/run/docker.sock \
-  containrrr/watchtower --cleanup lymow-toolkit
+  nickfedor/watchtower --cleanup lymow-toolkit
 ```
 
 Your `./data` folder is untouched by any of this.

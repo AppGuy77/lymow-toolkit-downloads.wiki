@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Safety-Guards-and-Auto-Recovery) · [🇳🇱 Nederlands](Safety-Guards-and-Auto-Recovery-nl) · [🇩🇪 Deutsch](Safety-Guards-and-Auto-Recovery-de) · **🇫🇷 Français** · [🇪🇸 Español](Safety-Guards-and-Auto-Recovery-es) · [🇩🇰 Dansk](Safety-Guards-and-Auto-Recovery-da) · [🇫🇮 Suomi](Safety-Guards-and-Auto-Recovery-fi) · [🇸🇪 Svenska](Safety-Guards-and-Auto-Recovery-sv) · [🇨🇿 Čeština](Safety-Guards-and-Auto-Recovery-cs) · [🇸🇰 Slovenčina](Safety-Guards-and-Auto-Recovery-sk) · [🇭🇺 Magyar](Safety-Guards-and-Auto-Recovery-hu) · [🇪🇪 Eesti](Safety-Guards-and-Auto-Recovery-et) · [🇱🇻 Latviešu](Safety-Guards-and-Auto-Recovery-lv) · [🇱🇹 Lietuvių](Safety-Guards-and-Auto-Recovery-lt) · [🇮🇹 Italiano](Safety-Guards-and-Auto-Recovery-it) · [🇵🇹 Português](Safety-Guards-and-Auto-Recovery-pt)
+🌐 [🇬🇧 English](Safety-Guards-and-Auto-Recovery) · [🇳🇱 Nederlands](Safety-Guards-and-Auto-Recovery-nl) · [🇩🇪 Deutsch](Safety-Guards-and-Auto-Recovery-de) · **🇫🇷 Français** · [🇪🇸 Español](Safety-Guards-and-Auto-Recovery-es) · [🇩🇰 Dansk](Safety-Guards-and-Auto-Recovery-da) · [🇫🇮 Suomi](Safety-Guards-and-Auto-Recovery-fi) · [🇸🇪 Svenska](Safety-Guards-and-Auto-Recovery-sv) · [🇨🇿 Čeština](Safety-Guards-and-Auto-Recovery-cs) · [🇸🇰 Slovenčina](Safety-Guards-and-Auto-Recovery-sk) · [🇭🇺 Magyar](Safety-Guards-and-Auto-Recovery-hu) · [🇪🇪 Eesti](Safety-Guards-and-Auto-Recovery-et) · [🇱🇻 Latviešu](Safety-Guards-and-Auto-Recovery-lv) · [🇱🇹 Lietuvių](Safety-Guards-and-Auto-Recovery-lt) · [🇮🇹 Italiano](Safety-Guards-and-Auto-Recovery-it) · [🇵🇹 Português](Safety-Guards-and-Auto-Recovery-pt) · [🇨🇳 简体中文](Safety-Guards-and-Auto-Recovery-zh) · [🇵🇱 Polski](Safety-Guards-and-Auto-Recovery-pl) · [🇭🇷 Hrvatski](Safety-Guards-and-Auto-Recovery-hr) · [🇸🇮 Slovenščina](Safety-Guards-and-Auto-Recovery-sl) · [🇳🇴 Norsk bokmål](Safety-Guards-and-Auto-Recovery-nb) · [🇲🇾 Bahasa Melayu](Safety-Guards-and-Auto-Recovery-ms) · [🇮🇳 தமிழ்](Safety-Guards-and-Auto-Recovery-ta)
 
 # Protections de sécurité et récupération automatique
 
@@ -27,7 +27,7 @@ de ces réglages ; désactivé, vous choisissez dans une liste les tondeuses que
 *(v1.46)* Sous **Réglages → Avertissements et erreurs**, les erreurs et avertissements que la tondeuse peut signaler sont
 regroupés selon la partie de la machine dont ils proviennent — **Lames et coupe, Transmission et roues, Blocage, patinage et
 obstacles, Accostage, charge et batterie, Navigation et trajet, RTK et positionnement, Capteurs et caméra, Arrêts internes et
-inconnus**, ainsi qu'un groupe verrouillé **Critique pour la sécurité (aucun redémarrage)**.
+inconnus**, **Autres défauts** (tous les autres codes que la tondeuse peut signaler), ainsi qu'un groupe verrouillé **Critique pour la sécurité (aucun redémarrage)**.
 Ouvrez une catégorie pour voir ce que signifie chaque erreur et choisir deux choses : si le Toolkit redémarre la
 tonte pour celle-ci, et **combien de fois**.
 
@@ -40,10 +40,13 @@ le comportement de la tondeuse sans le Toolkit installé.
 
 ### Activées par défaut
 
-Chaque erreur que le Toolkit sait nommer redémarre par défaut — **désactivez** celles que vous préférez examiner
-vous-même. Six lignes sont **désactivées** au départ : **Arrêtée, aucun code d'erreur signalé**, **Un code que le Toolkit ne
-reconnaît pas** *(v2.8.0)*, **Surintensité des lames (#78)**, **Échecs répétés de l'initialisation (#85)**, **Lames bloquées
-dans l'herbe épaisse (#89)** et **Surchauffe des lames (#90)**.
+La plupart des erreurs redémarrent par défaut — **désactivez** celles que vous préférez examiner
+vous-même. Celles-ci sont **désactivées** au départ : **Arrêtée, aucun code d'erreur signalé**, **Un code que le Toolkit ne
+reconnaît pas** *(v2.8.0)*, **Surintensité des lames (E#78)**, **Échecs répétés de l'initialisation (E#85)**, **Lames bloquées
+dans l'herbe épaisse (E#89)**, **Surchauffe des lames (E#90)**, ainsi que les codes que le Toolkit a nommés pour la première fois dans la v2.8.6 — erreurs de batterie, de mise à jour, de WiFi,
+de Bluetooth, de carte, de passage et de capteur sous **Autres défauts** — qui continuent de se comporter comme un code non reconnu
+(elles ne sont donc redémarrées que si vous aviez activé **Un code que le Toolkit ne reconnaît pas**). Chaque ligne
+indique si elle est activée.
 
 **Un code que le Toolkit ne reconnaît pas** couvre tout code d'erreur pour lequel il n'a pas de nom. Personne ne peut dire si
 redémarrer sur un tel code est sûr — deux d'entre eux se sont révélés signifier « hors de la carte » et ont envoyé une tondeuse contre une
@@ -87,16 +90,16 @@ ont été conservés.
 | Avant | Maintenant |
 |---|---|
 | Inclure les avertissements des lames dans la surveillance | Les lignes W#11 / W#12 / W#13 / W#32 sous **Lames et coupe** |
-| Effacement auto du pare-chocs coincé (E44) + Tentatives d'effacement E44 max. | La ligne **Pare-chocs coincé (#44)** sous Obstacles et pare-chocs |
+| Effacement auto du pare-chocs coincé (E44) + Tentatives d'effacement E44 max. | La ligne **Pare-chocs coincé (E#44)** sous Obstacles et pare-chocs |
 | Tentatives de redémarrage max. (un seul plafond pour tout) | Le nombre propre à chaque erreur |
-| Sur batterie faible (#31), retour à la station | La ligne **Batterie faible (#31)** — elle rentre charger, elle n'a donc pas de nombre de tentatives |
+| Sur batterie faible (#31), retour à la station | La ligne **Batterie faible (E#31)** — elle rentre charger, elle n'a donc pas de nombre de tentatives |
 
-**Surchauffe moteur (#2)** et **Surchauffe des lames (W#11)** étaient réessayées comme n'importe quelle autre erreur avant
-la v1.46 ; elles vous attendent désormais, sauf si vous les activez.
+**Surchauffe moteur (E#2)** et **Surchauffe des lames (W#11)** vous attendaient depuis la v1.46 ; depuis la v1.55.0, elles
+redémarrent par défaut comme les autres erreurs nommées — désactivez leurs lignes si vous préférez les vérifier vous-même.
 
 ### Récupération des erreurs RTK
 
-Les **erreurs** RTK et de positionnement propres au firmware sont désormais des lignes ordinaires dans la liste des défauts, sous **RTK et positionnement**, redémarrées sauf si vous les excluez — il n'y a plus de commutateur séparé sur l'onglet Carte. Ce qu'elles ont de particulier ne change pas : un mauvais fix est une **condition, pas un événement**, donc en effacer un pendant que le fix est encore mauvais ne fait que le relancer. Le Toolkit attend donc que le fix revienne et **reste** avant chaque tentative, et une tentative retenue ne coûte rien. C'est différent des gardes de précision et de lien ci-dessous — ceux-ci surveillent la qualité mesurée et attendent qu'elle **se rétablisse**, sans compter.
+Les **erreurs** RTK et de positionnement propres au firmware sont désormais des lignes ordinaires dans la liste des défauts, sous **RTK et positionnement**, redémarrées sauf si vous les excluez — il n'y a plus de commutateur séparé sur l'onglet Carte *(v1.55.0)*. Ce qu'elles ont de particulier ne change pas : un mauvais fix est une **condition, pas un événement**, donc en effacer un pendant que le fix est encore mauvais ne fait que le relancer. Le Toolkit attend donc que le fix revienne et **reste** avant chaque tentative, et une tentative retenue ne coûte rien. C'est différent des gardes de précision et de lien ci-dessous — ceux-ci surveillent la qualité mesurée et attendent qu'elle **se rétablisse**, sans compter.
 
 ## 🛟 Relever le plateau pour se dégager
 
@@ -131,10 +134,11 @@ Elle met la tondeuse en pause et récupère avec les mêmes réglages que ci-des
 
 C'est celle-ci qui évite à un moteur de lames de cuire dans l'herbe épaisse et mouillée.
 
-## Pare-chocs coincé (erreur 44 / « E44 »)
+## Pare-chocs coincé (E#44)
 
-La **fausse alerte** la plus fréquente sur ces machines. Lorsqu'elle est activée, le Toolkit **l'efface et
-reprend**, en réessayant toutes les quelques secondes — vous choisissez le nombre de tentatives, ou illimité.
+La **fausse alerte** la plus courante sur ces machines. Sa ligne est **Pare-chocs coincé (E#44)** sous **Blocage,
+patinage et obstacles → Obstacles et pare-chocs**, activée par défaut : le toolkit **l'efface et reprend**, jusqu'au
+nombre de tentatives de cette ligne (1–100 ; vide = les **Tentatives** globales).
 
 Depuis la v1.45.0, il attend d'abord la durée **Attente avant redémarrage (secondes)**, comme pour toute autre erreur. Auparavant, il
 effaçait instantanément quelle que soit la valeur réglée, ce qui donnait l'impression que le réglage ne fonctionnait pas.
@@ -158,9 +162,9 @@ ce que la tondeuse signale.
 
 La protection fonctionne seule : rien dans les Réglages n’a besoin d’être activé. Vous choisissez les déclencheurs :
 
-- un curseur de précision **« pire que »**
-- **pause sur fix Float** (la lecture Float de la tondeuse, environ 40 cm)
-- **pause sur Aucune position** (aucune position satellite, ou seulement un GPS simple précis au mètre). Jugée à partir de deux lectures : l'indicateur de positionnement de la tondeuse et l'état du récepteur RTK lui-même, que la protection demande toutes les quelques secondes — une lecture récente Fixe ou Flottante du récepteur compte comme une position, car l'indicateur seul affiche GPS seul pendant 5 à 30 secondes après chaque départ de la station alors que le récepteur reste Fixe avec une précision centimétrique (v2.2.2)
+- un curseur **Pause si la précision est pire que**
+- **Pause aussi en position flottante** (la lecture Float de la tondeuse, environ 40 cm)
+- **Pause aussi sans position** (aucune position satellite, ou seulement un GPS simple précis au mètre). Jugée à partir de deux lectures : l'indicateur de positionnement de la tondeuse et l'état du récepteur RTK lui-même, que la protection demande toutes les quelques secondes — une lecture récente Fixe ou Flottante du récepteur compte comme une position, car l'indicateur seul affiche GPS seul pendant 5 à 30 secondes après chaque départ de la station alors que le récepteur reste Fixe avec une précision centimétrique (v2.2.2)
 
 Les deux règles supplémentaires sont grisées tant que la protection elle-même n’est pas activée — une option n’est
 jamais activable sans l’interrupteur dont elle a besoin, et un appui sur une option grisée nomme cet interrupteur. La
@@ -191,11 +195,11 @@ et c'est un problème différent d'une mauvaise position satellite — d'où une
 - Elle ne **renvoie délibérément pas à la station**, car l'accostage a lui aussi besoin de la liaison.
 - En option : *pause aussi quand la liaison est seulement faible*, et pas uniquement complètement coupée.
 - **Par zone et par passage :** les zones mortes LoRa suivent le terrain, et dans beaucoup d'entre elles la tondeuse
-  se repère très bien avec sa caméra — chaque zone ou passage peut donc être réglé sur **Pause normale**, **Seulement sur
-  une coupure totale** (ignorer une liaison faible à cet endroit), ou **Ne jamais mettre en pause ici**. Le plus strict l'emporte là où ils
+  se repère très bien avec sa caméra — chaque zone ou passage peut donc garder votre réglage global (aucun remplacement, par défaut) ou
+  être réglé sur **Seulement sur coupure totale (ignorer faible)** ou **Ne jamais mettre en pause ici**. Le plus strict l'emporte là où ils
   se chevauchent, et un réglage par zone ne peut jamais être que plus souple que votre réglage global.
 - **Ignorer près de la station :** une station dans un garage ou une grange est une zone morte permanente ; vous pouvez demander à la
-  protection de laisser la tondeuse tranquille à une certaine distance de celle-ci, pour qu'elle cesse de rester coincée à
+  protection de laisser la tondeuse tranquille à une certaine distance de celle-ci (jusqu'à 15 m), pour qu'elle cesse de rester coincée à
   l'endroit même d'où elle doit pouvoir sortir.
 
 Les deux se règlent dans le 📡 **Chaleur de liaison ⚙️** de la carte — voir
@@ -215,7 +219,7 @@ en plan quelque part dans le jardin.
 ## 🏠 Le « retour à la station sur erreur » propre à la tondeuse
 
 Votre tondeuse a son **propre** réglage qui la renvoie à la station dès qu'elle rencontre une erreur. C'est le même
-réglage que dans l'application Lymow officielle, et le Toolkit l'affiche et le règle désormais (**Réglages → Sécurité**)
+réglage que dans l'application Lymow officielle, et le Toolkit l'affiche et le règle désormais (**Réglages → Avertissements et erreurs**)
 pour que les deux ne puissent jamais se contredire.
 
 **Il prend le pas sur la reprise automatique, et il gagne toujours.** La tondeuse agit en quelques secondes après une erreur, alors que
@@ -236,7 +240,7 @@ Dans les deux cas, le Toolkit consigne la passation dans le journal des événem
 **Qu'elle renvoie ensuite la tondeuse tondre est votre décision, pas celle du Toolkit.** Depuis la v1.46.2, une
 tonte inachevée n'est reprise après la charge que si **Recharger et reprendre** est activé
 (**Réglages → Recharger et reprendre**, enregistré sur la tondeuse) — elle repart au niveau « Reprendre après une charge à »
-que **vous** avez choisi, et depuis la v2.7.4 uniquement entre l'Heure de début et l'Heure de fin de la tondeuse, comme la tondeuse elle-même.
+que **vous** avez choisi et, avec **Ne pas déranger** activé, uniquement entre l'Heure de début et l'Heure de fin de la tondeuse, comme la tondeuse elle-même.
 Avec ce réglage désactivé, la tonte reste garée jusqu'à ce que vous la repreniez vous-même.
 
 **L'accostage est une instruction.** Si vous renvoyez la tondeuse à la station avec le bouton Station, elle y reste même
@@ -246,15 +250,15 @@ repartir. Quand un autre Toolkit ou une autre application continue d'utiliser le
 lui-même tant que cela dure (un bandeau l'indique). Avant la v1.46.2, le Toolkit pouvait la faire ressortir de lui-même une fois chargée — y compris
 quand vous l'aviez délibérément renvoyée à la station, pour la mettre à l'abri de la pluie.
 
-## 📡 Signal RTK faible (#15)
+## 📡 Signal RTK faible (E#15)
 
 Un signal RTK faible est une **condition, pas un événement ponctuel**. Effacer l'erreur pendant que le signal est encore
 faible ne fait que la relever, si bien que depuis la v1.46.2 la récupération **attend que la position revienne et reste
 revenue** avant d'effacer. Les tentatives retenues pendant cette attente **ne sont pas décomptées de votre limite de tentatives**, pour qu'une
 tondeuse qui perd sa position sous un arbre pendant quelques minutes ne soit pas abandonnée après trois essais.
 
-Son interrupteur et son nombre de tentatives se trouvent avec les autres commandes RTK, dans **Chaleur de précision** sur la carte — pas
-dans la liste Avertissements et erreurs.
+Depuis la v1.55.0, son interrupteur et son nombre de tentatives sont une ligne ordinaire, **Signal RTK faible (E#15)**, sous **RTK et
+positionnement** dans **Réglages → Avertissements et erreurs**.
 
 ## 🚫 Annuler les tontes non lancées par le Toolkit *(v2.8.1)*
 
@@ -296,12 +300,12 @@ le Toolkit à 3 h du matin ? » est une question à laquelle vous pouvez réelle
 
 | Protection | Suggestion |
 |---|---|
-| Effacement auto du pare-chocs coincé (E44) | **Activé** — c'est presque toujours une fausse alerte |
+| Ligne **Pare-chocs coincé (E#44)** | **Activé** (par défaut) — c'est presque toujours une fausse alerte |
 | Redémarrages de défaut | Tout redémarre par défaut maintenant — désactivez les défauts que vous préférez examiner vous-même, et gardez les **Tentatives** globales modestes (une poignée, pas des dizaines) |
-| Résistance des lames | **Activé** |
+| Résistance des lames (**Arrêter la tondeuse quand une erreur survient en pleine tonte** / **…quand elle rencontre une résistance**) | **Activé** |
 | Protection de précision RTK | **Activé**, souple globalement, strict sur les zones proches des routes ou des dénivelés |
 | Protection de liaison RTK | **Activé** si votre tondeuse est déjà passée hors ligne en pleine tonte — puis exemptez les zones mortes précises que vous avez confirmées sur la carte de chaleur de liaison |
-| Batterie faible → station | **Activé** |
+| Ligne **Batterie faible (E#31)** — retour à la station | **Activé** |
 | Relever le plateau pour se dégager | **Activé** si vous tondez de l'herbe haute ou un terrain irrégulier — 2 tentatives, retour à 90 s |
 
 Commencez prudemment, puis consultez le **Journal des événements** au bout d'une semaine. Si une protection met en pause

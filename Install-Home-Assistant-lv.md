@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Install-Home-Assistant) · [🇳🇱 Nederlands](Install-Home-Assistant-nl) · [🇩🇪 Deutsch](Install-Home-Assistant-de) · [🇫🇷 Français](Install-Home-Assistant-fr) · [🇪🇸 Español](Install-Home-Assistant-es) · [🇩🇰 Dansk](Install-Home-Assistant-da) · [🇫🇮 Suomi](Install-Home-Assistant-fi) · [🇸🇪 Svenska](Install-Home-Assistant-sv) · [🇨🇿 Čeština](Install-Home-Assistant-cs) · [🇸🇰 Slovenčina](Install-Home-Assistant-sk) · [🇭🇺 Magyar](Install-Home-Assistant-hu) · [🇪🇪 Eesti](Install-Home-Assistant-et) · **🇱🇻 Latviešu** · [🇱🇹 Lietuvių](Install-Home-Assistant-lt) · [🇮🇹 Italiano](Install-Home-Assistant-it) · [🇵🇹 Português](Install-Home-Assistant-pt)
+🌐 [🇬🇧 English](Install-Home-Assistant) · [🇳🇱 Nederlands](Install-Home-Assistant-nl) · [🇩🇪 Deutsch](Install-Home-Assistant-de) · [🇫🇷 Français](Install-Home-Assistant-fr) · [🇪🇸 Español](Install-Home-Assistant-es) · [🇩🇰 Dansk](Install-Home-Assistant-da) · [🇫🇮 Suomi](Install-Home-Assistant-fi) · [🇸🇪 Svenska](Install-Home-Assistant-sv) · [🇨🇿 Čeština](Install-Home-Assistant-cs) · [🇸🇰 Slovenčina](Install-Home-Assistant-sk) · [🇭🇺 Magyar](Install-Home-Assistant-hu) · [🇪🇪 Eesti](Install-Home-Assistant-et) · **🇱🇻 Latviešu** · [🇱🇹 Lietuvių](Install-Home-Assistant-lt) · [🇮🇹 Italiano](Install-Home-Assistant-it) · [🇵🇹 Português](Install-Home-Assistant-pt) · [🇨🇳 简体中文](Install-Home-Assistant-zh) · [🇵🇱 Polski](Install-Home-Assistant-pl) · [🇭🇷 Hrvatski](Install-Home-Assistant-hr) · [🇸🇮 Slovenščina](Install-Home-Assistant-sl) · [🇳🇴 Norsk bokmål](Install-Home-Assistant-nb) · [🇲🇾 Bahasa Melayu](Install-Home-Assistant-ms) · [🇮🇳 தமிழ்](Install-Home-Assistant-ta)
 
 # Home Assistant lietotnes (papildinājuma) instalēšana
 
@@ -62,8 +62,8 @@ paroli, kā arī 6 ciparu kodu. Pēc tam skatiet **[Pirmā palaišana un pieraks
 > šī pārlūkprogramma.
 
 > **Pirmreizējā iestatīšana pēc atjaunināšanas uz v1.50.0** (laidiens, kas pievienoja sānjoslas paneli): ja
-> panelis vai jūsu pļāvēja entītijas uzreiz pēc atjaunināšanas izskatās nepareizi, atveriet Toolkit **Home
-> Assistant** iestatīšanu, izvēlieties **Dzēst datus**, pēc tam vēlreiz **Iestatīt Home Assistant** — un **atkārtojiet to
+> panelis vai jūsu pļāvēja entītijas uzreiz pēc atjaunināšanas izskatās nepareizi, atveriet **Iestatījumi → Home
+> Assistant → Home Assistant un automatizācijas**, izslēdziet **Iespējot Home Assistant un automatizācijas** ar atzīmētiem **pļāvēju ierīces un to entītijas** un **informācijas paneļus un Lawn apgabalu**, pēc tam to atkal ieslēdziet — un **atkārtojiet to
 > pāris reizes, ja nepieciešams**, līdz viss parādās pareizi. Tā ir vienreizēja nostabilizēšanās pēc ingress
 > izmaiņām, nevis jūsu pļāvēja kļūme.
 

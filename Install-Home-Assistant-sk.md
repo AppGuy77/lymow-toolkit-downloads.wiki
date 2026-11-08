@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Install-Home-Assistant) · [🇳🇱 Nederlands](Install-Home-Assistant-nl) · [🇩🇪 Deutsch](Install-Home-Assistant-de) · [🇫🇷 Français](Install-Home-Assistant-fr) · [🇪🇸 Español](Install-Home-Assistant-es) · [🇩🇰 Dansk](Install-Home-Assistant-da) · [🇫🇮 Suomi](Install-Home-Assistant-fi) · [🇸🇪 Svenska](Install-Home-Assistant-sv) · [🇨🇿 Čeština](Install-Home-Assistant-cs) · **🇸🇰 Slovenčina** · [🇭🇺 Magyar](Install-Home-Assistant-hu) · [🇪🇪 Eesti](Install-Home-Assistant-et) · [🇱🇻 Latviešu](Install-Home-Assistant-lv) · [🇱🇹 Lietuvių](Install-Home-Assistant-lt) · [🇮🇹 Italiano](Install-Home-Assistant-it) · [🇵🇹 Português](Install-Home-Assistant-pt)
+🌐 [🇬🇧 English](Install-Home-Assistant) · [🇳🇱 Nederlands](Install-Home-Assistant-nl) · [🇩🇪 Deutsch](Install-Home-Assistant-de) · [🇫🇷 Français](Install-Home-Assistant-fr) · [🇪🇸 Español](Install-Home-Assistant-es) · [🇩🇰 Dansk](Install-Home-Assistant-da) · [🇫🇮 Suomi](Install-Home-Assistant-fi) · [🇸🇪 Svenska](Install-Home-Assistant-sv) · [🇨🇿 Čeština](Install-Home-Assistant-cs) · **🇸🇰 Slovenčina** · [🇭🇺 Magyar](Install-Home-Assistant-hu) · [🇪🇪 Eesti](Install-Home-Assistant-et) · [🇱🇻 Latviešu](Install-Home-Assistant-lv) · [🇱🇹 Lietuvių](Install-Home-Assistant-lt) · [🇮🇹 Italiano](Install-Home-Assistant-it) · [🇵🇹 Português](Install-Home-Assistant-pt) · [🇨🇳 简体中文](Install-Home-Assistant-zh) · [🇵🇱 Polski](Install-Home-Assistant-pl) · [🇭🇷 Hrvatski](Install-Home-Assistant-hr) · [🇸🇮 Slovenščina](Install-Home-Assistant-sl) · [🇳🇴 Norsk bokmål](Install-Home-Assistant-nb) · [🇲🇾 Bahasa Melayu](Install-Home-Assistant-ms) · [🇮🇳 தமிழ்](Install-Home-Assistant-ta)
 
 # Inštalácia aplikácie pre Home Assistant (doplnok)
 
@@ -62,8 +62,8 @@ a 6-miestny kód. Potom pozrite **[Prvé spustenie a prihlásenie](First-Run-and
 > toho prehliadača.
 
 > **Prvé nastavenie po aktualizácii na v1.50.0** (vydanie, ktoré pridalo panel v bočnej lište): ak
-> panel alebo entity vašej kosačky vyzerajú hneď po aktualizácii nesprávne, otvorte v Toolkite nastavenie **Home
-> Assistant**, zvoľte **Vymazať údaje** a potom znova **Nastaviť Home Assistant** — a **v prípade potreby to
+> panel alebo entity vašej kosačky vyzerajú hneď po aktualizácii nesprávne, otvorte **Nastavenia → Home
+> Assistant → Home Assistant a automatizácie**, vypnite **Zapnúť Home Assistant a automatizácie** so zaškrtnutými položkami **zariadenia kosačiek a ich entity** a **nástenky a oblasť Lawn**, potom ho znova zapnite — a **v prípade potreby to
 > niekoľkokrát zopakujte**, kým sa všetko nenačíta čisto. Je to jednorazové usadenie po zmene
 > ingressu, nie porucha vašej kosačky.
 

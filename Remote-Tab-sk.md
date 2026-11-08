@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Remote-Tab) · [🇳🇱 Nederlands](Remote-Tab-nl) · [🇩🇪 Deutsch](Remote-Tab-de) · [🇫🇷 Français](Remote-Tab-fr) · [🇪🇸 Español](Remote-Tab-es) · [🇩🇰 Dansk](Remote-Tab-da) · [🇫🇮 Suomi](Remote-Tab-fi) · [🇸🇪 Svenska](Remote-Tab-sv) · [🇨🇿 Čeština](Remote-Tab-cs) · **🇸🇰 Slovenčina** · [🇭🇺 Magyar](Remote-Tab-hu) · [🇪🇪 Eesti](Remote-Tab-et) · [🇱🇻 Latviešu](Remote-Tab-lv) · [🇱🇹 Lietuvių](Remote-Tab-lt) · [🇮🇹 Italiano](Remote-Tab-it) · [🇵🇹 Português](Remote-Tab-pt)
+🌐 [🇬🇧 English](Remote-Tab) · [🇳🇱 Nederlands](Remote-Tab-nl) · [🇩🇪 Deutsch](Remote-Tab-de) · [🇫🇷 Français](Remote-Tab-fr) · [🇪🇸 Español](Remote-Tab-es) · [🇩🇰 Dansk](Remote-Tab-da) · [🇫🇮 Suomi](Remote-Tab-fi) · [🇸🇪 Svenska](Remote-Tab-sv) · [🇨🇿 Čeština](Remote-Tab-cs) · **🇸🇰 Slovenčina** · [🇭🇺 Magyar](Remote-Tab-hu) · [🇪🇪 Eesti](Remote-Tab-et) · [🇱🇻 Latviešu](Remote-Tab-lv) · [🇱🇹 Lietuvių](Remote-Tab-lt) · [🇮🇹 Italiano](Remote-Tab-it) · [🇵🇹 Português](Remote-Tab-pt) · [🇨🇳 简体中文](Remote-Tab-zh) · [🇵🇱 Polski](Remote-Tab-pl) · [🇭🇷 Hrvatski](Remote-Tab-hr) · [🇸🇮 Slovenščina](Remote-Tab-sl) · [🇳🇴 Norsk bokmål](Remote-Tab-nb) · [🇲🇾 Bahasa Melayu](Remote-Tab-ms) · [🇮🇳 தமிழ்](Remote-Tab-ta)
 
 # 📷 Karta Ovládanie
 
@@ -49,7 +49,7 @@ tlačidlá ovládajú rýchlosť nožov, výšku kosiaceho mechanizmu, rýchlos�
 zapína a vypína kameru aj ovládacie prvky. **Nastaviť ovládač** (Ovládanie → Možnosti ovládania) vás tým raz prevedie
 pre každý druh zariadenia — nájdite ho, vyberte hore / dole / vľavo / vpravo, priraďte tlačidlá — a ✓ sa zobrazí, keď je
 druh zariadenia nastavený. Analógová páčka je proporcionálna; **D-pad** jazdí podľa nastavenia Citlivosť šípok. Výzvy na
-obrazovke (napríklad „Zapnúť nože?“) môžete zodpovedať z ovládača. Kosačku riadi iba vtedy, keď je zobrazený živý obraz
+obrazovke (napríklad „Zapnúť nože kosačky?“) môžete zodpovedať z ovládača. Kosačku riadi iba vtedy, keď je zobrazený živý obraz
 z kamery, rovnako ako joystick. Väčšina ovládačov Xbox, PlayStation a MFi funguje bez nastavovania.
 
 **Ktorý ovládač** *(v2.12.2)*. Niektoré Bluetooth náhlavné súpravy sa v prehliadači zobrazia ako herný ovládač. Ovládač, na ktorom v **Nastaviť ovládač** stlačíte tlačidlo, je ten, ktorý diaľkové ovládanie číta, a pre tento druh zariadenia sa zapamätá; na karte Diaľkové ovládanie prejdite myšou na **Pripojené** alebo **Žiadne**, aby ste videli, ktorý ovládač Toolkit počúva. Ak je zapamätaný ovládač vypnutý, diaľkové ovládanie ukazuje Žiadne, aj keď je náhlavná súprava zapnutá.
@@ -78,7 +78,7 @@ uzamknutý telefón žiadny obraz nezobrazuje, takže nože sa vtedy zastavia. N
 
 **Na telefóne spustíte kameru ťuknutím na obrázok** *(v2.7.1)*. Namiesto posúvania k tlačidlu ťuknite na oblasť kamery — je na nej nápis **ťuknutím spustíte kameru** — a kamera sa sama spustí a prejde na celú obrazovku na šírku. Joystick vždy sedí nad všetkým ostatným. **Minimapa polohy má veľkosť podľa vašej obrazovky**, zatvorí sa ťuknutím a znova sa otvorí tlačidlom **mapy** v rohu, takže nikdy nezakrýva joystick ani tlačidlá nožov.
 
-**Rýchlosť jazdy** sa dá nastaviť priamo tu na karte Ovládanie.
+**Max. rýchlosť jazdy** sa dá nastaviť priamo tu na karte Ovládanie.
 
 > **Poznámka k „rýchlosti pohybu“:** *rýchlosť kosenia* kosačky sa nastavuje na začiatku kosenia, nie
 > naživo. Neexistuje žiadny cloudový príkaz na zmenu rýchlosti jazdy počas kosenia — ten je
@@ -92,8 +92,8 @@ uzamknutý telefón žiadny obraz nezobrazuje, takže nože sa vtedy zastavia. N
   už daná kosačka nie je — najprv zastaví kameru aj nože a vyvedie prvú kosačku z diaľkového ovládania, takže
   joystick nikdy nemôže riadiť jednu kosačku podľa obrazu z inej kosačky.
 - **Stránka, ktorá zmizne uprostred jazdy** (karta prehliadača zatvorená, telefón uzamknutý, sieť stratená), nemôže
-  poslať svoj príkaz na zastavenie, takže ho pošle Toolkit: kosačka sa zastaví do sekundy a protokol udalostí uvedie
-  **Diaľkové ovládanie: kosačka bola zastavená — stránka, ktorá ju riadila, stíchla**.
+  poslať svoj príkaz na zastavenie, takže ho pošle Toolkit: kosačka sa zastaví do sekundy a denník udalostí uvedie
+  **🛑 Diaľkové ovládanie: kosačka bola zastavená** (… ovládajúca stránka uprostred jazdy stíchla).
 - **Kosačka, ktorú Toolkit nechal v diaľkovom ovládaní** — nože vypnuté, nikto ju neriadi ani nesleduje jej
   kameru — sa z neho po približne minúte vyvedie; prebiehajúce kosenie sa pozastaví, nikdy sa nezruší. Diaľkové
   ovládanie spustené z oficiálnej aplikácie zostáva vždy nedotknuté. Keď je zapnutá voľba **Ponechať kameru zapnutú**
@@ -120,7 +120,7 @@ Kamera prenáša obraz, či už je kosačka na vašej domácej **Wi-Fi**, alebo 
   tak vyskúša. **Nastavenia → Kamera — úrovne signálu** ukazuje sieť každej kosačky: Wi-Fi, ku ktorej sa pripojila,
   jej adresu a to, či odpovedá.
 - Stav vám **vždy povie, ktoré práve používate**, takže viete, kedy míňate mobilné dáta. Na telefóne je krátky — **🛜** pre Wi-Fi, **4G** pre mobilnú sieť — namiesto dlhého riadka, ktorý kedysi presahoval cez okraj obrazovky *(v2.7.1)*.
-- **Mimo domova, alebo keď sa priame spojenie nepodarí nadviazať, obraz prichádza „cez Toolkit“** (v2.1.8):
+- **Mimo domova, alebo keď sa priame spojenie nepodarí nadviazať, obraz prichádza „WiFi cez Toolkit“** (v2.1.8):
   Toolkit načíta kameru kosačky cez vašu domácu sieť a prenesie vám ju cez vlastné prihlásené spojenie —
   cez odkaz mimo domova, Home Assistant aj Nabu Casa. Keď relé obraz zobraziť nedokáže, stav presne uvedie prečo.
 - **Na obyčajnej stránke `http://`** — Home Assistant vo vašej sieti alebo `http://<address>:8787` — *(v2.9)* prehliadač vo Windowse
@@ -131,7 +131,7 @@ Kamera prenáša obraz, či už je kosačka na vašej domácej **Wi-Fi**, alebo 
   sa prepne na vlastné **priame spojenie Wi-Fi** kosačky, hneď ako sa nadviaže — s rovnakým oneskorením, nikdy nie cez cloud. Ak sa
   priame spojenie nepodarí nadviazať, obraz zostane taký, aký bol, **Denník udalostí** uvedie prečo a v tomto prehliadači sa
   30 minút znova neskúša.
-- Ovládací prvok **Spojenie kamery** (**Auto / Wi-Fi / 4G**) vám umožní vynútiť si spôsob spojenia. Nechajte ho
+- Ovládací prvok **Spojenie kamery** (**Auto / WiFi / 4G**) vám umožní vynútiť si spôsob spojenia. Nechajte ho
   na **Auto**, alebo zvoľte **4G**, ak vaša kosačka beží výhradne na mobilnej sieti. Je na oboch zobrazeniach
   kamery, na celej obrazovke aj pri každej kamere v mriežke — jedno nastavenie pre každú kosačku, uložené na
   serveri, takže je rovnaké na každom zariadení, z ktorého sa prihlásite, a vždy sa vráti k vašej poslednej
@@ -169,7 +169,7 @@ Kamera prenáša obraz, či už je kosačka na vašej domácej **Wi-Fi**, alebo 
   **[Riešenie problémov](Troubleshooting-sk)**.
 - Kosačka musí byť **prebudená**. Kamera, ktorá hlási „spúšťa sa…“ a nikdy nenabehne, býva najčastejšie kosačka, ktorá spí alebo je v stanici s nenapájanou kamerou — prebuďte ju a skúste to s kosačkou mimo stanice.
 - Spúšťanie cez 4G je sledované: ak neprichádza žiadne video, automaticky to skúsi **ešte raz** a potom vám jasne oznámi, že sa nepodarilo spustiť, namiesto nekonečného točenia.
-- Prenos, ktorý vypadne uprostred, hlási **„spojenie prerušené“** namiesto toho, aby vyzeral, akoby sa stále spúšťal.
+- Prenos, ktorý vypadne uprostred, hlási **„Spojenie stratené · čaká sa…“** namiesto toho, aby vyzeral, akoby sa stále spúšťal.
 
 Viac v časti **[Riešenie problémov](Troubleshooting-sk)**.
 
@@ -204,7 +204,7 @@ Roztočte nože na požiadanie zvolenou rýchlosťou — **Eco, Standard, Power,
 
 **Rýchlosť nožov je úroveň, nie číslo otáčok (RPM).** Kosačka prijíma štyri úrovne — Eco, Standard, Power, Turbo — takže Toolkit zobrazuje názvy namiesto vymyslených hodnôt RPM. (*Namerané* otáčky (RPM), ktorými sa nôž skutočne točí, vidíte v diagnostike **[Rozšírené údaje](Advanced-Data-Tab-sk)**.)
 
-**Rýchlosť nožov sú štyri tlačidlá** — Eco, Standard, Power, Turbo. Vyberte jedno a potom stlačte **Použiť**.
+**Rýchlosť nožov sú štyri tlačidlá** — Eco, Standard, Power, Turbo. Vyberte jedno a potom stlačte **Použiť nastavenia**.
 
 **To, čo vidíte, je to, čo nože robia.** Kým sa nože točia, rozsvietené tlačidlo je rýchlosť, ktorou
 skutočne bežia, nie tá, ktorú ste vybrali — stlačiť Turbo a nestlačiť Použiť neznamená tvrdiť, že nože
@@ -216,12 +216,12 @@ bežia na Turbo. Tam, kde rýchlosť naozaj nemožno zistiť počas ručného be
 Ručné riadenie už neznamená opustiť obraz. V celoobrazovkovom zobrazení tejto karty získate:
 
 - **Tlačidlá rýchlosti nožov** — Eco, Std, Pwr, Turbo a **Vypnuté**. Od **v2.7.1** tvoria tesný rad **vycentrovaný tesne pod stavovou lištou**, takže už nezakrývajú tlačidlo mapy v rohu. Ak sa nože už točia, klepnutím na rýchlosť ju hneď zmeníte. Ak sú vypnuté, klepnutím na niektorú ich **spustíte**, takže sa najprv spýta a stále vyžaduje živú kameru.
-- **Rýchlosť jazdy** a **výška kosenia** pozdĺž spodného okraja. Rýchlosť jazdy sa použije okamžite (do kosačky sa nič neodošle, kým skutočne nezačnete riadiť); výška kosenia sa odošle, keď posuvník pustíte.
-- **Tlačidlá úloh** — **Pokračovať / Pozastaviť**, **Do stanice** a **Zrušiť úlohu** — takže môžete kosačku zastaviť, poslať do stanice alebo v nej pokračovať bez opustenia videa. Ak sa kosačka zastavila pre chybu, banner vám povie prečo a tlačidlo Do stanice sa zmení na **⚠ Vymazať chybu**. Tie isté tlačidlá sú aj pri vyskakovacej kamere na karte Prehľad, ktorá už nie je len na sledovanie.
+- **Jazda** (rýchlosť jazdy) a **Kosiaci mechanizmus** (výška kosenia) pozdĺž spodného okraja. Rýchlosť jazdy sa použije okamžite (do kosačky sa nič neodošle, kým skutočne nezačnete riadiť); výška kosenia sa odošle, keď posuvník pustíte.
+- **Tlačidlá úloh** — **Spustiť kosenie / Pozastaviť / Pokračovať**, **Do stanice** a **Zrušiť úlohu** — takže môžete kosačku zastaviť, poslať do stanice alebo v nej pokračovať bez opustenia videa. Ak sa kosačka zastavila pre chybu, banner vám povie prečo a tlačidlo Do stanice sa zmení na **⚠ Vymazať chybu**. Tie isté tlačidlá sú aj pri vyskakovacej kamere na karte Prehľad, ktorá už nie je len na sledovanie.
 
 **Diaľkové ovládanie za vás vymaže chybu.** Kosačka zastavená pre chybu sa pri pohybe joystickom nerozbehne, kým chybu nevymažete. Od **v1.53.0** sa pri otvorení kamery na ručné riadenie kosačky automaticky vymaže chyba, ktorá ju zastavila, takže sa rozbehne hneď, ako ju nasmerujete — dostanete správu, že sa tak stalo.
 
-Od **v1.50.2** posuvník výšky kosenia **sleduje stav kosačky** — zobrazuje výšku pri kosení, v prechode alebo v stanici, ktorú kosačka skutočne používa, a nastaví sa na kosačke pri spustení diaľkovej kamery. Voliteľný prepínač **Zapamätať nastavenia Ovládania** namiesto toho použije výšku, ktorú ste tu naposledy použili. Počas aktívne bežiaceho kosenia sa kosiaci mechanizmus nikdy nehýbe.
+Od **v1.50.2** posuvník výšky kosenia **sleduje stav kosačky** — zobrazuje výšku pri kosení, v prechode alebo v stanici, ktorú kosačka skutočne používa, a nastaví sa na kosačke pri spustení diaľkovej kamery. Voliteľný prepínač **Uložiť moje nastavenia** namiesto toho použije výšku, ktorú ste tu naposledy použili. Počas aktívne bežiaceho kosenia sa kosiaci mechanizmus nikdy nehýbe.
 
 **Vypnuté** zastaví nože a vystúpi z diaľkového ovládania — kamera prenáša ďalej a joystick zostáva aktívny, takže jeho pohnutím sa okamžite vrátite späť.
 
@@ -282,7 +282,10 @@ nahrávanie prevezme späť *(v2.13.1)*.
 
 Aj v oficiálnej aplikácii, takže toto sú skutočné nastavenia kosačky:
 
-- **Záložné spojenie 4G / mobilná sieť** — zapnite alebo vypnite mobilné spojenie kosačky.
+- **Priorita siete** — v **Nastavenia → Pripojenie** (prepínač na zapnutie/vypnutie 4G neexistuje): **Uprednostniť WiFi** — kosačka
+  používa Wi-Fi, keď je k dispozícii, a ak Wi-Fi vypadne, sama prepne na 4G — alebo **Uprednostniť 4G** — keď je 4G k dispozícii,
+  vždy používa mobilné dáta a môžu sa účtovať poplatky za mobilné dáta. Je to to isté nastavenie ako v oficiálnej
+  aplikácii v Nastavenia → Sieť → Priorita siete. Ktoré spojenie používa *kamera*, určuje voľba **Spojenie kamery** vyššie.
 - **Svetlo** — okrúhle tlačidlo 💡 na kamere zapína alebo vypína svetlá. Zobrazuje to, čo hlási
   **samotná kosačka**: vaše ťuknutie sa drží, kým s ním nebude súhlasiť neskoršie vlastné hlásenie kosačky, a ak
   kosačka príkaz zahodí, Toolkit ho pošle znova, až trikrát, kým zobrazí stav kosačky
@@ -298,5 +301,5 @@ Aj v oficiálnej aplikácii, takže toto sú skutočné nastavenia kosačky:
   ťuknutie prijme, Toolkit už nikdy nepošle príkaz proti tomu, čo so svetlom urobí potom.
 
 To isté tlačidlo je vedľa stavu kosačky na karte **[Prehľad](Overview-Tab-sk)**. Svetlá na časovači
-nájdete v položke **Jazda v noci so svetlami** v časti **[Nastavenia](Settings-Tab-sk)** — tento plán je
+nájdete v položke **V noci jazdiť so svetlami** v časti **[Nastavenia](Settings-Tab-sk)** — tento plán je
 uložený v samotnej kosačke.

@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Install-Windows) · [🇳🇱 Nederlands](Install-Windows-nl) · [🇩🇪 Deutsch](Install-Windows-de) · [🇫🇷 Français](Install-Windows-fr) · [🇪🇸 Español](Install-Windows-es) · [🇩🇰 Dansk](Install-Windows-da) · [🇫🇮 Suomi](Install-Windows-fi) · [🇸🇪 Svenska](Install-Windows-sv) · [🇨🇿 Čeština](Install-Windows-cs) · [🇸🇰 Slovenčina](Install-Windows-sk) · **🇭🇺 Magyar** · [🇪🇪 Eesti](Install-Windows-et) · [🇱🇻 Latviešu](Install-Windows-lv) · [🇱🇹 Lietuvių](Install-Windows-lt) · [🇮🇹 Italiano](Install-Windows-it) · [🇵🇹 Português](Install-Windows-pt)
+🌐 [🇬🇧 English](Install-Windows) · [🇳🇱 Nederlands](Install-Windows-nl) · [🇩🇪 Deutsch](Install-Windows-de) · [🇫🇷 Français](Install-Windows-fr) · [🇪🇸 Español](Install-Windows-es) · [🇩🇰 Dansk](Install-Windows-da) · [🇫🇮 Suomi](Install-Windows-fi) · [🇸🇪 Svenska](Install-Windows-sv) · [🇨🇿 Čeština](Install-Windows-cs) · [🇸🇰 Slovenčina](Install-Windows-sk) · **🇭🇺 Magyar** · [🇪🇪 Eesti](Install-Windows-et) · [🇱🇻 Latviešu](Install-Windows-lv) · [🇱🇹 Lietuvių](Install-Windows-lt) · [🇮🇹 Italiano](Install-Windows-it) · [🇵🇹 Português](Install-Windows-pt) · [🇨🇳 简体中文](Install-Windows-zh) · [🇵🇱 Polski](Install-Windows-pl) · [🇭🇷 Hrvatski](Install-Windows-hr) · [🇸🇮 Slovenščina](Install-Windows-sl) · [🇳🇴 Norsk bokmål](Install-Windows-nb) · [🇲🇾 Bahasa Melayu](Install-Windows-ms) · [🇮🇳 தமிழ்](Install-Windows-ta)
 
 # Telepítés Windowsra
 
@@ -10,18 +10,11 @@ folyamatosan futó háttérszolgáltatásként.
 A **[legújabb kiadásból](https://github.com/AppGuy77/lymow-toolkit-downloads/releases/latest)**
 töltse le:
 
-### ✅ `LymowToolkitSetup-vX.Y.Z.msi` – ezt használja
+### ✅ `LymowToolkitSetup-vX.Y.Z.msi`
 
-Az `.msi` az ajánlott telepítő. A Windows Defender békén hagyja.
-
-### `LymowToolkitSetup-vX.Y.Z.exe` – alternatíva
-
-Ugyanaz a program, más telepítőformátumban. **Aláíratlan**, ezért a Windows Defender vírusfigyelmeztetést
-jelezhet (gyakran `Trojan:Script/Wacatac.H!ml`). **Ez téves riasztás.** Ismert gépi tanulási sajátosság,
-amely az egész iparágban érinti az ilyen típusú aláíratlan telepítőket – nem erre a programra jellemző, és semmi
-rosszindulatú nincs benne. Az egyetlen valódi megoldás egy fizetős kódaláíró tanúsítvány. Az `.msi` teljesen
-elkerüli a figyelmeztetést, pontosan ezért ez az alapértelmezett. Ha nincs konkrét oka az `.exe` előnyben
-részesítésére, használja az `.msi`-t.
+Az `.msi` a Windows-telepítő — az egyetlen, amelyet kiadunk. A Windows Defender nem jelöli meg.
+A régebbi `.exe` telepítő már nem jelenik meg; egy meglévő `.exe` telepítés magától átvált az `.msi`-re
+(lásd lent a **Frissítés** részt).
 
 ## 2. Telepítés
 
@@ -37,7 +30,7 @@ Ezt teszi valójában:
 | Szolgáltatásnapló | `C:\ProgramData\Lymow\logs\service.log` |
 | Windows-szolgáltatás | **`LymowToolkit`** – rendszerindításkor automatikusan indul |
 | Tűzfal | Bejövő szabályok a **TCP 8787-8789 és 8792-8799** portokhoz (az irányítópult: 8787, vagy a következő szabad port) és az **UDP + TCP 18788-18799** portokhoz (a WiFi-kamera képe a hálózat többi PC-jén futó böngészőknek), hogy a WiFi-n lévő telefonok és más PC-k elérjék *(v2.9)* |
-| Parancsikonok | Asztal + Start menü: **Lymow Toolkit** (megnyitja az irányítópultot), **Lymow Tray** |
+| Parancsikonok | Asztal: **Lymow Toolkit** (megnyitja az irányítópultot). Start menü: **Lymow Toolkit** és **Lymow Toolkit — Read Me**. Indítópult mappa: **Lymow Tray**, így a tálcaikon a Windowsba való bejelentkezéskor elindul |
 
 Saját Pythont, `go2rtc`-t (az élő kamerához) és `cloudflared`-et tartalmaz – semmi mást nem kell telepíteni.
 
@@ -57,7 +50,7 @@ futtassa az `ipconfig` parancsot PowerShellben, és használja az **IPv4 Address
 
 ## A tálcaikon
 
-A **Lymow Tray** egy kis rendszertálca-kezelő – a Windowsszal együtt indul, és lehetővé teszi a szolgáltatás
+A **Lymow Tray** egy kis rendszertálca-kezelő – a Windowsba való bejelentkezéskor indul, és lehetővé teszi a szolgáltatás
 indítását, leállítását és újraindítását, valamint az irányítópult megnyitását a Szolgáltatások konzol
 érintése nélkül. Csupán egy vezérlőpult: **a Toolkit attól függetlenül fut, hogy a tálcaikon nyitva van-e**,
 mert a tényleges munkát a `LymowToolkit` szolgáltatás végzi.
@@ -88,8 +81,9 @@ Töltse le az újabb `.msi`-t, és futtassa – egyszerűen a meglévőre telep�
 másikra. A `C:\ProgramData\Lymow` mappában lévő bejelentkezés, térképek és beállítások megmaradnak. Lásd:
 **[Frissítés](Updating-hu)**.
 
-> **Régi `.exe` buildről vált?** Először távolítsa el a régi `.exe` telepítést a
-> Programok telepítése és törlése alatt, majd telepítse az `.msi`-t.
+> **Régi `.exe` buildről vált?** Egyszerűen futtassa az `.msi`-t (vagy nyomja meg a **Frissítés most** gombot, amely letölti). Az
+> átveszi ugyanazt a `LymowToolkit` szolgáltatást és telepítési mappát, és eltávolítja a régi `.exe` bejegyzést a
+> Programok telepítése és törlése listából; az adatai megmaradnak. Előtte nem kell eltávolítani semmit.
 
 ## Eltávolítás
 
@@ -102,4 +96,3 @@ benne az is, hogyan törölhetők a mentett adatok, amelyeket az eltávolító s
   a `Get-Service LymowToolkit` paranccsal, és lásd: **[Hibaelhárítás](Troubleshooting-hu)**.
 - **Ezen a PC-n működik, de telefonról nem** → tűzfal vagy rossz IP-cím.
   A **[Hibaelhárítás](Troubleshooting-hu)** mindkettőt végigveszi.
-- **A Defender megjelölte az `.exe`-t** → lásd az 1. lépés megjegyzését; használja az `.msi`-t.

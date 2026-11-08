@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Settings-Tab) · [🇳🇱 Nederlands](Settings-Tab-nl) · [🇩🇪 Deutsch](Settings-Tab-de) · [🇫🇷 Français](Settings-Tab-fr) · **🇪🇸 Español** · [🇩🇰 Dansk](Settings-Tab-da) · [🇫🇮 Suomi](Settings-Tab-fi) · [🇸🇪 Svenska](Settings-Tab-sv) · [🇨🇿 Čeština](Settings-Tab-cs) · [🇸🇰 Slovenčina](Settings-Tab-sk) · [🇭🇺 Magyar](Settings-Tab-hu) · [🇪🇪 Eesti](Settings-Tab-et) · [🇱🇻 Latviešu](Settings-Tab-lv) · [🇱🇹 Lietuvių](Settings-Tab-lt) · [🇮🇹 Italiano](Settings-Tab-it) · [🇵🇹 Português](Settings-Tab-pt)
+🌐 [🇬🇧 English](Settings-Tab) · [🇳🇱 Nederlands](Settings-Tab-nl) · [🇩🇪 Deutsch](Settings-Tab-de) · [🇫🇷 Français](Settings-Tab-fr) · **🇪🇸 Español** · [🇩🇰 Dansk](Settings-Tab-da) · [🇫🇮 Suomi](Settings-Tab-fi) · [🇸🇪 Svenska](Settings-Tab-sv) · [🇨🇿 Čeština](Settings-Tab-cs) · [🇸🇰 Slovenčina](Settings-Tab-sk) · [🇭🇺 Magyar](Settings-Tab-hu) · [🇪🇪 Eesti](Settings-Tab-et) · [🇱🇻 Latviešu](Settings-Tab-lv) · [🇱🇹 Lietuvių](Settings-Tab-lt) · [🇮🇹 Italiano](Settings-Tab-it) · [🇵🇹 Português](Settings-Tab-pt) · [🇨🇳 简体中文](Settings-Tab-zh) · [🇵🇱 Polski](Settings-Tab-pl) · [🇭🇷 Hrvatski](Settings-Tab-hr) · [🇸🇮 Slovenščina](Settings-Tab-sl) · [🇳🇴 Norsk bokmål](Settings-Tab-nb) · [🇲🇾 Bahasa Melayu](Settings-Tab-ms) · [🇮🇳 தமிழ்](Settings-Tab-ta)
 
 # ⚙️ Pestaña Ajustes
 
@@ -81,7 +81,7 @@ Home Assistant, otro ordenador) conserva los suyos.
 ## 💾 Mapas: copia de seguridad y restauración ✅
 
 Haz una copia de seguridad de tu mapa actual, **da nombre** a tus copias, **restaura** un mapa guardado y **copia un mapa
-entre dos robots** que compartan la misma base RTK. Las copias de seguridad son puntos de restauración en la nube, así que puedes
+entre dos robots** que compartan la misma base RTK (muestra las copias del otro robot y restaura una). Las copias de seguridad son puntos de restauración en la nube, así que puedes
 restaurarlas en el mismo robot o en otro que tengas.
 
 👉 **[Mapas, zonas y copias de seguridad](Maps-Zones-and-Backups-es)**
@@ -92,7 +92,7 @@ Pasa el Toolkit a otro ordenador o plataforma (Windows, Mac, Linux, Docker o el 
 tener que configurarlo de nuevo.
 
 - **Descargar ajustes** guarda un único archivo con todos los ajustes que hiciste —preferencias, Avisos y errores, programaciones,
-  ajustes de corte por zona, el desplazamiento del ángulo de corte, ajustes de canales, ubicaciones, nombres de las bases RTK, la
+  ajustes de corte por zona, el desplazamiento del ángulo de corte, ajustes de pasillos, ubicaciones, nombres de las bases RTK, la
   alineación de la imagen de satélite y tus opciones de Home Assistant— además de lo que muestra el mapa: la pintura de lo cortado,
   el registro de frescura y los mapas de calor de RTK y del enlace. Tu inicio de sesión, contraseñas y tokens nunca van en él.
 - En el nuevo Toolkit, **inicia sesión con el mismo método que antes** (correo electrónico, Google o Apple: tu dirección remota sigue
@@ -114,18 +114,18 @@ su propia alineación de imágenes de satélite: pulsa **Alinear imágenes** en 
 
 ## 📷 Cámara — niveles de señal 🧰
 
-Cuando la cámara en vivo pierde la imagen reconecta por sí sola, y Auto cambia entre WiFi y 4G por su cuenta. Los niveles que gobiernan ambas cosas se ajustan aquí, **por cortacésped**, y se guardan en el propio Toolkit, de modo que cada navegador y dispositivo desde el que inicie sesión usa los mismos niveles y una actualización los conserva. Los valores predeterminados son exactamente lo que el Toolkit hacía antes de estos controles.
+Cuando la cámara en vivo pierde la imagen reconecta por sí sola, y Auto cambia entre WiFi y 4G por su cuenta. Los niveles que gobiernan ambas cosas se ajustan aquí, **por robot**, y se guardan en el propio Toolkit, de modo que cada navegador y dispositivo desde el que inicies sesión usa los mismos niveles y una actualización los conserva. Los valores predeterminados son exactamente lo que el Toolkit hacía antes de estos controles.
 
-- **Solo WiFi — reconectar cuando la señal WiFi sea al menos** (predeterminado -70 dBm). Bájelo hacia -95 dBm si su cortacésped trabaja con señal débil en parte del jardín y allí la cámara nunca volvía sola.
-- **Esperar una señal 4G mínima antes de cada reintento 4G** (apagado por defecto: una imagen 4G perdida se reintenta cada 5 segundos). Enciéndalo para que cada reintento espere al nivel 4G del control deslizante que aparece.
+- **Solo WiFi — reconectar cuando la señal WiFi sea al menos** (predeterminado -70 dBm). Bájalo hacia -95 dBm si tu robot trabaja con señal débil en parte del jardín y allí la cámara nunca volvía sola.
+- **Esperar una señal 4G mínima antes de cada reintento 4G** (apagado por defecto: una imagen 4G perdida se reintenta cada 5 segundos). Enciéndelo para que cada reintento espere al nivel 4G del control deslizante que aparece.
 - **Auto — dejar el WiFi por 4G según**: **Fotogramas perdidos** (predeterminado, 5 por segundo respecto al ritmo normal de la imagen) o **Señal WiFi (dBm)**. Cada opción muestra su propio control deslizante. Una imagen por debajo de 3 fotogramas por segundo siempre es motivo para cambiar.
 - **Auto — volver al WiFi cuando la señal WiFi sea al menos** (predeterminado -70 dBm). Siempre se mantiene al menos 5 dBm por encima del nivel de salida, para que Auto no pueda ir y volver; el Toolkit lo dice cuando mueve uno para mantener la separación.
 
-Una línea en vivo sobre los controles muestra la señal WiFi y 4G actual del cortacésped y, mientras funciona una imagen WiFi de Auto, su ritmo de fotogramas y los perdidos, para que elija un nivel con el número real delante. **Restaurar valores predeterminados** devuelve un cortacésped al comportamiento anterior a 2.1.5. dBm es la intensidad de señal: más cerca de 0 es más fuerte, -65 dBm fuerte, -95 dBm muy débil.
+Una línea en vivo sobre los controles muestra la señal WiFi y 4G actual del robot y, mientras funciona una imagen WiFi de Auto, su ritmo de fotogramas y los perdidos, para que elijas un nivel con el número real delante. **Restaurar valores predeterminados** devuelve un robot al comportamiento anterior a 2.1.5. dBm es la intensidad de señal: más cerca de 0 es más fuerte, -65 dBm fuerte, -95 dBm muy débil.
 
 ## 🌍 Cuenta ✅
 
-Inicia sesión desde **cualquier región** — EE. UU., Europa, Sídney, Hong Kong, Singapur — y hay un botón **Cerrar sesión**
+Inicia sesión desde **cualquier región** — **EE. UU. Este (Ohio) — América**, **Europa (Irlanda)**, **Asia-Pacífico (Sídney)**, **Asia-Pacífico (Hong Kong)**, **Asia-Pacífico (Singapur)** — y hay un botón **Cerrar sesión**
 en la cabecera: **Cerrar sesión en este dispositivo** para cambiar de región o de cuenta, o **Cerrar sesión en todos los dispositivos**
 *(v2.8.0)* para terminar a la vez todas las sesiones de tu cuenta de Lymow — la aplicación oficial en cada móvil, cada
 Toolkit y cada complemento de Home Assistant. Después, todos vuelven a iniciar sesión con tu contraseña. Si tu robot no aparece en la lista, la
@@ -135,7 +135,7 @@ región es casi siempre el motivo. Consulta **[Primer arranque e inicio de sesi�
 
 La sección **Luces** (llamada *Luces nocturnas* antes de la v2.7.2) controla dos luces distintas del robot: el **faro** con el que conduce de noche y los **LED indicadores** rojo/verde de su cuerpo.
 
-### 🌙 Conducir de noche
+### 🌙 Conducir de noche con luces
 
 Es el propio **Modo de faros** del robot (el mismo ajuste que en la app de Lymow), configurado desde aquí.
 El Toolkit escribe la franja **en el robot**, comprueba que el robot la ha aceptado, y el robot la
@@ -160,13 +160,13 @@ El robot guarda su franja en hora UTC; el Toolkit la convierte desde la **zona h
 indica cuándo una escritura no se confirmó. Desactivar la programación borra solo una franja que escribió el Toolkit;
 una franja que configuraste en la aplicación de Lymow se deja como está.
 
-Marque **Incluir LED indicadores** para que los LED del cuerpo (más abajo) se enciendan durante estas mismas horas de luz nocturna mientras el robot está trabajando — lo hace el Toolkit, así que debe estar en marcha.
+Marca **Incluir LED indicadores** para que los LED del cuerpo (más abajo) se enciendan durante estas mismas horas de luz nocturna mientras el robot está trabajando — lo hace el Toolkit, así que debe estar en marcha.
 
 Un toque **manual** del faro lo cambia ahora mismo, en la cámara o en el **[Resumen](Overview-Tab-es)**.
 
 ### 💡 LED indicadores *(v2.7.3)*
 
-Los **LED de estado del cuerpo** rojos y verdes del robot — lo que la aplicación de Lymow llama **Vehicle LED**. El interruptor los **enciende o apaga**, y siempre muestra el estado que el propio robot informa, así que un cambio aquí también se ve en la aplicación oficial. Apagado los mantiene oscuros; encendido los ilumina. Use **Incluir LED indicadores** en *Conducir de noche* (arriba) si quiere que se enciendan solo durante sus horas de luz nocturna. En **Modo flota**, elija el robot en el selector de la sección — los LED de cada robot son los suyos propios.
+Los **LED de estado del cuerpo** rojos y verdes del robot — lo que la aplicación de Lymow llama **Vehicle LED**. El interruptor los **enciende o apaga**, y siempre muestra el estado que el propio robot informa, así que un cambio aquí también se ve en la aplicación oficial. Apagado los mantiene oscuros; encendido los ilumina. Usa **Incluir LED indicadores** en *Conducir de noche con luces* (arriba) si quieres que se enciendan solo durante tus horas de luz nocturna. En **Modo flota**, elige el robot en el selector de la sección — los LED de cada robot son los suyos propios.
 
 ## 🕐 Zona horaria 🧰
 
@@ -201,24 +201,24 @@ respecto a los relojes de tu región.
 
 ## 🔋 Recargar y reanudar ✅
 
-Dos interruptores, ambos ajustes reales del cortacésped: la aplicación oficial también ve cada cambio. El cortacésped aplica las horas de No
+Dos interruptores, ambos ajustes reales del robot: la aplicación oficial también ve cada cambio. El robot aplica las horas de No
 molestar esté Recargar y reanudar automático activado o desactivado (la aplicación oficial hace lo mismo), así que cada interruptor es independiente
 *(v2.12.1)*.
 
-- **Recargar y reanudar automático** (interruptor) — el interruptor Recargar y reanudar de la aplicación oficial. Activado: el cortacésped vuelve a la estación a cargar al llegar a tu
+- **Recargar y reanudar automático** (interruptor) — el interruptor Recargar y reanudar de la aplicación oficial. Activado: el robot vuelve a la estación a cargar al llegar a tu
   nivel de retorno y vuelve a salir a terminar el corte en cuanto alcanza tu nivel de reanudación, dentro de las horas de No molestar.
   Desactivado: corta hasta que la batería está baja y se queda en la estación, y el Toolkit tampoco vuelve a sacarlo.
 - **No molestar** (interruptor) — el No molestar de la aplicación oficial. Activado: los cortes solo pueden empezar entre la **Hora de inicio** y la
   **Hora de finalización** (en tu hora local; la aplicación muestra las mismas horas al revés) — fuera de ellas no se inicia ningún corte,
-  ni desde el Toolkit, ni desde sus programaciones ni desde la aplicación oficial, y el cortacésped solo vuelve a salir tras una carga dentro de ellas. Las
+  ni desde el Toolkit, ni desde sus programaciones ni desde la aplicación oficial, y el robot solo vuelve a salir tras una carga dentro de ellas. Las
   horas pueden cruzar la medianoche (de 06:00 a 23:00 deja en silencio de 23:00–06:00). Desactivado: los cortes pueden empezar a cualquier hora — el Toolkit
-  escribe en el cortacésped la misma Hora de inicio y Hora de finalización, que es lo que la aplicación oficial escribe cuando No molestar está desactivado.
+  escribe en el robot la misma Hora de inicio y Hora de finalización, que es lo que la aplicación oficial escribe cuando No molestar está desactivado.
 - **Volver a la estación al** / **Reanudar tras cargar hasta** — del 5 al 95 % en pasos del 5 %; la reanudación siempre queda por encima del retorno.
 - **Horario** *(v2.12.0)* — **Horas fijas** = la Hora de inicio y la Hora de finalización tal como las fijes. **Sol y rocío (automático)** = el
   Toolkit calcula el horario cada día a partir de la posición del robot y lo escribe en el robot, así que se mantiene con el
-  Toolkit cerrado. **Empezar a cortar**: un número fijo de **Minutos después del amanecer**, o **Cuando el rocío se ha secado** según la
-  previsión meteorológica. **Dejar de cortar**: **Al anochecer** (menos los **Minutos antes del anochecer**), o **Cuando se forma el rocío** según la
-  previsión, lo que en una tarde seca puede ser bastante después de oscurecer. Una opción basada en la previsión te pide primero que aceptes compartir el
+  Toolkit cerrado. **Empezar a cortar**: un número fijo de **Minutos después del amanecer**, o **Cuando el rocío se ha secado (previsión
+  meteorológica)**. **Dejar de cortar**: **Al anochecer** (menos los **Minutos antes del anochecer**), o **Cuando se forma el rocío (previsión meteorológica)**
+  — lo que en una tarde seca puede ser bastante después de oscurecer. Una opción basada en la previsión te pide primero que aceptes compartir el
   **área** de tu robot (su posición redondeada a unos 11 km, nunca el punto exacto) con el servicio meteorológico gratuito
   Open-Meteo; la previsión solo se consulta después de que aceptes, cada 3 horas y cada día, y **Dejar de compartir** lo termina. Si
   ese día no se puede obtener la previsión, el horario se rige por el amanecer + tus minutos y el anochecer, y la línea de estado lo indica.
@@ -231,9 +231,9 @@ vuelve a sacar al robot tras una carga. Si alguna vez las horas aparecen en gris
 
 ## 🌐 Idioma 🧰
 
-**Muestra el Toolkit en** uno de 17 idiomas: inglés (EE. UU.), inglés (Reino Unido), neerlandés, alemán, francés,
-español, danés, finés, sueco, checo, eslovaco, húngaro, estonio, letón, lituano, italiano
-y portugués. Cada pestaña, ayuda emergente, mensaje y enlace de la wiki lo sigue, y las fechas y horas se
+**Mostrar el Toolkit en** uno de 24 idiomas: inglés (EE. UU.), inglés (Reino Unido), neerlandés, alemán, francés,
+español, danés, finés, sueco, checo, eslovaco, húngaro, estonio, letón, lituano, italiano,
+portugués, chino simplificado, polaco, croata, esloveno, noruego, malayo y tamil. Cada pestaña, ayuda emergente, mensaje y enlace de la wiki lo sigue, y las fechas y horas se
 escriben tal como las escribe tu idioma.
 
 La elección se **guarda en el servidor**, así que es la estándar para toda la instalación: cada
@@ -258,9 +258,9 @@ con la aplicación oficial.
 | **Cortar con lluvia** | Si el robot cortará bajo la lluvia. Cuando está desactivado y se detecta lluvia, el robot vuelve a la estación y recibes una notificación; y una programación que se dispare durante la lluvia no iniciará un corte. |
 | **Freno de estacionamiento en carga** | Un freno de estacionamiento para la estación: **Activado** bloquea las ruedas del robot mientras carga para que no pueda rodar ni ser empujado fuera de los contactos de carga. **Desactivado** las deja libres. *(Se llamaba «Bloqueo de carga» antes de la v1.48.1.)* |
 | **Ruta de vuelta a la estación** | La ruta de vuelta a casa. **Ruta directa** vuelve recto cruzando el césped; **Seguir perímetro** va por el borde de la zona en su lugar: más largo, pero se mantiene junto al límite. *(Nuevo en la v1.48.1.)* |
-| **Ignorar malas hierbas y plantones en los desplazamientos** | El interruptor de la aplicación oficial *(v2.12.0)*: con Evitar obstáculos en Inteligente, **Activado** deja que el robot pase por encima de malas hierbas y plantones finos en lugar de esquivarlos; **Desactivado** los trata como obstáculos. Se guarda en el robot; solo se muestra mientras Evitar obstáculos esté en Inteligente. |
+| **Ignorar malas hierbas y plantones en los desplazamientos** | El interruptor de la aplicación oficial *(v2.12.0)*: con Evitar obstáculos en Inteligente, **Activado** deja que el robot pase por encima de malas hierbas y plantones mientras se desplaza con las cuchillas paradas (hacia otra zona o de vuelta a la estación) en lugar de esquivarlos; **Desactivado** los esquiva. Se guarda en el robot; solo se puede usar mientras Evitar obstáculos esté en Inteligente, y el robot debe estar en reposo para cambiarlo. |
 
-Los tres se guardan **en el robot**, así que se aplican también a los cortes programados y a los cortes iniciados desde la
+Los cuatro se guardan **en el robot**, así que se aplican también a los cortes programados y a los cortes iniciados desde la
 aplicación oficial. Cuando cambias uno, el Toolkit lo vuelve a leer del robot y solo lo da por
 guardado una vez que el robot lo confirma.
 
@@ -321,48 +321,25 @@ del mapa, donde puedes ver y seleccionar las zonas.
 
 👉 **[Mapas de calor de RTK y del enlace](RTK-and-Link-Heat-Maps-es)**
 
-## 🔑 Contraseña del panel
+## 🔑 Contraseña del panel — no está en Ajustes
 
 La contraseña que protege la propia página web, independiente de tu cuenta de Lymow. Es lo que
 impide que cualquier otra persona de tu red (o de internet, si activaste el enlace remoto) conduzca
 tu robot. Elige una contraseña fuerte.
 
-## 🔔 Actualizaciones ✅
+No hay ningún control de contraseña en Ajustes. La fijas en la primera pantalla del Toolkit (**Crear una contraseña de la
+aplicación**, al menos 4 caracteres). Para cambiarla, usa **¿Has olvidado la contraseña?** en la pantalla de desbloqueo: borra
+la contraseña para que puedas fijar una nueva y, por seguridad, también cierra la sesión del Toolkit en tu cuenta de Lymow,
+así que después vuelves a iniciar sesión en Lymow — hasta que lo hagas, los cortes programados y las protecciones de seguridad se detienen. Tus
+mapas, copias de seguridad y ajustes se conservan. Consulta **[Primer arranque e inicio de sesión](First-Run-and-Sign-In-es)**.
 
-Nuevo en la **v1.44.0**. Te avisa cuando hay una versión nueva y, en Windows, macOS y Linux, puede
-instalarla por ti.
+Un segundo bloqueo para la misma pantalla, la **Autenticación en dos pasos**, está en la sección **Seguridad** —
+consulta **[Autenticación en dos pasos](Two-Factor-Authentication-es)**.
 
-| Control | Qué hace |
-|---|---|
-| **Buscar actualizaciones** | Mirar ahora mismo en lugar de esperar a la próxima comprobación programada |
-| **Con qué frecuencia** | Horas, días, semanal, mensual, o nunca |
-| **Instalar actualizaciones automáticamente** | Desactivado por defecto. Instala a la hora que fijes abajo |
-| **Instalar a las** | Hora del día para las instalaciones automáticas: elige una en la que el robot esté normalmente acoplado |
-| **Versión a la que volver** | Volver a una versión anterior (solo v1.44.0 y posteriores) |
+## 🔔 Actualizaciones — su propia pestaña
 
-**Nunca instala nada mientras un robot está trabajando**: si **cualquier** robot de la cuenta está cortando, en pausa,
-acoplando o volviendo, la actualización espera a que todos estén acoplados o en reposo en lugar de saltarse ese día
-(todos los robots desde la v2.8.1, no solo el que está en pantalla).
-
-**La v2.8.1 activa las actualizaciones automáticas una vez en todas las instalaciones** (a la hora fijada aquí, cuando todos los robots están
-en reposo), con un aviso; desactívalas aquí y se quedan desactivadas. En Linux y macOS, una actualización instala los paquetes de la nueva
-versión antes de sustituir ningún archivo.
-
-**Instalar a las** se rige por tu sección **Zona horaria** de arriba, no por el
-reloj de la máquina que lo aloja: un NAS o servidor están muy a menudo puestos en UTC. Corregido en la v1.45.0.
-
-En **Docker** y **Home Assistant**, el Toolkit no puede reemplazarse a sí mismo, así que sus propios controles de instalación
-automática se ocultan ahí: Docker se actualiza con `docker compose pull` (la pestaña Actualizaciones tiene instrucciones paso a paso
-**Activar las actualizaciones automáticas** con Watchtower, v2.8.1), y en Home Assistant el Toolkit
-activa la **Actualización automática** y el **Watchdog** del propio Home Assistant para el complemento (v2.8.1) y muestra ambos
-interruptores aquí.
-
-Solo se ofrecen versiones reales; las compilaciones de prueba nunca se anuncian. Comprobar le pregunta a la página pública
-de versiones de GitHub cuál es la versión más reciente: no se envía nada sobre ti ni sobre tu robot, y puedes
-desactivarlo por completo.
-
-Docker y Home Assistant muestran el aviso pero se actualizan a su manera: consulta
-**[Actualizar](Updating-es)**.
+Actualizaciones no es una sección de Ajustes: desde la **v2.7.1** es su propia pestaña **Actualizaciones**, después de Ajustes. Buscar
+actualizaciones, las instalaciones automáticas, la hora de instalación y **Versión a la que volver** están todas ahí — consulta **[Actualizar](Updating-es)**.
 
 ## ¿No encuentras un ajuste?
 

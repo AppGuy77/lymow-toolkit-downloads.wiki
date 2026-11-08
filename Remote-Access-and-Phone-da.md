@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Remote-Access-and-Phone) · [🇳🇱 Nederlands](Remote-Access-and-Phone-nl) · [🇩🇪 Deutsch](Remote-Access-and-Phone-de) · [🇫🇷 Français](Remote-Access-and-Phone-fr) · [🇪🇸 Español](Remote-Access-and-Phone-es) · **🇩🇰 Dansk** · [🇫🇮 Suomi](Remote-Access-and-Phone-fi) · [🇸🇪 Svenska](Remote-Access-and-Phone-sv) · [🇨🇿 Čeština](Remote-Access-and-Phone-cs) · [🇸🇰 Slovenčina](Remote-Access-and-Phone-sk) · [🇭🇺 Magyar](Remote-Access-and-Phone-hu) · [🇪🇪 Eesti](Remote-Access-and-Phone-et) · [🇱🇻 Latviešu](Remote-Access-and-Phone-lv) · [🇱🇹 Lietuvių](Remote-Access-and-Phone-lt) · [🇮🇹 Italiano](Remote-Access-and-Phone-it) · [🇵🇹 Português](Remote-Access-and-Phone-pt)
+🌐 [🇬🇧 English](Remote-Access-and-Phone) · [🇳🇱 Nederlands](Remote-Access-and-Phone-nl) · [🇩🇪 Deutsch](Remote-Access-and-Phone-de) · [🇫🇷 Français](Remote-Access-and-Phone-fr) · [🇪🇸 Español](Remote-Access-and-Phone-es) · **🇩🇰 Dansk** · [🇫🇮 Suomi](Remote-Access-and-Phone-fi) · [🇸🇪 Svenska](Remote-Access-and-Phone-sv) · [🇨🇿 Čeština](Remote-Access-and-Phone-cs) · [🇸🇰 Slovenčina](Remote-Access-and-Phone-sk) · [🇭🇺 Magyar](Remote-Access-and-Phone-hu) · [🇪🇪 Eesti](Remote-Access-and-Phone-et) · [🇱🇻 Latviešu](Remote-Access-and-Phone-lv) · [🇱🇹 Lietuvių](Remote-Access-and-Phone-lt) · [🇮🇹 Italiano](Remote-Access-and-Phone-it) · [🇵🇹 Português](Remote-Access-and-Phone-pt) · [🇨🇳 简体中文](Remote-Access-and-Phone-zh) · [🇵🇱 Polski](Remote-Access-and-Phone-pl) · [🇭🇷 Hrvatski](Remote-Access-and-Phone-hr) · [🇸🇮 Slovenščina](Remote-Access-and-Phone-sl) · [🇳🇴 Norsk bokmål](Remote-Access-and-Phone-nb) · [🇲🇾 Bahasa Melayu](Remote-Access-and-Phone-ms) · [🇮🇳 தமிழ்](Remote-Access-and-Phone-ta)
 
 # Fjernadgang og din telefon
 
@@ -16,7 +16,7 @@ Find adressen på den computer, der kører Toolkit:
 | OS | Sådan |
 |---|---|
 | Windows | `ipconfig` i PowerShell → **IPv4 Address** |
-| macOS |  → Systemindstillinger → Wi-Fi → Detaljer |
+| macOS | Apple-menuen → Systemindstillinger → Wi-Fi → Detaljer |
 | Linux | `hostname -I` eller `ip addr` |
 | Home Assistant | IP-adressen på din Home Assistant-maskine |
 
@@ -27,7 +27,7 @@ Hvis den ikke vil forbinde, er det næsten altid **firewallen** på værten — 
 
 ## Væk hjemmefra — det permanente link
 
-Under **[Indstillinger](Settings-Tab-da)** → telefon og fjernadgang giver Toolkit dig et link, der
+Under **[Indstillinger](Settings-Tab-da)** → Telefonadgang & notifikationer giver Toolkit dig et link, der
 virker overalt fra via internettet.
 
 - **Permanent.** Adressen **er den samme**, efter at plæneklipperen eller Toolkit genstarter. (I
@@ -84,7 +84,7 @@ internettet og en maskine med knive.
   fjernlinket til. Er du tryg ved en VPN ind på dit hjemmenetværk, er det den
   sikreste mulighed af alle.
 - **Slå det fra, når du ikke har brug for det.** Brug kontakten **Adgang hjemmefra** ved siden af QR-
-  knappen (se [ovenfor](#turning-away-from-home-access-off)) — fra lukker tunnelen ned
+  knappen (se [ovenfor](#sådan-slår-du-adgang-væk-hjemmefra-fra)) — fra lukker tunnelen ned
   helt, og en VPN får dig stadig ind.
 - **Forkerte adgangskoder er hastighedsbegrænset.** Fem mislykkede logins låser den enhed ude i 15
   minutter. Det er pr. enhed, så en, der gætter på dit link væk hjemmefra, kan ikke låse *dig* ude.

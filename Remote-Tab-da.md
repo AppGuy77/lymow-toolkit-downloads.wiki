@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Remote-Tab) · [🇳🇱 Nederlands](Remote-Tab-nl) · [🇩🇪 Deutsch](Remote-Tab-de) · [🇫🇷 Français](Remote-Tab-fr) · [🇪🇸 Español](Remote-Tab-es) · **🇩🇰 Dansk** · [🇫🇮 Suomi](Remote-Tab-fi) · [🇸🇪 Svenska](Remote-Tab-sv) · [🇨🇿 Čeština](Remote-Tab-cs) · [🇸🇰 Slovenčina](Remote-Tab-sk) · [🇭🇺 Magyar](Remote-Tab-hu) · [🇪🇪 Eesti](Remote-Tab-et) · [🇱🇻 Latviešu](Remote-Tab-lv) · [🇱🇹 Lietuvių](Remote-Tab-lt) · [🇮🇹 Italiano](Remote-Tab-it) · [🇵🇹 Português](Remote-Tab-pt)
+🌐 [🇬🇧 English](Remote-Tab) · [🇳🇱 Nederlands](Remote-Tab-nl) · [🇩🇪 Deutsch](Remote-Tab-de) · [🇫🇷 Français](Remote-Tab-fr) · [🇪🇸 Español](Remote-Tab-es) · **🇩🇰 Dansk** · [🇫🇮 Suomi](Remote-Tab-fi) · [🇸🇪 Svenska](Remote-Tab-sv) · [🇨🇿 Čeština](Remote-Tab-cs) · [🇸🇰 Slovenčina](Remote-Tab-sk) · [🇭🇺 Magyar](Remote-Tab-hu) · [🇪🇪 Eesti](Remote-Tab-et) · [🇱🇻 Latviešu](Remote-Tab-lv) · [🇱🇹 Lietuvių](Remote-Tab-lt) · [🇮🇹 Italiano](Remote-Tab-it) · [🇵🇹 Português](Remote-Tab-pt) · [🇨🇳 简体中文](Remote-Tab-zh) · [🇵🇱 Polski](Remote-Tab-pl) · [🇭🇷 Hrvatski](Remote-Tab-hr) · [🇸🇮 Slovenščina](Remote-Tab-sl) · [🇳🇴 Norsk bokmål](Remote-Tab-nb) · [🇲🇾 Bahasa Melayu](Remote-Tab-ms) · [🇮🇳 தமிழ்](Remote-Tab-ta)
 
 # 📷 Fanen Fjernstyring
 
@@ -49,7 +49,7 @@ knapperne håndterer knivhastighed, klippehøjde, kørehastighed, stop og mere. 
 controlleren kameraet i fuld skærm** af sig selv, så du på en telefon ikke skifter mellem de to; **Start**-knappen tænder og
 slukker for kameraet og knapperne. **Opsæt controller** (Fjernstyring → Fjernstyringsindstillinger) fører dig igennem det
 én gang pr. type enhed — find den, vælg op / ned / venstre / højre, tildel knapperne — og et ✓ vises, når en type
-enhed er opsat. Den analoge pind er proportional; **D-pad'en** kører ved Pilefølsomhed. Beskeder på skærmen (som „Tænd knivene?“)
+enhed er opsat. Den analoge pind er proportional; **D-pad'en** kører ved Pilefølsomhed. Beskeder på skærmen (som „Tænd plæneklipperens knive?“)
 kan besvares fra controlleren. Den kører kun, mens livekamerabilledet er oppe, det samme som joysticket. De fleste
 Xbox-, PlayStation- og MFi-controllere virker uden opsætning.
 
@@ -79,7 +79,7 @@ ellers bliver plæneklipperen i fjernstyring.** Lukkes den side, der slog det ti
 
 **På en telefon starter du kameraet ved at trykke på billedet** *(v2.7.1)*. I stedet for at rulle ned til en knap trykker du på kameraområdet — der står **tryk for at starte kameraet** — og det starter og går selv i fuld skærm i liggende format. Joysticket sidder altid oven på alt andet. **Det lille positionskort tilpasses din skærm**, lukkes med et tryk og åbnes igen fra **kort**-knappen i hjørnet, så det aldrig dækker joysticket eller knivknapperne.
 
-**Kørehastigheden** kan justeres direkte i fanen Fjernstyring.
+**Maks. kørehastighed** kan justeres direkte i fanen Fjernstyring.
 
 > **Bemærkning om „kørehastighed“:** plæneklipperens *klippe*hastighed sættes ved starten af en klipning, ikke
 > live. Der findes ingen skykommando til at ændre, hvor hurtigt den kører midt i en klipning — den
@@ -93,8 +93,8 @@ ellers bliver plæneklipperen i fjernstyring.** Lukkes den side, der slog det ti
   plæneklipperen — stopper først kameraet og knivene og tager den første plæneklipper ud af fjernstyring, så
   joysticket aldrig kan køre én plæneklipper ud fra en anden plæneklippers billede.
 - **En side, der forsvinder midt i kørslen** (fanen lukket, telefonen låst, netværket væk), kan ikke sende sit stop, så
-  Toolkittet sender det: plæneklipperen stoppes inden for et sekund, og hændelsesloggen siger **Fjernstyring: plæneklipperen
-  blev stoppet — siden, der kørte den, blev tavs**.
+  Toolkittet sender det: plæneklipperen stoppes inden for et sekund, og hændelsesloggen siger **🛑 Fjernstyring: plæneklipperen
+  blev stoppet** (… siden, der styrede den, blev tavs midt i kørslen).
 - **En plæneklipper efterladt i fjernstyring** af Toolkittet — knivene slået fra, ingen der kører den eller ser på dens
   kamera — tages ud af den efter cirka et minut; en igangværende klipning sættes på pause, annulleres aldrig. Fjernstyring
   startet fra den officielle app røres aldrig. Med **Hold kameraet tændt** slået til *(v2.8.4)* er det kun **Stop kamera**,
@@ -120,7 +120,7 @@ Kameraet streamer, uanset om plæneklipperen er på dit hjemme-**Wi-Fi** eller u
   betyder, at adressen ikke svarer Toolkittet; den direkte forbindelse prøves stadig. **Indstillinger → Kamera — signalniveauer**
   viser hver plæneklippers netværk: det Wi-Fi, den er tilsluttet, dens adresse, og om den svarer.
 - Statussen **fortæller altid, hvilken du er på**, så du ved, hvornår du bruger mobildata. På en telefon er den kort — **🛜** for Wi-Fi, **4G** for mobil — i stedet for en lang linje, der før løb ud over skærmkanten *(v2.7.1)*.
-- **Uden for hjemmet, eller når den direkte forbindelse ikke bliver oprettet, kommer billedet „via Toolkit“**
+- **Uden for hjemmet, eller når den direkte forbindelse ikke bliver oprettet, kommer billedet „WiFi via Toolkittet“**
   (v2.1.8): Toolkittet henter plæneklipperens kamera over dit hjemmenetværk og sender det videre til dig over
   sin egen forbindelse, som du er logget ind på — gennem fjernlinket, Home Assistant og Nabu Casa. Kan relæet ikke vise et billede, siger
   status præcis hvorfor.
@@ -132,10 +132,10 @@ Kameraet streamer, uanset om plæneklipperen er på dit hjemme-**Wi-Fi** eller u
   hurtigt, og skifter derefter til plæneklipperens egen **direkte Wi-Fi-forbindelse**, så snart den er oprettet — med samme forsinkelse, aldrig
   gennem skyen. Kan den direkte forbindelse ikke oprettes, forbliver billedet, som det var, i **Hændelseslog** står der hvorfor, og den
   forsøges ikke igen i den browser i 30 minutter.
-- Kontrollen **Kameraforbindelse** (**Auto / Wi-Fi / 4G**) lader dig tvinge det. Lad den stå på **Auto**,
+- Kontrollen **Kameraforbindelse** (**Auto / WiFi / 4G**) lader dig tvinge det. Lad den stå på **Auto**,
   eller vælg **4G**, hvis din plæneklipper kun nogensinde kører på mobilnettet. Den findes på begge
-  kameravisninger, i fuld skærm og på hvert kamera i gitteret — én indstilling pr. klipper, gemt på serveren, så
-  den er den samme på alle enheder du logger ind fra, og altid vender tilbage til dit seneste valg. En klipper
+  kameravisninger, i fuld skærm og på hvert kamera i gitteret — én indstilling pr. plæneklipper, gemt på serveren, så
+  den er den samme på alle enheder du logger ind fra, og altid vender tilbage til dit seneste valg. En plæneklipper
   du aldrig har indstillet bruger Auto.
 - **Signalniveauerne er dine** (v2.1.5). Som standard forbinder billedet igen, når plæneklipperens
   Wi-Fi melder -70 dBm eller bedre, og Auto forlader Wi-Fi, når billedet taber omkring halvdelen af sine billeder.
@@ -173,7 +173,7 @@ Kameraet streamer, uanset om plæneklipperen er på dit hjemme-**Wi-Fi** eller u
   plæneklipperen ude af ladestationen.
 - Opstart over 4G overvåges: kommer der ingen video, prøver det **én gang** til automatisk og
   siger derefter ligeud, at det ikke kunne starte, i stedet for at snurre for evigt.
-- En stream, der falder ud undervejs, siger **„forbindelsen blev afbrudt“** i stedet for at se ud, som om den stadig
+- En stream, der falder ud undervejs, siger **„Forbindelse mistet · venter…“** i stedet for at se ud, som om den stadig
   er ved at starte.
 
 Mere under **[Fejlfinding](Troubleshooting-da)**.
@@ -217,7 +217,7 @@ Power, Turbo — så Toolkittet viser navne i stedet for opdigtede rpm-værdier.
 omdrejningstal, kniven faktisk drejer med, kan ses under diagnostik i
 **[Avancerede data](Advanced-Data-Tab-da)**.)
 
-**Knivhastighed er fire knapper** — Eco, Standard, Power, Turbo. Vælg én, og tryk derefter på **Anvend**.
+**Knivhastighed er fire knapper** — Eco, Standard, Power, Turbo. Vælg én, og tryk derefter på **Anvend indstillinger**.
 
 **Det, du ser, er det, knivene gør.** Mens knivene kører, er den lysende knap den hastighed,
 de faktisk kører med, ikke den, du valgte — trykker du på Turbo uden at trykke på Anvend, påstår
@@ -229,9 +229,9 @@ manuelt, **stopper Toolkittet dem** i stedet for at vise dig noget ukendt.
 Manuel kørsel betyder ikke længere, at du skal forlade billedet. I denne fanes visning i fuld skærm får du:
 
 - **Knivhastighedsknapper** — Eco, Std, Pwr, Turbo og **Fra**. Fra **v2.7.1** er de en tæt række **centreret lige under statuslinjen**, så de ikke længere dækker kort-knappen i hjørnet. Drejer knivene allerede, ændrer et tryk på en hastighed den med det samme. Er de slået fra, **starter** et tryk på en af dem knivene, så det spørger først og kræver stadig livekameraet.
-- **Kørehastighed** og **klippehøjde** langs bunden. Kørehastigheden gælder med det samme (intet sendes
+- **Kør** (kørehastighed) og **Klippedæk** (klippehøjde) langs bunden. Kørehastigheden gælder med det samme (intet sendes
   til plæneklipperen, før du faktisk styrer); klippehøjden sendes, når du slipper skyderen.
-- **Opgaveknapper** — **Genoptag / Pause**, **Ladestation** og **Annuller opgave** — så du kan stoppe, sende til
+- **Opgaveknapper** — **Start klipning / Pause / Genoptag**, **Ladestation** og **Annuller opgave** — så du kan stoppe, sende til
   ladestationen eller genoptage plæneklipperen uden at forlade videoen. Hvis plæneklipperen er stoppet på en fejl, fortæller en banner dig
   hvorfor, og Ladestation-knappen bliver til **⚠ Ryd fejl**. De samme knapper findes også på Oversigt-
   sidens pop op-kamera, som ikke længere kun er til visning.
@@ -243,7 +243,7 @@ om, at det skete.
 
 Fra **v1.50.2** **følger klippehøjde-skyderen plæneklipperens tilstand** — den viser den klippe-, kanal- eller
 ladestationshøjde, plæneklipperen faktisk bruger, og den sættes på plæneklipperen, når fjernkameraet starter. En
-valgfri kontakt, **Husk mine fjernstyringsindstillinger**, bruger i stedet den højde, du sidst anvendte her.
+valgfri kontakt, **Gem mine indstillinger**, bruger i stedet den højde, du sidst anvendte her.
 Klippedækket flyttes aldrig, mens en klipning er aktivt i gang.
 
 **Fra** stopper knivene og træder ud af fjernstyringen — kameraet bliver ved med at streame, og
@@ -310,7 +310,7 @@ optagelsen op igen *(v2.13.1)*.
 
 Findes også i den officielle app, så det er rigtige plæneklipperindstillinger:
 
-- **4G / mobil reserveforbindelse** — slå plæneklipperens mobilforbindelse til eller fra.
+- **Netværksprioritet** — under **Indstillinger → Forbindelse** (der er ingen 4G til/fra-kontakt): **WiFi foretrækkes** — plæneklipperen bruger Wi-Fi, når det er tilgængeligt, og skifter selv til 4G, hvis Wi-Fi falder ud — eller **4G foretrækkes** — den bruger altid mobildata, når 4G er tilgængeligt, og der kan komme udgifter til mobildata. Det er den samme indstilling som den officielle apps Indstillinger → Netværk → Netværksprioritet. Hvilken forbindelse *kameraet* bruger, er valget **Kameraforbindelse** ovenfor.
 - **Lys** — den runde 💡-knap på kameraet tænder eller slukker lyset. Den viser det,
   **plæneklipperen selv** melder: dit tryk holdes, indtil plæneklipperens egen senere rapport er enig, og taber
   plæneklipperen kommandoen, sender Toolkittet den igen, op til tre gange, før den viser plæneklipperens

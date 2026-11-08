@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Install-macOS) · **🇳🇱 Nederlands** · [🇩🇪 Deutsch](Install-macOS-de) · [🇫🇷 Français](Install-macOS-fr) · [🇪🇸 Español](Install-macOS-es) · [🇩🇰 Dansk](Install-macOS-da) · [🇫🇮 Suomi](Install-macOS-fi) · [🇸🇪 Svenska](Install-macOS-sv) · [🇨🇿 Čeština](Install-macOS-cs) · [🇸🇰 Slovenčina](Install-macOS-sk) · [🇭🇺 Magyar](Install-macOS-hu) · [🇪🇪 Eesti](Install-macOS-et) · [🇱🇻 Latviešu](Install-macOS-lv) · [🇱🇹 Lietuvių](Install-macOS-lt) · [🇮🇹 Italiano](Install-macOS-it) · [🇵🇹 Português](Install-macOS-pt)
+🌐 [🇬🇧 English](Install-macOS) · **🇳🇱 Nederlands** · [🇩🇪 Deutsch](Install-macOS-de) · [🇫🇷 Français](Install-macOS-fr) · [🇪🇸 Español](Install-macOS-es) · [🇩🇰 Dansk](Install-macOS-da) · [🇫🇮 Suomi](Install-macOS-fi) · [🇸🇪 Svenska](Install-macOS-sv) · [🇨🇿 Čeština](Install-macOS-cs) · [🇸🇰 Slovenčina](Install-macOS-sk) · [🇭🇺 Magyar](Install-macOS-hu) · [🇪🇪 Eesti](Install-macOS-et) · [🇱🇻 Latviešu](Install-macOS-lv) · [🇱🇹 Lietuvių](Install-macOS-lt) · [🇮🇹 Italiano](Install-macOS-it) · [🇵🇹 Português](Install-macOS-pt) · [🇨🇳 简体中文](Install-macOS-zh) · [🇵🇱 Polski](Install-macOS-pl) · [🇭🇷 Hrvatski](Install-macOS-hr) · [🇸🇮 Slovenščina](Install-macOS-sl) · [🇳🇴 Norsk bokmål](Install-macOS-nb) · [🇲🇾 Bahasa Melayu](Install-macOS-ms) · [🇮🇳 தமிழ்](Install-macOS-ta)
 
 # Installeren op macOS
 
@@ -61,8 +61,8 @@ de service als die gestopt is. Volg daarna
 
 Gebruik vanaf je **iPhone/iPad** op dezelfde Wi-Fi de link `http://<your-Mac's-IP>:8787` die
 `install.sh` heeft afgedrukt, en gebruik daarna de QR in de app → **Zet op beginscherm** om hem als
-app-knop te bewaren. (Het IP vind je onder  → Systeeminstellingen → Wi-Fi → Details.) Als macOS vraagt of
-inkomende verbindingen zijn toegestaan, klik dan op **Sta toe**.
+app-knop te bewaren. (Het IP vind je onder Apple-menu → Systeeminstellingen → Wi-Fi → Details.) Als macOS vraagt of
+inkomende verbindingen zijn toegestaan, klik dan op **Toestaan**.
 
 ## Stoppen
 
@@ -133,7 +133,7 @@ Liever een container? Gebruik dan de **[Docker](Install-Docker-nl)**-download.
 ## Bijwerken
 
 Sinds v1.44.0 vertelt de Toolkit je wanneer er een nieuwe versie is en kan hij die voor je installeren —
-**Instellingen → Updates**, of de ⚠️ in de kop. Wil je liever handmatig bijwerken, download dan de nieuwere
+het tabblad **Updates**, of de ⚠️ in de kop. Wil je liever handmatig bijwerken, download dan de nieuwere
 `lymow-mac`-release en voer `sudo bash install.sh` opnieuw uit; je login en back-ups worden hergebruikt.
 Zie **[Bijwerken](Updating-nl)**.
 

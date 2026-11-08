@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](RTK-and-Link-Heat-Maps) · **🇳🇱 Nederlands** · [🇩🇪 Deutsch](RTK-and-Link-Heat-Maps-de) · [🇫🇷 Français](RTK-and-Link-Heat-Maps-fr) · [🇪🇸 Español](RTK-and-Link-Heat-Maps-es) · [🇩🇰 Dansk](RTK-and-Link-Heat-Maps-da) · [🇫🇮 Suomi](RTK-and-Link-Heat-Maps-fi) · [🇸🇪 Svenska](RTK-and-Link-Heat-Maps-sv) · [🇨🇿 Čeština](RTK-and-Link-Heat-Maps-cs) · [🇸🇰 Slovenčina](RTK-and-Link-Heat-Maps-sk) · [🇭🇺 Magyar](RTK-and-Link-Heat-Maps-hu) · [🇪🇪 Eesti](RTK-and-Link-Heat-Maps-et) · [🇱🇻 Latviešu](RTK-and-Link-Heat-Maps-lv) · [🇱🇹 Lietuvių](RTK-and-Link-Heat-Maps-lt) · [🇮🇹 Italiano](RTK-and-Link-Heat-Maps-it) · [🇵🇹 Português](RTK-and-Link-Heat-Maps-pt)
+🌐 [🇬🇧 English](RTK-and-Link-Heat-Maps) · **🇳🇱 Nederlands** · [🇩🇪 Deutsch](RTK-and-Link-Heat-Maps-de) · [🇫🇷 Français](RTK-and-Link-Heat-Maps-fr) · [🇪🇸 Español](RTK-and-Link-Heat-Maps-es) · [🇩🇰 Dansk](RTK-and-Link-Heat-Maps-da) · [🇫🇮 Suomi](RTK-and-Link-Heat-Maps-fi) · [🇸🇪 Svenska](RTK-and-Link-Heat-Maps-sv) · [🇨🇿 Čeština](RTK-and-Link-Heat-Maps-cs) · [🇸🇰 Slovenčina](RTK-and-Link-Heat-Maps-sk) · [🇭🇺 Magyar](RTK-and-Link-Heat-Maps-hu) · [🇪🇪 Eesti](RTK-and-Link-Heat-Maps-et) · [🇱🇻 Latviešu](RTK-and-Link-Heat-Maps-lv) · [🇱🇹 Lietuvių](RTK-and-Link-Heat-Maps-lt) · [🇮🇹 Italiano](RTK-and-Link-Heat-Maps-it) · [🇵🇹 Português](RTK-and-Link-Heat-Maps-pt) · [🇨🇳 简体中文](RTK-and-Link-Heat-Maps-zh) · [🇵🇱 Polski](RTK-and-Link-Heat-Maps-pl) · [🇭🇷 Hrvatski](RTK-and-Link-Heat-Maps-hr) · [🇸🇮 Slovenščina](RTK-and-Link-Heat-Maps-sl) · [🇳🇴 Norsk bokmål](RTK-and-Link-Heat-Maps-nb) · [🇲🇾 Bahasa Melayu](RTK-and-Link-Heat-Maps-ms) · [🇮🇳 தமிழ்](RTK-and-Link-Heat-Maps-ta)
 
 # RTK- en verbindingskaarten
 
@@ -126,7 +126,7 @@ De limiet en de straal rond het laadstation gebruiken **▼ ▲-knoppen met een 
 knop ingedrukt om snel te bewegen; de stapgrootte wordt fijner naarmate het getal kleiner is, dus 0,05 m is net zo makkelijk
 te raken als 87 m — iets wat een schuifregelaar over het hele bereik nooit zou kunnen, zeker niet met een duim.
 
-**Beide gaan tot 100 m.** Dat klinkt absurd voor een gazon, en voor een gazon is het dat ook. Het bestaat voor laadstations
+**De limiet gaat tot 100 m; de straal rond het laadstation gaat tot 15 m.** Een limiet van 100 m klinkt absurd voor een gazon, en voor een gazon is het dat ook. Hij bestaat voor laadstations
 in een garage, een schuur of weggestopt achter het huis, waar de maaier *tientallen meters* onzekerheid
 kan melden tot hij achteruit de open lucht in rijdt. Zo'n hoge limiet instellen komt in feite neer op
 "hier niet bewaken" — wat precies goed is op een plek waar de maaier toch al op zijn camera navigeert.
@@ -145,15 +145,15 @@ muur: daar valt de verbinding elke keer weer weg, en op veel van die plekken bli
 prima doorrijden op zijn camera. De maaibeurt daar stoppen is geen veiligheid, het is gewoon een
 onderbreking. Maar twee zones verderop, naast een weg, is een weggevallen verbinding wél een echte reden om te stoppen.
 
-Daarom kan elke zone en doorgang op een van drie gedragingen worden ingesteld:
+Daarom houdt elke zone en doorgang je globale gedrag, tenzij je er een van twee overschrijvingen aan geeft:
 
 | Gedrag | Wat er daar gebeurt |
 |---|---|
-| **Normaal pauzeren** (standaard) | Gebruikt je globale instelling van de verbindingsbewaking |
-| **Alleen bij een volledige uitval** | Een echte uitval pauzeert nog steeds; een alleen maar *zwakke* verbinding wordt **hier** genegeerd |
+| *Geen overschrijving* (standaard) | Gebruikt je globale instelling van de verbindingsbewaking. **Overschrijving wissen voor geselecteerde** zet een plek hierop terug |
+| **Alleen bij volledige uitval (zwak negeren)** | Een echte uitval pauzeert nog steeds; een alleen maar *zwakke* verbinding wordt **hier** genegeerd |
 | **Hier nooit pauzeren** | De verbindingsbewaking staat voor die plek helemaal uit |
 
-- Selecteer zones/doorgangen op de kaart, open de 📡 **Verbindingskaart ⚙️**, kies het gedrag en druk op
+- Selecteer zones/doorgangen op de kaart, open de 📡 **Verbindingskaart ⚙️**, kies **Gedrag voor geselecteerde** en druk op
   **Gedrag opslaan voor geselecteerde**. Opgeslagen plekken tonen een 📡-badge als je eroverheen beweegt.
 - Waar de maaier in meer dan één tegelijk kan zijn, geldt de **strengste** keuze — een
   uitzondering overstemt nooit een strengere buur.
@@ -178,7 +178,7 @@ De bewakingen die hierop reageren — de maaibeurt pauzeren en hervatten — sta
    natuurkunde; plan eromheen.
 4. **Stel nauwkeurigheidslimieten per zone in** — streng waar een fout duur is, los waar dat niet zo is.
 5. **Zonder de bevestigde dode LoRa-plekken uit** — de plekken die de verbindingskaart elke keer rood toont, waar je
-   weet dat de maaier gewoon doorgaat. Gebruik eerst *Alleen bij een volledige uitval*; grijp alleen naar *Hier nooit pauzeren*
+   weet dat de maaier gewoon doorgaat. Gebruik eerst *Alleen bij volledige uitval (zwak negeren)*; grijp alleen naar *Hier nooit pauzeren*
    waar zelfs een volledige uitval geen problemen geeft.
 6. **Zet de beveiligingen aan** in het ⚙️-venster van elke hittekaart, zodat de maaier echt pauzeert in plaats van
    blind te maaien. Elke beveiliging werkt op zichzelf — er hoeft niets in Instellingen aan te staan, en het

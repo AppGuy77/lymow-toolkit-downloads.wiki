@@ -1,4 +1,4 @@
-🌐 **🇬🇧 English** · [🇳🇱 Nederlands](Advanced-Data-Tab-nl) · [🇩🇪 Deutsch](Advanced-Data-Tab-de) · [🇫🇷 Français](Advanced-Data-Tab-fr) · [🇪🇸 Español](Advanced-Data-Tab-es) · [🇩🇰 Dansk](Advanced-Data-Tab-da) · [🇫🇮 Suomi](Advanced-Data-Tab-fi) · [🇸🇪 Svenska](Advanced-Data-Tab-sv) · [🇨🇿 Čeština](Advanced-Data-Tab-cs) · [🇸🇰 Slovenčina](Advanced-Data-Tab-sk) · [🇭🇺 Magyar](Advanced-Data-Tab-hu) · [🇪🇪 Eesti](Advanced-Data-Tab-et) · [🇱🇻 Latviešu](Advanced-Data-Tab-lv) · [🇱🇹 Lietuvių](Advanced-Data-Tab-lt) · [🇮🇹 Italiano](Advanced-Data-Tab-it) · [🇵🇹 Português](Advanced-Data-Tab-pt)
+🌐 **🇬🇧 English** · [🇳🇱 Nederlands](Advanced-Data-Tab-nl) · [🇩🇪 Deutsch](Advanced-Data-Tab-de) · [🇫🇷 Français](Advanced-Data-Tab-fr) · [🇪🇸 Español](Advanced-Data-Tab-es) · [🇩🇰 Dansk](Advanced-Data-Tab-da) · [🇫🇮 Suomi](Advanced-Data-Tab-fi) · [🇸🇪 Svenska](Advanced-Data-Tab-sv) · [🇨🇿 Čeština](Advanced-Data-Tab-cs) · [🇸🇰 Slovenčina](Advanced-Data-Tab-sk) · [🇭🇺 Magyar](Advanced-Data-Tab-hu) · [🇪🇪 Eesti](Advanced-Data-Tab-et) · [🇱🇻 Latviešu](Advanced-Data-Tab-lv) · [🇱🇹 Lietuvių](Advanced-Data-Tab-lt) · [🇮🇹 Italiano](Advanced-Data-Tab-it) · [🇵🇹 Português](Advanced-Data-Tab-pt) · [🇨🇳 简体中文](Advanced-Data-Tab-zh) · [🇵🇱 Polski](Advanced-Data-Tab-pl) · [🇭🇷 Hrvatski](Advanced-Data-Tab-hr) · [🇸🇮 Slovenščina](Advanced-Data-Tab-sl) · [🇳🇴 Norsk bokmål](Advanced-Data-Tab-nb) · [🇲🇾 Bahasa Melayu](Advanced-Data-Tab-ms) · [🇮🇳 தமிழ்](Advanced-Data-Tab-ta)
 
 # 📜 Advanced Data Tab
 
@@ -20,7 +20,7 @@ stay disabled until the file is ready, so one tap is enough.
 
 ## Live diagnostics 🧰
 
-- **Motor and blade** — drive and blade problems the mower reports, in plain English:
+- **Motor & blade status** — drive and blade problems the mower reports, in plain English:
   overheat, jam/resistance, over-current, stuck, lift/tilt. Motor temperature and current draw
   are here too; high current means the motor is fighting something.
 - **Toolkit computer** — free space on the drive the Toolkit's data lives on, live. Turns red
@@ -35,7 +35,7 @@ stay disabled until the file is ready, so one tap is enough.
   base (lower is fresher and better).
 - **Network / cellular** — which link the mower is on, Wi-Fi name and signal, LTE signal, SIM
   status.
-- **"Everything"** — every value the mower sends, raw. Useful when someone asks you to check
+- **Everything (all decoded fields)** — every value the mower sends, raw. Useful when someone asks you to check
   something specific.
 
 Hover the **?** next to any value for a plain-English explanation of what it means.
@@ -122,9 +122,8 @@ A dated history of everything that mattered:
 - Every **safety pause, auto-resume, and retry** — with the location and the readings that
   triggered it.
 - Every **error and warning the mower reports, translated into plain English** — "Blade
-  Over-Current", "Mower Stuck", "Weak RTK Signal", and so on.
-- **Connection events** — link drops, reconnects, and account contention ("another app is
-  using this account").
+  over-current", "Mower stuck", "Weak RTK signal", and so on.
+- **Connection events** — link drops, reconnects, and account contention ("Another app is using this Lymow account's connection").
 - **RTK base changes**, with the last 4 characters of each serial and who switched it.
 - *(v2.8.1)* **📤 Sent to the mower** — every command the Toolkit sends, with what sent it, so "not
   commanded by the Toolkit" can be checked against the list. Every change in what the mower is doing is now
@@ -132,7 +131,7 @@ A dated history of everything that mattered:
   credited to the Toolkit, a mow the mower's own schedule started is named every time, and a start the mower
   announces a moment later gets a follow-up line.
 - *(v2.8.1)* **Lymow's own messages** (📲 "Mowing has started…"), **Warnings & errors saved** and **Cancel
-  mows the Toolkit didn't start: on/off** lines, and **😴 Disconnected / ⏰ Reconnected** lines with the reason.
+  mows the Toolkit didn't start: on/off** lines, and **😴 Disconnected from the cloud until it is needed / ⏰ Reconnected to the cloud** lines with the reason.
 
 Every line carries its **date** as well as its time.
 
@@ -160,7 +159,7 @@ For tracking down LoRa radio or GPS navigation problems.
   before, the log showed how often *the Toolkit* was asking rather than how often *your mower* was
   reporting, so a mower reporting quickly looked identical to one reporting slowly. **It uses
   noticeably more data while it is switched on — turn it off when you have finished capturing.**
-- Sort it, filter by GPS or LoRa, **📋 copy** it, or **export to CSV or TXT** — the download matches
+- Sort it, filter by GNSS or LoRa, **📋 copy** it, or **export to CSV or TXT** — the download matches
   whichever tab you're on.
 - Every row starts with **Mower** — which machine produced it, so logs from several machines stay
   identifiable — followed by **Status**: what that mower was doing at that moment (Mowing, Paused,

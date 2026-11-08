@@ -1,8 +1,8 @@
-🌐 [🇬🇧 English](Push-Notifications) · [🇳🇱 Nederlands](Push-Notifications-nl) · [🇩🇪 Deutsch](Push-Notifications-de) · [🇫🇷 Français](Push-Notifications-fr) · [🇪🇸 Español](Push-Notifications-es) · [🇩🇰 Dansk](Push-Notifications-da) · [🇫🇮 Suomi](Push-Notifications-fi) · [🇸🇪 Svenska](Push-Notifications-sv) · [🇨🇿 Čeština](Push-Notifications-cs) · [🇸🇰 Slovenčina](Push-Notifications-sk) · [🇭🇺 Magyar](Push-Notifications-hu) · [🇪🇪 Eesti](Push-Notifications-et) · [🇱🇻 Latviešu](Push-Notifications-lv) · [🇱🇹 Lietuvių](Push-Notifications-lt) · **🇮🇹 Italiano** · [🇵🇹 Português](Push-Notifications-pt)
+🌐 [🇬🇧 English](Push-Notifications) · [🇳🇱 Nederlands](Push-Notifications-nl) · [🇩🇪 Deutsch](Push-Notifications-de) · [🇫🇷 Français](Push-Notifications-fr) · [🇪🇸 Español](Push-Notifications-es) · [🇩🇰 Dansk](Push-Notifications-da) · [🇫🇮 Suomi](Push-Notifications-fi) · [🇸🇪 Svenska](Push-Notifications-sv) · [🇨🇿 Čeština](Push-Notifications-cs) · [🇸🇰 Slovenčina](Push-Notifications-sk) · [🇭🇺 Magyar](Push-Notifications-hu) · [🇪🇪 Eesti](Push-Notifications-et) · [🇱🇻 Latviešu](Push-Notifications-lv) · [🇱🇹 Lietuvių](Push-Notifications-lt) · **🇮🇹 Italiano** · [🇵🇹 Português](Push-Notifications-pt) · [🇨🇳 简体中文](Push-Notifications-zh) · [🇵🇱 Polski](Push-Notifications-pl) · [🇭🇷 Hrvatski](Push-Notifications-hr) · [🇸🇮 Slovenščina](Push-Notifications-sl) · [🇳🇴 Norsk bokmål](Push-Notifications-nb) · [🇲🇾 Bahasa Melayu](Push-Notifications-ms) · [🇮🇳 தமிழ்](Push-Notifications-ta)
 
 # Notifiche push 🔔
 
-Notifiche sulla schermata di blocco del telefono — **Lavoro avviato**, **Zona davanti completata**, **Alla base, in carica**,
+Notifiche sulla schermata di blocco del telefono — **Taglio avviato**, **Zona completata: Prato davanti**, **Rientro alla base per la ricarica — lavoro da finire**,
 **Errore: …** — **senza app da installare e senza Home Assistant**. Passano dal browser del
 telefono, che è gratuito. *(v2.7.0)*
 
@@ -15,15 +15,15 @@ account presso nessuno e nessun servizio di terzi nostro in mezzo.
 Apri **Impostazioni → Accesso dal telefono e notifiche** *sul telefono* e scorri fino a **Notifiche push**. La pagina controlla quattro cose e mostra un ✅ o
 una ❌ con cosa fare per ciascuna:
 
-1. **Un indirizzo sicuro (https).** I browser permettono il push solo su una pagina https, quindi apri il Toolkit dal
+1. **Indirizzo sicuro (https).** I browser permettono il push solo su una pagina https, quindi apri il Toolkit dal
    suo **link da fuori** (l'indirizzo `mower-xxxx.lymowtk.cc` — vedi **[Accesso remoto e telefono](Remote-Access-and-Phone-it)**),
    non dall'indirizzo di casa `http://192.168…`. Una VPN non cambia nulla: ti porta comunque su http.
-2. **Installato nella schermata Home.** I telefoni devono aprire il Toolkit dalla sua icona.
+2. **Aperto dall'icona nella schermata Home.** I telefoni devono aprire il Toolkit dalla sua icona.
    - **Android:** tocca **Installa su questo telefono** — un tocco, il telefono propone di installare.
    - **iPhone:** Apple non ha un pulsante di installazione. Tocca **Mostrami come aggiungere l'icona** per i due tocchi
      (Condividi ⬆️ → **Aggiungi alla schermata Home**), poi apri il Toolkit dalla nuova icona. L'interruttore
      si sblocca da solo.
-3. **Un browser che supporta il push.** L'iPhone ha bisogno di iOS 16.4 o più recente.
+3. **Questo browser supporta il push.** L'iPhone ha bisogno di iOS 16.4 o più recente.
 4. **Non dentro Home Assistant.** Dal componente aggiuntivo, apri invece il link da fuori.
 
 La pagina mostra solo ciò che si adatta al dispositivo che stai usando: un telefono vede la propria scheda di attivazione e
@@ -55,7 +55,7 @@ arrivano anche qui, sul canale attivo, con il nome del robot come titolo e con l
 **una** sola notifica: quando Lymow invia un messaggio su qualcosa, il messaggio del Toolkit per lo stesso evento non viene
 inviato in aggiunta. Non c'è un interruttore separato — le notifiche sono attive o disattivate.
 
-Per questo il Toolkit mantiene il **livello di notifica di Lymow** del tuo robot su **Tutti** (Impostazioni → Accesso dal telefono e
+Per questo il Toolkit mantiene il **Livello di notifica** del tuo robot su **Tutti** (Impostazioni → Accesso dal telefono e
 notifiche → **Notifiche di Lymow stesso**). È la stessa impostazione dell'app ufficiale, quindi entrambe mostrano sempre
 lo stesso valore, ed è bloccata lì perché il Toolkit usa questi messaggi anche per riattivarsi e agire (vedi
 **[Dati avanzati](Advanced-Data-Tab-it)** → Traffico cloud). Cosa arriva sul tuo telefono si sceglie comunque in **Quali
@@ -80,7 +80,7 @@ notifiche**.
 ## Risoluzione dei problemi
 
 - **Il pulsante resta grigio.** Leggi la riga ❌ sopra di esso: indica l'unica cosa da sistemare.
-- **«Le notifiche sono bloccate per questo sito».** Hai risposto Non consentire una volta. Consentile nelle
+- **«Le notifiche sono bloccate per questo sito nelle impostazioni del browser — consentile, poi riprova».** Hai risposto Non consentire una volta. Consentile nelle
   impostazioni del browser del telefono per l'indirizzo del Toolkit, poi torna qui.
 - **Un telefono ha smesso di ricevere messaggi.** Guarda la sua riga: un messaggio che non è stato consegnato mostra
   lì il motivo. Se il servizio push ha rifiutato l'iscrizione del telefono (Apple dice

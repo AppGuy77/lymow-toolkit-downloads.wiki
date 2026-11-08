@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Advanced-Data-Tab) · [🇳🇱 Nederlands](Advanced-Data-Tab-nl) · [🇩🇪 Deutsch](Advanced-Data-Tab-de) · [🇫🇷 Français](Advanced-Data-Tab-fr) · [🇪🇸 Español](Advanced-Data-Tab-es) · [🇩🇰 Dansk](Advanced-Data-Tab-da) · [🇫🇮 Suomi](Advanced-Data-Tab-fi) · [🇸🇪 Svenska](Advanced-Data-Tab-sv) · [🇨🇿 Čeština](Advanced-Data-Tab-cs) · **🇸🇰 Slovenčina** · [🇭🇺 Magyar](Advanced-Data-Tab-hu) · [🇪🇪 Eesti](Advanced-Data-Tab-et) · [🇱🇻 Latviešu](Advanced-Data-Tab-lv) · [🇱🇹 Lietuvių](Advanced-Data-Tab-lt) · [🇮🇹 Italiano](Advanced-Data-Tab-it) · [🇵🇹 Português](Advanced-Data-Tab-pt)
+🌐 [🇬🇧 English](Advanced-Data-Tab) · [🇳🇱 Nederlands](Advanced-Data-Tab-nl) · [🇩🇪 Deutsch](Advanced-Data-Tab-de) · [🇫🇷 Français](Advanced-Data-Tab-fr) · [🇪🇸 Español](Advanced-Data-Tab-es) · [🇩🇰 Dansk](Advanced-Data-Tab-da) · [🇫🇮 Suomi](Advanced-Data-Tab-fi) · [🇸🇪 Svenska](Advanced-Data-Tab-sv) · [🇨🇿 Čeština](Advanced-Data-Tab-cs) · **🇸🇰 Slovenčina** · [🇭🇺 Magyar](Advanced-Data-Tab-hu) · [🇪🇪 Eesti](Advanced-Data-Tab-et) · [🇱🇻 Latviešu](Advanced-Data-Tab-lv) · [🇱🇹 Lietuvių](Advanced-Data-Tab-lt) · [🇮🇹 Italiano](Advanced-Data-Tab-it) · [🇵🇹 Português](Advanced-Data-Tab-pt) · [🇨🇳 简体中文](Advanced-Data-Tab-zh) · [🇵🇱 Polski](Advanced-Data-Tab-pl) · [🇭🇷 Hrvatski](Advanced-Data-Tab-hr) · [🇸🇮 Slovenščina](Advanced-Data-Tab-sl) · [🇳🇴 Norsk bokmål](Advanced-Data-Tab-nb) · [🇲🇾 Bahasa Melayu](Advanced-Data-Tab-ms) · [🇮🇳 தமிழ்](Advanced-Data-Tab-ta)
 
 # 📜 Karta Rozšírené údaje
 
@@ -14,7 +14,7 @@ Vaše dokončené kosenia a priebežné súčty: pokosená plocha, strávený č
 
 ## Živá diagnostika 🧰
 
-- **Motor a nože** — problémy s pohonom a nožmi, ktoré kosačka hlási, jednoducho a zrozumiteľne:
+- **Stav motora a nožov** — problémy s pohonom a nožmi, ktoré kosačka hlási, jednoducho a zrozumiteľne:
   prehriatie, zaseknutie/odpor, nadprúd, uviaznutie, zdvihnutie/naklonenie. Nájdete tu aj teplotu motora a
   odoberaný prúd; vysoký prúd znamená, že motor s niečím zápasí.
 - **Počítač s Toolkitom** — voľné miesto na disku, kde sú dáta Toolkitu, naživo. Pod 2 GB sčervenie: v Home
@@ -25,7 +25,7 @@ Vaše dokončené kosenia a priebežné súčty: pokosená plocha, strávený č
 - **RTK / GPS** — kvalita fixu (Bez fixu / Float / RTK fixed) ako verdikt Toolkitu z príznaku polohovania kosačky a z čerstvého vlastného údaja RTK prijímača (poznámka hovorí, ktorý rozhodol, keď sa nezhodnú), vodorovná presnosť v metroch, sledované satelity podľa pásma, odstup signálu od šumu a vek korekčných dát zo základne (nižší je čerstvejší a lepší).
 - **Sieť / mobilná sieť** — na akom spojení kosačka je, názov a signál Wi-Fi, signál LTE, stav
   SIM.
-- **„Všetko“** — každá hodnota, ktorú kosačka posiela, v surovej podobe. Užitočné, keď vás niekto
+- **Všetko (všetky dekódované polia)** — každá hodnota, ktorú kosačka posiela, v surovej podobe. Užitočné, keď vás niekto
   požiada skontrolovať niečo konkrétne.
 
 Prejdite kurzorom na **?** vedľa ktorejkoľvek hodnoty a zobrazí sa jednoduché vysvetlenie, čo znamená.
@@ -114,8 +114,7 @@ História všetkého podstatného s dátumom a časom:
   hodnotami, ktoré ho spustili.
 - Každá **chyba a varovanie, ktoré kosačka hlási, preložené do zrozumiteľnej reči** — „Nadprúd motora
   nožov“, „Kosačka uviazla“, „Slabý signál RTK“ a tak ďalej.
-- **Udalosti spojenia** — výpadky spojenia, opätovné pripojenia a súperenie o účet („túto účet
-  používa iná aplikácia“).
+- **Udalosti spojenia** — výpadky spojenia, opätovné pripojenia a súperenie o účet („Spojenie tohto účtu Lymow používa iná aplikácia“).
 - **Zmeny základne RTK** s poslednými 4 znakmi každého sériového čísla a s tým, kto ju prepol.
 - *(v2.8.1)* **📤 Odoslané do kosačky** — každý príkaz, ktorý Toolkit pošle, spolu s tým, čo ho poslalo, takže „bez
   pokynu z Toolkitu“ sa dá overiť podľa tohto zoznamu. Každá zmena toho, čo kosačka robí, sa teraz zaznamená hneď,
@@ -123,7 +122,7 @@ História všetkého podstatného s dátumom a časom:
   Toolkitu, kosenie, ktoré spustil vlastný plán kosačky, je zakaždým pomenované, a štart, ktorý kosačka ohlási
   o chvíľu neskôr, dostane nadväzujúci riadok.
 - *(v2.8.1)* **Vlastné správy Lymow** (📲 „Kosenie sa začalo…“), riadky **Upozornenia a chyby uložené** a **Zrušiť
-  kosenia, ktoré Toolkit nespustil: zapnuté/vypnuté** a riadky **😴 Odpojené / ⏰ Znova pripojené** s dôvodom.
+  kosenia, ktoré Toolkit nespustil: zapnuté/vypnuté** a riadky **😴 Odpojené od cloudu, kým nebude potrebné / ⏰ Znova pripojené ku cloudu** s dôvodom.
 
 Každý riadok nesie okrem času aj **dátum**.
 
@@ -151,7 +150,7 @@ Na hľadanie problémov s rádiom LoRa alebo s navigáciou GPS.
   dôležité: predtým denník ukazoval, ako často sa pýtal *Toolkit*, a nie ako často hlásila *vaša
   kosačka*, takže kosačka hlásiaca rýchlo vyzerala rovnako ako kosačka hlásiaca pomaly. **Kým je
   zapnuté, spotrebúva citeľne viac dát — po dokončení záznamu ho vypnite.**
-- Zoraďte ho, filtrujte podľa GPS alebo LoRa, **📋 skopírujte** ho alebo **exportujte do CSV či TXT** —
+- Zoraďte ho, filtrujte podľa GNSS alebo LoRa, **📋 skopírujte** ho alebo **exportujte do CSV či TXT** —
   stiahnutý súbor zodpovedá karte, na ktorej práve ste.
 - Každý riadok sa začína stĺpcom **Mower** (Kosačka) — ktorý stroj ho vytvoril, aby denníky z
   viacerých strojov zostali rozlíšiteľné — nasledovaný stĺpcom **Status** (Stav): čo kosačka v danom

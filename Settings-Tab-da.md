@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Settings-Tab) · [🇳🇱 Nederlands](Settings-Tab-nl) · [🇩🇪 Deutsch](Settings-Tab-de) · [🇫🇷 Français](Settings-Tab-fr) · [🇪🇸 Español](Settings-Tab-es) · **🇩🇰 Dansk** · [🇫🇮 Suomi](Settings-Tab-fi) · [🇸🇪 Svenska](Settings-Tab-sv) · [🇨🇿 Čeština](Settings-Tab-cs) · [🇸🇰 Slovenčina](Settings-Tab-sk) · [🇭🇺 Magyar](Settings-Tab-hu) · [🇪🇪 Eesti](Settings-Tab-et) · [🇱🇻 Latviešu](Settings-Tab-lv) · [🇱🇹 Lietuvių](Settings-Tab-lt) · [🇮🇹 Italiano](Settings-Tab-it) · [🇵🇹 Português](Settings-Tab-pt)
+🌐 [🇬🇧 English](Settings-Tab) · [🇳🇱 Nederlands](Settings-Tab-nl) · [🇩🇪 Deutsch](Settings-Tab-de) · [🇫🇷 Français](Settings-Tab-fr) · [🇪🇸 Español](Settings-Tab-es) · **🇩🇰 Dansk** · [🇫🇮 Suomi](Settings-Tab-fi) · [🇸🇪 Svenska](Settings-Tab-sv) · [🇨🇿 Čeština](Settings-Tab-cs) · [🇸🇰 Slovenčina](Settings-Tab-sk) · [🇭🇺 Magyar](Settings-Tab-hu) · [🇪🇪 Eesti](Settings-Tab-et) · [🇱🇻 Latviešu](Settings-Tab-lv) · [🇱🇹 Lietuvių](Settings-Tab-lt) · [🇮🇹 Italiano](Settings-Tab-it) · [🇵🇹 Português](Settings-Tab-pt) · [🇨🇳 简体中文](Settings-Tab-zh) · [🇵🇱 Polski](Settings-Tab-pl) · [🇭🇷 Hrvatski](Settings-Tab-hr) · [🇸🇮 Slovenščina](Settings-Tab-sl) · [🇳🇴 Norsk bokmål](Settings-Tab-nb) · [🇲🇾 Bahasa Melayu](Settings-Tab-ms) · [🇮🇳 தமிழ்](Settings-Tab-ta)
 
 # ⚙️ Fanen Indstillinger
 
@@ -78,10 +78,10 @@ Assistant-add-on'et, en anden computer) har sine egne.
 👉 Alle detaljer, hver eneste valgmulighed, og hvad den bevidst ikke gør:
 **[Sikkerhedsvagter og automatisk genopretning](Safety-Guards-and-Auto-Recovery-da)**
 
-## 💾 Kort — sikkerhedskopiér og gendan ✅
+## 💾 Kort — sikkerhedskopiér & gendan ✅
 
 Sikkerhedskopiér dit aktuelle kort, **navngiv** dine sikkerhedskopier, **gendan** et gemt kort, og **kopiér et kort
-mellem to plæneklippere**, der deler samme RTK-basestation. Sikkerhedskopier er gendannelsespunkter i skyen, så du kan
+mellem to plæneklippere**, der deler samme RTK-basestation (vis den anden plæneklippers sikkerhedskopier, og gendan en af dem). Sikkerhedskopier er gendannelsespunkter i skyen, så du kan
 gendanne dem på den samme plæneklipper eller på en anden, du ejer.
 
 👉 **[Kort, zoner og sikkerhedskopier](Maps-Zones-and-Backups-da)**
@@ -114,18 +114,18 @@ sin egen justering af satellitbilledet: tryk på **Justér luftfoto** ved hver b
 
 ## 📷 Kamera — signalniveauer 🧰
 
-Når livekameraet taber billedet, forbinder det igen af sig selv, og Auto skifter selv mellem WiFi og 4G. Niveauerne, der styrer begge dele, sætter du her, **pr. robot**, og de gemmes på selve Toolkit, så alle browsere og enheder, du logger ind fra, bruger de samme niveauer, og en opdatering beholder dem. Standardværdierne er præcis det, Toolkit gjorde, før disse indstillinger fandtes.
+Når livekameraet taber billedet, forbinder det igen af sig selv, og Auto skifter selv mellem WiFi og 4G. Niveauerne, der styrer begge dele, sætter du her, **pr. plæneklipper**, og de gemmes på selve Toolkit, så alle browsere og enheder, du logger ind fra, bruger de samme niveauer, og en opdatering beholder dem. Standardværdierne er præcis det, Toolkit gjorde, før disse indstillinger fandtes.
 
-- **Kun WiFi — forbind igen, når WiFi-signalet er mindst** (standard -70 dBm). Sænk det mod -95 dBm, hvis din robot arbejder med svagt signal i en del af haven, og kameraet aldrig kom tilbage af sig selv der.
+- **Kun WiFi — forbind igen, når WiFi-signalet er mindst** (standard -70 dBm). Sænk det mod -95 dBm, hvis din plæneklipper arbejder med svagt signal i en del af haven, og kameraet aldrig kom tilbage af sig selv der.
 - **Vent på et minimum af 4G-signal før hvert 4G-forsøg** (fra som standard: et tabt 4G-billede prøves igen hvert 5. sekund). Slå det til, så hvert forsøg venter på 4G-niveauet på den skyder, der kommer frem.
 - **Auto — forlad WiFi for 4G ud fra**: **Tabte billeder** (standard, 5 i sekundet i forhold til billedets normale hastighed) eller **WiFi-signal (dBm)**. Hvert valg viser sin egen skyder. Et billede under 3 billeder i sekundet er altid en grund til at skifte.
 - **Auto — tilbage til WiFi, når WiFi-signalet er mindst** (standard -70 dBm). Det bliver altid mindst 5 dBm over forlad-niveauet, så Auto ikke kan hoppe frem og tilbage; Toolkit siger det, når det flytter et af dem for at holde afstanden.
 
-En live-linje over skyderne viser robottens aktuelle WiFi- og 4G-signal og, mens et Auto-WiFi-billede kører, dets billedhastighed og tabte billeder, så du vælger et niveau med det rigtige tal foran dig. **Gendan standard** sætter én robot tilbage til opførslen før 2.1.5. dBm er signalstyrke: tættere på 0 er stærkere, -65 dBm stærkt, -95 dBm meget svagt.
+En live-linje over skyderne viser plæneklipperens aktuelle WiFi- og 4G-signal og, mens et Auto-WiFi-billede kører, dets billedhastighed og tabte billeder, så du vælger et niveau med det rigtige tal foran dig. **Gendan standard** sætter én plæneklipper tilbage til opførslen før 2.1.5. dBm er signalstyrke: tættere på 0 er stærkere, -65 dBm stærkt, -95 dBm meget svagt.
 
 ## 🌍 Konto ✅
 
-Log ind fra **enhver region** — US, Europa, Sydney, Hongkong, Singapore — og der er en **Log ud**-knap
+Log ind fra **enhver region** — **USA Øst (Ohio) — Amerika**, **Europa (Irland)**, **Asien og Stillehavet (Sydney)**, **Asien og Stillehavet (Hongkong)**, **Asien og Stillehavet (Singapore)** — og der er en **Log ud**-knap
 i toppen: **Log ud på denne enhed** for at skifte region eller konto, eller **Log ud på alle enheder**
 *(v2.8.0)* for at afslutte alle sessioner på din Lymow-konto på én gang — den officielle app på alle telefoner, hvert
 Toolkit og hver Home Assistant-add-on. Alle logger derefter ind igen med din adgangskode. Hvis din plæneklipper ikke dukker op på listen, er
@@ -136,7 +136,7 @@ regionen næsten altid grunden. Se **[Første start og login](First-Run-and-Sign
 Sektionen **Lys** (kaldet *Natlys* før v2.7.2) styrer to separate lys på
 plæneklipperen: **lygten**, den kører med om natten, og de røde/grønne **indikator-LED'er** på dens krop.
 
-### 🌙 Kør om natten
+### 🌙 Kør om natten med lys
 
 Det er plæneklipperens egen **Lygtetilstand** (samme indstilling som i Lymow-appen), sat herfra.
 Toolkittet skriver vinduet **til plæneklipperen**, kontrollerer, at plæneklipperen tog imod det, og plæneklipperen
@@ -171,7 +171,7 @@ Et **manuelt** tryk på lygten tænder eller slukker den nu, på kameraet eller 
 Plæneklipperens røde og grønne **status-LED'er på kroppen** — det, Lymow-appen kalder **Vehicle LED**. Kontakten
 slår dem **til eller fra** og viser altid den tilstand, plæneklipperen selv rapporterer, så en ændring
 her ses også i den officielle app. Fra holder dem mørke; til tænder dem. Brug **Medtag indikator-LED'er**
-under *Kør om natten* (ovenfor), hvis du kun vil have dem tændt i dine natlystimer. I **Fleet Mode**
+under *Kør om natten med lys* (ovenfor), hvis du kun vil have dem tændt i dine natlystimer. I **Flådetilstand**
 vælger du plæneklipperen fra sektionens vælger — hver plæneklippers LED'er er dens egne.
 
 ## 🕐 Tidszone 🧰
@@ -208,10 +208,10 @@ væk fra din regions ure.
 ## 🔋 Genoplad og genoptag ✅
 
 To kontakter, begge rigtige plæneklipper-indstillinger — den officielle app ser også hver ændring. Plæneklipperen anvender Forstyr ikke-
-tiderne, uanset om Automatisk genoplad og genoptag er til eller fra (den officielle app gør det samme), så hver kontakt er uafhængig
+tiderne, uanset om Genoplad og genoptag automatisk er til eller fra (den officielle app gør det samme), så hver kontakt er uafhængig
 *(v2.12.1)*.
 
-- **Automatisk genoplad og genoptag** (kontakt) — den officielle apps Genoplad og genoptag-kontakt. Til: plæneklipperen kører til ladestationen for at lade op ved dit
+- **Genoplad og genoptag automatisk** (kontakt) — den officielle apps Genoplad og genoptag-kontakt. Til: plæneklipperen kører til ladestationen for at lade op ved dit
   returniveau og kører ud igen for at gøre klipningen færdig, når den når dit genoptagelsesniveau, inden for Forstyr ikke-tiderne.
   Fra: den klipper, til batteriet er lavt, og bliver på ladestationen, og Toolkittet sender den heller aldrig ud igen.
 - **Forstyr ikke** (kontakt) — den officielle apps Forstyr ikke. Til: klipninger må kun startes mellem **Starttidspunkt** og
@@ -222,9 +222,9 @@ tiderne, uanset om Automatisk genoplad og genoptag er til eller fra (den officie
 - **Kør til ladestationen ved** / **Genoptag efter opladning til** — 5–95 % i trin på 5 %; genoptagelse ligger altid over retur.
 - **Tider** *(v2.12.0)* — **Faste tider** = Starttidspunktet og Sluttidspunktet, som du har sat dem. **Sol og dug (automatisk)** =
   Toolkittet regner tiderne ud hver dag ud fra plæneklipperens position og skriver dem til plæneklipperen, så de holder, selv
-  når Toolkittet er lukket. **Start klipning**: et valgt antal **Minutter efter solopgang**, eller **Når duggen er tørret**
-  ifølge vejrudsigten. **Stop klipning**: **Ved solnedgang** (minus **Minutter før solnedgang**), eller **Når duggen falder**
-  ifølge vejrudsigten — hvilket kan være længe efter mørkets frembrud på en tør aften. Et prognosevalg beder dig først om at
+  når Toolkittet er lukket. **Start klipning**: et valgt antal **Minutter efter solopgang**, eller **Når duggen er tørret (vejrudsigt)**.
+  **Stop klipning**: **Ved solnedgang** (minus **Minutter før solnedgang**), eller **Når duggen falder (vejrudsigt)**
+  — hvilket kan være længe efter mørkets frembrud på en tør aften. Et prognosevalg beder dig først om at
   acceptere at dele din plæneklippers **område** (dens position afrundet til cirka 11 km, aldrig det nøjagtige sted) med den
   gratis vejrtjeneste Open-Meteo; prognosen hentes først, når du har accepteret, hver 3. time og hver dag, og **Stop deling**
   afslutter det. Kan prognosen ikke hentes den dag, følger tiderne solopgang + dine minutter og solnedgang, og statuslinjen
@@ -237,9 +237,9 @@ sender plæneklipperen ud igen efter en opladning. Ser tiderne nogensinde grå u
 
 ## 🌐 Sprog 🧰
 
-**Vis Toolkittet på** et af 17 sprog: engelsk (US), engelsk (UK), nederlandsk, tysk, fransk,
-spansk, dansk, finsk, svensk, tjekkisk, slovakisk, ungarsk, estisk, lettisk, litauisk, italiensk
-og portugisisk. Hver fane, hjælpe-hover, besked og wiki-linkene følger det, og datoer og klokkeslæt
+**Vis Toolkittet på** et af 24 sprog: engelsk (US), engelsk (UK), nederlandsk, tysk, fransk,
+spansk, dansk, finsk, svensk, tjekkisk, slovakisk, ungarsk, estisk, lettisk, litauisk, italiensk,
+portugisisk, forenklet kinesisk, polsk, kroatisk, slovensk, norsk, malajisk og tamil. Hver fane, hjælpe-hover, besked og wiki-linkene følger det, og datoer og klokkeslæt
 skrives, sådan som dit sprog skriver dem.
 
 Valget **gemmes på serveren**, så det er standarden for hele installationen — hver
@@ -264,9 +264,9 @@ dem med den officielle app.
 | **Klip i regnvejr** | Om plæneklipperen klipper i regnvejr. Når den er slået fra, og der registreres regn, kører plæneklipperen til ladestationen, og du får en notifikation — og en tidsplan, der udløses under regn, starter ikke en klipning. |
 | **Parkeringsbremse ved opladning** | En parkeringsbremse til ladestationen: **Til** låser plæneklipperens hjul, mens den lader, så den ikke kan rulle eller blive skubbet af ladekontakterne. **Fra** lader dem være fri. *(Hed „Ladelås“ før v1.48.1.)* |
 | **Rute til ladestationen** | Vejen hjem. **Direkte rute** kører lige tilbage over plænen; **Følg kanten** følger zonens kant i stedet — længere, men den holder sig til grænsen. *(Ny i v1.48.1.)* |
-| **Ignorer ukrudt og småtræer under kørsel** | Den officielle apps kontakt *(v2.12.0)*: med Smart undvigelse af forhindringer slået til lader **Til** plæneklipperen køre hen over ukrudt og tynde småtræer i stedet for at styre uden om dem; **Fra** behandler dem som forhindringer. Gemt på plæneklipperen; vises kun, mens undvigelse af forhindringer er sat til Smart. |
+| **Ignorer ukrudt og småtræer under kørsel** | Den officielle apps kontakt *(v2.12.0)*: med Smart undvigelse af forhindringer slået til lader **Til** plæneklipperen køre hen over ukrudt og småtræer, mens den kører med knivene slået fra (til en anden zone eller tilbage til ladestationen), i stedet for at styre uden om dem; **Fra** styrer uden om dem. Gemt på plæneklipperen; kan kun bruges, mens undvigelse af forhindringer er sat til Smart, og plæneklipperen skal være i hvile for at ændre den. |
 
-Alle tre gemmes **på plæneklipperen**, så de gælder også for planlagte klipninger og klipninger startet fra den
+Alle fire gemmes **på plæneklipperen**, så de gælder også for planlagte klipninger og klipninger startet fra den
 officielle app. Når du ændrer en af dem, læser Toolkittet den tilbage fra plæneklipperen og melder først, at den er
 gemt, når plæneklipperen bekræfter det.
 
@@ -327,47 +327,20 @@ hvor du kan se og vælge zonerne.
 
 👉 **[RTK- og forbindelsesvarmekort](RTK-and-Link-Heat-Maps-da)**
 
-## 🔑 Dashboard-adgangskode
+## 🔑 Dashboard-adgangskode — ikke under Indstillinger
 
 Adgangskoden, der beskytter selve websiden — adskilt fra din Lymow-konto. Det er den, der
 forhindrer alle andre på dit netværk (eller på internettet, hvis du har slået fjernlinket til) i at
 køre din plæneklipper. Vælg en stærk en.
 
-## 🔔 Opdateringer ✅
+Der er ingen adgangskodeindstilling under Indstillinger. Du sætter den på Toolkittets første skærm (**Opret en app-adgangskode**, mindst 4 tegn). Vil du ændre den, så brug **Glemt adgangskode?** på oplåsningsskærmen: den rydder adgangskoden, så du kan sætte en ny, og af sikkerhedshensyn logger den også Toolkittet ud af din Lymow-konto, så du derefter skal logge ind på Lymow igen — indtil du gør det, stopper planlagte klipninger og sikkerhedsvagterne. Dine kort, sikkerhedskopier og indstillinger bevares. Se **[Første start og login](First-Run-and-Sign-In-da)**.
 
-Ny i **v1.44.0**. Fortæller dig, når en ny version er ude, og kan på Windows, macOS og Linux
-installere den for dig.
+En ekstra lås for den samme skærm, **Totrinsbekræftelse**, findes i afsnittet **Sikkerhed** — se
+**[Totrinsbekræftelse](Two-Factor-Authentication-da)**.
 
-| Kontrol | Hvad den gør |
-|---|---|
-| **Søg efter opdateringer** | Kig efter lige nu i stedet for at vente på det næste planlagte tjek |
-| **Hvor ofte** | Timer, dage, ugentligt, månedligt — eller aldrig |
-| **Installer opdateringer automatisk** | Slået fra som standard. Installerer på det tidspunkt, du sætter nedenfor |
-| **Installer kl.** | Tidspunkt på dagen for automatiske installationer — vælg et, hvor plæneklipperen normalt står i ladestationen |
-| **Tilbagerulningsversion** | Gå tilbage til en tidligere version (kun v1.44.0 og nyere) |
+## 🔔 Opdateringer — sin egen fane
 
-Den **installerer aldrig, mens en plæneklipper arbejder** — hvis **bare én** plæneklipper på kontoen klipper, er på pause,
-er på vej til ladestationen eller vender hjem, venter opdateringen, til de alle står i ladestationen eller er inaktive, i stedet for at springe dagen over
-(alle plæneklippere siden v2.8.1, ikke kun den, der vises på skærmen).
-
-**v2.8.1 slår automatiske opdateringer til én gang for alle installationer** (på det tidspunkt, der er sat her, når alle plæneklippere er
-inaktive), med en meddelelse; slår du det fra her, forbliver det slået fra. På Linux og macOS installerer en opdatering den nye
-versions pakker, før den udskifter nogen fil.
-
-**Installer kl.** følger din sektion **Tidszone** ovenfor, ikke
-uret på den maskine, der hoster det — en NAS eller server er meget ofte sat til UTC. Rettet i v1.45.0.
-
-På **Docker** og **Home Assistant** kan Toolkittet ikke udskifte sig selv, så dets egne kontroller til automatisk installation
-er skjult dér: Docker opdateres med `docker compose pull` (fanen Opdateringer har trin-for-trin-vejledningen
-**Slå automatiske opdateringer til** med Watchtower, v2.8.1), og på Home Assistant slår Toolkittet
-Home Assistants egen **Automatisk opdatering** og **Watchdog** til for add-on'et (v2.8.1) og viser begge
-kontakter her.
-
-Kun rigtige udgivelser tilbydes; testbuilds annonceres aldrig. Et tjek spørger GitHubs offentlige
-udgivelsesside, hvad den nyeste version er — intet om dig eller din plæneklipper sendes, og du kan
-slå det helt fra.
-
-Docker og Home Assistant viser meddelelsen, men opdateres på deres egen måde — se
+Opdateringer er ikke et afsnit under Indstillinger: siden **v2.7.1** er det sin egen fane, **Opdateringer**, efter Indstillinger. Søgning efter opdateringer, automatiske installationer, installationstidspunktet og **Tilbagerulningsversion** findes alle dér — se
 **[Opdatering](Updating-da)**.
 
 ## Kan du ikke finde en indstilling?

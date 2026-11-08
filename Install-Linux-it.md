@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Install-Linux) · [🇳🇱 Nederlands](Install-Linux-nl) · [🇩🇪 Deutsch](Install-Linux-de) · [🇫🇷 Français](Install-Linux-fr) · [🇪🇸 Español](Install-Linux-es) · [🇩🇰 Dansk](Install-Linux-da) · [🇫🇮 Suomi](Install-Linux-fi) · [🇸🇪 Svenska](Install-Linux-sv) · [🇨🇿 Čeština](Install-Linux-cs) · [🇸🇰 Slovenčina](Install-Linux-sk) · [🇭🇺 Magyar](Install-Linux-hu) · [🇪🇪 Eesti](Install-Linux-et) · [🇱🇻 Latviešu](Install-Linux-lv) · [🇱🇹 Lietuvių](Install-Linux-lt) · **🇮🇹 Italiano** · [🇵🇹 Português](Install-Linux-pt)
+🌐 [🇬🇧 English](Install-Linux) · [🇳🇱 Nederlands](Install-Linux-nl) · [🇩🇪 Deutsch](Install-Linux-de) · [🇫🇷 Français](Install-Linux-fr) · [🇪🇸 Español](Install-Linux-es) · [🇩🇰 Dansk](Install-Linux-da) · [🇫🇮 Suomi](Install-Linux-fi) · [🇸🇪 Svenska](Install-Linux-sv) · [🇨🇿 Čeština](Install-Linux-cs) · [🇸🇰 Slovenčina](Install-Linux-sk) · [🇭🇺 Magyar](Install-Linux-hu) · [🇪🇪 Eesti](Install-Linux-et) · [🇱🇻 Latviešu](Install-Linux-lv) · [🇱🇹 Lietuvių](Install-Linux-lt) · **🇮🇹 Italiano** · [🇵🇹 Português](Install-Linux-pt) · [🇨🇳 简体中文](Install-Linux-zh) · [🇵🇱 Polski](Install-Linux-pl) · [🇭🇷 Hrvatski](Install-Linux-hr) · [🇸🇮 Slovenščina](Install-Linux-sl) · [🇳🇴 Norsk bokmål](Install-Linux-nb) · [🇲🇾 Bahasa Melayu](Install-Linux-ms) · [🇮🇳 தமிழ்](Install-Linux-ta)
 
 # Installazione su Linux / Ubuntu / Raspberry Pi
 
@@ -67,7 +67,7 @@ Per esempio: `sudo LYMOW_NO_REMOTE=1 bash install.sh`
 
 ## Aggiornamento
 
-Dalla **v1.44.0** il Toolkit ti avvisa quando esce una nuova versione e può installarla per te — **Impostazioni → Aggiornamenti**, oppure il ⚠️ nell'intestazione. Per aggiornare a mano, invece, scarica la nuova versione, decomprimila sopra/accanto alla vecchia cartella ed esegui di nuovo `sudo bash install.sh`. Riutilizza il tuo accesso e i tuoi backup. Vedi **[Aggiornamento](Updating-it)**.
+Dalla **v1.44.0** il Toolkit ti avvisa quando esce una nuova versione e può installarla per te — la scheda **Aggiornamenti**, oppure il ⚠️ nell'intestazione. Per aggiornare a mano, invece, scarica la nuova versione, decomprimila sopra/accanto alla vecchia cartella ed esegui di nuovo `sudo bash install.sh`. Riutilizza il tuo accesso e i tuoi backup. Vedi **[Aggiornamento](Updating-it)**.
 
 ## Fermarlo
 

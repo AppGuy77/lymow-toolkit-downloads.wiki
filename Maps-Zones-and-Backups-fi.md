@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Maps-Zones-and-Backups) · [🇳🇱 Nederlands](Maps-Zones-and-Backups-nl) · [🇩🇪 Deutsch](Maps-Zones-and-Backups-de) · [🇫🇷 Français](Maps-Zones-and-Backups-fr) · [🇪🇸 Español](Maps-Zones-and-Backups-es) · [🇩🇰 Dansk](Maps-Zones-and-Backups-da) · **🇫🇮 Suomi** · [🇸🇪 Svenska](Maps-Zones-and-Backups-sv) · [🇨🇿 Čeština](Maps-Zones-and-Backups-cs) · [🇸🇰 Slovenčina](Maps-Zones-and-Backups-sk) · [🇭🇺 Magyar](Maps-Zones-and-Backups-hu) · [🇪🇪 Eesti](Maps-Zones-and-Backups-et) · [🇱🇻 Latviešu](Maps-Zones-and-Backups-lv) · [🇱🇹 Lietuvių](Maps-Zones-and-Backups-lt) · [🇮🇹 Italiano](Maps-Zones-and-Backups-it) · [🇵🇹 Português](Maps-Zones-and-Backups-pt)
+🌐 [🇬🇧 English](Maps-Zones-and-Backups) · [🇳🇱 Nederlands](Maps-Zones-and-Backups-nl) · [🇩🇪 Deutsch](Maps-Zones-and-Backups-de) · [🇫🇷 Français](Maps-Zones-and-Backups-fr) · [🇪🇸 Español](Maps-Zones-and-Backups-es) · [🇩🇰 Dansk](Maps-Zones-and-Backups-da) · **🇫🇮 Suomi** · [🇸🇪 Svenska](Maps-Zones-and-Backups-sv) · [🇨🇿 Čeština](Maps-Zones-and-Backups-cs) · [🇸🇰 Slovenčina](Maps-Zones-and-Backups-sk) · [🇭🇺 Magyar](Maps-Zones-and-Backups-hu) · [🇪🇪 Eesti](Maps-Zones-and-Backups-et) · [🇱🇻 Latviešu](Maps-Zones-and-Backups-lv) · [🇱🇹 Lietuvių](Maps-Zones-and-Backups-lt) · [🇮🇹 Italiano](Maps-Zones-and-Backups-it) · [🇵🇹 Português](Maps-Zones-and-Backups-pt) · [🇨🇳 简体中文](Maps-Zones-and-Backups-zh) · [🇵🇱 Polski](Maps-Zones-and-Backups-pl) · [🇭🇷 Hrvatski](Maps-Zones-and-Backups-hr) · [🇸🇮 Slovenščina](Maps-Zones-and-Backups-sl) · [🇳🇴 Norsk bokmål](Maps-Zones-and-Backups-nb) · [🇲🇾 Bahasa Melayu](Maps-Zones-and-Backups-ms) · [🇮🇳 தமிழ்](Maps-Zones-and-Backups-ta)
 
 # Kartat, alueet ja varmuuskopiot
 
@@ -6,14 +6,14 @@ Karttasi — alueet, käytävät, kieltoalueet, latausasema ja RTK-tukiasema —
 Lymow-tililläsi. Toolkit lukee sen reaaliajassa, piirtää sen tarkasti ja antaa sinulle varmuuskopiointi- ja
 palautustyökalut, joita virallisessa sovelluksessa ei ole.
 
-> **Toolkit ei luo eikä muokkaa kartan geometriaa.** Alueiden piirtäminen, jakaminen ja yhdistäminen
-> sekä kieltoalueiden asettaminen tehdään yhä virallisessa Lymow-sovelluksessa (se on Bluetooth-
-> kartoitustehtävä). Toolkit lisää kaiken, mikä on kartan *ympärillä*: nimeämisen, varmuuskopioinnin,
+> **Kartan muokkaus toimii myös pilven kautta** *(v2.11.0)*. **[Kauko-ohjaus-välilehdeltä](Remote-Tab-fi)** voit nimetä uudelleen,
+> poistaa, yhdistää ja jakaa alueita, ja **✏️ Muokkaa karttaa** luo uuden alueen, kieltoalueen tai käytävän tai piirtää rajan uudelleen
+> ajamalla leikkuria livekuvan avulla — ilman Bluetoothia. Kartan ympärille Toolkit lisää nimeämisen, varmuuskopioinnin,
 > palautuksen, kopioinnin leikkurien välillä ja leikkaamisen karttojen yli.
 
 ## Alueiden valinta ja leikkaaminen ✅
 
-Napauta kartan alueita valitaksesi ne, ja käytä sitten kelluvaa **Leikkaa**-painiketta.
+Napauta kartan alueita valitaksesi ne, ja käytä sitten kelluvaa **Leikkaa valitut alueet** -painiketta.
 
 **Keinotekoisia rajoituksia ei ole.** Toolkit antaa sinun valita ja leikata **minkä tahansa** alueen — mukaan
 lukien useamman kuin yhden kartan alueet ja juuri virallisessa sovelluksessa yhdistämäsi alueet, joilla ei vielä
@@ -29,7 +29,7 @@ mitään ei palauteta — valmistunut tehtävä ei koskaan piirrä valintaansa u
 
 ## Nimeä alue uudelleen ✅ — Bluetoothia ei tarvita
 
-Valitse **yksi** alue ja paina **Nimeä uudelleen…**. Nimi lähetetään leikkurille pilven kautta — samaa
+Valitse **yksi** alue ja paina **Nimeä alue uudelleen**. Nimi lähetetään leikkurille pilven kautta — samaa
 kanavaa, jota virallinen sovellus käyttää — ja Toolkit **lukee sitten kartan takaisin** ja vahvistaa,
 että uusi nimi todella otettiin käyttöön, ennen kuin se kertoo onnistumisesta.
 
@@ -55,7 +55,7 @@ seuraavaan.
 > sen, ja odottaa sitten RTK-yhteyttä ennen leikkaamista. Jos leikkuri kieltäytyy sidonnasta, ajo pysähtyy ja
 > kertoo syyn. Suuren tontin, jolla on useita tukiasemia, voi leikata yhdellä ajolla.
 
-Koska tätä ohjaa Toolkit, sen on pysyttävä käynnissä koko ajon ajan. Käytettävissä on **keskeytys**säädin,
+Koska tätä ohjaa Toolkit, sen on pysyttävä käynnissä koko ajon ajan. Käytettävissä on **Keskeytä monikartta** -säädin,
 jos sinun on pysäytettävä se kesken.
 
 ## 💾 Kartan varmuuskopiot ✅
@@ -64,17 +64,16 @@ Kohdassa **[Asetukset](Settings-Tab-fi)** → Kartat:
 
 | Toiminto | Mitä se tekee |
 |---|---|
-| **Varmuuskopioi nykyinen kartta** | Tallentaa kopion leikkurin nykyisestä kartasta |
-| **Nimeä varmuuskopio** | Anna sille jotain merkityksellistä — ”Kevät, ennen yhdistämistä” |
-| **Palauta** | Työnnä tallennettu kartta takaisin leikkuriin — ja sido RTK-tukiasema, jolla se tehtiin, jos se on eri kuin nyt sidottu |
-| **Kopioi leikkurien välillä** | Siirrä kartta toiseen leikkuriin, joka jakaa saman RTK-tukiaseman |
-
-Voit myös valita, mitä **käytävää** varmuuskopio käyttää palautettaessa.
+| **Varmuuskopioi yhdistetty leikkuri** | Tallentaa kopion leikkurin nykyisestä kartasta |
+| **Nimeä uudelleen** | Anna sille jotain merkityksellistä — ”Kevät, ennen yhdistämistä” |
+| **Palauta → *leikkuri*** | Työnnä tallennettu kartta Asetuksissa valittuun leikkuriin — ja sido RTK-tukiasema, jolla se tehtiin, jos se on eri kuin nyt sidottu |
+| **Poista** | Poista palautuspiste |
+| **Näytä varmuuskopiot leikkurista** | Näytä toisen leikkurin palautuspisteet. Kun palautat jonkin niistä tähän leikkuriin, **kopioit kartan leikkurien välillä**, jotka jakavat saman RTK-tukiaseman |
 
 ### Milloin varmuuskopioida
 
-- **Ennen kuin kartoitat uudelleen tai yhdistät alueita** virallisessa sovelluksessa. Kartoitusvirheitä on
-  tuskallista peruuttaa, ja varmuuskopio vie sekunteja.
+- **Ennen kuin kartoitat uudelleen, yhdistät tai jaat alueita** virallisessa sovelluksessa. Kartoitusvirheitä on
+  tuskallista peruuttaa, ja varmuuskopio vie sekunteja. (Kauko-ohjaus-välilehdeltä tehdyt karttamuokkaukset varmuuskopioivat kartan ensin itsestään.)
 - **Ennen laiteohjelmiston päivitystä.**
 - **Ennen Toolkitin asennuksen poistoa**, jos haluat säilyttää kopiot (katso
   **[Asennuksen poisto](Uninstalling-fi)**).
@@ -114,10 +113,12 @@ Karttasi on **kiinteistösi GPS-raja**. Toolkit säilyttää sen omalla tietokon
 ## Satelliittikuvan kohdistaminen 🧰
 
 Satelliittikuva on yleensä muutaman jalan verran väärässä paikassa, mikä saa alueesi näyttämään virheellisiltä,
-vaikka ne olisivat täydellisiä. Napsauta kartassa **🔓 Lukitse / kohdista kuva**, vedä **kuvaa**, kunnes se
+vaikka ne olisivat täydellisiä. Napsauta kartassa **🔓 Vapauta satelliittikuva**, vedä **kuvaa**, kunnes se
 vastaa oikeita alueitasi, ja lukitse se sitten uudelleen.
 
-**Alueesi eivät koskaan liiku — vain taustakuva liikkuu.** Kohdistus muistetaan leikkurikohtaisesti.
+**Alueesi eivät koskaan liiku — vain taustakuva liikkuu.** Kohdistus muistetaan sijainti- ja satelliittikuvapalvelukohtaisesti,
+ja se on yhteinen kaikille siellä oleville leikkureille; kun RTK-tukiasemia on kaksi tai useampi, jokainen tukiasema saa omansa
+(**Asetukset → Multiple RTK → Kohdista satelliittikuva**).
 
 
 ### 🗺️ Tiennimet satelliittikartalla *(v1.46)*
@@ -138,8 +139,8 @@ ennen kuin kyseisen leikkurin oma reaaliaikainen kartta on saapunut** — joten 
 toisen leikkurin karttaan, mikä voisi saada robotin menettämään sijaintinsa.
 
 Versiosta v1.46.2 alkaen kartta-alue ei enää ole tyhjä tämän tapahtuessa. **Viimeksi tälle leikkurille
-tallennettu karttasi** piirretään heti, merkinnällä *”Näytetään viimeksi tallentamasi kartta — odotetaan
-leikkurin nykyistä karttaa ennen muutoksia…”*, ja se korvataan sillä hetkellä, kun reaaliaikainen kartta
+tallennettu karttasi** piirretään heti, merkinnällä *”Näytetään Lymow-tilisi kartta (luettu … sitten) — muutokset on lukittu, kunnes
+leikkuri lähettää omansa.”*, ja se korvataan sillä hetkellä, kun reaaliaikainen kartta
 saapuu. Jokainen karttatoiminto pysyy lukittuna siihen asti, aivan kuten ennenkin — voit katsella, mutta et
 voi muuttaa mitään etkä aloittaa leikkuuta karttaa vasten, jota leikkuri ei ole vahvistanut.
 

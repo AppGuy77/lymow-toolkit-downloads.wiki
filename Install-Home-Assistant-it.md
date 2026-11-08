@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Install-Home-Assistant) · [🇳🇱 Nederlands](Install-Home-Assistant-nl) · [🇩🇪 Deutsch](Install-Home-Assistant-de) · [🇫🇷 Français](Install-Home-Assistant-fr) · [🇪🇸 Español](Install-Home-Assistant-es) · [🇩🇰 Dansk](Install-Home-Assistant-da) · [🇫🇮 Suomi](Install-Home-Assistant-fi) · [🇸🇪 Svenska](Install-Home-Assistant-sv) · [🇨🇿 Čeština](Install-Home-Assistant-cs) · [🇸🇰 Slovenčina](Install-Home-Assistant-sk) · [🇭🇺 Magyar](Install-Home-Assistant-hu) · [🇪🇪 Eesti](Install-Home-Assistant-et) · [🇱🇻 Latviešu](Install-Home-Assistant-lv) · [🇱🇹 Lietuvių](Install-Home-Assistant-lt) · **🇮🇹 Italiano** · [🇵🇹 Português](Install-Home-Assistant-pt)
+🌐 [🇬🇧 English](Install-Home-Assistant) · [🇳🇱 Nederlands](Install-Home-Assistant-nl) · [🇩🇪 Deutsch](Install-Home-Assistant-de) · [🇫🇷 Français](Install-Home-Assistant-fr) · [🇪🇸 Español](Install-Home-Assistant-es) · [🇩🇰 Dansk](Install-Home-Assistant-da) · [🇫🇮 Suomi](Install-Home-Assistant-fi) · [🇸🇪 Svenska](Install-Home-Assistant-sv) · [🇨🇿 Čeština](Install-Home-Assistant-cs) · [🇸🇰 Slovenčina](Install-Home-Assistant-sk) · [🇭🇺 Magyar](Install-Home-Assistant-hu) · [🇪🇪 Eesti](Install-Home-Assistant-et) · [🇱🇻 Latviešu](Install-Home-Assistant-lv) · [🇱🇹 Lietuvių](Install-Home-Assistant-lt) · **🇮🇹 Italiano** · [🇵🇹 Português](Install-Home-Assistant-pt) · [🇨🇳 简体中文](Install-Home-Assistant-zh) · [🇵🇱 Polski](Install-Home-Assistant-pl) · [🇭🇷 Hrvatski](Install-Home-Assistant-hr) · [🇸🇮 Slovenščina](Install-Home-Assistant-sl) · [🇳🇴 Norsk bokmål](Install-Home-Assistant-nb) · [🇲🇾 Bahasa Melayu](Install-Home-Assistant-ms) · [🇮🇳 தமிழ்](Install-Home-Assistant-ta)
 
 # Installazione dell'app per Home Assistant (add-on)
 
@@ -52,8 +52,8 @@ Fai clic su **Avvia**, poi su **Apri interfaccia web**, e accedi con il tuo acco
 > quel browser.
 
 > **Prima configurazione dopo l'aggiornamento alla v1.50.0** (la versione che ha aggiunto il pannello nella barra laterale): se
-> il pannello o le entità del tuo robot sembrano sbagliati subito dopo l'aggiornamento, apri la configurazione **Home
-> Assistant** del Toolkit, scegli **Cancella dati**, poi di nuovo **Configura Home Assistant** — e **ripeti un
+> il pannello o le entità del tuo robot sembrano sbagliati subito dopo l'aggiornamento, apri **Impostazioni → Home
+> Assistant → Home Assistant e automazioni**, disattiva **Abilita Home Assistant e automazioni** con **i dispositivi robot e le loro entità** e **le dashboard e l'area Lawn** spuntati, poi riattivalo — e **ripeti un
 > paio di volte se serve** finché non compare tutto correttamente. È un assestamento una tantum dopo il passaggio
 > all'ingress, non un guasto del tuo robot.
 

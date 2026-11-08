@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Uninstalling) · [🇳🇱 Nederlands](Uninstalling-nl) · [🇩🇪 Deutsch](Uninstalling-de) · [🇫🇷 Français](Uninstalling-fr) · [🇪🇸 Español](Uninstalling-es) · [🇩🇰 Dansk](Uninstalling-da) · [🇫🇮 Suomi](Uninstalling-fi) · [🇸🇪 Svenska](Uninstalling-sv) · [🇨🇿 Čeština](Uninstalling-cs) · [🇸🇰 Slovenčina](Uninstalling-sk) · [🇭🇺 Magyar](Uninstalling-hu) · [🇪🇪 Eesti](Uninstalling-et) · [🇱🇻 Latviešu](Uninstalling-lv) · [🇱🇹 Lietuvių](Uninstalling-lt) · [🇮🇹 Italiano](Uninstalling-it) · **🇵🇹 Português**
+🌐 [🇬🇧 English](Uninstalling) · [🇳🇱 Nederlands](Uninstalling-nl) · [🇩🇪 Deutsch](Uninstalling-de) · [🇫🇷 Français](Uninstalling-fr) · [🇪🇸 Español](Uninstalling-es) · [🇩🇰 Dansk](Uninstalling-da) · [🇫🇮 Suomi](Uninstalling-fi) · [🇸🇪 Svenska](Uninstalling-sv) · [🇨🇿 Čeština](Uninstalling-cs) · [🇸🇰 Slovenčina](Uninstalling-sk) · [🇭🇺 Magyar](Uninstalling-hu) · [🇪🇪 Eesti](Uninstalling-et) · [🇱🇻 Latviešu](Uninstalling-lv) · [🇱🇹 Lietuvių](Uninstalling-lt) · [🇮🇹 Italiano](Uninstalling-it) · **🇵🇹 Português** · [🇨🇳 简体中文](Uninstalling-zh) · [🇵🇱 Polski](Uninstalling-pl) · [🇭🇷 Hrvatski](Uninstalling-hr) · [🇸🇮 Slovenščina](Uninstalling-sl) · [🇳🇴 Norsk bokmål](Uninstalling-nb) · [🇲🇾 Bahasa Melayu](Uninstalling-ms) · [🇮🇳 தமிழ்](Uninstalling-ta)
 
 # Desinstalar
 
@@ -91,6 +91,6 @@ remova `https://github.com/AppGuy77/lymow-toolkit-downloads`.
 ## Fazer primeiro uma cópia de segurança
 
 Se houver alguma hipótese de voltar, o que vale a pena guardar são as suas **cópias de segurança dos mapas**. Em
-**[Definições](Settings-Tab-pt)** → Mapas, use **Fazer cópia de segurança do mapa atual** para guardar um ponto de restauro na nuvem
+**[Definições](Settings-Tab-pt)** → Mapas, use **Fazer cópia de segurança do robô ligado** para guardar um ponto de restauro na nuvem
 de cada mapa antes de apagar seja o que for — ficam na sua conta e podem ser restaurados mais tarde,
 mesmo numa instalação nova. Consulte **[Mapas, zonas e cópias de segurança](Maps-Zones-and-Backups-pt)**.

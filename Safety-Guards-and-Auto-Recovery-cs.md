@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Safety-Guards-and-Auto-Recovery) · [🇳🇱 Nederlands](Safety-Guards-and-Auto-Recovery-nl) · [🇩🇪 Deutsch](Safety-Guards-and-Auto-Recovery-de) · [🇫🇷 Français](Safety-Guards-and-Auto-Recovery-fr) · [🇪🇸 Español](Safety-Guards-and-Auto-Recovery-es) · [🇩🇰 Dansk](Safety-Guards-and-Auto-Recovery-da) · [🇫🇮 Suomi](Safety-Guards-and-Auto-Recovery-fi) · [🇸🇪 Svenska](Safety-Guards-and-Auto-Recovery-sv) · **🇨🇿 Čeština** · [🇸🇰 Slovenčina](Safety-Guards-and-Auto-Recovery-sk) · [🇭🇺 Magyar](Safety-Guards-and-Auto-Recovery-hu) · [🇪🇪 Eesti](Safety-Guards-and-Auto-Recovery-et) · [🇱🇻 Latviešu](Safety-Guards-and-Auto-Recovery-lv) · [🇱🇹 Lietuvių](Safety-Guards-and-Auto-Recovery-lt) · [🇮🇹 Italiano](Safety-Guards-and-Auto-Recovery-it) · [🇵🇹 Português](Safety-Guards-and-Auto-Recovery-pt)
+🌐 [🇬🇧 English](Safety-Guards-and-Auto-Recovery) · [🇳🇱 Nederlands](Safety-Guards-and-Auto-Recovery-nl) · [🇩🇪 Deutsch](Safety-Guards-and-Auto-Recovery-de) · [🇫🇷 Français](Safety-Guards-and-Auto-Recovery-fr) · [🇪🇸 Español](Safety-Guards-and-Auto-Recovery-es) · [🇩🇰 Dansk](Safety-Guards-and-Auto-Recovery-da) · [🇫🇮 Suomi](Safety-Guards-and-Auto-Recovery-fi) · [🇸🇪 Svenska](Safety-Guards-and-Auto-Recovery-sv) · **🇨🇿 Čeština** · [🇸🇰 Slovenčina](Safety-Guards-and-Auto-Recovery-sk) · [🇭🇺 Magyar](Safety-Guards-and-Auto-Recovery-hu) · [🇪🇪 Eesti](Safety-Guards-and-Auto-Recovery-et) · [🇱🇻 Latviešu](Safety-Guards-and-Auto-Recovery-lv) · [🇱🇹 Lietuvių](Safety-Guards-and-Auto-Recovery-lt) · [🇮🇹 Italiano](Safety-Guards-and-Auto-Recovery-it) · [🇵🇹 Português](Safety-Guards-and-Auto-Recovery-pt) · [🇨🇳 简体中文](Safety-Guards-and-Auto-Recovery-zh) · [🇵🇱 Polski](Safety-Guards-and-Auto-Recovery-pl) · [🇭🇷 Hrvatski](Safety-Guards-and-Auto-Recovery-hr) · [🇸🇮 Slovenščina](Safety-Guards-and-Auto-Recovery-sl) · [🇳🇴 Norsk bokmål](Safety-Guards-and-Auto-Recovery-nb) · [🇲🇾 Bahasa Melayu](Safety-Guards-and-Auto-Recovery-ms) · [🇮🇳 தமிழ்](Safety-Guards-and-Auto-Recovery-ta)
 
 # Bezpečnostní pojistky a automatické obnovení
 
@@ -27,7 +27,7 @@ těchto nastavení; když je vypnuté, vyberete ze seznamu sekačky, které měn
 *(v1.46)* V nabídce **Nastavení → Varování a chyby** jsou chyby a varování, která sekačka může hlásit,
 seskupené podle části stroje, ze které pocházejí — **Nože a sekání, Pohon a kola, Uvíznutí, prokluz a
 překážky, Dokování, nabíjení a baterie, Navigace a dráha, RTK a polohování, Snímače a kamera, Vnitřní a
-neznámá zastavení** a uzamčená skupina **Bezpečnostně kritické (bez restartu)**.
+neznámá zastavení**, **Ostatní poruchy** (každý zbývající kód, který sekačka může nahlásit) a uzamčená skupina **Bezpečnostně kritické (bez restartu)**.
 Otevřete kategorii, abyste viděli, co která porucha znamená, a zvolte dvě věci: zda Toolkit sekání
 pro danou poruchu restartuje a **kolikrát**.
 
@@ -40,10 +40,13 @@ sekačka chová bez nainstalovaného Toolkitu.
 
 ### Zapnuto ve výchozím nastavení
 
-Každá porucha, kterou Toolkit umí pojmenovat, se ve výchozím nastavení restartuje — **vypněte** ty, na které se raději
-podíváte sami. Šest řádků je zpočátku **vypnutých**: **Zastaveno, kód poruchy nenahlášen**, **Kód, který Toolkit
-nerozpozná** *(v2.8.0)*, **Nadproud nožů (#78)**, **Inicializace opakovaně selhala (#85)**, **Nože
-uvízly v husté trávě (#89)** a **Přehřátí nožů (#90)**.
+Většina poruch se ve výchozím nastavení restartuje — **vypněte** ty, na které se raději podíváte sami. Zpočátku
+jsou **vypnuté**: **Zastaveno, kód poruchy nenahlášen**, **Kód, který Toolkit nerozpozná** *(v2.8.0)*, **Nadproud
+nožů (E#78)**, **Inicializace opakovaně selhala (E#85)**, **Nože uvízly v husté trávě (E#89)**,
+**Přehřátí nožů (E#90)** a kódy, které Toolkit poprvé pojmenoval ve v2.8.6 — poruchy baterie, aktualizace, WiFi,
+Bluetooth, mapy, průchodu a snímačů v části **Ostatní poruchy** — které se dál chovají jako nerozpoznaný
+kód (restartují se tedy jen tehdy, pokud jste zapnuli **Kód, který Toolkit nerozpozná**). Každý řádek
+ukazuje, zda je zapnutý.
 
 **Kód, který Toolkit nerozpozná** pokrývá jakýkoli kód poruchy, pro který Toolkit nemá název. Nikdo nedokáže říct, zda
 je restart při takovém kódu bezpečný — u dvou z nich se ukázalo, že znamenají „mimo mapu“, a sekačka kvůli nim znovu a znovu najela do
@@ -87,16 +90,16 @@ se přenesly.
 | Bylo | Nyní |
 |---|---|
 | Zahrnout varování nožů do sledování | Řádky W#11 / W#12 / W#13 / W#32 v části **Nože a sekání** |
-| Automatické vymazání zaseknutí nárazníku (E44) + Max. počet pokusů o vymazání E44 | Řádek **Zaseknutý nárazník (#44)** v části Překážky a nárazník |
+| Automatické vymazání zaseknutí nárazníku (E44) + Max. počet pokusů o vymazání E44 | Řádek **Nárazník zablokován (E#44)** v části Překážky a nárazník |
 | Max. počet pokusů o restart (jeden strop pro vše) | Vlastní počet každé poruchy |
-| Při slabé baterii (#31) se vrátit do stanice | Řádek **Slabá baterie (#31)** — vrací se nabít, takže nemá počet pokusů |
+| Při slabé baterii (#31) se vrátit do stanice | Řádek **Slabá baterie (E#31)** — vrací se nabít, takže nemá počet pokusů |
 
-**Přehřátí motoru (#2)** a **Přehřátí nožů (W#11)** se před v1.46 restartovaly jako cokoli jiného
-a nyní čekají na vás, pokud je nezapnete.
+**Přehřátí motoru (E#2)** a **Přehřátí nožů (W#11)** od v1.46 čekaly na vás; od v1.55.0 se ve výchozím nastavení
+restartují jako ostatní pojmenované poruchy — pokud je raději zkontrolujete sami, vypněte jejich řádky.
 
 ### Obnovení po poruše RTK
 
-Vlastní RTK a polohovací **chyby** firmwaru jsou nyní běžné řádky v seznamu poruch pod **RTK a polohování**, restartované, pokud je nevyloučíte — na kartě Mapa už není samostatný přepínač. Co je na nich zvláštního, se nemění: špatný fix je **stav, nikoli událost**, takže jeho vymazání, když je fix stále špatný, ho jen znovu vyvolá. Toolkit proto před každým pokusem čeká, až se fix vrátí a **zůstane**, a zadržený pokus nic nestojí. To je něco jiného než hlídače přesnosti a spojení níže — ti sledují naměřenou kvalitu a čekají, až se **obnoví**, bez počítání.
+Vlastní RTK a polohovací **chyby** firmwaru jsou nyní běžné řádky v seznamu poruch pod **RTK a polohování**, restartované, pokud je nevyloučíte — na kartě Mapa už není samostatný přepínač *(v1.55.0)*. Co je na nich zvláštního, se nemění: špatný fix je **stav, nikoli událost**, takže jeho vymazání, když je fix stále špatný, ho jen znovu vyvolá. Toolkit proto před každým pokusem čeká, až se fix vrátí a **zůstane**, a zadržený pokus nic nestojí. To je něco jiného než hlídače přesnosti a spojení níže — ti sledují naměřenou kvalitu a čekají, až se **obnoví**, bez počítání.
 
 ## 🛟 Zvednout žací ústrojí pro vyproštění
 
@@ -131,17 +134,18 @@ Pozastaví sekačku a obnoví běh na stejných nastaveních jako výše.
 
 Tohle je ta pojistka, která zachrání motor nože před uvařením v mokré, husté trávě.
 
-## Zaseknutí nárazníku (chyba 44 / „E44“)
+## Nárazník zablokován (E#44)
 
-Nejčastější **planý poplach** na těchto strojích. Když je zapnutá, Toolkit ji **vymaže a
-pokračuje**, opakuje to každých pár sekund — nastavíte kolik pokusů, nebo neomezeně.
+Nejčastější **planý poplach** na těchto strojích. Jeho řádek je **Nárazník zablokován (E#44)** v části **Uvíznutí,
+prokluz a překážky → Překážky a nárazník** a ve výchozím stavu je zapnutý: Toolkit ji **vymaže a pokračuje**, nejvýše tolikrát,
+kolik pokusů má tento řádek (1–100; prázdné pole použije globální **Pokusy**).
 
 Od verze v1.45.0 nejdřív vyčká **Čekat před restartem (sekundy)**, jako každá jiná porucha. Dřív
 vymazávala okamžitě, ať jste tam nastavili cokoli, což to nastavení dělalo zdánlivě nefunkční.
 
 ## Uvíznutí / odpor („Vyprošťování“)
 
-„Zaseknutá – uvolňuje se“ je **vlastní manévr** sekačky: do něčeho narazila, couvne, otočí se a zkusí to znovu — obvykle je volná během několika sekund. **Zastavit sekačku, když narazí na odpor** jí nejprve dá **30 sekund**, aby se uvolnila sama, jako to dělá oficiální aplikace, a pozastaví ji jen tehdy, když je poté stále zaseknutá. Každá verze před v2.2.3 ji pozastavila v okamžiku, kdy se tento stav objevil. Kód zablokování nože (zaseknutý nůž) se stále řeší okamžitě. Zda se poté restartuje, rozhoduje řádek „Sekačka zaseknutá – snaží se uvolnit“ v části Zaseknutí, prokluz a překážky.
+„Uvízla — vyprošťuje se“ je **vlastní manévr** sekačky: do něčeho narazila, couvne, otočí se a zkusí to znovu — obvykle je volná během několika sekund. **Zastavit sekačku, když narazí na odpor** jí nejprve dá **30 sekund**, aby se uvolnila sama, jako to dělá oficiální aplikace, a pozastaví ji jen tehdy, když je poté stále zaseknutá. Každá verze před v2.2.3 ji pozastavila v okamžiku, kdy se tento stav objevil. Kód zablokování nože (zaseknutý nůž) se stále řeší okamžitě. Zda se poté restartuje, rozhoduje řádek „Sekačka uvízla — snaží se vyprostit“ v části Uvíznutí, prokluz a překážky.
 
 Protokol událostí zaznamená okamžik, kdy to začne: **Sekačka narazila na odpor — nechává se uvolnit sama**. Pokud to vidíte několikrát denně na jednom místě, je tam překážka nebo hrana, o kterou se sekačka stále zachytává.
 
@@ -158,9 +162,9 @@ co sekačka hlásí.
 
 Ochrana funguje sama o sobě: v Nastavení nemusí být nic zapnuté. Spouštěče si volíte vy:
 
-- posuvník **„horší než“ přesnost**
-- **pauza při fixu Float** (údaj Float ze sekačky, zhruba 40 cm)
-- **pauza při Bez fixu** (vůbec žádný satelitní fix, nebo jen prosté GPS s přesností na metry). Posuzuje se ze dvou údajů: z příznaku polohování sekačky a z vlastního stavu RTK přijímače, na který se hlídač ptá každých pár sekund — čerstvý údaj Fixed nebo Float z přijímače se počítá jako fix, protože samotný příznak ukazuje Jen GPS 5 až 30 sekund po každém odjezdu z nabíjecí stanice, zatímco přijímač zůstává na Fixed s centimetrovou přesností (v2.2.2)
+- posuvník **Pozastavit, je-li přesnost horší než**
+- **Pozastavit i při fixu Float** (údaj Float ze sekačky, zhruba 40 cm)
+- **Pozastavit i bez fixu** (vůbec žádný satelitní fix, nebo jen prosté GPS s přesností na metry). Posuzuje se ze dvou údajů: z příznaku polohování sekačky a z vlastního stavu RTK přijímače, na který se hlídač ptá každých pár sekund — čerstvý údaj Fixed nebo Float z přijímače se počítá jako fix, protože samotný příznak ukazuje Jen GPS 5 až 30 sekund po každém odjezdu z nabíjecí stanice, zatímco přijímač zůstává na Fixed s centimetrovou přesností (v2.2.2)
 
 Dvě doplňková pravidla jsou šedá, dokud není zapnutá samotná ochrana — volbu nikdy nelze zapnout bez přepínače,
 který potřebuje, a klepnutí na šedou volbu tento přepínač pojmenuje. Okno živě ukazuje, co ochrana vidí a co by
@@ -190,11 +194,11 @@ a je to jiný problém než špatný satelitní fix — proto je to jiná pojist
 - Záměrně **nezadokuje sama**, protože dokování potřebuje spojení také.
 - Volitelně: *pozastavit i když je spojení jen slabé*, ne jen zcela vypadlé.
 - **Pro každou zónu a každý průchod:** mrtvá místa LoRa kopírují terén a v mnohých z nich sekačka
-  v pořádku navádí podle kamery — takže každou zónu nebo průchod lze nastavit na **pozastavit jako obvykle**, **jen při
-  úplném výpadku** (tam slabé spojení ignorovat) nebo **zde nikdy nepozastavovat**. Kde se překrývají, vyhrává
+  v pořádku navádí podle kamery — takže každá zóna nebo průchod si může ponechat vaše globální nastavení (bez přepsání, výchozí) nebo
+  ji lze nastavit na **Jen při úplném výpadku (ignorovat slabý)** nebo **Zde nikdy nepozastavovat**. Kde se překrývají, vyhrává
   nejpřísnější, a nastavení pro zónu může být vždy jen volnější než vaše globální.
-- **Přeskočit poblíž nabíjecí stanice:** stanice v garáži nebo stodole je trvalé mrtvé místo; můžete
-  pojistce říct, ať sekačku nechá být do nastavené vzdálenosti od ní, aby nezůstávala uvězněná na
+- **Přeskočit u stanice:** stanice v garáži nebo stodole je trvalé mrtvé místo; můžete
+  pojistce říct, ať sekačku nechá být do nastavené vzdálenosti od ní (až 15 m), aby nezůstávala uvězněná na
   jediném místě, ze kterého musí být schopná vyjet.
 
 Obojí se nastavuje v mapě v 📡 **Teplotní mapa spojení ⚙️** — viz
@@ -214,7 +218,7 @@ trčet někde na pozemku.
 ## 🏠 Vlastní „návrat do stanice při chybě“ sekačky
 
 Vaše sekačka má **vlastní** nastavení, které ji pošle domů v okamžiku, kdy narazí na jakoukoli chybu. Je to
-stejné nastavení jako v oficiální aplikaci Lymow a Toolkit ho nyní zobrazuje a nastavuje (**Nastavení → Bezpečnost**),
+stejné nastavení jako v oficiální aplikaci Lymow a Toolkit ho nyní zobrazuje a nastavuje (**Nastavení → Varování a chyby**),
 takže si ty dvě nemohou nikdy odporovat.
 
 **Přebíjí automatické pokračování a vždy vyhrává.** Sekačka jedná během sekund od chyby, zatímco
@@ -235,7 +239,7 @@ Tak či onak Toolkit předání zaznamená do protokolu událostí.
 **Zda pak sekačku pošle znovu ven, je vaše rozhodnutí, ne Toolkitu.** Od v1.46.2 se nedokončené
 sekání po nabití obnoví jen tehdy, když je zapnuté **Nabít a pokračovat**
 (**Nastavení → Nabít a pokračovat**, uloženo na sekačce) — vyjede na **vaši** úroveň „Pokračovat po
-nabití na“ a od v2.7.4 jen mezi Časem spuštění a Časem ukončení sekačky, stejně jako sama sekačka.
+nabití na“ a se zapnutým **Nerušit** jen mezi Časem spuštění a Časem ukončení sekačky, stejně jako sama sekačka.
 S tímto nastavením vypnutým sekání zůstane zaparkované, dokud ho neobnovíte sami.
 
 **Dokování je pokyn.** Pokud sekačku pošlete domů tlačítkem Do stanice, zůstane doma i se zapnutou
@@ -245,15 +249,15 @@ nového sekání. Když stejný účet Lymow dál používá jiný Toolkit nebo 
 dokud to neskončí (oznámí to banner). Před v1.46.2 ji Toolkit mohl přivézt zpět ven sám, jakmile se nabila — včetně
 případu, kdy jste ji zadokovali záměrně, abyste ji dostali z deště.
 
-## 📡 Slabý signál RTK (#15)
+## 📡 Slabý signál RTK (E#15)
 
 Slabý signál RTK je **stav, ne jednorázová událost**. Vymazání poruchy, dokud je signál stále
 slabý, ji prostě znovu vyvolá, takže od v1.46.2 obnovení **čeká, až se fix vrátí a zůstane
 zpět**, než vymaže. Pokusy zadržené během čekání se **nepočítají do vašeho limitu pokusů**, takže
 sekačka, která ztratí fix pod stromem na pár minut, není odepsána po třech pokusech.
 
-Její přepínač a počet pokusů jsou u ostatních ovládacích prvků RTK, v **Teplotní mapě přesnosti** na mapě — ne
-v seznamu Varování a chyby.
+Od v1.55.0 jsou její přepínač a počet pokusů běžným řádkem **Slabý signál RTK (E#15)** v části **RTK a
+polohování** v **Nastavení → Varování a chyby**.
 
 ## 🚫 Rušit sekání, která Toolkit nespustil *(v2.8.1)*
 
@@ -295,12 +299,12 @@ Toolkit ve 3 ráno?“ je otázka, na kterou si druhý den ráno opravdu můžet
 
 | Pojistka | Doporučení |
 |---|---|
-| Automatické vymazání zaseknutí nárazníku (E44) | **Zapnuto** — téměř vždy jde o planý poplach |
+| Řádek **Nárazník zablokován (E#44)** | **Zapnuto** (výchozí) — téměř vždy jde o planý poplach |
 | Restarty poruch | Vše se nyní ve výchozím nastavení restartuje — vypněte poruchy, na které se raději podíváte sami, a udržujte globální **Pokusy** mírné (hrstka, ne desítky) |
-| Odpor nožů | **Zapnuto** |
+| Odpor nožů (**Zastavit sekačku, když se během sekání objeví porucha** / **…když narazí na odpor**) | **Zapnuto** |
 | Pojistka přesnosti RTK | **Zapnuto**, globálně volně, přísně u zón poblíž silnic nebo srázů |
 | Pojistka spojení RTK | **Zapnuto**, pokud vám sekačka někdy během sekání spadla offline — pak vyjměte konkrétní mrtvá místa, která jste potvrdili na teplotní mapě spojení |
-| Slabá baterie → do stanice | **Zapnuto** |
+| Řádek **Slabá baterie (E#31)** — návrat do stanice | **Zapnuto** |
 | Zvednout žací ústrojí pro vyproštění | **Zapnuto**, pokud sekáte vysokou nebo nerovnou plochu — 2 pokusy, návrat po 90 s |
 
 Začněte konzervativně, pak se po týdnu podívejte na **Protokol událostí**. Pokud nějaká pojistka

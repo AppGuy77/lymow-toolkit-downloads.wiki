@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Settings-Tab) · [🇳🇱 Nederlands](Settings-Tab-nl) · [🇩🇪 Deutsch](Settings-Tab-de) · [🇫🇷 Français](Settings-Tab-fr) · [🇪🇸 Español](Settings-Tab-es) · [🇩🇰 Dansk](Settings-Tab-da) · [🇫🇮 Suomi](Settings-Tab-fi) · [🇸🇪 Svenska](Settings-Tab-sv) · [🇨🇿 Čeština](Settings-Tab-cs) · [🇸🇰 Slovenčina](Settings-Tab-sk) · **🇭🇺 Magyar** · [🇪🇪 Eesti](Settings-Tab-et) · [🇱🇻 Latviešu](Settings-Tab-lv) · [🇱🇹 Lietuvių](Settings-Tab-lt) · [🇮🇹 Italiano](Settings-Tab-it) · [🇵🇹 Português](Settings-Tab-pt)
+🌐 [🇬🇧 English](Settings-Tab) · [🇳🇱 Nederlands](Settings-Tab-nl) · [🇩🇪 Deutsch](Settings-Tab-de) · [🇫🇷 Français](Settings-Tab-fr) · [🇪🇸 Español](Settings-Tab-es) · [🇩🇰 Dansk](Settings-Tab-da) · [🇫🇮 Suomi](Settings-Tab-fi) · [🇸🇪 Svenska](Settings-Tab-sv) · [🇨🇿 Čeština](Settings-Tab-cs) · [🇸🇰 Slovenčina](Settings-Tab-sk) · **🇭🇺 Magyar** · [🇪🇪 Eesti](Settings-Tab-et) · [🇱🇻 Latviešu](Settings-Tab-lv) · [🇱🇹 Lietuvių](Settings-Tab-lt) · [🇮🇹 Italiano](Settings-Tab-it) · [🇵🇹 Português](Settings-Tab-pt) · [🇨🇳 简体中文](Settings-Tab-zh) · [🇵🇱 Polski](Settings-Tab-pl) · [🇭🇷 Hrvatski](Settings-Tab-hr) · [🇸🇮 Slovenščina](Settings-Tab-sl) · [🇳🇴 Norsk bokmål](Settings-Tab-nb) · [🇲🇾 Bahasa Melayu](Settings-Tab-ms) · [🇮🇳 தமிழ்](Settings-Tab-ta)
 
 # ⚙️ Beállítások lap
 
@@ -85,7 +85,7 @@ másik számítógép) a sajátját tartja meg.
 ## 💾 Térképek – mentés és visszaállítás ✅
 
 Mentse el az aktuális térképet, **nevezze el** a mentéseit, **állítson vissza** egy elmentett térképet, és **másoljon
-térképet két fűnyíró között**, amelyek ugyanazt az RTK-bázist használják. A mentések felhő-visszaállítási pontok, így
+térképet két fűnyíró között**, amelyek ugyanazt az RTK-bázist használják (jelenítse meg a másik fűnyíró mentéseit, és állítson vissza egyet). A mentések felhő-visszaállítási pontok, így
 visszaállíthatja őket ugyanarra a fűnyíróra vagy egy másik, saját fűnyírójára.
 
 👉 **[Térképek, zónák és mentések](Maps-Zones-and-Backups-hu)**
@@ -126,11 +126,11 @@ Ha az élő kamera elveszíti a képét, magától újracsatlakozik, az Auto ped
 - **Auto — a WiFi elhagyása 4G-re ennek alapján**: **Elveszett képkockák** (alapértelmezett, 5 másodpercenként a kép normál sebességéhez képest) vagy **WiFi-jel (dBm)**. Mindkét választás saját csúszkát mutat. A 3 képkocka/másodperc alatti kép mindig ok a váltásra.
 - **Auto — vissza a WiFire, ha a WiFi-jel legalább** (alapértelmezett -70 dBm). Mindig legalább 5 dBm-mel az elhagyási szint felett marad, hogy az Auto ne ugrálhasson ide-oda; a Toolkit jelzi, ha az egyiket a távolság megtartása miatt elmozdítja.
 
-A csúszkák feletti élő sor a fűnyíró aktuális WiFi- és 4G-jelét mutatja, és amíg Auto WiFi-kép fut, annak képkockasebességét és elveszett képkockáit, így a szintet a valós számmal a szeme előtt választja. A **Visszaállítás alapértelmezettre** egy fűnyírót a 2.1.5 előtti viselkedésre állít vissza. A dBm a jelerősség: a 0-hoz közelebb erősebb, -65 dBm erős, -95 dBm nagyon gyenge.
+A csúszkák feletti élő sor a fűnyíró aktuális WiFi- és 4G-jelét mutatja, és amíg Auto WiFi-kép fut, annak képkockasebességét és elveszett képkockáit, így a szintet a valós számmal a szeme előtt választja. Az **Alapértelmezések visszaállítása** egy fűnyírót a 2.1.5 előtti viselkedésre állít vissza. A dBm a jelerősség: a 0-hoz közelebb erősebb, -65 dBm erős, -95 dBm nagyon gyenge.
 
 ## 🌍 Fiók ✅
 
-Jelentkezzen be **bármely régióból** – USA, Európa, Sydney, Hongkong, Szingapúr –, és a fejlécben van egy **Kijelentkezés**
+Jelentkezzen be **bármely régióból** – **USA keleti régió (Ohio) — Amerika**, **Európa (Írország)**, **Ázsia és a csendes-óceáni térség (Sydney)**, **Ázsia és a csendes-óceáni térség (Hongkong)**, **Ázsia és a csendes-óceáni térség (Szingapúr)** –, és a fejlécben van egy **Kijelentkezés**
 gomb: **Kijelentkezés erről az eszközről** a régió vagy a fiók váltásához, vagy **Kijelentkezés az összes eszközről**
 *(v2.8.0)*, amely egyszerre lezár minden munkamenetet a Lymow-fiókján – a hivatalos alkalmazást minden telefonon, minden
 Toolkitet és Home Assistant-bővítményt. Ezután mindenhol újra be kell jelentkezni az Ön jelszavával. Ha a fűnyírója nem jelenik meg a listában,
@@ -141,7 +141,7 @@ szinte mindig a régió az ok. Lásd: **[Első futtatás és bejelentkezés](Fir
 A **Fények** szakasz (a v2.7.2 előtt *Éjszakai fény* néven) a fűnyíró két különálló lámpáját
 vezérli: a **fényszórót**, amellyel éjszaka halad, és a testén lévő piros/zöld **jelző-LED-eket**.
 
-### 🌙 Vezetés éjszaka
+### 🌙 Éjszakai vezetés fényekkel
 
 Ez a fűnyíró saját **Fényszóró mód** beállítása (ugyanaz, mint a Lymow-alkalmazásban), innen beállítva.
 A Toolkit kiírja az időszakot **a fűnyíróra**, ellenőrzi, hogy a fűnyíró átvette, és a fűnyíró ezután
@@ -176,7 +176,7 @@ A fényszóró **kézi** megkoppintása azonnal kapcsolja, a kamerán vagy az **
 A fűnyíró testén lévő piros és zöld **állapotjelző LED-jei** – amit a Lymow-alkalmazás **Vehicle LED**
 néven említ. A kapcsoló **be- vagy kikapcsolja** őket, és mindig azt az állapotot mutatja, amelyet
 maga a fűnyíró jelent, így az itteni módosítás a hivatalos alkalmazásban is megjelenik. A Ki sötéten
-tartja őket; a Be felgyújtja. Használja a *Vezetés éjszaka* alatti **Jelző-LED-ek bevonása**
+tartja őket; a Be felgyújtja. Használja az *Éjszakai vezetés fényekkel* alatti **Jelző-LED-ek bevonása**
 lehetőséget (fent), ha csak az éjszakaifény-órák alatt szeretné bekapcsolni őket. **Fleet Mode**-ban
 válassza ki a fűnyírót a szakasz választójából – minden fűnyíró LED-jei a sajátjai.
 
@@ -228,9 +228,8 @@ alkalmazás ugyanígy tesz), így a két kapcsoló független egymástól *(v2.1
 - **Vissza a töltőállomásra ennél** / **Folytatás, ha feltöltve eddig** — 5–95%, 5%-os lépésekben; a folytatási szint mindig a visszatérési szint felett van.
 - **Időszak** *(v2.12.0)* — **Rögzített időpontok** = a Kezdési idő és a Befejezési idő, ahogy Ön beállította. **Nap és harmat (automatikus)** = a
   Toolkit minden nap kiszámítja az időszakot a fűnyíró helyzetéből, és a fűnyíróra írja, így az bezárt
-  Toolkit mellett is érvényben marad. **Nyírás indítása**: megadott számú **Perccel napkelte után**, vagy **Amikor felszáradt a harmat** az
-  időjárás-előrejelzés szerint. **Nyírás leállítása**: **Napnyugtakor** (mínusz a **Perccel napnyugta előtt** érték), vagy **Amikor kicsapódik a harmat** az
-  előrejelzés szerint — ami egy száraz estén jóval sötétedés utánra is eshet. Az előrejelzésen alapuló választás először kéri az Ön beleegyezését ahhoz, hogy a
+  Toolkit mellett is érvényben marad. **Nyírás indítása**: megadott számú **Perccel napkelte után**, vagy **Amikor felszáradt a harmat (időjárás-előrejelzés)**. **Nyírás leállítása**: **Napnyugtakor** (mínusz a **Perccel napnyugta előtt** érték), vagy **Amikor kicsapódik a harmat (időjárás-előrejelzés)**
+  — ami egy száraz estén jóval sötétedés utánra is eshet. Az előrejelzésen alapuló választás először kéri az Ön beleegyezését ahhoz, hogy a
   fűnyíró **környékét** (a helyzetét körülbelül 11 km-re kerekítve, soha nem a pontos helyet) megossza az ingyenes Open-Meteo időjárás-
   szolgáltatással; az előrejelzés lekérése csak a beleegyezése után történik, 3 óránként és minden nap, a **Megosztás leállítása** pedig véget vet neki. Ha
   az előrejelzés aznap nem érhető el, az időszak a napkelte + az Ön percei és a napnyugta szerint alakul, és az állapotsor ezt jelzi.
@@ -243,9 +242,9 @@ töltés után visszaküldi a fűnyírót. Ha az idők a Lymow-alkalmazásban va
 
 ## 🌐 Nyelv 🧰
 
-**A Toolkit megjelenítése** 17 nyelv egyikén: angol (US), angol (UK), holland, német, francia,
-spanyol, dán, finn, svéd, cseh, szlovák, magyar, észt, lett, litván, olasz
-és portugál. Minden lap, súgó-hover, üzenet és a wiki-hivatkozások ezt követik, és a dátumok és idők úgy
+**A Toolkit nyelve** a 24 nyelv bármelyike lehet: angol (US), angol (UK), holland, német, francia,
+spanyol, dán, finn, svéd, cseh, szlovák, magyar, észt, lett, litván, olasz,
+portugál, egyszerűsített kínai, lengyel, horvát, szlovén, norvég, maláj és tamil. Minden lap, súgó-hover, üzenet és a wiki-hivatkozások ezt követik, és a dátumok és idők úgy
 vannak kiírva, ahogy az Ön nyelve írja őket.
 
 A választás **a szerveren van elmentve**, így az egész telepítés szabványa – minden böngésző, telefon és
@@ -271,9 +270,9 @@ Valódi fűnyíró-beállítások, mindegyik mutatja, **mire van a fűnyíró je
 | **Nyírás esőben** | Nyír-e a fűnyíró az esőben. Amikor ki van kapcsolva, és esőt észlel, a fűnyíró visszatér a töltőállomásra, és értesítést kap – és egy eső közben induló ütemezés nem indít nyírást. |
 | **Töltési rögzítőfék** | Rögzítőfék a töltőállomáshoz: **Be** rögzíti a fűnyíró kerekeit töltés közben, hogy ne tudjon elgurulni vagy letolni a töltőérintkezőkről. **Ki** szabadon hagyja őket. *(A v1.48.1 előtt „Charging lock” néven.)* |
 | **Visszatérési útvonal a töltőállomásra** | A hazaút. A **Közvetlen útvonal** egyenesen vissza hajt a gyepen át; a **Határvonal mentén** ehelyett a zóna szélén körbe megy – hosszabb, de a szegélyhez tart. *(Új a v1.48.1-ben.)* |
-| **Gyomok és facsemeték figyelmen kívül hagyása haladás közben** | A hivatalos alkalmazás kapcsolója *(v2.12.0)*: Intelligens akadálykerülés mellett a **Be** engedi, hogy a fűnyíró áthajtson a gyomokon és a vékony facsemetéken ahelyett, hogy kikerülné őket; a **Ki** akadályként kezeli őket. A fűnyírón tárolódik; csak akkor jelenik meg, amíg az akadálykerülés Intelligens. |
+| **Gyomok és facsemeték figyelmen kívül hagyása haladás közben** | A hivatalos alkalmazás kapcsolója *(v2.12.0)*: Intelligens akadálykerülés mellett a **Be** engedi, hogy a fűnyíró átmenjen a gyomokon és a facsemetéken, amíg kikapcsolt késekkel halad (egy másik zónába vagy vissza a töltőállomásra), ahelyett hogy kikerülné őket; a **Ki** kikerüli őket. A fűnyírón tárolódik; csak akkor használható, amíg az akadálykerülés Intelligens, és a módosításhoz a fűnyírónak tétlennek kell lennie. |
 
-Mindhárom **a fűnyírón** van tárolva, így az ütemezett nyírásokra és a hivatalos alkalmazásból indított
+Mind a négy **a fűnyírón** van tárolva, így az ütemezett nyírásokra és a hivatalos alkalmazásból indított
 nyírásokra is vonatkoznak. Amikor módosít egyet, a Toolkit visszaolvassa a fűnyíróról, és csak akkor jelenti
 mentve, ha a fűnyíró megerősíti.
 
@@ -337,47 +336,24 @@ hőtérkép (📡)**-beállításaiban találhatók, ahol láthatja és kiválas
 
 👉 **[RTK- és kapcsolati hőtérképek](RTK-and-Link-Heat-Maps-hu)**
 
-## 🔑 Irányítópult-jelszó
+## 🔑 Irányítópult-jelszó — nem a Beállításokban
 
 Az a jelszó, amely magát a weboldalt védi – elkülönül a Lymow-fiókjától. Ez akadályozza meg, hogy bárki más a
 hálózatán (vagy az interneten, ha engedélyezte a távoli kapcsolatot) vezesse a fűnyírót. Válasszon erőset.
 
-## 🔔 Frissítések ✅
+A Beállításokban nincs jelszóvezérlő. A jelszót a Toolkit első képernyőjén állítja be (**Alkalmazásjelszó
+létrehozása**, legalább 4 karakter). A módosításához használja a feloldóképernyőn az **Elfelejtette a jelszót?** lehetőséget: ez törli
+a jelszót, hogy újat állíthasson be, és a biztonság kedvéért a Toolkitet ki is jelentkezteti a Lymow-fiókjából,
+így utána újra be kell jelentkeznie a Lymow-ba — amíg ezt meg nem teszi, az ütemezett nyírások és a biztonsági védelmek leállnak. A
+térképei, mentései és beállításai megmaradnak. Lásd: **[Első futtatás és bejelentkezés](First-Run-and-Sign-In-hu)**.
 
-Új a **v1.44.0**-ban. Jelzi, ha új verzió jelent meg, és Windowson, macOS-en és Linuxon telepíteni is
-tudja helyette.
+Ugyanennek a képernyőnek egy második zára, a **Kétlépcsős azonosítás**, a **Biztonság** szakaszban található —
+lásd: **[Kétlépcsős azonosítás](Two-Factor-Authentication-hu)**.
 
-| Vezérlő | Mit csinál |
-|---|---|
-| **Frissítések keresése** | Nézzen utána most, ahelyett hogy a következő ütemezett ellenőrzésre várna |
-| **Milyen gyakran** | Óránként, naponta, hetente, havonta – vagy soha |
-| **Frissítések automatikus telepítése** | Alapból kikapcsolva. Az alább beállított időpontban telepít |
-| **Telepítés ekkor** | Az automatikus telepítések napszaka – válasszon olyat, amikor a fűnyíró általában dokkolva van |
-| **Visszalépési verzió** | Térjen vissza egy korábbi verzióra (csak v1.44.0 és újabb) |
+## 🔔 Frissítések — saját lap
 
-**Sosem telepít, amíg egy fűnyíró dolgozik** – ha a fiók **bármelyik** fűnyírója nyír, szünetel, dokkol vagy
-visszatér, a frissítés megvárja, amíg mindegyik dokkolva vagy tétlen lesz, ahelyett hogy kihagyná a napot (a v2.8.1
-óta minden fűnyíróra vonatkozik, nem csak a képernyőn láthatóra).
-
-**A v2.8.1 minden telepítésen egyszer bekapcsolja az automatikus frissítéseket** (az itt beállított időpontban,
-amikor minden fűnyíró tétlen), értesítéssel; ha itt kikapcsolja, kikapcsolva marad. Linuxon és macOS-en a frissítés
-az új verzió csomagjait telepíti, mielőtt bármelyik fájlt lecserélné.
-
-A **Telepítés ekkor** a fenti **Időzóna** szakasza szerint fut, nem az azt futtató gép
-órája szerint – egy NAS vagy szerver nagyon gyakran UTC-re van állítva. Javítva a v1.45.0-ban.
-
-**Dockeren** és **Home Assistanton** a Toolkit nem tudja lecserélni önmagát, ezért a saját automatikus telepítési
-vezérlői ott rejtve vannak: a Docker a `docker compose pull` paranccsal frissül (a Frissítések lapon lépésről lépésre
-haladó **Automatikus frissítések bekapcsolása** útmutató található a Watchtowerrel, v2.8.1), Home Assistanton pedig a
-Toolkit bekapcsolja a Home Assistant saját **Auto update** és **Watchdog** funkcióját a bővítményhez (v2.8.1), és
-mindkét kapcsolót itt mutatja.
-
-Csak valódi kiadásokat kínál fel; a tesztváltozatokat sosem hirdeti. Az ellenőrzés a GitHub nyilvános
-kiadási oldalától kérdezi meg, mi a legújabb verzió – semmi nem kerül elküldésre Önről vagy a fűnyírójáról, és
-teljesen kikapcsolhatja.
-
-A Docker és a Home Assistant mutatja az értesítést, de a saját módján frissül – lásd:
-**[Frissítés](Updating-hu)**.
+A Frissítések nem a Beállítások egyik szakasza: a **v2.7.1**-től saját **Frissítések** lapja van, a Beállítások után. A frissítések
+keresése, az automatikus telepítés, a telepítés időpontja és a **Visszalépési verzió** mind ott található — lásd: **[Frissítés](Updating-hu)**.
 
 ## Nem talál egy beállítást?
 

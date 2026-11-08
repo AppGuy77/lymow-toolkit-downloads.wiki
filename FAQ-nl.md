@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](FAQ) · **🇳🇱 Nederlands** · [🇩🇪 Deutsch](FAQ-de) · [🇫🇷 Français](FAQ-fr) · [🇪🇸 Español](FAQ-es) · [🇩🇰 Dansk](FAQ-da) · [🇫🇮 Suomi](FAQ-fi) · [🇸🇪 Svenska](FAQ-sv) · [🇨🇿 Čeština](FAQ-cs) · [🇸🇰 Slovenčina](FAQ-sk) · [🇭🇺 Magyar](FAQ-hu) · [🇪🇪 Eesti](FAQ-et) · [🇱🇻 Latviešu](FAQ-lv) · [🇱🇹 Lietuvių](FAQ-lt) · [🇮🇹 Italiano](FAQ-it) · [🇵🇹 Português](FAQ-pt)
+🌐 [🇬🇧 English](FAQ) · **🇳🇱 Nederlands** · [🇩🇪 Deutsch](FAQ-de) · [🇫🇷 Français](FAQ-fr) · [🇪🇸 Español](FAQ-es) · [🇩🇰 Dansk](FAQ-da) · [🇫🇮 Suomi](FAQ-fi) · [🇸🇪 Svenska](FAQ-sv) · [🇨🇿 Čeština](FAQ-cs) · [🇸🇰 Slovenčina](FAQ-sk) · [🇭🇺 Magyar](FAQ-hu) · [🇪🇪 Eesti](FAQ-et) · [🇱🇻 Latviešu](FAQ-lv) · [🇱🇹 Lietuvių](FAQ-lt) · [🇮🇹 Italiano](FAQ-it) · [🇵🇹 Português](FAQ-pt) · [🇨🇳 简体中文](FAQ-zh) · [🇵🇱 Polski](FAQ-pl) · [🇭🇷 Hrvatski](FAQ-hr) · [🇸🇮 Slovenščina](FAQ-sl) · [🇳🇴 Norsk bokmål](FAQ-nb) · [🇲🇾 Bahasa Melayu](FAQ-ms) · [🇮🇳 தமிழ்](FAQ-ta)
 
 # Veelgestelde vragen
 
@@ -17,8 +17,9 @@ Lymow**. Stel er geen vragen over aan de klantenservice van Lymow.
 Nee. Het is gratis en open source (GNU AGPL v3).
 
 **Vervangt het de officiële app?**
-Nee — het is een aanvulling. Kaarten maken (zones tekenen, splitsen, samenvoegen) doe je nog steeds in de
-officiële app. Al het andere is hier over het algemeen fijner.
+Nee — het is een aanvulling. Sommige dingen, zoals firmware-updates, doe je nog steeds in de officiële app. Kaarten
+bewerken kan in beide: vanaf v2.11.0 kun je op het **[tabblad Afstandsbediening](Remote-Tab-nl)** van de Toolkit zones hernoemen, verwijderen, samenvoegen en splitsen,
+en met **✏️ Kaart bewerken** maak je zones, verboden zones en doorgangen door met de maaier te rijden.
 
 **Vervalt hiermee mijn garantie?**
 Het praat met je maaier op dezelfde manier als de officiële app, met je eigen account. Maar jij bent
@@ -29,10 +30,10 @@ verantwoordelijk voor het naleven van je garantievoorwaarden en de plaatselijke 
 
 ### Kan ik de Toolkit in mijn eigen taal gebruiken?
 
-Ja. Instellingen → **Taal** biedt 17 talen, en het inlogscherm heeft dezelfde keuzelijst.
+Ja. Instellingen → **Taal** biedt 24 talen, en het inlogscherm heeft dezelfde keuzelijst.
 De keuze wordt op de server opgeslagen, dus elk apparaat dat de Toolkit opent volgt hem. Wikipagina's
 die in jouw taal bestaan, worden via de 📚-knop in jouw taal gelinkt; pagina's die nog niet vertaald zijn,
-openen in het Engels. Zie [Instellingen](Settings-Tab#-language-).
+openen in het Engels. Zie [Instellingen](Settings-Tab-nl#-taal-).
 
 ## Het draaien
 
@@ -59,7 +60,7 @@ Ja. Kies de maaier in de kopbalk. De kaart van elke maaier wordt strikt gescheid
 nooit bij de verkeerde terechtkomt.
 
 **Welke regio's worden ondersteund?**
-VS, Europa, Sydney, Hongkong en Singapore — kies de regio waar je Lymow-account bij hoort.
+VS Oost (Ohio) — Amerika, Europa (Ierland), Azië en Stille Oceaan (Sydney), Azië en Stille Oceaan (Hongkong) en Azië en Stille Oceaan (Singapore) — kies de regio waar je Lymow-account bij hoort.
 
 ---
 
@@ -95,15 +96,16 @@ dat de maaier afkapte op het maximum, waardoor de messen **de hele tijd op Turbo
 Namen tonen is eerlijk. Het *gemeten* toerental staat in de
 diagnose van **[Geavanceerde gegevens](Advanced-Data-Tab-nl)**.
 
-**Waarom kan ik de maaisnelheid niet aanpassen tijdens een maaibeurt?**
-Daar bestaat geen cloudopdracht voor — in de officiële app werkt die knop alleen via Bluetooth. De maaisnelheid
-geldt bij de **start** van een maaibeurt. De Toolkit toont geen schuifregelaar die niets zou doen.
+**Kan ik de maaisnelheid tijdens een maaibeurt wijzigen?**
+Ja, vanaf v2.13: zolang een maaibeurt loopt, toont **Maaierinstellingen** een paneel **Alleen deze maaibeurt** — maaihoogte,
+maaisnelheid en messnelheid voor de huidige maaibeurt, zonder je opgeslagen zone-instellingen aan te raken. Pas je het toe terwijl de
+maaier maait, dan pauzeert hij, voert de wijziging door en hervat; het paneel zegt of de maaier het heeft geaccepteerd.
 
 **Waarom staat er "nauwkeurigheid" (precision) en niet "accuraatheid" (accuracy)?**
-Omdat het twee verschillende dingen zijn, en het getal dat de maaier meldt het eerste is. **Precisie**
-is hoe zeker de maaier denkt zijn positie te kennen — het cijfer van ±0,02 m. **Accuraatheid** is hoe
+Omdat het twee verschillende dingen zijn, en het getal dat de maaier meldt het eerste is. **Nauwkeurigheid** (precision)
+is hoe zeker de maaier denkt zijn positie te kennen — het cijfer van ±0,02 m. **Accuraatheid** (accuracy) is hoe
 dicht die positie werkelijk bij de echte plek van de machine ligt. Je kunt uiterst precies zijn en
-toch helemaal verkeerd zitten: een zelfverzekerde fix die een meter ernaast zit, is precies en onnauwkeurig. De Toolkit
+toch helemaal verkeerd zitten: een zelfverzekerde fix die een meter ernaast zit, is precies maar niet accuraat. De Toolkit
 ziet alleen de eigen precisieschatting van de maaier, dus dat is wat hij weergeeft.
 
 **Kan ik de bewaking anders instellen voor verschillende delen van mijn tuin?**
@@ -113,7 +115,7 @@ bevestigd LoRa-dood punt waar de maaier prima op zijn camera navigeert. Waar zon
 strengste instelling. Zie **[RTK- en verbindingskaarten](RTK-and-Link-Heat-Maps-nl)**.
 
 **Mijn laadstation staat in een garage en de maaier vertrekt niet. Wat stel ik in?**
-Zet **Overslaan bij het laadstation** hoger — beschikbaar voor de precisiebeveiliging en de verbindingsbeveiliging, tot
+Zet **Bij het laadstation overslaan** hoger — beschikbaar voor de precisiebeveiliging en de verbindingsbeveiliging, tot
 15 m. Binnen die straal blijven de beveiligingen stil, en dat klopt: Lymows eigen aankoppelen en
 vertrekken gebruiken de camera, niet de satellietfix.
 
@@ -127,7 +129,7 @@ Versheid rekent alleen zones mee waarvan een **voltooide** maaibeurt daadwerkeli
 gegokt. Een onderbroken maaibeurt telt niet.
 
 **Waarom zit de satellietfoto verschoven ten opzichte van mijn zones?**
-Satellietbeelden zitten er meestal een meter of wat naast. Gebruik **🔓 Beeld vastzetten / uitlijnen** om de
+Satellietbeelden zitten er meestal een meter of wat naast. Gebruik **🔓 Luchtfoto ontgrendelen** om de
 *foto* op zijn plaats te slepen — **je zones bewegen nooit**. De uitlijning is één instelling per locatie en
 luchtfotobron, gedeeld door alle maaiers daar, elke browser en de minikaarten van de camera. Met twee of meer
 RTK-basisstations krijgt elk basisstation een eigen uitlijning: **Instellingen → Multiple RTK → Luchtfoto uitlijnen** *(v2.8.0)*.
@@ -138,15 +140,16 @@ kan dit helemaal niet.
 
 **Kan ik een zone hernoemen zonder Bluetooth?**
 Ja, via de cloud, en de Toolkit leest de kaart terug om te bevestigen dat het is toegepast. De nieuwe naam
-verschijnt ook in de officiële app.
+verschijnt ook in de officiële app. Vanaf v2.11.0 kun je op het **[tabblad Afstandsbediening](Remote-Tab-nl)** ook zones verwijderen, samenvoegen en splitsen, en **✏️ Kaart bewerken** maakt nieuwe zones, verboden zones en doorgangen en tekent grenzen opnieuw door de maaier met het livebeeld te besturen — allemaal zonder Bluetooth.
 
 **Ondersteunt het maaien van alleen de rand of alleen de binnenkant?**
 Maaivolgorde biedt **Binnenkant eerst**, **Rand eerst** en **Alleen binnenkant**. Zie
 **[Maai-instellingen](Cutting-Settings-Explained-nl)**.
 
 **Kan ik mijn gegevens exporteren?**
-Ja — RTK-logs exporteer je naar CSV/TXT, het Gebeurtenislogboek heeft **📋 Kopiëren** en **⬇️ Downloaden (.txt)**, en kaartback-ups kun je
-als `.zip` downloaden vanuit een desktopbrowser.
+Ja — RTK-logs exporteer je naar CSV/TXT, het Gebeurtenislogboek heeft **📋 Kopiëren** en **⬇️ Downloaden (.txt)**, en **Instellingen → Back-up
+& herstellen → Instellingen downloaden** slaat elke instelling plus de maaiverf, de versheidsgegevens en de heatmaps op in één
+bestand. Kaartback-ups zijn herstelpunten die in je Lymow-account worden bewaard (**Instellingen → Kaarten**).
 
 ---
 
@@ -162,7 +165,7 @@ Zet **allebei** deze opties AAN: **multicast routing** (meestal LAN → IPTV) en
 Je herkent deze oorzaak eraan dat de **Wi-Fi-camera van de officiële Lymow-app ook niet werkt** — die
 heeft hetzelfde nodig. Details en een voorbeeld dat bewezen werkt: **[Problemen oplossen](Troubleshooting-nl)**.
 
-Sinds v2.1.8 probeert de Toolkit eerst zijn eigen relay ("WiFi via Toolkit": de Toolkit haalt het camerabeeld
+Sinds v2.1.8 probeert de Toolkit eerst zijn eigen relay ("WiFi via de Toolkit": de Toolkit haalt het camerabeeld
 op via je thuisnetwerk en geeft het aan je door), dus ook met een router die multicast blokkeert krijg je
 meestal toch een WiFi-beeld — 4G is pas het laatste redmiddel.
 
@@ -178,11 +181,12 @@ de gegevensmap van de Toolkit op je computer.
 
 **Is de link voor toegang op afstand veilig?**
 Hij maakt je dashboard bereikbaar vanaf het internet, beschermd door je dashboardwachtwoord. Gebruik een sterk,
-uniek wachtwoord, of houd het bij toegang via LAN/VPN. Hij staat uit tenzij je hem inschakelt. Zie
+uniek wachtwoord, of houd het bij toegang via LAN/VPN. Hij staat standaard aan; zet **Toegang onderweg** uit (in de balk bovenaan het
+dashboard) en de link wordt afgesloten, niet alleen verborgen. Zie
 **[Toegang op afstand](Remote-Access-and-Phone-nl)**.
 
-**Waarom markeert Windows Defender de .exe?**
-Een vals alarm door een niet-ondertekend installatieprogramma. Gebruik de **`.msi`**. Details in
+**Waarom markeerde Windows Defender de .exe?**
+Een vals alarm door een niet-ondertekend installatieprogramma. De `.exe` wordt niet meer gepubliceerd — de **`.msi`** is het installatieprogramma voor Windows, en Defender laat die met rust. Details in
 **[Installeren op Windows](Install-Windows-nl)**.
 
 ---

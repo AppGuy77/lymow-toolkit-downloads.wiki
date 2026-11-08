@@ -1,4 +1,4 @@
-🌐 **🇬🇧 English** · [🇳🇱 Nederlands](Remote-Access-and-Phone-nl) · [🇩🇪 Deutsch](Remote-Access-and-Phone-de) · [🇫🇷 Français](Remote-Access-and-Phone-fr) · [🇪🇸 Español](Remote-Access-and-Phone-es) · [🇩🇰 Dansk](Remote-Access-and-Phone-da) · [🇫🇮 Suomi](Remote-Access-and-Phone-fi) · [🇸🇪 Svenska](Remote-Access-and-Phone-sv) · [🇨🇿 Čeština](Remote-Access-and-Phone-cs) · [🇸🇰 Slovenčina](Remote-Access-and-Phone-sk) · [🇭🇺 Magyar](Remote-Access-and-Phone-hu) · [🇪🇪 Eesti](Remote-Access-and-Phone-et) · [🇱🇻 Latviešu](Remote-Access-and-Phone-lv) · [🇱🇹 Lietuvių](Remote-Access-and-Phone-lt) · [🇮🇹 Italiano](Remote-Access-and-Phone-it) · [🇵🇹 Português](Remote-Access-and-Phone-pt)
+🌐 **🇬🇧 English** · [🇳🇱 Nederlands](Remote-Access-and-Phone-nl) · [🇩🇪 Deutsch](Remote-Access-and-Phone-de) · [🇫🇷 Français](Remote-Access-and-Phone-fr) · [🇪🇸 Español](Remote-Access-and-Phone-es) · [🇩🇰 Dansk](Remote-Access-and-Phone-da) · [🇫🇮 Suomi](Remote-Access-and-Phone-fi) · [🇸🇪 Svenska](Remote-Access-and-Phone-sv) · [🇨🇿 Čeština](Remote-Access-and-Phone-cs) · [🇸🇰 Slovenčina](Remote-Access-and-Phone-sk) · [🇭🇺 Magyar](Remote-Access-and-Phone-hu) · [🇪🇪 Eesti](Remote-Access-and-Phone-et) · [🇱🇻 Latviešu](Remote-Access-and-Phone-lv) · [🇱🇹 Lietuvių](Remote-Access-and-Phone-lt) · [🇮🇹 Italiano](Remote-Access-and-Phone-it) · [🇵🇹 Português](Remote-Access-and-Phone-pt) · [🇨🇳 简体中文](Remote-Access-and-Phone-zh) · [🇵🇱 Polski](Remote-Access-and-Phone-pl) · [🇭🇷 Hrvatski](Remote-Access-and-Phone-hr) · [🇸🇮 Slovenščina](Remote-Access-and-Phone-sl) · [🇳🇴 Norsk bokmål](Remote-Access-and-Phone-nb) · [🇲🇾 Bahasa Melayu](Remote-Access-and-Phone-ms) · [🇮🇳 தமிழ்](Remote-Access-and-Phone-ta)
 
 # Remote Access and Your Phone
 
@@ -16,7 +16,7 @@ Find the address of the computer running the toolkit:
 | OS | How |
 |---|---|
 | Windows | `ipconfig` in PowerShell → **IPv4 Address** |
-| macOS |  → System Settings → Wi-Fi → Details |
+| macOS | Apple menu → System Settings → Wi-Fi → Details |
 | Linux | `hostname -I` or `ip addr` |
 | Home Assistant | your Home Assistant machine's IP |
 
@@ -27,7 +27,7 @@ If it won't connect, it's almost always the **firewall** on the host — see
 
 ## Away from home — the permanent link
 
-In **[Settings](Settings-Tab)** → phone and remote access, the toolkit gives you a link that
+In **[Settings](Settings-Tab)** → Phone Access & Notifications, the toolkit gives you a link that
 works from anywhere over the internet.
 
 - **Permanent.** The address **stays the same** after the mower or the toolkit restarts. (In
@@ -42,7 +42,7 @@ works from anywhere over the internet.
 
 Some people would rather the toolkit was reachable **only** from their own network — for example if
 you already use a VPN to get home. There's a switch for that, right next to the **QR** button in the
-bar at the top of the dashboard, labelled **Away access**. It's **on** by default.
+bar at the top of the dashboard, labeled **Away access**. It's **on** by default.
 
 **What "off" actually does.** It doesn't just hide the link — it **shuts the away-from-home tunnel
 down**. The `mower-xxxx.lymowtk.cc` address stops working for everyone, including you, and nothing of
@@ -53,7 +53,7 @@ yours is reachable from the internet. The phone QR then gives your home address
 puts your phone on your home network — the home address just works, with no extra setup.
 
 **You can't switch it off while you're away.** If you're viewing the dashboard *through* the away
-link, the switch is greyed out, so you can't accidentally cut off your own connection. Do it from
+link, the switch is grayed out, so you can't accidentally cut off your own connection. Do it from
 home, or over your VPN.
 
 **Turning it back on works from anywhere** — the away link comes back by itself within a few seconds.

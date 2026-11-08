@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Remote-Tab) · [🇳🇱 Nederlands](Remote-Tab-nl) · [🇩🇪 Deutsch](Remote-Tab-de) · [🇫🇷 Français](Remote-Tab-fr) · [🇪🇸 Español](Remote-Tab-es) · [🇩🇰 Dansk](Remote-Tab-da) · [🇫🇮 Suomi](Remote-Tab-fi) · [🇸🇪 Svenska](Remote-Tab-sv) · [🇨🇿 Čeština](Remote-Tab-cs) · [🇸🇰 Slovenčina](Remote-Tab-sk) · **🇭🇺 Magyar** · [🇪🇪 Eesti](Remote-Tab-et) · [🇱🇻 Latviešu](Remote-Tab-lv) · [🇱🇹 Lietuvių](Remote-Tab-lt) · [🇮🇹 Italiano](Remote-Tab-it) · [🇵🇹 Português](Remote-Tab-pt)
+🌐 [🇬🇧 English](Remote-Tab) · [🇳🇱 Nederlands](Remote-Tab-nl) · [🇩🇪 Deutsch](Remote-Tab-de) · [🇫🇷 Français](Remote-Tab-fr) · [🇪🇸 Español](Remote-Tab-es) · [🇩🇰 Dansk](Remote-Tab-da) · [🇫🇮 Suomi](Remote-Tab-fi) · [🇸🇪 Svenska](Remote-Tab-sv) · [🇨🇿 Čeština](Remote-Tab-cs) · [🇸🇰 Slovenčina](Remote-Tab-sk) · **🇭🇺 Magyar** · [🇪🇪 Eesti](Remote-Tab-et) · [🇱🇻 Latviešu](Remote-Tab-lv) · [🇱🇹 Lietuvių](Remote-Tab-lt) · [🇮🇹 Italiano](Remote-Tab-it) · [🇵🇹 Português](Remote-Tab-pt) · [🇨🇳 简体中文](Remote-Tab-zh) · [🇵🇱 Polski](Remote-Tab-pl) · [🇭🇷 Hrvatski](Remote-Tab-hr) · [🇸🇮 Slovenščina](Remote-Tab-sl) · [🇳🇴 Norsk bokmål](Remote-Tab-nb) · [🇲🇾 Bahasa Melayu](Remote-Tab-ms) · [🇮🇳 தமிழ்](Remote-Tab-ta)
 
 # 📷 Távirányító lap
 
@@ -48,7 +48,7 @@ gombok pedig a késsebességet, a vágóegység magasságát, a haladási sebess
 teljes képernyőn indítja a kamerát**, így telefonon nem kell a kettő között váltogatnia; a **Start** gomb ki-be kapcsolja a kamerát és
 a vezérlőket. A **Kontroller beállítása** (Távirányító → Távirányító beállításai) eszköztípusonként egyszer végigvezeti a lépéseken —
 keresse meg, válassza a fel / le / balra / jobbra irányt, rendelje hozzá a gombokat —, és egy ✓ jelzi, amikor egy eszköztípus be van állítva. Az analóg
-kar arányos; a **D-pad** a Nyílbillentyűk érzékenysége szerint vezet. A képernyőn megjelenő kérdések (például „Bekapcsolja a késeket?”)
+kar arányos; a **D-pad** a Nyílbillentyűk érzékenysége szerint vezet. A képernyőn megjelenő kérdések (például „Bekapcsolja a fűnyíró késeit?”)
 megválaszolhatók a kontrollerről. Csak addig vezet, amíg él a kamerakép, ugyanúgy, mint a joystick. A legtöbb
 Xbox, PlayStation és MFi kontroller beállítás nélkül működik.
 
@@ -79,7 +79,7 @@ végig mobiladatot használ.
 
 **Telefonon koppintson a képre a kamera elindításához** *(v2.7.1)*. Ahelyett, hogy egy gombig kellene görgetnie, koppintson a kamera területére – ahol a **koppintson a kamera indításához** felirat olvasható –, és a kamera magától elindul, és fekvő tájolásban teljes képernyőre vált. A botkormány mindig minden más fölött ül. A pozíció-**minitérkép a képernyőjéhez van méretezve**, egy koppintással bezárul, és a sarokban lévő **térkép** gombbal nyílik újra, így soha nem takarja el a botkormányt vagy a késgombokat.
 
-A **haladási sebesség** rögtön a Távirányító lapon állítható.
+A **Maximális haladási sebesség** rögtön a Távirányító lapon állítható.
 
 > **Megjegyzés a „nyírási sebességről”:** a fűnyíró *nyírási* sebessége a nyírás indításakor állítható be, nem
 > menet közben. Nincs felhőparancs arra, hogy nyírás közben módosuljon a haladási gyorsaság – az
@@ -94,7 +94,7 @@ A **haladási sebesség** rögtön a Távirányító lapon állítható.
   fűnyírót a távirányításból, így a botkormány soha nem vezethet egy fűnyírót egy másik fűnyíró képe alapján.
 - **A vezetés közben eltűnő oldal** (bezárt böngészőlap, lezárt telefon, megszakadt hálózat) nem tudja elküldeni a
   leállítást, ezért a Toolkit küldi el helyette: a fűnyíró egy másodpercen belül megáll, az eseménynapló pedig ezt írja:
-  **Távirányítás: a fűnyíró leállítva — az azt vezető oldal elhallgatott**.
+  **🛑 Távirányítás: a fűnyíró leállt** (… az irányító oldal vezetés közben elhallgatott).
 - **A távirányításban hagyott fűnyíró**, amelyet a Toolkit hagyott ott — a kések kikapcsolva, senki nem vezeti és nem
   nézi a kameraképét —, körülbelül egy perc múlva kikerül belőle; a futó nyírás szünetel, sosem szakad meg. A hivatalos
   alkalmazásból indított távirányításhoz a Toolkit soha nem nyúl. Bekapcsolt **Kamera bekapcsolva tartása** mellett
@@ -121,7 +121,7 @@ A kamera akkor is közvetít, ha a fűnyíró az otthoni **Wi-Fi**-n van, és ak
   kapcsolatot ilyenkor is megpróbálja. A **Beállítások → Kamera — jelszintek** rész minden fűnyíró hálózatát
   mutatja: a Wi-Fi-t, amelyhez csatlakozott, a címét, és hogy válaszol-e.
 - Az állapot **mindig megmutatja, éppen melyiken van**, így tudja, mikor költ mobiladatot. Telefonon ez rövid – **🛜** a Wi-Fi-hez, **4G** a mobilhálózathoz –, nem pedig egy hosszú sor, amely korábban lefutott a képernyő széléről *(v2.7.1)*.
-- **Otthonról távol, vagy ha a közvetlen kapcsolat nem jön létre, a kép „a Toolkiten keresztül” érkezik**
+- **Otthonról távol, vagy ha a közvetlen kapcsolat nem jön létre, a kép „WiFi a Toolkiten keresztül” érkezik**
   (v2.1.8): a Toolkit lekéri a fűnyíró kameráját az otthoni hálózaton, és a saját bejelentkezett kapcsolatán
   továbbítja Önnek — az otthonon kívüli hivatkozáson, a Home Assistanton és a Nabu Casa szolgáltatáson keresztül. Ha a relé
   nem tud képet mutatni, az állapot pontosan megmondja, miért.
@@ -133,7 +133,7 @@ A kamera akkor is közvetít, ha a fűnyíró az otthoni **Wi-Fi**-n van, és ak
   gyors, majd átvált a fűnyíró saját **közvetlen Wi-Fi-kapcsolatára**, amint az létrejön — ugyanakkora késéssel, soha nem a
   felhőn keresztül. Ha a közvetlen kapcsolat nem jön létre, a kép marad, ahogy volt, az **Eseménynapló** megmondja, miért, és
   azon a böngészőn 30 percig nem próbálkozik újra.
-- A **Kamerakapcsolat** vezérlővel (**Auto / Wi-Fi / 4G**) kikényszerítheti. Hagyja **Auto** állásban,
+- A **Kamerakapcsolat** vezérlővel (**Auto / WiFi / 4G**) kikényszerítheti. Hagyja **Auto** állásban,
   vagy válassza a **4G**-t, ha a fűnyírója mindig csak mobilhálózaton fut. Mindkét kameranézetben, teljes
   képernyőn és a rács minden kameráján ott van — fűnyírónként egy beállítás, a szerveren mentve, így minden
   eszközön ugyanaz, amelyről bejelentkezik, és mindig a legutóbbi választásához tér vissza. A soha be nem
@@ -171,7 +171,7 @@ A kamera akkor is közvetít, ha a fűnyíró az otthoni **Wi-Fi**-n van, és ak
   **[Hibaelhárítás](Troubleshooting-hu)** oldalt.
 - A fűnyírónak **ébren** kell lennie. Ha egy kamera azt jelzi, hogy „indítás…”, de sosem jön kép, az legtöbbször azt jelenti, hogy a fűnyíró alszik, vagy a töltőn áll kikapcsolt kamerával – ébressze fel, és próbálja meg a fűnyíróval a töltőn kívül.
 - A 4G-s indulást figyeljük: ha nem érkezik videó, egyszer **automatikusan** újrapróbálja, majd egyértelműen közli, hogy nem tudott elindulni, ahelyett hogy a végtelenségig pörögne.
-- Egy menet közben megszakadó adás **„kapcsolat megszakadt”** üzenetet ír ki, ahelyett hogy úgy tűnne, mintha még mindig indulna.
+- Egy menet közben megszakadó adás a **„Kapcsolat megszakadt · várakozás…”** üzenetet írja ki, ahelyett hogy úgy tűnne, mintha még mindig indulna.
 
 Bővebben a **[Hibaelhárítás](Troubleshooting-hu)** oldalon.
 
@@ -206,7 +206,7 @@ Igény szerint forgassa meg a késeket egy választott sebességen – **Eco, No
 
 **A késsebesség egy szint, nem RPM-érték.** A fűnyíró négy szintet fogad el – Eco, Normál, Erős, Turbo –, ezért a Toolkit neveket mutat kitalált RPM-értékek helyett. (A *mért* RPM, amelyen a kés valóban forog, a **[Részletes adatok](Advanced-Data-Tab-hu)** diagnosztikában látható.)
 
-**A késsebesség négy gomb** — Eco, Normál, Erős, Turbo. Válasszon egyet, majd nyomja meg az **Alkalmaz** gombot.
+**A késsebesség négy gomb** — Eco, Normál, Erős, Turbo. Válasszon egyet, majd nyomja meg a **Beállítások alkalmazása** gombot.
 
 **Amit lát, azt csinálják a kések.** Amíg a kések forognak, a világító gomb az a sebesség, amellyel
 ténylegesen futnak, nem az, amelyet kiválasztott — a Turbo megnyomása az Alkalmaz megnyomása nélkül nem
@@ -218,12 +218,12 @@ vezérléssel forognak, ott a Toolkit **leállítja őket**, ahelyett hogy egy i
 A kézi vezetés már nem jelenti a kép elhagyását. Ennek a lapnak a teljes képernyős nézetében a következőket kapja:
 
 - **Késsebesség-gombok** – Eco, Normál, Erős, Turbo és **Ki**. A **v2.7.1**-től ezek egy szoros sort alkotnak, **közvetlenül az állapotsor alatt középre igazítva**, így többé nem takarják el a sarokban lévő térkép gombot. Ha a kések már forognak, egy sebességre koppintva azonnal módosul. Ha ki vannak kapcsolva, egyre koppintva **elindulnak**, ezért előbb rákérdez, és továbbra is szükség van az élő kamerára.
-- **Haladási sebesség** és **vágásmagasság** alul. A haladási sebesség azonnal érvénybe lép (a fűnyíróhoz semmi nem kerül elküldésre, amíg ténylegesen nem kormányoz); a vágásmagasság akkor kerül elküldésre, amikor elengedi a csúszkát.
-- **Feladatgombok** — **Folytatás / Szünet**, **Töltőállomás** és **Feladat megszakítása** —, így megállíthatja, töltőre küldheti vagy folytathatja a fűnyírót a videó elhagyása nélkül. Ha a fűnyíró hiba miatt megállt, egy szalag megmondja, miért, és a Töltőállomás gomb **⚠ Hiba törlése** gombbá válik. Ugyanezek a gombok az Áttekintés lap felugró kameráján is megtalálhatók, amely már nem csak megtekintésre való.
+- **Vezetés** (haladási sebesség) és **Vágóegység** (vágásmagasság) alul. A haladási sebesség azonnal érvénybe lép (a fűnyíróhoz semmi nem kerül elküldésre, amíg ténylegesen nem kormányoz); a vágásmagasság akkor kerül elküldésre, amikor elengedi a csúszkát.
+- **Feladatgombok** — **Nyírás indítása / Szünet / Folytatás**, **Dokkolás** és **Feladat megszakítása** —, így megállíthatja, töltőre küldheti vagy folytathatja a fűnyírót a videó elhagyása nélkül. Ha a fűnyíró hiba miatt megállt, egy szalag megmondja, miért, és a Dokkolás gomb **⚠ Hiba törlése** gombbá válik. Ugyanezek a gombok az Áttekintés lap felugró kameráján is megtalálhatók, amely már nem csak megtekintésre való.
 
 **A távirányítás Ön helyett törli a hibát.** A hiba miatt megállt fűnyíró nem indul el a botkormány mozgatására, amíg a hibát nem törli. A **v1.53.0** verziótól a kamera megnyitása a fűnyíró kézi vezetéséhez automatikusan törli a hibát, amely megállította, így azonnal elindul, amint kormányoz — üzenetet kap arról, hogy ez megtörtént.
 
-A **v1.50.2-től** a vágásmagasság-csúszka **követi a fűnyíró állapotát** – azt a nyírási, átjáró- vagy dokkolt magasságot mutatja, amelyet a fűnyíró ténylegesen használ, és a fűnyírón beállításra kerül, amikor a távoli kamera elindul. Egy opcionális **Távirányító-beállítások megjegyzése** kapcsoló ehelyett az itt utoljára alkalmazott magasságot használja. A vágóegység soha nem mozdul, amíg egy nyírás aktívan fut.
+A **v1.50.2-től** a vágásmagasság-csúszka **követi a fűnyíró állapotát** – azt a nyírási, átjáró- vagy dokkolt magasságot mutatja, amelyet a fűnyíró ténylegesen használ, és a fűnyírón beállításra kerül, amikor a távoli kamera elindul. Egy opcionális **Beállításaim mentése** kapcsoló ehelyett az itt utoljára alkalmazott magasságot használja. A vágóegység soha nem mozdul, amíg egy nyírás aktívan fut.
 
 A **Ki** leállítja a késeket, és kilép a távirányításból – a kamera tovább közvetít, és a botkormány élő marad, így azt megmozdítva azonnal visszatér az irányításba.
 
@@ -283,7 +283,10 @@ egy rögzítés nyitva van, a Távirányító beállításai bejegyzése **Szerk
 
 A hivatalos alkalmazásban is megvan, tehát ezek valódi fűnyíró-beállítások:
 
-- **4G / mobilhálózati tartalék kapcsolat** – kapcsolja be vagy ki a fűnyíró mobilhálózati kapcsolatát.
+- **Hálózati prioritás** — a **Beállítások → Kapcsolat** részben (4G be/ki kapcsoló nincs): **WiFi előnyben** — a
+  fűnyíró WiFi-t használ, amikor elérhető, és magától átvált 4G-re, ha a WiFi kiesik — vagy **4G előnyben** — mindig
+  mobiladatot használ, amikor a 4G elérhető, és ez mobiladat-díjakkal járhat. Ugyanaz a beállítás, mint a hivatalos
+  alkalmazás Beállítások → Hálózat → Hálózati prioritás menüpontja. Hogy a *kamera* melyik kapcsolatot használja, azt a fenti **Kamerakapcsolat** választás dönti el.
 - **Lámpa** — a kamerán lévő kerek 💡 gomb be- vagy kikapcsolja a lámpákat. Azt mutatja, amit
   **maga a fűnyíró** jelent: a koppintása addig marad érvényben, amíg a fűnyíró saját későbbi jelentése meg nem
   erősíti, és ha a fűnyíró eldobja a parancsot, a Toolkit legfeljebb háromszor újraküldi, mielőtt a fűnyíró

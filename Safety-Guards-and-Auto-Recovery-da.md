@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Safety-Guards-and-Auto-Recovery) · [🇳🇱 Nederlands](Safety-Guards-and-Auto-Recovery-nl) · [🇩🇪 Deutsch](Safety-Guards-and-Auto-Recovery-de) · [🇫🇷 Français](Safety-Guards-and-Auto-Recovery-fr) · [🇪🇸 Español](Safety-Guards-and-Auto-Recovery-es) · **🇩🇰 Dansk** · [🇫🇮 Suomi](Safety-Guards-and-Auto-Recovery-fi) · [🇸🇪 Svenska](Safety-Guards-and-Auto-Recovery-sv) · [🇨🇿 Čeština](Safety-Guards-and-Auto-Recovery-cs) · [🇸🇰 Slovenčina](Safety-Guards-and-Auto-Recovery-sk) · [🇭🇺 Magyar](Safety-Guards-and-Auto-Recovery-hu) · [🇪🇪 Eesti](Safety-Guards-and-Auto-Recovery-et) · [🇱🇻 Latviešu](Safety-Guards-and-Auto-Recovery-lv) · [🇱🇹 Lietuvių](Safety-Guards-and-Auto-Recovery-lt) · [🇮🇹 Italiano](Safety-Guards-and-Auto-Recovery-it) · [🇵🇹 Português](Safety-Guards-and-Auto-Recovery-pt)
+🌐 [🇬🇧 English](Safety-Guards-and-Auto-Recovery) · [🇳🇱 Nederlands](Safety-Guards-and-Auto-Recovery-nl) · [🇩🇪 Deutsch](Safety-Guards-and-Auto-Recovery-de) · [🇫🇷 Français](Safety-Guards-and-Auto-Recovery-fr) · [🇪🇸 Español](Safety-Guards-and-Auto-Recovery-es) · **🇩🇰 Dansk** · [🇫🇮 Suomi](Safety-Guards-and-Auto-Recovery-fi) · [🇸🇪 Svenska](Safety-Guards-and-Auto-Recovery-sv) · [🇨🇿 Čeština](Safety-Guards-and-Auto-Recovery-cs) · [🇸🇰 Slovenčina](Safety-Guards-and-Auto-Recovery-sk) · [🇭🇺 Magyar](Safety-Guards-and-Auto-Recovery-hu) · [🇪🇪 Eesti](Safety-Guards-and-Auto-Recovery-et) · [🇱🇻 Latviešu](Safety-Guards-and-Auto-Recovery-lv) · [🇱🇹 Lietuvių](Safety-Guards-and-Auto-Recovery-lt) · [🇮🇹 Italiano](Safety-Guards-and-Auto-Recovery-it) · [🇵🇹 Português](Safety-Guards-and-Auto-Recovery-pt) · [🇨🇳 简体中文](Safety-Guards-and-Auto-Recovery-zh) · [🇵🇱 Polski](Safety-Guards-and-Auto-Recovery-pl) · [🇭🇷 Hrvatski](Safety-Guards-and-Auto-Recovery-hr) · [🇸🇮 Slovenščina](Safety-Guards-and-Auto-Recovery-sl) · [🇳🇴 Norsk bokmål](Safety-Guards-and-Auto-Recovery-nb) · [🇲🇾 Bahasa Melayu](Safety-Guards-and-Auto-Recovery-ms) · [🇮🇳 தமிழ்](Safety-Guards-and-Auto-Recovery-ta)
 
 # Sikkerhedsvagter og automatisk genopretning
 
@@ -27,7 +27,7 @@ disse indstillinger; slået fra vælger du de plæneklippere, du ændrer, på en
 *(v1.46)* Under **Indstillinger → Advarsler og fejl** er de fejl og advarsler, plæneklipperen kan melde,
 grupperet efter den del af maskinen, de kommer fra — **Kniv og klipning, Drev og hjul, Fastkørsel, hjulspin og
 forhindringer, Ladestation, opladning og batteri, Navigation og rute, RTK og positionering, Sensorer og kamera, Interne og
-ukendte stop**, og en låst gruppe **Sikkerhedskritisk (genstartes aldrig)**.
+ukendte stop**, **Andre fejl** (alle øvrige koder, plæneklipperen kan melde) og en låst gruppe **Sikkerhedskritisk (genstartes aldrig)**.
 Åbn en kategori for at se, hvad hver fejl betyder, og vælg to ting: om Toolkit genstarter
 klipningen for den, og **hvor mange gange**.
 
@@ -40,10 +40,10 @@ plæneklipperen opfører sig, uden at Toolkit er installeret.
 
 ### Slået til som standard
 
-Hver fejl, som Toolkit kan navngive, genstarter som standard — slå dem **fra**, du hellere selv vil
-kigge på. Seks rækker starter som **fra**: **Stoppet, ingen fejlkode rapporteret**, **En kode, som Toolkittet ikke
-genkender** *(v2.8.0)*, **Overstrøm i kniv (#78)**, **Initialisering mislykkedes gentagne gange (#85)**, **Kniv
-sidder fast i tæt græs (#89)** og **Kniv overophedet (#90)**.
+De fleste fejl genstarter som standard — slå dem **fra**, du hellere selv vil
+kigge på. Disse starter som **fra**: **Stoppet, ingen fejlkode rapporteret**, **En kode, som Toolkittet ikke
+genkender** *(v2.8.0)*, **Overstrøm i kniv (E#78)**, **Initialisering mislykkedes gentagne gange (E#85)**, **Kniv
+sidder fast i tæt græs (E#89)**, **Kniv overophedet (E#90)** og de koder, Toolkittet først navngav i v2.8.6 — batteri-, opdaterings-, WiFi-, Bluetooth-, kort-, kanal- og sensorfejl under **Andre fejl** — som fortsat opfører sig som en ukendt kode (så de kun genstartes, hvis du havde slået **En kode, som Toolkittet ikke genkender** til). Hver række viser, om den er slået til.
 
 **En kode, som Toolkittet ikke genkender** dækker enhver fejlkode, det ikke har et navn til. Ingen kan sige, om
 en genstart på sådan en kode er sikker — to af dem viste sig at betyde „uden for kortet“ og kørte en plæneklipper ind i en
@@ -87,16 +87,16 @@ blev overført.
 | Før | Nu |
 |---|---|
 | Medtag knivadvarsler i overvågning | Rækkerne W#11 / W#12 / W#13 / W#32 under **Kniv og klipning** |
-| Ryd kofangerblokering automatisk (E44) + Maks. antal E44-rydningsforsøg | Rækken **Kofanger blokeret (#44)** under Forhindringer og kofanger |
+| Ryd kofangerblokering automatisk (E44) + Maks. antal E44-rydningsforsøg | Rækken **Kofanger blokeret (E#44)** under Forhindringer og kofanger |
 | Maks. antal genstartsforsøg (ét loft for alt) | Hver fejls eget antal |
-| Ved lavt batteri (#31): kør til ladestationen | Rækken **Lavt batteri (#31)** — den kører tilbage for at lade, så den har intet antal forsøg |
+| Ved lavt batteri (#31): kør til ladestationen | Rækken **Lavt batteri (E#31)** — den kører tilbage for at lade, så den har intet antal forsøg |
 
-**Motor overophedet (#2)** og **Kniv overophedet (W#11)** blev prøvet igen ligesom alt andet før
-v1.46 og venter nu på dig, medmindre du slår dem til.
+**Motor overophedet (E#2)** og **Kniv overophedet (W#11)** ventede på dig fra v1.46; siden v1.55.0 genstarter de som standard
+ligesom de andre navngivne fejl — slå deres rækker fra, hvis du hellere selv vil tjekke dem.
 
 ### RTK-fejlgenopretning
 
-Firmwarens egne RTK- og positionerings-**fejl** er nu almindelige rækker i fejllisten, under **RTK & positionering**, genstartet medmindre du udelukker dem — der er ikke længere en separat kontakt på Kort-fanen. Det særlige ved dem er uændret: et dårligt fix er en **tilstand, ikke en hændelse**, så at rydde et mens fixet stadig er dårligt får det bare til at dukke op igen. Toolkit venter derfor på, at fixet kommer tilbage og **bliver**, før hvert forsøg, og et tilbageholdt forsøg koster ingenting. Det er noget andet end præcisions- og forbindelsesvagterne nedenfor — de holder øje med den målte kvalitet og venter på, at den **retter sig**, uden at tælle.
+Firmwarens egne RTK- og positionerings-**fejl** er nu almindelige rækker i fejllisten, under **RTK og positionering**, genstartet medmindre du udelukker dem — der er ikke længere en separat kontakt på Kort-fanen *(v1.55.0)*. Det særlige ved dem er uændret: et dårligt fix er en **tilstand, ikke en hændelse**, så at rydde et mens fixet stadig er dårligt får det bare til at dukke op igen. Toolkit venter derfor på, at fixet kommer tilbage og **bliver**, før hvert forsøg, og et tilbageholdt forsøg koster ingenting. Det er noget andet end præcisions- og forbindelsesvagterne nedenfor — de holder øje med den målte kvalitet og venter på, at den **retter sig**, uden at tælle.
 
 ## 🛟 Hæv klippedækket for at komme fri
 
@@ -131,10 +131,10 @@ Den sætter plæneklipperen på pause og genopretter med de samme indstillinger 
 
 Det er den, der redder en knivmotor fra at koge sig selv i vådt, tykt græs.
 
-## Kofangerblokering (fejl 44 / „E44“)
+## Kofanger blokeret (E#44)
 
-Den mest almindelige **falske alarm** på disse maskiner. Når den er slået til, **rydder Toolkit den og
-genoptager**, med nyt forsøg hvert par sekunder — du bestemmer hvor mange forsøg, eller ubegrænset.
+Den mest almindelige **falske alarm** på disse maskiner. Dens række er **Kofanger blokeret (E#44)** under **Fastkørsel, hjulspin og forhindringer → Forhindringer og kofanger**, slået til som standard: Toolkit **rydder den og
+genoptager**, op til rækkens antal forsøg (1–100; tomt felt bruger det globale **Forsøg**).
 
 Siden v1.45.0 venter den først **Vent før genstart (sekunder)** ud, ligesom alle andre fejl. Den
 plejede at rydde med det samme, uanset hvad du havde sat der, hvilket fik indstillingen til at se defekt ud.
@@ -158,9 +158,9 @@ hvad plæneklipperen rapporterer.
 
 Værnet virker af sig selv: intet i Indstillinger behøver at være slået til. Du vælger udløserne:
 
-- en **„dårligere end“-præcisions**skyder
-- **pause ved Float**-fix (plæneklipperens Float-måling, cirka 40 cm)
-- **pause ved Intet fix** (slet intet satellitfix, eller kun almindelig GPS med meters præcision). Bedømt ud fra to målinger: robottens positioneringsflag og RTK-modtagerens egen status, som overvågningen spørger om med få sekunders mellemrum — en frisk Fast- eller Float-måling fra modtageren tæller som fix, fordi flaget alene viser Kun GPS i 5 til 30 sekunder efter hver afgang fra ladestationen, mens modtageren bliver på Fast med centimeterpræcision (v2.2.2)
+- en skyder **Sæt på pause, hvis præcisionen er dårligere end**
+- **Sæt også på pause ved Float-fix** (plæneklipperens Float-måling, cirka 40 cm)
+- **Sæt også på pause ved intet fix** (slet intet satellitfix, eller kun almindelig GPS med meters præcision). Bedømt ud fra to målinger: plæneklipperens positioneringsflag og RTK-modtagerens egen status, som overvågningen spørger om med få sekunders mellemrum — en frisk Fast- eller Float-måling fra modtageren tæller som fix, fordi flaget alene viser Kun GPS i 5 til 30 sekunder efter hver afgang fra ladestationen, mens modtageren bliver på Fast med centimeterpræcision (v2.2.2)
 
 De to ekstra regler er nedtonede, indtil selve værnet er slået til — en indstilling kan aldrig slås til uden den
 kontakt, den kræver, og et tryk på en nedtonet indstilling nævner den kontakt. Vinduet viser live, hvad værnet ser og
@@ -190,11 +190,11 @@ og det er et andet problem end et dårligt satellitfix — og derfor er det en a
 - Den vil bevidst **ikke køre til ladestationen automatisk**, fordi det også kræver forbindelsen at dokke.
 - Valgfrit: *sæt også på pause, når forbindelsen kun er svag*, ikke kun helt væk.
 - **Per zone og per kanal:** LoRa-dødzoner følger terrænet, og i mange af dem klarer plæneklipperen sig
-  fint på sit kamera — så hver zone eller kanal kan sættes til **pause som normalt**, **kun ved
-  et fuldt bortfald** (ignorér en svag forbindelse der) eller **aldrig pause her**. Strengest vinder, hvor de
+  fint på sit kamera — så hver zone eller kanal kan beholde din globale indstilling (ingen tilsidesættelse, standard) eller sættes til **Kun ved
+  fuldt udfald (ignorer svagt)** eller **Sæt aldrig på pause her**. Strengest vinder, hvor de
   overlapper, og en per-zone-indstilling kan aldrig være andet end løsere end din globale.
 - **Spring over nær ladestationen:** en ladestation i en garage eller lade er en permanent dødzone; du kan bede
-  vagten om at lade plæneklipperen være inden for en fastsat afstand af den, så den holder op med at strande netop det
+  vagten om at lade plæneklipperen være inden for en fastsat afstand af den (op til 15 m), så den holder op med at strande netop det
   ene sted, den skal kunne køre ud fra.
 
 Begge sættes i kortets 📡 **Forbindelsesvarmekort ⚙️** — se
@@ -214,7 +214,7 @@ et sted i haven.
 ## 🏠 Plæneklipperens egen „kør til ladestationen ved en fejl“
 
 Din plæneklipper har sin **egen** indstilling, der sender den hjem i det øjeblik, den rammer en hvilken som helst fejl. Det er den samme
-indstilling som i den officielle Lymow-app, og Toolkit viser og sætter den nu (**Indstillinger → Sikkerhed**),
+indstilling som i den officielle Lymow-app, og Toolkit viser og sætter den nu (**Indstillinger → Advarsler og fejl**),
 så de to aldrig kan være uenige.
 
 **Den tilsidesætter automatisk genoptagelse og vinder altid.** Plæneklipperen handler inden for sekunder efter en fejl, mens
@@ -235,7 +235,7 @@ Uanset hvad registrerer Toolkit overdragelsen i hændelsesloggen.
 **Om den så sender plæneklipperen ud igen, er din beslutning, ikke Toolkits.** Fra v1.46.2 genoptages en
 ufærdig klipning først efter opladning, når **Genoplad og genoptag** er slået til
 (**Indstillinger → Genoplad og genoptag**, gemt på plæneklipperen) — den kører ud ved **dit** „Genoptag efter
-opladning til“-niveau, og fra v2.7.4 kun inden for plæneklipperens Starttidspunkt til Sluttidspunkt, ligesom plæneklipperen selv.
+opladning til“-niveau, og med **Forstyr ikke** slået til kun inden for plæneklipperens Starttidspunkt til Sluttidspunkt, ligesom plæneklipperen selv.
 Med den indstilling slået fra bliver klipningen parkeret, indtil du selv genoptager den.
 
 **At sende til ladestationen er en instruktion.** Hvis du sender plæneklipperen hjem med Ladestation-knappen, bliver den hjemme selv
@@ -245,15 +245,15 @@ ud igen. Når et andet Toolkit eller en anden app bliver ved med at bruge den sa
 sig selv, før det ophører (et banner siger det). Før v1.46.2 kunne Toolkit selv bringe den ud igen, når den havde ladet op — også
 når du bevidst havde sendt den til ladestationen for at få den ud af regnen.
 
-## 📡 Svagt RTK-signal (#15)
+## 📡 Svagt RTK-signal (E#15)
 
 Svagt RTK-signal er en **tilstand, ikke en engangshændelse**. At rydde fejlen, mens signalet stadig er
 svagt, rejser den bare igen, så fra v1.46.2 **venter genopretningen på, at fixet kommer tilbage og bliver
 tilbage**, før den rydder. Forsøg, der holdes tilbage under ventetiden, **tæller ikke mod din forsøgsgrænse**, så en
 plæneklipper, der mister sit fix under et træ i et par minutter, ikke afskrives efter tre forsøg.
 
-Dens kontakt og antal forsøg findes sammen med de andre RTK-kontroller, i **Præcisionsvarmekort** på Kortet — ikke
-i listen Advarsler og fejl.
+Siden v1.55.0 er dens kontakt og antal forsøg en almindelig række, **Svagt RTK-signal (E#15)**, under **RTK og positionering**
+i **Indstillinger → Advarsler og fejl**.
 
 ## 🚫 Annuller klipninger, Toolkittet ikke startede *(v2.8.1)*
 
@@ -295,12 +295,12 @@ Toolkit kl. 3 om natten?“ er et spørgsmål, du faktisk kan besvare næste mor
 
 | Vagt | Foreslået |
 |---|---|
-| Automatisk rydning af kofangerblokering (E44) | **Til** — det er næsten altid en falsk alarm |
+| Rækken **Kofanger blokeret (E#44)** | **Til** (standard) — det er næsten altid en falsk alarm |
 | Fejl-genstarter | Alt genstartes nu som standard — slå de fejl **fra**, du hellere selv vil se på, og hold de globale **Forsøg** beskedne (en håndfuld, ikke snesevis) |
-| Knivmodstand | **Til** |
+| Knivmodstand (**Stop plæneklipperen, når en fejl opstår midt i klipningen** / **…når den møder modstand**) | **Til** |
 | RTK-præcisionsvagt | **Til**, løs globalt, streng på zoner nær veje eller afsatser |
 | RTK-forbindelsesvagt | **Til**, hvis du nogensinde har oplevet, at plæneklipperen gik offline midt i en klipning — undtag så de bestemte dødzoner, du har bekræftet på forbindelsesvarmekortet |
-| Lavt batteri → ladestation | **Til** |
+| Rækken **Lavt batteri (E#31)** — kør til ladestationen | **Til** |
 | Hæv klippedækket for at komme fri | **Til**, hvis du klipper højt eller ujævnt terræn — 2 forsøg, 90 s tilbagevenden |
 
 Start konservativt, og kig så på **Hændelsesloggen** efter en uge. Hvis en vagt sætter på pause

@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Cutting-Settings-Explained) · [🇳🇱 Nederlands](Cutting-Settings-Explained-nl) · [🇩🇪 Deutsch](Cutting-Settings-Explained-de) · [🇫🇷 Français](Cutting-Settings-Explained-fr) · **🇪🇸 Español** · [🇩🇰 Dansk](Cutting-Settings-Explained-da) · [🇫🇮 Suomi](Cutting-Settings-Explained-fi) · [🇸🇪 Svenska](Cutting-Settings-Explained-sv) · [🇨🇿 Čeština](Cutting-Settings-Explained-cs) · [🇸🇰 Slovenčina](Cutting-Settings-Explained-sk) · [🇭🇺 Magyar](Cutting-Settings-Explained-hu) · [🇪🇪 Eesti](Cutting-Settings-Explained-et) · [🇱🇻 Latviešu](Cutting-Settings-Explained-lv) · [🇱🇹 Lietuvių](Cutting-Settings-Explained-lt) · [🇮🇹 Italiano](Cutting-Settings-Explained-it) · [🇵🇹 Português](Cutting-Settings-Explained-pt)
+🌐 [🇬🇧 English](Cutting-Settings-Explained) · [🇳🇱 Nederlands](Cutting-Settings-Explained-nl) · [🇩🇪 Deutsch](Cutting-Settings-Explained-de) · [🇫🇷 Français](Cutting-Settings-Explained-fr) · **🇪🇸 Español** · [🇩🇰 Dansk](Cutting-Settings-Explained-da) · [🇫🇮 Suomi](Cutting-Settings-Explained-fi) · [🇸🇪 Svenska](Cutting-Settings-Explained-sv) · [🇨🇿 Čeština](Cutting-Settings-Explained-cs) · [🇸🇰 Slovenčina](Cutting-Settings-Explained-sk) · [🇭🇺 Magyar](Cutting-Settings-Explained-hu) · [🇪🇪 Eesti](Cutting-Settings-Explained-et) · [🇱🇻 Latviešu](Cutting-Settings-Explained-lv) · [🇱🇹 Lietuvių](Cutting-Settings-Explained-lt) · [🇮🇹 Italiano](Cutting-Settings-Explained-it) · [🇵🇹 Português](Cutting-Settings-Explained-pt) · [🇨🇳 简体中文](Cutting-Settings-Explained-zh) · [🇵🇱 Polski](Cutting-Settings-Explained-pl) · [🇭🇷 Hrvatski](Cutting-Settings-Explained-hr) · [🇸🇮 Slovenščina](Cutting-Settings-Explained-sl) · [🇳🇴 Norsk bokmål](Cutting-Settings-Explained-nb) · [🇲🇾 Bahasa Melayu](Cutting-Settings-Explained-ms) · [🇮🇳 தமிழ்](Cutting-Settings-Explained-ta)
 
 # Los ajustes de corte explicados
 
@@ -40,11 +40,11 @@ cambies ese ajuste). **↺ Usar global** devuelve un ajuste de las zonas selecci
 **Guardar pregunta una sola cosa** *(v2.10.3)*: con zonas seleccionadas — **Zonas seleccionadas** (solo esas zonas reciben los ajustes) o
 **Todas las zonas** (todas las zonas reciben los ajustes que cambiaste, incluida una zona que tenía su propio valor para alguno de ellos; sus
 otros ajustes propios se quedan). Con nada seleccionado, Guardar va a todas las zonas sin preguntar. Solo se escriben los ajustes
-que cambiaste, y la respuesta del cortacésped se lee de vuelta.
+que cambiaste, y la respuesta del robot se lee de vuelta.
 
-**Lo que cambias se queda como lo pusiste** *(v2.12.1)*: el panel se actualiza a menudo —un informe nuevo del cortacésped, una nueva
-selección— y nunca pinta encima de un control que estés editando; los demás controles siguen al cortacésped. Solo Guardar,
-o recargar la página, suelta tu edición. Un guardado en **Todas las zonas** se confirma con el cortacésped zona por zona, y el panel
+**Lo que cambias se queda como lo pusiste** *(v2.12.1)*: el panel se actualiza a menudo —un informe nuevo del robot, una nueva
+selección— y nunca pinta encima de un control que estés editando; los demás controles siguen al robot. Solo Guardar,
+o recargar la página, suelta tu edición. Un guardado en **Todas las zonas** se confirma con el robot zona por zona, y el panel
 muestra el nuevo valor de inmediato.
 
 **Cortar con cambios sin guardar** *(v2.10.3)* pregunta **Cortar con los cambios** (solo este corte — tus ajustes guardados
@@ -64,8 +64,8 @@ en el robot, así que la ejecución no tiene que dividirse.
 Los ajustes por zona se ✅ **guardan en el robot**: separación entre pasadas, patrón, ángulo de corte cruzado, orden
 de corte, vueltas y sentido del perímetro, vueltas de zonas prohibidas, detección de obstáculos, seguimiento del borde, descarga
 exterior, altura de corte, velocidad de corte y velocidad de cuchillas se guardan todos en la zona que seleccionaste. Las zonas que
-no has personalizado siguen tus ajustes globales y cambian con ellos. El **Escaneo de configuración del mapa**
-(Ajustes → Avanzado) lista, para cada zona, lo que guarda por su cuenta y con qué cortará.
+no has personalizado siguen tus ajustes globales y cambian con ellos. **Escanear configuración del mapa (separación entre pasadas, etc.)**
+(Datos avanzados → Escaneo de campos del firmware) lista, para cada zona, lo que guarda por su cuenta y con qué cortará.
 
 ---
 
@@ -81,8 +81,8 @@ tu siguiente corte.
 | **Separación entre pasadas** | **25 / 30 / 35 cm** — los valores que acepta el robot. |
 | **Velocidad de las cuchillas** | **Eco · Estándar · Potencia · Turbo**, mostrada como cuatro botones con tu ajuste resaltado *(v1.47.1)* — ver más abajo. |
 
-**Tránsito por pasillos** está al final del panel, bajo su propio encabezado: **altura del plato en pasillos**,
-**detección de obstáculos en pasillos** (por defecto **Inteligente**) y **subir las ruedas omni**. Estos configuran
+**Tránsito por pasillos** está al final del panel, bajo su propio encabezado: **Altura del plato en pasillos**,
+**Detección de obstáculos en pasillos** (por defecto **Inteligente**) y **Subir las ruedas omni en los pasillos**. Estos configuran
 los propios pasillos, así que son para toda la máquina: se aplican tengas o no zonas seleccionadas. Los
 guarda el Toolkit y se **vuelven a aplicar al inicio de cada corte**, así que no pueden revertir sin más
 a los valores de fábrica del robot.
@@ -120,16 +120,16 @@ Se escriben en el propio mapa, del mismo modo cuidadoso que lo hace la aplicaci�
 | **Ángulo de corte** | **Optimizado**, o un ángulo fijo de 0–180° — también con el corte cruzado activado (v2.12.0) |
 | **Ángulo de corte cruzado** | El ángulo de cruce que usa el Damero, relativo a la primera pasada |
 | **Color de pintado del corte cruzado** | El color con el que el mapa pinta el barrido de cruce (v1.47) |
-| **Transparencia del corte cruzado** | Cómo de transparente es ese color, para que puedas comparar los dos barridos (v1.47) |
+| **Opacidad de la pintura** | Cómo de transparente es ese color (20–100%), para que puedas comparar los dos barridos (v1.47) |
 | **Separación entre pasadas** | **25 / 30 / 35 cm** (los valores que acepta el robot) |
 | **Orden de corte** | **Interior primero**, **Perímetro primero** o **Solo interior** |
 | **Vueltas perimetrales** | Cuántas vueltas de borde |
 | **Sentido del perímetro** | **Horario**, **Antihorario** o **Aleatorio** |
 | **Vueltas al borde de zonas prohibidas** | Vueltas alrededor de las zonas prohibidas |
-| **Evitar obstáculos** | Activado/desactivado |
-| **Detección de obstáculos en el perímetro** | Activado/desactivado |
-| **Seguimiento del borde** | **Precisa** o **Desplazamiento** |
-| **Descarga exterior** | Activado/desactivado |
+| **Evitar obstáculos** | **Ninguna**, **Solo por contacto**, **Inteligente** o **Inteligente (esquivar malas hierbas en los desplazamientos)** |
+| **Detección de obstáculos en el perímetro** | **Ninguna**, **Solo por contacto** o **Inteligente** |
+| **Seguimiento preciso del borde** | Activado/desactivado |
+| **Desactivar la descarga exterior** | Activado/desactivado |
 
 **Cada uno de estos se confirma en el robot después de escribirse**, incluidos los ajustes puestos en
 su valor «desactivado» o cero. Eso importa: antes se descartaban en silencio de camino al
@@ -143,7 +143,7 @@ se aplicaba de verdad. Si una escritura no se confirma, el Toolkit te lo dice en
 | Patrón | Qué hace |
 |---|---|
 | **Zigzag** | El de ida y vuelta estándar. |
-| **Damero** | Corte cruzado / a cuadros: dos pasadas que se cruzan, con el ángulo de cruce que elijas. |
+| **Damero (corte cruzado)** | Corte cruzado / a cuadros: dos pasadas que se cruzan, con el ángulo de cruce que elijas. |
 | **Zigzag adaptativo** | Zigzag que se adapta a la forma de la zona. |
 
 El patrón a cuadros se envía con la combinación exacta de ajustes que el robot necesita para trazar
@@ -159,9 +159,9 @@ El barrido de cruce se pinta ahora en **su propio color** —naranja por defecto
 Allí donde aún no ha llegado sigue mostrándose como cortado por debajo, así que un hueco destaca mientras
 todavía merece la pena hacer algo al respecto.
 
-Tanto el color como **cómo de transparente es** están justo al lado de la casilla **Corte cruzado**, aquí y
+Tanto el color como la **Opacidad de la pintura** (cómo de transparente es) están justo al lado de la casilla **Corte cruzado**, aquí y
 en el panel de multipasada. Es un único ajuste: cámbialo en cualquiera de los dos sitios y el otro le sigue. Baja
-la transparencia para ver el primer barrido a través del segundo y compararlos.
+la **Opacidad de la pintura** para ver el primer barrido a través del segundo y compararlos.
 
 Ambos colores permanecen en el mapa después del corte: a través de un corte completado, uno cancelado y una vuelta
 a la estación. Iniciar un corte nuevo borra la pintura **solo de las zonas que ese corte va a cortar realmente**;
@@ -196,7 +196,7 @@ a 2". Tus ajustes normales se restablecen automáticamente cuando la ejecución 
 **Las zonas más grandes que una carga funcionan.** Si la batería se agota a mitad de pasada, el robot se acopla,
 recarga y termina esa pasada por sí solo (su comportamiento de Recargar y reanudar): la ejecución se mantiene
 y la siguiente pasada se envía solo cuando la pasada actual termina de verdad. El Resumen muestra
-«Pasada 1 de 2 en espera — recargando» mientras aguarda. Si Recargar y reanudar está desactivado en el robot,
+«Multipasada · Pasada 1/2 en espera» mientras aguarda. Si Recargar y reanudar está desactivado en el robot,
 la ejecución espera en la estación hasta que reanudes tú mismo la pasada sin terminar.
 
 **El horario de No molestar también se respeta** *(v2.13)*. Si empieza a mitad de ejecución, el robot aparca durante ese horario con el corte
@@ -218,7 +218,7 @@ El ángulo de cruce también se fija ahí mismo. Desde la v2.12.0, una pasada de
 elegiste (Optimizado o el tuyo propio): el ángulo de cruce es relativo a esa primera pasada, tal como lo hace la aplicación oficial
 3.0.10. Tu patrón normal se restaura cuando termina la ejecución.
 
-El **ángulo de corte de la pasada normal** permite que las pasadas no cruzadas usen un ángulo fijo incluso mientras estás
+El **Ángulo de corte** permite que las pasadas no cruzadas usen un ángulo fijo incluso mientras estás
 haciendo corte cruzado, y **Cortar cada pasada con un ángulo distinto** despliega las pasadas *a partir de* tu ángulo (no
 desde 0°). Esa casilla solo no está disponible cuando no hay nada desde lo que rotar: un ángulo Optimizado sin
 pasada de corte cruzado.
@@ -261,11 +261,11 @@ Selecciona la otra zona → fija tus ajustes normales → Guardar → **Zonas se
 sus propios ajustes.
 
 **«Rasura cerca del borde.»**
-Prueba **Seguimiento del borde: Desplazamiento** y menos vueltas perimetrales, y comprueba la altura de corte en esa zona
+Prueba con **Seguimiento preciso del borde** desactivado y menos vueltas perimetrales, y comprueba la altura de corte en esa zona
 en concreto.
 
 **«No aparece el aspecto a cuadros.»**
-Patrón = **Damero**, y pon un **ángulo de corte cruzado** claramente distinto del ángulo de corte
+**Patrón de corte** = **Damero (corte cruzado)**, y pon un **ángulo de corte cruzado** claramente distinto del ángulo de corte
 principal (45–90° de diferencia se aprecia mejor).
 
 

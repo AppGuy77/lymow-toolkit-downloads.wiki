@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Remote-Access-and-Phone) · [🇳🇱 Nederlands](Remote-Access-and-Phone-nl) · [🇩🇪 Deutsch](Remote-Access-and-Phone-de) · [🇫🇷 Français](Remote-Access-and-Phone-fr) · [🇪🇸 Español](Remote-Access-and-Phone-es) · [🇩🇰 Dansk](Remote-Access-and-Phone-da) · [🇫🇮 Suomi](Remote-Access-and-Phone-fi) · [🇸🇪 Svenska](Remote-Access-and-Phone-sv) · [🇨🇿 Čeština](Remote-Access-and-Phone-cs) · [🇸🇰 Slovenčina](Remote-Access-and-Phone-sk) · [🇭🇺 Magyar](Remote-Access-and-Phone-hu) · [🇪🇪 Eesti](Remote-Access-and-Phone-et) · [🇱🇻 Latviešu](Remote-Access-and-Phone-lv) · **🇱🇹 Lietuvių** · [🇮🇹 Italiano](Remote-Access-and-Phone-it) · [🇵🇹 Português](Remote-Access-and-Phone-pt)
+🌐 [🇬🇧 English](Remote-Access-and-Phone) · [🇳🇱 Nederlands](Remote-Access-and-Phone-nl) · [🇩🇪 Deutsch](Remote-Access-and-Phone-de) · [🇫🇷 Français](Remote-Access-and-Phone-fr) · [🇪🇸 Español](Remote-Access-and-Phone-es) · [🇩🇰 Dansk](Remote-Access-and-Phone-da) · [🇫🇮 Suomi](Remote-Access-and-Phone-fi) · [🇸🇪 Svenska](Remote-Access-and-Phone-sv) · [🇨🇿 Čeština](Remote-Access-and-Phone-cs) · [🇸🇰 Slovenčina](Remote-Access-and-Phone-sk) · [🇭🇺 Magyar](Remote-Access-and-Phone-hu) · [🇪🇪 Eesti](Remote-Access-and-Phone-et) · [🇱🇻 Latviešu](Remote-Access-and-Phone-lv) · **🇱🇹 Lietuvių** · [🇮🇹 Italiano](Remote-Access-and-Phone-it) · [🇵🇹 Português](Remote-Access-and-Phone-pt) · [🇨🇳 简体中文](Remote-Access-and-Phone-zh) · [🇵🇱 Polski](Remote-Access-and-Phone-pl) · [🇭🇷 Hrvatski](Remote-Access-and-Phone-hr) · [🇸🇮 Slovenščina](Remote-Access-and-Phone-sl) · [🇳🇴 Norsk bokmål](Remote-Access-and-Phone-nb) · [🇲🇾 Bahasa Melayu](Remote-Access-and-Phone-ms) · [🇮🇳 தமிழ்](Remote-Access-and-Phone-ta)
 
 # Prieiga iš išorės ir jūsų telefonas
 
@@ -16,7 +16,7 @@ Sužinokite kompiuterio, kuriame veikia Toolkit, adresą:
 | OS | Kaip |
 |---|---|
 | Windows | `ipconfig` PowerShell lange → **IPv4 Address** |
-| macOS |  → System Settings → Wi-Fi → Details |
+| macOS | Apple meniu → System Settings → Wi-Fi → Details |
 | Linux | `hostname -I` arba `ip addr` |
 | Home Assistant | jūsų Home Assistant įrenginio IP |
 
@@ -27,7 +27,7 @@ Jei nepavyksta prisijungti, beveik visada kaltas pagrindinio kompiuterio **užka
 
 ## Būnant ne namuose — nuolatinė nuoroda
 
-Skiltyje **[Nustatymai](Settings-Tab-lt)** → prieiga iš telefono ir išorės Toolkit suteikia jums nuorodą, kuri
+Skiltyje **[Nustatymai](Settings-Tab-lt)** → Prieiga iš telefono ir pranešimai Toolkit suteikia jums nuorodą, kuri
 veikia iš bet kur per internetą.
 
 - **Nuolatinė.** Adresas **lieka tas pats** po vejapjovės ar Toolkit perkrovimo. (Senesnėse
@@ -84,7 +84,7 @@ interneto ir mašinos su peiliais.
   neįjunkite išorinės nuorodos. Jei jums patogu naudoti VPN į savo namų tinklą, tai pats
   saugiausias variantas.
 - **Išjunkite, kai jos nereikia.** Naudokite jungiklį **Prieiga iš išorės** šalia QR
-  mygtuko (žr. [aukščiau](#turning-away-from-home-access-off)) — išjungimas visiškai išjungia tunelį,
+  mygtuko (žr. [aukščiau](#prieigos-iš-išorės-išjungimas)) — išjungimas visiškai išjungia tunelį,
   o VPN vis tiek jus įleidžia.
 - **Neteisingų slaptažodžių dažnis ribojamas.** Penki nepavykę prisijungimai užrakina tą įrenginį 15
   minučių. Tai galioja kiekvienam įrenginiui atskirai, tad kas nors, spėliojantis jūsų išorinę nuorodą, negali užrakinti *jūsų*.

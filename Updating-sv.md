@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Updating) · [🇳🇱 Nederlands](Updating-nl) · [🇩🇪 Deutsch](Updating-de) · [🇫🇷 Français](Updating-fr) · [🇪🇸 Español](Updating-es) · [🇩🇰 Dansk](Updating-da) · [🇫🇮 Suomi](Updating-fi) · **🇸🇪 Svenska** · [🇨🇿 Čeština](Updating-cs) · [🇸🇰 Slovenčina](Updating-sk) · [🇭🇺 Magyar](Updating-hu) · [🇪🇪 Eesti](Updating-et) · [🇱🇻 Latviešu](Updating-lv) · [🇱🇹 Lietuvių](Updating-lt) · [🇮🇹 Italiano](Updating-it) · [🇵🇹 Português](Updating-pt)
+🌐 [🇬🇧 English](Updating) · [🇳🇱 Nederlands](Updating-nl) · [🇩🇪 Deutsch](Updating-de) · [🇫🇷 Français](Updating-fr) · [🇪🇸 Español](Updating-es) · [🇩🇰 Dansk](Updating-da) · [🇫🇮 Suomi](Updating-fi) · **🇸🇪 Svenska** · [🇨🇿 Čeština](Updating-cs) · [🇸🇰 Slovenčina](Updating-sk) · [🇭🇺 Magyar](Updating-hu) · [🇪🇪 Eesti](Updating-et) · [🇱🇻 Latviešu](Updating-lv) · [🇱🇹 Lietuvių](Updating-lt) · [🇮🇹 Italiano](Updating-it) · [🇵🇹 Português](Updating-pt) · [🇨🇳 简体中文](Updating-zh) · [🇵🇱 Polski](Updating-pl) · [🇭🇷 Hrvatski](Updating-hr) · [🇸🇮 Slovenščina](Updating-sl) · [🇳🇴 Norsk bokmål](Updating-nb) · [🇲🇾 Bahasa Melayu](Updating-ms) · [🇮🇳 தமிழ்](Updating-ta)
 
 # Uppdatera
 
@@ -18,7 +18,7 @@ Dina data behålls i båda fallen.
 
 ## Uppdateringsmeddelandet
 
-En blinkande **⚠️** visas bredvid **📖** i sidhuvudet när en ny version finns tillgänglig. Klicka på den för att se vad som ändrats, och sedan **Uppdatera nu** (Windows, macOS, Linux).
+En blinkande **⚠️** visas i sidhuvudet, efter **☕ Donera**, när en ny version finns tillgänglig. Klicka på den för att se vad som ändrats, och sedan **Uppdatera nu** (Windows, macOS, Linux).
 
 Den visas även när klipparen är offline eller ingen klippare är ansluten *(v2.8.4)*: Toolkit kollar när sidan öppnas,
 när den återansluter och när du kommer tillbaka till den (högst en gång i timmen), utöver schemat du väljer på fliken
@@ -40,8 +40,8 @@ nedan finns på den fliken.
 
 | Inställning | Vad den gör |
 |---|---|
-| **Sök efter uppdateringar** | Kolla nu direkt, i stället för att vänta på nästa schemalagda kontroll |
-| **Hur ofta** | Timmar, dagar, varje vecka, varje månad — eller aldrig |
+| **Sök efter uppdateringar** (rullgardinsmeny) | Hur ofta det ska kollas: var 4:e eller var 12:e timme, dagligen, varje vecka, varje månad — eller aldrig |
+| **Sök efter uppdateringar** (knapp) | Kolla nu direkt, i stället för att vänta på nästa schemalagda kontroll |
 | **Installera uppdateringar automatiskt** | Installerar vid en tid du väljer. **v2.8.1 slår på det en gång för varje installation**, med ett meddelande — slår du av det här förblir det avstängt |
 | **Installera kl.** | Tiden på dygnet för automatiska installationer — välj en då klipparen normalt är dockad |
 | **Version att återgå till** | Gå tillbaka till en tidigare version |
@@ -64,7 +64,7 @@ Att gå bakåt är mer riskabelt än att gå framåt: en nyare version kan läsa
 
 Använd **Uppdatera nu**, eller ladda ner den nyare **`.msi`**-filen och kör den. Den installeras rakt över den gamla — vilken version som helst över vilken annan som helst — och städar upp efter sig. Tjänsten startar om av sig själv, och din ikon i meddelandefältet kommer tillbaka.
 
-Kommer du från en gammal **`.exe`**-installation? Avinstallera den först i Inställningar → Appar, och installera sedan `.msi`.
+Kommer du från en gammal **`.exe`**-installation? Använd **Uppdatera nu** eller kör `.msi` — den tar över samma tjänst och installationsmapp och tar bort den gamla `.exe`-posten från Lägg till/ta bort program. Du behöver inte avinstallera först.
 
 **Diskutrymme.** Fram till v1.46.1 behöll varje maskin som någonsin uppdaterat det installationsprogram den senast använde — ungefär **143 MB**, plus installationsloggen — och inget tog någonsin bort det. Från v1.46.2 tas båda bort när uppdateringen har landat, och sådant som redan lämnats kvar på din maskin städas upp vid nästa start. En misslyckad uppdatering behåller sitt installationsprogram och sin logg i en vecka så att felet fortfarande kan diagnostiseras. Storleken som visas i **Lägg till eller ta bort program** är också korrekt nu; den brukade rapporteras långt över vad som faktiskt är installerat.
 
@@ -119,12 +119,12 @@ services:
 
 Sedan `docker compose pull && docker compose up -d`. Från och med då är uppdateringar bara en nedladdning. Din `./data` — inloggning, inställningar, kartsäkerhetskopior — rörs inte.
 
-**För att uppdatera automatiskt** kör du [Watchtower](https://containrrr.dev/watchtower/) vid sidan av:
+**För att uppdatera automatiskt** kör du [Watchtower](https://hub.docker.com/r/nickfedor/watchtower) (den underhållna förgrening som fliken Uppdateringar använder) vid sidan av:
 
 ```bash
 docker run -d --name watchtower --restart unless-stopped \
   -v /var/run/docker.sock:/var/run/docker.sock \
-  containrrr/watchtower --cleanup lymow-toolkit
+  nickfedor/watchtower --cleanup lymow-toolkit
 ```
 
 Din `./data`-mapp rörs inte av något av detta.

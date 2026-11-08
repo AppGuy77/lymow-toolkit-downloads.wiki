@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Cutting-Settings-Explained) · [🇳🇱 Nederlands](Cutting-Settings-Explained-nl) · [🇩🇪 Deutsch](Cutting-Settings-Explained-de) · **🇫🇷 Français** · [🇪🇸 Español](Cutting-Settings-Explained-es) · [🇩🇰 Dansk](Cutting-Settings-Explained-da) · [🇫🇮 Suomi](Cutting-Settings-Explained-fi) · [🇸🇪 Svenska](Cutting-Settings-Explained-sv) · [🇨🇿 Čeština](Cutting-Settings-Explained-cs) · [🇸🇰 Slovenčina](Cutting-Settings-Explained-sk) · [🇭🇺 Magyar](Cutting-Settings-Explained-hu) · [🇪🇪 Eesti](Cutting-Settings-Explained-et) · [🇱🇻 Latviešu](Cutting-Settings-Explained-lv) · [🇱🇹 Lietuvių](Cutting-Settings-Explained-lt) · [🇮🇹 Italiano](Cutting-Settings-Explained-it) · [🇵🇹 Português](Cutting-Settings-Explained-pt)
+🌐 [🇬🇧 English](Cutting-Settings-Explained) · [🇳🇱 Nederlands](Cutting-Settings-Explained-nl) · [🇩🇪 Deutsch](Cutting-Settings-Explained-de) · **🇫🇷 Français** · [🇪🇸 Español](Cutting-Settings-Explained-es) · [🇩🇰 Dansk](Cutting-Settings-Explained-da) · [🇫🇮 Suomi](Cutting-Settings-Explained-fi) · [🇸🇪 Svenska](Cutting-Settings-Explained-sv) · [🇨🇿 Čeština](Cutting-Settings-Explained-cs) · [🇸🇰 Slovenčina](Cutting-Settings-Explained-sk) · [🇭🇺 Magyar](Cutting-Settings-Explained-hu) · [🇪🇪 Eesti](Cutting-Settings-Explained-et) · [🇱🇻 Latviešu](Cutting-Settings-Explained-lv) · [🇱🇹 Lietuvių](Cutting-Settings-Explained-lt) · [🇮🇹 Italiano](Cutting-Settings-Explained-it) · [🇵🇹 Português](Cutting-Settings-Explained-pt) · [🇨🇳 简体中文](Cutting-Settings-Explained-zh) · [🇵🇱 Polski](Cutting-Settings-Explained-pl) · [🇭🇷 Hrvatski](Cutting-Settings-Explained-hr) · [🇸🇮 Slovenščina](Cutting-Settings-Explained-sl) · [🇳🇴 Norsk bokmål](Cutting-Settings-Explained-nb) · [🇲🇾 Bahasa Melayu](Cutting-Settings-Explained-ms) · [🇮🇳 தமிழ்](Cutting-Settings-Explained-ta)
 
 # Les réglages de coupe expliqués
 
@@ -64,10 +64,10 @@ Des zones aux réglages différents **se tondent ensemble en une seule tonte** �
 sur la tondeuse, il n'est donc pas nécessaire de découper la tonte.
 
 Les réglages par zone sont ✅ **stockés sur la tondeuse** : espacement des passes, motif, angle de croisement, ordre
-de tonte, tours de bordure et sens, tours des zones interdites, détection d'obstacles, suivi de bordure, décharge
-en sortie, hauteur de coupe, vitesse de tonte et vitesse des lames s'enregistrent tous dans la zone que vous avez sélectionnée. Les zones que vous
-n'avez pas personnalisées suivent vos réglages globaux et changent avec eux. **Analyse de la configuration de carte**
-(Réglages → Avancé) liste, pour chaque zone, ce qu'elle stocke en propre et ce avec quoi elle va tondre.
+de tonte, tours de bordure et sens, tours des zones interdites, détection d'obstacles, suivi de bordure, éjection
+extérieure, hauteur de coupe, vitesse de tonte et vitesse des lames s'enregistrent tous dans la zone que vous avez sélectionnée. Les zones que vous
+n'avez pas personnalisées suivent vos réglages globaux et changent avec eux. **Analyser la config. de carte (espacement, etc.)**
+(Données avancées → Analyse des champs du firmware) liste, pour chaque zone, ce qu'elle stocke en propre et ce avec quoi elle va tondre.
 
 ---
 
@@ -83,8 +83,8 @@ votre prochaine tonte.
 | **Espacement des passes** | **25 / 30 / 35 cm** — les valeurs que la tondeuse accepte. |
 | **Vitesse des lames** | **Éco · Standard · Puissance · Turbo**, affichés sous forme de quatre boutons avec votre réglage en surbrillance *(v1.47.1)* — voir ci-dessous. |
 
-**Déplacement dans les passages** se trouve en bas du panneau, sous son propre titre : **hauteur du plateau dans les passages**,
-**détection d'obstacles dans les passages** (par défaut **Intelligente**) et **relever les roues omnidirectionnelles**. Ces réglages configurent
+**Déplacement dans les passages** se trouve en bas du panneau, sous son propre titre : **Hauteur du plateau dans les passages**,
+**Détection d'obstacles dans les passages** (par défaut **Intelligente**) et **Relever les roues omnidirectionnelles dans les passages**. Ces réglages configurent
 les passages eux-mêmes, ils valent donc pour toute la machine — ils s'appliquent que vous ayez ou non des zones
 sélectionnées. Ils sont enregistrés par le Toolkit et **réappliqués à chaque démarrage de tonte**, ils ne peuvent donc pas
 revenir discrètement aux valeurs par défaut de la tondeuse.
@@ -122,16 +122,16 @@ Ils sont écrits dans la carte elle-même, avec la même prudence que l'applicat
 | **Angle de coupe** | **Optimisé**, ou un angle fixe de 0 à 180° — y compris avec la tonte croisée activée (v2.12.0) |
 | **Angle de croisement** | L'angle de croisement utilisé par le Damier, par rapport à la première passe |
 | **Couleur de la tonte croisée** | La couleur avec laquelle la carte peint le passage croisé (v1.47) |
-| **Transparence de la tonte croisée** | Le degré de transparence de cette couleur, pour comparer les deux passages (v1.47) |
+| **Opacité de la peinture** | Le degré de transparence de cette couleur (20–100 %), pour comparer les deux passages (v1.47) |
 | **Espacement des passes** | **25 / 30 / 35 cm** (les valeurs que la tondeuse accepte) |
 | **Ordre de tonte** | **Intérieur d'abord**, **Bordure d'abord** ou **Intérieur seulement** |
 | **Tours de bordure** | Le nombre de tours de bordure |
 | **Sens du périmètre** | **Horaire**, **Antihoraire** ou **Aléatoire** |
 | **Tours de bordure des zones interdites** | Tours autour des zones interdites |
-| **Évitement d'obstacles** | Activé/désactivé |
-| **Détection d'obstacles en bordure** | Activée/désactivée |
-| **Suivi de bordure** | **Précis** ou **Décalage** |
-| **Décharge en sortie** | Activée/désactivée |
+| **Évitement d'obstacles** | **Aucune**, **Contact seulement**, **Intelligente** ou **Intelligente (éviter les mauvaises herbes en déplacement)** |
+| **Détection d'obstacles en bordure** | **Aucune**, **Contact seulement** ou **Intelligente** |
+| **Suivi précis de la bordure** | Activé/désactivé |
+| **Désactiver l'éjection extérieure** | Activé/désactivé |
 
 **Chacun de ces réglages est confirmé sur la tondeuse après écriture** — y compris ceux réglés sur
 leur valeur « désactivé » ou zéro. C'est important : ceux-là étaient auparavant abandonnés en silence sur le chemin de la
@@ -145,7 +145,7 @@ s'appliquait jamais vraiment. Si une écriture n'est pas confirmée, le Toolkit 
 | Motif | Ce qu'il fait |
 |---|---|
 | **Zigzag** | L'aller-retour classique. |
-| **Damier** | Tonte croisée / quadrillée — deux passages qui se croisent, à l'angle de croisement de votre choix. |
+| **Damier (tonte croisée)** | Tonte croisée / quadrillée — deux passages qui se croisent, à l'angle de croisement de votre choix. |
 | **Zigzag adaptatif** | Un zigzag qui s'adapte à la forme de la zone. |
 
 Le motif en damier est envoyé avec la combinaison exacte de réglages dont la tondeuse a besoin pour effectuer
@@ -161,9 +161,9 @@ Le passage croisé est maintenant peint dans **sa propre couleur** — orange pa
 Partout où il n'est pas encore passé, la zone apparaît toujours comme tondue en dessous, si bien qu'un oubli saute aux yeux tant qu'il est
 encore temps d'y remédier.
 
-La couleur et **son degré de transparence** se trouvent juste à côté de la case **Tonte croisée**, ici et
+La couleur et l'**Opacité de la peinture** (son degré de transparence) se trouvent juste à côté de la case **Tonte croisée**, ici et
 dans le panneau multi-passes. C'est un seul et même réglage : modifiez-le à un endroit et l'autre suit. Baissez
-la transparence pour voir le premier passage à travers le second et les comparer.
+l'**Opacité de la peinture** pour voir le premier passage à travers le second et les comparer.
 
 Les deux couleurs restent sur la carte après la tonte — après une tonte terminée, une tonte annulée, et un retour
 à la station. Démarrer une nouvelle tonte efface la peinture **uniquement pour les zones que cette tonte va réellement couper** ;
@@ -198,7 +198,7 @@ Ainsi, une tonte en deux passes peut avancer lentement en Turbo à 4 pouces (≈
 **Les zones plus grandes qu'une charge fonctionnent.** Si la batterie s'épuise en pleine passe, la tondeuse rentre à la station,
 se recharge et termine cette passe toute seule (son comportement « Recharger et reprendre ») — la tonte reste
 en cours et la passe suivante n'est envoyée que lorsque la passe actuelle se termine réellement. L'Aperçu affiche
-« Passe 1/2 en attente — recharge » pendant qu'elle attend. Si « Recharger et reprendre » est désactivé sur la tondeuse,
+« Multi-passes · Passe 1/2 en attente » pendant qu'elle attend. Si « Recharger et reprendre » est désactivé sur la tondeuse,
 la tonte attend à la station jusqu'à ce que vous repreniez vous-même la passe inachevée.
 
 **Les heures Ne pas déranger sont aussi respectées** *(v2.13)*. Si elles commencent en pleine tonte, la tondeuse se gare pour ces heures avec sa tonte
@@ -220,7 +220,7 @@ L'angle de croisement se règle là aussi. Depuis la v2.12.0, une passe croisée
 avez choisi (Optimisé ou le vôtre) — l'angle de croisement est relatif à cette première passe, comme le fait l'application officielle
 3.0.10. Votre motif habituel est restauré à la fin de la tonte.
 
-**Angle de coupe des passes normales** permet aux passes non croisées d'utiliser un angle fixe même pendant une
+**Angle de coupe** permet aux passes non croisées d'utiliser un angle fixe même pendant une
 tonte croisée, et **Couper chaque passe à un angle différent** déploie les passes *à partir de* votre angle (et non
 à partir de 0°). Cette case n'est indisponible que lorsqu'il n'y a rien à partir de quoi tourner — un angle Optimisé sans
 passe croisée.
@@ -242,7 +242,7 @@ avez personnalisée l'emporte toujours sur la valeur par défaut.
   direction.
 - **Réinitialiser la rotation** ramène chaque zone concernée à son angle d'origine ; la rotation reprend ensuite à partir de là.
 
-Elle s'exécute **à la place d'**un rattrapage multi-passes, et non en parallèle. La **[programmation](Calendar-and-Scheduling-fr)**
+Elle s'exécute **à la place d'** un rattrapage multi-passes, et non en parallèle. La **[programmation](Calendar-and-Scheduling-fr)**
 a la même idée pour les tontes récurrentes : **Faire tourner l'angle de coupe à chaque tonte** vous permet désormais de choisir la rotation
 par tonte (1–179°) au lieu d'un 30° fixe.
 
@@ -263,11 +263,11 @@ Sélectionnez l'autre zone → réglez vos paramètres habituels → Enregistrer
 ses propres réglages.
 
 **« Elle scalpe près de la bordure. »**
-Essayez **Suivi de bordure : Décalage** et moins de tours de bordure, et vérifiez la hauteur de coupe dans cette zone
+Essayez **Suivi précis de la bordure** désactivé et moins de tours de bordure, et vérifiez la hauteur de coupe dans cette zone
 en particulier.
 
 **« L'aspect damier n'apparaît pas. »**
-Motif = **Damier**, et définissez un **angle de croisement** nettement différent de l'angle de coupe
+**Motif de tonte** = **Damier (tonte croisée)**, et définissez un **angle de croisement** nettement différent de l'angle de coupe
 principal (un écart de 45 à 90° rend le mieux).
 
 

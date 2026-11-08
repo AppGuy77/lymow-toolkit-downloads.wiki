@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Install-Linux) · [🇳🇱 Nederlands](Install-Linux-nl) · [🇩🇪 Deutsch](Install-Linux-de) · [🇫🇷 Français](Install-Linux-fr) · [🇪🇸 Español](Install-Linux-es) · **🇩🇰 Dansk** · [🇫🇮 Suomi](Install-Linux-fi) · [🇸🇪 Svenska](Install-Linux-sv) · [🇨🇿 Čeština](Install-Linux-cs) · [🇸🇰 Slovenčina](Install-Linux-sk) · [🇭🇺 Magyar](Install-Linux-hu) · [🇪🇪 Eesti](Install-Linux-et) · [🇱🇻 Latviešu](Install-Linux-lv) · [🇱🇹 Lietuvių](Install-Linux-lt) · [🇮🇹 Italiano](Install-Linux-it) · [🇵🇹 Português](Install-Linux-pt)
+🌐 [🇬🇧 English](Install-Linux) · [🇳🇱 Nederlands](Install-Linux-nl) · [🇩🇪 Deutsch](Install-Linux-de) · [🇫🇷 Français](Install-Linux-fr) · [🇪🇸 Español](Install-Linux-es) · **🇩🇰 Dansk** · [🇫🇮 Suomi](Install-Linux-fi) · [🇸🇪 Svenska](Install-Linux-sv) · [🇨🇿 Čeština](Install-Linux-cs) · [🇸🇰 Slovenčina](Install-Linux-sk) · [🇭🇺 Magyar](Install-Linux-hu) · [🇪🇪 Eesti](Install-Linux-et) · [🇱🇻 Latviešu](Install-Linux-lv) · [🇱🇹 Lietuvių](Install-Linux-lt) · [🇮🇹 Italiano](Install-Linux-it) · [🇵🇹 Português](Install-Linux-pt) · [🇨🇳 简体中文](Install-Linux-zh) · [🇵🇱 Polski](Install-Linux-pl) · [🇭🇷 Hrvatski](Install-Linux-hr) · [🇸🇮 Slovenščina](Install-Linux-sl) · [🇳🇴 Norsk bokmål](Install-Linux-nb) · [🇲🇾 Bahasa Melayu](Install-Linux-ms) · [🇮🇳 தமிழ்](Install-Linux-ta)
 
 # Installer på Linux / Ubuntu / Raspberry Pi
 
@@ -67,7 +67,7 @@ For eksempel: `sudo LYMOW_NO_REMOTE=1 bash install.sh`
 
 ## Opdatering
 
-Fra **v1.44.0** fortæller Toolkittet dig, når der er en ny version, og kan installere den for dig — **Indstillinger → Opdateringer**, eller ⚠️ i toppen. Vil du hellere opdatere manuelt, så hent den nyere version, pak den ud oven på/ved siden af den gamle mappe, og kør `sudo bash install.sh` igen. Den genbruger dit login og dine sikkerhedskopier. Se **[Opdatering](Updating-da)**.
+Fra **v1.44.0** fortæller Toolkittet dig, når der er en ny version, og kan installere den for dig — fanen **Opdateringer**, eller ⚠️ i toppen. Vil du hellere opdatere manuelt, så hent den nyere version, pak den ud oven på/ved siden af den gamle mappe, og kør `sudo bash install.sh` igen. Den genbruger dit login og dine sikkerhedskopier. Se **[Opdatering](Updating-da)**.
 
 ## Stop det
 

@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Maps-Zones-and-Backups) · [🇳🇱 Nederlands](Maps-Zones-and-Backups-nl) · [🇩🇪 Deutsch](Maps-Zones-and-Backups-de) · [🇫🇷 Français](Maps-Zones-and-Backups-fr) · [🇪🇸 Español](Maps-Zones-and-Backups-es) · [🇩🇰 Dansk](Maps-Zones-and-Backups-da) · [🇫🇮 Suomi](Maps-Zones-and-Backups-fi) · [🇸🇪 Svenska](Maps-Zones-and-Backups-sv) · [🇨🇿 Čeština](Maps-Zones-and-Backups-cs) · [🇸🇰 Slovenčina](Maps-Zones-and-Backups-sk) · [🇭🇺 Magyar](Maps-Zones-and-Backups-hu) · **🇪🇪 Eesti** · [🇱🇻 Latviešu](Maps-Zones-and-Backups-lv) · [🇱🇹 Lietuvių](Maps-Zones-and-Backups-lt) · [🇮🇹 Italiano](Maps-Zones-and-Backups-it) · [🇵🇹 Português](Maps-Zones-and-Backups-pt)
+🌐 [🇬🇧 English](Maps-Zones-and-Backups) · [🇳🇱 Nederlands](Maps-Zones-and-Backups-nl) · [🇩🇪 Deutsch](Maps-Zones-and-Backups-de) · [🇫🇷 Français](Maps-Zones-and-Backups-fr) · [🇪🇸 Español](Maps-Zones-and-Backups-es) · [🇩🇰 Dansk](Maps-Zones-and-Backups-da) · [🇫🇮 Suomi](Maps-Zones-and-Backups-fi) · [🇸🇪 Svenska](Maps-Zones-and-Backups-sv) · [🇨🇿 Čeština](Maps-Zones-and-Backups-cs) · [🇸🇰 Slovenčina](Maps-Zones-and-Backups-sk) · [🇭🇺 Magyar](Maps-Zones-and-Backups-hu) · **🇪🇪 Eesti** · [🇱🇻 Latviešu](Maps-Zones-and-Backups-lv) · [🇱🇹 Lietuvių](Maps-Zones-and-Backups-lt) · [🇮🇹 Italiano](Maps-Zones-and-Backups-it) · [🇵🇹 Português](Maps-Zones-and-Backups-pt) · [🇨🇳 简体中文](Maps-Zones-and-Backups-zh) · [🇵🇱 Polski](Maps-Zones-and-Backups-pl) · [🇭🇷 Hrvatski](Maps-Zones-and-Backups-hr) · [🇸🇮 Slovenščina](Maps-Zones-and-Backups-sl) · [🇳🇴 Norsk bokmål](Maps-Zones-and-Backups-nb) · [🇲🇾 Bahasa Melayu](Maps-Zones-and-Backups-ms) · [🇮🇳 தமிழ்](Maps-Zones-and-Backups-ta)
 
 # Kaardid, tsoonid ja varukoopiad
 
@@ -6,20 +6,20 @@ Sinu kaart — tsoonid, koridorid, keelualad, laadimisjaam ja RTK tugijaam — a
 Lymow kontol. Toolkit loeb seda reaalajas, joonistab täpselt ning annab sulle varundamise ja
 taastamise tööriistad, mida ametlikus rakenduses pole.
 
-> **Toolkit ei loo ega muuda kaardi kuju.** Tsoonide joonistamine, jagamine ja ühendamine
-> ning keelualade määramine käib endiselt ametlikus Lymow rakenduses (see on Bluetoothi kaudu
-> tehtav kaardistamistöö). Toolkit lisab kõik selle, mis on kaardi *ümber*: nimetamise, varundamise,
+> **Kaardi muutmine töötab ka pilve kaudu** *(v2.11.0)*. **[Kaugjuhtimise vahekaardilt](Remote-Tab-et)** saad tsoone ümber nimetada,
+> kustutada, ühendada ja jagada ning **✏️ Muuda kaarti** loob uue tsooni, keelutsooni või koridori või joonistab piiri ümber,
+> sõites niidukiga reaalajapildi järgi — ilma Bluetoothita. Kaardi ümber lisab Toolkit nimetamise, varundamise,
 > taastamise, ühelt niidukilt teisele kopeerimise ja mitme kaardi vahel niitmise.
 
 ## Tsoonide valimine ja niitmine ✅
 
-Puuduta kaardil tsoone, et neid valida, ja kasuta seejärel hõljuvat nuppu **Niida**.
+Puuduta kaardil tsoone, et neid valida, ja kasuta seejärel hõljuvat nuppu **Niida valitud tsoonid**.
 
 **Kunstlikke piiranguid ei ole.** Toolkit laseb sul valida ja niita **ükskõik millist** tsooni — kaasa
 arvatud tsoonid mitmelt kaardilt ja tsoonid, mille just ametlikus rakenduses ühendasid ja millel pole
 veel nime. Tsoone ei tehta kunagi halliks kui „kättesaamatuid“. Tsooni saab niita alati, kui **niiduk**
 on selle lubanud — sama reegel, mida kasutab ametlik rakendus. Kui niiduk tõesti kuhugi ei pääse,
-teatab *tema ise* „Zone not reachable“ — selle otsuse teeb Lymow püsivara,
+teatab *tema ise* „Tsoon pole ligipääsetav“ — selle otsuse teeb Lymow püsivara,
 mitte Toolkit.
 
 **Sinu valik jääb püsima ka pärast rakenduse sulgemist.** Alates versioonist v1.46.2, kui valid tsoonid,
@@ -31,7 +31,7 @@ kunagi uuesti.
 
 ## Tsooni ümbernimetamine ✅ — Bluetoothi pole vaja
 
-Vali **üks** tsoon ja vajuta **Nimeta ümber…**. Nimi saadetakse niidukile pilve kaudu — sama
+Vali **üks** tsoon ja vajuta **Nimeta tsoon ümber**. Nimi saadetakse niidukile pilve kaudu — sama
 kanalit kasutab ka ametlik rakendus — ning Toolkit **loeb seejärel kaardi tagasi** ja kinnitab,
 et uus nimi tegelikult rakendus, enne kui ütleb sulle, et see õnnestus.
 
@@ -57,7 +57,7 @@ kaartidele ühine ohutu punkt), vaheta aktiivne kaart, niida see rühm ja edasi 
 > ütleb, miks. Suure krundi mitme tugijaamaga saab niita ühe käiguga.
 
 Kuna seda korraldab Toolkit, peab Toolkit jääma kogu niitmise ajaks tööle. Kui pead selle poole
-pealt peatama, on olemas **katkestamise** juhtnupp.
+pealt peatama, on olemas juhtnupp **Katkesta mitme kaardi niitmine**.
 
 ## 💾 Kaardi varukoopiad ✅
 
@@ -65,17 +65,16 @@ Menüüs **[Seaded](Settings-Tab-et)** → Kaardid:
 
 | Tegevus | Mida see teeb |
 |---|---|
-| **Varunda praegune kaart** | Salvestab koopia niiduki praegusest kaardist |
-| **Nimeta varukoopia** | Anna sellele midagi tähenduslikku — „Kevad, enne ühendamist“ |
-| **Taasta** | Lükkab salvestatud kaardi niidukisse tagasi — ja seob RTK tugijaama, millega see tehti, kui see erineb praegu seotud tugijaamast |
-| **Kopeeri niidukite vahel** | Kanna kaart üle teisele niidukile, millel on sama RTK tugijaam |
-
-Taastamisel saad valida ka selle, millist **koridori** varukoopia kasutab.
+| **Varunda ühendatud niiduk** | Salvestab koopia niiduki praegusest kaardist |
+| **Nimeta ümber** | Anna sellele midagi tähenduslikku — „Kevad, enne ühendamist“ |
+| **Taasta → *niiduk*** | Lükkab salvestatud kaardi Seadetes valitud niidukisse — ja seob RTK tugijaama, millega see tehti, kui see erineb praegu seotud tugijaamast |
+| **Kustuta** | Eemaldab taastepunkti |
+| **Näita varukoopiaid niidukilt** | Loetleb teise niiduki taastepunktid. Ühe neist taastamine sellele niidukile on viis, kuidas **kopeerida kaarti niidukite vahel**, mis jagavad sama RTK tugijaama |
 
 ### Millal varundada
 
-- **Enne kui ametlikus rakenduses uuesti kaardistad või tsoone ühendad.** Kaardistusvigu on valus
-  tagasi võtta ja varukoopia on sekundite küsimus.
+- **Enne kui ametlikus rakenduses uuesti kaardistad, tsoone ühendad või jagad.** Kaardistusvigu on valus
+  tagasi võtta ja varukoopia on sekundite küsimus. (Kaugjuhtimise vahekaardilt tehtud kaardimuudatused varundavad kaardi enne ise.)
 - **Enne püsivara uuendust.**
 - **Enne Toolkiti eemaldamist**, kui soovid koopiad alles hoida (vaata
   **[Eemaldamine](Uninstalling-et)**).
@@ -114,10 +113,12 @@ Sinu kaart on **sinu kinnistu GPS-piir**. Toolkit hoiab seda sinu enda arvutis:
 ## Satelliidipildi joondamine 🧰
 
 Satelliidipilt on tavaliselt paar jalga paigast ära, mistõttu sinu tsoonid näevad valed välja isegi
-siis, kui need on täiuslikud. Klõpsa kaardil **🔓 Lukusta / joonda pilt**, lohista **pilti**, kuni
+siis, kui need on täiuslikud. Klõpsa kaardil **🔓 Ava satelliidipilt**, lohista **pilti**, kuni
 see ühtib su päris tsoonidega, ja lukusta see siis uuesti.
 
-**Sinu tsoonid ei liigu kunagi — liigub ainult taustapilt.** Joondus jäetakse iga niiduki kohta meelde.
+**Sinu tsoonid ei liigu kunagi — liigub ainult taustapilt.** Joondus jäetakse meelde iga asukoha ja
+pildipakkuja kohta ning seda jagavad kõik seal olevad niidukid; kahe või enama RTK tugijaama korral saab iga tugijaam oma
+(**Seaded → Multiple RTK → Joonda satelliidipilt**).
 
 
 ### 🗺️ Teenimed satelliitkaardil *(v1.46)*
@@ -138,11 +139,11 @@ selle niiduki enda reaalajakaart on kohale jõudnud** — nii ei saa käsk kunag
 kaardile, mis võiks panna roboti oma asukohta kaotama.
 
 Alates versioonist v1.46.2 ei seisa kaardiala selle ajal enam tühjana. Sinu **selle niiduki viimati
-salvestatud kaart** joonistatakse kohe, sildiga *„Showing your last saved map — waiting for the mower's
-current map before any changes…“*, ja see asendatakse hetkel, mil reaalajakaart kohale voogab. Kõik
+salvestatud kaart** joonistatakse kohe, sildiga *„Näitan sinu Lymow konto kaarti (loetud … tagasi) — muudatused on lukus, kuni niiduk
+saadab oma kaardi.“*, ja see asendatakse hetkel, mil reaalajakaart kohale voogab. Kõik
 kaarditegevused jäävad seni lukku, täpselt nagu varem — võid vaadata, kuid ei saa midagi muuta ega
 alustada niitmist kaardil, mida niiduk pole kinnitanud.
 
 Kui see vool katkeb, **küsib Toolkit nüüd ise uuesti** selle asemel, et jääda lõputult teatele
-„Loading this mower's current map…“. See olukord oli kõige tavalisem kohe pärast uuendust ja vajas
+„Laadin selle niiduki praegust kaarti…“. See olukord oli kõige tavalisem kohe pärast uuendust ja vajas
 katkestamiseks ametliku rakenduse avamist.

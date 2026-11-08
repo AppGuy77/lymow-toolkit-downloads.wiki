@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](First-Run-and-Sign-In) · [🇳🇱 Nederlands](First-Run-and-Sign-In-nl) · [🇩🇪 Deutsch](First-Run-and-Sign-In-de) · [🇫🇷 Français](First-Run-and-Sign-In-fr) · [🇪🇸 Español](First-Run-and-Sign-In-es) · **🇩🇰 Dansk** · [🇫🇮 Suomi](First-Run-and-Sign-In-fi) · [🇸🇪 Svenska](First-Run-and-Sign-In-sv) · [🇨🇿 Čeština](First-Run-and-Sign-In-cs) · [🇸🇰 Slovenčina](First-Run-and-Sign-In-sk) · [🇭🇺 Magyar](First-Run-and-Sign-In-hu) · [🇪🇪 Eesti](First-Run-and-Sign-In-et) · [🇱🇻 Latviešu](First-Run-and-Sign-In-lv) · [🇱🇹 Lietuvių](First-Run-and-Sign-In-lt) · [🇮🇹 Italiano](First-Run-and-Sign-In-it) · [🇵🇹 Português](First-Run-and-Sign-In-pt)
+🌐 [🇬🇧 English](First-Run-and-Sign-In) · [🇳🇱 Nederlands](First-Run-and-Sign-In-nl) · [🇩🇪 Deutsch](First-Run-and-Sign-In-de) · [🇫🇷 Français](First-Run-and-Sign-In-fr) · [🇪🇸 Español](First-Run-and-Sign-In-es) · **🇩🇰 Dansk** · [🇫🇮 Suomi](First-Run-and-Sign-In-fi) · [🇸🇪 Svenska](First-Run-and-Sign-In-sv) · [🇨🇿 Čeština](First-Run-and-Sign-In-cs) · [🇸🇰 Slovenčina](First-Run-and-Sign-In-sk) · [🇭🇺 Magyar](First-Run-and-Sign-In-hu) · [🇪🇪 Eesti](First-Run-and-Sign-In-et) · [🇱🇻 Latviešu](First-Run-and-Sign-In-lv) · [🇱🇹 Lietuvių](First-Run-and-Sign-In-lt) · [🇮🇹 Italiano](First-Run-and-Sign-In-it) · [🇵🇹 Português](First-Run-and-Sign-In-pt) · [🇨🇳 简体中文](First-Run-and-Sign-In-zh) · [🇵🇱 Polski](First-Run-and-Sign-In-pl) · [🇭🇷 Hrvatski](First-Run-and-Sign-In-hr) · [🇸🇮 Slovenščina](First-Run-and-Sign-In-sl) · [🇳🇴 Norsk bokmål](First-Run-and-Sign-In-nb) · [🇲🇾 Bahasa Melayu](First-Run-and-Sign-In-ms) · [🇮🇳 தமிழ்](First-Run-and-Sign-In-ta)
 
 # Første start og login
 
@@ -20,7 +20,7 @@ Der er **to forskellige logins**, og at blande dem sammen er den mest almindelig
 Fra en telefon eller en anden computer bruger du `http://<that-computer's-IP>:8787`.
 
 *(v2.9)* Hvis et andet program allerede bruger 8787, tager Toolkittet den næste ledige port (8788, 8789, derefter 8792–8799) og
-beholder den fremover; genvejene, ikonet i proceslinjen, telefonens QR-kode og **Indstillinger → Fjernadgang** viser det rigtige
+beholder den fremover; genvejene, ikonet i proceslinjen, telefonens QR-kode og **Indstillinger → Telefonadgang & notifikationer** viser det rigtige
 link.
 
 ## Trin 2 — Sæt din adgangskode til dashboardet
@@ -39,11 +39,11 @@ Du forbliver logget ind i den browser bagefter; du skal ikke skrive den hele tid
 
 Vælg din **region**, og log ind. Regionen skal matche den, din Lymow-konto blev oprettet i:
 
-- **US**
-- **Europa**
-- **Sydney**
-- **Hongkong**
-- **Singapore**
+- **USA Øst (Ohio) — Amerika**
+- **Europa (Irland)**
+- **Asien og Stillehavet (Sydney)**
+- **Asien og Stillehavet (Hongkong)**
+- **Asien og Stillehavet (Singapore)**
 
 > **Dukker plæneklipperen ikke op?** Ni ud af ti gange er det den forkerte region. Brug **Log ud** →
 > **Log ud på denne enhed** i toppen, og log ind igen med en anden.

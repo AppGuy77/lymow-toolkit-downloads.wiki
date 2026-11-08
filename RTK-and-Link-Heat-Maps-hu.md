@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](RTK-and-Link-Heat-Maps) · [🇳🇱 Nederlands](RTK-and-Link-Heat-Maps-nl) · [🇩🇪 Deutsch](RTK-and-Link-Heat-Maps-de) · [🇫🇷 Français](RTK-and-Link-Heat-Maps-fr) · [🇪🇸 Español](RTK-and-Link-Heat-Maps-es) · [🇩🇰 Dansk](RTK-and-Link-Heat-Maps-da) · [🇫🇮 Suomi](RTK-and-Link-Heat-Maps-fi) · [🇸🇪 Svenska](RTK-and-Link-Heat-Maps-sv) · [🇨🇿 Čeština](RTK-and-Link-Heat-Maps-cs) · [🇸🇰 Slovenčina](RTK-and-Link-Heat-Maps-sk) · **🇭🇺 Magyar** · [🇪🇪 Eesti](RTK-and-Link-Heat-Maps-et) · [🇱🇻 Latviešu](RTK-and-Link-Heat-Maps-lv) · [🇱🇹 Lietuvių](RTK-and-Link-Heat-Maps-lt) · [🇮🇹 Italiano](RTK-and-Link-Heat-Maps-it) · [🇵🇹 Português](RTK-and-Link-Heat-Maps-pt)
+🌐 [🇬🇧 English](RTK-and-Link-Heat-Maps) · [🇳🇱 Nederlands](RTK-and-Link-Heat-Maps-nl) · [🇩🇪 Deutsch](RTK-and-Link-Heat-Maps-de) · [🇫🇷 Français](RTK-and-Link-Heat-Maps-fr) · [🇪🇸 Español](RTK-and-Link-Heat-Maps-es) · [🇩🇰 Dansk](RTK-and-Link-Heat-Maps-da) · [🇫🇮 Suomi](RTK-and-Link-Heat-Maps-fi) · [🇸🇪 Svenska](RTK-and-Link-Heat-Maps-sv) · [🇨🇿 Čeština](RTK-and-Link-Heat-Maps-cs) · [🇸🇰 Slovenčina](RTK-and-Link-Heat-Maps-sk) · **🇭🇺 Magyar** · [🇪🇪 Eesti](RTK-and-Link-Heat-Maps-et) · [🇱🇻 Latviešu](RTK-and-Link-Heat-Maps-lv) · [🇱🇹 Lietuvių](RTK-and-Link-Heat-Maps-lt) · [🇮🇹 Italiano](RTK-and-Link-Heat-Maps-it) · [🇵🇹 Português](RTK-and-Link-Heat-Maps-pt) · [🇨🇳 简体中文](RTK-and-Link-Heat-Maps-zh) · [🇵🇱 Polski](RTK-and-Link-Heat-Maps-pl) · [🇭🇷 Hrvatski](RTK-and-Link-Heat-Maps-hr) · [🇸🇮 Slovenščina](RTK-and-Link-Heat-Maps-sl) · [🇳🇴 Norsk bokmål](RTK-and-Link-Heat-Maps-nb) · [🇲🇾 Bahasa Melayu](RTK-and-Link-Heat-Maps-ms) · [🇮🇳 தமிழ்](RTK-and-Link-Heat-Maps-ta)
 
 # RTK- és kapcsolati hőtérképek
 
@@ -101,7 +101,7 @@ Tehát:
 
 A határérték és a töltőállomás körüli sugár **▼ ▲ gombokkal, egy beírható mezővel** állítható, nem csúszkával. Tartsa lenyomva a gombot a gyors mozgáshoz; a lépésköz annál finomabb, minél kisebb a szám, így a 0,05 m ugyanolyan könnyen eltalálható, mint a 87 m – amit egy az egész tartományt átfogó csúszka soha nem tudna, főleg ujjal.
 
-**Mindkettő 100 m-ig megy.** Ez egy gyephez képtelenségnek hangzik, és egy gyephez az is. Azért van, hogy a garázsban, pajtában vagy a ház mögé bújtatott töltőállomások esetén is működjön, ahol a fűnyíró *több tíz méter* bizonytalanságot jelezhet, amíg ki nem tolat a nyílt terepre. Ilyen magas határérték beállítása gyakorlatilag azt jelenti: „itt ne védj” – ami pontosan helyes egy olyan helyen, ahol a fűnyíró amúgy is a kamerájával navigál.
+**A határ legfeljebb 100 m lehet; a töltőállomás körüli sugár legfeljebb 15 m.** A 100 m-es határ egy gyephez képtelenségnek hangzik, és egy gyephez az is. Azért van, hogy a garázsban, pajtában vagy a ház mögé bújtatott töltőállomások esetén is működjön, ahol a fűnyíró *több tíz méter* bizonytalanságot jelezhet, amíg ki nem tolat a nyílt terepre. Ilyen magas határérték beállítása gyakorlatilag azt jelenti: „itt ne legyen védelem” – ami pontosan helyes egy olyan helyen, ahol a fűnyíró amúgy is a kamerájával navigál.
 
 > **Ha valahol laza határértéket állított be, és mégis megáll**, győződjön meg róla, hogy a v1.39
 > vagy újabb verziót használja. Azelőtt egy nagyon rossz leolvasás miatt a Toolkit egyszerre a telek nagy részét vette figyelembe,
@@ -114,18 +114,18 @@ Ugyanez az elv a **rádiókapcsolatra** alkalmazva – és a legtöbb embernek e
 
 A LoRa holt pontjai a **terepet** követik, nem a gyepet. Egy fészer mögött, egy lejtőn lefelé, egy kőfalon túl: a kapcsolat ott minden alkalommal megszakad, és e helyek jó részén a fűnyíró tökéletesen tovább követi magát a kamerájával. Ott leállítani a nyírást nem biztonság, csak megszakítás. De két zónával arrébb, egy út mellett a megszakadt kapcsolat valóban ok a megállásra.
 
-Így minden zóna és átjáró három viselkedés egyikére állítható:
+Így minden zóna és átjáró a globális viselkedést követi, hacsak nem ad neki két felülírás egyikét:
 
 | Viselkedés | Mi történik ott |
 |---|---|
-| **Szünet a szokásos módon** (alapértelmezett) | A globális kapcsolatvédelmi beállítást használja |
-| **Csak teljes kiesésnél** | Egy valódi kiesés továbbra is szünetet okoz; egy pusztán *gyenge* kapcsolatot **itt** figyelmen kívül hagy |
+| *Nincs felülírás* (alapértelmezett) | A globális kapcsolatvédelmi beállítást használja. A **Felülírás törlése a kijelölteken** ide állít vissza egy helyet |
+| **Csak teljes kiesésnél (a gyengét figyelmen kívül hagyja)** | Egy valódi kiesés továbbra is szünetet okoz; egy pusztán *gyenge* kapcsolatot **itt** figyelmen kívül hagy |
 | **Itt soha ne szüneteljen** | A kapcsolatvédelem teljesen ki van kapcsolva azon a helyen |
 
-- Jelölje ki a zónákat/átjárókat a térképen, nyissa meg a 📡 **Kapcsolati hőtérkép ⚙️**-t, válassza ki a viselkedést, nyomja meg a **Viselkedés mentése a kijelöltekre** gombot. A mentett helyek 📡 jelvényt mutatnak, ha rájuk viszi az egeret.
+- Jelölje ki a zónákat/átjárókat a térképen, nyissa meg a 📡 **Kapcsolati hőtérkép ⚙️**-t, válassza ki a **Viselkedés a kijelöltekhez** értéket, nyomja meg a **Viselkedés mentése a kijelöltekre** gombot. A mentett helyek 📡 jelvényt mutatnak, ha rájuk viszi az egeret.
 - Ahol a fűnyíró egyszerre több helyen is lehet, a **legszigorúbb** választás érvényesül – egy kivétel soha nem írja felül a szigorúbb szomszédot.
 - Egy zónánkénti beállítás mindig csak *lazább* lehet a globálisnál, szigorúbb soha.
-- A **töltőállomás közelének átugrása** itt is működik, ugyanazon okból, mint a pontosságvédelemnél: egy épületben lévő töltőállomás állandó holt pont, és ott megállni azt jelenti, hogy a fűnyíró pont azon az egy helyen ragad, ahonnan ki kell tudnia hajtani.
+- A **Kihagyás a töltőállomás közelében** itt is működik, ugyanazon okból, mint a pontosságvédelemnél: egy épületben lévő töltőállomás állandó holt pont, és ott megállni azt jelenti, hogy a fűnyíró pont azon az egy helyen ragad, ahonnan ki kell tudnia hajtani.
 
 > **Kezdje szűken.** Csak azt a konkrét holt pontot mentesítse, amelyet a Kapcsolati hőtérképen megerősített – ne
 > a telek egész felét. A védelem azért van, mert egy fűnyíró, amely elveszti a korrekciókat, kicsúszhat a határon,
@@ -139,7 +139,7 @@ A mindezekre reagáló védelmek – a nyírás szüneteltetése és folytatása
 2. **Először a Kapcsolati hőtérképet nézze meg.** Bármely tartósan rossz terület bázis-elhelyezési vagy terepbeli probléma – ezt javítsa, mielőtt bármi mást hangolna.
 3. **Aztán nézze meg a Pontossági hőtérképet.** A fák alatt vagy a ház mellett tartósan gyenge foltok fizika kérdései; tervezzen ezek köré.
 4. **Állítson be zónánkénti pontossági határértékeket** – szigorút ott, ahol egy hiba drága, lazát ott, ahol nem.
-5. **Mentesítse a megerősített LoRa holt pontokat** – azokat, amelyeket a Kapcsolati hőtérkép minden alkalommal pirosan mutat, és ahol tudja, hogy a fűnyíró rendben tovább megy. Először a *Csak teljes kiesésnél* opciót használja; az *Itt soha ne szüneteljen* csak ott, ahol még egy teljes kiesés sem okoz gondot.
+5. **Mentesítse a megerősített LoRa holt pontokat** – azokat, amelyeket a Kapcsolati hőtérkép minden alkalommal pirosan mutat, és ahol tudja, hogy a fűnyíró rendben tovább megy. Először a *Csak teljes kiesésnél (a gyengét figyelmen kívül hagyja)* opciót használja; az *Itt soha ne szüneteljen* csak ott, ahol még egy teljes kiesés sem okoz gondot.
 6. **Kapcsolja be a védelmeket** az egyes hőtérképek ⚙️ ablakában, hogy a fűnyíró tényleg megálljon, ne vakon
    nyírjon. Minden védelem önállóan működik — a Beállításokban semminek nem kell bekapcsolva lennie, és az ablak élőben
    mutatja, mit lát a védelem és mit tenne.

@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Remote-Tab) · [🇳🇱 Nederlands](Remote-Tab-nl) · [🇩🇪 Deutsch](Remote-Tab-de) · [🇫🇷 Français](Remote-Tab-fr) · **🇪🇸 Español** · [🇩🇰 Dansk](Remote-Tab-da) · [🇫🇮 Suomi](Remote-Tab-fi) · [🇸🇪 Svenska](Remote-Tab-sv) · [🇨🇿 Čeština](Remote-Tab-cs) · [🇸🇰 Slovenčina](Remote-Tab-sk) · [🇭🇺 Magyar](Remote-Tab-hu) · [🇪🇪 Eesti](Remote-Tab-et) · [🇱🇻 Latviešu](Remote-Tab-lv) · [🇱🇹 Lietuvių](Remote-Tab-lt) · [🇮🇹 Italiano](Remote-Tab-it) · [🇵🇹 Português](Remote-Tab-pt)
+🌐 [🇬🇧 English](Remote-Tab) · [🇳🇱 Nederlands](Remote-Tab-nl) · [🇩🇪 Deutsch](Remote-Tab-de) · [🇫🇷 Français](Remote-Tab-fr) · **🇪🇸 Español** · [🇩🇰 Dansk](Remote-Tab-da) · [🇫🇮 Suomi](Remote-Tab-fi) · [🇸🇪 Svenska](Remote-Tab-sv) · [🇨🇿 Čeština](Remote-Tab-cs) · [🇸🇰 Slovenčina](Remote-Tab-sk) · [🇭🇺 Magyar](Remote-Tab-hu) · [🇪🇪 Eesti](Remote-Tab-et) · [🇱🇻 Latviešu](Remote-Tab-lv) · [🇱🇹 Lietuvių](Remote-Tab-lt) · [🇮🇹 Italiano](Remote-Tab-it) · [🇵🇹 Português](Remote-Tab-pt) · [🇨🇳 简体中文](Remote-Tab-zh) · [🇵🇱 Polski](Remote-Tab-pl) · [🇭🇷 Hrvatski](Remote-Tab-hr) · [🇸🇮 Slovenščina](Remote-Tab-sl) · [🇳🇴 Norsk bokmål](Remote-Tab-nb) · [🇲🇾 Bahasa Melayu](Remote-Tab-ms) · [🇮🇳 தமிழ்](Remote-Tab-ta)
 
 # 📷 Pestaña Control remoto
 
@@ -50,11 +50,11 @@ botones se encargan de la velocidad de las cuchillas, la altura del plato, la ve
 cámara a pantalla completa** por sí solo, así que en un móvil no cambias entre las dos; el botón **Start** enciende y apaga la cámara y
 los controles. **Configurar el mando** (Control remoto → Opciones de control remoto) te guía paso a paso una vez por tipo de dispositivo —
 encuéntralo, elige arriba / abajo / izquierda / derecha, asigna los botones — y aparece un ✓ cuando un tipo de dispositivo está configurado. La palanca
-analógica es proporcional; el **D-pad** conduce con la Respuesta de las flechas. Los avisos en pantalla (como «¿Encender las cuchillas?»)
+analógica es proporcional; el **D-pad** conduce con la Respuesta de las flechas. Los avisos en pantalla (como «¿Encender las cuchillas del robot?»)
 se pueden responder desde el mando. Solo conduce mientras hay imagen de la cámara en directo, igual que el joystick. La mayoría de los
 mandos Xbox, PlayStation y MFi funcionan sin configuración.
 
-**Qué mando** *(v2.12.2)*. Algunos auriculares Bluetooth aparecen en el navegador como un mando de juego. El mando en el que pulsa un botón en **Configurar el mando** es el que lee el mando a distancia, y se recuerda para este tipo de dispositivo; pase el cursor sobre **Conectado** o **Ninguna** en la pestaña Mando a distancia para ver qué mando escucha el Toolkit. Si el mando recordado está apagado, el mando a distancia muestra Ninguna aunque el auricular esté encendido.
+**Qué mando** *(v2.12.2)*. Algunos auriculares Bluetooth aparecen en el navegador como un mando de juego. El mando en el que pulsas un botón en **Configurar el mando** es el que lee el mando a distancia, y se recuerda para este tipo de dispositivo; pasa el cursor sobre **Conectado** o **Ninguna** en la pestaña Mando a distancia para ver qué mando escucha el Toolkit. Si el mando recordado está apagado, el mando a distancia muestra Ninguna aunque el auricular esté encendido.
 
 **La imagen por WiFi se mantiene lista** *(v2.9.2)*: después de salir del Control remoto o de cerrar una vista de cámara, la imagen por WiFi se mantiene
 lista durante 5 minutos en tu red doméstica, así que se vuelve a abrir al instante. **Detener cámara** la termina de inmediato. No usa datos de la nube
@@ -80,7 +80,7 @@ ahí las cuchillas se detienen. Con 4G gasta datos móviles todo el tiempo.
 
 **En el móvil, toca la imagen para iniciar la cámara** *(v2.7.1)*. En lugar de desplazarte hasta un botón, toca la zona de la cámara — dice **toca para iniciar la cámara** — y arranca y pasa a pantalla completa en horizontal por sí sola. El joystick siempre queda por encima de todo lo demás. El **minimapa de posición se ajusta al tamaño de tu pantalla**, se cierra con un toque y se vuelve a abrir desde el botón del **mapa** de la esquina, así que nunca tapa el joystick ni los botones de las cuchillas.
 
-La **velocidad de conducción** se ajusta ahí mismo, en la pestaña Control remoto.
+La **Velocidad máx. de conducción** se ajusta ahí mismo, en la pestaña Control remoto.
 
 > **Nota sobre la «velocidad de desplazamiento»:** la velocidad de *corte* del robot se fija al inicio de un corte, no
 > en directo. No existe ningún comando por la nube para cambiar lo rápido que avanza a mitad de un corte — ese es
@@ -94,8 +94,8 @@ La **velocidad de conducción** se ajusta ahí mismo, en la pestaña Control rem
   el robot — primero detiene la cámara y las cuchillas y saca al primer robot del control remoto, así que
   el joystick nunca puede conducir un robot con la imagen de otro.
 - **Una página que desaparece en plena conducción** (pestaña cerrada, móvil bloqueado, red perdida) no puede enviar su orden de parada, así que
-  el Toolkit la envía: el robot se detiene en menos de un segundo, y el registro de eventos dice **Control remoto: se detuvo el
-  robot — la página que lo conducía dejó de responder**.
+  el Toolkit la envía: el robot se detiene en menos de un segundo, y el registro de eventos dice **🛑 Control remoto: el robot se ha detenido**
+  (… la página que lo controlaba dejó de responder a mitad de la conducción).
 - **Un robot dejado en control remoto** por el Toolkit — cuchillas apagadas, nadie conduciéndolo ni viendo su
   cámara — sale de él al cabo de un minuto aproximadamente; un corte en curso se pausa, nunca se cancela. El control remoto
   iniciado desde la aplicación oficial nunca se toca. Si activas **Mantener la cámara encendida** *(v2.8.4)*, solo **Detener
@@ -121,8 +121,8 @@ La cámara transmite tanto si el robot está en la **Wi-Fi** de casa como fuera,
   significa que la dirección no responde al Toolkit; aun así se prueba el enlace directo. **Ajustes → Cámara — niveles de señal**
   muestra la red de cada robot: la Wi-Fi a la que se conectó, su dirección y si responde.
 - El estado **siempre te dice en cuál estás**, para que sepas cuándo estás gastando datos móviles. En el móvil es corto — **🛜** para Wi-Fi, **4G** para datos móviles — en lugar de una línea larga que antes se salía del borde de la pantalla *(v2.7.1)*.
-- **Fuera de casa, o cuando el enlace directo no se forma, la imagen llega «a través del Toolkit»** (v2.1.8): el
-  Toolkit toma la cámara del cortacésped por tu red de casa y te la retransmite por su propia conexión con sesión
+- **Fuera de casa, o cuando el enlace directo no se forma, la imagen llega «WiFi a través del Toolkit»** (v2.1.8): el
+  Toolkit toma la cámara del robot por tu red de casa y te la retransmite por su propia conexión con sesión
   iniciada — a través del enlace para fuera de casa, Home Assistant y Nabu Casa. Cuando el relé no puede mostrar imagen, el
   estado dice exactamente por qué.
 - **En una página `http://` normal** — Home Assistant en tu red, o `http://<address>:8787` — *(v2.9)* un navegador de Windows
@@ -133,11 +133,11 @@ La cámara transmite tanto si el robot está en la **Wi-Fi** de casa como fuera,
   que es rápido, y después pasa al **enlace Wi-Fi directo** del propio robot en cuanto este conecta — con el mismo retraso, nunca
   a través de la nube. Si el enlace directo no puede conectar, la imagen sigue como estaba, el **Registro de eventos** dice por qué, y
   no se vuelve a intentar en ese navegador durante 30 minutos.
-- Un control **Enlace de cámara** (**Auto / Wi-Fi / 4G**) te permite forzarlo. Déjalo en **Auto**,
+- Un control **Enlace de cámara** (**Auto / WiFi / 4G**) te permite forzarlo. Déjalo en **Auto**,
   o elige **4G** si tu robot solo funciona con datos móviles. Está en ambas vistas de cámara, en pantalla
-  completa y en cada cámara de la cuadrícula — un ajuste por cortacésped, guardado en el servidor, así que es
+  completa y en cada cámara de la cuadrícula — un ajuste por robot, guardado en el servidor, así que es
   el mismo en cada dispositivo desde el que inicies sesión y siempre vuelve a tu última elección. Un
-  cortacésped que nunca ajustaste usa Auto.
+  robot que nunca ajustaste usa Auto.
 - **Los niveles de señal son tuyos** (v2.1.5). Por defecto la imagen se reconecta cuando la Wi-Fi del robot
   marca -70 dBm o mejor, y Auto deja la Wi-Fi cuando la imagen pierde aproximadamente la mitad de sus fotogramas.
   Si tu robot trabaja con una señal más débil en parte del jardín, abre **Ajustes → Cámara** y mueve
@@ -172,7 +172,7 @@ La cámara transmite tanto si el robot está en la **Wi-Fi** de casa como fuera,
   robot fuera de la estación.
 - El arranque por 4G se vigila: si no llega vídeo, reintenta **una vez** automáticamente y después
   te dice claramente que no pudo arrancar, en lugar de quedarse girando para siempre.
-- Una transmisión que se corta a mitad dice **«conexión perdida»** en lugar de parecer que sigue
+- Una transmisión que se corta a mitad dice **«Enlace perdido · esperando…»** en lugar de parecer que sigue
   arrancando.
 
 Más en **[Solución de problemas](Troubleshooting-es)**.
@@ -216,7 +216,7 @@ Potencia, Turbo — así que el toolkit muestra nombres en lugar de valores de r
 a las que la cuchilla está girando de verdad se ven en el diagnóstico de
 **[Datos avanzados](Advanced-Data-Tab-es)**.)
 
-**La velocidad de las cuchillas son cuatro botones** — Eco, Estándar, Potencia, Turbo. Elige uno y pulsa **Aplicar**.
+**La velocidad de las cuchillas son cuatro botones** — Eco, Estándar, Potencia, Turbo. Elige uno y pulsa **Aplicar ajustes**.
 
 **Lo que ves es lo que hacen las cuchillas.** Mientras las cuchillas giran, el botón iluminado es la velocidad a la que
 están girando de verdad, no la que elegiste — pulsar Turbo sin pulsar Aplicar no
@@ -227,19 +227,19 @@ giran en manual, el toolkit **las detiene** antes que mostrarte un valor descono
 
 Conducir a mano ya no significa salir de la imagen. En la vista a pantalla completa de esta pestaña tienes:
 
-- **Botones de velocidad de las cuchillas** — Eco, Est., Pot., Turbo y **Apagar**. Desde la **v2.7.1** son una fila compacta **centrada justo debajo de la barra de estado**, así que ya no tapan el botón del mapa de la esquina. Si las cuchillas ya están girando, tocar una velocidad la cambia de inmediato. Si están apagadas, tocar una **las arranca**, así que pregunta antes y sigue necesitando la cámara en directo.
-- **Velocidad de conducción** y **altura de corte** en la parte inferior. La velocidad de conducción se aplica al instante (no se
+- **Botones de velocidad de las cuchillas** — Eco, Est., Pot., Turbo y **Desactivado**. Desde la **v2.7.1** son una fila compacta **centrada justo debajo de la barra de estado**, así que ya no tapan el botón del mapa de la esquina. Si las cuchillas ya están girando, tocar una velocidad la cambia de inmediato. Si están apagadas, tocar una **las arranca**, así que pregunta antes y sigue necesitando la cámara en directo.
+- **Conducir** (velocidad de conducción) y **Plato** (altura de corte) en la parte inferior. La velocidad de conducción se aplica al instante (no se
   envía nada al robot hasta que realmente lo diriges); la altura de corte se envía cuando sueltas el deslizador.
-- **Botones de tarea** — **Reanudar / Pausar**, **Estación** y **Cancelar tarea** — para que puedas detener, enviar a la estación o reanudar el robot sin salir del vídeo. Si el robot se ha detenido por un error, un banner te dice por qué y el botón Estación se convierte en **⚠ Borrar error**. Estos mismos botones están también en la cámara emergente de la página Vista general, que ya no es solo de visualización.
+- **Botones de tarea** — **Iniciar corte / Pausar / Reanudar**, **Estación** y **Cancelar tarea** — para que puedas detener, enviar a la estación o reanudar el robot sin salir del vídeo. Si el robot se ha detenido por un error, un banner te dice por qué y el botón Estación se convierte en **⚠ Borrar error**. Estos mismos botones están también en la cámara emergente de la página Resumen, que ya no es solo de visualización.
 
 **El control remoto borra un error por ti.** Un robot detenido por un error no se moverá cuando muevas el joystick hasta que el error se borre. Desde **v1.53.0**, abrir la cámara para conducir el robot a mano borra automáticamente un error que lo había detenido, así que se mueve en cuanto lo diriges — recibes un mensaje que te avisa de que ha ocurrido.
 
 Desde la **v1.50.2** el deslizador de altura de corte **sigue el estado del robot** — muestra la altura de corte, de pasillo o
 de estación que el robot está usando realmente, y se aplica en el robot cuando arranca la cámara remota. Un
-interruptor opcional **Recordar mis ajustes de Control remoto** usa en su lugar la altura que aplicaste aquí por última vez. El
+interruptor opcional **Guardar mis ajustes** usa en su lugar la altura que aplicaste aquí por última vez. El
 plato nunca se mueve mientras un corte está en marcha.
 
-**Apagar** detiene las cuchillas y sale del control remoto — la cámara sigue transmitiendo y el
+**Desactivado** detiene las cuchillas y sale del control remoto — la cámara sigue transmitiendo y el
 joystick sigue activo, así que moverlo te devuelve directamente a él.
 
 ### Mostrar en la cámara *(v2.9)*
@@ -303,7 +303,10 @@ retoma la grabación *(v2.13.1)*.
 
 También están en la aplicación oficial, así que son ajustes reales del robot:
 
-- **Enlace 4G / móvil de respaldo** — activa o desactiva el enlace móvil del robot.
+- **Prioridad de red** — en **Ajustes → Conectividad** (no hay interruptor para activar/desactivar el 4G): **Preferir WiFi** — el
+  robot usa la WiFi cuando está disponible y pasa al 4G por sí solo si la WiFi se cae — o **Preferir 4G** — siempre
+  usa datos móviles cuando hay 4G disponible, y pueden aplicarse cargos por datos móviles. Es el mismo ajuste que
+  Ajustes → Red → Prioridad de red en la aplicación oficial. Qué enlace usa la *cámara* lo decide la opción **Enlace de cámara** de arriba.
 - **Luz** — el botón redondo 💡 de la cámara enciende o apaga las luces. Muestra lo que informa el
   **propio robot**: tu toque se mantiene hasta que el siguiente informe del robot coincide, y si el
   robot deja caer la orden el Toolkit la reenvía, hasta tres veces, antes de mostrar el estado del

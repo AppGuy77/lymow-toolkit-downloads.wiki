@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](RTK-and-Link-Heat-Maps) · [🇳🇱 Nederlands](RTK-and-Link-Heat-Maps-nl) · [🇩🇪 Deutsch](RTK-and-Link-Heat-Maps-de) · [🇫🇷 Français](RTK-and-Link-Heat-Maps-fr) · [🇪🇸 Español](RTK-and-Link-Heat-Maps-es) · [🇩🇰 Dansk](RTK-and-Link-Heat-Maps-da) · **🇫🇮 Suomi** · [🇸🇪 Svenska](RTK-and-Link-Heat-Maps-sv) · [🇨🇿 Čeština](RTK-and-Link-Heat-Maps-cs) · [🇸🇰 Slovenčina](RTK-and-Link-Heat-Maps-sk) · [🇭🇺 Magyar](RTK-and-Link-Heat-Maps-hu) · [🇪🇪 Eesti](RTK-and-Link-Heat-Maps-et) · [🇱🇻 Latviešu](RTK-and-Link-Heat-Maps-lv) · [🇱🇹 Lietuvių](RTK-and-Link-Heat-Maps-lt) · [🇮🇹 Italiano](RTK-and-Link-Heat-Maps-it) · [🇵🇹 Português](RTK-and-Link-Heat-Maps-pt)
+🌐 [🇬🇧 English](RTK-and-Link-Heat-Maps) · [🇳🇱 Nederlands](RTK-and-Link-Heat-Maps-nl) · [🇩🇪 Deutsch](RTK-and-Link-Heat-Maps-de) · [🇫🇷 Français](RTK-and-Link-Heat-Maps-fr) · [🇪🇸 Español](RTK-and-Link-Heat-Maps-es) · [🇩🇰 Dansk](RTK-and-Link-Heat-Maps-da) · **🇫🇮 Suomi** · [🇸🇪 Svenska](RTK-and-Link-Heat-Maps-sv) · [🇨🇿 Čeština](RTK-and-Link-Heat-Maps-cs) · [🇸🇰 Slovenčina](RTK-and-Link-Heat-Maps-sk) · [🇭🇺 Magyar](RTK-and-Link-Heat-Maps-hu) · [🇪🇪 Eesti](RTK-and-Link-Heat-Maps-et) · [🇱🇻 Latviešu](RTK-and-Link-Heat-Maps-lv) · [🇱🇹 Lietuvių](RTK-and-Link-Heat-Maps-lt) · [🇮🇹 Italiano](RTK-and-Link-Heat-Maps-it) · [🇵🇹 Português](RTK-and-Link-Heat-Maps-pt) · [🇨🇳 简体中文](RTK-and-Link-Heat-Maps-zh) · [🇵🇱 Polski](RTK-and-Link-Heat-Maps-pl) · [🇭🇷 Hrvatski](RTK-and-Link-Heat-Maps-hr) · [🇸🇮 Slovenščina](RTK-and-Link-Heat-Maps-sl) · [🇳🇴 Norsk bokmål](RTK-and-Link-Heat-Maps-nb) · [🇲🇾 Bahasa Melayu](RTK-and-Link-Heat-Maps-ms) · [🇮🇳 தமிழ்](RTK-and-Link-Heat-Maps-ta)
 
 # RTK- ja yhteyskartat
 
@@ -126,7 +126,7 @@ Raja ja latausaseman säde käyttävät **▼ ▲ -painikkeita ja ruutua, johon 
 painiketta pohjassa liikkuaksesi nopeasti; askelkoko hienonee mitä pienempi luku on, joten 0,05 m on yhtä helppo
 osua kuin 87 m — mihin koko välin kattava liukusäädin ei koskaan pystyisi, etenkään peukalolla.
 
-**Molemmat yltävät 100 m:iin asti.** Se kuulostaa nurmikolle järjettömältä, ja nurmikolle se onkin. Se on olemassa latausasemia
+**Raja yltää 100 m:iin asti; latausaseman säde yltää 15 m:iin asti.** 100 m:n raja kuulostaa nurmikolle järjettömältä, ja nurmikolle se onkin. Se on olemassa latausasemia
 varten, jotka ovat autotallissa, ladossa tai talon takana piilossa, joissa leikkuri voi ilmoittaa *kymmeniä metrejä*
 epävarmuutta, kunnes se peruuttaa avoimeen tilaan. Näin korkean rajan asettaminen tarkoittaa käytännössä
 ”älä vahdi täällä” — mikä on juuri oikein paikassa, jossa leikkuri navigoi joka tapauksessa kameransa avulla.
@@ -145,15 +145,15 @@ takana: yhteys katkeaa siellä joka ikinen kerta, ja monissa niistä paikoista l
 seuraamista täysin hyvin kameransa avulla. Leikkuun pysäyttäminen siellä ei ole turvallisuutta, se on vain
 keskeytys. Mutta kaksi aluetta kauempana, tien vieressä, katkennut yhteys on aidosti syy pysähtyä.
 
-Kukin alue ja käytävä voidaan siis asettaa yhteen kolmesta toiminnasta:
+Kukin alue ja käytävä noudattaa siis yleistä toimintaasi, ellet anna sille toista kahdesta ohituksesta:
 
 | Toiminta | Mitä siellä tapahtuu |
 |---|---|
-| **Keskeytä normaalisti** (oletus) | Käyttää yleistä yhteysvahtiasetustasi |
-| **Vain täydessä katkoksessa** | Todellinen katkos keskeyttää yhä; pelkkä *heikko* yhteys ohitetaan **täällä** |
+| *Ei ohitusta* (oletus) | Käyttää yleistä yhteysvahtiasetustasi. **Poista ohitus valituilta** palauttaa kohdan tähän |
+| **Vain täydellä katkolla (ohita heikko)** | Todellinen katkos keskeyttää yhä; pelkkä *heikko* yhteys ohitetaan **täällä** |
 | **Älä koskaan keskeytä tässä** | Yhteysvahti on kyseisessä kohdassa kokonaan pois päältä |
 
-- Valitse alueet/käytävät kartalta, avaa 📡 **Yhteyskartan ⚙️**, valitse toiminta ja paina
+- Valitse alueet/käytävät kartalta, avaa 📡 **Yhteyskartan ⚙️**, valitse **Toiminta valituille** ja paina
   **Tallenna toiminta valituille**. Tallennetut kohdat näyttävät 📡-merkin hiiren päällä.
 - Siellä missä leikkuri voi olla useammassa yhtä aikaa, sovelletaan **tiukinta** valintaa —
   poikkeus ei koskaan ohita tiukempaa naapuria.
@@ -178,7 +178,7 @@ Vahdit, jotka toimivat kaiken tämän perusteella — keskeyttävät ja jatkavat
    fysiikkaa; suunnittele niiden ympäri.
 4. **Aseta aluekohtaiset tarkkuusrajat** — tiukka siellä missä virhe on kallis, löysä siellä missä ei ole.
 5. **Vapauta vahvistetut LoRa-katvekohdat** — ne, jotka Yhteyskartta näyttää punaisena joka kerta ja joissa
-   tiedät leikkurin jatkavan hyvin. Käytä ensin *Vain täydessä katkoksessa* -vaihtoehtoa; turvaudu *Älä koskaan keskeytä tässä* -vaihtoehtoon
+   tiedät leikkurin jatkavan hyvin. Käytä ensin *Vain täydellä katkolla (ohita heikko)* -vaihtoehtoa; turvaudu *Älä koskaan keskeytä tässä* -vaihtoehtoon
    vain siellä, missä edes täysi katkos ei aiheuta ongelmia.
 6. **Kytke vartijat päälle** kummankin lämpökartan ⚙️-ikkunassa, jotta leikkuri todella keskeyttää sen sijaan, että
    leikkaisi sokkona. Jokainen vartija toimii itsenäisesti — Asetuksissa ei tarvitse olla mitään päällä, ja ikkuna

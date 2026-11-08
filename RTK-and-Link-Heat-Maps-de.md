@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](RTK-and-Link-Heat-Maps) · [🇳🇱 Nederlands](RTK-and-Link-Heat-Maps-nl) · **🇩🇪 Deutsch** · [🇫🇷 Français](RTK-and-Link-Heat-Maps-fr) · [🇪🇸 Español](RTK-and-Link-Heat-Maps-es) · [🇩🇰 Dansk](RTK-and-Link-Heat-Maps-da) · [🇫🇮 Suomi](RTK-and-Link-Heat-Maps-fi) · [🇸🇪 Svenska](RTK-and-Link-Heat-Maps-sv) · [🇨🇿 Čeština](RTK-and-Link-Heat-Maps-cs) · [🇸🇰 Slovenčina](RTK-and-Link-Heat-Maps-sk) · [🇭🇺 Magyar](RTK-and-Link-Heat-Maps-hu) · [🇪🇪 Eesti](RTK-and-Link-Heat-Maps-et) · [🇱🇻 Latviešu](RTK-and-Link-Heat-Maps-lv) · [🇱🇹 Lietuvių](RTK-and-Link-Heat-Maps-lt) · [🇮🇹 Italiano](RTK-and-Link-Heat-Maps-it) · [🇵🇹 Português](RTK-and-Link-Heat-Maps-pt)
+🌐 [🇬🇧 English](RTK-and-Link-Heat-Maps) · [🇳🇱 Nederlands](RTK-and-Link-Heat-Maps-nl) · **🇩🇪 Deutsch** · [🇫🇷 Français](RTK-and-Link-Heat-Maps-fr) · [🇪🇸 Español](RTK-and-Link-Heat-Maps-es) · [🇩🇰 Dansk](RTK-and-Link-Heat-Maps-da) · [🇫🇮 Suomi](RTK-and-Link-Heat-Maps-fi) · [🇸🇪 Svenska](RTK-and-Link-Heat-Maps-sv) · [🇨🇿 Čeština](RTK-and-Link-Heat-Maps-cs) · [🇸🇰 Slovenčina](RTK-and-Link-Heat-Maps-sk) · [🇭🇺 Magyar](RTK-and-Link-Heat-Maps-hu) · [🇪🇪 Eesti](RTK-and-Link-Heat-Maps-et) · [🇱🇻 Latviešu](RTK-and-Link-Heat-Maps-lv) · [🇱🇹 Lietuvių](RTK-and-Link-Heat-Maps-lt) · [🇮🇹 Italiano](RTK-and-Link-Heat-Maps-it) · [🇵🇹 Português](RTK-and-Link-Heat-Maps-pt) · [🇨🇳 简体中文](RTK-and-Link-Heat-Maps-zh) · [🇵🇱 Polski](RTK-and-Link-Heat-Maps-pl) · [🇭🇷 Hrvatski](RTK-and-Link-Heat-Maps-hr) · [🇸🇮 Slovenščina](RTK-and-Link-Heat-Maps-sl) · [🇳🇴 Norsk bokmål](RTK-and-Link-Heat-Maps-nb) · [🇲🇾 Bahasa Melayu](RTK-and-Link-Heat-Maps-ms) · [🇮🇳 தமிழ்](RTK-and-Link-Heat-Maps-ta)
 
 # RTK- und Verbindungs-Heatmaps
 
@@ -135,7 +135,7 @@ Schieberegler. Halte eine Taste gedrückt, um schnell zu springen; die Schrittwe
 Zahl, sodass 0,05 m genauso leicht zu treffen ist wie 87 m — was ein Schieberegler über den ganzen Bereich nie
 könnte, schon gar nicht mit dem Daumen.
 
-**Beide gehen bis 100 m.** Für einen Rasen klingt das absurd, und für einen Rasen ist es das auch. Es gibt das für
+**Der Grenzwert geht bis 100 m; der Ladestations-Radius bis 15 m.** Ein Grenzwert von 100 m klingt für einen Rasen absurd, und für einen Rasen ist er das auch. Es gibt ihn für
 Ladestationen in einer Garage, einer Scheune oder hinter dem Haus versteckt, wo der Mäher *zig Meter*
 Unsicherheit melden kann, bis er ins Freie zurückgesetzt hat. Einen so hohen Grenzwert zu setzen heißt praktisch
 „hier nicht schützen“ — was genau richtig ist an einer Stelle, an der der Mäher ohnehin per Kamera navigiert.
@@ -155,15 +155,15 @@ per Kamera trotzdem einwandfrei weiter. Den Mähvorgang dort zu stoppen ist kein
 Unterbrechung. Aber zwei Zonen weiter, neben einer Straße, ist eine abgerissene Verbindung tatsächlich ein Grund
 anzuhalten.
 
-Deshalb lässt sich für jede Zone und jeden Verbindungsweg eines von drei Verhalten einstellen:
+Deshalb behält jede Zone und jeder Verbindungsweg dein globales Verhalten, sofern du ihm nicht eine von zwei Überschreibungen gibst:
 
 | Verhalten | Was dort passiert |
 |---|---|
-| **Normal pausieren** (Standard) | Verwendet deine globale Verbindungsschutz-Einstellung |
-| **Nur bei komplettem Abriss** | Ein echter Abriss pausiert weiterhin; eine bloß *schwache* Verbindung wird **hier** ignoriert |
+| *Keine Überschreibung* (Standard) | Verwendet deine globale Verbindungsschutz-Einstellung. **Überschreibung bei Auswahl löschen** setzt eine Stelle hierauf zurück |
+| **Nur bei komplettem Abbruch (schwach ignorieren)** | Ein echter Abriss pausiert weiterhin; eine bloß *schwache* Verbindung wird **hier** ignoriert |
 | **Hier nie pausieren** | Der Verbindungsschutz ist für diese Stelle komplett aus |
 
-- Wähle Zonen/Verbindungswege auf der Karte aus, öffne die 📡 **Verbindungs-Heatmap ⚙️**, wähle das Verhalten und
+- Wähle Zonen/Verbindungswege auf der Karte aus, öffne die 📡 **Verbindungs-Heatmap ⚙️**, wähle **Verhalten für ausgewählte** und
   drücke **Verhalten für Auswahl speichern**. Gespeicherte Stellen zeigen beim Darüberfahren ein 📡-Abzeichen.
 - Wo der Mäher in mehr als einer gleichzeitig sein könnte, gilt die **strengste** Wahl — eine Ausnahme übersteuert
   nie einen strengeren Nachbarn.
@@ -188,7 +188,7 @@ Die Schutzfunktionen, die auf all das reagieren — den Mähvorgang pausieren un
    plane um sie herum.
 4. **Setze Präzisionsgrenzwerte pro Zone** — streng, wo ein Fehler teuer ist, locker, wo nicht.
 5. **Nimm die bestätigten LoRa-Funklöcher aus** — die, die die Verbindungs-Heatmap jedes Mal rot zeigt und wo du
-   weißt, dass der Mäher problemlos weiterfährt. Verwende zuerst *Nur bei komplettem Abriss*; greife zu *Hier nie
+   weißt, dass der Mäher problemlos weiterfährt. Verwende zuerst *Nur bei komplettem Abbruch (schwach ignorieren)*; greife zu *Hier nie
    pausieren* nur dort, wo selbst ein kompletter Abriss keine Probleme macht.
 6. **Schalte die Schutzfunktionen ein** im ⚙️-Fenster der jeweiligen Heatmap, damit der Mäher wirklich pausiert, statt
    blind zu mähen. Jeder Schutz arbeitet für sich — nichts in den Einstellungen muss dafür an sein, und das

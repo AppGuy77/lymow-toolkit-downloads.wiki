@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Settings-Tab) · [🇳🇱 Nederlands](Settings-Tab-nl) · [🇩🇪 Deutsch](Settings-Tab-de) · [🇫🇷 Français](Settings-Tab-fr) · [🇪🇸 Español](Settings-Tab-es) · [🇩🇰 Dansk](Settings-Tab-da) · [🇫🇮 Suomi](Settings-Tab-fi) · [🇸🇪 Svenska](Settings-Tab-sv) · [🇨🇿 Čeština](Settings-Tab-cs) · [🇸🇰 Slovenčina](Settings-Tab-sk) · [🇭🇺 Magyar](Settings-Tab-hu) · [🇪🇪 Eesti](Settings-Tab-et) · **🇱🇻 Latviešu** · [🇱🇹 Lietuvių](Settings-Tab-lt) · [🇮🇹 Italiano](Settings-Tab-it) · [🇵🇹 Português](Settings-Tab-pt)
+🌐 [🇬🇧 English](Settings-Tab) · [🇳🇱 Nederlands](Settings-Tab-nl) · [🇩🇪 Deutsch](Settings-Tab-de) · [🇫🇷 Français](Settings-Tab-fr) · [🇪🇸 Español](Settings-Tab-es) · [🇩🇰 Dansk](Settings-Tab-da) · [🇫🇮 Suomi](Settings-Tab-fi) · [🇸🇪 Svenska](Settings-Tab-sv) · [🇨🇿 Čeština](Settings-Tab-cs) · [🇸🇰 Slovenčina](Settings-Tab-sk) · [🇭🇺 Magyar](Settings-Tab-hu) · [🇪🇪 Eesti](Settings-Tab-et) · **🇱🇻 Latviešu** · [🇱🇹 Lietuvių](Settings-Tab-lt) · [🇮🇹 Italiano](Settings-Tab-it) · [🇵🇹 Português](Settings-Tab-pt) · [🇨🇳 简体中文](Settings-Tab-zh) · [🇵🇱 Polski](Settings-Tab-pl) · [🇭🇷 Hrvatski](Settings-Tab-hr) · [🇸🇮 Slovenščina](Settings-Tab-sl) · [🇳🇴 Norsk bokmål](Settings-Tab-nb) · [🇲🇾 Bahasa Melayu](Settings-Tab-ms) · [🇮🇳 தமிழ்](Settings-Tab-ta)
 
 # ⚙️ Cilne “Iestatījumi”
 
@@ -25,8 +25,8 @@ Atzīmējiet, kas tiek pārvietots:
 |---|---|
 | **Zonu un pļaušanas iestatījumi** | katras zonas precizitātes ierobežojumi, savienojuma aizsarga režīmi un pļaušanas iestatījumi (augstums, pļaušanas ātrums, asmeņi, raksts, atstarpes, perimetrs), plus jūsu globālie pļaušanas iestatījumi |
 | **Drošība, aizsargi, karšu krāsu joslas un svaigums** | viss panelis «Brīdinājumi un kļūdas» (ieskaitot to pļaušanu atcelšanu, ko nav sācis Toolkit), plus karstuma kartes joslu sliekšņi un svaiguma dienu sliekšņi — atspējots (pelēks), kamēr ieslēgts **Vienādi iestatījumi visiem pļāvējiem**, jo visiem pļāvējiem jau ir vienādi iestatījumi |
-| **Kanāla braukšanas iestatījumi** | šķēršļu režīms, kanāla mehānisma augstums, riteņu pacelšana |
-| **Satelīta attēla izlīdzināšana** | attēla nobīde, ko ievilkāt vietā |
+| **Kanālu šķērsošanas iestatījumi** | šķēršļu režīms, kanāla mehānisma augstums, riteņu pacelšana |
+| **Satelīta attēla salāgojums** | attēla nobīde, ko ievilkāt vietā |
 
 **Pārbaudīt, kas tiks kopēts** rāda plānu, pirms to apstiprināt. Nekas netiek nosūtīts nevienam pļāvējam — pļāvējs,
 kas nav savienots, iestatījumus paņem nākamreiz, kad savienojas. Uzlādes stacija, tālvadības savienojums, pierakstīšanās,
@@ -80,10 +80,10 @@ cits dators) patur savus.
 👉 Pilns apraksts, katra opcija un tas, ko tas apzināti nedarīs:
 **[Drošības aizsargi un automātiskā atkopšana](Safety-Guards-and-Auto-Recovery-lv)**
 
-## 💾 Kartes — dublēšana un atjaunošana ✅
+## 💾 Kartes — rezerves kopija un atjaunošana ✅
 
 Dublējiet savu pašreizējo karti, **nosauciet** savas rezerves kopijas, **atjaunojiet** saglabātu karti un **kopējiet karti
-starp diviem pļāvējiem**, kuriem ir kopīga RTK bāze. Rezerves kopijas ir mākoņa atjaunošanas punkti, tāpēc jūs varat
+starp diviem pļāvējiem**, kuriem ir kopīga RTK bāze (parādiet otra pļāvēja rezerves kopijas un atjaunojiet kādu no tām). Rezerves kopijas ir mākoņa atjaunošanas punkti, tāpēc jūs varat
 tās atjaunot tajā pašā pļāvējā vai citā, kas jums pieder.
 
 👉 **[Kartes, zonas un rezerves kopijas](Maps-Zones-and-Backups-lv)**
@@ -123,11 +123,11 @@ Kad tiešraides kamera zaudē attēlu, tā pati atkal pieslēdzas, un Auto pats 
 - **Auto — pamest WiFi uz 4G pēc**: **Zaudētie kadri** (noklusējums, 5 sekundē attiecībā pret attēla normālo ātrumu) vai **WiFi signāls (dBm)**. Katra izvēle rāda savu slīdni. Attēls zem 3 kadriem sekundē vienmēr ir iemesls pārslēgties.
 - **Auto — atpakaļ uz WiFi, kad WiFi signāls ir vismaz** (noklusējums -70 dBm). Tas vienmēr paliek vismaz 5 dBm virs aiziešanas līmeņa, lai Auto nevarētu lēkāt šurpu turpu; Toolkit to pasaka, kad pārvieto vienu no tiem, lai saglabātu atstarpi.
 
-Tiešraides rinda virs slīdņiem rāda pļāvēja pašreizējo WiFi un 4G signālu un, kamēr darbojas Auto WiFi attēls, tā kadru ātrumu un zaudētos kadrus, tāpēc līmeni izvēlaties ar īsto skaitli acu priekšā. **Atjaunot noklusējumu** atgriež vienu pļāvēju uz uzvedību pirms 2.1.5. dBm ir signāla stiprums: tuvāk 0 ir stiprāks, -65 dBm stiprs, -95 dBm ļoti vājš.
+Tiešraides rinda virs slīdņiem rāda pļāvēja pašreizējo WiFi un 4G signālu un, kamēr darbojas Auto WiFi attēls, tā kadru ātrumu un zaudētos kadrus, tāpēc līmeni izvēlaties ar īsto skaitli acu priekšā. **Atjaunot noklusējumus** atgriež vienu pļāvēju uz uzvedību pirms 2.1.5. dBm ir signāla stiprums: tuvāk 0 ir stiprāks, -65 dBm stiprs, -95 dBm ļoti vājš.
 
 ## 🌍 Konts ✅
 
-Pierakstieties no **jebkura reģiona** — ASV, Eiropas, Sidnejas, Honkongas, Singapūras — un galvenē ir poga **Izrakstīties**:
+Pierakstieties no **jebkura reģiona** — **ASV austrumi (Ohaio) — Amerika**, **Eiropa (Īrija)**, **Āzija un Klusais okeāns (Sidneja)**, **Āzija un Klusais okeāns (Honkonga)**, **Āzija un Klusais okeāns (Singapūra)** — un galvenē ir poga **Izrakstīties**:
 **Izrakstīties šajā ierīcē**, lai mainītu reģionu vai kontu, vai **Izrakstīties visās ierīcēs**
 *(v2.8.0)*, lai uzreiz beigtu visas jūsu Lymow konta sesijas — oficiālo lietotni katrā tālrunī, katru
 Toolkit un Home Assistant papildinājumu. Pēc tam visi pierakstās no jauna ar jūsu paroli. Ja jūsu pļāvējs neparādās sarakstā,
@@ -224,9 +224,9 @@ slēdzis ir neatkarīgs *(v2.12.1)*.
 - **Atgriezties stacijā pie** / **Turpināt pēc uzlādes līdz** — 5–95% ar 5% soli; turpināšanas līmenis vienmēr ir virs atgriešanās līmeņa.
 - **Stundas** *(v2.12.0)* — **Fiksēti laiki** = Sākuma laiks un Beigu laiks, kā jūs tos iestatāt. **Saule un rasa (automātiski)** =
   Toolkit katru dienu aprēķina stundas pēc pļāvēja pozīcijas un ieraksta tās pļāvējā, tāpēc tās saglabājas arī tad, kad
-  Toolkit ir aizvērts. **Sākt pļaušanu**: noteikts skaits **Minūtes pēc saullēkta** vai **Kad rasa ir nožuvusi** pēc
-  laika prognozes. **Beigt pļaušanu**: **Saulrietā** (mīnus **Minūtes pirms saulrieta**) vai **Kad sāk veidoties rasa** pēc
-  prognozes — sausā vakarā tas var būt krietni pēc tumsas iestāšanās. Prognozes izvēle vispirms lūdz jūsu piekrišanu kopīgot jūsu
+  Toolkit ir aizvērts. **Sākt pļaušanu**: noteikts skaits **Minūtes pēc saullēkta** vai **Kad rasa ir nožuvusi (laika prognoze)**.
+  **Beigt pļaušanu**: **Saulrietā** (mīnus **Minūtes pirms saulrieta**) vai **Kad sāk veidoties rasa (laika prognoze)**
+  — sausā vakarā tas var būt krietni pēc tumsas iestāšanās. Prognozes izvēle vispirms lūdz jūsu piekrišanu kopīgot jūsu
   pļāvēja **apkārtni** (tā pozīciju, noapaļotu līdz aptuveni 11 km, nekad precīzu vietu) ar bezmaksas laikapstākļu pakalpojumu
   Open-Meteo; prognoze tiek pieprasīta tikai pēc jūsu piekrišanas, ik pēc 3 stundām un katru dienu, un **Pārtraukt kopīgošanu** to beidz. Ja
   prognozi tajā dienā nevar iegūt, stundas nosaka saullēkts + jūsu minūtes un saulriets, un statusa rinda to pasaka.
@@ -239,9 +239,9 @@ pēc uzlādes sūta pļāvēju atkal ārā. Ja laiki Lymow lietotnē kādreiz iz
 
 ## 🌐 Valoda 🧰
 
-**Rādīt Toolkit** vienā no 17 valodām: angļu (ASV), angļu (Lielbritānijas), holandiešu, vācu, franču,
-spāņu, dāņu, somu, zviedru, čehu, slovāku, ungāru, igauņu, latviešu, lietuviešu, itāļu
-un portugāļu. Katra cilne, palīdzības kursors, ziņojums un wiki saites tam seko, un datumi un laiki tiek
+**Rādīt Toolkit valodā:** jebkurā no 24 valodām — angļu (ASV), angļu (Lielbritānijas), holandiešu, vācu, franču,
+spāņu, dāņu, somu, zviedru, čehu, slovāku, ungāru, igauņu, latviešu, lietuviešu, itāļu, portugāļu,
+ķīniešu (vienkāršotā), poļu, horvātu, slovēņu, norvēģu, malajiešu un tamilu. Katra cilne, palīdzības kursors, ziņojums un wiki saites tam seko, un datumi un laiki tiek
 rakstīti tā, kā tos raksta jūsu valoda.
 
 Izvēle tiek **saglabāta serverī**, tāpēc tā ir standarts visai instalācijai — katra
@@ -266,9 +266,9 @@ ar oficiālo lietotni.
 | **Pļaut lietū** | Vai pļāvējs pļaus lietū. Kad tas ir izslēgts un tiek konstatēts lietus, pļāvējs atgriežas stacijā un jūs saņemat paziņojumu — un grafiks, kas izpildās lietus laikā, nesāks pļaušanu. |
 | **Uzlādes stāvbremze** | Stāvbremze stacijai: **Ieslēgts** bloķē pļāvēja riteņus, kamēr tas uzlādējas, lai tas nevarētu aizripot vai tikt nostumts no uzlādes kontaktiem. **Izslēgts** atstāj tos brīvus. *(Pirms v1.48.1 saukta par “Charging lock”.)* |
 | **Ceļš atpakaļ uz staciju** | Ceļš mājās. **Tiešais ceļš** brauc taisni atpakaļ pāri zālienam; **Pa perimetru** tā vietā iet gar zonas malu — garāk, taču tas turas pie robežas. *(Jaunums v1.48.1.)* |
-| **Ignorēt nezāles un jaunos kociņus pārvietojoties** | Oficiālās lietotnes slēdzis *(v2.12.0)*: ar ieslēgtu viedo šķēršļu apbraukšanu **Ieslēgts** ļauj pļāvējam braukt cauri nezālēm un tieviem jaunajiem kociņiem, nevis tos apbraukt; **Izslēgts** uzskata tos par šķēršļiem. Glabājas pļāvējā; tiek rādīts tikai tad, kamēr šķēršļu apbraukšana ir «Viedā». |
+| **Ignorēt nezāles un jaunos kociņus pārvietojoties** | Oficiālās lietotnes slēdzis *(v2.12.0)*: ar ieslēgtu viedo šķēršļu apbraukšanu **Ieslēgts** ļauj pļāvējam braukt pāri nezālēm un jaunajiem kociņiem, kamēr tas pārvietojas ar izslēgtiem asmeņiem (uz citu zonu vai atpakaļ uz staciju), nevis tos apbraukt; **Izslēgts** tos apbrauc. Glabājas pļāvējā; izmantojams tikai tad, kamēr šķēršļu apbraukšana ir «Viedā», un, lai to mainītu, pļāvējam jābūt dīkstāvē. |
 
-Visi trīs tiek glabāti **pļāvējā**, tāpēc tie attiecas arī uz plānotajām pļaušanām un uz pļaušanām, kas sāktas no
+Visi četri tiek glabāti **pļāvējā**, tāpēc tie attiecas arī uz plānotajām pļaušanām un uz pļaušanām, kas sāktas no
 oficiālās lietotnes. Kad kādu maināt, Toolkit to nolasa atpakaļ no pļāvēja un ziņo par to kā
 saglabātu tikai tad, kad pļāvējs to apstiprina.
 
@@ -330,48 +330,25 @@ iestatījumos, kur varat redzēt un atlasīt zonas.
 
 👉 **[RTK un savienojuma karstuma kartes](RTK-and-Link-Heat-Maps-lv)**
 
-## 🔑 Paneļa parole
+## 🔑 Paneļa parole — nav sadaļā «Iestatījumi»
 
 Parole, kas aizsargā pašu tīmekļa lapu — atsevišķa no jūsu Lymow konta. Tā ir tā, kas
 liedz jebkuram citam jūsu tīklā (vai internetā, ja iespējojāt tālvadības savienojumu)
 vadīt jūsu pļāvēju. Izvēlieties stipru.
 
-## 🔔 Atjauninājumi ✅
+Iestatījumos nav paroles vadīklas. To iestatāt Toolkit pirmajā ekrānā (**Izveidot lietotnes
+paroli**, vismaz 4 rakstzīmes). Lai to mainītu, atbloķēšanas ekrānā izmantojiet **Aizmirsāt paroli?**: tas notīra
+paroli, lai jūs varētu iestatīt jaunu, un drošības labad arī izraksta Toolkit no jūsu Lymow konta,
+tāpēc pēc tam jums atkal jāpierakstās Lymow — kamēr to neizdarāt, plānotās pļaušanas un drošības aizsargi ir apturēti. Jūsu
+kartes, rezerves kopijas un iestatījumi tiek saglabāti. Sk. **[Pirmā palaišana un pierakstīšanās](First-Run-and-Sign-In-lv)**.
 
-Jaunums **v1.44.0**. Pasaka jums, kad iznākusi jauna versija, un operētājsistēmās Windows, macOS un Linux var
-to jums instalēt.
+Otra slēdzene tam pašam ekrānam, **Divpakāpju autentifikācija**, atrodas sadaļā **Drošība** —
+sk. **[Divpakāpju autentifikācija](Two-Factor-Authentication-lv)**.
 
-| Vadīkla | Ko tā dara |
-|---|---|
-| **Meklēt atjauninājumus** | Skatīt tieši tagad, nevis gaidīt nākamo plānoto pārbaudi |
-| **Cik bieži** | Stundas, dienas, reizi nedēļā, reizi mēnesī — vai nekad |
-| **Instalēt atjauninājumus automātiski** | Pēc noklusējuma izslēgts. Instalē zemāk iestatītajā laikā |
-| **Instalēt plkst.** | Diennakts laiks automātiskajām instalācijām — izvēlieties tādu, kad pļāvējs parasti ir stacijā |
-| **Atgriežamā versija** | Atgriezieties pie agrākas versijas (tikai v1.44.0 un jaunākas) |
+## 🔔 Atjauninājumi — atsevišķa cilne
 
-Tas **nekad neinstalē, kamēr pļāvējs strādā** — ja **kaut viens** konta pļāvējs pļauj, ir pauzē,
-dodas uz staciju vai atgriežas, atjauninājums gaida, līdz visi ir stacijā vai dīkstāvē, nevis izlaiž dienu
-(kopš v2.8.1 — visi pļāvēji, ne tikai ekrānā redzamais).
-
-**v2.8.1 vienreiz ieslēdz automātiskos atjauninājumus katrā instalācijā** (šeit iestatītajā laikā, kad visi
-pļāvēji ir dīkstāvē), par to paziņojot; izslēdziet to šeit, un tas paliks izslēgts. Linux un macOS sistēmā
-atjauninājums vispirms instalē jaunās versijas pakotnes un tikai tad aizstāj jebkuru failu.
-
-**Instalēt plkst.** darbojas pēc jūsu iepriekš minētās sadaļas **Laika josla**, nevis pēc
-mašīnas pulksteņa, kas to darbina — NAS vai serveris ļoti bieži ir iestatīts uz UTC. Novērsts v1.45.0.
-
-Vidē **Docker** un **Home Assistant** Toolkit nevar aizstāt pats sevi, tāpēc tā paša automātiskās instalēšanas
-vadīklas tur ir paslēptas: Docker atjaunojas ar `docker compose pull` (cilnē «Atjauninājumi» ir soli pa solim
-instrukcija **Ieslēgt automātiskos atjauninājumus** ar Watchtower, v2.8.1), bet Home Assistant vidē Toolkit
-pievienojumprogrammai ieslēdz paša Home Assistant **Auto update** un **Watchdog** (v2.8.1) un rāda abus
-slēdžus šeit.
-
-Tiek piedāvāti tikai īsti laidieni; testa būvējumi nekad netiek reklamēti. Pārbaude jautā GitHub publiskajai
-laidienu lapai, kāda ir jaunākā versija — nekas par jums vai jūsu pļāvēju netiek nosūtīts, un jūs to varat
-pilnībā izslēgt.
-
-Docker un Home Assistant rāda paziņojumu, taču tiek atjaunināti savā veidā — sk.
-**[Atjaunināšana](Updating-lv)**.
+Atjauninājumi nav Iestatījumu sadaļa: kopš **v2.7.1** tā ir atsevišķa cilne **Atjauninājumi** pēc cilnes «Iestatījumi». Atjauninājumu
+meklēšana, automātiskās instalācijas, instalēšanas laiks un **Atgriežamā versija** ir tur — sk. **[Atjaunināšana](Updating-lv)**.
 
 ## Neatrodat kādu iestatījumu?
 

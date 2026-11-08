@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Cutting-Settings-Explained) · [🇳🇱 Nederlands](Cutting-Settings-Explained-nl) · [🇩🇪 Deutsch](Cutting-Settings-Explained-de) · [🇫🇷 Français](Cutting-Settings-Explained-fr) · [🇪🇸 Español](Cutting-Settings-Explained-es) · [🇩🇰 Dansk](Cutting-Settings-Explained-da) · [🇫🇮 Suomi](Cutting-Settings-Explained-fi) · [🇸🇪 Svenska](Cutting-Settings-Explained-sv) · **🇨🇿 Čeština** · [🇸🇰 Slovenčina](Cutting-Settings-Explained-sk) · [🇭🇺 Magyar](Cutting-Settings-Explained-hu) · [🇪🇪 Eesti](Cutting-Settings-Explained-et) · [🇱🇻 Latviešu](Cutting-Settings-Explained-lv) · [🇱🇹 Lietuvių](Cutting-Settings-Explained-lt) · [🇮🇹 Italiano](Cutting-Settings-Explained-it) · [🇵🇹 Português](Cutting-Settings-Explained-pt)
+🌐 [🇬🇧 English](Cutting-Settings-Explained) · [🇳🇱 Nederlands](Cutting-Settings-Explained-nl) · [🇩🇪 Deutsch](Cutting-Settings-Explained-de) · [🇫🇷 Français](Cutting-Settings-Explained-fr) · [🇪🇸 Español](Cutting-Settings-Explained-es) · [🇩🇰 Dansk](Cutting-Settings-Explained-da) · [🇫🇮 Suomi](Cutting-Settings-Explained-fi) · [🇸🇪 Svenska](Cutting-Settings-Explained-sv) · **🇨🇿 Čeština** · [🇸🇰 Slovenčina](Cutting-Settings-Explained-sk) · [🇭🇺 Magyar](Cutting-Settings-Explained-hu) · [🇪🇪 Eesti](Cutting-Settings-Explained-et) · [🇱🇻 Latviešu](Cutting-Settings-Explained-lv) · [🇱🇹 Lietuvių](Cutting-Settings-Explained-lt) · [🇮🇹 Italiano](Cutting-Settings-Explained-it) · [🇵🇹 Português](Cutting-Settings-Explained-pt) · [🇨🇳 简体中文](Cutting-Settings-Explained-zh) · [🇵🇱 Polski](Cutting-Settings-Explained-pl) · [🇭🇷 Hrvatski](Cutting-Settings-Explained-hr) · [🇸🇮 Slovenščina](Cutting-Settings-Explained-sl) · [🇳🇴 Norsk bokmål](Cutting-Settings-Explained-nb) · [🇲🇾 Bahasa Melayu](Cutting-Settings-Explained-ms) · [🇮🇳 தமிழ்](Cutting-Settings-Explained-ta)
 
 # Nastavení sekání podrobně
 
@@ -64,9 +64,9 @@ sekačce, takže se běh nemusí rozdělovat.
 
 Nastavení jednotlivých zón se ✅ **ukládá v sekačce**: rozestup drah, vzor, úhel křížového sekání,
 pořadí sekání, objezdy a směr obvodu, objezdy zakázaných zón, detekce překážek, sledování okraje,
-vnější vyhazování, výška sekání, rychlost sekání a rychlost nožů — to vše se uloží k vybrané zóně.
+vnější výhoz, výška sekání, rychlost sekání a rychlost nožů — to vše se uloží k vybrané zóně.
 Zóny, které jste nepřizpůsobili, se řídí vašimi globálními nastaveními a mění se s nimi.
-**Skenování konfigurace mapy** (Nastavení → Pokročilé) u každé zóny vypíše, co si ukládá sama a čím
+**Skenovat konfiguraci mapy (rozestup drah atd.)** (Pokročilá data → Sken polí firmwaru) u každé zóny vypíše, co si ukládá sama a čím
 bude sekat.
 
 ---
@@ -83,8 +83,8 @@ od vašeho příštího sekání.
 | **Rozestup drah** | **25 / 30 / 35 cm** — hodnoty, které sekačka přijímá. |
 | **Rychlost nožů** | **Eco · Standard · Power · Turbo**, zobrazené jako čtyři tlačítka se zvýrazněným vaším nastavením *(v1.47.1)* — viz níže. |
 
-**Průjezd průchody** je dole v panelu pod vlastním nadpisem: **výška žacího ústrojí v průchodu**,
-**detekce překážek v průchodu** (výchozí **Chytrý**) a **zvednutí všesměrových kol**. Tyto nastavují
+**Průjezd průchodem** je dole v panelu pod vlastním nadpisem: **Výška žacího ústrojí v průchodu**,
+**Detekce překážek v průchodu** (výchozí **Chytrý**) a **Zvednout všesměrová kola v průchodech**. Tyto nastavují
 samotné průchody, takže platí pro celý stroj — použijí se, ať máte vybrané zóny, nebo ne. Ukládá je
 Toolkit a **znovu se použijí při každém spuštění sekání**, takže se nemohou potichu vrátit na výchozí
 hodnoty sekačky.
@@ -121,16 +121,16 @@ Tato se zapisují do samotné mapy, stejně opatrně, jak to dělá oficiální 
 | **Úhel sekání** | **Optimalizovaný**, nebo pevný úhel 0–180° — také se zapnutým křížovým sekáním (v2.12.0) |
 | **Úhel křížového sekání** | Křížový úhel používaný Šachovnicí, vztažený k prvnímu průjezdu |
 | **Barva křížového sekání** | Barva, kterou mapa vykresluje křížový průjezd (v1.47) |
-| **Průhlednost křížového sekání** | Jak průhledná ta barva je, abyste mohli oba průjezdy porovnat (v1.47) |
+| **Krytí barvy** | Jak průhledná ta barva je (20–100 %), abyste mohli oba průjezdy porovnat (v1.47) |
 | **Rozestup drah** | **25 / 30 / 35 cm** (hodnoty, které sekačka přijímá) |
 | **Pořadí sekání** | **Nejprve vnitřek**, **Nejprve obvod**, nebo **Pouze vnitřek** |
 | **Objezdy obvodu** | Kolik okrajových objezdů |
 | **Směr objezdu obvodu** | **Po směru hodin**, **Proti směru hodin**, nebo **Náhodný** |
 | **Objezdy okolo zakázaných zón** | Objezdy kolem zakázaných zón |
-| **Vyhýbání překážkám** | Zapnuto/vypnuto |
-| **Detekce překážek na obvodu** | Zapnuto/vypnuto |
-| **Sledování okraje** | **Přesně** nebo **Posun** |
-| **Vybíjení mimo stanici** | Zapnuto/vypnuto |
+| **Vyhýbání překážkám** | **Žádné**, **Pouze dotyk**, **Chytrý** nebo **Chytrý (vyhýbat se plevelu při přejezdu)** |
+| **Detekce překážek na obvodu** | **Žádné**, **Pouze dotyk** nebo **Chytrý** |
+| **Přesné sledování okraje** | Zapnuto/vypnuto |
+| **Vypnout vnější výhoz** | Zapnuto/vypnuto |
 
 **Každé z těchto se v sekačce po zápisu potvrdí** — včetně nastavení nastavených na „vypnuto“ nebo
 nulovou hodnotu. To je důležité: ta se dříve cestou k sekačce potichu zahazovala, takže volba
@@ -144,7 +144,7 @@ nepoužila. Pokud se zápis nepotvrdí, Toolkit vám to řekne, místo aby tvrdi
 | Vzor | Co dělá |
 |---|---|
 | **Cikcak** | Standardní tam a zpět. |
-| **Šachovnice** | Křížové / šachovnicové — dva křížící se průjezdy, pod vámi zvoleným křížovým úhlem. |
+| **Šachovnice (křížové sekání)** | Křížové / šachovnicové — dva křížící se průjezdy, pod vámi zvoleným křížovým úhlem. |
 | **Adaptivní cikcak** | Cikcak, který se přizpůsobí tvaru zóny. |
 
 Šachovnicový vzor se odesílá s přesnou kombinací nastavení, kterou sekačka potřebuje, aby oba
@@ -160,9 +160,9 @@ Křížový průjezd se teď vykresluje **vlastní barvou** — ve výchozím st
 Kdekoli, kam ještě nedosáhl, se pod ním stále ukazuje jako posekáno, takže vynechané místo vynikne,
 dokud s ním má ještě smysl něco dělat.
 
-Jak barva, tak **jak průhledná je** sedí hned vedle zaškrtávátka **Křížové sekání**, zde i v panelu
+Jak barva, tak **Krytí barvy** (jak průhledná je) sedí hned vedle zaškrtávátka **Křížové sekání**, zde i v panelu
 vícenásobného sekání. Je to jedno nastavení: změňte ho na jednom místě a druhé ho následuje. Snižte
-průhlednost, abyste přes druhý průjezd viděli ten první a porovnali je.
+**Krytí barvy**, abyste přes druhý průjezd viděli ten první a porovnali je.
 
 Obě barvy zůstanou na mapě i po sekání — po dokončeném sekání, po zrušeném i po návratu do stanice.
 Spuštění nového sekání vymaže nátěr **jen pro zóny, které to sekání skutečně poseká**; všechno
@@ -197,7 +197,7 @@ tišeji na 2". Vaše běžná nastavení se po skončení běhu automaticky vrá
 **Zóny větší než jedno nabití fungují.** Pokud baterie během průjezdu klesne, sekačka zadokuje,
 dobije a ten průjezd si dokončí sama (chování její funkce Nabít a pokračovat) — běh vydrží a
 další průjezd se odešle až tehdy, když ten aktuální opravdu skončí. Přehled během čekání ukazuje
-„Průjezd 1 z 2 pozastaven — dobíjí se“. Pokud je funkce Nabít a pokračovat na sekačce
+„Vícenásobné sekání · Průjezd 1/2 pozastaven“. Pokud je funkce Nabít a pokračovat na sekačce
 vypnutá, běh čeká u stanice, dokud nedokončený průjezd neobnovíte sami.
 
 **Hodiny Nerušit fungují také** *(v2.13)*. Pokud začnou uprostřed běhu, sekačka na ně zaparkuje s nedokončeným
@@ -219,7 +219,7 @@ Křížový úhel se nastavuje také přímo tam. Od v2.12.0 si křížový prů
 zvolili (Optimalizovaný nebo vlastní) — křížový úhel je vztažený k tomuto prvnímu průjezdu, stejně jako to dělá oficiální
 aplikace 3.0.10. Po skončení běhu se obnoví váš běžný vzor.
 
-**Úhel sekání běžného průjezdu** umožní nekřížovým průjezdům používat pevný úhel i během křížového
+**Úhel sekání** umožní nekřížovým průjezdům používat pevný úhel i během křížového
 sekání a **Každý průjezd sekat pod jiným úhlem** rozvějíří průjezdy *z* vašeho úhlu (ne z 0°). Toto
 políčko je nedostupné jen tehdy, když není z čeho otáčet — Optimalizovaný úhel bez křížového průjezdu.
 
@@ -261,10 +261,10 @@ Vyberte druhou zónu → nastavte své běžné hodnoty → Uložit → **Vybran
 s vlastním nastavením.
 
 **„Seřezává to poblíž okraje.“**
-Zkuste **Sledování okraje: Posun** a méně objezdů obvodu a zkontrolujte výšku sekání konkrétně v té zóně.
+Zkuste vypnout **Přesné sledování okraje** a méně objezdů obvodu a zkontrolujte výšku sekání konkrétně v té zóně.
 
 **„Šachovnicový vzhled se neukazuje.“**
-Vzor = **Šachovnice**, a nastavte **úhel křížového sekání** zřetelně odlišný od hlavního úhlu sekání
+**Vzor sekání** = **Šachovnice (křížové sekání)**, a nastavte **úhel křížového sekání** zřetelně odlišný od hlavního úhlu sekání
 (nejlépe vypadá rozdíl 45–90°).
 
 

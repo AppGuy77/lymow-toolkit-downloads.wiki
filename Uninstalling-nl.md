@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Uninstalling) · **🇳🇱 Nederlands** · [🇩🇪 Deutsch](Uninstalling-de) · [🇫🇷 Français](Uninstalling-fr) · [🇪🇸 Español](Uninstalling-es) · [🇩🇰 Dansk](Uninstalling-da) · [🇫🇮 Suomi](Uninstalling-fi) · [🇸🇪 Svenska](Uninstalling-sv) · [🇨🇿 Čeština](Uninstalling-cs) · [🇸🇰 Slovenčina](Uninstalling-sk) · [🇭🇺 Magyar](Uninstalling-hu) · [🇪🇪 Eesti](Uninstalling-et) · [🇱🇻 Latviešu](Uninstalling-lv) · [🇱🇹 Lietuvių](Uninstalling-lt) · [🇮🇹 Italiano](Uninstalling-it) · [🇵🇹 Português](Uninstalling-pt)
+🌐 [🇬🇧 English](Uninstalling) · **🇳🇱 Nederlands** · [🇩🇪 Deutsch](Uninstalling-de) · [🇫🇷 Français](Uninstalling-fr) · [🇪🇸 Español](Uninstalling-es) · [🇩🇰 Dansk](Uninstalling-da) · [🇫🇮 Suomi](Uninstalling-fi) · [🇸🇪 Svenska](Uninstalling-sv) · [🇨🇿 Čeština](Uninstalling-cs) · [🇸🇰 Slovenčina](Uninstalling-sk) · [🇭🇺 Magyar](Uninstalling-hu) · [🇪🇪 Eesti](Uninstalling-et) · [🇱🇻 Latviešu](Uninstalling-lv) · [🇱🇹 Lietuvių](Uninstalling-lt) · [🇮🇹 Italiano](Uninstalling-it) · [🇵🇹 Português](Uninstalling-pt) · [🇨🇳 简体中文](Uninstalling-zh) · [🇵🇱 Polski](Uninstalling-pl) · [🇭🇷 Hrvatski](Uninstalling-hr) · [🇸🇮 Slovenščina](Uninstalling-sl) · [🇳🇴 Norsk bokmål](Uninstalling-nb) · [🇲🇾 Bahasa Melayu](Uninstalling-ms) · [🇮🇳 தமிழ்](Uninstalling-ta)
 
 # Verwijderen
 
@@ -91,6 +91,6 @@ verwijder `https://github.com/AppGuy77/lymow-toolkit-downloads`.
 ## Eerst een back-up maken
 
 Als er ook maar een kans is dat je terugkomt, zijn je **kaartback-ups** het bewaren waard. Gebruik in
-**[Instellingen](Settings-Tab-nl)** → Kaarten de knop **Huidige kaart back-uppen** om voor elke kaart een cloudherstelpunt
+**[Instellingen](Settings-Tab-nl)** → Kaarten de knop **Verbonden maaier back-uppen** om voor elke kaart een cloudherstelpunt
 op te slaan voordat je iets wist — ze blijven op je account staan en kunnen later worden hersteld,
 zelfs op een nieuwe installatie. Zie **[Kaarten, zones en back-ups](Maps-Zones-and-Backups-nl)**.

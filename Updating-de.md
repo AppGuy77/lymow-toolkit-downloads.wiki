@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Updating) · [🇳🇱 Nederlands](Updating-nl) · **🇩🇪 Deutsch** · [🇫🇷 Français](Updating-fr) · [🇪🇸 Español](Updating-es) · [🇩🇰 Dansk](Updating-da) · [🇫🇮 Suomi](Updating-fi) · [🇸🇪 Svenska](Updating-sv) · [🇨🇿 Čeština](Updating-cs) · [🇸🇰 Slovenčina](Updating-sk) · [🇭🇺 Magyar](Updating-hu) · [🇪🇪 Eesti](Updating-et) · [🇱🇻 Latviešu](Updating-lv) · [🇱🇹 Lietuvių](Updating-lt) · [🇮🇹 Italiano](Updating-it) · [🇵🇹 Português](Updating-pt)
+🌐 [🇬🇧 English](Updating) · [🇳🇱 Nederlands](Updating-nl) · **🇩🇪 Deutsch** · [🇫🇷 Français](Updating-fr) · [🇪🇸 Español](Updating-es) · [🇩🇰 Dansk](Updating-da) · [🇫🇮 Suomi](Updating-fi) · [🇸🇪 Svenska](Updating-sv) · [🇨🇿 Čeština](Updating-cs) · [🇸🇰 Slovenčina](Updating-sk) · [🇭🇺 Magyar](Updating-hu) · [🇪🇪 Eesti](Updating-et) · [🇱🇻 Latviešu](Updating-lv) · [🇱🇹 Lietuvių](Updating-lt) · [🇮🇹 Italiano](Updating-it) · [🇵🇹 Português](Updating-pt) · [🇨🇳 简体中文](Updating-zh) · [🇵🇱 Polski](Updating-pl) · [🇭🇷 Hrvatski](Updating-hr) · [🇸🇮 Slovenščina](Updating-sl) · [🇳🇴 Norsk bokmål](Updating-nb) · [🇲🇾 Bahasa Melayu](Updating-ms) · [🇮🇳 தமிழ்](Updating-ta)
 
 # Aktualisieren
 
@@ -21,7 +21,7 @@ Deine Daten bleiben in jedem Fall erhalten.
 
 ## Der Update-Hinweis
 
-Ein blinkendes **⚠️** erscheint neben dem **📖** in der Kopfzeile, wenn eine neue Version verfügbar ist.
+Ein blinkendes **⚠️** erscheint in der Kopfzeile nach **☕ Spenden**, wenn eine neue Version verfügbar ist.
 Klick drauf, um zu sehen, was sich geändert hat, dann auf **Jetzt aktualisieren** (Windows, macOS, Linux).
 
 Er erscheint auch, wenn der Mäher offline ist oder gar kein Mäher verbunden ist *(v2.8.4)*: Das Toolkit sieht nach,
@@ -45,8 +45,8 @@ Ab **v2.7.1** ist Updates ein **eigener Tab**, neben Übersicht, Fernsteuerung u
 
 | Einstellung | Was sie tut |
 |---|---|
-| **Nach Updates suchen** | Jetzt sofort nachsehen, statt auf die nächste geplante Prüfung zu warten |
-| **Wie oft** | Stunden, Tage, wöchentlich, monatlich — oder nie |
+| **Nach Updates suchen** (Auswahlliste) | Wie oft nachgesehen wird: alle 4 oder 12 Stunden, täglich, wöchentlich, monatlich — oder nie |
+| **Nach Updates suchen** (Schaltfläche) | Jetzt sofort nachsehen, statt auf die nächste geplante Prüfung zu warten |
 | **Updates automatisch installieren** | Installiert zu einer Uhrzeit deiner Wahl. **v2.8.1 schaltet es einmalig für jede Installation ein**, mit einem Hinweis — schaltest du es hier aus, bleibt es aus |
 | **Installieren um** | Die Tageszeit für automatische Installationen — wähle eine, zu der der Mäher normalerweise angedockt ist |
 | **Rollback-Version** | Zu einer früheren Version zurückkehren |
@@ -78,8 +78,8 @@ Nutze **Jetzt aktualisieren** oder lade die neuere **`.msi`** herunter und führ
 drüber — jede Version über jede andere — und räumt hinter sich auf. Der Dienst startet von selbst neu, und dein
 Tray-Symbol kommt zurück.
 
-Kommst du von einer alten **`.exe`**-Installation? Deinstalliere die zuerst unter Einstellungen → Apps und
-installiere dann die `.msi`.
+Kommst du von einer alten **`.exe`**-Installation? Nutze **Jetzt aktualisieren** oder führe die `.msi` aus — sie übernimmt denselben Dienst und
+Installationsordner und entfernt den alten `.exe`-Eintrag aus „Apps und Features“. Vorher deinstallieren ist nicht nötig.
 
 **Speicherplatz.** Bis v1.46.1 behielt jeder Rechner, der je aktualisiert hatte, den zuletzt verwendeten
 Installer — rund **143 MB**, samt Installationsprotokoll — und nichts hat ihn je entfernt. Ab v1.46.2 werden
@@ -143,12 +143,12 @@ services:
 Dann `docker compose pull && docker compose up -d`. Von da an sind Updates ein Download.
 Dein `./data` — Anmeldung, Einstellungen, Kartensicherungen — bleibt unberührt.
 
-**Für automatische Updates** lass [Watchtower](https://containrrr.dev/watchtower/) nebenher laufen:
+**Für automatische Updates** lass [Watchtower](https://hub.docker.com/r/nickfedor/watchtower) (der gepflegte Fork, den der Tab „Updates“ verwendet) nebenher laufen:
 
 ```bash
 docker run -d --name watchtower --restart unless-stopped \
   -v /var/run/docker.sock:/var/run/docker.sock \
-  containrrr/watchtower --cleanup lymow-toolkit
+  nickfedor/watchtower --cleanup lymow-toolkit
 ```
 
 Dein Ordner `./data` bleibt von alledem unberührt.

@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](FAQ) · [🇳🇱 Nederlands](FAQ-nl) · [🇩🇪 Deutsch](FAQ-de) · [🇫🇷 Français](FAQ-fr) · [🇪🇸 Español](FAQ-es) · [🇩🇰 Dansk](FAQ-da) · [🇫🇮 Suomi](FAQ-fi) · [🇸🇪 Svenska](FAQ-sv) · **🇨🇿 Čeština** · [🇸🇰 Slovenčina](FAQ-sk) · [🇭🇺 Magyar](FAQ-hu) · [🇪🇪 Eesti](FAQ-et) · [🇱🇻 Latviešu](FAQ-lv) · [🇱🇹 Lietuvių](FAQ-lt) · [🇮🇹 Italiano](FAQ-it) · [🇵🇹 Português](FAQ-pt)
+🌐 [🇬🇧 English](FAQ) · [🇳🇱 Nederlands](FAQ-nl) · [🇩🇪 Deutsch](FAQ-de) · [🇫🇷 Français](FAQ-fr) · [🇪🇸 Español](FAQ-es) · [🇩🇰 Dansk](FAQ-da) · [🇫🇮 Suomi](FAQ-fi) · [🇸🇪 Svenska](FAQ-sv) · **🇨🇿 Čeština** · [🇸🇰 Slovenčina](FAQ-sk) · [🇭🇺 Magyar](FAQ-hu) · [🇪🇪 Eesti](FAQ-et) · [🇱🇻 Latviešu](FAQ-lv) · [🇱🇹 Lietuvių](FAQ-lt) · [🇮🇹 Italiano](FAQ-it) · [🇵🇹 Português](FAQ-pt) · [🇨🇳 简体中文](FAQ-zh) · [🇵🇱 Polski](FAQ-pl) · [🇭🇷 Hrvatski](FAQ-hr) · [🇸🇮 Slovenščina](FAQ-sl) · [🇳🇴 Norsk bokmål](FAQ-nb) · [🇲🇾 Bahasa Melayu](FAQ-ms) · [🇮🇳 தமிழ்](FAQ-ta)
 
 # Časté dotazy
 
@@ -17,8 +17,9 @@ Neobracejte se s ním na podporu Lymow.
 Ne. Je zdarma a s otevřeným zdrojovým kódem (GNU AGPL v3).
 
 **Nahrazuje oficiální aplikaci?**
-Ne — doplňuje ji. Mapování (kreslení, rozdělování a slučování zón) se stále dělá v oficiální
-aplikaci. Všechno ostatní je tady zpravidla příjemnější.
+Ne — doplňuje ji. Některé věci, například aktualizace firmwaru, se stále dělají v oficiální aplikaci. Úpravy
+mapy fungují v obou: od v2.11.0 karta **[Ovládání](Remote-Tab-cs)** v Toolkitu přejmenovává, maže, slučuje a rozděluje
+zóny a s **✏️ Upravit mapu** vytváří zóny, zakázané oblasti a průchody jízdou sekačky.
 
 **Přijdu o záruku?**
 Se sekačkou komunikuje stejným způsobem jako oficiální aplikace, přes váš vlastní účet. Za dodržení
@@ -29,10 +30,10 @@ záručních podmínek a místních zákonů ale odpovídáte vy. Viz
 
 ### Můžu Toolkit používat ve svém jazyce?
 
-Ano. Nastavení → **Jazyk** nabízí 17 jazyků a stejný výběr má i přihlašovací obrazovka.
+Ano. Nastavení → **Jazyk** nabízí 24 jazyků a stejný výběr má i přihlašovací obrazovka.
 Volba se ukládá na serveru, takže se jí řídí každé zařízení, které Toolkit otevře. Stránky wiki, které
 ve vašem jazyce existují, jsou z tlačítka 📚 odkazovány ve vašem jazyce; dosud nepřeložené stránky
-se otevřou anglicky. Viz [Nastavení](Settings-Tab#-language-).
+se otevřou anglicky. Viz [Nastavení](Settings-Tab-cs#-jazyk-).
 
 ## Provoz
 
@@ -59,7 +60,7 @@ Ano. Sekačku vyberete v záhlaví. Mapa každé sekačky je přísně oddělen�
 nemůže zasáhnout tu nesprávnou.
 
 **Které oblasti jsou podporované?**
-USA, Evropa, Sydney, Hongkong a Singapur — vyberte tu, ke které patří váš účet Lymow.
+USA – východ (Ohio) — Amerika, Evropa (Irsko), Asie a Tichomoří (Sydney), Asie a Tichomoří (Hongkong) a Asie a Tichomoří (Singapur) — vyberte tu, ke které patří váš účet Lymow.
 
 ---
 
@@ -95,10 +96,10 @@ v otáčkách, které sekačka ořízla na maximum, takže nože běžely **poř
 Zobrazovat názvy je poctivé. *Naměřené* otáčky najdete v diagnostice na kartě
 **[Pokročilá data](Advanced-Data-Tab-cs)**.
 
-**Proč nemůžu během sekání změnit rychlost sekání?**
-Neexistuje pro to žádný cloudový příkaz — v oficiální aplikaci je tento ovládací prvek jen přes
-Bluetooth. Rychlost sekání se použije při **startu** sekání. Toolkit nezobrazuje posuvník, který
-by nic nedělal.
+**Můžu během sekání změnit rychlost sekání?**
+Ano, od v2.13: během sekání **Nastavení sekačky** zobrazuje panel **Jen toto sekání** — výšku sekání,
+rychlost sekání a rychlost nožů pro aktuální sekání, aniž by se změnila uložená nastavení zón. Použijete-li změnu, zatímco
+sekačka seče, pozastaví se, změnu provede a pokračuje; panel uvádí, zda ji sekačka přijala.
 
 **Proč se píše „přesnost“ (precision), a ne „správnost“ (accuracy)?**
 Protože jde o dvě různé věci a číslo, které sekačka hlásí, je ta první. **Přesnost** říká, jak
@@ -114,7 +115,7 @@ vůbec nepozastavovala v ověřeném hluchém místě LoRa, kde sekačka dobře 
 zóny překrývají, vítězí nejpřísnější nastavení. Viz **[Teplotní mapy RTK a spojení](RTK-and-Link-Heat-Maps-cs)**.
 
 **Moje stanice je v garáži a sekačka nevyjede. Co mám nastavit?**
-Zvyšte **Vynechat u stanice** — je k dispozici pro ochranu přesnosti i ochranu spojení, až do
+Zvyšte **Přeskočit u stanice** — je k dispozici pro ochranu přesnosti i ochranu spojení, až do
 15 m. Uvnitř tohoto poloměru ochrany mlčí, a to je správně: vlastní dokování a výjezd Lymow používají kameru, ne
 satelitní fix.
 
@@ -128,7 +129,7 @@ v jakém jste to našli, včetně barev mapy a přepínačů překryvných vrste
 nehádá. Přerušené sekání se nepočítá.
 
 **Proč je satelitní snímek posunutý oproti mým zónám?**
-Satelitní snímky bývají o něco málo posunuté. Použijte **🔓 Zamknout / zarovnat snímek** a přetáhněte
+Satelitní snímky bývají o něco málo posunuté. Použijte **🔓 Odemknout snímky** a přetáhněte
 *snímek* na správné místo — **vaše zóny se nikdy nepohnou**. Zarovnání je jedno nastavení na lokalitu a poskytovatele
 snímků, společné pro všechny sekačky v té lokalitě, každý prohlížeč i minimapy kamer. Při dvou a více základnách RTK
 má každá základna vlastní: **Nastavení → Multiple RTK → Zarovnat snímky** *(v2.8.0)*.
@@ -139,15 +140,18 @@ Oficiální aplikace to neumí vůbec.
 
 **Můžu přejmenovat zónu bez Bluetooth?**
 Ano, přes cloud, a Toolkit mapu zpětně načte, aby ověřil, že se změna uplatnila. Nový název
-se zobrazí i v oficiální aplikaci.
+se zobrazí i v oficiální aplikaci. Od v2.11.0 karta **[Ovládání](Remote-Tab-cs)** také maže, slučuje a rozděluje
+zóny a **✏️ Upravit mapu** vytváří nové zóny, zakázané oblasti a průchody a překresluje hranice jízdou
+sekačky s živým obrazem — vše bez Bluetooth.
 
 **Podporuje sekání pouze obvodu nebo pouze vnitřku?**
 Pořadí sekání nabízí **Nejprve vnitřek**, **Nejprve obvod** a **Pouze vnitřek**. Viz
 **[Nastavení sekání](Cutting-Settings-Explained-cs)**.
 
 **Můžu si exportovat data?**
-Ano — protokoly RTK se exportují do CSV/TXT, Protokol událostí má **📋 Kopírovat** a **⬇️ Stáhnout (.txt)** a zálohy map
-lze z prohlížeče na počítači stáhnout jako `.zip`.
+Ano — protokoly RTK se exportují do CSV/TXT, Protokol událostí má **📋 Kopírovat** a **⬇️ Stáhnout (.txt)** a **Nastavení → Zálohování
+a obnovení → Stáhnout nastavení** uloží do jednoho souboru všechna nastavení i posekané plochy, záznam čerstvosti a teplotní mapy.
+Zálohy map jsou body obnovení uložené ve vašem účtu Lymow (**Nastavení → Mapy**).
 
 ---
 
@@ -179,12 +183,13 @@ zůstávají v datové složce Toolkitu na vašem počítači.
 
 **Je vzdálený odkaz bezpečný?**
 Vystavuje váš panel do internetu, chráněný heslem k panelu. Použijte silné a jedinečné heslo,
-nebo zůstaňte u přístupu přes LAN/VPN. Dokud ho nezapnete, je vypnutý. Viz
+nebo zůstaňte u přístupu přes LAN/VPN. Ve výchozím stavu je zapnutý; vypněte **Vzdálený přístup** (v liště nahoře
+na panelu) a odkaz se ukončí, ne jen skryje. Viz
 **[Vzdálený přístup](Remote-Access-and-Phone-cs)**.
 
-**Proč Windows Defender označuje soubor .exe?**
-Falešný poplach kvůli nepodepsanému instalátoru. Použijte **`.msi`**. Podrobnosti v
-**[Instalace na Windows](Install-Windows-cs)**.
+**Proč Windows Defender označoval soubor .exe?**
+Falešný poplach kvůli nepodepsanému instalátoru. Soubor `.exe` se už nevydává — instalátorem pro Windows je **`.msi`**
+a Defender ho nechává na pokoji. Podrobnosti v **[Instalace na Windows](Install-Windows-cs)**.
 
 ---
 

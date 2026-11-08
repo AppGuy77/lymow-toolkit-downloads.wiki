@@ -1,4 +1,4 @@
-🌐 **🇬🇧 English** · [🇳🇱 Nederlands](FAQ-nl) · [🇩🇪 Deutsch](FAQ-de) · [🇫🇷 Français](FAQ-fr) · [🇪🇸 Español](FAQ-es) · [🇩🇰 Dansk](FAQ-da) · [🇫🇮 Suomi](FAQ-fi) · [🇸🇪 Svenska](FAQ-sv) · [🇨🇿 Čeština](FAQ-cs) · [🇸🇰 Slovenčina](FAQ-sk) · [🇭🇺 Magyar](FAQ-hu) · [🇪🇪 Eesti](FAQ-et) · [🇱🇻 Latviešu](FAQ-lv) · [🇱🇹 Lietuvių](FAQ-lt) · [🇮🇹 Italiano](FAQ-it) · [🇵🇹 Português](FAQ-pt)
+🌐 **🇬🇧 English** · [🇳🇱 Nederlands](FAQ-nl) · [🇩🇪 Deutsch](FAQ-de) · [🇫🇷 Français](FAQ-fr) · [🇪🇸 Español](FAQ-es) · [🇩🇰 Dansk](FAQ-da) · [🇫🇮 Suomi](FAQ-fi) · [🇸🇪 Svenska](FAQ-sv) · [🇨🇿 Čeština](FAQ-cs) · [🇸🇰 Slovenčina](FAQ-sk) · [🇭🇺 Magyar](FAQ-hu) · [🇪🇪 Eesti](FAQ-et) · [🇱🇻 Latviešu](FAQ-lv) · [🇱🇹 Lietuvių](FAQ-lt) · [🇮🇹 Italiano](FAQ-it) · [🇵🇹 Português](FAQ-pt) · [🇨🇳 简体中文](FAQ-zh) · [🇵🇱 Polski](FAQ-pl) · [🇭🇷 Hrvatski](FAQ-hr) · [🇸🇮 Slovenščina](FAQ-sl) · [🇳🇴 Norsk bokmål](FAQ-nb) · [🇲🇾 Bahasa Melayu](FAQ-ms) · [🇮🇳 தமிழ்](FAQ-ta)
 
 # FAQ
 
@@ -17,8 +17,9 @@ Lymow**. Don't ask Lymow support about it.
 No. It's free and open source (GNU AGPL v3).
 
 **Does it replace the official app?**
-No — it complements it. Mapping (drawing, splitting, merging zones) still happens in the
-official app. Everything else is generally nicer here.
+No — it complements it. Some things, such as firmware updates, are still done in the official app. Map
+editing works in both: from v2.11.0 the Toolkit's **[Remote tab](Remote-Tab)** renames, deletes, merges and splits
+zones and, with **✏️ Edit Map**, creates zones, no-go areas and channels by driving the mower.
 
 **Will it void my warranty?**
 It talks to your mower the same way the official app does, using your own account. But you are
@@ -29,7 +30,7 @@ responsible for complying with your warranty terms and local laws. See
 
 ### Can I use the Toolkit in my own language?
 
-Yes. Settings → **Language** offers 17 languages, and the sign-in screen has the same selector.
+Yes. Settings → **Language** offers 24 languages, and the sign-in screen has the same selector.
 The choice is saved on the server, so every device that opens the Toolkit follows it. Wiki pages
 that exist in your language are linked from the 📚 button in your language; pages not translated yet
 open in English. See [Settings](Settings-Tab#-language-).
@@ -59,7 +60,7 @@ Yes. Pick the mower in the header. Each mower's map is kept strictly isolated so
 never hit the wrong one.
 
 **Which regions are supported?**
-US, Europe, Sydney, Hong Kong and Singapore — pick the one your Lymow account belongs to.
+US East (Ohio) — Americas, Europe (Ireland), Asia Pacific (Sydney), Asia Pacific (Hong Kong) and Asia Pacific (Singapore) — pick the one your Lymow account belongs to.
 
 ---
 
@@ -95,10 +96,10 @@ number that the mower clamped to maximum, meaning the blade ran at **Turbo all t
 Showing names is honest. The *measured* RPM is in
 **[Advanced Data](Advanced-Data-Tab)** diagnostics.
 
-**Why can't I change mowing speed during a mow?**
-There's no cloud command for it — in the official app that control is Bluetooth-only. Mowing
-speed applies at the **start** of a mow. The toolkit doesn't show a slider that would do
-nothing.
+**Can I change mowing speed during a mow?**
+Yes, from v2.13: while a mow is running, **Mower settings** shows a **This mow only** panel — cut height,
+mowing speed and blade speed for the current mow, without touching your saved zone settings. Apply while the
+mower is cutting and it pauses, makes the change and resumes; the panel says whether the mower accepted it.
 
 **Why does it say "precision" and not "accuracy"?**
 Because they're different things, and the number the mower reports is the first one. **Precision**
@@ -128,7 +129,7 @@ Freshness only credits zones that a **completed** mow actually reported cutting.
 guesses. An interrupted mow doesn't count.
 
 **Why is the satellite photo offset from my zones?**
-Satellite imagery is generally a few feet out. Use **🔓 Lock / align imagery** to drag the
+Satellite imagery is generally a few feet out. Use **🔓 Unlock imagery** to drag the
 *photo* into place — **your zones never move**. The alignment is one setting per location and imagery
 provider, shared by every mower there, every browser and the camera mini-maps. With two or more RTK
 bases, each base gets its own: **Settings → Multiple RTK → Align imagery** *(v2.8.0)*.
@@ -139,15 +140,18 @@ can't do this at all.
 
 **Can I rename a zone without Bluetooth?**
 Yes, over the cloud, and the toolkit reads the map back to confirm it applied. The rename
-shows in the official app too.
+shows in the official app too. From v2.11.0 the **[Remote tab](Remote-Tab)** also deletes, merges and splits
+zones, and **✏️ Edit Map** creates new zones, no-go areas and channels and redraws boundaries by driving the
+mower with the live picture — all without Bluetooth.
 
 **Does it support Perimeter-only or Interior-only mowing?**
 Mow order offers **Interior first**, **Perimeter first**, and **Interior only**. See
 **[Cutting Settings](Cutting-Settings-Explained)**.
 
 **Can I export my data?**
-Yes — RTK logs export to CSV/TXT, the Event log has **📋 Copy** and **⬇️ Download (.txt)**, and map backups can be
-downloaded as a `.zip` from a desktop browser.
+Yes — RTK logs export to CSV/TXT, the Event log has **📋 Copy** and **⬇️ Download (.txt)**, and **Settings → Back
+up & restore → Download settings** saves every setting plus the mowed paint, freshness record and heat maps in one
+file. Map backups are restore points kept in your Lymow account (**Settings → Maps**).
 
 ---
 
@@ -163,7 +167,7 @@ Turn **both** of these ON: **multicast routing** (usually LAN → IPTV) and **IG
 You can tell this is the cause when the **official Lymow app's Wi-Fi camera also fails** — it
 needs the same thing. Details and a known-good example: **[Troubleshooting](Troubleshooting)**.
 
-Since v2.1.8 the Toolkit tries its own relay first ("WiFi via Toolkit": the Toolkit fetches the camera
+Since v2.1.8 the Toolkit tries its own relay first ("WiFi through the Toolkit": the Toolkit fetches the camera
 over your home network and passes it on to you), so a router that blocks multicast usually still gets a
 WiFi picture — 4G is only the last resort.
 
@@ -179,12 +183,13 @@ the toolkit's data folder on your computer.
 
 **Is the remote link safe?**
 It exposes your dashboard to the internet, protected by your dashboard password. Use a strong,
-unique one, or stick to LAN/VPN access. It's off unless you enable it. See
+unique one, or stick to LAN/VPN access. It's on by default; switch **Away access** off (in the bar at the top of the
+dashboard) and the link is shut down, not just hidden. See
 **[Remote Access](Remote-Access-and-Phone)**.
 
-**Why does Windows Defender flag the .exe?**
-Unsigned-installer false positive. Use the **`.msi`**. Details in
-**[Install on Windows](Install-Windows)**.
+**Why did Windows Defender flag the .exe?**
+An unsigned-installer false positive. The `.exe` is no longer published — the **`.msi`** is the Windows installer,
+and Defender leaves it alone. Details in **[Install on Windows](Install-Windows)**.
 
 ---
 

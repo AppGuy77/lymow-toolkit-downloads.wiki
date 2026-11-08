@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Settings-Tab) · [🇳🇱 Nederlands](Settings-Tab-nl) · [🇩🇪 Deutsch](Settings-Tab-de) · [🇫🇷 Français](Settings-Tab-fr) · [🇪🇸 Español](Settings-Tab-es) · [🇩🇰 Dansk](Settings-Tab-da) · **🇫🇮 Suomi** · [🇸🇪 Svenska](Settings-Tab-sv) · [🇨🇿 Čeština](Settings-Tab-cs) · [🇸🇰 Slovenčina](Settings-Tab-sk) · [🇭🇺 Magyar](Settings-Tab-hu) · [🇪🇪 Eesti](Settings-Tab-et) · [🇱🇻 Latviešu](Settings-Tab-lv) · [🇱🇹 Lietuvių](Settings-Tab-lt) · [🇮🇹 Italiano](Settings-Tab-it) · [🇵🇹 Português](Settings-Tab-pt)
+🌐 [🇬🇧 English](Settings-Tab) · [🇳🇱 Nederlands](Settings-Tab-nl) · [🇩🇪 Deutsch](Settings-Tab-de) · [🇫🇷 Français](Settings-Tab-fr) · [🇪🇸 Español](Settings-Tab-es) · [🇩🇰 Dansk](Settings-Tab-da) · **🇫🇮 Suomi** · [🇸🇪 Svenska](Settings-Tab-sv) · [🇨🇿 Čeština](Settings-Tab-cs) · [🇸🇰 Slovenčina](Settings-Tab-sk) · [🇭🇺 Magyar](Settings-Tab-hu) · [🇪🇪 Eesti](Settings-Tab-et) · [🇱🇻 Latviešu](Settings-Tab-lv) · [🇱🇹 Lietuvių](Settings-Tab-lt) · [🇮🇹 Italiano](Settings-Tab-it) · [🇵🇹 Português](Settings-Tab-pt) · [🇨🇳 简体中文](Settings-Tab-zh) · [🇵🇱 Polski](Settings-Tab-pl) · [🇭🇷 Hrvatski](Settings-Tab-hr) · [🇸🇮 Slovenščina](Settings-Tab-sl) · [🇳🇴 Norsk bokmål](Settings-Tab-nb) · [🇲🇾 Bahasa Melayu](Settings-Tab-ms) · [🇮🇳 தமிழ்](Settings-Tab-ta)
 
 # ⚙️ Asetukset-välilehti
 
@@ -80,10 +80,10 @@ Assistant -lisäosa, toinen tietokone) pitää omansa.
 👉 Täysi kuvaus, kaikki vaihtoehdot ja se, mitä se tarkoituksella jättää tekemättä:
 **[Turvavahdit ja automaattinen palautuminen](Safety-Guards-and-Auto-Recovery-fi)**
 
-## 💾 Kartat — varmuuskopioi ja palauta ✅
+## 💾 Kartat — varmuuskopiointi ja palautus ✅
 
 Varmuuskopioi nykyinen karttasi, **nimeä** varmuuskopiosi, **palauta** tallennettu kartta ja **kopioi kartta
-kahden leikkurin välillä**, jotka jakavat saman RTK-tukiaseman. Varmuuskopiot ovat pilvipalautuspisteitä, joten voit
+kahden leikkurin välillä**, jotka jakavat saman RTK-tukiaseman (näytä toisen leikkurin varmuuskopiot ja palauta niistä yksi). Varmuuskopiot ovat pilvipalautuspisteitä, joten voit
 palauttaa ne samaan leikkuriin tai toiseen omistamaasi leikkuriin.
 
 👉 **[Kartat, alueet ja varmuuskopiot](Maps-Zones-and-Backups-fi)**
@@ -127,7 +127,7 @@ Liukusäätimien yläpuolella oleva live-rivi näyttää leikkurin nykyisen WiFi
 
 ## 🌍 Tili ✅
 
-Kirjaudu sisään **miltä tahansa alueelta** — US, Eurooppa, Sydney, Hongkong, Singapore — ja otsikossa on **Kirjaudu ulos** -painike:
+Kirjaudu sisään **miltä tahansa alueelta** — **Yhdysvaltain itäosa (Ohio) — Amerikka**, **Eurooppa (Irlanti)**, **Aasia ja Tyynenmeren alue (Sydney)**, **Aasia ja Tyynenmeren alue (Hongkong)**, **Aasia ja Tyynenmeren alue (Singapore)** — ja otsikossa on **Kirjaudu ulos** -painike:
 **Kirjaudu ulos tältä laitteelta** vaihtaaksesi alueen tai tilin, tai **Kirjaudu ulos kaikilta laitteilta**
 *(v2.8.0)* päättääksesi kerralla jokaisen Lymow-tilisi istunnon — virallisen sovelluksen jokaisessa puhelimessa, jokaisen
 Toolkitin ja Home Assistant -lisäosan. Niissä kaikissa kirjaudutaan sen jälkeen uudelleen sisään salasanallasi. Jos leikkurisi ei näy luettelossa, syy on
@@ -137,7 +137,7 @@ lähes aina alue. Katso **[Ensimmäinen käyttökerta ja kirjautuminen](First-Ru
 
 **Valot**-osio (nimeltään *Yövalot* ennen versiota v2.7.2) hallitsee kahta erillistä leikkurin valoa: **ajovaloa**, jolla se ajaa yöllä, ja sen rungossa olevia punaisia/vihreitä **merkkivalo-LEDejä**.
 
-### 🌙 Aja yöllä
+### 🌙 Aja yöllä valot päällä
 
 Tämä on leikkurin oma **Ajovalotila** (sama asetus kuin Lymow-sovelluksessa), asetettuna täältä.
 Toolkit kirjoittaa aikaikkunan **leikkurille**, tarkistaa, että leikkuri otti sen vastaan, ja leikkuri
@@ -168,7 +168,7 @@ Rastita **Sisällytä merkkivalo-LEDit**, niin rungon LEDit (alla) syttyvät nä
 
 ### 💡 Merkkivalo-LEDit *(v2.7.3)*
 
-Leikkurin punaiset ja vihreät **rungon tila-LEDit** — se, mitä Lymow-sovellus kutsuu nimellä **Vehicle LED**. Kytkin kytkee ne **päälle tai pois**, ja se näyttää aina tilan, jonka leikkuri itse ilmoittaa, joten täällä tehty muutos näkyy myös virallisessa sovelluksessa. Pois pitää ne pimeinä; päällä sytyttää ne. Käytä **Sisällytä merkkivalo-LEDit** -valintaa kohdassa *Aja yöllä* (yllä), jos haluat ne päälle vain yövalotuntiesi ajaksi. **Laivastotilassa** valitse leikkuri osion valitsimesta — kunkin leikkurin LEDit ovat sen omat.
+Leikkurin punaiset ja vihreät **rungon tila-LEDit** — se, mitä Lymow-sovellus kutsuu nimellä **Vehicle LED**. Kytkin kytkee ne **päälle tai pois**, ja se näyttää aina tilan, jonka leikkuri itse ilmoittaa, joten täällä tehty muutos näkyy myös virallisessa sovelluksessa. Pois pitää ne pimeinä; päällä sytyttää ne. Käytä **Sisällytä merkkivalo-LEDit** -valintaa kohdassa *Aja yöllä valot päällä* (yllä), jos haluat ne päälle vain yövalotuntiesi ajaksi. **Laivastotilassa** valitse leikkuri osion valitsimesta — kunkin leikkurin LEDit ovat sen omat.
 
 ## 🕐 Aikavyöhyke 🧰
 
@@ -220,9 +220,8 @@ joten kumpikin kytkin on riippumaton *(v2.12.1)*.
 - **Palaa latausasemalle, kun** / **Jatka, kun ladattu** — 5–95 % 5 %:n askelin; jatkamistaso on aina paluutason yläpuolella.
 - **Ajat** *(v2.12.0)* — **Kiinteät ajat** = Aloitusaika ja Päättymisaika sellaisina kuin olet ne asettanut. **Aurinko ja kaste (automaattinen)** =
   Toolkit laskee ajat joka päivä leikkurin sijainnista ja kirjoittaa ne leikkuriin, joten ne pysyvät voimassa myös
-  Toolkitin ollessa suljettuna. **Aloita leikkuu**: valittu määrä **Minuutteja auringonnousun jälkeen** tai **Kun kaste on kuivunut**
-  sääennusteen mukaan. **Lopeta leikkuu**: **Auringonlaskun aikaan** (miinus **Minuutteja ennen auringonlaskua**) tai **Kun kaste laskeutuu**
-  ennusteen mukaan — mikä kuivana iltana voi olla reilusti pimeän tulon jälkeen. Ennustevalinta pyytää ensin suostumuksesi leikkurisi
+  Toolkitin ollessa suljettuna. **Aloita leikkuu**: valittu määrä **Minuutteja auringonnousun jälkeen** tai **Kun kaste on kuivunut (sääennuste)**. **Lopeta leikkuu**: **Auringonlaskun aikaan** (miinus **Minuutteja ennen auringonlaskua**) tai **Kun kaste laskeutuu (sääennuste)**
+  — mikä kuivana iltana voi olla reilusti pimeän tulon jälkeen. Ennustevalinta pyytää ensin suostumuksesi leikkurisi
   **alueen** (sen sijainti pyöristettynä noin 11 km:n tarkkuuteen, ei koskaan tarkka paikka) jakamiseen ilmaisen Open-Meteo-sääpalvelun
   kanssa; ennuste haetaan vasta suostumuksesi jälkeen, 3 tunnin välein ja joka päivä, ja **Lopeta jakaminen** päättää sen. Jos
   ennustetta ei sinä päivänä saada, ajat määräytyvät auringonnousun + minuuttiesi ja auringonlaskun mukaan, ja tilarivi kertoo sen.
@@ -234,9 +233,9 @@ lähettää leikkurin takaisin ulos latauksen jälkeen. Jos ajat näyttävät jo
 
 ## 🌐 Kieli 🧰
 
-**Näytä Toolkit** yhdellä 17 kielestä: englanti (USA), englanti (UK), hollanti, saksa, ranska, espanja, tanska,
-suomi, ruotsi, tšekki, slovakki, unkari, viro, latvia, liettua, italia ja portugali. Jokainen välilehti,
-ohjeosoitin, viesti ja wikilinkki seuraa sitä, ja päivämäärät ja kellonajat kirjoitetaan niin kuin kielelläsi
+**Näytä Toolkit** yhdellä 24 kielestä: englanti (USA), englanti (UK), hollanti, saksa, ranska, espanja, tanska,
+suomi, ruotsi, tšekki, slovakki, unkari, viro, latvia, liettua, italia, portugali, yksinkertaistettu kiina, puola, kroatia,
+sloveeni, norja, malaiji ja tamili. Jokainen välilehti, ohjeosoitin, viesti ja wikilinkki seuraa sitä, ja päivämäärät ja kellonajat kirjoitetaan niin kuin kielelläsi
 kirjoitetaan.
 
 Valinta **tallennetaan palvelimelle**, joten se on koko asennuksen vakioasetus — jokainen selain, puhelin ja
@@ -261,9 +260,9 @@ niitä viralliseen sovellukseen.
 | **Leikkaa sateella** | Leikkaako leikkuri sateella. Kun se on pois ja sadetta havaitaan, leikkuri palaa latausasemalle ja saat ilmoituksen — eikä sateen aikana laukeava aikataulu aloita leikkuuta. |
 | **Latauksen seisontajarru** | Latausaseman seisontajarru: **Päällä** lukitsee leikkurin pyörät latauksen ajaksi, jottei se voi vieriä eikä sitä voi työntää pois latauskoskettimilta. **Pois** jättää ne vapaiksi. *(Nimeltään ”Charging lock” ennen versiota v1.48.1.)* |
 | **Paluureitti latausasemalle** | Kotireitti. **Suora reitti** ajaa suoraan nurmikon yli takaisin; **Reunaa pitkin** kiertää sen sijaan alueen reunaa — pidempi, mutta pysyy rajalla. *(Uusi versiossa v1.48.1.)* |
-| **Ohita rikkaruohot ja taimet siirtyessä** | Virallisen sovelluksen kytkin *(v2.12.0)*: kun Älykäs esteiden väistö on käytössä, **Päällä** antaa leikkurin ajaa rikkaruohojen ja ohuiden taimien läpi sen sijaan, että se väistäisi ne; **Pois** käsittelee ne esteinä. Tallennetaan leikkuriin; näytetään vain, kun esteiden väistö on Älykäs. |
+| **Ohita rikkaruohot ja taimet siirtyessä** | Virallisen sovelluksen kytkin *(v2.12.0)*: kun Älykäs esteiden väistö on käytössä, **Päällä** antaa leikkurin ajaa rikkaruohojen ja taimien yli, kun se siirtyy terät pois päältä (toiselle alueelle tai takaisin latausasemalle), sen sijaan että se kiertäisi ne; **Pois** kiertää ne. Tallennetaan leikkuriin; käytettävissä vain, kun esteiden väistö on Älykäs, ja leikkurin on oltava joutilaana, jotta sitä voi muuttaa. |
 
-Kaikki kolme tallennetaan **leikkuriin**, joten ne koskevat myös aikataulutettuja leikkuita ja virallisesta
+Kaikki neljä tallennetaan **leikkuriin**, joten ne koskevat myös aikataulutettuja leikkuita ja virallisesta
 sovelluksesta aloitettuja leikkuita. Kun muutat jotakin, Toolkit lukee sen takaisin leikkurilta ja ilmoittaa
 sen tallennetuksi vasta, kun leikkuri vahvistaa sen.
 
@@ -324,47 +323,23 @@ tekee — molemmat asetettavissa **aluekohtaisesti tai kanavakohtaisesti**, ei v
 
 👉 **[RTK- ja yhteyskartat](RTK-and-Link-Heat-Maps-fi)**
 
-## 🔑 Ohjauspaneelin salasana
+## 🔑 Ohjauspaneelin salasana — ei Asetuksissa
 
 Itse verkkosivua suojaava salasana — erillään Lymow-tilistäsi. Se estää muita verkossasi (tai internetissä,
 jos otit etälinkin käyttöön) ajamasta leikkuriasi. Valitse vahva salasana.
 
-## 🔔 Päivitykset ✅
+Asetuksissa ei ole salasanasäädintä. Asetat salasanan Toolkitin ensimmäisellä näytöllä (**Luo sovelluksen salasana**, vähintään 4 merkkiä). Jos haluat vaihtaa sen, käytä lukitusnäytön kohtaa **Unohditko salasanan?**: se tyhjentää
+salasanan, jotta voit asettaa uuden, ja turvallisuuden vuoksi se myös kirjaa Toolkitin ulos Lymow-tililtäsi,
+joten kirjaudut sen jälkeen uudelleen Lymowiin — siihen asti ajastetut leikkuut ja turvavahdit ovat pysähdyksissä. Karttasi,
+varmuuskopiosi ja asetuksesi säilyvät. Katso **[Ensimmäinen käyttökerta ja kirjautuminen](First-Run-and-Sign-In-fi)**.
 
-Uutta versiossa **v1.44.0**. Kertoo, kun uusi versio on saatavilla, ja Windowsissa, macOS:ssä ja Linuxissa voi
-asentaa sen puolestasi.
+Saman näytön toinen lukko, **Kaksivaiheinen tunnistautuminen**, on **Tietoturva**-osiossa —
+katso **[Kaksivaiheinen tunnistautuminen](Two-Factor-Authentication-fi)**.
 
-| Säädin | Mitä se tekee |
-|---|---|
-| **Tarkista päivitykset** | Katso juuri nyt sen sijaan, että odottaisit seuraavaa ajastettua tarkistusta |
-| **Kuinka usein** | Tunneittain, päivittäin, viikoittain, kuukausittain — tai ei koskaan |
-| **Asenna päivitykset automaattisesti** | Oletuksena pois. Asentaa alla asettamaasi aikaan |
-| **Asenna kello** | Kellonaika automaattisille asennuksille — valitse sellainen, jolloin leikkuri on yleensä latausasemalla |
-| **Palautettava versio** | Palaa aiempaan versioon (vain v1.44.0 ja uudemmat) |
+## 🔔 Päivitykset — oma välilehtensä
 
-Se **ei koskaan asenna leikkurin ollessa työssä** — jos **mikä tahansa** tilin leikkuri leikkaa, on keskeytettynä,
-telakoituu tai palaa latausasemalle, päivitys odottaa, kunnes ne kaikki ovat latausasemalla tai valmiustilassa, sen
-sijaan että ohittaisi päivän (versiosta v2.8.1 alkaen jokainen leikkuri, ei vain näytöllä oleva).
-
-**v2.8.1 kytkee automaattiset päivitykset kerran päälle jokaisessa asennuksessa** (tässä asetettuun aikaan, kun jokainen
-leikkuri on valmiustilassa) ja näyttää ilmoituksen; kytke ne tässä pois, niin ne pysyvät pois päältä. Linuxissa ja
-macOS:ssä päivitys asentaa uuden version paketit ennen kuin se vaihtaa yhtään tiedostoa.
-
-**Asenna kello** toimii yllä olevan **Aikavyöhyke**-osiosi mukaan, ei sitä ajavan koneen kellon mukaan —
-NAS tai palvelin on hyvin usein asetettu UTC:hen. Korjattu versiossa v1.45.0.
-
-**Dockerissa** ja **Home Assistantissa** Toolkit ei voi korvata itseään, joten sen omat automaattisen asennuksen
-säätimet ovat siellä piilossa: Docker päivittyy komennolla `docker compose pull` (Päivitykset-välilehdellä on vaiheittaiset
-**Ota automaattiset päivitykset käyttöön** -ohjeet Watchtowerin kanssa, v2.8.1), ja Home Assistantissa Toolkit kytkee
-lisäosalle päälle Home Assistantin omat **Automaattinen päivitys**- ja **Watchdog**-kytkimet (v2.8.1) ja näyttää
-molemmat kytkimet täällä.
-
-Vain oikeita julkaisuja tarjotaan; testiversioita ei koskaan mainosteta. Tarkistus kysyy GitHubin julkiselta
-julkaisusivulta, mikä on uusin versio — mitään sinusta tai leikkuristasi ei lähetetä, ja voit kytkeä sen
-kokonaan pois.
-
-Docker ja Home Assistant näyttävät ilmoituksen, mutta ne päivitetään omalla tavallaan — katso
-**[Päivittäminen](Updating-fi)**.
+Päivitykset ei ole Asetusten osio: versiosta **v2.7.1** alkaen se on oma **Päivitykset**-välilehtensä Asetusten jälkeen. Päivitysten
+tarkistus, automaattiset asennukset, asennusaika ja **Palautettava versio** ovat kaikki siellä — katso **[Päivittäminen](Updating-fi)**.
 
 ## Etkö löydä asetusta?
 

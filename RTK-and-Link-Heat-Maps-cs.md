@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](RTK-and-Link-Heat-Maps) · [🇳🇱 Nederlands](RTK-and-Link-Heat-Maps-nl) · [🇩🇪 Deutsch](RTK-and-Link-Heat-Maps-de) · [🇫🇷 Français](RTK-and-Link-Heat-Maps-fr) · [🇪🇸 Español](RTK-and-Link-Heat-Maps-es) · [🇩🇰 Dansk](RTK-and-Link-Heat-Maps-da) · [🇫🇮 Suomi](RTK-and-Link-Heat-Maps-fi) · [🇸🇪 Svenska](RTK-and-Link-Heat-Maps-sv) · **🇨🇿 Čeština** · [🇸🇰 Slovenčina](RTK-and-Link-Heat-Maps-sk) · [🇭🇺 Magyar](RTK-and-Link-Heat-Maps-hu) · [🇪🇪 Eesti](RTK-and-Link-Heat-Maps-et) · [🇱🇻 Latviešu](RTK-and-Link-Heat-Maps-lv) · [🇱🇹 Lietuvių](RTK-and-Link-Heat-Maps-lt) · [🇮🇹 Italiano](RTK-and-Link-Heat-Maps-it) · [🇵🇹 Português](RTK-and-Link-Heat-Maps-pt)
+🌐 [🇬🇧 English](RTK-and-Link-Heat-Maps) · [🇳🇱 Nederlands](RTK-and-Link-Heat-Maps-nl) · [🇩🇪 Deutsch](RTK-and-Link-Heat-Maps-de) · [🇫🇷 Français](RTK-and-Link-Heat-Maps-fr) · [🇪🇸 Español](RTK-and-Link-Heat-Maps-es) · [🇩🇰 Dansk](RTK-and-Link-Heat-Maps-da) · [🇫🇮 Suomi](RTK-and-Link-Heat-Maps-fi) · [🇸🇪 Svenska](RTK-and-Link-Heat-Maps-sv) · **🇨🇿 Čeština** · [🇸🇰 Slovenčina](RTK-and-Link-Heat-Maps-sk) · [🇭🇺 Magyar](RTK-and-Link-Heat-Maps-hu) · [🇪🇪 Eesti](RTK-and-Link-Heat-Maps-et) · [🇱🇻 Latviešu](RTK-and-Link-Heat-Maps-lv) · [🇱🇹 Lietuvių](RTK-and-Link-Heat-Maps-lt) · [🇮🇹 Italiano](RTK-and-Link-Heat-Maps-it) · [🇵🇹 Português](RTK-and-Link-Heat-Maps-pt) · [🇨🇳 简体中文](RTK-and-Link-Heat-Maps-zh) · [🇵🇱 Polski](RTK-and-Link-Heat-Maps-pl) · [🇭🇷 Hrvatski](RTK-and-Link-Heat-Maps-hr) · [🇸🇮 Slovenščina](RTK-and-Link-Heat-Maps-sl) · [🇳🇴 Norsk bokmål](RTK-and-Link-Heat-Maps-nb) · [🇲🇾 Bahasa Melayu](RTK-and-Link-Heat-Maps-ms) · [🇮🇳 தமிழ்](RTK-and-Link-Heat-Maps-ta)
 
 # Teplotní mapy RTK a spojení
 
@@ -125,7 +125,7 @@ Limit i poloměr stanice používají **tlačítka ▼ ▲ s políčkem, do kter
 Podržte tlačítko pro rychlý pohyb; velikost kroku se u menších čísel zjemňuje, takže 0,05 m se trefí
 stejně snadno jako 87 m — což by posuvník přes celý rozsah nikdy nedokázal, obzvlášť palcem.
 
-**Obojí jde až do 100 m.** To zní pro trávník absurdně, a pro trávník to absurdní je. Existuje to pro
+**Limit jde až do 100 m; poloměr u stanice až do 15 m.** Limit 100 m zní pro trávník absurdně, a pro trávník to absurdní je. Existuje pro
 nabíjecí stanice uvnitř garáže, stodoly nebo schované za domem, kde může sekačka hlásit *desítky metrů*
 nejistoty, dokud se necouvne ven na otevřené prostranství. Nastavit tak vysoký limit fakticky znamená
 říct „tady nehlídej“ — což je přesně správné na místě, kde se sekačka stejně naviguje podle kamery.
@@ -144,20 +144,20 @@ zdí: spojení tam vypadne pokaždé, a na spoustě těchto míst sekačka dál 
 kamery. Zastavit tam sekání není bezpečnost, je to jen přerušení. Ale o dvě zóny dál, u silnice, je
 vypadlé spojení opravdu důvod k zastavení.
 
-Takže každá zóna a průchod se dá nastavit na jedno ze tří chování:
+Takže každá zóna a průchod si ponechá vaše globální chování, pokud mu nedáte jedno ze dvou přepsání:
 
 | Chování | Co se tam stane |
 |---|---|
-| **Pozastavit jako obvykle** (výchozí) | Použije vaše globální nastavení pojistky spojení |
-| **Jen při úplném výpadku** | Skutečný výpadek stále pozastaví; pouze *slabé* spojení se **zde** ignoruje |
+| *Bez přepsání* (výchozí) | Použije vaše globální nastavení pojistky spojení. **Zrušit přepsání u vybraných** vrátí místo sem |
+| **Jen při úplném výpadku (ignorovat slabý)** | Skutečný výpadek stále pozastaví; pouze *slabé* spojení se **zde** ignoruje |
 | **Zde nikdy nepozastavovat** | Pojistka spojení je pro to místo úplně vypnutá |
 
-- Vyberte zóny/průchody na mapě, otevřete 📡 **Teplotní mapu spojení ⚙️**, zvolte chování a stiskněte
+- Vyberte zóny/průchody na mapě, otevřete 📡 **Teplotní mapu spojení ⚙️**, zvolte **Chování pro vybrané** a stiskněte
   **Uložit chování do vybraných**. Uložená místa ukazují po najetí odznak 📡.
 - Tam, kde by sekačka mohla být ve více zónách najednou, platí **nejpřísnější** volba — výjimka nikdy
   nepřebije přísnějšího souseda.
 - Nastavení pro jednotlivou zónu může být jen *volnější* než vaše globální, nikdy přísnější.
-- **Přeskočit poblíž nabíjecí stanice** funguje i tady, ze stejného důvodu jako u pojistky přesnosti:
+- **Přeskočit u stanice** funguje i tady, ze stejného důvodu jako u pojistky přesnosti:
   nabíjecí stanice v budově je trvalé mrtvé místo a pozastavení tam sekačku uvězní na jediném místě,
   odkud musí umět vyjet.
 
@@ -177,7 +177,7 @@ Pojistky, které na tohle všechno reagují — pozastavují a obnovují sekán�
    fyzika; naplánujte to tak, abyste se jim vyhnuli.
 4. **Nastavte limity přesnosti pro jednotlivé zóny** — přísně tam, kde je chyba drahá, volně tam, kde není.
 5. **Udělejte výjimku pro potvrzená mrtvá místa LoRa** — ta, která Teplotní mapa spojení ukazuje pokaždé
-   červeně a o kterých víte, že tam sekačka jede dál bez problémů. Nejdřív použijte *Jen při úplném výpadku*;
+   červeně a o kterých víte, že tam sekačka jede dál bez problémů. Nejdřív použijte *Jen při úplném výpadku (ignorovat slabý)*;
    po *Zde nikdy nepozastavovat* sáhněte jen tam, kde ani úplný výpadek nedělá potíže.
 6. **Zapněte ochrany** v okně ⚙️ každé tepelné mapy, aby sekačka skutečně pozastavila místo sečení naslepo. Každá
    ochrana funguje sama o sobě — v Nastavení nemusí být nic zapnuté a okno živě ukazuje, co ochrana vidí a co by
@@ -192,11 +192,11 @@ Pojistky, které na tohle všechno reagují — pozastavují a obnovují sekán�
 
 ## 🛰 Oblasti Float a bez fixu *(v1.46)*
 
-Dvě další barvy vedle těch tří přesnostních, které se zapínají spolu s **Show Float / No-fix areas**.
+Dvě další barvy vedle těch tří přesnostních, které se zapínají spolu s **Zobrazit oblasti Float / bez fixu**.
 Odpovídají na jinou otázku než přesnostní barvy: ne *jak těsný byl fix*, ale *jestli vůbec byl použitelný
 fix k dispozici*.
 
-- **Float fix** — sekačka tam zvládla jen částečný fix, zhruba 40 cm místo centimetrů. Obvykle stromy,
+- **Fix Float** — sekačka tam zvládla jen částečný fix, zhruba 40 cm místo centimetrů. Obvykle stromy,
   stěna nebo střecha, které jí omezují výhled na oblohu.
 - **Bez fixu** — žádné RTK řešení: buď vůbec nic ze satelitů, nebo jen běžné GPS,
   přesné na metry — pro sečení až k hranici stejně nepoužitelné.

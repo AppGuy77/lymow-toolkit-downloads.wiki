@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Overview-Tab) · [🇳🇱 Nederlands](Overview-Tab-nl) · [🇩🇪 Deutsch](Overview-Tab-de) · **🇫🇷 Français** · [🇪🇸 Español](Overview-Tab-es) · [🇩🇰 Dansk](Overview-Tab-da) · [🇫🇮 Suomi](Overview-Tab-fi) · [🇸🇪 Svenska](Overview-Tab-sv) · [🇨🇿 Čeština](Overview-Tab-cs) · [🇸🇰 Slovenčina](Overview-Tab-sk) · [🇭🇺 Magyar](Overview-Tab-hu) · [🇪🇪 Eesti](Overview-Tab-et) · [🇱🇻 Latviešu](Overview-Tab-lv) · [🇱🇹 Lietuvių](Overview-Tab-lt) · [🇮🇹 Italiano](Overview-Tab-it) · [🇵🇹 Português](Overview-Tab-pt)
+🌐 [🇬🇧 English](Overview-Tab) · [🇳🇱 Nederlands](Overview-Tab-nl) · [🇩🇪 Deutsch](Overview-Tab-de) · **🇫🇷 Français** · [🇪🇸 Español](Overview-Tab-es) · [🇩🇰 Dansk](Overview-Tab-da) · [🇫🇮 Suomi](Overview-Tab-fi) · [🇸🇪 Svenska](Overview-Tab-sv) · [🇨🇿 Čeština](Overview-Tab-cs) · [🇸🇰 Slovenčina](Overview-Tab-sk) · [🇭🇺 Magyar](Overview-Tab-hu) · [🇪🇪 Eesti](Overview-Tab-et) · [🇱🇻 Latviešu](Overview-Tab-lv) · [🇱🇹 Lietuvių](Overview-Tab-lt) · [🇮🇹 Italiano](Overview-Tab-it) · [🇵🇹 Português](Overview-Tab-pt) · [🇨🇳 简体中文](Overview-Tab-zh) · [🇵🇱 Polski](Overview-Tab-pl) · [🇭🇷 Hrvatski](Overview-Tab-hr) · [🇸🇮 Slovenščina](Overview-Tab-sl) · [🇳🇴 Norsk bokmål](Overview-Tab-nb) · [🇲🇾 Bahasa Melayu](Overview-Tab-ms) · [🇮🇳 தமிழ்](Overview-Tab-ta)
 
 # 📊 Onglet Aperçu
 
@@ -23,7 +23,7 @@ puissiez l'organiser. Chaque chargement de page commence verrouillé, afin que r
 - Faites glisser le **bord entre deux colonnes** pour régler leurs largeurs, et le **bord inférieur** d'une section pour régler sa hauteur
   (double-cliquez sur ce bord pour annuler).
 - **Les éléments de la barre d'état** *(v2.9.2)* : tant que la page est déverrouillée, la barre d'état de la carte affiche chaque élément sous forme de pastille — touchez-en une pour
-  l'afficher (✓) ou la masquer (+) : RTK, Batterie, WiFi, 4G, État, Progression de la tonte, Position, Dernière tonte terminée. La Télécommande
+  l'afficher (✓) ou la masquer (+) : GPS / RTK, Batterie, WiFi, 4G, État, Progression de la tonte, Position, Dernière tonte terminée. La Télécommande
   garde son propre choix pour ses vues caméra ; un téléphone et un ordinateur gardent chacun le leur.
 - La disposition est enregistrée sur le Toolkit, donc chaque navigateur affiche la même page. Un téléphone affiche une seule colonne, dans le
   même ordre ; tourné à l'horizontale, il utilise toute sa largeur.
@@ -40,7 +40,7 @@ Une barre compacte tout en haut, qui se superpose aussi à la caméra en plein �
 - **Épingle de précision RTK** — vert = Fixe (précision centimétrique), orange = Flottante (approximative), rouge = aucune position — avec la valeur en direct, p. ex. ±0,02 m. La couleur est le verdict du Toolkit à partir de deux lectures, l'indicateur de positionnement de la tondeuse et l'état récent du récepteur RTK lui-même ; quand ils divergent, le survol de l'épingle dit lequel a tranché.
 - Jauge de **batterie** et pourcentage.
 - Mot d'**état** — En tonte, En pause, Retour à la station, En charge, Erreur, etc.
-- Icônes **Wi-Fi** et **4G** — la liaison que la tondeuse utilise réellement.
+- Icônes **WiFi** et **4G** — la liaison que la tondeuse utilise réellement.
 
 - **% de progression** de la tonte en cours.
 - **📡 débit de liaison** — les bits par seconde en direct sur la liaison radio RTK.
@@ -81,7 +81,7 @@ Vos vraies zones RTK, dessinées sur une imagerie satellite ou un plan.
 - **Satellite** et **Plan** s'activent indépendamment. Désactivez **les deux** pour masquer
   entièrement l'arrière-plan et n'afficher que vos zones — totalement hors ligne, et bien plus léger sur une
   connexion lente. Le même choix s'applique à la mini-carte des vues caméra.
-- **🔓 Verrouiller / aligner l'imagerie** — les photos satellite sont généralement décalées d'un ou deux mètres. Déverrouillez,
+- **🔓 Déverrouiller l'imagerie** / **🔒 Verrouiller l'imagerie** — les photos satellite sont généralement décalées d'un ou deux mètres. Déverrouillez,
   **faites glisser la photo** jusqu'à ce qu'elle coïncide avec vos vraies zones, puis verrouillez-la à nouveau. **Vos zones
   ne bougent jamais — seule l'image de fond bouge**. L'alignement est **un réglage unique par lieu et par
   fournisseur d'imagerie** : toutes les tondeuses de ce jardin, tous les navigateurs, les mini-cartes des caméras et le lien téléphone utilisent
@@ -92,7 +92,7 @@ Vos vraies zones RTK, dessinées sur une imagerie satellite ou un plan.
 - La tondeuse, la station et la base RTK sont dessinées à leur **taille réelle** (la tondeuse fait 56 cm
   de large) et restent à la bonne échelle quand vous zoomez. La tondeuse glisse en douceur entre deux mises à jour GPS
   au lieu de sauter.
-- **📷 Icône caméra** (en haut à droite) ouvre la vue en direct sans quitter la carte. La caméra n'est plus seulement en lecture : **Reprendre / Pause**, **Station** (qui devient **⚠ Effacer l'erreur** en cas d'erreur) et **Annuler la tâche** se trouvent directement sur l'image, pour que vous puissiez agir sur ce que vous voyez — effacer une erreur, renvoyer à la station, annuler — sans fermer la caméra. Une bannière vous indique si la tondeuse s'est arrêtée sur une erreur. Un commutateur **Garder la caméra allumée** (dans la fenêtre pop-up et son plein écran) maintient la vue en direct active lorsque vous cliquez dans une autre fenêtre ou la réduisez, au lieu de s'arrêter pour économiser des données — il n'affecte que cette caméra, jamais la télécommande, et en 4G il continue d'utiliser les données cellulaires pendant que la fenêtre est masquée.
+- **📷 Icône caméra** (en haut à droite) ouvre la vue en direct sans quitter la carte. La caméra n'est plus seulement en lecture : **Démarrer la tonte / Pause / Reprendre**, **Station** (qui devient **⚠ Effacer l'erreur** en cas d'erreur) et **Annuler la tâche** se trouvent directement sur l'image, pour que vous puissiez agir sur ce que vous voyez — effacer une erreur, renvoyer à la station, annuler — sans fermer la caméra. Une bannière vous indique si la tondeuse s'est arrêtée sur une erreur. Un commutateur **Garder la caméra allumée** (dans la fenêtre pop-up et son plein écran) maintient la vue en direct active lorsque vous cliquez dans une autre fenêtre ou la réduisez, au lieu de s'arrêter pour économiser des données — il n'affecte que cette caméra, jamais la télécommande, et en 4G il continue d'utiliser les données cellulaires pendant que la fenêtre est masquée.
 - **🎯 Centrer sur la tondeuse** (juste sous l'icône caméra) amène la carte sur la tondeuse et zoome
   dessus — pour quand vous vous êtes éloigné en regardant toute la propriété, ou que vous êtes zoomé dans une zone
   et ne retrouvez plus la machine. En mode flotte, avec plusieurs tondeuses sur la même carte, il ouvre un sélecteur pour que vous choisissiez la tondeuse à centrer ; une tondeuse qui n'a pas encore transmis de position en direct est affichée mais grisée. Cela ne déplace que la carte : la tondeuse n'est pas touchée, et vos calques et
@@ -124,9 +124,9 @@ Une rangée d'interrupteurs contrôle ce qui est peint par-dessus. Chacun se sou
 | Calque | Ce qu'il montre |
 |---|---|
 | **Tondue** | La surface réellement coupée, telle que la tondeuse elle-même la signale — zones oubliées comprises |
-| **🛰 Carte de chaleur de précision** | La qualité de la position GPS/RTK sur l'ensemble de votre propriété |
-| **📡 Carte de chaleur de liaison** | La santé de la liaison radio base RTK ↔ tondeuse à chaque endroit |
-| **🌱 Fraîcheur** | Chaque zone colorée selon le temps écoulé depuis sa dernière tonte complète |
+| **🛰 Chaleur de précision** | La qualité de la position GPS/RTK sur l'ensemble de votre propriété |
+| **📡 Chaleur de liaison** | La santé de la liaison radio base RTK ↔ tondeuse à chaque endroit |
+| **Fraîcheur** | Chaque zone colorée selon le temps écoulé depuis sa dernière tonte complète |
 | **📍 Marquage sur erreur** | Dépose un repère à l'endroit où une tondeuse a rencontré un code de défaut que vous avez choisi — sur l'ensemble de la flotte |
 
 **Carte de chaleur de précision** et **Carte de chaleur de liaison** ont leur propre page :
@@ -178,7 +178,7 @@ correctement dans les deux cas.
 
 Le bouton **📍 Marquage sur erreur** dépose un **repère coloré et cliquable sur la carte, à l'endroit exact où une tondeuse a rencontré un défaut** — vous pouvez ainsi vous rendre directement à l'endroit problématique de votre pelouse au lieu de deviner où une erreur s'est produite.
 
-- Ouvrez son **⚙️** et choisissez les **codes d'erreur ou d'avertissement** qui vous intéressent (par exemple *E44 — Pare-chocs coincé*). La liste correspond au même catalogue de défauts que la tondeuse signale, elle ne dévie donc jamais. Appuyez sur **＋** pour ajouter un code, sur **✕** pour en retirer un, puis sur **Enregistrer**.
+- Ouvrez son **⚙️** et choisissez les **codes d'erreur ou d'avertissement** qui vous intéressent (par exemple *E#44 — Pare-chocs coincé*). La liste correspond au même catalogue de défauts que la tondeuse signale, elle ne dévie donc jamais. Appuyez sur **＋** pour ajouter un code, sur **✕** pour en retirer un, puis sur **Enregistrer**.
 - Les codes et la couleur du repère sont **globaux — ils s'appliquent à chaque tondeuse**. C'est le Mode flotte : les défauts de chaque tondeuse apparaissent **en direct** sur la carte partagée unique, et chaque repère est **étiqueté avec la tondeuse** qui l'a déclenché (survolez un repère ou touchez-le pour voir laquelle) afin que des repères superposés ne soient jamais ambigus.
 - Chaque défaut est épinglé **là où se trouvait la tondeuse** au moment où il s'est produit — la même position que son icône sur la carte *(v2.9)*.
   Si ce moment ne comportait aucune position, le repère utilise la **dernière position connue** de la tondeuse et est signalé comme
@@ -213,7 +213,7 @@ Touchez les zones sur la carte pour les sélectionner.
   la **tondeuse** l'a activée, et c'est exactement la règle qu'applique l'application officielle. Si la tondeuse
   ne peut vraiment pas atteindre un endroit, c'est *elle* qui signale « Zone inaccessible » — cette décision appartient au
   firmware Lymow, pas au Toolkit.
-- **Renommer une zone — sans Bluetooth.** Sélectionnez une zone et appuyez sur **Renommer…**. Le nouveau nom
+- **Renommer une zone — sans Bluetooth.** Sélectionnez une zone et appuyez sur **Renommer la zone**. Le nouveau nom
   part vers la tondeuse via le cloud (le même canal que l'application officielle), et le Toolkit
   **relit la carte** pour confirmer qu'il a bien été appliqué avant d'annoncer que c'est fait. Pratique pour nommer une zone fraîchement
   fusionnée. Le nouveau nom apparaît aussi dans l'application officielle.
@@ -224,12 +224,12 @@ Plus d'informations : **[Cartes, zones et sauvegardes](Maps-Zones-and-Backups-fr
 
 Trois gros boutons épinglés en bas de l'écran, qui restent en place quand vous faites défiler :
 
-- **Tondre / Pause / Reprendre** — un seul bouton qui suit l'état de la tondeuse. Si une tonte s'est **interrompue
+- **Démarrer la tonte / Pause / Reprendre** — un seul bouton qui suit l'état de la tondeuse. Si une tonte s'est **interrompue
   en cours de route** — elle est repartie se recharger, ou son propre retour sur erreur l'a ramenée à la station — il affiche
   **Reprendre**, et non Démarrer la tonte, parce que la tâche n'est pas terminée. (Démarrer la tonte à ce moment-là lancerait une
   tonte toute neuve et abandonnerait le reste de la coupe.) Tant que la tondeuse **roule vers la station**,
   le seul choix est **Pause**.
-- **🏠 Station** — la renvoie à la station, en proposant *recharger et reprendre* ou *rentrer et annuler*. Il
+- **🏠 Station** — la renvoie à la station, en proposant *Station — recharge et reprise* ou *Rentrer et annuler — rentrer, abandonner*. Il
   devient automatiquement **⚠ Effacer l'erreur** quand la tondeuse a une erreur, pour que vous puissiez l'effacer
   depuis le même endroit.
 - **Annuler la tâche** — arrête la tonte là où elle est, sans retour à la station. Il reste disponible pour une
@@ -299,7 +299,7 @@ sa **propre hauteur de coupe**, afin de rabattre l'herbe progressivement au lieu
 - Activez **⧉ Multi-passes (rattrapage)** sous les commandes de la carte.
 - Déplacez **Nombre de passes** (1–9) — autant de barres de hauteur de coupe apparaissent, une par passe.
 - Cochez éventuellement **Couper chaque passe à un angle différent** pour une finition croisée plus nette.
-- **Périmètre (bordure)** contrôle le moment où la bordure est tondue : **Chaque passe** (par défaut),
+- **Périmètre (bordure)** contrôle le moment où la bordure est tondue : **Chaque passe (recommandé)** (par défaut),
   **Première passe seulement** ou **Dernière passe seulement**.
 - Chaque passe peut aussi avoir son propre **espacement des passes**, sa **vitesse de tonte**, sa **vitesse des lames** et
   son **motif** — pas seulement la hauteur. Chaque passe est configurée sur la tondeuse et confirmée avant qu'elle ne commence à

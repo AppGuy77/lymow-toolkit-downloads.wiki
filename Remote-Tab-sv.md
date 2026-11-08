@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Remote-Tab) · [🇳🇱 Nederlands](Remote-Tab-nl) · [🇩🇪 Deutsch](Remote-Tab-de) · [🇫🇷 Français](Remote-Tab-fr) · [🇪🇸 Español](Remote-Tab-es) · [🇩🇰 Dansk](Remote-Tab-da) · [🇫🇮 Suomi](Remote-Tab-fi) · **🇸🇪 Svenska** · [🇨🇿 Čeština](Remote-Tab-cs) · [🇸🇰 Slovenčina](Remote-Tab-sk) · [🇭🇺 Magyar](Remote-Tab-hu) · [🇪🇪 Eesti](Remote-Tab-et) · [🇱🇻 Latviešu](Remote-Tab-lv) · [🇱🇹 Lietuvių](Remote-Tab-lt) · [🇮🇹 Italiano](Remote-Tab-it) · [🇵🇹 Português](Remote-Tab-pt)
+🌐 [🇬🇧 English](Remote-Tab) · [🇳🇱 Nederlands](Remote-Tab-nl) · [🇩🇪 Deutsch](Remote-Tab-de) · [🇫🇷 Français](Remote-Tab-fr) · [🇪🇸 Español](Remote-Tab-es) · [🇩🇰 Dansk](Remote-Tab-da) · [🇫🇮 Suomi](Remote-Tab-fi) · **🇸🇪 Svenska** · [🇨🇿 Čeština](Remote-Tab-cs) · [🇸🇰 Slovenčina](Remote-Tab-sk) · [🇭🇺 Magyar](Remote-Tab-hu) · [🇪🇪 Eesti](Remote-Tab-et) · [🇱🇻 Latviešu](Remote-Tab-lv) · [🇱🇹 Lietuvių](Remote-Tab-lt) · [🇮🇹 Italiano](Remote-Tab-it) · [🇵🇹 Português](Remote-Tab-pt) · [🇨🇳 简体中文](Remote-Tab-zh) · [🇵🇱 Polski](Remote-Tab-pl) · [🇭🇷 Hrvatski](Remote-Tab-hr) · [🇸🇮 Slovenščina](Remote-Tab-sl) · [🇳🇴 Norsk bokmål](Remote-Tab-nb) · [🇲🇾 Bahasa Melayu](Remote-Tab-ms) · [🇮🇳 தமிழ்](Remote-Tab-ta)
 
 # 📷 Fliken Fjärrstyrning
 
@@ -49,7 +49,7 @@ knapparna sköter knivhastighet, klipphöjd, körhastighet, stopp och mer. På f
 helskärm av sig själv när du använder spelkontrollen**, så på en telefon behöver du inte växla mellan de två; **Start**-knappen slår på och av kameran och
 reglagen. **Ställ in spelkontrollen** (Fjärrstyrning → Fjärrstyrningsalternativ) går igenom det med dig en gång per typ av enhet —
 hitta den, välj upp / ned / vänster / höger, tilldela knapparna — och en ✓ visas när en typ av enhet är inställd. Den analoga
-spaken är proportionell; **D-paden** kör med Piltangenternas känslighet. Frågor på skärmen (som ”Slå på knivarna?”)
+spaken är proportionell; **D-paden** kör med Piltangenternas känslighet. Frågor på skärmen (som ”Slå på klipparens knivar?”)
 kan besvaras från spelkontrollen. Den kör bara medan livekamerabilden visas, precis som joysticken. De flesta
 Xbox-, PlayStation- och MFi-kontroller fungerar utan någon inställning.
 
@@ -84,7 +84,7 @@ den startar och går över till helskärm i liggande läge av sig själv. Joysti
 och öppnas igen från **karta**-knappen i hörnet, så den täcker aldrig joysticken eller
 knivknapparna.
 
-**Körhastigheten** går att ställa in direkt i fliken Fjärrstyrning.
+**Maximal körhastighet** går att ställa in direkt i fliken Fjärrstyrning.
 
 > **Om ”klipphastighet”:** klipparens *klipp*hastighet ställs in vid starten av en klippning, inte
 > live. Det finns inget molnkommando för att ändra hur fort den kör mitt i en klippning — det är
@@ -98,8 +98,8 @@ knivknapparna.
   längre har klipparen — stoppar först kameran och knivarna och tar den första klipparen ur fjärrstyrning, så
   att joysticken aldrig kan köra en klippare på en annan klippares bild.
 - **En sida som försvinner mitt under körningen** (fliken stängd, telefonen låst, nätverket borta) kan inte skicka
-  sitt stopp, så Toolkit skickar det: klipparen stoppas inom en sekund, och händelseloggen säger **Fjärrstyrning:
-  klipparen stoppades — sidan som körde den tystnade**.
+  sitt stopp, så Toolkit skickar det: klipparen stoppas inom en sekund, och händelseloggen säger **🛑 Fjärrstyrning:
+  klipparen stoppades** (… den styrande sidan tystnade mitt under körningen).
 - **En klippare som lämnats i fjärrstyrning** av Toolkit — knivarna av, ingen som kör den eller tittar på dess
   kamera — tas ur den efter ungefär en minut; en pågående klippning pausas, avbryts aldrig. Fjärrstyrning
   som startats från den officiella appen rörs aldrig. När **Håll kameran på** är aktiverat *(v2.8.4)* avslutar bara
@@ -127,7 +127,7 @@ Kameran strömmar oavsett om klipparen är på ditt **Wi-Fi** hemma eller ute p�
 - Statusen **talar alltid om vilken du är på**, så att du vet när du förbrukar mobildata. På en
   telefon är den kort — **🛜** för Wi-Fi, **4G** för mobildata — i stället för en lång rad som förr
   gick ut över skärmens kant *(v2.7.1)*.
-- **Borta hemifrån, eller när den direkta länken inte kommer till stånd, kommer bilden ”via Toolkit”** (v2.1.8):
+- **Borta hemifrån, eller när den direkta länken inte kommer till stånd, kommer bilden ”WiFi via Toolkit”** (v2.1.8):
   Toolkit hämtar klipparens kamera över ditt hemnätverk och reläar den till dig över sin egen inloggade
   anslutning — genom bortalänken, Home Assistant och Nabu Casa. När reläet inte kan visa någon bild säger statusen exakt varför.
 - **På en vanlig `http://`-sida** — Home Assistant i ditt nätverk, eller `http://<address>:8787` — *(v2.9)* avkodar en webbläsare
@@ -138,7 +138,7 @@ Kameran strömmar oavsett om klipparen är på ditt **Wi-Fi** hemma eller ute p�
   snabbt, och byter sedan till klipparens egen **direkta Wi-Fi-länk** så snart den ansluter — med samma fördröjning, aldrig
   via molnet. Om direktlänken inte kan ansluta förblir bilden som den var, i **Händelselogg** står det varför, och den
   provas inte igen i den webbläsaren på 30 minuter.
-- Ett reglage **Kameralänk** (**Auto / Wi-Fi / 4G**) låter dig tvinga valet. Låt det stå på **Auto**,
+- Ett reglage **Kameralänk** (**Auto / WiFi / 4G**) låter dig tvinga valet. Låt det stå på **Auto**,
   eller välj **4G** om din klippare bara någonsin kör på mobildata. Det finns i båda kameravyerna, i helskärm
   och på varje kamera i rutnätet — en inställning per klippare, sparad på servern, så den är densamma på varje
   enhet du loggar in från och alltid återgår till ditt senaste val. En klippare du aldrig ställt in använder Auto.
@@ -176,7 +176,7 @@ Kameran strömmar oavsett om klipparen är på ditt **Wi-Fi** hemma eller ute p�
   klipparen av laddstationen.
 - 4G-starten övervakas: om ingen video kommer försöker den **en gång** till automatiskt och
   säger sedan rakt ut att den inte kunde starta, i stället för att snurra i evighet.
-- En ström som tappas mitt i visar **”connection lost”** i stället för att se ut som att den fortfarande
+- En ström som tappas mitt i visar **”Länken tappad · väntar…”** i stället för att se ut som att den fortfarande
   startar.
 
 Mer i **[Felsökning](Troubleshooting-sv)**.
@@ -220,7 +220,7 @@ Power, Turbo — så Toolkit visar namn i stället för påhittade rpm-värden. 
 varvtal kniven verkligen snurrar med syns i diagnostiken under
 **[Avancerade data](Advanced-Data-Tab-sv)**.)
 
-**Knivhastighet är fyra knappar** — Eco, Standard, Power, Turbo. Välj en och tryck sedan på **Tillämpa**.
+**Knivhastighet är fyra knappar** — Eco, Standard, Power, Turbo. Välj en och tryck sedan på **Tillämpa inställningar**.
 
 **Det du ser är det knivarna gör.** Medan knivarna snurrar är den tända knappen den hastighet
 de faktiskt kör i, inte den du valde — att trycka på Turbo utan att trycka på Tillämpa påstår
@@ -231,13 +231,13 @@ körs manuellt **stoppar Toolkit dem** hellre än att visa dig något okänt.
 
 Att köra för hand innebär inte längre att du lämnar bilden. I den här flikens helskärmsvy får du:
 
-- **Knivhastighetsknappar** — Eco, Std, Pwr, Turbo och **Av**. Från **v2.7.1** är de en tät rad
+- **Knappar för knivhastighet** — Eco, Std, Pwr, Turbo och **Av**. Från **v2.7.1** är de en tät rad
   **centrerad precis under statusfältet**, så de täcker inte längre kartknappen i hörnet. Om
   knivarna redan snurrar byter ett tryck på en hastighet direkt. Om de är av **startar** ett tryck
   dem, så den frågar först och kräver fortfarande livekameran.
-- **Körhastighet** och **klipphöjd** längs nederkanten. Körhastigheten gäller direkt (inget
+- **Kör** (körhastighet) och **Klippaggregat** (klipphöjd) längs nederkanten. Körhastigheten gäller direkt (inget
   skickas till klipparen förrän du faktiskt styr); klipphöjden skickas när du släpper reglaget.
-- **Uppdragsknappar** — **Återuppta / Pausa**, **Docka** och **Avbryt uppdrag** — så att du kan stoppa, docka eller
+- **Uppdragsknappar** — **Starta klippning / Pausa / Återuppta**, **Docka** och **Avbryt uppdrag** — så att du kan stoppa, docka eller
   återuppta klipparen utan att lämna videon. Om klipparen har stannat på ett fel talar en banner om för dig
   varför, och Docka-knappen blir **⚠ Kvittera fel**. Samma knappar finns även på Översikt-
   sidans pop up-kamera, som inte längre bara är för visning.
@@ -249,7 +249,7 @@ om att det hände.
 
 Från **v1.50.2** **följer** klipphöjdsreglaget **klipparens tillstånd** — det visar den klipp-, passage- eller
 dockningshöjd klipparen faktiskt använder, och den ställs in på klipparen när fjärrkameran startar. Ett
-valfritt reglage **Kom ihåg mina fjärrstyrningsinställningar** använder i stället den höjd du senast tillämpade här.
+valfritt reglage **Spara mina inställningar** använder i stället den höjd du senast tillämpade här.
 Klippaggregatet flyttas aldrig medan en klippning aktivt pågår.
 
 **Av** stoppar knivarna och lämnar fjärrstyrningen — kameran fortsätter strömma och
@@ -324,7 +324,10 @@ upp inspelningen igen *(v2.13.1)*.
 
 Finns även i den officiella appen, så det här är riktiga klipparinställningar:
 
-- **4G-/mobildatareservlänk** — slå på eller av klipparens mobildatalänk.
+- **Nätverksprioritet** — i **Inställningar → Anslutning** (det finns ingen 4G på/av-brytare): **WiFi föredras** — klipparen
+  använder Wi-Fi när det finns och byter själv till 4G om Wi-Fi försvinner — eller **4G föredras** — den använder alltid
+  mobildata när 4G finns, och avgifter för mobildata kan tillkomma. Det är samma inställning som i den officiella
+  appen under Inställningar → Nätverk → Nätverksprioritet. Vilken länk *kameran* använder är valet **Kameralänk** ovan.
 - **Belysning** — den runda 💡-knappen på kameran tänder eller släcker belysningen. Den visar vad
   **klipparen själv** rapporterar: ditt tryck hålls kvar tills klipparens egen senare rapport instämmer, och om
   klipparen tappar kommandot skickar Toolkit om det, upp till tre gånger, innan det visar klipparens

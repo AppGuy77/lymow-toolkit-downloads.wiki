@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](RTK-and-Link-Heat-Maps) · [🇳🇱 Nederlands](RTK-and-Link-Heat-Maps-nl) · [🇩🇪 Deutsch](RTK-and-Link-Heat-Maps-de) · [🇫🇷 Français](RTK-and-Link-Heat-Maps-fr) · [🇪🇸 Español](RTK-and-Link-Heat-Maps-es) · [🇩🇰 Dansk](RTK-and-Link-Heat-Maps-da) · [🇫🇮 Suomi](RTK-and-Link-Heat-Maps-fi) · [🇸🇪 Svenska](RTK-and-Link-Heat-Maps-sv) · [🇨🇿 Čeština](RTK-and-Link-Heat-Maps-cs) · [🇸🇰 Slovenčina](RTK-and-Link-Heat-Maps-sk) · [🇭🇺 Magyar](RTK-and-Link-Heat-Maps-hu) · **🇪🇪 Eesti** · [🇱🇻 Latviešu](RTK-and-Link-Heat-Maps-lv) · [🇱🇹 Lietuvių](RTK-and-Link-Heat-Maps-lt) · [🇮🇹 Italiano](RTK-and-Link-Heat-Maps-it) · [🇵🇹 Português](RTK-and-Link-Heat-Maps-pt)
+🌐 [🇬🇧 English](RTK-and-Link-Heat-Maps) · [🇳🇱 Nederlands](RTK-and-Link-Heat-Maps-nl) · [🇩🇪 Deutsch](RTK-and-Link-Heat-Maps-de) · [🇫🇷 Français](RTK-and-Link-Heat-Maps-fr) · [🇪🇸 Español](RTK-and-Link-Heat-Maps-es) · [🇩🇰 Dansk](RTK-and-Link-Heat-Maps-da) · [🇫🇮 Suomi](RTK-and-Link-Heat-Maps-fi) · [🇸🇪 Svenska](RTK-and-Link-Heat-Maps-sv) · [🇨🇿 Čeština](RTK-and-Link-Heat-Maps-cs) · [🇸🇰 Slovenčina](RTK-and-Link-Heat-Maps-sk) · [🇭🇺 Magyar](RTK-and-Link-Heat-Maps-hu) · **🇪🇪 Eesti** · [🇱🇻 Latviešu](RTK-and-Link-Heat-Maps-lv) · [🇱🇹 Lietuvių](RTK-and-Link-Heat-Maps-lt) · [🇮🇹 Italiano](RTK-and-Link-Heat-Maps-it) · [🇵🇹 Português](RTK-and-Link-Heat-Maps-pt) · [🇨🇳 简体中文](RTK-and-Link-Heat-Maps-zh) · [🇵🇱 Polski](RTK-and-Link-Heat-Maps-pl) · [🇭🇷 Hrvatski](RTK-and-Link-Heat-Maps-hr) · [🇸🇮 Slovenščina](RTK-and-Link-Heat-Maps-sl) · [🇳🇴 Norsk bokmål](RTK-and-Link-Heat-Maps-nb) · [🇲🇾 Bahasa Melayu](RTK-and-Link-Heat-Maps-ms) · [🇮🇳 தமிழ்](RTK-and-Link-Heat-Maps-ta)
 
 # RTK ja ühenduse soojuskaardid
 
@@ -137,7 +137,7 @@ liugurit. Hoia nuppu all, et kiiresti liikuda; samm muutub väiksema numbri juur
 0,05 m tabamine on sama lihtne kui 87 m — mida kogu vahemikku hõlmav liugur ei suudaks kunagi teha,
 eriti pöidlaga.
 
-**Mõlemad ulatuvad kuni 100 m-ni.** Muru jaoks kõlab see absurdselt ja muru jaoks see ongi. See on
+**Piir ulatub kuni 100 m-ni; laadimisjaama raadius kuni 15 m-ni.** 100 m piir kõlab muru jaoks absurdselt ja muru jaoks see ongi. See on
 olemas laadimisjaamade jaoks garaažis, kuuris või maja taha peidetuna, kus niiduk võib teatada
 *kümnete meetrite* ebatäpsusest, kuni ta lagedale välja tagurdab. Nii kõrge piiri seadmine tähendab
 sisuliselt „ära siin valva“ — mis on täpselt õige kohas, kus niiduk niikuinii kaamera järgi navigeerib.
@@ -156,20 +156,20 @@ taga: ühendus katkeb seal iga kord ja paljudes neist kohtadest jälgib niiduk o
 endiselt suurepäraselt oma asukohta. Niitmise peatamine seal pole ohutus, vaid lihtsalt katkestus.
 Aga paar tsooni edasi, tee ääres, on katkenud ühendus tõesti põhjus peatuda.
 
-Nii saab iga tsooni ja koridori seada ühele kolmest käitumisest:
+Nii järgib iga tsoon ja koridor sinu globaalset käitumist, kui sa ei anna talle ühte kahest ülekirjutusest:
 
 | Käitumine | Mis seal juhtub |
 |---|---|
-| **Paus nagu tavaliselt** (vaikimisi) | Kasutab sinu globaalset ühenduse kaitse seadet |
-| **Ainult täieliku katkestuse korral** | Päris katkestus paneb ikka pausile; kõigest *nõrka* ühendust **siin** eiratakse |
+| *Ülekirjutuseta* (vaikimisi) | Kasutab sinu globaalset ühenduse kaitse seadet. **Eemalda valitute ülekirjutus** viib koha siia tagasi |
+| **Ainult täieliku katkestuse korral (eira nõrka)** | Päris katkestus paneb ikka pausile; kõigest *nõrka* ühendust **siin** eiratakse |
 | **Ära siin kunagi peata** | Ühenduse kaitse on selles kohas täielikult väljas |
 
-- Vali kaardil tsoonid/koridorid, ava 📡 **Ühenduse soojuskaart ⚙️**, vali käitumine, vajuta
+- Vali kaardil tsoonid/koridorid, ava 📡 **Ühenduse soojuskaart ⚙️**, vali **Käitumine valitute puhul**, vajuta
   **Salvesta käitumine valitutele**. Salvestatud kohad näitavad hõljutamisel 📡 märgist.
 - Kus niiduk võib olla korraga rohkem kui ühes, kehtib **kõige rangem** valik — erand ei
   tühista kunagi rangemat naabrit.
 - Tsoonipõhine seade saab olla ainult *lõdvem* kui sinu globaalne, mitte kunagi rangem.
-- **Laadimisjaama lähedal vahelejätmine** töötab ka siin, samal põhjusel kui täpsuse kaitse:
+- **Jäta laadimisjaama lähedal vahele** töötab ka siin, samal põhjusel kui täpsuse kaitse:
   hoones asuv laadimisjaam on püsiv surnud koht ja seal pausimine jätaks niiduki lõksu just sinna
   ainsasse kohta, kust ta peab välja sõitma suutma.
 
@@ -190,7 +190,7 @@ Kaitsed, mis kõige selle põhjal tegutsevad — niitmise pausimine ja jätkamin
 4. **Sea tsoonipõhised täpsuse piirid** — range seal, kus viga läheb kalliks maksma, lõtv seal, kus ei lähe.
 5. **Vabasta kinnitatud LoRa surnud kohad** — need, mida ühenduse soojuskaart näitab iga kord
    punasena ja kus tead, et niiduk saab hästi hakkama. Kasuta esmalt valikut *Ainult täieliku
-   katkestuse korral*; kasuta *Ära siin kunagi peata* ainult seal, kus isegi täielik katkestus ei
+   katkestuse korral (eira nõrka)*; kasuta *Ära siin kunagi peata* ainult seal, kus isegi täielik katkestus ei
    tekita muret.
 6. **Lülita kaitsed sisse** kummagi soojuskaardi ⚙️-aknas, et niiduk päriselt peatuks, mitte ei niidaks pimesi. Iga
    kaitse töötab iseseisvalt — Seadetes ei pea midagi sees olema ja aken näitab otse, mida kaitse näeb ja teeks.
@@ -210,7 +210,7 @@ fikseering oli*, vaid *kas kasutatavat fikseeringut üldse oli*.
 
 - **Ujuv fikseering** — niiduk saavutas seal ainult osalise fikseeringu, umbes 40 cm sentimeetrite
   asemel. Tavaliselt puud, sein või katus, mis kärbivad ta vaadet taevale.
-- **Fiks puudub** — RTK-lahendust pole: kas satelliitidelt ei tule üldse midagi või on ainult tavaline GPS,
+- **Fikseering puudub** — RTK-lahendust pole: kas satelliitidelt ei tule üldse midagi või on ainult tavaline GPS,
   meetri täpsusega — piirini niitmiseks sama kasutu.
 
 **Puuduva fikseeringu kohti ei salvestatud enne v1.46 kunagi.** Neil pole täpsusnäitu, mida

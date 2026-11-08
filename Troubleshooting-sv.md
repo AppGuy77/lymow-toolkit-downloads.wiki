@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Troubleshooting) · [🇳🇱 Nederlands](Troubleshooting-nl) · [🇩🇪 Deutsch](Troubleshooting-de) · [🇫🇷 Français](Troubleshooting-fr) · [🇪🇸 Español](Troubleshooting-es) · [🇩🇰 Dansk](Troubleshooting-da) · [🇫🇮 Suomi](Troubleshooting-fi) · **🇸🇪 Svenska** · [🇨🇿 Čeština](Troubleshooting-cs) · [🇸🇰 Slovenčina](Troubleshooting-sk) · [🇭🇺 Magyar](Troubleshooting-hu) · [🇪🇪 Eesti](Troubleshooting-et) · [🇱🇻 Latviešu](Troubleshooting-lv) · [🇱🇹 Lietuvių](Troubleshooting-lt) · [🇮🇹 Italiano](Troubleshooting-it) · [🇵🇹 Português](Troubleshooting-pt)
+🌐 [🇬🇧 English](Troubleshooting) · [🇳🇱 Nederlands](Troubleshooting-nl) · [🇩🇪 Deutsch](Troubleshooting-de) · [🇫🇷 Français](Troubleshooting-fr) · [🇪🇸 Español](Troubleshooting-es) · [🇩🇰 Dansk](Troubleshooting-da) · [🇫🇮 Suomi](Troubleshooting-fi) · **🇸🇪 Svenska** · [🇨🇿 Čeština](Troubleshooting-cs) · [🇸🇰 Slovenčina](Troubleshooting-sk) · [🇭🇺 Magyar](Troubleshooting-hu) · [🇪🇪 Eesti](Troubleshooting-et) · [🇱🇻 Latviešu](Troubleshooting-lv) · [🇱🇹 Lietuvių](Troubleshooting-lt) · [🇮🇹 Italiano](Troubleshooting-it) · [🇵🇹 Português](Troubleshooting-pt) · [🇨🇳 简体中文](Troubleshooting-zh) · [🇵🇱 Polski](Troubleshooting-pl) · [🇭🇷 Hrvatski](Troubleshooting-hr) · [🇸🇮 Slovenščina](Troubleshooting-sl) · [🇳🇴 Norsk bokmål](Troubleshooting-nb) · [🇲🇾 Bahasa Melayu](Troubleshooting-ms) · [🇮🇳 தமிழ்](Troubleshooting-ta)
 
 # Felsökning
 
@@ -80,7 +80,7 @@ Du använder nästan säkert fel compose-fil. Linux/NAS/Pi använder `docker-com
 
 **Min klippare dyker inte upp i listan.**
 Nio gånger av tio är det **fel region**. Använd **Logga ut** → **Logga ut från den här enheten** i sidhuvudet, och logga sedan in
-igen med **US**, **Europa**, **Sydney**, **Hong Kong** eller **Singapore** — den som ditt Lymow-konto
+igen med **USA, östra (Ohio) — Amerika**, **Europa (Irland)**, **Asien och Stillahavsområdet (Sydney)**, **Asien och Stillahavsområdet (Hongkong)** eller **Asien och Stillahavsområdet (Singapore)** — den som ditt Lymow-konto
 skapades i.
 
 **Logga in med Google eller Apple slutförs inte.**
@@ -105,7 +105,7 @@ Toolkit upptäcker detta och hanterar det snyggt — det säger det i sidhuvudet
 
 **Lösningen:** kör **en** Toolkit-instans, och stäng den officiella Lymow-appen när du inte aktivt använder den.
 
-Sidhuvudet skiljer också på **”återansluter…”** och en frisk inaktiv anslutning, så att du kan se skillnad på ett verkligt problem och en lugn stund.
+Sidhuvudet skiljer också på **”återansluter till klipparen…”** och en frisk inaktiv anslutning, så att du kan se skillnad på ett verkligt problem och en lugn stund.
 
 ---
 
@@ -133,23 +133,23 @@ Före v1.50.3 kunde starten av en klippning i tysthet radera en del av en zons l
 
    Inget är fel på din klippare eller Toolkit när det här händer: **4G fortsätter fungera** eftersom det går ut via molnet i stället för över ditt eget nätverk.
 
-2c. **En SVAG Wi-Fi-signal är ett annat problem.** Om Toolkit säger *”WiFi-signalen är för svag för video”* med ett värde på eller under **-75 dBm** hjälper ingen routerinställning — klipparens eget Wi-Fi är för svagt för att bära en videoström från där den står. Flytta klipparen närmare, sätt upp en accesspunkt/förlängare nära gräsmattan, eller använd 4G för kameran. (Telemetri och kommandon är små och överlever en svag länk långt efter att videon slutat.)
-3. **Tvinga det.** Kontrollen **Kameralänk** (Auto / Wi-Fi / 4G) låter dig välja. Om din
+2c. **En SVAG Wi-Fi-signal är ett annat problem.** Om Toolkit säger *”Svagt WiFi (… dBm)”* med ett värde på eller under **-75 dBm** hjälper ingen routerinställning — klipparens eget Wi-Fi är för svagt för att bära en videoström från där den står. Flytta klipparen närmare, sätt upp en accesspunkt/förlängare nära gräsmattan, eller använd 4G för kameran. (Telemetri och kommandon är små och överlever en svag länk långt efter att videon slutat.)
+3. **Tvinga det.** Kontrollen **Kameralänk** (Auto / WiFi / 4G) låter dig välja. Om din
    klippare bara någonsin kör på mobildata, sätt **4G**. Valet gäller per klippare och delas av
    fliken Fjärrstyrning, Översiktskameran och rutnätet, på varje enhet du loggar in från.
 3b. **En nekad bild säger varför.** När Toolkit inte visar en WiFi-bild anger statusen orsaken —
    till exempel att klipparen ännu inte rapporterat sin egen adress och att molnposten för den
    är en annan klippares — och den försöker igen av sig själv så snart klipparen svarar.
    Det allmänna rådet ”samma nätverk / multicast” visas bara när ingenting alls svarade.
-3c. **”Via Toolkit” är reläet** (v2.1.8). Borta hemifrån, genom Home Assistant eller Nabu Casa, eller
+3c. **”WiFi via Toolkit” är reläet** (v2.1.8). Borta hemifrån, genom Home Assistant eller Nabu Casa, eller
    när den direkta länken inte kom till stånd, hämtar Toolkit kameran över ditt hemnätverk och reläar
-   den till dig. Om statusen säger *”WiFi via Toolkit nekades: …”* är orden efter den Toolkits egen
-   förklaring — till exempel att datadisken är full (Toolkit anger sitt lediga utrymme). En iPhone som
+   den till dig. Om det nekas visar statusen Toolkits egen förklaring —
+   till exempel att datadisken är full (Toolkit anger sitt lediga utrymme). En iPhone som
    visar **”Tryck för att starta livebilden”** betyder att telefonen själv blockerade automatisk
    uppspelning (Lågeffektläge): tryck på den. En Windows-dator, iPhone eller iPad på en vanlig `http://`-sida avkodar
    reläet med Toolkits egen avkodare inuti sidan *(v2.9)*, via samma anslutning som sidan — ingen extra
    port att öppna.
-4. **Den försöker igen en gång av sig själv** på 4G, och säger sedan rakt ut att den inte kunde starta i stället för att snurra för evigt. En ström som bryts mitt i säger **”anslutningen bröts”**.
+4. **Den försöker igen en gång av sig själv** på 4G, och säger sedan rakt ut att den inte kunde starta i stället för att snurra för evigt. En ström som bryts mitt i säger **”Länken tappad · väntar…”**.
 5. **På macOS eller Linux, före v1.44.0, fungerade Wi-Fi-kameran aldrig över huvud taget.** En komponent den behöver (ffmpeg) var inte installerad, så den föll i tysthet tillbaka på **4G — mobildata**, vid varje session. En uppdatering löser det — och från v1.50.2 används ffmpeg inte alls: Wi-Fi-kameran körs på en mycket mindre hjälpare (go2rtc) som installationsprogrammet sätter upp åt dig, och säger till om det inte går.
 6. **På macOS, installera med `sudo`.** Utan det körs Toolkit som en vanlig bakgrundsapp, och macOS hindrar sådana från att nå enheter på ditt eget nätverk — kameran misslyckas med **”No route to host”** trots att klipparen är nåbar. Se **[Installera på macOS](Install-macOS-sv)**.
 
@@ -228,13 +228,13 @@ I sannolikhetsordning:
 
 ## ⏸️ Klipparen pausar hela tiden (eller pausar aldrig)
 
-**Den pausar ständigt på ett och samma ställe.** Det stället berättar något verkligt — kontrollera **[Länkvärme och Precisionsvärme](RTK-and-Link-Heat-Maps-sv)** för det. Om klipparen verkligen navigerar bra där på kameran, sätt den zonen eller passagen till **Endast vid fullständigt avbrott** eller **Pausa aldrig här** (länkvakt), eller ge den en lösare precisionsgräns. Ställ in det för *det stället*, inte globalt.
+**Den pausar ständigt på ett och samma ställe.** Det stället berättar något verkligt — kontrollera **[Länkvärme och Precisionsvärme](RTK-and-Link-Heat-Maps-sv)** för det. Om klipparen verkligen navigerar bra där på kameran, sätt den zonen eller passagen till **Endast vid fullständigt tapp (ignorera svag)** eller **Pausa aldrig här** (länkvakt), eller ge den en lösare precisionsgräns. Ställ in det för *det stället*, inte globalt.
 
 **Den pausar i samma ögonblick som en klippning startar, även med ”Hoppa över nära laddstationen” inställt.** Åtgärdat i v1.41. Två separata fel: inställningen tillämpades aldrig vid laddstationen, och precisionsvaktens värde sparades aldrig så det återställdes till 0 vid varje återanslutning och omstart. Uppdatera, och kontrollera sedan att värdet fortfarande finns kvar efter en omstart.
 
-**Den vägrar lämna laddstationen.** Om laddstationen står i ett garage, en lada eller tätt intill huset är både fixen och radiolänken dåliga precis där. Höj **Hoppa över nära laddstationen** — båda vakterna har en, upp till 100 m.
+**Den vägrar lämna laddstationen.** Om laddstationen står i ett garage, en lada eller tätt intill huset är både fixen och radiolänken dåliga precis där. Höj **Hoppa över nära laddstationen** — båda vakterna har en, upp till 15 m.
 
-**Den pausade några sekunder efter att ha lämnat laddstationen med ”Endast GPS” på skärmen, och den officiella appen sa Fast.** Före v2.2.2 bedömde precisionsskyddet bara robotens positioneringsflagga, och den flaggan visar Endast GPS i 5 till 30 sekunder efter varje avfärd medan RTK-mottagaren stannar på Fast med centimeterprecision. Från v2.2.2 kommer utslaget från båda avläsningarna, så uppdatera. Händer det fortfarande, öppna RTK-loggarna: en rad med **Fixkval.** 1 och **RTK** 2 är den svackan, som mottagaren gick i god för; en rad med **Fix** 0 eller 1 och **RTK** 0 är en verklig förlust av fixen på den platsen.
+**Den pausade några sekunder efter att ha lämnat laddstationen med ”Endast GPS” på skärmen, och den officiella appen sa Fast.** Före v2.2.2 bedömde precisionsskyddet bara klipparens positioneringsflagga, och den flaggan visar Endast GPS i 5 till 30 sekunder efter varje avfärd medan RTK-mottagaren stannar på Fast med centimeterprecision. Från v2.2.2 kommer utslaget från båda avläsningarna, så uppdatera. Händer det fortfarande, öppna RTK-loggarna: en rad med **Fixkval.** 1 och **RTK** 2 är den svackan, som mottagaren gick i god för; en rad med **Fix** 0 eller 1 och **RTK** 0 är en verklig förlust av fixen på den platsen.
 
 **Jag satte en lös gräns och den pausar ändå.** På versioner före v1.39 fick en mycket dålig avläsning Toolkit att väga in större delen av tomten på en gång och tillämpa den strängaste gräns den hittade någonstans, så en lös gräns satt för just det stället kunde aldrig få effekt. Uppdatera. Kontrollera också att inget som *överlappar* det stället har en strängare inställning — strängast vinner alltid.
 
@@ -247,7 +247,7 @@ manöver som klipparen hade klarat själv — och med automatisk återupptagning
 felkod (alltså utan app-avisering). Platser med dålig RTK gör det värre: där viker klipparen av och slirar mer.
 Sedan v2.2.3 ger regeln först klipparen **30 sekunder** att ta sig loss själv, som den officiella
 appen gör. Uppdatera och öppna sedan händelseloggen: varje rad **Klippningen har pausats** (🟡) säger **vem som pausade**
-— Toolkit (och vilken regel, vakt eller knapp), eller ”inte begärt av Toolkit”, vilket betyder att
+— Toolkit (och vilken regel, vakt eller knapp), eller ”INTE begärt av Toolkit”, vilket betyder att
 klipparen pausade själv eller att en annan app gjorde det. Sedan v2.8.0 säger varje start (🟢) och återupptagning (🟣) detsamma. Den raden är det första att läsa vid varje
 oväntad paus.
 
@@ -255,12 +255,12 @@ oväntad paus.
 
 Åtgärdat i v1.41. Att lämna manuell styrning brukade avbryta klippningen och kasta bort dess förlopp. Nu **pausar** den klippningen i stället, så du trycker på **Återuppta** och den fortsätter.
 
-Sedan v2.2.3 sker den pausen bara när klipparen verkligen var fjärrstyrd. Home Assistants åtgärder stopp, docka och avbryt tar också klipparen ur fjärrstyrningsläget för säkerhets skull, och före v2.2.3 pausade det steget en klippare som helt enkelt klippte. Händelseloggen säger antingen **Lämnade fjärrstyrning — klippning pausad** eller **Lämnade fjärrstyrning — klippningen pausades inte**.
+Sedan v2.2.3 sker den pausen bara när klipparen verkligen var fjärrstyrd. Home Assistants åtgärder stopp, docka och avbryt tar också klipparen ur fjärrstyrningsläget för säkerhets skull, och före v2.2.3 pausade det steget en klippare som helt enkelt klippte. Händelseloggen säger antingen **Lämnade fjärrstyrning — klippning pausad (inte avbruten), tryck Återuppta** eller **Lämnade fjärrstyrning — klippningen pausades inte**.
 
 **Från v2.8.2** är det bara när du lämnar **fliken Fjärrstyrning** som en klippare tas ur fjärrstyrning — att
 byta mellan de andra flikarna gör det inte längre, så en klippare som någon kör från den officiella appen lämnas
 i fred. En klippare som Toolkit satte i fjärrstyrning och sedan övergav (sidan stängdes, telefonen låstes,
-nätverket föll bort) tas ur den efter ungefär en minut: **Lämnade fjärrstyrning — ingenting körde den eller tittade på dess kamera**,
+nätverket föll bort) tas ur den efter ungefär en minut: **Lämnade fjärrstyrning — ingenting körde den eller tittade på dess kamera (sidan som styrde den är borta)**,
 och en pågående klippning pausas, avbryts aldrig.
 
 ## 🔒 ”Uppdateringskontrollen misslyckades — certificate verify failed”
@@ -285,14 +285,14 @@ Om filen inte kan läsas säger Toolkit det i stället för att tyst ignorera de
 - **Kontrollera var du sparade.** Inget valt = **alla zoner**. Valda zoner = Spara frågar
   **Valda zoner** (bara de zonerna) eller **Alla zoner** (varje zon). Om en inställning verkar "gå tillbaka"
   kanske du tittar på en annan zon än den du sparade. Se **[Klippinställningar](Cutting-Settings-Explained-sv)**.
-- **Inställningar per zon lagras på klipparen**, så de består oavsett om Toolkit är igång eller inte. **Kartkonfigurationsskanning** (Inställningar → Avancerat) listar, för varje zon, vad den lagrar själv och vad den kommer att klippa med.
+- **Inställningar per zon lagras på klipparen**, så de består oavsett om Toolkit är igång eller inte. **Skanna kartkonfiguration (banavstånd m.m.)** (Avancerade data → Skanning av firmware-fält) listar, för varje zon, vad den lagrar själv och vad den kommer att klippa med.
 - Varje kartskrivning **läses tillbaka och bekräftas**. Om den inte tillämpades talar Toolkit om det i stället för att påstå att det lyckades.
 
 ---
 
 ## 🪟 Windows Defender flaggade installationsprogrammet
 
-Den osignerade **`.exe`**-filen kan utlösa ett falskt larm (ofta `Trojan:Script/Wacatac.H!ml`). Det är en känd egenhet i maskininlärningen som drabbar osignerade installationsprogram i hela branschen. **Använd `.msi`** — det är precis därför den är standardvalet. Se **[Installera på Windows](Install-Windows-sv)**.
+Det gamla osignerade **`.exe`**-installationsprogrammet kunde utlösa ett falskt larm (ofta `Trojan:Script/Wacatac.H!ml`), en känd egenhet i maskininlärningen som drabbar osignerade installationsprogram i hela branschen. `.exe` publiceras inte längre: ladda ner **`.msi`**, som Defender lämnar i fred. Se **[Installera på Windows](Install-Windows-sv)**.
 
 ---
 

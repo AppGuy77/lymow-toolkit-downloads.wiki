@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Install-Home-Assistant) · **🇳🇱 Nederlands** · [🇩🇪 Deutsch](Install-Home-Assistant-de) · [🇫🇷 Français](Install-Home-Assistant-fr) · [🇪🇸 Español](Install-Home-Assistant-es) · [🇩🇰 Dansk](Install-Home-Assistant-da) · [🇫🇮 Suomi](Install-Home-Assistant-fi) · [🇸🇪 Svenska](Install-Home-Assistant-sv) · [🇨🇿 Čeština](Install-Home-Assistant-cs) · [🇸🇰 Slovenčina](Install-Home-Assistant-sk) · [🇭🇺 Magyar](Install-Home-Assistant-hu) · [🇪🇪 Eesti](Install-Home-Assistant-et) · [🇱🇻 Latviešu](Install-Home-Assistant-lv) · [🇱🇹 Lietuvių](Install-Home-Assistant-lt) · [🇮🇹 Italiano](Install-Home-Assistant-it) · [🇵🇹 Português](Install-Home-Assistant-pt)
+🌐 [🇬🇧 English](Install-Home-Assistant) · **🇳🇱 Nederlands** · [🇩🇪 Deutsch](Install-Home-Assistant-de) · [🇫🇷 Français](Install-Home-Assistant-fr) · [🇪🇸 Español](Install-Home-Assistant-es) · [🇩🇰 Dansk](Install-Home-Assistant-da) · [🇫🇮 Suomi](Install-Home-Assistant-fi) · [🇸🇪 Svenska](Install-Home-Assistant-sv) · [🇨🇿 Čeština](Install-Home-Assistant-cs) · [🇸🇰 Slovenčina](Install-Home-Assistant-sk) · [🇭🇺 Magyar](Install-Home-Assistant-hu) · [🇪🇪 Eesti](Install-Home-Assistant-et) · [🇱🇻 Latviešu](Install-Home-Assistant-lv) · [🇱🇹 Lietuvių](Install-Home-Assistant-lt) · [🇮🇹 Italiano](Install-Home-Assistant-it) · [🇵🇹 Português](Install-Home-Assistant-pt) · [🇨🇳 简体中文](Install-Home-Assistant-zh) · [🇵🇱 Polski](Install-Home-Assistant-pl) · [🇭🇷 Hrvatski](Install-Home-Assistant-hr) · [🇸🇮 Slovenščina](Install-Home-Assistant-sl) · [🇳🇴 Norsk bokmål](Install-Home-Assistant-nb) · [🇲🇾 Bahasa Melayu](Install-Home-Assistant-ms) · [🇮🇳 தமிழ்](Install-Home-Assistant-ta)
 
 # De Home Assistant-app (add-on) installeren
 
@@ -62,8 +62,8 @@ wachtwoord van je Apple Account plus de 6-cijferige code. Zie daarna **[Eerste k
 > browser helemaal niet voor nodig.
 
 > **Eerste keer instellen na het bijwerken naar v1.50.0** (de release die het zijbalkpaneel toevoegde): als het
-> paneel of je maaier-entiteiten er direct na de update verkeerd uitzien, open dan de **Home
-> Assistant**-instellingen van de Toolkit, kies **Gegevens wissen** en daarna opnieuw **Home Assistant instellen** — en **herhaal dit zo
+> paneel of je maaier-entiteiten er direct na de update verkeerd uitzien, open dan **Instellingen → Home
+> Assistant → Home Assistant & automatiseringen**, zet **Home Assistant & automatiseringen inschakelen** uit met **de maaierapparaten en hun entiteiten** en **de dashboards en het gebied Lawn** aangevinkt, en zet het daarna weer aan — en **herhaal dit zo
 > nodig een paar keer** tot het schoon opkomt. Dit is eenmalig inregelen na de ingress-wijziging,
 > geen storing aan je maaier.
 

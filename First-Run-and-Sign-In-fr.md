@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](First-Run-and-Sign-In) · [🇳🇱 Nederlands](First-Run-and-Sign-In-nl) · [🇩🇪 Deutsch](First-Run-and-Sign-In-de) · **🇫🇷 Français** · [🇪🇸 Español](First-Run-and-Sign-In-es) · [🇩🇰 Dansk](First-Run-and-Sign-In-da) · [🇫🇮 Suomi](First-Run-and-Sign-In-fi) · [🇸🇪 Svenska](First-Run-and-Sign-In-sv) · [🇨🇿 Čeština](First-Run-and-Sign-In-cs) · [🇸🇰 Slovenčina](First-Run-and-Sign-In-sk) · [🇭🇺 Magyar](First-Run-and-Sign-In-hu) · [🇪🇪 Eesti](First-Run-and-Sign-In-et) · [🇱🇻 Latviešu](First-Run-and-Sign-In-lv) · [🇱🇹 Lietuvių](First-Run-and-Sign-In-lt) · [🇮🇹 Italiano](First-Run-and-Sign-In-it) · [🇵🇹 Português](First-Run-and-Sign-In-pt)
+🌐 [🇬🇧 English](First-Run-and-Sign-In) · [🇳🇱 Nederlands](First-Run-and-Sign-In-nl) · [🇩🇪 Deutsch](First-Run-and-Sign-In-de) · **🇫🇷 Français** · [🇪🇸 Español](First-Run-and-Sign-In-es) · [🇩🇰 Dansk](First-Run-and-Sign-In-da) · [🇫🇮 Suomi](First-Run-and-Sign-In-fi) · [🇸🇪 Svenska](First-Run-and-Sign-In-sv) · [🇨🇿 Čeština](First-Run-and-Sign-In-cs) · [🇸🇰 Slovenčina](First-Run-and-Sign-In-sk) · [🇭🇺 Magyar](First-Run-and-Sign-In-hu) · [🇪🇪 Eesti](First-Run-and-Sign-In-et) · [🇱🇻 Latviešu](First-Run-and-Sign-In-lv) · [🇱🇹 Lietuvių](First-Run-and-Sign-In-lt) · [🇮🇹 Italiano](First-Run-and-Sign-In-it) · [🇵🇹 Português](First-Run-and-Sign-In-pt) · [🇨🇳 简体中文](First-Run-and-Sign-In-zh) · [🇵🇱 Polski](First-Run-and-Sign-In-pl) · [🇭🇷 Hrvatski](First-Run-and-Sign-In-hr) · [🇸🇮 Slovenščina](First-Run-and-Sign-In-sl) · [🇳🇴 Norsk bokmål](First-Run-and-Sign-In-nb) · [🇲🇾 Bahasa Melayu](First-Run-and-Sign-In-ms) · [🇮🇳 தமிழ்](First-Run-and-Sign-In-ta)
 
 # Premier lancement et connexion
 
@@ -22,7 +22,7 @@ Il existe **deux identifiants distincts**, et les confondre est la source de con
 Depuis un téléphone ou un autre ordinateur, utilisez `http://<IP-de-cet-ordinateur>:8787`.
 
 *(v2.9)* Si un autre programme utilise déjà le 8787, le Toolkit prend le port libre suivant (8788, 8789, puis 8792–8799) et
-le conserve dès lors ; les raccourcis, l'icône de la barre d'état système, le QR code pour le téléphone et **Réglages → Accès à distance**
+le conserve dès lors ; les raccourcis, l'icône de la barre d'état système, le QR code pour le téléphone et **Réglages → Accès téléphone et notifications**
 affichent le vrai lien.
 
 ## Étape 2 — Définir le mot de passe du tableau de bord
@@ -52,11 +52,11 @@ accéder à votre tondeuse avec seulement un nouveau mot de passe.
 Choisissez votre **région** et connectez-vous. La région doit correspondre à celle dans laquelle votre compte Lymow
 a été créé :
 
-- **US**
-- **Europe**
-- **Sydney**
-- **Hong Kong**
-- **Singapour**
+- **États-Unis Est (Ohio) — Amériques**
+- **Europe (Irlande)**
+- **Asie-Pacifique (Sydney)**
+- **Asie-Pacifique (Hong Kong)**
+- **Asie-Pacifique (Singapour)**
 
 > **La tondeuse n'apparaît pas ?** Neuf fois sur dix, c'est la mauvaise région. Utilisez **Se déconnecter** →
 > **Se déconnecter de cet appareil** dans l'en-tête et reconnectez-vous avec une autre région.

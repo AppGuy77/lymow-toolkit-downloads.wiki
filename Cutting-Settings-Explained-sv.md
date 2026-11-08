@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Cutting-Settings-Explained) · [🇳🇱 Nederlands](Cutting-Settings-Explained-nl) · [🇩🇪 Deutsch](Cutting-Settings-Explained-de) · [🇫🇷 Français](Cutting-Settings-Explained-fr) · [🇪🇸 Español](Cutting-Settings-Explained-es) · [🇩🇰 Dansk](Cutting-Settings-Explained-da) · [🇫🇮 Suomi](Cutting-Settings-Explained-fi) · **🇸🇪 Svenska** · [🇨🇿 Čeština](Cutting-Settings-Explained-cs) · [🇸🇰 Slovenčina](Cutting-Settings-Explained-sk) · [🇭🇺 Magyar](Cutting-Settings-Explained-hu) · [🇪🇪 Eesti](Cutting-Settings-Explained-et) · [🇱🇻 Latviešu](Cutting-Settings-Explained-lv) · [🇱🇹 Lietuvių](Cutting-Settings-Explained-lt) · [🇮🇹 Italiano](Cutting-Settings-Explained-it) · [🇵🇹 Português](Cutting-Settings-Explained-pt)
+🌐 [🇬🇧 English](Cutting-Settings-Explained) · [🇳🇱 Nederlands](Cutting-Settings-Explained-nl) · [🇩🇪 Deutsch](Cutting-Settings-Explained-de) · [🇫🇷 Français](Cutting-Settings-Explained-fr) · [🇪🇸 Español](Cutting-Settings-Explained-es) · [🇩🇰 Dansk](Cutting-Settings-Explained-da) · [🇫🇮 Suomi](Cutting-Settings-Explained-fi) · **🇸🇪 Svenska** · [🇨🇿 Čeština](Cutting-Settings-Explained-cs) · [🇸🇰 Slovenčina](Cutting-Settings-Explained-sk) · [🇭🇺 Magyar](Cutting-Settings-Explained-hu) · [🇪🇪 Eesti](Cutting-Settings-Explained-et) · [🇱🇻 Latviešu](Cutting-Settings-Explained-lv) · [🇱🇹 Lietuvių](Cutting-Settings-Explained-lt) · [🇮🇹 Italiano](Cutting-Settings-Explained-it) · [🇵🇹 Português](Cutting-Settings-Explained-pt) · [🇨🇳 简体中文](Cutting-Settings-Explained-zh) · [🇵🇱 Polski](Cutting-Settings-Explained-pl) · [🇭🇷 Hrvatski](Cutting-Settings-Explained-hr) · [🇸🇮 Slovenščina](Cutting-Settings-Explained-sl) · [🇳🇴 Norsk bokmål](Cutting-Settings-Explained-nb) · [🇲🇾 Bahasa Melayu](Cutting-Settings-Explained-ms) · [🇮🇳 தமிழ்](Cutting-Settings-Explained-ta)
 
 # Klippinställningar förklarade
 
@@ -62,10 +62,10 @@ Zoner med olika inställningar **klipps tillsammans i en och samma körning** �
 på klipparen, så körningen behöver inte delas upp.
 
 Inställningar per zon lagras ✅ **på klipparen**: banavstånd, mönster, korsklippningsvinkel, klippordning,
-kantvarv och kantriktning, kantvarv runt förbjudna zoner, hinderdetektering, kantföljning, urladdning
-utomhus, klipphöjd, klipphastighet och knivhastighet sparas alla till den zon du markerade. Zoner du
-inte anpassat följer dina globala inställningar och ändras med dem. **Skanning av kartkonfiguration**
-(Inställningar → Avancerat) listar, för varje zon, vad den lagrar på egen hand och vad den kommer att klippa med.
+kantvarv och kantriktning, kantvarv runt förbjudna zoner, hinderdetektering, kantföljning, yttre
+utkast, klipphöjd, klipphastighet och knivhastighet sparas alla till den zon du markerade. Zoner du
+inte anpassat följer dina globala inställningar och ändras med dem. **Skanna kartkonfiguration (banavstånd m.m.)**
+(Avancerade data → Skanning av firmware-fält) listar, för varje zon, vad den lagrar på egen hand och vad den kommer att klippa med.
 
 ---
 
@@ -81,8 +81,8 @@ din nästa klippning.
 | **Banavstånd** | **25 / 30 / 35 cm** — de värden klipparen accepterar. |
 | **Knivhastighet** | **Eco · Standard · Power · Turbo**, visas som fyra knappar med din inställning markerad *(v1.47.1)* — se nedan. |
 
-**Färd i passager** ligger längst ned i panelen under sin egen rubrik: **klipphöjd i passager**,
-**hinderdetektering i passager** (standard **Smart**) och **höj omnihjulen**. Dessa konfigurerar
+**Passagekörning** ligger längst ned i panelen under sin egen rubrik: **Klippaggregatets höjd i passager**,
+**Hinderdetektering i passager** (standard **Smart**) och **Höj omnihjulen i passager**. Dessa konfigurerar
 passagerna själva, så de gäller hela maskinen — de tillämpas oavsett om du har zoner
 markerade eller inte. De sparas av Toolkit och **tillämpas på nytt vid varje klippstart**, så de kan inte
 smygvägen återgå till klipparens standardvärden.
@@ -120,16 +120,16 @@ Dessa skrivs in i själva kartan, på samma varsamma sätt som den officiella ap
 | **Klippvinkel** | **Optimerad**, eller en fast vinkel 0–180° — även med korsklippning på (v2.12.0) |
 | **Korsklippningsvinkel** | Korsningsvinkeln som Schackbräde använder, i förhållande till det första svepet |
 | **Färg för korsklippning** | Färgen som kartan målar korsningssvepet med (v1.47) |
-| **Genomskinlighet för korsklippning** | Hur genomskinlig den färgen är, så att du kan jämföra de två svepen (v1.47) |
+| **Färgopacitet** | Hur genomskinlig den färgen är (20–100%), så att du kan jämföra de två svepen (v1.47) |
 | **Banavstånd** | **25 / 30 / 35 cm** (de värden klipparen accepterar) |
 | **Klippordning** | **Mitten först**, **Kanten först**, eller **Endast mitten** |
 | **Kantvarv** | Hur många kantvarv |
 | **Kantriktning** | **Medurs**, **Moturs**, eller **Slumpmässigt** |
 | **Kantvarv runt förbjudna zoner** | Varv runt förbjudna områden |
-| **Hinderundvikning** | På/av |
-| **Hinderdetektering vid kanten** | På/av |
-| **Kantföljning** | **Exakt** eller **Förskjutning** |
-| **Urladdning utomhus** | På/av |
+| **Hinderundvikning** | **Ingen**, **Endast beröring**, **Smart** eller **Smart (undvik ogräs under förflyttning)** |
+| **Hinderdetektering vid kanten** | **Ingen**, **Endast beröring** eller **Smart** |
+| **Exakt kantföljning** | På/av |
+| **Inaktivera utkast utåt** | På/av |
 
 **Var och en av dessa bekräftas på klipparen efter att den skrivits** — inklusive inställningar satta till
 sitt ”avstängda” värde eller noll. Det spelar roll: de brukade tyst tappas bort på vägen till
@@ -143,7 +143,7 @@ tillämpades i verkligheten. Om en skrivning inte bekräftas säger Toolkit till
 | Mönster | Vad det gör |
 |---|---|
 | **Sicksack** | Den vanliga fram-och-tillbaka. |
-| **Schackbräde** | Korsklippning / schackmönster — två korsande omgångar, i din valda korsningsvinkel. |
+| **Schackbräde (korsklippning)** | Korsklippning / schackmönster — två korsande omgångar, i din valda korsningsvinkel. |
 | **Adaptiv sicksack** | Sicksack som anpassar sig efter zonens form. |
 
 Schackmönstret skickas med exakt den kombination av inställningar klipparen behöver för att lägga
@@ -159,9 +159,9 @@ Korsningssvepet målas nu i **sin egen färg** — orange som standard — ovanp
 Överallt där det ännu inte nått fram visas det som klippt undertill, så en miss syns tydligt medan det
 fortfarande är värt att göra något åt.
 
-Både färgen och **hur genomskinlig den är** ligger precis intill **Korsklippning**-kryssrutan, här och
+Både färgen och **Färgopacitet** (hur genomskinlig den är) ligger precis intill **Korsklippning**-kryssrutan, här och
 i panelen för flera omgångar. Det är en och samma inställning: ändra den på ena stället och det andra följer med. Skruva
-ned genomskinligheten för att se det första svepet genom det andra och jämföra dem.
+ned **Färgopacitet** för att se det första svepet genom det andra och jämföra dem.
 
 Båda färgerna ligger kvar på kartan efter klippningen — genom en slutförd klippning, en avbruten, och en återgång
 till laddstationen. När en ny klippning startar rensas färgen **bara för de zoner den klippningen faktiskt kommer att klippa**;
@@ -196,7 +196,7 @@ på 2". Dina vanliga inställningar återställs automatiskt när körningen tar
 **Zoner som är större än en laddning fungerar.** Om batteriet tar slut mitt i en omgång dockar klipparen,
 laddar och slutför den omgången själv (dess beteende Ladda & återuppta) — körningen håller kvar
 och nästa omgång skickas först när den nuvarande omgången verkligen tar slut. Översikten visar
-”Omgång 1 av 2 pausad — laddar” medan den väntar. Om Ladda & återuppta är avstängt på klipparen
+”Flera omgångar · Omgång 1/2 pausad” medan den väntar. Om Ladda & återuppta är avstängt på klipparen
 väntar körningen vid laddstationen tills du själv återupptar den oavslutade omgången.
 
 **Stör ej-tiderna fungerar också** *(v2.13)*. Om de börjar mitt under en körning parkerar klipparen under dem med klippningen
@@ -218,7 +218,7 @@ Korsningsvinkeln ställs in på samma ställe. Sedan v2.12.0 behåller ett korsk
 valde (Optimerad eller din egen) — korsningsvinkeln är i förhållande till det första svepet, så som den officiella appen
 3.0.10 gör. Ditt vanliga mönster återställs när körningen är klar.
 
-**Klippvinkel för vanliga omgångar** låter de icke-korsande omgångarna använda en fast vinkel även medan du
+**Klippvinkel** låter de icke-korsande omgångarna använda en fast vinkel även medan du
 korsklipper, och **Klipp varje omgång i en annan vinkel** fördelar ut omgångarna *från* din vinkel (inte
 från 0°). Den rutan är otillgänglig bara när det inte finns något att rotera från — en Optimerad vinkel utan
 någon korsklippningsomgång.
@@ -233,15 +233,15 @@ Den fungerar **per zon, precis som alla andra klippinställningar**: **markera z
 den för bara de zonerna, eller **markera ingenting** för att ställa in **standard för alla andra zoner**. En zon
 som du har anpassat vinner alltid över standarden.
 
-- **Rotera varje klippning med** — hur många grader varje klippning ska förskjutas (**1–179°**). Vinkeln slår runt vid 180°.
+- **Vrid varje klippning med** — hur många grader varje klippning ska förskjutas (**1–179°**). Vinkeln slår runt vid 180°.
 - En zon som är inställd på **Optimerad** roterar från den riktning klipparen skulle välja, så att även
   zoner med automatisk vinkel varierar.
 - **Schackbräde**- och **Adaptiv sicksack**-zoner lämnas ifred — de mönstren väljer sin egen
   riktning.
-- **Återställ rotation** återför varje berörd zon till dess ursprungliga vinkel; rotationen fortsätter sedan därifrån.
+- **Återställ vridning** återför varje berörd zon till dess ursprungliga vinkel; rotationen fortsätter sedan därifrån.
 
 Den körs **i stället för** en ikapp-körning med flera omgångar, inte vid sidan av. **[Schemaläggaren](Calendar-and-Scheduling-sv)**
-har samma idé för återkommande klippningar: **Rotera klippvinkeln varje körning** låter dig nu välja rotationen
+har samma idé för återkommande klippningar: **Vrid klippvinkeln varje körning** låter dig nu välja rotationen
 per körning (1–179°) i stället för fasta 30°.
 
 ## Praktiska recept
@@ -252,7 +252,7 @@ Flera omgångar, 3 omgångar, höjder som trappas ned (t.ex. hög → mellan →
 
 **”Jag vill ha ränder som inte sliter in ett mönster i gräsmattan.”**
 Slå på **Justera klippvinkelförskjutning** på Karta-fliken och välj hur många grader varje klippning ska förskjutas; eller använd för
-schemalagda klippningar **[schemaläggarens](Calendar-and-Scheduling-sv)** **Rotera klippvinkeln varje körning**
+schemalagda klippningar **[schemaläggarens](Calendar-and-Scheduling-sv)** **Vrid klippvinkeln varje körning**
 med den rotation du vill ha.
 
 **"En zon är risig och en är ett praktexemplar."**
@@ -261,11 +261,11 @@ Välj den andra zonen → ställ in dina vanliga inställningar → Spara → **
 sina egna inställningar.
 
 **”Den skalperar nära kanten.”**
-Prova **Kantföljning: Förskjutning** och färre kantvarv, och kontrollera klipphöjden i just den
+Prova att slå av **Exakt kantföljning** och färre kantvarv, och kontrollera klipphöjden i just den
 zonen.
 
 **”Schackmönstret syns inte.”**
-Mönster = **Schackbräde**, och sätt en **korsklippningsvinkel** som tydligt skiljer sig från
+**Klippmönster** = **Schackbräde (korsklippning)**, och sätt en **korsklippningsvinkel** som tydligt skiljer sig från
 huvudklippvinkeln (45–90° isär läses bäst).
 
 

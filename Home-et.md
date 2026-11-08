@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Home) · [🇳🇱 Nederlands](Home-nl) · [🇩🇪 Deutsch](Home-de) · [🇫🇷 Français](Home-fr) · [🇪🇸 Español](Home-es) · [🇩🇰 Dansk](Home-da) · [🇫🇮 Suomi](Home-fi) · [🇸🇪 Svenska](Home-sv) · [🇨🇿 Čeština](Home-cs) · [🇸🇰 Slovenčina](Home-sk) · [🇭🇺 Magyar](Home-hu) · **🇪🇪 Eesti** · [🇱🇻 Latviešu](Home-lv) · [🇱🇹 Lietuvių](Home-lt) · [🇮🇹 Italiano](Home-it) · [🇵🇹 Português](Home-pt)
+🌐 [🇬🇧 English](Home) · [🇳🇱 Nederlands](Home-nl) · [🇩🇪 Deutsch](Home-de) · [🇫🇷 Français](Home-fr) · [🇪🇸 Español](Home-es) · [🇩🇰 Dansk](Home-da) · [🇫🇮 Suomi](Home-fi) · [🇸🇪 Svenska](Home-sv) · [🇨🇿 Čeština](Home-cs) · [🇸🇰 Slovenčina](Home-sk) · [🇭🇺 Magyar](Home-hu) · **🇪🇪 Eesti** · [🇱🇻 Latviešu](Home-lv) · [🇱🇹 Lietuvių](Home-lt) · [🇮🇹 Italiano](Home-it) · [🇵🇹 Português](Home-pt) · [🇨🇳 简体中文](Home-zh) · [🇵🇱 Polski](Home-pl) · [🇭🇷 Hrvatski](Home-hr) · [🇸🇮 Slovenščina](Home-sl) · [🇳🇴 Norsk bokmål](Home-nb) · [🇲🇾 Bahasa Melayu](Home-ms) · [🇮🇳 தமிழ்](Home-ta)
 
 # Lymow Toolkit Wiki
 
@@ -56,17 +56,18 @@ Lisaks: **[Uuendamine](Updating-et)** · **[Eemaldamine](Uninstalling-et)**
 
 Kahe või enama niiduki kasutamine ühena: **[Pargirežiim](Fleet-Mode-et)** — asukohad, pargikaart, pargi juhtnupud, niidukipõhised vahekaardid, pargikalender, kaameraruudustik ja seadete saatmine.
 
-## Kasutamine — viis vahekaarti
+## Kasutamine — kuus vahekaarti
 
-Juhtpaneelil on viis vahekaarti. Igaühel on siin oma leht:
+Juhtpaneelil on kuus vahekaarti. Igaühel on siin oma leht:
 
 | Vahekaart | Mis seal on |
 |---|---|
 | 📊 **[Ülevaade](Overview-Tab-et)** | Otseolek, kaart, ülekatted ning niitmise, pausi ja laadimisjaama nupud |
-| 📷 **[Kaugjuhtimine](Remote-Tab-et)** | Otsekaamera, ise juhtimine, terade pöörlemine, LED, 4G sees/väljas |
+| 📷 **[Kaugjuhtimine](Remote-Tab-et)** | Otsekaamera, ise juhtimine, terade pöörlemine, tuli, WiFi / 4G kaamera ühendus, Muuda kaarti |
 | 🗓️ **[Kalender ja ajakava](Calendar-and-Scheduling-et)** | Niitmisajaloo kalender, värskus ja ajakava |
 | 📜 **[Täpsemad andmed](Advanced-Data-Tab-et)** | Sündmuste logi, diagnostika, RTK logid, eksport |
 | ⚙️ **[Seaded](Settings-Tab-et)** | Kaitsed, kaardi varukoopiad, konto, öövalgustid, **ajavöönd**, ühikud, juurdepääs eemalt |
+| ⬆️ **[Uuendused](Updating-et)** | Uuenduste kontrollimine, automaatsed uuendused, tagasipööramine |
 
 ## Süvenemiseks
 
@@ -85,7 +86,7 @@ Juhtpaneelil on viis vahekaarti. Igaühel on siin oma leht:
 
 Iga rakenduses kasutatav termin on defineeritud **rakenduse sees** — puuduta versiooni kõrval olevat **📖**. See on rühmitatud
 vahekaartide kaupa, otsitav, seletab lahti kõik lühendid, selgitab, mida iga seade ja selle valikud teevad, ning katab
-kõik 113 niiduki vea- ja hoiatuskoodi. See avaneb sellel vahekaardil, mida parajasti vaatad.
+kõik 152 niiduki vea- ja hoiatuskoodi. See avaneb sellel vahekaardil, mida parajasti vaatad.
 
 ## Kui midagi on valesti
 
@@ -115,5 +116,4 @@ parem esitada [probleemidena](https://github.com/AppGuy77/lymow-toolkit-download
 ## Tänud
 
 **[d3dfantasy99/Lymow-HA](https://github.com/d3dfantasy99/Lymow-HA)** — Home Assistanti
-integratsioon Lymow One'ile ja autoriteetne teatmeallikas seadme protokolli kohta, millele see
-projekt on üles ehitatud. Suur tänu sellele projektile ja selle autoritele.
+integratsioon Lymow One'ile, mis aitas sellel projektil alguse saada. Suur tänu sellele projektile ja selle autoritele.

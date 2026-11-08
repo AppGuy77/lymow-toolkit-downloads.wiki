@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Remote-Access-and-Phone) · [🇳🇱 Nederlands](Remote-Access-and-Phone-nl) · [🇩🇪 Deutsch](Remote-Access-and-Phone-de) · [🇫🇷 Français](Remote-Access-and-Phone-fr) · **🇪🇸 Español** · [🇩🇰 Dansk](Remote-Access-and-Phone-da) · [🇫🇮 Suomi](Remote-Access-and-Phone-fi) · [🇸🇪 Svenska](Remote-Access-and-Phone-sv) · [🇨🇿 Čeština](Remote-Access-and-Phone-cs) · [🇸🇰 Slovenčina](Remote-Access-and-Phone-sk) · [🇭🇺 Magyar](Remote-Access-and-Phone-hu) · [🇪🇪 Eesti](Remote-Access-and-Phone-et) · [🇱🇻 Latviešu](Remote-Access-and-Phone-lv) · [🇱🇹 Lietuvių](Remote-Access-and-Phone-lt) · [🇮🇹 Italiano](Remote-Access-and-Phone-it) · [🇵🇹 Português](Remote-Access-and-Phone-pt)
+🌐 [🇬🇧 English](Remote-Access-and-Phone) · [🇳🇱 Nederlands](Remote-Access-and-Phone-nl) · [🇩🇪 Deutsch](Remote-Access-and-Phone-de) · [🇫🇷 Français](Remote-Access-and-Phone-fr) · **🇪🇸 Español** · [🇩🇰 Dansk](Remote-Access-and-Phone-da) · [🇫🇮 Suomi](Remote-Access-and-Phone-fi) · [🇸🇪 Svenska](Remote-Access-and-Phone-sv) · [🇨🇿 Čeština](Remote-Access-and-Phone-cs) · [🇸🇰 Slovenčina](Remote-Access-and-Phone-sk) · [🇭🇺 Magyar](Remote-Access-and-Phone-hu) · [🇪🇪 Eesti](Remote-Access-and-Phone-et) · [🇱🇻 Latviešu](Remote-Access-and-Phone-lv) · [🇱🇹 Lietuvių](Remote-Access-and-Phone-lt) · [🇮🇹 Italiano](Remote-Access-and-Phone-it) · [🇵🇹 Português](Remote-Access-and-Phone-pt) · [🇨🇳 简体中文](Remote-Access-and-Phone-zh) · [🇵🇱 Polski](Remote-Access-and-Phone-pl) · [🇭🇷 Hrvatski](Remote-Access-and-Phone-hr) · [🇸🇮 Slovenščina](Remote-Access-and-Phone-sl) · [🇳🇴 Norsk bokmål](Remote-Access-and-Phone-nb) · [🇲🇾 Bahasa Melayu](Remote-Access-and-Phone-ms) · [🇮🇳 தமிழ்](Remote-Access-and-Phone-ta)
 
 # Acceso remoto y tu móvil
 
@@ -16,7 +16,7 @@ Averigua la dirección del ordenador que ejecuta el toolkit:
 | SO | Cómo |
 |---|---|
 | Windows | `ipconfig` en PowerShell → **Dirección IPv4** |
-| macOS |  → Ajustes del Sistema → Wi-Fi → Detalles |
+| macOS | Menú Apple  → Ajustes del Sistema → Wi-Fi → Detalles |
 | Linux | `hostname -I` o `ip addr` |
 | Home Assistant | la IP de tu máquina de Home Assistant |
 
@@ -27,7 +27,7 @@ Si no conecta, casi siempre es el **cortafuegos** del equipo — consulta
 
 ## Fuera de casa — el enlace permanente
 
-En **[Ajustes](Settings-Tab-es)** → móvil y acceso remoto, el toolkit te da un enlace que
+En **[Ajustes](Settings-Tab-es)** → Acceso desde el móvil y notificaciones, el Toolkit te da un enlace que
 funciona desde cualquier sitio a través de internet.
 
 - **Permanente.** La dirección **sigue siendo la misma** después de reiniciar el robot o el toolkit. (En
@@ -40,7 +40,7 @@ funciona desde cualquier sitio a través de internet.
 
 ## Desactivar el acceso desde fuera de casa
 
-Algunas personas prefieren que el toolkit sea accesible **solo** desde su propia red — por ejemplo si
+Algunas personas prefieren que el Toolkit sea accesible **solo** desde su propia red — por ejemplo si
 ya usas una VPN para entrar en casa. Hay un interruptor para eso, justo al lado del botón **QR** en la
 barra superior del panel, con la etiqueta **Acceso remoto**. Está **activado** por defecto.
 
@@ -53,7 +53,7 @@ tuyo es accesible desde internet. El QR para el móvil pasa entonces a dar tu di
 mete tu móvil en tu red de casa — la dirección de casa simplemente funciona, sin configuración adicional.
 
 **No puedes desactivarlo mientras estás fuera.** Si estás viendo el panel *a través* del enlace para fuera
-de casa, el interruptor aparece atenuado, para que no cortes tu propia conexión sin querer. Hazlo desde
+de casa, el interruptor aparece en gris, para que no cortes tu propia conexión sin querer. Hazlo desde
 casa o por tu VPN.
 
 **Volver a activarlo funciona desde cualquier sitio** — el enlace para fuera de casa vuelve solo en unos segundos.
@@ -84,7 +84,7 @@ internet y una máquina con cuchillas.
   el enlace remoto. Si te manejas con una VPN hacia tu red de casa, esa es la opción
   más segura de todas.
 - **Desactívalo cuando no lo necesites.** Usa el interruptor **Acceso remoto** junto al botón
-  QR (ver [más arriba](#turning-away-from-home-access-off)) — desactivado apaga el túnel
+  QR (ver [más arriba](#desactivar-el-acceso-desde-fuera-de-casa)) — desactivado apaga el túnel
   por completo, y una VPN sigue dejándote entrar.
 - **Las contraseñas incorrectas tienen límite de intentos.** Cinco inicios de sesión fallidos bloquean ese dispositivo durante 15
   minutos. Es por dispositivo, así que alguien que pruebe contraseñas en tu enlace para fuera de casa no puede bloquearte *a ti*.

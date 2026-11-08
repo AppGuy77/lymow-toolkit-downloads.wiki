@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Home) · [🇳🇱 Nederlands](Home-nl) · [🇩🇪 Deutsch](Home-de) · [🇫🇷 Français](Home-fr) · [🇪🇸 Español](Home-es) · [🇩🇰 Dansk](Home-da) · [🇫🇮 Suomi](Home-fi) · [🇸🇪 Svenska](Home-sv) · [🇨🇿 Čeština](Home-cs) · [🇸🇰 Slovenčina](Home-sk) · [🇭🇺 Magyar](Home-hu) · [🇪🇪 Eesti](Home-et) · [🇱🇻 Latviešu](Home-lv) · [🇱🇹 Lietuvių](Home-lt) · **🇮🇹 Italiano** · [🇵🇹 Português](Home-pt)
+🌐 [🇬🇧 English](Home) · [🇳🇱 Nederlands](Home-nl) · [🇩🇪 Deutsch](Home-de) · [🇫🇷 Français](Home-fr) · [🇪🇸 Español](Home-es) · [🇩🇰 Dansk](Home-da) · [🇫🇮 Suomi](Home-fi) · [🇸🇪 Svenska](Home-sv) · [🇨🇿 Čeština](Home-cs) · [🇸🇰 Slovenčina](Home-sk) · [🇭🇺 Magyar](Home-hu) · [🇪🇪 Eesti](Home-et) · [🇱🇻 Latviešu](Home-lv) · [🇱🇹 Lietuvių](Home-lt) · **🇮🇹 Italiano** · [🇵🇹 Português](Home-pt) · [🇨🇳 简体中文](Home-zh) · [🇵🇱 Polski](Home-pl) · [🇭🇷 Hrvatski](Home-hr) · [🇸🇮 Slovenščina](Home-sl) · [🇳🇴 Norsk bokmål](Home-nb) · [🇲🇾 Bahasa Melayu](Home-ms) · [🇮🇳 தமிழ்](Home-ta)
 
 # Wiki di Lymow Toolkit
 
@@ -48,17 +48,18 @@ Inoltre: **[Aggiornamento](Updating-it)** · **[Disinstallazione](Uninstalling-i
 Gestire due o più robot come uno solo: **[Fleet Mode](Fleet-Mode-it)** — posizioni, la mappa della flotta, i controlli di flotta,
 le schede per robot, il Calendario di flotta, la griglia delle telecamere e le impostazioni trasmesse.
 
-## Come si usa — le cinque schede
+## Come si usa — le sei schede
 
-La dashboard ha cinque schede. Ognuna ha qui la sua pagina:
+La dashboard ha sei schede. Ognuna ha qui la sua pagina:
 
 | Scheda | Cosa contiene |
 |---|---|
 | 📊 **[Panoramica](Overview-Tab-it)** | Stato in tempo reale, la mappa, i livelli sovrapposti e i comandi Taglia / Pausa / Torna alla base |
-| 📷 **[Controllo remoto](Remote-Tab-it)** | Telecamera dal vivo, guida manuale, rotazione delle lame, LED, 4G on/off |
+| 📷 **[Controllo remoto](Remote-Tab-it)** | Telecamera dal vivo, guida manuale, rotazione delle lame, luce, collegamento telecamera WiFi / 4G, Modifica mappa |
 | 🗓️ **[Calendario e programmazione](Calendar-and-Scheduling-it)** | Calendario dello storico dei tagli, freschezza e programmazione |
 | 📜 **[Dati avanzati](Advanced-Data-Tab-it)** | Registro eventi, diagnostica, log RTK, esportazioni |
 | ⚙️ **[Impostazioni](Settings-Tab-it)** | Protezioni di sicurezza, backup della mappa, account, luci notturne, **fuso orario**, unità, accesso remoto |
+| ⬆️ **[Aggiornamenti](Updating-it)** | Cerca aggiornamenti, aggiornamenti automatici, tornare alla versione precedente |
 
 ## Per approfondire
 
@@ -70,7 +71,7 @@ La dashboard ha cinque schede. Ognuna ha qui la sua pagina:
 
 ## 📖 Glossario integrato
 
-Ogni termine dell'app è definito **dentro l'app** — tocca **📖** accanto alla versione. È organizzato per scheda, si può cercare, spiega ogni abbreviazione, descrive cosa fa ogni opzione di ogni impostazione e copre tutti i 113 codici di errore e avviso del robot. Si apre sulla scheda che stai già guardando.
+Ogni termine dell'app è definito **dentro l'app** — tocca **📖** accanto alla versione. È organizzato per scheda, si può cercare, spiega ogni abbreviazione, descrive cosa fa ogni opzione di ogni impostazione e copre tutti i 152 codici di errore e avviso del robot. Si apre sulla scheda che stai già guardando.
 
 ## Quando qualcosa non va
 
@@ -92,8 +93,8 @@ Se il Toolkit ti è utile, puoi sostenerne lo sviluppo su **<https://ko-fi.com/l
 
 👉 **Gruppo Facebook:** https://www.facebook.com/share/g/1Jc7YfPStf/
 
-Domande, idee per nuove funzioni e «è successo anche a voi?» vanno tutti lì. Le segnalazioni di bug è meglio farle come [issue](https://github.com/AppGuy77/lymow-toolkit-downloads/issues/new/choose).
+Domande, idee per nuove funzioni e «è successo anche a te?» vanno tutti lì. Le segnalazioni di bug è meglio farle come [issue](https://github.com/AppGuy77/lymow-toolkit-downloads/issues/new/choose).
 
 ## Ringraziamenti
 
-**[d3dfantasy99/Lymow-HA](https://github.com/d3dfantasy99/Lymow-HA)** — l'integrazione Home Assistant per il Lymow One e il riferimento autorevole per il protocollo del dispositivo su cui si basa questo progetto. Un enorme grazie a quel progetto e ai suoi autori.
+**[d3dfantasy99/Lymow-HA](https://github.com/d3dfantasy99/Lymow-HA)** — l'integrazione Home Assistant per il Lymow One, che ha aiutato questo progetto a partire. Un enorme grazie a quel progetto e ai suoi autori.

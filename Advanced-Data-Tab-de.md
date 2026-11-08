@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Advanced-Data-Tab) · [🇳🇱 Nederlands](Advanced-Data-Tab-nl) · **🇩🇪 Deutsch** · [🇫🇷 Français](Advanced-Data-Tab-fr) · [🇪🇸 Español](Advanced-Data-Tab-es) · [🇩🇰 Dansk](Advanced-Data-Tab-da) · [🇫🇮 Suomi](Advanced-Data-Tab-fi) · [🇸🇪 Svenska](Advanced-Data-Tab-sv) · [🇨🇿 Čeština](Advanced-Data-Tab-cs) · [🇸🇰 Slovenčina](Advanced-Data-Tab-sk) · [🇭🇺 Magyar](Advanced-Data-Tab-hu) · [🇪🇪 Eesti](Advanced-Data-Tab-et) · [🇱🇻 Latviešu](Advanced-Data-Tab-lv) · [🇱🇹 Lietuvių](Advanced-Data-Tab-lt) · [🇮🇹 Italiano](Advanced-Data-Tab-it) · [🇵🇹 Português](Advanced-Data-Tab-pt)
+🌐 [🇬🇧 English](Advanced-Data-Tab) · [🇳🇱 Nederlands](Advanced-Data-Tab-nl) · **🇩🇪 Deutsch** · [🇫🇷 Français](Advanced-Data-Tab-fr) · [🇪🇸 Español](Advanced-Data-Tab-es) · [🇩🇰 Dansk](Advanced-Data-Tab-da) · [🇫🇮 Suomi](Advanced-Data-Tab-fi) · [🇸🇪 Svenska](Advanced-Data-Tab-sv) · [🇨🇿 Čeština](Advanced-Data-Tab-cs) · [🇸🇰 Slovenčina](Advanced-Data-Tab-sk) · [🇭🇺 Magyar](Advanced-Data-Tab-hu) · [🇪🇪 Eesti](Advanced-Data-Tab-et) · [🇱🇻 Latviešu](Advanced-Data-Tab-lv) · [🇱🇹 Lietuvių](Advanced-Data-Tab-lt) · [🇮🇹 Italiano](Advanced-Data-Tab-it) · [🇵🇹 Português](Advanced-Data-Tab-pt) · [🇨🇳 简体中文](Advanced-Data-Tab-zh) · [🇵🇱 Polski](Advanced-Data-Tab-pl) · [🇭🇷 Hrvatski](Advanced-Data-Tab-hr) · [🇸🇮 Slovenščina](Advanced-Data-Tab-sl) · [🇳🇴 Norsk bokmål](Advanced-Data-Tab-nb) · [🇲🇾 Bahasa Melayu](Advanced-Data-Tab-ms) · [🇮🇳 தமிழ்](Advanced-Data-Tab-ta)
 
 # 📜 Tab „Erweiterte Daten“
 
@@ -14,7 +14,7 @@ Deine abgeschlossenen Mähvorgänge und die laufenden Summen: gemähte Fläche, 
 
 ## Live-Diagnose 🧰
 
-- **Motor und Messer** — Antriebs- und Messerprobleme, die der Mäher meldet, verständlich erklärt:
+- **Motor- & Messerstatus** — Antriebs- und Messerprobleme, die der Mäher meldet, verständlich erklärt:
   Überhitzung, Blockade/Widerstand, Überstrom, festgefahren, Anheben/Neigung. Motortemperatur und Stromaufnahme
   findest du hier ebenfalls; hoher Strom bedeutet, dass der Motor gegen etwas ankämpft.
 - **Toolkit-Computer** — freier Platz auf dem Laufwerk mit den Toolkit-Daten, live. Wird unter 2 GB rot: unter
@@ -24,7 +24,7 @@ Deine abgeschlossenen Mähvorgänge und die laufenden Summen: gemähte Fläche, 
   Laufwerk könnte ausfallen): dann kann nichts gespeichert werden, Mäherbefehle gehen weiter raus, melden aber, dass keine Sicherung angelegt wurde.
 - **RTK / GPS** — Fixqualität (Kein Fix / Float / RTK Fixed) als Urteil des Toolkits aus dem Positionierungs-Flag des Mähers und der aktuellen eigenen Messung des RTK-Empfängers (ein Hinweis sagt, welcher entschieden hat, wenn sie sich widersprechen), horizontale Präzision in Metern, verfolgte Satelliten pro Band, Signal-Rausch-Verhältnis und das Alter der Korrekturdaten von der Basis (niedriger ist frischer und besser).
 - **Netzwerk / Mobilfunk** — welche Verbindung der Mäher nutzt, WiFi-Name und -Signal, LTE-Signal, SIM-Status.
-- **„Alles“** — jeder Wert, den der Mäher sendet, roh. Nützlich, wenn dich jemand bittet, etwas Bestimmtes
+- **Alles (alle dekodierten Felder)** — jeder Wert, den der Mäher sendet, roh. Nützlich, wenn dich jemand bittet, etwas Bestimmtes
   nachzusehen.
 
 Fahre mit der Maus über das **?** neben einem Wert, um eine verständliche Erklärung zu bekommen, was er bedeutet.
@@ -114,8 +114,8 @@ Eine datierte Historie von allem, was wichtig war:
   sie ausgelöst haben.
 - Jeder **Fehler und jede Warnung, die der Mäher meldet, verständlich übersetzt** — „Messer-Überstrom“,
   „Mäher festgefahren“, „Schwaches RTK-Signal“ und so weiter.
-- **Verbindungsereignisse** — Verbindungsabbrüche, Wiederverbindungen und Konto-Konflikte („eine andere App
-  nutzt dieses Konto“).
+- **Verbindungsereignisse** — Verbindungsabbrüche, Wiederverbindungen und Konto-Konflikte („Eine andere App
+  nutzt die Verbindung dieses Lymow-Kontos“).
 - **Wechsel der RTK-Basis**, mit den letzten 4 Zeichen jeder Seriennummer und wer sie gewechselt hat.
 - *(v2.8.1)* **📤 An den Mäher gesendet** — jeder Befehl, den das Toolkit sendet, jeweils mit dem, was ihn gesendet
   hat, sodass sich „nicht vom Toolkit befohlen“ mit der Liste abgleichen lässt. Jede Änderung dessen, was der Mäher
@@ -124,7 +124,7 @@ Eine datierte Historie von allem, was wichtig war:
   Zeitplan des Mähers gestartet hat, wird jedes Mal als solcher benannt, und ein Start, den der Mäher einen Moment
   später meldet, bekommt eine Folgezeile.
 - *(v2.8.1)* Zeilen für **Lymows eigene Nachrichten** (📲 „Der Mähvorgang hat begonnen…“), **Warnungen & Fehler gespeichert** und **Nicht vom
-  Toolkit gestartete Mähvorgänge abbrechen: an/aus** sowie Zeilen **😴 Getrennt / ⏰ Wieder verbunden** mit dem Grund.
+  Toolkit gestartete Mähvorgänge abbrechen: an/aus** sowie Zeilen **😴 Von der Cloud getrennt, bis sie gebraucht wird / ⏰ Wieder mit der Cloud verbunden** mit dem Grund.
 
 Jede Zeile trägt neben der Uhrzeit auch ihr **Datum**.
 
@@ -152,7 +152,7 @@ Zum Aufspüren von Problemen mit dem LoRa-Funk oder der GPS-Navigation.
   Vorher zeigte das Protokoll, wie oft *das Toolkit* gefragt hat, und nicht, wie oft *dein Mäher* gemeldet
   hat, sodass ein schnell meldender Mäher genauso aussah wie ein langsam meldender. **Solange sie eingeschaltet
   ist, verbraucht sie deutlich mehr Daten — schalte sie aus, wenn du mit der Aufzeichnung fertig bist.**
-- Sortiere es, filtere nach GPS oder LoRa, **📋 kopiere** es oder **exportiere als CSV oder TXT** — der Download
+- Sortiere es, filtere nach GNSS oder LoRa, **📋 kopiere** es oder **exportiere als CSV oder TXT** — der Download
   entspricht dem Tab, auf dem du gerade bist.
 - Jede Zeile beginnt mit **Mäher** — welche Maschine sie erzeugt hat, damit Protokolle mehrerer Maschinen
   unterscheidbar bleiben — gefolgt von **Status**: was dieser Mäher in dem Moment gerade tat (Mäht, Pausiert,

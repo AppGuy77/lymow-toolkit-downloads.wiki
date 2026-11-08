@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Cutting-Settings-Explained) · [🇳🇱 Nederlands](Cutting-Settings-Explained-nl) · [🇩🇪 Deutsch](Cutting-Settings-Explained-de) · [🇫🇷 Français](Cutting-Settings-Explained-fr) · [🇪🇸 Español](Cutting-Settings-Explained-es) · [🇩🇰 Dansk](Cutting-Settings-Explained-da) · [🇫🇮 Suomi](Cutting-Settings-Explained-fi) · [🇸🇪 Svenska](Cutting-Settings-Explained-sv) · [🇨🇿 Čeština](Cutting-Settings-Explained-cs) · [🇸🇰 Slovenčina](Cutting-Settings-Explained-sk) · [🇭🇺 Magyar](Cutting-Settings-Explained-hu) · [🇪🇪 Eesti](Cutting-Settings-Explained-et) · [🇱🇻 Latviešu](Cutting-Settings-Explained-lv) · [🇱🇹 Lietuvių](Cutting-Settings-Explained-lt) · [🇮🇹 Italiano](Cutting-Settings-Explained-it) · **🇵🇹 Português**
+🌐 [🇬🇧 English](Cutting-Settings-Explained) · [🇳🇱 Nederlands](Cutting-Settings-Explained-nl) · [🇩🇪 Deutsch](Cutting-Settings-Explained-de) · [🇫🇷 Français](Cutting-Settings-Explained-fr) · [🇪🇸 Español](Cutting-Settings-Explained-es) · [🇩🇰 Dansk](Cutting-Settings-Explained-da) · [🇫🇮 Suomi](Cutting-Settings-Explained-fi) · [🇸🇪 Svenska](Cutting-Settings-Explained-sv) · [🇨🇿 Čeština](Cutting-Settings-Explained-cs) · [🇸🇰 Slovenčina](Cutting-Settings-Explained-sk) · [🇭🇺 Magyar](Cutting-Settings-Explained-hu) · [🇪🇪 Eesti](Cutting-Settings-Explained-et) · [🇱🇻 Latviešu](Cutting-Settings-Explained-lv) · [🇱🇹 Lietuvių](Cutting-Settings-Explained-lt) · [🇮🇹 Italiano](Cutting-Settings-Explained-it) · **🇵🇹 Português** · [🇨🇳 简体中文](Cutting-Settings-Explained-zh) · [🇵🇱 Polski](Cutting-Settings-Explained-pl) · [🇭🇷 Hrvatski](Cutting-Settings-Explained-hr) · [🇸🇮 Slovenščina](Cutting-Settings-Explained-sl) · [🇳🇴 Norsk bokmål](Cutting-Settings-Explained-nb) · [🇲🇾 Bahasa Melayu](Cutting-Settings-Explained-ms) · [🇮🇳 தமிழ்](Cutting-Settings-Explained-ta)
 
 # Definições de corte explicadas
 
@@ -64,8 +64,8 @@ no robô, por isso a corrida não tem de ser dividida.
 As definições por zona são ✅ **guardadas no robô**: espaçamento das passagens, padrão, ângulo do corte cruzado, ordem
 de corte, voltas e sentido do perímetro, voltas às zonas proibidas, deteção de obstáculos, seguimento de bordadura, descarga
 exterior, altura de corte, velocidade de corte e velocidade das lâminas — tudo é guardado na zona que selecionou. As zonas que
-não personalizou seguem as suas definições globais e mudam com elas. A **Análise da configuração do mapa**
-(Definições → Avançado) lista, para cada zona, o que ela guarda por si própria e com que definições vai cortar.
+não personalizou seguem as suas definições globais e mudam com elas. **Analisar configuração do mapa (espaçamento, etc.)**
+(Dados avançados → Análise de campos do firmware) lista, para cada zona, o que ela guarda por si própria e com que definições vai cortar.
 
 ---
 
@@ -81,8 +81,8 @@ do seu próximo corte.
 | **Espaçamento das passagens** | **25 / 30 / 35 cm** — os valores que o robô aceita. |
 | **Velocidade das lâminas** | **Eco · Normal · Potente · Turbo**, mostrada como quatro botões com a sua definição destacada *(v1.47.1)* — ver abaixo. |
 
-A **travessia de corredores** fica no fundo do painel, com o seu próprio cabeçalho: **altura da plataforma no corredor**,
-**deteção de obstáculos no corredor** (predefinição **Inteligente**) e **levantar as rodas omnidirecionais**. Estas configuram
+A **travessia de corredores** fica no fundo do painel, com o seu próprio cabeçalho: **Altura da plataforma nos corredores**,
+**Deteção de obstáculos nos corredores** (predefinição **Inteligente**) e **Levantar as rodas omnidirecionais nos corredores**. Estas configuram
 os próprios corredores, por isso aplicam-se a toda a máquina — valem quer tenha ou não zonas
 selecionadas. São guardadas pelo Toolkit e **reaplicadas no início de cada corte**, para que não possam
 voltar discretamente às predefinições do robô.
@@ -120,16 +120,16 @@ Estas são escritas no próprio mapa, da mesma forma cuidadosa com que a aplica�
 | **Ângulo de corte** | **Otimizado**, ou um ângulo fixo de 0–180° — também com o corte cruzado ligado (v2.12.0) |
 | **Ângulo do corte cruzado** | O ângulo de cruzamento usado pelo Xadrez, relativo à primeira passagem |
 | **Cor da pintura do corte cruzado** | A cor com que o mapa pinta a passagem cruzada (v1.47) |
-| **Transparência do corte cruzado** | Quão translúcida é essa cor, para poder comparar as duas passagens (v1.47) |
+| **Opacidade da tinta** | Quão translúcida é essa cor (20–100%), para poder comparar as duas passagens (v1.47) |
 | **Espaçamento das passagens** | **25 / 30 / 35 cm** (os valores que o robô aceita) |
 | **Ordem de corte** | **Interior primeiro**, **Perímetro primeiro** ou **Apenas interior** |
 | **Voltas de perímetro** | Quantas voltas de bordadura |
 | **Sentido do perímetro** | **Sentido horário**, **Sentido anti-horário** ou **Aleatório** |
 | **Voltas à borda das zonas proibidas** | Voltas em torno das zonas proibidas |
-| **Desvio de obstáculos** | Ligado/desligado |
-| **Deteção de obstáculos no perímetro** | Ligado/desligado |
-| **Seguimento de bordadura** | **Preciso** ou **Desvio** |
-| **Descarga exterior** | Ligado/desligado |
+| **Desvio de obstáculos** | **Nenhuma**, **Só por toque**, **Inteligente** ou **Inteligente (evitar ervas daninhas em deslocação)** |
+| **Deteção de obstáculos no perímetro** | **Nenhuma**, **Só por toque** ou **Inteligente** |
+| **Seguimento preciso da bordadura** | Ligado/desligado |
+| **Desativar descarga exterior** | Ligado/desligado |
 
 **Cada uma destas é confirmada no robô depois de escrita** — incluindo as definições postas no seu
 valor «desligado» ou zero. Isso é importante: antes eram descartadas silenciosamente a caminho do
@@ -143,7 +143,7 @@ se aplicava de facto. Se uma gravação não confirmar, o Toolkit avisa-o em vez
 | Padrão | O que faz |
 |---|---|
 | **Ziguezague** | O vaivém padrão. |
-| **Xadrez** | Corte cruzado / em xadrez — duas passagens que se cruzam, no ângulo de cruzamento que escolher. |
+| **Xadrez (corte cruzado)** | Corte cruzado / em xadrez — duas passagens que se cruzam, no ângulo de cruzamento que escolher. |
 | **Ziguezague adaptativo** | Ziguezague que se adapta à forma da zona. |
 
 O padrão em xadrez é enviado com a combinação exata de definições de que o robô precisa para traçar
@@ -159,9 +159,9 @@ A passagem cruzada é agora pintada com **a sua própria cor** — laranja por p
 Onde ainda não chegou, continua a aparecer como cortado por baixo, para que uma falha se destaque enquanto
 ainda vale a pena fazer alguma coisa a esse respeito.
 
-Tanto a cor como **quão translúcida é** ficam mesmo ao lado da caixa **Corte cruzado**, aqui e
+Tanto a cor como a **Opacidade da tinta** (quão translúcida é) ficam mesmo ao lado da caixa **Corte cruzado**, aqui e
 no painel de várias passagens. É uma só definição: altere-a num dos sítios e o outro acompanha. Baixe
-a transparência para ver a primeira passagem através da segunda e compará-las.
+a **Opacidade da tinta** para ver a primeira passagem através da segunda e compará-las.
 
 Ambas as cores permanecem no mapa depois do corte — num corte concluído, num cancelado e num regresso
 à estação. Iniciar um novo corte limpa a pintura **apenas nas zonas que esse corte vai realmente cortar**;
@@ -196,7 +196,7 @@ a 2". As suas definições normais são repostas automaticamente quando a corrid
 **Zonas maiores do que uma carga funcionam.** Se a bateria se esgotar a meio de uma passagem, o robô acopla,
 recarrega e termina essa passagem sozinho (o seu comportamento de Recarregar e retomar) — a corrida mantém-se
 e a passagem seguinte só é enviada quando a passagem atual termina genuinamente. A Visão geral mostra
-«Passagem 1 de 2 em espera — a recarregar» enquanto aguarda. Se o Recarregar e retomar estiver desligado no robô,
+«Várias passagens · Passagem 1/2 em espera» enquanto aguarda. Se o Recarregar e retomar estiver desligado no robô,
 a corrida aguarda na estação até que retome você mesmo a passagem inacabada.
 
 **O horário Não incomodar também é respeitado** *(v2.13)*. Se começar a meio de um corte, o robô para durante esse período com o corte
@@ -218,7 +218,7 @@ O ângulo de cruzamento também se define aí mesmo. Desde a v2.12.0 uma passage
 escolheu (Otimizado ou o seu próprio) — o ângulo de cruzamento é relativo a essa primeira passagem, tal como a aplicação oficial
 3.0.10 o faz. O seu padrão normal é reposto quando a corrida termina.
 
-O **Ângulo de corte da passagem normal** permite que as passagens sem cruzamento usem um ângulo fixo mesmo enquanto está a
+O **Ângulo de corte** permite que as passagens sem cruzamento usem um ângulo fixo mesmo enquanto está a
 fazer corte cruzado, e **Cortar cada passagem com um ângulo diferente** abre as passagens em leque *a partir do* seu ângulo (não
 de 0°). Essa caixa só fica indisponível quando não há nada a partir do qual rodar — um ângulo Otimizado sem
 passagem de corte cruzado.
@@ -261,11 +261,11 @@ Selecione a outra zona → defina as suas definições habituais → Guardar →
 as suas próprias definições.
 
 **«Escalpela junto à bordadura.»**
-Experimente **Seguimento de bordadura: Desvio** e menos voltas de perímetro, e verifique a altura de corte nessa zona
+Experimente desligar **Seguimento preciso da bordadura** e menos voltas de perímetro, e verifique a altura de corte nessa zona
 especificamente.
 
 **«O aspeto em xadrez não aparece.»**
-Padrão = **Xadrez**, e defina um **ângulo do corte cruzado** claramente diferente do ângulo de corte
+**Padrão de corte** = **Xadrez (corte cruzado)**, e defina um **ângulo do corte cruzado** claramente diferente do ângulo de corte
 principal (45–90° de diferença lê-se melhor).
 
 

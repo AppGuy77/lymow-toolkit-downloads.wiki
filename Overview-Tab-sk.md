@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Overview-Tab) · [🇳🇱 Nederlands](Overview-Tab-nl) · [🇩🇪 Deutsch](Overview-Tab-de) · [🇫🇷 Français](Overview-Tab-fr) · [🇪🇸 Español](Overview-Tab-es) · [🇩🇰 Dansk](Overview-Tab-da) · [🇫🇮 Suomi](Overview-Tab-fi) · [🇸🇪 Svenska](Overview-Tab-sv) · [🇨🇿 Čeština](Overview-Tab-cs) · **🇸🇰 Slovenčina** · [🇭🇺 Magyar](Overview-Tab-hu) · [🇪🇪 Eesti](Overview-Tab-et) · [🇱🇻 Latviešu](Overview-Tab-lv) · [🇱🇹 Lietuvių](Overview-Tab-lt) · [🇮🇹 Italiano](Overview-Tab-it) · [🇵🇹 Português](Overview-Tab-pt)
+🌐 [🇬🇧 English](Overview-Tab) · [🇳🇱 Nederlands](Overview-Tab-nl) · [🇩🇪 Deutsch](Overview-Tab-de) · [🇫🇷 Français](Overview-Tab-fr) · [🇪🇸 Español](Overview-Tab-es) · [🇩🇰 Dansk](Overview-Tab-da) · [🇫🇮 Suomi](Overview-Tab-fi) · [🇸🇪 Svenska](Overview-Tab-sv) · [🇨🇿 Čeština](Overview-Tab-cs) · **🇸🇰 Slovenčina** · [🇭🇺 Magyar](Overview-Tab-hu) · [🇪🇪 Eesti](Overview-Tab-et) · [🇱🇻 Latviešu](Overview-Tab-lv) · [🇱🇹 Lietuvių](Overview-Tab-lt) · [🇮🇹 Italiano](Overview-Tab-it) · [🇵🇹 Português](Overview-Tab-pt) · [🇨🇳 简体中文](Overview-Tab-zh) · [🇵🇱 Polski](Overview-Tab-pl) · [🇭🇷 Hrvatski](Overview-Tab-hr) · [🇸🇮 Slovenščina](Overview-Tab-sl) · [🇳🇴 Norsk bokmål](Overview-Tab-nb) · [🇲🇾 Bahasa Melayu](Overview-Tab-ms) · [🇮🇳 தமிழ்](Overview-Tab-ta)
 
 # 📊 Karta Prehľad
 
@@ -23,7 +23,7 @@ usporiadať. Každé načítanie stránky začína zamknuté, takže sa nič nep
 - Ťahaním **okraja medzi dvoma stĺpcami** nastavíte ich šírky a ťahaním **spodného okraja** sekcie jej výšku
   (dvojklikom na tento okraj zmenu vrátite).
 - **Položky stavového riadka** *(v2.9.2)*: kým je stránka odomknutá, stavový riadok mapy zobrazuje každú položku ako štítok — ťuknutím
-  ju zobrazíte (✓) alebo skryjete (+): RTK, Batéria, WiFi, 4G, Stav, Priebeh kosenia, Poloha, Posledné dokončené kosenie. Ovládanie
+  ju zobrazíte (✓) alebo skryjete (+): GPS / RTK, Batéria, WiFi, 4G, Stav, Priebeh kosenia, Poloha, Posledné dokončené kosenie. Ovládanie
   si pre svoje zobrazenia kamery uchováva vlastný výber; telefón aj počítač si každý uchovávajú svoj.
 - Rozloženie sa ukladá v Toolkite, takže každý prehliadač zobrazuje rovnakú stránku. Telefón zobrazuje jeden stĺpec
   v rovnakom poradí; otočený na šírku využije celú svoju šírku.
@@ -40,7 +40,7 @@ Kompaktný riadok naprieč hornou časťou, ktorý sa prekrýva aj cez celoobraz
 - **Špendlík presnosti RTK** — zelená = Fixed (centimetrová presnosť), oranžová = Float (približná), červená = bez fixu — s aktuálnou hodnotou, napr. ±0,02 m. Farba je verdikt Toolkitu z dvoch údajov, príznaku polohovania kosačky a čerstvého vlastného stavu RTK prijímača; keď sa nezhodnú, popis špendlíka hovorí, ktorý rozhodol.
 - Ukazovateľ a percento **batérie**.
 - Slovo **stavu** — Kosí, Pozastavené, Vracia sa do stanice, Nabíja sa, Chyba a tak ďalej.
-- Ikony **Wi-Fi** a **4G** — ktoré spojenie kosačka práve používa.
+- Ikony **WiFi** a **4G** — ktoré spojenie kosačka práve používa.
 
 - **Priebeh v %** aktuálneho kosenia.
 - **📡 rýchlosť spojenia** — živý počet bitov za sekundu na rádiovom spojení RTK.
@@ -81,21 +81,21 @@ Vaše skutočné zóny RTK vykreslené nad satelitnými alebo uličnými snímka
 - **Satelitná** a **Uličná mapa** sa prepínajú nezávisle. **Vypnite obe** a pozadie sa úplne
   skryje — zobrazia sa len vaše zóny — plne offline a oveľa prehľadnejšie pri pomalom
   pripojení. Rovnaká voľba platí aj pre mini-mapu v zobrazeniach kamery.
-- **🔓 Zamknúť / zarovnať snímky** — satelitné snímky bývajú posunuté o pár metrov. Odomknite,
+- **🔓 Odomknúť snímky** / **🔒 Uzamknúť snímky** — satelitné snímky bývajú posunuté o pár metrov. Odomknite,
   **potiahnite snímku**, kým nesedí na vaše skutočné zóny, a potom ju znova zamknite. **Vaše zóny
   sa nikdy nehýbu — len obrázok na pozadí**. Zarovnanie je **jedno nastavenie na lokalitu a
   poskytovateľa snímok**: všetky kosačky na tom pozemku, každý prehliadač, minimapy kamier aj odkaz pre telefón používajú
   to isté (kosačka nepriradená k žiadnej lokalite zdieľa jedno zarovnanie pre celý účet). Pri
-  **dvoch alebo viacerých základniach RTK** má každá základňa vlastné zarovnanie *(v2.8.0)* — pozri
+  **dvoch alebo viacerých základniach RTK** má každá základňa vlastné zarovnanie *(v2.8.0)* — pozrite
   **[Viacero základní RTK](RTK-and-Link-Heat-Maps-sk)**; popis vedľa zámku potom uvádza, pre ktorú základňu sú snímky
   zarovnané.
 - Kosačka, stanica a základňa RTK sa vykresľujú v **skutočnej reálnej veľkosti** (kosačka je
   56 cm široká) a pri približovaní zostávajú správne veľké. Kosačka medzi aktualizáciami GPS
   plynule kĺže, namiesto toho, aby poskakovala.
-- **📷 Ikona kamery** (vpravo hore) otvorí živé zobrazenie bez toho, aby ste opustili mapu. Kamera už nie je len na sledovanie: priamo na obraze sú **Pokračovať / Pozastaviť**, **Do stanice** (ktoré sa pri chybe zmení na **⚠ Vymazať chybu**) a **Zrušiť úlohu**, takže môžete konať podľa toho, čo vidíte — vymazať chybu, poslať do stanice, zrušiť — bez zatvorenia kamery. Banner vám oznámi, ak sa kosačka zastavila pre chybu. Prepínač **Ponechať kameru zapnutú** (v okne aj v jeho celoobrazovkovom režime) udrží živé zobrazenie v chode, keď kliknete do iného okna alebo ho minimalizujete, namiesto toho, aby sa kvôli úspore dát zastavilo — týka sa len tejto kamery, nikdy diaľkového ovládania, a na 4G naďalej používa mobilné dáta, kým je okno skryté.
+- **📷 Ikona kamery** (vpravo hore) otvorí živé zobrazenie bez toho, aby ste opustili mapu. Kamera už nie je len na sledovanie: priamo na obraze sú **Spustiť kosenie / Pozastaviť / Pokračovať**, **Do stanice** (ktoré sa pri chybe zmení na **⚠ Vymazať chybu**) a **Zrušiť úlohu**, takže môžete konať podľa toho, čo vidíte — vymazať chybu, poslať do stanice, zrušiť — bez zatvorenia kamery. Banner vám oznámi, ak sa kosačka zastavila pre chybu. Prepínač **Ponechať kameru zapnutú** (v okne aj v jeho celoobrazovkovom režime) udrží živé zobrazenie v chode, keď kliknete do iného okna alebo ho minimalizujete, namiesto toho, aby sa kvôli úspore dát zastavilo — týka sa len tejto kamery, nikdy diaľkového ovládania, a na 4G naďalej používa mobilné dáta, kým je okno skryté.
 - **🎯 Vycentrovať na kosačku** (hneď pod ikonou kamery) presunie mapu na kosačku a priblíži sa
   k nej — pre prípad, keď ste odišli pohľadom na celý pozemok, alebo ste priblížení v zóne
-  a nemôžete stroj nájsť. V režime flotily, keď je na jednej mape niekoľko kosačiek, otvorí výber, aby ste vybrali, na ktorú kosačku vycentrovať; kosačka, ktorá zatiaľ nenahlásila živú polohu, sa zobrazí, ale sivo. Posúva len mapu: kosačky sa to nedotkne a vaše prekrytia aj zarovnanie
+  a nemôžete stroj nájsť. V režime flotily, keď je na jednej mape niekoľko kosačiek, otvorí výber, aby ste vybrali, na ktorú kosačku vycentrovať; kosačka, ktorá zatiaľ nenahlásila živú polohu, sa zobrazí, ale sivá. Posúva len mapu: kosačky sa to nedotkne a vaše prekrytia aj zarovnanie
   snímok zostanú tak, ako boli. Iba **približuje**, takže ťuknutie, keď ste už blízko, len znova
   vycentruje bez toho, aby vás vytrhlo naspäť, a potom nič ďalej nesleduje.
 
@@ -126,7 +126,7 @@ Riadok prepínačov ovláda, čo sa vykreslí navrch. Každý si pamätá, či s
 | **Pokosené** | Skutočne pokosená plocha, tak ako ju hlási samotná kosačka — vrátane vynechaných miest |
 | **🛰 Teplotná mapa presnosti** | Aký dobrý je fix GPS/RTK na jednotlivých miestach pozemku |
 | **📡 Teplotná mapa spojenia** | Aké zdravé je rádiové spojenie základňa RTK ↔ kosačka na každom mieste |
-| **🌱 Čerstvosť** | Každá zóna zafarbená podľa toho, ako dávno bola naposledy úplne pokosená |
+| **Čerstvosť** | Každá zóna zafarbená podľa toho, ako dávno bola naposledy úplne pokosená |
 | **📍 Označiť pri chybe** | Umiestni značku tam, kde kosačka narazila na vami zvolený kód poruchy — v rámci celej flotily |
 
 **Teplotná mapa presnosti** a **Teplotná mapa spojenia** majú vlastnú stránku:
@@ -158,7 +158,7 @@ Práve toto vám ukáže **vynechané pruhy a prekrytie**.
   celú mapu danej kosačky.
 - **Krížový prejazd krížového kosenia sa vykresľuje vlastnou farbou** (predvolene oranžovou),
   navrch prvého prejazdu, takže pruh, ku ktorému sa ešte nedostal, sa pod ním stále zobrazuje
-  ako pokosený a vyniká. Farba a jej priehľadnosť sa nastavujú vedľa začiarkavacieho políčka
+  ako pokosený a vyniká. Farba a jej krytie sa nastavujú vedľa začiarkavacieho políčka
   **Krížové kosenie** — pozrite [Nastavenia kosenia](Cutting-Settings-Explained-sk). Obe farby
   zostávajú na mape aj po kosení, vrátane po zrušení a návrate do stanice.
 - **Farebná vzorka** vedľa prepínača je živý štvorček ukazujúci zvolenú farbu náteru; kliknutím
@@ -180,7 +180,7 @@ ktoré sa dokončia, sa tak či tak zaznamenajú správne.
 
 Prepínač **📍 Označiť pri chybe** umiestni farebnú, ťuknuteľnú **značku na mapu presne na miesto, kde kosačka narazila na poruchu** — môžete tak ísť rovno na problémové miesto na trávniku namiesto hádania, kde k chybe došlo.
 
-- Otvorte jeho **⚙️** a vyberte **kódy chýb alebo upozornení**, ktoré vás zaujímajú (napríklad *E44 — Nárazník zaseknutý*). Zoznam je ten istý katalóg porúch, ktorý kosačka hlási, takže sa nikdy neodchýli. Stlačením **＋** pridáte kód, **✕** ho odstránite, potom **Uložiť**.
+- Otvorte jeho **⚙️** a vyberte **kódy chýb alebo upozornení**, ktoré vás zaujímajú (napríklad *E#44 — Nárazník zaseknutý*). Zoznam je ten istý katalóg porúch, ktorý kosačka hlási, takže sa nikdy neodchýli. Stlačením **＋** pridáte kód, **✕** ho odstránite, potom **Uložiť**.
 - Kódy a farba značky sú **globálne — platia pre každú kosačku**. Toto je Režim flotily: poruchy každej kosačky sa zobrazujú **naživo** na jednej zdieľanej mape a každá značka je **označená kosačkou**, ktorá ju vyvolala (prejdite kurzorom nad značku alebo na ňu ťuknite, aby ste videli, ktorá to je), takže prekrývajúce sa značky nie sú nikdy nejednoznačné.
 - Každá porucha sa označí **tam, kde kosačka bola**, keď nastala — na rovnakom mieste ako jej ikona na mape *(v2.9)*. Ak
   v tom okamihu nebola k dispozícii žiadna poloha, značka použije **poslednú známu polohu** kosačky a je označená ako **približná**
@@ -215,7 +215,7 @@ Zóny vyberáte ťuknutím na mapu.
   vždy, keď ju má **kosačka** povolenú, čo je rovnaké pravidlo, aké používa oficiálna aplikácia.
   Ak sa kosačka naozaj niekam nedostane, *ona* nahlási „Zóna nie je dosiahnuteľná“ — toto
   rozhodnutie patrí firmvéru Lymow, nie Toolkitu.
-- **Premenovanie zóny — bez Bluetooth.** Vyberte jednu zónu a stlačte **Premenovať…**. Nový
+- **Premenovanie zóny — bez Bluetooth.** Vyberte jednu zónu a stlačte **Premenovať zónu**. Nový
   názov ide do kosačky cez cloud (rovnaký kanál, aký používa oficiálna aplikácia) a Toolkit
   **načíta mapu spätne**, aby pred oznámením dokončenia potvrdil, že sa uplatnil. Hodí sa na
   pomenovanie práve zlúčenej zóny. Premenovanie sa zobrazí aj v oficiálnej aplikácii.
@@ -226,13 +226,13 @@ Viac: **[Mapy, zóny a zálohy](Maps-Zones-and-Backups-sk)**.
 
 Tri veľké tlačidlá pripnuté k spodnej časti obrazovky, takže zostávajú na mieste aj počas posúvania:
 
-- **Kosiť / Pozastaviť / Pokračovať** — jedno tlačidlo, ktoré sleduje stav kosačky. Ak sa
+- **Spustiť kosenie / Pozastaviť / Pokračovať** — jedno tlačidlo, ktoré sleduje stav kosačky. Ak sa
   kosenie **prerušilo v polovici** — vrátila sa nabíjať alebo ju domov poslal jej vlastný návrat
   pri chybe — zobrazí sa **Pokračovať**, nie Spustiť kosenie, pretože úloha nie je dokončená.
   (Spustiť kosenie by tam začalo úplne nové kosenie a zvyšok pokosenia by zahodilo.) Kým kosačka
   **ide do stanice**, jedinou možnosťou je **Pozastaviť**.
-- **🏠 Do stanice** — pošle kosačku domov a ponúkne *dobiť a pokračovať* alebo *do stanice
-  a zrušiť*. Automaticky sa zmení na **⚠ Vymazať chybu**, keď má kosačka chybu, takže ju môžete
+- **🏠 Do stanice** — pošle kosačku domov a ponúkne *Do stanice — nabiť a pokračovať* alebo *Do stanice
+  a zrušiť — ísť domov, nedokončiť*. Automaticky sa zmení na **⚠ Vymazať chybu**, keď má kosačka chybu, takže ju môžete
   vymazať z toho istého miesta.
 - **Zrušiť úlohu** — zastaví kosenie tam, kde je, bez návratu do stanice. Zostáva dostupné pre
   nedokončené kosenie stojace v stanici, takže ho môžete zahodiť namiesto pokračovania.
@@ -303,7 +303,7 @@ zoškrabali.
 - Potiahnite **Počet prejazdov** (1–9) — objaví sa toľko pruhov výšky kosenia, jeden na každý prejazd.
 - Voliteľne začiarknite **Každý prejazd kosiť pod iným uhlom** pre čistejšie krížom šrafované
   dokončenie.
-- **Obvod (okraj)** riadi, kedy sa pokosí okraj: **Každý prejazd** (predvolené), **Iba prvý
+- **Obvod (okraj)** riadi, kedy sa pokosí okraj: **Každý prejazd (odporúčané)** (predvolené), **Iba prvý
   prejazd** alebo **Iba posledný prejazd**.
 - Každý prejazd môže niesť aj vlastný **rozostup dráh**, **rýchlosť kosenia**, **rýchlosť nožov**
   a **vzor** — nielen výšku. Každý prejazd sa nastaví na kosačke a potvrdí sa pred začiatkom

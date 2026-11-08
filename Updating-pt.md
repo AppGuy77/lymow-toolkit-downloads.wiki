@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Updating) · [🇳🇱 Nederlands](Updating-nl) · [🇩🇪 Deutsch](Updating-de) · [🇫🇷 Français](Updating-fr) · [🇪🇸 Español](Updating-es) · [🇩🇰 Dansk](Updating-da) · [🇫🇮 Suomi](Updating-fi) · [🇸🇪 Svenska](Updating-sv) · [🇨🇿 Čeština](Updating-cs) · [🇸🇰 Slovenčina](Updating-sk) · [🇭🇺 Magyar](Updating-hu) · [🇪🇪 Eesti](Updating-et) · [🇱🇻 Latviešu](Updating-lv) · [🇱🇹 Lietuvių](Updating-lt) · [🇮🇹 Italiano](Updating-it) · **🇵🇹 Português**
+🌐 [🇬🇧 English](Updating) · [🇳🇱 Nederlands](Updating-nl) · [🇩🇪 Deutsch](Updating-de) · [🇫🇷 Français](Updating-fr) · [🇪🇸 Español](Updating-es) · [🇩🇰 Dansk](Updating-da) · [🇫🇮 Suomi](Updating-fi) · [🇸🇪 Svenska](Updating-sv) · [🇨🇿 Čeština](Updating-cs) · [🇸🇰 Slovenčina](Updating-sk) · [🇭🇺 Magyar](Updating-hu) · [🇪🇪 Eesti](Updating-et) · [🇱🇻 Latviešu](Updating-lv) · [🇱🇹 Lietuvių](Updating-lt) · [🇮🇹 Italiano](Updating-it) · **🇵🇹 Português** · [🇨🇳 简体中文](Updating-zh) · [🇵🇱 Polski](Updating-pl) · [🇭🇷 Hrvatski](Updating-hr) · [🇸🇮 Slovenščina](Updating-sl) · [🇳🇴 Norsk bokmål](Updating-nb) · [🇲🇾 Bahasa Melayu](Updating-ms) · [🇮🇳 தமிழ்](Updating-ta)
 
 # Atualizar
 
@@ -22,7 +22,7 @@ Os seus dados são mantidos em qualquer dos casos.
 
 ## O aviso de atualização
 
-Um **⚠️** a piscar aparece ao lado do **📖** no cabeçalho quando há uma versão nova disponível.
+Um **⚠️** a piscar aparece no cabeçalho, a seguir a **☕ Doar**, quando há uma versão nova disponível.
 Clique nele para ver o que mudou e depois em **Atualizar agora** (Windows, macOS, Linux).
 
 Aparece mesmo quando o robô está offline ou não há nenhum robô ligado *(v2.8.4)*: o Toolkit verifica quando a página abre,
@@ -44,8 +44,8 @@ A partir da **v2.7.1** as Atualizações têm **um separador próprio**, ao lado
 
 | Definição | O que faz |
 |---|---|
-| **Procurar atualizações** | Verifica já, em vez de esperar pela próxima verificação agendada |
-| **Frequência** | Horas, dias, semanalmente, mensalmente — ou nunca |
+| **Procurar atualizações** (lista pendente) | Com que frequência procurar: a cada 4 ou 12 horas, diariamente, semanalmente, mensalmente — ou nunca |
+| **Procurar atualizações** (botão) | Verifica já, em vez de esperar pela próxima verificação agendada |
 | **Instalar atualizações automaticamente** | Instala à hora que escolher. **A v2.8.1 liga-o uma vez em todas as instalações**, com um aviso — desligue-o aqui e fica desligado |
 | **Instalar às** | A hora do dia para as instalações automáticas — escolha uma em que o robô esteja normalmente acoplado |
 | **Versão a reverter** | Voltar a uma versão anterior |
@@ -77,8 +77,8 @@ Use **Atualizar agora**, ou descarregue o **`.msi`** mais recente e execute-o. I
 cima — qualquer versão sobre qualquer outra — e limpa tudo depois. O serviço reinicia sozinho
 e o ícone da bandeja volta a aparecer.
 
-Vem de uma instalação antiga por **`.exe`**? Desinstale-a primeiro em Definições → Aplicações e depois instale
-o `.msi`.
+Vem de uma instalação **`.exe`** antiga? Use **Atualizar agora** ou execute o `.msi` — ele assume o mesmo serviço e a mesma
+pasta de instalação e remove a entrada `.exe` antiga de Adicionar/Remover programas. Não é preciso desinstalar primeiro.
 
 **Espaço em disco.** Até à v1.46.1, todas as máquinas que alguma vez tinham atualizado guardavam o último instalador usado —
 cerca de **143 MB**, com o registo de instalação — e nada o removia. A partir da v1.46.2, ambos são
@@ -141,12 +141,12 @@ services:
 Depois, `docker compose pull && docker compose up -d`. A partir daí, as atualizações são uma transferência.
 A sua pasta `./data` — início de sessão, definições, cópias de segurança do mapa — fica intacta.
 
-**Para atualizar automaticamente**, execute o [Watchtower](https://containrrr.dev/watchtower/) ao lado dele:
+**Para atualizar automaticamente**, execute o [Watchtower](https://hub.docker.com/r/nickfedor/watchtower) (o fork mantido que o separador Atualizações usa) ao lado dele:
 
 ```bash
 docker run -d --name watchtower --restart unless-stopped \
   -v /var/run/docker.sock:/var/run/docker.sock \
-  containrrr/watchtower --cleanup lymow-toolkit
+  nickfedor/watchtower --cleanup lymow-toolkit
 ```
 
 A sua pasta `./data` não é tocada por nada disto.

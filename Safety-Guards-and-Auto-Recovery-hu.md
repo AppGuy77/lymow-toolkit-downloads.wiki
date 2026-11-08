@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Safety-Guards-and-Auto-Recovery) · [🇳🇱 Nederlands](Safety-Guards-and-Auto-Recovery-nl) · [🇩🇪 Deutsch](Safety-Guards-and-Auto-Recovery-de) · [🇫🇷 Français](Safety-Guards-and-Auto-Recovery-fr) · [🇪🇸 Español](Safety-Guards-and-Auto-Recovery-es) · [🇩🇰 Dansk](Safety-Guards-and-Auto-Recovery-da) · [🇫🇮 Suomi](Safety-Guards-and-Auto-Recovery-fi) · [🇸🇪 Svenska](Safety-Guards-and-Auto-Recovery-sv) · [🇨🇿 Čeština](Safety-Guards-and-Auto-Recovery-cs) · [🇸🇰 Slovenčina](Safety-Guards-and-Auto-Recovery-sk) · **🇭🇺 Magyar** · [🇪🇪 Eesti](Safety-Guards-and-Auto-Recovery-et) · [🇱🇻 Latviešu](Safety-Guards-and-Auto-Recovery-lv) · [🇱🇹 Lietuvių](Safety-Guards-and-Auto-Recovery-lt) · [🇮🇹 Italiano](Safety-Guards-and-Auto-Recovery-it) · [🇵🇹 Português](Safety-Guards-and-Auto-Recovery-pt)
+🌐 [🇬🇧 English](Safety-Guards-and-Auto-Recovery) · [🇳🇱 Nederlands](Safety-Guards-and-Auto-Recovery-nl) · [🇩🇪 Deutsch](Safety-Guards-and-Auto-Recovery-de) · [🇫🇷 Français](Safety-Guards-and-Auto-Recovery-fr) · [🇪🇸 Español](Safety-Guards-and-Auto-Recovery-es) · [🇩🇰 Dansk](Safety-Guards-and-Auto-Recovery-da) · [🇫🇮 Suomi](Safety-Guards-and-Auto-Recovery-fi) · [🇸🇪 Svenska](Safety-Guards-and-Auto-Recovery-sv) · [🇨🇿 Čeština](Safety-Guards-and-Auto-Recovery-cs) · [🇸🇰 Slovenčina](Safety-Guards-and-Auto-Recovery-sk) · **🇭🇺 Magyar** · [🇪🇪 Eesti](Safety-Guards-and-Auto-Recovery-et) · [🇱🇻 Latviešu](Safety-Guards-and-Auto-Recovery-lv) · [🇱🇹 Lietuvių](Safety-Guards-and-Auto-Recovery-lt) · [🇮🇹 Italiano](Safety-Guards-and-Auto-Recovery-it) · [🇵🇹 Português](Safety-Guards-and-Auto-Recovery-pt) · [🇨🇳 简体中文](Safety-Guards-and-Auto-Recovery-zh) · [🇵🇱 Polski](Safety-Guards-and-Auto-Recovery-pl) · [🇭🇷 Hrvatski](Safety-Guards-and-Auto-Recovery-hr) · [🇸🇮 Slovenščina](Safety-Guards-and-Auto-Recovery-sl) · [🇳🇴 Norsk bokmål](Safety-Guards-and-Auto-Recovery-nb) · [🇲🇾 Bahasa Melayu](Safety-Guards-and-Auto-Recovery-ms) · [🇮🇳 தமிழ்](Safety-Guards-and-Auto-Recovery-ta)
 
 # Biztonsági védelmek és automatikus helyreállítás
 
@@ -27,7 +27,8 @@ beállításkészletet ad; kikapcsolva egy listából választhatja ki, mely fű
 *(v1.46)* A **Beállítások → Figyelmeztetések és hibák** alatt a fűnyíró által jelezhető hibák és figyelmeztetések
 az érintett géprész szerint vannak csoportosítva — **Kés és vágás, Hajtás és kerekek, Elakadás, csúszás és
 akadályok, Dokkolás, töltés és akkumulátor, Navigáció és útvonal, RTK és helymeghatározás, Érzékelők és kamera, Belső és
-ismeretlen leállások**, valamint egy zárolt **Biztonságkritikus (soha nem indul újra)** csoport.
+ismeretlen leállások**, **Egyéb hibák** (minden további kód, amelyet a fűnyíró jelezhet), valamint egy zárolt **Biztonságkritikus
+(soha nem indul újra)** csoport.
 Nyisson meg egy kategóriát, hogy lássa, mit jelentenek az egyes hibák, és válasszon két dolgot: újraindítsa-e miattuk a
 Toolkit a nyírást, és **hányszor**.
 
@@ -40,10 +41,13 @@ nélkül viselkedik.
 
 ### Alapból bekapcsolva
 
-Minden hiba, amelyet a Toolkit meg tud nevezni, alapból újraindul — kapcsolja **ki** azokat, amelyeket inkább maga
-néz meg. Hat sor **kikapcsolva** indul: **Leállt, hibakód nélkül**, **A Toolkit által nem
-ismert kód** *(v2.8.0)*, **Késmotor túláram (#78)**, **Az inicializálás többször sikertelen (#85)**, **Kés
-elakadt sűrű fűben (#89)** és **Késmotor túlmelegedés (#90)**.
+A legtöbb hiba alapból újraindul — kapcsolja **ki** azokat, amelyeket inkább maga
+néz meg. Ezek **kikapcsolva** indulnak: **Leállt, hibakód nélkül**, **A Toolkit által nem
+ismert kód** *(v2.8.0)*, **Késmotor túláram (E#78)**, **Az inicializálás többször sikertelen (E#85)**, **Kés
+elakadt sűrű fűben (E#89)**, **Késmotor túlmelegedés (E#90)**, valamint azok a kódok, amelyeket a Toolkit a v2.8.6-ban nevezett meg először — akkumulátor-, frissítési, WiFi-,
+Bluetooth-, térkép-, átjáró- és érzékelőhibák az **Egyéb hibák** alatt —, amelyek továbbra is ismeretlen kódként viselkednek
+(tehát csak akkor indulnak újra, ha **A Toolkit által nem ismert kód** sort bekapcsolta). Minden sor
+mutatja, hogy be van-e kapcsolva.
 
 **A Toolkit által nem ismert kód** minden olyan hibakódra vonatkozik, amelynek nincs neve. Senki sem tudja megmondani, hogy
 biztonságos-e egy ilyen kód után újraindítani — kettőről kiderült, hogy „térképen kívül” jelent, és az újraindítások újra meg újra
@@ -86,17 +90,17 @@ Ezeknek korábban saját mezőjük volt, most az adott hiba saját sorában lév
 
 | Régen | Most |
 |---|---|
-| Késfigyelmeztetések bevonása a figyelésbe | A **Kés és nyírás** alatti W#11 / W#12 / W#13 / W#32 sorok |
-| Lökhárító-beszorulás automatikus törlése (E44) + Max. E44 törlési kísérlet | A **Lökhárító beszorult (#44)** sor az Akadályok és lökhárító alatt |
+| Késfigyelmeztetések bevonása a figyelésbe | A **Kés és vágás** alatti W#11 / W#12 / W#13 / W#32 sorok |
+| Lökhárító-beszorulás automatikus törlése (E44) + Max. E44 törlési kísérlet | A **Lökhárító beszorult (E#44)** sor az Akadályok és lökhárító alatt |
 | Max. újraindítási kísérlet (egy közös korlát mindenre) | Minden hiba saját száma |
-| Alacsony akkumulátornál (#31) vissza a töltőállomásra | Az **Akkumulátor lemerülőben (#31)** sor — tölteni tér vissza, így nincs újrapróbálkozás-száma |
+| Alacsony töltöttségnél (#31) vissza a töltőállomásra | Az **Alacsony töltöttség (E#31)** sor — tölteni tér vissza, így nincs újrapróbálkozás-száma |
 
-A **Motor túlmelegedés (#2)** és a **Kés túlmelegedés (W#11)** a v1.46 előtt bármi máshoz hasonlóan
-újrapróbálkozott, most viszont Önre várnak, hacsak be nem kapcsolja őket.
+A **Motor túlmelegedés (E#2)** és a **Késmotor túlmelegedés (W#11)** a v1.46-tól Önre várt; a v1.55.0 óta
+a többi megnevezett hibához hasonlóan alapból újraindulnak — kapcsolja ki a soraikat, ha inkább maga ellenőrzi őket.
 
 ### RTK-hiba helyreállítása
 
-A firmware saját RTK- és helymeghatározási **hibái** mostantól közönséges sorok a hibalistában, az **RTK és helymeghatározás** alatt, és újraindulnak, hacsak ki nem zárja őket — a Térkép lapon már nincs külön kapcsoló. Ami különleges bennük, az változatlan: a rossz fix egy **állapot, nem esemény**, ezért egyet törölni, amíg a fix még rossz, csak újra kiváltja. A Toolkit ezért minden próbálkozás előtt megvárja, amíg a fix visszatér és **marad**, és egy visszatartott próbálkozás nem kerül semmibe. Ez más, mint az alábbi pontossági és kapcsolat-őrök — azok a mért minőséget figyelik, és megvárják, amíg **helyreáll**, számolás nélkül.
+A firmware saját RTK- és helymeghatározási **hibái** mostantól közönséges sorok a hibalistában, az **RTK és helymeghatározás** alatt, és újraindulnak, hacsak ki nem zárja őket — a Térkép lapon már nincs külön kapcsoló *(v1.55.0)*. Ami különleges bennük, az változatlan: a rossz fix egy **állapot, nem esemény**, ezért egyet törölni, amíg a fix még rossz, csak újra kiváltja. A Toolkit ezért minden próbálkozás előtt megvárja, amíg a fix visszatér és **marad**, és egy visszatartott próbálkozás nem kerül semmibe. Ez más, mint az alábbi pontossági és kapcsolat-őrök — azok a mért minőséget figyelik, és megvárják, amíg **helyreáll**, számolás nélkül.
 
 ## 🛟 Vágóegység emelése kiszabaduláshoz
 
@@ -130,10 +134,11 @@ fűnyírót, és a fentiekkel azonos beállítások szerint áll helyre.
 
 Ez az, ami megóvja a késmotort attól, hogy nedves, sűrű fűben agyonhevítse magát.
 
-## Lökhárító-beszorulás (44-es hiba / „E44”)
+## Lökhárító beszorult (E#44)
 
-A leggyakoribb **téves riasztás** ezeken a gépeken. Ha engedélyezve van, a Toolkit **törli és folytatja**, néhány
-másodpercenként újrapróbálva — Ön állítja be, hányszor, vagy korlátlanul.
+A leggyakoribb **téves riasztás** ezeken a gépeken. A sora a **Lökhárító beszorult (E#44)** az **Elakadás,
+csúszás és akadályok → Akadályok és lökhárító** alatt, alapból bekapcsolva: a Toolkit **törli és folytatja**, legfeljebb az adott
+sor kísérletszámáig (1–100; üresen az általános **Kísérletek** érték érvényes).
 
 A v1.45.0 óta előbb kivárja a **Várakozás újraindítás előtt (másodperc)** időt, mint minden más hiba. Korábban
 azonnal törölt, bármit is állított be ott, amitől a beállítás hibásnak tűnt.
@@ -157,9 +162,9 @@ amit a fűnyíró jelent.
 
 A védelem önállóan működik: a Beállításokban semminek nem kell bekapcsolva lennie. Ön választja ki a kiváltó okokat:
 
-- egy **„rosszabb mint” pontosság** csúszka
-- **szünet Float** fixnél (a fűnyíró Float mérése, nagyjából 40 cm)
-- **szünet Nincs fix esetén** (egyáltalán nincs műholdas fix, vagy csak egyszerű, méterpontos GPS). Két mérésből ítélve: a fűnyíró helymeghatározási jelzőjéből és az RTK-vevő saját állapotából, amelyet az őr néhány másodpercenként lekérdez — a vevő friss Fix vagy Float mérése fixnek számít, mert a jelző önmagában minden dokkolóból való indulás után 5–30 másodpercig Csak GPS-t mutat, miközben a vevő centiméteres pontossággal Fix marad (v2.2.2)
+- egy **Szünet, ha a pontosság rosszabb, mint** csúszka
+- **Szünet float fix esetén is** (a fűnyíró Float mérése, nagyjából 40 cm)
+- **Szünet akkor is, ha nincs fix** (egyáltalán nincs műholdas fix, vagy csak egyszerű, méterpontos GPS). Két mérésből ítélve: a fűnyíró helymeghatározási jelzőjéből és az RTK-vevő saját állapotából, amelyet az őr néhány másodpercenként lekérdez — a vevő friss Fix vagy Float mérése fixnek számít, mert a jelző önmagában minden dokkolóból való indulás után 5–30 másodpercig Csak GPS-t mutat, miközben a vevő centiméteres pontossággal Fix marad (v2.2.2)
 
 A két kiegészítő szabály szürke, amíg maga a védelem nincs bekapcsolva — egy beállítás soha nem kapcsolható be a
 szükséges kapcsoló nélkül, és a szürke beállításra koppintva megjelenik, melyik kapcsoló kell hozzá. Az ablak élőben
@@ -190,12 +195,11 @@ probléma, mint egy gyenge műholdas fix, ezért külön védelem foglalkozik ve
 - Szándékosan **nem dokkol automatikusan**, mert a dokkoláshoz szintén kell a kapcsolat.
 - Választható: *akkor is szüneteltet, ha a kapcsolat csak gyenge*, nem csak teljesen megszakadt.
 - **Zónánként és átjárónként:** a LoRa holtpontok a terepet követik, és sokban közülük a fűnyíró a kamerája
-  alapján rendben követi az útját — így minden zóna vagy átjáró beállítható úgy, hogy **a szokásos módon
-  szüneteljen**, **csak teljes megszakadáskor** (a gyenge kapcsolatot ott figyelmen kívül hagyva), vagy **itt soha
-  ne szüneteljen**. Ahol átfedik egymást, a legszigorúbb érvényesül, és egy zónánkénti beállítás mindig csak
+  alapján rendben követi az útját — így minden zóna vagy átjáró megtarthatja a globális beállítást (nincs felülírás, ez az alapértelmezett), vagy
+  beállítható **Csak teljes kiesésnél (a gyengét figyelmen kívül hagyja)** vagy **Itt soha ne szüneteljen** értékre. Ahol átfedik egymást, a legszigorúbb érvényesül, és egy zónánkénti beállítás mindig csak
   lazább lehet a globálisnál.
 - **Kihagyás a töltőállomás közelében:** egy garázsban vagy pajtában lévő töltőállomás állandó holtpont;
-  megadhatja a védelemnek, hogy egy adott távolságon belül hagyja békén a fűnyírót, így nem reked meg az egyetlen
+  megadhatja a védelemnek, hogy egy adott távolságon belül (legfeljebb 15 m) hagyja békén a fűnyírót, így nem reked meg az egyetlen
   olyan helyen, ahonnan ki kell tudnia hajtani.
 
 Mindkettő a térkép 📡 **Kapcsolati hőtérkép ⚙️** részében állítható — lásd:
@@ -205,9 +209,9 @@ Futtathatja a pontosságvédelem mellett, önmagában, vagy egyiket sem — egy�
 összetűzésbe azon, mikor folytassanak. Minden szünet és folytatás naplózásra kerül a helyszínnel és a kapcsolati
 értékekkel együtt.
 
-## Alacsony akkumulátor (#31) → vissza a töltőállomásra
+## Alacsony töltöttség (#31) → vissza a töltőállomásra
 
-Az alacsony akkumulátor hiba **tölteni, majd automatikusan folytatni** küldi a fűnyírót, ahelyett hogy valahol az
+Az alacsony töltöttség miatti hiba **tölteni, majd automatikusan folytatni** küldi a fűnyírót, ahelyett hogy valahol az
 udvaron hagyná megrekedni.
 
 ---
@@ -216,7 +220,7 @@ udvaron hagyná megrekedni.
 
 A fűnyírónak van egy **saját** beállítása, amely hazaküldi abban a pillanatban, amint bármilyen hibába ütközik.
 Ez ugyanaz a beállítás, mint a hivatalos Lymow-alkalmazásban, és a Toolkit mostantól megjeleníti és beállítja
-(**Beállítások → Biztonság**), így a kettő soha nem mondhat ellent egymásnak.
+(**Beállítások → Figyelmeztetések és hibák**), így a kettő soha nem mondhat ellent egymásnak.
 
 **Felülírja az automatikus folytatást, és mindig ez győz.** A fűnyíró egy hibától számított másodperceken belül
 cselekszik, míg az automatikus folytatás szándékosan vár (alapból 15 másodpercet) a törlés és a folytatás előtt.
@@ -236,7 +240,7 @@ Akárhogy is, a Toolkit rögzíti az átadást az eseménynaplóban.
 **Hogy ezután visszaküldi-e a fűnyírót, az az Ön döntése, nem a Toolkité.** A v1.46.2-től egy befejezetlen nyírás
 csak akkor folytatódik töltés után, ha a **Töltés és folytatás** be van kapcsolva
 (**Beállítások → Töltés és folytatás**, a fűnyírón tárolva) — az **Ön** „Folytatás, ha feltöltve eddig:”
-szintjén indul ki, és a v2.7.4-től csak a fűnyíró Kezdési és Befejezési ideje között, ahogy maga a fűnyíró is.
+szintjén indul ki, és bekapcsolt **Ne zavarjanak** mellett csak a fűnyíró Kezdési és Befejezési ideje között, ahogy maga a fűnyíró is.
 Ha ez a beállítás ki van kapcsolva, a nyírás parkolva marad, amíg saját maga nem folytatja.
 
 **A dokkolás utasítás.** Ha a Dokkolás gombbal hazaküldi a fűnyírót, otthon marad akkor is, ha a Töltés és
@@ -246,7 +250,7 @@ ki újra. Ha egy másik Toolkit vagy alkalmazás továbbra is ugyanazt a Lymow-f
 magától, amíg ez véget nem ér (egy sáv jelzi ezt). A v1.46.2 előtt a Toolkit magától kihozhatta, amint feltöltött — akkor is,
 ha Ön szándékosan dokkolta, hogy kimentse az esőből.
 
-## 📡 Gyenge RTK-jel (#15)
+## 📡 Gyenge RTK-jel (E#15)
 
 A gyenge RTK-jel **állapot, nem egyszeri esemény**. Ha úgy törli a hibát, hogy a jel még gyenge, az egyszerűen
 újra kiváltja, ezért a v1.46.2-től a helyreállítás **megvárja, hogy a fix visszatérjen és tartósan visszatérjen**,
@@ -254,8 +258,8 @@ mielőtt törölne. A várakozás közben visszatartott próbálkozások **nem s
 korlátba**, így egy fűnyíró, amely néhány percre elveszíti a fixét egy fa alatt, nem esik ki három próbálkozás
 után.
 
-A kapcsolója és az újrapróbálkozás-száma a többi RTK-vezérlővel együtt található, a Térkép **Pontossági
-hőtérkép** részében — nem a Figyelmeztetések és hibák listában.
+A v1.55.0 óta a kapcsolója és az újrapróbálkozás-száma egy közönséges sor, a **Gyenge RTK-jel (E#15)**, az **RTK és
+helymeghatározás** alatt a **Beállítások → Figyelmeztetések és hibák** részben.
 
 ## 🚫 Nem a Toolkit által indított nyírások megszakítása *(v2.8.1)*
 
@@ -298,12 +302,12 @@ A napló **⬇️ Letöltés (.txt)** gombjával készült fájlt csatolja a hib
 
 | Védelem | Javasolt |
 |---|---|
-| Lökhárító-beszorulás (E44) automatikus törlése | **Be** — szinte mindig téves riasztás |
+| **Lökhárító beszorult (E#44)** sor | **Be** (az alapértelmezett) — szinte mindig téves riasztás |
 | Hiba-újraindítások | Most már minden alapból újraindul — kapcsolja **ki** azokat a hibákat, amelyeket inkább maga néz meg, és tartsa a globális **Próbálkozásokat** mérsékelten (néhány, nem tucatnyi) |
-| Késellenállás | **Be** |
+| Késellenállás (**A fűnyíró leállítása, ha nyírás közben hiba jelenik meg** / **…ha ellenállásba ütközik**) | **Be** |
 | RTK pontosságvédelem | **Be**, globálisan laza, szigorú az utak vagy leszakadások melletti zónákban |
 | RTK kapcsolatvédelem | **Be**, ha a fűnyíró valaha nyírás közben offline-ba került — majd mentesítse a Kapcsolati hőtérképen megerősített konkrét holtpontokat |
-| Alacsony akkumulátor → töltőállomás | **Be** |
+| **Alacsony töltöttség (E#31)** sor — vissza a töltőállomásra | **Be** |
 | Vágóegység emelése kiszabaduláshoz | **Be**, ha magas vagy egyenetlen füvön nyír — 2 kísérlet, 90 s visszaállítás |
 
 Kezdje óvatosan, majd egy hét után nézze meg az **Eseménynaplót**. Ha egy védelem folyamatosan szüneteltet, nem a

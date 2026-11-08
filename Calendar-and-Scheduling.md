@@ -1,4 +1,4 @@
-🌐 **🇬🇧 English** · [🇳🇱 Nederlands](Calendar-and-Scheduling-nl) · [🇩🇪 Deutsch](Calendar-and-Scheduling-de) · [🇫🇷 Français](Calendar-and-Scheduling-fr) · [🇪🇸 Español](Calendar-and-Scheduling-es) · [🇩🇰 Dansk](Calendar-and-Scheduling-da) · [🇫🇮 Suomi](Calendar-and-Scheduling-fi) · [🇸🇪 Svenska](Calendar-and-Scheduling-sv) · [🇨🇿 Čeština](Calendar-and-Scheduling-cs) · [🇸🇰 Slovenčina](Calendar-and-Scheduling-sk) · [🇭🇺 Magyar](Calendar-and-Scheduling-hu) · [🇪🇪 Eesti](Calendar-and-Scheduling-et) · [🇱🇻 Latviešu](Calendar-and-Scheduling-lv) · [🇱🇹 Lietuvių](Calendar-and-Scheduling-lt) · [🇮🇹 Italiano](Calendar-and-Scheduling-it) · [🇵🇹 Português](Calendar-and-Scheduling-pt)
+🌐 **🇬🇧 English** · [🇳🇱 Nederlands](Calendar-and-Scheduling-nl) · [🇩🇪 Deutsch](Calendar-and-Scheduling-de) · [🇫🇷 Français](Calendar-and-Scheduling-fr) · [🇪🇸 Español](Calendar-and-Scheduling-es) · [🇩🇰 Dansk](Calendar-and-Scheduling-da) · [🇫🇮 Suomi](Calendar-and-Scheduling-fi) · [🇸🇪 Svenska](Calendar-and-Scheduling-sv) · [🇨🇿 Čeština](Calendar-and-Scheduling-cs) · [🇸🇰 Slovenčina](Calendar-and-Scheduling-sk) · [🇭🇺 Magyar](Calendar-and-Scheduling-hu) · [🇪🇪 Eesti](Calendar-and-Scheduling-et) · [🇱🇻 Latviešu](Calendar-and-Scheduling-lv) · [🇱🇹 Lietuvių](Calendar-and-Scheduling-lt) · [🇮🇹 Italiano](Calendar-and-Scheduling-it) · [🇵🇹 Português](Calendar-and-Scheduling-pt) · [🇨🇳 简体中文](Calendar-and-Scheduling-zh) · [🇵🇱 Polski](Calendar-and-Scheduling-pl) · [🇭🇷 Hrvatski](Calendar-and-Scheduling-hr) · [🇸🇮 Slovenščina](Calendar-and-Scheduling-sl) · [🇳🇴 Norsk bokmål](Calendar-and-Scheduling-nb) · [🇲🇾 Bahasa Melayu](Calendar-and-Scheduling-ms) · [🇮🇳 தமிழ்](Calendar-and-Scheduling-ta)
 
 # 🗓️ Calendar and Scheduling
 
@@ -66,8 +66,8 @@ Your on/off choice is remembered and re-checked every time you connect or switch
 Start from **Schedule a mow** on either the Overview or Calendar tab.
 
 **When it starts** *(v2.9.2)*: a scheduled mow waits until the battery reaches the **Recharge & Resume** resume level
-(**80%** when Recharge & Resume is off) and, with Recharge & Resume on, starts only inside its **Start Time – End Time**
-hours. If those run out for the day, the mow is **skipped** and you are told (event log and phone notification). A
+(**80%** when Auto Recharge & Resume is off) and, with **Do Not Disturb** on, starts only inside its **Start Time – End Time**
+hours — whether Auto Recharge & Resume is on or off *(v2.12)*. With Do Not Disturb off it may start at any hour. If those run out for the day, the mow is **skipped** and you are told (event log and phone notification). A
 start the mower doesn't act on is tried again.
 
 **Zone order** *(v2.9.2)*: **Pick zones…** lists your zones in the **Mow order** you tick them; drag one to move it.
@@ -75,7 +75,7 @@ Zones on other saved maps mow map by map, in the order each map first appears.
 
 ### Repeat rules
 
-- **Once**, **weekly**, or **even/odd days**.
+- **Once (a date)**, **Weekly (days)**, or **Even days** / **Odd days**.
 - **Multiple mows on the same day**, which run **one after another** — the next starts when
   the previous one finishes. (A mow's length isn't knowable in advance, so chaining is the
   only way to do this correctly.)
@@ -133,7 +133,7 @@ opens the scheduler **pre-filled** with that mow's zones and settings.
    own section since v1.45.0, and worth checking first. That zone also decides **which day** each
    mow is filed under on this calendar; before v1.45.0 it used the browser's zone, so a
    late-evening mow could appear on the wrong day.
-3. **The mower couldn't start** — docked with a fault, low battery, or "mow in rain" turned
+3. **The mower couldn't start** — docked with a fault, low battery, or "Mow in rain" turned
    off during rain. Check the **Event log** in **[Advanced Data](Advanced-Data-Tab)**.
 4. **A previous same-day task hadn't finished** — chained tasks wait for the one before.
 5. **Connection contention** — if the official app or a second toolkit install was holding

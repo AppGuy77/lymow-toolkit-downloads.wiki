@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Home) · [🇳🇱 Nederlands](Home-nl) · [🇩🇪 Deutsch](Home-de) · [🇫🇷 Français](Home-fr) · **🇪🇸 Español** · [🇩🇰 Dansk](Home-da) · [🇫🇮 Suomi](Home-fi) · [🇸🇪 Svenska](Home-sv) · [🇨🇿 Čeština](Home-cs) · [🇸🇰 Slovenčina](Home-sk) · [🇭🇺 Magyar](Home-hu) · [🇪🇪 Eesti](Home-et) · [🇱🇻 Latviešu](Home-lv) · [🇱🇹 Lietuvių](Home-lt) · [🇮🇹 Italiano](Home-it) · [🇵🇹 Português](Home-pt)
+🌐 [🇬🇧 English](Home) · [🇳🇱 Nederlands](Home-nl) · [🇩🇪 Deutsch](Home-de) · [🇫🇷 Français](Home-fr) · **🇪🇸 Español** · [🇩🇰 Dansk](Home-da) · [🇫🇮 Suomi](Home-fi) · [🇸🇪 Svenska](Home-sv) · [🇨🇿 Čeština](Home-cs) · [🇸🇰 Slovenčina](Home-sk) · [🇭🇺 Magyar](Home-hu) · [🇪🇪 Eesti](Home-et) · [🇱🇻 Latviešu](Home-lv) · [🇱🇹 Lietuvių](Home-lt) · [🇮🇹 Italiano](Home-it) · [🇵🇹 Português](Home-pt) · [🇨🇳 简体中文](Home-zh) · [🇵🇱 Polski](Home-pl) · [🇭🇷 Hrvatski](Home-hr) · [🇸🇮 Slovenščina](Home-sl) · [🇳🇴 Norsk bokmål](Home-nb) · [🇲🇾 Bahasa Melayu](Home-ms) · [🇮🇳 தமிழ்](Home-ta)
 
 # Wiki del Lymow Toolkit
 
@@ -54,19 +54,20 @@ También: **[Actualizar](Updating-es)** · **[Desinstalar](Uninstalling-es)**
 
 ## Modo flota (v2)
 
-Manejar dos o más cortacéspedes como uno solo: **[Modo flota](Fleet-Mode-es)** — ubicaciones, el mapa de flota, controles de flota, pestañas por cortacésped, el calendario de flota, la cuadrícula de cámaras y la difusión de ajustes.
+Manejar dos o más robots como uno solo: **[Modo flota](Fleet-Mode-es)** — ubicaciones, el mapa de flota, controles de flota, pestañas por robot, el calendario de flota, la cuadrícula de cámaras y la difusión de ajustes.
 
-## Cómo usarlo — las cinco pestañas
+## Cómo usarlo — las seis pestañas
 
-El panel tiene cinco pestañas. Cada una tiene su propia página aquí:
+El panel tiene seis pestañas. Cada una tiene su propia página aquí:
 
 | Pestaña | Qué contiene |
 |---|---|
 | 📊 **[Resumen](Overview-Tab-es)** | Estado en directo, el mapa, las capas y los controles Cortar / Pausar / Volver a la base |
-| 📷 **[Control remoto](Remote-Tab-es)** | Cámara en directo, condúcelo tú mismo, giro de las cuchillas, LED, 4G activado/desactivado |
+| 📷 **[Control remoto](Remote-Tab-es)** | Cámara en directo, condúcelo tú mismo, giro de las cuchillas, luz, enlace de cámara WiFi / 4G, Editar mapa |
 | 🗓️ **[Calendario y programación](Calendar-and-Scheduling-es)** | Calendario del historial de cortes, frescura y el programador |
 | 📜 **[Datos avanzados](Advanced-Data-Tab-es)** | Registro de eventos, diagnóstico, registros RTK, exportaciones |
 | ⚙️ **[Ajustes](Settings-Tab-es)** | Protecciones de seguridad, copias de seguridad del mapa, cuenta, luces nocturnas, **zona horaria**, unidades, acceso remoto |
+| ⬆️ **[Actualizaciones](Updating-es)** | Buscar actualizaciones, actualizaciones automáticas, volver atrás |
 
 ## Para profundizar
 
@@ -85,7 +86,7 @@ El panel tiene cinco pestañas. Cada una tiene su propia página aquí:
 
 Todos los términos de la aplicación están definidos **dentro de la propia aplicación** — toca **📖** junto a la versión. Está agrupado por
 pestaña, permite buscar, desarrolla todas las abreviaturas, explica qué hace cada opción de cada ajuste y cubre
-los 113 códigos de error y aviso del robot. Se abre en la pestaña que estés viendo en ese momento.
+los 152 códigos de error y aviso del robot. Se abre en la pestaña que estés viendo en ese momento.
 
 ## Cuando algo va mal
 
@@ -115,5 +116,4 @@ es mejor enviarlos como [incidencias](https://github.com/AppGuy77/lymow-toolkit-
 ## Agradecimientos
 
 **[d3dfantasy99/Lymow-HA](https://github.com/d3dfantasy99/Lymow-HA)** — la integración de Home Assistant
-para el Lymow One y la referencia autorizada del protocolo del dispositivo sobre la que se construye este
-proyecto. Muchísimas gracias a ese proyecto y a sus autores.
+para el Lymow One, que ayudó a poner en marcha este proyecto. Muchísimas gracias a ese proyecto y a sus autores.

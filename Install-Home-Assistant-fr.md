@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Install-Home-Assistant) · [🇳🇱 Nederlands](Install-Home-Assistant-nl) · [🇩🇪 Deutsch](Install-Home-Assistant-de) · **🇫🇷 Français** · [🇪🇸 Español](Install-Home-Assistant-es) · [🇩🇰 Dansk](Install-Home-Assistant-da) · [🇫🇮 Suomi](Install-Home-Assistant-fi) · [🇸🇪 Svenska](Install-Home-Assistant-sv) · [🇨🇿 Čeština](Install-Home-Assistant-cs) · [🇸🇰 Slovenčina](Install-Home-Assistant-sk) · [🇭🇺 Magyar](Install-Home-Assistant-hu) · [🇪🇪 Eesti](Install-Home-Assistant-et) · [🇱🇻 Latviešu](Install-Home-Assistant-lv) · [🇱🇹 Lietuvių](Install-Home-Assistant-lt) · [🇮🇹 Italiano](Install-Home-Assistant-it) · [🇵🇹 Português](Install-Home-Assistant-pt)
+🌐 [🇬🇧 English](Install-Home-Assistant) · [🇳🇱 Nederlands](Install-Home-Assistant-nl) · [🇩🇪 Deutsch](Install-Home-Assistant-de) · **🇫🇷 Français** · [🇪🇸 Español](Install-Home-Assistant-es) · [🇩🇰 Dansk](Install-Home-Assistant-da) · [🇫🇮 Suomi](Install-Home-Assistant-fi) · [🇸🇪 Svenska](Install-Home-Assistant-sv) · [🇨🇿 Čeština](Install-Home-Assistant-cs) · [🇸🇰 Slovenčina](Install-Home-Assistant-sk) · [🇭🇺 Magyar](Install-Home-Assistant-hu) · [🇪🇪 Eesti](Install-Home-Assistant-et) · [🇱🇻 Latviešu](Install-Home-Assistant-lv) · [🇱🇹 Lietuvių](Install-Home-Assistant-lt) · [🇮🇹 Italiano](Install-Home-Assistant-it) · [🇵🇹 Português](Install-Home-Assistant-pt) · [🇨🇳 简体中文](Install-Home-Assistant-zh) · [🇵🇱 Polski](Install-Home-Assistant-pl) · [🇭🇷 Hrvatski](Install-Home-Assistant-hr) · [🇸🇮 Slovenščina](Install-Home-Assistant-sl) · [🇳🇴 Norsk bokmål](Install-Home-Assistant-nb) · [🇲🇾 Bahasa Melayu](Install-Home-Assistant-ms) · [🇮🇳 தமிழ்](Install-Home-Assistant-ta)
 
 # Installer l'application Home Assistant (module complémentaire)
 
@@ -64,8 +64,8 @@ Voyez ensuite **[Premier démarrage et connexion](First-Run-and-Sign-In-fr)**.
 > de ce navigateur.
 
 > **Première configuration après la mise à jour vers la v1.50.0** (la version qui a ajouté le panneau de la barre latérale) : si le
-> panneau ou les entités de votre tondeuse semblent incorrects juste après la mise à jour, ouvrez la configuration **Home
-> Assistant** du Toolkit, choisissez **Effacer les données**, puis à nouveau **Configurer Home Assistant** — et **répétez cela
+> panneau ou les entités de votre tondeuse semblent incorrects juste après la mise à jour, ouvrez **Réglages → Home
+> Assistant → Home Assistant et automatisations**, désactivez **Activer Home Assistant et les automatisations** en cochant **les appareils tondeuse et leurs entités** et **les tableaux de bord et la pièce Lawn**, puis réactivez-le — et **répétez cela
 > deux ou trois fois si nécessaire** jusqu'à ce que tout apparaisse correctement. C'est une stabilisation ponctuelle après le changement
 > d'ingress, pas un défaut de votre tondeuse.
 

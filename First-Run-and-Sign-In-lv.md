@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](First-Run-and-Sign-In) · [🇳🇱 Nederlands](First-Run-and-Sign-In-nl) · [🇩🇪 Deutsch](First-Run-and-Sign-In-de) · [🇫🇷 Français](First-Run-and-Sign-In-fr) · [🇪🇸 Español](First-Run-and-Sign-In-es) · [🇩🇰 Dansk](First-Run-and-Sign-In-da) · [🇫🇮 Suomi](First-Run-and-Sign-In-fi) · [🇸🇪 Svenska](First-Run-and-Sign-In-sv) · [🇨🇿 Čeština](First-Run-and-Sign-In-cs) · [🇸🇰 Slovenčina](First-Run-and-Sign-In-sk) · [🇭🇺 Magyar](First-Run-and-Sign-In-hu) · [🇪🇪 Eesti](First-Run-and-Sign-In-et) · **🇱🇻 Latviešu** · [🇱🇹 Lietuvių](First-Run-and-Sign-In-lt) · [🇮🇹 Italiano](First-Run-and-Sign-In-it) · [🇵🇹 Português](First-Run-and-Sign-In-pt)
+🌐 [🇬🇧 English](First-Run-and-Sign-In) · [🇳🇱 Nederlands](First-Run-and-Sign-In-nl) · [🇩🇪 Deutsch](First-Run-and-Sign-In-de) · [🇫🇷 Français](First-Run-and-Sign-In-fr) · [🇪🇸 Español](First-Run-and-Sign-In-es) · [🇩🇰 Dansk](First-Run-and-Sign-In-da) · [🇫🇮 Suomi](First-Run-and-Sign-In-fi) · [🇸🇪 Svenska](First-Run-and-Sign-In-sv) · [🇨🇿 Čeština](First-Run-and-Sign-In-cs) · [🇸🇰 Slovenčina](First-Run-and-Sign-In-sk) · [🇭🇺 Magyar](First-Run-and-Sign-In-hu) · [🇪🇪 Eesti](First-Run-and-Sign-In-et) · **🇱🇻 Latviešu** · [🇱🇹 Lietuvių](First-Run-and-Sign-In-lt) · [🇮🇹 Italiano](First-Run-and-Sign-In-it) · [🇵🇹 Português](First-Run-and-Sign-In-pt) · [🇨🇳 简体中文](First-Run-and-Sign-In-zh) · [🇵🇱 Polski](First-Run-and-Sign-In-pl) · [🇭🇷 Hrvatski](First-Run-and-Sign-In-hr) · [🇸🇮 Slovenščina](First-Run-and-Sign-In-sl) · [🇳🇴 Norsk bokmål](First-Run-and-Sign-In-nb) · [🇲🇾 Bahasa Melayu](First-Run-and-Sign-In-ms) · [🇮🇳 தமிழ்](First-Run-and-Sign-In-ta)
 
 # Pirmā palaišana un pierakstīšanās
 
@@ -22,7 +22,7 @@ Ir **divas atsevišķas pieteikšanās**, un to sajaukšana ir biežākais pirm�
 No tālruņa vai cita datora lietojiet `http://<tā-datora-IP>:8787`.
 
 *(v2.9)* Ja 8787 jau izmanto cita programma, Toolkit paņem nākamo brīvo portu (8788, 8789, tad 8792–8799) un
-turpmāk to patur; saīsnes, ikona sistēmas teknē, tālruņa QR kods un **Iestatījumi → Attālā piekļuve** rāda īsto
+turpmāk to patur; saīsnes, ikona sistēmas teknē, tālruņa QR kods un **Iestatījumi → Tālruņa piekļuve un paziņojumi** rāda īsto
 saiti.
 
 ## 2. solis — iestatiet informācijas paneļa paroli
@@ -52,11 +52,11 @@ piekļūt jūsu pļāvējam tikai ar jaunu paroli.
 Izvēlieties savu **reģionu** un pierakstieties. Reģionam jāsakrīt ar to, kurā tika izveidots jūsu Lymow
 konts:
 
-- **ASV**
-- **Eiropa**
-- **Sidneja**
-- **Honkonga**
-- **Singapūra**
+- **ASV austrumi (Ohaio) — Amerika**
+- **Eiropa (Īrija)**
+- **Āzija un Klusais okeāns (Sidneja)**
+- **Āzija un Klusais okeāns (Honkonga)**
+- **Āzija un Klusais okeāns (Singapūra)**
 
 > **Pļāvējs neparādās?** Deviņos gadījumos no desmit vainīgs ir nepareizs reģions. Lietojiet **Izrakstīties** →
 > **Izrakstīties šajā ierīcē** galvenē un pierakstieties vēlreiz ar citu reģionu.

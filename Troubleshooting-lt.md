@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Troubleshooting) · [🇳🇱 Nederlands](Troubleshooting-nl) · [🇩🇪 Deutsch](Troubleshooting-de) · [🇫🇷 Français](Troubleshooting-fr) · [🇪🇸 Español](Troubleshooting-es) · [🇩🇰 Dansk](Troubleshooting-da) · [🇫🇮 Suomi](Troubleshooting-fi) · [🇸🇪 Svenska](Troubleshooting-sv) · [🇨🇿 Čeština](Troubleshooting-cs) · [🇸🇰 Slovenčina](Troubleshooting-sk) · [🇭🇺 Magyar](Troubleshooting-hu) · [🇪🇪 Eesti](Troubleshooting-et) · [🇱🇻 Latviešu](Troubleshooting-lv) · **🇱🇹 Lietuvių** · [🇮🇹 Italiano](Troubleshooting-it) · [🇵🇹 Português](Troubleshooting-pt)
+🌐 [🇬🇧 English](Troubleshooting) · [🇳🇱 Nederlands](Troubleshooting-nl) · [🇩🇪 Deutsch](Troubleshooting-de) · [🇫🇷 Français](Troubleshooting-fr) · [🇪🇸 Español](Troubleshooting-es) · [🇩🇰 Dansk](Troubleshooting-da) · [🇫🇮 Suomi](Troubleshooting-fi) · [🇸🇪 Svenska](Troubleshooting-sv) · [🇨🇿 Čeština](Troubleshooting-cs) · [🇸🇰 Slovenčina](Troubleshooting-sk) · [🇭🇺 Magyar](Troubleshooting-hu) · [🇪🇪 Eesti](Troubleshooting-et) · [🇱🇻 Latviešu](Troubleshooting-lv) · **🇱🇹 Lietuvių** · [🇮🇹 Italiano](Troubleshooting-it) · [🇵🇹 Português](Troubleshooting-pt) · [🇨🇳 简体中文](Troubleshooting-zh) · [🇵🇱 Polski](Troubleshooting-pl) · [🇭🇷 Hrvatski](Troubleshooting-hr) · [🇸🇮 Slovenščina](Troubleshooting-sl) · [🇳🇴 Norsk bokmål](Troubleshooting-nb) · [🇲🇾 Bahasa Melayu](Troubleshooting-ms) · [🇮🇳 தமிழ்](Troubleshooting-ta)
 
 # Trikčių šalinimas
 
@@ -97,7 +97,7 @@ macOS/Windows Docker Desktop naudoja `docker-compose.desktop.yml`. Žr.
 
 **Mano vejapjovė nerodoma sąraše.**
 Devyniais atvejais iš dešimties kaltas **neteisingas regionas**. Antraštėje spauskite **Atsijungti** → **Atsijungti šiame įrenginyje**, tada prisijunkite
-iš naujo pasirinkę **US**, **Europa**, **Sidnėjus**, **Honkongas** arba **Singapūras** — tą, kuriame buvo sukurta jūsų Lymow
+iš naujo pasirinkę **JAV rytai (Ohajas) — Amerika**, **Europa (Airija)**, **Azija ir Ramusis vandenynas (Sidnėjus)**, **Azija ir Ramusis vandenynas (Honkongas)** arba **Azija ir Ramusis vandenynas (Singapūras)** — tą, kuriame buvo sukurta jūsų Lymow
 paskyra.
 
 **Prisijungimas su „Google“ arba Apple neužsibaigia.**
@@ -134,7 +134,7 @@ tokios kaip šviesos jungiklis, trumpą nutrūkimą pralaukia, o ne nepavyksta.
 **Sprendimas:** paleiskite **vieną** Toolkit kopiją ir uždarykite oficialią Lymow programėlę, kai jos
 aktyviai nenaudojate.
 
-Antraštė taip pat atskiria **„iš naujo jungiamasi…“** nuo sveiko, tiesiog ramaus ryšio, todėl galite
+Antraštė taip pat atskiria **„iš naujo jungiamasi prie vejapjovės…“** nuo sveiko, tiesiog ramaus ryšio, todėl galite
 skirti tikrą problemą nuo tylios pauzės.
 
 ---
@@ -180,12 +180,12 @@ the mower“ su viskuo, ką zona iš tikrųjų naudos.
    Kai taip nutinka, nei su vejapjove, nei su Toolkit nieko blogo: **4G toliau veikia**, nes
    eina per debesį, o ne per jūsų tinklą.
 
-2c. **SILPNAS Wi-Fi signalas yra kita problema.** Jei Toolkit rodo *„WiFi signalas per silpnas vaizdui“*
+2c. **SILPNAS Wi-Fi signalas yra kita problema.** Jei Toolkit rodo *„WiFi silpnas (… dBm)“*
    su rodmeniu **-75 dBm** ar mažiau, joks maršrutizatoriaus nustatymas nepadės — pačios vejapjovės
    Wi-Fi per silpnas, kad iš tos vietos perduotų vaizdo srautą. Pastatykite vejapjovę arčiau, pridėkite
    prieigos tašką / stiprintuvą prie vejos arba naudokite 4G kamerai. (Telemetrija ir komandos yra
    mažytės ir per silpną ryšį veikia dar ilgai po to, kai vaizdas nutrūksta.)
-3. **Priverstinis pasirinkimas.** Valdiklis **Kameros ryšys** (Auto / Wi-Fi / 4G) leidžia pasirinkti. Jei jūsų
+3. **Priverstinis pasirinkimas.** Valdiklis **Kameros ryšys** (Auto / WiFi / 4G) leidžia pasirinkti. Jei jūsų
    vejapjovė visada veikia tik per mobilųjį ryšį, nustatykite **4G**. Pasirinkimas galioja kiekvienai vejapjovei
    atskirai ir yra bendras Nuotolinio valdymo skirtukui, Apžvalgos kamerai ir tinkleliui, kiekviename įrenginyje,
    iš kurio prisijungiate.
@@ -193,16 +193,16 @@ the mower“ su viskuo, ką zona iš tikrųjų naudos.
    kad vejapjovė dar nepranešė savo adreso, o debesies įrašas apie ją yra kitos vejapjovės adresas — ir bando iš
    naujo savaime, kai tik vejapjovė atsako. Bendras patarimas „tas pats tinklas / multicast“ rodomas tik tada,
    kai niekas apskritai neatsakė.
-3c. **„Per Toolkit“ yra relė** (v2.1.8). Būnant ne namuose, per Home Assistant ar Nabu Casa arba kai
+3c. **„WiFi per Toolkit“ yra relė** (v2.1.8). Būnant ne namuose, per Home Assistant ar Nabu Casa arba kai
    tiesioginis ryšys neužsimezgė, Toolkit paima kameros vaizdą per jūsų namų tinklą ir perduoda jį jums.
-   Jei būsenoje rašoma *„WiFi per Toolkit atmestas: …“*, žodžiai po dvitaškio yra paties Toolkit nurodyta
-   priežastis — pavyzdžiui, kad duomenų diskas pilnas (Toolkit nurodo, kiek jame liko laisvos vietos). iPhone
+   Jei jis atmetamas, būsena rodo paties Toolkit nurodytą
+   priežastį — pavyzdžiui, kad duomenų diskas pilnas (Toolkit nurodo, kiek jame liko laisvos vietos). iPhone
    rodomas užrašas **„Palieskite, kad įjungtumėte tiesioginį vaizdą“** reiškia, kad pats telefonas užblokavo
    automatinį paleidimą (mažos galios režimas): palieskite jį. Windows kompiuteris, iPhone ar iPad paprastame `http://` puslapyje
    dekoduoja relę paties Toolkit dekoderiu puslapio viduje *(v2.9)*, per tą patį ryšį kaip ir puslapis —
    papildomo prievado atidaryti nereikia.
 4. **Per 4G ji vieną kartą pati bando iš naujo**, o tada aiškiai pasako, kad nepavyko paleisti, užuot
-   sukusis be galo. Srautas, nutrūkęs transliacijos metu, praneša **„connection lost“**.
+   sukusis be galo. Srautas, nutrūkęs transliacijos metu, praneša **„Ryšys dingo · laukiama…“**.
 5. **macOS ir Linux sistemose iki v1.44.0 Wi-Fi kamera apskritai neveikė.** Reikalingas komponentas
    (ffmpeg) nebuvo įdiegtas, todėl kiekvieną seansą tyliai persijungdavo į **4G — mobiliuosius duomenis**.
    Atnaujinimas tai pataiso — o nuo v1.50.2 ffmpeg išvis nebenaudojamas: Wi-Fi kamera veikia su
@@ -240,7 +240,7 @@ jungiklis **Prieiga iš išorės** (šalia QR mygtuko) turi būti įjungtas. Iš
 
 ## 🔁 Išorinės prieigos žymė nuolat šokinėja tarp „Pradedama“ ir „Paslauga neveikia“
 
-Žymė šalia jungiklio **Išorinė prieiga** kas kelias sekundes šokinėja tarp ⌛ Pradedama ir ❌ Paslauga neveikia — o mower-xxxx adresas jūsų telefone vis tiek atsidaro.
+Žymė šalia jungiklio **Prieiga iš išorės** kas kelias sekundes šokinėja tarp ⌛ Pradedama ir ❌ Paslauga neveikia — o mower-xxxx adresas jūsų telefone vis tiek atsidaro.
 
 Iki **v2.7.0** relė saugojo tik vieną raktą vienai Lymow paskyrai. Kai prie tos pačios paskyros buvo prisijungę du
 Toolkit — Home Assistant priedas ir kompiuteris, arba naujas kompiuteris, kol senasis dar veikia — kiekvienas maždaug
@@ -320,7 +320,7 @@ vejapjovę). Jei vis tiek aiškiai neteisinga, verta apie tai
 
 **Ji nuolat pristabdoma vienoje vietoje.** Ta vieta jums sako kažką tikro — patikrinkite ją
 **[Ryšio ir tikslumo žemėlapiuose](RTK-and-Link-Heat-Maps-lt)**. Jei vejapjovė ten iš tikrųjų gerai orientuojasi
-pagal kamerą, tai zonai ar koridoriui nustatykite **Tik visiškai nutrūkus** arba **Čia niekada
+pagal kamerą, tai zonai ar koridoriui nustatykite **Tik visiškai nutrūkus (ignoruoti silpną)** arba **Čia niekada
 nepristabdyti** (ryšio apsauga) arba suteikite laisvesnę tikslumo ribą. Nustatykite tai *tai vietai*, o ne globaliai.
 
 **Ji pristabdoma vos prasidėjus pjovimui, net nustačius „Praleisti prie stotelės“.** Pataisyta v1.41. Dvi
@@ -330,9 +330,9 @@ po paleidimo iš naujo.
 
 **Ji neišvažiuoja iš stotelės.** Jei stotelė stovi garaže, daržinėje ar visai prie namo sienos,
 ir pozicija, ir radijo ryšys būtent ten yra prasti. Padidinkite **Praleisti prie stotelės** — abi apsaugos turi
-tokį nustatymą, iki 100 m.
+tokį nustatymą, iki 15 m.
 
-**Praėjus kelioms sekundėms po išvažiavimo iš stotelės ji sustojo su „Tik GPS“ ekrane, o oficiali programėlė rodė Fiksuota.** Iki v2.2.2 tikslumo apsauga vertino tik vejapjovės pozicionavimo žymę, o ši žymė po kiekvieno išvažiavimo 5–30 sekundžių rodo Tik GPS, nors RTK imtuvas lieka Fiksuota centimetrų tikslumu. Nuo v2.2.2 sprendimas priimamas pagal abu rodmenis, todėl atnaujinkite. Jei tai kartojasi, atidarykite RTK žurnalus: eilutė su **Poz. kokybė** 1 ir **RTK** 2 yra būtent tas įdubimas, už kurį laidavo imtuvas; eilutė su **Fiksacija** 0 arba 1 ir **RTK** 0 yra tikras fiksacijos praradimas toje vietoje.
+**Praėjus kelioms sekundėms po išvažiavimo iš stotelės ji sustojo su „Tik GPS“ ekrane, o oficiali programėlė rodė Fiksuota.** Iki v2.2.2 tikslumo apsauga vertino tik vejapjovės pozicionavimo žymę, o ši žymė po kiekvieno išvažiavimo 5–30 sekundžių rodo Tik GPS, nors RTK imtuvas lieka Fiksuota centimetrų tikslumu. Nuo v2.2.2 sprendimas priimamas pagal abu rodmenis, todėl atnaujinkite. Jei tai kartojasi, atidarykite RTK žurnalus: eilutė su **Poz. kokybė** 1 ir **RTK** 2 yra būtent tas įdubimas, už kurį laidavo imtuvas; eilutė su **Pozicija** 0 arba 1 ir **RTK** 0 yra tikras fiksacijos praradimas toje vietoje.
 
 **Nustačiau laisvą ribą, o ji vis tiek pristabdoma.** Versijose iki v1.39 labai prastas rodmuo priversdavo
 Toolkit įvertinti didžiąją dalį sklypo iš karto ir taikyti griežčiausią bet kur rastą ribą, todėl
@@ -349,7 +349,7 @@ manevrą, kurį vejapjovė būtų užbaigusi pati — ir, išjungus automatinį 
 be gedimo kodo (taigi be programėlės pranešimo). Vietos su prastu RTK viską pablogina: ten vejapjovė labiau nukrypsta ir
 slysta. Nuo v2.2.3 taisyklė pirmiausia suteikia vejapjovei **30 sekundžių** išsilaisvinti pačiai, kaip daro oficiali
 programėlė. Atnaujinkite ir atidarykite įvykių žurnalą: kiekviena eilutė **Pjovimas pristabdytas** (🟡) pasako, **kas pristabdė**
-— Toolkit (ir kuri taisyklė, sargas ar mygtukas) arba „ne pagal Toolkit komandą“, o tai reiškia, kad
+— Toolkit (ir kuri taisyklė, sargas ar mygtukas) arba „NE pagal Toolkit komandą“, o tai reiškia, kad
 vejapjovė pristabdė pati arba tai padarė kita programėlė. Nuo v2.8.0 tą patį nurodo ir kiekviena pradžia (🟢) bei kiekvienas tęsimas (🟣). Ši eilutė yra pirmas dalykas, kurį reikia perskaityti esant bet kokiam
 netikėtam pristabdymui.
 
@@ -358,12 +358,12 @@ netikėtam pristabdymui.
 Pataisyta v1.41. Anksčiau išėjus iš rankinio valdymo pjovimas būdavo atšaukiamas, o jo pažanga prarandama. Dabar
 pjovimas **pristabdomas**, todėl spaudžiate **Tęsti** ir jis tęsiamas.
 
-Nuo v2.2.3 šis pristabdymas įvyksta tik tada, kai vejapjovė tikrai buvo valdoma nuotoliniu būdu. Home Assistant veiksmai sustabdyti, parkuoti ir atšaukti dėl viso pikto taip pat išveda vejapjovę iš nuotolinio valdymo režimo, o iki v2.2.3 šis žingsnis pristabdydavo vejapjovę, kuri tiesiog pjovė. Įvykių žurnale rašoma arba **Nuotolinis valdymas paliktas — pjovimas pristabdytas**, arba **Nuotolinis valdymas paliktas — pjovimas nebuvo pristabdytas**.
+Nuo v2.2.3 šis pristabdymas įvyksta tik tada, kai vejapjovė tikrai buvo valdoma nuotoliniu būdu. Home Assistant veiksmai sustabdyti, parkuoti ir atšaukti dėl viso pikto taip pat išveda vejapjovę iš nuotolinio valdymo režimo, o iki v2.2.3 šis žingsnis pristabdydavo vejapjovę, kuri tiesiog pjovė. Įvykių žurnale rašoma arba **Nuotolinis valdymas paliktas — pjovimas pristabdytas (ne atšauktas), spauskite Tęsti**, arba **Nuotolinis valdymas paliktas — pjovimas nebuvo pristabdytas**.
 
 **Nuo v2.8.2** vejapjovę iš nuotolinio valdymo išveda tik išėjimas iš **Nuotolinio valdymo kortelės** — perėjimas
 tarp kitų kortelių to nebedaro, todėl vejapjovė, kurią kažkas vairuoja iš oficialios programėlės, paliekama ramybėje.
 Vejapjovė, kurią Toolkit perjungė į nuotolinį valdymą ir paskui paliko (puslapis uždarytas, telefonas užrakintas,
-nutrūko tinklo ryšys), maždaug po minutės iš jo išvedama: **Nuotolinis valdymas paliktas — niekas nevairavo vejapjovės ir nežiūrėjo jos kameros**,
+nutrūko tinklo ryšys), maždaug po minutės iš jo išvedama: **Nuotolinis valdymas paliktas — niekas nevairavo vejapjovės ir nežiūrėjo jos kameros (ją valdantis puslapis dingo)**,
 o vykstantis pjovimas pristabdomas, niekada neatšaukiamas.
 
 ## 🔒 „Update check failed — certificate verify failed“
@@ -399,7 +399,7 @@ Jei failo nepavyksta perskaityti, Toolkit apie tai praneša, o ne tyliai jį ign
   **Pasirinktos zonos** (tik tos zonos) arba **Visos zonos** (kiekviena zona). Jei atrodo, kad nustatymas „grįžta atgal“,
   galbūt žiūrite į kitą zoną nei tą, kurią išsaugojote. Žr. **[Pjovimo nustatymai](Cutting-Settings-Explained-lt)**.
 - **Individualūs zonų nustatymai saugomi vejapjovėje**, todėl jie galioja nepriklausomai nuo to, ar Toolkit
-  veikia. **Map config scan** (Nustatymai → Išplėstinis) kiekvienai zonai parodo, ką ji saugo
+  veikia. **Nuskaityti žemėlapio konfigūraciją (juostų tarpą ir kt.)** (Išplėstiniai duomenys → Programinės įrangos laukų nuskaitymas) kiekvienai zonai parodo, ką ji saugo
   pati ir su kuo pjaus.
 - Kiekvienas žemėlapio įrašymas **perskaitomas atgal ir patvirtinamas**. Jei jis nepritaikytas, Toolkit apie tai praneša,
   užuot skelbęs sėkmę.
@@ -408,9 +408,9 @@ Jei failo nepavyksta perskaityti, Toolkit apie tai praneša, o ne tyliai jį ign
 
 ## 🪟 Windows Defender pažymėjo diegimo programą
 
-Nepasirašyta **`.exe`** gali sukelti klaidingą aliarmą (dažnai `Trojan:Script/Wacatac.H!ml`). Tai
-žinoma mašininio mokymosi keistenybė, veikianti nepasirašytas diegimo programas visoje pramonėje. **Naudokite `.msi`**
-— būtent todėl jis ir yra numatytasis. Žr. **[Diegimas Windows sistemoje](Install-Windows-lt)**.
+Senoji nepasirašyta **`.exe`** diegimo programa galėjo sukelti klaidingą aliarmą (dažnai `Trojan:Script/Wacatac.H!ml`) — tai
+žinoma mašininio mokymosi keistenybė, veikianti nepasirašytas diegimo programas visoje pramonėje. `.exe` nebeskelbiama: atsisiųskite
+**`.msi`**, kurio Defender neliečia. Žr. **[Diegimas Windows sistemoje](Install-Windows-lt)**.
 
 ---
 

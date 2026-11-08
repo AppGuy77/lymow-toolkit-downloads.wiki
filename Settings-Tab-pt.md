@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Settings-Tab) · [🇳🇱 Nederlands](Settings-Tab-nl) · [🇩🇪 Deutsch](Settings-Tab-de) · [🇫🇷 Français](Settings-Tab-fr) · [🇪🇸 Español](Settings-Tab-es) · [🇩🇰 Dansk](Settings-Tab-da) · [🇫🇮 Suomi](Settings-Tab-fi) · [🇸🇪 Svenska](Settings-Tab-sv) · [🇨🇿 Čeština](Settings-Tab-cs) · [🇸🇰 Slovenčina](Settings-Tab-sk) · [🇭🇺 Magyar](Settings-Tab-hu) · [🇪🇪 Eesti](Settings-Tab-et) · [🇱🇻 Latviešu](Settings-Tab-lv) · [🇱🇹 Lietuvių](Settings-Tab-lt) · [🇮🇹 Italiano](Settings-Tab-it) · **🇵🇹 Português**
+🌐 [🇬🇧 English](Settings-Tab) · [🇳🇱 Nederlands](Settings-Tab-nl) · [🇩🇪 Deutsch](Settings-Tab-de) · [🇫🇷 Français](Settings-Tab-fr) · [🇪🇸 Español](Settings-Tab-es) · [🇩🇰 Dansk](Settings-Tab-da) · [🇫🇮 Suomi](Settings-Tab-fi) · [🇸🇪 Svenska](Settings-Tab-sv) · [🇨🇿 Čeština](Settings-Tab-cs) · [🇸🇰 Slovenčina](Settings-Tab-sk) · [🇭🇺 Magyar](Settings-Tab-hu) · [🇪🇪 Eesti](Settings-Tab-et) · [🇱🇻 Latviešu](Settings-Tab-lv) · [🇱🇹 Lietuvių](Settings-Tab-lt) · [🇮🇹 Italiano](Settings-Tab-it) · **🇵🇹 Português** · [🇨🇳 简体中文](Settings-Tab-zh) · [🇵🇱 Polski](Settings-Tab-pl) · [🇭🇷 Hrvatski](Settings-Tab-hr) · [🇸🇮 Slovenščina](Settings-Tab-sl) · [🇳🇴 Norsk bokmål](Settings-Tab-nb) · [🇲🇾 Bahasa Melayu](Settings-Tab-ms) · [🇮🇳 தமிழ்](Settings-Tab-ta)
 
 # ⚙️ Separador Definições
 
@@ -81,7 +81,7 @@ Toolkit: outra instalação (o add-on do Home Assistant, outro computador) mant�
 ## 💾 Mapas — cópia de segurança e restauro ✅
 
 Faça uma cópia de segurança do mapa atual, **dê nome** às suas cópias, **restaure** um mapa guardado e **copie um mapa
-entre dois robôs** que partilham a mesma base RTK. As cópias de segurança são pontos de restauro na nuvem, por isso pode
+entre dois robôs** que partilham a mesma base RTK (mostre as cópias de segurança do outro robô e restaure uma). As cópias de segurança são pontos de restauro na nuvem, por isso pode
 restaurá-las no mesmo robô ou noutro que possua.
 
 👉 **[Mapas, zonas e cópias de segurança](Maps-Zones-and-Backups-pt)**
@@ -114,18 +114,18 @@ o seu próprio alinhamento das imagens de satélite: prima **Alinhar imagens** e
 
 ## 📷 Câmara — níveis de sinal 🧰
 
-Quando a câmara ao vivo perde a imagem reconecta sozinha, e o Auto muda entre WiFi e 4G por si. Os níveis que comandam ambos definem-se aqui, **por cortador**, e são guardados no próprio Toolkit, por isso todos os navegadores e dispositivos em que inicia sessão usam os mesmos níveis e uma atualização mantém-nos. As predefinições são exatamente o que o Toolkit fazia antes destes controlos.
+Quando a câmara ao vivo perde a imagem reconecta sozinha, e o Auto muda entre WiFi e 4G por si. Os níveis que comandam ambos definem-se aqui, **por robô**, e são guardados no próprio Toolkit, por isso todos os navegadores e dispositivos em que inicia sessão usam os mesmos níveis e uma atualização mantém-nos. As predefinições são exatamente o que o Toolkit fazia antes destes controlos.
 
-- **Só WiFi — reconectar quando o sinal WiFi for pelo menos** (predefinição -70 dBm). Baixe-o para -95 dBm se o seu cortador trabalha com sinal fraco numa parte do jardim e a câmara nunca voltava sozinha aí.
+- **Só WiFi — reconectar quando o sinal WiFi for pelo menos** (predefinição -70 dBm). Baixe-o para -95 dBm se o seu robô trabalha com sinal fraco numa parte do jardim e a câmara nunca voltava sozinha aí.
 - **Esperar por um sinal 4G mínimo antes de cada tentativa 4G** (desligado por predefinição: uma imagem 4G perdida é tentada de novo a cada 5 segundos). Ligue-o para que cada tentativa espere pelo nível 4G do cursor que aparece.
 - **Auto — sair do WiFi para 4G com base em**: **Fotogramas perdidos** (predefinição, 5 por segundo face ao ritmo normal da imagem) ou **Sinal WiFi (dBm)**. Cada escolha mostra o seu próprio cursor. Uma imagem abaixo de 3 fotogramas por segundo é sempre motivo para mudar.
 - **Auto — voltar ao WiFi quando o sinal WiFi for pelo menos** (predefinição -70 dBm). Fica sempre pelo menos 5 dBm acima do nível de saída, para o Auto não andar para trás e para a frente; o Toolkit avisa quando move um deles para manter a distância.
 
-Uma linha ao vivo acima dos cursores mostra o sinal WiFi e 4G atual do cortador e, enquanto corre uma imagem WiFi do Auto, o seu ritmo de fotogramas e os perdidos, para escolher um nível com o número real à frente. **Repor predefinições** devolve um cortador ao comportamento anterior à 2.1.5. dBm é a intensidade do sinal: mais perto de 0 é mais forte, -65 dBm forte, -95 dBm muito fraco.
+Uma linha ao vivo acima dos cursores mostra o sinal WiFi e 4G atual do robô e, enquanto corre uma imagem WiFi do Auto, o seu ritmo de fotogramas e os perdidos, para escolher um nível com o número real à frente. **Repor predefinições** devolve um robô ao comportamento anterior à 2.1.5. dBm é a intensidade do sinal: mais perto de 0 é mais forte, -65 dBm forte, -95 dBm muito fraco.
 
 ## 🌍 Conta ✅
 
-Inicie sessão a partir de **qualquer região** — EUA, Europa, Sydney, Hong Kong, Singapura — e há um botão **Terminar sessão**
+Inicie sessão a partir de **qualquer região** — **EUA Leste (Ohio) — Américas**, **Europa (Irlanda)**, **Ásia-Pacífico (Sydney)**, **Ásia-Pacífico (Hong Kong)**, **Ásia-Pacífico (Singapura)** — e há um botão **Terminar sessão**
 no cabeçalho: **Terminar sessão neste dispositivo** para mudar de região ou de conta, ou **Terminar sessão em todos os dispositivos**
 *(v2.8.0)* para terminar de uma só vez todas as sessões da sua conta Lymow — a aplicação oficial em todos os telemóveis, todos os
 Toolkits e add-ons do Home Assistant. Todos voltam depois a iniciar sessão com a sua palavra-passe. Se o seu robô não aparecer na lista, a
@@ -136,7 +136,7 @@ região é quase sempre o motivo. Consulte **[Primeira execução e início de s
 A secção **Luzes** (chamada *Luzes noturnas* antes da v2.7.2) controla duas luzes distintas no
 robô: o **farol** com que conduz à noite e os **LEDs indicadores** vermelho/verde no seu corpo.
 
-### 🌙 Conduzir à noite
+### 🌙 Conduzir à noite com luzes
 
 Este é o **Modo dos faróis** do próprio robô (a mesma definição que está na aplicação Lymow), definido a partir daqui.
 O Toolkit escreve a janela horária **no robô**, verifica que o robô a aceitou, e o robô passa a
@@ -172,8 +172,8 @@ Um toque **manual** no farol muda-o de imediato, na câmara ou na **[Visão gera
 Os **LEDs de estado do corpo** vermelhos e verdes do robô — o que a aplicação Lymow chama **Vehicle LED**. O
 interruptor **liga-os ou desliga-os**, e mostra sempre o estado que o próprio robô reporta, por isso uma alteração
 aqui aparece também na aplicação oficial. Desligado mantém-nos apagados; ligado acende-os. Use **Incluir os LEDs
-indicadores** em *Conduzir à noite* (acima) se quiser que fiquem acesos apenas durante as suas horas de luz noturna. No
-**Modo Frota**, escolha o robô no seletor da secção — os LEDs de cada robô são só dele.
+indicadores** em *Conduzir à noite com luzes* (acima) se quiser que fiquem acesos apenas durante as suas horas de luz noturna. No
+**Modo frota**, escolha o robô no seletor da secção — os LEDs de cada robô são só dele.
 
 ## 🕐 Fuso horário 🧰
 
@@ -223,9 +223,9 @@ interruptor é independente *(v2.12.1)*.
 - **Regressar à estação aos** / **Retomar após carregar até** — 5–95% em passos de 5%; a retoma fica sempre acima do regresso.
 - **Horário** *(v2.12.0)* — **Horas fixas** = a Hora de início e a Hora de fim conforme as definir. **Sol e orvalho (automático)** = o
   Toolkit calcula o horário todos os dias a partir da posição do robô e grava-o no robô, por isso mantém-se com o
-  Toolkit fechado. **Começar a cortar**: um número definido de **Minutos depois do nascer do sol**, ou **Quando o orvalho tiver secado** segundo a
-  previsão meteorológica. **Parar de cortar**: **Ao pôr do sol** (menos os **Minutos antes do pôr do sol**), ou **Quando o orvalho se instala** segundo a
-  previsão — o que, numa noite seca, pode ser bem depois de escurecer. Uma opção de previsão pede-lhe primeiro que concorde em partilhar a
+  Toolkit fechado. **Começar a cortar**: um número definido de **Minutos depois do nascer do sol**, ou **Quando o orvalho tiver secado (previsão meteorológica)**.
+  **Parar de cortar**: **Ao pôr do sol** (menos os **Minutos antes do pôr do sol**), ou **Quando o orvalho se instala (previsão meteorológica)**
+  — o que, numa noite seca, pode ser bem depois de escurecer. Uma opção de previsão pede-lhe primeiro que concorde em partilhar a
   **área** do seu robô (a sua posição arredondada a cerca de 11 km, nunca o local exato) com o serviço meteorológico gratuito
   Open-Meteo; a previsão só é pedida depois de concordar, a cada 3 horas e todos os dias, e **Parar de partilhar** termina-a. Se
   não for possível obter a previsão nesse dia, o horário segue o nascer do sol + os seus minutos e o pôr do sol, e a linha de estado di-lo.
@@ -238,9 +238,9 @@ manda o robô voltar a sair depois de uma carga. Se alguma vez as horas aparecer
 
 ## 🌐 Idioma 🧰
 
-**Mostrar o Toolkit em** um de 17 idiomas: inglês (EUA), inglês (Reino Unido), neerlandês, alemão, francês,
-espanhol, dinamarquês, finlandês, sueco, checo, eslovaco, húngaro, estónio, letão, lituano, italiano
-e português. Todos os separadores, ajudas, mensagens e ligações para a wiki acompanham-no, e as datas e horas são
+**Mostrar o Toolkit em** um de 24 idiomas: inglês (EUA), inglês (Reino Unido), neerlandês, alemão, francês,
+espanhol, dinamarquês, finlandês, sueco, checo, eslovaco, húngaro, estónio, letão, lituano, italiano,
+português, chinês simplificado, polaco, croata, esloveno, norueguês, malaio e tâmil. Todos os separadores, ajudas, mensagens e ligações para a wiki acompanham-no, e as datas e horas são
 escritas como o seu idioma as escreve.
 
 A escolha é **guardada no servidor**, por isso é o padrão de toda a instalação — todos os
@@ -265,9 +265,9 @@ compará-las com a aplicação oficial.
 | **Cortar à chuva** | Se o robô corta à chuva. Quando está desligado e é detetada chuva, o robô regressa à estação e você recebe uma notificação — e um agendamento que dispare durante a chuva não inicia um corte. |
 | **Travão de carregamento** | Um travão de estacionamento para a estação: **Ligado** bloqueia as rodas do robô enquanto está a carregar, para que não possa rolar nem ser empurrado para fora dos contactos de carregamento. **Desligado** deixa-as livres. *(Chamava-se «Bloqueio de carregamento» antes da v1.48.1.)* |
 | **Caminho de regresso à estação** | A rota para casa. **Rota direta** volta em linha reta através do relvado; **Seguir o perímetro** contorna a bordadura da zona — mais longo, mas mantém-se junto ao limite. *(Novo na v1.48.1.)* |
-| **Ignorar ervas daninhas e rebentos em deslocação** | O interruptor da aplicação oficial *(v2.12.0)*: com o desvio de obstáculos Inteligente ligado, **Ligado** deixa o robô passar por cima de ervas daninhas e rebentos finos em vez de os contornar; **Desligado** trata-os como obstáculos. Guardado no robô; só é mostrado enquanto o desvio de obstáculos estiver em Inteligente. |
+| **Ignorar ervas daninhas e rebentos em deslocação** | O interruptor da aplicação oficial *(v2.12.0)*: com o desvio de obstáculos Inteligente ligado, **Ligado** deixa o robô passar por cima de ervas daninhas e rebentos enquanto se desloca com as lâminas paradas (para outra zona ou de volta à estação) em vez de os contornar; **Desligado** contorna-os. Guardado no robô; só pode ser usado enquanto o desvio de obstáculos estiver em Inteligente, e o robô tem de estar parado para o alterar. |
 
-As três são guardadas **no robô**, por isso aplicam-se aos cortes agendados e também aos cortes iniciados a partir da
+As quatro são guardadas **no robô**, por isso aplicam-se aos cortes agendados e também aos cortes iniciados a partir da
 aplicação oficial. Quando altera uma, o Toolkit lê-a de volta do robô e só a dá como
 guardada depois de o robô a confirmar.
 
@@ -328,48 +328,25 @@ do mapa, onde pode ver e selecionar as zonas.
 
 👉 **[Mapas de calor de RTK e da ligação](RTK-and-Link-Heat-Maps-pt)**
 
-## 🔑 Palavra-passe do painel
+## 🔑 Palavra-passe do painel — não está nas Definições
 
 A palavra-passe que protege a própria página web — separada da sua conta Lymow. É o que
 impede qualquer outra pessoa na sua rede (ou na Internet, se ativou a ligação remota) de
 conduzir o seu robô. Escolha uma forte.
 
-## 🔔 Atualizações ✅
+Não há nenhum controlo de palavra-passe nas Definições. Define-a no primeiro ecrã do Toolkit (**Criar uma palavra-passe da
+aplicação**, pelo menos 4 caracteres). Para a alterar, use **Esqueceu-se da palavra-passe?** no ecrã de desbloqueio: apaga
+a palavra-passe para que possa definir uma nova e, por segurança, também termina a sessão do Toolkit na sua conta Lymow,
+por isso volta a iniciar sessão na Lymow a seguir — até o fazer, os cortes agendados e as proteções de segurança param. Os seus
+mapas, cópias de segurança e definições são mantidos. Consulte **[Primeira execução e início de sessão](First-Run-and-Sign-In-pt)**.
 
-Novo na **v1.44.0**. Avisa-o quando sai uma nova versão e, no Windows, macOS e Linux, pode
-instalá-la por si.
+Um segundo cadeado para o mesmo ecrã, a **Autenticação de dois fatores**, está na secção **Segurança** —
+consulte **[Autenticação de dois fatores](Two-Factor-Authentication-pt)**.
 
-| Controlo | O que faz |
-|---|---|
-| **Procurar atualizações** | Verificar agora em vez de esperar pela próxima verificação agendada |
-| **Com que frequência** | Horas, dias, semanalmente, mensalmente — ou nunca |
-| **Instalar atualizações automaticamente** | Desligado por predefinição. Instala à hora que define abaixo |
-| **Instalar às** | Hora do dia para as instalações automáticas — escolha uma em que o robô esteja normalmente acoplado |
-| **Versão a reverter** | Voltar a uma versão anterior (apenas v1.44.0 e mais recentes) |
+## 🔔 Atualizações — um separador próprio
 
-Ela **nunca instala enquanto um robô está a trabalhar** — se **algum** robô da conta estiver a cortar, em pausa,
-a acoplar ou a regressar, a atualização espera até estarem todos acoplados ou inativos em vez de saltar o dia
-(todos os robôs desde a v2.8.1, não apenas o que está no ecrã).
-
-**A v2.8.1 liga as atualizações automáticas uma vez em todas as instalações** (à hora aqui definida, quando todos os
-robôs estão inativos), com um aviso; desligue-as aqui e ficam desligadas. No Linux e no macOS, uma atualização instala
-os pacotes da nova versão antes de substituir qualquer ficheiro.
-
-**Instalar às** segue a secção **Fuso horário** acima, e não o
-relógio da máquina que o aloja — um NAS ou um servidor está muitas vezes configurado em UTC. Corrigido na v1.45.0.
-
-No **Docker** e no **Home Assistant** o Toolkit não se consegue substituir a si próprio, por isso os seus próprios controlos
-de instalação automática ficam aí ocultos: o Docker atualiza-se com `docker compose pull` (o separador Atualizações tem, em
-**Ativar atualizações automáticas**, instruções passo a passo com o Watchtower, v2.8.1), e no Home Assistant o Toolkit
-liga o próprio **Auto update** e o **Watchdog** do Home Assistant para o add-on (v2.8.1) e mostra aqui os dois
-interruptores.
-
-Só são oferecidas versões oficiais; as versões de teste nunca são anunciadas. A verificação pergunta à página pública de
-lançamentos do GitHub qual é a versão mais recente — nada sobre si ou sobre o seu robô é enviado, e pode
-desligá-la por completo.
-
-O Docker e o Home Assistant mostram o aviso, mas são atualizados à sua maneira — consulte
-**[Atualizar](Updating-pt)**.
+As atualizações não são uma secção das Definições: desde a **v2.7.1** têm o seu próprio separador **Atualizações**, a seguir às Definições. A procura de
+atualizações, as instalações automáticas, a hora de instalação e a **Versão a reverter** estão todas lá — consulte **[Atualizar](Updating-pt)**.
 
 ## Não encontra uma definição?
 

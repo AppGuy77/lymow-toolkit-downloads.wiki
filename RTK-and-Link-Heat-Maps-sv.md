@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](RTK-and-Link-Heat-Maps) · [🇳🇱 Nederlands](RTK-and-Link-Heat-Maps-nl) · [🇩🇪 Deutsch](RTK-and-Link-Heat-Maps-de) · [🇫🇷 Français](RTK-and-Link-Heat-Maps-fr) · [🇪🇸 Español](RTK-and-Link-Heat-Maps-es) · [🇩🇰 Dansk](RTK-and-Link-Heat-Maps-da) · [🇫🇮 Suomi](RTK-and-Link-Heat-Maps-fi) · **🇸🇪 Svenska** · [🇨🇿 Čeština](RTK-and-Link-Heat-Maps-cs) · [🇸🇰 Slovenčina](RTK-and-Link-Heat-Maps-sk) · [🇭🇺 Magyar](RTK-and-Link-Heat-Maps-hu) · [🇪🇪 Eesti](RTK-and-Link-Heat-Maps-et) · [🇱🇻 Latviešu](RTK-and-Link-Heat-Maps-lv) · [🇱🇹 Lietuvių](RTK-and-Link-Heat-Maps-lt) · [🇮🇹 Italiano](RTK-and-Link-Heat-Maps-it) · [🇵🇹 Português](RTK-and-Link-Heat-Maps-pt)
+🌐 [🇬🇧 English](RTK-and-Link-Heat-Maps) · [🇳🇱 Nederlands](RTK-and-Link-Heat-Maps-nl) · [🇩🇪 Deutsch](RTK-and-Link-Heat-Maps-de) · [🇫🇷 Français](RTK-and-Link-Heat-Maps-fr) · [🇪🇸 Español](RTK-and-Link-Heat-Maps-es) · [🇩🇰 Dansk](RTK-and-Link-Heat-Maps-da) · [🇫🇮 Suomi](RTK-and-Link-Heat-Maps-fi) · **🇸🇪 Svenska** · [🇨🇿 Čeština](RTK-and-Link-Heat-Maps-cs) · [🇸🇰 Slovenčina](RTK-and-Link-Heat-Maps-sk) · [🇭🇺 Magyar](RTK-and-Link-Heat-Maps-hu) · [🇪🇪 Eesti](RTK-and-Link-Heat-Maps-et) · [🇱🇻 Latviešu](RTK-and-Link-Heat-Maps-lv) · [🇱🇹 Lietuvių](RTK-and-Link-Heat-Maps-lt) · [🇮🇹 Italiano](RTK-and-Link-Heat-Maps-it) · [🇵🇹 Português](RTK-and-Link-Heat-Maps-pt) · [🇨🇳 简体中文](RTK-and-Link-Heat-Maps-zh) · [🇵🇱 Polski](RTK-and-Link-Heat-Maps-pl) · [🇭🇷 Hrvatski](RTK-and-Link-Heat-Maps-hr) · [🇸🇮 Slovenščina](RTK-and-Link-Heat-Maps-sl) · [🇳🇴 Norsk bokmål](RTK-and-Link-Heat-Maps-nb) · [🇲🇾 Bahasa Melayu](RTK-and-Link-Heat-Maps-ms) · [🇮🇳 தமிழ்](RTK-and-Link-Heat-Maps-ta)
 
 # RTK- och länkvärmekartor
 
@@ -97,7 +97,7 @@ lösning.
 Om din klippare **slumpmässigt tappar RTK-länken och går offline** — och sedan kommer tillbaka några minuter senare,
 ibland efter att ha kört utanför gränsen — fångar den här upp det åt dig.
 
-Verktyget registrerar **varje avbrott och återhämtning på egen hand**, med:
+Toolkit registrerar **varje avbrott och återhämtning på egen hand**, med:
 
 - en **tidsstämpel**
 - **platsen** där det hände
@@ -111,7 +111,7 @@ går hela tiden offline".
 
 ## 🛰 Precisionsgränser för RTK per zon 🧰
 
-Du kan ställa in **hur exakt GPS-fixen måste vara innan verktyget pausar klipparen** — och ställa in den
+Du kan ställa in **hur exakt GPS-fixen måste vara innan Toolkit pausar klipparen** — och ställa in den
 **separat för varje zon eller passage**.
 
 Varför det spelar roll: en enda global tröskel tvingar fram ett omöjligt val om din tomt är blandad.
@@ -138,13 +138,13 @@ Gränsen och laddstationsradien använder **▼ ▲-knappar med en ruta du kan s
 en knapp nedtryckt för att flytta snabbt; stegstorleken blir finare ju mindre talet är, så 0,05 m är lika lätt att
 pricka in som 87 m — vilket ett skjutreglage som spänner över hela intervallet aldrig kunde, särskilt med en tumme.
 
-**Båda går upp till 100 m.** Det låter absurt för en gräsmatta, och för en gräsmatta är det det. Det finns för laddstationer
+**Gränsen går upp till 100 m; laddstationsradien går upp till 15 m.** En gräns på 100 m låter absurd för en gräsmatta, och för en gräsmatta är den det. Den finns för laddstationer
 inuti ett garage, en lada eller instucken bakom huset, där klipparen kan rapportera *tiotals meter* av
 osäkerhet tills den backar ut i det öppna. Att sätta en så hög gräns är i praktiken att säga
 "vakta inte här" — vilket är precis rätt på en plats som klipparen ändå navigerar på sin kamera.
 
 > **Om du har satt en lös gräns någonstans och den ändå pausar**, se till att du är på v1.39 eller
-> nyare. Före det fick en mycket dålig avläsning verktyget att betrakta större delen av din tomt på en gång
+> nyare. Före det fick en mycket dålig avläsning Toolkit att betrakta större delen av din tomt på en gång
 > och sedan tillämpa den striktaste gräns det hittade någonstans — så den lösa gränsen du satte för just den
 > platsen kunde aldrig träda i kraft. Gränsen för platsen där klipparen faktiskt befinner sig nu vinner.
 
@@ -157,15 +157,15 @@ mur: länken faller där varenda gång, och på massor av de platserna fortsätt
 spåra alldeles utmärkt på sin kamera. Att stoppa klippningen där handlar inte om säkerhet, det är bara ett
 avbrott. Men två zoner bort, intill en väg, är en tappad länk verkligen ett skäl att stanna.
 
-Så varje zon och passage kan ställas in på ett av tre beteenden:
+Så varje zon och passage behåller ditt globala beteende om du inte ger den en av två åsidosättningar:
 
 | Beteende | Vad som händer där |
 |---|---|
-| **Pausa som vanligt** (standard) | Använder din globala inställning för länkvakt |
-| **Endast vid fullständigt avbrott** | Ett verkligt bortfall pausar fortfarande; en enbart *svag* länk ignoreras **här** |
+| *Ingen åsidosättning* (standard) | Använder din globala inställning för länkvakt. **Rensa åsidosättning för valda** sätter tillbaka en plats hit |
+| **Endast vid fullständigt tapp (ignorera svag)** | Ett verkligt bortfall pausar fortfarande; en enbart *svag* länk ignoreras **här** |
 | **Pausa aldrig här** | Länkvakten är helt av för den platsen |
 
-- Markera zoner/passager på kartan, öppna 📡 **Länkvärme ⚙️**, välj beteende, tryck på
+- Markera zoner/passager på kartan, öppna 📡 **Länkvärme ⚙️**, välj **Beteende för valda**, tryck på
   **Spara beteende för valda**. Sparade platser visar en 📡-symbol när du för muspekaren över.
 - Där klipparen kan befinna sig i mer än en åt gången gäller det **striktaste** valet — ett
   undantag åsidosätter aldrig en striktare granne.
@@ -190,8 +190,8 @@ Vakterna som agerar på allt detta — pausar och återupptar klippningen — fi
    fysik; planera runt dem.
 4. **Sätt precisionsgränser per zon** — strikt där ett misstag är dyrt, löst där det inte är det.
 5. **Undanta de bekräftade LoRa-döda punkterna** — de som Länkvärme visar röda varje gång, där du
-   vet att klipparen fortsätter fint. Använd *Endast vid fullständigt avbrott* först; ta till *Pausa aldrig här*
-   bara där inte ens ett fullständigt avbrott orsakar problem.
+   vet att klipparen fortsätter fint. Använd *Endast vid fullständigt tapp (ignorera svag)* först; ta till *Pausa aldrig här*
+   bara där inte ens ett fullständigt tapp orsakar problem.
 6. **Slå på skydden** i varje värmekartas ⚙️-fönster så att klipparen faktiskt pausar i stället för att klippa i
    blindo. Varje skydd fungerar på egen hand — inget i Inställningar behöver vara på, och fönstret visar live vad
    skyddet ser och skulle göra.

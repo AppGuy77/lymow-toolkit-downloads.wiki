@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Maps-Zones-and-Backups) · [🇳🇱 Nederlands](Maps-Zones-and-Backups-nl) · [🇩🇪 Deutsch](Maps-Zones-and-Backups-de) · [🇫🇷 Français](Maps-Zones-and-Backups-fr) · [🇪🇸 Español](Maps-Zones-and-Backups-es) · [🇩🇰 Dansk](Maps-Zones-and-Backups-da) · [🇫🇮 Suomi](Maps-Zones-and-Backups-fi) · **🇸🇪 Svenska** · [🇨🇿 Čeština](Maps-Zones-and-Backups-cs) · [🇸🇰 Slovenčina](Maps-Zones-and-Backups-sk) · [🇭🇺 Magyar](Maps-Zones-and-Backups-hu) · [🇪🇪 Eesti](Maps-Zones-and-Backups-et) · [🇱🇻 Latviešu](Maps-Zones-and-Backups-lv) · [🇱🇹 Lietuvių](Maps-Zones-and-Backups-lt) · [🇮🇹 Italiano](Maps-Zones-and-Backups-it) · [🇵🇹 Português](Maps-Zones-and-Backups-pt)
+🌐 [🇬🇧 English](Maps-Zones-and-Backups) · [🇳🇱 Nederlands](Maps-Zones-and-Backups-nl) · [🇩🇪 Deutsch](Maps-Zones-and-Backups-de) · [🇫🇷 Français](Maps-Zones-and-Backups-fr) · [🇪🇸 Español](Maps-Zones-and-Backups-es) · [🇩🇰 Dansk](Maps-Zones-and-Backups-da) · [🇫🇮 Suomi](Maps-Zones-and-Backups-fi) · **🇸🇪 Svenska** · [🇨🇿 Čeština](Maps-Zones-and-Backups-cs) · [🇸🇰 Slovenčina](Maps-Zones-and-Backups-sk) · [🇭🇺 Magyar](Maps-Zones-and-Backups-hu) · [🇪🇪 Eesti](Maps-Zones-and-Backups-et) · [🇱🇻 Latviešu](Maps-Zones-and-Backups-lv) · [🇱🇹 Lietuvių](Maps-Zones-and-Backups-lt) · [🇮🇹 Italiano](Maps-Zones-and-Backups-it) · [🇵🇹 Português](Maps-Zones-and-Backups-pt) · [🇨🇳 简体中文](Maps-Zones-and-Backups-zh) · [🇵🇱 Polski](Maps-Zones-and-Backups-pl) · [🇭🇷 Hrvatski](Maps-Zones-and-Backups-hr) · [🇸🇮 Slovenščina](Maps-Zones-and-Backups-sl) · [🇳🇴 Norsk bokmål](Maps-Zones-and-Backups-nb) · [🇲🇾 Bahasa Melayu](Maps-Zones-and-Backups-ms) · [🇮🇳 தமிழ்](Maps-Zones-and-Backups-ta)
 
 # Kartor, zoner och säkerhetskopior
 
@@ -6,14 +6,14 @@ Din karta — zoner, passager, förbjudna zoner, laddstationen och RTK-basen —
 Lymow-konto. Toolkit läser den live, ritar upp den korrekt och ger dig verktyg för säkerhetskopiering och
 återställning som den officiella appen saknar.
 
-> **Toolkit skapar eller redigerar inte kartans geometri.** Att rita zoner, dela och slå ihop
-> dem och ställa in förbjudna zoner görs fortfarande i den officiella Lymow-appen (det är ett Bluetooth-
-> kartläggningsjobb). Det Toolkit lägger till är allt *runt* kartan: namngivning, säkerhetskopiering,
+> **Kartredigering fungerar också via molnet** *(v2.11.0)*. Från **[fliken Fjärrstyrning](Remote-Tab-sv)** kan du byta namn på,
+> ta bort, slå ihop och dela zoner, och **✏️ Redigera karta** skapar en ny zon, förbjuden zon eller passage eller ritar om en gräns
+> genom att du kör klipparen med livebilden — utan Bluetooth. Runt kartan lägger Toolkit till namngivning, säkerhetskopiering,
 > återställning, kopiering mellan klippare och klippning över flera kartor.
 
 ## Att välja och klippa zoner ✅
 
-Tryck på zoner på kartan för att välja dem, och använd sedan den flytande **Klipp**-knappen.
+Tryck på zoner på kartan för att välja dem, och använd sedan den flytande knappen **Klipp valda zoner**.
 
 **Det finns inga konstlade begränsningar.** Toolkit låter dig välja och klippa **vilken** zon som helst — inklusive
 zoner över mer än en karta, och zoner du precis slagit ihop i den officiella appen som ännu inte har något
@@ -30,7 +30,7 @@ klippning du startat från den officiella appen återställs från klipparens eg
 
 ## Byt namn på en zon ✅ — inget Bluetooth behövs
 
-Välj **en** zon och tryck på **Byt namn…**. Namnet skickas till klipparen via molnet — samma
+Välj **en** zon och tryck på **Byt namn på zon**. Namnet skickas till klipparen via molnet — samma
 kanal som den officiella appen använder — och Toolkit **läser sedan tillbaka kartan** och bekräftar
 att det nya namnet verkligen tillämpades innan den säger att det fungerade.
 
@@ -56,7 +56,7 @@ som är gemensam för alla kartor), byter aktiv karta, klipper den gruppen, och 
 > talar om varför. En stor tomt med flera baser kan klippas i en enda körning.
 
 Eftersom det här styrs av Toolkit måste Toolkit förbli igång under hela körningen. Det finns
-en **avbryt**-kontroll om du behöver stoppa den halvvägs.
+en kontroll **Avbryt flera kartor** om du behöver stoppa den halvvägs.
 
 ## 💾 Kartsäkerhetskopior ✅
 
@@ -64,17 +64,16 @@ I **[Inställningar](Settings-Tab-sv)** → Kartor:
 
 | Åtgärd | Vad den gör |
 |---|---|
-| **Säkerhetskopiera aktuell karta** | Sparar en kopia av klipparens aktuella karta |
-| **Namnge en säkerhetskopia** | Ge den något meningsfullt — "Vår, före sammanslagning" |
-| **Återställ** | Skjut tillbaka en sparad karta till klipparen — och koppla den RTK-bas den gjordes med, om den skiljer sig från den som är kopplad nu |
-| **Kopiera mellan klippare** | Flytta en karta till en andra klippare som delar samma RTK-bas |
-
-Du kan också välja vilken **passage** en säkerhetskopia använder vid återställning.
+| **Säkerhetskopiera ansluten klippare** | Sparar en kopia av klipparens aktuella karta |
+| **Byt namn** | Ge den något meningsfullt — "Vår, före sammanslagning" |
+| **Återställ → *klippare*** | Skjut en sparad karta till klipparen som valts i Inställningar — och koppla den RTK-bas den gjordes med, om den skiljer sig från den som är kopplad nu |
+| **Ta bort** | Ta bort en återställningspunkt |
+| **Visa säkerhetskopior från** | Lista en annan klippares återställningspunkter. Att återställa en av dem på den här klipparen är så du **kopierar en karta mellan klippare** som delar samma RTK-bas |
 
 ### När du bör säkerhetskopiera
 
-- **Innan du kartlägger om eller slår ihop zoner** i den officiella appen. Kartläggningsmisstag är jobbiga att
-  ångra, och en säkerhetskopia tar sekunder.
+- **Innan du kartlägger om, slår ihop eller delar zoner** i den officiella appen. Kartläggningsmisstag är jobbiga att
+  ångra, och en säkerhetskopia tar sekunder. (Kartändringar från fliken Fjärrstyrning säkerhetskopierar kartan först av sig själva.)
 - **Före en firmware-uppdatering.**
 - **Innan du avinstallerar Toolkit**, om du vill behålla kopior (se
   **[Avinstallera](Uninstalling-sv)**).
@@ -114,11 +113,12 @@ Din karta är din tomts **GPS-gräns**. Toolkit håller den på din egen dator:
 ## Att rikta in satellitfotot 🧰
 
 Satellitbilder ligger oftast någon meter fel, vilket gör att dina zoner ser fel ut även
-när de är perfekta. På kartan, klicka på **🔓 Lås / justera bild**, dra **fotot** tills
+när de är perfekta. På kartan, klicka på **🔓 Lås upp bilder**, dra **fotot** tills
 det stämmer med dina riktiga zoner, och lås det sedan igen.
 
 **Dina zoner flyttas aldrig — bara bakgrundsbilden gör det.** Inriktningen kommer ihåg per
-klippare.
+plats och bildleverantör, gemensam för alla klippare där; med två eller fler RTK-baser får varje bas sin egen
+(**Inställningar → Multiple RTK → Rikta in bilder**).
 
 
 ### 🗺️ Vägnamn på satellitkartan *(v1.46)*
@@ -139,8 +139,8 @@ klipparens egen live-karta har kommit** — så ett kommando kan aldrig verka p�
 kunna få en robot att tappa sin position.
 
 Från v1.46.2 sitter kartområdet inte längre tomt medan det pågår. Din **senast sparade karta för den här
-klipparen** ritas upp med en gång, märkt *"Visar din senast sparade karta — väntar på klipparens
-aktuella karta innan några ändringar…"*, och ersätts i samma stund som live-kartan strömmar in. Varje kart-
+klipparen** ritas upp med en gång, märkt *”Visar kartan från ditt Lymow-konto (läst för … sedan) — ändringar är låsta tills
+klipparen skickar sin egen.”*, och ersätts i samma stund som live-kartan strömmar in. Varje kart-
 åtgärd förblir låst till dess, precis som förut — du kan titta, men du kan inte ändra något eller
 starta en klippning mot en karta som klipparen inte bekräftat.
 

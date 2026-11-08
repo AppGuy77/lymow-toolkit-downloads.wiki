@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Reporting-Bugs-and-Security) · [🇳🇱 Nederlands](Reporting-Bugs-and-Security-nl) · [🇩🇪 Deutsch](Reporting-Bugs-and-Security-de) · [🇫🇷 Français](Reporting-Bugs-and-Security-fr) · [🇪🇸 Español](Reporting-Bugs-and-Security-es) · [🇩🇰 Dansk](Reporting-Bugs-and-Security-da) · [🇫🇮 Suomi](Reporting-Bugs-and-Security-fi) · [🇸🇪 Svenska](Reporting-Bugs-and-Security-sv) · [🇨🇿 Čeština](Reporting-Bugs-and-Security-cs) · **🇸🇰 Slovenčina** · [🇭🇺 Magyar](Reporting-Bugs-and-Security-hu) · [🇪🇪 Eesti](Reporting-Bugs-and-Security-et) · [🇱🇻 Latviešu](Reporting-Bugs-and-Security-lv) · [🇱🇹 Lietuvių](Reporting-Bugs-and-Security-lt) · [🇮🇹 Italiano](Reporting-Bugs-and-Security-it) · [🇵🇹 Português](Reporting-Bugs-and-Security-pt)
+🌐 [🇬🇧 English](Reporting-Bugs-and-Security) · [🇳🇱 Nederlands](Reporting-Bugs-and-Security-nl) · [🇩🇪 Deutsch](Reporting-Bugs-and-Security-de) · [🇫🇷 Français](Reporting-Bugs-and-Security-fr) · [🇪🇸 Español](Reporting-Bugs-and-Security-es) · [🇩🇰 Dansk](Reporting-Bugs-and-Security-da) · [🇫🇮 Suomi](Reporting-Bugs-and-Security-fi) · [🇸🇪 Svenska](Reporting-Bugs-and-Security-sv) · [🇨🇿 Čeština](Reporting-Bugs-and-Security-cs) · **🇸🇰 Slovenčina** · [🇭🇺 Magyar](Reporting-Bugs-and-Security-hu) · [🇪🇪 Eesti](Reporting-Bugs-and-Security-et) · [🇱🇻 Latviešu](Reporting-Bugs-and-Security-lv) · [🇱🇹 Lietuvių](Reporting-Bugs-and-Security-lt) · [🇮🇹 Italiano](Reporting-Bugs-and-Security-it) · [🇵🇹 Português](Reporting-Bugs-and-Security-pt) · [🇨🇳 简体中文](Reporting-Bugs-and-Security-zh) · [🇵🇱 Polski](Reporting-Bugs-and-Security-pl) · [🇭🇷 Hrvatski](Reporting-Bugs-and-Security-hr) · [🇸🇮 Slovenščina](Reporting-Bugs-and-Security-sl) · [🇳🇴 Norsk bokmål](Reporting-Bugs-and-Security-nb) · [🇲🇾 Bahasa Melayu](Reporting-Bugs-and-Security-ms) · [🇮🇳 தமிழ்](Reporting-Bugs-and-Security-ta)
 
 # Hlásenie chýb a bezpečnostných problémov
 
@@ -15,7 +15,7 @@ je tam formulár, ktorý vás celým procesom prevedie.
 4. **Denník udalostí.** Prejdite do **[Rozšírených údajov](Advanced-Data-Tab-sk)** → Denník udalostí → **⬇️ Stiahnuť (.txt)**,
    pokrývajúc čas, keď to zlyhalo. Toto je zďaleka najužitočnejšia vec, ktorú môžete priložiť.
 5. Pri problémoch s RTK, spojením alebo „prešlo to do offline": **export denníka RTK** (CSV alebo TXT) a
-   **denník výpadkov** z ⚙️ Teplotnej mapy spojenia — pozri
+   **denník výpadkov** z ⚙️ Teplotnej mapy spojenia — pozrite
    **[Teplotné mapy RTK a spojenia](RTK-and-Link-Heat-Maps-sk)**.
 
 ### ⚠️ Skôr než niečo zverejníte
@@ -83,7 +83,8 @@ všetkých.
 
 - **Poruchy hardvéru, záruka a opravy** → kontaktujte Lymow. Toto je nezávislý komunitný
   projekt a nemá s nimi žiadny vzťah.
-- **Problémy s mapovaním** (kreslenie, delenie, zlučovanie zón) → to sa robí v oficiálnej aplikácii
-  Lymow cez Bluetooth.
+- **Problémy s mapovaním v oficiálnej aplikácii Lymow** → kontaktujte Lymow. Úpravy mapy vykonané z karty
+  **[Ovládanie](Remote-Tab-sk)** v Toolkite (premenovanie, odstránenie, zlúčenie a rozdelenie zón a ✏️ Upraviť mapu, v2.11.0) sú
+  vlastnou funkciou Toolkitu — problémy s nimi hláste tu.
 - **Chyby firmvéru** → Toolkit hlási to, čo hovorí kosačka; nedokáže zmeniť správanie
   firmvéru.

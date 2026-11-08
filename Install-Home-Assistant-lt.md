@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Install-Home-Assistant) · [🇳🇱 Nederlands](Install-Home-Assistant-nl) · [🇩🇪 Deutsch](Install-Home-Assistant-de) · [🇫🇷 Français](Install-Home-Assistant-fr) · [🇪🇸 Español](Install-Home-Assistant-es) · [🇩🇰 Dansk](Install-Home-Assistant-da) · [🇫🇮 Suomi](Install-Home-Assistant-fi) · [🇸🇪 Svenska](Install-Home-Assistant-sv) · [🇨🇿 Čeština](Install-Home-Assistant-cs) · [🇸🇰 Slovenčina](Install-Home-Assistant-sk) · [🇭🇺 Magyar](Install-Home-Assistant-hu) · [🇪🇪 Eesti](Install-Home-Assistant-et) · [🇱🇻 Latviešu](Install-Home-Assistant-lv) · **🇱🇹 Lietuvių** · [🇮🇹 Italiano](Install-Home-Assistant-it) · [🇵🇹 Português](Install-Home-Assistant-pt)
+🌐 [🇬🇧 English](Install-Home-Assistant) · [🇳🇱 Nederlands](Install-Home-Assistant-nl) · [🇩🇪 Deutsch](Install-Home-Assistant-de) · [🇫🇷 Français](Install-Home-Assistant-fr) · [🇪🇸 Español](Install-Home-Assistant-es) · [🇩🇰 Dansk](Install-Home-Assistant-da) · [🇫🇮 Suomi](Install-Home-Assistant-fi) · [🇸🇪 Svenska](Install-Home-Assistant-sv) · [🇨🇿 Čeština](Install-Home-Assistant-cs) · [🇸🇰 Slovenčina](Install-Home-Assistant-sk) · [🇭🇺 Magyar](Install-Home-Assistant-hu) · [🇪🇪 Eesti](Install-Home-Assistant-et) · [🇱🇻 Latviešu](Install-Home-Assistant-lv) · **🇱🇹 Lietuvių** · [🇮🇹 Italiano](Install-Home-Assistant-it) · [🇵🇹 Português](Install-Home-Assistant-pt) · [🇨🇳 简体中文](Install-Home-Assistant-zh) · [🇵🇱 Polski](Install-Home-Assistant-pl) · [🇭🇷 Hrvatski](Install-Home-Assistant-hr) · [🇸🇮 Slovenščina](Install-Home-Assistant-sl) · [🇳🇴 Norsk bokmål](Install-Home-Assistant-nb) · [🇲🇾 Bahasa Melayu](Install-Home-Assistant-ms) · [🇮🇳 தமிழ்](Install-Home-Assistant-ta)
 
 # Home Assistant programos (priedo) diegimas
 
@@ -62,8 +62,8 @@ slaptažodį bei 6 skaitmenų kodą. Tada žr. **[Pirmasis paleidimas ir prisiju
 > naršyklės.
 
 > **Pirmasis nustatymas atnaujinus į v1.50.0** (laida, kuri pridėjo šoninės juostos skydelį): jei
-> skydelis ar jūsų vejapjovės objektai iškart po atnaujinimo atrodo netinkamai, atidarykite Toolkit **Home
-> Assistant** sąranką, pasirinkite **Clear Data**, tada vėl **Nustatyti Home Assistant** — ir **prireikus pakartokite tai
+> skydelis ar jūsų vejapjovės objektai iškart po atnaujinimo atrodo netinkamai, atidarykite **Nustatymai → Home
+> Assistant → Home Assistant ir automatizacijos**, išjunkite **Įjungti Home Assistant ir automatizacijas**, pažymėję **vejapjovės įrenginius ir jų elementus** ir **valdymo skydelius ir sritį „Lawn“**, tada vėl jį įjunkite — ir **prireikus pakartokite tai
 > kelis kartus**, kol viskas atsidarys tvarkingai. Tai vienkartinis nusistovėjimas po ingress
 > pakeitimo, o ne jūsų vejapjovės gedimas.
 

@@ -1,4 +1,4 @@
-🌐 **🇬🇧 English** · [🇳🇱 Nederlands](Settings-Tab-nl) · [🇩🇪 Deutsch](Settings-Tab-de) · [🇫🇷 Français](Settings-Tab-fr) · [🇪🇸 Español](Settings-Tab-es) · [🇩🇰 Dansk](Settings-Tab-da) · [🇫🇮 Suomi](Settings-Tab-fi) · [🇸🇪 Svenska](Settings-Tab-sv) · [🇨🇿 Čeština](Settings-Tab-cs) · [🇸🇰 Slovenčina](Settings-Tab-sk) · [🇭🇺 Magyar](Settings-Tab-hu) · [🇪🇪 Eesti](Settings-Tab-et) · [🇱🇻 Latviešu](Settings-Tab-lv) · [🇱🇹 Lietuvių](Settings-Tab-lt) · [🇮🇹 Italiano](Settings-Tab-it) · [🇵🇹 Português](Settings-Tab-pt)
+🌐 **🇬🇧 English** · [🇳🇱 Nederlands](Settings-Tab-nl) · [🇩🇪 Deutsch](Settings-Tab-de) · [🇫🇷 Français](Settings-Tab-fr) · [🇪🇸 Español](Settings-Tab-es) · [🇩🇰 Dansk](Settings-Tab-da) · [🇫🇮 Suomi](Settings-Tab-fi) · [🇸🇪 Svenska](Settings-Tab-sv) · [🇨🇿 Čeština](Settings-Tab-cs) · [🇸🇰 Slovenčina](Settings-Tab-sk) · [🇭🇺 Magyar](Settings-Tab-hu) · [🇪🇪 Eesti](Settings-Tab-et) · [🇱🇻 Latviešu](Settings-Tab-lv) · [🇱🇹 Lietuvių](Settings-Tab-lt) · [🇮🇹 Italiano](Settings-Tab-it) · [🇵🇹 Português](Settings-Tab-pt) · [🇨🇳 简体中文](Settings-Tab-zh) · [🇵🇱 Polski](Settings-Tab-pl) · [🇭🇷 Hrvatski](Settings-Tab-hr) · [🇸🇮 Slovenščina](Settings-Tab-sl) · [🇳🇴 Norsk bokmål](Settings-Tab-nb) · [🇲🇾 Bahasa Melayu](Settings-Tab-ms) · [🇮🇳 தமிழ்](Settings-Tab-ta)
 
 # ⚙️ Settings Tab
 
@@ -24,7 +24,7 @@ Tick what moves:
 | | |
 |---|---|
 | **Zone & cut settings** | per-zone precision limits, link-guard modes, and cut settings (height, mowing speed, blade, pattern, spacing, perimeter), plus your global cut settings |
-| **Safety, guards, heat bands & freshness** | the whole Warnings & errors panel (canceling mows the Toolkit didn't start included), plus heat-map band thresholds and freshness day thresholds — greyed out while **Same settings for all mowers** is on, because every mower already has the same |
+| **Safety, guards, heat bands & freshness** | the whole Warnings & errors panel (canceling mows the Toolkit didn't start included), plus heat-map band thresholds and freshness day thresholds — grayed out while **Same settings for all mowers** is on, because every mower already has the same |
 | **Channel travel settings** | obstacle mode, channel deck height, wheel lift |
 | **Satellite image alignment** | the imagery offset you dragged into place |
 
@@ -78,10 +78,10 @@ Assistant add-on, another computer) keeps its own.
 👉 Full detail, every option, and what it deliberately won't do:
 **[Safety Guards and Auto-Recovery](Safety-Guards-and-Auto-Recovery)**
 
-## 💾 Maps — back up and restore ✅
+## 💾 Maps — back up & restore ✅
 
 Back up your current map, **name** your backups, **restore** a saved map, and **copy a map
-between two mowers** that share the same RTK base. Backups are cloud restore points, so you can
+between two mowers** that share the same RTK base (show the other mower's backups and restore one). Backups are cloud restore points, so you can
 restore them to the same mower or another one you own.
 
 👉 **[Maps, Zones and Backups](Maps-Zones-and-Backups)**
@@ -119,15 +119,15 @@ on its own. The levels that drive both are yours to set here, **per mower**, and
 Toolkit itself, so every browser and device you sign in from uses the same levels and an update keeps
 them. The defaults are exactly what the Toolkit did before these controls existed.
 
-- **Wi-Fi only — reconnect when the Wi-Fi signal is at least** (default -70 dBm). Lower it toward
+- **WiFi only — reconnect when the WiFi signal is at least** (default -70 dBm). Lower it toward
   -95 dBm if your mower works at a weak signal in part of the yard and the camera never came back on
   its own there.
 - **Wait for a minimum 4G signal before each 4G retry** (off by default: a lost 4G picture is retried
   every 5 seconds). Switch it on to make each retry wait for the 4G level on the slider that appears.
-- **Auto — leave Wi-Fi for 4G on**: **Dropped frames** (default, 5 per second against the picture's own
-  normal rate) or **Wi-Fi signal (dBm)**. Each choice shows its own slider. A picture under 3 frames a
+- **Auto — leave WiFi for 4G on**: **Dropped frames** (default, 5 per second against the picture's own
+  normal rate) or **WiFi signal (dBm)**. Each choice shows its own slider. A picture under 3 frames a
   second is always a reason to switch.
-- **Auto — return to Wi-Fi when the Wi-Fi signal is at least** (default -70 dBm). It always stays at
+- **Auto — return to WiFi when the WiFi signal is at least** (default -70 dBm). It always stays at
   least 5 dBm above the leave level, so Auto cannot flip back and forth; the Toolkit says so when it
   moves one to keep the gap.
 
@@ -138,7 +138,7 @@ to 0 is stronger, -65 dBm strong, -95 dBm very weak.
 
 ## 🌍 Account ✅
 
-Sign in from **any region** — US, Europe, Sydney, Hong Kong, Singapore — and there's a **Log out** button
+Sign in from **any region** — **US East (Ohio) — Americas**, **Europe (Ireland)**, **Asia Pacific (Sydney)**, **Asia Pacific (Hong Kong)**, **Asia Pacific (Singapore)** — and there's a **Log out** button
 in the header: **Log out of this device** to switch region or account, or **Log out of all devices**
 *(v2.8.0)* to end every session on your Lymow account at once — the official app on every phone, every
 Toolkit and Home Assistant add-on. Everyone then signs in again with your password. If your mower doesn't appear in the list, the
@@ -149,7 +149,7 @@ region is almost always why. See **[First Run and Sign-In](First-Run-and-Sign-In
 The **Lights** section (called *Night lights* before v2.7.2) controls two separate lights on the
 mower: the **headlight** it drives with at night, and the red/green **indicator LEDs** on its body.
 
-### 🌙 Drive at night
+### 🌙 Drive at night with lights
 
 This is the mower's own **Headlight Mode** (the same setting as in the Lymow app), set from here.
 The Toolkit writes the window **to the mower**, checks that the mower took it, and the mower then
@@ -184,7 +184,7 @@ A **manual** tap of the headlight switches it now, on the camera or the **[Overv
 The mower's red and green **body status LEDs** — what the Lymow app calls **Vehicle LED**. The
 toggle turns them **on or off**, and always shows the state the mower itself reports, so a change
 here shows in the official app too. Off keeps them dark; on lights them. Use **Include indicator
-LEDs** under *Drive at night* (above) if you want them on only during your night-light hours. In
+LEDs** under *Drive at night with lights* (above) if you want them on only during your night-light hours. In
 **Fleet Mode**, pick the mower from the section's selector — each mower's LEDs are its own.
 
 ## 🕐 Time zone 🧰
@@ -235,9 +235,8 @@ hours whether Auto Recharge & Resume is on or off (the official app does the sam
 - **Return to dock at** / **Resume after charging to** — 5–95% in 5% steps; resume is always above return.
 - **Hours** *(v2.12.0)* — **Fixed times** = the Start Time and End Time as you set them. **Sun & dew (automatic)** = the
   Toolkit works the hours out every day from the mower's position and writes them to the mower, so they hold with the
-  Toolkit closed. **Start mowing**: a set number of **Minutes after sunrise**, or **When the dew has dried** by the
-  weather forecast. **Stop mowing**: **At sunset** (minus **Minutes before sunset**), or **When dew sets in** by the
-  forecast — which can be well after dark on a dry evening. A forecast choice first asks you to agree to share your
+  Toolkit closed. **Start mowing**: a set number of **Minutes after sunrise**, or **When the dew has dried (weather forecast)**. **Stop mowing**: **At sunset** (minus **Minutes before sunset**), or **When dew sets in (weather forecast)**
+  — which can be well after dark on a dry evening. A forecast choice first asks you to agree to share your
   mower's **area** (its position rounded to about 11 km, never the exact spot) with the free Open-Meteo weather
   service; the forecast is asked only after you agree, every 3 hours and every day, and **Stop sharing** ends it. If
   the forecast cannot be had that day, the hours go by sunrise + your minutes and sunset, and the status line says so.
@@ -250,9 +249,9 @@ sends the mower back out after a charge. If the times ever look grayed out in th
 
 ## 🌐 Language 🧰
 
-**Show the Toolkit in** one of 17 languages: English (US), English (UK), Dutch, German, French,
-Spanish, Danish, Finnish, Swedish, Czech, Slovak, Hungarian, Estonian, Latvian, Lithuanian, Italian
-and Portuguese. Every tab, help hover, message and the wiki links follow it, and dates and times are
+**Show the Toolkit in** one of 24 languages: English (US), English (UK), Dutch, German, French,
+Spanish, Danish, Finnish, Swedish, Czech, Slovak, Hungarian, Estonian, Latvian, Lithuanian, Italian,
+Portuguese, Simplified Chinese, Polish, Croatian, Slovenian, Norwegian, Malay and Tamil. Every tab, help hover, message and the wiki links follow it, and dates and times are
 written the way your language writes them.
 
 The choice is **saved on the server**, so it is the standard for the whole installation — every
@@ -277,9 +276,9 @@ them against the official app.
 | **Mow in rain** | Whether the mower will mow in the rain. When it's off and rain is detected, the mower returns to the dock and you get a notification — and a schedule that fires during rain won't start a mow. |
 | **Charging Handbrake** | A parking brake for the dock: **On** locks the mower's wheels while it is charging so it cannot roll or be pushed off the charging contacts. **Off** leaves them free. *(Called "Charging lock" before v1.48.1.)* |
 | **Return to dock path** | The route home. **Direct Route** drives straight back across the lawn; **Follow Perimeter** goes round the zone edge instead — longer, but it keeps to the border. *(New in v1.48.1.)* |
-| **Ignore weeds & saplings during navigation** | The official app's switch *(v2.12.0)*: with Smart obstacle avoidance on, **On** lets the mower drive through weeds and thin saplings instead of steering around them; **Off** treats them as obstacles. Stored on the mower; only shown while obstacle avoidance is Smart. |
+| **Ignore weeds & saplings while traveling** | The official app's switch *(v2.12.0)*: with Smart obstacle avoidance on, **On** lets the mower drive over weeds and saplings while it travels with the blades off (to another zone or back to the dock) instead of steering around them; **Off** steers around them. Stored on the mower; only usable while obstacle avoidance is Smart, and the mower must be idle to change it. |
 
-All three are stored **on the mower**, so they apply to scheduled mows and to mows started from the
+All four are stored **on the mower**, so they apply to scheduled mows and to mows started from the
 official app too. When you change one, the Toolkit reads it back off the mower and only reports it
 saved once the mower confirms it.
 
@@ -291,7 +290,7 @@ saved once the mower confirms it.
 The dropdowns no longer show "Select…" — each starts on your mower's real setting. Until the mower
 has reported one, the control waits rather than showing a value it hasn't confirmed.
 
-## 📱 Phone access & notifications 🧰
+## 📱 Phone Access & Notifications 🧰
 
 A free secure link to reach the toolkit from anywhere — **no account to create, no router
 setup, no port forwarding** — plus a **QR code** to add it to your phone's home screen like
@@ -340,48 +339,25 @@ settings, where you can see and select the zones.
 
 👉 **[RTK and Link Heat Maps](RTK-and-Link-Heat-Maps)**
 
-## 🔑 Dashboard password
+## 🔑 Dashboard password — not in Settings
 
 The password protecting the web page itself — separate from your Lymow account. It's what
 stops anyone else on your network (or on the internet, if you enabled the remote link) from
 driving your mower. Pick a strong one.
 
-## 🔔 Updates ✅
+There is no password control in Settings. You set it on the Toolkit's first screen (**Create an app
+password**, at least 4 characters). To change it, use **Forgot password?** on the unlock screen: it clears
+the password so you can set a new one, and for safety it also signs the Toolkit out of your Lymow account,
+so you sign in to Lymow again afterwards — until you do, scheduled mows and the safety guards stop. Your
+maps, backups and settings are kept. See **[First Run and Sign-In](First-Run-and-Sign-In)**.
 
-New in **v1.44.0**. Tells you when a new version is out and, on Windows, macOS and Linux, can
-install it for you.
+A second lock for the same screen, **Two-Factor Authentication**, is in the **Security** section —
+see **[Two-Factor Authentication](Two-Factor-Authentication)**.
 
-| Control | What it does |
-|---|---|
-| **Check for updates** | Look right now instead of waiting for the next scheduled check |
-| **How often** | Hours, days, weekly, monthly — or never |
-| **Install updates automatically** | Off by default. Installs at the time you set below |
-| **Install at** | Time of day for automatic installs — pick one when the mower is normally docked |
-| **Rollback Version** | Go back to an earlier version (v1.44.0 and newer only) |
+## 🔔 Updates — its own tab
 
-It **never installs while a mower is working** — if **any** mower on the account is mowing, paused,
-docking or returning, the update waits until they are all docked or idle rather than skipping the day
-(every mower since v2.8.1, not only the one on screen).
-
-**v2.8.1 switches automatic updates on once for every install** (at the time set here, when every mower is
-idle), with a notice; turn it off here and it stays off. On Linux and macOS an update installs the new
-version's packages before it swaps any file.
-
-**Install at** runs on your **Time zone** section above, not on the
-clock of the machine hosting it — a NAS or server is very often set to UTC. Fixed in v1.45.0.
-
-On **Docker** and **Home Assistant** the Toolkit cannot replace itself, so its own automatic-install
-controls are hidden there: Docker updates with `docker compose pull` (the Updates tab has step-by-step
-**Turn on automatic updates** instructions with Watchtower, v2.8.1), and on Home Assistant the Toolkit
-switches on Home Assistant's own **Auto update** and **Watchdog** for the add-on (v2.8.1) and shows both
-switches here.
-
-Only real releases are offered; test builds are never advertised. Checking asks GitHub's public
-release page what the newest version is — nothing about you or your mower is sent, and you can
-turn it off entirely.
-
-Docker and Home Assistant show the notice but are updated their own way — see
-**[Updating](Updating)**.
+Updates is not a Settings section: since **v2.7.1** it is its own **Updates** tab, after Settings. Checking for
+updates, automatic installs, the install time and **Rollback Version** are all there — see **[Updating](Updating)**.
 
 ## Not finding a setting?
 

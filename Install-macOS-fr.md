@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Install-macOS) · [🇳🇱 Nederlands](Install-macOS-nl) · [🇩🇪 Deutsch](Install-macOS-de) · **🇫🇷 Français** · [🇪🇸 Español](Install-macOS-es) · [🇩🇰 Dansk](Install-macOS-da) · [🇫🇮 Suomi](Install-macOS-fi) · [🇸🇪 Svenska](Install-macOS-sv) · [🇨🇿 Čeština](Install-macOS-cs) · [🇸🇰 Slovenčina](Install-macOS-sk) · [🇭🇺 Magyar](Install-macOS-hu) · [🇪🇪 Eesti](Install-macOS-et) · [🇱🇻 Latviešu](Install-macOS-lv) · [🇱🇹 Lietuvių](Install-macOS-lt) · [🇮🇹 Italiano](Install-macOS-it) · [🇵🇹 Português](Install-macOS-pt)
+🌐 [🇬🇧 English](Install-macOS) · [🇳🇱 Nederlands](Install-macOS-nl) · [🇩🇪 Deutsch](Install-macOS-de) · **🇫🇷 Français** · [🇪🇸 Español](Install-macOS-es) · [🇩🇰 Dansk](Install-macOS-da) · [🇫🇮 Suomi](Install-macOS-fi) · [🇸🇪 Svenska](Install-macOS-sv) · [🇨🇿 Čeština](Install-macOS-cs) · [🇸🇰 Slovenčina](Install-macOS-sk) · [🇭🇺 Magyar](Install-macOS-hu) · [🇪🇪 Eesti](Install-macOS-et) · [🇱🇻 Latviešu](Install-macOS-lv) · [🇱🇹 Lietuvių](Install-macOS-lt) · [🇮🇹 Italiano](Install-macOS-it) · [🇵🇹 Português](Install-macOS-pt) · [🇨🇳 简体中文](Install-macOS-zh) · [🇵🇱 Polski](Install-macOS-pl) · [🇭🇷 Hrvatski](Install-macOS-hr) · [🇸🇮 Slovenščina](Install-macOS-sl) · [🇳🇴 Norsk bokmål](Install-macOS-nb) · [🇲🇾 Bahasa Melayu](Install-macOS-ms) · [🇮🇳 தமிழ்](Install-macOS-ta)
 
 # Installer sur macOS
 
@@ -24,7 +24,7 @@ Personne ne devrait accorder des droits d'administrateur sans raison, alors voic
 
 macOS possède une fonction de confidentialité appelée **Accès au réseau local** qui empêche les applications
 de communiquer avec les autres appareils de votre propre réseau tant que vous ne les avez pas autorisées. La caméra
-en direct de votre tondeuse, c'est exactement cela : une connexion directe entre ce Mac et la tondeuse sur votre Wi-Fi.
+en direct de votre tondeuse, c'est exactement cela : une connexion directe entre ce Mac et la tondeuse sur votre WiFi.
 
 macOS ne *demande* cette autorisation que pour certains types de connexion, et la caméra n'en fait pas partie.
 Installée comme application d'arrière-plan ordinaire, la connexion du Toolkit à la tondeuse est refusée par le
@@ -45,7 +45,7 @@ suivent. macOS interdit aux services d'arrière-plan de lire ces dossiers —
 même en root — donc un Toolkit installé dans l'un d'eux ne pourrait jamais démarrer. Il vous prévient quand il se
 déplace. Ensuite, la vraie installation se trouve là, et la copie que vous avez décompressée peut être supprimée.
 
-L'installateur télécharge aussi le petit assistant caméra **go2rtc** (nécessaire pour la caméra en direct en Wi-Fi) et un
+L'installateur télécharge aussi le petit assistant caméra **go2rtc** (nécessaire pour la caméra en direct en WiFi) et un
 **Python** pris en charge si votre Mac n'en a pas. Rien d'autre n'est installé au niveau du système.
 
 ## 3. Ouvrir
@@ -57,14 +57,14 @@ Double-cliquez sur **Lymow Toolkit** sur votre Bureau. Il ouvre **http://127.0.0
 le service s'il est arrêté. Puis suivez
 **[Premier démarrage et connexion](First-Run-and-Sign-In-fr)**.
 
-Depuis votre **iPhone/iPad** sur le même Wi-Fi, utilisez le lien `http://<IP-de-votre-Mac>:8787` affiché par
+Depuis votre **iPhone/iPad** sur le même WiFi, utilisez le lien `http://<your-Mac's-IP>:8787` affiché par
 `install.sh`, puis utilisez le code QR de l'application → **Sur l'écran d'accueil** pour le garder comme bouton
-d'application. (L'IP se trouve sous  → Réglages Système → Wi-Fi → Détails.) Si macOS demande d'autoriser
+d'application. (L'IP se trouve sous menu Pomme → Réglages Système → Wi-Fi → Détails.) Si macOS demande d'autoriser
 les connexions entrantes, cliquez sur **Autoriser**.
 
 ## L'arrêter
 
-Utilisez le bouton **Éteindre** du Toolkit, à côté de Se déconnecter. Il demande confirmation, parce que tant que
+Utilisez le bouton **Arrêter** du Toolkit, à côté de Se déconnecter. Il demande confirmation, parce que tant que
 le Toolkit est éteint, rien ne surveille la tondeuse — pas d'alertes, pas de reprise automatique, pas de pause
 automatique de sécurité.
 
@@ -110,7 +110,7 @@ de l'exécuter sur une machine toujours allumée : un Raspberry Pi, un NAS ou Ho
 **[Installer l'application HA (module complémentaire)](Install-Home-Assistant-fr)**.
 
 Notez que le toolkit n'a plus besoin d'être sur le même réseau que la tondeuse — tout passe par le cloud, sauf
-le chemin gratuit de la caméra en Wi-Fi. Voir **[Onglet Télécommande](Remote-Tab-fr)** pour ce que cela implique
+le chemin gratuit de la caméra en WiFi. Voir **[Onglet Télécommande](Remote-Tab-fr)** pour ce que cela implique
 pour la consommation de données de la caméra.
 
 ## Prérequis
@@ -132,7 +132,7 @@ Vous préférez un conteneur ? Utilisez plutôt le téléchargement **[Docker](I
 ## Mise à jour
 
 Depuis la v1.44.0, le Toolkit vous prévient quand une nouvelle version est disponible et peut l'installer pour vous —
-**Réglages → Mises à jour**, ou le ⚠️ dans l'en-tête. Pour mettre à jour à la main, téléchargez la version
+l'onglet **Mises à jour**, ou le ⚠️ dans l'en-tête. Pour mettre à jour à la main, téléchargez la version
 `lymow-mac` plus récente et relancez `sudo bash install.sh` ; il réutilise vos identifiants et vos sauvegardes.
 Voir **[Mise à jour](Updating-fr)**.
 

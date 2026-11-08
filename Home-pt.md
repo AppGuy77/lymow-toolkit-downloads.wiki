@@ -1,8 +1,8 @@
-🌐 [🇬🇧 English](Home) · [🇳🇱 Nederlands](Home-nl) · [🇩🇪 Deutsch](Home-de) · [🇫🇷 Français](Home-fr) · [🇪🇸 Español](Home-es) · [🇩🇰 Dansk](Home-da) · [🇫🇮 Suomi](Home-fi) · [🇸🇪 Svenska](Home-sv) · [🇨🇿 Čeština](Home-cs) · [🇸🇰 Slovenčina](Home-sk) · [🇭🇺 Magyar](Home-hu) · [🇪🇪 Eesti](Home-et) · [🇱🇻 Latviešu](Home-lv) · [🇱🇹 Lietuvių](Home-lt) · [🇮🇹 Italiano](Home-it) · **🇵🇹 Português**
+🌐 [🇬🇧 English](Home) · [🇳🇱 Nederlands](Home-nl) · [🇩🇪 Deutsch](Home-de) · [🇫🇷 Français](Home-fr) · [🇪🇸 Español](Home-es) · [🇩🇰 Dansk](Home-da) · [🇫🇮 Suomi](Home-fi) · [🇸🇪 Svenska](Home-sv) · [🇨🇿 Čeština](Home-cs) · [🇸🇰 Slovenčina](Home-sk) · [🇭🇺 Magyar](Home-hu) · [🇪🇪 Eesti](Home-et) · [🇱🇻 Latviešu](Home-lv) · [🇱🇹 Lietuvių](Home-lt) · [🇮🇹 Italiano](Home-it) · **🇵🇹 Português** · [🇨🇳 简体中文](Home-zh) · [🇵🇱 Polski](Home-pl) · [🇭🇷 Hrvatski](Home-hr) · [🇸🇮 Slovenščina](Home-sl) · [🇳🇴 Norsk bokmål](Home-nb) · [🇲🇾 Bahasa Melayu](Home-ms) · [🇮🇳 தமிழ்](Home-ta)
 
 # Wiki do Lymow Toolkit
 
-Um painel complementar gratuito para o robô corta-relva **Lymow One**. Executa-o no seu próprio
+Um painel complementar gratuito para o robô de corte de relva **Lymow One**. Executa-o no seu próprio
 computador, inicia sessão com **a sua própria conta Lymow** e ele controla o seu robô real — e ainda
 faz uma série de coisas que a aplicação oficial não consegue: um agendador a sério, um calendário do
 histórico de cortes, um mapa de frescura por zona, mapas de calor de RTK e da ligação de rádio, e
@@ -52,22 +52,23 @@ Também: **[Atualizar](Updating-pt)** · **[Desinstalar](Uninstalling-pt)**
 
 ---
 
-## Fleet Mode (v2)
+## Modo frota (v2)
 
-Operar dois ou mais robôs como um só: **[Fleet Mode](Fleet-Mode-pt)** — localizações, o mapa da frota, os controlos de frota,
+Operar dois ou mais robôs como um só: **[Modo frota](Fleet-Mode-pt)** — localizações, o mapa da frota, os controlos de frota,
 os separadores por robô, o Calendário de frota, a grelha de câmaras e as definições difundidas.
 
-## Como usar — os cinco separadores
+## Como usar — os seis separadores
 
-O painel tem cinco separadores. Cada um tem a sua própria página aqui:
+O painel tem seis separadores. Cada um tem a sua própria página aqui:
 
 | Separador | O que contém |
 |---|---|
 | 📊 **[Visão geral](Overview-Tab-pt)** | Estado em direto, o mapa, as camadas e os controlos Cortar / Pausa / Estação |
-| 📷 **[Comando](Remote-Tab-pt)** | Câmara em direto, conduza-o você mesmo, rotação das lâminas, LED, 4G ligado/desligado |
+| 📷 **[Comando](Remote-Tab-pt)** | Câmara em direto, conduza-o você mesmo, rotação das lâminas, luz, ligação da câmara WiFi / 4G, Editar mapa |
 | 🗓️ **[Calendário e agendamento](Calendar-and-Scheduling-pt)** | Calendário do histórico de cortes, frescura e o agendador |
 | 📜 **[Dados avançados](Advanced-Data-Tab-pt)** | Registo de eventos, diagnóstico, registos RTK, exportações |
 | ⚙️ **[Definições](Settings-Tab-pt)** | Proteções de segurança, cópias de segurança do mapa, conta, luzes noturnas, **fuso horário**, unidades, acesso remoto |
+| ⬆️ **[Atualizações](Updating-pt)** | Procurar atualizações, atualizações automáticas, reverter |
 
 ## Para aprofundar
 
@@ -86,7 +87,7 @@ O painel tem cinco separadores. Cada um tem a sua própria página aqui:
 
 Todos os termos da aplicação estão definidos **dentro da aplicação** — toque em **📖** ao lado da versão. Está agrupado por
 separador, é pesquisável, explica todas as abreviaturas, descreve o que fazem as opções de cada definição e cobre
-todos os 113 códigos de erro e de aviso do robô. Abre no separador em que já estiver.
+todos os 152 códigos de erro e de aviso do robô. Abre no separador em que já estiver.
 
 ## Quando algo corre mal
 
@@ -116,5 +117,4 @@ melhor como [issues](https://github.com/AppGuy77/lymow-toolkit-downloads/issues/
 ## Agradecimentos
 
 **[d3dfantasy99/Lymow-HA](https://github.com/d3dfantasy99/Lymow-HA)** — a integração do Home Assistant
-para o Lymow One e a referência de autoridade do protocolo do dispositivo em que este
-projeto assenta. Um enorme obrigado a esse projeto e aos seus autores.
+para o Lymow One, que ajudou este projeto a arrancar. Um enorme obrigado a esse projeto e aos seus autores.

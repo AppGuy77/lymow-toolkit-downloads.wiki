@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Remote-Access-and-Phone) · [🇳🇱 Nederlands](Remote-Access-and-Phone-nl) · [🇩🇪 Deutsch](Remote-Access-and-Phone-de) · [🇫🇷 Français](Remote-Access-and-Phone-fr) · [🇪🇸 Español](Remote-Access-and-Phone-es) · [🇩🇰 Dansk](Remote-Access-and-Phone-da) · [🇫🇮 Suomi](Remote-Access-and-Phone-fi) · [🇸🇪 Svenska](Remote-Access-and-Phone-sv) · [🇨🇿 Čeština](Remote-Access-and-Phone-cs) · [🇸🇰 Slovenčina](Remote-Access-and-Phone-sk) · [🇭🇺 Magyar](Remote-Access-and-Phone-hu) · [🇪🇪 Eesti](Remote-Access-and-Phone-et) · [🇱🇻 Latviešu](Remote-Access-and-Phone-lv) · [🇱🇹 Lietuvių](Remote-Access-and-Phone-lt) · **🇮🇹 Italiano** · [🇵🇹 Português](Remote-Access-and-Phone-pt)
+🌐 [🇬🇧 English](Remote-Access-and-Phone) · [🇳🇱 Nederlands](Remote-Access-and-Phone-nl) · [🇩🇪 Deutsch](Remote-Access-and-Phone-de) · [🇫🇷 Français](Remote-Access-and-Phone-fr) · [🇪🇸 Español](Remote-Access-and-Phone-es) · [🇩🇰 Dansk](Remote-Access-and-Phone-da) · [🇫🇮 Suomi](Remote-Access-and-Phone-fi) · [🇸🇪 Svenska](Remote-Access-and-Phone-sv) · [🇨🇿 Čeština](Remote-Access-and-Phone-cs) · [🇸🇰 Slovenčina](Remote-Access-and-Phone-sk) · [🇭🇺 Magyar](Remote-Access-and-Phone-hu) · [🇪🇪 Eesti](Remote-Access-and-Phone-et) · [🇱🇻 Latviešu](Remote-Access-and-Phone-lv) · [🇱🇹 Lietuvių](Remote-Access-and-Phone-lt) · **🇮🇹 Italiano** · [🇵🇹 Português](Remote-Access-and-Phone-pt) · [🇨🇳 简体中文](Remote-Access-and-Phone-zh) · [🇵🇱 Polski](Remote-Access-and-Phone-pl) · [🇭🇷 Hrvatski](Remote-Access-and-Phone-hr) · [🇸🇮 Slovenščina](Remote-Access-and-Phone-sl) · [🇳🇴 Norsk bokmål](Remote-Access-and-Phone-nb) · [🇲🇾 Bahasa Melayu](Remote-Access-and-Phone-ms) · [🇮🇳 தமிழ்](Remote-Access-and-Phone-ta)
 
 # Accesso remoto e il tuo telefono
 
@@ -16,7 +16,7 @@ Trova l'indirizzo del computer su cui gira il Toolkit:
 | Sistema | Come |
 |---|---|
 | Windows | `ipconfig` in PowerShell → **IPv4 Address** |
-| macOS |  → Impostazioni di Sistema → Wi-Fi → Dettagli |
+| macOS | menu Apple → Impostazioni di Sistema → Wi-Fi → Dettagli |
 | Linux | `hostname -I` oppure `ip addr` |
 | Home Assistant | l'IP della tua macchina Home Assistant |
 
@@ -27,7 +27,7 @@ Se non si collega, è quasi sempre il **firewall** del computer — vedi
 
 ## Da fuori casa — il collegamento permanente
 
-In **[Impostazioni](Settings-Tab-it)** → Telefono e accesso remoto, il Toolkit ti dà un collegamento che
+In **[Impostazioni](Settings-Tab-it)** → Accesso dal telefono e notifiche, il Toolkit ti dà un collegamento che
 funziona da ovunque tramite internet.
 
 - **Permanente.** L'indirizzo **resta lo stesso** dopo un riavvio del robot o del Toolkit. (Nelle
@@ -84,7 +84,7 @@ internet e una macchina con le lame.
   il collegamento remoto. Se te la cavi con una VPN verso la tua rete di casa, è l'opzione
   più sicura di tutte.
 - **Spegnilo quando non ti serve.** Usa l'interruttore **Accesso da fuori casa** accanto al pulsante
-  QR (vedi [sopra](#turning-away-from-home-access-off)) — spento chiude il tunnel
+  QR (vedi [sopra](#disattivare-laccesso-da-fuori-casa)) — spento chiude il tunnel
   completamente, e con una VPN entri comunque.
 - **Le password sbagliate sono limitate.** Cinque accessi falliti bloccano quel dispositivo per 15
   minuti. Vale per singolo dispositivo, quindi chi tira a indovinare sul tuo collegamento da fuori casa non può bloccare *te*.

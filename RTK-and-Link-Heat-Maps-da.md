@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](RTK-and-Link-Heat-Maps) · [🇳🇱 Nederlands](RTK-and-Link-Heat-Maps-nl) · [🇩🇪 Deutsch](RTK-and-Link-Heat-Maps-de) · [🇫🇷 Français](RTK-and-Link-Heat-Maps-fr) · [🇪🇸 Español](RTK-and-Link-Heat-Maps-es) · **🇩🇰 Dansk** · [🇫🇮 Suomi](RTK-and-Link-Heat-Maps-fi) · [🇸🇪 Svenska](RTK-and-Link-Heat-Maps-sv) · [🇨🇿 Čeština](RTK-and-Link-Heat-Maps-cs) · [🇸🇰 Slovenčina](RTK-and-Link-Heat-Maps-sk) · [🇭🇺 Magyar](RTK-and-Link-Heat-Maps-hu) · [🇪🇪 Eesti](RTK-and-Link-Heat-Maps-et) · [🇱🇻 Latviešu](RTK-and-Link-Heat-Maps-lv) · [🇱🇹 Lietuvių](RTK-and-Link-Heat-Maps-lt) · [🇮🇹 Italiano](RTK-and-Link-Heat-Maps-it) · [🇵🇹 Português](RTK-and-Link-Heat-Maps-pt)
+🌐 [🇬🇧 English](RTK-and-Link-Heat-Maps) · [🇳🇱 Nederlands](RTK-and-Link-Heat-Maps-nl) · [🇩🇪 Deutsch](RTK-and-Link-Heat-Maps-de) · [🇫🇷 Français](RTK-and-Link-Heat-Maps-fr) · [🇪🇸 Español](RTK-and-Link-Heat-Maps-es) · **🇩🇰 Dansk** · [🇫🇮 Suomi](RTK-and-Link-Heat-Maps-fi) · [🇸🇪 Svenska](RTK-and-Link-Heat-Maps-sv) · [🇨🇿 Čeština](RTK-and-Link-Heat-Maps-cs) · [🇸🇰 Slovenčina](RTK-and-Link-Heat-Maps-sk) · [🇭🇺 Magyar](RTK-and-Link-Heat-Maps-hu) · [🇪🇪 Eesti](RTK-and-Link-Heat-Maps-et) · [🇱🇻 Latviešu](RTK-and-Link-Heat-Maps-lv) · [🇱🇹 Lietuvių](RTK-and-Link-Heat-Maps-lt) · [🇮🇹 Italiano](RTK-and-Link-Heat-Maps-it) · [🇵🇹 Português](RTK-and-Link-Heat-Maps-pt) · [🇨🇳 简体中文](RTK-and-Link-Heat-Maps-zh) · [🇵🇱 Polski](RTK-and-Link-Heat-Maps-pl) · [🇭🇷 Hrvatski](RTK-and-Link-Heat-Maps-hr) · [🇸🇮 Slovenščina](RTK-and-Link-Heat-Maps-sl) · [🇳🇴 Norsk bokmål](RTK-and-Link-Heat-Maps-nb) · [🇲🇾 Bahasa Melayu](RTK-and-Link-Heat-Maps-ms) · [🇮🇳 தமிழ்](RTK-and-Link-Heat-Maps-ta)
 
 # RTK- og forbindelsesvarmekort
 
@@ -126,7 +126,7 @@ Grænsen og radiussen ved ladestationen bruger **▼ ▲-knapper med et felt, du
 knap nede for at gå hurtigt; trinstørrelsen bliver finere, jo mindre tallet er, så 0,05 m er lige så let at
 ramme som 87 m — hvilket en skyder, der spænder over hele intervallet, aldrig kunne, især med en tommelfinger.
 
-**Begge går op til 100 m.** Det lyder absurd for en græsplæne, og for en græsplæne er det det også. Det findes til ladestationer
+**Grænsen går op til 100 m; radius omkring ladestationen går op til 15 m.** En grænse på 100 m lyder absurd for en græsplæne, og for en græsplæne er det det også. Det findes til ladestationer
 inde i en garage, en lade eller gemt bag huset, hvor plæneklipperen kan rapportere *ti-tal af meters*
 usikkerhed, indtil den bakker ud i det fri. At sætte en grænse så højt er reelt det samme som at sige
 „vogt ikke her“ — hvilket er præcis rigtigt et sted, hvor plæneklipperen alligevel navigerer på sit kamera.
@@ -145,15 +145,15 @@ forbindelsen falder ud dér hver eneste gang, og mange af de steder bliver plæn
 holde sporet perfekt på sit kamera. At stoppe klipningen dér er ikke sikkerhed, det er bare en
 afbrydelse. Men to zoner længere væk, ved siden af en vej, er en tabt forbindelse virkelig en grund til at stoppe.
 
-Så hver zone og kanal kan sættes til en af tre adfærder:
+Så hver zone og kanal beholder din globale adfærd, medmindre du giver den en af to tilsidesættelser:
 
 | Adfærd | Hvad der sker dér |
 |---|---|
-| **Pause som normalt** (standard) | Bruger din globale indstilling for forbindelsesvagten |
-| **Kun ved fuldt udfald** | Et reelt udfald sætter stadig på pause; en blot *svag* forbindelse ignoreres **her** |
+| *Ingen tilsidesættelse* (standard) | Bruger din globale indstilling for forbindelsesvagten. **Ryd tilsidesættelse for de valgte** sætter et sted tilbage hertil |
+| **Kun ved fuldt udfald (ignorer svagt)** | Et reelt udfald sætter stadig på pause; en blot *svag* forbindelse ignoreres **her** |
 | **Sæt aldrig på pause her** | Forbindelsesvagten er helt slået fra for det sted |
 
-- Vælg zoner/kanaler på kortet, åbn 📡 **Forbindelsesvarmekort ⚙️**, vælg adfærden, og tryk på
+- Vælg zoner/kanaler på kortet, åbn 📡 **Forbindelsesvarmekort ⚙️**, vælg **Adfærd for de valgte**, og tryk på
   **Gem adfærd for de valgte**. Gemte steder viser et 📡-mærke, når du holder musen over dem.
 - Hvor plæneklipperen kan befinde sig i mere end én på samme tid, gælder det **strengeste** valg — en
   undtagelse tilsidesætter aldrig en strengere nabo.
@@ -178,7 +178,7 @@ Vagterne, der handler på alt dette — at sætte klipningen på pause og genopt
    fysik; planlæg uden om dem.
 4. **Sæt præcisionsgrænser per zone** — strenge, hvor en fejl er dyr, løse, hvor den ikke er.
 5. **Undtag de bekræftede døde LoRa-pletter** — dem, forbindelsesvarmekortet viser røde hver gang, og hvor du
-   ved, at plæneklipperen kører fint videre. Brug *Kun ved fuldt udfald* først; grib kun til *Sæt aldrig på pause her*
+   ved, at plæneklipperen kører fint videre. Brug *Kun ved fuldt udfald (ignorer svagt)* først; grib kun til *Sæt aldrig på pause her*
    dér, hvor selv et fuldt udfald ikke giver problemer.
 6. **Slå værnene til** i hvert varmekorts ⚙️-vindue, så plæneklipperen faktisk holder pause i stedet for at klippe i
    blinde. Hvert værn virker af sig selv — intet i Indstillinger behøver at være slået til, og vinduet viser live,

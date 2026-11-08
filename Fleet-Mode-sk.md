@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Fleet-Mode) · [🇳🇱 Nederlands](Fleet-Mode-nl) · [🇩🇪 Deutsch](Fleet-Mode-de) · [🇫🇷 Français](Fleet-Mode-fr) · [🇪🇸 Español](Fleet-Mode-es) · [🇩🇰 Dansk](Fleet-Mode-da) · [🇫🇮 Suomi](Fleet-Mode-fi) · [🇸🇪 Svenska](Fleet-Mode-sv) · [🇨🇿 Čeština](Fleet-Mode-cs) · **🇸🇰 Slovenčina** · [🇭🇺 Magyar](Fleet-Mode-hu) · [🇪🇪 Eesti](Fleet-Mode-et) · [🇱🇻 Latviešu](Fleet-Mode-lv) · [🇱🇹 Lietuvių](Fleet-Mode-lt) · [🇮🇹 Italiano](Fleet-Mode-it) · [🇵🇹 Português](Fleet-Mode-pt)
+🌐 [🇬🇧 English](Fleet-Mode) · [🇳🇱 Nederlands](Fleet-Mode-nl) · [🇩🇪 Deutsch](Fleet-Mode-de) · [🇫🇷 Français](Fleet-Mode-fr) · [🇪🇸 Español](Fleet-Mode-es) · [🇩🇰 Dansk](Fleet-Mode-da) · [🇫🇮 Suomi](Fleet-Mode-fi) · [🇸🇪 Svenska](Fleet-Mode-sv) · [🇨🇿 Čeština](Fleet-Mode-cs) · **🇸🇰 Slovenčina** · [🇭🇺 Magyar](Fleet-Mode-hu) · [🇪🇪 Eesti](Fleet-Mode-et) · [🇱🇻 Latviešu](Fleet-Mode-lv) · [🇱🇹 Lietuvių](Fleet-Mode-lt) · [🇮🇹 Italiano](Fleet-Mode-it) · [🇵🇹 Português](Fleet-Mode-pt) · [🇨🇳 简体中文](Fleet-Mode-zh) · [🇵🇱 Polski](Fleet-Mode-pl) · [🇭🇷 Hrvatski](Fleet-Mode-hr) · [🇸🇮 Slovenščina](Fleet-Mode-sl) · [🇳🇴 Norsk bokmål](Fleet-Mode-nb) · [🇲🇾 Bahasa Melayu](Fleet-Mode-ms) · [🇮🇳 தமிழ்](Fleet-Mode-ta)
 
 # Režim flotily
 
@@ -26,20 +26,20 @@ Zóny každej kosačky na jednej mape, obrys každej kosačky vo **vlastnej farb
 
 Plávajúca lišta zostáva. Mení sa to, kam príkaz smeruje:
 
-- **Spustiť kosenie:** tlačidlo Kosiť je vždy v lište, aj keď je iná kosačka vonku alebo pozastavená, takže môžete kosačky posielať von jednu po druhej. Vyberte zóny na mape flotily — od ktorejkoľvek kosačky — a každá zóna sa pošle kosačke, ktorej patrí. Nič nevybrané = vyberiete, ktoré kosačky pokosia všetky svoje zóny. Tak či tak ponúkne výber len kosačky, ktoré môžu práve teraz začať — tá, ktorá už kosí, ide do stanice alebo má nedokončené kosenie na pokračovanie, sa neuvádza.
+- **Spustiť kosenie:** tlačidlo Spustiť kosenie je vždy v lište, aj keď je iná kosačka vonku alebo pozastavená, takže môžete kosačky posielať von jednu po druhej. Vyberte zóny na mape flotily — od ktorejkoľvek kosačky — a každá zóna sa pošle kosačke, ktorej patrí. Nič nevybrané = vyberiete, ktoré kosačky pokosia všetky svoje zóny. Tak či tak ponúkne výber len kosačky, ktoré môžu práve teraz začať — tá, ktorá už kosí, ide do stanice alebo má nedokončené kosenie na pokračovanie, sa neuvádza.
 - **Pozastaviť, Pokračovať, Dok, Zrušiť úlohu, Vymazať poruchu:** otvorí sa výber s **len tými kosačkami, na ktoré sa akcia práve vzťahuje** — kosiace pre Pozastaviť, pozastavené pre Pokračovať, s poruchou pre Vymazať poruchu. Ťuknutím vyberte, potvrďte. Pozastavená kosačka má vždy tlačidlo **Pokračovať**, na každej stránke, aj keď iná kosačka kosí.
 - Nabíjajúcej sa kosačke s **nedokončeným kosením** sa ponúkne **Pokračovať**, nikdy Spustiť kosenie (Spustenie by zvyšok kosenia zahodilo). Dok je skrytý, kým kosačka dokuje, nabíja sa alebo je nabitá.
-- **Viacfázové kosenie** v režime flotily: vyberte zóny, nastavte fázy, Spustiť — každá kosačka vykoná vlastné viacfázové kosenie so svojimi zónami.
+- **Viacnásobné kosenie** v režime flotily: vyberte zóny, nastavte prejazdy, Spustiť — každá kosačka vykoná vlastné viacnásobné kosenie so svojimi zónami.
 
-Každý príkaz, ktorý flotila pošle, sa zapíše do protokolu udalostí danej kosačky: "Príkaz odoslaný: Vymazať poruchu (výber flotily)".
+Každý príkaz, ktorý flotila pošle, sa zapíše do denníka udalostí danej kosačky: „🧹 Vymazanie chyby odoslané — odoslal: Výber flotily“.
 
 ## Karty pre jednotlivé kosačky
 
-V režime flotily získajú **Diaľkové ovládanie**, **Pokročilé údaje** a **Nastavenia** hore výber **Kosačka** s kosačkami vo zvolenej lokalite. Vyberte kosačku a všetko na karte sa pre ňu znova načíta: Diaľkové ovládanie znova pripojí socket a kameru, Pokročilé údaje znova načítajú každý protokol a panel, Nastavenia znova načítajú svoje sekcie pre danú kosačku (Varovania a chyby, Dobitie a pokračovanie, Parametre, Mapy). Zmena lokality v hlavičke znova naplní výbery a prepne každú kartu na kosačku z tejto lokality.
+V režime flotily získajú **Ovládanie**, **Rozšírené údaje** a **Nastavenia** hore výber **Kosačka** s kosačkami vo zvolenej lokalite. Vyberte kosačku a všetko na karte sa pre ňu znova načíta: Ovládanie znova pripojí socket a kameru, Rozšírené údaje znova načítajú každý denník a panel, Nastavenia znova načítajú svoje sekcie pre danú kosačku (Upozornenia a chyby, Dobitie a pokračovanie, Možnosti kosenia, Mapy). Zmena lokality v hlavičke znova naplní výbery a prepne každú kartu na kosačku z tejto lokality.
 
 ## Kalendár
 
-Kalendár uvádza zóny každej kosačky. Vyberte zóny ktorejkoľvek kosačky — každá kosí svoje vlastné — alebo naplánujte "všetky zóny" pre každú kosačku v lokalite. Plán sa ukladá pre každú kosačku (jedna kópia pre každú, zviazané dohromady), takže Povoliť, Spustiť teraz, Preskočiť a Odstrániť pôsobia na kópiu každej kosačky. Výbery cez viac máp sa tiež zoskupujú podľa kosačiek.
+Kalendár uvádza zóny každej kosačky. Vyberte zóny ktorejkoľvek kosačky — každá kosí svoje vlastné — alebo naplánujte „všetky zóny“ pre každú kosačku v lokalite. Plán sa ukladá pre každú kosačku (jedna kópia pre každú, zviazané dohromady), takže Zapnúť / vypnúť, ▶ Teraz, Preskočiť a Odstrániť pôsobia na kópiu každej kosačky. Výbery cez viac máp sa tiež zoskupujú podľa kosačiek.
 
 ## Kamery
 
@@ -53,12 +53,12 @@ Kalendár uvádza zóny každej kosačky. Vyberte zóny ktorejkoľvek kosačky �
 ## Ukladanie a odosielanie nastavení kosenia
 
 V režime flotily **Uložiť** bez výberu zapíše do **všetkých zón každej kosačky na mape**; pri vybraných zónach
-sa opýta **Vybrané zóny** alebo **Všetky zóny** a nastavenia každej zóny pôjdu kosačke, ktorá ju vlastní *(v2.10.3)*.
+sa opýta **Vybrané zóny** alebo **VŠETKY zóny** a nastavenia každej zóny pôjdu kosačke, ktorá ju vlastní *(v2.10.3)*.
 **Nastavenia → Odoslať iným kosačkám** jedným tlačidlom, **Odoslať do všetkých zón**, pošle nastavenia kosenia zobrazené v Prehľade
 do všetkých zón kosačiek, ktoré vyberiete (na začiatku je vybraná každá kosačka). Zápis do každej kosačky sa načíta späť a
-potvrdí v jej zázname udalostí. **Kosiť** bez výberu sa stále najprv opýta, ktoré kosačky, takže môžete kosiť všetky zóny
+potvrdí v jej denníku udalostí. **Spustiť kosenie** bez výberu sa stále najprv opýta, ktoré kosačky, takže môžete kosiť všetky zóny
 len jednej z nich.
 
 ## Varovania a chyby (pre každú kosačku)
 
-**Automatické pokračovanie po zastavení** teraz funguje samostatne. Porucha kosačku zastaví, Toolkit počká vaše oneskorenie, vymaže poruchu a pošle Pokračovať, až **Pokusov na poruchu**-krát. V zozname porúch **poruchu vypnete** (kosačka potom na vás čaká) alebo jej dáte vlastný počet pokusov. **Povoliť bezpečnostnú auto-pauzu** určuje len to, či Toolkit kosačku sám zastaví, keď sa uprostred kosenia objaví porucha alebo odpor. Každá porucha sa zaznamená menom bez ohľadu na prepínače, spolu s tým, čo Toolkit urobil.
+**Automaticky pokračovať po zastavení** teraz funguje samostatne. Porucha kosačku zastaví, Toolkit počká vaše oneskorenie, vymaže poruchu a pošle Pokračovať, až **Pokusy**-krát. V zozname porúch **poruchu vypnete** (kosačka potom na vás čaká) alebo jej dáte vlastný počet pokusov. **Povoliť bezpečnostné automatické pozastavenie** určuje len to, či Toolkit kosačku sám zastaví, keď sa uprostred kosenia objaví porucha alebo odpor. Každá porucha sa zaznamená menom bez ohľadu na prepínače, spolu s tým, čo Toolkit urobil.

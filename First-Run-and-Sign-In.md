@@ -1,4 +1,4 @@
-🌐 **🇬🇧 English** · [🇳🇱 Nederlands](First-Run-and-Sign-In-nl) · [🇩🇪 Deutsch](First-Run-and-Sign-In-de) · [🇫🇷 Français](First-Run-and-Sign-In-fr) · [🇪🇸 Español](First-Run-and-Sign-In-es) · [🇩🇰 Dansk](First-Run-and-Sign-In-da) · [🇫🇮 Suomi](First-Run-and-Sign-In-fi) · [🇸🇪 Svenska](First-Run-and-Sign-In-sv) · [🇨🇿 Čeština](First-Run-and-Sign-In-cs) · [🇸🇰 Slovenčina](First-Run-and-Sign-In-sk) · [🇭🇺 Magyar](First-Run-and-Sign-In-hu) · [🇪🇪 Eesti](First-Run-and-Sign-In-et) · [🇱🇻 Latviešu](First-Run-and-Sign-In-lv) · [🇱🇹 Lietuvių](First-Run-and-Sign-In-lt) · [🇮🇹 Italiano](First-Run-and-Sign-In-it) · [🇵🇹 Português](First-Run-and-Sign-In-pt)
+🌐 **🇬🇧 English** · [🇳🇱 Nederlands](First-Run-and-Sign-In-nl) · [🇩🇪 Deutsch](First-Run-and-Sign-In-de) · [🇫🇷 Français](First-Run-and-Sign-In-fr) · [🇪🇸 Español](First-Run-and-Sign-In-es) · [🇩🇰 Dansk](First-Run-and-Sign-In-da) · [🇫🇮 Suomi](First-Run-and-Sign-In-fi) · [🇸🇪 Svenska](First-Run-and-Sign-In-sv) · [🇨🇿 Čeština](First-Run-and-Sign-In-cs) · [🇸🇰 Slovenčina](First-Run-and-Sign-In-sk) · [🇭🇺 Magyar](First-Run-and-Sign-In-hu) · [🇪🇪 Eesti](First-Run-and-Sign-In-et) · [🇱🇻 Latviešu](First-Run-and-Sign-In-lv) · [🇱🇹 Lietuvių](First-Run-and-Sign-In-lt) · [🇮🇹 Italiano](First-Run-and-Sign-In-it) · [🇵🇹 Português](First-Run-and-Sign-In-pt) · [🇨🇳 简体中文](First-Run-and-Sign-In-zh) · [🇵🇱 Polski](First-Run-and-Sign-In-pl) · [🇭🇷 Hrvatski](First-Run-and-Sign-In-hr) · [🇸🇮 Slovenščina](First-Run-and-Sign-In-sl) · [🇳🇴 Norsk bokmål](First-Run-and-Sign-In-nb) · [🇲🇾 Bahasa Melayu](First-Run-and-Sign-In-ms) · [🇮🇳 தமிழ்](First-Run-and-Sign-In-ta)
 
 # First Run and Sign-In
 
@@ -22,7 +22,7 @@ There are **two separate logins**, and mixing them up is the most common first-r
 From a phone or another computer, use `http://<that-computer's-IP>:8787`.
 
 *(v2.9)* If another program already uses 8787, the Toolkit takes the next free port (8788, 8789, then 8792–8799) and
-keeps it from then on; the shortcuts, the tray, the phone QR code and **Settings → Remote access** show the real
+keeps it from then on; the shortcuts, the tray, the phone QR code and **Settings → Phone Access & Notifications** show the real
 link.
 
 ## Step 2 — Set your dashboard password
@@ -52,11 +52,11 @@ get to your mower with just a new password.
 Pick your **region** and sign in. The region has to match the one your Lymow account was
 created in:
 
-- **US**
-- **Europe**
-- **Sydney**
-- **Hong Kong**
-- **Singapore**
+- **US East (Ohio) — Americas**
+- **Europe (Ireland)**
+- **Asia Pacific (Sydney)**
+- **Asia Pacific (Hong Kong)**
+- **Asia Pacific (Singapore)**
 
 > **Mower not showing up?** Nine times out of ten it's the wrong region. Use **Log out** →
 > **Log out of this device** in the header and sign in again with a different one.

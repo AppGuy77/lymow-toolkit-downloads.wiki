@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Calendar-and-Scheduling) · [🇳🇱 Nederlands](Calendar-and-Scheduling-nl) · [🇩🇪 Deutsch](Calendar-and-Scheduling-de) · [🇫🇷 Français](Calendar-and-Scheduling-fr) · [🇪🇸 Español](Calendar-and-Scheduling-es) · [🇩🇰 Dansk](Calendar-and-Scheduling-da) · [🇫🇮 Suomi](Calendar-and-Scheduling-fi) · [🇸🇪 Svenska](Calendar-and-Scheduling-sv) · [🇨🇿 Čeština](Calendar-and-Scheduling-cs) · [🇸🇰 Slovenčina](Calendar-and-Scheduling-sk) · [🇭🇺 Magyar](Calendar-and-Scheduling-hu) · [🇪🇪 Eesti](Calendar-and-Scheduling-et) · [🇱🇻 Latviešu](Calendar-and-Scheduling-lv) · [🇱🇹 Lietuvių](Calendar-and-Scheduling-lt) · [🇮🇹 Italiano](Calendar-and-Scheduling-it) · **🇵🇹 Português**
+🌐 [🇬🇧 English](Calendar-and-Scheduling) · [🇳🇱 Nederlands](Calendar-and-Scheduling-nl) · [🇩🇪 Deutsch](Calendar-and-Scheduling-de) · [🇫🇷 Français](Calendar-and-Scheduling-fr) · [🇪🇸 Español](Calendar-and-Scheduling-es) · [🇩🇰 Dansk](Calendar-and-Scheduling-da) · [🇫🇮 Suomi](Calendar-and-Scheduling-fi) · [🇸🇪 Svenska](Calendar-and-Scheduling-sv) · [🇨🇿 Čeština](Calendar-and-Scheduling-cs) · [🇸🇰 Slovenčina](Calendar-and-Scheduling-sk) · [🇭🇺 Magyar](Calendar-and-Scheduling-hu) · [🇪🇪 Eesti](Calendar-and-Scheduling-et) · [🇱🇻 Latviešu](Calendar-and-Scheduling-lv) · [🇱🇹 Lietuvių](Calendar-and-Scheduling-lt) · [🇮🇹 Italiano](Calendar-and-Scheduling-it) · **🇵🇹 Português** · [🇨🇳 简体中文](Calendar-and-Scheduling-zh) · [🇵🇱 Polski](Calendar-and-Scheduling-pl) · [🇭🇷 Hrvatski](Calendar-and-Scheduling-hr) · [🇸🇮 Slovenščina](Calendar-and-Scheduling-sl) · [🇳🇴 Norsk bokmål](Calendar-and-Scheduling-nb) · [🇲🇾 Bahasa Melayu](Calendar-and-Scheduling-ms) · [🇮🇳 தமிழ்](Calendar-and-Scheduling-ta)
 
 # 🗓️ Calendário e agendamento
 
@@ -66,8 +66,9 @@ A sua escolha de ligado/desligado é memorizada e verificada de novo sempre que 
 Comece por **Agendar um corte**, no separador Visão geral ou no Calendário.
 
 **Quando começa** *(v2.9.2)*: um corte agendado espera até a bateria atingir o nível de retoma de **Recarregar e retomar**
-(**80%** quando Recarregar e retomar está desligado) e, com Recarregar e retomar ligado, só começa dentro do seu horário
-**Hora de início – Hora de fim**. Se esse horário se esgotar nesse dia, o corte é **ignorado** e recebe um aviso (registo de
+(**80%** quando Recarregar e retomar automático está desligado) e, com **Não incomodar** ligado, só começa dentro do seu horário
+**Hora de início – Hora de fim** — esteja Recarregar e retomar automático ligado ou desligado *(v2.12)*. Com Não incomodar desligado, pode começar a qualquer hora.
+Se esse horário se esgotar nesse dia, o corte é **ignorado** e recebe um aviso (registo de
 eventos e notificação no telemóvel). Um arranque a que o robô não responda é tentado de novo.
 
 **Ordem das zonas** *(v2.9.2)*: **Escolher zonas…** lista as suas zonas na **Ordem de corte** em que as marca; arraste uma
@@ -76,7 +77,7 @@ primeira vez.
 
 ### Regras de repetição
 
-- **Uma vez**, **semanalmente** ou **dias pares/ímpares**.
+- **Uma vez (numa data)**, **Semanal (dias)** ou **Dias pares** / **Dias ímpares**.
 - **Vários cortes no mesmo dia**, que correm **um a seguir ao outro** — o seguinte arranca quando
   o anterior termina. (A duração de um corte não é conhecida de antemão, por isso encadear é a
   única forma de fazer isto corretamente.)
@@ -135,7 +136,7 @@ abre o agendador **já preenchido** com as zonas e definições desse corte.
    secção própria desde a v1.45.0, e que vale a pena verificar primeiro. Esse fuso também decide **em que dia** cada
    corte é arquivado neste calendário; antes da v1.45.0 usava o fuso do navegador, por isso um
    corte ao fim da noite podia aparecer no dia errado.
-3. **O robô não conseguiu arrancar** — na estação com um erro, bateria fraca, ou «cortar à chuva» desativado
+3. **O robô não conseguiu arrancar** — na estação com um erro, bateria fraca, ou «Cortar à chuva» desativado
    durante a chuva. Consulte o **Registo de eventos** em **[Dados avançados](Advanced-Data-Tab-pt)**.
 4. **Uma tarefa anterior do mesmo dia ainda não tinha terminado** — as tarefas encadeadas esperam pela anterior.
 5. **Disputa pela ligação** — se a aplicação oficial ou uma segunda instalação do toolkit estava a ocupar

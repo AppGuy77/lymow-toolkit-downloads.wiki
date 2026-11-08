@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Advanced-Data-Tab) · [🇳🇱 Nederlands](Advanced-Data-Tab-nl) · [🇩🇪 Deutsch](Advanced-Data-Tab-de) · [🇫🇷 Français](Advanced-Data-Tab-fr) · **🇪🇸 Español** · [🇩🇰 Dansk](Advanced-Data-Tab-da) · [🇫🇮 Suomi](Advanced-Data-Tab-fi) · [🇸🇪 Svenska](Advanced-Data-Tab-sv) · [🇨🇿 Čeština](Advanced-Data-Tab-cs) · [🇸🇰 Slovenčina](Advanced-Data-Tab-sk) · [🇭🇺 Magyar](Advanced-Data-Tab-hu) · [🇪🇪 Eesti](Advanced-Data-Tab-et) · [🇱🇻 Latviešu](Advanced-Data-Tab-lv) · [🇱🇹 Lietuvių](Advanced-Data-Tab-lt) · [🇮🇹 Italiano](Advanced-Data-Tab-it) · [🇵🇹 Português](Advanced-Data-Tab-pt)
+🌐 [🇬🇧 English](Advanced-Data-Tab) · [🇳🇱 Nederlands](Advanced-Data-Tab-nl) · [🇩🇪 Deutsch](Advanced-Data-Tab-de) · [🇫🇷 Français](Advanced-Data-Tab-fr) · **🇪🇸 Español** · [🇩🇰 Dansk](Advanced-Data-Tab-da) · [🇫🇮 Suomi](Advanced-Data-Tab-fi) · [🇸🇪 Svenska](Advanced-Data-Tab-sv) · [🇨🇿 Čeština](Advanced-Data-Tab-cs) · [🇸🇰 Slovenčina](Advanced-Data-Tab-sk) · [🇭🇺 Magyar](Advanced-Data-Tab-hu) · [🇪🇪 Eesti](Advanced-Data-Tab-et) · [🇱🇻 Latviešu](Advanced-Data-Tab-lv) · [🇱🇹 Lietuvių](Advanced-Data-Tab-lt) · [🇮🇹 Italiano](Advanced-Data-Tab-it) · [🇵🇹 Português](Advanced-Data-Tab-pt) · [🇨🇳 简体中文](Advanced-Data-Tab-zh) · [🇵🇱 Polski](Advanced-Data-Tab-pl) · [🇭🇷 Hrvatski](Advanced-Data-Tab-hr) · [🇸🇮 Slovenščina](Advanced-Data-Tab-sl) · [🇳🇴 Norsk bokmål](Advanced-Data-Tab-nb) · [🇲🇾 Bahasa Melayu](Advanced-Data-Tab-ms) · [🇮🇳 தமிழ்](Advanced-Data-Tab-ta)
 
 # 📜 Pestaña Datos avanzados
 
@@ -14,18 +14,18 @@ Tus cortes completados y los totales acumulados: área cortada, tiempo empleado,
 
 ## Diagnóstico en directo 🧰
 
-- **Motor y cuchillas** — problemas de tracción y cuchillas de los que informa el robot, en lenguaje claro:
+- **Estado del motor y las cuchillas** — problemas de tracción y cuchillas de los que informa el robot, en lenguaje claro:
   sobrecalentamiento, atasco/resistencia, sobrecorriente, atascado, elevación/inclinación. La temperatura del motor y el consumo de corriente
   también están aquí; una corriente alta significa que el motor está luchando contra algo.
 - **Equipo del Toolkit** — espacio libre en la unidad donde están los datos del Toolkit, en vivo. Se pone en rojo
   por debajo de 2 GB: en Home Assistant es el punto en el que dejan de ofrecerse actualizaciones de complementos
   y la base de datos puede fallar. Este panel se abre aunque la página Almacenamiento de Home Assistant no lo haga.
   También indica cuando la unidad está en **solo lectura** (Linux lo hace tras un error de disco: la unidad puede
-  estar fallando): entonces no se puede guardar nada, y las órdenes al cortacésped siguen saliendo pero avisan de que no se guardó ninguna copia de seguridad.
-- **RTK / GPS** — calidad de la posición (Sin posición / Flotante / RTK fijo) como veredicto del Toolkit a partir del indicador de posicionamiento del cortacésped y de la lectura reciente del propio receptor RTK (una nota dice cuál decidió cuando discrepan), precisión horizontal en metros, satélites seguidos por banda, relación señal/ruido y antigüedad de los datos de corrección de la base (menos es más reciente y mejor).
+  estar fallando): entonces no se puede guardar nada, y las órdenes al robot siguen saliendo pero avisan de que no se guardó ninguna copia de seguridad.
+- **RTK / GPS** — calidad de la posición (Sin posición / Flotante / RTK fijo) como veredicto del Toolkit a partir del indicador de posicionamiento del robot y de la lectura reciente del propio receptor RTK (una nota dice cuál decidió cuando discrepan), precisión horizontal en metros, satélites seguidos por banda, relación señal/ruido y antigüedad de los datos de corrección de la base (menos es más reciente y mejor).
 - **Red / móvil** — en qué enlace está el robot, nombre y señal del Wi-Fi, señal LTE, estado
   de la SIM.
-- **«Todo»** — cada valor que envía el robot, en bruto. Útil cuando alguien te pide que compruebes
+- **Todo (todos los campos decodificados)** — cada valor que envía el robot, en bruto. Útil cuando alguien te pide que compruebes
   algo concreto.
 
 Pasa el ratón por el **?** junto a cualquier valor para ver una explicación en lenguaje claro de lo que significa.
@@ -103,7 +103,7 @@ Un historial con fecha de todo lo que importó:
 
 - Cada **cambio en lo que está haciendo el robot** — iniciado, reanudado, en pausa, volviendo a la estación, en la estación,
   cargando, carga completa, esperando, control remoto, actualizando — y **quién lo causó**: la parte del
-  Toolkit que envió la orden (qué botón, regla o protección), o **sin orden del Toolkit** cuando
+  Toolkit que envió la orden (qué botón, regla o protección), o **no ordenado por el Toolkit** cuando
   lo hicieron la aplicación oficial, otro Toolkit en la misma cuenta o el propio robot. Un inicio hecho por la
   programación propia del robot se identifica como tal cuando el robot lo informa. *(v2.8.0)*
 - Las líneas de inicio, reanudación y fin **nombran las zonas** — «2 de 5 zonas», «las 5 zonas» o «zonas aún no
@@ -112,9 +112,9 @@ Un historial con fecha de todo lo que importó:
 - Cada **pausa de seguridad, reanudación automática y reintento** — con la ubicación y las lecturas que
   lo desencadenaron.
 - Cada **error y aviso que reporta el robot, traducido a lenguaje claro** — «Sobrecorriente
-  de cuchillas», «Robot atascado», «Señal RTK débil», etc.
-- **Eventos de conexión** — caídas del enlace, reconexiones y conflictos de cuenta («otra aplicación está
-  usando esta cuenta»).
+  en cuchillas», «Robot atascado», «Señal RTK débil», etc.
+- **Eventos de conexión** — caídas del enlace, reconexiones y conflictos de cuenta («Otra aplicación está
+  usando la conexión de esta cuenta de Lymow»).
 - **Cambios de base RTK**, con los 4 últimos caracteres de cada número de serie y quién la cambió.
 - *(v2.8.1)* **📤 Enviado al robot** — cada orden que envía el Toolkit, indicando qué la envió, para que «sin orden del
   Toolkit» se pueda comprobar con la lista. Ahora cada cambio en lo que está haciendo el robot se registra en el momento en que
@@ -122,7 +122,7 @@ Un historial con fecha de todo lo que importó:
   atribuye al Toolkit, un corte iniciado por la programación propia del robot se identifica siempre como tal, y un inicio que el
   robot anuncia un momento después recibe una línea de seguimiento.
 - *(v2.8.1)* Líneas de **mensajes propios de Lymow** (📲 «El corte ha comenzado…»), de **Avisos y errores guardados** y de **Cancelar
-  cortes que no inició el Toolkit: activado/desactivado**, y líneas de **😴 Desconectado / ⏰ Reconectado** con el motivo.
+  cortes que no inició el Toolkit: activado/desactivado**, y líneas de **😴 Desconectado de la nube hasta que haga falta / ⏰ Reconectado a la nube** con el motivo.
 
 Cada línea lleva su **fecha** además de la hora.
 
@@ -150,7 +150,7 @@ Para rastrear problemas de la radio LoRa o de la navegación GPS.
   antes, el registro mostraba con qué frecuencia preguntaba *el Toolkit* y no con qué frecuencia informaba *tu robot*,
   así que un robot que informaba rápido parecía idéntico a uno que informaba despacio. **Usa bastantes más
   datos mientras está activada — desactívala cuando termines de capturar.**
-- Ordénalo, filtra por GPS o LoRa, **📋 cópialo** o **expórtalo a CSV o TXT** — la descarga corresponde
+- Ordénalo, filtra por GNSS o LoRa, **📋 cópialo** o **expórtalo a CSV o TXT** — la descarga corresponde
   a la pestaña en la que estés.
 - Cada fila empieza con **Robot** — qué máquina la produjo, para que los registros de varias máquinas sigan
   siendo identificables — seguido de **Estado**: qué estaba haciendo ese robot en ese momento (Cortando, En pausa,
@@ -158,7 +158,7 @@ Para rastrear problemas de la radio LoRa o de la navegación GPS.
   posición débil mientras el robot está en la estación bajo el alero es normal; los mismos números durante
   **Cortando** son el fallo que estás persiguiendo. Ambas columnas están también en las descargas CSV y TXT, con
   el estado escrito en palabras.
-- Después la hora de la muestra y las lecturas: la calidad de la posición como indicador propio del cortacésped (**Cal. pos.**) y como veredicto del Toolkit (**Posición**: el indicador elevado por una lectura reciente del receptor RTK, el valor que juzga la protección de precisión) lado a lado, precisión, antigüedad de las correcciones, caudal LoRa por canal, estado de la base y tasa de error, **satélites totales y por banda (L1/L2/L5)**, **relación señal/ruido por banda**, **interferencias de radio (CW)** y **ganancia del receptor (PAG)** por canal, y posición.
+- Después la hora de la muestra y las lecturas: la calidad de la posición como indicador propio del robot (**Cal. pos.**) y como veredicto del Toolkit (**Posición**: el indicador elevado por una lectura reciente del receptor RTK, el valor que juzga la protección de precisión) lado a lado, precisión, antigüedad de las correcciones, caudal LoRa por canal, estado de la base y tasa de error, **satélites totales y por banda (L1/L2/L5)**, **relación señal/ruido por banda**, **interferencias de radio (CW)** y **ganancia del receptor (PAG)** por canal, y posición.
 - Los registros que grabaste **antes de la v1.41.1** también muestran ambas columnas — el estado siempre se
   grababa, solo que no se mostraba. No hace falta volver a grabar nada.
 

@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Maps-Zones-and-Backups) · [🇳🇱 Nederlands](Maps-Zones-and-Backups-nl) · [🇩🇪 Deutsch](Maps-Zones-and-Backups-de) · [🇫🇷 Français](Maps-Zones-and-Backups-fr) · [🇪🇸 Español](Maps-Zones-and-Backups-es) · [🇩🇰 Dansk](Maps-Zones-and-Backups-da) · [🇫🇮 Suomi](Maps-Zones-and-Backups-fi) · [🇸🇪 Svenska](Maps-Zones-and-Backups-sv) · [🇨🇿 Čeština](Maps-Zones-and-Backups-cs) · [🇸🇰 Slovenčina](Maps-Zones-and-Backups-sk) · [🇭🇺 Magyar](Maps-Zones-and-Backups-hu) · [🇪🇪 Eesti](Maps-Zones-and-Backups-et) · [🇱🇻 Latviešu](Maps-Zones-and-Backups-lv) · [🇱🇹 Lietuvių](Maps-Zones-and-Backups-lt) · [🇮🇹 Italiano](Maps-Zones-and-Backups-it) · **🇵🇹 Português**
+🌐 [🇬🇧 English](Maps-Zones-and-Backups) · [🇳🇱 Nederlands](Maps-Zones-and-Backups-nl) · [🇩🇪 Deutsch](Maps-Zones-and-Backups-de) · [🇫🇷 Français](Maps-Zones-and-Backups-fr) · [🇪🇸 Español](Maps-Zones-and-Backups-es) · [🇩🇰 Dansk](Maps-Zones-and-Backups-da) · [🇫🇮 Suomi](Maps-Zones-and-Backups-fi) · [🇸🇪 Svenska](Maps-Zones-and-Backups-sv) · [🇨🇿 Čeština](Maps-Zones-and-Backups-cs) · [🇸🇰 Slovenčina](Maps-Zones-and-Backups-sk) · [🇭🇺 Magyar](Maps-Zones-and-Backups-hu) · [🇪🇪 Eesti](Maps-Zones-and-Backups-et) · [🇱🇻 Latviešu](Maps-Zones-and-Backups-lv) · [🇱🇹 Lietuvių](Maps-Zones-and-Backups-lt) · [🇮🇹 Italiano](Maps-Zones-and-Backups-it) · **🇵🇹 Português** · [🇨🇳 简体中文](Maps-Zones-and-Backups-zh) · [🇵🇱 Polski](Maps-Zones-and-Backups-pl) · [🇭🇷 Hrvatski](Maps-Zones-and-Backups-hr) · [🇸🇮 Slovenščina](Maps-Zones-and-Backups-sl) · [🇳🇴 Norsk bokmål](Maps-Zones-and-Backups-nb) · [🇲🇾 Bahasa Melayu](Maps-Zones-and-Backups-ms) · [🇮🇳 தமிழ்](Maps-Zones-and-Backups-ta)
 
 # Mapas, zonas e cópias de segurança
 
@@ -6,20 +6,20 @@ O seu mapa — zonas, corredores, zonas proibidas, a estação e a base RTK — 
 conta Lymow. O Toolkit lê-o em tempo real, desenha-o com precisão e dá-lhe ferramentas de cópia de
 segurança e restauro que a aplicação oficial não tem.
 
-> **O Toolkit não cria nem edita a geometria do mapa.** Desenhar zonas, dividi-las e juni-las,
-> e definir zonas proibidas continua a fazer-se na aplicação oficial Lymow (isso é um trabalho de
-> mapeamento por Bluetooth). O que o Toolkit acrescenta é tudo o que está *à volta* do mapa: dar nomes, fazer cópias de segurança,
+> **A edição do mapa também funciona pela nuvem** *(v2.11.0)*. No **[separador Comando](Remote-Tab-pt)** pode mudar o nome,
+> eliminar, unir e dividir zonas, e **✏️ Editar mapa** cria uma nova zona, zona proibida ou corredor, ou redesenha um limite
+> conduzindo o robô com a imagem em direto — sem Bluetooth. À volta do mapa, o Toolkit acrescenta: dar nomes, fazer cópias de segurança,
 > restaurar, copiar entre robôs e cortar através de vários mapas.
 
 ## Selecionar e cortar zonas ✅
 
-Toque nas zonas do mapa para as selecionar e depois use o botão flutuante **Cortar**.
+Toque nas zonas do mapa para as selecionar e depois use o botão flutuante **Cortar zonas selecionadas**.
 
 **Não há limites artificiais.** O Toolkit permite-lhe selecionar e cortar **qualquer** zona — incluindo
 zonas espalhadas por mais do que um mapa e zonas que acabou de juntar na aplicação oficial e que ainda não têm
 nome. As zonas nunca ficam esbatidas como «inacessíveis». Uma zona é cortável sempre que o **robô**
 a tem ativada, a mesma regra que a aplicação oficial usa. Se o robô realmente não conseguir chegar
-a algum sítio, é *ele* que reporta «Zone not reachable» — essa decisão pertence ao firmware da
+a algum sítio, é *ele* que reporta «Zona inacessível» — essa decisão pertence ao firmware da
 Lymow, não ao Toolkit.
 
 **A sua seleção sobrevive ao fecho da aplicação.** A partir da v1.46.2, se escolher zonas, iniciar o corte e depois
@@ -30,7 +30,7 @@ nada é restaurado — uma tarefa concluída nunca volta a pintar a sua seleçã
 
 ## Mudar o nome de uma zona ✅ — sem Bluetooth
 
-Selecione **uma** zona e prima **Mudar o nome…**. O nome é enviado ao robô pela nuvem — o
+Selecione **uma** zona e prima **Mudar o nome da zona**. O nome é enviado ao robô pela nuvem — o
 mesmo canal que a aplicação oficial usa — e o Toolkit depois **relê o mapa** e confirma
 que o novo nome foi mesmo aplicado antes de lhe dizer que resultou.
 
@@ -56,7 +56,7 @@ comum a todos os mapas), muda o mapa ativo, corta esse grupo e passa ao seguinte
 > diz porquê. Uma propriedade grande com várias bases pode ser cortada numa só execução.
 
 Como isto é orquestrado pelo Toolkit, o Toolkit tem de continuar a correr durante toda a execução. Há
-um controlo de **abortar** caso precise de a parar a meio.
+um controlo **Abortar multimapa** caso precise de a parar a meio.
 
 ## 💾 Cópias de segurança do mapa ✅
 
@@ -64,17 +64,16 @@ Em **[Definições](Settings-Tab-pt)** → Mapas:
 
 | Ação | O que faz |
 |---|---|
-| **Fazer cópia de segurança do mapa atual** | Guarda uma cópia do mapa atual do robô |
-| **Dar nome a uma cópia de segurança** | Dê-lhe algo com significado — «Primavera, antes de juntar» |
-| **Restaurar** | Repõe um mapa guardado no robô — e vincula a base RTK com que foi criado, se for diferente da que está vinculada agora |
-| **Copiar entre robôs** | Move um mapa para um segundo robô que partilhe a mesma base RTK |
-
-Ao restaurar, também pode escolher que **corredor** uma cópia de segurança usa.
+| **Fazer cópia de segurança do robô ligado** | Guarda uma cópia do mapa atual do robô |
+| **Mudar o nome** | Dê-lhe algo com significado — «Primavera, antes de juntar» |
+| **Restaurar → *robô*** | Repõe um mapa guardado no robô escolhido nas Definições — e vincula a base RTK com que foi criado, se for diferente da que está vinculada agora |
+| **Eliminar** | Remove um ponto de restauro |
+| **Mostrar cópias de segurança de** | Lista os pontos de restauro de outro robô. Restaurar um deles neste robô é a forma de **copiar um mapa entre robôs** que partilham a mesma base RTK |
 
 ### Quando fazer cópia de segurança
 
-- **Antes de remapear ou juntar zonas** na aplicação oficial. Os erros de mapeamento são penosos de
-  desfazer, e uma cópia de segurança demora segundos.
+- **Antes de remapear, juntar ou dividir zonas** na aplicação oficial. Os erros de mapeamento são penosos de
+  desfazer, e uma cópia de segurança demora segundos. (As edições do mapa feitas no separador Comando fazem primeiro, por si, uma cópia de segurança do mapa.)
 - **Antes de uma atualização de firmware.**
 - **Antes de desinstalar o Toolkit**, se quiser guardar cópias (consulte
   **[Desinstalar](Uninstalling-pt)**).
@@ -114,11 +113,12 @@ O seu mapa é o **limite GPS da sua propriedade**. O Toolkit guarda-o no seu pr�
 ## Alinhar a fotografia de satélite 🧰
 
 As imagens de satélite costumam estar desviadas alguns metros, o que faz as suas zonas parecerem erradas mesmo
-quando estão perfeitas. No mapa, clique em **🔓 Bloquear / alinhar imagens**, arraste a **fotografia** até
+quando estão perfeitas. No mapa, clique em **🔓 Desbloquear imagens**, arraste a **fotografia** até
 que coincida com as suas zonas reais e volte a bloqueá-la.
 
 **As suas zonas nunca se movem — só a imagem de fundo se move.** O alinhamento é memorizado por
-robô.
+localização e fornecedor de imagens, partilhado por todos os robôs dessa localização; com duas ou mais bases RTK, cada base tem o seu
+(**Definições → RTK múltiplo → Alinhar imagens**).
 
 
 ### 🗺️ Nomes de estradas no mapa de satélite *(v1.46)*
@@ -139,8 +139,7 @@ próprio mapa em direto desse robô tenha chegado** — para que um comando nunc
 fazer um robô perder a sua posição.
 
 A partir da v1.46.2, a área do mapa já não fica em branco enquanto isso acontece. O seu **último mapa guardado para este
-robô** é desenhado de imediato, com a etiqueta *«A mostrar o seu último mapa guardado — a aguardar o mapa atual do
-robô antes de qualquer alteração…»*, e é substituído no momento em que o mapa em direto chega. Todas as ações de mapa
+robô** é desenhado de imediato, com a etiqueta *«A mostrar o mapa da sua conta Lymow (lido há …) — as alterações estão bloqueadas até o robô enviar o seu próprio mapa.»*, e é substituído no momento em que o mapa em direto chega. Todas as ações de mapa
 ficam bloqueadas até então, exatamente como antes — pode olhar, mas não pode alterar nada nem
 iniciar um corte contra um mapa que o robô não confirmou.
 

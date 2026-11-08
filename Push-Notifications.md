@@ -1,8 +1,8 @@
-🌐 **🇬🇧 English** · [🇳🇱 Nederlands](Push-Notifications-nl) · [🇩🇪 Deutsch](Push-Notifications-de) · [🇫🇷 Français](Push-Notifications-fr) · [🇪🇸 Español](Push-Notifications-es) · [🇩🇰 Dansk](Push-Notifications-da) · [🇫🇮 Suomi](Push-Notifications-fi) · [🇸🇪 Svenska](Push-Notifications-sv) · [🇨🇿 Čeština](Push-Notifications-cs) · [🇸🇰 Slovenčina](Push-Notifications-sk) · [🇭🇺 Magyar](Push-Notifications-hu) · [🇪🇪 Eesti](Push-Notifications-et) · [🇱🇻 Latviešu](Push-Notifications-lv) · [🇱🇹 Lietuvių](Push-Notifications-lt) · [🇮🇹 Italiano](Push-Notifications-it) · [🇵🇹 Português](Push-Notifications-pt)
+🌐 **🇬🇧 English** · [🇳🇱 Nederlands](Push-Notifications-nl) · [🇩🇪 Deutsch](Push-Notifications-de) · [🇫🇷 Français](Push-Notifications-fr) · [🇪🇸 Español](Push-Notifications-es) · [🇩🇰 Dansk](Push-Notifications-da) · [🇫🇮 Suomi](Push-Notifications-fi) · [🇸🇪 Svenska](Push-Notifications-sv) · [🇨🇿 Čeština](Push-Notifications-cs) · [🇸🇰 Slovenčina](Push-Notifications-sk) · [🇭🇺 Magyar](Push-Notifications-hu) · [🇪🇪 Eesti](Push-Notifications-et) · [🇱🇻 Latviešu](Push-Notifications-lv) · [🇱🇹 Lietuvių](Push-Notifications-lt) · [🇮🇹 Italiano](Push-Notifications-it) · [🇵🇹 Português](Push-Notifications-pt) · [🇨🇳 简体中文](Push-Notifications-zh) · [🇵🇱 Polski](Push-Notifications-pl) · [🇭🇷 Hrvatski](Push-Notifications-hr) · [🇸🇮 Slovenščina](Push-Notifications-sl) · [🇳🇴 Norsk bokmål](Push-Notifications-nb) · [🇲🇾 Bahasa Melayu](Push-Notifications-ms) · [🇮🇳 தமிழ்](Push-Notifications-ta)
 
 # Push Notifications 🔔
 
-Notifications on your phone's lock screen — **Job started**, **Front lawn done**, **Docked, charging**,
+Notifications on your phone's lock screen — **Mowing started**, **Zone complete: Front lawn**, **Returning to dock to charge — job remaining**,
 **Error: …** — with **no app to install and no Home Assistant**. They go through your phone's own
 browser, which is free. *(v2.7.0)*
 
@@ -15,15 +15,15 @@ account with anyone and no third-party service of ours in between.
 Open **Settings → Phone Access & Notifications** *on the phone* and scroll to **Push notifications**. The page checks four things and shows a ✅ or
 a ❌ with what to do for each:
 
-1. **A secure address (https).** Browsers only allow push on an https page, so open the Toolkit from
+1. **Secure address (https).** Browsers only allow push on an https page, so open the Toolkit from
    its **away link** (the `mower-xxxx.lymowtk.cc` address — see **[Remote Access and Your Phone](Remote-Access-and-Phone)**),
    not the `http://192.168…` home address. A VPN does not change this: it still lands you on http.
-2. **Installed on the home screen.** Phones must run the Toolkit from its icon.
+2. **Opened from the home-screen icon.** Phones must run the Toolkit from its icon.
    - **Android:** tap **Install on this phone** — one tap, the phone asks to install.
    - **iPhone:** Apple has no install button. Tap **Show me how to add the icon** for the two taps
      (Share ⬆️ → **Add to Home Screen**), then open the Toolkit from the new icon. The switch
      unlocks by itself.
-3. **A browser that supports push.** iPhone needs iOS 16.4 or newer.
+3. **This browser supports push.** iPhone needs iOS 16.4 or newer.
 4. **Not inside Home Assistant.** From the add-on, open the away link instead.
 
 The page shows only what fits the device you are on: a phone sees its own switch-on card and the
@@ -56,7 +56,7 @@ arrive here, on whichever channel is on, titled with the mower's name and in Lym
 **one** notification: when Lymow sends a message about something, the Toolkit's own message for the same event is
 not sent as well. There is no separate switch — notifications are on or off.
 
-For this the Toolkit keeps your mower's **Lymow notification level** on **All** (Settings → Phone Access &
+For this the Toolkit keeps your mower's **Notification level** on **All** (Settings → Phone Access &
 Notifications → **Lymow's own notifications**). It is the same setting as in the official app, so both always show
 the same value, and it is locked there because the Toolkit also uses these messages to wake up and act (see
 **[Advanced Data](Advanced-Data-Tab)** → Cloud traffic). What reaches your phone is still chosen in **Which
@@ -80,8 +80,8 @@ notifications**.
 
 ## Troubleshooting
 
-- **The button stays grey.** Read the ❌ line above it: it names the one thing to fix.
-- **"Notifications are blocked for this site".** You answered Don't allow once. Allow them in the
+- **The button stays gray.** Read the ❌ line above it: it names the one thing to fix.
+- **"Notifications are blocked for this site in the browser's settings — allow them, then try again".** You answered Don't allow once. Allow them in the
   phone's browser settings for the Toolkit's address, then come back.
 - **A phone stopped getting messages.** Look at its row: a message that could not be delivered shows
   the reason there. If the push service refused the phone's subscription (Apple says

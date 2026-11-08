@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Troubleshooting) · **🇳🇱 Nederlands** · [🇩🇪 Deutsch](Troubleshooting-de) · [🇫🇷 Français](Troubleshooting-fr) · [🇪🇸 Español](Troubleshooting-es) · [🇩🇰 Dansk](Troubleshooting-da) · [🇫🇮 Suomi](Troubleshooting-fi) · [🇸🇪 Svenska](Troubleshooting-sv) · [🇨🇿 Čeština](Troubleshooting-cs) · [🇸🇰 Slovenčina](Troubleshooting-sk) · [🇭🇺 Magyar](Troubleshooting-hu) · [🇪🇪 Eesti](Troubleshooting-et) · [🇱🇻 Latviešu](Troubleshooting-lv) · [🇱🇹 Lietuvių](Troubleshooting-lt) · [🇮🇹 Italiano](Troubleshooting-it) · [🇵🇹 Português](Troubleshooting-pt)
+🌐 [🇬🇧 English](Troubleshooting) · **🇳🇱 Nederlands** · [🇩🇪 Deutsch](Troubleshooting-de) · [🇫🇷 Français](Troubleshooting-fr) · [🇪🇸 Español](Troubleshooting-es) · [🇩🇰 Dansk](Troubleshooting-da) · [🇫🇮 Suomi](Troubleshooting-fi) · [🇸🇪 Svenska](Troubleshooting-sv) · [🇨🇿 Čeština](Troubleshooting-cs) · [🇸🇰 Slovenčina](Troubleshooting-sk) · [🇭🇺 Magyar](Troubleshooting-hu) · [🇪🇪 Eesti](Troubleshooting-et) · [🇱🇻 Latviešu](Troubleshooting-lv) · [🇱🇹 Lietuvių](Troubleshooting-lt) · [🇮🇹 Italiano](Troubleshooting-it) · [🇵🇹 Português](Troubleshooting-pt) · [🇨🇳 简体中文](Troubleshooting-zh) · [🇵🇱 Polski](Troubleshooting-pl) · [🇭🇷 Hrvatski](Troubleshooting-hr) · [🇸🇮 Slovenščina](Troubleshooting-sl) · [🇳🇴 Norsk bokmål](Troubleshooting-nb) · [🇲🇾 Bahasa Melayu](Troubleshooting-ms) · [🇮🇳 தமிழ்](Troubleshooting-ta)
 
 # Problemen oplossen
 
@@ -97,7 +97,7 @@ Docker Desktop op macOS/Windows gebruikt `docker-compose.desktop.yml`. Zie
 
 **Mijn maaier staat niet in de lijst.**
 Negen van de tien keer is het de **verkeerde regio**. Gebruik **Uitloggen** → **Uitloggen op dit apparaat** in de kopbalk en log daarna
-opnieuw in met **US**, **Europe**, **Sydney**, **Hong Kong** of **Singapore** — de regio waarin je Lymow-account
+opnieuw in met **VS Oost (Ohio) — Amerika**, **Europa (Ierland)**, **Azië en Stille Oceaan (Sydney)**, **Azië en Stille Oceaan (Hongkong)** of **Azië en Stille Oceaan (Singapore)** — de regio waarin je Lymow-account
 is aangemaakt.
 
 **Inloggen met Google of Apple komt niet tot een einde.**
@@ -134,7 +134,7 @@ zoals het aan- of uitzetten van het lampje overleven een korte uitval in plaats 
 **De oplossing:** draai **één** Toolkit-instantie, en sluit de officiële Lymow-app als je hem niet
 actief gebruikt.
 
-De kopbalk maakt ook onderscheid tussen **"opnieuw verbinden…"** en een gezonde, rustige verbinding, zodat je
+De kopbalk maakt ook onderscheid tussen **"opnieuw verbinden met de maaier…"** en een gezonde, rustige verbinding, zodat je
 het verschil ziet tussen een echt probleem en een stil moment.
 
 ---
@@ -180,27 +180,26 @@ de maaier" met alles wat de zone daadwerkelijk gaat gebruiken.
    Er is niets mis met je maaier of de Toolkit als dit gebeurt: **4G blijft werken** omdat
    dat via de cloud loopt in plaats van over je eigen netwerk.
 
-2c. **Een ZWAK Wi-Fi-signaal is een ander probleem.** Als de Toolkit *"Wi-Fi-signaal te zwak voor
-   video"* meldt met een waarde van **-75 dBm** of lager, helpt geen enkele routerinstelling — de eigen
+2c. **Een ZWAK Wi-Fi-signaal is een ander probleem.** Als de Toolkit *"WiFi zwak (… dBm)"* meldt met een waarde van **-75 dBm** of lager, helpt geen enkele routerinstelling — de eigen
    Wi-Fi van de maaier is te zwak om vanaf die plek een videostream te dragen. Zet de maaier dichterbij, plaats
    een accesspoint/versterker bij het gazon, of gebruik 4G voor de camera. (Telemetrie en opdrachten zijn
    piepklein en overleven een zwakke verbinding nog lang nadat de video stopt.)
-3. **Forceren.** Met de instelling **Cameraverbinding** (Auto / Wi-Fi / 4G) kies je zelf. Als je
+3. **Forceren.** Met de instelling **Cameraverbinding** (Auto / WiFi / 4G) kies je zelf. Als je
    maaier alleen maar op mobiel internet werkt, kies dan **4G**. De keuze geldt per maaier en is dezelfde op het
    tabblad Afstandsbediening, de Overzichtscamera en het raster, op elk apparaat waarmee je je aanmeldt.
 3b. **Een geweigerd beeld zegt waarom.** Als de Toolkit geen WiFi-beeld toont, noemt de status de reden —
    bijvoorbeeld dat de maaier zijn eigen adres nog niet heeft gemeld en het cloudrecord voor hem het adres van
    een andere maaier is — en probeert hij het vanzelf opnieuw zodra de maaier antwoordt. Het algemene advies
    "zelfde netwerk / multicast" verschijnt alleen als er helemaal niets antwoordde.
-3c. **"Via Toolkit" is de relay** (v2.1.8). Buitenshuis, via Home Assistant of Nabu Casa, of als de
+3c. **"WiFi via de Toolkit" is de relay** (v2.1.8). Buitenshuis, via Home Assistant of Nabu Casa, of als de
    directe verbinding niet tot stand kwam, haalt de Toolkit het camerabeeld op via je thuisnetwerk en geeft het aan je door.
-   Staat er in de status *"WiFi via Toolkit geweigerd: …"*, dan zijn de woorden daarachter de eigen reden van de
+   Wordt het geweigerd, dan toont de status de eigen reden van de
    Toolkit — bijvoorbeeld dat de gegevensschijf vol is (de Toolkit noemt de vrije ruimte). Toont een iPhone **"Tik om
    het livebeeld te starten"**, dan heeft de telefoon zelf het automatisch afspelen geblokkeerd (Low Power Mode): tik erop.
    Een Windows-pc, iPhone of iPad op een gewone `http://`-pagina decodeert de relay met de eigen decoder van de Toolkit binnen de pagina
    *(v2.9)*, via dezelfde verbinding als de pagina — je hoeft geen extra poort open te zetten.
 4. **Hij probeert het op 4G zelf één keer opnieuw** en zegt daarna gewoon dat het niet is gelukt in plaats van
-   eindeloos te blijven draaien. Een beeld dat halverwege wegvalt, meldt **"verbinding verbroken"**.
+   eindeloos te blijven draaien. Een beeld dat halverwege wegvalt, meldt **"Verbinding verloren · wachten…"**.
 5. **Op macOS of Linux werkte de Wi-Fi-camera vóór v1.44.0 helemaal nooit.** Een onderdeel dat hij
    nodig heeft (ffmpeg) was niet geïnstalleerd, dus viel hij stilletjes terug op **4G — mobiele data**, bij elke
    sessie. Bijwerken lost dit op — en vanaf v1.50.2 wordt ffmpeg helemaal niet meer gebruikt: de Wi-Fi-camera draait op
@@ -318,7 +317,7 @@ account mee). Als het dan nog steeds duidelijk fout is, is het de moeite waard o
 
 **Hij pauzeert voortdurend op één plek.** Die plek vertelt je iets echts — bekijk er de
 **[RTK- en verbindingskaarten](RTK-and-Link-Heat-Maps-nl)** voor. Als de maaier daar met zijn camera werkelijk
-prima zijn weg vindt, zet die zone of doorgang dan op **Alleen bij een volledige uitval** of **Hier nooit
+prima zijn weg vindt, zet die zone of doorgang dan op **Alleen bij volledige uitval (zwak negeren)** of **Hier nooit
 pauzeren** (verbindingsbewaking), of geef hem een ruimere nauwkeurigheidslimiet. Stel het in voor *die plek*, niet globaal.
 
 **Hij pauzeert zodra een maaibeurt start, zelfs met "Bij het laadstation overslaan" ingesteld.** Opgelost in v1.41. Twee
@@ -328,7 +327,7 @@ een herstart nog staat.
 
 **Hij komt het laadstation niet uit.** Als het laadstation in een garage of schuur staat, of strak tegen het huis, zijn
 de fix en de radioverbinding precies daar allebei slecht. Zet **Bij het laadstation overslaan** hoger — beide bewakingen hebben
-er een, tot 100 m.
+er een, tot 15 m.
 
 **Hij pauzeerde seconden na het vertrek van het dock met „Alleen gps” op het scherm, en de officiële app zei Fixed.** Vóór v2.2.2 oordeelde de precisiebewaking alleen op de positioneringsvlag van de maaier, en die vlag toont na elk vertrek 5 tot 30 seconden Alleen gps terwijl de RTK-ontvanger met centimeterprecisie op Fixed blijft. Sinds v2.2.2 komt het oordeel uit beide metingen, dus werk bij. Gebeurt het nog steeds, open dan de RTK-logs: een rij met **Fixkwal.** 1 en **RTK** 2 is die dip, waar de ontvanger voor instond; een rij met **Fix** 0 of 1 en **RTK** 0 is een echt verlies van de fix op die plek.
 
@@ -347,7 +346,7 @@ manoeuvre werd afgebroken die de maaier zelf had afgemaakt — en met automatisc
 zonder storingscode (dus zonder app-melding). Plekken met slechte RTK maken het erger: daar wijkt de maaier vaker af en slipt hij
 meer. Sinds v2.2.3 geeft de regel de maaier eerst **30 seconden** om zich los te werken, zoals de officiële
 app doet. Werk bij en open het gebeurtenislogboek: elke regel **Maaien gepauzeerd** (🟡) zegt **wie hem pauzeerde**
-— de Toolkit (en welke regel, bewaker of knop), of 'niet door de Toolkit aangestuurd', wat betekent dat de
+— de Toolkit (en welke regel, bewaker of knop), of 'NIET door de Toolkit aangestuurd', wat betekent dat de
 maaier zelf pauzeerde of een andere app dat deed. Sinds v2.8.0 zegt elke start (🟢) en hervatting (🟣) hetzelfde. Die regel is het eerste wat je leest bij elke
 onverwachte pauze.
 
@@ -356,12 +355,12 @@ onverwachte pauze.
 Opgelost in v1.41. Handmatige besturing verlaten annuleerde vroeger de maaibeurt en gooide de voortgang weg. Nu wordt
 de maaibeurt **gepauzeerd**, zodat je op **Hervatten** drukt en hij verdergaat.
 
-Sinds v2.2.3 gebeurt die pauze alleen als de maaier echt onder afstandsbediening stond. De acties stop, dock en annuleren van Home Assistant halen de maaier voor de zekerheid ook uit de afstandsbedieningsmodus, en vóór v2.2.3 pauzeerde die stap een maaier die gewoon aan het maaien was. Het gebeurtenislogboek zegt **Afstandsbediening verlaten — maaien gepauzeerd** of **Afstandsbediening verlaten — het maaien is niet gepauzeerd**.
+Sinds v2.2.3 gebeurt die pauze alleen als de maaier echt onder afstandsbediening stond. De acties stop, dock en annuleren van Home Assistant halen de maaier voor de zekerheid ook uit de afstandsbedieningsmodus, en vóór v2.2.3 pauzeerde die stap een maaier die gewoon aan het maaien was. Het gebeurtenislogboek zegt **Afstandsbediening verlaten — maaien gepauzeerd (niet geannuleerd), druk op Hervatten** of **Afstandsbediening verlaten — het maaien is niet gepauzeerd**.
 
 **Vanaf v2.8.2** haalt alleen het verlaten van het **tabblad Afstandsbediening** een maaier uit de afstandsbediening — wisselen tussen de
 andere tabbladen doet dat niet meer, dus een maaier die iemand vanuit de officiële app bestuurt, wordt met rust gelaten. Een maaier die de
 Toolkit in afstandsbediening zette en daarna achterliet (de pagina gesloten, de telefoon vergrendeld, het netwerk weggevallen)
-wordt er na ongeveer een minuut uit gehaald: **Afstandsbediening verlaten — niets bestuurde hem of bekeek zijn camera**,
+wordt er na ongeveer een minuut uit gehaald: **Afstandsbediening verlaten — niets bestuurde hem of bekeek zijn camera (de pagina die hem bediende is weg)**,
 en een lopende maaibeurt wordt gepauzeerd, nooit geannuleerd.
 
 ## 🔒 "Update check failed — certificate verify failed"
@@ -397,7 +396,7 @@ Als het bestand niet gelezen kan worden, zegt de Toolkit dat in plaats van het s
   **Geselecteerde zones** (alleen die zones) of **Alle zones** (elke zone). Als een instelling lijkt te "terugspringen",
   kijk je misschien naar een andere zone dan die je hebt opgeslagen. Zie **[Maai-instellingen](Cutting-Settings-Explained-nl)**.
 - **Instellingen per zone staan op de maaier**, dus ze blijven staan of de Toolkit nu draait
-  of niet. **Kaartconfiguratie scannen** (Instellingen → Geavanceerd) toont voor elke zone wat ze zelf
+  of niet. **Kaartconfiguratie scannen (baanafstand enz.)** (Geavanceerde gegevens → Firmware-veldscan) toont voor elke zone wat ze zelf
   opslaat en waarmee ze gaat maaien.
 - Elke kaartschrijfactie wordt **teruggelezen en bevestigd**. Als ze niet is toegepast, vertelt de Toolkit je dat
   in plaats van succes te claimen.
@@ -406,9 +405,9 @@ Als het bestand niet gelezen kan worden, zegt de Toolkit dat in plaats van het s
 
 ## 🪟 Windows Defender heeft het installatieprogramma gemarkeerd
 
-De niet-ondertekende **`.exe`** kan een vals alarm veroorzaken (vaak `Trojan:Script/Wacatac.H!ml`). Het is
-een bekende eigenaardigheid van machine learning die niet-ondertekende installatieprogramma's in de hele branche treft. **Gebruik de `.msi`**
-— dat is precies waarom die de standaard is. Zie **[Installeren op Windows](Install-Windows-nl)**.
+Het oude, niet-ondertekende **`.exe`**-installatieprogramma kon een vals alarm veroorzaken (vaak `Trojan:Script/Wacatac.H!ml`), een bekende
+eigenaardigheid van machine learning die niet-ondertekende installatieprogramma's in de hele branche treft. De `.exe` wordt niet meer gepubliceerd: download de
+**`.msi`**, die Defender met rust laat. Zie **[Installeren op Windows](Install-Windows-nl)**.
 
 ---
 

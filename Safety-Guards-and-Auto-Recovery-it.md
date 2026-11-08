@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Safety-Guards-and-Auto-Recovery) · [🇳🇱 Nederlands](Safety-Guards-and-Auto-Recovery-nl) · [🇩🇪 Deutsch](Safety-Guards-and-Auto-Recovery-de) · [🇫🇷 Français](Safety-Guards-and-Auto-Recovery-fr) · [🇪🇸 Español](Safety-Guards-and-Auto-Recovery-es) · [🇩🇰 Dansk](Safety-Guards-and-Auto-Recovery-da) · [🇫🇮 Suomi](Safety-Guards-and-Auto-Recovery-fi) · [🇸🇪 Svenska](Safety-Guards-and-Auto-Recovery-sv) · [🇨🇿 Čeština](Safety-Guards-and-Auto-Recovery-cs) · [🇸🇰 Slovenčina](Safety-Guards-and-Auto-Recovery-sk) · [🇭🇺 Magyar](Safety-Guards-and-Auto-Recovery-hu) · [🇪🇪 Eesti](Safety-Guards-and-Auto-Recovery-et) · [🇱🇻 Latviešu](Safety-Guards-and-Auto-Recovery-lv) · [🇱🇹 Lietuvių](Safety-Guards-and-Auto-Recovery-lt) · **🇮🇹 Italiano** · [🇵🇹 Português](Safety-Guards-and-Auto-Recovery-pt)
+🌐 [🇬🇧 English](Safety-Guards-and-Auto-Recovery) · [🇳🇱 Nederlands](Safety-Guards-and-Auto-Recovery-nl) · [🇩🇪 Deutsch](Safety-Guards-and-Auto-Recovery-de) · [🇫🇷 Français](Safety-Guards-and-Auto-Recovery-fr) · [🇪🇸 Español](Safety-Guards-and-Auto-Recovery-es) · [🇩🇰 Dansk](Safety-Guards-and-Auto-Recovery-da) · [🇫🇮 Suomi](Safety-Guards-and-Auto-Recovery-fi) · [🇸🇪 Svenska](Safety-Guards-and-Auto-Recovery-sv) · [🇨🇿 Čeština](Safety-Guards-and-Auto-Recovery-cs) · [🇸🇰 Slovenčina](Safety-Guards-and-Auto-Recovery-sk) · [🇭🇺 Magyar](Safety-Guards-and-Auto-Recovery-hu) · [🇪🇪 Eesti](Safety-Guards-and-Auto-Recovery-et) · [🇱🇻 Latviešu](Safety-Guards-and-Auto-Recovery-lv) · [🇱🇹 Lietuvių](Safety-Guards-and-Auto-Recovery-lt) · **🇮🇹 Italiano** · [🇵🇹 Português](Safety-Guards-and-Auto-Recovery-pt) · [🇨🇳 简体中文](Safety-Guards-and-Auto-Recovery-zh) · [🇵🇱 Polski](Safety-Guards-and-Auto-Recovery-pl) · [🇭🇷 Hrvatski](Safety-Guards-and-Auto-Recovery-hr) · [🇸🇮 Slovenščina](Safety-Guards-and-Auto-Recovery-sl) · [🇳🇴 Norsk bokmål](Safety-Guards-and-Auto-Recovery-nb) · [🇲🇾 Bahasa Melayu](Safety-Guards-and-Auto-Recovery-ms) · [🇮🇳 தமிழ்](Safety-Guards-and-Auto-Recovery-ta)
 
 # Protezioni di sicurezza e ripristino automatico
 
@@ -27,7 +27,7 @@ queste impostazioni; se è disattivato, scegli da un elenco i robot che stai mod
 *(v1.46)* In **Impostazioni → Avvisi ed errori**, gli errori e gli avvisi che il robot può segnalare sono
 raggruppati per la parte della macchina da cui provengono — **Lame e taglio, Trazione e ruote, Blocchi, slittamenti e
 ostacoli, Rientro, ricarica e batteria, Navigazione e percorso, RTK e posizionamento, Sensori e telecamera, Arresti interni e
-sconosciuti**, e un gruppo bloccato **Critico per la sicurezza (mai riavviato)**.
+sconosciuti**, **Altri guasti** (ogni altro codice che il robot può segnalare) e un gruppo bloccato **Critico per la sicurezza (mai riavviato)**.
 Apri una categoria per vedere cosa significa ogni errore e scegliere due cose: se il Toolkit riavvia il
 taglio per quell'errore, e **quante volte**.
 
@@ -40,10 +40,13 @@ comporta il robot senza il Toolkit installato.
 
 ### Attivi per impostazione predefinita
 
-Ogni errore a cui il Toolkit sa dare un nome si riavvia per impostazione predefinita — **disattiva** quelli che preferisci
-esaminare tu stesso. Sei righe partono **disattivate**: **Fermo, nessun codice di guasto segnalato**, **Un codice che il Toolkit non
-riconosce** *(v2.8.0)*, **Sovracorrente lame (#78)**, **Inizializzazione fallita più volte (#85)**, **Lame bloccate
-nell'erba folta (#89)** e **Surriscaldamento lame (#90)**.
+La maggior parte degli errori si riavvia per impostazione predefinita — **disattiva** quelli che preferisci
+esaminare tu stesso. Queste partono **disattivate**: **Fermo, nessun codice di guasto segnalato**, **Un codice che il Toolkit non
+riconosce** *(v2.8.0)*, **Sovracorrente lame (E#78)**, **Inizializzazione fallita più volte (E#85)**, **Lame bloccate
+nell'erba folta (E#89)**, **Surriscaldamento lame (E#90)** e i codici a cui il Toolkit ha dato un nome per la prima volta nella v2.8.6 — guasti di batteria, aggiornamento, WiFi,
+Bluetooth, mappa, corridoio e sensori sotto **Altri guasti** — che continuano a comportarsi come un codice non riconosciuto
+(quindi vengono riavviati solo se avevi attivato **Un codice che il Toolkit non riconosce**). Ogni riga
+mostra se è attiva.
 
 **Un codice che il Toolkit non riconosce** copre qualsiasi codice di errore a cui non sa dare un nome. Nessuno può dire se
 riavviare con un codice del genere sia sicuro — due di questi si sono rivelati significare «fuori dalla mappa» e hanno mandato un robot contro
@@ -87,16 +90,16 @@ sono state conservate.
 | Prima | Ora |
 |---|---|
 | Includi gli avvisi delle lame nel monitoraggio | Le righe W#11 / W#12 / W#13 / W#32 sotto **Lame e taglio** |
-| Cancella automaticamente paraurti bloccato (E44) + Tentativi massimi di cancellazione E44 | La riga **Paraurti bloccato (#44)** sotto Ostacoli e paraurti |
+| Cancella automaticamente paraurti bloccato (E44) + Tentativi massimi di cancellazione E44 | La riga **Paraurti bloccato (E#44)** sotto Ostacoli e paraurti |
 | Tentativi massimi di riavvio (un unico limite per tutto) | Il numero di tentativi di ogni singolo errore |
-| Con batteria scarica (#31), torna alla base | La riga **Batteria scarica (#31)** — torna a ricaricarsi, quindi non ha un numero di tentativi |
+| Con batteria scarica (#31), torna alla base | La riga **Batteria scarica (E#31)** — torna a ricaricarsi, quindi non ha un numero di tentativi |
 
-**Motore surriscaldato (#2)** e **Surriscaldamento lame (W#11)** prima della v1.46 venivano ritentati come qualsiasi altro errore
-e ora aspettano te, a meno che tu non li attivi.
+**Motore surriscaldato (E#2)** e **Surriscaldamento lame (W#11)** dalla v1.46 aspettavano te; dalla v1.55.0 si
+riavviano per impostazione predefinita come gli altri errori con un nome — disattiva le loro righe se preferisci controllarli tu stesso.
 
 ### Ripristino dopo errore RTK
 
-Gli **errori** di RTK e posizionamento del firmware sono ora righe ordinarie nell'elenco dei guasti, sotto **RTK e posizionamento**, riavviati a meno che non li escludi — non c'è più un interruttore separato nella scheda Mappa. Ciò che hanno di speciale non cambia: un fix scadente è una **condizione, non un evento**, quindi cancellarne uno mentre il fix è ancora scadente lo fa solo riapparire. Il Toolkit attende perciò che il fix torni e **resti** prima di ogni tentativo, e un tentativo trattenuto non costa nulla. È una cosa diversa dalle guardie di precisione e di collegamento qui sotto — quelle sorvegliano la qualità misurata e aspettano che si **riprenda**, senza contare.
+Gli **errori** di RTK e posizionamento del firmware sono ora righe ordinarie nell'elenco dei guasti, sotto **RTK e posizionamento**, riavviati a meno che non li escludi — non c'è più un interruttore separato nella scheda Mappa *(v1.55.0)*. Ciò che hanno di speciale non cambia: un fix scadente è una **condizione, non un evento**, quindi cancellarne uno mentre il fix è ancora scadente lo fa solo riapparire. Il Toolkit attende perciò che il fix torni e **resti** prima di ogni tentativo, e un tentativo trattenuto non costa nulla. È una cosa diversa dalle guardie di precisione e di collegamento qui sotto — quelle sorvegliano la qualità misurata e aspettano che si **riprenda**, senza contare.
 
 ## 🛟 Alza il piatto per liberarsi
 
@@ -113,7 +116,7 @@ che l'aveva inceppato.
 |---|---|
 | **Alza il piatto per liberarsi** | On/Off — **disattivo per impostazione predefinita**, perché cambia l'altezza di taglio sul tuo prato |
 | **Tentativi con piatto alzato** | 1–5, predefinito **2** |
-| **Torna all'altezza normale dopo** | Secondi di taglio senza intoppi, predefinito **90** |
+| **Torna all’altezza normale dopo** | Secondi di taglio senza intoppi, predefinito **90** |
 
 - Usato **solo** per errori di inceppamento / blocco / slittamento. Un errore di paraurti, batteria, GPS o telecamera non alza mai il
   piatto — un piatto più alto non risolve nessuno di quelli.
@@ -131,10 +134,11 @@ Mette in pausa il robot e ripristina con le stesse impostazioni di cui sopra.
 
 È questa che salva un motore delle lame dal cuocersi nell'erba bagnata e fitta.
 
-## Paraurti bloccato (errore 44 / «E44»)
+## Paraurti bloccato (E#44)
 
-Il **falso allarme** più comune su queste macchine. Quando è attivo, il Toolkit **lo cancella e
-riprende**, ritentando ogni pochi secondi — decidi tu quanti tentativi, oppure illimitati.
+Il **falso allarme** più comune su queste macchine. La sua riga è **Paraurti bloccato (E#44)** sotto **Blocchi,
+slittamenti e ostacoli → Ostacoli e paraurti**, attiva per impostazione predefinita: il Toolkit **lo cancella e
+riprende**, fino al numero di tentativi di quella riga (1–100; vuoto usa i **Tentativi** globali).
 
 Dalla v1.45.0 aspetta prima il tempo di **Attesa prima del riavvio (secondi)**, come ogni altro errore. Prima
 cancellava all'istante qualunque cosa avessi impostato lì, il che faceva sembrare rotta l'impostazione.
@@ -158,9 +162,9 @@ cosa riporta il robot.
 
 La protezione funziona da sola: nulla nelle Impostazioni deve essere attivo. Scegli tu gli inneschi:
 
-- un cursore **«precisione peggiore di»**
-- **pausa su fix Float** (la lettura Float del robot, circa 40 cm)
-- **pausa su Nessuna posizione** (nessuna posizione satellitare, o solo GPS semplice preciso al metro). Giudicata da due letture: l'indicatore di posizionamento del robot e lo stato del ricevitore RTK stesso, richiesto dalla protezione ogni pochi secondi — una lettura recente Fisso o Float del ricevitore conta come posizione, perché l'indicatore da solo mostra Solo GPS per 5-30 secondi dopo ogni partenza dalla base mentre il ricevitore resta Fisso con precisione centimetrica (v2.2.2)
+- un cursore **Pausa se la precisione è peggiore di**
+- **Pausa anche con posizione Float** (la lettura Float del robot, circa 40 cm)
+- **Pausa anche con nessuna posizione** (nessuna posizione satellitare, o solo GPS semplice preciso al metro). Giudicata da due letture: l'indicatore di posizionamento del robot e lo stato del ricevitore RTK stesso, richiesto dalla protezione ogni pochi secondi — una lettura recente Fisso o Float del ricevitore conta come posizione, perché l'indicatore da solo mostra Solo GPS per 5-30 secondi dopo ogni partenza dalla base mentre il ricevitore resta Fisso con precisione centimetrica (v2.2.2)
 
 Le due regole aggiuntive sono in grigio finché la protezione stessa non è attiva — un’opzione non è mai attivabile
 senza l’interruttore di cui ha bisogno, e un tocco su un’opzione in grigio nomina quell’interruttore. La finestra
@@ -191,11 +195,11 @@ ed è un problema diverso da una posizione satellitare scadente — ecco perché
 - Di proposito **non rientra alla base da sola**, perché anche il rientro ha bisogno del collegamento.
 - Opzionale: *pausa anche quando il collegamento è solo debole*, non solo quando è caduto del tutto.
 - **Per zona e per corridoio:** le zone d'ombra LoRa seguono il terreno, e in molte di esse il robot
-  si orienta bene con la telecamera — quindi ogni zona o corridoio può essere impostato su **Pausa normale**, **Solo con
-  perdita totale** (ignora lì un collegamento debole), oppure **Non mettere mai in pausa qui**. Dove si sovrappongono vince
+  si orienta bene con la telecamera — quindi ogni zona o corridoio può mantenere la tua impostazione globale (nessun override, il predefinito) oppure
+  essere impostato su **Solo su caduta completa (ignora segnale debole)** o **Non mettere mai in pausa qui**. Dove si sovrappongono vince
   la più severa, e un'impostazione per zona può solo essere più permissiva di quella globale.
 - **Salta vicino alla base:** una base in un garage o in un fienile è una zona d'ombra permanente; puoi dire alla
-  protezione di lasciare in pace il robot entro una certa distanza da lei, così smette di restare bloccato proprio
+  protezione di lasciare in pace il robot entro una certa distanza da lei (fino a 15 m), così smette di restare bloccato proprio
   nell'unico posto da cui deve poter uscire.
 
 Entrambe si impostano nella 📡 **Mappa di calore collegamento ⚙️** della mappa — vedi
@@ -215,7 +219,7 @@ abbandonato da qualche parte nel giardino.
 ## 🏠 Il «torna alla base in caso di errore» del robot stesso
 
 Il tuo robot ha una **sua** impostazione che lo manda a casa nel momento in cui incontra un errore qualsiasi. È la stessa
-impostazione dell'app ufficiale Lymow, e ora il Toolkit la mostra e la imposta (**Impostazioni → Sicurezza**)
+impostazione dell'app ufficiale Lymow, e ora il Toolkit la mostra e la imposta (**Impostazioni → Avvisi ed errori**)
 così le due non possono mai essere in disaccordo.
 
 **Ha la precedenza sulla ripresa automatica, e vince sempre.** Il robot agisce entro pochi secondi da un errore, mentre
@@ -236,25 +240,25 @@ In entrambi i casi, il Toolkit registra il passaggio di consegne nel registro ev
 **Se poi rimandare fuori il robot è una decisione tua, non del Toolkit.** Dalla v1.46.2, un
 taglio incompiuto viene ripreso dopo la ricarica solo quando **Ricarica e riprendi** è attivo
 (**Impostazioni → Ricarica e riprendi**, memorizzato sul robot) — esce al **tuo** livello di «Riprendi dopo la
-ricarica al», e dalla v2.7.4 solo tra l'Ora di inizio e l'Ora di fine del robot, come fa il robot stesso.
+ricarica al», e con **Non disturbare** attivo solo tra l'Ora di inizio e l'Ora di fine del robot, come fa il robot stesso.
 Con quell'impostazione disattivata, il taglio resta parcheggiato finché non lo riprendi tu.
 
-**Il rientro è un'istruzione.** Se mandi il robot a casa con il pulsante Base, resta a casa anche
+**Il rientro è un'istruzione.** Se mandi il robot a casa con il pulsante Alla base, resta a casa anche
 con Ricarica e riprendi attivo — dalla v2.7.4 anche dopo che il Toolkit si riavvia o si aggiorna, e un codice di guasto
 sulla base non viene mai «cancellato e ripreso» per farlo uscire. Solo **Riprendi**, o l'avvio di un nuovo taglio, lo manda di nuovo
 fuori. Quando un altro Toolkit o un'altra app continua a usare lo stesso account Lymow, il Toolkit non riavvia nulla
 da solo finché non smette (lo dice un banner). Prima della v1.46.2 il Toolkit poteva farlo uscire di nuovo da solo una volta ricaricato — anche
 quando l'avevi fatto rientrare di proposito, per toglierlo dalla pioggia.
 
-## 📡 Segnale RTK debole (#15)
+## 📡 Segnale RTK debole (E#15)
 
 Il segnale RTK debole è una **condizione, non un evento isolato**. Cancellare l'errore mentre il segnale è ancora
 debole lo fa semplicemente ricomparire, quindi dalla v1.46.2 il ripristino **aspetta che la posizione torni e resti
 stabile** prima di cancellare. I tentativi trattenuti durante l'attesa **non contano nel tuo limite di tentativi**, così un
 robot che perde la posizione sotto un albero per qualche minuto non viene dato per perso dopo tre tentativi.
 
-Il suo interruttore e il numero di tentativi stanno con gli altri controlli RTK, in **Mappa di calore precisione** sulla Mappa — non
-nell'elenco Avvisi ed errori.
+Dalla v1.55.0 il suo interruttore e il numero di tentativi sono una riga ordinaria, **Segnale RTK debole (E#15)**, sotto **RTK e
+posizionamento** in **Impostazioni → Avvisi ed errori**.
 
 ## 🚫 Annulla i tagli non avviati dal Toolkit *(v2.8.1)*
 
@@ -296,12 +300,12 @@ fatto il Toolkit alle 3 di notte?» è una domanda a cui puoi davvero rispondere
 
 | Protezione | Consigliato |
 |---|---|
-| Cancellazione automatica paraurti bloccato (E44) | **On** — è quasi sempre un falso allarme |
+| Riga **Paraurti bloccato (E#44)** | **On** (il predefinito) — è quasi sempre un falso allarme |
 | Riavvii dei guasti | Ora tutto si riavvia per impostazione predefinita — disattiva i guasti che preferisci esaminare tu stesso, e mantieni i **Tentativi** globali modesti (una manciata, non decine) |
-| Resistenza delle lame | **On** |
+| Resistenza delle lame (**Ferma il robot se compare un errore durante il taglio** / **…quando incontra resistenza**) | **On** |
 | Protezione precisione RTK | **On**, permissiva a livello globale, severa nelle zone vicino a strade o dislivelli |
 | Protezione collegamento RTK | **On** se ti è mai capitato che il robot andasse offline a metà taglio — poi escludi le zone d'ombra specifiche che hai confermato sulla mappa di calore collegamento |
-| Batteria scarica → base | **On** |
+| Riga **Batteria scarica (E#31)** — torna alla base | **On** |
 | Alza il piatto per liberarsi | **On** se tagli erba alta o terreno irregolare — 2 tentativi, ritorno dopo 90 s |
 
 Inizia in modo prudente, poi guarda il **Registro eventi** dopo una settimana. Se una protezione mette in pausa

@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Remote-Access-and-Phone) · [🇳🇱 Nederlands](Remote-Access-and-Phone-nl) · **🇩🇪 Deutsch** · [🇫🇷 Français](Remote-Access-and-Phone-fr) · [🇪🇸 Español](Remote-Access-and-Phone-es) · [🇩🇰 Dansk](Remote-Access-and-Phone-da) · [🇫🇮 Suomi](Remote-Access-and-Phone-fi) · [🇸🇪 Svenska](Remote-Access-and-Phone-sv) · [🇨🇿 Čeština](Remote-Access-and-Phone-cs) · [🇸🇰 Slovenčina](Remote-Access-and-Phone-sk) · [🇭🇺 Magyar](Remote-Access-and-Phone-hu) · [🇪🇪 Eesti](Remote-Access-and-Phone-et) · [🇱🇻 Latviešu](Remote-Access-and-Phone-lv) · [🇱🇹 Lietuvių](Remote-Access-and-Phone-lt) · [🇮🇹 Italiano](Remote-Access-and-Phone-it) · [🇵🇹 Português](Remote-Access-and-Phone-pt)
+🌐 [🇬🇧 English](Remote-Access-and-Phone) · [🇳🇱 Nederlands](Remote-Access-and-Phone-nl) · **🇩🇪 Deutsch** · [🇫🇷 Français](Remote-Access-and-Phone-fr) · [🇪🇸 Español](Remote-Access-and-Phone-es) · [🇩🇰 Dansk](Remote-Access-and-Phone-da) · [🇫🇮 Suomi](Remote-Access-and-Phone-fi) · [🇸🇪 Svenska](Remote-Access-and-Phone-sv) · [🇨🇿 Čeština](Remote-Access-and-Phone-cs) · [🇸🇰 Slovenčina](Remote-Access-and-Phone-sk) · [🇭🇺 Magyar](Remote-Access-and-Phone-hu) · [🇪🇪 Eesti](Remote-Access-and-Phone-et) · [🇱🇻 Latviešu](Remote-Access-and-Phone-lv) · [🇱🇹 Lietuvių](Remote-Access-and-Phone-lt) · [🇮🇹 Italiano](Remote-Access-and-Phone-it) · [🇵🇹 Português](Remote-Access-and-Phone-pt) · [🇨🇳 简体中文](Remote-Access-and-Phone-zh) · [🇵🇱 Polski](Remote-Access-and-Phone-pl) · [🇭🇷 Hrvatski](Remote-Access-and-Phone-hr) · [🇸🇮 Slovenščina](Remote-Access-and-Phone-sl) · [🇳🇴 Norsk bokmål](Remote-Access-and-Phone-nb) · [🇲🇾 Bahasa Melayu](Remote-Access-and-Phone-ms) · [🇮🇳 தமிழ்](Remote-Access-and-Phone-ta)
 
 # Fernzugriff und dein Handy
 
@@ -16,7 +16,7 @@ Finde die Adresse des Computers, auf dem das Toolkit läuft:
 | OS | So geht's |
 |---|---|
 | Windows | `ipconfig` in PowerShell → **IPv4-Adresse** |
-| macOS |  → Systemeinstellungen → WLAN → Details |
+| macOS | Apple-Menü → Systemeinstellungen → WLAN → Details |
 | Linux | `hostname -I` oder `ip addr` |
 | Home Assistant | die IP deines Home-Assistant-Rechners |
 
@@ -27,7 +27,7 @@ Wenn es sich nicht verbindet, ist es fast immer die **Firewall** auf dem Host �
 
 ## Unterwegs — der dauerhafte Link
 
-Unter **[Einstellungen](Settings-Tab-de)** → Handy & Fernzugriff gibt dir das Toolkit einen Link, der von
+Unter **[Einstellungen](Settings-Tab-de)** → Handy-Zugriff & Benachrichtigungen gibt dir das Toolkit einen Link, der von
 überall über das Internet funktioniert.
 
 - **Dauerhaft.** Die Adresse **bleibt gleich**, auch nachdem der Mäher oder das Toolkit neu gestartet wurde. (In
@@ -59,7 +59,7 @@ aus oder über dein VPN.
 
 **Wieder einschalten geht von überall** — der Link für unterwegs kommt innerhalb weniger Sekunden von selbst zurück.
 
-**Was die Markierung neben dem Schalter bedeutet.** ✅ der Unterwegs-Link steht. ⌛ **Startet** — er verbindet sich gerade. Ein rotes ❌ kommt mit einem kurzen Grund: **Schlüssel vom Relay abgelehnt — wird neu registriert** heilt sich innerhalb von etwa 30 Sekunden von selbst. **Adresse wird von einem anderen Toolkit dieses Kontos benutzt** heißt, dass ein zweites Toolkit, das mit demselben Lymow-Konto angemeldet ist — zum Beispiel ein Home-Assistant-Add-on und ein PC —, deine Adresse bereits hält; es kann immer nur eines, und dieses prüft alle 30 Sekunden erneut und übernimmt, sobald das andere verschwindet. **Adresse wird von einer alten Kopie dieses Toolkits zurückgeholt** bedeutet, dass ein von der vorherigen Version auf diesem Rechner zurückgelassener Tunnel die Adresse noch hielt und die neue Version sie gerade zurückholt, was ein paar Sekunden dauert. **Das Relay hat diese Adresse abgelehnt — erneute Registrierung** bedeutet, dass niemand hinter der Adresse steht und das Relay den Schlüssel dieses Toolkits dafür noch nicht kennt; es registriert sich von selbst neu. **Relay nicht erreichbar** heißt, dass dieser Computer den Relay-Server gerade nicht erreicht. **Dienst läuft nicht** heißt, dass der Unterwegs-Zugriff aus ist oder sein Helfer auf diesem Computer nicht läuft.
+**Was die Markierung neben dem Schalter bedeutet.** ✅ der Fernzugriffs-Link steht. ⌛ **Startet** — er verbindet sich gerade. Ein rotes ❌ kommt mit einem kurzen Grund: **Schlüssel vom Relay abgelehnt — wird neu registriert** heilt sich innerhalb von etwa 30 Sekunden von selbst. **Adresse wird von einem anderen Toolkit dieses Kontos benutzt** heißt, dass ein zweites Toolkit, das mit demselben Lymow-Konto angemeldet ist — zum Beispiel ein Home-Assistant-Add-on und ein PC —, deine Adresse bereits hält; es kann immer nur eines, und dieses prüft alle 30 Sekunden erneut und übernimmt, sobald das andere verschwindet. **Adresse wird von einer alten Kopie dieses Toolkits zurückgeholt** bedeutet, dass ein von der vorherigen Version auf diesem Rechner zurückgelassener Tunnel die Adresse noch hielt und die neue Version sie gerade zurückholt, was ein paar Sekunden dauert. **Das Relay hat diese Adresse abgelehnt — erneute Registrierung** bedeutet, dass niemand hinter der Adresse steht und das Relay den Schlüssel dieses Toolkits dafür noch nicht kennt; es registriert sich von selbst neu. **Relay nicht erreichbar** heißt, dass dieser Computer den Relay-Server gerade nicht erreicht. **Dienst läuft nicht** heißt, dass der Fernzugriff aus ist oder sein Helfer auf diesem Computer nicht läuft.
 
 **Es wird gemerkt.** Die Einstellung übersteht Neustarts, Reboots und Updates. Wenn du ihn ausschaltest, bleibt er
 aus, bis du ihn wieder einschaltest.
@@ -85,7 +85,7 @@ mit Messern.
   Fernzugriffs-Link gar nicht erst ein. Wenn du mit einem VPN in dein Heimnetz vertraut bist, ist das die
   sicherste Option von allen.
 - **Schalte ihn aus, wenn du ihn nicht brauchst.** Verwende den Schalter **Fernzugriff** neben der
-  QR-Schaltfläche (siehe [oben](#turning-away-from-home-access-off)) — „aus“ fährt den Tunnel komplett
+  QR-Schaltfläche (siehe [oben](#den-zugriff-von-unterwegs-ausschalten)) — „aus“ fährt den Tunnel komplett
   herunter, und über ein VPN kommst du trotzdem rein.
 - **Falsche Passwörter werden gedrosselt.** Fünf fehlgeschlagene Anmeldungen sperren dieses Gerät für 15
   Minuten. Das gilt pro Gerät, sodass jemand, der an deinem Fernzugriffs-Link herumrät, *dich* nicht aussperren kann.

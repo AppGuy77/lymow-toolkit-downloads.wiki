@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Calendar-and-Scheduling) · [🇳🇱 Nederlands](Calendar-and-Scheduling-nl) · [🇩🇪 Deutsch](Calendar-and-Scheduling-de) · [🇫🇷 Français](Calendar-and-Scheduling-fr) · [🇪🇸 Español](Calendar-and-Scheduling-es) · [🇩🇰 Dansk](Calendar-and-Scheduling-da) · [🇫🇮 Suomi](Calendar-and-Scheduling-fi) · [🇸🇪 Svenska](Calendar-and-Scheduling-sv) · [🇨🇿 Čeština](Calendar-and-Scheduling-cs) · [🇸🇰 Slovenčina](Calendar-and-Scheduling-sk) · [🇭🇺 Magyar](Calendar-and-Scheduling-hu) · **🇪🇪 Eesti** · [🇱🇻 Latviešu](Calendar-and-Scheduling-lv) · [🇱🇹 Lietuvių](Calendar-and-Scheduling-lt) · [🇮🇹 Italiano](Calendar-and-Scheduling-it) · [🇵🇹 Português](Calendar-and-Scheduling-pt)
+🌐 [🇬🇧 English](Calendar-and-Scheduling) · [🇳🇱 Nederlands](Calendar-and-Scheduling-nl) · [🇩🇪 Deutsch](Calendar-and-Scheduling-de) · [🇫🇷 Français](Calendar-and-Scheduling-fr) · [🇪🇸 Español](Calendar-and-Scheduling-es) · [🇩🇰 Dansk](Calendar-and-Scheduling-da) · [🇫🇮 Suomi](Calendar-and-Scheduling-fi) · [🇸🇪 Svenska](Calendar-and-Scheduling-sv) · [🇨🇿 Čeština](Calendar-and-Scheduling-cs) · [🇸🇰 Slovenčina](Calendar-and-Scheduling-sk) · [🇭🇺 Magyar](Calendar-and-Scheduling-hu) · **🇪🇪 Eesti** · [🇱🇻 Latviešu](Calendar-and-Scheduling-lv) · [🇱🇹 Lietuvių](Calendar-and-Scheduling-lt) · [🇮🇹 Italiano](Calendar-and-Scheduling-it) · [🇵🇹 Português](Calendar-and-Scheduling-pt) · [🇨🇳 简体中文](Calendar-and-Scheduling-zh) · [🇵🇱 Polski](Calendar-and-Scheduling-pl) · [🇭🇷 Hrvatski](Calendar-and-Scheduling-hr) · [🇸🇮 Slovenščina](Calendar-and-Scheduling-sl) · [🇳🇴 Norsk bokmål](Calendar-and-Scheduling-nb) · [🇲🇾 Bahasa Melayu](Calendar-and-Scheduling-ms) · [🇮🇳 தமிழ்](Calendar-and-Scheduling-ta)
 
 # 🗓️ Kalender ja ajastamine
 
@@ -66,8 +66,9 @@ Sinu sees/väljas valik jäetakse meelde ja kontrollitakse iga kord üle, kui ü
 Alusta valikust **Ajasta niitmine** kas Ülevaate või Kalendri vahelehel.
 
 **Millal see algab** *(v2.9.2)*: ajastatud niitmine ootab, kuni aku jõuab **Laadimine ja jätkamine** jätkamistasemeni
-(**80%**, kui Laadimine ja jätkamine on välja lülitatud), ning kui Laadimine ja jätkamine on sees, algab see ainult oma
-**Algusaeg – Lõpuaeg** tundide piires. Kui need selleks päevaks otsa saavad, jäetakse niitmine **vahele** ja sulle antakse
+(**80%**, kui Automaatne laadimine ja jätkamine on välja lülitatud), ning kui **Mitte segada** on sees, algab see ainult oma
+**Algusaeg – Lõpuaeg** tundide piires — olenemata sellest, kas Automaatne laadimine ja jätkamine on sees või väljas *(v2.12)*. Kui Mitte segada on väljas,
+võib see alata mis tahes kellaajal. Kui need tunnid selleks päevaks otsa saavad, jäetakse niitmine **vahele** ja sulle antakse
 teada (sündmuste logis ja telefoniteavitusega). Käivitust, millele niiduk ei reageeri, proovitakse uuesti.
 
 **Tsoonide järjekord** *(v2.9.2)*: **Vali tsoonid…** loetleb sinu tsoonid loendis **Niitmise järjekord** selles järjekorras,
@@ -76,7 +77,7 @@ kaardi haaval, selles järjekorras, milles iga kaart esimest korda ilmub.
 
 ### Kordamisreeglid
 
-- **Üks kord**, **iganädalane** või **paaris-/paaritud päevad**.
+- **Ühel korral (kuupäev)**, **Iganädalane (päevad)** või **Paarispäevad** / **Paaritud päevad**.
 - **Mitu niitmist samal päeval**, mis käivad **üksteise järel** — järgmine algab, kui eelmine
   lõpeb. (Niitmise pikkust ei ole ette teada, nii et ahelasse sidumine on ainus viis seda õigesti teha.)
 
@@ -133,7 +134,7 @@ või avab ajastaja, mis on **eeltäidetud** selle niitmise tsoonide ja seadetega
    **Seaded → Ajavöönd** — alates v1.45.0 oma eraldi jaotis, ja seda tasub kõigepealt kontrollida.
    See vöönd otsustab ka, **millise päeva** alla iga niitmine sellel kalendril paigutatakse; enne
    v1.45.0 kasutas see brauseri vööndit, nii et hilisõhtune niitmine võis ilmuda vale päeva alla.
-3. **Niiduk ei saanud käivituda** — laadimisjaamas rikkega, tühi aku või „niida vihmaga“ välja
+3. **Niiduk ei saanud käivituda** — laadimisjaamas rikkega, tühi aku või „Niida vihmaga“ välja
    lülitatud vihma ajal. Kontrolli **Sündmuste logi** vahelehel **[Täpsemad andmed](Advanced-Data-Tab-et)**.
 4. **Eelmine sama päeva töö ei olnud lõppenud** — ahelasse seotud tööd ootavad eelnevat.
 5. **Ühenduse konkurents** — kui ametlik rakendus või teine Toolkiti paigaldus hoidis sinu konto

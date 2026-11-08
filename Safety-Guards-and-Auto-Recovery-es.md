@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Safety-Guards-and-Auto-Recovery) · [🇳🇱 Nederlands](Safety-Guards-and-Auto-Recovery-nl) · [🇩🇪 Deutsch](Safety-Guards-and-Auto-Recovery-de) · [🇫🇷 Français](Safety-Guards-and-Auto-Recovery-fr) · **🇪🇸 Español** · [🇩🇰 Dansk](Safety-Guards-and-Auto-Recovery-da) · [🇫🇮 Suomi](Safety-Guards-and-Auto-Recovery-fi) · [🇸🇪 Svenska](Safety-Guards-and-Auto-Recovery-sv) · [🇨🇿 Čeština](Safety-Guards-and-Auto-Recovery-cs) · [🇸🇰 Slovenčina](Safety-Guards-and-Auto-Recovery-sk) · [🇭🇺 Magyar](Safety-Guards-and-Auto-Recovery-hu) · [🇪🇪 Eesti](Safety-Guards-and-Auto-Recovery-et) · [🇱🇻 Latviešu](Safety-Guards-and-Auto-Recovery-lv) · [🇱🇹 Lietuvių](Safety-Guards-and-Auto-Recovery-lt) · [🇮🇹 Italiano](Safety-Guards-and-Auto-Recovery-it) · [🇵🇹 Português](Safety-Guards-and-Auto-Recovery-pt)
+🌐 [🇬🇧 English](Safety-Guards-and-Auto-Recovery) · [🇳🇱 Nederlands](Safety-Guards-and-Auto-Recovery-nl) · [🇩🇪 Deutsch](Safety-Guards-and-Auto-Recovery-de) · [🇫🇷 Français](Safety-Guards-and-Auto-Recovery-fr) · **🇪🇸 Español** · [🇩🇰 Dansk](Safety-Guards-and-Auto-Recovery-da) · [🇫🇮 Suomi](Safety-Guards-and-Auto-Recovery-fi) · [🇸🇪 Svenska](Safety-Guards-and-Auto-Recovery-sv) · [🇨🇿 Čeština](Safety-Guards-and-Auto-Recovery-cs) · [🇸🇰 Slovenčina](Safety-Guards-and-Auto-Recovery-sk) · [🇭🇺 Magyar](Safety-Guards-and-Auto-Recovery-hu) · [🇪🇪 Eesti](Safety-Guards-and-Auto-Recovery-et) · [🇱🇻 Latviešu](Safety-Guards-and-Auto-Recovery-lv) · [🇱🇹 Lietuvių](Safety-Guards-and-Auto-Recovery-lt) · [🇮🇹 Italiano](Safety-Guards-and-Auto-Recovery-it) · [🇵🇹 Português](Safety-Guards-and-Auto-Recovery-pt) · [🇨🇳 简体中文](Safety-Guards-and-Auto-Recovery-zh) · [🇵🇱 Polski](Safety-Guards-and-Auto-Recovery-pl) · [🇭🇷 Hrvatski](Safety-Guards-and-Auto-Recovery-hr) · [🇸🇮 Slovenščina](Safety-Guards-and-Auto-Recovery-sl) · [🇳🇴 Norsk bokmål](Safety-Guards-and-Auto-Recovery-nb) · [🇲🇾 Bahasa Melayu](Safety-Guards-and-Auto-Recovery-ms) · [🇮🇳 தமிழ்](Safety-Guards-and-Auto-Recovery-ta)
 
 # Protecciones de seguridad y recuperación automática
 
@@ -27,7 +27,8 @@ de estos ajustes; si lo desactivas, eliges de una lista los robots que vas a cam
 *(v1.46)* En **Ajustes → Avisos y errores**, los errores y avisos que el robot puede notificar se
 agrupan por la parte de la máquina de la que proceden: **Cuchillas y corte, Tracción y ruedas, Atascos, deslizamientos y
 obstáculos, Acoplamiento, carga y batería, Navegación y ruta, RTK y posicionamiento, Sensores y cámara, Paradas internas y
-desconocidas**, y un grupo bloqueado **Crítico para la seguridad (nunca se reinicia)**.
+desconocidas**, **Otros errores** (todos los demás códigos que el robot puede notificar) y un grupo bloqueado **Crítico para la seguridad
+(nunca se reinicia)**.
 Abre una categoría para ver qué significa cada fallo y elegir dos cosas: si el Toolkit reinicia el
 corte por él, y **cuántas veces**.
 
@@ -40,10 +41,13 @@ comporta el robot sin el Toolkit instalado.
 
 ### Activados por defecto
 
-Todo fallo que el Toolkit sabe nombrar se reinicia por defecto — **desactiva** los que prefieras revisar
-tú mismo. Seis filas empiezan **desactivadas**: **Detenido, sin código de error notificado**, **Un código que el Toolkit no
-reconoce** *(v2.8.0)*, **Sobrecorriente en cuchillas (#78)**, **Fallo de inicialización repetido (#85)**, **Cuchillas
-atascadas en hierba espesa (#89)** y **Sobretemperatura en cuchillas (#90)**.
+La mayoría de los errores se reinician por defecto — **desactiva** los que prefieras revisar tú mismo. Estos empiezan
+**desactivados**: **Detenido, sin código de error notificado**, **Un código que el Toolkit no reconoce** *(v2.8.0)*, **Sobrecorriente en cuchillas
+(E#78)**, **Fallo de inicialización repetido (E#85)**, **Cuchillas atascadas en hierba espesa (E#89)**,
+**Sobretemperatura en cuchillas (E#90)**, y los códigos que el Toolkit nombró por primera vez en la v2.8.6 — errores de batería, actualización, WiFi,
+Bluetooth, mapa, pasillo y sensores en **Otros errores** —, que siguen comportándose como un código no reconocido
+(así que solo se reinician si habías activado **Un código que el Toolkit no reconoce**). Cada fila
+muestra si está activada.
 
 **Un código que el Toolkit no reconoce** abarca cualquier código de fallo para el que no tiene nombre. Nadie puede decir si
 reiniciar con un código así es seguro — dos de ellos resultaron significar «fuera del mapa» y llevaron un robot contra la puerta de un
@@ -87,16 +91,16 @@ se conservaron.
 | Antes | Ahora |
 |---|---|
 | Incluir los avisos de cuchillas en la supervisión | Las filas W#11 / W#12 / W#13 / W#32 bajo **Cuchillas y corte** |
-| Borrado automático del atasco del parachoques (E44) + Intentos máximos de borrado de E44 | La fila **Parachoques bloqueado (#44)** bajo Obstáculos y parachoques |
+| Borrado automático del atasco del parachoques (E44) + Intentos máximos de borrado de E44 | La fila **Parachoques bloqueado (E#44)** bajo Obstáculos y parachoques |
 | Intentos máximos de reinicio (un único tope para todo) | El número propio de cada fallo |
-| Con batería baja (#31), volver a la estación | La fila **Batería baja (#31)** — vuelve a cargar, así que no tiene contador de reintentos |
+| Con batería baja (#31), volver a la estación | La fila **Batería baja (E#31)** — vuelve a cargar, así que no tiene contador de reintentos |
 
-**Motor sobrecalentado (#2)** y **Sobretemperatura en cuchillas (W#11)** se reintentaban como cualquier otro antes
-de la v1.46 y ahora esperan a que intervengas salvo que los actives.
+**Motor sobrecalentado (E#2)** y **Sobretemperatura en cuchillas (W#11)** esperaban a que intervinieras desde la v1.46; desde la v1.55.0
+se reinician por defecto como los demás errores con nombre — desactiva sus filas si prefieres revisarlos tú mismo.
 
 ### Recuperación de fallos de RTK
 
-Los **errores** de RTK y posicionamiento del propio firmware son ahora filas normales en la lista de fallos, bajo **RTK y posicionamiento**, reiniciados salvo que los excluya — ya no hay un interruptor separado en la pestaña Mapa. Lo que tienen de especial no cambia: un fix malo es una **condición, no un evento**, así que borrar uno mientras el fix sigue mal solo lo vuelve a generar. Por eso el Toolkit espera a que el fix vuelva y **se mantenga** antes de cada intento, y un intento retenido no cuesta nada. Es algo distinto de las guardias de precisión y de enlace de abajo — esas vigilan la calidad medida y esperan a que se **recupere**, sin contar.
+Los **errores** de RTK y posicionamiento del propio firmware son ahora filas normales en la lista de errores, bajo **RTK y posicionamiento**, reiniciados salvo que los excluyas — ya no hay un interruptor separado en la pestaña Mapa *(v1.55.0)*. Lo que tienen de especial no cambia: un fix malo es una **condición, no un evento**, así que borrar uno mientras el fix sigue mal solo lo vuelve a generar. Por eso el Toolkit espera a que el fix vuelva y **se mantenga** antes de cada intento, y un intento retenido no cuesta nada. Es algo distinto de las protecciones de precisión y de enlace de abajo — esas vigilan la calidad medida y esperan a que se **recupere**, sin contar.
 
 ## 🛟 Subir el plato para desatascarse
 
@@ -131,10 +135,11 @@ Pausa el robot y se recupera con los mismos ajustes de arriba.
 
 Este es el que salva a un motor de cuchillas de achicharrarse en hierba mojada y espesa.
 
-## Atasco del parachoques (error 44 / «E44»)
+## Parachoques bloqueado (E#44)
 
-La **falsa alarma** más común en estas máquinas. Cuando está activado, el Toolkit **lo borra y
-reanuda**, reintentando cada pocos segundos; tú fijas cuántos intentos, o ilimitados.
+La **falsa alarma** más común en estas máquinas. Su fila es **Parachoques bloqueado (E#44)** en **Atascos,
+deslizamientos y obstáculos → Obstáculos y parachoques**, activada por defecto: el Toolkit **lo borra y reanuda**, hasta el
+número de intentos de esa fila (1–100; en blanco usa el valor global de **Intentos**).
 
 Desde la v1.45.0 espera primero la **Espera antes de reiniciar (segundos)**, como cualquier otro fallo. Antes
 se borraba al instante, pusieras lo que pusieras ahí, lo que hacía que el ajuste pareciera estropeado.
@@ -143,7 +148,7 @@ se borraba al instante, pusieras lo que pusieras ahí, lo que hacía que el ajus
 
 «Atascado: liberándose» es la **maniobra propia** del robot: ha chocado con algo, retrocede, gira y vuelve a intentarlo — normalmente libre en segundos. **Detener el robot cuando encuentre resistencia** le da primero **30 segundos** para liberarse por sí mismo, como hace la app oficial, y solo lo pausa si sigue atascado después. Todas las versiones anteriores a v2.2.3 lo pausaban en el instante en que aparecía ese estado. Un código de bloqueo de cuchilla (cuchilla atascada) se sigue tratando de inmediato. Si después se reinicia lo decide la fila «Robot atascado: intentando liberarse» en Atascos, deslizamientos y obstáculos.
 
-El registro de eventos anota el momento en que empieza: **El robot encontró resistencia — se le deja liberarse**. Si lo ve varias veces al día en un mismo punto, ese punto tiene un obstáculo o un borde con el que el robot se engancha una y otra vez.
+El registro de eventos anota el momento en que empieza: **El robot encontró resistencia — se le deja liberarse**. Si lo ves varias veces al día en un mismo punto, ese punto tiene un obstáculo o un borde con el que el robot se engancha una y otra vez.
 
 ## 🛰 Protección de precisión RTK — Pausa al perder RTK
 
@@ -158,9 +163,9 @@ lo que informa el robot.
 
 La protección funciona por sí sola: no hace falta que nada esté activado en Ajustes. Tú eliges los disparadores:
 
-- un deslizador de **precisión «peor que»**
-- **pausar con fix Float** (la lectura Float del robot, unos 40 cm)
-- **pausa por Sin posición** (ninguna posición por satélite, o solo GPS simple con precisión de metros). Se juzga con dos lecturas: el indicador de posicionamiento del cortacésped y el estado del propio receptor RTK, que la protección consulta cada pocos segundos; una lectura reciente Fijo o Flotante del receptor cuenta como posición, porque el indicador solo muestra Solo GPS durante 5 a 30 segundos tras cada salida de la base mientras el receptor sigue en Fijo con precisión centimétrica (v2.2.2)
+- un deslizador **Pausar si la precisión es peor que**
+- **Pausar también con posición flotante** (la lectura Float del robot, unos 40 cm)
+- **Pausar también sin posición** (ninguna posición por satélite, o solo GPS simple con precisión de metros). Se juzga con dos lecturas: el indicador de posicionamiento del robot y el estado del propio receptor RTK, que la protección consulta cada pocos segundos; una lectura reciente Fijo o Flotante del receptor cuenta como posición, porque el indicador solo muestra Solo GPS durante 5 a 30 segundos tras cada salida de la estación mientras el receptor sigue en Fijo con precisión centimétrica (v2.2.2)
 
 Las dos reglas adicionales están en gris hasta que la propia protección esté activada — una opción nunca se puede
 activar sin el interruptor que necesita, y un toque en una opción en gris nombra ese interruptor. La ventana muestra
@@ -191,11 +196,11 @@ y es un problema distinto de una mala posición por satélite, y por eso es una 
 - Deliberadamente **no se acopla automáticamente**, porque acoplarse también necesita el enlace.
 - Opcional: *pausar también cuando el enlace solo está débil*, no solo cuando se cae del todo.
 - **Por zona y por pasillo:** los puntos muertos de LoRa siguen el terreno, y en muchos de ellos el robot
-  sigue su trayectoria bien con su cámara, así que cada zona o pasillo puede ajustarse a **pausar con normalidad**, **solo con
-  caída total** (ignorar un enlace débil ahí) o **nunca pausar aquí**. Gana el más estricto donde se
+  sigue su trayectoria bien con su cámara, así que cada zona o pasillo puede mantener tu ajuste global (sin sobrescritura, por defecto) o
+  ajustarse a **Solo con caída total (ignorar débil)** o **Nunca pausar aquí**. Gana el más estricto donde se
   solapan, y un ajuste por zona solo puede ser más laxo que el global.
 - **Omitir cerca de la estación:** una estación en un garaje o cobertizo es un punto muerto permanente; puedes decirle a la
-  protección que deje en paz al robot dentro de una distancia fijada de ella, para que no se quede varado en el
+  protección que deje en paz al robot dentro de una distancia fijada de ella (hasta 15 m), para que no se quede varado en el
   único sitio del que tiene que poder salir conduciendo.
 
 Ambas se configuran en el **⚙️ del 📡 Mapa de calor del enlace** del mapa; consulta
@@ -215,7 +220,7 @@ en algún punto del jardín.
 ## 🏠 El «volver a la estación en caso de error» del propio robot
 
 Tu robot tiene su **propio** ajuste que lo envía a casa en cuanto sufre cualquier error. Es el mismo
-ajuste que en la aplicación oficial de Lymow, y el Toolkit ahora lo muestra y lo configura (**Ajustes → Seguridad**)
+ajuste que en la aplicación oficial de Lymow, y el Toolkit ahora lo muestra y lo configura (**Ajustes → Avisos y errores**)
 para que los dos nunca puedan discrepar.
 
 **Prevalece sobre la reanudación automática, y siempre gana.** El robot actúa a los pocos segundos de un error, mientras que
@@ -236,7 +241,7 @@ En cualquier caso, el Toolkit registra el traspaso en el registro de eventos.
 **Si luego vuelve a sacar al robot es decisión tuya, no del Toolkit.** Desde la v1.46.2, un
 corte sin terminar solo se reanuda tras cargar cuando **Recargar y reanudar** está activado
 (**Ajustes → Recargar y reanudar**, guardado en el robot): sale al nivel de **«Reanudar tras cargar hasta»**
-que **tú** fijes y, desde la v2.7.4, solo entre la Hora de inicio y la Hora de finalización del robot, igual que el propio robot.
+que **tú** fijes y, con **No molestar** activado, solo entre la Hora de inicio y la Hora de finalización del robot, igual que el propio robot.
 Con ese ajuste desactivado, el corte se queda aparcado hasta que lo reanudes tú mismo.
 
 **Acoplarse es una instrucción.** Si envías el robot a casa con el botón Estación, se queda en casa incluso
@@ -246,15 +251,15 @@ Cuando otro Toolkit u otra aplicación sigue usando la misma cuenta de Lymow, el
 cuenta hasta que eso termine (un banner lo indica). Antes de la v1.46.2, el Toolkit podía volver a sacarlo por su cuenta una vez cargado, incluso
 cuando lo habías acoplado a propósito para sacarlo de la lluvia.
 
-## 📡 Señal RTK débil (#15)
+## 📡 Señal RTK débil (E#15)
 
 La señal RTK débil es una **condición, no un evento puntual**. Borrar el fallo mientras la señal sigue
 débil simplemente lo vuelve a levantar, así que desde la v1.46.2 la recuperación **espera a que la posición vuelva y se
 mantenga** antes de borrar. Los intentos retenidos durante la espera **no cuentan para tu límite de reintentos**, así que un
 robot que pierde su posición bajo un árbol unos minutos no se descarta tras tres intentos.
 
-Su interruptor y su contador de reintentos están con los demás controles de RTK, en **Mapa de calor de precisión** en el Mapa, no
-en la lista de Avisos y errores.
+Desde la v1.55.0, su interruptor y su contador de reintentos son una fila normal, **Señal RTK débil (E#15)**, bajo **RTK y
+posicionamiento** en **Ajustes → Avisos y errores**.
 
 ## 🚫 Cancelar cortes que no inició el Toolkit *(v2.8.1)*
 
@@ -296,12 +301,12 @@ hizo el Toolkit a las 3 de la madrugada?» es una pregunta que de verdad puedes 
 
 | Protección | Sugerido |
 |---|---|
-| Borrado automático del atasco del parachoques (E44) | **Activado** — casi siempre es una falsa alarma |
-| Reinicios de fallo | Ahora todo se reinicia por defecto — apague los fallos que prefiera revisar usted mismo, y mantenga los **Intentos** globales modestos (un puñado, no docenas) |
-| Resistencia de las cuchillas | **Activado** |
+| Fila **Parachoques bloqueado (E#44)** | **Activado** (por defecto) — casi siempre es una falsa alarma |
+| Reinicios de fallo | Ahora todo se reinicia por defecto — apaga los fallos que prefieras revisar tú mismo, y mantén los **Intentos** globales modestos (un puñado, no docenas) |
+| Resistencia de las cuchillas (**Detener el robot cuando aparezca un error a mitad de corte** / **…cuando encuentre resistencia**) | **Activado** |
 | Protección de precisión RTK | **Activada**, laxa de forma global, estricta en zonas cerca de carreteras o desniveles |
 | Protección del enlace RTK | **Activada** si alguna vez has tenido que el robot se desconecte a mitad del corte; luego exime los puntos muertos concretos que has confirmado en el Mapa de calor del enlace |
-| Batería baja → estación | **Activado** |
+| Fila **Batería baja (E#31)** — volver a la estación | **Activado** |
 | Subir el plato para desatascarse | **Activado** si cortas hierba alta o terreno irregular — 2 intentos, vuelta a los 90 s |
 
 Empieza conservador y luego mira el **Registro de eventos** al cabo de una semana. Si una protección pausa

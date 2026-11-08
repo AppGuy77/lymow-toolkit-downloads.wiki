@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Home) · [🇳🇱 Nederlands](Home-nl) · [🇩🇪 Deutsch](Home-de) · [🇫🇷 Français](Home-fr) · [🇪🇸 Español](Home-es) · [🇩🇰 Dansk](Home-da) · [🇫🇮 Suomi](Home-fi) · [🇸🇪 Svenska](Home-sv) · **🇨🇿 Čeština** · [🇸🇰 Slovenčina](Home-sk) · [🇭🇺 Magyar](Home-hu) · [🇪🇪 Eesti](Home-et) · [🇱🇻 Latviešu](Home-lv) · [🇱🇹 Lietuvių](Home-lt) · [🇮🇹 Italiano](Home-it) · [🇵🇹 Português](Home-pt)
+🌐 [🇬🇧 English](Home) · [🇳🇱 Nederlands](Home-nl) · [🇩🇪 Deutsch](Home-de) · [🇫🇷 Français](Home-fr) · [🇪🇸 Español](Home-es) · [🇩🇰 Dansk](Home-da) · [🇫🇮 Suomi](Home-fi) · [🇸🇪 Svenska](Home-sv) · **🇨🇿 Čeština** · [🇸🇰 Slovenčina](Home-sk) · [🇭🇺 Magyar](Home-hu) · [🇪🇪 Eesti](Home-et) · [🇱🇻 Latviešu](Home-lv) · [🇱🇹 Lietuvių](Home-lt) · [🇮🇹 Italiano](Home-it) · [🇵🇹 Português](Home-pt) · [🇨🇳 简体中文](Home-zh) · [🇵🇱 Polski](Home-pl) · [🇭🇷 Hrvatski](Home-hr) · [🇸🇮 Slovenščina](Home-sl) · [🇳🇴 Norsk bokmål](Home-nb) · [🇲🇾 Bahasa Melayu](Home-ms) · [🇮🇳 தமிழ்](Home-ta)
 
 # Wiki Lymow Toolkit
 
@@ -56,17 +56,18 @@ Dále: **[Aktualizace](Updating-cs)** · **[Odinstalace](Uninstalling-cs)**
 
 Provoz dvou a více sekaček jako jedné: **[Režim flotily](Fleet-Mode-cs)** — lokality, mapa flotily, ovládání flotily, karty pro jednotlivé sekačky, kalendář flotily, mřížka kamer a rozesílání nastavení.
 
-## Používání — pět karet
+## Používání — šest karet
 
-Dashboard má pět karet. Každá má zde vlastní stránku:
+Dashboard má šest karet. Každá má zde vlastní stránku:
 
 | Karta | Co na ní najdete |
 |---|---|
 | 📊 **[Přehled](Overview-Tab-cs)** | Živý stav, mapa, překryvné vrstvy a ovládání Sekat / Pozastavit / Do stanice |
-| 📷 **[Ovládání](Remote-Tab-cs)** | Živá kamera, ruční řízení, roztočení nožů, LED, zapnutí/vypnutí 4G |
+| 📷 **[Ovládání](Remote-Tab-cs)** | Živá kamera, ruční řízení, roztočení nožů, světlo, spojení kamery přes WiFi / 4G, Upravit mapu |
 | 🗓️ **[Kalendář a plánování](Calendar-and-Scheduling-cs)** | Kalendář historie sekání, čerstvost a plánovač |
 | 📜 **[Pokročilá data](Advanced-Data-Tab-cs)** | Protokol událostí, diagnostika, záznamy RTK, exporty |
 | ⚙️ **[Nastavení](Settings-Tab-cs)** | Bezpečnostní pojistky, zálohy map, účet, noční světla, **časové pásmo**, jednotky, vzdálený přístup |
+| ⬆️ **[Aktualizace](Updating-cs)** | Kontrola aktualizací, automatické aktualizace, návrat ke starší verzi |
 
 ## Jděte hlouběji
 
@@ -85,7 +86,7 @@ Dashboard má pět karet. Každá má zde vlastní stránku:
 
 Každý pojem v aplikaci je vysvětlen **přímo v aplikaci** — klepněte na **📖** vedle čísla verze. Je rozdělen podle
 karet, dá se v něm hledat, rozepisuje každou zkratku, vysvětluje, co dělají jednotlivé možnosti každého nastavení, a pokrývá
-všech 113 chybových a varovných kódů sekačky. Otevře se na kartě, na které se právě nacházíte.
+všech 152 chybových a varovných kódů sekačky. Otevře se na kartě, na které se právě nacházíte.
 
 ## Když něco nefunguje
 
@@ -115,5 +116,4 @@ lepší zadat jako [issue](https://github.com/AppGuy77/lymow-toolkit-downloads/i
 ## Poděkování
 
 **[d3dfantasy99/Lymow-HA](https://github.com/d3dfantasy99/Lymow-HA)** — integrace Home Assistant
-pro Lymow One a autoritativní reference protokolu zařízení, na kterém tento
-projekt stojí. Velký dík tomuto projektu a jeho autorům.
+pro Lymow One, která pomohla tento projekt rozjet. Velký dík tomuto projektu a jeho autorům.

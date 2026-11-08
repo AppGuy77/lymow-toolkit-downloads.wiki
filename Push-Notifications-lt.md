@@ -1,8 +1,8 @@
-🌐 [🇬🇧 English](Push-Notifications) · [🇳🇱 Nederlands](Push-Notifications-nl) · [🇩🇪 Deutsch](Push-Notifications-de) · [🇫🇷 Français](Push-Notifications-fr) · [🇪🇸 Español](Push-Notifications-es) · [🇩🇰 Dansk](Push-Notifications-da) · [🇫🇮 Suomi](Push-Notifications-fi) · [🇸🇪 Svenska](Push-Notifications-sv) · [🇨🇿 Čeština](Push-Notifications-cs) · [🇸🇰 Slovenčina](Push-Notifications-sk) · [🇭🇺 Magyar](Push-Notifications-hu) · [🇪🇪 Eesti](Push-Notifications-et) · [🇱🇻 Latviešu](Push-Notifications-lv) · **🇱🇹 Lietuvių** · [🇮🇹 Italiano](Push-Notifications-it) · [🇵🇹 Português](Push-Notifications-pt)
+🌐 [🇬🇧 English](Push-Notifications) · [🇳🇱 Nederlands](Push-Notifications-nl) · [🇩🇪 Deutsch](Push-Notifications-de) · [🇫🇷 Français](Push-Notifications-fr) · [🇪🇸 Español](Push-Notifications-es) · [🇩🇰 Dansk](Push-Notifications-da) · [🇫🇮 Suomi](Push-Notifications-fi) · [🇸🇪 Svenska](Push-Notifications-sv) · [🇨🇿 Čeština](Push-Notifications-cs) · [🇸🇰 Slovenčina](Push-Notifications-sk) · [🇭🇺 Magyar](Push-Notifications-hu) · [🇪🇪 Eesti](Push-Notifications-et) · [🇱🇻 Latviešu](Push-Notifications-lv) · **🇱🇹 Lietuvių** · [🇮🇹 Italiano](Push-Notifications-it) · [🇵🇹 Português](Push-Notifications-pt) · [🇨🇳 简体中文](Push-Notifications-zh) · [🇵🇱 Polski](Push-Notifications-pl) · [🇭🇷 Hrvatski](Push-Notifications-hr) · [🇸🇮 Slovenščina](Push-Notifications-sl) · [🇳🇴 Norsk bokmål](Push-Notifications-nb) · [🇲🇾 Bahasa Melayu](Push-Notifications-ms) · [🇮🇳 தமிழ்](Push-Notifications-ta)
 
 # Tiesioginiai pranešimai 🔔
 
-Pranešimai jūsų telefono užrakinimo ekrane — **Užduotis pradėta**, **Priekinė veja baigta**, **Stotelėje, kraunasi**,
+Pranešimai jūsų telefono užrakinimo ekrane — **Pjovimas pradėtas**, **Zona baigta: Priekinė veja**, **Grįžta į stotelę įsikrauti — užduotis dar nebaigta**,
 **Klaida: …** — **be jokios diegiamos programėlės ir be Home Assistant**. Jie eina per paties telefono
 naršyklę, o tai nemokama. *(v2.7.0)*
 
@@ -18,12 +18,12 @@ ir jokios mūsų trečiosios šalies paslaugos tarp jų nėra.
 1. **Saugus adresas (https).** Naršyklės leidžia tiesioginius pranešimus tik https puslapyje, todėl atverkite Toolkit per
    jo **išorinę nuorodą** (adresą `mower-xxxx.lymowtk.cc` — žr. **[Nuotolinė prieiga ir jūsų telefonas](Remote-Access-and-Phone-lt)**),
    o ne per namų adresą `http://192.168…`. VPN to nekeičia: vis tiek atsidursite http puslapyje.
-2. **Įdiegta pradžios ekrane.** Telefonai turi paleisti Toolkit iš jo piktogramos.
+2. **Atidaryta iš pradžios ekrano piktogramos.** Telefonai turi paleisti Toolkit iš jo piktogramos.
    - **Android:** palieskite **Įdiegti šiame telefone** — vienas palietimas, telefonas pasiūlo įdiegti.
    - **iPhone:** Apple diegimo mygtuko neturi. Palieskite **Parodyti, kaip pridėti piktogramą** — du palietimai
      (Bendrinti ⬆️ → **Pridėti į pradžios ekraną**), tada atverkite Toolkit per naują piktogramą. Jungiklis
      atsirakina pats.
-3. **Naršyklė, palaikanti tiesioginius pranešimus.** iPhone reikia iOS 16.4 ar naujesnės.
+3. **Ši naršyklė palaiko tiesioginius pranešimus.** iPhone reikia iOS 16.4 ar naujesnės.
 4. **Ne Home Assistant viduje.** Iš priedo verčiau atverkite išorinę nuorodą.
 
 Puslapis rodo tik tai, kas tinka įrenginiui, kuriuo naudojatės: telefonas mato savo įjungimo kortelę ir
@@ -55,7 +55,7 @@ atkeliauja čia, tuo kanalu, kuris įjungtas, su vejapjovės pavadinimu antrašt
 **vienas** pranešimas: kai Lymow atsiunčia žinutę apie kokį nors įvykį, paties Toolkit žinutė apie tą patį įvykį
 nebesiunčiama. Atskiro jungiklio nėra — pranešimai arba įjungti, arba išjungti.
 
-Tam Toolkit jūsų vejapjovės **Lymow pranešimų lygį** nuolat laiko nustatytą ties **Visos** (Nustatymai → Prieiga iš telefono ir
+Tam Toolkit jūsų vejapjovės **Pranešimų lygis** nuolat laiko nustatytą ties **Visos** (Nustatymai → Prieiga iš telefono ir
 pranešimai → **Pačios Lymow pranešimai**). Tai tas pats nustatymas kaip oficialioje programėlėje, todėl abiejose visada rodoma
 ta pati reikšmė, o ten jis užrakintas, nes Toolkit šias žinutes naudoja ir tam, kad pabustų ir imtųsi veiksmų (žr.
 **[Išplėstiniai duomenys](Advanced-Data-Tab-lt)** → Debesies srautas). Kas pasiekia jūsų telefoną, vis tiek pasirenkama skiltyje **Kurie
@@ -80,7 +80,7 @@ pranešimai**.
 ## Trikčių šalinimas
 
 - **Mygtukas lieka pilkas.** Perskaitykite ❌ eilutę virš jo: ji įvardija tą vieną dalyką, kurį reikia sutvarkyti.
-- **„Šiai svetainei pranešimai užblokuoti“.** Kartą atsakėte „Neleisti“. Leiskite juos telefono naršyklės
+- **„Pranešimai šiai svetainei užblokuoti naršyklės nustatymuose — leiskite juos, tada bandykite dar kartą“.** Kartą atsakėte „Neleisti“. Leiskite juos telefono naršyklės
   nustatymuose Toolkit adresui ir grįžkite.
 - **Telefonas nustojo gauti žinutes.** Pažiūrėkite į jo eilutę: nepristatyta žinutė ten rodo
   priežastį. Jei tiesioginių pranešimų tarnyba atmetė telefono prenumeratą (Apple nurodo

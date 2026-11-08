@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Advanced-Data-Tab) · [🇳🇱 Nederlands](Advanced-Data-Tab-nl) · [🇩🇪 Deutsch](Advanced-Data-Tab-de) · [🇫🇷 Français](Advanced-Data-Tab-fr) · [🇪🇸 Español](Advanced-Data-Tab-es) · [🇩🇰 Dansk](Advanced-Data-Tab-da) · [🇫🇮 Suomi](Advanced-Data-Tab-fi) · [🇸🇪 Svenska](Advanced-Data-Tab-sv) · **🇨🇿 Čeština** · [🇸🇰 Slovenčina](Advanced-Data-Tab-sk) · [🇭🇺 Magyar](Advanced-Data-Tab-hu) · [🇪🇪 Eesti](Advanced-Data-Tab-et) · [🇱🇻 Latviešu](Advanced-Data-Tab-lv) · [🇱🇹 Lietuvių](Advanced-Data-Tab-lt) · [🇮🇹 Italiano](Advanced-Data-Tab-it) · [🇵🇹 Português](Advanced-Data-Tab-pt)
+🌐 [🇬🇧 English](Advanced-Data-Tab) · [🇳🇱 Nederlands](Advanced-Data-Tab-nl) · [🇩🇪 Deutsch](Advanced-Data-Tab-de) · [🇫🇷 Français](Advanced-Data-Tab-fr) · [🇪🇸 Español](Advanced-Data-Tab-es) · [🇩🇰 Dansk](Advanced-Data-Tab-da) · [🇫🇮 Suomi](Advanced-Data-Tab-fi) · [🇸🇪 Svenska](Advanced-Data-Tab-sv) · **🇨🇿 Čeština** · [🇸🇰 Slovenčina](Advanced-Data-Tab-sk) · [🇭🇺 Magyar](Advanced-Data-Tab-hu) · [🇪🇪 Eesti](Advanced-Data-Tab-et) · [🇱🇻 Latviešu](Advanced-Data-Tab-lv) · [🇱🇹 Lietuvių](Advanced-Data-Tab-lt) · [🇮🇹 Italiano](Advanced-Data-Tab-it) · [🇵🇹 Português](Advanced-Data-Tab-pt) · [🇨🇳 简体中文](Advanced-Data-Tab-zh) · [🇵🇱 Polski](Advanced-Data-Tab-pl) · [🇭🇷 Hrvatski](Advanced-Data-Tab-hr) · [🇸🇮 Slovenščina](Advanced-Data-Tab-sl) · [🇳🇴 Norsk bokmål](Advanced-Data-Tab-nb) · [🇲🇾 Bahasa Melayu](Advanced-Data-Tab-ms) · [🇮🇳 தமிழ்](Advanced-Data-Tab-ta)
 
 # 📜 Karta Pokročilá data
 
@@ -13,7 +13,7 @@ Vaše dokončená sekání a průběžné součty: posekaná plocha, strávený 
 
 ## Živá diagnostika 🧰
 
-- **Motor a nože** — problémy s pojezdem a noži, které sekačka hlásí, srozumitelně vysvětlené:
+- **Stav motoru a nožů** — problémy s pojezdem a noži, které sekačka hlásí, srozumitelně vysvětlené:
   přehřátí, zaseknutí/odpor, nadproud, uvíznutí, nadzvednutí/naklonění. Je tu i teplota motoru a
   odebíraný proud; vysoký proud znamená, že motor s něčím zápasí.
 - **Počítač s Toolkitem** — volné místo na disku, kde jsou data Toolkitu, živě. Pod 2 GB zčervená: v Home
@@ -23,7 +23,7 @@ Vaše dokončená sekání a průběžné součty: posekaná plocha, strávený 
   nedá uložit a příkazy sekačce se stále odesílají, ale hlásí, že nebyla uložena žádná záloha.
 - **RTK / GPS** — kvalita fixu (Bez fixu / Float / RTK fixed) jako verdikt Toolkitu z příznaku polohování sekačky a z čerstvého vlastního údaje RTK přijímače (poznámka říká, který rozhodl, když se neshodnou), vodorovná přesnost v metrech, sledované satelity podle pásma, odstup signálu od šumu a stáří korekčních dat ze základny (nižší je čerstvější a lepší).
 - **Síť / mobilní síť** — na jakém spojení sekačka je, název a signál Wi-Fi, signál LTE, stav SIM.
-- **„Vše“** — každá hodnota, kterou sekačka posílá, v surové podobě. Užitečné, když vás někdo
+- **Vše (všechna dekódovaná pole)** — každá hodnota, kterou sekačka posílá, v surové podobě. Užitečné, když vás někdo
   požádá o kontrolu něčeho konkrétního.
 
 Najeďte na **?** vedle libovolné hodnoty a zobrazí se srozumitelné vysvětlení, co znamená.
@@ -112,7 +112,7 @@ Datovaná historie všeho podstatného:
   které je spustily.
 - Každá **chyba a varování, které sekačka hlásí, srozumitelně vysvětlené** — „Nadproud nožů“,
   „Sekačka uvízla“, „Slabý signál RTK“ a tak dále.
-- **Události spojení** — výpadky spojení, obnovení a spory o účet („tento účet používá jiná
+- **Události spojení** — výpadky spojení, obnovení a spory o účet („Spojení tohoto účtu Lymow používá jiná
   aplikace“).
 - **Změny základny RTK** s posledními 4 znaky každého sériového čísla a s tím, kdo základnu přepnul.
 - *(v2.8.1)* **📤 Odesláno do sekačky** — každý příkaz, který Toolkit odešle, spolu s tím, co ho odeslalo, takže
@@ -121,7 +121,7 @@ Datovaná historie všeho podstatného:
   Toolkitu, sekání spuštěné vlastním plánem sekačky je pokaždé takto označeno a spuštění, které sekačka ohlásí
   o chvíli později, dostane navazující řádek.
 - *(v2.8.1)* **Vlastní zprávy Lymow** (📲 „Sekání bylo zahájeno…“), řádky **Nastavení Varování a chyby uloženo** a **Rušit
-  sekání, která Toolkit nespustil: zap/vyp** a řádky **😴 Odpojeno / ⏰ Znovu připojeno** s důvodem.
+  sekání, která Toolkit nespustil: zap/vyp** a řádky **😴 Odpojeno od cloudu, dokud nebude potřeba / ⏰ Znovu připojeno ke cloudu** s důvodem.
 
 Každý řádek nese kromě času i **datum**.
 
@@ -149,7 +149,7 @@ Pro dohledávání problémů s rádiem LoRa nebo navigací GPS.
   protokol ukazoval, jak často se ptá *Toolkit*, ne jak často *vaše sekačka* hlásí, takže sekačka,
   která hlásí rychle, vypadala stejně jako ta, která hlásí pomalu. **Dokud je zapnuté, spotřebovává
   znatelně víc dat — až dokončíte záznam, vypněte ho.**
-- Můžete ho seřadit, filtrovat podle GPS nebo LoRa, **📋 zkopírovat** nebo **exportovat do CSV či
+- Můžete ho seřadit, filtrovat podle GNSS nebo LoRa, **📋 zkopírovat** nebo **exportovat do CSV či
   TXT** — stažený soubor odpovídá kartě, na které právě jste.
 - Každý řádek začíná sloupcem **Sekačka** — který stroj ho vytvořil, takže záznamy z několika strojů
   zůstávají rozlišitelné — a za ním následuje **Stav**: co sekačka v tu chvíli dělala (Seká,

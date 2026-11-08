@@ -1,8 +1,8 @@
-🌐 [🇬🇧 English](Push-Notifications) · [🇳🇱 Nederlands](Push-Notifications-nl) · [🇩🇪 Deutsch](Push-Notifications-de) · [🇫🇷 Français](Push-Notifications-fr) · [🇪🇸 Español](Push-Notifications-es) · [🇩🇰 Dansk](Push-Notifications-da) · [🇫🇮 Suomi](Push-Notifications-fi) · [🇸🇪 Svenska](Push-Notifications-sv) · [🇨🇿 Čeština](Push-Notifications-cs) · [🇸🇰 Slovenčina](Push-Notifications-sk) · [🇭🇺 Magyar](Push-Notifications-hu) · [🇪🇪 Eesti](Push-Notifications-et) · **🇱🇻 Latviešu** · [🇱🇹 Lietuvių](Push-Notifications-lt) · [🇮🇹 Italiano](Push-Notifications-it) · [🇵🇹 Português](Push-Notifications-pt)
+🌐 [🇬🇧 English](Push-Notifications) · [🇳🇱 Nederlands](Push-Notifications-nl) · [🇩🇪 Deutsch](Push-Notifications-de) · [🇫🇷 Français](Push-Notifications-fr) · [🇪🇸 Español](Push-Notifications-es) · [🇩🇰 Dansk](Push-Notifications-da) · [🇫🇮 Suomi](Push-Notifications-fi) · [🇸🇪 Svenska](Push-Notifications-sv) · [🇨🇿 Čeština](Push-Notifications-cs) · [🇸🇰 Slovenčina](Push-Notifications-sk) · [🇭🇺 Magyar](Push-Notifications-hu) · [🇪🇪 Eesti](Push-Notifications-et) · **🇱🇻 Latviešu** · [🇱🇹 Lietuvių](Push-Notifications-lt) · [🇮🇹 Italiano](Push-Notifications-it) · [🇵🇹 Português](Push-Notifications-pt) · [🇨🇳 简体中文](Push-Notifications-zh) · [🇵🇱 Polski](Push-Notifications-pl) · [🇭🇷 Hrvatski](Push-Notifications-hr) · [🇸🇮 Slovenščina](Push-Notifications-sl) · [🇳🇴 Norsk bokmål](Push-Notifications-nb) · [🇲🇾 Bahasa Melayu](Push-Notifications-ms) · [🇮🇳 தமிழ்](Push-Notifications-ta)
 
 # Push paziņojumi 🔔
 
-Paziņojumi jūsu tālruņa bloķēšanas ekrānā — **Uzdevums sākts**, **Priekšējais zāliens pabeigts**, **Stacijā, uzlādējas**,
+Paziņojumi jūsu tālruņa bloķēšanas ekrānā — **Pļaušana sākta**, **Zona pabeigta: Priekšējais zāliens**, **Atgriežas stacijā uzlādēties — atlikusi uzdevuma daļa**,
 **Kļūda: …** — **bez instalējamas lietotnes un bez Home Assistant**. Tie iet caur jūsu tālruņa paša
 pārlūku, kas ir bez maksas. *(v2.7.0)*
 
@@ -18,12 +18,12 @@ Atveriet **Iestatījumi → Tālruņa piekļuve un paziņojumi** *tālrunī* un 
 1. **Droša adrese (https).** Pārlūki atļauj push tikai https lapā, tāpēc atveriet Toolkit no
    tā **ārpusmājas saites** (adrese `mower-xxxx.lymowtk.cc` — skatiet **[Attālā piekļuve un jūsu tālrunis](Remote-Access-and-Phone-lv)**),
    nevis no mājas adreses `http://192.168…`. VPN to nemaina: jūs tik un tā nonākat uz http.
-2. **Instalēts sākuma ekrānā.** Tālruņiem Toolkit jādarbina no tā ikonas.
+2. **Atvērts no sākuma ekrāna ikonas.** Tālruņiem Toolkit jādarbina no tā ikonas.
    - **Android:** pieskarieties **Instalēt šajā tālrunī** — viens pieskāriens, tālrunis piedāvā instalēt.
    - **iPhone:** Apple instalēšanas pogas nav. Pieskarieties **Parādīt, kā pievienot ikonu**, lai redzētu abus pieskārienus
      (Kopīgot ⬆️ → **Pievienot sākuma ekrānam**), pēc tam atveriet Toolkit no jaunās ikonas. Slēdzis
      atbloķējas pats.
-3. **Pārlūks, kas atbalsta push.** iPhone vajadzīga iOS 16.4 vai jaunāka.
+3. **Šis pārlūks atbalsta push.** iPhone vajadzīga iOS 16.4 vai jaunāka.
 4. **Ne Home Assistant iekšpusē.** No papildinājuma tā vietā atveriet ārpusmājas saiti.
 
 Lapa rāda tikai to, kas atbilst ierīcei, kurā atrodaties: tālrunis redz savu ieslēgšanas kartīti un
@@ -55,7 +55,7 @@ arī šeit, pa to kanālu, kurš ir ieslēgts, ar pļāvēja nosaukumu virsrakst
 **viens** paziņojums: kad Lymow sūta ziņojumu par kaut ko, Toolkit paša ziņojums par to pašu notikumu
 netiek sūtīts papildus. Atsevišķa slēdža nav — paziņojumi ir vai nu ieslēgti, vai izslēgti.
 
-Šim nolūkam Toolkit tur jūsu pļāvēja **Lymow paziņojumu līmeni** uz **Visi** (Iestatījumi → Tālruņa piekļuve un
+Šim nolūkam Toolkit tur jūsu pļāvēja **Paziņojumu līmenis** uz **Visi** (Iestatījumi → Tālruņa piekļuve un
 paziņojumi → **Paša Lymow paziņojumi**). Tas ir tas pats iestatījums, kas oficiālajā lietotnē, tāpēc abās vienmēr redzama
 viena un tā pati vērtība, un tur tas ir bloķēts, jo Toolkit šos ziņojumus izmanto arī, lai pamostos un rīkotos (skatiet
 **[Papildu dati](Advanced-Data-Tab-lv)** → Mākoņa datplūsma). To, kas nonāk jūsu tālrunī, joprojām izvēlaties sadaļā **Kuri
@@ -80,7 +80,7 @@ paziņojumi**.
 ## Problēmu novēršana
 
 - **Poga paliek pelēka.** Izlasiet ❌ rindu virs tās: tā nosauc to vienu lietu, kas jāsalabo.
-- **«Paziņojumi šai vietnei ir bloķēti».** Jūs vienreiz atbildējāt «Neatļaut». Atļaujiet tos tālruņa
+- **«Paziņojumi šai vietnei ir bloķēti pārlūka iestatījumos — atļaujiet tos un mēģiniet vēlreiz».** Jūs vienreiz atbildējāt «Neatļaut». Atļaujiet tos tālruņa
   pārlūka iestatījumos Toolkit adresei, pēc tam nāciet atpakaļ.
 - **Tālrunis pārstāja saņemt ziņas.** Apskatiet tā rindu: ziņa, ko neizdevās piegādāt, tur rāda
   iemeslu. Ja push pakalpojums noraidīja tālruņa abonementu (Apple saka

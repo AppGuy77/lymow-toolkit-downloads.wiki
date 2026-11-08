@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Calendar-and-Scheduling) · [🇳🇱 Nederlands](Calendar-and-Scheduling-nl) · **🇩🇪 Deutsch** · [🇫🇷 Français](Calendar-and-Scheduling-fr) · [🇪🇸 Español](Calendar-and-Scheduling-es) · [🇩🇰 Dansk](Calendar-and-Scheduling-da) · [🇫🇮 Suomi](Calendar-and-Scheduling-fi) · [🇸🇪 Svenska](Calendar-and-Scheduling-sv) · [🇨🇿 Čeština](Calendar-and-Scheduling-cs) · [🇸🇰 Slovenčina](Calendar-and-Scheduling-sk) · [🇭🇺 Magyar](Calendar-and-Scheduling-hu) · [🇪🇪 Eesti](Calendar-and-Scheduling-et) · [🇱🇻 Latviešu](Calendar-and-Scheduling-lv) · [🇱🇹 Lietuvių](Calendar-and-Scheduling-lt) · [🇮🇹 Italiano](Calendar-and-Scheduling-it) · [🇵🇹 Português](Calendar-and-Scheduling-pt)
+🌐 [🇬🇧 English](Calendar-and-Scheduling) · [🇳🇱 Nederlands](Calendar-and-Scheduling-nl) · **🇩🇪 Deutsch** · [🇫🇷 Français](Calendar-and-Scheduling-fr) · [🇪🇸 Español](Calendar-and-Scheduling-es) · [🇩🇰 Dansk](Calendar-and-Scheduling-da) · [🇫🇮 Suomi](Calendar-and-Scheduling-fi) · [🇸🇪 Svenska](Calendar-and-Scheduling-sv) · [🇨🇿 Čeština](Calendar-and-Scheduling-cs) · [🇸🇰 Slovenčina](Calendar-and-Scheduling-sk) · [🇭🇺 Magyar](Calendar-and-Scheduling-hu) · [🇪🇪 Eesti](Calendar-and-Scheduling-et) · [🇱🇻 Latviešu](Calendar-and-Scheduling-lv) · [🇱🇹 Lietuvių](Calendar-and-Scheduling-lt) · [🇮🇹 Italiano](Calendar-and-Scheduling-it) · [🇵🇹 Português](Calendar-and-Scheduling-pt) · [🇨🇳 简体中文](Calendar-and-Scheduling-zh) · [🇵🇱 Polski](Calendar-and-Scheduling-pl) · [🇭🇷 Hrvatski](Calendar-and-Scheduling-hr) · [🇸🇮 Slovenščina](Calendar-and-Scheduling-sl) · [🇳🇴 Norsk bokmål](Calendar-and-Scheduling-nb) · [🇲🇾 Bahasa Melayu](Calendar-and-Scheduling-ms) · [🇮🇳 தமிழ்](Calendar-and-Scheduling-ta)
 
 # 🗓️ Kalender und Zeitplanung
 
@@ -67,7 +67,8 @@ Deine Ein/Aus-Wahl wird gemerkt und bei jedem Verbinden oder Mäherwechsel neu g
 Starte über **Mähvorgang planen** im Tab Übersicht oder Kalender.
 
 **Wann er startet** *(v2.9.2)*: Ein geplanter Mähvorgang wartet, bis der Akku den Fortsetzungs-Ladestand von **Aufladen & Fortsetzen** erreicht
-(**80 %**, wenn Aufladen & Fortsetzen aus ist), und startet bei eingeschaltetem Aufladen & Fortsetzen nur innerhalb seiner Zeiten **Startzeit – Endzeit**.
+(**80 %**, wenn Automatisches Aufladen & Fortsetzen aus ist), und startet bei eingeschaltetem **Nicht stören** nur innerhalb seiner Zeiten **Startzeit – Endzeit**
+— egal, ob Automatisches Aufladen & Fortsetzen an oder aus ist *(v2.12)*. Ist „Nicht stören“ aus, kann er zu jeder Uhrzeit starten.
 Sind diese Zeiten für den Tag abgelaufen, wird der Mähvorgang **übersprungen**, und du wirst benachrichtigt (Ereignisprotokoll und Handy-Benachrichtigung). Ein
 Start, auf den der Mäher nicht reagiert, wird erneut versucht.
 
@@ -76,7 +77,7 @@ Zonen auf anderen gespeicherten Karten werden Karte für Karte gemäht, in der R
 
 ### Wiederholungsregeln
 
-- **Einmalig**, **wöchentlich** oder an **geraden/ungeraden Tagen**.
+- **Einmalig (ein Datum)**, **Wöchentlich (Tage)** oder **Gerade Tage** / **Ungerade Tage**.
 - **Mehrere Mähvorgänge am selben Tag**, die **nacheinander** laufen — der nächste startet, wenn der vorherige
   fertig ist. (Die Dauer eines Mähvorgangs ist vorab nicht bekannt, deshalb ist das Verketten die einzige
   Möglichkeit, das korrekt zu machen.)
@@ -95,7 +96,7 @@ Schachbrett-Einstellungen mitbringen — oder einfach deine gespeicherten Einste
 
 ### Feine Extras
 
-- **Den Schnittwinkel bei jedem Durchlauf drehen**, um einen Betrag deiner Wahl (1–179°, vorher fest 30°),
+- **Schnittwinkel pro Durchlauf drehen**, um einen Betrag deiner Wahl (1–179°, vorher fest 30°),
   damit er nicht jedes Mal exakt dieselben Streifen legt — besser für den Rasen und weniger sichtbare Abnutzung.
 - **Über mehrere Karten planen** in einer einzigen Aufgabe.
 - Einen einzelnen Termin **überspringen** oder eine ganze Serie **löschen**.
@@ -121,7 +122,7 @@ gestartete Mähvorgänge abbrechen** (Warnungen & Fehler) bricht nie einen Mähv
 
 ## 🔁 Erneut mähen
 
-Bei jedem Mähvorgang im Kalender lässt **Erneut mähen** entweder dieselben Zonen **sofort** noch einmal mähen oder
+Bei jedem Mähvorgang im Kalender lässt **Noch einmal mähen** entweder dieselben Zonen **sofort** noch einmal mähen oder
 öffnet den Zeitplaner **vorausgefüllt** mit den Zonen und Einstellungen dieses Mähvorgangs.
 
 ## Fehlerbehebung bei Zeitplänen

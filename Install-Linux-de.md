@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Install-Linux) · [🇳🇱 Nederlands](Install-Linux-nl) · **🇩🇪 Deutsch** · [🇫🇷 Français](Install-Linux-fr) · [🇪🇸 Español](Install-Linux-es) · [🇩🇰 Dansk](Install-Linux-da) · [🇫🇮 Suomi](Install-Linux-fi) · [🇸🇪 Svenska](Install-Linux-sv) · [🇨🇿 Čeština](Install-Linux-cs) · [🇸🇰 Slovenčina](Install-Linux-sk) · [🇭🇺 Magyar](Install-Linux-hu) · [🇪🇪 Eesti](Install-Linux-et) · [🇱🇻 Latviešu](Install-Linux-lv) · [🇱🇹 Lietuvių](Install-Linux-lt) · [🇮🇹 Italiano](Install-Linux-it) · [🇵🇹 Português](Install-Linux-pt)
+🌐 [🇬🇧 English](Install-Linux) · [🇳🇱 Nederlands](Install-Linux-nl) · **🇩🇪 Deutsch** · [🇫🇷 Français](Install-Linux-fr) · [🇪🇸 Español](Install-Linux-es) · [🇩🇰 Dansk](Install-Linux-da) · [🇫🇮 Suomi](Install-Linux-fi) · [🇸🇪 Svenska](Install-Linux-sv) · [🇨🇿 Čeština](Install-Linux-cs) · [🇸🇰 Slovenčina](Install-Linux-sk) · [🇭🇺 Magyar](Install-Linux-hu) · [🇪🇪 Eesti](Install-Linux-et) · [🇱🇻 Latviešu](Install-Linux-lv) · [🇱🇹 Lietuvių](Install-Linux-lt) · [🇮🇹 Italiano](Install-Linux-it) · [🇵🇹 Português](Install-Linux-pt) · [🇨🇳 简体中文](Install-Linux-zh) · [🇵🇱 Polski](Install-Linux-pl) · [🇭🇷 Hrvatski](Install-Linux-hr) · [🇸🇮 Slovenščina](Install-Linux-sl) · [🇳🇴 Norsk bokmål](Install-Linux-nb) · [🇲🇾 Bahasa Melayu](Install-Linux-ms) · [🇮🇳 தமிழ்](Install-Linux-ta)
 
 # Installation unter Linux / Ubuntu / Raspberry Pi
 
@@ -92,7 +92,7 @@ Zum Beispiel: `sudo LYMOW_NO_REMOTE=1 bash install.sh`
 ## Aktualisieren
 
 Ab **v1.44.0** sagt dir das Toolkit, wenn eine neue Version da ist, und kann sie für dich installieren —
-**Einstellungen → Updates** oder das ⚠️ in der Kopfzeile. Um stattdessen von Hand zu aktualisieren, lade die
+der Tab **Updates** oder das ⚠️ in der Kopfzeile. Um stattdessen von Hand zu aktualisieren, lade die
 neuere Version herunter, entpacke sie über oder neben den alten Ordner und führe erneut `sudo bash install.sh`
 aus. Deine Anmeldung und Sicherungen werden übernommen. Siehe **[Aktualisieren](Updating-de)**.
 

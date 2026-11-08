@@ -1,4 +1,4 @@
-🌐 **🇬🇧 English** · [🇳🇱 Nederlands](RTK-and-Link-Heat-Maps-nl) · [🇩🇪 Deutsch](RTK-and-Link-Heat-Maps-de) · [🇫🇷 Français](RTK-and-Link-Heat-Maps-fr) · [🇪🇸 Español](RTK-and-Link-Heat-Maps-es) · [🇩🇰 Dansk](RTK-and-Link-Heat-Maps-da) · [🇫🇮 Suomi](RTK-and-Link-Heat-Maps-fi) · [🇸🇪 Svenska](RTK-and-Link-Heat-Maps-sv) · [🇨🇿 Čeština](RTK-and-Link-Heat-Maps-cs) · [🇸🇰 Slovenčina](RTK-and-Link-Heat-Maps-sk) · [🇭🇺 Magyar](RTK-and-Link-Heat-Maps-hu) · [🇪🇪 Eesti](RTK-and-Link-Heat-Maps-et) · [🇱🇻 Latviešu](RTK-and-Link-Heat-Maps-lv) · [🇱🇹 Lietuvių](RTK-and-Link-Heat-Maps-lt) · [🇮🇹 Italiano](RTK-and-Link-Heat-Maps-it) · [🇵🇹 Português](RTK-and-Link-Heat-Maps-pt)
+🌐 **🇬🇧 English** · [🇳🇱 Nederlands](RTK-and-Link-Heat-Maps-nl) · [🇩🇪 Deutsch](RTK-and-Link-Heat-Maps-de) · [🇫🇷 Français](RTK-and-Link-Heat-Maps-fr) · [🇪🇸 Español](RTK-and-Link-Heat-Maps-es) · [🇩🇰 Dansk](RTK-and-Link-Heat-Maps-da) · [🇫🇮 Suomi](RTK-and-Link-Heat-Maps-fi) · [🇸🇪 Svenska](RTK-and-Link-Heat-Maps-sv) · [🇨🇿 Čeština](RTK-and-Link-Heat-Maps-cs) · [🇸🇰 Slovenčina](RTK-and-Link-Heat-Maps-sk) · [🇭🇺 Magyar](RTK-and-Link-Heat-Maps-hu) · [🇪🇪 Eesti](RTK-and-Link-Heat-Maps-et) · [🇱🇻 Latviešu](RTK-and-Link-Heat-Maps-lv) · [🇱🇹 Lietuvių](RTK-and-Link-Heat-Maps-lt) · [🇮🇹 Italiano](RTK-and-Link-Heat-Maps-it) · [🇵🇹 Português](RTK-and-Link-Heat-Maps-pt) · [🇨🇳 简体中文](RTK-and-Link-Heat-Maps-zh) · [🇵🇱 Polski](RTK-and-Link-Heat-Maps-pl) · [🇭🇷 Hrvatski](RTK-and-Link-Heat-Maps-hr) · [🇸🇮 Slovenščina](RTK-and-Link-Heat-Maps-sl) · [🇳🇴 Norsk bokmål](RTK-and-Link-Heat-Maps-nb) · [🇲🇾 Bahasa Melayu](RTK-and-Link-Heat-Maps-ms) · [🇮🇳 தமிழ்](RTK-and-Link-Heat-Maps-ta)
 
 # RTK and Link Heat Maps
 
@@ -135,7 +135,7 @@ The limit and the dock radius use **▼ ▲ buttons with a box you can type in**
 button to move quickly; the step size gets finer the smaller the number, so 0.05 m is as easy to
 land on as 87 m — which a slider spanning the whole range could never do, especially with a thumb.
 
-**Both go up to 100 m.** That sounds absurd for a lawn, and for a lawn it is. It exists for docks
+**The limit goes up to 100 m; the dock radius goes up to 15 m.** A 100 m limit sounds absurd for a lawn, and for a lawn it is. It exists for docks
 inside a garage, a barn, or tucked behind the house, where the mower can report *tens of meters* of
 uncertainty until it backs out into the open. Setting a limit that high is effectively saying
 "don't guard here" — which is exactly right in a spot the mower navigates on its camera anyway.
@@ -154,15 +154,15 @@ wall: the link drops there every single time, and in plenty of those places the 
 tracking perfectly well on its camera. Stopping the mow there isn't safety, it's just an
 interruption. But two zones over, next to a road, a dropped link genuinely is a reason to stop.
 
-So each zone and channel can be set to one of three behaviors:
+So each zone and channel keeps your global behavior unless you give it one of two overrides:
 
 | Behavior | What happens there |
 |---|---|
-| **Pause as normal** (default) | Uses your global link-guard setting |
-| **Only on a full drop** | A real dropout still pauses; a merely *weak* link is ignored **here** |
+| *No override* (default) | Uses your global link-guard setting. **Clear override on selected** puts a spot back here |
+| **Only on a full drop (ignore weak)** | A real dropout still pauses; a merely *weak* link is ignored **here** |
 | **Never pause here** | The link guard is off for that spot entirely |
 
-- Select zones/channels on the map, open the 📡 **Link heat ⚙️**, choose the behavior, press
+- Select zones/channels on the map, open the 📡 **Link heat ⚙️**, choose the **Behavior for selected**, press
   **Save behavior to selected**. Saved spots show a 📡 badge on hover.
 - Where the mower could be in more than one at once, the **strictest** choice applies — an
   exemption never overrides a stricter neighbor.
@@ -187,7 +187,7 @@ The guards that act on all of this — pausing and resuming the mow — are on t
    physics; plan around them.
 4. **Set per-zone precision limits** — strict where a mistake is expensive, loose where it isn't.
 5. **Exempt the confirmed LoRa dead spots** — the ones Link heat shows red every time, where you
-   know the mower carries on fine. Use *Only on a full drop* first; reach for *Never pause here*
+   know the mower carries on fine. Use *Only on a full drop (ignore weak)* first; reach for *Never pause here*
    only where even a full drop doesn't cause trouble.
 6. **Turn on the guards** in each heat map's ⚙️ window so the mower actually pauses instead of
    cutting blind. Each guard works on its own — nothing in Settings needs to be on for it, and the

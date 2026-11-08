@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](RTK-and-Link-Heat-Maps) · [🇳🇱 Nederlands](RTK-and-Link-Heat-Maps-nl) · [🇩🇪 Deutsch](RTK-and-Link-Heat-Maps-de) · [🇫🇷 Français](RTK-and-Link-Heat-Maps-fr) · **🇪🇸 Español** · [🇩🇰 Dansk](RTK-and-Link-Heat-Maps-da) · [🇫🇮 Suomi](RTK-and-Link-Heat-Maps-fi) · [🇸🇪 Svenska](RTK-and-Link-Heat-Maps-sv) · [🇨🇿 Čeština](RTK-and-Link-Heat-Maps-cs) · [🇸🇰 Slovenčina](RTK-and-Link-Heat-Maps-sk) · [🇭🇺 Magyar](RTK-and-Link-Heat-Maps-hu) · [🇪🇪 Eesti](RTK-and-Link-Heat-Maps-et) · [🇱🇻 Latviešu](RTK-and-Link-Heat-Maps-lv) · [🇱🇹 Lietuvių](RTK-and-Link-Heat-Maps-lt) · [🇮🇹 Italiano](RTK-and-Link-Heat-Maps-it) · [🇵🇹 Português](RTK-and-Link-Heat-Maps-pt)
+🌐 [🇬🇧 English](RTK-and-Link-Heat-Maps) · [🇳🇱 Nederlands](RTK-and-Link-Heat-Maps-nl) · [🇩🇪 Deutsch](RTK-and-Link-Heat-Maps-de) · [🇫🇷 Français](RTK-and-Link-Heat-Maps-fr) · **🇪🇸 Español** · [🇩🇰 Dansk](RTK-and-Link-Heat-Maps-da) · [🇫🇮 Suomi](RTK-and-Link-Heat-Maps-fi) · [🇸🇪 Svenska](RTK-and-Link-Heat-Maps-sv) · [🇨🇿 Čeština](RTK-and-Link-Heat-Maps-cs) · [🇸🇰 Slovenčina](RTK-and-Link-Heat-Maps-sk) · [🇭🇺 Magyar](RTK-and-Link-Heat-Maps-hu) · [🇪🇪 Eesti](RTK-and-Link-Heat-Maps-et) · [🇱🇻 Latviešu](RTK-and-Link-Heat-Maps-lv) · [🇱🇹 Lietuvių](RTK-and-Link-Heat-Maps-lt) · [🇮🇹 Italiano](RTK-and-Link-Heat-Maps-it) · [🇵🇹 Português](RTK-and-Link-Heat-Maps-pt) · [🇨🇳 简体中文](RTK-and-Link-Heat-Maps-zh) · [🇵🇱 Polski](RTK-and-Link-Heat-Maps-pl) · [🇭🇷 Hrvatski](RTK-and-Link-Heat-Maps-hr) · [🇸🇮 Slovenščina](RTK-and-Link-Heat-Maps-sl) · [🇳🇴 Norsk bokmål](RTK-and-Link-Heat-Maps-nb) · [🇲🇾 Bahasa Melayu](RTK-and-Link-Heat-Maps-ms) · [🇮🇳 தமிழ்](RTK-and-Link-Heat-Maps-ta)
 
 # Mapas de calor de RTK y del enlace
 
@@ -125,7 +125,7 @@ El límite y el radio de la estación usan **botones ▼ ▲ con una casilla en 
 botón para moverte rápido; el tamaño del paso se afina cuanto más pequeño es el número, así que 0,05 m es tan fácil
 de acertar como 87 m, cosa que un deslizador que abarcara todo el rango nunca podría, y menos con el dedo.
 
-**Ambos llegan hasta 100 m.** Suena absurdo para un césped, y para un césped lo es. Existe para estaciones
+**El límite llega hasta 100 m; el radio de la estación, hasta 15 m.** Un límite de 100 m suena absurdo para un césped, y para un césped lo es. Existe para estaciones
 dentro de un garaje, un cobertizo o escondidas detrás de la casa, donde el robot puede informar de *decenas de metros* de
 incertidumbre hasta que sale a campo abierto. Poner un límite tan alto equivale a decir
 «no vigiles aquí», que es exactamente lo correcto en un sitio que el robot navega con su cámara de todos modos.
@@ -144,15 +144,15 @@ de piedra: el enlace se cae ahí siempre, y en muchos de esos sitios el robot si
 siguiendo su trayectoria perfectamente con su cámara. Detener el corte ahí no es seguridad, es solo una
 interrupción. Pero dos zonas más allá, junto a una carretera, un enlace caído sí es motivo de sobra para detenerse.
 
-Así, cada zona y pasillo puede ajustarse a uno de tres comportamientos:
+Así, cada zona y pasillo mantiene tu comportamiento global a menos que le des una de estas dos sobrescrituras:
 
 | Comportamiento | Qué pasa ahí |
 |---|---|
-| **Pausar con normalidad** (por defecto) | Usa tu ajuste global de protección de enlace |
-| **Solo con caída total** | Una caída real sigue pausando; un enlace meramente *débil* se ignora **aquí** |
+| *Sin sobrescritura* (por defecto) | Usa tu ajuste global de protección de enlace. **Quitar la sobrescritura en las seleccionadas** devuelve un punto a este estado |
+| **Solo con caída total (ignorar débil)** | Una caída real sigue pausando; un enlace meramente *débil* se ignora **aquí** |
 | **Nunca pausar aquí** | La protección de enlace está desactivada por completo para ese punto |
 
-- Selecciona zonas/pasillos en el mapa, abre el **⚙️ del 📡 Mapa de calor del enlace**, elige el comportamiento, pulsa
+- Selecciona zonas/pasillos en el mapa, abre el **⚙️ del 📡 Mapa de calor del enlace**, elige **Comportamiento para las seleccionadas**, pulsa
   **Guardar comportamiento en las seleccionadas**. Los puntos guardados muestran una insignia 📡 al pasar el ratón.
 - Donde el robot podría estar en más de una a la vez, se aplica la elección **más estricta**: una
   exención nunca prevalece sobre un vecino más estricto.
@@ -177,7 +177,7 @@ Las protecciones que actúan sobre todo esto —pausar y reanudar el corte— es
    física; planifica teniéndolas en cuenta.
 4. **Fija límites de precisión por zona**: estrictos donde un error sale caro, laxos donde no.
 5. **Exime los puntos muertos de LoRa confirmados**: los que el Mapa de calor del enlace muestra en rojo siempre, donde
-   sabes que el robot sigue funcionando bien. Usa primero *Solo con caída total*; recurre a *Nunca pausar aquí*
+   sabes que el robot sigue funcionando bien. Usa primero *Solo con caída total (ignorar débil)*; recurre a *Nunca pausar aquí*
    solo donde ni una caída total causa problemas.
 6. **Activa las protecciones** en la ventana ⚙️ de cada mapa de calor, para que el robot pause de verdad en lugar de
    cortar a ciegas. Cada protección funciona por sí sola — no hace falta que nada esté activado en Ajustes, y la
@@ -198,7 +198,7 @@ posición**. Responden a una pregunta distinta de la de los colores de precisió
 
 - **Posición flotante** — el robot solo consiguió allí una posición parcial, de unos 40 cm en lugar de centímetros.
   Normalmente árboles, un muro o un tejado que reducen su visión del cielo.
-- **Sin fix** — sin solución RTK: o nada en absoluto de los satélites, o solo GPS normal,
+- **Sin posición** — sin solución RTK: o nada en absoluto de los satélites, o solo GPS normal,
   con precisión de metros — igual de inútil para cortar hasta un límite.
 
 **Los puntos sin posición nunca se registraban antes de la v1.46.** No tienen lectura de precisión que guardar, así que el

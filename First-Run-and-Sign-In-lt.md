@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](First-Run-and-Sign-In) · [🇳🇱 Nederlands](First-Run-and-Sign-In-nl) · [🇩🇪 Deutsch](First-Run-and-Sign-In-de) · [🇫🇷 Français](First-Run-and-Sign-In-fr) · [🇪🇸 Español](First-Run-and-Sign-In-es) · [🇩🇰 Dansk](First-Run-and-Sign-In-da) · [🇫🇮 Suomi](First-Run-and-Sign-In-fi) · [🇸🇪 Svenska](First-Run-and-Sign-In-sv) · [🇨🇿 Čeština](First-Run-and-Sign-In-cs) · [🇸🇰 Slovenčina](First-Run-and-Sign-In-sk) · [🇭🇺 Magyar](First-Run-and-Sign-In-hu) · [🇪🇪 Eesti](First-Run-and-Sign-In-et) · [🇱🇻 Latviešu](First-Run-and-Sign-In-lv) · **🇱🇹 Lietuvių** · [🇮🇹 Italiano](First-Run-and-Sign-In-it) · [🇵🇹 Português](First-Run-and-Sign-In-pt)
+🌐 [🇬🇧 English](First-Run-and-Sign-In) · [🇳🇱 Nederlands](First-Run-and-Sign-In-nl) · [🇩🇪 Deutsch](First-Run-and-Sign-In-de) · [🇫🇷 Français](First-Run-and-Sign-In-fr) · [🇪🇸 Español](First-Run-and-Sign-In-es) · [🇩🇰 Dansk](First-Run-and-Sign-In-da) · [🇫🇮 Suomi](First-Run-and-Sign-In-fi) · [🇸🇪 Svenska](First-Run-and-Sign-In-sv) · [🇨🇿 Čeština](First-Run-and-Sign-In-cs) · [🇸🇰 Slovenčina](First-Run-and-Sign-In-sk) · [🇭🇺 Magyar](First-Run-and-Sign-In-hu) · [🇪🇪 Eesti](First-Run-and-Sign-In-et) · [🇱🇻 Latviešu](First-Run-and-Sign-In-lv) · **🇱🇹 Lietuvių** · [🇮🇹 Italiano](First-Run-and-Sign-In-it) · [🇵🇹 Português](First-Run-and-Sign-In-pt) · [🇨🇳 简体中文](First-Run-and-Sign-In-zh) · [🇵🇱 Polski](First-Run-and-Sign-In-pl) · [🇭🇷 Hrvatski](First-Run-and-Sign-In-hr) · [🇸🇮 Slovenščina](First-Run-and-Sign-In-sl) · [🇳🇴 Norsk bokmål](First-Run-and-Sign-In-nb) · [🇲🇾 Bahasa Melayu](First-Run-and-Sign-In-ms) · [🇮🇳 தமிழ்](First-Run-and-Sign-In-ta)
 
 # Pirmasis paleidimas ir prisijungimas
 
@@ -22,7 +22,7 @@ Yra **du atskiri prisijungimai**, ir jų supainiojimas yra dažniausias pirmojo 
 Iš telefono ar kito kompiuterio naudokite `http://<that-computer's-IP>:8787`.
 
 *(v2.9)* Jei 8787 jau naudoja kita programa, Toolkit paima kitą laisvą prievadą (8788, 8789, tada 8792–8799) ir
-nuo tada jį išlaiko; nuorodos, dėklo programa, telefono QR kodas ir **Nustatymai → Nuotolinė prieiga** rodo tikrąją
+nuo tada jį išlaiko; nuorodos, dėklo programa, telefono QR kodas ir **Nustatymai → Prieiga iš telefono ir pranešimai** rodo tikrąją
 nuorodą.
 
 ## 2 žingsnis — nustatykite valdymo skydelio slaptažodį
@@ -52,11 +52,11 @@ pasiekti jūsų vejapjovės vien su nauju slaptažodžiu.
 Pasirinkite savo **regioną** ir prisijunkite. Regionas turi sutapti su tuo, kuriame buvo sukurta jūsų Lymow
 paskyra:
 
-- **JAV**
-- **Europa**
-- **Sidnėjus**
-- **Honkongas**
-- **Singapūras**
+- **JAV rytai (Ohajas) — Amerika**
+- **Europa (Airija)**
+- **Azija ir Ramusis vandenynas (Sidnėjus)**
+- **Azija ir Ramusis vandenynas (Honkongas)**
+- **Azija ir Ramusis vandenynas (Singapūras)**
 
 > **Vejapjovė nerodoma?** Devyniais atvejais iš dešimties kaltas neteisingas regionas. Antraštėje spustelėkite **Atsijungti** →
 > **Atsijungti šiame įrenginyje** ir prisijunkite iš naujo pasirinkę kitą regioną.

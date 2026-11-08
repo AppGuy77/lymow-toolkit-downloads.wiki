@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Remote-Access-and-Phone) · [🇳🇱 Nederlands](Remote-Access-and-Phone-nl) · [🇩🇪 Deutsch](Remote-Access-and-Phone-de) · [🇫🇷 Français](Remote-Access-and-Phone-fr) · [🇪🇸 Español](Remote-Access-and-Phone-es) · [🇩🇰 Dansk](Remote-Access-and-Phone-da) · [🇫🇮 Suomi](Remote-Access-and-Phone-fi) · [🇸🇪 Svenska](Remote-Access-and-Phone-sv) · [🇨🇿 Čeština](Remote-Access-and-Phone-cs) · [🇸🇰 Slovenčina](Remote-Access-and-Phone-sk) · **🇭🇺 Magyar** · [🇪🇪 Eesti](Remote-Access-and-Phone-et) · [🇱🇻 Latviešu](Remote-Access-and-Phone-lv) · [🇱🇹 Lietuvių](Remote-Access-and-Phone-lt) · [🇮🇹 Italiano](Remote-Access-and-Phone-it) · [🇵🇹 Português](Remote-Access-and-Phone-pt)
+🌐 [🇬🇧 English](Remote-Access-and-Phone) · [🇳🇱 Nederlands](Remote-Access-and-Phone-nl) · [🇩🇪 Deutsch](Remote-Access-and-Phone-de) · [🇫🇷 Français](Remote-Access-and-Phone-fr) · [🇪🇸 Español](Remote-Access-and-Phone-es) · [🇩🇰 Dansk](Remote-Access-and-Phone-da) · [🇫🇮 Suomi](Remote-Access-and-Phone-fi) · [🇸🇪 Svenska](Remote-Access-and-Phone-sv) · [🇨🇿 Čeština](Remote-Access-and-Phone-cs) · [🇸🇰 Slovenčina](Remote-Access-and-Phone-sk) · **🇭🇺 Magyar** · [🇪🇪 Eesti](Remote-Access-and-Phone-et) · [🇱🇻 Latviešu](Remote-Access-and-Phone-lv) · [🇱🇹 Lietuvių](Remote-Access-and-Phone-lt) · [🇮🇹 Italiano](Remote-Access-and-Phone-it) · [🇵🇹 Português](Remote-Access-and-Phone-pt) · [🇨🇳 简体中文](Remote-Access-and-Phone-zh) · [🇵🇱 Polski](Remote-Access-and-Phone-pl) · [🇭🇷 Hrvatski](Remote-Access-and-Phone-hr) · [🇸🇮 Slovenščina](Remote-Access-and-Phone-sl) · [🇳🇴 Norsk bokmål](Remote-Access-and-Phone-nb) · [🇲🇾 Bahasa Melayu](Remote-Access-and-Phone-ms) · [🇮🇳 தமிழ்](Remote-Access-and-Phone-ta)
 
 # Távoli elérés és a telefonja
 
@@ -16,7 +16,7 @@ Keresse meg a Toolkitot futtató számítógép címét:
 | Operációs rendszer | Hogyan |
 |---|---|
 | Windows | `ipconfig` a PowerShellben → **IPv4 Address** |
-| macOS |  → Rendszerbeállítások → Wi-Fi → Részletek |
+| macOS | Apple menü → Rendszerbeállítások → Wi-Fi → Részletek |
 | Linux | `hostname -I` vagy `ip addr` |
 | Home Assistant | a Home Assistant gépének IP-címe |
 
@@ -27,7 +27,7 @@ Ha nem sikerül a kapcsolat, szinte mindig a gazdagép **tűzfala** az ok — l�
 
 ## Otthonról távol — az állandó hivatkozás
 
-A **[Beállítások](Settings-Tab-hu)** → telefon és távoli elérés részben a Toolkit ad egy hivatkozást, amely az
+A **[Beállítások](Settings-Tab-hu)** → Telefonos elérés és értesítések részben a Toolkit ad egy hivatkozást, amely az
 interneten keresztül bárhonnan működik.
 
 - **Állandó.** A cím **ugyanaz marad** a fűnyíró vagy a Toolkit újraindítása után is. (A régebbi verziókban a
@@ -82,7 +82,7 @@ jelszava védi, de mostantól az a jelszó az egyetlen dolog az internet és egy
   kapcsolja be a távoli hivatkozást. Ha kényelmesen kezel egy VPN-t az otthoni hálózatába, az a legbiztonságosabb
   megoldás mind közül.
 - **Kapcsolja ki, amikor nincs rá szüksége.** Használja a **Távoli elérés** kapcsolót a QR gomb mellett (lásd
-  [feljebb](#turning-away-from-home-access-off)) — a kikapcsolás teljesen leállítja az alagutat, és egy VPN
+  [feljebb](#az-otthonon-kívüli-elérés-kikapcsolása)) — a kikapcsolás teljesen leállítja az alagutat, és egy VPN
   továbbra is bejuttatja.
 - **A hibás jelszavak korlátozva vannak.** Öt sikertelen bejelentkezés 15 percre kizárja az adott eszközt. Ez
   eszközönként érvényes, így aki a távoli hivatkozását próbálgatja, nem tudja *Önt* kizárni.

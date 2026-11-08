@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Calendar-and-Scheduling) · [🇳🇱 Nederlands](Calendar-and-Scheduling-nl) · [🇩🇪 Deutsch](Calendar-and-Scheduling-de) · [🇫🇷 Français](Calendar-and-Scheduling-fr) · [🇪🇸 Español](Calendar-and-Scheduling-es) · [🇩🇰 Dansk](Calendar-and-Scheduling-da) · [🇫🇮 Suomi](Calendar-and-Scheduling-fi) · [🇸🇪 Svenska](Calendar-and-Scheduling-sv) · [🇨🇿 Čeština](Calendar-and-Scheduling-cs) · [🇸🇰 Slovenčina](Calendar-and-Scheduling-sk) · [🇭🇺 Magyar](Calendar-and-Scheduling-hu) · [🇪🇪 Eesti](Calendar-and-Scheduling-et) · [🇱🇻 Latviešu](Calendar-and-Scheduling-lv) · [🇱🇹 Lietuvių](Calendar-and-Scheduling-lt) · **🇮🇹 Italiano** · [🇵🇹 Português](Calendar-and-Scheduling-pt)
+🌐 [🇬🇧 English](Calendar-and-Scheduling) · [🇳🇱 Nederlands](Calendar-and-Scheduling-nl) · [🇩🇪 Deutsch](Calendar-and-Scheduling-de) · [🇫🇷 Français](Calendar-and-Scheduling-fr) · [🇪🇸 Español](Calendar-and-Scheduling-es) · [🇩🇰 Dansk](Calendar-and-Scheduling-da) · [🇫🇮 Suomi](Calendar-and-Scheduling-fi) · [🇸🇪 Svenska](Calendar-and-Scheduling-sv) · [🇨🇿 Čeština](Calendar-and-Scheduling-cs) · [🇸🇰 Slovenčina](Calendar-and-Scheduling-sk) · [🇭🇺 Magyar](Calendar-and-Scheduling-hu) · [🇪🇪 Eesti](Calendar-and-Scheduling-et) · [🇱🇻 Latviešu](Calendar-and-Scheduling-lv) · [🇱🇹 Lietuvių](Calendar-and-Scheduling-lt) · **🇮🇹 Italiano** · [🇵🇹 Português](Calendar-and-Scheduling-pt) · [🇨🇳 简体中文](Calendar-and-Scheduling-zh) · [🇵🇱 Polski](Calendar-and-Scheduling-pl) · [🇭🇷 Hrvatski](Calendar-and-Scheduling-hr) · [🇸🇮 Slovenščina](Calendar-and-Scheduling-sl) · [🇳🇴 Norsk bokmål](Calendar-and-Scheduling-nb) · [🇲🇾 Bahasa Melayu](Calendar-and-Scheduling-ms) · [🇮🇳 தமிழ்](Calendar-and-Scheduling-ta)
 
 # 🗓️ Calendario e programmazione
 
@@ -66,8 +66,8 @@ La tua scelta on/off viene ricordata e ricontrollata ogni volta che ti connetti 
 Parti da **Programma un taglio** nella scheda Panoramica o Calendario.
 
 **Quando parte** *(v2.9.2)*: un taglio programmato aspetta che la batteria raggiunga il livello di ripresa di **Ricarica e riprendi**
-(**80%** quando Ricarica e riprendi è disattivato) e, con Ricarica e riprendi attivo, parte solo entro la sua fascia **Ora di inizio – Ora di fine**.
-Se quella fascia si esaurisce per la giornata, il taglio viene **saltato** e ti viene comunicato (registro eventi e notifica sul telefono). Un
+(**80%** quando Ricarica automatica e riprendi è disattivato) e, con **Non disturbare** attivo, parte solo entro la sua fascia **Ora di inizio – Ora di fine**
+— che Ricarica automatica e riprendi sia attivo o no *(v2.12)*. Con Non disturbare disattivato può partire a qualsiasi ora. Se quella fascia si esaurisce per la giornata, il taglio viene **saltato** e ti viene comunicato (registro eventi e notifica sul telefono). Un
 avvio a cui il robot non dà seguito viene ritentato.
 
 **Ordine delle zone** *(v2.9.2)*: **Scegli zone…** elenca le tue zone nell'**Ordine di taglio** in cui le spunti; trascinane una per spostarla.
@@ -75,7 +75,7 @@ Le zone su altre mappe salvate vengono tagliate mappa per mappa, nell'ordine in 
 
 ### Regole di ripetizione
 
-- **Una volta**, **ogni settimana** oppure **giorni pari/dispari**.
+- **Una volta (una data)**, **Settimanale (giorni)** oppure **Giorni pari** / **Giorni dispari**.
 - **Più tagli nello stesso giorno**, eseguiti **uno dopo l'altro** — il successivo parte quando
   il precedente è finito. (La durata di un taglio non si può sapere in anticipo, quindi metterli in catena è
   l'unico modo per farlo correttamente.)
@@ -133,7 +133,7 @@ apre il programmatore **già compilato** con le zone e le impostazioni di quel t
    sezione a sé dalla v1.45.0, e la prima cosa da controllare. Quel fuso decide anche **sotto quale giorno** viene
    registrato ogni taglio in questo calendario; prima della v1.45.0 usava il fuso del browser, quindi un
    taglio a tarda sera poteva comparire nel giorno sbagliato.
-3. **Il robot non è riuscito a partire** — alla base con un errore, batteria scarica, oppure «taglio con la pioggia» disattivato
+3. **Il robot non è riuscito a partire** — alla base con un errore, batteria scarica, oppure «Taglio con la pioggia» disattivato
    mentre pioveva. Controlla il **Registro eventi** in **[Dati avanzati](Advanced-Data-Tab-it)**.
 4. **Un'attività precedente dello stesso giorno non era finita** — le attività in catena aspettano quella prima.
 5. **Conflitto di connessione** — se l'app ufficiale o una seconda installazione del Toolkit stava occupando

@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Install-Linux) · [🇳🇱 Nederlands](Install-Linux-nl) · [🇩🇪 Deutsch](Install-Linux-de) · **🇫🇷 Français** · [🇪🇸 Español](Install-Linux-es) · [🇩🇰 Dansk](Install-Linux-da) · [🇫🇮 Suomi](Install-Linux-fi) · [🇸🇪 Svenska](Install-Linux-sv) · [🇨🇿 Čeština](Install-Linux-cs) · [🇸🇰 Slovenčina](Install-Linux-sk) · [🇭🇺 Magyar](Install-Linux-hu) · [🇪🇪 Eesti](Install-Linux-et) · [🇱🇻 Latviešu](Install-Linux-lv) · [🇱🇹 Lietuvių](Install-Linux-lt) · [🇮🇹 Italiano](Install-Linux-it) · [🇵🇹 Português](Install-Linux-pt)
+🌐 [🇬🇧 English](Install-Linux) · [🇳🇱 Nederlands](Install-Linux-nl) · [🇩🇪 Deutsch](Install-Linux-de) · **🇫🇷 Français** · [🇪🇸 Español](Install-Linux-es) · [🇩🇰 Dansk](Install-Linux-da) · [🇫🇮 Suomi](Install-Linux-fi) · [🇸🇪 Svenska](Install-Linux-sv) · [🇨🇿 Čeština](Install-Linux-cs) · [🇸🇰 Slovenčina](Install-Linux-sk) · [🇭🇺 Magyar](Install-Linux-hu) · [🇪🇪 Eesti](Install-Linux-et) · [🇱🇻 Latviešu](Install-Linux-lv) · [🇱🇹 Lietuvių](Install-Linux-lt) · [🇮🇹 Italiano](Install-Linux-it) · [🇵🇹 Português](Install-Linux-pt) · [🇨🇳 简体中文](Install-Linux-zh) · [🇵🇱 Polski](Install-Linux-pl) · [🇭🇷 Hrvatski](Install-Linux-hr) · [🇸🇮 Slovenščina](Install-Linux-sl) · [🇳🇴 Norsk bokmål](Install-Linux-nb) · [🇲🇾 Bahasa Melayu](Install-Linux-ms) · [🇮🇳 தமிழ்](Install-Linux-ta)
 
 # Installer sur Linux / Ubuntu / Raspberry Pi
 
@@ -24,7 +24,7 @@ sudo bash install.sh
 ```
 
 C'est toute l'installation. Elle met en place un environnement Python local, installe le petit assistant caméra **go2rtc**
-(nécessaire pour la caméra en direct en Wi-Fi), installe le service d'arrière-plan, ouvre le pare-feu, récupère
+(nécessaire pour la caméra en direct en WiFi), installe le service d'arrière-plan, ouvre le pare-feu, récupère
 facultativement l'assistant d'accès à distance, puis affiche votre **lien local et un code QR**.
 
 Chaque étape rapporte ce qui s'est réellement passé — si quelque chose n'a pas pu être installé, elle le dit et
@@ -39,7 +39,7 @@ Vous pouvez le relancer sans risque — il est idempotent, et le relancer est ex
 ## 3. Ouvrir
 
 - Sur cette machine : **http://127.0.0.1:8787**
-- Depuis un téléphone ou un autre appareil sur le même Wi-Fi : le lien `http://<cette-ip>:8787` affiché par
+- Depuis un téléphone ou un autre appareil sur le même WiFi : le lien `http://<cette-ip>:8787` affiché par
   `install.sh`.
 
 Sur votre téléphone, utilisez **Sur l'écran d'accueil** pour le garder comme bouton d'application. Puis suivez
@@ -91,13 +91,13 @@ Par exemple : `sudo LYMOW_NO_REMOTE=1 bash install.sh`
 ## Mise à jour
 
 Depuis la **v1.44.0**, le Toolkit vous prévient quand une nouvelle version est disponible et peut l'installer pour
-vous — **Réglages → Mises à jour**, ou le ⚠️ dans l'en-tête. Pour mettre à jour à la main, téléchargez la version
+vous — l'onglet **Mises à jour**, ou le ⚠️ dans l'en-tête. Pour mettre à jour à la main, téléchargez la version
 plus récente, décompressez-la par-dessus ou à côté de l'ancien dossier, et relancez `sudo bash install.sh`. Il
 réutilise vos identifiants et vos sauvegardes. Voir **[Mise à jour](Updating-fr)**.
 
 ## L'arrêter
 
-Utilisez le bouton **Éteindre** du Toolkit, à côté de Se déconnecter. Il demande confirmation, parce que tant que
+Utilisez le bouton **Arrêter** du Toolkit, à côté de Se déconnecter. Il demande confirmation, parce que tant que
 le Toolkit est éteint, rien ne surveille la tondeuse.
 
 Sur un serveur sans écran, souvenez-vous qu'il vous faudra un accès terminal ou SSH pour le relancer :

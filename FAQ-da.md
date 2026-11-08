@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](FAQ) · [🇳🇱 Nederlands](FAQ-nl) · [🇩🇪 Deutsch](FAQ-de) · [🇫🇷 Français](FAQ-fr) · [🇪🇸 Español](FAQ-es) · **🇩🇰 Dansk** · [🇫🇮 Suomi](FAQ-fi) · [🇸🇪 Svenska](FAQ-sv) · [🇨🇿 Čeština](FAQ-cs) · [🇸🇰 Slovenčina](FAQ-sk) · [🇭🇺 Magyar](FAQ-hu) · [🇪🇪 Eesti](FAQ-et) · [🇱🇻 Latviešu](FAQ-lv) · [🇱🇹 Lietuvių](FAQ-lt) · [🇮🇹 Italiano](FAQ-it) · [🇵🇹 Português](FAQ-pt)
+🌐 [🇬🇧 English](FAQ) · [🇳🇱 Nederlands](FAQ-nl) · [🇩🇪 Deutsch](FAQ-de) · [🇫🇷 Français](FAQ-fr) · [🇪🇸 Español](FAQ-es) · **🇩🇰 Dansk** · [🇫🇮 Suomi](FAQ-fi) · [🇸🇪 Svenska](FAQ-sv) · [🇨🇿 Čeština](FAQ-cs) · [🇸🇰 Slovenčina](FAQ-sk) · [🇭🇺 Magyar](FAQ-hu) · [🇪🇪 Eesti](FAQ-et) · [🇱🇻 Latviešu](FAQ-lv) · [🇱🇹 Lietuvių](FAQ-lt) · [🇮🇹 Italiano](FAQ-it) · [🇵🇹 Português](FAQ-pt) · [🇨🇳 简体中文](FAQ-zh) · [🇵🇱 Polski](FAQ-pl) · [🇭🇷 Hrvatski](FAQ-hr) · [🇸🇮 Slovenščina](FAQ-sl) · [🇳🇴 Norsk bokmål](FAQ-nb) · [🇲🇾 Bahasa Melayu](FAQ-ms) · [🇮🇳 தமிழ்](FAQ-ta)
 
 # FAQ
 
@@ -14,7 +14,7 @@ Nej. Det er et uafhængigt community-projekt — **ikke tilknyttet, godkendt af 
 Nej. Det er gratis og open source (GNU AGPL v3).
 
 **Erstatter det den officielle app?**
-Nej — det supplerer den. Kortlægning (at tegne, opdele og sammenlægge zoner) sker stadig i den officielle app. Alt andet er som regel rarere her.
+Nej — det supplerer den. Nogle ting, såsom firmwareopdateringer, foregår stadig i den officielle app. Kortredigering virker begge steder: fra v2.11.0 omdøber, sletter, sammenlægger og opdeler Toolkittets **[fane Fjernstyring](Remote-Tab-da)** zoner, og med **✏️ Rediger kort** opretter den zoner, forbudte områder og kanaler ved at køre med plæneklipperen.
 
 **Ophæver det min garanti?**
 Det taler med din plæneklipper på samme måde som den officielle app, med din egen konto. Men du er selv ansvarlig for at overholde dine garantibetingelser og lokale love. Se **[Sikkerhed og ansvarsfraskrivelse](Safety-and-Disclaimer-da)**.
@@ -23,7 +23,7 @@ Det taler med din plæneklipper på samme måde som den officielle app, med din 
 
 ### Kan jeg bruge Toolkittet på mit eget sprog?
 
-Ja. Indstillinger → **Sprog** tilbyder 17 sprog, og login-skærmen har samme vælger. Valget gemmes på serveren, så alle enheder, der åbner Toolkittet, følger det. Wiki-sider, der findes på dit sprog, linkes fra 📚-knappen på dit sprog; sider, der endnu ikke er oversat, åbner på engelsk. Se [Indstillinger](Settings-Tab#-language-).
+Ja. Indstillinger → **Sprog** tilbyder 24 sprog, og login-skærmen har samme vælger. Valget gemmes på serveren, så alle enheder, der åbner Toolkittet, følger det. Wiki-sider, der findes på dit sprog, linkes fra 📚-knappen på dit sprog; sider, der endnu ikke er oversat, åbner på engelsk. Se [Indstillinger](Settings-Tab-da#-sprog-).
 
 ## At køre det
 
@@ -43,7 +43,7 @@ Ikke rigtig — Lymow-skyen tillader **én forbindelse per konto**, så to insta
 Ja. Vælg plæneklipperen i toppen. Hver plæneklippers kort holdes strengt adskilt, så en kommando aldrig kan ramme den forkerte.
 
 **Hvilke regioner understøttes?**
-US, Europa, Sydney, Hongkong og Singapore — vælg den, din Lymow-konto hører til.
+USA Øst (Ohio) — Amerika, Europa (Irland), Asien og Stillehavet (Sydney), Asien og Stillehavet (Hongkong) og Asien og Stillehavet (Singapore) — vælg den, din Lymow-konto hører til.
 
 ---
 
@@ -68,8 +68,8 @@ Ja — det er **RTK-præcisionsvagten**, med en separat **forbindelsesvagt** til
 **Hvorfor vises knivhastigheden som Eco/Standard/Power/Turbo i stedet for omdrejninger?**
 Fordi det er det, plæneklipperen faktisk accepterer — fire niveauer. Tidligere versioner tilbød et omdrejningstal, som plæneklipperen begrænsede til maksimum, så kniven kørte på **Turbo hele tiden**. At vise navnene er ærligt. Det *målte* omdrejningstal (rpm) findes i diagnostikken under **[Avancerede data](Advanced-Data-Tab-da)**.
 
-**Hvorfor kan jeg ikke ændre klippehastigheden under en klipning?**
-Der findes ingen skykommando til det — i den officielle app er den kontrol kun via Bluetooth. Klippehastigheden gælder fra **starten** af en klipning. Toolkittet viser ikke en skyder, der ikke ville gøre noget.
+**Kan jeg ændre klippehastigheden under en klipning?**
+Ja, fra v2.13: mens en klipning kører, viser **Plæneklipperindstillinger** et panel **Kun denne klipning** — klippehøjde, klippehastighed og knivhastighed for den aktuelle klipning, uden at røre dine gemte zoneindstillinger. Anvender du mens plæneklipperen klipper, sætter den på pause, foretager ændringen og genoptager; panelet viser, om plæneklipperen accepterede den.
 
 **Hvorfor står der „præcision“ og ikke „nøjagtighed“?**
 Fordi det er to forskellige ting, og det tal, plæneklipperen rapporterer, er det første. **Præcision** er, hvor sikkert plæneklipperen mener at kende sin position — tallet ±0,02 m. **Nøjagtighed** er, hvor tæt den position faktisk er på, hvor maskinen virkelig er. Man kan være ekstremt præcis og helt forkert på den: et selvsikkert fix, der ligger en meter ved siden af, er præcist og unøjagtigt. Toolkittet ser kun nogensinde plæneklipperens eget præcisionsestimat, så det er det, det kalder det.
@@ -89,7 +89,7 @@ Brug **Annuller** i stedet for Færdig — alle indstillingsvinduer har en, og d
 Friskhed krediterer kun zoner, som en **fuldført** klipning faktisk rapporterede at have klippet. Den gætter aldrig. En afbrudt klipning tæller ikke.
 
 **Hvorfor er satellitfotoet forskudt i forhold til mine zoner?**
-Satellitbilleder er som regel en meter eller to forskudt. Brug **🔓 Lås / juster luftfoto** til at trække
+Satellitbilleder er som regel en meter eller to forskudt. Brug **🔓 Lås luftfoto op** til at trække
 *fotoet* på plads — **dine zoner flytter sig aldrig**. Justeringen er én indstilling pr. sted og
 luftfotoudbyder, fælles for alle plæneklippere der, alle browsere og kameraernes minikort. Med to eller flere
 RTK-basestationer får hver basestation sin egen: **Indstillinger → Multiple RTK → Justér luftfoto** *(v2.8.0)*.
@@ -98,14 +98,13 @@ RTK-basestationer får hver basestation sin egen: **Indstillinger → Multiple R
 Ja — **Brug flere kort**. Begge kort skal dele samme ladestation og RTK-basestation. Den officielle app kan slet ikke det.
 
 **Kan jeg omdøbe en zone uden Bluetooth?**
-Ja, over skyen, og Toolkittet læser kortet tilbage for at bekræfte, at det slog igennem. Det nye navn vises også i den officielle app.
+Ja, over skyen, og Toolkittet læser kortet tilbage for at bekræfte, at det slog igennem. Det nye navn vises også i den officielle app. Fra v2.11.0 sletter, sammenlægger og opdeler **[fanen Fjernstyring](Remote-Tab-da)** også zoner, og **✏️ Rediger kort** opretter nye zoner, forbudte områder og kanaler og tegner grænser om ved at køre med plæneklipperen med livebilledet — alt sammen uden Bluetooth.
 
 **Understøtter det klipning af kun kanten eller kun midten?**
 Klipperækkefølge tilbyder **Midten først**, **Kanten først** og **Kun midten**. Se **[Klippeindstillinger](Cutting-Settings-Explained-da)**.
 
 **Kan jeg eksportere mine data?**
-Ja — RTK-logs eksporteres til CSV/TXT, hændelsesloggen har **📋 Kopiér** og **⬇️ Download (.txt)**, og sikkerhedskopier af kortet kan
-hentes som en `.zip` fra en browser på en computer.
+Ja — RTK-logs eksporteres til CSV/TXT, hændelsesloggen har **📋 Kopiér** og **⬇️ Download (.txt)**, og **Indstillinger → Sikkerhedskopiér og gendan → Download indstillinger** gemmer alle indstillinger plus den klippede farve, friskhedsregistreringen og varmekortene i én fil. Sikkerhedskopier af kortet er gendannelsespunkter, der opbevares i din Lymow-konto (**Indstillinger → Kort**).
 
 ---
 
@@ -117,7 +116,7 @@ Slå **begge** disse TIL: **multicast routing** (normalt LAN → IPTV) og **IGMP
 
 Du kan se, at det er årsagen, når **den officielle Lymow-apps Wi-Fi-kamera også fejler** — den har brug for det samme. Detaljer og et eksempel, der vides at virke: **[Fejlfinding](Troubleshooting-da)**.
 
-Fra v2.1.8 prøver Toolkittet først sit eget relæ („WiFi via Toolkit“: Toolkittet henter kameraet
+Fra v2.1.8 prøver Toolkittet først sit eget relæ („WiFi via Toolkittet“: Toolkittet henter kameraet
 over dit hjemmenetværk og sender det videre til dig), så en router, der blokerer multicast, som regel
 alligevel får et WiFi-billede — 4G er kun sidste udvej.
 
@@ -130,10 +129,10 @@ Hos Lymow-skyen, ligesom med den officielle app. De gemmes på **din** maskine. 
 Ingen tredjeparts-analyse, ingen telemetri til projektet. Dit kort, din historik og dine indstillinger bliver i Toolkittets datamappe på din computer.
 
 **Er fjernlinket sikkert?**
-Det gør dit dashboard tilgængeligt fra internettet, beskyttet af din dashboard-adgangskode. Brug en stærk, unik adgangskode, eller hold dig til adgang via LAN/VPN. Det er slået fra, medmindre du slår det til. Se **[Fjernadgang](Remote-Access-and-Phone-da)**.
+Det gør dit dashboard tilgængeligt fra internettet, beskyttet af din dashboard-adgangskode. Brug en stærk, unik adgangskode, eller hold dig til adgang via LAN/VPN. Det er slået til som standard; slå **Adgang hjemmefra** fra (i bjælken øverst på dashboardet), og linket lukkes ned, ikke bare skjules. Se **[Fjernadgang](Remote-Access-and-Phone-da)**.
 
-**Hvorfor markerer Windows Defender .exe-filen?**
-Falsk alarm på et usigneret installationsprogram. Brug **`.msi`**-filen. Detaljer i **[Installer på Windows](Install-Windows-da)**.
+**Hvorfor markerede Windows Defender .exe-filen?**
+Falsk alarm på et usigneret installationsprogram. `.exe`-filen udgives ikke længere — **`.msi`**-filen er installationsprogrammet til Windows, og Defender lader den være. Detaljer i **[Installer på Windows](Install-Windows-da)**.
 
 ---
 

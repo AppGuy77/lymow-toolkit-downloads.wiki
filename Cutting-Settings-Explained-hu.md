@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Cutting-Settings-Explained) · [🇳🇱 Nederlands](Cutting-Settings-Explained-nl) · [🇩🇪 Deutsch](Cutting-Settings-Explained-de) · [🇫🇷 Français](Cutting-Settings-Explained-fr) · [🇪🇸 Español](Cutting-Settings-Explained-es) · [🇩🇰 Dansk](Cutting-Settings-Explained-da) · [🇫🇮 Suomi](Cutting-Settings-Explained-fi) · [🇸🇪 Svenska](Cutting-Settings-Explained-sv) · [🇨🇿 Čeština](Cutting-Settings-Explained-cs) · [🇸🇰 Slovenčina](Cutting-Settings-Explained-sk) · **🇭🇺 Magyar** · [🇪🇪 Eesti](Cutting-Settings-Explained-et) · [🇱🇻 Latviešu](Cutting-Settings-Explained-lv) · [🇱🇹 Lietuvių](Cutting-Settings-Explained-lt) · [🇮🇹 Italiano](Cutting-Settings-Explained-it) · [🇵🇹 Português](Cutting-Settings-Explained-pt)
+🌐 [🇬🇧 English](Cutting-Settings-Explained) · [🇳🇱 Nederlands](Cutting-Settings-Explained-nl) · [🇩🇪 Deutsch](Cutting-Settings-Explained-de) · [🇫🇷 Français](Cutting-Settings-Explained-fr) · [🇪🇸 Español](Cutting-Settings-Explained-es) · [🇩🇰 Dansk](Cutting-Settings-Explained-da) · [🇫🇮 Suomi](Cutting-Settings-Explained-fi) · [🇸🇪 Svenska](Cutting-Settings-Explained-sv) · [🇨🇿 Čeština](Cutting-Settings-Explained-cs) · [🇸🇰 Slovenčina](Cutting-Settings-Explained-sk) · **🇭🇺 Magyar** · [🇪🇪 Eesti](Cutting-Settings-Explained-et) · [🇱🇻 Latviešu](Cutting-Settings-Explained-lv) · [🇱🇹 Lietuvių](Cutting-Settings-Explained-lt) · [🇮🇹 Italiano](Cutting-Settings-Explained-it) · [🇵🇹 Português](Cutting-Settings-Explained-pt) · [🇨🇳 简体中文](Cutting-Settings-Explained-zh) · [🇵🇱 Polski](Cutting-Settings-Explained-pl) · [🇭🇷 Hrvatski](Cutting-Settings-Explained-hr) · [🇸🇮 Slovenščina](Cutting-Settings-Explained-sl) · [🇳🇴 Norsk bokmål](Cutting-Settings-Explained-nb) · [🇲🇾 Bahasa Melayu](Cutting-Settings-Explained-ms) · [🇮🇳 தமிழ்](Cutting-Settings-Explained-ta)
 
 # A nyírási beállítások magyarázata
 
@@ -66,8 +66,8 @@ a fűnyírón, így a nyírást nem kell felosztani.
 A zónánkénti beállítások ✅ **a fűnyírón tárolódnak**: a sávtávolság, a minta, a keresztnyírási szög, a nyírási
 sorrend, a szegélykörök és -irány, a tiltott zóna körei, az akadályérzékelés, a szegélykövetés, a kifelé kidobás,
 a vágásmagasság, a nyírási sebesség és a késsebesség mind a kijelölt zónához mentődik. Az egyénileg nem
-beállított zónák a globális beállításokat követik, és azokkal együtt változnak. A **Térképkonfiguráció-vizsgálat**
-(Beállítások → Haladó) minden zónához felsorolja, mit tárol saját magának, és mivel fogja nyírni.
+beállított zónák a globális beállításokat követik, és azokkal együtt változnak. A **Térképkonfiguráció vizsgálata (sávtávolság stb.)**
+(Részletes adatok → Firmware-mezők vizsgálata) minden zónához felsorolja, mit tárol saját magának, és mivel fogja nyírni.
 
 ---
 
@@ -83,8 +83,8 @@ kezdve érvényesül.
 | **Sávtávolság** | **25 / 30 / 35 cm** – ezeket az értékeket fogadja el a fűnyíró. |
 | **Késsebesség** | **Eco · Normál · Erős · Turbo**, négy gombként megjelenítve, a beállított értéke kiemelve *(v1.47.1)* – lásd lent. |
 
-Az **Átjáróhasználat** a panel alján, saját fejléc alatt található: **átjáró vágóegység-magassága**, **átjáró
-akadályérzékelése** (alapértelmezés: **Intelligens**) és az **omnikerekek felemelése**. Ezek magukat az
+Az **Átjáróhasználat** a panel alján, saját fejléc alatt található: **Vágóegység magassága átjárón**, **Akadályérzékelés
+átjárón** (alapértelmezés: **Intelligens**) és **Omnikerekek emelése átjárókon**. Ezek magukat az
 átjárókat állítják be, ezért az egész gépre érvényesek – akkor is alkalmazódnak, ha nincs zóna kijelölve. A
 Toolkit menti őket, és **minden nyírás indításakor újra alkalmazza**, így nem állhatnak vissza csendben a
 fűnyíró alapértelmezéseire.
@@ -120,16 +120,16 @@ Ezek magába a térképbe íródnak, ugyanolyan gondosan, ahogy a hivatalos alka
 | **Nyírási szög** | **Optimalizált**, vagy egy rögzített szög 0–180° között — bekapcsolt keresztnyírás mellett is (v2.12.0) |
 | **Keresztnyírási szög** | A Sakktábla által használt keresztezési szög, az első menethez viszonyítva |
 | **Keresztnyírás festékszíne** | A szín, amellyel a térkép a keresztező menetet festi (v1.47) |
-| **Keresztnyírás átlátszósága** | Mennyire átlátszó ez a szín, hogy össze tudja hasonlítani a két menetet (v1.47) |
+| **Festék fedettsége** | Mennyire átlátszó ez a szín (20–100%), hogy össze tudja hasonlítani a két menetet (v1.47) |
 | **Sávtávolság** | **25 / 30 / 35 cm** (ezeket az értékeket fogadja el a fűnyíró) |
 | **Nyírási sorrend** | **Először a belső rész**, **Először a szegély**, vagy **Csak a belső rész** |
 | **Szegélykörök** | Hány szegélykör |
 | **Szegély iránya** | **Óramutató irányában**, **Óramutatóval ellentétesen**, vagy **Véletlenszerű** |
 | **Tiltott zóna szegélykörei** | Körök a tiltott területek körül |
-| **Akadálykerülés** | Be/ki |
-| **Akadályérzékelés a szegélyen** | Be/ki |
-| **Szegélykövetés** | **Pontos** vagy **Eltolt** |
-| **Kifelé kidobás** | Be/ki |
+| **Akadálykerülés** | **Nincs**, **Csak érintésre**, **Intelligens** vagy **Intelligens (gyomok kerülése haladás közben)** |
+| **Akadályérzékelés a szegélyen** | **Nincs**, **Csak érintésre** vagy **Intelligens** |
+| **Pontos szegélykövetés** | Be/ki |
+| **Kifelé kidobás letiltása** | Be/ki |
 
 **Mindegyik meg van erősítve a fűnyírón az írás után** – beleértve a „ki” vagy nulla értékre állított
 beállításokat is. Ez lényeges: ezek korábban csendben elvesztek a fűnyíró felé vezető úton, így az „Először a
@@ -143,7 +143,7 @@ Ha egy írás nem erősödik meg, a Toolkit szól, ahelyett hogy sikert állíta
 | Minta | Mit csinál |
 |---|---|
 | **Cikcakk** | A szokásos oda-vissza haladás. |
-| **Sakktábla** | Keresztnyírás / sakktáblaminta – két keresztező menet, az Ön által választott keresztezési szögben. |
+| **Sakktábla (keresztnyírás)** | Keresztnyírás / sakktáblaminta – két keresztező menet, az Ön által választott keresztezési szögben. |
 | **Adaptív cikcakk** | A zóna alakjához igazodó cikcakk. |
 
 A sakktáblaminta pontosan azzal a beállításkombinációval kerül elküldésre, amelyre a fűnyírónak szüksége van a
@@ -158,8 +158,8 @@ festve, így nem lehetett megállapítani, hogy a második menet kihagyott-e egy
 A keresztező menet mostantól **saját színnel** – alapértelmezetten narancssárgával – kerül az első fölé. Ahová
 még nem ért el, ott alatta továbbra is nyírtként látszik, így a kihagyás kitűnik, amíg még érdemes tenni ellene.
 
-A szín és az is, hogy **mennyire átlátszó**, közvetlenül a **Keresztnyírás** jelölőnégyzet mellett található, itt és
-a többmenetes panelen is. Ez egyetlen beállítás: bárhol módosítja, a másik követi. Csökkentse az átlátszóságot,
+A szín és a **Festék fedettsége** (mennyire átlátszó) közvetlenül a **Keresztnyírás** jelölőnégyzet mellett található, itt és
+a többmenetes panelen is. Ez egyetlen beállítás: bárhol módosítja, a másik követi. Csökkentse a **Festék fedettsége** értékét,
 hogy a második menet alatt lássa az elsőt, és össze tudja hasonlítani őket.
 
 Mindkét szín a nyírás után is a térképen marad – befejezett nyírás, megszakított nyírás és a töltőállomásra való
@@ -197,7 +197,7 @@ be 2"-en. A szokásos beállításai automatikusan visszaállnak, amikor a nyír
 **Egy töltésnél nagyobb zónák is működnek.** Ha az akkumulátor menet közben lemerül, a fűnyíró dokkol,
 feltölt, és magától befejezi azt a menetet (a saját Töltés és folytatás viselkedése) – a nyírás
 függőben marad, és a következő menet csak akkor indul, ha az aktuális menet valóban véget ért. Az Áttekintésen
-ezt látja: „1/2. menet felfüggesztve – töltés”, amíg vár. Ha a Töltés és folytatás ki van
+ezt látja: „Többmenetes · 1/2. menet felfüggesztve”, amíg vár. Ha a Töltés és folytatás ki van
 kapcsolva a fűnyírón, a nyírás a töltőállomásnál vár, amíg Ön maga nem folytatja a befejezetlen menetet.
 
 **A Ne zavarjanak időszak is működik** *(v2.13)*. Ha nyírás közben kezdődik, a fűnyíró befejezetlen nyírással
@@ -219,7 +219,7 @@ A keresztezési szög is itt állítható. A v2.12.0 óta a keresztnyírási men
 (Optimalizált vagy saját) — a keresztezési szög ehhez az első menethez viszonyított, ahogyan a hivatalos alkalmazás
 3.0.10-es verziója is teszi. A szokásos mintája visszaáll, amikor a nyírás befejeződik.
 
-A **Normál menet nyírási szöge** lehetővé teszi, hogy a nem keresztező menetek rögzített szöget használjanak
+A **Nyírási szög** lehetővé teszi, hogy a nem keresztező menetek rögzített szöget használjanak
 akkor is, amikor keresztnyírást végez, a **Minden menet más szögben** pedig a meneteket az Ön szögéből (nem
 0°-tól) legyezi szét. Ez a jelölőnégyzet csak akkor nem érhető el, amikor nincs miből elforgatni – Optimalizált
 szög keresztnyírási menet nélkül.
@@ -262,11 +262,11 @@ Jelölje ki a másik zónát → állítsa be a szokásos beállításokat → M
 a saját beállításaival.
 
 **„Tövig vág a szél közelében.”**
-Próbálja a **Szegélykövetés: Eltolt** beállítást és kevesebb szegélykört, és ellenőrizze a vágásmagasságot
+Próbálja ki a **Pontos szegélykövetés** kikapcsolását és kevesebb szegélykört, és ellenőrizze a vágásmagasságot
 konkrétan abban a zónában.
 
 **„Nem jelenik meg a sakktáblás hatás.”**
-Minta = **Sakktábla**, és állítson be a fő nyírási szögtől jól elkülönülő **keresztnyírási szöget** (45–90°-os
+**Nyírási minta** = **Sakktábla (keresztnyírás)**, és állítson be a fő nyírási szögtől jól elkülönülő **keresztnyírási szöget** (45–90°-os
 eltérés olvasható a legjobban).
 
 

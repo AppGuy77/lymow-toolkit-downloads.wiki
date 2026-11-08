@@ -1,4 +1,4 @@
-🌐 **🇬🇧 English** · [🇳🇱 Nederlands](Safety-Guards-and-Auto-Recovery-nl) · [🇩🇪 Deutsch](Safety-Guards-and-Auto-Recovery-de) · [🇫🇷 Français](Safety-Guards-and-Auto-Recovery-fr) · [🇪🇸 Español](Safety-Guards-and-Auto-Recovery-es) · [🇩🇰 Dansk](Safety-Guards-and-Auto-Recovery-da) · [🇫🇮 Suomi](Safety-Guards-and-Auto-Recovery-fi) · [🇸🇪 Svenska](Safety-Guards-and-Auto-Recovery-sv) · [🇨🇿 Čeština](Safety-Guards-and-Auto-Recovery-cs) · [🇸🇰 Slovenčina](Safety-Guards-and-Auto-Recovery-sk) · [🇭🇺 Magyar](Safety-Guards-and-Auto-Recovery-hu) · [🇪🇪 Eesti](Safety-Guards-and-Auto-Recovery-et) · [🇱🇻 Latviešu](Safety-Guards-and-Auto-Recovery-lv) · [🇱🇹 Lietuvių](Safety-Guards-and-Auto-Recovery-lt) · [🇮🇹 Italiano](Safety-Guards-and-Auto-Recovery-it) · [🇵🇹 Português](Safety-Guards-and-Auto-Recovery-pt)
+🌐 **🇬🇧 English** · [🇳🇱 Nederlands](Safety-Guards-and-Auto-Recovery-nl) · [🇩🇪 Deutsch](Safety-Guards-and-Auto-Recovery-de) · [🇫🇷 Français](Safety-Guards-and-Auto-Recovery-fr) · [🇪🇸 Español](Safety-Guards-and-Auto-Recovery-es) · [🇩🇰 Dansk](Safety-Guards-and-Auto-Recovery-da) · [🇫🇮 Suomi](Safety-Guards-and-Auto-Recovery-fi) · [🇸🇪 Svenska](Safety-Guards-and-Auto-Recovery-sv) · [🇨🇿 Čeština](Safety-Guards-and-Auto-Recovery-cs) · [🇸🇰 Slovenčina](Safety-Guards-and-Auto-Recovery-sk) · [🇭🇺 Magyar](Safety-Guards-and-Auto-Recovery-hu) · [🇪🇪 Eesti](Safety-Guards-and-Auto-Recovery-et) · [🇱🇻 Latviešu](Safety-Guards-and-Auto-Recovery-lv) · [🇱🇹 Lietuvių](Safety-Guards-and-Auto-Recovery-lt) · [🇮🇹 Italiano](Safety-Guards-and-Auto-Recovery-it) · [🇵🇹 Português](Safety-Guards-and-Auto-Recovery-pt) · [🇨🇳 简体中文](Safety-Guards-and-Auto-Recovery-zh) · [🇵🇱 Polski](Safety-Guards-and-Auto-Recovery-pl) · [🇭🇷 Hrvatski](Safety-Guards-and-Auto-Recovery-hr) · [🇸🇮 Slovenščina](Safety-Guards-and-Auto-Recovery-sl) · [🇳🇴 Norsk bokmål](Safety-Guards-and-Auto-Recovery-nb) · [🇲🇾 Bahasa Melayu](Safety-Guards-and-Auto-Recovery-ms) · [🇮🇳 தமிழ்](Safety-Guards-and-Auto-Recovery-ta)
 
 # Safety Guards and Auto-Recovery
 
@@ -27,7 +27,8 @@ these settings; turned off, you pick the mowers you are changing from a list, an
 *(v1.46)* Under **Settings → Warnings & errors**, the errors and warnings the mower can report are
 grouped by the part of the machine they come from — **Blade & cutting, Drive & wheels, Stuck, slipping &
 obstacles, Docking, charging & battery, Navigation & path, RTK & positioning, Sensors & camera, Internal &
-unknown stops**, and a locked **Safety-critical (never restarted)** group.
+unknown stops**, **Other faults** (every remaining code the mower can report), and a locked **Safety-critical
+(never restarted)** group.
 Open a category to see what each fault means and choose two things: whether the toolkit restarts the
 mow for it, and **how many times**.
 
@@ -40,10 +41,13 @@ mower behaves without the toolkit installed.
 
 ### On by default
 
-Every fault the Toolkit can name restarts by default — switch **off** the ones you would rather look at
-yourself. Six rows start **off**: **Stopped, no fault code reported**, **A code the Toolkit doesn't
-recognize** *(v2.8.0)*, **Blade over-current (#78)**, **Initialization failed repeatedly (#85)**, **Blade
-stuck in thick grass (#89)** and **Blade over-temperature (#90)**.
+Most faults restart by default — switch **off** the ones you would rather look at yourself. These start
+**off**: **Stopped, no fault code reported**, **A code the Toolkit doesn't recognize** *(v2.8.0)*, **Blade
+over-current (E#78)**, **Initialization failed repeatedly (E#85)**, **Blade stuck in thick grass (E#89)**,
+**Blade over-temperature (E#90)**, and the codes the Toolkit first named in v2.8.6 — battery, update, WiFi,
+Bluetooth, map, channel and sensor faults under **Other faults** — which keep behaving like an unrecognized
+code (so they are restarted only if you had switched **A code the Toolkit doesn't recognize** on). Each row
+shows whether it is on.
 
 **A code the Toolkit doesn't recognize** covers any fault code it has no name for. Nobody can say whether
 restarting on such a code is safe — two of them turned out to mean "outside the map" and drove a mower into a
@@ -87,17 +91,18 @@ carried over.
 | Was | Now |
 |---|---|
 | Include blade warnings in monitoring | The W#11 / W#12 / W#13 / W#32 rows under **Blade & cutting** |
-| Auto-clear bumper jam (E44) + Max E44 clear tries | The **Bumper Jammed (#44)** row under Obstacles & bumper |
+| Auto-clear bumper jam (E44) + Max E44 clear tries | The **Bumper jammed (E#44)** row under Obstacles & bumper |
 | Max restart tries (one cap for everything) | Each fault's own count |
-| On low battery (#31), return to dock | The **Battery Low (#31)** row — it returns to charge, so it has no retry count |
+| On low battery (#31), return to dock | The **Battery low (E#31)** row — it returns to charge, so it has no retry count |
 
-**Motor Overheat (#2)** and **Blade Over-Temperature (W#11)** were retried like anything else before
-v1.46 and now wait for you unless you switch them on.
+**Motor overheat (E#2)** and **Blade over-temperature (W#11)** waited for you from v1.46; since v1.55.0 they
+restart by default like the other named faults — switch their rows off if you would rather check them yourself.
 
 ### RTK fault recovery
 
 The firmware's own RTK and positioning **errors** are ordinary rows in the fault list now, under **RTK &
-positioning**, recovered unless you exclude them — there is no longer a separate switch on the Map tab.
+positioning**, recovered unless you exclude them — there is no longer a separate switch on the Map tab
+*(v1.55.0)*.
 What is special about them is unchanged: a bad fix is a **condition, not an event**, so clearing one while
 the fix is still bad only re-raises it. The Toolkit therefore waits for the fix to come back and **stay
 back** before each attempt, and a held attempt costs nothing. That is a different thing from the precision
@@ -136,10 +141,11 @@ It pauses the mower and recovers on the same settings as above.
 
 This is the one that saves a blade motor from cooking itself in wet, thick grass.
 
-## Bumper jam (error 44 / "E44")
+## Bumper jammed (E#44)
 
-The most common **false alarm** on these machines. When enabled, the toolkit **clears it and
-resumes**, retrying every few seconds — you set how many tries, or unlimited.
+The most common **false alarm** on these machines. Its row is **Bumper jammed (E#44)** under **Stuck,
+slipping & obstacles → Obstacles & bumper**, on by default: the toolkit **clears it and resumes**, up to that
+row's number of attempts (1–100; blank uses the global **Attempts**).
 
 Since v1.45.0 it waits out **Wait before restart (seconds)** first, like every other fault. It
 used to clear instantly whatever you had set there, which made the setting look broken.
@@ -169,16 +175,16 @@ what the mower reports.
 
 The guard works on its own: nothing in Settings needs to be on for it. You choose the triggers:
 
-- a **"worse than" precision** slider
-- **pause on Float** fix (the mower's Float reading, roughly 40 cm)
-- **pause on No-fix** (no satellite fix at all, or only plain GPS accurate to meters). Judged from
+- a **Pause if precision worse than** slider
+- **Also pause on Float fix** (the mower's Float reading, roughly 40 cm)
+- **Also pause on No fix** (no satellite fix at all, or only plain GPS accurate to meters). Judged from
   two readings: the mower's positioning flag and the RTK receiver's own status, which the guard asks
   for every few seconds — a fresh Fixed or Float reading from the receiver counts as a fix, because
   the flag alone reads GPS only for 5 to 30 seconds after every dock departure while the receiver
   stays Fixed at centimeter precision (v2.2.2)
 
-The two extra rules are greyed until the guard itself is on — an option is never switchable without
-the switch it needs, and a tap on a greyed option names that switch. The window shows live what the
+The two extra rules are grayed until the guard itself is on — an option is never switchable without
+the switch it needs, and a tap on a grayed option names that switch. The window shows live what the
 guard sees and would do, every pause is confirmed by the mower's own Paused state, and a pause the
 guard held back (inside the dock skip, while docking) or could not confirm is written to the event log.
 
@@ -205,11 +211,11 @@ and it's a different problem from a poor satellite fix — which is why it's a d
 - It deliberately **won't auto-dock**, because docking needs the link too.
 - Optional: *also pause when the link is only weak*, not just fully dropped.
 - **Per zone and per channel:** LoRa dead spots follow the terrain, and in many of them the mower
-  tracks fine on its camera — so each zone or channel can be set to **pause as normal**, **only on
-  a full drop** (ignore a weak link there), or **never pause here**. Strictest wins where they
+  tracks fine on its camera — so each zone or channel can keep your global setting (no override, the default) or
+  be set to **Only on a full drop (ignore weak)** or **Never pause here**. Strictest wins where they
   overlap, and a per-zone setting can only ever be looser than your global one.
 - **Skip near the dock:** a dock in a garage or barn is a permanent dead spot; you can tell the
-  guard to leave the mower alone within a set distance of it, so it stops getting stranded in the
+  guard to leave the mower alone within a set distance of it (up to 15 m), so it stops getting stranded in the
   one place it must be able to drive out of.
 
 Both are set in the map's 📡 **Link heat ⚙️** — see
@@ -219,7 +225,7 @@ Run it alongside the precision guard, either alone, or neither — they cooperat
 fight each other over when to resume. Every pause and resume is logged with the location and
 the link values.
 
-## Low battery (#31) → return to dock
+## Battery low (#31) → return to dock
 
 A low-battery error sends the mower to **charge and then auto-resume**, instead of stranding it
 somewhere in the yard.
@@ -229,7 +235,7 @@ somewhere in the yard.
 ## 🏠 The mower's own "return to dock on an error"
 
 Your mower has its **own** setting that sends it home the moment it hits any error. It is the same
-setting as in the official Lymow app, and the Toolkit now shows and sets it (**Settings → Safety**)
+setting as in the official Lymow app, and the Toolkit now shows and sets it (**Settings → Warnings & errors**)
 so the two can never disagree.
 
 **It overrides auto-resume, and it always wins.** The mower acts within seconds of an error, while
@@ -250,7 +256,7 @@ Either way, the Toolkit records the hand-off in the event log.
 **Whether it then sends the mower back out is your decision, not the Toolkit's.** From v1.46.2, an
 unfinished mow is only resumed after charging when **Recharge & Resume** is switched on
 (**Settings → Recharge & Resume**, stored on the mower) — it goes out at **your** "Resume after
-charging to" level, and from v2.7.4 only inside the mower's Start Time to End Time, like the mower itself.
+charging to" level, and with **Do Not Disturb** on only inside the mower's Start Time to End Time, like the mower itself.
 With that setting off, the mow stays parked until you resume it yourself.
 
 **Docking is an instruction.** If you send the mower home with the Dock button, it stays home even
@@ -260,15 +266,15 @@ out again. When another Toolkit or app keeps using the same Lymow account, the T
 its own until that ends (a banner says so). Before v1.46.2 the Toolkit could bring it back out on its own once it had charged — including
 when you had docked it deliberately, to get it out of the rain.
 
-## 📡 Weak RTK signal (#15)
+## 📡 Weak RTK signal (E#15)
 
 Weak RTK signal is a **condition, not a one-off event**. Clearing the fault while the signal is still
 weak simply raises it again, so from v1.46.2 recovery **waits for the fix to come back and stay
 back** before clearing. Attempts held while waiting **do not count against your retry limit**, so a
 mower that loses its fix under a tree for a few minutes is not written off after three tries.
 
-Its switch and retry count live with the other RTK controls, in **Precision heat** on the Map — not
-in the Warnings & errors list.
+Since v1.55.0 its switch and retry count are an ordinary row, **Weak RTK signal (E#15)**, under **RTK &
+positioning** in **Settings → Warnings & errors**.
 
 ## 🚫 Cancel mows the Toolkit didn't start *(v2.8.1)*
 
@@ -310,12 +316,12 @@ the Toolkit do at 3am?" is a question you can actually answer the next morning.
 
 | Guard | Suggested |
 |---|---|
-| Bumper jam (E44) auto-clear | **On** — it's nearly always a false alarm |
+| **Bumper jammed (E#44)** row | **On** (the default) — it's nearly always a false alarm |
 | Fault restarts | Everything restarts by default now — switch **off** the faults you would rather look at yourself, and keep the global **Attempts** modest (a handful, not dozens) |
-| Blade resistance | **On** |
+| Blade resistance (**Stop the mower when a fault appears mid-mow** / **…when it hits resistance**) | **On** |
 | RTK precision guard | **On**, loose globally, strict on zones near roads or drop-offs |
 | RTK link guard | **On** if you've ever had the mower go offline mid-mow — then exempt the specific dead spots you've confirmed on the Link heat map |
-| Low battery → dock | **On** |
+| **Battery low (E#31)** row — return to dock | **On** |
 | Raise the deck to get unstuck | **On** if you mow tall or uneven ground — 2 attempts, 90 s return |
 
 Start conservative, then look at the **Event log** after a week. If a guard is pausing

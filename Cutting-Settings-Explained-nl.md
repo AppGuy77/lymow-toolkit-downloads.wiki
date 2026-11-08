@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Cutting-Settings-Explained) · **🇳🇱 Nederlands** · [🇩🇪 Deutsch](Cutting-Settings-Explained-de) · [🇫🇷 Français](Cutting-Settings-Explained-fr) · [🇪🇸 Español](Cutting-Settings-Explained-es) · [🇩🇰 Dansk](Cutting-Settings-Explained-da) · [🇫🇮 Suomi](Cutting-Settings-Explained-fi) · [🇸🇪 Svenska](Cutting-Settings-Explained-sv) · [🇨🇿 Čeština](Cutting-Settings-Explained-cs) · [🇸🇰 Slovenčina](Cutting-Settings-Explained-sk) · [🇭🇺 Magyar](Cutting-Settings-Explained-hu) · [🇪🇪 Eesti](Cutting-Settings-Explained-et) · [🇱🇻 Latviešu](Cutting-Settings-Explained-lv) · [🇱🇹 Lietuvių](Cutting-Settings-Explained-lt) · [🇮🇹 Italiano](Cutting-Settings-Explained-it) · [🇵🇹 Português](Cutting-Settings-Explained-pt)
+🌐 [🇬🇧 English](Cutting-Settings-Explained) · **🇳🇱 Nederlands** · [🇩🇪 Deutsch](Cutting-Settings-Explained-de) · [🇫🇷 Français](Cutting-Settings-Explained-fr) · [🇪🇸 Español](Cutting-Settings-Explained-es) · [🇩🇰 Dansk](Cutting-Settings-Explained-da) · [🇫🇮 Suomi](Cutting-Settings-Explained-fi) · [🇸🇪 Svenska](Cutting-Settings-Explained-sv) · [🇨🇿 Čeština](Cutting-Settings-Explained-cs) · [🇸🇰 Slovenčina](Cutting-Settings-Explained-sk) · [🇭🇺 Magyar](Cutting-Settings-Explained-hu) · [🇪🇪 Eesti](Cutting-Settings-Explained-et) · [🇱🇻 Latviešu](Cutting-Settings-Explained-lv) · [🇱🇹 Lietuvių](Cutting-Settings-Explained-lt) · [🇮🇹 Italiano](Cutting-Settings-Explained-it) · [🇵🇹 Português](Cutting-Settings-Explained-pt) · [🇨🇳 简体中文](Cutting-Settings-Explained-zh) · [🇵🇱 Polski](Cutting-Settings-Explained-pl) · [🇭🇷 Hrvatski](Cutting-Settings-Explained-hr) · [🇸🇮 Slovenščina](Cutting-Settings-Explained-sl) · [🇳🇴 Norsk bokmål](Cutting-Settings-Explained-nb) · [🇲🇾 Bahasa Melayu](Cutting-Settings-Explained-ms) · [🇮🇳 தமிழ்](Cutting-Settings-Explained-ta)
 
 # Maai-instellingen uitgelegd
 
@@ -66,8 +66,8 @@ op de maaier, dus de run hoeft niet opgesplitst te worden.
 Instellingen per zone worden ✅ **op de maaier opgeslagen**: baanafstand, patroon, kruismaaihoek, maaivolgorde,
 randrondes en -richting, rondes om verboden zones, obstakeldetectie, rand volgen, uitworp naar buiten,
 maaihoogte, maaisnelheid en messnelheid worden allemaal opgeslagen in de zone die je hebt geselecteerd. Zones die je
-niet hebt aangepast, volgen je globale instellingen en veranderen ermee mee. **Kaartconfiguratiescan**
-(Instellingen → Geavanceerd) toont per zone wat hij zelf opslaat en waarmee hij gaat maaien.
+niet hebt aangepast, volgen je globale instellingen en veranderen ermee mee. **Kaartconfiguratie scannen (baanafstand enz.)**
+(Geavanceerde gegevens → Firmware-veldscan) toont per zone wat hij zelf opslaat en waarmee hij gaat maaien.
 
 ---
 
@@ -83,8 +83,8 @@ je volgende maaibeurt.
 | **Baanafstand** | **25 / 30 / 35 cm** — de waarden die de maaier accepteert. |
 | **Messnelheid** | **Eco · Standaard · Power · Turbo**, weergegeven als vier knoppen met jouw instelling gemarkeerd *(v1.47.1)* — zie hieronder. |
 
-**Rijden door doorgangen** staat onderaan het paneel onder een eigen kopje: **maaidekhoogte in doorgang**,
-**obstakeldetectie in doorgang** (standaard **Slim**) en **omniwielen omhoog**. Deze configureren
+**Rijden door doorgangen** staat onderaan het paneel onder een eigen kopje: **Maaidekhoogte in doorgang**,
+**Obstakeldetectie in doorgang** (standaard **Slim**) en **Omniwielen omhoog op doorgangen**. Deze configureren
 de doorgangen zelf en gelden dus voor de hele machine — ze zijn van toepassing of je nu zones hebt
 geselecteerd of niet. Ze worden door de Toolkit opgeslagen en **bij elke start van een maaibeurt opnieuw toegepast**, zodat ze niet
 stilletjes kunnen terugvallen op de standaardwaarden van de maaier.
@@ -122,16 +122,16 @@ Deze worden in de kaart zelf geschreven, op dezelfde zorgvuldige manier als de o
 | **Maaihoek** | **Geoptimaliseerd**, of een vaste hoek van 0–180° — ook met kruismaaien aan (v2.12.0) |
 | **Kruishoek** | De kruisingshoek die Schaakbord gebruikt, ten opzichte van de eerste beurt |
 | **Kleur kruismaaispoor** | De kleur waarmee de kaart de kruisende beurt tekent (v1.47) |
-| **Transparantie kruismaaispoor** | Hoe doorzichtig die kleur is, zodat je de twee beurten kunt vergelijken (v1.47) |
+| **Verfdekking** | Hoe doorzichtig die kleur is (20–100%), zodat je de twee beurten kunt vergelijken (v1.47) |
 | **Baanafstand** | **25 / 30 / 35 cm** (de waarden die de maaier accepteert) |
 | **Maaivolgorde** | **Binnenkant eerst**, **Rand eerst** of **Alleen binnenkant** |
 | **Randrondes** | Hoeveel rondes langs de rand |
 | **Randrichting** | **Met de klok mee**, **Tegen de klok in** of **Willekeurig** |
 | **Randrondes verboden zone** | Rondes om verboden zones |
-| **Obstakels ontwijken** | Aan/uit |
-| **Obstakeldetectie langs de rand** | Aan/uit |
-| **Rand volgen** | **Nauwkeurig** of **Verschuiving** |
-| **Ontlading buiten het station** | Aan/uit |
+| **Obstakels ontwijken** | **Geen**, **Alleen aanraken**, **Slim** of **Slim (onkruid ontwijken tijdens het rijden)** |
+| **Obstakeldetectie langs de rand** | **Geen**, **Alleen aanraken** of **Slim** |
+| **Nauwkeurig de rand volgen** | Aan/uit |
+| **Uitworp naar buiten uit** | Aan/uit |
 
 **Elk van deze wordt na het schrijven op de maaier bevestigd** — ook instellingen die op „uit" of nul
 staan. Dat is belangrijk: die gingen vroeger stilletjes verloren onderweg naar de
@@ -145,7 +145,7 @@ werkelijk werd toegepast. Als een schrijfactie niet wordt bevestigd, zegt de Too
 | Patroon | Wat het doet |
 |---|---|
 | **Zigzag** | Het standaard heen-en-weer. |
-| **Schaakbord** | Kruismaaien / schaakbordpatroon — twee kruisende beurten, onder de kruisingshoek die jij kiest. |
+| **Schaakbord (kruismaaien)** | Kruismaaien / schaakbordpatroon — twee kruisende beurten, onder de kruisingshoek die jij kiest. |
 | **Adaptieve zigzag** | Zigzag die zich aanpast aan de vorm van de zone. |
 
 Het schaakbordpatroon wordt verstuurd met precies de combinatie van instellingen die de maaier nodig heeft om
@@ -161,9 +161,9 @@ De kruisende beurt wordt nu in **een eigen kleur** getekend — standaard oranje
 Overal waar hij nog niet is geweest, is eronder nog steeds als gemaaid te zien, zodat een gemiste strook opvalt terwijl
 je er nog iets aan kunt doen.
 
-Zowel de kleur als **hoe doorzichtig hij is** staan direct naast het selectievakje **Kruismaaien**, hier en
+Zowel de kleur als **Verfdekking** (hoe doorzichtig hij is) staan direct naast het selectievakje **Kruismaaien**, hier en
 in het multi-pass-paneel. Het is één instelling: wijzig hem op de ene plek en de andere volgt. Zet
-de transparantie lager om de eerste beurt door de tweede heen te zien en ze te vergelijken.
+**Verfdekking** lager om de eerste beurt door de tweede heen te zien en ze te vergelijken.
 
 Beide kleuren blijven na de maaibeurt op de kaart staan — na een voltooide maaibeurt, een geannuleerde, en een terugkeer
 naar het laadstation. Een nieuwe maaibeurt starten wist de verf **alleen voor de zones die die maaibeurt echt gaat maaien**;
@@ -198,7 +198,7 @@ op 5 cm (2"). Je normale instellingen worden automatisch teruggezet als de run k
 **Zones groter dan één acculading werken.** Als de accu halverwege een beurt leegraakt, gaat de maaier naar het laadstation,
 laadt op en maakt die beurt zelf af (zijn gedrag Opladen & hervatten) — de run blijft staan
 en de volgende beurt wordt pas verstuurd als de huidige beurt echt is afgelopen. Het Overzicht toont
-„Beurt 1 van 2 in de wacht — aan het opladen” zolang hij wacht. Staat Opladen & hervatten uit op de maaier,
+„Multi-pass · Beurt 1/2 in de wacht” zolang hij wacht. Staat Opladen & hervatten uit op de maaier,
 dan wacht de run bij het laadstation tot je de onafgemaakte beurt zelf hervat.
 
 **Niet storen-uren werken ook** *(v2.13)*. Als ze midden in een run beginnen, parkeert de maaier ervoor met zijn maaibeurt
@@ -220,7 +220,7 @@ De kruisingshoek stel je daar ook in. Sinds v2.12.0 houdt een kruismaaibeurt de 
 hebt gekozen (Geoptimaliseerd of je eigen hoek) — de kruisingshoek is ten opzichte van die eerste beurt, zoals de officiële app
 3.0.10 het doet. Je normale patroon wordt hersteld zodra de run klaar is.
 
-**Maaihoek gewone beurt** laat de niet-kruisende beurten een vaste hoek gebruiken, ook terwijl je
+**Maaihoek** laat de niet-kruisende beurten een vaste hoek gebruiken, ook terwijl je
 kruismaait, en **Elke beurt onder een andere hoek maaien** waaiert de beurten uit *vanaf* jouw hoek (niet
 vanaf 0°). Dat vakje is alleen niet beschikbaar als er niets is om vanaf te draaien — een Geoptimaliseerde hoek zonder
 kruismaaibeurt.
@@ -235,7 +235,7 @@ Het werkt **per zone, precies zoals elke andere maai-instelling**: **selecteer z
 alleen voor die zones in te stellen, of **selecteer niets** om de **standaard voor elke andere zone** in te stellen. Een zone
 die je hebt aangepast, wint altijd van de standaard.
 
-- **Elke maaibeurt draaien met** — hoeveel graden elke maaibeurt wordt verschoven (**1–179°**). De hoek loopt rond bij 180°.
+- **Draai elke maaibeurt met** — hoeveel graden elke maaibeurt wordt verschoven (**1–179°**). De hoek loopt rond bij 180°.
 - Een zone die op **Geoptimaliseerd** staat, draait vanaf de richting die de maaier zou kiezen, zodat zelfs zones met
   automatische hoek variëren.
 - **Schaakbord**- en **Adaptieve zigzag**-zones blijven ongemoeid — die patronen kiezen hun eigen
@@ -243,7 +243,7 @@ die je hebt aangepast, wint altijd van de standaard.
 - **Draaiing resetten** zet elke betrokken zone terug op zijn oorspronkelijke hoek; de draaiing gaat daarna vanaf daar verder.
 
 Het draait **in plaats van** een Multi-pass-inhaalmaaibeurt, niet ernaast. De **[planner](Calendar-and-Scheduling-nl)**
-heeft hetzelfde idee voor terugkerende maaibeurten: **De maaihoek elke beurt draaien** laat je nu de draaiing
+heeft hetzelfde idee voor terugkerende maaibeurten: **Maaihoek elke beurt draaien** laat je nu de draaiing
 per beurt kiezen (1–179°) in plaats van een vaste 30°.
 
 ## Praktische recepten
@@ -254,7 +254,7 @@ Multi-pass, 3 beurten, de hoogte stapsgewijs omlaag (bijv. hoog → midden → j
 
 **„Ik wil strepen die geen patroon in het gazon slijten.”**
 Zet op het tabblad Kaart **Maaihoekverschuiving aanpassen** aan en kies hoeveel graden elke maaibeurt moet verschuiven; of gebruik voor
-geplande maaibeurten in de **[planner](Calendar-and-Scheduling-nl)** de optie **De maaihoek elke beurt draaien**
+geplande maaibeurten in de **[planner](Calendar-and-Scheduling-nl)** de optie **Maaihoek elke beurt draaien**
 met de draaiing die je wilt.
 
 **"Eén zone is ruig en één is een pronkstuk."**
@@ -263,11 +263,11 @@ Selecteer de andere zone → stel je normale instellingen in → Opslaan → **G
 zijn eigen instellingen.
 
 **„Hij scalpeert bij de rand.”**
-Probeer **Rand volgen: Offset** en minder randrondes, en controleer de maaihoogte specifiek in
+Probeer **Nauwkeurig de rand volgen** uit en minder randrondes, en controleer de maaihoogte specifiek in
 die zone.
 
 **„Het schaakbordpatroon is niet te zien.”**
-Patroon = **Schaakbord**, en stel een **kruishoek** in die duidelijk afwijkt van de hoofdmaaihoek
+**Maaipatroon** = **Schaakbord (kruismaaien)**, en stel een **kruishoek** in die duidelijk afwijkt van de hoofdmaaihoek
 (45–90° verschil komt het best uit).
 
 

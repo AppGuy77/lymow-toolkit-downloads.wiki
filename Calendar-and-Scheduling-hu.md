@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Calendar-and-Scheduling) · [🇳🇱 Nederlands](Calendar-and-Scheduling-nl) · [🇩🇪 Deutsch](Calendar-and-Scheduling-de) · [🇫🇷 Français](Calendar-and-Scheduling-fr) · [🇪🇸 Español](Calendar-and-Scheduling-es) · [🇩🇰 Dansk](Calendar-and-Scheduling-da) · [🇫🇮 Suomi](Calendar-and-Scheduling-fi) · [🇸🇪 Svenska](Calendar-and-Scheduling-sv) · [🇨🇿 Čeština](Calendar-and-Scheduling-cs) · [🇸🇰 Slovenčina](Calendar-and-Scheduling-sk) · **🇭🇺 Magyar** · [🇪🇪 Eesti](Calendar-and-Scheduling-et) · [🇱🇻 Latviešu](Calendar-and-Scheduling-lv) · [🇱🇹 Lietuvių](Calendar-and-Scheduling-lt) · [🇮🇹 Italiano](Calendar-and-Scheduling-it) · [🇵🇹 Português](Calendar-and-Scheduling-pt)
+🌐 [🇬🇧 English](Calendar-and-Scheduling) · [🇳🇱 Nederlands](Calendar-and-Scheduling-nl) · [🇩🇪 Deutsch](Calendar-and-Scheduling-de) · [🇫🇷 Français](Calendar-and-Scheduling-fr) · [🇪🇸 Español](Calendar-and-Scheduling-es) · [🇩🇰 Dansk](Calendar-and-Scheduling-da) · [🇫🇮 Suomi](Calendar-and-Scheduling-fi) · [🇸🇪 Svenska](Calendar-and-Scheduling-sv) · [🇨🇿 Čeština](Calendar-and-Scheduling-cs) · [🇸🇰 Slovenčina](Calendar-and-Scheduling-sk) · **🇭🇺 Magyar** · [🇪🇪 Eesti](Calendar-and-Scheduling-et) · [🇱🇻 Latviešu](Calendar-and-Scheduling-lv) · [🇱🇹 Lietuvių](Calendar-and-Scheduling-lt) · [🇮🇹 Italiano](Calendar-and-Scheduling-it) · [🇵🇹 Português](Calendar-and-Scheduling-pt) · [🇨🇳 简体中文](Calendar-and-Scheduling-zh) · [🇵🇱 Polski](Calendar-and-Scheduling-pl) · [🇭🇷 Hrvatski](Calendar-and-Scheduling-hr) · [🇸🇮 Slovenščina](Calendar-and-Scheduling-sl) · [🇳🇴 Norsk bokmål](Calendar-and-Scheduling-nb) · [🇲🇾 Bahasa Melayu](Calendar-and-Scheduling-ms) · [🇮🇳 தமிழ்](Calendar-and-Scheduling-ta)
 
 # 🗓️ Naptár és ütemezés
 
@@ -57,8 +57,8 @@ A be/ki választását megjegyzi, és minden csatlakozáskor vagy fűnyíróvál
 Induljon a **Nyírás ütemezése** gombtól akár az Áttekintés, akár a Naptár lapon.
 
 **Mikor indul** *(v2.9.2)*: az ütemezett nyírás megvárja, amíg az akkumulátor eléri a **Töltés és folytatás** folytatási szintjét
-(**80%**, ha a Töltés és folytatás ki van kapcsolva), és bekapcsolt Töltés és folytatás mellett csak a **Kezdési idő – Befejezési idő**
-közötti időszakban indul. Ha ez az időszak aznapra lejár, a nyírás **kimarad**, és erről értesítést kap (eseménynapló és telefonos
+(**80%**, ha az Automatikus töltés és folytatás ki van kapcsolva), és bekapcsolt **Ne zavarjanak** mellett csak a **Kezdési idő – Befejezési idő**
+közötti időszakban indul — attól függetlenül, hogy az Automatikus töltés és folytatás be vagy ki van kapcsolva *(v2.12)*. Kikapcsolt Ne zavarjanak mellett bármelyik órában elindulhat. Ha ez az időszak aznapra lejár, a nyírás **kimarad**, és erről értesítést kap (eseménynapló és telefonos
 értesítés). Ha a fűnyíró nem hajt végre egy indítást, azt a rendszer újra megkísérli.
 
 **Zónasorrend** *(v2.9.2)*: a **Zónák kiválasztása…** a zónákat egy **Nyírási sorrend** listában, a bejelölésük sorrendjében mutatja;
@@ -67,7 +67,7 @@ térképek először előfordulnak.
 
 ### Ismétlési szabályok
 
-- **Egyszer**, **hetente** vagy **páros/páratlan napokon**.
+- **Egyszer (egy dátumon)**, **Hetente (napok)**, vagy **Páros napok** / **Páratlan napok**.
 - **Több nyírás ugyanazon a napon**, amelyek **egymás után** futnak – a következő akkor indul, amikor az előző befejeződik. (Egy nyírás hossza előre nem tudható, ezért a láncolás az egyetlen helyes módja ennek.)
 
 ### Feladatonkénti beállítások
@@ -111,7 +111,7 @@ A naptár bármelyik nyírásán a **Nyírás újra** vagy **most azonnal** újr
 
 1. **A Toolkit nem futott** abban az időpontban – a számítógép ki volt kapcsolva, aludt, a szolgáltatás leállt, vagy a konténer nem futott. Ez messze a leggyakoribb ok.
 2. **Időzóna.** Az ütemezések a **helyi** idejük szerint indulnak, amelyet a **Beállítások → Időzóna** alatt lehet megadni – a v1.45.0 óta saját szakasza van, és érdemes először ezt ellenőrizni. Ez az időzóna dönti el azt is, **melyik napra** kerül minden nyírás ezen a naptáron; a v1.45.0 előtt a böngésző időzónáját használta, így egy késő esti nyírás rossz napon jelenhetett meg.
-3. **A fűnyíró nem tudott elindulni** – hibával a töltőállomáson, alacsony akkumulátorral, vagy a „nyírás esőben” kikapcsolva esőben. Ellenőrizze az **Eseménynaplót** a **[Részletes adatok](Advanced-Data-Tab-hu)** alatt.
+3. **A fűnyíró nem tudott elindulni** – hibával a töltőállomáson, alacsony töltöttséggel, vagy a „Nyírás esőben” kikapcsolva esőben. Ellenőrizze az **Eseménynaplót** a **[Részletes adatok](Advanced-Data-Tab-hu)** alatt.
 4. **Egy korábbi aznapi feladat nem fejeződött be** – a láncolt feladatok megvárják az előttük lévőt.
 5. **Kapcsolati versengés** – ha a hivatalos alkalmazás vagy egy második Toolkit-telepítés foglalta a fiók egyetlen engedélyezett kapcsolatát. Lásd: **[Hibaelhárítás](Troubleshooting-hu)**.
 

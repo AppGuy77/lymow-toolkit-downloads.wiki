@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Install-Northflank) · [🇳🇱 Nederlands](Install-Northflank-nl) · [🇩🇪 Deutsch](Install-Northflank-de) · [🇫🇷 Français](Install-Northflank-fr) · [🇪🇸 Español](Install-Northflank-es) · [🇩🇰 Dansk](Install-Northflank-da) · [🇫🇮 Suomi](Install-Northflank-fi) · [🇸🇪 Svenska](Install-Northflank-sv) · [🇨🇿 Čeština](Install-Northflank-cs) · [🇸🇰 Slovenčina](Install-Northflank-sk) · **🇭🇺 Magyar** · [🇪🇪 Eesti](Install-Northflank-et) · [🇱🇻 Latviešu](Install-Northflank-lv) · [🇱🇹 Lietuvių](Install-Northflank-lt) · [🇮🇹 Italiano](Install-Northflank-it) · [🇵🇹 Português](Install-Northflank-pt)
+🌐 [🇬🇧 English](Install-Northflank) · [🇳🇱 Nederlands](Install-Northflank-nl) · [🇩🇪 Deutsch](Install-Northflank-de) · [🇫🇷 Français](Install-Northflank-fr) · [🇪🇸 Español](Install-Northflank-es) · [🇩🇰 Dansk](Install-Northflank-da) · [🇫🇮 Suomi](Install-Northflank-fi) · [🇸🇪 Svenska](Install-Northflank-sv) · [🇨🇿 Čeština](Install-Northflank-cs) · [🇸🇰 Slovenčina](Install-Northflank-sk) · **🇭🇺 Magyar** · [🇪🇪 Eesti](Install-Northflank-et) · [🇱🇻 Latviešu](Install-Northflank-lv) · [🇱🇹 Lietuvių](Install-Northflank-lt) · [🇮🇹 Italiano](Install-Northflank-it) · [🇵🇹 Português](Install-Northflank-pt) · [🇨🇳 简体中文](Install-Northflank-zh) · [🇵🇱 Polski](Install-Northflank-pl) · [🇭🇷 Hrvatski](Install-Northflank-hr) · [🇸🇮 Slovenščina](Install-Northflank-sl) · [🇳🇴 Norsk bokmål](Install-Northflank-nb) · [🇲🇾 Bahasa Melayu](Install-Northflank-ms) · [🇮🇳 தமிழ்](Install-Northflank-ta)
 
 # A Toolkit futtatása online (Northflank)
 
@@ -2305,7 +2305,7 @@ percet vesz igénybe), majd kattintson a **toolkit** elemre.
 
 ## F. A telefonja
 
-**22. lépés.** A Toolkitben nyomja meg a **📱** gombot, és olvassa be a QR-kódot a telefonjával. Ez az Ön állandó hivatkozása.
+**22. lépés.** A Toolkitben nyissa meg a **Beállítások → Telefonos elérés és értesítések** részt, nyomja meg a **📱 Telefonos QR és távoli hivatkozás megjelenítése** gombot, és olvassa be a QR-kódot a telefonjával. Ez az Ön állandó hivatkozása.
 
 **23. lépés.** Adja hozzá a kezdőképernyőhöz: **iPhone** — Megosztás **⬆️** → **Hozzáadás a kezdőképernyőhöz**; **Android** — **⋮** →
 **Hozzáadás a kezdőképernyőhöz**.

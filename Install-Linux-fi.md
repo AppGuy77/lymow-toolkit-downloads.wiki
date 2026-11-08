@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Install-Linux) · [🇳🇱 Nederlands](Install-Linux-nl) · [🇩🇪 Deutsch](Install-Linux-de) · [🇫🇷 Français](Install-Linux-fr) · [🇪🇸 Español](Install-Linux-es) · [🇩🇰 Dansk](Install-Linux-da) · **🇫🇮 Suomi** · [🇸🇪 Svenska](Install-Linux-sv) · [🇨🇿 Čeština](Install-Linux-cs) · [🇸🇰 Slovenčina](Install-Linux-sk) · [🇭🇺 Magyar](Install-Linux-hu) · [🇪🇪 Eesti](Install-Linux-et) · [🇱🇻 Latviešu](Install-Linux-lv) · [🇱🇹 Lietuvių](Install-Linux-lt) · [🇮🇹 Italiano](Install-Linux-it) · [🇵🇹 Português](Install-Linux-pt)
+🌐 [🇬🇧 English](Install-Linux) · [🇳🇱 Nederlands](Install-Linux-nl) · [🇩🇪 Deutsch](Install-Linux-de) · [🇫🇷 Français](Install-Linux-fr) · [🇪🇸 Español](Install-Linux-es) · [🇩🇰 Dansk](Install-Linux-da) · **🇫🇮 Suomi** · [🇸🇪 Svenska](Install-Linux-sv) · [🇨🇿 Čeština](Install-Linux-cs) · [🇸🇰 Slovenčina](Install-Linux-sk) · [🇭🇺 Magyar](Install-Linux-hu) · [🇪🇪 Eesti](Install-Linux-et) · [🇱🇻 Latviešu](Install-Linux-lv) · [🇱🇹 Lietuvių](Install-Linux-lt) · [🇮🇹 Italiano](Install-Linux-it) · [🇵🇹 Português](Install-Linux-pt) · [🇨🇳 简体中文](Install-Linux-zh) · [🇵🇱 Polski](Install-Linux-pl) · [🇭🇷 Hrvatski](Install-Linux-hr) · [🇸🇮 Slovenščina](Install-Linux-sl) · [🇳🇴 Norsk bokmål](Install-Linux-nb) · [🇲🇾 Bahasa Melayu](Install-Linux-ms) · [🇮🇳 தமிழ்](Install-Linux-ta)
 
 # Asennus Linuxiin / Ubuntuun / Raspberry Pi:hin
 
@@ -91,7 +91,7 @@ Esimerkiksi: `sudo LYMOW_NO_REMOTE=1 bash install.sh`
 ## Päivittäminen
 
 Versiosta **v1.44.0** alkaen Toolkit kertoo, kun uusi versio on julkaistu, ja voi asentaa sen puolestasi —
-**Asetukset → Päivitykset** tai ⚠️ yläpalkissa. Jos haluat päivittää käsin, lataa uudempi
+**Päivitykset**-välilehti tai ⚠️ yläpalkissa. Jos haluat päivittää käsin, lataa uudempi
 julkaisu, pura se vanhan kansion päälle/viereen ja aja `sudo bash install.sh` uudelleen. Se käyttää
 olemassa olevaa kirjautumistasi ja varmuuskopioitasi. Katso **[Päivittäminen](Updating-fi)**.
 

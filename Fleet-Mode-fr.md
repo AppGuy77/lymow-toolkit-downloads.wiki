@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Fleet-Mode) · [🇳🇱 Nederlands](Fleet-Mode-nl) · [🇩🇪 Deutsch](Fleet-Mode-de) · **🇫🇷 Français** · [🇪🇸 Español](Fleet-Mode-es) · [🇩🇰 Dansk](Fleet-Mode-da) · [🇫🇮 Suomi](Fleet-Mode-fi) · [🇸🇪 Svenska](Fleet-Mode-sv) · [🇨🇿 Čeština](Fleet-Mode-cs) · [🇸🇰 Slovenčina](Fleet-Mode-sk) · [🇭🇺 Magyar](Fleet-Mode-hu) · [🇪🇪 Eesti](Fleet-Mode-et) · [🇱🇻 Latviešu](Fleet-Mode-lv) · [🇱🇹 Lietuvių](Fleet-Mode-lt) · [🇮🇹 Italiano](Fleet-Mode-it) · [🇵🇹 Português](Fleet-Mode-pt)
+🌐 [🇬🇧 English](Fleet-Mode) · [🇳🇱 Nederlands](Fleet-Mode-nl) · [🇩🇪 Deutsch](Fleet-Mode-de) · **🇫🇷 Français** · [🇪🇸 Español](Fleet-Mode-es) · [🇩🇰 Dansk](Fleet-Mode-da) · [🇫🇮 Suomi](Fleet-Mode-fi) · [🇸🇪 Svenska](Fleet-Mode-sv) · [🇨🇿 Čeština](Fleet-Mode-cs) · [🇸🇰 Slovenčina](Fleet-Mode-sk) · [🇭🇺 Magyar](Fleet-Mode-hu) · [🇪🇪 Eesti](Fleet-Mode-et) · [🇱🇻 Latviešu](Fleet-Mode-lv) · [🇱🇹 Lietuvių](Fleet-Mode-lt) · [🇮🇹 Italiano](Fleet-Mode-it) · [🇵🇹 Português](Fleet-Mode-pt) · [🇨🇳 简体中文](Fleet-Mode-zh) · [🇵🇱 Polski](Fleet-Mode-pl) · [🇭🇷 Hrvatski](Fleet-Mode-hr) · [🇸🇮 Slovenščina](Fleet-Mode-sl) · [🇳🇴 Norsk bokmål](Fleet-Mode-nb) · [🇲🇾 Bahasa Melayu](Fleet-Mode-ms) · [🇮🇳 தமிழ்](Fleet-Mode-ta)
 
 # Mode flotte
 
@@ -6,13 +6,13 @@ Le mode flotte fait fonctionner **deux tondeuses ou plus comme une seule**. C'es
 
 ## L'interrupteur
 
-🚜 dans l'en-tête. **Activé :** chaque tondeuse de l'emplacement choisi est affichée sur une seule carte et les commandes de tonte agissent sur la flotte. **Désactivé :** la Toolkit mono-tondeuse exactement comme avant, avec le sélecteur de tondeuse dans l'en-tête. Le choix est mémorisé sur le serveur : il survit aux redémarrages, aux autres navigateurs et aux mises à jour.
+🚜 dans l'en-tête. **Activé :** chaque tondeuse de l'emplacement choisi est affichée sur une seule carte et les commandes de tonte agissent sur la flotte. **Désactivé :** le Toolkit mono-tondeuse exactement comme avant, avec le sélecteur de tondeuse dans l'en-tête. Le choix est mémorisé sur le serveur : il survit aux redémarrages, aux autres navigateurs et aux mises à jour.
 
 ## Emplacements
 
-**Paramètres → Emplacements.** Créez des sites nommés (« Maison », « Location ») et affectez chaque tondeuse à l'un d'eux. En mode flotte, le sélecteur de tondeuse de l'en-tête devient un **sélecteur d'emplacement** : la carte, les caméras, les sélecteurs de flotte et chaque sélecteur de tondeuse ne montrent que les tondeuses de cet emplacement. « Tous les emplacements » montre chaque tondeuse. Une tondeuse non affectée n'apparaît que sous « Tous les emplacements ».
+**Réglages → Emplacements.** Créez des sites nommés (« Maison », « Location ») et affectez chaque tondeuse à l'un d'eux. En mode flotte, le sélecteur de tondeuse de l'en-tête devient un **sélecteur d'emplacement** : la carte, les caméras, les sélecteurs de flotte et chaque sélecteur de tondeuse ne montrent que les tondeuses de cet emplacement. « Tous les emplacements » montre chaque tondeuse. Une tondeuse non affectée n'apparaît que sous « Tous les emplacements ».
 
-**Paramètres → Fuseau horaire → Fuseaux horaires des emplacements :** chaque emplacement peut garder son propre fuseau. Les tontes programmées, l'éclairage nocturne et les programmes de l'application officielle des tondeuses de ce site s'y conforment. Laissez un emplacement sur « Fuseau horaire du Toolkit » pour utiliser le fuseau ci-dessus ; sans aucun emplacement, ce seul fuseau couvre chaque tondeuse.
+**Réglages → Fuseau horaire → Fuseaux horaires des emplacements :** chaque emplacement peut garder son propre fuseau. Les tontes programmées, l'éclairage nocturne et les programmes de l'application officielle des tondeuses de ce site s'y conforment. Laissez un emplacement sur « Fuseau horaire du Toolkit » pour utiliser le fuseau ci-dessus ; sans aucun emplacement, ce seul fuseau couvre chaque tondeuse.
 
 ## La carte de flotte
 
@@ -26,20 +26,20 @@ Les zones de chaque tondeuse sur une seule carte, le contour de chaque tondeuse 
 
 La barre flottante reste. Ce qui change, c'est où va une commande :
 
-- **Démarrer la tonte :** le bouton Tondre est toujours dans la barre, même pendant qu'une autre tondeuse est sortie ou en pause, pour que vous puissiez faire sortir les tondeuses une à une. Choisissez des zones sur la carte de flotte — de n'importe quelle tondeuse — et chaque zone est envoyée à la tondeuse à qui elle appartient. Rien de choisi = vous choisissez quelles tondeuses tondent toutes leurs zones. Dans les deux cas, le sélecteur ne propose que les tondeuses qui peuvent démarrer maintenant — une qui tond déjà, est en route vers la station ou a une tonte inachevée à reprendre n'est pas listée.
+- **Démarrer la tonte :** le bouton Démarrer la tonte est toujours dans la barre, même pendant qu'une autre tondeuse est sortie ou en pause, pour que vous puissiez faire sortir les tondeuses une à une. Choisissez des zones sur la carte de flotte — de n'importe quelle tondeuse — et chaque zone est envoyée à la tondeuse à qui elle appartient. Rien de choisi = vous choisissez quelles tondeuses tondent toutes leurs zones. Dans les deux cas, le sélecteur ne propose que les tondeuses qui peuvent démarrer maintenant — une qui tond déjà, est en route vers la station ou a une tonte inachevée à reprendre n'est pas listée.
 - **Pause, Reprendre, Retour à la base, Annuler la tâche, Effacer le défaut :** un sélecteur s'ouvre avec **uniquement les tondeuses concernées par l'action à cet instant** — celles qui tondent pour Pause, celles en pause pour Reprendre, celles en défaut pour Effacer le défaut. Touchez pour choisir, confirmez. Une tondeuse en pause a toujours un bouton **Reprendre**, sur chaque page, même pendant qu'une autre tond.
 - Une tondeuse en charge avec une **tonte inachevée** se voit proposer **Reprendre**, jamais Démarrer la tonte (Démarrer jetterait le reste de la coupe). Retour à la base est masqué tant qu'une tondeuse rentre, charge ou est chargée.
 - **Multi-passes** en mode flotte : choisissez des zones, réglez les passes, Démarrer — chaque tondeuse exécute son propre multi-passes avec ses zones.
 
-Chaque commande envoyée par la flotte est consignée dans le journal des événements de cette tondeuse : « Commande envoyée : Effacer le défaut (sélecteur de flotte) ».
+Chaque commande envoyée par la flotte est consignée dans le journal des événements de cette tondeuse : *🧹 « Effacer l'erreur » envoyé — par le sélecteur de flotte*.
 
 ## Onglets par tondeuse
 
-En mode flotte, **Télécommande**, **Données avancées** et **Paramètres** reçoivent en haut un sélecteur **Tondeuse** listant les tondeuses de l'emplacement choisi. Choisissez une tondeuse et tout l'onglet se recharge pour elle : Télécommande reconnecte sa socket et sa caméra, Données avancées recharge chaque journal et panneau, Paramètres recharge ses sections par tondeuse (Avertissements et erreurs, Recharger et reprendre, Paramètres, Cartes). Changer l'emplacement dans l'en-tête remplit à nouveau les sélecteurs et place chaque onglet sur une tondeuse de cet emplacement.
+En mode flotte, **Télécommande**, **Données avancées** et **Réglages** reçoivent en haut un sélecteur **Tondeuse** listant les tondeuses de l'emplacement choisi. Choisissez une tondeuse et tout l'onglet se recharge pour elle : Télécommande reconnecte sa socket et sa caméra, Données avancées recharge chaque journal et panneau, Réglages recharge ses sections par tondeuse (Avertissements et erreurs, Recharger et reprendre, Options de tonte, Cartes). Changer l'emplacement dans l'en-tête remplit à nouveau les sélecteurs et place chaque onglet sur une tondeuse de cet emplacement.
 
 ## Le calendrier
 
-Le calendrier liste les zones de chaque tondeuse. Choisissez des zones de n'importe quelle tondeuse — chacune fait les siennes — ou programmez « toutes les zones » pour chaque tondeuse de l'emplacement. Le programme est enregistré par tondeuse (une copie chacune, liées entre elles), donc Activer, Exécuter maintenant, Sauter et Supprimer agissent sur la copie de chaque tondeuse. Les choix multi-cartes sont aussi groupés par tondeuse.
+Le calendrier liste les zones de chaque tondeuse. Choisissez des zones de n'importe quelle tondeuse — chacune fait les siennes — ou programmez « toutes les zones » pour chaque tondeuse de l'emplacement. Le programme est enregistré par tondeuse (une copie chacune, liées entre elles), donc Activer / désactiver, ▶ Maintenant, Ignorer et Supprimer agissent sur la copie de chaque tondeuse. Les choix multi-cartes sont aussi groupés par tondeuse.
 
 ## Caméras
 
@@ -56,9 +56,9 @@ En mode flotte, **Enregistrer** sans sélection s'applique à **toutes les zones
 il demande **Zones sélectionnées** ou **Toutes les zones**, et les réglages de chaque zone vont à la tondeuse qui la possède *(v2.10.3)*.
 **Réglages → Envoyer aux autres tondeuses** envoie les réglages de coupe affichés dans Aperçu à toutes les zones des tondeuses que vous choisissez
 (toutes sont sélectionnées au départ) avec un seul bouton, **Envoyer à toutes les zones**. L'écriture sur chaque tondeuse est relue et
-confirmée dans son journal des événements. **Tondre** sans sélection demande toujours d'abord quelles tondeuses, afin que vous puissiez tondre toutes les zones d'une
+confirmée dans son journal des événements. **Démarrer la tonte** sans sélection demande toujours d'abord quelles tondeuses, afin que vous puissiez tondre toutes les zones d'une
 seule.
 
 ## Avertissements et erreurs (par tondeuse)
 
-**La reprise automatique après un arrêt** fonctionne désormais seule. Un défaut arrête la tondeuse, la Toolkit attend votre délai, efface le défaut et envoie Reprendre, jusqu'à **Tentatives pour chaque défaut** fois. La liste des défauts est l'endroit où vous **désactivez un défaut** (la tondeuse vous attend alors) ou lui donnez son propre nombre de tentatives. **Activer l'auto-pause de sécurité** ne régit que le fait que la Toolkit arrête elle-même la tondeuse quand un défaut ou une résistance apparaît en pleine tonte. Chaque défaut est consigné par son nom quels que soient les interrupteurs, avec ce que la Toolkit a fait.
+**La reprise automatique après un arrêt** fonctionne désormais seule. Un défaut arrête la tondeuse, le Toolkit attend votre délai, efface le défaut et envoie Reprendre, jusqu'à **Tentatives** fois. La liste des défauts est l'endroit où vous **désactivez un défaut** (la tondeuse vous attend alors) ou lui donnez son propre nombre de tentatives. **Activer la pause automatique de sécurité** ne régit que le fait que le Toolkit arrête lui-même la tondeuse quand un défaut ou une résistance apparaît en pleine tonte. Chaque défaut est consigné par son nom quels que soient les interrupteurs, avec ce que le Toolkit a fait.

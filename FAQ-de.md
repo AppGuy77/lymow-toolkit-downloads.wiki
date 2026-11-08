@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](FAQ) · [🇳🇱 Nederlands](FAQ-nl) · **🇩🇪 Deutsch** · [🇫🇷 Français](FAQ-fr) · [🇪🇸 Español](FAQ-es) · [🇩🇰 Dansk](FAQ-da) · [🇫🇮 Suomi](FAQ-fi) · [🇸🇪 Svenska](FAQ-sv) · [🇨🇿 Čeština](FAQ-cs) · [🇸🇰 Slovenčina](FAQ-sk) · [🇭🇺 Magyar](FAQ-hu) · [🇪🇪 Eesti](FAQ-et) · [🇱🇻 Latviešu](FAQ-lv) · [🇱🇹 Lietuvių](FAQ-lt) · [🇮🇹 Italiano](FAQ-it) · [🇵🇹 Português](FAQ-pt)
+🌐 [🇬🇧 English](FAQ) · [🇳🇱 Nederlands](FAQ-nl) · **🇩🇪 Deutsch** · [🇫🇷 Français](FAQ-fr) · [🇪🇸 Español](FAQ-es) · [🇩🇰 Dansk](FAQ-da) · [🇫🇮 Suomi](FAQ-fi) · [🇸🇪 Svenska](FAQ-sv) · [🇨🇿 Čeština](FAQ-cs) · [🇸🇰 Slovenčina](FAQ-sk) · [🇭🇺 Magyar](FAQ-hu) · [🇪🇪 Eesti](FAQ-et) · [🇱🇻 Latviešu](FAQ-lv) · [🇱🇹 Lietuvių](FAQ-lt) · [🇮🇹 Italiano](FAQ-it) · [🇵🇹 Português](FAQ-pt) · [🇨🇳 简体中文](FAQ-zh) · [🇵🇱 Polski](FAQ-pl) · [🇭🇷 Hrvatski](FAQ-hr) · [🇸🇮 Slovenščina](FAQ-sl) · [🇳🇴 Norsk bokmål](FAQ-nb) · [🇲🇾 Bahasa Melayu](FAQ-ms) · [🇮🇳 தமிழ்](FAQ-ta)
 
 # FAQ
 
@@ -18,8 +18,9 @@ oder freigegeben**. Frag den Lymow-Support nicht danach.
 Nein. Es ist kostenlos und Open Source (GNU AGPL v3).
 
 **Ersetzt es die offizielle App?**
-Nein — es ergänzt sie. Die Kartenerstellung (Zonen zeichnen, teilen, zusammenführen) passiert weiterhin in
-der offiziellen App. Alles andere ist hier meist angenehmer.
+Nein — es ergänzt sie. Manches, etwa Firmware-Updates, erledigst du weiterhin in der offiziellen App. Karten
+bearbeiten geht in beiden: Ab v2.11.0 benennt der **[Tab Fernsteuerung](Remote-Tab-de)** des Toolkits Zonen um, löscht, verbindet und teilt sie
+und erstellt mit **✏️ Karte bearbeiten** Zonen, Sperrzonen und Verbindungswege, indem du den Mäher abfährst.
 
 **Verliere ich damit meine Garantie?**
 Es spricht mit deinem Mäher auf dieselbe Weise wie die offizielle App, über dein eigenes Konto. Aber du bist
@@ -30,10 +31,10 @@ dafür verantwortlich, deine Garantiebedingungen und die örtlichen Gesetze einz
 
 ### Kann ich das Toolkit in meiner eigenen Sprache verwenden?
 
-Ja. Einstellungen → **Sprache** bietet 17 Sprachen, und der Anmeldebildschirm hat dieselbe Auswahl. Die Wahl
+Ja. Einstellungen → **Sprache** bietet 24 Sprachen, und der Anmeldebildschirm hat dieselbe Auswahl. Die Wahl
 wird auf dem Server gespeichert, sodass jedes Gerät, das das Toolkit öffnet, ihr folgt. Wiki-Seiten, die es in
 deiner Sprache gibt, werden über die Schaltfläche 📚 in deiner Sprache verlinkt; noch nicht übersetzte Seiten
-öffnen sich auf Englisch. Siehe [Einstellungen](Settings-Tab#-language-).
+öffnen sich auf Englisch. Siehe [Einstellungen](Settings-Tab-de#-sprache-).
 
 ## Betrieb
 
@@ -59,7 +60,7 @@ Ja. Wähle den Mäher in der Kopfzeile. Die Karte jedes Mähers wird strikt getr
 den falschen treffen kann.
 
 **Welche Regionen werden unterstützt?**
-USA, Europa, Sydney, Hongkong und Singapur — wähle die, zu der dein Lymow-Konto gehört.
+USA Ost (Ohio) — Amerika, Europa (Irland), Asien-Pazifik (Sydney), Asien-Pazifik (Hongkong) und Asien-Pazifik (Singapur) — wähle die, zu der dein Lymow-Konto gehört.
 
 ---
 
@@ -95,10 +96,10 @@ der Mäher auf das Maximum begrenzte, sodass die Messer **ständig auf Turbo** l
 ehrlich. Die *gemessene* Drehzahl steht in der Diagnose unter
 **[Erweiterte Daten](Advanced-Data-Tab-de)**.
 
-**Warum kann ich die Mähgeschwindigkeit nicht während des Mähens ändern?**
-Dafür gibt es keinen Cloud-Befehl — in der offiziellen App geht dieses Bedienelement nur per Bluetooth. Die
-Mähgeschwindigkeit gilt beim **Start** eines Mähvorgangs. Das Toolkit zeigt keinen Regler an, der nichts
-bewirken würde.
+**Kann ich die Mähgeschwindigkeit während eines Mähvorgangs ändern?**
+Ja, ab v2.13: Während ein Mähvorgang läuft, zeigt **Mähereinstellungen** ein Panel **Nur dieser Mähvorgang** — Schnitthöhe,
+Mähgeschwindigkeit und Messergeschwindigkeit für den aktuellen Mähvorgang, ohne deine gespeicherten Zoneneinstellungen anzutasten. Übernimmst du
+die Werte, während der Mäher schneidet, pausiert er, nimmt die Änderung vor und mäht weiter; das Panel zeigt an, ob der Mäher sie angenommen hat.
 
 **Warum heißt es „Präzision“ und nicht „Genauigkeit“?**
 Weil das zwei verschiedene Dinge sind, und die Zahl, die der Mäher meldet, ist die erste. **Präzision** ist,
@@ -129,7 +130,7 @@ Die Zonenfrische rechnet nur Zonen an, die ein **abgeschlossener** Mähvorgang t
 hat. Sie rät nie. Ein unterbrochener Mähvorgang zählt nicht.
 
 **Warum ist das Satellitenbild gegenüber meinen Zonen verschoben?**
-Satellitenbilder liegen in der Regel um ein paar Meter daneben. Nutze **🔓 Sperren / Luftbild ausrichten**, um das
+Satellitenbilder liegen in der Regel um ein paar Meter daneben. Nutze **🔓 Luftbild entsperren**, um das
 *Foto* an die richtige Stelle zu ziehen — **deine Zonen bewegen sich nie**. Die Ausrichtung ist eine Einstellung pro Standort und
 Luftbild-Anbieter, die alle Mäher dort, jeder Browser und die Kamera-Minikarten gemeinsam nutzen. Mit zwei oder mehr
 RTK-Basen bekommt jede Basis ihre eigene: **Einstellungen → Multiple RTK → Luftbild ausrichten** *(v2.8.0)*.
@@ -140,15 +141,18 @@ teilen. Die offizielle App kann das überhaupt nicht.
 
 **Kann ich eine Zone ohne Bluetooth umbenennen?**
 Ja, über die Cloud, und das Toolkit liest die Karte zurück, um zu bestätigen, dass es übernommen wurde. Der
-neue Name erscheint auch in der offiziellen App.
+neue Name erscheint auch in der offiziellen App. Ab v2.11.0 löscht, verbindet und teilt der **[Tab Fernsteuerung](Remote-Tab-de)** Zonen außerdem,
+und **✏️ Karte bearbeiten** erstellt neue Zonen, Sperrzonen und Verbindungswege und zeichnet Grenzen neu, indem du den
+Mäher mit dem Live-Bild abfährst — alles ohne Bluetooth.
 
 **Unterstützt es Nur-Rand- oder Nur-Innenflächen-Mähen?**
 Die Mähreihenfolge bietet **Innenfläche zuerst**, **Rand zuerst** und **Nur Innenfläche**. Siehe
 **[Schnitteinstellungen](Cutting-Settings-Explained-de)**.
 
 **Kann ich meine Daten exportieren?**
-Ja — RTK-Logs lassen sich als CSV/TXT exportieren, das Ereignisprotokoll hat **📋 Kopieren** und **⬇️ Herunterladen (.txt)**, und
-Kartensicherungen können in einem Desktop-Browser als `.zip` heruntergeladen werden.
+Ja — RTK-Logs lassen sich als CSV/TXT exportieren, das Ereignisprotokoll hat **📋 Kopieren** und **⬇️ Herunterladen (.txt)**, und **Einstellungen → Sichern
+& wiederherstellen → Einstellungen herunterladen** speichert jede Einstellung samt gemähter Färbung, Frische-Verlauf und Heatmaps in einer
+Datei. Kartensicherungen sind Wiederherstellungspunkte in deinem Lymow-Konto (**Einstellungen → Karten**).
 
 ---
 
@@ -180,12 +184,12 @@ bleiben im Datenordner des Toolkits auf deinem Computer.
 
 **Ist der Fernzugriffs-Link sicher?**
 Er macht dein Dashboard aus dem Internet erreichbar, geschützt durch dein Dashboard-Passwort. Verwende ein
-starkes, einzigartiges Passwort oder bleib beim Zugriff über LAN/VPN. Er ist aus, solange du ihn nicht
-aktivierst. Siehe **[Fernzugriff](Remote-Access-and-Phone-de)**.
+starkes, einzigartiges Passwort oder bleib beim Zugriff über LAN/VPN. Er ist standardmäßig an; schalte **Fernzugriff** aus (in der Leiste oben im
+Dashboard), dann wird der Link abgeschaltet, nicht nur ausgeblendet. Siehe **[Fernzugriff](Remote-Access-and-Phone-de)**.
 
-**Warum meldet Windows Defender die .exe?**
-Fehlalarm wegen eines unsignierten Installers. Nimm die **`.msi`**. Details unter
-**[Installation unter Windows](Install-Windows-de)**.
+**Warum hat Windows Defender die .exe gemeldet?**
+Fehlalarm wegen eines unsignierten Installers. Die `.exe` wird nicht mehr veröffentlicht — die **`.msi`** ist der Windows-Installer,
+und Defender lässt sie in Ruhe. Details unter **[Installation unter Windows](Install-Windows-de)**.
 
 ---
 

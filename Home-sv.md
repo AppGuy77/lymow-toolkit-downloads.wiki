@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Home) · [🇳🇱 Nederlands](Home-nl) · [🇩🇪 Deutsch](Home-de) · [🇫🇷 Français](Home-fr) · [🇪🇸 Español](Home-es) · [🇩🇰 Dansk](Home-da) · [🇫🇮 Suomi](Home-fi) · **🇸🇪 Svenska** · [🇨🇿 Čeština](Home-cs) · [🇸🇰 Slovenčina](Home-sk) · [🇭🇺 Magyar](Home-hu) · [🇪🇪 Eesti](Home-et) · [🇱🇻 Latviešu](Home-lv) · [🇱🇹 Lietuvių](Home-lt) · [🇮🇹 Italiano](Home-it) · [🇵🇹 Português](Home-pt)
+🌐 [🇬🇧 English](Home) · [🇳🇱 Nederlands](Home-nl) · [🇩🇪 Deutsch](Home-de) · [🇫🇷 Français](Home-fr) · [🇪🇸 Español](Home-es) · [🇩🇰 Dansk](Home-da) · [🇫🇮 Suomi](Home-fi) · **🇸🇪 Svenska** · [🇨🇿 Čeština](Home-cs) · [🇸🇰 Slovenčina](Home-sk) · [🇭🇺 Magyar](Home-hu) · [🇪🇪 Eesti](Home-et) · [🇱🇻 Latviešu](Home-lv) · [🇱🇹 Lietuvių](Home-lt) · [🇮🇹 Italiano](Home-it) · [🇵🇹 Português](Home-pt) · [🇨🇳 简体中文](Home-zh) · [🇵🇱 Polski](Home-pl) · [🇭🇷 Hrvatski](Home-hr) · [🇸🇮 Slovenščina](Home-sl) · [🇳🇴 Norsk bokmål](Home-nb) · [🇲🇾 Bahasa Melayu](Home-ms) · [🇮🇳 தமிழ்](Home-ta)
 
 # Lymow Toolkit Wiki
 
@@ -48,17 +48,18 @@ Fullständig genomgång: **[Första start och inloggning](First-Run-and-Sign-In-
 
 Att köra två eller fler klippare som en: **[Flottläge](Fleet-Mode-sv)** — platser, flottkartan, flottkontroller, flikar per klippare, flottkalendern, kamerarutnätet och att skicka inställningar.
 
-## Så använder du det — de fem flikarna
+## Så använder du det — de sex flikarna
 
-Instrumentpanelen har fem flikar. Var och en har sin egen sida här:
+Instrumentpanelen har sex flikar. Var och en har sin egen sida här:
 
 | Flik | Vad den innehåller |
 |---|---|
 | 📊 **[Översikt](Overview-Tab-sv)** | Livestatus, kartan, överlägg och kontrollerna Klipp / Pausa / Docka |
-| 📷 **[Fjärrstyrning](Remote-Tab-sv)** | Livekamera, kör den själv, knivrotation, LED, 4G på/av |
+| 📷 **[Fjärrstyrning](Remote-Tab-sv)** | Livekamera, kör den själv, knivrotation, ljus, kameralänk via WiFi / 4G, Redigera karta |
 | 🗓️ **[Kalender och schemaläggning](Calendar-and-Scheduling-sv)** | Kalender med klipphistorik, fräschhet och schemat |
 | 📜 **[Avancerade data](Advanced-Data-Tab-sv)** | Händelselogg, diagnostik, RTK-loggar, exporter |
 | ⚙️ **[Inställningar](Settings-Tab-sv)** | Säkerhetsvakter, kartsäkerhetskopior, konto, nattbelysning, **tidszon**, enheter, fjärråtkomst |
+| ⬆️ **[Uppdateringar](Updating-sv)** | Sök efter uppdateringar, automatiska uppdateringar, återgå till tidigare version |
 
 ## Gå djupare
 
@@ -70,7 +71,7 @@ Instrumentpanelen har fem flikar. Var och en har sin egen sida här:
 
 ## 📖 Inbyggd ordlista
 
-Varje term i appen förklaras **inuti appen** — tryck på **📖** bredvid versionsnumret. Den är grupperad per flik, sökbar, skriver ut varje förkortning, förklarar vad alternativen för varje inställning gör och täcker alla 113 fel- och varningskoder för klipparen. Den öppnas på den flik du redan tittar på.
+Varje term i appen förklaras **inuti appen** — tryck på **📖** bredvid versionsnumret. Den är grupperad per flik, sökbar, skriver ut varje förkortning, förklarar vad alternativen för varje inställning gör och täcker alla 152 fel- och varningskoder för klipparen. Den öppnas på den flik du redan tittar på.
 
 ## När något är fel
 
@@ -97,4 +98,4 @@ Frågor, idéer om funktioner och ”har det här hänt dig också?” hör hemm
 
 ## Tack
 
-**[d3dfantasy99/Lymow-HA](https://github.com/d3dfantasy99/Lymow-HA)** — Home Assistant-integrationen för Lymow One, och den auktoritativa referensen för det enhetsprotokoll som det här projektet bygger på. Ett stort tack till det projektet och dess upphovspersoner.
+**[d3dfantasy99/Lymow-HA](https://github.com/d3dfantasy99/Lymow-HA)** — Home Assistant-integrationen för Lymow One, som hjälpte det här projektet att komma igång. Ett stort tack till det projektet och dess upphovspersoner.

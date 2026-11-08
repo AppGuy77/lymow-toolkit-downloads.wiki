@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Install-macOS) · [🇳🇱 Nederlands](Install-macOS-nl) · [🇩🇪 Deutsch](Install-macOS-de) · [🇫🇷 Français](Install-macOS-fr) · [🇪🇸 Español](Install-macOS-es) · [🇩🇰 Dansk](Install-macOS-da) · [🇫🇮 Suomi](Install-macOS-fi) · **🇸🇪 Svenska** · [🇨🇿 Čeština](Install-macOS-cs) · [🇸🇰 Slovenčina](Install-macOS-sk) · [🇭🇺 Magyar](Install-macOS-hu) · [🇪🇪 Eesti](Install-macOS-et) · [🇱🇻 Latviešu](Install-macOS-lv) · [🇱🇹 Lietuvių](Install-macOS-lt) · [🇮🇹 Italiano](Install-macOS-it) · [🇵🇹 Português](Install-macOS-pt)
+🌐 [🇬🇧 English](Install-macOS) · [🇳🇱 Nederlands](Install-macOS-nl) · [🇩🇪 Deutsch](Install-macOS-de) · [🇫🇷 Français](Install-macOS-fr) · [🇪🇸 Español](Install-macOS-es) · [🇩🇰 Dansk](Install-macOS-da) · [🇫🇮 Suomi](Install-macOS-fi) · **🇸🇪 Svenska** · [🇨🇿 Čeština](Install-macOS-cs) · [🇸🇰 Slovenčina](Install-macOS-sk) · [🇭🇺 Magyar](Install-macOS-hu) · [🇪🇪 Eesti](Install-macOS-et) · [🇱🇻 Latviešu](Install-macOS-lv) · [🇱🇹 Lietuvių](Install-macOS-lt) · [🇮🇹 Italiano](Install-macOS-it) · [🇵🇹 Português](Install-macOS-pt) · [🇨🇳 简体中文](Install-macOS-zh) · [🇵🇱 Polski](Install-macOS-pl) · [🇭🇷 Hrvatski](Install-macOS-hr) · [🇸🇮 Slovenščina](Install-macOS-sl) · [🇳🇴 Norsk bokmål](Install-macOS-nb) · [🇲🇾 Bahasa Melayu](Install-macOS-ms) · [🇮🇳 தமிழ்](Install-macOS-ta)
 
 # Installera på macOS
 
@@ -40,7 +40,7 @@ Toolkit **körs redan** — det startar vid uppstart och startar om sig självt 
 
 Dubbelklicka på **Lymow Toolkit** på skrivbordet. Det öppnar **http://127.0.0.1:8787** och startar först tjänsten om den är stoppad. Följ sedan **[Första start och inloggning](First-Run-and-Sign-In-sv)**.
 
-Från din **iPhone/iPad** på samma Wi-Fi använder du länken `http://<din-Macs-IP>:8787` som `install.sh` skrev ut, och sedan QR-koden i appen → **Lägg till på hemskärmen** för att behålla den som en appknapp. (IP-adressen hittar du under  → Systeminställningar → Wi-Fi → Detaljer.) Om macOS frågar om inkommande anslutningar ska tillåtas, klicka på **Tillåt**.
+Från din **iPhone/iPad** på samma Wi-Fi använder du länken `http://<your-Mac's-IP>:8787` som `install.sh` skrev ut, och sedan QR-koden i appen → **Lägg till på hemskärmen** för att behålla den som en appknapp. (IP-adressen hittar du under Apple-menyn → Systeminställningar → Wi-Fi → Detaljer.) Om macOS frågar om inkommande anslutningar ska tillåtas, klicka på **Tillåt**.
 
 ## Stoppa det
 
@@ -87,7 +87,7 @@ Föredrar du en container? Använd nedladdningen för **[Docker](Install-Docker-
 
 ## Uppdatera
 
-Från v1.44.0 talar Toolkit om när en ny version finns ute och kan installera den åt dig — **Inställningar → Uppdateringar**, eller ⚠️ i sidhuvudet. För att uppdatera manuellt i stället laddar du ner den nyare `lymow-mac`-versionen och kör `sudo bash install.sh` igen; den återanvänder din inloggning och dina säkerhetskopior. Se **[Uppdatera](Updating-sv)**.
+Från v1.44.0 talar Toolkit om när en ny version finns ute och kan installera den åt dig — fliken **Uppdateringar**, eller ⚠️ i sidhuvudet. För att uppdatera manuellt i stället laddar du ner den nyare `lymow-mac`-versionen och kör `sudo bash install.sh` igen; den återanvänder din inloggning och dina säkerhetskopior. Se **[Uppdatera](Updating-sv)**.
 
 ## Avinstallera
 

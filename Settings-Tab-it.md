@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Settings-Tab) · [🇳🇱 Nederlands](Settings-Tab-nl) · [🇩🇪 Deutsch](Settings-Tab-de) · [🇫🇷 Français](Settings-Tab-fr) · [🇪🇸 Español](Settings-Tab-es) · [🇩🇰 Dansk](Settings-Tab-da) · [🇫🇮 Suomi](Settings-Tab-fi) · [🇸🇪 Svenska](Settings-Tab-sv) · [🇨🇿 Čeština](Settings-Tab-cs) · [🇸🇰 Slovenčina](Settings-Tab-sk) · [🇭🇺 Magyar](Settings-Tab-hu) · [🇪🇪 Eesti](Settings-Tab-et) · [🇱🇻 Latviešu](Settings-Tab-lv) · [🇱🇹 Lietuvių](Settings-Tab-lt) · **🇮🇹 Italiano** · [🇵🇹 Português](Settings-Tab-pt)
+🌐 [🇬🇧 English](Settings-Tab) · [🇳🇱 Nederlands](Settings-Tab-nl) · [🇩🇪 Deutsch](Settings-Tab-de) · [🇫🇷 Français](Settings-Tab-fr) · [🇪🇸 Español](Settings-Tab-es) · [🇩🇰 Dansk](Settings-Tab-da) · [🇫🇮 Suomi](Settings-Tab-fi) · [🇸🇪 Svenska](Settings-Tab-sv) · [🇨🇿 Čeština](Settings-Tab-cs) · [🇸🇰 Slovenčina](Settings-Tab-sk) · [🇭🇺 Magyar](Settings-Tab-hu) · [🇪🇪 Eesti](Settings-Tab-et) · [🇱🇻 Latviešu](Settings-Tab-lv) · [🇱🇹 Lietuvių](Settings-Tab-lt) · **🇮🇹 Italiano** · [🇵🇹 Português](Settings-Tab-pt) · [🇨🇳 简体中文](Settings-Tab-zh) · [🇵🇱 Polski](Settings-Tab-pl) · [🇭🇷 Hrvatski](Settings-Tab-hr) · [🇸🇮 Slovenščina](Settings-Tab-sl) · [🇳🇴 Norsk bokmål](Settings-Tab-nb) · [🇲🇾 Bahasa Melayu](Settings-Tab-ms) · [🇮🇳 தமிழ்](Settings-Tab-ta)
 
 # ⚙️ Scheda Impostazioni
 
@@ -81,7 +81,7 @@ Assistant, un altro computer) mantiene le proprie.
 ## 💾 Mappe — backup e ripristino ✅
 
 Fai il backup della mappa attuale, **dai un nome** ai backup, **ripristina** una mappa salvata e **copia una mappa
-tra due robot** che condividono la stessa base RTK. I backup sono punti di ripristino nel cloud, così puoi
+tra due robot** che condividono la stessa base RTK (mostra i backup dell'altro robot e ripristinane uno). I backup sono punti di ripristino nel cloud, così puoi
 ripristinarli sullo stesso robot o su un altro che possiedi.
 
 👉 **[Mappe, zone e backup](Maps-Zones-and-Backups-it)**
@@ -112,20 +112,20 @@ anche il proprio allineamento delle immagini satellitari: premi **Allinea immagi
 
 👉 **[Mappe di calore RTK e collegamento](RTK-and-Link-Heat-Maps-it)**
 
-## 📷 Fotocamera — livelli di segnale 🧰
+## 📷 Telecamera — livelli di segnale 🧰
 
-Quando la fotocamera in diretta perde l'immagine si riconnette da sola, e Auto passa da sé tra Wi-Fi e 4G. I livelli che guidano entrambi si impostano qui, **per tosaerba**, e sono salvati sul Toolkit stesso, così ogni browser e dispositivo da cui accedete usa gli stessi livelli e un aggiornamento li conserva. I valori predefiniti sono esattamente ciò che il Toolkit faceva prima di questi controlli.
+Quando la telecamera in diretta perde l'immagine si riconnette da sola, e Auto passa da sé tra Wi-Fi e 4G. I livelli che guidano entrambi si impostano qui, **per robot**, e sono salvati sul Toolkit stesso, così ogni browser e dispositivo da cui accedi usa gli stessi livelli e un aggiornamento li conserva. I valori predefiniti sono esattamente ciò che il Toolkit faceva prima di questi controlli.
 
-- **Solo WiFi — riconnetti quando il segnale WiFi è almeno** (predefinito -70 dBm). Abbassatelo verso -95 dBm se il vostro tosaerba lavora con segnale debole in una parte del giardino e lì la fotocamera non tornava mai da sola.
-- **Attendi un segnale 4G minimo prima di ogni tentativo 4G** (spento per impostazione predefinita: un'immagine 4G persa viene ritentata ogni 5 secondi). Accendetelo per far attendere a ogni tentativo il livello 4G del cursore che appare.
+- **Solo WiFi — riconnetti quando il segnale WiFi è almeno** (predefinito -70 dBm). Abbassalo verso -95 dBm se il tuo robot lavora con segnale debole in una parte del giardino e lì la telecamera non tornava mai da sola.
+- **Attendi un segnale 4G minimo prima di ogni tentativo 4G** (spento per impostazione predefinita: un'immagine 4G persa viene ritentata ogni 5 secondi). Accendilo per far attendere a ogni tentativo il livello 4G del cursore che appare.
 - **Auto — lascia il WiFi per il 4G in base a**: **Fotogrammi persi** (predefinito, 5 al secondo rispetto alla frequenza normale dell'immagine) o **Segnale WiFi (dBm)**. Ogni scelta mostra il proprio cursore. Un'immagine sotto i 3 fotogrammi al secondo è sempre un motivo per passare.
 - **Auto — torna al WiFi quando il segnale WiFi è almeno** (predefinito -70 dBm). Resta sempre almeno 5 dBm sopra il livello di uscita, così Auto non può oscillare; il Toolkit lo dice quando ne sposta uno per mantenere la distanza.
 
-Una riga in tempo reale sopra i cursori mostra il segnale Wi-Fi e 4G attuale del tosaerba e, mentre gira un'immagine Wi-Fi Auto, la sua frequenza e i fotogrammi persi, così scegliete un livello con il numero reale davanti. **Ripristina predefiniti** riporta un tosaerba al comportamento precedente alla 2.1.5. dBm è l'intensità del segnale: più vicino a 0 è più forte, -65 dBm forte, -95 dBm molto debole.
+Una riga in tempo reale sopra i cursori mostra il segnale Wi-Fi e 4G attuale del robot e, mentre gira un'immagine Wi-Fi Auto, la sua frequenza e i fotogrammi persi, così scegli un livello con il numero reale davanti. **Ripristina predefiniti** riporta un robot al comportamento precedente alla 2.1.5. dBm è l'intensità del segnale: più vicino a 0 è più forte, -65 dBm forte, -95 dBm molto debole.
 
 ## 🌍 Account ✅
 
-Accedi da **qualsiasi regione** — Stati Uniti, Europa, Sydney, Hong Kong, Singapore — e c'è un pulsante **Esci**
+Accedi da **qualsiasi regione** — **Stati Uniti orientali (Ohio) — Americhe**, **Europa (Irlanda)**, **Asia Pacifico (Sydney)**, **Asia Pacifico (Hong Kong)**, **Asia Pacifico (Singapore)** — e c'è un pulsante **Esci**
 nell'intestazione: **Esci da questo dispositivo** per cambiare regione o account, oppure **Esci da tutti i dispositivi**
 *(v2.8.0)* per chiudere in un colpo solo ogni sessione del tuo account Lymow — l'app ufficiale su ogni telefono, ogni
 Toolkit e ogni add-on di Home Assistant. Poi tutti accedono di nuovo con la tua password. Se il tuo robot non compare nell'elenco, quasi sempre
@@ -135,7 +135,7 @@ il motivo è la regione. Vedi **[Primo avvio e accesso](First-Run-and-Sign-In-it
 
 La sezione **Luci** (chiamata *Luci notturne* prima della v2.7.2) controlla due luci distinte del robot: i **fari** con cui guida di notte e i **LED indicatori** rossi/verdi sulla scocca.
 
-### 🌙 Guida di notte
+### 🌙 Di notte guida con le luci
 
 Questa è la **modalità Fari** propria del robot (la stessa impostazione dell'app Lymow), impostata da qui.
 Il Toolkit scrive la finestra **sul robot**, verifica che il robot l'abbia accettata, e da quel momento il robot
@@ -166,7 +166,7 @@ Un tocco **manuale** dei fari li cambia subito, sulla telecamera o nella **[Pano
 
 ### 💡 LED indicatori *(v2.7.3)*
 
-I **LED di stato** rossi e verdi sulla scocca del robot — ciò che l'app Lymow chiama **Vehicle LED**. L'interruttore li **accende o spegne** e mostra sempre lo stato che il robot stesso riporta, così una modifica qui si vede anche nell'app ufficiale. Off li tiene spenti; on li accende. Usa **Includi i LED indicatori** sotto *Guida di notte* (qui sopra) se li vuoi accesi solo durante le ore della luce notturna. In **modalità flotta**, scegli il robot dal selettore della sezione — i LED di ogni robot sono i suoi.
+I **LED di stato** rossi e verdi sulla scocca del robot — ciò che l'app Lymow chiama **Vehicle LED**. L'interruttore li **accende o spegne** e mostra sempre lo stato che il robot stesso riporta, così una modifica qui si vede anche nell'app ufficiale. Off li tiene spenti; on li accende. Usa **Includi i LED indicatori** sotto *Di notte guida con le luci* (qui sopra) se li vuoi accesi solo durante le ore della luce notturna. In **modalità flotta**, scegli il robot dal selettore della sezione — i LED di ogni robot sono i suoi.
 
 ## 🕐 Fuso orario 🧰
 
@@ -205,7 +205,7 @@ Due interruttori, entrambi vere impostazioni del robot — anche l'app ufficiale
 che Ricarica e riprendi automatica sia attiva o no (l'app ufficiale fa lo stesso), quindi ogni interruttore è indipendente
 *(v2.12.1)*.
 
-- **Ricarica e riprendi automatica** (interruttore) — l'interruttore Ricarica e riprendi dell'app ufficiale. Attivo: il robot torna alla base a
+- **Ricarica automatica e riprendi** (interruttore) — l'interruttore Ricarica e riprendi dell'app ufficiale. Attivo: il robot torna alla base a
   ricaricarsi al tuo livello di rientro e riparte a finire il taglio una volta raggiunto il tuo livello di ripresa, entro le ore di Non disturbare.
   Disattivo: taglia finché la batteria è scarica e resta alla base, e nemmeno il Toolkit lo manda più fuori.
 - **Non disturbare** (interruttore) — il Non disturbare dell'app ufficiale. Attivo: i tagli possono partire solo tra **Ora di inizio** e
@@ -216,9 +216,8 @@ che Ricarica e riprendi automatica sia attiva o no (l'app ufficiale fa lo stesso
 - **Torna alla base al** / **Riprendi dopo la ricarica al** — 5–95% a passi del 5%; la ripresa è sempre sopra il rientro.
 - **Orari** *(v2.12.0)* — **Orari fissi** = l'Ora di inizio e l'Ora di fine come le imposti tu. **Sole e rugiada (automatico)** = il
   Toolkit calcola gli orari ogni giorno dalla posizione del robot e li scrive sul robot, così valgono anche con il
-  Toolkit chiuso. **Avvia il taglio**: un numero prestabilito di **Minuti dopo l'alba**, oppure **Quando la rugiada si è asciugata** secondo le
-  previsioni meteo. **Ferma il taglio**: **Al tramonto** (meno i **Minuti prima del tramonto**), oppure **Quando si forma la rugiada** secondo le
-  previsioni — che in una sera asciutta può essere ben dopo il buio. Una scelta basata sulle previsioni chiede prima il tuo consenso a condividere l'**area** del tuo
+  Toolkit chiuso. **Avvia il taglio**: un numero prestabilito di **Minuti dopo l'alba**, oppure **Quando la rugiada si è asciugata (previsioni meteo)**. **Ferma il taglio**: **Al tramonto** (meno i **Minuti prima del tramonto**), oppure **Quando si forma la rugiada (previsioni meteo)**
+  — che in una sera asciutta può essere ben dopo il buio. Una scelta basata sulle previsioni chiede prima il tuo consenso a condividere l'**area** del tuo
   robot (la sua posizione arrotondata a circa 11 km, mai il punto esatto) con il servizio meteo gratuito Open-Meteo;
   le previsioni vengono richieste solo dopo il tuo consenso, ogni 3 ore e ogni giorno, e **Interrompi condivisione** le termina. Se
   quel giorno non si riescono a ottenere le previsioni, gli orari seguono alba + i tuoi minuti e tramonto, e la riga di stato lo dice.
@@ -231,9 +230,9 @@ rimanda fuori il robot dopo una ricarica. Se gli orari appaiono in grigio nell'a
 
 ## 🌐 Lingua 🧰
 
-**Mostra il Toolkit in** una di 17 lingue: inglese (USA), inglese (Regno Unito), olandese, tedesco, francese,
-spagnolo, danese, finlandese, svedese, ceco, slovacco, ungherese, estone, lettone, lituano, italiano
-e portoghese. Ogni scheda, hover di aiuto, messaggio e i link alla wiki la seguono, e date e ore sono
+**Mostra il Toolkit in** una di 24 lingue: inglese (USA), inglese (Regno Unito), olandese, tedesco, francese,
+spagnolo, danese, finlandese, svedese, ceco, slovacco, ungherese, estone, lettone, lituano, italiano,
+portoghese, cinese semplificato, polacco, croato, sloveno, norvegese, malese e tamil. Ogni scheda, hover di aiuto, messaggio e i link alla wiki la seguono, e date e ore sono
 scritte come le scrive la tua lingua.
 
 La scelta è **salvata sul server**, quindi vale per l'intera installazione — ogni
@@ -258,9 +257,9 @@ con l'app ufficiale.
 | **Taglio con la pioggia** | Se il robot taglia quando piove. Quando è disattivato e viene rilevata la pioggia, il robot torna alla base e ricevi una notifica — e una programmazione che scatta mentre piove non avvia il taglio. |
 | **Freno di stazionamento in carica** | Un freno di stazionamento per la base: **On** blocca le ruote del robot mentre è in carica, così non può rotolare né essere spinto via dai contatti di ricarica. **Off** le lascia libere. *(Si chiamava «Blocco in carica» prima della v1.48.1.)* |
 | **Percorso di rientro alla base** | La strada di casa. **Percorso diretto** attraversa il prato in linea retta; **Segui il perimetro** costeggia invece il bordo della zona — più lungo, ma resta lungo il confine. *(Novità della v1.48.1.)* |
-| **Ignora erbacce e alberelli negli spostamenti** | L'interruttore dell'app ufficiale *(v2.12.0)*: con l'evitamento ostacoli Smart attivo, **On** lascia che il robot passi sopra erbacce e alberelli sottili invece di aggirarli; **Off** li tratta come ostacoli. Memorizzato sul robot; mostrato solo quando l'evitamento ostacoli è Smart. |
+| **Ignora erbacce e alberelli negli spostamenti** | L'interruttore dell'app ufficiale *(v2.12.0)*: con l'evitamento ostacoli Smart attivo, **On** lascia che il robot passi sopra erbacce e alberelli mentre si sposta con le lame spente (verso un'altra zona o di ritorno alla base) invece di aggirarli; **Off** li aggira. Memorizzato sul robot; utilizzabile solo quando l'evitamento ostacoli è Smart, e il robot deve essere fermo per cambiarlo. |
 
-Tutte e tre sono memorizzate **sul robot**, quindi valgono anche per i tagli programmati e per quelli avviati
+Tutte e quattro sono memorizzate **sul robot**, quindi valgono anche per i tagli programmati e per quelli avviati
 dall'app ufficiale. Quando ne cambi una, il Toolkit la rilegge dal robot e la segnala come
 salvata solo quando il robot la conferma.
 
@@ -322,48 +321,24 @@ della mappa, dove puoi vedere e selezionare le zone.
 
 👉 **[Mappe di calore RTK e collegamento](RTK-and-Link-Heat-Maps-it)**
 
-## 🔑 Password della dashboard
+## 🔑 Password della dashboard — non in Impostazioni
 
 La password che protegge la pagina web stessa — separata dal tuo account Lymow. È ciò che
 impedisce a chiunque altro sulla tua rete (o su internet, se hai attivato il collegamento remoto) di
 guidare il tuo robot. Scegline una robusta.
 
-## 🔔 Aggiornamenti ✅
+In Impostazioni non c'è nessun controllo per la password. La imposti nella prima schermata del Toolkit (**Crea una password dell'app**, almeno 4 caratteri). Per cambiarla, usa **Password dimenticata?** nella schermata di sblocco: cancella
+la password così puoi impostarne una nuova e, per sicurezza, disconnette anche il Toolkit dal tuo account Lymow,
+quindi dopo dovrai accedere di nuovo a Lymow — finché non lo fai, i tagli programmati e le protezioni di sicurezza si fermano. Le tue
+mappe, i backup e le impostazioni vengono conservati. Vedi **[Primo avvio e accesso](First-Run-and-Sign-In-it)**.
 
-Novità della **v1.44.0**. Ti dice quando esce una nuova versione e, su Windows, macOS e Linux, può
-installarla per te.
+Un secondo blocco per la stessa schermata, l'**Autenticazione a due fattori**, si trova nella sezione **Sicurezza** — vedi
+**[Autenticazione a due fattori](Two-Factor-Authentication-it)**.
 
-| Controllo | Cosa fa |
-|---|---|
-| **Cerca aggiornamenti** | Controlla adesso invece di aspettare il prossimo controllo programmato |
-| **Ogni quanto** | Ore, giorni, ogni settimana, ogni mese — oppure mai |
-| **Installa aggiornamenti automaticamente** | Disattivato per impostazione predefinita. Installa all'ora che imposti qui sotto |
-| **Installa alle** | Ora del giorno per le installazioni automatiche — scegline una in cui il robot è normalmente sulla base |
-| **Versione a cui tornare** | Torna a una versione precedente (solo v1.44.0 e successive) |
+## 🔔 Aggiornamenti — una scheda a sé
 
-**Non installa mai mentre un robot sta lavorando** — se **anche un solo** robot dell'account sta tagliando, è in pausa,
-sta rientrando o tornando alla base, l'aggiornamento aspetta che siano tutti alla base o inattivi invece di saltare il giorno
-(ogni robot dalla v2.8.1, non solo quello sullo schermo).
-
-**La v2.8.1 attiva gli aggiornamenti automatici una volta per ogni installazione** (all'ora impostata qui, quando tutti i robot
-sono inattivi), con un avviso; se li disattivi qui, restano disattivati. Su Linux e macOS un aggiornamento installa i pacchetti
-della nuova versione prima di sostituire qualsiasi file.
-
-**Installa alle** segue la sezione **Fuso orario** qui sopra, non
-l'orologio della macchina che lo ospita — un NAS o un server è molto spesso impostato su UTC. Corretto nella v1.45.0.
-
-Su **Docker** e **Home Assistant** il Toolkit non può sostituire se stesso, quindi lì i suoi controlli dell'installazione
-automatica sono nascosti: Docker si aggiorna con `docker compose pull` (la scheda Aggiornamenti ha le istruzioni passo passo
-**Attiva gli aggiornamenti automatici** con Watchtower, v2.8.1), e su Home Assistant il Toolkit
-attiva **Aggiornamento automatico** e **Watchdog** di Home Assistant stesso per l'add-on (v2.8.1) e mostra qui entrambi
-gli interruttori.
-
-Vengono proposte solo le versioni ufficiali; le build di prova non vengono mai annunciate. Il controllo chiede alla pagina pubblica
-delle release di GitHub qual è la versione più recente — nulla su di te o sul tuo robot viene inviato, e puoi
-disattivarlo del tutto.
-
-Docker e Home Assistant mostrano l'avviso ma si aggiornano a modo loro — vedi
-**[Aggiornamento](Updating-it)**.
+Aggiornamenti non è una sezione di Impostazioni: dalla **v2.7.1** è una scheda a sé, **Aggiornamenti**, dopo Impostazioni. Il controllo degli
+aggiornamenti, le installazioni automatiche, l'orario di installazione e **Versione a cui tornare** sono tutti lì — vedi **[Aggiornamento](Updating-it)**.
 
 ## Non trovi un'impostazione?
 
@@ -375,5 +350,5 @@ Alcune cose si trovano dove le usi, non nelle Impostazioni:
 | Velocità delle lame per zona, limiti RTK per zona | Impostazioni delle sovrapposizioni della mappa — **[Mappe di calore RTK](RTK-and-Link-Heat-Maps-it)** |
 | Colore della colorazione delle aree tagliate e cancellazione | La riga delle sovrapposizioni sulla mappa — **[Panoramica](Overview-Tab-it)** |
 | Scelta Wi-Fi/4G della telecamera | **[Scheda Controllo remoto](Remote-Tab-it)** |
-| Livelli di segnale della fotocamera — livello di riconnessione, 4G minimo, quando Auto esce e torna | Sezione **Fotocamera** qui sopra |
+| Livelli di segnale della telecamera — livello di riconnessione, 4G minimo, quando Auto esce e torna | Sezione **Telecamera** qui sopra |
 | Programmazioni | **[Calendario](Calendar-and-Scheduling-it)** |

@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Install-Home-Assistant) · [🇳🇱 Nederlands](Install-Home-Assistant-nl) · [🇩🇪 Deutsch](Install-Home-Assistant-de) · [🇫🇷 Français](Install-Home-Assistant-fr) · [🇪🇸 Español](Install-Home-Assistant-es) · [🇩🇰 Dansk](Install-Home-Assistant-da) · [🇫🇮 Suomi](Install-Home-Assistant-fi) · [🇸🇪 Svenska](Install-Home-Assistant-sv) · [🇨🇿 Čeština](Install-Home-Assistant-cs) · [🇸🇰 Slovenčina](Install-Home-Assistant-sk) · **🇭🇺 Magyar** · [🇪🇪 Eesti](Install-Home-Assistant-et) · [🇱🇻 Latviešu](Install-Home-Assistant-lv) · [🇱🇹 Lietuvių](Install-Home-Assistant-lt) · [🇮🇹 Italiano](Install-Home-Assistant-it) · [🇵🇹 Português](Install-Home-Assistant-pt)
+🌐 [🇬🇧 English](Install-Home-Assistant) · [🇳🇱 Nederlands](Install-Home-Assistant-nl) · [🇩🇪 Deutsch](Install-Home-Assistant-de) · [🇫🇷 Français](Install-Home-Assistant-fr) · [🇪🇸 Español](Install-Home-Assistant-es) · [🇩🇰 Dansk](Install-Home-Assistant-da) · [🇫🇮 Suomi](Install-Home-Assistant-fi) · [🇸🇪 Svenska](Install-Home-Assistant-sv) · [🇨🇿 Čeština](Install-Home-Assistant-cs) · [🇸🇰 Slovenčina](Install-Home-Assistant-sk) · **🇭🇺 Magyar** · [🇪🇪 Eesti](Install-Home-Assistant-et) · [🇱🇻 Latviešu](Install-Home-Assistant-lv) · [🇱🇹 Lietuvių](Install-Home-Assistant-lt) · [🇮🇹 Italiano](Install-Home-Assistant-it) · [🇵🇹 Português](Install-Home-Assistant-pt) · [🇨🇳 简体中文](Install-Home-Assistant-zh) · [🇵🇱 Polski](Install-Home-Assistant-pl) · [🇭🇷 Hrvatski](Install-Home-Assistant-hr) · [🇸🇮 Slovenščina](Install-Home-Assistant-sl) · [🇳🇴 Norsk bokmål](Install-Home-Assistant-nb) · [🇲🇾 Bahasa Melayu](Install-Home-Assistant-ms) · [🇮🇳 தமிழ்](Install-Home-Assistant-ta)
 
 # A Home Assistant-alkalmazás (bővítmény) telepítése
 
@@ -41,7 +41,7 @@ Assistant átrendezi a dolgokat, ahogyan az a 2026.2-ben történt. Ezután foly
 Keresse meg a **Lymow Toolkit** elemet a bolt listájában – frissítse az oldalt, ha nem jelenik meg azonnal –,
 és kattintson az **Install** gombra.
 
-Az alkalmazás **készre csomagolva töltődik le a gépedre** (a v2.1.7-től már nem az eszközön épül), így az első
+Az alkalmazás **készre csomagolva töltődik le a gépére** (a v2.1.7-től már nem az eszközön épül), így az első
 telepítés jó kapcsolattal egy-két percet vesz igénybe. A Home Assistant minden frissítéskor eltávolítja az előző
 verzió képfájlját. Támogatott architektúrák: `amd64`, `aarch64`, `armv7`.
 
@@ -62,8 +62,8 @@ a Google- vagy Apple-fiókba, és magától befejeződik. Nincs másolás/beille
 > ebből a böngészőből.
 
 > **Első beállítás a v1.50.0-ra frissítés után** (ez a kiadás hozta az oldalsáv-panelt): ha a
-> panel vagy a fűnyíró entitásai közvetlenül a frissítés után rosszul néznek ki, nyissa meg a Toolkit **Home
-> Assistant** beállítását, válassza az **Adatok törlése** lehetőséget, majd ismét a **Home Assistant beállítása** gombot – és **ha kell, ismételje meg
+> panel vagy a fűnyíró entitásai közvetlenül a frissítés után rosszul néznek ki, nyissa meg a **Beállítások → Home
+> Assistant → Home Assistant és automatizálások** részt, kapcsolja ki a **Home Assistant és automatizálások engedélyezése** kapcsolót úgy, hogy **a fűnyíró-eszközök és entitásaik** és **a műszerfalak és a Lawn terület** be legyen jelölve, majd kapcsolja be újra – és **ha kell, ismételje meg
 > néhányszor**, amíg tisztán fel nem áll. Ez egyszeri beállás az ingress-
 > változás után, nem a fűnyíró hibája.
 
@@ -129,12 +129,12 @@ szeretné szüntetni: **⋮ → Repositories** → távolítsa el az URL-t.
 - **A Toolkit nem jelenik meg a boltban** → frissítse az oldalt, majd töltse újra a böngészőt. Ellenőrizze, hogy
   a tároló URL-je pontosan a fentiek szerint lett-e hozzáadva.
 - **A telepítés vagy a frissítés letöltés közben megszakad** → általában lassú vagy megszakadt kapcsolat az oka.
-  Próbáld újra, és a tényleges hibát az alkalmazás naplójában találod.
+  Próbálja újra; a tényleges hibát az alkalmazás naplójában találja.
 - **A Frissítések keresése nem mutat semmit, és a Home Assistant saját Tárhely vagy Naplók oldala nem nyílik meg**
   → valószínűleg megtelt a Home Assistant lemeze: 2 GB szabad hely alatt a Home Assistant elutasítja a bővítmények
-  frissítését. Nyisd meg a Toolkitet, és nézd meg a **Speciális adatok → A Toolkit számítógépe** részt, amely az adott
-  lemez szabad helyét mutatja. A v2.1.7 előtti verziók frissítésenként egy képfájlt hagytak hátra; szabadítsd fel őket
-  egyszer a Home Assistant konzoljából (`login`, majd `docker image prune -a -f`), aztán indítsd újra a Home Assistantot.
+  frissítését. Nyissa meg a Toolkitet, és nézze meg a **Részletes adatok → A Toolkit számítógépe** részt, amely az adott
+  lemez szabad helyét mutatja. A v2.1.7 előtti verziók frissítésenként egy képfájlt hagytak hátra; szabadítsa fel őket
+  egyszer a Home Assistant konzoljából (`login`, majd `docker image prune -a -f`), aztán indítsa újra a Home Assistantot.
 - **A webes felület nem nyílik meg** → győződjön meg róla, hogy az alkalmazás **Started** állapotú, majd nézze meg
   a **Log** lapját.
 

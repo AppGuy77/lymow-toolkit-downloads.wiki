@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Advanced-Data-Tab) · **🇳🇱 Nederlands** · [🇩🇪 Deutsch](Advanced-Data-Tab-de) · [🇫🇷 Français](Advanced-Data-Tab-fr) · [🇪🇸 Español](Advanced-Data-Tab-es) · [🇩🇰 Dansk](Advanced-Data-Tab-da) · [🇫🇮 Suomi](Advanced-Data-Tab-fi) · [🇸🇪 Svenska](Advanced-Data-Tab-sv) · [🇨🇿 Čeština](Advanced-Data-Tab-cs) · [🇸🇰 Slovenčina](Advanced-Data-Tab-sk) · [🇭🇺 Magyar](Advanced-Data-Tab-hu) · [🇪🇪 Eesti](Advanced-Data-Tab-et) · [🇱🇻 Latviešu](Advanced-Data-Tab-lv) · [🇱🇹 Lietuvių](Advanced-Data-Tab-lt) · [🇮🇹 Italiano](Advanced-Data-Tab-it) · [🇵🇹 Português](Advanced-Data-Tab-pt)
+🌐 [🇬🇧 English](Advanced-Data-Tab) · **🇳🇱 Nederlands** · [🇩🇪 Deutsch](Advanced-Data-Tab-de) · [🇫🇷 Français](Advanced-Data-Tab-fr) · [🇪🇸 Español](Advanced-Data-Tab-es) · [🇩🇰 Dansk](Advanced-Data-Tab-da) · [🇫🇮 Suomi](Advanced-Data-Tab-fi) · [🇸🇪 Svenska](Advanced-Data-Tab-sv) · [🇨🇿 Čeština](Advanced-Data-Tab-cs) · [🇸🇰 Slovenčina](Advanced-Data-Tab-sk) · [🇭🇺 Magyar](Advanced-Data-Tab-hu) · [🇪🇪 Eesti](Advanced-Data-Tab-et) · [🇱🇻 Latviešu](Advanced-Data-Tab-lv) · [🇱🇹 Lietuvių](Advanced-Data-Tab-lt) · [🇮🇹 Italiano](Advanced-Data-Tab-it) · [🇵🇹 Português](Advanced-Data-Tab-pt) · [🇨🇳 简体中文](Advanced-Data-Tab-zh) · [🇵🇱 Polski](Advanced-Data-Tab-pl) · [🇭🇷 Hrvatski](Advanced-Data-Tab-hr) · [🇸🇮 Slovenščina](Advanced-Data-Tab-sl) · [🇳🇴 Norsk bokmål](Advanced-Data-Tab-nb) · [🇲🇾 Bahasa Melayu](Advanced-Data-Tab-ms) · [🇮🇳 தமிழ்](Advanced-Data-Tab-ta)
 
 # 📜 Tabblad Geavanceerde gegevens
 
@@ -14,7 +14,7 @@ Je voltooide maaibeurten en de lopende totalen: gemaaide oppervlakte, bestede ti
 
 ## Live diagnose 🧰
 
-- **Motor en mes** — aandrijf- en mesproblemen die de maaier meldt, in gewone taal:
+- **Status motor & messen** — aandrijf- en mesproblemen die de maaier meldt, in gewone taal:
   oververhitting, blokkering/weerstand, overstroom, vastgelopen, optillen/kanteling. Motortemperatuur en stroomverbruik
   staan hier ook; een hoge stroom betekent dat de motor tegen iets vecht.
 - **Toolkit-computer** — vrije ruimte op de schijf waarop de gegevens van de Toolkit staan, live. Wordt rood onder
@@ -25,7 +25,7 @@ Je voltooide maaibeurten en de lopende totalen: gemaaide oppervlakte, bestede ti
 - **RTK / GPS** — fixkwaliteit (Geen fix / Float / RTK fixed) als oordeel van de Toolkit uit de positioneringsvlag van de maaier en de verse eigen meting van de RTK-ontvanger (een notitie zegt welke besliste als ze verschillen), horizontale precisie in meters, gevolgde satellieten per band, signaal-ruisverhouding en de ouderdom van de correctiegegevens van het basisstation (lager is verser en beter).
 - **Netwerk / mobiel** — welke verbinding de maaier gebruikt, Wi-Fi-naam en signaal, LTE-signaal,
   simstatus.
-- **„Alles”** — elke waarde die de maaier stuurt, onbewerkt. Handig als iemand je vraagt iets
+- **Alles (alle gedecodeerde velden)** — elke waarde die de maaier stuurt, onbewerkt. Handig als iemand je vraagt iets
   specifieks te controleren.
 
 Beweeg over de **?** naast een waarde voor een uitleg in gewone taal van wat die betekent.
@@ -113,8 +113,7 @@ Een geschiedenis met datum en tijd van alles wat ertoe deed:
   hem veroorzaakten.
 - Elke **fout en waarschuwing die de maaier meldt, vertaald naar gewone taal** — „Mes: te hoge stroom”,
   „Maaier zit vast”, „Zwak RTK-signaal”, enzovoort.
-- **Verbindingsgebeurtenissen** — wegvallende verbindingen, herverbindingen en accountconflicten („een andere app
-  gebruikt dit account”).
+- **Verbindingsgebeurtenissen** — wegvallende verbindingen, herverbindingen en accountconflicten („Een andere app gebruikt de verbinding van dit Lymow-account”).
 - **Wijzigingen van het RTK-basisstation**, met de laatste 4 tekens van elk serienummer en wie het wisselde.
 - *(v2.8.1)* **📤 Naar de maaier gestuurd** — elke opdracht die de Toolkit stuurt, met erbij wat hem verstuurde, zodat „niet
   door de Toolkit aangestuurd” aan de hand van de lijst kan worden gecontroleerd. Elke verandering in wat de maaier doet, wordt nu
@@ -122,7 +121,7 @@ Een geschiedenis met datum en tijd van alles wat ertoe deed:
   het tabblad Afstandsbediening wordt aan de Toolkit toegeschreven, een maaibeurt die het eigen schema van de maaier heeft gestart, wordt
   elke keer zo genoemd, en een start die de maaier pas even later meldt, krijgt een aanvullende regel.
 - *(v2.8.1)* **Eigen berichten van Lymow** (📲 „Het maaien is begonnen…”), regels **Waarschuwingen & fouten opgeslagen** en
-  **Maaibeurten annuleren die de Toolkit niet heeft gestart: aan/uit**, en regels **😴 Verbinding verbroken / ⏰ Opnieuw verbonden** met de reden.
+  **Maaibeurten annuleren die de Toolkit niet heeft gestart: aan/uit**, en regels **😴 Verbinding met de cloud verbroken tot die nodig is / ⏰ Opnieuw verbonden met de cloud** met de reden.
 
 Elke regel toont zowel de **datum** als de tijd.
 
@@ -150,7 +149,7 @@ Om LoRa-radio- of GPS-navigatieproblemen op te sporen.
   vroeger liet het logboek zien hoe vaak *de Toolkit* vroeg in plaats van hoe vaak *je maaier*
   rapporteerde, zodat een snel rapporterende maaier er precies zo uitzag als een trage. **Het gebruikt
   merkbaar meer data zolang het aanstaat — zet het uit als je klaar bent met vastleggen.**
-- Sorteer het, filter op GPS of LoRa, **📋 kopieer** het, of **exporteer naar CSV of TXT** — de download volgt
+- Sorteer het, filter op GNSS of LoRa, **📋 kopieer** het, of **exporteer naar CSV of TXT** — de download volgt
   het tabblad waar je op staat.
 - Elke regel begint met **Maaier** — welke machine hem heeft geproduceerd, zodat logboeken van meerdere machines herkenbaar
   blijven — gevolgd door **Status**: wat die maaier op dat moment deed (Aan het maaien, Gepauzeerd,

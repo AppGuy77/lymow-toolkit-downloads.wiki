@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Advanced-Data-Tab) · [🇳🇱 Nederlands](Advanced-Data-Tab-nl) · [🇩🇪 Deutsch](Advanced-Data-Tab-de) · [🇫🇷 Français](Advanced-Data-Tab-fr) · [🇪🇸 Español](Advanced-Data-Tab-es) · [🇩🇰 Dansk](Advanced-Data-Tab-da) · [🇫🇮 Suomi](Advanced-Data-Tab-fi) · [🇸🇪 Svenska](Advanced-Data-Tab-sv) · [🇨🇿 Čeština](Advanced-Data-Tab-cs) · [🇸🇰 Slovenčina](Advanced-Data-Tab-sk) · [🇭🇺 Magyar](Advanced-Data-Tab-hu) · [🇪🇪 Eesti](Advanced-Data-Tab-et) · [🇱🇻 Latviešu](Advanced-Data-Tab-lv) · **🇱🇹 Lietuvių** · [🇮🇹 Italiano](Advanced-Data-Tab-it) · [🇵🇹 Português](Advanced-Data-Tab-pt)
+🌐 [🇬🇧 English](Advanced-Data-Tab) · [🇳🇱 Nederlands](Advanced-Data-Tab-nl) · [🇩🇪 Deutsch](Advanced-Data-Tab-de) · [🇫🇷 Français](Advanced-Data-Tab-fr) · [🇪🇸 Español](Advanced-Data-Tab-es) · [🇩🇰 Dansk](Advanced-Data-Tab-da) · [🇫🇮 Suomi](Advanced-Data-Tab-fi) · [🇸🇪 Svenska](Advanced-Data-Tab-sv) · [🇨🇿 Čeština](Advanced-Data-Tab-cs) · [🇸🇰 Slovenčina](Advanced-Data-Tab-sk) · [🇭🇺 Magyar](Advanced-Data-Tab-hu) · [🇪🇪 Eesti](Advanced-Data-Tab-et) · [🇱🇻 Latviešu](Advanced-Data-Tab-lv) · **🇱🇹 Lietuvių** · [🇮🇹 Italiano](Advanced-Data-Tab-it) · [🇵🇹 Português](Advanced-Data-Tab-pt) · [🇨🇳 简体中文](Advanced-Data-Tab-zh) · [🇵🇱 Polski](Advanced-Data-Tab-pl) · [🇭🇷 Hrvatski](Advanced-Data-Tab-hr) · [🇸🇮 Slovenščina](Advanced-Data-Tab-sl) · [🇳🇴 Norsk bokmål](Advanced-Data-Tab-nb) · [🇲🇾 Bahasa Melayu](Advanced-Data-Tab-ms) · [🇮🇳 தமிழ்](Advanced-Data-Tab-ta)
 
 # 📜 Išplėstinių duomenų skirtukas
 
@@ -14,7 +14,7 @@ Jūsų užbaigti pjovimai ir bendros sumos: nupjautas plotas, sugaištas laikas,
 
 ## Tiesioginė diagnostika 🧰
 
-- **Variklis ir peiliai** — važiavimo ir peilių problemos, kurias praneša vejapjovė, aiškia kalba:
+- **Variklio ir peilių būsena** — važiavimo ir peilių problemos, kurias praneša vejapjovė, aiškia kalba:
   perkaitimas, užsikimšimas / pasipriešinimas, viršsrovis, įstrigimas, pakėlimas / pasvirimas. Čia
   taip pat rodoma variklio temperatūra ir suvartojama srovė; didelė srovė reiškia, kad variklis su
   kažkuo kovoja.
@@ -26,7 +26,7 @@ Jūsų užbaigti pjovimai ir bendros sumos: nupjautas plotas, sugaištas laikas,
 - **RTK / GPS** — fiksacijos kokybė (Nėra pozicijos / Float / RTK fiksuota) kaip Toolkit sprendimas pagal vejapjovės pozicionavimo žymę ir paties RTK imtuvo šviežią rodmenį (pastaba nurodo, kuris nusprendė, kai jie nesutampa), horizontalus tikslumas metrais, sekami palydovai pagal juostas, signalo ir triukšmo santykis bei bazės korekcijos duomenų amžius (mažesnis — šviežesnis ir geresnis).
 - **Tinklas / mobilusis ryšys** — kokiu ryšiu naudojasi vejapjovė, WiFi pavadinimas ir signalas,
   LTE signalas, SIM būsena.
-- **„Viskas“** — kiekviena vejapjovės siunčiama vertė, neapdorota. Naudinga, kai kas nors paprašo
+- **Viskas (visi dekoduoti laukai)** — kiekviena vejapjovės siunčiama vertė, neapdorota. Naudinga, kai kas nors paprašo
   patikrinti ką nors konkretaus.
 
 Užveskite pelę ant **?** šalia bet kurios vertės ir aiškia kalba pamatysite, ką ji reiškia.
@@ -116,8 +116,7 @@ Datomis pažymėta istorija visko, kas buvo svarbu:
   kurie tai sukėlė.
 - Kiekviena **klaida ir įspėjimas, kurį praneša vejapjovė, išversti į aiškią kalbą** — „Peilių
   viršsrovis“, „Vejapjovė įstrigo“, „Silpnas RTK signalas“ ir taip toliau.
-- **Ryšio įvykiai** — ryšio nutrūkimai, prisijungimai iš naujo ir paskyros konfliktai („kita programėlė
-  naudoja šią paskyrą“).
+- **Ryšio įvykiai** — ryšio nutrūkimai, prisijungimai iš naujo ir paskyros konfliktai („Kita programėlė naudoja šios Lymow paskyros ryšį“).
 - **RTK bazės pakeitimai** su paskutiniais 4 kiekvieno serijos numerio simboliais ir nurodymu, kas bazę perjungė.
 - *(v2.8.1)* **📤 Išsiųsta vejapjovei** — kiekviena Toolkit siunčiama komanda ir kas ją išsiuntė, kad „ne pagal Toolkit
   komandą“ būtų galima patikrinti pagal šį sąrašą. Kiekvienas vejapjovės veiklos pasikeitimas dabar įrašomas
@@ -125,7 +124,7 @@ Datomis pažymėta istorija visko, kas buvo svarbu:
   valdymas“ priskiriamas Toolkit, pjovimas, kurį pradėjo pačios vejapjovės tvarkaraštis, kaskart taip ir įvardijamas, o
   pradžiai, apie kurią vejapjovė praneša šiek tiek vėliau, įrašoma papildoma eilutė.
 - *(v2.8.1)* **Pačios Lymow žinutės** (📲 „Pjovimas prasidėjo…“), eilutės **Įspėjimai ir klaidos: išsaugota** ir **Atšaukti
-  ne Toolkit pradėtus pjovimus: įjungta / išjungta**, taip pat eilutės **😴 Atsijungta / ⏰ Vėl prisijungta** su priežastimi.
+  ne Toolkit pradėtus pjovimus: įjungta / išjungta**, taip pat eilutės **😴 Atsijungta nuo debesies, kol jo prireiks / ⏰ Vėl prisijungta prie debesies** su priežastimi.
 
 Kiekvienoje eilutėje yra ne tik laikas, bet ir **data**.
 
@@ -153,7 +152,7 @@ Skirti LoRa radijo ar GPS navigacijos problemoms surasti.
   rodė, kaip dažnai klausia *Toolkit*, o ne kaip dažnai praneša *jūsų vejapjovė*, todėl greitai pranešanti
   vejapjovė atrodydavo identiškai lėtai pranešančiai. **Kol įjungta, ji sunaudoja pastebimai daugiau
   duomenų — išjunkite ją, kai baigsite fiksuoti.**
-- Rūšiuokite, filtruokite pagal GPS ar LoRa, **📋 kopijuokite** arba **eksportuokite į CSV ar TXT** —
+- Rūšiuokite, filtruokite pagal GNSS ar LoRa, **📋 kopijuokite** arba **eksportuokite į CSV ar TXT** —
   atsisiuntimas atitiks tą kortelę, kurioje esate.
 - Kiekviena eilutė prasideda **Vejapjovė** — kuri mašina ją sukūrė, kad kelių mašinų žurnalai išliktų
   atpažįstami — po to eina **Būsena**: ką ta vejapjovė tuo momentu darė (Pjauna, Pristabdyta, Grįžta į
@@ -161,7 +160,7 @@ Skirti LoRa radijo ar GPS navigacijos problemoms surasti.
   eilutės daliai. Silpna pozicija, kai vejapjovė stovi ant stotelės po palėpės kraštu, yra normalu; tie
   patys skaičiai **pjaunant** yra gedimas, kurio ieškote. Abu stulpeliai taip pat yra CSV ir TXT
   atsisiuntimuose, o būsena užrašyta žodžiais.
-- Tada mėginio laikas ir rodmenys: fiksacijos kokybė kaip pačios vejapjovės žymė (**Poz. kokybė**) ir kaip Toolkit sprendimas (**Fiksacija** — žymė, pakelta šviežiu RTK imtuvo rodmeniu; reikšmė, kurią vertina tikslumo apsauga) greta, tikslumas, korekcijų amžius, LoRa pralaidumas kiekvienam kanalui, bazės būsena ir klaidų dažnis, **iš viso palydovų ir skaičius pagal juostas (L1/L2/L5)**, **signalo ir triukšmo santykis pagal juostas**, **radijo trukdžiai (CW)** ir **imtuvo stiprinimas (PAG)** kiekvienam kanalui bei pozicija.
+- Tada mėginio laikas ir rodmenys: fiksacijos kokybė kaip pačios vejapjovės žymė (**Poz. kokybė**) ir kaip Toolkit sprendimas (**Pozicija** — žymė, pakelta šviežiu RTK imtuvo rodmeniu; reikšmė, kurią vertina tikslumo apsauga) greta, tikslumas, korekcijų amžius, LoRa pralaidumas kiekvienam kanalui, bazės būsena ir klaidų dažnis, **iš viso palydovų ir skaičius pagal juostas (L1/L2/L5)**, **signalo ir triukšmo santykis pagal juostas**, **radijo trukdžiai (CW)** ir **imtuvo stiprinimas (PAG)** kiekvienam kanalui bei pozicija.
 - Žurnalai, kuriuos įrašėte **iki v1.41.1**, taip pat rodo abu stulpelius — būsena visada buvo įrašoma, tik
   nebuvo rodoma. Nieko nereikia įrašyti iš naujo.
 

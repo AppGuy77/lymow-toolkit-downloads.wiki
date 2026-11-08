@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Settings-Tab) · [🇳🇱 Nederlands](Settings-Tab-nl) · [🇩🇪 Deutsch](Settings-Tab-de) · [🇫🇷 Français](Settings-Tab-fr) · [🇪🇸 Español](Settings-Tab-es) · [🇩🇰 Dansk](Settings-Tab-da) · [🇫🇮 Suomi](Settings-Tab-fi) · [🇸🇪 Svenska](Settings-Tab-sv) · [🇨🇿 Čeština](Settings-Tab-cs) · **🇸🇰 Slovenčina** · [🇭🇺 Magyar](Settings-Tab-hu) · [🇪🇪 Eesti](Settings-Tab-et) · [🇱🇻 Latviešu](Settings-Tab-lv) · [🇱🇹 Lietuvių](Settings-Tab-lt) · [🇮🇹 Italiano](Settings-Tab-it) · [🇵🇹 Português](Settings-Tab-pt)
+🌐 [🇬🇧 English](Settings-Tab) · [🇳🇱 Nederlands](Settings-Tab-nl) · [🇩🇪 Deutsch](Settings-Tab-de) · [🇫🇷 Français](Settings-Tab-fr) · [🇪🇸 Español](Settings-Tab-es) · [🇩🇰 Dansk](Settings-Tab-da) · [🇫🇮 Suomi](Settings-Tab-fi) · [🇸🇪 Svenska](Settings-Tab-sv) · [🇨🇿 Čeština](Settings-Tab-cs) · **🇸🇰 Slovenčina** · [🇭🇺 Magyar](Settings-Tab-hu) · [🇪🇪 Eesti](Settings-Tab-et) · [🇱🇻 Latviešu](Settings-Tab-lv) · [🇱🇹 Lietuvių](Settings-Tab-lt) · [🇮🇹 Italiano](Settings-Tab-it) · [🇵🇹 Português](Settings-Tab-pt) · [🇨🇳 简体中文](Settings-Tab-zh) · [🇵🇱 Polski](Settings-Tab-pl) · [🇭🇷 Hrvatski](Settings-Tab-hr) · [🇸🇮 Slovenščina](Settings-Tab-sl) · [🇳🇴 Norsk bokmål](Settings-Tab-nb) · [🇲🇾 Bahasa Melayu](Settings-Tab-ms) · [🇮🇳 தமிழ்](Settings-Tab-ta)
 
 # ⚙️ Karta Nastavenia
 
@@ -25,7 +25,7 @@ Zaškrtnite, čo sa prenesie:
 |---|---|
 | **Nastavenia zón a kosenia** | limity presnosti pre jednotlivé zóny, režimy ochrany spojenia a nastavenia kosenia (výška, rýchlosť kosenia, nôž, vzor, rozostup, obvod) plus vaše globálne nastavenia kosenia |
 | **Bezpečnosť, ochrany, pásma teplotných máp a čerstvosť** | celý panel Upozornenia a chyby (vrátane rušenia kosení, ktoré Toolkit nespustil) plus prahy pásiem teplotných máp a prahy dní čerstvosti — neaktívne (sivé), kým je zapnuté **Rovnaké nastavenia pre všetky kosačky**, pretože všetky kosačky už majú rovnaké |
-| **Nastavenia prejazdu prechodmi** | režim prekážok, výška mechanizmu v prechode, zdvihnutie kolesa |
+| **Nastavenia jazdy prechodmi** | režim prekážok, výška mechanizmu v prechode, zdvihnutie kolesa |
 | **Zarovnanie satelitnej snímky** | posun snímky, ktorý ste pretiahli na miesto |
 
 **Zobraziť, čo sa skopíruje** ukáže plán skôr, než ho potvrdíte. Do žiadnej kosačky sa nič neodošle — kosačka,
@@ -78,10 +78,10 @@ tohto Toolkitu: iná inštalácia (doplnok Home Assistant, iný počítač) má 
 👉 Úplné podrobnosti, každá možnosť a čo zámerne neurobí:
 **[Bezpečnostné ochrany a automatické obnovenie](Safety-Guards-and-Auto-Recovery-sk)**
 
-## 💾 Mapy — záloha a obnovenie ✅
+## 💾 Mapy — zálohovanie a obnovenie ✅
 
 Zálohujte si aktuálnu mapu, **pomenujte** svoje zálohy, **obnovte** uloženú mapu a **skopírujte mapu
-medzi dvoma kosačkami**, ktoré zdieľajú tú istú základňovú stanicu RTK. Zálohy sú body obnovy v cloude,
+medzi dvoma kosačkami**, ktoré zdieľajú tú istú základňovú stanicu RTK (zobrazte zálohy druhej kosačky a jednu obnovte). Zálohy sú body obnovy v cloude,
 takže ich môžete obnoviť na tú istú kosačku alebo na inú, ktorú vlastníte.
 
 👉 **[Mapy, zóny a zálohy](Maps-Zones-and-Backups-sk)**
@@ -92,7 +92,7 @@ Presuňte Toolkit na iný počítač alebo platformu (Windows, Mac, Linux, Docke
 toho, aby ste ho museli znova nastavovať.
 
 - **Stiahnuť nastavenia** uloží jeden súbor so všetkými nastaveniami, ktoré ste urobili — predvoľby, Upozornenia a chyby, plány,
-  nastavenia kosenia pre jednotlivé zóny, posun uhla kosenia, nastavenia prejazdov, lokality, názvy základní RTK, zarovnanie
+  nastavenia kosenia pre jednotlivé zóny, posun uhla kosenia, nastavenia prechodov, lokality, názvy základní RTK, zarovnanie
   satelitných snímok a vaše voľby pre Home Assistant — plus to, čo ukazuje mapa: pokosenú plochu, záznam čerstvosti a
   teplotné mapy RTK a spojenia. Vaše prihlásenie, heslá a tokeny v ňom nikdy nie sú.
 - V novom Toolkite sa **prihláste rovnakým spôsobom ako predtým** (e-mail, Google alebo Apple — vaša vzdialená adresa
@@ -125,17 +125,17 @@ Keď živá kamera stratí obraz, znova sa pripojí sama a Auto samo prepína me
 
 ## 🌍 Účet ✅
 
-Prihláste sa z **ktoréhokoľvek regiónu** — USA, Európa, Sydney, Hongkong, Singapur — a v hlavičke je tlačidlo **Odhlásiť sa**:
+Prihláste sa z **ktoréhokoľvek regiónu** — **USA – východ (Ohio) — Amerika**, **Európa (Írsko)**, **Ázia a Tichomorie (Sydney)**, **Ázia a Tichomorie (Hongkong)**, **Ázia a Tichomorie (Singapur)** — a v hlavičke je tlačidlo **Odhlásiť sa**:
 **Odhlásiť sa z tohto zariadenia** na prepnutie regiónu alebo účtu, alebo **Odhlásiť sa zo všetkých zariadení**
 *(v2.8.0)* na ukončenie všetkých relácií vo vašom účte Lymow naraz — oficiálnej aplikácie v každom telefóne, každého
 Toolkitu aj doplnku pre Home Assistant. Všetci sa potom znova prihlásia vaším heslom. Ak sa vaša kosačka v zozname neobjaví, takmer vždy je za tým
-región. Pozri **[Prvé spustenie a prihlásenie](First-Run-and-Sign-In-sk)**.
+región. Pozrite **[Prvé spustenie a prihlásenie](First-Run-and-Sign-In-sk)**.
 
 ## 💡 Svetlá 🧰
 
 Sekcia **Svetlá** (pred v2.7.2 nazývaná *Nočné svetlá*) ovláda dve samostatné svetlá na kosačke: **svetlomet**, s ktorým jazdí v noci, a červené/zelené **indikačné LED** na jej tele.
 
-### 🌙 Jazda v noci
+### 🌙 V noci jazdiť so svetlami
 
 Toto je vlastný **Režim svetlometov** kosačky (to isté nastavenie ako v aplikácii Lymow), nastavovaný odtiaľto.
 Toolkit zapíše okno **do kosačky**, overí, že ho kosačka prijala, a kosačka ho potom
@@ -166,7 +166,7 @@ Zaškrtnite **Zahrnúť indikačné LED**, aby sa LED na tele (nižšie) rozsvie
 
 ### 💡 Indikačné LED *(v2.7.3)*
 
-Červené a zelené **stavové LED na tele kosačky** — to, čo aplikácia Lymow nazýva **Vehicle LED**. Prepínač ich **zapne alebo vypne** a vždy zobrazuje stav, ktorý hlási samotná kosačka, takže zmena tu sa prejaví aj v oficiálnej aplikácii. Vypnuté ich necháva zhasnuté; zapnuté ich rozsvieti. Ak chcete, aby svietili iba počas hodín vášho nočného svetla, použite **Zahrnúť indikačné LED** v sekcii *Jazda v noci* (vyššie). V **Režime flotily** vyberte kosačku vo výbere tejto sekcie — LED každej kosačky sú jej vlastné.
+Červené a zelené **stavové LED na tele kosačky** — to, čo aplikácia Lymow nazýva **Vehicle LED**. Prepínač ich **zapne alebo vypne** a vždy zobrazuje stav, ktorý hlási samotná kosačka, takže zmena tu sa prejaví aj v oficiálnej aplikácii. Vypnuté ich necháva zhasnuté; zapnuté ich rozsvieti. Ak chcete, aby svietili iba počas hodín vášho nočného svetla, použite **Zahrnúť indikačné LED** v sekcii *V noci jazdiť so svetlami* (vyššie). V **Režime flotily** vyberte kosačku vo výbere tejto sekcie — LED každej kosačky sú jej vlastné.
 
 ## 🕐 Časové pásmo 🧰
 
@@ -193,7 +193,7 @@ ihneď. Firmvér kosačky **v2.1.51.2 a novší** si pásmo drží podľa názvu
 starší firmvér si drží pevný posun od UTC, ktorý Toolkit opraví pri každej zmene letného času. Plány vytvorené
 v oficiálnej aplikácii sa v [Kalendári](Calendar-and-Scheduling-sk) zobrazujú v čase, keď ich kosačka skutočne spúšťa.
 
-**Upraviť podľa letného času** — nechajte to **zapnuté** a hodiny sa budú posúvať so sezónami tak,
+**Zohľadniť letný čas** — nechajte to **zapnuté** a hodiny sa budú posúvať so sezónami tak,
 ako to robí váš región, takže 8:00 večer zostane 8:00 večer v lete aj v zime. Vypnite to a Toolkit
 drží celý rok jeden pevný posun od UTC: New York zostane na UTC−05:00 aj v júli.
 Panel zobrazuje posun, na ktorom je práve teraz, a upozorní vás, keď sa pevný posun odchýli o hodinu
@@ -216,9 +216,9 @@ bez ohľadu na to, či je Automatické dobitie a pokračovanie zapnuté alebo vy
 - **Návrat do stanice pri** / **Pokračovať po nabití na** — 5–95 % v krokoch po 5 %; úroveň pokračovania je vždy vyššia ako úroveň návratu.
 - **Hodiny** *(v2.12.0)* — **Pevné časy** = Čas začiatku a Čas konca, ako ich nastavíte. **Slnko a rosa (automaticky)** =
   Toolkit vypočíta hodiny každý deň z polohy kosačky a zapíše ich do kosačky, takže platia aj pri zatvorenom
-  Toolkite. **Spustiť kosenie**: nastavený počet **Minút po východe slnka**, alebo **Keď rosa oschne** podľa
-  predpovede počasia. **Zastaviť kosenie**: **Pri západe slnka** (mínus **Minúty pred západom slnka**), alebo **Keď sa začne tvoriť rosa** podľa
-  predpovede — čo môže byť za suchého večera aj dlho po zotmení. Voľba s predpoveďou vás najprv požiada o súhlas so zdieľaním
+  Toolkite. **Spustiť kosenie**: nastavený počet **Minúty po východe slnka**, alebo **Keď rosa oschne (predpoveď počasia)**.
+  **Zastaviť kosenie**: **Pri západe slnka** (mínus **Minúty pred západom slnka**), alebo **Keď sa začne tvoriť rosa (predpoveď počasia)**
+  — čo môže byť za suchého večera aj dlho po zotmení. Voľba s predpoveďou vás najprv požiada o súhlas so zdieľaním
   **oblasti** vašej kosačky (jej polohy zaokrúhlenej približne na 11 km, nikdy nie presného miesta) s bezplatnou službou predpovede
   počasia Open-Meteo; predpoveď sa vyžiada až po vašom súhlase, každé 3 hodiny a každý deň, a **Zastaviť zdieľanie** to ukončí. Ak
   predpoveď v daný deň nemožno získať, hodiny sa riadia východom slnka + vašimi minútami a západom slnka a stavový riadok to uvedie.
@@ -231,9 +231,9 @@ posiela kosačku po nabití znova von. Ak sa časy v aplikácii Lymow niekedy zo
 
 ## 🌐 Jazyk 🧰
 
-**Zobraziť Toolkit v** jednom zo 17 jazykov: angličtina (US), angličtina (UK), holandčina, nemčina, francúzština,
-španielčina, dánčina, fínčina, švédčina, čeština, slovenčina, maďarčina, estónčina, lotyština, litovčina, taliančina
-a portugalčina. Každá karta, nápoveda, správa aj odkazy na wiki sa riadia týmto výberom a dátumy a časy sa
+**Zobraziť Toolkit v jazyku** — jeden z 24 jazykov: angličtina (US), angličtina (UK), holandčina, nemčina, francúzština,
+španielčina, dánčina, fínčina, švédčina, čeština, slovenčina, maďarčina, estónčina, lotyština, litovčina, taliančina,
+portugalčina, zjednodušená čínština, poľština, chorvátčina, slovinčina, nórčina, malajčina a tamilčina. Každá karta, nápoveda, správa aj odkazy na wiki sa riadia týmto výberom a dátumy a časy sa
 píšu tak, ako ich píše váš jazyk.
 
 Voľba sa **ukladá na server**, takže je štandardom pre celú inštaláciu — každý
@@ -258,11 +258,11 @@ mohli porovnať s oficiálnou aplikáciou.
 | **Kosenie v daždi** | Či bude kosačka kosiť v daždi. Keď je vypnuté a zistí sa dážď, kosačka sa vráti do stanice a dostanete upozornenie — a plán, ktorý sa spustí počas dažďa, kosenie nezačne. |
 | **Parkovacia brzda pri nabíjaní** | Parkovacia brzda pre stanicu: **Zapnuté** zamkne kolesá kosačky, kým sa nabíja, aby sa nemohla rozkotúľať ani byť odtlačená z nabíjacích kontaktov. **Vypnuté** ich ponechá voľné. *(Pred v1.48.1 nazvané „Charging lock“.)* |
 | **Trasa návratu do stanice** | Cesta domov. **Priama trasa** ide rovno naprieč trávnikom; **Po obvode** ide namiesto toho okolo okraja zóny — dlhšie, ale drží sa hranice. *(Nové vo v1.48.1.)* |
-| **Ignorovať burinu a mladé stromčeky počas presunu** | Prepínač z oficiálnej aplikácie *(v2.12.0)*: pri zapnutom inteligentnom vyhýbaní sa prekážkam **Zapnuté** nechá kosačku prechádzať cez burinu a tenké mladé stromčeky namiesto toho, aby ich obchádzala; **Vypnuté** s nimi zaobchádza ako s prekážkami. Uložené v kosačke; zobrazuje sa, iba kým je vyhýbanie sa prekážkam nastavené na Inteligentná. |
+| **Ignorovať burinu a mladé stromčeky počas presunu** | Prepínač z oficiálnej aplikácie *(v2.12.0)*: pri zapnutom inteligentnom vyhýbaní sa prekážkam **Zapnuté** nechá kosačku prechádzať cez burinu a mladé stromčeky, kým sa presúva s vypnutými nožmi (do inej zóny alebo späť do stanice), namiesto toho, aby ich obchádzala; **Vypnuté** ich obchádza. Uložené v kosačke; dá sa použiť, iba kým je vyhýbanie sa prekážkam nastavené na Inteligentná, a na zmenu musí byť kosačka nečinná. |
 
-Všetky tri sú uložené **v kosačke**, takže platia aj pre plánované kosenia a pre kosenia spustené z
-oficiálnej aplikácie. Keď niektoré zmeníte, Toolkit ho z kosačky načíta späť a nahlási ho ako uložený až
-vtedy, keď to kosačka potvrdí.
+Všetky štyri sú uložené **v kosačke**, takže platia aj pre plánované kosenia a kosenia spustené z
+oficiálnej aplikácie. Keď niektoré zmeníte, Toolkit ho z kosačky načíta späť a ako uložené ho
+ohlási až vtedy, keď ho kosačka potvrdí.
 
 > **Opravené vo v1.48.1:** ktorékoľvek z týchto nastavení, ktorého hodnota je „nula“ — **Kosenie v daždi → Vypnuté**,
 > **Parkovacia brzda pri nabíjaní** a **Po obvode** — sa cestou do kosačky zahadzovalo, ktorá si
@@ -321,47 +321,25 @@ kde môžete zóny vidieť a vybrať.
 
 👉 **[Teplotné mapy RTK a spojenia](RTK-and-Link-Heat-Maps-sk)**
 
-## 🔑 Heslo panela
+## 🔑 Heslo panela — nie je v Nastaveniach
 
 Heslo chrániace samotnú webovú stránku — oddelené od vášho účtu Lymow. Je to to, čo
 zabráni komukoľvek inému vo vašej sieti (alebo na internete, ak ste zapli vzdialené spojenie) v
 riadení vašej kosačky. Zvoľte si silné.
 
-## 🔔 Aktualizácie ✅
+V Nastaveniach nie je žiadny ovládací prvok pre heslo. Nastavíte ho na prvej obrazovke Toolkitu (**Vytvoriť heslo
+aplikácie**, aspoň 4 znaky). Ak ho chcete zmeniť, použite **Zabudli ste heslo?** na obrazovke odomknutia: heslo sa vymaže,
+aby ste mohli nastaviť nové, a z bezpečnostných dôvodov sa Toolkit zároveň odhlási z vášho účtu Lymow,
+takže sa potom do Lymow prihlásite znova — kým to neurobíte, plánované kosenia a bezpečnostné ochrany sa zastavia. Vaše
+mapy, zálohy a nastavenia zostanú zachované. Pozrite **[Prvé spustenie a prihlásenie](First-Run-and-Sign-In-sk)**.
 
-Novinka vo **v1.44.0**. Oznámi vám, keď je vonku nová verzia, a na Windows, macOS a Linuxe ju za vás dokáže
-nainštalovať.
+Druhý zámok tej istej obrazovky, **Dvojfaktorové overenie**, je v sekcii **Zabezpečenie** —
+pozrite **[Dvojfaktorové overenie](Two-Factor-Authentication-sk)**.
 
-| Ovládací prvok | Čo robí |
-|---|---|
-| **Skontrolovať aktualizácie** | Pozrieť sa práve teraz namiesto čakania na nasledujúcu naplánovanú kontrolu |
-| **Ako často** | Hodiny, dni, týždenne, mesačne — alebo nikdy |
-| **Inštalovať aktualizácie automaticky** | Predvolene vypnuté. Inštaluje v čase, ktorý nastavíte nižšie |
-| **Inštalovať o** | Čas dňa pre automatické inštalácie — vyberte taký, keď je kosačka zvyčajne zadokovaná |
-| **Verzia na vrátenie** | Vrátiť sa na staršiu verziu (len v1.44.0 a novšie) |
+## 🔔 Aktualizácie — samostatná karta
 
-**Nikdy sa neinštaluje, kým kosačka pracuje** — ak **ktorákoľvek** kosačka na účte kosí, je pozastavená,
-dokuje alebo sa vracia, aktualizácia počká, kým budú všetky zadokované alebo nečinné, namiesto toho, aby vynechala celý deň
-(od v2.8.1 platí pre každú kosačku, nie iba pre tú na obrazovke).
-
-**v2.8.1 raz zapne automatické aktualizácie v každej inštalácii** (v čase nastavenom tu, keď sú všetky kosačky
-nečinné), s oznámením; ak ich tu vypnete, zostanú vypnuté. Na Linuxe a macOS aktualizácia nainštaluje balíky novej
-verzie skôr, než vymení akýkoľvek súbor.
-
-**Inštalovať o** beží podľa vašej sekcie **Časové pásmo** vyššie, nie podľa
-hodín stroja, na ktorom Toolkit beží — NAS alebo server je veľmi často nastavený na UTC. Opravené vo v1.45.0.
-
-Na **Dockeri** a v **Home Assistante** sa Toolkit nedokáže nahradiť sám, takže jeho vlastné ovládacie prvky automatickej
-inštalácie sú tam skryté: Docker sa aktualizuje pomocou `docker compose pull` (karta Aktualizácie má podrobný postup
-**Zapnúť automatické aktualizácie** s Watchtower, v2.8.1) a v Home Assistante Toolkit pre doplnok zapne vlastné
-prepínače Home Assistantu **Automatická aktualizácia** a **Watchdog** (v2.8.1) a oba prepínače tu zobrazuje.
-
-Ponúkajú sa len skutočné vydania; testovacie zostavy sa nikdy neinzerujú. Kontrola sa verejnej stránky vydaní na
-GitHube spýta, aká je najnovšia verzia — nič o vás ani o vašej kosačke sa neodosiela a môžete to
-úplne vypnúť.
-
-Docker a Home Assistant zobrazujú oznámenie, ale aktualizujú sa vlastným spôsobom — pozri
-**[Aktualizácia](Updating-sk)**.
+Aktualizácie nie sú sekciou Nastavení: od **v2.7.1** sú samostatnou kartou **Aktualizácie**, za Nastaveniami. Kontrola
+aktualizácií, automatické inštalácie, čas inštalácie aj **Verzia na vrátenie** sú všetky tam — pozrite **[Aktualizácia](Updating-sk)**.
 
 ## Nenachádzate nejaké nastavenie?
 

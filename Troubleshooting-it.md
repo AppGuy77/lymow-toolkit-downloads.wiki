@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Troubleshooting) · [🇳🇱 Nederlands](Troubleshooting-nl) · [🇩🇪 Deutsch](Troubleshooting-de) · [🇫🇷 Français](Troubleshooting-fr) · [🇪🇸 Español](Troubleshooting-es) · [🇩🇰 Dansk](Troubleshooting-da) · [🇫🇮 Suomi](Troubleshooting-fi) · [🇸🇪 Svenska](Troubleshooting-sv) · [🇨🇿 Čeština](Troubleshooting-cs) · [🇸🇰 Slovenčina](Troubleshooting-sk) · [🇭🇺 Magyar](Troubleshooting-hu) · [🇪🇪 Eesti](Troubleshooting-et) · [🇱🇻 Latviešu](Troubleshooting-lv) · [🇱🇹 Lietuvių](Troubleshooting-lt) · **🇮🇹 Italiano** · [🇵🇹 Português](Troubleshooting-pt)
+🌐 [🇬🇧 English](Troubleshooting) · [🇳🇱 Nederlands](Troubleshooting-nl) · [🇩🇪 Deutsch](Troubleshooting-de) · [🇫🇷 Français](Troubleshooting-fr) · [🇪🇸 Español](Troubleshooting-es) · [🇩🇰 Dansk](Troubleshooting-da) · [🇫🇮 Suomi](Troubleshooting-fi) · [🇸🇪 Svenska](Troubleshooting-sv) · [🇨🇿 Čeština](Troubleshooting-cs) · [🇸🇰 Slovenčina](Troubleshooting-sk) · [🇭🇺 Magyar](Troubleshooting-hu) · [🇪🇪 Eesti](Troubleshooting-et) · [🇱🇻 Latviešu](Troubleshooting-lv) · [🇱🇹 Lietuvių](Troubleshooting-lt) · **🇮🇹 Italiano** · [🇵🇹 Português](Troubleshooting-pt) · [🇨🇳 简体中文](Troubleshooting-zh) · [🇵🇱 Polski](Troubleshooting-pl) · [🇭🇷 Hrvatski](Troubleshooting-hr) · [🇸🇮 Slovenščina](Troubleshooting-sl) · [🇳🇴 Norsk bokmål](Troubleshooting-nb) · [🇲🇾 Bahasa Melayu](Troubleshooting-ms) · [🇮🇳 தமிழ்](Troubleshooting-ta)
 
 # Risoluzione dei problemi
 
@@ -79,7 +79,7 @@ Quasi sicuramente stai usando il file compose sbagliato. Linux/NAS/Pi usano `doc
 
 **Il mio robot non compare nell'elenco.**
 Nove volte su dieci è la **regione sbagliata**. Usa **Esci** → **Esci da questo dispositivo** nell'intestazione, poi accedi
-di nuovo scegliendo **US**, **Europa**, **Sydney**, **Hong Kong** o **Singapore** — quella in cui è stato creato il tuo
+di nuovo scegliendo **Stati Uniti orientali (Ohio) — Americhe**, **Europa (Irlanda)**, **Asia Pacifico (Sydney)**, **Asia Pacifico (Hong Kong)** o **Asia Pacifico (Singapore)** — quella in cui è stato creato il tuo
 account Lymow.
 
 **L'accesso con Google o Apple non si completa.**
@@ -104,7 +104,7 @@ Il Toolkit se ne accorge e lo gestisce con garbo — lo dice nell'intestazione, 
 
 **La soluzione:** esegui **una sola** istanza del Toolkit e chiudi l'app ufficiale Lymow quando non la stai usando attivamente.
 
-L'intestazione distingue anche **«riconnessione…»** da una connessione inattiva ma sana, così puoi capire la differenza tra un problema vero e un momento di calma.
+L'intestazione distingue anche **«riconnessione al robot…»** da una connessione inattiva ma sana, così puoi capire la differenza tra un problema vero e un momento di calma.
 
 ---
 
@@ -132,23 +132,23 @@ Prima della v1.50.3, avviare un taglio poteva cancellare in silenzio parte delle
 
    Quando succede, non c'è nulla che non va nel tuo robot o nel Toolkit: **il 4G continua a funzionare** perché passa dal cloud invece che dalla tua rete.
 
-2c. **Un segnale Wi-Fi DEBOLE è un problema diverso.** Se il Toolkit dice *«Segnale Wi-Fi troppo debole per il video»* con un valore pari o inferiore a **-75 dBm**, nessuna impostazione del router può aiutare — il Wi-Fi del robot è troppo debole per trasportare un flusso video da dove si trova. Avvicina il robot, aggiungi un access point / ripetitore vicino al prato, oppure usa il 4G per la telecamera. (Telemetria e comandi sono minuscoli e sopravvivono a un collegamento debole ben oltre il punto in cui il video si ferma.)
-3. **Forzarlo.** Il controllo **Collegamento telecamera** (Auto / Wi-Fi / 4G) ti lascia scegliere. Se il tuo
+2c. **Un segnale Wi-Fi DEBOLE è un problema diverso.** Se il Toolkit dice *«WiFi debole (… dBm)»* con un valore pari o inferiore a **-75 dBm**, nessuna impostazione del router può aiutare — il Wi-Fi del robot è troppo debole per trasportare un flusso video da dove si trova. Avvicina il robot, aggiungi un access point / ripetitore vicino al prato, oppure usa il 4G per la telecamera. (Telemetria e comandi sono minuscoli e sopravvivono a un collegamento debole ben oltre il punto in cui il video si ferma.)
+3. **Forzarlo.** Il controllo **Collegamento telecamera** (Auto / WiFi / 4G) ti lascia scegliere. Se il tuo
    robot va solo in cellulare, imposta **4G**. La scelta è per robot ed è condivisa dalla scheda Controllo
    remoto, dalla telecamera della Panoramica e dalla griglia, su ogni dispositivo da cui accedi.
 3b. **Un'immagine rifiutata dice perché.** Quando il Toolkit non mostra un'immagine WiFi, lo stato indica il
    motivo — per esempio che il robot non ha ancora comunicato il proprio indirizzo e il record del cloud per lui
    è l'indirizzo di un altro robot — e riprova da solo appena il robot risponde. Il consiglio generico
    «stessa rete / multicast» compare solo quando non ha risposto proprio nulla.
-3c. **«Tramite Toolkit» è il relay** (v2.1.8). Da fuori casa, attraverso Home Assistant o Nabu Casa, oppure
+3c. **«WiFi tramite il Toolkit» è il relay** (v2.1.8). Da fuori casa, attraverso Home Assistant o Nabu Casa, oppure
    quando il collegamento diretto non si è formato, il Toolkit preleva l'immagine della telecamera sulla tua
-   rete di casa e te la ritrasmette. Se lo stato dice *«WiFi tramite Toolkit rifiutato: …»*, le parole che
-   seguono sono il motivo indicato dal Toolkit stesso — per esempio il disco dati pieno (il Toolkit indica
+   rete di casa e te la ritrasmette. Se viene rifiutato, lo stato mostra il motivo indicato dal Toolkit stesso —
+   per esempio il disco dati pieno (il Toolkit indica
    il suo spazio libero). Un iPhone che mostra **«Tocca per avviare l'immagine dal vivo»** significa che è il
    telefono stesso a bloccare la riproduzione automatica (Risparmio energetico): toccalo. Un PC Windows, un iPhone o un iPad su una
    pagina `http://` semplice decodifica il relay con il decodificatore del Toolkit stesso all'interno della
    pagina *(v2.9)*, attraverso la stessa connessione della pagina — nessuna porta in più da aprire.
-4. **Riprova una volta da solo** sul 4G, poi dice chiaramente che non è riuscito a partire invece di girare all'infinito. Un flusso che si interrompe a metà dice **«connessione persa»**.
+4. **Riprova una volta da solo** sul 4G, poi dice chiaramente che non è riuscito a partire invece di girare all'infinito. Un flusso che si interrompe a metà dice **«Collegamento perso · in attesa…»**.
 5. **Su macOS o Linux, prima della v1.44.0, la telecamera Wi-Fi non ha mai funzionato.** Un componente necessario (ffmpeg) non veniva installato, quindi ripiegava in silenzio sul **4G — dati cellulare**, a ogni sessione. Aggiornare risolve il problema — e dalla v1.50.2 ffmpeg non viene più usato affatto: la telecamera Wi-Fi funziona con un assistente molto più piccolo (go2rtc) che l'installer configura per te, avvisandoti se non ci riesce.
 6. **Su macOS, installa con `sudo`.** Senza, il Toolkit gira come normale app in background, e macOS impedisce a queste di raggiungere i dispositivi sulla tua rete — la telecamera fallisce con **«No route to host»** anche se il robot è raggiungibile. Vedi **[Installazione su macOS](Install-macOS-it)**.
 
@@ -220,18 +220,18 @@ Il **Registro eventi** in **[Dati avanzati](Advanced-Data-Tab-it)** dice quale d
 - **Una zona finita ora mostra lacune dove prima diventava tutta verde?** È voluto, dalla **v1.48.2**. Finire una zona prima riempiva tutta la sua forma, colorando anche terreno che il robot non aveva mai raggiunto. Ora la mappa mostra solo ciò che il robot ha riportato di aver tagliato, quindi una zona finita può sembrare a chiazze — e dove lo è, lo è anche il prato.
 - Mostra la **sessione di taglio corrente** e **si cancella automaticamente quando inizia un nuovo taglio** — dal Toolkit, dall'app ufficiale o da una programmazione.
 - Il **pulsante 🗑️** la cancella definitivamente finché non tagli di nuovo; quella cancellazione sopravvive ai riavvii.
-- Disattivare l'interruttore **Area tagliata** la **nasconde** soltanto — la registrazione continua.
+- Disattivare l'interruttore **Tagliato** la **nasconde** soltanto — la registrazione continua.
 - La colorazione avviene solo dove il robot taglia davvero, quindi i corridoi restano blu e le aree vietate vuote. È corretto, non un bug.
 
 ---
 
 ## ⏸️ Il robot continua a mettersi in pausa (o non si mette mai in pausa)
 
-**Si mette in pausa in continuazione in un punto.** Quel punto ti sta dicendo qualcosa di vero — controlla lì **[Mappa di calore collegamento e Mappa di calore precisione](RTK-and-Link-Heat-Maps-it)**. Se il robot si orienta davvero bene lì con la telecamera, imposta quella zona o quel corridoio su **Solo con perdita totale** o **Non mettere mai in pausa qui** (protezione collegamento), oppure dagli un limite di precisione più largo. Impostalo per *quel punto*, non globalmente.
+**Si mette in pausa in continuazione in un punto.** Quel punto ti sta dicendo qualcosa di vero — controlla lì **[Mappa di calore collegamento e Mappa di calore precisione](RTK-and-Link-Heat-Maps-it)**. Se il robot si orienta davvero bene lì con la telecamera, imposta quella zona o quel corridoio su **Solo su caduta completa (ignora segnale debole)** o **Non mettere mai in pausa qui** (protezione collegamento), oppure dagli un limite di precisione più largo. Impostalo per *quel punto*, non globalmente.
 
 **Si mette in pausa nell'istante in cui parte un taglio, anche con «Salta vicino alla base» impostato.** Risolto nella v1.41. Due difetti separati: l'impostazione non veniva mai applicata alla base, e il valore della protezione precisione non veniva mai salvato, quindi tornava a 0 a ogni riconnessione e riavvio. Aggiorna, poi ricontrolla che il valore sia ancora lì dopo un riavvio.
 
-**Non esce dalla base.** Se la base si trova in un garage, in un capanno o attaccata alla casa, la posizione satellitare e il collegamento radio sono entrambi scarsi proprio lì. Alza **Salta vicino alla base** — entrambe le protezioni ce l'hanno, fino a 100 m.
+**Non esce dalla base.** Se la base si trova in un garage, in un capanno o attaccata alla casa, la posizione satellitare e il collegamento radio sono entrambi scarsi proprio lì. Alza **Salta vicino alla base** — entrambe le protezioni ce l'hanno, fino a 15 m.
 
 **Si è messo in pausa pochi secondi dopo aver lasciato la base con «Solo GPS» sullo schermo, e l'app ufficiale diceva Fisso.** Prima della v2.2.2 la protezione di precisione giudicava solo l'indicatore di posizionamento del robot, e quell'indicatore mostra Solo GPS per 5-30 secondi dopo ogni partenza mentre il ricevitore RTK resta Fisso con precisione centimetrica. Dalla v2.2.2 il verdetto viene da entrambe le letture: aggiorna. Se succede ancora, apri i registri RTK: una riga con **Qualità pos.** 1 e **RTK** 2 è quel calo, garantito dal ricevitore; una riga con **Posizione** 0 o 1 e **RTK** 0 è una vera perdita di posizione in quel punto.
 
@@ -246,7 +246,7 @@ una manovra che il robot avrebbe completato da solo — e, con la ripresa automa
 senza codice di guasto (quindi senza notifica dell'app). I punti con RTK scarso peggiorano le cose: lì il robot devia e slitta
 di più. Dalla v2.2.3 la regola concede prima al robot **30 secondi** per liberarsi da solo, come fa l'app
 ufficiale. Aggiorna, poi apri il registro eventi: ogni riga **Taglio in pausa** (🟡) dice **chi l'ha messo in pausa**
-— il Toolkit (e quale regola, guardia o pulsante) oppure «non su comando del Toolkit», cioè il robot
+— il Toolkit (e quale regola, guardia o pulsante) oppure «NON su comando del Toolkit», cioè il robot
 si è fermato da solo o l'ha fatto un'altra app. Dalla v2.8.0 ogni avvio (🟢) e ogni ripresa (🟣) dicono lo stesso. Quella riga è la prima cosa da leggere per ogni pausa
 inattesa.
 
@@ -254,13 +254,13 @@ inattesa.
 
 Risolto nella v1.41. Uscire dal controllo manuale annullava il taglio e ne scartava l'avanzamento. Ora invece **mette in pausa** il taglio, quindi premi **Riprendi** e continua.
 
-Dalla v2.2.3 quella pausa avviene solo se il robot era davvero sotto controllo remoto. Anche le azioni stop, rientro alla base e annulla di Home Assistant fanno uscire il robot dalla modalità remota per sicurezza, e prima della v2.2.3 quel passaggio metteva in pausa un robot che stava semplicemente tagliando. Il registro eventi riporta **Controllo remoto abbandonato — taglio in pausa** oppure **Controllo remoto abbandonato — il taglio non è stato messo in pausa**.
+Dalla v2.2.3 quella pausa avviene solo se il robot era davvero sotto controllo remoto. Anche le azioni stop, rientro alla base e annulla di Home Assistant fanno uscire il robot dalla modalità remota per sicurezza, e prima della v2.2.3 quel passaggio metteva in pausa un robot che stava semplicemente tagliando. Il registro eventi riporta **Controllo remoto abbandonato — taglio in pausa (non annullato), premi Riprendi** oppure **Controllo remoto abbandonato — il taglio non è stato messo in pausa**.
 
 **Dalla v2.8.2** solo uscire dalla **scheda Controllo remoto** fa uscire un robot dal controllo remoto —
 spostarsi tra le altre schede non lo fa più, così un robot che qualcuno sta guidando dall'app ufficiale viene
 lasciato in pace. Un robot che il Toolkit ha messo in controllo remoto e poi abbandonato (la pagina chiusa, il
 telefono bloccato, la rete caduta) ne viene tolto dopo circa un minuto:
-**Controllo remoto abbandonato — nessuno lo guidava né guardava la sua telecamera**, e un taglio in corso viene messo in pausa, mai annullato.
+**Controllo remoto abbandonato — nessuno lo guidava né guardava la sua telecamera (la pagina che lo controllava non c'è più)**, e un taglio in corso viene messo in pausa, mai annullato.
 
 ## 🔒 «Controllo aggiornamenti non riuscito — certificate verify failed»
 
@@ -284,14 +284,14 @@ Se il file non può essere letto, il Toolkit lo dice invece di ignorarlo in sile
 - **Controlla dove hai salvato.** Nulla selezionato = **tutte le zone**. Con delle zone selezionate Salva chiede
   **Zone selezionate** (solo quelle zone) o **Tutte le zone** (ogni zona). Se un'impostazione sembra "tornare indietro",
   forse stai guardando una zona diversa da quella che hai salvato. Vedi **[Impostazioni di taglio](Cutting-Settings-Explained-it)**.
-- **Le impostazioni per zona sono memorizzate sul robot**, quindi restano valide che il Toolkit sia in esecuzione o no. **Scansione configurazione mappa** (Impostazioni → Avanzate) elenca, per ogni zona, cosa memorizza per conto suo e con cosa taglierà.
+- **Le impostazioni per zona sono memorizzate sul robot**, quindi restano valide che il Toolkit sia in esecuzione o no. **Scansiona config mappa (distanza passate ecc.)** (Dati avanzati → Scansione campi firmware) elenca, per ogni zona, cosa memorizza per conto suo e con cosa taglierà.
 - Ogni scrittura sulla mappa viene **riletta e confermata**. Se non è stata applicata, il Toolkit te lo dice invece di dichiarare il successo.
 
 ---
 
 ## 🪟 Windows Defender ha segnalato l'installer
 
-Il file **`.exe`** non firmato può far scattare un falso positivo (spesso `Trojan:Script/Wacatac.H!ml`). È una nota stranezza del rilevamento basato sul machine learning che colpisce gli installer non firmati in tutto il settore. **Usa il file `.msi`** — è esattamente per questo che è il predefinito. Vedi **[Installazione su Windows](Install-Windows-it)**.
+Il vecchio installer **`.exe`** non firmato poteva far scattare un falso positivo (spesso `Trojan:Script/Wacatac.H!ml`), una nota stranezza del rilevamento basato sul machine learning che colpisce gli installer non firmati in tutto il settore. Il file `.exe` non viene più pubblicato: scarica il file **`.msi`**, che Defender non blocca. Vedi **[Installazione su Windows](Install-Windows-it)**.
 
 ---
 

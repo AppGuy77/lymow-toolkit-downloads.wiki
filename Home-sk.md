@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Home) · [🇳🇱 Nederlands](Home-nl) · [🇩🇪 Deutsch](Home-de) · [🇫🇷 Français](Home-fr) · [🇪🇸 Español](Home-es) · [🇩🇰 Dansk](Home-da) · [🇫🇮 Suomi](Home-fi) · [🇸🇪 Svenska](Home-sv) · [🇨🇿 Čeština](Home-cs) · **🇸🇰 Slovenčina** · [🇭🇺 Magyar](Home-hu) · [🇪🇪 Eesti](Home-et) · [🇱🇻 Latviešu](Home-lv) · [🇱🇹 Lietuvių](Home-lt) · [🇮🇹 Italiano](Home-it) · [🇵🇹 Português](Home-pt)
+🌐 [🇬🇧 English](Home) · [🇳🇱 Nederlands](Home-nl) · [🇩🇪 Deutsch](Home-de) · [🇫🇷 Français](Home-fr) · [🇪🇸 Español](Home-es) · [🇩🇰 Dansk](Home-da) · [🇫🇮 Suomi](Home-fi) · [🇸🇪 Svenska](Home-sv) · [🇨🇿 Čeština](Home-cs) · **🇸🇰 Slovenčina** · [🇭🇺 Magyar](Home-hu) · [🇪🇪 Eesti](Home-et) · [🇱🇻 Latviešu](Home-lv) · [🇱🇹 Lietuvių](Home-lt) · [🇮🇹 Italiano](Home-it) · [🇵🇹 Português](Home-pt) · [🇨🇳 简体中文](Home-zh) · [🇵🇱 Polski](Home-pl) · [🇭🇷 Hrvatski](Home-hr) · [🇸🇮 Slovenščina](Home-sl) · [🇳🇴 Norsk bokmål](Home-nb) · [🇲🇾 Bahasa Melayu](Home-ms) · [🇮🇳 தமிழ்](Home-ta)
 
 # Wiki Lymow Toolkit
 
@@ -56,17 +56,18 @@ Podrobný postup: **[Prvé spustenie a prihlásenie](First-Run-and-Sign-In-sk)**
 
 Prevádzka dvoch a viacerých kosačiek ako jednej: **[Režim flotily](Fleet-Mode-sk)** — lokality, mapa flotily, ovládanie flotily, karty pre jednotlivé kosačky, kalendár flotily, mriežka kamier a rozosielanie nastavení.
 
-## Používanie — päť kariet
+## Používanie — šesť kariet
 
-Panel má päť kariet. Každá má tu svoju vlastnú stránku:
+Panel má šesť kariet. Každá má tu svoju vlastnú stránku:
 
 | Karta | Čo na nej nájdete |
 |---|---|
 | 📊 **[Prehľad](Overview-Tab-sk)** | Živý stav, mapa, prekrytia a ovládacie prvky Kosiť / Pozastaviť / Do stanice |
-| 📷 **[Ovládanie](Remote-Tab-sk)** | Živá kamera, ručné riadenie, otáčanie nožov, LED, zapnutie/vypnutie 4G |
+| 📷 **[Ovládanie](Remote-Tab-sk)** | Živá kamera, ručné riadenie, otáčanie nožov, svetlo, spojenie kamery cez WiFi / 4G, Upraviť mapu |
 | 🗓️ **[Kalendár a plánovanie](Calendar-and-Scheduling-sk)** | Kalendár histórie kosenia, čerstvosť zón a plánovač |
 | 📜 **[Rozšírené údaje](Advanced-Data-Tab-sk)** | Denník udalostí, diagnostika, záznamy RTK, exporty |
 | ⚙️ **[Nastavenia](Settings-Tab-sk)** | Bezpečnostné ochrany, zálohy mapy, účet, nočné svetlá, **časové pásmo**, jednotky, vzdialený prístup |
+| ⬆️ **[Aktualizácie](Updating-sk)** | Kontrola aktualizácií, automatické aktualizácie, vrátenie na staršiu verziu |
 
 ## Do hĺbky
 
@@ -85,7 +86,7 @@ Panel má päť kariet. Každá má tu svoju vlastnú stránku:
 
 Každý pojem v aplikácii je vysvetlený **priamo v aplikácii** — ťuknite na **📖** vedľa čísla verzie. Slovník je rozdelený podľa
 kariet, dá sa v ňom vyhľadávať, rozpisuje každú skratku, vysvetľuje, čo robia jednotlivé možnosti každého nastavenia, a pokrýva
-všetkých 113 chybových a varovných kódov kosačky. Otvorí sa na karte, na ktorej sa práve nachádzate.
+všetkých 152 chybových a varovných kódov kosačky. Otvorí sa na karte, na ktorej sa práve nachádzate.
 
 ## Keď niečo nefunguje
 
@@ -115,5 +116,4 @@ lepšie posielať ako [issues](https://github.com/AppGuy77/lymow-toolkit-downloa
 ## Poďakovanie
 
 **[d3dfantasy99/Lymow-HA](https://github.com/d3dfantasy99/Lymow-HA)** — integrácia Home Assistant
-pre Lymow One a smerodajná referencia protokolu zariadenia, na ktorom je tento
-projekt postavený. Veľká vďaka tomuto projektu a jeho autorom.
+pre Lymow One, ktorá pomohla tento projekt rozbehnúť. Veľká vďaka tomuto projektu a jeho autorom.

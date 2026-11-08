@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Remote-Tab) · [🇳🇱 Nederlands](Remote-Tab-nl) · [🇩🇪 Deutsch](Remote-Tab-de) · [🇫🇷 Français](Remote-Tab-fr) · [🇪🇸 Español](Remote-Tab-es) · [🇩🇰 Dansk](Remote-Tab-da) · [🇫🇮 Suomi](Remote-Tab-fi) · [🇸🇪 Svenska](Remote-Tab-sv) · [🇨🇿 Čeština](Remote-Tab-cs) · [🇸🇰 Slovenčina](Remote-Tab-sk) · [🇭🇺 Magyar](Remote-Tab-hu) · [🇪🇪 Eesti](Remote-Tab-et) · [🇱🇻 Latviešu](Remote-Tab-lv) · **🇱🇹 Lietuvių** · [🇮🇹 Italiano](Remote-Tab-it) · [🇵🇹 Português](Remote-Tab-pt)
+🌐 [🇬🇧 English](Remote-Tab) · [🇳🇱 Nederlands](Remote-Tab-nl) · [🇩🇪 Deutsch](Remote-Tab-de) · [🇫🇷 Français](Remote-Tab-fr) · [🇪🇸 Español](Remote-Tab-es) · [🇩🇰 Dansk](Remote-Tab-da) · [🇫🇮 Suomi](Remote-Tab-fi) · [🇸🇪 Svenska](Remote-Tab-sv) · [🇨🇿 Čeština](Remote-Tab-cs) · [🇸🇰 Slovenčina](Remote-Tab-sk) · [🇭🇺 Magyar](Remote-Tab-hu) · [🇪🇪 Eesti](Remote-Tab-et) · [🇱🇻 Latviešu](Remote-Tab-lv) · **🇱🇹 Lietuvių** · [🇮🇹 Italiano](Remote-Tab-it) · [🇵🇹 Português](Remote-Tab-pt) · [🇨🇳 简体中文](Remote-Tab-zh) · [🇵🇱 Polski](Remote-Tab-pl) · [🇭🇷 Hrvatski](Remote-Tab-hr) · [🇸🇮 Slovenščina](Remote-Tab-sl) · [🇳🇴 Norsk bokmål](Remote-Tab-nb) · [🇲🇾 Bahasa Melayu](Remote-Tab-ms) · [🇮🇳 தமிழ்](Remote-Tab-ta)
 
 # 📷 Nuotolinio valdymo kortelė
 
@@ -48,7 +48,7 @@ mygtukai valdo peilių greitį, deko aukštį, važiavimo greitį, sustabdymą i
 įjungia kamerą viso ekrano režimu**, todėl telefone jums nereikia perjunginėti tarp jų; **Start** mygtukas įjungia ir išjungia kamerą
 bei valdiklius. **Nustatyti valdiklį** (Nuotolinis valdymas → Nuotolinio valdymo parinktys) žingsnis po žingsnio padeda tai padaryti po vieną kartą kiekvienai įrenginių rūšiai —
 raskite jį, pasirinkite aukštyn / žemyn / kairėn / dešinėn, priskirkite mygtukus — o ✓ parodo, kai tam tikros rūšies įrenginys yra nustatytas. Analoginė
-svirtis yra proporcinga; **D-pad** vairuoja pagal Rodyklių jautrumą. Į ekrane rodomus klausimus (pavyzdžiui, „Įjungti peilius?“)
+svirtis yra proporcinga; **D-pad** vairuoja pagal Rodyklių jautrumą. Į ekrane rodomus klausimus (pavyzdžiui, „Įjungti vejapjovės peilius?“)
 galima atsakyti valdikliu. Jis vairuoja tik tada, kai rodomas tiesioginis kameros vaizdas, lygiai kaip vairasvirtė. Dauguma
 Xbox, PlayStation ir MFi valdiklių veikia be jokio nustatymo.
 
@@ -76,9 +76,9 @@ kamerą, kitaip vejapjovė liks nuotolinio valdymo režime.** Jei puslapis, kuri
 *(v2.10.4)*. Peiliai sukasi tik tol, kol toliau atkeliauja tiesioginis
 vaizdas — užrakintas telefonas vaizdo nerodo, todėl tada peiliai sustoja. Per 4G kamera visą laiką naudoja mobiliuosius duomenis.
 
-**Telefone bakstelėkite vaizdą, kad paleistumėte kamerą** *(v2.7.1)*. Užuot slinkę iki mygtuko, bakstelėkite kameros sritį — joje rašoma **bakstelėkite, kad paleistumėte kamerą** — ir ji pati pasileidžia bei pereina į viso ekrano režimą gulsčioje padėtyje. Vairalazdė visada yra virš visko kito. Padėties **mini žemėlapis pritaikytas jūsų ekrano dydžiui**, užsidaro bakstelėjus ir vėl atsidaro paspaudus **žemėlapio** mygtuką kampe, todėl niekada neuždengia vairalazdės ar peilių mygtukų.
+**Telefone bakstelėkite vaizdą, kad paleistumėte kamerą** *(v2.7.1)*. Užuot slinkę iki mygtuko, bakstelėkite kameros sritį — joje rašoma **palieskite, kad įjungtumėte kamerą** — ir ji pati pasileidžia bei pereina į viso ekrano režimą gulsčioje padėtyje. Vairalazdė visada yra virš visko kito. Padėties **mini žemėlapis pritaikytas jūsų ekrano dydžiui**, užsidaro bakstelėjus ir vėl atsidaro paspaudus **žemėlapio** mygtuką kampe, todėl niekada neuždengia vairalazdės ar peilių mygtukų.
 
-**Važiavimo greitį** galima reguliuoti čia pat, Nuotolinio valdymo kortelėje.
+**Didžiausias važiavimo greitis** galima reguliuoti čia pat, Nuotolinio valdymo kortelėje.
 
 > **Pastaba apie „judėjimo greitį“:** vejapjovės *pjovimo* greitis nustatomas pjovimo pradžioje, o ne
 > gyvai. Nėra debesies komandos, kuria būtų galima keisti važiavimo greitį pjovimo metu — ta komanda
@@ -88,12 +88,12 @@ vaizdas — užrakintas telefonas vaizdo nerodo, todėl tada peiliai sustoja. Pe
 
 ### Nuotolinio valdymo sauga *(v2.8.2)*
 
-- **Vejapjovės keitimas** — antraštėje, pačios Nuotolinio valdymo kortelės parinkiklyje arba Fleet Mode vietoje,
+- **Vejapjovės keitimas** — antraštėje, pačios Nuotolinio valdymo kortelės parinkiklyje arba Parko režimo vietoje,
   kurioje tos vejapjovės nebėra — pirmiausia sustabdo kamerą ir peilius bei išveda pirmąją vejapjovę iš nuotolinio
   valdymo, todėl vairalazdė niekada negali vairuoti vienos vejapjovės pagal kitos vejapjovės vaizdą.
 - **Važiuojant dingęs puslapis** (uždarytas naršyklės skirtukas, užrakintas telefonas, prarastas tinklas) negali
   išsiųsti savo sustabdymo komandos, todėl ją išsiunčia Toolkit: vejapjovė sustabdoma per sekundę, o įvykių žurnale
-  rašoma **Nuotolinis valdymas: vejapjovė sustabdyta — ją vairavęs puslapis nutilo**.
+  rašoma **🛑 Nuotolinis valdymas: vejapjovė sustabdyta** (… valdantis puslapis nutilo važiuojant).
 - Toolkit **nuotolinio valdymo režime palikta vejapjovė** — peiliai išjungti, niekas jos nevairuoja ir nežiūri jos
   kameros — maždaug po minutės iš to režimo išvedama; vykstantis pjovimas pristabdomas, niekada neatšaukiamas. Nuotolinis
   valdymas, pradėtas iš oficialios programėlės, niekada neliečiamas. Kai įjungtas jungiklis **Palikti kamerą įjungtą**
@@ -120,7 +120,7 @@ Kamera transliuoja vaizdą tiek tada, kai vejapjovė yra prijungta prie namų **
   **Nustatymai → Kamera — signalo lygiai** rodo kiekvienos vejapjovės tinklą: prie kurio Wi-Fi ji
   prisijungė, jos adresą ir ar ji atsako.
 - Būsena **visada nurodo, kurį ryšį naudojate**, todėl žinote, kada naudojami mobilieji duomenys. Telefone ji trumpa — **🛜** Wi-Fi ir **4G** mobiliajam ryšiui — vietoj ilgos eilutės, kuri anksčiau nueidavo už ekrano krašto *(v2.7.1)*.
-- **Būnant ne namuose arba kai tiesioginis ryšys neužsimezga, vaizdas ateina „per Toolkit“** (v2.1.8):
+- **Būnant ne namuose arba kai tiesioginis ryšys neužsimezga, vaizdas ateina „WiFi per Toolkit“** (v2.1.8):
   Toolkit paima vejapjovės kameros vaizdą per jūsų namų tinklą ir perduoda jį jums savo paties prisijungusiu
   ryšiu — per išorinę nuorodą, Home Assistant ir Nabu Casa. Kai relė vaizdo parodyti negali, būsena tiksliai pasako kodėl.
 - **Paprastame `http://` puslapyje** — Home Assistant jūsų tinkle arba `http://<address>:8787` — *(v2.9)* Windows
@@ -131,7 +131,7 @@ Kamera transliuoja vaizdą tiek tada, kai vejapjovė yra prijungta prie namų **
   greita, o vos tik užsimezga pačios vejapjovės **tiesioginis Wi-Fi ryšys**, persijungiama į jį — su tuo pačiu vėlavimu, niekada
   ne per debesį. Jei tiesioginis ryšys užsimegzti negali, vaizdas lieka koks buvo, **Įvykių žurnalas** nurodo kodėl, ir
   toje naršyklėje jis 30 minučių nebebandomas.
-- Valdiklis **Kameros ryšys** (**Auto / Wi-Fi / 4G**) leidžia jį priverstinai pasirinkti. Palikite **Auto**
+- Valdiklis **Kameros ryšys** (**Auto / WiFi / 4G**) leidžia jį priverstinai pasirinkti. Palikite **Auto**
   arba pasirinkite **4G**, jei jūsų vejapjovė visada veikia tik per mobilųjį ryšį. Jis yra abiejuose kameros
   rodiniuose, per visą ekraną ir prie kiekvienos tinklelio kameros — vienas nustatymas kiekvienai vejapjovei,
   išsaugotas serveryje, todėl vienodas kiekviename įrenginyje, iš kurio prisijungiate, ir visada grįžta prie
@@ -170,7 +170,7 @@ Kamera transliuoja vaizdą tiek tada, kai vejapjovė yra prijungta prie namų **
   kai vejapjovė nuimta nuo stotelės.
 - 4G paleidimas stebimas: jei vaizdas neatkeliauja, jis automatiškai bando **dar kartą** ir tada
   aiškiai pasako, kad nepavyko pasileisti, užuot suksis be galo.
-- Srautas, kuris nutrūksta transliacijos metu, praneša **„connection lost“**, o ne atrodo, tarsi vis dar
+- Srautas, kuris nutrūksta transliacijos metu, praneša **„Ryšys dingo · laukiama…“**, o ne atrodo, tarsi vis dar
   būtų paleidžiamas.
 
 Daugiau — **[Trikčių šalinimas](Troubleshooting-lt)**.
@@ -186,7 +186,7 @@ Toolkit dabar rodo **tikrąją** būseną, kol vairuojate:
 - **Kraunasi** arba **Įkrauta**, kai ji stovi ant stotelės ir naudoja energiją.
 - **Grįžta į stotelę**, kai ji keliauja namo pasikrauti.
 - **Pjovimas sulaikytas**, kai apačioje yra nebaigtas pjovimas — su vis dar pasiekiama komanda **Tęsti**.
-- **Neveikia**, kai iš tikrųjų nieko kito nevyksta.
+- **Laukia**, kai iš tikrųjų nieko kito nevyksta.
 
 Neapdorotas būsenos kodas vis tiek rodomas apačioje, todėl nuo jūsų niekas neslepiama.
 
@@ -214,7 +214,7 @@ Power, Turbo — todėl Toolkit rodo pavadinimus, o ne prasimanytas RPM reikšme
 RPM, kuriuo peilis iš tikrųjų sukasi, galima pamatyti
 **[Išplėstinių duomenų](Advanced-Data-Tab-lt)** diagnostikoje.)
 
-**Peilių greitis — keturi mygtukai** — Eco, Standard, Power, Turbo. Pasirinkite vieną, tada spauskite **Taikyti**.
+**Peilių greitis — keturi mygtukai** — Eco, Standard, Power, Turbo. Pasirinkite vieną, tada spauskite **Taikyti nustatymus**.
 
 **Ką matote, tą peiliai ir daro.** Kol peiliai sukasi, šviečiantis mygtukas rodo greitį, kuriuo jie
 iš tikrųjų sukasi, o ne tą, kurį pasirinkote — paspaudus Turbo ir nepaspaudus Taikyti, nėra
@@ -226,15 +226,15 @@ rankiniu būdu, Toolkit juos **sustabdo**, užuot rodęs nežinomą reikšmę.
 Rankinis vairavimas nebereiškia, kad reikia palikti vaizdą. Šios kortelės viso ekrano režime turite:
 
 - **Peilių greičio mygtukai** — Eco, Std, Pwr, Turbo ir **Išjungta**. Nuo **v2.7.1** tai glaudi eilutė, **išcentruota tiesiai po būsenos juosta**, todėl jie nebeuždengia žemėlapio mygtuko kampe. Jei peiliai jau sukasi, bakstelėjus greitį jis iškart pakeičiamas. Jei jie išjungti, bakstelėjus vieną iš jų peiliai **paleidžiami**, todėl pirmiausia paklausiama ir vis tiek reikia tiesioginės kameros.
-- **Važiavimo greitis** ir **pjovimo aukštis** apačioje. Važiavimo greitis įsigalioja iškart (vejapjovei
+- **Važiavimas** (važiavimo greitis) ir **Dekas** (pjovimo aukštis) apačioje. Važiavimo greitis įsigalioja iškart (vejapjovei
   nieko nesiunčiama, kol iš tikrųjų nevairuojate); pjovimo aukštis siunčiamas atleidus slankiklį.
-- **Užduočių mygtukai** — **Tęsti / Pristabdyti**, **Į stotelę** ir **Atšaukti užduotį** — kad galėtumėte sustabdyti vejapjovę, nusiųsti ją į stotelę arba tęsti jos darbą neišeidami iš vaizdo. Jei vejapjovė sustojo dėl gedimo, juosta praneša kodėl, o mygtukas „Į stotelę“ tampa **⚠ Pašalinti gedimą**. Tie patys mygtukai yra ir Apžvalgos puslapio iššokančioje kameroje, kuri nebėra skirta tik stebėti.
+- **Užduočių mygtukai** — **Pradėti pjovimą / Pristabdyti / Tęsti**, **Į stotelę** ir **Atšaukti užduotį** — kad galėtumėte sustabdyti vejapjovę, nusiųsti ją į stotelę arba tęsti jos darbą neišeidami iš vaizdo. Jei vejapjovė sustojo dėl gedimo, juosta praneša kodėl, o mygtukas „Į stotelę“ tampa **⚠ Pašalinti gedimą**. Tie patys mygtukai yra ir Apžvalgos puslapio iššokančioje kameroje, kuri nebėra skirta tik stebėti.
 
 **Nuotolinis valdymas pašalina gedimą už jus.** Dėl klaidos sustojusi vejapjovė nejudės stumiant vairalazdę, kol klaida nebus pašalinta. Nuo **v1.53.0** kameros atvėrimas, kad vejapjovę vairuotumėte rankiniu būdu, automatiškai pašalina gedimą, kuris ją buvo sustabdęs, todėl ji pajuda vos tik pradedate vairuoti — gausite pranešimą, kad tai įvyko.
 
 Nuo **v1.50.2** pjovimo aukščio slankiklis **seka vejapjovės būseną** — jis rodo pjovimo, koridoriaus ar
 prie stotelės naudojamą aukštį, kurį vejapjovė iš tikrųjų naudoja, ir nustatomas vejapjovėje, kai pasileidžia nuotolinė kamera.
-Pasirinktinis jungiklis **Įsiminti mano nuotolinio valdymo nustatymus** vietoj to naudoja aukštį, kurį čia paskutinį kartą pritaikėte. Dekas
+Pasirinktinis jungiklis **Išsaugoti mano nustatymus** vietoj to naudoja aukštį, kurį čia paskutinį kartą pritaikėte. Dekas
 niekada nejudinamas, kol aktyviai vyksta pjovimas.
 
 **Išjungta** sustabdo peilius ir išeina iš nuotolinio valdymo — kamera toliau transliuoja, o
@@ -301,7 +301,10 @@ vėl perima įrašymą *(v2.13.1)*.
 
 Taip pat yra oficialioje programėlėje, todėl tai tikri vejapjovės nustatymai:
 
-- **4G / mobilusis atsarginis ryšys** — įjunkite arba išjunkite vejapjovės mobilųjį ryšį.
+- **Tinklo prioritetas** — skiltyje **Nustatymai → Ryšys** (4G įjungimo / išjungimo jungiklio nėra): **Pirmenybė WiFi** — vejapjovė
+  naudoja Wi-Fi, kai jis pasiekiamas, ir pati persijungia į 4G, jei Wi-Fi dingsta — arba **Pirmenybė 4G** — ji visada
+  naudoja mobiliojo ryšio duomenis, kai 4G pasiekiamas, ir gali būti taikomi mokesčiai už mobiliojo ryšio duomenis. Tai tas pats nustatymas kaip oficialios
+  programėlės Settings → Network → Network Priority. Kurį ryšį naudoja *kamera*, nustato aukščiau aprašytas pasirinkimas **Kameros ryšys**.
 - **Šviesa** — apvalus 💡 mygtukas kameroje įjungia arba išjungia šviesas. Jis rodo tai, ką praneša
   **pati vejapjovė**: jūsų paspaudimas laikomas galiojančiu, kol vėlesnis pačios vejapjovės pranešimas jį patvirtina, o jei
   vejapjovė komandą atmeta, Toolkit siunčia ją iš naujo, iki trijų kartų, ir tik tada parodo vejapjovės

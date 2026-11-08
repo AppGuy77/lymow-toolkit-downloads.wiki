@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Settings-Tab) · [🇳🇱 Nederlands](Settings-Tab-nl) · [🇩🇪 Deutsch](Settings-Tab-de) · [🇫🇷 Français](Settings-Tab-fr) · [🇪🇸 Español](Settings-Tab-es) · [🇩🇰 Dansk](Settings-Tab-da) · [🇫🇮 Suomi](Settings-Tab-fi) · **🇸🇪 Svenska** · [🇨🇿 Čeština](Settings-Tab-cs) · [🇸🇰 Slovenčina](Settings-Tab-sk) · [🇭🇺 Magyar](Settings-Tab-hu) · [🇪🇪 Eesti](Settings-Tab-et) · [🇱🇻 Latviešu](Settings-Tab-lv) · [🇱🇹 Lietuvių](Settings-Tab-lt) · [🇮🇹 Italiano](Settings-Tab-it) · [🇵🇹 Português](Settings-Tab-pt)
+🌐 [🇬🇧 English](Settings-Tab) · [🇳🇱 Nederlands](Settings-Tab-nl) · [🇩🇪 Deutsch](Settings-Tab-de) · [🇫🇷 Français](Settings-Tab-fr) · [🇪🇸 Español](Settings-Tab-es) · [🇩🇰 Dansk](Settings-Tab-da) · [🇫🇮 Suomi](Settings-Tab-fi) · **🇸🇪 Svenska** · [🇨🇿 Čeština](Settings-Tab-cs) · [🇸🇰 Slovenčina](Settings-Tab-sk) · [🇭🇺 Magyar](Settings-Tab-hu) · [🇪🇪 Eesti](Settings-Tab-et) · [🇱🇻 Latviešu](Settings-Tab-lv) · [🇱🇹 Lietuvių](Settings-Tab-lt) · [🇮🇹 Italiano](Settings-Tab-it) · [🇵🇹 Português](Settings-Tab-pt) · [🇨🇳 简体中文](Settings-Tab-zh) · [🇵🇱 Polski](Settings-Tab-pl) · [🇭🇷 Hrvatski](Settings-Tab-hr) · [🇸🇮 Slovenščina](Settings-Tab-sl) · [🇳🇴 Norsk bokmål](Settings-Tab-nb) · [🇲🇾 Bahasa Melayu](Settings-Tab-ms) · [🇮🇳 தமிழ்](Settings-Tab-ta)
 
 # ⚙️ Fliken Inställningar
 
@@ -25,7 +25,7 @@ Bocka i vad som ska följa med:
 |---|---|
 | **Zon- och klippinställningar** | precisionsgränser per zon, länkvaktens lägen och klippinställningar (höjd, klipphastighet, kniv, mönster, banavstånd, kant), plus dina globala klippinställningar |
 | **Säkerhet, vakter, värmeband och fräschhet** | hela panelen Varningar och fel (inklusive avbrytning av klippningar som Toolkit inte startade), plus värmekartornas bandtrösklar och fräschhetens dagtrösklar — nedtonat medan **Samma inställningar för alla klippare** är på, eftersom alla klippare redan har samma |
-| **Inställningar för passager** | hinderläge, klipphöjd i passager, hjullyft |
+| **Inställningar för passagekörning** | hinderläge, klippaggregatets höjd i passager, hjullyft |
 | **Inriktning av satellitbild** | den bildförskjutning du dragit på plats |
 
 **Kontrollera vad som kopieras** visar planen innan du bekräftar. Inget skickas till någon klippare — en klippare
@@ -82,7 +82,7 @@ händelselogg registrerar den. Det här är inställningarna för det här Toolk
 ## 💾 Kartor — säkerhetskopiera och återställ ✅
 
 Säkerhetskopiera din nuvarande karta, **namnge** dina säkerhetskopior, **återställ** en sparad karta och **kopiera en karta
-mellan två klippare** som delar samma RTK-basstation. Säkerhetskopior är återställningspunkter i molnet, så du kan
+mellan två klippare** som delar samma RTK-basstation (visa den andra klipparens säkerhetskopior och återställ en). Säkerhetskopior är återställningspunkter i molnet, så du kan
 återställa dem på samma klippare eller på en annan som du äger.
 
 👉 **[Kartor, zoner och säkerhetskopior](Maps-Zones-and-Backups-sv)**
@@ -93,14 +93,14 @@ Flytta Toolkit till en annan dator eller plattform (Windows, Mac, Linux, Docker 
 att ställa in det igen.
 
 - **Ladda ner inställningar** sparar en fil med alla inställningar du har gjort — preferenser, Varningar och fel, scheman,
-  klippinställningar per zon, klippvinkelförskjutningen, inställningar för passager, platser, namn på RTK-baser, inriktningen av
+  klippinställningar per zon, klippvinkelförskjutningen, passageinställningar, platser, namn på RTK-baser, inriktningen av
   satellitbilden och dina val för Home Assistant — plus det som kartan visar: den klippta färgen, fräschhetshistoriken och
   RTK- och länkvärmekartorna. Din inloggning, dina lösenord och tokens finns aldrig med i den.
 - På det nya Toolkit **loggar du in med samma metod som tidigare** (e-post, Google eller Apple — din bortaadress följer
   ditt konto) och väljer sedan **Återställ från fil**. Toolkit visar vad filen kommer att ändra och om dess klippare finns på
   det här kontot, sparar en kopia av dina nuvarande inställningar, skriver filens inställningar och kontrollerar varje värde efteråt.
 - **Inställningar från före återställningen** laddar ner den kopian, så att en återställning kan ångras genom att du återställer den.
-- Återställningen väntar medan en klippare klipper eller en körning med flera passager eller flera kartor pågår.
+- Återställningen väntar medan en klippare klipper eller en körning med flera omgångar eller flera kartor pågår.
 - Stäng av det gamla Toolkit först: två Toolkit på samma konto konkurrerar om bortaadressen.
 
 ## 🛰 Multiple RTK 🧰 *(v2.7.1)*
@@ -115,18 +115,18 @@ också sin egen justering av satellitbilden: tryck på **Rikta in bilder** för 
 
 ## 📷 Kamera — signalnivåer 🧰
 
-När livekameran tappar bilden återansluter den av sig själv, och Auto byter själv mellan WiFi och 4G. Nivåerna som styr båda ställer du in här, **per robot**, och de sparas på själva Toolkit, så alla webbläsare och enheter du loggar in från använder samma nivåer och en uppdatering behåller dem. Standardvärdena är exakt det Toolkit gjorde innan dessa inställningar fanns.
+När livekameran tappar bilden återansluter den av sig själv, och Auto byter själv mellan WiFi och 4G. Nivåerna som styr båda ställer du in här, **per klippare**, och de sparas på själva Toolkit, så alla webbläsare och enheter du loggar in från använder samma nivåer och en uppdatering behåller dem. Standardvärdena är exakt det Toolkit gjorde innan dessa inställningar fanns.
 
-- **Endast WiFi — återanslut när WiFi-signalen är minst** (standard -70 dBm). Sänk den mot -95 dBm om din robot arbetar med svag signal i en del av trädgården och kameran aldrig kom tillbaka av sig själv där.
+- **Endast WiFi — återanslut när WiFi-signalen är minst** (standard -70 dBm). Sänk den mot -95 dBm om din klippare arbetar med svag signal i en del av trädgården och kameran aldrig kom tillbaka av sig själv där.
 - **Vänta på en lägsta 4G-signal före varje 4G-försök** (av som standard: en tappad 4G-bild prövas igen var 5:e sekund). Slå på det så att varje försök väntar på 4G-nivån på reglaget som visas.
 - **Auto — lämna WiFi för 4G utifrån**: **Tappade bilder** (standard, 5 per sekund jämfört med bildens normala hastighet) eller **WiFi-signal (dBm)**. Varje val visar sitt eget reglage. En bild under 3 bilder per sekund är alltid ett skäl att byta.
 - **Auto — tillbaka till WiFi när WiFi-signalen är minst** (standard -70 dBm). Den ligger alltid minst 5 dBm över lämna-nivån, så att Auto inte kan hoppa fram och tillbaka; Toolkit säger till när det flyttar en av dem för att hålla avståndet.
 
-En liverad ovanför reglagen visar robotens aktuella WiFi- och 4G-signal och, medan en Auto-WiFi-bild går, dess bildhastighet och tappade bilder, så att du väljer en nivå med det riktiga talet framför dig. **Återställ standard** sätter en robot tillbaka till beteendet före 2.1.5. dBm är signalstyrka: närmare 0 är starkare, -65 dBm starkt, -95 dBm mycket svagt.
+En liverad ovanför reglagen visar klipparens aktuella WiFi- och 4G-signal och, medan en Auto-WiFi-bild går, dess bildhastighet och tappade bilder, så att du väljer en nivå med det riktiga talet framför dig. **Återställ standard** sätter en klippare tillbaka till beteendet före 2.1.5. dBm är signalstyrka: närmare 0 är starkare, -65 dBm starkt, -95 dBm mycket svagt.
 
 ## 🌍 Konto ✅
 
-Logga in från **vilken region som helst** — USA, Europa, Sydney, Hongkong, Singapore — och det finns en **Logga ut**-knapp
+Logga in från **vilken region som helst** — **USA, östra (Ohio) — Amerika**, **Europa (Irland)**, **Asien och Stillahavsområdet (Sydney)**, **Asien och Stillahavsområdet (Hongkong)**, **Asien och Stillahavsområdet (Singapore)** — och det finns en **Logga ut**-knapp
 i sidhuvudet: **Logga ut från den här enheten** för att byta region eller konto, eller **Logga ut från alla enheter**
 *(v2.8.0)* för att avsluta varje session på ditt Lymow-konto på en gång — den officiella appen på varje telefon, varje
 Toolkit och varje Home Assistant-tillägg. Därefter loggar alla in igen med ditt lösenord. Om din klippare inte dyker upp i listan är
@@ -137,7 +137,7 @@ regionen nästan alltid orsaken. Se **[Första start och inloggning](First-Run-a
 Sektionen **Belysning** (kallades *Nattbelysning* före v2.7.2) styr två separata ljus på
 klipparen: **strålkastaren** den kör med på natten, och de röda/gröna **indikator-LED:erna** på höljet.
 
-### 🌙 Kör på natten
+### 🌙 Kör på natten med belysning
 
 Det här är klipparens eget **Strålkastarläge** (samma inställning som i Lymow-appen), inställt härifrån.
 Toolkit skriver fönstret **till klipparen**, kontrollerar att klipparen tog emot det, och klipparen
@@ -172,7 +172,7 @@ Ett **manuellt** tryck på strålkastaren tänder eller släcker den direkt, på
 Klipparens röda och gröna **status-LED:er på höljet** — det som Lymow-appen kallar **Vehicle LED**.
 Reglaget slår dem **på eller av**, och visar alltid det tillstånd klipparen själv rapporterar, så en
 ändring här syns även i den officiella appen. Av håller dem släckta; på tänder dem. Använd
-**Inkludera indikator-LED:er** under *Kör på natten* (ovan) om du vill ha dem tända bara under dina
+**Inkludera indikator-LED:er** under *Kör på natten med belysning* (ovan) om du vill ha dem tända bara under dina
 nattbelysningstimmar. I **Flottläge**, välj klipparen från sektionens väljare — varje klippares LED:er
 är dess egna.
 
@@ -210,10 +210,10 @@ ifrån klockorna i din region.
 ## 🔋 Ladda & återuppta ✅
 
 Två reglage, båda riktiga klipparinställningar — den officiella appen ser också varje ändring. Klipparen tillämpar Stör ej-timmarna
-oavsett om Ladda & återuppta automatiskt är på eller av (den officiella appen gör likadant), så varje reglage är oberoende
+oavsett om Automatisk Ladda & återuppta är på eller av (den officiella appen gör likadant), så varje reglage är oberoende
 *(v2.12.1)*.
 
-- **Ladda & återuppta automatiskt** (reglage) — den officiella appens reglage Ladda & återuppta. På: klipparen dockar för att ladda vid din
+- **Automatisk Ladda & återuppta** (reglage) — den officiella appens reglage Ladda & återuppta. På: klipparen dockar för att ladda vid din
   återgångsnivå och ger sig ut igen för att slutföra klippningen när den når din återupptagningsnivå, inom Stör ej-timmarna.
   Av: den klipper tills batteriet är lågt och stannar dockad, och Toolkit skickar heller aldrig ut den igen.
 - **Stör ej** (reglage) — den officiella appens Stör ej. På: klippningar får bara starta mellan **Starttid** och
@@ -224,9 +224,8 @@ oavsett om Ladda & återuppta automatiskt är på eller av (den officiella appen
 - **Återgå till laddstationen vid** / **Återuppta efter laddning till** — 5–95% i steg om 5%; återupptagningsnivån ligger alltid över återgångsnivån.
 - **Tider** *(v2.12.0)* — **Fasta tider** = den Starttid och Sluttid du själv ställer in. **Sol & dagg (automatiskt)** = Toolkit
   räknar ut tiderna varje dag utifrån klipparens position och skriver dem till klipparen, så att de gäller även när
-  Toolkit är stängd. **Börja klippa**: ett valt antal **Minuter efter soluppgången**, eller **När daggen har torkat** enligt
-  väderprognosen. **Sluta klippa**: **Vid solnedgången** (minus **Minuter före solnedgången**), eller **När daggen faller** enligt
-  prognosen — vilket kan vara långt efter mörkrets inbrott en torr kväll. Ett prognosval ber dig först godkänna att din
+  Toolkit är stängd. **Börja klippa**: ett valt antal **Minuter efter soluppgången**, eller **När daggen har torkat (väderprognos)**. **Sluta klippa**: **Vid solnedgången** (minus **Minuter före solnedgången**), eller **När daggen faller (väderprognos)**
+  — vilket kan vara långt efter mörkrets inbrott en torr kväll. Ett prognosval ber dig först godkänna att din
   klippares **område** (dess position avrundad till ungefär 11 km, aldrig den exakta platsen) delas med den kostnadsfria
   vädertjänsten Open-Meteo; prognosen hämtas först när du har godkänt, var 3:e timme och varje dag, och **Sluta dela** avslutar det. Om
   prognosen inte kan hämtas den dagen följer tiderna soluppgången + dina minuter och solnedgången, och statusraden säger det.
@@ -239,9 +238,9 @@ skickar ut klipparen igen efter en laddning. Om tiderna någon gång ser nedtona
 
 ## 🌐 Språk 🧰
 
-**Visa Toolkit på** ett av 17 språk: engelska (USA), engelska (Storbritannien), nederländska, tyska, franska,
-spanska, danska, finska, svenska, tjeckiska, slovakiska, ungerska, estniska, lettiska, litauiska, italienska
-och portugisiska. Varje flik, hjälphover, meddelande och wikilänk följer valet, och datum och tider
+**Visa Toolkit på** ett av 24 språk: engelska (USA), engelska (Storbritannien), nederländska, tyska, franska,
+spanska, danska, finska, svenska, tjeckiska, slovakiska, ungerska, estniska, lettiska, litauiska, italienska,
+portugisiska, förenklad kinesiska, polska, kroatiska, slovenska, norska, malajiska och tamil. Varje flik, hjälphover, meddelande och wikilänk följer valet, och datum och tider
 skrivs så som ditt språk skriver dem.
 
 Valet **sparas på servern**, så det gäller för hela installationen — varje
@@ -266,9 +265,9 @@ dem med den officiella appen.
 | **Klipp i regn** | Om klipparen ska klippa i regn. När den är av och regn upptäcks återgår klipparen till laddstationen och du får en avisering — och ett schema som startar under regn drar inte igång någon klippning. |
 | **Parkeringsbroms vid laddning** | En parkeringsbroms för laddstationen: **På** låser klipparens hjul medan den laddar så att den inte kan rulla eller knuffas bort från laddkontakterna. **Av** lämnar dem fria. *(Hette ”Laddningslås” före v1.48.1.)* |
 | **Väg tillbaka till laddstationen** | Vägen hem. **Direkt väg** kör rakt tillbaka över gräsmattan; **Följ kanten** går längs zonens kant i stället — längre, men den håller sig till gränsen. *(Ny i v1.48.1.)* |
-| **Ignorera ogräs & sly under förflyttning** | Den officiella appens omkopplare *(v2.12.0)*: med Smart hinderundvikning på låter **På** klipparen köra genom ogräs och tunn sly i stället för att styra runt dem; **Av** behandlar dem som hinder. Lagras på klipparen; visas bara när hinderundvikningen är Smart. |
+| **Ignorera ogräs & sly under förflyttning** | Den officiella appens omkopplare *(v2.12.0)*: med Smart hinderundvikning på låter **På** klipparen köra över ogräs och sly medan den förflyttar sig med knivarna avstängda (till en annan zon eller tillbaka till laddstationen) i stället för att styra runt dem; **Av** styr runt dem. Lagras på klipparen; går bara att använda när hinderundvikningen är Smart, och klipparen måste vara inaktiv för att den ska kunna ändras. |
 
-Alla tre lagras **på klipparen**, så de gäller även schemalagda klippningar och klippningar som startas från den
+Alla fyra lagras **på klipparen**, så de gäller även schemalagda klippningar och klippningar som startas från den
 officiella appen. När du ändrar en läser Toolkit tillbaka den från klipparen och rapporterar den som
 sparad först när klipparen har bekräftat det.
 
@@ -329,48 +328,21 @@ där du kan se och välja zonerna.
 
 👉 **[RTK- och länkvärmekartor](RTK-and-Link-Heat-Maps-sv)**
 
-## 🔑 Lösenord för instrumentpanelen
+## 🔑 Lösenord för instrumentpanelen — inte i Inställningar
 
 Lösenordet som skyddar själva webbsidan — skilt från ditt Lymow-konto. Det är det som
 hindrar någon annan på ditt nätverk (eller på internet, om du har aktiverat fjärrlänken) från att
 köra din klippare. Välj ett starkt.
 
-## 🔔 Uppdateringar ✅
+Det finns inget lösenordsreglage i Inställningar. Du anger det på Toolkits första skärm (**Skapa ett applösenord**, minst 4 tecken). För att ändra det använder du **Glömt lösenordet?** på upplåsningsskärmen: det rensar lösenordet så att du kan ange ett nytt, och av säkerhetsskäl loggar det också ut Toolkit från ditt Lymow-konto, så du loggar in i Lymow igen efteråt — tills du gör det stoppas schemalagda klippningar och säkerhetsvakterna. Dina kartor, säkerhetskopior och inställningar behålls. Se **[Första start och inloggning](First-Run-and-Sign-In-sv)**.
 
-Nytt i **v1.44.0**. Talar om när en ny version finns och kan, på Windows, macOS och Linux,
-installera den åt dig.
+Ett andra lås för samma skärm, **Tvåfaktorsautentisering**, finns i avsnittet **Säkerhet** —
+se **[Tvåfaktorsautentisering](Two-Factor-Authentication-sv)**.
 
-| Kontroll | Vad den gör |
-|---|---|
-| **Sök efter uppdateringar** | Kolla nu direkt i stället för att vänta på nästa schemalagda kontroll |
-| **Hur ofta** | Timmar, dagar, varje vecka, varje månad — eller aldrig |
-| **Installera uppdateringar automatiskt** | Av som standard. Installerar vid den tid du anger nedan |
-| **Installera kl.** | Tid på dygnet för automatiska installationer — välj en då klipparen normalt är dockad |
-| **Version att återgå till** | Gå tillbaka till en tidigare version (endast v1.44.0 och nyare) |
+## 🔔 Uppdateringar — en egen flik
 
-Den **installerar aldrig medan en klippare arbetar** — om **någon** klippare på kontot klipper, är pausad,
-dockar eller återvänder väntar uppdateringen tills alla är dockade eller inaktiva i stället för att hoppa över dagen
-(alla klippare sedan v2.8.1, inte bara den på skärmen).
-
-**v2.8.1 slår på automatiska uppdateringar en gång för varje installation** (vid tiden som anges här, när alla
-klippare är inaktiva), med ett meddelande; slår du av det här förblir det avstängt. På Linux och macOS installerar
-en uppdatering den nya versionens paket innan den byter ut någon fil.
-
-**Installera kl.** följer din sektion **Tidszon** ovan, inte
-klockan på maskinen som kör den — en NAS eller server är mycket ofta inställd på UTC. Åtgärdat i v1.45.0.
-
-På **Docker** och **Home Assistant** kan Toolkit inte byta ut sig självt, så dess egna kontroller för automatisk
-installation är dolda där: Docker uppdateras med `docker compose pull` (fliken Uppdateringar har steg-för-steg-
-instruktioner under **Slå på automatiska uppdateringar** med Watchtower, v2.8.1), och på Home Assistant slår Toolkit
-på Home Assistants egna **Automatisk uppdatering** och **Watchdog** för tillägget (v2.8.1) och visar båda
-reglagen här.
-
-Bara riktiga utgåvor erbjuds; testbyggen annonseras aldrig. Kontrollen frågar GitHubs offentliga
-utgåvesida vilken den nyaste versionen är — inget om dig eller din klippare skickas, och du kan
-stänga av den helt.
-
-Docker och Home Assistant visar meddelandet men uppdateras på sitt eget sätt — se
-**[Uppdatera](Updating-sv)**.
+Uppdateringar är inget avsnitt i Inställningar: sedan **v2.7.1** är det en egen flik, **Uppdateringar**, efter Inställningar. Sökning efter
+uppdateringar, automatiska installationer, installationstiden och **Version att återgå till** finns alla där — se **[Uppdatera](Updating-sv)**.
 
 ## Hittar du inte en inställning?
 

@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Calendar-and-Scheduling) · [🇳🇱 Nederlands](Calendar-and-Scheduling-nl) · [🇩🇪 Deutsch](Calendar-and-Scheduling-de) · [🇫🇷 Français](Calendar-and-Scheduling-fr) · [🇪🇸 Español](Calendar-and-Scheduling-es) · **🇩🇰 Dansk** · [🇫🇮 Suomi](Calendar-and-Scheduling-fi) · [🇸🇪 Svenska](Calendar-and-Scheduling-sv) · [🇨🇿 Čeština](Calendar-and-Scheduling-cs) · [🇸🇰 Slovenčina](Calendar-and-Scheduling-sk) · [🇭🇺 Magyar](Calendar-and-Scheduling-hu) · [🇪🇪 Eesti](Calendar-and-Scheduling-et) · [🇱🇻 Latviešu](Calendar-and-Scheduling-lv) · [🇱🇹 Lietuvių](Calendar-and-Scheduling-lt) · [🇮🇹 Italiano](Calendar-and-Scheduling-it) · [🇵🇹 Português](Calendar-and-Scheduling-pt)
+🌐 [🇬🇧 English](Calendar-and-Scheduling) · [🇳🇱 Nederlands](Calendar-and-Scheduling-nl) · [🇩🇪 Deutsch](Calendar-and-Scheduling-de) · [🇫🇷 Français](Calendar-and-Scheduling-fr) · [🇪🇸 Español](Calendar-and-Scheduling-es) · **🇩🇰 Dansk** · [🇫🇮 Suomi](Calendar-and-Scheduling-fi) · [🇸🇪 Svenska](Calendar-and-Scheduling-sv) · [🇨🇿 Čeština](Calendar-and-Scheduling-cs) · [🇸🇰 Slovenčina](Calendar-and-Scheduling-sk) · [🇭🇺 Magyar](Calendar-and-Scheduling-hu) · [🇪🇪 Eesti](Calendar-and-Scheduling-et) · [🇱🇻 Latviešu](Calendar-and-Scheduling-lv) · [🇱🇹 Lietuvių](Calendar-and-Scheduling-lt) · [🇮🇹 Italiano](Calendar-and-Scheduling-it) · [🇵🇹 Português](Calendar-and-Scheduling-pt) · [🇨🇳 简体中文](Calendar-and-Scheduling-zh) · [🇵🇱 Polski](Calendar-and-Scheduling-pl) · [🇭🇷 Hrvatski](Calendar-and-Scheduling-hr) · [🇸🇮 Slovenščina](Calendar-and-Scheduling-sl) · [🇳🇴 Norsk bokmål](Calendar-and-Scheduling-nb) · [🇲🇾 Bahasa Melayu](Calendar-and-Scheduling-ms) · [🇮🇳 தமிழ்](Calendar-and-Scheduling-ta)
 
 # 🗓️ Kalender og planlægning
 
@@ -66,8 +66,8 @@ Dit til/fra-valg huskes og tjekkes igen, hver gang du forbinder eller skifter pl
 Start fra **Planlæg en klipning** på enten fanen Oversigt eller Kalender.
 
 **Hvornår den starter** *(v2.9.2)*: en planlagt klipning venter, til batteriet når genoptagelsesniveauet for **Genoplad og genoptag**
-(**80%**, når Genoplad og genoptag er slået fra), og med Genoplad og genoptag slået til starter den kun inden for sit tidsrum
-**Starttidspunkt – Sluttidspunkt**. Hvis det løber ud for dagen, bliver klipningen **sprunget over**, og du får besked (hændelsesloggen og en
+(**80%**, når Genoplad og genoptag automatisk er slået fra), og med **Forstyr ikke** slået til starter den kun inden for sit tidsrum
+**Starttidspunkt – Sluttidspunkt** — uanset om Genoplad og genoptag automatisk er slået til eller fra *(v2.12)*. Med Forstyr ikke slået fra kan den starte når som helst på døgnet. Hvis tidsrummet løber ud for dagen, bliver klipningen **sprunget over**, og du får besked (hændelsesloggen og en
 notifikation på telefonen). En start, som plæneklipperen ikke reagerer på, forsøges igen.
 
 **Zonerækkefølge** *(v2.9.2)*: **Vælg zoner…** viser dine zoner i den **Klipperækkefølge**, du sætter flueben ved dem; træk i en for at flytte den.
@@ -75,7 +75,7 @@ Zoner på andre gemte kort klippes kort for kort, i den rækkefølge hvert kort 
 
 ### Gentagelsesregler
 
-- **Én gang**, **ugentligt** eller **lige/ulige dage**.
+- **Én gang (en dato)**, **Ugentligt (dage)** eller **Lige dage** / **Ulige dage**.
 - **Flere klipninger samme dag**, som kører **én efter én** — den næste starter, når
   den forrige er færdig. (En klipnings længde kan ikke kendes på forhånd, så kædning er den
   eneste måde at gøre dette korrekt på.)
@@ -133,7 +133,7 @@ På enhver klipning i kalenderen kører **Klip igen** enten de samme zoner **med
    eget afsnit siden v1.45.0 og værd at tjekke først. Den zone afgør også, **hvilken dag** hver
    klipning arkiveres under i denne kalender; før v1.45.0 brugte den browserens zone, så en
    klipning sent om aftenen kunne dukke op på den forkerte dag.
-3. **Plæneklipperen kunne ikke starte** — stod i ladestationen med en fejl, lavt batteri eller „klip i regnvejr“ slået
+3. **Plæneklipperen kunne ikke starte** — stod i ladestationen med en fejl, lavt batteri eller „Klip i regnvejr“ slået
    fra under regn. Tjek **Hændelsesloggen** i **[Avancerede data](Advanced-Data-Tab-da)**.
 4. **En tidligere opgave samme dag var ikke færdig** — kædede opgaver venter på den foregående.
 5. **Kamp om forbindelsen** — hvis den officielle app eller en anden Toolkit-installation holdt

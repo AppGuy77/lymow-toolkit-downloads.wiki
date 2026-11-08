@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Updating) · [🇳🇱 Nederlands](Updating-nl) · [🇩🇪 Deutsch](Updating-de) · [🇫🇷 Français](Updating-fr) · [🇪🇸 Español](Updating-es) · [🇩🇰 Dansk](Updating-da) · [🇫🇮 Suomi](Updating-fi) · [🇸🇪 Svenska](Updating-sv) · [🇨🇿 Čeština](Updating-cs) · **🇸🇰 Slovenčina** · [🇭🇺 Magyar](Updating-hu) · [🇪🇪 Eesti](Updating-et) · [🇱🇻 Latviešu](Updating-lv) · [🇱🇹 Lietuvių](Updating-lt) · [🇮🇹 Italiano](Updating-it) · [🇵🇹 Português](Updating-pt)
+🌐 [🇬🇧 English](Updating) · [🇳🇱 Nederlands](Updating-nl) · [🇩🇪 Deutsch](Updating-de) · [🇫🇷 Français](Updating-fr) · [🇪🇸 Español](Updating-es) · [🇩🇰 Dansk](Updating-da) · [🇫🇮 Suomi](Updating-fi) · [🇸🇪 Svenska](Updating-sv) · [🇨🇿 Čeština](Updating-cs) · **🇸🇰 Slovenčina** · [🇭🇺 Magyar](Updating-hu) · [🇪🇪 Eesti](Updating-et) · [🇱🇻 Latviešu](Updating-lv) · [🇱🇹 Lietuvių](Updating-lt) · [🇮🇹 Italiano](Updating-it) · [🇵🇹 Português](Updating-pt) · [🇨🇳 简体中文](Updating-zh) · [🇵🇱 Polski](Updating-pl) · [🇭🇷 Hrvatski](Updating-hr) · [🇸🇮 Slovenščina](Updating-sl) · [🇳🇴 Norsk bokmål](Updating-nb) · [🇲🇾 Bahasa Melayu](Updating-ms) · [🇮🇳 தமிழ்](Updating-ta)
 
 # Aktualizácia
 
@@ -22,7 +22,7 @@ Vaše dáta zostávajú v každom prípade zachované.
 
 ## Upozornenie na aktualizáciu
 
-Keď je k dispozícii nová verzia, vedľa **📖** v hlavičke sa objaví blikajúce **⚠️**. Kliknutím
+Keď je k dispozícii nová verzia, v hlavičke sa za **☕ Prispieť** objaví blikajúce **⚠️**. Kliknutím
 zobrazíte, čo sa zmenilo, a potom **Aktualizovať teraz** (Windows, macOS, Linux).
 
 Upozornenie sa zobrazí, aj keď je kosačka offline alebo nie je pripojená žiadna kosačka *(v2.8.4)*: Toolkit aktualizácie
@@ -45,8 +45,8 @@ Od **v2.7.1** sú Aktualizácie **samostatnou kartou** vedľa kariet Prehľad, O
 
 | Nastavenie | Čo robí |
 |---|---|
-| **Skontrolovať aktualizácie** | Skontroluje hneď teraz, namiesto čakania na ďalšiu plánovanú kontrolu |
-| **Ako často** | Hodiny, dni, týždenne, mesačne — alebo nikdy |
+| **Skontrolovať aktualizácie** (rozbaľovací zoznam) | Ako často kontrolovať: každé 4 alebo 12 hodín, denne, týždenne, mesačne — alebo nikdy |
+| **Skontrolovať aktualizácie** (tlačidlo) | Skontroluje hneď teraz, namiesto čakania na ďalšiu plánovanú kontrolu |
 | **Inštalovať aktualizácie automaticky** | Inštaluje v čase, ktorý si zvolíte. **v2.8.1 túto možnosť raz zapne v každej inštalácii**, s oznámením — ak ju tu vypnete, zostane vypnutá |
 | **Inštalovať o** | Denný čas automatických inštalácií — zvoľte taký, keď je kosačka bežne v stanici |
 | **Verzia na vrátenie** | Návrat na staršiu verziu |
@@ -78,8 +78,8 @@ Použite **Aktualizovať teraz** alebo stiahnite novší **`.msi`** a spustite h
 cez existujúcu verziu — akákoľvek verzia cez akúkoľvek inú — a po sebe upratá. Služba sa reštartuje
 sama a ikona v oblasti oznámení sa vráti.
 
-Prechádzate zo starej inštalácie **`.exe`**? Najprv ju odinštalujte v Nastavenia → Aplikácie a potom
-nainštalujte `.msi`.
+Prechádzate zo starej inštalácie **`.exe`**? Použite **Aktualizovať teraz** alebo spustite `.msi` — prevezme rovnakú službu aj
+inštalačný priečinok a odstráni starú položku `.exe` z Pridať alebo odstrániť programy. Najprv nič odinštalovať netreba.
 
 **Miesto na disku.** Až do verzie v1.46.1 si každý počítač, ktorý sa niekedy aktualizoval, ponechal
 posledný použitý inštalátor — približne **143 MB**, spolu s inštalačným denníkom — a nič ho nikdy
@@ -142,12 +142,12 @@ services:
 Potom `docker compose pull && docker compose up -d`. Odvtedy sú aktualizácie len stiahnutím.
 Váš priečinok `./data` — prihlásenie, nastavenia, zálohy máp — zostane nedotknutý.
 
-**Na automatické aktualizácie** spustite popri ňom [Watchtower](https://containrrr.dev/watchtower/):
+**Na automatické aktualizácie** spustite popri ňom [Watchtower](https://hub.docker.com/r/nickfedor/watchtower) (udržiavanú odnož, ktorú používa karta Aktualizácie):
 
 ```bash
 docker run -d --name watchtower --restart unless-stopped \
   -v /var/run/docker.sock:/var/run/docker.sock \
-  containrrr/watchtower --cleanup lymow-toolkit
+  nickfedor/watchtower --cleanup lymow-toolkit
 ```
 
 Ničím z toho sa váš priečinok `./data` nedotkne.

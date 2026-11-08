@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](FAQ) · [🇳🇱 Nederlands](FAQ-nl) · [🇩🇪 Deutsch](FAQ-de) · [🇫🇷 Français](FAQ-fr) · [🇪🇸 Español](FAQ-es) · [🇩🇰 Dansk](FAQ-da) · [🇫🇮 Suomi](FAQ-fi) · **🇸🇪 Svenska** · [🇨🇿 Čeština](FAQ-cs) · [🇸🇰 Slovenčina](FAQ-sk) · [🇭🇺 Magyar](FAQ-hu) · [🇪🇪 Eesti](FAQ-et) · [🇱🇻 Latviešu](FAQ-lv) · [🇱🇹 Lietuvių](FAQ-lt) · [🇮🇹 Italiano](FAQ-it) · [🇵🇹 Português](FAQ-pt)
+🌐 [🇬🇧 English](FAQ) · [🇳🇱 Nederlands](FAQ-nl) · [🇩🇪 Deutsch](FAQ-de) · [🇫🇷 Français](FAQ-fr) · [🇪🇸 Español](FAQ-es) · [🇩🇰 Dansk](FAQ-da) · [🇫🇮 Suomi](FAQ-fi) · **🇸🇪 Svenska** · [🇨🇿 Čeština](FAQ-cs) · [🇸🇰 Slovenčina](FAQ-sk) · [🇭🇺 Magyar](FAQ-hu) · [🇪🇪 Eesti](FAQ-et) · [🇱🇻 Latviešu](FAQ-lv) · [🇱🇹 Lietuvių](FAQ-lt) · [🇮🇹 Italiano](FAQ-it) · [🇵🇹 Português](FAQ-pt) · [🇨🇳 简体中文](FAQ-zh) · [🇵🇱 Polski](FAQ-pl) · [🇭🇷 Hrvatski](FAQ-hr) · [🇸🇮 Slovenščina](FAQ-sl) · [🇳🇴 Norsk bokmål](FAQ-nb) · [🇲🇾 Bahasa Melayu](FAQ-ms) · [🇮🇳 தமிழ்](FAQ-ta)
 
 # Vanliga frågor
 
@@ -14,7 +14,7 @@ Nej. Det är ett oberoende communityprojekt — **inte knutet till, godkänt av 
 Nej. Det är gratis och öppen källkod (GNU AGPL v3).
 
 **Ersätter det den officiella appen?**
-Nej — det kompletterar den. Kartläggning (rita, dela, slå ihop zoner) sker fortfarande i den officiella appen. Allt annat är i regel trevligare här.
+Nej — det kompletterar den. Vissa saker, till exempel firmwareuppdateringar, görs fortfarande i den officiella appen. Kartredigering fungerar i båda: från v2.11.0 kan Toolkits **[fliken Fjärrstyrning](Remote-Tab-sv)** byta namn på, ta bort, slå ihop och dela zoner och, med **✏️ Redigera karta**, skapa zoner, förbjudna zoner och passager genom att köra klipparen.
 
 **Upphäver det min garanti?**
 Det pratar med din klippare på samma sätt som den officiella appen, med ditt eget konto. Men du ansvarar själv för att följa dina garantivillkor och lokala lagar. Se **[Säkerhet och ansvarsfriskrivning](Safety-and-Disclaimer-sv)**.
@@ -23,7 +23,7 @@ Det pratar med din klippare på samma sätt som den officiella appen, med ditt e
 
 ### Kan jag använda Toolkit på mitt eget språk?
 
-Ja. Inställningar → **Språk** erbjuder 17 språk, och inloggningsskärmen har samma väljare. Valet sparas på servern, så varje enhet som öppnar Toolkit följer det. Wikisidor som finns på ditt språk länkas från 📚-knappen på ditt språk; sidor som inte översatts ännu öppnas på engelska. Se [Inställningar](Settings-Tab#-language-).
+Ja. Inställningar → **Språk** erbjuder 24 språk, och inloggningsskärmen har samma väljare. Valet sparas på servern, så varje enhet som öppnar Toolkit följer det. Wikisidor som finns på ditt språk länkas från 📚-knappen på ditt språk; sidor som inte översatts ännu öppnas på engelska. Se [Inställningar](Settings-Tab-sv#-språk-).
 
 ## Att köra det
 
@@ -43,7 +43,7 @@ Inte riktigt — Lymow-molnet tillåter **en anslutning per konto**, så två in
 Ja. Välj klipparen i sidhuvudet. Varje klippares karta hålls strikt isolerad så att ett kommando aldrig kan träffa fel klippare.
 
 **Vilka regioner stöds?**
-US, Europa, Sydney, Hong Kong och Singapore — välj den som ditt Lymow-konto tillhör.
+USA, östra (Ohio) — Amerika, Europa (Irland), Asien och Stillahavsområdet (Sydney), Asien och Stillahavsområdet (Hongkong) och Asien och Stillahavsområdet (Singapore) — välj den som ditt Lymow-konto tillhör.
 
 ---
 
@@ -68,8 +68,8 @@ Ja — det är **RTK-precisionsvakten**, med en separat **länkvakt** för när 
 **Varför visas knivhastigheten som Eco/Standard/Power/Turbo i stället för varv per minut?**
 För att det är vad klipparen faktiskt tar emot — fyra nivåer. Tidigare versioner erbjöd ett rpm-värde som klipparen begränsade till max, vilket innebar att kniven gick på **Turbo hela tiden**. Att visa namnen är ärligt. Det *uppmätta* varvtalet finns i diagnostiken under **[Avancerade data](Advanced-Data-Tab-sv)**.
 
-**Varför kan jag inte ändra klipphastigheten under en klippning?**
-Det finns inget molnkommando för det — i den officiella appen är den kontrollen enbart via Bluetooth. Klipphastigheten gäller vid **starten** av en klippning. Toolkit visar inte ett reglage som inte skulle göra något.
+**Kan jag ändra klipphastigheten under en klippning?**
+Ja, från v2.13: medan en klippning pågår visar **Klipparinställningar** en panel **Bara den här klippningen** — klipphöjd, klipphastighet och knivhastighet för den pågående klippningen, utan att röra dina sparade zoninställningar. Tillämpar du medan klipparen klipper pausar den, gör ändringen och återupptar; panelen visar om klipparen godtog den.
 
 **Varför står det ”precision” och inte ”noggrannhet”?**
 För att det är olika saker, och siffran klipparen rapporterar är den första. **Precision** är hur snävt klipparen tror sig veta sin position — siffran ±0,02 m. **Noggrannhet** är hur nära den positionen faktiskt är där maskinen verkligen står. Man kan vara extremt precis och helt fel: en självsäker fix som ligger en meter fel är precis och onoggrann. Toolkit ser bara klipparens egen precisionsuppskattning, så det är det den kallar det.
@@ -77,8 +77,8 @@ För att det är olika saker, och siffran klipparen rapporterar är den första.
 **Kan jag ställa in vakterna olika i olika delar av trädgården?**
 Ja — båda två, per zon och per passage. Precisionsgränserna kan vara lösare på öppen mark och strängare vid en väg; länkvakten kan sättas att ignorera svaga länkar, eller att inte pausa alls, i en bekräftad LoRa-dödfläck där klipparen navigerar bra på kameran. Där zoner överlappar vinner den strängaste inställningen. Se **[RTK- och länkvärmekartor](RTK-and-Link-Heat-Maps-sv)**.
 
-**Min docka står i ett garage och klipparen åker inte ut. Vad ska jag ställa in?**
-Höj **Hoppa över nära dockan** — finns för både precisionsskyddet och länkskyddet, upp till
+**Min laddstation står i ett garage och klipparen åker inte ut. Vad ska jag ställa in?**
+Höj **Hoppa över nära laddstationen** — finns för både precisionsskyddet och länkskyddet, upp till
 15 m. Inom den radien håller skydden tyst, och det är rätt: Lymows egen dockning och avfärd använder kameran, inte
 satellitfixen.
 
@@ -89,7 +89,7 @@ Använd **Avbryt** i stället för Klart — varje inställningsfönster har en,
 Fräschhet krediterar bara zoner som en **slutförd** klippning faktiskt rapporterade som klippta. Den gissar aldrig. En avbruten klippning räknas inte.
 
 **Varför ligger satellitfotot förskjutet mot mina zoner?**
-Satellitbilder ligger oftast någon meter fel. Använd **🔓 Lås / justera bild** för att dra
+Satellitbilder ligger oftast någon meter fel. Använd **🔓 Lås upp bilder** för att dra
 *fotot* på plats — **dina zoner flyttas aldrig**. Justeringen är en enda inställning per plats och
 bildleverantör, gemensam för alla klippare där, varje webbläsare och kamerornas minikartor. Med två eller fler
 RTK-baser får varje bas sin egen: **Inställningar → Multiple RTK → Rikta in bilder** *(v2.8.0)*.
@@ -98,14 +98,13 @@ RTK-baser får varje bas sin egen: **Inställningar → Multiple RTK → Rikta i
 Ja — **Använd flera kartor**. Båda kartorna måste dela samma laddstation och RTK-bas. Den officiella appen kan inte göra det alls.
 
 **Kan jag byta namn på en zon utan Bluetooth?**
-Ja, via molnet, och Toolkit läser tillbaka kartan för att bekräfta att det tillämpades. Namnbytet syns även i den officiella appen.
+Ja, via molnet, och Toolkit läser tillbaka kartan för att bekräfta att det tillämpades. Namnbytet syns även i den officiella appen. Från v2.11.0 kan **[fliken Fjärrstyrning](Remote-Tab-sv)** också ta bort, slå ihop och dela zoner, och **✏️ Redigera karta** skapar nya zoner, förbjudna zoner och passager och ritar om gränser genom att du kör klipparen med livebilden — allt utan Bluetooth.
 
 **Stöder det klippning av endast kanten eller endast mitten?**
 Klippordning erbjuder **Mitten först**, **Kanten först** och **Endast mitten**. Se **[Klippinställningar](Cutting-Settings-Explained-sv)**.
 
 **Kan jag exportera mina data?**
-Ja — RTK-loggar exporteras till CSV/TXT, Händelseloggen har **📋 Kopiera** och **⬇️ Ladda ner (.txt)**, och kartsäkerhetskopior kan
-laddas ner som en `.zip` från en webbläsare på datorn.
+Ja — RTK-loggar exporteras till CSV/TXT, Händelseloggen har **📋 Kopiera** och **⬇️ Ladda ner (.txt)**, och **Inställningar → Säkerhetskopiera och återställ → Ladda ner inställningar** sparar alla inställningar plus den klippta färgen, fräschhetsposten och värmekartorna i en enda fil. Kartsäkerhetskopior är återställningspunkter som sparas i ditt Lymow-konto (**Inställningar → Kartor**).
 
 ---
 
@@ -130,10 +129,10 @@ Till Lymow-molnet, precis som med den officiella appen. De lagras på **din** ma
 Ingen analys från tredje part, ingen telemetri till projektet. Din karta, historik och dina inställningar stannar i Toolkits datamapp på din dator.
 
 **Är fjärrlänken säker?**
-Den exponerar din instrumentpanel mot internet, skyddad av ditt lösenord för instrumentpanelen. Använd ett starkt, unikt lösenord, eller håll dig till åtkomst via lokalt nätverk/VPN. Den är av om du inte aktiverar den. Se **[Fjärråtkomst](Remote-Access-and-Phone-sv)**.
+Den exponerar din instrumentpanel mot internet, skyddad av ditt lösenord för instrumentpanelen. Använd ett starkt, unikt lösenord, eller håll dig till åtkomst via lokalt nätverk/VPN. Den är på som standard; slå av **Bortaåtkomst** (i listen högst upp på instrumentpanelen) så stängs länken ner, inte bara döljs. Se **[Fjärråtkomst](Remote-Access-and-Phone-sv)**.
 
-**Varför flaggar Windows Defender .exe-filen?**
-Falskt larm för osignerat installationsprogram. Använd **`.msi`**. Detaljer i **[Installera på Windows](Install-Windows-sv)**.
+**Varför flaggade Windows Defender .exe-filen?**
+Ett falskt larm för osignerade installationsprogram. `.exe` publiceras inte längre — **`.msi`** är installationsprogrammet för Windows, och Defender lämnar det i fred. Detaljer i **[Installera på Windows](Install-Windows-sv)**.
 
 ---
 

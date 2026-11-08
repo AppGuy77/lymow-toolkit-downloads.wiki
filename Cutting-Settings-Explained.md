@@ -1,4 +1,4 @@
-🌐 **🇬🇧 English** · [🇳🇱 Nederlands](Cutting-Settings-Explained-nl) · [🇩🇪 Deutsch](Cutting-Settings-Explained-de) · [🇫🇷 Français](Cutting-Settings-Explained-fr) · [🇪🇸 Español](Cutting-Settings-Explained-es) · [🇩🇰 Dansk](Cutting-Settings-Explained-da) · [🇫🇮 Suomi](Cutting-Settings-Explained-fi) · [🇸🇪 Svenska](Cutting-Settings-Explained-sv) · [🇨🇿 Čeština](Cutting-Settings-Explained-cs) · [🇸🇰 Slovenčina](Cutting-Settings-Explained-sk) · [🇭🇺 Magyar](Cutting-Settings-Explained-hu) · [🇪🇪 Eesti](Cutting-Settings-Explained-et) · [🇱🇻 Latviešu](Cutting-Settings-Explained-lv) · [🇱🇹 Lietuvių](Cutting-Settings-Explained-lt) · [🇮🇹 Italiano](Cutting-Settings-Explained-it) · [🇵🇹 Português](Cutting-Settings-Explained-pt)
+🌐 **🇬🇧 English** · [🇳🇱 Nederlands](Cutting-Settings-Explained-nl) · [🇩🇪 Deutsch](Cutting-Settings-Explained-de) · [🇫🇷 Français](Cutting-Settings-Explained-fr) · [🇪🇸 Español](Cutting-Settings-Explained-es) · [🇩🇰 Dansk](Cutting-Settings-Explained-da) · [🇫🇮 Suomi](Cutting-Settings-Explained-fi) · [🇸🇪 Svenska](Cutting-Settings-Explained-sv) · [🇨🇿 Čeština](Cutting-Settings-Explained-cs) · [🇸🇰 Slovenčina](Cutting-Settings-Explained-sk) · [🇭🇺 Magyar](Cutting-Settings-Explained-hu) · [🇪🇪 Eesti](Cutting-Settings-Explained-et) · [🇱🇻 Latviešu](Cutting-Settings-Explained-lv) · [🇱🇹 Lietuvių](Cutting-Settings-Explained-lt) · [🇮🇹 Italiano](Cutting-Settings-Explained-it) · [🇵🇹 Português](Cutting-Settings-Explained-pt) · [🇨🇳 简体中文](Cutting-Settings-Explained-zh) · [🇵🇱 Polski](Cutting-Settings-Explained-pl) · [🇭🇷 Hrvatski](Cutting-Settings-Explained-hr) · [🇸🇮 Slovenščina](Cutting-Settings-Explained-sl) · [🇳🇴 Norsk bokmål](Cutting-Settings-Explained-nb) · [🇲🇾 Bahasa Melayu](Cutting-Settings-Explained-ms) · [🇮🇳 தமிழ்](Cutting-Settings-Explained-ta)
 
 # Cutting Settings Explained
 
@@ -64,8 +64,8 @@ on the mower, so the run doesn't have to be split up.
 Per-zone settings are ✅ **stored on the mower**: path spacing, pattern, cross-cut angle, mow
 order, perimeter laps and direction, no-go laps, obstacle detection, edge following, outer
 discharge, cut height, mowing speed and blade speed all save to the zone you selected. Zones you
-haven't customized follow your global settings and change with them. **Map config scan**
-(Settings → Advanced) lists, for every zone, what it stores on its own and what it will mow with.
+haven't customized follow your global settings and change with them. **Scan map config (path spacing etc.)**
+(Advanced Data → Firmware field scan) lists, for every zone, what it stores on its own and what it will mow with.
 
 ---
 
@@ -81,8 +81,8 @@ your next mow.
 | **Path spacing** | **25 / 30 / 35 cm** — the values the mower accepts. |
 | **Blade speed** | **Eco · Standard · Power · Turbo**, shown as four buttons with your setting highlighted *(v1.47.1)* — see below. |
 
-**Channel travel** sits at the bottom of the panel under its own heading: **channel deck height**,
-**channel obstacle detection** (default **Smart**) and **raise the omni-wheels**. These configure
+**Channel travel** sits at the bottom of the panel under its own heading: **Channel deck height**,
+**Channel obstacle detection** (default **Smart**) and **Raise the omni-wheels on channels**. These configure
 the channels themselves, so they are machine-wide — they apply whether or not you have zones
 selected. They are saved by the toolkit and **re-applied at every mow start**, so they can't
 quietly revert to the mower's defaults.
@@ -120,16 +120,16 @@ These are written into the map itself, the same careful way the official app doe
 | **Cut angle** | **Optimized**, or a fixed angle 0–180° — also with cross-cut on (v2.12.0) |
 | **Cross-cut angle** | The crossing angle used by Chess Board, relative to the first pass |
 | **Cross-cut paint color** | The color the map paints the crossing sweep (v1.47) |
-| **Cross-cut transparency** | How see-through that color is, so you can compare the two sweeps (v1.47) |
+| **Paint opacity** | How see-through that color is (20–100%), so you can compare the two sweeps (v1.47) |
 | **Path spacing** | **25 / 30 / 35 cm** (the values the mower accepts) |
 | **Mow order** | **Interior first**, **Perimeter first**, or **Interior only** |
 | **Perimeter laps** | How many edge laps |
 | **Perimeter direction** | **Clockwise**, **Counter-clockwise**, or **Random** |
 | **No-go border laps** | Laps around no-go areas |
-| **Obstacle avoidance** | On/off |
-| **Perimeter obstacle detection** | On/off |
-| **Edge following** | **Precise** or **Offset** |
-| **Outer discharge** | On/off |
+| **Obstacle avoidance** | **None**, **Touch only**, **Smart** or **Smart (avoid weeds while traveling)** |
+| **Perimeter obstacle detection** | **None**, **Touch only** or **Smart** |
+| **Precise edge following** | On/off |
+| **Disable outer discharge** | On/off |
 
 **Every one of these is confirmed on the mower after it's written** — including settings set to
 their "off" or zero value. That matters: those used to be silently dropped on the way to the
@@ -143,7 +143,7 @@ actually applied. If a write doesn't confirm, the toolkit tells you instead of c
 | Pattern | What it does |
 |---|---|
 | **Zigzag** | The standard back-and-forth. |
-| **Chess Board** | Cross-cut / checkered — two crossing passes, at your chosen crossing angle. |
+| **Chess Board (cross-cut)** | Cross-cut / checkered — two crossing passes, at your chosen crossing angle. |
 | **Adaptive Zigzag** | Zigzag that adapts to the zone shape. |
 
 The checkered pattern is sent with the exact combination of settings the mower needs to lay
@@ -159,11 +159,11 @@ The crossing sweep is now painted in **its own color** — orange by default —
 Anywhere it has not reached yet still shows as mowed underneath, so a miss stands out while it is
 still worth doing something about.
 
-Both the color and **how see-through it is** sit right next to the **Cross-cut** checkbox, here and
+Both the color and **Paint opacity** (how see-through it is) sit right next to the **Cross-cut** checkbox, here and
 in the multi-pass panel. It is one setting: change it in either place and the other follows. Turn
-the transparency down to see the first sweep through the second and compare them.
+**Paint opacity** down to see the first sweep through the second and compare them.
 
-Both colors stay on the map after the mow — through a completed mow, a cancelled one, and a return
+Both colors stay on the map after the mow — through a completed mow, a canceled one, and a return
 to the dock. Starting a new mow clears the paint **only for the zones that mow will actually cut**;
 everything else stays as you left it. The 🗑️ button still clears everything for that mower.
 
@@ -196,7 +196,7 @@ at 2". Your normal settings are put back automatically when the run ends.
 **Zones bigger than one charge work.** If the battery runs down mid-pass, the mower docks,
 recharges, and finishes that pass by itself (its Recharge & Resume behavior) — the run holds
 and the next pass is sent only when the current pass genuinely ends. The Overview shows
-"Pass 1 of 2 on hold — recharging" while it waits. If Recharge & Resume is off on the mower,
+"Multi-pass · Pass 1/2 on hold" while it waits. If Recharge & Resume is off on the mower,
 the run waits at the dock until you resume the unfinished pass yourself.
 
 **Do Not Disturb hours work too** *(v2.13)*. If they begin mid-run the mower parks for them with its mow
@@ -218,7 +218,7 @@ The crossing angle is set right there too. Since v2.12.0 a cross-cut pass keeps 
 chose (Optimized or your own) — the crossing angle is relative to that first pass, the way the official app
 3.0.10 does it. Your normal pattern is restored when the run finishes.
 
-**Regular-pass cut angle** lets the non-cross passes use a fixed angle even while you're
+**Cut angle** lets the non-cross passes use a fixed angle even while you're
 cross-cutting, and **Cut each pass at a different angle** fans the passes out *from* your angle (not
 from 0°). That box is unavailable only when there's nothing to rotate from — an Optimized angle with
 no cross-cut pass.
@@ -261,11 +261,11 @@ Select the other zone → set your normal settings → Save → **Selected zones
 its own settings.
 
 **"It scalps near the edge."**
-Try **Edge following: Offset** and fewer perimeter laps, and check the cut height in that zone
+Try **Precise edge following** off and fewer perimeter laps, and check the cut height in that zone
 specifically.
 
 **"The checkered look isn't showing."**
-Pattern = **Chess Board**, and set a **cross-cut angle** clearly different from the main cut
+**Mow pattern** = **Chess Board (cross-cut)**, and set a **cross-cut angle** clearly different from the main cut
 angle (45–90° apart reads best).
 
 

@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Calendar-and-Scheduling) · [🇳🇱 Nederlands](Calendar-and-Scheduling-nl) · [🇩🇪 Deutsch](Calendar-and-Scheduling-de) · [🇫🇷 Français](Calendar-and-Scheduling-fr) · [🇪🇸 Español](Calendar-and-Scheduling-es) · [🇩🇰 Dansk](Calendar-and-Scheduling-da) · [🇫🇮 Suomi](Calendar-and-Scheduling-fi) · [🇸🇪 Svenska](Calendar-and-Scheduling-sv) · [🇨🇿 Čeština](Calendar-and-Scheduling-cs) · [🇸🇰 Slovenčina](Calendar-and-Scheduling-sk) · [🇭🇺 Magyar](Calendar-and-Scheduling-hu) · [🇪🇪 Eesti](Calendar-and-Scheduling-et) · [🇱🇻 Latviešu](Calendar-and-Scheduling-lv) · **🇱🇹 Lietuvių** · [🇮🇹 Italiano](Calendar-and-Scheduling-it) · [🇵🇹 Português](Calendar-and-Scheduling-pt)
+🌐 [🇬🇧 English](Calendar-and-Scheduling) · [🇳🇱 Nederlands](Calendar-and-Scheduling-nl) · [🇩🇪 Deutsch](Calendar-and-Scheduling-de) · [🇫🇷 Français](Calendar-and-Scheduling-fr) · [🇪🇸 Español](Calendar-and-Scheduling-es) · [🇩🇰 Dansk](Calendar-and-Scheduling-da) · [🇫🇮 Suomi](Calendar-and-Scheduling-fi) · [🇸🇪 Svenska](Calendar-and-Scheduling-sv) · [🇨🇿 Čeština](Calendar-and-Scheduling-cs) · [🇸🇰 Slovenčina](Calendar-and-Scheduling-sk) · [🇭🇺 Magyar](Calendar-and-Scheduling-hu) · [🇪🇪 Eesti](Calendar-and-Scheduling-et) · [🇱🇻 Latviešu](Calendar-and-Scheduling-lv) · **🇱🇹 Lietuvių** · [🇮🇹 Italiano](Calendar-and-Scheduling-it) · [🇵🇹 Português](Calendar-and-Scheduling-pt) · [🇨🇳 简体中文](Calendar-and-Scheduling-zh) · [🇵🇱 Polski](Calendar-and-Scheduling-pl) · [🇭🇷 Hrvatski](Calendar-and-Scheduling-hr) · [🇸🇮 Slovenščina](Calendar-and-Scheduling-sl) · [🇳🇴 Norsk bokmål](Calendar-and-Scheduling-nb) · [🇲🇾 Bahasa Melayu](Calendar-and-Scheduling-ms) · [🇮🇳 தமிழ்](Calendar-and-Scheduling-ta)
 
 # 🗓️ Kalendorius ir tvarkaraščiai
 
@@ -66,8 +66,8 @@ Jūsų įjungimo / išjungimo pasirinkimas įsimenamas ir iš naujo tikrinamas k
 Pradėkite nuo **Suplanuoti pjovimą** skirtuke Apžvalga arba Kalendorius.
 
 **Kada jis prasideda** *(v2.9.2)*: suplanuotas pjovimas laukia, kol akumuliatorius pasieks funkcijos **Įkrovimas ir tęsimas** tęsimo lygį
-(**80%**, kai funkcija „Įkrovimas ir tęsimas“ išjungta), o kai ji įjungta, prasideda tik intervale **Pradžios laikas – Pabaigos laikas**.
-Jei tą dieną šis laikas baigiasi, pjovimas **praleidžiamas** ir jums apie tai pranešama (įvykių žurnale ir pranešimu telefone).
+(**80%**, kai „Automatinis įkrovimas ir tęsimas“ išjungtas), o kai įjungta funkcija **Netrukdyti**, prasideda tik intervale **Pradžios laikas – Pabaigos laikas**
+— nesvarbu, ar „Automatinis įkrovimas ir tęsimas“ įjungtas, ar išjungtas *(v2.12)*. Kai „Netrukdyti“ išjungta, pjovimas gali prasidėti bet kuriuo metu. Jei tą dieną šis laikas baigiasi, pjovimas **praleidžiamas** ir jums apie tai pranešama (įvykių žurnale ir pranešimu telefone).
 Paleidimas, į kurį vejapjovė nesureaguoja, bandomas iš naujo.
 
 **Zonų tvarka** *(v2.9.2)*: **Pasirinkti zonas…** išvardija jūsų zonas sąraše **Pjovimo tvarka** ta tvarka, kuria jas pažymite; vilkite zoną, kad ją perkeltumėte.
@@ -75,7 +75,7 @@ Kitų išsaugotų žemėlapių zonos pjaunamos žemėlapis po žemėlapio, ta tv
 
 ### Kartojimo taisyklės
 
-- **Vieną kartą**, **kas savaitę** arba **lyginėmis / nelyginėmis dienomis**.
+- **Vieną kartą (data)**, **Kas savaitę (dienos)** arba **Lyginėmis dienomis** / **Nelyginėmis dienomis**.
 - **Keli pjovimai tą pačią dieną**, kurie vyksta **vienas po kito** — kitas prasideda, kai
   ankstesnis baigiasi. (Pjovimo trukmės iš anksto žinoti neįmanoma, tad grandinė yra vienintelis
   būdas tai padaryti teisingai.)
@@ -134,7 +134,7 @@ atveria planuoklį, **iš anksto užpildytą** to pjovimo zonomis ir nustatymais
    pjovimas priskiriamas šiame kalendoriuje; iki v1.45.0 buvo naudojama naršyklės juosta, tad
    vėlyvo vakaro pjovimas galėjo pasirodyti ne tą dieną.
 3. **Vejapjovė negalėjo pradėti** — stovi stotelėje su gedimu, išsikrovęs akumuliatorius arba lyjant išjungtas
-   „pjauti lyjant“. Patikrinkite **Įvykių žurnalą** skiltyje **[Išplėstiniai duomenys](Advanced-Data-Tab-lt)**.
+   „Pjauti lyjant“. Patikrinkite **Įvykių žurnalą** skiltyje **[Išplėstiniai duomenys](Advanced-Data-Tab-lt)**.
 4. **Ankstesnė tos pačios dienos užduotis dar nebuvo baigta** — grandinės užduotys laukia ankstesniosios.
 5. **Ryšio konkurencija** — jei oficiali programėlė ar antras Toolkit diegimas laikė jūsų
    paskyrai leidžiamą vienintelį ryšį. Žr. **[Trikčių šalinimą](Troubleshooting-lt)**.

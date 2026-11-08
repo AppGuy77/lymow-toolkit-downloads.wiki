@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Remote-Access-and-Phone) · [🇳🇱 Nederlands](Remote-Access-and-Phone-nl) · [🇩🇪 Deutsch](Remote-Access-and-Phone-de) · [🇫🇷 Français](Remote-Access-and-Phone-fr) · [🇪🇸 Español](Remote-Access-and-Phone-es) · [🇩🇰 Dansk](Remote-Access-and-Phone-da) · [🇫🇮 Suomi](Remote-Access-and-Phone-fi) · [🇸🇪 Svenska](Remote-Access-and-Phone-sv) · [🇨🇿 Čeština](Remote-Access-and-Phone-cs) · [🇸🇰 Slovenčina](Remote-Access-and-Phone-sk) · [🇭🇺 Magyar](Remote-Access-and-Phone-hu) · [🇪🇪 Eesti](Remote-Access-and-Phone-et) · **🇱🇻 Latviešu** · [🇱🇹 Lietuvių](Remote-Access-and-Phone-lt) · [🇮🇹 Italiano](Remote-Access-and-Phone-it) · [🇵🇹 Português](Remote-Access-and-Phone-pt)
+🌐 [🇬🇧 English](Remote-Access-and-Phone) · [🇳🇱 Nederlands](Remote-Access-and-Phone-nl) · [🇩🇪 Deutsch](Remote-Access-and-Phone-de) · [🇫🇷 Français](Remote-Access-and-Phone-fr) · [🇪🇸 Español](Remote-Access-and-Phone-es) · [🇩🇰 Dansk](Remote-Access-and-Phone-da) · [🇫🇮 Suomi](Remote-Access-and-Phone-fi) · [🇸🇪 Svenska](Remote-Access-and-Phone-sv) · [🇨🇿 Čeština](Remote-Access-and-Phone-cs) · [🇸🇰 Slovenčina](Remote-Access-and-Phone-sk) · [🇭🇺 Magyar](Remote-Access-and-Phone-hu) · [🇪🇪 Eesti](Remote-Access-and-Phone-et) · **🇱🇻 Latviešu** · [🇱🇹 Lietuvių](Remote-Access-and-Phone-lt) · [🇮🇹 Italiano](Remote-Access-and-Phone-it) · [🇵🇹 Português](Remote-Access-and-Phone-pt) · [🇨🇳 简体中文](Remote-Access-and-Phone-zh) · [🇵🇱 Polski](Remote-Access-and-Phone-pl) · [🇭🇷 Hrvatski](Remote-Access-and-Phone-hr) · [🇸🇮 Slovenščina](Remote-Access-and-Phone-sl) · [🇳🇴 Norsk bokmål](Remote-Access-and-Phone-nb) · [🇲🇾 Bahasa Melayu](Remote-Access-and-Phone-ms) · [🇮🇳 தமிழ்](Remote-Access-and-Phone-ta)
 
 # Attālā piekļuve un jūsu tālrunis
 
@@ -16,7 +16,7 @@ Atrodiet tā datora adresi, kurā darbojas toolkit:
 | OS | Kā |
 |---|---|
 | Windows | `ipconfig` PowerShell logā → **IPv4 Address** |
-| macOS |  → System Settings → Wi-Fi → Details |
+| macOS | Apple izvēlne → System Settings → Wi-Fi → Details |
 | Linux | `hostname -I` vai `ip addr` |
 | Home Assistant | jūsu Home Assistant iekārtas IP |
 
@@ -27,7 +27,7 @@ Ja neizdodas izveidot savienojumu, gandrīz vienmēr vainīgs ir **ugunsmūris**
 
 ## Ārpus mājām — pastāvīgā saite
 
-Sadaļā **[Iestatījumi](Settings-Tab-lv)** → tālrunis un attālā piekļuve toolkit dod jums saiti, kas
+Sadaļā **[Iestatījumi](Settings-Tab-lv)** → Tālruņa piekļuve un paziņojumi toolkit dod jums saiti, kas
 darbojas no jebkuras vietas internetā.
 
 - **Pastāvīga.** Adrese **paliek nemainīga** pēc pļāvēja vai toolkit restartēšanas. (Vecākās versijās
@@ -82,7 +82,7 @@ mašīnu ar asmeņiem.
 - **Tikai LAN vai VPN ir drošāk.** Ja jums nekad reāli nav vajadzīga piekļuve ārpus mājām, neieslēdziet
   attālo saiti. Ja jums ir ērti ar VPN uz jūsu mājas tīklu, tā ir pati drošākā iespēja.
 - **Izslēdziet to, kad tā nav vajadzīga.** Izmantojiet slēdzi **Attālā piekļuve** blakus QR pogai
-  (skatiet [augstāk](#turning-away-from-home-access-off)) — izslēgts pilnībā noslēdz tuneli, un VPN
+  (skatiet [augstāk](#kā-izslēgt-piekļuvi-ārpus-mājām)) — izslēgts pilnībā noslēdz tuneli, un VPN
   joprojām ļauj piekļūt.
 - **Nepareizām parolēm ir ātruma ierobežojums.** Piecas neveiksmīgas pierakstīšanās bloķē to ierīci uz
   15 minūtēm. Tas ir katrai ierīcei atsevišķi, tāpēc kāds, kas minina jūsu ārpusmājas saiti, nevar

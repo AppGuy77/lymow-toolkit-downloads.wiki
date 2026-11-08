@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](RTK-and-Link-Heat-Maps) · [🇳🇱 Nederlands](RTK-and-Link-Heat-Maps-nl) · [🇩🇪 Deutsch](RTK-and-Link-Heat-Maps-de) · [🇫🇷 Français](RTK-and-Link-Heat-Maps-fr) · [🇪🇸 Español](RTK-and-Link-Heat-Maps-es) · [🇩🇰 Dansk](RTK-and-Link-Heat-Maps-da) · [🇫🇮 Suomi](RTK-and-Link-Heat-Maps-fi) · [🇸🇪 Svenska](RTK-and-Link-Heat-Maps-sv) · [🇨🇿 Čeština](RTK-and-Link-Heat-Maps-cs) · [🇸🇰 Slovenčina](RTK-and-Link-Heat-Maps-sk) · [🇭🇺 Magyar](RTK-and-Link-Heat-Maps-hu) · [🇪🇪 Eesti](RTK-and-Link-Heat-Maps-et) · **🇱🇻 Latviešu** · [🇱🇹 Lietuvių](RTK-and-Link-Heat-Maps-lt) · [🇮🇹 Italiano](RTK-and-Link-Heat-Maps-it) · [🇵🇹 Português](RTK-and-Link-Heat-Maps-pt)
+🌐 [🇬🇧 English](RTK-and-Link-Heat-Maps) · [🇳🇱 Nederlands](RTK-and-Link-Heat-Maps-nl) · [🇩🇪 Deutsch](RTK-and-Link-Heat-Maps-de) · [🇫🇷 Français](RTK-and-Link-Heat-Maps-fr) · [🇪🇸 Español](RTK-and-Link-Heat-Maps-es) · [🇩🇰 Dansk](RTK-and-Link-Heat-Maps-da) · [🇫🇮 Suomi](RTK-and-Link-Heat-Maps-fi) · [🇸🇪 Svenska](RTK-and-Link-Heat-Maps-sv) · [🇨🇿 Čeština](RTK-and-Link-Heat-Maps-cs) · [🇸🇰 Slovenčina](RTK-and-Link-Heat-Maps-sk) · [🇭🇺 Magyar](RTK-and-Link-Heat-Maps-hu) · [🇪🇪 Eesti](RTK-and-Link-Heat-Maps-et) · **🇱🇻 Latviešu** · [🇱🇹 Lietuvių](RTK-and-Link-Heat-Maps-lt) · [🇮🇹 Italiano](RTK-and-Link-Heat-Maps-it) · [🇵🇹 Português](RTK-and-Link-Heat-Maps-pt) · [🇨🇳 简体中文](RTK-and-Link-Heat-Maps-zh) · [🇵🇱 Polski](RTK-and-Link-Heat-Maps-pl) · [🇭🇷 Hrvatski](RTK-and-Link-Heat-Maps-hr) · [🇸🇮 Slovenščina](RTK-and-Link-Heat-Maps-sl) · [🇳🇴 Norsk bokmål](RTK-and-Link-Heat-Maps-nb) · [🇲🇾 Bahasa Melayu](RTK-and-Link-Heat-Maps-ms) · [🇮🇳 தமிழ்](RTK-and-Link-Heat-Maps-ta)
 
 # RTK un savienojuma karstuma kartes
 
@@ -125,7 +125,7 @@ Limits un stacijas rādiuss izmanto **▼ ▲ pogas ar lodziņu, kurā var ierak
 pogu, lai pārvietotos ātri; solis kļūst smalkāks, jo mazāks ir skaitlis, tāpēc 0,05 m ir tikpat viegli
 trāpīt kā 87 m — ko slīdnis pāri visam diapazonam nekad nespētu, jo īpaši ar īkšķi.
 
-**Abi sniedzas līdz 100 m.** Zālienam tas izklausās absurdi, un zālienam tā arī ir. Tas pastāv stacijām
+**Limits sniedzas līdz 100 m; stacijas rādiuss — līdz 15 m.** 100 m limits zālienam izklausās absurdi, un zālienam tā arī ir. Tas pastāv stacijām
 garāžā, šķūnī vai aiz mājas nostūrī, kur pļāvējs var ziņot *desmitiem metru* nenoteiktības, līdz
 izbrauc atklātā vietā. Iestatīt tik augstu limitu būtībā nozīmē pateikt
 “šeit nesargā” — kas ir tieši pareizi vietā, kur pļāvējs tik un tā navigē pēc kameras.
@@ -144,15 +144,15 @@ sienas: savienojums tur pārtrūkst ik reizi, un daudzās no šīm vietām pļā
 lieliski sekot līdzi pēc kameras. Apturēt pļaušanu tur nav drošība, tas ir tikai
 pārtraukums. Bet divas zonas tālāk, blakus ceļam, savienojuma zudums patiešām ir iemesls apstāties.
 
-Tāpēc katrai zonai un kanālam var iestatīt vienu no trim uzvedībām:
+Tāpēc katra zona un kanāls patur jūsu globālo uzvedību, ja vien nepiešķirat tam vienu no divām pārrakstīšanām:
 
 | Uzvedība | Kas tur notiek |
 |---|---|
-| **Pauzēt kā parasti** (noklusējums) | Izmanto jūsu globālo savienojuma aizsarga iestatījumu |
-| **Tikai pie pilnīga pārrāvuma** | Īsts pārrāvums joprojām aptur; tikai *vājš* savienojums **šeit** tiek ignorēts |
+| *Bez pārrakstīšanas* (noklusējums) | Izmanto jūsu globālo savienojuma aizsarga iestatījumu. **Noņemt pārrakstīšanu izvēlētajām** atgriež vietu šeit |
+| **Tikai pie pilnīga pārrāvuma (ignorēt vāju)** | Īsts pārrāvums joprojām aptur; tikai *vājš* savienojums **šeit** tiek ignorēts |
 | **Nekad neapturēt šeit** | Savienojuma aizsargs šai vietai ir pilnībā izslēgts |
 
-- Atlasiet zonas/kanālus kartē, atveriet 📡 **Savienojuma karte ⚙️**, izvēlieties uzvedību, nospiediet
+- Atlasiet zonas/kanālus kartē, atveriet 📡 **Savienojuma karte ⚙️**, izvēlieties **Uzvedība izvēlētajām**, nospiediet
   **Saglabāt uzvedību izvēlētajām**. Saglabātās vietas, turot virs tām kursoru, rāda 📡 nozīmīti.
 - Tur, kur pļāvējs vienlaikus varētu būt vairākās, ir spēkā **stingrākā** izvēle — atbrīvojums
   nekad nepārraksta stingrāku kaimiņu.
@@ -177,7 +177,7 @@ Aizsargi, kas rīkojas ar visu šo — apturot un turpinot pļaušanu — ir
    fizika; plānojiet ap tiem.
 4. **Iestatiet precizitātes limitus katrai zonai** — stingri tur, kur kļūda maksā dārgi, vaļīgi tur, kur ne.
 5. **Atbrīvojiet apstiprinātos LoRa mirušos punktus** — tos, ko savienojuma karte katru reizi rāda sarkanus, kur jūs
-   zināt, ka pļāvējs turpina bez problēmām. Vispirms izmantojiet *Tikai pie pilnīga pārrāvuma*; ķerieties pie *Nekad neapturēt šeit*
+   zināt, ka pļāvējs turpina bez problēmām. Vispirms izmantojiet *Tikai pie pilnīga pārrāvuma (ignorēt vāju)*; ķerieties pie *Nekad neapturēt šeit*
    tikai tur, kur pat pilnīgs pārrāvums nesagādā nepatikšanas.
 6. **Ieslēdziet aizsardzības** katras siltuma kartes ⚙️ logā, lai pļāvējs tiešām apstātos, nevis pļautu akli. Katra
    aizsardzība darbojas patstāvīgi — Iestatījumos nekam nav jābūt ieslēgtam, un logs tiešraidē rāda, ko aizsardzība
@@ -196,9 +196,9 @@ Divas papildu krāsas līdzās trim precizitātes krāsām, ko ieslēdz kopā ar
 laukumus**. Tās atbild uz citu jautājumu nekā precizitātes krāsas: nevis *cik cieša bija pozīcija*, bet
 *vai vispār bija izmantojama pozīcija*.
 
-- **Aptuvena (Float) pozīcija** — pļāvējam tur izdevās tikai daļēja pozīcija, aptuveni 40 cm centimetru vietā.
+- **Float pozīcija** — pļāvējam tur izdevās tikai daļēja pozīcija, aptuveni 40 cm centimetru vietā.
   Parasti koki, siena vai jumts, kas ierobežo debesu redzamību.
-- **Nav fiksācijas** — nav RTK risinājuma: vai nu no satelītiem nekā, vai tikai parasts GPS,
+- **Nav pozīcijas** — nav RTK risinājuma: vai nu no satelītiem nekā, vai tikai parasts GPS,
   metru precizitātē — pļaušanai līdz robežai tikpat nederīgs.
 
 **Bezpozīcijas vietas pirms v1.46 nekad netika ierakstītas.** Tām nav precizitātes rādījuma, ko saglabāt, tāpēc

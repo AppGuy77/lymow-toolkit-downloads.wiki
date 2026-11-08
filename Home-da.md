@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Home) · [🇳🇱 Nederlands](Home-nl) · [🇩🇪 Deutsch](Home-de) · [🇫🇷 Français](Home-fr) · [🇪🇸 Español](Home-es) · **🇩🇰 Dansk** · [🇫🇮 Suomi](Home-fi) · [🇸🇪 Svenska](Home-sv) · [🇨🇿 Čeština](Home-cs) · [🇸🇰 Slovenčina](Home-sk) · [🇭🇺 Magyar](Home-hu) · [🇪🇪 Eesti](Home-et) · [🇱🇻 Latviešu](Home-lv) · [🇱🇹 Lietuvių](Home-lt) · [🇮🇹 Italiano](Home-it) · [🇵🇹 Português](Home-pt)
+🌐 [🇬🇧 English](Home) · [🇳🇱 Nederlands](Home-nl) · [🇩🇪 Deutsch](Home-de) · [🇫🇷 Français](Home-fr) · [🇪🇸 Español](Home-es) · **🇩🇰 Dansk** · [🇫🇮 Suomi](Home-fi) · [🇸🇪 Svenska](Home-sv) · [🇨🇿 Čeština](Home-cs) · [🇸🇰 Slovenčina](Home-sk) · [🇭🇺 Magyar](Home-hu) · [🇪🇪 Eesti](Home-et) · [🇱🇻 Latviešu](Home-lv) · [🇱🇹 Lietuvių](Home-lt) · [🇮🇹 Italiano](Home-it) · [🇵🇹 Português](Home-pt) · [🇨🇳 简体中文](Home-zh) · [🇵🇱 Polski](Home-pl) · [🇭🇷 Hrvatski](Home-hr) · [🇸🇮 Slovenščina](Home-sl) · [🇳🇴 Norsk bokmål](Home-nb) · [🇲🇾 Bahasa Melayu](Home-ms) · [🇮🇳 தமிழ்](Home-ta)
 
 # Lymow Toolkit Wiki
 
@@ -45,19 +45,20 @@ Se også: **[Opdatering](Updating-da)** · **[Afinstallation](Uninstalling-da)**
 
 ## Flådetilstand (v2)
 
-To eller flere klippere kørt som én: **[Flådetilstand](Fleet-Mode-da)** — lokationer, flådekortet, flådekontroller, faner pr. klipper, flådekalenderen, kameragitteret og udsendelse af indstillinger.
+To eller flere plæneklippere kørt som én: **[Flådetilstand](Fleet-Mode-da)** — lokationer, flådekortet, flådekontroller, faner pr. plæneklipper, flådekalenderen, kameragitteret og udsendelse af indstillinger.
 
-## Sådan bruger du det — de fem faner
+## Sådan bruger du det — de seks faner
 
-Dashboardet har fem faner. Hver af dem har sin egen side her:
+Dashboardet har seks faner. Hver af dem har sin egen side her:
 
 | Fane | Hvad den indeholder |
 |---|---|
 | 📊 **[Oversigt](Overview-Tab-da)** | Livestatus, kortet, overlays og knapperne Klip / Pause / Ladestation |
-| 📷 **[Fjernstyring](Remote-Tab-da)** | Livekamera, kør den selv, knivrotation, LED, 4G til/fra |
+| 📷 **[Fjernstyring](Remote-Tab-da)** | Livekamera, kør den selv, knivrotation, lys, WiFi / 4G-kameraforbindelse, Rediger kort |
 | 🗓️ **[Kalender og tidsplaner](Calendar-and-Scheduling-da)** | Kalender med klippehistorik, friskhed og tidsplanlæggeren |
 | 📜 **[Avancerede data](Advanced-Data-Tab-da)** | Hændelseslog, diagnostik, RTK-logs, eksport |
 | ⚙️ **[Indstillinger](Settings-Tab-da)** | Sikkerhedsvagter, sikkerhedskopier af kortet, konto, natlys, **tidszone**, enheder, fjernadgang |
+| ⬆️ **[Opdateringer](Updating-da)** | Søg efter opdateringer, automatiske opdateringer, rul tilbage |
 
 ## Gå i dybden
 
@@ -69,7 +70,7 @@ Dashboardet har fem faner. Hver af dem har sin egen side her:
 
 ## 📖 Indbygget ordliste
 
-Alle begreber i appen er forklaret **inde i appen** — tryk på **📖** ved siden af versionsnummeret. Ordlisten er grupperet efter fane, kan søges i, forklarer alle forkortelser, beskriver hvad hver indstillings valgmuligheder gør, og dækker alle 113 fejl- og advarselskoder fra plæneklipperen. Den åbner på den fane, du allerede står på.
+Alle begreber i appen er forklaret **inde i appen** — tryk på **📖** ved siden af versionsnummeret. Ordlisten er grupperet efter fane, kan søges i, forklarer alle forkortelser, beskriver hvad hver indstillings valgmuligheder gør, og dækker alle 152 fejl- og advarselskoder fra plæneklipperen. Den åbner på den fane, du allerede står på.
 
 ## Når noget er galt
 
@@ -95,4 +96,4 @@ Spørgsmål, idéer til nye funktioner og „er det også sket for dig?“ høre
 
 ## Tak
 
-**[d3dfantasy99/Lymow-HA](https://github.com/d3dfantasy99/Lymow-HA)** — Home Assistant-integrationen til Lymow One og den autoritative reference for den enhedsprotokol, dette projekt bygger på. En stor tak til det projekt og dets forfattere.
+**[d3dfantasy99/Lymow-HA](https://github.com/d3dfantasy99/Lymow-HA)** — Home Assistant-integrationen til Lymow One, som hjalp dette projekt i gang. En stor tak til det projekt og dets forfattere.

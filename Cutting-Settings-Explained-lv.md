@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Cutting-Settings-Explained) · [🇳🇱 Nederlands](Cutting-Settings-Explained-nl) · [🇩🇪 Deutsch](Cutting-Settings-Explained-de) · [🇫🇷 Français](Cutting-Settings-Explained-fr) · [🇪🇸 Español](Cutting-Settings-Explained-es) · [🇩🇰 Dansk](Cutting-Settings-Explained-da) · [🇫🇮 Suomi](Cutting-Settings-Explained-fi) · [🇸🇪 Svenska](Cutting-Settings-Explained-sv) · [🇨🇿 Čeština](Cutting-Settings-Explained-cs) · [🇸🇰 Slovenčina](Cutting-Settings-Explained-sk) · [🇭🇺 Magyar](Cutting-Settings-Explained-hu) · [🇪🇪 Eesti](Cutting-Settings-Explained-et) · **🇱🇻 Latviešu** · [🇱🇹 Lietuvių](Cutting-Settings-Explained-lt) · [🇮🇹 Italiano](Cutting-Settings-Explained-it) · [🇵🇹 Português](Cutting-Settings-Explained-pt)
+🌐 [🇬🇧 English](Cutting-Settings-Explained) · [🇳🇱 Nederlands](Cutting-Settings-Explained-nl) · [🇩🇪 Deutsch](Cutting-Settings-Explained-de) · [🇫🇷 Français](Cutting-Settings-Explained-fr) · [🇪🇸 Español](Cutting-Settings-Explained-es) · [🇩🇰 Dansk](Cutting-Settings-Explained-da) · [🇫🇮 Suomi](Cutting-Settings-Explained-fi) · [🇸🇪 Svenska](Cutting-Settings-Explained-sv) · [🇨🇿 Čeština](Cutting-Settings-Explained-cs) · [🇸🇰 Slovenčina](Cutting-Settings-Explained-sk) · [🇭🇺 Magyar](Cutting-Settings-Explained-hu) · [🇪🇪 Eesti](Cutting-Settings-Explained-et) · **🇱🇻 Latviešu** · [🇱🇹 Lietuvių](Cutting-Settings-Explained-lt) · [🇮🇹 Italiano](Cutting-Settings-Explained-it) · [🇵🇹 Português](Cutting-Settings-Explained-pt) · [🇨🇳 简体中文](Cutting-Settings-Explained-zh) · [🇵🇱 Polski](Cutting-Settings-Explained-pl) · [🇭🇷 Hrvatski](Cutting-Settings-Explained-hr) · [🇸🇮 Slovenščina](Cutting-Settings-Explained-sl) · [🇳🇴 Norsk bokmål](Cutting-Settings-Explained-nb) · [🇲🇾 Bahasa Melayu](Cutting-Settings-Explained-ms) · [🇮🇳 தமிழ்](Cutting-Settings-Explained-ta)
 
 # Pļaušanas iestatījumi izskaidroti
 
@@ -40,7 +40,7 @@ līdz jūs maināt šo iestatījumu). **↺ Lietot globālo** atgriež vienu atl
 **Saglabāšana jautā vienu lietu** *(v2.10.3)*: ja zonas ir izvēlētas — **Atlasītās zonas** (iestatījumus saņem tikai šīs zonas) vai
 **Visas zonas** (iestatījumus, ko mainījāt, saņem katra zona, arī zona, kurai bija sava vērtība kādam no tiem; tās
 pārējie savi iestatījumi paliek). Ja nekas nav izvēlēts, Saglabāt nosūta visām zonām, nejautājot. Tiek ierakstīti tikai jūsu mainītie iestatījumi,
-un pļaujmašīnas atbilde tiek nolasīta atpakaļ.
+un pļāvēja atbilde tiek nolasīta atpakaļ.
 
 **Tas, ko maināt, paliek tā, kā iestatījāt** *(v2.12.1)*: panelis bieži atjaunojas — jauns ziņojums no pļāvēja, jauna
 atlase — un tas nekad nepārraksta vadīklu, ko tieši rediģējat; pārējās vadīklas turpina sekot pļāvējam. Tikai Saglabāt
@@ -62,10 +62,10 @@ Zonas ar atšķirīgiem iestatījumiem **pļauj kopā vienā gājienā** — kat
 uz pļāvēja, tāpēc gājiens nav jāsadala.
 
 Katras zonas iestatījumi tiek ✅ **glabāti uz pļāvēja**: joslu attālums, raksts, šķērspļaušanas leņķis, pļaušanas
-secība, perimetra apļi un virziens, aizliegto zonu apļi, šķēršļu noteikšana, malas sekošana, izlāde ārpus
-stacijas, pļaušanas augstums, pļaušanas ātrums un asmeņu ātrums — viss tiek saglabāts atlasītajā zonā. Zonas, ko
-neesat pielāgojis, seko jūsu globālajiem iestatījumiem un mainās kopā ar tiem. **Kartes konfigurācijas skenēšana**
-(Iestatījumi → Papildu) katrai zonai uzskaita, ko tā glabā pati un ar ko tā pļaus.
+secība, perimetra apļi un virziens, aizliegto zonu apļi, šķēršļu noteikšana, malas sekošana, izmešana uz āru,
+pļaušanas augstums, pļaušanas ātrums un asmeņu ātrums — viss tiek saglabāts atlasītajā zonā. Zonas, ko
+neesat pielāgojis, seko jūsu globālajiem iestatījumiem un mainās kopā ar tiem. **Skenēt kartes konfigurāciju (joslu attālums u.c.)**
+(Papildu dati → Programmaparatūras lauku skenēšana) katrai zonai uzskaita, ko tā glabā pati un ar ko tā pļaus.
 
 ---
 
@@ -81,10 +81,10 @@ jūsu nākamās pļaušanas.
 | **Joslu attālums** | **25 / 30 / 35 cm** — vērtības, ko pļāvējs pieņem. |
 | **Asmeņu ātrums** | **Eco · Standarta · Jaudīgs · Turbo**, parādīts kā četras pogas ar iezīmētu jūsu iestatījumu *(v1.47.1)* — skatiet zemāk. |
 
-**Braukšana pa kanālu** atrodas paneļa apakšā zem sava virsraksta: **kanāla mehānisma augstums**,
-**šķēršļu noteikšana kanālā** (noklusējums **Viedā**) un **omni riteņu pacelšana**. Tie konfigurē
+**Braukšana pa kanālu** atrodas paneļa apakšā zem sava virsraksta: **Mehānisma augstums kanālā**,
+**Šķēršļu noteikšana kanālā** (noklusējums **Viedā**) un **Pacelt omni riteņus kanālos**. Tie konfigurē
 pašus kanālus, tāpēc tie attiecas uz visu pļāvēju — tie darbojas neatkarīgi no tā, vai jums ir atlasītas zonas.
-Tos saglabā rīkkopums un **atkārtoti lieto katrā pļaušanas sākumā**, tāpēc tie nevar klusi
+Tos saglabā Toolkit un **atkārtoti lieto katrā pļaušanas sākumā**, tāpēc tie nevar klusi
 atgriezties pie pļāvēja noklusējuma vērtībām.
 
 ### Asmeņu ātrums ir līmenis, nevis RPM
@@ -93,7 +93,7 @@ Pļāvējs pieņem **četrus asmeņu līmeņus** — **Eco**, **Standarta**, **J
 v1.47.1 tās ir četras pogas visā panelī ar iezīmētu to, uz kuru esat iestatījis, tā jūs varat
 redzēt savu asmeņu ātrumu, neko neatverot.
 
-Rīkkopums ar nolūku rāda tikai nosaukumus. Agrākās versijas piedāvāja RPM skaitli (3000–6000),
+Toolkit ar nolūku rāda tikai nosaukumus. Agrākās versijas piedāvāja RPM skaitli (3000–6000),
 ko pļāvējs ierobežoja līdz savam maksimumam — tas nozīmē, ka asmens darbojās ar **Turbo visu laiku**
 neatkarīgi no tā, ko iestatījāt. Tas ir novērsts; ja iestatījāt RPM vecajā versijā, tas tiek pārcelts uz
 atbilstošo līmeni.
@@ -120,21 +120,21 @@ Tie tiek ierakstīti pašā kartē, tikpat rūpīgi, kā to dara oficiālā liet
 | **Pļaušanas leņķis** | **Optimizēts** vai fiksēts leņķis 0–180° — arī ar ieslēgtu šķērspļaušanu (v2.12.0) |
 | **Šķērspļaušanas leņķis** | Šķērsojošais leņķis, ko izmanto šaha raksts, attiecībā pret pirmo gājienu |
 | **Šķērspļaušanas krāsa** | Krāsa, ar kādu karte iekrāso šķērsojošo gājienu (v1.47) |
-| **Šķērspļaušanas caurspīdīgums** | Cik caurspīdīga ir šī krāsa, lai varētu salīdzināt abus gājienus (v1.47) |
+| **Krāsas necaurspīdīgums** | Cik caurspīdīga ir šī krāsa (20–100%), lai varētu salīdzināt abus gājienus (v1.47) |
 | **Joslu attālums** | **25 / 30 / 35 cm** (vērtības, ko pļāvējs pieņem) |
 | **Pļaušanas secība** | **Vispirms vidus**, **Vispirms perimetrs** vai **Tikai vidus** |
 | **Perimetra apļi** | Cik malas apļu |
 | **Perimetra virziens** | **Pulksteņrādītāja virzienā**, **Pretēji pulksteņrādītājam** vai **Nejaušs** |
 | **Aizliegto zonu malas apļi** | Apļi ap aizliegtajām zonām |
-| **Šķēršļu apbraukšana** | Ieslēgts/izslēgts |
-| **Šķēršļu noteikšana perimetrā** | Ieslēgts/izslēgts |
-| **Malas sekošana** | **Precīza** vai **Nobīde** |
-| **Izlāde ārpus stacijas** | Ieslēgts/izslēgts |
+| **Šķēršļu apbraukšana** | **Nav**, **Tikai saskare**, **Viedā** vai **Viedā (apbraukt nezāles pārvietojoties)** |
+| **Šķēršļu noteikšana perimetrā** | **Nav**, **Tikai saskare** vai **Viedā** |
+| **Precīza malas sekošana** | Ieslēgts/izslēgts |
+| **Atspējot izmešanu uz āru** | Ieslēgts/izslēgts |
 
 **Katrs no tiem tiek apstiprināts uz pļāvēja pēc tam, kad ir ierakstīts** — tostarp iestatījumi, kas iestatīti
 uz savu „izslēgtu” vai nulles vērtību. Tas ir svarīgi: agrāk tie tika klusi atmesti ceļā uz
 pļāvēju, tāpēc „Vispirms perimetrs” izvēle (vai kaut kā izslēgšana) izskatījās kā saglabāta, bet nekad
-patiešām netika lietota. Ja ieraksts neapstiprinās, rīkkopums jums to pasaka, nevis apgalvo veiksmi.
+patiešām netika lietota. Ja ieraksts neapstiprinās, Toolkit jums to pasaka, nevis apgalvo veiksmi.
 
 ---
 
@@ -143,7 +143,7 @@ patiešām netika lietota. Ja ieraksts neapstiprinās, rīkkopums jums to pasaka
 | Raksts | Ko tas dara |
 |---|---|
 | **Zigzags** | Standarta turp un atpakaļ. |
-| **Šaha raksts** | Šķērspļaušana / šaha — divi šķērsojoši gājieni jūsu izvēlētajā šķērsojuma leņķī. |
+| **Šaha raksts (šķērspļaušana)** | Šķērspļaušana / šaha — divi šķērsojoši gājieni jūsu izvēlētajā šķērsojuma leņķī. |
 | **Adaptīvais zigzags** | Zigzags, kas pielāgojas zonas formai. |
 
 Šaha raksts tiek nosūtīts ar precīzu iestatījumu kombināciju, kas pļāvējam vajadzīga, lai pareizi
@@ -159,9 +159,9 @@ zaļi, tāpēc nebija iespējams pateikt, vai otrais gājiens bija palaidis gar�
 Jebkur, kur tas vēl nav nokļuvis, apakšā joprojām rādās kā nopļauts, tāpēc palaista josla izceļas, kamēr ar to
 vēl ir vērts kaut ko darīt.
 
-Gan krāsa, gan **cik caurspīdīga tā ir** atrodas tieši blakus **Šķērspļaušana** izvēles rūtiņai, gan šeit, gan
-vairāku gājienu panelī. Tas ir viens iestatījums: mainiet to jebkurā vietā, un otra sekos. Pagrieziet
-caurspīdīgumu, lai redzētu pirmo gājienu cauri otrajam un salīdzinātu tos.
+Gan krāsa, gan **Krāsas necaurspīdīgums** (cik caurspīdīga tā ir) atrodas tieši blakus **Šķērspļaušana** izvēles rūtiņai, gan šeit, gan
+vairāku gājienu panelī. Tas ir viens iestatījums: mainiet to jebkurā vietā, un otra sekos. Samaziniet
+**Krāsas necaurspīdīgums**, lai redzētu pirmo gājienu cauri otrajam un salīdzinātu tos.
 
 Abas krāsas paliek kartē pēc pļaušanas — gan pabeigtā pļaušanā, gan atceltā, gan atgriežoties
 stacijā. Jaunas pļaušanas sākšana notīra krāsojumu **tikai tām zonām, ko šī pļaušana patiešām pļaus**;
@@ -196,7 +196,7 @@ ar 2". Jūsu parastie iestatījumi tiek automātiski atjaunoti, kad gājiens bei
 **Zonas, kas lielākas par vienu uzlādi, darbojas.** Ja akumulators izlādējas gājiena vidū, pļāvējs dodas uz staciju,
 uzlādējas un pabeidz šo gājienu pats (tā „Uzlāde un turpināšana” uzvedība) — gājiens tiek turēts,
 un nākamais gājiens tiek nosūtīts tikai tad, kad pašreizējais gājiens patiešām beidzas. Pārskatā redzams
-„Gājiens 1 no 2 pauzē — uzlādējas”, kamēr tas gaida. Ja „Uzlāde un turpināšana” uz pļāvēja ir izslēgta,
+„Vairāki gājieni · gājiens 1/2 pauzē”, kamēr tas gaida. Ja „Uzlāde un turpināšana” uz pļāvēja ir izslēgta,
 gājiens gaida stacijā, līdz jūs pats turpināt nepabeigto gājienu.
 
 **Darbojas arī «Netraucēt» stundas** *(v2.13)*. Ja tās sākas pļaušanas vidū, pļāvējs uz šīm stundām novietojas stacijā ar
@@ -218,7 +218,7 @@ Iestatiet to **pašā vairāku gājienu panelī**, zem Perimetra (malas) — atz
 (Optimizēto vai jūsu pašu) — šķērsojuma leņķis ir attiecībā pret šo pirmo gājienu, tāpat kā to dara oficiālā lietotne
 3.0.10. Jūsu parastais raksts tiek atjaunots, kad gājiens beidzas.
 
-**Parastā gājiena pļaušanas leņķis** ļauj gājieniem, kas nav šķērspļaušana, izmantot fiksētu leņķi pat tad, kad
+**Pļaušanas leņķis** ļauj gājieniem, kas nav šķērspļaušana, izmantot fiksētu leņķi pat tad, kad
 šķērspļaujat, un **Katru gājienu pļaut citā leņķī** izvērš gājienus vēdeklī *no* jūsu leņķa (nevis
 no 0°). Šī rūtiņa nav pieejama tikai tad, kad nav no kā rotēt — Optimizēts leņķis bez
 šķērspļaušanas gājiena.
@@ -234,9 +234,9 @@ tikai tām zonām, vai **neatlasiet neko**, lai iestatītu **noklusējumu visām
 esat pielāgojis, vienmēr uzvar pār noklusējumu.
 
 - **Pagriezt katrā pļaušanā** — par cik grādiem nobīdīt katru pļaušanu (**1–179°**). Leņķis aptinas ap 180°.
-- Zona, kas iestatīta kā **Optimizēta**, griežas no virziena, kuru izvēlētos pļāvējs, tāpēc pat automātiskā leņķa
+- Zona ar iestatījumu **Optimizēts** griežas no virziena, kuru izvēlētos pļāvējs, tāpēc pat automātiskā leņķa
   zonas mainās.
-- **Šaha raksta** un **Adaptīvā zigzaga** zonas netiek aiztiktas — šie raksti izvēlas savu
+- Zonas ar rakstu **Šaha raksts** un **Adaptīvais zigzags** netiek aiztiktas — šie raksti izvēlas savu
   virzienu paši.
 - **Atiestatīt pagriezienu** atgriež katru ietekmēto zonu tās sākotnējā leņķī; pēc tam pagrieziens turpinās no turienes.
 
@@ -261,11 +261,11 @@ Atlasiet otru zonu → iestatiet parastos iestatījumus → Saglabāt → **Atla
 savu iestatījumiem.
 
 **„Tas noskuj pie malas.”**
-Izmēģiniet **Malas sekošana: Nobīde** un mazāk perimetra apļu, un pārbaudiet pļaušanas augstumu tieši
+Izslēdziet **Precīza malas sekošana** un izmantojiet mazāk perimetra apļu, un pārbaudiet pļaušanas augstumu tieši
 tajā zonā.
 
 **„Šaha izskats neparādās.”**
-Raksts = **Šaha raksts**, un iestatiet **šķērspļaušanas leņķi**, kas skaidri atšķiras no galvenā pļaušanas
+**Pļaušanas raksts** = **Šaha raksts (šķērspļaušana)**, un iestatiet **šķērspļaušanas leņķi**, kas skaidri atšķiras no galvenā pļaušanas
 leņķa (45–90° starpība nolasās vislabāk).
 
 

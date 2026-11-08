@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Calendar-and-Scheduling) · [🇳🇱 Nederlands](Calendar-and-Scheduling-nl) · [🇩🇪 Deutsch](Calendar-and-Scheduling-de) · [🇫🇷 Français](Calendar-and-Scheduling-fr) · [🇪🇸 Español](Calendar-and-Scheduling-es) · [🇩🇰 Dansk](Calendar-and-Scheduling-da) · [🇫🇮 Suomi](Calendar-and-Scheduling-fi) · **🇸🇪 Svenska** · [🇨🇿 Čeština](Calendar-and-Scheduling-cs) · [🇸🇰 Slovenčina](Calendar-and-Scheduling-sk) · [🇭🇺 Magyar](Calendar-and-Scheduling-hu) · [🇪🇪 Eesti](Calendar-and-Scheduling-et) · [🇱🇻 Latviešu](Calendar-and-Scheduling-lv) · [🇱🇹 Lietuvių](Calendar-and-Scheduling-lt) · [🇮🇹 Italiano](Calendar-and-Scheduling-it) · [🇵🇹 Português](Calendar-and-Scheduling-pt)
+🌐 [🇬🇧 English](Calendar-and-Scheduling) · [🇳🇱 Nederlands](Calendar-and-Scheduling-nl) · [🇩🇪 Deutsch](Calendar-and-Scheduling-de) · [🇫🇷 Français](Calendar-and-Scheduling-fr) · [🇪🇸 Español](Calendar-and-Scheduling-es) · [🇩🇰 Dansk](Calendar-and-Scheduling-da) · [🇫🇮 Suomi](Calendar-and-Scheduling-fi) · **🇸🇪 Svenska** · [🇨🇿 Čeština](Calendar-and-Scheduling-cs) · [🇸🇰 Slovenčina](Calendar-and-Scheduling-sk) · [🇭🇺 Magyar](Calendar-and-Scheduling-hu) · [🇪🇪 Eesti](Calendar-and-Scheduling-et) · [🇱🇻 Latviešu](Calendar-and-Scheduling-lv) · [🇱🇹 Lietuvių](Calendar-and-Scheduling-lt) · [🇮🇹 Italiano](Calendar-and-Scheduling-it) · [🇵🇹 Português](Calendar-and-Scheduling-pt) · [🇨🇳 简体中文](Calendar-and-Scheduling-zh) · [🇵🇱 Polski](Calendar-and-Scheduling-pl) · [🇭🇷 Hrvatski](Calendar-and-Scheduling-hr) · [🇸🇮 Slovenščina](Calendar-and-Scheduling-sl) · [🇳🇴 Norsk bokmål](Calendar-and-Scheduling-nb) · [🇲🇾 Bahasa Melayu](Calendar-and-Scheduling-ms) · [🇮🇳 தமிழ்](Calendar-and-Scheduling-ta)
 
 # 🗓️ Kalender och schemaläggning
 
@@ -66,8 +66,8 @@ Ditt på/av-val kommer ihåg och kontrolleras på nytt varje gång du ansluter e
 Börja med **Schemalägg en klippning** på antingen fliken Översikt eller Kalender.
 
 **När den startar** *(v2.9.2)*: en schemalagd klippning väntar tills batteriet når återupptagningsnivån för **Ladda & återuppta**
-(**80%** när Ladda & återuppta är av) och startar, med Ladda & återuppta på, bara inom sina timmar **Starttid – Sluttid**.
-Om de tar slut för dagen **hoppas klippningen över** och du får veta det (händelselogg och telefonnotis). En
+(**80%** när Automatisk Ladda & återuppta är av) och startar, med **Stör ej** på, bara inom sina timmar **Starttid – Sluttid**
+— oavsett om Automatisk Ladda & återuppta är på eller av *(v2.12)*. Med Stör ej av kan den starta när som helst på dygnet. Om timmarna tar slut för dagen **hoppas klippningen över** och du får veta det (händelselogg och telefonnotis). En
 start som klipparen inte reagerar på görs om.
 
 **Zonordning** *(v2.9.2)*: **Välj zoner…** listar dina zoner i den ordning du bockar för dem (**Klippordning**); dra en för att flytta den.
@@ -75,7 +75,7 @@ Zoner på andra sparade kartor klipps karta för karta, i den ordning varje kart
 
 ### Upprepningsregler
 
-- **En gång**, **veckovis** eller **jämna/udda dagar**.
+- **En gång (ett datum)**, **Varje vecka (dagar)** eller **Jämna dagar** / **Udda dagar**.
 - **Flera klippningar samma dag**, som körs **en efter en** — nästa startar när
   den föregående är klar. (Hur lång en klippning blir går inte att veta i förväg, så att kedja dem är det
   enda sättet att göra det här på rätt sätt.)
@@ -94,7 +94,7 @@ schackmönster — eller så använder det bara dina sparade inställningar. Se
 
 ### Trevliga detaljer
 
-- **Rotera klippvinkeln varje körning** med ett värde du väljer (1–179°, var fast 30°),
+- **Vrid klippvinkeln varje körning** med ett värde du väljer (1–179°, var fast 30°),
   så att den inte lägger exakt samma ränder varje gång — bättre för gräsmattan och mindre synligt slitage.
 - **Schemalägg över flera kartor** i ett och samma uppdrag.
 - **Hoppa över** ett enskilt tillfälle, eller **Ta bort** en hel serie.
@@ -133,7 +133,7 @@ På vilken klippning som helst i kalendern kör **Klipp igen** antingen om exakt
    egen sektion sedan v1.45.0, och värd att kontrollera först. Den zonen avgör också **vilken dag** varje
    klippning hamnar under i den här kalendern; före v1.45.0 användes webbläsarens zon, så en
    klippning sent på kvällen kunde hamna på fel dag.
-3. **Klipparen kunde inte starta** — dockad med ett fel, lågt batteri, eller att "klipp i regn" var avstängt
+3. **Klipparen kunde inte starta** — dockad med ett fel, lågt batteri, eller att ”Klipp i regn” var avstängt
    under regn. Kontrollera **Händelseloggen** i **[Avancerade data](Advanced-Data-Tab-sv)**.
 4. **Ett tidigare uppdrag samma dag hade inte avslutats** — kedjade uppdrag väntar på det föregående.
 5. **Konkurrens om anslutningen** — om den officiella appen eller en andra Toolkit-installation höll

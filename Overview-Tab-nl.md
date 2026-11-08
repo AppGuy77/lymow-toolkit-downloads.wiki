@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Overview-Tab) · **🇳🇱 Nederlands** · [🇩🇪 Deutsch](Overview-Tab-de) · [🇫🇷 Français](Overview-Tab-fr) · [🇪🇸 Español](Overview-Tab-es) · [🇩🇰 Dansk](Overview-Tab-da) · [🇫🇮 Suomi](Overview-Tab-fi) · [🇸🇪 Svenska](Overview-Tab-sv) · [🇨🇿 Čeština](Overview-Tab-cs) · [🇸🇰 Slovenčina](Overview-Tab-sk) · [🇭🇺 Magyar](Overview-Tab-hu) · [🇪🇪 Eesti](Overview-Tab-et) · [🇱🇻 Latviešu](Overview-Tab-lv) · [🇱🇹 Lietuvių](Overview-Tab-lt) · [🇮🇹 Italiano](Overview-Tab-it) · [🇵🇹 Português](Overview-Tab-pt)
+🌐 [🇬🇧 English](Overview-Tab) · **🇳🇱 Nederlands** · [🇩🇪 Deutsch](Overview-Tab-de) · [🇫🇷 Français](Overview-Tab-fr) · [🇪🇸 Español](Overview-Tab-es) · [🇩🇰 Dansk](Overview-Tab-da) · [🇫🇮 Suomi](Overview-Tab-fi) · [🇸🇪 Svenska](Overview-Tab-sv) · [🇨🇿 Čeština](Overview-Tab-cs) · [🇸🇰 Slovenčina](Overview-Tab-sk) · [🇭🇺 Magyar](Overview-Tab-hu) · [🇪🇪 Eesti](Overview-Tab-et) · [🇱🇻 Latviešu](Overview-Tab-lv) · [🇱🇹 Lietuvių](Overview-Tab-lt) · [🇮🇹 Italiano](Overview-Tab-it) · [🇵🇹 Português](Overview-Tab-pt) · [🇨🇳 简体中文](Overview-Tab-zh) · [🇵🇱 Polski](Overview-Tab-pl) · [🇭🇷 Hrvatski](Overview-Tab-hr) · [🇸🇮 Slovenščina](Overview-Tab-sl) · [🇳🇴 Norsk bokmål](Overview-Tab-nb) · [🇲🇾 Bahasa Melayu](Overview-Tab-ms) · [🇮🇳 தமிழ்](Overview-Tab-ta)
 
 # 📊 Tabblad Overzicht
 
@@ -24,7 +24,7 @@ verlaat, wordt die weer vergrendeld.
 - Sleep de **rand tussen twee kolommen** om hun breedte in te stellen, en de **onderrand** van een sectie om haar hoogte in te
   stellen (dubbelklik op die rand om dat ongedaan te maken).
 - **De onderdelen van de statusbalk** *(v2.9.2)*: zolang de indeling ontgrendeld is, toont de statusbalk van de kaart elk onderdeel als een chip — tik erop om het
-  te tonen (✓) of te verbergen (+): RTK, Accu, WiFi, 4G, Status, Maaivoortgang, Positie, Laatste afgeronde maaibeurt. De Afstandsbediening
+  te tonen (✓) of te verbergen (+): GPS / RTK, Accu, WiFi, 4G, Status, Maaivoortgang, Positie, Laatste afgeronde maaibeurt. De Afstandsbediening
   houdt een eigen keuze bij voor haar cameraweergaven; een telefoon en een computer houden elk hun eigen keuze.
 - De indeling wordt op de Toolkit opgeslagen, dus elke browser toont dezelfde pagina. Een telefoon toont één kolom, in dezelfde
   volgorde; dwars gehouden gebruikt hij zijn volle breedte.
@@ -38,10 +38,10 @@ netwerk — zodat de pagina bovenaan begint.
 
 Een compacte balk bovenaan, die ook over de camera op volledig scherm en over de kaart heen ligt:
 
-- **RTK-precisiespeld** — groen = Fixed (centimeterprecisie), oranje = Float (bij benadering), rood = geen fix — met de live waarde, bijv. ±0,02 m. De kleur is het oordeel van de Toolkit uit twee metingen, de positioneringsvlag van de maaier en de verse eigen status van de RTK-ontvanger; als ze verschillen, zegt de hover van de speld welke besliste.
+- **RTK-nauwkeurigheidsspeld** — groen = Fixed (centimeterprecisie), oranje = Float (bij benadering), rood = geen fix — met de live waarde, bijv. ±0,02 m. De kleur is het oordeel van de Toolkit uit twee metingen, de positioneringsvlag van de maaier en de verse eigen status van de RTK-ontvanger; als ze verschillen, zegt de hover van de speld welke besliste.
 - **Accu**-meter en percentage.
 - **Status**-woord — Aan het maaien, Gepauzeerd, Terug naar laadstation, Aan het opladen, Fout, enzovoort.
-- **Wi-Fi**- en **4G**-iconen — welke verbinding de maaier op dat moment echt gebruikt.
+- **WiFi**- en **4G**-iconen — welke verbinding de maaier op dat moment echt gebruikt.
 
 - **Voortgang %** van de huidige maaibeurt.
 - **📡 verbindingssnelheid** — de live bits per seconde op de RTK-radioverbinding.
@@ -82,7 +82,7 @@ Je echte RTK-zones, getekend over een satellietfoto of stratenkaart.
 - **Luchtfoto** en **Stratenkaart** schakel je onafhankelijk van elkaar in en uit. Zet ze **allebei uit** om de
   achtergrond helemaal te verbergen en alleen je zones te tonen — volledig offline, en een stuk rustiger op een trage
   verbinding. Dezelfde keuze geldt voor de minikaart in de cameraweergaven.
-- **🔓 Beeld vastzetten / uitlijnen** — satellietfoto's zitten er meestal een meter of wat naast. Ontgrendel,
+- **🔓 Luchtfoto ontgrendelen** / **🔒 Luchtfoto vastzetten** — satellietfoto's zitten er meestal een meter of wat naast. Ontgrendel,
   **sleep de foto** tot hij op je echte zones past, en zet hem weer vast. **Je zones
   bewegen nooit — alleen de achtergrondfoto**. De uitlijning is **één instelling per locatie en
   luchtfotobron**: alle maaiers in die tuin, elke browser, de minikaarten van de camera en de telefoonlink gebruiken
@@ -93,7 +93,7 @@ Je echte RTK-zones, getekend over een satellietfoto of stratenkaart.
 - De maaier, het laadstation en het RTK-basisstation worden op **ware grootte** getekend (de maaier is 56 cm
   breed) en blijven op de juiste schaal terwijl je in- en uitzoomt. De maaier glijdt soepel tussen GPS-updates door
   in plaats van te springen.
-- **📷 Camerapictogram** (rechtsboven) opent de liveweergave zonder de kaart te verlaten. De camera is niet meer alleen om te kijken: **Hervatten / Pauzeren**, **Laadstation** (wordt bij een storing **⚠ Storing wissen**) en **Taak annuleren** staan direct op het beeld, zodat je kunt reageren op wat je ziet — een storing wissen, naar het laadstation sturen, annuleren — zonder de camera te sluiten. Een banner vertelt je of de maaier op een storing is gestopt. Een schakelaar **Camera aan laten** (in de pop-up en het volledige scherm) houdt de liveweergave draaiende wanneer je naar een ander venster klikt of minimaliseert, in plaats van te stoppen om data te besparen — hij werkt alleen op deze camera, nooit op de afstandsbediening, en bij 4G blijft hij mobiele data gebruiken terwijl het venster verborgen is.
+- **📷 Camerapictogram** (rechtsboven) opent de liveweergave zonder de kaart te verlaten. De camera is niet meer alleen om te kijken: **Maaien starten / Pauzeren / Hervatten**, **Laadstation** (wordt bij een storing **⚠ Storing wissen**) en **Taak annuleren** staan direct op het beeld, zodat je kunt reageren op wat je ziet — een storing wissen, naar het laadstation sturen, annuleren — zonder de camera te sluiten. Een banner vertelt je of de maaier op een storing is gestopt. Een schakelaar **Camera aan laten** (in de pop-up en het volledige scherm) houdt de liveweergave draaiende wanneer je naar een ander venster klikt of minimaliseert, in plaats van te stoppen om data te besparen — hij werkt alleen op deze camera, nooit op de afstandsbediening, en bij 4G blijft hij mobiele data gebruiken terwijl het venster verborgen is.
 - **🎯 Centreren op de maaier** (net onder het camera-icoon) springt met de kaart naar de maaier en zoomt erop
   in — voor als je bent weggeschoven om het hele terrein te bekijken, of als je op een zone hebt ingezoomd
   en de machine niet meer kunt vinden. In de Vlootmodus, met meerdere maaiers op één kaart, opent het een keuzelijst zodat je kiest op welke maaier je wilt centreren; een maaier die nog geen live-positie heeft doorgegeven wordt getoond, maar grijs. Het verplaatst alleen de kaart: de maaier wordt niet aangeraakt en je overlays en
@@ -127,8 +127,8 @@ Een rij schakelaars bepaalt wat erbovenop wordt getekend. Elke schakelaar onthou
 | **Gemaaid** | De oppervlakte die echt gemaaid is, zoals de maaier het zelf meldt — inclusief overgeslagen stukken |
 | **🛰 Nauwkeurigheidskaart** | Hoe goed de GPS/RTK-fix is over je hele terrein |
 | **📡 Verbindingskaart** | Hoe gezond de radioverbinding tussen RTK-basisstation en maaier op elke plek is |
-| **🌱 Versheid** | Elke zone gekleurd naar hoe lang geleden hij voor het laatst volledig is gemaaid |
-| **📍 Markeren bij fout** | Plaatst een markering waar een maaier op een door u gekozen foutcode stuitte — over de hele vloot |
+| **Versheid** | Elke zone gekleurd naar hoe lang geleden hij voor het laatst volledig is gemaaid |
+| **📍 Markeren bij fout** | Plaatst een markering waar een maaier op een door jou gekozen foutcode stuitte — over de hele vloot |
 
 **Nauwkeurigheidskaart** en **Verbindingskaart** hebben hun eigen pagina:
 **[RTK- en verbindingskaarten](RTK-and-Link-Heat-Maps-nl)**. **Versheid** wordt uitgelegd in
@@ -177,9 +177,9 @@ in beide gevallen correct vastgelegd.
 
 ### Markeren bij fout in detail 🧰
 
-De schakelaar **📍 Markeren bij fout** plaatst een gekleurde, aantikbare **markering op de kaart op exact de plek waar een maaier op een fout stuitte** — zo loopt u rechtstreeks naar de probleemplek op uw gazon in plaats van te raden waar een fout optrad.
+De schakelaar **📍 Markeren bij fout** plaatst een gekleurde, aantikbare **markering op de kaart op exact de plek waar een maaier op een fout stuitte** — zo loop je rechtstreeks naar de probleemplek op je gazon in plaats van te raden waar een fout optrad.
 
-- Open de bijbehorende **⚙️** en kies de **fout- of waarschuwingscodes** die u interesseren (bijvoorbeeld *E44 — Bumper geblokkeerd*). De lijst is dezelfde foutcatalogus die de maaier meldt, dus hij wijkt nooit af. Druk op **＋** om een code toe te voegen, op **✕** om er een te verwijderen en daarna op **Opslaan**.
+- Open de bijbehorende **⚙️** en kies de **fout- of waarschuwingscodes** die je interesseren (bijvoorbeeld *E#44 — Bumper geblokkeerd*). De lijst is dezelfde foutcatalogus die de maaier meldt, dus hij wijkt nooit af. Druk op **＋** om een code toe te voegen, op **✕** om er een te verwijderen en daarna op **Opslaan**.
 - De codes en de markeringskleur zijn **globaal — ze gelden voor elke maaier**. Dit is de Vlootmodus: de fouten van elke maaier verschijnen **live** op de ene gedeelde kaart, en elke markering is **gelabeld met de maaier** die haar veroorzaakte (beweeg de muis over een markering, of tik erop, om te zien welke), zodat overlappende markeringen nooit dubbelzinnig zijn.
 - Elke fout krijgt een markering **op de plek waar de maaier was** toen de fout optrad — dezelfde positie als zijn kaartpictogram *(v2.9)*.
   Had dat moment geen positie, dan gebruikt de markering de **laatst bekende positie** van de maaier en wordt zij als **bij benadering**
@@ -214,7 +214,7 @@ Tik op zones op de kaart om ze te selecteren.
   de **maaier** hem heeft ingeschakeld, en dat is dezelfde regel die de officiële app gebruikt. Als de maaier
   echt ergens niet kan komen, meldt *hij* „Zone niet bereikbaar” — dat oordeel ligt bij de
   Lymow-firmware, niet bij de Toolkit.
-- **Een zone hernoemen — zonder Bluetooth.** Selecteer één zone en druk op **Hernoemen…**. De nieuwe naam
+- **Een zone hernoemen — zonder Bluetooth.** Selecteer één zone en druk op **Zone hernoemen**. De nieuwe naam
   gaat via de cloud naar de maaier (hetzelfde kanaal dat de officiële app gebruikt), en de Toolkit
   **leest de kaart terug** om te bevestigen dat hij is toegepast voordat hij „klaar” zegt. Handig om een net
   samengevoegde zone een naam te geven. De nieuwe naam verschijnt ook in de officiële app.
@@ -225,12 +225,12 @@ Meer: **[Kaarten, zones en back-ups](Maps-Zones-and-Backups-nl)**.
 
 Drie grote knoppen die onderaan het scherm vastzitten, zodat ze blijven staan terwijl je scrolt:
 
-- **Maaien / Pauzeren / Hervatten** — één knop die de toestand van de maaier volgt. Als een maaibeurt **halverwege is
+- **Maaien starten / Pauzeren / Hervatten** — één knop die de toestand van de maaier volgt. Als een maaibeurt **halverwege is
   afgebroken** — hij ging terug om op te laden, of zijn eigen terugkeer-bij-fout bracht hem naar huis — staat hier
   **Hervatten**, niet Maaien starten, omdat de taak nog niet af is. (Maaien starten zou daar een
   gloednieuwe maaibeurt beginnen en de rest van de beurt weggooien.) Terwijl de maaier **naar het laadstation rijdt**
   is de enige keuze **Pauzeren**.
-- **🏠 Laadstation** — stuurt hem naar huis, met de keuze *opladen & hervatten* of *laadstation & annuleren*. De knop
+- **🏠 Laadstation** — stuurt hem naar huis, met de keuze *Laadstation — opladen & hervatten* of *Laadstation & annuleren — naar huis, afbreken*. De knop
   verandert automatisch in **⚠ Storing wissen** als de maaier een fout heeft, zodat je die
   vanaf dezelfde plek kunt wissen.
 - **Taak annuleren** — stopt de maaibeurt waar hij is, zonder naar het laadstation te gaan. De knop blijft beschikbaar voor een
@@ -300,7 +300,7 @@ zijn **eigen maaihoogte**, zodat je het gras stap voor stap omlaag brengt in pla
 - Zet **⧉ Multi-pass (inhalen)** aan onder de kaartknoppen.
 - Sleep **Aantal beurten** (1–9) — er verschijnen evenveel maaihoogtebalken, één per beurt.
 - Vink eventueel **Elke beurt onder een andere hoek maaien** aan voor een mooier kruiselings resultaat.
-- **Rand (omtrek)** bepaalt wanneer de rand wordt gemaaid: **Elke beurt** (standaard),
+- **Rand (omtrek)** bepaalt wanneer de rand wordt gemaaid: **Elke beurt (aanbevolen)** (standaard),
   **Alleen eerste beurt** of **Alleen laatste beurt**.
 - Elke beurt kan ook zijn eigen **baanafstand**, **maaisnelheid**, **messnelheid** en
   **patroon** hebben — niet alleen de hoogte. Elke beurt wordt op de maaier ingesteld en bevestigd voordat hij begint

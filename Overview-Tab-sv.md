@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Overview-Tab) · [🇳🇱 Nederlands](Overview-Tab-nl) · [🇩🇪 Deutsch](Overview-Tab-de) · [🇫🇷 Français](Overview-Tab-fr) · [🇪🇸 Español](Overview-Tab-es) · [🇩🇰 Dansk](Overview-Tab-da) · [🇫🇮 Suomi](Overview-Tab-fi) · **🇸🇪 Svenska** · [🇨🇿 Čeština](Overview-Tab-cs) · [🇸🇰 Slovenčina](Overview-Tab-sk) · [🇭🇺 Magyar](Overview-Tab-hu) · [🇪🇪 Eesti](Overview-Tab-et) · [🇱🇻 Latviešu](Overview-Tab-lv) · [🇱🇹 Lietuvių](Overview-Tab-lt) · [🇮🇹 Italiano](Overview-Tab-it) · [🇵🇹 Português](Overview-Tab-pt)
+🌐 [🇬🇧 English](Overview-Tab) · [🇳🇱 Nederlands](Overview-Tab-nl) · [🇩🇪 Deutsch](Overview-Tab-de) · [🇫🇷 Français](Overview-Tab-fr) · [🇪🇸 Español](Overview-Tab-es) · [🇩🇰 Dansk](Overview-Tab-da) · [🇫🇮 Suomi](Overview-Tab-fi) · **🇸🇪 Svenska** · [🇨🇿 Čeština](Overview-Tab-cs) · [🇸🇰 Slovenčina](Overview-Tab-sk) · [🇭🇺 Magyar](Overview-Tab-hu) · [🇪🇪 Eesti](Overview-Tab-et) · [🇱🇻 Latviešu](Overview-Tab-lv) · [🇱🇹 Lietuvių](Overview-Tab-lt) · [🇮🇹 Italiano](Overview-Tab-it) · [🇵🇹 Português](Overview-Tab-pt) · [🇨🇳 简体中文](Overview-Tab-zh) · [🇵🇱 Polski](Overview-Tab-pl) · [🇭🇷 Hrvatski](Overview-Tab-hr) · [🇸🇮 Slovenščina](Overview-Tab-sl) · [🇳🇴 Norsk bokmål](Overview-Tab-nb) · [🇲🇾 Bahasa Melayu](Overview-Tab-ms) · [🇮🇳 தமிழ்](Overview-Tab-ta)
 
 # 📊 Fliken Översikt
 
@@ -23,7 +23,7 @@ ordna sidan. Varje sidladdning börjar låst, så att inget flyttas av misstag, 
 - Dra **kanten mellan två kolumner** för att ställa in deras bredd, och en sektions **nederkant** för att ställa in dess höjd
   (dubbelklicka på den kanten för att ångra).
 - **Statusfältets objekt** *(v2.9.2)*: när layouten är upplåst visar kartans statusfält varje objekt som en etikett — tryck på en för att
-  visa (✓) eller dölja (+) den: RTK, Batteri, WiFi, 4G, Status, Klippförlopp, Position, Senaste avslutade klippning. Fjärrstyrning
+  visa (✓) eller dölja (+) den: GPS / RTK, Batteri, WiFi, 4G, Status, Klippförlopp, Position, Senaste avslutade klippning. Fjärrstyrning
   har ett eget val för sina kameravyer; en telefon och en dator har var sitt.
 - Layouten sparas i Toolkit, så att varje webbläsare visar samma sida. En telefon visar en kolumn, i samma
   ordning; i liggande läge använder den hela bredden.
@@ -37,10 +37,10 @@ länk — så att sidan börjar högst upp.
 
 Ett kompakt fält längst upp, som också läggs över helskärmskameran och kartan:
 
-- **RTK-precisionsnål** — grön = Fast (centimeterprecision), orange = Flytande (ungefärlig), röd = ingen fix — med det aktuella värdet, t.ex. ±0,02 m. Färgen är Toolkitens utslag från två avläsningar, robotens positioneringsflagga och RTK-mottagarens egen färska status; när de inte stämmer överens säger nålens hovertext vilken som avgjorde.
+- **RTK-precisionsnål** — grön = Fast (centimeterprecision), orange = Flytande (ungefärlig), röd = ingen fix — med det aktuella värdet, t.ex. ±0,02 m. Färgen är Toolkits utslag från två avläsningar, klipparens positioneringsflagga och RTK-mottagarens egen färska status; när de inte stämmer överens säger nålens hovertext vilken som avgjorde.
 - **Batteri**-mätare och procent.
 - **Status**-ord — Klipper, Pausad, Återgår till laddstationen, Laddar, Fel och så vidare.
-- **Wi-Fi**- och **4G**-ikoner — vilken länk klipparen faktiskt använder.
+- **WiFi**- och **4G**-ikoner — vilken länk klipparen faktiskt använder.
 
 - **Förlopp i %** för den pågående klippningen.
 - **📡 länkhastighet** — bitar per sekund i realtid på RTK-radiolänken.
@@ -81,7 +81,7 @@ Dina riktiga RTK-zoner, ritade över satellit- eller kartbilder.
 - **Satellit** och **Vägkarta** slås på och av oberoende av varandra. Stäng av **båda** för att dölja
   bakgrunden helt och bara visa dina zoner — helt offline, och mycket renare på en långsam
   anslutning. Samma val gäller minikartan i kameravyerna.
-- **🔓 Lås / justera bilden** — satellitfoton ligger oftast någon meter fel. Lås upp,
+- **🔓 Lås upp bilder** / **🔒 Lås bilder** — satellitfoton ligger oftast någon meter fel. Lås upp,
   **dra fotot** tills det stämmer med dina riktiga zoner, och lås det igen. **Dina zoner
   flyttas aldrig — bara bakgrundsbilden**. Justeringen är **en enda inställning per plats och
   bildleverantör**: alla klippare på den tomten, varje webbläsare, kamerornas minikartor och telefonlänken använder
@@ -92,7 +92,7 @@ Dina riktiga RTK-zoner, ritade över satellit- eller kartbilder.
 - Klipparen, laddstationen och RTK-basen ritas i **verklig storlek** (klipparen är 56 cm
   bred) och behåller rätt storlek när du zoomar. Klipparen glider mjukt mellan GPS-uppdateringarna
   i stället för att hoppa.
-- **📷 Kameraikon** (uppe till höger) öppnar livevyn utan att lämna kartan. Kameran är inte längre bara för visning: **Återuppta / Pausa**, **Docka** (som blir **⚠ Kvittera fel** vid ett fel) och **Avbryt uppdrag** sitter direkt på bilden, så att du kan agera på det du ser — kvittera ett fel, docka, avbryta — utan att stänga kameran. En banner talar om för dig om klipparen har stannat på ett fel. En **Håll kameran på**-brytare (i popup-fönstret och dess helskärm) håller livevyn igång när du klickar in i ett annat fönster eller minimerar, i stället för att stanna för att spara data — den påverkar bara den här kameran, aldrig fjärrstyrning, och på 4G fortsätter den använda mobildata medan fönstret är dolt.
+- **📷 Kameraikon** (uppe till höger) öppnar livevyn utan att lämna kartan. Kameran är inte längre bara för visning: **Starta klippning / Pausa / Återuppta**, **Docka** (som blir **⚠ Kvittera fel** vid ett fel) och **Avbryt uppdrag** sitter direkt på bilden, så att du kan agera på det du ser — kvittera ett fel, docka, avbryta — utan att stänga kameran. En banner talar om för dig om klipparen har stannat på ett fel. En **Håll kameran på**-brytare (i popup-fönstret och dess helskärm) håller livevyn igång när du klickar in i ett annat fönster eller minimerar, i stället för att stanna för att spara data — den påverkar bara den här kameran, aldrig fjärrstyrning, och på 4G fortsätter den använda mobildata medan fönstret är dolt.
 - **🎯 Centrera på klipparen** (strax under kameraikonen) hoppar med kartan till klipparen och zoomar in
   på den — för när du har panorerat iväg för att titta på hela tomten, eller är inzoomad i en zon
   och inte hittar maskinen. I flottläge, med flera klippare på samma karta, öppnar den en väljare så att du väljer vilken klippare som ska centreras; en klippare som ännu inte har rapporterat någon live-position visas men är nedtonad. Den flyttar bara kartan: klipparen rörs inte, och dina lager och
@@ -126,7 +126,7 @@ En rad med reglage styr vad som ritas ovanpå. Vart och ett kommer ihåg om du l
 | **Klippt** | Den yta som faktiskt klippts, så som klipparen själv rapporterar den — missade fläckar inräknade |
 | **🛰 Precisionsvärme** | Hur bra GPS-/RTK-fixen är över hela tomten |
 | **📡 Länkvärme** | Hur frisk radiolänken RTK-bas ↔ klippare är på varje ställe |
-| **🌱 Fräschhet** | Varje zon färgad efter hur länge sedan den senast klipptes helt |
+| **Fräschhet** | Varje zon färgad efter hur länge sedan den senast klipptes helt |
 | **📍 Felmarkering** | Släpper en markör där en klippare stötte på en felkod du valt — i hela flottan |
 
 **Precisionsvärme** och **Länkvärme** har en egen sida:
@@ -178,7 +178,7 @@ korrekt i båda fallen.
 
 Reglaget **📍 Felmarkering** släpper en färgad, tryckbar **markör på kartan exakt där en klippare stötte på ett fel** — så att du kan gå rakt till problemstället på din gräsmatta i stället för att gissa var ett fel inträffade.
 
-- Öppna dess **⚙️** och välj de **fel- eller varningskoder** du bryr dig om (till exempel *E44 — Stötfångare fastnat*). Listan är samma felkatalog som klipparen rapporterar, så den avviker aldrig. Tryck på **＋** för att lägga till en kod, **✕** för att ta bort en, och sedan **Spara**.
+- Öppna dess **⚙️** och välj de **fel- eller varningskoder** du bryr dig om (till exempel *E#44 — Stötfångare fastnat*). Listan är samma felkatalog som klipparen rapporterar, så den avviker aldrig. Tryck på **＋** för att lägga till en kod, **✕** för att ta bort en, och sedan **Spara**.
 - Koderna och markörfärgen är **globala — de gäller varje klippare**. Detta är Flottläge: varje klippares fel visas **live** på den enda delade kartan, och varje markör är **märkt med den klippare** som utlöste det (håll muspekaren över en markör, eller tryck på den, för att se vilken), så att överlappande markörer aldrig är tvetydiga.
 - Varje fel markeras **där klipparen befann sig** när det inträffade — samma position som dess kartikon *(v2.9)*. När
   det ögonblicket saknade position använder markören klipparens **senast kända position** och markeras som **ungefärlig**
@@ -213,7 +213,7 @@ Tryck på zoner på kartan för att välja dem.
   **klipparen** har den aktiverad, vilket är samma regel som den officiella appen använder. Om klipparen
   verkligen inte kan ta sig någonstans rapporterar *den* ”Zon ej nåbar” — det avgörandet tillhör
   Lymows firmware, inte Toolkit.
-- **Byt namn på en zon — utan Bluetooth.** Välj en zon och tryck på **Byt namn…**. Det nya namnet
+- **Byt namn på en zon — utan Bluetooth.** Välj en zon och tryck på **Byt namn på zon**. Det nya namnet
   går till klipparen via molnet (samma kanal som den officiella appen använder), och Toolkit
   **läser tillbaka kartan** för att bekräfta att det slog igenom innan den säger klart. Praktiskt för att namnge en nyss
   ihopslagen zon. Namnbytet syns i den officiella appen också.
@@ -224,12 +224,12 @@ Mer: **[Kartor, zoner och säkerhetskopior](Maps-Zones-and-Backups-sv)**.
 
 Tre stora knappar fästa längst ned på skärmen, så att de ligger kvar medan du bläddrar:
 
-- **Klipp / Pausa / Återuppta** — en knapp som följer klipparens tillstånd. Om en klippning **bröts
+- **Starta klippning / Pausa / Återuppta** — en knapp som följer klipparens tillstånd. Om en klippning **bröts
   halvvägs** — den åkte tillbaka för att ladda, eller dess egen återgång-vid-fel tog den hem — står det
   **Återuppta**, inte Starta klippning, eftersom uppdraget inte är klart. (Starta klippning där skulle påbörja en
   helt ny klippning och kasta bort resten av klippningen.) Medan klipparen **kör mot laddstationen**
   är det enda valet **Pausa**.
-- **🏠 Docka** — skickar hem den, med valet *ladda och återuppta* eller *docka och avbryt*. Den
+- **🏠 Docka** — skickar hem den, med valet *Docka — ladda & återuppta* eller *Docka och avbryt — åk hem, ge upp*. Den
   blir automatiskt **⚠ Kvittera fel** när klipparen har ett fel, så att du kan kvittera det
   från samma ställe.
 - **Avbryt uppdrag** — stoppar klippningen där den är, utan att docka. Den finns kvar för en
@@ -298,7 +298,7 @@ sin **egen klipphöjd**, så att du tar ned gräset gradvis i stället för att 
 - Slå på **⧉ Flera omgångar (ikappklippning)** under kartreglagen.
 - Dra **Antal omgångar** (1–9) — lika många klipphöjdsstaplar dyker upp, en per omgång.
 - Bocka eventuellt i **Klipp varje omgång i en annan vinkel** för ett snyggare korsmönster.
-- **Kant (yttre)** styr när kanten klipps: **Varje omgång** (standard),
+- **Kant (yttre)** styr när kanten klipps: **Varje omgång (rekommenderas)** (standard),
   **Endast första omgången** eller **Endast sista omgången**.
 - Varje omgång kan också ha sitt eget **banavstånd**, sin egen **klipphastighet**, **knivhastighet** och
   sitt eget **mönster** — inte bara höjd. Varje omgång ställs in på klipparen och bekräftas innan den börjar

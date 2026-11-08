@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Install-macOS) · [🇳🇱 Nederlands](Install-macOS-nl) · [🇩🇪 Deutsch](Install-macOS-de) · [🇫🇷 Français](Install-macOS-fr) · [🇪🇸 Español](Install-macOS-es) · [🇩🇰 Dansk](Install-macOS-da) · [🇫🇮 Suomi](Install-macOS-fi) · [🇸🇪 Svenska](Install-macOS-sv) · [🇨🇿 Čeština](Install-macOS-cs) · [🇸🇰 Slovenčina](Install-macOS-sk) · [🇭🇺 Magyar](Install-macOS-hu) · **🇪🇪 Eesti** · [🇱🇻 Latviešu](Install-macOS-lv) · [🇱🇹 Lietuvių](Install-macOS-lt) · [🇮🇹 Italiano](Install-macOS-it) · [🇵🇹 Português](Install-macOS-pt)
+🌐 [🇬🇧 English](Install-macOS) · [🇳🇱 Nederlands](Install-macOS-nl) · [🇩🇪 Deutsch](Install-macOS-de) · [🇫🇷 Français](Install-macOS-fr) · [🇪🇸 Español](Install-macOS-es) · [🇩🇰 Dansk](Install-macOS-da) · [🇫🇮 Suomi](Install-macOS-fi) · [🇸🇪 Svenska](Install-macOS-sv) · [🇨🇿 Čeština](Install-macOS-cs) · [🇸🇰 Slovenčina](Install-macOS-sk) · [🇭🇺 Magyar](Install-macOS-hu) · **🇪🇪 Eesti** · [🇱🇻 Latviešu](Install-macOS-lv) · [🇱🇹 Lietuvių](Install-macOS-lt) · [🇮🇹 Italiano](Install-macOS-it) · [🇵🇹 Português](Install-macOS-pt) · [🇨🇳 简体中文](Install-macOS-zh) · [🇵🇱 Polski](Install-macOS-pl) · [🇭🇷 Hrvatski](Install-macOS-hr) · [🇸🇮 Slovenščina](Install-macOS-sl) · [🇳🇴 Norsk bokmål](Install-macOS-nb) · [🇲🇾 Bahasa Melayu](Install-macOS-ms) · [🇮🇳 தமிழ்](Install-macOS-ta)
 
 # Paigaldamine macOS-ile
 
@@ -60,7 +60,7 @@ enne teenuse, kui see on seiskunud. Seejärel järgi juhendit
 
 Samas WiFi-võrgus olevast **iPhone'ist/iPadist** kasuta linki `http://<your-Mac's-IP>:8787`, mille
 `install.sh` välja trükkis, ja seejärel rakenduse QR-koodi → **Lisa avakuvale**, et hoida seda
-rakenduse nupuna. (IP leiad:  → System Settings → Wi-Fi → Details.) Kui macOS küsib, kas lubada
+rakenduse nupuna. (IP leiad: Apple'i menüü → System Settings → Wi-Fi → Details.) Kui macOS küsib, kas lubada
 sissetulevad ühendused, klõpsa **Allow**.
 
 ## Seiskamine
@@ -132,7 +132,7 @@ Eelistad konteinerit? Kasuta hoopis **[Dockeri](Install-Docker-et)** allalaadimi
 ## Uuendamine
 
 Alates v1.44.0 ütleb Toolkit sulle, kui uus versioon on väljas, ja oskab selle sinu eest paigaldada —
-**Seaded → Uuendused** või ⚠️ päises. Käsitsi uuendamiseks laadi alla uuem
+vahekaart **Uuendused** või ⚠️ päises. Käsitsi uuendamiseks laadi alla uuem
 `lymow-mac` väljalase ja käivita uuesti `sudo bash install.sh`; see kasutab sinu sisselogimist ja varukoopiaid edasi.
 Vaata **[Uuendamine](Updating-et)**.
 

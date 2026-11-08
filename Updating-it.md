@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Updating) · [🇳🇱 Nederlands](Updating-nl) · [🇩🇪 Deutsch](Updating-de) · [🇫🇷 Français](Updating-fr) · [🇪🇸 Español](Updating-es) · [🇩🇰 Dansk](Updating-da) · [🇫🇮 Suomi](Updating-fi) · [🇸🇪 Svenska](Updating-sv) · [🇨🇿 Čeština](Updating-cs) · [🇸🇰 Slovenčina](Updating-sk) · [🇭🇺 Magyar](Updating-hu) · [🇪🇪 Eesti](Updating-et) · [🇱🇻 Latviešu](Updating-lv) · [🇱🇹 Lietuvių](Updating-lt) · **🇮🇹 Italiano** · [🇵🇹 Português](Updating-pt)
+🌐 [🇬🇧 English](Updating) · [🇳🇱 Nederlands](Updating-nl) · [🇩🇪 Deutsch](Updating-de) · [🇫🇷 Français](Updating-fr) · [🇪🇸 Español](Updating-es) · [🇩🇰 Dansk](Updating-da) · [🇫🇮 Suomi](Updating-fi) · [🇸🇪 Svenska](Updating-sv) · [🇨🇿 Čeština](Updating-cs) · [🇸🇰 Slovenčina](Updating-sk) · [🇭🇺 Magyar](Updating-hu) · [🇪🇪 Eesti](Updating-et) · [🇱🇻 Latviešu](Updating-lv) · [🇱🇹 Lietuvių](Updating-lt) · **🇮🇹 Italiano** · [🇵🇹 Português](Updating-pt) · [🇨🇳 简体中文](Updating-zh) · [🇵🇱 Polski](Updating-pl) · [🇭🇷 Hrvatski](Updating-hr) · [🇸🇮 Slovenščina](Updating-sl) · [🇳🇴 Norsk bokmål](Updating-nb) · [🇲🇾 Bahasa Melayu](Updating-ms) · [🇮🇳 தமிழ்](Updating-ta)
 
 # Aggiornamento
 
@@ -18,7 +18,7 @@ I tuoi dati vengono conservati in ogni caso.
 
 ## L'avviso di aggiornamento
 
-Un **⚠️** lampeggiante compare accanto al **📖** nell'intestazione quando è disponibile una nuova versione. Fai clic per vedere cosa è cambiato, poi **Aggiorna ora** (Windows, macOS, Linux).
+Un **⚠️** lampeggiante compare nell'intestazione, dopo **☕ Dona**, quando è disponibile una nuova versione. Fai clic per vedere cosa è cambiato, poi **Aggiorna ora** (Windows, macOS, Linux).
 
 Compare anche quando il robot è offline o non è collegato nessun robot *(v2.8.4)*: il Toolkit controlla quando la pagina si apre,
 quando si riconnette e quando ci torni sopra (al massimo una volta all'ora), oltre alla programmazione che scegli nella scheda
@@ -38,11 +38,11 @@ Dalla **v2.7.1** Aggiornamenti è **una scheda a sé**, accanto a Panoramica, Co
 
 | Impostazione | Cosa fa |
 |---|---|
-| **Controlla aggiornamenti** | Controlla subito, invece di aspettare il prossimo controllo programmato |
-| **Ogni quanto** | Ore, giorni, ogni settimana, ogni mese — oppure mai |
+| **Cerca aggiornamenti** (menu a discesa) | Ogni quanto controllare: ogni 4 o 12 ore, ogni giorno, ogni settimana, ogni mese — oppure mai |
+| **Cerca aggiornamenti** (pulsante) | Controlla subito, invece di aspettare il prossimo controllo programmato |
 | **Installa aggiornamenti automaticamente** | Installa a un orario scelto da te. **La v2.8.1 lo attiva una volta per ogni installazione**, con un avviso — se lo disattivi qui, resta disattivato |
 | **Installa alle** | L'ora del giorno per le installazioni automatiche — scegline una in cui il robot è normalmente alla base |
-| **Versione precedente** | Torna a una versione precedente |
+| **Versione a cui tornare** | Torna a una versione precedente |
 
 **«Installa alle» usa il [fuso orario del Toolkit](Settings-Tab-it), non l'orologio della macchina su cui gira.** Prima della v1.45.0 usava l'orologio dell'host, quindi «3:00» su un NAS o un server impostato su UTC significava tutt'altro. Imposta prima il fuso orario.
 
@@ -50,7 +50,7 @@ Vengono proposte solo le versioni ufficiali. Le build di prova (versioni `-inc`)
 
 ## Tornare alla versione precedente
 
-**Aggiornamenti → Versione precedente** installa una versione precedente.
+**Aggiornamenti → Versione a cui tornare** installa una versione precedente.
 
 **Si può tornare solo alla v1.44.0 o successive.** Le versioni precedenti non contengono il sistema di aggiornamento, quindi tornare a una di quelle ti lascerebbe senza modo di aggiornare di nuovo, se non scaricando a mano. Il selettore non le propone.
 
@@ -62,7 +62,8 @@ Tornare indietro è più rischioso che andare avanti: una versione più nuova sa
 
 Usa **Aggiorna ora**, oppure scarica il nuovo **`.msi`** ed eseguilo. Si installa direttamente sopra — qualsiasi versione sopra qualsiasi altra — e fa pulizia da solo. Il servizio si riavvia da sé e l'icona nell'area di notifica ricompare.
 
-Vieni da una vecchia installazione **`.exe`**? Disinstallala prima in Impostazioni → App, poi installa il file `.msi`.
+Vieni da una vecchia installazione **`.exe`**? Usa **Aggiorna ora** oppure esegui il file `.msi` — prende il controllo dello stesso servizio e
+della stessa cartella di installazione e rimuove la vecchia voce `.exe` da Installazione applicazioni. Non serve disinstallare prima.
 
 **Spazio su disco.** Fino alla v1.46.1 ogni macchina che si era aggiornata almeno una volta conservava l'ultimo installer usato — circa **143 MB**, con il log di installazione — e niente lo rimuoveva mai. Dalla v1.46.2 entrambi vengono eliminati una volta completato l'aggiornamento, e ciò che è già rimasto sulla tua macchina viene ripulito al prossimo avvio. Un aggiornamento fallito conserva installer e log per una settimana, così il problema può ancora essere diagnosticato. Anche la dimensione mostrata in **Installazione applicazioni** ora è corretta; prima risultava ben superiore a quanto effettivamente installato.
 
@@ -117,12 +118,12 @@ services:
 
 Poi `docker compose pull && docker compose up -d`. Da lì in poi gli aggiornamenti sono un semplice download. La tua cartella `./data` — accesso, impostazioni, backup della mappa — non viene toccata.
 
-**Per aggiornare automaticamente**, esegui [Watchtower](https://containrrr.dev/watchtower/) insieme al container:
+**Per aggiornare automaticamente**, esegui [Watchtower](https://hub.docker.com/r/nickfedor/watchtower) (il fork mantenuto che usa la scheda Aggiornamenti) insieme al container:
 
 ```bash
 docker run -d --name watchtower --restart unless-stopped \
   -v /var/run/docker.sock:/var/run/docker.sock \
-  containrrr/watchtower --cleanup lymow-toolkit
+  nickfedor/watchtower --cleanup lymow-toolkit
 ```
 
 La tua cartella `./data` non viene toccata da nulla di tutto questo.

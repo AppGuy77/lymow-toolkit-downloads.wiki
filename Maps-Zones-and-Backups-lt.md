@@ -1,17 +1,17 @@
-🌐 [🇬🇧 English](Maps-Zones-and-Backups) · [🇳🇱 Nederlands](Maps-Zones-and-Backups-nl) · [🇩🇪 Deutsch](Maps-Zones-and-Backups-de) · [🇫🇷 Français](Maps-Zones-and-Backups-fr) · [🇪🇸 Español](Maps-Zones-and-Backups-es) · [🇩🇰 Dansk](Maps-Zones-and-Backups-da) · [🇫🇮 Suomi](Maps-Zones-and-Backups-fi) · [🇸🇪 Svenska](Maps-Zones-and-Backups-sv) · [🇨🇿 Čeština](Maps-Zones-and-Backups-cs) · [🇸🇰 Slovenčina](Maps-Zones-and-Backups-sk) · [🇭🇺 Magyar](Maps-Zones-and-Backups-hu) · [🇪🇪 Eesti](Maps-Zones-and-Backups-et) · [🇱🇻 Latviešu](Maps-Zones-and-Backups-lv) · **🇱🇹 Lietuvių** · [🇮🇹 Italiano](Maps-Zones-and-Backups-it) · [🇵🇹 Português](Maps-Zones-and-Backups-pt)
+🌐 [🇬🇧 English](Maps-Zones-and-Backups) · [🇳🇱 Nederlands](Maps-Zones-and-Backups-nl) · [🇩🇪 Deutsch](Maps-Zones-and-Backups-de) · [🇫🇷 Français](Maps-Zones-and-Backups-fr) · [🇪🇸 Español](Maps-Zones-and-Backups-es) · [🇩🇰 Dansk](Maps-Zones-and-Backups-da) · [🇫🇮 Suomi](Maps-Zones-and-Backups-fi) · [🇸🇪 Svenska](Maps-Zones-and-Backups-sv) · [🇨🇿 Čeština](Maps-Zones-and-Backups-cs) · [🇸🇰 Slovenčina](Maps-Zones-and-Backups-sk) · [🇭🇺 Magyar](Maps-Zones-and-Backups-hu) · [🇪🇪 Eesti](Maps-Zones-and-Backups-et) · [🇱🇻 Latviešu](Maps-Zones-and-Backups-lv) · **🇱🇹 Lietuvių** · [🇮🇹 Italiano](Maps-Zones-and-Backups-it) · [🇵🇹 Português](Maps-Zones-and-Backups-pt) · [🇨🇳 简体中文](Maps-Zones-and-Backups-zh) · [🇵🇱 Polski](Maps-Zones-and-Backups-pl) · [🇭🇷 Hrvatski](Maps-Zones-and-Backups-hr) · [🇸🇮 Slovenščina](Maps-Zones-and-Backups-sl) · [🇳🇴 Norsk bokmål](Maps-Zones-and-Backups-nb) · [🇲🇾 Bahasa Melayu](Maps-Zones-and-Backups-ms) · [🇮🇳 தமிழ்](Maps-Zones-and-Backups-ta)
 
 # Žemėlapiai, zonos ir atsarginės kopijos
 
 Jūsų žemėlapis — zonos, koridoriai, draudžiamos zonos, stotelė ir RTK bazė — saugomas vejapjovėje ir jūsų Lymow paskyroje. Toolkit skaito jį tiesiogiai, tiksliai nupiešia ir suteikia atsarginių kopijų kūrimo bei atkūrimo įrankius, kurių oficiali programėlė neturi.
 
-> **Toolkit nekuria ir neredaguoja žemėlapio geometrijos.** Zonų piešimas, jų skaidymas ir sujungimas
-> bei draudžiamų zonų nustatymas vis dar atliekami oficialioje Lymow programėlėje (tai Bluetooth
-> žemėlapio sudarymo darbas). Toolkit prideda viską *aplink* žemėlapį: pavadinimus, atsargines kopijas,
+> **Žemėlapį galima redaguoti ir per debesį** *(v2.11.0)*. **[Nuotolinio valdymo skirtuke](Remote-Tab-lt)** galite pervadinti,
+> ištrinti, sujungti ir skaidyti zonas, o **✏️ Redaguoti žemėlapį** sukuria naują zoną, draudžiamą zoną ar koridorių arba perbraižo ribą
+> vairuojant vejapjovę su gyvu vaizdu — be Bluetooth. Aplink žemėlapį Toolkit prideda pavadinimus, atsargines kopijas,
 > atkūrimą, kopijavimą tarp vejapjovių ir pjovimą per kelis žemėlapius.
 
 ## Zonų pasirinkimas ir pjovimas ✅
 
-Palieskite zonas žemėlapyje, kad jas pasirinktumėte, tada naudokite slankųjį mygtuką **Pjauti**.
+Palieskite zonas žemėlapyje, kad jas pasirinktumėte, tada naudokite slankųjį mygtuką **Pjauti pasirinktas zonas**.
 
 **Jokių dirbtinių apribojimų.** Toolkit leidžia pasirinkti ir pjauti **bet kurią** zoną — įskaitant zonas iš daugiau nei vieno žemėlapio ir ką tik oficialioje programėlėje sujungtas zonas, kurios dar neturi pavadinimo. Zonos niekada nebūna pilkos kaip „nepasiekiamos“. Zoną galima pjauti visada, kai ją įjungusi pati **vejapjovė** — pagal tą pačią taisyklę kaip oficiali programėlė. Jei vejapjovė tikrai kur nors negali pasiekti, *ji pati* praneša „Zone not reachable“ — tai nustato Lymow programinė aparatinė įranga, o ne Toolkit.
 
@@ -19,7 +19,7 @@ Palieskite zonas žemėlapyje, kad jas pasirinktumėte, tada naudokite slankųj�
 
 ## Zonos pervadinimas ✅ — Bluetooth nereikia
 
-Pasirinkite **vieną** zoną ir spauskite **Pervadinti…**. Pavadinimas siunčiamas vejapjovei per debesį — tuo pačiu kanalu, kurį naudoja oficiali programėlė — ir tada Toolkit **nuskaito žemėlapį atgal** bei patvirtina, kad naujas pavadinimas iš tikrųjų pritaikytas, prieš pranešdamas, kad pavyko.
+Pasirinkite **vieną** zoną ir spauskite **Pervadinti zoną**. Pavadinimas siunčiamas vejapjovei per debesį — tuo pačiu kanalu, kurį naudoja oficiali programėlė — ir tada Toolkit **nuskaito žemėlapį atgal** bei patvirtina, kad naujas pavadinimas iš tikrųjų pritaikytas, prieš pranešdamas, kad pavyko.
 
 Tai ypač patogu ką tik sujungtai zonai, kuri dar neturi pavadinimo, kad vėliau ją būtų lengva pasirinkti. Pervadinimas matomas ir oficialioje programėlėje.
 
@@ -39,7 +39,7 @@ Užkulisiuose Toolkit sugrupuoja zonas pagal žemėlapį ir išrikiuoja jas iš 
 > tada prieš pjovimą laukia RTK ryšio. Jei vejapjovė susiejimą atmeta, pjovimas sustabdomas ir
 > nurodoma priežastis. Didelę valdą su keliomis bazėmis galima nupjauti per vieną pjovimą.
 
-Kadangi tai valdo Toolkit, jis turi veikti viso pjovimo metu. Jei reikia sustabdyti įpusėjus, yra valdiklis **Nutraukti**.
+Kadangi tai valdo Toolkit, jis turi veikti viso pjovimo metu. Jei reikia sustabdyti įpusėjus, yra valdiklis **Nutraukti kelių žemėlapių pjovimą**.
 
 ## 💾 Žemėlapio atsarginės kopijos ✅
 
@@ -47,16 +47,15 @@ Skiltyje **[Nustatymai](Settings-Tab-lt)** → Žemėlapiai:
 
 | Veiksmas | Ką atlieka |
 |---|---|
-| **Kurti dabartinio žemėlapio kopiją** | Išsaugo vejapjovės dabartinio žemėlapio kopiją |
-| **Pavadinti kopiją** | Suteikite prasmingą pavadinimą — „Pavasaris, prieš sujungimą“ |
-| **Atkurti** | Įrašo išsaugotą žemėlapį atgal į vejapjovę — ir susieja RTK bazę, su kuria jis buvo sukurtas, jei ji skiriasi nuo dabar susietos |
-| **Kopijuoti tarp vejapjovių** | Perkelia žemėlapį į kitą vejapjovę, naudojančią tą pačią RTK bazę |
-
-Taip pat galite pasirinkti, kurį **kanalą** atsarginė kopija naudos atkuriant.
+| **Kurti prijungtos vejapjovės kopiją** | Išsaugo vejapjovės dabartinio žemėlapio kopiją |
+| **Pervadinti** | Suteikite prasmingą pavadinimą — „Pavasaris, prieš sujungimą“ |
+| **Atkurti → *vejapjovė*** | Įrašo išsaugotą žemėlapį į Nustatymuose pasirinktą vejapjovę — ir susieja RTK bazę, su kuria jis buvo sukurtas, jei ji skiriasi nuo dabar susietos |
+| **Ištrinti** | Pašalina atkūrimo tašką |
+| **Rodyti atsargines kopijas iš** | Išvardija kitos vejapjovės atkūrimo taškus. Atkūrę vieną iš jų į šią vejapjovę, **nukopijuojate žemėlapį tarp vejapjovių**, naudojančių tą pačią RTK bazę |
 
 ### Kada kurti atsarginę kopiją
 
-- **Prieš iš naujo sudarydami žemėlapį ar sujungdami zonas** oficialioje programėlėje. Žemėlapio klaidas skausminga taisyti, o atsarginė kopija užtrunka kelias sekundes.
+- **Prieš iš naujo sudarydami žemėlapį, sujungdami ar skaidydami zonas** oficialioje programėlėje. Žemėlapio klaidas skausminga taisyti, o atsarginė kopija užtrunka kelias sekundes. (Žemėlapio pakeitimai iš Nuotolinio valdymo kortelės patys pirmiausia sukuria žemėlapio atsarginę kopiją.)
 - **Prieš programinės aparatinės įrangos atnaujinimą.**
 - **Prieš pašalindami Toolkit**, jei norite pasilikti kopijas (žr.
   **[Pašalinimas](Uninstalling-lt)**).
@@ -93,9 +92,11 @@ Jūsų žemėlapis yra **jūsų sklypo GPS riba**. Toolkit laiko jį jūsų pač
 
 ## Palydovinės nuotraukos lygiavimas 🧰
 
-Palydovinės nuotraukos paprastai būna pasislinkusios keliomis pėdomis, todėl jūsų zonos atrodo netinkamai, net kai jos tobulos. Žemėlapyje spustelėkite **🔓 Užrakinti / lygiuoti nuotrauką**, tempkite **nuotrauką**, kol ji sutaps su jūsų tikromis zonomis, tada vėl užrakinkite.
+Palydovinės nuotraukos paprastai būna pasislinkusios keliomis pėdomis, todėl jūsų zonos atrodo netinkamai, net kai jos tobulos. Žemėlapyje spustelėkite **🔓 Atrakinti vaizdą**, tempkite **nuotrauką**, kol ji sutaps su jūsų tikromis zonomis, tada vėl užrakinkite.
 
-**Jūsų zonos niekada nejuda — juda tik fono vaizdas.** Lygiavimas įsimenamas kiekvienai vejapjovei atskirai.
+**Jūsų zonos niekada nejuda — juda tik fono vaizdas.** Lygiavimas įsimenamas kiekvienai vietai ir vaizdų
+teikėjui, bendras visoms ten esančioms vejapjovėms; turint dvi ar daugiau RTK bazių, kiekviena bazė turi savo
+(**Nustatymai → Multiple RTK → Sulygiuoti vaizdą**).
 
 
 ### 🗺️ Kelių pavadinimai palydoviniame žemėlapyje *(v1.46)*
@@ -109,6 +110,6 @@ Užrašų **🔓 nuotraukos lygiavimas** niekada nepajudina — jis paslenka *nu
 
 Kiekvienos vejapjovės žemėlapis laikomas griežtai atskirai. **Joks žemėlapio pakeitimas ir joks pjovimas negali būti išsiųstas, kol neatkeliauja tos vejapjovės tiesioginis žemėlapis** — todėl komanda niekada negali paveikti kitos vejapjovės žemėlapio, dėl ko robotas galėtų prarasti savo poziciją.
 
-Nuo v1.46.2 žemėlapio sritis tuo metu nebelieka tuščia. Iškart nupiešiamas jūsų **paskutinis šiai vejapjovei išsaugotas žemėlapis** su užrašu *„Rodomas jūsų paskutinis išsaugotas žemėlapis — prieš atliekant bet kokius pakeitimus laukiama vejapjovės dabartinio žemėlapio…“*, ir jis pakeičiamas, kai tik atkeliauja tiesioginis. Kiekvienas žemėlapio veiksmas iki tol lieka užrakintas, lygiai kaip anksčiau — galite žiūrėti, bet negalite nieko keisti ar pradėti pjovimo pagal žemėlapį, kurio vejapjovė nepatvirtino.
+Nuo v1.46.2 žemėlapio sritis tuo metu nebelieka tuščia. Iškart nupiešiamas jūsų **paskutinis šiai vejapjovei išsaugotas žemėlapis** su užrašu *„Rodomas jūsų Lymow paskyros žemėlapis (nuskaitytas prieš …) — pakeitimai užrakinti, kol vejapjovė atsiųs savąjį.“*, ir jis pakeičiamas, kai tik atkeliauja tiesioginis. Kiekvienas žemėlapio veiksmas iki tol lieka užrakintas, lygiai kaip anksčiau — galite žiūrėti, bet negalite nieko keisti ar pradėti pjovimo pagal žemėlapį, kurio vejapjovė nepatvirtino.
 
 Jei šis srautas nutrūksta, Toolkit dabar **paklausia pats iš naujo**, užuot neribotą laiką likęs ties „Loading this mower's current map…“. Anksčiau ši būsena dažniausiai pasitaikydavo iškart po atnaujinimo ir jai nutraukti reikėdavo atidaryti oficialią programėlę.

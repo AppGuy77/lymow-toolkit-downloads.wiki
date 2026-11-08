@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Troubleshooting) · [🇳🇱 Nederlands](Troubleshooting-nl) · [🇩🇪 Deutsch](Troubleshooting-de) · [🇫🇷 Français](Troubleshooting-fr) · [🇪🇸 Español](Troubleshooting-es) · [🇩🇰 Dansk](Troubleshooting-da) · [🇫🇮 Suomi](Troubleshooting-fi) · [🇸🇪 Svenska](Troubleshooting-sv) · [🇨🇿 Čeština](Troubleshooting-cs) · [🇸🇰 Slovenčina](Troubleshooting-sk) · [🇭🇺 Magyar](Troubleshooting-hu) · [🇪🇪 Eesti](Troubleshooting-et) · **🇱🇻 Latviešu** · [🇱🇹 Lietuvių](Troubleshooting-lt) · [🇮🇹 Italiano](Troubleshooting-it) · [🇵🇹 Português](Troubleshooting-pt)
+🌐 [🇬🇧 English](Troubleshooting) · [🇳🇱 Nederlands](Troubleshooting-nl) · [🇩🇪 Deutsch](Troubleshooting-de) · [🇫🇷 Français](Troubleshooting-fr) · [🇪🇸 Español](Troubleshooting-es) · [🇩🇰 Dansk](Troubleshooting-da) · [🇫🇮 Suomi](Troubleshooting-fi) · [🇸🇪 Svenska](Troubleshooting-sv) · [🇨🇿 Čeština](Troubleshooting-cs) · [🇸🇰 Slovenčina](Troubleshooting-sk) · [🇭🇺 Magyar](Troubleshooting-hu) · [🇪🇪 Eesti](Troubleshooting-et) · **🇱🇻 Latviešu** · [🇱🇹 Lietuvių](Troubleshooting-lt) · [🇮🇹 Italiano](Troubleshooting-it) · [🇵🇹 Português](Troubleshooting-pt) · [🇨🇳 简体中文](Troubleshooting-zh) · [🇵🇱 Polski](Troubleshooting-pl) · [🇭🇷 Hrvatski](Troubleshooting-hr) · [🇸🇮 Slovenščina](Troubleshooting-sl) · [🇳🇴 Norsk bokmål](Troubleshooting-nb) · [🇲🇾 Bahasa Melayu](Troubleshooting-ms) · [🇮🇳 தமிழ்](Troubleshooting-ta)
 
 # Problēmu novēršana
 
@@ -97,7 +97,7 @@ macOS/Windows Docker Desktop lieto `docker-compose.desktop.yml`. Skatiet
 
 **Mans pļāvējs neparādās sarakstā.**
 Deviņos gadījumos no desmit vainīgs ir **nepareizs reģions**. Lietojiet **Izrakstīties** → **Izrakstīties šajā ierīcē** galvenē, pēc tam pierakstieties
-vēlreiz, izvēloties **ASV**, **Eiropa**, **Sidneja**, **Honkonga** vai **Singapūra** — atkarībā no tā, kurā tika izveidots jūsu Lymow
+vēlreiz, izvēloties **ASV austrumi (Ohaio) — Amerika**, **Eiropa (Īrija)**, **Āzija un Klusais okeāns (Sidneja)**, **Āzija un Klusais okeāns (Honkonga)** vai **Āzija un Klusais okeāns (Singapūra)** — atkarībā no tā, kurā tika izveidots jūsu Lymow
 konts.
 
 **Pierakstīšanās ar Google vai Apple nepabeidzas.**
@@ -134,7 +134,7 @@ kā gaismas slēdzis pārdzīvo īsu pārrāvumu, nevis neizdodas.
 **Risinājums:** darbiniet **vienu** Toolkit instanci un aizveriet oficiālo Lymow lietotni, kad to
 aktīvi nelietojat.
 
-Galvene arī atšķir **„atjauno savienojumu…”** no vesela dīkstāves savienojuma, lai varētu
+Galvene arī atšķir **„atjauno savienojumu ar pļāvēju…”** no vesela dīkstāves savienojuma, lai varētu
 atšķirt īstu problēmu no vienkārši klusa brīža.
 
 ---
@@ -180,9 +180,9 @@ pļāvējā” ar visu, ko zona patiešām izmantos.
    Kad tā notiek, ne ar jūsu pļāvēju, ne ar Toolkit nekas nav nepareizi: **4G turpina strādāt**, jo
    tas iet ārā caur mākoni, nevis pa jūsu tīklu.
 
-2c. **VĀJŠ Wi-Fi signāls ir cita problēma.** Ja Toolkit saka *„WiFi signāls pārāk vājš video”*
+2c. **VĀJŠ WiFi signāls ir cita problēma.** Ja Toolkit saka *„Vājš WiFi (… dBm)”*
    ar rādījumu **-75 dBm** vai zemāku, neviens rūtera iestatījums nepalīdzēs — pļāvēja paša
-   Wi-Fi ir pārāk vājš, lai pārraidītu video no vietas, kur tas stāv. Pārvietojiet pļāvēju tuvāk, pievienojiet
+   WiFi ir pārāk vājš, lai pārraidītu video no vietas, kur tas stāv. Pārvietojiet pļāvēju tuvāk, pievienojiet
    piekļuves punktu / pastiprinātāju pie zāliena vai kamerai lietojiet 4G. (Telemetrija un komandas ir
    niecīgas un pārdzīvo vāju savienojumu ilgi pēc tam, kad video apstājas.)
 3. **Piespiedu izvēle.** Vadīkla **Kameras savienojums** (Auto / WiFi / 4G) ļauj izvēlēties. Ja jūsu
@@ -192,16 +192,16 @@ pļāvējā” ar visu, ko zona patiešām izmantos.
    pļāvējs vēl nav ziņojis savu adresi un mākoņa ieraksts par to ir cita pļāvēja adrese — un tas mēģina vēlreiz
    pats, tiklīdz pļāvējs atbild. Vispārīgais padoms „tas pats tīkls / multicast“ parādās tikai tad, ja nekas
    vispār neatbildēja.
-3c. **„Caur Toolkit” ir relejs** (v2.1.8). Ārpus mājām, caur Home Assistant vai Nabu Casa, kā arī tad, kad
+3c. **„WiFi caur Toolkit” ir relejs** (v2.1.8). Ārpus mājām, caur Home Assistant vai Nabu Casa, kā arī tad, kad
    tiešais savienojums neizveidojās, Toolkit paņem kameras attēlu jūsu mājas tīklā un pārraida to jums.
-   Ja statuss saka *„WiFi caur Toolkit noraidīts: …”*, vārdi aiz tā ir paša Toolkit iemesls — piemēram,
+   Ja tas tiek noraidīts, statuss rāda paša Toolkit iemeslu — piemēram,
    ka datu disks ir pilns (Toolkit nosauc savu brīvo vietu). Ja iPhone rāda **„Pieskarieties, lai sāktu
    tiešraides attēlu”**, tas nozīmē, ka pats tālrunis bloķēja automātisko atskaņošanu (enerģijas taupīšanas
    režīms): pieskarieties tam. Windows dators, iPhone vai iPad, kas lapu atver ar vienkāršu `http://`, releju
    dekodē ar paša Toolkit dekoderu lapas iekšpusē *(v2.9)*, pa to pašu savienojumu, pa kuru ielādēta lapa —
    nav jāatver papildu ports.
 4. **Tas pats vienreiz mēģina vēlreiz** uz 4G, pēc tam skaidri pasaka, ka nevarēja startēt, nevis
-   griežas mūžīgi. Straume, kas pārtrūkst vidū, saka **„savienojums zudis”**.
+   griežas mūžīgi. Straume, kas pārtrūkst vidū, saka **„Savienojums zudis · gaida…”**.
 5. **Uz macOS vai Linux pirms v1.44.0 Wi-Fi kamera nedarbojās nemaz.** Tai vajadzīgs
    komponents (ffmpeg) netika instalēts, tāpēc tā klusām pārgāja uz **4G — mobilajiem datiem** katrā
    sesijā. Atjaunināšana to novērš — un kopš v1.50.2 ffmpeg vispār netiek lietots: Wi-Fi kamera darbojas ar
@@ -318,7 +318,7 @@ kontā). Ja joprojām ir acīmredzami nepareizi, to ir vērts
 
 **Tas nepārtraukti apstājas vienā vietā.** Šī vieta jums stāsta kaut ko īstu — pārbaudiet
 **[Savienojuma karti un Precizitātes karti](RTK-and-Link-Heat-Maps-lv)** šai vietai. Ja pļāvējs tur patiešām labi
-orientējas pēc kameras, iestatiet šai zonai vai kanālam **Tikai pie pilna pārrāvuma** vai **Nekad neapturēt
+orientējas pēc kameras, iestatiet šai zonai vai kanālam **Tikai pie pilnīga pārrāvuma (ignorēt vāju)** vai **Nekad neapturēt
 šeit** (savienojuma aizsargs) vai dodiet tai brīvāku precizitātes robežu. Iestatiet to *šai vietai*, nevis globāli.
 
 **Tas apstājas brīdī, kad sākas pļaušana, pat ar iestatītu „Izlaist stacijas tuvumā”.** Novērsts v1.41. Divas
@@ -328,9 +328,9 @@ pēc restarta.
 
 **Tas neizbrauc no stacijas.** Ja stacija atrodas garāžā, šķūnī vai cieši pie mājas,
 tieši tur gan pozīcija, gan radiosavienojums ir vāji. Palieliniet **Izlaist stacijas tuvumā** — abiem aizsargiem tāds
-ir, līdz 100 m.
+ir, līdz 15 m.
 
-**Dažas sekundes pēc izbraukšanas no bāzes tas apstājās ar „Tikai GPS“ uz ekrāna, un oficiālā lietotne rādīja Fiksēts.** Pirms v2.2.2 precizitātes uzraugs vērtēja tikai pļāvēja pozicionēšanas karodziņu, un šis karodziņš pēc katras izbraukšanas 5–30 sekundes rāda Tikai GPS, kamēr RTK uztvērējs paliek Fiksēts ar centimetru precizitāti. Kopš v2.2.2 spriedums nāk no abiem rādījumiem, tāpēc atjauniniet. Ja tas turpinās, atveriet RTK žurnālus: rinda ar **Poz. kval.** 1 un **RTK** 2 ir tieši šis iekritums, par ko uztvērējs galvoja; rinda ar **Fiksācija** 0 vai 1 un **RTK** 0 ir īsts fiksācijas zudums tajā vietā.
+**Dažas sekundes pēc izbraukšanas no bāzes tas apstājās ar „Tikai GPS“ uz ekrāna, un oficiālā lietotne rādīja Fiksēts.** Pirms v2.2.2 precizitātes uzraugs vērtēja tikai pļāvēja pozicionēšanas karodziņu, un šis karodziņš pēc katras izbraukšanas 5–30 sekundes rāda Tikai GPS, kamēr RTK uztvērējs paliek Fiksēts ar centimetru precizitāti. Kopš v2.2.2 spriedums nāk no abiem rādījumiem, tāpēc atjauniniet. Ja tas turpinās, atveriet RTK žurnālus: rinda ar **Poz. kval.** 1 un **RTK** 2 ir tieši šis iekritums, par ko uztvērējs galvoja; rinda ar **Pozīcija** 0 vai 1 un **RTK** 0 ir īsts fiksācijas zudums tajā vietā.
 
 **Iestatīju brīvu robežu, un tas joprojām apstājas.** Versijās pirms v1.39 ļoti slikts rādījums lika
 Toolkit vērtēt lielāko daļu īpašuma uzreiz un piemērot stingrāko robežu, ko tas atrada jebkur, tāpēc
@@ -347,7 +347,7 @@ manevru, ko pļāvējs būtu pabeidzis pats —, un ar izslēgtu automātisko tu
 bez kļūdas koda (tātad bez lietotnes paziņojuma). Vietas ar sliktu RTK to pasliktina: tur pļāvējs vairāk novirzās un
 slīd. Kopš v2.2.3 noteikums vispirms dod pļāvējam **30 sekundes**, lai tas atbrīvotos pats, kā to dara oficiālā
 lietotne. Atjauniniet un tad atveriet notikumu žurnālu: katra rinda **Pļaušana pauzēta** (🟡) pasaka, **kas pauzēja**
-— Toolkit (un kurš noteikums, sargs vai poga) vai „ne pēc Toolkit komandas“, kas nozīmē, ka
+— Toolkit (un kurš noteikums, sargs vai poga) vai „NE pēc Toolkit komandas“, kas nozīmē, ka
 pļāvējs pauzēja pats vai to izdarīja cita lietotne. Kopš v2.8.0 katra sākuma (🟢) un turpināšanas (🟣) rinda pasaka to pašu. Šī rinda ir pirmā, kas jālasa pie jebkuras
 negaidītas pauzes.
 
@@ -356,12 +356,12 @@ negaidītas pauzes.
 Novērsts v1.41. Agrāk manuālās vadības pamešana atcēla pļaušanu un atmeta tās progresu. Tagad tā vietā
 tā pļaušanu **aptur pauzē**, tāpēc jūs nospiežat **Turpināt**, un tā turpinās.
 
-Kopš v2.2.3 šī pauze notiek tikai tad, kad pļāvējs tiešām bija tālvadībā. Home Assistant darbības apturēt, dokot un atcelt drošības pēc arī izved pļāvēju no tālvadības režīma, un pirms v2.2.3 šis solis pauzēja pļāvēju, kas vienkārši pļāva. Notikumu žurnāls saka vai nu **Tālvadība pamesta — pļaušana pauzēta**, vai **Tālvadība pamesta — pļaušana netika pauzēta**.
+Kopš v2.2.3 šī pauze notiek tikai tad, kad pļāvējs tiešām bija tālvadībā. Home Assistant darbības apturēt, nosūtīt uz staciju un atcelt drošības pēc arī izved pļāvēju no tālvadības režīma, un pirms v2.2.3 šis solis pauzēja pļāvēju, kas vienkārši pļāva. Notikumu žurnāls saka vai nu **Tālvadība pamesta — pļaušana pauzēta (nav atcelta), nospiediet Turpināt**, vai **Tālvadība pamesta — pļaušana netika pauzēta**.
 
 **Kopš v2.8.2** pļāvēju no tālvadības izved tikai **cilnes “Tālvadība”** pamešana — pārvietošanās starp
 pārējām cilnēm to vairs nedara, tāpēc pļāvējs, ko kāds vada no oficiālās lietotnes, netiek aiztikts. Pļāvējs, ko
 Toolkit ielika tālvadībā un pēc tam pameta (lapa aizvērta, tālrunis bloķēts, tīkls pārtrūka), pēc aptuveni minūtes
-tiek izvests no tās: **Tālvadība pamesta — nekas nevadīja pļāvēju un nevēroja tā kameru**,
+tiek izvests no tās: **Tālvadība pamesta — nekas nevadīja pļāvēju un nevēroja tā kameru (lapas, kas to vadīja, vairs nav)**,
 un notiekoša pļaušana tiek pauzēta, nekad netiek atcelta.
 
 ## 🔒 „Update check failed — certificate verify failed”
@@ -397,7 +397,7 @@ Ja failu nevar nolasīt, Toolkit to pasaka, nevis klusām ignorē.
   **Atlasītās zonas** (tikai šīs zonas) vai **Visas zonas** (katra zona). Ja iestatījums šķiet "atgriežamies",
   iespējams, skatāties citu zonu, nekā saglabājāt. Skatiet **[Pļaušanas iestatījumi](Cutting-Settings-Explained-lv)**.
 - **Zonu iestatījumi tiek glabāti pļāvējā**, tāpēc tie saglabājas neatkarīgi no tā, vai Toolkit
-  darbojas. **Map config scan** (Iestatījumi → Papildu) katrai zonai uzskaita, ko tā glabā pati
+  darbojas. **Skenēt kartes konfigurāciju (joslu attālums u.c.)** (Papildu dati → Programmaparatūras lauku skenēšana) katrai zonai uzskaita, ko tā glabā pati
   un ar ko tā pļaus.
 - Katrs kartes ieraksts tiek **nolasīts atpakaļ un apstiprināts**. Ja tas netika piemērots, Toolkit to pasaka,
   nevis apgalvo, ka izdevās.
@@ -406,9 +406,9 @@ Ja failu nevar nolasīt, Toolkit to pasaka, nevis klusām ignorē.
 
 ## 🪟 Windows Defender atzīmēja instalētāju
 
-Neparakstītais **`.exe`** var izraisīt viltus trauksmi (bieži `Trojan:Script/Wacatac.H!ml`). Tā ir
-zināma mašīnmācīšanās īpatnība, kas skar neparakstītus instalētājus visā nozarē. **Lietojiet `.msi`**
-— tieši tāpēc tas ir noklusējums. Skatiet **[Instalēšana Windows](Install-Windows-lv)**.
+Vecais neparakstītais **`.exe`** instalētājs varēja izraisīt viltus trauksmi (bieži `Trojan:Script/Wacatac.H!ml`) — tā ir
+zināma mašīnmācīšanās īpatnība, kas skar neparakstītus instalētājus visā nozarē. `.exe` vairs netiek publicēts: lejupielādējiet **`.msi`**,
+ko Defender neaiztiek. Skatiet **[Instalēšana Windows](Install-Windows-lv)**.
 
 ---
 

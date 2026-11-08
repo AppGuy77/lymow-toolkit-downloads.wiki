@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Troubleshooting) · [🇳🇱 Nederlands](Troubleshooting-nl) · [🇩🇪 Deutsch](Troubleshooting-de) · **🇫🇷 Français** · [🇪🇸 Español](Troubleshooting-es) · [🇩🇰 Dansk](Troubleshooting-da) · [🇫🇮 Suomi](Troubleshooting-fi) · [🇸🇪 Svenska](Troubleshooting-sv) · [🇨🇿 Čeština](Troubleshooting-cs) · [🇸🇰 Slovenčina](Troubleshooting-sk) · [🇭🇺 Magyar](Troubleshooting-hu) · [🇪🇪 Eesti](Troubleshooting-et) · [🇱🇻 Latviešu](Troubleshooting-lv) · [🇱🇹 Lietuvių](Troubleshooting-lt) · [🇮🇹 Italiano](Troubleshooting-it) · [🇵🇹 Português](Troubleshooting-pt)
+🌐 [🇬🇧 English](Troubleshooting) · [🇳🇱 Nederlands](Troubleshooting-nl) · [🇩🇪 Deutsch](Troubleshooting-de) · **🇫🇷 Français** · [🇪🇸 Español](Troubleshooting-es) · [🇩🇰 Dansk](Troubleshooting-da) · [🇫🇮 Suomi](Troubleshooting-fi) · [🇸🇪 Svenska](Troubleshooting-sv) · [🇨🇿 Čeština](Troubleshooting-cs) · [🇸🇰 Slovenčina](Troubleshooting-sk) · [🇭🇺 Magyar](Troubleshooting-hu) · [🇪🇪 Eesti](Troubleshooting-et) · [🇱🇻 Latviešu](Troubleshooting-lv) · [🇱🇹 Lietuvių](Troubleshooting-lt) · [🇮🇹 Italiano](Troubleshooting-it) · [🇵🇹 Português](Troubleshooting-pt) · [🇨🇳 简体中文](Troubleshooting-zh) · [🇵🇱 Polski](Troubleshooting-pl) · [🇭🇷 Hrvatski](Troubleshooting-hr) · [🇸🇮 Slovenščina](Troubleshooting-sl) · [🇳🇴 Norsk bokmål](Troubleshooting-nb) · [🇲🇾 Bahasa Melayu](Troubleshooting-ms) · [🇮🇳 தமிழ்](Troubleshooting-ta)
 
 # Dépannage
 
@@ -78,7 +78,7 @@ macOS/Windows Docker Desktop utilisent `docker-compose.desktop.yml`. Voir
 
 1. **La bonne adresse ?** Utilisez l'**IP locale (LAN)** de l'ordinateur, pas `localhost` :
    `ipconfig` (Windows) · `hostname -I` (Linux) · Réglages Système → Wi-Fi → Détails (macOS).
-2. **Le même Wi-Fi ?** Les téléphones adorent basculer en silence sur le réseau cellulaire, ou sur un réseau invité
+2. **Le même WiFi ?** Les téléphones adorent basculer en silence sur le réseau cellulaire, ou sur un réseau invité
    isolé du reste du réseau local.
 3. **Le pare-feu** — le coupable habituel :
    - **Linux :** `sudo ufw status verbose` ; si le port 8787 n'est pas autorisé :
@@ -97,7 +97,7 @@ macOS/Windows Docker Desktop utilisent `docker-compose.desktop.yml`. Voir
 
 **Ma tondeuse n'apparaît pas dans la liste.**
 Neuf fois sur dix, c'est la **mauvaise région**. Utilisez **Se déconnecter** → **Se déconnecter de cet appareil** dans l'en-tête, puis reconnectez-vous
-en choisissant **US**, **Europe**, **Sydney**, **Hong Kong** ou **Singapour** — selon la région dans laquelle votre compte Lymow
+en choisissant **États-Unis Est (Ohio) — Amériques**, **Europe (Irlande)**, **Asie-Pacifique (Sydney)**, **Asie-Pacifique (Hong Kong)** ou **Asie-Pacifique (Singapour)** — selon la région dans laquelle votre compte Lymow
 a été créé.
 
 **Se connecter avec Google ou Apple n'aboutit pas.**
@@ -134,7 +134,7 @@ comme l'interrupteur de l'éclairage encaissent une brève coupure au lieu d'éc
 **La solution :** n'exécutez qu'**une seule** instance du Toolkit, et fermez l'application Lymow officielle quand vous ne
 l'utilisez pas activement.
 
-L'en-tête distingue aussi **« reconnexion… »** d'une connexion en veille en bonne santé, pour que vous puissiez
+L'en-tête distingue aussi **« reconnexion à la tondeuse… »** d'une connexion en veille en bonne santé, pour que vous puissiez
 faire la différence entre un vrai problème et une simple accalmie.
 
 ---
@@ -152,13 +152,13 @@ la tondeuse » avec tout ce que la zone utilisera réellement.
 
 1. **La tondeuse est-elle réveillée ?** Une tondeuse endormie sur sa station ne peut pas alimenter la caméra. Réveillez-la, et essayez
    avec la tondeuse **hors de la station**.
-2. **Wi-Fi ou 4G.** Le chemin caméra Wi-Fi gratuit ne fonctionne que lorsque le **Toolkit est sur le même
+2. **WiFi ou 4G.** Le chemin caméra WiFi gratuit ne fonctionne que lorsque le **Toolkit est sur le même
    réseau que la tondeuse**. Installé ailleurs, la caméra passe toujours par la **4G — données cellulaires**.
    La ligne d'état vous indique laquelle est utilisée.
 
-2b. **VOTRE ROUTEUR DOIT AUTORISER LE MULTICAST.** C'est de loin la cause la plus fréquente de « la caméra Wi-Fi
+2b. **VOTRE ROUTEUR DOIT AUTORISER LE MULTICAST.** C'est de loin la cause la plus fréquente de « la caméra WiFi
    ne se connecte jamais, elle bascule toujours en 4G » — et cela ressemble exactement à une caméra en panne, sur le
-   Toolkit **et** sur l'application Lymow officielle. La caméra Wi-Fi est une **liaison directe entre votre
+   Toolkit **et** sur l'application Lymow officielle. La caméra WiFi est une **liaison directe entre votre
    téléphone/PC et la tondeuse**, et les deux se trouvent grâce au **multicast** (mDNS). Si votre routeur
    bloque ou élague le multicast entre appareils sans fil, ils ne peuvent jamais se rencontrer, et l'image ne
    démarre jamais. Vérifiez ces réglages sur votre routeur (les noms varient selon la marque) :
@@ -172,7 +172,7 @@ la tondeuse » avec tout ce que la zone utilisera réellement.
 
    Un exemple qui fonctionne (Asus/Asuswrt-Merlin) : *multicast routing = Enable, IGMP Snooping = Enable,
    IGMP v3, Fast Leave = Enable, UDP Proxy = 0*. **Désactiver l'IGMP Snooping casse la caméra
-   Wi-Fi** — il doit être activé, avec le routage multicast.
+   WiFi** — il doit être activé, avec le routage multicast.
 
    Assurez-vous aussi que la tondeuse et votre téléphone/PC sont sur le **même réseau** — pas un réseau Invité ou IoT,
    que la plupart des routeurs isolent délibérément de tout le reste.
@@ -180,38 +180,37 @@ la tondeuse » avec tout ce que la zone utilisera réellement.
    Quand cela se produit, rien ne cloche sur votre tondeuse ni sur le Toolkit : **la 4G continue de fonctionner** parce
    qu'elle passe par le cloud au lieu de traverser votre propre réseau.
 
-2c. **Un signal Wi-Fi FAIBLE est un problème différent.** Si le Toolkit affiche *« Signal WiFi trop faible pour la
-   vidéo »* avec une mesure inférieure ou égale à **-75 dBm**, aucun réglage du routeur n'y changera rien — le Wi-Fi de la
+2c. **Un signal WiFi FAIBLE est un problème différent.** Si le Toolkit affiche *« WiFi faible (… dBm) »* avec une mesure inférieure ou égale à **-75 dBm**, aucun réglage du routeur n'y changera rien — le WiFi de la
    tondeuse elle-même est trop faible pour transporter un flux vidéo depuis l'endroit où elle se trouve. Rapprochez la tondeuse, ajoutez
    un point d'accès / répéteur près de la pelouse, ou utilisez la 4G pour la caméra. (La télémétrie et les commandes sont
    minuscules et survivent à une liaison faible bien après l'arrêt de la vidéo.)
-3. **Forcer le choix.** Le contrôle **Liaison caméra** (Auto / Wi-Fi / 4G) vous laisse choisir. Si votre
+3. **Forcer le choix.** Le contrôle **Liaison caméra** (Auto / WiFi / 4G) vous laisse choisir. Si votre
    tondeuse ne fonctionne jamais qu'en cellulaire, réglez sur **4G**. Le choix est par tondeuse et partagé par
    l'onglet Télécommande, la caméra de l'Aperçu et la grille, sur chaque appareil depuis lequel vous vous connectez.
 3b. **Une image refusée dit pourquoi.** Quand le Toolkit refuse d'afficher une image WiFi, l'état en donne la
    raison — par exemple que la tondeuse n'a pas encore signalé sa propre adresse et que l'enregistrement cloud pour
    elle est l'adresse d'une autre tondeuse — et il réessaie tout seul dès que la tondeuse répond. Le conseil
    générique « même réseau / multicast » n'apparaît que lorsque rien n'a répondu du tout.
-3c. **« Via Toolkit », c'est le relais** (v2.1.8). Hors de chez vous, à travers Home Assistant ou Nabu Casa, ou quand la
+3c. **« WiFi via le Toolkit », c'est le relais** (v2.1.8). Hors de chez vous, à travers Home Assistant ou Nabu Casa, ou quand la
    liaison directe ne s'est pas établie, le Toolkit récupère la caméra sur votre réseau domestique et vous la retransmet.
-   Si l'état affiche *« WiFi via le Toolkit refusé : … »*, les mots qui suivent sont la raison donnée par le Toolkit — par
+   S'il est refusé, l'état affiche la raison donnée par le Toolkit — par
    exemple un disque de données plein (le Toolkit indique son espace libre). Un iPhone qui affiche **« Appuyez pour
    lancer l'image en direct »** signifie que le téléphone lui-même a bloqué la lecture automatique (mode Économie d'énergie) :
    touchez l'image. Un PC Windows, un iPhone ou un iPad sur une page `http://` simple décode le relais avec le propre
    décodeur du Toolkit, à l'intérieur de la page *(v2.9)*, par la même connexion que la page — aucun port supplémentaire
    à ouvrir.
 4. **Il réessaie une fois de lui-même** en 4G, puis dit clairement qu'il n'a pas pu démarrer plutôt que de
-   tourner indéfiniment. Un flux qui se coupe en cours de diffusion affiche **« connexion perdue »**.
-5. **Sur macOS ou Linux, avant la v1.44.0, la caméra Wi-Fi n'a jamais fonctionné du tout.** Un composant dont elle
+   tourner indéfiniment. Un flux qui se coupe en cours de diffusion affiche **« Liaison perdue · en attente… »**.
+5. **Sur macOS ou Linux, avant la v1.44.0, la caméra WiFi n'a jamais fonctionné du tout.** Un composant dont elle
    a besoin (ffmpeg) n'était pas installé, elle basculait donc en silence sur la **4G — données cellulaires**, à chaque
-   session. La mise à jour corrige cela — et à partir de la v1.50.2, ffmpeg n'est plus utilisé du tout : la caméra Wi-Fi s'appuie sur
+   session. La mise à jour corrige cela — et à partir de la v1.50.2, ffmpeg n'est plus utilisé du tout : la caméra WiFi s'appuie sur
    un assistant bien plus léger (go2rtc) que l'installateur configure pour vous, en vous prévenant s'il n'y parvient pas.
 6. **Sur macOS, installez avec `sudo`.** Sans cela, le Toolkit s'exécute comme une application d'arrière-plan ordinaire,
    et macOS empêche celles-ci d'atteindre les appareils de votre propre réseau — la caméra échoue avec
    **« No route to host »** alors même que la tondeuse est joignable. Voir
    **[Installer sur macOS](Install-macOS-fr)**.
 
-À partir de la v1.44.0, le Toolkit dit *pourquoi* la caméra a échoué au lieu d'accuser toujours le Wi-Fi — un composant
+À partir de la v1.44.0, le Toolkit dit *pourquoi* la caméra a échoué au lieu d'accuser toujours le WiFi — un composant
 manquant, une tondeuse injoignable et un flux refusé s'affichent désormais différemment.
 
 Voir **[Onglet Télécommande](Remote-Tab-fr)**.
@@ -319,7 +318,7 @@ compte). Si c'est toujours manifestement faux, cela mérite
 
 **Elle se met constamment en pause au même endroit.** Cet endroit vous dit quelque chose de réel — consultez
 **[Carte de chaleur de liaison et carte de chaleur de précision](RTK-and-Link-Heat-Maps-fr)** pour lui. Si la tondeuse se repère
-vraiment bien là grâce à sa caméra, réglez cette zone ou ce passage sur **Seulement sur une coupure totale** ou **Ne jamais mettre en pause
+vraiment bien là grâce à sa caméra, réglez cette zone ou ce passage sur **Seulement sur coupure totale (ignorer faible)** ou **Ne jamais mettre en pause
 ici** (protection de liaison), ou donnez-lui une limite de précision plus souple. Réglez-le pour *cet endroit*, pas globalement.
 
 **Elle se met en pause dès qu'une tonte démarre, même avec « Ignorer près de la station » réglé.** Corrigé en v1.41. Deux
@@ -329,7 +328,7 @@ après un redémarrage.
 
 **Elle ne veut pas quitter la station.** Si la station se trouve dans un garage, une grange ou collée à la maison, la
 position satellite et la liaison radio sont toutes deux mauvaises à cet endroit précis. Augmentez **Ignorer près de la station** — les deux protections en
-ont un, jusqu'à 100 m.
+ont un, jusqu'à 15 m.
 
 **La tondeuse s'est mise en pause quelques secondes après avoir quitté la station avec « GPS seul » à l'écran, et l'application officielle disait Fixe.** Avant la v2.2.2, la protection de précision ne jugeait que l'indicateur de positionnement de la tondeuse, et cet indicateur affiche GPS seul pendant 5 à 30 secondes après chaque départ alors que le récepteur RTK reste Fixe avec une précision centimétrique. Depuis la v2.2.2, le verdict vient des deux lectures : mettez à jour. Si cela se reproduit, ouvrez les journaux RTK : une ligne avec **Qual. pos.** 1 et **RTK** 2 est ce creux, garanti par le récepteur ; une ligne avec **Position** 0 ou 1 et **RTK** 0 est une vraie perte de position à cet endroit.
 
@@ -348,7 +347,7 @@ une manœuvre que la tondeuse aurait terminée seule — et, avec la reprise aut
 sans code de défaut (donc sans notification de l'application). Les zones à mauvais RTK aggravent les choses : la tondeuse y dévie
 et patine davantage. Depuis v2.2.3 la règle laisse d'abord à la tondeuse **30 secondes** pour se dégager seule, comme le fait
 l'application officielle. Mettez à jour, puis ouvrez le journal des événements : chaque ligne **Tonte mise en pause** (🟡) dit **qui l'a mise en pause**
-— le Toolkit (et quelle règle, garde ou bouton), ou « sans commande du Toolkit », ce qui signifie que la
+— le Toolkit (et quelle règle, garde ou bouton), ou « SANS commande du Toolkit », ce qui signifie que la
 tondeuse s'est arrêtée elle-même ou qu'une autre application l'a fait. Depuis v2.8.0, chaque démarrage (🟢) et chaque reprise (🟣) l'indique aussi. Cette ligne est la première chose à lire pour toute pause
 inattendue.
 
@@ -357,12 +356,12 @@ inattendue.
 Corrigé en v1.41. Quitter le contrôle manuel annulait auparavant la tonte et en perdait la progression. Il la
 **met maintenant en pause** à la place, vous appuyez donc sur **Reprendre** et elle continue.
 
-Depuis v2.2.3 cette pause ne se produit que si la tondeuse était réellement sous télécommande. Les actions stop, retour à la station et annulation de Home Assistant font aussi sortir la tondeuse du mode télécommande par sécurité, et avant v2.2.3 cette étape mettait en pause une tondeuse qui tondait simplement. Le journal des événements indique soit **Télécommande quittée — tonte en pause**, soit **Télécommande quittée — la tonte n'a pas été mise en pause**.
+Depuis v2.2.3 cette pause ne se produit que si la tondeuse était réellement sous télécommande. Les actions stop, retour à la station et annulation de Home Assistant font aussi sortir la tondeuse du mode télécommande par sécurité, et avant v2.2.3 cette étape mettait en pause une tondeuse qui tondait simplement. Le journal des événements indique soit **Télécommande quittée — tonte en pause (pas annulée), appuyez sur Reprendre**, soit **Télécommande quittée — la tonte n'a pas été mise en pause**.
 
 **À partir de la v2.8.2**, seul le fait de quitter l'**onglet Télécommande** fait sortir une tondeuse de la télécommande — passer d'un
 autre onglet à l'autre ne le fait plus, de sorte qu'une tondeuse que quelqu'un pilote depuis l'application officielle est laissée tranquille. Une tondeuse que le
 Toolkit a mise en télécommande puis abandonnée (page fermée, téléphone verrouillé, réseau coupé)
-en est sortie au bout d'environ une minute : **Télécommande quittée — rien n'a piloté la tondeuse ni regardé sa caméra**,
+en est sortie au bout d'environ une minute : **Télécommande quittée — rien n'a piloté la tondeuse ni regardé sa caméra (la page qui la contrôlait a disparu)**,
 et une tonte en cours est mise en pause, jamais annulée.
 
 ## 🔒 « Update check failed — certificate verify failed »
@@ -398,7 +397,7 @@ Si le fichier ne peut pas être lu, le Toolkit le dit au lieu de l'ignorer en si
   **Zones sélectionnées** (seulement ces zones) ou **Toutes les zones** (chaque zone). Si un réglage semble « revenir en arrière »,
   vous regardez peut-être une autre zone que celle où vous avez enregistré. Voir **[Réglages de coupe](Cutting-Settings-Explained-fr)**.
 - **Les réglages par zone sont stockés sur la tondeuse**, ils tiennent donc que le Toolkit soit
-  en cours d'exécution ou non. **Analyse de la configuration de carte** (Réglages → Avancé) liste, pour chaque zone, ce qu'elle stocke
+  en cours d'exécution ou non. **Analyser la config. de carte (espacement, etc.)** (Données avancées → Analyse des champs du firmware) liste, pour chaque zone, ce qu'elle stocke
   elle-même et ce avec quoi elle tondra.
 - Chaque écriture de carte est **relue et confirmée**. Si elle ne s'est pas appliquée, le Toolkit vous le dit
   au lieu de prétendre avoir réussi.
@@ -407,9 +406,9 @@ Si le fichier ne peut pas être lu, le Toolkit le dit au lieu de l'ignorer en si
 
 ## 🪟 Windows Defender a signalé l'installateur
 
-Le **`.exe`** non signé peut déclencher un faux positif (souvent `Trojan:Script/Wacatac.H!ml`). C'est
-une bizarrerie connue de l'apprentissage automatique qui touche les installateurs non signés dans tout le secteur. **Utilisez le `.msi`**
-— c'est exactement pour cela qu'il est proposé par défaut. Voir **[Installer sur Windows](Install-Windows-fr)**.
+L'ancien installateur **`.exe`** non signé pouvait déclencher un faux positif (souvent `Trojan:Script/Wacatac.H!ml`), une bizarrerie
+connue de l'apprentissage automatique qui touche les installateurs non signés dans tout le secteur. Le `.exe` n'est plus publié : téléchargez le
+**`.msi`**, que Defender laisse tranquille. Voir **[Installer sur Windows](Install-Windows-fr)**.
 
 ---
 

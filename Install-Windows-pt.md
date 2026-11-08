@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Install-Windows) · [🇳🇱 Nederlands](Install-Windows-nl) · [🇩🇪 Deutsch](Install-Windows-de) · [🇫🇷 Français](Install-Windows-fr) · [🇪🇸 Español](Install-Windows-es) · [🇩🇰 Dansk](Install-Windows-da) · [🇫🇮 Suomi](Install-Windows-fi) · [🇸🇪 Svenska](Install-Windows-sv) · [🇨🇿 Čeština](Install-Windows-cs) · [🇸🇰 Slovenčina](Install-Windows-sk) · [🇭🇺 Magyar](Install-Windows-hu) · [🇪🇪 Eesti](Install-Windows-et) · [🇱🇻 Latviešu](Install-Windows-lv) · [🇱🇹 Lietuvių](Install-Windows-lt) · [🇮🇹 Italiano](Install-Windows-it) · **🇵🇹 Português**
+🌐 [🇬🇧 English](Install-Windows) · [🇳🇱 Nederlands](Install-Windows-nl) · [🇩🇪 Deutsch](Install-Windows-de) · [🇫🇷 Français](Install-Windows-fr) · [🇪🇸 Español](Install-Windows-es) · [🇩🇰 Dansk](Install-Windows-da) · [🇫🇮 Suomi](Install-Windows-fi) · [🇸🇪 Svenska](Install-Windows-sv) · [🇨🇿 Čeština](Install-Windows-cs) · [🇸🇰 Slovenčina](Install-Windows-sk) · [🇭🇺 Magyar](Install-Windows-hu) · [🇪🇪 Eesti](Install-Windows-et) · [🇱🇻 Latviešu](Install-Windows-lv) · [🇱🇹 Lietuvių](Install-Windows-lt) · [🇮🇹 Italiano](Install-Windows-it) · **🇵🇹 Português** · [🇨🇳 简体中文](Install-Windows-zh) · [🇵🇱 Polski](Install-Windows-pl) · [🇭🇷 Hrvatski](Install-Windows-hr) · [🇸🇮 Slovenščina](Install-Windows-sl) · [🇳🇴 Norsk bokmål](Install-Windows-nb) · [🇲🇾 Bahasa Melayu](Install-Windows-ms) · [🇮🇳 தமிழ்](Install-Windows-ta)
 
 # Instalar no Windows
 
@@ -10,18 +10,11 @@ serviço em segundo plano sempre ativo.
 Na **[versão mais recente](https://github.com/AppGuy77/lymow-toolkit-downloads/releases/latest)**,
 descarregue:
 
-### ✅ `LymowToolkitSetup-vX.Y.Z.msi` — use este
+### ✅ `LymowToolkitSetup-vX.Y.Z.msi`
 
-O `.msi` é o instalador recomendado. O Windows Defender deixa-o em paz.
-
-### `LymowToolkitSetup-vX.Y.Z.exe` — alternativa
-
-O mesmo programa, num formato de instalador diferente. **Não está assinado**, por isso o Windows Defender pode mostrar um
-aviso de vírus (frequentemente `Trojan:Script/Wacatac.H!ml`). **Isso é um falso positivo.** É uma
-peculiaridade conhecida da aprendizagem automática que afeta instaladores não assinados deste tipo em toda a
-indústria — não é específica deste programa e nada nele é malicioso. A única cura
-real é um certificado pago de assinatura de código. O `.msi` evita o aviso por completo, e é
-exatamente por isso que é a opção predefinida. Se não tiver um motivo para preferir o `.exe`, use o `.msi`.
+O `.msi` é o instalador para Windows — o único publicado. O Windows Defender não o bloqueia.
+O instalador `.exe` antigo já não é lançado; uma instalação `.exe` existente passa para o `.msi` por si só
+(consulte **Atualizar** abaixo).
 
 ## 2. Instalar
 
@@ -37,7 +30,7 @@ Eis o que realmente faz:
 | Registo do serviço | `C:\ProgramData\Lymow\logs\service.log` |
 | Serviço do Windows | **`LymowToolkit`** — arranca automaticamente no arranque do sistema |
 | Firewall | Regras de entrada para **TCP 8787-8789 e 8792-8799** (o painel: 8787, ou a próxima porta livre) e **UDP + TCP 18788-18799** (a imagem da câmara por WiFi para navegadores noutros PCs da sua rede), para que telemóveis e outros PCs no seu Wi-Fi o consigam alcançar *(v2.9)* |
-| Atalhos | Ambiente de trabalho + Menu Iniciar: **Lymow Toolkit** (abre o painel), **Lymow Tray** |
+| Atalhos | Ambiente de trabalho: **Lymow Toolkit** (abre o painel). Menu Iniciar: **Lymow Toolkit** e **Lymow Toolkit — Read Me**. Pasta Arranque: **Lymow Tray**, para que a bandeja arranque quando inicia sessão no Windows |
 
 Inclui o seu próprio Python, o `go2rtc` (a câmara em direto) e o `cloudflared` — não instala mais nada.
 
@@ -57,7 +50,7 @@ Consulte **[Acesso remoto e o seu telemóvel](Remote-Access-and-Phone-pt)**.
 
 ## O ícone da bandeja do sistema
 
-O **Lymow Tray** é um pequeno gestor na bandeja do sistema — arranca com o Windows e permite iniciar,
+O **Lymow Tray** é um pequeno gestor na bandeja do sistema — arranca quando inicia sessão no Windows e permite iniciar,
 parar e reiniciar o serviço, e abrir o painel, sem tocar na consola de Serviços.
 É apenas um painel de controlo: **o toolkit continua a correr quer a bandeja esteja aberta quer não**,
 porque o trabalho a sério é feito pelo serviço `LymowToolkit`.
@@ -88,8 +81,9 @@ Transfira o `.msi` mais recente e execute-o — instale diretamente por cima, qu
 outra. O seu início de sessão, os mapas e as definições em `C:\ProgramData\Lymow` são mantidos. Consulte
 **[Atualizar](Updating-pt)**.
 
-> **Vem de uma versão antiga em `.exe`?** Desinstale primeiro a instalação `.exe` antiga em
-> Adicionar/Remover programas e só depois instale o `.msi`.
+> **Vem de uma versão antiga em `.exe`?** Basta executar o `.msi` (ou premir **Atualizar agora**, que o transfere). Ele
+> assume o mesmo serviço `LymowToolkit` e a mesma pasta de instalação e remove a entrada `.exe` antiga de
+> Adicionar/Remover programas; os seus dados são mantidos. Não é preciso desinstalar primeiro.
 
 ## Desinstalar
 
@@ -102,4 +96,3 @@ incluindo como eliminar os dados guardados, que o desinstalador deixa intenciona
   `Get-Service LymowToolkit` e consulte **[Resolução de problemas](Troubleshooting-pt)**.
 - **Funciona neste PC mas não a partir do telemóvel** → firewall ou endereço IP errado.
   **[Resolução de problemas](Troubleshooting-pt)** explica ambos passo a passo.
-- **O Defender sinalizou o `.exe`** → veja a nota no passo 1; use o `.msi`.

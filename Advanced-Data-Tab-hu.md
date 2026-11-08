@@ -1,19 +1,19 @@
-🌐 [🇬🇧 English](Advanced-Data-Tab) · [🇳🇱 Nederlands](Advanced-Data-Tab-nl) · [🇩🇪 Deutsch](Advanced-Data-Tab-de) · [🇫🇷 Français](Advanced-Data-Tab-fr) · [🇪🇸 Español](Advanced-Data-Tab-es) · [🇩🇰 Dansk](Advanced-Data-Tab-da) · [🇫🇮 Suomi](Advanced-Data-Tab-fi) · [🇸🇪 Svenska](Advanced-Data-Tab-sv) · [🇨🇿 Čeština](Advanced-Data-Tab-cs) · [🇸🇰 Slovenčina](Advanced-Data-Tab-sk) · **🇭🇺 Magyar** · [🇪🇪 Eesti](Advanced-Data-Tab-et) · [🇱🇻 Latviešu](Advanced-Data-Tab-lv) · [🇱🇹 Lietuvių](Advanced-Data-Tab-lt) · [🇮🇹 Italiano](Advanced-Data-Tab-it) · [🇵🇹 Português](Advanced-Data-Tab-pt)
+🌐 [🇬🇧 English](Advanced-Data-Tab) · [🇳🇱 Nederlands](Advanced-Data-Tab-nl) · [🇩🇪 Deutsch](Advanced-Data-Tab-de) · [🇫🇷 Français](Advanced-Data-Tab-fr) · [🇪🇸 Español](Advanced-Data-Tab-es) · [🇩🇰 Dansk](Advanced-Data-Tab-da) · [🇫🇮 Suomi](Advanced-Data-Tab-fi) · [🇸🇪 Svenska](Advanced-Data-Tab-sv) · [🇨🇿 Čeština](Advanced-Data-Tab-cs) · [🇸🇰 Slovenčina](Advanced-Data-Tab-sk) · **🇭🇺 Magyar** · [🇪🇪 Eesti](Advanced-Data-Tab-et) · [🇱🇻 Latviešu](Advanced-Data-Tab-lv) · [🇱🇹 Lietuvių](Advanced-Data-Tab-lt) · [🇮🇹 Italiano](Advanced-Data-Tab-it) · [🇵🇹 Português](Advanced-Data-Tab-pt) · [🇨🇳 简体中文](Advanced-Data-Tab-zh) · [🇵🇱 Polski](Advanced-Data-Tab-pl) · [🇭🇷 Hrvatski](Advanced-Data-Tab-hr) · [🇸🇮 Slovenščina](Advanced-Data-Tab-sl) · [🇳🇴 Norsk bokmål](Advanced-Data-Tab-nb) · [🇲🇾 Bahasa Melayu](Advanced-Data-Tab-ms) · [🇮🇳 தமிழ்](Advanced-Data-Tab-ta)
 
 # 📜 Részletes adatok lap
 
 Minden haladó funkció egy helyen, összecsukható szakaszokban. Itt semmi nem szükséges a
 mindennapi nyíráshoz – de ide néz, ha valami elromlott, és ez az, amiből jó hibajelentés lesz.
 
-## Nyírási előzmények és élettartam-összesítők 🧰
+## Nyírási előzmények és összesített adatok 🧰
 
 A befejezett nyírások és a folyamatos összesítők: nyírt terület, eltöltött idő, befejezett nyírások.
 
-**Töltse le.** A Nyírási előzmények szakaszban van egy **Exportálási tartomány** — Ma, Ez a hét, Utolsó 30 nap, Összes, vagy egyéni -tól/-ig — a **📋 Copy · ⬇ CSV · ⬇ TXT** gombokkal. A fájl három részből áll: az **élettartam-összesítők**, a tartományba eső **minden nyírás** (dátum, zónák, terület, %, idő és felhasznált akkumulátor), valamint egy **zónánkénti bontás**. A zónánkénti beállítások az Ön **jelenlegi** térképbeállításai, mert a fűnyíró azt tárolja, mely zónákat nyírt le az egyes nyírások, és azok területét/idejét/%-át, de nem a használt beállításokat. Egy nagy **Összes** export a teljes felhő-előzményt beolvassa, így eltarthat egy pillanatig — a gombok egy forgó jelzést mutatnak, és letiltva maradnak, amíg a fájl el nem készül, így egyetlen koppintás elég.
+**Töltse le.** A Nyírási előzmények szakaszban van egy **Exportálási tartomány** — Ma, Ez a hét, Utolsó 30 nap, Összes, vagy egyéni -tól/-ig — a **📋 Másolás · ⬇ CSV · ⬇ TXT** gombokkal. A fájl három részből áll: az **összesített adatok**, a tartományba eső **minden nyírás** (dátum, zónák, terület, %, idő és felhasznált akkumulátor), valamint egy **zónánkénti bontás**. A zónánkénti beállítások az Ön **jelenlegi** térképbeállításai, mert a fűnyíró azt tárolja, mely zónákat nyírt le az egyes nyírások, és azok területét/idejét/%-át, de nem a használt beállításokat. Egy nagy **Összes** export a teljes felhő-előzményt beolvassa, így eltarthat egy pillanatig — a gombok egy forgó jelzést mutatnak, és letiltva maradnak, amíg a fájl el nem készül, így egyetlen koppintás elég.
 
 ## Élő diagnosztika 🧰
 
-- **Motor és kés** – a fűnyíró által jelentett hajtási és késproblémák közérthetően:
+- **Motor- és késállapot** – a fűnyíró által jelentett hajtási és késproblémák közérthetően:
   túlmelegedés, elakadás/ellenállás, túláram, elakadt, megemelés/megbillenés. A motorhőmérséklet és az áramfelvétel
   szintén itt található; a magas áram azt jelenti, hogy a motor küzd valamivel.
 - **A Toolkit számítógépe** — szabad hely azon a meghajtón, ahol a Toolkit adatai vannak, élőben. 2 GB alatt
@@ -22,9 +22,9 @@ A befejezett nyírások és a folyamatos összesítők: nyírt terület, eltölt
   Azt is jelzi, ha a meghajtó **csak olvasható** (a Linux lemezhiba után teszi ezt – a meghajtó meghibásodhat):
   ekkor semmi nem menthető, a fűnyírónak szóló parancsok továbbra is kimennek, de jelzik, hogy nem készült biztonsági másolat.
 - **RTK / GPS** — fix minősége (Nincs fix / Float / RTK fix) a Toolkit ítéleteként a fűnyíró helymeghatározási jelzőjéből és az RTK-vevő saját friss méréséből (egy megjegyzés megmondja, melyik döntött, ha nem értenek egyet), vízszintes pontosság méterben, sávonként követett műholdak, jel-zaj viszony és a bázisról érkező korrekciós adatok kora (az alacsonyabb frissebb és jobb).
-- **Hálózat / mobil** – melyik kapcsolatot használja a fűnyíró, a Wi-Fi neve és jele, LTE-jel, SIM-
+- **Hálózat / mobilhálózat** – melyik kapcsolatot használja a fűnyíró, a Wi-Fi neve és jele, LTE-jel, SIM-
   állapot.
-- **„Minden”** – minden érték, amit a fűnyíró küld, nyersen. Hasznos, ha valaki arra kéri, hogy ellenőrizzen
+- **Minden (összes dekódolt mező)** – minden érték, amit a fűnyíró küld, nyersen. Hasznos, ha valaki arra kéri, hogy ellenőrizzen
   valami konkrétat.
 
 Vigye a kurzort bármely érték melletti **?** fölé egy közérthető magyarázatért arról, hogy mit jelent.
@@ -44,7 +44,7 @@ füvet vett meg ezért**, a saját mértékegységeiben. Ez az utolsó szám az,
 az akkumulátor százalékonként nyírt fűterület csökkenése az, ahogyan a tompa kések, a sűrű növés vagy egy
 öregedő akkumulátor jelentkezik, mielőtt meglepné.
 
-**Újratöltés** – egy feltöltés, attól a százaléktól, amelyen a fűnyíró dokkolt, egészen a teljesig, egyetlen
+**Töltés** – egy feltöltés, attól a százaléktól, amelyen a fűnyíró dokkolt, egészen a teljesig, egyetlen
 sorban. Egy dokkolt Lymow nem tölt teljesre, majd áll le: pár százalékot lecsúszik, visszatölti magát, és
 ezt ismétli, gyakran naponta több tucatszor. Egy valódi feltöltés sok ilyen cikluson oszlik el, ezért ezeket
 összerakjuk – a szünetekkel együtt, mert az az idő is része annak, mennyi ideig tartott. Egy már teljes
@@ -111,10 +111,10 @@ Dátumozott előzmény mindenről, ami számított:
   🟢 elindítva, 🟡 szüneteltetve, 🟣 folytatva.
 - Minden **biztonsági szünet, automatikus folytatás és újrapróbálkozás** – a helyszínnel és az azt
   kiváltó értékekkel együtt.
-- Minden **hiba és figyelmeztetés, amelyet a fűnyíró jelent, közérthetően lefordítva** – „Blade
-  Over-Current”, „Mower Stuck”, „Weak RTK Signal” és így tovább.
-- **Kapcsolati események** – kapcsolatmegszakadások, újracsatlakozások és fiókütközés („egy másik alkalmazás
-  használja ezt a fiókot”).
+- Minden **hiba és figyelmeztetés, amelyet a fűnyíró jelent, közérthetően lefordítva** – „Késmotor túláram”,
+  „Fűnyíró elakadt”, „Gyenge RTK-jel” és így tovább.
+- **Kapcsolati események** – kapcsolatmegszakadások, újracsatlakozások és fiókütközés („Egy másik alkalmazás
+  is használja ennek a Lymow-fióknak a kapcsolatát”).
 - **RTK-bázis-váltások**, minden sorozatszám utolsó 4 karakterével, és hogy ki váltotta át.
 - *(v2.8.1)* **📤 Elküldve a fűnyírónak** – minden parancs, amelyet a Toolkit küld, azzal együtt, hogy mi küldte, így a
   „nem a Toolkit utasítására” bejegyzések összevethetők a listával. A fűnyíró tevékenységének minden változása mostantól
@@ -122,7 +122,7 @@ Dátumozott előzmény mindenről, ami számított:
   vezetik, a napló azt a Toolkitnek tulajdonítja, a fűnyíró saját ütemezése által indított nyírást minden alkalommal
   megnevezi, és ha egy indítást a fűnyíró csak egy pillanattal később jelez, ahhoz egy kiegészítő sor kerül.
 - *(v2.8.1)* **A Lymow saját üzenetei** (📲 „A nyírás elindult…”), a **Figyelmeztetések és hibák mentve** és a **Nem a Toolkit által
-  indított nyírások megszakítása: be/ki** sorok, valamint a **😴 Kapcsolat bontva / ⏰ Újracsatlakozva** sorok az okkal együtt.
+  indított nyírások megszakítása: be/ki** sorok, valamint a **😴 Kapcsolat bontva a felhővel, amíg nincs rá szükség / ⏰ Újracsatlakozva a felhőhöz** sorok az okkal együtt.
 
 Minden sor a **dátumot** is tartalmazza, nem csak az időt.
 
@@ -150,7 +150,7 @@ A LoRa rádió- vagy GPS-navigációs problémák felderítéséhez.
   korábban a napló azt mutatta, milyen gyakran kérdez *a Toolkit*, nem pedig azt, milyen gyakran jelent *a
   fűnyíró*, így egy gyorsan jelentő fűnyíró teljesen egyformának tűnt egy lassan jelentővel. **Bekapcsolt
   állapotában érezhetően több adatot használ – kapcsolja ki, ha befejezte a rögzítést.**
-- Rendezze, szűrje GPS vagy LoRa szerint, **📋 másolja**, vagy **exportálja CSV- vagy TXT-formátumba** – a
+- Rendezze, szűrje GNSS vagy LoRa szerint, **📋 másolja**, vagy **exportálja CSV- vagy TXT-formátumba** – a
   letöltés ahhoz a laphoz igazodik, amelyiken éppen van.
 - Minden sor a **Fűnyíró** oszloppal kezdődik – melyik gép állította elő, hogy a több gépről származó naplók
   megkülönböztethetők maradjanak –, ezt követi az **Állapot**: mit csinált az a fűnyíró abban a pillanatban
@@ -162,7 +162,7 @@ A LoRa rádió- vagy GPS-navigációs problémák felderítéséhez.
 - A **v1.41.1 előtt** rögzített naplók is mutatják mindkét oszlopot – az állapot mindig is rögzítve volt, csak
   nem jelent meg. Semmit nem kell újrarögzíteni.
 
-> Nem biztos benne, mit jelent egy oszlop? A **📖 szójegyzék** (a fejlécben a verzió mellett) mindegyiket
+> Nem biztos benne, mit jelent egy oszlop? A **📖 Fogalomtár** (a fejlécben a verzió mellett) mindegyiket
 > meghatározza, minden rövidítést kibont, és mind a 113 fűnyíró-hiba- és figyelmeztetéskódot elmagyarázza.
 
 Ha a fűnyíró véletlenszerűen elveszíti az RTK-kapcsolatát és elkóborol, kapcsolja be a rögzítőt, és hagyja futni –

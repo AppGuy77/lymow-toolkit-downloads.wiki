@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Install-macOS) · [🇳🇱 Nederlands](Install-macOS-nl) · [🇩🇪 Deutsch](Install-macOS-de) · [🇫🇷 Français](Install-macOS-fr) · [🇪🇸 Español](Install-macOS-es) · [🇩🇰 Dansk](Install-macOS-da) · [🇫🇮 Suomi](Install-macOS-fi) · [🇸🇪 Svenska](Install-macOS-sv) · [🇨🇿 Čeština](Install-macOS-cs) · [🇸🇰 Slovenčina](Install-macOS-sk) · [🇭🇺 Magyar](Install-macOS-hu) · [🇪🇪 Eesti](Install-macOS-et) · [🇱🇻 Latviešu](Install-macOS-lv) · **🇱🇹 Lietuvių** · [🇮🇹 Italiano](Install-macOS-it) · [🇵🇹 Português](Install-macOS-pt)
+🌐 [🇬🇧 English](Install-macOS) · [🇳🇱 Nederlands](Install-macOS-nl) · [🇩🇪 Deutsch](Install-macOS-de) · [🇫🇷 Français](Install-macOS-fr) · [🇪🇸 Español](Install-macOS-es) · [🇩🇰 Dansk](Install-macOS-da) · [🇫🇮 Suomi](Install-macOS-fi) · [🇸🇪 Svenska](Install-macOS-sv) · [🇨🇿 Čeština](Install-macOS-cs) · [🇸🇰 Slovenčina](Install-macOS-sk) · [🇭🇺 Magyar](Install-macOS-hu) · [🇪🇪 Eesti](Install-macOS-et) · [🇱🇻 Latviešu](Install-macOS-lv) · **🇱🇹 Lietuvių** · [🇮🇹 Italiano](Install-macOS-it) · [🇵🇹 Português](Install-macOS-pt) · [🇨🇳 简体中文](Install-macOS-zh) · [🇵🇱 Polski](Install-macOS-pl) · [🇭🇷 Hrvatski](Install-macOS-hr) · [🇸🇮 Slovenščina](Install-macOS-sl) · [🇳🇴 Norsk bokmål](Install-macOS-nb) · [🇲🇾 Bahasa Melayu](Install-macOS-ms) · [🇮🇳 தமிழ்](Install-macOS-ta)
 
 # Diegimas „macOS“
 
@@ -62,7 +62,7 @@ sustabdyta, pirmiausia ją paleidžia. Tada vadovaukitės
 
 Iš savo **iPhone / iPad** tame pačiame „Wi-Fi“ tinkle naudokite nuorodą `http://<your-Mac's-IP>:8787`, kurią
 išspausdino `install.sh`, tada naudokite programėlės QR kodą → **Add to Home Screen**, kad ji liktų kaip programėlės
-mygtukas. (IP adresą rasite  → System Settings → Wi-Fi → Details.) Jei „macOS“ paprašys leisti
+mygtukas. (IP adresą rasite: Apple meniu → System Settings → Wi-Fi → Details.) Jei „macOS“ paprašys leisti
 įeinančius ryšius, spustelėkite **Allow**.
 
 ## Sustabdymas
@@ -133,7 +133,7 @@ Labiau patinka konteineris? Vietoj to naudokite **[„Docker“](Install-Docker-
 ## Atnaujinimas
 
 Nuo v1.44.0 Toolkit praneša, kai išleidžiama nauja versija, ir gali ją įdiegti už jus —
-**Nustatymai → Atnaujinimai** arba ⚠️ antraštėje. Norėdami atnaujinti rankiniu būdu, atsisiųskite naujesnį
+kortelė **Atnaujinimai** arba ⚠️ antraštėje. Norėdami atnaujinti rankiniu būdu, atsisiųskite naujesnį
 `lymow-mac` leidimą ir dar kartą paleiskite `sudo bash install.sh`; jis išsaugo jūsų prisijungimą ir atsargines kopijas.
 Žr. **[Atnaujinimas](Updating-lt)**.
 

@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Settings-Tab) · [🇳🇱 Nederlands](Settings-Tab-nl) · [🇩🇪 Deutsch](Settings-Tab-de) · **🇫🇷 Français** · [🇪🇸 Español](Settings-Tab-es) · [🇩🇰 Dansk](Settings-Tab-da) · [🇫🇮 Suomi](Settings-Tab-fi) · [🇸🇪 Svenska](Settings-Tab-sv) · [🇨🇿 Čeština](Settings-Tab-cs) · [🇸🇰 Slovenčina](Settings-Tab-sk) · [🇭🇺 Magyar](Settings-Tab-hu) · [🇪🇪 Eesti](Settings-Tab-et) · [🇱🇻 Latviešu](Settings-Tab-lv) · [🇱🇹 Lietuvių](Settings-Tab-lt) · [🇮🇹 Italiano](Settings-Tab-it) · [🇵🇹 Português](Settings-Tab-pt)
+🌐 [🇬🇧 English](Settings-Tab) · [🇳🇱 Nederlands](Settings-Tab-nl) · [🇩🇪 Deutsch](Settings-Tab-de) · **🇫🇷 Français** · [🇪🇸 Español](Settings-Tab-es) · [🇩🇰 Dansk](Settings-Tab-da) · [🇫🇮 Suomi](Settings-Tab-fi) · [🇸🇪 Svenska](Settings-Tab-sv) · [🇨🇿 Čeština](Settings-Tab-cs) · [🇸🇰 Slovenčina](Settings-Tab-sk) · [🇭🇺 Magyar](Settings-Tab-hu) · [🇪🇪 Eesti](Settings-Tab-et) · [🇱🇻 Latviešu](Settings-Tab-lv) · [🇱🇹 Lietuvių](Settings-Tab-lt) · [🇮🇹 Italiano](Settings-Tab-it) · [🇵🇹 Português](Settings-Tab-pt) · [🇨🇳 简体中文](Settings-Tab-zh) · [🇵🇱 Polski](Settings-Tab-pl) · [🇭🇷 Hrvatski](Settings-Tab-hr) · [🇸🇮 Slovenščina](Settings-Tab-sl) · [🇳🇴 Norsk bokmål](Settings-Tab-nb) · [🇲🇾 Bahasa Melayu](Settings-Tab-ms) · [🇮🇳 தமிழ்](Settings-Tab-ta)
 
 # ⚙️ Onglet Réglages
 
@@ -79,10 +79,10 @@ installation (le module complémentaire Home Assistant, un autre ordinateur) gar
 👉 Tous les détails, chaque option et ce qu'il refuse délibérément de faire :
 **[Protections de sécurité et récupération automatique](Safety-Guards-and-Auto-Recovery-fr)**
 
-## 💾 Cartes — sauvegarder et restaurer ✅
+## 💾 Cartes — sauvegarde et restauration ✅
 
 Sauvegardez votre carte actuelle, **nommez** vos sauvegardes, **restaurez** une carte enregistrée et **copiez une carte
-entre deux tondeuses** partageant la même base RTK. Les sauvegardes sont des points de restauration cloud, vous pouvez donc
+entre deux tondeuses** partageant la même base RTK (affichez les sauvegardes de l'autre tondeuse et restaurez-en une). Les sauvegardes sont des points de restauration cloud, vous pouvez donc
 les restaurer sur la même tondeuse ou sur une autre vous appartenant.
 
 👉 **[Cartes, zones et sauvegardes](Maps-Zones-and-Backups-fr)**
@@ -115,29 +115,29 @@ son propre alignement de l'imagerie satellite : appuyez sur **Aligner l'imagerie
 
 ## 📷 Caméra — niveaux de signal 🧰
 
-Quand la caméra en direct perd son image, elle se reconnecte toute seule, et Auto bascule de lui-même entre Wi-Fi et 4G. Les niveaux qui pilotent les deux se règlent ici, **par tondeuse**, et sont enregistrés sur le Toolkit lui-même : chaque navigateur et appareil avec lequel vous vous connectez utilise les mêmes niveaux, et une mise à jour les conserve. Les valeurs par défaut sont exactement ce que le Toolkit faisait avant ces réglages.
+Quand la caméra en direct perd son image, elle se reconnecte toute seule, et Auto bascule de lui-même entre WiFi et 4G. Les niveaux qui pilotent les deux se règlent ici, **par tondeuse**, et sont enregistrés sur le Toolkit lui-même : chaque navigateur et appareil avec lequel vous vous connectez utilise les mêmes niveaux, et une mise à jour les conserve. Les valeurs par défaut sont exactement ce que le Toolkit faisait avant ces réglages.
 
-- **Wi-Fi seul — se reconnecter quand le signal Wi-Fi est au moins** (par défaut -70 dBm). Baissez-le vers -95 dBm si votre tondeuse fonctionne avec un signal faible dans une partie du jardin et que la caméra n'y revenait jamais seule.
+- **WiFi seul — se reconnecter quand le signal WiFi est au moins** (par défaut -70 dBm). Baissez-le vers -95 dBm si votre tondeuse fonctionne avec un signal faible dans une partie du jardin et que la caméra n'y revenait jamais seule.
 - **Attendre un signal 4G minimal avant chaque tentative 4G** (désactivé par défaut : une image 4G perdue est retentée toutes les 5 secondes). Activez-le pour que chaque tentative attende le niveau 4G du curseur qui apparaît.
-- **Auto — quitter le Wi-Fi pour la 4G sur** : **Images perdues** (par défaut, 5 par seconde par rapport à la cadence normale de l'image) ou **Signal Wi-Fi (dBm)**. Chaque choix affiche son propre curseur. Une image sous 3 images par seconde est toujours une raison de basculer.
-- **Auto — revenir au Wi-Fi quand le signal Wi-Fi est au moins** (par défaut -70 dBm). Il reste toujours au moins 5 dBm au-dessus du niveau de départ, pour qu'Auto ne puisse pas osciller ; le Toolkit le dit quand il en déplace un pour garder l'écart.
+- **Auto — quitter le WiFi pour la 4G sur** : **Images perdues** (par défaut, 5 par seconde par rapport à la cadence normale de l'image) ou **Signal WiFi (dBm)**. Chaque choix affiche son propre curseur. Une image sous 3 images par seconde est toujours une raison de basculer.
+- **Auto — revenir au WiFi quand le signal WiFi est au moins** (par défaut -70 dBm). Il reste toujours au moins 5 dBm au-dessus du niveau de départ, pour qu'Auto ne puisse pas osciller ; le Toolkit le dit quand il en déplace un pour garder l'écart.
 
-Une ligne en direct au-dessus des curseurs montre le signal Wi-Fi et 4G actuel de la tondeuse et, pendant qu'une image Wi-Fi Auto tourne, sa cadence et ses images perdues, pour choisir un niveau avec le vrai chiffre sous les yeux. **Restaurer les valeurs par défaut** remet une tondeuse au comportement d'avant 2.1.5. Le dBm est la puissance du signal : plus proche de 0 est plus fort, -65 dBm fort, -95 dBm très faible.
+Une ligne en direct au-dessus des curseurs montre le signal WiFi et 4G actuel de la tondeuse et, pendant qu'une image WiFi Auto tourne, sa cadence et ses images perdues, pour choisir un niveau avec le vrai chiffre sous les yeux. **Restaurer les valeurs par défaut** remet une tondeuse au comportement d'avant 2.1.5. Le dBm est la puissance du signal : plus proche de 0 est plus fort, -65 dBm fort, -95 dBm très faible.
 
 ## 🌍 Compte ✅
 
-Connectez-vous depuis **n'importe quelle région** — États-Unis, Europe, Sydney, Hong Kong, Singapour — et un bouton **Se déconnecter**
+Connectez-vous depuis **n'importe quelle région** — **États-Unis Est (Ohio) — Amériques**, **Europe (Irlande)**, **Asie-Pacifique (Sydney)**, **Asie-Pacifique (Hong Kong)**, **Asie-Pacifique (Singapour)** — et un bouton **Se déconnecter**
 dans l'en-tête propose **Se déconnecter de cet appareil** pour changer de région ou de compte, ou **Se déconnecter de tous les appareils**
 *(v2.8.0)* pour mettre fin d'un coup à toutes les sessions de votre compte Lymow — l'application officielle sur chaque téléphone, chaque
 Toolkit et chaque module complémentaire Home Assistant. Chacun doit ensuite se reconnecter avec votre mot de passe. Si votre tondeuse n'apparaît pas dans la liste, la
 région en est presque toujours la cause. Voir **[Premier démarrage et connexion](First-Run-and-Sign-In-fr)**.
 
-## 💡 Feux 🧰
+## 💡 Éclairage 🧰
 
-La section **Feux** (appelée *Feux de nuit* avant la v2.7.2) contrôle deux feux distincts sur la
+La section **Éclairage** (appelée *Feux de nuit* avant la v2.7.2) contrôle deux feux distincts sur la
 tondeuse : les **phares** avec lesquels elle roule la nuit, et les **LED indicatrices** rouge et verte de son châssis.
 
-### 🌙 Rouler de nuit
+### 🌙 Rouler de nuit avec les feux
 
 C'est le **Mode phares** propre à la tondeuse (le même réglage que dans l'application Lymow), réglé d'ici.
 Le Toolkit écrit la plage **sur la tondeuse**, vérifie que la tondeuse l'a prise en compte, et la tondeuse
@@ -172,7 +172,7 @@ Un appui **manuel** sur les phares les bascule aussitôt, sur la caméra ou dans
 Les **LED d'état du châssis** rouge et verte de la tondeuse — ce que l'application Lymow appelle **Vehicle LED**. L'interrupteur
 les **allume ou les éteint**, et affiche toujours l'état que la tondeuse elle-même signale, de sorte qu'une modification
 faite ici apparaît aussi dans l'application officielle. Désactivé, elles restent éteintes ; activé, elles s'allument. Utilisez **Inclure les LED
-indicatrices** sous *Rouler de nuit* (ci-dessus) si vous voulez qu'elles ne s'allument que pendant vos heures d'éclairage de nuit. En
+indicatrices** sous *Rouler de nuit avec les feux* (ci-dessus) si vous voulez qu'elles ne s'allument que pendant vos heures d'éclairage de nuit. En
 **mode flotte**, choisissez la tondeuse dans le sélecteur de la section — les LED de chaque tondeuse lui sont propres.
 
 ## 🕐 Fuseau horaire 🧰
@@ -209,10 +209,10 @@ des horloges de votre région.
 ## 🔋 Recharger et reprendre ✅
 
 Deux interrupteurs, tous deux de vrais réglages de la tondeuse — l'application officielle voit aussi chaque modification. La tondeuse applique les heures
-Ne pas déranger que Recharger et reprendre automatique soit activé ou non (l'application officielle fait de même), chaque interrupteur est donc indépendant
+Ne pas déranger que Recharger et reprendre automatiquement soit activé ou non (l'application officielle fait de même), chaque interrupteur est donc indépendant
 *(v2.12.1)*.
 
-- **Recharger et reprendre automatique** (interrupteur) — l'interrupteur Recharger et reprendre de l'application officielle. Activé : la tondeuse rentre se recharger à la station à votre
+- **Recharger et reprendre automatiquement** (interrupteur) — l'interrupteur Recharger et reprendre de l'application officielle. Activé : la tondeuse rentre se recharger à la station à votre
   niveau de retour et repart terminer la tonte une fois votre niveau de reprise atteint, dans les heures Ne pas déranger.
   Désactivé : elle tond jusqu'à ce que la batterie soit faible et reste à la station, et le Toolkit ne la renvoie jamais tondre non plus.
 - **Ne pas déranger** (interrupteur) — la fonction Ne pas déranger de l'application officielle. Activé : les tontes ne peuvent démarrer qu'entre **Heure de début** et
@@ -223,9 +223,8 @@ Ne pas déranger que Recharger et reprendre automatique soit activé ou non (l'a
 - **Retour à la station à** / **Reprendre après une charge à** — 5–95 % par paliers de 5 % ; la reprise est toujours au-dessus du retour.
 - **Heures** *(v2.12.0)* — **Heures fixes** = l'Heure de début et l'Heure de fin telles que vous les avez réglées. **Soleil et rosée (automatique)** = le
   Toolkit calcule les heures chaque jour à partir de la position de la tondeuse et les écrit sur la tondeuse, de sorte qu'elles restent valables
-  Toolkit fermé. **Démarrer la tonte** : un nombre défini de **Minutes après le lever du soleil**, ou **Quand la rosée a séché** selon la
-  prévision météo. **Arrêter la tonte** : **Au coucher du soleil** (moins les **Minutes avant le coucher du soleil**), ou **Quand la rosée se dépose** selon la
-  prévision — ce qui peut être bien après la tombée de la nuit par soirée sèche. Un choix basé sur la prévision vous demande d'abord d'accepter de partager le
+  Toolkit fermé. **Démarrer la tonte** : un nombre défini de **Minutes après le lever du soleil**, ou **Quand la rosée a séché (prévision météo)**. **Arrêter la tonte** : **Au coucher du soleil** (moins les **Minutes avant le coucher du soleil**), ou **Quand la rosée se dépose (prévision météo)**
+  — ce qui peut être bien après la tombée de la nuit par soirée sèche. Un choix basé sur la prévision vous demande d'abord d'accepter de partager le
   **secteur** de votre tondeuse (sa position arrondie à environ 11 km, jamais l'emplacement exact) avec le service météo gratuit
   Open-Meteo ; la prévision n'est demandée qu'après votre accord, toutes les 3 heures et chaque jour, et **Arrêter le partage** y met fin. Si
   la prévision ne peut pas être obtenue ce jour-là, les heures suivent le lever du soleil + vos minutes et le coucher du soleil, et la ligne d'état le dit.
@@ -238,9 +237,9 @@ renvoie la tondeuse tondre après une charge. Si les heures apparaissent un jour
 
 ## 🌐 Langue 🧰
 
-**Afficher le Toolkit en** l'une des 17 langues : anglais (US), anglais (UK), néerlandais, allemand, français,
-espagnol, danois, finnois, suédois, tchèque, slovaque, hongrois, estonien, letton, lituanien, italien
-et portugais. Chaque onglet, aide au survol, message et lien vers le wiki la suit, et les dates et heures sont
+**Afficher le Toolkit en** l'une des 24 langues : anglais (US), anglais (UK), néerlandais, allemand, français,
+espagnol, danois, finnois, suédois, tchèque, slovaque, hongrois, estonien, letton, lituanien, italien,
+portugais, chinois simplifié, polonais, croate, slovène, norvégien, malais et tamoul. Chaque onglet, aide au survol, message et lien vers le wiki la suit, et les dates et heures sont
 écrites comme votre langue les écrit.
 
 Le choix est **enregistré sur le serveur**, il fait donc référence pour toute l'installation — chaque
@@ -265,11 +264,11 @@ avec l'application officielle.
 | **Tondre sous la pluie** | Si la tondeuse tond sous la pluie. Lorsqu'il est désactivé et que de la pluie est détectée, la tondeuse rentre à la station et vous recevez une notification — et une programmation qui se déclenche pendant la pluie ne démarre pas de tonte. |
 | **Frein de stationnement en charge** | Un frein de parking pour la station : **Activé** verrouille les roues de la tondeuse pendant la charge pour qu'elle ne puisse pas rouler ni être poussée hors des contacts de charge. **Désactivé** les laisse libres. *(Appelé « Verrouillage en charge » avant la v1.48.1.)* |
 | **Chemin de retour à la station** | L'itinéraire de retour. **Trajet direct** rentre tout droit à travers la pelouse ; **Suivre le périmètre** longe plutôt la bordure de la zone — plus long, mais il reste le long de la limite. *(Nouveau dans la v1.48.1.)* |
-| **Ignorer les mauvaises herbes et les jeunes pousses en déplacement** | L'interrupteur de l'application officielle *(v2.12.0)* : avec l'évitement d'obstacles Intelligente, **Activé** laisse la tondeuse rouler sur les mauvaises herbes et les jeunes pousses fines au lieu de les contourner ; **Désactivé** les traite comme des obstacles. Stocké sur la tondeuse ; affiché uniquement quand l'évitement d'obstacles est sur Intelligente. |
+| **Ignorer les mauvaises herbes et les jeunes pousses en déplacement** | L'interrupteur de l'application officielle *(v2.12.0)* : avec l'évitement d'obstacles Intelligente, **Activé** laisse la tondeuse rouler sur les mauvaises herbes et les jeunes pousses pendant qu'elle se déplace lames arrêtées (vers une autre zone ou vers la station) au lieu de les contourner ; **Désactivé** les contourne. Stocké sur la tondeuse ; utilisable uniquement quand l'évitement d'obstacles est sur Intelligente, et la tondeuse doit être à l'arrêt pour le modifier. |
 
-Tous trois sont stockés **sur la tondeuse**, ils s'appliquent donc aussi aux tontes programmées et à celles lancées depuis
+Tous quatre sont stockés **sur la tondeuse**, ils s'appliquent donc aussi aux tontes programmées et à celles lancées depuis
 l'application officielle. Lorsque vous en modifiez un, le Toolkit le relit sur la tondeuse et ne le déclare
-enregistré qu'une fois la tondeuse l'a confirmé.
+enregistré qu'une fois que la tondeuse l'a confirmé.
 
 > **Corrigé dans la v1.48.1 :** chacun de ces réglages dont la valeur est un « zéro » — **Tondre sous la pluie → Désactivé**, le
 > **Frein de stationnement en charge** et **Suivre le périmètre** — se perdait en route vers la tondeuse, qui
@@ -309,8 +308,8 @@ ouvrez la page, envoyez une commande, avant une programmation du Toolkit, et pou
 comme avant. Voir **[Données avancées](Advanced-Data-Tab-fr)** → Trafic cloud.
 
 **Priorité réseau** *(v2.8.6, sous Connectivité)* : le réglage propre à la tondeuse, identique à Paramètres → Réseau →
-Priorité réseau dans l'application officielle, pour chaque tondeuse. **Wi-Fi prioritaire** : la tondeuse utilise le Wi-Fi
-lorsqu'il est disponible et bascule d'elle-même sur la 4G si le Wi-Fi se coupe. **4G prioritaire** : elle utilise toujours
+Priorité réseau dans l'application officielle, pour chaque tondeuse. **WiFi prioritaire** : la tondeuse utilise le WiFi
+lorsqu'il est disponible et bascule d'elle-même sur la 4G si le WiFi se coupe. **4G prioritaire** : elle utilise toujours
 les données cellulaires lorsque la 4G est disponible — des frais de données cellulaires peuvent s'appliquer. Le Toolkit
 demande confirmation avant de basculer et indique quand la tondeuse l'a confirmé.
 
@@ -324,53 +323,30 @@ Au bout de combien de jours une zone passe à l'orange, et au bout de combien el
 
 La précision que doit atteindre la position GPS avant que le Toolkit ne mette la tondeuse en pause, et ce que fait une coupure
 de liaison radio — les deux réglables **par zone ou par passage**, pas seulement globalement, plus une distance
-« ignorer près de la station » pour chacun. Ces commandes se trouvent dans les réglages **Chaleur de précision (🛰)** et **Chaleur de liaison (📡)**
+« ignorer près de la station » pour chacun. Ces commandes se trouvent dans les réglages **Carte de chaleur de précision (🛰)** et **Carte de chaleur de liaison (📡)**
 de la carte, où vous pouvez voir et sélectionner les zones.
 
 👉 **[Cartes de chaleur RTK et de liaison](RTK-and-Link-Heat-Maps-fr)**
 
-## 🔑 Mot de passe du tableau de bord
+## 🔑 Mot de passe du tableau de bord — pas dans Réglages
 
 Le mot de passe qui protège la page web elle-même — distinct de votre compte Lymow. C'est lui qui
 empêche quiconque sur votre réseau (ou sur Internet, si vous avez activé le lien à distance) de
 piloter votre tondeuse. Choisissez-en un solide.
 
-## 🔔 Mises à jour ✅
+Il n'y a pas de commande de mot de passe dans Réglages. Vous le définissez sur le premier écran du Toolkit (**Créer un mot de passe de
+l'application**, au moins 4 caractères). Pour le changer, utilisez **Mot de passe oublié ?** sur l'écran de déverrouillage : cela efface
+le mot de passe pour que vous puissiez en définir un nouveau et, par sécurité, déconnecte aussi le Toolkit de votre compte Lymow ;
+vous vous reconnectez donc ensuite à Lymow — tant que vous ne l'avez pas fait, les tontes programmées et les protections de sécurité s'arrêtent. Vos
+cartes, sauvegardes et réglages sont conservés. Voir **[Premier démarrage et connexion](First-Run-and-Sign-In-fr)**.
 
-Nouveau dans la **v1.44.0**. Vous prévient quand une nouvelle version est disponible et, sur Windows, macOS et Linux, peut
-l'installer pour vous.
+Un second verrou pour ce même écran, l'**Authentification à deux facteurs**, se trouve dans la section **Sécurité** —
+voir **[Authentification à deux facteurs](Two-Factor-Authentication-fr)**.
 
-| Commande | Ce qu'elle fait |
-|---|---|
-| **Rechercher des mises à jour** | Vérifier tout de suite au lieu d'attendre la prochaine vérification programmée |
-| **Fréquence** | Heures, jours, chaque semaine, chaque mois — ou jamais |
-| **Installer les mises à jour automatiquement** | Désactivé par défaut. Installe à l'heure que vous définissez ci-dessous |
-| **Installer à** | Heure de la journée pour les installations automatiques — choisissez un moment où la tondeuse est normalement à la station |
-| **Version de retour** | Revenir à une version antérieure (v1.44.0 et plus récentes uniquement) |
+## 🔔 Mises à jour — un onglet à part
 
-Il **n'installe jamais pendant qu'une tondeuse travaille** — si **l'une** des tondeuses du compte tond, est en pause,
-rentre ou revient à la station, la mise à jour attend qu'elles soient toutes à la station ou en veille au lieu de sauter
-la journée (toutes les tondeuses depuis la v2.8.1, pas seulement celle affichée à l'écran).
-
-**La v2.8.1 active les mises à jour automatiques une fois pour chaque installation** (à l'heure réglée ici, quand toutes les
-tondeuses sont en veille), avec un avis ; désactivez-les ici et elles restent désactivées. Sous Linux et macOS, une mise à jour
-installe les paquets de la nouvelle version avant de remplacer le moindre fichier.
-
-**Installer à** se base sur votre section **Fuseau horaire** ci-dessus, pas sur
-l'horloge de la machine qui l'héberge — un NAS ou un serveur est très souvent réglé sur UTC. Corrigé dans la v1.45.0.
-
-Sur **Docker** et **Home Assistant**, le Toolkit ne peut pas se remplacer lui-même, ses propres commandes d'installation
-automatique y sont donc masquées : Docker se met à jour avec `docker compose pull` (l'onglet Mises à jour propose des
-instructions pas à pas **Activer les mises à jour automatiques** avec Watchtower, v2.8.1), et sur Home Assistant le Toolkit
-active la **Mise à jour automatique** et le **Chien de garde** de Home Assistant lui-même pour le module complémentaire (v2.8.1)
-et affiche les deux interrupteurs ici.
-
-Seules les vraies versions sont proposées ; les builds de test ne sont jamais annoncés. La vérification demande à la page publique
-des versions sur GitHub quelle est la plus récente — rien vous concernant ni concernant votre tondeuse n'est envoyé, et vous pouvez
-la désactiver complètement.
-
-Docker et Home Assistant affichent l'avis mais se mettent à jour à leur manière — voir
-**[Mise à jour](Updating-fr)**.
+Mises à jour n'est pas une section de Réglages : depuis la **v2.7.1**, c'est un onglet à part, **Mises à jour**, après Réglages. La recherche
+de mises à jour, les installations automatiques, l'heure d'installation et **Version de retour** s'y trouvent — voir **[Mise à jour](Updating-fr)**.
 
 ## Vous ne trouvez pas un réglage ?
 
@@ -381,6 +357,6 @@ Certaines choses se trouvent là où vous les utilisez plutôt que dans les Rég
 | Hauteur de coupe, vitesse, motif, angle, espacement, ordre de tonte | **Réglages de tonte** sur la carte — **[Réglages de coupe](Cutting-Settings-Explained-fr)** |
 | Vitesse des lames par zone, limites RTK par zone | Réglages des calques de la carte — **[Cartes de chaleur RTK](RTK-and-Link-Heat-Maps-fr)** |
 | Couleur de la peinture des zones tondues et effacement | La rangée des calques sur la carte — **[Aperçu](Overview-Tab-fr)** |
-| Choix Wi-Fi/4G de la caméra | **[Onglet Télécommande](Remote-Tab-fr)** |
+| Choix WiFi/4G de la caméra | **[Onglet Télécommande](Remote-Tab-fr)** |
 | Niveaux de signal caméra — niveau de reconnexion, 4G minimal, quand Auto part et revient | Section **Caméra** ci-dessus |
 | Programmations | **[Calendrier](Calendar-and-Scheduling-fr)** |

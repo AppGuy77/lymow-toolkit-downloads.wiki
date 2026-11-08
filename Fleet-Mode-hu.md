@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Fleet-Mode) · [🇳🇱 Nederlands](Fleet-Mode-nl) · [🇩🇪 Deutsch](Fleet-Mode-de) · [🇫🇷 Français](Fleet-Mode-fr) · [🇪🇸 Español](Fleet-Mode-es) · [🇩🇰 Dansk](Fleet-Mode-da) · [🇫🇮 Suomi](Fleet-Mode-fi) · [🇸🇪 Svenska](Fleet-Mode-sv) · [🇨🇿 Čeština](Fleet-Mode-cs) · [🇸🇰 Slovenčina](Fleet-Mode-sk) · **🇭🇺 Magyar** · [🇪🇪 Eesti](Fleet-Mode-et) · [🇱🇻 Latviešu](Fleet-Mode-lv) · [🇱🇹 Lietuvių](Fleet-Mode-lt) · [🇮🇹 Italiano](Fleet-Mode-it) · [🇵🇹 Português](Fleet-Mode-pt)
+🌐 [🇬🇧 English](Fleet-Mode) · [🇳🇱 Nederlands](Fleet-Mode-nl) · [🇩🇪 Deutsch](Fleet-Mode-de) · [🇫🇷 Français](Fleet-Mode-fr) · [🇪🇸 Español](Fleet-Mode-es) · [🇩🇰 Dansk](Fleet-Mode-da) · [🇫🇮 Suomi](Fleet-Mode-fi) · [🇸🇪 Svenska](Fleet-Mode-sv) · [🇨🇿 Čeština](Fleet-Mode-cs) · [🇸🇰 Slovenčina](Fleet-Mode-sk) · **🇭🇺 Magyar** · [🇪🇪 Eesti](Fleet-Mode-et) · [🇱🇻 Latviešu](Fleet-Mode-lv) · [🇱🇹 Lietuvių](Fleet-Mode-lt) · [🇮🇹 Italiano](Fleet-Mode-it) · [🇵🇹 Português](Fleet-Mode-pt) · [🇨🇳 简体中文](Fleet-Mode-zh) · [🇵🇱 Polski](Fleet-Mode-pl) · [🇭🇷 Hrvatski](Fleet-Mode-hr) · [🇸🇮 Slovenščina](Fleet-Mode-sl) · [🇳🇴 Norsk bokmål](Fleet-Mode-nb) · [🇲🇾 Bahasa Melayu](Fleet-Mode-ms) · [🇮🇳 தமிழ்](Fleet-Mode-ta)
 
 # Flottamód
 
@@ -26,24 +26,24 @@ Minden fűnyíró zónái egy térképen, minden fűnyíró körvonala **saját 
 
 A lebegő sáv marad. Az változik, hogy hová megy egy parancs:
 
-- **Nyírás indítása:** a Nyírás gomb mindig a sávban van, még akkor is, amikor egy másik fűnyíró kint van vagy szünetel, így a fűnyírókat egyesével küldheti ki. Válasszon zónákat a flottatérképen — bármelyik fűnyírótól —, és minden zóna ahhoz a fűnyíróhoz kerül, amelyikhez tartozik. Semmi kiválasztva = Ön választja ki, mely fűnyírók nyírják az összes zónájukat. Így is, úgy is a választó csak azokat a fűnyírókat kínálja fel, amelyek most el tudnak indulni — az, amelyik már nyír, úton van a töltőállomásra, vagy befejezetlen, folytatásra váró nyírása van, nem szerepel a listában.
+- **Nyírás indítása:** a **Nyírás indítása** gomb mindig a sávban van, még akkor is, amikor egy másik fűnyíró kint van vagy szünetel, így a fűnyírókat egyesével küldheti ki. Válasszon zónákat a flottatérképen — bármelyik fűnyírótól —, és minden zóna ahhoz a fűnyíróhoz kerül, amelyikhez tartozik. Semmi kiválasztva = Ön választja ki, mely fűnyírók nyírják az összes zónájukat. Így is, úgy is a választó csak azokat a fűnyírókat kínálja fel, amelyek most el tudnak indulni — az, amelyik már nyír, úton van a töltőállomásra, vagy befejezetlen, folytatásra váró nyírása van, nem szerepel a listában.
 - **Szünet, Folytatás, Dokkolás, Feladat megszakítása, Hiba törlése:** egy választó nyílik meg **csak azokkal a fűnyírókkal, amelyekre a művelet éppen vonatkozik** — nyírók a Szünethez, szüneteltetettek a Folytatáshoz, hibásak a Hiba törléséhez. Koppintson a választáshoz, erősítse meg. A szüneteltetett fűnyíró mindig kap **Folytatás** gombot, minden oldalon, akkor is, amíg egy másik fűnyíró nyír.
 - A töltő fűnyírónak **befejezetlen nyírással** a **Folytatás** ajánlott fel, sosem a Nyírás indítása (az indítás eldobná a nyírás hátralévő részét). A Dokkolás rejtve van, amíg egy fűnyíró dokkol, tölt vagy feltöltött.
 - **Többmenetes nyírás** flottamódban: válasszon zónákat, állítsa be a meneteket, Indítás — minden fűnyíró a saját zónáival futtatja a saját többmenetes nyírását.
 
-Minden parancs, amit a flotta küld, annak a fűnyírónak az eseménynaplójába kerül: "Parancs elküldve: Hiba törlése (flottaválasztó)".
+Minden parancs, amit a flotta küld, annak a fűnyírónak az eseménynaplójába kerül: "🧹 „Hiba törlése” elküldve — küldte: a flottaválasztó".
 
 ## Fűnyírónkénti lapok
 
-Flottamódban a **Távirányítás**, a **Részletes adatok** és a **Beállítások** lap tetején egy **Fűnyíró** választó jelenik meg a
-kiválasztott helyszín fűnyíróival. Válasszon egy fűnyírót, és a lapon minden újratöltődik hozzá: a Távirányítás újracsatlakoztatja a
+Flottamódban a **Távirányító**, a **Részletes adatok** és a **Beállítások** lap tetején egy **Fűnyíró** választó jelenik meg a
+kiválasztott helyszín fűnyíróival. Válasszon egy fűnyírót, és a lapon minden újratöltődik hozzá: a Távirányító újracsatlakoztatja a
 socketet és a kamerát, a Részletes adatok újratölt minden naplót és panelt, a Beállítások újratölti fűnyírónkénti szakaszait (Figyelmeztetések és
-hibák, Töltés és folytatás, Paraméterek, Térképek). A helyszín módosítása a fejlécben újralistázza a választókat, és minden lapot
+hibák, Töltés és folytatás, Nyírási beállítások, Térképek). A helyszín módosítása a fejlécben újralistázza a választókat, és minden lapot
 az adott helyszín egyik fűnyírójára állít.
 
 ## A naptár
 
-A naptár minden fűnyíró zónáit felsorolja. Válasszon zónákat bármelyik fűnyírótól — mindegyik a sajátjait nyírja —, vagy ütemezze a "minden zónát" a helyszín minden fűnyírójára. Az ütemezés fűnyírónként tárolódik (mindegyiknek egy másolat, összekötve), így az Engedélyezés, Futtatás most, Kihagyás és Törlés minden fűnyíró másolatára hat. A többtérképes választások is fűnyírónként csoportosulnak.
+A naptár minden fűnyíró zónáit felsorolja. Válasszon zónákat bármelyik fűnyírótól — mindegyik a sajátjait nyírja —, vagy ütemezze a "minden zónát" a helyszín minden fűnyírójára. Az ütemezés fűnyírónként tárolódik (mindegyiknek egy másolat, összekötve), így az Engedélyezés / letiltás, a ▶ Most, a Kihagyás és a Törlés minden fűnyíró másolatára hat. A többtérképes választások is fűnyírónként csoportosulnak.
 
 ## Kamerák
 
@@ -60,9 +60,9 @@ A naptár minden fűnyíró zónáit felsorolja. Válasszon zónákat bármelyik
 Flottamódban a **Mentés**, ha nincs semmi kijelölve, **a térképen lévő minden fűnyíró összes zónájába** kerül; ha vannak kijelölt zónák,
 a program rákérdez: **Kijelölt zónák** vagy **Minden zóna**, és minden zóna beállításai azt a fűnyírót kapják, amelyikhez a zóna tartozik *(v2.10.3)*.
 A **Beállítások → Küldés más fűnyíróknak** az Áttekintésben látható vágási beállításokat egyetlen gombbal, a **Küldés az összes zónába** gombbal elküldi a kiválasztott fűnyírók összes zónájába
-(kezdetben minden fűnyíró ki van választva). Minden fűnyíró írását visszaolvassa, és megerősíti az eseménynaplóban. A **Nyírás**, ha nincs semmi kijelölve,
+(kezdetben minden fűnyíró ki van választva). Minden fűnyíró írását visszaolvassa, és megerősíti az eseménynaplóban. A **Nyírás indítása**, ha nincs semmi kijelölve,
 még mindig először megkérdezi, mely fűnyírók nyírjanak, így akár csak egyetlen fűnyíró összes zónáját is nyírathatja.
 
 ## Figyelmeztetések és hibák (fűnyírónként)
 
-Az **Automatikus folytatás leállás után** most önállóan működik. Egy hiba leállítja a fűnyírót, az eszköztár kivárja a késleltetést, törli a hibát és Folytatást küld, legfeljebb **Kísérletek hibánként** alkalommal. A hibalistában **kapcsolhat ki egy hibát** (a fűnyíró ekkor Önre vár), vagy adhat neki saját kísérletszámot. A **Biztonsági auto-szünet engedélyezése** csak azt szabályozza, hogy az eszköztár maga leállítja-e a fűnyírót, ha nyírás közben hiba vagy ellenállás jelentkezik. Minden hiba név szerint naplózódik a kapcsolóktól függetlenül, azzal együtt, amit az eszköztár tett.
+Az **Automatikus folytatás leállás után** most önállóan működik. Egy hiba leállítja a fűnyírót, az eszköztár kivárja a késleltetést, törli a hibát és Folytatást küld, legfeljebb **Kísérletek** alkalommal. A hibalistában **kapcsolhat ki egy hibát** (a fűnyíró ekkor Önre vár), vagy adhat neki saját kísérletszámot. A **Biztonsági auto-szünet engedélyezése** csak azt szabályozza, hogy az eszköztár maga leállítja-e a fűnyírót, ha nyírás közben hiba vagy ellenállás jelentkezik. Minden hiba név szerint naplózódik a kapcsolóktól függetlenül, azzal együtt, amit az eszköztár tett.

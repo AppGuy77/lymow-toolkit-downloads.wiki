@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Remote-Tab) · [🇳🇱 Nederlands](Remote-Tab-nl) · **🇩🇪 Deutsch** · [🇫🇷 Français](Remote-Tab-fr) · [🇪🇸 Español](Remote-Tab-es) · [🇩🇰 Dansk](Remote-Tab-da) · [🇫🇮 Suomi](Remote-Tab-fi) · [🇸🇪 Svenska](Remote-Tab-sv) · [🇨🇿 Čeština](Remote-Tab-cs) · [🇸🇰 Slovenčina](Remote-Tab-sk) · [🇭🇺 Magyar](Remote-Tab-hu) · [🇪🇪 Eesti](Remote-Tab-et) · [🇱🇻 Latviešu](Remote-Tab-lv) · [🇱🇹 Lietuvių](Remote-Tab-lt) · [🇮🇹 Italiano](Remote-Tab-it) · [🇵🇹 Português](Remote-Tab-pt)
+🌐 [🇬🇧 English](Remote-Tab) · [🇳🇱 Nederlands](Remote-Tab-nl) · **🇩🇪 Deutsch** · [🇫🇷 Français](Remote-Tab-fr) · [🇪🇸 Español](Remote-Tab-es) · [🇩🇰 Dansk](Remote-Tab-da) · [🇫🇮 Suomi](Remote-Tab-fi) · [🇸🇪 Svenska](Remote-Tab-sv) · [🇨🇿 Čeština](Remote-Tab-cs) · [🇸🇰 Slovenčina](Remote-Tab-sk) · [🇭🇺 Magyar](Remote-Tab-hu) · [🇪🇪 Eesti](Remote-Tab-et) · [🇱🇻 Latviešu](Remote-Tab-lv) · [🇱🇹 Lietuvių](Remote-Tab-lt) · [🇮🇹 Italiano](Remote-Tab-it) · [🇵🇹 Português](Remote-Tab-pt) · [🇨🇳 简体中文](Remote-Tab-zh) · [🇵🇱 Polski](Remote-Tab-pl) · [🇭🇷 Hrvatski](Remote-Tab-hr) · [🇸🇮 Slovenščina](Remote-Tab-sl) · [🇳🇴 Norsk bokmål](Remote-Tab-nb) · [🇲🇾 Bahasa Melayu](Remote-Tab-ms) · [🇮🇳 தமிழ்](Remote-Tab-ta)
 
 # 📷 Fernsteuerung
 
@@ -50,11 +50,11 @@ fährt er — und die Tasten übernehmen Messerdrehzahl, Schnitthöhe, Fahrgesch
 zwischen beiden wechseln musst; die **Start**-Taste schaltet Kamera und Bedienelemente ein und aus. **Controller einrichten**
 (Fernsteuerung → Fernsteuerungsoptionen) führt dich einmal pro Geräteart hindurch — finde ihn, wähle oben / unten / links /
 rechts, weise die Tasten zu — und ein ✓ zeigt, wenn eine Geräteart eingerichtet ist. Der Analogstick ist proportional; das
-**D-pad** fährt mit dem Ansprechverhalten der Pfeiltasten. Abfragen auf dem Bildschirm (wie „Die Messer einschalten?“) können
+**D-pad** fährt mit dem Ansprechverhalten der Pfeiltasten. Abfragen auf dem Bildschirm (wie „Die Messer des Mähers einschalten?“) können
 vom Controller aus beantwortet werden. Er fährt nur, solange das Live-Kamerabild zu sehen ist, genau wie der Joystick. Die
 meisten Xbox-, PlayStation- und MFi-Controller funktionieren ohne Einrichtung.
 
-**Welcher Controller** *(v2.12.2)*. Manche Bluetooth-Headsets erscheinen im Browser als Game-Controller. Der Controller, auf dem Sie unter **Controller einrichten** eine Taste drücken, ist der, den die Fernbedienung liest, und er wird für diese Art von Gerät gemerkt; zeigen Sie auf der Fernbedienungs-Registerkarte auf **Verbunden** oder **Keine**, um zu sehen, auf welchen Controller das Toolkit hört. Ist der gemerkte Controller ausgeschaltet, zeigt die Fernbedienung Keine, auch wenn das Headset eingeschaltet ist.
+**Welcher Controller** *(v2.12.2)*. Manche Bluetooth-Headsets erscheinen im Browser als Game-Controller. Der Controller, auf dem du unter **Controller einrichten** eine Taste drückst, ist der, den die Fernbedienung liest, und er wird für diese Art von Gerät gemerkt; zeige auf der Fernbedienungs-Registerkarte auf **Verbunden** oder **Keine**, um zu sehen, auf welchen Controller das Toolkit hört. Ist der gemerkte Controller ausgeschaltet, zeigt die Fernbedienung Keine, auch wenn das Headset eingeschaltet ist.
 
 **Das WiFi-Bild bleibt bereit** *(v2.9.2)*: Nachdem du die Fernsteuerung verlassen oder eine Kameraansicht geschlossen hast, bleibt das WiFi-Bild
 in deinem Heimnetzwerk 5 Minuten lang bereit, sodass es sofort wieder öffnet. **Kamera stoppen** beendet es sofort. Es verbraucht keine Cloud-
@@ -81,7 +81,7 @@ sie die ganze Zeit Mobilfunkdaten.
 
 **Tippe auf dem Handy auf das Bild, um die Kamera zu starten** *(v2.7.1)*. Statt zu einer Schaltfläche zu scrollen, tippst du auf den Kamerabereich — dort steht **Zum Starten der Kamera tippen** — und sie startet und geht von selbst ins Vollbild im Querformat. Der Joystick liegt immer über allem anderen. Die Positions-**Mini-Karte ist auf deinen Bildschirm angepasst**, schließt sich mit einem Tipp und öffnet sich wieder über die **Karten**-Schaltfläche in der Ecke, sodass sie nie den Joystick oder die Messer-Schaltflächen verdeckt.
 
-Die **Fahrgeschwindigkeit** lässt sich direkt dort im Tab Fernsteuerung einstellen.
+Die **Max. Fahrgeschwindigkeit** lässt sich direkt dort im Tab Fernsteuerung einstellen.
 
 > **Hinweis zur „Fahrgeschwindigkeit“:** Die *Mäh*geschwindigkeit des Mähers wird beim Start eines Mähvorgangs gesetzt, nicht
 > live. Es gibt keinen Cloud-Befehl, um mitten im Mähvorgang zu ändern, wie schnell er fährt — der ist
@@ -96,7 +96,7 @@ Die **Fahrgeschwindigkeit** lässt sich direkt dort im Tab Fernsteuerung einstel
   der Joystick nie einen Mäher anhand des Bildes eines anderen Mähers fahren kann.
 - **Eine Seite, die mitten in der Fahrt verschwindet** (Tab geschlossen, Handy gesperrt, Netzwerk weg), kann ihren Stoppbefehl
   nicht mehr senden, also sendet ihn das Toolkit: Der Mäher wird innerhalb einer Sekunde gestoppt, und das Ereignisprotokoll zeigt
-  **Fernsteuerung: der Mäher wurde gestoppt — die Seite, die ihn gefahren hat, ist verstummt**.
+  **🛑 Fernsteuerung: Der Mäher wurde gestoppt** (… die steuernde Seite ist mitten in der Fahrt verstummt).
 - **Ein Mäher, den das Toolkit in der Fernsteuerung zurückgelassen hat** — Messer aus, niemand fährt ihn oder sieht seine
   Kamera an — wird nach etwa einer Minute daraus geholt; ein laufender Mähvorgang wird pausiert, nie abgebrochen. Eine
   Fernsteuerung, die über die offizielle App gestartet wurde, wird nie angetastet. Ist **Kamera anlassen** eingeschaltet
@@ -124,7 +124,7 @@ Die Kamera streamt, egal ob der Mäher in deinem **WiFi** zu Hause ist oder drau
   Adresse und ob sie antwortet.
 - Der Status **sagt dir immer, auf welcher Verbindung du bist**, damit du weißt, wann du
   Mobilfunkdaten verbrauchst. Auf dem Handy ist er kurz — **🛜** für Wi-Fi, **4G** für Mobilfunk — statt einer langen Zeile, die früher über den Bildschirmrand hinauslief *(v2.7.1)*.
-- **Von unterwegs, oder wenn die direkte Verbindung nicht zustande kommt, kommt das Bild „über das Toolkit“** (v2.1.8):
+- **Von unterwegs, oder wenn die direkte Verbindung nicht zustande kommt, kommt das Bild „WiFi über das Toolkit“** (v2.1.8):
   Das Toolkit holt die Kamera des Mähers über dein Heimnetz und leitet sie über seine eigene angemeldete
   Verbindung an dich weiter — über den Link für unterwegs, Home Assistant und Nabu Casa. Kann das Relais kein Bild zeigen,
   sagt der Status genau, warum.
@@ -177,7 +177,7 @@ Die Kamera streamt, egal ob der Mäher in deinem **WiFi** zu Hause ist oder drau
   mit dem Mäher abseits der Ladestation.
 - Der 4G-Start wird überwacht: Kommt kein Video an, versucht es das Toolkit **einmal** automatisch erneut und sagt
   dir dann klar, dass es nicht starten konnte, statt endlos zu drehen.
-- Ein Bild, das mitten im Stream abbricht, meldet **„Verbindung verloren“**, statt so auszusehen, als würde es noch
+- Ein Bild, das mitten im Stream abbricht, meldet **„Verbindung verloren · warte…“**, statt so auszusehen, als würde es noch
   starten.
 
 Mehr in der **[Fehlerbehebung](Troubleshooting-de)**.
@@ -221,7 +221,7 @@ Power, Turbo —, das Toolkit zeigt also Namen statt erfundener U/min-Werte. (Di
 Drehzahl, mit der sich das Messer wirklich dreht, siehst du in der Diagnose unter
 **[Erweiterte Daten](Advanced-Data-Tab-de)**.)
 
-**Die Messerdrehzahl sind vier Schaltflächen** — Eco, Standard, Power, Turbo. Wähle eine, dann drücke **Anwenden**.
+**Die Messerdrehzahl sind vier Schaltflächen** — Eco, Standard, Power, Turbo. Wähle eine, dann drücke **Einstellungen anwenden**.
 
 **Was du siehst, ist das, was die Messer tun.** Während die Messer drehen, ist die leuchtende Schaltfläche die Stufe,
 mit der sie tatsächlich laufen, nicht die, die du gewählt hast — Turbo drücken und nicht auf Anwenden drücken behauptet
@@ -232,19 +232,19 @@ nicht, die Messer liefen auf Turbo. Wo die Stufe beim manuellen Messerlauf wirkl
 
 Selbst fahren bedeutet nicht mehr, das Bild zu verlassen. In der Vollbildansicht dieses Tabs bekommst du:
 
-- **Messerdrehzahl-Schaltflächen** — Eco, Std, Pwr, Turbo und **Aus**. Ab **v2.7.1** bilden sie eine kompakte Reihe,
+- **Messerdrehzahl-Tasten** — Eco, Std, Pwr, Turbo und **Aus**. Ab **v2.7.1** bilden sie eine kompakte Reihe,
   **mittig direkt unter der Statusleiste**, sodass sie die Karten-Schaltfläche in der Ecke nicht mehr verdecken. Drehen die
   Messer bereits, ändert ein Tipp auf eine Stufe sie sofort. Sind sie aus, **startet** ein Tipp darauf die Messer, deshalb
   fragt er erst nach und braucht weiterhin die Live-Kamera.
-- **Fahrgeschwindigkeit** und **Schnitthöhe** unten am Rand. Die Fahrgeschwindigkeit gilt sofort (an den Mäher
+- **Fahren** (Fahrgeschwindigkeit) und **Mähwerk** (Schnitthöhe) unten am Rand. Die Fahrgeschwindigkeit gilt sofort (an den Mäher
   wird nichts gesendet, bis du tatsächlich lenkst); die Schnitthöhe wird gesendet, wenn du den Regler loslässt.
-- **Aufgaben-Schaltflächen** — **Fortsetzen / Pausieren**, **Ladestation** und **Aufgabe abbrechen** — damit du den Mäher stoppen, andocken oder fortsetzen kannst, ohne das Video zu verlassen. Ist der Mäher auf einem Fehler stehen geblieben, sagt dir ein Banner warum, und die Schaltfläche Ladestation wird zu **⚠ Fehler löschen**. Dieselben Schaltflächen gibt es auch bei der Pop-up-Kamera der Übersichtsseite, die nicht mehr nur zum Ansehen da ist.
+- **Aufgaben-Schaltflächen** — **Mähen starten / Pausieren / Fortsetzen**, **Ladestation** und **Aufgabe abbrechen** — damit du den Mäher stoppen, andocken oder fortsetzen kannst, ohne das Video zu verlassen. Ist der Mäher auf einem Fehler stehen geblieben, sagt dir ein Banner warum, und die Schaltfläche Ladestation wird zu **⚠ Fehler löschen**. Dieselben Schaltflächen gibt es auch bei der Pop-up-Kamera der Übersichtsseite, die nicht mehr nur zum Ansehen da ist.
 
 **Die Fernsteuerung löscht einen Fehler für dich.** Ein Mäher, der auf einem Fehler stehen geblieben ist, bewegt sich nicht, wenn du den Joystick betätigst, bis der Fehler gelöscht ist. Ab **v1.53.0** löscht das Öffnen der Kamera, um den Mäher selbst zu fahren, einen Fehler, der ihn gestoppt hatte, automatisch, sodass er sich bewegt, sobald du lenkst — du bekommst eine Meldung, dass es passiert ist.
 
 Ab **v1.50.2** **folgt der Schnitthöhen-Regler dem Zustand des Mähers** — er zeigt die Mäh-, Verbindungsweg- oder
 Andockhöhe, die der Mäher tatsächlich verwendet, und wird beim Start der Fernsteuerungs-Kamera auf dem Mäher gesetzt.
-Ein optionaler Schalter **Meine Fernsteuerungs-Einstellungen merken** nutzt stattdessen die Höhe, die du hier zuletzt
+Ein optionaler Schalter **Meine Einstellungen speichern** nutzt stattdessen die Höhe, die du hier zuletzt
 angewendet hast. Das Mähwerk wird nie bewegt, während ein Mähvorgang aktiv läuft.
 
 **Aus** stoppt die Messer und verlässt die Fernsteuerung — die Kamera streamt weiter und der
@@ -315,7 +315,10 @@ die Aufzeichnung wieder auf *(v2.13.1)*.
 
 Auch in der offiziellen App, das sind also echte Mähereinstellungen:
 
-- **4G-/Mobilfunk-Ersatzverbindung** — schaltet die Mobilfunkverbindung des Mähers ein oder aus.
+- **Netzwerkpriorität** — unter **Einstellungen → Verbindung** (einen 4G-Ein/Aus-Schalter gibt es nicht): **WiFi bevorzugt** — der
+  Mäher nutzt WiFi, wenn es verfügbar ist, und wechselt von selbst auf 4G, wenn das WiFi abbricht — oder **4G bevorzugt** — er nutzt immer
+  mobile Daten, wenn 4G verfügbar ist, und es können Mobilfunkkosten anfallen. Es ist dieselbe Einstellung wie in der offiziellen
+  App unter Einstellungen → Netzwerk → Netzwerkpriorität. Welche Verbindung die *Kamera* nutzt, bestimmt die Wahl **Kameraverbindung** oben.
 - **Licht** — die runde 💡-Schaltfläche auf der Kamera schaltet die Lichter ein oder aus. Sie zeigt, was der
   **Mäher selbst** meldet: Dein Tipp wird gehalten, bis die spätere eigene Meldung des Mähers übereinstimmt, und wenn der
   Mäher den Befehl verwirft, sendet das Toolkit ihn erneut, bis zu dreimal, bevor es den Zustand des Mähers

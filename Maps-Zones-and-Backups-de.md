@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Maps-Zones-and-Backups) · [🇳🇱 Nederlands](Maps-Zones-and-Backups-nl) · **🇩🇪 Deutsch** · [🇫🇷 Français](Maps-Zones-and-Backups-fr) · [🇪🇸 Español](Maps-Zones-and-Backups-es) · [🇩🇰 Dansk](Maps-Zones-and-Backups-da) · [🇫🇮 Suomi](Maps-Zones-and-Backups-fi) · [🇸🇪 Svenska](Maps-Zones-and-Backups-sv) · [🇨🇿 Čeština](Maps-Zones-and-Backups-cs) · [🇸🇰 Slovenčina](Maps-Zones-and-Backups-sk) · [🇭🇺 Magyar](Maps-Zones-and-Backups-hu) · [🇪🇪 Eesti](Maps-Zones-and-Backups-et) · [🇱🇻 Latviešu](Maps-Zones-and-Backups-lv) · [🇱🇹 Lietuvių](Maps-Zones-and-Backups-lt) · [🇮🇹 Italiano](Maps-Zones-and-Backups-it) · [🇵🇹 Português](Maps-Zones-and-Backups-pt)
+🌐 [🇬🇧 English](Maps-Zones-and-Backups) · [🇳🇱 Nederlands](Maps-Zones-and-Backups-nl) · **🇩🇪 Deutsch** · [🇫🇷 Français](Maps-Zones-and-Backups-fr) · [🇪🇸 Español](Maps-Zones-and-Backups-es) · [🇩🇰 Dansk](Maps-Zones-and-Backups-da) · [🇫🇮 Suomi](Maps-Zones-and-Backups-fi) · [🇸🇪 Svenska](Maps-Zones-and-Backups-sv) · [🇨🇿 Čeština](Maps-Zones-and-Backups-cs) · [🇸🇰 Slovenčina](Maps-Zones-and-Backups-sk) · [🇭🇺 Magyar](Maps-Zones-and-Backups-hu) · [🇪🇪 Eesti](Maps-Zones-and-Backups-et) · [🇱🇻 Latviešu](Maps-Zones-and-Backups-lv) · [🇱🇹 Lietuvių](Maps-Zones-and-Backups-lt) · [🇮🇹 Italiano](Maps-Zones-and-Backups-it) · [🇵🇹 Português](Maps-Zones-and-Backups-pt) · [🇨🇳 简体中文](Maps-Zones-and-Backups-zh) · [🇵🇱 Polski](Maps-Zones-and-Backups-pl) · [🇭🇷 Hrvatski](Maps-Zones-and-Backups-hr) · [🇸🇮 Slovenščina](Maps-Zones-and-Backups-sl) · [🇳🇴 Norsk bokmål](Maps-Zones-and-Backups-nb) · [🇲🇾 Bahasa Melayu](Maps-Zones-and-Backups-ms) · [🇮🇳 தமிழ்](Maps-Zones-and-Backups-ta)
 
 # Karten, Zonen und Sicherungen
 
@@ -6,14 +6,14 @@ Deine Karte — Zonen, Verbindungswege, Sperrzonen, die Ladestation und die RTK-
 Lymow-Konto. Das Toolkit liest sie live, zeichnet sie exakt und gibt dir Werkzeuge zum Sichern und
 Wiederherstellen, die die offizielle App nicht hat.
 
-> **Das Toolkit erstellt oder bearbeitet keine Kartengeometrie.** Zonen zeichnen, teilen und zusammenführen
-> sowie Sperrzonen festlegen passiert weiterhin in der offiziellen Lymow-App (das ist eine Bluetooth-
-> Kartierungsaufgabe). Was das Toolkit hinzufügt, ist alles *rund um* die Karte: Benennen, Sichern,
+> **Karten bearbeiten geht auch über die Cloud** *(v2.11.0)*. Im **[Tab Fernsteuerung](Remote-Tab-de)** kannst du Zonen umbenennen,
+> löschen, zusammenführen und teilen, und **✏️ Karte bearbeiten** erstellt eine neue Zone, Sperrzone oder einen Verbindungsweg oder zeichnet eine Grenze neu,
+> indem du den Mäher mit dem Live-Bild abfährst — ohne Bluetooth. Rund um die Karte ergänzt das Toolkit Benennen, Sichern,
 > Wiederherstellen, Kopieren zwischen Mähern und Mähen über mehrere Karten hinweg.
 
 ## Zonen auswählen und mähen ✅
 
-Tippe Zonen auf der Karte an, um sie auszuwählen, und verwende dann die schwebende Schaltfläche **Mähen**.
+Tippe Zonen auf der Karte an, um sie auszuwählen, und verwende dann die schwebende Schaltfläche **Ausgewählte Zonen mähen**.
 
 **Es gibt keine künstlichen Grenzen.** Das Toolkit lässt dich **jede** Zone auswählen und mähen — auch
 Zonen über mehr als eine Karte hinweg und Zonen, die du gerade in der offiziellen App zusammengeführt hast und die noch keinen
@@ -30,7 +30,7 @@ wird nichts wiederhergestellt — eine abgeschlossene Aufgabe zeichnet ihre Ausw
 
 ## Eine Zone umbenennen ✅ — ganz ohne Bluetooth
 
-Wähle **eine** Zone aus und drücke **Umbenennen…**. Der Name wird über die Cloud an den Mäher gesendet — über denselben
+Wähle **eine** Zone aus und drücke **Zone umbenennen**. Der Name wird über die Cloud an den Mäher gesendet — über denselben
 Kanal wie in der offiziellen App — und das Toolkit **liest die Karte anschließend zurück** und bestätigt,
 dass der neue Name wirklich angekommen ist, bevor es dir Erfolg meldet.
 
@@ -55,8 +55,8 @@ den alle Karten gemeinsam haben), aktive Karte wechseln, diese Gruppe mähen, un
 > des Mähers und dann auf die RTK-Verbindung, bevor gemäht wird. Lehnt der Mäher die Bindung ab, stoppt der Lauf und
 > nennt den Grund. Ein großes Grundstück mit mehreren Basen lässt sich in einem Lauf mähen.
 
-Weil das vom Toolkit gesteuert wird, muss das Toolkit den ganzen Durchlauf über laufen. Es gibt eine
-**Abbrechen**-Schaltfläche, falls du ihn zwischendurch stoppen musst.
+Weil das vom Toolkit gesteuert wird, muss das Toolkit den ganzen Durchlauf über laufen. Es gibt die Schaltfläche
+**Multi-Karte abbrechen**, falls du ihn zwischendurch stoppen musst.
 
 ## 💾 Kartensicherungen ✅
 
@@ -64,17 +64,16 @@ In **[Einstellungen](Settings-Tab-de)** → Karten:
 
 | Aktion | Was sie macht |
 |---|---|
-| **Aktuelle Karte sichern** | Speichert eine Kopie der aktuellen Karte des Mähers |
-| **Sicherung benennen** | Gib ihr einen aussagekräftigen Namen — „Frühling, vor dem Zusammenführen“ |
-| **Wiederherstellen** | Spielt eine gespeicherte Karte zurück auf den Mäher — und bindet die RTK-Basis, mit der sie erstellt wurde, falls die von der aktuell gebundenen abweicht |
-| **Zwischen Mähern kopieren** | Überträgt eine Karte auf einen zweiten Mäher, der dieselbe RTK-Basisstation nutzt |
-
-Du kannst beim Wiederherstellen auch auswählen, welchen **Verbindungsweg** eine Sicherung verwendet.
+| **Verbundenen Mäher sichern** | Speichert eine Kopie der aktuellen Karte des Mähers |
+| **Umbenennen** | Gib ihr einen aussagekräftigen Namen — „Frühling, vor dem Zusammenführen“ |
+| **Wiederherstellen → *Mäher*** | Spielt eine gespeicherte Karte auf den in den Einstellungen gewählten Mäher — und bindet die RTK-Basis, mit der sie erstellt wurde, falls die von der aktuell gebundenen abweicht |
+| **Löschen** | Entfernt einen Wiederherstellungspunkt |
+| **Sicherungen anzeigen von** | Listet die Wiederherstellungspunkte eines anderen Mähers auf. Einen davon auf diesem Mäher wiederherzustellen ist der Weg, **eine Karte zwischen Mähern zu kopieren**, die dieselbe RTK-Basisstation teilen |
 
 ### Wann sichern
 
-- **Bevor du in der offiziellen App neu kartierst oder Zonen zusammenführst.** Kartierungsfehler sind mühsam
-  rückgängig zu machen, eine Sicherung dauert Sekunden.
+- **Bevor du in der offiziellen App neu kartierst oder Zonen zusammenführst oder teilst.** Kartierungsfehler sind mühsam
+  rückgängig zu machen, eine Sicherung dauert Sekunden. (Kartenänderungen aus dem Tab Fernsteuerung sichern die Karte vorher von selbst.)
 - **Vor einem Firmware-Update.**
 - **Bevor du das Toolkit deinstallierst**, falls du Kopien behalten möchtest (siehe
   **[Deinstallieren](Uninstalling-de)**).
@@ -114,11 +113,12 @@ Deine Karte ist die **GPS-Grenze deines Grundstücks**. Das Toolkit bewahrt sie 
 ## Das Satellitenbild ausrichten 🧰
 
 Satellitenbilder liegen meist ein paar Meter daneben, wodurch deine Zonen falsch aussehen, selbst
-wenn sie perfekt sind. Klicke auf der Karte auf **🔓 Bild sperren / ausrichten**, ziehe das **Foto**, bis
+wenn sie perfekt sind. Klicke auf der Karte auf **🔓 Luftbild entsperren**, ziehe das **Foto**, bis
 es zu deinen echten Zonen passt, und sperre es wieder.
 
 **Deine Zonen bewegen sich nie — nur das Hintergrundbild.** Die Ausrichtung wird pro
-Mäher gemerkt.
+Standort und Luftbild-Anbieter gemerkt und von allen Mähern dort geteilt; mit zwei oder mehr RTK-Basen bekommt jede Basis ihre eigene
+(**Einstellungen → Multiple RTK → Luftbild ausrichten**).
 
 
 ### 🗺️ Straßennamen auf der Satellitenkarte *(v1.46)*
@@ -139,8 +139,8 @@ eigene Live-Karte dieses Mähers angekommen ist** — ein Befehl kann also nie a
 einen Roboter seine Position verlieren lassen könnte.
 
 Seit v1.46.2 bleibt der Kartenbereich währenddessen nicht mehr leer. Deine **zuletzt gespeicherte Karte für diesen
-Mäher** wird sofort gezeichnet, beschriftet mit *„Zeigt deine zuletzt gespeicherte Karte — warte auf die aktuelle Karte des Mähers,
-bevor etwas geändert wird…“*, und wird ersetzt, sobald die Live-Karte eintrifft. Jede Kartenaktion
+Mäher** wird sofort gezeichnet, beschriftet mit *„Zeigt die Karte aus deinem Lymow-Konto (vor … gelesen) — Änderungen sind gesperrt, bis der Mäher seine eigene sendet.“*,
+und wird ersetzt, sobald die Live-Karte eintrifft. Jede Kartenaktion
 bleibt bis dahin gesperrt, genau wie bisher — du kannst schauen, aber nichts ändern und keinen Mähvorgang
 gegen eine Karte starten, die der Mäher nicht bestätigt hat.
 

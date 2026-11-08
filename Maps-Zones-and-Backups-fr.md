@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Maps-Zones-and-Backups) · [🇳🇱 Nederlands](Maps-Zones-and-Backups-nl) · [🇩🇪 Deutsch](Maps-Zones-and-Backups-de) · **🇫🇷 Français** · [🇪🇸 Español](Maps-Zones-and-Backups-es) · [🇩🇰 Dansk](Maps-Zones-and-Backups-da) · [🇫🇮 Suomi](Maps-Zones-and-Backups-fi) · [🇸🇪 Svenska](Maps-Zones-and-Backups-sv) · [🇨🇿 Čeština](Maps-Zones-and-Backups-cs) · [🇸🇰 Slovenčina](Maps-Zones-and-Backups-sk) · [🇭🇺 Magyar](Maps-Zones-and-Backups-hu) · [🇪🇪 Eesti](Maps-Zones-and-Backups-et) · [🇱🇻 Latviešu](Maps-Zones-and-Backups-lv) · [🇱🇹 Lietuvių](Maps-Zones-and-Backups-lt) · [🇮🇹 Italiano](Maps-Zones-and-Backups-it) · [🇵🇹 Português](Maps-Zones-and-Backups-pt)
+🌐 [🇬🇧 English](Maps-Zones-and-Backups) · [🇳🇱 Nederlands](Maps-Zones-and-Backups-nl) · [🇩🇪 Deutsch](Maps-Zones-and-Backups-de) · **🇫🇷 Français** · [🇪🇸 Español](Maps-Zones-and-Backups-es) · [🇩🇰 Dansk](Maps-Zones-and-Backups-da) · [🇫🇮 Suomi](Maps-Zones-and-Backups-fi) · [🇸🇪 Svenska](Maps-Zones-and-Backups-sv) · [🇨🇿 Čeština](Maps-Zones-and-Backups-cs) · [🇸🇰 Slovenčina](Maps-Zones-and-Backups-sk) · [🇭🇺 Magyar](Maps-Zones-and-Backups-hu) · [🇪🇪 Eesti](Maps-Zones-and-Backups-et) · [🇱🇻 Latviešu](Maps-Zones-and-Backups-lv) · [🇱🇹 Lietuvių](Maps-Zones-and-Backups-lt) · [🇮🇹 Italiano](Maps-Zones-and-Backups-it) · [🇵🇹 Português](Maps-Zones-and-Backups-pt) · [🇨🇳 简体中文](Maps-Zones-and-Backups-zh) · [🇵🇱 Polski](Maps-Zones-and-Backups-pl) · [🇭🇷 Hrvatski](Maps-Zones-and-Backups-hr) · [🇸🇮 Slovenščina](Maps-Zones-and-Backups-sl) · [🇳🇴 Norsk bokmål](Maps-Zones-and-Backups-nb) · [🇲🇾 Bahasa Melayu](Maps-Zones-and-Backups-ms) · [🇮🇳 தமிழ்](Maps-Zones-and-Backups-ta)
 
 # Cartes, zones et sauvegardes
 
@@ -6,14 +6,14 @@ Votre carte — zones, passages, zones interdites, station de charge et base RTK
 compte Lymow. Le Toolkit la lit en direct, la dessine avec précision, et vous offre des outils de sauvegarde et de
 restauration que l'application officielle n'a pas.
 
-> **Le Toolkit ne crée ni ne modifie la géométrie de la carte.** Dessiner des zones, les scinder et les fusionner,
-> et définir des zones interdites se fait toujours dans l'application Lymow officielle (c'est un travail de cartographie
-> en Bluetooth). Ce que le Toolkit ajoute, c'est tout ce qui gravite *autour* de la carte : nommer, sauvegarder,
+> **La modification de la carte fonctionne aussi via le cloud** *(v2.11.0)*. Depuis l'**[onglet Télécommande](Remote-Tab-fr)**, vous pouvez renommer,
+> supprimer, fusionner et diviser des zones, et **✏️ Modifier la carte** crée une nouvelle zone, une zone interdite ou un passage, ou redessine une limite
+> en pilotant la tondeuse avec l'image en direct — sans Bluetooth. Autour de la carte, le Toolkit ajoute : nommer, sauvegarder,
 > restaurer, copier d'une tondeuse à l'autre, et tondre sur plusieurs cartes.
 
 ## Sélectionner et tondre des zones ✅
 
-Touchez les zones sur la carte pour les sélectionner, puis utilisez le bouton flottant **Tondre**.
+Touchez les zones sur la carte pour les sélectionner, puis utilisez le bouton flottant **Tondre les zones sélectionnées**.
 
 **Il n'y a aucune limite artificielle.** Le Toolkit vous laisse sélectionner et tondre **n'importe quelle** zone — y compris
 des zones réparties sur plusieurs cartes, et des zones que vous venez de fusionner dans l'application officielle et qui n'ont pas
@@ -30,7 +30,7 @@ rien n'est restauré — une tâche terminée ne redessine jamais sa sélection.
 
 ## Renommer une zone ✅ — sans Bluetooth
 
-Sélectionnez **une seule** zone et appuyez sur **Renommer…**. Le nom est envoyé à la tondeuse via le cloud — le
+Sélectionnez **une seule** zone et appuyez sur **Renommer la zone**. Le nom est envoyé à la tondeuse via le cloud — le
 même canal que celui de l'application officielle — puis le Toolkit **relit la carte** et confirme
 que le nouveau nom a bien été appliqué avant de vous dire que cela a fonctionné.
 
@@ -56,7 +56,7 @@ commun à toutes les cartes), changement de carte active, tonte de ce groupe, pu
 > en indique la raison. Un grand terrain avec plusieurs bases peut être tondu en une seule tonte.
 
 Comme c'est le Toolkit qui orchestre tout cela, il doit rester en marche pendant toute la tonte. Une
-commande **Abandonner** est là si vous devez l'interrompre en cours de route.
+commande **Abandonner le multi-cartes** est là si vous devez l'interrompre en cours de route.
 
 ## 💾 Sauvegardes de carte ✅
 
@@ -64,17 +64,16 @@ Dans **[Réglages](Settings-Tab-fr)** → Cartes :
 
 | Action | Ce qu'elle fait |
 |---|---|
-| **Sauvegarder la carte actuelle** | Enregistre une copie de la carte actuelle de la tondeuse |
-| **Nommer une sauvegarde** | Donnez-lui un nom parlant — « Printemps, avant fusion » |
-| **Restaurer** | Renvoie une carte enregistrée sur la tondeuse — et lie la base RTK avec laquelle elle a été créée, si elle diffère de celle liée actuellement |
-| **Copier d'une tondeuse à l'autre** | Transfère une carte vers une seconde tondeuse qui partage la même base RTK |
-
-Vous pouvez aussi choisir quel **passage** une sauvegarde utilise lors de la restauration.
+| **Sauvegarder la tondeuse connectée** | Enregistre une copie de la carte actuelle de la tondeuse |
+| **Renommer** | Donnez-lui un nom parlant — « Printemps, avant fusion » |
+| **Restaurer → *tondeuse*** | Envoie une carte enregistrée sur la tondeuse choisie dans Réglages — et lie la base RTK avec laquelle elle a été créée, si elle diffère de celle liée actuellement |
+| **Supprimer** | Retire un point de restauration |
+| **Afficher les sauvegardes de** | Liste les points de restauration d'une autre tondeuse. En restaurer un sur cette tondeuse, c'est ainsi que vous **copiez une carte entre des tondeuses** qui partagent la même base RTK |
 
 ### Quand sauvegarder
 
-- **Avant de recartographier ou de fusionner des zones** dans l'application officielle. Les erreurs de cartographie sont pénibles à
-  annuler, alors qu'une sauvegarde prend quelques secondes.
+- **Avant de recartographier, de fusionner ou de diviser des zones** dans l'application officielle. Les erreurs de cartographie sont pénibles à
+  annuler, alors qu'une sauvegarde prend quelques secondes. (Les modifications de carte depuis l'onglet Télécommande sauvegardent d'abord la carte d'elles-mêmes.)
 - **Avant une mise à jour du firmware.**
 - **Avant de désinstaller le Toolkit**, si vous souhaitez en garder des copies (voir
   **[Désinstallation](Uninstalling-fr)**).
@@ -114,11 +113,12 @@ Votre carte est la **limite GPS de votre propriété**. Le Toolkit la conserve s
 ## Aligner la photo satellite 🧰
 
 L'imagerie satellite est généralement décalée de quelques mètres, ce qui donne l'impression que vos zones sont fausses alors
-qu'elles sont parfaites. Sur la carte, cliquez sur **🔓 Verrouiller / aligner l'imagerie**, faites glisser la **photo** jusqu'à
+qu'elles sont parfaites. Sur la carte, cliquez sur **🔓 Déverrouiller l'imagerie**, faites glisser la **photo** jusqu'à
 ce qu'elle corresponde à vos vraies zones, puis verrouillez-la de nouveau.
 
 **Vos zones ne bougent jamais — seule l'image de fond se déplace.** L'alignement est mémorisé par
-tondeuse.
+lieu et par fournisseur d'imagerie, partagé par toutes les tondeuses qui s'y trouvent ; avec deux bases RTK ou plus, chaque base a le sien
+(**Réglages → Multiple RTK → Aligner l'imagerie**).
 
 
 ### 🗺️ Noms de rues sur la carte satellite *(v1.46)*
@@ -139,8 +139,8 @@ propre carte en direct de cette tondeuse n'est pas arrivée** — une commande n
 pourrait faire perdre sa position à un robot.
 
 Depuis la v1.46.2, la zone de la carte ne reste plus vide pendant ce temps. Votre **dernière carte enregistrée pour cette
-tondeuse** est dessinée immédiatement, étiquetée *« Affichage de votre dernière carte enregistrée — en attente de la carte actuelle
-de la tondeuse avant toute modification… »*, et elle est remplacée dès que la carte en direct arrive. Chaque action sur la carte
+tondeuse** est dessinée immédiatement, étiquetée *« Affichage de la carte de votre compte Lymow (lue il y a …) — les modifications sont verrouillées jusqu'à ce que
+la tondeuse envoie la sienne. »*, et elle est remplacée dès que la carte en direct arrive. Chaque action sur la carte
 reste verrouillée jusque-là, exactement comme avant — vous pouvez regarder, mais vous ne pouvez rien modifier ni
 démarrer une tonte sur une carte que la tondeuse n'a pas confirmée.
 

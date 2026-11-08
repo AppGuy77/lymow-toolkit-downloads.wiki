@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Calendar-and-Scheduling) · [🇳🇱 Nederlands](Calendar-and-Scheduling-nl) · [🇩🇪 Deutsch](Calendar-and-Scheduling-de) · [🇫🇷 Français](Calendar-and-Scheduling-fr) · [🇪🇸 Español](Calendar-and-Scheduling-es) · [🇩🇰 Dansk](Calendar-and-Scheduling-da) · [🇫🇮 Suomi](Calendar-and-Scheduling-fi) · [🇸🇪 Svenska](Calendar-and-Scheduling-sv) · [🇨🇿 Čeština](Calendar-and-Scheduling-cs) · **🇸🇰 Slovenčina** · [🇭🇺 Magyar](Calendar-and-Scheduling-hu) · [🇪🇪 Eesti](Calendar-and-Scheduling-et) · [🇱🇻 Latviešu](Calendar-and-Scheduling-lv) · [🇱🇹 Lietuvių](Calendar-and-Scheduling-lt) · [🇮🇹 Italiano](Calendar-and-Scheduling-it) · [🇵🇹 Português](Calendar-and-Scheduling-pt)
+🌐 [🇬🇧 English](Calendar-and-Scheduling) · [🇳🇱 Nederlands](Calendar-and-Scheduling-nl) · [🇩🇪 Deutsch](Calendar-and-Scheduling-de) · [🇫🇷 Français](Calendar-and-Scheduling-fr) · [🇪🇸 Español](Calendar-and-Scheduling-es) · [🇩🇰 Dansk](Calendar-and-Scheduling-da) · [🇫🇮 Suomi](Calendar-and-Scheduling-fi) · [🇸🇪 Svenska](Calendar-and-Scheduling-sv) · [🇨🇿 Čeština](Calendar-and-Scheduling-cs) · **🇸🇰 Slovenčina** · [🇭🇺 Magyar](Calendar-and-Scheduling-hu) · [🇪🇪 Eesti](Calendar-and-Scheduling-et) · [🇱🇻 Latviešu](Calendar-and-Scheduling-lv) · [🇱🇹 Lietuvių](Calendar-and-Scheduling-lt) · [🇮🇹 Italiano](Calendar-and-Scheduling-it) · [🇵🇹 Português](Calendar-and-Scheduling-pt) · [🇨🇳 简体中文](Calendar-and-Scheduling-zh) · [🇵🇱 Polski](Calendar-and-Scheduling-pl) · [🇭🇷 Hrvatski](Calendar-and-Scheduling-hr) · [🇸🇮 Slovenščina](Calendar-and-Scheduling-sl) · [🇳🇴 Norsk bokmål](Calendar-and-Scheduling-nb) · [🇲🇾 Bahasa Melayu](Calendar-and-Scheduling-ms) · [🇮🇳 தமிழ்](Calendar-and-Scheduling-ta)
 
 # 🗓️ Kalendár a plánovanie
 
@@ -67,8 +67,9 @@ Vaša voľba zapnuté/vypnuté sa zapamätá a znova sa overí pri každom pripo
 Začnite tlačidlom **Naplánovať kosenie** na karte Prehľad alebo Kalendár.
 
 **Kedy sa spustí** *(v2.9.2)*: naplánované kosenie čaká, kým batéria dosiahne úroveň pokračovania z **Dobitie a pokračovanie**
-(**80 %**, keď je Dobitie a pokračovanie vypnuté), a keď je Dobitie a pokračovanie zapnuté, spustí sa iba v rámci hodín
-**Čas začiatku – Čas konca**. Ak tieto hodiny v daný deň uplynú, kosenie sa **preskočí** a dostanete o tom správu (denník
+(**80 %**, keď je Automatické dobitie a pokračovanie vypnuté), a keď je zapnuté **Nerušiť**, spustí sa iba v rámci hodín
+**Čas začiatku – Čas konca** — bez ohľadu na to, či je Automatické dobitie a pokračovanie zapnuté alebo vypnuté *(v2.12)*. Pri vypnutom
+Nerušiť sa môže spustiť v ktorúkoľvek hodinu. Ak tieto hodiny v daný deň uplynú, kosenie sa **preskočí** a dostanete o tom správu (denník
 udalostí a oznámenie v telefóne). Spustenie, na ktoré kosačka nezareaguje, sa skúsi znova.
 
 **Poradie zón** *(v2.9.2)*: **Vybrať zóny…** zobrazí vaše zóny v zozname **Poradie kosenia** v poradí, v akom ich zaškrtnete;
@@ -76,7 +77,7 @@ udalostí a oznámenie v telefóne). Spustenie, na ktoré kosačka nezareaguje, 
 
 ### Pravidlá opakovania
 
-- **Jednorazovo**, **týždenne** alebo **párne/nepárne dni**.
+- **Raz (dátum)**, **Týždenne (dni)** alebo **Párne dni** / **Nepárne dni**.
 - **Viacero kosení v ten istý deň**, ktoré bežia **jedno po druhom** — ďalšie sa spustí, keď
   predchádzajúce skončí. (Dĺžku kosenia nemožno vopred poznať, takže reťazenie je jediný spôsob,
   ako to urobiť správne.)
@@ -134,7 +135,7 @@ teraz**, alebo otvorí plánovač **predvyplnený** zónami a nastaveniami dané
    **ktorý deň** sa každé kosenie v tomto kalendári zaradí; pred v1.45.0 sa používalo pásmo prehliadača,
    takže neskorovečerné kosenie sa mohlo objaviť v nesprávny deň.
 3. **Kosačka sa nemohla spustiť** — zadokovaná s poruchou, nízka batéria alebo počas dažďa vypnuté
-   „kosenie v daždi“. Skontrolujte **denník udalostí** v časti **[Rozšírené údaje](Advanced-Data-Tab-sk)**.
+   „Kosenie v daždi“. Skontrolujte **Denník udalostí** v časti **[Rozšírené údaje](Advanced-Data-Tab-sk)**.
 4. **Predchádzajúca úloha v ten istý deň neskončila** — reťazené úlohy čakajú na tú predošlú.
 5. **Súperenie o pripojenie** — ak oficiálna aplikácia alebo druhá inštalácia Toolkitu držala jediné
    povolené pripojenie vášho účtu. Pozrite si **[Riešenie problémov](Troubleshooting-sk)**.

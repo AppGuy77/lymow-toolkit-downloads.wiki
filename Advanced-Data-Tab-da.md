@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Advanced-Data-Tab) · [🇳🇱 Nederlands](Advanced-Data-Tab-nl) · [🇩🇪 Deutsch](Advanced-Data-Tab-de) · [🇫🇷 Français](Advanced-Data-Tab-fr) · [🇪🇸 Español](Advanced-Data-Tab-es) · **🇩🇰 Dansk** · [🇫🇮 Suomi](Advanced-Data-Tab-fi) · [🇸🇪 Svenska](Advanced-Data-Tab-sv) · [🇨🇿 Čeština](Advanced-Data-Tab-cs) · [🇸🇰 Slovenčina](Advanced-Data-Tab-sk) · [🇭🇺 Magyar](Advanced-Data-Tab-hu) · [🇪🇪 Eesti](Advanced-Data-Tab-et) · [🇱🇻 Latviešu](Advanced-Data-Tab-lv) · [🇱🇹 Lietuvių](Advanced-Data-Tab-lt) · [🇮🇹 Italiano](Advanced-Data-Tab-it) · [🇵🇹 Português](Advanced-Data-Tab-pt)
+🌐 [🇬🇧 English](Advanced-Data-Tab) · [🇳🇱 Nederlands](Advanced-Data-Tab-nl) · [🇩🇪 Deutsch](Advanced-Data-Tab-de) · [🇫🇷 Français](Advanced-Data-Tab-fr) · [🇪🇸 Español](Advanced-Data-Tab-es) · **🇩🇰 Dansk** · [🇫🇮 Suomi](Advanced-Data-Tab-fi) · [🇸🇪 Svenska](Advanced-Data-Tab-sv) · [🇨🇿 Čeština](Advanced-Data-Tab-cs) · [🇸🇰 Slovenčina](Advanced-Data-Tab-sk) · [🇭🇺 Magyar](Advanced-Data-Tab-hu) · [🇪🇪 Eesti](Advanced-Data-Tab-et) · [🇱🇻 Latviešu](Advanced-Data-Tab-lv) · [🇱🇹 Lietuvių](Advanced-Data-Tab-lt) · [🇮🇹 Italiano](Advanced-Data-Tab-it) · [🇵🇹 Português](Advanced-Data-Tab-pt) · [🇨🇳 简体中文](Advanced-Data-Tab-zh) · [🇵🇱 Polski](Advanced-Data-Tab-pl) · [🇭🇷 Hrvatski](Advanced-Data-Tab-hr) · [🇸🇮 Slovenščina](Advanced-Data-Tab-sl) · [🇳🇴 Norsk bokmål](Advanced-Data-Tab-nb) · [🇲🇾 Bahasa Melayu](Advanced-Data-Tab-ms) · [🇮🇳 தமிழ்](Advanced-Data-Tab-ta)
 
 # 📜 Fanen Avancerede data
 
@@ -14,7 +14,7 @@ Dine gennemførte klipninger og de løbende totaler: klippet areal, brugt tid, g
 
 ## Live-diagnostik 🧰
 
-- **Motor og knive** — kørsels- og knivproblemer, som plæneklipperen melder, i almindeligt sprog:
+- **Motor- og knivstatus** — kørsels- og knivproblemer, som plæneklipperen melder, i almindeligt sprog:
   overophedning, blokering/modstand, overstrøm, fastkørt, løft/hældning. Motortemperatur og strømforbrug
   er her også; høj strøm betyder, at motoren kæmper med noget.
 - **Toolkit-computeren** — ledig plads på det drev, hvor Toolkits data ligger, live. Bliver rød under 2 GB:
@@ -22,10 +22,10 @@ Dine gennemførte klipninger og de løbende totaler: klippet areal, brugt tid, g
   Dette panel åbner stadig, når Home Assistants egen Lager-side ikke vil.
   Det fortæller også, når drevet er **skrivebeskyttet** (det gør Linux efter en diskfejl — drevet kan være ved at
   fejle): så kan intet gemmes, og kommandoer til plæneklipperen sendes stadig, men melder at der ikke blev gemt nogen sikkerhedskopi.
-- **RTK / GPS** — fixkvalitet (Intet fix / Float / RTK fast) som Toolkittets dom ud fra robottens positioneringsflag og RTK-modtagerens egen friske måling (en note siger, hvilken der afgjorde det, når de er uenige), vandret præcision i meter, fulgte satellitter pr. bånd, signal-støj-forhold og alderen på korrektionsdata fra basen (lavere er friskere og bedre).
+- **RTK / GPS** — fixkvalitet (Intet fix / Float / RTK fast) som Toolkittets dom ud fra plæneklipperens positioneringsflag og RTK-modtagerens egen friske måling (en note siger, hvilken der afgjorde det, når de er uenige), vandret præcision i meter, fulgte satellitter pr. bånd, signal-støj-forhold og alderen på korrektionsdata fra basen (lavere er friskere og bedre).
 - **Netværk / mobilnet** — hvilken forbindelse plæneklipperen bruger, Wi-Fi-navn og -signal, LTE-signal, SIM-
   status.
-- **„Alt“** — hver eneste værdi plæneklipperen sender, råt. Nyttigt, når nogen beder dig tjekke
+- **Alt (alle afkodede felter)** — hver eneste værdi plæneklipperen sender, råt. Nyttigt, når nogen beder dig tjekke
   noget bestemt.
 
 Hold musen over **?** ved siden af en værdi for at få en forklaring i almindeligt sprog på, hvad den betyder.
@@ -111,10 +111,10 @@ En dateret historik over alt, der havde betydning:
   🟢 startet, 🟡 på pause, 🟣 genoptaget.
 - Hver **sikkerhedspause, automatisk genoptagelse og gentagelse** — med stedet og de aflæsninger, der
   udløste den.
-- Hver **fejl og advarsel, plæneklipperen melder, oversat til almindeligt sprog** — „Kniv-
-  overstrøm“, „Plæneklipper sidder fast“, „Svagt RTK-signal“ og så videre.
-- **Forbindelseshændelser** — tabte forbindelser, genforbindelser og kontokonflikt („en anden app
-  bruger denne konto“).
+- Hver **fejl og advarsel, plæneklipperen melder, oversat til almindeligt sprog** — „Overstrøm i kniv“,
+  „Plæneklipper sidder fast“, „Svagt RTK-signal“ og så videre.
+- **Forbindelseshændelser** — tabte forbindelser, genforbindelser og kontokonflikt („En anden app
+  bruger denne Lymow-kontos forbindelse“).
 - **Skift af RTK-basestation**, med de sidste 4 tegn af hvert serienummer og hvem der skiftede den.
 - *(v2.8.1)* **📤 Sendt til plæneklipperen** — hver kommando, Toolkittet sender, med det, der sendte den, så „ikke
   udløst af Toolkittet“ kan tjekkes mod listen. Hver ændring i, hvad plæneklipperen laver, registreres nu, i det øjeblik den sker
@@ -122,7 +122,7 @@ En dateret historik over alt, der havde betydning:
   tilskrives Toolkittet, en klipning, som plæneklipperens egen tidsplan startede, nævnes som sådan hver gang, og en start, plæneklipperen
   melder et øjeblik senere, får en opfølgende linje.
 - *(v2.8.1)* Linjer med **Lymows egne beskeder** (📲 „Klipningen er startet…“), **Advarsler og fejl gemt** og **Annuller
-  klipninger, Toolkittet ikke startede: til/fra**, og linjer med **😴 Forbindelse afbrudt / ⏰ Tilsluttet igen** med årsagen.
+  klipninger, Toolkittet ikke startede: til/fra**, og linjer med **😴 Forbindelsen til skyen afbrudt, indtil der er brug for den / ⏰ Tilsluttet skyen igen** med årsagen.
 
 Hver linje har sin **dato** såvel som sit klokkeslæt.
 
@@ -150,7 +150,7 @@ Til at spore LoRa-radio- eller GPS-navigationsproblemer.
   før viste loggen, hvor ofte *Toolkit* spurgte, snarere end hvor ofte *din plæneklipper*
   rapporterede, så en plæneklipper, der rapporterede hurtigt, så ud præcis som en, der rapporterede langsomt. **Den bruger
   mærkbart mere data, mens den er slået til — slå den fra, når du er færdig med at optage.**
-- Sortér den, filtrér efter GPS eller LoRa, **📋 kopiér** den, eller **eksportér til CSV eller TXT** — downloadet matcher
+- Sortér den, filtrér efter GNSS eller LoRa, **📋 kopiér** den, eller **eksportér til CSV eller TXT** — downloadet matcher
   den fane, du er på.
 - Hver række starter med **Plæneklipper** — hvilken maskine der lavede den, så logfiler fra flere maskiner forbliver
   identificerbare — efterfulgt af **Status**: hvad den plæneklipper lavede i det øjeblik (Klipper, På pause,
@@ -158,7 +158,7 @@ Til at spore LoRa-radio- eller GPS-navigationsproblemer.
   svagt fix, mens plæneklipperen står på ladestationen under tagudhænget, er normalt; de samme tal under
   **Klipning** er den fejl, du jagter. Begge kolonner er også med i CSV- og TXT-downloadene, med
   status skrevet ud i ord.
-- Derefter måletidspunktet og målingerne: fixkvalitet som robottens eget flag (**Fix-kv.**) og som Toolkittets dom (**Fix** — flaget hævet af en frisk måling fra RTK-modtageren, den værdi præcisionsovervågningen bedømmer) side om side, præcision, korrektionsalder, LoRa-gennemløb pr. kanal, basestatus og fejlrate, **satellitter i alt og antal pr. bånd (L1/L2/L5)**, **signal-støj-forhold pr. bånd**, **radiointerferens (CW)** og **modtagerforstærkning (PAG)** pr. kanal, samt position.
+- Derefter måletidspunktet og målingerne: fixkvalitet som plæneklipperens eget flag (**Fix-kv.**) og som Toolkittets dom (**Fix** — flaget hævet af en frisk måling fra RTK-modtageren, den værdi præcisionsovervågningen bedømmer) side om side, præcision, korrektionsalder, LoRa-gennemløb pr. kanal, basestatus og fejlrate, **satellitter i alt og antal pr. bånd (L1/L2/L5)**, **signal-støj-forhold pr. bånd**, **radiointerferens (CW)** og **modtagerforstærkning (PAG)** pr. kanal, samt position.
 - Logfiler, du optog **før v1.41.1**, viser også begge kolonner — status blev altid
   optaget, den blev bare ikke vist. Intet skal optages igen.
 

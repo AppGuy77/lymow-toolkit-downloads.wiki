@@ -1,4 +1,4 @@
-🌐 **🇬🇧 English** · [🇳🇱 Nederlands](Overview-Tab-nl) · [🇩🇪 Deutsch](Overview-Tab-de) · [🇫🇷 Français](Overview-Tab-fr) · [🇪🇸 Español](Overview-Tab-es) · [🇩🇰 Dansk](Overview-Tab-da) · [🇫🇮 Suomi](Overview-Tab-fi) · [🇸🇪 Svenska](Overview-Tab-sv) · [🇨🇿 Čeština](Overview-Tab-cs) · [🇸🇰 Slovenčina](Overview-Tab-sk) · [🇭🇺 Magyar](Overview-Tab-hu) · [🇪🇪 Eesti](Overview-Tab-et) · [🇱🇻 Latviešu](Overview-Tab-lv) · [🇱🇹 Lietuvių](Overview-Tab-lt) · [🇮🇹 Italiano](Overview-Tab-it) · [🇵🇹 Português](Overview-Tab-pt)
+🌐 **🇬🇧 English** · [🇳🇱 Nederlands](Overview-Tab-nl) · [🇩🇪 Deutsch](Overview-Tab-de) · [🇫🇷 Français](Overview-Tab-fr) · [🇪🇸 Español](Overview-Tab-es) · [🇩🇰 Dansk](Overview-Tab-da) · [🇫🇮 Suomi](Overview-Tab-fi) · [🇸🇪 Svenska](Overview-Tab-sv) · [🇨🇿 Čeština](Overview-Tab-cs) · [🇸🇰 Slovenčina](Overview-Tab-sk) · [🇭🇺 Magyar](Overview-Tab-hu) · [🇪🇪 Eesti](Overview-Tab-et) · [🇱🇻 Latviešu](Overview-Tab-lv) · [🇱🇹 Lietuvių](Overview-Tab-lt) · [🇮🇹 Italiano](Overview-Tab-it) · [🇵🇹 Português](Overview-Tab-pt) · [🇨🇳 简体中文](Overview-Tab-zh) · [🇵🇱 Polski](Overview-Tab-pl) · [🇭🇷 Hrvatski](Overview-Tab-hr) · [🇸🇮 Slovenščina](Overview-Tab-sl) · [🇳🇴 Norsk bokmål](Overview-Tab-nb) · [🇲🇾 Bahasa Melayu](Overview-Tab-ms) · [🇮🇳 தமிழ்](Overview-Tab-ta)
 
 # 📊 Overview Tab
 
@@ -23,7 +23,7 @@ arrange it. Every page load starts locked, so nothing moves by mistake, and leav
 - Drag the **edge between two columns** to set their widths, and a section's **bottom edge** to set its height
   (double-click that edge to undo).
 - **The status bar's items** *(v2.9.2)*: while unlocked, the map's status bar shows every item as a chip — tap one to
-  show (✓) or hide (+) it: RTK, Battery, WiFi, 4G, Status, Mowing progress, Position, Last finished mow. The Remote
+  show (✓) or hide (+) it: GPS / RTK, Battery, WiFi, 4G, Status, Mowing progress, Position, Last finished mow. The Remote
   keeps its own choice for its camera views; a phone and a computer each keep theirs.
 - The layout is saved on the Toolkit, so every browser shows the same page. A phone shows one column, in the same
   order; turned sideways it uses its width.
@@ -43,7 +43,7 @@ A compact bar across the top, which also overlays the fullscreen camera and the 
   disagree, the pin's hover says which one decided.
 - **Battery** gauge and percentage.
 - **Status** word — Mowing, Paused, Returning to dock, Charging, Error, and so on.
-- **Wi-Fi** and **4G** icons — which link the mower is actually using.
+- **WiFi** and **4G** icons — which link the mower is actually using.
 
 - **Progress %** of the current mow.
 - **📡 link rate** — live bits-per-second on the RTK radio link.
@@ -84,7 +84,7 @@ Your real RTK zones, drawn over satellite or street imagery.
 - **Satellite** and **Street map** toggle independently. Turn **both off** to hide the
   background entirely and show just your zones — fully offline, and much cleaner on a slow
   connection. The same choice applies to the mini-map in the camera views.
-- **🔓 Lock / align imagery** — satellite photos are usually a few feet out of place. Unlock,
+- **🔓 Unlock imagery** / **🔒 Lock imagery** — satellite photos are usually a few feet out of place. Unlock,
   **drag the photo** until it lines up with your real zones, then lock it again. **Your zones
   never move — only the background image does**. The alignment is **one setting per location and
   imagery provider**: every mower in that yard, every browser, the camera mini-maps and the phone link use
@@ -96,7 +96,7 @@ Your real RTK zones, drawn over satellite or street imagery.
   wide) and stay correctly sized as you zoom. The mower glides smoothly between GPS updates
   instead of jumping.
 - **📷 Camera icon** (upper right) opens the live view without leaving the map. The camera is no
-  longer view-only: **Resume / Pause**, **Dock** (which becomes **⚠ Clear Fault** on a fault) and
+  longer view-only: **Start mow / Pause / Resume**, **Dock** (which becomes **⚠ Clear Fault** on a fault) and
   **Cancel Task** sit right on the picture, so you can act on what you see — clear a fault, dock,
   cancel — without closing the camera. A banner tells you if the mower has stopped on a fault. A
   **Keep camera on** switch (in the pop-up and its fullscreen) keeps the live view running when you
@@ -106,7 +106,7 @@ Your real RTK zones, drawn over satellite or street imagery.
   on it — for when you've panned off looking at the whole property, or you're zoomed into a zone
   and can't find the machine. In Fleet Mode, with several mowers on the one map, it opens a picker
   so you choose which mower to center on; a mower that hasn't reported a live position yet is shown
-  but greyed out. It only moves the map: the mower isn't touched, and your overlays and
+  but grayed out. It only moves the map: the mower isn't touched, and your overlays and
   imagery alignment stay as they were. It zooms **in** only, so tapping it while you're already
   close re-centers without yanking you back out, and it doesn't keep following afterward.
 
@@ -137,7 +137,7 @@ A row of toggles controls what's painted on top. Each one remembers whether you 
 | **Mowed** | The area actually cut, as the mower itself reports it — missed patches included |
 | **🛰 Precision heat** | How good the GPS/RTK fix is across your property |
 | **📡 Link heat** | How healthy the RTK base ↔ mower radio link is at each spot |
-| **🌱 Freshness** | Each zone colored by how long since it was last fully mowed |
+| **Freshness** | Each zone colored by how long since it was last fully mowed |
 | **📍 Plot on Error** | Drops a marker where a mower hit a fault code you chose — across the whole fleet |
 
 **Precision heat** and **Link heat** get their own page:
@@ -181,7 +181,7 @@ This is the one that shows you **missed strips and overlap**.
 **Mows started from the official Lymow app.** When a mow is started from the official app — or by a
 schedule set inside it — the mower never tells the Toolkit which zones that mow will cover; it only
 reports zones as it finishes them. Mows started from the Toolkit are unaffected. In practice: if an
-app-started mow is cancelled part-way, the Toolkit cannot tell which zone that partial paint belongs
+app-started mow is canceled part-way, the Toolkit cannot tell which zone that partial paint belongs
 to, so it is cleared when the next mow starts rather than kept. Zones that finish are recorded
 correctly either way.
 
@@ -191,7 +191,7 @@ The **📍 Plot on Error** toggle drops a colored, tappable **marker on the map 
 hit a fault** — so you can walk straight to the trouble spot on your lawn instead of guessing where an
 error happened.
 
-- Open its **⚙️** and pick the **error or warning codes** you care about (for example *E44 — Bumper
+- Open its **⚙️** and pick the **error or warning codes** you care about (for example *E#44 — Bumper
   jammed*). The list is the same fault catalog the mower reports, so it never drifts. Press **＋** to add
   a code, **✕** to remove one, then **Save**.
 - The codes and the marker color are **global — they apply to every mower**. This is Fleet Mode: each
@@ -231,7 +231,7 @@ Tap zones on the map to select them.
   the **mower** has it enabled, which is the same rule the official app uses. If the mower
   genuinely can't get somewhere, *it* reports "Zone not reachable" — that call belongs to the
   Lymow firmware, not the toolkit.
-- **Rename a zone — no Bluetooth needed.** Select one zone and press **Rename…**. The new name
+- **Rename a zone — no Bluetooth needed.** Select one zone and press **Rename zone**. The new name
   goes to the mower over the cloud (the same channel the official app uses), and the toolkit
   **reads the map back** to confirm it applied before saying done. Handy for naming a freshly
   merged zone. The rename shows in the official app too.
@@ -242,12 +242,12 @@ More: **[Maps, Zones and Backups](Maps-Zones-and-Backups)**.
 
 Three big buttons pinned to the bottom of the screen, so they stay put while you scroll:
 
-- **Mow / Pause / Resume** — one button that follows the mower's state. If a mow **broke off
+- **Start mow / Pause / Resume** — one button that follows the mower's state. If a mow **broke off
   part-way** — it went back to charge, or its own return-on-error took it home — this reads
   **Resume**, not Start mow, because the task is not finished. (Start mow there would begin a
   brand-new mow and throw away the rest of the cut.) While the mower is **driving to the dock**
   the only choice is **Pause**.
-- **🏠 Dock** — sends it home, offering *recharge & resume* or *dock & cancel*. It
+- **🏠 Dock** — sends it home, offering *Dock — recharge & resume* or *Dock & cancel — go home, abandon*. It
   automatically becomes **⚠ Clear Fault** when the mower has an error, so you can clear it
   from the same spot.
 - **Cancel Task** — stops the mow where it is, without docking. It stays available for an
@@ -317,7 +317,7 @@ its **own cut height**, so you bring the grass down gradually instead of scalpin
 - Turn on **⧉ Multi-pass (catch-up)** under the map controls.
 - Drag **Number of passes** (1–9) — that many cut-height bars appear, one per pass.
 - Optionally tick **Cut each pass at a different angle** for a cleaner cross-hatched finish.
-- **Perimeter (edge)** controls when the edge gets mowed: **Every pass** (default),
+- **Perimeter (edge)** controls when the edge gets mowed: **Every pass (recommended)** (default),
   **First pass only**, or **Last pass only**.
 - Each pass can also carry its own **path spacing**, **mowing speed**, **blade speed** and
   **pattern** — not just height. Every pass is set up on the mower and confirmed before it starts

@@ -1,4 +1,4 @@
-🌐 **🇬🇧 English** · [🇳🇱 Nederlands](Install-macOS-nl) · [🇩🇪 Deutsch](Install-macOS-de) · [🇫🇷 Français](Install-macOS-fr) · [🇪🇸 Español](Install-macOS-es) · [🇩🇰 Dansk](Install-macOS-da) · [🇫🇮 Suomi](Install-macOS-fi) · [🇸🇪 Svenska](Install-macOS-sv) · [🇨🇿 Čeština](Install-macOS-cs) · [🇸🇰 Slovenčina](Install-macOS-sk) · [🇭🇺 Magyar](Install-macOS-hu) · [🇪🇪 Eesti](Install-macOS-et) · [🇱🇻 Latviešu](Install-macOS-lv) · [🇱🇹 Lietuvių](Install-macOS-lt) · [🇮🇹 Italiano](Install-macOS-it) · [🇵🇹 Português](Install-macOS-pt)
+🌐 **🇬🇧 English** · [🇳🇱 Nederlands](Install-macOS-nl) · [🇩🇪 Deutsch](Install-macOS-de) · [🇫🇷 Français](Install-macOS-fr) · [🇪🇸 Español](Install-macOS-es) · [🇩🇰 Dansk](Install-macOS-da) · [🇫🇮 Suomi](Install-macOS-fi) · [🇸🇪 Svenska](Install-macOS-sv) · [🇨🇿 Čeština](Install-macOS-cs) · [🇸🇰 Slovenčina](Install-macOS-sk) · [🇭🇺 Magyar](Install-macOS-hu) · [🇪🇪 Eesti](Install-macOS-et) · [🇱🇻 Latviešu](Install-macOS-lv) · [🇱🇹 Lietuvių](Install-macOS-lt) · [🇮🇹 Italiano](Install-macOS-it) · [🇵🇹 Português](Install-macOS-pt) · [🇨🇳 简体中文](Install-macOS-zh) · [🇵🇱 Polski](Install-macOS-pl) · [🇭🇷 Hrvatski](Install-macOS-hr) · [🇸🇮 Slovenščina](Install-macOS-sl) · [🇳🇴 Norsk bokmål](Install-macOS-nb) · [🇲🇾 Bahasa Melayu](Install-macOS-ms) · [🇮🇳 தமிழ்](Install-macOS-ta)
 
 # Install on macOS
 
@@ -62,7 +62,7 @@ the service first if it is stopped. Then follow
 
 From your **iPhone/iPad** on the same Wi-Fi, use the `http://<your-Mac's-IP>:8787` link that
 `install.sh` printed, then use the in-app QR → **Add to Home Screen** to keep it as an app
-button. (Find the IP under  → System Settings → Wi-Fi → Details.) If macOS asks to allow
+button. (Find the IP under Apple menu → System Settings → Wi-Fi → Details.) If macOS asks to allow
 incoming connections, click **Allow**.
 
 ## Stopping it
@@ -134,7 +134,7 @@ Prefer a container? Use the **[Docker](Install-Docker)** download instead.
 ## Updating
 
 From v1.44.0 the Toolkit tells you when a new version is out and can install it for you —
-**Settings → Updates**, or the ⚠️ in the header. To update by hand instead, download the newer
+the **Updates** tab, or the ⚠️ in the header. To update by hand instead, download the newer
 `lymow-mac` release and run `sudo bash install.sh` again; it reuses your login and backups.
 See **[Updating](Updating)**.
 

@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Uninstalling) · [🇳🇱 Nederlands](Uninstalling-nl) · [🇩🇪 Deutsch](Uninstalling-de) · [🇫🇷 Français](Uninstalling-fr) · [🇪🇸 Español](Uninstalling-es) · [🇩🇰 Dansk](Uninstalling-da) · [🇫🇮 Suomi](Uninstalling-fi) · [🇸🇪 Svenska](Uninstalling-sv) · [🇨🇿 Čeština](Uninstalling-cs) · [🇸🇰 Slovenčina](Uninstalling-sk) · **🇭🇺 Magyar** · [🇪🇪 Eesti](Uninstalling-et) · [🇱🇻 Latviešu](Uninstalling-lv) · [🇱🇹 Lietuvių](Uninstalling-lt) · [🇮🇹 Italiano](Uninstalling-it) · [🇵🇹 Português](Uninstalling-pt)
+🌐 [🇬🇧 English](Uninstalling) · [🇳🇱 Nederlands](Uninstalling-nl) · [🇩🇪 Deutsch](Uninstalling-de) · [🇫🇷 Français](Uninstalling-fr) · [🇪🇸 Español](Uninstalling-es) · [🇩🇰 Dansk](Uninstalling-da) · [🇫🇮 Suomi](Uninstalling-fi) · [🇸🇪 Svenska](Uninstalling-sv) · [🇨🇿 Čeština](Uninstalling-cs) · [🇸🇰 Slovenčina](Uninstalling-sk) · **🇭🇺 Magyar** · [🇪🇪 Eesti](Uninstalling-et) · [🇱🇻 Latviešu](Uninstalling-lv) · [🇱🇹 Lietuvių](Uninstalling-lt) · [🇮🇹 Italiano](Uninstalling-it) · [🇵🇹 Português](Uninstalling-pt) · [🇨🇳 简体中文](Uninstalling-zh) · [🇵🇱 Polski](Uninstalling-pl) · [🇭🇷 Hrvatski](Uninstalling-hr) · [🇸🇮 Slovenščina](Uninstalling-sl) · [🇳🇴 Norsk bokmål](Uninstalling-nb) · [🇲🇾 Bahasa Melayu](Uninstalling-ms) · [🇮🇳 தமிழ்](Uninstalling-ta)
 
 # Eltávolítás
 
@@ -88,6 +88,6 @@ távolítsa el a `https://github.com/AppGuy77/lymow-toolkit-downloads` címet.
 ## Előzetes biztonsági mentés
 
 Ha bármi esély van rá, hogy visszatér, az érdemes megmenteni a **térképmentéseket**. A
-**[Beállítások](Settings-Tab-hu)** → Térképek részben az **Aktuális térkép mentése** gombbal mentsen minden térképről egy felhő-visszaállítási pontot,
+**[Beállítások](Settings-Tab-hu)** → Térképek részben a **Csatlakoztatott fűnyíró mentése** gombbal mentsen minden térképről egy felhő-visszaállítási pontot,
 mielőtt bármit törölne — ezek a fiókján maradnak és később visszaállíthatók,
 akár egy új telepítésbe is. Lásd: **[Térképek, zónák és mentések](Maps-Zones-and-Backups-hu)**.

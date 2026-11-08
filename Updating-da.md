@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Updating) · [🇳🇱 Nederlands](Updating-nl) · [🇩🇪 Deutsch](Updating-de) · [🇫🇷 Français](Updating-fr) · [🇪🇸 Español](Updating-es) · **🇩🇰 Dansk** · [🇫🇮 Suomi](Updating-fi) · [🇸🇪 Svenska](Updating-sv) · [🇨🇿 Čeština](Updating-cs) · [🇸🇰 Slovenčina](Updating-sk) · [🇭🇺 Magyar](Updating-hu) · [🇪🇪 Eesti](Updating-et) · [🇱🇻 Latviešu](Updating-lv) · [🇱🇹 Lietuvių](Updating-lt) · [🇮🇹 Italiano](Updating-it) · [🇵🇹 Português](Updating-pt)
+🌐 [🇬🇧 English](Updating) · [🇳🇱 Nederlands](Updating-nl) · [🇩🇪 Deutsch](Updating-de) · [🇫🇷 Français](Updating-fr) · [🇪🇸 Español](Updating-es) · **🇩🇰 Dansk** · [🇫🇮 Suomi](Updating-fi) · [🇸🇪 Svenska](Updating-sv) · [🇨🇿 Čeština](Updating-cs) · [🇸🇰 Slovenčina](Updating-sk) · [🇭🇺 Magyar](Updating-hu) · [🇪🇪 Eesti](Updating-et) · [🇱🇻 Latviešu](Updating-lv) · [🇱🇹 Lietuvių](Updating-lt) · [🇮🇹 Italiano](Updating-it) · [🇵🇹 Português](Updating-pt) · [🇨🇳 简体中文](Updating-zh) · [🇵🇱 Polski](Updating-pl) · [🇭🇷 Hrvatski](Updating-hr) · [🇸🇮 Slovenščina](Updating-sl) · [🇳🇴 Norsk bokmål](Updating-nb) · [🇲🇾 Bahasa Melayu](Updating-ms) · [🇮🇳 தமிழ்](Updating-ta)
 
 # Opdatering
 
@@ -18,7 +18,7 @@ Dine data bevares uanset hvad.
 
 ## Opdateringsbeskeden
 
-En blinkende **⚠️** vises ved siden af **📖** i toppen, når en ny version er tilgængelig. Klik på den for at se, hvad der er ændret, og derefter **Opdater nu** (Windows, macOS, Linux).
+En blinkende **⚠️** vises i toppen efter **☕ Donér**, når en ny version er tilgængelig. Klik på den for at se, hvad der er ændret, og derefter **Opdater nu** (Windows, macOS, Linux).
 
 Den vises også, når plæneklipperen er offline, eller når ingen plæneklipper er tilsluttet *(v2.8.4)*: Toolkittet kigger efter,
 når siden åbnes, når forbindelsen genoprettes, og når du vender tilbage til siden (højst én gang i timen), ud over den
@@ -39,8 +39,8 @@ Fra **v2.7.1** er Opdateringer **sin egen fane**, ved siden af Oversigt, Fjernst
 
 | Indstilling | Hvad den gør |
 |---|---|
-| **Søg efter opdateringer** | Kig med det samme i stedet for at vente på det næste planlagte tjek |
-| **Hvor ofte** | Timer, dage, ugentligt, månedligt — eller aldrig |
+| **Søg efter opdateringer** (rullemenu) | Hvor ofte der skal kigges: hver 4. eller 12. time, dagligt, ugentligt, månedligt — eller aldrig |
+| **Søg efter opdateringer** (knap) | Kig med det samme i stedet for at vente på det næste planlagte tjek |
 | **Installer opdateringer automatisk** | Installerer på et tidspunkt, du vælger. **v2.8.1 slår det til én gang for alle installationer**, med en meddelelse — slår du det fra her, forbliver det slået fra |
 | **Installer kl.** | Tidspunktet på dagen for automatiske installationer — vælg et, hvor plæneklipperen normalt står i ladestationen |
 | **Tilbagerulningsversion** | Gå tilbage til en tidligere version |
@@ -63,7 +63,7 @@ At gå baglæns er mere risikabelt end at gå fremad: en nyere version kan læse
 
 Brug **Opdater nu**, eller hent den nyere **`.msi`** og kør den. Den installerer direkte oven på den gamle — en hvilken som helst version over en hvilken som helst anden — og rydder op efter sig selv. Tjenesten genstarter af sig selv, og dit ikon i proceslinjen kommer tilbage.
 
-Kommer du fra en gammel **`.exe`**-installation? Afinstaller den først under Indstillinger → Apps, og installer derefter `.msi`-filen.
+Kommer du fra en gammel **`.exe`**-installation? Brug **Opdater nu**, eller kør `.msi`-filen — den overtager den samme tjeneste og installationsmappe og fjerner den gamle `.exe`-post fra Tilføj/fjern programmer. Du behøver ikke afinstallere først.
 
 **Diskplads.** Til og med v1.46.1 beholdt alle maskiner, der nogensinde havde opdateret, det installationsprogram, de sidst brugte — cirka **143 MB**, plus installationsloggen — og intet fjernede det nogensinde. Fra v1.46.2 slettes begge dele, når opdateringen er på plads, og alt, der allerede ligger tilbage på din maskine, ryddes op ved næste start. En mislykket opdatering beholder sit installationsprogram og sin log i en uge, så fejlen stadig kan diagnosticeres. Størrelsen, der vises under **Tilføj eller fjern programmer**, er nu også korrekt; den blev tidligere rapporteret et godt stykke over det, der faktisk er installeret.
 
@@ -118,12 +118,12 @@ services:
 
 Derefter `docker compose pull && docker compose up -d`. Fra da af er opdateringer bare en download. Din `./data`-mappe — login, indstillinger, sikkerhedskopier af kortet — røres ikke.
 
-**Vil du opdatere automatisk**, så kør [Watchtower](https://containrrr.dev/watchtower/) ved siden af:
+**Vil du opdatere automatisk**, så kør [Watchtower](https://hub.docker.com/r/nickfedor/watchtower) (den vedligeholdte fork, som fanen Opdateringer bruger) ved siden af:
 
 ```bash
 docker run -d --name watchtower --restart unless-stopped \
   -v /var/run/docker.sock:/var/run/docker.sock \
-  containrrr/watchtower --cleanup lymow-toolkit
+  nickfedor/watchtower --cleanup lymow-toolkit
 ```
 
 Din `./data`-mappe rører intet af dette.

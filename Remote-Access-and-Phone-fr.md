@@ -1,33 +1,33 @@
-🌐 [🇬🇧 English](Remote-Access-and-Phone) · [🇳🇱 Nederlands](Remote-Access-and-Phone-nl) · [🇩🇪 Deutsch](Remote-Access-and-Phone-de) · **🇫🇷 Français** · [🇪🇸 Español](Remote-Access-and-Phone-es) · [🇩🇰 Dansk](Remote-Access-and-Phone-da) · [🇫🇮 Suomi](Remote-Access-and-Phone-fi) · [🇸🇪 Svenska](Remote-Access-and-Phone-sv) · [🇨🇿 Čeština](Remote-Access-and-Phone-cs) · [🇸🇰 Slovenčina](Remote-Access-and-Phone-sk) · [🇭🇺 Magyar](Remote-Access-and-Phone-hu) · [🇪🇪 Eesti](Remote-Access-and-Phone-et) · [🇱🇻 Latviešu](Remote-Access-and-Phone-lv) · [🇱🇹 Lietuvių](Remote-Access-and-Phone-lt) · [🇮🇹 Italiano](Remote-Access-and-Phone-it) · [🇵🇹 Português](Remote-Access-and-Phone-pt)
+🌐 [🇬🇧 English](Remote-Access-and-Phone) · [🇳🇱 Nederlands](Remote-Access-and-Phone-nl) · [🇩🇪 Deutsch](Remote-Access-and-Phone-de) · **🇫🇷 Français** · [🇪🇸 Español](Remote-Access-and-Phone-es) · [🇩🇰 Dansk](Remote-Access-and-Phone-da) · [🇫🇮 Suomi](Remote-Access-and-Phone-fi) · [🇸🇪 Svenska](Remote-Access-and-Phone-sv) · [🇨🇿 Čeština](Remote-Access-and-Phone-cs) · [🇸🇰 Slovenčina](Remote-Access-and-Phone-sk) · [🇭🇺 Magyar](Remote-Access-and-Phone-hu) · [🇪🇪 Eesti](Remote-Access-and-Phone-et) · [🇱🇻 Latviešu](Remote-Access-and-Phone-lv) · [🇱🇹 Lietuvių](Remote-Access-and-Phone-lt) · [🇮🇹 Italiano](Remote-Access-and-Phone-it) · [🇵🇹 Português](Remote-Access-and-Phone-pt) · [🇨🇳 简体中文](Remote-Access-and-Phone-zh) · [🇵🇱 Polski](Remote-Access-and-Phone-pl) · [🇭🇷 Hrvatski](Remote-Access-and-Phone-hr) · [🇸🇮 Slovenščina](Remote-Access-and-Phone-sl) · [🇳🇴 Norsk bokmål](Remote-Access-and-Phone-nb) · [🇲🇾 Bahasa Melayu](Remote-Access-and-Phone-ms) · [🇮🇳 தமிழ்](Remote-Access-and-Phone-ta)
 
 # Accès à distance et votre téléphone
 
 Deux choses différentes, souvent confondues :
 
-1. **Sur votre propre Wi-Fi** — accédez au Toolkit à l'adresse `http://<IP-de-cet-ordinateur>:8787`. Cela fonctionne
+1. **Sur votre propre WiFi** — accédez au Toolkit à l'adresse `http://<IP-de-cet-ordinateur>:8787`. Cela fonctionne
    d'emblée, rien ne sort de votre réseau.
 2. **Loin de chez vous** — un lien sécurisé gratuit qui fonctionne de n'importe où, **sans compte à
    créer, sans configuration du routeur et sans redirection de port**.
 
-## Sur votre Wi-Fi domestique
+## Sur votre WiFi domestique
 
 Trouvez l'adresse de l'ordinateur qui exécute le Toolkit :
 
 | OS | Comment |
 |---|---|
 | Windows | `ipconfig` dans PowerShell → **Adresse IPv4** |
-| macOS |  → Réglages Système → Wi-Fi → Détails |
+| macOS | menu Pomme → Réglages Système → Wi-Fi → Détails |
 | Linux | `hostname -I` ou `ip addr` |
 | Home Assistant | l'IP de votre machine Home Assistant |
 
-Puis sur votre téléphone (même Wi-Fi) : `http://<cette-IP>:8787`.
+Puis sur votre téléphone (même WiFi) : `http://<cette-IP>:8787`.
 
 Si la connexion échoue, c'est presque toujours le **pare-feu** de l'hôte — voir
 **[Dépannage](Troubleshooting-fr)**.
 
 ## Loin de chez vous — le lien permanent
 
-Dans **[Réglages](Settings-Tab-fr)** → téléphone et accès à distance, le Toolkit vous donne un lien qui
+Dans **[Réglages](Settings-Tab-fr)** → Accès téléphone et notifications, le Toolkit vous donne un lien qui
 fonctionne de n'importe où via internet.
 
 - **Permanent.** L'adresse **reste la même** après un redémarrage de la tondeuse ou du Toolkit. (Dans
@@ -84,7 +84,7 @@ internet et une machine équipée de lames.
   pas le lien à distance. Si un VPN vers votre réseau domestique vous convient, c'est
   l'option la plus sûre de toutes.
 - **Désactivez-le quand vous n'en avez pas besoin.** Utilisez l'interrupteur **Accès à distance** à côté du bouton
-  QR (voir [ci-dessus](#turning-away-from-home-access-off)) — désactivé, il coupe complètement le tunnel,
+  QR (voir [ci-dessus](#désactiver-laccès-à-distance)) — désactivé, il coupe complètement le tunnel,
   et un VPN vous permet toujours d'entrer.
 - **Les mots de passe erronés sont limités.** Cinq connexions échouées bloquent cet appareil pendant 15
   minutes. C'est par appareil, donc quelqu'un qui tâtonne sur votre lien à distance ne peut pas *vous* bloquer.
@@ -136,7 +136,7 @@ tableau de bord ou non. L'accès à distance sert uniquement à ce que *vous* pu
 Il apparaît une fois que vous êtes connecté à votre compte Lymow, et seulement après que le Toolkit a
 vérifié que le lien se connecte. Laissez-lui un instant après le démarrage.
 
-Si l'écran du téléphone n'affiche toujours que votre **adresse Wi-Fi domestique** (`http://192.168.x.x:8787`),
+Si l'écran du téléphone n'affiche toujours que votre **adresse WiFi domestique** (`http://192.168.x.x:8787`),
 lisez ce qui est écrit en dessous — depuis la **v1.46.3**, il vous indique si l'assistant d'accès à distance est
 encore en cours de téléchargement ou pourquoi l'accès à distance ne peut pas démarrer.
 

@@ -1,4 +1,4 @@
-🌐 **🇬🇧 English** · [🇳🇱 Nederlands](Install-Windows-nl) · [🇩🇪 Deutsch](Install-Windows-de) · [🇫🇷 Français](Install-Windows-fr) · [🇪🇸 Español](Install-Windows-es) · [🇩🇰 Dansk](Install-Windows-da) · [🇫🇮 Suomi](Install-Windows-fi) · [🇸🇪 Svenska](Install-Windows-sv) · [🇨🇿 Čeština](Install-Windows-cs) · [🇸🇰 Slovenčina](Install-Windows-sk) · [🇭🇺 Magyar](Install-Windows-hu) · [🇪🇪 Eesti](Install-Windows-et) · [🇱🇻 Latviešu](Install-Windows-lv) · [🇱🇹 Lietuvių](Install-Windows-lt) · [🇮🇹 Italiano](Install-Windows-it) · [🇵🇹 Português](Install-Windows-pt)
+🌐 **🇬🇧 English** · [🇳🇱 Nederlands](Install-Windows-nl) · [🇩🇪 Deutsch](Install-Windows-de) · [🇫🇷 Français](Install-Windows-fr) · [🇪🇸 Español](Install-Windows-es) · [🇩🇰 Dansk](Install-Windows-da) · [🇫🇮 Suomi](Install-Windows-fi) · [🇸🇪 Svenska](Install-Windows-sv) · [🇨🇿 Čeština](Install-Windows-cs) · [🇸🇰 Slovenčina](Install-Windows-sk) · [🇭🇺 Magyar](Install-Windows-hu) · [🇪🇪 Eesti](Install-Windows-et) · [🇱🇻 Latviešu](Install-Windows-lv) · [🇱🇹 Lietuvių](Install-Windows-lt) · [🇮🇹 Italiano](Install-Windows-it) · [🇵🇹 Português](Install-Windows-pt) · [🇨🇳 简体中文](Install-Windows-zh) · [🇵🇱 Polski](Install-Windows-pl) · [🇭🇷 Hrvatski](Install-Windows-hr) · [🇸🇮 Slovenščina](Install-Windows-sl) · [🇳🇴 Norsk bokmål](Install-Windows-nb) · [🇲🇾 Bahasa Melayu](Install-Windows-ms) · [🇮🇳 தமிழ்](Install-Windows-ta)
 
 # Install on Windows
 
@@ -10,18 +10,11 @@ always-on background service.
 From the **[latest release](https://github.com/AppGuy77/lymow-toolkit-downloads/releases/latest)**,
 grab:
 
-### ✅ `LymowToolkitSetup-vX.Y.Z.msi` — use this one
+### ✅ `LymowToolkitSetup-vX.Y.Z.msi`
 
-The `.msi` is the recommended installer. Windows Defender leaves it alone.
-
-### `LymowToolkitSetup-vX.Y.Z.exe` — alternative
-
-Same program, different installer format. It is **unsigned**, so Windows Defender may show a
-virus warning (often `Trojan:Script/Wacatac.H!ml`). **That is a false positive.** It is a
-known machine-learning quirk that hits unsigned installers of this type across the whole
-industry — it is not specific to this program and nothing in it is malicious. The only real
-cure is a paid code-signing certificate. The `.msi` avoids the warning entirely, which is
-exactly why it's the default. If you don't have a reason to prefer the `.exe`, use the `.msi`.
+The `.msi` is the Windows installer — the only one published. Windows Defender leaves it alone.
+The older `.exe` installer is no longer released; an existing `.exe` install moves to the `.msi` on its
+own (see **Updating** below).
 
 ## 2. Install
 
@@ -37,7 +30,7 @@ Here's what it actually does:
 | Service log | `C:\ProgramData\Lymow\logs\service.log` |
 | Windows service | **`LymowToolkit`** — starts automatically at boot |
 | Firewall | Inbound rules for **TCP 8787-8789 and 8792-8799** (the dashboard: 8787, or the next free port) and **UDP + TCP 18788-18799** (the WiFi camera picture for browsers on other PCs of your network), so phones and other PCs on your Wi-Fi can reach it *(v2.9)* |
-| Shortcuts | Desktop + Start Menu: **Lymow Toolkit** (opens the dashboard), **Lymow Tray** |
+| Shortcuts | Desktop: **Lymow Toolkit** (opens the dashboard). Start Menu: **Lymow Toolkit** and **Lymow Toolkit — Read Me**. Startup folder: **Lymow Tray**, so the tray starts when you sign in to Windows |
 
 It bundles its own Python, `go2rtc` (the live camera), and `cloudflared` — you don't install anything else.
 
@@ -57,7 +50,7 @@ See **[Remote Access and Your Phone](Remote-Access-and-Phone)**.
 
 ## The tray icon
 
-**Lymow Tray** is a small system-tray manager — it starts with Windows and lets you start,
+**Lymow Tray** is a small system-tray manager — it starts when you sign in to Windows and lets you start,
 stop, and restart the service, and open the dashboard, without touching the Services console.
 It's just a control panel: **the toolkit keeps running whether or not the tray is open**,
 because the actual work is done by the `LymowToolkit` service.
@@ -88,8 +81,9 @@ Download the newer `.msi` and run it — install straight over the top, any vers
 other. Your login, maps, and settings in `C:\ProgramData\Lymow` are kept. See
 **[Updating](Updating)**.
 
-> **Coming from an old `.exe` build?** Uninstall the old `.exe` install first from
-> Add/Remove Programs, then install the `.msi`.
+> **Coming from an old `.exe` build?** Just run the `.msi` (or press **Update Now**, which downloads it). It
+> takes over the same `LymowToolkit` service and install folder and removes the old `.exe` entry from
+> Add/Remove Programs; your data is kept. No need to uninstall first.
 
 ## Uninstalling
 
@@ -102,4 +96,3 @@ including how to delete your saved data, which the uninstaller intentionally lea
   `Get-Service LymowToolkit`, and see **[Troubleshooting](Troubleshooting)**.
 - **Works on this PC but not from your phone** → firewall or wrong IP address.
   **[Troubleshooting](Troubleshooting)** walks through both.
-- **Defender flagged the `.exe`** → see the note in step 1; use the `.msi`.

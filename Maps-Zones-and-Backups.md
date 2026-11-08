@@ -1,4 +1,4 @@
-🌐 **🇬🇧 English** · [🇳🇱 Nederlands](Maps-Zones-and-Backups-nl) · [🇩🇪 Deutsch](Maps-Zones-and-Backups-de) · [🇫🇷 Français](Maps-Zones-and-Backups-fr) · [🇪🇸 Español](Maps-Zones-and-Backups-es) · [🇩🇰 Dansk](Maps-Zones-and-Backups-da) · [🇫🇮 Suomi](Maps-Zones-and-Backups-fi) · [🇸🇪 Svenska](Maps-Zones-and-Backups-sv) · [🇨🇿 Čeština](Maps-Zones-and-Backups-cs) · [🇸🇰 Slovenčina](Maps-Zones-and-Backups-sk) · [🇭🇺 Magyar](Maps-Zones-and-Backups-hu) · [🇪🇪 Eesti](Maps-Zones-and-Backups-et) · [🇱🇻 Latviešu](Maps-Zones-and-Backups-lv) · [🇱🇹 Lietuvių](Maps-Zones-and-Backups-lt) · [🇮🇹 Italiano](Maps-Zones-and-Backups-it) · [🇵🇹 Português](Maps-Zones-and-Backups-pt)
+🌐 **🇬🇧 English** · [🇳🇱 Nederlands](Maps-Zones-and-Backups-nl) · [🇩🇪 Deutsch](Maps-Zones-and-Backups-de) · [🇫🇷 Français](Maps-Zones-and-Backups-fr) · [🇪🇸 Español](Maps-Zones-and-Backups-es) · [🇩🇰 Dansk](Maps-Zones-and-Backups-da) · [🇫🇮 Suomi](Maps-Zones-and-Backups-fi) · [🇸🇪 Svenska](Maps-Zones-and-Backups-sv) · [🇨🇿 Čeština](Maps-Zones-and-Backups-cs) · [🇸🇰 Slovenčina](Maps-Zones-and-Backups-sk) · [🇭🇺 Magyar](Maps-Zones-and-Backups-hu) · [🇪🇪 Eesti](Maps-Zones-and-Backups-et) · [🇱🇻 Latviešu](Maps-Zones-and-Backups-lv) · [🇱🇹 Lietuvių](Maps-Zones-and-Backups-lt) · [🇮🇹 Italiano](Maps-Zones-and-Backups-it) · [🇵🇹 Português](Maps-Zones-and-Backups-pt) · [🇨🇳 简体中文](Maps-Zones-and-Backups-zh) · [🇵🇱 Polski](Maps-Zones-and-Backups-pl) · [🇭🇷 Hrvatski](Maps-Zones-and-Backups-hr) · [🇸🇮 Slovenščina](Maps-Zones-and-Backups-sl) · [🇳🇴 Norsk bokmål](Maps-Zones-and-Backups-nb) · [🇲🇾 Bahasa Melayu](Maps-Zones-and-Backups-ms) · [🇮🇳 தமிழ்](Maps-Zones-and-Backups-ta)
 
 # Maps, Zones and Backups
 
@@ -6,14 +6,14 @@ Your map — zones, channels, no-go areas, the dock and RTK base — lives on th
 Lymow account. The toolkit reads it live, draws it accurately, and gives you backup and
 restore tools the official app doesn't.
 
-> **The toolkit does not create or edit map geometry.** Drawing zones, splitting and merging
-> them, and setting no-go areas is still done in the official Lymow app (that's a Bluetooth
-> mapping job). What the toolkit adds is everything *around* the map: naming, backing up,
+> **Map editing works over the cloud too** *(v2.11.0)*. From the **[Remote tab](Remote-Tab)** you can rename,
+> delete, merge and split zones, and **✏️ Edit Map** creates a new zone, no-go area or channel or redraws a boundary
+> by driving the mower with the live picture — no Bluetooth. Around the map the toolkit adds naming, backing up,
 > restoring, copying between mowers, and mowing across maps.
 
 ## Selecting and mowing zones ✅
 
-Tap zones on the map to select them, then use the floating **Mow** button.
+Tap zones on the map to select them, then use the floating **Mow selected zones** button.
 
 **There are no artificial limits.** The toolkit lets you select and mow **any** zone — including
 zones across more than one map, and zones you just merged in the official app that don't have a
@@ -30,7 +30,7 @@ nothing is restored — a finished task never repaints its selection.
 
 ## Rename a zone ✅ — no Bluetooth needed
 
-Select **one** zone and press **Rename…**. The name is sent to the mower over the cloud — the
+Select **one** zone and press **Rename zone**. The name is sent to the mower over the cloud — the
 same channel the official app uses — and the toolkit then **reads the map back** and confirms
 the new name actually applied before telling you it worked.
 
@@ -56,7 +56,7 @@ common to all maps), switch the active map, mow that group, and on to the next.
 > says why. A large property with several bases can be mowed in one run.
 
 Because this is toolkit-orchestrated, the toolkit must stay running for the whole run. There's
-an **abort** control if you need to stop it partway.
+an **Abort multi-map** control if you need to stop it partway.
 
 ## 💾 Map backups ✅
 
@@ -64,17 +64,16 @@ In **[Settings](Settings-Tab)** → Maps:
 
 | Action | What it does |
 |---|---|
-| **Back up current map** | Saves a copy of the mower's current map |
-| **Name a backup** | Give it something meaningful — "Spring, before merge" |
-| **Restore** | Push a saved map back onto the mower — and bind the RTK base it was made with, if that differs from the one bound now |
-| **Copy between mowers** | Move a map to a second mower that shares the same RTK base |
-
-You can also pick which **channel** a backup uses when restoring.
+| **Back up connected mower** | Saves a copy of the mower's current map |
+| **Rename** | Give it something meaningful — "Spring, before merge" |
+| **Restore → *mower*** | Push a saved map onto the mower picked in Settings — and bind the RTK base it was made with, if that differs from the one bound now |
+| **Delete** | Remove a restore point |
+| **Show backups from** | List another mower's restore points. Restoring one of them onto this mower is how you **copy a map between mowers** that share the same RTK base |
 
 ### When to back up
 
-- **Before you re-map or merge zones** in the official app. Mapping mistakes are painful to
-  undo, and a backup is seconds.
+- **Before you re-map, merge or split zones** in the official app. Mapping mistakes are painful to
+  undo, and a backup is seconds. (Map edits from the Remote tab back the map up first by themselves.)
 - **Before a firmware update.**
 - **Before uninstalling the toolkit**, if you'd like to keep copies (see
   **[Uninstalling](Uninstalling)**).
@@ -114,11 +113,12 @@ Your map is the **GPS boundary of your property**. The toolkit keeps it on your 
 ## Aligning the satellite photo 🧰
 
 Satellite imagery is usually a few feet out of place, which makes your zones look wrong even
-when they're perfect. On the map, click **🔓 Lock / align imagery**, drag the **photo** until
+when they're perfect. On the map, click **🔓 Unlock imagery**, drag the **photo** until
 it matches your real zones, then lock it again.
 
 **Your zones never move — only the background image does.** The alignment is remembered per
-mower.
+location and imagery provider, shared by every mower there; with two or more RTK bases, each base gets its own
+(**Settings → Multiple RTK → Align imagery**).
 
 
 ### 🗺️ Road names on the satellite map *(v1.46)*
@@ -139,8 +139,8 @@ mower's own live map has arrived** — so a command can never act on another mow
 make a robot lose its position.
 
 From v1.46.2 the map area no longer sits blank while that happens. Your **last saved map for this
-mower** is drawn straight away, labelled *"Showing your last saved map — waiting for the mower's
-current map before any changes…"*, and is replaced the moment the live one streams in. Every map
+mower** is drawn straight away, labeled *"Showing the map from your Lymow account (read … ago) — changes are locked until the
+mower sends its own."*, and is replaced the moment the live one streams in. Every map
 action stays locked until then, exactly as before — you can look, but you can't change anything or
 start a mow against a map the mower hasn't confirmed.
 

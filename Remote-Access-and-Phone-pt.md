@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Remote-Access-and-Phone) · [🇳🇱 Nederlands](Remote-Access-and-Phone-nl) · [🇩🇪 Deutsch](Remote-Access-and-Phone-de) · [🇫🇷 Français](Remote-Access-and-Phone-fr) · [🇪🇸 Español](Remote-Access-and-Phone-es) · [🇩🇰 Dansk](Remote-Access-and-Phone-da) · [🇫🇮 Suomi](Remote-Access-and-Phone-fi) · [🇸🇪 Svenska](Remote-Access-and-Phone-sv) · [🇨🇿 Čeština](Remote-Access-and-Phone-cs) · [🇸🇰 Slovenčina](Remote-Access-and-Phone-sk) · [🇭🇺 Magyar](Remote-Access-and-Phone-hu) · [🇪🇪 Eesti](Remote-Access-and-Phone-et) · [🇱🇻 Latviešu](Remote-Access-and-Phone-lv) · [🇱🇹 Lietuvių](Remote-Access-and-Phone-lt) · [🇮🇹 Italiano](Remote-Access-and-Phone-it) · **🇵🇹 Português**
+🌐 [🇬🇧 English](Remote-Access-and-Phone) · [🇳🇱 Nederlands](Remote-Access-and-Phone-nl) · [🇩🇪 Deutsch](Remote-Access-and-Phone-de) · [🇫🇷 Français](Remote-Access-and-Phone-fr) · [🇪🇸 Español](Remote-Access-and-Phone-es) · [🇩🇰 Dansk](Remote-Access-and-Phone-da) · [🇫🇮 Suomi](Remote-Access-and-Phone-fi) · [🇸🇪 Svenska](Remote-Access-and-Phone-sv) · [🇨🇿 Čeština](Remote-Access-and-Phone-cs) · [🇸🇰 Slovenčina](Remote-Access-and-Phone-sk) · [🇭🇺 Magyar](Remote-Access-and-Phone-hu) · [🇪🇪 Eesti](Remote-Access-and-Phone-et) · [🇱🇻 Latviešu](Remote-Access-and-Phone-lv) · [🇱🇹 Lietuvių](Remote-Access-and-Phone-lt) · [🇮🇹 Italiano](Remote-Access-and-Phone-it) · **🇵🇹 Português** · [🇨🇳 简体中文](Remote-Access-and-Phone-zh) · [🇵🇱 Polski](Remote-Access-and-Phone-pl) · [🇭🇷 Hrvatski](Remote-Access-and-Phone-hr) · [🇸🇮 Slovenščina](Remote-Access-and-Phone-sl) · [🇳🇴 Norsk bokmål](Remote-Access-and-Phone-nb) · [🇲🇾 Bahasa Melayu](Remote-Access-and-Phone-ms) · [🇮🇳 தமிழ்](Remote-Access-and-Phone-ta)
 
 # Acesso remoto e o seu telemóvel
 
@@ -16,7 +16,7 @@ Descubra o endereço do computador que executa o Toolkit:
 | SO | Como |
 |---|---|
 | Windows | `ipconfig` no PowerShell → **IPv4 Address** |
-| macOS |  → System Settings → Wi-Fi → Details |
+| macOS | menu Apple → System Settings → Wi-Fi → Details |
 | Linux | `hostname -I` ou `ip addr` |
 | Home Assistant | o IP da máquina do Home Assistant |
 
@@ -27,7 +27,7 @@ Se não ligar, é quase sempre a **firewall** do anfitrião — consulte
 
 ## Fora de casa — a ligação permanente
 
-Em **[Definições](Settings-Tab-pt)** → telemóvel e acesso remoto, o Toolkit dá-lhe uma ligação que
+Em **[Definições](Settings-Tab-pt)** → Acesso pelo telemóvel e notificações, o Toolkit dá-lhe uma ligação que
 funciona a partir de qualquer lugar através da internet.
 
 - **Permanente.** O endereço **mantém-se o mesmo** depois de o robô ou o Toolkit reiniciarem. (Nas
@@ -84,7 +84,7 @@ internet e uma máquina com lâminas.
   a ligação remota. Se estiver à vontade com uma VPN para a sua rede doméstica, essa é a
   opção mais segura de todas.
 - **Desligue-o quando não precisar.** Use o interruptor **Acesso remoto** ao lado do botão
-  QR (ver [acima](#turning-away-from-home-access-off)) — desligado encerra o túnel
+  QR (ver [acima](#desligar-o-acesso-fora-de-casa)) — desligado encerra o túnel
   por completo, e uma VPN continua a deixá-lo entrar.
 - **As palavras-passe erradas têm limite de tentativas.** Cinco inícios de sessão falhados bloqueiam esse dispositivo durante 15
   minutos. É por dispositivo, por isso alguém a adivinhar na sua ligação remota não o pode bloquear a *si*.

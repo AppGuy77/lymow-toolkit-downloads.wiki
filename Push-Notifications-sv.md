@@ -1,8 +1,8 @@
-🌐 [🇬🇧 English](Push-Notifications) · [🇳🇱 Nederlands](Push-Notifications-nl) · [🇩🇪 Deutsch](Push-Notifications-de) · [🇫🇷 Français](Push-Notifications-fr) · [🇪🇸 Español](Push-Notifications-es) · [🇩🇰 Dansk](Push-Notifications-da) · [🇫🇮 Suomi](Push-Notifications-fi) · **🇸🇪 Svenska** · [🇨🇿 Čeština](Push-Notifications-cs) · [🇸🇰 Slovenčina](Push-Notifications-sk) · [🇭🇺 Magyar](Push-Notifications-hu) · [🇪🇪 Eesti](Push-Notifications-et) · [🇱🇻 Latviešu](Push-Notifications-lv) · [🇱🇹 Lietuvių](Push-Notifications-lt) · [🇮🇹 Italiano](Push-Notifications-it) · [🇵🇹 Português](Push-Notifications-pt)
+🌐 [🇬🇧 English](Push-Notifications) · [🇳🇱 Nederlands](Push-Notifications-nl) · [🇩🇪 Deutsch](Push-Notifications-de) · [🇫🇷 Français](Push-Notifications-fr) · [🇪🇸 Español](Push-Notifications-es) · [🇩🇰 Dansk](Push-Notifications-da) · [🇫🇮 Suomi](Push-Notifications-fi) · **🇸🇪 Svenska** · [🇨🇿 Čeština](Push-Notifications-cs) · [🇸🇰 Slovenčina](Push-Notifications-sk) · [🇭🇺 Magyar](Push-Notifications-hu) · [🇪🇪 Eesti](Push-Notifications-et) · [🇱🇻 Latviešu](Push-Notifications-lv) · [🇱🇹 Lietuvių](Push-Notifications-lt) · [🇮🇹 Italiano](Push-Notifications-it) · [🇵🇹 Português](Push-Notifications-pt) · [🇨🇳 简体中文](Push-Notifications-zh) · [🇵🇱 Polski](Push-Notifications-pl) · [🇭🇷 Hrvatski](Push-Notifications-hr) · [🇸🇮 Slovenščina](Push-Notifications-sl) · [🇳🇴 Norsk bokmål](Push-Notifications-nb) · [🇲🇾 Bahasa Melayu](Push-Notifications-ms) · [🇮🇳 தமிழ்](Push-Notifications-ta)
 
 # Pushaviseringar 🔔
 
-Aviseringar på telefonens låsskärm — **Jobb startat**, **Främre gräsmattan klar**, **Dockad, laddar**,
+Aviseringar på telefonens låsskärm — **Klippningen har startat**, **Zon klar: Främre gräsmattan**, **Återgår till laddstationen för att ladda — uppdrag kvar**,
 **Fel: …** — med **ingen app att installera och inget Home Assistant**. De går via telefonens egen
 webbläsare, vilket är gratis. *(v2.7.0)*
 
@@ -15,15 +15,15 @@ konto hos någon och ingen tredjepartstjänst från oss emellan.
 Öppna **Inställningar → Telefonåtkomst & aviseringar** *på telefonen* och bläddra till **Pushaviseringar**. Sidan kontrollerar fyra saker och visar ✅ eller
 ❌ med vad du ska göra för var och en:
 
-1. **En säker adress (https).** Webbläsare tillåter push bara på en https-sida, så öppna Toolkit från
+1. **Säker adress (https).** Webbläsare tillåter push bara på en https-sida, så öppna Toolkit från
    dess **bortalänk** (adressen `mower-xxxx.lymowtk.cc` — se **[Fjärråtkomst och din telefon](Remote-Access-and-Phone-sv)**),
    inte hemadressen `http://192.168…`. Ett VPN ändrar inte på det: du hamnar ändå på http.
-2. **Installerad på hemskärmen.** Telefoner måste köra Toolkit från dess ikon.
+2. **Öppnad från hemskärmsikonen.** Telefoner måste köra Toolkit från dess ikon.
    - **Android:** tryck på **Installera på den här telefonen** — ett tryck, telefonen frågar om den ska installera.
    - **iPhone:** Apple har ingen installationsknapp. Tryck på **Visa mig hur jag lägger till ikonen** för de två trycken
      (Dela ⬆️ → **Lägg till på hemskärmen**) och öppna sedan Toolkit från den nya ikonen. Brytaren
      låses upp av sig själv.
-3. **En webbläsare som stöder push.** iPhone behöver iOS 16.4 eller nyare.
+3. **Den här webbläsaren stöder push.** iPhone behöver iOS 16.4 eller nyare.
 4. **Inte inne i Home Assistant.** Från tillägget öppnar du bortalänken i stället.
 
 Sidan visar bara det som passar enheten du är på: en telefon ser sitt eget påslagningskort och
@@ -56,7 +56,7 @@ också hit, på den kanal som är på, med klipparens namn som rubrik och med Ly
 **en** avisering: när Lymow skickar ett meddelande om något skickas inte Toolkits eget meddelande om samma händelse
 dessutom. Det finns ingen separat brytare — aviseringar är på eller av.
 
-För det här håller Toolkit **Lymows aviseringsnivå** för din klippare på **Alla** (Inställningar → Telefonåtkomst &
+För det här håller Toolkit **Aviseringsnivå** för din klippare på **Alla** (Inställningar → Telefonåtkomst &
 aviseringar → **Lymows egna aviseringar**). Det är samma inställning som i den officiella appen, så båda visar alltid
 samma värde, och den är låst där eftersom Toolkit också använder de här meddelandena för att vakna och agera (se
 **[Avancerade data](Advanced-Data-Tab-sv)** → Molntrafik). Vad som når din telefon väljer du fortfarande under **Vilka
@@ -81,7 +81,7 @@ aviseringar**.
 ## Felsökning
 
 - **Knappen förblir grå.** Läs ❌-raden ovanför den: den namnger det enda som behöver åtgärdas.
-- **”Aviseringar är blockerade för den här webbplatsen”.** Du svarade Tillåt inte en gång. Tillåt dem i
+- **”Aviseringar är blockerade för den här webbplatsen i webbläsarens inställningar — tillåt dem och försök igen”.** Du svarade Tillåt inte en gång. Tillåt dem i
   telefonens webbläsarinställningar för Toolkits adress och kom sedan tillbaka.
 - **En telefon slutade få meddelanden.** Titta på dess rad: ett meddelande som inte kunde levereras visar
   orsaken där. Om pushtjänsten avvisade telefonens prenumeration (Apple säger

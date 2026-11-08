@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Install-macOS) · [🇳🇱 Nederlands](Install-macOS-nl) · [🇩🇪 Deutsch](Install-macOS-de) · [🇫🇷 Français](Install-macOS-fr) · **🇪🇸 Español** · [🇩🇰 Dansk](Install-macOS-da) · [🇫🇮 Suomi](Install-macOS-fi) · [🇸🇪 Svenska](Install-macOS-sv) · [🇨🇿 Čeština](Install-macOS-cs) · [🇸🇰 Slovenčina](Install-macOS-sk) · [🇭🇺 Magyar](Install-macOS-hu) · [🇪🇪 Eesti](Install-macOS-et) · [🇱🇻 Latviešu](Install-macOS-lv) · [🇱🇹 Lietuvių](Install-macOS-lt) · [🇮🇹 Italiano](Install-macOS-it) · [🇵🇹 Português](Install-macOS-pt)
+🌐 [🇬🇧 English](Install-macOS) · [🇳🇱 Nederlands](Install-macOS-nl) · [🇩🇪 Deutsch](Install-macOS-de) · [🇫🇷 Français](Install-macOS-fr) · **🇪🇸 Español** · [🇩🇰 Dansk](Install-macOS-da) · [🇫🇮 Suomi](Install-macOS-fi) · [🇸🇪 Svenska](Install-macOS-sv) · [🇨🇿 Čeština](Install-macOS-cs) · [🇸🇰 Slovenčina](Install-macOS-sk) · [🇭🇺 Magyar](Install-macOS-hu) · [🇪🇪 Eesti](Install-macOS-et) · [🇱🇻 Latviešu](Install-macOS-lv) · [🇱🇹 Lietuvių](Install-macOS-lt) · [🇮🇹 Italiano](Install-macOS-it) · [🇵🇹 Português](Install-macOS-pt) · [🇨🇳 简体中文](Install-macOS-zh) · [🇵🇱 Polski](Install-macOS-pl) · [🇭🇷 Hrvatski](Install-macOS-hr) · [🇸🇮 Slovenščina](Install-macOS-sl) · [🇳🇴 Norsk bokmål](Install-macOS-nb) · [🇲🇾 Bahasa Melayu](Install-macOS-ms) · [🇮🇳 தமிழ்](Install-macOS-ta)
 
 # Instalar en macOS
 
@@ -53,16 +53,16 @@ El instalador también descarga el pequeño asistente de cámara **go2rtc** (nec
 
 ## 3. Abrirlo
 
-El Toolkit **ya está en ejecución** — se inicia al arrancar y se reinicia por sí solo si se detiene, igual
+El Toolkit **ya está en marcha** — se inicia al arrancar y se reinicia por sí solo si se detiene, igual
 que las versiones de Windows y Linux.
 
 Haz doble clic en **Lymow Toolkit** en tu Escritorio. Abre **http://127.0.0.1:8787** y antes inicia
 el servicio si está detenido. Luego sigue
 **[Primer arranque e inicio de sesión](First-Run-and-Sign-In-es)**.
 
-Desde tu **iPhone/iPad** en la misma WiFi, usa el enlace `http://<IP-de-tu-Mac>:8787` que
+Desde tu **iPhone/iPad** en la misma WiFi, usa el enlace `http://<your-Mac's-IP>:8787` que
 mostró `install.sh`, y luego usa el QR de la aplicación → **Añadir a pantalla de inicio** para tenerlo como un botón
-de aplicación. (Encuentra la IP en  → Ajustes del Sistema → Wi-Fi → Detalles). Si macOS pide permiso para aceptar
+de aplicación. (Encuentra la IP en el menú Apple  → Ajustes del Sistema → Wi-Fi → Detalles). Si macOS pide permiso para aceptar
 conexiones entrantes, haz clic en **Permitir**.
 
 ## Detenerlo
@@ -134,7 +134,7 @@ algo por lo que tengas que reinstalar. Consulta **[Acceso remoto y tu móvil](Re
 ## Actualizar
 
 Desde la v1.44.0, el Toolkit te avisa cuando hay una versión nueva y puede instalarla por ti —
-**Ajustes → Actualizaciones**, o el ⚠️ de la cabecera. Para actualizar a mano, descarga la versión
+la pestaña **Actualizaciones**, o el ⚠️ de la cabecera. Para actualizar a mano, descarga la versión
 `lymow-mac` más reciente y ejecuta `sudo bash install.sh` de nuevo; reutiliza tu inicio de sesión y tus copias de seguridad.
 Consulta **[Actualizar](Updating-es)**.
 

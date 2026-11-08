@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Updating) · [🇳🇱 Nederlands](Updating-nl) · [🇩🇪 Deutsch](Updating-de) · [🇫🇷 Français](Updating-fr) · [🇪🇸 Español](Updating-es) · [🇩🇰 Dansk](Updating-da) · [🇫🇮 Suomi](Updating-fi) · [🇸🇪 Svenska](Updating-sv) · [🇨🇿 Čeština](Updating-cs) · [🇸🇰 Slovenčina](Updating-sk) · [🇭🇺 Magyar](Updating-hu) · [🇪🇪 Eesti](Updating-et) · [🇱🇻 Latviešu](Updating-lv) · **🇱🇹 Lietuvių** · [🇮🇹 Italiano](Updating-it) · [🇵🇹 Português](Updating-pt)
+🌐 [🇬🇧 English](Updating) · [🇳🇱 Nederlands](Updating-nl) · [🇩🇪 Deutsch](Updating-de) · [🇫🇷 Français](Updating-fr) · [🇪🇸 Español](Updating-es) · [🇩🇰 Dansk](Updating-da) · [🇫🇮 Suomi](Updating-fi) · [🇸🇪 Svenska](Updating-sv) · [🇨🇿 Čeština](Updating-cs) · [🇸🇰 Slovenčina](Updating-sk) · [🇭🇺 Magyar](Updating-hu) · [🇪🇪 Eesti](Updating-et) · [🇱🇻 Latviešu](Updating-lv) · **🇱🇹 Lietuvių** · [🇮🇹 Italiano](Updating-it) · [🇵🇹 Português](Updating-pt) · [🇨🇳 简体中文](Updating-zh) · [🇵🇱 Polski](Updating-pl) · [🇭🇷 Hrvatski](Updating-hr) · [🇸🇮 Slovenščina](Updating-sl) · [🇳🇴 Norsk bokmål](Updating-nb) · [🇲🇾 Bahasa Melayu](Updating-ms) · [🇮🇳 தமிழ்](Updating-ta)
 
 # Atnaujinimas
 
@@ -22,7 +22,7 @@ Jūsų duomenys išsaugomi bet kuriuo atveju.
 
 ## Atnaujinimo pranešimas
 
-Kai yra nauja versija, antraštėje šalia **📖** atsiranda mirksintis **⚠️**.
+Kai yra nauja versija, antraštėje po **☕ Paremti** atsiranda mirksintis **⚠️**.
 Spustelėkite jį, kad pamatytumėte, kas pasikeitė, tada **Atnaujinti dabar** („Windows“, „macOS“, Linux).
 
 Šis pranešimas rodomas net tada, kai vejapjovė neprisijungusi arba neprijungta jokia vejapjovė *(v2.8.4)*: be tvarkaraščio,
@@ -45,13 +45,13 @@ Nuo **v2.7.1** Atnaujinimai yra **atskiras skirtukas**, šalia Apžvalgos, Nuoto
 
 | Nustatymas | Ką jis daro |
 |---|---|
-| **Tikrinti, ar yra atnaujinimų** | Patikrinti dabar pat, nelaukiant kito suplanuoto tikrinimo |
-| **Kaip dažnai** | Kas kelias valandas, dienas, kas savaitę, kas mėnesį — arba niekada |
+| **Tikrinti, ar yra atnaujinimų** (išskleidžiamasis sąrašas) | Kaip dažnai tikrinti: kas 4 ar 12 valandų, kasdien, kas savaitę, kas mėnesį — arba niekada |
+| **Tikrinti, ar yra atnaujinimų** (mygtukas) | Patikrinti dabar pat, nelaukiant kito suplanuoto tikrinimo |
 | **Diegti atnaujinimus automatiškai** | Diegia jūsų pasirinktu laiku. **v2.8.1 vieną kartą jį įjungia kiekviename diegime** ir apie tai praneša — išjunkite jį čia, ir jis liks išjungtas |
-| **Diegti** | Paros laikas automatiniam diegimui — pasirinkite tokį, kai vejapjovė paprastai stovi stotelėje |
-| **Grąžinama versija** | Grįžti prie ankstesnės versijos |
+| **Diegimo laikas** | Paros laikas automatiniam diegimui — pasirinkite tokį, kai vejapjovė paprastai stovi stotelėje |
+| **Versija, į kurią grąžinti** | Grįžti prie ankstesnės versijos |
 
-**„Diegti“ laikas naudoja jūsų [Toolkit laiko juostą](Settings-Tab-lt), o ne kompiuterio, kuriame jis veikia,
+**„Diegimo laikas“ naudoja jūsų [Toolkit laiko juostą](Settings-Tab-lt), o ne kompiuterio, kuriame jis veikia,
 laikrodį.** Iki v1.45.0 buvo naudojamas pagrindinio kompiuterio laikrodis, todėl „3:00 AM“ NAS įrenginyje ar serveryje,
 nustatytame UTC laiku, reiškė visai ką kita. Pirmiausia nustatykite laiko juostą.
 
@@ -59,7 +59,7 @@ Siūlomos tik tikros išleistos versijos. Bandomosios versijos (`-inc` versijos)
 
 ## Ankstesnės versijos grąžinimas
 
-**Atnaujinimai → Grąžinama versija** įdiegia ankstesnę versiją.
+**Atnaujinimai → Versija, į kurią grąžinti** įdiegia ankstesnę versiją.
 
 **Grįžti galima tik į v1.44.0 ir naujesnes versijas.** Ankstesnėse versijose nėra atnaujinimo įrankio, todėl
 grįžę į vieną iš jų neturėtumėte kaip vėl atsinaujinti, nebent iš naujo atsisiųsdami rankiniu būdu.
@@ -78,8 +78,8 @@ Naudokite **Atnaujinti dabar** arba atsisiųskite naujesnį **`.msi`** ir paleis
 viršaus — bet kuri versija ant bet kurios kitos — ir po savęs susitvarko. Paslauga pasileidžia iš naujo pati,
 o jūsų dėklo piktograma sugrįžta.
 
-Turite seną **`.exe`** diegimą? Pirmiausia pašalinkite jį per Nustatymai → Programos, tada įdiekite
-`.msi`.
+Turite seną **`.exe`** diegimą? Naudokite **Atnaujinti dabar** arba paleiskite `.msi` — jis perima tą pačią paslaugą ir
+diegimo aplanką bei pašalina seną `.exe` įrašą iš „Add/Remove Programs“. Iš anksto šalinti nereikia.
 
 **Vieta diske.** Iki v1.46.1 kiekvienas kompiuteris, kuris kada nors atsinaujino, saugojo paskutinį naudotą diegimo
 failą — apie **143 MB** kartu su diegimo žurnalu — ir niekas jo niekada nepašalindavo. Nuo v1.46.2 abu
@@ -142,12 +142,12 @@ services:
 Tada `docker compose pull && docker compose up -d`. Nuo šiol atnaujinimai bus tik atsisiuntimas.
 Jūsų `./data` — prisijungimas, nustatymai, žemėlapio atsarginės kopijos — lieka nepaliesti.
 
-**Norėdami atnaujinti automatiškai**, šalia paleiskite [Watchtower](https://containrrr.dev/watchtower/):
+**Norėdami atnaujinti automatiškai**, šalia paleiskite [Watchtower](https://hub.docker.com/r/nickfedor/watchtower) (prižiūrimą atšaką, kurią naudoja kortelė Atnaujinimai):
 
 ```bash
 docker run -d --name watchtower --restart unless-stopped \
   -v /var/run/docker.sock:/var/run/docker.sock \
-  containrrr/watchtower --cleanup lymow-toolkit
+  nickfedor/watchtower --cleanup lymow-toolkit
 ```
 
 Jūsų `./data` aplanko visa tai nepaliečia.

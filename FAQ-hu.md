@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](FAQ) · [🇳🇱 Nederlands](FAQ-nl) · [🇩🇪 Deutsch](FAQ-de) · [🇫🇷 Français](FAQ-fr) · [🇪🇸 Español](FAQ-es) · [🇩🇰 Dansk](FAQ-da) · [🇫🇮 Suomi](FAQ-fi) · [🇸🇪 Svenska](FAQ-sv) · [🇨🇿 Čeština](FAQ-cs) · [🇸🇰 Slovenčina](FAQ-sk) · **🇭🇺 Magyar** · [🇪🇪 Eesti](FAQ-et) · [🇱🇻 Latviešu](FAQ-lv) · [🇱🇹 Lietuvių](FAQ-lt) · [🇮🇹 Italiano](FAQ-it) · [🇵🇹 Português](FAQ-pt)
+🌐 [🇬🇧 English](FAQ) · [🇳🇱 Nederlands](FAQ-nl) · [🇩🇪 Deutsch](FAQ-de) · [🇫🇷 Français](FAQ-fr) · [🇪🇸 Español](FAQ-es) · [🇩🇰 Dansk](FAQ-da) · [🇫🇮 Suomi](FAQ-fi) · [🇸🇪 Svenska](FAQ-sv) · [🇨🇿 Čeština](FAQ-cs) · [🇸🇰 Slovenčina](FAQ-sk) · **🇭🇺 Magyar** · [🇪🇪 Eesti](FAQ-et) · [🇱🇻 Latviešu](FAQ-lv) · [🇱🇹 Lietuvių](FAQ-lt) · [🇮🇹 Italiano](FAQ-it) · [🇵🇹 Português](FAQ-pt) · [🇨🇳 简体中文](FAQ-zh) · [🇵🇱 Polski](FAQ-pl) · [🇭🇷 Hrvatski](FAQ-hr) · [🇸🇮 Slovenščina](FAQ-sl) · [🇳🇴 Norsk bokmål](FAQ-nb) · [🇲🇾 Bahasa Melayu](FAQ-ms) · [🇮🇳 தமிழ்](FAQ-ta)
 
 # GYIK
 
@@ -17,8 +17,9 @@ Ne kérdezze róla a Lymow ügyfélszolgálatát.
 Nem. Ingyenes és nyílt forráskódú (GNU AGPL v3).
 
 **Kiváltja a hivatalos alkalmazást?**
-Nem – kiegészíti. A térképezés (zónák rajzolása, felosztása, egyesítése) továbbra is a hivatalos alkalmazásban
-történik. Minden más általában kényelmesebb itt.
+Nem – kiegészíti. Néhány dolgot, például a firmware-frissítést, továbbra is a hivatalos alkalmazásban kell elvégezni. A térkép
+szerkesztése mindkettőben működik: a v2.11.0-tól a Toolkit **[Távirányító lapja](Remote-Tab-hu)** átnevezi, törli, egyesíti és felosztja
+a zónákat, a **✏️ Térkép szerkesztése** funkcióval pedig a fűnyíró vezetésével zónákat, tiltott területeket és átjárókat hoz létre.
 
 **Elveszíthetem miatta a garanciát?**
 Ugyanúgy kommunikál a fűnyíróval, mint a hivatalos alkalmazás, a saját fiókjával. A garanciális feltételek és
@@ -29,10 +30,10 @@ a helyi jogszabályok betartásáért azonban Ön felel. Lásd:
 
 ### Használhatom a Toolkitet a saját nyelvemen?
 
-Igen. A Beállítások → **Nyelv** 17 nyelvet kínál, és a bejelentkezési képernyőn ugyanez a választó megtalálható.
+Igen. A Beállítások → **Nyelv** 24 nyelvet kínál, és a bejelentkezési képernyőn ugyanez a választó megtalálható.
 A választás a szerveren mentődik, így minden eszköz, amely megnyitja a Toolkitet, követi. A saját nyelven létező
 wikioldalakra a 📚 gomb az adott nyelven hivatkozik; a még le nem fordított oldalak angolul nyílnak meg.
-Lásd: [Beállítások](Settings-Tab#-language-).
+Lásd: [Beállítások](Settings-Tab-hu#-nyelv-).
 
 ## Futtatás
 
@@ -58,7 +59,7 @@ Igen. Válassza ki a fűnyírót a fejlécben. Minden fűnyíró térképe szigo
 sosem érheti a rosszat.
 
 **Mely régiók támogatottak?**
-USA, Európa, Sydney, Hongkong és Szingapúr – azt válassza, amelyikhez a Lymow-fiók tartozik.
+USA keleti régió (Ohio) — Amerika, Európa (Írország), Ázsia és a csendes-óceáni térség (Sydney), Ázsia és a csendes-óceáni térség (Hongkong) és Ázsia és a csendes-óceáni térség (Szingapúr) – azt válassza, amelyikhez a Lymow-fiók tartozik.
 
 ---
 
@@ -90,9 +91,10 @@ Mert a fűnyíró valójában ezt fogadja el – négy szintet. A korábbi verzi
 fűnyíró a maximumra korlátozott, vagyis a kés **folyton Turbo fokozaton** járt. A nevek megjelenítése őszinte.
 A *mért* fordulatszám a **[Részletes adatok](Advanced-Data-Tab-hu)** diagnosztikájában található.
 
-**Miért nem módosíthatom a nyírási sebességet nyírás közben?**
-Nincs rá felhőparancs – a hivatalos alkalmazásban ez a vezérlő csak Bluetoothon működik. A nyírási sebesség a
-nyírás **kezdetén** lép érvénybe. A Toolkit nem mutat olyan csúszkát, amely nem csinálna semmit.
+**Módosíthatom a nyírási sebességet nyírás közben?**
+Igen, a v2.13-tól: amíg egy nyírás fut, a **Fűnyíró beállításai** egy **Csak ez a nyírás** panelt mutat — vágási magasság,
+nyírási sebesség és késsebesség az aktuális nyíráshoz, a mentett zónabeállítások érintése nélkül. Ha akkor alkalmazza, amikor a
+fűnyíró vág, az szünetel, elvégzi a módosítást és folytatja; a panel megmondja, hogy a fűnyíró elfogadta-e.
 
 **Miért „pontosság” (precision) áll, és nem „helyesség” (accuracy)?**
 Mert ez két különböző dolog, és a fűnyíró által jelentett szám az első. A **pontosság** azt jelenti, milyen
@@ -108,7 +110,7 @@ ne szüneteltessen egy igazolt LoRa-holttérben, ahol a fűnyíró a kamerájáv
 átfedik egymást, a legszigorúbb beállítás nyer. Lásd: **[RTK- és kapcsolati hőtérképek](RTK-and-Link-Heat-Maps-hu)**.
 
 **A dokkolóm egy garázsban van, és a fűnyíró nem indul el. Mit állítsak be?**
-Emelje meg a **Kihagyás a dokkoló közelében** értékét — a pontosságvédelemhez és a kapcsolatvédelemhez is elérhető,
+Emelje meg a **Kihagyás a töltőállomás közelében** értékét — a pontosságvédelemhez és a kapcsolatvédelemhez is elérhető,
 legfeljebb 15 m. Ezen a sugáron belül a védelmek csendben maradnak, és ez így helyes: a Lymow saját dokkolása és
 indulása a kamerát használja, nem a műholdas fixet.
 
@@ -122,7 +124,7 @@ A Frissesség csak azokat a zónákat írja jóvá, amelyekről egy **befejezett
 lenyírta. Sosem találgat. Egy megszakított nyírás nem számít.
 
 **Miért van a műholdkép eltolódva a zónáimhoz képest?**
-A műholdképek általában kb. egy méterrel el vannak csúszva. A **🔓 Műholdkép rögzítése / igazítása** gombbal húzza a
+A műholdképek általában kb. egy méterrel el vannak csúszva. A **🔓 Műholdkép feloldása** gombbal húzza a
 *képet* a helyére — **a zónák sosem mozdulnak**. Az igazítás helyszínenként és műholdkép-szolgáltatónként egyetlen
 beállítás, amelyet az ottani összes fűnyíró, minden böngésző és a kamera minitérképei közösen használnak. Két vagy több
 RTK-bázis esetén minden bázis sajátot kap: **Beállítások → Multiple RTK → Műholdkép igazítása** *(v2.8.0)*.
@@ -133,7 +135,9 @@ hivatalos alkalmazás erre egyáltalán nem képes.
 
 **Átnevezhetek egy zónát Bluetooth nélkül?**
 Igen, a felhőn keresztül, és a Toolkit visszaolvassa a térképet, hogy megerősítse az alkalmazását. Az
-átnevezés a hivatalos alkalmazásban is megjelenik.
+átnevezés a hivatalos alkalmazásban is megjelenik. A v2.11.0-tól a **[Távirányító lap](Remote-Tab-hu)** törli, egyesíti és felosztja
+is a zónákat, a **✏️ Térkép szerkesztése** pedig új zónákat, tiltott területeket és átjárókat hoz létre, és újrarajzolja a határokat úgy, hogy
+az élő kép mellett vezeti a fűnyírót — mindezt Bluetooth nélkül.
 
 **Támogatja a csak szegély vagy csak belső rész nyírását?**
 A nyírási sorrend lehetőségei: **Először a belső rész**, **Először a szegély** és **Csak a belső rész**. Lásd:
@@ -141,7 +145,8 @@ A nyírási sorrend lehetőségei: **Először a belső rész**, **Először a s
 
 **Exportálhatom az adataimat?**
 Igen – az RTK-naplók CSV/TXT formátumba exportálhatók, az Eseménynaplónak van **📋 Másolás** és **⬇️ Letöltés (.txt)** gombja, a
-térképmentések pedig asztali böngészőből `.zip` formában letölthetők.
+**Beállítások → Mentés és visszaállítás → Beállítások letöltése** pedig egyetlen fájlba menti az összes beállítást, a lenyírt területek színezését, a frissességi nyilvántartást és a hőtérképeket. A
+térképmentések a Lymow-fiókjában tárolt visszaállítási pontok (**Beállítások → Térképek**).
 
 ---
 
@@ -173,12 +178,13 @@ beállítások a Toolkit adatmappájában maradnak a számítógépen.
 
 **Biztonságos a távoli hivatkozás?**
 Az irányítópultot elérhetővé teszi az internetről, az irányítópult-jelszóval védve. Használjon erős, egyedi
-jelszót, vagy maradjon a LAN/VPN-elérésnél. Ki van kapcsolva, amíg be nem kapcsolja. Lásd:
+jelszót, vagy maradjon a LAN/VPN-elérésnél. Alapértelmezés szerint be van kapcsolva; kapcsolja ki a **Távoli elérés** kapcsolót (az irányítópult tetején lévő
+sávban), és a hivatkozás leáll, nem csak elrejtődik. Lásd:
 **[Távoli elérés](Remote-Access-and-Phone-hu)**.
 
-**Miért jelöli meg a Windows Defender az .exe fájlt?**
-Aláíratlan telepítő téves riasztása. Használja az **`.msi`**-t. Részletek:
-**[Telepítés Windowsra](Install-Windows-hu)**.
+**Miért jelölte meg a Windows Defender az .exe fájlt?**
+Aláíratlan telepítő téves riasztása. Az `.exe` már nem jelenik meg — az **`.msi`** a Windows-telepítő,
+és a Defender nem jelöli meg. Részletek: **[Telepítés Windowsra](Install-Windows-hu)**.
 
 ---
 

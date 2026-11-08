@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Settings-Tab) · [🇳🇱 Nederlands](Settings-Tab-nl) · [🇩🇪 Deutsch](Settings-Tab-de) · [🇫🇷 Français](Settings-Tab-fr) · [🇪🇸 Español](Settings-Tab-es) · [🇩🇰 Dansk](Settings-Tab-da) · [🇫🇮 Suomi](Settings-Tab-fi) · [🇸🇪 Svenska](Settings-Tab-sv) · [🇨🇿 Čeština](Settings-Tab-cs) · [🇸🇰 Slovenčina](Settings-Tab-sk) · [🇭🇺 Magyar](Settings-Tab-hu) · [🇪🇪 Eesti](Settings-Tab-et) · [🇱🇻 Latviešu](Settings-Tab-lv) · **🇱🇹 Lietuvių** · [🇮🇹 Italiano](Settings-Tab-it) · [🇵🇹 Português](Settings-Tab-pt)
+🌐 [🇬🇧 English](Settings-Tab) · [🇳🇱 Nederlands](Settings-Tab-nl) · [🇩🇪 Deutsch](Settings-Tab-de) · [🇫🇷 Français](Settings-Tab-fr) · [🇪🇸 Español](Settings-Tab-es) · [🇩🇰 Dansk](Settings-Tab-da) · [🇫🇮 Suomi](Settings-Tab-fi) · [🇸🇪 Svenska](Settings-Tab-sv) · [🇨🇿 Čeština](Settings-Tab-cs) · [🇸🇰 Slovenčina](Settings-Tab-sk) · [🇭🇺 Magyar](Settings-Tab-hu) · [🇪🇪 Eesti](Settings-Tab-et) · [🇱🇻 Latviešu](Settings-Tab-lv) · **🇱🇹 Lietuvių** · [🇮🇹 Italiano](Settings-Tab-it) · [🇵🇹 Português](Settings-Tab-pt) · [🇨🇳 简体中文](Settings-Tab-zh) · [🇵🇱 Polski](Settings-Tab-pl) · [🇭🇷 Hrvatski](Settings-Tab-hr) · [🇸🇮 Slovenščina](Settings-Tab-sl) · [🇳🇴 Norsk bokmål](Settings-Tab-nb) · [🇲🇾 Bahasa Melayu](Settings-Tab-ms) · [🇮🇳 தமிழ்](Settings-Tab-ta)
 
 # ⚙️ Nustatymų skirtukas
 
@@ -81,7 +81,7 @@ vejapjovės įvykių žurnale. Tai šio Toolkit nustatymai: kitas diegimas (Home
 ## 💾 Žemėlapiai — atsarginė kopija ir atkūrimas ✅
 
 Padarykite esamo žemėlapio atsarginę kopiją, **pavadinkite** savo kopijas, **atkurkite** išsaugotą žemėlapį ir **nukopijuokite žemėlapį
-tarp dviejų vejapjovių**, kurios naudoja tą pačią RTK bazę. Atsarginės kopijos yra debesies atkūrimo taškai, todėl galite
+tarp dviejų vejapjovių**, kurios naudoja tą pačią RTK bazę (parodykite kitos vejapjovės atsargines kopijas ir atkurkite vieną iš jų). Atsarginės kopijos yra debesies atkūrimo taškai, todėl galite
 jas atkurti į tą pačią vejapjovę arba į kitą, kuri jums priklauso.
 
 👉 **[Žemėlapiai, zonos ir atsarginės kopijos](Maps-Zones-and-Backups-lt)**
@@ -125,7 +125,7 @@ Tiesioginė eilutė virš slankiklių rodo dabartinį vejapjovės WiFi ir 4G sig
 
 ## 🌍 Paskyra ✅
 
-Prisijunkite iš **bet kurio regiono** — JAV, Europos, Sidnėjaus, Honkongo, Singapūro — o antraštėje yra **Atsijungti** mygtukas:
+Prisijunkite iš **bet kurio regiono** — **JAV rytai (Ohajas) — Amerika**, **Europa (Airija)**, **Azija ir Ramusis vandenynas (Sidnėjus)**, **Azija ir Ramusis vandenynas (Honkongas)**, **Azija ir Ramusis vandenynas (Singapūras)** — o antraštėje yra **Atsijungti** mygtukas:
 **Atsijungti šiame įrenginyje** — regionui ar paskyrai pakeisti, arba **Atsijungti visuose įrenginiuose**
 *(v2.8.0)* — kad iš karto būtų užbaigti visi jūsų Lymow paskyros seansai: oficiali programėlė kiekviename telefone, kiekvienas
 Toolkit ir Home Assistant priedas. Tada visur reikės iš naujo prisijungti su jūsų slaptažodžiu. Jei jūsų vejapjovė nepasirodo sąraše,
@@ -136,7 +136,7 @@ priežastis beveik visada yra regionas. Žr. **[Pirmasis paleidimas ir prisijung
 Skiltis **Šviesos** (iki v2.7.2 vadinta *Naktinės šviesos*) valdo dvi atskiras vejapjovės
 šviesas: **žibintą**, su kuriuo ji važiuoja naktį, ir raudonus / žalius **indikatorinius LED** ant jos korpuso.
 
-### 🌙 Važiuoti naktį
+### 🌙 Naktį važiuoti su šviesomis
 
 Tai pačios vejapjovės žibintų režimas **Headlight Mode** (tas pats nustatymas kaip Lymow programėlėje), nustatomas iš čia.
 Toolkit įrašo langą **į vejapjovę**, patikrina, ar vejapjovė jį priėmė, ir toliau vejapjovė
@@ -171,8 +171,8 @@ naktinės šviesos valandomis, kol vejapjovė dirba — tai atlieka Toolkit, tod
 Vejapjovės raudoni ir žali **korpuso būsenos LED** — tai, ką Lymow programėlė vadina **Vehicle LED**.
 Jungiklis juos **įjungia ar išjungia** ir visada rodo būseną, kurią praneša pati vejapjovė, todėl
 pakeitimas čia matomas ir oficialioje programėlėje. Išjungta palieka juos tamsius; įjungta juos uždega.
-Naudokite **Įtraukti indikatorinius LED** skiltyje *Važiuoti naktį* (aukščiau), jei norite, kad jie degtų
-tik jūsų naktinės šviesos valandomis. **Fleet Mode** režimu pasirinkite vejapjovę iš skilties parinkiklio —
+Naudokite **Įtraukti indikatorinius LED** skiltyje *Naktį važiuoti su šviesomis* (aukščiau), jei norite, kad jie degtų
+tik jūsų naktinės šviesos valandomis. **Parko režimu** pasirinkite vejapjovę iš skilties parinkiklio —
 kiekvienos vejapjovės LED yra jos pačios.
 
 ## 🕐 Laiko juosta 🧰
@@ -200,8 +200,8 @@ juostą. Vejapjovės programinė įranga **v2.1.51.2 ir naujesnė** juostą saug
 senesnė programinė įranga laiko fiksuotą poslinkį nuo UTC, kurį Toolkit pataiso kiekvieną kartą pasikeitus vasaros laikui. Oficialioje programėlėje
 sukurti tvarkaraščiai [Kalendoriuje](Calendar-and-Scheduling-lt) rodomi tuo laiku, kuriuo vejapjovė iš tikrųjų juos vykdo.
 
-**Prisitaikyti prie vasaros laiko** — palikite tai **įjungta**, ir laikrodis juda su sezonais taip,
-kaip tai daro jūsų regionas, todėl 20:00 lieka 20:00 ir vasarą, ir žiemą. Išjunkite tai, ir
+**Atsižvelgti į vasaros laiką** — palikite tai **įjungta**, ir laikrodis juda su sezonais taip,
+kaip tai daro jūsų regionas, todėl 20:00 lieka 20:00 ir vasarą, ir žiemą. **Išjunkite** tai, ir
 Toolkit ištisus metus laiko vieną poslinkį nuo UTC: Niujorkas lieka UTC−05:00 net liepą.
 Skydelis rodo poslinkį, kuriuo jis dabar veikia, ir įspėja, kai fiksuotas poslinkis valanda nukrypo
 nuo jūsų regiono laikrodžių.
@@ -223,9 +223,8 @@ valandas nepriklausomai nuo to, ar „Automatinis įkrovimas ir tęsimas“ įju
 - **Grįžti į stotelę, kai** / **Tęsti įkrovus iki** — 5–95% 5% žingsniais; tęsimo lygis visada didesnis už grįžimo lygį.
 - **Valandos** *(v2.12.0)* — **Fiksuotas laikas** = Pradžios laikas ir Pabaigos laikas, kaip juos nustatėte. **Saulė ir rasa (automatiškai)** =
   Toolkit kasdien apskaičiuoja valandas pagal vejapjovės padėtį ir įrašo jas į vejapjovę, todėl jos galioja ir
-  uždarius Toolkit. **Pradėti pjauti**: nustatytas skaičius **Minutės po saulėtekio** arba **Kai rasa nudžiūvo** pagal
-  orų prognozę. **Baigti pjauti**: **Saulėlydžio metu** (atėmus **Minutės iki saulėlydžio**) arba **Kai iškrinta rasa** pagal
-  prognozę — sausą vakarą tai gali būti gerokai po sutemų. Pasirinkus prognozę, pirmiausia prašoma sutikti dalytis savo
+  uždarius Toolkit. **Pradėti pjauti**: nustatytas skaičius **Minutės po saulėtekio** arba **Kai rasa nudžiūvo (orų prognozė)**. **Baigti pjauti**: **Saulėlydžio metu** (atėmus **Minutės iki saulėlydžio**) arba **Kai iškrinta rasa (orų prognozė)**
+  — sausą vakarą tai gali būti gerokai po sutemų. Pasirinkus prognozę, pirmiausia prašoma sutikti dalytis savo
   vejapjovės **vietove** (jos padėtimi, suapvalinta maždaug iki 11 km, niekada ne tikslia vieta) su nemokama orų tarnyba
   Open-Meteo; prognozės klausiama tik jums sutikus, kas 3 valandas ir kasdien, o **Nebesidalyti** tai nutraukia. Jei
   tą dieną prognozės gauti nepavyksta, valandos nustatomos pagal saulėtekį + jūsų minutes ir saulėlydį, ir būsenos eilutė tai praneša.
@@ -238,9 +237,9 @@ po įkrovimo vėl išsiunčia vejapjovę pjauti. Jei Lymow programėlėje laikai
 
 ## 🌐 Kalba 🧰
 
-**Rodyti Toolkit** viena iš 17 kalbų: anglų (JAV), anglų (JK), olandų, vokiečių, prancūzų,
-ispanų, danų, suomių, švedų, čekų, slovakų, vengrų, estų, latvių, lietuvių, italų
-ir portugalų. Kiekvienas skirtukas, pagalbos užvedimas, pranešimas ir wiki nuorodos jį seka, o datos ir laikai
+**Rodyti Toolkit kalba** — galima rinktis iš 24 kalbų: anglų (JAV), anglų (JK), olandų, vokiečių, prancūzų,
+ispanų, danų, suomių, švedų, čekų, slovakų, vengrų, estų, latvių, lietuvių, italų,
+portugalų, supaprastintosios kinų, lenkų, kroatų, slovėnų, norvegų, malajų ir tamilų. Kiekvienas skirtukas, pagalbos užvedimas, pranešimas ir wiki nuorodos jį seka, o datos ir laikai
 rašomi taip, kaip juos rašo jūsų kalba.
 
 Pasirinkimas **išsaugomas serveryje**, todėl jis yra standartas visam diegimui — kiekviena
@@ -265,9 +264,9 @@ palyginti su oficialia programėle.
 | **Pjauti lyjant** | Ar vejapjovė pjaus lyjant. Kai tai išjungta ir aptinkamas lietus, vejapjovė grįžta į stotelę ir gaunate pranešimą — o tvarkaraštis, suveikiantis lyjant, pjovimo nepradės. |
 | **Stovėjimo stabdys įkrovimo metu** | Stovėjimo stabdys stotelei: **Įjungta** užrakina vejapjovės ratus, kol ji kraunasi, kad ji negalėtų nuriedėti ar būti nustumta nuo įkrovimo kontaktų. **Išjungta** palieka juos laisvus. *(Iki v1.48.1 vadinta „Charging lock“.)* |
 | **Grįžimo į stotelę kelias** | Kelias namo. **Tiesus kelias** važiuoja tiesiai atgal per veją; **Palei perimetrą** vietoj to eina aplink zonos kraštą — ilgiau, bet laikosi ribos. *(Nauja v1.48.1.)* |
-| **Važiuojant nepaisyti piktžolių ir sodinukų** | Oficialios programėlės jungiklis *(v2.12.0)*: kai įjungtas išmanus kliūčių vengimas, **Įjungta** leidžia vejapjovei pervažiuoti piktžoles ir plonus sodinukus, užuot juos apvažiavus; **Išjungta** laiko juos kliūtimis. Saugomas vejapjovėje; rodomas tik tada, kai kliūčių vengimas yra „Išmanus“. |
+| **Važiuojant nepaisyti piktžolių ir sodinukų** | Oficialios programėlės jungiklis *(v2.12.0)*: kai įjungtas išmanus kliūčių vengimas, **Įjungta** leidžia vejapjovei pervažiuoti piktžoles ir sodinukus, kai ji važiuoja išjungtais peiliais (į kitą zoną arba atgal į stotelę), užuot juos apvažiavus; **Išjungta** juos apvažiuoja. Saugomas vejapjovėje; naudojamas tik tada, kai kliūčių vengimas yra „Išmanus“, o pakeisti galima tik vejapjovei stovint. |
 
-Visi trys saugomi **vejapjovėje**, todėl jie galioja ir suplanuotiems pjovimams, ir pjovimams, pradėtiems iš
+Visi keturi saugomi **vejapjovėje**, todėl jie galioja ir suplanuotiems pjovimams, ir pjovimams, pradėtiems iš
 oficialios programėlės. Kai vieną pakeičiate, Toolkit nuskaito jį atgal iš vejapjovės ir praneša jį
 išsaugotą tik tada, kai vejapjovė patvirtina.
 
@@ -329,48 +328,25 @@ nustatymuose, kur galite matyti ir pasirinkti zonas.
 
 👉 **[RTK ir ryšio žemėlapiai](RTK-and-Link-Heat-Maps-lt)**
 
-## 🔑 Valdymo skydelio slaptažodis
+## 🔑 Valdymo skydelio slaptažodis — ne Nustatymuose
 
 Slaptažodis, saugantis patį tinklalapį — atskiras nuo jūsų Lymow paskyros. Būtent jis
 neleidžia niekam kitam jūsų tinkle (ar internete, jei įjungėte nuotolinį ryšį)
 valdyti jūsų vejapjovės. Pasirinkite stiprų.
 
-## 🔔 Atnaujinimai ✅
+Nustatymuose slaptažodžio valdiklio nėra. Jį nustatote pirmajame Toolkit ekrane (**Sukurti programėlės
+slaptažodį**, bent 4 simboliai). Norėdami jį pakeisti, atrakinimo ekrane naudokite **Pamiršote slaptažodį?**: tai išvalo
+slaptažodį, kad galėtumėte nustatyti naują, ir saugumo sumetimais taip pat atjungia Toolkit nuo jūsų Lymow paskyros,
+todėl po to turite vėl prisijungti prie Lymow — kol to nepadarysite, suplanuoti pjovimai ir saugos apsaugos neveikia. Jūsų
+žemėlapiai, atsarginės kopijos ir nustatymai išsaugomi. Žr. **[Pirmasis paleidimas ir prisijungimas](First-Run-and-Sign-In-lt)**.
 
-Nauja **v1.44.0**. Praneša, kai išleidžiama nauja versija, ir Windows, macOS bei Linux gali
-ją už jus įdiegti.
+Antrasis to paties ekrano užraktas, **Dviejų veiksnių autentifikavimas**, yra skiltyje **Saugumas** —
+žr. **[Dviejų veiksnių autentifikavimas](Two-Factor-Authentication-lt)**.
 
-| Valdiklis | Ką jis daro |
-|---|---|
-| **Tikrinti, ar yra atnaujinimų** | Pažiūrėti dabar pat, o ne laukti kito suplanuoto patikrinimo |
-| **Kaip dažnai** | Valandomis, dienomis, kas savaitę, kas mėnesį — arba niekada |
-| **Diegti atnaujinimus automatiškai** | Pagal numatymą išjungta. Diegia jūsų žemiau nustatytu laiku |
-| **Diegti** | Paros laikas automatiniam diegimui — pasirinkite tokį, kai vejapjovė paprastai stovi stotelėje |
-| **Grąžinama versija** | Grįžti prie ankstesnės versijos (tik v1.44.0 ir naujesnės) |
+## 🔔 Atnaujinimai — atskira kortelė
 
-Jis **niekada nieko nediegia, kol vejapjovė dirba** — jei **bet kuri** paskyros vejapjovė pjauna, yra pristabdyta,
-grįžta į stotelę ar važiuoja atgal, atnaujinimas laukia, kol visos bus stotelėje arba neveiklios, užuot praleidęs tą dieną
-(nuo v2.8.1 tikrinamos visos vejapjovės, ne tik rodoma ekrane).
-
-**v2.8.1 vieną kartą įjungia automatinius atnaujinimus kiekviename diegime** (čia nustatytu laiku, kai visos vejapjovės
-neveiklios) ir apie tai praneša; išjunkite juos čia, ir jie liks išjungti. Linux ir macOS sistemose atnaujinimas, prieš
-pakeisdamas bet kurį failą, įdiegia naujos versijos paketus.
-
-**Diegti** veikia pagal jūsų **Laiko juostos** skiltį aukščiau, o ne pagal
-ją talpinančios mašinos laikrodį — NAS ar serveris labai dažnai nustatytas į UTC. Pataisyta v1.45.0.
-
-**Docker** ir **Home Assistant** sistemose Toolkit negali pats savęs pakeisti, todėl jo paties automatinio diegimo
-valdikliai ten paslėpti: Docker atnaujinamas su `docker compose pull` (skirtuke „Atnaujinimai“ yra nuoseklios
-**Įjungti automatinius atnaujinimus** instrukcijos su Watchtower, v2.8.1), o Home Assistant sistemoje Toolkit
-priedui įjungia paties Home Assistant **Auto update** ir **Watchdog** (v2.8.1) ir čia rodo abu
-jungiklius.
-
-Siūlomi tik tikri leidimai; testinės versijos niekada nereklamuojamos. Tikrinimas paklausia GitHub viešo
-leidimų puslapio, kokia yra naujausia versija — nieko apie jus ar jūsų vejapjovę nesiunčiama, ir galite
-tai visiškai išjungti.
-
-Docker ir Home Assistant rodo pranešimą, bet atnaujinami savaip — žr.
-**[Atnaujinimas](Updating-lt)**.
+Atnaujinimai nėra Nustatymų skiltis: nuo **v2.7.1** tai atskira kortelė **Atnaujinimai**, po Nustatymų. Atnaujinimų
+tikrinimas, automatinis diegimas, diegimo laikas ir **Versija, į kurią grąžinti** — visa tai ten; žr. **[Atnaujinimas](Updating-lt)**.
 
 ## Nerandate nustatymo?
 

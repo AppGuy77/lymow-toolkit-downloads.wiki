@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Remote-Tab) · [🇳🇱 Nederlands](Remote-Tab-nl) · [🇩🇪 Deutsch](Remote-Tab-de) · [🇫🇷 Français](Remote-Tab-fr) · [🇪🇸 Español](Remote-Tab-es) · [🇩🇰 Dansk](Remote-Tab-da) · [🇫🇮 Suomi](Remote-Tab-fi) · [🇸🇪 Svenska](Remote-Tab-sv) · **🇨🇿 Čeština** · [🇸🇰 Slovenčina](Remote-Tab-sk) · [🇭🇺 Magyar](Remote-Tab-hu) · [🇪🇪 Eesti](Remote-Tab-et) · [🇱🇻 Latviešu](Remote-Tab-lv) · [🇱🇹 Lietuvių](Remote-Tab-lt) · [🇮🇹 Italiano](Remote-Tab-it) · [🇵🇹 Português](Remote-Tab-pt)
+🌐 [🇬🇧 English](Remote-Tab) · [🇳🇱 Nederlands](Remote-Tab-nl) · [🇩🇪 Deutsch](Remote-Tab-de) · [🇫🇷 Français](Remote-Tab-fr) · [🇪🇸 Español](Remote-Tab-es) · [🇩🇰 Dansk](Remote-Tab-da) · [🇫🇮 Suomi](Remote-Tab-fi) · [🇸🇪 Svenska](Remote-Tab-sv) · **🇨🇿 Čeština** · [🇸🇰 Slovenčina](Remote-Tab-sk) · [🇭🇺 Magyar](Remote-Tab-hu) · [🇪🇪 Eesti](Remote-Tab-et) · [🇱🇻 Latviešu](Remote-Tab-lv) · [🇱🇹 Lietuvių](Remote-Tab-lt) · [🇮🇹 Italiano](Remote-Tab-it) · [🇵🇹 Português](Remote-Tab-pt) · [🇨🇳 简体中文](Remote-Tab-zh) · [🇵🇱 Polski](Remote-Tab-pl) · [🇭🇷 Hrvatski](Remote-Tab-hr) · [🇸🇮 Slovenščina](Remote-Tab-sl) · [🇳🇴 Norsk bokmål](Remote-Tab-nb) · [🇲🇾 Bahasa Melayu](Remote-Tab-ms) · [🇮🇳 தமிழ்](Remote-Tab-ta)
 
 # 📷 Karta Ovládání
 
@@ -50,7 +50,7 @@ ovladače samo spustí kameru na celé obrazovce**, takže na telefonu mezi tím
 a vypíná kameru i ovládací prvky. **Nastavit ovladač** (Ovládání → Možnosti ovládání) vás tím provede jednou pro každý
 druh zařízení — najděte ho, zvolte nahoru / dolů / doleva / doprava, přiřaďte tlačítka — a ✓ ukazuje, když je druh
 zařízení nastaven. Analogová páčka je proporcionální; **D-pad** řídí podle nastavení Odezva šipek. Výzvy na obrazovce
-(například „Zapnout nože?“) lze zodpovědět z ovladače. Řídí jen tehdy, když běží obraz živé kamery, stejně jako joystick.
+(například „Zapnout nože sekačky?“) lze zodpovědět z ovladače. Řídí jen tehdy, když běží obraz živé kamery, stejně jako joystick.
 Většina ovladačů Xbox, PlayStation a MFi funguje bez nastavování.
 
 **Který ovladač** *(v2.12.2)*. Některé Bluetooth náhlavní soupravy se v prohlížeči zobrazí jako herní ovladač. Ovladač, na kterém v **Nastavit ovladač** stisknete tlačítko, je ten, který dálkové ovládání čte, a pro tento druh zařízení se zapamatuje; na kartě Dálkové ovládání najeďte myší na **Připojeno** nebo **Žádné**, abyste viděli, kterému ovladači Toolkit naslouchá. Je-li zapamatovaný ovladač vypnutý, dálkové ovládání ukazuje Žádné, i když je náhlavní souprava zapnutá.
@@ -79,7 +79,7 @@ nože zastaví. Na 4G se po celou dobu spotřebovávají mobilní data.
 
 **Na telefonu spustíte kameru klepnutím na obraz** *(v2.7.1)*. Místo posouvání k tlačítku klepněte na oblast kamery — je na ní **Klepnutím spustíte kameru** — a ta se sama spustí a přejde na celou obrazovku na šířku. Joystick vždy sedí nad vším ostatním. **Minimapa polohy je přizpůsobena velikosti vaší obrazovky**, zavře se klepnutím a znovu se otevře tlačítkem **mapy** v rohu, takže nikdy nezakrývá joystick ani tlačítka nožů.
 
-**Rychlost jízdy** se dá nastavit přímo tam na kartě Ovládání.
+**Max. rychlost jízdy** se dá nastavit přímo tam na kartě Ovládání.
 
 > **Poznámka k „rychlosti jízdy při sekání“:** *sekací* rychlost sekačky se nastavuje na začátku
 > sekání, ne živě. Neexistuje žádný cloudový příkaz, který by změnil, jak rychle jede během sekání —
@@ -94,7 +94,7 @@ nože zastaví. Na 4G se po celou dobu spotřebovávají mobilní data.
   joystick nikdy nemůže řídit jednu sekačku podle obrazu z kamery jiné sekačky.
 - **Stránka, která zmizí uprostřed jízdy** (zavřená karta prohlížeče, zamčený telefon, ztracená síť), nemůže
   poslat svůj povel k zastavení, a tak ho pošle Toolkit: sekačka se zastaví do sekundy a protokol událostí
-  uvede **Dálkové ovládání: sekačka byla zastavena — stránka, která ji řídila, se odmlčela**.
+  uvede **🛑 Dálkové ovládání: sekačka byla zastavena** (… ovládající stránka se uprostřed jízdy odmlčela).
 - **Sekačka ponechaná v dálkovém ovládání** Toolkitem — nože vypnuté, nikdo ji neřídí ani nesleduje její
   kameru — je z něj asi po minutě vyvedena; probíhající sekání se pozastaví, nikdy nezruší. Dálkového
   ovládání spuštěného z oficiální aplikace se to nikdy nedotkne. Se zapnutou volbou **Ponechat kameru zapnutou**
@@ -121,7 +121,7 @@ Kamera streamuje, ať už je sekačka na vaší domácí **Wi-Fi**, nebo venku n
   **Nastavení → Kamera — úrovně signálu** ukazuje síť každé sekačky: Wi-Fi, ke které se připojila, její adresu a zda
   odpovídá.
 - Stav **vám vždy řekne, na kterém spojení jste**, takže víte, kdy utrácíte mobilní data. Na telefonu je krátký — **🛜** pro Wi-Fi, **4G** pro mobilní síť — místo dlouhého řádku, který dřív utíkal za okraj obrazovky *(v2.7.1)*.
-- **Mimo domov — a také když se přímé spojení nepodaří navázat — přichází obraz „přes Toolkit“** (v2.1.8):
+- **Mimo domov — a také když se přímé spojení nepodaří navázat — přichází obraz „WiFi přes Toolkit“** (v2.1.8):
   Toolkit si vyzvedne obraz z kamery sekačky přes vaši domácí síť a přepošle vám ho svým vlastním přihlášeným
   spojením — přes odkaz pro přístup mimo domov, přes Home Assistant i přes Nabu Casa. Když relé obraz zobrazit
   nemůže, stav přesně řekne proč.
@@ -133,7 +133,7 @@ Kamera streamuje, ať už je sekačka na vaší domácí **Wi-Fi**, nebo venku n
   rychlé, a jakmile se naváže vlastní **přímé spojení Wi-Fi** sekačky, přepne se na něj — se stejným zpožděním, nikdy
   přes cloud. Pokud se přímé spojení nepodaří navázat, obraz zůstane, jaký byl, **Protokol událostí** řekne proč a v tomto
   prohlížeči se o něj Toolkit dalších 30 minut znovu nepokusí.
-- Ovládací prvek **Spojení kamery** (**Auto / Wi-Fi / 4G**) vám umožní si to vynutit. Nechte ho na
+- Ovládací prvek **Spojení kamery** (**Auto / WiFi / 4G**) vám umožní si to vynutit. Nechte ho na
   **Auto**, nebo zvolte **4G**, pokud vaše sekačka běží vždy jen na mobilní síti. Je na obou pohledech kamery,
   v celoobrazovkovém režimu i u každé kamery v mřížce — jedno nastavení pro každou sekačku, uložené na serveru,
   takže je stejné na každém zařízení, ze kterého se přihlásíte, a vždy se vrátí k vaší poslední volbě. Sekačka,
@@ -167,12 +167,12 @@ Kamera streamuje, ať už je sekačka na vaší domácí **Wi-Fi**, nebo venku n
   (Wireless → Professional). Když je kterékoli z nich vypnuté, kamera přes Wi-Fi se nikdy nepřipojí — ani
   v Toolkitu, *ani* v oficiální aplikaci Lymow — zatímco 4G dál funguje. Ověřený funkční příklad najdete
   v **[Řešení potíží](Troubleshooting-cs)**.
-- Sekačka musí být **probuzená**. Kamera, která hlásí „starting…“ a nikdy nedorazí, je nejčastěji
+- Sekačka musí být **probuzená**. Kamera, která hlásí „spouští se…“ a nikdy nedorazí, je nejčastěji
   sekačka, která spí nebo je v nabíjecí stanici s nenapájenou kamerou — probuďte ji a zkuste to se
   sekačkou mimo stanici.
 - Spouštění přes 4G je sledováno: pokud žádné video nedorazí, **jednou** to automaticky zkusí znovu
   a pak vám jasně řekne, že se to nepodařilo spustit, místo aby se to nekonečně točilo.
-- Přenos, který vypadne uprostřed streamu, hlásí **„connection lost“**, místo aby to vypadalo, že
+- Přenos, který vypadne uprostřed streamu, hlásí **„Spojení ztraceno · čeká se…“**, místo aby to vypadalo, že
   se pořád spouští.
 
 Více v **[Řešení potíží](Troubleshooting-cs)**.
@@ -188,7 +188,7 @@ Toolkit teď během řízení ukazuje **skutečný** stav:
 - **Nabíjí se** nebo **Nabito**, když stojí v nabíjecí stanici a odebírá energii.
 - **Vrací se do stanice**, když míří domů se dobít.
 - **Sekání pozastaveno**, když je pod tím nedokončené sekání — přičemž **Pokračovat** je stále dostupné.
-- **Čeká**, když se opravdu nic jiného neděje.
+- **Čeká se**, když se opravdu nic jiného neděje.
 
 Nezpracovaný stavový kód se stále zobrazuje pod tím, takže se před vámi nic neskrývá.
 
@@ -215,7 +215,7 @@ k otestování, že je motor nožů v pořádku.
 Power, Turbo — takže Toolkit ukazuje názvy, ne vymyšlené hodnoty RPM. (*Naměřené* otáčky, kterými
 se nůž skutečně točí, jsou vidět v diagnostice **[Pokročilá data](Advanced-Data-Tab-cs)**.)
 
-**Rychlost nožů jsou čtyři tlačítka** — Eco, Standard, Power, Turbo. Vyberte jedno a pak stiskněte **Použít**.
+**Rychlost nožů jsou čtyři tlačítka** — Eco, Standard, Power, Turbo. Vyberte jedno a pak stiskněte **Použít nastavení**.
 
 **Vidíte to, co nože skutečně dělají.** Dokud se nože točí, rozsvícené tlačítko je rychlost,
 kterou opravdu běží, ne ta, kterou jste vybrali — stisknutí Turbo bez stisknutí Použít
@@ -226,20 +226,20 @@ zjistit, je Toolkit **zastaví**, místo aby vám ukazoval neznámou hodnotu.
 
 Ruční řízení už neznamená opustit obraz. V celoobrazovkovém zobrazení této karty získáte:
 
-- **Tlačítka rychlosti nožů** — Eco, Std, Pwr, Turbo a **Off**. Od verze **v2.7.1** jsou to těsný řádek **vycentrovaný přímo pod stavovým řádkem**, takže už nezakrývají tlačítko mapy v rohu. Pokud se nože už točí, klepnutím na rychlost ji rovnou změníte. Pokud jsou vypnuté, klepnutím na některou je **spustíte**, takže se to nejdřív zeptá a stále to vyžaduje živou kameru.
-- **Rychlost jízdy** a **výška sekání** podél spodního okraje. Rychlost jízdy se použije okamžitě
+- **Tlačítka rychlosti nožů** — Eco, Std, Pwr, Turbo a **Vypnuto**. Od verze **v2.7.1** jsou to těsný řádek **vycentrovaný přímo pod stavovým řádkem**, takže už nezakrývají tlačítko mapy v rohu. Pokud se nože už točí, klepnutím na rychlost ji rovnou změníte. Pokud jsou vypnuté, klepnutím na některou je **spustíte**, takže se to nejdřív zeptá a stále to vyžaduje živou kameru.
+- **Jízda** (rychlost jízdy) a **Žací ústrojí** (výška sekání) podél spodního okraje. Rychlost jízdy se použije okamžitě
   (na sekačku se nic nepošle, dokud opravdu nezačnete řídit); výška sekání se odešle, když posuvník
   pustíte.
-- **Tlačítka úloh** — **Pokračovat / Pozastavit**, **Do stanice** a **Zrušit úlohu** — takže můžete sekačku zastavit, poslat do stanice nebo v ní pokračovat, aniž byste opustili video. Pokud se sekačka zastavila kvůli poruše, banner vám řekne proč a tlačítko Do stanice se změní na **⚠ Vymazat poruchu**. Stejná tlačítka najdete i u vyskakovací kamery na kartě Přehled, která už není jen ke sledování.
+- **Tlačítka úloh** — **Spustit sekání / Pozastavit / Pokračovat**, **Do stanice** a **Zrušit úlohu** — takže můžete sekačku zastavit, poslat do stanice nebo v ní pokračovat, aniž byste opustili video. Pokud se sekačka zastavila kvůli poruše, banner vám řekne proč a tlačítko Do stanice se změní na **⚠ Vymazat poruchu**. Stejná tlačítka najdete i u vyskakovací kamery na kartě Přehled, která už není jen ke sledování.
 
 **Dálkové ovládání za vás vymaže poruchu.** Sekačka zastavená kvůli chybě se při pohybu joystickem nerozjede, dokud chybu nevymažete. Od **v1.53.0** se při otevření kamery pro ruční řízení sekačky automaticky vymaže porucha, která ji zastavila, takže se rozjede hned, jakmile s ní zamíříte — dostanete zprávu, že se tak stalo.
 
 Od verze **v1.50.2** posuvník výšky sekání **sleduje stav sekačky** — ukazuje výšku pro sekání,
 průchod nebo zaparkování, kterou sekačka skutečně používá, a nastaví se na sekačce, když se spustí
-vzdálená kamera. Volitelný přepínač **Zapamatovat moje nastavení Ovládání** místo toho použije výšku, kterou
+vzdálená kamera. Volitelný přepínač **Uložit moje nastavení** místo toho použije výšku, kterou
 jste tu naposledy použili. Žací ústrojí se nikdy nepohne, dokud aktivně probíhá sekání.
 
-**Off** zastaví nože a vystoupí z dálkového ovládání — kamera dál streamuje a joystick zůstává živý,
+**Vypnuto** zastaví nože a vystoupí z dálkového ovládání — kamera dál streamuje a joystick zůstává živý,
 takže jeho pohybem se rovnou vrátíte zpět.
 
 ### Zobrazit na kameře *(v2.9)*
@@ -302,7 +302,10 @@ záznam zase převezme *(v2.13.1)*.
 
 Také v oficiální aplikaci, takže tohle jsou skutečná nastavení sekačky:
 
-- **Záložní spojení 4G / mobilní síť** — zapněte nebo vypněte mobilní spojení sekačky.
+- **Priorita sítě** — v **Nastavení → Připojení** (vypínač 4G neexistuje): **Přednostně WiFi** — sekačka
+  používá Wi-Fi, když je k dispozici, a když Wi-Fi vypadne, sama přepne na 4G — nebo **Přednostně 4G** — vždy
+  používá mobilní data, když je 4G k dispozici, a mohou být účtovány poplatky za mobilní data. Je to stejné nastavení jako
+  v oficiální aplikaci Nastavení → Síť → Priorita sítě. Které spojení používá *kamera*, určuje volba **Spojení kamery** výše.
 - **Světlo** — kulaté tlačítko 💡 na kameře zapíná nebo vypíná světla. Ukazuje to, co hlásí
   **samotná sekačka**: vaše klepnutí platí, dokud ho pozdější hlášení samotné sekačky nepotvrdí, a pokud
   sekačka příkaz zahodí, Toolkit ho odešle znovu, až třikrát, než zobrazí stav sekačky a uvede to
@@ -318,5 +321,5 @@ Také v oficiální aplikaci, takže tohle jsou skutečná nastavení sekačky:
   přijme, nic z toho, co pak se světlem udělá sama, se proti ní už neposílá zpět.
 
 Stejné tlačítko je i vedle stavu sekačky v **[Přehledu](Overview-Tab-cs)**. Světla podle časovače
-najdete v **Jízda v noci se světly** v **[Nastavení](Settings-Tab-cs)** — tento plán je uložený
+najdete v **V noci jezdit se světly** v **[Nastavení](Settings-Tab-cs)** — tento plán je uložený
 přímo v sekačce.

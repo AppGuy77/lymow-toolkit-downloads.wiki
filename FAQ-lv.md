@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](FAQ) · [🇳🇱 Nederlands](FAQ-nl) · [🇩🇪 Deutsch](FAQ-de) · [🇫🇷 Français](FAQ-fr) · [🇪🇸 Español](FAQ-es) · [🇩🇰 Dansk](FAQ-da) · [🇫🇮 Suomi](FAQ-fi) · [🇸🇪 Svenska](FAQ-sv) · [🇨🇿 Čeština](FAQ-cs) · [🇸🇰 Slovenčina](FAQ-sk) · [🇭🇺 Magyar](FAQ-hu) · [🇪🇪 Eesti](FAQ-et) · **🇱🇻 Latviešu** · [🇱🇹 Lietuvių](FAQ-lt) · [🇮🇹 Italiano](FAQ-it) · [🇵🇹 Português](FAQ-pt)
+🌐 [🇬🇧 English](FAQ) · [🇳🇱 Nederlands](FAQ-nl) · [🇩🇪 Deutsch](FAQ-de) · [🇫🇷 Français](FAQ-fr) · [🇪🇸 Español](FAQ-es) · [🇩🇰 Dansk](FAQ-da) · [🇫🇮 Suomi](FAQ-fi) · [🇸🇪 Svenska](FAQ-sv) · [🇨🇿 Čeština](FAQ-cs) · [🇸🇰 Slovenčina](FAQ-sk) · [🇭🇺 Magyar](FAQ-hu) · [🇪🇪 Eesti](FAQ-et) · **🇱🇻 Latviešu** · [🇱🇹 Lietuvių](FAQ-lt) · [🇮🇹 Italiano](FAQ-it) · [🇵🇹 Português](FAQ-pt) · [🇨🇳 简体中文](FAQ-zh) · [🇵🇱 Polski](FAQ-pl) · [🇭🇷 Hrvatski](FAQ-hr) · [🇸🇮 Slovenščina](FAQ-sl) · [🇳🇴 Norsk bokmål](FAQ-nb) · [🇲🇾 Bahasa Melayu](FAQ-ms) · [🇮🇳 தமிழ்](FAQ-ta)
 
 # BUJ
 
@@ -17,8 +17,8 @@ Nejautājiet par to Lymow atbalstam.
 Nē. Tas ir bezmaksas un atvērtā koda (GNU AGPL v3).
 
 **Vai tas aizstāj oficiālo lietotni?**
-Nē — tas to papildina. Kartēšana (zonu zīmēšana, sadalīšana, apvienošana) joprojām notiek
-oficiālajā lietotnē. Viss pārējais šeit parasti ir ērtāk.
+Nē — tas to papildina. Dažas lietas, piemēram, programmaparatūras atjauninājumi, joprojām tiek veiktas
+oficiālajā lietotnē. Kartes rediģēšana darbojas abās: kopš v2.11.0 Toolkit **[Tālvadības cilne](Remote-Tab-lv)** pārdēvē, dzēš, apvieno un sadala zonas un ar **✏️ Rediģēt karti** izveido zonas, aizliegtās zonas un kanālus, vadot pļāvēju.
 
 **Vai tas anulēs manu garantiju?**
 Tas sazinās ar jūsu pļāvēju tāpat kā oficiālā lietotne, izmantojot jūsu pašu kontu. Bet jūs esat
@@ -29,10 +29,10 @@ atbildīgs par garantijas noteikumu un vietējo likumu ievērošanu. Skatiet
 
 ### Vai varu lietot Toolkit savā valodā?
 
-Jā. Iestatījumi → **Valoda** piedāvā 17 valodas, un pierakstīšanās ekrānā ir tas pats selektors.
+Jā. Iestatījumi → **Valoda** piedāvā 24 valodas, un pierakstīšanās ekrānā ir tas pats selektors.
 Izvēle tiek saglabāta serverī, tāpēc katra ierīce, kas atver Toolkit, tai seko. Wiki lapas,
 kas pastāv jūsu valodā, no pogas 📚 tiek saistītas jūsu valodā; vēl netulkotās lapas
-atveras angliski. Skatiet [Iestatījumi](Settings-Tab#-language-).
+atveras angliski. Skatiet [Iestatījumi](Settings-Tab-lv#-valoda-).
 
 ## Darbināšana
 
@@ -59,7 +59,7 @@ Jā. Izvēlieties pļāvēju galvenē. Katra pļāvēja karte tiek turēta sting
 nekad nenonāktu pie nepareizā.
 
 **Kuri reģioni tiek atbalstīti?**
-ASV, Eiropa, Sidneja, Honkonga un Singapūra — izvēlieties to, kuram pieder jūsu Lymow konts.
+ASV austrumi (Ohaio) — Amerika, Eiropa (Īrija), Āzija un Klusais okeāns (Sidneja), Āzija un Klusais okeāns (Honkonga) un Āzija un Klusais okeāns (Singapūra) — izvēlieties to, kuram pieder jūsu Lymow konts.
 
 ---
 
@@ -95,10 +95,10 @@ skaitli, ko pļāvējs noapaļoja līdz maksimumam, tāpēc asmens **visu laiku 
 Nosaukumu rādīšana ir godīga. *Izmērītie* apgriezieni ir
 **[Papildu datu](Advanced-Data-Tab-lv)** diagnostikā.
 
-**Kāpēc nevaru mainīt pļaušanas ātrumu pļaušanas laikā?**
-Tam nav mākoņa komandas — oficiālajā lietotnē šī vadīkla darbojas tikai caur Bluetooth. Pļaušanas
-ātrums tiek piemērots pļaušanas **sākumā**. Toolkit nerāda slīdni, kas neko
-nedarītu.
+**Vai varu mainīt pļaušanas ātrumu pļaušanas laikā?**
+Jā, kopš v2.13: kamēr notiek pļaušana, **Pļāvēja iestatījumi** rāda paneli **Tikai šī pļaušana** — pļaušanas augstums, pļaušanas ātrums un asmeņu ātrums
+pašreizējai pļaušanai, neskarot jūsu saglabātos zonu iestatījumus. Ja lietojat tos, kamēr pļāvējs pļauj, tas
+pauzē, veic izmaiņas un turpina; panelis pasaka, vai pļāvējs tās pieņēma.
 
 **Kāpēc teikts „precizitāte”, nevis „pareizība”?**
 Jo tās ir dažādas lietas, un skaitlis, ko ziņo pļāvējs, ir pirmā. **Precizitāte**
@@ -114,8 +114,8 @@ apstiprinātā LoRa mirušajā zonā, kur pļāvējs labi orientējas pēc kamer
 uzvar stingrākais iestatījums. Skatiet **[RTK un savienojuma karstuma kartes](RTK-and-Link-Heat-Maps-lv)**.
 
 **Mana stacija ir garāžā, un pļāvējs neizbrauc. Ko iestatīt?**
-Palieliniet **Izlaist pie stacijas** — pieejams gan precizitātes aizsardzībai, gan savienojuma aizsardzībai, līdz
-15 m. Šajā rādiusā aizsardzības klusē, un tas ir pareizi: Lymow pašu dokošana un izbraukšana izmanto kameru, nevis
+Palieliniet **Izlaist stacijas tuvumā** — pieejams gan precizitātes aizsardzībai, gan savienojuma aizsardzībai, līdz
+15 m. Šajā rādiusā aizsardzības klusē, un tas ir pareizi: Lymow paša pieslēgšanās stacijai un izbraukšana izmanto kameru, nevis
 satelītu fiksāciju.
 
 **Atvēru iestatījumu logu tikai paskatīties, un tagad mani iestatījumi ir mainījušies.**
@@ -128,7 +128,7 @@ Svaigums ieskaita tikai zonas, kuru nopļaušanu patiešām ziņojusi **pabeigta
 neminas. Pārtraukta pļaušana neskaitās.
 
 **Kāpēc satelīta fotoattēls ir nobīdīts attiecībā pret manām zonām?**
-Satelītattēli parasti ir nobīdīti par pāris metriem. Izmantojiet **🔓 Bloķēt / izlīdzināt attēlu**, lai pārvilktu
+Satelītattēli parasti ir nobīdīti par pāris metriem. Izmantojiet **🔓 Atbrīvot attēlu**, lai pārvilktu
 *fotoattēlu* vietā — **jūsu zonas nekad nepārvietojas**. Salāgojums ir viens iestatījums katrai vietai un attēlu
 pakalpojumu sniedzējam, kopīgs visiem tur esošajiem pļāvējiem, katrai pārlūkprogrammai un kameru minikartēm. Ja ir divas vai vairāk RTK
 bāzes, katrai bāzei ir savs salāgojums: **Iestatījumi → Multiple RTK → Salāgot attēlu** *(v2.8.0)*.
@@ -139,15 +139,15 @@ to nemaz nevar.
 
 **Vai varu pārdēvēt zonu bez Bluetooth?**
 Jā, caur mākoni, un Toolkit nolasa karti atpakaļ, lai apstiprinātu, ka tas piemērots. Pārdēvējums
-redzams arī oficiālajā lietotnē.
+redzams arī oficiālajā lietotnē. Kopš v2.11.0 **[Tālvadības cilne](Remote-Tab-lv)** arī dzēš, apvieno un sadala zonas, un **✏️ Rediģēt karti** izveido jaunas zonas, aizliegtās zonas un kanālus un pārzīmē robežas, vadot pļāvēju ar tiešraides attēlu — viss bez Bluetooth.
 
 **Vai tas atbalsta tikai perimetra vai tikai vidus pļaušanu?**
 Pļaušanas secība piedāvā **Vispirms vidus**, **Vispirms perimetrs** un **Tikai vidus**. Skatiet
 **[Pļaušanas iestatījumi](Cutting-Settings-Explained-lv)**.
 
 **Vai varu eksportēt savus datus?**
-Jā — RTK žurnāli eksportējas CSV/TXT formātā, Notikumu žurnālam ir **📋 Kopēt** un **⬇️ Lejupielādēt (.txt)**, un kartes rezerves kopijas var
-lejupielādēt kā `.zip` no datora pārlūkprogrammas.
+Jā — RTK žurnāli eksportējas CSV/TXT formātā, Notikumu žurnālam ir **📋 Kopēt** un **⬇️ Lejupielādēt (.txt)**, un **Iestatījumi → Rezerves kopija un atjaunošana → Lejupielādēt iestatījumus** vienā failā saglabā visus iestatījumus, kā arī nopļauto krāsojumu, svaiguma ierakstu un karstuma kartes. Kartes
+rezerves kopijas ir atjaunošanas punkti, kas glabājas jūsu Lymow kontā (**Iestatījumi → Kartes**).
 
 ---
 
@@ -179,11 +179,11 @@ Toolkit datu mapē jūsu datorā.
 
 **Vai attālā saite ir droša?**
 Tā atver jūsu informācijas paneli internetam, aizsargātu ar paneļa paroli. Lietojiet stipru,
-unikālu paroli vai palieciet pie lokālā tīkla/VPN piekļuves. Tā ir izslēgta, kamēr to neieslēdzat. Skatiet
+unikālu paroli vai palieciet pie lokālā tīkla/VPN piekļuves. Pēc noklusējuma tā ir ieslēgta; izslēdziet **Attālā piekļuve** (joslā informācijas paneļa augšpusē), un saite tiek slēgta, nevis tikai paslēpta. Skatiet
 **[Attālā piekļuve](Remote-Access-and-Phone-lv)**.
 
-**Kāpēc Windows Defender atzīmē .exe?**
-Neparakstīta instalētāja viltus trauksme. Lietojiet **`.msi`**. Detaļas sadaļā
+**Kāpēc Windows Defender atzīmēja .exe?**
+Neparakstīta instalētāja viltus trauksme. `.exe` vairs netiek publicēts — Windows instalētājs ir **`.msi`**, un Defender to neaiztiek. Detaļas sadaļā
 **[Instalēšana Windows](Install-Windows-lv)**.
 
 ---

@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Home) · [🇳🇱 Nederlands](Home-nl) · [🇩🇪 Deutsch](Home-de) · [🇫🇷 Français](Home-fr) · [🇪🇸 Español](Home-es) · [🇩🇰 Dansk](Home-da) · **🇫🇮 Suomi** · [🇸🇪 Svenska](Home-sv) · [🇨🇿 Čeština](Home-cs) · [🇸🇰 Slovenčina](Home-sk) · [🇭🇺 Magyar](Home-hu) · [🇪🇪 Eesti](Home-et) · [🇱🇻 Latviešu](Home-lv) · [🇱🇹 Lietuvių](Home-lt) · [🇮🇹 Italiano](Home-it) · [🇵🇹 Português](Home-pt)
+🌐 [🇬🇧 English](Home) · [🇳🇱 Nederlands](Home-nl) · [🇩🇪 Deutsch](Home-de) · [🇫🇷 Français](Home-fr) · [🇪🇸 Español](Home-es) · [🇩🇰 Dansk](Home-da) · **🇫🇮 Suomi** · [🇸🇪 Svenska](Home-sv) · [🇨🇿 Čeština](Home-cs) · [🇸🇰 Slovenčina](Home-sk) · [🇭🇺 Magyar](Home-hu) · [🇪🇪 Eesti](Home-et) · [🇱🇻 Latviešu](Home-lv) · [🇱🇹 Lietuvių](Home-lt) · [🇮🇹 Italiano](Home-it) · [🇵🇹 Português](Home-pt) · [🇨🇳 简体中文](Home-zh) · [🇵🇱 Polski](Home-pl) · [🇭🇷 Hrvatski](Home-hr) · [🇸🇮 Slovenščina](Home-sl) · [🇳🇴 Norsk bokmål](Home-nb) · [🇲🇾 Bahasa Melayu](Home-ms) · [🇮🇳 தமிழ்](Home-ta)
 
 # Lymow Toolkit -wiki
 
@@ -56,17 +56,18 @@ Lisäksi: **[Päivittäminen](Updating-fi)** · **[Asennuksen poisto](Uninstalli
 
 Kaksi tai useampi leikkuri yhtenä: **[Laivastotila](Fleet-Mode-fi)** — sijainnit, laivastokartta, laivaston ohjaimet, leikkurikohtaiset välilehdet, laivastokalenteri, kameraruudukko ja asetusten lähetys.
 
-## Käyttö — viisi välilehteä
+## Käyttö — kuusi välilehteä
 
-Ohjauspaneelissa on viisi välilehteä. Jokaisella on täällä oma sivunsa:
+Ohjauspaneelissa on kuusi välilehteä. Jokaisella on täällä oma sivunsa:
 
 | Välilehti | Mitä siellä on |
 |---|---|
 | 📊 **[Yleiskuva](Overview-Tab-fi)** | Reaaliaikainen tila, kartta, päällykset sekä Leikkaa / Keskeytä / Latausasemalle -painikkeet |
-| 📷 **[Kauko-ohjaus](Remote-Tab-fi)** | Livekamera, aja itse, terien pyöritys, LED, 4G päälle/pois |
+| 📷 **[Kauko-ohjaus](Remote-Tab-fi)** | Livekamera, aja itse, terien pyöritys, valo, WiFi / 4G -kamerayhteys, Muokkaa karttaa |
 | 🗓️ **[Kalenteri ja aikataulutus](Calendar-and-Scheduling-fi)** | Leikkuuhistorian kalenteri, tuoreus ja aikataulutus |
 | 📜 **[Lisätiedot](Advanced-Data-Tab-fi)** | Tapahtumaloki, diagnostiikka, RTK-lokit, viennit |
 | ⚙️ **[Asetukset](Settings-Tab-fi)** | Turvavahdit, kartan varmuuskopiot, tili, yövalot, **aikavyöhyke**, yksiköt, etäkäyttö |
+| ⬆️ **[Päivitykset](Updating-fi)** | Päivitysten tarkistus, automaattiset päivitykset, palautus aiempaan versioon |
 
 ## Syvemmälle
 
@@ -85,7 +86,7 @@ Ohjauspaneelissa on viisi välilehteä. Jokaisella on täällä oma sivunsa:
 
 Jokainen sovelluksen termi on määritelty **sovelluksen sisällä** — napauta **📖**-kuvaketta versionumeron vieressä. Se on ryhmitelty
 välilehdittäin, siitä voi hakea, se avaa jokaisen lyhenteen, selittää mitä kunkin asetuksen vaihtoehdot tekevät ja kattaa
-kaikki 113 leikkurin virhe- ja varoituskoodia. Se avautuu sille välilehdelle, jota jo katsot.
+kaikki 152 leikkurin virhe- ja varoituskoodia. Se avautuu sille välilehdelle, jota jo katsot.
 
 ## Kun jokin on vialla
 
@@ -115,5 +116,4 @@ toimivat paremmin [issue-raportteina](https://github.com/AppGuy77/lymow-toolkit-
 ## Kiitokset
 
 **[d3dfantasy99/Lymow-HA](https://github.com/d3dfantasy99/Lymow-HA)** — Lymow One -leikkurin Home Assistant
--integraatio ja se laiteprotokollan luotettava lähde, jolle tämä projekti rakentuu.
-Suuret kiitokset sille projektille ja sen tekijöille.
+-integraatio, joka auttoi tämän projektin alkuun. Suuret kiitokset sille projektille ja sen tekijöille.

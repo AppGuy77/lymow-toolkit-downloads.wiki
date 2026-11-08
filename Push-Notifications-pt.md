@@ -1,8 +1,8 @@
-🌐 [🇬🇧 English](Push-Notifications) · [🇳🇱 Nederlands](Push-Notifications-nl) · [🇩🇪 Deutsch](Push-Notifications-de) · [🇫🇷 Français](Push-Notifications-fr) · [🇪🇸 Español](Push-Notifications-es) · [🇩🇰 Dansk](Push-Notifications-da) · [🇫🇮 Suomi](Push-Notifications-fi) · [🇸🇪 Svenska](Push-Notifications-sv) · [🇨🇿 Čeština](Push-Notifications-cs) · [🇸🇰 Slovenčina](Push-Notifications-sk) · [🇭🇺 Magyar](Push-Notifications-hu) · [🇪🇪 Eesti](Push-Notifications-et) · [🇱🇻 Latviešu](Push-Notifications-lv) · [🇱🇹 Lietuvių](Push-Notifications-lt) · [🇮🇹 Italiano](Push-Notifications-it) · **🇵🇹 Português**
+🌐 [🇬🇧 English](Push-Notifications) · [🇳🇱 Nederlands](Push-Notifications-nl) · [🇩🇪 Deutsch](Push-Notifications-de) · [🇫🇷 Français](Push-Notifications-fr) · [🇪🇸 Español](Push-Notifications-es) · [🇩🇰 Dansk](Push-Notifications-da) · [🇫🇮 Suomi](Push-Notifications-fi) · [🇸🇪 Svenska](Push-Notifications-sv) · [🇨🇿 Čeština](Push-Notifications-cs) · [🇸🇰 Slovenčina](Push-Notifications-sk) · [🇭🇺 Magyar](Push-Notifications-hu) · [🇪🇪 Eesti](Push-Notifications-et) · [🇱🇻 Latviešu](Push-Notifications-lv) · [🇱🇹 Lietuvių](Push-Notifications-lt) · [🇮🇹 Italiano](Push-Notifications-it) · **🇵🇹 Português** · [🇨🇳 简体中文](Push-Notifications-zh) · [🇵🇱 Polski](Push-Notifications-pl) · [🇭🇷 Hrvatski](Push-Notifications-hr) · [🇸🇮 Slovenščina](Push-Notifications-sl) · [🇳🇴 Norsk bokmål](Push-Notifications-nb) · [🇲🇾 Bahasa Melayu](Push-Notifications-ms) · [🇮🇳 தமிழ்](Push-Notifications-ta)
 
 # Notificações push 🔔
 
-Notificações no ecrã de bloqueio do seu telemóvel — **Trabalho iniciado**, **Relvado da Frente concluído**, **Na base, a carregar**,
+Notificações no ecrã de bloqueio do seu telemóvel — **Corte iniciado**, **Zona concluída: Relvado da Frente**, **A regressar à estação para carregar — trabalho pendente**,
 **Erro: …** — **sem aplicação para instalar e sem Home Assistant**. Passam pelo próprio navegador do seu
 telemóvel, que é gratuito. *(v2.7.0)*
 
@@ -15,15 +15,15 @@ conta em lado nenhum nem qualquer serviço de terceiros nosso pelo meio.
 Abra **Definições → Acesso pelo telemóvel e notificações** *no telemóvel* e desça até **Notificações push**. A página verifica quatro coisas e mostra um ✅ ou
 um ❌ com o que fazer em cada uma:
 
-1. **Um endereço seguro (https).** Os navegadores só permitem push numa página https, por isso abra o Toolkit pela
+1. **Endereço seguro (https).** Os navegadores só permitem push numa página https, por isso abra o Toolkit pela
    sua **ligação remota** (o endereço `mower-xxxx.lymowtk.cc` — consulte **[Acesso remoto e o seu telemóvel](Remote-Access-and-Phone-pt)**),
    não pelo endereço de casa `http://192.168…`. Uma VPN não muda isto: continua a colocá-lo em http.
-2. **Instalado no ecrã principal.** Os telemóveis têm de correr o Toolkit a partir do seu ícone.
+2. **Aberto a partir do ícone no ecrã principal.** Os telemóveis têm de correr o Toolkit a partir do seu ícone.
    - **Android:** toque em **Instalar neste telemóvel** — um toque, o telemóvel pede para instalar.
-   - **iPhone:** a Apple não tem botão de instalar. Toque em **Mostra-me como adicionar o ícone** para ver os dois toques
+   - **iPhone:** a Apple não tem botão de instalar. Toque em **Mostre-me como adicionar o ícone** para ver os dois toques
      (Partilhar ⬆️ → **Adicionar ao ecrã principal**) e depois abra o Toolkit a partir do novo ícone. O interruptor
      desbloqueia-se por si.
-3. **Um navegador que suporte push.** O iPhone precisa de iOS 16.4 ou mais recente.
+3. **Este navegador suporta push.** O iPhone precisa de iOS 16.4 ou mais recente.
 4. **Não dentro do Home Assistant.** A partir do add-on, abra antes a ligação remota.
 
 A página mostra apenas o que se aplica ao dispositivo em que está: um telemóvel vê o seu próprio cartão para ligar e a
@@ -56,7 +56,7 @@ chegam aqui, pelo canal que estiver ligado, com o nome do robô como título e n
 **uma** notificação: quando a Lymow envia uma mensagem sobre alguma coisa, a mensagem do próprio Toolkit para o mesmo evento
 não é enviada também. Não há um interruptor separado — as notificações estão ligadas ou desligadas.
 
-Para isso, o Toolkit mantém o **nível de notificações da Lymow** do seu robô em **Todos** (Definições → Acesso pelo telemóvel e
+Para isso, o Toolkit mantém o **Nível de notificações** do seu robô em **Todos** (Definições → Acesso pelo telemóvel e
 notificações → **Notificações da própria Lymow**). É a mesma definição da aplicação oficial, por isso ambas mostram sempre
 o mesmo valor, e está aí bloqueada porque o Toolkit também usa estas mensagens para acordar e agir (consulte
 **[Dados avançados](Advanced-Data-Tab-pt)** → Tráfego na nuvem). O que chega ao seu telemóvel continua a ser escolhido em **Que
@@ -81,7 +81,7 @@ notificações**.
 ## Resolução de problemas
 
 - **O botão continua cinzento.** Leia a linha ❌ por cima dele: diz qual é a única coisa a corrigir.
-- **«As notificações estão bloqueadas para este site».** Respondeu Não permitir uma vez. Permita-as nas
+- **«As notificações estão bloqueadas para este site nas definições do navegador — permita-as e tente de novo».** Respondeu Não permitir uma vez. Permita-as nas
   definições do navegador do telemóvel para o endereço do Toolkit e depois volte.
 - **Um telemóvel deixou de receber mensagens.** Veja a sua linha: uma mensagem que não pôde ser entregue mostra
   aí o motivo. Se o serviço de push recusou a subscrição do telemóvel (a Apple diz

@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Install-macOS) · [🇳🇱 Nederlands](Install-macOS-nl) · [🇩🇪 Deutsch](Install-macOS-de) · [🇫🇷 Français](Install-macOS-fr) · [🇪🇸 Español](Install-macOS-es) · [🇩🇰 Dansk](Install-macOS-da) · [🇫🇮 Suomi](Install-macOS-fi) · [🇸🇪 Svenska](Install-macOS-sv) · **🇨🇿 Čeština** · [🇸🇰 Slovenčina](Install-macOS-sk) · [🇭🇺 Magyar](Install-macOS-hu) · [🇪🇪 Eesti](Install-macOS-et) · [🇱🇻 Latviešu](Install-macOS-lv) · [🇱🇹 Lietuvių](Install-macOS-lt) · [🇮🇹 Italiano](Install-macOS-it) · [🇵🇹 Português](Install-macOS-pt)
+🌐 [🇬🇧 English](Install-macOS) · [🇳🇱 Nederlands](Install-macOS-nl) · [🇩🇪 Deutsch](Install-macOS-de) · [🇫🇷 Français](Install-macOS-fr) · [🇪🇸 Español](Install-macOS-es) · [🇩🇰 Dansk](Install-macOS-da) · [🇫🇮 Suomi](Install-macOS-fi) · [🇸🇪 Svenska](Install-macOS-sv) · **🇨🇿 Čeština** · [🇸🇰 Slovenčina](Install-macOS-sk) · [🇭🇺 Magyar](Install-macOS-hu) · [🇪🇪 Eesti](Install-macOS-et) · [🇱🇻 Latviešu](Install-macOS-lv) · [🇱🇹 Lietuvių](Install-macOS-lt) · [🇮🇹 Italiano](Install-macOS-it) · [🇵🇹 Português](Install-macOS-pt) · [🇨🇳 简体中文](Install-macOS-zh) · [🇵🇱 Polski](Install-macOS-pl) · [🇭🇷 Hrvatski](Install-macOS-hr) · [🇸🇮 Slovenščina](Install-macOS-sl) · [🇳🇴 Norsk bokmål](Install-macOS-nb) · [🇲🇾 Bahasa Melayu](Install-macOS-ms) · [🇮🇳 தமிழ்](Install-macOS-ta)
 
 # Instalace na macOS
 
@@ -59,7 +59,7 @@ Dvakrát klikněte na **Lymow Toolkit** na Ploše. Otevře se **http://127.0.0.1
 
 Z **iPhonu/iPadu** ve stejné Wi-Fi použijte odkaz `http://<your-Mac's-IP>:8787`, který
 vypsal `install.sh`, a poté přes QR kód v aplikaci → **Přidat na plochu** si ji uložte jako
-tlačítko aplikace. (IP adresu najdete v  → Nastavení systému → Wi-Fi → Podrobnosti.) Pokud se macOS zeptá, zda povolit
+tlačítko aplikace. (IP adresu najdete v nabídce Apple → Nastavení systému → Wi-Fi → Podrobnosti.) Pokud se macOS zeptá, zda povolit
 příchozí spojení, klikněte na **Povolit**.
 
 ## Zastavení
@@ -130,7 +130,7 @@ Dáváte přednost kontejneru? Použijte místo toho stažení pro **[Docker](In
 ## Aktualizace
 
 Od verze v1.44.0 vám Toolkit oznámí, že vyšla nová verze, a umí ji za vás nainstalovat —
-**Nastavení → Aktualizace**, nebo ⚠️ v záhlaví. Chcete-li aktualizovat ručně, stáhněte novější
+karta **Aktualizace**, nebo ⚠️ v záhlaví. Chcete-li aktualizovat ručně, stáhněte novější
 vydání `lymow-mac` a znovu spusťte `sudo bash install.sh`; přihlášení i zálohy zůstanou zachovány.
 Viz **[Aktualizace](Updating-cs)**.
 

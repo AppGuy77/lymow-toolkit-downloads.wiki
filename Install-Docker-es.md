@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Install-Docker) · [🇳🇱 Nederlands](Install-Docker-nl) · [🇩🇪 Deutsch](Install-Docker-de) · [🇫🇷 Français](Install-Docker-fr) · **🇪🇸 Español** · [🇩🇰 Dansk](Install-Docker-da) · [🇫🇮 Suomi](Install-Docker-fi) · [🇸🇪 Svenska](Install-Docker-sv) · [🇨🇿 Čeština](Install-Docker-cs) · [🇸🇰 Slovenčina](Install-Docker-sk) · [🇭🇺 Magyar](Install-Docker-hu) · [🇪🇪 Eesti](Install-Docker-et) · [🇱🇻 Latviešu](Install-Docker-lv) · [🇱🇹 Lietuvių](Install-Docker-lt) · [🇮🇹 Italiano](Install-Docker-it) · [🇵🇹 Português](Install-Docker-pt)
+🌐 [🇬🇧 English](Install-Docker) · [🇳🇱 Nederlands](Install-Docker-nl) · [🇩🇪 Deutsch](Install-Docker-de) · [🇫🇷 Français](Install-Docker-fr) · **🇪🇸 Español** · [🇩🇰 Dansk](Install-Docker-da) · [🇫🇮 Suomi](Install-Docker-fi) · [🇸🇪 Svenska](Install-Docker-sv) · [🇨🇿 Čeština](Install-Docker-cs) · [🇸🇰 Slovenčina](Install-Docker-sk) · [🇭🇺 Magyar](Install-Docker-hu) · [🇪🇪 Eesti](Install-Docker-et) · [🇱🇻 Latviešu](Install-Docker-lv) · [🇱🇹 Lietuvių](Install-Docker-lt) · [🇮🇹 Italiano](Install-Docker-it) · [🇵🇹 Português](Install-Docker-pt) · [🇨🇳 简体中文](Install-Docker-zh) · [🇵🇱 Polski](Install-Docker-pl) · [🇭🇷 Hrvatski](Install-Docker-hr) · [🇸🇮 Slovenščina](Install-Docker-sl) · [🇳🇴 Norsk bokmål](Install-Docker-nb) · [🇲🇾 Bahasa Melayu](Install-Docker-ms) · [🇮🇳 தமிழ்](Install-Docker-ta)
 
 # Instalar con Docker
 
@@ -39,8 +39,8 @@ $env:COMPOSE_FILE="docker-compose.desktop.yml"         # Windows PowerShell
 - **macOS:** Docker Desktop — https://docs.docker.com/desktop/install/mac-install/
 - **Windows:** Docker Desktop (backend WSL 2) — https://docs.docker.com/desktop/install/windows-install/
 
-> **Permisos en Linux:** si tu usuario no es root y no está en el grupo `docker`, antepón `sudo` a cada
-> comando `docker`. Para evitarlo: `sudo usermod -aG docker $USER`, luego cierra sesión
+> **Permisos en Linux:** si tu usuario no es root y no está en el grupo `docker`, antepón a cada
+> comando `docker` el prefijo `sudo`. Para evitarlo: `sudo usermod -aG docker $USER`, luego cierra sesión
 > y vuelve a entrar.
 
 ## 2. Descargar y descomprimir

@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Updating) · [🇳🇱 Nederlands](Updating-nl) · [🇩🇪 Deutsch](Updating-de) · [🇫🇷 Français](Updating-fr) · [🇪🇸 Español](Updating-es) · [🇩🇰 Dansk](Updating-da) · [🇫🇮 Suomi](Updating-fi) · [🇸🇪 Svenska](Updating-sv) · [🇨🇿 Čeština](Updating-cs) · [🇸🇰 Slovenčina](Updating-sk) · [🇭🇺 Magyar](Updating-hu) · [🇪🇪 Eesti](Updating-et) · **🇱🇻 Latviešu** · [🇱🇹 Lietuvių](Updating-lt) · [🇮🇹 Italiano](Updating-it) · [🇵🇹 Português](Updating-pt)
+🌐 [🇬🇧 English](Updating) · [🇳🇱 Nederlands](Updating-nl) · [🇩🇪 Deutsch](Updating-de) · [🇫🇷 Français](Updating-fr) · [🇪🇸 Español](Updating-es) · [🇩🇰 Dansk](Updating-da) · [🇫🇮 Suomi](Updating-fi) · [🇸🇪 Svenska](Updating-sv) · [🇨🇿 Čeština](Updating-cs) · [🇸🇰 Slovenčina](Updating-sk) · [🇭🇺 Magyar](Updating-hu) · [🇪🇪 Eesti](Updating-et) · **🇱🇻 Latviešu** · [🇱🇹 Lietuvių](Updating-lt) · [🇮🇹 Italiano](Updating-it) · [🇵🇹 Português](Updating-pt) · [🇨🇳 简体中文](Updating-zh) · [🇵🇱 Polski](Updating-pl) · [🇭🇷 Hrvatski](Updating-hr) · [🇸🇮 Slovenščina](Updating-sl) · [🇳🇴 Norsk bokmål](Updating-nb) · [🇲🇾 Bahasa Melayu](Updating-ms) · [🇮🇳 தமிழ்](Updating-ta)
 
 # Atjaunināšana
 
@@ -22,7 +22,7 @@ Jūsu dati saglabājas jebkurā gadījumā.
 
 ## Atjauninājuma paziņojums
 
-Mirgojošs **⚠️** parādās blakus **📖** galvenē, kad ir pieejama jauna versija.
+Mirgojošs **⚠️** parādās galvenē aiz **☕ Ziedot**, kad ir pieejama jauna versija.
 Noklikšķiniet, lai redzētu, kas mainījies, pēc tam **Atjaunināt tagad** (Windows, macOS, Linux).
 
 Tas parādās arī tad, kad pļāvējs ir bezsaistē vai neviens pļāvējs nav pievienots *(v2.8.4)*: Toolkit pārbauda, kad lapa
@@ -45,8 +45,8 @@ Sākot ar **v2.7.1** Atjauninājumi ir **atsevišķa cilne** blakus Pārskatam, 
 
 | Iestatījums | Ko tas dara |
 |---|---|
-| **Meklēt atjauninājumus** | Pārbaudīt tūlīt, negaidot nākamo plānoto pārbaudi |
-| **Cik bieži** | Stundas, dienas, reizi nedēļā, reizi mēnesī — vai nekad |
+| **Meklēt atjauninājumus** (nolaižamā izvēlne) | Cik bieži meklēt: ik pēc 4 vai 12 stundām, katru dienu, katru nedēļu, katru mēnesi — vai nekad |
+| **Meklēt atjauninājumus** (poga) | Pārbaudīt tūlīt, negaidot nākamo plānoto pārbaudi |
 | **Instalēt atjauninājumus automātiski** | Instalē jūsu izvēlētā laikā. **v2.8.1 to vienreiz ieslēdz katrā instalācijā**, par to paziņojot — izslēdziet to šeit, un tas paliks izslēgts |
 | **Instalēt plkst.** | Diennakts laiks automātiskajām instalācijām — izvēlieties tādu, kad pļāvējs parasti ir stacijā |
 | **Atgriežamā versija** | Atgriezties pie agrākas versijas |
@@ -78,8 +78,8 @@ Lietojiet **Atjaunināt tagad** vai lejupielādējiet jaunāko **`.msi`** un pal
 virsu — jebkura versija pār jebkuru citu — un pats pēc sevis sakopj. Pakalpojums restartējas pats,
 un teknes ikona atgriežas.
 
-Nākat no vecas **`.exe`** instalācijas? Vispirms atinstalējiet to sadaļā Iestatījumi → Programmas, pēc tam instalējiet
-`.msi`.
+Nākat no vecas **`.exe`** instalācijas? Izmantojiet **Atjaunināt tagad** vai palaidiet `.msi` — tas pārņem to pašu pakalpojumu un
+instalācijas mapi un noņem veco `.exe` ierakstu no Pievienot/noņemt programmas. Vispirms atinstalēt nav nepieciešams.
 
 **Diska vieta.** Līdz v1.46.1 katra ierīce, kas jebkad bija atjauninājusies, paturēja pēdējo izmantoto instalētāju —
 apmēram **143 MB**, kopā ar instalēšanas žurnālu — un nekas to nekad nedzēsa. Kopš v1.46.2 abi tiek
@@ -142,12 +142,12 @@ services:
 Pēc tam `docker compose pull && docker compose up -d`. No šī brīža atjauninājumi ir vienkārša lejupielāde.
 Jūsu `./data` — pieteikšanās dati, iestatījumi, kartes rezerves kopijas — paliek neskarti.
 
-**Lai atjauninātu automātiski**, blakus tam darbiniet [Watchtower](https://containrrr.dev/watchtower/):
+**Lai atjauninātu automātiski**, blakus tam darbiniet [Watchtower](https://hub.docker.com/r/nickfedor/watchtower) (uzturēto atzaru, ko izmanto cilne «Atjauninājumi»):
 
 ```bash
 docker run -d --name watchtower --restart unless-stopped \
   -v /var/run/docker.sock:/var/run/docker.sock \
-  containrrr/watchtower --cleanup lymow-toolkit
+  nickfedor/watchtower --cleanup lymow-toolkit
 ```
 
 Jūsu mapi `./data` nekas no tā neaiztiek.

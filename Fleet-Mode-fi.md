@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Fleet-Mode) · [🇳🇱 Nederlands](Fleet-Mode-nl) · [🇩🇪 Deutsch](Fleet-Mode-de) · [🇫🇷 Français](Fleet-Mode-fr) · [🇪🇸 Español](Fleet-Mode-es) · [🇩🇰 Dansk](Fleet-Mode-da) · **🇫🇮 Suomi** · [🇸🇪 Svenska](Fleet-Mode-sv) · [🇨🇿 Čeština](Fleet-Mode-cs) · [🇸🇰 Slovenčina](Fleet-Mode-sk) · [🇭🇺 Magyar](Fleet-Mode-hu) · [🇪🇪 Eesti](Fleet-Mode-et) · [🇱🇻 Latviešu](Fleet-Mode-lv) · [🇱🇹 Lietuvių](Fleet-Mode-lt) · [🇮🇹 Italiano](Fleet-Mode-it) · [🇵🇹 Português](Fleet-Mode-pt)
+🌐 [🇬🇧 English](Fleet-Mode) · [🇳🇱 Nederlands](Fleet-Mode-nl) · [🇩🇪 Deutsch](Fleet-Mode-de) · [🇫🇷 Français](Fleet-Mode-fr) · [🇪🇸 Español](Fleet-Mode-es) · [🇩🇰 Dansk](Fleet-Mode-da) · **🇫🇮 Suomi** · [🇸🇪 Svenska](Fleet-Mode-sv) · [🇨🇿 Čeština](Fleet-Mode-cs) · [🇸🇰 Slovenčina](Fleet-Mode-sk) · [🇭🇺 Magyar](Fleet-Mode-hu) · [🇪🇪 Eesti](Fleet-Mode-et) · [🇱🇻 Latviešu](Fleet-Mode-lv) · [🇱🇹 Lietuvių](Fleet-Mode-lt) · [🇮🇹 Italiano](Fleet-Mode-it) · [🇵🇹 Português](Fleet-Mode-pt) · [🇨🇳 简体中文](Fleet-Mode-zh) · [🇵🇱 Polski](Fleet-Mode-pl) · [🇭🇷 Hrvatski](Fleet-Mode-hr) · [🇸🇮 Slovenščina](Fleet-Mode-sl) · [🇳🇴 Norsk bokmål](Fleet-Mode-nb) · [🇲🇾 Bahasa Melayu](Fleet-Mode-ms) · [🇮🇳 தமிழ்](Fleet-Mode-ta)
 
 # Laivastotila
 
@@ -26,20 +26,20 @@ Jokaisen leikkurin alueet yhdellä kartalla, jokaisen leikkurin ääriviiva **om
 
 Kelluva palkki säilyy. Se, mikä muuttuu, on minne komento menee:
 
-- **Aloita leikkuu:** Leikkaa-painike on aina palkissa, myös silloin kun toinen leikkuri on ulkona tai tauolla, joten voit lähettää leikkurit ulos yksi kerrallaan. Valitse alueita laivastokartalta — miltä tahansa leikkurilta — ja jokainen alue lähetetään sille leikkurille, jolle se kuuluu. Ei valintaa = valitset, mitkä leikkurit leikkaavat kaikki alueensa. Kummassakin tapauksessa valitsin tarjoaa vain leikkurit, jotka voivat aloittaa nyt — sellainen, joka jo leikkaa, on matkalla latausasemalle tai jolla on kesken jäänyt leikkuu jatkettavana, ei näy luettelossa.
+- **Aloita leikkuu:** Aloita leikkuu -painike on aina palkissa, myös silloin kun toinen leikkuri on ulkona tai tauolla, joten voit lähettää leikkurit ulos yksi kerrallaan. Valitse alueita laivastokartalta — miltä tahansa leikkurilta — ja jokainen alue lähetetään sille leikkurille, jolle se kuuluu. Ei valintaa = valitset, mitkä leikkurit leikkaavat kaikki alueensa. Kummassakin tapauksessa valitsin tarjoaa vain leikkurit, jotka voivat aloittaa nyt — sellainen, joka jo leikkaa, on matkalla latausasemalle tai jolla on kesken jäänyt leikkuu jatkettavana, ei näy luettelossa.
 - **Tauko, Jatka, Telakoi, Peru tehtävä, Tyhjennä vika:** avautuu valitsin, jossa on **vain ne leikkurit, joita toiminto juuri nyt koskee** — leikkaavat Taukoon, tauolla olevat Jatkaan, vikatilassa olevat Tyhjennä vikaan. Napauta valitaksesi, vahvista. Tauolla oleva leikkuri saa aina **Jatka**-painikkeen, jokaisella sivulla, myös toisen leikkurin leikatessa.
 - Latautuvalle leikkurille, jolla on **kesken jäänyt leikkuu**, tarjotaan **Jatka**, ei koskaan Aloita leikkuu (Aloitus heittäisi loput leikkuusta pois). Telakoi on piilossa, kun leikkuri telakoituu, lataa tai on ladattu.
 - **Monivaiheleikkuu** laivastotilassa: valitse alueet, aseta vaiheet, Aloita — jokainen leikkuri ajaa oman monivaiheleikkuunsa omilla alueillaan.
 
-Jokainen laivaston lähettämä komento kirjataan sen leikkurin tapahtumalokiin: "Komento lähetetty: Tyhjennä vika (laivastovalitsin)".
+Jokainen laivaston lähettämä komento kirjataan sen leikkurin tapahtumalokiin: "🧹 Vian kuittaus lähetetty — laivastovalitsimen kautta".
 
 ## Leikkurikohtaiset välilehdet
 
-Laivastotilassa **Kauko-ohjaus**, **Lisätiedot** ja **Asetukset** saavat yläreunaan **Leikkuri**-valitsimen, jossa on valitun sijainnin leikkurit. Valitse leikkuri, niin kaikki välilehdellä latautuu uudelleen sille: Kauko-ohjaus yhdistää socketin ja kameran uudelleen, Lisätiedot lataa jokaisen lokin ja paneelin uudelleen, Asetukset lataa leikkurikohtaiset osionsa uudelleen (Varoitukset ja virheet, Lataa ja jatka, Parametrit, Kartat). Sijainnin vaihto yläpalkissa täyttää valitsimet uudelleen ja siirtää jokaisen välilehden sen sijainnin leikkuriin.
+Laivastotilassa **Kauko-ohjaus**, **Lisätiedot** ja **Asetukset** saavat yläreunaan **Leikkuri**-valitsimen, jossa on valitun sijainnin leikkurit. Valitse leikkuri, niin kaikki välilehdellä latautuu uudelleen sille: Kauko-ohjaus yhdistää socketin ja kameran uudelleen, Lisätiedot lataa jokaisen lokin ja paneelin uudelleen, Asetukset lataa leikkurikohtaiset osionsa uudelleen (Varoitukset ja virheet, Lataa ja jatka, Leikkuuasetukset, Kartat). Sijainnin vaihto yläpalkissa täyttää valitsimet uudelleen ja siirtää jokaisen välilehden sen sijainnin leikkuriin.
 
 ## Kalenteri
 
-Kalenteri listaa jokaisen leikkurin alueet. Valitse alueita miltä tahansa leikkurilta — jokainen ajaa omansa — tai ajasta "kaikki alueet" jokaiselle sijainnin leikkurille. Aikataulu tallennetaan leikkurikohtaisesti (yksi kopio kullekin, sidottuina yhteen), joten Ota käyttöön, Suorita nyt, Ohita ja Poista koskevat jokaisen leikkurin kopiota. Monikarttavalinnat ryhmitellään myös leikkureittain.
+Kalenteri listaa jokaisen leikkurin alueet. Valitse alueita miltä tahansa leikkurilta — jokainen ajaa omansa — tai ajasta "kaikki alueet" jokaiselle sijainnin leikkurille. Aikataulu tallennetaan leikkurikohtaisesti (yksi kopio kullekin, sidottuina yhteen), joten Ota käyttöön / poista käytöstä, ▶ Nyt, Ohita ja Poista koskevat jokaisen leikkurin kopiota. Monikarttavalinnat ryhmitellään myös leikkureittain.
 
 ## Kamerat
 
@@ -56,9 +56,9 @@ Laivastotilassa **Tallenna** ilman valintaa tallentaa **kaikille kartalla olevie
 se kysyy **Valitut alueet** tai **Kaikki alueet**, ja kunkin alueen asetukset menevät leikkurille, joka omistaa sen *(v2.10.3)*.
 **Asetukset → Lähetä muille leikkureille** lähettää Yleiskatsauksessa näkyvät leikkuuasetukset valitsemiesi leikkureiden kaikille alueille
 (aluksi kaikki leikkurit on valittu) yhdellä painikkeella, **Lähetä kaikille alueille**. Jokaisen leikkurin kirjoitus luetaan takaisin ja
-vahvistetaan sen tapahtumalokissa. **Leikkaa** ilman valintaa kysyy edelleen ensin, mitkä leikkurit leikkaavat, joten voit leikata kaikki alueet
+vahvistetaan sen tapahtumalokissa. **Aloita leikkuu** ilman valintaa kysyy edelleen ensin, mitkä leikkurit leikkaavat, joten voit leikata kaikki alueet
 vain yhdellä.
 
 ## Varoitukset ja virheet (leikkurikohtaisesti)
 
-**Automaattinen jatkaminen pysähdyksen jälkeen** toimii nyt itsenäisesti. Vika pysäyttää leikkurin, Toolkit odottaa viiveesi, tyhjentää vian ja lähettää Jatka-komennon, enintään **Yrityksiä per vika** kertaa. Vikaluettelossa **kytket vian pois** (leikkuri odottaa silloin sinua) tai annat sille oman yritysmäärän. **Ota turvallisuuden automaattitauko käyttöön** määrää vain, pysäyttääkö Toolkit leikkurin itse, kun vika tai vastus ilmenee kesken leikkuun. Jokainen vika kirjataan nimeltä kytkimistä riippumatta, ja mukana on se, mitä Toolkit teki.
+**Jatka automaattisesti pysähdyksen jälkeen** toimii nyt itsenäisesti. Vika pysäyttää leikkurin, Toolkit odottaa viiveesi, tyhjentää vian ja lähettää Jatka-komennon, enintään **Yritykset**-arvon verran kertoja. Vikaluettelossa **kytket vian pois** (leikkuri odottaa silloin sinua) tai annat sille oman yritysmäärän. **Ota automaattinen turvakeskeytys käyttöön** määrää vain, pysäyttääkö Toolkit leikkurin itse, kun vika tai vastus ilmenee kesken leikkuun. Jokainen vika kirjataan nimeltä kytkimistä riippumatta, ja mukana on se, mitä Toolkit teki.

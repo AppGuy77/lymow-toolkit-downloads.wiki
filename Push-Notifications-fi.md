@@ -1,8 +1,8 @@
-🌐 [🇬🇧 English](Push-Notifications) · [🇳🇱 Nederlands](Push-Notifications-nl) · [🇩🇪 Deutsch](Push-Notifications-de) · [🇫🇷 Français](Push-Notifications-fr) · [🇪🇸 Español](Push-Notifications-es) · [🇩🇰 Dansk](Push-Notifications-da) · **🇫🇮 Suomi** · [🇸🇪 Svenska](Push-Notifications-sv) · [🇨🇿 Čeština](Push-Notifications-cs) · [🇸🇰 Slovenčina](Push-Notifications-sk) · [🇭🇺 Magyar](Push-Notifications-hu) · [🇪🇪 Eesti](Push-Notifications-et) · [🇱🇻 Latviešu](Push-Notifications-lv) · [🇱🇹 Lietuvių](Push-Notifications-lt) · [🇮🇹 Italiano](Push-Notifications-it) · [🇵🇹 Português](Push-Notifications-pt)
+🌐 [🇬🇧 English](Push-Notifications) · [🇳🇱 Nederlands](Push-Notifications-nl) · [🇩🇪 Deutsch](Push-Notifications-de) · [🇫🇷 Français](Push-Notifications-fr) · [🇪🇸 Español](Push-Notifications-es) · [🇩🇰 Dansk](Push-Notifications-da) · **🇫🇮 Suomi** · [🇸🇪 Svenska](Push-Notifications-sv) · [🇨🇿 Čeština](Push-Notifications-cs) · [🇸🇰 Slovenčina](Push-Notifications-sk) · [🇭🇺 Magyar](Push-Notifications-hu) · [🇪🇪 Eesti](Push-Notifications-et) · [🇱🇻 Latviešu](Push-Notifications-lv) · [🇱🇹 Lietuvių](Push-Notifications-lt) · [🇮🇹 Italiano](Push-Notifications-it) · [🇵🇹 Português](Push-Notifications-pt) · [🇨🇳 简体中文](Push-Notifications-zh) · [🇵🇱 Polski](Push-Notifications-pl) · [🇭🇷 Hrvatski](Push-Notifications-hr) · [🇸🇮 Slovenščina](Push-Notifications-sl) · [🇳🇴 Norsk bokmål](Push-Notifications-nb) · [🇲🇾 Bahasa Melayu](Push-Notifications-ms) · [🇮🇳 தமிழ்](Push-Notifications-ta)
 
 # Push-ilmoitukset 🔔
 
-Ilmoitukset puhelimesi lukitusnäytölle — **Työ alkoi**, **Etupiha valmis**, **Latausasemassa, latautuu**,
+Ilmoitukset puhelimesi lukitusnäytölle — **Leikkuu aloitettu**, **Alue valmis: Etupiha**, **Palaa latausasemalle latautumaan — työtä jäljellä**,
 **Virhe: …** — **ilman asennettavaa sovellusta ja ilman Home Assistantia**. Ne kulkevat puhelimesi oman
 selaimen kautta, mikä on ilmaista. *(v2.7.0)*
 
@@ -18,12 +18,12 @@ Avaa **Asetukset → Puhelinkäyttö ja ilmoitukset** *puhelimessa* ja vieritä 
 1. **Suojattu osoite (https).** Selaimet sallivat pushin vain https-sivulla, joten avaa Toolkit
    sen **etälinkistä** (`mower-xxxx.lymowtk.cc`-osoite — katso **[Etäkäyttö ja puhelin](Remote-Access-and-Phone-fi)**),
    ei `http://192.168…`-kotiosoitteesta. VPN ei muuta tätä: sekin vie sinut http-osoitteeseen.
-2. **Asennettu aloitusnäytölle.** Puhelinten on ajettava Toolkitia sen kuvakkeesta.
+2. **Avattu aloitusnäytön kuvakkeesta.** Puhelinten on ajettava Toolkitia sen kuvakkeesta.
    - **Android:** napauta **Asenna tähän puhelimeen** — yksi napautus, ja puhelin pyytää lupaa asentaa.
    - **iPhone:** Applella ei ole asennuspainiketta. Napauta **Näytä, miten kuvake lisätään** nähdäksesi ne kaksi napautusta
      (Jaa ⬆️ → **Lisää aloitusnäyttöön**) ja avaa Toolkit sitten uudesta kuvakkeesta. Kytkin
      vapautuu itsestään.
-3. **Selain, joka tukee pushia.** iPhone tarvitsee iOS 16.4:n tai uudemman.
+3. **Tämä selain tukee pushia.** iPhone tarvitsee iOS 16.4:n tai uudemman.
 4. **Ei Home Assistantin sisällä.** Avaa lisäosasta sen sijaan etälinkki.
 
 Sivu näyttää vain sen, mikä sopii laitteeseen, jolla olet: puhelin näkee oman käyttöönottokorttinsa ja
@@ -56,7 +56,7 @@ myös tänne sitä kanavaa pitkin, joka on päällä, otsikkonaan leikkurin nimi
 **yksi** ilmoitus: kun Lymow lähettää viestin jostakin, Toolkitin omaa viestiä samasta tapahtumasta ei lähetetä
 lisäksi. Erillistä kytkintä ei ole — ilmoitukset ovat joko päällä tai pois.
 
-Tätä varten Toolkit pitää leikkurisi **Lymow'n ilmoitustason** asetuksessa **Kaikki** (Asetukset → Puhelinkäyttö ja
+Tätä varten Toolkit pitää leikkurisi **Ilmoitustason** asetuksessa **Kaikki** (Asetukset → Puhelinkäyttö ja
 ilmoitukset → **Lymow'n omat ilmoitukset**). Se on sama asetus kuin virallisessa sovelluksessa, joten molemmat näyttävät
 aina saman arvon, ja se on lukittu siellä, koska Toolkit käyttää näitä viestejä myös herätäkseen ja toimiakseen (katso
 **[Lisätiedot](Advanced-Data-Tab-fi)** → Pilviliikenne). Se, mitä puhelimeesi tulee, valitaan edelleen kohdassa **Mitkä
@@ -81,7 +81,7 @@ ilmoitukset**.
 ## Vianmääritys
 
 - **Painike pysyy harmaana.** Lue sen yläpuolella oleva ❌-rivi: se nimeää sen yhden asian, joka pitää korjata.
-- **”Ilmoitukset on estetty tälle sivustolle”.** Vastasit kerran Älä salli. Salli ne
+- **”Ilmoitukset on estetty tälle sivustolle selaimen asetuksissa — salli ne ja yritä uudelleen”.** Vastasit kerran Älä salli. Salli ne
   puhelimen selaimen asetuksissa Toolkitin osoitteelle ja palaa sitten takaisin.
 - **Puhelin lakkasi saamasta viestejä.** Katso sen riviä: viesti, jota ei voitu toimittaa, näyttää
   syyn siinä. Jos push-palvelu hylkäsi puhelimen tilauksen (Apple ilmoittaa

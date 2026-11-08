@@ -1,4 +1,4 @@
-🌐 **🇬🇧 English** · [🇳🇱 Nederlands](Home-nl) · [🇩🇪 Deutsch](Home-de) · [🇫🇷 Français](Home-fr) · [🇪🇸 Español](Home-es) · [🇩🇰 Dansk](Home-da) · [🇫🇮 Suomi](Home-fi) · [🇸🇪 Svenska](Home-sv) · [🇨🇿 Čeština](Home-cs) · [🇸🇰 Slovenčina](Home-sk) · [🇭🇺 Magyar](Home-hu) · [🇪🇪 Eesti](Home-et) · [🇱🇻 Latviešu](Home-lv) · [🇱🇹 Lietuvių](Home-lt) · [🇮🇹 Italiano](Home-it) · [🇵🇹 Português](Home-pt)
+🌐 **🇬🇧 English** · [🇳🇱 Nederlands](Home-nl) · [🇩🇪 Deutsch](Home-de) · [🇫🇷 Français](Home-fr) · [🇪🇸 Español](Home-es) · [🇩🇰 Dansk](Home-da) · [🇫🇮 Suomi](Home-fi) · [🇸🇪 Svenska](Home-sv) · [🇨🇿 Čeština](Home-cs) · [🇸🇰 Slovenčina](Home-sk) · [🇭🇺 Magyar](Home-hu) · [🇪🇪 Eesti](Home-et) · [🇱🇻 Latviešu](Home-lv) · [🇱🇹 Lietuvių](Home-lt) · [🇮🇹 Italiano](Home-it) · [🇵🇹 Português](Home-pt) · [🇨🇳 简体中文](Home-zh) · [🇵🇱 Polski](Home-pl) · [🇭🇷 Hrvatski](Home-hr) · [🇸🇮 Slovenščina](Home-sl) · [🇳🇴 Norsk bokmål](Home-nb) · [🇲🇾 Bahasa Melayu](Home-ms) · [🇮🇳 தமிழ்](Home-ta)
 
 # Lymow Toolkit Wiki
 
@@ -57,17 +57,18 @@ Also: **[Updating](Updating)** · **[Uninstalling](Uninstalling)**
 Running two or more mowers as one: **[Fleet Mode](Fleet-Mode)** — locations, the fleet map, fleet controls,
 per-mower tabs, the fleet Calendar, the camera grid and broadcast settings.
 
-## Using it — the five tabs
+## Using it — the six tabs
 
-The dashboard has five tabs. Each has its own page here:
+The dashboard has six tabs. Each has its own page here:
 
 | Tab | What's on it |
 |---|---|
 | 📊 **[Overview](Overview-Tab)** | Live status, the map, overlays, and the Mow / Pause / Dock controls |
-| 📷 **[Remote](Remote-Tab)** | Live camera, drive it yourself, blade spin, LED, 4G on/off |
+| 📷 **[Remote](Remote-Tab)** | Live camera, drive it yourself, blade spin, light, WiFi / 4G camera link, Edit Map |
 | 🗓️ **[Calendar and Scheduling](Calendar-and-Scheduling)** | Mow history calendar, freshness, and the scheduler |
 | 📜 **[Advanced Data](Advanced-Data-Tab)** | Event log, diagnostics, RTK logs, exports |
 | ⚙️ **[Settings](Settings-Tab)** | Safety guards, map backups, account, night lights, **time zone**, units, remote access |
+| ⬆️ **[Updates](Updating)** | Check for updates, automatic updates, roll back |
 
 ## Go deeper
 
@@ -86,7 +87,7 @@ The dashboard has five tabs. Each has its own page here:
 
 Every term in the app is defined **inside the app** — tap **📖** beside the version. It's grouped by
 tab, searchable, spells out every abbreviation, explains what each setting's options do, and covers
-all 113 mower error and warning codes. It opens on whichever tab you're already looking at.
+all 152 mower error and warning codes. It opens on whichever tab you're already looking at.
 
 ## When something's wrong
 
@@ -116,5 +117,4 @@ better as [issues](https://github.com/AppGuy77/lymow-toolkit-downloads/issues/ne
 ## Thanks
 
 **[d3dfantasy99/Lymow-HA](https://github.com/d3dfantasy99/Lymow-HA)** — the Home Assistant
-integration for the Lymow One, and the authoritative reference for the device protocol this
-project is built on. Huge thanks to that project and its authors.
+integration for the Lymow One, which helped this project get started. Huge thanks to that project and its authors.

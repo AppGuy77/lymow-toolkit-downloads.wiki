@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Settings-Tab) · [🇳🇱 Nederlands](Settings-Tab-nl) · **🇩🇪 Deutsch** · [🇫🇷 Français](Settings-Tab-fr) · [🇪🇸 Español](Settings-Tab-es) · [🇩🇰 Dansk](Settings-Tab-da) · [🇫🇮 Suomi](Settings-Tab-fi) · [🇸🇪 Svenska](Settings-Tab-sv) · [🇨🇿 Čeština](Settings-Tab-cs) · [🇸🇰 Slovenčina](Settings-Tab-sk) · [🇭🇺 Magyar](Settings-Tab-hu) · [🇪🇪 Eesti](Settings-Tab-et) · [🇱🇻 Latviešu](Settings-Tab-lv) · [🇱🇹 Lietuvių](Settings-Tab-lt) · [🇮🇹 Italiano](Settings-Tab-it) · [🇵🇹 Português](Settings-Tab-pt)
+🌐 [🇬🇧 English](Settings-Tab) · [🇳🇱 Nederlands](Settings-Tab-nl) · **🇩🇪 Deutsch** · [🇫🇷 Français](Settings-Tab-fr) · [🇪🇸 Español](Settings-Tab-es) · [🇩🇰 Dansk](Settings-Tab-da) · [🇫🇮 Suomi](Settings-Tab-fi) · [🇸🇪 Svenska](Settings-Tab-sv) · [🇨🇿 Čeština](Settings-Tab-cs) · [🇸🇰 Slovenčina](Settings-Tab-sk) · [🇭🇺 Magyar](Settings-Tab-hu) · [🇪🇪 Eesti](Settings-Tab-et) · [🇱🇻 Latviešu](Settings-Tab-lv) · [🇱🇹 Lietuvių](Settings-Tab-lt) · [🇮🇹 Italiano](Settings-Tab-it) · [🇵🇹 Português](Settings-Tab-pt) · [🇨🇳 简体中文](Settings-Tab-zh) · [🇵🇱 Polski](Settings-Tab-pl) · [🇭🇷 Hrvatski](Settings-Tab-hr) · [🇸🇮 Slovenščina](Settings-Tab-sl) · [🇳🇴 Norsk bokmål](Settings-Tab-nb) · [🇲🇾 Bahasa Melayu](Settings-Tab-ms) · [🇮🇳 தமிழ்](Settings-Tab-ta)
 
 # ⚙️ Tab „Einstellungen“
 
@@ -82,9 +82,9 @@ Assistant, ein anderer Computer) behält ihre eigenen.
 👉 Alle Details, jede Option und was es ganz bewusst nicht tut:
 **[Schutzfunktionen und Auto-Wiederaufnahme](Safety-Guards-and-Auto-Recovery-de)**
 
-## 💾 Karten — sichern und wiederherstellen ✅
+## 💾 Karten — sichern & wiederherstellen ✅
 
-Sichere deine aktuelle Karte, **benenne** deine Sicherungen, **stelle** eine gespeicherte Karte **wieder her** und **kopiere eine Karte zwischen zwei Mähern**, die dieselbe RTK-Basisstation teilen. Sicherungen sind Cloud-Wiederherstellungspunkte, du kannst sie also auf denselben Mäher oder einen anderen dir gehörenden Mäher zurückspielen.
+Sichere deine aktuelle Karte, **benenne** deine Sicherungen, **stelle** eine gespeicherte Karte **wieder her** und **kopiere eine Karte zwischen zwei Mähern**, die dieselbe RTK-Basisstation teilen (zeige die Sicherungen des anderen Mähers an und stelle eine davon wieder her). Sicherungen sind Cloud-Wiederherstellungspunkte, du kannst sie also auf denselben Mäher oder einen anderen dir gehörenden Mäher zurückspielen.
 
 👉 **[Karten, Zonen und Sicherungen](Maps-Zones-and-Backups-de)**
 
@@ -94,7 +94,7 @@ Zieh mit dem Toolkit auf einen anderen Computer oder eine andere Plattform um (W
 Home Assistant-Add-on), ohne es neu einzurichten.
 
 - **Einstellungen herunterladen** speichert eine Datei mit jeder Einstellung, die du vorgenommen hast — Voreinstellungen,
-  Warnungen & Fehler, Zeitpläne, Schnitteinstellungen pro Zone, der Schnittwinkel-Versatz, Kanal-Einstellungen, Standorte,
+  Warnungen & Fehler, Zeitpläne, Schnitteinstellungen pro Zone, der Schnittwinkel-Versatz, Verbindungsweg-Einstellungen, Standorte,
   RTK-Basisnamen, die Satellitenbild-Ausrichtung und deine Home Assistant-Auswahl — sowie das, was die Karte zeigt: die
   Färbung der gemähten Flächen, den Zonenfrische-Verlauf und die RTK- und Verbindungs-Heatmaps. Deine Anmeldung,
   Passwörter und Tokens sind nie darin enthalten.
@@ -119,18 +119,18 @@ ihre eigene Ausrichtung des Satellitenbilds: Drücke bei jeder Basis einmal pro 
 
 ## 📷 Kamera — Signalpegel 🧰
 
-Verliert die Live-Kamera ihr Bild, verbindet sie sich von selbst neu, und Auto wechselt selbstständig zwischen WLAN und 4G. Die Pegel, die beides steuern, legen Sie hier fest, **je Mäher**, und sie werden auf dem Toolkit selbst gespeichert, sodass jeder Browser und jedes Gerät, an dem Sie sich anmelden, dieselben Pegel nutzt und ein Update sie behält. Die Standardwerte sind genau das, was das Toolkit vor diesen Reglern tat.
+Verliert die Live-Kamera ihr Bild, verbindet sie sich von selbst neu, und Auto wechselt selbstständig zwischen WLAN und 4G. Die Pegel, die beides steuern, legst du hier fest, **je Mäher**, und sie werden auf dem Toolkit selbst gespeichert, sodass jeder Browser und jedes Gerät, an dem du dich anmeldest, dieselben Pegel nutzt und ein Update sie behält. Die Standardwerte sind genau das, was das Toolkit vor diesen Reglern tat.
 
-- **Nur WiFi — neu verbinden, wenn das WiFi-Signal mindestens** (Standard -70 dBm). Senken Sie ihn Richtung -95 dBm, wenn Ihr Mäher in einem Teil des Gartens mit schwachem Signal arbeitet und die Kamera dort nie von selbst zurückkam.
-- **Vor jedem 4G-Versuch auf ein 4G-Mindestsignal warten** (standardmäßig aus: ein verlorenes 4G-Bild wird alle 5 Sekunden erneut versucht). Schalten Sie es ein, damit jeder Versuch auf den 4G-Pegel des dann erscheinenden Reglers wartet.
+- **Nur WiFi — neu verbinden, wenn das WiFi-Signal mindestens** (Standard -70 dBm). Senke ihn Richtung -95 dBm, wenn dein Mäher in einem Teil des Gartens mit schwachem Signal arbeitet und die Kamera dort nie von selbst zurückkam.
+- **Vor jedem 4G-Versuch auf ein 4G-Mindestsignal warten** (standardmäßig aus: ein verlorenes 4G-Bild wird alle 5 Sekunden erneut versucht). Schalte es ein, damit jeder Versuch auf den 4G-Pegel des dann erscheinenden Reglers wartet.
 - **Auto — WiFi für 4G verlassen bei**: **Verlorene Bilder** (Standard, 5 pro Sekunde gegenüber der normalen Rate des Bildes) oder **WiFi-Signal (dBm)**. Jede Wahl zeigt ihren eigenen Regler. Ein Bild unter 3 Bildern pro Sekunde ist immer ein Grund zu wechseln.
 - **Auto — zurück zu WiFi, wenn das WiFi-Signal mindestens** (Standard -70 dBm). Er bleibt immer mindestens 5 dBm über dem Verlassen-Pegel, damit Auto nicht hin und her springen kann; das Toolkit sagt es, wenn es einen der beiden verschiebt, um den Abstand zu halten.
 
-Eine Live-Zeile über den Reglern zeigt das aktuelle WLAN- und 4G-Signal des Mähers und, während ein Auto-WLAN-Bild läuft, dessen Bildrate und verlorene Bilder, sodass Sie einen Pegel mit der echten Zahl vor Augen wählen. **Standardwerte wiederherstellen** setzt einen Mäher auf das Verhalten vor 2.1.5 zurück. dBm ist die Signalstärke: näher an 0 ist stärker, -65 dBm stark, -95 dBm sehr schwach.
+Eine Live-Zeile über den Reglern zeigt das aktuelle WLAN- und 4G-Signal des Mähers und, während ein Auto-WLAN-Bild läuft, dessen Bildrate und verlorene Bilder, sodass du einen Pegel mit der echten Zahl vor Augen wählst. **Standardwerte wiederherstellen** setzt einen Mäher auf das Verhalten vor 2.1.5 zurück. dBm ist die Signalstärke: näher an 0 ist stärker, -65 dBm stark, -95 dBm sehr schwach.
 
 ## 🌍 Konto ✅
 
-Melde dich aus **jeder Region** an — USA, Europa, Sydney, Hongkong, Singapur — und in der Kopfzeile gibt es eine Schaltfläche
+Melde dich aus **jeder Region** an — **USA Ost (Ohio) — Amerika**, **Europa (Irland)**, **Asien-Pazifik (Sydney)**, **Asien-Pazifik (Hongkong)**, **Asien-Pazifik (Singapur)** — und in der Kopfzeile gibt es eine Schaltfläche
 **Abmelden**: **Auf diesem Gerät abmelden**, um Region oder Konto zu wechseln, oder **Auf allen Geräten abmelden**
 *(v2.8.0)*, um jede Sitzung deines Lymow-Kontos auf einmal zu beenden — die offizielle App auf jedem Handy, jedes
 Toolkit und jedes Home-Assistant-Add-on. Alle melden sich danach mit deinem Passwort neu an. Wenn dein Mäher nicht in der Liste erscheint, liegt es
@@ -213,10 +213,10 @@ dem es gerade steht, und warnt dich, wenn ein fester Versatz eine Stunde von den
 ## 🔋 Aufladen & Fortsetzen ✅
 
 Zwei Schalter, beides echte Mäher-Einstellungen — die offizielle App sieht also auch jede Änderung. Der Mäher hält sich
-an die Nicht-stören-Zeiten, egal ob Auto-Aufladen & Fortsetzen an oder aus ist (die offizielle App macht es genauso),
+an die Nicht-stören-Zeiten, egal ob Automatisches Aufladen & Fortsetzen an oder aus ist (die offizielle App macht es genauso),
 jeder Schalter ist also unabhängig *(v2.12.1)*.
 
-- **Auto-Aufladen & Fortsetzen** (Schalter) — der Schalter „Aufladen & Fortsetzen“ der offiziellen App. Ein: Der Mäher
+- **Automatisches Aufladen & Fortsetzen** (Schalter) — der Schalter „Aufladen & Fortsetzen“ der offiziellen App. Ein: Der Mäher
   fährt bei deinem Rückkehr-Wert zum Laden an die Ladestation und fährt wieder hinaus, um den Mähvorgang zu beenden,
   sobald er deinen Fortsetzen-Wert erreicht — innerhalb der Nicht-stören-Zeiten. Aus: Er mäht, bis der Akku schwach ist,
   und bleibt an der Ladestation; auch das Toolkit schickt ihn dann nicht wieder hinaus.
@@ -229,9 +229,9 @@ jeder Schalter ist also unabhängig *(v2.12.1)*.
 - **Zur Ladestation bei** / **Fortsetzen nach Laden auf** — 5–95 % in Schritten von 5 %; der Fortsetzen-Wert liegt immer über dem Rückkehr-Wert.
 - **Zeitfenster** *(v2.12.0)* — **Feste Zeiten** = die Startzeit und Endzeit, wie du sie einstellst. **Sonne & Tau (automatisch)** = das
   Toolkit berechnet die Zeiten jeden Tag aus der Position des Mähers und schreibt sie auf den Mäher, sodass sie auch bei
-  geschlossenem Toolkit gelten. **Mähen starten**: eine feste Anzahl **Minuten nach Sonnenaufgang** oder **Wenn der Tau abgetrocknet ist**
-  laut Wettervorhersage. **Mähen stoppen**: **Bei Sonnenuntergang** (abzüglich **Minuten vor Sonnenuntergang**) oder **Wenn Tau einsetzt**
-  laut Vorhersage — was an einem trockenen Abend deutlich nach Einbruch der Dunkelheit sein kann. Eine Vorhersage-Wahl fragt dich zuerst,
+  geschlossenem Toolkit gelten. **Mähen starten**: eine feste Anzahl **Minuten nach Sonnenaufgang** oder **Wenn der Tau abgetrocknet ist (Wettervorhersage)**.
+  **Mähen stoppen**: **Bei Sonnenuntergang** (abzüglich **Minuten vor Sonnenuntergang**) oder **Wenn Tau einsetzt (Wettervorhersage)**
+  — was an einem trockenen Abend deutlich nach Einbruch der Dunkelheit sein kann. Eine Vorhersage-Wahl fragt dich zuerst,
   ob du die **Gegend** deines Mähers (seine Position auf etwa 11 km gerundet, nie der genaue Ort) mit dem kostenlosen Wetterdienst
   Open-Meteo teilen möchtest; die Vorhersage wird erst nach deiner Zustimmung abgerufen, alle 3 Stunden und jeden Tag, und
   **Teilen beenden** beendet es. Ist die Vorhersage an einem Tag nicht zu bekommen, gelten Sonnenaufgang + deine Minuten und
@@ -244,9 +244,9 @@ es den Mäher nach einem Ladevorgang wieder hinausschickt. Sehen die Zeiten in d
 
 ## 🌐 Sprache 🧰
 
-**Toolkit anzeigen auf** einer von 17 Sprachen: Englisch (US), Englisch (UK), Niederländisch, Deutsch, Französisch,
-Spanisch, Dänisch, Finnisch, Schwedisch, Tschechisch, Slowakisch, Ungarisch, Estnisch, Lettisch, Litauisch, Italienisch
-und Portugiesisch. Jeder Tab, jede Hilfe, jede Meldung und die Wiki-Links folgen ihr, und Datum und Uhrzeit werden so
+**Toolkit anzeigen auf** einer von 24 Sprachen: Englisch (US), Englisch (UK), Niederländisch, Deutsch, Französisch,
+Spanisch, Dänisch, Finnisch, Schwedisch, Tschechisch, Slowakisch, Ungarisch, Estnisch, Lettisch, Litauisch, Italienisch,
+Portugiesisch, Chinesisch (vereinfacht), Polnisch, Kroatisch, Slowenisch, Norwegisch, Malaiisch und Tamil. Jeder Tab, jede Hilfe, jede Meldung und die Wiki-Links folgen ihr, und Datum und Uhrzeit werden so
 geschrieben, wie deine Sprache sie schreibt.
 
 Die Auswahl wird **auf dem Server gespeichert** und gilt damit für die ganze Installation — jeder Browser, jedes Handy
@@ -271,9 +271,9 @@ offiziellen App vergleichen kannst.
 | **Bei Regen mähen** | Ob der Mäher bei Regen mäht. Ist es aus und wird Regen erkannt, kehrt der Mäher zur Ladestation zurück und du bekommst eine Benachrichtigung — und ein Zeitplan, der während Regen startet, beginnt keinen Mähvorgang. |
 | **Lade-Handbremse** | Eine Parkbremse für die Ladestation: **Ein** blockiert die Räder des Mähers, während er lädt, damit er nicht von den Ladekontakten rollen oder geschoben werden kann. **Aus** lässt sie frei. *(Hieß vor v1.48.1 „Ladesperre“.)* |
 | **Weg zur Ladestation** | Die Route nach Hause. **Direkter Weg** fährt geradewegs über den Rasen zurück; **Am Rand entlang** folgt stattdessen der Zonengrenze — länger, bleibt aber am Rand. *(Neu in v1.48.1.)* |
-| **Unkraut & Schösslinge beim Fahren ignorieren** | Der Schalter der offiziellen App *(v2.12.0)*: Bei der Hindernisvermeidung Smart lässt **Ein** den Mäher durch Unkraut und dünne Schösslinge hindurchfahren, statt sie zu umfahren; **Aus** behandelt sie als Hindernisse. Auf dem Mäher gespeichert; wird nur angezeigt, solange die Hindernisvermeidung auf Smart steht. |
+| **Unkraut & Schösslinge beim Fahren ignorieren** | Der Schalter der offiziellen App *(v2.12.0)*: Bei der Hindernisvermeidung Smart lässt **An** den Mäher über Unkraut und Schösslinge fahren, während er mit ausgeschalteten Messern unterwegs ist (zu einer anderen Zone oder zurück zur Ladestation), statt sie zu umfahren; **Aus** umfährt sie. Auf dem Mäher gespeichert; nur nutzbar, solange die Hindernisvermeidung auf Smart steht, und der Mäher muss zum Ändern bereit (im Leerlauf) sein. |
 
-Alle drei sind **auf dem Mäher** gespeichert, gelten also auch für geplante Mähvorgänge und für Mähvorgänge, die aus
+Alle vier sind **auf dem Mäher** gespeichert, gelten also auch für geplante Mähvorgänge und für Mähvorgänge, die aus
 der offiziellen App gestartet werden. Wenn du eine änderst, liest das Toolkit sie vom Mäher zurück und meldet sie erst
 als gespeichert, wenn der Mäher es bestätigt.
 
@@ -336,48 +336,25 @@ Ladestation überspringen“. Diese Bedienelemente findest du in den Einstellung
 
 👉 **[RTK- und Verbindungs-Heatmaps](RTK-and-Link-Heat-Maps-de)**
 
-## 🔑 Dashboard-Passwort
+## 🔑 Dashboard-Passwort — nicht in den Einstellungen
 
 Das Passwort, das die Webseite selbst schützt — getrennt von deinem Lymow-Konto. Es hält jeden anderen in deinem
 Netzwerk (oder im Internet, falls du den Fernzugriffs-Link aktiviert hast) davon ab, deinen Mäher zu fahren. Wähle
 ein starkes.
 
-## 🔔 Updates ✅
+In den Einstellungen gibt es keine Passwort-Einstellung. Du legst es auf dem ersten Bildschirm des Toolkits fest (**App-Passwort erstellen**,
+mindestens 4 Zeichen). Um es zu ändern, nutze **Passwort vergessen?** auf dem Entsperrbildschirm: Das löscht
+das Passwort, damit du ein neues festlegen kannst, und meldet das Toolkit zur Sicherheit auch von deinem Lymow-Konto ab,
+sodass du dich danach erneut bei Lymow anmeldest — bis dahin stoppen geplante Mähvorgänge und die Sicherheitswächter. Deine
+Karten, Sicherungen und Einstellungen bleiben erhalten. Siehe **[Erster Start und Anmeldung](First-Run-and-Sign-In-de)**.
 
-Neu in **v1.44.0**. Sagt dir, wenn eine neue Version erschienen ist, und kann sie unter Windows, macOS und Linux
-für dich installieren.
+Eine zweite Sperre für denselben Bildschirm, **Zwei-Faktor-Authentifizierung**, findest du im Abschnitt **Sicherheit** —
+siehe **[Zwei-Faktor-Authentifizierung](Two-Factor-Authentication-de)**.
 
-| Bedienelement | Was es tut |
-|---|---|
-| **Nach Updates suchen** | Jetzt sofort nachsehen, statt auf die nächste geplante Prüfung zu warten |
-| **Wie oft** | Stündlich, täglich, wöchentlich, monatlich — oder nie |
-| **Updates automatisch installieren** | Standardmäßig aus. Installiert zu der Zeit, die du unten festlegst |
-| **Installieren um** | Tageszeit für automatische Installationen — wähle eine, zu der der Mäher normalerweise auf der Ladestation steht |
-| **Rollback-Version** | Zu einer früheren Version zurückkehren (nur v1.44.0 und neuer) |
+## 🔔 Updates — ein eigener Tab
 
-Es installiert **nie, während ein Mäher arbeitet** — wenn **irgendein** Mäher im Konto mäht, pausiert, andockt
-oder zurückkehrt, wartet das Update, bis alle auf der Ladestation oder im Ruhezustand sind, statt den Tag auszulassen
-(seit v2.8.1 gilt das für jeden Mäher, nicht nur für den gerade angezeigten).
-
-**v2.8.1 schaltet automatische Updates einmalig für jede Installation ein** (zu der hier eingestellten Zeit, wenn
-alle Mäher im Ruhezustand sind), mit einem Hinweis; schaltest du sie hier aus, bleiben sie aus. Unter Linux und
-macOS installiert ein Update die Pakete der neuen Version, bevor es irgendeine Datei austauscht.
-
-**Installieren um** richtet sich nach deinem Abschnitt **Zeitzone** oben, nicht nach der Uhr des Rechners, auf dem es
-läuft — ein NAS oder Server steht sehr oft auf UTC. Behoben in v1.45.0.
-
-Unter **Docker** und **Home Assistant** kann das Toolkit sich nicht selbst ersetzen, deshalb sind seine eigenen
-Bedienelemente für die automatische Installation dort ausgeblendet: Docker aktualisiert mit `docker compose pull`
-(der Tab „Updates“ hat eine Schritt-für-Schritt-Anleitung **Automatische Updates einschalten** mit Watchtower,
-v2.8.1), und unter Home Assistant schaltet das Toolkit die eigenen Schalter **Automatisch aktualisieren** und
-**Watchdog** von Home Assistant für das Add-on ein (v2.8.1) und zeigt beide Schalter hier an.
-
-Es werden nur echte Releases angeboten; Testbuilds werden nie angekündigt. Die Prüfung fragt die öffentliche
-Release-Seite auf GitHub, welche Version die neueste ist — nichts über dich oder deinen Mäher wird gesendet, und du
-kannst sie komplett abschalten.
-
-Docker und Home Assistant zeigen den Hinweis, werden aber auf ihre eigene Weise aktualisiert — siehe
-**[Aktualisieren](Updating-de)**.
+Updates ist kein Abschnitt der Einstellungen: Seit **v2.7.1** ist es ein eigener Tab **Updates** nach den Einstellungen. Die Suche nach
+Updates, automatische Installationen, die Installationszeit und **Rollback-Version** findest du alle dort — siehe **[Aktualisieren](Updating-de)**.
 
 ## Eine Einstellung nicht gefunden?
 

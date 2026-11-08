@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](FAQ) · [🇳🇱 Nederlands](FAQ-nl) · [🇩🇪 Deutsch](FAQ-de) · [🇫🇷 Français](FAQ-fr) · **🇪🇸 Español** · [🇩🇰 Dansk](FAQ-da) · [🇫🇮 Suomi](FAQ-fi) · [🇸🇪 Svenska](FAQ-sv) · [🇨🇿 Čeština](FAQ-cs) · [🇸🇰 Slovenčina](FAQ-sk) · [🇭🇺 Magyar](FAQ-hu) · [🇪🇪 Eesti](FAQ-et) · [🇱🇻 Latviešu](FAQ-lv) · [🇱🇹 Lietuvių](FAQ-lt) · [🇮🇹 Italiano](FAQ-it) · [🇵🇹 Português](FAQ-pt)
+🌐 [🇬🇧 English](FAQ) · [🇳🇱 Nederlands](FAQ-nl) · [🇩🇪 Deutsch](FAQ-de) · [🇫🇷 Français](FAQ-fr) · **🇪🇸 Español** · [🇩🇰 Dansk](FAQ-da) · [🇫🇮 Suomi](FAQ-fi) · [🇸🇪 Svenska](FAQ-sv) · [🇨🇿 Čeština](FAQ-cs) · [🇸🇰 Slovenčina](FAQ-sk) · [🇭🇺 Magyar](FAQ-hu) · [🇪🇪 Eesti](FAQ-et) · [🇱🇻 Latviešu](FAQ-lv) · [🇱🇹 Lietuvių](FAQ-lt) · [🇮🇹 Italiano](FAQ-it) · [🇵🇹 Português](FAQ-pt) · [🇨🇳 简体中文](FAQ-zh) · [🇵🇱 Polski](FAQ-pl) · [🇭🇷 Hrvatski](FAQ-hr) · [🇸🇮 Slovenščina](FAQ-sl) · [🇳🇴 Norsk bokmål](FAQ-nb) · [🇲🇾 Bahasa Melayu](FAQ-ms) · [🇮🇳 தமிழ்](FAQ-ta)
 
 # Preguntas frecuentes
 
@@ -17,8 +17,9 @@ Lymow**. No preguntes al soporte de Lymow por él.
 No. Es gratuito y de código abierto (GNU AGPL v3).
 
 **¿Sustituye a la aplicación oficial?**
-No — la complementa. El mapeado (dibujar, dividir, unir zonas) sigue haciéndose en la
-aplicación oficial. Todo lo demás, en general, es más agradable aquí.
+No — la complementa. Algunas cosas, como las actualizaciones de firmware, se siguen haciendo en la aplicación oficial. La edición
+del mapa funciona en ambas: desde la v2.11.0, la **[pestaña Control remoto](Remote-Tab-es)** del Toolkit renombra, elimina, fusiona y divide
+zonas y, con **✏️ Editar mapa**, crea zonas, zonas prohibidas y pasillos conduciendo el robot.
 
 **¿Anulará mi garantía?**
 Habla con tu robot de la misma forma que la aplicación oficial, usando tu propia cuenta. Pero tú eres
@@ -29,10 +30,10 @@ responsable de cumplir las condiciones de tu garantía y las leyes locales. Cons
 
 ### ¿Puedo usar el Toolkit en mi idioma?
 
-Sí. Ajustes → **Idioma** ofrece 17 idiomas, y la pantalla de inicio de sesión tiene el mismo selector.
+Sí. Ajustes → **Idioma** ofrece 24 idiomas, y la pantalla de inicio de sesión tiene el mismo selector.
 La elección se guarda en el servidor, así que todos los dispositivos que abren el Toolkit la siguen. Las páginas de la wiki
 que existen en tu idioma se enlazan desde el botón 📚 en tu idioma; las páginas aún no traducidas
-se abren en inglés. Consulta [Ajustes](Settings-Tab#-language-).
+se abren en inglés. Consulta [Ajustes](Settings-Tab-es#-idioma-).
 
 ## Ejecutarlo
 
@@ -59,7 +60,7 @@ Sí. Elige el robot en la cabecera. El mapa de cada robot se mantiene estrictame
 nunca pueda llegar al equivocado.
 
 **¿Qué regiones son compatibles?**
-Estados Unidos, Europa, Sídney, Hong Kong y Singapur — elige aquella a la que pertenece tu cuenta de Lymow.
+EE. UU. Este (Ohio) — América, Europa (Irlanda), Asia-Pacífico (Sídney), Asia-Pacífico (Hong Kong) y Asia-Pacífico (Singapur) — elige aquella a la que pertenece tu cuenta de Lymow.
 
 ---
 
@@ -95,10 +96,10 @@ rpm que el robot limitaba al máximo, lo que significaba que la cuchilla iba a *
 Mostrar nombres es honesto. Las rpm *medidas* están en el
 diagnóstico de **[Datos avanzados](Advanced-Data-Tab-es)**.
 
-**¿Por qué no puedo cambiar la velocidad de corte durante un corte?**
-No existe un comando en la nube para ello — en la aplicación oficial ese control es solo por Bluetooth. La velocidad
-de corte se aplica al **inicio** de un corte. El toolkit no muestra un control deslizante que no haría
-nada.
+**¿Puedo cambiar la velocidad de corte durante un corte?**
+Sí, desde la v2.13: mientras hay un corte en marcha, **Ajustes del robot** muestra un panel **Solo este corte** — altura de corte,
+velocidad de corte y velocidad de cuchillas para el corte actual, sin tocar los ajustes guardados de tus zonas. Si aplicas mientras el
+robot está cortando, se pausa, hace el cambio y reanuda; el panel indica si el robot lo ha aceptado.
 
 **¿Por qué dice «precisión» y no «exactitud»?**
 Porque son cosas distintas, y el número que informa el robot es la primera. La **precisión**
@@ -128,7 +129,7 @@ Frescura solo acredita las zonas que un corte **completado** ha informado realme
 adivina. Un corte interrumpido no cuenta.
 
 **¿Por qué la foto de satélite está desplazada respecto a mis zonas?**
-Las imágenes de satélite suelen estar desplazadas un metro o dos. Usa **🔓 Bloquear / alinear imágenes** para arrastrar la
+Las imágenes de satélite suelen estar desplazadas un metro o dos. Usa **🔓 Desbloquear imágenes** para arrastrar la
 *foto* a su sitio — **tus zonas nunca se mueven**. La alineación es un solo ajuste por ubicación y proveedor de imágenes,
 compartido por todos los robots que hay allí, todos los navegadores y los minimapas de la cámara. Con dos o más bases
 RTK, cada base tiene la suya: **Ajustes → Multiple RTK → Alinear imágenes** *(v2.8.0)*.
@@ -138,16 +139,19 @@ Sí — **Usar varios mapas**. Ambos mapas deben compartir la misma estación de
 no puede hacer esto en absoluto.
 
 **¿Puedo renombrar una zona sin Bluetooth?**
-Sí, a través de la nube, y el toolkit vuelve a leer el mapa para confirmar que se ha aplicado. El nuevo nombre
-aparece también en la aplicación oficial.
+Sí, a través de la nube, y el Toolkit vuelve a leer el mapa para confirmar que se ha aplicado. El nuevo nombre
+aparece también en la aplicación oficial. Desde la v2.11.0, la **[pestaña Control remoto](Remote-Tab-es)** también elimina, fusiona y divide
+zonas, y **✏️ Editar mapa** crea zonas nuevas, zonas prohibidas y pasillos y vuelve a trazar límites conduciendo el
+robot con la imagen en directo — todo sin Bluetooth.
 
 **¿Admite el corte solo del perímetro o solo del interior?**
 El orden de corte ofrece **Interior primero**, **Perímetro primero** y **Solo interior**. Consulta
 **[Ajustes de corte](Cutting-Settings-Explained-es)**.
 
 **¿Puedo exportar mis datos?**
-Sí — los registros RTK se exportan a CSV/TXT, el Registro de eventos tiene **📋 Copiar** y **⬇️ Descargar (.txt)**, y las copias de seguridad del mapa se pueden
-descargar como `.zip` desde un navegador de escritorio.
+Sí — los registros RTK se exportan a CSV/TXT, el Registro de eventos tiene **📋 Copiar** y **⬇️ Descargar (.txt)**, y **Ajustes → Copia
+de seguridad y restauración → Descargar ajustes** guarda todos los ajustes más la pintura de lo cortado, el registro de frescura y los mapas de calor en un solo
+archivo. Las copias de seguridad del mapa son puntos de restauración guardados en tu cuenta de Lymow (**Ajustes → Mapas**).
 
 ---
 
@@ -179,11 +183,13 @@ la carpeta de datos del toolkit en tu ordenador.
 
 **¿Es seguro el enlace remoto?**
 Expone tu panel a internet, protegido por la contraseña de tu panel. Usa una segura y
-única, o limítate al acceso por LAN/VPN. Está desactivado a menos que lo actives. Consulta
+única, o limítate al acceso por LAN/VPN. Está activado por defecto; desactiva **Acceso remoto** (en la barra de la parte superior del
+panel) y el enlace se cierra, no solo se oculta. Consulta
 **[Acceso remoto](Remote-Access-and-Phone-es)**.
 
-**¿Por qué Windows Defender marca el .exe?**
-Falso positivo de instalador sin firmar. Usa el **`.msi`**. Detalles en
+**¿Por qué Windows Defender marcaba el .exe?**
+Un falso positivo de instalador sin firmar. El `.exe` ya no se publica — el **`.msi`** es el instalador de Windows,
+y Defender lo deja en paz. Detalles en
 **[Instalar en Windows](Install-Windows-es)**.
 
 ---

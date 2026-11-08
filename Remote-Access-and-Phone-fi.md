@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Remote-Access-and-Phone) · [🇳🇱 Nederlands](Remote-Access-and-Phone-nl) · [🇩🇪 Deutsch](Remote-Access-and-Phone-de) · [🇫🇷 Français](Remote-Access-and-Phone-fr) · [🇪🇸 Español](Remote-Access-and-Phone-es) · [🇩🇰 Dansk](Remote-Access-and-Phone-da) · **🇫🇮 Suomi** · [🇸🇪 Svenska](Remote-Access-and-Phone-sv) · [🇨🇿 Čeština](Remote-Access-and-Phone-cs) · [🇸🇰 Slovenčina](Remote-Access-and-Phone-sk) · [🇭🇺 Magyar](Remote-Access-and-Phone-hu) · [🇪🇪 Eesti](Remote-Access-and-Phone-et) · [🇱🇻 Latviešu](Remote-Access-and-Phone-lv) · [🇱🇹 Lietuvių](Remote-Access-and-Phone-lt) · [🇮🇹 Italiano](Remote-Access-and-Phone-it) · [🇵🇹 Português](Remote-Access-and-Phone-pt)
+🌐 [🇬🇧 English](Remote-Access-and-Phone) · [🇳🇱 Nederlands](Remote-Access-and-Phone-nl) · [🇩🇪 Deutsch](Remote-Access-and-Phone-de) · [🇫🇷 Français](Remote-Access-and-Phone-fr) · [🇪🇸 Español](Remote-Access-and-Phone-es) · [🇩🇰 Dansk](Remote-Access-and-Phone-da) · **🇫🇮 Suomi** · [🇸🇪 Svenska](Remote-Access-and-Phone-sv) · [🇨🇿 Čeština](Remote-Access-and-Phone-cs) · [🇸🇰 Slovenčina](Remote-Access-and-Phone-sk) · [🇭🇺 Magyar](Remote-Access-and-Phone-hu) · [🇪🇪 Eesti](Remote-Access-and-Phone-et) · [🇱🇻 Latviešu](Remote-Access-and-Phone-lv) · [🇱🇹 Lietuvių](Remote-Access-and-Phone-lt) · [🇮🇹 Italiano](Remote-Access-and-Phone-it) · [🇵🇹 Português](Remote-Access-and-Phone-pt) · [🇨🇳 简体中文](Remote-Access-and-Phone-zh) · [🇵🇱 Polski](Remote-Access-and-Phone-pl) · [🇭🇷 Hrvatski](Remote-Access-and-Phone-hr) · [🇸🇮 Slovenščina](Remote-Access-and-Phone-sl) · [🇳🇴 Norsk bokmål](Remote-Access-and-Phone-nb) · [🇲🇾 Bahasa Melayu](Remote-Access-and-Phone-ms) · [🇮🇳 தமிழ்](Remote-Access-and-Phone-ta)
 
 # Etäkäyttö ja puhelimesi
 
@@ -16,7 +16,7 @@ Etsi Toolkitia ajavan tietokoneen osoite:
 | Käyttöjärjestelmä | Miten |
 |---|---|
 | Windows | `ipconfig` PowerShellissä → **IPv4-osoite** |
-| macOS |  → Järjestelmäasetukset → Wi-Fi → Lisätiedot |
+| macOS | Omenavalikko → Järjestelmäasetukset → Wi-Fi → Lisätiedot |
 | Linux | `hostname -I` tai `ip addr` |
 | Home Assistant | Home Assistant -koneesi IP |
 
@@ -27,7 +27,7 @@ Jos yhteyttä ei synny, kyse on lähes aina isäntäkoneen **palomuurista** — 
 
 ## Kodin ulkopuolella — pysyvä linkki
 
-**[Asetukset](Settings-Tab-fi)** → puhelin ja etäkäyttö -kohdassa Toolkit antaa sinulle linkin, joka
+**[Asetukset](Settings-Tab-fi)** → Puhelinkäyttö ja ilmoitukset -kohdassa Toolkit antaa sinulle linkin, joka
 toimii mistä tahansa internetin kautta.
 
 - **Pysyvä.** Osoite **pysyy samana** leikkurin tai Toolkitin uudelleenkäynnistyksen jälkeen. (Vanhemmissa
@@ -82,7 +82,7 @@ ohjauspaneelin salasanasi, mutta tuo salasana on nyt ainoa asia internetin ja te
   älä kytke etälinkkiä päälle. Jos VPN kotiverkkoosi tuntuu sinusta luontevalta, se on kaikkein turvallisin
   vaihtoehto.
 - **Kytke se pois, kun et tarvitse sitä.** Käytä **Etäkäyttö**-kytkintä QR-painikkeen vieressä
-  (katso [yllä](#turning-away-from-home-access-off)) — pois sulkee tunnelin kokonaan, ja VPN päästää
+  (katso [yllä](#kodin-ulkopuolisen-käytön-kytkeminen-pois)) — pois sulkee tunnelin kokonaan, ja VPN päästää
   sinut silti sisään.
 - **Väärille salasanoille on nopeusrajoitus.** Viisi epäonnistunutta kirjautumista lukitsee kyseisen laitteen 15
   minuutiksi. Se on laitekohtainen, joten joku, joka arvailee etälinkkiäsi, ei voi lukita *sinua* ulos.

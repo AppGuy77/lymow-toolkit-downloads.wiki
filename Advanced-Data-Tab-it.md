@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Advanced-Data-Tab) · [🇳🇱 Nederlands](Advanced-Data-Tab-nl) · [🇩🇪 Deutsch](Advanced-Data-Tab-de) · [🇫🇷 Français](Advanced-Data-Tab-fr) · [🇪🇸 Español](Advanced-Data-Tab-es) · [🇩🇰 Dansk](Advanced-Data-Tab-da) · [🇫🇮 Suomi](Advanced-Data-Tab-fi) · [🇸🇪 Svenska](Advanced-Data-Tab-sv) · [🇨🇿 Čeština](Advanced-Data-Tab-cs) · [🇸🇰 Slovenčina](Advanced-Data-Tab-sk) · [🇭🇺 Magyar](Advanced-Data-Tab-hu) · [🇪🇪 Eesti](Advanced-Data-Tab-et) · [🇱🇻 Latviešu](Advanced-Data-Tab-lv) · [🇱🇹 Lietuvių](Advanced-Data-Tab-lt) · **🇮🇹 Italiano** · [🇵🇹 Português](Advanced-Data-Tab-pt)
+🌐 [🇬🇧 English](Advanced-Data-Tab) · [🇳🇱 Nederlands](Advanced-Data-Tab-nl) · [🇩🇪 Deutsch](Advanced-Data-Tab-de) · [🇫🇷 Français](Advanced-Data-Tab-fr) · [🇪🇸 Español](Advanced-Data-Tab-es) · [🇩🇰 Dansk](Advanced-Data-Tab-da) · [🇫🇮 Suomi](Advanced-Data-Tab-fi) · [🇸🇪 Svenska](Advanced-Data-Tab-sv) · [🇨🇿 Čeština](Advanced-Data-Tab-cs) · [🇸🇰 Slovenčina](Advanced-Data-Tab-sk) · [🇭🇺 Magyar](Advanced-Data-Tab-hu) · [🇪🇪 Eesti](Advanced-Data-Tab-et) · [🇱🇻 Latviešu](Advanced-Data-Tab-lv) · [🇱🇹 Lietuvių](Advanced-Data-Tab-lt) · **🇮🇹 Italiano** · [🇵🇹 Português](Advanced-Data-Tab-pt) · [🇨🇳 简体中文](Advanced-Data-Tab-zh) · [🇵🇱 Polski](Advanced-Data-Tab-pl) · [🇭🇷 Hrvatski](Advanced-Data-Tab-hr) · [🇸🇮 Slovenščina](Advanced-Data-Tab-sl) · [🇳🇴 Norsk bokmål](Advanced-Data-Tab-nb) · [🇲🇾 Bahasa Melayu](Advanced-Data-Tab-ms) · [🇮🇳 தமிழ்](Advanced-Data-Tab-ta)
 
 # 📜 Scheda Dati avanzati
 
@@ -14,7 +14,7 @@ I tuoi tagli completati e i totali progressivi: area tagliata, tempo impiegato, 
 
 ## Diagnostica in tempo reale 🧰
 
-- **Motore e lame** — i problemi di trazione e lame che il robot segnala, in parole semplici:
+- **Stato motore e lame** — i problemi di trazione e lame che il robot segnala, in parole semplici:
   surriscaldamento, inceppamento/resistenza, sovracorrente, bloccato, sollevamento/inclinazione. Qui ci sono
   anche la temperatura del motore e l'assorbimento di corrente; una corrente alta significa che il motore sta
   lottando contro qualcosa.
@@ -27,7 +27,7 @@ I tuoi tagli completati e i totali progressivi: area tagliata, tempo impiegato, 
 - **RTK / GPS** — qualità della posizione (Nessuna posizione / Float / RTK fisso) come verdetto del Toolkit dall'indicatore di posizionamento del robot e dalla lettura recente del ricevitore RTK stesso (una nota dice quale ha deciso quando non concordano), precisione orizzontale in metri, satelliti seguiti per banda, rapporto segnale/rumore ed età dei dati di correzione dalla base (più bassa = più fresca e migliore).
 - **Rete / cellulare** — su quale collegamento si trova il robot, nome e segnale della rete Wi-Fi, segnale LTE, stato
   della SIM.
-- **«Tutto»** — ogni valore che il robot invia, grezzo. Utile quando qualcuno ti chiede di controllare
+- **Tutto (tutti i campi decodificati)** — ogni valore che il robot invia, grezzo. Utile quando qualcuno ti chiede di controllare
   qualcosa di specifico.
 
 Passa il mouse sul **?** accanto a qualsiasi valore per una spiegazione in parole semplici di cosa significa.
@@ -105,7 +105,7 @@ Una cronologia con data e ora di tutto ciò che è stato importante:
 
 - Ogni **cambiamento in ciò che il robot sta facendo** — avviato, ripreso, in pausa, rientro alla base, sulla base,
   in carica, carica completa, in attesa, controllo remoto, aggiornamento — e **chi l'ha causato**: la parte del
-  Toolkit che ha inviato il comando (quale pulsante, regola o protezione), oppure **non su comando del Toolkit** quando
+  Toolkit che ha inviato il comando (quale pulsante, regola o protezione), oppure **non comandato dal Toolkit** quando
   l'ha fatto l'app ufficiale, un altro Toolkit sullo stesso account o il robot stesso. Un avvio dovuto alla
   programmazione propria del robot viene indicato come tale quando il robot lo segnala. *(v2.8.0)*
 - Le righe di avvio, ripresa e fine **indicano le zone** — «2 zone su 5», «tutte le 5 zone» oppure «zone non ancora
@@ -115,8 +115,8 @@ Una cronologia con data e ora di tutto ciò che è stato importante:
   l'hanno provocata.
 - Ogni **errore e avviso che il robot segnala, tradotto in parole semplici** — «Sovracorrente
   lame», «Robot bloccato», «Segnale RTK debole» e così via.
-- **Eventi di connessione** — cadute del collegamento, riconnessioni e conflitti sull'account («un'altra app sta
-  usando questo account»).
+- **Eventi di connessione** — cadute del collegamento, riconnessioni e conflitti sull'account («Un'altra app sta
+  usando la connessione di questo account Lymow»).
 - **Cambi di base RTK**, con gli ultimi 4 caratteri di ciascun numero di serie e chi l'ha cambiata.
 - *(v2.8.1)* **📤 Inviato al robot** — ogni comando che il Toolkit invia, indicando cosa l'ha inviato, così «non su
   comando del Toolkit» si può verificare confrontandolo con l'elenco. Ogni cambiamento in ciò che il robot sta facendo ora viene
@@ -124,7 +124,7 @@ Una cronologia con data e ora di tutto ciò che è stato importante:
   viene attribuita al Toolkit, un taglio avviato dalla programmazione del robot stesso viene indicato ogni volta, e un avvio che il robot
   annuncia un attimo dopo riceve una riga aggiuntiva.
 - *(v2.8.1)* Righe per i **messaggi di Lymow stesso** (📲 «Il taglio è iniziato…»), **Avvisi ed errori salvati** e **Annulla
-  i tagli non avviati dal Toolkit: attivo/disattivo**, e righe **😴 Disconnesso / ⏰ Ricollegato** con il motivo.
+  i tagli non avviati dal Toolkit: attivo/disattivo**, e righe **😴 Disconnesso dal cloud finché non serve / ⏰ Ricollegato al cloud** con il motivo.
 
 Ogni riga riporta la **data** oltre all'ora.
 
@@ -152,7 +152,7 @@ Per rintracciare problemi della radio LoRa o della navigazione GPS.
   prima, il registro mostrava quanto spesso *il Toolkit* chiedeva invece di quanto spesso *il tuo robot*
   riportava, quindi un robot che riportava velocemente sembrava identico a uno che riportava lentamente. **Usa
   sensibilmente più dati finché è acceso — spegnilo quando hai finito di registrare.**
-- Ordinalo, filtralo per GPS o LoRa, **📋 copialo** o **esportalo in CSV o TXT** — il download corrisponde
+- Ordinalo, filtralo per GNSS o LoRa, **📋 copialo** o **esportalo in CSV o TXT** — il download corrisponde
   alla scheda in cui ti trovi.
 - Ogni riga inizia con **Robot** — quale macchina l'ha prodotta, così i registri di più macchine restano
   identificabili — seguito da **Stato**: cosa stava facendo quel robot in quel momento (In taglio, In pausa,

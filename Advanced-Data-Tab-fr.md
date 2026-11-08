@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Advanced-Data-Tab) · [🇳🇱 Nederlands](Advanced-Data-Tab-nl) · [🇩🇪 Deutsch](Advanced-Data-Tab-de) · **🇫🇷 Français** · [🇪🇸 Español](Advanced-Data-Tab-es) · [🇩🇰 Dansk](Advanced-Data-Tab-da) · [🇫🇮 Suomi](Advanced-Data-Tab-fi) · [🇸🇪 Svenska](Advanced-Data-Tab-sv) · [🇨🇿 Čeština](Advanced-Data-Tab-cs) · [🇸🇰 Slovenčina](Advanced-Data-Tab-sk) · [🇭🇺 Magyar](Advanced-Data-Tab-hu) · [🇪🇪 Eesti](Advanced-Data-Tab-et) · [🇱🇻 Latviešu](Advanced-Data-Tab-lv) · [🇱🇹 Lietuvių](Advanced-Data-Tab-lt) · [🇮🇹 Italiano](Advanced-Data-Tab-it) · [🇵🇹 Português](Advanced-Data-Tab-pt)
+🌐 [🇬🇧 English](Advanced-Data-Tab) · [🇳🇱 Nederlands](Advanced-Data-Tab-nl) · [🇩🇪 Deutsch](Advanced-Data-Tab-de) · **🇫🇷 Français** · [🇪🇸 Español](Advanced-Data-Tab-es) · [🇩🇰 Dansk](Advanced-Data-Tab-da) · [🇫🇮 Suomi](Advanced-Data-Tab-fi) · [🇸🇪 Svenska](Advanced-Data-Tab-sv) · [🇨🇿 Čeština](Advanced-Data-Tab-cs) · [🇸🇰 Slovenčina](Advanced-Data-Tab-sk) · [🇭🇺 Magyar](Advanced-Data-Tab-hu) · [🇪🇪 Eesti](Advanced-Data-Tab-et) · [🇱🇻 Latviešu](Advanced-Data-Tab-lv) · [🇱🇹 Lietuvių](Advanced-Data-Tab-lt) · [🇮🇹 Italiano](Advanced-Data-Tab-it) · [🇵🇹 Português](Advanced-Data-Tab-pt) · [🇨🇳 简体中文](Advanced-Data-Tab-zh) · [🇵🇱 Polski](Advanced-Data-Tab-pl) · [🇭🇷 Hrvatski](Advanced-Data-Tab-hr) · [🇸🇮 Slovenščina](Advanced-Data-Tab-sl) · [🇳🇴 Norsk bokmål](Advanced-Data-Tab-nb) · [🇲🇾 Bahasa Melayu](Advanced-Data-Tab-ms) · [🇮🇳 தமிழ்](Advanced-Data-Tab-ta)
 
 # 📜 Onglet Données avancées
 
@@ -14,7 +14,7 @@ Vos tontes terminées et les totaux cumulés : surface tondue, temps passé, ton
 
 ## Diagnostics en direct 🧰
 
-- **Moteur et lames** — les problèmes de traction et de lames signalés par la tondeuse, en langage clair :
+- **État des moteurs et des lames** — les problèmes de traction et de lames signalés par la tondeuse, en langage clair :
   surchauffe, bourrage/résistance, surintensité, blocage, soulèvement/inclinaison. La température du moteur et le courant consommé
   sont ici aussi ; un courant élevé signifie que le moteur force contre quelque chose.
 - **Ordinateur du Toolkit** — espace libre sur le disque où se trouvent les données du Toolkit, en direct. Passe
@@ -24,9 +24,9 @@ Vos tontes terminées et les totaux cumulés : surface tondue, temps passé, ton
   Il indique aussi quand le disque est en **lecture seule** (Linux le fait après une erreur disque — le disque est
   peut-être défaillant) : plus rien ne peut être enregistré, et les commandes envoyées à la tondeuse partent quand même mais signalent qu'aucune sauvegarde n'a été conservée.
 - **RTK / GPS** — qualité de la position (Aucune position / Flottante / RTK fixe) comme verdict du Toolkit à partir de l'indicateur de positionnement de la tondeuse et de la lecture récente du récepteur RTK lui-même (une note dit lequel a tranché quand ils divergent), précision horizontale en mètres, satellites suivis par bande, rapport signal/bruit et âge des données de correction de la base (plus bas = plus frais et meilleur).
-- **Réseau / cellulaire** — sur quelle liaison se trouve la tondeuse, nom et signal du Wi-Fi, signal LTE, état de la
+- **Réseau / cellulaire** — sur quelle liaison se trouve la tondeuse, nom et signal du WiFi, signal LTE, état de la
   SIM.
-- **« Tout »** — chaque valeur envoyée par la tondeuse, brute. Utile quand quelqu'un vous demande de vérifier
+- **Tout (tous les champs décodés)** — chaque valeur envoyée par la tondeuse, brute. Utile quand quelqu'un vous demande de vérifier
   quelque chose de précis.
 
 Survolez le **?** à côté de n'importe quelle valeur pour une explication en langage clair de ce qu'elle signifie.
@@ -114,8 +114,7 @@ Un historique daté de tout ce qui a compté :
   l'ont déclenchée.
 - Chaque **erreur et avertissement signalés par la tondeuse, traduits en langage clair** — « Surintensité des
   lames », « Tondeuse bloquée », « Signal RTK faible », etc.
-- **Événements de connexion** — coupures de liaison, reconnexions et conflits de compte (« une autre application
-  utilise ce compte »).
+- **Événements de connexion** — coupures de liaison, reconnexions et conflits de compte (« Une autre application utilise la connexion de ce compte Lymow »).
 - **Changements de base RTK**, avec les 4 derniers caractères de chaque numéro de série et qui a effectué le changement.
 - *(v2.8.1)* **📤 Envoyé à la tondeuse** — chaque commande envoyée par le Toolkit, avec ce qui l'a envoyée, pour que « sans
   commande du Toolkit » puisse être vérifié d'après la liste. Chaque changement de ce que fait la tondeuse est désormais enregistré
@@ -123,7 +122,7 @@ Un historique daté de tout ce qui a compté :
   Télécommande est attribué au Toolkit, une tonte lancée par le propre planning de la tondeuse est désignée comme telle à chaque fois,
   et un démarrage que la tondeuse annonce un instant plus tard reçoit une ligne complémentaire.
 - *(v2.8.1)* Les lignes **Messages propres à Lymow** (📲 « La tonte a commencé… »), **Réglages « Avertissements et erreurs » enregistrés** et **Annuler
-  les tontes non lancées par le Toolkit : activé/désactivé**, ainsi que les lignes **😴 Déconnecté / ⏰ Reconnecté** avec la raison.
+  les tontes non lancées par le Toolkit : activé/désactivé**, ainsi que les lignes **😴 Déconnecté du cloud jusqu'à ce que ce soit nécessaire / ⏰ Reconnecté au cloud** avec la raison.
 
 Chaque ligne porte sa **date** en plus de son heure.
 
@@ -151,7 +150,7 @@ Pour traquer les problèmes de radio LoRa ou de navigation GPS.
   avant, le journal montrait à quelle fréquence *le Toolkit* interrogeait plutôt qu'à quelle fréquence *votre tondeuse*
   rapportait, si bien qu'une tondeuse qui rapportait vite ressemblait exactement à une qui rapportait lentement. **Il consomme
   nettement plus de données tant qu'il est activé — désactivez-le une fois la capture terminée.**
-- Triez-le, filtrez par GPS ou LoRa, **📋 copiez**-le, ou **exportez en CSV ou TXT** — le téléchargement correspond
+- Triez-le, filtrez par GNSS ou LoRa, **📋 copiez**-le, ou **exportez en CSV ou TXT** — le téléchargement correspond
   à l'onglet sur lequel vous êtes.
 - Chaque ligne commence par **Tondeuse** — la machine qui l'a produite, pour que les journaux de plusieurs machines restent
   identifiables — suivi de **État** : ce que cette tondeuse faisait à cet instant (En tonte, En pause,

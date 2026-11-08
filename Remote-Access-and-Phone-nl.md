@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Remote-Access-and-Phone) · **🇳🇱 Nederlands** · [🇩🇪 Deutsch](Remote-Access-and-Phone-de) · [🇫🇷 Français](Remote-Access-and-Phone-fr) · [🇪🇸 Español](Remote-Access-and-Phone-es) · [🇩🇰 Dansk](Remote-Access-and-Phone-da) · [🇫🇮 Suomi](Remote-Access-and-Phone-fi) · [🇸🇪 Svenska](Remote-Access-and-Phone-sv) · [🇨🇿 Čeština](Remote-Access-and-Phone-cs) · [🇸🇰 Slovenčina](Remote-Access-and-Phone-sk) · [🇭🇺 Magyar](Remote-Access-and-Phone-hu) · [🇪🇪 Eesti](Remote-Access-and-Phone-et) · [🇱🇻 Latviešu](Remote-Access-and-Phone-lv) · [🇱🇹 Lietuvių](Remote-Access-and-Phone-lt) · [🇮🇹 Italiano](Remote-Access-and-Phone-it) · [🇵🇹 Português](Remote-Access-and-Phone-pt)
+🌐 [🇬🇧 English](Remote-Access-and-Phone) · **🇳🇱 Nederlands** · [🇩🇪 Deutsch](Remote-Access-and-Phone-de) · [🇫🇷 Français](Remote-Access-and-Phone-fr) · [🇪🇸 Español](Remote-Access-and-Phone-es) · [🇩🇰 Dansk](Remote-Access-and-Phone-da) · [🇫🇮 Suomi](Remote-Access-and-Phone-fi) · [🇸🇪 Svenska](Remote-Access-and-Phone-sv) · [🇨🇿 Čeština](Remote-Access-and-Phone-cs) · [🇸🇰 Slovenčina](Remote-Access-and-Phone-sk) · [🇭🇺 Magyar](Remote-Access-and-Phone-hu) · [🇪🇪 Eesti](Remote-Access-and-Phone-et) · [🇱🇻 Latviešu](Remote-Access-and-Phone-lv) · [🇱🇹 Lietuvių](Remote-Access-and-Phone-lt) · [🇮🇹 Italiano](Remote-Access-and-Phone-it) · [🇵🇹 Português](Remote-Access-and-Phone-pt) · [🇨🇳 简体中文](Remote-Access-and-Phone-zh) · [🇵🇱 Polski](Remote-Access-and-Phone-pl) · [🇭🇷 Hrvatski](Remote-Access-and-Phone-hr) · [🇸🇮 Slovenščina](Remote-Access-and-Phone-sl) · [🇳🇴 Norsk bokmål](Remote-Access-and-Phone-nb) · [🇲🇾 Bahasa Melayu](Remote-Access-and-Phone-ms) · [🇮🇳 தமிழ்](Remote-Access-and-Phone-ta)
 
 # Toegang op afstand en je telefoon
 
@@ -16,7 +16,7 @@ Zoek het adres op van de computer waarop de Toolkit draait:
 | OS | Hoe |
 |---|---|
 | Windows | `ipconfig` in PowerShell → **IPv4 Address** |
-| macOS |  → Systeeminstellingen → Wi-Fi → Details |
+| macOS | Apple-menu → Systeeminstellingen → Wi-Fi → Details |
 | Linux | `hostname -I` of `ip addr` |
 | Home Assistant | het IP-adres van je Home Assistant-machine |
 
@@ -27,7 +27,7 @@ Als het niet wil verbinden, is het bijna altijd de **firewall** op de hostcomput
 
 ## Buitenshuis — de permanente link
 
-In **[Instellingen](Settings-Tab-nl)** → telefoon en toegang op afstand geeft de Toolkit je een link die
+In **[Instellingen](Settings-Tab-nl)** → Telefoontoegang & meldingen geeft de Toolkit je een link die
 overal via internet werkt.
 
 - **Permanent.** Het adres **blijft hetzelfde** na een herstart van de maaier of de Toolkit. (In
@@ -84,7 +84,7 @@ internet en een machine met messen staat.
   de link op afstand dan niet aan. Als je vertrouwd bent met een VPN naar je thuisnetwerk, is dat de
   veiligste optie van allemaal.
 - **Zet hem uit als je hem niet nodig hebt.** Gebruik de schakelaar **Toegang onderweg** naast de QR-knop
-  (zie [hierboven](#turning-away-from-home-access-off)) — uit zet de tunnel helemaal
+  (zie [hierboven](#toegang-van-buitenshuis-uitzetten)) — uit zet de tunnel helemaal
   uit, en met een VPN kom je er nog steeds in.
 - **Verkeerde wachtwoorden worden afgeremd.** Vijf mislukte logins sluiten dat apparaat 15
   minuten buiten. Het geldt per apparaat, dus iemand die op je link voor buitenshuis zit te gokken kan *jou* niet buitensluiten.

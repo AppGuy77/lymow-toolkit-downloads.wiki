@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Updating) · [🇳🇱 Nederlands](Updating-nl) · [🇩🇪 Deutsch](Updating-de) · **🇫🇷 Français** · [🇪🇸 Español](Updating-es) · [🇩🇰 Dansk](Updating-da) · [🇫🇮 Suomi](Updating-fi) · [🇸🇪 Svenska](Updating-sv) · [🇨🇿 Čeština](Updating-cs) · [🇸🇰 Slovenčina](Updating-sk) · [🇭🇺 Magyar](Updating-hu) · [🇪🇪 Eesti](Updating-et) · [🇱🇻 Latviešu](Updating-lv) · [🇱🇹 Lietuvių](Updating-lt) · [🇮🇹 Italiano](Updating-it) · [🇵🇹 Português](Updating-pt)
+🌐 [🇬🇧 English](Updating) · [🇳🇱 Nederlands](Updating-nl) · [🇩🇪 Deutsch](Updating-de) · **🇫🇷 Français** · [🇪🇸 Español](Updating-es) · [🇩🇰 Dansk](Updating-da) · [🇫🇮 Suomi](Updating-fi) · [🇸🇪 Svenska](Updating-sv) · [🇨🇿 Čeština](Updating-cs) · [🇸🇰 Slovenčina](Updating-sk) · [🇭🇺 Magyar](Updating-hu) · [🇪🇪 Eesti](Updating-et) · [🇱🇻 Latviešu](Updating-lv) · [🇱🇹 Lietuvių](Updating-lt) · [🇮🇹 Italiano](Updating-it) · [🇵🇹 Português](Updating-pt) · [🇨🇳 简体中文](Updating-zh) · [🇵🇱 Polski](Updating-pl) · [🇭🇷 Hrvatski](Updating-hr) · [🇸🇮 Slovenščina](Updating-sl) · [🇳🇴 Norsk bokmål](Updating-nb) · [🇲🇾 Bahasa Melayu](Updating-ms) · [🇮🇳 தமிழ்](Updating-ta)
 
 # Mise à jour
 
@@ -22,7 +22,7 @@ Vos données sont conservées dans tous les cas.
 
 ## L'avis de mise à jour
 
-Un **⚠️** clignotant apparaît à côté du **📖** dans l'en-tête quand une nouvelle version est disponible.
+Un **⚠️** clignotant apparaît dans l'en-tête, après **☕ Faire un don**, quand une nouvelle version est disponible.
 Cliquez dessus pour voir ce qui a changé, puis sur **Mettre à jour maintenant** (Windows, macOS, Linux).
 
 Il s'affiche même lorsque la tondeuse est hors ligne ou qu'aucune tondeuse n'est connectée *(v2.8.4)* : le Toolkit vérifie à l'ouverture de la page,
@@ -45,8 +45,8 @@ section à l'intérieur des Réglages — pour qu'il soit facile à trouver. Tou
 
 | Réglage | Ce qu'il fait |
 |---|---|
-| **Rechercher des mises à jour** | Vérifie tout de suite, au lieu d'attendre la prochaine vérification programmée |
-| **Fréquence** | Toutes les quelques heures, tous les jours, toutes les semaines, tous les mois — ou jamais |
+| **Rechercher des mises à jour** (liste déroulante) | La fréquence de vérification : toutes les 4 ou 12 heures, tous les jours, toutes les semaines, tous les mois — ou jamais |
+| **Rechercher des mises à jour** (bouton) | Vérifie tout de suite, au lieu d'attendre la prochaine vérification programmée |
 | **Installer les mises à jour automatiquement** | Installe à l'heure que vous choisissez. **La v2.8.1 l'active une fois pour chaque installation**, avec un avis — désactivez-le ici et il reste désactivé |
 | **Installer à** | L'heure de la journée pour les installations automatiques — choisissez un moment où la tondeuse est normalement à la station |
 | **Version de retour** | Revenir à une version antérieure |
@@ -78,8 +78,8 @@ Utilisez **Mettre à jour maintenant**, ou téléchargez le nouveau **`.msi`** e
 directement par-dessus — n'importe quelle version par-dessus n'importe quelle autre — et fait le ménage
 derrière lui. Le service redémarre tout seul, et votre icône de la barre des tâches revient.
 
-Vous venez d'une ancienne installation **`.exe`** ? Désinstallez-la d'abord dans Paramètres → Applications,
-puis installez le `.msi`.
+Vous venez d'une ancienne installation **`.exe`** ? Utilisez **Mettre à jour maintenant** ou lancez le `.msi` — il reprend le même service et le même
+dossier d'installation, et retire l'ancienne entrée `.exe` de Ajouter/Supprimer des programmes. Inutile de désinstaller d'abord.
 
 **Espace disque.** Jusqu'à la v1.46.1, chaque machine ayant déjà fait une mise à jour conservait le dernier
 installeur utilisé — environ **143 MB**, avec le journal d'installation — et rien ne le supprimait jamais. Depuis
@@ -146,12 +146,12 @@ services:
 Puis `docker compose pull && docker compose up -d`. À partir de là, une mise à jour n'est plus qu'un
 téléchargement. Votre dossier `./data` — connexion, réglages, sauvegardes de carte — reste intact.
 
-**Pour mettre à jour automatiquement**, faites tourner [Watchtower](https://containrrr.dev/watchtower/) à côté :
+**Pour mettre à jour automatiquement**, faites tourner [Watchtower](https://hub.docker.com/r/nickfedor/watchtower) (le fork maintenu qu'utilise l'onglet Mises à jour) à côté :
 
 ```bash
 docker run -d --name watchtower --restart unless-stopped \
   -v /var/run/docker.sock:/var/run/docker.sock \
-  containrrr/watchtower --cleanup lymow-toolkit
+  nickfedor/watchtower --cleanup lymow-toolkit
 ```
 
 Votre dossier `./data` n'est touché par rien de tout cela.

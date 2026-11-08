@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Overview-Tab) · [🇳🇱 Nederlands](Overview-Tab-nl) · [🇩🇪 Deutsch](Overview-Tab-de) · [🇫🇷 Français](Overview-Tab-fr) · [🇪🇸 Español](Overview-Tab-es) · **🇩🇰 Dansk** · [🇫🇮 Suomi](Overview-Tab-fi) · [🇸🇪 Svenska](Overview-Tab-sv) · [🇨🇿 Čeština](Overview-Tab-cs) · [🇸🇰 Slovenčina](Overview-Tab-sk) · [🇭🇺 Magyar](Overview-Tab-hu) · [🇪🇪 Eesti](Overview-Tab-et) · [🇱🇻 Latviešu](Overview-Tab-lv) · [🇱🇹 Lietuvių](Overview-Tab-lt) · [🇮🇹 Italiano](Overview-Tab-it) · [🇵🇹 Português](Overview-Tab-pt)
+🌐 [🇬🇧 English](Overview-Tab) · [🇳🇱 Nederlands](Overview-Tab-nl) · [🇩🇪 Deutsch](Overview-Tab-de) · [🇫🇷 Français](Overview-Tab-fr) · [🇪🇸 Español](Overview-Tab-es) · **🇩🇰 Dansk** · [🇫🇮 Suomi](Overview-Tab-fi) · [🇸🇪 Svenska](Overview-Tab-sv) · [🇨🇿 Čeština](Overview-Tab-cs) · [🇸🇰 Slovenčina](Overview-Tab-sk) · [🇭🇺 Magyar](Overview-Tab-hu) · [🇪🇪 Eesti](Overview-Tab-et) · [🇱🇻 Latviešu](Overview-Tab-lv) · [🇱🇹 Lietuvių](Overview-Tab-lt) · [🇮🇹 Italiano](Overview-Tab-it) · [🇵🇹 Português](Overview-Tab-pt) · [🇨🇳 简体中文](Overview-Tab-zh) · [🇵🇱 Polski](Overview-Tab-pl) · [🇭🇷 Hrvatski](Overview-Tab-hr) · [🇸🇮 Slovenščina](Overview-Tab-sl) · [🇳🇴 Norsk bokmål](Overview-Tab-nb) · [🇲🇾 Bahasa Melayu](Overview-Tab-ms) · [🇮🇳 தமிழ்](Overview-Tab-ta)
 
 # 📊 Fanen Oversigt
 
@@ -23,7 +23,7 @@ arrangere den. Hver sideindlæsning starter låst, så intet flyttes ved en fejl
 - Træk **kanten mellem to kolonner** for at indstille deres bredde, og en sektions **nederste kant** for at indstille dens højde
   (dobbeltklik på den kant for at fortryde).
 - **Statuslinjens elementer** *(v2.9.2)*: når siden er låst op, viser kortets statuslinje hvert element som en brik — tryk på en for at
-  vise (✓) eller skjule (+) den: RTK, Batteri, WiFi, 4G, Status, Klippefremgang, Position, Sidste afsluttede klipning. Fjernstyringen
+  vise (✓) eller skjule (+) den: GPS / RTK, Batteri, WiFi, 4G, Status, Klippefremgang, Position, Sidste afsluttede klipning. Fjernstyringen
   har sit eget valg for sine kameravisninger; en telefon og en computer har hver deres eget.
 - Layoutet gemmes i Toolkittet, så alle browsere viser den samme side. En telefon viser én kolonne i samme
   rækkefølge; vendt på tværs bruger den hele sin bredde.
@@ -37,7 +37,7 @@ link — så siden starter helt oppe i toppen.
 
 En kompakt linje hen over toppen, som også lægger sig over kameraet i fuld skærm og kortet:
 
-- **RTK-præcisionsnål** — grøn = Fast (centimeterpræcision), orange = Float (omtrentlig), rød = intet fix — med den aktuelle værdi, f.eks. ±0,02 m. Farven er Toolkittets dom ud fra to målinger, robottens positioneringsflag og RTK-modtagerens egen friske status; når de er uenige, siger nålens hover-tekst, hvilken der afgjorde det.
+- **RTK-præcisionsnål** — grøn = Fast (centimeterpræcision), orange = Float (omtrentlig), rød = intet fix — med den aktuelle værdi, f.eks. ±0,02 m. Farven er Toolkittets dom ud fra to målinger, plæneklipperens positioneringsflag og RTK-modtagerens egen friske status; når de er uenige, siger nålens hover-tekst, hvilken der afgjorde det.
 - **Batteri**-måler og procent.
 - **Status**-ord — Klipper, På pause, Kører til ladestationen, Oplader, Fejl og så videre.
 - **WiFi**- og **4G**-ikoner — hvilken forbindelse plæneklipperen faktisk bruger.
@@ -81,7 +81,7 @@ Dine rigtige RTK-zoner, tegnet oven på satellit- eller vejkortbilleder.
 - **Satellit** og **Vejkort** slås til og fra uafhængigt af hinanden. Slå **begge fra** for at skjule
   baggrunden helt og kun vise dine zoner — helt offline, og meget renere på en langsom
   forbindelse. Samme valg gælder for minikortet i kameravisningerne.
-- **🔓 Lås / juster luftfoto** — satellitfotos er som regel en meter eller to forskudt. Lås op,
+- **🔓 Lås luftfoto op** / **🔒 Lås luftfoto** — satellitfotos er som regel en meter eller to forskudt. Lås op,
   **træk fotoet**, til det passer med dine rigtige zoner, og lås det igen. **Dine zoner flytter sig
   aldrig — kun baggrundsbilledet gør**. Justeringen er **én indstilling pr. sted og
   luftfotoudbyder**: alle plæneklippere i den have, alle browsere, kameraernes minikort og telefonlinket bruger
@@ -92,7 +92,7 @@ Dine rigtige RTK-zoner, tegnet oven på satellit- eller vejkortbilleder.
 - Plæneklipperen, ladestationen og RTK-basen tegnes i **deres rigtige størrelse** (plæneklipperen er 56 cm
   bred) og holder den rigtige størrelse, mens du zoomer. Plæneklipperen glider jævnt mellem GPS-opdateringerne
   i stedet for at hoppe.
-- **📷 Kameraikon** (øverst til højre) åbner livevisningen uden at forlade kortet. Kameraet er ikke længere kun til visning: **Genoptag / Pause**, **Ladestation** (som bliver til **⚠ Ryd fejl** ved en fejl) og **Annuller opgave** sidder direkte på billedet, så du kan handle på det, du ser — rydde en fejl, sende til ladestationen, annullere — uden at lukke kameraet. En banner fortæller dig, om plæneklipperen er stoppet på en fejl. En **Hold kameraet tændt**-kontakt (i pop op-vinduet og dets fuldskærm) holder livevisningen kørende, når du klikker over i et andet vindue eller minimerer, i stedet for at stoppe for at spare data — den påvirker kun dette kamera, aldrig fjernstyring, og på 4G bliver den ved med at bruge mobildata, mens vinduet er skjult.
+- **📷 Kameraikon** (øverst til højre) åbner livevisningen uden at forlade kortet. Kameraet er ikke længere kun til visning: **Start klipning / Pause / Genoptag**, **Ladestation** (som bliver til **⚠ Ryd fejl** ved en fejl) og **Annuller opgave** sidder direkte på billedet, så du kan handle på det, du ser — rydde en fejl, sende til ladestationen, annullere — uden at lukke kameraet. En banner fortæller dig, om plæneklipperen er stoppet på en fejl. En **Hold kameraet tændt**-kontakt (i pop op-vinduet og dets fuldskærm) holder livevisningen kørende, når du klikker over i et andet vindue eller minimerer, i stedet for at stoppe for at spare data — den påvirker kun dette kamera, aldrig fjernstyring, og på 4G bliver den ved med at bruge mobildata, mens vinduet er skjult.
 - **🎯 Centrer på plæneklipperen** (lige under kameraikonet) flytter kortet hen til plæneklipperen og zoomer ind
   på den — til når du har panoreret væk for at se hele grunden, eller du er zoomet ind på en zone
   og ikke kan finde maskinen. I flådetilstand, med flere plæneklippere på det ene kort, åbner den en vælger, så du vælger, hvilken plæneklipper der skal centreres på; en plæneklipper, der endnu ikke har meldt en live-position, vises, men er nedtonet. Det flytter kun kortet: plæneklipperen røres ikke, og dine overlejringer og
@@ -126,7 +126,7 @@ En række kontakter styrer, hvad der males ovenpå. Hver af dem husker, om du lo
 | **Klippet** | Det område, der faktisk er klippet, som plæneklipperen selv rapporterer det — inklusive de pletter, der blev sprunget over |
 | **🛰 Præcisionsvarmekort** | Hvor godt GPS/RTK-fixet er hen over din grund |
 | **📡 Forbindelsesvarmekort** | Hvor sund radioforbindelsen mellem RTK-basen og plæneklipperen er på hvert sted |
-| **🌱 Friskhed** | Hver zone farvet efter, hvor lang tid der er gået, siden den sidst blev klippet helt |
+| **Friskhed** | Hver zone farvet efter, hvor lang tid der er gået, siden den sidst blev klippet helt |
 | **📍 Markér ved fejl** | Placerer en markør, hvor en plæneklipper ramte en fejlkode, du valgte — på tværs af hele flåden |
 
 **Præcisionsvarmekort** og **Forbindelsesvarmekort** har deres egen side:
@@ -178,7 +178,7 @@ korrekt uanset hvad.
 
 **📍 Markér ved fejl**-knappen placerer en farvet markør, du kan trykke på, **på kortet præcis dér, hvor en plæneklipper ramte en fejl** — så du kan gå direkte til problemstedet på din græsplæne i stedet for at gætte, hvor en fejl opstod.
 
-- Åbn dens **⚙️**, og vælg de **fejl- eller advarselskoder**, du er interesseret i (for eksempel *E44 — Kofanger blokeret*). Listen er det samme fejlkatalog, som plæneklipperen rapporterer, så den afviger aldrig. Tryk på **＋** for at tilføje en kode, **✕** for at fjerne en, og derefter **Gem**.
+- Åbn dens **⚙️**, og vælg de **fejl- eller advarselskoder**, du er interesseret i (for eksempel *E#44 — Kofanger blokeret*). Listen er det samme fejlkatalog, som plæneklipperen rapporterer, så den afviger aldrig. Tryk på **＋** for at tilføje en kode, **✕** for at fjerne en, og derefter **Gem**.
 - Koderne og markørfarven er **globale — de gælder for hver plæneklipper**. Dette er Flådetilstand: hver plæneklippers fejl vises **live** på det ene fælles kort, og hver markør er **mærket med den plæneklipper**, der udløste den (hold musen over en markør, eller tryk på den, for at se hvilken), så overlappende markører aldrig er tvetydige.
 - Hver fejl markeres **der, hvor plæneklipperen var**, da den opstod — samme position som dens kortikon *(v2.9)*. Når
   det øjeblik ikke havde nogen position, bruger markøren plæneklipperens **sidste kendte position** og markeres som **omtrentlig**
@@ -213,7 +213,7 @@ Tryk på zoner på kortet for at vælge dem.
   **plæneklipperen** har den slået til, hvilket er den samme regel, den officielle app bruger. Kan plæneklipperen
   reelt ikke komme et sted hen, rapporterer *den* „Zone not reachable“ — den afgørelse hører til
   Lymow-firmwaren, ikke Toolkittet.
-- **Omdøb en zone — uden Bluetooth.** Vælg én zone, og tryk på **Omdøb…**. Det nye navn
+- **Omdøb en zone — uden Bluetooth.** Vælg én zone, og tryk på **Omdøb zone**. Det nye navn
   sendes til plæneklipperen via skyen (samme kanal som den officielle app bruger), og Toolkittet
   **læser kortet tilbage** for at bekræfte, at det er anvendt, før det siger færdig. Praktisk til at navngive en nyligt
   sammenlagt zone. Omdøbningen vises også i den officielle app.
@@ -224,12 +224,12 @@ Mere: **[Kort, zoner og sikkerhedskopier](Maps-Zones-and-Backups-da)**.
 
 Tre store knapper fastgjort i bunden af skærmen, så de bliver stående, mens du scroller:
 
-- **Klip / Pause / Genoptag** — én knap, der følger plæneklipperens tilstand. Hvis en klipning **blev afbrudt
+- **Start klipning / Pause / Genoptag** — én knap, der følger plæneklipperens tilstand. Hvis en klipning **blev afbrudt
   undervejs** — den kørte tilbage for at lade op, eller dens egen fejlhjemkørsel tog den hjem — står der
   **Genoptag**, ikke Start klipning, fordi opgaven ikke er færdig. (Start klipning dér ville begynde en
   helt ny klipning og smide resten af klipningen væk.) Mens plæneklipperen **kører mod ladestationen**,
   er det eneste valg **Pause**.
-- **🏠 Ladestation** — sender den hjem og tilbyder *genoplad og genoptag* eller *ladestation og annuller*. Den
+- **🏠 Ladestation** — sender den hjem og tilbyder *Ladestation — genoplad og genoptag* eller *Ladestation og annuller — kør hjem, opgiv*. Den
   bliver automatisk til **⚠ Ryd fejl**, når plæneklipperen har en fejl, så du kan rydde den
   fra samme sted.
 - **Annuller opgave** — stopper klipningen, hvor den er, uden at køre til ladestationen. Den er stadig tilgængelig for en
@@ -298,7 +298,7 @@ sin **egen klippehøjde**, så du tager græsset gradvist ned i stedet for at sk
 - Slå **⧉ Flere omgange (indhentning)** til under kortknapperne.
 - Træk i **Antal omgange** (1–9) — så mange klippehøjde-bjælker vises, én per omgang.
 - Sæt eventuelt flueben ved **Klip hver omgang i en anden vinkel** for et pænere krydsmønster.
-- **Kant (omkreds)** styrer, hvornår kanten klippes: **Hver omgang** (standard),
+- **Kant (omkreds)** styrer, hvornår kanten klippes: **Hver omgang (anbefalet)** (standard),
   **Kun første omgang** eller **Kun sidste omgang**.
 - Hver omgang kan også have sin egen **baneafstand**, **klippehastighed**, **knivhastighed** og
   sit eget **mønster** — ikke kun højde. Hver omgang sættes op på plæneklipperen og bekræftes, før den begynder

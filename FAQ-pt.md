@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](FAQ) · [🇳🇱 Nederlands](FAQ-nl) · [🇩🇪 Deutsch](FAQ-de) · [🇫🇷 Français](FAQ-fr) · [🇪🇸 Español](FAQ-es) · [🇩🇰 Dansk](FAQ-da) · [🇫🇮 Suomi](FAQ-fi) · [🇸🇪 Svenska](FAQ-sv) · [🇨🇿 Čeština](FAQ-cs) · [🇸🇰 Slovenčina](FAQ-sk) · [🇭🇺 Magyar](FAQ-hu) · [🇪🇪 Eesti](FAQ-et) · [🇱🇻 Latviešu](FAQ-lv) · [🇱🇹 Lietuvių](FAQ-lt) · [🇮🇹 Italiano](FAQ-it) · **🇵🇹 Português**
+🌐 [🇬🇧 English](FAQ) · [🇳🇱 Nederlands](FAQ-nl) · [🇩🇪 Deutsch](FAQ-de) · [🇫🇷 Français](FAQ-fr) · [🇪🇸 Español](FAQ-es) · [🇩🇰 Dansk](FAQ-da) · [🇫🇮 Suomi](FAQ-fi) · [🇸🇪 Svenska](FAQ-sv) · [🇨🇿 Čeština](FAQ-cs) · [🇸🇰 Slovenčina](FAQ-sk) · [🇭🇺 Magyar](FAQ-hu) · [🇪🇪 Eesti](FAQ-et) · [🇱🇻 Latviešu](FAQ-lv) · [🇱🇹 Lietuvių](FAQ-lt) · [🇮🇹 Italiano](FAQ-it) · **🇵🇹 Português** · [🇨🇳 简体中文](FAQ-zh) · [🇵🇱 Polski](FAQ-pl) · [🇭🇷 Hrvatski](FAQ-hr) · [🇸🇮 Slovenščina](FAQ-sl) · [🇳🇴 Norsk bokmål](FAQ-nb) · [🇲🇾 Bahasa Melayu](FAQ-ms) · [🇮🇳 தமிழ்](FAQ-ta)
 
 # Perguntas frequentes
 
@@ -17,8 +17,9 @@ Lymow**. Não contacte o suporte da Lymow sobre ele.
 Não. É gratuito e de código aberto (GNU AGPL v3).
 
 **Substitui a aplicação oficial?**
-Não — complementa-a. O mapeamento (desenhar, dividir e juntar zonas) continua a ser feito na
-aplicação oficial. Tudo o resto é, em geral, mais agradável aqui.
+Não — complementa-a. Algumas coisas, como as atualizações de firmware, continuam a ser feitas na aplicação oficial. A edição
+do mapa funciona em ambas: a partir da v2.11.0, o **[separador Comando](Remote-Tab-pt)** do Toolkit muda o nome, elimina, une e divide
+zonas e, com **✏️ Editar mapa**, cria zonas, zonas proibidas e corredores conduzindo o robô.
 
 **Anula a garantia?**
 Comunica com o seu robô da mesma forma que a aplicação oficial, usando a sua própria conta. Mas é você
@@ -29,10 +30,10 @@ o responsável por cumprir os termos da garantia e a legislação local. Consult
 
 ### Posso usar o Toolkit no meu idioma?
 
-Sim. Definições → **Idioma** oferece 17 idiomas, e o ecrã de início de sessão tem o mesmo seletor.
+Sim. Definições → **Idioma** oferece 24 idiomas, e o ecrã de início de sessão tem o mesmo seletor.
 A escolha é guardada no servidor, por isso todos os dispositivos que abrem o Toolkit seguem-na. As páginas da wiki
 que existem no seu idioma são ligadas a partir do botão 📚 no seu idioma; as páginas ainda não traduzidas
-abrem em inglês. Consulte [Definições](Settings-Tab#-language-).
+abrem em inglês. Consulte [Definições](Settings-Tab-pt#-idioma-).
 
 ## Pô-lo a funcionar
 
@@ -59,7 +60,7 @@ Sim. Escolha o robô no cabeçalho. O mapa de cada robô é mantido estritamente
 nunca possa atingir o robô errado.
 
 **Que regiões são suportadas?**
-EUA, Europa, Sydney, Hong Kong e Singapura — escolha aquela a que a sua conta Lymow pertence.
+EUA Leste (Ohio) — Américas, Europa (Irlanda), Ásia-Pacífico (Sydney), Ásia-Pacífico (Hong Kong) e Ásia-Pacífico (Singapura) — escolha aquela a que a sua conta Lymow pertence.
 
 ---
 
@@ -95,10 +96,10 @@ rpm que o robô limitava ao máximo, o que significava que a lâmina andava **se
 Mostrar os nomes é honesto. As rpm *medidas* estão no diagnóstico de
 **[Dados avançados](Advanced-Data-Tab-pt)**.
 
-**Porque não posso mudar a velocidade de corte durante um corte?**
-Não existe comando na nuvem para isso — na aplicação oficial, esse controlo é só por Bluetooth. A velocidade de
-corte aplica-se no **início** de um corte. O Toolkit não mostra um controlo deslizante que não faria
-nada.
+**Posso mudar a velocidade de corte durante um corte?**
+Sim, a partir da v2.13: enquanto um corte decorre, **Definições do robô** mostra um painel **Só este corte** — altura de corte,
+velocidade de corte e velocidade das lâminas para o corte atual, sem mexer nas definições guardadas das zonas. Se aplicar enquanto o
+robô está a cortar, ele faz uma pausa, faz a alteração e retoma; o painel diz se o robô a aceitou.
 
 **Porque diz «precisão» e não «exatidão»?**
 Porque são coisas diferentes, e o número que o robô comunica é o primeiro. **Precisão**
@@ -128,7 +129,7 @@ A Frescura só credita zonas que um corte **concluído** reportou de facto ter c
 adivinha. Um corte interrompido não conta.
 
 **Porque é que a fotografia de satélite está desviada das minhas zonas?**
-As imagens de satélite costumam estar desviadas cerca de um metro. Use **🔓 Bloquear / alinhar imagens** para arrastar a
+As imagens de satélite costumam estar desviadas cerca de um metro. Use **🔓 Desbloquear imagens** para arrastar a
 *fotografia* para o sítio — **as suas zonas nunca se movem**. O alinhamento é uma única definição por local e fornecedor
 de imagens, partilhada por todos os robôs que lá estão, todos os navegadores e os minimapas da câmara. Com duas ou mais bases
 RTK, cada base tem o seu próprio: **Definições → RTK múltiplo → Alinhar imagens** *(v2.8.0)*.
@@ -139,15 +140,17 @@ não consegue fazer isto de todo.
 
 **Posso mudar o nome de uma zona sem Bluetooth?**
 Sim, pela nuvem, e o Toolkit volta a ler o mapa para confirmar que foi aplicado. O novo nome
-aparece também na aplicação oficial.
+aparece também na aplicação oficial. A partir da v2.11.0, o **[separador Comando](Remote-Tab-pt)** também elimina, une e divide zonas, e
+**✏️ Editar mapa** cria novas zonas, zonas proibidas e corredores e redesenha limites conduzindo o robô com a imagem em direto — tudo sem Bluetooth.
 
 **Suporta corte só do perímetro ou só do interior?**
 A Ordem de corte oferece **Interior primeiro**, **Perímetro primeiro** e **Apenas interior**. Consulte
 **[Definições de corte](Cutting-Settings-Explained-pt)**.
 
 **Posso exportar os meus dados?**
-Sim — os registos RTK exportam para CSV/TXT, o Registo de eventos tem **📋 Copiar** e **⬇️ Transferir (.txt)**, e as cópias de segurança do mapa podem ser
-descarregadas como `.zip` a partir de um navegador de computador.
+Sim — os registos RTK exportam para CSV/TXT, o Registo de eventos tem **📋 Copiar** e **⬇️ Transferir (.txt)**, e
+**Definições → Cópia de segurança e restauro → Transferir definições** guarda todas as definições, mais a pintura do corte, o registo de frescura e os mapas de calor, num só ficheiro. As cópias de segurança
+do mapa são pontos de restauro guardados na sua conta Lymow (**Definições → Mapas**).
 
 ---
 
@@ -163,7 +166,7 @@ Ative **ambas** estas opções: **multicast routing** (normalmente em LAN → IP
 Percebe que esta é a causa quando a **câmara por Wi-Fi da aplicação oficial Lymow também falha** — ela
 precisa do mesmo. Detalhes e um exemplo comprovado: **[Resolução de problemas](Troubleshooting-pt)**.
 
-A partir da v2.1.8, o Toolkit tenta primeiro a sua própria retransmissão («WiFi via Toolkit»: o Toolkit vai buscar a
+A partir da v2.1.8, o Toolkit tenta primeiro a sua própria retransmissão («WiFi através do Toolkit»: o Toolkit vai buscar a
 câmara pela sua rede doméstica e passa-a para si), por isso um router que bloqueie multicast quase sempre consegue
 mesmo assim uma imagem por WiFi — o 4G é apenas o último recurso.
 
@@ -179,11 +182,11 @@ pasta de dados do Toolkit no seu computador.
 
 **A ligação remota é segura?**
 Expõe o seu painel à internet, protegido pela palavra-passe do painel. Use uma forte e
-única, ou limite-se ao acesso por LAN/VPN. Está desativada a menos que a ative. Consulte
+única, ou limite-se ao acesso por LAN/VPN. Está ativada por predefinição; desligue **Acesso remoto** (na barra no topo do painel) e a ligação é encerrada, não apenas ocultada. Consulte
 **[Acesso remoto](Remote-Access-and-Phone-pt)**.
 
-**Porque é que o Windows Defender assinala o .exe?**
-Falso positivo de instalador não assinado. Use o **`.msi`**. Detalhes em
+**Porque é que o Windows Defender assinalava o .exe?**
+Falso positivo de instalador não assinado. O `.exe` já não é publicado — o **`.msi`** é o instalador para Windows, e o Defender não o bloqueia. Detalhes em
 **[Instalar no Windows](Install-Windows-pt)**.
 
 ---

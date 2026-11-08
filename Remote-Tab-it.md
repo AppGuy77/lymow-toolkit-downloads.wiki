@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Remote-Tab) · [🇳🇱 Nederlands](Remote-Tab-nl) · [🇩🇪 Deutsch](Remote-Tab-de) · [🇫🇷 Français](Remote-Tab-fr) · [🇪🇸 Español](Remote-Tab-es) · [🇩🇰 Dansk](Remote-Tab-da) · [🇫🇮 Suomi](Remote-Tab-fi) · [🇸🇪 Svenska](Remote-Tab-sv) · [🇨🇿 Čeština](Remote-Tab-cs) · [🇸🇰 Slovenčina](Remote-Tab-sk) · [🇭🇺 Magyar](Remote-Tab-hu) · [🇪🇪 Eesti](Remote-Tab-et) · [🇱🇻 Latviešu](Remote-Tab-lv) · [🇱🇹 Lietuvių](Remote-Tab-lt) · **🇮🇹 Italiano** · [🇵🇹 Português](Remote-Tab-pt)
+🌐 [🇬🇧 English](Remote-Tab) · [🇳🇱 Nederlands](Remote-Tab-nl) · [🇩🇪 Deutsch](Remote-Tab-de) · [🇫🇷 Français](Remote-Tab-fr) · [🇪🇸 Español](Remote-Tab-es) · [🇩🇰 Dansk](Remote-Tab-da) · [🇫🇮 Suomi](Remote-Tab-fi) · [🇸🇪 Svenska](Remote-Tab-sv) · [🇨🇿 Čeština](Remote-Tab-cs) · [🇸🇰 Slovenčina](Remote-Tab-sk) · [🇭🇺 Magyar](Remote-Tab-hu) · [🇪🇪 Eesti](Remote-Tab-et) · [🇱🇻 Latviešu](Remote-Tab-lv) · [🇱🇹 Lietuvių](Remote-Tab-lt) · **🇮🇹 Italiano** · [🇵🇹 Português](Remote-Tab-pt) · [🇨🇳 简体中文](Remote-Tab-zh) · [🇵🇱 Polski](Remote-Tab-pl) · [🇭🇷 Hrvatski](Remote-Tab-hr) · [🇸🇮 Slovenščina](Remote-Tab-sl) · [🇳🇴 Norsk bokmål](Remote-Tab-nb) · [🇲🇾 Bahasa Melayu](Remote-Tab-ms) · [🇮🇳 தமிழ்](Remote-Tab-ta)
 
 # 📷 Scheda Controllo remoto
 
@@ -49,7 +49,7 @@ pulsanti gestiscono la velocità delle lame, l'altezza del piatto, la velocità 
 la telecamera a schermo intero** da solo, così su un telefono non devi passare dall'una all'altra; il pulsante **Start** accende e spegne la telecamera e
 i comandi. **Configura controller** (Controllo remoto → Opzioni Controllo remoto) ti guida una volta per tipo di dispositivo —
 rilevalo, scegli su / giù / sinistra / destra, assegna i pulsanti — e un ✓ compare quando un tipo di dispositivo è configurato. La levetta
-analogica è proporzionale; il **D-pad** guida alla Reattività delle frecce. Alle richieste sullo schermo (come «Accendere le lame?»)
+analogica è proporzionale; il **D-pad** guida alla Reattività delle frecce. Alle richieste sullo schermo (come «Accendere le lame del robot?»)
 puoi rispondere dal controller. Guida solo mentre l'immagine della telecamera dal vivo è attiva, come il joystick. La maggior parte dei
 controller Xbox, PlayStation e MFi funziona senza configurazione.
 
@@ -79,7 +79,7 @@ lame si fermano. In 4G consuma dati cellulari per tutto il tempo.
 
 **Su un telefono, tocca l'immagine per avviare la telecamera** *(v2.7.1)*. Invece di scorrere fino a un pulsante, tocca l'area della telecamera — riporta **tocca per avviare la telecamera** — e parte e va a schermo intero in orizzontale da sola. Il joystick sta sempre sopra tutto il resto. La **mini-mappa della posizione è dimensionata sul tuo schermo**, si chiude con un tocco e si riapre dal pulsante **mappa** nell'angolo, così non copre mai il joystick o i pulsanti delle lame.
 
-La **velocità di guida** si regola direttamente lì, nella scheda Controllo remoto.
+La **velocità di guida massima** si regola direttamente lì, nella scheda Controllo remoto.
 
 > **Nota sulla «velocità di movimento»:** la velocità di *taglio* del robot si imposta all'inizio di un taglio, non
 > dal vivo. Non esiste un comando cloud per cambiare quanto veloce avanza a metà taglio — quello è
@@ -94,7 +94,7 @@ La **velocità di guida** si regola direttamente lì, nella scheda Controllo rem
   controllo remoto, così il joystick non può mai guidare un robot guardando l'immagine di un altro.
 - **Una pagina che sparisce durante la guida** (scheda del browser chiusa, telefono bloccato, rete persa) non può
   inviare il suo stop, quindi lo invia il Toolkit: il robot viene fermato entro un secondo, e il registro eventi
-  riporta **Controllo remoto: il robot è stato fermato — la pagina che lo guidava ha smesso di inviare comandi**.
+  riporta **🛑 Controllo remoto: il robot è stato fermato** (… la pagina di controllo ha smesso di inviare comandi durante la guida).
 - **Un robot lasciato in controllo remoto** dal Toolkit — lame spente, nessuno che lo guida o guarda la sua
   telecamera — ne viene tolto dopo circa un minuto; un taglio in corso viene messo in pausa, mai annullato. Il
   controllo remoto avviato dall'app ufficiale non viene mai toccato. Con **Tieni la telecamera accesa** attivo *(v2.8.4)*, solo
@@ -123,7 +123,7 @@ La telecamera trasmette sia quando il robot è sul **Wi-Fi** di casa sia quando 
 - Lo stato **ti dice sempre su quale dei due sei**, così sai quando stai consumando dati
   cellulari. Su un telefono è breve — **🛜** per il Wi-Fi, **4G** per la rete cellulare — invece
   di una lunga riga che prima usciva dal bordo dello schermo *(v2.7.1)*.
-- **Da fuori casa, o quando il collegamento diretto non si forma, l'immagine arriva «tramite Toolkit»** (v2.1.8): il
+- **Da fuori casa, o quando il collegamento diretto non si forma, l'immagine arriva «WiFi tramite il Toolkit»** (v2.1.8): il
   Toolkit preleva la telecamera del robot sulla tua rete di casa e te la ritrasmette sulla propria connessione
   già autenticata — attraverso il collegamento da fuori casa, Home Assistant e Nabu Casa. Quando il relay non riesce a
   mostrare un'immagine, lo stato dice esattamente perché.
@@ -135,7 +135,7 @@ La telecamera trasmette sia quando il robot è sul **Wi-Fi** di casa sia quando 
   che è veloce, poi passa al **collegamento Wi-Fi diretto** del robot appena questo si connette — con lo stesso ritardo, mai
   attraverso il cloud. Se il collegamento diretto non riesce a connettersi, l'immagine resta com'era, il **Registro eventi** dice
   perché, e su quel browser non viene ritentato per 30 minuti.
-- Un controllo **Collegamento telecamera** (**Auto / Wi-Fi / 4G**) ti permette di forzarlo. Lascialo su **Auto**,
+- Un controllo **Collegamento telecamera** (**Auto / WiFi / 4G**) ti permette di forzarlo. Lascialo su **Auto**,
   oppure scegli **4G** se il tuo robot funziona sempre e solo in rete cellulare. È presente su entrambe le viste
   della telecamera, a schermo intero e su ogni telecamera della griglia — un'impostazione per robot, salvata sul
   server, quindi uguale su ogni dispositivo da cui accedi, e torna sempre alla tua ultima scelta. Un robot mai
@@ -174,7 +174,7 @@ La telecamera trasmette sia quando il robot è sul **Wi-Fi** di casa sia quando 
   robot fuori dalla base.
 - L'avvio in 4G è sorvegliato: se non arriva alcun video, riprova **una volta** in automatico e poi
   ti dice chiaramente che non è riuscito a partire, invece di girare a vuoto per sempre.
-- Un flusso che cade a metà dice **«connessione persa»** invece di sembrare ancora in fase
+- Un flusso che cade a metà dice **«Collegamento perso · in attesa…»** invece di sembrare ancora in fase
   di avvio.
 
 Altro in **[Risoluzione dei problemi](Troubleshooting-it)**.
@@ -218,7 +218,7 @@ Power, Turbo — quindi il Toolkit mostra i nomi invece di valori rpm inventati.
 *misurati* a cui la lama sta davvero girando sono visibili nella diagnostica di
 **[Dati avanzati](Advanced-Data-Tab-it)**.)
 
-**La velocità delle lame è quattro pulsanti** — Eco, Standard, Power, Turbo. Scegline uno, poi premi **Applica**.
+**La velocità delle lame è quattro pulsanti** — Eco, Standard, Power, Turbo. Scegline uno, poi premi **Applica impostazioni**.
 
 **Quello che vedi è quello che le lame stanno facendo.** Mentre le lame girano, il pulsante acceso è la velocità
 a cui stanno davvero girando, non quella che hai scelto — premere Turbo senza premere Applica non
@@ -229,19 +229,19 @@ in manuale, il toolkit **le ferma** invece di mostrarti un valore sconosciuto.
 
 Guidare manualmente non significa più uscire dall'immagine. Nella vista a schermo intero di questa scheda hai:
 
-- **Pulsanti della velocità delle lame** — Eco, Std, Pwr, Turbo e **Off**. Dalla **v2.7.1** sono
+- **Pulsanti velocità delle lame** — Eco, Std, Pwr, Turbo e **Off**. Dalla **v2.7.1** sono
   una riga compatta **centrata appena sotto la barra di stato**, così non coprono più il pulsante
   mappa nell'angolo. Se le lame stanno già girando, toccare una velocità la cambia subito. Se sono
   ferme, toccarne una **le avvia**, quindi chiede prima conferma e richiede comunque la telecamera dal vivo.
-- **Velocità di guida** e **altezza di taglio** lungo il fondo. La velocità di guida si applica all'istante (non viene
+- **Guida** (velocità di guida) e **Piatto** (altezza di taglio) lungo il fondo. La velocità di guida si applica all'istante (non viene
   inviato nulla al robot finché non lo guidi davvero); l'altezza di taglio viene inviata quando rilasci il cursore.
-- **Pulsanti attività** — **Riprendi / Pausa**, **Alla base** e **Annulla attività** — così puoi fermare, mandare alla base o far riprendere il robot senza uscire dal video. Se il robot si è fermato per un errore, un banner ti dice perché e il pulsante Alla base diventa **⚠ Cancella errore**. Questi stessi pulsanti sono presenti anche sulla telecamera a comparsa della pagina Panoramica, che non è più solo di visualizzazione.
+- **Pulsanti attività** — **Avvia taglio / Pausa / Riprendi**, **Alla base** e **Annulla attività** — così puoi fermare, mandare alla base o far riprendere il robot senza uscire dal video. Se il robot si è fermato per un errore, un banner ti dice perché e il pulsante Alla base diventa **⚠ Cancella errore**. Questi stessi pulsanti sono presenti anche sulla telecamera a comparsa della pagina Panoramica, che non è più solo di visualizzazione.
 
 **Il controllo remoto cancella un errore al posto tuo.** Un robot fermato da un errore non si muove quando premi il joystick finché l'errore non viene cancellato. Dalla **v1.53.0**, aprire la telecamera per guidare il robot manualmente cancella automaticamente un errore che lo aveva fermato, così si muove non appena lo dirigi — ricevi un messaggio che ti avvisa che è successo.
 
 Dalla **v1.50.2** il cursore dell'altezza di taglio **segue lo stato del robot** — mostra l'altezza di taglio, di corridoio o
 sulla base che il robot sta davvero usando, e viene impostata sul robot quando parte la telecamera remota. Un
-interruttore opzionale **Ricorda le impostazioni del Controllo remoto** usa invece l'altezza che hai applicato qui l'ultima volta. Il
+interruttore opzionale **Salva le mie impostazioni** usa invece l'altezza che hai applicato qui l'ultima volta. Il
 piatto non viene mai mosso mentre un taglio è in corso.
 
 **Off** ferma le lame ed esce dal controllo remoto — la telecamera continua a trasmettere e il
@@ -308,7 +308,10 @@ la registrazione *(v2.13.1)*.
 
 Presenti anche nell'app ufficiale, quindi sono vere impostazioni del robot:
 
-- **Collegamento di riserva 4G / cellulare** — attiva o disattiva il collegamento cellulare del robot.
+- **Priorità di rete** — in **Impostazioni → Connettività** (non c'è un interruttore 4G on/off): **WiFi preferito** — il
+  robot usa il Wi-Fi quando è disponibile e passa al 4G da solo se il Wi-Fi cade — oppure **4G preferito** — usa sempre
+  i dati cellulari quando il 4G è disponibile, e possono essere applicati costi per i dati cellulari. È la stessa impostazione di
+  Impostazioni → Rete → Priorità di rete nell'app ufficiale. Quale collegamento usa la *telecamera* lo decide la scelta **Collegamento telecamera** qui sopra.
 - **Luce** — il pulsante rotondo 💡 sulla telecamera accende o spegne le luci. Mostra ciò che il
   **robot stesso** riferisce: il tuo tocco viene mantenuto finché il rapporto successivo del robot non lo conferma, e se il
   robot scarta il comando il Toolkit lo reinvia, fino a tre volte, prima di mostrare lo stato del

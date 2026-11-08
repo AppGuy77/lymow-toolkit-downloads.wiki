@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](First-Run-and-Sign-In) · [🇳🇱 Nederlands](First-Run-and-Sign-In-nl) · [🇩🇪 Deutsch](First-Run-and-Sign-In-de) · [🇫🇷 Français](First-Run-and-Sign-In-fr) · [🇪🇸 Español](First-Run-and-Sign-In-es) · [🇩🇰 Dansk](First-Run-and-Sign-In-da) · [🇫🇮 Suomi](First-Run-and-Sign-In-fi) · [🇸🇪 Svenska](First-Run-and-Sign-In-sv) · **🇨🇿 Čeština** · [🇸🇰 Slovenčina](First-Run-and-Sign-In-sk) · [🇭🇺 Magyar](First-Run-and-Sign-In-hu) · [🇪🇪 Eesti](First-Run-and-Sign-In-et) · [🇱🇻 Latviešu](First-Run-and-Sign-In-lv) · [🇱🇹 Lietuvių](First-Run-and-Sign-In-lt) · [🇮🇹 Italiano](First-Run-and-Sign-In-it) · [🇵🇹 Português](First-Run-and-Sign-In-pt)
+🌐 [🇬🇧 English](First-Run-and-Sign-In) · [🇳🇱 Nederlands](First-Run-and-Sign-In-nl) · [🇩🇪 Deutsch](First-Run-and-Sign-In-de) · [🇫🇷 Français](First-Run-and-Sign-In-fr) · [🇪🇸 Español](First-Run-and-Sign-In-es) · [🇩🇰 Dansk](First-Run-and-Sign-In-da) · [🇫🇮 Suomi](First-Run-and-Sign-In-fi) · [🇸🇪 Svenska](First-Run-and-Sign-In-sv) · **🇨🇿 Čeština** · [🇸🇰 Slovenčina](First-Run-and-Sign-In-sk) · [🇭🇺 Magyar](First-Run-and-Sign-In-hu) · [🇪🇪 Eesti](First-Run-and-Sign-In-et) · [🇱🇻 Latviešu](First-Run-and-Sign-In-lv) · [🇱🇹 Lietuvių](First-Run-and-Sign-In-lt) · [🇮🇹 Italiano](First-Run-and-Sign-In-it) · [🇵🇹 Português](First-Run-and-Sign-In-pt) · [🇨🇳 简体中文](First-Run-and-Sign-In-zh) · [🇵🇱 Polski](First-Run-and-Sign-In-pl) · [🇭🇷 Hrvatski](First-Run-and-Sign-In-hr) · [🇸🇮 Slovenščina](First-Run-and-Sign-In-sl) · [🇳🇴 Norsk bokmål](First-Run-and-Sign-In-nb) · [🇲🇾 Bahasa Melayu](First-Run-and-Sign-In-ms) · [🇮🇳 தமிழ்](First-Run-and-Sign-In-ta)
 
 # První spuštění a přihlášení
 
@@ -22,7 +22,7 @@ Existují **dvě samostatná přihlášení** a jejich záměna je nejčastějš
 Z telefonu nebo jiného počítače použijte `http://<that-computer's-IP>:8787`.
 
 *(v2.9)* Pokud port 8787 už používá jiný program, Toolkit vezme další volný port (8788, 8789, pak 8792–8799) a
-od té doby si ho ponechá; zástupci, ikona v oznamovací oblasti, QR kód pro telefon i **Nastavení → Vzdálený přístup** ukazují
+od té doby si ho ponechá; zástupci, ikona v oznamovací oblasti, QR kód pro telefon i **Nastavení → Přístup z telefonu a oznámení** ukazují
 skutečný odkaz.
 
 ## Krok 2 — Nastavte heslo k dashboardu
@@ -52,11 +52,11 @@ k vaší sekačce jen s novým heslem.
 Vyberte **oblast** a přihlaste se. Oblast musí odpovídat té, ve které byl váš účet Lymow
 vytvořen:
 
-- **USA**
-- **Evropa**
-- **Sydney**
-- **Hongkong**
-- **Singapur**
+- **USA – východ (Ohio) — Amerika**
+- **Evropa (Irsko)**
+- **Asie a Tichomoří (Sydney)**
+- **Asie a Tichomoří (Hongkong)**
+- **Asie a Tichomoří (Singapur)**
 
 > **Sekačka se nezobrazuje?** V devíti případech z deseti je to špatná oblast. Použijte **Odhlásit se** →
 > **Odhlásit se z tohoto zařízení** v záhlaví a přihlaste se znovu s jinou.
@@ -141,7 +141,7 @@ běží, zůstává to připravené.
 
 ## Krok 6 — Nastavte ho pro skutečné používání
 
-Rozumný první průchod:
+Rozumný první postup:
 
 1. **[Nastavení](Settings-Tab-cs)** → nastavte jednotky (Imperiální/Metrické), poté **Časové pásmo** (má vlastní
    sekci) — nastavte pásmo, ve kterém je **sekačka**. Řídí každý čas, který Toolkit zobrazuje, i

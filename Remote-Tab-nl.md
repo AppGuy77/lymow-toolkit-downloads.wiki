@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Remote-Tab) · **🇳🇱 Nederlands** · [🇩🇪 Deutsch](Remote-Tab-de) · [🇫🇷 Français](Remote-Tab-fr) · [🇪🇸 Español](Remote-Tab-es) · [🇩🇰 Dansk](Remote-Tab-da) · [🇫🇮 Suomi](Remote-Tab-fi) · [🇸🇪 Svenska](Remote-Tab-sv) · [🇨🇿 Čeština](Remote-Tab-cs) · [🇸🇰 Slovenčina](Remote-Tab-sk) · [🇭🇺 Magyar](Remote-Tab-hu) · [🇪🇪 Eesti](Remote-Tab-et) · [🇱🇻 Latviešu](Remote-Tab-lv) · [🇱🇹 Lietuvių](Remote-Tab-lt) · [🇮🇹 Italiano](Remote-Tab-it) · [🇵🇹 Português](Remote-Tab-pt)
+🌐 [🇬🇧 English](Remote-Tab) · **🇳🇱 Nederlands** · [🇩🇪 Deutsch](Remote-Tab-de) · [🇫🇷 Français](Remote-Tab-fr) · [🇪🇸 Español](Remote-Tab-es) · [🇩🇰 Dansk](Remote-Tab-da) · [🇫🇮 Suomi](Remote-Tab-fi) · [🇸🇪 Svenska](Remote-Tab-sv) · [🇨🇿 Čeština](Remote-Tab-cs) · [🇸🇰 Slovenčina](Remote-Tab-sk) · [🇭🇺 Magyar](Remote-Tab-hu) · [🇪🇪 Eesti](Remote-Tab-et) · [🇱🇻 Latviešu](Remote-Tab-lv) · [🇱🇹 Lietuvių](Remote-Tab-lt) · [🇮🇹 Italiano](Remote-Tab-it) · [🇵🇹 Português](Remote-Tab-pt) · [🇨🇳 简体中文](Remote-Tab-zh) · [🇵🇱 Polski](Remote-Tab-pl) · [🇭🇷 Hrvatski](Remote-Tab-hr) · [🇸🇮 Slovenščina](Remote-Tab-sl) · [🇳🇴 Norsk bokmål](Remote-Tab-nb) · [🇲🇾 Bahasa Melayu](Remote-Tab-ms) · [🇮🇳 தமிழ்](Remote-Tab-ta)
 
 # 📷 Tabblad Afstandsbediening
 
@@ -49,11 +49,11 @@ knoppen regelen de messnelheid, de maaihoogte, de rijsnelheid, stoppen en meer. 
 vanzelf op volledig scherm zodra je de controller gebruikt**, zodat je op een telefoon niet tussen de twee hoeft te wisselen; de **Start**-knop zet de camera en
 de bediening aan en uit. **Controller instellen** (Afstandsbediening → Afstandsbedieningsopties) leidt je er één keer per soort apparaat
 doorheen — vind hem, kies omhoog / omlaag / links / rechts, wijs de knoppen toe — en een ✓ verschijnt zodra een soort apparaat is ingesteld. De analoge
-stick is proportioneel; de **D-pad** rijdt op de Gevoeligheid pijltjestoetsen. Meldingen op het scherm (zoals „De messen aanzetten?”)
+stick is proportioneel; de **D-pad** rijdt op de Gevoeligheid pijltjestoetsen. Meldingen op het scherm (zoals „De messen van de maaier aanzetten?”)
 kun je met de controller beantwoorden. Hij rijdt alleen zolang het livebeeld van de camera er is, net als de joystick. De meeste
 Xbox-, PlayStation- en MFi-controllers werken zonder instellen.
 
-**Welke controller** *(v2.12.2)*. Sommige Bluetooth-headsets verschijnen in de browser als gamecontroller. De controller waarop u in **Controller instellen** een knop indrukt, is de controller die de afstandsbediening leest, en die wordt onthouden voor dit soort apparaat; beweeg de muis op het tabblad Afstandsbediening over **Verbonden** of **Geen** om te zien naar welke controller de Toolkit luistert. Staat de onthouden controller uit, dan toont de afstandsbediening Geen, ook als de headset aanstaat.
+**Welke controller** *(v2.12.2)*. Sommige Bluetooth-headsets verschijnen in de browser als gamecontroller. De controller waarop je in **Controller instellen** een knop indrukt, is de controller die de afstandsbediening leest, en die wordt onthouden voor dit soort apparaat; beweeg de muis op het tabblad Afstandsbediening over **Verbonden** of **Geen** om te zien naar welke controller de Toolkit luistert. Staat de onthouden controller uit, dan toont de afstandsbediening Geen, ook als de headset aanstaat.
 
 **Het WiFi-beeld blijft klaarstaan** *(v2.9.2)*: nadat je de Afstandsbediening verlaat of een cameraweergave sluit, blijft het WiFi-beeld
 5 minuten klaarstaan op je thuisnetwerk, zodat het meteen weer opent. **Camera stoppen** beëindigt het direct. Het gebruikt geen cloud-
@@ -79,7 +79,7 @@ dan stoppen de messen. Op 4G verbruikt hij de hele tijd mobiele data.
 
 **Op een telefoon tik je op het beeld om de camera te starten** *(v2.7.1)*. In plaats van naar een knop te scrollen, tik je op het cameragebied — er staat **tik om de camera te starten** — en hij start en gaat vanzelf op volledig scherm in liggende stand. De joystick staat altijd boven al het andere. De **mini-kaart van de positie is op je scherm afgestemd**, sluit met een tik en gaat weer open via de **kaart**knop in de hoek, zodat hij nooit de joystick of de messenknoppen bedekt.
 
-De **rijsnelheid** pas je direct aan in het tabblad Afstandsbediening.
+De **Max. rijsnelheid** pas je direct aan in het tabblad Afstandsbediening.
 
 > **Opmerking over „maaisnelheid”:** de *maai*snelheid van de maaier wordt aan het begin van een maaibeurt ingesteld, niet
 > live. Er bestaat geen cloudopdracht om halverwege een maaibeurt te veranderen hoe snel hij rijdt — die is
@@ -93,8 +93,8 @@ De **rijsnelheid** pas je direct aan in het tabblad Afstandsbediening.
   bij hoort — stopt eerst de camera en de messen en haalt de eerste maaier uit de afstandsbediening, zodat
   de joystick nooit de ene maaier kan besturen op het beeld van een andere maaier.
 - **Een pagina die midden in het rijden verdwijnt** (tabblad gesloten, telefoon vergrendeld, netwerk weg) kan haar stopcommando niet sturen, dus
-  de Toolkit stuurt het: de maaier stopt binnen een seconde, en het gebeurtenislogboek zegt **Afstandsbediening: de
-  maaier is gestopt — de pagina die hem bestuurde viel stil**.
+  de Toolkit stuurt het: de maaier stopt binnen een seconde, en het gebeurtenislogboek zegt **🛑 Afstandsbediening: de
+  maaier is gestopt** (… de pagina die hem bestuurde viel stil midden in het rijden).
 - **Een maaier die in afstandsbediening is achtergelaten** door de Toolkit — messen uit, niemand die hem bestuurt of naar zijn
   camera kijkt — wordt er na ongeveer een minuut uit gehaald; een lopende maaibeurt wordt gepauzeerd, nooit geannuleerd. Afstandsbediening
   die vanuit de officiële app is gestart, wordt nooit aangeraakt. Staat **Camera aan laten** aan *(v2.8.4)*, dan beëindigt alleen **Camera
@@ -120,7 +120,7 @@ De camera streamt of de maaier nu op je **WiFi** thuis zit of buiten op **4G/mob
   betekent dat het adres de Toolkit geen antwoord geeft; de directe verbinding wordt toch geprobeerd. **Instellingen → Camera — signaalniveaus**
   toont het netwerk van elke maaier: met welk WiFi-netwerk hij verbonden is, zijn adres, en of hij antwoordt.
 - De status **zegt altijd welke van de twee je gebruikt**, zodat je weet wanneer je mobiele data verbruikt. Op een telefoon is dat kort — **🛜** voor Wi-Fi, **4G** voor mobiel — in plaats van een lange regel die vroeger van de rand van het scherm liep *(v2.7.1)*.
-- **Buitenshuis, of als de directe verbinding niet tot stand komt, komt het beeld "via Toolkit"** (v2.1.8): de
+- **Buitenshuis, of als de directe verbinding niet tot stand komt, komt het beeld "WiFi via de Toolkit"** (v2.1.8): de
   Toolkit haalt het camerabeeld van de maaier op via je thuisnetwerk en geeft het aan je door over zijn eigen
   aangemelde verbinding — via de link voor buitenshuis, Home Assistant en Nabu Casa. Kan de relay geen beeld tonen,
   dan zegt de status precies waarom.
@@ -172,7 +172,7 @@ De camera streamt of de maaier nu op je **WiFi** thuis zit of buiten op **4G/mob
   met de maaier van het laadstation af.
 - Het opstarten via 4G wordt bewaakt: komt er geen video, dan probeert hij het **één keer** automatisch opnieuw en zegt
   daarna gewoon dat het niet gelukt is, in plaats van eindeloos te blijven draaien.
-- Een beeld dat midden in de stream wegvalt, meldt **„cameraverbinding verbroken”** in plaats van eruit te zien alsof hij
+- Een beeld dat midden in de stream wegvalt, meldt **„Verbinding verloren · wachten…”** in plaats van eruit te zien alsof hij
   nog aan het starten is.
 
 Meer in **[Problemen oplossen](Troubleshooting-nl)**.
@@ -216,7 +216,7 @@ Power, Turbo — dus de Toolkit toont namen in plaats van verzonnen rpm-waarden.
 toerental waarmee het mes werkelijk draait zie je in de diagnose onder
 **[Geavanceerde gegevens](Advanced-Data-Tab-nl)**.)
 
-**Messnelheid is vier knoppen** — Eco, Standaard, Power, Turbo. Kies er een en druk dan op **Toepassen**.
+**Messnelheid is vier knoppen** — Eco, Standaard, Power, Turbo. Kies er een en druk dan op **Instellingen toepassen**.
 
 **Wat je ziet is wat de messen doen.** Terwijl de messen draaien is de verlichte knop de snelheid
 waarop ze werkelijk draaien, niet de snelheid die je hebt gekozen — Turbo indrukken zonder op Toepassen te drukken
@@ -227,16 +227,16 @@ handmatig draaien, **stopt de Toolkit ze** in plaats van je een onbekende waarde
 
 Handmatig rijden betekent niet meer dat je het beeld moet verlaten. In de volledig-schermweergave van dit tabblad krijg je:
 
-- **Messnelheidsknoppen** — Eco, Std, Pwr, Turbo en **Uit**. Vanaf **v2.7.1** vormen ze een compacte rij **gecentreerd net onder de statusbalk**, zodat ze de kaartknop in de hoek niet langer bedekken. Draaien de messen al, dan verandert een tik op een snelheid die meteen. Staan ze uit, dan **start** een tik ze, dus wordt eerst om bevestiging gevraagd en blijft de livecamera vereist.
-- **Rijsnelheid** en **maaihoogte** onderaan. De rijsnelheid geldt meteen (er wordt niets naar de maaier
+- **Knoppen messnelheid** — Eco, Std, Pwr, Turbo en **Uit**. Vanaf **v2.7.1** vormen ze een compacte rij **gecentreerd net onder de statusbalk**, zodat ze de kaartknop in de hoek niet langer bedekken. Draaien de messen al, dan verandert een tik op een snelheid die meteen. Staan ze uit, dan **start** een tik ze, dus wordt eerst om bevestiging gevraagd en blijft de livecamera vereist.
+- **Rijden** (rijsnelheid) en **Maaidek** (maaihoogte) onderaan. De rijsnelheid geldt meteen (er wordt niets naar de maaier
   gestuurd tot je echt stuurt); de maaihoogte wordt verstuurd zodra je de schuifregelaar loslaat.
-- **Taakknoppen** — **Hervatten / Pauzeren**, **Laadstation** en **Taak annuleren** — zodat je de maaier kunt stoppen, naar het laadstation kunt sturen of kunt hervatten zonder de video te verlaten. Als de maaier op een storing is gestopt, vertelt een banner je waarom en wordt de knop Laadstation **⚠ Storing wissen**. Dezelfde knoppen staan ook op de pop-upcamera van het tabblad Overzicht, die niet meer alleen om te kijken is.
+- **Taakknoppen** — **Maaien starten / Pauzeren / Hervatten**, **Laadstation** en **Taak annuleren** — zodat je de maaier kunt stoppen, naar het laadstation kunt sturen of kunt hervatten zonder de video te verlaten. Als de maaier op een storing is gestopt, vertelt een banner je waarom en wordt de knop Laadstation **⚠ Storing wissen**. Dezelfde knoppen staan ook op de pop-upcamera van het tabblad Overzicht, die niet meer alleen om te kijken is.
 
 **De afstandsbediening wist een storing voor je.** Een maaier die op een fout is gestopt, beweegt niet als je de joystick bedient totdat de fout is gewist. Vanaf **v1.53.0** wist het openen van de camera om de maaier handmatig te besturen automatisch een storing die hem had stilgezet, zodat hij beweegt zodra je stuurt — je krijgt een melding dat het is gebeurd.
 
 Vanaf **v1.50.2** **volgt** de schuifregelaar voor de maaihoogte **de toestand van de maaier** — hij toont de maai-, doorgang- of
 laadstationhoogte die de maaier op dat moment echt gebruikt, en wordt op de maaier ingesteld zodra de camera van de afstandsbediening
-start. Een optionele schakelaar **Mijn afstandsbedieningsinstellingen onthouden** gebruikt in plaats daarvan de hoogte die je hier
+start. Een optionele schakelaar **Mijn instellingen opslaan** gebruikt in plaats daarvan de hoogte die je hier
 het laatst hebt toegepast. Het maaidek wordt nooit verplaatst terwijl een maaibeurt actief bezig is.
 
 **Uit** stopt de messen en verlaat de afstandsbediening — de camera blijft streamen en de
@@ -303,7 +303,10 @@ de opname weer op *(v2.13.1)*.
 
 Zitten ook in de officiële app, dus dit zijn echte maaierinstellingen:
 
-- **4G / mobiele back-upverbinding** — zet de mobiele verbinding van de maaier aan of uit.
+- **Netwerkvoorkeur** — in **Instellingen → Verbinding** (er is geen aan/uit-schakelaar voor 4G): **Bij voorkeur WiFi** — de
+  maaier gebruikt Wi-Fi als dat beschikbaar is en schakelt vanzelf over op 4G als Wi-Fi wegvalt — of **Bij voorkeur 4G** — hij gebruikt altijd
+  mobiele data als 4G beschikbaar is, en daarvoor kunnen kosten voor mobiele data gelden. Het is dezelfde instelling als
+  Instellingen → Netwerk → Netwerkprioriteit in de officiële app. Welke verbinding de *camera* gebruikt, is de keuze **Cameraverbinding** hierboven.
 - **Lamp** — de ronde 💡-knop op de camera zet de lampen aan of uit. Hij toont wat de
   **maaier zelf** meldt: je tik wordt vastgehouden tot de latere eigen melding van de maaier ermee overeenkomt, en als de
   maaier de opdracht laat vallen, stuurt de Toolkit hem opnieuw, tot drie keer toe, voordat hij de toestand van de maaier

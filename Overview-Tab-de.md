@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Overview-Tab) · [🇳🇱 Nederlands](Overview-Tab-nl) · **🇩🇪 Deutsch** · [🇫🇷 Français](Overview-Tab-fr) · [🇪🇸 Español](Overview-Tab-es) · [🇩🇰 Dansk](Overview-Tab-da) · [🇫🇮 Suomi](Overview-Tab-fi) · [🇸🇪 Svenska](Overview-Tab-sv) · [🇨🇿 Čeština](Overview-Tab-cs) · [🇸🇰 Slovenčina](Overview-Tab-sk) · [🇭🇺 Magyar](Overview-Tab-hu) · [🇪🇪 Eesti](Overview-Tab-et) · [🇱🇻 Latviešu](Overview-Tab-lv) · [🇱🇹 Lietuvių](Overview-Tab-lt) · [🇮🇹 Italiano](Overview-Tab-it) · [🇵🇹 Português](Overview-Tab-pt)
+🌐 [🇬🇧 English](Overview-Tab) · [🇳🇱 Nederlands](Overview-Tab-nl) · **🇩🇪 Deutsch** · [🇫🇷 Français](Overview-Tab-fr) · [🇪🇸 Español](Overview-Tab-es) · [🇩🇰 Dansk](Overview-Tab-da) · [🇫🇮 Suomi](Overview-Tab-fi) · [🇸🇪 Svenska](Overview-Tab-sv) · [🇨🇿 Čeština](Overview-Tab-cs) · [🇸🇰 Slovenčina](Overview-Tab-sk) · [🇭🇺 Magyar](Overview-Tab-hu) · [🇪🇪 Eesti](Overview-Tab-et) · [🇱🇻 Latviešu](Overview-Tab-lv) · [🇱🇹 Lietuvių](Overview-Tab-lt) · [🇮🇹 Italiano](Overview-Tab-it) · [🇵🇹 Português](Overview-Tab-pt) · [🇨🇳 简体中文](Overview-Tab-zh) · [🇵🇱 Polski](Overview-Tab-pl) · [🇭🇷 Hrvatski](Overview-Tab-hr) · [🇸🇮 Slovenščina](Overview-Tab-sl) · [🇳🇴 Norsk bokmål](Overview-Tab-nb) · [🇲🇾 Bahasa Melayu](Overview-Tab-ms) · [🇮🇳 தமிழ்](Overview-Tab-ta)
 
 # 📊 Übersicht
 
@@ -24,7 +24,7 @@ verlässt, wird sie wieder gesperrt.
 - Zieh die **Kante zwischen zwei Spalten**, um ihre Breiten festzulegen, und die **Unterkante** eines Abschnitts, um seine Höhe
   festzulegen (ein Doppelklick auf diese Kante macht es rückgängig).
 - **Die Elemente der Statusleiste** *(v2.9.2)*: Im entsperrten Zustand zeigt die Statusleiste der Karte jedes Element als Chip — tippe eines an, um es
-  einzublenden (✓) oder auszublenden (+): RTK, Akku, WiFi, 4G, Status, Mähfortschritt, Position, Letzter abgeschlossener Mähvorgang. Die Fernsteuerung
+  einzublenden (✓) oder auszublenden (+): GPS / RTK, Akku, WiFi, 4G, Status, Mähfortschritt, Position, Letzter abgeschlossener Mähvorgang. Die Fernsteuerung
   behält für ihre Kameraansichten ihre eigene Auswahl; ein Handy und ein Computer behalten jeweils ihre eigene.
 - Das Layout wird im Toolkit gespeichert, sodass jeder Browser dieselbe Seite zeigt. Ein Handy zeigt eine Spalte, in derselben
   Reihenfolge; quer gehalten nutzt es seine ganze Breite.
@@ -82,7 +82,7 @@ Deine echten RTK-Zonen, gezeichnet über Satelliten- oder Straßenkartenbilder.
 - **Satellit** und **Straßenkarte** lassen sich unabhängig voneinander ein- und ausschalten. Schalte **beide aus**, um den
   Hintergrund komplett auszublenden und nur deine Zonen zu zeigen — vollständig offline und bei einer langsamen
   Verbindung deutlich übersichtlicher. Dieselbe Wahl gilt auch für die Mini-Karte in den Kameraansichten.
-- **🔓 Bild sperren / ausrichten** — Satellitenfotos liegen meist um ein paar Meter daneben. Entsperren,
+- **🔓 Luftbild entsperren** / **🔒 Luftbild sperren** — Satellitenfotos liegen meist um ein paar Meter daneben. Entsperren,
   **das Foto verschieben**, bis es mit deinen echten Zonen übereinstimmt, dann wieder sperren. **Deine Zonen
   bewegen sich nie — nur das Hintergrundbild**. Die Ausrichtung ist **eine Einstellung pro Standort und
   Luftbild-Anbieter**: alle Mäher in diesem Garten, jeder Browser, die Kamera-Minikarten und der Telefon-Link nutzen
@@ -93,7 +93,7 @@ Deine echten RTK-Zonen, gezeichnet über Satelliten- oder Straßenkartenbilder.
 - Mäher, Ladestation und RTK-Basisstation werden in **echter Originalgröße** gezeichnet (der Mäher ist 56 cm
   breit) und behalten beim Zoomen die richtige Größe. Der Mäher gleitet zwischen den GPS-Updates sanft weiter,
   statt zu springen.
-- **📷 Kamera-Symbol** (oben rechts) öffnet die Live-Ansicht, ohne die Karte zu verlassen. Die Kamera ist nicht mehr nur zum Ansehen da: **Fortsetzen / Pausieren**, **Ladestation** (wird bei einem Fehler zu **⚠ Fehler löschen**) und **Aufgabe abbrechen** sitzen direkt auf dem Bild, sodass du auf das reagieren kannst, was du siehst — einen Fehler löschen, andocken, abbrechen —, ohne die Kamera zu schließen. Ein Banner sagt dir, ob der Mäher auf einem Fehler stehen geblieben ist. Ein **Kamera anlassen**-Schalter (im Pop-up und in dessen Vollbild) hält die Live-Ansicht am Laufen, wenn du in ein anderes Fenster klickst oder minimierst, statt anzuhalten, um Daten zu sparen — er betrifft nur diese Kamera, nie die Fernsteuerung, und bei 4G nutzt er weiterhin mobile Daten, während das Fenster ausgeblendet ist.
+- **📷 Kamera-Symbol** (oben rechts) öffnet die Live-Ansicht, ohne die Karte zu verlassen. Die Kamera ist nicht mehr nur zum Ansehen da: **Mähen starten / Pausieren / Fortsetzen**, **Ladestation** (wird bei einem Fehler zu **⚠ Fehler löschen**) und **Aufgabe abbrechen** sitzen direkt auf dem Bild, sodass du auf das reagieren kannst, was du siehst — einen Fehler löschen, andocken, abbrechen —, ohne die Kamera zu schließen. Ein Banner sagt dir, ob der Mäher auf einem Fehler stehen geblieben ist. Ein **Kamera anlassen**-Schalter (im Pop-up und in dessen Vollbild) hält die Live-Ansicht am Laufen, wenn du in ein anderes Fenster klickst oder minimierst, statt anzuhalten, um Daten zu sparen — er betrifft nur diese Kamera, nie die Fernsteuerung, und bei 4G nutzt er weiterhin mobile Daten, während das Fenster ausgeblendet ist.
 - **🎯 Auf den Mäher zentrieren** (direkt unter dem Kamerasymbol) springt mit der Karte zum Mäher und zoomt
   auf ihn — für den Fall, dass du beim Betrachten des ganzen Grundstücks weggeschoben hast oder in eine Zone
   gezoomt bist und die Maschine nicht findest. Im Flottenmodus, wenn mehrere Mäher auf der einen Karte sind, öffnet es eine Auswahl, damit du wählst, auf welchen Mäher zentriert werden soll; ein Mäher, der noch keine Live-Position gemeldet hat, wird angezeigt, aber ausgegraut. Es bewegt nur die Karte: Der Mäher wird nicht angefasst, und deine
@@ -127,8 +127,8 @@ Eine Reihe von Schaltern steuert, was darüber gezeichnet wird. Jeder merkt sich
 | **Gemäht** | Die tatsächlich gemähte Fläche, so wie der Mäher selbst sie meldet — ausgelassene Stellen inklusive |
 | **🛰 Präzisions-Heatmap** | Wie gut der GPS/RTK-Fix über dein Grundstück hinweg ist |
 | **📡 Verbindungs-Heatmap** | Wie gesund die Funkverbindung RTK-Basisstation ↔ Mäher an jeder Stelle ist |
-| **🌱 Zonenfrische** | Jede Zone eingefärbt danach, wie lange sie zuletzt vollständig gemäht wurde |
-| **📍 Bei Fehler markieren** | Setzt eine Markierung an der Stelle, an der ein Mäher auf einen von Ihnen gewählten Fehlercode gestoßen ist — über die gesamte Flotte hinweg |
+| **Zonenfrische** | Jede Zone eingefärbt danach, wie lange sie zuletzt vollständig gemäht wurde |
+| **📍 Bei Fehler markieren** | Setzt eine Markierung an der Stelle, an der ein Mäher auf einen von dir gewählten Fehlercode gestoßen ist — über die gesamte Flotte hinweg |
 
 **Präzisions-Heatmap** und **Verbindungs-Heatmap** haben ihre eigene Seite:
 **[RTK- und Verbindungs-Heatmaps](RTK-and-Link-Heat-Maps-de)**. Die **Zonenfrische** wird in
@@ -171,16 +171,16 @@ Das ist das Overlay, das dir **ausgelassene Streifen und Überlappungen** zeigt.
 **Mähvorgänge, die aus der offiziellen Lymow-App gestartet wurden.** Wird ein Mähvorgang aus der offiziellen App
 gestartet — oder von einem dort angelegten Zeitplan —, sagt der Mäher dem Toolkit nie, welche Zonen dieser
 Mähvorgang abdecken wird; er meldet Zonen nur, sobald er sie abgeschlossen hat. Vom Toolkit gestartete Mähvorgänge
-sind nicht betroffen. In der Praxis: Wird ein aus der App gestartener Mähvorgang unterwegs abgebrochen, kann das
+sind nicht betroffen. In der Praxis: Wird ein aus der App gestarteter Mähvorgang unterwegs abgebrochen, kann das
 Toolkit nicht erkennen, zu welcher Zone diese Teilfärbung gehört, also wird sie beim Start des nächsten Mähvorgangs
 gelöscht statt behalten. Abgeschlossene Zonen werden in beiden Fällen korrekt erfasst.
 
 ### Bei Fehler markieren im Detail 🧰
 
-Der Umschalter **📍 Bei Fehler markieren** setzt eine farbige, antippbare **Markierung auf die Karte an genau der Stelle, an der ein Mäher auf einen Fehler gestoßen ist** — so gehen Sie direkt zur Problemstelle auf Ihrem Rasen, statt zu raten, wo ein Fehler aufgetreten ist.
+Der Umschalter **📍 Bei Fehler markieren** setzt eine farbige, antippbare **Markierung auf die Karte an genau der Stelle, an der ein Mäher auf einen Fehler gestoßen ist** — so gehst du direkt zur Problemstelle auf deinem Rasen, statt zu raten, wo ein Fehler aufgetreten ist.
 
-- Öffnen Sie das zugehörige **⚙️** und wählen Sie die **Fehler- oder Warncodes**, die Sie interessieren (zum Beispiel *E44 — Stoßstange klemmt*). Die Liste ist derselbe Fehlerkatalog, den der Mäher meldet, sie weicht also nie ab. Drücken Sie **＋**, um einen Code hinzuzufügen, **✕**, um einen zu entfernen, und dann **Speichern**.
-- Die Codes und die Markierungsfarbe sind **global — sie gelten für jeden Mäher**. Das ist der Flottenmodus: Die Fehler jedes Mähers erscheinen **live** auf der einen gemeinsamen Karte, und jede Markierung ist **mit dem Mäher beschriftet**, der sie ausgelöst hat (fahren Sie mit dem Zeiger über eine Markierung oder tippen Sie sie an, um zu sehen, welcher es war), sodass überlappende Markierungen nie mehrdeutig sind.
+- Öffne das zugehörige **⚙️** und wähle die **Fehler- oder Warncodes**, die dich interessieren (zum Beispiel *E#44 — Stoßstange klemmt*). Die Liste ist derselbe Fehlerkatalog, den der Mäher meldet, sie weicht also nie ab. Drücke **＋**, um einen Code hinzuzufügen, **✕**, um einen zu entfernen, und dann **Speichern**.
+- Die Codes und die Markierungsfarbe sind **global — sie gelten für jeden Mäher**. Das ist der Flottenmodus: Die Fehler jedes Mähers erscheinen **live** auf der einen gemeinsamen Karte, und jede Markierung ist **mit dem Mäher beschriftet**, der sie ausgelöst hat (fahre mit dem Zeiger über eine Markierung oder tippe sie an, um zu sehen, welcher es war), sodass überlappende Markierungen nie mehrdeutig sind.
 - Jeder Fehler wird **dort markiert, wo der Mäher war**, als er auftrat — an derselben Position wie sein Kartensymbol *(v2.9)*.
   Hatte dieser Moment keine Position, verwendet die Markierung die **letzte bekannte Position** des Mähers und wird als **ungefähr**
   gekennzeichnet (gestrichelter Umriss und ein `~` an der Beschriftung). Sie erfindet niemals eine Position.
@@ -190,7 +190,7 @@ Der Umschalter **📍 Bei Fehler markieren** setzt eine farbige, antippbare **Ma
   Die Markierungen **bleiben über Neuladen und Neustarts hinweg erhalten**, auch für Mäher, die nicht verbunden sind.
 - Im Flottenmodus mit zwei oder mehr RTK-Basen bewegen sich die Markierungen mit den Zonen ihres Mähers. Eine Karte ohne
   GPS-Position sagt, warum sie nichts markieren kann, und ein Fehler-Feed, der ausfällt, meldet das ebenfalls.
-- Eine **Markierungsfarbe** für alle Fehler, im ⚙️ eingestellt wie die anderen Kartenfarben und browserübergreifend gespeichert. Tippen Sie auf eine Markierung, um Mäher, Code, Uhrzeit und die genaue Position zu sehen.
+- Eine **Markierungsfarbe** für alle Fehler, im ⚙️ eingestellt wie die anderen Kartenfarben und browserübergreifend gespeichert. Tippe auf eine Markierung, um Mäher, Code, Uhrzeit und die genaue Position zu sehen.
 
 ### Die Karte merkt sich, wo du warst *(v1.47)*
 
@@ -214,7 +214,7 @@ Tippe Zonen auf der Karte an, um sie auszuwählen.
   der **Mäher** sie aktiviert hat — dieselbe Regel, die auch die offizielle App verwendet. Kommt der Mäher
   wirklich irgendwo nicht hin, meldet *er* „Zone nicht erreichbar“ — diese Entscheidung liegt bei der
   Lymow-Firmware, nicht beim Toolkit.
-- **Eine Zone umbenennen — ohne Bluetooth.** Wähle eine Zone aus und drücke **Umbenennen…**. Der neue Name
+- **Eine Zone umbenennen — ohne Bluetooth.** Wähle eine Zone aus und drücke **Zone umbenennen**. Der neue Name
   geht über die Cloud an den Mäher (derselbe Weg, den die offizielle App nutzt), und das Toolkit
   **liest die Karte zurück**, um zu bestätigen, dass er übernommen wurde, bevor es „fertig“ meldet. Praktisch, um
   eine frisch zusammengelegte Zone zu benennen. Die Umbenennung erscheint auch in der offiziellen App.
@@ -225,12 +225,12 @@ Mehr dazu: **[Karten, Zonen und Sicherungen](Maps-Zones-and-Backups-de)**.
 
 Drei große Schaltflächen, die am unteren Bildschirmrand angeheftet sind und beim Scrollen an Ort und Stelle bleiben:
 
-- **Mähen / Pausieren / Fortsetzen** — eine Schaltfläche, die dem Zustand des Mähers folgt. Wenn ein Mähvorgang
+- **Mähen starten / Pausieren / Fortsetzen** — eine Schaltfläche, die dem Zustand des Mähers folgt. Wenn ein Mähvorgang
   **unterwegs abgebrochen** ist — er ist zum Laden zurückgefahren oder seine eigene Fehler-Rückkehr hat ihn nach
   Hause gebracht —, steht hier **Fortsetzen**, nicht Mähen starten, weil die Aufgabe nicht beendet ist. (Mähen
   starten würde dort einen ganz neuen Mähvorgang beginnen und den Rest des Schnitts verwerfen.) Während der Mäher
   **zur Ladestation fährt**, ist **Pausieren** die einzige Wahl.
-- **🏠 Ladestation** — schickt ihn nach Hause, mit der Wahl *Laden & fortsetzen* oder *Andocken & abbrechen*. Sie
+- **🏠 Ladestation** — schickt ihn nach Hause, mit der Wahl *Ladestation — aufladen & fortsetzen* oder *Andocken & abbrechen — nach Hause, aufgeben*. Sie
   wird automatisch zu **⚠ Fehler löschen**, wenn der Mäher einen Fehler hat, damit du ihn an derselben
   Stelle löschen kannst.
 - **Aufgabe abbrechen** — stoppt den Mähvorgang, wo er gerade ist, ohne anzudocken. Sie bleibt für einen
@@ -271,7 +271,7 @@ Der Kasten **Schneiden & Planen** — unter der Karte auf einem breiten Bildschi
 enthält den Knopf **Schnittparameter**, **Mähvorgang planen**, **Mehrfach-Durchgang (Aufholen)** und **Schnittwinkel-Versatz anpassen**.
 Die Schnittparameter öffnen alles andere dazu, *wie* geschnitten wird, in vier Gruppen, die sich mit dem ▸ neben ihren Namen auf- und zuklappen lassen — **Schnittmuster** (Muster, Winkel,
 Mähreihenfolge, Live-Streifenvorschau), **Hindernisse**, **Rand** (Randrunden und Richtung) und
-**Kanal-Einstellungen**. Jede Gruppe merkt sich auf diesem Gerät, ob du sie offen gelassen hast. Ein
+**Verbindungsweg-Einstellungen**. Jede Gruppe merkt sich auf diesem Gerät, ob du sie offen gelassen hast. Ein
 **Speichern**-Knopf behält, was du geändert hast, und der Mäher verwendet es ab deinem nächsten Mähvorgang.
 
 **Formular oder Tabelle** *(v2.13)*: der Schalter oben in den Mäheinstellungen. **Formular** ist das oben beschriebene Panel.
@@ -300,7 +300,7 @@ Für hohes oder verwildertes Gras: Die ausgewählten Zonen **mehrmals in einem L
 - Schalte **⧉ Mehrfach-Durchgang (Aufholen)** unter den Kartenbedienelementen ein.
 - Ziehe **Anzahl der Durchgänge** (1–9) — so viele Schnitthöhen-Balken erscheinen, einer pro Durchgang.
 - Optional setzt du den Haken bei **Jeden Durchgang in einem anderen Winkel mähen** für ein sauberer schraffiertes Ergebnis.
-- **Rand (Kante)** legt fest, wann der Rand gemäht wird: **Jeder Durchgang** (Standard),
+- **Rand (Kante)** legt fest, wann der Rand gemäht wird: **Jeder Durchgang (empfohlen)** (Standard),
   **Nur erster Durchgang** oder **Nur letzter Durchgang**.
 - Jeder Durchgang kann außerdem seinen eigenen **Bahnabstand**, seine eigene **Mähgeschwindigkeit**, **Messerdrehzahl** und
   sein eigenes **Muster** haben — nicht nur die Höhe. Jeder Durchgang wird auf dem Mäher eingerichtet und bestätigt, bevor

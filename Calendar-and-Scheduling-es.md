@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Calendar-and-Scheduling) · [🇳🇱 Nederlands](Calendar-and-Scheduling-nl) · [🇩🇪 Deutsch](Calendar-and-Scheduling-de) · [🇫🇷 Français](Calendar-and-Scheduling-fr) · **🇪🇸 Español** · [🇩🇰 Dansk](Calendar-and-Scheduling-da) · [🇫🇮 Suomi](Calendar-and-Scheduling-fi) · [🇸🇪 Svenska](Calendar-and-Scheduling-sv) · [🇨🇿 Čeština](Calendar-and-Scheduling-cs) · [🇸🇰 Slovenčina](Calendar-and-Scheduling-sk) · [🇭🇺 Magyar](Calendar-and-Scheduling-hu) · [🇪🇪 Eesti](Calendar-and-Scheduling-et) · [🇱🇻 Latviešu](Calendar-and-Scheduling-lv) · [🇱🇹 Lietuvių](Calendar-and-Scheduling-lt) · [🇮🇹 Italiano](Calendar-and-Scheduling-it) · [🇵🇹 Português](Calendar-and-Scheduling-pt)
+🌐 [🇬🇧 English](Calendar-and-Scheduling) · [🇳🇱 Nederlands](Calendar-and-Scheduling-nl) · [🇩🇪 Deutsch](Calendar-and-Scheduling-de) · [🇫🇷 Français](Calendar-and-Scheduling-fr) · **🇪🇸 Español** · [🇩🇰 Dansk](Calendar-and-Scheduling-da) · [🇫🇮 Suomi](Calendar-and-Scheduling-fi) · [🇸🇪 Svenska](Calendar-and-Scheduling-sv) · [🇨🇿 Čeština](Calendar-and-Scheduling-cs) · [🇸🇰 Slovenčina](Calendar-and-Scheduling-sk) · [🇭🇺 Magyar](Calendar-and-Scheduling-hu) · [🇪🇪 Eesti](Calendar-and-Scheduling-et) · [🇱🇻 Latviešu](Calendar-and-Scheduling-lv) · [🇱🇹 Lietuvių](Calendar-and-Scheduling-lt) · [🇮🇹 Italiano](Calendar-and-Scheduling-it) · [🇵🇹 Português](Calendar-and-Scheduling-pt) · [🇨🇳 简体中文](Calendar-and-Scheduling-zh) · [🇵🇱 Polski](Calendar-and-Scheduling-pl) · [🇭🇷 Hrvatski](Calendar-and-Scheduling-hr) · [🇸🇮 Slovenščina](Calendar-and-Scheduling-sl) · [🇳🇴 Norsk bokmål](Calendar-and-Scheduling-nb) · [🇲🇾 Bahasa Melayu](Calendar-and-Scheduling-ms) · [🇮🇳 தமிழ்](Calendar-and-Scheduling-ta)
 
 # 🗓️ Calendario y programación
 
@@ -66,7 +66,8 @@ Tu elección de activado/desactivado se recuerda y se vuelve a comprobar cada ve
 Empieza desde **Programar un corte** en la pestaña Resumen o en la de Calendario.
 
 **Cuándo empieza** *(v2.9.2)*: un corte programado espera a que la batería alcance el nivel de reanudación de **Recargar y reanudar**
-(**80%** cuando Recargar y reanudar está desactivado) y, con Recargar y reanudar activado, solo empieza dentro de su horario **Hora de inicio – Hora de finalización**.
+(**80%** cuando Recargar y reanudar automático está desactivado) y, con **No molestar** activado, solo empieza dentro de su horario **Hora de inicio – Hora de finalización**,
+tanto si Recargar y reanudar automático está activado como si no *(v2.12)*. Con No molestar desactivado puede empezar a cualquier hora.
 Si ese horario se acaba por hoy, el corte se **omite** y se te avisa (registro de eventos y notificación en el móvil). Un
 inicio al que el robot no responde se vuelve a intentar.
 
@@ -75,7 +76,7 @@ Las zonas de otros mapas guardados se cortan mapa a mapa, en el orden en que apa
 
 ### Reglas de repetición
 
-- **Una vez**, **semanal** o **días pares/impares**.
+- **Una vez (una fecha)**, **Semanal (días)** o **Días pares** / **Días impares**.
 - **Varios cortes el mismo día**, que se ejecutan **uno detrás de otro** — el siguiente empieza cuando
   termina el anterior. (La duración de un corte no se puede saber de antemano, así que encadenarlos es la
   única forma de hacerlo bien.)
@@ -133,7 +134,7 @@ abre el programador **ya relleno** con las zonas y los ajustes de ese corte.
    sección propia desde la v1.45.0, y lo primero que conviene revisar. Esa zona también decide **en qué día** se archiva cada
    corte en este calendario; antes de la v1.45.0 usaba la zona del navegador, así que un
    corte a última hora de la tarde podía aparecer en el día equivocado.
-3. **El robot no pudo arrancar** — acoplado con un error, batería baja o «cortar con lluvia» desactivado
+3. **El robot no pudo arrancar** — acoplado con un error, batería baja o «Cortar con lluvia» desactivado
    mientras llovía. Revisa el **Registro de eventos** en **[Datos avanzados](Advanced-Data-Tab-es)**.
 4. **Una tarea anterior del mismo día no había terminado** — las tareas encadenadas esperan a la anterior.
 5. **Conflicto de conexión** — si la aplicación oficial o una segunda instalación del toolkit estaba ocupando

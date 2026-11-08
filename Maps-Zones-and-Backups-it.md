@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Maps-Zones-and-Backups) · [🇳🇱 Nederlands](Maps-Zones-and-Backups-nl) · [🇩🇪 Deutsch](Maps-Zones-and-Backups-de) · [🇫🇷 Français](Maps-Zones-and-Backups-fr) · [🇪🇸 Español](Maps-Zones-and-Backups-es) · [🇩🇰 Dansk](Maps-Zones-and-Backups-da) · [🇫🇮 Suomi](Maps-Zones-and-Backups-fi) · [🇸🇪 Svenska](Maps-Zones-and-Backups-sv) · [🇨🇿 Čeština](Maps-Zones-and-Backups-cs) · [🇸🇰 Slovenčina](Maps-Zones-and-Backups-sk) · [🇭🇺 Magyar](Maps-Zones-and-Backups-hu) · [🇪🇪 Eesti](Maps-Zones-and-Backups-et) · [🇱🇻 Latviešu](Maps-Zones-and-Backups-lv) · [🇱🇹 Lietuvių](Maps-Zones-and-Backups-lt) · **🇮🇹 Italiano** · [🇵🇹 Português](Maps-Zones-and-Backups-pt)
+🌐 [🇬🇧 English](Maps-Zones-and-Backups) · [🇳🇱 Nederlands](Maps-Zones-and-Backups-nl) · [🇩🇪 Deutsch](Maps-Zones-and-Backups-de) · [🇫🇷 Français](Maps-Zones-and-Backups-fr) · [🇪🇸 Español](Maps-Zones-and-Backups-es) · [🇩🇰 Dansk](Maps-Zones-and-Backups-da) · [🇫🇮 Suomi](Maps-Zones-and-Backups-fi) · [🇸🇪 Svenska](Maps-Zones-and-Backups-sv) · [🇨🇿 Čeština](Maps-Zones-and-Backups-cs) · [🇸🇰 Slovenčina](Maps-Zones-and-Backups-sk) · [🇭🇺 Magyar](Maps-Zones-and-Backups-hu) · [🇪🇪 Eesti](Maps-Zones-and-Backups-et) · [🇱🇻 Latviešu](Maps-Zones-and-Backups-lv) · [🇱🇹 Lietuvių](Maps-Zones-and-Backups-lt) · **🇮🇹 Italiano** · [🇵🇹 Português](Maps-Zones-and-Backups-pt) · [🇨🇳 简体中文](Maps-Zones-and-Backups-zh) · [🇵🇱 Polski](Maps-Zones-and-Backups-pl) · [🇭🇷 Hrvatski](Maps-Zones-and-Backups-hr) · [🇸🇮 Slovenščina](Maps-Zones-and-Backups-sl) · [🇳🇴 Norsk bokmål](Maps-Zones-and-Backups-nb) · [🇲🇾 Bahasa Melayu](Maps-Zones-and-Backups-ms) · [🇮🇳 தமிழ்](Maps-Zones-and-Backups-ta)
 
 # Mappe, zone e backup
 
@@ -6,14 +6,14 @@ La tua mappa — zone, corridoi, aree vietate, la base e la stazione base RTK �
 account Lymow. Il Toolkit la legge dal vivo, la disegna con precisione e ti dà strumenti di backup e
 ripristino che l'app ufficiale non ha.
 
-> **Il Toolkit non crea né modifica la geometria della mappa.** Disegnare le zone, dividerle e unirle
-> e impostare le aree vietate si fa ancora nell'app ufficiale Lymow (è un lavoro di mappatura via
-> Bluetooth). Quello che il Toolkit aggiunge è tutto ciò che sta *attorno* alla mappa: dare nomi, fare backup,
+> **La modifica della mappa funziona anche tramite il cloud** *(v2.11.0)*. Dalla **[scheda Controllo remoto](Remote-Tab-it)** puoi rinominare,
+> eliminare, unire e dividere zone, e **✏️ Modifica mappa** crea una nuova zona, zona vietata o corridoio oppure ridisegna un confine
+> guidando il robot con l'immagine dal vivo — senza Bluetooth. Attorno alla mappa il Toolkit aggiunge: dare nomi, fare backup,
 > ripristinare, copiare tra robot e tagliare su più mappe.
 
 ## Selezionare e tagliare le zone ✅
 
-Tocca le zone sulla mappa per selezionarle, poi usa il pulsante flottante **Taglia**.
+Tocca le zone sulla mappa per selezionarle, poi usa il pulsante flottante **Taglia le zone selezionate**.
 
 **Non ci sono limiti artificiali.** Il Toolkit ti lascia selezionare e tagliare **qualsiasi** zona — comprese
 zone su più di una mappa e zone che hai appena unito nell'app ufficiale e che non hanno ancora un
@@ -30,7 +30,7 @@ non viene ripristinato nulla — un'attività conclusa non ridisegna mai la sua 
 
 ## Rinominare una zona ✅ — senza Bluetooth
 
-Seleziona **una** zona e premi **Rinomina…**. Il nome viene inviato al robot tramite il cloud — lo
+Seleziona **una** zona e premi **Rinomina zona**. Il nome viene inviato al robot tramite il cloud — lo
 stesso canale che usa l'app ufficiale — e il Toolkit poi **rilegge la mappa** e conferma
 che il nuovo nome è stato davvero applicato prima di dirti che ha funzionato.
 
@@ -56,7 +56,7 @@ comune a tutte le mappe), cambio della mappa attiva, taglio di quel gruppo, e av
 > ne spiega il motivo. Una proprietà grande con più basi può essere tagliata in un'unica sessione.
 
 Dato che è il Toolkit a orchestrare tutto, deve restare in esecuzione per l'intera durata. C'è
-un controllo **Interrompi** se hai bisogno di fermarlo a metà.
+un controllo **Interrompi multi-mappa** se hai bisogno di fermarlo a metà.
 
 ## 💾 Backup della mappa ✅
 
@@ -64,17 +64,16 @@ In **[Impostazioni](Settings-Tab-it)** → Mappe:
 
 | Azione | Cosa fa |
 |---|---|
-| **Fai il backup della mappa attuale** | Salva una copia della mappa attuale del robot |
-| **Dai un nome a un backup** | Scegline uno significativo — «Primavera, prima dell'unione» |
-| **Ripristina** | Rimanda una mappa salvata sul robot — e associa la base RTK con cui è stata creata, se è diversa da quella associata adesso |
-| **Copia tra robot** | Sposta una mappa su un secondo robot che condivide la stessa stazione base RTK |
-
-Puoi anche scegliere quale **corridoio** usa un backup al momento del ripristino.
+| **Backup del robot connesso** | Salva una copia della mappa attuale del robot |
+| **Rinomina** | Scegline uno significativo — «Primavera, prima dell'unione» |
+| **Ripristina → *robot*** | Invia una mappa salvata al robot scelto in Impostazioni — e associa la base RTK con cui è stata creata, se è diversa da quella associata adesso |
+| **Elimina** | Rimuove un punto di ripristino |
+| **Mostra i backup di** | Elenca i punti di ripristino di un altro robot. Ripristinarne uno su questo robot è il modo per **copiare una mappa tra robot** che condividono la stessa stazione base RTK |
 
 ### Quando fare il backup
 
-- **Prima di rimappare o unire le zone** nell'app ufficiale. Gli errori di mappatura sono dolorosi da
-  annullare, mentre un backup richiede pochi secondi.
+- **Prima di rimappare, unire o dividere le zone** nell'app ufficiale. Gli errori di mappatura sono dolorosi da
+  annullare, mentre un backup richiede pochi secondi. (Le modifiche alla mappa dalla scheda Controllo remoto fanno prima da sole un backup della mappa.)
 - **Prima di un aggiornamento firmware.**
 - **Prima di disinstallare il Toolkit**, se vuoi conservarne delle copie (vedi
   **[Disinstallazione](Uninstalling-it)**).
@@ -114,11 +113,12 @@ La tua mappa è il **confine GPS della tua proprietà**. Il Toolkit la conserva 
 ## Allineare la foto satellitare 🧰
 
 Le immagini satellitari sono di solito spostate di qualche metro, e questo fa sembrare sbagliate le tue zone anche
-quando sono perfette. Sulla mappa, clicca **🔓 Blocca / allinea immagini**, trascina la **foto** finché
+quando sono perfette. Sulla mappa, clicca **🔓 Sblocca immagini**, trascina la **foto** finché
 non coincide con le tue zone reali, poi bloccala di nuovo.
 
-**Le tue zone non si spostano mai — si muove solo l'immagine di sfondo.** L'allineamento viene ricordato per ogni
-robot.
+**Le tue zone non si spostano mai — si muove solo l'immagine di sfondo.** L'allineamento viene ricordato per
+posizione e fornitore di immagini, condiviso da tutti i robot che vi si trovano; con due o più basi RTK, ogni base ha il proprio
+(**Impostazioni → Multiple RTK → Allinea immagini**).
 
 
 ### 🗺️ Nomi delle strade sulla mappa satellitare *(v1.46)*
@@ -139,7 +139,7 @@ la mappa dal vivo di quel robot** — così un comando non può mai agire sulla 
 far perdere la posizione a un robot.
 
 Dalla v1.46.2 l'area della mappa non resta più vuota nel frattempo. La tua **ultima mappa salvata per questo
-robot** viene disegnata subito, con l'etichetta *«Mostro la tua ultima mappa salvata — in attesa della mappa attuale del robot prima di qualsiasi modifica…»*, e viene sostituita nel momento in cui arriva quella dal vivo. Ogni azione sulla mappa
+robot** viene disegnata subito, con l'etichetta *«Mostro la mappa del tuo account Lymow (letto … fa): le modifiche sono bloccate finché il robot non invia la propria.»*, e viene sostituita nel momento in cui arriva quella dal vivo. Ogni azione sulla mappa
 resta bloccata fino ad allora, esattamente come prima — puoi guardare, ma non puoi cambiare nulla né
 avviare un taglio su una mappa che il robot non ha confermato.
 

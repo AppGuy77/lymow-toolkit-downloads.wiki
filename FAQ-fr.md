@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](FAQ) · [🇳🇱 Nederlands](FAQ-nl) · [🇩🇪 Deutsch](FAQ-de) · **🇫🇷 Français** · [🇪🇸 Español](FAQ-es) · [🇩🇰 Dansk](FAQ-da) · [🇫🇮 Suomi](FAQ-fi) · [🇸🇪 Svenska](FAQ-sv) · [🇨🇿 Čeština](FAQ-cs) · [🇸🇰 Slovenčina](FAQ-sk) · [🇭🇺 Magyar](FAQ-hu) · [🇪🇪 Eesti](FAQ-et) · [🇱🇻 Latviešu](FAQ-lv) · [🇱🇹 Lietuvių](FAQ-lt) · [🇮🇹 Italiano](FAQ-it) · [🇵🇹 Português](FAQ-pt)
+🌐 [🇬🇧 English](FAQ) · [🇳🇱 Nederlands](FAQ-nl) · [🇩🇪 Deutsch](FAQ-de) · **🇫🇷 Français** · [🇪🇸 Español](FAQ-es) · [🇩🇰 Dansk](FAQ-da) · [🇫🇮 Suomi](FAQ-fi) · [🇸🇪 Svenska](FAQ-sv) · [🇨🇿 Čeština](FAQ-cs) · [🇸🇰 Slovenčina](FAQ-sk) · [🇭🇺 Magyar](FAQ-hu) · [🇪🇪 Eesti](FAQ-et) · [🇱🇻 Latviešu](FAQ-lv) · [🇱🇹 Lietuvių](FAQ-lt) · [🇮🇹 Italiano](FAQ-it) · [🇵🇹 Português](FAQ-pt) · [🇨🇳 简体中文](FAQ-zh) · [🇵🇱 Polski](FAQ-pl) · [🇭🇷 Hrvatski](FAQ-hr) · [🇸🇮 Slovenščina](FAQ-sl) · [🇳🇴 Norsk bokmål](FAQ-nb) · [🇲🇾 Bahasa Melayu](FAQ-ms) · [🇮🇳 தமிழ்](FAQ-ta)
 
 # FAQ
 
@@ -17,9 +17,10 @@ Lymow**. Ne posez pas de questions à ce sujet au support Lymow.
 **Est-ce payant ?**
 Non. C'est gratuit et open source (GNU AGPL v3).
 
-**Remplace-t-il l'application officielle ?**
-Non — il la complète. La cartographie (dessiner, diviser, fusionner des zones) se fait toujours dans
-l'application officielle. Tout le reste est généralement plus agréable ici.
+**Remplace-t-il l'application officielle ?**
+Non — il la complète. Certaines choses, comme les mises à jour du firmware, se font toujours dans l'application officielle. La
+modification de la carte fonctionne dans les deux : depuis la v2.11.0, l'**[onglet Télécommande](Remote-Tab-fr)** du Toolkit renomme, supprime, fusionne et divise
+les zones et, avec **✏️ Modifier la carte**, crée des zones, des zones interdites et des passages en pilotant la tondeuse.
 
 **Cela annule-t-il ma garantie ?**
 Il communique avec votre tondeuse de la même manière que l'application officielle, avec votre propre compte. Mais
@@ -30,10 +31,10 @@ il vous appartient de respecter les conditions de votre garantie et la législat
 
 ### Puis-je utiliser le Toolkit dans ma propre langue ?
 
-Oui. Réglages → **Langue** propose 17 langues, et l'écran de connexion offre le même sélecteur.
+Oui. Réglages → **Langue** propose 24 langues, et l'écran de connexion offre le même sélecteur.
 Le choix est enregistré sur le serveur, de sorte que chaque appareil qui ouvre le Toolkit le suit. Les pages du wiki
-qui existent dans votre langue sont liées depuis le bouton 📚 dans votre langue ; les pages pas encore traduites
-s'ouvrent en anglais. Voir [Réglages](Settings-Tab#-language-).
+qui existent dans votre langue sont liées depuis le bouton 📚 dans votre langue ; les pages pas encore traduites
+s'ouvrent en anglais. Voir [Réglages](Settings-Tab-fr#-langue-).
 
 ## Fonctionnement
 
@@ -47,7 +48,7 @@ Quelque chose de toujours allumé et silencieux : un Raspberry Pi, un NAS ou Ho
 très bien si vous ne le mettez pas en veille.
 
 **Doit-il être sur le même réseau que la tondeuse ?**
-**Non** — tout passe par le cloud. La **seule** exception est le chemin gratuit de la caméra en Wi-Fi.
+**Non** — tout passe par le cloud. La **seule** exception est le chemin gratuit de la caméra en WiFi.
 Installez-le ailleurs et la caméra utilise toujours les **données 4G/cellulaires**. Voir
 **[Onglet Télécommande](Remote-Tab-fr)**.
 
@@ -60,7 +61,7 @@ Oui. Choisissez la tondeuse dans l'en-tête. La carte de chaque tondeuse est str
 peut jamais atteindre la mauvaise.
 
 **Quelles régions sont prises en charge ?**
-États-Unis, Europe, Sydney, Hong Kong et Singapour — choisissez celle à laquelle appartient votre compte Lymow.
+États-Unis Est (Ohio) — Amériques, Europe (Irlande), Asie-Pacifique (Sydney), Asie-Pacifique (Hong Kong) et Asie-Pacifique (Singapour) — choisissez celle à laquelle appartient votre compte Lymow.
 
 ---
 
@@ -96,10 +97,10 @@ de tr/min que la tondeuse plafonnait au maximum, ce qui signifie que les lames t
 Afficher des noms est honnête. Le régime *mesuré* se trouve dans les diagnostics de
 **[Données avancées](Advanced-Data-Tab-fr)**.
 
-**Pourquoi ne puis-je pas changer la vitesse de tonte pendant une tonte ?**
-Il n'existe aucune commande cloud pour cela — dans l'application officielle, ce réglage n'est disponible qu'en Bluetooth. La vitesse
-de tonte s'applique au **début** d'une tonte. Le Toolkit n'affiche pas un curseur qui ne ferait
-rien.
+**Puis-je changer la vitesse de tonte pendant une tonte ?**
+Oui, depuis la v2.13 : pendant qu'une tonte est en cours, **Réglages de la tondeuse** affiche un panneau **Cette tonte uniquement** — hauteur de coupe,
+vitesse de tonte et vitesse des lames pour la tonte en cours, sans toucher aux réglages enregistrés de vos zones. Appliquez pendant que la
+tondeuse coupe : elle se met en pause, effectue le changement et reprend ; le panneau indique si la tondeuse l'a accepté.
 
 **Pourquoi parle-t-on de « précision » et non d'« exactitude » ?**
 Parce que ce sont deux choses différentes, et que le nombre rapporté par la tondeuse est la première. La **précision**
@@ -129,7 +130,7 @@ La fraîcheur ne crédite que les zones qu'une tonte **terminée** a effectiveme
 devine jamais. Une tonte interrompue ne compte pas.
 
 **Pourquoi la photo satellite est-elle décalée par rapport à mes zones ?**
-L'imagerie satellite est généralement décalée d'un ou deux mètres. Utilisez **🔓 Verrouiller / aligner l'imagerie** pour faire glisser la
+L'imagerie satellite est généralement décalée d'un ou deux mètres. Utilisez **🔓 Déverrouiller l'imagerie** pour faire glisser la
 *photo* à sa place — **vos zones ne bougent jamais**. L'alignement est un réglage unique par lieu et par fournisseur
 d'imagerie, partagé par toutes les tondeuses qui s'y trouvent, tous les navigateurs et les mini-cartes des caméras. Avec deux bases RTK
 ou plus, chaque base a le sien : **Réglages → Multiple RTK → Aligner l'imagerie** *(v2.8.0)*.
@@ -138,33 +139,36 @@ ou plus, chaque base a le sien : **Réglages → Multiple RTK → Aligner l'imag
 Oui — **Utiliser plusieurs cartes**. Les deux cartes doivent partager la même station et la même base RTK. L'application officielle
 en est totalement incapable.
 
-**Puis-je renommer une zone sans Bluetooth ?**
+**Puis-je renommer une zone sans Bluetooth ?**
 Oui, via le cloud, et le Toolkit relit la carte pour confirmer que le changement a bien été appliqué. Le nouveau nom
-apparaît aussi dans l'application officielle.
+apparaît aussi dans l'application officielle. Depuis la v2.11.0, l'**[onglet Télécommande](Remote-Tab-fr)** supprime, fusionne et divise aussi
+les zones, et **✏️ Modifier la carte** crée de nouvelles zones, des zones interdites et des passages et redessine les limites en pilotant la
+tondeuse avec l'image en direct — le tout sans Bluetooth.
 
 **Prend-il en charge la tonte du périmètre seul ou de l'intérieur seul ?**
 L'ordre de tonte propose **Intérieur d'abord**, **Bordure d'abord** et **Intérieur seulement**. Voir
 **[Réglages de coupe](Cutting-Settings-Explained-fr)**.
 
 **Puis-je exporter mes données ?**
-Oui — les journaux RTK s'exportent en CSV/TXT, le journal des événements propose **📋 Copier** et **⬇️ Télécharger (.txt)**, et les sauvegardes de carte peuvent être
-téléchargées sous forme de `.zip` depuis un navigateur de bureau.
+Oui — les journaux RTK s'exportent en CSV/TXT, le journal des événements propose **📋 Copier** et **⬇️ Télécharger (.txt)**, et **Réglages → Sauvegarde
+et restauration → Télécharger les réglages** enregistre chaque réglage ainsi que la peinture de tonte, l'historique de fraîcheur et les cartes de chaleur dans un seul
+fichier. Les sauvegardes de carte sont des points de restauration conservés dans votre compte Lymow (**Réglages → Cartes**).
 
 ---
 
-### Pourquoi ma caméra Wi-Fi bascule-t-elle toujours en 4G ?
+### Pourquoi ma caméra WiFi bascule-t-elle toujours en 4G ?
 
-Presque toujours à cause des **réglages multicast de votre routeur**. L'image Wi-Fi va directement de votre
+Presque toujours à cause des **réglages multicast de votre routeur**. L'image WiFi va directement de votre
 téléphone/PC à la tondeuse, et les deux se trouvent grâce au multicast — donc si le routeur le bloque,
 ils ne se rencontrent jamais et la caméra se rabat sur la 4G (qui passe par le cloud à la place).
 
 Activez **les deux** : le **multicast routing** (généralement LAN → IPTV) et l'**IGMP Snooping**
-(généralement Wireless → Professional). Désactiver l'IGMP Snooping casse la caméra Wi-Fi.
+(généralement Wireless → Professional). Désactiver l'IGMP Snooping casse la caméra WiFi.
 
-Vous pouvez reconnaître cette cause au fait que **la caméra Wi-Fi de l'application Lymow officielle échoue aussi** — elle
+Vous pouvez reconnaître cette cause au fait que **la caméra WiFi de l'application Lymow officielle échoue aussi** — elle
 a besoin de la même chose. Détails et exemple de configuration qui fonctionne : **[Dépannage](Troubleshooting-fr)**.
 
-Depuis la v2.1.8, le Toolkit essaie d'abord son propre relais (« WiFi via le Toolkit » : le Toolkit récupère la caméra
+Depuis la v2.1.8, le Toolkit essaie d'abord son propre relais (« WiFi via le Toolkit » : le Toolkit récupère la caméra
 sur votre réseau domestique et vous la retransmet), si bien qu'un routeur qui bloque le multicast obtient malgré tout
 une image WiFi dans la plupart des cas — la 4G n'est plus qu'un dernier recours.
 
@@ -178,14 +182,15 @@ d'autre ne les reçoit.
 Aucune analyse tierce, aucune télémétrie vers le projet. Votre carte, votre historique et vos réglages restent dans
 le dossier de données du Toolkit sur votre ordinateur.
 
-**Le lien distant est-il sûr ?**
+**Le lien distant est-il sûr ?**
 Il expose votre tableau de bord sur Internet, protégé par le mot de passe de votre tableau de bord. Utilisez-en un fort et
-unique, ou limitez-vous à un accès LAN/VPN. Il est désactivé tant que vous ne l'activez pas. Voir
+unique, ou limitez-vous à un accès LAN/VPN. Il est activé par défaut ; désactivez **Accès à distance** (dans la barre en haut du
+tableau de bord) et le lien est fermé, pas seulement masqué. Voir
 **[Accès distant](Remote-Access-and-Phone-fr)**.
 
-**Pourquoi Windows Defender signale-t-il le .exe ?**
-Faux positif dû à un installateur non signé. Utilisez le **`.msi`**. Détails dans
-**[Installation sur Windows](Install-Windows-fr)**.
+**Pourquoi Windows Defender signalait-il le .exe ?**
+Faux positif dû à un installateur non signé. Le `.exe` n'est plus publié — le **`.msi`** est l'installateur Windows,
+et Defender le laisse tranquille. Détails dans **[Installation sur Windows](Install-Windows-fr)**.
 
 ---
 

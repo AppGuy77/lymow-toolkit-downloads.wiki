@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Settings-Tab) · [🇳🇱 Nederlands](Settings-Tab-nl) · [🇩🇪 Deutsch](Settings-Tab-de) · [🇫🇷 Français](Settings-Tab-fr) · [🇪🇸 Español](Settings-Tab-es) · [🇩🇰 Dansk](Settings-Tab-da) · [🇫🇮 Suomi](Settings-Tab-fi) · [🇸🇪 Svenska](Settings-Tab-sv) · [🇨🇿 Čeština](Settings-Tab-cs) · [🇸🇰 Slovenčina](Settings-Tab-sk) · [🇭🇺 Magyar](Settings-Tab-hu) · **🇪🇪 Eesti** · [🇱🇻 Latviešu](Settings-Tab-lv) · [🇱🇹 Lietuvių](Settings-Tab-lt) · [🇮🇹 Italiano](Settings-Tab-it) · [🇵🇹 Português](Settings-Tab-pt)
+🌐 [🇬🇧 English](Settings-Tab) · [🇳🇱 Nederlands](Settings-Tab-nl) · [🇩🇪 Deutsch](Settings-Tab-de) · [🇫🇷 Français](Settings-Tab-fr) · [🇪🇸 Español](Settings-Tab-es) · [🇩🇰 Dansk](Settings-Tab-da) · [🇫🇮 Suomi](Settings-Tab-fi) · [🇸🇪 Svenska](Settings-Tab-sv) · [🇨🇿 Čeština](Settings-Tab-cs) · [🇸🇰 Slovenčina](Settings-Tab-sk) · [🇭🇺 Magyar](Settings-Tab-hu) · **🇪🇪 Eesti** · [🇱🇻 Latviešu](Settings-Tab-lv) · [🇱🇹 Lietuvių](Settings-Tab-lt) · [🇮🇹 Italiano](Settings-Tab-it) · [🇵🇹 Português](Settings-Tab-pt) · [🇨🇳 简体中文](Settings-Tab-zh) · [🇵🇱 Polski](Settings-Tab-pl) · [🇭🇷 Hrvatski](Settings-Tab-hr) · [🇸🇮 Slovenščina](Settings-Tab-sl) · [🇳🇴 Norsk bokmål](Settings-Tab-nb) · [🇲🇾 Bahasa Melayu](Settings-Tab-ms) · [🇮🇳 தமிழ்](Settings-Tab-ta)
 
 # ⚙️ Seadete vahekaart
 
@@ -63,7 +63,7 @@ paigaldus (Home Assistanti lisandmoodul, teine arvuti) hoiab oma seadeid.
 ## 💾 Kaardid — varunda ja taasta ✅
 
 Varunda oma praegune kaart, **nimeta** oma varukoopiad, **taasta** salvestatud kaart ja **kopeeri kaart
-kahe niiduki vahel**, mis jagavad sama RTK tugijaama. Varukoopiad on pilve taastepunktid, seega saad
+kahe niiduki vahel**, mis jagavad sama RTK tugijaama (näita teise niiduki varukoopiaid ja taasta üks neist). Varukoopiad on pilve taastepunktid, seega saad
 need taastada samale niidukile või mõnele teisele, mis sulle kuulub.
 
 👉 **[Kaardid, tsoonid ja varukoopiad](Maps-Zones-and-Backups-et)**
@@ -96,18 +96,18 @@ ka oma satelliidipildi joonduse: vajuta igal tugijaamal **Joonda satelliidipilt*
 
 ## 📷 Kaamera — signaalitasemed 🧰
 
-Kui otsekaamera pildi kaotab, ühendab see ise uuesti, ja Auto lülitub ise WiFi ja 4G vahel. Mõlemat juhtivad tasemed seate siin, **niiduki kaupa**, ja need salvestatakse Toolkitis endas, nii et iga brauser ja seade, millest sisse logite, kasutab samu tasemeid ja uuendus säilitab need. Vaikeväärtused on täpselt see, mida Toolkit tegi enne neid liugureid.
+Kui otsekaamera pildi kaotab, ühendab see ise uuesti, ja Auto lülitub ise WiFi ja 4G vahel. Mõlemat juhtivad tasemed sead siin, **niiduki kaupa**, ja need salvestatakse Toolkitis endas, nii et iga brauser ja seade, millest sisse logid, kasutab samu tasemeid ja uuendus säilitab need. Vaikeväärtused on täpselt see, mida Toolkit tegi enne neid liugureid.
 
-- **Ainult WiFi — ühenda uuesti, kui WiFi-signaal on vähemalt** (vaikimisi -70 dBm). Langetage seda -95 dBm poole, kui teie niiduk töötab osas aiast nõrga signaaliga ja kaamera ei tulnud seal kunagi ise tagasi.
-- **Oota enne iga 4G-katset 4G miinimumsignaali** (vaikimisi väljas: kadunud 4G-pilti proovitakse uuesti iga 5 sekundi järel). Lülitage sisse, et iga katse ootaks ilmuva liuguri 4G-taset.
+- **Ainult WiFi — ühenda uuesti, kui WiFi-signaal on vähemalt** (vaikimisi -70 dBm). Langeta seda -95 dBm poole, kui su niiduk töötab osas aiast nõrga signaaliga ja kaamera ei tulnud seal kunagi ise tagasi.
+- **Oota enne iga 4G-katset 4G miinimumsignaali** (vaikimisi väljas: kadunud 4G-pilti proovitakse uuesti iga 5 sekundi järel). Lülita sisse, et iga katse ootaks ilmuva liuguri 4G-taset.
 - **Auto — lahku WiFist 4G-le selle alusel**: **Kaotatud kaadrid** (vaikimisi, 5 sekundis pildi tavakiiruse suhtes) või **WiFi-signaal (dBm)**. Mõlemal valikul on oma liugur. Pilt alla 3 kaadri sekundis on alati põhjus lülituda.
 - **Auto — tagasi WiFisse, kui WiFi-signaal on vähemalt** (vaikimisi -70 dBm). See jääb alati vähemalt 5 dBm lahkumistasemest kõrgemale, et Auto ei saaks edasi-tagasi hüpata; Toolkit ütleb, kui ta ühte neist vahe hoidmiseks liigutab.
 
-Liugurite kohal olev reaalajas rida näitab niiduki praegust WiFi- ja 4G-signaali ning Auto WiFi-pildi töötamise ajal selle kaadrisagedust ja kaotatud kaadreid, nii et valite taseme tegeliku numbriga silme ees. **Taasta vaikeväärtused** viib ühe niiduki tagasi 2.1.5-eelsele käitumisele. dBm on signaali tugevus: lähemal nullile on tugevam, -65 dBm tugev, -95 dBm väga nõrk.
+Liugurite kohal olev reaalajas rida näitab niiduki praegust WiFi- ja 4G-signaali ning Auto WiFi-pildi töötamise ajal selle kaadrisagedust ja kaotatud kaadreid, nii et valid taseme tegeliku numbriga silme ees. **Taasta vaikeväärtused** viib ühe niiduki tagasi 2.1.5-eelsele käitumisele. dBm on signaali tugevus: lähemal nullile on tugevam, -65 dBm tugev, -95 dBm väga nõrk.
 
 ## 🌍 Konto ✅
 
-Logi sisse **mis tahes piirkonnast** — USA, Euroopa, Sydney, Hongkong, Singapur — ja päises on nupp **Logi välja**:
+Logi sisse **mis tahes piirkonnast** — **USA ida (Ohio) — Ameerika**, **Euroopa (Iirimaa)**, **Aasia ja Vaikse ookeani piirkond (Sydney)**, **Aasia ja Vaikse ookeani piirkond (Hongkong)**, **Aasia ja Vaikse ookeani piirkond (Singapur)** — ja päises on nupp **Logi välja**:
 **Logi sellest seadmest välja** piirkonna või konto vahetamiseks või **Logi kõigist seadmetest välja**
 *(v2.8.0)*, et lõpetada korraga kõik seansid sinu Lymow kontol — ametlik rakendus igas telefonis, iga
 Toolkit ja Home Assistanti lisandmoodul. Seejärel peab igaüks sinu parooliga uuesti sisse logima. Kui su niidukit loendis pole, on
@@ -143,7 +143,7 @@ Niiduk hoiab oma akent UTC-ajas; Toolkit teisendab selle sinu Toolkiti **ajavö�
 ütleb, kui kirjutamist ei kinnitatud. Ajakava väljalülitamine kustutab ainult akna, mille Toolkit
 kirjutas; Lymow rakenduses määratud aken jäetakse puutumata.
 
-Märkige **Kaasa märgutule LED-id**, et kere LED-id (allpool) süttiksid neilsamadel öövalgusti
+Märgi **Kaasa märgutule LED-id**, et kere LED-id (allpool) süttiksid neilsamadel öövalgusti
 tundidel, kui niiduk töötab — seda teeb Toolkit, seega peab see töötama.
 
 Esitule **käsitsi** puudutus lülitab selle kohe, kaameral või **[Ülevaate](Overview-Tab-et)** lehel.
@@ -153,9 +153,9 @@ Esitule **käsitsi** puudutus lülitab selle kohe, kaameral või **[Ülevaate](O
 Niiduki punased ja rohelised **kere oleku-LED-id** — see, mida Lymow rakendus nimetab
 **Vehicle LED**-iks. Lüliti lülitab need **sisse või välja** ja näitab alati olekut, mille niiduk
 ise teatab, nii et siinne muudatus kajastub ka ametlikus rakenduses. Väljas hoiab need pimedas;
-sees süütab need. Kasutage jaotise *Öösel sõida tuledega* (ülal) all valikut **Kaasa märgutule
-LED-id**, kui soovite, et need põleksid ainult teie öövalgusti tundidel. **Fleet Mode** korral
-valige niiduk jaotise valijast — iga niiduki LED-id on tema enda omad.
+sees süütab need. Kasuta jaotise *Öösel sõida tuledega* (ülal) all valikut **Kaasa märgutule
+LED-id**, kui soovid, et need põleksid ainult sinu öövalgusti tundidel. **Pargirežiimis**
+vali niiduk jaotise valijast — iga niiduki LED-id on tema enda omad.
 
 ## 🕐 Ajavöönd 🧰
 
@@ -198,9 +198,9 @@ tunde olenemata sellest, kas Automaatne laadimine ja jätkamine on sees või vä
 - **Naase laadimisjaama tasemel** / **Jätka, kui laetud kuni** — 5–95% 5% sammuga; jätkamistase on alati naasmistasemest kõrgem.
 - **Tunnid** *(v2.12.0)* — **Fikseeritud ajad** = algusaeg ja lõpuaeg, nagu sina need määrasid. **Päike ja kaste (automaatne)** =
   Toolkit arvutab tunnid iga päev niiduki asukohast ja kirjutab need niidukisse, nii et need kehtivad ka suletud
-  Toolkitiga. **Alusta niitmist**: sinu määratud **Minutid pärast päikesetõusu** või **Kui kaste on kuivanud**
-  ilmaprognoosi järgi. **Lõpeta niitmine**: **Päikeseloojangul** (miinus **Minutid enne päikeseloojangut**) või **Kui kaste tekib**
-  prognoosi järgi — kuival õhtul võib see olla tükk aega pärast pimeduse saabumist. Prognoosi valik küsib kõigepealt sinu
+  Toolkitiga. **Alusta niitmist**: sinu määratud **Minutid pärast päikesetõusu** või **Kui kaste on kuivanud (ilmaprognoos)**.
+  **Lõpeta niitmine**: **Päikeseloojangul** (miinus **Minutid enne päikeseloojangut**) või **Kui kaste tekib (ilmaprognoos)**
+  — kuival õhtul võib see olla tükk aega pärast pimeduse saabumist. Prognoosi valik küsib kõigepealt sinu
   nõusolekut jagada oma niiduki **piirkonda** (asukoht ümardatuna umbes 11 km täpsusele, mitte kunagi täpne koht) tasuta
   ilmateenusega Open-Meteo; prognoosi küsitakse alles pärast sinu nõusolekut, iga 3 tunni järel ja iga päev, ning
   **Lõpeta jagamine** lõpetab selle. Kui prognoosi sel päeval ei saada, käivad tunnid päikesetõusu + sinu minutite ja
@@ -213,7 +213,7 @@ saadab niiduki pärast laadimist tagasi välja. Kui ajad paistavad Lymow rakendu
 
 ## 🌐 Keel 🧰
 
-**Näita Toolkitit keeles** — üks 17-st: inglise (USA), inglise (UK), hollandi, saksa, prantsuse, hispaania, taani, soome, rootsi, tšehhi, slovaki, ungari, eesti, läti, leedu, itaalia ja portugali. Iga vahekaart, abikohtspikker, teade ja wiki lingid järgivad seda ning kuupäevad ja kellaajad kirjutatakse nii, nagu su keeles kombeks.
+**Näita Toolkitit keeles** — üks 24-st: inglise (USA), inglise (UK), hollandi, saksa, prantsuse, hispaania, taani, soome, rootsi, tšehhi, slovaki, ungari, eesti, läti, leedu, itaalia, portugali, lihtsustatud hiina, poola, horvaadi, sloveeni, norra, malai ja tamili. Iga vahekaart, abikohtspikker, teade ja wiki lingid järgivad seda ning kuupäevad ja kellaajad kirjutatakse nii, nagu su keeles kombeks.
 
 Valik **salvestatakse serverisse**, seega on see standardiks kogu paigaldusele — iga brauser, telefon ja Home Assistanti paneel, mis Toolkiti avab, näitab sama keelt. Saad selle valida ka sisselogimiskuval, enne kui oled sisse loginud. Muutmine laadib lehe uuesti.
 
@@ -233,9 +233,11 @@ ametliku rakendusega võrrelda.
 | **Niida vihmaga** | Kas niiduk niidab vihma käes. Kui see on väljas ja tuvastatakse vihma, naaseb niiduk laadimisjaama ja saad teate — ning vihma ajal käivituv ajakava ei alusta niitmist. |
 | **Laadimispidur** | Seisupidur laadimisjaama jaoks: **Sees** lukustab niiduki rattad laadimise ajaks, nii et see ei saa veereda ega laadimiskontaktidelt maha lükatud saada. **Väljas** jätab need vabaks. *(Enne v1.48.1-t nimega „Charging lock“.)* |
 | **Laadimisjaama naasmise tee** | Koduteekond. **Otsetee** sõidab otse üle muru tagasi; **Mööda perimeetrit** läheb selle asemel mööda tsooni serva — pikem, aga püsib piiril. *(Uus v1.48.1-s.)* |
-| **Eira umbrohtu ja võsusid liikumise ajal** | Ametliku rakenduse lüliti *(v2.12.0)*: kui nutikas takistuste vältimine on sees, laseb **Sees** niidukil sõita läbi umbrohu ja peenikeste võsude, selle asemel et neist ümber sõita; **Väljas** käsitleb neid takistustena. Salvestatakse niidukisse; kuvatakse ainult siis, kui takistuste vältimine on „Nutikas“. |
+| **Eira umbrohtu ja võsusid liikumise ajal** | Ametliku rakenduse lüliti *(v2.12.0)*: kui Nutikas takistuste vältimine on sees, laseb **Sees** niidukil sõita üle umbrohu ja võsude, kui ta liigub väljas teradega (teise tsooni või tagasi laadimisjaama), selle asemel et neist mööda pöörata; **Väljas** pöörab neist mööda. Salvestatud niidukisse; kasutatav ainult siis, kui takistuste vältimine on Nutikas, ja muutmiseks peab niiduk olema jõude. |
 
-Kõik kolm salvestatakse **niidukisse**, seega kehtivad need ka ajastatud niitmistele ja ametlikust rakendusest alustatud niitmistele. Kui muudad ühte, loeb Toolkit selle niidukist tagasi ja teatab salvestamisest alles siis, kui niiduk on seda kinnitanud.
+Kõik neli on salvestatud **niidukisse**, nii et need kehtivad ka ajastatud niitmistele ja ametlikust
+rakendusest alustatud niitmistele. Kui sa ühte neist muudad, loeb Toolkit selle niidukist tagasi ja teatab
+salvestamisest alles siis, kui niiduk selle kinnitab.
 
 > **Parandatud v1.48.1-s:** iga selline seade, mille väärtus on „null“ — **Niida vihmaga → Väljas**, 
 > **Laadimispidur** ja **Mööda perimeetrit** — jäi teel niidukini kaduma, mistõttu
@@ -254,8 +256,8 @@ Aadress on **püsiv**: see jääb samaks pärast niiduki või Toolkiti taaskäiv
 
 **Tõuketeavitused** elavad samas jaotises: lukustuskuva teavitused ilma rakenduse ja ilma Home Assistantita,
 telefoni enda brauseri kaudu, tasuta. Lülita see sisse telefonist: ava Toolkit tema https-eemallingilt, lisa see
-avakuvale (Androidis üks puudutus; iPhone'is kaks puudutust, näidatakse lehel) ja vajuta **Lülita sisse selle
-telefoni jaoks**. Samad sõnumid ja sama loend **Millised teavitused** nagu Home Assistanti kanalil; korraga üks
+avakuvale (Androidis üks puudutus; iPhone'is kaks puudutust, näidatakse lehel) ja vajuta **Lülita sisse sellel
+telefonil**. Samad sõnumid ja sama loend **Millised teavitused** nagu Home Assistanti kanalil; korraga üks
 kanal. Täisleht: **[Tõuketeavitused](Push-Notifications-et)**.
 
 **Lymow' enda teavitused** *(v2.8.1)*: sõnumid, mida ametlik rakendus saab (niitmine algas, vihm, laadimise
@@ -285,41 +287,23 @@ Kui täpne peab GPS-fikseering olema, enne kui Toolkit niiduki pausile paneb, ja
 
 👉 **[RTK ja ühenduse soojuskaardid](RTK-and-Link-Heat-Maps-et)**
 
-## 🔑 Töölaua parool
+## 🔑 Töölaua parool — mitte Seadetes
 
 Parool, mis kaitseb veebilehte ennast — sinu Lymow kontost eraldi. See takistab kellelgi teisel sinu võrgus (või internetis, kui lubasid kaugühenduse lingi) sinu niidukit juhtimast. Vali tugev parool.
 
-## 🔔 Uuendused ✅
+Seadetes pole parooli juhtelementi. Sa määrad selle Toolkiti esimesel ekraanil (**Loo rakenduse parool**,
+vähemalt 4 märki). Selle muutmiseks kasuta lukust avamise ekraanil valikut **Unustasid parooli?**: see kustutab
+parooli, et saaksid määrata uue, ja turvalisuse huvides logib see Toolkiti ka sinu Lymow kontolt välja,
+nii et pärast seda logid uuesti Lymowsse sisse — seni peatuvad ajastatud niitmised ja ohutuskaitsed. Sinu
+kaardid, varukoopiad ja seaded säilivad. Vaata **[Esimene käivitus ja sisselogimine](First-Run-and-Sign-In-et)**.
 
-Uus **v1.44.0**-s. Ütleb sulle, kui uus versioon on väljas, ning Windowsis, macOS-is ja Linuxis oskab selle sinu eest paigaldada.
+Sama ekraani teine lukk, **Kaheastmeline autentimine**, asub jaotises **Turvalisus** —
+vaata **[Kaheastmeline autentimine](Two-Factor-Authentication-et)**.
 
-| Juhtelement | Mida see teeb |
-|---|---|
-| **Kontrolli uuendusi** | Vaata kohe, selle asemel et oodata järgmist ajastatud kontrolli |
-| **Kui sageli** | Tunnid, päevad, iganädalaselt, igakuiselt — või mitte kunagi |
-| **Paigalda uuendused automaatselt** | Vaikimisi väljas. Paigaldab allpool määratud ajal |
-| **Paigalda kell** | Kellaaeg automaatseks paigalduseks — vali aeg, mil niiduk on tavaliselt laadimisjaamas |
-| **Tagasipööramise versioon** | Mine tagasi varasemale versioonile (ainult v1.44.0 ja uuemad) |
+## 🔔 Uuendused — oma vahekaart
 
-See **ei paigalda kunagi, kui mõni niiduk töötab** — kui **ükskõik milline** niiduk kontol niidab, on pausil,
-sõidab laadimisjaama või naaseb, ootab uuendus, kuni kõik on laadimisjaamas või ootel, selle asemel et päev vahele jätta
-(alates versioonist v2.8.1 iga niiduki puhul, mitte ainult ekraanil oleva puhul).
-
-**v2.8.1 lülitab automaatsed uuendused igas paigalduses ühe korra sisse** (siin määratud ajal, kui kõik niidukid on
-ootel) ja annab sellest teada; lülita see siin välja ja see jääb väljas. Linuxis ja macOS-is paigaldab uuendus uue
-versiooni paketid enne, kui ühtki faili välja vahetab.
-
-**Paigalda kell** kasutab ülal olevat **Ajavööndi** jaotist, mitte seda käitava masina kella — NAS või server on väga sageli seatud UTC-le. Parandatud v1.45.0-s.
-
-**Dockeris** ja **Home Assistantis** ei saa Toolkit ennast asendada, seega on tema enda automaatse paigalduse
-juhtelemendid seal peidetud: Docker uueneb käsuga `docker compose pull` (vahelehel „Uuendused“ on samm-sammult
-juhised **Lülita automaatsed uuendused sisse** koos Watchtoweriga, v2.8.1) ja Home Assistantis lülitab Toolkit
-(v2.8.1) lisandmoodulil sisse Home Assistanti enda lülitid **Automaatne uuendamine** ja **Valvur** (Watchdog) ning
-näitab mõlemat lülitit siin.
-
-Pakutakse ainult päris väljalaskeid; testversioone ei reklaamita kunagi. Kontrollimine küsib GitHubi avalikult väljalaskelehelt, mis on uusim versioon — sinu või su niiduki kohta ei saadeta midagi ja saad selle täielikult välja lülitada.
-
-Docker ja Home Assistant näitavad teadet, kuid neid uuendatakse omal moel — vaata **[Uuendamine](Updating-et)**.
+Uuendused ei ole Seadete jaotis: alates **v2.7.1** on see oma vahekaart **Uuendused** Seadete järel. Uuenduste
+kontrollimine, automaatsed paigaldused, paigaldusaeg ja **Tagasipööramise versioon** on kõik seal — vaata **[Uuendamine](Updating-et)**.
 
 ## Ei leia mõnda seadet?
 

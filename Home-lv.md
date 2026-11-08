@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Home) · [🇳🇱 Nederlands](Home-nl) · [🇩🇪 Deutsch](Home-de) · [🇫🇷 Français](Home-fr) · [🇪🇸 Español](Home-es) · [🇩🇰 Dansk](Home-da) · [🇫🇮 Suomi](Home-fi) · [🇸🇪 Svenska](Home-sv) · [🇨🇿 Čeština](Home-cs) · [🇸🇰 Slovenčina](Home-sk) · [🇭🇺 Magyar](Home-hu) · [🇪🇪 Eesti](Home-et) · **🇱🇻 Latviešu** · [🇱🇹 Lietuvių](Home-lt) · [🇮🇹 Italiano](Home-it) · [🇵🇹 Português](Home-pt)
+🌐 [🇬🇧 English](Home) · [🇳🇱 Nederlands](Home-nl) · [🇩🇪 Deutsch](Home-de) · [🇫🇷 Français](Home-fr) · [🇪🇸 Español](Home-es) · [🇩🇰 Dansk](Home-da) · [🇫🇮 Suomi](Home-fi) · [🇸🇪 Svenska](Home-sv) · [🇨🇿 Čeština](Home-cs) · [🇸🇰 Slovenčina](Home-sk) · [🇭🇺 Magyar](Home-hu) · [🇪🇪 Eesti](Home-et) · **🇱🇻 Latviešu** · [🇱🇹 Lietuvių](Home-lt) · [🇮🇹 Italiano](Home-it) · [🇵🇹 Português](Home-pt) · [🇨🇳 简体中文](Home-zh) · [🇵🇱 Polski](Home-pl) · [🇭🇷 Hrvatski](Home-hr) · [🇸🇮 Slovenščina](Home-sl) · [🇳🇴 Norsk bokmål](Home-nb) · [🇲🇾 Bahasa Melayu](Home-ms) · [🇮🇳 தமிழ்](Home-ta)
 
 # Lymow Toolkit Wiki
 
@@ -54,19 +54,20 @@ Skatiet arī: **[Atjaunināšana](Updating-lv)** · **[Atinstalēšana](Uninstal
 
 ## Flotes režīms (v2)
 
-Divu vai vairāku pļaujmašīnu darbināšana kā viena: **[Flotes režīms](Fleet-Mode-lv)** — atrašanās vietas, flotes karte, flotes vadība, cilnes katrai pļaujmašīnai, flotes kalendārs, kameru režģis un iestatījumu nosūtīšana.
+Divu vai vairāku pļāvēju darbināšana kā viena: **[Flotes režīms](Fleet-Mode-lv)** — atrašanās vietas, flotes karte, flotes vadība, cilnes katram pļāvējam, flotes kalendārs, kameru režģis un iestatījumu nosūtīšana.
 
-## Lietošana — piecas cilnes
+## Lietošana — sešas cilnes
 
-Informācijas panelim ir piecas cilnes. Katrai šeit ir sava lapa:
+Informācijas panelim ir sešas cilnes. Katrai šeit ir sava lapa:
 
 | Cilne | Kas tajā atrodams |
 |---|---|
 | 📊 **[Pārskats](Overview-Tab-lv)** | Tiešais statuss, karte, pārklājumi un vadīklas Pļaut / Pauze / Uz staciju |
-| 📷 **[Tālvadība](Remote-Tab-lv)** | Tiešraides kamera, vadiet pļāvēju paši, asmeņu griešanās, LED, 4G ieslēgšana/izslēgšana |
+| 📷 **[Tālvadība](Remote-Tab-lv)** | Tiešraides kamera, vadiet pļāvēju paši, asmeņu griešanās, gaisma, WiFi / 4G kameras savienojums, Rediģēt karti |
 | 🗓️ **[Kalendārs un plānošana](Calendar-and-Scheduling-lv)** | Pļaušanas vēstures kalendārs, svaigums un plānotājs |
 | 📜 **[Papildu dati](Advanced-Data-Tab-lv)** | Notikumu žurnāls, diagnostika, RTK žurnāli, eksports |
 | ⚙️ **[Iestatījumi](Settings-Tab-lv)** | Drošības aizsargi, kartes rezerves kopijas, konts, nakts gaismas, **laika josla**, mērvienības, attālā piekļuve |
+| ⬆️ **[Atjauninājumi](Updating-lv)** | Atjauninājumu meklēšana, automātiskie atjauninājumi, atgriešana pie agrākas versijas |
 
 ## Padziļināti
 
@@ -85,7 +86,7 @@ Informācijas panelim ir piecas cilnes. Katrai šeit ir sava lapa:
 
 Katrs lietotnes termins ir izskaidrots **pašā lietotnē** — pieskarieties **📖** blakus versijai. Tā ir sagrupēta pa
 cilnēm, tajā var meklēt, tā atšifrē katru saīsinājumu, paskaidro, ko dara katra iestatījuma opcijas, un aptver
-visus 113 pļāvēja kļūdu un brīdinājumu kodus. Tā atveras tajā cilnē, kuru jūs tobrīd skatāt.
+visus 152 pļāvēja kļūdu un brīdinājumu kodus. Tā atveras tajā cilnē, kuru jūs tobrīd skatāt.
 
 ## Kad kaut kas nav kārtībā
 
@@ -115,5 +116,5 @@ labāk iesniegt kā [problēmu pieteikumus](https://github.com/AppGuy77/lymow-to
 ## Pateicības
 
 **[d3dfantasy99/Lymow-HA](https://github.com/d3dfantasy99/Lymow-HA)** — Home Assistant
-integrācija Lymow One pļāvējam un autoritatīvā ierīces protokola atsauce, uz kuras šis
-projekts ir būvēts. Milzīgs paldies šim projektam un tā autoriem.
+integrācija Lymow One pļāvējam, kas palīdzēja šim projektam sākt darbu.
+Milzīgs paldies šim projektam un tā autoriem.

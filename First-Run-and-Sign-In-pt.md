@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](First-Run-and-Sign-In) · [🇳🇱 Nederlands](First-Run-and-Sign-In-nl) · [🇩🇪 Deutsch](First-Run-and-Sign-In-de) · [🇫🇷 Français](First-Run-and-Sign-In-fr) · [🇪🇸 Español](First-Run-and-Sign-In-es) · [🇩🇰 Dansk](First-Run-and-Sign-In-da) · [🇫🇮 Suomi](First-Run-and-Sign-In-fi) · [🇸🇪 Svenska](First-Run-and-Sign-In-sv) · [🇨🇿 Čeština](First-Run-and-Sign-In-cs) · [🇸🇰 Slovenčina](First-Run-and-Sign-In-sk) · [🇭🇺 Magyar](First-Run-and-Sign-In-hu) · [🇪🇪 Eesti](First-Run-and-Sign-In-et) · [🇱🇻 Latviešu](First-Run-and-Sign-In-lv) · [🇱🇹 Lietuvių](First-Run-and-Sign-In-lt) · [🇮🇹 Italiano](First-Run-and-Sign-In-it) · **🇵🇹 Português**
+🌐 [🇬🇧 English](First-Run-and-Sign-In) · [🇳🇱 Nederlands](First-Run-and-Sign-In-nl) · [🇩🇪 Deutsch](First-Run-and-Sign-In-de) · [🇫🇷 Français](First-Run-and-Sign-In-fr) · [🇪🇸 Español](First-Run-and-Sign-In-es) · [🇩🇰 Dansk](First-Run-and-Sign-In-da) · [🇫🇮 Suomi](First-Run-and-Sign-In-fi) · [🇸🇪 Svenska](First-Run-and-Sign-In-sv) · [🇨🇿 Čeština](First-Run-and-Sign-In-cs) · [🇸🇰 Slovenčina](First-Run-and-Sign-In-sk) · [🇭🇺 Magyar](First-Run-and-Sign-In-hu) · [🇪🇪 Eesti](First-Run-and-Sign-In-et) · [🇱🇻 Latviešu](First-Run-and-Sign-In-lv) · [🇱🇹 Lietuvių](First-Run-and-Sign-In-lt) · [🇮🇹 Italiano](First-Run-and-Sign-In-it) · **🇵🇹 Português** · [🇨🇳 简体中文](First-Run-and-Sign-In-zh) · [🇵🇱 Polski](First-Run-and-Sign-In-pl) · [🇭🇷 Hrvatski](First-Run-and-Sign-In-hr) · [🇸🇮 Slovenščina](First-Run-and-Sign-In-sl) · [🇳🇴 Norsk bokmål](First-Run-and-Sign-In-nb) · [🇲🇾 Bahasa Melayu](First-Run-and-Sign-In-ms) · [🇮🇳 தமிழ்](First-Run-and-Sign-In-ta)
 
 # Primeira execução e início de sessão
 
@@ -22,7 +22,7 @@ Existem **dois inícios de sessão distintos**, e confundi-los é a dúvida mais
 A partir de um telemóvel ou de outro computador, use `http://<IP-desse-computador>:8787`.
 
 *(v2.9)* Se outro programa já usar a porta 8787, o Toolkit fica com a próxima porta livre (8788, 8789 e depois 8792–8799) e
-mantém-na a partir daí; os atalhos, a bandeja do sistema, o código QR para o telemóvel e **Definições → Acesso remoto** mostram o
+mantém-na a partir daí; os atalhos, a bandeja do sistema, o código QR para o telemóvel e **Definições → Acesso pelo telemóvel e notificações** mostram o
 endereço real.
 
 ## Passo 2 — Definir a palavra-passe do painel
@@ -52,11 +52,11 @@ chegar ao seu robô só com uma palavra-passe nova.
 Escolha a sua **região** e inicie sessão. A região tem de corresponder àquela em que a sua conta Lymow foi
 criada:
 
-- **EUA**
-- **Europa**
-- **Sydney**
-- **Hong Kong**
-- **Singapura**
+- **EUA Leste (Ohio) — Américas**
+- **Europa (Irlanda)**
+- **Ásia-Pacífico (Sydney)**
+- **Ásia-Pacífico (Hong Kong)**
+- **Ásia-Pacífico (Singapura)**
 
 > **O robô não aparece?** Em nove de cada dez casos é a região errada. Use **Terminar sessão** →
 > **Terminar sessão neste dispositivo** no cabeçalho e inicie sessão novamente com outra.

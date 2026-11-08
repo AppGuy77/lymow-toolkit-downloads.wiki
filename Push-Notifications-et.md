@@ -1,8 +1,8 @@
-🌐 [🇬🇧 English](Push-Notifications) · [🇳🇱 Nederlands](Push-Notifications-nl) · [🇩🇪 Deutsch](Push-Notifications-de) · [🇫🇷 Français](Push-Notifications-fr) · [🇪🇸 Español](Push-Notifications-es) · [🇩🇰 Dansk](Push-Notifications-da) · [🇫🇮 Suomi](Push-Notifications-fi) · [🇸🇪 Svenska](Push-Notifications-sv) · [🇨🇿 Čeština](Push-Notifications-cs) · [🇸🇰 Slovenčina](Push-Notifications-sk) · [🇭🇺 Magyar](Push-Notifications-hu) · **🇪🇪 Eesti** · [🇱🇻 Latviešu](Push-Notifications-lv) · [🇱🇹 Lietuvių](Push-Notifications-lt) · [🇮🇹 Italiano](Push-Notifications-it) · [🇵🇹 Português](Push-Notifications-pt)
+🌐 [🇬🇧 English](Push-Notifications) · [🇳🇱 Nederlands](Push-Notifications-nl) · [🇩🇪 Deutsch](Push-Notifications-de) · [🇫🇷 Français](Push-Notifications-fr) · [🇪🇸 Español](Push-Notifications-es) · [🇩🇰 Dansk](Push-Notifications-da) · [🇫🇮 Suomi](Push-Notifications-fi) · [🇸🇪 Svenska](Push-Notifications-sv) · [🇨🇿 Čeština](Push-Notifications-cs) · [🇸🇰 Slovenčina](Push-Notifications-sk) · [🇭🇺 Magyar](Push-Notifications-hu) · **🇪🇪 Eesti** · [🇱🇻 Latviešu](Push-Notifications-lv) · [🇱🇹 Lietuvių](Push-Notifications-lt) · [🇮🇹 Italiano](Push-Notifications-it) · [🇵🇹 Português](Push-Notifications-pt) · [🇨🇳 简体中文](Push-Notifications-zh) · [🇵🇱 Polski](Push-Notifications-pl) · [🇭🇷 Hrvatski](Push-Notifications-hr) · [🇸🇮 Slovenščina](Push-Notifications-sl) · [🇳🇴 Norsk bokmål](Push-Notifications-nb) · [🇲🇾 Bahasa Melayu](Push-Notifications-ms) · [🇮🇳 தமிழ்](Push-Notifications-ta)
 
 # Tõuketeavitused 🔔
 
-Teavitused sinu telefoni lukustuskuval — **Töö alustatud**, **Esiaed valmis**, **Laadimisjaamas, laeb**,
+Teavitused sinu telefoni lukustuskuval — **Niitmine alustatud**, **Tsoon valmis: Esiaed**, **Naaseb laadimiseks laadimisjaama — töö pooleli**,
 **Viga: …** — **ilma paigaldatava rakenduse ja ilma Home Assistantita**. Need lähevad läbi sinu telefoni enda
 brauseri, mis on tasuta. *(v2.7.0)*
 
@@ -18,11 +18,11 @@ kontrollib nelja asja ja näitab iga kohta ✅ või ❌ koos sellega, mida teha:
 1. **Turvaline aadress (https).** Brauserid lubavad tõuketeavitusi ainult https-lehel, seega ava Toolkit tema
    **eemallingilt** (aadress `mower-xxxx.lymowtk.cc` — vaata **[Juurdepääs eemalt ja sinu telefon](Remote-Access-and-Phone-et)**),
    mitte koduaadressilt `http://192.168…`. VPN ei muuda seda: sa jõuad ikka http-le.
-2. **Paigaldatud avakuvale.** Telefonid peavad Toolkitit käivitama tema ikoonilt.
+2. **Avatud avakuva ikoonilt.** Telefonid peavad Toolkitit käivitama tema ikoonilt.
    - **Android:** puuduta **Paigalda sellesse telefoni** — üks puudutus, telefon küsib paigaldamiseks luba.
    - **iPhone:** Apple'il paigaldusnuppu pole. Puuduta **Näita, kuidas ikooni lisada**, et näha kaht puudutust
      (Jaga ⬆️ → **Lisa avakuvale**), ja ava seejärel Toolkit uuelt ikoonilt. Lüliti vabaneb iseenesest.
-3. **Brauser, mis toetab tõuketeavitusi.** iPhone vajab iOS 16.4 või uuemat.
+3. **See brauser toetab tõuketeavitusi.** iPhone vajab iOS 16.4 või uuemat.
 4. **Mitte Home Assistanti sees.** Lisandmoodulist ava selle asemel eemallink.
 
 Leht näitab ainult seda, mis sobib seadmele, milles oled: telefon näeb oma sisselülitamise kaarti ja telefonide
@@ -54,7 +54,7 @@ ka siia, sellel kanalil, mis on sees, pealkirjaks niiduki nimi ja Lymow' enda s�
 **üks** teavitus: kui Lymow saadab millegi kohta sõnumi, ei saadeta sama sündmuse kohta lisaks Toolkiti enda
 sõnumit. Eraldi lülitit pole — teavitused on kas sees või väljas.
 
-Selleks hoiab Toolkit sinu niiduki **Lymow' teavitustaset** väärtusel **Kõik** (Seaded → Telefoni juurdepääs ja
+Selleks hoiab Toolkit sinu niiduki **Teavitustase** väärtusel **Kõik** (Seaded → Telefoni juurdepääs ja
 teavitused → **Lymow' enda teavitused**). See on sama seade mis ametlikus rakenduses, nii et mõlemad näitavad alati
 sama väärtust, ja see on seal lukus, sest Toolkit kasutab neid sõnumeid ka selleks, et ärgata ja tegutseda (vaata
 **[Täpsemad andmed](Advanced-Data-Tab-et)** → Pilveliiklus). Mis sinu telefonini jõuab, valid endiselt jaotises **Millised
@@ -79,7 +79,7 @@ teavitused**.
 ## Tõrkeotsing
 
 - **Nupp jääb halliks.** Loe selle kohal olevat ❌ rida: see nimetab selle ühe asja, mis tuleb korda teha.
-- **„Teavitused on selle saidi jaoks blokeeritud“.** Sa vastasid korra Ära luba. Luba need telefoni brauseri
+- **„Teavitused on selle saidi jaoks brauseri seadetes blokeeritud — luba need ja proovi uuesti“.** Sa vastasid korra Ära luba. Luba need telefoni brauseri
   seadetes Toolkiti aadressi jaoks ja tule siis tagasi.
 - **Telefon ei saa enam sõnumeid.** Vaata tema rida: sõnum, mida ei õnnestunud kohale toimetada, näitab seal
   põhjust. Kui tõuketeenus lükkas telefoni tellimuse tagasi (Apple ütleb

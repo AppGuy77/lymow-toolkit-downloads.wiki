@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Install-Home-Assistant) · [🇳🇱 Nederlands](Install-Home-Assistant-nl) · [🇩🇪 Deutsch](Install-Home-Assistant-de) · [🇫🇷 Français](Install-Home-Assistant-fr) · [🇪🇸 Español](Install-Home-Assistant-es) · [🇩🇰 Dansk](Install-Home-Assistant-da) · [🇫🇮 Suomi](Install-Home-Assistant-fi) · [🇸🇪 Svenska](Install-Home-Assistant-sv) · [🇨🇿 Čeština](Install-Home-Assistant-cs) · [🇸🇰 Slovenčina](Install-Home-Assistant-sk) · [🇭🇺 Magyar](Install-Home-Assistant-hu) · **🇪🇪 Eesti** · [🇱🇻 Latviešu](Install-Home-Assistant-lv) · [🇱🇹 Lietuvių](Install-Home-Assistant-lt) · [🇮🇹 Italiano](Install-Home-Assistant-it) · [🇵🇹 Português](Install-Home-Assistant-pt)
+🌐 [🇬🇧 English](Install-Home-Assistant) · [🇳🇱 Nederlands](Install-Home-Assistant-nl) · [🇩🇪 Deutsch](Install-Home-Assistant-de) · [🇫🇷 Français](Install-Home-Assistant-fr) · [🇪🇸 Español](Install-Home-Assistant-es) · [🇩🇰 Dansk](Install-Home-Assistant-da) · [🇫🇮 Suomi](Install-Home-Assistant-fi) · [🇸🇪 Svenska](Install-Home-Assistant-sv) · [🇨🇿 Čeština](Install-Home-Assistant-cs) · [🇸🇰 Slovenčina](Install-Home-Assistant-sk) · [🇭🇺 Magyar](Install-Home-Assistant-hu) · **🇪🇪 Eesti** · [🇱🇻 Latviešu](Install-Home-Assistant-lv) · [🇱🇹 Lietuvių](Install-Home-Assistant-lt) · [🇮🇹 Italiano](Install-Home-Assistant-it) · [🇵🇹 Português](Install-Home-Assistant-pt) · [🇨🇳 简体中文](Install-Home-Assistant-zh) · [🇵🇱 Polski](Install-Home-Assistant-pl) · [🇭🇷 Hrvatski](Install-Home-Assistant-hr) · [🇸🇮 Slovenščina](Install-Home-Assistant-sl) · [🇳🇴 Norsk bokmål](Install-Home-Assistant-nb) · [🇲🇾 Bahasa Melayu](Install-Home-Assistant-ms) · [🇮🇳 தமிழ்](Install-Home-Assistant-ta)
 
 # Home Assistanti rakenduse (lisandmooduli) paigaldamine
 
@@ -62,8 +62,8 @@ parooli ning 6-kohalist koodi. Edasi vaata **[Esimene käivitus ja sisselogimine
 > brauserit üldse.
 
 > **Esmakordne seadistus pärast uuendamist versioonile v1.50.0** (väljalase, mis lisas külgriba paneeli): kui
-> paneel või sinu niiduki olemid näivad kohe pärast uuendust valed, ava Toolkiti **Home
-> Assistanti** seadistus, vali **Kustuta andmed** ja seejärel uuesti **Seadista Home Assistant** — ning **korda seda
+> paneel või sinu niiduki olemid näivad kohe pärast uuendust valed, ava **Seaded → Home
+> Assistant → Home Assistant ja automaatikad**, lülita **Luba Home Assistant ja automaatikad** välja, nii et **niiduki seadmed ja nende olemid** ning **töölauad ja ala Lawn** on märgitud, seejärel lülita see uuesti sisse — ning **korda seda
 > vajadusel paar korda**, kuni kõik tuleb puhtalt üles. See on ühekordne paikaloksumine pärast ingressi
 > muudatust, mitte sinu niiduki rike.
 

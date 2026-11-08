@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Calendar-and-Scheduling) · [🇳🇱 Nederlands](Calendar-and-Scheduling-nl) · [🇩🇪 Deutsch](Calendar-and-Scheduling-de) · **🇫🇷 Français** · [🇪🇸 Español](Calendar-and-Scheduling-es) · [🇩🇰 Dansk](Calendar-and-Scheduling-da) · [🇫🇮 Suomi](Calendar-and-Scheduling-fi) · [🇸🇪 Svenska](Calendar-and-Scheduling-sv) · [🇨🇿 Čeština](Calendar-and-Scheduling-cs) · [🇸🇰 Slovenčina](Calendar-and-Scheduling-sk) · [🇭🇺 Magyar](Calendar-and-Scheduling-hu) · [🇪🇪 Eesti](Calendar-and-Scheduling-et) · [🇱🇻 Latviešu](Calendar-and-Scheduling-lv) · [🇱🇹 Lietuvių](Calendar-and-Scheduling-lt) · [🇮🇹 Italiano](Calendar-and-Scheduling-it) · [🇵🇹 Português](Calendar-and-Scheduling-pt)
+🌐 [🇬🇧 English](Calendar-and-Scheduling) · [🇳🇱 Nederlands](Calendar-and-Scheduling-nl) · [🇩🇪 Deutsch](Calendar-and-Scheduling-de) · **🇫🇷 Français** · [🇪🇸 Español](Calendar-and-Scheduling-es) · [🇩🇰 Dansk](Calendar-and-Scheduling-da) · [🇫🇮 Suomi](Calendar-and-Scheduling-fi) · [🇸🇪 Svenska](Calendar-and-Scheduling-sv) · [🇨🇿 Čeština](Calendar-and-Scheduling-cs) · [🇸🇰 Slovenčina](Calendar-and-Scheduling-sk) · [🇭🇺 Magyar](Calendar-and-Scheduling-hu) · [🇪🇪 Eesti](Calendar-and-Scheduling-et) · [🇱🇻 Latviešu](Calendar-and-Scheduling-lv) · [🇱🇹 Lietuvių](Calendar-and-Scheduling-lt) · [🇮🇹 Italiano](Calendar-and-Scheduling-it) · [🇵🇹 Português](Calendar-and-Scheduling-pt) · [🇨🇳 简体中文](Calendar-and-Scheduling-zh) · [🇵🇱 Polski](Calendar-and-Scheduling-pl) · [🇭🇷 Hrvatski](Calendar-and-Scheduling-hr) · [🇸🇮 Slovenščina](Calendar-and-Scheduling-sl) · [🇳🇴 Norsk bokmål](Calendar-and-Scheduling-nb) · [🇲🇾 Bahasa Melayu](Calendar-and-Scheduling-ms) · [🇮🇳 தமிழ்](Calendar-and-Scheduling-ta)
 
 # 🗓️ Calendrier et programmation
 
@@ -66,8 +66,8 @@ Votre choix activé/désactivé est mémorisé et revérifié à chaque connexio
 Commencez par **Programmer une tonte** depuis l'onglet Aperçu ou Calendrier.
 
 **Quand elle démarre** *(v2.9.2)* : une tonte programmée attend que la batterie atteigne le niveau de reprise de **Recharger et reprendre**
-(**80 %** lorsque Recharger et reprendre est désactivé) et, avec Recharger et reprendre activé, ne démarre qu'à l'intérieur de sa plage
-**Heure de début – Heure de fin**. Si cette plage est écoulée pour la journée, la tonte est **ignorée** et vous en êtes informé (journal des
+(**80 %** lorsque Recharger et reprendre automatiquement est désactivé) et, avec **Ne pas déranger** activé, ne démarre qu'à l'intérieur de sa plage
+**Heure de début – Heure de fin** — que Recharger et reprendre automatiquement soit activé ou non *(v2.12)*. Avec Ne pas déranger désactivé, elle peut démarrer à toute heure. Si cette plage est écoulée pour la journée, la tonte est **ignorée** et vous en êtes informé (journal des
 événements et notification sur le téléphone). Un démarrage auquel la tondeuse ne donne pas suite est retenté.
 
 **Ordre des zones** *(v2.9.2)* : **Choisir des zones…** liste vos zones dans l'**Ordre de tonte** où vous les cochez ; faites-en glisser une pour la déplacer.
@@ -75,7 +75,7 @@ Les zones situées sur d'autres cartes enregistrées sont tondues carte par cart
 
 ### Règles de répétition
 
-- **Une fois**, **hebdomadaire**, ou **jours pairs/impairs**.
+- **Une fois (une date)**, **Hebdomadaire (jours)**, ou **Jours pairs** / **Jours impairs**.
 - **Plusieurs tontes le même jour**, qui s'exécutent **l'une après l'autre** — la suivante démarre quand
   la précédente se termine. (La durée d'une tonte n'est pas connue à l'avance, l'enchaînement est donc la
   seule façon de faire cela correctement.)

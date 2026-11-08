@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Install-macOS) · [🇳🇱 Nederlands](Install-macOS-nl) · [🇩🇪 Deutsch](Install-macOS-de) · [🇫🇷 Français](Install-macOS-fr) · [🇪🇸 Español](Install-macOS-es) · [🇩🇰 Dansk](Install-macOS-da) · [🇫🇮 Suomi](Install-macOS-fi) · [🇸🇪 Svenska](Install-macOS-sv) · [🇨🇿 Čeština](Install-macOS-cs) · [🇸🇰 Slovenčina](Install-macOS-sk) · [🇭🇺 Magyar](Install-macOS-hu) · [🇪🇪 Eesti](Install-macOS-et) · [🇱🇻 Latviešu](Install-macOS-lv) · [🇱🇹 Lietuvių](Install-macOS-lt) · **🇮🇹 Italiano** · [🇵🇹 Português](Install-macOS-pt)
+🌐 [🇬🇧 English](Install-macOS) · [🇳🇱 Nederlands](Install-macOS-nl) · [🇩🇪 Deutsch](Install-macOS-de) · [🇫🇷 Français](Install-macOS-fr) · [🇪🇸 Español](Install-macOS-es) · [🇩🇰 Dansk](Install-macOS-da) · [🇫🇮 Suomi](Install-macOS-fi) · [🇸🇪 Svenska](Install-macOS-sv) · [🇨🇿 Čeština](Install-macOS-cs) · [🇸🇰 Slovenčina](Install-macOS-sk) · [🇭🇺 Magyar](Install-macOS-hu) · [🇪🇪 Eesti](Install-macOS-et) · [🇱🇻 Latviešu](Install-macOS-lv) · [🇱🇹 Lietuvių](Install-macOS-lt) · **🇮🇹 Italiano** · [🇵🇹 Português](Install-macOS-pt) · [🇨🇳 简体中文](Install-macOS-zh) · [🇵🇱 Polski](Install-macOS-pl) · [🇭🇷 Hrvatski](Install-macOS-hr) · [🇸🇮 Slovenščina](Install-macOS-sl) · [🇳🇴 Norsk bokmål](Install-macOS-nb) · [🇲🇾 Bahasa Melayu](Install-macOS-ms) · [🇮🇳 தமிழ்](Install-macOS-ta)
 
 # Installazione su macOS
 
@@ -40,7 +40,7 @@ Il Toolkit è **già in esecuzione** — parte all'accensione e si riavvia da so
 
 Fai doppio clic su **Lymow Toolkit** sulla Scrivania. Apre **http://127.0.0.1:8787** e, se il servizio è fermo, prima lo avvia. Poi segui **[Primo avvio e accesso](First-Run-and-Sign-In-it)**.
 
-Da **iPhone/iPad** sullo stesso Wi-Fi usa il link `http://<IP-del-tuo-Mac>:8787` stampato da `install.sh`, poi usa il QR nell'app → **Aggiungi alla schermata Home** per tenerlo come pulsante di un'app. (Trovi l'IP in  → Impostazioni di Sistema → Wi-Fi → Dettagli.) Se macOS chiede di consentire le connessioni in entrata, fai clic su **Consenti**.
+Da **iPhone/iPad** sullo stesso Wi-Fi usa il link `http://<your-Mac's-IP>:8787` stampato da `install.sh`, poi usa il QR nell'app → **Aggiungi alla schermata Home** per tenerlo come pulsante di un'app. (Trovi l'IP in menu Apple → Impostazioni di Sistema → Wi-Fi → Dettagli.) Se macOS chiede di consentire le connessioni in entrata, fai clic su **Consenti**.
 
 ## Fermarlo
 
@@ -87,7 +87,7 @@ Preferisci un container? Usa invece il download **[Docker](Install-Docker-it)**.
 
 ## Aggiornamento
 
-Dalla v1.44.0 il Toolkit ti avvisa quando esce una nuova versione e può installarla per te — **Impostazioni → Aggiornamenti**, oppure il ⚠️ nell'intestazione. Per aggiornare a mano, invece, scarica la nuova versione di `lymow-mac` ed esegui di nuovo `sudo bash install.sh`; riutilizza il tuo accesso e i tuoi backup. Vedi **[Aggiornamento](Updating-it)**.
+Dalla v1.44.0 il Toolkit ti avvisa quando esce una nuova versione e può installarla per te — la scheda **Aggiornamenti**, oppure il ⚠️ nell'intestazione. Per aggiornare a mano, invece, scarica la nuova versione di `lymow-mac` ed esegui di nuovo `sudo bash install.sh`; riutilizza il tuo accesso e i tuoi backup. Vedi **[Aggiornamento](Updating-it)**.
 
 ## Disinstallazione
 

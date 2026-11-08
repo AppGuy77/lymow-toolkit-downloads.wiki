@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Home-Assistant-Entities) · [🇳🇱 Nederlands](Home-Assistant-Entities-nl) · [🇩🇪 Deutsch](Home-Assistant-Entities-de) · [🇫🇷 Français](Home-Assistant-Entities-fr) · [🇪🇸 Español](Home-Assistant-Entities-es) · [🇩🇰 Dansk](Home-Assistant-Entities-da) · [🇫🇮 Suomi](Home-Assistant-Entities-fi) · [🇸🇪 Svenska](Home-Assistant-Entities-sv) · [🇨🇿 Čeština](Home-Assistant-Entities-cs) · **🇸🇰 Slovenčina** · [🇭🇺 Magyar](Home-Assistant-Entities-hu) · [🇪🇪 Eesti](Home-Assistant-Entities-et) · [🇱🇻 Latviešu](Home-Assistant-Entities-lv) · [🇱🇹 Lietuvių](Home-Assistant-Entities-lt) · [🇮🇹 Italiano](Home-Assistant-Entities-it) · [🇵🇹 Português](Home-Assistant-Entities-pt)
+🌐 [🇬🇧 English](Home-Assistant-Entities) · [🇳🇱 Nederlands](Home-Assistant-Entities-nl) · [🇩🇪 Deutsch](Home-Assistant-Entities-de) · [🇫🇷 Français](Home-Assistant-Entities-fr) · [🇪🇸 Español](Home-Assistant-Entities-es) · [🇩🇰 Dansk](Home-Assistant-Entities-da) · [🇫🇮 Suomi](Home-Assistant-Entities-fi) · [🇸🇪 Svenska](Home-Assistant-Entities-sv) · [🇨🇿 Čeština](Home-Assistant-Entities-cs) · **🇸🇰 Slovenčina** · [🇭🇺 Magyar](Home-Assistant-Entities-hu) · [🇪🇪 Eesti](Home-Assistant-Entities-et) · [🇱🇻 Latviešu](Home-Assistant-Entities-lv) · [🇱🇹 Lietuvių](Home-Assistant-Entities-lt) · [🇮🇹 Italiano](Home-Assistant-Entities-it) · [🇵🇹 Português](Home-Assistant-Entities-pt) · [🇨🇳 简体中文](Home-Assistant-Entities-zh) · [🇵🇱 Polski](Home-Assistant-Entities-pl) · [🇭🇷 Hrvatski](Home-Assistant-Entities-hr) · [🇸🇮 Slovenščina](Home-Assistant-Entities-sl) · [🇳🇴 Norsk bokmål](Home-Assistant-Entities-nb) · [🇲🇾 Bahasa Melayu](Home-Assistant-Entities-ms) · [🇮🇳 தமிழ்](Home-Assistant-Entities-ta)
 
 # Vaša kosačka v Home Assistant
 
@@ -29,7 +29,7 @@ Dve najužitočnejšie sú **Current zone** a **Current channel**. Kosačka nehl
 ich odvodí z jej polohy oproti vašej mape. Tam, kde sa zóny prekrývajú, je Current zone tá zóna, ktorá sa práve kosí — zóna, ktorú bežiace kosenie vybralo a ešte nedokončilo — nie ktorýkoľvek polygón, v ktorom sa kosačka práve nachádza. Zapnutie **In dock channel** je čistý spúšťač pre garážovú
 bránu, oveľa lepší než odhadovanie zo samotného stavu.
 
-Zapnutie **ovládania** pridá entitu kosačky (štart, pauza, do stanice), Dock, Dock & cancel task, Cancel task, Clear error, Self-check a prepínač svetiel, aby vaše automatizácie a tlačidlá v upozorneniach mohli kosačku ovládať. Pri zapnutí sa zobrazí otázka, či má kosačka zostať pripojená ku cloudu, alebo len reagovať na príkazy *(v2.8.6)* — pozrite **Zostať neustále pripojený** v časti **[Nastavenia](Settings-Tab-sk)**. Diaľková jazda nie je entita Home Assistant: je to vlastná karta Ovládanie Toolkitu na paneli. **Obnovenie do továrenských nastavení nie je nikdy sprístupnené.**
+Zapnutie **Povoliť Home Assistantu ovládať kosačku** pridá entitu kosačky (štart, pauza, do stanice), Dock (keep task), Dock & cancel task, Cancel task, Clear error, Self-check a prepínač svetiel, aby vaše automatizácie a tlačidlá v upozorneniach mohli kosačku ovládať. Pri zapnutí sa zobrazí otázka, či má kosačka zostať pripojená ku cloudu, alebo len reagovať na príkazy *(v2.8.6)* — pozrite **Zostať neustále pripojený** v časti **[Nastavenia](Settings-Tab-sk)**. Diaľková jazda nie je entita Home Assistant: je to vlastné zobrazenie Ovládanie Toolkitu na paneli. **Obnovenie do továrenských nastavení nie je nikdy sprístupnené.**
 
 > Od v1.50.2 už neexistuje samostatná entita kamery ani prepínač kamery — živá kamera žije v
 > karte diaľkového ovládania na paneli (vlastná karta Ovládanie v Toolkite, vložená nižšie). Ak ste mali starú
@@ -67,7 +67,7 @@ Home Assistant komunikuje so zariadeniami ako toto cez MQTT, takže potrebuje br
   pridá integráciu MQTT, oblasť Lawn aj panel. Žiadna adresa, žiadne heslo, žiadny prístupový token.
   Ak sa Mosquitto neskôr zastaví, nastavenie vás vyzve, aby ste ho spustili (alebo nainštalovali) v Nastavenia → Doplnky →
   Mosquitto broker — Home Assistant nedovolí doplnku spúšťať iné doplnky *(v2.8.1)*.
-- **Na Windows, Docker, Linux alebo macOS:** otvorte nad prepínačom **Adresa Home Assistant a prístupový token** a najprv ich
+- **Na Windows, Docker, Linux alebo macOS:** otvorte nad prepínačom **Adresa Home Assistant a prístupový token (mimo doplnku povinné)** a najprv ich
   zadajte (token získate vo svojom profile Home Assistant → Security → Long-lived access tokens). Prepínač
   potom všetko nastaví a keď má váš Home Assistant doplnky, cez tento token nainštaluje a spustí Mosquitto.
 
@@ -94,43 +94,47 @@ je položkou bočného panela samotný Toolkit, takže sa k panelu dostanete z P
 ## Upozornenia do telefónu
 
 **Nastavenia → Home Assistant → Upozornenia do telefónu** — vlastný kontajner s vlastným prepínačom (v1.60.2). **Nepotrebuje**
-Publikovať do Home Assistant, broker ani žiadne nastavovanie: push správy idú cez samotný Home Assistant do
+Zapnúť Home Assistant a automatizácie, broker ani žiadne nastavovanie: push správy idú cez samotný Home Assistant do
 každého telefónu s aplikáciou Home Assistant Companion. V doplnku netreba nastavovať vôbec nič; na Windows,
-Docker alebo Linux používa adresu Home Assistant a prístupový token z kontajnera Entity a panel nižšie.
+Docker alebo Linux používa adresu Home Assistant a prístupový token z kontajnera Home Assistant a automatizácie nižšie.
 
 Správy sú zámerne krátke — telefón zobrazí názov kosačky ako nadpis a text hovorí, čo práve robí:
 
 | Kosenie | Dokovanie a nabíjanie | Problémy | Akcie Toolkitu |
 |---|---|---|---|
-| Úloha spustená (s názvom plánu) | Dokuje (41 %) | Chyba: Motor nožov sa zasekol | Plán Pracovné dni zlyhal: … |
-| Pokračovanie úlohy: Zadná záhrada | Dokuje kvôli dobitiu (18 %) | NÚDZOVÉ ZASTAVENIE | Toolkit aktualizovaný na 1.60.2 |
-| Zadná záhrada hotovo | V dokovacej stanici, nabíja sa (41 %) | Chyba vymazaná | Aktualizácia Toolkitu zlyhala |
-| Úloha dokončená: 3 zóny, 412 m², 58 min (41 %) | Plne nabitá | Zaseknutá v zóne Zadná záhrada | Potrebuje vás: automatické pokračovanie to vzdalo |
-| Pozastavené v zóne Zadná záhrada / Pozastavená: slabé RTK | Zastavená na záhrade | Zdvihnutá | PAUZA NEPOTVRDENÁ, stále Kosí |
-| | Dážď, dokuje | Offline / Znovu online | Ochrana Presnosť RTK zlyhala |
-| | | Zámok geofence | Dokuje, batéria 15 % |
+| Kosenie spustené: Predná, Zadná záhrada | Vracia sa do stanice nabiť — úloha čaká na dokončenie | Chyba: Motor nožov sa zasekol | Plán Pracovné dni zlyhal: … |
+| Pokračovanie úlohy: Zadná záhrada | Vracia sa do stanice nabiť — úloha dokončená | NÚDZOVÉ ZASTAVENIE | Plán Pracovné dni preskočený: … |
+| Zóna dokončená: Zadná záhrada | Plne nabitá | Chyba vymazaná | Toolkit aktualizovaný na 1.60.2 |
+| Úloha dokončená: 3 zóny, 412 m², 58 min (41 %) | Zastavená na záhrade | Zaseknutá v zóne Zadná záhrada | Aktualizácia Toolkitu zlyhala |
+| Úloha zrušená / Úloha ukončená na 41 % — nedokončená | | Zdvihnutá | Potrebuje vás: automatické pokračovanie to vzdalo |
+| Pozastavené v zóne Zadná záhrada / Pozastavená: slabé RTK | | Offline / Znovu online | PAUZA NEPOTVRDENÁ, stále Kosí |
+| | | Zámok geofence | Ochrana Presnosť RTK zlyhala |
 | | | Porucha nabíjania | Bezpečnostné zastavenie: … |
-| | | Správa kosačky č. 14 | Prechod 1 z 2 hotový / Viacnásobné kosenie zastavené: … |
+| | | Správa kosačky č. 15 | Prechod 1 z 2 hotový / Viacnásobné kosenie zastavené: … |
 | | | | Znova sa prihláste do Lymow |
+| | | | Kosenie zrušené: nespustil ho Toolkit |
 
 Príčina a následok sú jedna push správa: keď Toolkit pozastaví kosačku kvôli presnosti RTK alebo stratenému spojeniu so základňou, riadok
 Pozastavené nesie dôvod a vlastné Pozastavené kosačky o chvíľu neskôr sa už neopakuje; pokračovanie, ktoré vyvolal Toolkit,
 je súčasťou riadka Pokračovanie úlohy („Pokračovanie úlohy: Zadná záhrada, RTK je späť“). **Pokračovanie úlohy** uvádza prvú zónu úlohy, ktorú
-kosačka ešte nedokončila — kam smeruje, aj keď vyráža zo stanice. Prestávka na dobitie uprostred úlohy sú dve
-push správy, „Dokuje kvôli dobitiu“ a „Pokračovanie úlohy“; V dokovacej stanici a Plne nabitá sa pri nej neopakujú. Keď je každá zóna
-úlohy hotová, cesta späť je „Úloha dokončená“ so súhrnmi. „Chyba“ čaká desať sekúnd na názov poruchy.
+kosačka ešte nedokončila — kam smeruje, aj keď vyráža zo stanice. **Každá cesta do stanice je jedna push
+správa** *(v2.8.5)*, odoslaná, keď je známy jej výsledok: „Vracia sa do stanice nabiť — úloha čaká na dokončenie“ (alebo „úloha čaká na dokončenie,
+sama nebude pokračovať“ pri vypnutom Dobitie a pokračovanie, plus „(dážď)“ pri návrate kvôli dažďu), „— úloha dokončená“, „— úloha
+zrušená“ alebo „— úloha ukončená na 41 %“. Prestávka na dobitie je táto push správa a potom „Pokračovanie úlohy“; Plne nabitá sa
+pri nej neodosiela. Cestu domov po chybe oznámi push správa samotnej chyby. Dokovanie, V stanici, Dážď a dokovanie pri slabej batérii stále
+spúšťajú udalosť Home Assistant, ale do telefónu sa neposielajú. „Chyba“ čaká desať sekúnd na názov poruchy.
 
 **Každé upozornenie má vlastný prepínač.** **Vybrať upozornenia…** otvorí úplný zoznam 31 správ — jeden riadok
 pre každú správu, každý s prepínačom zapnuté/vypnuté, s presným textom, ktorý sa zobrazí v telefóne, a s tlačidlom **Test**, ktoré tú jednu
 správu hneď odošle do vašich telefónov. Pre každú skupinu Všetko zapnúť / Všetko vypnúť, ďalej Predvolené a vyhľadávacie pole; počet vedľa tlačidla ukazuje,
 koľko ich je zapnutých. Je to jeden zoznam pre celý účet, uložený v Toolkite, takže každý prehliadač vidí to isté. Správa
-sa odošle len vtedy, keď sú zapnuté Push upozornenia, je zapnutá jej skupina a je zapnutý aj jej vlastný prepínač; entita udalosti sa aj tak spúšťa
-pri každej udalosti. Správy a ich tlačidlá prichádzajú v jazyku nastavenom v Nastaveniach. Tlačidlá **Pozastaviť, Pokračovať, Do stanice, Zrušiť
-úlohu a Vymazať chybu** sú priamo v upozornení a používajú rovnakú cestu príkazov ako tlačidlá na paneli, takže
+sa odošle len vtedy, keď sú zapnuté Push upozornenia do aplikácie Home Assistant, je zapnutá jej skupina a je zapnutý aj jej vlastný prepínač; entita udalosti sa aj tak spúšťa
+pri každej udalosti. Správy a ich tlačidlá prichádzajú v jazyku nastavenom v Nastaveniach. Tlačidlá **Pozastaviť, Pokračovať, Do stanice, Zastaviť
+a do stanice, Zrušiť úlohu a Vymazať chybu** sú priamo v upozornení a používajú rovnakú cestu príkazov ako tlačidlá na paneli, takže
 vyžadujú **Povoliť Home Assistantu ovládať kosačku**. Každá udalosť tiež spustí pre každú kosačku **entitu udalosti** Home Assistantu
 pre vaše vlastné automatizácie a hlásenia z reproduktorov.
 
-Upozornenia nezávisia od protokolu udalostí: odosielajú sa, aj keď je „Zaznamenávať udalosti“ vypnuté.
+Upozornenia nezávisia od denníka udalostí: odosielajú sa, aj keď je „Zaznamenávať udalosti“ vypnuté.
 
 ---
 
@@ -148,11 +152,11 @@ vypnuté, aj v doplnku.
 
 **„Home Assistant already has an MQTT integration…"** — Home Assistant povoľuje iba jednu integráciu
 MQTT a žiadna z entít vašej kosačky neprišla cez tú, ktorú má, takže smeruje na
-iný broker. Odstráňte ju v **Settings → Devices & Services → MQTT** a stlačte Nastaviť znova.
+iný broker. Odstráňte ju v **Settings → Devices & Services → MQTT** a potom vypnite a znova zapnite **Zapnúť Home Assistant a automatizácie**, s nezaškrtnutými položkami na odstránenie.
 Ak ste práve zapli tok, najprv počkajte pár sekúnd a skúste znova.
 
-**V Home Assistant sa nič neobjaví** — skontrolujte, či je **Publikovať do Home Assistant** zapnuté a či panel
-hovorí, že je pripojený. Zvyčajnými vinníkmi sú adresa brokera, používateľské meno a heslo.
+**V Home Assistant sa nič neobjaví** — skontrolujte, či je **Zapnúť Home Assistant a automatizácie** zapnuté a či panel
+hovorí **Zapnuté.** s počtom entít. Zvyčajnými vinníkmi sú adresa brokera, používateľské meno a heslo.
 
 **Tlačidlá a prepínače chýbajú** — **Povoliť Home Assistantu ovládať kosačku** je vypnuté.
 Pri vypnutí sa vôbec nepublikujú, takže v Home Assistant niet čo nájsť.
@@ -160,8 +164,8 @@ Pri vypnutí sa vôbec nepublikujú, takže v Home Assistant niet čo nájsť.
 **„Home Assistant rejected the token"** — tokeny sa dajú zrušiť a niektoré obnovy neprežijú.
 Vytvorte nový a vložte ho znova.
 
-**„Not connected. Check the address, port, username and password."** — zvyčajne bolo prihlásenie brokera
-v Home Assistant vymazané. Stlačte **Nastaviť Home Assistant** znova: všimne si, že prihlásenie už
-nefunguje, vytvorí nové a znova sa pripojí. Vlastného brokera sa to nikdy nedotkne.
+**„Tento Toolkit nepublikuje: broker nepotvrdil pripojenie.“** — prihlásenie k brokeru bolo zvyčajne
+v Home Assistant odstránené. Vypnite a znova zapnite **Zapnúť Home Assistant a automatizácie**, s nezaškrtnutými položkami na odstránenie: všimne si, že prihlásenie už
+nefunguje, vytvorí nové a znova sa pripojí. Vlastného brokera sa nikdy nedotkne.
 
 Viac v **[Riešení problémov](Troubleshooting-sk)**.

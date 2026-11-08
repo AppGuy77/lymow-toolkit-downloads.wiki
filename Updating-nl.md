@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Updating) · **🇳🇱 Nederlands** · [🇩🇪 Deutsch](Updating-de) · [🇫🇷 Français](Updating-fr) · [🇪🇸 Español](Updating-es) · [🇩🇰 Dansk](Updating-da) · [🇫🇮 Suomi](Updating-fi) · [🇸🇪 Svenska](Updating-sv) · [🇨🇿 Čeština](Updating-cs) · [🇸🇰 Slovenčina](Updating-sk) · [🇭🇺 Magyar](Updating-hu) · [🇪🇪 Eesti](Updating-et) · [🇱🇻 Latviešu](Updating-lv) · [🇱🇹 Lietuvių](Updating-lt) · [🇮🇹 Italiano](Updating-it) · [🇵🇹 Português](Updating-pt)
+🌐 [🇬🇧 English](Updating) · **🇳🇱 Nederlands** · [🇩🇪 Deutsch](Updating-de) · [🇫🇷 Français](Updating-fr) · [🇪🇸 Español](Updating-es) · [🇩🇰 Dansk](Updating-da) · [🇫🇮 Suomi](Updating-fi) · [🇸🇪 Svenska](Updating-sv) · [🇨🇿 Čeština](Updating-cs) · [🇸🇰 Slovenčina](Updating-sk) · [🇭🇺 Magyar](Updating-hu) · [🇪🇪 Eesti](Updating-et) · [🇱🇻 Latviešu](Updating-lv) · [🇱🇹 Lietuvių](Updating-lt) · [🇮🇹 Italiano](Updating-it) · [🇵🇹 Português](Updating-pt) · [🇨🇳 简体中文](Updating-zh) · [🇵🇱 Polski](Updating-pl) · [🇭🇷 Hrvatski](Updating-hr) · [🇸🇮 Slovenščina](Updating-sl) · [🇳🇴 Norsk bokmål](Updating-nb) · [🇲🇾 Bahasa Melayu](Updating-ms) · [🇮🇳 தமிழ்](Updating-ta)
 
 # Bijwerken
 
@@ -22,7 +22,7 @@ Je gegevens blijven in beide gevallen bewaard.
 
 ## De updatemelding
 
-Een knipperend **⚠️** verschijnt naast de **📖** in de kopbalk als er een nieuwe versie beschikbaar is.
+Een knipperend **⚠️** verschijnt in de kopbalk, na **☕ Doneren**, als er een nieuwe versie beschikbaar is.
 Klik erop om te zien wat er is veranderd, en daarna op **Nu bijwerken** (Windows, macOS, Linux).
 
 De melding verschijnt ook als de maaier offline is of er geen maaier is verbonden *(v2.8.4)*: de Toolkit kijkt wanneer de pagina opent,
@@ -44,8 +44,8 @@ Vanaf **v2.7.1** is Updates **een eigen tabblad**, naast Overzicht, Afstandsbedi
 
 | Instelling | Wat het doet |
 |---|---|
-| **Controleren op updates** | Nu meteen kijken, in plaats van te wachten op de volgende geplande controle |
-| **Hoe vaak** | Uren, dagen, wekelijks, maandelijks — of nooit |
+| **Controleren op updates** (keuzelijst) | Hoe vaak er gekeken wordt: elke 4 of 12 uur, dagelijks, wekelijks, maandelijks — of nooit |
+| **Controleren op updates** (knop) | Nu meteen kijken, in plaats van te wachten op de volgende geplande controle |
 | **Updates automatisch installeren** | Installeert op een tijdstip dat jij kiest. **v2.8.1 zet dit eenmalig aan voor elke installatie**, met een melding — zet je het hier uit, dan blijft het uit |
 | **Installeren om** | Het tijdstip van de dag voor automatische installaties — kies er een waarop de maaier normaal in het laadstation staat |
 | **Versie om naar terug te draaien** | Terug naar een eerdere versie |
@@ -77,8 +77,8 @@ Gebruik **Nu bijwerken**, of download de nieuwere **`.msi`** en voer die uit. Hi
 — elke versie over elke andere — en ruimt na zichzelf op. De service herstart vanzelf,
 en je pictogram in het systeemvak komt terug.
 
-Kom je van een oude **`.exe`**-installatie? Verwijder die eerst via Instellingen → Apps, en installeer daarna
-de `.msi`.
+Kom je van een oude **`.exe`**-installatie? Gebruik **Nu bijwerken** of voer de `.msi` uit — die neemt dezelfde service en
+installatiemap over en verwijdert het oude `.exe`-item uit Apps en onderdelen. Je hoeft niet eerst te verwijderen.
 
 **Schijfruimte.** Tot en met v1.46.1 bewaarde elke machine die ooit had bijgewerkt het laatst gebruikte installatieprogramma —
 ongeveer **143 MB**, met het installatielogboek — en niets verwijderde dat ooit. Vanaf v1.46.2 worden beide
@@ -141,12 +141,12 @@ services:
 Daarna `docker compose pull && docker compose up -d`. Vanaf dan is een update gewoon een download.
 Je `./data` — login, instellingen, kaartback-ups — blijft onaangetast.
 
-**Om automatisch bij te werken**, draai je [Watchtower](https://containrrr.dev/watchtower/) ernaast:
+**Om automatisch bij te werken**, draai je [Watchtower](https://hub.docker.com/r/nickfedor/watchtower) (de onderhouden fork die het tabblad Updates gebruikt) ernaast:
 
 ```bash
 docker run -d --name watchtower --restart unless-stopped \
   -v /var/run/docker.sock:/var/run/docker.sock \
-  containrrr/watchtower --cleanup lymow-toolkit
+  nickfedor/watchtower --cleanup lymow-toolkit
 ```
 
 Je map `./data` blijft door dit alles onaangetast.

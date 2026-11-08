@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Uninstalling) · [🇳🇱 Nederlands](Uninstalling-nl) · [🇩🇪 Deutsch](Uninstalling-de) · [🇫🇷 Français](Uninstalling-fr) · [🇪🇸 Español](Uninstalling-es) · [🇩🇰 Dansk](Uninstalling-da) · **🇫🇮 Suomi** · [🇸🇪 Svenska](Uninstalling-sv) · [🇨🇿 Čeština](Uninstalling-cs) · [🇸🇰 Slovenčina](Uninstalling-sk) · [🇭🇺 Magyar](Uninstalling-hu) · [🇪🇪 Eesti](Uninstalling-et) · [🇱🇻 Latviešu](Uninstalling-lv) · [🇱🇹 Lietuvių](Uninstalling-lt) · [🇮🇹 Italiano](Uninstalling-it) · [🇵🇹 Português](Uninstalling-pt)
+🌐 [🇬🇧 English](Uninstalling) · [🇳🇱 Nederlands](Uninstalling-nl) · [🇩🇪 Deutsch](Uninstalling-de) · [🇫🇷 Français](Uninstalling-fr) · [🇪🇸 Español](Uninstalling-es) · [🇩🇰 Dansk](Uninstalling-da) · **🇫🇮 Suomi** · [🇸🇪 Svenska](Uninstalling-sv) · [🇨🇿 Čeština](Uninstalling-cs) · [🇸🇰 Slovenčina](Uninstalling-sk) · [🇭🇺 Magyar](Uninstalling-hu) · [🇪🇪 Eesti](Uninstalling-et) · [🇱🇻 Latviešu](Uninstalling-lv) · [🇱🇹 Lietuvių](Uninstalling-lt) · [🇮🇹 Italiano](Uninstalling-it) · [🇵🇹 Português](Uninstalling-pt) · [🇨🇳 简体中文](Uninstalling-zh) · [🇵🇱 Polski](Uninstalling-pl) · [🇭🇷 Hrvatski](Uninstalling-hr) · [🇸🇮 Slovenščina](Uninstalling-sl) · [🇳🇴 Norsk bokmål](Uninstalling-nb) · [🇲🇾 Bahasa Melayu](Uninstalling-ms) · [🇮🇳 தமிழ்](Uninstalling-ta)
 
 # Asennuksen poisto
 
@@ -91,6 +91,6 @@ poista `https://github.com/AppGuy77/lymow-toolkit-downloads`.
 ## Varmuuskopioi ensin
 
 Jos on pienikin mahdollisuus, että palaat takaisin, tallentamisen arvoisia ovat **kartan varmuuskopiosi**.
-Kohdassa **[Asetukset](Settings-Tab-fi)** → Kartat käytä toimintoa **Varmuuskopioi nykyinen kartta** tallentaaksesi pilvipalautuspisteen
+Kohdassa **[Asetukset](Settings-Tab-fi)** → Kartat käytä toimintoa **Varmuuskopioi yhdistetty leikkuri** tallentaaksesi pilvipalautuspisteen
 jokaisesta kartasta ennen kuin poistat mitään — ne pysyvät tililläsi ja voidaan palauttaa myöhemmin,
 jopa uuteen asennukseen. Katso **[Kartat, alueet ja varmuuskopiot](Maps-Zones-and-Backups-fi)**.

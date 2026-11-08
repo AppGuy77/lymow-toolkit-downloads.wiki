@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Maps-Zones-and-Backups) · [🇳🇱 Nederlands](Maps-Zones-and-Backups-nl) · [🇩🇪 Deutsch](Maps-Zones-and-Backups-de) · [🇫🇷 Français](Maps-Zones-and-Backups-fr) · [🇪🇸 Español](Maps-Zones-and-Backups-es) · **🇩🇰 Dansk** · [🇫🇮 Suomi](Maps-Zones-and-Backups-fi) · [🇸🇪 Svenska](Maps-Zones-and-Backups-sv) · [🇨🇿 Čeština](Maps-Zones-and-Backups-cs) · [🇸🇰 Slovenčina](Maps-Zones-and-Backups-sk) · [🇭🇺 Magyar](Maps-Zones-and-Backups-hu) · [🇪🇪 Eesti](Maps-Zones-and-Backups-et) · [🇱🇻 Latviešu](Maps-Zones-and-Backups-lv) · [🇱🇹 Lietuvių](Maps-Zones-and-Backups-lt) · [🇮🇹 Italiano](Maps-Zones-and-Backups-it) · [🇵🇹 Português](Maps-Zones-and-Backups-pt)
+🌐 [🇬🇧 English](Maps-Zones-and-Backups) · [🇳🇱 Nederlands](Maps-Zones-and-Backups-nl) · [🇩🇪 Deutsch](Maps-Zones-and-Backups-de) · [🇫🇷 Français](Maps-Zones-and-Backups-fr) · [🇪🇸 Español](Maps-Zones-and-Backups-es) · **🇩🇰 Dansk** · [🇫🇮 Suomi](Maps-Zones-and-Backups-fi) · [🇸🇪 Svenska](Maps-Zones-and-Backups-sv) · [🇨🇿 Čeština](Maps-Zones-and-Backups-cs) · [🇸🇰 Slovenčina](Maps-Zones-and-Backups-sk) · [🇭🇺 Magyar](Maps-Zones-and-Backups-hu) · [🇪🇪 Eesti](Maps-Zones-and-Backups-et) · [🇱🇻 Latviešu](Maps-Zones-and-Backups-lv) · [🇱🇹 Lietuvių](Maps-Zones-and-Backups-lt) · [🇮🇹 Italiano](Maps-Zones-and-Backups-it) · [🇵🇹 Português](Maps-Zones-and-Backups-pt) · [🇨🇳 简体中文](Maps-Zones-and-Backups-zh) · [🇵🇱 Polski](Maps-Zones-and-Backups-pl) · [🇭🇷 Hrvatski](Maps-Zones-and-Backups-hr) · [🇸🇮 Slovenščina](Maps-Zones-and-Backups-sl) · [🇳🇴 Norsk bokmål](Maps-Zones-and-Backups-nb) · [🇲🇾 Bahasa Melayu](Maps-Zones-and-Backups-ms) · [🇮🇳 தமிழ்](Maps-Zones-and-Backups-ta)
 
 # Kort, zoner og sikkerhedskopier
 
@@ -6,14 +6,14 @@ Dit kort — zoner, kanaler, forbudte områder, ladestationen og RTK-basen — l
 Lymow-konto. Toolkit læser det live, tegner det præcist og giver dig værktøjer til sikkerhedskopiering og
 gendannelse, som den officielle app ikke har.
 
-> **Toolkit opretter eller redigerer ikke kortets geometri.** At tegne zoner, opdele og flette
-> dem og angive forbudte områder gøres stadig i den officielle Lymow-app (det er et Bluetooth-
-> kortlægningsjob). Det, Toolkit tilføjer, er alt det *omkring* kortet: navngivning, sikkerhedskopiering,
+> **Kortredigering virker også over skyen** *(v2.11.0)*. Fra **[fanen Fjernstyring](Remote-Tab-da)** kan du omdøbe,
+> slette, sammenlægge og opdele zoner, og **✏️ Rediger kort** opretter en ny zone, et forbudt område eller en kanal eller tegner en grænse om
+> ved at køre med plæneklipperen med livebilledet — uden Bluetooth. Omkring kortet tilføjer Toolkit navngivning, sikkerhedskopiering,
 > gendannelse, kopiering mellem plæneklippere og klipning på tværs af kort.
 
 ## Vælg og klip zoner ✅
 
-Tryk på zoner på kortet for at vælge dem, og brug så den flydende **Klip**-knap.
+Tryk på zoner på kortet for at vælge dem, og brug så den flydende knap **Klip valgte zoner**.
 
 **Der er ingen kunstige begrænsninger.** Toolkit lader dig vælge og klippe **enhver** zone — inklusive
 zoner på tværs af mere end ét kort og zoner, du lige har flettet i den officielle app, og som endnu ikke har et
@@ -30,7 +30,7 @@ gendannes intet — en afsluttet opgave gentegner aldrig sit valg.
 
 ## Omdøb en zone ✅ — uden Bluetooth
 
-Vælg **én** zone, og tryk på **Omdøb…**. Navnet sendes til plæneklipperen via skyen — den
+Vælg **én** zone, og tryk på **Omdøb zone**. Navnet sendes til plæneklipperen via skyen — den
 samme kanal, som den officielle app bruger — og Toolkit **læser derefter kortet tilbage** og bekræfter,
 at det nye navn faktisk er anvendt, før det fortæller dig, at det lykkedes.
 
@@ -56,7 +56,7 @@ der er fælles for alle kort), skift det aktive kort, klip den gruppe, og videre
 > fortæller hvorfor. En stor grund med flere baser kan klippes i én kørsel.
 
 Fordi det er Toolkit, der orkestrerer det, skal Toolkit blive ved med at køre under hele forløbet. Der er
-et **afbryd**-element, hvis du får brug for at stoppe det undervejs.
+et **Afbryd multikort**-element, hvis du får brug for at stoppe det undervejs.
 
 ## 💾 Sikkerhedskopier af kortet ✅
 
@@ -64,17 +64,16 @@ Under **[Indstillinger](Settings-Tab-da)** → Kort:
 
 | Handling | Hvad den gør |
 |---|---|
-| **Sikkerhedskopiér det aktuelle kort** | Gemmer en kopi af plæneklipperens aktuelle kort |
-| **Navngiv en sikkerhedskopi** | Giv den noget meningsfuldt — "Forår, før fletning" |
-| **Gendan** | Skub et gemt kort tilbage på plæneklipperen — og tilknyt den RTK-base, det blev lavet med, hvis den er en anden end den, der er tilknyttet nu |
-| **Kopiér mellem plæneklippere** | Flyt et kort til en anden plæneklipper, der deler samme RTK-base |
-
-Du kan også vælge, hvilken **kanal** en sikkerhedskopi bruger, når du gendanner.
+| **Sikkerhedskopiér tilsluttet plæneklipper** | Gemmer en kopi af plæneklipperens aktuelle kort |
+| **Omdøb** | Giv den noget meningsfuldt — "Forår, før fletning" |
+| **Gendan → *plæneklipper*** | Skub et gemt kort på den plæneklipper, der er valgt i Indstillinger — og tilknyt den RTK-base, det blev lavet med, hvis den er en anden end den, der er tilknyttet nu |
+| **Slet** | Fjern et gendannelsespunkt |
+| **Vis sikkerhedskopier fra** | Vis en anden plæneklippers gendannelsespunkter. At gendanne et af dem på denne plæneklipper er måden, du **kopierer et kort mellem plæneklippere**, der deler samme RTK-base |
 
 ### Hvornår du bør lave sikkerhedskopi
 
-- **Før du kortlægger igen eller fletter zoner** i den officielle app. Kortlægningsfejl er besværlige at
-  fortryde, og en sikkerhedskopi tager få sekunder.
+- **Før du kortlægger igen, fletter eller opdeler zoner** i den officielle app. Kortlægningsfejl er besværlige at
+  fortryde, og en sikkerhedskopi tager få sekunder. (Kortændringer fra fanen Fjernstyring sikkerhedskopierer selv kortet først.)
 - **Før en firmwareopdatering.**
 - **Før du afinstallerer Toolkit**, hvis du gerne vil beholde kopier (se
   **[Afinstallation](Uninstalling-da)**).
@@ -114,11 +113,11 @@ Dit kort er **GPS-grænsen for din ejendom**. Toolkit holder det på din egen co
 ## Justering af satellitfotoet 🧰
 
 Satellitbilleder er som regel et par meter forkert placeret, hvilket får dine zoner til at se forkerte ud, selv
-når de er helt korrekte. På kortet klikker du på **🔓 Lås / juster luftfoto**, trækker i **fotoet**, indtil det
+når de er helt korrekte. På kortet klikker du på **🔓 Lås luftfoto op**, trækker i **fotoet**, indtil det
 passer med dine rigtige zoner, og låser det så igen.
 
-**Dine zoner flytter sig aldrig — kun baggrundsbilledet gør.** Justeringen huskes pr.
-plæneklipper.
+**Dine zoner flytter sig aldrig — kun baggrundsbilledet gør.** Justeringen huskes pr. sted og
+luftfotoudbyder, fælles for alle plæneklippere der; med to eller flere RTK-basestationer får hver basestation sin egen (**Indstillinger → Multiple RTK → Justér luftfoto**).
 
 
 ### 🗺️ Vejnavne på satellitkortet *(v1.46)*
@@ -139,8 +138,8 @@ plæneklippers eget live-kort er ankommet** — så en kommando kan aldrig ramme
 få en robot til at miste sin position.
 
 Fra v1.46.2 står kortområdet ikke længere tomt, mens det sker. Dit **senest gemte kort for denne
-plæneklipper** tegnes med det samme, mærket *"Viser dit senest gemte kort — venter på plæneklipperens
-aktuelle kort, før der ændres noget…"*, og erstattes i det øjeblik, det live streames ind. Hver kort-
+plæneklipper** tegnes med det samme, mærket *"Viser kortet fra din Lymow-konto (læst for … siden) — ændringer er låst, indtil
+plæneklipperen sender sit eget."*, og erstattes i det øjeblik, det live streames ind. Hver kort-
 handling forbliver låst indtil da, præcis som før — du kan kigge, men du kan ikke ændre noget eller
 starte en klipning mod et kort, plæneklipperen ikke har bekræftet.
 

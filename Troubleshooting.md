@@ -1,4 +1,4 @@
-🌐 **🇬🇧 English** · [🇳🇱 Nederlands](Troubleshooting-nl) · [🇩🇪 Deutsch](Troubleshooting-de) · [🇫🇷 Français](Troubleshooting-fr) · [🇪🇸 Español](Troubleshooting-es) · [🇩🇰 Dansk](Troubleshooting-da) · [🇫🇮 Suomi](Troubleshooting-fi) · [🇸🇪 Svenska](Troubleshooting-sv) · [🇨🇿 Čeština](Troubleshooting-cs) · [🇸🇰 Slovenčina](Troubleshooting-sk) · [🇭🇺 Magyar](Troubleshooting-hu) · [🇪🇪 Eesti](Troubleshooting-et) · [🇱🇻 Latviešu](Troubleshooting-lv) · [🇱🇹 Lietuvių](Troubleshooting-lt) · [🇮🇹 Italiano](Troubleshooting-it) · [🇵🇹 Português](Troubleshooting-pt)
+🌐 **🇬🇧 English** · [🇳🇱 Nederlands](Troubleshooting-nl) · [🇩🇪 Deutsch](Troubleshooting-de) · [🇫🇷 Français](Troubleshooting-fr) · [🇪🇸 Español](Troubleshooting-es) · [🇩🇰 Dansk](Troubleshooting-da) · [🇫🇮 Suomi](Troubleshooting-fi) · [🇸🇪 Svenska](Troubleshooting-sv) · [🇨🇿 Čeština](Troubleshooting-cs) · [🇸🇰 Slovenčina](Troubleshooting-sk) · [🇭🇺 Magyar](Troubleshooting-hu) · [🇪🇪 Eesti](Troubleshooting-et) · [🇱🇻 Latviešu](Troubleshooting-lv) · [🇱🇹 Lietuvių](Troubleshooting-lt) · [🇮🇹 Italiano](Troubleshooting-it) · [🇵🇹 Português](Troubleshooting-pt) · [🇨🇳 简体中文](Troubleshooting-zh) · [🇵🇱 Polski](Troubleshooting-pl) · [🇭🇷 Hrvatski](Troubleshooting-hr) · [🇸🇮 Slovenščina](Troubleshooting-sl) · [🇳🇴 Norsk bokmål](Troubleshooting-nb) · [🇲🇾 Bahasa Melayu](Troubleshooting-ms) · [🇮🇳 தமிழ்](Troubleshooting-ta)
 
 # Troubleshooting
 
@@ -97,7 +97,7 @@ macOS/Windows Docker Desktop use `docker-compose.desktop.yml`. See
 
 **My mower doesn't show up in the list.**
 Nine times out of ten it's the **wrong region**. Use **Log out** → **Log out of this device** in the header, then sign in
-again choosing **US**, **Europe**, **Sydney**, **Hong Kong** or **Singapore** — whichever your Lymow account
+again choosing **US East (Ohio) — Americas**, **Europe (Ireland)**, **Asia Pacific (Sydney)**, **Asia Pacific (Hong Kong)** or **Asia Pacific (Singapore)** — whichever your Lymow account
 was created in.
 
 **Sign in with Google or Apple doesn't finish.**
@@ -134,7 +134,7 @@ like the light toggle ride out a brief drop instead of failing.
 **The fix:** run **one** toolkit instance, and close the official Lymow app when you're not
 actively using it.
 
-The header also distinguishes **"reconnecting…"** from a healthy idle connection, so you can
+The header also distinguishes **"reconnecting to mower…"** from a healthy idle connection, so you can
 tell the difference between a real problem and a quiet one.
 
 ---
@@ -180,27 +180,26 @@ the mower" with everything the zone will actually use.
    Nothing is wrong with your mower or the Toolkit when this happens: **4G keeps working** because
    it goes out through the cloud instead of across your own network.
 
-2c. **A WEAK Wi-Fi signal is a different problem.** If the Toolkit says *"Wi-Fi signal too weak for
-   video"* with a reading at or below **-75 dBm**, no router setting will help — the mower's own
+2c. **A WEAK Wi-Fi signal is a different problem.** If the Toolkit says *"WiFi weak (… dBm)"* with a reading at or below **-75 dBm**, no router setting will help — the mower's own
    Wi-Fi is too weak to carry a video stream from where it is standing. Move the mower closer, add
    an access point / extender near the lawn, or use 4G for the camera. (Telemetry and commands are
    tiny and survive a weak link long after video stops.)
-3. **Forcing it.** The **Camera link** control (Auto / Wi-Fi / 4G) lets you pick. If your
+3. **Forcing it.** The **Camera link** control (Auto / WiFi / 4G) lets you pick. If your
    mower only ever runs on cellular, set **4G**. The choice is per mower and shared by the
    Remote tab, the Overview camera and the grid, on every device you sign in from.
 3b. **A refused picture says why.** When the Toolkit will not show a WiFi picture, the status
    names the reason — for example that the mower has not reported its own address yet and the
    cloud's record for it is another mower's — and it retries by itself once the mower answers.
    The generic "same network / multicast" advice only appears when nothing answered at all.
-3c. **"Via Toolkit" is the relay** (v2.1.8). Away from home, through Home Assistant or Nabu Casa, or when
+3c. **"WiFi through the Toolkit" is the relay** (v2.1.8). Away from home, through Home Assistant or Nabu Casa, or when
    the direct link did not form, the Toolkit fetches the camera over your home network and relays it to you.
-   If the status says *"WiFi via Toolkit refused: …"* the words after it are the Toolkit's own reason —
+   If it is refused, the status shows the Toolkit's own reason —
    for example the data drive being full (the Toolkit names its free space). An iPhone showing **"Tap to
    start the live picture"** means the phone itself blocked autoplay (Low Power Mode): tap it. A Windows
    PC, iPhone or iPad on a plain `http://` page decodes the relay with the Toolkit's own decoder inside the page
    *(v2.9)*, through the same connection as the page — no extra port to open.
 4. **It retries once by itself** on 4G, then says plainly that it couldn't start rather than
-   spinning forever. A feed that drops mid-stream says **"connection lost"**.
+   spinning forever. A feed that drops mid-stream says **"Link lost · waiting…"**.
 5. **On macOS or Linux, before v1.44.0, the Wi-Fi camera never worked at all.** A component it
    needs (ffmpeg) was not installed, so it silently fell back to **4G — cellular data**, on every
    session. Updating fixes it — and from v1.50.2 ffmpeg is not used at all: the Wi-Fi camera runs on
@@ -319,7 +318,7 @@ account). If it's still clearly wrong, that's worth
 
 **It pauses constantly in one spot.** That spot is telling you something real — check
 **[Link heat and Precision heat](RTK-and-Link-Heat-Maps)** for it. If the mower genuinely tracks
-fine there on its camera, set that zone or channel to **Only on a full drop** or **Never pause
+fine there on its camera, set that zone or channel to **Only on a full drop (ignore weak)** or **Never pause
 here** (link guard), or give it a looser precision limit. Set it for *that spot*, not globally.
 
 **It pauses the moment a mow starts, even with "Skip near the dock" set.** Fixed in v1.41. Two
@@ -329,7 +328,7 @@ after a restart.
 
 **It won't leave the dock.** If the dock sits in a garage, barn, or tight against the house, the
 fix and the radio link are both poor right there. Turn up **Skip near the dock** — both guards have
-one, up to 100 m.
+one, up to 15 m.
 
 **It paused seconds after leaving the dock with "GPS only" on screen, and the official app said
 Fixed.** Before v2.2.2 the precision guard judged the mower's positioning flag alone, and that flag
@@ -353,7 +352,7 @@ maneuver the mower would have finished on its own — and with Auto-resume off i
 no fault code (so no app notification). Poor-RTK spots make it worse: the mower veers and slips more
 there. Since v2.2.3 the rule gives the mower **30 seconds** to free itself first, the way the official
 app does. Update, then open the event log: every **Mowing paused** line (🟡) says **who paused it**
-— the Toolkit (and which rule, guard or button), or "not commanded by the Toolkit", which means the
+— the Toolkit (and which rule, guard or button), or "NOT commanded by the Toolkit", which means the
 mower paused itself or another app did. Since v2.8.0 every start (🟢) and resume (🟣) says the same. That line is the first thing to read for any pause you did
 not expect.
 
@@ -364,13 +363,13 @@ Fixed in v1.41. Leaving manual control used to cancel the mow and discard its pr
 
 Since v2.2.3 that pause only happens when the mower really was under remote control. Home Assistant's
 stop, dock and cancel actions also step the mower out of remote mode to be sure, and before v2.2.3 that
-step paused a mower that was simply mowing. The event log says either **Left remote control — mow paused**
+step paused a mower that was simply mowing. The event log says either **Left remote control — mow paused (not canceled), press Resume**
 or **Left remote control — the mow was not paused**.
 
 **From v2.8.2** only leaving the **Remote tab** steps a mower out of remote control — moving between the
 other tabs no longer does, so a mower someone is driving from the official app is left alone. A mower the
 Toolkit put in remote control and then abandoned (the page closed, the phone locked, the network dropped)
-is taken out of it after about a minute: **Left remote control — nothing drove it or watched its camera**,
+is taken out of it after about a minute: **Left remote control — nothing drove it or watched its camera (the page controlling it is gone)**,
 and a running mow is paused, never canceled.
 
 ## 🔒 "Update check failed — certificate verify failed"
@@ -406,7 +405,7 @@ If the file cannot be read, the Toolkit says so rather than quietly ignoring it.
   **Selected zones** (only those zones) or **All zones** (every zone). If a setting seems to "revert",
   you may be looking at a different zone than you saved. See **[Cutting Settings](Cutting-Settings-Explained)**.
 - **Per-zone settings are stored on the mower**, so they hold whether or not the toolkit is
-  running. **Map config scan** (Settings → Advanced) lists, for every zone, what it stores on its
+  running. **Scan map config (path spacing etc.)** (Advanced Data → Firmware field scan) lists, for every zone, what it stores on its
   own and what it will mow with.
 - Every map write is **read back and confirmed**. If it didn't apply, the toolkit tells you
   instead of claiming success.
@@ -415,9 +414,9 @@ If the file cannot be read, the Toolkit says so rather than quietly ignoring it.
 
 ## 🪟 Windows Defender flagged the installer
 
-The unsigned **`.exe`** can trigger a false positive (often `Trojan:Script/Wacatac.H!ml`). It's
-a known machine-learning quirk affecting unsigned installers industry-wide. **Use the `.msi`**
-— that's exactly why it's the default. See **[Install on Windows](Install-Windows)**.
+The old unsigned **`.exe`** installer could trigger a false positive (often `Trojan:Script/Wacatac.H!ml`), a known
+machine-learning quirk affecting unsigned installers industry-wide. The `.exe` is no longer published: download the
+**`.msi`**, which Defender leaves alone. See **[Install on Windows](Install-Windows)**.
 
 ---
 

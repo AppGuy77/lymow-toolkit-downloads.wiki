@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Safety-Guards-and-Auto-Recovery) · **🇳🇱 Nederlands** · [🇩🇪 Deutsch](Safety-Guards-and-Auto-Recovery-de) · [🇫🇷 Français](Safety-Guards-and-Auto-Recovery-fr) · [🇪🇸 Español](Safety-Guards-and-Auto-Recovery-es) · [🇩🇰 Dansk](Safety-Guards-and-Auto-Recovery-da) · [🇫🇮 Suomi](Safety-Guards-and-Auto-Recovery-fi) · [🇸🇪 Svenska](Safety-Guards-and-Auto-Recovery-sv) · [🇨🇿 Čeština](Safety-Guards-and-Auto-Recovery-cs) · [🇸🇰 Slovenčina](Safety-Guards-and-Auto-Recovery-sk) · [🇭🇺 Magyar](Safety-Guards-and-Auto-Recovery-hu) · [🇪🇪 Eesti](Safety-Guards-and-Auto-Recovery-et) · [🇱🇻 Latviešu](Safety-Guards-and-Auto-Recovery-lv) · [🇱🇹 Lietuvių](Safety-Guards-and-Auto-Recovery-lt) · [🇮🇹 Italiano](Safety-Guards-and-Auto-Recovery-it) · [🇵🇹 Português](Safety-Guards-and-Auto-Recovery-pt)
+🌐 [🇬🇧 English](Safety-Guards-and-Auto-Recovery) · **🇳🇱 Nederlands** · [🇩🇪 Deutsch](Safety-Guards-and-Auto-Recovery-de) · [🇫🇷 Français](Safety-Guards-and-Auto-Recovery-fr) · [🇪🇸 Español](Safety-Guards-and-Auto-Recovery-es) · [🇩🇰 Dansk](Safety-Guards-and-Auto-Recovery-da) · [🇫🇮 Suomi](Safety-Guards-and-Auto-Recovery-fi) · [🇸🇪 Svenska](Safety-Guards-and-Auto-Recovery-sv) · [🇨🇿 Čeština](Safety-Guards-and-Auto-Recovery-cs) · [🇸🇰 Slovenčina](Safety-Guards-and-Auto-Recovery-sk) · [🇭🇺 Magyar](Safety-Guards-and-Auto-Recovery-hu) · [🇪🇪 Eesti](Safety-Guards-and-Auto-Recovery-et) · [🇱🇻 Latviešu](Safety-Guards-and-Auto-Recovery-lv) · [🇱🇹 Lietuvių](Safety-Guards-and-Auto-Recovery-lt) · [🇮🇹 Italiano](Safety-Guards-and-Auto-Recovery-it) · [🇵🇹 Português](Safety-Guards-and-Auto-Recovery-pt) · [🇨🇳 简体中文](Safety-Guards-and-Auto-Recovery-zh) · [🇵🇱 Polski](Safety-Guards-and-Auto-Recovery-pl) · [🇭🇷 Hrvatski](Safety-Guards-and-Auto-Recovery-hr) · [🇸🇮 Slovenščina](Safety-Guards-and-Auto-Recovery-sl) · [🇳🇴 Norsk bokmål](Safety-Guards-and-Auto-Recovery-nb) · [🇲🇾 Bahasa Melayu](Safety-Guards-and-Auto-Recovery-ms) · [🇮🇳 தமிழ்](Safety-Guards-and-Auto-Recovery-ta)
 
 # Veiligheidsbewakingen en automatisch herstel
 
@@ -27,7 +27,7 @@ deze instellingen; staat het uit, dan kies je in een lijst de maaiers die je wij
 *(v1.46)* Onder **Instellingen → Waarschuwingen & fouten** zijn de fouten en waarschuwingen die de maaier kan melden
 gegroepeerd naar het deel van de machine waar ze vandaan komen — **Mes & maaien, Aandrijving & wielen, Vast, slippen &
 obstakels, Laadstation, opladen & accu, Navigatie & route, RTK & positiebepaling, Sensoren & camera, Interne &
-onbekende stops**, en een vergrendelde groep **Veiligheidskritiek (nooit herstart)**.
+onbekende stops**, **Overige storingen** (alle overige codes die de maaier kan melden) en een vergrendelde groep **Veiligheidskritiek (nooit herstart)**.
 Open een categorie om te zien wat elke storing betekent en kies twee dingen: of de Toolkit de maaibeurt
 ervoor herstart, en **hoe vaak**.
 
@@ -40,10 +40,13 @@ maaier zich gedraagt zonder de Toolkit.
 
 ### Standaard aan
 
-Elke storing die de Toolkit kan benoemen, wordt standaard herstart — zet de storingen die je liever zelf bekijkt **uit**.
-Zes rijen staan standaard **uit**: **Gestopt, geen storingscode gemeld**, **Een code die de Toolkit niet
-herkent** *(v2.8.0)*, **Mes: te hoge stroom (#78)**, **Initialisatie herhaaldelijk mislukt (#85)**, **Mes zit
-vast in dik gras (#89)** en **Mes: te heet (#90)**.
+De meeste storingen worden standaard herstart — zet de storingen die je liever zelf bekijkt **uit**. Deze staan
+standaard **uit**: **Gestopt, geen storingscode gemeld**, **Een code die de Toolkit niet herkent** *(v2.8.0)*, **Mes:
+te hoge stroom (E#78)**, **Initialisatie herhaaldelijk mislukt (E#85)**, **Mes zit vast in dik gras (E#89)**,
+**Mes: te heet (E#90)**, en de codes die de Toolkit sinds v2.8.6 bij naam kent — storingen van accu, update, WiFi,
+Bluetooth, kaart, doorgang en sensoren onder **Overige storingen** — die zich blijven gedragen als een onbekende
+code (ze worden dus alleen herstart als je **Een code die de Toolkit niet herkent** had aangezet). Elke rij
+laat zien of hij aan staat.
 
 **Een code die de Toolkit niet herkent** dekt elke storingscode waarvoor hij geen naam heeft. Niemand kan zeggen of
 herstarten bij zo'n code veilig is — twee ervan bleken „buiten de kaart” te betekenen en lieten een maaier keer op keer tegen een
@@ -86,17 +89,18 @@ zijn meegenomen.
 
 | Was | Nu |
 |---|---|
-| Meswaarschuwingen meenemen in de bewaking | De rijen W#11 / W#12 / W#13 / W#32 onder **Messen & maaien** |
-| Bumperblokkade (E44) automatisch wissen + Max. E44-wispogingen | De rij **Bumper geblokkeerd (#44)** onder Obstakels & bumper |
+| Meswaarschuwingen meenemen in de bewaking | De rijen W#11 / W#12 / W#13 / W#32 onder **Mes & maaien** |
+| Bumperblokkade (E44) automatisch wissen + Max. E44-wispogingen | De rij **Bumper geblokkeerd (E#44)** onder Obstakels & bumper |
 | Max. herstartpogingen (één limiet voor alles) | Het eigen aantal van elke storing |
-| Bij lage accu (#31) terug naar het laadstation | De rij **Accu bijna leeg (#31)** — hij gaat terug om op te laden, dus die heeft geen aantal pogingen |
+| Bij lage accu (#31) terug naar het laadstation | De rij **Accu bijna leeg (E#31)** — hij gaat terug om op te laden, dus die heeft geen aantal pogingen |
 
-**Motor oververhit (#2)** en **Mes: te heet (W#11)** werden vóór v1.46 net als al het andere opnieuw geprobeerd
-en wachten nu op jou, tenzij je ze aanzet.
+**Motor oververhit (E#2)** en **Mes: te heet (W#11)** wachtten vanaf v1.46 op jou; sinds v1.55.0 worden ze
+standaard herstart, net als de andere benoemde storingen — zet hun rijen uit als je ze liever zelf controleert.
 
 ### Herstel na RTK-storing
 
-De eigen RTK- en positionerings-**fouten** van de firmware zijn nu gewone rijen in de foutenlijst, onder **RTK & positionering**, die opnieuw worden gestart tenzij je ze uitsluit — er is geen aparte schakelaar meer op het tabblad Kaart. Wat er bijzonder aan is verandert niet: een slechte fix is een **toestand, geen gebeurtenis**, dus er een wissen terwijl de fix nog slecht is roept hem alleen opnieuw op. De Toolkit wacht daarom tot de fix terug is en **terug blijft** voor elke poging, en een uitgestelde poging kost niets. Dat is iets anders dan de precisie- en verbindingsbewakers hieronder — die letten op de gemeten kwaliteit en wachten tot die zich **herstelt**, zonder te tellen.
+De eigen RTK- en positiebepalings-**fouten** van de firmware zijn nu gewone rijen in de foutenlijst, onder **RTK & positiebepaling**, die opnieuw worden gestart tenzij je ze uitsluit — er is geen aparte schakelaar meer op het tabblad Kaart *(v1.55.0)*.
+Wat er bijzonder aan is verandert niet: een slechte fix is een **toestand, geen gebeurtenis**, dus er een wissen terwijl de fix nog slecht is roept hem alleen opnieuw op. De Toolkit wacht daarom tot de fix terug is en **terug blijft** voor elke poging, en een uitgestelde poging kost niets. Dat is iets anders dan de precisie- en verbindingsbewakers hieronder — die letten op de gemeten kwaliteit en wachten tot die zich **herstelt**, zonder te tellen.
 
 ## 🛟 Maaidek omhoog om los te komen
 
@@ -131,10 +135,11 @@ Het pauzeert de maaier en herstelt met dezelfde instellingen als hierboven.
 
 Dit is degene die een mesmotor ervoor behoedt zichzelf te koken in nat, dik gras.
 
-## Bumperblokkade (fout 44 / „E44”)
+## Bumper geblokkeerd (E#44)
 
-Het meest voorkomende **valse alarm** op deze machines. Als het aanstaat, **wist de Toolkit het en
-hervat hij**, met elke paar seconden een nieuwe poging — jij bepaalt hoeveel pogingen, of onbeperkt.
+Het meest voorkomende **valse alarm** op deze machines. De rij ervoor is **Bumper geblokkeerd (E#44)** onder **Vast,
+slippen & obstakels → Obstakels & bumper**, standaard aan: de Toolkit **wist het en hervat**, tot het aantal
+pogingen van die rij (1–100; leeg gebruikt het algemene **Pogingen**).
 
 Sinds v1.45.0 wacht hij eerst **Wachttijd voor herstart (seconden)** af, net als bij elke andere storing. Vroeger
 wiste hij meteen, wat je daar ook had ingesteld, waardoor de instelling kapot leek.
@@ -158,9 +163,9 @@ wat de maaier meldt.
 
 De beveiliging werkt op zichzelf: er hoeft niets in Instellingen aan te staan. Jij kiest de triggers:
 
-- een schuifregelaar **„slechter dan”** voor de nauwkeurigheid
-- **pauzeren bij Float**-fix (de Float-meting van de maaier, ongeveer 40 cm)
-- **pauzeren bij Geen fix** (helemaal geen satellietfix, of alleen kale gps op meters nauwkeurig). Beoordeeld uit twee metingen: de positioneringsvlag van de maaier en de eigen status van de RTK-ontvanger, die de bewaking elke paar seconden opvraagt — een verse Fixed- of Float-melding van de ontvanger telt als fix, want de vlag alleen toont na elk vertrek van het dock 5 tot 30 seconden Alleen gps terwijl de ontvanger met centimeterprecisie op Fixed blijft (v2.2.2)
+- een schuifregelaar **Pauzeren als de nauwkeurigheid slechter is dan**
+- **Ook pauzeren bij Float-fix** (de Float-meting van de maaier, ongeveer 40 cm)
+- **Ook pauzeren bij Geen fix** (helemaal geen satellietfix, of alleen kale gps op meters nauwkeurig). Beoordeeld uit twee metingen: de positioneringsvlag van de maaier en de eigen status van de RTK-ontvanger, die de bewaking elke paar seconden opvraagt — een verse Fixed- of Float-melding van de ontvanger telt als fix, want de vlag alleen toont na elk vertrek van het dock 5 tot 30 seconden Alleen gps terwijl de ontvanger met centimeterprecisie op Fixed blijft (v2.2.2)
 
 De twee extra regels zijn grijs tot de beveiliging zelf aan staat — een optie is nooit in te schakelen zonder de
 schakelaar die ze nodig heeft, en een tik op een grijze optie noemt die schakelaar. Het venster laat live zien wat de
@@ -191,11 +196,11 @@ en het is een ander probleem dan een slechte satellietfix — daarom is het een 
 - Hij gaat bewust **niet automatisch naar het laadstation**, omdat ook daarvoor de verbinding nodig is.
 - Optioneel: *ook pauzeren als de verbinding alleen zwak is*, niet pas als hij helemaal wegvalt.
 - **Per zone en per doorgang:** dode plekken van LoRa volgen het terrein, en op veel daarvan navigeert de maaier
-  prima op zijn camera — dus elke zone of doorgang kan worden ingesteld op **Normaal pauzeren**, **Alleen bij
-  volledige uitval** (een zwakke verbinding daar negeren) of **Hier nooit pauzeren**. Waar ze overlappen wint de
+  prima op zijn camera — dus elke zone of doorgang kan je globale instelling houden (geen overschrijving, de standaard) of
+  worden ingesteld op **Alleen bij volledige uitval (zwak negeren)** of **Hier nooit pauzeren**. Waar ze overlappen wint de
   strengste, en een instelling per zone kan alleen maar soepeler zijn dan je globale instelling.
 - **Bij het laadstation overslaan:** een laadstation in een garage of schuur is een permanente dode plek; je kunt de
-  bewaking opdragen de maaier binnen een ingestelde afstand ervan met rust te laten, zodat hij niet steeds strandt op de
+  bewaking opdragen de maaier binnen een ingestelde afstand ervan met rust te laten (tot 15 m), zodat hij niet steeds strandt op de
   ene plek waar hij juist weg moet kunnen rijden.
 
 Beide stel je in via 📡 **Verbindingskaart ⚙️** op de kaart — zie
@@ -205,7 +210,7 @@ Gebruik hem samen met de nauwkeurigheidsbewaking, alleen, of geen van beide — 
 elkaar nooit in de weg over wanneer er hervat wordt. Elke pauze en hervatting wordt gelogd met de locatie en
 de verbindingswaarden.
 
-## Lage accu (#31) → terug naar het laadstation
+## Accu bijna leeg (#31) → terug naar het laadstation
 
 Een lage-accufout stuurt de maaier naar het laadstation om **op te laden en daarna automatisch te hervatten**, in plaats van hem
 ergens in de tuin te laten stranden.
@@ -215,7 +220,7 @@ ergens in de tuin te laten stranden.
 ## 🏠 De eigen „terug naar het laadstation bij een fout” van de maaier
 
 Je maaier heeft zijn **eigen** instelling die hem naar huis stuurt zodra hij op welke fout dan ook stuit. Het is dezelfde
-instelling als in de officiële Lymow-app, en de Toolkit toont en zet hem nu ook (**Instellingen → Veiligheid**),
+instelling als in de officiële Lymow-app, en de Toolkit toont en zet hem nu ook (**Instellingen → Waarschuwingen & fouten**),
 zodat de twee nooit van elkaar kunnen afwijken.
 
 **Hij overrulet het automatisch hervatten, en hij wint altijd.** De maaier handelt binnen seconden na een fout, terwijl
@@ -236,7 +241,7 @@ Hoe dan ook legt de Toolkit de overdracht vast in het gebeurtenislogboek.
 **Of hij de maaier daarna weer naar buiten stuurt, is jouw beslissing, niet die van de Toolkit.** Vanaf v1.46.2 wordt een
 onafgemaakte maaibeurt na het opladen alleen hervat als **Opladen & hervatten** is ingeschakeld
 (**Instellingen → Opladen & hervatten**, opgeslagen op de maaier) — hij vertrekt bij **jouw** niveau van „Hervatten na
-opladen tot”, en vanaf v2.7.4 alleen tussen de Starttijd en de Eindtijd van de maaier, net als de maaier zelf.
+opladen tot”, en met **Niet storen** aan alleen tussen de Starttijd en de Eindtijd van de maaier, net als de maaier zelf.
 Staat die instelling uit, dan blijft de maaibeurt geparkeerd totdat je hem zelf hervat.
 
 **Naar het laadstation sturen is een opdracht.** Als je de maaier met de knop Laadstation naar huis stuurt, blijft hij thuis, ook
@@ -246,15 +251,15 @@ weer naar buiten. Als een andere Toolkit of app hetzelfde Lymow-account blijft g
 totdat dat stopt (een banner meldt dat). Vóór v1.46.2 kon de Toolkit hem na het opladen uit zichzelf weer naar buiten sturen — ook
 als je hem bewust naar het laadstation had gestuurd, om hem uit de regen te halen.
 
-## 📡 Zwak RTK-signaal (#15)
+## 📡 Zwak RTK-signaal (E#15)
 
 Een zwak RTK-signaal is een **toestand, geen eenmalige gebeurtenis**. De storing wissen terwijl het signaal nog
 zwak is, roept hem gewoon opnieuw op, dus vanaf v1.46.2 **wacht het herstel tot de fix terug is en terug blijft**
 voordat het wist. Pogingen die tijdens het wachten worden vastgehouden **tellen niet mee voor je pogingenlimiet**, dus een
 maaier die onder een boom een paar minuten zijn fix kwijtraakt, wordt niet na drie pogingen afgeschreven.
 
-De schakelaar en het aantal pogingen hiervoor staan bij de andere RTK-bedieningen, onder **Nauwkeurigheidskaart** op de Kaart — niet
-in de lijst Waarschuwingen & fouten.
+Sinds v1.55.0 zijn de schakelaar en het aantal pogingen hiervoor een gewone rij, **Zwak RTK-signaal (E#15)**, onder **RTK &
+positiebepaling** in **Instellingen → Waarschuwingen & fouten**.
 
 ## 🚫 Maaibeurten annuleren die de Toolkit niet heeft gestart *(v2.8.1)*
 
@@ -296,12 +301,12 @@ de Toolkit om 3 uur 's nachts?” is een vraag die je de volgende ochtend echt k
 
 | Bewaking | Aanbevolen |
 |---|---|
-| Bumperblokkade (E44) automatisch wissen | **Aan** — het is bijna altijd een vals alarm |
+| Rij **Bumper geblokkeerd (E#44)** | **Aan** (de standaard) — het is bijna altijd een vals alarm |
 | Fout-herstarts | Alles wordt nu standaard opnieuw gestart — zet de fouten **uit** die je liever zelf bekijkt, en houd de globale **Pogingen** bescheiden (een handvol, geen tientallen) |
-| Mesweerstand | **Aan** |
+| Mesweerstand (**Maaier stoppen als er tijdens het maaien een storing optreedt** / **…als hij weerstand voelt**) | **Aan** |
 | RTK-nauwkeurigheidsbewaking | **Aan**, globaal soepel, streng in zones bij wegen of steile randen |
 | RTK-verbindingsbewaking | **Aan** als je maaier ooit midden in een maaibeurt offline is gegaan — en zonder daarna de specifieke dode plekken uit die je op de Verbindingskaart hebt bevestigd |
-| Lage accu → laadstation | **Aan** |
+| Rij **Accu bijna leeg (E#31)** — terug naar het laadstation | **Aan** |
 | Maaidek omhoog om los te komen | **Aan** als je hoog of oneffen terrein maait — 2 pogingen, 90 s terug |
 
 Begin voorzichtig en kijk na een week in het **Gebeurtenislogboek**. Als een bewaking voortdurend

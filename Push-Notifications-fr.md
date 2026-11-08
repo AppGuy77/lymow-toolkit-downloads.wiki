@@ -1,8 +1,8 @@
-🌐 [🇬🇧 English](Push-Notifications) · [🇳🇱 Nederlands](Push-Notifications-nl) · [🇩🇪 Deutsch](Push-Notifications-de) · **🇫🇷 Français** · [🇪🇸 Español](Push-Notifications-es) · [🇩🇰 Dansk](Push-Notifications-da) · [🇫🇮 Suomi](Push-Notifications-fi) · [🇸🇪 Svenska](Push-Notifications-sv) · [🇨🇿 Čeština](Push-Notifications-cs) · [🇸🇰 Slovenčina](Push-Notifications-sk) · [🇭🇺 Magyar](Push-Notifications-hu) · [🇪🇪 Eesti](Push-Notifications-et) · [🇱🇻 Latviešu](Push-Notifications-lv) · [🇱🇹 Lietuvių](Push-Notifications-lt) · [🇮🇹 Italiano](Push-Notifications-it) · [🇵🇹 Português](Push-Notifications-pt)
+🌐 [🇬🇧 English](Push-Notifications) · [🇳🇱 Nederlands](Push-Notifications-nl) · [🇩🇪 Deutsch](Push-Notifications-de) · **🇫🇷 Français** · [🇪🇸 Español](Push-Notifications-es) · [🇩🇰 Dansk](Push-Notifications-da) · [🇫🇮 Suomi](Push-Notifications-fi) · [🇸🇪 Svenska](Push-Notifications-sv) · [🇨🇿 Čeština](Push-Notifications-cs) · [🇸🇰 Slovenčina](Push-Notifications-sk) · [🇭🇺 Magyar](Push-Notifications-hu) · [🇪🇪 Eesti](Push-Notifications-et) · [🇱🇻 Latviešu](Push-Notifications-lv) · [🇱🇹 Lietuvių](Push-Notifications-lt) · [🇮🇹 Italiano](Push-Notifications-it) · [🇵🇹 Português](Push-Notifications-pt) · [🇨🇳 简体中文](Push-Notifications-zh) · [🇵🇱 Polski](Push-Notifications-pl) · [🇭🇷 Hrvatski](Push-Notifications-hr) · [🇸🇮 Slovenščina](Push-Notifications-sl) · [🇳🇴 Norsk bokmål](Push-Notifications-nb) · [🇲🇾 Bahasa Melayu](Push-Notifications-ms) · [🇮🇳 தமிழ்](Push-Notifications-ta)
 
 # Notifications push 🔔
 
-Des notifications sur l'écran de verrouillage de votre téléphone — **Tâche démarrée**, **Pelouse avant terminée**, **À la station, en charge**,
+Des notifications sur l'écran de verrouillage de votre téléphone — **Tonte démarrée**, **Zone terminée : Pelouse avant**, **Retour à la station pour charger — tâche restante**,
 **Erreur : …** — **sans application à installer et sans Home Assistant**. Elles passent par le navigateur de votre
 téléphone lui-même, ce qui est gratuit. *(v2.7.0)*
 
@@ -15,15 +15,15 @@ compte chez personne et aucun service tiers de notre part entre les deux.
 Ouvrez **Réglages → Accès téléphone et notifications** *sur le téléphone* et faites défiler jusqu'à **Notifications push**. La page vérifie quatre choses et affiche un ✅ ou
 un ❌ avec ce qu'il faut faire pour chacune :
 
-1. **Une adresse sécurisée (https).** Les navigateurs n'autorisent le push que sur une page https, ouvrez donc le Toolkit depuis
+1. **Adresse sécurisée (https).** Les navigateurs n'autorisent le push que sur une page https, ouvrez donc le Toolkit depuis
    son **lien à distance** (l'adresse `mower-xxxx.lymowtk.cc` — voir **[Accès à distance et votre téléphone](Remote-Access-and-Phone-fr)**),
    pas l'adresse locale `http://192.168…`. Un VPN n'y change rien : vous arrivez quand même en http.
-2. **Installé sur l'écran d'accueil.** Les téléphones doivent lancer le Toolkit depuis son icône.
+2. **Ouvert depuis l'icône de l'écran d'accueil.** Les téléphones doivent lancer le Toolkit depuis son icône.
    - **Android :** touchez **Installer sur ce téléphone** — un seul geste, le téléphone propose l'installation.
    - **iPhone :** Apple n'a pas de bouton d'installation. Touchez **Montrez-moi comment ajouter l'icône** pour les deux gestes
      (Partager ⬆️ → **Sur l'écran d'accueil**), puis ouvrez le Toolkit depuis la nouvelle icône. L'interrupteur
      se déverrouille tout seul.
-3. **Un navigateur qui prend en charge le push.** L'iPhone a besoin d'iOS 16.4 ou plus récent.
+3. **Ce navigateur prend en charge le push.** L'iPhone a besoin d'iOS 16.4 ou plus récent.
 4. **Pas à l'intérieur de Home Assistant.** Depuis le module complémentaire, ouvrez plutôt le lien à distance.
 
 La page ne montre que ce qui convient à l'appareil que vous utilisez : un téléphone voit sa propre carte d'activation et la
@@ -56,7 +56,7 @@ aussi ici, sur le canal activé, avec le nom de la tondeuse en titre et dans les
 qu'**une seule** notification : quand Lymow envoie un message à propos de quelque chose, le propre message du Toolkit pour le même
 événement n'est pas envoyé en plus. Il n'y a pas d'interrupteur séparé — les notifications sont activées ou désactivées.
 
-Pour cela, le Toolkit maintient le **Niveau de notification Lymow** de votre tondeuse sur **Tout** (Réglages → Accès téléphone et
+Pour cela, le Toolkit maintient le **Niveau de notification** de votre tondeuse sur **Tout** (Réglages → Accès téléphone et
 notifications → **Notifications propres à Lymow**). C'est le même réglage que dans l'application officielle, donc les deux affichent toujours
 la même valeur, et il est verrouillé sur cette valeur parce que le Toolkit utilise aussi ces messages pour se réveiller et agir (voir
 **[Données avancées](Advanced-Data-Tab-fr)** → Trafic cloud). Ce qui arrive sur votre téléphone se choisit toujours dans **Quelles
@@ -81,7 +81,7 @@ notifications**.
 ## Dépannage
 
 - **Le bouton reste gris.** Lisez la ligne ❌ au-dessus : elle nomme la seule chose à corriger.
-- **« Les notifications sont bloquées pour ce site ».** Vous avez répondu Ne pas autoriser une fois. Autorisez-les dans les
+- **« Les notifications sont bloquées pour ce site dans les réglages du navigateur — autorisez-les, puis réessayez ».** Vous avez répondu Ne pas autoriser une fois. Autorisez-les dans les
   réglages du navigateur du téléphone pour l'adresse du Toolkit, puis revenez.
 - **Un téléphone ne reçoit plus de messages.** Regardez sa ligne : un message qui n'a pas pu être remis y indique
   la raison. Si le service push a refusé l'abonnement du téléphone (Apple indique

@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Overview-Tab) · [🇳🇱 Nederlands](Overview-Tab-nl) · [🇩🇪 Deutsch](Overview-Tab-de) · [🇫🇷 Français](Overview-Tab-fr) · [🇪🇸 Español](Overview-Tab-es) · [🇩🇰 Dansk](Overview-Tab-da) · [🇫🇮 Suomi](Overview-Tab-fi) · [🇸🇪 Svenska](Overview-Tab-sv) · [🇨🇿 Čeština](Overview-Tab-cs) · [🇸🇰 Slovenčina](Overview-Tab-sk) · [🇭🇺 Magyar](Overview-Tab-hu) · [🇪🇪 Eesti](Overview-Tab-et) · [🇱🇻 Latviešu](Overview-Tab-lv) · [🇱🇹 Lietuvių](Overview-Tab-lt) · [🇮🇹 Italiano](Overview-Tab-it) · **🇵🇹 Português**
+🌐 [🇬🇧 English](Overview-Tab) · [🇳🇱 Nederlands](Overview-Tab-nl) · [🇩🇪 Deutsch](Overview-Tab-de) · [🇫🇷 Français](Overview-Tab-fr) · [🇪🇸 Español](Overview-Tab-es) · [🇩🇰 Dansk](Overview-Tab-da) · [🇫🇮 Suomi](Overview-Tab-fi) · [🇸🇪 Svenska](Overview-Tab-sv) · [🇨🇿 Čeština](Overview-Tab-cs) · [🇸🇰 Slovenčina](Overview-Tab-sk) · [🇭🇺 Magyar](Overview-Tab-hu) · [🇪🇪 Eesti](Overview-Tab-et) · [🇱🇻 Latviešu](Overview-Tab-lv) · [🇱🇹 Lietuvių](Overview-Tab-lt) · [🇮🇹 Italiano](Overview-Tab-it) · **🇵🇹 Português** · [🇨🇳 简体中文](Overview-Tab-zh) · [🇵🇱 Polski](Overview-Tab-pl) · [🇭🇷 Hrvatski](Overview-Tab-hr) · [🇸🇮 Slovenščina](Overview-Tab-sl) · [🇳🇴 Norsk bokmål](Overview-Tab-nb) · [🇲🇾 Bahasa Melayu](Overview-Tab-ms) · [🇮🇳 தமிழ்](Overview-Tab-ta)
 
 # 📊 Separador Visão geral
 
@@ -24,7 +24,7 @@ da página volta a bloqueá-la.
 - Arraste o **limite entre duas colunas** para definir as larguras delas, e o **limite inferior** de uma secção para definir
   a sua altura (faça duplo clique nesse limite para anular).
 - **Os itens da barra de estado** *(v2.9.2)*: enquanto a disposição está desbloqueada, a barra de estado do mapa mostra cada
-  item como uma etiqueta — toque numa para a mostrar (✓) ou ocultar (+): RTK, Bateria, WiFi, 4G, Estado, Progresso do corte,
+  item como uma etiqueta — toque numa para a mostrar (✓) ou ocultar (+): GPS / RTK, Bateria, WiFi, 4G, Estado, Progresso do corte,
   Posição, Último corte concluído. O Comando mantém a sua própria escolha para as vistas de câmara; um telemóvel e um
   computador mantêm cada um a sua.
 - A disposição é guardada no Toolkit, por isso todos os navegadores mostram a mesma página. Um telemóvel mostra uma só coluna,
@@ -39,10 +39,10 @@ endereço desta rede — para que a página comece logo no topo.
 
 Uma barra compacta no topo, que também aparece sobre a câmara em ecrã inteiro e sobre o mapa:
 
-- **Pino de precisão RTK** — verde = Fixo (precisão centimétrica), laranja = Flutuante (aproximada), vermelho = sem posição — com o valor em direto, p. ex. ±0,02 m. A cor é o veredicto do Toolkit a partir de duas leituras, o indicador de posicionamento do corta-relva e o estado recente do próprio recetor RTK; quando discordam, o texto ao passar o rato pelo pino diz qual decidiu.
+- **Marcador de precisão RTK** — verde = Fixo (precisão centimétrica), laranja = Flutuante (aproximada), vermelho = sem posição — com o valor em direto, p. ex. ±0,02 m. A cor é o veredicto do Toolkit a partir de duas leituras, o indicador de posicionamento do robô e o estado recente do próprio recetor RTK; quando discordam, o texto ao passar o rato pelo pino diz qual decidiu.
 - **Bateria** — indicador e percentagem.
 - **Estado** por palavras — A cortar, Em pausa, A regressar à estação, A carregar, Erro, e por aí adiante.
-- Ícones de **Wi-Fi** e **4G** — qual a ligação que o robô está realmente a usar.
+- Ícones de **WiFi** e **4G** — qual a ligação que o robô está realmente a usar.
 
 - **% de progresso** do corte atual.
 - **📡 débito da ligação** — bits por segundo em direto na ligação de rádio RTK.
@@ -84,7 +84,7 @@ As suas zonas RTK reais, desenhadas sobre imagens de satélite ou de mapa de rua
 - **Satélite** e **Mapa de ruas** alternam de forma independente. Desligue **os dois** para esconder
   totalmente o fundo e mostrar apenas as suas zonas — completamente offline e muito mais limpo numa
   ligação lenta. A mesma escolha aplica-se ao minimapa nas vistas de câmara.
-- **🔓 Bloquear / alinhar imagens** — as fotografias de satélite costumam estar desviadas cerca de um metro. Desbloqueie,
+- **🔓 Desbloquear imagens** / **🔒 Bloquear imagens** — as fotografias de satélite costumam estar desviadas cerca de um metro. Desbloqueie,
   **arraste a fotografia** até ficar alinhada com as suas zonas reais e volte a bloqueá-la. **As suas zonas
   nunca se movem — só a imagem de fundo**. O alinhamento é **uma única definição por local e
   fornecedor de imagens**: todos os robôs desse jardim, todos os navegadores, os minimapas da câmara e a ligação do telemóvel usam
@@ -95,7 +95,7 @@ As suas zonas RTK reais, desenhadas sobre imagens de satélite ou de mapa de rua
 - O robô, a estação e a estação base RTK são desenhados ao **tamanho real** (o robô tem 22 polegadas
   de largura) e mantêm as proporções corretas à medida que amplia. O robô desliza suavemente entre
   atualizações de GPS em vez de saltar.
-- **📷 Ícone da câmara** (canto superior direito) abre a vista em direto sem sair do mapa. A câmara já não é apenas para visualização: **Retomar / Pausa**, **Estação** (que passa a **⚠ Limpar falha** quando há um erro) e **Cancelar tarefa** ficam mesmo sobre a imagem, para que possa agir sobre o que vê — limpar um erro, enviar para a estação, cancelar — sem fechar a câmara. Um aviso indica-lhe se o robô parou devido a um erro. Um interruptor **Manter a câmara ligada** (na janela emergente e no seu ecrã inteiro) mantém a vista em direto a funcionar quando clica noutra janela ou a minimiza, em vez de parar para poupar dados — afeta apenas esta câmara, nunca o controlo remoto, e em 4G continua a usar dados móveis enquanto a janela está oculta.
+- **📷 Ícone da câmara** (canto superior direito) abre a vista em direto sem sair do mapa. A câmara já não é apenas para visualização: **Iniciar corte / Pausa / Retomar**, **Estação** (que passa a **⚠ Limpar falha** quando há um erro) e **Cancelar tarefa** ficam mesmo sobre a imagem, para que possa agir sobre o que vê — limpar um erro, enviar para a estação, cancelar — sem fechar a câmara. Um aviso indica-lhe se o robô parou devido a um erro. Um interruptor **Manter a câmara ligada** (na janela emergente e no seu ecrã inteiro) mantém a vista em direto a funcionar quando clica noutra janela ou a minimiza, em vez de parar para poupar dados — afeta apenas esta câmara, nunca o controlo remoto, e em 4G continua a usar dados móveis enquanto a janela está oculta.
 - **🎯 Centrar no robô** (mesmo por baixo do ícone da câmara) salta com o mapa para o robô e amplia
   sobre ele — para quando se deslocou para ver toda a propriedade, ou está ampliado numa zona e não
   encontra a máquina. No modo frota, com vários robôs no mesmo mapa, abre um seletor para escolher em que robô centrar; um robô que ainda não comunicou uma posição em direto aparece, mas a cinzento. Só move o mapa: o robô não é tocado, e as suas sobreposições e o alinhamento das
@@ -130,7 +130,7 @@ Uma fila de interruptores controla o que é pintado por cima. Cada um lembra-se 
 | **Cortado** | A área realmente cortada, tal como o próprio robô a comunica — incluindo os pedaços por cortar |
 | **🛰 Calor de precisão** | Quão boa é a posição de GPS/RTK em toda a sua propriedade |
 | **📡 Calor da ligação** | Quão saudável é a ligação de rádio entre a estação base RTK ↔ robô em cada ponto |
-| **🌱 Frescura** | Cada zona colorida consoante há quanto tempo foi totalmente cortada pela última vez |
+| **Frescura** | Cada zona colorida consoante há quanto tempo foi totalmente cortada pela última vez |
 | **📍 Marcação no erro** | Coloca um marcador onde um robô encontrou um código de falha que você escolheu — em toda a frota |
 
 **Calor de precisão** e **Calor da ligação** têm a sua própria página:
@@ -185,7 +185,7 @@ qualquer dos casos.
 
 O interruptor **📍 Marcação no erro** coloca um **marcador colorido e tocável no mapa no ponto exato onde um robô encontrou uma falha** — assim pode dirigir-se diretamente ao ponto problemático do seu relvado em vez de adivinhar onde ocorreu um erro.
 
-- Abra o seu **⚙️** e escolha os **códigos de erro ou de aviso** que lhe interessam (por exemplo *E44 — Para-choques encravado*). A lista é o mesmo catálogo de falhas que o robô comunica, por isso nunca se desvia. Prima **＋** para adicionar um código, **✕** para remover um e, depois, **Guardar**.
+- Abra o seu **⚙️** e escolha os **códigos de erro ou de aviso** que lhe interessam (por exemplo *E#44 — Para-choques encravado*). A lista é o mesmo catálogo de falhas que o robô comunica, por isso nunca se desvia. Prima **＋** para adicionar um código, **✕** para remover um e, depois, **Guardar**.
 - Os códigos e a cor do marcador são **globais — aplicam-se a cada robô**. Isto é o Modo frota: as falhas de cada robô aparecem **em direto** no único mapa partilhado, e cada marcador está **identificado com o robô** que a originou (passe o cursor sobre um marcador, ou toque-lhe, para ver qual é), de modo que marcadores sobrepostos nunca são ambíguos.
 - Cada falha é marcada **onde o robô estava** quando aconteceu — a mesma posição do seu ícone no mapa *(v2.9)*. Quando
   esse momento não trazia posição, o marcador usa a **última posição conhecida** do robô e é assinalado como **aproximado**
@@ -220,7 +220,7 @@ Toque nas zonas no mapa para as selecionar.
   **robô** a tiver ativada, que é a mesma regra que a aplicação oficial usa. Se o robô realmente não
   conseguir chegar a algum sítio, é *ele* que comunica «Zona inacessível» — essa decisão pertence ao
   firmware da Lymow, não ao Toolkit.
-- **Mudar o nome de uma zona — sem Bluetooth.** Selecione uma zona e prima **Mudar o nome…**. O novo
+- **Mudar o nome de uma zona — sem Bluetooth.** Selecione uma zona e prima **Mudar o nome da zona**. O novo
   nome vai para o robô através da nuvem (o mesmo canal que a aplicação oficial usa), e o Toolkit **lê o
   mapa de volta** para confirmar que foi aplicado antes de dar como concluído. Prático para dar nome a
   uma zona acabada de unir. A mudança de nome aparece também na aplicação oficial.
@@ -231,12 +231,12 @@ Mais: **[Mapas, zonas e cópias de segurança](Maps-Zones-and-Backups-pt)**.
 
 Três botões grandes fixados na parte inferior do ecrã, para que fiquem no sítio enquanto desloca a página:
 
-- **Cortar / Pausa / Retomar** — um único botão que segue o estado do robô. Se um corte se
+- **Iniciar corte / Pausa / Retomar** — um único botão que segue o estado do robô. Se um corte se
   **interrompeu a meio** — voltou para carregar, ou o seu próprio regresso por erro o levou para casa —
   aparece **Retomar**, e não Iniciar corte, porque a tarefa não está terminada. (Iniciar corte aí
   começaria um corte totalmente novo e deitaria fora o resto do corte.) Enquanto o robô está a
   **conduzir para a estação**, a única opção é **Pausa**.
-- **🏠 Estação** — manda-o para casa, oferecendo *recarregar e retomar* ou *acoplar e cancelar*. Passa
+- **🏠 Estação** — manda-o para casa, oferecendo *Estação — recarregar e retomar* ou *Estação e cancelar — regressar e abandonar*. Passa
   automaticamente a **⚠ Limpar falha** quando o robô tem um erro, para que o possa limpar a partir do
   mesmo sítio.
 - **Cancelar tarefa** — para o corte onde está, sem acoplar. Mantém-se disponível para um corte por
@@ -306,7 +306,7 @@ passagem à sua **própria altura de corte**, para baixar a relva gradualmente e
 - Arraste **Número de passagens** (1–9) — aparecem essas barras de altura de corte, uma por passagem.
 - Opcionalmente, marque **Cortar cada passagem com um ângulo diferente** para um acabamento cruzado
   mais limpo.
-- **Perímetro (bordadura)** controla quando a bordadura é cortada: **Todas as passagens** (predefinição),
+- **Perímetro (bordadura)** controla quando a bordadura é cortada: **Todas as passagens (recomendado)** (predefinição),
   **Apenas na primeira passagem** ou **Apenas na última passagem**.
 - Cada passagem pode também ter o seu próprio **espaçamento das passagens**, **velocidade de corte**,
   **velocidade das lâminas** e **padrão** — não apenas a altura. Cada passagem é configurada no robô e

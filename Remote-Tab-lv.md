@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Remote-Tab) · [🇳🇱 Nederlands](Remote-Tab-nl) · [🇩🇪 Deutsch](Remote-Tab-de) · [🇫🇷 Français](Remote-Tab-fr) · [🇪🇸 Español](Remote-Tab-es) · [🇩🇰 Dansk](Remote-Tab-da) · [🇫🇮 Suomi](Remote-Tab-fi) · [🇸🇪 Svenska](Remote-Tab-sv) · [🇨🇿 Čeština](Remote-Tab-cs) · [🇸🇰 Slovenčina](Remote-Tab-sk) · [🇭🇺 Magyar](Remote-Tab-hu) · [🇪🇪 Eesti](Remote-Tab-et) · **🇱🇻 Latviešu** · [🇱🇹 Lietuvių](Remote-Tab-lt) · [🇮🇹 Italiano](Remote-Tab-it) · [🇵🇹 Português](Remote-Tab-pt)
+🌐 [🇬🇧 English](Remote-Tab) · [🇳🇱 Nederlands](Remote-Tab-nl) · [🇩🇪 Deutsch](Remote-Tab-de) · [🇫🇷 Français](Remote-Tab-fr) · [🇪🇸 Español](Remote-Tab-es) · [🇩🇰 Dansk](Remote-Tab-da) · [🇫🇮 Suomi](Remote-Tab-fi) · [🇸🇪 Svenska](Remote-Tab-sv) · [🇨🇿 Čeština](Remote-Tab-cs) · [🇸🇰 Slovenčina](Remote-Tab-sk) · [🇭🇺 Magyar](Remote-Tab-hu) · [🇪🇪 Eesti](Remote-Tab-et) · **🇱🇻 Latviešu** · [🇱🇹 Lietuvių](Remote-Tab-lt) · [🇮🇹 Italiano](Remote-Tab-it) · [🇵🇹 Português](Remote-Tab-pt) · [🇨🇳 简体中文](Remote-Tab-zh) · [🇵🇱 Polski](Remote-Tab-pl) · [🇭🇷 Hrvatski](Remote-Tab-hr) · [🇸🇮 Slovenščina](Remote-Tab-sl) · [🇳🇴 Norsk bokmål](Remote-Tab-nb) · [🇲🇾 Bahasa Melayu](Remote-Tab-ms) · [🇮🇳 தமிழ்](Remote-Tab-ta)
 
 # 📷 Cilne “Tālvadība”
 
@@ -50,7 +50,7 @@ pogas vada asmeņu ātrumu, mehānisma augstumu, braukšanas ātrumu, apturēša
 ieslēdz un izslēdz kameru un vadīklas. **Iestatīt kontrolieri** (Tālvadība → Tālvadības opcijas) soli pa solim izved jūs tam
 cauri vienu reizi katram ierīces veidam — atrodiet to, izvēlieties augšup / lejup / pa kreisi / pa labi, piešķiriet pogas —, un
 ✓ parādās, kad ierīces veids ir iestatīts. Analogā svira ir proporcionāla; **D-pad** brauc ar «Bulttaustiņu jutību». Uz ekrāna
-uzvednēm (piemēram, «Ieslēgt asmeņus?») var atbildēt no kontroliera. Tas brauc tikai tad, kad ir tiešraides kameras attēls,
+uzvednēm (piemēram, «Ieslēgt pļāvēja asmeņus?») var atbildēt no kontroliera. Tas brauc tikai tad, kad ir tiešraides kameras attēls,
 tāpat kā kursorsvira. Lielākā daļa Xbox, PlayStation un MFi kontrolieru darbojas bez iestatīšanas.
 
 **Kurš kontrolieris** *(v2.12.2)*. Dažas Bluetooth austiņas pārlūkprogrammā tiek parādītas kā spēļu kontrolieris. Kontrolieris, uz kura sadaļā **Iestatīt kontrolieri** nospiežat pogu, ir tas, ko lasa tālvadība, un tas tiek atcerēts šāda veida ierīcei; cilnē Tālvadība turiet kursoru virs **Savienots** vai **Nav**, lai redzētu, kuru kontrolieri Toolkit klausās. Ja atcerētais kontrolieris ir izslēgts, tālvadība rāda Nav arī tad, kad austiņas ir ieslēgtas.
@@ -77,9 +77,9 @@ tālvadībā.** Ja lapa, kas to ieslēdza, tiek aizvērta (nevis tikai paslēpta
 *(v2.10.4)*. Asmeņi turpina griezties tikai tik ilgi, kamēr pienāk tiešraides attēls — bloķēts tālrunis attēlu nerāda, tāpēc
 tad asmeņi apstājas. Izmantojot 4G, kamera visu laiku tērē mobilos datus.
 
-**Tālrunī pieskarieties attēlam, lai sāktu kameru** *(v2.7.1)*. Tā vietā, lai ritinātu līdz pogai, pieskarieties kameras laukumam — tajā ir rakstīts **Pieskarieties, lai sāktu kameru** — un tā pati sākas un pāriet pilnekrānā ainavas režīmā. Kursorsvira vienmēr atrodas virs visa pārējā. Pozīcijas **minikarte ir pielāgota jūsu ekrāna izmēram**, aizveras ar pieskārienu un atkal atveras no **kartes** pogas stūrī, tāpēc tā nekad neaizsedz kursorsviru vai asmeņu pogas.
+**Tālrunī pieskarieties attēlam, lai sāktu kameru** *(v2.7.1)*. Tā vietā, lai ritinātu līdz pogai, pieskarieties kameras laukumam — tajā ir rakstīts **pieskarieties, lai ieslēgtu kameru** — un tā pati sākas un pāriet pilnekrānā ainavas režīmā. Kursorsvira vienmēr atrodas virs visa pārējā. Pozīcijas **minikarte ir pielāgota jūsu ekrāna izmēram**, aizveras ar pieskārienu un atkal atveras no **kartes** pogas stūrī, tāpēc tā nekad neaizsedz kursorsviru vai asmeņu pogas.
 
-**Braukšanas ātrums** ir regulējams turpat cilnē “Tālvadība”.
+**Maks. braukšanas ātrums** ir regulējams turpat cilnē “Tālvadība”.
 
 > **Piezīme par “moving speed” (braukšanas ātrumu):** pļāvēja *pļaušanas* ātrums tiek iestatīts pļaušanas sākumā, nevis
 > tiešsaistē. Nav mākoņa komandas, kas mainītu, cik ātri tas brauc pļaušanas laikā — tas ir
@@ -94,7 +94,7 @@ tad asmeņi apstājas. Izmantojot 4G, kamera visu laiku tērē mobilos datus.
   kursorsvira nekad nevar vadīt vienu pļāvēju, rādot cita pļāvēja attēlu.
 - **Lapa, kas pazūd braukšanas laikā** (cilne aizvērta, tālrunis bloķēts, tīkls zudis), nevar nosūtīt savu
   apturēšanas komandu, tāpēc to nosūta Toolkit: pļāvējs tiek apturēts sekundes laikā, un notikumu žurnālā ir rakstīts
-  **Tālvadība: pļāvējs tika apturēts — lapa, kas to vadīja, apklusa**.
+  **🛑 Tālvadība: pļāvējs tika apturēts** (… lapa, kas to vadīja, braukšanas laikā apklusa).
 - **Pļāvējs, ko Toolkit atstājis tālvadībā** — asmeņi izslēgti, neviens to nevada un nevēro tā
   kameru —, pēc aptuveni minūtes tiek izvests no tās; notiekoša pļaušana tiek pauzēta, nekad netiek atcelta. Tālvadība,
   kas sākta no oficiālās lietotnes, netiek aiztikta nekad. Ja ir ieslēgts **Turēt kameru ieslēgtu** *(v2.8.4)*, sesiju
@@ -122,7 +122,7 @@ Kamera straumē neatkarīgi no tā, vai pļāvējs ir jūsu mājas **Wi-Fi** tī
   tas pieslēdzies, tā adresi un to, vai tā atbild.
 - Statuss **vienmēr pasaka, kurā no tiem esat**, tāpēc jūs zināt, kad tērējat
   mobilos datus. Tālrunī tas ir īss — **🛜** Wi-Fi tīklam, **4G** mobilajam tīklam — nevis gara rinda, kas agrāk aizskrēja pāri ekrāna malai *(v2.7.1)*.
-- **Ārpus mājām vai tad, kad tiešais savienojums neizveidojas, attēls nāk “caur Toolkit”** (v2.1.8): Toolkit
+- **Ārpus mājām vai tad, kad tiešais savienojums neizveidojas, attēls nāk “WiFi caur Toolkit”** (v2.1.8): Toolkit
   paņem pļāvēja kameras attēlu jūsu mājas tīklā un pārraida to jums pa savu pieteikto savienojumu — caur
   attālo saiti, Home Assistant un Nabu Casa. Kad relejs attēlu parādīt nevar, statuss precīzi pasaka, kāpēc.
 - **Vienkāršā `http://` lapā** — Home Assistant jūsu tīklā vai `http://<address>:8787` — *(v2.9)* Windows
@@ -133,7 +133,7 @@ Kamera straumē neatkarīgi no tā, vai pļāvējs ir jūsu mājas **Wi-Fi** tī
   ātrs, tad pārslēdzas uz pļāvēja paša **tiešo Wi-Fi savienojumu**, tiklīdz tas izveidojas — ar to pašu aizkavi, nekad
   caur mākoni. Ja tiešais savienojums nevar izveidoties, attēls paliek tāds pats, **Notikumu žurnāls** pasaka, kāpēc, un
   šajā pārlūkā tas netiek mēģināts atkārtoti 30 minūtes.
-- Vadīkla **Kameras savienojums** (**Auto / Wi-Fi / 4G**) ļauj to piespiest. Atstājiet to **Auto**
+- Vadīkla **Kameras savienojums** (**Auto / WiFi / 4G**) ļauj to piespiest. Atstājiet to **Auto**
   vai izvēlieties **4G**, ja jūsu pļāvējs vienmēr darbojas tikai mobilajā tīklā. Tā ir abos kameras skatos,
   pilnekrānā un pie katras režģa kameras — viens iestatījums katram pļāvējam, saglabāts serverī, tāpēc tas ir
   vienāds katrā ierīcē, no kuras piesakāties, un vienmēr atgriežas pie jūsu pēdējās izvēles. Pļāvējs, ko nekad
@@ -173,7 +173,7 @@ Kamera straumē neatkarīgi no tā, vai pļāvējs ir jūsu mājas **Wi-Fi** tī
   nost no stacijas.
 - 4G palaišana tiek novērota: ja video nepienāk, tas automātiski atkārto mēģinājumu **vienu reizi** un pēc tam
   skaidri pasaka, ka nevarēja sākt, nevis riņķojot mūžīgi.
-- Plūsma, kas pārtrūkst straumēšanas vidū, saka **“connection lost”**, nevis izskatoties, ka tā vēl
+- Plūsma, kas pārtrūkst straumēšanas vidū, saka **“Savienojums zudis · gaida…”**, nevis izskatoties, ka tā vēl
   sākas.
 
 Vairāk **[Problēmu novēršana](Troubleshooting-lv)**.
@@ -217,7 +217,7 @@ Jaudīgs, Turbo — tāpēc Toolkit rāda nosaukumus, nevis izdomātas RPM vērt
 RPM, ar kādu asmens patiešām griežas, ir redzams
 **[Papildu dati](Advanced-Data-Tab-lv)** diagnostikā.)
 
-**Asmeņu ātrums ir četras pogas** — Eco, Standarta, Jaudīgs, Turbo. Izvēlieties vienu, pēc tam nospiediet **Lietot**.
+**Asmeņu ātrums ir četras pogas** — Eco, Standarta, Jaudīgs, Turbo. Izvēlieties vienu, pēc tam nospiediet **Lietot iestatījumus**.
 
 **Tas, ko redzat, ir tas, ko asmeņi dara.** Kamēr asmeņi griežas, izgaismotā poga ir ātrums, ar kādu
 tie patiešām darbojas, nevis tas, kuru izvēlējāties — nospiežot Turbo un nenospiežot «Lietot», netiek
@@ -229,15 +229,15 @@ darbojas manuāli, Toolkit **tos aptur**, nevis rāda jums nezināmu vērtību.
 Braukšana ar roku vairs nenozīmē attēla pamešanu. Šīs cilnes pilnekrāna skatā jums ir pieejami:
 
 - **Asmeņu ātruma pogas** — Eco, Std, Jaud., Turbo un **Izslēgts**. Sākot ar **v2.7.1** tās ir cieša rinda, **centrēta tieši zem statusa joslas**, tāpēc tās vairs neaizsedz kartes pogu stūrī. Ja asmeņi jau griežas, uzsitot ātrumu, tas mainās uzreiz. Ja tie ir izslēgti, uzsitot vienu, tas **tos iedarbina**, tāpēc tas vispirms jautā un joprojām prasa tiešraides kameru.
-- **Braukšanas ātrums** un **pļaušanas augstums** gar apakšu. Braukšanas ātrums stājas spēkā uzreiz (nekas netiek
+- **Braukt** (braukšanas ātrums) un **Mehānisms** (pļaušanas augstums) gar apakšu. Braukšanas ātrums stājas spēkā uzreiz (nekas netiek
   nosūtīts pļāvējam, kamēr jūs patiešām nestūrējat); pļaušanas augstums tiek nosūtīts, kad atlaižat slīdni.
-- **Uzdevumu pogas** — **Turpināt / Pauze**, **Uz staciju** un **Atcelt uzdevumu** — lai jūs varētu apturēt pļāvēju, nosūtīt to uz staciju vai turpināt tā darbu, neatstājot video. Ja pļāvējs ir apstājies kļūmes dēļ, baneris pasaka, kāpēc, un poga “Uz staciju” kļūst par **⚠ Notīrīt kļūmi**. Šīs pašas pogas ir arī Pārskata lapas uznirstošajā kamerā, kas vairs nav tikai skatīšanai.
+- **Uzdevumu pogas** — **Sākt pļaušanu / Pauze / Turpināt**, **Uz staciju** un **Atcelt uzdevumu** — lai jūs varētu apturēt pļāvēju, nosūtīt to uz staciju vai turpināt tā darbu, neatstājot video. Ja pļāvējs ir apstājies kļūmes dēļ, baneris pasaka, kāpēc, un poga “Uz staciju” kļūst par **⚠ Notīrīt kļūmi**. Šīs pašas pogas ir arī Pārskata lapas uznirstošajā kamerā, kas vairs nav tikai skatīšanai.
 
 **Tālvadība notīra kļūmi jūsu vietā.** Pļāvējs, kas apstājies kļūdas dēļ, nekustēsies, kad stumjat kursorsviru, kamēr kļūda nav notīrīta. Sākot ar **v1.53.0**, kameras atvēršana, lai brauktu ar pļāvēju manuāli, automātiski notīra kļūmi, kas to bija apturējusi, tāpēc tas kustas, tiklīdz sākat stūrēt — jūs saņemat ziņojumu, ka tas noticis.
 
 Sākot ar **v1.50.2** pļaušanas augstuma slīdnis **seko pļāvēja stāvoklim** — tas rāda pļaušanas, kanāla vai
 stacijas augstumu, ko pļāvējs patiešām izmanto, un tiek iestatīts pļāvējā, kad sākas tālvadības kamera.
-Neobligāts slēdzis **Atcerēties manus tālvadības iestatījumus** tā vietā izmanto augstumu, ko šeit pēdējoreiz lietojāt.
+Neobligāts slēdzis **Saglabāt manus iestatījumus** tā vietā izmanto augstumu, ko šeit pēdējoreiz lietojāt.
 Mehānisms nekad netiek pārvietots, kamēr pļaušana aktīvi notiek.
 
 **Izslēgts** aptur asmeņus un iziet no tālvadības — kamera turpina straumēt un
@@ -307,7 +307,7 @@ ierakstīšanu atsāk no turienes, kur tā bija *(v2.13.1)*.
 
 Pieejams arī oficiālajā lietotnē, tāpēc šie ir īsti pļāvēja iestatījumi:
 
-- **4G / mobilā tīkla rezerves savienojums** — ieslēdziet vai izslēdziet pļāvēja mobilā tīkla savienojumu.
+- **Tīkla prioritāte** — sadaļā **Iestatījumi → Savienojums** (4G ieslēgšanas/izslēgšanas slēdža nav): **Priekšroka WiFi** — pļāvējs izmanto WiFi, kad tas ir pieejams, un pats pārslēdzas uz 4G, ja WiFi pazūd — vai **Priekšroka 4G** — tas vienmēr izmanto mobilos datus, kad 4G ir pieejams, un var tikt piemērota maksa par mobilajiem datiem. Tas ir tas pats iestatījums, kas oficiālās lietotnes Settings → Network → Network Priority. To, kuru savienojumu izmanto *kamera*, nosaka iepriekš aprakstītā izvēle **Kameras savienojums**.
 - **Gaisma** — apaļā 💡 poga uz kameras ieslēdz vai izslēdz gaismas. Tā rāda to, ko ziņo
   **pats pļāvējs**: jūsu pieskāriens tiek turēts, līdz pļāvēja paša vēlākais ziņojums tam piekrīt, un, ja
   pļāvējs komandu pazaudē, Toolkit to sūta atkārtoti, līdz trim reizēm, pirms rāda pļāvēja

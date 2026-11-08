@@ -1,8 +1,8 @@
-🌐 [🇬🇧 English](Push-Notifications) · **🇳🇱 Nederlands** · [🇩🇪 Deutsch](Push-Notifications-de) · [🇫🇷 Français](Push-Notifications-fr) · [🇪🇸 Español](Push-Notifications-es) · [🇩🇰 Dansk](Push-Notifications-da) · [🇫🇮 Suomi](Push-Notifications-fi) · [🇸🇪 Svenska](Push-Notifications-sv) · [🇨🇿 Čeština](Push-Notifications-cs) · [🇸🇰 Slovenčina](Push-Notifications-sk) · [🇭🇺 Magyar](Push-Notifications-hu) · [🇪🇪 Eesti](Push-Notifications-et) · [🇱🇻 Latviešu](Push-Notifications-lv) · [🇱🇹 Lietuvių](Push-Notifications-lt) · [🇮🇹 Italiano](Push-Notifications-it) · [🇵🇹 Português](Push-Notifications-pt)
+🌐 [🇬🇧 English](Push-Notifications) · **🇳🇱 Nederlands** · [🇩🇪 Deutsch](Push-Notifications-de) · [🇫🇷 Français](Push-Notifications-fr) · [🇪🇸 Español](Push-Notifications-es) · [🇩🇰 Dansk](Push-Notifications-da) · [🇫🇮 Suomi](Push-Notifications-fi) · [🇸🇪 Svenska](Push-Notifications-sv) · [🇨🇿 Čeština](Push-Notifications-cs) · [🇸🇰 Slovenčina](Push-Notifications-sk) · [🇭🇺 Magyar](Push-Notifications-hu) · [🇪🇪 Eesti](Push-Notifications-et) · [🇱🇻 Latviešu](Push-Notifications-lv) · [🇱🇹 Lietuvių](Push-Notifications-lt) · [🇮🇹 Italiano](Push-Notifications-it) · [🇵🇹 Português](Push-Notifications-pt) · [🇨🇳 简体中文](Push-Notifications-zh) · [🇵🇱 Polski](Push-Notifications-pl) · [🇭🇷 Hrvatski](Push-Notifications-hr) · [🇸🇮 Slovenščina](Push-Notifications-sl) · [🇳🇴 Norsk bokmål](Push-Notifications-nb) · [🇲🇾 Bahasa Melayu](Push-Notifications-ms) · [🇮🇳 தமிழ்](Push-Notifications-ta)
 
 # Pushmeldingen 🔔
 
-Meldingen op het vergrendelscherm van je telefoon — **Klus gestart**, **Voortuin klaar**, **In het laadstation, laadt op**,
+Meldingen op het vergrendelscherm van je telefoon — **Maaien gestart**, **Zone klaar: Voortuin**, **Terug naar het laadstation om op te laden — klus nog niet af**,
 **Fout: …** — met **geen app om te installeren en geen Home Assistant**. Ze lopen via de eigen browser van je
 telefoon, en dat is gratis. *(v2.7.0)*
 
@@ -15,15 +15,15 @@ account bij wie dan ook en geen dienst van derden van ons ertussen.
 Open **Instellingen → Telefoontoegang & meldingen** *op de telefoon* en scrol naar **Pushmeldingen**. De pagina controleert vier dingen en toont per punt een ✅ of
 een ❌ met wat je moet doen:
 
-1. **Een beveiligd adres (https).** Browsers staan push alleen toe op een https-pagina, dus open de Toolkit via
+1. **Beveiligd adres (https).** Browsers staan push alleen toe op een https-pagina, dus open de Toolkit via
    zijn **link voor onderweg** (het adres `mower-xxxx.lymowtk.cc` — zie **[Toegang op afstand en je telefoon](Remote-Access-and-Phone-nl)**),
    niet via het thuisadres `http://192.168…`. Een VPN verandert daar niets aan: je komt nog steeds op http uit.
-2. **Op het beginscherm gezet.** Telefoons moeten de Toolkit vanaf zijn pictogram openen.
+2. **Geopend via het beginschermpictogram.** Telefoons moeten de Toolkit vanaf zijn pictogram openen.
    - **Android:** tik op **Op deze telefoon installeren** — één tik, en de telefoon vraagt om te installeren.
    - **iPhone:** Apple heeft geen installeerknop. Tik op **Laat zien hoe ik het pictogram toevoeg** voor de twee tikken
      (Delen ⬆️ → **Zet op beginscherm**), en open de Toolkit daarna vanaf het nieuwe pictogram. De schakelaar
      komt vanzelf vrij.
-3. **Een browser die push ondersteunt.** Een iPhone heeft iOS 16.4 of nieuwer nodig.
+3. **Deze browser ondersteunt push.** Een iPhone heeft iOS 16.4 of nieuwer nodig.
 4. **Niet binnen Home Assistant.** Open vanuit de add-on in plaats daarvan de link voor onderweg.
 
 De pagina toont alleen wat past bij het apparaat waarop je zit: een telefoon ziet zijn eigen aanzetkaart en de
@@ -57,7 +57,7 @@ hier binnen, op welk kanaal er ook aan staat, met de naam van de maaier als tite
 **één** melding: als Lymow een bericht over iets stuurt, wordt het eigen bericht van de Toolkit over dezelfde gebeurtenis
 niet ook nog verstuurd. Er is geen aparte schakelaar — meldingen staan aan of uit.
 
-Hiervoor houdt de Toolkit het **meldingsniveau van Lymow** van je maaier op **Alle** (Instellingen → Telefoontoegang &
+Hiervoor houdt de Toolkit het **Meldingsniveau** van je maaier op **Alle** (Instellingen → Telefoontoegang &
 meldingen → **Eigen meldingen van Lymow**). Het is dezelfde instelling als in de officiële app, dus beide tonen altijd
 dezelfde waarde, en hij is daar vergrendeld omdat de Toolkit deze berichten ook gebruikt om wakker te worden en in actie te komen (zie
 **[Geavanceerde gegevens](Advanced-Data-Tab-nl)** → Cloudverkeer). Wat je telefoon bereikt, kies je nog steeds in **Welke
@@ -82,7 +82,7 @@ meldingen**.
 ## Problemen oplossen
 
 - **De knop blijft grijs.** Lees de ❌-regel erboven: die noemt het ene ding dat je moet oplossen.
-- **„Meldingen zijn voor deze site geblokkeerd”.** Je hebt één keer Niet toestaan geantwoord. Sta ze toe in de
+- **„Meldingen zijn voor deze site geblokkeerd in de browserinstellingen — sta ze toe en probeer het opnieuw”.** Je hebt één keer Niet toestaan geantwoord. Sta ze toe in de
   browserinstellingen van de telefoon voor het adres van de Toolkit, en kom dan terug.
 - **Een telefoon krijgt geen berichten meer.** Kijk naar zijn rij: een bericht dat niet bezorgd kon worden toont
   daar de reden. Als de pushdienst het abonnement van de telefoon heeft geweigerd (Apple meldt

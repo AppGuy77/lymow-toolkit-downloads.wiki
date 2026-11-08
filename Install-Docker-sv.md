@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Install-Docker) · [🇳🇱 Nederlands](Install-Docker-nl) · [🇩🇪 Deutsch](Install-Docker-de) · [🇫🇷 Français](Install-Docker-fr) · [🇪🇸 Español](Install-Docker-es) · [🇩🇰 Dansk](Install-Docker-da) · [🇫🇮 Suomi](Install-Docker-fi) · **🇸🇪 Svenska** · [🇨🇿 Čeština](Install-Docker-cs) · [🇸🇰 Slovenčina](Install-Docker-sk) · [🇭🇺 Magyar](Install-Docker-hu) · [🇪🇪 Eesti](Install-Docker-et) · [🇱🇻 Latviešu](Install-Docker-lv) · [🇱🇹 Lietuvių](Install-Docker-lt) · [🇮🇹 Italiano](Install-Docker-it) · [🇵🇹 Português](Install-Docker-pt)
+🌐 [🇬🇧 English](Install-Docker) · [🇳🇱 Nederlands](Install-Docker-nl) · [🇩🇪 Deutsch](Install-Docker-de) · [🇫🇷 Français](Install-Docker-fr) · [🇪🇸 Español](Install-Docker-es) · [🇩🇰 Dansk](Install-Docker-da) · [🇫🇮 Suomi](Install-Docker-fi) · **🇸🇪 Svenska** · [🇨🇿 Čeština](Install-Docker-cs) · [🇸🇰 Slovenčina](Install-Docker-sk) · [🇭🇺 Magyar](Install-Docker-hu) · [🇪🇪 Eesti](Install-Docker-et) · [🇱🇻 Latviešu](Install-Docker-lv) · [🇱🇹 Lietuvių](Install-Docker-lt) · [🇮🇹 Italiano](Install-Docker-it) · [🇵🇹 Português](Install-Docker-pt) · [🇨🇳 简体中文](Install-Docker-zh) · [🇵🇱 Polski](Install-Docker-pl) · [🇭🇷 Hrvatski](Install-Docker-hr) · [🇸🇮 Slovenščina](Install-Docker-sl) · [🇳🇴 Norsk bokmål](Install-Docker-nb) · [🇲🇾 Bahasa Melayu](Install-Docker-ms) · [🇮🇳 தமிழ்](Install-Docker-ta)
 
 # Installera med Docker
 
@@ -36,8 +36,8 @@ $env:COMPOSE_FILE="docker-compose.desktop.yml"         # Windows PowerShell
 - **macOS:** Docker Desktop — https://docs.docker.com/desktop/install/mac-install/
 - **Windows:** Docker Desktop (WSL 2-backend) — https://docs.docker.com/desktop/install/windows-install/
 
-> **Linux-behörigheter:** om din användare inte är root och inte är med i gruppen `docker`, sätt `sudo` framför varje
-> `docker`-kommando. För att slippa det: `sudo usermod -aG docker $USER`, logga sedan ut
+> **Linux-behörigheter:** om din användare inte är root och inte är med i gruppen `docker`, inled varje
+> `docker`-kommando med `sudo`. För att slippa det: `sudo usermod -aG docker $USER`, logga sedan ut
 > och in igen.
 
 ## 2. Ladda ner och packa upp

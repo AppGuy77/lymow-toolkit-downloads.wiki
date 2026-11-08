@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](First-Run-and-Sign-In) · [🇳🇱 Nederlands](First-Run-and-Sign-In-nl) · **🇩🇪 Deutsch** · [🇫🇷 Français](First-Run-and-Sign-In-fr) · [🇪🇸 Español](First-Run-and-Sign-In-es) · [🇩🇰 Dansk](First-Run-and-Sign-In-da) · [🇫🇮 Suomi](First-Run-and-Sign-In-fi) · [🇸🇪 Svenska](First-Run-and-Sign-In-sv) · [🇨🇿 Čeština](First-Run-and-Sign-In-cs) · [🇸🇰 Slovenčina](First-Run-and-Sign-In-sk) · [🇭🇺 Magyar](First-Run-and-Sign-In-hu) · [🇪🇪 Eesti](First-Run-and-Sign-In-et) · [🇱🇻 Latviešu](First-Run-and-Sign-In-lv) · [🇱🇹 Lietuvių](First-Run-and-Sign-In-lt) · [🇮🇹 Italiano](First-Run-and-Sign-In-it) · [🇵🇹 Português](First-Run-and-Sign-In-pt)
+🌐 [🇬🇧 English](First-Run-and-Sign-In) · [🇳🇱 Nederlands](First-Run-and-Sign-In-nl) · **🇩🇪 Deutsch** · [🇫🇷 Français](First-Run-and-Sign-In-fr) · [🇪🇸 Español](First-Run-and-Sign-In-es) · [🇩🇰 Dansk](First-Run-and-Sign-In-da) · [🇫🇮 Suomi](First-Run-and-Sign-In-fi) · [🇸🇪 Svenska](First-Run-and-Sign-In-sv) · [🇨🇿 Čeština](First-Run-and-Sign-In-cs) · [🇸🇰 Slovenčina](First-Run-and-Sign-In-sk) · [🇭🇺 Magyar](First-Run-and-Sign-In-hu) · [🇪🇪 Eesti](First-Run-and-Sign-In-et) · [🇱🇻 Latviešu](First-Run-and-Sign-In-lv) · [🇱🇹 Lietuvių](First-Run-and-Sign-In-lt) · [🇮🇹 Italiano](First-Run-and-Sign-In-it) · [🇵🇹 Português](First-Run-and-Sign-In-pt) · [🇨🇳 简体中文](First-Run-and-Sign-In-zh) · [🇵🇱 Polski](First-Run-and-Sign-In-pl) · [🇭🇷 Hrvatski](First-Run-and-Sign-In-hr) · [🇸🇮 Slovenščina](First-Run-and-Sign-In-sl) · [🇳🇴 Norsk bokmål](First-Run-and-Sign-In-nb) · [🇲🇾 Bahasa Melayu](First-Run-and-Sign-In-ms) · [🇮🇳 தமிழ்](First-Run-and-Sign-In-ta)
 
 # Erster Start und Anmeldung
 
@@ -22,7 +22,7 @@ Es gibt **zwei getrennte Anmeldungen**, und sie zu verwechseln ist die häufigst
 Vom Handy oder einem anderen Computer aus verwendest du `http://<IP-dieses-Computers>:8787`.
 
 *(v2.9)* Belegt ein anderes Programm bereits 8787, nimmt das Toolkit den nächsten freien Port (8788, 8789, dann 8792–8799) und
-behält ihn von da an; die Verknüpfungen, das Tray, der QR-Code fürs Handy und **Einstellungen → Fernzugriff** zeigen den
+behält ihn von da an; die Verknüpfungen, das Tray, der QR-Code fürs Handy und **Einstellungen → Handy-Zugriff & Benachrichtigungen** zeigen den
 tatsächlichen Link.
 
 ## Schritt 2 — Dein Dashboard-Passwort festlegen
@@ -52,11 +52,11 @@ allein mit einem neuen Passwort an deinen Mäher kommt.
 
 Wähle deine **Region** und melde dich an. Die Region muss die sein, in der dein Lymow-Konto angelegt wurde:
 
-- **USA**
-- **Europa**
-- **Sydney**
-- **Hongkong**
-- **Singapur**
+- **USA Ost (Ohio) — Amerika**
+- **Europa (Irland)**
+- **Asien-Pazifik (Sydney)**
+- **Asien-Pazifik (Hongkong)**
+- **Asien-Pazifik (Singapur)**
 
 > **Mäher taucht nicht auf?** In neun von zehn Fällen ist es die falsche Region. Nutze **Abmelden** →
 > **Auf diesem Gerät abmelden** in der Kopfzeile und melde dich mit einer anderen erneut an.

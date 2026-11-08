@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Safety-Guards-and-Auto-Recovery) · [🇳🇱 Nederlands](Safety-Guards-and-Auto-Recovery-nl) · **🇩🇪 Deutsch** · [🇫🇷 Français](Safety-Guards-and-Auto-Recovery-fr) · [🇪🇸 Español](Safety-Guards-and-Auto-Recovery-es) · [🇩🇰 Dansk](Safety-Guards-and-Auto-Recovery-da) · [🇫🇮 Suomi](Safety-Guards-and-Auto-Recovery-fi) · [🇸🇪 Svenska](Safety-Guards-and-Auto-Recovery-sv) · [🇨🇿 Čeština](Safety-Guards-and-Auto-Recovery-cs) · [🇸🇰 Slovenčina](Safety-Guards-and-Auto-Recovery-sk) · [🇭🇺 Magyar](Safety-Guards-and-Auto-Recovery-hu) · [🇪🇪 Eesti](Safety-Guards-and-Auto-Recovery-et) · [🇱🇻 Latviešu](Safety-Guards-and-Auto-Recovery-lv) · [🇱🇹 Lietuvių](Safety-Guards-and-Auto-Recovery-lt) · [🇮🇹 Italiano](Safety-Guards-and-Auto-Recovery-it) · [🇵🇹 Português](Safety-Guards-and-Auto-Recovery-pt)
+🌐 [🇬🇧 English](Safety-Guards-and-Auto-Recovery) · [🇳🇱 Nederlands](Safety-Guards-and-Auto-Recovery-nl) · **🇩🇪 Deutsch** · [🇫🇷 Français](Safety-Guards-and-Auto-Recovery-fr) · [🇪🇸 Español](Safety-Guards-and-Auto-Recovery-es) · [🇩🇰 Dansk](Safety-Guards-and-Auto-Recovery-da) · [🇫🇮 Suomi](Safety-Guards-and-Auto-Recovery-fi) · [🇸🇪 Svenska](Safety-Guards-and-Auto-Recovery-sv) · [🇨🇿 Čeština](Safety-Guards-and-Auto-Recovery-cs) · [🇸🇰 Slovenčina](Safety-Guards-and-Auto-Recovery-sk) · [🇭🇺 Magyar](Safety-Guards-and-Auto-Recovery-hu) · [🇪🇪 Eesti](Safety-Guards-and-Auto-Recovery-et) · [🇱🇻 Latviešu](Safety-Guards-and-Auto-Recovery-lv) · [🇱🇹 Lietuvių](Safety-Guards-and-Auto-Recovery-lt) · [🇮🇹 Italiano](Safety-Guards-and-Auto-Recovery-it) · [🇵🇹 Português](Safety-Guards-and-Auto-Recovery-pt) · [🇨🇳 简体中文](Safety-Guards-and-Auto-Recovery-zh) · [🇵🇱 Polski](Safety-Guards-and-Auto-Recovery-pl) · [🇭🇷 Hrvatski](Safety-Guards-and-Auto-Recovery-hr) · [🇸🇮 Slovenščina](Safety-Guards-and-Auto-Recovery-sl) · [🇳🇴 Norsk bokmål](Safety-Guards-and-Auto-Recovery-nb) · [🇲🇾 Bahasa Melayu](Safety-Guards-and-Auto-Recovery-ms) · [🇮🇳 தமிழ்](Safety-Guards-and-Auto-Recovery-ta)
 
 # Schutzfunktionen und Auto-Wiederaufnahme
 
@@ -27,7 +27,7 @@ dieser Einstellungen; ist es aus, wählst du die Mäher, die du änderst, aus ei
 *(v1.46)* Unter **Einstellungen → Warnungen & Fehler** sind die Fehler und Warnungen, die der Mäher melden kann,
 nach dem Teil der Maschine gruppiert, aus dem sie kommen — **Messer & Schnitt, Antrieb & Räder, Festgefahren, Rutschen &
 Hindernisse, Andocken, Laden & Akku, Navigation & Route, RTK & Positionierung, Sensoren & Kamera, Interne &
-unbekannte Stopps** sowie eine gesperrte Gruppe **Sicherheitskritisch (nie neu gestartet)**.
+unbekannte Stopps**, **Sonstige Fehler** (jeder übrige Code, den der Mäher melden kann) sowie eine gesperrte Gruppe **Sicherheitskritisch (nie neu gestartet)**.
 Öffne eine Kategorie, um zu sehen, was jeder Fehler bedeutet, und lege zwei Dinge fest: ob das Toolkit den
 Mähvorgang dafür neu startet, und **wie oft**.
 
@@ -41,10 +41,13 @@ der Mäher auch ohne installiertes Toolkit.
 
 ### Standardmäßig ein
 
-Nach jedem Fehler, den das Toolkit benennen kann, wird standardmäßig neu gestartet — schalte die **aus**, die du dir lieber
-selbst ansehen willst. Sechs Zeilen sind anfangs **aus**: **Gestoppt, kein Fehlercode gemeldet**, **Ein Code, den das Toolkit nicht
-kennt** *(v2.8.0)*, **Messer-Überstrom (#78)**, **Initialisierung wiederholt fehlgeschlagen (#85)**, **Messer
-in dichtem Gras festgefahren (#89)** und **Messer-Übertemperatur (#90)**.
+Die meisten Fehler werden standardmäßig neu gestartet — schalte die **aus**, die du dir lieber selbst ansehen willst. Anfangs
+**aus** sind: **Gestoppt, kein Fehlercode gemeldet**, **Ein Code, den das Toolkit nicht kennt** *(v2.8.0)*, **Messer-Überstrom (E#78)**,
+**Initialisierung wiederholt fehlgeschlagen (E#85)**, **Messer in dichtem Gras festgefahren (E#89)**,
+**Messer-Übertemperatur (E#90)** sowie die Codes, die das Toolkit in v2.8.6 erstmals benannt hat — Akku-, Update-, WiFi-,
+Bluetooth-, Karten-, Verbindungsweg- und Sensorfehler unter **Sonstige Fehler** —, die sich weiter wie ein unbekannter
+Code verhalten (sie werden also nur neu gestartet, wenn du **Ein Code, den das Toolkit nicht kennt** eingeschaltet hattest). Jede Zeile
+zeigt, ob sie an ist.
 
 **Ein Code, den das Toolkit nicht kennt** deckt jeden Fehlercode ab, für den es keinen Namen hat. Niemand kann sagen, ob
 ein Neustart bei so einem Code sicher ist — zwei davon bedeuteten, wie sich herausstellte, „außerhalb der Karte“ und ließen einen Mäher immer wieder gegen ein
@@ -88,16 +91,16 @@ Einstellungen wurden übernommen.
 | Vorher | Jetzt |
 |---|---|
 | Messerwarnungen in die Überwachung einbeziehen | Die Zeilen W#11 / W#12 / W#13 / W#32 unter **Messer & Schnitt** |
-| Stoßstangen-Klemmer (E44) automatisch löschen + Max. E44-Löschversuche | Die Zeile **Stoßstange klemmt (#44)** unter Hindernisse & Stoßstange |
+| Stoßstangen-Klemmer (E44) automatisch löschen + Max. E44-Löschversuche | Die Zeile **Stoßstange klemmt (E#44)** unter Hindernisse & Stoßstange |
 | Max. Neustartversuche (eine Obergrenze für alles) | Die eigene Anzahl jedes Fehlers |
-| Bei niedrigem Akku (#31) zur Ladestation | Die Zeile **Akku schwach (#31)** — er kehrt zum Laden zurück, deshalb hat sie keine Wiederholungsanzahl |
+| Bei niedrigem Akku (#31) zur Ladestation | Die Zeile **Akku schwach (E#31)** — er kehrt zum Laden zurück, deshalb hat sie keine Wiederholungsanzahl |
 
-**Motor überhitzt (#2)** und **Messer-Übertemperatur (W#11)** wurden vor v1.46 wie alles andere wiederholt und
-warten jetzt auf dich, sofern du sie nicht einschaltest.
+**Motor überhitzt (E#2)** und **Messer-Übertemperatur (W#11)** haben ab v1.46 auf dich gewartet; seit v1.55.0 werden sie
+standardmäßig wie die anderen benannten Fehler neu gestartet — schalte ihre Zeilen aus, wenn du sie lieber selbst prüfen willst.
 
 ### Wiederaufnahme nach RTK-Fehlern
 
-Die eigenen RTK- und Positionierungs-**Fehler** der Firmware sind jetzt gewöhnliche Zeilen in der Fehlerliste unter **RTK & Positionierung**, die neu gestartet werden, sofern du sie nicht ausschließt — es gibt keinen separaten Schalter mehr auf der Karten-Registerkarte. Was an ihnen besonders ist, bleibt unverändert: ein schlechter Fix ist ein **Zustand, kein Ereignis**, also löst ein Löschen bei noch schlechtem Fix ihn nur erneut aus. Das Toolkit wartet daher, bis der Fix zurück ist und **zurück bleibt**, bevor es einen Versuch macht, und ein zurückgehaltener Versuch kostet nichts. Das ist etwas anderes als die Präzisions- und Link-Wächter unten — die beobachten die gemessene Qualität und warten, bis sie sich **erholt**, ohne zu zählen.
+Die eigenen RTK- und Positionierungs-**Fehler** der Firmware sind jetzt gewöhnliche Zeilen in der Fehlerliste unter **RTK & Positionierung**, die neu gestartet werden, sofern du sie nicht ausschließt — es gibt keinen separaten Schalter mehr auf der Karten-Registerkarte *(v1.55.0)*. Was an ihnen besonders ist, bleibt unverändert: ein schlechter Fix ist ein **Zustand, kein Ereignis**, also löst ein Löschen bei noch schlechtem Fix ihn nur erneut aus. Das Toolkit wartet daher, bis der Fix zurück ist und **zurück bleibt**, bevor es einen Versuch macht, und ein zurückgehaltener Versuch kostet nichts. Das ist etwas anderes als die Präzisions- und Link-Wächter unten — die beobachten die gemessene Qualität und warten, bis sie sich **erholt**, ohne zu zählen.
 
 ## 🛟 Mähwerk anheben zum Befreien
 
@@ -132,10 +135,11 @@ Es pausiert den Mäher und nimmt mit denselben Einstellungen wie oben wieder auf
 
 Das ist die Funktion, die einen Messermotor davor bewahrt, sich in nassem, dichtem Gras selbst zu grillen.
 
-## Stoßstange klemmt (Fehler 44 / „E44“)
+## Stoßstange klemmt (E#44)
 
-Der häufigste **Fehlalarm** bei diesen Maschinen. Wenn aktiviert, **löscht** das Toolkit ihn **und setzt fort**,
-mit einem neuen Versuch alle paar Sekunden — du legst fest, wie viele Versuche, oder unbegrenzt.
+Der häufigste **Fehlalarm** bei diesen Maschinen. Seine Zeile ist **Stoßstange klemmt (E#44)** unter **Festgefahren,
+Rutschen & Hindernisse → Hindernisse & Stoßstange**, standardmäßig an: Das Toolkit **löscht ihn und setzt fort**, bis zur
+Versuchsanzahl dieser Zeile (1–100; leer nutzt die globale Einstellung **Versuche**).
 
 Seit v1.45.0 wartet es zuerst die **Wartezeit vor Neustart (Sekunden)** ab, wie bei jedem anderen Fehler. Früher
 löschte es sofort, egal, was du dort eingestellt hattest — dadurch wirkte die Einstellung kaputt.
@@ -144,7 +148,7 @@ löschte es sofort, egal, was du dort eingestellt hattest — dadurch wirkte die
 
 „Festgefahren – befreit sich“ ist das **eigene Manöver** des Mähers: Er ist auf etwas gestoßen, setzt zurück, dreht und versucht es erneut — meist ist er innerhalb von Sekunden frei. **Mäher anhalten, wenn er auf Widerstand stößt** gibt ihm zuerst **30 Sekunden**, um sich selbst freizuarbeiten, so wie die offizielle App, und pausiert nur, wenn er danach noch feststeckt. Jede Version vor v2.2.3 hat ihn in dem Moment pausiert, in dem dieser Zustand auftrat. Ein Messer-Blockier-Code (ein verklemmtes Messer) wird weiterhin sofort behandelt. Ob er danach neu gestartet wird, entscheidet die Zeile „Mäher festgefahren – versucht sich zu befreien“ unter Festgefahren, Rutschen & Hindernisse.
 
-Das Ereignisprotokoll hält den Moment fest, in dem es beginnt: **Mäher auf Widerstand gestoßen — er darf sich selbst befreien**. Wenn Sie das mehrmals am Tag an einer Stelle sehen, hat diese Stelle ein Hindernis oder eine Kante, an der der Mäher immer wieder hängen bleibt.
+Das Ereignisprotokoll hält den Moment fest, in dem es beginnt: **Mäher auf Widerstand gestoßen — er darf sich selbst befreien**. Wenn du das mehrmals am Tag an einer Stelle siehst, hat diese Stelle ein Hindernis oder eine Kante, an der der Mäher immer wieder hängen bleibt.
 
 ## 🛰 RTK-Präzisionsschutz — Pause bei RTK-Verlust
 
@@ -159,9 +163,9 @@ was der Mäher meldet.
 
 Der Schutz arbeitet für sich: nichts in den Einstellungen muss dafür an sein. Du wählst die Auslöser:
 
-- einen Regler **„schlechter als“** für die Präzision
-- **Pause bei Float**-Fix (die Float-Messung des Mähers, etwa 40 cm)
-- **Pause bei Kein Fix** (gar kein Satellitenfix oder nur reines GPS mit Metergenauigkeit). Beurteilt aus zwei Messwerten: dem Positionierungs-Flag des Mähers und dem eigenen Status des RTK-Empfängers, den die Überwachung alle paar Sekunden abfragt — eine aktuelle Fixed- oder Float-Meldung des Empfängers zählt als Fix, denn das Flag allein zeigt nach jeder Abfahrt von der Ladestation 5 bis 30 Sekunden lang Nur GPS, während der Empfänger mit Zentimetergenauigkeit auf Fixed bleibt (v2.2.2)
+- einen Regler **Pausieren, wenn Präzision schlechter als**
+- **Auch bei Float-Fix pausieren** (die Float-Messung des Mähers, etwa 40 cm)
+- **Auch bei „kein Fix“ pausieren** (gar kein Satellitenfix oder nur reines GPS mit Metergenauigkeit). Beurteilt aus zwei Messwerten: dem Positionierungs-Flag des Mähers und dem eigenen Status des RTK-Empfängers, den die Überwachung alle paar Sekunden abfragt — eine aktuelle Fixed- oder Float-Meldung des Empfängers zählt als Fix, denn das Flag allein zeigt nach jeder Abfahrt von der Ladestation 5 bis 30 Sekunden lang Nur GPS, während der Empfänger mit Zentimetergenauigkeit auf Fixed bleibt (v2.2.2)
 
 Die beiden Zusatzregeln sind ausgegraut, bis der Schutz selbst an ist — eine Option lässt sich nie ohne den Schalter
 schalten, den sie braucht, und ein Tippen auf eine ausgegraute Option nennt diesen Schalter. Das Fenster zeigt live,
@@ -192,12 +196,12 @@ anderes Problem als ein schlechter Satelliten-Fix, und deshalb ein eigener Schut
 - Er **dockt bewusst nicht automatisch an**, weil auch das Andocken die Verbindung braucht.
 - Optional: *auch pausieren, wenn die Verbindung nur schwach ist*, nicht erst bei komplettem Abbruch.
 - **Pro Zone und pro Verbindungsweg:** LoRa-Funklöcher folgen dem Gelände, und in vielen davon findet der Mäher
-  mit seiner Kamera problemlos den Weg — deshalb kann jede Zone und jeder Verbindungsweg auf **Normal pausieren**,
-  **Nur bei komplettem Abbruch** (schwache Verbindung dort ignorieren) oder **Hier nie pausieren** gestellt werden.
+  mit seiner Kamera problemlos den Weg — deshalb kann jede Zone und jeder Verbindungsweg deine globale Einstellung behalten (keine Überschreibung, der Standard) oder auf
+  **Nur bei komplettem Abbruch (schwach ignorieren)** oder **Hier nie pausieren** gestellt werden.
   Wo sie sich überlappen, gewinnt die strengste Einstellung, und eine Zoneneinstellung kann immer nur lockerer
   sein als deine globale.
 - **Nahe der Ladestation überspringen:** Eine Ladestation in einer Garage oder Scheune ist ein dauerhaftes
-  Funkloch; du kannst dem Schutz sagen, dass er den Mäher innerhalb eines bestimmten Abstands davon in Ruhe lässt,
+  Funkloch; du kannst dem Schutz sagen, dass er den Mäher innerhalb eines bestimmten Abstands davon (bis zu 15 m) in Ruhe lässt,
   damit er nicht ausgerechnet an der einen Stelle strandet, aus der er herausfahren können muss.
 
 Beides stellst du in der 📡 **Verbindungs-Heatmap ⚙️** der Karte ein — siehe
@@ -218,7 +222,7 @@ im Garten zu stranden.
 
 Dein Mäher hat eine **eigene** Einstellung, die ihn bei jedem Fehler sofort nach Hause schickt. Es ist dieselbe
 Einstellung wie in der offiziellen Lymow-App, und das Toolkit zeigt und setzt sie jetzt (**Einstellungen →
-Sicherheit**), damit die beiden sich nie widersprechen können.
+Warnungen & Fehler**), damit die beiden sich nie widersprechen können.
 
 **Sie übersteuert die Auto-Wiederaufnahme, und sie gewinnt immer.** Der Mäher reagiert innerhalb von Sekunden auf
 einen Fehler, während die Auto-Wiederaufnahme absichtlich wartet (standardmäßig 15 Sekunden), bevor sie löscht
@@ -238,7 +242,7 @@ So oder so hält das Toolkit die Übergabe im Ereignisprotokoll fest.
 **Ob er danach wieder losgeschickt wird, ist deine Entscheidung, nicht die des Toolkits.** Ab v1.46.2 wird ein
 unvollendeter Mähvorgang nach dem Laden nur fortgesetzt, wenn **Aufladen & Fortsetzen** eingeschaltet ist
 (**Einstellungen → Aufladen & Fortsetzen**, auf dem Mäher gespeichert) — er fährt bei **deinem** Wert „Fortsetzen nach
-Laden auf“ los, und ab v2.7.4 nur zwischen Startzeit und Endzeit des Mähers, so wie der Mäher selbst.
+Laden auf“ los, und bei eingeschaltetem **Nicht stören** nur zwischen Startzeit und Endzeit des Mähers, so wie der Mäher selbst.
 Ist diese Einstellung aus, bleibt der Mähvorgang geparkt, bis du ihn selbst fortsetzt.
 
 **Andocken ist eine Anweisung.** Wenn du den Mäher mit der Schaltfläche Ladestation nach Hause schickst, bleibt er
@@ -248,7 +252,7 @@ neuen Mähvorgangs schickt ihn wieder hinaus. Solange ein anderes Toolkit oder e
 von sich aus nichts neu, bis das endet (ein Banner zeigt das an). Vor v1.46.2 konnte das Toolkit ihn nach dem Laden von selbst wieder
 hinausschicken — auch wenn du ihn absichtlich angedockt hattest, um ihn aus dem Regen zu holen.
 
-## 📡 Schwaches RTK-Signal (#15)
+## 📡 Schwaches RTK-Signal (E#15)
 
 Ein schwaches RTK-Signal ist ein **Zustand, kein einmaliges Ereignis**. Den Fehler zu löschen, solange das Signal
 noch schwach ist, löst ihn einfach wieder aus, deshalb **wartet** die Wiederaufnahme ab v1.46.2, **bis der Fix
@@ -256,8 +260,8 @@ zurückkommt und bleibt**, bevor sie löscht. Versuche, die während des Wartens
 gegen dein Wiederholungslimit** — ein Mäher, der unter einem Baum für ein paar Minuten seinen Fix verliert, wird
 also nicht nach drei Versuchen abgeschrieben.
 
-Sein Schalter und seine Wiederholungsanzahl liegen bei den anderen RTK-Einstellungen, in der
-**Präzisions-Heatmap** auf der Karte — nicht in der Liste Warnungen & Fehler.
+Seit v1.55.0 sind sein Schalter und seine Wiederholungsanzahl eine gewöhnliche Zeile, **Schwaches RTK-Signal (E#15)**, unter **RTK &
+Positionierung** in **Einstellungen → Warnungen & Fehler**.
 
 ## 🚫 Nicht vom Toolkit gestartete Mähvorgänge abbrechen *(v2.8.1)*
 
@@ -300,12 +304,12 @@ das Toolkit um 3 Uhr nachts gemacht?“ ist also eine Frage, die du am nächsten
 
 | Schutz | Empfehlung |
 |---|---|
-| Stoßstange klemmt (E44) automatisch löschen | **Ein** — es ist fast immer ein Fehlalarm |
+| Zeile **Stoßstange klemmt (E#44)** | **An** (Standard) — es ist fast immer ein Fehlalarm |
 | Fehler-Neustarts | Alles wird jetzt standardmäßig neu gestartet — schalte die Fehler **aus**, die du lieber selbst ansiehst, und halte die globalen **Versuche** moderat (eine Handvoll, nicht Dutzende) |
-| Messerwiderstand | **Ein** |
+| Messerwiderstand (**Mäher anhalten, wenn während des Mähens ein Fehler auftritt** / **…wenn er auf Widerstand stößt**) | **An** |
 | RTK-Präzisionsschutz | **Ein**, global locker, streng in Zonen nahe Straßen oder Abhängen |
 | RTK-Verbindungsschutz | **Ein**, wenn dein Mäher jemals mitten im Mähen offline gegangen ist — dann die konkreten Funklöcher ausnehmen, die du auf der Verbindungs-Heatmap bestätigt hast |
-| Akku schwach → Ladestation | **Ein** |
+| Zeile **Akku schwach (E#31)** — zur Ladestation | **An** |
 | Mähwerk anheben zum Befreien | **Ein**, wenn du hohes oder unebenes Gelände mähst — 2 Versuche, Rückkehr nach 90 s |
 
 Fang vorsichtig an und sieh dir nach einer Woche das **Ereignisprotokoll** an. Wenn ein Schutz ständig pausiert,

@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Safety-Guards-and-Auto-Recovery) · [🇳🇱 Nederlands](Safety-Guards-and-Auto-Recovery-nl) · [🇩🇪 Deutsch](Safety-Guards-and-Auto-Recovery-de) · [🇫🇷 Français](Safety-Guards-and-Auto-Recovery-fr) · [🇪🇸 Español](Safety-Guards-and-Auto-Recovery-es) · [🇩🇰 Dansk](Safety-Guards-and-Auto-Recovery-da) · [🇫🇮 Suomi](Safety-Guards-and-Auto-Recovery-fi) · [🇸🇪 Svenska](Safety-Guards-and-Auto-Recovery-sv) · [🇨🇿 Čeština](Safety-Guards-and-Auto-Recovery-cs) · [🇸🇰 Slovenčina](Safety-Guards-and-Auto-Recovery-sk) · [🇭🇺 Magyar](Safety-Guards-and-Auto-Recovery-hu) · [🇪🇪 Eesti](Safety-Guards-and-Auto-Recovery-et) · **🇱🇻 Latviešu** · [🇱🇹 Lietuvių](Safety-Guards-and-Auto-Recovery-lt) · [🇮🇹 Italiano](Safety-Guards-and-Auto-Recovery-it) · [🇵🇹 Português](Safety-Guards-and-Auto-Recovery-pt)
+🌐 [🇬🇧 English](Safety-Guards-and-Auto-Recovery) · [🇳🇱 Nederlands](Safety-Guards-and-Auto-Recovery-nl) · [🇩🇪 Deutsch](Safety-Guards-and-Auto-Recovery-de) · [🇫🇷 Français](Safety-Guards-and-Auto-Recovery-fr) · [🇪🇸 Español](Safety-Guards-and-Auto-Recovery-es) · [🇩🇰 Dansk](Safety-Guards-and-Auto-Recovery-da) · [🇫🇮 Suomi](Safety-Guards-and-Auto-Recovery-fi) · [🇸🇪 Svenska](Safety-Guards-and-Auto-Recovery-sv) · [🇨🇿 Čeština](Safety-Guards-and-Auto-Recovery-cs) · [🇸🇰 Slovenčina](Safety-Guards-and-Auto-Recovery-sk) · [🇭🇺 Magyar](Safety-Guards-and-Auto-Recovery-hu) · [🇪🇪 Eesti](Safety-Guards-and-Auto-Recovery-et) · **🇱🇻 Latviešu** · [🇱🇹 Lietuvių](Safety-Guards-and-Auto-Recovery-lt) · [🇮🇹 Italiano](Safety-Guards-and-Auto-Recovery-it) · [🇵🇹 Português](Safety-Guards-and-Auto-Recovery-pt) · [🇨🇳 简体中文](Safety-Guards-and-Auto-Recovery-zh) · [🇵🇱 Polski](Safety-Guards-and-Auto-Recovery-pl) · [🇭🇷 Hrvatski](Safety-Guards-and-Auto-Recovery-hr) · [🇸🇮 Slovenščina](Safety-Guards-and-Auto-Recovery-sl) · [🇳🇴 Norsk bokmål](Safety-Guards-and-Auto-Recovery-nb) · [🇲🇾 Bahasa Melayu](Safety-Guards-and-Auto-Recovery-ms) · [🇮🇳 தமிழ்](Safety-Guards-and-Auto-Recovery-ta)
 
 # Drošības aizsargi un automātiskā atkopšana
 
@@ -27,7 +27,7 @@ vienkāršā valodā, un katru daļu var ieslēgt vai izslēgt atsevišķi. Ja i
 *(v1.46)* Sadaļā **Iestatījumi → Brīdinājumi un kļūdas** kļūdas un brīdinājumi, par kuriem pļāvējs var ziņot, ir
 grupēti pēc mašīnas daļas, no kuras tie nāk — **Asmens un pļaušana, Piedziņa un riteņi, Iestrēgšana, buksēšana un
 šķēršļi, Stacija, uzlāde un akumulators, Navigācija un maršruts, RTK un pozicionēšana, Sensori un kamera, Iekšējas un
-nezināmas apstāšanās**, kā arī bloķēta grupa **Drošībai kritiskās (nekad netiek restartētas)**.
+nezināmas apstāšanās**, **Citas kļūmes** (visi pārējie kodi, par kuriem pļāvējs var ziņot), kā arī bloķēta grupa **Drošībai kritiskās (nekad netiek restartētas)**.
 Atveriet kategoriju, lai redzētu, ko katra kļūme nozīmē, un izvēlieties divas lietas: vai Toolkit restartē
 pļaušanu tās gadījumā un **cik reižu**.
 
@@ -40,10 +40,10 @@ pļāvējs uzvedas bez uzstādīta Toolkit.
 
 ### Ieslēgts pēc noklusējuma
 
-Katra kļūme, kuru Toolkit spēj nosaukt, pēc noklusējuma tiek restartēta — **izslēdziet** tās, kuras labāk vēlaties
-apskatīt paši. Sešas rindas sākotnēji ir **izslēgtas**: **Apstājies, kļūmes kods nav ziņots**, **Kods, ko Toolkit
-neatpazīst** *(v2.8.0)*, **Asmeņu pārstrāva (#78)**, **Inicializācija atkārtoti neizdevās (#85)**, **Asmens
-iestrēdzis biezā zālē (#89)** un **Asmeņu pārkaršana (#90)**.
+Lielākā daļa kļūmju pēc noklusējuma tiek restartētas — **izslēdziet** tās, kuras labāk vēlaties
+apskatīt paši. Šīs sākotnēji ir **izslēgtas**: **Apstājies, kļūmes kods nav ziņots**, **Kods, ko Toolkit
+neatpazīst** *(v2.8.0)*, **Asmeņu pārstrāva (E#78)**, **Inicializācija atkārtoti neizdevās (E#85)**, **Asmens
+iestrēdzis biezā zālē (E#89)**, **Asmeņu pārkaršana (E#90)**, kā arī kodi, kurus Toolkit pirmo reizi nosauca v2.8.6 — akumulatora, atjaunināšanas, WiFi, Bluetooth, kartes, kanāla un sensoru kļūmes sadaļā **Citas kļūmes** —, kas joprojām uzvedas kā neatpazīts kods (tāpēc tās tiek restartētas tikai tad, ja bijāt ieslēdzis **Kods, ko Toolkit neatpazīst**). Katra rinda rāda, vai tā ir ieslēgta.
 
 **Kods, ko Toolkit neatpazīst** aptver jebkuru kļūmes kodu, kuram tam nav nosaukuma. Neviens nevar pateikt, vai
 restartēšana pēc šāda koda ir droša — divi no tiem izrādījās nozīmējam “ārpus kartes” un atkal un atkal iedzina pļāvēju
@@ -87,16 +87,15 @@ tika pārnestas.
 | Bija | Tagad |
 |---|---|
 | Iekļaut asmeņu brīdinājumus uzraudzībā | W#11 / W#12 / W#13 / W#32 rindas sadaļā **Asmens un pļaušana** |
-| Automātiski notīrīt bufera iesprūšanu (E44) + Maks. E44 notīrīšanas mēģinājumi | Rinda **Buferis iestrēdzis (#44)** sadaļā Šķēršļi un buferis |
+| Automātiski notīrīt bufera iesprūšanu (E44) + Maks. E44 notīrīšanas mēģinājumi | Rinda **Buferis iesprūdis (E#44)** sadaļā Šķēršļi un buferis |
 | Maks. restartu mēģinājumi (viens ierobežojums visam) | Katras kļūmes savs skaits |
-| Zemas uzlādes gadījumā (#31) atgriezties stacijā | Rinda **Zems akumulatora līmenis (#31)** — tas atgriežas uzlādēties, tāpēc tam nav atkārtojumu skaita |
+| Zemas uzlādes gadījumā (#31) atgriezties stacijā | Rinda **Zems uzlādes līmenis (E#31)** — tas atgriežas uzlādēties, tāpēc tam nav atkārtojumu skaita |
 
-**Motora pārkaršana (#2)** un **Asmeņu pārkaršana (W#11)** pirms v1.46 tika mēģinātas tāpat kā jebkas cits,
-bet tagad gaida jūs, ja vien tās neieslēdzat.
+**Motora pārkaršana (E#2)** un **Asmeņu pārkaršana (W#11)** no v1.46 gaidīja jūs; kopš v1.55.0 tās pēc noklusējuma tiek restartētas tāpat kā pārējās nosauktās kļūmes — izslēdziet to rindas, ja labāk vēlaties tās pārbaudīt paši.
 
 ### RTK kļūmju atkopšana
 
-Aparātprogrammatūras pašas RTK un pozicionēšanas **kļūdas** tagad ir parastas rindas kļūdu sarakstā sadaļā **RTK un pozicionēšana**, kas tiek restartētas, ja vien tās neizslēdzat — cilnē Karte vairs nav atsevišķa slēdža. Tas, kas tajās ir īpašs, nemainās: slikts fix ir **stāvoklis, nevis notikums**, tāpēc tā notīrīšana, kamēr fix joprojām ir slikts, to tikai atkal izraisa. Tāpēc Toolkit pirms katra mēģinājuma gaida, līdz fix atgriežas un **paliek**, un aizturēts mēģinājums neko nemaksā. Tas ir kaut kas cits nekā precizitātes un savienojuma sargi zemāk — tie vēro izmērīto kvalitāti un gaida, līdz tā **atjaunojas**, neskaitot.
+Aparātprogrammatūras pašas RTK un pozicionēšanas **kļūdas** tagad ir parastas rindas kļūdu sarakstā sadaļā **RTK un pozicionēšana**, kas tiek restartētas, ja vien tās neizslēdzat — cilnē Karte vairs nav atsevišķa slēdža *(v1.55.0)*. Tas, kas tajās ir īpašs, nemainās: slikts fix ir **stāvoklis, nevis notikums**, tāpēc tā notīrīšana, kamēr fix joprojām ir slikts, to tikai atkal izraisa. Tāpēc Toolkit pirms katra mēģinājuma gaida, līdz fix atgriežas un **paliek**, un aizturēts mēģinājums neko nemaksā. Tas ir kaut kas cits nekā precizitātes un savienojuma sargi zemāk — tie vēro izmērīto kvalitāti un gaida, līdz tā **atjaunojas**, neskaitot.
 
 ## 🛟 Pacelt mehānismu, lai atbrīvotos
 
@@ -131,10 +130,10 @@ Tas aptur pļāvēju un atkopjas ar tiem pašiem iestatījumiem kā iepriekš.
 
 Tieši šī pasargā asmens motoru no pārkaršanas slapjā, biezā zālē.
 
-## Bufera iesprūšana (kļūda 44 / “E44”)
+## Buferis iesprūdis (E#44)
 
-Visbiežākais **viltus trauksmes signāls** uz šīm mašīnām. Kad ieslēgts, Toolkit **notīra to un
-turpina**, mēģinot ik pēc dažām sekundēm — jūs iestatāt, cik mēģinājumu, vai neierobežoti.
+Visbiežākais **viltus trauksmes signāls** uz šīm mašīnām. Tā rinda ir **Buferis iesprūdis (E#44)** sadaļā **Iestrēgšana, buksēšana un šķēršļi → Šķēršļi un buferis**, pēc noklusējuma ieslēgta: Toolkit **notīra to un
+turpina**, līdz šīs rindas mēģinājumu skaitam (1–100; tukšs lauks izmanto globālo vērtību **Mēģinājumi**).
 
 Kopš v1.45.0 tas vispirms nogaida **Gaidīt pirms restarta (sekundes)**, tāpat kā katra cita kļūme. Agrāk tas
 notīrīja uzreiz neatkarīgi no tā, ko tur bijāt iestatījis, un tāpēc iestatījums izskatījās salauzts.
@@ -158,14 +157,14 @@ ko ziņo pļāvējs.
 
 Aizsardzība darbojas patstāvīgi: Iestatījumos nekam nav jābūt ieslēgtam. Izraisītājus izvēlaties jūs:
 
-- slīdnis **“sliktāk nekā” precizitāte**
-- **pauze pie Float** fiksācijas (pļāvēja Float rādījums, aptuveni 40 cm)
-- **pauze pie Nav pozīcijas** (vispār nav satelītu fiksācijas vai ir tikai vienkāršs GPS ar metru precizitāti). Vērtē pēc diviem rādījumiem: pļāvēja pozicionēšanas karodziņa un paša RTK uztvērēja stāvokļa, ko uzraugs vaicā ik pēc dažām sekundēm — uztvērēja svaigs Fiksēts vai Float rādījums skaitās kā fiksācija, jo karodziņš viens pats pēc katras izbraukšanas no bāzes 5–30 sekundes rāda Tikai GPS, kamēr uztvērējs paliek Fiksēts ar centimetru precizitāti (v2.2.2)
+- slīdnis **Apturēt, ja precizitāte sliktāka par**
+- **Apturēt arī pie Float pozīcijas** (pļāvēja Float rādījums, aptuveni 40 cm)
+- **Apturēt arī, ja nav pozīcijas** (vispār nav satelītu fiksācijas vai ir tikai vienkāršs GPS ar metru precizitāti). Vērtē pēc diviem rādījumiem: pļāvēja pozicionēšanas karodziņa un paša RTK uztvērēja stāvokļa, ko uzraugs vaicā ik pēc dažām sekundēm — uztvērēja svaigs Fiksēts vai Float rādījums skaitās kā fiksācija, jo karodziņš viens pats pēc katras izbraukšanas no bāzes 5–30 sekundes rāda Tikai GPS, kamēr uztvērējs paliek Fiksēts ar centimetru precizitāti (v2.2.2)
 
 Abi papildu noteikumi ir pelēki, kamēr nav ieslēgta pati aizsardzība — opciju nekad nevar ieslēgt bez slēdža, kas tai
 vajadzīgs, un pieskāriens pelēkai opcijai nosauc šo slēdzi. Logs tiešraidē rāda, ko aizsardzība redz un ko tā darītu,
 katru pauzi apstiprina paša pļāvēja stāvoklis Pauzē, un pauze, ko aizsardzība aizturēja (stacijas izlaišanas rādiusā,
-dokošanas laikā) vai nevarēja apstiprināt, tiek ierakstīta notikumu žurnālā.
+kamēr pļāvējs dodas uz staciju) vai nevarēja apstiprināt, tiek ierakstīta notikumu žurnālā.
 
 Sliekšņus var iestatīt **katrai zonai vai kanālam** — stingri gar ceļu, vaļīgi atklātā laukā —
 ar **atlaides rādiusu ap staciju**, kurā pārbaude tiek izlaista (pozīcija tieši pie stacijas parasti ir vāja,
@@ -190,11 +189,11 @@ un tā ir cita problēma nekā slikta satelītu pozīcija — tāpēc tas ir cit
 - Tas apzināti **neatgriezīsies stacijā automātiski**, jo arī pieslēgšanās stacijai prasa savienojumu.
 - Pēc izvēles: *apturēt arī tad, kad savienojums ir tikai vājš*, ne tikai pilnībā zudis.
 - **Katrai zonai un kanālam:** LoRa mirušie punkti seko reljefam, un daudzos no tiem pļāvējs
-  labi seko līdzi pēc kameras — tāpēc katrai zonai vai kanālam var iestatīt **pauzēt kā parasti**, **tikai pie
-  pilnīga pārrāvuma** (ignorēt vāju savienojumu tur) vai **nekad neapturēt šeit**. Tur, kur tie pārklājas, uzvar stingrākais,
+  labi seko līdzi pēc kameras — tāpēc katrai zonai vai kanālam var paturēt jūsu globālo iestatījumu (bez pārrakstīšanas, noklusējums) vai iestatīt **Tikai pie
+  pilnīga pārrāvuma (ignorēt vāju)** vai **Nekad neapturēt šeit**. Tur, kur tie pārklājas, uzvar stingrākais,
   un zonas iestatījums var būt tikai vaļīgāks par jūsu globālo.
 - **Izlaist stacijas tuvumā:** stacija garāžā vai šķūnī ir pastāvīga mirusī vieta; jūs varat likt
-  aizsargam pļāvēju nekustināt noteiktā attālumā no tās, lai tas nepaliktu iestrēdzis tajā
+  aizsargam pļāvēju nekustināt noteiktā attālumā no tās (līdz 15 m), lai tas nepaliktu iestrēdzis tajā
   vienā vietā, no kuras tam ir jāspēj izbraukt.
 
 Abus iestata kartes 📡 **Savienojuma karte ⚙️** — skatiet
@@ -204,7 +203,7 @@ Palaidiet to līdzās precizitātes aizsargam, vai nu atsevišķi, vai nevienu �
 savā starpā par to, kad turpināt. Katra pauze un turpināšana tiek reģistrēta ar atrašanās vietu un
 savienojuma vērtībām.
 
-## Zema uzlāde (#31) → atgriezties stacijā
+## Zems uzlādes līmenis (#31) → atgriezties stacijā
 
 Zemas uzlādes kļūda sūta pļāvēju **uzlādēties un pēc tam automātiski turpināt**, tā vietā, lai atstātu to
 iestrēgušu kaut kur pagalmā.
@@ -214,7 +213,7 @@ iestrēgušu kaut kur pagalmā.
 ## 🏠 Paša pļāvēja “atgriezties stacijā kļūdas gadījumā”
 
 Jūsu pļāvējam ir **savs** iestatījums, kas sūta to mājās brīdī, kad tas saskaras ar jebkuru kļūdu. Tas ir tas pats
-iestatījums, kas oficiālajā Lymow lietotnē, un Toolkit tagad to rāda un iestata (**Iestatījumi → Drošība**),
+iestatījums, kas oficiālajā Lymow lietotnē, un Toolkit tagad to rāda un iestata (**Iestatījumi → Brīdinājumi un kļūdas**),
 lai tie divi nekad nevarētu būt pretrunā.
 
 **Tas pārraksta automātisko turpināšanu, un tas vienmēr uzvar.** Pļāvējs rīkojas dažu sekunžu laikā pēc kļūdas, kamēr
@@ -235,7 +234,7 @@ Katrā ziņā Toolkit ieraksta šo nodošanu notikumu žurnālā.
 **Vai tas pēc tam sūta pļāvēju atkal ārā, ir jūsu, nevis Toolkit lēmums.** Sākot ar v1.46.2,
 nepabeigta pļaušana pēc uzlādes tiek turpināta tikai tad, kad ir ieslēgta **Uzlāde un turpināšana**
 (**Iestatījumi → Uzlāde un turpināšana**, glabājas pļāvējā) — tas izbrauc **jūsu** “Turpināt pēc uzlādes līdz”
-līmenī un, sākot ar v2.7.4, tikai starp pļāvēja sākuma laiku un beigu laiku, tāpat kā pats pļāvējs.
+līmenī un, ja ieslēgts **Netraucēt**, tikai starp pļāvēja sākuma laiku un beigu laiku, tāpat kā pats pļāvējs.
 Ja šis iestatījums ir izslēgts, pļaušana paliek novietota, līdz to turpināt pats.
 
 **Pieslēgšanās stacijai ir norādījums.** Ja sūtāt pļāvēju mājās ar pogu Uz staciju, tas paliek mājās pat tad,
@@ -245,15 +244,14 @@ atkal ārā. Kamēr cits Toolkit vai lietotne turpina lietot to pašu Lymow kont
 līdz tas beidzas (to norāda paziņojuma josla). Pirms v1.46.2 Toolkit varēja to pēc uzlādes izvest atpakaļ pats — arī tad,
 kad bijāt to apzināti nosūtījis stacijā, lai izvestu no lietus.
 
-## 📡 Vājš RTK signāls (#15)
+## 📡 Vājš RTK signāls (E#15)
 
 Vājš RTK signāls ir **stāvoklis, nevis vienreizējs notikums**. Kļūmes notīrīšana, kamēr signāls joprojām ir
 vājš, vienkārši izraisa to atkal, tāpēc kopš v1.46.2 atkopšana **gaida, līdz pozīcija atgriežas un paliek
 atpakaļ**, pirms notīra. Mēģinājumi, kas aizturēti gaidīšanas laikā, **netiek ieskaitīti jūsu atkārtojumu ierobežojumā**, tāpēc
 pļāvējs, kas uz dažām minūtēm zaudē pozīciju zem koka, netiek norakstīts pēc trim mēģinājumiem.
 
-Tā slēdzis un atkārtojumu skaits atrodas kopā ar pārējām RTK vadīklām, sadaļā **Precizitātes karte** kartē — nevis
-sarakstā Brīdinājumi un kļūdas.
+Kopš v1.55.0 tā slēdzis un atkārtojumu skaits ir parasta rinda **Vājš RTK signāls (E#15)** sadaļā **RTK un pozicionēšana** lapā **Iestatījumi → Brīdinājumi un kļūdas**.
 
 ## 🚫 Atcelt pļaušanu, ko nav sācis Toolkit *(v2.8.1)*
 
@@ -296,12 +294,12 @@ Toolkit izdarīja pulksten 3 naktī?” ir jautājums, uz kuru nākamajā rītā
 
 | Aizsargs | Ieteikums |
 |---|---|
-| Bufera iesprūšanas (E44) automātiska notīrīšana | **Ieslēgts** — tas gandrīz vienmēr ir viltus trauksmes signāls |
+| Rinda **Buferis iesprūdis (E#44)** | **Ieslēgts** (noklusējums) — tas gandrīz vienmēr ir viltus trauksmes signāls |
 | Kļūdu restarti | Tagad viss pēc noklusējuma tiek restartēts — izslēdziet kļūdas, kuras labprātāk apskatāt pats, un turiet globālos **Mēģinājumus** pieticīgus (sauja, nevis desmiti) |
-| Asmens pretestība | **Ieslēgts** |
+| Asmens pretestība (**Apturēt pļāvēju, ja pļaušanas laikā parādās kļūme** / **…kad tas sastop pretestību**) | **Ieslēgts** |
 | RTK precizitātes aizsargs | **Ieslēgts**, globāli vaļīgs, stingrs zonās gar ceļiem vai nolaidumiem |
 | RTK savienojuma aizsargs | **Ieslēgts**, ja pļāvējs jebkad ir pazudis bezsaistē pļaušanas vidū — tad atbrīvojiet konkrētās mirušās vietas, ko esat apstiprinājis savienojuma kartē |
-| Zema uzlāde → stacija | **Ieslēgts** |
+| Rinda **Zems uzlādes līmenis (E#31)** — atgriezties stacijā | **Ieslēgts** |
 | Pacelt mehānismu, lai atbrīvotos | **Ieslēgts**, ja pļaujat garu vai nelīdzenu zemi — 2 mēģinājumi, 90 s atgriešanās |
 
 Sāciet piesardzīgi, pēc tam pēc nedēļas apskatiet **notikumu žurnālu**. Ja kāds aizsargs pauzē

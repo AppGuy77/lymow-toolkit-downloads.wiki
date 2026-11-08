@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Install-Home-Assistant) · [🇳🇱 Nederlands](Install-Home-Assistant-nl) · [🇩🇪 Deutsch](Install-Home-Assistant-de) · [🇫🇷 Français](Install-Home-Assistant-fr) · [🇪🇸 Español](Install-Home-Assistant-es) · **🇩🇰 Dansk** · [🇫🇮 Suomi](Install-Home-Assistant-fi) · [🇸🇪 Svenska](Install-Home-Assistant-sv) · [🇨🇿 Čeština](Install-Home-Assistant-cs) · [🇸🇰 Slovenčina](Install-Home-Assistant-sk) · [🇭🇺 Magyar](Install-Home-Assistant-hu) · [🇪🇪 Eesti](Install-Home-Assistant-et) · [🇱🇻 Latviešu](Install-Home-Assistant-lv) · [🇱🇹 Lietuvių](Install-Home-Assistant-lt) · [🇮🇹 Italiano](Install-Home-Assistant-it) · [🇵🇹 Português](Install-Home-Assistant-pt)
+🌐 [🇬🇧 English](Install-Home-Assistant) · [🇳🇱 Nederlands](Install-Home-Assistant-nl) · [🇩🇪 Deutsch](Install-Home-Assistant-de) · [🇫🇷 Français](Install-Home-Assistant-fr) · [🇪🇸 Español](Install-Home-Assistant-es) · **🇩🇰 Dansk** · [🇫🇮 Suomi](Install-Home-Assistant-fi) · [🇸🇪 Svenska](Install-Home-Assistant-sv) · [🇨🇿 Čeština](Install-Home-Assistant-cs) · [🇸🇰 Slovenčina](Install-Home-Assistant-sk) · [🇭🇺 Magyar](Install-Home-Assistant-hu) · [🇪🇪 Eesti](Install-Home-Assistant-et) · [🇱🇻 Latviešu](Install-Home-Assistant-lv) · [🇱🇹 Lietuvių](Install-Home-Assistant-lt) · [🇮🇹 Italiano](Install-Home-Assistant-it) · [🇵🇹 Português](Install-Home-Assistant-pt) · [🇨🇳 简体中文](Install-Home-Assistant-zh) · [🇵🇱 Polski](Install-Home-Assistant-pl) · [🇭🇷 Hrvatski](Install-Home-Assistant-hr) · [🇸🇮 Slovenščina](Install-Home-Assistant-sl) · [🇳🇴 Norsk bokmål](Install-Home-Assistant-nb) · [🇲🇾 Bahasa Melayu](Install-Home-Assistant-ms) · [🇮🇳 தமிழ்](Install-Home-Assistant-ta)
 
 # Installer Home Assistant-appen (add-on)
 
@@ -52,8 +52,8 @@ Klik på **Start**, derefter **Åbn web-UI**, og log ind med din Lymow-konto.
 > den browser.
 
 > **Førstegangsopsætning efter opdatering til v1.50.0** (den version, der tilføjede panelet i sidebjælken): hvis
-> panelet eller dine plæneklipper-entiteter ser forkerte ud lige efter opdateringen, så åbn Toolkittets **Home
-> Assistant**-opsætning, vælg **Ryd data** og derefter **Opsæt Home Assistant** igen — og **gentag det et
+> panelet eller dine plæneklipper-entiteter ser forkerte ud lige efter opdateringen, så åbn **Indstillinger → Home
+> Assistant → Home Assistant & automatiseringer**, slå kontakten **Slå Home Assistant & automatiseringer til** fra med **plæneklipper-enhederne og deres entiteter** og **dashboards og området Lawn** markeret, og slå den derefter til igen — og **gentag det et
 > par gange om nødvendigt**, indtil det kommer rent op. Det er en engangs-tilpasning efter ingress-
 > ændringen, ikke en fejl på din plæneklipper.
 

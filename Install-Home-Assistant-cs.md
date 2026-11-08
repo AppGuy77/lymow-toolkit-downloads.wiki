@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Install-Home-Assistant) · [🇳🇱 Nederlands](Install-Home-Assistant-nl) · [🇩🇪 Deutsch](Install-Home-Assistant-de) · [🇫🇷 Français](Install-Home-Assistant-fr) · [🇪🇸 Español](Install-Home-Assistant-es) · [🇩🇰 Dansk](Install-Home-Assistant-da) · [🇫🇮 Suomi](Install-Home-Assistant-fi) · [🇸🇪 Svenska](Install-Home-Assistant-sv) · **🇨🇿 Čeština** · [🇸🇰 Slovenčina](Install-Home-Assistant-sk) · [🇭🇺 Magyar](Install-Home-Assistant-hu) · [🇪🇪 Eesti](Install-Home-Assistant-et) · [🇱🇻 Latviešu](Install-Home-Assistant-lv) · [🇱🇹 Lietuvių](Install-Home-Assistant-lt) · [🇮🇹 Italiano](Install-Home-Assistant-it) · [🇵🇹 Português](Install-Home-Assistant-pt)
+🌐 [🇬🇧 English](Install-Home-Assistant) · [🇳🇱 Nederlands](Install-Home-Assistant-nl) · [🇩🇪 Deutsch](Install-Home-Assistant-de) · [🇫🇷 Français](Install-Home-Assistant-fr) · [🇪🇸 Español](Install-Home-Assistant-es) · [🇩🇰 Dansk](Install-Home-Assistant-da) · [🇫🇮 Suomi](Install-Home-Assistant-fi) · [🇸🇪 Svenska](Install-Home-Assistant-sv) · **🇨🇿 Čeština** · [🇸🇰 Slovenčina](Install-Home-Assistant-sk) · [🇭🇺 Magyar](Install-Home-Assistant-hu) · [🇪🇪 Eesti](Install-Home-Assistant-et) · [🇱🇻 Latviešu](Install-Home-Assistant-lv) · [🇱🇹 Lietuvių](Install-Home-Assistant-lt) · [🇮🇹 Italiano](Install-Home-Assistant-it) · [🇵🇹 Português](Install-Home-Assistant-pt) · [🇨🇳 简体中文](Install-Home-Assistant-zh) · [🇵🇱 Polski](Install-Home-Assistant-pl) · [🇭🇷 Hrvatski](Install-Home-Assistant-hr) · [🇸🇮 Slovenščina](Install-Home-Assistant-sl) · [🇳🇴 Norsk bokmål](Install-Home-Assistant-nb) · [🇲🇾 Bahasa Melayu](Install-Home-Assistant-ms) · [🇮🇳 தமிழ்](Install-Home-Assistant-ta)
 
 # Instalace aplikace pro Home Assistant (doplněk)
 
@@ -62,8 +62,8 @@ a šestimístný kód. Poté viz **[První spuštění a přihlášení](First-R
 > prohlížeč nepotřebuje.
 
 > **První nastavení po aktualizaci na v1.50.0** (vydání, které přidalo panel v postranní liště): pokud
-> panel nebo entity vaší sekačky vypadají hned po aktualizaci špatně, otevřete v Toolkitu nastavení **Home
-> Assistant**, zvolte **Clear Data** a poté znovu **Nastavit Home Assistant** — a **v případě potřeby to
+> panel nebo entity vaší sekačky vypadají hned po aktualizaci špatně, otevřete **Nastavení → Home
+> Assistant → Home Assistant a automatizace**, vypněte **Zapnout Home Assistant a automatizace** se zaškrtnutými položkami **zařízení sekaček a jejich entity** a **nástěnky a oblast Lawn**, pak ho znovu zapněte — a **v případě potřeby to
 > několikrát zopakujte**, dokud se vše nezobrazí správně. Jde o jednorázové usazení po změně ingressu,
 > ne o závadu vaší sekačky.
 

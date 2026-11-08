@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](FAQ) · [🇳🇱 Nederlands](FAQ-nl) · [🇩🇪 Deutsch](FAQ-de) · [🇫🇷 Français](FAQ-fr) · [🇪🇸 Español](FAQ-es) · [🇩🇰 Dansk](FAQ-da) · [🇫🇮 Suomi](FAQ-fi) · [🇸🇪 Svenska](FAQ-sv) · [🇨🇿 Čeština](FAQ-cs) · **🇸🇰 Slovenčina** · [🇭🇺 Magyar](FAQ-hu) · [🇪🇪 Eesti](FAQ-et) · [🇱🇻 Latviešu](FAQ-lv) · [🇱🇹 Lietuvių](FAQ-lt) · [🇮🇹 Italiano](FAQ-it) · [🇵🇹 Português](FAQ-pt)
+🌐 [🇬🇧 English](FAQ) · [🇳🇱 Nederlands](FAQ-nl) · [🇩🇪 Deutsch](FAQ-de) · [🇫🇷 Français](FAQ-fr) · [🇪🇸 Español](FAQ-es) · [🇩🇰 Dansk](FAQ-da) · [🇫🇮 Suomi](FAQ-fi) · [🇸🇪 Svenska](FAQ-sv) · [🇨🇿 Čeština](FAQ-cs) · **🇸🇰 Slovenčina** · [🇭🇺 Magyar](FAQ-hu) · [🇪🇪 Eesti](FAQ-et) · [🇱🇻 Latviešu](FAQ-lv) · [🇱🇹 Lietuvių](FAQ-lt) · [🇮🇹 Italiano](FAQ-it) · [🇵🇹 Português](FAQ-pt) · [🇨🇳 简体中文](FAQ-zh) · [🇵🇱 Polski](FAQ-pl) · [🇭🇷 Hrvatski](FAQ-hr) · [🇸🇮 Slovenščina](FAQ-sl) · [🇳🇴 Norsk bokmål](FAQ-nb) · [🇲🇾 Bahasa Melayu](FAQ-ms) · [🇮🇳 தமிழ்](FAQ-ta)
 
 # Často kladené otázky
 
@@ -17,8 +17,9 @@ podporovaný**. Nepýtajte sa naň podpory Lymow.
 Nie. Je bezplatný a s otvoreným zdrojovým kódom (GNU AGPL v3).
 
 **Nahrádza oficiálnu aplikáciu?**
-Nie — dopĺňa ju. Mapovanie (kreslenie, rozdeľovanie, spájanie zón) sa stále robí v oficiálnej
-aplikácii. Všetko ostatné je tu spravidla príjemnejšie.
+Nie — dopĺňa ju. Niektoré veci, napríklad aktualizácie firmvéru, sa stále robia v oficiálnej aplikácii. Úpravy
+mapy fungujú v oboch: od verzie v2.11.0 karta **[Ovládanie](Remote-Tab-sk)** v Toolkite premenúva, odstraňuje, spája a rozdeľuje
+zóny a pomocou **✏️ Upraviť mapu** vytvára zóny, zakázané oblasti a prechody jazdou kosačky.
 
 **Prídem o záruku?**
 S kosačkou komunikuje rovnako ako oficiálna aplikácia, cez váš vlastný účet. Za dodržiavanie
@@ -29,10 +30,10 @@ záručných podmienok a miestnych zákonov však zodpovedáte vy. Pozrite
 
 ### Môžem Toolkit používať vo svojom jazyku?
 
-Áno. Nastavenia → **Jazyk** ponúka 17 jazykov a rovnaký výber má aj prihlasovacia obrazovka.
+Áno. Nastavenia → **Jazyk** ponúka 24 jazykov a rovnaký výber má aj prihlasovacia obrazovka.
 Voľba sa ukladá na serveri, takže sa ňou riadi každé zariadenie, ktoré Toolkit otvorí. Stránky wiki,
 ktoré vo vašom jazyku existujú, sa z tlačidla 📚 otvárajú vo vašom jazyku; ešte nepreložené stránky
-sa otvoria v angličtine. Pozrite [Nastavenia](Settings-Tab#-language-).
+sa otvoria v angličtine. Pozrite [Nastavenia](Settings-Tab-sk#-jazyk-).
 
 ## Prevádzka
 
@@ -59,7 +60,7 @@ inštancia plus oficiálna aplikácia) sa budú striedavo vyhadzovať offline. V
 nemôže zasiahnuť tú nesprávnu.
 
 **Ktoré regióny sú podporované?**
-US, Európa, Sydney, Hongkong a Singapur — vyberte ten, do ktorého patrí váš účet Lymow.
+USA – východ (Ohio) — Amerika, Európa (Írsko), Ázia a Tichomorie (Sydney), Ázia a Tichomorie (Hongkong) a Ázia a Tichomorie (Singapur) — vyberte ten, do ktorého patrí váš účet Lymow.
 
 ---
 
@@ -95,10 +96,10 @@ ktoré kosačka orezala na maximum, takže nože bežali **stále na Turbo**.
 Zobrazovať názvy je poctivé. *Namerané* otáčky nájdete v diagnostike
 **[Rozšírené údaje](Advanced-Data-Tab-sk)**.
 
-**Prečo nemôžem zmeniť rýchlosť kosenia počas kosenia?**
-Neexistuje na to cloudový príkaz — v oficiálnej aplikácii je toto ovládanie iba cez Bluetooth. Rýchlosť
-kosenia sa uplatní na **začiatku** kosenia. Toolkit nezobrazuje posuvník, ktorý by
-nič nerobil.
+**Môžem zmeniť rýchlosť kosenia počas kosenia?**
+Áno, od verzie v2.13: kým kosenie beží, **Nastavenia kosačky** zobrazia panel **Len toto kosenie** — výška kosenia,
+rýchlosť kosenia a rýchlosť nožov pre aktuálne kosenie, bez zásahu do uložených nastavení zón. Ak zmenu použijete, kým
+kosačka kosí, kosačka sa pozastaví, zmenu vykoná a pokračuje; panel vám povie, či ju kosačka prijala.
 
 **Prečo sa hovorí o „presnosti“ (precision), a nie o „správnosti“ (accuracy)?**
 Pretože sú to dve rôzne veci a číslo, ktoré kosačka hlási, je tá prvá. **Presnosť**
@@ -114,7 +115,7 @@ na overenom hluchom mieste LoRa, kde sa kosačka spoľahlivo orientuje kamerou. 
 víťazí najprísnejšie nastavenie. Pozrite **[Teplotné mapy RTK a spojenia](RTK-and-Link-Heat-Maps-sk)**.
 
 **Moja stanica je v garáži a kosačka nevyjde. Čo mám nastaviť?**
-Zvýšte **Vynechať pri stanici** — je k dispozícii pre ochranu presnosti aj ochranu spojenia, až do
+Zvýšte **Preskočiť blízko stanice** — je k dispozícii pre ochranu presnosti aj ochranu spojenia, až do
 15 m. Vnútri tohto polomeru ochrany mlčia, a to je správne: vlastné dokovanie a výjazd Lymow používajú kameru, nie
 satelitný fix.
 
@@ -128,7 +129,7 @@ aby sa náhľad mapy aktualizoval počas ťahania, a práve preto tlačidlo Zru�
 nič neháda. Prerušené kosenie sa nepočíta.
 
 **Prečo je satelitná snímka posunutá oproti mojim zónam?**
-Satelitné snímky bývajú posunuté o pár metrov. Použite **🔓 Zamknúť / zarovnať snímky** a potiahnite
+Satelitné snímky bývajú posunuté o pár metrov. Použite **🔓 Odomknúť snímky** a potiahnite
 *snímku* na správne miesto — **vaše zóny sa nikdy nehýbu**. Zarovnanie je jedno nastavenie na lokalitu a poskytovateľa
 snímok, spoločné pre všetky kosačky v nej, každý prehliadač aj minimapy kamier. Pri dvoch alebo viacerých
 základniach RTK má každá základňa vlastné: **Nastavenia → Multiple RTK → Zarovnať snímky** *(v2.8.0)*.
@@ -139,15 +140,18 @@ to nedokáže vôbec.
 
 **Môžem premenovať zónu bez Bluetooth?**
 Áno, cez cloud, a Toolkit načíta mapu späť, aby potvrdil, že sa zmena uplatnila. Premenovanie
-sa zobrazí aj v oficiálnej aplikácii.
+sa zobrazí aj v oficiálnej aplikácii. Od verzie v2.11.0 karta **[Ovládanie](Remote-Tab-sk)** aj odstraňuje, spája a rozdeľuje
+zóny a **✏️ Upraviť mapu** vytvára nové zóny, zakázané oblasti a prechody a prekresľuje hranice jazdou
+kosačky so živým obrazom — všetko bez Bluetooth.
 
 **Podporuje kosenie iba obvodu alebo iba vnútra?**
 Poradie kosenia ponúka **Najprv vnútro**, **Najprv okraj** a **Iba vnútro**. Pozrite
 **[Nastavenia kosenia](Cutting-Settings-Explained-sk)**.
 
 **Môžem exportovať svoje údaje?**
-Áno — denníky RTK sa exportujú do CSV/TXT, Denník udalostí má **📋 Kopírovať** a **⬇️ Stiahnuť (.txt)** a zálohy máp
-si môžete stiahnuť ako `.zip` z prehliadača na počítači.
+Áno — denníky RTK sa exportujú do CSV/TXT, Denník udalostí má **📋 Kopírovať** a **⬇️ Stiahnuť (.txt)** a **Nastavenia → Zálohovanie
+a obnovenie → Stiahnuť nastavenia** uloží do jedného súboru všetky nastavenia spolu s vyfarbením pokosených plôch, záznamom čerstvosti a teplotnými mapami.
+Zálohy máp sú body obnovenia uložené vo vašom účte Lymow (**Nastavenia → Mapy**).
 
 ---
 
@@ -179,12 +183,13 @@ v dátovom priečinku Toolkitu na vašom počítači.
 
 **Je vzdialený odkaz bezpečný?**
 Sprístupňuje váš panel na internete, chránený vaším heslom panela. Používajte silné,
-jedinečné heslo, alebo zostaňte pri prístupe cez LAN/VPN. Je vypnutý, kým ho nezapnete. Pozrite
+jedinečné heslo, alebo zostaňte pri prístupe cez LAN/VPN. Predvolene je zapnutý; vypnite **Prístup mimo domova** (v lište hore na
+paneli) a odkaz sa vypne, nielen skryje. Pozrite
 **[Vzdialený prístup](Remote-Access-and-Phone-sk)**.
 
-**Prečo Windows Defender označuje súbor .exe?**
-Falošný poplach pri nepodpísanom inštalátore. Použite **`.msi`**. Podrobnosti v
-**[Inštalácia na Windows](Install-Windows-sk)**.
+**Prečo Windows Defender označil súbor .exe?**
+Falošný poplach pri nepodpísanom inštalátore. Súbor `.exe` sa už nezverejňuje — inštalátor pre Windows je **`.msi`**
+a Defender ho nechá na pokoji. Podrobnosti v **[Inštalácia na Windows](Install-Windows-sk)**.
 
 ---
 

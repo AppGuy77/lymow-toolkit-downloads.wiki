@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Install-Linux) · [🇳🇱 Nederlands](Install-Linux-nl) · [🇩🇪 Deutsch](Install-Linux-de) · [🇫🇷 Français](Install-Linux-fr) · [🇪🇸 Español](Install-Linux-es) · [🇩🇰 Dansk](Install-Linux-da) · [🇫🇮 Suomi](Install-Linux-fi) · [🇸🇪 Svenska](Install-Linux-sv) · [🇨🇿 Čeština](Install-Linux-cs) · [🇸🇰 Slovenčina](Install-Linux-sk) · [🇭🇺 Magyar](Install-Linux-hu) · [🇪🇪 Eesti](Install-Linux-et) · **🇱🇻 Latviešu** · [🇱🇹 Lietuvių](Install-Linux-lt) · [🇮🇹 Italiano](Install-Linux-it) · [🇵🇹 Português](Install-Linux-pt)
+🌐 [🇬🇧 English](Install-Linux) · [🇳🇱 Nederlands](Install-Linux-nl) · [🇩🇪 Deutsch](Install-Linux-de) · [🇫🇷 Français](Install-Linux-fr) · [🇪🇸 Español](Install-Linux-es) · [🇩🇰 Dansk](Install-Linux-da) · [🇫🇮 Suomi](Install-Linux-fi) · [🇸🇪 Svenska](Install-Linux-sv) · [🇨🇿 Čeština](Install-Linux-cs) · [🇸🇰 Slovenčina](Install-Linux-sk) · [🇭🇺 Magyar](Install-Linux-hu) · [🇪🇪 Eesti](Install-Linux-et) · **🇱🇻 Latviešu** · [🇱🇹 Lietuvių](Install-Linux-lt) · [🇮🇹 Italiano](Install-Linux-it) · [🇵🇹 Português](Install-Linux-pt) · [🇨🇳 简体中文](Install-Linux-zh) · [🇵🇱 Polski](Install-Linux-pl) · [🇭🇷 Hrvatski](Install-Linux-hr) · [🇸🇮 Slovenščina](Install-Linux-sl) · [🇳🇴 Norsk bokmål](Install-Linux-nb) · [🇲🇾 Bahasa Melayu](Install-Linux-ms) · [🇮🇳 தமிழ்](Install-Linux-ta)
 
 # Instalēšana Linux / Ubuntu / Raspberry Pi
 
@@ -91,7 +91,7 @@ Piemēram: `sudo LYMOW_NO_REMOTE=1 bash install.sh`
 ## Atjaunināšana
 
 Kopš **v1.44.0** Toolkit paziņo, kad iznākusi jauna versija, un var to instalēt jūsu vietā —
-**Iestatījumi → Atjauninājumi** vai ⚠️ galvenē. Lai tā vietā atjauninātu manuāli, lejupielādējiet jaunāko
+cilne **Atjauninājumi** vai ⚠️ galvenē. Lai tā vietā atjauninātu manuāli, lejupielādējiet jaunāko
 laidienu, izpakojiet to pāri vecajai mapei vai blakus tai un vēlreiz palaidiet `sudo bash install.sh`. Tas atkārtoti izmanto
 jūsu pieteikšanās datus un rezerves kopijas. Skatiet **[Atjaunināšana](Updating-lv)**.
 

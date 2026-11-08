@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](RTK-and-Link-Heat-Maps) · [🇳🇱 Nederlands](RTK-and-Link-Heat-Maps-nl) · [🇩🇪 Deutsch](RTK-and-Link-Heat-Maps-de) · [🇫🇷 Français](RTK-and-Link-Heat-Maps-fr) · [🇪🇸 Español](RTK-and-Link-Heat-Maps-es) · [🇩🇰 Dansk](RTK-and-Link-Heat-Maps-da) · [🇫🇮 Suomi](RTK-and-Link-Heat-Maps-fi) · [🇸🇪 Svenska](RTK-and-Link-Heat-Maps-sv) · [🇨🇿 Čeština](RTK-and-Link-Heat-Maps-cs) · **🇸🇰 Slovenčina** · [🇭🇺 Magyar](RTK-and-Link-Heat-Maps-hu) · [🇪🇪 Eesti](RTK-and-Link-Heat-Maps-et) · [🇱🇻 Latviešu](RTK-and-Link-Heat-Maps-lv) · [🇱🇹 Lietuvių](RTK-and-Link-Heat-Maps-lt) · [🇮🇹 Italiano](RTK-and-Link-Heat-Maps-it) · [🇵🇹 Português](RTK-and-Link-Heat-Maps-pt)
+🌐 [🇬🇧 English](RTK-and-Link-Heat-Maps) · [🇳🇱 Nederlands](RTK-and-Link-Heat-Maps-nl) · [🇩🇪 Deutsch](RTK-and-Link-Heat-Maps-de) · [🇫🇷 Français](RTK-and-Link-Heat-Maps-fr) · [🇪🇸 Español](RTK-and-Link-Heat-Maps-es) · [🇩🇰 Dansk](RTK-and-Link-Heat-Maps-da) · [🇫🇮 Suomi](RTK-and-Link-Heat-Maps-fi) · [🇸🇪 Svenska](RTK-and-Link-Heat-Maps-sv) · [🇨🇿 Čeština](RTK-and-Link-Heat-Maps-cs) · **🇸🇰 Slovenčina** · [🇭🇺 Magyar](RTK-and-Link-Heat-Maps-hu) · [🇪🇪 Eesti](RTK-and-Link-Heat-Maps-et) · [🇱🇻 Latviešu](RTK-and-Link-Heat-Maps-lv) · [🇱🇹 Lietuvių](RTK-and-Link-Heat-Maps-lt) · [🇮🇹 Italiano](RTK-and-Link-Heat-Maps-it) · [🇵🇹 Português](RTK-and-Link-Heat-Maps-pt) · [🇨🇳 简体中文](RTK-and-Link-Heat-Maps-zh) · [🇵🇱 Polski](RTK-and-Link-Heat-Maps-pl) · [🇭🇷 Hrvatski](RTK-and-Link-Heat-Maps-hr) · [🇸🇮 Slovenščina](RTK-and-Link-Heat-Maps-sl) · [🇳🇴 Norsk bokmål](RTK-and-Link-Heat-Maps-nb) · [🇲🇾 Bahasa Melayu](RTK-and-Link-Heat-Maps-ms) · [🇮🇳 தமிழ்](RTK-and-Link-Heat-Maps-ta)
 
 # Teplotné mapy RTK a spojenia
 
@@ -101,7 +101,7 @@ Takže:
 
 Limit a okruh okolo stanice používajú **tlačidlá ▼ ▲ s poľom, do ktorého môžete písať**, nie posuvník. Podržaním tlačidla sa pohybujete rýchlo; veľkosť kroku je jemnejšia, čím je číslo menšie, takže na 0,05 m sa trafíte rovnako ľahko ako na 87 m — čo by posuvník pokrývajúci celý rozsah nikdy nedokázal, najmä prstom.
 
-**Oba idú až do 100 m.** Pre trávnik to znie absurdne a pre trávnik to absurdné aj je. Existuje to pre stanice vnútri garáže, stodoly alebo schované za domom, kde kosačka môže hlásiť *desiatky metrov* neistoty, kým necúva von na otvorené priestranstvo. Nastaviť taký vysoký limit v podstate znamená povedať „tu nechráň“ — čo je presne správne na mieste, kde sa kosačka aj tak orientuje podľa kamery.
+**Limit ide až do 100 m; polomer okolo stanice až do 15 m.** Limit 100 m pre trávnik znie absurdne a pre trávnik to absurdné aj je. Existuje to pre stanice vnútri garáže, stodoly alebo schované za domom, kde kosačka môže hlásiť *desiatky metrov* neistoty, kým necúva von na otvorené priestranstvo. Nastaviť taký vysoký limit v podstate znamená povedať „tu nechráň“ — čo je presne správne na mieste, kde sa kosačka aj tak orientuje podľa kamery.
 
 > **Ak ste niekde nastavili voľný limit a aj tak sa pozastavuje**, uistite sa, že máte verziu v1.39 alebo
 > novšiu. Predtým veľmi zlé meranie spôsobilo, že Toolkit zvažoval naraz väčšinu vášho pozemku
@@ -114,15 +114,15 @@ Rovnaká myšlienka, uplatnená na **rádiové spojenie** — a pre väčšinu �
 
 Mŕtve miesta LoRa sledujú **terén**, nie váš trávnik. Za kôlňou, dolu svahom, za kamenným múrom: spojenie tam vypadne zakaždým a na mnohých z týchto miest kosačka naďalej výborne sleduje polohu podľa kamery. Zastaviť tam kosenie nie je bezpečnosť, je to len prerušenie. No o dve zóny ďalej, vedľa cesty, je prerušené spojenie naozaj dôvodom zastaviť.
 
-Takže každú zónu a prechod možno nastaviť na jedno z troch správaní:
+Takže každá zóna a prechod si ponecháva vaše globálne správanie, pokiaľ jej nedáte jedno z dvoch prepísaní:
 
 | Správanie | Čo sa tam stane |
 |---|---|
-| **Pozastaviť bežne** (predvolené) | Používa vaše globálne nastavenie ochrany spojenia |
-| **Iba pri úplnom výpadku** | Skutočný výpadok stále pozastaví; len *slabé* spojenie sa **tu** ignoruje |
+| *Bez prepísania* (predvolené) | Používa vaše globálne nastavenie ochrany spojenia. **Zrušiť prepísanie na vybraných** vráti miesto sem |
+| **Iba pri úplnom výpadku (ignorovať slabé)** | Skutočný výpadok stále pozastaví; len *slabé* spojenie sa **tu** ignoruje |
 | **Tu nikdy nepozastaviť** | Ochrana spojenia je pre toto miesto úplne vypnutá |
 
-- Vyberte zóny/prechody na mape, otvorte 📡 **Teplotná mapa spojenia ⚙️**, zvoľte správanie a stlačte **Uložiť správanie na vybrané**. Uložené miesta zobrazujú pri prejdení kurzorom odznak 📡.
+- Vyberte zóny/prechody na mape, otvorte 📡 **Teplotná mapa spojenia ⚙️**, zvoľte **Správanie pre vybrané** a stlačte **Uložiť správanie na vybrané**. Uložené miesta zobrazujú pri prejdení kurzorom odznak 📡.
 - Tam, kde by kosačka mohla byť naraz vo viacerých, platí **najprísnejšia** voľba — výnimka nikdy neprebije prísnejšieho suseda.
 - Nastavenie pre jednotlivú zónu môže byť vždy len *voľnejšie* než vaše globálne, nikdy nie prísnejšie.
 - **Preskočiť blízko stanice** funguje aj tu, z rovnakého dôvodu ako ochrana presnosti: stanica v budove je trvalé mŕtve miesto a pozastavenie tam nechá kosačku uviaznutú na jedinom mieste, z ktorého musí vedieť vyjsť.
@@ -139,7 +139,7 @@ Ochrany, ktoré na základe všetkého tohto konajú — pozastavujú a obnovuj�
 2. **Najprv sa pozrite na teplotnú mapu spojenia.** Akákoľvek trvalo zlá oblasť je problém s umiestnením základne alebo s terénom — vyriešte to skôr, než začnete ladiť čokoľvek iné.
 3. **Potom sa pozrite na teplotnú mapu presnosti.** Trvalo slabé miesta pod stromami alebo vedľa domu sú fyzika; naplánujte to okolo nich.
 4. **Nastavte limity presnosti pre jednotlivé zóny** — prísne tam, kde je chyba drahá, voľné tam, kde nie je.
-5. **Vyňmite potvrdené mŕtve miesta LoRa** — tie, ktoré teplotná mapa spojenia zakaždým ukazuje červené a kde viete, že kosačka pokračuje v poriadku. Najprv použite *Iba pri úplnom výpadku*; po *Tu nikdy nepozastaviť* siahnite len tam, kde ani úplný výpadok nespôsobuje problémy.
+5. **Vyňmite potvrdené mŕtve miesta LoRa** — tie, ktoré teplotná mapa spojenia zakaždým ukazuje červené a kde viete, že kosačka pokračuje v poriadku. Najprv použite *Iba pri úplnom výpadku (ignorovať slabé)*; po *Tu nikdy nepozastaviť* siahnite len tam, kde ani úplný výpadok nespôsobuje problémy.
 6. **Zapnite ochrany** v okne ⚙️ každej tepelnej mapy, aby kosačka naozaj pozastavila namiesto kosenia naslepo. Každá
    ochrana funguje sama o sebe — v Nastaveniach nemusí byť nič zapnuté a okno naživo ukazuje, čo ochrana vidí a čo by
    urobila.

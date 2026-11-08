@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Install-Windows) · [🇳🇱 Nederlands](Install-Windows-nl) · [🇩🇪 Deutsch](Install-Windows-de) · [🇫🇷 Français](Install-Windows-fr) · [🇪🇸 Español](Install-Windows-es) · [🇩🇰 Dansk](Install-Windows-da) · [🇫🇮 Suomi](Install-Windows-fi) · [🇸🇪 Svenska](Install-Windows-sv) · [🇨🇿 Čeština](Install-Windows-cs) · [🇸🇰 Slovenčina](Install-Windows-sk) · [🇭🇺 Magyar](Install-Windows-hu) · **🇪🇪 Eesti** · [🇱🇻 Latviešu](Install-Windows-lv) · [🇱🇹 Lietuvių](Install-Windows-lt) · [🇮🇹 Italiano](Install-Windows-it) · [🇵🇹 Português](Install-Windows-pt)
+🌐 [🇬🇧 English](Install-Windows) · [🇳🇱 Nederlands](Install-Windows-nl) · [🇩🇪 Deutsch](Install-Windows-de) · [🇫🇷 Français](Install-Windows-fr) · [🇪🇸 Español](Install-Windows-es) · [🇩🇰 Dansk](Install-Windows-da) · [🇫🇮 Suomi](Install-Windows-fi) · [🇸🇪 Svenska](Install-Windows-sv) · [🇨🇿 Čeština](Install-Windows-cs) · [🇸🇰 Slovenčina](Install-Windows-sk) · [🇭🇺 Magyar](Install-Windows-hu) · **🇪🇪 Eesti** · [🇱🇻 Latviešu](Install-Windows-lv) · [🇱🇹 Lietuvių](Install-Windows-lt) · [🇮🇹 Italiano](Install-Windows-it) · [🇵🇹 Português](Install-Windows-pt) · [🇨🇳 简体中文](Install-Windows-zh) · [🇵🇱 Polski](Install-Windows-pl) · [🇭🇷 Hrvatski](Install-Windows-hr) · [🇸🇮 Slovenščina](Install-Windows-sl) · [🇳🇴 Norsk bokmål](Install-Windows-nb) · [🇲🇾 Bahasa Melayu](Install-Windows-ms) · [🇮🇳 தமிழ்](Install-Windows-ta)
 
 # Paigaldamine Windowsis
 
@@ -10,18 +10,11 @@ alati töötavaks taustateenuseks.
 **[Uusimast väljalaskest](https://github.com/AppGuy77/lymow-toolkit-downloads/releases/latest)**
 võta:
 
-### ✅ `LymowToolkitSetup-vX.Y.Z.msi` — kasuta seda
+### ✅ `LymowToolkitSetup-vX.Y.Z.msi`
 
-`.msi` on soovitatav paigaldaja. Windows Defender jätab selle rahule.
-
-### `LymowToolkitSetup-vX.Y.Z.exe` — alternatiiv
-
-Sama programm, teine paigaldaja vorming. See on **allkirjastamata**, nii et Windows Defender võib näidata
-viirusehoiatust (sageli `Trojan:Script/Wacatac.H!ml`). **See on valehäire.** Tegu on teadaoleva
-masinõppe iseärasusega, mis tabab seda tüüpi allkirjastamata paigaldajaid kogu tööstusharus — see ei
-ole selle programmi eripära ja selles ei ole midagi pahatahtlikku. Ainus tõeline lahendus on tasuline
-koodiallkirjastamise sertifikaat. `.msi` väldib hoiatust täielikult ja just seepärast on see vaikevalik.
-Kui sul pole põhjust `.exe`-d eelistada, kasuta `.msi`-d.
+`.msi` on Windowsi paigaldaja — ainus, mis avaldatakse. Windows Defender jätab selle rahule.
+Vanemat `.exe`-paigaldajat enam ei väljastata; olemasolev `.exe`-paigaldus kolib ise üle `.msi`-le
+(vaata allpool **Uuendamine**).
 
 ## 2. Paigalda
 
@@ -37,7 +30,7 @@ Siin on, mida see tegelikult teeb:
 | Teenuse logi | `C:\ProgramData\Lymow\logs\service.log` |
 | Windowsi teenus | **`LymowToolkit`** — käivitub automaatselt arvuti käivitumisel |
 | Tulemüür | Sissetulevad reeglid **TCP 8787-8789 ja 8792-8799** (juhtpaneel: 8787 või järgmine vaba port) ja **UDP + TCP 18788-18799** (WiFi-kaamera pilt sinu võrgu teistes arvutites olevatele brauseritele) jaoks, et telefonid ja teised arvutid sinu Wi-Fi võrgus selleni jõuaksid *(v2.9)* |
-| Otseteed | Töölaud + Start-menüü: **Lymow Toolkit** (avab juhtpaneeli), **Lymow Tray** |
+| Otseteed | Töölaud: **Lymow Toolkit** (avab juhtpaneeli). Start-menüü: **Lymow Toolkit** ja **Lymow Toolkit — Read Me**. Kaust Startup: **Lymow Tray**, nii et salverakendus käivitub, kui Windowsi sisse logid |
 
 Sellega on kaasas oma Python, `go2rtc` (otsekaamera) ja `cloudflared` — midagi muud sa paigaldama ei pea.
 
@@ -57,7 +50,7 @@ Vaata **[Juurdepääs eemalt ja sinu telefon](Remote-Access-and-Phone-et)**.
 
 ## Salveikoon
 
-**Lymow Tray** on väike süsteemisalve haldur — see käivitub koos Windowsiga ja laseb sul teenust käivitada,
+**Lymow Tray** on väike süsteemisalve haldur — see käivitub, kui Windowsi sisse logid, ja laseb sul teenust käivitada,
 peatada ja taaskäivitada ning juhtpaneeli avada ilma teenuste konsooli puutumata.
 See on lihtsalt juhtpaneel: **Toolkit töötab edasi olenemata sellest, kas salveikoon on avatud või mitte**,
 sest tegeliku töö teeb ära `LymowToolkit` teenus.
@@ -88,8 +81,9 @@ Laadi alla uuem `.msi` ja käivita see — paigalda otse vana peale, mis tahes v
 teise peale. Sinu sisselogimine, kaardid ja seaded kaustas `C:\ProgramData\Lymow` säilivad. Vaata
 **[Uuendamine](Updating-et)**.
 
-> **Tuled vanalt `.exe` versioonilt?** Eemalda kõigepealt vana `.exe` paigaldus
-> Add/Remove Programs kaudu ja seejärel paigalda `.msi`.
+> **Tuled vanalt `.exe` versioonilt?** Lihtsalt käivita `.msi` (või vajuta **Uuenda kohe**, mis selle alla laadib). See
+> võtab üle sama `LymowToolkit` teenuse ja paigalduskausta ning eemaldab vana `.exe` kirje loendist
+> Add/Remove Programs; sinu andmed säilivad. Eelnevalt eemaldada pole vaja.
 
 ## Eemaldamine
 
@@ -102,4 +96,3 @@ sealhulgas seda, kuidas kustutada oma salvestatud andmed, mille eemaldaja meeleg
   käsuga `Get-Service LymowToolkit` ja vaata **[Tõrkeotsing](Troubleshooting-et)**.
 - **Töötab selles arvutis, aga mitte telefonist** → tulemüür või vale IP-aadress.
   **[Tõrkeotsing](Troubleshooting-et)** käib mõlemad läbi.
-- **Defender märgistas `.exe`-faili** → vaata märkust 1. sammus; kasuta `.msi`-d.

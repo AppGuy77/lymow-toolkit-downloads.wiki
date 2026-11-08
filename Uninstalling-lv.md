@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Uninstalling) · [🇳🇱 Nederlands](Uninstalling-nl) · [🇩🇪 Deutsch](Uninstalling-de) · [🇫🇷 Français](Uninstalling-fr) · [🇪🇸 Español](Uninstalling-es) · [🇩🇰 Dansk](Uninstalling-da) · [🇫🇮 Suomi](Uninstalling-fi) · [🇸🇪 Svenska](Uninstalling-sv) · [🇨🇿 Čeština](Uninstalling-cs) · [🇸🇰 Slovenčina](Uninstalling-sk) · [🇭🇺 Magyar](Uninstalling-hu) · [🇪🇪 Eesti](Uninstalling-et) · **🇱🇻 Latviešu** · [🇱🇹 Lietuvių](Uninstalling-lt) · [🇮🇹 Italiano](Uninstalling-it) · [🇵🇹 Português](Uninstalling-pt)
+🌐 [🇬🇧 English](Uninstalling) · [🇳🇱 Nederlands](Uninstalling-nl) · [🇩🇪 Deutsch](Uninstalling-de) · [🇫🇷 Français](Uninstalling-fr) · [🇪🇸 Español](Uninstalling-es) · [🇩🇰 Dansk](Uninstalling-da) · [🇫🇮 Suomi](Uninstalling-fi) · [🇸🇪 Svenska](Uninstalling-sv) · [🇨🇿 Čeština](Uninstalling-cs) · [🇸🇰 Slovenčina](Uninstalling-sk) · [🇭🇺 Magyar](Uninstalling-hu) · [🇪🇪 Eesti](Uninstalling-et) · **🇱🇻 Latviešu** · [🇱🇹 Lietuvių](Uninstalling-lt) · [🇮🇹 Italiano](Uninstalling-it) · [🇵🇹 Português](Uninstalling-pt) · [🇨🇳 简体中文](Uninstalling-zh) · [🇵🇱 Polski](Uninstalling-pl) · [🇭🇷 Hrvatski](Uninstalling-hr) · [🇸🇮 Slovenščina](Uninstalling-sl) · [🇳🇴 Norsk bokmål](Uninstalling-nb) · [🇲🇾 Bahasa Melayu](Uninstalling-ms) · [🇮🇳 தமிழ்](Uninstalling-ta)
 
 # Atinstalēšana
 
@@ -90,6 +90,6 @@ noņemiet `https://github.com/AppGuy77/lymow-toolkit-downloads`.
 ## Vispirms izveidojiet rezerves kopiju
 
 Ja ir kaut mazākā iespēja, ka atgriezīsieties, saglabāt ir vērts jūsu **kartes rezerves kopijas**. Sadaļā
-**[Iestatījumi](Settings-Tab-lv)** → Kartes izmantojiet **Dublēt pašreizējo karti**, lai pirms jebkā dzēšanas saglabātu katras kartes
+**[Iestatījumi](Settings-Tab-lv)** → Kartes izmantojiet **Dublēt pieslēgto pļāvēju**, lai pirms jebkā dzēšanas saglabātu katras kartes
 mākoņa atjaunošanas punktu — tie paliek jūsu kontā un tos var atjaunot vēlāk,
 pat jaunā instalācijā. Skatiet **[Kartes, zonas un rezerves kopijas](Maps-Zones-and-Backups-lv)**.

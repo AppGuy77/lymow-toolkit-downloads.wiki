@@ -1,8 +1,8 @@
-🌐 [🇬🇧 English](Push-Notifications) · [🇳🇱 Nederlands](Push-Notifications-nl) · [🇩🇪 Deutsch](Push-Notifications-de) · [🇫🇷 Français](Push-Notifications-fr) · [🇪🇸 Español](Push-Notifications-es) · [🇩🇰 Dansk](Push-Notifications-da) · [🇫🇮 Suomi](Push-Notifications-fi) · [🇸🇪 Svenska](Push-Notifications-sv) · [🇨🇿 Čeština](Push-Notifications-cs) · [🇸🇰 Slovenčina](Push-Notifications-sk) · **🇭🇺 Magyar** · [🇪🇪 Eesti](Push-Notifications-et) · [🇱🇻 Latviešu](Push-Notifications-lv) · [🇱🇹 Lietuvių](Push-Notifications-lt) · [🇮🇹 Italiano](Push-Notifications-it) · [🇵🇹 Português](Push-Notifications-pt)
+🌐 [🇬🇧 English](Push-Notifications) · [🇳🇱 Nederlands](Push-Notifications-nl) · [🇩🇪 Deutsch](Push-Notifications-de) · [🇫🇷 Français](Push-Notifications-fr) · [🇪🇸 Español](Push-Notifications-es) · [🇩🇰 Dansk](Push-Notifications-da) · [🇫🇮 Suomi](Push-Notifications-fi) · [🇸🇪 Svenska](Push-Notifications-sv) · [🇨🇿 Čeština](Push-Notifications-cs) · [🇸🇰 Slovenčina](Push-Notifications-sk) · **🇭🇺 Magyar** · [🇪🇪 Eesti](Push-Notifications-et) · [🇱🇻 Latviešu](Push-Notifications-lv) · [🇱🇹 Lietuvių](Push-Notifications-lt) · [🇮🇹 Italiano](Push-Notifications-it) · [🇵🇹 Português](Push-Notifications-pt) · [🇨🇳 简体中文](Push-Notifications-zh) · [🇵🇱 Polski](Push-Notifications-pl) · [🇭🇷 Hrvatski](Push-Notifications-hr) · [🇸🇮 Slovenščina](Push-Notifications-sl) · [🇳🇴 Norsk bokmål](Push-Notifications-nb) · [🇲🇾 Bahasa Melayu](Push-Notifications-ms) · [🇮🇳 தமிழ்](Push-Notifications-ta)
 
 # Push-értesítések 🔔
 
-Értesítések a telefon lezárt képernyőjén — **Feladat elindítva**, **Front lawn kész**, **Dokkolva, tölt**,
+Értesítések a telefon lezárt képernyőjén — **Nyírás elindítva**, **Zóna befejezve: Front lawn**, **Visszatérés a töltőállomásra tölteni — a feladat még hátravan**,
 **Hiba: …** — **telepítendő alkalmazás és Home Assistant nélkül**. A telefon saját böngészőjén
 keresztül mennek, ami ingyenes. *(v2.7.0)*
 
@@ -18,12 +18,12 @@ Nyissa meg a **Beállítások → Telefonos elérés és értesítések** részt
 1. **Biztonságos cím (https).** A böngészők csak https-oldalon engedélyezik a pusht, ezért a Toolkitet a
    **távoli hivatkozásáról** nyissa meg (a `mower-xxxx.lymowtk.cc` cím — lásd **[Távoli elérés és a telefon](Remote-Access-and-Phone-hu)**),
    ne a `http://192.168…` otthoni címről. Egy VPN ezen nem változtat: azzal is http-n köt ki.
-2. **Telepítve a kezdőképernyőre.** A telefonoknak az ikonjáról kell futtatniuk a Toolkitet.
+2. **A kezdőképernyő ikonjáról megnyitva.** A telefonoknak az ikonjáról kell futtatniuk a Toolkitet.
    - **Android:** koppintson a **Telepítés erre a telefonra** gombra — egy koppintás, és a telefon felajánlja a telepítést.
    - **iPhone:** az Apple-nek nincs telepítés gombja. Koppintson a **Mutassa, hogyan adjam hozzá az ikont** gombra a két koppintásért
      (Megosztás ⬆️ → **Hozzáadás a kezdőképernyőhöz**), majd nyissa meg a Toolkitet az új ikonról. A kapcsoló
      magától feloldódik.
-3. **Pusht támogató böngésző.** iPhone-on iOS 16.4 vagy újabb kell.
+3. **Ez a böngésző támogatja a pusht.** iPhone-on iOS 16.4 vagy újabb kell.
 4. **Nem a Home Assistanton belül.** A bővítményből inkább a távoli hivatkozást nyissa meg.
 
 Az oldal csak azt mutatja, ami az éppen használt eszközhöz illik: a telefon a saját bekapcsoló kártyáját és a
@@ -57,7 +57,7 @@ megérkeznek, azon a csatornán, amelyik be van kapcsolva, a fűnyíró nevével
 **egyetlen** értesítés: ha a Lymow üzenetet küld valamiről, a Toolkit ugyanarról az eseményről szóló saját üzenete már nem megy
 ki. Nincs külön kapcsoló — az értesítések vagy be vannak kapcsolva, vagy ki.
 
-Ehhez a Toolkit a fűnyíró **Lymow értesítési szintjét** **Összes** értéken tartja (Beállítások → Telefonos elérés és
+Ehhez a Toolkit a fűnyíró **Értesítési szint** beállítását **Összes** értéken tartja (Beállítások → Telefonos elérés és
 értesítések → **A Lymow saját értesítései**). Ez ugyanaz a beállítás, mint a hivatalos alkalmazásban, így mindkettő mindig
 ugyanazt az értéket mutatja, és azért van ott zárolva, mert a Toolkit ezeket az üzeneteket arra is használja, hogy felébredjen és
 cselekedjen (lásd: **[Részletes adatok](Advanced-Data-Tab-hu)** → Felhőforgalom). Hogy mi jut el a telefonjára, azt továbbra is a **Mely
@@ -82,7 +82,7 @@ cselekedjen (lásd: **[Részletes adatok](Advanced-Data-Tab-hu)** → Felhőforg
 ## Hibaelhárítás
 
 - **A gomb szürke marad.** Olvassa el a fölötte lévő ❌ sort: megnevezi az egyetlen javítandó dolgot.
-- **„Az értesítések le vannak tiltva ehhez a webhelyhez”.** Egyszer a Tiltás választ adta. Engedélyezze őket a
+- **„Az értesítések le vannak tiltva ehhez a webhelyhez a böngésző beállításaiban — engedélyezze őket, majd próbálja újra”.** Egyszer a Tiltás választ adta. Engedélyezze őket a
   telefon böngészőjének beállításaiban a Toolkit címéhez, majd jöjjön vissza.
 - **Egy telefon nem kap többé üzeneteket.** Nézze meg a sorát: egy kézbesíthetetlen üzenet ott mutatja
   az okot. Ha a push-szolgáltatás elutasította a telefon feliratkozását (az Apple ilyenkor *VapidPkHashMismatch* hibát jelez),

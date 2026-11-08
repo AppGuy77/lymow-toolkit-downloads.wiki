@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Updating) · [🇳🇱 Nederlands](Updating-nl) · [🇩🇪 Deutsch](Updating-de) · [🇫🇷 Français](Updating-fr) · [🇪🇸 Español](Updating-es) · [🇩🇰 Dansk](Updating-da) · [🇫🇮 Suomi](Updating-fi) · [🇸🇪 Svenska](Updating-sv) · [🇨🇿 Čeština](Updating-cs) · [🇸🇰 Slovenčina](Updating-sk) · **🇭🇺 Magyar** · [🇪🇪 Eesti](Updating-et) · [🇱🇻 Latviešu](Updating-lv) · [🇱🇹 Lietuvių](Updating-lt) · [🇮🇹 Italiano](Updating-it) · [🇵🇹 Português](Updating-pt)
+🌐 [🇬🇧 English](Updating) · [🇳🇱 Nederlands](Updating-nl) · [🇩🇪 Deutsch](Updating-de) · [🇫🇷 Français](Updating-fr) · [🇪🇸 Español](Updating-es) · [🇩🇰 Dansk](Updating-da) · [🇫🇮 Suomi](Updating-fi) · [🇸🇪 Svenska](Updating-sv) · [🇨🇿 Čeština](Updating-cs) · [🇸🇰 Slovenčina](Updating-sk) · **🇭🇺 Magyar** · [🇪🇪 Eesti](Updating-et) · [🇱🇻 Latviešu](Updating-lv) · [🇱🇹 Lietuvių](Updating-lt) · [🇮🇹 Italiano](Updating-it) · [🇵🇹 Português](Updating-pt) · [🇨🇳 简体中文](Updating-zh) · [🇵🇱 Polski](Updating-pl) · [🇭🇷 Hrvatski](Updating-hr) · [🇸🇮 Slovenščina](Updating-sl) · [🇳🇴 Norsk bokmål](Updating-nb) · [🇲🇾 Bahasa Melayu](Updating-ms) · [🇮🇳 தமிழ்](Updating-ta)
 
 # Frissítés
 
@@ -22,7 +22,7 @@ Az adatai mindkét esetben megmaradnak.
 
 ## A frissítési értesítés
 
-Villogó **⚠️** jelenik meg a fejlécben a **📖** mellett, ha új verzió érhető el. Kattintson rá, hogy lássa, mi
+Villogó **⚠️** jelenik meg a fejlécben, a **☕ Adományozás** után, ha új verzió érhető el. Kattintson rá, hogy lássa, mi
 változott, majd **Frissítés most** (Windows, macOS, Linux).
 
 Akkor is megjelenik, ha a fűnyíró offline, vagy egyetlen fűnyíró sincs csatlakoztatva *(v2.8.4)*: a Toolkit az oldal
@@ -45,8 +45,8 @@ A **v2.7.1**-től a Frissítések **saját lap**, az Áttekintés, a Távirány�
 
 | Beállítás | Mit csinál |
 |---|---|
-| **Frissítések keresése** | Azonnali ellenőrzés a következő ütemezett ellenőrzés megvárása helyett |
-| **Milyen gyakran** | Óránként, naponta, hetente, havonta – vagy soha |
+| **Frissítések keresése** (legördülő lista) | Milyen gyakran nézzen: 4 vagy 12 óránként, naponta, hetente, havonta – vagy soha |
+| **Frissítések keresése** (gomb) | Azonnali ellenőrzés a következő ütemezett ellenőrzés megvárása helyett |
 | **Frissítések automatikus telepítése** | A választott időpontban telepít. **A v2.8.1 minden telepítésen egyszer bekapcsolja**, értesítéssel – ha itt kikapcsolja, kikapcsolva marad |
 | **Telepítés ekkor** | Az automatikus telepítés napszaka – olyat válasszon, amikor a fűnyíró általában a töltőállomáson van |
 | **Visszalépési verzió** | Visszatérés egy korábbi verzióra |
@@ -77,8 +77,8 @@ Használja a **Frissítés most** gombot, vagy töltse le az újabb **`.msi`** f
 meglévőre telepít – bármelyik verzió bármelyik másikra –, és rendet rak maga után. A szolgáltatás magától
 újraindul, és a tálcaikon visszatér.
 
-Régi **`.exe`** telepítésről vált? Előbb távolítsa el a Beállítások → Alkalmazások alatt, majd telepítse az
-`.msi`-t.
+Régi **`.exe`** telepítésről vált? Használja a **Frissítés most** gombot, vagy futtassa az `.msi`-t – átveszi ugyanazt a szolgáltatást és
+telepítési mappát, és eltávolítja a régi `.exe` bejegyzést a Programok telepítése és törlése listából. Előtte nem kell eltávolítani semmit.
 
 **Lemezterület.** A v1.46.1-ig minden gép, amely valaha frissített, megőrizte az utoljára használt telepítőt –
 körülbelül **143 MB** a telepítési naplóval együtt –, és semmi nem távolította el. A v1.46.2-től mindkettő
@@ -143,12 +143,12 @@ services:
 Ezután `docker compose pull && docker compose up -d`. Ettől kezdve a frissítés egy letöltés.
 A `./data` mappa – bejelentkezés, beállítások, térképmentések – érintetlen marad.
 
-**Automatikus frissítéshez** futtassa mellette a [Watchtowert](https://containrrr.dev/watchtower/):
+**Automatikus frissítéshez** futtassa mellette a [Watchtowert](https://hub.docker.com/r/nickfedor/watchtower) (a karbantartott változatot, amelyet a Frissítések lap is használ):
 
 ```bash
 docker run -d --name watchtower --restart unless-stopped \
   -v /var/run/docker.sock:/var/run/docker.sock \
-  containrrr/watchtower --cleanup lymow-toolkit
+  nickfedor/watchtower --cleanup lymow-toolkit
 ```
 
 A `./data` mappát mindez nem érinti.

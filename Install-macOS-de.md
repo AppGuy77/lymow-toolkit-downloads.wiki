@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Install-macOS) · [🇳🇱 Nederlands](Install-macOS-nl) · **🇩🇪 Deutsch** · [🇫🇷 Français](Install-macOS-fr) · [🇪🇸 Español](Install-macOS-es) · [🇩🇰 Dansk](Install-macOS-da) · [🇫🇮 Suomi](Install-macOS-fi) · [🇸🇪 Svenska](Install-macOS-sv) · [🇨🇿 Čeština](Install-macOS-cs) · [🇸🇰 Slovenčina](Install-macOS-sk) · [🇭🇺 Magyar](Install-macOS-hu) · [🇪🇪 Eesti](Install-macOS-et) · [🇱🇻 Latviešu](Install-macOS-lv) · [🇱🇹 Lietuvių](Install-macOS-lt) · [🇮🇹 Italiano](Install-macOS-it) · [🇵🇹 Português](Install-macOS-pt)
+🌐 [🇬🇧 English](Install-macOS) · [🇳🇱 Nederlands](Install-macOS-nl) · **🇩🇪 Deutsch** · [🇫🇷 Français](Install-macOS-fr) · [🇪🇸 Español](Install-macOS-es) · [🇩🇰 Dansk](Install-macOS-da) · [🇫🇮 Suomi](Install-macOS-fi) · [🇸🇪 Svenska](Install-macOS-sv) · [🇨🇿 Čeština](Install-macOS-cs) · [🇸🇰 Slovenčina](Install-macOS-sk) · [🇭🇺 Magyar](Install-macOS-hu) · [🇪🇪 Eesti](Install-macOS-et) · [🇱🇻 Latviešu](Install-macOS-lv) · [🇱🇹 Lietuvių](Install-macOS-lt) · [🇮🇹 Italiano](Install-macOS-it) · [🇵🇹 Português](Install-macOS-pt) · [🇨🇳 简体中文](Install-macOS-zh) · [🇵🇱 Polski](Install-macOS-pl) · [🇭🇷 Hrvatski](Install-macOS-hr) · [🇸🇮 Slovenščina](Install-macOS-sl) · [🇳🇴 Norsk bokmål](Install-macOS-nb) · [🇲🇾 Bahasa Melayu](Install-macOS-ms) · [🇮🇳 தமிழ்](Install-macOS-ta)
 
 # Installation unter macOS
 
@@ -59,9 +59,9 @@ Doppelklicke **Lymow Toolkit** auf deinem Schreibtisch. Es öffnet **http://127.
 vorher den Dienst, falls er gestoppt ist. Dann folge
 **[Erster Start und Anmeldung](First-Run-and-Sign-In-de)**.
 
-Von deinem **iPhone/iPad** im selben WLAN verwendest du den Link `http://<IP-deines-Macs>:8787`, den
+Von deinem **iPhone/iPad** im selben WLAN verwendest du den Link `http://<your-Mac's-IP>:8787`, den
 `install.sh` ausgegeben hat, und dann den QR-Code in der App → **Zum Home-Bildschirm** , um es als
-App-Symbol zu behalten. (Die IP findest du unter  → Systemeinstellungen → WLAN → Details.) Wenn macOS
+App-Symbol zu behalten. (Die IP findest du unter Apple-Menü → Systemeinstellungen → WLAN → Details.) Wenn macOS
 fragt, ob eingehende Verbindungen erlaubt werden sollen, klicke auf **Erlauben**.
 
 ## Beenden
@@ -132,7 +132,7 @@ Lieber ein Container? Nimm stattdessen den **[Docker](Install-Docker-de)**-Downl
 ## Aktualisieren
 
 Ab v1.44.0 sagt dir das Toolkit, wenn eine neue Version da ist, und kann sie für dich installieren —
-**Einstellungen → Updates** oder das ⚠️ in der Kopfzeile. Um stattdessen von Hand zu aktualisieren, lade
+der Tab **Updates** oder das ⚠️ in der Kopfzeile. Um stattdessen von Hand zu aktualisieren, lade
 die neuere `lymow-mac`-Version herunter und führe erneut `sudo bash install.sh` aus; deine Anmeldung und
 Sicherungen werden übernommen. Siehe **[Aktualisieren](Updating-de)**.
 

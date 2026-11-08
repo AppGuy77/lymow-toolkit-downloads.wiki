@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Home) · **🇳🇱 Nederlands** · [🇩🇪 Deutsch](Home-de) · [🇫🇷 Français](Home-fr) · [🇪🇸 Español](Home-es) · [🇩🇰 Dansk](Home-da) · [🇫🇮 Suomi](Home-fi) · [🇸🇪 Svenska](Home-sv) · [🇨🇿 Čeština](Home-cs) · [🇸🇰 Slovenčina](Home-sk) · [🇭🇺 Magyar](Home-hu) · [🇪🇪 Eesti](Home-et) · [🇱🇻 Latviešu](Home-lv) · [🇱🇹 Lietuvių](Home-lt) · [🇮🇹 Italiano](Home-it) · [🇵🇹 Português](Home-pt)
+🌐 [🇬🇧 English](Home) · **🇳🇱 Nederlands** · [🇩🇪 Deutsch](Home-de) · [🇫🇷 Français](Home-fr) · [🇪🇸 Español](Home-es) · [🇩🇰 Dansk](Home-da) · [🇫🇮 Suomi](Home-fi) · [🇸🇪 Svenska](Home-sv) · [🇨🇿 Čeština](Home-cs) · [🇸🇰 Slovenčina](Home-sk) · [🇭🇺 Magyar](Home-hu) · [🇪🇪 Eesti](Home-et) · [🇱🇻 Latviešu](Home-lv) · [🇱🇹 Lietuvių](Home-lt) · [🇮🇹 Italiano](Home-it) · [🇵🇹 Português](Home-pt) · [🇨🇳 简体中文](Home-zh) · [🇵🇱 Polski](Home-pl) · [🇭🇷 Hrvatski](Home-hr) · [🇸🇮 Slovenščina](Home-sl) · [🇳🇴 Norsk bokmål](Home-nb) · [🇲🇾 Bahasa Melayu](Home-ms) · [🇮🇳 தமிழ்](Home-ta)
 
 # Lymow Toolkit Wiki
 
@@ -56,17 +56,18 @@ Ook: **[Bijwerken](Updating-nl)** · **[Verwijderen](Uninstalling-nl)**
 
 Twee of meer maaiers als één geheel: **[Vlootmodus](Fleet-Mode-nl)** — locaties, de vlootkaart, vlootbediening, tabbladen per maaier, de vlootkalender, het cameraraster en uitzendinstellingen.
 
-## Ermee werken — de vijf tabbladen
+## Ermee werken — de zes tabbladen
 
-Het dashboard heeft vijf tabbladen. Elk heeft hier zijn eigen pagina:
+Het dashboard heeft zes tabbladen. Elk heeft hier zijn eigen pagina:
 
 | Tabblad | Wat erop staat |
 |---|---|
 | 📊 **[Overzicht](Overview-Tab-nl)** | Livestatus, de kaart, overlays en de knoppen Maaien / Pauzeren / Laadstation |
-| 📷 **[Afstandsbediening](Remote-Tab-nl)** | Livecamera, zelf rijden, messen laten draaien, led, 4G aan/uit |
+| 📷 **[Afstandsbediening](Remote-Tab-nl)** | Livecamera, zelf rijden, messen laten draaien, verlichting, WiFi/4G-cameraverbinding, Kaart bewerken |
 | 🗓️ **[Kalender en planning](Calendar-and-Scheduling-nl)** | Kalender met maaigeschiedenis, versheid en de planner |
 | 📜 **[Geavanceerde gegevens](Advanced-Data-Tab-nl)** | Gebeurtenislogboek, diagnose, RTK-logs, exports |
 | ⚙️ **[Instellingen](Settings-Tab-nl)** | Veiligheidsbewakingen, kaartback-ups, account, nachtlampjes, **tijdzone**, eenheden, toegang op afstand |
+| ⬆️ **[Updates](Updating-nl)** | Controleren op updates, automatische updates, terugdraaien |
 
 ## Verder de diepte in
 
@@ -85,7 +86,7 @@ Het dashboard heeft vijf tabbladen. Elk heeft hier zijn eigen pagina:
 
 Elke term in de app wordt **in de app zelf** uitgelegd — tik op **📖** naast het versienummer. De lijst is per
 tabblad gegroepeerd, doorzoekbaar, schrijft elke afkorting voluit, legt uit wat de opties van elke instelling doen
-en behandelt alle 113 fout- en waarschuwingscodes van de maaier. Hij opent op het tabblad waar je al naar kijkt.
+en behandelt alle 152 fout- en waarschuwingscodes van de maaier. Hij opent op het tabblad waar je al naar kijkt.
 
 ## Als er iets misgaat
 
@@ -115,5 +116,4 @@ beter als [issue](https://github.com/AppGuy77/lymow-toolkit-downloads/issues/new
 ## Met dank aan
 
 **[d3dfantasy99/Lymow-HA](https://github.com/d3dfantasy99/Lymow-HA)** — de Home Assistant-integratie
-voor de Lymow One, en de gezaghebbende referentie voor het apparaatprotocol waarop dit project is gebouwd.
-Enorm bedankt aan dat project en zijn makers.
+voor de Lymow One, die dit project op weg heeft geholpen. Enorm bedankt aan dat project en zijn makers.

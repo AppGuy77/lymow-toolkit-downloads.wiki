@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](FAQ) · [🇳🇱 Nederlands](FAQ-nl) · [🇩🇪 Deutsch](FAQ-de) · [🇫🇷 Français](FAQ-fr) · [🇪🇸 Español](FAQ-es) · [🇩🇰 Dansk](FAQ-da) · [🇫🇮 Suomi](FAQ-fi) · [🇸🇪 Svenska](FAQ-sv) · [🇨🇿 Čeština](FAQ-cs) · [🇸🇰 Slovenčina](FAQ-sk) · [🇭🇺 Magyar](FAQ-hu) · **🇪🇪 Eesti** · [🇱🇻 Latviešu](FAQ-lv) · [🇱🇹 Lietuvių](FAQ-lt) · [🇮🇹 Italiano](FAQ-it) · [🇵🇹 Português](FAQ-pt)
+🌐 [🇬🇧 English](FAQ) · [🇳🇱 Nederlands](FAQ-nl) · [🇩🇪 Deutsch](FAQ-de) · [🇫🇷 Français](FAQ-fr) · [🇪🇸 Español](FAQ-es) · [🇩🇰 Dansk](FAQ-da) · [🇫🇮 Suomi](FAQ-fi) · [🇸🇪 Svenska](FAQ-sv) · [🇨🇿 Čeština](FAQ-cs) · [🇸🇰 Slovenčina](FAQ-sk) · [🇭🇺 Magyar](FAQ-hu) · **🇪🇪 Eesti** · [🇱🇻 Latviešu](FAQ-lv) · [🇱🇹 Lietuvių](FAQ-lt) · [🇮🇹 Italiano](FAQ-it) · [🇵🇹 Português](FAQ-pt) · [🇨🇳 简体中文](FAQ-zh) · [🇵🇱 Polski](FAQ-pl) · [🇭🇷 Hrvatski](FAQ-hr) · [🇸🇮 Slovenščina](FAQ-sl) · [🇳🇴 Norsk bokmål](FAQ-nb) · [🇲🇾 Bahasa Melayu](FAQ-ms) · [🇮🇳 தமிழ்](FAQ-ta)
 
 # KKK
 
@@ -17,8 +17,9 @@ seda**. Ära küsi selle kohta Lymow toelt.
 Ei. See on tasuta ja avatud lähtekoodiga (GNU AGPL v3).
 
 **Kas see asendab ametliku rakenduse?**
-Ei — see täiendab seda. Kaardistamine (tsoonide joonistamine, jagamine, ühendamine) toimub endiselt
-ametlikus rakenduses. Kõik muu on siin üldiselt mugavam.
+Ei — see täiendab seda. Mõnda asja, näiteks püsivara uuendusi, tehakse endiselt ametlikus rakenduses. Kaardi
+muutmine töötab mõlemas: alates v2.11.0 nimetab Toolkiti **[Kaugjuhtimise vahekaart](Remote-Tab-et)** tsoone ümber, kustutab, ühendab ja jagab
+neid ning loob nupuga **✏️ Muuda kaarti** tsoone, keelutsoone ja koridore, sõites niidukiga.
 
 **Kas see tühistab mu garantii?**
 See suhtleb sinu niidukiga täpselt samamoodi nagu ametlik rakendus, kasutades sinu enda kontot. Aga sina
@@ -29,10 +30,10 @@ vastutad garantiitingimuste ja kohalike seaduste järgimise eest. Vaata
 
 ### Kas ma saan Toolkiti kasutada oma keeles?
 
-Jah. Seaded → **Keel** pakub 17 keelt ja sisselogimiskuval on sama valija.
+Jah. Seaded → **Keel** pakub 24 keelt ja sisselogimiskuval on sama valija.
 Valik salvestatakse serverisse, nii et iga seade, mis Toolkiti avab, järgib seda. Sinu keeles olemasolevad
 wiki-lehed on 📚 nupu alt lingitud sinu keeles; veel tõlkimata lehed avanevad inglise keeles. Vaata
-[Seaded](Settings-Tab#-language-).
+[Seaded](Settings-Tab-et#-keel-).
 
 ## Käitamine
 
@@ -57,7 +58,7 @@ Jah. Vali niiduk päisest. Iga niiduki kaarti hoitakse rangelt eraldi, nii et k�
 niidukile minna.
 
 **Milliseid piirkondi toetatakse?**
-USA, Euroopa, Sydney, Hongkong ja Singapur — vali see, kuhu sinu Lymow konto kuulub.
+USA ida (Ohio) — Ameerika, Euroopa (Iirimaa), Aasia ja Vaikse ookeani piirkond (Sydney), Aasia ja Vaikse ookeani piirkond (Hongkong) ning Aasia ja Vaikse ookeani piirkond (Singapur) — vali see, kuhu sinu Lymow konto kuulub.
 
 ---
 
@@ -89,9 +90,10 @@ Sest just seda niiduk tegelikult vastu võtab — neli taset. Varasemad versioon
 mille niiduk piiras maksimumini, mis tähendas, et tera töötas **kogu aeg Turbo peal**. Nimede näitamine on
 aus. *Mõõdetud* pöörded on **[Täpsemate andmete](Advanced-Data-Tab-et)** diagnostikas.
 
-**Miks ma ei saa niitmiskiirust niitmise ajal muuta?**
-Selleks pole pilvekäsku — ametlikus rakenduses töötab see juhtnupp ainult Bluetoothi kaudu. Niitmiskiirus
-rakendub niitmise **alguses**. Toolkit ei näita liugurit, mis ei teeks midagi.
+**Kas ma saan niitmiskiirust niitmise ajal muuta?**
+Jah, alates v2.13: niitmise ajal näitab **Niiduki seaded** paneeli **Ainult see niitmine** — lõikekõrgus,
+niitmiskiirus ja terade kiirus käimasoleva niitmise jaoks, ilma sinu salvestatud tsooniseadeid puudutamata. Kui rakendad
+seda ajal, mil niiduk lõikab, paneb ta end pausile, teeb muudatuse ja jätkab; paneel ütleb, kas niiduk selle vastu võttis.
 
 **Miks öeldakse „täpsus“ (precision), mitte „õigsus“ (accuracy)?**
 Sest need on eri asjad ja niiduki teatatud number on neist esimene. **Täpsus** näitab, kui kitsalt niiduk
@@ -121,7 +123,7 @@ Värskus arvestab ainult tsoone, mille kohta **lõpetatud** niitmine tegelikult 
 ei arva kunagi. Katkestatud niitmine ei lähe arvesse.
 
 **Miks on satelliidipilt minu tsoonide suhtes nihkes?**
-Satelliidipildid on tavaliselt mõne meetri võrra nihkes. Kasuta **🔓 Lukusta / joonda pilt**, et lohistada
+Satelliidipildid on tavaliselt mõne meetri võrra nihkes. Kasuta **🔓 Ava satelliidipilt**, et lohistada
 *pilt* õigesse kohta — **sinu tsoonid ei liigu kunagi**. Joondus on üks seadistus asukoha ja satelliidipildi
 pakkuja kohta, mida jagavad kõik sealsed niidukid, iga brauser ja kaamera minikaardid. Kui sul on kaks või enam RTK
 tugijaama, saab iga tugijaam oma joonduse: **Seaded → Multiple RTK → Joonda satelliidipilt** *(v2.8.0)*.
@@ -132,15 +134,18 @@ rakendus ei suuda seda üldse.
 
 **Kas ma saan tsooni ilma Bluetoothita ümber nimetada?**
 Jah, pilve kaudu, ja Toolkit loeb kaardi tagasi, et kinnitada, et see rakendus. Uus nimi on näha ka
-ametlikus rakenduses.
+ametlikus rakenduses. Alates v2.11.0 saab **[Kaugjuhtimise vahekaardil](Remote-Tab-et)** tsoone ka kustutada, ühendada ja jagada,
+ning **✏️ Muuda kaarti** loob uusi tsoone, keelutsoone ja koridore ning joonistab piire ümber, sõites niidukiga
+reaalajapildi järgi — kõik ilma Bluetoothita.
 
 **Kas see toetab ainult perimeetri või ainult sisemuse niitmist?**
 Niitmise järjekord pakub valikuid **Sisemus enne**, **Perimeeter enne** ja **Ainult sisemus**. Vaata
 **[Lõikeseaded](Cutting-Settings-Explained-et)**.
 
 **Kas ma saan oma andmed eksportida?**
-Jah — RTK logid saab eksportida CSV/TXT-failina, Sündmuste logis on nupud **📋 Kopeeri** ja **⬇️ Laadi alla (.txt)** ning kaardi
-varukoopiad saab lauaarvuti brauserist `.zip`-failina alla laadida.
+Jah — RTK logid saab eksportida CSV/TXT-failina, Sündmuste logis on nupud **📋 Kopeeri** ja **⬇️ Laadi alla (.txt)** ning **Seaded → Varunda
+ja taasta → Laadi seaded alla** salvestab ühte faili kõik seaded pluss niidetud ala värvi, värskuse andmed ja soojuskaardid.
+Kaardi varukoopiad on taastepunktid, mida hoitakse sinu Lymow kontol (**Seaded → Kaardid**).
 
 ---
 
@@ -171,12 +176,13 @@ jäävad Toolkiti andmekausta sinu arvutis.
 
 **Kas kauglink on turvaline?**
 See avab sinu töölaua internetti, kaitstuna sinu töölaua parooliga. Kasuta tugevat ja unikaalset parooli
-või jää LAN/VPN-ligipääsu juurde. See on väljas, kuni sa selle ise sisse lülitad. Vaata
+või jää LAN/VPN-ligipääsu juurde. See on vaikimisi sees; lülita **Juurdepääs eemalt** välja (töölaua ülaosas olevas
+ribas) ja link suletakse, mitte ei peideta lihtsalt ära. Vaata
 **[Juurdepääs eemalt](Remote-Access-and-Phone-et)**.
 
-**Miks Windows Defender märgib .exe-faili ohtlikuks?**
-Allkirjastamata paigaldaja valehäire. Kasuta **`.msi`**-faili. Üksikasjad lehel
-**[Paigaldamine Windowsile](Install-Windows-et)**.
+**Miks Windows Defender märkis .exe-faili ohtlikuks?**
+Allkirjastamata paigaldaja valehäire. `.exe`-faili enam ei avaldata — Windowsi paigaldaja on **`.msi`**,
+ja Defender jätab selle rahule. Üksikasjad lehel **[Paigaldamine Windowsile](Install-Windows-et)**.
 
 ---
 

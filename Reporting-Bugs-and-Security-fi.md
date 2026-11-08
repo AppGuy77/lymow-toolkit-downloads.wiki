@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Reporting-Bugs-and-Security) · [🇳🇱 Nederlands](Reporting-Bugs-and-Security-nl) · [🇩🇪 Deutsch](Reporting-Bugs-and-Security-de) · [🇫🇷 Français](Reporting-Bugs-and-Security-fr) · [🇪🇸 Español](Reporting-Bugs-and-Security-es) · [🇩🇰 Dansk](Reporting-Bugs-and-Security-da) · **🇫🇮 Suomi** · [🇸🇪 Svenska](Reporting-Bugs-and-Security-sv) · [🇨🇿 Čeština](Reporting-Bugs-and-Security-cs) · [🇸🇰 Slovenčina](Reporting-Bugs-and-Security-sk) · [🇭🇺 Magyar](Reporting-Bugs-and-Security-hu) · [🇪🇪 Eesti](Reporting-Bugs-and-Security-et) · [🇱🇻 Latviešu](Reporting-Bugs-and-Security-lv) · [🇱🇹 Lietuvių](Reporting-Bugs-and-Security-lt) · [🇮🇹 Italiano](Reporting-Bugs-and-Security-it) · [🇵🇹 Português](Reporting-Bugs-and-Security-pt)
+🌐 [🇬🇧 English](Reporting-Bugs-and-Security) · [🇳🇱 Nederlands](Reporting-Bugs-and-Security-nl) · [🇩🇪 Deutsch](Reporting-Bugs-and-Security-de) · [🇫🇷 Français](Reporting-Bugs-and-Security-fr) · [🇪🇸 Español](Reporting-Bugs-and-Security-es) · [🇩🇰 Dansk](Reporting-Bugs-and-Security-da) · **🇫🇮 Suomi** · [🇸🇪 Svenska](Reporting-Bugs-and-Security-sv) · [🇨🇿 Čeština](Reporting-Bugs-and-Security-cs) · [🇸🇰 Slovenčina](Reporting-Bugs-and-Security-sk) · [🇭🇺 Magyar](Reporting-Bugs-and-Security-hu) · [🇪🇪 Eesti](Reporting-Bugs-and-Security-et) · [🇱🇻 Latviešu](Reporting-Bugs-and-Security-lv) · [🇱🇹 Lietuvių](Reporting-Bugs-and-Security-lt) · [🇮🇹 Italiano](Reporting-Bugs-and-Security-it) · [🇵🇹 Português](Reporting-Bugs-and-Security-pt) · [🇨🇳 简体中文](Reporting-Bugs-and-Security-zh) · [🇵🇱 Polski](Reporting-Bugs-and-Security-pl) · [🇭🇷 Hrvatski](Reporting-Bugs-and-Security-hr) · [🇸🇮 Slovenščina](Reporting-Bugs-and-Security-sl) · [🇳🇴 Norsk bokmål](Reporting-Bugs-and-Security-nb) · [🇲🇾 Bahasa Melayu](Reporting-Bugs-and-Security-ms) · [🇮🇳 தமிழ்](Reporting-Bugs-and-Security-ta)
 
 # Virheiden ja tietoturvaongelmien ilmoittaminen
 
@@ -83,7 +83,8 @@ Tuo palaute tekee **[turvavahdeista](Safety-Guards-and-Auto-Recovery-fi)** parem
 
 - **Laitevioissa, takuussa ja korjauksissa** → ota yhteyttä Lymow'hun. Tämä on riippumaton yhteisö-
   projekti, jolla ei ole heihin mitään suhdetta.
-- **Kartoitusongelmissa** (alueiden piirtäminen, jakaminen, yhdistäminen) → se tehdään virallisessa
-  Lymow-sovelluksessa Bluetoothin yli.
+- **Kartoitusongelmat virallisessa Lymow-sovelluksessa** → ota yhteyttä Lymowiin. Toolkitin
+  **[Kauko-ohjaus-välilehdeltä](Remote-Tab-fi)** tehdyt karttamuokkaukset (alueiden nimeäminen uudelleen, poistaminen, yhdistäminen ja jakaminen sekä ✏️ Muokkaa karttaa, v2.11.0) ovat
+  Toolkitin omia — ilmoita niiden ongelmista täällä.
 - **Laiteohjelmiston virheissä** → toolkit raportoi, mitä leikkuri kertoo; se ei voi muuttaa laite-
   ohjelmiston käyttäytymistä.

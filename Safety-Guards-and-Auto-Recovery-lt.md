@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Safety-Guards-and-Auto-Recovery) · [🇳🇱 Nederlands](Safety-Guards-and-Auto-Recovery-nl) · [🇩🇪 Deutsch](Safety-Guards-and-Auto-Recovery-de) · [🇫🇷 Français](Safety-Guards-and-Auto-Recovery-fr) · [🇪🇸 Español](Safety-Guards-and-Auto-Recovery-es) · [🇩🇰 Dansk](Safety-Guards-and-Auto-Recovery-da) · [🇫🇮 Suomi](Safety-Guards-and-Auto-Recovery-fi) · [🇸🇪 Svenska](Safety-Guards-and-Auto-Recovery-sv) · [🇨🇿 Čeština](Safety-Guards-and-Auto-Recovery-cs) · [🇸🇰 Slovenčina](Safety-Guards-and-Auto-Recovery-sk) · [🇭🇺 Magyar](Safety-Guards-and-Auto-Recovery-hu) · [🇪🇪 Eesti](Safety-Guards-and-Auto-Recovery-et) · [🇱🇻 Latviešu](Safety-Guards-and-Auto-Recovery-lv) · **🇱🇹 Lietuvių** · [🇮🇹 Italiano](Safety-Guards-and-Auto-Recovery-it) · [🇵🇹 Português](Safety-Guards-and-Auto-Recovery-pt)
+🌐 [🇬🇧 English](Safety-Guards-and-Auto-Recovery) · [🇳🇱 Nederlands](Safety-Guards-and-Auto-Recovery-nl) · [🇩🇪 Deutsch](Safety-Guards-and-Auto-Recovery-de) · [🇫🇷 Français](Safety-Guards-and-Auto-Recovery-fr) · [🇪🇸 Español](Safety-Guards-and-Auto-Recovery-es) · [🇩🇰 Dansk](Safety-Guards-and-Auto-Recovery-da) · [🇫🇮 Suomi](Safety-Guards-and-Auto-Recovery-fi) · [🇸🇪 Svenska](Safety-Guards-and-Auto-Recovery-sv) · [🇨🇿 Čeština](Safety-Guards-and-Auto-Recovery-cs) · [🇸🇰 Slovenčina](Safety-Guards-and-Auto-Recovery-sk) · [🇭🇺 Magyar](Safety-Guards-and-Auto-Recovery-hu) · [🇪🇪 Eesti](Safety-Guards-and-Auto-Recovery-et) · [🇱🇻 Latviešu](Safety-Guards-and-Auto-Recovery-lv) · **🇱🇹 Lietuvių** · [🇮🇹 Italiano](Safety-Guards-and-Auto-Recovery-it) · [🇵🇹 Português](Safety-Guards-and-Auto-Recovery-pt) · [🇨🇳 简体中文](Safety-Guards-and-Auto-Recovery-zh) · [🇵🇱 Polski](Safety-Guards-and-Auto-Recovery-pl) · [🇭🇷 Hrvatski](Safety-Guards-and-Auto-Recovery-hr) · [🇸🇮 Slovenščina](Safety-Guards-and-Auto-Recovery-sl) · [🇳🇴 Norsk bokmål](Safety-Guards-and-Auto-Recovery-nb) · [🇲🇾 Bahasa Melayu](Safety-Guards-and-Auto-Recovery-ms) · [🇮🇳 தமிழ்](Safety-Guards-and-Auto-Recovery-ta)
 
 # Saugos apsaugos ir automatinis atkūrimas
 
@@ -27,7 +27,7 @@ parinktis **Vienodi nustatymai visoms vejapjovėms** skilties Įspėjimai ir kla
 *(v1.46)* Skiltyje **Nustatymai → Įspėjimai ir klaidos** vejapjovės pranešamos klaidos ir įspėjimai
 sugrupuoti pagal mašinos dalį, iš kurios jie kyla — **Peiliai ir pjovimas, Pavara ir ratai, Įstrigimas, praslydimas ir
 kliūtys, Stotelė, įkrovimas ir akumuliatorius, Navigacija ir maršrutas, RTK ir pozicionavimas, Jutikliai ir kamera, Vidiniai ir
-nežinomi sustojimai**, bei užrakinta grupė **Kritiniai saugai (nepaleidžiami iš naujo)**.
+nežinomi sustojimai**, **Kiti gedimai** (visi likę kodai, kuriuos vejapjovė gali pranešti) bei užrakinta grupė **Kritiniai saugai (nepaleidžiami iš naujo)**.
 Atverkite kategoriją, kad pamatytumėte, ką reiškia kiekvienas gedimas, ir pasirinkite du dalykus: ar Toolkit paleidžia pjovimą iš naujo
 dėl jo, ir **kiek kartų**.
 
@@ -40,10 +40,13 @@ vejapjovė elgiasi be įdiegto Toolkit.
 
 ### Numatytai įjungta
 
-Dėl kiekvieno gedimo, kurį Toolkit gali įvardyti, pjovimas pagal numatytuosius nustatymus paleidžiamas iš naujo — **išjunkite** tuos,
-kuriuos norėtumėte apžiūrėti patys. Šešios eilutės iš pradžių **išjungtos**: **Sustojo, gedimo kodas nepraneštas**, **Kodas, kurio Toolkit
-neatpažįsta** *(v2.8.0)*, **Peilių viršsrovis (#78)**, **Kelis kartus nepavyko inicijuoti (#85)**, **Peiliai
-įstrigo tankioje žolėje (#89)** ir **Peiliai perkaito (#90)**.
+Dėl daugumos gedimų pjovimas pagal numatytuosius nustatymus paleidžiamas iš naujo — **išjunkite** tuos,
+kuriuos norėtumėte apžiūrėti patys. Šie iš pradžių **išjungti**: **Sustojo, gedimo kodas nepraneštas**, **Kodas, kurio Toolkit
+neatpažįsta** *(v2.8.0)*, **Peilių viršsrovis (E#78)**, **Kelis kartus nepavyko inicijuoti (E#85)**, **Peiliai
+įstrigo tankioje žolėje (E#89)**, **Peiliai perkaito (E#90)** ir kodai, kuriuos Toolkit pirmą kartą įvardijo v2.8.6 — akumuliatoriaus, atnaujinimo, WiFi,
+Bluetooth, žemėlapio, koridoriaus ir jutiklių gedimai skiltyje **Kiti gedimai** — kurie toliau elgiasi kaip neatpažintas
+kodas (taigi paleidžiami iš naujo tik tada, jei buvote įjungę **Kodas, kurio Toolkit neatpažįsta**). Kiekviena eilutė
+rodo, ar ji įjungta.
 
 **Kodas, kurio Toolkit neatpažįsta** apima bet kurį gedimo kodą, kuriam Toolkit neturi pavadinimo. Niekas negali pasakyti, ar
 saugu paleisti iš naujo dėl tokio kodo — paaiškėjo, kad du iš jų reiškia „už žemėlapio ribų“, ir dėl jų vejapjovė vėl ir vėl važiuodavo į
@@ -87,16 +90,16 @@ perkelti.
 | Buvo | Dabar |
 |---|---|
 | Įtraukti peilių įspėjimus į stebėjimą | W#11 / W#12 / W#13 / W#32 eilutės skiltyje **Peiliai ir pjovimas** |
-| Automatiškai šalinti buferio užstrigimą (E44) + Maks. E44 šalinimo bandymai | Eilutė **Buferis užstrigo (#44)** skiltyje Kliūtys ir buferis |
+| Automatiškai šalinti buferio užstrigimą (E44) + Maks. E44 šalinimo bandymai | Eilutė **Buferis užstrigo (E#44)** skiltyje Kliūtys ir buferis |
 | Maks. paleidimų iš naujo bandymai (viena riba viskam) | Kiekvieno gedimo savas skaičius |
-| Išsikrovus akumuliatoriui (#31) grįžti į stotelę | Eilutė **Akumuliatorius senka (#31)** — ji grįžta krautis, todėl neturi bandymų skaičiaus |
+| Išsikrovus akumuliatoriui (#31) grįžti į stotelę | Eilutė **Žemas akumuliatoriaus lygis (E#31)** — ji grįžta krautis, todėl neturi bandymų skaičiaus |
 
-**Variklio perkaitimas (#2)** ir **Peilio per aukšta temperatūra (W#11)** iki v1.46 buvo bandomi iš naujo kaip ir bet kas
-kita, o dabar laukia jūsų, nebent juos įjungtumėte.
+**Variklis perkaito (E#2)** ir **Peiliai perkaito (W#11)** nuo v1.46 laukė jūsų; nuo v1.55.0 jie pagal numatytuosius
+nustatymus paleidžiami iš naujo kaip ir kiti įvardyti gedimai — išjunkite jų eilutes, jei norėtumėte juos patikrinti patys.
 
 ### RTK gedimų atkūrimas
 
-Programinės aparatinės įrangos pačios RTK ir pozicionavimo **klaidos** dabar yra įprastos eilutės klaidų sąraše skiltyje **RTK ir pozicionavimas**, paleidžiamos iš naujo, nebent jas atmesite — Žemėlapio kortelėje nebėra atskiro jungiklio. Kas jose ypatinga, nesikeičia: blogas fix yra **būsena, o ne įvykis**, todėl jo išvalymas, kol fix vis dar blogas, tik jį vėl sukelia. Todėl Toolkit prieš kiekvieną bandymą laukia, kol fix grįš ir **išliks**, o sulaikytas bandymas nieko nekainuoja. Tai kitkas nei tikslumo ir ryšio sargai žemiau — jie stebi išmatuotą kokybę ir laukia, kol ji **atsigaus**, neskaičiuodami.
+Programinės aparatinės įrangos pačios RTK ir pozicionavimo **klaidos** dabar yra įprastos eilutės klaidų sąraše skiltyje **RTK ir pozicionavimas**, paleidžiamos iš naujo, nebent jas atmesite — Žemėlapio kortelėje nebėra atskiro jungiklio *(v1.55.0)*. Kas jose ypatinga, nesikeičia: blogas fix yra **būsena, o ne įvykis**, todėl jo išvalymas, kol fix vis dar blogas, tik jį vėl sukelia. Todėl Toolkit prieš kiekvieną bandymą laukia, kol fix grįš ir **išliks**, o sulaikytas bandymas nieko nekainuoja. Tai kitkas nei tikslumo ir ryšio sargai žemiau — jie stebi išmatuotą kokybę ir laukia, kol ji **atsigaus**, neskaičiuodami.
 
 ## 🛟 Pakelti deką, kad išsilaisvintų
 
@@ -131,12 +134,13 @@ Ji pristabdo vejapjovę ir atkuria tais pačiais nustatymais kaip aukščiau.
 
 Būtent ši apsaugo peilio variklį nuo perkaitimo šlapioje, tankioje žolėje.
 
-## Buferio užstrigimas (klaida 44 / „E44“)
+## Buferis užstrigo (E#44)
 
-Dažniausias **klaidingas pavojaus signalas** šiose mašinose. Kai įjungta, Toolkit jį **pašalina ir
-tęsia**, bandydamas kas kelias sekundes — jūs nustatote, kiek bandymų, arba neribotai.
+Dažniausias **klaidingas pavojaus signalas** šiose mašinose. Jo eilutė yra **Buferis užstrigo (E#44)** skiltyje **Įstrigimas,
+praslydimas ir kliūtys → Kliūtys ir buferis**, pagal numatytuosius nustatymus įjungta: Toolkit jį **pašalina ir tęsia**, iki tiek
+kartų, kiek nustatyta toje eilutėje (1–100; tuščia reiškia bendrąjį **Bandymai**).
 
-Nuo v1.45.0 jis pirmiausia palaukia **Laukti prieš paleidžiant iš naujo (sekundės)**, kaip ir kiekvienas kitas gedimas. Anksčiau
+Nuo v1.45.0 jis pirmiausia palaukia **Laukti prieš paleidžiant iš naujo (sek.)**, kaip ir kiekvienas kitas gedimas. Anksčiau
 jis pašalindavo iškart, kad ir ką ten būtumėte nustatę, dėl to nustatymas atrodydavo sugedęs.
 
 ## Įstrigimas / pasipriešinimas („laisvinasi“)
@@ -158,9 +162,9 @@ ką praneša vejapjovė.
 
 Apsauga veikia savarankiškai: Nustatymuose niekas neturi būti įjungta. Paleidiklius renkatės jūs:
 
-- **„blogiau nei“ tikslumo** slankiklis
-- **pauzė esant Float** fiksacijai (vejapjovės Float rodmuo, maždaug 40 cm)
-- **pauzė, kai Nėra pozicijos** (visai nėra palydovinės fiksacijos arba tik paprastas GPS metrų tikslumu). Vertinama pagal du rodmenis: vejapjovės pozicionavimo žymę ir paties RTK imtuvo būseną, kurios apsauga klausia kas kelias sekundes — šviežias imtuvo rodmuo Fiksuota arba Float laikomas fiksacija, nes vien žymė po kiekvieno išvažiavimo iš stotelės 5–30 sekundžių rodo Tik GPS, kol imtuvas lieka Fiksuota centimetrų tikslumu (v2.2.2)
+- slankiklis **Pristabdyti, jei tikslumas prastesnis nei**
+- **Pristabdyti ir esant Float pozicijai** (vejapjovės Float rodmuo, maždaug 40 cm)
+- **Pristabdyti ir nesant pozicijos** (visai nėra palydovinės fiksacijos arba tik paprastas GPS metrų tikslumu). Vertinama pagal du rodmenis: vejapjovės pozicionavimo žymę ir paties RTK imtuvo būseną, kurios apsauga klausia kas kelias sekundes — šviežias imtuvo rodmuo Fiksuota arba Float laikomas fiksacija, nes vien žymė po kiekvieno išvažiavimo iš stotelės 5–30 sekundžių rodo Tik GPS, kol imtuvas lieka Fiksuota centimetrų tikslumu (v2.2.2)
 
 Dvi papildomos taisyklės lieka pilkos, kol neįjungta pati apsauga — parinkties niekada negalima įjungti be jai
 reikalingo jungiklio, o palietus pilką parinktį nurodomas tas jungiklis. Langas gyvai rodo, ką apsauga mato ir ką
@@ -190,11 +194,11 @@ ir tai kita problema nei prasta palydovinė pozicija — todėl tai atskira apsa
 - Ji sąmoningai **negrįš automatiškai į stotelę**, nes grįžimui į stotelę ryšys taip pat reikalingas.
 - Pasirinktinai: *pristabdyti ir tada, kai ryšys tik silpnas*, ne tik visiškai nutrūkęs.
 - **Kiekvienai zonai ir kiekvienam koridoriui:** LoRa mirusios zonos priklauso nuo reljefo, ir daugelyje jų vejapjovė
-  puikiai orientuojasi savo kamera — todėl kiekvieną zoną ar koridorių galima nustatyti **pristabdyti kaip įprasta**, **tik
-  visiškai nutrūkus** (ten ignoruoti silpną ryšį) arba **niekada čia nepristabdyti**. Kur jie persidengia, laimi griežčiausias,
+  puikiai orientuojasi savo kamera — todėl kiekviena zona ar koridorius gali laikytis jūsų bendrojo nustatymo (be perrašymo, numatytoji) arba
+  būti nustatyti **Tik visiškai nutrūkus (ignoruoti silpną)** arba **Čia niekada nepristabdyti**. Kur jie persidengia, laimi griežčiausias,
   o kiekvienos zonos nustatymas gali būti tik laisvesnis už jūsų bendrąjį.
-- **Praleisti šalia stotelės:** stotelė garaže ar tvarte yra nuolatinė mirusi zona; galite nurodyti
-  apsaugai palikti vejapjovę ramybėje nustatytu atstumu nuo jos, kad ji nebeliktų įstrigusi vienintelėje
+- **Praleisti prie stotelės:** stotelė garaže ar tvarte yra nuolatinė mirusi zona; galite nurodyti
+  apsaugai palikti vejapjovę ramybėje nustatytu atstumu nuo jos (iki 15 m), kad ji nebeliktų įstrigusi vienintelėje
   vietoje, iš kurios ji būtinai turi galėti išvažiuoti.
 
 Abu nustatomi žemėlapio 📡 **Ryšio žemėlapyje ⚙️** — žr.
@@ -204,7 +208,7 @@ Naudokite ją kartu su tikslumo apsauga, vieną, arba nė vienos — jos bendrad
 dėl to, kada tęsti. Kiekvienas pristabdymas ir tęsimas užregistruojamas su vieta ir
 ryšio reikšmėmis.
 
-## Senkantis akumuliatorius (#31) → grįžti į stotelę
+## Žemas akumuliatoriaus lygis (#31) → grįžti į stotelę
 
 Senkančio akumuliatoriaus klaida siunčia vejapjovę **įsikrauti ir tada automatiškai tęsti**, užuot palikusi ją
 kažkur kieme.
@@ -214,7 +218,7 @@ kažkur kieme.
 ## 🏠 Pačios vejapjovės „grįžti į stotelę įvykus klaidai“
 
 Jūsų vejapjovė turi **savo** nustatymą, kuris siunčia ją namo vos jai įvykus bet kuriai klaidai. Tai tas pats
-nustatymas kaip oficialioje Lymow programėlėje, ir Toolkit dabar jį rodo bei nustato (**Nustatymai → Sauga**),
+nustatymas kaip oficialioje Lymow programėlėje, ir Toolkit dabar jį rodo bei nustato (**Nustatymai → Įspėjimai ir klaidos**),
 kad juodu niekada negalėtų nesutarti.
 
 **Jis nusveria automatinį tęsimą ir visada laimi.** Vejapjovė sureaguoja per kelias sekundes nuo klaidos, o
@@ -223,7 +227,7 @@ automatinis tęsimas sąmoningai laukia (numatytai 15 sekundžių) prieš pašal
 tokia, kuri vėl pati pajudėjo.
 
 - Palikite jį **įjungtą**, jei labiau norite, kad bėdoje atsidūrusi vejapjovė saugiai pastatytų save namuose.
-- Išjunkite jį, jei norite, kad automatinis tęsimas vėl paleistų ją ten, kur ji sustojo.
+- **Išjunkite** jį, jei norite, kad automatinis tęsimas vėl paleistų ją ten, kur ji sustojo.
 
 Kadangi juodu abu veikti negali, **įjungus „Įjungti saugos automatinį pristabdymą“ tai išjungiama pačioje
 vejapjovėje** — iš tikrųjų nusiunčiama, ir perjungiklis rodomas užrakintas išjungtas su priežastimi. Iki v1.45.0
@@ -235,7 +239,7 @@ Bet kuriuo atveju Toolkit užregistruoja perdavimą įvykių žurnale.
 **Ar ji tada vėl išsiunčiama pjauti, sprendžiate jūs, o ne Toolkit.** Nuo v1.46.2 nebaigtas
 pjovimas po įkrovimo tęsiamas tik tada, kai įjungtas **Įkrovimas ir tęsimas**
 (**Nustatymai → Įkrovimas ir tęsimas**, saugoma vejapjovėje) — ji išvažiuoja jūsų **„Tęsti įkrovus iki“**
-lygiu, o nuo v2.7.4 tik tarp vejapjovės pradžios ir pabaigos laiko, kaip ir pati vejapjovė.
+lygiu, o kai įjungta **Netrukdyti**, tik tarp vejapjovės pradžios ir pabaigos laiko, kaip ir pati vejapjovė.
 Šiam nustatymui esant išjungtam, pjovimas lieka nejudinamas, kol patys jo netęsiate.
 
 **Grįžimas į stotelę yra nurodymas.** Jei nusiunčiate vejapjovę namo mygtuku Į stotelę, ji lieka namuose net
@@ -245,15 +249,15 @@ laukan. Kai kitas Toolkit ar programėlė ir toliau naudoja tą pačią Lymow pa
 kol tai nesibaigia (apie tai praneša pranešimo juosta). Iki v1.46.2 Toolkit galėdavo pats vėl ją išvaryti, kai ji būdavo įsikrovusi — įskaitant tada,
 kai ją sąmoningai buvote pastatę į stotelę, kad ištrauktumėte iš lietaus.
 
-## 📡 Silpnas RTK signalas (#15)
+## 📡 Silpnas RTK signalas (E#15)
 
 Silpnas RTK signalas yra **būsena, o ne vienkartinis įvykis**. Gedimo pašalinimas signalui vis dar esant
 silpnam tiesiog vėl jį iškelia, todėl nuo v1.46.2 atkūrimas **laukia, kol pozicija grįš ir liks
 grįžusi**, prieš šalindamas. Bandymai, sulaikyti belaukiant, **neįskaičiuojami į jūsų bandymų ribą**, todėl
 vejapjovė, kelioms minutėms praradusi poziciją po medžiu, nenurašoma po trijų bandymų.
 
-Jos jungiklis ir bandymų skaičius yra su kitais RTK valdikliais, **Tikslumo žemėlapyje** žemėlapyje — o ne
-sąraše Įspėjimai ir klaidos.
+Nuo v1.55.0 jos jungiklis ir bandymų skaičius yra įprasta eilutė **Silpnas RTK signalas (E#15)** skiltyje **RTK ir
+pozicionavimas**, **Nustatymai → Įspėjimai ir klaidos**.
 
 ## 🚫 Atšaukti ne Toolkit pradėtus pjovimus *(v2.8.1)*
 
@@ -295,12 +299,12 @@ Toolkit darė 3 val. nakties?“ yra klausimas, į kurį kitą rytą iš tikrųj
 
 | Apsauga | Siūloma |
 |---|---|
-| Buferio užstrigimo (E44) automatinis šalinimas | **Įjungta** — beveik visada tai klaidingas pavojaus signalas |
-| Klaidų paleidimai iš naujo | Dabar viskas pagal numatytuosius nustatymus paleidžiama iš naujo — išjunkite klaidas, kurias verčiau apžiūrėsite patys, ir laikykite globalius **Bandymus** saikingus (sauja, ne dešimtys) |
-| Peilio pasipriešinimas | **Įjungta** |
+| Eilutė **Buferis užstrigo (E#44)** | **Įjungta** (numatytoji) — beveik visada tai klaidingas pavojaus signalas |
+| Klaidų paleidimai iš naujo | Dabar viskas pagal numatytuosius nustatymus paleidžiama iš naujo — **išjunkite** klaidas, kurias verčiau apžiūrėsite patys, ir laikykite globalius **Bandymus** saikingus (sauja, ne dešimtys) |
+| Peilio pasipriešinimas (**Sustabdyti vejapjovę, kai pjaunant atsiranda gedimas** / **…kai ji susiduria su pasipriešinimu**) | **Įjungta** |
 | RTK tikslumo apsauga | **Įjungta**, laisvai bendrai, griežtai zonose prie kelių ar nuolydžių |
 | RTK ryšio apsauga | **Įjungta**, jei vejapjovė kada nors dingo iš ryšio pjovimo metu — tada atleiskite konkrečias mirusias zonas, kurias patvirtinote Ryšio žemėlapyje |
-| Senkantis akumuliatorius → stotelė | **Įjungta** |
+| Eilutė **Žemas akumuliatoriaus lygis (E#31)** — grįžti į stotelę | **Įjungta** |
 | Pakelti deką, kad išsilaisvintų | **Įjungta**, jei pjaunate aukštą ar nelygią žemę — 2 bandymai, 90 s grįžimas |
 
 Pradėkite atsargiai, tada po savaitės pažiūrėkite į **Įvykių žurnalą**. Jei apsauga pristabdo

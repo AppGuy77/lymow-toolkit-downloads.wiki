@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Calendar-and-Scheduling) · [🇳🇱 Nederlands](Calendar-and-Scheduling-nl) · [🇩🇪 Deutsch](Calendar-and-Scheduling-de) · [🇫🇷 Français](Calendar-and-Scheduling-fr) · [🇪🇸 Español](Calendar-and-Scheduling-es) · [🇩🇰 Dansk](Calendar-and-Scheduling-da) · **🇫🇮 Suomi** · [🇸🇪 Svenska](Calendar-and-Scheduling-sv) · [🇨🇿 Čeština](Calendar-and-Scheduling-cs) · [🇸🇰 Slovenčina](Calendar-and-Scheduling-sk) · [🇭🇺 Magyar](Calendar-and-Scheduling-hu) · [🇪🇪 Eesti](Calendar-and-Scheduling-et) · [🇱🇻 Latviešu](Calendar-and-Scheduling-lv) · [🇱🇹 Lietuvių](Calendar-and-Scheduling-lt) · [🇮🇹 Italiano](Calendar-and-Scheduling-it) · [🇵🇹 Português](Calendar-and-Scheduling-pt)
+🌐 [🇬🇧 English](Calendar-and-Scheduling) · [🇳🇱 Nederlands](Calendar-and-Scheduling-nl) · [🇩🇪 Deutsch](Calendar-and-Scheduling-de) · [🇫🇷 Français](Calendar-and-Scheduling-fr) · [🇪🇸 Español](Calendar-and-Scheduling-es) · [🇩🇰 Dansk](Calendar-and-Scheduling-da) · **🇫🇮 Suomi** · [🇸🇪 Svenska](Calendar-and-Scheduling-sv) · [🇨🇿 Čeština](Calendar-and-Scheduling-cs) · [🇸🇰 Slovenčina](Calendar-and-Scheduling-sk) · [🇭🇺 Magyar](Calendar-and-Scheduling-hu) · [🇪🇪 Eesti](Calendar-and-Scheduling-et) · [🇱🇻 Latviešu](Calendar-and-Scheduling-lv) · [🇱🇹 Lietuvių](Calendar-and-Scheduling-lt) · [🇮🇹 Italiano](Calendar-and-Scheduling-it) · [🇵🇹 Português](Calendar-and-Scheduling-pt) · [🇨🇳 简体中文](Calendar-and-Scheduling-zh) · [🇵🇱 Polski](Calendar-and-Scheduling-pl) · [🇭🇷 Hrvatski](Calendar-and-Scheduling-hr) · [🇸🇮 Slovenščina](Calendar-and-Scheduling-sl) · [🇳🇴 Norsk bokmål](Calendar-and-Scheduling-nb) · [🇲🇾 Bahasa Melayu](Calendar-and-Scheduling-ms) · [🇮🇳 தமிழ்](Calendar-and-Scheduling-ta)
 
 # 🗓️ Kalenteri ja aikataulutus
 
@@ -67,8 +67,8 @@ Päällä/pois-valintasi muistetaan ja tarkistetaan uudelleen joka kerta, kun yh
 Aloita painikkeesta **Aikatauluta leikkuu** joko Yleiskuva- tai Kalenteri-välilehdellä.
 
 **Milloin se alkaa** *(v2.9.2)*: ajastettu leikkuu odottaa, kunnes akku saavuttaa **Lataa ja jatka** -toiminnon jatkamistason
-(**80 %**, kun Lataa ja jatka on pois päältä), ja kun Lataa ja jatka on päällä, se alkaa vain **Aloitusaika – Päättymisaika**
--välin sisällä. Jos tämä aika umpeutuu sinä päivänä, leikkuu **ohitetaan** ja sinulle ilmoitetaan siitä (tapahtumaloki ja
+(**80 %**, kun Automaattinen Lataa ja jatka on pois päältä), ja kun **Älä häiritse** on päällä, se alkaa vain **Aloitusaika – Päättymisaika**
+-välin sisällä — oli Automaattinen Lataa ja jatka päällä tai pois *(v2.12)*. Kun Älä häiritse on pois päältä, se voi alkaa mihin aikaan tahansa. Jos tämä aika umpeutuu sinä päivänä, leikkuu **ohitetaan** ja sinulle ilmoitetaan siitä (tapahtumaloki ja
 puhelinilmoitus). Jos leikkuri ei reagoi aloituskäskyyn, aloitusta yritetään uudelleen.
 
 **Alueiden järjestys** *(v2.9.2)*: **Valitse alueet…** luettelee alueesi **Leikkuujärjestys**-listassa siinä järjestyksessä, jossa
@@ -77,7 +77,7 @@ järjestyksessä, jossa kukin kartta esiintyy ensimmäisen kerran.
 
 ### Toistosäännöt
 
-- **Kerran**, **viikoittain** tai **parilliset/parittomat päivät**.
+- **Kerran (päivämäärä)**, **Viikoittain (päivät)** tai **Parilliset päivät** / **Parittomat päivät**.
 - **Useita leikkuita samana päivänä**, jotka ajetaan **peräkkäin** — seuraava alkaa, kun
   edellinen päättyy. (Leikkuun kestoa ei voi tietää etukäteen, joten ketjuttaminen on ainoa tapa tehdä
   tämä oikein.)

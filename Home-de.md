@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Home) · [🇳🇱 Nederlands](Home-nl) · **🇩🇪 Deutsch** · [🇫🇷 Français](Home-fr) · [🇪🇸 Español](Home-es) · [🇩🇰 Dansk](Home-da) · [🇫🇮 Suomi](Home-fi) · [🇸🇪 Svenska](Home-sv) · [🇨🇿 Čeština](Home-cs) · [🇸🇰 Slovenčina](Home-sk) · [🇭🇺 Magyar](Home-hu) · [🇪🇪 Eesti](Home-et) · [🇱🇻 Latviešu](Home-lv) · [🇱🇹 Lietuvių](Home-lt) · [🇮🇹 Italiano](Home-it) · [🇵🇹 Português](Home-pt)
+🌐 [🇬🇧 English](Home) · [🇳🇱 Nederlands](Home-nl) · **🇩🇪 Deutsch** · [🇫🇷 Français](Home-fr) · [🇪🇸 Español](Home-es) · [🇩🇰 Dansk](Home-da) · [🇫🇮 Suomi](Home-fi) · [🇸🇪 Svenska](Home-sv) · [🇨🇿 Čeština](Home-cs) · [🇸🇰 Slovenčina](Home-sk) · [🇭🇺 Magyar](Home-hu) · [🇪🇪 Eesti](Home-et) · [🇱🇻 Latviešu](Home-lv) · [🇱🇹 Lietuvių](Home-lt) · [🇮🇹 Italiano](Home-it) · [🇵🇹 Português](Home-pt) · [🇨🇳 简体中文](Home-zh) · [🇵🇱 Polski](Home-pl) · [🇭🇷 Hrvatski](Home-hr) · [🇸🇮 Slovenščina](Home-sl) · [🇳🇴 Norsk bokmål](Home-nb) · [🇲🇾 Bahasa Melayu](Home-ms) · [🇮🇳 தமிழ்](Home-ta)
 
 # Lymow Toolkit Wiki
 
@@ -56,17 +56,18 @@ Außerdem: **[Aktualisieren](Updating-de)** · **[Deinstallieren](Uninstalling-d
 
 Zwei oder mehr Mäher als eine Einheit: **[Flottenmodus](Fleet-Mode-de)** — Standorte, die Flottenkarte, Flottensteuerung, Tabs pro Mäher, der Flottenkalender, das Kameraraster und das Senden von Einstellungen.
 
-## Bedienung — die fünf Tabs
+## Bedienung — die sechs Tabs
 
-Das Dashboard hat fünf Tabs. Jeder hat hier seine eigene Seite:
+Das Dashboard hat sechs Tabs. Jeder hat hier seine eigene Seite:
 
 | Tab | Was du dort findest |
 |---|---|
 | 📊 **[Übersicht](Overview-Tab-de)** | Live-Status, die Karte, Overlays und die Bedienelemente Mähen / Pausieren / Ladestation |
-| 📷 **[Fernsteuerung](Remote-Tab-de)** | Live-Kamera, selbst fahren, Messer drehen, LED, 4G ein/aus |
+| 📷 **[Fernsteuerung](Remote-Tab-de)** | Live-Kamera, selbst fahren, Messer drehen, Licht, Kameraverbindung über WiFi / 4G, Karte bearbeiten |
 | 🗓️ **[Kalender und Zeitplanung](Calendar-and-Scheduling-de)** | Kalender mit Mähhistorie, Zonenfrische und der Zeitplaner |
 | 📜 **[Erweiterte Daten](Advanced-Data-Tab-de)** | Ereignisprotokoll, Diagnose, RTK-Logs, Exporte |
 | ⚙️ **[Einstellungen](Settings-Tab-de)** | Schutzfunktionen, Kartensicherungen, Konto, Nachtlicht, **Zeitzone**, Einheiten, Fernzugriff |
+| ⬆️ **[Updates](Updating-de)** | Nach Updates suchen, automatische Updates, Rollback |
 
 ## Tiefer einsteigen
 
@@ -85,7 +86,7 @@ Das Dashboard hat fünf Tabs. Jeder hat hier seine eigene Seite:
 
 Jeder Begriff der App ist **direkt in der App** erklärt — tippe auf **📖** neben der Versionsnummer. Das Glossar ist
 nach Tabs gruppiert, durchsuchbar, schreibt jede Abkürzung aus, erklärt, was die Optionen jeder Einstellung bewirken,
-und deckt alle 113 Fehler- und Warncodes des Mähers ab. Es öffnet sich auf dem Tab, den du gerade ansiehst.
+und deckt alle 152 Fehler- und Warncodes des Mähers ab. Es öffnet sich auf dem Tab, den du gerade ansiehst.
 
 ## Wenn etwas nicht stimmt
 
@@ -115,5 +116,5 @@ besser als [Issues](https://github.com/AppGuy77/lymow-toolkit-downloads/issues/n
 ## Danke
 
 **[d3dfantasy99/Lymow-HA](https://github.com/d3dfantasy99/Lymow-HA)** — die Home-Assistant-Integration
-für den Lymow One und die maßgebliche Referenz für das Geräteprotokoll, auf dem dieses Projekt aufbaut.
+für den Lymow One, die diesem Projekt den Start erleichtert hat.
 Riesigen Dank an dieses Projekt und seine Autoren.

@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](RTK-and-Link-Heat-Maps) · [🇳🇱 Nederlands](RTK-and-Link-Heat-Maps-nl) · [🇩🇪 Deutsch](RTK-and-Link-Heat-Maps-de) · [🇫🇷 Français](RTK-and-Link-Heat-Maps-fr) · [🇪🇸 Español](RTK-and-Link-Heat-Maps-es) · [🇩🇰 Dansk](RTK-and-Link-Heat-Maps-da) · [🇫🇮 Suomi](RTK-and-Link-Heat-Maps-fi) · [🇸🇪 Svenska](RTK-and-Link-Heat-Maps-sv) · [🇨🇿 Čeština](RTK-and-Link-Heat-Maps-cs) · [🇸🇰 Slovenčina](RTK-and-Link-Heat-Maps-sk) · [🇭🇺 Magyar](RTK-and-Link-Heat-Maps-hu) · [🇪🇪 Eesti](RTK-and-Link-Heat-Maps-et) · [🇱🇻 Latviešu](RTK-and-Link-Heat-Maps-lv) · [🇱🇹 Lietuvių](RTK-and-Link-Heat-Maps-lt) · **🇮🇹 Italiano** · [🇵🇹 Português](RTK-and-Link-Heat-Maps-pt)
+🌐 [🇬🇧 English](RTK-and-Link-Heat-Maps) · [🇳🇱 Nederlands](RTK-and-Link-Heat-Maps-nl) · [🇩🇪 Deutsch](RTK-and-Link-Heat-Maps-de) · [🇫🇷 Français](RTK-and-Link-Heat-Maps-fr) · [🇪🇸 Español](RTK-and-Link-Heat-Maps-es) · [🇩🇰 Dansk](RTK-and-Link-Heat-Maps-da) · [🇫🇮 Suomi](RTK-and-Link-Heat-Maps-fi) · [🇸🇪 Svenska](RTK-and-Link-Heat-Maps-sv) · [🇨🇿 Čeština](RTK-and-Link-Heat-Maps-cs) · [🇸🇰 Slovenčina](RTK-and-Link-Heat-Maps-sk) · [🇭🇺 Magyar](RTK-and-Link-Heat-Maps-hu) · [🇪🇪 Eesti](RTK-and-Link-Heat-Maps-et) · [🇱🇻 Latviešu](RTK-and-Link-Heat-Maps-lv) · [🇱🇹 Lietuvių](RTK-and-Link-Heat-Maps-lt) · **🇮🇹 Italiano** · [🇵🇹 Português](RTK-and-Link-Heat-Maps-pt) · [🇨🇳 简体中文](RTK-and-Link-Heat-Maps-zh) · [🇵🇱 Polski](RTK-and-Link-Heat-Maps-pl) · [🇭🇷 Hrvatski](RTK-and-Link-Heat-Maps-hr) · [🇸🇮 Slovenščina](RTK-and-Link-Heat-Maps-sl) · [🇳🇴 Norsk bokmål](RTK-and-Link-Heat-Maps-nb) · [🇲🇾 Bahasa Melayu](RTK-and-Link-Heat-Maps-ms) · [🇮🇳 தமிழ்](RTK-and-Link-Heat-Maps-ta)
 
 # Mappe di calore RTK e del collegamento
 
@@ -133,7 +133,7 @@ Il limite e il raggio della base usano **pulsanti ▼ ▲ con una casella in cui
 un pulsante per muoverti in fretta; il passo diventa più fine man mano che il numero si riduce, quindi 0,05 m è facile da
 centrare quanto 87 m — cosa che un cursore su tutto l'intervallo non potrebbe mai fare, soprattutto con un pollice.
 
-**Entrambi arrivano fino a 100 m.** Sembra assurdo per un prato, e per un prato lo è. Esiste per le basi
+**Il limite arriva fino a 100 m; il raggio attorno alla base arriva fino a 15 m.** Un limite di 100 m sembra assurdo per un prato, e per un prato lo è. Esiste per le basi
 dentro un garage, un fienile o nascoste dietro casa, dove il robot può riportare *decine di metri* di
 incertezza finché non esce all'aperto. Impostare un limite così alto equivale a dire
 «non proteggere qui» — che è esattamente giusto in un punto in cui il robot naviga comunque con la telecamera.
@@ -152,15 +152,15 @@ di pietra: lì il collegamento cade ogni singola volta, e in molti di quei posti
 tenere perfettamente la traccia con la telecamera. Fermare il taglio lì non è sicurezza, è solo
 un'interruzione. Ma due zone più in là, accanto a una strada, un collegamento caduto è davvero un motivo per fermarsi.
 
-Quindi ogni zona e corridoio può essere impostato su uno di tre comportamenti:
+Quindi ogni zona e corridoio mantiene il tuo comportamento globale, a meno che tu non gli assegni uno di due override:
 
 | Comportamento | Cosa succede lì |
 |---|---|
-| **Pausa normale** (predefinito) | Usa la tua impostazione globale della protezione collegamento |
-| **Solo con perdita totale** | Una vera caduta mette comunque in pausa; un collegamento solo *debole* viene ignorato **qui** |
+| *Nessun override* (predefinito) | Usa la tua impostazione globale della protezione collegamento. **Rimuovi override sulle selezionate** riporta qui un punto |
+| **Solo su caduta completa (ignora segnale debole)** | Una vera caduta mette comunque in pausa; un collegamento solo *debole* viene ignorato **qui** |
 | **Non mettere mai in pausa qui** | La protezione collegamento è del tutto disattivata per quel punto |
 
-- Seleziona zone/corridoi sulla mappa, apri le 📡 **⚙️ della Mappa di calore collegamento**, scegli il comportamento, premi
+- Seleziona zone/corridoi sulla mappa, apri le 📡 **⚙️ della Mappa di calore collegamento**, scegli il **Comportamento per le selezionate**, premi
   **Salva comportamento sui selezionati**. I punti salvati mostrano un badge 📡 al passaggio del mouse.
 - Dove il robot potrebbe trovarsi in più di uno alla volta, vale la scelta **più severa** — un'esenzione
   non prevale mai su un vicino più severo.
@@ -185,7 +185,7 @@ Le protezioni che agiscono su tutto questo — mettere in pausa e riprendere il 
    fisica; pianifica tenendone conto.
 4. **Imposta i limiti di precisione per zona** — severi dove un errore costa caro, permissivi dove no.
 5. **Esenta i punti morti LoRa confermati** — quelli che la Mappa di calore collegamento mostra rossi ogni volta, dove
-   sai che il robot va avanti senza problemi. Usa prima *Solo con perdita totale*; ricorri a *Non mettere mai in pausa qui*
+   sai che il robot va avanti senza problemi. Usa prima *Solo su caduta completa (ignora segnale debole)*; ricorri a *Non mettere mai in pausa qui*
    solo dove nemmeno una perdita totale crea problemi.
 6. **Attiva le protezioni** nella finestra ⚙️ di ogni mappa di calore, così il robot va davvero in pausa invece di
    tagliare alla cieca. Ogni protezione funziona da sola — nulla nelle Impostazioni deve essere attivo, e la finestra
@@ -206,7 +206,7 @@ Rispondono a una domanda diversa dai colori della precisione: non *quanto era pr
 
 - **Posizione Float** — lì il robot è riuscito ad avere solo una posizione parziale, circa 40 cm invece di centimetri.
   Di solito alberi, un muro o un tetto che gli riducono la vista del cielo.
-- **Nessun fix** — nessuna soluzione RTK: o nulla dai satelliti, o solo GPS normale,
+- **Nessuna posizione** — nessuna soluzione RTK: o nulla dai satelliti, o solo GPS normale,
   preciso al metro — altrettanto inutile per tagliare fino a un confine.
 
 **I punti senza posizione non venivano mai registrati prima della v1.46.** Non hanno una lettura di precisione da memorizzare, quindi la

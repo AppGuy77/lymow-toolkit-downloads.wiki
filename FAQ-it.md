@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](FAQ) · [🇳🇱 Nederlands](FAQ-nl) · [🇩🇪 Deutsch](FAQ-de) · [🇫🇷 Français](FAQ-fr) · [🇪🇸 Español](FAQ-es) · [🇩🇰 Dansk](FAQ-da) · [🇫🇮 Suomi](FAQ-fi) · [🇸🇪 Svenska](FAQ-sv) · [🇨🇿 Čeština](FAQ-cs) · [🇸🇰 Slovenčina](FAQ-sk) · [🇭🇺 Magyar](FAQ-hu) · [🇪🇪 Eesti](FAQ-et) · [🇱🇻 Latviešu](FAQ-lv) · [🇱🇹 Lietuvių](FAQ-lt) · **🇮🇹 Italiano** · [🇵🇹 Português](FAQ-pt)
+🌐 [🇬🇧 English](FAQ) · [🇳🇱 Nederlands](FAQ-nl) · [🇩🇪 Deutsch](FAQ-de) · [🇫🇷 Français](FAQ-fr) · [🇪🇸 Español](FAQ-es) · [🇩🇰 Dansk](FAQ-da) · [🇫🇮 Suomi](FAQ-fi) · [🇸🇪 Svenska](FAQ-sv) · [🇨🇿 Čeština](FAQ-cs) · [🇸🇰 Slovenčina](FAQ-sk) · [🇭🇺 Magyar](FAQ-hu) · [🇪🇪 Eesti](FAQ-et) · [🇱🇻 Latviešu](FAQ-lv) · [🇱🇹 Lietuvių](FAQ-lt) · **🇮🇹 Italiano** · [🇵🇹 Português](FAQ-pt) · [🇨🇳 简体中文](FAQ-zh) · [🇵🇱 Polski](FAQ-pl) · [🇭🇷 Hrvatski](FAQ-hr) · [🇸🇮 Slovenščina](FAQ-sl) · [🇳🇴 Norsk bokmål](FAQ-nb) · [🇲🇾 Bahasa Melayu](FAQ-ms) · [🇮🇳 தமிழ்](FAQ-ta)
 
 # FAQ
 
@@ -14,7 +14,9 @@ No. È un progetto indipendente della community — **non affiliato, approvato o
 No. È gratuito e open source (GNU AGPL v3).
 
 **Sostituisce l'app ufficiale?**
-No — la integra. La mappatura (disegnare, dividere, unire le zone) si fa ancora nell'app ufficiale. Tutto il resto in genere è più comodo qui.
+No — la integra. Alcune cose, come gli aggiornamenti del firmware, si fanno ancora nell'app ufficiale. La modifica
+della mappa funziona in entrambe: dalla v2.11.0 la **[scheda Controllo remoto](Remote-Tab-it)** del Toolkit rinomina, elimina, unisce e divide
+le zone e, con **✏️ Modifica mappa**, crea zone, zone vietate e corridoi guidando il robot.
 
 **Invalida la garanzia?**
 Parla con il tuo robot nello stesso modo dell'app ufficiale, usando il tuo account. Ma sei tu responsabile del rispetto delle condizioni di garanzia e delle leggi locali. Vedi **[Sicurezza e responsabilità](Safety-and-Disclaimer-it)**.
@@ -23,7 +25,7 @@ Parla con il tuo robot nello stesso modo dell'app ufficiale, usando il tuo accou
 
 ### Posso usare il Toolkit nella mia lingua?
 
-Sì. Impostazioni → **Lingua** offre 17 lingue, e la schermata di accesso ha lo stesso selettore. La scelta è salvata sul server, quindi ogni dispositivo che apre il Toolkit la segue. Le pagine della wiki che esistono nella tua lingua sono collegate dal pulsante 📚 nella tua lingua; le pagine non ancora tradotte si aprono in inglese. Vedi [Impostazioni](Settings-Tab#-language-).
+Sì. Impostazioni → **Lingua** offre 24 lingue, e la schermata di accesso ha lo stesso selettore. La scelta è salvata sul server, quindi ogni dispositivo che apre il Toolkit la segue. Le pagine della wiki che esistono nella tua lingua sono collegate dal pulsante 📚 nella tua lingua; le pagine non ancora tradotte si aprono in inglese. Vedi [Impostazioni](Settings-Tab-it#-lingua-).
 
 ## Farlo funzionare
 
@@ -43,7 +45,7 @@ Non proprio — il cloud Lymow consente **una sola connessione per account**, qu
 Sì. Scegli il robot nell'intestazione. La mappa di ogni robot è tenuta rigorosamente separata, così un comando non può mai finire su quello sbagliato.
 
 **Quali regioni sono supportate?**
-US, Europa, Sydney, Hong Kong e Singapore — scegli quella a cui appartiene il tuo account Lymow.
+Stati Uniti orientali (Ohio) — Americhe, Europa (Irlanda), Asia Pacifico (Sydney), Asia Pacifico (Hong Kong) e Asia Pacifico (Singapore) — scegli quella a cui appartiene il tuo account Lymow.
 
 ---
 
@@ -68,8 +70,10 @@ Sì — è la **protezione precisione** RTK, con una **protezione collegamento**
 **Perché la velocità delle lame è mostrata come Eco/Standard/Power/Turbo invece che in giri al minuto?**
 Perché è ciò che il robot accetta davvero — quattro livelli. Le versioni precedenti proponevano un numero di giri che il robot portava al massimo, il che significa che le lame giravano **sempre in Turbo**. Mostrare i nomi è onesto. I giri *misurati* sono nella diagnostica di **[Dati avanzati](Advanced-Data-Tab-it)**.
 
-**Perché non posso cambiare la velocità di taglio durante un taglio?**
-Non esiste un comando cloud per farlo — nell'app ufficiale quel controllo è solo via Bluetooth. La velocità di taglio si applica all'**inizio** di un taglio. Il Toolkit non mostra un cursore che non farebbe nulla.
+**Posso cambiare la velocità di taglio durante un taglio?**
+Sì, dalla v2.13: mentre un taglio è in corso, **Impostazioni del robot** mostra un pannello **Solo questo taglio** — altezza di taglio,
+velocità di taglio e velocità delle lame per il taglio attuale, senza toccare le impostazioni salvate delle zone. Se applichi mentre il
+robot sta tagliando, si mette in pausa, fa la modifica e riprende; il pannello dice se il robot l'ha accettata.
 
 **Perché dice «precisione» e non «accuratezza»?**
 Perché sono due cose diverse, e il numero che il robot riporta è la prima. La **precisione** è quanto il robot crede di conoscere bene la propria posizione — il valore ±0,02 m. L'**accuratezza** è quanto quella posizione è vicina a dove si trova davvero la macchina. Si può essere estremamente precisi e completamente sbagliati: una posizione sicura di sé ma spostata di un metro è precisa e inaccurata. Il Toolkit vede solo la stima di precisione del robot, quindi la chiama così.
@@ -78,7 +82,7 @@ Perché sono due cose diverse, e il numero che il robot riporta è la prima. La 
 Sì — entrambe, per zona e per corridoio. I limiti di precisione possono essere più larghi all'aperto e più stretti vicino a una strada; alla protezione collegamento si può dire di ignorare i segnali deboli, o di non mettere affatto in pausa, in una zona morta LoRa confermata dove il robot si orienta bene con la telecamera. Dove le zone si sovrappongono vince l'impostazione più severa. Vedi **[Mappe di calore RTK e collegamento](RTK-and-Link-Heat-Maps-it)**.
 
 **La mia base è in un garage e il robot non parte. Cosa imposto?**
-Alza **Ignora vicino alla base** — disponibile per la protezione di precisione e per quella del collegamento, fino a
+Alza **Salta vicino alla base** — disponibile per la protezione di precisione e per quella del collegamento, fino a
 15 m. Dentro quel raggio le protezioni restano silenziose, ed è corretto: l’aggancio e la partenza propri di Lymow
 usano la telecamera, non il fix satellitare.
 
@@ -89,7 +93,7 @@ Usa **Annulla** invece di Fatto — ogni finestra delle impostazioni ce l'ha, e 
 La freschezza accredita solo le zone che un taglio **completato** ha effettivamente riportato come tagliate. Non tira mai a indovinare. Un taglio interrotto non conta.
 
 **Perché la foto satellitare è spostata rispetto alle mie zone?**
-Le immagini satellitari sono di solito spostate di qualche metro. Usa **🔓 Blocca / allinea immagini** per trascinare la
+Le immagini satellitari sono di solito spostate di qualche metro. Usa **🔓 Sblocca immagini** per trascinare la
 *foto* al posto giusto — **le tue zone non si spostano mai**. L'allineamento è un'unica impostazione per posizione e fornitore
 di immagini, condivisa da tutti i robot che vi si trovano, da ogni browser e dalle mini-mappe delle telecamere. Con due o più basi
 RTK, ogni base ha il proprio: **Impostazioni → Multiple RTK → Allinea immagini** *(v2.8.0)*.
@@ -98,14 +102,17 @@ RTK, ogni base ha il proprio: **Impostazioni → Multiple RTK → Allinea immagi
 Sì — **Usa più mappe**. Entrambe le mappe devono condividere la stessa base e la stessa stazione base RTK. L'app ufficiale non può farlo affatto.
 
 **Posso rinominare una zona senza Bluetooth?**
-Sì, tramite il cloud, e il Toolkit rilegge la mappa per confermare che sia stato applicato. Il nuovo nome compare anche nell'app ufficiale.
+Sì, tramite il cloud, e il Toolkit rilegge la mappa per confermare che sia stato applicato. Il nuovo nome compare anche nell'app ufficiale. Dalla v2.11.0 la **[scheda Controllo remoto](Remote-Tab-it)** elimina, unisce e divide anche
+le zone, e **✏️ Modifica mappa** crea nuove zone, zone vietate e corridoi e ridisegna i confini guidando il
+robot con l'immagine dal vivo — tutto senza Bluetooth.
 
 **Supporta il taglio solo perimetro o solo interno?**
-L'ordine di taglio offre **Prima l'interno**, **Prima il perimetro** e **Solo interno**. Vedi **[Impostazioni di taglio](Cutting-Settings-Explained-it)**.
+L'ordine di taglio offre **Prima l’interno**, **Prima il perimetro** e **Solo interno**. Vedi **[Impostazioni di taglio](Cutting-Settings-Explained-it)**.
 
 **Posso esportare i miei dati?**
-Sì — i log RTK si esportano in CSV/TXT, il Registro eventi ha **📋 Copia** e **⬇️ Scarica (.txt)**, e i backup della mappa si possono
-scaricare come `.zip` da un browser desktop.
+Sì — i log RTK si esportano in CSV/TXT, il Registro eventi ha **📋 Copia** e **⬇️ Scarica (.txt)**, e **Impostazioni → Backup
+e ripristino → Scarica impostazioni** salva ogni impostazione più la traccia del taglio, lo storico della freschezza e le mappe di calore in un unico
+file. I backup della mappa sono punti di ripristino conservati nel tuo account Lymow (**Impostazioni → Mappe**).
 
 ---
 
@@ -117,7 +124,7 @@ Attiva **entrambi**: **multicast routing** (di solito LAN → IPTV) e **IGMP Sno
 
 Puoi capire che è questa la causa quando **anche la telecamera Wi-Fi dell'app ufficiale Lymow fallisce** — ha bisogno della stessa cosa. Dettagli e un esempio funzionante: **[Risoluzione dei problemi](Troubleshooting-it)**.
 
-Dalla v2.1.8 il Toolkit prova prima il proprio relay («WiFi tramite Toolkit»: il Toolkit preleva l'immagine
+Dalla v2.1.8 il Toolkit prova prima il proprio relay («WiFi tramite il Toolkit»: il Toolkit preleva l'immagine
 della telecamera sulla tua rete di casa e te la passa), quindi di solito anche un router che blocca il
 multicast ottiene comunque un'immagine WiFi — il 4G è solo l'ultima risorsa.
 
@@ -130,10 +137,11 @@ Al cloud Lymow, come con l'app ufficiale. Sono conservate sulla **tua** macchina
 Nessuna analitica di terze parti, nessuna telemetria verso il progetto. Mappa, storico e impostazioni restano nella cartella dati del Toolkit sul tuo computer.
 
 **Il collegamento remoto è sicuro?**
-Espone la tua dashboard a internet, protetta dalla password della dashboard. Usane una robusta e unica, oppure limitati all'accesso via LAN/VPN. È disattivato finché non lo attivi. Vedi **[Accesso remoto](Remote-Access-and-Phone-it)**.
+Espone la tua dashboard a internet, protetta dalla password della dashboard. Usane una robusta e unica, oppure limitati all'accesso via LAN/VPN. È attivo per impostazione predefinita; disattiva **Accesso da fuori casa** (nella barra in alto della dashboard) e il collegamento viene chiuso, non solo nascosto. Vedi **[Accesso remoto](Remote-Access-and-Phone-it)**.
 
-**Perché Windows Defender segnala il file .exe?**
-Falso positivo da installer non firmato. Usa il file **`.msi`**. Dettagli in **[Installazione su Windows](Install-Windows-it)**.
+**Perché Windows Defender segnalava il file .exe?**
+Un falso positivo da installer non firmato. Il file `.exe` non viene più pubblicato — l'installer per Windows è il file **`.msi`**,
+e Defender non lo blocca. Dettagli in **[Installazione su Windows](Install-Windows-it)**.
 
 ---
 

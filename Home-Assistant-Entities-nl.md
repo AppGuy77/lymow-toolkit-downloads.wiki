@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Home-Assistant-Entities) · **🇳🇱 Nederlands** · [🇩🇪 Deutsch](Home-Assistant-Entities-de) · [🇫🇷 Français](Home-Assistant-Entities-fr) · [🇪🇸 Español](Home-Assistant-Entities-es) · [🇩🇰 Dansk](Home-Assistant-Entities-da) · [🇫🇮 Suomi](Home-Assistant-Entities-fi) · [🇸🇪 Svenska](Home-Assistant-Entities-sv) · [🇨🇿 Čeština](Home-Assistant-Entities-cs) · [🇸🇰 Slovenčina](Home-Assistant-Entities-sk) · [🇭🇺 Magyar](Home-Assistant-Entities-hu) · [🇪🇪 Eesti](Home-Assistant-Entities-et) · [🇱🇻 Latviešu](Home-Assistant-Entities-lv) · [🇱🇹 Lietuvių](Home-Assistant-Entities-lt) · [🇮🇹 Italiano](Home-Assistant-Entities-it) · [🇵🇹 Português](Home-Assistant-Entities-pt)
+🌐 [🇬🇧 English](Home-Assistant-Entities) · **🇳🇱 Nederlands** · [🇩🇪 Deutsch](Home-Assistant-Entities-de) · [🇫🇷 Français](Home-Assistant-Entities-fr) · [🇪🇸 Español](Home-Assistant-Entities-es) · [🇩🇰 Dansk](Home-Assistant-Entities-da) · [🇫🇮 Suomi](Home-Assistant-Entities-fi) · [🇸🇪 Svenska](Home-Assistant-Entities-sv) · [🇨🇿 Čeština](Home-Assistant-Entities-cs) · [🇸🇰 Slovenčina](Home-Assistant-Entities-sk) · [🇭🇺 Magyar](Home-Assistant-Entities-hu) · [🇪🇪 Eesti](Home-Assistant-Entities-et) · [🇱🇻 Latviešu](Home-Assistant-Entities-lv) · [🇱🇹 Lietuvių](Home-Assistant-Entities-lt) · [🇮🇹 Italiano](Home-Assistant-Entities-it) · [🇵🇹 Português](Home-Assistant-Entities-pt) · [🇨🇳 简体中文](Home-Assistant-Entities-zh) · [🇵🇱 Polski](Home-Assistant-Entities-pl) · [🇭🇷 Hrvatski](Home-Assistant-Entities-hr) · [🇸🇮 Slovenščina](Home-Assistant-Entities-sl) · [🇳🇴 Norsk bokmål](Home-Assistant-Entities-nb) · [🇲🇾 Bahasa Melayu](Home-Assistant-Entities-ms) · [🇮🇳 தமிழ்](Home-Assistant-Entities-ta)
 
 # Je maaier in Home Assistant
 
@@ -29,7 +29,7 @@ De twee nuttigste zijn **Huidige zone** en **Huidige doorgang**. De maaier meldt
 Toolkit leidt ze af uit zijn positie op je kaart. Waar zones overlappen, is Huidige zone de zone die gemaaid wordt — de zone die de lopende maaibeurt heeft gekozen en nog niet af is — niet zomaar de polygoon waar de maaier toevallig in staat. **In doorgang naar het laadstation** dat aan gaat is een
 schone trigger voor de garagedeur, veel beter dan gokken op basis van alleen de status.
 
-**Bediening** aanzetten voegt de maaier-entiteit (starten, pauzeren, naar het laadstation), Laadstation, Laadstation & annuleren, Taak annuleren, Fout wissen, Zelftest en een schakelaar voor de lampen toe, zodat je automatiseringen en de knoppen op meldingen de maaier kunnen aansturen. Bij het aanzetten wordt gevraagd of de maaier verbonden moet blijven met de cloud of alleen op opdrachten moet reageren *(v2.8.6)* — zie **Altijd verbonden blijven** in **[Instellingen](Settings-Tab-nl)**. Op afstand rijden is geen Home Assistant-entiteit: dat is de eigen afstandsbedieningsweergave van de Toolkit op het dashboard. **Fabrieksinstellingen herstellen wordt nooit beschikbaar gemaakt.**
+**Home Assistant de maaier laten bedienen** aanzetten voegt de maaier-entiteit (starten, pauzeren, naar het laadstation), Laadstation (taak behouden), Laadstation & taak annuleren, Taak annuleren, Fout wissen, Zelftest en een schakelaar voor de verlichting toe, zodat je automatiseringen en de knoppen op meldingen de maaier kunnen aansturen. Bij het aanzetten wordt gevraagd of de maaier verbonden moet blijven met de cloud of alleen op opdrachten moet reageren *(v2.8.6)* — zie **Altijd verbonden blijven** in **[Instellingen](Settings-Tab-nl)**. Op afstand rijden is geen Home Assistant-entiteit: dat is de eigen afstandsbedieningsweergave van de Toolkit op het dashboard. **Fabrieksinstellingen herstellen wordt nooit beschikbaar gemaakt.**
 
 > Vanaf v1.50.2 is er geen aparte camera-entiteit of cameraschakelaar meer — de livecamera zit in de
 > afstandsbedieningskaart van het dashboard (het eigen tabblad Afstandsbediening van de Toolkit, hieronder ingebed). Als je de oude
@@ -64,17 +64,17 @@ Home Assistant praat via MQTT met apparaten zoals dit, dus het heeft een broker 
 - **Op de Home Assistant-add-on:** is Mosquitto nog niet geïnstalleerd, dan staat er boven de schakelaar een knop **Mosquitto installeren**
   die de pagina van die add-on in een nieuw venster opent; de schakelaar blijft grijs tot Mosquitto draait, en komt dan
   vanzelf tot leven zonder te verversen. Eenmaal aan haalt de add-on de brokerlogin op bij de Supervisor van Home Assistant en
-  voegt hij zelf de MQTT-integratie, de ruimte Lawn en het dashboard toe. Geen adres, geen wachtwoord, geen toegangstoken.
+  voegt hij zelf de MQTT-integratie, het gebied Lawn en het dashboard toe. Geen adres, geen wachtwoord, geen toegangstoken.
   Stopt Mosquitto later, dan zegt de installatie dat je hem moet starten (of installeren) via Instellingen → Add-ons → Mosquitto broker — Home
   Assistant laat een add-on geen andere add-ons starten *(v2.8.1)*.
-- **Op Windows, Docker, Linux of macOS:** open **Adres van Home Assistant & toegangstoken** boven de schakelaar en vul
+- **Op Windows, Docker, Linux of macOS:** open **Adres van Home Assistant & toegangstoken (vereist buiten de add-on)** boven de schakelaar en vul
   die eerst in (het token komt uit je Home Assistant-profiel → Beveiliging → Langdurige toegangstokens). De schakelaar
   zet dan alles op, en installeert en start Mosquitto via dat token als je Home Assistant add-ons heeft.
 
 **Voordat hij aangaat** kijkt de Toolkit naar alles wat kan botsen en vraagt hij je om bevestiging: de Lymow-HA-
 integratie (die en de Toolkit delen de ene Lymow-cloudverbinding en gooien elkaar eruit), automatiseringen die
 al naar Lymow verwijzen, een MQTT-integratie die naar een andere broker wijst — en een eerdere Toolkit-installatie, waarvan de
-maaierapparaten, dashboards en ruimte Lawn ter plekke worden hergebruikt en waarvan de oude brokerlogins worden verwijderd.
+maaierapparaten, dashboards en het gebied Lawn ter plekke worden hergebruikt en waarvan de oude brokerlogins worden verwijderd.
 
 **Hij repareert zichzelf.** Bij elke start, zodra een maaier live is, controleert de Toolkit of Home Assistant antwoordt, of de
 broker de opgeslagen login accepteert en of de entiteiten van de maaier aanwezig zijn, en draait hij de installatie vanzelf opnieuw als
@@ -94,50 +94,54 @@ is de zijbalkvermelding de Toolkit zelf, dus het dashboard bereik je via Overzic
 ## Telefoonmeldingen
 
 **Instellingen → Home Assistant → Telefoonmeldingen** — een eigen vak met een eigen schakelaar (v1.60.2). Het heeft
-**geen** Publiceren naar Home Assistant, broker of andere instelling nodig: de pushes lopen via Home Assistant zelf, naar
+**geen** Home Assistant & automatiseringen inschakelen, broker of andere instelling nodig: de pushes lopen via Home Assistant zelf, naar
 elke telefoon met de Home Assistant Companion-app. Op de add-on hoef je helemaal niets in te stellen; op Windows,
-Docker of Linux gebruikt het het adres van Home Assistant en het toegangstoken uit het vak Entiteiten & dashboard eronder.
+Docker of Linux gebruikt het het adres van Home Assistant en het toegangstoken uit het vak Home Assistant & automatiseringen eronder.
 
 De berichten zijn met opzet kort — de telefoon toont de naam van de maaier als titel, de tekst zegt wat hij doet:
 
 | Maaien | Aankoppelen & opladen | Problemen | Toolkit-acties |
 |---|---|---|---|
-| Klus gestart (met de naam van het schema) | Naar het laadstation (41%) | Fout: Mesmotor geblokkeerd | Schema Weekdagen mislukt: … |
-| Klus wordt hervat: Achtertuin | Naar het laadstation om bij te laden (18%) | NOODSTOP | Toolkit bijgewerkt naar 1.60.2 |
-| Achtertuin klaar | In het laadstation, laadt op (41%) | Fout gewist | Toolkit-update mislukt |
-| Klus klaar: 3 zones, 412 m², 58 min (41%) | Volledig opgeladen | Vastgelopen in Achtertuin | Heeft je nodig: automatisch hervatten opgegeven |
-| Gepauzeerd in Achtertuin / Gepauzeerd: RTK laag | Gestopt in de tuin | Opgetild | PAUZE NIET BEVESTIGD, nog steeds Aan het maaien |
-| | Regen, naar het laadstation | Offline / Weer online | Beveiliging RTK-precisie mislukt |
-| | | Geofence-vergrendeling | Naar het laadstation, accu 15% |
+| Maaien gestart: Voortuin, Achtertuin | Terug naar het laadstation om op te laden — klus nog niet af | Fout: Mesmotor geblokkeerd | Schema Weekdagen mislukt: … |
+| Klus wordt hervat: Achtertuin | Terug naar het laadstation om op te laden — klus klaar | NOODSTOP | Schema Weekdagen overgeslagen: … |
+| Zone klaar: Achtertuin | Volledig opgeladen | Fout gewist | Toolkit bijgewerkt naar 1.60.2 |
+| Klus klaar: 3 zones, 412 m², 58 min (41%) | Gestopt in de tuin | Vastgelopen in Achtertuin | Toolkit-update mislukt |
+| Klus geannuleerd / Klus beëindigd bij 41% — onafgemaakt | | Opgetild | Heeft je nodig: automatisch hervatten opgegeven |
+| Gepauzeerd in Achtertuin / Gepauzeerd: RTK laag | | Offline / Weer online | PAUZE NIET BEVESTIGD, nog steeds Aan het maaien |
+| | | Geofence-vergrendeling | Beveiliging RTK-precisie mislukt |
 | | | Laadfout | Veiligheidsstop: … |
-| | | Maaierbericht nr. 14 | Beurt 1 van 2 klaar / Multi-pass gestopt: … |
+| | | Maaierbericht nr. 15 | Beurt 1 van 2 klaar / Multi-pass gestopt: … |
 | | | | Log opnieuw in bij Lymow |
+| | | | Maaibeurt geannuleerd: niet door de Toolkit gestart |
 
 Oorzaak en gevolg zijn één push: als de Toolkit de maaier pauzeert voor RTK-precisie of een weggevallen basisstationverbinding, draagt de
 regel Gepauzeerd de reden en wordt het eigen Gepauzeerd van de maaier even later niet herhaald; een hervatting door de Toolkit zit
 in de regel Klus wordt hervat („Klus wordt hervat: Achtertuin, RTK terug”). **Klus wordt hervat** noemt de eerste zone van de klus die de
-maaier nog niet af heeft — waar hij heen gaat, ook als hij vanaf het laadstation vertrekt. Een laadpauze midden in een klus is twee
-pushes, „Naar het laadstation om bij te laden” en „Klus wordt hervat”; In het laadstation en Volledig opgeladen worden daarvoor niet herhaald. Als elke zone van
-de klus af is, is de rit terug „Klus klaar” met de totalen. „Fout” wacht tien seconden op de naam van de storing.
+maaier nog niet af heeft — waar hij heen gaat, ook als hij vanaf het laadstation vertrekt. **Elke rit naar het laadstation is één
+push** *(v2.8.5)*, verstuurd zodra de uitkomst bekend is: „Terug naar het laadstation om op te laden — klus nog niet af” (of „klus nog niet af,
+hervat niet vanzelf” als Opladen & hervatten uit staat, plus „(regen)” bij een terugkeer wegens regen), „— klus klaar”, „— klus
+geannuleerd” of „— klus beëindigd bij 41%”. Een laadpauze is die push en daarna „Klus wordt hervat”; Volledig opgeladen wordt daarvoor
+niet verstuurd. De rit naar huis na een fout wordt gemeld door de eigen push van die fout. Naar het laadstation, In het laadstation, Regen en terugkeer bij lage accu
+vuren nog steeds de Home Assistant-gebeurtenis af, maar worden niet naar de telefoon gepusht. „Fout” wacht tien seconden op de naam van de storing.
 
 **Elke melding heeft een eigen schakelaar.** **Meldingen kiezen…** opent de volledige lijst met de 31 berichten — één rij
 per bericht, elk met een aan/uit-schakelaar, de exacte tekst die de telefoon toont, en een **Test**-knop die dat ene
 bericht nu naar je telefoons stuurt. Alles aan / Alles uit per groep, Standaard, en een zoekvak; het aantal naast de knop laat zien
 hoeveel er aan staan. Het is één lijst voor het hele account, opgeslagen op de Toolkit, dus elke browser ziet hetzelfde. Een bericht
-wordt alleen gepusht als Pushmeldingen aan staat, de groep aan staat en de eigen schakelaar aan staat; de gebeurtenis-entiteit gaat nog steeds af
-bij elke gebeurtenis. De berichten en hun knoppen komen binnen in de taal die in Instellingen is ingesteld. De knoppen **Pauzeren, Hervatten, Laadstation, Taak
-annuleren en Fout wissen** staan op de melding en gebruiken hetzelfde opdrachtpad als de knoppen van het dashboard, dus
+wordt alleen gepusht als Pushmeldingen naar de Home Assistant-app aan staat, de groep aan staat en de eigen schakelaar aan staat; de gebeurtenis-entiteit gaat nog steeds af
+bij elke gebeurtenis. De berichten en hun knoppen komen binnen in de taal die in Instellingen is ingesteld. De knoppen **Pauzeren, Hervatten, Laadstation, Stop &
+laadstation, Taak annuleren en Fout wissen** staan op de melding en gebruiken hetzelfde opdrachtpad als de knoppen van het dashboard, dus
 ze hebben **Home Assistant de maaier laten bedienen** nodig. Elke gebeurtenis vuurt ook per maaier een Home Assistant-**gebeurtenis-entiteit** af,
 voor je eigen automatiseringen en aankondigingen op speakers.
 
-Meldingen hangen niet af van het gebeurtenislog: ze worden ook verstuurd als ‘Gebeurtenissen loggen’ uit staat.
+Meldingen hangen niet af van het gebeurtenislog: ze worden ook verstuurd als ‘Gebeurtenissen vastleggen’ uit staat.
 
 ---
 
 ## Uitzetten
 
 Zet **Home Assistant & automatiseringen inschakelen** uit. Het publiceren stopt en een lijst laat je kiezen wat er weg mag: de
-maaierapparaten en hun entiteiten, en de dashboards en de ruimte Lawn (beide standaard aangevinkt). De MQTT-integratie,
+maaierapparaten en hun entiteiten, en de dashboards en het gebied Lawn (beide standaard aangevinkt). De MQTT-integratie,
 zijn login en de Mosquitto-broker worden alleen aangeboden als niets anders in Home Assistant MQTT gebruikt, en staan standaard
 uit — de Zigbee-bridge of sensoren van iemand anders gaan nooit mee met de Toolkit. Op de add-on verwijder je Mosquitto zelf via
 Instellingen → Add-ons: Home Assistant laat een add-on geen andere add-ons verwijderen, dus de lijst zegt dat erbij
@@ -148,11 +152,11 @@ weer aanzetten is één klik. Uit blijft uit, ook op de add-on.
 
 **"Home Assistant already has an MQTT integration…"** — Home Assistant staat maar één MQTT-integratie
 toe, en geen van de entiteiten van je maaier kwam binnen via de integratie die hij heeft, dus die wijst naar een
-andere broker. Verwijder die onder **Settings → Devices & Services → MQTT** en druk opnieuw op Instellen.
+andere broker. Verwijder die onder **Settings → Devices & Services → MQTT**, zet daarna **Home Assistant & automatiseringen inschakelen** uit en weer aan, met de verwijderingen uitgevinkt.
 Als je de feed net pas hebt aangezet, wacht dan eerst een paar seconden en probeer het opnieuw.
 
-**Er verschijnt niets in Home Assistant** — controleer of **Publiceren naar Home Assistant** aanstaat en het paneel
-zegt dat het verbonden is. Het brokeradres, de gebruikersnaam en het wachtwoord zijn de gebruikelijke boosdoeners.
+**Er verschijnt niets in Home Assistant** — controleer of **Home Assistant & automatiseringen inschakelen** aanstaat en het paneel
+**Aan.** zegt met een aantal entiteiten. Het brokeradres, de gebruikersnaam en het wachtwoord zijn de gebruikelijke boosdoeners.
 
 **De knoppen en schakelaars ontbreken** — **Home Assistant de maaier laten bedienen** staat uit.
 Met die optie uit worden ze helemaal niet gepubliceerd, dus is er in Home Assistant niets te vinden.
@@ -160,8 +164,8 @@ Met die optie uit worden ze helemaal niet gepubliceerd, dus is er in Home Assist
 **"Home Assistant rejected the token"** — tokens kunnen worden ingetrokken en overleven sommige herstelacties niet.
 Maak een nieuwe aan en plak die opnieuw.
 
-**"Not connected. Check the address, port, username and password."** — meestal is de brokerlogin
-in Home Assistant verwijderd. Druk opnieuw op **Home Assistant instellen**: hij merkt dat de login niet meer
+**"Deze Toolkit publiceert niet: broker heeft de verbinding niet bevestigd."** — meestal is de brokerlogin
+in Home Assistant verwijderd. Zet **Home Assistant & automatiseringen inschakelen** uit en weer aan, met de verwijderingen uitgevinkt: hij merkt dat de login niet meer
 werkt, maakt een nieuwe aan en verbindt opnieuw. Een broker van jezelf wordt nooit aangeraakt.
 
 Meer in **[Problemen oplossen](Troubleshooting-nl)**.

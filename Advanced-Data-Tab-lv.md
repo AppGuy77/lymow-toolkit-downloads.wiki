@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Advanced-Data-Tab) · [🇳🇱 Nederlands](Advanced-Data-Tab-nl) · [🇩🇪 Deutsch](Advanced-Data-Tab-de) · [🇫🇷 Français](Advanced-Data-Tab-fr) · [🇪🇸 Español](Advanced-Data-Tab-es) · [🇩🇰 Dansk](Advanced-Data-Tab-da) · [🇫🇮 Suomi](Advanced-Data-Tab-fi) · [🇸🇪 Svenska](Advanced-Data-Tab-sv) · [🇨🇿 Čeština](Advanced-Data-Tab-cs) · [🇸🇰 Slovenčina](Advanced-Data-Tab-sk) · [🇭🇺 Magyar](Advanced-Data-Tab-hu) · [🇪🇪 Eesti](Advanced-Data-Tab-et) · **🇱🇻 Latviešu** · [🇱🇹 Lietuvių](Advanced-Data-Tab-lt) · [🇮🇹 Italiano](Advanced-Data-Tab-it) · [🇵🇹 Português](Advanced-Data-Tab-pt)
+🌐 [🇬🇧 English](Advanced-Data-Tab) · [🇳🇱 Nederlands](Advanced-Data-Tab-nl) · [🇩🇪 Deutsch](Advanced-Data-Tab-de) · [🇫🇷 Français](Advanced-Data-Tab-fr) · [🇪🇸 Español](Advanced-Data-Tab-es) · [🇩🇰 Dansk](Advanced-Data-Tab-da) · [🇫🇮 Suomi](Advanced-Data-Tab-fi) · [🇸🇪 Svenska](Advanced-Data-Tab-sv) · [🇨🇿 Čeština](Advanced-Data-Tab-cs) · [🇸🇰 Slovenčina](Advanced-Data-Tab-sk) · [🇭🇺 Magyar](Advanced-Data-Tab-hu) · [🇪🇪 Eesti](Advanced-Data-Tab-et) · **🇱🇻 Latviešu** · [🇱🇹 Lietuvių](Advanced-Data-Tab-lt) · [🇮🇹 Italiano](Advanced-Data-Tab-it) · [🇵🇹 Português](Advanced-Data-Tab-pt) · [🇨🇳 简体中文](Advanced-Data-Tab-zh) · [🇵🇱 Polski](Advanced-Data-Tab-pl) · [🇭🇷 Hrvatski](Advanced-Data-Tab-hr) · [🇸🇮 Slovenščina](Advanced-Data-Tab-sl) · [🇳🇴 Norsk bokmål](Advanced-Data-Tab-nb) · [🇲🇾 Bahasa Melayu](Advanced-Data-Tab-ms) · [🇮🇳 தமிழ்](Advanced-Data-Tab-ta)
 
 # 📜 Papildu datu cilne
 
@@ -14,7 +14,7 @@ Jūsu pabeigtās pļaušanas un kopējie rādītāji: nopļautā platība, patē
 
 ## Diagnostika reāllaikā 🧰
 
-- **Motors un asmeņi** — piedziņas un asmeņu problēmas, ko pļāvējs ziņo, vienkāršā valodā:
+- **Motora un asmeņu statuss** — piedziņas un asmeņu problēmas, ko pļāvējs ziņo, vienkāršā valodā:
   pārkaršana, iesprūšana/pretestība, pārstrāva, iestrēgšana, pacelšana/sasvēršanās. Šeit ir arī motora temperatūra un strāvas patēriņš;
   augsta strāva nozīmē, ka motors ar kaut ko cīnās.
 - **Toolkit dators** — brīvā vieta diskā, kur atrodas Toolkit dati, reāllaikā. Kļūst sarkans zem 2 GB: Home
@@ -25,7 +25,7 @@ Jūsu pabeigtās pļaušanas un kopējie rādītāji: nopļautā platība, patē
 - **RTK / GPS** — fiksācijas kvalitāte (Nav pozīcijas / Float / RTK fiksēts) kā Toolkit spriedums no pļāvēja pozicionēšanas karodziņa un paša RTK uztvērēja svaigā rādījuma (piezīme norāda, kurš izšķīra, ja tie nesakrīt), horizontālā precizitāte metros, sekotie satelīti pa joslām, signāla un trokšņa attiecība un bāzes korekcijas datu vecums (mazāks ir svaigāks un labāks).
 - **Tīkls / mobilais tīkls** — kurā savienojumā pļāvējs atrodas, Wi-Fi nosaukums un signāls, LTE signāls, SIM
   statuss.
-- **„Viss”** — katra vērtība, ko pļāvējs sūta, neapstrādāta. Noder, kad kāds lūdz jums pārbaudīt
+- **Viss (visi atkodētie lauki)** — katra vērtība, ko pļāvējs sūta, neapstrādāta. Noder, kad kāds lūdz jums pārbaudīt
   kaut ko konkrētu.
 
 Novietojiet peli virs **?** blakus jebkurai vērtībai, lai vienkāršā valodā uzzinātu, ko tā nozīmē.
@@ -44,7 +44,7 @@ tika nopļauts**, jūsu pašu mērvienībās. Tieši šo pēdējo skaitli ir vē
 
 **Atkārtota uzlāde** — viena uzpilde, no procenta, ar kādu pļāvējs pieslēdzās stacijā, līdz pilnam, vienā rindā. Stacijā pieslēgts Lymow neuzlādējas līdz pilnam un neapstājas: tas nedaudz noslīd lejup dažus procentus, uzpildās atpakaļ un atkārto to, bieži desmitiem reižu dienā. Reāla uzpilde ir sadalīta pa daudziem šādiem cikliem, tāpēc tie tiek salikti kopā — ieskaitot pārtraukumus, jo šis laiks ir daļa no tā, cik ilgi tas prasīja. Neliela uzpilde jau pilnam akumulatoram netiek uzskatīta par atkārtotu uzlādi.
 
-**Uz stacijas** — lēnā izlāde, kamēr pļāvējs stāv, mērīta tikai no laika, kas patiešām pavadīts stacijā.
+**Stacijā** — lēnā izlāde, kamēr pļāvējs stāv, mērīta tikai no laika, kas patiešām pavadīts stacijā.
 
 Zem tiem pilnā pieslēgšanās un atslēgšanās vēsture tiek saglabāta tieši tāpat kā agrāk, jo tieši tā padara uzlādes kļūmi salasāmu: jebkura kļūme, ko pļāvējs ziņoja tajā brīdī, ir parādīta savā rindā, un tas pārvērš *„atkal kļūda 51”* par *„kļūda 51 pēc tam, kad tas bija lādējies četrdesmit minūtes”*.
 
@@ -98,7 +98,7 @@ Ar datumiem apzīmēta vēsture par visu, kas bija svarīgs:
   🟢 sākta, 🟡 pauzēta, 🟣 turpināta.
 - Katra **drošības pauze, automātiska turpināšana un atkārtots mēģinājums** — ar atrašanās vietu un nolasījumiem, kas to izraisīja.
 - Katra **kļūda un brīdinājums, ko pļāvējs ziņo, pārtulkots vienkāršā valodā** — „Asmeņu pārstrāva”, „Pļāvējs iestrēdzis”, „Vājš RTK signāls” un tā tālāk.
-- **Savienojuma notikumi** — savienojuma zudumi, atkārtotas pieslēgšanās un konta konflikti („cita lietotne izmanto šo kontu”).
+- **Savienojuma notikumi** — savienojuma zudumi, atkārtotas pieslēgšanās un konta konflikti („Šī Lymow konta savienojumu izmanto cita lietotne”).
 - **RTK bāzes maiņas** — ar katra sērijas numura pēdējām 4 rakstzīmēm un to, kas bāzi pārslēdza.
 - *(v2.8.1)* **📤 Nosūtīts pļāvējam** — katra komanda, ko sūta Toolkit, ar norādi, kas to nosūtīja, lai
   «ne pēc Toolkit komandas» varētu pārbaudīt pret šo sarakstu. Katra izmaiņa tajā, ko pļāvējs dara, tagad tiek
@@ -106,7 +106,7 @@ Ar datumiem apzīmēta vēsture par visu, kas bija svarīgs:
   «Tālvadība» tiek piedēvēta Toolkit, pļaušana, ko sācis paša pļāvēja grafiks, katru reizi tiek nosaukta, un
   sākumam, ko pļāvējs paziņo mirkli vēlāk, seko papildu rinda.
 - *(v2.8.1)* **Paša Lymow ziņojumi** (📲 „Pļaušana ir sākusies…”), rindas **Brīdinājumu un kļūdu iestatījumi saglabāti** un **Atcelt
-  pļaušanu, ko nav sācis Toolkit: ieslēgts/izslēgts**, kā arī rindas **😴 Atvienots / ⏰ Savienojums atjaunots** ar iemeslu.
+  pļaušanu, ko nav sācis Toolkit: ieslēgts/izslēgts**, kā arī rindas **😴 Atvienots no mākoņa, līdz būs vajadzīgs / ⏰ Savienojums ar mākoni atjaunots** ar iemeslu.
 
 Katrā rindā ir ne tikai laiks, bet arī **datums**.
 
@@ -128,7 +128,7 @@ LoRa radio vai GPS navigācijas problēmu izsekošanai.
 - Reāllaika **bitu sekundē** un **precizitātes** rādījums galvenē.
 - Neobligāts **ierakstītājs**, kas kopā reģistrē GPS un LoRa datus, **vienu rindu uz katru sirdspukstu**. Tas turpina ierakstīt **arī tad, kad pārlūkprogramma nav atvērta**.
 - Kopš **v1.48.2**, kamēr ierakstīšana ir ieslēgta, Toolkit vaicā pļāvējam **aptuveni reizi 2 sekundēs** ierastā 30 vietā, kad neviens neskatās, — tik ātri, cik pļāvējs atbild. Tas ir svarīgi: agrāk žurnāls rādīja, cik bieži vaicāja *Toolkit*, nevis cik bieži *jūsu pļāvējs* ziņoja, tāpēc ātri ziņojošs pļāvējs izskatījās identisks lēni ziņojošam. **Kamēr tas ir ieslēgts, tas patērē manāmi vairāk datu — izslēdziet to, kad esat beiguši tvert.**
-- Šķirojiet to, filtrējiet pēc GPS vai LoRa, **📋 kopējiet** to vai **eksportējiet uz CSV vai TXT** — lejupielāde atbilst tam, kurā cilnē atrodaties.
+- Šķirojiet to, filtrējiet pēc GNSS vai LoRa, **📋 kopējiet** to vai **eksportējiet uz CSV vai TXT** — lejupielāde atbilst tam, kurā cilnē atrodaties.
 - Katra rinda sākas ar **Pļāvējs** — kura mašīna to radīja, lai vairāku mašīnu žurnāli paliktu atšķirami — kam seko **Statuss**: ko šis pļāvējs darīja tajā brīdī (Pļauj, Pauzē, Dodas uz staciju, Uzlādējas, Tālvadība un tā tālāk). Statuss ir konteksts, kas nepieciešams pārējai rindai. Vāja pozīcija, kamēr pļāvējs stāv stacijā zem jumta karnīzes, ir normāla; tie paši skaitļi **pļaušanas** laikā ir tā kļūme, ko jūs meklējat. Abas kolonnas ir arī CSV un TXT lejupielādēs, ar statusu, kas izrakstīts vārdiem.
 - Tad parauga laiks un rādījumi: fiksācijas kvalitāte kā pļāvēja paša karodziņš (**Poz. kval.**) un kā Toolkit spriedums (**Fiksācija** — karodziņš, ko paceļ svaigs RTK uztvērēja rādījums; vērtība, ko vērtē precizitātes uzraugs) blakus, precizitāte, korekciju vecums, LoRa caurlaidība katram kanālam, bāzes stāvoklis un kļūdu līmenis, **satelītu kopskaits un skaits pa joslām (L1/L2/L5)**, **signāla un trokšņa attiecība pa joslām**, **radio traucējumi (CW)** un **uztvērēja pastiprinājums (PAG)** katram kanālam, kā arī pozīcija.
 - Žurnāli, ko ierakstījāt **pirms v1.41.1**, arī rāda abas kolonnas — statuss vienmēr tika ierakstīts, tas vienkārši netika parādīts. Nekas nav jāieraksta no jauna.
@@ -143,7 +143,7 @@ pēc tam eksportējiet laika logu ap notikumu. Skatiet arī automātisko **zudum
 ## Telemetrijas vēsture un lauku skeneri 🧰
 
 Ritoša pļāvēja datu vēsture, kā arī izpētes rīki, kas skenē reāllaika datus, meklējot jaunus vai
-nezināmus laukus — tā šis rīkkopums turpina augt, mainoties pļāvēja programmaparatūrai.
+nezināmus laukus — tā Toolkit turpina augt, mainoties pļāvēja programmaparatūrai.
 **📋 Kopēt** paņem pilnu skenēšanas izvadi.
 
 Tie ir tikai nolasīšanas novērošanas rīki. Tos ir droši palaist, un tie neko nemaina uz pļāvēja.

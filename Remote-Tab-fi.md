@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Remote-Tab) · [🇳🇱 Nederlands](Remote-Tab-nl) · [🇩🇪 Deutsch](Remote-Tab-de) · [🇫🇷 Français](Remote-Tab-fr) · [🇪🇸 Español](Remote-Tab-es) · [🇩🇰 Dansk](Remote-Tab-da) · **🇫🇮 Suomi** · [🇸🇪 Svenska](Remote-Tab-sv) · [🇨🇿 Čeština](Remote-Tab-cs) · [🇸🇰 Slovenčina](Remote-Tab-sk) · [🇭🇺 Magyar](Remote-Tab-hu) · [🇪🇪 Eesti](Remote-Tab-et) · [🇱🇻 Latviešu](Remote-Tab-lv) · [🇱🇹 Lietuvių](Remote-Tab-lt) · [🇮🇹 Italiano](Remote-Tab-it) · [🇵🇹 Português](Remote-Tab-pt)
+🌐 [🇬🇧 English](Remote-Tab) · [🇳🇱 Nederlands](Remote-Tab-nl) · [🇩🇪 Deutsch](Remote-Tab-de) · [🇫🇷 Français](Remote-Tab-fr) · [🇪🇸 Español](Remote-Tab-es) · [🇩🇰 Dansk](Remote-Tab-da) · **🇫🇮 Suomi** · [🇸🇪 Svenska](Remote-Tab-sv) · [🇨🇿 Čeština](Remote-Tab-cs) · [🇸🇰 Slovenčina](Remote-Tab-sk) · [🇭🇺 Magyar](Remote-Tab-hu) · [🇪🇪 Eesti](Remote-Tab-et) · [🇱🇻 Latviešu](Remote-Tab-lv) · [🇱🇹 Lietuvių](Remote-Tab-lt) · [🇮🇹 Italiano](Remote-Tab-it) · [🇵🇹 Português](Remote-Tab-pt) · [🇨🇳 简体中文](Remote-Tab-zh) · [🇵🇱 Polski](Remote-Tab-pl) · [🇭🇷 Hrvatski](Remote-Tab-hr) · [🇸🇮 Slovenščina](Remote-Tab-sl) · [🇳🇴 Norsk bokmål](Remote-Tab-nb) · [🇲🇾 Bahasa Melayu](Remote-Tab-ms) · [🇮🇳 தமிழ்](Remote-Tab-ta)
 
 # 📷 Kauko-ohjaus-välilehti
 
@@ -51,7 +51,7 @@ se kulkee — ja painikkeet hoitavat terien nopeuden, leikkuukorkeuden, ajonopeu
 kytkee kameran ja säätimet päälle ja pois. **Määritä ohjain** (Kauko-ohjaus → Kauko-ohjauksen asetukset) opastaa sinut sen läpi
 kerran kutakin laitetyyppiä kohden — etsi se, valitse ylös / alas / vasen / oikea, määritä painikkeet — ja ✓ näkyy, kun
 laitetyyppi on määritetty. Analoginen sauva on portaaton; **D-pad** ajaa Nuolinäppäinten herkkyyden mukaan. Näytön
-kehotteisiin (kuten ”Kytketäänkö terät päälle?”) voi vastata ohjaimella. Se ajaa vain, kun livekameran kuva on näkyvissä,
+kehotteisiin (kuten ”Käynnistetäänkö leikkurin terät?”) voi vastata ohjaimella. Se ajaa vain, kun livekameran kuva on näkyvissä,
 aivan kuten ohjaussauva. Useimmat Xbox-, PlayStation- ja MFi-ohjaimet toimivat ilman määritystä.
 
 **Mikä ohjain** *(v2.12.2)*. Jotkin Bluetooth-kuulokkeet näkyvät selaimessa peliohjaimena. Ohjain, jonka painiketta painetaan kohdassa **Määritä ohjain**, on se, jota kauko-ohjaus lukee, ja se muistetaan tämäntyyppiselle laitteelle; kun osoitin viedään Kauko-ohjaus-välilehdellä kohdan **Yhdistetty** tai **Ei mitään** päälle, näkyy, mitä ohjainta Toolkit kuuntelee. Jos muistettu ohjain on pois päältä, kauko-ohjaus näyttää Ei mitään, vaikka kuulokkeet olisivat päällä.
@@ -81,7 +81,7 @@ mobiilidataa koko ajan.
 
 **Käynnistä kamera puhelimessa koskettamalla kuvaa** *(v2.7.1)*. Sen sijaan, että vierittäisit painikkeen luo, napauta kamera-aluetta — siinä lukee **käynnistä kamera napauttamalla** — ja se käynnistyy ja siirtyy itse koko näyttöön vaaka-asennossa. Ohjaussauva on aina kaiken muun päällä. Sijainnin **pienoiskartta on mitoitettu näyttösi mukaan**, sulkeutuu napautuksella ja avautuu uudelleen kulmassa olevasta **kartta**-painikkeesta, joten se ei koskaan peitä ohjaussauvaa tai teräpainikkeita.
 
-**Ajonopeutta** voi säätää suoraan Kauko-ohjaus-välilehdellä.
+**Suurinta ajonopeutta** voi säätää suoraan Kauko-ohjaus-välilehdellä.
 
 > **Huomio ”liikkumisnopeudesta”:** leikkurin *leikkuunopeus* asetetaan leikkuun alussa, ei
 > reaaliajassa. Pilvessä ei ole komentoa, jolla muuttaa ajonopeutta kesken leikkuun — se on
@@ -95,8 +95,8 @@ mobiilidataa koko ajan.
   leikkuria ei enää ole — pysäyttää ensin kameran ja terät ja ottaa ensimmäisen leikkurin pois kauko-ohjauksesta, joten
   ohjaussauva ei voi koskaan ajaa yhtä leikkuria toisen leikkurin kuvan varassa.
 - **Kesken ajon katoava sivu** (välilehti suljettu, puhelin lukittu, verkko poikki) ei voi lähettää pysäytyskäskyään, joten
-  Toolkit lähettää sen: leikkuri pysäytetään sekunnin sisällä, ja tapahtumalokissa lukee **Kauko-ohjaus: leikkuri
-  pysäytettiin — sitä ajanut sivu hiljeni**.
+  Toolkit lähettää sen: leikkuri pysäytetään sekunnin sisällä, ja tapahtumalokissa lukee **🛑 Kauko-ohjaus: leikkuri
+  pysäytettiin** (… ohjaava sivu hiljeni kesken ajon).
 - **Leikkuri, jonka Toolkit jätti kauko-ohjaukseen** — terät pois päältä, kukaan ei aja sitä eikä katso sen
   kameraa — otetaan pois kauko-ohjauksesta noin minuutin kuluttua; käynnissä oleva leikkuu keskeytetään, ei koskaan peruta.
   Virallisesta sovelluksesta aloitettuun kauko-ohjaukseen ei koskaan kosketa. Kun **Pidä kamera päällä** on käytössä
@@ -120,7 +120,7 @@ Kamera lähettää kuvaa riippumatta siitä, onko leikkuri kotisi **WiFi**-verko
   **WiFi: IP ei tavoitettavissa** tarkoittaa, että osoite ei vastaa Toolkitille; suoraa yhteyttä kokeillaan silti. **Asetukset → Kamera — signaalitasot**
   näyttää kunkin leikkurin verkon: WiFin, johon se liittyi, sen osoitteen ja sen, vastaako osoite.
 - Tila **kertoo aina, kumpaa käytät**, joten tiedät, milloin kulutat mobiilidataa. Puhelimessa se on lyhyt — **🛜** Wi-Fi, **4G** mobiiliverkko — sen sijaan, että se olisi pitkä rivi, joka ennen valui näytön reunan yli *(v2.7.1)*.
-- **Kodin ulkopuolella tai kun suora yhteys ei muodostu, kuva tulee ”Toolkitin kautta”** (v2.1.8):
+- **Kodin ulkopuolella tai kun suora yhteys ei muodostu, kuva tulee ”WiFi Toolkitin kautta”** (v2.1.8):
   Toolkit hakee leikkurin kameran kuvan kotiverkkosi kautta ja välittää sen sinulle omalla sisäänkirjautuneella
   yhteydellään — etälinkin, Home Assistantin ja Nabu Casan kautta. Kun välitys ei voi näyttää kuvaa, tila kertoo
   tarkalleen miksi.
@@ -132,11 +132,11 @@ Kamera lähettää kuvaa riippumatta siitä, onko leikkuri kotisi **WiFi**-verko
   mikä on nopeaa, ja vaihtuu sitten leikkurin omaan **suoraan Wi-Fi-yhteyteen** heti, kun se muodostuu — samalla viiveellä,
   ei koskaan pilven kautta. Jos suora yhteys ei muodostu, kuva pysyy ennallaan, **Tapahtumaloki** kertoo miksi, eikä sitä
   yritetä uudelleen kyseisellä selaimella 30 minuuttiin.
-- **Kamerayhteys**-valinnalla (**Auto / Wi-Fi / 4G**) voit pakottaa sen. Jätä se **Auto**-tilaan,
+- **Kamerayhteys**-valinnalla (**Automaattinen / WiFi / 4G**) voit pakottaa sen. Jätä se **Automaattinen**-tilaan,
   tai valitse **4G**, jos leikkurisi toimii aina vain mobiiliverkossa. Se on molemmissa kameranäkymissä, koko
   näytön tilassa ja ruudukon jokaisessa kamerassa — yksi asetus leikkuria kohden, tallennettu palvelimelle, joten
   se on sama jokaisella laitteella jolla kirjaudut sisään ja palaa aina viimeisimpään valintaasi. Leikkuri jota
-  et ole koskaan asettanut käyttää Auto-tilaa.
+  et ole koskaan asettanut käyttää Automaattinen-tilaa.
 - **Signaalitasot ovat sinun** (v2.1.5). Oletuksena kuva yhdistää uudelleen, kun leikkurin
   WiFi näyttää -70 dBm tai parempaa, ja Auto poistuu WiFistä, kun kuva menettää noin puolet kuvistaan.
   Jos leikkurisi toimii heikommalla signaalilla osassa pihaa, avaa **Asetukset → Kamera** ja siirrä
@@ -172,7 +172,7 @@ Kamera lähettää kuvaa riippumatta siitä, onko leikkuri kotisi **WiFi**-verko
   leikkuri latausasemalta pois otettuna.
 - 4G-käynnistystä valvotaan: jos videokuvaa ei tule, se yrittää automaattisesti **kerran** uudelleen ja
   kertoo sitten selvästi, ettei se voinut käynnistyä, sen sijaan että se jäisi ikuisesti pyörimään.
-- Kesken lähetyksen katkeava kuva ilmoittaa **”yhteys katkesi”** sen sijaan, että näyttäisi vielä
+- Kesken lähetyksen katkeava kuva ilmoittaa **”Yhteys katkesi · odotetaan…”** sen sijaan, että näyttäisi vielä
   käynnistyvän.
 
 Lisää sivulla **[Vianmääritys](Troubleshooting-fi)**.
@@ -185,7 +185,7 @@ keskeytettynä sinua.
 
 Toolkit näyttää nyt **todellisen** tilan ajaessasi:
 
-- **Lataa** tai **Ladattu**, kun se on latausasemalla ottamassa virtaa.
+- **Lataus** tai **Ladattu**, kun se on latausasemalla ottamassa virtaa.
 - **Palaa latausasemalle**, kun se on matkalla kotiin lataamaan.
 - **Leikkuu odottaa**, kun taustalla on kesken jäänyt leikkuu — ja **Jatka** on yhä käytettävissä.
 - **Odottaa**, kun mitään muuta ei todella ole meneillään.
@@ -215,7 +215,7 @@ terämoottorin kunnon testaamiseen.
 Teho, Turbo — joten Toolkit näyttää nimet keksittyjen rpm-arvojen sijaan. (Todellinen *mitattu*
 rpm, jolla terä oikeasti pyörii, näkyy **[Lisätiedot](Advanced-Data-Tab-fi)**-diagnostiikassa.)
 
-**Terien nopeus on neljä painiketta** — Eco, Vakio, Teho, Turbo. Valitse yksi ja paina sitten **Käytä**.
+**Terien nopeus on neljä painiketta** — Eco, Vakio, Teho, Turbo. Valitse yksi ja paina sitten **Käytä asetukset**.
 
 **Näet sen, mitä terät oikeasti tekevät.** Terien pyöriessä palava painike on se nopeus, jolla ne
 todella pyörivät, ei se, jonka valitsit — Turbon painaminen ilman Käytä-painiketta ei
@@ -227,9 +227,9 @@ manuaalisesti, Toolkit **pysäyttää ne** sen sijaan, että näyttäisi tuntema
 Käsin ajaminen ei enää tarkoita kuvasta poistumista. Tämän välilehden koko näytön näkymässä saat:
 
 - **Terien nopeuspainikkeet** — Eco, Vakio, Teho, Turbo ja **Pois**. Versiosta **v2.7.1** alkaen ne muodostavat tiiviin rivin **keskitettynä heti tilapalkin alle**, joten ne eivät enää peitä kulmassa olevaa kartta-painiketta. Jos terät jo pyörivät, nopeuden napauttaminen vaihtaa sen heti. Jos ne ovat pois päältä, napautus **käynnistää ne**, joten se kysyy ensin ja vaatii yhä livekameran.
-- **Ajonopeus** ja **leikkuukorkeus** alareunassa. Ajonopeus tulee voimaan heti (mitään ei
+- **Aja** (ajonopeus) ja **Leikkuuyksikkö** (leikkuukorkeus) alareunassa. Ajonopeus tulee voimaan heti (mitään ei
   lähetetä leikkurille ennen kuin oikeasti ohjaat); leikkuukorkeus lähetetään, kun päästät liukusäätimestä irti.
-- **Tehtäväpainikkeet** — **Jatka / Keskeytä**, **Latausasemalle** ja **Peruuta tehtävä** — joten voit pysäyttää, lähettää
+- **Tehtäväpainikkeet** — **Aloita leikkuu / Keskeytä / Jatka**, **Latausasemalle** ja **Peruuta tehtävä** — joten voit pysäyttää, lähettää
   latausasemalle tai jatkaa leikkuria poistumatta videosta. Jos leikkuri on pysähtynyt vikaan, banneri kertoo
   miksi, ja Latausasemalle-painikkeesta tulee **⚠ Kuittaa vika**. Samat painikkeet ovat myös Yleiskuva-
   sivun ponnahduskamerassa, joka ei ole enää pelkkä katselunäkymä.
@@ -241,7 +241,7 @@ ilmoituksen.
 
 **Versiosta v1.50.2** alkaen leikkuukorkeuden liukusäädin **seuraa leikkurin tilaa** — se näyttää leikkuu-,
 käytävä- tai latausasemakorkeuden, jota leikkuri oikeasti käyttää, ja se asetetaan leikkurille, kun etäkamera
-käynnistyy. Valinnainen **Muista kauko-ohjausasetukseni** -kytkin käyttää sen sijaan korkeutta, jonka viimeksi
+käynnistyy. Valinnainen **Tallenna asetukseni** -kytkin käyttää sen sijaan korkeutta, jonka viimeksi
 otit tässä käyttöön. Leikkuuyksikköä ei koskaan liikuteta leikkuun ollessa aktiivisesti käynnissä.
 
 **Pois** pysäyttää terät ja poistuu kauko-ohjauksesta — kamera jatkaa kuvan lähettämistä ja
@@ -308,7 +308,10 @@ poimii tallennuksen takaisin *(v2.13.1)*.
 
 Nämä ovat myös virallisessa sovelluksessa, joten ne ovat oikeita leikkuriasetuksia:
 
-- **4G-/mobiiliverkon varayhteys** — kytke leikkurin mobiiliyhteys päälle tai pois.
+- **Ensisijainen verkko** — kohdassa **Asetukset → Yhteydet** (4G:n päälle/pois-kytkintä ei ole): **WiFi ensisijainen** — leikkuri
+  käyttää WiFiä, kun se on saatavilla, ja vaihtaa itse 4G:hen, jos WiFi katkeaa — tai **4G ensisijainen** — se käyttää aina
+  mobiilidataa, kun 4G on saatavilla, ja mobiilidatasta voi aiheutua maksuja. Se on sama asetus kuin virallisen
+  sovelluksen Asetukset → Verkko → Verkon prioriteetti. Sen, mitä yhteyttä *kamera* käyttää, määrää yllä oleva **Kamerayhteys**-valinta.
 - **Valo** — kameran pyöreä 💡-painike sytyttää tai sammuttaa valot. Se näyttää sen, mitä
   **leikkuri itse** ilmoittaa: napautuksesi pidetään voimassa, kunnes leikkurin oma myöhempi ilmoitus vahvistaa sen, ja jos
   leikkuri pudottaa komennon, Toolkit lähettää sen uudelleen, enintään kolme kertaa, ennen kuin näyttää leikkurin

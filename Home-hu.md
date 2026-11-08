@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Home) · [🇳🇱 Nederlands](Home-nl) · [🇩🇪 Deutsch](Home-de) · [🇫🇷 Français](Home-fr) · [🇪🇸 Español](Home-es) · [🇩🇰 Dansk](Home-da) · [🇫🇮 Suomi](Home-fi) · [🇸🇪 Svenska](Home-sv) · [🇨🇿 Čeština](Home-cs) · [🇸🇰 Slovenčina](Home-sk) · **🇭🇺 Magyar** · [🇪🇪 Eesti](Home-et) · [🇱🇻 Latviešu](Home-lv) · [🇱🇹 Lietuvių](Home-lt) · [🇮🇹 Italiano](Home-it) · [🇵🇹 Português](Home-pt)
+🌐 [🇬🇧 English](Home) · [🇳🇱 Nederlands](Home-nl) · [🇩🇪 Deutsch](Home-de) · [🇫🇷 Français](Home-fr) · [🇪🇸 Español](Home-es) · [🇩🇰 Dansk](Home-da) · [🇫🇮 Suomi](Home-fi) · [🇸🇪 Svenska](Home-sv) · [🇨🇿 Čeština](Home-cs) · [🇸🇰 Slovenčina](Home-sk) · **🇭🇺 Magyar** · [🇪🇪 Eesti](Home-et) · [🇱🇻 Latviešu](Home-lv) · [🇱🇹 Lietuvių](Home-lt) · [🇮🇹 Italiano](Home-it) · [🇵🇹 Português](Home-pt) · [🇨🇳 简体中文](Home-zh) · [🇵🇱 Polski](Home-pl) · [🇭🇷 Hrvatski](Home-hr) · [🇸🇮 Slovenščina](Home-sl) · [🇳🇴 Norsk bokmål](Home-nb) · [🇲🇾 Bahasa Melayu](Home-ms) · [🇮🇳 தமிழ்](Home-ta)
 
 # Lymow Toolkit wiki
 
@@ -56,17 +56,18 @@ Továbbá: **[Frissítés](Updating-hu)** · **[Eltávolítás](Uninstalling-hu)
 
 Két vagy több fűnyíró működtetése egyként: **[Flottamód](Fleet-Mode-hu)** — helyszínek, a flottatérkép, flottavezérlők, fűnyírónkénti lapok, a flottanaptár, a kamerarács és a beállítások küldése.
 
-## Használat – az öt lap
+## Használat – a hat lap
 
-Az irányítópultnak öt lapja van. Mindegyiknek külön oldala van itt:
+Az irányítópultnak hat lapja van. Mindegyiknek külön oldala van itt:
 
 | Lap | Mi található rajta |
 |---|---|
 | 📊 **[Áttekintés](Overview-Tab-hu)** | Élő állapot, a térkép, rétegek, valamint a Nyírás / Szünet / Dokkolás vezérlők |
-| 📷 **[Távirányító](Remote-Tab-hu)** | Élő kamera, kézi vezetés, késforgatás, LED, 4G be/ki |
+| 📷 **[Távirányító](Remote-Tab-hu)** | Élő kamera, kézi vezetés, késforgatás, lámpa, WiFi / 4G kamerakapcsolat, Térkép szerkesztése |
 | 🗓️ **[Naptár és ütemezés](Calendar-and-Scheduling-hu)** | Nyírási előzménynaptár, frissesség és az ütemező |
 | 📜 **[Részletes adatok](Advanced-Data-Tab-hu)** | Eseménynapló, diagnosztika, RTK-naplók, exportálás |
 | ⚙️ **[Beállítások](Settings-Tab-hu)** | Biztonsági védelmek, térképmentések, fiók, éjszakai fény, **időzóna**, mértékegységek, távoli elérés |
+| ⬆️ **[Frissítések](Updating-hu)** | Frissítések keresése, automatikus frissítések, visszaállás korábbi verzióra |
 
 ## Mélyebbre
 
@@ -81,11 +82,11 @@ Az irányítópultnak öt lapja van. Mindegyiknek külön oldala van itt:
 - **[Távoli elérés és a telefon](Remote-Access-and-Phone-hu)** – az állandó hivatkozás, a QR-kód,
   és hogyan kerül alkalmazásként a kezdőképernyőre.
 
-## 📖 Beépített szójegyzék
+## 📖 Beépített fogalomtár
 
 Az alkalmazás minden kifejezését **maga az alkalmazás** magyarázza el – koppintson a verziószám melletti
 **📖** ikonra. Lapok szerint csoportosított, kereshető, minden rövidítést kiír, elmagyarázza az egyes
-beállítások lehetőségeit, és lefedi mind a 113 fűnyíró-hibakódot és figyelmeztetést. Mindig azon a lapon
+beállítások lehetőségeit, és lefedi mind a 152 fűnyíró-hibakódot és figyelmeztetést. Mindig azon a lapon
 nyílik meg, amelyet éppen néz.
 
 ## Ha valami nem stimmel
@@ -110,11 +111,11 @@ Ingyenes, és az is marad – az adományokat köszönettel fogadjuk, de sosem v
 
 👉 **Facebook-csoport:** https://www.facebook.com/share/g/1Jc7YfPStf/
 
-A kérdések, funkcióötletek és a „nálatok is előfordult?” típusú beszélgetések helye ott van. A hibabejelentéseket
+A kérdések, funkcióötletek és a „másnál is előfordult?” típusú beszélgetések helye ott van. A hibabejelentéseket
 jobb [issue-ként](https://github.com/AppGuy77/lymow-toolkit-downloads/issues/new/choose) beküldeni.
 
 ## Köszönet
 
 **[d3dfantasy99/Lymow-HA](https://github.com/d3dfantasy99/Lymow-HA)** – a Lymow One Home Assistant-integrációja,
-és a mérvadó referencia ahhoz az eszközprotokollhoz, amelyre ez a projekt épül. Hatalmas köszönet a projektnek
+amely segített elindítani ezt a projektet. Hatalmas köszönet a projektnek
 és szerzőinek.

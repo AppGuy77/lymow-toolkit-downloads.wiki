@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Maps-Zones-and-Backups) · [🇳🇱 Nederlands](Maps-Zones-and-Backups-nl) · [🇩🇪 Deutsch](Maps-Zones-and-Backups-de) · [🇫🇷 Français](Maps-Zones-and-Backups-fr) · [🇪🇸 Español](Maps-Zones-and-Backups-es) · [🇩🇰 Dansk](Maps-Zones-and-Backups-da) · [🇫🇮 Suomi](Maps-Zones-and-Backups-fi) · [🇸🇪 Svenska](Maps-Zones-and-Backups-sv) · [🇨🇿 Čeština](Maps-Zones-and-Backups-cs) · **🇸🇰 Slovenčina** · [🇭🇺 Magyar](Maps-Zones-and-Backups-hu) · [🇪🇪 Eesti](Maps-Zones-and-Backups-et) · [🇱🇻 Latviešu](Maps-Zones-and-Backups-lv) · [🇱🇹 Lietuvių](Maps-Zones-and-Backups-lt) · [🇮🇹 Italiano](Maps-Zones-and-Backups-it) · [🇵🇹 Português](Maps-Zones-and-Backups-pt)
+🌐 [🇬🇧 English](Maps-Zones-and-Backups) · [🇳🇱 Nederlands](Maps-Zones-and-Backups-nl) · [🇩🇪 Deutsch](Maps-Zones-and-Backups-de) · [🇫🇷 Français](Maps-Zones-and-Backups-fr) · [🇪🇸 Español](Maps-Zones-and-Backups-es) · [🇩🇰 Dansk](Maps-Zones-and-Backups-da) · [🇫🇮 Suomi](Maps-Zones-and-Backups-fi) · [🇸🇪 Svenska](Maps-Zones-and-Backups-sv) · [🇨🇿 Čeština](Maps-Zones-and-Backups-cs) · **🇸🇰 Slovenčina** · [🇭🇺 Magyar](Maps-Zones-and-Backups-hu) · [🇪🇪 Eesti](Maps-Zones-and-Backups-et) · [🇱🇻 Latviešu](Maps-Zones-and-Backups-lv) · [🇱🇹 Lietuvių](Maps-Zones-and-Backups-lt) · [🇮🇹 Italiano](Maps-Zones-and-Backups-it) · [🇵🇹 Português](Maps-Zones-and-Backups-pt) · [🇨🇳 简体中文](Maps-Zones-and-Backups-zh) · [🇵🇱 Polski](Maps-Zones-and-Backups-pl) · [🇭🇷 Hrvatski](Maps-Zones-and-Backups-hr) · [🇸🇮 Slovenščina](Maps-Zones-and-Backups-sl) · [🇳🇴 Norsk bokmål](Maps-Zones-and-Backups-nb) · [🇲🇾 Bahasa Melayu](Maps-Zones-and-Backups-ms) · [🇮🇳 தமிழ்](Maps-Zones-and-Backups-ta)
 
 # Mapy, zóny a zálohy
 
@@ -6,14 +6,14 @@ Vaša mapa — zóny, prechody, zakázané oblasti, nabíjacia stanica a základ
 a vo vašom účte Lymow. Toolkit ju číta naživo, presne ju vykresľuje a poskytuje vám nástroje na
 zálohovanie a obnovenie, ktoré oficiálna aplikácia nemá.
 
-> **Toolkit nevytvára ani neupravuje geometriu mapy.** Kreslenie zón, ich rozdeľovanie a zlučovanie,
-> a nastavovanie zakázaných oblastí sa stále robí v oficiálnej aplikácii Lymow (to je úloha mapovania cez
-> Bluetooth). Toolkit pridáva všetko *okolo* mapy: pomenovanie, zálohovanie,
+> **Úpravy mapy fungujú aj cez cloud** *(v2.11.0)*. Na karte **[Ovládanie](Remote-Tab-sk)** môžete zóny premenovať,
+> odstrániť, zlúčiť a rozdeliť a **✏️ Upraviť mapu** vytvorí novú zónu, zakázanú oblasť alebo prechod, prípadne prekreslí hranicu
+> jazdou kosačky so živým obrazom — bez Bluetooth. Okolo mapy Toolkit pridáva pomenovanie, zálohovanie,
 > obnovenie, kopírovanie medzi kosačkami a kosenie naprieč mapami.
 
 ## Výber a kosenie zón ✅
 
-Ťuknutím na zóny na mape ich vyberiete, potom použite plávajúce tlačidlo **Kosiť**.
+Ťuknutím na zóny na mape ich vyberiete, potom použite plávajúce tlačidlo **Pokosiť vybrané zóny**.
 
 **Neexistujú žiadne umelé obmedzenia.** Toolkit vám umožní vybrať a pokosiť **ktorúkoľvek** zónu —
 vrátane zón vo viacerých mapách a zón, ktoré ste práve zlúčili v oficiálnej aplikácii a ktoré ešte
@@ -30,7 +30,7 @@ Keď kosenie skončí, neobnoví sa nič — dokončená úloha nikdy nezobrazí
 
 ## Premenovanie zóny ✅ — bez Bluetooth
 
-Vyberte **jednu** zónu a stlačte **Premenovať…**. Názov sa odošle kosačke cez cloud — rovnakým
+Vyberte **jednu** zónu a stlačte **Premenovať zónu**. Názov sa odošle kosačke cez cloud — rovnakým
 kanálom, aký používa oficiálna aplikácia — a Toolkit potom **spätne načíta mapu** a potvrdí, že sa nový
 názov naozaj použil, skôr než vám oznámi, že to fungovalo.
 
@@ -56,7 +56,7 @@ všetky mapy), prepnutie aktívnej mapy, pokosenie danej skupiny a ďalej na ďa
 > uvedie dôvod. Veľký pozemok s niekoľkými základňami sa dá pokosiť v jednom behu.
 
 Keďže toto riadi Toolkit, musí bežať počas celého behu. Ak ho potrebujete zastaviť v polovici, je k
-dispozícii ovládač **prerušenia**.
+dispozícii ovládač **Prerušiť viac máp**.
 
 ## 💾 Zálohy mapy ✅
 
@@ -64,17 +64,16 @@ V **[Nastaveniach](Settings-Tab-sk)** → Mapy:
 
 | Akcia | Čo robí |
 |---|---|
-| **Zálohovať aktuálnu mapu** | Uloží kópiu aktuálnej mapy kosačky |
-| **Pomenovať zálohu** | Dajte jej niečo zmysluplné — „Jar, pred zlúčením“ |
-| **Obnoviť** | Nahrá uloženú mapu späť do kosačky — a spáruje základňu RTK, s ktorou bola vytvorená, ak sa líši od tej, ktorá je spárovaná teraz |
-| **Kopírovať medzi kosačkami** | Presunie mapu do druhej kosačky, ktorá zdieľa tú istú základňu RTK |
-
-Pri obnovovaní si tiež môžete vybrať, ktorý **prechod** záloha použije.
+| **Zálohovať pripojenú kosačku** | Uloží kópiu aktuálnej mapy kosačky |
+| **Premenovať** | Dajte jej niečo zmysluplné — „Jar, pred zlúčením“ |
+| **Obnoviť → *kosačka*** | Nahrá uloženú mapu do kosačky vybranej v Nastaveniach — a spáruje základňu RTK, s ktorou bola vytvorená, ak sa líši od tej, ktorá je spárovaná teraz |
+| **Odstrániť** | Odstráni bod obnovenia |
+| **Zobraziť zálohy z** | Zobrazí body obnovenia inej kosačky. Obnovením jedného z nich do tejto kosačky **skopírujete mapu medzi kosačkami**, ktoré zdieľajú tú istú základňu RTK |
 
 ### Kedy zálohovať
 
-- **Predtým, než znova zmapujete alebo zlúčite zóny** v oficiálnej aplikácii. Chyby v mapovaní sa
-  ťažko vracajú späť a záloha trvá sekundy.
+- **Predtým, než znova zmapujete, zlúčite alebo rozdelíte zóny** v oficiálnej aplikácii. Chyby v mapovaní sa
+  ťažko vracajú späť a záloha trvá sekundy. (Úpravy mapy z karty Ovládanie mapu najprv zálohujú samy.)
 - **Pred aktualizáciou firmvéru.**
 - **Pred odinštalovaním Toolkitu**, ak si chcete ponechať kópie (pozrite si
   **[Odinštalovanie](Uninstalling-sk)**).
@@ -114,11 +113,12 @@ Vaša mapa je **GPS hranica vašej nehnuteľnosti**. Toolkit ju uchováva na va�
 ## Zarovnanie satelitnej fotografie 🧰
 
 Satelitné snímky sú zvyčajne o niekoľko stôp mimo miesta, čo spôsobuje, že vaše zóny vyzerajú
-nesprávne, aj keď sú úplne v poriadku. Na mape kliknite na **🔓 Zamknúť / zarovnať snímky**, ťahajte
+nesprávne, aj keď sú úplne v poriadku. Na mape kliknite na **🔓 Odomknúť snímky**, ťahajte
 **fotografiu**, kým nebude zodpovedať vašim skutočným zónam, a potom ju znova zamknite.
 
 **Vaše zóny sa nikdy nepohnú — pohne sa iba obrázok na pozadí.** Zarovnanie sa zapamätá pre každú
-kosačku.
+lokalitu a poskytovateľa snímok a zdieľajú ho všetky kosačky v nej; pri dvoch alebo viacerých základniach RTK má každá základňa vlastné
+(**Nastavenia → Multiple RTK → Zarovnať snímky**).
 
 
 ### 🗺️ Názvy ciest na satelitnej mape *(v1.46)*
@@ -139,8 +139,8 @@ nedorazí vlastná živá mapa danej kosačky** — takže príkaz nikdy nemôž
 by mohlo spôsobiť, že robot stratí svoju polohu.
 
 Od v1.46.2 už oblasť mapy počas toho nezostáva prázdna. Vaša **posledná uložená mapa pre túto kosačku**
-sa vykreslí ihneď, s označením *„Zobrazuje sa vaša posledná uložená mapa — pred akýmikoľvek zmenami sa
-čaká na aktuálnu mapu kosačky…“*, a nahradí sa v okamihu, keď dorazí živá. Každá mapová akcia zostáva
+sa vykreslí ihneď, s označením *„Zobrazuje sa mapa z vášho účtu Lymow (prečítané pred …) — zmeny sú uzamknuté, kým
+kosačka nepošle vlastnú.“*, a nahradí sa v okamihu, keď dorazí živá. Každá mapová akcia zostáva
 dovtedy uzamknutá, presne ako predtým — môžete sa pozerať, ale nemôžete nič meniť ani spustiť kosenie
 na mape, ktorú kosačka nepotvrdila.
 

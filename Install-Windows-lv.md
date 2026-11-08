@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Install-Windows) · [🇳🇱 Nederlands](Install-Windows-nl) · [🇩🇪 Deutsch](Install-Windows-de) · [🇫🇷 Français](Install-Windows-fr) · [🇪🇸 Español](Install-Windows-es) · [🇩🇰 Dansk](Install-Windows-da) · [🇫🇮 Suomi](Install-Windows-fi) · [🇸🇪 Svenska](Install-Windows-sv) · [🇨🇿 Čeština](Install-Windows-cs) · [🇸🇰 Slovenčina](Install-Windows-sk) · [🇭🇺 Magyar](Install-Windows-hu) · [🇪🇪 Eesti](Install-Windows-et) · **🇱🇻 Latviešu** · [🇱🇹 Lietuvių](Install-Windows-lt) · [🇮🇹 Italiano](Install-Windows-it) · [🇵🇹 Português](Install-Windows-pt)
+🌐 [🇬🇧 English](Install-Windows) · [🇳🇱 Nederlands](Install-Windows-nl) · [🇩🇪 Deutsch](Install-Windows-de) · [🇫🇷 Français](Install-Windows-fr) · [🇪🇸 Español](Install-Windows-es) · [🇩🇰 Dansk](Install-Windows-da) · [🇫🇮 Suomi](Install-Windows-fi) · [🇸🇪 Svenska](Install-Windows-sv) · [🇨🇿 Čeština](Install-Windows-cs) · [🇸🇰 Slovenčina](Install-Windows-sk) · [🇭🇺 Magyar](Install-Windows-hu) · [🇪🇪 Eesti](Install-Windows-et) · **🇱🇻 Latviešu** · [🇱🇹 Lietuvių](Install-Windows-lt) · [🇮🇹 Italiano](Install-Windows-it) · [🇵🇹 Português](Install-Windows-pt) · [🇨🇳 简体中文](Install-Windows-zh) · [🇵🇱 Polski](Install-Windows-pl) · [🇭🇷 Hrvatski](Install-Windows-hr) · [🇸🇮 Slovenščina](Install-Windows-sl) · [🇳🇴 Norsk bokmål](Install-Windows-nb) · [🇲🇾 Bahasa Melayu](Install-Windows-ms) · [🇮🇳 தமிழ்](Install-Windows-ta)
 
 # Instalēšana Windows
 
@@ -10,18 +10,11 @@ pastāvīgi ieslēgts fona pakalpojums.
 No **[jaunākā laidiena](https://github.com/AppGuy77/lymow-toolkit-downloads/releases/latest)**
 paņemiet:
 
-### ✅ `LymowToolkitSetup-vX.Y.Z.msi` — lietojiet šo
+### ✅ `LymowToolkitSetup-vX.Y.Z.msi`
 
-`.msi` ir ieteicamais instalētājs. Windows Defender to netraucē.
-
-### `LymowToolkitSetup-vX.Y.Z.exe` — alternatīva
-
-Tā pati programma, cits instalētāja formāts. Tas ir **neparakstīts**, tāpēc Windows Defender var parādīt
-vīrusa brīdinājumu (bieži `Trojan:Script/Wacatac.H!ml`). **Tas ir viltus trauksmes signāls.** Tā ir
-zināma mašīnmācīšanās īpatnība, kas skar šāda tipa neparakstītus instalētājus visā
-nozarē — tā nav raksturīga tieši šai programmai, un tajā nav nekā ļaunprātīga. Vienīgais īstais
-risinājums ir maksas koda parakstīšanas sertifikāts. `.msi` šo brīdinājumu pilnībā apiet, un tieši
-tāpēc tas ir noklusējums. Ja jums nav iemesla dot priekšroku `.exe`, lietojiet `.msi`.
+`.msi` ir Windows instalētājs — vienīgais, kas tiek publicēts. Windows Defender to netraucē.
+Vecākais `.exe` instalētājs vairs netiek izdots; esoša `.exe` instalācija pati pāriet uz `.msi`
+(skatiet **Atjaunināšana** zemāk).
 
 ## 2. Instalējiet
 
@@ -37,7 +30,7 @@ Lūk, ko tas patiesībā dara:
 | Pakalpojuma žurnāls | `C:\ProgramData\Lymow\logs\service.log` |
 | Windows pakalpojums | **`LymowToolkit`** — startē automātiski līdz ar sistēmu |
 | Ugunsmūris | Ienākošās kārtulas **TCP 8787-8789 un 8792-8799** (informācijas panelis: 8787 vai nākamais brīvais ports) un **UDP + TCP 18788-18799** (WiFi kameras attēls pārlūkiem citos jūsu tīkla datoros), lai tālruņi un citi datori jūsu Wi-Fi tīklā to varētu sasniegt *(v2.9)* |
-| Saīsnes | Darbvirsma + izvēlne Sākt: **Lymow Toolkit** (atver informācijas paneli), **Lymow Tray** |
+| Saīsnes | Darbvirsma: **Lymow Toolkit** (atver informācijas paneli). Izvēlne Sākt: **Lymow Toolkit** un **Lymow Toolkit — Read Me**. Mape Startup: **Lymow Tray**, lai tekne startētu, kad pierakstāties Windows |
 
 Tas ietver savu Python, `go2rtc` (tiešraides kamera) un `cloudflared` — jums nekas cits nav jāinstalē.
 
@@ -57,7 +50,7 @@ Skatiet **[Attālā piekļuve un jūsu tālrunis](Remote-Access-and-Phone-lv)**.
 
 ## Ikona sistēmas teknē
 
-**Lymow Tray** ir mazs sistēmas teknes pārvaldnieks — tas startē kopā ar Windows un ļauj startēt,
+**Lymow Tray** ir mazs sistēmas teknes pārvaldnieks — tas startē, kad pierakstāties Windows, un ļauj startēt,
 apturēt un restartēt pakalpojumu, kā arī atvērt informācijas paneli, neaiztiekot pakalpojumu konsoli.
 Tas ir tikai vadības panelis: **Toolkit turpina darboties neatkarīgi no tā, vai teknes ikona ir atvērta**,
 jo īsto darbu veic pakalpojums `LymowToolkit`.
@@ -88,8 +81,9 @@ Lejupielādējiet jaunāko `.msi` un palaidiet to — instalējiet tieši pa vir
 citu. Jūsu pieteikšanās dati, kartes un iestatījumi mapē `C:\ProgramData\Lymow` tiek saglabāti. Skatiet
 **[Atjaunināšana](Updating-lv)**.
 
-> **Nākat no vecas `.exe` versijas?** Vispirms atinstalējiet veco `.exe` instalāciju sadaļā
-> Pievienot/noņemt programmas, pēc tam instalējiet `.msi`.
+> **Nākat no vecas `.exe` versijas?** Vienkārši palaidiet `.msi` (vai nospiediet **Atjaunināt tagad**, kas to lejupielādē). Tas
+> pārņem to pašu pakalpojumu `LymowToolkit` un instalācijas mapi un noņem veco `.exe` ierakstu no
+> Pievienot/noņemt programmas; jūsu dati tiek saglabāti. Vispirms atinstalēt nav nepieciešams.
 
 ## Atinstalēšana
 
@@ -102,4 +96,3 @@ tostarp kā dzēst saglabātos datus, kurus atinstalētājs apzināti neaiztiek.
   `Get-Service LymowToolkit` un skatiet **[Problēmu novēršana](Troubleshooting-lv)**.
 - **Strādā šajā datorā, bet ne no tālruņa** → ugunsmūris vai nepareiza IP adrese.
   **[Problēmu novēršana](Troubleshooting-lv)** izskaidro abus gadījumus.
-- **Defender atzīmēja `.exe`** → skatiet piezīmi 1. solī; lietojiet `.msi`.

@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Safety-Guards-and-Auto-Recovery) · [🇳🇱 Nederlands](Safety-Guards-and-Auto-Recovery-nl) · [🇩🇪 Deutsch](Safety-Guards-and-Auto-Recovery-de) · [🇫🇷 Français](Safety-Guards-and-Auto-Recovery-fr) · [🇪🇸 Español](Safety-Guards-and-Auto-Recovery-es) · [🇩🇰 Dansk](Safety-Guards-and-Auto-Recovery-da) · [🇫🇮 Suomi](Safety-Guards-and-Auto-Recovery-fi) · **🇸🇪 Svenska** · [🇨🇿 Čeština](Safety-Guards-and-Auto-Recovery-cs) · [🇸🇰 Slovenčina](Safety-Guards-and-Auto-Recovery-sk) · [🇭🇺 Magyar](Safety-Guards-and-Auto-Recovery-hu) · [🇪🇪 Eesti](Safety-Guards-and-Auto-Recovery-et) · [🇱🇻 Latviešu](Safety-Guards-and-Auto-Recovery-lv) · [🇱🇹 Lietuvių](Safety-Guards-and-Auto-Recovery-lt) · [🇮🇹 Italiano](Safety-Guards-and-Auto-Recovery-it) · [🇵🇹 Português](Safety-Guards-and-Auto-Recovery-pt)
+🌐 [🇬🇧 English](Safety-Guards-and-Auto-Recovery) · [🇳🇱 Nederlands](Safety-Guards-and-Auto-Recovery-nl) · [🇩🇪 Deutsch](Safety-Guards-and-Auto-Recovery-de) · [🇫🇷 Français](Safety-Guards-and-Auto-Recovery-fr) · [🇪🇸 Español](Safety-Guards-and-Auto-Recovery-es) · [🇩🇰 Dansk](Safety-Guards-and-Auto-Recovery-da) · [🇫🇮 Suomi](Safety-Guards-and-Auto-Recovery-fi) · **🇸🇪 Svenska** · [🇨🇿 Čeština](Safety-Guards-and-Auto-Recovery-cs) · [🇸🇰 Slovenčina](Safety-Guards-and-Auto-Recovery-sk) · [🇭🇺 Magyar](Safety-Guards-and-Auto-Recovery-hu) · [🇪🇪 Eesti](Safety-Guards-and-Auto-Recovery-et) · [🇱🇻 Latviešu](Safety-Guards-and-Auto-Recovery-lv) · [🇱🇹 Lietuvių](Safety-Guards-and-Auto-Recovery-lt) · [🇮🇹 Italiano](Safety-Guards-and-Auto-Recovery-it) · [🇵🇹 Português](Safety-Guards-and-Auto-Recovery-pt) · [🇨🇳 简体中文](Safety-Guards-and-Auto-Recovery-zh) · [🇵🇱 Polski](Safety-Guards-and-Auto-Recovery-pl) · [🇭🇷 Hrvatski](Safety-Guards-and-Auto-Recovery-hr) · [🇸🇮 Slovenščina](Safety-Guards-and-Auto-Recovery-sl) · [🇳🇴 Norsk bokmål](Safety-Guards-and-Auto-Recovery-nb) · [🇲🇾 Bahasa Melayu](Safety-Guards-and-Auto-Recovery-ms) · [🇮🇳 தமிழ்](Safety-Guards-and-Auto-Recovery-ta)
 
 # Säkerhetsvakter och automatisk återhämtning
 
@@ -27,7 +27,8 @@ de här inställningarna; när det är avslaget väljer du i en lista vilka klip
 *(v1.46)* Under **Inställningar → Varningar och fel** är de fel och varningar klipparen kan rapportera
 grupperade efter vilken del av maskinen de kommer från — **Kniv och klippning, Drivning och hjul, Fastkörning, slirning och
 hinder, Dockning, laddning och batteri, Navigering och rutt, RTK och positionering, Sensorer och kamera, Interna och
-okända stopp**, samt en låst grupp **Säkerhetskritiskt (startas aldrig om)**.
+okända stopp**, **Övriga fel** (alla återstående koder klipparen kan rapportera), samt en låst grupp **Säkerhetskritiskt
+(startas aldrig om)**.
 Öppna en kategori för att se vad varje fel betyder och välj två saker: om Toolkit ska starta om
 klippningen för det, och **hur många gånger**.
 
@@ -40,10 +41,12 @@ klipparen beter sig utan Toolkit installerat.
 
 ### På som standard
 
-Varje fel som Toolkit kan namnge startas om som standard — stäng **av** de du hellre vill titta på
-själv. Sex rader är **av** från början: **Stannade, ingen felkod rapporterad**, **En kod som Toolkit inte
-känner igen** *(v2.8.0)*, **Överström i kniv (#78)**, **Initieringen misslyckades upprepade gånger (#85)**, **Kniv
-fast i tjockt gräs (#89)** och **Övertemperatur i kniv (#90)**.
+De flesta fel startas om som standard — stäng **av** de du hellre vill titta på själv. Dessa är **av** från början: **Stannade, ingen felkod rapporterad**, **En kod som Toolkit inte
+känner igen** *(v2.8.0)*, **Överström i kniv (E#78)**, **Initieringen misslyckades upprepade gånger (E#85)**, **Kniv
+fast i tjockt gräs (E#89)**, **Övertemperatur i kniv (E#90)**, och de koder som Toolkit först namngav i v2.8.6 — batteri-, uppdaterings-, WiFi-,
+Bluetooth-, kart-, passage- och sensorfel under **Övriga fel** — som fortsätter att bete sig som en okänd
+kod (så de startas om bara om du har slagit på **En kod som Toolkit inte känner igen**). Varje rad
+visar om den är på.
 
 **En kod som Toolkit inte känner igen** omfattar varje felkod som Toolkit inte har något namn för. Ingen kan säga om det
 är säkert att starta om vid en sådan kod — två av dem visade sig betyda ”utanför kartan” och körde en klippare in i en
@@ -87,16 +90,15 @@ val följde med.
 | Var | Nu |
 |---|---|
 | Ta med knivvarningar i övervakningen | Raderna W#11 / W#12 / W#13 / W#32 under **Kniv och klippning** |
-| Kvittera automatiskt fastklämd stötfångare (E44) + Max antal E44-försök | Raden **Stötfångare fastklämd (#44)** under Hinder och stötfångare |
+| Kvittera automatiskt fastklämd stötfångare (E44) + Max antal E44-försök | Raden **Stötfångare fastnat (E#44)** under Hinder och stötfångare |
 | Max antal omstartsförsök (en gräns för allt) | Varje fels eget antal |
-| Vid lågt batteri (#31), återgå till laddstationen | Raden **Lågt batteri (#31)** — den återgår för att ladda, så den har inget antal försök |
+| Vid lågt batteri (#31), återgå till laddstationen | Raden **Lågt batteri (E#31)** — den återgår för att ladda, så den har inget antal försök |
 
-**Motor överhettad (#2)** och **Kniv övertemperatur (W#11)** försöktes om som allt annat före
-v1.46 och väntar nu på dig om du inte slår på dem.
+**Motor överhettad (E#2)** och **Övertemperatur i kniv (W#11)** väntade på dig från v1.46; sedan v1.55.0 startas de om som standard precis som de andra namngivna felen — stäng av deras rader om du hellre vill kontrollera dem själv.
 
 ### Återhämtning från RTK-fel
 
-Firmwarens egna RTK- och positionerings-**fel** är nu vanliga rader i fellistan, under **RTK & positionering**, som startas om om du inte utesluter dem — det finns inte längre någon separat brytare på Karta-fliken. Det som är särskilt med dem är oförändrat: ett dåligt fix är ett **tillstånd, inte en händelse**, så att rensa ett medan fixet fortfarande är dåligt får det bara att komma tillbaka. Toolkit väntar därför på att fixet kommer tillbaka och **stannar** före varje försök, och ett återhållet försök kostar ingenting. Det är något annat än precisions- och länkvakterna nedan — de bevakar den uppmätta kvaliteten och väntar på att den ska **återhämta sig**, utan att räkna.
+Firmwarens egna RTK- och positionerings-**fel** är nu vanliga rader i fellistan, under **RTK och positionering**, som startas om om du inte utesluter dem — det finns inte längre någon separat brytare på Karta-fliken *(v1.55.0)*. Det som är särskilt med dem är oförändrat: ett dåligt fix är ett **tillstånd, inte en händelse**, så att rensa ett medan fixet fortfarande är dåligt får det bara att komma tillbaka. Toolkit väntar därför på att fixet kommer tillbaka och **håller sig kvar** före varje försök, och ett återhållet försök kostar ingenting. Det är något annat än precisions- och länkvakterna nedan — de bevakar den uppmätta kvaliteten och väntar på att den ska **återhämta sig**, utan att räkna.
 
 ## 🛟 Höj klippaggregatet för att komma loss
 
@@ -131,10 +133,11 @@ Fångar en kniv som kämpar eller har stannat **även när klipparen fortfarande
 
 Det är den här som räddar en knivmotor från att koka ihjäl sig i vått, tjockt gräs.
 
-## Fastklämd stötfångare (fel 44 / ”E44”)
+## Stötfångare fastnat (E#44)
 
-Det vanligaste **falsklarmet** på de här maskinerna. När den är påslagen **kvitterar Toolkit det och
-återupptar**, med nya försök med några sekunders mellanrum — du ställer in hur många försök, eller obegränsat.
+Det vanligaste **falsklarmet** på de här maskinerna. Dess rad är **Stötfångare fastnat (E#44)** under **Fastkörning,
+slirning och hinder → Hinder och stötfångare**, på som standard: Toolkit **kvitterar det och återupptar**, upp till
+radens antal försök (1–100; tomt använder det globala **Försök**).
 
 Sedan v1.45.0 väntar den först ut **Vänta före omstart (sekunder)**, precis som alla andra fel. Den
 brukade kvittera direkt oavsett vad du ställt in där, vilket fick inställningen att se trasig ut.
@@ -159,9 +162,9 @@ vad klipparen rapporterar.
 
 Skyddet fungerar på egen hand: inget i Inställningar behöver vara på. Du väljer utlösarna:
 
-- ett reglage för **precision ”sämre än”**
-- **paus vid Float**-fix (klipparens Float-avläsning, ungefär 40 cm)
-- **paus vid Ingen fix** (ingen satellitfix alls, eller bara vanlig GPS med meterprecision). Bedöms från två avläsningar: robotens positioneringsflagga och RTK-mottagarens egen status, som skyddet frågar om var några sekunder — en färsk Fast- eller Flytande-avläsning från mottagaren räknas som fix, eftersom flaggan ensam visar Endast GPS i 5 till 30 sekunder efter varje avfärd från laddstationen medan mottagaren stannar på Fast med centimeterprecision (v2.2.2)
+- ett reglage **Pausa om precisionen är sämre än**
+- **Pausa även vid flytande fix** (klipparens Float-avläsning, ungefär 40 cm)
+- **Pausa även vid ingen fix** (ingen satellitfix alls, eller bara vanlig GPS med meterprecision). Bedöms från två avläsningar: klipparens positioneringsflagga och RTK-mottagarens egen status, som skyddet frågar om var några sekunder — en färsk Fast- eller Flytande-avläsning från mottagaren räknas som fix, eftersom flaggan ensam visar Endast GPS i 5 till 30 sekunder efter varje avfärd från laddstationen medan mottagaren stannar på Fast med centimeterprecision (v2.2.2)
 
 De två extra reglerna är nedtonade tills själva skyddet är på — ett alternativ går aldrig att slå på utan den
 brytare det kräver, och ett tryck på ett nedtonat alternativ namnger den brytaren. Fönstret visar live vad skyddet ser
@@ -191,12 +194,11 @@ och det är ett annat problem än en dålig satellitfix — vilket är därför 
 - Den **dockar avsiktligt inte automatiskt**, eftersom dockning också behöver länken.
 - Valfritt: *pausa även när länken bara är svag*, inte bara helt tappad.
 - **Per zon och per passage:** döda punkter för LoRa följer terrängen, och i många av dem klarar
-  klipparen sig fint på kameran — så varje zon eller passage kan ställas in på att **pausa som
-  vanligt**, **bara vid en helt tappad länk** (ignorera en svag länk där) eller **pausa aldrig
-  här**. Det striktaste vinner där de överlappar, och en inställning per zon kan bara någonsin vara
+  klipparen sig fint på kameran — så varje zon eller passage kan behålla din globala inställning (ingen åsidosättning, standard) eller
+  ställas in på **Endast vid fullständigt tapp (ignorera svag)** eller **Pausa aldrig här**. Det striktaste vinner där de överlappar, och en inställning per zon kan bara någonsin vara
   lösare än din globala.
 - **Hoppa över nära laddstationen:** en laddstation i ett garage eller en lada är en permanent död
-  punkt; du kan säga åt vakten att lämna klipparen i fred inom ett visst avstånd från den, så att
+  punkt; du kan säga åt vakten att lämna klipparen i fred inom ett visst avstånd från den (upp till 15 m), så att
   den slutar bli strandsatt på just den plats den måste kunna köra ut från.
 
 Båda ställs in i kartans 📡 **Länkvärme ⚙️** — se
@@ -217,7 +219,7 @@ stället för att lämna den strandsatt någonstans på gården.
 
 Din klippare har en **egen** inställning som skickar hem den i samma stund den råkar ut för något
 fel. Det är samma inställning som i den officiella Lymow-appen, och Toolkit visar och ställer nu in
-den (**Inställningar → Säkerhet**) så att de två aldrig kan säga emot varandra.
+den (**Inställningar → Varningar och fel**) så att de två aldrig kan säga emot varandra.
 
 **Den åsidosätter automatisk återupptagning och vinner alltid.** Klipparen agerar inom sekunder
 efter ett fel, medan automatisk återupptagning avsiktligt väntar (15 sekunder som standard) innan
@@ -238,7 +240,7 @@ Hur som helst antecknar Toolkit överlämningen i händelseloggen.
 **Om den sedan skickar ut klipparen igen är ditt beslut, inte Toolkits.** Från v1.46.2 återupptas en
 oavslutad klippning efter laddning bara när **Ladda & återuppta** är påslaget
 (**Inställningar → Ladda & återuppta**, lagrat på klipparen) — den åker ut på **din** nivå ”Återuppta efter
-laddning till”, och från v2.7.4 bara inom klipparens Starttid till Sluttid, precis som klipparen själv.
+laddning till”, och med **Stör ej** på bara inom klipparens Starttid till Sluttid, precis som klipparen själv.
 Med den inställningen av står klippningen parkerad tills du själv återupptar den.
 
 **Dockning är en instruktion.** Om du skickar hem klipparen med Docka-knappen stannar den hemma även
@@ -248,7 +250,7 @@ klippning, skickar ut den igen. När ett annat Toolkit eller en annan app forts�
 Toolkit inte om något på egen hand förrän det upphör (en banner talar om det). Före v1.46.2 kunde Toolkit ta ut den igen på egen hand när den väl laddat — även
 när du dockat den med flit, för att få undan den från regnet.
 
-## 📡 Svag RTK-signal (#15)
+## 📡 Svag RTK-signal (E#15)
 
 Svag RTK-signal är ett **tillstånd, inte en engångshändelse**. Att kvittera felet medan signalen
 fortfarande är svag väcker det bara igen, så från v1.46.2 **väntar återhämtningen på att fixen
@@ -256,14 +258,14 @@ kommer tillbaka och stannar kvar** innan den kvitterar. Försök som hålls meda
 inte mot din försöksgräns**, så en klippare som tappar sin fix under ett träd i några minuter
 skrivs inte av efter tre försök.
 
-Dess brytare och antal försök finns med de andra RTK-reglagen, i **Precisionsvärme** på kartan —
-inte i listan Varningar och fel.
+Sedan v1.55.0 är dess brytare och antal försök en vanlig rad, **Svag RTK-signal (E#15)**, under **RTK och
+positionering** i **Inställningar → Varningar och fel**.
 
 ## 🚫 Avbryt klippningar som Toolkit inte startade *(v2.8.1)*
 
 Av som standard, under Varningar och fel. När det är på avslutas en **ny** klippning som startats för hand från den
 officiella appen, med klipparens egen knapp eller av ett annat Toolkit på kontot inom några sekunder, och **Efter avbrytning**
-avgör vad klipparen gör: **Skicka den till dockan** (jobbet överges, så Ladda & återuppta kan inte skicka ut den
+avgör vad klipparen gör: **Skicka den till laddstationen** (jobbet överges, så Ladda & återuppta kan inte skicka ut den
 igen) eller **Lämna den där den stannade**. Toolkit får veta om starten genom Lymows eget meddelande ”klippningen har startat”,
 även medan det är frånkopplat för att spara molntrafik.
 
@@ -278,9 +280,9 @@ Händelseloggen säger vad som hände (”🚫 Klippningen avbruten — Toolkit 
 bekräftade det), och aviseringslistan har en egen rad **Klippningen avbruten**. Låt det vara av om du startar klippningar för hand
 från den officiella appen eller delar kontot med ett andra Toolkit eller Home Assistant-tillägget.
 
-**Automatisk återhämtning startar aldrig om en klippare som står i sin docka** *(v2.8.1)*: ett fel som klipparen rapporterar
+**Automatisk återhämtning startar aldrig om en klippare som står i sin laddstation** *(v2.8.1)*: ett fel som klipparen rapporterar
 medan den är dockad lämnas åt dig, även med fulladdat batteri. *(v2.8.6)* **Ingen laddning upptäckt (#51)** räknas som att
-den står i dockan — händelseloggen säger att du ska kontrollera laddkontakterna — och ett fel på väg hem återupptas på väg
+den står i laddstationen — händelseloggen säger att du ska kontrollera laddkontakterna — och ett fel på väg hem återupptas på väg
 hem, aldrig ut igen för att klippa; ett fel mitt under klippningen återupptar fortfarande klippningen.
 
 ## Vad som loggas
@@ -299,12 +301,12 @@ så ”vad gjorde Toolkit klockan 3 på natten?” är en fråga du faktiskt kan
 
 | Vakt | Föreslaget |
 |---|---|
-| Kvittera fastklämd stötfångare (E44) automatiskt | **På** — det är nästan alltid ett falsklarm |
+| Raden **Stötfångare fastnat (E#44)** | **På** (standard) — det är nästan alltid ett falsklarm |
 | Fel-omstarter | Allt startar nu om som standard — stäng **av** de fel du hellre vill titta på själv, och håll de globala **Försöken** måttliga (en handfull, inte dussintals) |
-| Knivmotstånd | **På** |
+| Knivmotstånd (**Stoppa klipparen när ett fel uppstår under klippning** / **…när den stöter på motstånd**) | **På** |
 | RTK-precisionsvakt | **På**, löst globalt, strikt på zoner nära vägar eller stup |
 | RTK-länkvakt | **På** om du någonsin haft klipparen offline mitt i en klippning — undanta sedan de specifika döda punkter du bekräftat på länkvärmekartan |
-| Lågt batteri → laddstation | **På** |
+| Raden **Lågt batteri (E#31)** — återgå till laddstationen | **På** |
 | Höj klippaggregatet för att komma loss | **På** om du klipper högt eller ojämnt underlag — 2 försök, 90 s återgång |
 
 Börja försiktigt och titta sedan på **Händelseloggen** efter en vecka. Om en vakt pausar hela

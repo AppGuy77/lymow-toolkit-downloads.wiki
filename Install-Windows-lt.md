@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Install-Windows) · [🇳🇱 Nederlands](Install-Windows-nl) · [🇩🇪 Deutsch](Install-Windows-de) · [🇫🇷 Français](Install-Windows-fr) · [🇪🇸 Español](Install-Windows-es) · [🇩🇰 Dansk](Install-Windows-da) · [🇫🇮 Suomi](Install-Windows-fi) · [🇸🇪 Svenska](Install-Windows-sv) · [🇨🇿 Čeština](Install-Windows-cs) · [🇸🇰 Slovenčina](Install-Windows-sk) · [🇭🇺 Magyar](Install-Windows-hu) · [🇪🇪 Eesti](Install-Windows-et) · [🇱🇻 Latviešu](Install-Windows-lv) · **🇱🇹 Lietuvių** · [🇮🇹 Italiano](Install-Windows-it) · [🇵🇹 Português](Install-Windows-pt)
+🌐 [🇬🇧 English](Install-Windows) · [🇳🇱 Nederlands](Install-Windows-nl) · [🇩🇪 Deutsch](Install-Windows-de) · [🇫🇷 Français](Install-Windows-fr) · [🇪🇸 Español](Install-Windows-es) · [🇩🇰 Dansk](Install-Windows-da) · [🇫🇮 Suomi](Install-Windows-fi) · [🇸🇪 Svenska](Install-Windows-sv) · [🇨🇿 Čeština](Install-Windows-cs) · [🇸🇰 Slovenčina](Install-Windows-sk) · [🇭🇺 Magyar](Install-Windows-hu) · [🇪🇪 Eesti](Install-Windows-et) · [🇱🇻 Latviešu](Install-Windows-lv) · **🇱🇹 Lietuvių** · [🇮🇹 Italiano](Install-Windows-it) · [🇵🇹 Português](Install-Windows-pt) · [🇨🇳 简体中文](Install-Windows-zh) · [🇵🇱 Polski](Install-Windows-pl) · [🇭🇷 Hrvatski](Install-Windows-hr) · [🇸🇮 Slovenščina](Install-Windows-sl) · [🇳🇴 Norsk bokmål](Install-Windows-nb) · [🇲🇾 Bahasa Melayu](Install-Windows-ms) · [🇮🇳 தமிழ்](Install-Windows-ta)
 
 # Diegimas „Windows“
 
@@ -10,18 +10,11 @@ visada veikianti foninė paslauga.
 Iš **[naujausio leidimo](https://github.com/AppGuy77/lymow-toolkit-downloads/releases/latest)**
 atsisiųskite:
 
-### ✅ `LymowToolkitSetup-vX.Y.Z.msi` — naudokite šį
+### ✅ `LymowToolkitSetup-vX.Y.Z.msi`
 
-`.msi` yra rekomenduojama diegimo programa. „Windows Defender“ jos neliečia.
-
-### `LymowToolkitSetup-vX.Y.Z.exe` — alternatyva
-
-Ta pati programa, kitoks diegimo programos formatas. Ji **nepasirašyta**, todėl „Windows Defender“ gali rodyti
-įspėjimą apie virusą (dažnai `Trojan:Script/Wacatac.H!ml`). **Tai klaidingas aliarmas.** Tai
-žinoma mašininio mokymosi keistenybė, kuri paveikia tokio tipo nepasirašytas diegimo programas visoje
-pramonėje — ji nėra būdinga tik šiai programai ir joje nėra nieko kenkėjiško. Vienintelis tikras
-vaistas — mokamas kodo pasirašymo sertifikatas. `.msi` šio įspėjimo visiškai išvengia, būtent
-todėl jis ir yra numatytasis. Jei neturite priežasties rinktis `.exe`, naudokite `.msi`.
+`.msi` yra Windows diegimo programa — vienintelė skelbiama. „Windows Defender“ jos neliečia.
+Senesnė `.exe` diegimo programa nebeleidžiama; esamas `.exe` diegimas pats pereina prie `.msi`
+(žr. **Atnaujinimas** toliau).
 
 ## 2. Įdiekite
 
@@ -37,7 +30,7 @@ diegiama „Windows“ paslauga.
 | Paslaugos žurnalas | `C:\ProgramData\Lymow\logs\service.log` |
 | „Windows“ paslauga | **`LymowToolkit`** — pasileidžia automatiškai įjungus kompiuterį |
 | Užkarda | Įeinančio ryšio taisyklės **TCP 8787-8789 ir 8792-8799** (valdymo skydeliui: 8787 arba kitas laisvas prievadas) ir **UDP + TCP 18788-18799** (WiFi kameros vaizdui naršyklėms kituose jūsų tinklo kompiuteriuose), kad telefonai ir kiti kompiuteriai jūsų „Wi-Fi“ tinkle galėtų jį pasiekti *(v2.9)* |
-| Nuorodos | Darbalaukyje ir meniu „Pradėti“: **Lymow Toolkit** (atidaro valdymo skydelį), **Lymow Tray** |
+| Nuorodos | Darbalaukyje: **Lymow Toolkit** (atidaro valdymo skydelį). Meniu „Pradėti“: **Lymow Toolkit** ir **Lymow Toolkit — Read Me**. Paleisties aplanke: **Lymow Tray**, kad dėklo programa pasileistų, kai prisijungiate prie Windows |
 
 Ji turi savo Python, `go2rtc` (tiesioginę kamerą) ir `cloudflared` — daugiau nieko diegti nereikia.
 
@@ -57,7 +50,7 @@ Iš **telefono ar kito kompiuterio** tame pačiame „Wi-Fi“ tinkle vietoj to 
 
 ## Sistemos dėklo piktograma
 
-**Lymow Tray** yra nedidelis sistemos dėklo valdiklis — jis pasileidžia kartu su „Windows“ ir leidžia paleisti,
+**Lymow Tray** yra nedidelis sistemos dėklo valdiklis — jis pasileidžia, kai prisijungiate prie „Windows“, ir leidžia paleisti,
 sustabdyti bei iš naujo paleisti paslaugą ir atidaryti valdymo skydelį neliečiant „Services“ konsolės.
 Tai tik valdymo pultas: **Toolkit veikia nepriklausomai nuo to, ar dėklo programa atidaryta**,
 nes tikrąjį darbą atlieka paslauga `LymowToolkit`.
@@ -88,8 +81,9 @@ Atsisiųskite naujesnį `.msi` ir paleiskite jį — diekite tiesiai ant viršau
 kitos. Jūsų prisijungimas, žemėlapiai ir nustatymai aplanke `C:\ProgramData\Lymow` išsaugomi. Žr.
 **[Atnaujinimas](Updating-lt)**.
 
-> **Pereinate nuo senos `.exe` versijos?** Pirmiausia pašalinkite seną `.exe` diegimą per
-> „Add/Remove Programs“, tada įdiekite `.msi`.
+> **Pereinate nuo senos `.exe` versijos?** Tiesiog paleiskite `.msi` (arba paspauskite **Atnaujinti dabar**, kuris jį atsisiunčia). Jis
+> perima tą pačią `LymowToolkit` paslaugą ir diegimo aplanką bei pašalina seną `.exe` įrašą iš
+> „Add/Remove Programs“; jūsų duomenys išsaugomi. Iš anksto šalinti nereikia.
 
 ## Pašalinimas
 
@@ -102,4 +96,3 @@ Settings → Apps → **Lymow Toolkit** → Uninstall. Žr. **[Pašalinimas](Uni
   `Get-Service LymowToolkit` ir žr. **[Trikčių šalinimas](Troubleshooting-lt)**.
 - **Veikia šiame kompiuteryje, bet ne iš telefono** → užkarda arba neteisingas IP adresas.
   **[Trikčių šalinimas](Troubleshooting-lt)** aprašo abu atvejus.
-- **„Defender“ pažymėjo `.exe`** → žr. pastabą 1 žingsnyje; naudokite `.msi`.

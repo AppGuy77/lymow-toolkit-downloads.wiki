@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](Safety-Guards-and-Auto-Recovery) · [🇳🇱 Nederlands](Safety-Guards-and-Auto-Recovery-nl) · [🇩🇪 Deutsch](Safety-Guards-and-Auto-Recovery-de) · [🇫🇷 Français](Safety-Guards-and-Auto-Recovery-fr) · [🇪🇸 Español](Safety-Guards-and-Auto-Recovery-es) · [🇩🇰 Dansk](Safety-Guards-and-Auto-Recovery-da) · [🇫🇮 Suomi](Safety-Guards-and-Auto-Recovery-fi) · [🇸🇪 Svenska](Safety-Guards-and-Auto-Recovery-sv) · [🇨🇿 Čeština](Safety-Guards-and-Auto-Recovery-cs) · [🇸🇰 Slovenčina](Safety-Guards-and-Auto-Recovery-sk) · [🇭🇺 Magyar](Safety-Guards-and-Auto-Recovery-hu) · **🇪🇪 Eesti** · [🇱🇻 Latviešu](Safety-Guards-and-Auto-Recovery-lv) · [🇱🇹 Lietuvių](Safety-Guards-and-Auto-Recovery-lt) · [🇮🇹 Italiano](Safety-Guards-and-Auto-Recovery-it) · [🇵🇹 Português](Safety-Guards-and-Auto-Recovery-pt)
+🌐 [🇬🇧 English](Safety-Guards-and-Auto-Recovery) · [🇳🇱 Nederlands](Safety-Guards-and-Auto-Recovery-nl) · [🇩🇪 Deutsch](Safety-Guards-and-Auto-Recovery-de) · [🇫🇷 Français](Safety-Guards-and-Auto-Recovery-fr) · [🇪🇸 Español](Safety-Guards-and-Auto-Recovery-es) · [🇩🇰 Dansk](Safety-Guards-and-Auto-Recovery-da) · [🇫🇮 Suomi](Safety-Guards-and-Auto-Recovery-fi) · [🇸🇪 Svenska](Safety-Guards-and-Auto-Recovery-sv) · [🇨🇿 Čeština](Safety-Guards-and-Auto-Recovery-cs) · [🇸🇰 Slovenčina](Safety-Guards-and-Auto-Recovery-sk) · [🇭🇺 Magyar](Safety-Guards-and-Auto-Recovery-hu) · **🇪🇪 Eesti** · [🇱🇻 Latviešu](Safety-Guards-and-Auto-Recovery-lv) · [🇱🇹 Lietuvių](Safety-Guards-and-Auto-Recovery-lt) · [🇮🇹 Italiano](Safety-Guards-and-Auto-Recovery-it) · [🇵🇹 Português](Safety-Guards-and-Auto-Recovery-pt) · [🇨🇳 简体中文](Safety-Guards-and-Auto-Recovery-zh) · [🇵🇱 Polski](Safety-Guards-and-Auto-Recovery-pl) · [🇭🇷 Hrvatski](Safety-Guards-and-Auto-Recovery-hr) · [🇸🇮 Slovenščina](Safety-Guards-and-Auto-Recovery-sl) · [🇳🇴 Norsk bokmål](Safety-Guards-and-Auto-Recovery-nb) · [🇲🇾 Bahasa Melayu](Safety-Guards-and-Auto-Recovery-ms) · [🇮🇳 தமிழ்](Safety-Guards-and-Auto-Recovery-ta)
 
 # Kaitsed ja automaatne taastumine
 
@@ -27,7 +27,7 @@ komplekti neid seadeid; kui see on väljas, valid loendist niidukid, mida muudad
 *(v1.46)* Jaotises **Seaded → Hoiatused ja vead** on vead ja hoiatused, mida niiduk teatada saab,
 rühmitatud masina osa järgi, kust need tulevad — **Tera ja lõikamine; Ajam ja rattad; Kinnijäämine, libisemine ja
 takistused; Laadimisjaam, laadimine ja aku; Navigatsioon ja rada; RTK ja positsioneerimine; Andurid ja kaamera; Sisemised ja
-tundmatud seisakud** ning lukustatud rühm **Ohutuskriitilised (ei taaskäivitata kunagi)**.
+tundmatud seisakud**, **Muud rikked** (iga ülejäänud kood, mida niiduk teatada saab) ning lukustatud rühm **Ohutuskriitilised (ei taaskäivitata kunagi)**.
 Ava kategooria, et näha, mida iga rike tähendab, ja vali kaks asja: kas Toolkit taaskäivitab selle jaoks
 niitmise ja **mitu korda**.
 
@@ -41,10 +41,13 @@ käitub ilma paigaldatud Toolkitita.
 
 ### Vaikimisi sees
 
-Iga rike, mida Toolkit oskab nimetada, taaskäivitatakse vaikimisi — lülita **välja** need, mida eelistad ise
-üle vaadata. Kuus rida on alguses **väljas**: **Peatunud, rikkekoodi pole teatatud**, **Kood, mida Toolkit ära ei
-tunne** *(v2.8.0)*, **Tera ülevool (#78)**, **Käivitumine ebaõnnestus korduvalt (#85)**, **Tera kinni
-tihedas rohus (#89)** ja **Tera ülekuumenemine (#90)**.
+Enamik rikkeid taaskäivitatakse vaikimisi — lülita **välja** need, mida eelistad ise
+üle vaadata. Need on alguses **väljas**: **Peatunud, rikkekoodi pole teatatud**, **Kood, mida Toolkit ära ei
+tunne** *(v2.8.0)*, **Tera ülevool (E#78)**, **Käivitumine ebaõnnestus korduvalt (E#85)**, **Tera kinni
+tihedas rohus (E#89)**, **Tera ülekuumenemine (E#90)** ning koodid, mille Toolkit esimest korda v2.8.6-s nimetas — aku-, uuendus-, WiFi-,
+Bluetoothi-, kaardi-, koridori- ja anduririkked jaotises **Muud rikked** —, mis käituvad endiselt nagu tundmatu
+kood (seega taaskäivitatakse neid ainult siis, kui oled lülitanud **Kood, mida Toolkit ära ei tunne** sisse). Iga rida
+näitab, kas see on sees.
 
 **Kood, mida Toolkit ära ei tunne** hõlmab iga rikkekoodi, millele tal nime pole. Keegi ei oska öelda, kas
 sellise koodi peale taaskäivitamine on ohutu — kaks neist osutusid tähendama „kaardist väljas“ ja sõidutasid niiduki
@@ -86,17 +89,17 @@ Neil olid omad lahtrid ja need on nüüd seade nende endi rikke real. Sinu senis
 
 | Oli | Nüüd |
 |---|---|
-| Include blade warnings in monitoring | W#11 / W#12 / W#13 / W#32 read jaotises **Terad ja lõikamine** |
-| Auto-clear bumper jam (E44) + Max E44 clear tries | **Põrkeraud kinni (#44)** rida jaotises Takistused ja põrkeraud |
+| Include blade warnings in monitoring | W#11 / W#12 / W#13 / W#32 read jaotises **Tera ja lõikamine** |
+| Auto-clear bumper jam (E44) + Max E44 clear tries | **Põrkeraud kinni (E#44)** rida jaotises Takistused ja põrkeraud |
 | Max restart tries (üks ülempiir kõigele) | Iga rikke enda arv |
-| On low battery (#31), return to dock | **Aku tühi (#31)** rida — see naaseb laadima, seega sel pole katsete arvu |
+| On low battery (#31), return to dock | **Aku tühi (E#31)** rida — see naaseb laadima, seega sel pole katsete arvu |
 
-**Mootor ülekuumenenud (#2)** ja **Tera ülekuumenemine (W#11)** taaskäivitati enne v1.46 nagu kõike
-muud ja nüüd ootavad sind, kui neid sisse ei lülita.
+**Mootor ülekuumenenud (E#2)** ja **Tera ülekuumenemine (W#11)** ootasid alates v1.46 sind; alates v1.55.0
+taaskäivitatakse need vaikimisi nagu teised nimetatud rikked — lülita nende read välja, kui eelistad neid ise kontrollida.
 
 ### RTK rikkest taastumine
 
-Püsivara enda RTK- ja positsioneerimis-**vead** on nüüd tavalised read veanimekirjas jaotises **RTK ja positsioneerimine**, taaskäivitatakse, kui te neid välja ei jäta — Kaardi vahekaardil pole enam eraldi lülitit. See, mis neis eriline on, ei muutu: halb fix on **seisund, mitte sündmus**, nii et ühe kustutamine, kui fix on veel halb, ainult tõstab selle uuesti üles. Seepärast ootab Toolkit enne iga katset, kuni fix naaseb ja **jääb**, ning kinni peetud katse ei maksa midagi. See on midagi muud kui allpool olevad täpsus- ja ühendusvalvurid — need jälgivad mõõdetud kvaliteeti ja ootavad, kuni see **taastub**, loendamata.
+Püsivara enda RTK- ja positsioneerimis-**vead** on nüüd tavalised read veanimekirjas jaotises **RTK ja positsioneerimine**, taaskäivitatakse, kui sa neid välja ei jäta — Kaardi vahekaardil pole enam eraldi lülitit *(v1.55.0)*. See, mis neis eriline on, ei muutu: halb fix on **seisund, mitte sündmus**, nii et ühe kustutamine, kui fix on veel halb, ainult tõstab selle uuesti üles. Seepärast ootab Toolkit enne iga katset, kuni fix naaseb ja **jääb**, ning kinni peetud katse ei maksa midagi. See on midagi muud kui allpool olevad täpsus- ja ühendusvalvurid — need jälgivad mõõdetud kvaliteeti ja ootavad, kuni see **taastub**, loendamata.
 
 ## 🛟 Tõsta lõikepea vabanemiseks
 
@@ -131,19 +134,20 @@ See paneb niiduki pausile ja taastub samadel seadetel nagu ülal.
 
 See on see, mis päästab teramootori märjas paksus rohus enda ära kõrvetamisest.
 
-## Põrkeraua kinnijäämine (viga 44 / „E44“)
+## Põrkeraud kinni (E#44)
 
-Kõige tavalisem **valehäire** neil masinatel. Kui lubatud, Toolkit **kustutab selle ja jätkab**,
-proovides uuesti iga paari sekundi tagant — sa määrad, mitu katset, või piiramatult.
+Kõige tavalisem **valehäire** neil masinatel. Selle rida on **Põrkeraud kinni (E#44)** jaotises **Kinnijäämine,
+libisemine ja takistused → Takistused ja põrkeraud**, vaikimisi sees: Toolkit **kustutab selle ja jätkab**, kuni
+selle rea katsete arvuni (1–100; tühi kasutab üldist seadet **Katsed**).
 
 Alates v1.45.0 ootab see enne **Oota enne taaskäivitust (sekundites)** ära, nagu iga teine rike. Varem
 kustutas see kohe, mis iganes seal seadsid, mistõttu seade näis katki olevat.
 
 ## Kinni / takistus („Vabaneb“)
 
-„Kinni – vabastab end“ on niiduki **enda manööver**: ta on millegi vastu sõitnud, tagurdab, pöörab ja proovib uuesti — tavaliselt saab ta sekunditega vabaks. **Peata niiduk, kui ta tabab takistust** annab talle kõigepealt **30 sekundit** end ise vabastada, nagu teeb ametlik rakendus, ja paneb ta pausile ainult siis, kui ta on pärast seda ikka veel kinni. Iga versioon enne v2.2.3 pani ta pausile hetkel, mil see olek ilmus. Tera ummistuse kood (kinni kiilunud tera) käsitletakse endiselt kohe. Kas ta seejärel taaskäivitatakse, otsustab rida „Niiduk kinni – püüab vabaneda“ jaotises Kinnijäämine, libisemine ja takistused.
+„Kinni jäänud — vabaneb“ on niiduki **enda manööver**: ta on millegi vastu sõitnud, tagurdab, pöörab ja proovib uuesti — tavaliselt saab ta sekunditega vabaks. **Peata niiduk, kui ta tabab takistust** annab talle kõigepealt **30 sekundit** end ise vabastada, nagu teeb ametlik rakendus, ja paneb ta pausile ainult siis, kui ta on pärast seda ikka veel kinni. Iga versioon enne v2.2.3 pani ta pausile hetkel, mil see olek ilmus. Tera ummistuse kood (kinni kiilunud tera) käsitletakse endiselt kohe. Kas ta seejärel taaskäivitatakse, otsustab rida „Niiduk kinni — püüab end vabastada“ jaotises Kinnijäämine, libisemine ja takistused.
 
-Sündmuste logi salvestab hetke, mil see algab: **Niiduk tabas takistust — tal lastakse end ise vabastada**. Kui näete seda ühes kohas mitu korda päevas, on seal takistus või serv, mille taha niiduk aina kinni jääb.
+Sündmuste logi salvestab hetke, mil see algab: **Niiduk tabas takistust — tal lastakse end ise vabastada**. Kui näed seda ühes kohas mitu korda päevas, on seal takistus või serv, mille taha niiduk aina kinni jääb.
 
 ## 🛰 RTK täpsuse kaitse — Paus RTK kadumisel
 
@@ -158,9 +162,9 @@ mida niiduk teatab.
 
 Kaitse töötab iseseisvalt: Seadetes ei pea midagi sees olema. Päästikud valid sina:
 
-- **„halvem kui“ täpsuse** liugur
-- **paus Float**-fiksi korral (niiduki Float-näit, umbes 40 cm)
-- **paus, kui Fikseering puudub** (satelliitfikseeringut pole üldse või on ainult tavaline meetritäpsusega GPS). Hinnatakse kahe näidu põhjal: niiduki positsioneerimislipp ja RTK-vastuvõtja enda olek, mida valvur küsib iga paari sekundi tagant — vastuvõtja värske Fikseeritud- või Ujuv-näit loeb fikseeringuks, sest lipp üksi näitab pärast iga laadimisjaamast lahkumist 5–30 sekundit Ainult GPS-i, samal ajal kui vastuvõtja jääb sentimeetritäpsusega fikseerituks (v2.2.2)
+- liugur **Peata, kui täpsus on halvem kui**
+- **Peata ka ujuva fikseeringu korral** (niiduki Float-näit, umbes 40 cm)
+- **Peata ka fikseeringu puudumisel** (satelliitfikseeringut pole üldse või on ainult tavaline meetritäpsusega GPS). Hinnatakse kahe näidu põhjal: niiduki positsioneerimislipp ja RTK-vastuvõtja enda olek, mida valvur küsib iga paari sekundi tagant — vastuvõtja värske Fikseeritud- või Ujuv-näit loeb fikseeringuks, sest lipp üksi näitab pärast iga laadimisjaamast lahkumist 5–30 sekundit Ainult GPS-i, samal ajal kui vastuvõtja jääb sentimeetritäpsusega fikseerituks (v2.2.2)
 
 Kaks lisareeglit on hallid, kuni kaitse ise on sees — valikut ei saa kunagi sisse lülitada ilma lülitita, mida ta
 vajab, ja halli valiku puudutamine nimetab selle lüliti. Aken näitab otse, mida kaitse näeb ja teeks, iga paus
@@ -190,11 +194,11 @@ kehvast satelliidi fikseeringust erinev probleem — mistõttu on tegu eraldi ka
 - See **ei doki meelega automaatselt**, sest dokkimiseks on ühendust samuti vaja.
 - Valikuline: *peata ka siis, kui ühendus on vaid nõrk*, mitte ainult täielikult katkenud.
 - **Tsooni ja koridori kaupa:** LoRa surnud kohad järgivad maastikku, ja paljudes neist jälgib niiduk
-  hästi oma kaameraga — nii et iga tsooni või koridori saab seada **peatuma tavapäraselt**, **ainult
-  täieliku katkestuse korral** (eira seal nõrka ühendust) või **ära siin kunagi peata**. Kus need
+  hästi oma kaameraga — nii et iga tsoon või koridor võib jääda sinu globaalse seade juurde (ülekirjutuseta, vaikimisi) või
+  saada seadeks **Ainult täieliku katkestuse korral (eira nõrka)** või **Ära siin kunagi peata**. Kus need
   kattuvad, võidab rangeim, ja tsoonipõhine seade saab olla ainult lõtvem kui sinu globaalne.
 - **Jäta laadimisjaama lähedal vahele:** garaažis või kuuris asuv laadimisjaam on püsiv surnud koht;
-  saad öelda kaitsele, et see jätaks niiduki rahule määratud kaugusel sellest, nii et niiduk ei jää
+  saad öelda kaitsele, et see jätaks niiduki rahule määratud kaugusel sellest (kuni 15 m), nii et niiduk ei jää
   ühte kohta lõksu, kust ta peab suutma välja sõita.
 
 Mõlemad seatakse kaardi 📡 **Ühenduse soojuskaart ⚙️** all — vaata
@@ -214,7 +218,7 @@ kuhugi hoovi lõksu.
 ## 🏠 Niiduki enda „naase vea korral laadimisjaama“
 
 Sinu niidukil on **oma** seade, mis saadab ta koju hetkel, mil ta mõne veaga kokku puutub. See on sama
-seade nagu ametlikus Lymow rakenduses, ja Toolkit näitab ja seab seda nüüd (**Settings → Safety**), nii
+seade nagu ametlikus Lymow rakenduses, ja Toolkit näitab ja seab seda nüüd (**Seaded → Hoiatused ja vead**), nii
 et need kaks ei saa kunagi omavahel vastuollu minna.
 
 **See tühistab automaatse jätkamise ja võidab alati.** Niiduk tegutseb sekundite jooksul pärast viga,
@@ -236,10 +240,10 @@ Kummalgi juhul salvestab Toolkit üleandmise sündmuste logisse.
 **Kas ta siis saadab niiduki uuesti välja, on sinu otsus, mitte Toolkiti oma.** Alates v1.46.2 jätkatakse
 lõpetamata niitmist pärast laadimist ainult siis, kui **Laadimine ja jätkamine** on sisse lülitatud
 (**Seaded → Laadimine ja jätkamine**, salvestatud niidukisse) — see läheb välja **sinu** „Jätka, kui
-laetud kuni“ tasemel ja alates v2.7.4 ainult niiduki Algusaja ja Lõpuaja vahel, täpselt nagu niiduk ise.
+laetud kuni“ tasemel ja sisselülitatud **Mitte segada** korral ainult niiduki Algusaja ja Lõpuaja vahel, täpselt nagu niiduk ise.
 Kui see seade on väljas, jääb niitmine pargituks, kuni jätkad selle ise.
 
-**Dokkimine on korraldus.** Kui saadad niiduki Dock-nupuga koju, jääb see koju isegi siis, kui
+**Dokkimine on korraldus.** Kui saadad niiduki nupuga Laadimisjaama koju, jääb see koju isegi siis, kui
 „Laadimine ja jätkamine“ on sisse lülitatud — alates v2.7.4 ka pärast Toolkiti taaskäivitust või uuendust, ning
 kui laadimisjaamas on veakood, ei saadeta niidukit kunagi „kustuta ja jätka“ abil sealt välja. Ainult **Jätka**
 või uue niitmise alustamine saadab selle uuesti välja. Kui teine Toolkit või rakendus kasutab pidevalt sama Lymow
@@ -247,7 +251,7 @@ kontot, ei taaskäivita Toolkit omal algatusel midagi, kuni see lõpeb (sellest 
 Toolkit selle iseenesest uuesti välja tuua, kui see oli laetud — sealhulgas siis, kui olid selle meelega
 dokkinud, et vihma eest välja saada.
 
-## 📡 Nõrk RTK signaal (#15)
+## 📡 Nõrk RTK signaal (E#15)
 
 Nõrk RTK signaal on **seisund, mitte ühekordne sündmus**. Rikke kustutamine ajal, mil signaal on veel
 nõrk, tõstab selle lihtsalt uuesti üles, seega alates v1.46.2 **ootab taastumine, kuni fikseering tuleb
@@ -255,8 +259,8 @@ tagasi ja jääb tagasi**, enne kui kustutab. Ootamise ajal peetud katsed **ei l
 arvesse**, nii et niidukit, mis kaotab puu all mõneks minutiks oma fikseeringu, ei kanta pärast kolme
 katset maha.
 
-Selle lüliti ja katsete arv asuvad koos teiste RTK juhtelementidega jaotises **Täpsuse soojuskaart**
-kaardil — mitte Hoiatuste ja vigade loendis.
+Alates v1.55.0 on selle lüliti ja katsete arv tavaline rida **Nõrk RTK signaal (E#15)** jaotises **RTK ja
+positsioneerimine** lehel **Seaded → Hoiatused ja vead**.
 
 ## 🚫 Tühista niitmised, mida Toolkit ei alustanud *(v2.8.1)*
 
@@ -298,12 +302,12 @@ Toolkit kella 3 ajal öösel tegi?“ on küsimus, millele saad järgmisel hommi
 
 | Kaitse | Soovitus |
 |---|---|
-| Põrkeraua kinnijäämine (E44) automaatne kustutamine | **Sees** — see on peaaegu alati valehäire |
-| Vigade taaskäivitused | Kõik taaskäivitub nüüd vaikimisi — lülitage **välja** vead, mida eelistate ise vaadata, ja hoidke globaalsed **Katsed** tagasihoidlikud (peotäis, mitte kümneid) |
-| Tera takistus | **Sees** |
+| **Põrkeraud kinni (E#44)** rida | **Sees** (vaikimisi) — see on peaaegu alati valehäire |
+| Vigade taaskäivitused | Kõik taaskäivitub nüüd vaikimisi — lülita **välja** vead, mida eelistad ise vaadata, ja hoia globaalsed **Katsed** tagasihoidlikud (peotäis, mitte kümneid) |
+| Tera takistus (**Peata niiduk, kui niitmise ajal ilmneb rike** / **…kui ta tabab takistust**) | **Sees** |
 | RTK täpsuse kaitse | **Sees**, globaalselt lõtv, range teede või languste lähedastel tsoonidel |
 | RTK ühenduse kaitse | **Sees**, kui niiduk on kunagi keset niitmist võrgust ära läinud — seejärel tee erandiks konkreetsed surnud kohad, mille oled ühenduse soojuskaardil kinnitanud |
-| Aku tühi → laadimisjaam | **Sees** |
+| **Aku tühi (E#31)** rida — naase laadimisjaama | **Sees** |
 | Tõsta lõikepea vabanemiseks | **Sees**, kui niidad kõrget või ebatasast maad — 2 katset, 90 s tagasitulek |
 
 Alusta konservatiivselt, seejärel vaata nädala pärast **Sündmuste logi**. Kui mõni kaitse peatab pidevalt,

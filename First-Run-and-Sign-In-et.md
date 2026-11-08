@@ -1,4 +1,4 @@
-🌐 [🇬🇧 English](First-Run-and-Sign-In) · [🇳🇱 Nederlands](First-Run-and-Sign-In-nl) · [🇩🇪 Deutsch](First-Run-and-Sign-In-de) · [🇫🇷 Français](First-Run-and-Sign-In-fr) · [🇪🇸 Español](First-Run-and-Sign-In-es) · [🇩🇰 Dansk](First-Run-and-Sign-In-da) · [🇫🇮 Suomi](First-Run-and-Sign-In-fi) · [🇸🇪 Svenska](First-Run-and-Sign-In-sv) · [🇨🇿 Čeština](First-Run-and-Sign-In-cs) · [🇸🇰 Slovenčina](First-Run-and-Sign-In-sk) · [🇭🇺 Magyar](First-Run-and-Sign-In-hu) · **🇪🇪 Eesti** · [🇱🇻 Latviešu](First-Run-and-Sign-In-lv) · [🇱🇹 Lietuvių](First-Run-and-Sign-In-lt) · [🇮🇹 Italiano](First-Run-and-Sign-In-it) · [🇵🇹 Português](First-Run-and-Sign-In-pt)
+🌐 [🇬🇧 English](First-Run-and-Sign-In) · [🇳🇱 Nederlands](First-Run-and-Sign-In-nl) · [🇩🇪 Deutsch](First-Run-and-Sign-In-de) · [🇫🇷 Français](First-Run-and-Sign-In-fr) · [🇪🇸 Español](First-Run-and-Sign-In-es) · [🇩🇰 Dansk](First-Run-and-Sign-In-da) · [🇫🇮 Suomi](First-Run-and-Sign-In-fi) · [🇸🇪 Svenska](First-Run-and-Sign-In-sv) · [🇨🇿 Čeština](First-Run-and-Sign-In-cs) · [🇸🇰 Slovenčina](First-Run-and-Sign-In-sk) · [🇭🇺 Magyar](First-Run-and-Sign-In-hu) · **🇪🇪 Eesti** · [🇱🇻 Latviešu](First-Run-and-Sign-In-lv) · [🇱🇹 Lietuvių](First-Run-and-Sign-In-lt) · [🇮🇹 Italiano](First-Run-and-Sign-In-it) · [🇵🇹 Português](First-Run-and-Sign-In-pt) · [🇨🇳 简体中文](First-Run-and-Sign-In-zh) · [🇵🇱 Polski](First-Run-and-Sign-In-pl) · [🇭🇷 Hrvatski](First-Run-and-Sign-In-hr) · [🇸🇮 Slovenščina](First-Run-and-Sign-In-sl) · [🇳🇴 Norsk bokmål](First-Run-and-Sign-In-nb) · [🇲🇾 Bahasa Melayu](First-Run-and-Sign-In-ms) · [🇮🇳 தமிழ்](First-Run-and-Sign-In-ta)
 
 # Esimene käivitus ja sisselogimine
 
@@ -22,7 +22,7 @@ On **kaks eraldi sisselogimist** ja nende segiajamine on esimese käivituse kõi
 Telefonist või teisest arvutist kasuta aadressi `http://<that-computer's-IP>:8787` (selle arvuti IP-aadress).
 
 *(v2.9)* Kui mõni teine programm juba kasutab porti 8787, võtab Toolkit järgmise vaba pordi (8788, 8789, seejärel 8792–8799) ja
-jätab selle edaspidi endale; otseteed, salveikoon, telefoni QR-kood ja **Seaded → Kaugjuurdepääs** näitavad tegelikku
+jätab selle edaspidi endale; otseteed, salveikoon, telefoni QR-kood ja **Seaded → Telefoni juurdepääs ja teavitused** näitavad tegelikku
 linki.
 
 ## 2. samm — määra töölaua parool
@@ -52,11 +52,11 @@ sinu niidukini pelgalt uue parooliga.
 Vali oma **piirkond** ja logi sisse. Piirkond peab olema sama, milles sinu Lymow konto
 loodi:
 
-- **USA**
-- **Euroopa**
-- **Sydney**
-- **Hongkong**
-- **Singapur**
+- **USA ida (Ohio) — Ameerika**
+- **Euroopa (Iirimaa)**
+- **Aasia ja Vaikse ookeani piirkond (Sydney)**
+- **Aasia ja Vaikse ookeani piirkond (Hongkong)**
+- **Aasia ja Vaikse ookeani piirkond (Singapur)**
 
 > **Niidukit ei kuvata?** Üheksal juhul kümnest on tegu vale piirkonnaga. Vajuta päises **Logi välja** →
 > **Logi sellest seadmest välja** ja logi teise piirkonnaga uuesti sisse.
