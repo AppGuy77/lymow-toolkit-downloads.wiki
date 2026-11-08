@@ -46,6 +46,7 @@ Täydellinen läpikäynti: **[Ensimmäinen käyttökerta ja kirjautuminen](First
 | 🐧 **Linux / Ubuntu / Raspberry Pi** | **[Asennus Linuxiin](Install-Linux-fi)** | `lymow-ubuntu-vX.Y.Z.tar.gz` |
 | 🐳 **Docker** (mikä tahansa käyttöjärjestelmä, NAS, Pi) | **[Asennus Dockerilla](Install-Docker-fi)** | `lymow-docker-vX.Y.Z.tar.gz` |
 | 🏠 **Home Assistant** | **[Asenna HA-sovellus (lisäosa)](Install-Home-Assistant-fi)** | Sovelluskaupan tietovarasto |
+| 🌐 **Verkossa** (ei aina päällä olevaa tietokonetta) | **[Aja Toolkitia verkossa (Northflank)](Install-Northflank-fi)** | Northflank-malli |
 
 Lisäksi: **[Päivittäminen](Updating-fi)** · **[Asennuksen poisto](Uninstalling-fi)**
 

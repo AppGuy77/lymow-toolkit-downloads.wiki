@@ -125,7 +125,7 @@ Una riga in tempo reale sopra i cursori mostra il segnale Wi-Fi e 4G attuale del
 
 ## 🌍 Account ✅
 
-Accedi da **qualsiasi regione** — Stati Uniti, Europa, Sydney, Hong Kong — e c'è un pulsante **Esci**
+Accedi da **qualsiasi regione** — Stati Uniti, Europa, Sydney, Hong Kong, Singapore — e c'è un pulsante **Esci**
 nell'intestazione: **Esci da questo dispositivo** per cambiare regione o account, oppure **Esci da tutti i dispositivi**
 *(v2.8.0)* per chiudere in un colpo solo ogni sessione del tuo account Lymow — l'app ufficiale su ogni telefono, ogni
 Toolkit e ogni add-on di Home Assistant. Poi tutti accedono di nuovo con la tua password. Se il tuo robot non compare nell'elenco, quasi sempre
@@ -182,6 +182,16 @@ che il Toolkit ti *mostra* e ogni orario in cui *agisce*:
 Impostalo sul fuso in cui si trova il **robot**. Non è sempre il fuso del telefono o del computer
 su cui stai guardando il Toolkit in quel momento, e non è il fuso della macchina che lo esegue —
 un NAS o un server è molto spesso impostato su UTC.
+
+### Orologi dei robot *(v2.14.9)* ✅
+
+Sotto il selettore del fuso, **Orologi dei robot** elenca ogni robot collegato con il suo firmware e il fuso orario che conserva per
+le sue programmazioni, le luci notturne e la fascia oraria di Ricarica e riprendi. È **un'unica impostazione condivisa con l'app ufficiale Lymow**:
+scegli un fuso qui (o dai alla Posizione del robot un fuso suo) e il Toolkit lo scrive sul robot, così l'app lo mostra;
+imposta un fuso nell'app e il robot lo conserva, così il Toolkit lo mostra e lo usa. **Imposta ora** scrive subito il fuso scelto qui.
+Il firmware del robot **v2.1.51.2 e successivi** conserva il fuso per nome e si adatta all'ora legale da solo;
+il firmware più vecchio conserva uno scostamento fisso da UTC, che il Toolkit corregge a ogni cambio dell'ora legale. Le programmazioni create
+nell'app ufficiale compaiono nel [Calendario](Calendar-and-Scheduling-it) all'ora in cui il robot le esegue davvero.
 
 **Adatta all’ora legale** — lascialo **attivo** e l'orologio si sposta con le stagioni come
 fa la tua regione, così le 20:00 restano le 20:00 in estate e in inverno. Disattivalo e il

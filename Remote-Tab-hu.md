@@ -230,9 +230,12 @@ A **Ki** leállítja a késeket, és kilép a távirányításból – a kamera 
 ### Megjelenítés a kamerán *(v2.9)*
 
 **Távirányító → Távirányító beállításai → Megjelenítés a kamerán**: vegye ki a pipát abból, amit nem szeretne látni a képen — a
-térképkapcsolók, az **Indítás · Dokkolás · Mégse**, a feladat sora, az adatsáv, a minitérkép, a kamerakapcsolat-gombok, a lámpagomb.
-Ez **rejtve marad**; a képre koppintás nem hozza vissza. Ami bepipálva marad, az továbbra is elhalványul az alább leírtak szerint. A
-**késgombok, a ✕ Kilépés és a hibaüzenetek mindig látszanak**. A telefonok és a számítógépek külön-külön megőrzik a saját választásukat.
+térképkapcsolók, az **Indítás · Dokkolás · Mégse**, a feladat sora, a minitérkép, a kamerakapcsolat-gombok, a lámpagomb.
+Ez **rejtve marad**; a képre koppintás nem hozza vissza. Ami bepipálva marad, az továbbra is elhalványul az alább leírtak szerint. Az
+**adatsáv, a késgombok, a ✕ Kilépés és a hibaüzenetek mindig látszanak** — *(v2.14.9)* az adatok (akkumulátor, jel,
+pozícióminőség) minden fűnyírókamerán, minden állapotban ott vannak: a Távirányítón, egy fűnyíró kameraablakában és a rács minden elemén,
+akár ki van kapcsolva a kamera, akár indul, akár élő vagy teljes képernyős, és sosem halványulnak el; mielőtt az első adat megérkezne, a sáv azt írja:
+„Még nincs adat”. A telefonok és a számítógépek külön-külön megőrzik a saját választásukat.
 
 A kameravezérlők **nagy képernyőn kisebbek** *(v2.9)* — számítógép teljes képernyős kameraképén nagyjából harmadával kisebbek;
 a telefonokon nem változnak.

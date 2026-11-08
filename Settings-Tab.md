@@ -138,7 +138,7 @@ to 0 is stronger, -65 dBm strong, -95 dBm very weak.
 
 ## 🌍 Account ✅
 
-Sign in from **any region** — US, Europe, Sydney, Hong Kong — and there's a **Log out** button
+Sign in from **any region** — US, Europe, Sydney, Hong Kong, Singapore — and there's a **Log out** button
 in the header: **Log out of this device** to switch region or account, or **Log out of all devices**
 *(v2.8.0)* to end every session on your Lymow account at once — the official app on every phone, every
 Toolkit and Home Assistant add-on. Everyone then signs in again with your password. If your mower doesn't appear in the list, the
@@ -201,6 +201,16 @@ the Toolkit *shows* you and every time it *acts on*:
 Set it to the zone your **mower** is in. That is not always the zone of the phone or computer
 you happen to be looking at the Toolkit on, and it is not the zone of the machine running it —
 a NAS or a server is very often set to UTC.
+
+### Mower clocks *(v2.14.9)* ✅
+
+Below the zone picker, **Mower clocks** lists every connected mower with its firmware and the time zone it keeps for
+its own schedules, night lights and Recharge & Resume hours. It is **one setting shared with the official Lymow app**:
+pick a zone here (or give the mower's Location its own zone) and the Toolkit writes it to the mower, so the app shows
+it; set a zone in the app and the mower has it, so the Toolkit shows and uses it. **Set now** writes the zone picked here
+right away. Mower firmware **v2.1.51.2 and newer** keeps the zone by name and adjusts for daylight saving by itself;
+older firmware keeps a fixed offset from UTC, which the Toolkit corrects at each daylight-saving change. Schedules made
+in the official app show on the [Calendar](Calendar-and-Scheduling) at the time the mower actually runs them.
 
 **Adjust for daylight saving time** — leave this **on** and the clock moves with the seasons the
 way your region does, so 8:00 PM stays 8:00 PM in summer and winter. Turn it **off** and the

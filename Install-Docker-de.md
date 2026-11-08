@@ -8,6 +8,8 @@ NVIDIA Jetson (arm64, armv7) und Apple Silicon.
 
 Du nutzt Home Assistant OS? Nimm stattdessen das **[Home-Assistant-Add-on](Install-Home-Assistant-de)**.
 
+Kein Computer, der durchläuft? **[Toolkit online betreiben (Northflank)](Install-Northflank-de)** — kostenlos, mit einer fertigen Vorlage.
+
 ## Das eine, was stimmen muss: die richtige Compose-Datei
 
 Es gibt **zwei** Compose-Dateien, und die falsche zu erwischen ist das mit Abstand häufigste Docker-Problem.

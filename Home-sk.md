@@ -46,6 +46,7 @@ Podrobný postup: **[Prvé spustenie a prihlásenie](First-Run-and-Sign-In-sk)**
 | 🐧 **Linux / Ubuntu / Raspberry Pi** | **[Inštalácia na Linux](Install-Linux-sk)** | `lymow-ubuntu-vX.Y.Z.tar.gz` |
 | 🐳 **Docker** (ľubovoľný OS, NAS, Pi) | **[Inštalácia cez Docker](Install-Docker-sk)** | `lymow-docker-vX.Y.Z.tar.gz` |
 | 🏠 **Home Assistant** | **[Inštalácia aplikácie pre HA (doplnok)](Install-Home-Assistant-sk)** | Repozitár obchodu s aplikáciami |
+| 🌐 **Online** (žiadny počítač, ktorý zostáva zapnutý) | **[Spustenie Toolkitu online (Northflank)](Install-Northflank-sk)** | šablóna Northflank |
 
 Ďalej: **[Aktualizácia](Updating-sk)** · **[Odinštalovanie](Uninstalling-sk)**
 

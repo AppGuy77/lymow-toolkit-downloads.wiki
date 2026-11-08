@@ -130,7 +130,7 @@ A csúszkák feletti élő sor a fűnyíró aktuális WiFi- és 4G-jelét mutatj
 
 ## 🌍 Fiók ✅
 
-Jelentkezzen be **bármely régióból** – USA, Európa, Sydney, Hongkong –, és a fejlécben van egy **Kijelentkezés**
+Jelentkezzen be **bármely régióból** – USA, Európa, Sydney, Hongkong, Szingapúr –, és a fejlécben van egy **Kijelentkezés**
 gomb: **Kijelentkezés erről az eszközről** a régió vagy a fiók váltásához, vagy **Kijelentkezés az összes eszközről**
 *(v2.8.0)*, amely egyszerre lezár minden munkamenetet a Lymow-fiókján – a hivatalos alkalmazást minden telefonon, minden
 Toolkitet és Home Assistant-bővítményt. Ezután mindenhol újra be kell jelentkezni az Ön jelszavával. Ha a fűnyírója nem jelenik meg a listában,
@@ -194,6 +194,16 @@ amelyet a Toolkit *mutat* Önnek, és minden időt, amely szerint *cselekszik*:
 Állítsa be arra a zónára, amelyben a **fűnyírója** van. Ez nem mindig annak a telefonnak vagy számítógépnek a
 zónája, amelyen éppen nézi a Toolkitet, és nem is az azt futtató gép zónája – egy NAS vagy egy szerver nagyon
 gyakran UTC-re van állítva.
+
+### Fűnyírók órái *(v2.14.9)* ✅
+
+A zónaválasztó alatt a **Fűnyírók órái** felsorolja az összes csatlakoztatott fűnyírót a firmware-ével és azzal az időzónával, amelyet
+a saját ütemezéseihez, az éjszakai fényhez és a Töltés és folytatás időszakához tart. Ez **egyetlen, a hivatalos Lymow-alkalmazással közös beállítás**:
+válasszon itt időzónát (vagy adjon a fűnyíró Helyszínének saját időzónát), és a Toolkit kiírja a fűnyíróra, így az alkalmazás is azt
+mutatja; ha az alkalmazásban állít be időzónát, a fűnyíró azt tárolja, így a Toolkit azt mutatja és használja. A **Beállítás most** azonnal kiírja az itt
+kiválasztott időzónát. A **v2.1.51.2 és újabb** fűnyíró-firmware név szerint tárolja az időzónát, és magától igazodik a nyári időszámításhoz;
+a régebbi firmware rögzített UTC-eltolást tárol, amelyet a Toolkit minden nyáriidőszámítás-váltáskor helyesbít. A hivatalos alkalmazásban
+készített ütemezések a [Naptárban](Calendar-and-Scheduling-hu) abban az időpontban jelennek meg, amikor a fűnyíró ténylegesen futtatja őket.
 
 **Nyári időszámítás figyelembevétele** – hagyja ezt **bekapcsolva**, és az óra az évszakokkal együtt mozog úgy,
 ahogy a régiójában szokás, így este 8:00 este 8:00 marad nyáron és télen egyaránt. Kapcsolja **ki**, és a Toolkit

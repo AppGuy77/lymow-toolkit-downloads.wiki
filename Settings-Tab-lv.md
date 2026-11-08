@@ -127,11 +127,11 @@ Tiešraides rinda virs slīdņiem rāda pļāvēja pašreizējo WiFi un 4G sign�
 
 ## 🌍 Konts ✅
 
-Pierakstieties no **jebkura reģiona** — ASV, Eiropas, Sidnejas, Honkongas — un galvenē ir poga **Izrakstīties**:
+Pierakstieties no **jebkura reģiona** — ASV, Eiropas, Sidnejas, Honkongas, Singapūras — un galvenē ir poga **Izrakstīties**:
 **Izrakstīties šajā ierīcē**, lai mainītu reģionu vai kontu, vai **Izrakstīties visās ierīcēs**
-*(v2.8.0)*, lai uzreiz beigtu visas sesijas jūsu Lymow kontā — oficiālo lietotni katrā tālrunī, katru
-Toolkit un Home Assistant papildinājumu. Pēc tam visi pierakstās vēlreiz ar jūsu paroli. Ja jūsu pļāvējs neparādās sarakstā, gandrīz vienmēr pie tā ir vainīgs
-reģions. Sk. **[Pirmā palaišana un pierakstīšanās](First-Run-and-Sign-In-lv)**.
+*(v2.8.0)*, lai uzreiz beigtu visas jūsu Lymow konta sesijas — oficiālo lietotni katrā tālrunī, katru
+Toolkit un Home Assistant papildinājumu. Pēc tam visi pierakstās no jauna ar jūsu paroli. Ja jūsu pļāvējs neparādās sarakstā,
+gandrīz vienmēr pie tā ir vainīgs reģions. Sk. **[Pirmā palaišana un pierakstīšanās](First-Run-and-Sign-In-lv)**.
 
 ## 💡 Gaismas 🧰
 
@@ -190,6 +190,16 @@ ko Toolkit jums *rāda*, un katru laiku, kad tas *rīkojas*:
 Iestatiet to uz joslu, kurā atrodas jūsu **pļāvējs**. Tā ne vienmēr ir tā tālruņa vai datora josla,
 kurā jūs gadās skatīties Toolkit, un tā nav mašīnas josla, kas to darbina —
 NAS vai serveris ļoti bieži ir iestatīts uz UTC.
+
+### Pļāvēju pulksteņi *(v2.14.9)* ✅
+
+Zem joslas izvēles **Pļāvēju pulksteņi** uzskaita katru pievienoto pļāvēju ar tā programmaparatūru un laika joslu, kuru tas tur
+saviem grafikiem, nakts gaismām un «Uzlāde un turpināšana» stundām. Tas ir **viens iestatījums, kas ir kopīgs ar oficiālo Lymow lietotni**:
+izvēlieties joslu šeit (vai piešķiriet pļāvēja atrašanās vietai savu joslu), un Toolkit to ieraksta pļāvējā, tāpēc lietotne to
+rāda; iestatiet joslu lietotnē, un pļāvējam tā ir, tāpēc Toolkit to rāda un izmanto. **Iestatīt tagad** uzreiz ieraksta šeit izvēlēto
+joslu. Pļāvēja programmaparatūra **v2.1.51.2 un jaunāka** tur joslu pēc nosaukuma un vasaras laiku pielāgo pati;
+vecāka programmaparatūra tur fiksētu nobīdi no UTC, kuru Toolkit izlabo katrā vasaras laika maiņā. Oficiālajā lietotnē izveidotie
+grafiki [Kalendārā](Calendar-and-Scheduling-lv) parādās tajā laikā, kad pļāvējs tos patiešām izpilda.
 
 **Ņemt vērā vasaras laiku** — atstājiet to **ieslēgtu**, un pulkstenis kustas līdz ar gadalaikiem tā,
 kā to dara jūsu reģions, tāpēc plkst. 8:00 vakarā paliek plkst. 8:00 vakarā vasarā un ziemā. Izslēdziet to, un

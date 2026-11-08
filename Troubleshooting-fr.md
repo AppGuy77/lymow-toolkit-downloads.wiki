@@ -97,7 +97,7 @@ macOS/Windows Docker Desktop utilisent `docker-compose.desktop.yml`. Voir
 
 **Ma tondeuse n'apparaît pas dans la liste.**
 Neuf fois sur dix, c'est la **mauvaise région**. Utilisez **Se déconnecter** → **Se déconnecter de cet appareil** dans l'en-tête, puis reconnectez-vous
-en choisissant **US**, **Europe**, **Sydney** ou **Hong Kong** — selon la région dans laquelle votre compte Lymow
+en choisissant **US**, **Europe**, **Sydney**, **Hong Kong** ou **Singapour** — selon la région dans laquelle votre compte Lymow
 a été créé.
 
 **Se connecter avec Google ou Apple n'aboutit pas.**

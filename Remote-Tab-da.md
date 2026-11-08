@@ -252,9 +252,12 @@ joysticket forbliver aktivt, så bevæger du det, er du straks tilbage i den.
 ### Vis på kameraet *(v2.9)*
 
 **Fjernstyring → Fjernstyringsindstillinger → Vis på kameraet**: fjern fluebenet ved det, du ikke vil have på billedet — kortkontakterne,
-**Start · Ladestation · Annuller**, opgavelinjen, målingsbjælken, minikortet, knapperne til kameraforbindelse, lysknappen.
+**Start · Ladestation · Annuller**, opgavelinjen, minikortet, knapperne til kameraforbindelse, lysknappen.
 Det **forbliver skjult**; et tryk på billedet henter det ikke tilbage. Det, der stadig har flueben, toner stadig ud som beskrevet nedenfor.
-**Knivknapperne, ✕ Afslut og fejlmeddelelser vises altid**. Telefoner og computere beholder hver deres eget valg.
+**Målingsbjælken, knivknapperne, ✕ Afslut og fejlmeddelelser vises altid** — *(v2.14.9)* målingerne (batteri, signal,
+positionskvalitet) er på hvert plæneklipperkamera i enhver tilstand: Fjernstyring, en plæneklippers kameravindue og hvert felt i gitteret,
+uanset om kameraet er slukket, starter, er live eller i fuld skærm, og de toner aldrig ud; før den første måling kommer, siger bjælken
+„Ingen målinger endnu“. Telefoner og computere beholder hver deres eget valg.
 
 Kamerakontrollerne er **mindre på store skærme** *(v2.9)* — omkring en tredjedel mindre på en computers kamera i fuld skærm;
 telefoner er uændrede.

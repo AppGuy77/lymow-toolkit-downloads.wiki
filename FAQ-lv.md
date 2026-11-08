@@ -59,7 +59,7 @@ Jā. Izvēlieties pļāvēju galvenē. Katra pļāvēja karte tiek turēta sting
 nekad nenonāktu pie nepareizā.
 
 **Kuri reģioni tiek atbalstīti?**
-ASV, Eiropa, Sidneja un Honkonga — izvēlieties to, kuram pieder jūsu Lymow konts.
+ASV, Eiropa, Sidneja, Honkonga un Singapūra — izvēlieties to, kuram pieder jūsu Lymow konts.
 
 ---
 

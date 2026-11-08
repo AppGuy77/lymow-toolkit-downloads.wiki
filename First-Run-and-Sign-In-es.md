@@ -56,6 +56,7 @@ Lymow:
 - **Europa**
 - **Sídney**
 - **Hong Kong**
+- **Singapur**
 
 > **¿No aparece el robot?** Nueve de cada diez veces es la región equivocada. Usa **Cerrar sesión** →
 > **Cerrar sesión en este dispositivo** en la cabecera y vuelve a iniciar sesión con otra distinta.

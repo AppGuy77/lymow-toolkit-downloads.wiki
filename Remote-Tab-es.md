@@ -245,9 +245,12 @@ joystick sigue activo, así que moverlo te devuelve directamente a él.
 ### Mostrar en la cámara *(v2.9)*
 
 **Control remoto → Opciones de control remoto → Mostrar en la cámara**: desmarca lo que no quieras en la imagen — los interruptores del mapa,
-**Iniciar · Estación · Cancelar**, la línea de tarea, la barra de lecturas, el minimapa, los botones de enlace de cámara, el botón de luz.
-**Queda oculto**; un toque en la imagen no lo devuelve. Lo que sigue marcado se desvanece igualmente, como se describe más abajo. Los
-**botones de las cuchillas, ✕ Salir y los mensajes de fallo se muestran siempre**. El móvil y el ordenador conservan cada uno su propia elección.
+**Iniciar · Estación · Cancelar**, la línea de tarea, el minimapa, los botones de enlace de cámara, el botón de luz.
+**Queda oculto**; un toque en la imagen no lo devuelve. Lo que sigue marcado se desvanece igualmente, como se describe más abajo. La
+**barra de lecturas, los botones de las cuchillas, ✕ Salir y los mensajes de fallo se muestran siempre** — *(v2.14.9)* las lecturas (batería, señal,
+calidad de la posición) están en la cámara de cada robot y en cualquier estado: en el Control remoto, en la ventana de cámara de un robot y en cada mosaico de la cuadrícula,
+tanto si la cámara está apagada, arrancando, en directo o a pantalla completa, y nunca se desvanecen; antes de que llegue ninguna lectura la barra dice
+«Aún sin lecturas». El móvil y el ordenador conservan cada uno su propia elección.
 
 Los controles de la cámara son **más pequeños en pantallas grandes** *(v2.9)* — alrededor de un tercio más pequeños en la cámara a
 pantalla completa de un ordenador; en los móviles no cambian.

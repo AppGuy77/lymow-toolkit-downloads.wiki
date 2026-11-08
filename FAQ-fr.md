@@ -59,8 +59,8 @@ instance plus l'application officielle) se déconnecteront mutuellement à tour 
 Oui. Choisissez la tondeuse dans l'en-tête. La carte de chaque tondeuse est strictement isolée, si bien qu'une commande ne
 peut jamais atteindre la mauvaise.
 
-**Quelles régions sont prises en charge ?**
-États-Unis, Europe, Sydney et Hong Kong — choisissez celle à laquelle appartient votre compte Lymow.
+**Quelles régions sont prises en charge ?**
+États-Unis, Europe, Sydney, Hong Kong et Singapour — choisissez celle à laquelle appartient votre compte Lymow.
 
 ---
 

@@ -145,10 +145,16 @@ cancellava all'istante qualunque cosa avessi impostato lì, il che faceva sembra
 
 Il registro eventi annota il momento in cui inizia: **Il robot ha incontrato resistenza — lo si lascia liberare**. Se lo vedi più volte al giorno nello stesso punto, quel punto ha un ostacolo o un bordo in cui il robot continua a impigliarsi.
 
-## 🛰 Protezione precisione RTK
+## 🛰 Protezione precisione RTK — Pausa in caso di perdita RTK
 
 Mette in pausa il taglio quando **la qualità della posizione peggiora** — cielo poco visibile, posizione che deriva — e riprende
 quando si ripristina, così non taglia mentre non è sicuro di dove si trova.
+
+*(v2.14.9)* Il suo interruttore, **Pausa in caso di perdita RTK** (Mappa → Precisione RTK), è **lo stesso interruttore di Pausa in caso di perdita RTK
+nell'app ufficiale Lymow**, memorizzato sul robot: attivalo o disattivalo in uno dei due e l'altro lo mostra. Se attivo, il robot si
+ferma anche da solo se l'RTK resta perso (prima procede guidato dalla sua telecamera per un massimo di 30 minuti), e il Toolkit mette in pausa il taglio
+non appena la precisione scende oltre i limiti qui sotto e lo riprende quando l'RTK torna buono. La riga sotto l'interruttore dice
+cosa riporta il robot.
 
 La protezione funziona da sola: nulla nelle Impostazioni deve essere attivo. Scegli tu gli inneschi:
 

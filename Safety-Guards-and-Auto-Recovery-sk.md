@@ -146,10 +146,16 @@ vymazal okamžite bez ohľadu na to, čo ste tam nastavili, čo pôsobilo, akoby
 
 Protokol udalostí zaznamená okamih, keď to začne: **Kosačka narazila na odpor — necháva sa uvoľniť sama**. Ak to vidíte niekoľkokrát denne na jednom mieste, je tam prekážka alebo hrana, o ktorú sa kosačka stále zachytáva.
 
-## 🛰 Ochrana presnosti RTK
+## 🛰 Ochrana presnosti RTK — Pozastaviť pri strate RTK
 
 Pozastaví kosenie, keď sa **zhorší kvalita polohy** — zlý výhľad na oblohu, uplávaný fix — a pokračuje,
 keď sa zotaví, aby nekosila, kým si nie je istá, kde je.
+
+*(v2.14.9)* Jej prepínač **Pozastaviť pri strate RTK** (Mapa → Presnosť RTK) je **ten istý prepínač ako Pozastaviť pri strate RTK v
+oficiálnej aplikácii Lymow**, uložený v kosačke: zapnite ho alebo vypnite v ktorejkoľvek z nich a druhá ho zobrazí. Keď je zapnutý, kosačka sa
+navyše sama zastaví, ak RTK zostane stratené (najprv až 30 minút jazdí na kameru), a Toolkit pozastaví kosenie,
+len čo presnosť klesne pod limity nižšie, a pokračuje v ňom, keď je RTK opäť v poriadku. Riadok pod prepínačom uvádza,
+čo kosačka hlási.
 
 Ochrana funguje sama o sebe: v Nastaveniach nemusí byť nič zapnuté. Spúšťače si volíte vy:
 

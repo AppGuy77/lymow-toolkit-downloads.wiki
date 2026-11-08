@@ -38,6 +38,7 @@ Fullständig genomgång: **[Första start och inloggning](First-Run-and-Sign-In-
 | 🐧 **Linux / Ubuntu / Raspberry Pi** | **[Installera på Linux](Install-Linux-sv)** | `lymow-ubuntu-vX.Y.Z.tar.gz` |
 | 🐳 **Docker** (alla operativsystem, NAS, Pi) | **[Installera med Docker](Install-Docker-sv)** | `lymow-docker-vX.Y.Z.tar.gz` |
 | 🏠 **Home Assistant** | **[Installera HA-appen (tillägg)](Install-Home-Assistant-sv)** | App store-arkiv |
+| 🌐 **Online** (ingen dator som står på) | **[Kör Toolkit online (Northflank)](Install-Northflank-sv)** | Northflank-mall |
 
 Även: **[Uppdatera](Updating-sv)** · **[Avinstallera](Uninstalling-sv)**
 

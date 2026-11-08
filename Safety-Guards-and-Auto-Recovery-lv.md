@@ -145,10 +145,16 @@ notīrīja uzreiz neatkarīgi no tā, ko tur bijāt iestatījis, un tāpēc iest
 
 Notikumu žurnāls ieraksta brīdi, kad tas sākas: **Pļāvējs sastapa pretestību — tam ļauj atbrīvoties pašam**. Ja vienā vietā to redzat vairākas reizes dienā, tur ir šķērslis vai mala, aiz kuras pļāvējs arvien aizķeras.
 
-## 🛰 RTK precizitātes aizsargs
+## 🛰 RTK precizitātes aizsargs — Pauze pie RTK zuduma
 
 Aptur pļaušanu, kad **pozīcijas kvalitāte pasliktinās** — slikta debesu redzamība, dreifējoša pozīcija — un turpina,
 kad tā atjaunojas, lai tas nepļauj, kamēr nav drošs, kur atrodas.
+
+*(v2.14.9)* Tā slēdzis **Pauze pie RTK zuduma** (Karte → RTK precizitāte) ir **tas pats slēdzis, kas «Pauze pie RTK zuduma» oficiālajā
+Lymow lietotnē**, un to tur pļāvējs: ieslēdziet vai izslēdziet to jebkurā no abām, un otra to rāda. Kad tas ir ieslēgts, pļāvējs arī
+apstājas pats, ja RTK paliek zudis (vispirms tas līdz 30 minūtēm brauc pēc savas kameras), un Toolkit aptur pļaušanu,
+tiklīdz precizitāte nokrīt pāri zemāk norādītajiem ierobežojumiem, un turpina to, kad RTK atkal ir labs. Rinda zem slēdža saka,
+ko ziņo pļāvējs.
 
 Aizsardzība darbojas patstāvīgi: Iestatījumos nekam nav jābūt ieslēgtam. Izraisītājus izvēlaties jūs:
 

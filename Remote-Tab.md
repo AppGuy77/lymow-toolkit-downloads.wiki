@@ -262,9 +262,12 @@ joystick stays live, so moving it puts you straight back in.
 ### Show on camera *(v2.9)*
 
 **Remote → Remote options → Show on camera**: untick what you don't want on the picture — the map toggles,
-**Start · Dock · Cancel**, the task line, the readings bar, the mini map, the camera link buttons, the light button.
+**Start · Dock · Cancel**, the task line, the mini map, the camera link buttons, the light button.
 It **stays hidden**; a tap on the picture doesn't bring it back. What stays ticked still fades as described below. The
-**blade buttons, ✕ Exit and fault messages always show**. Phones and computers each keep their own choice.
+**readings bar, blade buttons, ✕ Exit and fault messages always show** — *(v2.14.9)* the readings (battery, signal,
+position quality) are on every mower camera in every state: the Remote, a mower's camera window and every grid tile,
+whether the camera is off, starting, live or fullscreen, and they never fade; before any reading arrives the bar says
+"No readings yet". Phones and computers each keep their own choice.
 
 The camera controls are **smaller on big screens** *(v2.9)* — about a third smaller on a computer's fullscreen camera;
 phones are unchanged.

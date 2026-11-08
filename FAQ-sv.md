@@ -43,7 +43,7 @@ Inte riktigt — Lymow-molnet tillåter **en anslutning per konto**, så två in
 Ja. Välj klipparen i sidhuvudet. Varje klippares karta hålls strikt isolerad så att ett kommando aldrig kan träffa fel klippare.
 
 **Vilka regioner stöds?**
-US, Europa, Sydney och Hong Kong — välj den som ditt Lymow-konto tillhör.
+US, Europa, Sydney, Hong Kong och Singapore — välj den som ditt Lymow-konto tillhör.
 
 ---
 

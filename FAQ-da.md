@@ -43,7 +43,7 @@ Ikke rigtig — Lymow-skyen tillader **én forbindelse per konto**, så to insta
 Ja. Vælg plæneklipperen i toppen. Hver plæneklippers kort holdes strengt adskilt, så en kommando aldrig kan ramme den forkerte.
 
 **Hvilke regioner understøttes?**
-US, Europa, Sydney og Hongkong — vælg den, din Lymow-konto hører til.
+US, Europa, Sydney, Hongkong og Singapore — vælg den, din Lymow-konto hører til.
 
 ---
 

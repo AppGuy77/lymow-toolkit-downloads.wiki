@@ -6,6 +6,8 @@ Kører Toolkittet i en container på Linux, en NAS (Synology/QNAP), en Raspberry
 
 Kører du Home Assistant OS? Brug **[Home Assistant-add-on'et](Install-Home-Assistant-da)** i stedet.
 
+Ingen computer, der altid er tændt? **[Kør Toolkittet online (Northflank)](Install-Northflank-da)** — gratis, med en færdig skabelon.
+
 ## Det ene, du skal have styr på: hvilken compose-fil
 
 Der findes **to** compose-filer, og at vælge den forkerte er det absolut mest almindelige Docker-problem.

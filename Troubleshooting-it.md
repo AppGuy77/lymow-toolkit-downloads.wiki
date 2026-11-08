@@ -79,7 +79,7 @@ Quasi sicuramente stai usando il file compose sbagliato. Linux/NAS/Pi usano `doc
 
 **Il mio robot non compare nell'elenco.**
 Nove volte su dieci è la **regione sbagliata**. Usa **Esci** → **Esci da questo dispositivo** nell'intestazione, poi accedi
-di nuovo scegliendo **US**, **Europa**, **Sydney** o **Hong Kong** — quella in cui è stato creato il tuo
+di nuovo scegliendo **US**, **Europa**, **Sydney**, **Hong Kong** o **Singapore** — quella in cui è stato creato il tuo
 account Lymow.
 
 **L'accesso con Google o Apple non si completa.**

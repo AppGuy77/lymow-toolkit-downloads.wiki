@@ -1,5 +1,22 @@
 # Release History
 
+## v2.14.9 — 2026-11-07
+
+Mower settings in step with the official Lymow app, mower clocks that follow daylight saving, the camera readings bar
+always on, the Singapore region and seven more languages. **Settings match the official app**: a setting both have —
+Pause on RTK loss (the app's switch, now in the Toolkit's RTK window with the Toolkit's precision limits under it),
+Return to dock on error, the light window and the mower's time zone — is one setting kept by the mower, so a change in
+either shows in the other; the Toolkit's own extras (sunset-to-sunrise lights, auto-resume, daylight saving on older
+firmware) keep doing what you set. **Mower clocks** (Settings → Time zone) keeps every mower's clock right through
+daylight saving — firmware v2.1.51.2 and newer by zone name, older firmware by offset — and official-app schedules
+show on the Calendar at the time the mower really runs them. **The readings bar is always on** on every mower camera,
+and on a phone the camera window takes the screen's width. **Singapore** is a sign-in region, away link included.
+**Seven more languages**: Simplified Chinese, Polish, Croatian, Slovenian, Norwegian, Malay and Tamil — 24 in all.
+Fixed: changing the time zone should redraw the logs, calendar and night lights at once; RTK "Add a base" should no
+longer scroll the page sideways in phone landscape; the Home Assistant Restore file picker should fit a small phone;
+errors 48 and 81/82 are named as the app names them; the mower's MCU, wheel and blade firmware versions are labeled
+correctly.
+
 ## v2.14.8 — 2026-11-04
 
 Android Back button fixes. **Back on Android** should ask "Leave the Toolkit?" every time, right from opening the

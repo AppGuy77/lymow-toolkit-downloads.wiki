@@ -56,6 +56,7 @@ criada:
 - **Europa**
 - **Sydney**
 - **Hong Kong**
+- **Singapura**
 
 > **O robô não aparece?** Em nove de cada dez casos é a região errada. Use **Terminar sessão** →
 > **Terminar sessão neste dispositivo** no cabeçalho e inicie sessão novamente com outra.

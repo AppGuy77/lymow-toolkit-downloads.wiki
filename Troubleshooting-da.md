@@ -79,7 +79,7 @@ Du bruger næsten helt sikkert den forkerte compose-fil. Linux/NAS/Pi bruger `do
 
 **Min plæneklipper dukker ikke op på listen.**
 Ni ud af ti gange er det den **forkerte region**. Brug **Log ud** → **Log ud på denne enhed** i toppen, og log derefter ind
-igen med **US**, **Europa**, **Sydney** eller **Hongkong** — alt efter hvilken din Lymow-konto
+igen med **US**, **Europa**, **Sydney**, **Hongkong** eller **Singapore** — alt efter hvilken din Lymow-konto
 blev oprettet i.
 
 **Log ind med Google eller Apple bliver ikke færdig.**

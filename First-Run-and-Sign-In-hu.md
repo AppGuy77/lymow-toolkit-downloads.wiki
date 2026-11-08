@@ -55,6 +55,7 @@ létrejött:
 - **Európa**
 - **Sydney**
 - **Hongkong**
+- **Szingapúr**
 
 > **Nem jelenik meg a fűnyíró?** Tízből kilencszer rossz a régió. Használja a **Kijelentkezés** →
 > **Kijelentkezés erről az eszközről** lehetőséget a fejlécben, és jelentkezzen be újra egy másikkal.

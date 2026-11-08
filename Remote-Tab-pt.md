@@ -255,10 +255,12 @@ joystick mantém-se ativo, por isso movê-lo coloca-o imediatamente de volta.
 ### Mostrar na câmara *(v2.9)*
 
 **Comando → Opções do Comando → Mostrar na câmara**: desmarque o que não quer ver na imagem — os botões do mapa,
-**Iniciar · Estação · Cancelar**, a linha da tarefa, a barra de leituras, o minimapa, os botões da ligação da câmara, o botão
-da luz. Isso **fica oculto**; um toque na imagem não o faz voltar. O que continua marcado continua a desvanecer-se como descrito
-abaixo. Os **botões das lâminas, ✕ Sair e as mensagens de falha aparecem sempre**. Telemóveis e computadores guardam cada um
-a sua própria escolha.
+**Iniciar · Estação · Cancelar**, a linha da tarefa, o minimapa, os botões da ligação da câmara, o botão da luz.
+Isso **fica oculto**; um toque na imagem não o faz voltar. O que continua marcado continua a desvanecer-se como descrito abaixo. A
+**barra de leituras, os botões das lâminas, ✕ Sair e as mensagens de falha aparecem sempre** — *(v2.14.9)* as leituras (bateria, sinal,
+qualidade da posição) estão em todas as câmaras de robô em todos os estados: no Comando, na janela da câmara de um robô e em cada mosaico da grelha,
+quer a câmara esteja desligada, a arrancar, em direto ou em ecrã inteiro, e nunca se desvanecem; antes de chegar qualquer leitura, a barra diz
+«Ainda sem leituras». Telemóveis e computadores guardam cada um a sua própria escolha.
 
 Os controlos da câmara são **mais pequenos em ecrãs grandes** *(v2.9)* — cerca de um terço mais pequenos na câmara em ecrã
 inteiro de um computador; nos telemóveis não mudam.

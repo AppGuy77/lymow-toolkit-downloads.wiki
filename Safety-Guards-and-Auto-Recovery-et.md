@@ -145,10 +145,16 @@ kustutas see kohe, mis iganes seal seadsid, mistõttu seade näis katki olevat.
 
 Sündmuste logi salvestab hetke, mil see algab: **Niiduk tabas takistust — tal lastakse end ise vabastada**. Kui näete seda ühes kohas mitu korda päevas, on seal takistus või serv, mille taha niiduk aina kinni jääb.
 
-## 🛰 RTK täpsuse kaitse
+## 🛰 RTK täpsuse kaitse — Paus RTK kadumisel
 
 Paneb niitmise pausile, kui **positsiooni kvaliteet halveneb** — kehv taevavaade, triiviv
 fikseering — ja jätkab, kui see taastub, nii et see ei lõika ajal, mil pole kindel, kus ta on.
+
+*(v2.14.9)* Selle lüliti **Paus RTK kadumisel** (Kaart → RTK täpsus) on **sama lüliti mis „Paus RTK kadumisel“
+ametlikus Lymow rakenduses**, mida hoiab niiduk: lülita see sisse või välja kummas tahes ja teine näitab sama. Kui see on sees, peatub
+niiduk ka ise, kui RTK jääb kadunuks (kõigepealt sõidab ta kuni 30 minutit oma kaameraga), ja Toolkit peatab niitmise
+kohe, kui täpsus langeb üle allolevate piiride, ning jätkab seda, kui RTK on taas hea. Lüliti all olev rida ütleb,
+mida niiduk teatab.
 
 Kaitse töötab iseseisvalt: Seadetes ei pea midagi sees olema. Päästikud valid sina:
 

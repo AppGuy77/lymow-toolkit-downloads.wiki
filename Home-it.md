@@ -37,6 +37,7 @@ Guida completa: **[Primo avvio e accesso](First-Run-and-Sign-In-it)**
 | 🐧 **Linux / Ubuntu / Raspberry Pi** | **[Installazione su Linux](Install-Linux-it)** | `lymow-ubuntu-vX.Y.Z.tar.gz` |
 | 🐳 **Docker** (qualsiasi sistema, NAS, Pi) | **[Installazione con Docker](Install-Docker-it)** | `lymow-docker-vX.Y.Z.tar.gz` |
 | 🏠 **Home Assistant** | **[Installazione dell'app HA (add-on)](Install-Home-Assistant-it)** | Repository dell'app store |
+| 🌐 **Online** (nessun computer sempre acceso) | **[Usa il Toolkit online (Northflank)](Install-Northflank-it)** | Modello Northflank |
 
 Inoltre: **[Aggiornamento](Updating-it)** · **[Disinstallazione](Uninstalling-it)**
 

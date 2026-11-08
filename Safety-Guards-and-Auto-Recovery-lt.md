@@ -145,10 +145,16 @@ jis pašalindavo iškart, kad ir ką ten būtumėte nustatę, dėl to nustatymas
 
 Įvykių žurnale įrašoma akimirka, kai tai prasideda: **Vejapjovė susidūrė su pasipriešinimu — leidžiama jai išsilaisvinti pačiai**. Jei tai matote kelis kartus per dieną vienoje vietoje, ten yra kliūtis arba kraštas, už kurio vejapjovė vis užkliūva.
 
-## 🛰 RTK tikslumo apsauga
+## 🛰 RTK tikslumo apsauga — „Pristabdyti praradus RTK“
 
 Pristabdo pjovimą, kai **pozicijos kokybė pablogėja** — blogas dangaus matomumas, dreifuojanti pozicija — ir tęsia,
 kai ji atsigauna, kad nepjautų, kol nėra tikra, kur yra.
+
+*(v2.14.9)* Jos jungiklis **Pristabdyti praradus RTK** (Žemėlapis → RTK tikslumas) yra **tas pats jungiklis kaip „Pristabdyti praradus RTK“
+oficialioje Lymow programėlėje**, saugomas vejapjovėje: įjunkite ar išjunkite jį bet kurioje iš jų, ir kita rodys tą patį. Kai jis įjungtas, vejapjovė taip pat
+sustoja pati, jei RTK lieka prarastas (pirmiausia ji iki 30 minučių važiuoja pagal kamerą), o Toolkit pristabdo pjovimą,
+vos tikslumas nukrenta žemiau toliau nurodytų ribų, ir tęsia jį, kai RTK vėl geras. Eilutė po jungikliu sako,
+ką praneša vejapjovė.
 
 Apsauga veikia savarankiškai: Nustatymuose niekas neturi būti įjungta. Paleidiklius renkatės jūs:
 

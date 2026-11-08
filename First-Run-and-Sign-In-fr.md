@@ -56,6 +56,7 @@ a été créé :
 - **Europe**
 - **Sydney**
 - **Hong Kong**
+- **Singapour**
 
 > **La tondeuse n'apparaît pas ?** Neuf fois sur dix, c'est la mauvaise région. Utilisez **Se déconnecter** →
 > **Se déconnecter de cet appareil** dans l'en-tête et reconnectez-vous avec une autre région.

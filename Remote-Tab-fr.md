@@ -255,10 +255,12 @@ joystick reste actif, donc le bouger vous y remet directement.
 ### Afficher sur la caméra *(v2.9)*
 
 **Télécommande → Options de la télécommande → Afficher sur la caméra** : décochez ce que vous ne voulez pas voir sur l'image — les interrupteurs de la
-carte, **Démarrer · Station · Annuler**, la ligne de tâche, la barre des mesures, la mini-carte, les boutons de liaison caméra, le bouton
-d'éclairage. Ces éléments **restent masqués** ; toucher l'image ne les fait pas réapparaître. Ce qui reste coché s'estompe toujours comme décrit
-ci-dessous. Les **boutons des lames, ✕ Quitter et les messages de défaut s'affichent toujours**. Les téléphones et les ordinateurs gardent
-chacun leur propre choix.
+carte, **Démarrer · Station · Annuler**, la ligne de tâche, la mini-carte, les boutons de liaison caméra, le bouton d'éclairage.
+Ces éléments **restent masqués** ; toucher l'image ne les fait pas réapparaître. Ce qui reste coché s'estompe toujours comme décrit ci-dessous. La
+**barre des mesures, les boutons des lames, ✕ Quitter et les messages de défaut s'affichent toujours** — *(v2.14.9)* les mesures (batterie, signal,
+qualité de position) figurent sur chaque caméra de tondeuse, dans tous les états : la Télécommande, la fenêtre caméra d'une tondeuse et chaque tuile de la grille,
+que la caméra soit éteinte, en démarrage, en direct ou en plein écran, et elles ne s'estompent jamais ; avant la première mesure, la barre indique
+« Pas encore de mesures ». Les téléphones et les ordinateurs gardent chacun leur propre choix.
 
 Les commandes de la caméra sont **plus petites sur les grands écrans** *(v2.9)* — environ un tiers plus petites en plein écran caméra sur un
 ordinateur ; les téléphones sont inchangés.

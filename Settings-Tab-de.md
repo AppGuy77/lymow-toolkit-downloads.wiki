@@ -130,11 +130,11 @@ Eine Live-Zeile über den Reglern zeigt das aktuelle WLAN- und 4G-Signal des Mä
 
 ## 🌍 Konto ✅
 
-Melde dich aus **jeder Region** an — USA, Europa, Sydney, Hongkong — und in der Kopfzeile gibt es eine Schaltfläche
+Melde dich aus **jeder Region** an — USA, Europa, Sydney, Hongkong, Singapur — und in der Kopfzeile gibt es eine Schaltfläche
 **Abmelden**: **Auf diesem Gerät abmelden**, um Region oder Konto zu wechseln, oder **Auf allen Geräten abmelden**
 *(v2.8.0)*, um jede Sitzung deines Lymow-Kontos auf einmal zu beenden — die offizielle App auf jedem Handy, jedes
-Toolkit und jedes Home-Assistant-Add-on. Danach melden sich alle erneut mit deinem Passwort an. Wenn dein Mäher nicht in der Liste erscheint, liegt es fast immer an
-der Region. Siehe **[Erster Start und Anmeldung](First-Run-and-Sign-In-de)**.
+Toolkit und jedes Home-Assistant-Add-on. Alle melden sich danach mit deinem Passwort neu an. Wenn dein Mäher nicht in der Liste erscheint, liegt es
+fast immer an der Region. Siehe **[Erster Start und Anmeldung](First-Run-and-Sign-In-de)**.
 
 ## 💡 Beleuchtung 🧰
 
@@ -194,6 +194,16 @@ die das Toolkit dir *anzeigt*, und jede Zeit, zu der es *handelt*:
 Stelle sie auf die Zeitzone ein, in der dein **Mäher** steht. Das ist nicht immer die Zeitzone des Handys oder Computers,
 auf dem du das Toolkit gerade ansiehst, und auch nicht die des Rechners, auf dem es läuft —
 ein NAS oder ein Server steht sehr oft auf UTC.
+
+### Mäheruhren *(v2.14.9)* ✅
+
+Unter der Zeitzonenauswahl listet **Mäheruhren** jeden verbundenen Mäher mit seiner Firmware und der Zeitzone auf, die er für
+seine eigenen Zeitpläne, das Nachtlicht und die Zeiten für Aufladen & Fortsetzen führt. Es ist **eine Einstellung, die er mit der offiziellen Lymow-App teilt**:
+Wähle hier eine Zeitzone (oder gib dem Standort des Mähers eine eigene Zeitzone) und das Toolkit schreibt sie auf den Mäher, sodass die App sie
+anzeigt; stellst du eine Zeitzone in der App ein, hat der Mäher sie, und das Toolkit zeigt und verwendet sie. **Jetzt setzen** schreibt die hier gewählte Zeitzone
+sofort. Mäher-Firmware **ab v2.1.51.2** speichert die Zeitzone unter ihrem Namen und passt sich von selbst an die Sommerzeit an;
+ältere Firmware speichert einen festen Abstand zu UTC, den das Toolkit bei jedem Wechsel der Sommerzeit korrigiert. Zeitpläne aus
+der offiziellen App erscheinen im [Kalender](Calendar-and-Scheduling-de) zu der Zeit, zu der der Mäher sie tatsächlich ausführt.
 
 **An Sommerzeit anpassen** — lass das **eingeschaltet**, dann wandert die Uhr mit den Jahreszeiten, so wie es deine
 Region tut, und 20:00 Uhr bleibt 20:00 Uhr im Sommer wie im Winter. Schalte es **aus**, und das Toolkit hält das ganze

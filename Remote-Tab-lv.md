@@ -246,10 +246,12 @@ kursorsvira paliek aktīva, tāpēc, to pakustinot, jūs uzreiz atgriežaties at
 ### Rādīt kamerā *(v2.9)*
 
 **Tālvadība → Tālvadības opcijas → Rādīt kamerā**: noņemiet atzīmi no tā, ko nevēlaties redzēt attēlā — kartes slēdži,
-**Sākt · Uz staciju · Atcelt**, uzdevuma rinda, rādījumu josla, minikarte, kameras savienojuma pogas, gaismas poga.
-Tas **paliek paslēpts**; pieskāriens attēlam to neatgriež. Tas, kas paliek atzīmēts, joprojām pakāpeniski nozūd, kā
-aprakstīts tālāk. **Asmeņu pogas, ✕ Iziet un kļūmju ziņojumi ir redzami vienmēr**. Tālruņi un datori katrs patur savu
-izvēli.
+**Sākt · Uz staciju · Atcelt**, uzdevuma rinda, minikarte, kameras savienojuma pogas, gaismas poga.
+Tas **paliek paslēpts**; pieskāriens attēlam to neatgriež. Tas, kas paliek atzīmēts, joprojām pakāpeniski nozūd, kā aprakstīts tālāk.
+**Rādījumu josla, asmeņu pogas, ✕ Iziet un kļūmju ziņojumi ir redzami vienmēr** — *(v2.14.9)* rādījumi (akumulators, signāls,
+pozīcijas kvalitāte) ir katrā pļāvēja kamerā jebkurā stāvoklī: cilnē Tālvadība, pļāvēja kameras logā un katrā režģa flīzē,
+neatkarīgi no tā, vai kamera ir izslēgta, sākas, rāda tiešraidi vai ir pilnekrānā, un tie nekad nenozūd; pirms pienācis pirmais rādījums
+josla saka «Rādījumu vēl nav». Tālruņi un datori katrs patur savu izvēli.
 
 Kameras vadīklas ir **mazākas uz lieliem ekrāniem** *(v2.9)* — datora pilnekrāna kamerā apmēram par trešdaļu
 mazākas; tālruņos nekas nemainās.

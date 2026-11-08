@@ -145,10 +145,16 @@ plejede at rydde med det samme, uanset hvad du havde sat der, hvilket fik indsti
 
 Hændelsesloggen registrerer det øjeblik, det begynder: **Plæneklipperen mødte modstand — den får lov at slippe fri selv**. Ser du det flere gange om dagen på ét sted, har det sted en forhindring eller en kant, som plæneklipperen bliver ved med at hænge i.
 
-## 🛰 RTK-præcisionsvagt
+## 🛰 RTK-præcisionsvagt — Pause ved RTK-tab
 
 Sætter klipningen på pause, når **positionskvaliteten forringes** — dårligt udsyn til himlen, driftende fix — og genoptager,
 når den genopretter sig, så den ikke klipper, mens den er usikker på, hvor den er.
+
+*(v2.14.9)* Dens kontakt, **Pause ved RTK-tab** (Kort → RTK-præcision), er den **samme kontakt som Pause ved RTK-tab i den
+officielle Lymow-app**, gemt på plæneklipperen: slå den til eller fra det ene sted, så viser det andet det. Når den er til, stopper plæneklipperen også
+af sig selv, hvis RTK forbliver tabt (den kører først på sit kamera i op til 30 minutter), og Toolkittet sætter klipningen på pause,
+så snart præcisionen falder ud over grænserne nedenfor, og genoptager den, når RTK er god igen. Linjen under kontakten siger,
+hvad plæneklipperen rapporterer.
 
 Værnet virker af sig selv: intet i Indstillinger behøver at være slået til. Du vælger udløserne:
 

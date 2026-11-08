@@ -59,7 +59,7 @@ Ja. Wähle den Mäher in der Kopfzeile. Die Karte jedes Mähers wird strikt getr
 den falschen treffen kann.
 
 **Welche Regionen werden unterstützt?**
-USA, Europa, Sydney und Hongkong — wähle die, zu der dein Lymow-Konto gehört.
+USA, Europa, Sydney, Hongkong und Singapur — wähle die, zu der dein Lymow-Konto gehört.
 
 ---
 

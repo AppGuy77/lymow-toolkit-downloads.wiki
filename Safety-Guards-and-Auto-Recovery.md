@@ -156,10 +156,16 @@ the "Mower stuck — trying to free itself" row under Stuck, slipping & obstacle
 The event log records the moment it starts: **Mower hit resistance — letting it free itself**. If you
 see that several times a day in one spot, that spot has an obstacle or a lip the mower keeps catching.
 
-## 🛰 RTK precision guard
+## 🛰 RTK precision guard — Pause on RTK loss
 
 Pauses the mow when **position quality degrades** — bad sky view, drifting fix — and resumes
 when it recovers, so it isn't cutting while it's unsure where it is.
+
+*(v2.14.9)* Its switch, **Pause on RTK loss** (Map → RTK precision), is the **same switch as Pause on RTK loss in the
+official Lymow app**, kept by the mower: turn it on or off in either and the other shows it. With it on, the mower also
+stops by itself if RTK stays lost (it first drives on its camera for up to 30 minutes), and the Toolkit pauses the mow
+as soon as precision drops past the limits below and resumes it when RTK is good again. The line under the switch says
+what the mower reports.
 
 The guard works on its own: nothing in Settings needs to be on for it. You choose the triggers:
 

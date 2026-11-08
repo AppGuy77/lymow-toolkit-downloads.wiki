@@ -59,7 +59,7 @@ Sí. Elige el robot en la cabecera. El mapa de cada robot se mantiene estrictame
 nunca pueda llegar al equivocado.
 
 **¿Qué regiones son compatibles?**
-Estados Unidos, Europa, Sídney y Hong Kong — elige aquella a la que pertenece tu cuenta de Lymow.
+Estados Unidos, Europa, Sídney, Hong Kong y Singapur — elige aquella a la que pertenece tu cuenta de Lymow.
 
 ---
 

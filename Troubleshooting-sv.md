@@ -80,7 +80,7 @@ Du använder nästan säkert fel compose-fil. Linux/NAS/Pi använder `docker-com
 
 **Min klippare dyker inte upp i listan.**
 Nio gånger av tio är det **fel region**. Använd **Logga ut** → **Logga ut från den här enheten** i sidhuvudet, och logga sedan in
-igen med **US**, **Europa**, **Sydney** eller **Hong Kong** — den som ditt Lymow-konto
+igen med **US**, **Europa**, **Sydney**, **Hong Kong** eller **Singapore** — den som ditt Lymow-konto
 skapades i.
 
 **Logga in med Google eller Apple slutförs inte.**

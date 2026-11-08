@@ -46,6 +46,7 @@ Podrobný návod: **[První spuštění a přihlášení](First-Run-and-Sign-In-
 | 🐧 **Linux / Ubuntu / Raspberry Pi** | **[Instalace na Linuxu](Install-Linux-cs)** | `lymow-ubuntu-vX.Y.Z.tar.gz` |
 | 🐳 **Docker** (libovolný OS, NAS, Pi) | **[Instalace přes Docker](Install-Docker-cs)** | `lymow-docker-vX.Y.Z.tar.gz` |
 | 🏠 **Home Assistant** | **[Instalace aplikace pro HA (doplněk)](Install-Home-Assistant-cs)** | Repozitář obchodu s aplikacemi |
+| 🌐 **Online** (bez počítače, který zůstává zapnutý) | **[Spusťte Toolkit online (Northflank)](Install-Northflank-cs)** | Šablona Northflank |
 
 Dále: **[Aktualizace](Updating-cs)** · **[Odinstalace](Uninstalling-cs)**
 

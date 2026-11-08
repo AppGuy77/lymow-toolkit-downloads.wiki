@@ -97,7 +97,7 @@ macOS/Windows Docker Desktop käyttävät tiedostoa `docker-compose.desktop.yml`
 
 **Leikkurini ei näy luettelossa.**
 Yhdeksän kertaa kymmenestä syy on **väärä alue**. Käytä yläpalkin **Kirjaudu ulos** → **Kirjaudu ulos tältä laitteelta** -toimintoa ja kirjaudu sitten
-uudelleen valiten **US**, **Eurooppa**, **Sydney** tai **Hongkong** — se, jolle Lymow-tilisi
+uudelleen valiten **US**, **Eurooppa**, **Sydney**, **Hongkong** tai **Singapore** — se, jolle Lymow-tilisi
 luotiin.
 
 **Kirjaudu Googlella tai Applella ei valmistu.**

@@ -97,7 +97,7 @@ Docker Desktop op macOS/Windows gebruikt `docker-compose.desktop.yml`. Zie
 
 **Mijn maaier staat niet in de lijst.**
 Negen van de tien keer is het de **verkeerde regio**. Gebruik **Uitloggen** → **Uitloggen op dit apparaat** in de kopbalk en log daarna
-opnieuw in met **US**, **Europe**, **Sydney** of **Hong Kong** — de regio waarin je Lymow-account
+opnieuw in met **US**, **Europe**, **Sydney**, **Hong Kong** of **Singapore** — de regio waarin je Lymow-account
 is aangemaakt.
 
 **Inloggen met Google of Apple komt niet tot een einde.**

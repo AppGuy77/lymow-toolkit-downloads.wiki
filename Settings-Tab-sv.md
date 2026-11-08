@@ -126,7 +126,7 @@ En liverad ovanför reglagen visar robotens aktuella WiFi- och 4G-signal och, me
 
 ## 🌍 Konto ✅
 
-Logga in från **vilken region som helst** — USA, Europa, Sydney, Hongkong — och det finns en **Logga ut**-knapp
+Logga in från **vilken region som helst** — USA, Europa, Sydney, Hongkong, Singapore — och det finns en **Logga ut**-knapp
 i sidhuvudet: **Logga ut från den här enheten** för att byta region eller konto, eller **Logga ut från alla enheter**
 *(v2.8.0)* för att avsluta varje session på ditt Lymow-konto på en gång — den officiella appen på varje telefon, varje
 Toolkit och varje Home Assistant-tillägg. Därefter loggar alla in igen med ditt lösenord. Om din klippare inte dyker upp i listan är
@@ -190,6 +190,16 @@ som Toolkit *visar* dig och varje tid den *agerar på*:
 Ställ in den på den tidszon som **klipparen** befinner sig i. Det är inte alltid samma tidszon som telefonen eller datorn
 du råkar titta på Toolkit från, och det är inte tidszonen för maskinen som kör den —
 en NAS eller en server är mycket ofta inställd på UTC.
+
+### Klipparnas klockor *(v2.14.9)* ✅
+
+Under tidszonsväljaren listar **Klipparnas klockor** varje ansluten klippare med dess firmware och den tidszon den håller för
+sina egna scheman, nattbelysningen och tiderna för Ladda & återuppta. Det är **en inställning som delas med den officiella Lymow-appen**:
+välj en zon här (eller ge klipparens Plats en egen zon) så skriver Toolkit den till klipparen, så att appen visar
+den; ställ in en zon i appen så har klipparen den, så att Toolkit visar och använder den. **Ställ in nu** skriver zonen som valts här
+direkt. Klipparens firmware **v2.1.51.2 och nyare** sparar zonen med namn och justerar för sommartid på egen hand;
+äldre firmware sparar en fast förskjutning från UTC, som Toolkit korrigerar vid varje sommartidsomställning. Scheman som gjorts
+i den officiella appen visas på [Kalendern](Calendar-and-Scheduling-sv) vid den tid klipparen faktiskt kör dem.
 
 **Justera för sommartid** — låt den vara **på** så följer klockan årstiderna på samma
 sätt som din region gör, så att 20:00 förblir 20:00 sommar som vinter. Slå **av** den så håller

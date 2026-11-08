@@ -46,6 +46,7 @@ Volledige uitleg: **[Eerste keer starten en inloggen](First-Run-and-Sign-In-nl)*
 | 🐧 **Linux / Ubuntu / Raspberry Pi** | **[Installeren op Linux](Install-Linux-nl)** | `lymow-ubuntu-vX.Y.Z.tar.gz` |
 | 🐳 **Docker** (elk OS, NAS, Pi) | **[Installeren met Docker](Install-Docker-nl)** | `lymow-docker-vX.Y.Z.tar.gz` |
 | 🏠 **Home Assistant** | **[De HA-app (add-on) installeren](Install-Home-Assistant-nl)** | App store-repository |
+| 🌐 **Online** (geen computer die aan blijft) | **[De Toolkit online draaien (Northflank)](Install-Northflank-nl)** | Northflank-sjabloon |
 
 Ook: **[Bijwerken](Updating-nl)** · **[Verwijderen](Uninstalling-nl)**
 

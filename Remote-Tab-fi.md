@@ -250,10 +250,12 @@ ohjaussauva pysyy aktiivisena, joten sen liikuttaminen tuo sinut suoraan takaisi
 ### Näytä kamerakuvassa *(v2.9)*
 
 **Kauko-ohjaus → Kauko-ohjauksen asetukset → Näytä kamerakuvassa**: poista valinta niistä, joita et halua kuvaan — kartan kytkimet,
-**Aloita · Latausasemalle · Peruuta**, tehtävärivi, lukemapalkki, minikartta, kamerayhteyden painikkeet, valopainike.
-Piilotettu kohde **pysyy piilossa**; kuvan napauttaminen ei tuo sitä takaisin. Valituiksi jätetyt häivytetään edelleen alla
-kuvatulla tavalla. **Teräpainikkeet, ✕ Poistu ja vikailmoitukset näkyvät aina**. Puhelimet ja tietokoneet säilyttävät
-kumpikin oman valintansa.
+**Aloita · Latausasemalle · Peruuta**, tehtävärivi, minikartta, kamerayhteyden painikkeet, valopainike.
+Piilotettu kohde **pysyy piilossa**; kuvan napauttaminen ei tuo sitä takaisin. Valituiksi jätetyt häivytetään edelleen alla kuvatulla tavalla.
+**Lukemapalkki, teräpainikkeet, ✕ Poistu ja vikailmoitukset näkyvät aina** — *(v2.14.9)* lukemat (akku, signaali,
+paikannuksen laatu) ovat jokaisessa leikkurin kamerakuvassa kaikissa tiloissa: Kauko-ohjauksessa, leikkurin kameraikkunassa ja jokaisessa ruudukon ruudussa,
+olipa kamera pois päältä, käynnistymässä, livenä tai koko näytöllä, eivätkä ne koskaan häivy; ennen ensimmäistäkään lukemaa palkissa lukee
+”Ei vielä lukemia”. Puhelimet ja tietokoneet säilyttävät kumpikin oman valintansa.
 
 Kamerasäätimet ovat **pienempiä suurilla näytöillä** *(v2.9)* — noin kolmanneksen pienempiä tietokoneen koko näytön
 kamerassa; puhelimissa ne ovat ennallaan.

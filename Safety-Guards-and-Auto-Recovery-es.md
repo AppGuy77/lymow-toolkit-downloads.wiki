@@ -145,10 +145,16 @@ se borraba al instante, pusieras lo que pusieras ahí, lo que hacía que el ajus
 
 El registro de eventos anota el momento en que empieza: **El robot encontró resistencia — se le deja liberarse**. Si lo ve varias veces al día en un mismo punto, ese punto tiene un obstáculo o un borde con el que el robot se engancha una y otra vez.
 
-## 🛰 Protección de precisión RTK
+## 🛰 Protección de precisión RTK — Pausa al perder RTK
 
 Pausa el corte cuando la **calidad de la posición se degrada** —mala visión del cielo, posición a la deriva— y reanuda
 cuando se recupera, para que no esté cortando mientras no está seguro de dónde está.
+
+*(v2.14.9)* Su interruptor, **Pausa al perder RTK** (Mapa → Precisión RTK), es el **mismo interruptor que Pausa al perder RTK en la
+aplicación oficial de Lymow**, guardado en el robot: actívalo o desactívalo en cualquiera de los dos y el otro lo muestra. Con él activado, el robot también
+se detiene por sí mismo si el RTK sigue perdido (primero avanza con su cámara durante hasta 30 minutos), y el Toolkit pausa el corte
+en cuanto la precisión cae más allá de los límites de abajo y lo reanuda cuando el RTK vuelve a ser bueno. La línea bajo el interruptor dice
+lo que informa el robot.
 
 La protección funciona por sí sola: no hace falta que nada esté activado en Ajustes. Tú eliges los disparadores:
 

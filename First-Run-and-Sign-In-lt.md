@@ -56,6 +56,7 @@ paskyra:
 - **Europa**
 - **Sidnėjus**
 - **Honkongas**
+- **Singapūras**
 
 > **Vejapjovė nerodoma?** Devyniais atvejais iš dešimties kaltas neteisingas regionas. Antraštėje spustelėkite **Atsijungti** →
 > **Atsijungti šiame įrenginyje** ir prisijunkite iš naujo pasirinkę kitą regioną.

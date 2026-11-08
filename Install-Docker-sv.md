@@ -6,6 +6,8 @@ Kör Toolkit i en container på Linux, en NAS (Synology/QNAP), en Raspberry Pi, 
 
 Kör du Home Assistant OS? Använd **[Home Assistant-tillägget](Install-Home-Assistant-sv)** i stället.
 
+Ingen dator som står på? **[Kör Toolkit online (Northflank)](Install-Northflank-sv)** — gratis, med en färdig mall.
+
 ## Det enda du måste få rätt: vilken compose-fil
 
 Det finns **två** compose-filer, och att välja fel är det överlägset vanligaste Docker-problemet.

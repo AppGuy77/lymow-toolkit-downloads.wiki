@@ -97,7 +97,7 @@ Docker Desktop na macOS/Windows používá `docker-compose.desktop.yml`. Viz
 
 **Moje sekačka se nezobrazuje v seznamu.**
 V devíti případech z deseti jde o **špatnou oblast**. Použijte **Odhlásit se** → **Odhlásit se z tohoto zařízení** v záhlaví a poté se přihlaste
-znovu s volbou **USA**, **Evropa**, **Sydney** nebo **Hongkong** — podle toho, kde byl váš účet Lymow
+znovu s volbou **USA**, **Evropa**, **Sydney**, **Hongkong** nebo **Singapur** — podle toho, kde byl váš účet Lymow
 vytvořen.
 
 **Přihlášení přes Google nebo Apple se nedokončí.**

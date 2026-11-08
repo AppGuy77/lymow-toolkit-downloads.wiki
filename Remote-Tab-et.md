@@ -247,9 +247,12 @@ elavaks, nii et selle liigutamine viib su kohe tagasi.
 ### Näita kaamerapildil *(v2.9)*
 
 **Kaugjuhtimine → Kaugjuhtimise valikud → Näita kaamerapildil**: eemalda linnuke sellelt, mida sa pildil näha ei taha — kaardi lülitid,
-**Alusta · Laadimisjaama · Tühista**, töö rida, näitude riba, minikaart, kaamera ühenduse nupud, tulede nupp.
+**Alusta · Laadimisjaama · Tühista**, töö rida, minikaart, kaamera ühenduse nupud, tulede nupp.
 See **jääb peidetuks**; puudutus pildil ei too seda tagasi. See, mis jääb märgituks, hääbub endiselt, nagu allpool kirjeldatud.
-**Terade nupud, ✕ Välju ja veateated on alati nähtaval**. Telefonid ja arvutid jätavad kumbki meelde oma valiku.
+**Näitude riba, terade nupud, ✕ Välju ja rikketeated on alati nähtaval** — *(v2.14.9)* näidud (aku, signaal,
+asukoha kvaliteet) on igal niiduki kaameral igas olekus: Kaugjuhtimises, niiduki kaameraaknas ja igal ruudustiku paanil,
+olgu kaamera väljas, käivitumas, otsepildis või täisekraanil, ja need ei hääbu kunagi; enne esimese näidu saabumist ütleb riba
+„Näite veel pole“. Telefonid ja arvutid jätavad kumbki meelde oma valiku.
 
 Kaamera juhtnupud on **suurtel ekraanidel väiksemad** *(v2.9)* — arvuti täisekraankaameras umbes kolmandiku võrra väiksemad;
 telefonides pole midagi muutunud.

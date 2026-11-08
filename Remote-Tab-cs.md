@@ -245,9 +245,12 @@ takže jeho pohybem se rovnou vrátíte zpět.
 ### Zobrazit na kameře *(v2.9)*
 
 **Ovládání → Možnosti ovládání → Zobrazit na kameře**: odškrtněte, co na obraze nechcete — přepínače mapy,
-**Spustit · Do stanice · Zrušit**, řádek úlohy, lištu hodnot, minimapu, tlačítka spojení kamery, tlačítko světla.
+**Spustit · Do stanice · Zrušit**, řádek úlohy, minimapu, tlačítka spojení kamery, tlačítko světla.
 Skryté **zůstane skryté**; klepnutí na obraz ho nevrátí. Co zůstane zaškrtnuté, se dál ztlumuje, jak je popsáno níže.
-**Tlačítka nožů, ✕ Ukončit a hlášení o závadách se zobrazují vždy**. Telefony i počítače si každý pamatují vlastní volbu.
+**Lišta hodnot, tlačítka nožů, ✕ Ukončit a hlášení o závadách se zobrazují vždy** — *(v2.14.9)* hodnoty (baterie, signál,
+kvalita polohy) jsou na kameře každé sekačky v každém stavu: na kartě Ovládání, v okně kamery sekačky i na každé dlaždici mřížky,
+ať je kamera vypnutá, spouští se, běží živě nebo je na celé obrazovce, a nikdy se neztlumí; dokud nedorazí žádná hodnota, lišta říká
+„Zatím žádné hodnoty“. Telefony i počítače si každý pamatují vlastní volbu.
 
 Ovládací prvky kamery jsou **na velkých obrazovkách menší** *(v2.9)* — na celoobrazovkové kameře počítače zhruba o třetinu
 menší; na telefonech se nic nemění.

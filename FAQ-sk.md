@@ -59,7 +59,7 @@ inštancia plus oficiálna aplikácia) sa budú striedavo vyhadzovať offline. V
 nemôže zasiahnuť tú nesprávnu.
 
 **Ktoré regióny sú podporované?**
-US, Európa, Sydney a Hongkong — vyberte ten, do ktorého patrí váš účet Lymow.
+US, Európa, Sydney, Hongkong a Singapur — vyberte ten, do ktorého patrí váš účet Lymow.
 
 ---
 

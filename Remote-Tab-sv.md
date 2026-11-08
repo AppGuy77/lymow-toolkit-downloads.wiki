@@ -258,9 +258,12 @@ joysticken förblir aktiv, så att röra den tar dig direkt tillbaka in.
 ### Visa på kameran *(v2.9)*
 
 **Fjärrstyrning → Fjärrstyrningsalternativ → Visa på kameran**: avmarkera det du inte vill ha på bilden — kartreglagen,
-**Starta · Docka · Avbryt**, uppdragsraden, mätvärdesraden, minikartan, knapparna för kameralänk, belysningsknappen.
+**Starta · Docka · Avbryt**, uppdragsraden, minikartan, knapparna för kameralänk, belysningsknappen.
 Det **förblir dolt**; ett tryck på bilden tar inte tillbaka det. Det som förblir markerat tonas fortfarande bort enligt beskrivningen nedan.
-**Knivknapparna, ✕ Avsluta och felmeddelanden visas alltid**. Telefoner och datorer behåller var sitt val.
+**Mätvärdesraden, knivknapparna, ✕ Avsluta och felmeddelanden visas alltid** — *(v2.14.9)* mätvärdena (batteri, signal,
+positionskvalitet) finns på varje klipparkamera i varje läge: i Fjärrstyrning, i en klippares kamerafönster och i varje rutnätsruta,
+oavsett om kameran är av, startar, är live eller i helskärm, och de tonas aldrig bort; innan något mätvärde har kommit står det
+”Inga mätvärden ännu” i raden. Telefoner och datorer behåller var sitt val.
 
 Kamerareglagen är **mindre på stora skärmar** *(v2.9)* — ungefär en tredjedel mindre i en dators helskärmskamera;
 telefoner är oförändrade.

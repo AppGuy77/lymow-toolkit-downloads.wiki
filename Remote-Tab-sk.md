@@ -228,9 +228,12 @@ Od **v1.50.2** posuvník výšky kosenia **sleduje stav kosačky** — zobrazuje
 ### Zobraziť na kamere *(v2.9)*
 
 **Ovládanie → Možnosti ovládania → Zobraziť na kamere**: odškrtnite, čo na obraze nechcete — prepínače mapy,
-**Spustiť · Do stanice · Zrušiť**, riadok úlohy, panel hodnôt, mini-mapu, tlačidlá spojenia kamery, tlačidlo svetla.
+**Spustiť · Do stanice · Zrušiť**, riadok úlohy, mini-mapu, tlačidlá spojenia kamery, tlačidlo svetla.
 Odškrtnuté prvky **zostanú skryté**; ťuknutie na obraz ich nevráti. Čo zostane zaškrtnuté, sa naďalej stráca, ako je opísané nižšie.
-**Tlačidlá nožov, ✕ Ukončiť a hlásenia porúch sa zobrazujú vždy**. Telefóny a počítače si pamätajú každý svoju voľbu.
+**Panel hodnôt, tlačidlá nožov, ✕ Ukončiť a hlásenia porúch sa zobrazujú vždy** — *(v2.14.9)* hodnoty (batéria, signál,
+kvalita polohy) sú na kamere každej kosačky v každom stave: v Ovládaní, v okne kamery kosačky aj na každej dlaždici mriežky,
+či je kamera vypnutá, spúšťa sa, beží naživo alebo na celej obrazovke, a nikdy sa nestrácajú; kým nepríde žiadna hodnota, panel ukazuje
+„Zatiaľ žiadne hodnoty“. Telefóny a počítače si pamätajú každý svoju voľbu.
 
 Ovládacie prvky kamery sú **menšie na veľkých obrazovkách** *(v2.9)* — na celoobrazovkovej kamere počítača asi o tretinu
 menšie; na telefónoch sa nemenia.

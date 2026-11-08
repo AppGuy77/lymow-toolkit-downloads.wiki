@@ -126,7 +126,7 @@ Když živá kamera ztratí obraz, znovu se připojí sama a Auto samo přepín�
 
 ## 🌍 Účet ✅
 
-Přihlaste se z **kterékoli oblasti** — USA, Evropa, Sydney, Hongkong — a v záhlaví je tlačítko
+Přihlaste se z **kterékoli oblasti** — USA, Evropa, Sydney, Hongkong, Singapur — a v záhlaví je tlačítko
 **Odhlásit se**: **Odhlásit se z tohoto zařízení** pro přepnutí oblasti nebo účtu, nebo **Odhlásit se ze všech zařízení**
 *(v2.8.0)* pro ukončení všech relací na vašem účtu Lymow najednou — v oficiální aplikaci na každém telefonu, v každém
 Toolkitu i doplňku Home Assistant. Všichni se pak znovu přihlásí vaším heslem. Pokud se vaše sekačka v seznamu neobjeví, téměř vždy
@@ -189,6 +189,16 @@ Toolkit *ukazuje*, i každý čas, podle kterého *jedná*:
 Nastavte ho na pásmo, ve kterém je vaše **sekačka**. To nemusí být vždy pásmo telefonu nebo
 počítače, na kterém se zrovna na Toolkit díváte, a není to ani pásmo stroje, který ho provozuje —
 NAS nebo server je velmi často nastavený na UTC.
+
+### Hodiny sekaček *(v2.14.9)* ✅
+
+Pod výběrem pásma uvádí **Hodiny sekaček** každou připojenou sekačku s jejím firmwarem a časovým pásmem, které si drží pro
+své vlastní plány, noční světla a hodiny Nabít a pokračovat. Je to **jedno nastavení sdílené s oficiální aplikací Lymow**:
+vyberte zde pásmo (nebo dejte Lokalitě sekačky vlastní pásmo) a Toolkit ho zapíše do sekačky, takže ho ukáže
+i aplikace; nastavte pásmo v aplikaci a sekačka ho má, takže ho Toolkit ukáže a používá. **Nastavit teď** zapíše zde vybrané pásmo
+ihned. Firmware sekačky **v2.1.51.2 a novější** si pásmo pamatuje podle názvu a letní čas zohledňuje sám;
+starší firmware si pamatuje pevný posun od UTC, který Toolkit při každé změně letního času opraví. Plány vytvořené
+v oficiální aplikaci se v [Kalendáři](Calendar-and-Scheduling-cs) zobrazují v čase, kdy je sekačka skutečně spouští.
 
 **Zohlednit letní čas** — nechte toto **zapnuté** a hodiny se posunou s ročním obdobím tak, jak to
 dělá vaše oblast, takže 8:00 večer zůstane 8:00 večer v létě i v zimě. Vypněte to a Toolkit drží po

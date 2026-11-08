@@ -59,7 +59,7 @@ Taip. Pasirinkite vejapjovę antraštėje. Kiekvienos vejapjovės žemėlapis la
 niekada nepasiektų ne tos vejapjovės.
 
 **Kurie regionai palaikomi?**
-JAV, Europa, Sidnėjus ir Honkongas — pasirinkite tą, kuriam priklauso jūsų Lymow paskyra.
+JAV, Europa, Sidnėjus, Honkongas ir Singapūras — pasirinkite tą, kuriam priklauso jūsų Lymow paskyra.
 
 ---
 

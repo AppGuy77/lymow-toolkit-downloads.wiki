@@ -145,10 +145,16 @@ tapasi kuitata heti riippumatta siitä, mitä olit sinne asettanut, mikä sai as
 
 Tapahtumaloki kirjaa hetken, jolloin se alkaa: **Leikkuri kohtasi vastusta — sen annetaan irrottautua itse**. Jos näet sen useita kertoja päivässä samassa paikassa, siinä paikassa on este tai reuna, johon leikkuri takertuu yhä uudelleen.
 
-## 🛰 RTK-tarkkuusvahti
+## 🛰 RTK-tarkkuusvahti — Keskeytys RTK-katkossa
 
 Keskeyttää leikkuun, kun **sijainnin laatu heikkenee** — huono näkyvyys taivaalle, ajelehtiva paikannus — ja jatkaa,
 kun se palautuu, jotta se ei leikkaa ollessaan epävarma siitä, missä se on.
+
+*(v2.14.9)* Sen kytkin, **Keskeytys RTK-katkossa** (Kartta → RTK-tarkkuus), on **sama kytkin kuin Keskeytys RTK-katkossa
+virallisessa Lymow-sovelluksessa**, ja leikkuri pitää sen: kytke se päälle tai pois kummassa tahansa, niin toinen näyttää saman. Kun se on päällä, leikkuri myös
+pysähtyy itse, jos RTK pysyy kadonneena (se ajaa ensin kameransa varassa enintään 30 minuuttia), ja Toolkit keskeyttää leikkuun
+heti, kun tarkkuus heikkenee alla olevien rajojen yli, ja jatkaa sitä, kun RTK on taas kunnossa. Kytkimen alla oleva rivi kertoo,
+mitä leikkuri ilmoittaa.
 
 Vartija toimii itsenäisesti: Asetuksissa ei tarvitse olla mitään päällä. Valitset laukaisijat:
 

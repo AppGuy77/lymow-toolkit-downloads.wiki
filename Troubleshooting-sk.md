@@ -97,7 +97,7 @@ Docker Desktop na macOS/Windows používa `docker-compose.desktop.yml`. Pozrite
 
 **Moja kosačka sa nezobrazuje v zozname.**
 V deviatich prípadoch z desiatich je to **nesprávny región**. Použite **Odhlásiť sa** → **Odhlásiť sa z tohto zariadenia** v hlavičke a potom sa
-prihláste znova s výberom **US**, **Európa**, **Sydney** alebo **Hong Kong** – podľa toho, kde bol váš účet Lymow
+prihláste znova s výberom **US**, **Európa**, **Sydney**, **Hongkong** alebo **Singapur** – podľa toho, v ktorom bol váš účet Lymow
 vytvorený.
 
 **Prihlásenie cez Google alebo Apple sa nedokončí.**

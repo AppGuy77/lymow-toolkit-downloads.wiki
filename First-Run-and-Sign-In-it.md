@@ -43,6 +43,7 @@ Scegli la tua **regione** e accedi. La regione deve corrispondere a quella in cu
 - **Europa**
 - **Sydney**
 - **Hong Kong**
+- **Singapore**
 
 > **Il robot non compare?** Nove volte su dieci è la regione sbagliata. Usa **Esci** →
 > **Esci da questo dispositivo** nell'intestazione e accedi di nuovo scegliendone un'altra.

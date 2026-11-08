@@ -97,7 +97,7 @@ macOS/Windows Docker Desktop kasutab faili `docker-compose.desktop.yml`. Vaata
 
 **Minu niidukit ei ole loendis.**
 Üheksal juhul kümnest on tegu **vale piirkonnaga**. Vajuta päises **Logi välja** → **Logi sellest seadmest välja** ja logi seejärel
-uuesti sisse, valides **US**, **Euroopa**, **Sydney** või **Hong Kong** — olenevalt sellest, kus sinu Lymow konto
+uuesti sisse, valides **US**, **Euroopa**, **Sydney**, **Hong Kong** või **Singapur** — olenevalt sellest, kus sinu Lymow konto
 loodi.
 
 **Logi sisse Google'iga või Apple'iga ei jõua lõpuni.**

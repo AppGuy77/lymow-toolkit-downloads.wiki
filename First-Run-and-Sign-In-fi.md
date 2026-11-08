@@ -56,6 +56,7 @@ luotiin:
 - **Eurooppa**
 - **Sydney**
 - **Hongkong**
+- **Singapore**
 
 > **Eikö leikkuri näy?** Yhdeksän kertaa kymmenestä syy on väärä alue. Käytä yläpalkin **Kirjaudu ulos** →
 > **Kirjaudu ulos tältä laitteelta** -toimintoa ja kirjaudu uudelleen sisään eri alueella.

@@ -8,6 +8,8 @@ NVIDIA Jetson (arm64, armv7) a Apple Silicon.
 
 Používate Home Assistant OS? Použite radšej **[doplnok pre Home Assistant](Install-Home-Assistant-sk)**.
 
+Nemáte počítač, ktorý zostáva stále zapnutý? **[Spustite Toolkit online (Northflank)](Install-Northflank-sk)** — zadarmo, s pripravenou šablónou.
+
 ## Jediná vec, ktorú treba spraviť správne: ktorý súbor compose
 
 Existujú **dva** súbory compose a výber nesprávneho je zďaleka najčastejší problém

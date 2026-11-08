@@ -125,10 +125,10 @@ Uma linha ao vivo acima dos cursores mostra o sinal WiFi e 4G atual do cortador 
 
 ## 🌍 Conta ✅
 
-Inicie sessão a partir de **qualquer região** — EUA, Europa, Sydney, Hong Kong — e há um botão **Terminar sessão**
+Inicie sessão a partir de **qualquer região** — EUA, Europa, Sydney, Hong Kong, Singapura — e há um botão **Terminar sessão**
 no cabeçalho: **Terminar sessão neste dispositivo** para mudar de região ou de conta, ou **Terminar sessão em todos os dispositivos**
 *(v2.8.0)* para terminar de uma só vez todas as sessões da sua conta Lymow — a aplicação oficial em todos os telemóveis, todos os
-Toolkits e add-ons do Home Assistant. Depois, todos voltam a iniciar sessão com a sua palavra-passe. Se o seu robô não aparecer na lista, a
+Toolkits e add-ons do Home Assistant. Todos voltam depois a iniciar sessão com a sua palavra-passe. Se o seu robô não aparecer na lista, a
 região é quase sempre o motivo. Consulte **[Primeira execução e início de sessão](First-Run-and-Sign-In-pt)**.
 
 ## 💡 Luzes 🧰
@@ -189,6 +189,16 @@ o Toolkit lhe *mostra* e todas as horas em que *atua*:
 Defina-o para o fuso em que o seu **robô** está. Nem sempre é o fuso do telemóvel ou do computador
 em que por acaso está a ver o Toolkit, e não é o fuso da máquina que o executa —
 um NAS ou um servidor está muitas vezes configurado em UTC.
+
+### Relógios dos robôs *(v2.14.9)* ✅
+
+Por baixo do seletor de fuso, **Relógios dos robôs** lista todos os robôs ligados com o seu firmware e o fuso horário que cada um guarda para
+os seus próprios agendamentos, luzes noturnas e horas de Recarregar e retomar. É **uma única definição partilhada com a aplicação oficial Lymow**:
+escolha aqui um fuso (ou dê à Localização do robô o seu próprio fuso) e o Toolkit escreve-o no robô, para que a aplicação o mostre;
+defina um fuso na aplicação e o robô fica com ele, para que o Toolkit o mostre e use. **Definir agora** escreve de imediato o fuso
+escolhido aqui. O firmware do robô **v2.1.51.2 e mais recente** guarda o fuso pelo nome e ajusta-se sozinho à hora de verão;
+o firmware mais antigo guarda um desvio fixo em relação ao UTC, que o Toolkit corrige a cada mudança da hora de verão. Os agendamentos criados
+na aplicação oficial aparecem no [Calendário](Calendar-and-Scheduling-pt) à hora a que o robô realmente os executa.
 
 **Ajustar à hora de verão** — deixe isto **ligado** e o relógio muda com as estações, tal como
 a sua região faz, para que as 20:00 continuem a ser 20:00 no verão e no inverno. Ponha-o em **desligado** e o

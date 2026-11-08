@@ -245,9 +245,12 @@ joystick blijft actief, dus zodra je hem beweegt zit je er meteen weer in.
 ### Tonen op camera *(v2.9)*
 
 **Afstandsbediening → Afstandsbedieningsopties → Tonen op camera**: vink uit wat je niet op het beeld wilt — de kaartschakelaars,
-**Start · Laadstation · Annuleren**, de taakregel, de meetwaardenbalk, de minikaart, de knoppen cameraverbinding, de lampknop.
-Het **blijft verborgen**; een tik op het beeld haalt het niet terug. Wat aangevinkt blijft, vervaagt nog steeds zoals hieronder
-beschreven. De **messenknoppen, ✕ Afsluiten en foutmeldingen worden altijd getoond**. Telefoons en computers onthouden elk hun eigen keuze.
+**Start · Laadstation · Annuleren**, de taakregel, de minikaart, de knoppen cameraverbinding, de lampknop.
+Het **blijft verborgen**; een tik op het beeld haalt het niet terug. Wat aangevinkt blijft, vervaagt nog steeds zoals hieronder beschreven. De
+**meetwaardenbalk, messenknoppen, ✕ Afsluiten en foutmeldingen worden altijd getoond** — *(v2.14.9)* de meetwaarden (accu, signaal,
+positiekwaliteit) staan op elke maaiercamera in elke toestand: de Afstandsbediening, het cameravenster van een maaier en elke tegel van het raster,
+of de camera nu uit staat, start, live is of op volledig scherm staat, en ze vervagen nooit; voordat er een meetwaarde binnenkomt zegt de balk
+„Nog geen meetwaarden”. Telefoons en computers onthouden elk hun eigen keuze.
 
 De camerabediening is **kleiner op grote schermen** *(v2.9)* — ongeveer een derde kleiner op de camera op volledig scherm van een
 computer; telefoons blijven ongewijzigd.

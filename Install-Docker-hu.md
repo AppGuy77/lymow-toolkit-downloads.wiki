@@ -8,6 +8,8 @@ A kép **natívan a processzorhoz** épül – Intel/AMD (amd64), ARM / Raspberr
 
 Home Assistant OS-t használ? Használja inkább a **[Home Assistant-bővítményt](Install-Home-Assistant-hu)**.
 
+Nincs folyamatosan bekapcsolt számítógépe? **[Futtassa a Toolkitet online (Northflank)](Install-Northflank-hu)** — ingyenes, kész sablonnal.
+
 ## Az egyetlen dolog, amit el kell találni: melyik compose-fájl
 
 **Két** compose-fájl van, és a rossz kiválasztása messze a leggyakoribb Docker-probléma.

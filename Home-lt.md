@@ -46,6 +46,7 @@ Išsamus aprašymas: **[Pirmasis paleidimas ir prisijungimas](First-Run-and-Sign
 | 🐧 **Linux / Ubuntu / Raspberry Pi** | **[Diegimas Linux](Install-Linux-lt)** | `lymow-ubuntu-vX.Y.Z.tar.gz` |
 | 🐳 **Docker** (bet kuri OS, NAS, Pi) | **[Diegimas su Docker](Install-Docker-lt)** | `lymow-docker-vX.Y.Z.tar.gz` |
 | 🏠 **Home Assistant** | **[HA programėlės (priedo) diegimas](Install-Home-Assistant-lt)** | Programėlių parduotuvės saugykla |
+| 🌐 **Internete** (be nuolat įjungto kompiuterio) | **[Toolkit paleidimas internete (Northflank)](Install-Northflank-lt)** | Northflank šablonas |
 
 Taip pat: **[Atnaujinimas](Updating-lt)** · **[Pašalinimas](Uninstalling-lt)**
 

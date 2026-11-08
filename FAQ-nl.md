@@ -59,7 +59,7 @@ Ja. Kies de maaier in de kopbalk. De kaart van elke maaier wordt strikt gescheid
 nooit bij de verkeerde terechtkomt.
 
 **Welke regio's worden ondersteund?**
-VS, Europa, Sydney en Hongkong — kies de regio waar je Lymow-account bij hoort.
+VS, Europa, Sydney, Hongkong en Singapore — kies de regio waar je Lymow-account bij hoort.
 
 ---
 

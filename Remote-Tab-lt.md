@@ -243,9 +243,12 @@ vairalazdė lieka aktyvi, todėl ją pajudinus iškart grįžtate atgal.
 ### Rodyti kameros vaizde *(v2.9)*
 
 **Nuotolinis valdymas → Nuotolinio valdymo parinktys → Rodyti kameros vaizde**: atžymėkite tai, ko nenorite matyti vaizde — žemėlapio jungikliai,
-**Pradėti · Į stotelę · Atšaukti**, užduoties eilutė, rodmenų juosta, mini žemėlapis, kameros ryšio mygtukai, šviesos mygtukas.
-Tai **lieka paslėpta**; bakstelėjimas vaizde to nesugrąžina. Tai, kas lieka pažymėta, vis tiek išnyksta, kaip aprašyta toliau. **Peilių
-mygtukai, ✕ Išeiti ir gedimų pranešimai rodomi visada**. Telefonai ir kompiuteriai kiekvienas išsaugo savo pasirinkimą.
+**Pradėti · Į stotelę · Atšaukti**, užduoties eilutė, mini žemėlapis, kameros ryšio mygtukai, šviesos mygtukas.
+Tai **lieka paslėpta**; bakstelėjimas vaizde to nesugrąžina. Tai, kas lieka pažymėta, vis tiek išnyksta, kaip aprašyta toliau. **Rodmenų
+juosta, peilių mygtukai, ✕ Išeiti ir gedimų pranešimai rodomi visada** — *(v2.14.9)* rodmenys (akumuliatorius, signalas,
+padėties kokybė) yra kiekvienos vejapjovės kameroje kiekvienoje būsenoje: Nuotolinio valdymo kortelėje, vejapjovės kameros lange ir kiekvienoje
+tinklelio plytelėje, nesvarbu, ar kamera išjungta, paleidžiama, veikia tiesiogiai ar rodoma visame ekrane, ir jie niekada neišnyksta; kol dar negautas
+nė vienas rodmuo, juosta rodo „Rodmenų dar nėra“. Telefonai ir kompiuteriai kiekvienas išsaugo savo pasirinkimą.
 
 Kameros valdikliai **didesniuose ekranuose yra mažesni** *(v2.9)* — kompiuterio viso ekrano kameroje maždaug trečdaliu mažesni;
 telefonuose nepakitę.

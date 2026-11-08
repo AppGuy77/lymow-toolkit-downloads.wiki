@@ -107,7 +107,7 @@ Liugurite kohal olev reaalajas rida näitab niiduki praegust WiFi- ja 4G-signaal
 
 ## 🌍 Konto ✅
 
-Logi sisse **mis tahes piirkonnast** — USA, Euroopa, Sydney, Hongkong — ja päises on nupp **Logi välja**:
+Logi sisse **mis tahes piirkonnast** — USA, Euroopa, Sydney, Hongkong, Singapur — ja päises on nupp **Logi välja**:
 **Logi sellest seadmest välja** piirkonna või konto vahetamiseks või **Logi kõigist seadmetest välja**
 *(v2.8.0)*, et lõpetada korraga kõik seansid sinu Lymow kontol — ametlik rakendus igas telefonis, iga
 Toolkit ja Home Assistanti lisandmoodul. Seejärel peab igaüks sinu parooliga uuesti sisse logima. Kui su niidukit loendis pole, on
@@ -168,6 +168,16 @@ valige niiduk jaotise valijast — iga niiduki LED-id on tema enda omad.
 - aeg, millal automaatsed **[uuendused](Updating-et)** paigaldatakse
 
 Määra see vöönd, kus su **niiduk** asub. See ei ole alati selle telefoni või arvuti vöönd, millest sa parasjagu Toolkitit vaatad, ega ka seda käitava masina vöönd — NAS või server on väga sageli seatud UTC-le.
+
+### Niidukite kellad *(v2.14.9)* ✅
+
+Vööndivalija all loetleb **Niidukite kellad** iga ühendatud niiduki koos selle püsivara ja ajavööndiga, mida ta hoiab
+oma ajakavade, öövalgusti ja „Laadimine ja jätkamine“ tundide jaoks. See on **üks seade, mis on ühine ametliku Lymow rakendusega**:
+vali siin vöönd (või anna niiduki asukohale oma vöönd) ja Toolkit kirjutab selle niidukisse, nii et rakendus näitab
+seda; määra vöönd rakenduses ja see on niidukis, nii et Toolkit näitab ja kasutab seda. **Määra kohe** kirjutab siin valitud vööndi
+kohe. Niiduki püsivara **v2.1.51.2 ja uuem** hoiab vööndit nime järgi ja arvestab suveajaga ise;
+vanem püsivara hoiab kindlat nihet UTC suhtes, mida Toolkit parandab igal suveaja vahetumisel. Ametlikus rakenduses tehtud ajakavad
+kuvatakse [Kalendris](Calendar-and-Scheduling-et) ajal, mil niiduk need tegelikult käivitab.
 
 **Arvesta suveajaga** — jäta see **sisse** ja kell liigub aastaaegadega nii, nagu su piirkonnas kombeks, nii et 20:00 jääb 20:00-ks nii suvel kui talvel. Lülita see **välja** ja Toolkit hoiab terve aasta ühte ja sama nihet UTC suhtes: New York jääb UTC−05:00-le ka juulis. Paneel näitab, millisel nihkel see praegu on, ja hoiatab, kui fikseeritud nihe on su piirkonna kelladest tunni võrra eemale triivinud.
 

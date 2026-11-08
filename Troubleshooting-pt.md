@@ -97,7 +97,7 @@ Docker Desktop em macOS/Windows usa `docker-compose.desktop.yml`. Consulte
 
 **O meu robô não aparece na lista.**
 Nove em cada dez vezes é a **região errada**. Use **Terminar sessão** → **Terminar sessão neste dispositivo** no cabeçalho e depois inicie sessão
-de novo escolhendo **US**, **Europe**, **Sydney** ou **Hong Kong** — a região em que a sua conta Lymow
+de novo escolhendo **EUA**, **Europa**, **Sydney**, **Hong Kong** ou **Singapura** — a região em que a sua conta Lymow
 foi criada.
 
 **Iniciar sessão com o Google ou a Apple não termina.**

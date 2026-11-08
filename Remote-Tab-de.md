@@ -252,11 +252,13 @@ Joystick bleibt aktiv, sodass eine Bewegung dich direkt wieder hineinbringt.
 
 ### Im Kamerabild zeigen *(v2.9)*
 
-**Fernsteuerung → Fernsteuerungsoptionen → Im Kamerabild zeigen**: Entferne das Häkchen bei allem, was du nicht im Bild haben willst —
-die Kartenschalter, **Start · Ladestation · Abbrechen**, die Aufgabenzeile, die Messwertleiste, die Minikarte, die
-Kameraverbindung-Tasten, die Licht-Schaltfläche. Es **bleibt ausgeblendet**; ein Tipp auf das Bild holt es nicht zurück. Was
-angehakt bleibt, blendet sich weiterhin aus, wie unten beschrieben. Die **Messer-Schaltflächen, ✕ Beenden und Fehlermeldungen
-werden immer angezeigt**. Handys und Computer behalten jeweils ihre eigene Wahl.
+**Fernsteuerung → Fernsteuerungsoptionen → Im Kamerabild zeigen**: Entferne das Häkchen bei allem, was du nicht im Bild haben willst — die Kartenschalter,
+**Start · Ladestation · Abbrechen**, die Aufgabenzeile, die Minikarte, die Kameraverbindung-Tasten, die Licht-Schaltfläche.
+Es **bleibt ausgeblendet**; ein Tipp auf das Bild holt es nicht zurück. Was angehakt bleibt, blendet sich weiterhin aus, wie unten beschrieben. Die
+**Messwertleiste, die Messer-Schaltflächen, ✕ Beenden und Fehlermeldungen werden immer angezeigt** — *(v2.14.9)* die Messwerte (Akku, Signal,
+Positionsqualität) sind auf jeder Mäherkamera in jedem Zustand zu sehen: in der Fernsteuerung, im Kamerafenster eines Mähers und auf jeder Kachel des Rasters,
+ob die Kamera aus ist, startet, live läuft oder im Vollbild ist, und sie blenden sich nie aus; bevor der erste Messwert eintrifft, sagt die Leiste
+„Noch keine Messwerte“. Handys und Computer behalten jeweils ihre eigene Wahl.
 
 Die Kamera-Bedienelemente sind **auf großen Bildschirmen kleiner** *(v2.9)* — auf der Vollbild-Kamera eines Computers etwa ein
 Drittel kleiner; Handys bleiben unverändert.

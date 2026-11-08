@@ -97,7 +97,7 @@ macOS/Windows Docker Desktop a `docker-compose.desktop.yml` fájlt. Lásd:
 
 **A fűnyíróm nem jelenik meg a listában.**
 Tízből kilencszer **rossz a régió**. Használja a fejlécben a **Kijelentkezés** → **Kijelentkezés erről az eszközről** lehetőséget, majd jelentkezzen be
-újra az **USA**, **Európa**, **Sydney** vagy **Hongkong** régiót választva – amelyikben a Lymow-fiók
+újra az **USA**, **Európa**, **Sydney**, **Hongkong** vagy **Szingapúr** régiót választva – amelyikben a Lymow-fiók
 létrejött.
 
 **A Google- vagy Apple-bejelentkezés nem fejeződik be.**

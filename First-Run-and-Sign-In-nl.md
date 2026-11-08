@@ -56,6 +56,7 @@ aangemaakt:
 - **Europa**
 - **Sydney**
 - **Hongkong**
+- **Singapore**
 
 > **Zie je je maaier niet?** Negen van de tien keer is het de verkeerde regio. Gebruik **Uitloggen** →
 > **Uitloggen op dit apparaat** in de kopbalk en log opnieuw in met een andere regio.

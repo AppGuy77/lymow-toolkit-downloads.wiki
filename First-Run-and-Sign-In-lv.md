@@ -56,6 +56,7 @@ konts:
 - **Eiropa**
 - **Sidneja**
 - **Honkonga**
+- **Singapūra**
 
 > **Pļāvējs neparādās?** Deviņos gadījumos no desmit vainīgs ir nepareizs reģions. Lietojiet **Izrakstīties** →
 > **Izrakstīties šajā ierīcē** galvenē un pierakstieties vēlreiz ar citu reģionu.

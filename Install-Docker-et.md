@@ -8,6 +8,8 @@ NVIDIA Jetson (arm64, armv7) ja Apple Silicon.
 
 Kasutad Home Assistant OS-i? Kasuta hoopis **[Home Assistanti lisandmoodulit](Install-Home-Assistant-et)**.
 
+Pole arvutit, mis jääks pidevalt tööle? **[Käivita Toolkit veebis (Northflank)](Install-Northflank-et)** — tasuta, valmis malliga.
+
 ## Ainus asi, mis peab õige olema: milline compose-fail
 
 Compose-faile on **kaks** ja vale valimine on kõige levinum Dockeri

@@ -43,6 +43,7 @@ Vælg din **region**, og log ind. Regionen skal matche den, din Lymow-konto blev
 - **Europa**
 - **Sydney**
 - **Hongkong**
+- **Singapore**
 
 > **Dukker plæneklipperen ikke op?** Ni ud af ti gange er det den forkerte region. Brug **Log ud** →
 > **Log ud på denne enhed** i toppen, og log ind igen med en anden.

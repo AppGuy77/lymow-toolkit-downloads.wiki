@@ -37,6 +37,7 @@ Fuld gennemgang: **[Første start og login](First-Run-and-Sign-In-da)**
 | 🐧 **Linux / Ubuntu / Raspberry Pi** | **[Installer på Linux](Install-Linux-da)** | `lymow-ubuntu-vX.Y.Z.tar.gz` |
 | 🐳 **Docker** (alle styresystemer, NAS, Pi) | **[Installer med Docker](Install-Docker-da)** | `lymow-docker-vX.Y.Z.tar.gz` |
 | 🏠 **Home Assistant** | **[Installer HA-appen (add-on)](Install-Home-Assistant-da)** | App store-repository |
+| 🌐 **Online** (ingen computer, der altid er tændt) | **[Kør Toolkittet online (Northflank)](Install-Northflank-da)** | Northflank-skabelon |
 
 Se også: **[Opdatering](Updating-da)** · **[Afinstallation](Uninstalling-da)**
 

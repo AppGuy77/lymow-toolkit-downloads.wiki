@@ -59,7 +59,7 @@ Ano. Sekačku vyberete v záhlaví. Mapa každé sekačky je přísně oddělen�
 nemůže zasáhnout tu nesprávnou.
 
 **Které oblasti jsou podporované?**
-USA, Evropa, Sydney a Hongkong — vyberte tu, ke které patří váš účet Lymow.
+USA, Evropa, Sydney, Hongkong a Singapur — vyberte tu, ke které patří váš účet Lymow.
 
 ---
 

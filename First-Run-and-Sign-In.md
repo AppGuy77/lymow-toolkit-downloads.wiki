@@ -56,6 +56,7 @@ created in:
 - **Europe**
 - **Sydney**
 - **Hong Kong**
+- **Singapore**
 
 > **Mower not showing up?** Nine times out of ten it's the wrong region. Use **Log out** →
 > **Log out of this device** in the header and sign in again with a different one.

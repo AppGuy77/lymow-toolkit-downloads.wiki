@@ -145,10 +145,16 @@ limpava instantaneamente, fosse qual fosse o valor que aí tivesse definido, o q
 
 O registo de eventos anota o momento em que começa: **O robô encontrou resistência — deixa-se libertar**. Se o vir várias vezes por dia no mesmo ponto, esse ponto tem um obstáculo ou um rebordo em que o robô fica sempre preso.
 
-## 🛰 Proteção de precisão RTK
+## 🛰 Proteção de precisão RTK — Pausa por perda de RTK
 
 Pausa o corte quando a **qualidade da posição se degrada** — má vista do céu, posição a derivar — e retoma
 quando recupera, para que não esteja a cortar sem ter a certeza de onde está.
+
+*(v2.14.9)* O seu interruptor, **Pausa por perda de RTK** (Mapa → Precisão RTK), é o **mesmo interruptor que a Pausa por perda de RTK na
+aplicação oficial Lymow**, guardado no robô: ligue-o ou desligue-o em qualquer um dos dois e o outro mostra o mesmo. Com ele ligado, o robô também
+para sozinho se o RTK continuar perdido (primeiro navega pela câmara durante até 30 minutos), e o Toolkit pausa o corte
+assim que a precisão cai além dos limites abaixo e retoma-o quando o RTK volta a estar bom. A linha por baixo do interruptor diz
+o que o robô reporta.
 
 A proteção funciona sozinha: nada nas Definições precisa de estar ligado. Você escolhe os gatilhos:
 

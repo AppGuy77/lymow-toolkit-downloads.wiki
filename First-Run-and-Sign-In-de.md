@@ -56,6 +56,7 @@ Wähle deine **Region** und melde dich an. Die Region muss die sein, in der dein
 - **Europa**
 - **Sydney**
 - **Hongkong**
+- **Singapur**
 
 > **Mäher taucht nicht auf?** In neun von zehn Fällen ist es die falsche Region. Nutze **Abmelden** →
 > **Auf diesem Gerät abmelden** in der Kopfzeile und melde dich mit einer anderen erneut an.

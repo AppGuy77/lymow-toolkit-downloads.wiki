@@ -8,6 +8,8 @@ NVIDIA Jetson (arm64, armv7) ir Apple Silicon.
 
 Naudojate Home Assistant OS? Vietoj to naudokite **[Home Assistant priedą](Install-Home-Assistant-lt)**.
 
+Neturite nuolat įjungto kompiuterio? **[Paleiskite Toolkit internete (Northflank)](Install-Northflank-lt)** — nemokamai, su paruoštu šablonu.
+
 ## Vienintelis dalykas, kurį būtina padaryti teisingai: kurį compose failą pasirinkti
 
 Yra **du** compose failai, ir netinkamo pasirinkimas yra pati dažniausia Docker

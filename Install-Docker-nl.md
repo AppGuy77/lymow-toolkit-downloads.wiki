@@ -8,6 +8,8 @@ NVIDIA Jetson (arm64, armv7) en Apple Silicon.
 
 Draai je Home Assistant OS? Gebruik dan de **[Home Assistant-add-on](Install-Home-Assistant-nl)**.
 
+Geen computer die aan blijft? **[Draai de Toolkit online (Northflank)](Install-Northflank-nl)** — gratis, met een kant-en-klaar sjabloon.
+
 ## Het ene ding dat goed moet: welk compose-bestand
 
 Er zijn **twee** compose-bestanden, en het verkeerde kiezen is veruit het meest voorkomende

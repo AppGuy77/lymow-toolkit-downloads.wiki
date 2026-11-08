@@ -98,7 +98,7 @@ Docker Desktop unter macOS/Windows verwendet `docker-compose.desktop.yml`. Siehe
 
 **Mein Mäher taucht nicht in der Liste auf.**
 In neun von zehn Fällen ist es die **falsche Region**. Nutze **Abmelden** → **Auf diesem Gerät abmelden** in der Kopfzeile und melde dich dann
-erneut an, mit **USA**, **Europa**, **Sydney** oder **Hongkong** — je nachdem, wo dein Lymow-Konto angelegt
+erneut an, mit **USA**, **Europa**, **Sydney**, **Hongkong** oder **Singapur** — je nachdem, wo dein Lymow-Konto angelegt
 wurde.
 
 **„Mit Google anmelden“ oder „Mit Apple anmelden“ wird nicht abgeschlossen.**

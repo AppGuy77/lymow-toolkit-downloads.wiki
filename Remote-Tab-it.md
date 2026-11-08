@@ -250,10 +250,12 @@ joystick resta attivo, quindi muovendolo rientri subito.
 ### Mostra sulla telecamera *(v2.9)*
 
 **Controllo remoto → Opzioni Controllo remoto → Mostra sulla telecamera**: togli la spunta a ciò che non vuoi sull'immagine — gli
-interruttori della mappa, **Avvia · Base · Annulla**, la riga attività, la barra delle letture, la minimappa, i pulsanti Collegamento
-telecamera, il pulsante luce. **Resta nascosto**; un tocco sull'immagine non lo riporta. Ciò che resta spuntato svanisce comunque come
-descritto sotto. I **pulsanti delle lame, ✕ Esci e i messaggi di guasto sono sempre visibili**. Telefoni e computer mantengono ciascuno
-la propria scelta.
+interruttori della mappa, **Avvia · Base · Annulla**, la riga attività, la minimappa, i pulsanti Collegamento telecamera, il pulsante luce.
+**Resta nascosto**; un tocco sull'immagine non lo riporta. Ciò che resta spuntato svanisce comunque come descritto sotto. La
+**barra delle letture, i pulsanti delle lame, ✕ Esci e i messaggi di guasto sono sempre visibili** — *(v2.14.9)* le letture (batteria, segnale,
+qualità della posizione) sono su ogni telecamera di ogni robot in ogni stato: nel Controllo remoto, nella finestra della telecamera di un robot e in ogni riquadro della griglia,
+che la telecamera sia spenta, in avvio, dal vivo o a schermo intero, e non svaniscono mai; prima che arrivi una lettura la barra dice
+«Ancora nessuna lettura». Telefoni e computer mantengono ciascuno la propria scelta.
 
 I comandi della telecamera sono **più piccoli sui grandi schermi** *(v2.9)* — circa un terzo più piccoli sulla telecamera a schermo
 intero di un computer; i telefoni restano invariati.

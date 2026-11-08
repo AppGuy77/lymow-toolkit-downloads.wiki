@@ -58,7 +58,7 @@ Igen. Válassza ki a fűnyírót a fejlécben. Minden fűnyíró térképe szigo
 sosem érheti a rosszat.
 
 **Mely régiók támogatottak?**
-USA, Európa, Sydney és Hongkong – azt válassza, amelyikhez a Lymow-fiók tartozik.
+USA, Európa, Sydney, Hongkong és Szingapúr – azt válassza, amelyikhez a Lymow-fiók tartozik.
 
 ---
 

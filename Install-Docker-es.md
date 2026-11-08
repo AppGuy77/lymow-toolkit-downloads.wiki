@@ -8,6 +8,8 @@ NVIDIA Jetson (arm64, armv7) y Apple Silicon.
 
 ¿Usas Home Assistant OS? Usa el **[complemento de Home Assistant](Install-Home-Assistant-es)** en su lugar.
 
+¿No tienes un ordenador que se quede encendido? **[Ejecuta el Toolkit en línea (Northflank)](Install-Northflank-es)** — gratis, con una plantilla lista para usar.
+
 ## Lo único que hay que acertar: qué archivo compose
 
 Hay **dos** archivos compose, y elegir el equivocado es, con diferencia, el problema más común con

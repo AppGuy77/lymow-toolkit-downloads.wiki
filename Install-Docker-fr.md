@@ -8,6 +8,8 @@ NVIDIA Jetson (arm64, armv7) et Apple Silicon.
 
 Vous utilisez Home Assistant OS ? Utilisez plutôt l'**[add-on Home Assistant](Install-Home-Assistant-fr)**.
 
+Aucun ordinateur qui reste allumé ? **[Exécutez le Toolkit en ligne (Northflank)](Install-Northflank-fr)** — gratuit, avec un modèle prêt à l'emploi.
+
 ## La seule chose à ne pas rater : quel fichier compose
 
 Il y a **deux** fichiers compose, et choisir le mauvais est de loin le problème Docker le plus

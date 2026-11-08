@@ -125,7 +125,7 @@ En live-linje over skyderne viser robottens aktuelle WiFi- og 4G-signal og, mens
 
 ## 🌍 Konto ✅
 
-Log ind fra **enhver region** — US, Europa, Sydney, Hongkong — og der er en **Log ud**-knap
+Log ind fra **enhver region** — US, Europa, Sydney, Hongkong, Singapore — og der er en **Log ud**-knap
 i toppen: **Log ud på denne enhed** for at skifte region eller konto, eller **Log ud på alle enheder**
 *(v2.8.0)* for at afslutte alle sessioner på din Lymow-konto på én gang — den officielle app på alle telefoner, hvert
 Toolkit og hver Home Assistant-add-on. Alle logger derefter ind igen med din adgangskode. Hvis din plæneklipper ikke dukker op på listen, er
@@ -188,6 +188,16 @@ Toolkittet *viser* dig, og hvert tidspunkt, det *handler på*:
 Sæt den til den zone, din **plæneklipper** er i. Det er ikke altid zonen for den telefon eller computer,
 du tilfældigvis kigger på Toolkittet fra, og det er ikke zonen for den maskine, der kører det —
 en NAS eller en server er meget ofte sat til UTC.
+
+### Plæneklippernes ure *(v2.14.9)* ✅
+
+Under tidszonevælgeren viser **Plæneklippernes ure** hver tilsluttet plæneklipper med dens firmware og den tidszone, den selv bruger til
+sine egne tidsplaner, natlys og Genoplad og genoptag-tider. Det er **én indstilling, der deles med den officielle Lymow-app**:
+vælg en tidszone her (eller giv plæneklipperens Lokation sin egen tidszone), så skriver Toolkittet den til plæneklipperen, og appen viser
+den; sæt en tidszone i appen, så har plæneklipperen den, og Toolkittet viser og bruger den. **Sæt nu** skriver den tidszone, der er valgt her,
+med det samme. Plæneklipper-firmware **v2.1.51.2 og nyere** gemmer tidszonen ved navn og justerer selv for sommertid;
+ældre firmware gemmer en fast forskydning fra UTC, som Toolkittet retter ved hvert sommertidsskifte. Tidsplaner oprettet
+i den officielle app vises i [Kalenderen](Calendar-and-Scheduling-da) på det tidspunkt, plæneklipperen faktisk kører dem.
 
 **Juster for sommertid** — lad denne stå **til**, så følger uret årstiderne, sådan som
 din region gør, så kl. 20:00 forbliver kl. 20:00 sommer og vinter. Slå den **fra**, og

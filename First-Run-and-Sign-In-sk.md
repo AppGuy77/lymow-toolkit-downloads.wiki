@@ -56,6 +56,7 @@ vytvorený:
 - **Európa**
 - **Sydney**
 - **Hongkong**
+- **Singapur**
 
 > **Kosačka sa nezobrazuje?** V deviatich prípadoch z desiatich ide o nesprávny región. Použite **Odhlásiť sa** →
 > **Odhlásiť sa z tohto zariadenia** v hlavičke a prihláste sa znova s iným regiónom.

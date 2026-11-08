@@ -46,6 +46,7 @@ Pilna pamācība: **[Pirmā palaišana un pierakstīšanās](First-Run-and-Sign-
 | 🐧 **Linux / Ubuntu / Raspberry Pi** | **[Instalēšana Linux](Install-Linux-lv)** | `lymow-ubuntu-vX.Y.Z.tar.gz` |
 | 🐳 **Docker** (jebkura OS, NAS, Pi) | **[Instalēšana ar Docker](Install-Docker-lv)** | `lymow-docker-vX.Y.Z.tar.gz` |
 | 🏠 **Home Assistant** | **[HA lietotnes (papildinājuma) instalēšana](Install-Home-Assistant-lv)** | Lietotņu veikala repozitorijs |
+| 🌐 **Tiešsaistē** (nav datora, kas paliek ieslēgts) | **[Palaidiet Toolkit tiešsaistē (Northflank)](Install-Northflank-lv)** | Northflank veidne |
 
 Skatiet arī: **[Atjaunināšana](Updating-lv)** · **[Atinstalēšana](Uninstalling-lv)**
 

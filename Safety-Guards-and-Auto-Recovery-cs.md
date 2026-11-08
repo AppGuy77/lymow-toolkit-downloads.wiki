@@ -145,10 +145,16 @@ vymazávala okamžitě, ať jste tam nastavili cokoli, což to nastavení dělal
 
 Protokol událostí zaznamená okamžik, kdy to začne: **Sekačka narazila na odpor — nechává se uvolnit sama**. Pokud to vidíte několikrát denně na jednom místě, je tam překážka nebo hrana, o kterou se sekačka stále zachytává.
 
-## 🛰 Pojistka přesnosti RTK
+## 🛰 Pojistka přesnosti RTK — Pozastavit při ztrátě RTK
 
 Pozastaví sekání, když se **zhorší kvalita polohy** — špatný výhled na oblohu, ujíždějící fix — a pokračuje,
 když se obnoví, takže neseká, dokud si není jistá, kde je.
+
+*(v2.14.9)* Její přepínač **Pozastavit při ztrátě RTK** (Mapa → Přesnost RTK) je **stejný přepínač jako Pozastavit při ztrátě RTK
+v oficiální aplikaci Lymow**, uložený v sekačce: zapněte nebo vypněte ho v jedné z nich a druhá ho ukáže. Je-li zapnutý, sekačka se také
+sama zastaví, pokud RTK zůstane ztracené (nejprve jede až 30 minut podle kamery), a Toolkit pozastaví sekání,
+jakmile přesnost klesne za níže uvedené limity, a obnoví ho, když je RTK zase v pořádku. Řádek pod přepínačem říká,
+co sekačka hlásí.
 
 Ochrana funguje sama o sobě: v Nastavení nemusí být nic zapnuté. Spouštěče si volíte vy:
 

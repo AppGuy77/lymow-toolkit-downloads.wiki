@@ -125,7 +125,7 @@ Tiesioginė eilutė virš slankiklių rodo dabartinį vejapjovės WiFi ir 4G sig
 
 ## 🌍 Paskyra ✅
 
-Prisijunkite iš **bet kurio regiono** — JAV, Europos, Sidnėjaus, Honkongo — o antraštėje yra **Atsijungti** mygtukas:
+Prisijunkite iš **bet kurio regiono** — JAV, Europos, Sidnėjaus, Honkongo, Singapūro — o antraštėje yra **Atsijungti** mygtukas:
 **Atsijungti šiame įrenginyje** — regionui ar paskyrai pakeisti, arba **Atsijungti visuose įrenginiuose**
 *(v2.8.0)* — kad iš karto būtų užbaigti visi jūsų Lymow paskyros seansai: oficiali programėlė kiekviename telefone, kiekvienas
 Toolkit ir Home Assistant priedas. Tada visur reikės iš naujo prisijungti su jūsų slaptažodžiu. Jei jūsų vejapjovė nepasirodo sąraše,
@@ -189,6 +189,16 @@ kurį Toolkit jums *rodo*, ir kiekvieną laiką, kada jis *veikia*:
 Nustatykite ją į juostą, kurioje yra jūsų **vejapjovė**. Tai ne visada yra telefono ar kompiuterio,
 kuriuo jūs žiūrite Toolkit, juosta, ir tai ne mašinos, kurioje jis veikia, juosta —
 NAS ar serveris labai dažnai nustatytas į UTC.
+
+### Vejapjovių laikrodžiai *(v2.14.9)* ✅
+
+Po juostos parinkiklio skiltis **Vejapjovių laikrodžiai** išvardija kiekvieną prijungtą vejapjovę su jos programine įranga ir laiko juosta, kurią ji laiko
+savo pačios tvarkaraščiams, naktinėms šviesoms ir „Įkrovimas ir tęsimas“ valandoms. Tai **vienas nustatymas, bendras su oficialia Lymow programėle**:
+pasirinkite juostą čia (arba suteikite vejapjovės Vietai jos pačios juostą), ir Toolkit įrašys ją į vejapjovę, tad ją rodys ir programėlė;
+nustatykite juostą programėlėje — ją turės vejapjovė, tad Toolkit ją rodys ir naudos. **Nustatyti dabar** iš karto įrašo čia pasirinktą
+juostą. Vejapjovės programinė įranga **v2.1.51.2 ir naujesnė** juostą saugo pagal pavadinimą ir pati prisitaiko prie vasaros laiko;
+senesnė programinė įranga laiko fiksuotą poslinkį nuo UTC, kurį Toolkit pataiso kiekvieną kartą pasikeitus vasaros laikui. Oficialioje programėlėje
+sukurti tvarkaraščiai [Kalendoriuje](Calendar-and-Scheduling-lt) rodomi tuo laiku, kuriuo vejapjovė iš tikrųjų juos vykdo.
 
 **Prisitaikyti prie vasaros laiko** — palikite tai **įjungta**, ir laikrodis juda su sezonais taip,
 kaip tai daro jūsų regionas, todėl 20:00 lieka 20:00 ir vasarą, ir žiemą. Išjunkite tai, ir

@@ -57,7 +57,7 @@ Jah. Vali niiduk päisest. Iga niiduki kaarti hoitakse rangelt eraldi, nii et k�
 niidukile minna.
 
 **Milliseid piirkondi toetatakse?**
-USA, Euroopa, Sydney ja Hongkong — vali see, kuhu sinu Lymow konto kuulub.
+USA, Euroopa, Sydney, Hongkong ja Singapur — vali see, kuhu sinu Lymow konto kuulub.
 
 ---
 

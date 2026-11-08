@@ -145,10 +145,16 @@ wiste hij meteen, wat je daar ook had ingesteld, waardoor de instelling kapot le
 
 Het gebeurtenislogboek legt het moment vast waarop het begint: **Maaier voelde weerstand — hij mag zichzelf bevrijden**. Zie je dat meerdere keren per dag op één plek, dan zit daar een obstakel of een rand waar de maaier steeds achter blijft haken.
 
-## 🛰 RTK-nauwkeurigheidsbewaking
+## 🛰 RTK-nauwkeurigheidsbewaking — Pauzeren bij RTK-verlies
 
 Pauzeert de maaibeurt als de **positiekwaliteit verslechtert** — slecht zicht op de hemel, een wegdrijvende fix — en hervat
 als die herstelt, zodat hij niet maait terwijl hij niet zeker weet waar hij is.
+
+*(v2.14.9)* De schakelaar ervan, **Pauzeren bij RTK-verlies** (Kaart → RTK-nauwkeurigheid), is **dezelfde schakelaar als Pauzeren bij RTK-verlies in de
+officiële Lymow-app**, opgeslagen op de maaier: zet hem in de een aan of uit en de ander toont het. Staat hij aan, dan stopt de maaier ook
+zelf als RTK weg blijft (hij rijdt eerst maximaal 30 minuten op zijn camera), en pauzeert de Toolkit de maaibeurt
+zodra de nauwkeurigheid onder de limieten hieronder zakt en hervat hem als RTK weer goed is. De regel onder de schakelaar zegt
+wat de maaier meldt.
 
 De beveiliging werkt op zichzelf: er hoeft niets in Instellingen aan te staan. Jij kiest de triggers:
 

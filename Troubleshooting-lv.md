@@ -97,7 +97,7 @@ macOS/Windows Docker Desktop lieto `docker-compose.desktop.yml`. Skatiet
 
 **Mans pļāvējs neparādās sarakstā.**
 Deviņos gadījumos no desmit vainīgs ir **nepareizs reģions**. Lietojiet **Izrakstīties** → **Izrakstīties šajā ierīcē** galvenē, pēc tam pierakstieties
-vēlreiz, izvēloties **ASV**, **Eiropa**, **Sidneja** vai **Honkonga** — atkarībā no tā, kurā tika izveidots jūsu Lymow
+vēlreiz, izvēloties **ASV**, **Eiropa**, **Sidneja**, **Honkonga** vai **Singapūra** — atkarībā no tā, kurā tika izveidots jūsu Lymow
 konts.
 
 **Pierakstīšanās ar Google vai Apple nepabeidzas.**

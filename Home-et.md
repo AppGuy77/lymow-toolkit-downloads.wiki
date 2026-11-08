@@ -46,6 +46,7 @@ Täielik juhend: **[Esimene käivitus ja sisselogimine](First-Run-and-Sign-In-et
 | 🐧 **Linux / Ubuntu / Raspberry Pi** | **[Paigaldamine Linuxis](Install-Linux-et)** | `lymow-ubuntu-vX.Y.Z.tar.gz` |
 | 🐳 **Docker** (mis tahes OS, NAS, Pi) | **[Paigaldamine Dockeriga](Install-Docker-et)** | `lymow-docker-vX.Y.Z.tar.gz` |
 | 🏠 **Home Assistant** | **[HA rakenduse (lisandmooduli) paigaldamine](Install-Home-Assistant-et)** | Rakendusepoe repositoorium |
+| 🌐 **Veebis** (ilma pidevalt töötava arvutita) | **[Käivita Toolkit veebis (Northflank)](Install-Northflank-et)** | Northflanki mall |
 
 Lisaks: **[Uuendamine](Updating-et)** · **[Eemaldamine](Uninstalling-et)**
 

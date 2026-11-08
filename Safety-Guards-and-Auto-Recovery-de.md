@@ -146,10 +146,16 @@ löschte es sofort, egal, was du dort eingestellt hattest — dadurch wirkte die
 
 Das Ereignisprotokoll hält den Moment fest, in dem es beginnt: **Mäher auf Widerstand gestoßen — er darf sich selbst befreien**. Wenn Sie das mehrmals am Tag an einer Stelle sehen, hat diese Stelle ein Hindernis oder eine Kante, an der der Mäher immer wieder hängen bleibt.
 
-## 🛰 RTK-Präzisionsschutz
+## 🛰 RTK-Präzisionsschutz — Pause bei RTK-Verlust
 
 Pausiert den Mähvorgang, wenn die **Positionsqualität nachlässt** — schlechte Sicht zum Himmel, driftender Fix —
 und setzt fort, wenn sie sich erholt, damit er nicht mäht, während er nicht sicher weiß, wo er ist.
+
+*(v2.14.9)* Sein Schalter, **Pause bei RTK-Verlust** (Karte → RTK-Präzision), ist **derselbe Schalter wie „Pause bei RTK-Verlust“ in der
+offiziellen Lymow-App**, gespeichert auf dem Mäher: Schalte ihn hier oder dort ein oder aus, und die andere Seite zeigt es. Ist er an, hält der Mäher außerdem
+von selbst an, wenn RTK verloren bleibt (er fährt zuerst bis zu 30 Minuten auf seiner Kamera weiter), und das Toolkit pausiert den Mähvorgang,
+sobald die Präzision schlechter wird als die Grenzwerte unten, und setzt ihn fort, wenn RTK wieder gut ist. Die Zeile unter dem Schalter sagt,
+was der Mäher meldet.
 
 Der Schutz arbeitet für sich: nichts in den Einstellungen muss dafür an sein. Du wählst die Auslöser:
 

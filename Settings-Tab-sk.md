@@ -125,7 +125,7 @@ Keď živá kamera stratí obraz, znova sa pripojí sama a Auto samo prepína me
 
 ## 🌍 Účet ✅
 
-Prihláste sa z **ktoréhokoľvek regiónu** — USA, Európa, Sydney, Hongkong — a v hlavičke je tlačidlo **Odhlásiť sa**:
+Prihláste sa z **ktoréhokoľvek regiónu** — USA, Európa, Sydney, Hongkong, Singapur — a v hlavičke je tlačidlo **Odhlásiť sa**:
 **Odhlásiť sa z tohto zariadenia** na prepnutie regiónu alebo účtu, alebo **Odhlásiť sa zo všetkých zariadení**
 *(v2.8.0)* na ukončenie všetkých relácií vo vašom účte Lymow naraz — oficiálnej aplikácie v každom telefóne, každého
 Toolkitu aj doplnku pre Home Assistant. Všetci sa potom znova prihlásia vaším heslom. Ak sa vaša kosačka v zozname neobjaví, takmer vždy je za tým
@@ -182,6 +182,16 @@ ktorý vám Toolkit *zobrazí*, a každý čas, podľa ktorého *koná*:
 Nastavte ho na pásmo, v ktorom je vaša **kosačka**. To nie je vždy pásmo telefónu alebo počítača,
 na ktorom si Toolkit práve pozeráte, a nie je to ani pásmo stroja, na ktorom Toolkit beží —
 NAS alebo server je veľmi často nastavený na UTC.
+
+### Hodiny kosačiek *(v2.14.9)* ✅
+
+Pod výberom pásma sú **Hodiny kosačiek** — zoznam všetkých pripojených kosačiek s ich firmvérom a časovým pásmom, ktoré si každá drží pre
+svoje vlastné plány, nočné svetlá a hodiny Dobitia a pokračovania. Je to **jedno nastavenie zdieľané s oficiálnou aplikáciou Lymow**:
+vyberte pásmo tu (alebo dajte Lokalite kosačky vlastné pásmo) a Toolkit ho zapíše do kosačky, takže ho aplikácia zobrazí;
+nastavte pásmo v aplikácii a kosačka ho má, takže ho Toolkit zobrazí a používa. **Nastaviť teraz** zapíše tu vybrané pásmo
+ihneď. Firmvér kosačky **v2.1.51.2 a novší** si pásmo drží podľa názvu a letný čas zohľadňuje sám;
+starší firmvér si drží pevný posun od UTC, ktorý Toolkit opraví pri každej zmene letného času. Plány vytvorené
+v oficiálnej aplikácii sa v [Kalendári](Calendar-and-Scheduling-sk) zobrazujú v čase, keď ich kosačka skutočne spúšťa.
 
 **Upraviť podľa letného času** — nechajte to **zapnuté** a hodiny sa budú posúvať so sezónami tak,
 ako to robí váš región, takže 8:00 večer zostane 8:00 večer v lete aj v zime. Vypnite to a Toolkit

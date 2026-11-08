@@ -126,7 +126,7 @@ Une ligne en direct au-dessus des curseurs montre le signal Wi-Fi et 4G actuel d
 
 ## 🌍 Compte ✅
 
-Connectez-vous depuis **n'importe quelle région** — États-Unis, Europe, Sydney, Hong Kong — et un bouton **Se déconnecter**
+Connectez-vous depuis **n'importe quelle région** — États-Unis, Europe, Sydney, Hong Kong, Singapour — et un bouton **Se déconnecter**
 dans l'en-tête propose **Se déconnecter de cet appareil** pour changer de région ou de compte, ou **Se déconnecter de tous les appareils**
 *(v2.8.0)* pour mettre fin d'un coup à toutes les sessions de votre compte Lymow — l'application officielle sur chaque téléphone, chaque
 Toolkit et chaque module complémentaire Home Assistant. Chacun doit ensuite se reconnecter avec votre mot de passe. Si votre tondeuse n'apparaît pas dans la liste, la
@@ -189,6 +189,16 @@ que le Toolkit vous *affiche* et chaque heure à laquelle il *agit* :
 Réglez-le sur le fuseau dans lequel se trouve votre **tondeuse**. Ce n'est pas toujours celui du téléphone ou de l'ordinateur
 sur lequel vous consultez le Toolkit, et ce n'est pas celui de la machine qui le fait tourner —
 un NAS ou un serveur est très souvent réglé sur UTC.
+
+### Horloges des tondeuses *(v2.14.9)* ✅
+
+Sous le sélecteur de fuseau, **Horloges des tondeuses** liste chaque tondeuse connectée avec son firmware et le fuseau horaire qu'elle garde pour
+ses propres programmations, son éclairage de nuit et ses heures de Recharger et reprendre. C'est **un seul réglage, partagé avec l'application Lymow officielle** :
+choisissez un fuseau ici (ou donnez son propre fuseau à l'Emplacement de la tondeuse) et le Toolkit l'écrit sur la tondeuse, l'application l'affiche
+donc ; définissez un fuseau dans l'application et la tondeuse le garde, le Toolkit l'affiche et l'utilise donc. **Définir maintenant** écrit immédiatement le fuseau
+choisi ici. Les firmwares de tondeuse **v2.1.51.2 et plus récents** gardent le fuseau par son nom et s'adaptent d'eux-mêmes à l'heure d'été ;
+les firmwares plus anciens gardent un décalage fixe par rapport à UTC, que le Toolkit corrige à chaque changement d'heure. Les programmations faites
+dans l'application officielle apparaissent sur le [Calendrier](Calendar-and-Scheduling-fr) à l'heure où la tondeuse les exécute réellement.
 
 **Tenir compte de l'heure d'été** — laissez-le **activé** et l'horloge suit les saisons comme le fait votre
 région, de sorte que 20:00 reste 20:00 été comme hiver. **Désactivez**-le et le

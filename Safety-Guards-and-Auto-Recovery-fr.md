@@ -145,10 +145,16 @@ effaçait instantanément quelle que soit la valeur réglée, ce qui donnait l'i
 
 Le journal des événements enregistre le moment où cela commence : **La tondeuse a rencontré une résistance — on la laisse se dégager**. Si vous voyez cela plusieurs fois par jour au même endroit, cet endroit a un obstacle ou un rebord que la tondeuse accroche sans cesse.
 
-## 🛰 Protection de précision RTK
+## 🛰 Protection de précision RTK — Pause sur perte RTK
 
 Met la tonte en pause quand **la qualité de position se dégrade** — mauvaise vue du ciel, position qui dérive — et reprend
 quand elle se rétablit, pour que la tondeuse ne coupe pas pendant qu'elle ne sait pas bien où elle est.
+
+*(v2.14.9)* Son interrupteur, **Pause sur perte RTK** (Carte → Précision RTK), est le **même interrupteur que Pause sur perte RTK dans
+l'application Lymow officielle**, stocké sur la tondeuse : activez-le ou désactivez-le dans l'un et l'autre l'affiche. Activé, la tondeuse
+s'arrête aussi d'elle-même si le RTK reste perdu (elle roule d'abord sur sa caméra pendant jusqu'à 30 minutes), et le Toolkit met la tonte en pause
+dès que la précision passe sous les limites ci-dessous, puis la reprend quand le RTK est de nouveau bon. La ligne sous l'interrupteur indique
+ce que la tondeuse signale.
 
 La protection fonctionne seule : rien dans les Réglages n’a besoin d’être activé. Vous choisissez les déclencheurs :
 

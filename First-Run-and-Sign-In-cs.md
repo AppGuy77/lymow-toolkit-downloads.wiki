@@ -56,6 +56,7 @@ vytvořen:
 - **Evropa**
 - **Sydney**
 - **Hongkong**
+- **Singapur**
 
 > **Sekačka se nezobrazuje?** V devíti případech z deseti je to špatná oblast. Použijte **Odhlásit se** →
 > **Odhlásit se z tohoto zařízení** v záhlaví a přihlaste se znovu s jinou.

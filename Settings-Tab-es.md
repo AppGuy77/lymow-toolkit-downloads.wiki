@@ -125,7 +125,7 @@ Una línea en vivo sobre los controles muestra la señal WiFi y 4G actual del co
 
 ## 🌍 Cuenta ✅
 
-Inicia sesión desde **cualquier región** — EE. UU., Europa, Sídney, Hong Kong — y hay un botón **Cerrar sesión**
+Inicia sesión desde **cualquier región** — EE. UU., Europa, Sídney, Hong Kong, Singapur — y hay un botón **Cerrar sesión**
 en la cabecera: **Cerrar sesión en este dispositivo** para cambiar de región o de cuenta, o **Cerrar sesión en todos los dispositivos**
 *(v2.8.0)* para terminar a la vez todas las sesiones de tu cuenta de Lymow — la aplicación oficial en cada móvil, cada
 Toolkit y cada complemento de Home Assistant. Después, todos vuelven a iniciar sesión con tu contraseña. Si tu robot no aparece en la lista, la
@@ -182,6 +182,16 @@ que el Toolkit te *muestra* y cada momento en que *actúa*:
 Ajústala a la zona en la que está tu **robot**. Esa no siempre es la zona del teléfono o el ordenador
 desde el que estás mirando el Toolkit, ni la de la máquina que lo ejecuta:
 un NAS o un servidor están muy a menudo puestos en UTC.
+
+### Relojes de los robots *(v2.14.9)* ✅
+
+Debajo del selector de zona horaria, **Relojes de los robots** muestra cada robot conectado con su firmware y la zona horaria que guarda para
+sus propias programaciones, las luces nocturnas y el horario de Recargar y reanudar. Es **un único ajuste compartido con la aplicación oficial de Lymow**:
+elige una zona aquí (o dale a la Ubicación del robot su propia zona) y el Toolkit la escribe en el robot, de modo que la aplicación la muestra;
+fija una zona en la aplicación y el robot la tiene, de modo que el Toolkit la muestra y la usa. **Ajustar ahora** escribe de inmediato la zona elegida
+aquí. El firmware del robot **v2.1.51.2 y posteriores** guarda la zona por su nombre y se ajusta al horario de verano por sí mismo;
+el firmware más antiguo guarda un desfase fijo respecto a UTC, que el Toolkit corrige en cada cambio de horario de verano. Las programaciones creadas
+en la aplicación oficial aparecen en el [Calendario](Calendar-and-Scheduling-es) a la hora a la que el robot las ejecuta realmente.
 
 **Ajustar al horario de verano** — déjalo **activado** y el reloj se mueve con las estaciones como lo hace
 tu región, de modo que las 8:00 PM siguen siendo las 8:00 PM en verano y en invierno. Desactívalo y el

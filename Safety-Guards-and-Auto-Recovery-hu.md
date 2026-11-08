@@ -144,10 +144,16 @@ Az „elakadt – szabadul” a fűnyíró **saját manővere**: nekiment valami
 
 Az eseménynapló rögzíti a pillanatot, amikor elkezdődik: **A fűnyíró ellenállásba ütközött — hagyjuk kiszabadulni**. Ha ezt naponta többször látja egy helyen, ott akadály vagy perem van, amelyen a fűnyíró újra és újra fennakad.
 
-## 🛰 RTK pontosságvédelem
+## 🛰 RTK pontosságvédelem — Szünet RTK-vesztéskor
 
 Szünetelteti a nyírást, amikor **a pozíció minősége romlik** — rossz égrálátás, elcsúszó fix —, és folytatja,
 amint helyreáll, hogy ne nyírjon akkor, amikor bizonytalan, hol van.
+
+*(v2.14.9)* A kapcsolója, a **Szünet RTK-vesztéskor** (Térkép → RTK-pontosság), **ugyanaz a kapcsoló, mint a hivatalos Lymow-alkalmazás
+Szünet RTK-vesztéskor kapcsolója**, és a fűnyíró tárolja: kapcsolja be vagy ki bármelyikben, és a másik ugyanazt mutatja. Bekapcsolva a fűnyíró
+magától is megáll, ha az RTK tartósan hiányzik (előbb legfeljebb 30 percig a kamerájára hagyatkozva halad), a Toolkit pedig szünetelteti a nyírást,
+amint a pontosság az alábbi határértékek alá romlik, és folytatja, ha az RTK újra jó. A kapcsoló alatti sor azt mutatja,
+amit a fűnyíró jelent.
 
 A védelem önállóan működik: a Beállításokban semminek nem kell bekapcsolva lennie. Ön választja ki a kiváltó okokat:
 

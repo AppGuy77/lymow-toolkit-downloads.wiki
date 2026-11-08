@@ -59,7 +59,7 @@ Yes. Pick the mower in the header. Each mower's map is kept strictly isolated so
 never hit the wrong one.
 
 **Which regions are supported?**
-US, Europe, Sydney, and Hong Kong — pick the one your Lymow account belongs to.
+US, Europe, Sydney, Hong Kong and Singapore — pick the one your Lymow account belongs to.
 
 ---
 

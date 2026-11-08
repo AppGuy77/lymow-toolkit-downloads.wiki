@@ -125,7 +125,7 @@ Een live regel boven de regelaars toont het huidige wifi- en 4G-signaal van de m
 
 ## 🌍 Account ✅
 
-Log in vanuit **elke regio** — VS, Europa, Sydney, Hongkong — en er zit een knop **Uitloggen**
+Log in vanuit **elke regio** — VS, Europa, Sydney, Hongkong, Singapore — en er zit een knop **Uitloggen**
 in de kop: **Uitloggen op dit apparaat** om van regio of account te wisselen, of **Uitloggen op alle apparaten**
 *(v2.8.0)* om in één keer elke sessie op je Lymow-account te beëindigen — de officiële app op elke telefoon, elke
 Toolkit en elke Home Assistant-add-on. Daarna logt iedereen opnieuw in met je wachtwoord. Als je maaier niet in de lijst verschijnt, is de
@@ -188,6 +188,16 @@ de Toolkit je *laat zien* en elke tijd waarop hij *handelt*:
 Stel hem in op de tijdzone waarin je **maaier** staat. Dat is niet altijd de tijdzone van de telefoon of computer
 waarop je toevallig naar de Toolkit kijkt, en het is ook niet de tijdzone van de machine waarop hij draait —
 een NAS of server staat heel vaak op UTC.
+
+### Maaierklokken *(v2.14.9)* ✅
+
+Onder de tijdzonekiezer toont **Maaierklokken** elke verbonden maaier met zijn firmware en de tijdzone die hij aanhoudt voor
+zijn eigen schema's, het nachtlampje en de uren van Opladen & hervatten. Het is **één instelling die wordt gedeeld met de officiële Lymow-app**:
+kies hier een tijdzone (of geef de Locatie van de maaier een eigen tijdzone) en de Toolkit schrijft hem naar de maaier, zodat de app hem
+toont; stel een tijdzone in de app in en de maaier heeft hem, zodat de Toolkit hem toont en gebruikt. **Nu instellen** schrijft de hier gekozen tijdzone
+meteen weg. Maaierfirmware **v2.1.51.2 en nieuwer** bewaart de tijdzone op naam en past zich zelf aan de zomertijd aan;
+oudere firmware bewaart een vast verschil met UTC, dat de Toolkit bij elke zomertijdwissel corrigeert. Schema's die in de officiële app
+zijn gemaakt, staan op de [Kalender](Calendar-and-Scheduling-nl) op de tijd waarop de maaier ze echt uitvoert.
 
 **Aanpassen aan zomertijd** — laat dit **aan** en de klok verschuift met de seizoenen mee zoals
 in jouw regio, zodat 20:00 zomer en winter 20:00 blijft. Zet je het **uit**, dan houdt de

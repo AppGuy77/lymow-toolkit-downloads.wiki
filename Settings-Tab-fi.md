@@ -127,7 +127,7 @@ Liukusäätimien yläpuolella oleva live-rivi näyttää leikkurin nykyisen WiFi
 
 ## 🌍 Tili ✅
 
-Kirjaudu sisään **miltä tahansa alueelta** — USA, Eurooppa, Sydney, Hongkong — ja otsikossa on **Kirjaudu ulos** -painike:
+Kirjaudu sisään **miltä tahansa alueelta** — US, Eurooppa, Sydney, Hongkong, Singapore — ja otsikossa on **Kirjaudu ulos** -painike:
 **Kirjaudu ulos tältä laitteelta** vaihtaaksesi alueen tai tilin, tai **Kirjaudu ulos kaikilta laitteilta**
 *(v2.8.0)* päättääksesi kerralla jokaisen Lymow-tilisi istunnon — virallisen sovelluksen jokaisessa puhelimessa, jokaisen
 Toolkitin ja Home Assistant -lisäosan. Niissä kaikissa kirjaudutaan sen jälkeen uudelleen sisään salasanallasi. Jos leikkurisi ei näy luettelossa, syy on
@@ -184,6 +184,16 @@ aikaa, jonka Toolkit *näyttää* sinulle, ja jokaista aikaa, jonka mukaan se *t
 Aseta se sille vyöhykkeelle, jolla **leikkurisi** on. Se ei ole aina sen puhelimen tai tietokoneen vyöhyke,
 jolla satut Toolkitia katsomaan, eikä se ole sitä ajavan koneen vyöhyke — NAS tai palvelin on hyvin usein
 asetettu UTC:hen.
+
+### Leikkureiden kellot *(v2.14.9)* ✅
+
+Vyöhykevalitsimen alla **Leikkureiden kellot** luettelee jokaisen yhdistetyn leikkurin, sen laiteohjelmiston ja aikavyöhykkeen, jota se pitää
+omia aikataulujaan, yövalojaan ja Lataa ja jatka -aikojaan varten. Se on **yksi asetus, joka on yhteinen virallisen Lymow-sovelluksen kanssa**:
+valitse vyöhyke täällä (tai anna leikkurin sijainnille oma vyöhyke), niin Toolkit kirjoittaa sen leikkuriin ja sovellus näyttää
+sen; aseta vyöhyke sovelluksessa, niin leikkurilla on se ja Toolkit näyttää ja käyttää sitä. **Aseta nyt** kirjoittaa täällä valitun vyöhykkeen
+heti. Leikkurin laiteohjelmisto **v2.1.51.2 ja uudemmat** pitää vyöhykkeen nimellä ja huomioi kesäajan itse;
+vanhempi laiteohjelmisto pitää kiinteän eron UTC-aikaan, jonka Toolkit korjaa jokaisen kesäajan vaihtuessa. Virallisessa sovelluksessa tehdyt aikataulut
+näkyvät [Kalenterissa](Calendar-and-Scheduling-fi) sinä aikana, jona leikkuri ne oikeasti ajaa.
 
 **Huomioi kesäaika** — jätä tämä **päälle**, niin kello siirtyy vuodenaikojen mukana niin kuin alueellasi
 tehdään, jolloin klo 20.00 pysyy klo 20.00:na kesällä ja talvella. Laita se **pois**, niin Toolkit pitää yhtä

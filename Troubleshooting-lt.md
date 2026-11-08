@@ -97,7 +97,7 @@ macOS/Windows Docker Desktop naudoja `docker-compose.desktop.yml`. Žr.
 
 **Mano vejapjovė nerodoma sąraše.**
 Devyniais atvejais iš dešimties kaltas **neteisingas regionas**. Antraštėje spauskite **Atsijungti** → **Atsijungti šiame įrenginyje**, tada prisijunkite
-iš naujo pasirinkę **US**, **Europa**, **Sidnėjus** arba **Honkongas** — tą, kuriame buvo sukurta jūsų Lymow
+iš naujo pasirinkę **US**, **Europa**, **Sidnėjus**, **Honkongas** arba **Singapūras** — tą, kuriame buvo sukurta jūsų Lymow
 paskyra.
 
 **Prisijungimas su „Google“ arba Apple neužsibaigia.**

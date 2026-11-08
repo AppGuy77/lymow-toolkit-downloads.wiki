@@ -43,6 +43,7 @@ Välj din **region** och logga in. Regionen måste stämma med den som ditt Lymo
 - **Europa**
 - **Sydney**
 - **Hong Kong**
+- **Singapore**
 
 > **Klipparen dyker inte upp?** Nio gånger av tio är det fel region. Använd **Logga ut** →
 > **Logga ut från den här enheten** i sidhuvudet och logga in igen med en annan.

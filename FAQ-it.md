@@ -43,7 +43,7 @@ Non proprio — il cloud Lymow consente **una sola connessione per account**, qu
 Sì. Scegli il robot nell'intestazione. La mappa di ogni robot è tenuta rigorosamente separata, così un comando non può mai finire su quello sbagliato.
 
 **Quali regioni sono supportate?**
-US, Europa, Sydney e Hong Kong — scegli quella a cui appartiene il tuo account Lymow.
+US, Europa, Sydney, Hong Kong e Singapore — scegli quella a cui appartiene il tuo account Lymow.
 
 ---
 

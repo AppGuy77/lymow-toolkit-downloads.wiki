@@ -46,6 +46,7 @@ Teljes útmutató: **[Első indítás és bejelentkezés](First-Run-and-Sign-In-
 | 🐧 **Linux / Ubuntu / Raspberry Pi** | **[Telepítés Linuxra](Install-Linux-hu)** | `lymow-ubuntu-vX.Y.Z.tar.gz` |
 | 🐳 **Docker** (bármely OS, NAS, Pi) | **[Telepítés Dockerrel](Install-Docker-hu)** | `lymow-docker-vX.Y.Z.tar.gz` |
 | 🏠 **Home Assistant** | **[A HA-alkalmazás (bővítmény) telepítése](Install-Home-Assistant-hu)** | Alkalmazásbolt-tároló |
+| 🌐 **Online** (nincs folyamatosan bekapcsolt számítógép) | **[A Toolkit futtatása online (Northflank)](Install-Northflank-hu)** | Northflank-sablon |
 
 Továbbá: **[Frissítés](Updating-hu)** · **[Eltávolítás](Uninstalling-hu)**
 

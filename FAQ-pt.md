@@ -59,7 +59,7 @@ Sim. Escolha o robô no cabeçalho. O mapa de cada robô é mantido estritamente
 nunca possa atingir o robô errado.
 
 **Que regiões são suportadas?**
-EUA, Europa, Sydney e Hong Kong — escolha aquela a que a sua conta Lymow pertence.
+EUA, Europa, Sydney, Hong Kong e Singapura — escolha aquela a que a sua conta Lymow pertence.
 
 ---
 

@@ -8,6 +8,8 @@ NVIDIA Jetson (arm64, armv7) e Apple Silicon.
 
 Usa o Home Assistant OS? Use antes o **[add-on para Home Assistant](Install-Home-Assistant-pt)**.
 
+Não tem um computador que fique sempre ligado? **[Execute o Toolkit online (Northflank)](Install-Northflank-pt)** — grátis, com um modelo pronto a usar.
+
 ## A única coisa a acertar: qual o ficheiro compose
 
 Existem **dois** ficheiros compose, e escolher o errado é, de longe, o problema mais comum com o Docker.

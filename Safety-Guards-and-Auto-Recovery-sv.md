@@ -145,11 +145,17 @@ brukade kvittera direkt oavsett vad du ställt in där, vilket fick inställning
 
 Händelseloggen antecknar ögonblicket då det börjar: **Klipparen stötte på motstånd — den får ta sig loss själv**. Ser du det flera gånger om dagen på ett ställe har det stället ett hinder eller en kant som klipparen fastnar i gång på gång.
 
-## 🛰 RTK-precisionsvakt
+## 🛰 RTK-precisionsvakt — Pausa vid RTK-bortfall
 
 Pausar klippningen när **positionskvaliteten försämras** — dålig sikt mot himlen, en fix som
 driver — och återupptar när den återhämtar sig, så att den inte klipper medan den är osäker på var
 den är.
+
+*(v2.14.9)* Dess reglage, **Pausa vid RTK-bortfall** (Karta → RTK-precision), är **samma reglage som Pausa vid RTK-bortfall i den
+officiella Lymow-appen**, lagrat på klipparen: slå på eller av det i den ena så visar den andra det. Med det på stannar klipparen också
+av sig själv om RTK förblir borta (den kör först på sin kamera i upp till 30 minuter), och Toolkit pausar klippningen
+så fort precisionen sjunker förbi gränserna nedan och återupptar den när RTK är bra igen. Raden under reglaget säger
+vad klipparen rapporterar.
 
 Skyddet fungerar på egen hand: inget i Inställningar behöver vara på. Du väljer utlösarna:
 

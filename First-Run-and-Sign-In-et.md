@@ -56,6 +56,7 @@ loodi:
 - **Euroopa**
 - **Sydney**
 - **Hongkong**
+- **Singapur**
 
 > **Niidukit ei kuvata?** Üheksal juhul kümnest on tegu vale piirkonnaga. Vajuta päises **Logi välja** →
 > **Logi sellest seadmest välja** ja logi teise piirkonnaga uuesti sisse.

@@ -6,6 +6,8 @@ Esegue il Toolkit in un container su Linux, un NAS (Synology/QNAP), un Raspberry
 
 Usi Home Assistant OS? Usa invece l'**[add-on per Home Assistant](Install-Home-Assistant-it)**.
 
+Nessun computer sempre acceso? **[Usa il Toolkit online (Northflank)](Install-Northflank-it)** — gratis, con un modello già pronto.
+
 ## L'unica cosa da azzeccare: quale file compose
 
 Ci sono **due** file compose, e scegliere quello sbagliato è di gran lunga il problema più comune con Docker.

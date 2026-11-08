@@ -97,7 +97,7 @@ macOS/Windows Docker Desktop use `docker-compose.desktop.yml`. See
 
 **My mower doesn't show up in the list.**
 Nine times out of ten it's the **wrong region**. Use **Log out** → **Log out of this device** in the header, then sign in
-again choosing **US**, **Europe**, **Sydney**, or **Hong Kong** — whichever your Lymow account
+again choosing **US**, **Europe**, **Sydney**, **Hong Kong** or **Singapore** — whichever your Lymow account
 was created in.
 
 **Sign in with Google or Apple doesn't finish.**

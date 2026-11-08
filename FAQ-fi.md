@@ -58,8 +58,8 @@ instanssi ja virallinen sovellus) potkivat toisiaan vuorotellen pois yhteydestä
 Kyllä. Valitse leikkuri yläpalkista. Jokaisen leikkurin kartta pidetään tiukasti erillään, joten komento ei
 voi koskaan osua väärään.
 
-**Mitä alueita (palvelimia) tuetaan?**
-US, Eurooppa, Sydney ja Hongkong — valitse se, johon Lymow-tilisi kuuluu.
+**Mitä alueita tuetaan?**
+US, Eurooppa, Sydney, Hongkong ja Singapore — valitse se, johon Lymow-tilisi kuuluu.
 
 ---
 
