@@ -151,18 +151,20 @@ Az eseménynapló rögzíti a pillanatot, amikor elkezdődik: **A fűnyíró ell
 
 ## 🛰 RTK pontosságvédelem — Szünet RTK-vesztéskor
 
-Szünetelteti a nyírást, amikor **a pozíció minősége romlik** — rossz égrálátás, elcsúszó fix —, és folytatja,
-amint helyreáll, hogy ne nyírjon akkor, amikor bizonytalan, hol van.
+Szünetelteti a nyírást, amikor **az RTK elvész** — nincs fix, vagy csak egyszerű GPS —, és folytatja, amint helyreáll, hogy ne nyírjon
+akkor, amikor bizonytalan, hol van.
 
 *(v2.14.9)* A kapcsolója, a **Szünet RTK-vesztéskor** (Térkép → RTK-pontosság), **ugyanaz a kapcsoló, mint a hivatalos Lymow-alkalmazás
 Szünet RTK-vesztéskor kapcsolója**, és a fűnyíró tárolja: kapcsolja be vagy ki bármelyikben, és a másik ugyanazt mutatja. Bekapcsolva a fűnyíró
 magától is megáll, ha az RTK tartósan hiányzik (előbb legfeljebb 30 percig a kamerájára hagyatkozva halad), a Toolkit pedig szünetelteti a nyírást,
-amint a pontosság az alábbi határértékek alá romlik, és folytatja, ha az RTK újra jó. A kapcsoló alatti sor azt mutatja,
-amit a fűnyíró jelent.
+amint az RTK elvész, és folytatja, ha az RTK újra jó. A kapcsoló alatti sor azt mutatja, amit a fűnyíró jelent.
 
-A védelem önállóan működik: a Beállításokban semminek nem kell bekapcsolva lennie. Ön választja ki a kiváltó okokat:
+A védelem önállóan működik: a Beállításokban semminek nem kell bekapcsolva lennie. További kiváltó okokat adhat hozzá *(v2.14.11)*:
 
-- egy **Szünet, ha a pontosság rosszabb, mint** csúszka
+- **Szünet gyenge pontosság esetén is** — alapból kikapcsolva — a **Szünet, ha a pontosság rosszabb, mint** határértékkel: szünet, amíg
+  a fűnyírónak még van RTK-ja, de a becsült pontossága rosszabb a határértéknél (egy RTK Fixed állapotú fűnyíró fák alatt
+  ±0,40 m-t is jelezhet). Bekapcsolva maradt, ha a v2.14.11 előtt módosította a határértéket. Egy zónához vagy
+  átjáróhoz mentett határérték ott mindenképpen érvényes.
 - **Szünet float fix esetén is** (a fűnyíró Float mérése, nagyjából 40 cm)
 - **Szünet akkor is, ha nincs fix** (egyáltalán nincs műholdas fix, vagy csak egyszerű, méterpontos GPS). Két mérésből ítélve: a fűnyíró helymeghatározási jelzőjéből és az RTK-vevő saját állapotából, amelyet az őr néhány másodpercenként lekérdez — a vevő friss Fix vagy Float mérése fixnek számít, mert a jelző önmagában minden dokkolóból való indulás után 5–30 másodpercig Csak GPS-t mutat, miközben a vevő centiméteres pontossággal Fix marad (v2.2.2)
 
@@ -172,16 +174,29 @@ mutatja, mit lát a védelem és mit tenne, minden szünetet a fűnyíró saját
 szünet, amelyet a védelem visszatartott (a dokkoló kihagyási sugarán belül, dokkolás közben) vagy nem tudott
 megerősíteni, bekerül az eseménynaplóba.
 
-A küszöbök **zónánként vagy átjárónként** állíthatók — szigorúan egy út mellett, lazán a nyílt terepen —, a
-**töltőállomás körüli türelmi sugárral**, ahol az ellenőrzés kimarad (a fix a töltőállomásnál rendszerint gyenge,
-türelmi sugár nélkül a fűnyíró soha nem tudna elindulni). Lásd:
+A küszöbök **zónánként vagy átjárónként** állíthatók — szigorúan egy út mellett, lazán a nyílt terepen. Lásd:
 **[RTK- és kapcsolati hőtérképek](RTK-and-Link-Heat-Maps-hu)**.
+
+**Fészerben vagy garázsban álló töltőállomás** *(v2.14.11)*: a fix a töltőállomásnál rendszerint gyenge, ezért a védelem soha nem tart szünetet
+a térkép **dokkoló átjáróján**, sem a töltőállomásról kifelé vezető úton a nyírás első jó fixéig — ehhez nem kell semmit beállítani.
+A **Kihagyás a töltőállomás közelében** ehhez egy saját távolságot ad hozzá (legfeljebb 15 m). A dokkoló átjáróhoz mentett határérték
+ott továbbra is érvényes.
 
 Minden szünet és folytatás **naplózásra kerül az akkori helyszínnel és pontossággal** együtt.
 
 **Mindig Ön dönt** *(v2.8.1)*: ha a **Feladat megszakítása**, a **Szünet** vagy a **Dokkolás** gombot nyomja meg, miközben az RTK- vagy a
 kapcsolatvédelem saját szünetet tart, a védelem elengedi a fűnyírót — később sem folytatja a nyírást, amikor a jel visszatér. Az
 eseménynapló ezt rögzíti („A védelem automatikus folytatása elvetve”).
+
+**Az Ön folytatása is győz** *(v2.14.11)*: ha folytatja a nyírást — a hivatalos alkalmazásból, egy másik Toolkitból vagy ebből —, miközben
+az RTK- vagy a kapcsolatvédelem szünetet tart vagy szüneteltetne, az a védelem **félreáll**, ahelyett hogy újra szüneteltetné. Akkor
+figyel újra, ha a jele néhány másodpercig jó volt, vagy a fűnyíró visszaért a töltőállomásra. Az eseménynaplóban „A védelem
+félreáll” és „A védelem újra figyel” olvasható.
+
+**Amit a képernyőn lát** *(v2.14.11)*: a védelem által küldött és a fűnyíró által végrehajtott szünet soha nem jelenik meg „Egy parancsot nem
+sikerült elküldeni” üzenetként, akkor sem, ha a felhő lassan erősíti meg (például ha a hivatalos alkalmazás ugyanazzal a fiókkal nyitva van)
+— a válasz a fűnyíró saját Szüneteltetve állapota. Az ismétlődő riasztás egyszer jelenik meg, számlálóval (×3). A védelem beállításainak
+minden módosítása bekerül az eseménynaplóba a régi és az új értékkel.
 
 ## 📡 RTK kapcsolatvédelem
 

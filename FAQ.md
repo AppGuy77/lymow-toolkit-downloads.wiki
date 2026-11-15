@@ -115,8 +115,9 @@ confirmed LoRa dead spot where the mower tracks fine on its camera. Where zones 
 strictest setting wins. See **[RTK and Link Heat Maps](RTK-and-Link-Heat-Maps)**.
 
 **My dock is inside a garage and the mower won't leave. What do I set?**
-Turn up **Skip near the dock** — available for both the precision guard and the link guard, up to
-15 m. Inside that radius the guards stay quiet, which is correct: Lymow's own docking and
+Since v2.14.11 the precision guard already leaves it alone on the docking channel and on the drive out from the dock
+until the first good fix. If it still stops, turn up **Skip near the dock** — available for both the precision guard
+and the link guard, up to 15 m. Inside that radius the guards stay quiet, which is correct: Lymow's own docking and
 departure use the camera, not the satellite fix.
 
 **I opened a settings window just to look and now my settings changed.**

@@ -115,9 +115,10 @@ varmistetussa LoRa-katvealueessa, jossa leikkuri seuraa reittiään hyvin kamera
 tiukin asetus voittaa. Katso **[RTK- ja yhteyskartat](RTK-and-Link-Heat-Maps-fi)**.
 
 **Latausasemani on autotallissa eikä leikkuri lähde liikkeelle. Mitä asetan?**
-Nosta asetusta **Ohita latausaseman lähellä** — se on sekä tarkkuusvartijalle että yhteysvartijalle, enintään
-15 m. Sen säteen sisällä vartijat pysyvät hiljaa, ja se on oikein: Lymown oma telakoituminen ja lähtö käyttävät
-kameraa, eivät satelliittikiinnitystä.
+Versiosta v2.14.11 alkaen tarkkuusvahti jättää sen jo rauhaan latausaseman käytävällä ja latausasemalta lähtiessä
+ensimmäiseen hyvään paikannukseen asti. Jos se silti pysähtyy, nosta asetusta **Ohita latausaseman lähellä** — se on sekä tarkkuusvahdille
+että yhteysvahdille, enintään 15 m. Sen säteen sisällä vahdit pysyvät hiljaa, ja se on oikein: Lymown oma telakoituminen ja
+lähtö käyttävät kameraa, eivät satelliittipaikannusta.
 
 **Avasin asetusikkunan vain katsoakseni, ja nyt asetukseni muuttuivat.**
 Käytä **Peruuta**-painiketta Valmis-painikkeen sijaan — jokaisessa asetusikkunassa on sellainen, ja se palauttaa kaiken täsmälleen

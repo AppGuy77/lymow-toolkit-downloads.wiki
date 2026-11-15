@@ -114,10 +114,11 @@ mais apertados junto a uma estrada; à proteção da ligação pode dizer-se que
 ponto morto de LoRa confirmado onde o robô se orienta bem pela câmara. Onde as zonas se sobrepõem, ganha a
 definição mais restritiva. Consulte **[Mapas de calor de RTK e da ligação](RTK-and-Link-Heat-Maps-pt)**.
 
-**A minha estação está dentro de uma garagem e o robô não sai. O que configuro?**
-Aumente **Ignorar perto da estação** — disponível para a proteção de precisão e para a proteção de ligação, até
-15 m. Dentro desse raio as proteções ficam caladas, e está correto: o acoplamento e a saída próprios da Lymow usam a
-câmara, não o fix por satélite.
+**A minha estação está dentro de uma garagem e o robô não sai. O que devo definir?**
+Desde a v2.14.11 a proteção de precisão já o deixa em paz no corredor de acoplamento e na saída da estação
+até à primeira posição boa. Se ainda parar, aumente **Ignorar perto da estação** — disponível tanto para a proteção de precisão
+como para a proteção da ligação, até 15 m. Dentro desse raio as proteções ficam em silêncio, e isso está correto: o acoplamento e
+a saída do próprio Lymow usam a câmara, não a posição por satélite.
 
 **Abri uma janela de definições só para ver e agora as minhas definições mudaram.**
 Use **Cancelar** em vez de Concluído — todas as janelas de definições têm um, e repõe tudo exatamente

@@ -229,7 +229,14 @@ I rækkefølge efter sandsynlighed:
 
 **Den går på pause, i det øjeblik en klipning starter, selv med „Spring over nær ladestationen“ sat.** Rettet i v1.41. To separate fejl: indstillingen blev aldrig anvendt ved ladestationen, og præcisionsvagtens værdi blev aldrig gemt, så den blev nulstillet til 0 ved hver gentilslutning og genstart. Opdater, og tjek derefter, at værdien stadig er der efter en genstart.
 
-**Den vil ikke forlade ladestationen.** Står ladestationen i en garage, en lade eller helt op ad huset, er både fixet og radioforbindelsen dårlige lige dér. Skru op for **Spring over nær ladestationen** — begge vagter har en, op til 15 m.
+**Den vil ikke forlade ladestationen.** Står ladestationen i en garage, en lade eller helt op ad huset, er både
+fixet og radioforbindelsen dårlige lige dér. Siden v2.14.11 springer præcisionsvagten selv kanalen til ladestationen og
+kørslen ud over indtil det første gode fix; til alt ud over det, eller til forbindelsesvagten, skal du skrue op for
+**Spring over nær ladestationen** — begge vagter har en, op til 15 m.
+
+**Jeg genoptager den, og den går straks på pause igen.** Før v2.14.11 satte RTK-vagten en plæneklipper, du lige havde genoptaget,
+på pause, mens fixet stadig var dårligt — også fra den officielle app. Siden v2.14.11 får en genoptagelse vagten til at holde inde, indtil
+signalet har været godt igen; opdater.
 
 **Den gik på pause få sekunder efter at have forladt ladestationen med „Kun GPS“ på skærmen, og den officielle app sagde Fast.** Før v2.2.2 bedømte præcisionsovervågningen kun plæneklipperens positioneringsflag, og det flag viser Kun GPS i 5 til 30 sekunder efter hver afgang, mens RTK-modtageren bliver på Fast med centimeterpræcision. Fra v2.2.2 kommer dommen fra begge målinger, så opdater. Sker det stadig, så åbn RTK-loggene: en række med **Fix-kv.** 1 og **RTK** 2 er det dyk, som modtageren stod inde for; en række med **Fix** 0 eller 1 og **RTK** 0 er et reelt tab af fix på det sted.
 

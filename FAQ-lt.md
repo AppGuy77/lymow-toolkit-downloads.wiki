@@ -115,9 +115,10 @@ patvirtintoje LoRa „aklojoje zonoje“, kur vejapjovė puikiai orientuojasi pa
 laimi griežčiausias nustatymas. Žr. **[RTK ir ryšio žemėlapiai](RTK-and-Link-Heat-Maps-lt)**.
 
 **Mano stotelė yra garaže ir vejapjovė neišvažiuoja. Ką nustatyti?**
-Padidinkite **Praleisti prie stotelės** — yra ir tikslumo apsaugai, ir ryšio apsaugai, iki
-15 m. Tame spindulyje apsaugos tyli, ir tai teisinga: pačios Lymow jungimasis prie stotelės ir išvažiavimas naudoja
-kamerą, ne palydovinę fiksaciją.
+Nuo v2.14.11 tikslumo apsauga jau pati palieka ją ramybėje stotelės koridoriuje ir išvažiuojant iš stotelės,
+kol gaunama pirmoji gera fiksacija. Jei ji vis tiek sustoja, padidinkite **Praleisti prie stotelės** — yra ir tikslumo apsaugai,
+ir ryšio apsaugai, iki 15 m. Tame spindulyje apsaugos tyli, ir tai teisinga: pačios Lymow jungimasis prie stotelės ir
+išvažiavimas naudoja kamerą, ne palydovinę fiksaciją.
 
 **Atidariau nustatymų langą tik pažiūrėti, o dabar mano nustatymai pasikeitė.**
 Vietoj „Atlikta“ naudokite **Atšaukti** — jis yra kiekviename nustatymų lange ir grąžina viską tiksliai

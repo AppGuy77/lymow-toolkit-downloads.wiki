@@ -115,8 +115,9 @@ bekreftet LoRa-dødsone der klipperen følger sporet fint med kameraet. Der sone
 strengeste innstillingen. Se **[RTK- og forbindelsesvarmekart](RTK-and-Link-Heat-Maps-nb)**.
 
 **Ladestasjonen min står i en garasje, og klipperen vil ikke kjøre ut. Hva stiller jeg inn?**
-Skru opp **Hopp over nær ladestasjonen** — det finnes for både presisjonsvakten og forbindelsesvakten, opptil
-15 m. Innenfor den radiusen holder vaktene seg i ro, og det er riktig: Lymows egen dokking og
+Siden v2.14.11 lar presisjonsvakten den allerede være i fred på ladestasjonskanalen og på utkjøringen fra ladestasjonen
+fram til første gode fix. Stopper den likevel, skrur du opp **Hopp over nær ladestasjonen** — det finnes for både presisjonsvakten
+og forbindelsesvakten, opptil 15 m. Innenfor den radiusen holder vaktene seg i ro, og det er riktig: Lymows egen dokking og
 utkjøring bruker kameraet, ikke satellittposisjonen.
 
 **Jeg åpnet et innstillingsvindu bare for å se, og nå er innstillingene mine endret.**

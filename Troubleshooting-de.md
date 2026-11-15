@@ -335,9 +335,14 @@ eingestellt ist.** Behoben in v1.41. Zwei getrennte Fehler: Die Einstellung wurd
 angewendet, und der Wert des Präzisionsschutzes wurde nie gespeichert, sodass er bei jedem Neuverbinden und
 Neustart auf 0 zurückfiel. Aktualisiere und prüfe dann, ob der Wert nach einem Neustart noch da ist.
 
-**Er verlässt die Ladestation nicht.** Steht die Ladestation in einer Garage, einer Scheune oder dicht am
-Haus, sind Fix und Funkverbindung genau dort beide schlecht. Erhöhe **Nahe der Ladestation überspringen** —
-beide Schutzfunktionen haben die Einstellung, bis zu 15 m.
+**Er fährt nicht von der Ladestation los.** Steht die Ladestation in einer Garage, einer Scheune oder dicht am Haus, sind
+der Fix und die Funkverbindung genau dort beide schlecht. Seit v2.14.11 überspringt der Präzisionsschutz den Andockweg und
+die Ausfahrt bis zum ersten guten Fix von selbst; für alles darüber hinaus oder für den Verbindungsschutz drehe **Nahe
+der Ladestation überspringen** hoch — beide Schutzfunktionen haben diese Einstellung, bis 15 m.
+
+**Ich setze ihn fort, und er pausiert sofort wieder.** Vor v2.14.11 hat der RTK-Schutz einen Mäher, den du gerade fortgesetzt hattest, erneut pausiert, solange
+der Fix noch schlecht war — auch nach einem Fortsetzen aus der offiziellen App. Seit v2.14.11 setzt der Schutz nach einem Fortsetzen aus, bis das Signal
+wieder gut war; aktualisiere also.
 
 **Der Mäher hat Sekunden nach der Abfahrt von der Ladestation mit „Nur GPS“ auf dem Bildschirm pausiert, und die offizielle App sagte Fixed.** Vor v2.2.2 hat die Präzisionsüberwachung nur das Positionierungs-Flag des Mähers beurteilt, und dieses Flag zeigt nach jeder Abfahrt 5 bis 30 Sekunden lang Nur GPS, während der RTK-Empfänger mit Zentimetergenauigkeit auf Fixed bleibt. Seit v2.2.2 kommt das Urteil aus beiden Messwerten — also aktualisieren. Passiert es weiterhin, öffne die RTK-Logs: eine Zeile mit **Fix-Qual.** 1 und **RTK** 2 ist genau dieser Aussetzer, für den der Empfänger gebürgt hat; eine Zeile mit **Fix** 0 oder 1 und **RTK** 0 ist ein echter Fixverlust an dieser Stelle.
 

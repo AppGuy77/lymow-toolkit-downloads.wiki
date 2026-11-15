@@ -150,19 +150,20 @@ Händelseloggen antecknar ögonblicket då det börjar: **Klipparen stötte på 
 
 ## 🛰 RTK-precisionsvakt — Pausa vid RTK-bortfall
 
-Pausar klippningen när **positionskvaliteten försämras** — dålig sikt mot himlen, en fix som
-driver — och återupptar när den återhämtar sig, så att den inte klipper medan den är osäker på var
-den är.
+Pausar klippningen när **RTK är borta** — ingen fix, eller bara vanlig GPS — och återupptar när RTK kommer tillbaka, så att den inte klipper
+medan den är osäker på var den är.
 
 *(v2.14.9)* Dess reglage, **Pausa vid RTK-bortfall** (Karta → RTK-precision), är **samma reglage som Pausa vid RTK-bortfall i den
 officiella Lymow-appen**, lagrat på klipparen: slå på eller av det i den ena så visar den andra det. Med det på stannar klipparen också
 av sig själv om RTK förblir borta (den kör först på sin kamera i upp till 30 minuter), och Toolkit pausar klippningen
-så fort precisionen sjunker förbi gränserna nedan och återupptar den när RTK är bra igen. Raden under reglaget säger
-vad klipparen rapporterar.
+så fort RTK är borta och återupptar den när RTK är bra igen. Raden under reglaget säger vad klipparen rapporterar.
 
-Skyddet fungerar på egen hand: inget i Inställningar behöver vara på. Du väljer utlösarna:
+Vakten fungerar på egen hand: inget i Inställningar behöver vara påslaget för den. Du kan lägga till utlösare *(v2.14.11)*:
 
-- ett reglage **Pausa om precisionen är sämre än**
+- **Pausa även vid dålig precision** — av som standard — med sin gräns **Pausa om precisionen är sämre än**: pausa medan
+  klipparen fortfarande har RTK men dess precisionsuppskattning är sämre än gränsen (en klippare med RTK fast kan rapportera
+  ±0,40 m under träd). Den förblev påslagen för dig om du hade ändrat gränsen före v2.14.11. En gräns som sparats på en zon eller
+  passage gäller där i vilket fall som helst.
 - **Pausa även vid flytande fix** (klipparens Float-avläsning, ungefär 40 cm)
 - **Pausa även vid ingen fix** (ingen satellitfix alls, eller bara vanlig GPS med meterprecision). Bedöms från två avläsningar: klipparens positioneringsflagga och RTK-mottagarens egen status, som skyddet frågar om var några sekunder — en färsk Fast- eller Flytande-avläsning från mottagaren räknas som fix, eftersom flaggan ensam visar Endast GPS i 5 till 30 sekunder efter varje avfärd från laddstationen medan mottagaren stannar på Fast med centimeterprecision (v2.2.2)
 
@@ -171,16 +172,29 @@ brytare det kräver, och ett tryck på ett nedtonat alternativ namnger den bryta
 och skulle göra, varje paus bekräftas av klipparens eget Pausad-läge, och en paus som skyddet höll tillbaka (inom
 undantagsradien, under dockning) eller inte kunde bekräfta skrivs till händelseloggen.
 
-Tröskelvärden kan ställas in **per zon eller passage** — strikt bredvid en väg, löst på öppna
-fältet — med en **fristradie runt laddstationen** där kontrollen hoppas över (fixen är normalt dålig
-precis vid laddstationen, och utan fristen skulle klipparen aldrig kunna åka därifrån). Se
+Tröskelvärden kan ställas in **per zon eller passage** — strikt bredvid en väg, löst på öppna fältet. Se
 **[RTK- och länkvärmekartor](RTK-and-Link-Heat-Maps-sv)**.
+
+**Laddstationer i en bod eller ett garage** *(v2.14.11)*: fixen är normalt dålig precis vid laddstationen, så vakten pausar aldrig på
+kartans **laddningspassage**, och inte heller på vägen ut från laddstationen fram till klippningens första goda fix — ingen inställning
+behövs. **Hoppa över nära laddstationen** lägger till ett eget avstånd (upp till 15 m). En gräns som du har sparat på laddningspassagen
+gäller fortfarande där.
 
 Varje paus och återupptagning **loggas med platsen och precisionen** vid tillfället.
 
 **Du har alltid sista ordet** *(v2.8.1)*: när du trycker på **Avbryt**, **Pausa** eller **Docka** medan RTK- eller länkvakten
 håller i sin egen paus släpper vakten taget — den återupptar inte klipparen senare när signalen kommer tillbaka.
 Händelseloggen säger det (”Vaktens automatiska återupptagning slopad”).
+
+**Även din återupptagning vinner** *(v2.14.11)*: återuppta klipparen — från den officiella appen, ett annat Toolkit eller det här — medan
+RTK- eller länkvakten håller pausen eller skulle pausa, och den vakten **står tillbaka** i stället för att pausa den igen. Den bevakar
+igen när dess signal har varit bra i några sekunder, eller när klipparen är tillbaka i laddstationen. Händelseloggen säger
+”Vakten står tillbaka” och ”Vakten bevakar igen”.
+
+**Vad du ser på skärmen** *(v2.14.11)*: en paus som vakten skickade och klipparen tog emot visas aldrig som
+”Ett kommando kunde inte skickas”, även när molnet är långsamt med att bekräfta den (till exempel med den officiella appen öppen på samma konto)
+— klipparens eget tillstånd Pausad är svaret. En varning som upprepas visas en gång, med ett antal (×3). Varje ändring av en
+vakts inställningar finns i händelseloggen med sitt gamla och nya värde.
 
 ## 📡 RTK-länkvakt
 

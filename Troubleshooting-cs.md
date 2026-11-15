@@ -324,8 +324,13 @@ neuložila, takže se při každém opětovném připojení a restartu vynuloval
 po restartu stále platí.
 
 **Neopustí stanici.** Pokud stanice stojí v garáži, stodole nebo těsně u domu, fix i
-rádiové spojení jsou právě tam špatné. Zvyšte **Přeskočit u stanice** — obě pojistky ho mají,
-až do 15 m.
+rádiové spojení jsou právě tam špatné. Od v2.14.11 pojistka přesnosti sama přeskočí průchod ke stanici a
+výjezd až do prvního dobrého fixu; pro cokoli dalšího nebo pro pojistku spojení zvyšte **Přeskočit
+u stanice** — obě pojistky ho mají, až do 15 m.
+
+**Nechám ji pokračovat a hned se znovu pozastaví.** Před v2.14.11 pojistka RTK pozastavila sekačku, kterou jste právě nechali pokračovat,
+zatímco byl fix stále špatný — i z oficiální aplikace. Od v2.14.11 pokračování pojistku vyřadí, dokud signál
+nebude znovu dobrý; aktualizujte.
 
 **Pár sekund po odjezdu z nabíjecí stanice se pozastavila s „Jen GPS“ na obrazovce a oficiální aplikace hlásila Fixed.** Před v2.2.2 hlídač přesnosti posuzoval jen příznak polohování sekačky a ten příznak ukazuje Jen GPS 5 až 30 sekund po každém odjezdu, zatímco RTK přijímač zůstává na Fixed s centimetrovou přesností. Od v2.2.2 verdikt vychází z obou údajů, takže aktualizujte. Pokud se to děje dál, otevřete RTK logy: řádek s **Kval. fixu** 1 a **RTK** 2 je právě ten výpadek, za který se přijímač zaručil; řádek s **Fix** 0 nebo 1 a **RTK** 0 je skutečná ztráta fixu na tom místě.
 

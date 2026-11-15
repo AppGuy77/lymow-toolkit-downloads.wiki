@@ -164,18 +164,20 @@ det flere ganger om dagen på ett sted, har det stedet en hindring eller en kant
 
 ## 🛰 RTK-presisjonsvakt — Pause ved RTK-tap
 
-Pauser klippet når **posisjonskvaliteten blir dårligere** — dårlig fri sikt mot himmelen, en fix som driver — og gjenopptar
-når den kommer seg, så den ikke klipper mens den er usikker på hvor den er.
+Pauser klippet når **RTK går tapt** — ingen fix, eller bare vanlig GPS — og gjenopptar når den kommer tilbake, så den ikke
+klipper mens den er usikker på hvor den er.
 
 *(v2.14.9)* Bryteren, **Pause ved RTK-tap** (Kart → RTK-presisjon), er **den samme bryteren som Pause ved RTK-tap i den
 offisielle Lymow-appen**, og den holdes av klipperen: slår du den på eller av i den ene, viser den andre det. Med den på stopper klipperen også
 av seg selv hvis RTK forblir tapt (den kjører først på kameraet sitt i opptil 30 minutter), og Toolkit pauser klippet
-så snart presisjonen faller forbi grensene nedenfor, og gjenopptar det når RTK er god igjen. Linjen under bryteren viser
-hva klipperen melder.
+så snart RTK går tapt, og gjenopptar det når RTK er god igjen. Linjen under bryteren viser hva klipperen melder.
 
-Vakten virker på egen hånd: ingenting i Innstillinger trenger å være på for den. Du velger utløserne:
+Vakten virker på egen hånd: ingenting i Innstillinger trenger å være på for den. Du kan legge til utløsere *(v2.14.11)*:
 
-- en glidebryter **Pause hvis presisjonen er dårligere enn**
+- **Pause også ved dårlig presisjon** — av som standard — med grensen **Pause hvis presisjonen er dårligere enn**: pause mens
+  klipperen fortsatt har RTK, men presisjonsestimatet er dårligere enn grensen (en klipper med RTK fast kan melde
+  ±0,40 m under trær). Den forble på for deg hvis du hadde endret grensen før v2.14.11. En grense lagret på en sone eller
+  kanal gjelder der uansett.
 - **Pause også ved Float-fix** (klipperens Float-avlesning, omtrent 40 cm)
 - **Pause også ved Ingen fix** (ingen satellittfix i det hele tatt, eller bare vanlig GPS med meters nøyaktighet). Vurderes ut fra
   to avlesninger: klipperens posisjoneringsflagg og RTK-mottakerens egen status, som vakten spør etter
@@ -188,16 +190,29 @@ bryteren det trenger, og et trykk på et grået valg nevner den bryteren. Vindue
 vakten ser og ville gjort, hver pause bekreftes av klipperens egen Pauset-tilstand, og en pause som
 vakten holdt tilbake (innenfor unntaket ved ladestasjonen, under hjemkjøring) eller ikke kunne bekrefte, skrives i hendelsesloggen.
 
-Tersklene kan settes **per sone eller kanal** — strengt ved en vei, løst ute på det åpne jordet —
-med en **unntaksradius rundt ladestasjonen** der kontrollen hoppes over (fixen er normalt dårlig
-rett ved ladestasjonen, og uten unntaket kunne klipperen aldri kjøre ut). Se
+Tersklene kan settes **per sone eller kanal** — strengt ved en vei, løst ute på det åpne jordet. Se
 **[RTK- og forbindelsesvarmekart](RTK-and-Link-Heat-Maps-nb)**.
+
+**Ladestasjon i et skur eller en garasje** *(v2.14.11)*: fixen er normalt dårlig rett ved ladestasjonen, så vakten tar aldri pause på
+kartets **ladestasjonskanal**, og heller ikke på utkjøringen fra ladestasjonen før klippets første gode fix — ingen innstilling
+trengs. **Hopp over nær ladestasjonen** legger til en avstand du velger selv (opptil 15 m). En grense du har lagret på ladestasjonskanalen,
+gjelder fortsatt der.
 
 Hver pause og hvert gjenopptak **loggføres med posisjonen og presisjonen** på det tidspunktet.
 
 **Du vinner alltid** *(v2.8.1)*: når du trykker **Avbryt**, **Pause** eller **Til ladestasjon** mens RTK- eller forbindelsesvakten
 holder sin egen pause, slipper vakten taket — den gjenopptar ikke klipperen senere når signalet kommer tilbake.
 Hendelsesloggen sier det («Vaktens automatiske gjenopptak er frafalt»).
+
+**Ditt gjenopptak vinner også** *(v2.14.11)*: gjenoppta klipperen — fra den offisielle appen, en annen Toolkit eller denne — mens
+RTK- eller forbindelsesvakten holder den eller ville tatt pause, så **trer vakten tilbake** i stedet for å pause den igjen. Den overvåker
+igjen når signalet har vært bra i noen sekunder, eller klipperen er tilbake i ladestasjonen. Hendelsesloggen sier «Vakten
+trer tilbake» og «Vakten overvåker igjen».
+
+**Hva du ser på skjermen** *(v2.14.11)*: en pause som vakten sendte og klipperen tok imot, vises aldri som «En kommando kunne
+ikke sendes», selv når skyen er treg med å bekrefte den (for eksempel med den offisielle appen åpen på samme konto)
+— klipperens egen Pauset-tilstand er svaret. Et varsel som gjentas, vises én gang med et antall (×3). Hver endring i en
+vakts innstillinger står i hendelsesloggen med gammel og ny verdi.
 
 ## 📡 RTK-forbindelsesvakt
 

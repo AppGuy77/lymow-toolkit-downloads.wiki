@@ -151,18 +151,20 @@ Sündmuste logi salvestab hetke, mil see algab: **Niiduk tabas takistust — tal
 
 ## 🛰 RTK täpsuse kaitse — Paus RTK kadumisel
 
-Paneb niitmise pausile, kui **positsiooni kvaliteet halveneb** — kehv taevavaade, triiviv
-fikseering — ja jätkab, kui see taastub, nii et see ei lõika ajal, mil pole kindel, kus ta on.
+Paneb niitmise pausile, kui **RTK kaob** — fikseeringut pole või on ainult tavaline GPS — ja jätkab, kui see taastub, nii et see ei lõika
+ajal, mil pole kindel, kus ta on.
 
 *(v2.14.9)* Selle lüliti **Paus RTK kadumisel** (Kaart → RTK täpsus) on **sama lüliti mis „Paus RTK kadumisel“
-ametlikus Lymow rakenduses**, mida hoiab niiduk: lülita see sisse või välja kummas tahes ja teine näitab sama. Kui see on sees, peatub
-niiduk ka ise, kui RTK jääb kadunuks (kõigepealt sõidab ta kuni 30 minutit oma kaameraga), ja Toolkit peatab niitmise
-kohe, kui täpsus langeb üle allolevate piiride, ning jätkab seda, kui RTK on taas hea. Lüliti all olev rida ütleb,
-mida niiduk teatab.
+ametlikus Lymow rakenduses**, mida hoiab niiduk: lülita see sisse või välja kummas tahes ja teine näitab sama. Kui see on sees, peatub niiduk
+ka ise, kui RTK jääb kadunuks (kõigepealt sõidab ta kuni 30 minutit oma kaameraga), ja Toolkit peatab niitmise
+kohe, kui RTK kaob, ning jätkab seda, kui RTK on taas hea. Lüliti all olev rida ütleb, mida niiduk teatab.
 
-Kaitse töötab iseseisvalt: Seadetes ei pea midagi sees olema. Päästikud valid sina:
+Kaitse töötab iseseisvalt: Seadetes ei pea selleks midagi sees olema. Saad lisada päästikuid *(v2.14.11)*:
 
-- liugur **Peata, kui täpsus on halvem kui**
+- **Peata ka kehva täpsuse korral** — vaikimisi väljas — koos piiriga **Peata, kui täpsus on halvem kui**: paus, kui
+  niidukil on veel RTK, kuid selle täpsuse hinnang on piirist halvem (RTK fikseeritud niiduk võib puude all teatada
+  ±0,40 m). See jäi sul sisse, kui olid piiri muutnud enne v2.14.11. Tsoonile või koridorile salvestatud piir
+  kehtib seal igal juhul.
 - **Peata ka ujuva fikseeringu korral** (niiduki Float-näit, umbes 40 cm)
 - **Peata ka fikseeringu puudumisel** (satelliitfikseeringut pole üldse või on ainult tavaline meetritäpsusega GPS). Hinnatakse kahe näidu põhjal: niiduki positsioneerimislipp ja RTK-vastuvõtja enda olek, mida valvur küsib iga paari sekundi tagant — vastuvõtja värske Fikseeritud- või Ujuv-näit loeb fikseeringuks, sest lipp üksi näitab pärast iga laadimisjaamast lahkumist 5–30 sekundit Ainult GPS-i, samal ajal kui vastuvõtja jääb sentimeetritäpsusega fikseerituks (v2.2.2)
 
@@ -171,16 +173,29 @@ vajab, ja halli valiku puudutamine nimetab selle lüliti. Aken näitab otse, mid
 kinnitatakse niiduki enda olekuga Peatatud ning paus, mille kaitse tagasi hoidis (vahelejäturaadiuse sees, dokkimise
 ajal) või mida ta ei saanud kinnitada, kirjutatakse sündmuste logisse.
 
-Läved saab seada **tsooni või koridori kaupa** — range tee ääres, lõtv lagedal väljal — koos
-**armuraadiusega ümber laadimisjaama**, kus kontroll jäetakse vahele (fikseering on tavaliselt kehv
-täpselt laadimisjaama juures, ja ilma armuraadiuseta ei saaks niiduk kunagi välja sõita). Vaata
+Läved saab seada **tsooni või koridori kaupa** — range tee ääres, lõtv lagedal väljal. Vaata
 **[RTK ja ühenduse soojuskaardid](RTK-and-Link-Heat-Maps-et)**.
+
+**Laadimisjaam kuuris või garaažis** *(v2.14.11)*: fikseering on tavaliselt kehv just laadimisjaama juures, seega ei pane kaitse kunagi pausile
+kaardi **laadimisjaama koridoris** ega laadimisjaamast väljasõidul kuni niitmise esimese hea fikseeringuni — seadistust pole
+vaja. **Jäta laadimisjaama lähedal vahele** lisab sinu enda valitud kauguse (kuni 15 m). Laadimisjaama koridorile salvestatud piir
+kehtib seal endiselt.
 
 Iga paus ja jätkamine **logitakse koos toonase asukoha ja täpsusega**.
 
 **Sinu otsus võidab alati** *(v2.8.1)*: kui vajutad **Tühista**, **Paus** või **Laadimisjaama** ajal, mil RTK- või
 ühenduse kaitse hoiab niidukit oma pausil, laseb kaitse lahti — see ei jätka hiljem niitmist, kui signaal tagasi tuleb.
 Sündmuste logi ütleb seda („Kaitse automaatsest jätkamisest loobuti“).
+
+**Ka sinu Jätka võidab** *(v2.14.11)*: jätka niiduki tööd — ametlikust rakendusest, teisest Toolkitist või sellest — ajal, mil
+RTK- või ühenduse kaitse hoiab seda pausil või paneks pausile, ja see kaitse **astub kõrvale**, selle asemel et seda uuesti pausile panna. See valvab
+jälle, kui selle signaal on mõne sekundi hea olnud või niiduk on tagasi laadimisjaamas. Sündmuste logi ütleb „Kaitse
+astub kõrvale“ ja „Kaitse valvab jälle“.
+
+**Mida ekraanil näed** *(v2.14.11)*: pausi, mille kaitse saatis ja niiduk vastu võttis, ei näidata kunagi kui „Käsku ei
+saanud saata“, isegi kui pilv kinnitab seda aeglaselt (näiteks kui ametlik rakendus on samal kontol lahti)
+— vastuseks on niiduki enda olek Pausil. Korduv hoiatus kuvatakse üks kord, koos arvuga (×3). Iga kaitse
+seadete muudatus on sündmuste logis koos vana ja uue väärtusega.
 
 ## 📡 RTK ühenduse kaitse
 

@@ -327,8 +327,13 @@ saglabāta, tāpēc tā atiestatījās uz 0 pie katras atkārtotas savienošanā
 pēc restarta.
 
 **Tas neizbrauc no stacijas.** Ja stacija atrodas garāžā, šķūnī vai cieši pie mājas,
-tieši tur gan pozīcija, gan radiosavienojums ir vāji. Palieliniet **Izlaist stacijas tuvumā** — abiem aizsargiem tāds
-ir, līdz 15 m.
+tieši tur gan pozīcija, gan radiosavienojums ir vāji. Kopš v2.14.11 precizitātes aizsargs pats izlaiž stacijas kanālu un
+izbraukšanu līdz pirmajai labajai pozīcijai; visam pārējam vai savienojuma aizsargam palieliniet **Izlaist stacijas
+tuvumā** — abiem aizsargiem tāds ir, līdz 15 m.
+
+**Es turpinu pļaušanu, un tas uzreiz atkal apstājas.** Pirms v2.14.11 RTK aizsargs apturēja pļāvēju, kuru tikko turpinājāt,
+kamēr pozīcija vēl bija slikta — arī turpinot no oficiālās lietotnes. Kopš v2.14.11 pēc turpināšanas aizsargs atkāpjas, līdz signāls
+atkal ir bijis labs; atjauniniet.
 
 **Dažas sekundes pēc izbraukšanas no bāzes tas apstājās ar „Tikai GPS“ uz ekrāna, un oficiālā lietotne rādīja Fiksēts.** Pirms v2.2.2 precizitātes uzraugs vērtēja tikai pļāvēja pozicionēšanas karodziņu, un šis karodziņš pēc katras izbraukšanas 5–30 sekundes rāda Tikai GPS, kamēr RTK uztvērējs paliek Fiksēts ar centimetru precizitāti. Kopš v2.2.2 spriedums nāk no abiem rādījumiem, tāpēc atjauniniet. Ja tas turpinās, atveriet RTK žurnālus: rinda ar **Poz. kval.** 1 un **RTK** 2 ir tieši šis iekritums, par ko uztvērējs galvoja; rinda ar **Pozīcija** 0 vai 1 un **RTK** 0 ir īsts fiksācijas zudums tajā vietā.
 

@@ -326,8 +326,13 @@ shranila, zato se je ob vsaki ponovni povezavi in ponovnem zagonu ponastavila na
 po ponovnem zagonu še vedno nastavljena.
 
 **Noče zapustiti postaje.** Če je postaja v garaži, skednju ali tesno ob hiši, sta
-fiks in radijska povezava prav tam slaba. Povečajte **Preskoči blizu postaje** — obe varovali ga
-imata, do 15 m.
+fiks in radijska povezava prav tam slaba. Od v2.14.11 varovalo natančnosti samo od sebe preskoči kanal do postaje in
+vožnjo od postaje do prvega dobrega fiksa; za vse, kar je dlje od tega, ali za varovalo povezave povečajte **Preskoči blizu
+postaje** — obe varovali ga imata, do 15 m.
+
+**Nadaljujem košnjo, pa se takoj spet ustavi.** Pred v2.14.11 je varovalo RTK znova ustavilo kosilnico, ki ste jo pravkar nadaljevali,
+medtem ko je bil fiks še slab — tudi iz uradne aplikacije. Od v2.14.11 ukaz Nadaljuj varovalo umakne, dokler signal
+spet ni dober; posodobite.
 
 **Ustavila se je nekaj sekund po odhodu s postaje, na zaslonu je pisalo »Samo GPS«, uradna aplikacija pa je kazala
 Fiksno.** Pred v2.2.2 je varovalo natančnosti presojalo samo zastavico položaja kosilnice, ta zastavica pa

@@ -115,9 +115,10 @@ košnje, na potrjeni mrtvi točki LoRa, kjer kosilnica s pomočjo kamere dobro s
 prekrivajo, zmaga najstrožja nastavitev. Glejte **[Toplotne karte RTK in povezave](RTK-and-Link-Heat-Maps-sl)**.
 
 **Moja polnilna postaja je v garaži in kosilnica noče oditi. Kaj naj nastavim?**
-Povečajte **Preskoči blizu postaje** — na voljo je za varovalo natančnosti in za varovalo povezave,
-do 15 m. Znotraj tega polmera varovala mirujejo, kar je pravilno: Lymow za lastno parkiranje na
-postaji in odhod z nje uporablja kamero, ne satelitske določitve položaja.
+Od v2.14.11 jo varovalo natančnosti že samo pusti pri miru na kanalu do postaje in med vožnjo od postaje
+do prvega dobrega fiksa. Če se še vedno ustavlja, povečajte **Preskoči blizu postaje** — na voljo je za varovalo natančnosti
+in za varovalo povezave, do 15 m. Znotraj tega polmera varovala mirujejo, kar je pravilno: Lymow za lastno parkiranje na postaji
+in odhod z nje uporablja kamero, ne satelitske določitve položaja.
 
 **Okno z nastavitvami sem odprl(a) samo za ogled, zdaj pa so se moje nastavitve spremenile.**
 Uporabite **Prekliči** namesto Končano — vsako okno z nastavitvami ga ima in vse vrne natanko

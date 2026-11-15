@@ -115,9 +115,10 @@ punto muerto de LoRa confirmado donde el robot se orienta bien con su cámara. D
 ajuste más estricto. Consulta **[Mapas de calor de RTK y del enlace](RTK-and-Link-Heat-Maps-es)**.
 
 **Mi estación está dentro de un garaje y el robot no sale. ¿Qué configuro?**
-Sube **Omitir cerca de la estación** — disponible para la protección de precisión y la protección de enlace, hasta
-15 m. Dentro de ese radio las protecciones se mantienen calladas, y es correcto: el acoplamiento y la salida propios de
-Lymow usan la cámara, no el fix por satélite.
+Desde la v2.14.11, la protección de precisión ya lo deja tranquilo en el pasillo de acoplamiento y en la salida de la estación
+hasta la primera buena posición. Si aun así se detiene, sube **Omitir cerca de la estación** — disponible para la protección de precisión
+y la protección de enlace, hasta 15 m. Dentro de ese radio las protecciones se mantienen calladas, y es correcto: el acoplamiento y la
+salida propios de Lymow usan la cámara, no el fix por satélite.
 
 **He abierto una ventana de ajustes solo para mirar y ahora mis ajustes han cambiado.**
 Usa **Cancelar** en lugar de Hecho — todas las ventanas de ajustes lo tienen, y deja todo exactamente

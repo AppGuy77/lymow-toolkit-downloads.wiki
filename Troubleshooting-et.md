@@ -325,8 +325,13 @@ lähtestus igal taasühendumisel ja taaskäivitusel nulliks. Uuenda ja kontrolli
 ikka alles.
 
 **Ta ei lahku laadimisjaamast.** Kui laadimisjaam asub garaažis, kuuris või tihedalt vastu maja, on nii
-fikseering kui ka raadioühendus just seal kehvad. Suurenda väärtust **Jäta laadimisjaama lähedal vahele** — see on mõlemal kaitsel
-olemas, kuni 15 m.
+fikseering kui ka raadioühendus just seal kehvad. Alates v2.14.11 jätab täpsuse kaitse laadimisjaama koridori ja
+väljasõidu kuni esimese hea fikseeringuni ise vahele; kõige muu jaoks või ühenduse kaitse jaoks suurenda **Jäta laadimisjaama
+lähedal vahele** — see on mõlemal kaitsel olemas, kuni 15 m.
+
+**Ma jätkan niitmist ja see läheb kohe uuesti pausile.** Enne v2.14.11 pani RTK kaitse äsja jätkatud niiduki uuesti pausile,
+kui fikseering oli veel kehv — ka ametlikust rakendusest jätkamisel. Alates v2.14.11 astub kaitse pärast jätkamist kõrvale, kuni signaal on
+vahepeal jälle hea olnud; uuenda.
 
 **See jäi mõni sekund pärast laadimisjaamast lahkumist pausile, ekraanil „Ainult GPS“, ja ametlik rakendus ütles Fikseeritud.** Enne versiooni v2.2.2 hindas täpsusvalvur ainult niiduki positsioneerimislippu ja see lipp näitab pärast iga lahkumist 5–30 sekundit Ainult GPS-i, samal ajal kui RTK-vastuvõtja jääb sentimeetritäpsusega fikseerituks. Alates v2.2.2 tuleb otsus mõlemast näidust, seega uuenda. Kui see kordub, ava RTK-logid: rida, kus **Fiks. kval.** on 1 ja **RTK** 2, on see auk, mille eest vastuvõtja vastutas; rida, kus **Fikseering** on 0 või 1 ja **RTK** 0, on tõeline fikseeringu kadu selles kohas.
 

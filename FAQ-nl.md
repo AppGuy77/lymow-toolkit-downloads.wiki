@@ -115,8 +115,9 @@ bevestigd LoRa-dood punt waar de maaier prima op zijn camera navigeert. Waar zon
 strengste instelling. Zie **[RTK- en verbindingskaarten](RTK-and-Link-Heat-Maps-nl)**.
 
 **Mijn laadstation staat in een garage en de maaier vertrekt niet. Wat stel ik in?**
-Zet **Bij het laadstation overslaan** hoger — beschikbaar voor de precisiebeveiliging en de verbindingsbeveiliging, tot
-15 m. Binnen die straal blijven de beveiligingen stil, en dat klopt: Lymows eigen aankoppelen en
+Sinds v2.14.11 laat de nauwkeurigheidsbewaking hem al met rust op de doorgang naar het laadstation en op de rit weg van het laadstation
+tot de eerste goede fix. Stopt hij toch nog, zet dan **Bij het laadstation overslaan** hoger — beschikbaar voor zowel de nauwkeurigheidsbewaking
+als de verbindingsbewaking, tot 15 m. Binnen die straal blijven de bewakingen stil, en dat klopt: Lymows eigen aankoppelen en
 vertrekken gebruiken de camera, niet de satellietfix.
 
 **Ik heb een instellingenvenster alleen even opengedaan om te kijken en nu zijn mijn instellingen veranderd.**

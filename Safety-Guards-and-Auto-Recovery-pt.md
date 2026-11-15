@@ -148,18 +148,20 @@ O registo de eventos anota o momento em que começa: **O robô encontrou resist�
 
 ## 🛰 Proteção de precisão RTK — Pausa por perda de RTK
 
-Pausa o corte quando a **qualidade da posição se degrada** — má vista do céu, posição a derivar — e retoma
-quando recupera, para que não esteja a cortar sem ter a certeza de onde está.
+Pausa o corte quando o **RTK é perdido** — sem posição, ou só GPS simples — e retoma quando recupera, para que não esteja a cortar
+sem ter a certeza de onde está.
 
 *(v2.14.9)* O seu interruptor, **Pausa por perda de RTK** (Mapa → Precisão RTK), é o **mesmo interruptor que a Pausa por perda de RTK na
 aplicação oficial Lymow**, guardado no robô: ligue-o ou desligue-o em qualquer um dos dois e o outro mostra o mesmo. Com ele ligado, o robô também
 para sozinho se o RTK continuar perdido (primeiro navega pela câmara durante até 30 minutos), e o Toolkit pausa o corte
-assim que a precisão cai além dos limites abaixo e retoma-o quando o RTK volta a estar bom. A linha por baixo do interruptor diz
-o que o robô reporta.
+assim que o RTK é perdido e retoma-o quando o RTK volta a estar bom. A linha por baixo do interruptor diz o que o robô reporta.
 
-A proteção funciona sozinha: nada nas Definições precisa de estar ligado. Você escolhe os gatilhos:
+A proteção funciona sozinha: nada nas Definições precisa de estar ligado. Pode acrescentar gatilhos *(v2.14.11)*:
 
-- um cursor **Pausar se a precisão for pior do que**
+- **Pausar também com precisão fraca** — desligado por predefinição — com o seu limite **Pausar se a precisão for pior do que**: pausa enquanto
+  o robô ainda tem RTK mas a sua estimativa de precisão é pior do que o limite (um robô com RTK fixo pode reportar
+  ±0,40 m debaixo de árvores). Continuou ligado para si se tinha alterado o limite antes da v2.14.11. Um limite guardado numa zona ou
+  corredor aplica-se aí de qualquer forma.
 - **Pausar também em RTK flutuante** (a leitura Float do robô, cerca de 40 cm)
 - **Pausar também sem posição** (nenhuma posição por satélite, ou só GPS simples com precisão de metros). Avaliada com duas leituras: o indicador de posicionamento do robô e o estado do próprio recetor RTK, que a proteção pede a cada poucos segundos — uma leitura recente Fixo ou Flutuante do recetor conta como posição, porque o indicador sozinho mostra Só GPS durante 5 a 30 segundos após cada saída da base enquanto o recetor continua Fixo com precisão centimétrica (v2.2.2)
 
@@ -169,16 +171,29 @@ a proteção vê e faria, cada pausa é confirmada pelo estado Em pausa do próp
 (dentro do raio de exclusão da estação, durante o acoplamento) ou não conseguiu confirmar é escrita no registo de
 eventos.
 
-Os limites podem ser definidos **por zona ou corredor** — rigorosos junto a uma estrada, folgados em campo aberto —
-com um **raio de tolerância à volta da estação** onde a verificação é ignorada (a posição costuma ser fraca
-mesmo junto à estação, e sem a tolerância o robô nunca conseguiria sair). Consulte
+Os limites podem ser definidos **por zona ou corredor** — rigorosos junto a uma estrada, folgados em campo aberto. Consulte
 **[Mapas de calor RTK e da ligação](RTK-and-Link-Heat-Maps-pt)**.
+
+**Estações num barracão ou garagem** *(v2.14.11)*: a posição costuma ser fraca mesmo junto à estação, por isso a proteção nunca pausa no
+**corredor de acoplamento** do mapa, nem na saída da estação até à primeira posição boa do corte — sem nenhuma definição
+necessária. **Ignorar perto da estação** acrescenta uma distância à sua escolha (até 15 m). Um limite que guardou no corredor de acoplamento
+continua a aplicar-se aí.
 
 Cada pausa e retoma é **registada com a localização e a precisão** do momento.
 
 **A última palavra é sempre sua** *(v2.8.1)*: quando prime **Cancelar**, **Pausa** ou **Estação** enquanto a proteção RTK ou a
 proteção da ligação mantém uma pausa sua, a proteção larga-a — não voltará a pôr o robô a trabalhar mais tarde quando o sinal
 regressar. O registo de eventos indica-o («Retoma automática da proteção abandonada»).
+
+**O seu Retomar também vence** *(v2.14.11)*: retome o robô — a partir da aplicação oficial, de outro Toolkit ou deste — enquanto
+a proteção RTK ou a da ligação mantém uma pausa ou a faria, e essa proteção **suspende-se** em vez de o voltar a pausar. Volta a
+vigiar assim que o seu sinal estiver bom durante alguns segundos, ou o robô estiver de novo na estação. O registo de eventos indica «Proteção
+suspensa» e «Proteção novamente ativa».
+
+**O que vê no ecrã** *(v2.14.11)*: uma pausa que a proteção enviou e o robô aceitou nunca é mostrada como «Não foi possível enviar
+um comando», mesmo quando a cloud demora a confirmá-la (por exemplo com a aplicação oficial aberta na mesma conta)
+— a resposta é o próprio estado Em pausa do robô. Um alerta que se repete aparece uma vez, com uma contagem (×3). Cada alteração às
+definições de uma proteção fica no registo de eventos com o valor antigo e o novo.
 
 ## 📡 Proteção da ligação RTK
 

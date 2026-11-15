@@ -116,9 +116,10 @@ zone morte LoRa confirmée où la tondeuse se repère bien grâce à sa caméra.
 réglage le plus strict l'emporte. Voir **[Cartes de chaleur RTK et de liaison](RTK-and-Link-Heat-Maps-fr)**.
 
 **Ma station est dans un garage et la tondeuse ne part pas. Que régler ?**
-Augmentez **Ignorer près de la station** — disponible pour la protection de précision et la protection de liaison,
-jusqu’à 15 m. Dans ce rayon les protections restent silencieuses, et c’est correct : l’accostage et le départ propres à
-Lymow utilisent la caméra, pas le fix satellite.
+Depuis la v2.14.11, la protection de précision la laisse déjà tranquille sur le passage d'accostage et pendant la sortie de la station
+jusqu'à la première bonne position. Si elle s'arrête encore, augmentez **Ignorer près de la station** — disponible pour la protection de précision
+et la protection de liaison, jusqu'à 15 m. Dans ce rayon les protections restent silencieuses, et c'est correct : l'accostage et le
+départ propres à Lymow utilisent la caméra, pas le fix satellite.
 
 **J'ai ouvert une fenêtre de réglages juste pour regarder et mes réglages ont changé.**
 Utilisez **Annuler** au lieu de Terminé — chaque fenêtre de réglages en a un, et il remet tout exactement

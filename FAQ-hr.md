@@ -115,8 +115,9 @@ potvrđenoj LoRa mrtvoj zoni u kojoj kosilica dobro prati put pomoću kamere. Gd
 pobjeđuje najstroža postavka. Pogledajte **[RTK i toplinske karte veze](RTK-and-Link-Heat-Maps-hr)**.
 
 **Moja je stanica u garaži i kosilica ne želi izaći. Što da postavim?**
-Povećajte **Preskoči blizu stanice** — dostupno i za zaštitu preciznosti i za zaštitu veze, do
-15 m. Unutar tog polumjera zaštite miruju, što je ispravno: Lymowovo vlastito pristajanje i
+Od v2.14.11 zaštita preciznosti već je sama ostavlja na miru na kanalu do stanice i pri izlasku sa stanice
+sve do prvog dobrog fiksa. Ako se i dalje zaustavlja, povećajte **Preskoči blizu stanice** — dostupno i za zaštitu preciznosti
+i za zaštitu veze, do 15 m. Unutar tog polumjera zaštite miruju, što je ispravno: Lymowovo vlastito pristajanje i
 odlazak koriste kameru, a ne satelitski fiks.
 
 **Otvorio sam prozor postavki samo da pogledam, a sad su mi se postavke promijenile.**

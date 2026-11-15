@@ -232,9 +232,16 @@ I sannolikhetsordning:
 
 **Den pausar i samma ögonblick som en klippning startar, även med ”Hoppa över nära laddstationen” inställt.** Åtgärdat i v1.41. Två separata fel: inställningen tillämpades aldrig vid laddstationen, och precisionsvaktens värde sparades aldrig så det återställdes till 0 vid varje återanslutning och omstart. Uppdatera, och kontrollera sedan att värdet fortfarande finns kvar efter en omstart.
 
-**Den vägrar lämna laddstationen.** Om laddstationen står i ett garage, en lada eller tätt intill huset är både fixen och radiolänken dåliga precis där. Höj **Hoppa över nära laddstationen** — båda vakterna har en, upp till 15 m.
+**Den vägrar lämna laddstationen.** Om laddstationen står i ett garage, en lada eller tätt intill huset är
+både fixen och radiolänken dåliga precis där. Sedan v2.14.11 hoppar precisionsvakten själv över laddningspassagen och
+utkörningen fram till den första goda fixen; för allt utöver det, eller för länkvakten, höj
+**Hoppa över nära laddstationen** — båda vakterna har en, upp till 15 m.
 
-**Den pausade några sekunder efter att ha lämnat laddstationen med ”Endast GPS” på skärmen, och den officiella appen sa Fast.** Före v2.2.2 bedömde precisionsskyddet bara klipparens positioneringsflagga, och den flaggan visar Endast GPS i 5 till 30 sekunder efter varje avfärd medan RTK-mottagaren stannar på Fast med centimeterprecision. Från v2.2.2 kommer utslaget från båda avläsningarna, så uppdatera. Händer det fortfarande, öppna RTK-loggarna: en rad med **Fixkval.** 1 och **RTK** 2 är den svackan, som mottagaren gick i god för; en rad med **Fix** 0 eller 1 och **RTK** 0 är en verklig förlust av fixen på den platsen.
+**Jag återupptar den och den pausar direkt igen.** Före v2.14.11 pausade RTK-vakten en klippare som du just hade återupptagit medan
+fixen fortfarande var dålig — även från den officiella appen. Sedan v2.14.11 får en återupptagning vakten att stå tillbaka tills signalen
+har varit bra igen; uppdatera.
+
+**Den pausade några sekunder efter att ha lämnat laddstationen med ”Endast GPS” på skärmen, och den officiella appen sa Fast.** Före v2.2.2 bedömde precisionsvakten bara klipparens positioneringsflagga, och den flaggan visar Endast GPS i 5 till 30 sekunder efter varje avfärd medan RTK-mottagaren stannar på Fast med centimeterprecision. Från v2.2.2 kommer utslaget från båda avläsningarna, så uppdatera. Händer det fortfarande, öppna RTK-loggarna: en rad med **Fixkval.** 1 och **RTK** 2 är den svackan, som mottagaren gick i god för; en rad med **Fix** 0 eller 1 och **RTK** 0 är en verklig förlust av fixen på den platsen.
 
 **Jag satte en lös gräns och den pausar ändå.** På versioner före v1.39 fick en mycket dålig avläsning Toolkit att väga in större delen av tomten på en gång och tillämpa den strängaste gräns den hittade någonstans, så en lös gräns satt för just det stället kunde aldrig få effekt. Uppdatera. Kontrollera också att inget som *överlappar* det stället har en strängare inställning — strängast vinner alltid.
 

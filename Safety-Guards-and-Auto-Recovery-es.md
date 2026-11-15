@@ -152,18 +152,20 @@ El registro de eventos anota el momento en que empieza: **El robot encontró res
 
 ## 🛰 Protección de precisión RTK — Pausa al perder RTK
 
-Pausa el corte cuando la **calidad de la posición se degrada** —mala visión del cielo, posición a la deriva— y reanuda
-cuando se recupera, para que no esté cortando mientras no está seguro de dónde está.
+Pausa el corte cuando **se pierde el RTK** —sin posición, o solo GPS simple— y lo reanuda cuando se recupera, para que no esté cortando
+mientras no está seguro de dónde está.
 
 *(v2.14.9)* Su interruptor, **Pausa al perder RTK** (Mapa → Precisión RTK), es el **mismo interruptor que Pausa al perder RTK en la
 aplicación oficial de Lymow**, guardado en el robot: actívalo o desactívalo en cualquiera de los dos y el otro lo muestra. Con él activado, el robot también
 se detiene por sí mismo si el RTK sigue perdido (primero avanza con su cámara durante hasta 30 minutos), y el Toolkit pausa el corte
-en cuanto la precisión cae más allá de los límites de abajo y lo reanuda cuando el RTK vuelve a ser bueno. La línea bajo el interruptor dice
-lo que informa el robot.
+en cuanto se pierde el RTK y lo reanuda cuando el RTK vuelve a ser bueno. La línea bajo el interruptor dice lo que informa el robot.
 
-La protección funciona por sí sola: no hace falta que nada esté activado en Ajustes. Tú eliges los disparadores:
+La protección funciona por sí sola: no hace falta que nada esté activado en Ajustes. Puedes añadir disparadores *(v2.14.11)*:
 
-- un deslizador **Pausar si la precisión es peor que**
+- **Pausar también con precisión baja** — desactivado por defecto — con su límite **Pausar si la precisión es peor que**: pausa mientras
+  el robot aún tiene RTK pero su estimación de precisión es peor que el límite (un robot con RTK fijo puede indicar
+  ±0,40 m bajo los árboles). Se te quedó activado si habías cambiado el límite antes de la v2.14.11. Un límite guardado en una zona o
+  pasillo se aplica allí en cualquier caso.
 - **Pausar también con posición flotante** (la lectura Float del robot, unos 40 cm)
 - **Pausar también sin posición** (ninguna posición por satélite, o solo GPS simple con precisión de metros). Se juzga con dos lecturas: el indicador de posicionamiento del robot y el estado del propio receptor RTK, que la protección consulta cada pocos segundos; una lectura reciente Fijo o Flotante del receptor cuenta como posición, porque el indicador solo muestra Solo GPS durante 5 a 30 segundos tras cada salida de la estación mientras el receptor sigue en Fijo con precisión centimétrica (v2.2.2)
 
@@ -173,16 +175,29 @@ en directo lo que la protección ve y haría, cada pausa se confirma con el esta
 que la protección retuvo (dentro del radio de exclusión de la estación, durante el acoplamiento) o no pudo confirmar se
 escribe en el registro de eventos.
 
-Los umbrales se pueden fijar **por zona o pasillo** —estricto junto a una carretera, laxo en campo abierto—
-con un **radio de gracia alrededor de la estación** donde se omite la comprobación (la posición suele ser mala
-justo en la estación, y sin la gracia el robot nunca podría salir). Consulta
+Los umbrales se pueden fijar **por zona o pasillo** —estricto junto a una carretera, laxo en campo abierto—. Consulta
 **[Mapas de calor de RTK y del enlace](RTK-and-Link-Heat-Maps-es)**.
+
+**Estaciones en un cobertizo o garaje** *(v2.14.11)*: la posición suele ser mala justo en la estación, así que la protección nunca pausa en
+el **pasillo de acoplamiento** del mapa, ni en la salida de la estación hasta la primera buena posición del corte — sin necesidad de ningún
+ajuste. **Omitir cerca de la estación** añade una distancia propia (hasta 15 m). Un límite que hayas guardado en el pasillo de acoplamiento
+se sigue aplicando allí.
 
 Cada pausa y reanudación se **registra con la ubicación y la precisión** del momento.
 
 **Tú siempre tienes la última palabra** *(v2.8.1)*: si pulsas **Cancelar**, **Pausar** o **Estación** mientras la protección de RTK o de enlace
 mantiene su propia pausa, la protección la suelta: no reanudará el robot más tarde cuando vuelva la señal. El
 registro de eventos lo indica («Reanudación automática de la protección descartada»).
+
+**Tu Reanudar también gana** *(v2.14.11)*: reanuda el robot — desde la app oficial, otro Toolkit o este — mientras
+la protección de RTK o de enlace lo retiene o lo pausaría, y esa protección **queda en reposo** en lugar de volver a pausarlo. Vuelve a vigilar
+en cuanto su señal lleva unos segundos siendo buena, o el robot vuelve a estar en su estación. El registro de eventos dice
+«Protección en reposo» y «Protección vigilando de nuevo».
+
+**Lo que ves en pantalla** *(v2.14.11)*: una pausa que envió la protección y que el robot aceptó nunca se muestra como
+«No se pudo enviar un comando», aunque la nube tarde en confirmarla (por ejemplo, con la app oficial abierta en la misma cuenta)
+— el propio estado En pausa del robot es la respuesta. Una alerta que se repite se muestra una sola vez, con un contador (×3). Cada cambio en los
+ajustes de una protección queda en el registro de eventos con su valor anterior y el nuevo.
 
 ## 📡 Protección del enlace RTK
 

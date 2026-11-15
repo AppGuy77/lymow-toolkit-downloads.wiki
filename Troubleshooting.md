@@ -327,8 +327,13 @@ saved so it reset to 0 on every reconnect and restart. Update, then re-check the
 after a restart.
 
 **It won't leave the dock.** If the dock sits in a garage, barn, or tight against the house, the
-fix and the radio link are both poor right there. Turn up **Skip near the dock** — both guards have
-one, up to 15 m.
+fix and the radio link are both poor right there. Since v2.14.11 the precision guard skips the docking channel and
+the drive out until the first good fix by itself; for anything beyond that, or for the link guard, turn up **Skip near
+the dock** — both guards have one, up to 15 m.
+
+**I resume it and it pauses again at once.** Before v2.14.11 the RTK guard paused a mower you had just resumed while
+the fix was still bad — from the official app too. Since v2.14.11 a Resume stands the guard down until the signal has
+been good again; update.
 
 **It paused seconds after leaving the dock with "GPS only" on screen, and the official app said
 Fixed.** Before v2.2.2 the precision guard judged the mower's positioning flag alone, and that flag

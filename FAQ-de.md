@@ -115,8 +115,9 @@ bestätigten LoRa-Funkloch, wo der Mäher per Kamera einwandfrei die Spur hält,
 Zonen überlappen, gewinnt die strengste Einstellung. Siehe **[RTK- und Verbindungs-Heatmaps](RTK-and-Link-Heat-Maps-de)**.
 
 **Meine Ladestation steht in der Garage und der Mäher fährt nicht los. Was stelle ich ein?**
-Drehe **Nahe der Ladestation überspringen** hoch — es gibt es für den Präzisionsschutz und den Verbindungsschutz, bis
-15 m. Innerhalb dieses Radius bleiben die Schutzfunktionen still, und das ist richtig: Lymows eigenes Andocken und
+Seit v2.14.11 lässt der Präzisionsschutz ihn auf dem Andockweg und auf der Fahrt aus der Ladestation bereits in Ruhe,
+bis zum ersten guten Fix. Hält er trotzdem an, drehe **Nahe der Ladestation überspringen** hoch — es gibt es für den Präzisionsschutz
+und den Verbindungsschutz, bis 15 m. Innerhalb dieses Radius bleiben die Schutzfunktionen still, und das ist richtig: Lymows eigenes Andocken und
 Losfahren nutzen die Kamera, nicht den Satellitenfix.
 
 **Ich habe ein Einstellungsfenster nur zum Nachsehen geöffnet, und jetzt sind meine Einstellungen anders.**

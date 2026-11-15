@@ -115,8 +115,9 @@ w potwierdzonym martwym punkcie LoRa, gdzie kosiarka dobrze nawiguje dzięki kam
 wygrywa najostrzejsze ustawienie. Zobacz **[Mapy cieplne RTK i łącza](RTK-and-Link-Heat-Maps-pl)**.
 
 **Moja stacja stoi w garażu i kosiarka nie chce wyjechać. Co ustawić?**
-Zwiększ **Pomiń przy stacji** — dostępne zarówno dla zabezpieczenia precyzji, jak i zabezpieczenia łącza, do
-15 m. W tym promieniu zabezpieczenia milczą, i słusznie: własne dokowanie i
+Od v2.14.11 zabezpieczenie precyzji samo zostawia ją w spokoju na kanale do stacji i podczas wyjazdu ze stacji
+aż do pierwszego dobrego fixu. Jeśli nadal się zatrzymuje, zwiększ **Pomiń przy stacji** — dostępne zarówno dla zabezpieczenia precyzji,
+jak i zabezpieczenia łącza, do 15 m. W tym promieniu zabezpieczenia milczą, i słusznie: własne dokowanie i
 odjazd Lymow korzystają z kamery, a nie z pozycji satelitarnej.
 
 **Okno ustawień otwarte tylko do podglądu, a teraz ustawienia się zmieniły.**

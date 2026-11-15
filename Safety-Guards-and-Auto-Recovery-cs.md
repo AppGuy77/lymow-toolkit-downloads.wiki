@@ -151,18 +151,20 @@ Protokol událostí zaznamená okamžik, kdy to začne: **Sekačka narazila na o
 
 ## 🛰 Pojistka přesnosti RTK — Pozastavit při ztrátě RTK
 
-Pozastaví sekání, když se **zhorší kvalita polohy** — špatný výhled na oblohu, ujíždějící fix — a pokračuje,
-když se obnoví, takže neseká, dokud si není jistá, kde je.
+Pozastaví sekání, když se **ztratí RTK** — žádný fix nebo jen prosté GPS — a pokračuje, když se obnoví, takže neseká,
+dokud si není jistá, kde je.
 
 *(v2.14.9)* Její přepínač **Pozastavit při ztrátě RTK** (Mapa → Přesnost RTK) je **stejný přepínač jako Pozastavit při ztrátě RTK
 v oficiální aplikaci Lymow**, uložený v sekačce: zapněte nebo vypněte ho v jedné z nich a druhá ho ukáže. Je-li zapnutý, sekačka se také
 sama zastaví, pokud RTK zůstane ztracené (nejprve jede až 30 minut podle kamery), a Toolkit pozastaví sekání,
-jakmile přesnost klesne za níže uvedené limity, a obnoví ho, když je RTK zase v pořádku. Řádek pod přepínačem říká,
-co sekačka hlásí.
+jakmile se RTK ztratí, a obnoví ho, když je RTK zase v pořádku. Řádek pod přepínačem říká, co sekačka hlásí.
 
-Ochrana funguje sama o sobě: v Nastavení nemusí být nic zapnuté. Spouštěče si volíte vy:
+Pojistka funguje sama o sobě: v Nastavení nemusí být nic zapnuté. Spouštěče můžete přidat *(v2.14.11)*:
 
-- posuvník **Pozastavit, je-li přesnost horší než**
+- **Pozastavit i při nízké přesnosti** — ve výchozím stavu vypnuto — s limitem **Pozastavit, je-li přesnost horší než**: pozastaví,
+  když sekačka stále má RTK, ale její odhad přesnosti je horší než limit (sekačka s RTK Fixed může pod stromy hlásit
+  ±0,40 m). Zůstalo vám zapnuté, pokud jste limit změnili před v2.14.11. Limit uložený u zóny nebo
+  průchodu tam platí v každém případě.
 - **Pozastavit i při fixu Float** (údaj Float ze sekačky, zhruba 40 cm)
 - **Pozastavit i bez fixu** (vůbec žádný satelitní fix, nebo jen prosté GPS s přesností na metry). Posuzuje se ze dvou údajů: z příznaku polohování sekačky a z vlastního stavu RTK přijímače, na který se hlídač ptá každých pár sekund — čerstvý údaj Fixed nebo Float z přijímače se počítá jako fix, protože samotný příznak ukazuje Jen GPS 5 až 30 sekund po každém odjezdu z nabíjecí stanice, zatímco přijímač zůstává na Fixed s centimetrovou přesností (v2.2.2)
 
@@ -171,16 +173,29 @@ který potřebuje, a klepnutí na šedou volbu tento přepínač pojmenuje. Okno
 udělala, každá pauza je potvrzena vlastním stavem Pozastaveno sekačky a pauza, kterou ochrana zadržela (uvnitř
 poloměru výjimky u stanice, při dokování) nebo nemohla potvrdit, se zapíše do protokolu událostí.
 
-Prahy lze nastavit **pro každou zónu nebo průchod** — přísně u silnice, volně na otevřeném poli —
-s **tolerančním poloměrem kolem nabíjecí stanice**, kde se kontrola přeskočí (fix je přímo u stanice
-obvykle špatný a bez tolerance by sekačka nikdy nemohla vyjet). Viz
+Prahy lze nastavit **pro každou zónu nebo průchod** — přísně u silnice, volně na otevřeném poli. Viz
 **[Teplotní mapy RTK a spojení](RTK-and-Link-Heat-Maps-cs)**.
+
+**Stanice v kůlně nebo garáži** *(v2.14.11)*: přímo u stanice je fix obvykle špatný, takže pojistka nikdy nepozastaví
+v **průchodu ke stanici** na mapě ani při výjezdu ze stanice až do prvního dobrého fixu daného sekání — není potřeba žádné
+nastavení. **Přeskočit u stanice** přidá vaši vlastní vzdálenost (až 15 m). Limit, který jste uložili pro průchod ke stanici,
+tam stále platí.
 
 Každá pauza a pokračování se **zaznamená s polohou a přesností** v daném čase.
 
 **Vždy vyhráváte vy** *(v2.8.1)*: když stisknete **Zrušit**, **Pozastavit** nebo **Do stanice**, zatímco pojistka RTK
 nebo spojení drží vlastní pauzu, pojistka ustoupí — když se signál později vrátí, sekačku znovu nerozjede.
 Protokol událostí to uvede („Pojistka od automatického pokračování upustila“).
+
+**Vyhrává i vaše pokračování** *(v2.14.11)*: nechte sekačku pokračovat — z oficiální aplikace, jiného Toolkitu nebo z tohoto — zatímco
+pojistka RTK nebo spojení drží pauzu nebo by pozastavila, a tato pojistka **ustoupí**, místo aby ji znovu pozastavila. Znovu
+hlídá, jakmile je její signál několik sekund dobrý nebo je sekačka zpět ve stanici. Protokol událostí uvádí „Pojistka
+ustupuje“ a „Pojistka znovu hlídá“.
+
+**Co uvidíte na obrazovce** *(v2.14.11)*: pauza, kterou pojistka odeslala a sekačka přijala, se nikdy nezobrazí jako „Příkaz se
+nepodařilo odeslat“, ani když cloud potvrzuje pomalu (například s oficiální aplikací otevřenou na stejném účtu)
+— odpovědí je vlastní stav Pozastaveno sekačky. Upozornění, které se opakuje, se zobrazí jednou, s počtem (×3). Každá změna
+nastavení pojistky je v protokolu událostí se starou a novou hodnotou.
 
 ## 📡 Pojistka spojení RTK
 

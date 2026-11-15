@@ -151,18 +151,20 @@ Le journal des événements enregistre le moment où cela commence : **La tondeu
 
 ## 🛰 Protection de précision RTK — Pause sur perte RTK
 
-Met la tonte en pause quand **la qualité de position se dégrade** — mauvaise vue du ciel, position qui dérive — et reprend
-quand elle se rétablit, pour que la tondeuse ne coupe pas pendant qu'elle ne sait pas bien où elle est.
+Met la tonte en pause quand **le RTK est perdu** — aucune position, ou seulement un GPS simple — et la reprend quand il revient, pour que la tondeuse ne coupe pas
+pendant qu'elle ne sait pas bien où elle est.
 
 *(v2.14.9)* Son interrupteur, **Pause sur perte RTK** (Carte → Précision RTK), est le **même interrupteur que Pause sur perte RTK dans
 l'application Lymow officielle**, stocké sur la tondeuse : activez-le ou désactivez-le dans l'un et l'autre l'affiche. Activé, la tondeuse
 s'arrête aussi d'elle-même si le RTK reste perdu (elle roule d'abord sur sa caméra pendant jusqu'à 30 minutes), et le Toolkit met la tonte en pause
-dès que la précision passe sous les limites ci-dessous, puis la reprend quand le RTK est de nouveau bon. La ligne sous l'interrupteur indique
-ce que la tondeuse signale.
+dès que le RTK est perdu, puis la reprend quand le RTK est de nouveau bon. La ligne sous l'interrupteur indique ce que la tondeuse signale.
 
-La protection fonctionne seule : rien dans les Réglages n’a besoin d’être activé. Vous choisissez les déclencheurs :
+La protection fonctionne seule : rien dans les Réglages n’a besoin d’être activé. Vous pouvez ajouter des déclencheurs *(v2.14.11)* :
 
-- un curseur **Pause si la précision est pire que**
+- **Pause aussi si la précision est mauvaise** — désactivé par défaut — avec sa limite **Pause si la précision est pire que** : met en pause tant que
+  la tondeuse a encore le RTK mais que son estimation de précision est pire que la limite (une tondeuse en RTK fixe peut indiquer
+  ±0,40 m sous les arbres). L'option est restée activée pour vous si vous aviez modifié la limite avant la v2.14.11. Une limite enregistrée sur une zone ou un
+  passage s'y applique dans tous les cas.
 - **Pause aussi en position flottante** (la lecture Float de la tondeuse, environ 40 cm)
 - **Pause aussi sans position** (aucune position satellite, ou seulement un GPS simple précis au mètre). Jugée à partir de deux lectures : l'indicateur de positionnement de la tondeuse et l'état du récepteur RTK lui-même, que la protection demande toutes les quelques secondes — une lecture récente Fixe ou Flottante du récepteur compte comme une position, car l'indicateur seul affiche GPS seul pendant 5 à 30 secondes après chaque départ de la station alors que le récepteur reste Fixe avec une précision centimétrique (v2.2.2)
 
@@ -172,16 +174,29 @@ fenêtre montre en direct ce que la protection voit et ferait, chaque pause est 
 tondeuse elle-même, et une pause que la protection a retenue (dans le rayon d’exclusion de la station, pendant
 l’accostage) ou n’a pas pu confirmer est écrite dans le journal des événements.
 
-Les seuils peuvent être définis **par zone ou par passage** — stricts le long d'une route, souples en plein champ —
-avec un **rayon de tolérance autour de la station** où la vérification est ignorée (la position est normalement mauvaise
-juste à la station, et sans cette tolérance la tondeuse ne pourrait jamais en partir). Voir
+Les seuils peuvent être définis **par zone ou par passage** — stricts le long d'une route, souples en plein champ. Voir
 **[Cartes de chaleur RTK et de liaison](RTK-and-Link-Heat-Maps-fr)**.
+
+**Stations dans un abri ou un garage** *(v2.14.11)* : la position est normalement mauvaise juste à la station, la protection ne met donc jamais en pause sur
+le **passage d'accostage** de la carte, ni pendant la sortie de la station jusqu'à la première bonne position de la tonte — aucun réglage
+nécessaire. **Ignorer près de la station** ajoute une distance de votre choix (jusqu'à 15 m). Une limite que vous avez enregistrée sur le passage d'accostage
+s'y applique toujours.
 
 Chaque pause et chaque reprise sont **consignées avec la position et la précision** du moment.
 
 **Vous avez toujours le dernier mot** *(v2.8.1)* : quand vous appuyez sur **Annuler**, **Pause** ou **Station** alors que la protection RTK ou de liaison
 maintient sa propre pause, la protection lâche prise — elle ne relancera pas la tondeuse plus tard quand le signal reviendra. Le
 journal des événements l'indique (« Reprise automatique par la protection annulée »).
+
+**Votre reprise l'emporte aussi** *(v2.14.11)* : relancez la tondeuse — depuis l'application officielle, un autre Toolkit ou celui-ci — pendant que
+la protection RTK ou de liaison la retient ou la mettrait en pause, et cette protection **se met en retrait** au lieu de la remettre en pause. Elle surveille
+de nouveau dès que son signal est bon depuis quelques secondes, ou que la tondeuse est revenue sur sa station. Le journal des événements indique
+« Protection en retrait » et « Protection de nouveau active ».
+
+**Ce que vous voyez à l'écran** *(v2.14.11)* : une pause envoyée par la protection et acceptée par la tondeuse n'est jamais affichée comme
+« Une commande n'a pas pu être envoyée », même quand le cloud tarde à la confirmer (par exemple avec l'application officielle ouverte sur le même compte)
+— l'état En pause de la tondeuse elle-même fait foi. Une alerte qui se répète s'affiche une seule fois, avec un compteur (×3). Chaque modification des
+réglages d'une protection figure dans le journal des événements avec son ancienne et sa nouvelle valeur.
 
 ## 📡 Protection de liaison RTK
 

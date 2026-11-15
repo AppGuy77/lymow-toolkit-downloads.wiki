@@ -1,5 +1,16 @@
 # Release History
 
+## v2.14.11 — 2026-11-15
+
+**The RTK pause, reworked.** **Pause on RTK loss** pauses when RTK is lost, as its name says; pausing on a poor
+precision estimate while RTK is still there is a new switch under it, **Also pause on poor precision** (off unless you
+had changed the limit). **Docks in a shed or garage:** the docking channel and the drive out from the dock until the
+first good fix are skipped by themselves. **A Resume beats the RTK pause:** resume from the official app or the Toolkit
+while it holds and it stands down until RTK is good again. Changes to the pause guards' settings are in the event log.
+Fixed: an RTK or link pause that reached the mower should no longer show "A command could not be sent"; the same alert
+repeated shows once with a count; Pause on RTK loss should no longer switch itself off and back on as the mower heads
+home; no "Precision guard held a pause" lines while the mower charges.
+
 ## v2.14.10 — 2026-11-08
 
 **The user wiki is in all 24 languages**, and every page names each switch, button and section as the Toolkit shows

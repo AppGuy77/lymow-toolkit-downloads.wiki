@@ -110,8 +110,9 @@ ne szüneteltessen egy igazolt LoRa-holttérben, ahol a fűnyíró a kamerájáv
 átfedik egymást, a legszigorúbb beállítás nyer. Lásd: **[RTK- és kapcsolati hőtérképek](RTK-and-Link-Heat-Maps-hu)**.
 
 **A dokkolóm egy garázsban van, és a fűnyíró nem indul el. Mit állítsak be?**
-Emelje meg a **Kihagyás a töltőállomás közelében** értékét — a pontosságvédelemhez és a kapcsolatvédelemhez is elérhető,
-legfeljebb 15 m. Ezen a sugáron belül a védelmek csendben maradnak, és ez így helyes: a Lymow saját dokkolása és
+A v2.14.11-től a pontosságvédelem magától békén hagyja a dokkoló átjárón és a töltőállomásról kifelé vezető úton,
+az első jó fixig. Ha még így is megáll, emelje meg a **Kihagyás a töltőállomás közelében** értékét — a pontosságvédelemhez
+és a kapcsolatvédelemhez is elérhető, legfeljebb 15 m. Ezen a sugáron belül a védelmek csendben maradnak, és ez így helyes: a Lymow saját dokkolása és
 indulása a kamerát használja, nem a műholdas fixet.
 
 **Csak megnéztem egy beállítási ablakot, és most megváltoztak a beállításaim.**

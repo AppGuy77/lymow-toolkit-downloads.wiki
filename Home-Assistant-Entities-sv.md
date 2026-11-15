@@ -23,7 +23,7 @@ En enhet med omkring **70 entiteter**: batteri, status och fel, RTK-fix, precisi
 och korrektionsdatans ålder, WiFi eller 4G med signalstyrka, klipphöjd, kniv- och körhastighet, sessionens
 yta, tid och förlopp, livstidstotaler, kartinventering, firmware- och serienummer.
 
-**RTK fix** är Toolkits utslag, inte den råa flaggan: klipparens positioneringsflagga, höjd av RTK-mottagarens egen färska avläsning när den säger Fast eller Flytande — samma värde som precisionsskyddet bedömer (v2.2.2). Den råa flaggan finns kvar som **Position quality**.
+**RTK fix** är Toolkits utslag, inte den råa flaggan: klipparens positioneringsflagga, höjd av RTK-mottagarens egen färska avläsning när den säger Fast eller Flytande — samma värde som precisionsvakten bedömer (v2.2.2). Den råa flaggan finns kvar som **Position quality**.
 
 De två mest användbara är **Aktuell zon** och **Aktuell passage**. Klipparen rapporterar ingen av dem — det är
 Toolkit som räknar ut dem från sin position mot din karta. Där zoner överlappar är Aktuell zon den zon som klipps — den zon som den pågående klippningen valde och inte är klar med — inte vilken polygon som helst som råkar innehålla klipparen. **I laddningspassagen** som slås på är en

@@ -327,8 +327,13 @@ zapisywana, więc przy każdym ponownym połączeniu i restarcie wracała do 0. 
 po restarcie.
 
 **Nie chce opuścić stacji.** Jeśli stacja stoi w garażu, stodole albo tuż przy ścianie domu,
-fix i łącze radiowe są tam słabe. Zwiększ **Pomiń przy stacji** — oba zabezpieczenia mają
-to ustawienie, do 15 m.
+fix i łącze radiowe są tam słabe. Od v2.14.11 zabezpieczenie precyzji samo pomija kanał do stacji i
+wyjazd ze stacji aż do pierwszego dobrego fixu; dla wszystkiego poza tym albo dla zabezpieczenia łącza zwiększ **Pomiń przy
+stacji** — oba zabezpieczenia mają to ustawienie, do 15 m.
+
+**Wznawiam ją, a ona od razu znów się wstrzymuje.** Przed v2.14.11 zabezpieczenie RTK wstrzymywało kosiarkę zaraz po wznowieniu,
+gdy fix był wciąż zły — także po wznowieniu z oficjalnej aplikacji. Od v2.14.11 wznowienie zawiesza zabezpieczenie, dopóki sygnał
+znów nie będzie dobry; zaktualizuj.
 
 **Wstrzymała się kilka sekund po opuszczeniu stacji z „Tylko GPS” na ekranie, a oficjalna aplikacja pokazywała
 Fix.** Przed v2.2.2 zabezpieczenie precyzji oceniało wyłącznie flagę pozycjonowania kosiarki, a ta flaga

@@ -326,8 +326,13 @@ tallennettu, joten se nollautui jokaisessa uudelleenyhdistämisessä ja uudellee
 uudelleenkäynnistyksen jälkeen.
 
 **Se ei lähde latausasemalta.** Jos latausasema on autotallissa, ladossa tai tiukasti talon vieressä,
-sekä paikannus että radioyhteys ovat juuri siinä heikkoja. Nosta **Ohita latausaseman lähellä** -arvoa — molemmilla vahdeilla on
-sellainen, enintään 15 m.
+sekä paikannus että radioyhteys ovat juuri siinä heikkoja. Versiosta v2.14.11 alkaen tarkkuusvahti ohittaa itse latausaseman käytävän ja
+latausasemalta lähdön ensimmäiseen hyvään paikannukseen asti; kaikkeen sen lisäksi tai yhteysvahtia varten nosta **Ohita latausaseman
+lähellä** -arvoa — molemmilla vahdeilla on sellainen, enintään 15 m.
+
+**Jatkan leikkuuta, ja se keskeyttää heti uudelleen.** Ennen versiota v2.14.11 RTK-vahti keskeytti leikkurin, jota olit juuri jatkanut,
+kun paikannus oli yhä huono — myös virallisesta sovelluksesta jatkettuna. Versiosta v2.14.11 alkaen jatkaminen saa vahdin väistymään, kunnes signaali on
+ollut taas hyvä; päivitä.
 
 **Se keskeytyi muutama sekunti latausasemalta lähdön jälkeen ”Vain GPS” näytöllä, ja virallinen sovellus sanoi Kiinnitetty.** Ennen versiota v2.2.2 tarkkuusvalvonta arvioi vain leikkurin paikannuslippua, ja se lippu näyttää Vain GPS 5–30 sekuntia jokaisen lähdön jälkeen, vaikka RTK-vastaanotin pysyy kiinnitettynä senttimetritarkkuudella. Versiosta v2.2.2 alkaen tuomio tulee molemmista lukemista, joten päivitä. Jos se toistuu, avaa RTK-lokit: rivi, jossa **Paik. laatu** on 1 ja **RTK** 2, on tuo notkahdus, jonka vastaanotin takasi; rivi, jossa **Paikannus** on 0 tai 1 ja **RTK** 0, on todellinen paikannuksen menetys siinä kohdassa.
 

@@ -231,7 +231,14 @@ Il **Registro eventi** in **[Dati avanzati](Advanced-Data-Tab-it)** dice quale d
 
 **Si mette in pausa nell'istante in cui parte un taglio, anche con «Salta vicino alla base» impostato.** Risolto nella v1.41. Due difetti separati: l'impostazione non veniva mai applicata alla base, e il valore della protezione precisione non veniva mai salvato, quindi tornava a 0 a ogni riconnessione e riavvio. Aggiorna, poi ricontrolla che il valore sia ancora lì dopo un riavvio.
 
-**Non esce dalla base.** Se la base si trova in un garage, in un capanno o attaccata alla casa, la posizione satellitare e il collegamento radio sono entrambi scarsi proprio lì. Alza **Salta vicino alla base** — entrambe le protezioni ce l'hanno, fino a 15 m.
+**Non esce dalla base.** Se la base si trova in un garage, in un fienile o addossata alla casa, la
+posizione e il collegamento radio sono entrambi scarsi proprio lì. Dalla v2.14.11 la protezione precisione salta da sola il corridoio di rientro e
+l'uscita fino alla prima posizione buona; per tutto ciò che va oltre, o per la protezione collegamento, aumenta **Salta vicino
+alla base** — ce l'hanno entrambe le protezioni, fino a 15 m.
+
+**Lo faccio ripartire e si rimette subito in pausa.** Prima della v2.14.11 la protezione RTK metteva in pausa un robot appena fatto ripartire
+mentre la posizione era ancora scarsa — anche dall'app ufficiale. Dalla v2.14.11 un Riprendi sospende la protezione finché il segnale
+non è tornato buono; aggiorna.
 
 **Si è messo in pausa pochi secondi dopo aver lasciato la base con «Solo GPS» sullo schermo, e l'app ufficiale diceva Fisso.** Prima della v2.2.2 la protezione di precisione giudicava solo l'indicatore di posizionamento del robot, e quell'indicatore mostra Solo GPS per 5-30 secondi dopo ogni partenza mentre il ricevitore RTK resta Fisso con precisione centimetrica. Dalla v2.2.2 il verdetto viene da entrambe le letture: aggiorna. Se succede ancora, apri i registri RTK: una riga con **Qualità pos.** 1 e **RTK** 2 è quel calo, garantito dal ricevitore; una riga con **Posizione** 0 o 1 e **RTK** 0 è una vera perdita di posizione in quel punto.
 

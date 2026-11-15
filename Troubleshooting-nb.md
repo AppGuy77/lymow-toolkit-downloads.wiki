@@ -327,8 +327,13 @@ lagret, så den ble nullstilt til 0 ved hver ny tilkobling og omstart. Oppdater,
 etter en omstart.
 
 **Den vil ikke forlate ladestasjonen.** Hvis ladestasjonen står i en garasje, en låve eller tett inntil huset, er
-fix-en og radioforbindelsen begge dårlige akkurat der. Skru opp **Hopp over nær ladestasjonen** — begge vaktene har
-en, opptil 15 m.
+fix-en og radioforbindelsen begge dårlige akkurat der. Siden v2.14.11 hopper presisjonsvakten av seg selv over ladestasjonskanalen og
+utkjøringen fram til første gode fix; for alt utover det, eller for forbindelsesvakten, skrur du opp **Hopp over nær
+ladestasjonen** — begge vaktene har en, opptil 15 m.
+
+**Jeg gjenopptar den, og den tar pause igjen med en gang.** Før v2.14.11 pauset RTK-vakten en klipper du nettopp hadde gjenopptatt, mens
+fix-en fortsatt var dårlig — også fra den offisielle appen. Siden v2.14.11 får et gjenopptak vakten til å tre tilbake til signalet har
+vært bra igjen; oppdater.
 
 **Den tok pause sekunder etter at den forlot ladestasjonen med «Bare GPS» på skjermen, og den offisielle appen sa
 Fast.** Før v2.2.2 vurderte presisjonsvakten bare klipperens posisjoneringsflagg, og det flagget

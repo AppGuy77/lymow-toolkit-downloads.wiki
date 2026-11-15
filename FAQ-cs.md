@@ -115,9 +115,10 @@ vůbec nepozastavovala v ověřeném hluchém místě LoRa, kde sekačka dobře 
 zóny překrývají, vítězí nejpřísnější nastavení. Viz **[Teplotní mapy RTK a spojení](RTK-and-Link-Heat-Maps-cs)**.
 
 **Moje stanice je v garáži a sekačka nevyjede. Co mám nastavit?**
-Zvyšte **Přeskočit u stanice** — je k dispozici pro ochranu přesnosti i ochranu spojení, až do
-15 m. Uvnitř tohoto poloměru ochrany mlčí, a to je správně: vlastní dokování a výjezd Lymow používají kameru, ne
-satelitní fix.
+Od v2.14.11 ji pojistka přesnosti sama nechá na pokoji v průchodu ke stanici a při výjezdu ze stanice
+až do prvního dobrého fixu. Pokud se přesto zastavuje, zvyšte **Přeskočit u stanice** — je k dispozici pro pojistku přesnosti
+i pojistku spojení, až do 15 m. Uvnitř tohoto poloměru pojistky mlčí, a to je správně: vlastní dokování a
+výjezd Lymow používají kameru, ne satelitní fix.
 
 **Otevřel(a) jsem okno nastavení jen pro nahlédnutí a teď se mi nastavení změnilo.**
 Použijte **Zrušit** místo Hotovo — má ho každé okno nastavení a vrátí všechno přesně do stavu,

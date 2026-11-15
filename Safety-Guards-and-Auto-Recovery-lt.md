@@ -151,18 +151,20 @@ jis pašalindavo iškart, kad ir ką ten būtumėte nustatę, dėl to nustatymas
 
 ## 🛰 RTK tikslumo apsauga — „Pristabdyti praradus RTK“
 
-Pristabdo pjovimą, kai **pozicijos kokybė pablogėja** — blogas dangaus matomumas, dreifuojanti pozicija — ir tęsia,
-kai ji atsigauna, kad nepjautų, kol nėra tikra, kur yra.
+Pristabdo pjovimą, kai **RTK prarandamas** — nėra fiksacijos arba tik paprastas GPS — ir tęsia, kai jis atsigauna, kad nepjautų,
+kol nėra tikra, kur yra.
 
 *(v2.14.9)* Jos jungiklis **Pristabdyti praradus RTK** (Žemėlapis → RTK tikslumas) yra **tas pats jungiklis kaip „Pristabdyti praradus RTK“
 oficialioje Lymow programėlėje**, saugomas vejapjovėje: įjunkite ar išjunkite jį bet kurioje iš jų, ir kita rodys tą patį. Kai jis įjungtas, vejapjovė taip pat
 sustoja pati, jei RTK lieka prarastas (pirmiausia ji iki 30 minučių važiuoja pagal kamerą), o Toolkit pristabdo pjovimą,
-vos tikslumas nukrenta žemiau toliau nurodytų ribų, ir tęsia jį, kai RTK vėl geras. Eilutė po jungikliu sako,
-ką praneša vejapjovė.
+vos RTK prarandamas, ir tęsia jį, kai RTK vėl geras. Eilutė po jungikliu sako, ką praneša vejapjovė.
 
-Apsauga veikia savarankiškai: Nustatymuose niekas neturi būti įjungta. Paleidiklius renkatės jūs:
+Apsauga veikia savarankiškai: Nustatymuose niekas neturi būti įjungta. Galite pridėti paleidiklių *(v2.14.11)*:
 
-- slankiklis **Pristabdyti, jei tikslumas prastesnis nei**
+- **Pristabdyti ir esant prastam tikslumui** — numatytai išjungta — su riba **Pristabdyti, jei tikslumas prastesnis nei**: pristabdyti, kol
+  vejapjovė dar turi RTK, bet jos tikslumo įvertis prastesnis už ribą (net vejapjovė su RTK fiksuota pozicija po medžiais gali rodyti
+  ±0,40 m). Jei ribą buvote pakeitę iki v2.14.11, ši parinktis jums liko įjungta. Zonai ar
+  koridoriui išsaugota riba ten galioja bet kuriuo atveju.
 - **Pristabdyti ir esant Float pozicijai** (vejapjovės Float rodmuo, maždaug 40 cm)
 - **Pristabdyti ir nesant pozicijos** (visai nėra palydovinės fiksacijos arba tik paprastas GPS metrų tikslumu). Vertinama pagal du rodmenis: vejapjovės pozicionavimo žymę ir paties RTK imtuvo būseną, kurios apsauga klausia kas kelias sekundes — šviežias imtuvo rodmuo Fiksuota arba Float laikomas fiksacija, nes vien žymė po kiekvieno išvažiavimo iš stotelės 5–30 sekundžių rodo Tik GPS, kol imtuvas lieka Fiksuota centimetrų tikslumu (v2.2.2)
 
@@ -171,16 +173,29 @@ reikalingo jungiklio, o palietus pilką parinktį nurodomas tas jungiklis. Langa
 darytų, kiekviena pauzė patvirtinama pačios vejapjovės būsena Pristabdyta, o pauzė, kurią apsauga sulaikė (stotelės
 praleidimo spindulyje, jungiantis prie stotelės) arba negalėjo patvirtinti, įrašoma į įvykių žurnalą.
 
-Slenksčius galima nustatyti **kiekvienai zonai ar koridoriui** — griežtai šalia kelio, laisvai atvirame lauke —
-su **atlaidumo spinduliu aplink stotelę**, kur patikra praleidžiama (pozicija prie pat stotelės paprastai būna
-prasta, ir be atlaidumo vejapjovė niekada negalėtų išvažiuoti). Žr.
+Slenksčius galima nustatyti **kiekvienai zonai ar koridoriui** — griežtai šalia kelio, laisvai atvirame lauke. Žr.
 **[RTK ir ryšio žemėlapiai](RTK-and-Link-Heat-Maps-lt)**.
+
+**Stotelės pašiūrėje ar garaže** *(v2.14.11)*: prie pat stotelės fiksacija paprastai būna prasta, todėl apsauga niekada nepristabdo
+žemėlapio **stotelės koridoriuje**, nei išvažiuojant iš stotelės, kol pjovimo metu gaunama pirmoji gera fiksacija — jokio nustatymo
+nereikia. **Praleisti prie stotelės** prideda jūsų pačių pasirinktą atstumą (iki 15 m). Stotelės koridoriui išsaugota riba
+ten vis tiek galioja.
 
 Kiekvienas pristabdymas ir tęsimas **užregistruojamas su vieta ir to meto tikslumu**.
 
 **Jūs visada laimite** *(v2.8.1)*: kai paspaudžiate **Atšaukti**, **Pristabdyti** arba **Į stotelę**, kol RTK ar ryšio apsauga
 laiko savo pačios pauzę, apsauga pasitraukia — vėliau, signalui grįžus, ji vejapjovės darbo nebetęs. Įvykių
 žurnale tai nurodoma („Apsaugos automatinio tęsimo atsisakyta“).
+
+**Jūsų tęsimas taip pat laimi** *(v2.14.11)*: pratęskite vejapjovės darbą — iš oficialios programėlės, kito Toolkit ar šio — kol
+RTK ar ryšio apsauga laiko pauzę arba ją pristabdytų, ir ta apsauga **pasitraukia**, užuot vėl ją pristabdžiusi. Ji vėl
+stebi, kai jos signalas kelias sekundes būna geras arba vejapjovė grįžta į stotelę. Įvykių žurnale rašoma „Apsauga
+pasitraukia“ ir „Apsauga vėl stebi“.
+
+**Ką matote ekrane** *(v2.14.11)*: pauzė, kurią išsiuntė apsauga ir kurią vejapjovė priėmė, niekada nerodoma kaip „Nepavyko
+išsiųsti komandos“, net jei debesis lėtai ją patvirtina (pavyzdžiui, kai toje pačioje paskyroje atidaryta oficiali programėlė)
+— atsakymas yra pačios vejapjovės būsena Pristabdyta. Pasikartojantis įspėjimas rodomas vieną kartą su skaičiumi (×3). Kiekvienas
+apsaugos nustatymų pakeitimas įrašomas į įvykių žurnalą su sena ir nauja reikšme.
 
 ## 📡 RTK ryšio apsauga
 

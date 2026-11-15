@@ -326,7 +326,13 @@ spremala, pa se vraćala na 0 pri svakom ponovnom povezivanju i pokretanju. Ažu
 još ondje nakon ponovnog pokretanja.
 
 **Ne želi napustiti stanicu.** Ako je stanica u garaži, staji ili tik uz kuću, i fiks i
-radijska veza ondje su slabi. Povećajte **Preskoči blizu stanice** — obje zaštite imaju tu postavku, do 15 m.
+radijska veza ondje su slabi. Od v2.14.11 zaštita preciznosti sama preskače kanal do stanice i
+izlazak sve do prvog dobrog fiksa; za sve izvan toga ili za zaštitu veze povećajte **Preskoči blizu
+stanice** — obje zaštite imaju tu postavku, do 15 m.
+
+**Nastavim je, a ona odmah ponovno pauzira.** Prije v2.14.11 RTK zaštita pauzirala je kosilicu koju ste upravo nastavili dok
+je fiks još bio loš — i kad ste je nastavili iz službene aplikacije. Od v2.14.11 Nastavi povlači zaštitu dok signal
+ponovno ne bude dobar; ažurirajte.
 
 **Pauzirala je nekoliko sekundi nakon napuštanja stanice uz „Samo GPS” na zaslonu, a službena aplikacija je pokazivala
 Fiksno.** Prije v2.2.2 zaštita preciznosti procjenjivala je samo oznaku pozicioniranja kosilice, a ta oznaka

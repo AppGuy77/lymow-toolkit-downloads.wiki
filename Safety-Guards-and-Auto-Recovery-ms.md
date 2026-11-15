@@ -164,18 +164,20 @@ melihatnya beberapa kali sehari di satu tempat, tempat itu mempunyai halangan at
 
 ## 🛰 Pelindung ketepatan RTK — Jeda apabila RTK hilang
 
-Menjeda potongan apabila **kualiti kedudukan merosot** — pandangan langit yang buruk, kunci yang hanyut — dan menyambung semula
-apabila ia pulih, supaya ia tidak memotong semasa tidak pasti di mana ia berada.
+Menjeda potongan apabila **RTK hilang** — tiada kunci, atau hanya GPS biasa — dan menyambung semula apabila ia pulih, supaya ia tidak memotong
+semasa tidak pasti di mana ia berada.
 
 *(v2.14.9)* Suisnya, **Jeda apabila RTK hilang** (Peta → Ketepatan RTK), ialah **suis yang sama dengan Jeda apabila RTK hilang dalam
 aplikasi Lymow rasmi**, disimpan oleh pemotong rumput: hidupkan atau matikan di mana-mana satu dan yang satu lagi menunjukkannya. Apabila ia hidup, pemotong rumput juga
 berhenti sendiri jika RTK kekal hilang (ia terlebih dahulu memandu menggunakan kameranya sehingga 30 minit), dan Toolkit menjeda potongan
-sebaik sahaja ketepatan melepasi had di bawah dan menyambungnya semula apabila RTK baik semula. Baris di bawah suis menyatakan
-apa yang dilaporkan oleh pemotong rumput.
+sebaik sahaja RTK hilang dan menyambungnya semula apabila RTK baik semula. Baris di bawah suis menyatakan apa yang dilaporkan oleh pemotong rumput.
 
-Pelindung ini berfungsi sendiri: tiada apa-apa dalam Tetapan perlu dihidupkan untuknya. Anda memilih pencetusnya:
+Pelindung ini berfungsi sendiri: tiada apa-apa dalam Tetapan perlu dihidupkan untuknya. Anda boleh menambah pencetus *(v2.14.11)*:
 
-- gelangsar **Jeda jika ketepatan lebih teruk daripada**
+- **Jeda juga apabila ketepatan lemah** — mati secara lalai — dengan had **Jeda jika ketepatan lebih teruk daripada**: jeda semasa
+  pemotong rumput masih mempunyai RTK tetapi anggaran ketepatannya lebih teruk daripada had itu (pemotong rumput dengan RTK Terkunci boleh melaporkan
+  ±0.40 m di bawah pokok). Ia kekal hidup untuk anda jika anda telah menukar had itu sebelum v2.14.11. Had yang disimpan pada zon atau
+  saluran tetap terpakai di situ.
 - **Jeda juga pada Kunci apung** (bacaan Apung pemotong rumput, kira-kira 40 cm)
 - **Jeda juga pada Tiada kunci** (tiada kunci satelit langsung, atau hanya GPS biasa yang tepat dalam lingkungan meter). Dinilai daripada
   dua bacaan: bendera penentuan kedudukan pemotong rumput dan status penerima RTK sendiri, yang diminta oleh pelindung
@@ -188,16 +190,29 @@ suis yang diperlukannya, dan ketikan pada pilihan yang dikelabukan menamakan sui
 dilihat oleh pelindung dan apa yang akan dilakukannya, setiap jeda disahkan oleh keadaan Dijeda pemotong rumput sendiri, dan jeda yang
 ditahan oleh pelindung (dalam zon langkau dok, semasa ke dok) atau tidak dapat disahkan ditulis ke log peristiwa.
 
-Ambang boleh ditetapkan **setiap zon atau saluran** — ketat di sebelah jalan raya, longgar di padang terbuka —
-dengan **radius kelonggaran di sekitar dok** di mana semakan dilangkau (kunci biasanya lemah
-betul-betul di dok, dan tanpa kelonggaran itu pemotong rumput tidak akan dapat keluar). Lihat
+Ambang boleh ditetapkan **setiap zon atau saluran** — ketat di sebelah jalan raya, longgar di padang terbuka. Lihat
 **[Peta Haba RTK dan Pautan](RTK-and-Link-Heat-Maps-ms)**.
+
+**Dok dalam bangsal atau garaj** *(v2.14.11)*: kunci biasanya lemah betul-betul di dok, jadi pelindung tidak pernah menjeda pada
+**saluran dok** peta, mahupun semasa pemanduan keluar dari dok sehingga kunci baik yang pertama dalam potongan itu — tiada tetapan
+diperlukan. **Langkau berhampiran dok** menambah jarak anda sendiri (sehingga 15 m). Had yang anda simpan pada saluran dok
+masih terpakai di situ.
 
 Setiap jeda dan sambungan **direkodkan bersama lokasi dan ketepatan** pada masa itu.
 
 **Anda sentiasa menang** *(v2.8.1)*: apabila anda menekan **Batal**, **Jeda** atau **Dok** semasa pelindung RTK atau pautan
 sedang menahan jedanya sendiri, pelindung itu melepaskannya — ia tidak akan menyambung semula pemotong rumput kemudian apabila isyarat kembali.
 Log peristiwa menyatakannya ("Sambung automatik pelindung digugurkan").
+
+**Sambung anda juga menang** *(v2.14.11)*: sambung pemotong rumput — dari aplikasi rasmi, Toolkit lain atau Toolkit ini — semasa
+pelindung RTK atau pautan sedang menahan atau akan menjeda, dan pelindung itu **berundur** dan bukannya menjedanya semula. Ia mengawasi
+semula setelah isyaratnya baik selama beberapa saat, atau pemotong rumput kembali di doknya. Log peristiwa menyatakan "Pelindung
+berundur" dan "Pelindung mengawasi semula".
+
+**Apa yang anda lihat pada skrin** *(v2.14.11)*: jeda yang dihantar oleh pelindung dan diterima oleh pemotong rumput tidak pernah ditunjukkan sebagai "Arahan tidak dapat
+dihantar", walaupun awan lambat mengesahkannya (contohnya apabila aplikasi rasmi dibuka pada akaun yang sama)
+— keadaan Dijeda pemotong rumput sendiri ialah jawapannya. Amaran yang berulang ditunjukkan sekali, bersama kiraan (×3). Setiap perubahan pada
+tetapan pelindung direkodkan dalam log peristiwa bersama nilai lama dan baharunya.
 
 ## 📡 Pelindung pautan RTK
 

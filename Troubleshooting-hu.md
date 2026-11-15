@@ -324,9 +324,14 @@ A v1.41-ben javítva. Két külön hiba: a beállítás sosem lett alkalmazva a 
 értéke sosem lett mentve, így minden újracsatlakozáskor és újraindításkor 0-ra állt vissza. Frissítsen, majd
 ellenőrizze újra, hogy az érték újraindítás után is megvan-e.
 
-**Nem hagyja el a töltőállomást.** Ha a töltőállomás garázsban, pajtában vagy szorosan a ház mellett áll, a fix
-és a rádiókapcsolat is gyenge pont ott. Növelje a **Kihagyás a töltőállomás közelében** értékét – mindkét
-védelemnek van ilyen, legfeljebb 15 m-ig.
+**Nem hagyja el a töltőállomást.** Ha a töltőállomás garázsban, pajtában vagy szorosan a ház mellett áll, a
+fix és a rádiókapcsolat is gyenge pont ott. A v2.14.11-től a pontosságvédelem magától kihagyja a dokkoló átjárót és
+a kifelé vezető utat az első jó fixig; minden máshoz, illetve a kapcsolatvédelemhez növelje a **Kihagyás a töltőállomás
+közelében** értékét — mindkét védelemnek van ilyen, legfeljebb 15 m-ig.
+
+**Folytatom a nyírást, és azonnal újra szünetel.** A v2.14.11 előtt az RTK-védelem szüneteltette az éppen folytatott fűnyírót,
+ha a fix még mindig rossz volt — a hivatalos alkalmazásból indított folytatás után is. A v2.14.11-től egy folytatás félreállítja a védelmet, amíg a jel
+újra jó nem lesz; frissítsen.
 
 **Néhány másodperccel a dokkoló elhagyása után szünetelt „Csak GPS” felirattal a képernyőn, a hivatalos alkalmazás pedig Fixet mutatott.** A v2.2.2 előtt a pontosságőr csak a fűnyíró helymeghatározási jelzőjét vette figyelembe, és ez a jelző minden indulás után 5–30 másodpercig Csak GPS-t mutat, miközben az RTK-vevő centiméteres pontossággal Fix marad. A v2.2.2-től az ítélet mindkét mérésből születik, ezért frissítsen. Ha továbbra is előfordul, nyissa meg az RTK-naplókat: egy sor **Fix min.** 1 és **RTK** 2 értékkel ez a kihagyás, amelyért a vevő kezeskedett; egy sor **Fix** 0 vagy 1 és **RTK** 0 értékkel valódi fixvesztés azon a ponton.
 

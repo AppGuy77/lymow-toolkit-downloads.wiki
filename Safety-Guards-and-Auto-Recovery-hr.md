@@ -164,18 +164,20 @@ to vidite nekoliko puta dnevno na jednom mjestu, ondje je prepreka ili rub o koj
 
 ## 🛰 Zaštita RTK preciznosti — Pauza pri gubitku RTK-a
 
-Pauzira košnju kad se **kvaliteta položaja pogorša** — loš pogled na nebo, fiks koji pluta — i nastavlja
-kad se oporavi, kako ne bi kosila dok nije sigurna gdje se nalazi.
+Pauzira košnju kad se **RTK izgubi** — nema fiksa ili samo običan GPS — i nastavlja kad se oporavi, kako ne bi kosila
+dok nije sigurna gdje se nalazi.
 
 *(v2.14.9)* Njezin prekidač, **Pauza pri gubitku RTK-a** (Karta → RTK preciznost), **isti je prekidač kao Pause on RTK loss u
 službenoj aplikaciji Lymow**, a čuva ga kosilica: uključite ga ili isključite u jednoj i druga će to prikazati. Kad je uključen, kosilica se
 i sama zaustavlja ako RTK ostane izgubljen (najprije do 30 minuta vozi pomoću kamere), a Toolkit pauzira košnju
-čim preciznost padne ispod granica navedenih u nastavku i nastavlja je kad je RTK ponovno dobar. Redak ispod prekidača pokazuje
-što kosilica javlja.
+čim se RTK izgubi i nastavlja je kad je RTK ponovno dobar. Redak ispod prekidača pokazuje što kosilica javlja.
 
-Zaštita radi samostalno: ništa u Postavkama ne mora biti uključeno za nju. Vi birate okidače:
+Zaštita radi samostalno: ništa u Postavkama ne mora biti uključeno za nju. Možete dodati okidače *(v2.14.11)*:
 
-- klizač **Pauziraj ako je preciznost lošija od**
+- **Pauziraj i pri lošoj preciznosti** — zadano isključeno — s granicom **Pauziraj ako je preciznost lošija od**: pauzira dok
+  kosilica još ima RTK, ali je njezina procjena preciznosti lošija od granice (kosilica u stanju RTK fiksno ispod drveća može
+  javiti ±0,40 m). Ostala vam je uključena ako ste granicu promijenili prije v2.14.11. Granica spremljena za zonu ili
+  kanal ondje vrijedi u svakom slučaju.
 - **Pauziraj i pri plutajućem fiksu** (očitanje Plutajuće kosilice, otprilike 40 cm)
 - **Pauziraj i bez fiksa** (uopće nema satelitskog fiksa ili samo običan GPS s točnošću od nekoliko metara). Procjenjuje se iz
   dva očitanja: oznake pozicioniranja kosilice i vlastitog statusa RTK prijemnika, koji zaštita traži
@@ -188,16 +190,29 @@ prekidača koji joj je potreban, a dodir na zasivljenu opciju imenuje taj prekid
 zaštita vidi i što bi učinila, svaka je pauza potvrđena vlastitim stanjem Pauzirano kosilice, a pauza koju je
 zaštita zadržala (unutar preskakanja kod stanice, tijekom vraćanja na stanicu) ili je nije mogla potvrditi upisuje se u zapisnik događaja.
 
-Pragovi se mogu postaviti **po zoni ili kanalu** — strogo uz cestu, blago na otvorenom polju —
-s **polumjerom poštede oko stanice** unutar kojeg se provjera preskače (fiks je uz samu stanicu obično
-loš, a bez poštede kosilica nikad ne bi mogla otići). Pogledajte
+Pragovi se mogu postaviti **po zoni ili kanalu** — strogo uz cestu, blago na otvorenom polju. Pogledajte
 **[RTK i toplinske karte veze](RTK-and-Link-Heat-Maps-hr)**.
+
+**Stanice u šupi ili garaži** *(v2.14.11)*: fiks je uz samu stanicu obično loš, pa zaštita nikad ne pauzira na
+**kanalu do stanice** na karti, ni pri izlasku sa stanice do prvog dobrog fiksa u košnji — nije potrebna nikakva
+postavka. **Preskoči blizu stanice** dodaje udaljenost po vašem izboru (do 15 m). Granica koju ste spremili za kanal do stanice
+ondje i dalje vrijedi.
 
 Svaka pauza i nastavak **bilježe se s lokacijom i preciznošću** u tom trenutku.
 
 **Vi uvijek imate prednost** *(v2.8.1)*: kad pritisnete **Odustani**, **Pauziraj** ili **Na stanicu** dok RTK zaštita ili zaštita veze
 drži vlastitu pauzu, zaštita odustaje — neće kasnije nastaviti košnju kad se signal vrati.
 Zapisnik događaja to navodi („Automatski nastavak zaštite odbačen“).
+
+**I vaš nastavak ima prednost** *(v2.14.11)*: nastavite košnju — iz službene aplikacije, drugog Toolkita ili ovoga — dok
+RTK zaštita ili zaštita veze drži pauzu ili bi pauzirala, i ta se zaštita **povlači** umjesto da je ponovno pauzira. Ponovno
+nadzire kad joj je signal nekoliko sekundi dobar ili kad je kosilica ponovno na stanici. Zapisnik događaja navodi „Zaštita
+se povlači“ i „Zaštita ponovno nadzire“.
+
+**Što vidite na zaslonu** *(v2.14.11)*: pauza koju je zaštita poslala, a kosilica prihvatila, nikad se ne prikazuje kao „Naredba se nije
+mogla poslati“, čak ni kad oblak sporo potvrđuje (na primjer kad je službena aplikacija otvorena na istom računu)
+— odgovor je vlastito stanje Pauzirano kosilice. Upozorenje koje se ponavlja prikazuje se jednom, s brojem (×3). Svaka promjena
+postavki zaštite nalazi se u zapisniku događaja sa starom i novom vrijednošću.
 
 ## 📡 Zaštita RTK veze
 

@@ -151,18 +151,20 @@ Tapahtumaloki kirjaa hetken, jolloin se alkaa: **Leikkuri kohtasi vastusta — s
 
 ## 🛰 RTK-tarkkuusvahti — Keskeytys RTK-katkossa
 
-Keskeyttää leikkuun, kun **sijainnin laatu heikkenee** — huono näkyvyys taivaalle, ajelehtiva paikannus — ja jatkaa,
-kun se palautuu, jotta se ei leikkaa ollessaan epävarma siitä, missä se on.
+Keskeyttää leikkuun, kun **RTK katoaa** — ei paikannusta tai vain pelkkä GPS — ja jatkaa, kun se palautuu, jotta se ei
+leikkaa ollessaan epävarma siitä, missä se on.
 
 *(v2.14.9)* Sen kytkin, **Keskeytys RTK-katkossa** (Kartta → RTK-tarkkuus), on **sama kytkin kuin Keskeytys RTK-katkossa
 virallisessa Lymow-sovelluksessa**, ja leikkuri pitää sen: kytke se päälle tai pois kummassa tahansa, niin toinen näyttää saman. Kun se on päällä, leikkuri myös
 pysähtyy itse, jos RTK pysyy kadonneena (se ajaa ensin kameransa varassa enintään 30 minuuttia), ja Toolkit keskeyttää leikkuun
-heti, kun tarkkuus heikkenee alla olevien rajojen yli, ja jatkaa sitä, kun RTK on taas kunnossa. Kytkimen alla oleva rivi kertoo,
-mitä leikkuri ilmoittaa.
+heti, kun RTK katoaa, ja jatkaa sitä, kun RTK on taas kunnossa. Kytkimen alla oleva rivi kertoo, mitä leikkuri ilmoittaa.
 
-Vartija toimii itsenäisesti: Asetuksissa ei tarvitse olla mitään päällä. Valitset laukaisijat:
+Vahti toimii itsenäisesti: Asetuksissa ei tarvitse olla mitään päällä. Voit lisätä laukaisijoita *(v2.14.11)*:
 
-- **Keskeytä, jos tarkkuus on huonompi kuin** -liukusäädin
+- **Keskeytä myös heikolla tarkkuudella** — oletuksena pois — ja sen raja **Keskeytä, jos tarkkuus on huonompi kuin**: keskeytä,
+  kun leikkurilla on yhä RTK, mutta sen tarkkuusarvio on rajaa huonompi (RTK kiinnitetty -tilassa oleva leikkuri voi ilmoittaa
+  ±0,40 m puiden alla). Se pysyi päälläsi, jos olit muuttanut rajaa ennen versiota v2.14.11. Alueelle tai
+  käytävälle tallennettu raja on voimassa siellä joka tapauksessa.
 - **Keskeytä myös kelluvalla paikannuksella** (leikkurin Float-lukema, noin 40 cm)
 - **Keskeytä myös, kun ei paikannusta** (ei lainkaan satelliittipaikannusta tai vain pelkkä GPS metrien tarkkuudella). Arvioidaan kahdesta lukemasta: leikkurin paikannuslipusta ja RTK-vastaanottimen omasta tilasta, jota valvonta kysyy muutaman sekunnin välein — vastaanottimen tuore Kiinnitetty- tai Kelluva-lukema lasketaan paikannukseksi, koska lippu yksin näyttää Vain GPS 5–30 sekuntia jokaisen latausasemalta lähdön jälkeen, vaikka vastaanotin pysyy kiinnitettynä senttimetritarkkuudella (v2.2.2)
 
@@ -171,16 +173,29 @@ se tarvitsee, ja harmaan asetuksen napautus nimeää sen kytkimen. Ikkuna näytt
 jokainen tauko vahvistetaan leikkurin omalla Keskeytetty-tilalla, ja tauko, jonka vartija pidätti (ohitussäteen
 sisällä, telakoitumisen aikana) tai jota se ei voinut vahvistaa, kirjataan tapahtumalokiin.
 
-Rajat voi asettaa **alue- tai käytäväkohtaisesti** — tiukat tien vieressä, löysät avoimella pellolla —
-sekä **suoja-alueen latausaseman ympärillä**, jossa tarkistus ohitetaan (paikannus on yleensä huono
-aivan latausasemalla, ja ilman suoja-aluetta leikkuri ei koskaan pääsisi lähtemään). Katso
+Rajat voi asettaa **alue- tai käytäväkohtaisesti** — tiukat tien vieressä, löysät avoimella pellolla. Katso
 **[RTK- ja yhteyskartat](RTK-and-Link-Heat-Maps-fi)**.
+
+**Latausasema vajassa tai autotallissa** *(v2.14.11)*: paikannus on yleensä huono aivan latausasemalla, joten vahti ei koskaan keskeytä
+kartan **latausaseman käytävällä** eikä latausasemalta lähtiessä ennen leikkuun ensimmäistä hyvää paikannusta — asetusta ei
+tarvita. **Ohita latausaseman lähellä** lisää oman etäisyytesi (enintään 15 m). Latausaseman käytävälle tallentamasi raja
+on silti voimassa siellä.
 
 Jokainen keskeytys ja jatko **kirjataan sen hetkisen sijainnin ja tarkkuuden kanssa**.
 
 **Sinun sanasi ratkaisee aina** *(v2.8.1)*: kun painat **Peruuta**, **Keskeytä** tai **Latausasemalle** RTK- tai yhteysvahdin
 oman keskeytyksen aikana, vahti päästää irti — se ei jatka leikkuuta myöhemmin, kun signaali palaa. Tapahtumaloki
 kertoo sen (”Vahdin automaattinen jatko peruttu”).
+
+**Myös sinun jatkamisesi ratkaisee** *(v2.14.11)*: jatka leikkuria — virallisesta sovelluksesta, toisesta Toolkitista tai tästä — kun
+RTK- tai yhteysvahti pitää sitä keskeytettynä tai keskeyttäisi sen, niin vahti **väistyy** sen sijaan, että keskeyttäisi sen uudelleen. Se
+valvoo taas, kun sen signaali on ollut hyvä muutaman sekunnin tai leikkuri on taas latausasemalla. Tapahtumaloki sanoo ”Vahti
+väistyy” ja ”Vahti valvoo taas”.
+
+**Mitä näet näytöllä** *(v2.14.11)*: vahdin lähettämää ja leikkurin vastaanottamaa keskeytystä ei koskaan näytetä muodossa ”Komentoa ei voitu
+lähettää”, vaikka pilvi vahvistaisi sen hitaasti (esimerkiksi kun virallinen sovellus on auki samalla tilillä)
+— leikkurin oma Keskeytetty-tila on vastaus. Toistuva hälytys näkyy kerran, lukumäärän kanssa (×3). Jokainen muutos
+vahdin asetuksiin näkyy tapahtumalokissa vanhan ja uuden arvon kanssa.
 
 ## 📡 RTK-yhteysvahti
 

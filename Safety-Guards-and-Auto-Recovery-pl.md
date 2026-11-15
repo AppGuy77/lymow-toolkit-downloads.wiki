@@ -164,18 +164,20 @@ widzisz to kilka razy dziennie w jednym miejscu, jest tam przeszkoda albo krawę
 
 ## 🛰 Zabezpieczenie precyzji RTK — Pauza przy utracie RTK
 
-Wstrzymuje koszenie, gdy **jakość pozycji się pogarsza** — słaby widok nieba, dryfujący fix — i wznawia je,
-gdy wraca do normy, żeby kosiarka nie kosiła, gdy nie jest pewna, gdzie jest.
+Wstrzymuje koszenie, gdy **RTK zostanie utracone** — brak fixu albo tylko zwykły GPS — i wznawia je, gdy wróci, żeby kosiarka nie kosiła,
+gdy nie jest pewna, gdzie jest.
 
 *(v2.14.9)* Jego przełącznik, **Pauza przy utracie RTK** (Mapa → Precyzja RTK), to **ten sam przełącznik co Pauza przy utracie RTK w
 oficjalnej aplikacji Lymow**, przechowywany przez kosiarkę: włącz go lub wyłącz w jednym miejscu, a drugie to pokaże. Gdy jest włączony, kosiarka także
 sama się zatrzymuje, jeśli RTK pozostaje utracone (najpierw jedzie na kamerze przez maksymalnie 30 minut), a Toolkit wstrzymuje koszenie,
-gdy tylko precyzja spadnie poniżej poniższych limitów, i wznawia je, gdy RTK znów jest dobre. Wiersz pod przełącznikiem podaje,
-co zgłasza kosiarka.
+gdy tylko RTK zostanie utracone, i wznawia je, gdy RTK znów jest dobre. Wiersz pod przełącznikiem podaje, co zgłasza kosiarka.
 
-Zabezpieczenie działa samodzielnie: nic w Ustawieniach nie musi być do niego włączone. Ty wybierasz wyzwalacze:
+Zabezpieczenie działa samodzielnie: nic w Ustawieniach nie musi być do niego włączone. Możesz dodać wyzwalacze *(v2.14.11)*:
 
-- suwak **Wstrzymaj, gdy precyzja gorsza niż**
+- **Wstrzymuj też przy słabej precyzji** — domyślnie wyłączone — z limitem **Wstrzymaj, gdy precyzja gorsza niż**: wstrzymuje koszenie, gdy
+  kosiarka wciąż ma RTK, ale jej szacowana precyzja jest gorsza niż limit (kosiarka z RTK Fixed może pod drzewami zgłaszać
+  ±0,40 m). Pozostało włączone, jeśli limit był zmieniony przed v2.14.11. Limit zapisany dla strefy lub
+  kanału obowiązuje tam w każdym przypadku.
 - **Wstrzymuj też przy Fix Float** (odczyt Float kosiarki, około 40 cm)
 - **Wstrzymuj też przy Brak fix** (w ogóle brak fixu satelitarnego albo tylko zwykły GPS z dokładnością do metrów). Oceniane na podstawie
   dwóch odczytów: flagi pozycjonowania kosiarki i własnego stanu odbiornika RTK, o który zabezpieczenie pyta
@@ -188,16 +190,29 @@ przełącznika, którego potrzebuje, a stuknięcie wyszarzonej opcji podaje nazw
 zabezpieczenie widzi i co by zrobiło, każda pauza jest potwierdzana własnym stanem Wstrzymana kosiarki, a pauza, którą
 zabezpieczenie powstrzymało (w strefie pomijania przy stacji, podczas powrotu do stacji) albo której nie mogło potwierdzić, jest zapisywana w dzienniku zdarzeń.
 
-Progi można ustawić **dla każdej strefy lub kanału** — rygorystycznie przy drodze, łagodnie na otwartym polu —
-z **promieniem tolerancji wokół stacji**, w którym kontrola jest pomijana (fix jest zwykle słaby
-tuż przy stacji, a bez tej tolerancji kosiarka nigdy nie mogłaby z niej wyjechać). Zobacz
+Progi można ustawić **dla każdej strefy lub kanału** — rygorystycznie przy drodze, łagodnie na otwartym polu. Zobacz
 **[Mapy cieplne RTK i łącza](RTK-and-Link-Heat-Maps-pl)**.
+
+**Stacje w szopie lub garażu** *(v2.14.11)*: fix jest zwykle słaby tuż przy stacji, więc zabezpieczenie nigdy nie wstrzymuje koszenia na
+**kanale do stacji** na mapie ani podczas wyjazdu ze stacji aż do pierwszego dobrego fixu w danym koszeniu — bez żadnego ustawienia.
+**Pomiń przy stacji** dodaje Twoją własną odległość (do 15 m). Limit zapisany dla kanału do stacji
+nadal tam obowiązuje.
 
 Każda pauza i wznowienie są **zapisywane z lokalizacją i precyzją** z danej chwili.
 
 **Ty zawsze masz pierwszeństwo** *(v2.8.1)*: gdy naciśniesz **Anuluj**, **Wstrzymaj** lub **Do stacji**, kiedy zabezpieczenie RTK lub łącza
 utrzymuje własną pauzę, zabezpieczenie odpuszcza — nie wznowi kosiarki później, gdy sygnał wróci.
 Dziennik zdarzeń to odnotowuje („Automatyczne wznowienie zabezpieczenia porzucone”).
+
+**Twoje Wznów też ma pierwszeństwo** *(v2.14.11)*: wznów kosiarkę — z oficjalnej aplikacji, z innego Toolkita albo z tego — gdy
+zabezpieczenie RTK lub łącza utrzymuje pauzę albo by ją wstrzymało, a to zabezpieczenie **się zawiesza**, zamiast znów ją wstrzymać. Znów
+czuwa, gdy jego sygnał jest dobry przez kilka sekund albo kosiarka wróci do stacji. Dziennik zdarzeń podaje „Zabezpieczenie
+zawieszone” i „Zabezpieczenie znów czuwa”.
+
+**Co widzisz na ekranie** *(v2.14.11)*: pauza, którą wysłało zabezpieczenie i którą kosiarka przyjęła, nigdy nie jest pokazywana jako „Nie udało się
+wysłać polecenia”, nawet gdy chmura długo ją potwierdza (na przykład przy otwartej oficjalnej aplikacji na tym samym koncie)
+— odpowiedzią jest własny stan Wstrzymana kosiarki. Powtarzający się alert pojawia się raz, z licznikiem (×3). Każda zmiana
+ustawień zabezpieczenia trafia do dziennika zdarzeń ze starą i nową wartością.
 
 ## 📡 Zabezpieczenie łącza RTK
 

@@ -146,18 +146,20 @@ Notikumu žurnāls ieraksta brīdi, kad tas sākas: **Pļāvējs sastapa pretest
 
 ## 🛰 RTK precizitātes aizsargs — Pauze pie RTK zuduma
 
-Aptur pļaušanu, kad **pozīcijas kvalitāte pasliktinās** — slikta debesu redzamība, dreifējoša pozīcija — un turpina,
-kad tā atjaunojas, lai tas nepļauj, kamēr nav drošs, kur atrodas.
+Aptur pļaušanu, kad **RTK ir zudis** — nav pozīcijas vai ir tikai vienkāršs GPS — un turpina, kad tas atjaunojas, lai tas nepļauj,
+kamēr nav drošs, kur atrodas.
 
-*(v2.14.9)* Tā slēdzis **Pauze pie RTK zuduma** (Karte → RTK precizitāte) ir **tas pats slēdzis, kas «Pauze pie RTK zuduma» oficiālajā
-Lymow lietotnē**, un to tur pļāvējs: ieslēdziet vai izslēdziet to jebkurā no abām, un otra to rāda. Kad tas ir ieslēgts, pļāvējs arī
+*(v2.14.9)* Tā slēdzis **Pauze pie RTK zuduma** (Karte → RTK precizitāte) ir **tas pats slēdzis, kas «Pauze pie RTK zuduma»
+oficiālajā Lymow lietotnē**, un to tur pļāvējs: ieslēdziet vai izslēdziet to jebkurā no abām, un otra to rāda. Kad tas ir ieslēgts, pļāvējs arī
 apstājas pats, ja RTK paliek zudis (vispirms tas līdz 30 minūtēm brauc pēc savas kameras), un Toolkit aptur pļaušanu,
-tiklīdz precizitāte nokrīt pāri zemāk norādītajiem ierobežojumiem, un turpina to, kad RTK atkal ir labs. Rinda zem slēdža saka,
-ko ziņo pļāvējs.
+tiklīdz RTK zūd, un turpina to, kad RTK atkal ir labs. Rinda zem slēdža saka, ko ziņo pļāvējs.
 
-Aizsardzība darbojas patstāvīgi: Iestatījumos nekam nav jābūt ieslēgtam. Izraisītājus izvēlaties jūs:
+Aizsargs darbojas patstāvīgi: Iestatījumos tam nekam nav jābūt ieslēgtam. Varat pievienot izraisītājus *(v2.14.11)*:
 
-- slīdnis **Apturēt, ja precizitāte sliktāka par**
+- **Apturēt arī pie sliktas precizitātes** — pēc noklusējuma izslēgts — ar savu ierobežojumu **Apturēt, ja precizitāte sliktāka par**: apturēt, kamēr
+  pļāvējam vēl ir RTK, bet tā precizitātes novērtējums ir sliktāks par ierobežojumu (pļāvējs ar RTK fiksēts zem kokiem var ziņot
+  ±0,40 m). Tas palika ieslēgts, ja ierobežojumu bijāt mainījis pirms v2.14.11. Zonai vai kanālam saglabāts ierobežojums
+  tur ir spēkā jebkurā gadījumā.
 - **Apturēt arī pie Float pozīcijas** (pļāvēja Float rādījums, aptuveni 40 cm)
 - **Apturēt arī, ja nav pozīcijas** (vispār nav satelītu fiksācijas vai ir tikai vienkāršs GPS ar metru precizitāti). Vērtē pēc diviem rādījumiem: pļāvēja pozicionēšanas karodziņa un paša RTK uztvērēja stāvokļa, ko uzraugs vaicā ik pēc dažām sekundēm — uztvērēja svaigs Fiksēts vai Float rādījums skaitās kā fiksācija, jo karodziņš viens pats pēc katras izbraukšanas no bāzes 5–30 sekundes rāda Tikai GPS, kamēr uztvērējs paliek Fiksēts ar centimetru precizitāti (v2.2.2)
 
@@ -166,16 +168,29 @@ vajadzīgs, un pieskāriens pelēkai opcijai nosauc šo slēdzi. Logs tiešraid�
 katru pauzi apstiprina paša pļāvēja stāvoklis Pauzē, un pauze, ko aizsardzība aizturēja (stacijas izlaišanas rādiusā,
 kamēr pļāvējs dodas uz staciju) vai nevarēja apstiprināt, tiek ierakstīta notikumu žurnālā.
 
-Sliekšņus var iestatīt **katrai zonai vai kanālam** — stingri gar ceļu, vaļīgi atklātā laukā —
-ar **atlaides rādiusu ap staciju**, kurā pārbaude tiek izlaista (pozīcija tieši pie stacijas parasti ir vāja,
-un bez atlaides pļāvējs nekad nevarētu izbraukt). Skatiet
+Sliekšņus var iestatīt **katrai zonai vai kanālam** — stingri gar ceļu, vaļīgi atklātā laukā. Skatiet
 **[RTK un savienojuma karstuma kartes](RTK-and-Link-Heat-Maps-lv)**.
+
+**Stacijas šķūnī vai garāžā** *(v2.14.11)*: pozīcija tieši pie stacijas parasti ir vāja, tāpēc aizsargs nekad neaptur pļāvēju
+kartes **stacijas kanālā**, ne arī izbraucot no stacijas līdz pļaušanas pirmajai labajai pozīcijai — iestatījums nav
+vajadzīgs. **Izlaist stacijas tuvumā** pievieno jūsu paša izvēlētu attālumu (līdz 15 m). Stacijas kanālam saglabāts ierobežojums
+tur joprojām ir spēkā.
 
 Katra pauze un turpināšana tiek **reģistrēta ar atrašanās vietu un precizitāti** tajā brīdī.
 
 **Jūsu vārds vienmēr ir noteicošais** *(v2.8.1)*: ja nospiežat **Atcelt**, **Pauze** vai **Uz staciju**, kamēr RTK vai savienojuma aizsargs
 tur savu pauzi, aizsargs atkāpjas — tas vēlāk neliks pļāvējam turpināt, kad signāls atgriezīsies. Notikumu
 žurnāls to norāda («Aizsarga automātiskā turpināšana atcelta»).
+
+**Arī jūsu Turpināt ir noteicošais** *(v2.14.11)*: turpiniet pļāvēja darbu — no oficiālās lietotnes, cita Toolkit vai šī — kamēr
+RTK vai savienojuma aizsargs to tur pauzē vai apturētu, un šis aizsargs **atkāpjas**, nevis aptur to atkal. Tas atkal
+uzrauga, tiklīdz tā signāls dažas sekundes ir bijis labs vai pļāvējs ir atpakaļ stacijā. Notikumu žurnāls norāda «Aizsargs
+atkāpjas» un «Aizsargs atkal uzrauga».
+
+**Ko redzat ekrānā** *(v2.14.11)*: pauze, ko aizsargs nosūtīja un pļāvējs pieņēma, nekad netiek rādīta kā «Komandu neizdevās
+nosūtīt», pat ja mākonis to apstiprina lēni (piemēram, ja oficiālā lietotne ir atvērta tajā pašā kontā)
+— atbilde ir paša pļāvēja stāvoklis Pauzē. Atkārtots brīdinājums tiek rādīts vienreiz, ar skaitu (×3). Katra aizsarga
+iestatījumu izmaiņa ir notikumu žurnālā ar veco un jauno vērtību.
 
 ## 📡 RTK savienojuma aizsargs
 

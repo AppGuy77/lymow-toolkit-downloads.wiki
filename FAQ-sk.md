@@ -115,9 +115,10 @@ na overenom hluchom mieste LoRa, kde sa kosačka spoľahlivo orientuje kamerou. 
 víťazí najprísnejšie nastavenie. Pozrite **[Teplotné mapy RTK a spojenia](RTK-and-Link-Heat-Maps-sk)**.
 
 **Moja stanica je v garáži a kosačka nevyjde. Čo mám nastaviť?**
-Zvýšte **Preskočiť blízko stanice** — je k dispozícii pre ochranu presnosti aj ochranu spojenia, až do
-15 m. Vnútri tohto polomeru ochrany mlčia, a to je správne: vlastné dokovanie a výjazd Lymow používajú kameru, nie
-satelitný fix.
+Od v2.14.11 ju ochrana presnosti sama nechá na pokoji na prechode k stanici a pri výjazde zo stanice
+až do prvého dobrého fixu. Ak sa aj tak zastavuje, zvýšte **Preskočiť blízko stanice** — je k dispozícii pre ochranu presnosti
+aj ochranu spojenia, až do 15 m. Vnútri tohto polomeru ochrany mlčia, a to je správne: vlastné dokovanie a
+výjazd Lymow používajú kameru, nie satelitný fix.
 
 **Otvoril som okno nastavení, len aby som sa pozrel, a teraz sa mi nastavenia zmenili.**
 Použite **Zrušiť** namiesto Hotovo — každé okno nastavení ho má a vráti všetko presne

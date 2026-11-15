@@ -329,8 +329,13 @@ išsaugoma, todėl po kiekvieno pakartotinio prisijungimo ir paleidimo iš naujo
 po paleidimo iš naujo.
 
 **Ji neišvažiuoja iš stotelės.** Jei stotelė stovi garaže, daržinėje ar visai prie namo sienos,
-ir pozicija, ir radijo ryšys būtent ten yra prasti. Padidinkite **Praleisti prie stotelės** — abi apsaugos turi
-tokį nustatymą, iki 15 m.
+ir fiksacija, ir radijo ryšys būtent ten yra prasti. Nuo v2.14.11 tikslumo apsauga pati praleidžia stotelės koridorių ir
+išvažiavimą, kol gaunama pirmoji gera fiksacija; jei reikia daugiau arba ryšio apsaugai, padidinkite **Praleisti
+prie stotelės** — abi apsaugos turi tokį nustatymą, iki 15 m.
+
+**Paspaudžiu Tęsti, o ji iškart vėl sustoja.** Iki v2.14.11 RTK apsauga pristabdydavo ką tik jūsų pratęstą vejapjovę, kol
+fiksacija dar buvo bloga — net ir pratęstą iš oficialios programėlės. Nuo v2.14.11 paspaudus Tęsti apsauga pasitraukia, kol signalas
+vėl bus geras; atnaujinkite.
 
 **Praėjus kelioms sekundėms po išvažiavimo iš stotelės ji sustojo su „Tik GPS“ ekrane, o oficiali programėlė rodė Fiksuota.** Iki v2.2.2 tikslumo apsauga vertino tik vejapjovės pozicionavimo žymę, o ši žymė po kiekvieno išvažiavimo 5–30 sekundžių rodo Tik GPS, nors RTK imtuvas lieka Fiksuota centimetrų tikslumu. Nuo v2.2.2 sprendimas priimamas pagal abu rodmenis, todėl atnaujinkite. Jei tai kartojasi, atidarykite RTK žurnalus: eilutė su **Poz. kokybė** 1 ir **RTK** 2 yra būtent tas įdubimas, už kurį laidavo imtuvas; eilutė su **Pozicija** 0 arba 1 ir **RTK** 0 yra tikras fiksacijos praradimas toje vietoje.
 

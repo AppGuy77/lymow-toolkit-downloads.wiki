@@ -151,18 +151,20 @@ Il registro eventi annota il momento in cui inizia: **Il robot ha incontrato res
 
 ## 🛰 Protezione precisione RTK — Pausa in caso di perdita RTK
 
-Mette in pausa il taglio quando **la qualità della posizione peggiora** — cielo poco visibile, posizione che deriva — e riprende
-quando si ripristina, così non taglia mentre non è sicuro di dove si trova.
+Mette in pausa il taglio quando **l'RTK viene perso** — nessuna posizione, o solo GPS semplice — e riprende quando si ripristina, così non taglia
+mentre non è sicuro di dove si trova.
 
 *(v2.14.9)* Il suo interruttore, **Pausa in caso di perdita RTK** (Mappa → Precisione RTK), è **lo stesso interruttore di Pausa in caso di perdita RTK
 nell'app ufficiale Lymow**, memorizzato sul robot: attivalo o disattivalo in uno dei due e l'altro lo mostra. Se attivo, il robot si
 ferma anche da solo se l'RTK resta perso (prima procede guidato dalla sua telecamera per un massimo di 30 minuti), e il Toolkit mette in pausa il taglio
-non appena la precisione scende oltre i limiti qui sotto e lo riprende quando l'RTK torna buono. La riga sotto l'interruttore dice
-cosa riporta il robot.
+non appena l'RTK viene perso e lo riprende quando l'RTK torna buono. La riga sotto l'interruttore dice cosa riporta il robot.
 
-La protezione funziona da sola: nulla nelle Impostazioni deve essere attivo. Scegli tu gli inneschi:
+La protezione funziona da sola: nulla nelle Impostazioni deve essere attivo. Puoi aggiungere degli inneschi *(v2.14.11)*:
 
-- un cursore **Pausa se la precisione è peggiore di**
+- **Pausa anche con precisione scarsa** — disattivata per impostazione predefinita — con il suo limite **Pausa se la precisione è peggiore di**: mette in pausa mentre
+  il robot ha ancora l'RTK ma la sua stima di precisione è peggiore del limite (un robot con RTK fisso può riportare
+  ±0,40 m sotto gli alberi). È rimasta attiva per te se avevi cambiato il limite prima della v2.14.11. Un limite salvato su una zona o
+  un corridoio vale lì in ogni caso.
 - **Pausa anche con posizione Float** (la lettura Float del robot, circa 40 cm)
 - **Pausa anche con nessuna posizione** (nessuna posizione satellitare, o solo GPS semplice preciso al metro). Giudicata da due letture: l'indicatore di posizionamento del robot e lo stato del ricevitore RTK stesso, richiesto dalla protezione ogni pochi secondi — una lettura recente Fisso o Float del ricevitore conta come posizione, perché l'indicatore da solo mostra Solo GPS per 5-30 secondi dopo ogni partenza dalla base mentre il ricevitore resta Fisso con precisione centimetrica (v2.2.2)
 
@@ -172,16 +174,29 @@ mostra dal vivo cosa la protezione vede e farebbe, ogni pausa è confermata dall
 pausa che la protezione ha trattenuto (nel raggio di esclusione della base, durante l’aggancio) o non ha potuto
 confermare viene scritta nel registro eventi.
 
-Le soglie possono essere impostate **per zona o per corridoio** — severe accanto a una strada, permissive in campo aperto —
-con un **raggio di tolleranza attorno alla base** dove il controllo viene saltato (la posizione è normalmente scadente
-proprio alla base, e senza la tolleranza il robot non potrebbe mai uscire). Vedi
+Le soglie possono essere impostate **per zona o per corridoio** — severe accanto a una strada, permissive in campo aperto. Vedi
 **[Mappe di calore RTK e collegamento](RTK-and-Link-Heat-Maps-it)**.
+
+**Basi in un capanno o in un garage** *(v2.14.11)*: la posizione è normalmente scarsa proprio alla base, quindi la protezione non mette mai in pausa sul
+**corridoio di rientro** della mappa, né durante l'uscita dalla base fino alla prima posizione buona del taglio — senza bisogno di
+impostazioni. **Salta vicino alla base** aggiunge una distanza scelta da te (fino a 15 m). Un limite che hai salvato sul corridoio di rientro
+vale comunque lì.
 
 Ogni pausa e ogni ripresa vengono **registrate con la posizione e la precisione** di quel momento.
 
 **Vinci sempre tu** *(v2.8.1)*: quando premi **Annulla**, **Pausa** o **Alla base** mentre la protezione RTK o quella del collegamento
 mantiene una propria pausa, la protezione si fa da parte — non farà ripartire il robot più tardi, quando il segnale torna. Il
 registro eventi lo indica («Ripresa automatica della protezione abbandonata»).
+
+**Vince anche il tuo Riprendi** *(v2.14.11)*: fai ripartire il robot — dall'app ufficiale, da un altro Toolkit o da questo — mentre
+la protezione RTK o quella del collegamento mantiene una pausa o la metterebbe, e quella protezione **si sospende** invece di rimetterlo in pausa. Torna
+a sorvegliare quando il suo segnale è rimasto buono per qualche secondo, o quando il robot è di nuovo sulla base. Il registro eventi indica «Protezione
+sospesa» e «Protezione di nuovo attiva».
+
+**Cosa vedi sullo schermo** *(v2.14.11)*: una pausa che la protezione ha inviato e il robot ha eseguito non viene mai mostrata come «Non è stato possibile
+inviare un comando», anche quando il cloud è lento a confermarla (per esempio con l'app ufficiale aperta sullo stesso account)
+— la risposta è lo stato In pausa del robot stesso. Un avviso che si ripete compare una sola volta, con un conteggio (×3). Ogni modifica alle
+impostazioni di una protezione è nel registro eventi con il valore vecchio e quello nuovo.
 
 ## 📡 Protezione collegamento RTK
 

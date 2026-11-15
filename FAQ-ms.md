@@ -115,9 +115,10 @@ tempat mati LoRa yang disahkan di mana pemotong rumput menjejak dengan baik meng
 tetapan yang paling ketat diguna pakai. Lihat **[Peta Haba RTK dan Pautan](RTK-and-Link-Heat-Maps-ms)**.
 
 **Dok saya di dalam garaj dan pemotong rumput tidak mahu keluar. Apakah yang perlu saya tetapkan?**
-Naikkan **Langkau berhampiran dok** — tersedia untuk pelindung ketepatan dan pelindung pautan, sehingga
-15 m. Dalam jejari itu pelindung kekal senyap, dan itu betul: proses masuk dan keluar dok Lymow sendiri
-menggunakan kamera, bukan kunci satelit.
+Sejak v2.14.11 pelindung ketepatan sudah membiarkannya pada saluran dok dan semasa pemanduan keluar dari dok
+sehingga kunci baik yang pertama. Jika ia masih berhenti, naikkan **Langkau berhampiran dok** — tersedia untuk pelindung ketepatan
+dan pelindung pautan, sehingga 15 m. Dalam jejari itu pelindung kekal senyap, dan itu betul: proses masuk dan
+keluar dok Lymow sendiri menggunakan kamera, bukan kunci satelit.
 
 **Saya membuka tetingkap tetapan hanya untuk melihat dan kini tetapan saya berubah.**
 Gunakan **Batal** dan bukan Selesai — setiap tetingkap tetapan mempunyainya, dan ia mengembalikan segala-galanya tepat

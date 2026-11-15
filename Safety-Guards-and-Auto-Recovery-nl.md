@@ -152,18 +152,20 @@ Het gebeurtenislogboek legt het moment vast waarop het begint: **Maaier voelde w
 
 ## 🛰 RTK-nauwkeurigheidsbewaking — Pauzeren bij RTK-verlies
 
-Pauzeert de maaibeurt als de **positiekwaliteit verslechtert** — slecht zicht op de hemel, een wegdrijvende fix — en hervat
-als die herstelt, zodat hij niet maait terwijl hij niet zeker weet waar hij is.
+Pauzeert de maaibeurt als **RTK wegvalt** — geen fix, of alleen kale gps — en hervat als het herstelt, zodat hij niet maait
+terwijl hij niet zeker weet waar hij is.
 
 *(v2.14.9)* De schakelaar ervan, **Pauzeren bij RTK-verlies** (Kaart → RTK-nauwkeurigheid), is **dezelfde schakelaar als Pauzeren bij RTK-verlies in de
-officiële Lymow-app**, opgeslagen op de maaier: zet hem in de een aan of uit en de ander toont het. Staat hij aan, dan stopt de maaier ook
+officiële Lymow-app**, opgeslagen op de maaier: zet hem in een van beide aan of uit en de andere laat het zien. Als hij aan staat, stopt de maaier ook
 zelf als RTK weg blijft (hij rijdt eerst maximaal 30 minuten op zijn camera), en pauzeert de Toolkit de maaibeurt
-zodra de nauwkeurigheid onder de limieten hieronder zakt en hervat hem als RTK weer goed is. De regel onder de schakelaar zegt
-wat de maaier meldt.
+zodra RTK wegvalt en hervat hem als RTK weer goed is. De regel onder de schakelaar zegt wat de maaier meldt.
 
-De beveiliging werkt op zichzelf: er hoeft niets in Instellingen aan te staan. Jij kiest de triggers:
+De bewaking werkt op zichzelf: er hoeft niets in Instellingen aan te staan. Je kunt triggers toevoegen *(v2.14.11)*:
 
-- een schuifregelaar **Pauzeren als de nauwkeurigheid slechter is dan**
+- **Ook pauzeren bij slechte nauwkeurigheid** — standaard uit — met de limiet **Pauzeren als de nauwkeurigheid slechter is dan**: pauzeert zolang
+  de maaier nog RTK heeft, maar zijn geschatte nauwkeurigheid slechter is dan de limiet (een maaier met RTK Fixed kan onder bomen
+  ±0,40 m melden). Deze optie bleef bij jou aan als je de limiet vóór v2.14.11 had gewijzigd. Een limiet die voor een zone of
+  doorgang is opgeslagen, geldt daar hoe dan ook.
 - **Ook pauzeren bij Float-fix** (de Float-meting van de maaier, ongeveer 40 cm)
 - **Ook pauzeren bij Geen fix** (helemaal geen satellietfix, of alleen kale gps op meters nauwkeurig). Beoordeeld uit twee metingen: de positioneringsvlag van de maaier en de eigen status van de RTK-ontvanger, die de bewaking elke paar seconden opvraagt — een verse Fixed- of Float-melding van de ontvanger telt als fix, want de vlag alleen toont na elk vertrek van het dock 5 tot 30 seconden Alleen gps terwijl de ontvanger met centimeterprecisie op Fixed blijft (v2.2.2)
 
@@ -173,16 +175,29 @@ beveiliging ziet en zou doen, elke pauze wordt bevestigd door de eigen Gepauzeer
 die de beveiliging tegenhield (binnen de overslastraal, tijdens het aankoppelen) of niet kon bevestigen, komt in het
 gebeurtenislog.
 
-Drempels kunnen **per zone of doorgang** worden ingesteld — streng naast een weg, soepel in het open veld —
-met een **uitzonderingsstraal rond het laadstation** waar de controle wordt overgeslagen (de fix is normaal gesproken slecht
-vlak bij het laadstation, en zonder die uitzondering zou de maaier nooit kunnen vertrekken). Zie
+Drempels kunnen **per zone of doorgang** worden ingesteld — streng naast een weg, soepel in het open veld. Zie
 **[RTK- en verbindingskaarten](RTK-and-Link-Heat-Maps-nl)**.
+
+**Laadstations in een schuur of garage** *(v2.14.11)*: vlak bij het laadstation is de fix normaal gesproken slecht, dus pauzeert de bewaking nooit op
+de **doorgang naar het laadstation** van de kaart, en ook niet op de rit weg van het laadstation tot de eerste goede fix van de maaibeurt — zonder dat je iets
+hoeft in te stellen. **Bij het laadstation overslaan** voegt een eigen afstand toe (tot 15 m). Een limiet die je op de doorgang naar het laadstation hebt opgeslagen,
+geldt daar nog steeds.
 
 Elke pauze en hervatting wordt **gelogd met de locatie en de nauwkeurigheid** van dat moment.
 
 **Jij wint altijd** *(v2.8.1)*: als je op **Annuleren**, **Pauzeren** of **Laadstation** drukt terwijl de RTK- of verbindingsbewaking
 zijn eigen pauze vasthoudt, laat de bewaking los — hij hervat de maaier later niet als het signaal terugkomt. Het
 gebeurtenislogboek meldt dat („Automatisch hervatten door de bewaking vervallen”).
+
+**Ook jouw Hervatten wint** *(v2.14.11)*: hervat je de maaier — vanuit de officiële app, een andere Toolkit of deze — terwijl
+de RTK- of verbindingsbewaking een pauze vasthoudt of zou pauzeren, dan **trekt die bewaking zich terug** in plaats van hem opnieuw te pauzeren. Hij bewaakt
+weer zodra zijn signaal een paar seconden goed is geweest, of de maaier weer op zijn laadstation staat. Het gebeurtenislogboek meldt „Bewaking
+trekt zich terug” en „Bewaking weer actief”.
+
+**Wat je op het scherm ziet** *(v2.14.11)*: een pauze die de bewaking verstuurde en die de maaier uitvoerde, wordt nooit getoond als „Een opdracht kon
+niet worden verstuurd”, ook niet als de cloud traag bevestigt (bijvoorbeeld als de officiële app op hetzelfde account open is)
+— de eigen Gepauzeerd-status van de maaier is het antwoord. Een melding die zich herhaalt, verschijnt één keer, met een aantal (×3). Elke wijziging in de
+instellingen van een bewaking staat in het gebeurtenislogboek, met de oude en de nieuwe waarde.
 
 ## 📡 RTK-verbindingsbewaking
 

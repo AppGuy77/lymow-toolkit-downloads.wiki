@@ -327,8 +327,13 @@ enregistrée, si bien qu'elle repassait à 0 à chaque reconnexion et redémarra
 après un redémarrage.
 
 **Elle ne veut pas quitter la station.** Si la station se trouve dans un garage, une grange ou collée à la maison, la
-position satellite et la liaison radio sont toutes deux mauvaises à cet endroit précis. Augmentez **Ignorer près de la station** — les deux protections en
-ont un, jusqu'à 15 m.
+position satellite et la liaison radio sont toutes deux mauvaises à cet endroit précis. Depuis la v2.14.11, la protection de précision ignore d'elle-même le passage d'accostage et
+la sortie de la station jusqu'à la première bonne position ; au-delà, ou pour la protection de liaison, augmentez **Ignorer près de la station**
+— les deux protections en ont un, jusqu'à 15 m.
+
+**Je la relance et elle se remet aussitôt en pause.** Avant la v2.14.11, la protection RTK remettait en pause une tondeuse que vous veniez de relancer alors que
+la position était encore mauvaise — y compris depuis l'application officielle. Depuis la v2.14.11, appuyer sur Reprendre met la protection en retrait jusqu'à ce que le signal soit
+redevenu bon ; mettez à jour.
 
 **La tondeuse s'est mise en pause quelques secondes après avoir quitté la station avec « GPS seul » à l'écran, et l'application officielle disait Fixe.** Avant la v2.2.2, la protection de précision ne jugeait que l'indicateur de positionnement de la tondeuse, et cet indicateur affiche GPS seul pendant 5 à 30 secondes après chaque départ alors que le récepteur RTK reste Fixe avec une précision centimétrique. Depuis la v2.2.2, le verdict vient des deux lectures : mettez à jour. Si cela se reproduit, ouvrez les journaux RTK : une ligne avec **Qual. pos.** 1 et **RTK** 2 est ce creux, garanti par le récepteur ; une ligne avec **Position** 0 ou 1 et **RTK** 0 est une vraie perte de position à cet endroit.
 

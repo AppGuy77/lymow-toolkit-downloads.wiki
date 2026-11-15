@@ -147,18 +147,20 @@ Hændelsesloggen registrerer det øjeblik, det begynder: **Plæneklipperen mødt
 
 ## 🛰 RTK-præcisionsvagt — Pause ved RTK-tab
 
-Sætter klipningen på pause, når **positionskvaliteten forringes** — dårligt udsyn til himlen, driftende fix — og genoptager,
-når den genopretter sig, så den ikke klipper, mens den er usikker på, hvor den er.
+Sætter klipningen på pause, når **RTK er tabt** — intet fix eller kun almindelig GPS — og genoptager, når RTK vender tilbage, så den ikke
+klipper, mens den er usikker på, hvor den er.
 
 *(v2.14.9)* Dens kontakt, **Pause ved RTK-tab** (Kort → RTK-præcision), er den **samme kontakt som Pause ved RTK-tab i den
 officielle Lymow-app**, gemt på plæneklipperen: slå den til eller fra det ene sted, så viser det andet det. Når den er til, stopper plæneklipperen også
 af sig selv, hvis RTK forbliver tabt (den kører først på sit kamera i op til 30 minutter), og Toolkittet sætter klipningen på pause,
-så snart præcisionen falder ud over grænserne nedenfor, og genoptager den, når RTK er god igen. Linjen under kontakten siger,
-hvad plæneklipperen rapporterer.
+så snart RTK er tabt, og genoptager den, når RTK er god igen. Linjen under kontakten siger, hvad plæneklipperen rapporterer.
 
-Værnet virker af sig selv: intet i Indstillinger behøver at være slået til. Du vælger udløserne:
+Vagten virker af sig selv: intet i Indstillinger behøver at være slået til for den. Du kan tilføje udløsere *(v2.14.11)*:
 
-- en skyder **Sæt på pause, hvis præcisionen er dårligere end**
+- **Sæt også på pause ved dårlig præcision** — slået fra som standard — med sin grænse **Sæt på pause, hvis præcisionen er dårligere end**: sæt på pause, mens
+  plæneklipperen stadig har RTK, men dens præcisionsestimat er dårligere end grænsen (en plæneklipper med RTK fast kan melde
+  ±0,40 m under træer). Den forblev slået til for dig, hvis du havde ændret grænsen før v2.14.11. En grænse, der er gemt på en zone eller
+  kanal, gælder dér under alle omstændigheder.
 - **Sæt også på pause ved Float-fix** (plæneklipperens Float-måling, cirka 40 cm)
 - **Sæt også på pause ved intet fix** (slet intet satellitfix, eller kun almindelig GPS med meters præcision). Bedømt ud fra to målinger: plæneklipperens positioneringsflag og RTK-modtagerens egen status, som overvågningen spørger om med få sekunders mellemrum — en frisk Fast- eller Float-måling fra modtageren tæller som fix, fordi flaget alene viser Kun GPS i 5 til 30 sekunder efter hver afgang fra ladestationen, mens modtageren bliver på Fast med centimeterpræcision (v2.2.2)
 
@@ -167,16 +169,29 @@ kontakt, den kræver, og et tryk på en nedtonet indstilling nævner den kontakt
 ville gøre, hver pause bekræftes af plæneklipperens egen Pause-tilstand, og en pause, som værnet holdt tilbage (inden
 for undtagelsesradius, under docking) eller ikke kunne bekræfte, skrives i hændelsesloggen.
 
-Tærskler kan sættes **per zone eller kanal** — strenge ved en vej, løse på den åbne mark —
-med en **friradius omkring ladestationen**, hvor kontrollen springes over (fixet er normalt dårligt
-lige ved ladestationen, og uden friradiussen kunne plæneklipperen aldrig køre af sted). Se
+Tærskler kan sættes **per zone eller kanal** — strenge ved en vej, løse på den åbne mark. Se
 **[RTK- og forbindelsesvarmekort](RTK-and-Link-Heat-Maps-da)**.
+
+**Ladestationer i et skur eller en garage** *(v2.14.11)*: fixet er normalt dårligt lige ved ladestationen, så vagten sætter aldrig på pause på
+kortets **kanal til ladestationen** og heller ikke på vejen ud fra ladestationen indtil klipningens første gode fix — ingen indstilling
+nødvendig. **Spring over nær ladestationen** lægger en afstand efter eget valg til (op til 15 m). En grænse, du har gemt på kanalen til
+ladestationen, gælder stadig dér.
 
 Hver pause og genoptagelse **logges med stedet og præcisionen** på det tidspunkt.
 
 **Du vinder altid** *(v2.8.1)*: trykker du på **Annuller**, **Pause** eller **Ladestation**, mens RTK- eller forbindelsesvagten
 holder sin egen pause, giver vagten slip — den genoptager ikke plæneklipperen senere, når signalet kommer tilbage.
 Hændelsesloggen siger det („Vagtens automatiske genoptagelse opgivet“).
+
+**Også din genoptagelse vinder** *(v2.14.11)*: genoptag plæneklipperen — fra den officielle app, et andet Toolkit eller dette — mens
+RTK- eller forbindelsesvagten holder pausen eller ville sætte den på pause, og vagten **holder inde** i stedet for at sætte den på pause igen.
+Den holder øje igen, når dens signal har været godt i nogle sekunder, eller plæneklipperen er tilbage i ladestationen. Hændelsesloggen
+siger „Vagten holder inde“ og „Vagten holder øje igen“.
+
+**Hvad du ser på skærmen** *(v2.14.11)*: en pause, som vagten sendte, og som plæneklipperen tog imod, vises aldrig som
+„En kommando kunne ikke sendes“, selv når skyen er langsom til at bekræfte den (for eksempel med den officielle app åben på samme konto)
+— plæneklipperens egen tilstand På pause er svaret. En advarsel, der gentager sig, vises én gang med et antal (×3). Hver ændring af en
+vagts indstillinger står i hændelsesloggen med den gamle og den nye værdi.
 
 ## 📡 RTK-forbindelsesvagt
 

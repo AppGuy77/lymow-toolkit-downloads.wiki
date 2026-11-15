@@ -162,18 +162,20 @@ to vidite večkrat na dan na istem mestu, je tam ovira ali rob, ob katerega se k
 
 ## 🛰 Varovalo natančnosti RTK — Premor ob izgubi RTK
 
-Začasno ustavi košnjo, ko se **kakovost položaja poslabša** — slab pogled na nebo, fiks, ki se premika — in nadaljuje,
-ko se obnovi, da kosilnica ne kosi, medtem ko ni prepričana, kje je.
+Začasno ustavi košnjo, ko se **RTK izgubi** — ni fiksa ali je le navaden GPS — in jo nadaljuje, ko se obnovi, da kosilnica ne kosi,
+medtem ko ni prepričana, kje je.
 
 *(v2.14.9)* Njegovo stikalo, **Premor ob izgubi RTK** (Zemljevid → Natančnost RTK), je **isto stikalo kot Premor ob izgubi RTK v
 uradni aplikaciji Lymow**, hrani pa ga kosilnica: vklopite ali izklopite ga v eni in druga to pokaže. Ko je vklopljeno, se kosilnica
 tudi sama ustavi, če RTK ostane izgubljen (najprej do 30 minut vozi s pomočjo kamere), Toolkit pa začasno ustavi košnjo,
-brž ko natančnost pade čez spodnje omejitve, in jo nadaljuje, ko je RTK spet dober. Vrstica pod stikalom pove,
-kaj sporoča kosilnica.
+brž ko se RTK izgubi, in jo nadaljuje, ko je RTK spet dober. Vrstica pod stikalom pove, kaj sporoča kosilnica.
 
-Varovalo deluje samostojno: v Nastavitvah ni treba ničesar vklopiti. Sprožilce izberete sami:
+Varovalo deluje samostojno: v Nastavitvah ni treba ničesar vklopiti. Dodate lahko sprožilce *(v2.14.11)*:
 
-- drsnik **»Premor, če je natančnost slabša od«**
+- **Premor tudi ob slabi natančnosti** — privzeto izklopljeno — z omejitvijo **Premor, če je natančnost slabša od**: premor, ko
+  ima kosilnica še RTK, a je njena ocena natančnosti slabša od omejitve (kosilnica s fiksom RTK Fiksno lahko pod drevesi sporoča
+  ±0,40 m). Vklopljeno je ostalo, če ste omejitev spremenili pred v2.14.11. Omejitev, shranjena za območje ali
+  kanal, tam velja v vsakem primeru.
 - **Premor tudi ob plavajočem fiksu** (odčitek Plavajoče kosilnice, približno 40 cm)
 - **Premor tudi brez fiksa** (sploh ni satelitskega fiksa ali le navaden GPS z natančnostjo nekaj metrov). Presoja se iz
   dveh odčitkov: zastavice položaja kosilnice in lastnega stanja sprejemnika RTK, ki ga varovalo zahteva
@@ -186,16 +188,29 @@ stikala, ki ga potrebuje, tap na zatemnjeno možnost pa to stikalo poimenuje. Ok
 varovalo vidi in kaj bi storilo, vsak premor potrdi lastno stanje Začasno ustavljeno kosilnice, premor, ki ga je
 varovalo zadržalo (znotraj preskoka ob postaji, med vračanjem na postajo) ali ga ni moglo potrditi, pa se zapiše v dnevnik dogodkov.
 
-Pragove lahko nastavite **za vsako območje ali kanal** — strogo ob cesti, ohlapno na odprtem polju —
-z **varnostnim polmerom okoli postaje**, kjer se preverjanje preskoči (fiks je ob sami postaji običajno
-slab, in brez tega se kosilnica nikoli ne bi mogla odpeljati). Glejte
+Pragove lahko nastavite **za vsako območje ali kanal** — strogo ob cesti, ohlapno na odprtem polju. Glejte
 **[Toplotne karte RTK in povezave](RTK-and-Link-Heat-Maps-sl)**.
+
+**Postaje v lopi ali garaži** *(v2.14.11)*: fiks je ob sami postaji običajno slab, zato varovalo nikoli ne ustavi košnje na
+**kanalu do postaje** na zemljevidu niti med vožnjo od postaje do prvega dobrega fiksa košnje — nastavitev ni
+potrebna. **Preskoči blizu postaje** doda še lastno razdaljo (do 15 m). Omejitev, ki ste jo shranili za kanal do postaje,
+tam še vedno velja.
 
 Vsak premor in nadaljevanje se **zabeležita z lokacijo in natančnostjo** v tistem trenutku.
 
 **Zadnjo besedo imate vedno vi** *(v2.8.1)*: ko pritisnete **Prekliči**, **Premor** ali **Na postajo**, medtem ko varovalo RTK ali
 povezave zadržuje svoj premor, varovalo popusti — kosilnice pozneje, ko se signal vrne, ne bo nadaljevalo.
 Dnevnik dogodkov to pove (»Samodejno nadaljevanje varovala opuščeno«).
+
+**Zmaga tudi vaš ukaz Nadaljuj** *(v2.14.11)*: nadaljujte košnjo — iz uradne aplikacije, drugega Toolkita ali tega — medtem ko
+varovalo RTK ali povezave zadržuje premor ali bi ga sprožilo, in to varovalo se **umakne**, namesto da bi kosilnico znova ustavilo. Znova
+bdi, ko je njegov signal nekaj sekund dober ali ko je kosilnica spet na postaji. Dnevnik dogodkov pove »Varovalo
+se umika« in »Varovalo znova bdi«.
+
+**Kaj vidite na zaslonu** *(v2.14.11)*: premor, ki ga je poslalo varovalo in ga je kosilnica izvedla, se nikoli ne prikaže kot »Ukaza ni bilo
+mogoče poslati«, tudi ko ga oblak počasi potrdi (na primer, ko je na istem računu odprta uradna aplikacija)
+— odgovor je lastno stanje Začasno ustavljeno kosilnice. Opozorilo, ki se ponavlja, se prikaže enkrat, s številom (×3). Vsaka sprememba
+nastavitev varovala je v dnevniku dogodkov z njeno staro in novo vrednostjo.
 
 ## 📡 Varovalo povezave RTK
 

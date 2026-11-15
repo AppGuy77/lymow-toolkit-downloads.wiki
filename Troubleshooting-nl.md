@@ -325,9 +325,14 @@ aparte fouten: de instelling werd bij het laadstation nooit toegepast, en de waa
 opgeslagen, waardoor die bij elke herverbinding en herstart terugviel op 0. Werk bij en controleer daarna of de waarde er na
 een herstart nog staat.
 
-**Hij komt het laadstation niet uit.** Als het laadstation in een garage of schuur staat, of strak tegen het huis, zijn
-de fix en de radioverbinding precies daar allebei slecht. Zet **Bij het laadstation overslaan** hoger — beide bewakingen hebben
-er een, tot 15 m.
+**Hij wil niet van het laadstation vertrekken.** Staat het laadstation in een garage of schuur, of vlak tegen het huis, dan zijn
+de fix en de radioverbinding daar allebei slecht. Sinds v2.14.11 slaat de nauwkeurigheidsbewaking de doorgang naar het laadstation en
+de rit naar buiten tot de eerste goede fix vanzelf over; zet voor alles daarbuiten, of voor de verbindingsbewaking, **Bij het laadstation
+overslaan** hoger — beide bewakingen hebben er een, tot 15 m.
+
+**Ik hervat hem en hij pauzeert meteen weer.** Vóór v2.14.11 pauzeerde de RTK-bewaking een maaier die je net had hervat terwijl
+de fix nog slecht was — ook vanuit de officiële app. Sinds v2.14.11 trekt de bewaking zich na een hervatting terug totdat het signaal
+weer goed is geweest; werk dus bij.
 
 **Hij pauzeerde seconden na het vertrek van het dock met „Alleen gps” op het scherm, en de officiële app zei Fixed.** Vóór v2.2.2 oordeelde de precisiebewaking alleen op de positioneringsvlag van de maaier, en die vlag toont na elk vertrek 5 tot 30 seconden Alleen gps terwijl de RTK-ontvanger met centimeterprecisie op Fixed blijft. Sinds v2.2.2 komt het oordeel uit beide metingen, dus werk bij. Gebeurt het nog steeds, open dan de RTK-logs: een rij met **Fixkwal.** 1 en **RTK** 2 is die dip, waar de ontvanger voor instond; een rij met **Fix** 0 of 1 en **RTK** 0 is een echt verlies van de fix op die plek.
 

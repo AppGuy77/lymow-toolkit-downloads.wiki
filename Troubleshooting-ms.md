@@ -328,8 +328,13 @@ disimpan, jadi ia diset semula kepada 0 pada setiap sambungan semula dan mula se
 selepas dimulakan semula.
 
 **Ia tidak mahu meninggalkan dok.** Jika dok terletak di garaj, bangsal, atau rapat dengan rumah,
-kunci kedudukan dan pautan radio kedua-duanya lemah di situ. Naikkan **Langkau berhampiran dok** — kedua-dua pelindung mempunyai
-tetapan ini, sehingga 15 m.
+kunci kedudukan dan pautan radio kedua-duanya lemah di situ. Sejak v2.14.11 pelindung ketepatan melangkau saluran dok dan
+pemanduan keluar sehingga kunci baik yang pertama dengan sendirinya; untuk apa-apa yang lebih jauh, atau untuk pelindung pautan, naikkan **Langkau
+berhampiran dok** — kedua-dua pelindung mempunyai tetapan ini, sehingga 15 m.
+
+**Saya menyambungnya dan ia terus menjeda semula.** Sebelum v2.14.11 pelindung RTK menjeda pemotong rumput yang baru anda sambung
+semasa kunci masih lemah — termasuk dari aplikasi rasmi. Sejak v2.14.11 Sambung membuatkan pelindung berundur sehingga isyarat
+baik semula; kemas kini.
 
 **Ia menjeda beberapa saat selepas meninggalkan dok dengan "GPS sahaja" pada skrin, dan aplikasi rasmi menunjukkan
 Terkunci.** Sebelum v2.2.2 pelindung ketepatan menilai bendera kedudukan pemotong rumput sahaja, dan bendera itu

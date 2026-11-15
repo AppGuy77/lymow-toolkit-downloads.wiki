@@ -109,9 +109,10 @@ tsoonis, kus niiduk kaamera abil hästi hakkama saab. Kus tsoonid kattuvad, või
 Vaata **[RTK ja ühenduse soojuskaardid](RTK-and-Link-Heat-Maps-et)**.
 
 **Mu laadimisjaam on garaažis ja niiduk ei sõida välja. Mida seadistada?**
-Suurenda **Jäta laadimisjaama lähedal vahele** — see on olemas nii täpsuskaitsele kui ühendusekaitsele, kuni
-15 m. Selle raadiuse sees jäävad kaitsed vait ja see on õige: Lymowi enda dokkimine ja väljasõit kasutavad kaamerat,
-mitte satelliidifiksi.
+Alates v2.14.11 jätab täpsuse kaitse niiduki laadimisjaama koridoris ja laadimisjaamast väljasõidul ise rahule,
+kuni tuleb esimene hea fikseering. Kui see ikka peatub, suurenda **Jäta laadimisjaama lähedal vahele** — see on olemas nii täpsuse kaitsele
+kui ühenduse kaitsele, kuni 15 m. Selle raadiuse sees jäävad kaitsed vait ja see on õige: Lymowi enda dokkimine ja
+väljasõit kasutavad kaamerat, mitte satelliidi fikseeringut.
 
 **Avasin seadete akna lihtsalt vaatamiseks ja nüüd on mu seaded muutunud.**
 Kasuta nupu Valmis asemel nuppu **Tühista** — see on igas seadete aknas ja paneb kõik täpselt sinna tagasi,

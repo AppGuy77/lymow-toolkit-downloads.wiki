@@ -326,9 +326,14 @@ falhas distintas: a definição nunca era aplicada na estação, e o valor da pr
 guardado, pelo que voltava a 0 a cada nova ligação e reinício. Atualize e depois confirme que o valor continua lá
 após um reinício.
 
-**Não sai da estação.** Se a estação fica numa garagem, num barracão ou encostada à casa, a
-posição e a ligação de rádio são ambas fracas precisamente aí. Aumente **Ignorar perto da estação** — ambas as proteções têm
-um, até 15 m.
+**Não sai da estação.** Se a estação está numa garagem, num celeiro ou encostada à casa, a
+posição e a ligação rádio são ambas fracas precisamente aí. Desde a v2.14.11 a proteção de precisão ignora sozinha o corredor de acoplamento e
+a saída até à primeira posição boa; para tudo o que vá além disso, ou para a proteção da ligação, aumente **Ignorar perto
+da estação** — ambas as proteções têm esta opção, até 15 m.
+
+**Retomo-o e ele volta logo a pausar.** Antes da v2.14.11 a proteção RTK pausava um robô que tinha acabado de retomar enquanto
+a posição ainda era má — também a partir da aplicação oficial. Desde a v2.14.11 um Retomar suspende a proteção até o sinal
+voltar a estar bom; atualize.
 
 **Fez pausa segundos depois de sair da base com «Só GPS» no ecrã, e a app oficial dizia Fixo.** Antes da v2.2.2 a proteção de precisão avaliava só o indicador de posicionamento do robô, e esse indicador mostra Só GPS durante 5 a 30 segundos após cada saída enquanto o recetor RTK continua Fixo com precisão centimétrica. Desde a v2.2.2 o veredicto vem das duas leituras, por isso atualize. Se continuar a acontecer, abra os registos RTK: uma linha com **Qual. pos.** 1 e **RTK** 2 é essa quebra, avalizada pelo recetor; uma linha com **Posição** 0 ou 1 e **RTK** 0 é uma perda real de posição nesse ponto.
 

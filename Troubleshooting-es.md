@@ -326,8 +326,13 @@ guardaba, así que se restablecía a 0 en cada reconexión y reinicio. Actualiza
 tras un reinicio.
 
 **No sale de la estación.** Si la estación está en un garaje, un cobertizo o pegada a la casa, la
-posición y el enlace de radio son malos justo ahí. Sube **Omitir cerca de la estación** — las dos protecciones lo
-tienen, hasta 15 m.
+posición y el enlace de radio son malos justo ahí. Desde la v2.14.11, la protección de precisión omite por sí sola el pasillo de acoplamiento y
+la salida de la estación hasta la primera buena posición; para todo lo que vaya más allá, o para la protección de enlace, sube **Omitir cerca de la estación**
+— las dos protecciones lo tienen, hasta 15 m.
+
+**Lo reanudo y se vuelve a pausar al instante.** Antes de la v2.14.11, la protección RTK pausaba un robot que acababas de reanudar mientras
+la posición seguía siendo mala — también desde la app oficial. Desde la v2.14.11, pulsar Reanudar deja la protección en reposo hasta que la señal haya
+vuelto a ser buena; actualiza.
 
 **Se pausó segundos después de salir de la base con «Solo GPS» en pantalla, y la app oficial decía Fijo.** Antes de la v2.2.2 la protección de precisión juzgaba solo el indicador de posicionamiento del robot, y ese indicador muestra Solo GPS durante 5 a 30 segundos tras cada salida mientras el receptor RTK sigue en Fijo con precisión centimétrica. Desde la v2.2.2 el veredicto sale de ambas lecturas, así que actualiza. Si sigue pasando, abre los registros RTK: una fila con **Cal. pos.** 1 y **RTK** 2 es ese bache, avalado por el receptor; una fila con **Posición** 0 o 1 y **RTK** 0 es una pérdida real de posición en ese punto.
 

@@ -164,18 +164,20 @@ see that several times a day in one spot, that spot has an obstacle or a lip the
 
 ## 🛰 RTK precision guard — Pause on RTK loss
 
-Pauses the mow when **position quality degrades** — bad sky view, drifting fix — and resumes
-when it recovers, so it isn't cutting while it's unsure where it is.
+Pauses the mow when **RTK is lost** — no fix, or only plain GPS — and resumes when it recovers, so it isn't cutting
+while it's unsure where it is.
 
 *(v2.14.9)* Its switch, **Pause on RTK loss** (Map → RTK precision), is the **same switch as Pause on RTK loss in the
 official Lymow app**, kept by the mower: turn it on or off in either and the other shows it. With it on, the mower also
 stops by itself if RTK stays lost (it first drives on its camera for up to 30 minutes), and the Toolkit pauses the mow
-as soon as precision drops past the limits below and resumes it when RTK is good again. The line under the switch says
-what the mower reports.
+as soon as RTK is lost and resumes it when RTK is good again. The line under the switch says what the mower reports.
 
-The guard works on its own: nothing in Settings needs to be on for it. You choose the triggers:
+The guard works on its own: nothing in Settings needs to be on for it. You can add triggers *(v2.14.11)*:
 
-- a **Pause if precision worse than** slider
+- **Also pause on poor precision** — off by default — with its **Pause if precision worse than** limit: pause while
+  the mower still has RTK but its precision estimate is worse than the limit (a mower with RTK Fixed can report
+  ±0.40 m under trees). It stayed on for you if you had changed the limit before v2.14.11. A limit saved to a zone or
+  channel applies there either way.
 - **Also pause on Float fix** (the mower's Float reading, roughly 40 cm)
 - **Also pause on No fix** (no satellite fix at all, or only plain GPS accurate to meters). Judged from
   two readings: the mower's positioning flag and the RTK receiver's own status, which the guard asks
@@ -188,16 +190,29 @@ the switch it needs, and a tap on a grayed option names that switch. The window 
 guard sees and would do, every pause is confirmed by the mower's own Paused state, and a pause the
 guard held back (inside the dock skip, while docking) or could not confirm is written to the event log.
 
-Thresholds can be set **per zone or channel** — strict beside a road, loose in the open field —
-with a **grace radius around the dock** where the check is skipped (the fix is normally poor
-right at the dock, and without the grace the mower could never leave). See
+Thresholds can be set **per zone or channel** — strict beside a road, loose in the open field. See
 **[RTK and Link Heat Maps](RTK-and-Link-Heat-Maps)**.
+
+**Docks in a shed or garage** *(v2.14.11)*: the fix is normally poor right at the dock, so the guard never pauses on
+the map's **docking channel**, nor on the drive out from the dock until the first good fix of the mow — no setting
+needed. **Skip near the dock** adds a distance of your own (up to 15 m). A limit you saved on the docking channel
+still applies there.
 
 Every pause and resume is **logged with the location and the precision** at the time.
 
 **You always win** *(v2.8.1)*: when you press **Cancel**, **Pause** or **Dock** while the RTK or link guard is
 holding its own pause, the guard lets go — it will not resume the mower later when the signal comes back. The
 event log says so ("Guard's automatic resume dropped").
+
+**Your Resume wins too** *(v2.14.11)*: resume the mower — from the official app, another Toolkit or this one — while
+the RTK or link guard holds or would pause, and that guard **stands down** instead of pausing it again. It watches
+again once its signal has been good for a few seconds, or the mower is back on its dock. The event log says "Guard
+standing down" and "Guard watching again".
+
+**What you see on screen** *(v2.14.11)*: a pause the guard sent and the mower took is never shown as "A command could
+not be sent", even when the cloud is slow to confirm it (for example with the official app open on the same account)
+— the mower's own Paused state is the answer. An alert that repeats shows once, with a count (×3). Every change to a
+guard's settings is in the event log with its old and new value.
 
 ## 📡 RTK link guard
 

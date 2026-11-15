@@ -152,18 +152,20 @@ Protokol udalostí zaznamená okamih, keď to začne: **Kosačka narazila na odp
 
 ## 🛰 Ochrana presnosti RTK — Pozastaviť pri strate RTK
 
-Pozastaví kosenie, keď sa **zhorší kvalita polohy** — zlý výhľad na oblohu, uplávaný fix — a pokračuje,
-keď sa zotaví, aby nekosila, kým si nie je istá, kde je.
+Pozastaví kosenie, keď sa **stratí RTK** — žiadny fix alebo len prosté GPS — a pokračuje, keď sa obnoví, aby nekosila,
+kým si nie je istá, kde je.
 
 *(v2.14.9)* Jej prepínač **Pozastaviť pri strate RTK** (Mapa → Presnosť RTK) je **ten istý prepínač ako Pozastaviť pri strate RTK v
 oficiálnej aplikácii Lymow**, uložený v kosačke: zapnite ho alebo vypnite v ktorejkoľvek z nich a druhá ho zobrazí. Keď je zapnutý, kosačka sa
 navyše sama zastaví, ak RTK zostane stratené (najprv až 30 minút jazdí na kameru), a Toolkit pozastaví kosenie,
-len čo presnosť klesne pod limity nižšie, a pokračuje v ňom, keď je RTK opäť v poriadku. Riadok pod prepínačom uvádza,
-čo kosačka hlási.
+len čo sa RTK stratí, a pokračuje v ňom, keď je RTK opäť v poriadku. Riadok pod prepínačom uvádza, čo kosačka hlási.
 
-Ochrana funguje sama o sebe: v Nastaveniach nemusí byť nič zapnuté. Spúšťače si volíte vy:
+Ochrana funguje sama o sebe: v Nastaveniach nemusí byť nič zapnuté. Spúšťače môžete pridať *(v2.14.11)*:
 
-- posúvač **Pozastaviť, ak je presnosť horšia než**
+- **Pozastaviť aj pri nízkej presnosti** — predvolene vypnuté — s limitom **Pozastaviť, ak je presnosť horšia než**: pozastaví,
+  keď kosačka ešte má RTK, ale jej odhad presnosti je horší než limit (kosačka s RTK Fixed môže pod stromami hlásiť
+  ±0,40 m). Zostalo vám zapnuté, ak ste limit zmenili pred v2.14.11. Limit uložený pre zónu alebo
+  prechod tam platí v každom prípade.
 - **Pozastaviť aj pri fixe Float** (údaj Float z kosačky, zhruba 40 cm)
 - **Pozastaviť aj bez fixu** (vôbec žiadny satelitný fix, alebo len prosté GPS s presnosťou na metre). Posudzuje sa z dvoch údajov: z príznaku polohovania kosačky a z vlastného stavu RTK prijímača, na ktorý sa strážca pýta každých pár sekúnd — čerstvý údaj Fixed alebo Float z prijímača sa počíta ako fix, pretože samotný príznak ukazuje Len GPS 5 až 30 sekúnd po každom odchode z nabíjacej stanice, kým prijímač zostáva na Fixed s centimetrovou presnosťou (v2.2.2)
 
@@ -172,16 +174,29 @@ ktorý potrebuje, a ťuknutie na sivú voľbu tento prepínač pomenuje. Okno na
 urobila, každá pauza je potvrdená vlastným stavom Pozastavené kosačky a pauza, ktorú ochrana zadržala (vnútri polomeru
 výnimky pri stanici, pri dokovaní) alebo nemohla potvrdiť, sa zapíše do protokolu udalostí.
 
-Prahy možno nastaviť **pre jednotlivé zóny alebo prechody** — prísne vedľa cesty, voľne na otvorenom
-poli — s **tolerančným polomerom okolo stanice**, kde sa kontrola preskočí (fix je hneď pri stanici
-zvyčajne slabý a bez tolerancie by kosačka nikdy nemohla odísť). Pozrite
+Prahy možno nastaviť **pre jednotlivé zóny alebo prechody** — prísne vedľa cesty, voľne na otvorenom poli. Pozrite
 **[Teplotné mapy RTK a spojenia](RTK-and-Link-Heat-Maps-sk)**.
+
+**Stanice v kôlni alebo garáži** *(v2.14.11)*: hneď pri stanici je fix zvyčajne slabý, takže ochrana nikdy nepozastaví
+na **prechode k stanici** na mape ani pri výjazde zo stanice až do prvého dobrého fixu kosenia — netreba žiadne
+nastavenie. **Preskočiť blízko stanice** pridá vašu vlastnú vzdialenosť (až 15 m). Limit, ktorý ste uložili pre prechod k stanici,
+tam stále platí.
 
 Každé pozastavenie a pokračovanie sa **zaznamená s miestom a presnosťou** v danom čase.
 
 **Vždy vyhráte vy** *(v2.8.1)*: keď stlačíte **Zrušiť**, **Pozastaviť** alebo **Do stanice**, kým ochrana presnosti RTK alebo
 ochrana spojenia drží vlastnú pauzu, ochrana ustúpi — keď sa signál vráti, kosačku už neskôr nepošle pokračovať.
 Denník udalostí to uvádza („Automatické pokračovanie ochrany zrušené“).
+
+**Vyhráva aj vaše pokračovanie** *(v2.14.11)*: spustite pokračovanie kosačky — z oficiálnej aplikácie, iného Toolkitu alebo z tohto — kým
+ochrana RTK alebo spojenia drží pauzu alebo by pozastavila, a táto ochrana **ustúpi**, namiesto aby ju znova pozastavila. Znova
+stráži, keď je jej signál niekoľko sekúnd dobrý alebo je kosačka späť v stanici. Denník udalostí uvádza „Ochrana
+ustupuje“ a „Ochrana znova stráži“.
+
+**Čo uvidíte na obrazovke** *(v2.14.11)*: pauza, ktorú ochrana odoslala a kosačka prijala, sa nikdy nezobrazí ako „Príkaz sa
+nepodarilo odoslať“, ani keď cloud potvrdzuje pomaly (napríklad s oficiálnou aplikáciou otvorenou na rovnakom účte)
+— odpoveďou je vlastný stav Pozastavené kosačky. Upozornenie, ktoré sa opakuje, sa zobrazí raz, s počtom (×3). Každá zmena
+nastavení ochrany je v denníku udalostí so starou a novou hodnotou.
 
 ## 📡 Ochrana spojenia RTK
 

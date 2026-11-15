@@ -114,9 +114,10 @@ apstiprinātā LoRa mirušajā zonā, kur pļāvējs labi orientējas pēc kamer
 uzvar stingrākais iestatījums. Skatiet **[RTK un savienojuma karstuma kartes](RTK-and-Link-Heat-Maps-lv)**.
 
 **Mana stacija ir garāžā, un pļāvējs neizbrauc. Ko iestatīt?**
-Palieliniet **Izlaist stacijas tuvumā** — pieejams gan precizitātes aizsardzībai, gan savienojuma aizsardzībai, līdz
-15 m. Šajā rādiusā aizsardzības klusē, un tas ir pareizi: Lymow paša pieslēgšanās stacijai un izbraukšana izmanto kameru, nevis
-satelītu fiksāciju.
+Kopš v2.14.11 precizitātes aizsargs jau pats netraucē pļāvēju stacijas kanālā un izbraucot no stacijas
+līdz pirmajai labajai pozīcijai. Ja tas joprojām apstājas, palieliniet **Izlaist stacijas tuvumā** — pieejams gan precizitātes aizsargam,
+gan savienojuma aizsargam, līdz 15 m. Šajā rādiusā aizsargi klusē, un tas ir pareizi: Lymow paša pieslēgšanās stacijai un
+izbraukšana izmanto kameru, nevis satelītu fiksāciju.
 
 **Atvēru iestatījumu logu tikai paskatīties, un tagad mani iestatījumi ir mainījušies.**
 Lietojiet **Atcelt**, nevis Gatavs — tā ir katrā iestatījumu logā un atliek visu atpakaļ tieši

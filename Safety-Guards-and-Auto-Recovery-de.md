@@ -152,18 +152,20 @@ Das Ereignisprotokoll hält den Moment fest, in dem es beginnt: **Mäher auf Wid
 
 ## 🛰 RTK-Präzisionsschutz — Pause bei RTK-Verlust
 
-Pausiert den Mähvorgang, wenn die **Positionsqualität nachlässt** — schlechte Sicht zum Himmel, driftender Fix —
-und setzt fort, wenn sie sich erholt, damit er nicht mäht, während er nicht sicher weiß, wo er ist.
+Pausiert den Mähvorgang, wenn **RTK verloren geht** — kein Fix oder nur reines GPS — und setzt fort, wenn es sich erholt, damit er nicht mäht,
+während er nicht sicher weiß, wo er ist.
 
 *(v2.14.9)* Sein Schalter, **Pause bei RTK-Verlust** (Karte → RTK-Präzision), ist **derselbe Schalter wie „Pause bei RTK-Verlust“ in der
 offiziellen Lymow-App**, gespeichert auf dem Mäher: Schalte ihn hier oder dort ein oder aus, und die andere Seite zeigt es. Ist er an, hält der Mäher außerdem
 von selbst an, wenn RTK verloren bleibt (er fährt zuerst bis zu 30 Minuten auf seiner Kamera weiter), und das Toolkit pausiert den Mähvorgang,
-sobald die Präzision schlechter wird als die Grenzwerte unten, und setzt ihn fort, wenn RTK wieder gut ist. Die Zeile unter dem Schalter sagt,
-was der Mäher meldet.
+sobald RTK verloren geht, und setzt ihn fort, wenn RTK wieder gut ist. Die Zeile unter dem Schalter sagt, was der Mäher meldet.
 
-Der Schutz arbeitet für sich: nichts in den Einstellungen muss dafür an sein. Du wählst die Auslöser:
+Der Schutz arbeitet für sich: nichts in den Einstellungen muss dafür an sein. Du kannst Auslöser hinzufügen *(v2.14.11)*:
 
-- einen Regler **Pausieren, wenn Präzision schlechter als**
+- **Auch bei schlechter Präzision pausieren** — standardmäßig aus — mit seinem Grenzwert **Pausieren, wenn Präzision schlechter als**: pausiert, solange
+  der Mäher noch RTK hat, seine Präzisionsschätzung aber schlechter als der Grenzwert ist (ein Mäher mit RTK Fixed kann unter Bäumen
+  ±0,40 m melden). Die Option blieb bei dir eingeschaltet, wenn du den Grenzwert vor v2.14.11 geändert hattest. Ein Grenzwert, der für eine Zone oder einen
+  Verbindungsweg gespeichert ist, gilt dort in jedem Fall.
 - **Auch bei Float-Fix pausieren** (die Float-Messung des Mähers, etwa 40 cm)
 - **Auch bei „kein Fix“ pausieren** (gar kein Satellitenfix oder nur reines GPS mit Metergenauigkeit). Beurteilt aus zwei Messwerten: dem Positionierungs-Flag des Mähers und dem eigenen Status des RTK-Empfängers, den die Überwachung alle paar Sekunden abfragt — eine aktuelle Fixed- oder Float-Meldung des Empfängers zählt als Fix, denn das Flag allein zeigt nach jeder Abfahrt von der Ladestation 5 bis 30 Sekunden lang Nur GPS, während der Empfänger mit Zentimetergenauigkeit auf Fixed bleibt (v2.2.2)
 
@@ -173,16 +175,29 @@ was der Schutz sieht und tun würde, jede Pause wird über den Pausiert-Zustand 
 Pause, die der Schutz zurückgehalten hat (im Andock-Sperrradius, beim Andocken) oder nicht bestätigen konnte, landet
 im Ereignisprotokoll.
 
-Grenzwerte lassen sich **pro Zone oder Verbindungsweg** setzen — streng neben einer Straße, locker auf freier
-Fläche — mit einem **Toleranzradius um die Ladestation**, in dem die Prüfung übersprungen wird (direkt an der
-Ladestation ist der Fix normalerweise schlecht, und ohne die Toleranz könnte der Mäher nie losfahren). Siehe
+Grenzwerte lassen sich **pro Zone oder Verbindungsweg** setzen — streng neben einer Straße, locker auf freier Fläche. Siehe
 **[RTK- und Verbindungs-Heatmaps](RTK-and-Link-Heat-Maps-de)**.
+
+**Ladestationen in einem Schuppen oder einer Garage** *(v2.14.11)*: Direkt an der Ladestation ist der Fix normalerweise schlecht, deshalb pausiert der Schutz nie auf
+dem **Andockweg** der Karte und auch nicht auf der Fahrt aus der Ladestation bis zum ersten guten Fix des Mähvorgangs — ohne dass du etwas einstellen musst.
+**Nahe der Ladestation überspringen** fügt einen eigenen Abstand hinzu (bis 15 m). Ein Grenzwert, den du auf dem Andockweg gespeichert hast,
+gilt dort weiterhin.
 
 Jede Pause und jede Fortsetzung wird **mit Position und Präzision** zu diesem Zeitpunkt protokolliert.
 
 **Du hast immer Vorrang** *(v2.8.1)*: Drückst du **Abbrechen**, **Pausieren** oder **Ladestation**, während der RTK-Präzisions- oder
 -Verbindungsschutz seine eigene Pause hält, lässt der Schutz los — er setzt den Mäher später nicht fort, wenn das Signal zurückkommt. Das
 Ereignisprotokoll vermerkt das („Schutz setzt nicht mehr automatisch fort“).
+
+**Auch dein Fortsetzen hat Vorrang** *(v2.14.11)*: Setzt du den Mäher fort — aus der offiziellen App, einem anderen Toolkit oder diesem —, während
+der RTK- oder Verbindungsschutz eine Pause hält oder gleich pausieren würde, **setzt dieser Schutz aus**, statt ihn erneut zu pausieren. Er überwacht
+wieder, sobald sein Signal ein paar Sekunden lang gut war oder der Mäher wieder auf seiner Ladestation steht. Das Ereignisprotokoll zeigt „Schutz
+setzt aus“ und „Schutz überwacht wieder“.
+
+**Was du auf dem Bildschirm siehst** *(v2.14.11)*: Eine Pause, die der Schutz gesendet und der Mäher übernommen hat, wird nie als „Ein Befehl konnte
+nicht gesendet werden“ angezeigt, auch wenn die Cloud sie nur langsam bestätigt (zum Beispiel, wenn die offizielle App mit demselben Konto geöffnet ist)
+— der eigene Pausiert-Zustand des Mähers ist die Antwort. Eine Meldung, die sich wiederholt, erscheint einmal, mit einer Anzahl (×3). Jede Änderung an den
+Einstellungen eines Schutzes steht mit altem und neuem Wert im Ereignisprotokoll.
 
 ## 📡 RTK-Verbindungsschutz
 
