@@ -100,7 +100,9 @@ le maintient connecté, comme avant. En veille ne signifie pas « hors ligne » 
 case **Conserver** à côté de leur interrupteur. Chacun conserve ses 1 à 365 derniers jours (30 si vous ne le modifiez pas) ; les entrées plus anciennes sont
 supprimées toutes les heures.
 
-Un historique daté de tout ce qui a compté :
+Un historique daté de tout ce qui a compté. En Mode flotte, **Afficher** choisit **Tondeuse de cet onglet** ou **Toutes les tondeuses** — les
+événements de toutes les tondeuses dans une seule liste par ordre chronologique, chaque ligne commençant par le nom de la tondeuse *(v2.15.0)* ; un journal téléchargé porte le nom de
+la tondeuse dont il contient les événements.
 
 - Chaque **changement de ce que fait la tondeuse** — démarrage, reprise, pause, retour à la station, à la station,
   en charge, charge complète, en attente, télécommande, mise à jour — et **qui l'a provoqué** : la partie du

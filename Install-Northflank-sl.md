@@ -2323,8 +2323,9 @@ nato teče v najnovejši različici, vaše nastavitve pa ostanejo. Med ponovnim 
 
 ## Dobro je vedeti
 
-- **Kamera:** kamera prek WiFi deluje, ko je vaš telefon v domačem omrežju WiFi. Zdoma kamera uporablja 4G kosilnice,
-  kar lahko porablja mobilne podatke.
+- **Kamera:** kamera prek WiFi deluje doma in zdoma *(v2.15.0)*, prek lastnega WiFi kosilnice — doma neposredno prek
+  vašega domačega omrežja, sicer prek interneta ali oblačnega posrednika Lymow. Vrstica kamere pove, kako: **neposredno**,
+  **internet** ali **prek oblaka**. 4G uporablja mobilne podatke kosilnice.
 - Funkcije **Bluetooth** niso na voljo.
 - Na račun Lymow uporabljajte **en** Toolkit. Doma ne puščajte delujočega Toolkita na istem računu.
 

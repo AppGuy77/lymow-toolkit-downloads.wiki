@@ -27,6 +27,12 @@ Varje klippares zoner på en karta, varje klippares kontur i sin **egen färg**,
 Den flytande listen är kvar. Det som ändras är vart ett kommando går:
 
 - **Starta klippning:** knappen Starta klippning finns alltid i listen, även medan en annan klippare är ute eller pausad, så att du kan skicka ut klipparna en i taget. Välj zoner på flottkartan — från vilken klippare som helst — och varje zon skickas till klipparen som äger den. Inget valt = du väljer vilka klippare som klipper alla sina zoner. Hur som helst visar väljaren bara klippare som kan starta nu — en som redan klipper, är på väg till laddstationen eller har en oavslutad klippning att återuppta listas inte.
+- **Vem klipper vad** *(v2.15.0)*: när valda zoner ligger på mer än en klippares karta öppnar Starta klippning **Starta klippning — vem
+  klipper vad**: en rad per del av gräsmattan med klipparen som klipper den (dess egen klippare när den är ledig; en upptagen klippare
+  kan inte väljas) och **Sedan**, en valfri **andra omgång** av en annan klippare över samma mark — till exempel en Lymow One
+  först och sedan en Lymow One Plus. Den andra omgången startar i samma ögonblick som den första klipparen rapporterar zonen klar; den väntar
+  medan den klipparen är upptagen eller inom sina Stör ej-tider, och slopas, med en rad i händelseloggen, om den första
+  klippningen avslutas innan zonen är klar eller efter ett dygn.
 - **Paus, Återuppta, Docka, Avbryt uppgift, Rensa fel:** en väljare öppnas med **bara de klippare som åtgärden gäller just nu** — klippande klippare för Paus, pausade för Återuppta, klippare med fel för Rensa fel. Tryck för att välja, bekräfta. En pausad klippare får alltid en **Återuppta**-knapp, på varje sida, även medan en annan klippare klipper.
 - En klippare som laddar med en **oavslutad klippning** erbjuds **Återuppta**, aldrig Starta klippning (Start skulle kasta bort resten av klippningen). Docka döljs medan en klippare dockar, laddar eller är laddad.
 - **Flera omgångar** i flottläge: välj zoner, ställ in omgångarna, Starta — varje klippare kör sina egna omgångar med sina zoner.

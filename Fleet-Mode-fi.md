@@ -27,6 +27,12 @@ Jokaisen leikkurin alueet yhdellä kartalla, jokaisen leikkurin ääriviiva **om
 Kelluva palkki säilyy. Se, mikä muuttuu, on minne komento menee:
 
 - **Aloita leikkuu:** Aloita leikkuu -painike on aina palkissa, myös silloin kun toinen leikkuri on ulkona tai tauolla, joten voit lähettää leikkurit ulos yksi kerrallaan. Valitse alueita laivastokartalta — miltä tahansa leikkurilta — ja jokainen alue lähetetään sille leikkurille, jolle se kuuluu. Ei valintaa = valitset, mitkä leikkurit leikkaavat kaikki alueensa. Kummassakin tapauksessa valitsin tarjoaa vain leikkurit, jotka voivat aloittaa nyt — sellainen, joka jo leikkaa, on matkalla latausasemalle tai jolla on kesken jäänyt leikkuu jatkettavana, ei näy luettelossa.
+- **Kuka leikkaa mitä** *(v2.15.0)*: kun valitut alueet ovat useamman kuin yhden leikkurin kartalla, Aloita leikkuu avaa ikkunan
+  **Aloita leikkuu — kuka leikkaa mitä**: yksi rivi kullekin nurmikon osalle ja sen leikkaava leikkuri (alueen oma leikkuri, kun se on vapaana;
+  varattua leikkuria ei voi valita) sekä **Sitten**, valinnainen **toinen leikkuukerta** toisella leikkurilla saman maan päällä — esimerkiksi
+  ensin Lymow One ja sitten Lymow One Plus. Toinen leikkuukerta alkaa heti, kun ensimmäinen leikkuri ilmoittaa alueen valmiiksi; se odottaa,
+  kun kyseinen leikkuri on varattu tai sen Älä häiritse -ajat ovat käynnissä, ja se perutaan, tapahtumalokin merkinnän kera, jos ensimmäinen
+  leikkuu päättyy ennen kuin alue on valmis tai vuorokauden kuluttua.
 - **Tauko, Jatka, Telakoi, Peru tehtävä, Tyhjennä vika:** avautuu valitsin, jossa on **vain ne leikkurit, joita toiminto juuri nyt koskee** — leikkaavat Taukoon, tauolla olevat Jatkaan, vikatilassa olevat Tyhjennä vikaan. Napauta valitaksesi, vahvista. Tauolla oleva leikkuri saa aina **Jatka**-painikkeen, jokaisella sivulla, myös toisen leikkurin leikatessa.
 - Latautuvalle leikkurille, jolla on **kesken jäänyt leikkuu**, tarjotaan **Jatka**, ei koskaan Aloita leikkuu (Aloitus heittäisi loput leikkuusta pois). Telakoi on piilossa, kun leikkuri telakoituu, lataa tai on ladattu.
 - **Monivaiheleikkuu** laivastotilassa: valitse alueet, aseta vaiheet, Aloita — jokainen leikkuri ajaa oman monivaiheleikkuunsa omilla alueillaan.

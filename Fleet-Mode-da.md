@@ -27,6 +27,13 @@ Hver plæneklippers zoner på ét kort, hver plæneklippers omrids i sin **egen 
 Den flydende bjælke bliver. Det, der ændrer sig, er, hvor en kommando går hen:
 
 - **Start klipning:** knappen Start klipning er altid i bjælken, selv mens en anden plæneklipper er ude eller på pause, så du kan sende plæneklipperne ud én ad gangen. Vælg zoner på flådekortet — fra enhver plæneklipper — og hver zone sendes til den plæneklipper, den tilhører. Intet valgt = du vælger, hvilke plæneklippere der klipper alle deres zoner. Uanset hvad viser vælgeren kun plæneklippere, der kan starte nu — en, der allerede klipper, er på vej til ladestationen eller har en ufærdig klipning, der skal genoptages, står ikke på listen.
+- **Hvem klipper hvad** *(v2.15.0)*: når valgte zoner ligger på mere end én plæneklippers kort, åbner Start klipning
+  **Start klipning — hvem klipper hvad**: én række pr. del af græsplænen med den plæneklipper, der klipper den (dens egen
+  plæneklipper, når den er ledig; en optaget plæneklipper kan ikke vælges) og **Derefter**, en valgfri **anden omgang** med
+  en anden plæneklipper over det samme område — for eksempel først en Lymow One, derefter en Lymow One Plus. Anden omgang
+  starter i det øjeblik, den første plæneklipper melder zonen færdig; den venter, mens den plæneklipper er optaget eller
+  i sine Forstyr ikke-tider, og droppes, med en linje i hændelsesloggen, hvis den første klipning slutter, før zonen er
+  færdig, eller efter en dag.
 - **Pause, Genoptag, Ladestation, Annuller opgave, Ryd fejl:** en vælger åbner med **kun de plæneklippere, handlingen gælder for lige nu** — klippende plæneklippere til Pause, pausede til Genoptag, plæneklippere med fejl til Ryd fejl. Tryk for at vælge, bekræft. En pauset klipper får altid en **Genoptag**-knap, på hver side, også mens en anden plæneklipper klipper.
 - En plæneklipper, der lader med en **ufærdig klipning**, tilbydes **Genoptag**, aldrig Start klipning (Start ville smide resten af klipningen væk). Ladestation er skjult, mens en plæneklipper kører til ladestationen, lader eller er opladet.
 - **Flerpas** i flådetilstand: vælg zoner, sæt passene, Start — hver plæneklipper kører sit eget flerpas med sine zoner.

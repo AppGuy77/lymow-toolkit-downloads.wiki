@@ -99,7 +99,9 @@ houdt de verbinding in stand, zoals vroeger. Slaapstand is voor Home Assistant g
 vak **Bewaar** naast hun schakelaar. Elk bewaart de laatste 1–365 dagen (30 tenzij je dit wijzigt); oudere items worden
 elk uur verwijderd.
 
-Een geschiedenis met datum en tijd van alles wat ertoe deed:
+Een geschiedenis met datum en tijd van alles wat ertoe deed. In Vlootmodus kiest **Tonen** de **Maaier van dit tabblad** of **Alle maaiers** — de
+gebeurtenissen van elke maaier in één lijst op tijd, elke regel beginnend met de naam van de maaier *(v2.15.0)*; een gedownload logboek krijgt de naam van
+de maaier van wie het de gebeurtenissen bevat.
 
 - Elke **verandering in wat de maaier doet** — gestart, hervat, gepauzeerd, op weg naar huis, op het laadstation,
   aan het opladen, volledig opgeladen, wachtend, afstandsbediening, bijwerken — en **wie het veroorzaakte**: het deel van de

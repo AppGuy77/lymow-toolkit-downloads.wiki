@@ -27,6 +27,12 @@ Katra pļāvēja zonas vienā kartē, katra pļāvēja kontūra **savā krāsā*
 Peldošā josla paliek. Mainās tas, kurp nonāk komanda:
 
 - **Sākt pļaušanu:** poga Sākt pļaušanu vienmēr ir joslā, pat kamēr cits pļāvējs ir ārā vai pauzēts, tāpēc pļāvējus var izsūtīt pa vienam. Izvēlieties zonas flotes kartē — no jebkura pļāvēja — un katra zona tiek nosūtīta pļāvējam, kuram tā pieder. Nekas nav izvēlēts = jūs izvēlaties, kuri pļāvēji pļauj visas savas zonas. Jebkurā gadījumā atlasītājs piedāvā tikai pļāvējus, kas var sākt tagad — tas, kas jau pļauj, dodas uz staciju vai kuram ir nepabeigta pļaušana, kas jāturpina, netiek uzskaitīts.
+- **Kurš ko pļauj** *(v2.15.0)*: ja izvēlētās zonas atrodas vairāk nekā viena pļāvēja kartē, «Sākt pļaušanu» atver **Sākt pļaušanu — kurš
+  ko pļauj**: pa vienai rindai katrai zāliena daļai ar pļāvēju, kas to pļauj (tās pašas pļāvējs, ja tas ir brīvs; aizņemtu pļāvēju
+  izvēlēties nevar), un **Pēc tam** — **otrais gājiens** pēc izvēles ar citu pļāvēju tajā pašā laukumā, piemēram, vispirms Lymow One,
+  pēc tam Lymow One Plus. Otrais gājiens sākas, tiklīdz pirmais pļāvējs ziņo, ka zona pabeigta; tas gaida,
+  kamēr šis pļāvējs ir aizņemts vai tam ir «Netraucēt» stundas, un tiek atmests, ar rindu notikumu žurnālā, ja pirmā
+  pļaušana beidzas, nepabeidzot zonu, vai pēc vienas dienas.
 - **Pauze, Turpināt, Uz staciju, Atcelt uzdevumu, Notīrīt kļūmi:** atveras atlasītājs ar **tikai tiem pļāvējiem, uz kuriem darbība attiecas šobrīd** — pļaujošie Pauzei, pauzētie Turpināt, ar kļūmi — Notīrīt kļūmi. Pieskarieties, lai izvēlētos, apstipriniet. Pauzētam pļāvējam vienmēr ir poga **Turpināt**, katrā lapā, arī tad, kad cits pļāvējs pļauj.
 - Pļāvējam, kas uzlādējas ar **nepabeigtu pļaušanu**, tiek piedāvāts **Turpināt**, nekad Sākt pļaušanu (Sākšana izmestu atlikušo pļaušanu). Poga Uz staciju ir paslēpta, kamēr pļāvējs dodas uz staciju, uzlādējas vai ir uzlādēts.
 - **Vairāku gājienu pļaušana** flotes režīmā: izvēlieties zonas, iestatiet gājienus, Sākt — katrs pļāvējs veic savu vairāku gājienu pļaušanu ar savām zonām.

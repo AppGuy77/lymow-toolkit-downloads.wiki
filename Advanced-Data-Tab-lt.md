@@ -102,7 +102,9 @@ palaiko ryšį, kaip anksčiau. Miego būsena Home Assistant sistemai nereiškia
 laukelį **Saugoti** šalia savo jungiklio. Kiekvienas saugo paskutines 1–365 dienas (30, jei nepakeisite); senesni įrašai
 šalinami kas valandą.
 
-Datomis pažymėta istorija visko, kas buvo svarbu:
+Datomis pažymėta istorija visko, kas buvo svarbu. Parko režimu **Rodyti** pasirenka **Šio skirtuko vejapjovė** arba **Visos vejapjovės** — visų
+vejapjovių įvykiai viename sąraše pagal laiką, kiekviena eilutė prasideda vejapjovės pavadinimu *(v2.15.0)*; atsisiųstas žurnalas
+pavadinamas pagal vejapjovę, kurios įvykius jis apima.
 
 - Kiekvienas **vejapjovės veiklos pasikeitimas** — pradėta, tęsiama, pristabdyta, grįžta namo, stotelėje,
   kraunasi, visiškai įkrauta, laukia, nuotolinis valdymas, atnaujinama — ir **kas jį sukėlė**: ta

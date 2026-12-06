@@ -99,7 +99,9 @@ lo mantiene conectado, como antes. Para Home Assistant, dormido no significa «s
 casilla **Conservar** junto a su interruptor. Cada uno conserva sus últimos 1–365 días (30 si no lo cambias); las entradas más antiguas se
 eliminan cada hora.
 
-Un historial con fecha de todo lo que importó:
+Un historial con fecha de todo lo que importó. En el Modo flota, **Mostrar** elige **El robot de esta pestaña** o **Todos los robots** — los eventos
+de todos los robots en una sola lista por hora, con cada línea empezando por el nombre del robot *(v2.15.0)*; un registro descargado lleva el nombre
+del robot cuyos eventos contiene.
 
 - Cada **cambio en lo que está haciendo el robot** — iniciado, reanudado, en pausa, volviendo a la estación, en la estación,
   cargando, carga completa, esperando, control remoto, actualizando — y **quién lo causó**: la parte del

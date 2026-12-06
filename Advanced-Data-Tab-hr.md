@@ -109,7 +109,9 @@ drži ga povezanim, kao prije. Spavanje za Home Assistant nije „izvan mreže�
 okvir **Čuvaj** pokraj svog prekidača. Svaki čuva svojih zadnjih 1–365 dana (30 ako to ne promijenite); stariji unosi
 brišu se svakih sat vremena.
 
-Povijest s datumima svega što je bilo važno:
+Povijest s datumima svega što je bilo važno. U Načinu flote **Prikaži** odabire **Kosilica ove kartice** ili **Sve kosilice** — događaji svih
+kosilica na jednom popisu po vremenu, a svaki redak počinje imenom kosilice *(v2.15.0)*; preuzeti zapisnik nosi ime
+kosilice čije događaje sadrži.
 
 - Svaka **promjena onoga što kosilica radi** — pokrenula, nastavila, pauzirala, vraća se kući, na stanici,
   puni se, potpuno napunjena, čeka, daljinsko upravljanje, ažurira se — i **tko ju je uzrokovao**: dio

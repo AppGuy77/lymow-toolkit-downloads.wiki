@@ -100,7 +100,9 @@ Kamera. **Immer verbunden bleiben** (Einstellungen → Verbindung) hält die Ver
 **Aufbewahren für** neben ihrem Schalter. Jedes behält seine letzten 1–365 Tage (30, sofern du es nicht änderst); ältere Einträge werden
 stündlich entfernt.
 
-Eine datierte Historie von allem, was wichtig war:
+Eine datierte Historie von allem, was wichtig war. Im Flottenmodus wählt **Anzeigen** den **Mäher dieses Tabs** oder **Alle Mäher** — die Ereignisse
+aller Mäher in einer Liste nach Zeit, jede Zeile beginnt mit dem Namen des Mähers *(v2.15.0)*; ein heruntergeladenes Protokoll ist nach
+dem Mäher benannt, dessen Ereignisse es enthält.
 
 - Jede **Änderung dessen, was der Mäher gerade tut** — gestartet, fortgesetzt, pausiert, auf dem Heimweg, angedockt,
   lädt, voll geladen, wartet, Fernsteuerung, Update läuft — und **wer sie ausgelöst hat**: der Teil des

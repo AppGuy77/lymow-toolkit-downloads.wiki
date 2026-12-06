@@ -27,6 +27,12 @@ Die Zonen jedes Mähers auf einer Karte, der Umriss jedes Mähers in seiner **ei
 Die Schwebeleiste bleibt. Was sich ändert, ist, wohin ein Befehl geht:
 
 - **Mähen starten:** die Schaltfläche „Mähen starten“ ist immer in der Leiste, auch während ein anderer Mäher unterwegs ist oder pausiert, sodass du die Mäher einzeln losschicken kannst. Wähle Zonen auf der Flottenkarte — von jedem beliebigen Mäher — und jede Zone geht an den Mäher, dem sie gehört. Nichts gewählt = du wählst, welche Mäher alle ihre Zonen mähen. So oder so bietet die Auswahl nur Mäher an, die gerade starten können — einer, der bereits mäht, unterwegs zur Ladestation ist oder eine unfertige Mahd zum Fortsetzen hat, wird nicht aufgeführt.
+- **Wer mäht was** *(v2.15.0)*: Liegen die gewählten Zonen auf der Karte mehrerer Mäher, öffnet Mähen starten **Mähen starten — wer
+  mäht was**: eine Zeile pro Teil des Rasens mit dem Mäher, der ihn mäht (sein eigener Mäher, wenn er frei ist; ein beschäftigter Mäher kann nicht
+  gewählt werden) und **Danach**, einem optionalen **zweiten Durchgang** durch einen anderen Mäher über dieselbe Fläche — zum Beispiel zuerst ein Lymow One,
+  dann ein Lymow One Plus. Der zweite Durchgang startet, sobald der erste Mäher diese Zone als fertig meldet; er wartet,
+  solange dieser Mäher beschäftigt ist oder in seinen „Nicht stören“-Zeiten ist, und wird mit einer Zeile im Ereignisprotokoll verworfen, wenn der erste
+  Mähvorgang vor dem Ende der Zone aufhört oder nach einem Tag.
 - **Pause, Fortsetzen, Andocken, Aufgabe abbrechen, Fehler löschen:** eine Auswahl öffnet sich mit **nur den Mähern, für die die Aktion gerade gilt** — mähende Mäher für Pause, pausierte für Fortsetzen, gestörte für Fehler löschen. Antippen zum Wählen, bestätigen. Ein pausierter Mäher bekommt immer eine **Fortsetzen**-Schaltfläche, auf jeder Seite, auch während ein anderer Mäher mäht.
 - Ein ladender Mäher mit einem **unvollendeten Mähvorgang** bekommt **Fortsetzen** angeboten, nie Mähen starten (Starten würde den Rest des Schnitts verwerfen). Andocken ist ausgeblendet, solange ein Mäher andockt, lädt oder geladen ist.
 - **Mehrfach-Durchgang** im Flottenmodus: Zonen wählen, Durchgänge einstellen, Start — jeder Mäher fährt seinen eigenen Mehrfach-Durchgang mit seinen Zonen.

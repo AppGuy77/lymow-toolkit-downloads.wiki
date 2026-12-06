@@ -2323,8 +2323,9 @@ tada pokreće najnoviju inačicu, uz zadržane postavke. Toolkit je izvan mreže
 
 ## Dobro je znati
 
-- **Kamera:** WiFi kamera radi kad je vaš telefon na kućnoj WiFi mreži. Izvan doma kamera koristi 4G kosilice,
-  što može trošiti mobilne podatke.
+- **Kamera:** WiFi kamera radi kod kuće i izvan doma *(v2.15.0)*, preko vlastitog WiFija kosilice — izravno kroz vašu kućnu
+  mrežu kad ste kod kuće, inače preko interneta ili Lymowova relejnog poslužitelja u oblaku. Redak kamere kaže kojim putem: **izravno**,
+  **internet** ili **kroz oblak**. 4G koristi mobilne podatke kosilice.
 - Značajke koje koriste **Bluetooth** nisu dostupne.
 - Pokrenite **jedan** Toolkit po Lymow računu. Ne ostavljajte kod kuće Toolkit koji radi na istom računu.
 

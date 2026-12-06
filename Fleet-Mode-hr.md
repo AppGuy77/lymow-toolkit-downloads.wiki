@@ -45,6 +45,12 @@ Plutajuća traka ostaje. Mijenja se kamo naredba odlazi:
   kosilici kojoj pripada. Ništa odabrano = vi birate koje kosilice kose sve svoje zone. U oba slučaja odabir nudi
   samo kosilice koje mogu odmah započeti — ona koja već kosi, ide prema stanici ili drži
   nedovršenu košnju za nastavak nije na popisu.
+- **Tko kosi što** *(v2.15.0)*: kad odabrane zone leže na karti više kosilica, Pokreni košnju otvara **Pokreni košnju — tko
+  kosi što**: jedan redak po dijelu travnjaka s kosilicom koja ga kosi (vlastita kosilica kad je slobodna; zauzeta kosilica ne može se
+  odabrati) i **Zatim**, neobavezni **drugi prolaz** druge kosilice preko istog tla — na primjer najprije Lymow One,
+  zatim Lymow One Plus. Drugi prolaz počinje čim prva kosilica javi da je ta zona dovršena; čeka dok je ta kosilica
+  zauzeta ili u svojim satima Ne ometaj, a odbacuje se, uz redak u zapisniku događaja, ako prva košnja završi prije
+  dovršetka zone ili nakon jednog dana.
 - **Pauziraj, Nastavi, Na stanicu, Otkaži zadatak, Poništi kvar:** otvara se odabir s popisom **samo onih kosilica na koje se radnja
   trenutno odnosi** — kosilice koje kose za Pauziraj, pauzirane za Nastavi, one s kvarom za Poništi kvar. Dodirnite za odabir,
   potvrdite. Pauzirana kosilica uvijek dobiva gumb **Nastavi**, na svakoj stranici, čak i dok druga kosilica kosi.

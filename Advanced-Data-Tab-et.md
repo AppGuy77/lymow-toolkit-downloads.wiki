@@ -98,7 +98,9 @@ hoiab ühenduse alles, nagu varem. Home Assistanti jaoks ei tähenda unerežiim 
 kast **Säilita**. Igaüks säilitab oma viimased 1–365 päeva (30, kui sa seda ei muuda); vanemad kirjed
 eemaldatakse iga tund.
 
-Kuupäevaga ajalugu kõigest, mis oli oluline:
+Kuupäevaga ajalugu kõigest, mis oli oluline. Pargirežiimis valib **Näita** kas **Selle vahelehe niiduk** või **Kõik niidukid** — kõigi
+niidukite sündmused ühes loendis aja järgi, iga rida algab niiduki nimega *(v2.15.0)*; allalaaditud logi nimetatakse
+niiduki järgi, kelle sündmusi see sisaldab.
 
 - Iga **muutus selles, mida niiduk teeb** — alustas, jätkas, pausil, suundub koju, laadimisjaamas,
   laeb, täis laetud, ootab, kaugjuhtimine, uueneb — ja **kes selle põhjustas**: Toolkiti osa, mis

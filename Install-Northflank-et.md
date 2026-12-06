@@ -2323,8 +2323,9 @@ Tahad uut versiooni varem? Northflank → projekt **Toolkit** → **Services** �
 
 ## Hea teada
 
-- **Kaamera:** WiFi-kaamera töötab, kui sinu telefon on sinu kodu WiFi-võrgus. Kodust eemal kasutab kaamera niiduki 4G-d,
-  mis võib kulutada mobiilset andmesidet.
+- **Kaamera:** WiFi-kaamera töötab nii kodus kui ka kodust eemal *(v2.15.0)*, niiduki enda WiFi kaudu — kodus otse sinu kodu
+  võrgu kaudu, muidu interneti või Lymowi pilverelee kaudu. Kaamera rida näitab, milline: **otse**,
+  **internet** või **pilve kaudu**. 4G kasutab niiduki mobiilset andmesidet.
 - **Bluetoothi** funktsioonid pole saadaval.
 - Kasuta **ühte** Toolkitit Lymow konto kohta. Ära jäta kodus sama kontoga Toolkitit tööle.
 

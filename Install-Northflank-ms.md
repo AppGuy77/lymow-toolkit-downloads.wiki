@@ -2326,8 +2326,9 @@ Mahukan versi baharu lebih awal? Northflank → projek **Toolkit** → **Service
 
 ## Perlu diketahui
 
-- **Kamera:** kamera WiFi berfungsi apabila telefon anda menggunakan WiFi rumah anda. Apabila jauh dari rumah, kamera
-  menggunakan 4G pemotong rumput, yang mungkin menggunakan data selular.
+- **Kamera:** kamera WiFi berfungsi di rumah dan jauh dari rumah *(v2.15.0)*, melalui WiFi pemotong rumput sendiri — terus merentasi rangkaian rumah
+  anda apabila anda berada di rumah, jika tidak melalui internet atau geganti awan Lymow. Baris kamera menunjukkan yang mana: **terus**,
+  **internet** atau **melalui awan**. 4G menggunakan data selular pemotong rumput.
 - Ciri **Bluetooth** tidak tersedia.
 - Jalankan **satu** Toolkit bagi setiap akaun Lymow. Jangan biarkan Toolkit di rumah berjalan pada akaun yang sama.
 

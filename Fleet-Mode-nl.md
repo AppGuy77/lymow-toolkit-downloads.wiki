@@ -27,6 +27,12 @@ De zones van elke maaier op één kaart, de omtrek van elke maaier in zijn **eig
 De zwevende balk blijft. Wat verandert is waar een commando heen gaat:
 
 - **Maaien starten:** de knop Maaien starten staat altijd in de balk, ook terwijl een andere maaier buiten is of gepauzeerd is, zodat je de maaiers één voor één kunt laten uitrijden. Kies zones op de vlootkaart — van welke maaier dan ook — en elke zone gaat naar de maaier waarvan hij is. Niets gekozen = je kiest welke maaiers al hun zones maaien. Hoe dan ook toont de kiezer alleen maaiers die nu kunnen starten — een die al maait, onderweg is naar het laadstation of een onvoltooide maaibeurt heeft om te hervatten staat er niet bij.
+- **Wie maait wat** *(v2.15.0)*: als gekozen zones op de kaart van meer dan één maaier liggen, opent Maaien starten **Maaien starten —
+  wie maait wat**: één rij per deel van het gazon met de maaier die het maait (zijn eigen maaier als die vrij is; een maaier die
+  bezig is kan niet worden gekozen) en **Daarna**, een optionele **tweede beurt** door een andere maaier over dezelfde grond — bijvoorbeeld
+  eerst een Lymow One, daarna een Lymow One Plus. De tweede beurt start op het moment dat de eerste maaier die zone als klaar meldt; hij wacht
+  zolang die maaier bezig is of in zijn Niet storen-uren zit, en vervalt, met een regel in het gebeurtenislogboek, als de eerste
+  maaibeurt eindigt voordat de zone af is of na een dag.
 - **Pauzeren, Hervatten, Docken, Taak annuleren, Fout wissen:** er opent een kiezer met **alleen de maaiers waarop de actie nu van toepassing is** — maaiende maaiers voor Pauzeren, gepauzeerde voor Hervatten, maaiers met een fout voor Fout wissen. Tik om te kiezen, bevestig. Een gepauzeerde maaier krijgt altijd een **Hervatten**-knop, op elke pagina, ook terwijl een andere maaier maait.
 - Een maaier die laadt met een **onvoltooide maaibeurt** krijgt **Hervatten** aangeboden, nooit Maaien starten (Starten zou de rest van de beurt weggooien). Docken is verborgen zolang een maaier dockt, laadt of opgeladen is.
 - **Meervoudig maaien** in vlootmodus: kies zones, stel de beurten in, Start — elke maaier doet zijn eigen meervoudige beurt met zijn zones.

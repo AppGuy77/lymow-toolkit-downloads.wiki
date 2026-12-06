@@ -2323,8 +2323,9 @@ Du willst eine neue Version früher? Northflank → Projekt **Toolkit** → **Se
 
 ## Gut zu wissen
 
-- **Kamera:** Die WiFi-Kamera funktioniert, wenn dein Handy in deinem WiFi zu Hause ist. Unterwegs nutzt die Kamera das 4G des Mähers,
-  was mobile Daten verbrauchen kann.
+- **Kamera:** Die WiFi-Kamera funktioniert zu Hause und unterwegs *(v2.15.0)*, über das eigene WiFi des Mähers — direkt über dein Heimnetzwerk,
+  wenn du zu Hause bist, sonst über das Internet oder das Cloud-Relay von Lymow. Die Kamerazeile zeigt, welcher Weg: **direkt**,
+  **Internet** oder **über die Cloud**. 4G nutzt die mobilen Daten des Mähers.
 - **Bluetooth**-Funktionen sind nicht verfügbar.
 - Betreibe **ein** Toolkit pro Lymow-Konto. Lass zu Hause kein Toolkit mit demselben Konto weiterlaufen.
 

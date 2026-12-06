@@ -27,6 +27,12 @@ Zóny každej kosačky na jednej mape, obrys každej kosačky vo **vlastnej farb
 Plávajúca lišta zostáva. Mení sa to, kam príkaz smeruje:
 
 - **Spustiť kosenie:** tlačidlo Spustiť kosenie je vždy v lište, aj keď je iná kosačka vonku alebo pozastavená, takže môžete kosačky posielať von jednu po druhej. Vyberte zóny na mape flotily — od ktorejkoľvek kosačky — a každá zóna sa pošle kosačke, ktorej patrí. Nič nevybrané = vyberiete, ktoré kosačky pokosia všetky svoje zóny. Tak či tak ponúkne výber len kosačky, ktoré môžu práve teraz začať — tá, ktorá už kosí, ide do stanice alebo má nedokončené kosenie na pokračovanie, sa neuvádza.
+- **Kto kosí čo** *(v2.15.0)*: keď vybrané zóny ležia na mape viacerých kosačiek, Spustiť kosenie otvorí **Spustiť kosenie — kto
+  kosí čo**: jeden riadok pre každú časť trávnika s kosačkou, ktorá ju pokosí (jej vlastná kosačka, ak je voľná; zaneprázdnenú kosačku
+  nemožno vybrať) a **Potom**, voliteľný **druhý prejazd** inou kosačkou nad tou istou plochou — napríklad najprv Lymow One,
+  potom Lymow One Plus. Druhý prejazd sa spustí v okamihu, keď prvá kosačka nahlási túto zónu ako dokončenú; čaká,
+  kým je táto kosačka zaneprázdnená alebo má hodiny Nerušiť, a zruší sa — so záznamom v denníku udalostí —, ak prvé
+  kosenie skončí pred dokončením zóny alebo po jednom dni.
 - **Pozastaviť, Pokračovať, Dok, Zrušiť úlohu, Vymazať poruchu:** otvorí sa výber s **len tými kosačkami, na ktoré sa akcia práve vzťahuje** — kosiace pre Pozastaviť, pozastavené pre Pokračovať, s poruchou pre Vymazať poruchu. Ťuknutím vyberte, potvrďte. Pozastavená kosačka má vždy tlačidlo **Pokračovať**, na každej stránke, aj keď iná kosačka kosí.
 - Nabíjajúcej sa kosačke s **nedokončeným kosením** sa ponúkne **Pokračovať**, nikdy Spustiť kosenie (Spustenie by zvyšok kosenia zahodilo). Dok je skrytý, kým kosačka dokuje, nabíja sa alebo je nabitá.
 - **Viacnásobné kosenie** v režime flotily: vyberte zóny, nastavte prejazdy, Spustiť — každá kosačka vykoná vlastné viacnásobné kosenie so svojimi zónami.

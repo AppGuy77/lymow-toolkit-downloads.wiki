@@ -99,7 +99,9 @@ holder forbindelsen åben, som før. I dvale er ikke „offline“ for Home Assi
 **Gem i**-felt ved siden af deres kontakt. Hver gemmer sine seneste 1–365 dage (30, medmindre du ændrer det); ældre poster
 fjernes hver time.
 
-En dateret historik over alt, der havde betydning:
+En dateret historik over alt, der havde betydning. I flådetilstand vælger **Vis** **Denne fanes plæneklipper** eller
+**Alle plæneklippere** — alle plæneklipperes hændelser i én liste efter tid, hver linje begynder med plæneklipperens navn
+*(v2.15.0)*; en downloadet log er navngivet efter den plæneklipper, hvis hændelser den indeholder.
 
 - Hver **ændring i, hvad plæneklipperen laver** — startet, genoptaget, på pause, på vej hjem, på ladestationen,
   lader, fuldt opladet, venter, fjernstyring, opdaterer — og **hvem der forårsagede den**: den del af

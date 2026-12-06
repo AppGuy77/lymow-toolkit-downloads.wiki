@@ -45,6 +45,12 @@ Bar terapung kekal. Yang berubah ialah ke mana arahan dihantar:
   pemotong rumput yang memilikinya. Tiada yang dipilih = anda memilih pemotong rumput mana yang memotong semua zonnya. Walau bagaimanapun, pemilih menawarkan
   hanya pemotong rumput yang boleh bermula sekarang — yang sudah memotong, sedang menuju ke doknya, atau menyimpan
   potongan belum selesai untuk disambung tidak disenaraikan.
+- **Siapa memotong apa** *(v2.15.0)*: apabila zon yang dipilih terletak pada peta lebih daripada satu pemotong rumput, Mula potong membuka **Mula potong — siapa
+  memotong apa**: satu baris bagi setiap bahagian laman dengan pemotong rumput yang memotongnya (pemotong rumputnya sendiri apabila bebas; pemotong rumput yang sibuk tidak boleh
+  dipilih) dan **Kemudian**, **pusingan kedua** pilihan oleh pemotong rumput lain di atas kawasan yang sama — contohnya Lymow One
+  dahulu, kemudian Lymow One Plus. Pusingan kedua bermula sebaik sahaja pemotong rumput pertama melaporkan zon itu selesai; ia menunggu
+  semasa pemotong rumput itu sibuk atau dalam waktu Jangan Ganggunya, dan digugurkan, dengan satu baris dalam log peristiwa, jika potongan
+  pertama tamat sebelum zon itu selesai atau selepas sehari.
 - **Jeda, Sambung, Dok, Batalkan Tugas, Hapus Kerosakan:** pemilih dibuka dengan menyenaraikan **hanya pemotong rumput yang berkaitan dengan tindakan itu
   sekarang** — pemotong rumput yang sedang memotong untuk Jeda, yang dijeda untuk Sambung, yang rosak untuk Hapus Kerosakan. Ketik untuk memilih,
   sahkan. Pemotong rumput yang dijeda sentiasa mendapat butang **Sambung**, pada setiap halaman, walaupun semasa pemotong rumput lain sedang memotong.

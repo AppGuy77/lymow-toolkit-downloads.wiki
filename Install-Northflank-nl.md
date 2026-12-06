@@ -2323,8 +2323,9 @@ Wil je een nieuwe versie eerder? Northflank → project **Toolkit** → **Servic
 
 ## Goed om te weten
 
-- **Camera:** de WiFi-camera werkt als je telefoon op je wifi thuis zit. Buitenshuis gebruikt de camera de 4G van de maaier,
-  wat mobiele data kan kosten.
+- **Camera:** de WiFi-camera werkt thuis en buitenshuis *(v2.15.0)*, via de eigen WiFi van de maaier — rechtstreeks over je thuisnetwerk
+  als je thuis bent, anders via internet of de cloudrelay van Lymow. De cameraregel laat zien welke: **direct**,
+  **internet** of **via de cloud**. 4G gebruikt de mobiele data van de maaier.
 - **Bluetooth**-functies zijn niet beschikbaar.
 - Draai **één** Toolkit per Lymow-account. Laat thuis geen Toolkit op hetzelfde account draaien.
 

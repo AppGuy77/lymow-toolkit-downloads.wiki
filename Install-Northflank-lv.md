@@ -2323,8 +2323,9 @@ Vēlaties jauno versiju ātrāk? Northflank → projekts **Toolkit** → **Servi
 
 ## Noderīgi zināt
 
-- **Kamera:** WiFi kamera darbojas, kad jūsu tālrunis ir jūsu mājas WiFi tīklā. Ārpus mājām kamera izmanto pļāvēja 4G,
-  kas var tērēt mobilos datus.
+- **Kamera:** WiFi kamera darbojas gan mājās, gan ārpus tām *(v2.15.0)*, caur pļāvēja paša WiFi — tieši pa jūsu mājas
+  tīklu, kad esat mājās, citādi caur internetu vai Lymow mākoņa retranslatoru. Kameras rindā redzams, kurš veids: **tieši**,
+  **internets** vai **caur mākoni**. 4G izmanto pļāvēja mobilos datus.
 - **Bluetooth** funkcijas nav pieejamas.
 - Darbiniet **vienu** Toolkit uz katru Lymow kontu. Neatstājiet mājās darbojamies Toolkit ar to pašu kontu.
 

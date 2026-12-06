@@ -2323,8 +2323,9 @@ Chcesz nową wersję wcześniej? Northflank → projekt **Toolkit** → **Servic
 
 ## Dobrze wiedzieć
 
-- **Kamera:** kamera WiFi działa, gdy telefon jest w Twojej domowej sieci WiFi. Poza domem kamera korzysta z 4G kosiarki,
-  co może zużywać dane komórkowe.
+- **Kamera:** kamera WiFi działa w domu i poza nim *(v2.15.0)*, przez własne WiFi kosiarki — bezpośrednio przez Twoją domową
+  sieć, gdy jesteś w domu, a w innym przypadku przez internet albo przekaźnik w chmurze Lymow. Linia kamery mówi, którą drogą: **bezpośrednio**,
+  **internet** albo **przez chmurę**. 4G korzysta z danych komórkowych kosiarki.
 - Funkcje **Bluetooth** nie są dostępne.
 - Uruchamiaj **jeden** Toolkit na konto Lymow. Nie zostawiaj w domu działającego Toolkita na tym samym koncie.
 

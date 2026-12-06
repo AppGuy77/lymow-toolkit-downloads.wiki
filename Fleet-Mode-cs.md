@@ -27,6 +27,12 @@ Zóny každé sekačky na jedné mapě, obrys každé sekačky ve **vlastní bar
 Plovoucí lišta zůstává. Mění se to, kam příkaz míří:
 
 - **Spustit sekání:** tlačítko Spustit sekání je vždy v liště, i když je jiná sekačka venku nebo pozastavená, takže můžete sekačky posílat ven jednu po druhé. Vyberte zóny na mapě flotily — od kterékoli sekačky — a každá zóna se pošle sekačce, které patří. Nic nevybráno = vyberete, které sekačky posekají všechny své zóny. Tak či tak nabídne výběr jen sekačky, které mohou právě teď začít — ta, která už seká, míří do stanice nebo má nedokončené sečení k pokračování, se neuvádí.
+- **Kdo seká co** *(v2.15.0)*: když vybrané zóny leží na mapě více sekaček, Spustit sekání otevře okno **Spustit sekání — kdo
+  seká co**: jeden řádek pro každou část trávníku se sekačkou, která ji poseká (její vlastní sekačka, pokud je volná; zaneprázdněnou sekačku
+  vybrat nelze), a **Potom**, volitelný **druhý průjezd** jinou sekačkou na stejné ploše — například nejprve Lymow One,
+  potom Lymow One Plus. Druhý průjezd se spustí ve chvíli, kdy první sekačka nahlásí dokončení této zóny; čeká,
+  dokud je tato sekačka zaneprázdněná nebo má hodiny Nerušit, a zruší se — se záznamem v protokolu událostí —, pokud první
+  sekání skončí před dokončením zóny, nebo po jednom dni.
 - **Pozastavit, Pokračovat, Do stanice, Zrušit úlohu, Vymazat poruchu:** otevře se výběr se **jen těmi sekačkami, na které se akce právě vztahuje** — sekající pro Pozastavit, pozastavené pro Pokračovat, se závadou pro Vymazat poruchu. Klepnutím vyberte, potvrďte. Pozastavená sekačka má vždy tlačítko **Pokračovat**, na každé stránce, i když jiná sekačka seče.
 - Nabíjející se sekačce s **nedokončeným sečením** je nabídnuto **Pokračovat**, nikdy Spustit sečení (Spuštění by zbytek sečení zahodilo). Tlačítko Do stanice je skryté, dokud sekačka dokuje, nabíjí se nebo je nabitá.
 - **Vícenásobné sekání** v režimu flotily: vyberte zóny, nastavte průjezdy, Spustit — každá sekačka provede vlastní vícenásobné sekání se svými zónami.

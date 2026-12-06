@@ -27,6 +27,12 @@ Las zonas de cada robot en un solo mapa, el contorno de cada uno en su **propio 
 La barra flotante se queda. Lo que cambia es adónde va un comando:
 
 - **Iniciar corte:** el botón Iniciar corte está siempre en la barra, incluso mientras otro robot está fuera cortando o en pausa, para que puedas sacar los robots de uno en uno. Elige zonas en el mapa de flota — de cualquier robot — y cada zona se envía al robot al que pertenece. Sin elegir nada = tú eliges qué robots cortan todas sus zonas. En ambos casos el selector solo ofrece los robots que pueden empezar ahora — uno que ya está cortando, yendo a la estación o con un corte sin terminar por reanudar no aparece en la lista.
+- **Quién corta qué** *(v2.15.0)*: cuando las zonas elegidas están en el mapa de más de un robot, Iniciar corte abre **Iniciar corte — quién
+  corta qué**: una fila por cada parte del césped con el robot que la corta (su propio robot si está libre; no se puede elegir
+  un robot ocupado) y **Después**, una **segunda pasada** opcional con otro robot sobre el mismo terreno — por ejemplo, primero un Lymow One
+  y después un Lymow One Plus. La segunda pasada empieza en cuanto el primer robot informa de que ha terminado esa zona; espera
+  mientras ese robot esté ocupado o en su horario de No molestar, y se descarta, con una línea en el registro de eventos, si el primer
+  corte termina sin completar la zona o pasado un día.
 - **Pausa, Reanudar, Estación, Cancelar tarea, Borrar fallo:** se abre un selector con **solo los robots a los que la acción se aplica ahora** — los que cortan para Pausa, los pausados para Reanudar, los con fallo para Borrar fallo. Toca para elegir y confirma. Un robot en pausa siempre tiene un botón **Reanudar**, en cada página, incluso mientras otro corta.
 - A un robot cargando con un **corte sin terminar** se le ofrece **Reanudar**, nunca Iniciar corte (Iniciar tiraría el resto del corte). Estación se oculta mientras un robot vuelve, carga o está cargado.
 - **Multipasada** en modo flota: elige zonas, fija las pasadas, Iniciar — cada robot ejecuta su propia multipasada con sus zonas.

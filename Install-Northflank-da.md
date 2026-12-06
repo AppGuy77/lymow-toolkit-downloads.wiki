@@ -2323,8 +2323,9 @@ Vil du have en ny version hurtigere? Northflank → projektet **Toolkit** → **
 
 ## Godt at vide
 
-- **Kamera:** WiFi-kameraet virker, når din telefon er på dit hjemme-WiFi. Væk hjemmefra bruger kameraet plæneklipperens 4G,
-  hvilket kan bruge mobildata.
+- **Kamera:** WiFi-kameraet virker hjemme og ude *(v2.15.0)*, over plæneklipperens eget WiFi — direkte over dit
+  hjemmenetværk, når du er hjemme, ellers over internettet eller Lymows cloud-relæ. Kameralinjen viser hvilken: **direkte**,
+  **internet** eller **via skyen**. 4G bruger plæneklipperens mobildata.
 - **Bluetooth**-funktioner er ikke tilgængelige.
 - Kør **ét** Toolkit pr. Lymow-konto. Lad ikke et Toolkit derhjemme køre på den samme konto.
 

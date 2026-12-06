@@ -2323,8 +2323,9 @@ Hamarabb szeretne új verziót? Northflank → **Toolkit** projekt → **Service
 
 ## Jó tudni
 
-- **Kamera:** a WiFi-kamera akkor működik, ha a telefonja az otthoni WiFi-hálózaton van. Otthonától távol a kamera a fűnyíró 4G-kapcsolatát használja,
-  ami mobiladatot fogyaszthat.
+- **Kamera:** a WiFi-kamera otthon és otthonától távol is működik *(v2.15.0)*, a fűnyíró saját WiFi-kapcsolatán keresztül —
+  otthon közvetlenül az otthoni hálózaton át, egyébként az interneten vagy a Lymow felhős közvetítőjén keresztül. A kamera
+  sora jelzi, melyik: **közvetlen**, **internet** vagy **felhőn keresztül**. A 4G a fűnyíró mobiladatát használja.
 - A **Bluetooth**-funkciók nem érhetők el.
 - Lymow-fiókonként **egy** Toolkitet futtasson. Ne hagyjon otthon is futni egy Toolkitet ugyanazon a fiókon.
 

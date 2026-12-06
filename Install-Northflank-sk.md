@@ -2323,8 +2323,9 @@ Chcete novú verziu skôr? Northflank → projekt **Toolkit** → **Services** �
 
 ## Dobré vedieť
 
-- **Kamera:** WiFi kamera funguje, keď je váš telefón pripojený k domácej WiFi. Mimo domova kamera používa 4G kosačky,
-  čo môže spotrebúvať mobilné dáta.
+- **Kamera:** WiFi kamera funguje doma aj mimo domova *(v2.15.0)*, cez vlastnú WiFi kosačky — doma priamo cez vašu domácu
+  sieť, inak cez internet alebo cez cloudový prenos Lymow. Riadok kamery uvádza, ktorý spôsob sa používa: **priamo**,
+  **internet** alebo **cez cloud**. 4G používa mobilné dáta kosačky.
 - Funkcie cez **Bluetooth** nie sú k dispozícii.
 - Na jeden účet Lymow spúšťajte **jeden** Toolkit. Nenechávajte doma bežať ďalší Toolkit na tom istom účte.
 

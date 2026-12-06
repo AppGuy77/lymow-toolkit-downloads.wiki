@@ -1,5 +1,19 @@
 # Release History
 
+## v2.15.0 — 2026-12-05
+
+**Fleet Mode: choose which mower mows which zone.** When two mowers' maps cover the same lawn, Start mow asks who mows
+each zone; a busy mower can't be picked. **Then** adds a second pass by another mower — say a Lymow One first, then a
+One Plus — that starts the moment the first mower finishes that zone. **Event log in Fleet Mode:** this tab's mower or
+**All mowers** in one list, each line starting with the mower's name. **Run online (Northflank): the WiFi camera works
+away from home.** **This mow only waits for the zone:** a change made while the mower is on the dock, leaving it or on a
+channel goes on once it is mowing in its zone; changes are locked while it returns to the dock, as in the official app.
+The mow % stays on while the mower heads to the dock mid-mow. Warnings named: blade overheating, a dividing line too
+close to a no-go zone, bumper jammed. Fixed: a Lymow One should no longer drive off the dock before its blades spin up
+after a This mow only change; Settings → Backup should no longer stop on an unreadable mow record; a saved Fleet Mode
+event log should be named for the right mower; schedule times should match the official app on every firmware,
+including after a daylight saving change; the light window is logged in your local time.
+
 ## v2.14.11 — 2026-11-15
 
 **The RTK pause, reworked.** **Pause on RTK loss** pauses when RTK is lost, as its name says; pausing on a poor

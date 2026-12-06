@@ -45,6 +45,12 @@ Den flytende knapperaden blir værende. Det som endres, er hvor en kommando går
   klipperen som eier den. Ingenting valgt = du velger hvilke klippere som skal klippe alle sine soner. Uansett tilbyr velgeren
   bare klippere som kan starte akkurat nå — en som allerede klipper, er på vei til ladestasjonen eller holder et
   uferdig klipp som skal gjenopptas, står ikke på listen.
+- **Hvem klipper hva** *(v2.15.0)*: når valgte soner ligger på kartet til mer enn én klipper, åpner Start klipp **Start klipp — hvem
+  klipper hva**: én rad per del av plenen med klipperen som klipper den (sin egen klipper når den er ledig; en opptatt klipper kan
+  ikke velges) og **Deretter**, en valgfri **andre omgang** med en annen klipper over det samme området — for eksempel en Lymow One
+  først, deretter en Lymow One Plus. Den andre omgangen starter i det øyeblikket den første klipperen melder den sonen ferdig; den venter
+  mens den klipperen er opptatt eller i Ikke forstyrr-timene sine, og forkastes, med en linje i hendelsesloggen, hvis det første
+  klippet slutter før sonen er ferdig, eller etter et døgn.
 - **Pause, Gjenoppta, Til ladestasjon, Avbryt oppgave, Fjern feil:** en velger åpnes som bare viser **klipperne handlingen gjelder
   akkurat nå** — klippere som klipper for Pause, pausede for Gjenoppta, de med feil for Fjern feil. Trykk for å velge,
   bekreft. En pauset klipper får alltid en **Gjenoppta**-knapp, på hver side, selv mens en annen klipper klipper.

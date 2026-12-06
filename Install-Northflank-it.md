@@ -2323,8 +2323,9 @@ Vuoi una nuova versione prima? Northflank → progetto **Toolkit** → **Service
 
 ## Buono a sapersi
 
-- **Telecamera:** la telecamera WiFi funziona quando il telefono è collegato al WiFi di casa. Fuori casa la telecamera usa il 4G del robot,
-  che può consumare dati cellulari.
+- **Telecamera:** la telecamera WiFi funziona a casa e fuori casa *(v2.15.0)*, tramite il WiFi del robot — direttamente sulla rete
+  di casa quando sei a casa, altrimenti tramite internet o il relay cloud di Lymow. La riga della telecamera indica quale: **diretto**,
+  **internet** o **tramite cloud**. Il 4G usa i dati cellulari del robot.
 - Le funzioni **Bluetooth** non sono disponibili.
 - Usa **un solo** Toolkit per account Lymow. Non lasciare un Toolkit a casa in esecuzione sullo stesso account.
 

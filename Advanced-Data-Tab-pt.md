@@ -99,7 +99,9 @@ mantém-no ligado, como antes. A dormir não conta como «offline» para o Home 
 caixa **Guardar durante** ao lado do respetivo interruptor. Cada um guarda os seus últimos 1–365 dias (30, a menos que altere o valor); as entradas mais antigas são
 removidas de hora a hora.
 
-Um histórico datado de tudo o que teve importância:
+Um histórico datado de tudo o que teve importância. Em modo frota, **Mostrar** escolhe **Robô deste separador** ou **Todos os robôs** — os
+eventos de todos os robôs numa só lista por ordem cronológica, com cada linha a começar pelo nome do robô *(v2.15.0)*; um registo
+transferido tem o nome do robô cujos eventos contém.
 
 - Cada **mudança no que o robô está a fazer** — iniciou, retomou, pausou, a regressar à base, na base,
   a carregar, carga completa, em espera, controlo remoto, a atualizar — e **quem a provocou**: a parte do

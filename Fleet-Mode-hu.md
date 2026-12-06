@@ -27,6 +27,13 @@ Minden fűnyíró zónái egy térképen, minden fűnyíró körvonala **saját 
 A lebegő sáv marad. Az változik, hogy hová megy egy parancs:
 
 - **Nyírás indítása:** a **Nyírás indítása** gomb mindig a sávban van, még akkor is, amikor egy másik fűnyíró kint van vagy szünetel, így a fűnyírókat egyesével küldheti ki. Válasszon zónákat a flottatérképen — bármelyik fűnyírótól —, és minden zóna ahhoz a fűnyíróhoz kerül, amelyikhez tartozik. Semmi kiválasztva = Ön választja ki, mely fűnyírók nyírják az összes zónájukat. Így is, úgy is a választó csak azokat a fűnyírókat kínálja fel, amelyek most el tudnak indulni — az, amelyik már nyír, úton van a töltőállomásra, vagy befejezetlen, folytatásra váró nyírása van, nem szerepel a listában.
+- **Ki mit nyír** *(v2.15.0)*: ha a kijelölt zónák több fűnyíró térképén is szerepelnek, a Nyírás indítása megnyitja a
+  **Nyírás indítása — ki mit nyír** ablakot: a pázsit minden részéhez egy sor tartozik az azt nyíró fűnyíróval (a saját
+  fűnyírójával, ha az szabad; foglalt fűnyíró nem választható), valamint az **Utána** oszloppal, amely egy választható
+  **második menetet** ad egy másik fűnyíróval ugyanazon a területen — például előbb egy Lymow One, utána egy Lymow One Plus.
+  A második menet abban a pillanatban indul, amikor az első fűnyíró jelenti, hogy a zóna elkészült; vár, amíg az a
+  fűnyíró foglalt vagy a Ne zavarjanak időszakában van, és elvetésre kerül — erről egy sor kerül az eseménynaplóba —, ha
+  az első nyírás a zóna befejezése előtt ér véget, vagy egy nap után.
 - **Szünet, Folytatás, Dokkolás, Feladat megszakítása, Hiba törlése:** egy választó nyílik meg **csak azokkal a fűnyírókkal, amelyekre a művelet éppen vonatkozik** — nyírók a Szünethez, szüneteltetettek a Folytatáshoz, hibásak a Hiba törléséhez. Koppintson a választáshoz, erősítse meg. A szüneteltetett fűnyíró mindig kap **Folytatás** gombot, minden oldalon, akkor is, amíg egy másik fűnyíró nyír.
 - A töltő fűnyírónak **befejezetlen nyírással** a **Folytatás** ajánlott fel, sosem a Nyírás indítása (az indítás eldobná a nyírás hátralévő részét). A Dokkolás rejtve van, amíg egy fűnyíró dokkol, tölt vagy feltöltött.
 - **Többmenetes nyírás** flottamódban: válasszon zónákat, állítsa be a meneteket, Indítás — minden fűnyíró a saját zónáival futtatja a saját többmenetes nyírását.

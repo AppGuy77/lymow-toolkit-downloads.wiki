@@ -41,6 +41,12 @@ Gedimas arba Nuotolinis valdymas, kai kuri nors vejapjovė yra tokios būsenos.
 Plaukiojanti juosta lieka. Keičiasi tai, kur nukeliauja komanda:
 
 - **Pradėti pjovimą:** mygtukas Pradėti pjovimą visada yra juostoje, net kai kita vejapjovė yra išvažiavusi arba pristabdyta, todėl vejapjoves galite išsiųsti po vieną. Pasirinkite zonas parko žemėlapyje — iš bet kurios vejapjovės — ir kiekviena zona siunčiama ją turinčiai vejapjovei. Nieko nepasirinkus = jūs pasirenkate, kurios vejapjovės pjauna visas savo zonas. Bet kuriuo atveju parinkiklis siūlo tik vejapjoves, kurios gali pradėti dabar — ta, kuri jau pjauna, važiuoja į stotelę arba turi nebaigtą pjovimą, kurį reikia tęsti, nerodoma.
+- **Kas ką pjauna** *(v2.15.0)*: kai pasirinktos zonos yra daugiau nei vienos vejapjovės žemėlapyje, Pradėti pjovimą atveria
+  **Pradėti pjovimą — kas ką pjauna**: po eilutę kiekvienai vejos daliai su ją pjaunančia vejapjove (jos pačios vejapjovė, kai
+  ji laisva; užimtos vejapjovės pasirinkti negalima) ir **Paskui** — neprivalomas **antras praėjimas** kita vejapjove tame
+  pačiame plote, pavyzdžiui, pirmiausia Lymow One, paskui Lymow One Plus. Antras praėjimas prasideda tą akimirką, kai pirmoji
+  vejapjovė praneša, kad ta zona baigta; jis laukia, kol ta vejapjovė užimta arba vyksta jos režimo „Netrukdyti“ valandos, ir
+  atšaukiamas, įrašant eilutę įvykių žurnale, jei pirmasis pjovimas baigiasi nepabaigus zonos arba praėjus parai.
 - **Pristabdyti, Tęsti, Į stotelę, Atšaukti užduotį, Pašalinti gedimą:** atsidaro parinkiklis, kuriame **tik tos vejapjovės, kurioms veiksmas
   šiuo metu tinka** – pjaunančios vejapjovės veiksmui „Pristabdyti“, pristabdytos – veiksmui „Tęsti“, su gedimu – veiksmui „Pašalinti gedimą“. Bakstelėkite, kad pasirinktumėte,
   patvirtinkite. Pristabdyta vejapjovė visada gauna mygtuką **Tęsti**, kiekviename puslapyje, net kai kita vejapjovė pjauna.

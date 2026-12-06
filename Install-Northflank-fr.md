@@ -2323,8 +2323,9 @@ Vous voulez une nouvelle version plus tôt ? Northflank → projet **Toolkit** �
 
 ## Bon à savoir
 
-- **Caméra :** la caméra en WiFi fonctionne quand votre téléphone est sur le WiFi de votre domicile. Hors de chez vous, la caméra passe par la 4G de la tondeuse,
-  ce qui peut consommer des données cellulaires.
+- **Caméra :** la caméra en WiFi fonctionne chez vous comme à distance *(v2.15.0)*, via le WiFi de la tondeuse — directement par votre réseau domestique
+  quand vous êtes chez vous, sinon par internet ou par le relais cloud de Lymow. La ligne de la caméra indique lequel : **direct**,
+  **internet** ou **via le cloud**. La 4G utilise les données cellulaires de la tondeuse.
 - Les fonctions **Bluetooth** ne sont pas disponibles.
 - N'exécutez qu'**un seul** Toolkit par compte Lymow. Ne laissez pas un Toolkit tourner à la maison sur le même compte.
 

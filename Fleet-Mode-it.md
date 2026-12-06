@@ -41,6 +41,12 @@ Errore o Remoto quando un robot è in quello stato.
 La barra flottante resta. Ciò che cambia è dove va un comando:
 
 - **Avvia taglio:** il pulsante Avvia taglio è sempre nella barra, anche mentre un altro robot è fuori a tagliare o in pausa, così puoi far uscire i robot uno alla volta. Scegli le zone sulla mappa della flotta — di qualsiasi robot — e ogni zona viene inviata al robot che la possiede. Nessuna selezione = scegli tu quali robot tagliano tutte le loro zone. In entrambi i casi il selettore propone solo i robot che possono partire ora — uno che sta già tagliando, in rientro alla base o con un taglio incompiuto da riprendere non viene elencato.
+- **Chi taglia cosa** *(v2.15.0)*: quando le zone scelte si trovano sulla mappa di più robot, Avvia taglio apre **Avvia taglio — chi
+  taglia cosa**: una riga per ogni parte del prato con il robot che la taglia (il suo robot se è libero; un robot occupato non si
+  può scegliere) e **Poi**, una **seconda passata** facoltativa con un altro robot sullo stesso terreno — per esempio prima un Lymow One,
+  poi un Lymow One Plus. La seconda passata parte nel momento in cui il primo robot segnala quella zona finita; attende
+  mentre quel robot è occupato o nelle sue ore di Non disturbare, e viene annullata, con una riga nel registro eventi, se il primo
+  taglio termina senza completare la zona o dopo un giorno.
 - **Pausa, Riprendi, Alla base, Annulla attività, Cancella errore:** si apre un selettore che elenca **solo i robot a cui l'azione si applica
   in questo momento** — i robot in taglio per Pausa, quelli in pausa per Riprendi, quelli in errore per Cancella errore. Tocca per scegliere,
   conferma. Un robot in pausa ha sempre un pulsante **Riprendi**, in ogni pagina, anche mentre un altro robot sta tagliando.

@@ -86,7 +86,9 @@ uztur savienojumu kā agrāk. Miega režīms Home Assistant nenozīmē «bezsais
 lauks **Glabāt**. Katra glabā savas pēdējās 1–365 dienas (30, ja to nemaināt); vecāki ieraksti tiek
 dzēsti katru stundu.
 
-Ar datumiem apzīmēta vēsture par visu, kas bija svarīgs:
+Ar datumiem apzīmēta vēsture par visu, kas bija svarīgs. Flotes režīmā ar **Rādīt** izvēlas **Šīs cilnes pļāvējs** vai **Visi pļāvēji** — visu
+pļāvēju notikumi vienā sarakstā pēc laika, katra rinda sākas ar pļāvēja nosaukumu *(v2.15.0)*; lejupielādētā žurnāla nosaukumā ir
+tā pļāvēja vārds, kura notikumi tajā ir.
 
 - Katra **izmaiņa tajā, ko pļāvējs dara** — sāka, turpināja, pauzēja, dodas uz staciju, stacijā,
   uzlādējas, pilnībā uzlādēts, gaida, tālvadība, atjaunina — un **kas to izraisīja**: tā Toolkit daļa,

@@ -97,7 +97,9 @@ pitää yhteyden yllä, kuten ennenkin. Lepotila ei ole Home Assistantille ”of
 **Säilytä**-kenttä kytkimensä vieressä. Kukin säilyttää viimeiset 1–365 päivää (30, ellet muuta sitä); vanhemmat merkinnät
 poistetaan tunnin välein.
 
-Päivätty historia kaikesta olennaisesta:
+Päivätty historia kaikesta olennaisesta. Laivastotilassa **Näytä**-valinnalla valitaan **Tämän välilehden leikkuri** tai **Kaikki leikkurit** — kaikkien
+leikkurien tapahtumat yhdessä aikajärjestyksessä olevassa luettelossa, ja jokainen rivi alkaa leikkurin nimellä *(v2.15.0)*; ladattu loki nimetään
+sen leikkurin mukaan, jonka tapahtumia se sisältää.
 
 - Jokainen **muutos siinä, mitä leikkuri tekee** — aloitus, jatko, keskeytys, paluu kotiin, telakoituminen,
   lataus, täyteen ladattu, odotus, kauko-ohjaus, päivitys — ja **kuka sen aiheutti**: se Toolkitin osa,

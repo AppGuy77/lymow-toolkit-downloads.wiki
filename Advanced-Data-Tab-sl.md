@@ -64,7 +64,9 @@ Ko je kosilnica ustavljena in ni ničesar za zajeti, se Toolkit minuto pozneje o
 
 **Hrani (dni)** *(v2.9.2)*: Dnevnik dogodkov, Zgodovina telemetrije, Baterija in polnjenje ter dnevnik RTK imajo vsak polje **Hrani** ob svojem stikalu. Vsak hrani zadnjih 1–365 dni (30, če tega ne spremenite); starejši vnosi se odstranijo vsako uro.
 
-Zgodovina z datumi vsega, kar je bilo pomembno:
+Zgodovina z datumi vsega, kar je bilo pomembno. V Načinu flote **Pokaži** izbere **Kosilnica tega zavihka** ali **Vse kosilnice** — dogodki
+vseh kosilnic na enem seznamu po času, vsaka vrstica se začne z imenom kosilnice *(v2.15.0)*; preneseni dnevnik je poimenovan po
+kosilnici, katere dogodke vsebuje.
 
 - Vsaka **sprememba tega, kar kosilnica počne** — začela, nadaljevala, začasno ustavljena, na poti domov, na postaji, polnjenje, povsem napolnjena, čakanje, daljinsko upravljanje, posodabljanje — in **kdo jo je povzročil**: del Toolkita, ki je poslal ukaz (kateri gumb, pravilo ali varovalo), ali **NI ukazal Toolkit**, ko je to naredila uradna aplikacija, drug Toolkit v istem računu ali kosilnica sama. Začetek, ki ga je sprožil lastni urnik kosilnice, je tako tudi označen, ko ga kosilnica sporoči. *(v2.8.0)*
 - Vrstice za začetek, nadaljevanje in konec **navedejo območja** — »2 od 5 območij«, »vseh 5 območij« ali »območja še niso sporočena«, ki ji sledi vrstica z njihovimi imeni, ko jih kosilnica sporoči — barvne oznake pa jih naredijo lahko opazne: 🟢 začela, 🟡 začasno ustavljena, 🟣 nadaljevala.

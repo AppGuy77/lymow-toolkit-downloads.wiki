@@ -100,7 +100,9 @@ ho udrží pripojený, ako predtým. Stav Spí nie je pre Home Assistant „offl
 vedľa svojho prepínača pole **Uchovať**. Každý uchováva posledných 1–365 dní (30, ak to nezmeníte); staršie záznamy sa
 odstraňujú každú hodinu.
 
-História všetkého podstatného s dátumom a časom:
+História všetkého podstatného s dátumom a časom. V režime flotily voľba **Zobraziť** vyberá **Kosačka tejto karty** alebo **Všetky kosačky** — udalosti
+všetkých kosačiek v jednom zozname podľa času, každý riadok začína názvom kosačky *(v2.15.0)*; stiahnutý denník je pomenovaný podľa
+kosačky, ktorej udalosti obsahuje.
 
 - Každá **zmena toho, čo kosačka robí** — spustenie, pokračovanie, pozastavenie, cesta domov, v stanici,
   nabíjanie, plne nabitá, čakanie, diaľkové ovládanie, aktualizácia — a **kto ju spôsobil**: časť

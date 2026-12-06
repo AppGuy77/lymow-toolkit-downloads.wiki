@@ -2323,8 +2323,9 @@ Norite naujos versijos anksčiau? Northflank → projektas **Toolkit** → **Ser
 
 ## Verta žinoti
 
-- **Kamera:** WiFi kamera veikia, kai jūsų telefonas prijungtas prie namų WiFi. Ne namuose kamera naudoja vejapjovės 4G,
-  o tai gali naudoti mobiliojo ryšio duomenis.
+- **Kamera:** WiFi kamera veikia ir namuose, ir ne namuose *(v2.15.0)*, per pačios vejapjovės WiFi — tiesiogiai per jūsų namų
+  tinklą, kai esate namuose, kitu atveju internetu arba per Lymow debesies tarpinį serverį. Kameros eilutėje nurodoma, kaip:
+  **tiesiogiai**, **internetu** arba **per debesį**. 4G naudoja vejapjovės mobiliojo ryšio duomenis.
 - **Bluetooth** funkcijos nepasiekiamos.
 - Vienai Lymow paskyrai naudokite **vieną** Toolkit. Nepalikite namuose veikiančio Toolkit su ta pačia paskyra.
 

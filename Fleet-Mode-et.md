@@ -27,6 +27,12 @@ Iga niiduki tsoonid ühel kaardil, iga niiduki kontuur **oma värvis**, lisaks s
 Ujuv riba jääb alles. Muutub see, kuhu käsk läheb:
 
 - **Alusta niitmist:** nupp „Alusta niitmist“ on alati ribal, ka siis, kui teine niiduk on väljas või pausil, nii et saad niidukid ükshaaval välja saata. Vali pargikaardil tsoone — mis tahes niidukilt — ja iga tsoon saadetakse niidukile, kellele see kuulub. Midagi valimata = sina valid, millised niidukid niidavad kõik oma tsoonid. Kummalgi juhul pakub valija ainult niidukeid, mis saavad praegu alustada — see, mis juba niidab, sõidab laadimisjaama või millel on pooleli jäänud niitmine jätkamiseks, ei ole loendis.
+- **Kes mida niidab** *(v2.15.0)*: kui valitud tsoonid on mitme niiduki kaardil, avab „Alusta niitmist“ akna **Alusta niitmist — kes
+  mida niidab**: üks rida iga murulapi kohta koos niidukiga, mis selle niidab (tsooni oma niiduk, kui see on vaba; hõivatud niidukit ei saa
+  valida), ning **Seejärel** — valikuline **teine läbimine** teise niidukiga samal maa-alal, näiteks kõigepealt Lymow One,
+  seejärel Lymow One Plus. Teine läbimine algab kohe, kui esimene niiduk teatab selle tsooni lõpetatuks; see ootab,
+  kui see niiduk on hõivatud või oma „Mitte segada“ tundides, ning jäetakse ära (sündmuste logisse lisatakse rida), kui esimene
+  niitmine lõpeb enne tsooni valmimist või ühe päeva möödudes.
 - **Paus, Jätka, Laadimisjaama, Tühista töö, Kustuta rike:** avaneb valija **ainult nende niidukitega, kellele toiming praegu kehtib** — niitvad niidukid Pausi jaoks, pausil olevad Jätka jaoks, veaga niidukid Kustuta rike jaoks. Puuduta valimiseks, kinnita. Pausil olev niiduk saab alati **Jätka** nupu, igal lehel, isegi kui teine niiduk niidab.
 - Laadivale niidukile **lõpetamata niitmisega** pakutakse **Jätka**, mitte kunagi Alusta niitmist (alustamine viskaks ülejäänud niitmise minema). Nupp Laadimisjaama on peidetud, kui niiduk sõidab laadimisjaama, laeb või on laetud.
 - **Mitmekordne niitmine** pargirežiimis: vali tsoonid, määra käigud, Alusta — iga niiduk teeb oma mitmekordse niitmise oma tsoonidega.

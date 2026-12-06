@@ -45,6 +45,12 @@ Plavajoča vrstica ostane. Spremeni se, kam gre ukaz:
   kosilnici, ki ji pripada. Nič izbranega = izberete, katere kosilnice pokosijo vsa svoja območja. V obeh primerih izbirnik ponudi
   samo kosilnice, ki lahko začnejo takoj — kosilnica, ki že kosi, se vrača na postajo ali hrani
   nedokončano košnjo za nadaljevanje, ni navedena.
+- **Kdo kosi kaj** *(v2.15.0)*: ko so izbrana območja na zemljevidu več kosilnic, Začni košnjo odpre **Začni košnjo — kdo
+  kosi kaj**: ena vrstica za vsak del trate s kosilnico, ki ga pokosi (njena lastna kosilnica, ko je prosta; zasedene kosilnice
+  ni mogoče izbrati), in **Nato**, neobvezni **drugi prehod** z drugo kosilnico na istem terenu — na primer najprej Lymow One,
+  nato Lymow One Plus. Drugi prehod se začne v trenutku, ko prva kosilnica sporoči, da je to območje dokončano; počaka,
+  dokler je ta kosilnica zasedena ali v svojih urah »ne moti«, in se opusti, z vrstico v dnevniku dogodkov, če se prva
+  košnja konča pred koncem območja ali po enem dnevu.
 - **Premor, Nadaljuj, Na postajo, Prekliči opravilo, Počisti napako:** odpre se izbirnik, ki navede **samo kosilnice, za katere dejanje
   ta trenutek velja** — kosilnice, ki kosijo, za Premor, začasno ustavljene za Nadaljuj, tiste z napako za Počisti napako. Tapnite za izbiro,
   potrdite. Začasno ustavljena kosilnica vedno dobi gumb **Nadaljuj**, na vsaki strani, tudi ko druga kosilnica kosi.

@@ -2323,8 +2323,9 @@ pasa a ejecutar la versión más reciente conservando tus ajustes. El Toolkit es
 
 ## Conviene saber
 
-- **Cámara:** la cámara por WiFi funciona cuando el móvil está en la WiFi de casa. Fuera de casa la cámara usa el 4G del robot,
-  que puede consumir datos móviles.
+- **Cámara:** la cámara por WiFi funciona en casa y fuera de casa *(v2.15.0)*, a través del propio WiFi del robot: directamente por tu red
+  doméstica cuando estás en casa y, si no, por internet o por el relé en la nube de Lymow. La línea de la cámara indica cuál: **directo**,
+  **internet** o **por la nube**. El 4G usa los datos móviles del robot.
 - Las funciones por **Bluetooth** no están disponibles.
 - Ejecuta **un solo** Toolkit por cuenta de Lymow. No dejes un Toolkit en casa funcionando con la misma cuenta.
 

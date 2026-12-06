@@ -109,7 +109,9 @@ mengekalkannya bersambung, seperti sebelum ini. Tidur bukan "luar talian" bagi H
 kotak **Simpan selama** di sebelah suisnya. Setiap satu menyimpan 1–365 hari terakhirnya (30 melainkan anda mengubahnya); entri yang lebih lama
 dibuang setiap jam.
 
-Sejarah bertarikh bagi semua perkara yang penting:
+Sejarah bertarikh bagi semua perkara yang penting. Dalam Mod Armada, **Tunjuk** memilih **Pemotong rumput tab ini** atau **Semua pemotong rumput** — peristiwa setiap
+pemotong rumput dalam satu senarai mengikut masa, setiap baris bermula dengan nama pemotong rumput *(v2.15.0)*; log yang dimuat turun dinamakan mengikut
+pemotong rumput yang peristiwanya terkandung di dalamnya.
 
 - Setiap **perubahan pada apa yang sedang dilakukan pemotong rumput** — bermula, disambung, dijeda, menuju pulang, di dok,
   mengecas, dicas penuh, menunggu, kawalan jauh, mengemas kini — dan **siapa yang menyebabkannya**: bahagian

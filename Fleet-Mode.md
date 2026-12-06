@@ -45,6 +45,12 @@ The float bar stays. What changes is where a command goes:
   mower that owns it. Nothing picked = you choose which mowers mow all their zones. Either way the picker offers
   only mowers that can start right now — one that is already mowing, heading to its dock, or holding an
   unfinished mow to resume is not listed.
+- **Who mows what** *(v2.15.0)*: when picked zones lie on more than one mower's map, Start mow opens **Start mow — who
+  mows what**: one row per part of the lawn with the mower that mows it (its own mower when free; a busy mower can't be
+  picked) and **Then**, an optional **second pass** by another mower over the same ground — for example a Lymow One
+  first, then a Lymow One Plus. The second pass starts the moment the first mower reports that zone finished; it waits
+  while that mower is busy or in its Do Not Disturb hours, and is dropped, with a line in the event log, if the first
+  mow ends short of the zone or after a day.
 - **Pause, Resume, Dock, Cancel Task, Clear Fault:** a picker opens listing **only the mowers the action applies
   to right now** — mowing mowers for Pause, paused ones for Resume, faulted ones for Clear Fault. Tap to choose,
   confirm. A paused mower always gets a **Resume** button, on every page, even while another mower is mowing.

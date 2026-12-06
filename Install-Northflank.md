@@ -2323,8 +2323,9 @@ Want a new version sooner? Northflank → project **Toolkit** → **Services** �
 
 ## Good to know
 
-- **Camera:** the WiFi camera works when your phone is on your home WiFi. Away from home the camera uses the mower's 4G,
-  which may use cellular data.
+- **Camera:** the WiFi camera works at home and away *(v2.15.0)*, over the mower's own WiFi — straight across your home
+  network when you are home, otherwise over the internet or Lymow's cloud relay. The camera line says which: **direct**,
+  **internet** or **via cloud**. 4G uses the mower's cellular data.
 - **Bluetooth** features are not available.
 - Run **one** Toolkit per Lymow account. Do not leave a Toolkit at home running on the same account.
 

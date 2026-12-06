@@ -2323,8 +2323,9 @@ Quer uma nova versão mais cedo? Northflank → projeto **Toolkit** → **Servic
 
 ## Convém saber
 
-- **Câmara:** a câmara por WiFi funciona quando o seu telemóvel está na rede WiFi de casa. Fora de casa, a câmara usa o 4G do robô,
-  o que pode consumir dados móveis.
+- **Câmara:** a câmara por WiFi funciona em casa e fora de casa *(v2.15.0)*, através do WiFi do próprio robô — diretamente pela
+  rede de casa quando está em casa; caso contrário, pela internet ou pelo relay na nuvem da Lymow. A linha da câmara indica
+  qual: **direto**, **internet** ou **pela nuvem**. O 4G usa os dados móveis do robô.
 - As funcionalidades por **Bluetooth** não estão disponíveis.
 - Execute **um** Toolkit por conta Lymow. Não deixe um Toolkit em casa a correr com a mesma conta.
 

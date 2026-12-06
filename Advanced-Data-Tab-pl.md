@@ -109,7 +109,9 @@ utrzymuje połączenie, tak jak wcześniej. Uśpienie nie oznacza dla Home Assis
 obok swojego przełącznika pole **Przechowuj przez**. Każdy z nich przechowuje ostatnie 1–365 dni (30, jeśli tego nie zmienisz); starsze wpisy są
 usuwane co godzinę.
 
-Historia z datami wszystkiego, co miało znaczenie:
+Historia z datami wszystkiego, co miało znaczenie. W Trybie floty **Pokaż** wybiera **Kosiarka tej karty** albo **Wszystkie kosiarki** — zdarzenia
+każdej kosiarki na jednej liście według czasu, a każda linia zaczyna się od nazwy kosiarki *(v2.15.0)*; pobrany dziennik nosi nazwę
+kosiarki, której zdarzenia zawiera.
 
 - Każda **zmiana tego, co robi kosiarka** — start, wznowienie, pauza, powrót do stacji, zadokowanie,
   ładowanie, pełne naładowanie, oczekiwanie, zdalne sterowanie, aktualizacja — oraz **kto ją spowodował**: część

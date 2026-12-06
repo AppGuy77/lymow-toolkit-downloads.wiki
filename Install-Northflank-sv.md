@@ -2323,8 +2323,9 @@ Vill du ha en ny version tidigare? Northflank → projektet **Toolkit** → **Se
 
 ## Bra att veta
 
-- **Kamera:** WiFi-kameran fungerar när din telefon är på ditt hemma-WiFi. Hemifrån använder kameran klipparens 4G,
-  vilket kan dra mobildata.
+- **Kamera:** WiFi-kameran fungerar både hemma och borta *(v2.15.0)*, över klipparens eget WiFi — direkt över ditt hemnätverk
+  när du är hemma, annars över internet eller Lymows molnrelä. Kameraraden visar vilket: **direkt**,
+  **internet** eller **via molnet**. 4G använder klipparens mobildata.
 - **Bluetooth**-funktioner är inte tillgängliga.
 - Kör **ett** Toolkit per Lymow-konto. Lämna inte ett Toolkit igång hemma på samma konto.
 

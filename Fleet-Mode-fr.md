@@ -27,6 +27,12 @@ Les zones de chaque tondeuse sur une seule carte, le contour de chaque tondeuse 
 La barre flottante reste. Ce qui change, c'est où va une commande :
 
 - **Démarrer la tonte :** le bouton Démarrer la tonte est toujours dans la barre, même pendant qu'une autre tondeuse est sortie ou en pause, pour que vous puissiez faire sortir les tondeuses une à une. Choisissez des zones sur la carte de flotte — de n'importe quelle tondeuse — et chaque zone est envoyée à la tondeuse à qui elle appartient. Rien de choisi = vous choisissez quelles tondeuses tondent toutes leurs zones. Dans les deux cas, le sélecteur ne propose que les tondeuses qui peuvent démarrer maintenant — une qui tond déjà, est en route vers la station ou a une tonte inachevée à reprendre n'est pas listée.
+- **Qui tond quoi** *(v2.15.0)* : quand les zones choisies figurent sur la carte de plusieurs tondeuses, Démarrer la tonte ouvre **Démarrer la tonte — qui
+  tond quoi** : une ligne par partie de la pelouse avec la tondeuse qui la tond (sa propre tondeuse si elle est libre ; une tondeuse occupée ne peut pas être
+  choisie) et **Ensuite**, une **deuxième passe** facultative par une autre tondeuse sur le même terrain — par exemple une Lymow One
+  d'abord, puis une Lymow One Plus. La deuxième passe démarre dès que la première tondeuse signale cette zone terminée ; elle attend
+  tant que cette tondeuse est occupée ou dans ses heures Ne pas déranger, et elle est abandonnée, avec une ligne dans le journal des événements, si la première
+  tonte s'arrête avant d'avoir fini la zone ou au bout d'une journée.
 - **Pause, Reprendre, Retour à la base, Annuler la tâche, Effacer le défaut :** un sélecteur s'ouvre avec **uniquement les tondeuses concernées par l'action à cet instant** — celles qui tondent pour Pause, celles en pause pour Reprendre, celles en défaut pour Effacer le défaut. Touchez pour choisir, confirmez. Une tondeuse en pause a toujours un bouton **Reprendre**, sur chaque page, même pendant qu'une autre tond.
 - Une tondeuse en charge avec une **tonte inachevée** se voit proposer **Reprendre**, jamais Démarrer la tonte (Démarrer jetterait le reste de la coupe). Retour à la base est masqué tant qu'une tondeuse rentre, charge ou est chargée.
 - **Multi-passes** en mode flotte : choisissez des zones, réglez les passes, Démarrer — chaque tondeuse exécute son propre multi-passes avec ses zones.

@@ -109,7 +109,9 @@ keeps it connected, as before. Asleep is not "offline" to Home Assistant, which 
 **Keep for** box beside their switch. Each keeps its last 1–365 days (30 unless you change it); older entries are
 removed every hour.
 
-A dated history of everything that mattered:
+A dated history of everything that mattered. In Fleet Mode, **Show** picks **This tab's mower** or **All mowers** — every
+mower's events in one list by time, each line starting with the mower's name *(v2.15.0)*; a downloaded log is named for
+the mower whose events it holds.
 
 - Every **change in what the mower is doing** — started, resumed, paused, heading home, docked,
   charging, fully charged, waiting, remote control, updating — and **who caused it**: the part of the

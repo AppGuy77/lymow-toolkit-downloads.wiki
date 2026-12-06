@@ -109,7 +109,9 @@ holder den tilkoblet, som før. Sover er ikke «frakoblet» for Home Assistant, 
 **Behold i**-boks ved siden av bryteren sin. Hver beholder de siste 1–365 dagene (30 med mindre du endrer det); eldre oppføringer
 fjernes hver time.
 
-En datert historikk over alt som betydde noe:
+En datert historikk over alt som betydde noe. I Flåtemodus velger **Vis** **Denne fanens klipper** eller **Alle klippere** — alle
+klippernes hendelser i én liste etter tid, og hver linje starter med klipperens navn *(v2.15.0)*; en nedlastet logg får navnet til
+klipperen hvis hendelser den inneholder.
 
 - Hver **endring i hva klipperen gjør** — startet, gjenopptatt, pauset, på vei hjem, i ladestasjonen,
   lader, fulladet, venter, fjernstyring, oppdaterer — og **hvem som forårsaket det**: den delen av

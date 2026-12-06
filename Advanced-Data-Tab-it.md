@@ -101,7 +101,9 @@ lo mantiene connesso, come prima. In standby non significa «offline» per Home 
 casella **Conserva per** accanto al proprio interruttore. Ognuno conserva i suoi ultimi 1–365 giorni (30 se non lo cambi); le voci più vecchie
 vengono rimosse ogni ora.
 
-Una cronologia con data e ora di tutto ciò che è stato importante:
+Una cronologia con data e ora di tutto ciò che è stato importante. In modalità flotta, **Mostra** sceglie **Robot di questa scheda** o **Tutti i robot** — gli eventi
+di ogni robot in un unico elenco in ordine di tempo, con ogni riga che inizia con il nome del robot *(v2.15.0)*; un registro scaricato prende il nome
+del robot di cui contiene gli eventi.
 
 - Ogni **cambiamento in ciò che il robot sta facendo** — avviato, ripreso, in pausa, rientro alla base, sulla base,
   in carica, carica completa, in attesa, controllo remoto, aggiornamento — e **chi l'ha causato**: la parte del

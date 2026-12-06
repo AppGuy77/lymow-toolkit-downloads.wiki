@@ -45,6 +45,12 @@ Pływający pasek zostaje. Zmienia się to, dokąd trafia polecenie:
   kosiarki, do której należy. Nic nie wybrano = to Ty wybierasz, które kosiarki koszą wszystkie swoje strefy. W obu przypadkach lista
   oferuje tylko kosiarki, które mogą wystartować w tej chwili — taka, która już kosi, jedzie do stacji albo trzyma
   nieukończone koszenie do wznowienia, nie jest wymieniona.
+- **Kto co kosi** *(v2.15.0)*: gdy wybrane strefy leżą na mapie więcej niż jednej kosiarki, Rozpocznij koszenie otwiera **Rozpocznij koszenie — kto
+  co kosi**: jeden wiersz na każdą część trawnika z kosiarką, która ją kosi (jej własna kosiarka, gdy jest wolna; zajętej kosiarki nie
+  można wybrać) oraz **Potem**, opcjonalny **drugi przejazd** innej kosiarki po tym samym terenie — na przykład najpierw Lymow One,
+  potem Lymow One Plus. Drugi przejazd rusza w chwili, gdy pierwsza kosiarka zgłosi ukończenie tej strefy; czeka,
+  gdy ta kosiarka jest zajęta albo ma godziny Nie przeszkadzać, i zostaje porzucony, z wpisem w dzienniku zdarzeń, jeśli pierwsze
+  koszenie skończy się przed ukończeniem strefy albo po upływie doby.
 - **Wstrzymaj, Wznów, Do stacji, Anuluj zadanie, Skasuj usterkę:** otwiera się lista wymieniająca **tylko kosiarki, których dana akcja
   dotyczy w tej chwili** — koszące przy Wstrzymaj, wstrzymane przy Wznów, z usterką przy Skasuj usterkę. Stuknij, aby wybrać,
   i potwierdź. Wstrzymana kosiarka zawsze dostaje przycisk **Wznów**, na każdej stronie, nawet gdy inna kosiarka kosi.

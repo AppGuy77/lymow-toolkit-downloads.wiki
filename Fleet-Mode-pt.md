@@ -41,6 +41,13 @@ Falha ou Comando quando um robô está nesse estado.
 A barra flutuante mantém-se. O que muda é para onde vai um comando:
 
 - **Iniciar corte:** o botão Iniciar corte está sempre na barra, mesmo enquanto outro robô está fora ou em pausa, para que possa enviar os robôs um de cada vez. Escolha zonas no mapa da frota — de qualquer robô — e cada zona é enviada ao robô que a possui. Nada escolhido = escolhe quais robôs cortam todas as suas zonas. De qualquer forma, o seletor só apresenta os robôs que podem começar agora — um que já está a cortar, a dirigir-se para a estação ou com um corte por terminar à espera de ser retomado não aparece na lista.
+- **Quem corta o quê** *(v2.15.0)*: quando as zonas escolhidas estão no mapa de mais de um robô, Iniciar corte abre
+  **Iniciar corte — quem corta o quê**: uma linha por parte do relvado com o robô que a corta (o seu próprio robô quando está
+  livre; não é possível escolher um robô ocupado) e **Depois**, uma **segunda passagem** opcional por outro robô sobre o mesmo
+  terreno — por exemplo, primeiro um Lymow One e depois um Lymow One Plus. A segunda passagem começa no momento em que o
+  primeiro robô indica que essa zona está concluída; aguarda enquanto esse robô estiver ocupado ou no seu horário Não
+  incomodar, e é descartada, com uma linha no registo de eventos, se o primeiro corte terminar sem concluir a zona ou ao
+  fim de um dia.
 - **Pausa, Retomar, Regressar à base, Cancelar tarefa, Limpar falha:** abre-se um seletor que lista **apenas os robôs a que a ação se aplica
   neste momento** — robôs a cortar para Pausa, em pausa para Retomar, com falha para Limpar falha. Toque para escolher,
   confirme. Um robô em pausa tem sempre um botão **Retomar**, em todas as páginas, mesmo enquanto outro robô está a cortar.

@@ -99,7 +99,9 @@ nem „offline”: az megtartja az utolsó értékeket.
 **Megőrzés:** mező található. Mindegyik az utolsó 1–365 napot őrzi meg (30-at, ha nem módosítja); a régebbi bejegyzéseket
 a rendszer óránként eltávolítja.
 
-Dátumozott előzmény mindenről, ami számított:
+Dátumozott előzmény mindenről, ami számított. Flottamódban a **Megjelenítés** választja ki **E fül fűnyíróját** vagy
+az **Összes fűnyírót** — minden fűnyíró eseményei egyetlen, időrendi listában, minden sor a fűnyíró nevével kezdődik
+*(v2.15.0)*; a letöltött napló annak a fűnyírónak a nevét kapja, amelynek eseményeit tartalmazza.
 
 - Minden **változás abban, amit a fűnyíró éppen csinál** – indulás, folytatás, szünet, hazaindulás, dokkolás,
   töltés, teljesen feltöltve, várakozás, távirányítás, frissítés –, és hogy **ki okozta**: a Toolkit azon része,

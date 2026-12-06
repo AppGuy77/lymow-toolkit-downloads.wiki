@@ -2323,8 +2323,9 @@ Haluatko uuden version aikaisemmin? Northflank → projekti **Toolkit** → **Se
 
 ## Hyvä tietää
 
-- **Kamera:** WiFi-kamera toimii, kun puhelimesi on kotisi WiFi-verkossa. Kodin ulkopuolella kamera käyttää leikkurin 4G-yhteyttä,
-  mikä voi kuluttaa mobiilidataa.
+- **Kamera:** WiFi-kamera toimii kotona ja kodin ulkopuolella *(v2.15.0)* leikkurin oman WiFi-yhteyden kautta — kotona suoraan
+  kotiverkkosi yli, muuten internetin tai Lymow'n pilvivälityksen kautta. Kamerarivi kertoo, mikä: **suoraan**,
+  **internet** tai **pilven kautta**. 4G käyttää leikkurin mobiilidataa.
 - **Bluetooth**-toiminnot eivät ole käytettävissä.
 - Aja **yhtä** Toolkitia Lymow-tiliä kohden. Älä jätä kotiin toista Toolkitia pyörimään samalla tilillä.
 
