@@ -1,5 +1,11 @@
 # Release History
 
+## v2.15.1 — 2026-12-06
+
+**Translations cleaned up.** Labels that still showed in English in some languages — among them Fleet Mode, Rollback
+Version and Chess Board — are translated, and each language uses one word for the same thing across the Toolkit, its
+help and the wiki, matching the button or status it names.
+
 ## v2.15.0 — 2026-12-05
 
 **Fleet Mode: choose which mower mows which zone.** When two mowers' maps cover the same lawn, Start mow asks who mows
