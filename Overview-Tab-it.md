@@ -242,7 +242,7 @@ taglio precedente.
 di cancellarli e riprendere. Gli eventi di routine (taglio avviato, rientrato alla base, impostazioni scritte) finiscono
 nel **[Registro eventi](Advanced-Data-Tab-it)** senza interromperti.
 
-Ogni azione che conta (Avvia, Annulla, Base) chiede prima una rapida conferma, e le
+Ogni azione che conta (Avvia, Annulla, Alla base) chiede prima una rapida conferma, e le
 conferme compaiono al **centro dello schermo** così non possono nascondersi dietro nulla.
 
 ## Impostazioni del robot — accanto alla mappa ✂️

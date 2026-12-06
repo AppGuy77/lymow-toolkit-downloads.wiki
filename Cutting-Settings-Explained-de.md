@@ -203,7 +203,7 @@ und der nächste Durchgang wird erst gesendet, wenn der aktuelle wirklich zu End
 wartet der Durchlauf an der Ladestation, bis du den unfertigen Durchgang selbst fortsetzt.
 
 **„Nicht stören“-Zeiten funktionieren ebenfalls** *(v2.13)*. Beginnen sie mitten im Lauf, parkt der Mäher dafür mit
-unvollendetem Mähvorgang; das Toolkit lässt diese Aufgabe in Ruhe, hält den nächsten Durchgang zurück, bis die Zeiten enden, und
+unfertigem Mähvorgang; das Toolkit lässt diese Aufgabe in Ruhe, hält den nächsten Durchgang zurück, bis die Zeiten enden, und
 schickt den Mäher, wenn er ein paar Minuten nach ihrem Ende nicht von selbst weitergemacht hat, wieder los, um fertig zu mähen.
 Das Ereignisprotokoll sagt, wann die Zeiten begonnen haben.
 

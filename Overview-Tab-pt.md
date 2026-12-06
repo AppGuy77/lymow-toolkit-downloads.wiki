@@ -54,8 +54,8 @@ Os cartões **por cima do mapa** mostram as mesmas coisas por extenso: **Bateria
 concluído**. Ao lado do título Painel há três botões: a **luz** redonda 💡 — a mesma que está na
 câmara (acesa = ligada, escura = desligada, tracejada = o robô ainda não reportou a sua luz); toque nela para mudar
 a luz, e veja o **[separador Comando](Remote-Tab-pt)** para saber como o Toolkit a confirma com o robô — a
-📷 **câmara**, que abre a janela da câmara em direto deste robô (também no Modo Frota: só este robô, nunca
-a grelha), e 🎯 **centrar**, que salta com o mapa para este robô. No Modo Frota cada linha tem os seus próprios três.
+📷 **câmara**, que abre a janela da câmara em direto deste robô (também no modo frota: só este robô, nunca
+a grelha), e 🎯 **centrar**, que salta com o mapa para este robô. No modo frota cada linha tem os seus próprios três.
 
 - **▾ / ▸ expande ou recolhe** o painel. Expandido mostra todos os cartões; recolhido mostra apenas os
   cartões que manteve, numa única faixa compacta com uma contagem — ou só a linha do título quando não manteve nenhum.
@@ -65,7 +65,7 @@ a grelha), e 🎯 **centrar**, que salta com o mapa para este robô. No Modo Fro
 - **O que é lembrado e onde.** Aberto ou fechado é uma escolha de visualização, por isso fica guardada neste dispositivo —
   aberto num computador, recolhido num telemóvel até decidir o contrário. Os cartões mantidos são guardados para
   esse robô no servidor, por isso todos os navegadores e telemóveis mostram a mesma faixa.
-- **No Modo Frota** o painel é uma árvore: uma linha por robô, cada uma com o seu próprio ▾ / ▸, cor de
+- **No modo frota** o painel é uma árvore: uma linha por robô, cada uma com o seu próprio ▾ / ▸, cor de
   contorno, luz 💡 e cartões. O botão Painel recolhe a árvore inteira numa só linha (quantos
   robôs); o botão de uma linha recolhe esse robô aos seus cartões mantidos.
 - **Os cartões preenchem a largura** *(v2.9)*, e um cartão com mais para dizer recebe mais espaço.
@@ -186,7 +186,7 @@ qualquer dos casos.
 O interruptor **📍 Marcação no erro** coloca um **marcador colorido e tocável no mapa no ponto exato onde um robô encontrou uma falha** — assim pode dirigir-se diretamente ao ponto problemático do seu relvado em vez de adivinhar onde ocorreu um erro.
 
 - Abra o seu **⚙️** e escolha os **códigos de erro ou de aviso** que lhe interessam (por exemplo *E#44 — Para-choques encravado*). A lista é o mesmo catálogo de falhas que o robô comunica, por isso nunca se desvia. Prima **＋** para adicionar um código, **✕** para remover um e, depois, **Guardar**.
-- Os códigos e a cor do marcador são **globais — aplicam-se a cada robô**. Isto é o Modo frota: as falhas de cada robô aparecem **em direto** no único mapa partilhado, e cada marcador está **identificado com o robô** que a originou (passe o cursor sobre um marcador, ou toque-lhe, para ver qual é), de modo que marcadores sobrepostos nunca são ambíguos.
+- Os códigos e a cor do marcador são **globais — aplicam-se a cada robô**. Isto é o modo frota: as falhas de cada robô aparecem **em direto** no único mapa partilhado, e cada marcador está **identificado com o robô** que a originou (passe o cursor sobre um marcador, ou toque-lhe, para ver qual é), de modo que marcadores sobrepostos nunca são ambíguos.
 - Cada falha é marcada **onde o robô estava** quando aconteceu — a mesma posição do seu ícone no mapa *(v2.9)*. Quando
   esse momento não trazia posição, o marcador usa a **última posição conhecida** do robô e é assinalado como **aproximado**
   (um contorno tracejado e um `~` no rótulo). Nunca inventa uma posição.
@@ -194,7 +194,7 @@ O interruptor **📍 Marcação no erro** coloca um **marcador colorido e tocáv
   horas na sua janela emergente); outro ponto recebe o seu próprio marcador.
 - As falhas são marcadas a partir do momento em que **ativa a sobreposição**; não há marcação retroativa de falhas mais
   antigas. Os marcadores **mantêm-se após recarregamentos e reinícios**, também para robôs que não estão ligados.
-- No Modo frota com duas ou mais bases RTK, os marcadores acompanham as zonas do seu robô. Um mapa sem posição GPS diz porque
+- No modo frota com duas ou mais bases RTK, os marcadores acompanham as zonas do seu robô. Um mapa sem posição GPS diz porque
   não consegue marcar, e se a leitura das falhas falhar, isso também é indicado.
 - Uma única **cor de marcador** para todas as falhas, definida no ⚙️ como as restantes cores do mapa, e guardada entre navegadores. Toque num marcador para ver o robô, o código, a hora e a posição exata.
 
@@ -289,7 +289,7 @@ definição) para **ordenar** as zonas por ela, e toque de novo para inverter *(
 a pôr onde quiser. A ordem é memorizada para todos os navegadores e telemóveis e não altera a ordem pela qual o robô
 corta. Passe o rato ou toque no nome de uma zona para ver **as suas linhas de corte** no ângulo que a tabela mostra; enquanto altera o seu Ângulo
 de corte, Padrão ou Ângulo do corte cruzado, a imagem fica ao lado da caixa e acompanha o que escreve — num telemóvel, acima do
-teclado *(v2.14.5)*. Num telemóvel a grelha fica de lado com os nomes das definições fixos; em Modo frota cada
+teclado *(v2.14.5)*. Num telemóvel a grelha fica de lado com os nomes das definições fixos; em modo frota cada
 robô tem a sua própria tabela. A escolha é memorizada.
 
 Há uma regra que decide se uma definição é guardada em zonas específicas ou em tudo, e vale a pena

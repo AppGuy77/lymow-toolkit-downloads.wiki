@@ -251,7 +251,7 @@ manøvre, plæneklipperen selv ville have fuldført — og med automatisk genopt
 fejlkode (og dermed uden app-besked). Steder med dårlig RTK gør det værre: der afviger og glider plæneklipperen
 mere. Siden v2.2.3 giver reglen først plæneklipperen **30 sekunder** til at slippe fri selv, som den officielle
 app gør. Opdatér, og åbn så hændelsesloggen: hver linje **Klipning på pause** (🟡) siger, **hvem der satte den på pause**
-— Toolkit (og hvilken regel, vagt eller knap), eller »IKKE udløst af Toolkittet«, som betyder, at
+— Toolkittet (og hvilken regel, vagt eller knap), eller »IKKE udløst af Toolkittet«, som betyder, at
 plæneklipperen selv holdt pause, eller at en anden app gjorde det. Siden v2.8.0 siger hver start (🟢) og genoptagelse (🟣) det samme. Den linje er det første, man læser ved enhver
 uventet pause.
 

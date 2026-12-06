@@ -310,7 +310,7 @@ akaun). Jika ia masih jelas salah, itu patut
   dari toolkit, aplikasi rasmi, atau jadual.
 - **Butang 🗑️** memadamnya secara kekal sehingga anda memotong semula; pemadaman itu kekal selepas dimulakan semula.
 - Mematikan togol **Dipotong** hanya **menyembunyikannya** — rakaman diteruskan.
-- Pengecatan hanya berlaku di mana pemotong rumput benar-benar memotong, jadi saluran kelihatan biru dan kawasan larangan
+- Pengecatan hanya berlaku di mana pemotong rumput benar-benar memotong, jadi saluran kelihatan biru dan zon larangan
   kekal kosong. Itu betul, bukan pepijat.
 
 ---

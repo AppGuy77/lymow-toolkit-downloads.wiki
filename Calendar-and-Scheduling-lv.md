@@ -8,7 +8,7 @@ kas ir jāpļauj, un plānotājs ar noteikumiem, ko pats pļāvējs nespēj.
 > ### 🖥️ Grafiki palaižas no *jūsu datora*
 > Šie padziļinātie noteikumi — secība vienā dienā, pāra/nepāra dienas, iestatījumi katram uzdevumam, vairākas kartes,
 > leņķa rotācija — pļāvējā neeksistē, tāpēc Toolkit palaiž katru pļaušanu īstajā laikā
-> no mašīnas, uz kuras tas ir instalēts. **Tīmekļa lapai nav jābūt atvērtai**, bet
+> no datora, uz kura tas ir instalēts. **Tīmekļa lapai nav jābūt atvērtai**, bet
 > programmai ir jādarbojas. Ja Toolkit ir izslēgts (vai dators guļ) plānotajā
 > laikā, šī pļaušana nesāksies. Windows un Linux instalētāji to iestata kā
 > pastāvīgi ieslēgtu fona pakalpojumu; Docker un Home Assistant to nodrošina, darbinot konteineru.

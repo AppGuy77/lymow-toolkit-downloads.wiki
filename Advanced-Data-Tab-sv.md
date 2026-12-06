@@ -100,7 +100,7 @@ behåller de senaste värdena.
 **Spara i**-ruta bredvid sitt reglage. Var och en behåller sina senaste 1–365 dagar (30 om du inte ändrar det); äldre poster
 tas bort varje timme.
 
-En daterad historik över allt som spelade roll. I Flottläge väljer **Visa** **Den här flikens klippare** eller **Alla klippare** — alla
+En daterad historik över allt som spelade roll. I flottläge väljer **Visa** **Den här flikens klippare** eller **Alla klippare** — alla
 klippares händelser i en lista efter tid, där varje rad börjar med klipparens namn *(v2.15.0)*; en nedladdad logg får namn efter
 klipparen vars händelser den innehåller.
 

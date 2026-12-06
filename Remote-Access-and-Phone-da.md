@@ -4,14 +4,14 @@
 
 To forskellige ting, der ofte forveksles:
 
-1. **På dit eget Wi-Fi** — nå Toolkit på `http://<computer-IP>:8787`. Virker uden videre,
+1. **På dit eget Wi-Fi** — nå Toolkittet på `http://<computer-IP>:8787`. Virker uden videre,
    intet forlader dit netværk.
 2. **Væk hjemmefra** — et gratis, sikkert link, der virker overalt fra, med **ingen konto at
    oprette, ingen routeropsætning og ingen portviderestilling**.
 
 ## På dit hjemme-Wi-Fi
 
-Find adressen på den computer, der kører Toolkit:
+Find adressen på den computer, der kører Toolkittet:
 
 | OS | Sådan |
 |---|---|
@@ -27,20 +27,20 @@ Hvis den ikke vil forbinde, er det næsten altid **firewallen** på værten — 
 
 ## Væk hjemmefra — det permanente link
 
-Under **[Indstillinger](Settings-Tab-da)** → Telefonadgang & notifikationer giver Toolkit dig et link, der
+Under **[Indstillinger](Settings-Tab-da)** → Telefonadgang & notifikationer giver Toolkittet dig et link, der
 virker overalt fra via internettet.
 
-- **Permanent.** Adressen **er den samme**, efter at plæneklipperen eller Toolkit genstarter. (I
+- **Permanent.** Adressen **er den samme**, efter at plæneklipperen eller Toolkittet genstarter. (I
   ældre versioner skiftede adressen ved hver genstart, og det var det, der fik gemte QR-koder til at holde
   op med at virke. Det er rettet.)
-- **Verificeret, før det vises.** Toolkit tjekker, at linket faktisk forbinder, før QR-koden
+- **Verificeret, før det vises.** Toolkittet tjekker, at linket faktisk forbinder, før QR-koden
   vises — så du scanner aldrig et dødt link.
 - **Ingen konto, ingen routerændringer.** Din computer ringer *ud*; intet portviderestilles.
 - **Stadig bag din dashboard-adgangskode.** Linket fjerner ikke godkendelsen.
 
 ## Sådan slår du adgang væk hjemmefra fra
 
-Nogle vil hellere have, at Toolkit **kun** kan nås fra deres eget netværk — for eksempel hvis
+Nogle vil hellere have, at Toolkittet **kun** kan nås fra deres eget netværk — for eksempel hvis
 du allerede bruger en VPN til at komme hjem. Der er en kontakt til det, lige ved siden af **QR**-knappen i
 linjen øverst på dashboardet, mærket **Adgang hjemmefra**. Den er **slået til** som standard.
 
@@ -49,7 +49,7 @@ ned**. Adressen `mower-xxxx.lymowtk.cc` holder op med at virke for alle, også d
 dit kan nås fra internettet. Telefon-QR'en giver så din hjemmeadresse
 (`http://your-ip:8787`) og intet andet.
 
-**En VPN virker stadig.** Med kontakten slået fra kan du stadig nå Toolkit via en VPN, fordi en VPN
+**En VPN virker stadig.** Med kontakten slået fra kan du stadig nå Toolkittet via en VPN, fordi en VPN
 sætter din telefon på dit hjemmenetværk — hjemmeadressen virker bare, uden ekstra opsætning.
 
 **Du kan ikke slå den fra, mens du er væk.** Hvis du ser dashboardet *gennem* linket væk hjemmefra,
@@ -65,7 +65,7 @@ slået fra, indtil du slår den til igen.
 
 ## Føj det til din telefons hjemmeskærm
 
-1. Åbn Toolkit på din telefon — scan **QR-koden** i Indstillinger, eller indtast adressen.
+1. Åbn Toolkittet på din telefon — scan **QR-koden** i Indstillinger, eller indtast adressen.
 2. Brug din browsers **Føj til hjemmeskærm**:
    - **iPhone/iPad (Safari):** Del-knappen → *Føj til hjemmeskærm*
    - **Android (Chrome):** ⋮-menuen → *Føj til startskærm* / *Installer app*
@@ -127,13 +127,13 @@ LAN-adgang er upåvirket uanset hvad.
 
 ## Har jeg brug for det til planlægning?
 
-**Nej.** Tidsplaner udløses fra den computer, der kører Toolkit, uanset om du kan se
+**Nej.** Tidsplaner udløses fra den computer, der kører Toolkittet, uanset om du kan se
 dashboardet eller ej. Fjernadgang er udelukkende, så *du* kan se det og trykke på knapper andre steder fra.
 
 ## Fejlfinding
 
 **QR-koden eller linket vises ikke.**
-Det kommer frem, når du er logget ind på din Lymow-konto, og først når Toolkit har
+Det kommer frem, når du er logget ind på din Lymow-konto, og først når Toolkittet har
 verificeret, at linket forbinder. Giv det et øjeblik efter opstart.
 
 Hvis telefonskærmen bliver ved med kun at vise din **hjemme-WiFi-adresse** (`http://192.168.x.x:8787`),
@@ -142,7 +142,7 @@ stadig downloader, eller hvorfor adgang væk hjemmefra ikke kan starte.
 
 Det hjælpeprogram er inkluderet på Windows, Docker og Home Assistant og downloades på **Linux og
 macOS**. Hvis den download ikke blev færdig, da du installerede, kunne adgang væk hjemmefra aldrig starte —
-på versioner før v1.46.3 helt uden en besked. **Opdater til v1.46.3 eller nyere**: Toolkit
+på versioner før v1.46.3 helt uden en besked. **Opdater til v1.46.3 eller nyere**: Toolkittet
 installerer selv hjælpeprogrammet ved opstart og hver gang, du slår adgang væk hjemmefra til igen. Intet at
 installere manuelt.
 
@@ -157,7 +157,7 @@ selve hjælpeprogrammet. Installationsprogrammet skriver også, hvad det gjorde,
 inde i din Toolkit-mappe.
 
 **Det virkede, nu gør det ikke.**
-Tjek, at Toolkit stadig kører, og at maskinen har internet. Hvis din internetforbindelse
+Tjek, at Toolkittet stadig kører, og at maskinen har internet. Hvis din internetforbindelse
 blev afbrudt, genetableres linket af sig selv, når den er tilbage.
 
 **Jeg vil helst slet ikke bruge det.**

@@ -25,7 +25,7 @@ vienkāršā valodā, un katru daļu var ieslēgt vai izslēgt atsevišķi. Ja i
 ## Katrai kļūmei ir savs restarta iestatījums
 
 *(v1.46)* Sadaļā **Iestatījumi → Brīdinājumi un kļūdas** kļūdas un brīdinājumi, par kuriem pļāvējs var ziņot, ir
-grupēti pēc mašīnas daļas, no kuras tie nāk — **Asmens un pļaušana, Piedziņa un riteņi, Iestrēgšana, buksēšana un
+grupēti pēc ierīces daļas, no kuras tie nāk — **Asmens un pļaušana, Piedziņa un riteņi, Iestrēgšana, buksēšana un
 šķēršļi, Stacija, uzlāde un akumulators, Navigācija un maršruts, RTK un pozicionēšana, Sensori un kamera, Iekšējas un
 nezināmas apstāšanās**, **Citas kļūmes** (visi pārējie kodi, par kuriem pļāvējs var ziņot), kā arī bloķēta grupa **Drošībai kritiskās (nekad netiek restartētas)**.
 Atveriet kategoriju, lai redzētu, ko katra kļūme nozīmē, un izvēlieties divas lietas: vai Toolkit restartē
@@ -132,7 +132,7 @@ Tieši šī pasargā asmens motoru no pārkaršanas slapjā, biezā zālē.
 
 ## Buferis iesprūdis (E#44)
 
-Visbiežākais **viltus trauksmes signāls** uz šīm mašīnām. Tā rinda ir **Buferis iesprūdis (E#44)** sadaļā **Iestrēgšana, buksēšana un šķēršļi → Šķēršļi un buferis**, pēc noklusējuma ieslēgta: Toolkit **notīra to un
+Visbiežākais **viltus trauksmes signāls** uz šīm ierīcēm. Tā rinda ir **Buferis iesprūdis (E#44)** sadaļā **Iestrēgšana, buksēšana un šķēršļi → Šķēršļi un buferis**, pēc noklusējuma ieslēgta: Toolkit **notīra to un
 turpina**, līdz šīs rindas mēģinājumu skaitam (1–100; tukšs lauks izmanto globālo vērtību **Mēģinājumi**).
 
 Kopš v1.45.0 tas vispirms nogaida **Gaidīt pirms restarta (sekundes)**, tāpat kā katra cita kļūme. Agrāk tas
@@ -277,7 +277,7 @@ atkal izsūtīt pļaut) vai **Atstāt tur, kur apstājās**. Toolkit uzzina par 
 pat tad, kad tas ir atvienojies, lai taupītu mākoņa datplūsmu.
 
 Tā **nekad** netiek atcelta, ja:
-- to sāka šis Toolkit (pogas, tā paša grafiki, flotes režīms, vairāku karšu pļaušana, Home Assistant caur šo Toolkit);
+- to sāka šis Toolkit (pogas, tā paša grafiki, Flotes režīms, vairāku karšu pļaušana, Home Assistant caur šo Toolkit);
 - pļāvējs turpina darbu pēc uzlādes («Uzlāde un turpināšana») vai pēc pauzes;
 - to sāka **oficiālajā lietotnē izveidots grafiks** — Toolkit nolasa šos grafikus no pļāvēja un arī
   uztver paša Lymow ziņojumu «Plānotā pļaušana sākta», pirms jebko atceļ, vēlreiz nolasa grafiku sarakstu

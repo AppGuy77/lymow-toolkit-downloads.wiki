@@ -53,7 +53,7 @@ Kartītes **virs kartes** rāda to pašu pilnā apjomā: **Akumulators**, **Stat
 pļaušana**. Blakus virsrakstam «Informācijas panelis» ir trīs pogas: apaļā 💡 **gaismas** poga — tā pati, kas uz
 kameras (izgaismota = ieslēgta, tumša = izslēgta, ar pārtrauktu līniju = pļāvējs vēl nav ziņojis par savu gaismu); pieskarieties tai, lai pārslēgtu
 gaismu, un skatiet **[cilni «Tālvadība»](Remote-Tab-lv)**, lai uzzinātu, kā Toolkit to saskaņo ar pļāvēju —
-📷 **kamera**, kas atver šī pļāvēja paša tiešraides kameras uznirstošo logu (arī flotes režīmā: tikai šo pļāvēju, nekad
+📷 **kamera**, kas atver šī pļāvēja paša tiešraides kameras uznirstošo logu (arī Flotes režīmā: tikai šo pļāvēju, nekad
 režģi), un 🎯 **centrēt**, kas pārvieto karti uz šo pļāvēju. Flotes režīmā katrai rindai ir savas trīs pogas.
 
 - **▾ / ▸ izvērš vai sakļauj** informācijas paneli. Izvērstā skatā redzama katra kartīte; sakļautā — tikai
@@ -97,7 +97,7 @@ Jūsu īstās RTK zonas, uzzīmētas virs satelīta vai ielu attēliem.
 - **📷 Kameras ikona** (augšējā labajā stūrī) atver tiešraides skatu, neatstājot karti. Kamera vairs nav tikai skatīšanai: **Sākt pļaušanu / Pauze / Turpināt**, **Uz staciju** (kas kļūmes gadījumā kļūst par **⚠ Notīrīt kļūmi**) un **Atcelt uzdevumu** atrodas tieši uz attēla, tāpēc jūs varat rīkoties pēc tā, ko redzat — notīrīt kļūmi, nosūtīt uz staciju, atcelt — neaizverot kameru. Baneris pasaka, ja pļāvējs ir apstājies kļūmes dēļ. Slēdzis **Turēt kameru ieslēgtu** (uznirstošajā logā un tā pilnekrāna režīmā) uztur tiešraides skatu darbībā, kad noklikšķināt citā logā vai minimizējat, tā vietā, lai apstātos datu taupīšanas dēļ — tas ietekmē tikai šo kameru, nekad tālvadību, un 4G tīklā tas turpina izmantot mobilos datus, kamēr logs ir paslēpts.
 - **🎯 Centrēt uz pļāvēju** (tieši zem kameras ikonas) pārvieto karti uz pļāvēju un pietuvina
   tam — noderīgi, kad esat aizvirzījuši skatu, apskatot visu īpašumu, vai esat pietuvinājuši zonu
-  un neatrodat mašīnu. Flotes režīmā, kad vienā kartē ir vairāki pļāvēji, tas atver izvēli, lai jūs izvēlētos, uz kuru pļāvēju centrēt; pļāvējs, kas vēl nav ziņojis par tiešraides pozīciju, tiek rādīts, bet pelēkots. Tas pārvieto tikai karti: pļāvējs netiek aiztikts, un jūsu pārklājumi un
+  un neatrodat ierīci. Flotes režīmā, kad vienā kartē ir vairāki pļāvēji, tas atver izvēli, lai jūs izvēlētos, uz kuru pļāvēju centrēt; pļāvējs, kas vēl nav ziņojis par tiešraides pozīciju, tiek rādīts, bet pelēkots. Tas pārvieto tikai karti: pļāvējs netiek aiztikts, un jūsu pārklājumi un
   attēlu izlīdzinājums paliek, kā bija. Tas tikai **pietuvina**, tāpēc, uzsitot to, kad jau esat
   tuvu, tas atkārtoti centrē, neatvelkot jūs atpakaļ, un pēc tam neseko līdzi pastāvīgi.
 

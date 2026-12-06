@@ -280,7 +280,7 @@ fazer sair de novo) ou **Deixá-lo onde parou**. O Toolkit fica a saber do iníc
 mesmo enquanto está desligado para poupar tráfego na nuvem.
 
 **Nunca** é cancelado quando:
-- foi este Toolkit a iniciá-lo (botões, os seus próprios agendamentos, Modo frota, multimapa, Home Assistant através deste Toolkit);
+- foi este Toolkit a iniciá-lo (botões, os seus próprios agendamentos, modo frota, multimapa, Home Assistant através deste Toolkit);
 - o robô continua a trabalhar depois de uma carga (Recarregar e retomar) ou depois de uma pausa;
 - foi um **agendamento feito na aplicação oficial** a iniciá-lo — o Toolkit lê esses agendamentos do robô e também
   está atento à mensagem «Corte agendado iniciado» da Lymow, volta a ler a lista de agendamentos antes de cancelar o que quer que seja,

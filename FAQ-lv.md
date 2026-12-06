@@ -103,7 +103,7 @@ pauzē, veic izmaiņas un turpina; panelis pasaka, vai pļāvējs tās pieņēma
 **Kāpēc teikts „precizitāte”, nevis „pareizība”?**
 Jo tās ir dažādas lietas, un skaitlis, ko ziņo pļāvējs, ir pirmā. **Precizitāte**
 ir tas, cik cieši pļāvējs uzskata, ka zina savu pozīciju — skaitlis ±0,02 m. **Pareizība** ir tas, cik
-tuvu šī pozīcija patiesībā ir vietai, kur mašīna reāli atrodas. Var būt ārkārtīgi precīzs un
+tuvu šī pozīcija patiesībā ir vietai, kur ierīce reāli atrodas. Var būt ārkārtīgi precīzs un
 pilnīgi nepareizs: pārliecināta pozīcija, kas ir metru nost, ir precīza un nepareiza. Toolkit
 redz tikai pļāvēja paša precizitātes novērtējumu, tāpēc tā to arī sauc.
 

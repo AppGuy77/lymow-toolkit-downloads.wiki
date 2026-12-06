@@ -10,7 +10,7 @@ Laivastotila ajaa **kahta tai useampaa leikkuria yhtenä**. Se on syy v2:n olema
 
 ## Sijainnit
 
-**Asetukset → Sijainnit.** Luo nimettyjä paikkoja ("Koti", "Vuokramökki") ja liitä jokainen leikkuri johonkin. Yläpalkin leikkurivalitsimesta tulee laivastotilassa **sijaintivalitsin**: kartta, kamerat, laivastovalitsimet ja jokainen leikkurivalitsin näyttävät vain sen sijainnin leikkurit. "Kaikki sijainnit" näyttää jokaisen leikkurin. Liittämätön leikkuri näkyy vain kohdassa "Kaikki sijainnit".
+**Asetukset → Sijainnit.** Luo nimettyjä paikkoja ("Koti", "Vuokramökki") ja liitä jokainen leikkuri johonkin. Yläpalkin leikkurivalitsimesta tulee Laivastotilassa **sijaintivalitsin**: kartta, kamerat, laivastovalitsimet ja jokainen leikkurivalitsin näyttävät vain sen sijainnin leikkurit. "Kaikki sijainnit" näyttää jokaisen leikkurin. Liittämätön leikkuri näkyy vain kohdassa "Kaikki sijainnit".
 
 **Asetukset → Aikavyöhyke → Sijaintien aikavyöhykkeet:** jokaisella sijainnilla voi olla oma vyöhyke. Ajastetut leikkuut, yövalo ja sen paikan leikkureiden virallisen sovelluksen aikataulut noudattavat sitä. Jätä sijainti asetukseen "Toolkitin aikavyöhyke" käyttääksesi yllä olevaa vyöhykettä; ilman sijainteja se yksi vyöhyke kattaa jokaisen leikkurin.
 
@@ -20,9 +20,9 @@ Jokaisen leikkurin alueet yhdellä kartalla, jokaisen leikkurin ääriviiva **om
 
 **Leikkurien värit:** leikkurin nimen vieressä oleva piste koosteessa on värivalitsin. Toisen leikkurin jo käyttämä väri hylätään. Väri tallennetaan palvelimelle ja sitä käytetään kartalla, selitteessä, kalenterissa ja kameraruudukossa.
 
-**Tilapilleri** kartan yläpuolella laskee laivaston: "1 Leikkaa · 1 Lataa · 0 Tauolla", sekä Odottaa, Telakoituu, Vika tai Kauko-ohjaus, kun jokin leikkuri on siinä tilassa.
+**Tilapilleri** kartan yläpuolella laskee laivaston: "1 Leikkaa · 1 Latautuu · 0 Keskeytetty", sekä Odottaa, Palaa latausasemalle, Vika tai Kauko-ohjaus, kun jokin leikkuri on siinä tilassa.
 
-## Leikkuun ohjaimet laivastotilassa
+## Leikkuun ohjaimet Laivastotilassa
 
 Kelluva palkki säilyy. Se, mikä muuttuu, on minne komento menee:
 
@@ -33,9 +33,9 @@ Kelluva palkki säilyy. Se, mikä muuttuu, on minne komento menee:
   ensin Lymow One ja sitten Lymow One Plus. Toinen leikkuukerta alkaa heti, kun ensimmäinen leikkuri ilmoittaa alueen valmiiksi; se odottaa,
   kun kyseinen leikkuri on varattu tai sen Älä häiritse -ajat ovat käynnissä, ja se perutaan, tapahtumalokin merkinnän kera, jos ensimmäinen
   leikkuu päättyy ennen kuin alue on valmis tai vuorokauden kuluttua.
-- **Tauko, Jatka, Telakoi, Peru tehtävä, Tyhjennä vika:** avautuu valitsin, jossa on **vain ne leikkurit, joita toiminto juuri nyt koskee** — leikkaavat Taukoon, tauolla olevat Jatkaan, vikatilassa olevat Tyhjennä vikaan. Napauta valitaksesi, vahvista. Tauolla oleva leikkuri saa aina **Jatka**-painikkeen, jokaisella sivulla, myös toisen leikkurin leikatessa.
+- **Keskeytä, Jatka, Latausasemalle, Peruuta tehtävä, Kuittaa vika:** avautuu valitsin, jossa on **vain ne leikkurit, joita toiminto juuri nyt koskee** — leikkaavat Keskeytä-toimintoon, keskeytetyt Jatka-toimintoon, vikatilassa olevat Kuittaa vika -toimintoon. Napauta valitaksesi, vahvista. Keskeytetty leikkuri saa aina **Jatka**-painikkeen, jokaisella sivulla, myös toisen leikkurin leikatessa.
 - Latautuvalle leikkurille, jolla on **kesken jäänyt leikkuu**, tarjotaan **Jatka**, ei koskaan Aloita leikkuu (Aloitus heittäisi loput leikkuusta pois). Telakoi on piilossa, kun leikkuri telakoituu, lataa tai on ladattu.
-- **Monivaiheleikkuu** laivastotilassa: valitse alueet, aseta vaiheet, Aloita — jokainen leikkuri ajaa oman monivaiheleikkuunsa omilla alueillaan.
+- **Monivaiheleikkuu** Laivastotilassa: valitse alueet, aseta vaiheet, Aloita — jokainen leikkuri ajaa oman monivaiheleikkuunsa omilla alueillaan.
 
 Jokainen laivaston lähettämä komento kirjataan sen leikkurin tapahtumalokiin: "🧹 Vian kuittaus lähetetty — laivastovalitsimen kautta".
 
@@ -50,7 +50,7 @@ Kalenteri listaa jokaisen leikkurin alueet. Valitse alueita miltä tahansa leikk
 ## Kamerat
 
 - **Kameravalitsin:** kartan kamerassa on leikkurin pudotusvalikko — suuntaa se mihin tahansa leikkuriin.
-- **Kameraruudukko:** 📷 kartalla laivastotilassa avaa jokaisen leikkurin kameran kerralla. Napauta kuvaa nähdäksesi vain sen kameran koko näytöllä (muut syötteet pysähtyvät); ⊞ Ruudukko palauttaa ruudukon ja käynnistää ne uudelleen. Jokaisella ruudulla on oma **Auto / WiFi / 4G** -yhteys (yksi asetus leikkuria kohden, sama kuin Kauko-ohjaus-välilehdellä ja Yleiskuvan kamerassa, tallennettu palvelimelle), punainen **✕** syötteen poistoon, **Pidä päällä** -kytkin (se kamera pysyy livenä sivun ollessa taustalla; muut pysähtyvät ja käynnistyvät uudelleen palatessasi), valopainike, telemetriapilleri ja leikkurin omat tehtäväpainikkeet.
+- **Kameraruudukko:** 📷 kartalla Laivastotilassa avaa jokaisen leikkurin kameran kerralla. Napauta kuvaa nähdäksesi vain sen kameran koko näytöllä (muut syötteet pysähtyvät); ⊞ Ruudukko palauttaa ruudukon ja käynnistää ne uudelleen. Jokaisella ruudulla on oma **Auto / WiFi / 4G** -yhteys (yksi asetus leikkuria kohden, sama kuin Kauko-ohjaus-välilehdellä ja Yleiskuvan kamerassa, tallennettu palvelimelle), punainen **✕** syötteen poistoon, **Pidä päällä** -kytkin (se kamera pysyy livenä sivun ollessa taustalla; muut pysähtyvät ja käynnistyvät uudelleen palatessasi), valopainike, telemetriapilleri ja leikkurin omat tehtäväpainikkeet.
 - **Kodin ulkopuolella** (etälinkki, Nabu Casa) jokainen ruutu ottaa heti Toolkitin välityksen käyttöön sen sijaan, että
   yrittäisi suoraa yhteyttä, joka ei pääse tunnelin läpi (v2.1.8) — kuvat saapuvat sekunneissa, eivät puolen minuutin päästä.
 - **Puhelimet:** ruudukko on pystyssä yksi sarake ja vaakasuunnassa kaksi; pyyhkäise loput. Koko näyttö on **vain vaakasuunnassa**: napauta ⛶ pystyasennossa, niin kuva näytetään sivuttain, kunnes käännät puhelimen; käännä takaisin pystyyn, niin koko näyttö päättyy.

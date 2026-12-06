@@ -52,7 +52,7 @@ kas aptver:
 - **Norādes operatoram** — kā toolkit lietot droši
 
 **Lūdzu, nepublicējiet strādājošus ekspluatācijas paņēmienus (exploits) publiski.** Šī programmatūra vada
-mašīnu ar asmeņiem cilvēku pagalmos; publisks exploit apdraud īstus lietotājus, pirms labojums var tos sasniegt.
+ierīci ar asmeņiem cilvēku pagalmos; publisks exploit apdraud īstus lietotājus, pirms labojums var tos sasniegt.
 
 ---
 

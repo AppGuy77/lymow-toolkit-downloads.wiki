@@ -156,7 +156,7 @@ A LoRa rádió- vagy GPS-navigációs problémák felderítéséhez.
   letöltés ahhoz a laphoz igazodik, amelyiken éppen van.
 - Minden sor a **Fűnyíró** oszloppal kezdődik – melyik gép állította elő, hogy a több gépről származó naplók
   megkülönböztethetők maradjanak –, ezt követi az **Állapot**: mit csinált az a fűnyíró abban a pillanatban
-  (Nyírás, Szüneteltetve, Dokkolás, Töltés, Távirányítás és így tovább). Az állapot az a kontextus, amelyre a sor
+  (Nyírás, Szüneteltetve, Dokkol, Töltés, Távirányítás és így tovább). Az állapot az a kontextus, amelyre a sor
   többi részének szüksége van. Egy gyenge fix, miközben a fűnyíró az eresz alatt a töltőállomáson áll, normális; ugyanezek
   a számok **Nyírás** közben az a hiba, amit keres. Mindkét oszlop benne van a CSV- és TXT-letöltésekben is, az
   állapottal szavakba kiírva.

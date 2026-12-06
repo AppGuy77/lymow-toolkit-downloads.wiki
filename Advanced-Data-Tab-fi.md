@@ -154,7 +154,7 @@ LoRa-radion tai GPS-navigoinnin ongelmien jäljittämiseen.
   vastaa sitä välilehteä, jolla olet.
 - Jokainen rivi alkaa sarakkeella **Leikkuri** — mikä laite sen tuotti, jotta useiden laitteiden lokit pysyvät
   tunnistettavina — jota seuraa **Tila**: mitä tuo leikkuri teki sillä hetkellä (Leikkaa, Keskeytetty,
-  Palaa latausasemalle, Lataa, Kauko-ohjaus ja niin edelleen). Tila on se konteksti, jonka rivin loppuosa
+  Palaa latausasemalle, Latautuu, Kauko-ohjaus ja niin edelleen). Tila on se konteksti, jonka rivin loppuosa
   tarvitsee. Heikko paikannus leikkurin seisoessa latausasemalla räystään alla on normaalia; samat lukemat
   **Leikkaa**-tilan aikana ovat se vika, jota jäljität. Molemmat sarakkeet ovat myös CSV- ja TXT-latauksissa,
   tila sanoiksi kirjoitettuna.

@@ -208,7 +208,7 @@ lai pārbaudītu, vai asmeņu motors ir veselīgs.
 > **Cilnē “Tālvadība” asmeņi griežas tikai tad, kamēr pienāk tiešraides kameras attēls.** Ja
 > video apstājas — pārtrūcis savienojums, aizvērta lapa, kameras kļūme — asmeņi apstājas. To
 > nodrošina pats Toolkit, nevis pārlūkprogramma, tāpēc, aizverot klēpjdatoru vai zaudējot Wi-Fi,
-> asmeņi nevar palikt griežoties uz mašīnas, kuru neviens nevēro.
+> asmeņi nevar palikt griežoties uz ierīces, kuru neviens nevēro.
 >
 > Tas attiecas tikai uz **manuālu** asmeņu griešanu. Parasta autonoma pļaušana netiek aiztikta.
 

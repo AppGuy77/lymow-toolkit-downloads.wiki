@@ -86,7 +86,7 @@ din næste klipning.
 **Kanalkørsel** ligger nederst i panelet under sin egen overskrift: **Klippedækhøjde i kanaler**,
 **Forhindringsregistrering i kanaler** (standard **Smart**) og **Hæv omnihjulene i kanaler**. Disse konfigurerer
 selve kanalerne, så de gælder for hele maskinen — de gælder, uanset om du har zoner
-valgt eller ej. De gemmes af Toolkit og **anvendes igen ved hver klipnings start**, så de kan ikke
+valgt eller ej. De gemmes af Toolkittet og **anvendes igen ved hver klipnings start**, så de kan ikke
 stille og roligt falde tilbage til plæneklipperens standardværdier.
 
 ### Knivhastighed er et niveau, ikke en rpm-værdi
@@ -95,7 +95,7 @@ Plæneklipperen accepterer **fire knivniveauer** — **Eco**, **Standard**, **Po
 v1.47.1 er de fire knapper på tværs af panelet med den, du er indstillet til, fremhævet, så du kan
 se din knivhastighed uden at åbne noget.
 
-Toolkit viser med vilje kun navnene. Tidligere versioner tilbød et rpm-tal (3000–6000),
+Toolkittet viser med vilje kun navnene. Tidligere versioner tilbød et rpm-tal (3000–6000),
 som plæneklipperen begrænsede til sit maksimum — hvilket betød, at kniven kørte på **Turbo hele tiden**
 uanset hvad du indstillede. Det er rettet; hvis du indstillede en rpm-værdi i en gammel version, overføres den til
 det tilsvarende niveau.
@@ -136,7 +136,7 @@ Disse skrives ind i selve kortet, på samme omhyggelige måde som den officielle
 **Hver eneste af disse bekræftes på plæneklipperen, efter den er skrevet** — inklusive indstillinger sat til
 deres „fra“- eller nulværdi. Det betyder noget: de blev tidligere stille og roligt droppet på vej til
 plæneklipperen, så det at vælge „Kanten først“ (eller slå noget fra) så ud til at blive gemt, men blev aldrig
-rigtigt anvendt. Hvis en skrivning ikke bekræftes, siger Toolkit det til dig i stedet for at hævde, at det lykkedes.
+rigtigt anvendt. Hvis en skrivning ikke bekræftes, siger Toolkittet det til dig i stedet for at hævde, at det lykkedes.
 
 ---
 
@@ -274,7 +274,7 @@ vinklen (45–90° imellem ser bedst ud).
 ## Et mønster, du aldrig har valgt, vises i forhåndsvisninger?
 
 Plæneklipperen beholder sine indstillinger, indtil noget overskriver dem — så en krydsklipning, du opsatte for lang
-tid siden (i Toolkit eller den officielle app), kan stadig være GEMT på plæneklipperen, selvom intet
-i Toolkit vælger den. Siden v1.51.1 viser forhåndsvisningerne og mønsterfeltet den gemte
+tid siden (i Toolkittet eller den officielle app), kan stadig være GEMT på plæneklipperen, selvom intet
+i Toolkittet vælger den. Siden v1.51.1 viser forhåndsvisningerne og mønsterfeltet den gemte
 tilstand ærligt. Sådan rydder du den: fravælg alle zoner, åbn Klippeparametre, vælg **Zigzag**,
 **Gem** — plæneklipperen overskrives, og hver forhåndsvisning bliver ren, permanent.

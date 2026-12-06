@@ -17,7 +17,7 @@ kas paši aptur un atkopj pļāvēju.
 
 ## ⚠️ Pirms sākat
 
-Šī programmatūra vada **īstu mašīnu ar rotējošiem asmeņiem**, un tā tiek nodrošināta **bez
+Šī programmatūra vada **īstu ierīci ar rotējošiem asmeņiem**, un tā tiek nodrošināta **bez
 garantijas**. Lūdzu, izlasiet **[Drošība un atruna](Safety-and-Disclaimer-lv)** — tā ir īsa.
 
 ---

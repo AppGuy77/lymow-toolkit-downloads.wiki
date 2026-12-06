@@ -296,7 +296,7 @@ anda menolak joystick. Ia bukan kelajuan memotong — itu ditetapkan bagi setiap
 
 Anda boleh mengubah peta pemotong rumput melalui awan — tanpa telefon pada Bluetooth dan tanpa perlu berdiri di sebelahnya. Dari tab Kawalan jauh
 anda boleh **menamakan semula, memadam, menggabung dan memisahkan zon**. Butang **Sunting Peta** pada kamera (hidupkan atau matikannya dengan
-**Tunjuk pada kamera**), dan entri yang sama dalam **Pilihan kawalan jauh**, juga membolehkan anda **mencipta zon baharu, kawasan larangan atau
+**Tunjuk pada kamera**), dan entri yang sama dalam **Pilihan kawalan jauh**, juga membolehkan anda **mencipta zon baharu, zon larangan atau
 saluran** dan **melukis semula sempadan** dengan memandu pemotong rumput menggunakan gambar langsung dan joystick:
 
 - Pilih apa yang hendak dibuat, kemudian pandu. Kawasan baharu **disimpan dengan sendirinya apabila bentuknya tertutup**; **saluran** disimpan apabila ia mencapai
@@ -308,7 +308,7 @@ saluran** dan **melukis semula sempadan** dengan memandu pemotong rumput menggun
 - **Suntingan sempadan terdiri daripada dua langkah** *(v2.13.1)*: pilih zon, **pandu pemotong rumput ke atas sempadan sedia ada**, tekan
   **Mula**, lukis semula tepi, tamatkan semula pada sempadan lama, tekan **Selesai**. Pemotong rumput mengukur di mana pemanduan anda
   bermula dan berakhir berbanding sempadan lama, jadi mulakan dan tamatkan berhampirannya.
-- **Saluran yang menuju ke dok disimpan dengan sendirinya** apabila pemotong rumput sampai dan membaca dok *(v2.13.1)*;
+- **Saluran yang menuju dok disimpan dengan sendirinya** apabila pemotong rumput sampai dan membaca dok *(v2.13.1)*;
   Toolkit menyedarinya dan menutup rakaman untuk anda.
 - Pemotong rumput mesti **berada di dok atau menunggu**. Peta **disandarkan dahulu**, jadi anda boleh memulihkannya daripada
   **[Peta, Zon dan Sandaran](Maps-Zones-and-Backups-ms)**.

@@ -84,7 +84,7 @@ vášho nasledujúceho kosenia.
 | **Rýchlosť nožov** | **Eco · Standard · Power · Turbo**, zobrazené ako štyri tlačidlá s vaším nastavením zvýrazneným *(v1.47.1)* — pozrite nižšie. |
 
 **Jazda prechodmi** sídli na spodku panela pod vlastným nadpisom: **Výška kosiaceho mechanizmu v prechode**,
-**Detekcia prekážok v prechode** (predvolene **Inteligentná**) a **Zdvihnúť všesmerové kolieska v prechodoch**. Tieto nastavujú
+**Detekcia prekážok v prechode** (predvolene **Inteligentná**) a **Zdvihnúť všesmerové kolieska na prechodoch**. Tieto nastavujú
 samotné prechody, takže platia pre celý stroj — použijú sa bez ohľadu na to, či máte vybrané zóny.
 Ukladá ich Toolkit a **znova sa použijú pri každom spustení kosenia**, takže sa nemôžu potichu vrátiť na
 predvolené hodnoty kosačky.

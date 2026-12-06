@@ -164,7 +164,7 @@ Con él desactivado no se publican en absoluto, así que no hay nada que encontr
 **«Home Assistant rejected the token»** — los tokens pueden revocarse y no sobreviven a algunas restauraciones.
 Crea uno nuevo y pégalo de nuevo.
 
-**«This Toolkit is not publishing: broker did not acknowledge the connection.»** — normalmente el usuario del bróker se ha
+**«Este Toolkit no está publicando: el bróker no confirmó la conexión.»** — normalmente el usuario del bróker se ha
 borrado en Home Assistant. Desactiva **Activar Home Assistant y automatizaciones** y vuelve a activarlo, con las eliminaciones sin marcar: detecta que el usuario ya no
 funciona, crea uno nuevo y se vuelve a conectar. Un bróker tuyo nunca se toca.
 

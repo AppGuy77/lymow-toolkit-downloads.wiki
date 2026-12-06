@@ -34,7 +34,7 @@ Die Schwebeleiste bleibt. Was sich ändert, ist, wohin ein Befehl geht:
   solange dieser Mäher beschäftigt ist oder in seinen „Nicht stören“-Zeiten ist, und wird mit einer Zeile im Ereignisprotokoll verworfen, wenn der erste
   Mähvorgang vor dem Ende der Zone aufhört oder nach einem Tag.
 - **Pause, Fortsetzen, Andocken, Aufgabe abbrechen, Fehler löschen:** eine Auswahl öffnet sich mit **nur den Mähern, für die die Aktion gerade gilt** — mähende Mäher für Pause, pausierte für Fortsetzen, gestörte für Fehler löschen. Antippen zum Wählen, bestätigen. Ein pausierter Mäher bekommt immer eine **Fortsetzen**-Schaltfläche, auf jeder Seite, auch während ein anderer Mäher mäht.
-- Ein ladender Mäher mit einem **unvollendeten Mähvorgang** bekommt **Fortsetzen** angeboten, nie Mähen starten (Starten würde den Rest des Schnitts verwerfen). Andocken ist ausgeblendet, solange ein Mäher andockt, lädt oder geladen ist.
+- Ein ladender Mäher mit einem **unfertigen Mähvorgang** bekommt **Fortsetzen** angeboten, nie Mähen starten (Starten würde den Rest des Schnitts verwerfen). Andocken ist ausgeblendet, solange ein Mäher andockt, lädt oder geladen ist.
 - **Mehrfach-Durchgang** im Flottenmodus: Zonen wählen, Durchgänge einstellen, Start — jeder Mäher fährt seinen eigenen Mehrfach-Durchgang mit seinen Zonen.
 
 Jeder Befehl, den die Flotte sendet, wird im Ereignisprotokoll dieses Mähers festgehalten: "🧹 „Fehler löschen“ gesendet — von der Flottenauswahl".

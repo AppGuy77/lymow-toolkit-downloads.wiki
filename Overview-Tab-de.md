@@ -234,9 +234,9 @@ Drei große Schaltflächen, die am unteren Bildschirmrand angeheftet sind und be
   wird automatisch zu **⚠ Fehler löschen**, wenn der Mäher einen Fehler hat, damit du ihn an derselben
   Stelle löschen kannst.
 - **Aufgabe abbrechen** — stoppt den Mähvorgang, wo er gerade ist, ohne anzudocken. Sie bleibt für einen
-  unvollendeten Mähvorgang auf der Ladestation verfügbar, damit du ihn verwerfen kannst, statt ihn fortzusetzen.
+  unfertigen Mähvorgang auf der Ladestation verfügbar, damit du ihn verwerfen kannst, statt ihn fortzusetzen.
 
-Ein unvollendeter Mähvorgang wird außerdem als **Mähvorgang pausiert** mit dem erreichten Fortschritt angezeigt, statt
+Ein unfertiger Mähvorgang wird außerdem als **Mähvorgang pausiert** mit dem erreichten Fortschritt angezeigt, statt
 des Ergebnisses des vorherigen Mähvorgangs.
 
 **Meldungen auf dieser Seite gibt es nur bei Fehlern** — Fehler und Warnungen des Mähers sowie die Versuche des

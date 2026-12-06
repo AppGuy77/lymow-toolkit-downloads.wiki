@@ -105,7 +105,7 @@ del robot cuyos eventos contiene.
 
 - Cada **cambio en lo que está haciendo el robot** — iniciado, reanudado, en pausa, volviendo a la estación, en la estación,
   cargando, carga completa, esperando, control remoto, actualizando — y **quién lo causó**: la parte del
-  Toolkit que envió la orden (qué botón, regla o protección), o **no ordenado por el Toolkit** cuando
+  Toolkit que envió la orden (qué botón, regla o protección), o **SIN orden del Toolkit** cuando
   lo hicieron la aplicación oficial, otro Toolkit en la misma cuenta o el propio robot. Un inicio hecho por la
   programación propia del robot se identifica como tal cuando el robot lo informa. *(v2.8.0)*
 - Las líneas de inicio, reanudación y fin **nombran las zonas** — «2 de 5 zonas», «las 5 zonas» o «zonas aún no

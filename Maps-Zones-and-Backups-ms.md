@@ -2,12 +2,12 @@
 
 # Peta, Zon dan Sandaran
 
-Peta anda — zon, saluran, kawasan larangan, dok dan pangkalan RTK — disimpan pada pemotong rumput dan dalam akaun
+Peta anda — zon, saluran, zon larangan, dok dan pangkalan RTK — disimpan pada pemotong rumput dan dalam akaun
 Lymow anda. Toolkit membacanya secara langsung, melukisnya dengan tepat, dan memberi anda alat sandaran dan
 pemulihan yang tiada dalam aplikasi rasmi.
 
 > **Penyuntingan peta juga berfungsi melalui awan** *(v2.11.0)*. Dari **[tab Kawalan jauh](Remote-Tab-ms)** anda boleh menamakan semula,
-> memadam, menggabungkan dan membahagi zon, dan **✏️ Sunting Peta** mencipta zon baharu, kawasan larangan atau saluran, atau melukis semula sempadan
+> memadam, menggabungkan dan membahagi zon, dan **✏️ Sunting Peta** mencipta zon baharu, zon larangan atau saluran, atau melukis semula sempadan
 > dengan memandu pemotong rumput menggunakan gambar langsung — tanpa Bluetooth. Di sekeliling peta, Toolkit menambah penamaan, penyandaran,
 > memulihkan, menyalin antara pemotong rumput, dan memotong merentasi beberapa peta.
 

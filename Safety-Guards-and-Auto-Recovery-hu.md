@@ -166,12 +166,12 @@ A védelem önállóan működik: a Beállításokban semminek nem kell bekapcso
   ±0,40 m-t is jelezhet). Bekapcsolva maradt, ha a v2.14.11 előtt módosította a határértéket. Egy zónához vagy
   átjáróhoz mentett határérték ott mindenképpen érvényes.
 - **Szünet float fix esetén is** (a fűnyíró Float mérése, nagyjából 40 cm)
-- **Szünet akkor is, ha nincs fix** (egyáltalán nincs műholdas fix, vagy csak egyszerű, méterpontos GPS). Két mérésből ítélve: a fűnyíró helymeghatározási jelzőjéből és az RTK-vevő saját állapotából, amelyet az őr néhány másodpercenként lekérdez — a vevő friss Fix vagy Float mérése fixnek számít, mert a jelző önmagában minden dokkolóból való indulás után 5–30 másodpercig Csak GPS-t mutat, miközben a vevő centiméteres pontossággal Fix marad (v2.2.2)
+- **Szünet akkor is, ha nincs fix** (egyáltalán nincs műholdas fix, vagy csak egyszerű, méterpontos GPS). Két mérésből ítélve: a fűnyíró helymeghatározási jelzőjéből és az RTK-vevő saját állapotából, amelyet az őr néhány másodpercenként lekérdez — a vevő friss Fix vagy Float mérése fixnek számít, mert a jelző önmagában minden töltőállomásról való indulás után 5–30 másodpercig Csak GPS-t mutat, miközben a vevő centiméteres pontossággal Fix marad (v2.2.2)
 
 A két kiegészítő szabály szürke, amíg maga a védelem nincs bekapcsolva — egy beállítás soha nem kapcsolható be a
 szükséges kapcsoló nélkül, és a szürke beállításra koppintva megjelenik, melyik kapcsoló kell hozzá. Az ablak élőben
 mutatja, mit lát a védelem és mit tenne, minden szünetet a fűnyíró saját Szüneteltetve állapota erősít meg, és az a
-szünet, amelyet a védelem visszatartott (a dokkoló kihagyási sugarán belül, dokkolás közben) vagy nem tudott
+szünet, amelyet a védelem visszatartott (a töltőállomás kihagyási sugarán belül, dokkolás közben) vagy nem tudott
 megerősíteni, bekerül az eseménynaplóba.
 
 A küszöbök **zónánként vagy átjárónként** állíthatók — szigorúan egy út mellett, lazán a nyílt terepen. Lásd:

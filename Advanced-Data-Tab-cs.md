@@ -98,7 +98,7 @@ ho nechá připojený, jako dřív. Spánek pro Home Assistant neznamená „off
 vedle svého přepínače pole **Uchovávat**. Každý uchovává posledních 1–365 dní (30, pokud to nezměníte); starší záznamy se
 odstraňují každou hodinu.
 
-Datovaná historie všeho podstatného. V Režimu flotily volba **Zobrazit** vybírá **Sekačka této karty** nebo **Všechny sekačky** — události všech
+Datovaná historie všeho podstatného. V režimu flotily volba **Zobrazit** vybírá **Sekačka této karty** nebo **Všechny sekačky** — události všech
 sekaček v jednom seznamu podle času, každý řádek začíná názvem sekačky *(v2.15.0)*; stažený protokol je pojmenován podle
 sekačky, jejíž události obsahuje.
 

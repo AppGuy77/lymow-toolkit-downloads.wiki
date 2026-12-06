@@ -10,7 +10,7 @@ Flotes režīms darbina **divus vai vairākus pļāvējus kā vienu**. Tas ir v2
 
 ## Atrašanās vietas
 
-**Iestatījumi → Atrašanās vietas.** Izveidojiet nosauktas vietas ("Mājas", "Īre") un piešķiriet katru pļāvēju vienai no tām. Galvenes pļāvēja atlasītājs flotes režīmā kļūst par **atrašanās vietas atlasītāju**: karte, kameras, flotes atlasītāji un katrs pļāvēja atlasītājs rāda tikai šīs vietas pļāvējus. "Visas atrašanās vietas" rāda katru pļāvēju. Nepiešķirts pļāvējs ir redzams tikai sadaļā "Visas atrašanās vietas".
+**Iestatījumi → Atrašanās vietas.** Izveidojiet nosauktas vietas ("Mājas", "Īre") un piešķiriet katru pļāvēju vienai no tām. Galvenes pļāvēja atlasītājs Flotes režīmā kļūst par **atrašanās vietas atlasītāju**: karte, kameras, flotes atlasītāji un katrs pļāvēja atlasītājs rāda tikai šīs vietas pļāvējus. "Visas atrašanās vietas" rāda katru pļāvēju. Nepiešķirts pļāvējs ir redzams tikai sadaļā "Visas atrašanās vietas".
 
 **Iestatījumi → Laika josla → Atrašanās vietu laika joslas:** katrai vietai var būt sava josla. Plānotās pļaušanas, nakts gaisma un šīs vietas pļāvēju oficiālās lietotnes grafiki darbojas pēc tās. Atstājiet vietu uz "Toolkit laika josla", lai izmantotu joslu augstāk; bez atrašanās vietām šī viena josla attiecas uz katru pļāvēju.
 
@@ -22,7 +22,7 @@ Katra pļāvēja zonas vienā kartē, katra pļāvēja kontūra **savā krāsā*
 
 **Statusa josla** virs kartes skaita floti: "1 Pļauj · 1 Uzlādējas · 0 Pauzē", kā arī Gaida, Dodas uz staciju, Kļūme vai Tālvadība, kad kāds pļāvējs ir šādā stāvoklī.
 
-## Pļaušanas vadība flotes režīmā
+## Pļaušanas vadība Flotes režīmā
 
 Peldošā josla paliek. Mainās tas, kurp nonāk komanda:
 
@@ -35,7 +35,7 @@ Peldošā josla paliek. Mainās tas, kurp nonāk komanda:
   pļaušana beidzas, nepabeidzot zonu, vai pēc vienas dienas.
 - **Pauze, Turpināt, Uz staciju, Atcelt uzdevumu, Notīrīt kļūmi:** atveras atlasītājs ar **tikai tiem pļāvējiem, uz kuriem darbība attiecas šobrīd** — pļaujošie Pauzei, pauzētie Turpināt, ar kļūmi — Notīrīt kļūmi. Pieskarieties, lai izvēlētos, apstipriniet. Pauzētam pļāvējam vienmēr ir poga **Turpināt**, katrā lapā, arī tad, kad cits pļāvējs pļauj.
 - Pļāvējam, kas uzlādējas ar **nepabeigtu pļaušanu**, tiek piedāvāts **Turpināt**, nekad Sākt pļaušanu (Sākšana izmestu atlikušo pļaušanu). Poga Uz staciju ir paslēpta, kamēr pļāvējs dodas uz staciju, uzlādējas vai ir uzlādēts.
-- **Vairāku gājienu pļaušana** flotes režīmā: izvēlieties zonas, iestatiet gājienus, Sākt — katrs pļāvējs veic savu vairāku gājienu pļaušanu ar savām zonām.
+- **Vairāku gājienu pļaušana** Flotes režīmā: izvēlieties zonas, iestatiet gājienus, Sākt — katrs pļāvējs veic savu vairāku gājienu pļaušanu ar savām zonām.
 
 Katra flotes nosūtītā komanda tiek ierakstīta attiecīgā pļāvēja notikumu žurnālā: "🧹 Kļūmes notīrīšana nosūtīta — sūtītājs: Flotes atlasītājs".
 
@@ -50,7 +50,7 @@ Kalendārs uzskaita katra pļāvēja zonas. Izvēlieties zonas no jebkura pļāv
 ## Kameras
 
 - **Kameras atlasītājs:** kartes kamerai ir pļāvēju nolaižamais saraksts — vērsiet to uz jebkuru pļāvēju.
-- **Kameru režģis:** 📷 kartē flotes režīmā atver visu pļāvēju kameras vienlaikus. Pieskarieties attēlam, lai redzētu tikai šo kameru pilnekrānā (pārējās plūsmas apstājas); ⊞ Režģis atgriež režģi un tās atkal palaiž. Katrai flīzei ir savs **Auto / WiFi / 4G** savienojums (viens iestatījums katram pļāvējam, kopīgs ar cilni Tālvadība un Pārskata kameru, saglabāts serverī), sarkans **✕** plūsmas noņemšanai, slēdzis **Paturēt ieslēgtu** (šī kamera paliek tiešraidē, kad lapa ir fonā; pārējās apstājas un atsāk, kad atgriežaties), gaismas poga, telemetrijas josla un pļāvēja uzdevumu pogas.
+- **Kameru režģis:** 📷 kartē Flotes režīmā atver visu pļāvēju kameras vienlaikus. Pieskarieties attēlam, lai redzētu tikai šo kameru pilnekrānā (pārējās plūsmas apstājas); ⊞ Režģis atgriež režģi un tās atkal palaiž. Katrai flīzei ir savs **Auto / WiFi / 4G** savienojums (viens iestatījums katram pļāvējam, kopīgs ar cilni Tālvadība un Pārskata kameru, saglabāts serverī), sarkans **✕** plūsmas noņemšanai, slēdzis **Paturēt ieslēgtu** (šī kamera paliek tiešraidē, kad lapa ir fonā; pārējās apstājas un atsāk, kad atgriežaties), gaismas poga, telemetrijas josla un pļāvēja uzdevumu pogas.
 - **Ārpus mājām** (attālā saite, Nabu Casa) katra flīze uzreiz izmanto Toolkit releju, nevis mēģina izveidot
   tiešu savienojumu, kas cauri tunelim nevar tikt (v2.1.8) — attēli parādās dažās sekundēs, nevis pēc pusminūtes.
 - **Tālruņi:** režģis vertikāli ir viena kolonna, horizontāli — divas; pārējo velciet. Pilnekrāns ir **tikai horizontāli**: pieskarieties ⛶ vertikāli, un attēls tiek rādīts sāniski, līdz pagriežat tālruni; pagrieziet atpakaļ vertikāli, un pilnekrāns beidzas.

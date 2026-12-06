@@ -16,7 +16,7 @@ A flottamód **két vagy több fűnyírót egyként** működtet. Ez az oka a v2
 
 ## A flottatérkép
 
-Minden fűnyíró zónái egy térképen, minden fűnyíró körvonala **saját színnel**, plusz az élő pozíciója nyírás közben vagy a dokkolója nyugalomban. A térkép megnyitáskor a helyszínre nagyít. A bekapcsolt fedvények — lenyírt terület, frissesség, pontossági hőtérkép, kapcsolati hőtérkép — minden fűnyíróhoz kirajzolódnak. A lenyírt terület és a frissesség minden fűnyíró saját felhőelőzményeiből jön, így minden telepítés ugyanazt a képet mutatja.
+Minden fűnyíró zónái egy térképen, minden fűnyíró körvonala **saját színnel**, plusz az élő pozíciója nyírás közben vagy a töltőállomása nyugalomban. A térkép megnyitáskor a helyszínre nagyít. A bekapcsolt fedvények — lenyírt terület, frissesség, pontossági hőtérkép, kapcsolati hőtérkép — minden fűnyíróhoz kirajzolódnak. A lenyírt terület és a frissesség minden fűnyíró saját felhőelőzményeiből jön, így minden telepítés ugyanazt a képet mutatja.
 
 **Fűnyírószínek:** az összesítőben a fűnyíró neve melletti pont egy színválasztó. Egy másik fűnyíró által már használt szín elutasításra kerül. A szín a szerveren mentődik, és a térképen, a jelmagyarázatban, a naptárban és a kamerarácsban használatos.
 

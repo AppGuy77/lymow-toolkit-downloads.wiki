@@ -284,7 +284,7 @@ igen) eller **Lämna den där den stannade**. Toolkit får veta om starten genom
 även medan det är frånkopplat för att spara molntrafik.
 
 Den avbryts **aldrig** när:
-- det här Toolkit startade den (knappar, dess egna scheman, Flottläge, klippning över flera kartor, Home Assistant via det här Toolkit);
+- det här Toolkit startade den (knappar, dess egna scheman, flottläge, klippning över flera kartor, Home Assistant via det här Toolkit);
 - klipparen fortsätter efter en laddning (Ladda & återuppta) eller efter en paus;
 - ett **schema som skapats i den officiella appen** startade den — Toolkit läser de schemana från klipparen och lyssnar
   också efter Lymows meddelande ”Schemalagd klippning startad”, läser schemalistan igen innan det avbryter något,

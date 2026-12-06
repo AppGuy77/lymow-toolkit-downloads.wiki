@@ -17,7 +17,7 @@ augšā. Toolkit atceras, kurā no tām bijāt pēdējoreiz.
 ## 🚜 Kopēt iestatījumus uz citiem pļāvējiem 🧰
 
 Kopē šī pļāvēja Toolkit iestatījumus uz **vienu citu pļāvēju vai visiem uzreiz** — lai darbinātu
-vairākas mašīnas vienā kartē, jūs iestatāt vienu un iekopējat to, nevis atkārtojot darbu.
+vairākas ierīces vienā kartē, jūs iestatāt vienu un iekopējat to, nevis atkārtojot darbu.
 
 Atzīmējiet, kas tiek pārvietots:
 
@@ -31,7 +31,7 @@ Atzīmējiet, kas tiek pārvietots:
 **Pārbaudīt, kas tiks kopēts** rāda plānu, pirms to apstiprināt. Nekas netiek nosūtīts nevienam pļāvējam — pļāvējs,
 kas nav savienots, iestatījumus paņem nākamreiz, kad savienojas. Uzlādes stacija, tālvadības savienojums, pierakstīšanās,
 pļaušanas vēsture un pārklājums nekad netiek kopēti, tāpat kā ierakstītais karstums vai nopļautais krāsojums: tie ir tas,
-ko katra mašīna patiešām izmērīja.
+ko katra ierīce patiešām izmērīja.
 
 Zonu iestatījumi sakrīt pēc zonas, tāpēc pļāvējiem jābūt vienā kartē.
 
@@ -43,7 +43,7 @@ sliktas GPS gadījumā, turpina, kad lietas atkopjas. Tā nekad nemaina to, ko p
 kas notiek tālāk.
 
 *(v1.46)* **Katrai kļūmei ir savs slēdzis un savs restartēšanas mēģinājumu skaits**, sagrupēti pēc tās
-mašīnas daļas, no kuras tā nāk. Atveriet kategoriju, lai redzētu, ko katra kļūme nozīmē, un izvēlieties, ko
+ierīces daļas, no kuras tā nāk. Atveriet kategoriju, lai redzētu, ko katra kļūme nozīmē, un izvēlieties, ko
 Toolkit ar to dara. **Izslēgta** kļūme netiek ignorēta — pļāvējs joprojām apstājas un jūs joprojām
 tiekat brīdināts; tas vienkārši netiek jūsu vietā restartēts.
 
@@ -188,7 +188,7 @@ ko Toolkit jums *rāda*, un katru laiku, kad tas *rīkojas*:
 - laiku, kad tiek instalēti automātiskie **[atjauninājumi](Updating-lv)**
 
 Iestatiet to uz joslu, kurā atrodas jūsu **pļāvējs**. Tā ne vienmēr ir tā tālruņa vai datora josla,
-kurā jūs gadās skatīties Toolkit, un tā nav mašīnas josla, kas to darbina —
+kurā jūs gadās skatīties Toolkit, un tā nav tā datora josla, kas to darbina —
 NAS vai serveris ļoti bieži ir iestatīts uz UTC.
 
 ### Pļāvēju pulksteņi *(v2.14.9)* ✅

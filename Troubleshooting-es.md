@@ -351,7 +351,7 @@ maniobra que el robot habría terminado solo — y, con la reanudación automát
 código de error (y por tanto sin notificación de la app). Los puntos con mal RTK lo empeoran: allí el robot se desvía y patina
 más. Desde v2.2.3 la regla da primero al robot **30 segundos** para liberarse solo, como hace la app
 oficial. Actualiza y abre el registro de eventos: cada línea **Corte en pausa** (🟡) dice **quién lo pausó**
-— el Toolkit (y qué regla, protección o botón) o «NO ordenado por el Toolkit», que significa que el
+— el Toolkit (y qué regla, protección o botón) o «SIN orden del Toolkit», que significa que el
 robot se pausó solo u otra app lo hizo. Desde v2.8.0, cada inicio (🟢) y cada reanudación (🟣) dicen lo mismo. Esa línea es lo primero que hay que leer ante cualquier pausa
 inesperada.
 

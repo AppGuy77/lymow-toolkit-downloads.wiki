@@ -125,7 +125,7 @@ Tetapan ini ditulis ke dalam peta itu sendiri, dengan cara berhati-hati yang sam
 | **Urutan potongan** | **Dalam dahulu**, **Perimeter dahulu**, atau **Dalam sahaja** |
 | **Pusingan perimeter** | Berapa banyak pusingan tepi |
 | **Arah perimeter** | **Ikut jam**, **Lawan jam**, atau **Rawak** |
-| **Pusingan sempadan zon larangan** | Pusingan di sekeliling kawasan larangan |
+| **Pusingan sempadan zon larangan** | Pusingan di sekeliling zon larangan |
 | **Pengelakan halangan** | **Tiada**, **Sentuh sahaja**, **Pintar** atau **Pintar (elak rumpai semasa bergerak)** |
 | **Pengesanan halangan perimeter** | **Tiada**, **Sentuh sahaja** atau **Pintar** |
 | **Ikut tepi tepat** | Hidup/mati |

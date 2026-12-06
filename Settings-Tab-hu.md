@@ -177,7 +177,7 @@ A fűnyíró testén lévő piros és zöld **állapotjelző LED-jei** – amit 
 néven említ. A kapcsoló **be- vagy kikapcsolja** őket, és mindig azt az állapotot mutatja, amelyet
 maga a fűnyíró jelent, így az itteni módosítás a hivatalos alkalmazásban is megjelenik. A Ki sötéten
 tartja őket; a Be felgyújtja. Használja az *Éjszakai vezetés fényekkel* alatti **Jelző-LED-ek bevonása**
-lehetőséget (fent), ha csak az éjszakaifény-órák alatt szeretné bekapcsolni őket. **Fleet Mode**-ban
+lehetőséget (fent), ha csak az éjszakaifény-órák alatt szeretné bekapcsolni őket. **Flottamódban**
 válassza ki a fűnyírót a szakasz választójából – minden fűnyíró LED-jei a sajátjai.
 
 ## 🕐 Időzóna 🧰

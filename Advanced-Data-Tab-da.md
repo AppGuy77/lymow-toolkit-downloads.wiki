@@ -147,9 +147,9 @@ Til at spore LoRa-radio- eller GPS-navigationsproblemer.
 - En live-aflæsning af **bits pr. sekund** og **præcision** i sidehovedet.
 - En valgfri **optager**, der logger GPS- og LoRa-data sammen, **én række per hjerteslag**. Den
   fortsætter med at optage **uden en browser åben**.
-- Siden **v1.48.2** spørger Toolkit plæneklipperen **cirka hvert 2. sekund**, mens optagelse er slået til,
+- Siden **v1.48.2** spørger Toolkittet plæneklipperen **cirka hvert 2. sekund**, mens optagelse er slået til,
   i stedet for de sædvanlige 30, når ingen kigger — så hurtigt plæneklipperen vil svare. Det betyder noget:
-  før viste loggen, hvor ofte *Toolkit* spurgte, snarere end hvor ofte *din plæneklipper*
+  før viste loggen, hvor ofte *Toolkittet* spurgte, snarere end hvor ofte *din plæneklipper*
   rapporterede, så en plæneklipper, der rapporterede hurtigt, så ud præcis som en, der rapporterede langsomt. **Den bruger
   mærkbart mere data, mens den er slået til — slå den fra, når du er færdig med at optage.**
 - Sortér den, filtrér efter GNSS eller LoRa, **📋 kopiér** den, eller **eksportér til CSV eller TXT** — downloadet matcher
@@ -175,7 +175,7 @@ du kigger.
 ## Telemetrihistorik og feltscannere 🧰
 
 En løbende historik over plæneklipperens data plus researchværktøjer, der scanner live-dataene for nye eller
-ukendte felter — det er sådan, Toolkit bliver ved med at vokse, efterhånden som plæneklipperens firmware ændrer sig.
+ukendte felter — det er sådan, Toolkittet bliver ved med at vokse, efterhånden som plæneklipperens firmware ændrer sig.
 **📋 Kopiér** griber hele scan-outputtet.
 
 Det er observationsværktøjer, der kun læser. De er sikre at køre, og de ændrer ikke noget på

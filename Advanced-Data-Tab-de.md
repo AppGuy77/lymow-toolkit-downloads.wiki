@@ -106,7 +106,7 @@ dem Mäher benannt, dessen Ereignisse es enthält.
 
 - Jede **Änderung dessen, was der Mäher gerade tut** — gestartet, fortgesetzt, pausiert, auf dem Heimweg, angedockt,
   lädt, voll geladen, wartet, Fernsteuerung, Update läuft — und **wer sie ausgelöst hat**: der Teil des
-  Toolkits, der den Befehl gesendet hat (welche Schaltfläche, Regel oder welcher Wächter), oder **nicht vom Toolkit befohlen**, wenn
+  Toolkits, der den Befehl gesendet hat (welche Schaltfläche, Regel oder welcher Wächter), oder **nicht vom Toolkit ausgelöst**, wenn
   die offizielle App, ein anderes Toolkit mit demselben Konto oder der Mäher selbst es war. Ein Start durch den
   eigenen Zeitplan des Mähers wird als solcher benannt, wenn der Mäher ihn meldet. *(v2.8.0)*
 - Start-, Fortsetzen- und Endzeilen **nennen die Zonen** — „2 von 5 Zonen“, „alle 5 Zonen“ oder „Zonen noch nicht
@@ -120,7 +120,7 @@ dem Mäher benannt, dessen Ereignisse es enthält.
   nutzt die Verbindung dieses Lymow-Kontos“).
 - **Wechsel der RTK-Basis**, mit den letzten 4 Zeichen jeder Seriennummer und wer sie gewechselt hat.
 - *(v2.8.1)* **📤 An den Mäher gesendet** — jeder Befehl, den das Toolkit sendet, jeweils mit dem, was ihn gesendet
-  hat, sodass sich „nicht vom Toolkit befohlen“ mit der Liste abgleichen lässt. Jede Änderung dessen, was der Mäher
+  hat, sodass sich „nicht vom Toolkit ausgelöst“ mit der Liste abgleichen lässt. Jede Änderung dessen, was der Mäher
   gerade tut, wird jetzt aufgezeichnet, sobald sie passiert (nicht nur die, die eine regelmäßige Abfrage erfasst hat),
   das Steuern des Mähers über den Tab „Fernsteuerung“ wird dem Toolkit zugeschrieben, ein Mähvorgang, den der eigene
   Zeitplan des Mähers gestartet hat, wird jedes Mal als solcher benannt, und ein Start, den der Mäher einen Moment

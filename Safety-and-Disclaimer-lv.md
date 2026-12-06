@@ -4,7 +4,7 @@
 
 Lūdzu, izlasiet to vienu reizi, kārtīgi. Tas ir īsi.
 
-## ⚠️ Šī programmatūra vada īstu mašīnu ar rotējošiem asmeņiem
+## ⚠️ Šī programmatūra vada īstu ierīci ar rotējošiem asmeņiem
 
 - **Lietojiet to uz savu atbildību.**
 - **Bez garantijas.** Lymow Toolkit tiek nodrošināts **„tāds, kāds tas ir”** saskaņā ar GNU Affero General

@@ -179,7 +179,7 @@ korrekt uanset hvad.
 **📍 Markér ved fejl**-knappen placerer en farvet markør, du kan trykke på, **på kortet præcis dér, hvor en plæneklipper ramte en fejl** — så du kan gå direkte til problemstedet på din græsplæne i stedet for at gætte, hvor en fejl opstod.
 
 - Åbn dens **⚙️**, og vælg de **fejl- eller advarselskoder**, du er interesseret i (for eksempel *E#44 — Kofanger blokeret*). Listen er det samme fejlkatalog, som plæneklipperen rapporterer, så den afviger aldrig. Tryk på **＋** for at tilføje en kode, **✕** for at fjerne en, og derefter **Gem**.
-- Koderne og markørfarven er **globale — de gælder for hver plæneklipper**. Dette er Flådetilstand: hver plæneklippers fejl vises **live** på det ene fælles kort, og hver markør er **mærket med den plæneklipper**, der udløste den (hold musen over en markør, eller tryk på den, for at se hvilken), så overlappende markører aldrig er tvetydige.
+- Koderne og markørfarven er **globale — de gælder for hver plæneklipper**. Dette er flådetilstand: hver plæneklippers fejl vises **live** på det ene fælles kort, og hver markør er **mærket med den plæneklipper**, der udløste den (hold musen over en markør, eller tryk på den, for at se hvilken), så overlappende markører aldrig er tvetydige.
 - Hver fejl markeres **der, hvor plæneklipperen var**, da den opstod — samme position som dens kortikon *(v2.9)*. Når
   det øjeblik ikke havde nogen position, bruger markøren plæneklipperens **sidste kendte position** og markeres som **omtrentlig**
   (en stiplet kant og et `~` på mærkaten). Den opfinder aldrig en position.
@@ -282,7 +282,7 @@ indstillings navn) for at **sortere** zonerne efter den, og tryk igen for at ven
 placere den, hvor du vil. Rækkefølgen huskes for alle browsere og telefoner og ændrer ikke den rækkefølge, plæneklipperen
 klipper i. Hold musen over eller tryk på en zones navn for at se **dens klippelinjer** i den vinkel, tabellen viser; mens du ændrer dens Stribevinkel,
 Mønster eller Krydsvinkel, står billedet ved siden af feltet og følger det, du skriver — på en telefon over
-tastaturet *(v2.14.5)*. På en telefon vendes gitteret sidelæns med indstillingsnavnene fastgjort; i Flådetilstand får hver
+tastaturet *(v2.14.5)*. På en telefon vendes gitteret sidelæns med indstillingsnavnene fastgjort; i flådetilstand får hver
 plæneklipper sin egen tabel. Valget huskes.
 
 Der er én regel, der afgør, om en indstilling gemmes til bestemte zoner eller til det hele, og

@@ -43,9 +43,9 @@ Inoltre: **[Aggiornamento](Updating-it)** · **[Disinstallazione](Uninstalling-i
 
 ---
 
-## Fleet Mode (v2)
+## Modalità flotta (v2)
 
-Gestire due o più robot come uno solo: **[Fleet Mode](Fleet-Mode-it)** — posizioni, la mappa della flotta, i controlli di flotta,
+Gestire due o più robot come uno solo: **[Modalità flotta](Fleet-Mode-it)** — posizioni, la mappa della flotta, i controlli di flotta,
 le schede per robot, il Calendario di flotta, la griglia delle telecamere e le impostazioni trasmesse.
 
 ## Come si usa — le sei schede

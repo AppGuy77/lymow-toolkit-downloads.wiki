@@ -95,7 +95,7 @@ nunca tapa o joystick nem os botões das lâminas.
 
 ### Segurança do controlo remoto *(v2.8.2)*
 
-- **Mudar de robô** — no cabeçalho, no seletor de robô do próprio separador Comando, ou numa localização do Modo Frota que já não
+- **Mudar de robô** — no cabeçalho, no seletor de robô do próprio separador Comando, ou numa localização do modo frota que já não
   contém o robô — pára primeiro a câmara e as lâminas e tira o primeiro robô do controlo remoto, para que
   o joystick nunca possa conduzir um robô com a imagem de outro robô.
 - **Uma página que desaparece a meio da condução** (separador fechado, telemóvel bloqueado, rede perdida) não consegue enviar a ordem de paragem, por isso

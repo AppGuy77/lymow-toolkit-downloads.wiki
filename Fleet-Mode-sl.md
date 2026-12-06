@@ -49,7 +49,7 @@ Plavajoča vrstica ostane. Spremeni se, kam gre ukaz:
   kosi kaj**: ena vrstica za vsak del trate s kosilnico, ki ga pokosi (njena lastna kosilnica, ko je prosta; zasedene kosilnice
   ni mogoče izbrati), in **Nato**, neobvezni **drugi prehod** z drugo kosilnico na istem terenu — na primer najprej Lymow One,
   nato Lymow One Plus. Drugi prehod se začne v trenutku, ko prva kosilnica sporoči, da je to območje dokončano; počaka,
-  dokler je ta kosilnica zasedena ali v svojih urah »ne moti«, in se opusti, z vrstico v dnevniku dogodkov, če se prva
+  dokler je ta kosilnica zasedena ali v svojih urah »Ne moti«, in se opusti, z vrstico v dnevniku dogodkov, če se prva
   košnja konča pred koncem območja ali po enem dnevu.
 - **Premor, Nadaljuj, Na postajo, Prekliči opravilo, Počisti napako:** odpre se izbirnik, ki navede **samo kosilnice, za katere dejanje
   ta trenutek velja** — kosilnice, ki kosijo, za Premor, začasno ustavljene za Nadaljuj, tiste z napako za Počisti napako. Tapnite za izbiro,

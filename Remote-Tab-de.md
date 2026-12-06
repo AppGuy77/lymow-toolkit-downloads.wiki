@@ -192,7 +192,7 @@ Das Toolkit zeigt jetzt den **echten** Zustand, während du fährst:
 
 - **Lädt** oder **Geladen**, wenn er auf der Ladestation steht und Strom zieht.
 - **Kehrt zur Ladestation zurück**, wenn er zum Nachladen nach Hause fährt.
-- **Mähvorgang pausiert**, wenn darunter ein unvollendeter Mähvorgang liegt — mit **Fortsetzen** weiterhin verfügbar.
+- **Mähvorgang pausiert**, wenn darunter ein unfertiger Mähvorgang liegt — mit **Fortsetzen** weiterhin verfügbar.
 - **Wartet**, wenn wirklich nichts anderes los ist.
 
 Der rohe Statuscode wird darunter weiterhin angezeigt, dir wird also nichts verborgen.

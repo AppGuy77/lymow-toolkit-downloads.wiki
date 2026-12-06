@@ -106,7 +106,7 @@ la tondeuse dont il contient les événements.
 
 - Chaque **changement de ce que fait la tondeuse** — démarrage, reprise, pause, retour à la station, à la station,
   en charge, charge complète, en attente, télécommande, mise à jour — et **qui l'a provoqué** : la partie du
-  Toolkit qui a envoyé la commande (quel bouton, quelle règle ou quelle protection), ou **sans commande du Toolkit** lorsque
+  Toolkit qui a envoyé la commande (quel bouton, quelle règle ou quelle protection), ou **NON commandé par le Toolkit** lorsque
   l'application officielle, un autre Toolkit sur le même compte ou la tondeuse elle-même en est à l'origine. Un démarrage lancé par le
   propre planning de la tondeuse est désigné comme tel lorsque la tondeuse le signale. *(v2.8.0)*
 - Les lignes de démarrage, de reprise et de fin **nomment les zones** — « 2 zones sur 5 », « les 5 zones » ou « zones pas encore

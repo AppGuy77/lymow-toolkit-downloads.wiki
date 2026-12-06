@@ -116,7 +116,7 @@ fűnyíró még nem fejezett be — ahová tart, akkor is, ha a töltőállomás
 push** *(v2.8.5)*, amely akkor megy ki, amikor az eredménye ismert: „Visszatérés a töltőállomásra tölteni — a feladat még hátravan” (vagy „a feladat még hátravan,
 magától nem folytatja”, ha a Töltés és folytatás ki van kapcsolva, valamint „(eső)” egy eső miatti visszatérésnél), „— feladat befejezve”, „— feladat
 megszakítva” vagy „— a feladat 41%-nál véget ért”. Egy töltési szünet ez a push, majd a „Feladat folytatása”; a Teljesen feltöltve ehhez nem
-megy ki. Egy hiba miatti hazautat a hiba saját push-üzenete jelzi. A Dokkolás, a Dokkolva, az Eső és az alacsony töltöttség miatti dokkolás továbbra is
+megy ki. Egy hiba miatti hazautat a hiba saját push-üzenete jelzi. A „Dokkol”, a Dokkolva, az Eső és az alacsony töltöttség miatti dokkolás továbbra is
 kiváltja a Home Assistant-eseményt, de a telefonra nem kerül push. A „Hiba” tíz másodpercet vár a hiba nevére.
 
 **Minden értesítésnek saját kapcsolója van.** Az **Értesítések kiválasztása…** megnyitja a 31 üzenet teljes listáját — üzenetenként egy

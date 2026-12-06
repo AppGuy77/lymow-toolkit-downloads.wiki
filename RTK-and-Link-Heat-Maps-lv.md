@@ -25,7 +25,7 @@ Ja jums ir **vairāk nekā viena RTK bāzes stacija** — otra tālākai īpašu
   redzams, vai tā ir salāgota ekrānā redzamajam pakalpojumu sniedzējam, un **Salāgot attēlu** izveido pļāvēja pašreizējās
   kartes rezerves kopiju, ielādē vienu no šīs bāzes kartēm (pļāvējam esot stacijā) un atver karti ar atbrīvotu attēlu un baneri: velciet
   fotoattēlu vietā un nospiediet **🔒 Fiksēt attēlu**. Pēc tam tas piedāvā nākamo bāzi vai jūsu ierastās kartes
-  atjaunošanu. Bāzes pārslēgšana pati pārslēdz arī salāgojumu — arī flotes režīmā, kur attēls seko
+  atjaunošanu. Bāzes pārslēgšana pati pārslēdz arī salāgojumu — arī Flotes režīmā, kur attēls seko
   izvēlētā pļāvēja bāzei un visu pārējo pļāvēju kontūras tiek attiecīgi pārvietotas. Bāze, kuru neesat salāgojuši,
   izmanto vietas salāgojumu; tas, kas jums bija pirms v2.8.0, tiek saglabāts bāzei, pie kuras pļāvējs bija piesaistīts.
 - Šī lapa rāda katras bāzes **pilno sērijas numuru**; notikumu žurnāls rāda tikai tā pēdējās 4 rakstzīmes.

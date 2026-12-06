@@ -58,7 +58,7 @@ Kalendář uvádí zóny každé sekačky. Vyberte zóny kterékoli sekačky —
 
 ## Ukládání a odesílání nastavení sekání
 
-V režimu flotily (Fleet Mode) míří **Uložit** bez výběru do **všech zón každé sekačky na mapě**; s vybranými zónami
+V režimu flotily míří **Uložit** bez výběru do **všech zón každé sekačky na mapě**; s vybranými zónami
 se zeptá na **Vybrané zóny** nebo **Všechny zóny** a nastavení každé zóny jde té sekačce, které patří *(v2.10.3)*.
 **Nastavení → Odeslat na jiné sekačky** jedním tlačítkem **Odeslat do všech zón** odešle nastavení sekání zobrazená v Přehledu
 do všech zón sekaček, které vyberete (na začátku je vybraná každá sekačka). Zápis každé sekačky se přečte zpět a

@@ -179,7 +179,7 @@ korrekt i båda fallen.
 Reglaget **📍 Felmarkering** släpper en färgad, tryckbar **markör på kartan exakt där en klippare stötte på ett fel** — så att du kan gå rakt till problemstället på din gräsmatta i stället för att gissa var ett fel inträffade.
 
 - Öppna dess **⚙️** och välj de **fel- eller varningskoder** du bryr dig om (till exempel *E#44 — Stötfångare fastnat*). Listan är samma felkatalog som klipparen rapporterar, så den avviker aldrig. Tryck på **＋** för att lägga till en kod, **✕** för att ta bort en, och sedan **Spara**.
-- Koderna och markörfärgen är **globala — de gäller varje klippare**. Detta är Flottläge: varje klippares fel visas **live** på den enda delade kartan, och varje markör är **märkt med den klippare** som utlöste det (håll muspekaren över en markör, eller tryck på den, för att se vilken), så att överlappande markörer aldrig är tvetydiga.
+- Koderna och markörfärgen är **globala — de gäller varje klippare**. Detta är flottläge: varje klippares fel visas **live** på den enda delade kartan, och varje markör är **märkt med den klippare** som utlöste det (håll muspekaren över en markör, eller tryck på den, för att se vilken), så att överlappande markörer aldrig är tvetydiga.
 - Varje fel markeras **där klipparen befann sig** när det inträffade — samma position som dess kartikon *(v2.9)*. När
   det ögonblicket saknade position använder markören klipparens **senast kända position** och markeras som **ungefärlig**
   (en streckad kontur och ett `~` på etiketten). Den hittar aldrig på en position.
@@ -282,7 +282,7 @@ inställnings namn) för att **sortera** zonerna efter den, och tryck igen för 
 lägga den där du vill. Ordningen kommer ihåg för alla webbläsare och telefoner och ändrar inte ordningen klipparen
 klipper i. Håll muspekaren över eller tryck på en zons namn för att se **dess klipplinjer** i den vinkel tabellen visar; medan du ändrar dess Randvinkel,
 Mönster eller Korsklippningsvinkel ligger bilden bredvid rutan och följer det du skriver — på en telefon, ovanför
-tangentbordet *(v2.14.5)*. På en telefon vänds rutnätet på sidan med inställningsnamnen fastnålade; i Flottläge får varje
+tangentbordet *(v2.14.5)*. På en telefon vänds rutnätet på sidan med inställningsnamnen fastnålade; i flottläge får varje
 klippare en egen tabell. Valet kommer ihåg.
 
 Det finns en regel som avgör om en inställning sparas till specifika zoner eller till allt, och

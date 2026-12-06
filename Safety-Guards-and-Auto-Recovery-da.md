@@ -2,7 +2,7 @@
 
 # Sikkerhedsvagter og automatisk genopretning
 
-🧰 **Kun Toolkit.** Dette kører i baggrunden, holder øje med både plæneklipperens **status** og dens
+🧰 **Kun Toolkittet.** Dette kører i baggrunden, holder øje med både plæneklipperens **status** og dens
 **fejl- og advarselskoder** og griber automatisk ind — sætter klipningen på pause, når forholdene bliver
 dårlige, og rydder fejl og genoptager, når det er de daglige falske alarmer.
 
@@ -12,12 +12,12 @@ giver **Samme indstillinger for alle plæneklippere** øverst i Advarsler og fej
 disse indstillinger; slået fra vælger du de plæneklippere, du ændrer, på en liste, og hver gemning nævner dem.
 
 > ### ⚠️ Læs dette, før du stoler på noget af det
-> - **Det virker kun, mens Toolkit kører.** Det er derfor den altid-tændte baggrunds-
->   tjeneste betyder noget. Toolkit slukket = ingen vagter.
+> - **Det virker kun, mens Toolkittet kører.** Det er derfor den altid-tændte baggrunds-
+>   tjeneste betyder noget. Toolkittet slukket = ingen vagter.
 > - **Det er ikke en erstatning for opsyn.** Intet her gør det sikkert at efterlade plæneklipperen
 >   i nærheden af mennesker, kæledyr eller hænder. Se **[Sikkerhed og ansvarsfraskrivelse](Safety-and-Disclaimer-da)**.
 > - **Plæneklipperens egen firmware har stadig det sidste ord.** Den vil nægte at køre, mens en reel
->   fare — som at blive løftet eller vippet — varer ved, uanset hvad Toolkit beder om. Det
+>   fare — som at blive løftet eller vippet — varer ved, uanset hvad Toolkittet beder om. Det
 >   er præcis, som det skal være.
 
 ---
@@ -28,15 +28,15 @@ disse indstillinger; slået fra vælger du de plæneklippere, du ændrer, på en
 grupperet efter den del af maskinen, de kommer fra — **Kniv og klipning, Drev og hjul, Fastkørsel, hjulspin og
 forhindringer, Ladestation, opladning og batteri, Navigation og rute, RTK og positionering, Sensorer og kamera, Interne og
 ukendte stop**, **Andre fejl** (alle øvrige koder, plæneklipperen kan melde) og en låst gruppe **Sikkerhedskritisk (genstartes aldrig)**.
-Åbn en kategori for at se, hvad hver fejl betyder, og vælg to ting: om Toolkit genstarter
+Åbn en kategori for at se, hvad hver fejl betyder, og vælg to ting: om Toolkittet genstarter
 klipningen for den, og **hvor mange gange**.
 
 Det betyder, at et kofangerstød kan prøve igen et dusin gange, mens et dødt kamera slet ikke prøver igen. Før
 v1.46 dækkede én kontakt og ét felt til „maks. antal genstartsforsøg“ alle fejl på én gang.
 
 **En fejl, der er slået FRA, ignoreres ikke.** Plæneklipperen stopper stadig, du bliver stadig adviseret, og den
-kommer stadig i Hændelsesloggen. Toolkit genstarter den bare ikke for dig — hvilket er præcis, som
-plæneklipperen opfører sig, uden at Toolkit er installeret.
+kommer stadig i Hændelsesloggen. Toolkittet genstarter den bare ikke for dig — hvilket er præcis, som
+plæneklipperen opfører sig, uden at Toolkittet er installeret.
 
 ### Slået til som standard
 
@@ -53,13 +53,13 @@ garageport igen og igen — så den lades i fred, medmindre du slår rækken til
 
 **Løftet, løft blokeret, usikkert fald, for kraftig hældning, uden for området, uden for kortet (#86, #87) og at
 ruteplanlæggeren mister plæneklipperens position (#88)** *(de sidste tre fra v2.8.0)*. Mens en af disse er aktiv,
-sender Toolkit **slet intet** til plæneklipperen — den vil hverken rydde fejlen eller genstarte den.
+sender Toolkittet **slet intet** til plæneklipperen — den vil hverken rydde fejlen eller genstarte den.
 Firmwaren stoppede af en grund, og en løftet plæneklipper, der genstarter, betyder knive, der kører, hvor hænder
 er. De står ikke i kategorierne, fordi der ikke er noget at konfigurere.
 
 ### Sådan fungerer en genstart
 
-Toolkit **rydder fejlen**, venter din **Vent før genstart**-nedtælling, sender **Genoptag** og
+Toolkittet **rydder fejlen**, venter din **Vent før genstart**-nedtælling, sender **Genoptag** og
 gentager op til den fejls eget antal, før den giver op og adviserer dig. Adviseringer navngiver den faktiske fejl —
 f.eks. *„Kamerasignal tabt (#32)“*.
 
@@ -72,7 +72,7 @@ sekunders reel klipning. Før nulstillede enhver genoptagelse, der kørte i 3 se
 ind i den samme forhindring igen og igen.
 
 **Genoptagelsen bekræftes, den antages ikke** (v1.45.0). At sende kommandoen og melde succes er
-ikke det samme som, at plæneklipperen bevæger sig — før v1.45.0 gjorde Toolkit det første, og efter et
+ikke det samme som, at plæneklipperen bevæger sig — før v1.45.0 gjorde Toolkittet det første, og efter et
 hævet klippedæk kom kun cirka én plæneklipper ud af fire faktisk i gang igen. Den holder nu øje med
 plæneklipperens egen status og **bliver ved med at sende igen, indtil plæneklipperen virkelig arbejder**, og registrerer derefter
 resultatet i hændelsesloggen: **`resume_confirmed`** med det antal forsøg, det tog, eller
@@ -96,7 +96,7 @@ ligesom de andre navngivne fejl — slå deres rækker fra, hvis du hellere selv
 
 ### RTK-fejlgenopretning
 
-Firmwarens egne RTK- og positionerings-**fejl** er nu almindelige rækker i fejllisten, under **RTK og positionering**, genstartet medmindre du udelukker dem — der er ikke længere en separat kontakt på Kort-fanen *(v1.55.0)*. Det særlige ved dem er uændret: et dårligt fix er en **tilstand, ikke en hændelse**, så at rydde et mens fixet stadig er dårligt får det bare til at dukke op igen. Toolkit venter derfor på, at fixet kommer tilbage og **bliver**, før hvert forsøg, og et tilbageholdt forsøg koster ingenting. Det er noget andet end præcisions- og forbindelsesvagterne nedenfor — de holder øje med den målte kvalitet og venter på, at den **retter sig**, uden at tælle.
+Firmwarens egne RTK- og positionerings-**fejl** er nu almindelige rækker i fejllisten, under **RTK og positionering**, genstartet medmindre du udelukker dem — der er ikke længere en separat kontakt på Kort-fanen *(v1.55.0)*. Det særlige ved dem er uændret: et dårligt fix er en **tilstand, ikke en hændelse**, så at rydde et mens fixet stadig er dårligt får det bare til at dukke op igen. Toolkittet venter derfor på, at fixet kommer tilbage og **bliver**, før hvert forsøg, og et tilbageholdt forsøg koster ingenting. Det er noget andet end præcisions- og forbindelsesvagterne nedenfor — de holder øje med den målte kvalitet og venter på, at den **retter sig**, uden at tælle.
 
 ## 🛟 Hæv klippedækket for at komme fri
 
@@ -117,10 +117,10 @@ der blokerede det.
 
 - Bruges **kun** til blokerings-/fastkørt-/spin-fejl. En kofanger-, batteri-, GPS- eller kamerafejl hæver aldrig
   klippedækket — et højere klippedæk løser ingen af dem.
-- **Loft med vilje.** Når dine forsøg er brugt op, stopper Toolkit, lader plæneklipperen stå på pause og
+- **Loft med vilje.** Når dine forsøg er brugt op, stopper Toolkittet, lader plæneklipperen stå på pause og
   adviserer dig. En kniv, der virkelig er blokeret, eller en plæneklipper, der virkelig sidder fast selv ved maksimal højde, må
   ikke prøves igen i det uendelige.
-- Højden **sættes altid tilbage** — også hvis klipningen slutter, du annullerer, eller Toolkit genstarter
+- Højden **sættes altid tilbage** — også hvis klipningen slutter, du annullerer, eller Toolkittet genstarter
   midt i en redning. Den efterlades aldrig hævet.
 - Hver hævning og tilbagevenden lander i **Hændelsesloggen** med højderne og forsøgsnummeret.
 
@@ -133,7 +133,7 @@ Det er den, der redder en knivmotor fra at koge sig selv i vådt, tykt græs.
 
 ## Kofanger blokeret (E#44)
 
-Den mest almindelige **falske alarm** på disse maskiner. Dens række er **Kofanger blokeret (E#44)** under **Fastkørsel, hjulspin og forhindringer → Forhindringer og kofanger**, slået til som standard: Toolkit **rydder den og
+Den mest almindelige **falske alarm** på disse maskiner. Dens række er **Kofanger blokeret (E#44)** under **Fastkørsel, hjulspin og forhindringer → Forhindringer og kofanger**, slået til som standard: Toolkittet **rydder den og
 genoptager**, op til rækkens antal forsøg (1–100; tomt felt bruger det globale **Forsøg**).
 
 Siden v1.45.0 venter den først **Vent før genstart (sekunder)** ud, ligesom alle andre fejl. Den
@@ -229,7 +229,7 @@ et sted i haven.
 ## 🏠 Plæneklipperens egen „kør til ladestationen ved en fejl“
 
 Din plæneklipper har sin **egen** indstilling, der sender den hjem i det øjeblik, den rammer en hvilken som helst fejl. Det er den samme
-indstilling som i den officielle Lymow-app, og Toolkit viser og sætter den nu (**Indstillinger → Advarsler og fejl**),
+indstilling som i den officielle Lymow-app, og Toolkittet viser og sætter den nu (**Indstillinger → Advarsler og fejl**),
 så de to aldrig kan være uenige.
 
 **Den tilsidesætter automatisk genoptagelse og vinder altid.** Plæneklipperen handler inden for sekunder efter en fejl, mens
@@ -242,10 +242,10 @@ en, der kom i gang igen af sig selv.
 
 Fordi de to ikke kan virke samtidig, **slår det at aktivere Slå automatisk sikkerhedspause til dette fra på
 plæneklipperen** — sender det faktisk og viser kontakten låst fra med begrundelsen. Før v1.45.0 sagde
-Toolkit, at den havde gjort det, men sendte aldrig noget, så plæneklipperen blev ved med at køre hjem, mens
+Toolkittet, at den havde gjort det, men sendte aldrig noget, så plæneklipperen blev ved med at køre hjem, mens
 skærmen sagde noget andet.
 
-Uanset hvad registrerer Toolkit overdragelsen i hændelsesloggen.
+Uanset hvad registrerer Toolkittet overdragelsen i hændelsesloggen.
 
 **Om den så sender plæneklipperen ud igen, er din beslutning, ikke Toolkits.** Fra v1.46.2 genoptages en
 ufærdig klipning først efter opladning, når **Genoplad og genoptag** er slået til
@@ -254,10 +254,10 @@ opladning til“-niveau, og med **Forstyr ikke** slået til kun inden for plæne
 Med den indstilling slået fra bliver klipningen parkeret, indtil du selv genoptager den.
 
 **At sende til ladestationen er en instruktion.** Hvis du sender plæneklipperen hjem med Ladestation-knappen, bliver den hjemme selv
-med Genoplad og genoptag slået til — fra v2.7.4 også efter at Toolkit genstarter eller opdateres, og en fejlkode
+med Genoplad og genoptag slået til — fra v2.7.4 også efter at Toolkittet genstarter eller opdateres, og en fejlkode
 på ladestationen bliver aldrig „ryddet og genoptaget“ for at sende den ud derfra. Kun **Genoptag** eller det at starte en ny klipning sender den
-ud igen. Når et andet Toolkit eller en anden app bliver ved med at bruge den samme Lymow-konto, genstarter Toolkit intet af
-sig selv, før det ophører (et banner siger det). Før v1.46.2 kunne Toolkit selv bringe den ud igen, når den havde ladet op — også
+ud igen. Når et andet Toolkit eller en anden app bliver ved med at bruge den samme Lymow-konto, genstarter Toolkittet intet af
+sig selv, før det ophører (et banner siger det). Før v1.46.2 kunne Toolkittet selv bringe den ud igen, når den havde ladet op — også
 når du bevidst havde sendt den til ladestationen for at få den ud af regnen.
 
 ## 📡 Svagt RTK-signal (E#15)
@@ -279,7 +279,7 @@ genoptag ikke kan sende den ud igen) eller **Lad den blive, hvor den stoppede**.
 egen besked „Klipning startet“, også mens forbindelsen er afbrudt for at spare cloudtrafik.
 
 Den annulleres **aldrig**, når:
-- dette Toolkit startede den (knapper, dets egne tidsplaner, Flådetilstand, multikort, Home Assistant via dette Toolkit);
+- dette Toolkit startede den (knapper, dets egne tidsplaner, flådetilstand, multikort, Home Assistant via dette Toolkit);
 - plæneklipperen fortsætter efter en opladning (Genoplad og genoptag) eller efter en pause;
 - en **tidsplan lavet i den officielle app** startede den — Toolkittet læser disse tidsplaner fra plæneklipperen og lytter
   også efter Lymows besked „Planlagt klipning startet“, læser listen over tidsplaner igen, før det annullerer noget,
@@ -302,7 +302,7 @@ udløste den — og hver start, pause og genoptagelse siger, hvem der forårsage
 plæneklipperens fejl- og advarselskoder; alt andet logges **altid**.
 
 **Loggen gemmes på disken.** Den overlever genstarter, opdateringer og at lukke browseren — så „hvad gjorde
-Toolkit kl. 3 om natten?“ er et spørgsmål, du faktisk kan besvare næste morgen.
+Toolkittet kl. 3 om natten?“ er et spørgsmål, du faktisk kan besvare næste morgen.
 
 **⬇️ Download (.txt)** i den log er det, du skal vedhæfte til en fejlrapport.
 
@@ -326,7 +326,7 @@ hele tiden, er vagten ikke problemet — den fortæller dig noget reelt om det s
 ## ⚠️ Hjælp med at gøre dette bedre
 
 Fejlgenopretning har brug for **feedback fra den virkelige verden** — der er flere fejlkoder derude, end nogen
-enkelt græsplæne nogensinde frembringer. Hvis din plæneklipper kaster en kode, og Toolkit håndterer den godt eller
+enkelt græsplæne nogensinde frembringer. Hvis din plæneklipper kaster en kode, og Toolkittet håndterer den godt eller
 håndterer den dårligt, så sig venligst til:
 
 - **Hvilken kode** det var (Hændelsesloggen navngiver den)

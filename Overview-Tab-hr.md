@@ -308,7 +308,7 @@ vrijedi ga razumjeti prije nego što bilo što promijenite:
 
 👉 **[Objašnjenje postavki košnje](Cutting-Settings-Explained-hr)**
 
-## Košnja u više prolaza (nadoknada) ⧉ 🧰
+## Košnja u višestrukom prolazu (nadoknada) ⧉ 🧰
 
 Za visoku ili zaraslu travu: pokosite odabrane zone **nekoliko puta u jednom pokretanju**, svaki prolaz na
 **vlastitoj visini košnje**, pa travu spuštate postupno umjesto da je skalpirate.

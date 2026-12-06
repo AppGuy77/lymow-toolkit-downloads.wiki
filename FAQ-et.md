@@ -19,7 +19,7 @@ Ei. See on tasuta ja avatud lähtekoodiga (GNU AGPL v3).
 **Kas see asendab ametliku rakenduse?**
 Ei — see täiendab seda. Mõnda asja, näiteks püsivara uuendusi, tehakse endiselt ametlikus rakenduses. Kaardi
 muutmine töötab mõlemas: alates v2.11.0 nimetab Toolkiti **[Kaugjuhtimise vahekaart](Remote-Tab-et)** tsoone ümber, kustutab, ühendab ja jagab
-neid ning loob nupuga **✏️ Muuda kaarti** tsoone, keelutsoone ja koridore, sõites niidukiga.
+neid ning loob nupuga **✏️ Muuda kaarti** tsoone, keelualasid ja koridore, sõites niidukiga.
 
 **Kas see tühistab mu garantii?**
 See suhtleb sinu niidukiga täpselt samamoodi nagu ametlik rakendus, kasutades sinu enda kontot. Aga sina
@@ -136,7 +136,7 @@ rakendus ei suuda seda üldse.
 **Kas ma saan tsooni ilma Bluetoothita ümber nimetada?**
 Jah, pilve kaudu, ja Toolkit loeb kaardi tagasi, et kinnitada, et see rakendus. Uus nimi on näha ka
 ametlikus rakenduses. Alates v2.11.0 saab **[Kaugjuhtimise vahekaardil](Remote-Tab-et)** tsoone ka kustutada, ühendada ja jagada,
-ning **✏️ Muuda kaarti** loob uusi tsoone, keelutsoone ja koridore ning joonistab piire ümber, sõites niidukiga
+ning **✏️ Muuda kaarti** loob uusi tsoone, keelualasid ja koridore ning joonistab piire ümber, sõites niidukiga
 reaalajapildi järgi — kõik ilma Bluetoothita.
 
 **Kas see toetab ainult perimeetri või ainult sisemuse niitmist?**

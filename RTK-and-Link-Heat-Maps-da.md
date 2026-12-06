@@ -25,7 +25,7 @@ Kører du **mere end én RTK-basestation** — en ekstra til en fjern del af gru
   viser, om den er justeret for udbyderen på skærmen, og **Justér luftfoto** sikkerhedskopierer plæneklipperens nuværende
   kort, indlæser et af den basestations kort (plæneklipperen på ladestationen) og åbner kortet ulåst med et banner: træk
   fotoet på plads, og tryk på **🔒 Lås luftfoto**. Derefter tilbyder den den næste basestation eller at lægge dit sædvanlige kort
-  tilbage. Et skift af basestation skifter justeringen af sig selv — også i Flådetilstand, hvor luftfotoet følger den
+  tilbage. Et skift af basestation skifter justeringen af sig selv — også i flådetilstand, hvor luftfotoet følger den
   valgte plæneklippers basestation, og alle de andre plæneklipperes omrids flyttes, så de passer. En basestation, du ikke har justeret,
   bruger stedets justering; den, du havde før v2.8.0, beholdes for den basestation, plæneklipperen var på.
 - Denne side viser hver basestations **fulde serienummer**; hændelsesloggen viser kun de sidste 4 tegn.

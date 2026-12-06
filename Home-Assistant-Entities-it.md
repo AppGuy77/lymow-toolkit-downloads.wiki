@@ -29,7 +29,7 @@ Le due più utili sono **Zona corrente** e **Corridoio corrente**. Il robot non 
 Toolkit le ricava dalla sua posizione confrontata con la tua mappa. Dove le zone si sovrappongono, Zona corrente è la zona che si sta tagliando — la zona che il taglio in corso ha selezionato e non ha ancora completato — non un poligono qualsiasi che per caso contiene il robot. **Nel corridoio di rientro** che si attiva è un
 ottimo trigger per la porta del garage, molto meglio che indovinare dal solo stato.
 
-Attivare **Consenti a Home Assistant di controllare il robot** aggiunge l'entità robot (avvia, pausa, base), Base (mantieni lavoro), Base e annulla lavoro, Annulla lavoro, Cancella errore, Autodiagnosi e un interruttore Luci, così le tue automazioni e i pulsanti delle notifiche possono agire sul robot. Quando lo attivi, ti chiede se il robot deve restare connesso al cloud o solo rispondere ai comandi *(v2.8.6)* — vedi **Resta sempre connesso** in **[Impostazioni](Settings-Tab-it)**. La guida remota non è un'entità di Home Assistant: è la vista di controllo remoto del Toolkit stesso sulla dashboard. **Il ripristino di fabbrica non viene mai esposto.**
+Attivare **Consenti a Home Assistant di controllare il robot** aggiunge l'entità robot (avvia, pausa, rientra alla base), Alla base (mantieni lavoro), Alla base e annulla lavoro, Annulla lavoro, Cancella errore, Autodiagnosi e un interruttore Luci, così le tue automazioni e i pulsanti delle notifiche possono agire sul robot. Quando lo attivi, ti chiede se il robot deve restare connesso al cloud o solo rispondere ai comandi *(v2.8.6)* — vedi **Resta sempre connesso** in **[Impostazioni](Settings-Tab-it)**. La guida remota non è un'entità di Home Assistant: è la vista di controllo remoto del Toolkit stesso sulla dashboard. **Il ripristino di fabbrica non viene mai esposto.**
 
 > Dalla v1.50.2 non c'è più un'entità telecamera separata né un interruttore Telecamera — la telecamera dal vivo vive nella
 > scheda di controllo remoto della dashboard (la scheda Controllo remoto del Toolkit stesso, incorporata qui sotto). Se avevi la vecchia
@@ -129,7 +129,7 @@ per messaggio, ciascuna con un interruttore, il testo esatto che il telefono mos
 messaggio ai tuoi telefoni. Attiva tutte / Disattiva tutte per gruppo, Valori predefiniti e una casella di ricerca; il conteggio accanto al pulsante mostra
 quante sono attive. È un solo elenco per tutto l'account, salvato sul Toolkit, quindi ogni browser vede la stessa cosa. Un messaggio
 viene inviato solo quando Notifiche push all’app Home Assistant è attivo, il suo gruppo è attivo e il suo interruttore è attivo; l'entità evento continua ad attivarsi
-per ogni evento. I messaggi e i loro pulsanti arrivano nella lingua scelta in Impostazioni. I pulsanti **Pausa, Riprendi, Base, Ferma e
+per ogni evento. I messaggi e i loro pulsanti arrivano nella lingua scelta in Impostazioni. I pulsanti **Pausa, Riprendi, Alla base, Ferma e
 rientra, Annulla lavoro e Cancella errore** sono sulla notifica e usano la stessa via di comando dei pulsanti della dashboard, quindi
 richiedono **Consenti a Home Assistant di controllare il robot**. Ogni evento attiva anche un'**entità evento** di Home Assistant per
 robot, per le tue automazioni e gli annunci sugli altoparlanti.

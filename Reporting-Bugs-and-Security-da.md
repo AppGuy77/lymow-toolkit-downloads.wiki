@@ -50,7 +50,7 @@ som dækker:
 - **Koordineret offentliggørelse** — tid til at rette, før detaljer bliver offentlige
 - **Safe harbor** for research i god tro
 - **Omfang** — hvad der tæller, og hvad der ikke gør
-- **Vejledning til operatøren** — hvordan du kører Toolkit sikkert
+- **Vejledning til operatøren** — hvordan du kører Toolkittet sikkert
 
 **Undlad venligst at slå fungerende exploits op offentligt.** Denne software styrer en maskine med knive i
 folks haver; en offentlig exploit sætter rigtige brugere i fare, før en rettelse kan nå frem til dem.
@@ -68,11 +68,11 @@ omkring 5.400 Lymow-ejere, og nogen har som regel allerede stødt på dit proble
 ## 🙏 Feedback der er særligt ønsket
 
 **Fejlgenopretning har brug for data fra den virkelige verden.** Der er langt flere fejlkoder derude, end nogen
-enkelt græsplæne frembringer. Hvis din plæneklipper kaster en kode, og Toolkit håndterer den — godt eller dårligt —
+enkelt græsplæne frembringer. Hvis din plæneklipper kaster en kode, og Toolkittet håndterer den — godt eller dårligt —
 så sig venligst:
 
 - **hvilken kode** (Hændelsesloggen navngiver den i almindeligt sprog)
-- **hvad Toolkit gjorde** — kom sig, gik i løkke, gav op?
+- **hvad Toolkittet gjorde** — kom sig, gik i løkke, gav op?
 - **hvad du forventede**
 
 Den feedback er det, der gør **[sikkerhedsvagterne](Safety-Guards-and-Auto-Recovery-da)** bedre for
@@ -85,5 +85,5 @@ alle.
 - **Hardwarefejl, garanti og reparationer** → kontakt Lymow. Dette er et uafhængigt community-
   projekt og har ingen tilknytning til dem.
 - **Kortproblemer i den officielle Lymow-app** → kontakt Lymow. Kortændringer foretaget fra Toolkittets **[fane Fjernstyring](Remote-Tab-da)** (omdøb, slet, sammenlæg og opdel zoner samt ✏️ Rediger kort, v2.11.0) er Toolkittets egne — rapportér problemer med dem her.
-- **Firmwarefejl** → Toolkit rapporterer, hvad plæneklipperen siger; det kan ikke ændre firmwarens
+- **Firmwarefejl** → Toolkittet rapporterer, hvad plæneklipperen siger; det kan ikke ændre firmwarens
   adfærd.

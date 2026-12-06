@@ -36,7 +36,7 @@ Den flydende bjælke bliver. Det, der ændrer sig, er, hvor en kommando går hen
   færdig, eller efter en dag.
 - **Pause, Genoptag, Ladestation, Annuller opgave, Ryd fejl:** en vælger åbner med **kun de plæneklippere, handlingen gælder for lige nu** — klippende plæneklippere til Pause, pausede til Genoptag, plæneklippere med fejl til Ryd fejl. Tryk for at vælge, bekræft. En pauset klipper får altid en **Genoptag**-knap, på hver side, også mens en anden plæneklipper klipper.
 - En plæneklipper, der lader med en **ufærdig klipning**, tilbydes **Genoptag**, aldrig Start klipning (Start ville smide resten af klipningen væk). Ladestation er skjult, mens en plæneklipper kører til ladestationen, lader eller er opladet.
-- **Flerpas** i flådetilstand: vælg zoner, sæt passene, Start — hver plæneklipper kører sit eget flerpas med sine zoner.
+- **Flere omgange** i flådetilstand: vælg zoner, sæt omgangene, Start — hver plæneklipper kører sine egne omgange i sine zoner.
 
 Hver kommando, flåden sender, logges i den plæneklippers hændelseslog: "🧹 Ryd fejl sendt — af flådevælgeren".
 
@@ -59,7 +59,7 @@ Kalenderen viser alle plæneklipperes zoner. Vælg zoner fra enhver plæneklippe
 
 ## Gem og send klippeindstillinger
 
-I Flådetilstand går **Gem** uden valg til **alle zoner på hver plæneklipper på kortet**; med valgte zoner
+I flådetilstand går **Gem** uden valg til **alle zoner på hver plæneklipper på kortet**; med valgte zoner
 spørger den **Valgte zoner** eller **Alle zoner**, og hver zones indstillinger går til den plæneklipper, der ejer den *(v2.10.3)*.
 **Indstillinger → Send til andre plæneklippere** sender de klippeindstillinger, der vises under Oversigt, til alle zoner på de plæneklippere, du vælger
 (hver plæneklipper er valgt fra start) med én knap, **Send til alle zoner**. Hver plæneklippers skrivning aflæses og

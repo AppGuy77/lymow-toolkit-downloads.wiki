@@ -241,7 +241,7 @@ Warnungen & Fehler**), damit die beiden sich nie widersprechen können.
 
 **Sie übersteuert die Auto-Wiederaufnahme, und sie gewinnt immer.** Der Mäher reagiert innerhalb von Sekunden auf
 einen Fehler, während die Auto-Wiederaufnahme absichtlich wartet (standardmäßig 15 Sekunden), bevor sie löscht
-und fortsetzt. Mit dieser Einstellung ist das übliche Ergebnis also ein Mäher, der **mit unvollendetem Mähvorgang
+und fortsetzt. Mit dieser Einstellung ist das übliche Ergebnis also ein Mäher, der **mit unfertigem Mähvorgang
 ladend auf der Ladestation** steht, statt einer, der von selbst wieder in Gang gekommen ist.
 
 - Lass sie **ein**, wenn dir lieber ist, dass ein Mäher in Schwierigkeiten sicher zu Hause parkt.
@@ -255,7 +255,7 @@ weiter von selbst nach Hause fuhr, während der Bildschirm etwas anderes sagte.
 So oder so hält das Toolkit die Übergabe im Ereignisprotokoll fest.
 
 **Ob er danach wieder losgeschickt wird, ist deine Entscheidung, nicht die des Toolkits.** Ab v1.46.2 wird ein
-unvollendeter Mähvorgang nach dem Laden nur fortgesetzt, wenn **Aufladen & Fortsetzen** eingeschaltet ist
+unfertiger Mähvorgang nach dem Laden nur fortgesetzt, wenn **Aufladen & Fortsetzen** eingeschaltet ist
 (**Einstellungen → Aufladen & Fortsetzen**, auf dem Mäher gespeichert) — er fährt bei **deinem** Wert „Fortsetzen nach
 Laden auf“ los, und bei eingeschaltetem **Nicht stören** nur zwischen Startzeit und Endzeit des Mähers, so wie der Mäher selbst.
 Ist diese Einstellung aus, bleibt der Mähvorgang geparkt, bis du ihn selbst fortsetzt.

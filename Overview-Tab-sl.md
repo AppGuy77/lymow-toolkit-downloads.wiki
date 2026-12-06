@@ -330,7 +330,7 @@ svoji **višini košnje**, tako da travo znižujete postopoma, namesto da jo pos
   kosilnica stoji. Če je baterija res skoraj prazna, lahko gre na polnjenje kot običajno.
 - Vaša shranjena višina košnje in kot se **samodejno povrneta**, ko se zagon konča ali je
   preklican.
-- **Ure »ne moti«** *(v2.13)*: če se začnejo sredi zagona, se lastno opravilo kosilnice pusti pri miru (kosilnica med temi urami
+- **Ure »Ne moti«** *(v2.13)*: če se začnejo sredi zagona, se lastno opravilo kosilnice pusti pri miru (kosilnica med temi urami
   parkira), naslednji prehod počaka, da se končajo, in če kosilnica nekaj minut po njihovem koncu ni sama nadaljevala,
   jo Toolkit pošlje nazaj ven, da konča. Dnevnik dogodkov pove, kdaj so se ure začele.
 

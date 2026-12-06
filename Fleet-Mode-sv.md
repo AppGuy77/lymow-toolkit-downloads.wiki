@@ -33,7 +33,7 @@ Den flytande listen är kvar. Det som ändras är vart ett kommando går:
   först och sedan en Lymow One Plus. Den andra omgången startar i samma ögonblick som den första klipparen rapporterar zonen klar; den väntar
   medan den klipparen är upptagen eller inom sina Stör ej-tider, och slopas, med en rad i händelseloggen, om den första
   klippningen avslutas innan zonen är klar eller efter ett dygn.
-- **Paus, Återuppta, Docka, Avbryt uppgift, Rensa fel:** en väljare öppnas med **bara de klippare som åtgärden gäller just nu** — klippande klippare för Paus, pausade för Återuppta, klippare med fel för Rensa fel. Tryck för att välja, bekräfta. En pausad klippare får alltid en **Återuppta**-knapp, på varje sida, även medan en annan klippare klipper.
+- **Pausa, Återuppta, Docka, Avbryt uppdrag, Kvittera fel:** en väljare öppnas med **bara de klippare som åtgärden gäller just nu** — klippande klippare för Paus, pausade för Återuppta, klippare med fel för Rensa fel. Tryck för att välja, bekräfta. En pausad klippare får alltid en **Återuppta**-knapp, på varje sida, även medan en annan klippare klipper.
 - En klippare som laddar med en **oavslutad klippning** erbjuds **Återuppta**, aldrig Starta klippning (Start skulle kasta bort resten av klippningen). Docka döljs medan en klippare dockar, laddar eller är laddad.
 - **Flera omgångar** i flottläge: välj zoner, ställ in omgångarna, Starta — varje klippare kör sina egna omgångar med sina zoner.
 

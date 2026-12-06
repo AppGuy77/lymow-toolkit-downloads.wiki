@@ -362,7 +362,7 @@ Manöver abgebrochen, das der Mäher selbst beendet hätte —, und bei ausgesch
 ohne Fehlercode da (also ohne App-Benachrichtigung). Stellen mit schlechtem RTK verschlimmern es: Dort weicht der Mäher öfter ab
 und rutscht mehr. Seit v2.2.3 gibt die Regel dem Mäher zuerst **30 Sekunden**, um sich selbst zu befreien, so wie die offizielle
 App. Aktualisieren, dann das Ereignisprotokoll öffnen: Jede Zeile **Mähvorgang pausiert** (🟡) sagt, **wer pausiert hat**
-— das Toolkit (und welche Regel, welcher Wächter oder welche Schaltfläche) oder „NICHT vom Toolkit befohlen“, was bedeutet, dass der
+— das Toolkit (und welche Regel, welcher Wächter oder welche Schaltfläche) oder „NICHT vom Toolkit ausgelöst“, was bedeutet, dass der
 Mäher selbst pausiert hat oder eine andere App. Seit v2.8.0 sagen jeder Start (🟢) und jedes Fortsetzen (🟣) dasselbe. Diese Zeile ist das Erste, was man bei jeder Pause liest, die man nicht
 erwartet hat.
 

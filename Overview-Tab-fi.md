@@ -40,7 +40,7 @@ Tiivis palkki näytön yläreunassa, joka näkyy myös koko näytön kameran ja 
 
 - **RTK-tarkkuusneula** — vihreä = Kiinnitetty (senttimetritarkkuus), oranssi = Kelluva (likimääräinen), punainen = ei paikannusta — reaaliaikaisen luvun kanssa, esim. ±0,02 m. Väri on Toolkitin tuomio kahdesta lukemasta, leikkurin paikannuslipusta ja RTK-vastaanottimen omasta tuoreesta tilasta; kun ne ovat eri mieltä, neulan vihjeteksti kertoo, kumpi ratkaisi.
 - **Akun** mittari ja prosentti.
-- **Tila**sana — Leikkaa, Keskeytetty, Palaa latausasemalle, Lataa, Virhe ja niin edelleen.
+- **Tila**sana — Leikkaa, Keskeytetty, Palaa latausasemalle, Latautuu, Virhe ja niin edelleen.
 - **WiFi**- ja **4G**-kuvakkeet — kumpaa yhteyttä leikkuri oikeasti käyttää.
 
 - Nykyisen leikkuun **edistyminen %**.

@@ -1,8 +1,8 @@
 🌐 [🇬🇧 English](Fleet-Mode) · [🇳🇱 Nederlands](Fleet-Mode-nl) · [🇩🇪 Deutsch](Fleet-Mode-de) · [🇫🇷 Français](Fleet-Mode-fr) · [🇪🇸 Español](Fleet-Mode-es) · [🇩🇰 Dansk](Fleet-Mode-da) · [🇫🇮 Suomi](Fleet-Mode-fi) · [🇸🇪 Svenska](Fleet-Mode-sv) · [🇨🇿 Čeština](Fleet-Mode-cs) · [🇸🇰 Slovenčina](Fleet-Mode-sk) · [🇭🇺 Magyar](Fleet-Mode-hu) · [🇪🇪 Eesti](Fleet-Mode-et) · [🇱🇻 Latviešu](Fleet-Mode-lv) · [🇱🇹 Lietuvių](Fleet-Mode-lt) · **🇮🇹 Italiano** · [🇵🇹 Português](Fleet-Mode-pt) · [🇨🇳 简体中文](Fleet-Mode-zh) · [🇵🇱 Polski](Fleet-Mode-pl) · [🇭🇷 Hrvatski](Fleet-Mode-hr) · [🇸🇮 Slovenščina](Fleet-Mode-sl) · [🇳🇴 Norsk bokmål](Fleet-Mode-nb) · [🇲🇾 Bahasa Melayu](Fleet-Mode-ms) · [🇮🇳 தமிழ்](Fleet-Mode-ta)
 
-# Fleet Mode
+# Modalità flotta
 
-La Fleet Mode gestisce **due o più robot come uno solo**. È il motivo per cui v2 esiste. Tutto ciò che è descritto qui richiede l'interruttore 🚜
+La modalità flotta gestisce **due o più robot come uno solo**. È il motivo per cui v2 esiste. Tutto ciò che è descritto qui richiede l'interruttore 🚜
 nell'intestazione, che compare solo quando il tuo account Lymow ha più di un robot.
 
 ## L'interruttore
@@ -14,7 +14,7 @@ memorizzata sul server, quindi sopravvive a riavvii, altri browser e aggiornamen
 ## Posizioni
 
 **Impostazioni → Posizioni.** Crea siti con un nome ("Casa", "Affitto") e assegna ogni robot a uno di essi. Il selettore del robot
-nell'intestazione diventa un **selettore di posizione** in Fleet Mode: la mappa, le telecamere, i selettori di flotta e ogni selettore
+nell'intestazione diventa un **selettore di posizione** in modalità flotta: la mappa, le telecamere, i selettori di flotta e ogni selettore
 di robot mostrano solo i robot di quella posizione. "Tutte le posizioni" mostra ogni robot. Un robot non assegnato è
 mostrato solo sotto "Tutte le posizioni".
 
@@ -36,7 +36,7 @@ delle telecamere.
 **La pillola di stato** sopra la mappa conta la flotta: "1 In taglio · 1 In carica · 0 In pausa", più In attesa, Rientro alla base,
 Errore o Remoto quando un robot è in quello stato.
 
-## Controlli di taglio in Fleet Mode
+## Controlli di taglio in modalità flotta
 
 La barra flottante resta. Ciò che cambia è dove va un comando:
 
@@ -52,14 +52,14 @@ La barra flottante resta. Ciò che cambia è dove va un comando:
   conferma. Un robot in pausa ha sempre un pulsante **Riprendi**, in ogni pagina, anche mentre un altro robot sta tagliando.
 - A un robot in carica con un **taglio non terminato** viene offerto **Riprendi**, mai Avvia taglio (Avvia butterebbe via
   il resto del taglio). Alla base è nascosto mentre un robot rientra, è in carica o è carico.
-- **Multipassata** in Fleet Mode: scegli le zone, imposta i passaggi, Avvia — ogni robot esegue la propria multipassata con le sue
+- **Multipassata** in modalità flotta: scegli le zone, imposta i passaggi, Avvia — ogni robot esegue la propria multipassata con le sue
   zone.
 
 Ogni comando inviato dalla flotta è registrato nel registro eventi di quel robot: "🧹 Cancellazione errore inviata — dal Selettore flotta".
 
 ## Schede per robot
 
-In Fleet Mode **Controllo remoto**, **Dati avanzati** e **Impostazioni** hanno in alto un selettore **Robot**, che elenca i
+In modalità flotta **Controllo remoto**, **Dati avanzati** e **Impostazioni** hanno in alto un selettore **Robot**, che elenca i
 robot della posizione selezionata. Scegli un robot e tutto nella scheda si ricarica per lui: Controllo remoto riconnette il suo
 socket e la telecamera, Dati avanzati ricarica ogni registro e pannello, Impostazioni ricarica le sue sezioni per robot (Avvisi ed
 errori, Ricarica e riprendi, Opzioni di taglio, Mappe). Cambiando la posizione nell'intestazione, i selettori vengono rielencati e ogni scheda passa
@@ -74,7 +74,7 @@ Attiva / disattiva, ▶ Ora, Salta ed Elimina agiscono sulla copia di ogni robot
 ## Telecamere
 
 - **Selettore telecamera:** la telecamera della mappa ha un menu a tendina dei robot — puntala su qualsiasi robot.
-- **Griglia telecamere:** 📷 sulla mappa in Fleet Mode apre la telecamera di ogni robot contemporaneamente. Tocca un'immagine per vedere solo
+- **Griglia telecamere:** 📷 sulla mappa in modalità flotta apre la telecamera di ogni robot contemporaneamente. Tocca un'immagine per vedere solo
   quella telecamera a schermo intero (gli altri flussi si fermano); ⊞ Griglia riporta la griglia e li riavvia. Ogni riquadro ha il proprio
   collegamento **Auto / WiFi / 4G** (un'impostazione per robot, condivisa con la scheda Controllo remoto e la telecamera della Panoramica, salvata sul server), una **✕** rossa per chiudere un flusso, un interruttore **Mantieni acceso** (quella
   telecamera resta attiva quando la pagina è in background; le altre si fermano e ripartono al tuo ritorno), il pulsante
@@ -88,7 +88,7 @@ Attiva / disattiva, ▶ Ora, Salta ed Elimina agiscono sulla copia di ogni robot
 
 ## Salvare e inviare le impostazioni di taglio
 
-Nella Fleet Mode, **Salva** con nulla selezionato va a **tutte le zone di ogni robot sulla mappa**; con delle zone selezionate
+Nella modalità flotta, **Salva** con nulla selezionato va a **tutte le zone di ogni robot sulla mappa**; con delle zone selezionate
 chiede **Zone selezionate** o **Tutte le zone**, e le impostazioni di ogni zona vanno al robot che la possiede *(v2.10.3)*.
 **Impostazioni → Invia ad altri robot** invia le impostazioni di taglio mostrate in Panoramica a tutte le zone dei robot che scegli
 (all'inizio ogni robot è selezionato) con un solo pulsante, **Invia a tutte le zone**. La scrittura di ogni robot viene riletta e

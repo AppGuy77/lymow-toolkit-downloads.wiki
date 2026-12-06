@@ -180,7 +180,7 @@ dokončí, se v obou případech zaznamenají správně.
 Přepínač **📍 Označit při chybě** umístí barevnou, klepnutelnou **značku na mapu přesně na místo, kde sekačka narazila na závadu** — můžete tak jít rovnou k problémovému místu na trávníku, místo abyste hádali, kde k chybě došlo.
 
 - Otevřete jeho **⚙️** a vyberte **kódy chyb nebo varování**, které vás zajímají (například *E#44 — Nárazník zablokován*). Seznam je stejný katalog závad, který sekačka hlásí, takže se nikdy nerozejde. Stisknutím **＋** přidáte kód, **✕** jej odeberete, poté **Uložit**.
-- Kódy a barva značky jsou **globální — platí pro každou sekačku**. To je Režim flotily: závady každé sekačky se objevují **živě** na jedné sdílené mapě a každá značka je **označena sekačkou**, která ji vyvolala (najeďte na značku nebo na ni klepněte, abyste viděli, o kterou jde), takže překrývající se značky nejsou nikdy nejednoznačné.
+- Kódy a barva značky jsou **globální — platí pro každou sekačku**. To je režim flotily: závady každé sekačky se objevují **živě** na jedné sdílené mapě a každá značka je **označena sekačkou**, která ji vyvolala (najeďte na značku nebo na ni klepněte, abyste viděli, o kterou jde), takže překrývající se značky nejsou nikdy nejednoznačné.
 - Každá závada se označí **tam, kde sekačka byla**, když k ní došlo — na stejném místě jako její ikona na mapě *(v2.9)*. Když
   ten okamžik nenesl žádnou polohu, značka použije **poslední známou polohu** sekačky a je označena jako **přibližná**
   (přerušovaný obrys a `~` na popisku). Nikdy si polohu nevymýšlí.
@@ -284,7 +284,7 @@ název nastavení) podle něj zóny **seřadíte** a dalším klepnutím pořad�
 kam chcete. Pořadí se pamatuje pro každý prohlížeč a telefon a nemění pořadí, ve kterém sekačka
 seká. Najeďte myší na název zóny nebo na něj klepněte a uvidíte **její linie sekání** v úhlu, který tabulka ukazuje; zatímco měníte její Úhel
 pruhů, Vzor nebo Úhel křížového sekání, obrázek je vedle pole a sleduje, co píšete — na telefonu nad
-klávesnicí *(v2.14.5)*. Na telefonu se mřížka otočí na šířku s připnutými názvy nastavení; v Režimu flotily dostane každá
+klávesnicí *(v2.14.5)*. Na telefonu se mřížka otočí na šířku s připnutými názvy nastavení; v režimu flotily dostane každá
 sekačka vlastní tabulku. Volba se pamatuje.
 
 Existuje jedno pravidlo, které rozhoduje, zda se nastavení uloží pro konkrétní zóny, nebo pro vše,

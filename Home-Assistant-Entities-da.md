@@ -26,7 +26,7 @@ tid og fremdrift for sessionen, totaler for hele levetiden, kortoversigt, firmwa
 **RTK fix** er Toolkittets dom, ikke det rå flag: plæneklipperens positioneringsflag, hævet af RTK-modtagerens egen friske måling, når den siger Fast eller Float — den samme værdi, præcisionsovervågningen bedømmer (v2.2.2). Det rå flag findes stadig som **Position quality**.
 
 De to mest nyttige er **Current zone** og **Current channel**. Plæneklipperen rapporterer ingen af dem — 
-Toolkit regner dem ud ud fra sin position i forhold til dit kort. Hvor zoner overlapper, er Current zone den zone, der klippes — den zone, den kørende klipning har valgt og ikke er færdig med — ikke den polygon, der tilfældigvis indeholder plæneklipperen. Når **In dock channel** slår til, er det en
+Toolkittet regner dem ud ud fra sin position i forhold til dit kort. Hvor zoner overlapper, er Current zone den zone, der klippes — den zone, den kørende klipning har valgt og ikke er færdig med — ikke den polygon, der tilfældigvis indeholder plæneklipperen. Når **In dock channel** slår til, er det en
 ren trigger til garageporten, langt bedre end at gætte ud fra status alene.
 
 Slår du **Tillad Home Assistant at styre plæneklipperen** til, tilføjes plæneklipper-entiteten (start, pause, ladestation), Dock (keep task), Dock & cancel task, Cancel task, Clear error, Self-check og en Lights-kontakt, så dine automatiseringer og notifikationsknapperne kan styre plæneklipperen. Når du slår den til, bliver du spurgt, om plæneklipperen skal forblive forbundet til skyen eller blot reagere på kommandoer *(v2.8.6)* — se **Forbliv tilsluttet hele tiden** under **[Indstillinger](Settings-Tab-da)**. Fjernkørsel er ikke en Home Assistant-entitet: det er Toolkittets egen fjernstyringsvisning på dashboardet. **Fabriksnulstilling er aldrig tilgængelig.**
@@ -164,7 +164,7 @@ Er den slået fra, udgives de slet ikke, så der er intet at finde i Home Assist
 **„Home Assistant rejected the token“** — tokens kan tilbagekaldes og overlever ikke visse gendannelser.
 Opret et nyt og indsæt det igen.
 
-**„This Toolkit is not publishing: broker did not acknowledge the connection.“** — som regel er brokerloginet
+**„Dette Toolkit udgiver ikke: brokeren bekræftede ikke forbindelsen.“** — som regel er brokerloginet
 blevet slettet i Home Assistant. Slå **Slå Home Assistant & automatiseringer til** fra og til igen, uden flueben ved det, der skal fjernes: den bemærker, at loginet ikke længere
 virker, opretter et nyt og forbinder igen. En broker, du selv har sat op, røres aldrig.
 

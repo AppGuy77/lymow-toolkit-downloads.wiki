@@ -17,7 +17,7 @@ secība; tā nemaina secību, kādā pļāvējs pļauj). Novietojiet peli virs z
 leņķim, kamēr to rakstāt *(v2.14.5)*.
 
 > **Nekas šeit nemaina jau notiekošu pļaušanu.** *(v1.47.1)* Pļāvējs saglabā šos
-> iestatījumus un izmanto tos no **nākamās** pļaušanas — tā mašīna darbojas, tas nav Toolkit
+> iestatījumus un izmanto tos no **nākamās** pļaušanas — tā ierīce darbojas, tas nav Toolkit
 > ierobežojums. Lai izmēģinātu citu iestatījumu uz zāles, ko pļaujat tagad: apturiet pļaušanu, saglabājiet un
 > sāciet to no jauna. Agrākās versijās bija poga **Lietot pļāvējam**, kas norādīja citādi; tā ir
 > noņemta, kopā ar sadalījumu „reāllaika” un „kartes” iestatījumos.
@@ -147,7 +147,7 @@ patiešām netika lietota. Ja ieraksts neapstiprinās, Toolkit jums to pasaka, n
 | **Adaptīvais zigzags** | Zigzags, kas pielāgojas zonas formai. |
 
 Šaha raksts tiek nosūtīts ar precīzu iestatījumu kombināciju, kas pļāvējam vajadzīga, lai pareizi
-nopļautu abus šķērsojošos gājienus — pārbaudīts uz īstas mašīnas. Ja šaha raksts jums agrāk
+nopļautu abus šķērsojošos gājienus — pārbaudīts uz īstas ierīces. Ja šaha raksts jums agrāk
 nekad neizskatījās strādājam, tas ir iemesls.
 
 ### Redzēt, ko šķērsojošais gājiens nopļāva *(v1.47)*
@@ -168,7 +168,7 @@ stacijā. Jaunas pļaušanas sākšana notīra krāsojumu **tikai tām zonām, k
 viss pārējais paliek, kā to atstājāt. 🗑️ poga joprojām notīra visu šim pļāvējam.
 
 > **Novērsts v1.47.1:** versijā v1.47.0 šī krāsa varēja parādīties pļaušanā, kas **nebija** šķērspļaušana —
-> karte iekrāsoja zaļu, kamēr pļāvējs pļāva, pēc tam pārkrāsoja daļu no tā oranžā aiz mašīnas. Tas
+> karte iekrāsoja zaļu, kamēr pļāvējs pļāva, pēc tam pārkrāsoja daļu no tā oranžā aiz ierīces. Tas
 > uztvēra parastu gājiena robežu (no vidus uz perimetra apļiem vai pāreju uz nākamo
 > zonu) kā šķērsojošā gājiena sākumu. Šķērsojošā krāsa tagad tiek izmantota tikai tur, kur zona ir
 > patiešām iestatīta uz šķērspļaušanu. Ja jums no tā ir oranža, tā notīrās pati, kad atjaunināt — jūsu

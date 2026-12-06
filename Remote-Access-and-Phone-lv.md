@@ -76,7 +76,7 @@ Noskenējiet QR vienreiz un saglabājiet to. Tas turpinās darboties.
 
 Ārpusmājas saite padara jūsu informācijas paneli sasniedzamu **no interneta**. To joprojām aizsargā
 jūsu informācijas paneļa parole, taču šī parole tagad ir vienīgais, kas atrodas starp internetu un
-mašīnu ar asmeņiem.
+ierīci ar asmeņiem.
 
 - **Izmantojiet spēcīgu, unikālu informācijas paneļa paroli.** Tādu, ko nelietojat nekur citur.
 - **Tikai LAN vai VPN ir drošāk.** Ja jums nekad reāli nav vajadzīga piekļuve ārpus mājām, neieslēdziet

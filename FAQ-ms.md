@@ -19,7 +19,7 @@ Tidak. Ia percuma dan sumber terbuka (GNU AGPL v3).
 **Adakah ia menggantikan aplikasi rasmi?**
 Tidak — ia melengkapkannya. Sesetengah perkara, seperti kemas kini perisian tegar, masih dilakukan dalam aplikasi rasmi. Penyuntingan
 peta berfungsi dalam kedua-duanya: mulai v2.11.0 **[tab Kawalan jauh](Remote-Tab-ms)** Toolkit menamakan semula, memadam, menggabungkan dan membahagi
-zon dan, dengan **✏️ Sunting Peta**, mencipta zon, kawasan larangan dan saluran dengan memandu pemotong rumput.
+zon dan, dengan **✏️ Sunting Peta**, mencipta zon, zon larangan dan saluran dengan memandu pemotong rumput.
 
 **Adakah ia membatalkan waranti saya?**
 Ia berkomunikasi dengan pemotong rumput anda dengan cara yang sama seperti aplikasi rasmi, menggunakan akaun anda sendiri. Tetapi anda
@@ -142,7 +142,7 @@ langsung tidak boleh melakukan ini.
 **Bolehkah saya menamakan semula zon tanpa Bluetooth?**
 Ya, melalui awan, dan Toolkit membaca semula peta untuk mengesahkan perubahan telah digunakan. Nama baharu itu
 juga muncul dalam aplikasi rasmi. Mulai v2.11.0 **[tab Kawalan jauh](Remote-Tab-ms)** juga memadam, menggabungkan dan membahagi
-zon, dan **✏️ Sunting Peta** mencipta zon baharu, kawasan larangan dan saluran serta melukis semula sempadan dengan memandu
+zon, dan **✏️ Sunting Peta** mencipta zon baharu, zon larangan dan saluran serta melukis semula sempadan dengan memandu
 pemotong rumput menggunakan gambar langsung — semuanya tanpa Bluetooth.
 
 **Adakah ia menyokong pemotongan Perimeter sahaja atau Dalam sahaja?**

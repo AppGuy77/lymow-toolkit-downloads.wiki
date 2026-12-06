@@ -154,7 +154,7 @@ Inilah tindanan yang menunjukkan kepada anda **jalur yang terlepas dan pertindih
 - Ia **dikemas kini semasa potongan masih berjalan**, jadi anda boleh melihat rumput dipenuhi dan bukannya
   menunggu potongan tamat.
 - Hanya di tempat pemotong rumput benar-benar memotong (di dalam zon anda), **biru** di tempat ia melalui
-  saluran, dan **tidak sekali-kali** di dalam kawasan larangan atau merentasi kawasan lapang.
+  saluran, dan **tidak sekali-kali** di dalam zon larangan atau merentasi kawasan lapang.
 - **Cat hanya menunjukkan apa yang dilaporkan telah dipotong oleh pemotong rumput anda.** Sehingga v1.48.1 sesuatu zon diisi
   penuh sebaik sahaja pemotong rumput mengatakan ia telah menyelesaikannya — yang meliputi tanah yang tidak pernah dicapai oleh pemotong rumput:
   di sekeliling halangan, jalur yang dilangkaunya, sudut yang tidak dapat dimasukinya. Sejak **v1.48.2** isian
@@ -244,7 +244,7 @@ Tiga butang besar yang dipin di bahagian bawah skrin, supaya ia kekal di tempatn
 - **Mula potong / Jeda / Sambung** — satu butang yang mengikut keadaan pemotong rumput. Jika potongan **terhenti
   separuh jalan** — ia kembali untuk mengecas, atau fungsi kembali-apabila-ralatnya sendiri membawanya pulang — butang ini menunjukkan
   **Sambung**, bukan Mula potong, kerana tugas belum selesai. (Mula potong di situ akan memulakan
-  potongan yang benar-benar baharu dan membuang baki potongan.) Semasa pemotong rumput **sedang menuju ke dok**
+  potongan yang benar-benar baharu dan membuang baki potongan.) Semasa pemotong rumput **sedang menuju dok**
   satu-satunya pilihan ialah **Jeda**.
 - **🏠 Dok** — menghantarnya pulang, dengan pilihan *Dok — cas semula & sambung* atau *Dok & batal — pulang, tinggalkan tugas*. Ia
   secara automatik menjadi **⚠ Hapus Kerosakan** apabila pemotong rumput mengalami ralat, jadi anda boleh menghapuskannya

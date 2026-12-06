@@ -7,7 +7,7 @@ Lymow kontol. Toolkit loeb seda reaalajas, joonistab täpselt ning annab sulle v
 taastamise tööriistad, mida ametlikus rakenduses pole.
 
 > **Kaardi muutmine töötab ka pilve kaudu** *(v2.11.0)*. **[Kaugjuhtimise vahekaardilt](Remote-Tab-et)** saad tsoone ümber nimetada,
-> kustutada, ühendada ja jagada ning **✏️ Muuda kaarti** loob uue tsooni, keelutsooni või koridori või joonistab piiri ümber,
+> kustutada, ühendada ja jagada ning **✏️ Muuda kaarti** loob uue tsooni, keeluala või koridori või joonistab piiri ümber,
 > sõites niidukiga reaalajapildi järgi — ilma Bluetoothita. Kaardi ümber lisab Toolkit nimetamise, varundamise,
 > taastamise, ühelt niidukilt teisele kopeerimise ja mitme kaardi vahel niitmise.
 

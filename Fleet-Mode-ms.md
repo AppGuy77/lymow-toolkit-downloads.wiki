@@ -43,7 +43,7 @@ Bar terapung kekal. Yang berubah ialah ke mana arahan dihantar:
 - **Mula potong:** butang Mula potong sentiasa ada pada bar, walaupun semasa pemotong rumput lain sedang memotong atau dijeda, jadi anda
   boleh menghantar pemotong rumput keluar satu demi satu. Pilih zon pada peta armada — daripada mana-mana pemotong rumput — dan setiap zon dihantar kepada
   pemotong rumput yang memilikinya. Tiada yang dipilih = anda memilih pemotong rumput mana yang memotong semua zonnya. Walau bagaimanapun, pemilih menawarkan
-  hanya pemotong rumput yang boleh bermula sekarang — yang sudah memotong, sedang menuju ke doknya, atau menyimpan
+  hanya pemotong rumput yang boleh bermula sekarang — yang sudah memotong, sedang menuju doknya, atau menyimpan
   potongan belum selesai untuk disambung tidak disenaraikan.
 - **Siapa memotong apa** *(v2.15.0)*: apabila zon yang dipilih terletak pada peta lebih daripada satu pemotong rumput, Mula potong membuka **Mula potong — siapa
   memotong apa**: satu baris bagi setiap bahagian laman dengan pemotong rumput yang memotongnya (pemotong rumputnya sendiri apabila bebas; pemotong rumput yang sibuk tidak boleh
